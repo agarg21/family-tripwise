@@ -3878,7 +3878,7 @@
           "end_on": "2027-01-09",
           "free": false,
           "cost_label": "No ticket listed",
-          "cost_note": "No public tickets for the lighting, per Rockefeller Center: the area by the tree is for invited guests and the TV broadcast; others watch from nearby streets. No page we read lists a ticket to see the tree later.",
+          "cost_note": "No public tickets for the lighting, per Rockefeller Center: the area by the tree is for invited guests and the TV broadcast; others watch from nearby streets. Holiday Top of the Rock tickets include up-close tree access from Dec 3, per Rockefeller Center's Nov 28 guide (no price listed there).",
           "kids": [
             {
               "text": "Nov 7: free Meet the Tree Day with Care Bears and crafts, 10 a.m. to 1 p.m., first come",
@@ -3892,13 +3892,25 @@
               "text": "Lighting night: no public tickets; security checks, street closures and a crowd that builds from early afternoon",
               "until": "2026-12-02"
             },
+            {
+              "text": "Rink, chalets and lodges close Dec 1-2 for the lighting",
+              "until": "2026-12-02"
+            },
+            {
+              "text": "Tree lit on Christmas Eve and for 24 hours on Christmas Day; New Year's Eve 5 a.m. to 9 p.m.",
+              "until": "2026-12-31"
+            },
             "In Midtown, like Radio City and Bryant Park"
           ],
-          "extra": "Check the rink price on Rockefeller Center's site; we could not read it.",
-          "watch": "Our tip for small kids: skip lighting night and visit on a later evening. The ceremony page lists no stroller rules or viewing hours; check Rockefeller Center's site before you go.",
-          "observed_on": "2026-11-25",
-          "table_note": "end date per NY1 (Rockefeller Center: mid-January)",
+          "extra": "Check the rink price on Rockefeller Center's site; its holiday guide lists no rink price.",
+          "watch": "Our tip for small kids: skip lighting night and visit on a later evening. The Rockefeller Center pages we read list no daily tree hours or stroller rules; check its site before you go.",
+          "observed_on": "2026-11-28",
+          "table_note": "end date per NY1 (Rockefeller Center: mid-January 2027)",
           "sources": [
+            {
+              "label": "Rockefeller Center Christmas guide, read Nov 28",
+              "url": "https://www.rockefellercenter.com/magazine/events/christmas-at-rockefeller-center-magical-experiences/"
+            },
             {
               "label": "Rockefeller Center lighting ceremony page, read Nov 25",
               "url": "https://www.rockefellercenter.com/events/2026-rockefeller-center-christmas-tree-lighting-ceremony/"
