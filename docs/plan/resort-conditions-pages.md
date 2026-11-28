@@ -55,6 +55,16 @@ Feed: `https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.js
   "cam_page": "https://...", "cams": [{"name": "Summit", "role": "summit", "read_at": "...", "no_read": null}]}}}
 ```
 
+- Snow forecast (owner D61, 11-29): each resort may carry
+  `"forecast": {"snow_next24_in": 2.2, "snow_next72_in": 5.0, "precip_chance_next24_pct": 96,
+  "fetched_at": "...", "source": "US National Weather Service forecast", "source_url": "https://forecast.weather.gov/MapClick.php?lat=..&lon=..",
+  "basis": "forecast for the resort's map point; snow at the base and summit can differ"}`.
+  The NWS forecast is public domain; snowcam refreshes it about every 3 hours and leaves the block out
+  when it is over 12 hours old, so render it only when present, like the cam read (same freshness rule:
+  never in static HTML as current). Show it as a forecast, apart from what the cams see: e.g.
+  "Snow forecast: about 2 in next 24 h, 5 in next 3 days (National Weather Service, updated 4:18 pm ET)",
+  linked to `source_url`; 0 in reads "No snow in the forecast for the next 3 days". Never call it
+  measured snow or a resort report.
 - Wired 2026-11-15 (QUEUE G19): the deploy (`tools/resort-feed.mjs`, after the tests) hands the latest
   feed read to the page in a `data-cam-read` attribute; the page script `site/ski/cam-read.js` (generated
   from the same functions as the build) draws it only while it is 6 hours old or less, and marks it older
