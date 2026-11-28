@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-11-28 transactions=12
-run: {id: 2026-11-28T22:04:21Z, started_at: 2026-11-28T22:04:21Z}
-last_public_release: ba3cbf9b G16 NYC Rockefeller tree holiday hours + Top of the Rock access (release.json Nov 28)
+today: 2026-11-28 transactions=13
+run: none
+last_public_release: 0bc91e1c G19 D61 NWS snow forecast on resort conditions pages (release.json Nov 28)
 active: none
 
 ## Holds (what, unblock)
@@ -25,4 +25,4 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 4 in 11-12 snapshot | ≥7 |
 
 ## Last run
-- 11-28 21:04Z G16 delivered ba3cbf9b: Rockefeller Christmas guide read once; NYC Christmas card adds Christmas Eve/24h Christmas Day/NYE 5 a.m.-9 p.m., rink closed Dec 1-2, Top of the Rock up-close access from Dec 3 (no $). Daily tree hours and stroller rules still unposted. Integrity c2 PASS_WITH_P3; persona 3.92 PASS; design 4.0 PASS_WITH_P3.
+- 11-28 22:04Z G19 D61 delivered 0bc91e1c: resort card draws the feed's NWS forecast (24 h/3 days, linked, 'a forecast, not measured snow'), JS-only, hidden after 12 h; static HTML gets one trust-panel line (31 pages). Feed has no `forecast` block yet, so nothing shows until snowcam sends it. Integrity c1 FAIL (fixture left in pages) -> c2 PASS; persona 4.0 PASS; design 4.14 PASS_WITH_P3. G16 row 8 Manhattan menorah: no 2026 organizer page found (search 11-28).
