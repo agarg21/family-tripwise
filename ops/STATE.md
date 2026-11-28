@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-11-28 transactions=9
-run: {id: 2026-11-28T19:05Z, started_at: 2026-11-28T19:05Z}
-last_public_release: daf6f5b8 G16 Villa del Palmar Puerto Vallarta BF on can't-price-yet list, to Dec 6 (release.json 18:24Z Nov 28)
+today: 2026-11-28 transactions=10
+run: none
+last_public_release: 2e36db92 G19 Copper Thursday $99 ticket + tubing re-read Nov 28 (release.json 19:25Z Nov 28)
 active: none
 
 ## Holds (what, unblock)
@@ -25,4 +25,4 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 4 in 11-12 snapshot | ≥7 |
 
 ## Last run
-- 11-28 18:20Z G16 step 1 delivered daf6f5b8: Villa del Palmar Puerto Vallarta BF page read once (robots.txt fetch not granted, not retried): up to 45% off, book Nov 2-Dec 6, stays to Dec 18, 2027, kids up to 12 may stay free on AI; from $262 pp/night ($136 V-LEVEL members), basis unstated. Unpriced card to Dec 6. Integrity c2 PASS_WITH_P3; persona 3.73 PASS (D34); design PASS_WITH_P3 3.86.
+- 11-28 19:05Z G19 delivered 2e36db92: resort-status.yml dispatched (no Nov 28 read); Copper tubing (closed, later bookings open) + tickets (Play Forever Thursdays $99, one person, Jan 7-Apr 8, ages not stated) re-read. Saks + Chanukah on Ice re-searched: still no 2026 facts. Integrity c3 PASS_WITH_P3; persona 4.0 PASS; design c2 4.0 PASS_WITH_P3.
