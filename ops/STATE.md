@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-11-28 transactions=11
-run: {id: 2026-11-28T21:04:30Z, started_at: 2026-11-28T21:04:30Z}
-last_public_release: c00b5f48 G16 Hersheypark Candylane re-read Nov 28 ($50/person 4-Pack, ≈$200 for 4) (release.json Nov 28)
+today: 2026-11-28 transactions=12
+run: none
+last_public_release: ba3cbf9b G16 NYC Rockefeller tree holiday hours + Top of the Rock access (release.json Nov 28)
 active: none
 
 ## Holds (what, unblock)
@@ -25,4 +25,4 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 4 in 11-12 snapshot | ≥7 |
 
 ## Last run
-- 11-28 20:05Z G16 delivered c00b5f48: Hersheypark Candylane page re-read (4-Pack $50/person, was $57; unlabelled $99.95 shown as a conflict with the Nov 24 tickets read); theme-park page ≈ $200, BF card line split. Integrity PASS_WITH_P3; persona 4.25 PASS; design 4.0 PASS_WITH_P3.
+- 11-28 21:04Z G16 delivered ba3cbf9b: Rockefeller Christmas guide read once; NYC Christmas card adds Christmas Eve/24h Christmas Day/NYE 5 a.m.-9 p.m., rink closed Dec 1-2, Top of the Rock up-close access from Dec 3 (no $). Daily tree hours and stroller rules still unposted. Integrity c2 PASS_WITH_P3; persona 3.92 PASS; design 4.0 PASS_WITH_P3.
