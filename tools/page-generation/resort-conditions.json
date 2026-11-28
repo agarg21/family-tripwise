@@ -2207,7 +2207,7 @@
         },
         {
           "label": "Childcare",
-          "text": "Vail's arrival page says \"We do not currently offer childcare services at Vail.\" That page also shows 2024 summer dates, so ask before you plan around a child under 3.",
+          "text": "Vail's arrival page still says \"We do not currently offer childcare services at Vail.\" (read Nov 28). That page also shows 2024 summer dates, so ask before you plan around a child under 3.",
           "source": "basecamp"
         },
         {
@@ -2274,7 +2274,8 @@
         },
         "basecamp": {
           "label": "Vail arrival guide (Vail Basecamp)",
-          "url": "https://www.vail.com/explore-the-resort/about-the-resort/vail-basecamp.aspx"
+          "url": "https://www.vail.com/explore-the-resort/about-the-resort/vail-basecamp.aspx",
+          "read": "2026-11-28"
         },
         "first-timers": {
           "label": "Vail ski and ride lessons: first timers",
@@ -2359,7 +2360,7 @@
       "plan": [
         {
           "label": "Season and hours",
-          "text": "Keystone's hours page says \"We are open for Winter 26/27 Season!\" For now only River Run Village runs: gondola, Summit Express and Montezuma Express, 9am to 4pm. It posts no closing date.",
+          "text": "Keystone's hours page says \"We are open for Winter 26/27 Season!\" (read Nov 28). Regular hours: 9am to 4pm for the River Run Gondola and the Summit, Peru and Montezuma Express lifts; on-mountain lifts vary with weather and patrol work. No closing date posted.",
           "source": "hours"
         },
         {
@@ -2384,7 +2385,7 @@
         },
         {
           "label": "Tubing and snow fort",
-          "text": "Keystone's family guide (posted 2023) describes mountaintop snow tubing and a big snow fort, but the hours page lists winter tubing as \"Coming Soon!\" (Nov 17). No ages, hours or prices posted.",
+          "text": "Keystone's family guide (posted 2023) describes mountaintop snow tubing and a big snow fort, but the hours page still lists winter tubing as \"Coming Soon!\" (read Nov 28). No ages, hours or prices posted.",
           "source": "family"
         }
       ],
@@ -2413,7 +2414,8 @@
       "sources": {
         "hours": {
           "label": "Keystone hours of operation",
-          "url": "https://www.keystoneresort.com/explore-the-resort/about-the-resort/hours-of-operation.aspx"
+          "url": "https://www.keystoneresort.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "read": "2026-11-28"
         },
         "childcare": {
           "label": "Keystone childcare",
