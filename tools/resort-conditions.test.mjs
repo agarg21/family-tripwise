@@ -844,3 +844,41 @@ test("D57: a count read after the lifts close is ignored", () => {
   const night = { resorts: { vail: { read_et: { date: "2026-11-26", time: "20:52" }, read_at: "2026-11-27T01:52:00Z", lifts: [0, 34], trails: [14, 277] } } };
   assert.doesNotMatch(visible(resortPage("vail", resortData(), "2026-11-27", null, now, night)), /of 34 lifts/);
 });
+
+test("NWS snow forecast (D61): drawn only while 12 hours old or less, labelled a forecast, never in static HTML", async () => {
+  const vm = await import("node:vm");
+  const { forecastHtml } = await import("./page-generation/resort-conditions-page.mjs");
+  const fc = (over = {}) => ({ snow_next24_in: 2.2, snow_next72_in: 5.0, precip_chance_next24_pct: 96, fetched_at: "2026-12-19T13:18:00Z",
+    source: "US National Weather Service forecast", source_url: "https://forecast.weather.gov/MapClick.php?lat=43.4&lon=-72.7", basis: "forecast for the resort's map point", ...over });
+  const r = { name: "Okemo" };
+  const txt = (h) => visible(h).replace(/\s+/g, " ");
+  assert.match(txt(forecastHtml(fc(), r, now)), /About 2 in\. in the next 24 hours, about 5 in\. over the next 3 days\. NWS forecast for Okemo's map point, updated 8:18am ET\. A forecast, not measured snow/);
+  assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0 }), r, now)), /No snow in the forecast for the next 3 days\./);
+  assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0.3 }), r, now)), /No snow in the next 24 hours; under 1 in\. over the next 3 days/);
+  assert.equal(forecastHtml(fc({ fetched_at: "2026-12-19T03:30:00Z" }), r, now), "", "over 12 hours old: hidden");
+  assert.equal(forecastHtml(fc({ source_url: "https://example.com/" }), r, now), "", "NWS links only");
+  assert.equal(forecastHtml(fc({ snow_next24_in: "2" }), r, now), "");
+  assert.equal(forecastHtml(fc({ snow_next24_in: 6, snow_next72_in: 5 }), r, now), "", "3-day total below the 24-hour one: malformed");
+  assert.equal(forecastHtml(null, r, now), "");
+  // Shown in the card with or without a cam read; the static page never shows it.
+  const withRead = feed({ forecast: fc() });
+  assert.match(visible(drawnRead("okemo", resortData(), "2026-12-19", withRead, now).card), /Snow forecast · National Weather Service/);
+  const unpublished = feed({ publish: false, forecast: fc() });
+  const dark = visible(drawnRead("okemo", resortData(), "2026-12-19", unpublished, now).card);
+  assert.match(dark, /No cam read from us yet[\s\S]*Snow forecast/);
+  for (const f of [withRead, unpublished]) assert.doesNotMatch(visible(resortPage("okemo", resortData(), "2026-12-19", f, now)), /Snow forecast ·|next 24 hours/);
+  // Page script: a stored forecast draws on an unpublished page, and is dropped once 12 hours old.
+  const unescape = (v) => v.replaceAll("&quot;", '"').replaceAll("&#39;", "'").replaceAll("&lt;", "<").replaceAll("&gt;", ">").replaceAll("&amp;", "&");
+  const run = (page, at) => {
+    const config = unescape(page.match(/data-cam-read="([^"]+)"/)[1]);
+    const card = { outerHTML: "unchanged" }; const table = { innerHTML: "unchanged" };
+    const T = at.getTime();
+    vm.runInNewContext(clientScript(), { document: { querySelector: () => ({ dataset: { camRead: config } }), getElementById: (id) => (id === "ski-answer" ? card : table) },
+      Date: class extends Date { constructor(...a) { super(...(a.length ? a : [T])); } static now() { return T; } }, JSON, Set, Map, Number, String, Object });
+    return card.outerHTML;
+  };
+  const page = resortPage("okemo", resortData(), "2026-12-19", unpublished, now);
+  assert.equal(run(page, now), drawnRead("okemo", resortData(), "2026-12-19", unpublished, now).card);
+  assert.doesNotMatch(run(page, new Date("2026-12-20T02:00:00Z")), /Snow forecast/, "older than 12 hours on the visitor's clock: gone");
+  assert.equal(run(resortPage("okemo", resortData(), "2026-12-19", feed({ publish: false }), now), now), "unchanged", "no read and no forecast: nothing to redraw");
+});
