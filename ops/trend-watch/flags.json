@@ -1,6 +1,49 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-84500af90e",
+      "city": "New York City",
+      "title": "100th Macy's Thanksgiving Day Parade in NYC | Full coverage",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/100th-macys-thanksgiving-day-parade-in-nyc-full-coverage/",
+          "published": "2026-11-28T21:54Z"
+        },
+        {
+          "outlet": "Gothamist",
+          "url": "https://gothamist.com/news/100th-macys-thanksgiving-day-parade-steps-off-in-manhattan-after-postponement",
+          "published": "2026-11-28T15:52Z"
+        }
+      ],
+      "first_seen": "2026-11-28T22:36Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:thanksgiving,parade"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [
+          "outlets:2"
+        ],
+        "actionable": [
+          "date:thanksgiving day",
+          "place:macy's thanksgiving day parade"
+        ]
+      },
+      "matched_terms": [
+        "thanksgiving",
+        "parade",
+        "new"
+      ],
+      "score": 10,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
