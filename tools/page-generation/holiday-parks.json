@@ -92,8 +92,8 @@
       "end_on": "2027-01-03",
       "dates": "Select dates, Nov 13 to Jan 3",
       "admission": "included",
-      "ticket_each": 57,
-      "price_note": "Family 4-Pack, $57 a person, with free parking for one car. Tax and fees extra.",
+      "ticket_each": 50,
+      "price_note": "Family 4-Pack, $50 a person, with free parking for one car. Plus a $4.95 fee per pack and tax. The page also shows $99.95; it doesn't say what that price is for.",
       "kids": [
         "Santa and his 9 reindeer at the airfield",
         "TREEville candy-themed tree walk with treat stops",
@@ -103,8 +103,9 @@
       "watch": "Cold, wind and snow can close rides. If most major rides close for over 60 minutes, you can ask for a free return voucher.",
       "source_label": "Hersheypark Christmas Candylane page",
       "source_url": "https://www.hersheypark.com/plan-your-visit/christmas-candylane",
-      "observed_on": "2026-11-03",
-      "table_note": "parking included"
+      "observed_on": "2026-11-28",
+      "table_note": "parking included",
+      "date_note": "The Nov 13 start is from our Nov 3 read; the page now says through Jan 3."
     },
     {
       "id": "seaworld-orlando",

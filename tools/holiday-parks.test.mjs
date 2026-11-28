@@ -11,7 +11,7 @@ test("season records validate and family figures are the published price times 4
   assert.deepEqual(validateHolidayParks(data, today), []);
   const byId = Object.fromEntries(data.parks.map((p) => [p.id, familyCost(p)]));
   assert.equal(byId["busch-gardens-williamsburg"], 128);
-  assert.equal(byId["hersheypark"], 228);
+  assert.equal(byId["hersheypark"], 200);
   assert.equal(byId["legoland-florida"], 276);
   assert.equal(byId["six-flags-great-adventure"], 196);
   assert.equal(byId["silver-dollar-city"], 316);
@@ -43,7 +43,7 @@ test("a price past the age limit is replaced by check live, never shown as curre
   const williamsburg = data.parks.find((p) => p.id === "busch-gardens-williamsburg");
   assert.equal(priceIsFresh(williamsburg, "2026-12-03"), true);
   assert.equal(priceIsFresh(williamsburg, "2026-12-04"), false);
-  const html = holidayParksPage(data, "2026-12-27");
+  const html = holidayParksPage(data, "2026-12-29"); // newest price read Nov 28 (Hersheypark)
   assert.doesNotMatch(html, /≈ \$/);
   assert.match(html, /Check live/);
   assert.doesNotMatch(html, /Ticket Costs for a Family of 4|lowest price first|lowest published price/);
@@ -75,7 +75,7 @@ test("SeaWorld San Antonio sale price (read Nov 22, no end stated) shows to Nov 
   assert.equal(priceIsFresh(sa, "2026-11-30"), false);
   assert.match(holidayParksPage(data, "2026-11-29"), /about \$150/);
   const after = holidayParksPage(data, "2026-11-30");
-  assert.doesNotMatch(after, /about \$150|≈ \$200/);
+  assert.doesNotMatch(after, /about \$150|#seaworld-san-antonio[^\n]*≈ \$200/); // Hersheypark is also ≈ $200 (Nov 28)
   assert.match(after, /Nov 12 to Jan 4 is from our Nov 3 read/);
 });
 
