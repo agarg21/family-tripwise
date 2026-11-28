@@ -2533,7 +2533,7 @@
       ],
       "price_heading": "Lesson and ticket prices",
       "price_meta": "lesson and ticket prices",
-      "price_basis": "Lesson prices are Copper's full-day youth group lesson table and include tax; the page doesn't say \"per child\". Ages 3 to 5 include a lift ticket, lunch and snacks; ages 6 to 17 include lunch and snacks, with the lift ticket extra. No season year is printed beside the lesson dates. The Thursday ticket was read Nov 28, 2026 (Copper says ticket prices include all tax and surcharge; no ages stated); the rest Nov 17, 2026.",
+      "price_basis": "Lesson prices are Copper's full-day youth group table and include tax; it doesn't say \"per child\". Ages 3 to 5 include a lift ticket, lunch and snacks; 6 to 17 lunch and snacks only. Ticket prices include tax and surcharge, Copper says.",
       "prices": [
         {
           "label": "Kids' group lesson, full day, booked 7+ days ahead",
@@ -2551,7 +2551,7 @@
           "source": "first-timers"
         },
         {
-          "label": "Play Forever Thursdays day ticket (one person, select Thursdays Jan 7 to Apr 8, online ahead only; read Nov 28)",
+          "label": "Play Forever Thursdays day ticket (one person, select Thursdays Jan 7 to Apr 8, online ahead only; ages not stated; read Nov 28)",
           "value": "$99",
           "source": "tickets"
         },
