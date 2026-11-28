@@ -2517,7 +2517,7 @@
         },
         {
           "label": "Lift tickets",
-          "text": "Copper's ticket page shows no day-ticket price. Kids 4 and under ski free; buy at least 1 day ahead for the online price. Tickets are non-refundable.",
+          "text": "Copper's ticket page shows no standard day-ticket price, only its Play Forever Thursdays ticket (price below; read Nov 28). Kids 4 and under ski free; buy at least 1 day ahead for the online price. Tickets are non-refundable.",
           "source": "tickets"
         },
         {
@@ -2527,13 +2527,13 @@
         },
         {
           "label": "Tubing",
-          "text": "The tubing hill in East Village is \"closed until conditions allow opening for Winter 26/27\" (Nov 17). 1-hour sessions, booked online ahead; riders must be 36 inches tall, one per tube.",
+          "text": "The tubing hill in East Village is \"closed until conditions allow opening for Winter 26/27\" (read Nov 28); sessions later in the winter can be booked online now. 1-hour sessions, booked online ahead; riders must be 36 inches tall, one per tube.",
           "source": "tubing"
         }
       ],
-      "price_heading": "Lesson and learning-area prices",
-      "price_meta": "lesson and learning-area prices",
-      "price_basis": "Lesson prices are Copper's full-day youth group lesson table and include tax; the page doesn't say \"per child\". Ages 3 to 5 include a lift ticket, lunch and snacks; ages 6 to 17 include lunch and snacks, with the lift ticket extra. No season year is printed beside the lesson dates. Read Nov 17, 2026.",
+      "price_heading": "Lesson and ticket prices",
+      "price_meta": "lesson and ticket prices",
+      "price_basis": "Lesson prices are Copper's full-day youth group lesson table and include tax; the page doesn't say \"per child\". Ages 3 to 5 include a lift ticket, lunch and snacks; ages 6 to 17 include lunch and snacks, with the lift ticket extra. No season year is printed beside the lesson dates. The Thursday ticket was read Nov 28, 2026 (Copper says ticket prices include all tax and surcharge; no ages stated); the rest Nov 17, 2026.",
       "prices": [
         {
           "label": "Kids' group lesson, full day, booked 7+ days ahead",
@@ -2551,6 +2551,11 @@
           "source": "first-timers"
         },
         {
+          "label": "Play Forever Thursdays day ticket (one person, select Thursdays Jan 7 to Apr 8, online ahead only; read Nov 28)",
+          "value": "$99",
+          "source": "tickets"
+        },
+        {
           "label": "Green Acres learning area ticket (that area only)",
           "value": "$55 (unit not stated)",
           "source": "tickets"
@@ -2561,7 +2566,7 @@
           "source": "getting-here"
         }
       ],
-      "unpriced": "Copper's pages we read show lesson prices but no day lift ticket price for adults or kids 5 and up, so we can't sum a family-of-4 day; check live.",
+      "unpriced": "Copper's pages we read show lesson prices and a Thursday-only ticket but no standard day lift ticket price for adults or kids 5 and up, so we can't sum a family-of-4 day; check live.",
       "getting_heading": "Getting there from Denver",
       "getting_there": [
         "Car: from Denver or Denver's airport (Peña Boulevard), I-70 west to exit 195. Copper posts no miles or drive time; it points to GOI70.com for I-70 travel forecasts.",
@@ -2598,7 +2603,8 @@
         },
         "tickets": {
           "label": "Copper lift tickets",
-          "url": "https://www.coppercolorado.com/tickets-passes/lift-tickets/tickets/"
+          "url": "https://www.coppercolorado.com/tickets-passes/lift-tickets/tickets/",
+          "read": "2026-11-28"
         },
         "childcare": {
           "label": "Copper Mountain Sprouts Academy",
@@ -2606,7 +2612,8 @@
         },
         "tubing": {
           "label": "Copper tubing hill",
-          "url": "https://www.coppercolorado.com/events-activities/winter-activities/tubing-hill/"
+          "url": "https://www.coppercolorado.com/events-activities/winter-activities/tubing-hill/",
+          "read": "2026-11-28"
         },
         "parking": {
           "label": "Copper parking",
@@ -3737,7 +3744,7 @@
       "hero_place": "Timberline's Bruno's chairlift in an earlier winter (photo date not stated): not today's conditions.",
       "cam_page": "https://timberlinelodge.com/webcams/",
       "status_page": "https://timberlinelodge.com/conditions/",
-      "status_note": "Timberline's conditions page (updated Nov 24) showed all 11 lifts \u201cWaiting for Snow\u201d and closed; it plans to open once there is enough snow. No opening date posted",
+      "status_note": "Timberline's conditions page (updated Nov 24) showed all 11 lifts “Waiting for Snow” and closed; it plans to open once there is enough snow. No opening date posted",
       "status_read": "2026-11-25",
       "status_not_open": true,
       "cams_note": "The 6 Timberline cam views our reader uses, by the names in our cam feed",
@@ -4999,12 +5006,12 @@
         },
         {
           "label": "Snow tubing big hill, 42 in. and up, online, per time block (read Nov 23)",
-          "value": "$25 Thu, $40 Fri, $35 Sat to 5:30\u00a0p.m., $40 Sat evening (light show), $35 Sun",
+          "value": "$25 Thu, $40 Fri, $35 Sat to 5:30 p.m., $40 Sat evening (light show), $35 Sun",
           "source": "tubing"
         },
         {
           "label": "Li'l Tubers, under 42 in., at the park (read Nov 23)",
-          "value": "$15 for 2\u00a0hours",
+          "value": "$15 for 2 hours",
           "source": "tubing"
         }
       ],
@@ -5017,7 +5024,7 @@
       ],
       "backup": [
         "Snow tubing: Holiday Valley Tubing Company, about 4 miles away. Opens Fri, Dec 18 (weather permitting), so no tubing backup before then.",
-        "Tubing hours: Thu-\u2060Fri 4:30-\u20609\u00a0p.m., Sat 10\u00a0a.m.-9\u00a0p.m., Sun 10\u00a0a.m.-6\u00a0p.m.; extra days Dec\u00a025-\u2060Jan\u00a03, Jan\u00a018 and Feb\u00a015-\u206018.",
+        "Tubing hours: Thu-⁠Fri 4:30-⁠9 p.m., Sat 10 a.m.-9 p.m., Sun 10 a.m.-6 p.m.; extra days Dec 25-⁠Jan 3, Jan 18 and Feb 15-⁠18.",
         "Tubing tickets: big hill 42 in. and up, online (on sale in December); Li'l Tubers, under 42 in., buy at the park.",
         "Weather: no childcare refunds for weather; tubing refunds only if the park closes. The lift ticket page doesn't state a weather policy, so ask before you buy."
       ],
