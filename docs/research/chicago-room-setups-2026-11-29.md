@@ -32,3 +32,19 @@ Zachary (bed setup + sleeps, exact words); 2) price request for the new titles (
 Residence Inn Loop) for the Jan 22-23 weekend via ops/research-requests/; the 10 G18 titles already have Nov 21 receipts
 (G18 refresh due from Nov 28); 3) chicago-room-setups.json (lead with suites, kitchens, 2-bedroom; no bunk section), hero
 photo, page build, 3 reviews.
+
+## Booking-site reads (2026-11-29 ~06:15Z, Suiteness listings, one fetch each)
+
+Third-party booking listings, not official pages. Exact words from each listing's room fields; "not stated" = absent.
+
+| Hotel | Listing (Suiteness) | Exact words | Conflicts / gaps |
+|---|---|---|---|
+| Embassy Suites Chicago Downtown Magnificent Mile | /embassy-suites-by-hilton-chicago-downtown-magnificent-mile/2-doubles-2-room-suite-high-floor-cityview | "2 Doubles 2 Room Suite High Floor Cityview"; "2 fulls, 1 sofa bed"; "Sleeps 6"; "475 ft²"; "2 bedrooms"; "1 baths"; "Free cribs/infant beds"; hotel-wide "complimentary made-to-order breakfast" | "2 bedrooms" vs official "two-room suites ... separate living room" (one bedroom + living room); door not stated; kitchen not stated for this suite |
+| Homewood Suites Chicago-Downtown (40 E Grand) | /homewood-suites-by-hilton-chicago-downtown/2-queen-bed-1-bedroom-suite-non-smoking | "2 Queen Bed 1 Bedroom Suite Non-smoking"; "2 queens, 1 sofa bed"; "Sleeps 6"; "531 ft²"; "1 bedroom"; "1 baths"; "Full kitchen"; "Dishwasher" | official "Cribs: Not available"; door not stated |
+| Homewood Suites Chicago Downtown South Loop | /homewood-suites-by-hilton-chicago-downtown-south-loop/one-bedroom-queen-suite-with-two-queen-beds-non-smoking-bdc/amp | "One-Bedroom Queen Suite with Two Queen Beds - Non-Smoking"; "Sleeps 6"; "499 ft²"; "1 bedroom"; "1 baths"; "Kitchen"; "Microwave"; "Dishwasher" | bed field "2 kings" conflicts with the room name; sofa bed not stated |
+| Residence Inn Chicago Downtown/Loop | /residence-inn-chicago-downtown-loop/suite-2-bedrooms | "Suite, 2 Bedrooms"; "2 fulls"; "Sleeps 5"; "900 ft²"; "2 bedrooms"; "1 baths"; "Dishwasher"; "Dining table"; "Free cribs/infant beds" | meta "1 King Bed" conflicts with "2 fulls"; sofa bed not stated |
+| Residence Inn Chicago Downtown/River North | /residence-inn-by-marriott-chicago-downtown-river-north/suite-2-bedrooms | "Suite, 2 Bedrooms"; "2 fulls"; "Sleeps 6"; "844 ft²"; "2 bedrooms"; "1 baths"; "Cookware, dishware, and utensils"; "Dishwasher"; "Free cribs/infant beds" | meta "2 Double Beds" (same thing); sofa bed not stated; 6 on 2 doubles implies a sofa not listed |
+| Hotel Zachary | /hotel-zachary-chicago-a-tribute-portfolio-hotel/suite-1-king-bed-view | "Suite, 1 Bedroom, Balcony"; "1 full"; "Sleeps 4"; "1 bedroom"; "1 baths"; hotel-wide "Breakfast available (surcharge)" | size shows "0 ft²" (not stated); URL slug says king, bed field "1 full"; sofa not stated |
+
+Not found this run: Homewood Suites Downtown/Magnificent Mile (152 E Huron) listing; it keeps only the official "suites with kitchens"
++ "Free hot breakfast". Count with a sourced room fact: 13 (D60 bar 10+).
