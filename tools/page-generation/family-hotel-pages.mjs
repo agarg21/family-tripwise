@@ -1114,6 +1114,7 @@ ${city.glance(hotels, [
           </ul>
         </div>
         <p class="lv-answer-note"><strong>The catch:</strong> taxes, resort fees and parking can sit on top. Winter visit: confirm which pools are open.</p>
+        <p class="lv-answer-note">Need 2 bedrooms, a full kitchen or bunk beds? <a href="./las-vegas-family-hotel-rooms.html">Compare Las Vegas hotel rooms by setup</a>.</p>
       </section>
       <section id="las-vegas-trip-picks" class="container lv-more-picks" aria-label="More ways to choose">
         <div class="detail-card-grid hotel-card-grid tap-card-list">

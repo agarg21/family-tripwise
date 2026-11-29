@@ -34,3 +34,5 @@ workflow commits them, plus the Nov 22 g18-lv receipts for Tahiti, Grand Chateau
 las-vegas-room-setups.json (lead with 2-bedroom units and kitchens; bunk section = Westgate only, so say so; Strip
 vs off-Strip area per hotel; "families, not groups": party fixed 2+2), licence-safe hero from hero-photos.mjs, add to
 ROOM_SETUP_FILES, build, 3 reviews. Do not re-fetch these pages before Dec 6 (weekly limit); use this table.
+
+Added 2026-11-29 ~22:20Z (one fetch): Homewood Suites Las Vegas City Center, hilton.com /lasdmhw-homewood-suites-las-vegas-city-center/hotel-location/: "4625 Dean Martin Drive, Las Vegas, Nevada, 89103, USA"; nearby "Las Vegas Strip" "0.50 miles". Built: tools/page-generation/las-vegas-room-setups.json (11 hotels); area labels from public addresses.

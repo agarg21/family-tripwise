@@ -1,0 +1,483 @@
+{
+ "path": "where-to-stay/las-vegas-family-hotel-rooms.html",
+ "page": {
+  "city": "Las Vegas",
+  "short": "Las Vegas",
+  "title": "Las Vegas Family Hotel Rooms: 2 Bedrooms, Kitchens & Bunks",
+  "description": "{n} Las Vegas hotels by room type for families: 2-bedroom suites and villas, kitchens, separate bedrooms, a bunk suite, two queens and free breakfast, with sources.",
+  "schema_name": "Las Vegas family hotel rooms by setup",
+  "eyebrow": "Las Vegas · family hotel rooms",
+  "h1": "Las Vegas hotel rooms that fit a family",
+  "lead": "{n} hotels on and off the Strip sorted by the room you need: 2 bedrooms, a kitchen, a separate bedroom, bunk beds, two queens or free breakfast.",
+  "catch": "most family-size units on this page are off the Strip, and some hotels add a daily resort or parking fee that Google's price may leave out. Ask for the full total.",
+  "hero": {
+   "src": "../images/las-vegas-strip-from-strat-2025.webp",
+   "width": 1600,
+   "height": 733,
+   "alt": "The Las Vegas Strip from high above, looking south: hotel towers in front, then the airport runways and mountains under a clear sky.",
+   "caption": "The Las Vegas Strip looking south from The STRAT tower, October 2025. Photo:",
+   "artist": "Robert Conforti for the David Aughinbaugh II Photo Collection",
+   "artist_url": "https://david.aughinbaugh.com",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Las_Vegas_Strip_Skyline_Panoramic_View_The_STRAT_Hotel_Observation_Deck.jpg",
+   "source_label": "Wikimedia Commons",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "license_label": "CC BY 4.0",
+   "note": "Resized and cropped; not a photo of a room."
+  },
+  "related": [
+   [
+    "./las-vegas-family-hotels.html",
+    "Las Vegas family hotels compared"
+   ],
+   [
+    "./las-vegas-with-kids.html",
+    "Where to stay in Las Vegas with kids"
+   ],
+   [
+    "../things-to-do/las-vegas-with-kids.html",
+    "Things to do in Las Vegas with kids"
+   ]
+  ],
+  "price_receipts": [
+   "dataforseo-g18-lv-a-2026-11-22.json",
+   "dataforseo-g18-lv-b-2026-11-22.json",
+   "dataforseo-g18-lv-c-2026-11-22.json",
+   "dataforseo-g18-lv-d-2026-11-22.json",
+   "dataforseo-g18-lv-e-2026-11-22.json",
+   "dataforseo-g18-lv-f-2026-11-22.json",
+   "dataforseo-g18-lv-g-2026-11-22.json",
+   "dataforseo-g18-lv-h-2026-11-22.json",
+   "dataforseo-g18-lv-retry-2026-11-22.json",
+   "dataforseo-las-vegas-room-setups-prices-a-2026-11-29.json",
+   "dataforseo-las-vegas-room-setups-prices-b-2026-11-29.json"
+  ]
+ },
+ "read_on": "2026-11-29",
+ "party": {
+  "adults": 2,
+  "child_ages": [
+   5,
+   8
+  ]
+ },
+ "weekend": {
+  "fri": "2027-01-22",
+  "sat": "2027-01-23",
+  "label": "Fri–Sun, Jan 22–24, 2027"
+ },
+ "setups": {
+  "two-bedroom": {
+   "title": "2-bedroom suites and villas",
+   "short": "2 bedrooms"
+  },
+  "kitchen": {
+   "title": "Kitchen or kitchenette",
+   "short": "Kitchen"
+  },
+  "suite": {
+   "title": "Suites with a separate bedroom",
+   "short": "Separate bedroom"
+  },
+  "bunk": {
+   "title": "Bunk beds",
+   "short": "Bunk beds"
+  },
+  "sleeps5": {
+   "title": "Rooms for 5 or more",
+   "short": "Sleeps 5+"
+  },
+  "two-queens": {
+   "title": "Two queen beds",
+   "short": "2 queens"
+  },
+  "breakfast": {
+   "title": "Free breakfast",
+   "short": "Free breakfast"
+  }
+ },
+ "hotels": [
+  {
+   "size": "700 sq ft (hotel)",
+   "door": "Not stated",
+   "bathrooms": "2 (hotel)",
+   "kitchen": "Kitchen pantry with microwave, mini fridge and coffee maker; no full kitchen stated (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "8 (hotel; the same page also says up to ten)",
+   "id": "westgate",
+   "name": "Westgate Las Vegas Resort & Casino",
+   "area": "Off-Strip, next to the Convention Center",
+   "price_title": "Westgate Las Vegas Resort & Casino",
+   "setups": [
+    "bunk",
+    "sleeps5"
+   ],
+   "room": "Family Suite",
+   "beds": "1 king plus \"a fun bunk bed set with three beds\" (hotel)",
+   "catch": "Google's price is the cheapest room for 4, likely not this suite. The suite page does not state a resort fee; ask.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's Family Suite page",
+    "url": "https://www.westgateresorts.com/hotels/nevada/las-vegas/westgate-las-vegas-resort-casino/accommodations/family-suite/"
+   },
+   "notes": {
+    "bunk": "Family Suite: king + a 3-bed bunk set, 700 sq ft, 2 bathrooms",
+    "sleeps5": "Family Suite sleeps 8 (hotel)"
+   }
+  },
+  {
+   "size": "Not stated",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "Not stated",
+   "breakfast": "\"Free hot breakfast\" (hotel)",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "Not stated",
+   "id": "homewood-city-center",
+   "name": "Homewood Suites by Hilton Las Vegas City Center",
+   "area": "West of the Strip, Dean Martin Drive (\"0.50 miles\" from the Strip, hotel)",
+   "price_title": "Homewood Suites by Hilton Las Vegas City Center",
+   "setups": [
+    "breakfast"
+   ],
+   "room": "Suite (types not listed in the text we read)",
+   "beds": "Not stated",
+   "catch": "Only breakfast is confirmed in the rooms page text; ask about the kitchen and beds. Saturday cost about twice Friday.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.hilton.com/en/hotels/lasdmhw-homewood-suites-las-vegas-city-center/rooms/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's location page",
+    "url": "https://www.hilton.com/en/hotels/lasdmhw-homewood-suites-las-vegas-city-center/hotel-location/"
+   },
+   "notes": {
+    "breakfast": "\"Free hot breakfast\""
+   }
+  },
+  {
+   "size": "Not stated",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "Full kitchens in studios and two-bedroom suites (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "Not stated",
+   "id": "residence-inn-convention",
+   "name": "Residence Inn Las Vegas Convention Center",
+   "area": "Off-Strip, near the Convention Center",
+   "price_title": "Residence Inn by Marriott Las Vegas Convention Center",
+   "setups": [
+    "two-bedroom",
+    "kitchen"
+   ],
+   "room": "Two-bedroom suite",
+   "beds": "Not stated",
+   "catch": "\"This property has no elevator access to rooms located on the second floor.\" With a stroller, ask for the ground floor.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.marriott.com/en-us/hotels/lasnv-residence-inn-las-vegas-convention-center/rooms/"
+   },
+   "notes": {
+    "two-bedroom": "Two-bedroom suites; no elevator to the 2nd floor",
+    "kitchen": "Full kitchens"
+   }
+  },
+  {
+   "size": "1,030 sq ft (hotel)",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "\"Equipped kitchen\" and full-size washer and dryer (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "Up to 6 (hotel)",
+   "id": "desert-club",
+   "name": "Holiday Inn Club Vacations Desert Club Resort",
+   "area": "East of the Strip, Koval Lane",
+   "price_title": "Holiday Inn Club Vacations at Desert Club Resort",
+   "setups": [
+    "two-bedroom",
+    "kitchen",
+    "sleeps5"
+   ],
+   "room": "2 Bedroom Villa",
+   "beds": "Not stated",
+   "catch": "The villa page lists no beds or bathrooms. Ask for bed types before you book.",
+   "source": {
+    "kind": "official",
+    "label": "Resort's 2 Bedroom Villa page",
+    "url": "https://www.holidayinnclub.com/explore-resorts/desert-club/accommodations/two-bedroom-lockoff"
+   },
+   "notes": {
+    "two-bedroom": "2 Bedroom Villa, 1,030 sq ft, washer and dryer",
+    "kitchen": "\"Equipped kitchen\"",
+    "sleeps5": "2 Bedroom Villa sleeps up to 6"
+   }
+  },
+  {
+   "size": "Not stated",
+   "door": "\"Separate living area and dining table\" (hotel); no door stated",
+   "bathrooms": "Not stated",
+   "kitchen": "\"Fully equipped kitchen\" (hotel)",
+   "breakfast": "\"Breakfast is free with your stay\" (hotel)",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "Not stated",
+   "id": "staybridge-stadium",
+   "name": "Staybridge Suites Las Vegas - Stadium District",
+   "area": "Stadium District, west of the Strip",
+   "price_title": "Staybridge Suites Las Vegas - Stadium District by IHG",
+   "setups": [
+    "kitchen",
+    "two-queens",
+    "breakfast"
+   ],
+   "room": "Two queen bed guest room",
+   "beds": "2 queens (hotel), not guaranteed",
+   "catch": "\"Room type assigned at check in based on availability\", so two queens is not promised. Self-parking is $20 a day (hotel).",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's main page",
+    "url": "https://www.ihg.com/staybridge/hotels/us/en/las-vegas/lasru/hoteldetail"
+   },
+   "notes": {
+    "kitchen": "\"Fully equipped kitchen\"",
+    "two-queens": "Two queens; room type set at check-in",
+    "breakfast": "Free breakfast; parking $20/day"
+   }
+  },
+  {
+   "size": "Not stated",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "Not stated",
+   "breakfast": "\"Free made-to-order breakfast\" (hotel)",
+   "connecting": "\"Confirmed Connecting rooms: Available\" (hotel)",
+   "crib": "\"Cribs: Not available.\" (hotel)",
+   "sleeps": "Not stated",
+   "id": "embassy-suites",
+   "name": "Embassy Suites by Hilton Las Vegas",
+   "area": "East of the Strip",
+   "price_title": "Embassy Suites by Hilton Las Vegas",
+   "setups": [
+    "breakfast"
+   ],
+   "room": "Suite (layouts not read)",
+   "beds": "Not stated",
+   "catch": "\"Cribs: Not available\", so bring a travel crib for a baby. Self-parking is $34.99 a day (hotel).",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's info page",
+    "url": "https://www.hilton.com/en/hotels/laseses-embassy-suites-las-vegas/hotel-info/"
+   },
+   "notes": {
+    "breakfast": "Made-to-order breakfast; no cribs"
+   }
+  },
+  {
+   "size": "Not stated",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "Full kitchens and washer/dryers in \"select\" villas; smaller rooms have a kitchenette (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "Not stated",
+   "id": "marriott-grand-chateau",
+   "name": "Marriott's Grand Chateau",
+   "area": "Off-Strip, Harmon Avenue east of the Strip",
+   "price_title": "Marriott's Grand Chateau",
+   "setups": [
+    "two-bedroom",
+    "kitchen"
+   ],
+   "room": "Two- or three-bedroom villa",
+   "beds": "Not stated",
+   "catch": "Only \"select\" villas have a full kitchen, and the page gives no beds or guest limit per villa. It says \"No Resort Fees.\"",
+   "source": {
+    "kind": "official",
+    "label": "Resort's rooms page",
+    "url": "https://www.marriott.com/en-us/hotels/lasvg-marriotts-grand-chateau/rooms/"
+   },
+   "notes": {
+    "two-bedroom": "Two- and three-bedroom villas; no resort fees",
+    "kitchen": "Full kitchen in select villas"
+   }
+  },
+  {
+   "size": "1,100 sq ft (hotel)",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "Not stated",
+   "breakfast": "Not stated",
+   "connecting": "Connecting rooms offered (hotel)",
+   "crib": "Cribs and rollaways (hotel); rollaways cost extra",
+   "sleeps": "\"3 adults or 2 adults and 2 children\" (hotel)",
+   "id": "four-seasons",
+   "name": "Four Seasons Hotel Las Vegas",
+   "area": "South Strip, in the Mandalay Bay complex",
+   "price_title": "Four Seasons Hotel Las Vegas",
+   "setups": [
+    "suite",
+    "two-queens"
+   ],
+   "room": "One-Bedroom Suite",
+   "beds": "1 king and a sofa bed, or a rollaway and a crib (hotel)",
+   "catch": "By far the priciest here. Sleeps 4 only as 2 adults + 2 children; rollaways cost extra (amount not stated).",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's accommodations page",
+    "url": "https://www.fourseasons.com/lasvegas/accommodations/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's family page",
+    "url": "https://www.fourseasons.com/lasvegas/services-and-amenities/family/"
+   },
+   "notes": {
+    "suite": "One-Bedroom Suite, 1,100 sq ft, king + sofa bed",
+    "two-queens": "Stadium View One-Bedroom: \"One king bed or two queen beds\""
+   }
+  },
+  {
+   "size": "1,551 sq ft (hotel)",
+   "door": "\"two private bedrooms\" (hotel)",
+   "bathrooms": "2 (hotel)",
+   "kitchen": "Full-size kitchen and a kitchenette (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "Up to 8 (hotel)",
+   "id": "tahiti-village",
+   "name": "Tahiti Village Resort",
+   "area": "South of the Strip, Las Vegas Blvd South",
+   "price_title": "Tahiti Village",
+   "setups": [
+    "two-bedroom",
+    "kitchen",
+    "suite",
+    "sleeps5"
+   ],
+   "room": "Royal Tahitian 2 Bedroom Suite",
+   "beds": "A king in each bedroom, plus sleeper sofas in both living areas (hotel)",
+   "catch": "Google showed no price for 4 on Jan 22–23; check live. The room pages do not state a resort fee; ask.",
+   "source": {
+    "kind": "official",
+    "label": "Resort's 2-bedroom suite page",
+    "url": "https://tahitivillage.com/rooms/royal-tahitian/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Resort's 1-bedroom suite page",
+    "url": "https://tahitivillage.com/rooms/bora-bora/"
+   },
+   "notes": {
+    "two-bedroom": "2 bedrooms, 2 kings, 2 bathrooms, 1,551 sq ft",
+    "kitchen": "Full-size kitchen (both suites)",
+    "suite": "Bora Bora 1-bedroom: king + sofa bed, up to 4, 971 sq ft",
+    "sleeps5": "2-bedroom suite sleeps up to 8"
+   }
+  },
+  {
+   "size": "Not stated",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "Full kitchen (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "Not stated",
+   "id": "residence-inn-hughes",
+   "name": "Residence Inn Las Vegas Hughes Center",
+   "area": "East of the Strip, Hughes Center",
+   "price_title": "Residence Inn by Marriott Las Vegas Hughes Center",
+   "setups": [
+    "two-bedroom",
+    "kitchen",
+    "suite",
+    "two-queens"
+   ],
+   "room": "Two-bedroom suite",
+   "beds": "Not stated per suite; the page names \"a roomy double queen suite\"",
+   "catch": "Google showed no price for 4 on Jan 22–23; check live. The rooms page gives no beds or guest limit for the two-bedroom suite.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.marriott.com/en-us/hotels/lashh-residence-inn-las-vegas-hughes-center/rooms/"
+   },
+   "notes": {
+    "two-bedroom": "Two-bedroom suites",
+    "kitchen": "Full kitchen",
+    "suite": "One-bedroom suites",
+    "two-queens": "\"a roomy double queen suite\""
+   }
+  },
+  {
+   "size": "767–875 sq ft (Deluxe, resort)",
+   "door": "Not stated",
+   "bathrooms": "1 (1 Bedroom Suite, resort)",
+   "kitchen": "Full in the Deluxe; \"Varies\" in the 1 Bedroom Suite (resort)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "4 (resort)",
+   "id": "club-wyndham-grand-desert",
+   "name": "Club Wyndham Grand Desert",
+   "area": "Off-Strip, Harmon Avenue east of the Strip",
+   "price_title": "Club Wyndham Grand Desert",
+   "setups": [
+    "suite",
+    "kitchen"
+   ],
+   "room": "1 Bedroom Suite or Deluxe",
+   "beds": "King bed and queen sleeper sofa (1 Bedroom Suite, resort)",
+   "catch": "A \"$250 security deposit\" is requested at check-in (resort). Google showed no price for 4; check live.",
+   "source": {
+    "kind": "official",
+    "label": "Resort's page",
+    "url": "https://clubwyndham.wyndhamdestinations.com/us/en/resorts/wyndham-hotels-resorts/united-states-of-america/nevada/las-vegas/club-wyndham-grand-desert"
+   },
+   "notes": {
+    "suite": "1 Bedroom: king + queen sofa, 4 guests max",
+    "kitchen": "Full kitchen in the 1 Bedroom Deluxe"
+   }
+  }
+ ],
+ "sections": {
+  "two-bedroom": {
+   "intro": "Two bedrooms let kids sleep early while parents stay up. In Las Vegas these are mostly off-Strip vacation-club villas and extended-stay suites.",
+   "check": "Count the beds, not just the bedrooms: some list a sofa bed as a bed. Ask how many bathrooms."
+  },
+  "kitchen": {
+   "intro": "A kitchen saves on breakfasts and snacks for a family of 4, and helps with early dinners.",
+   "check": "\"Kitchenette\" can mean just a fridge, microwave and sink. Look for a stovetop if you plan to cook."
+  },
+  "suite": {
+   "intro": "A separate bedroom lets kids nap or sleep while parents stay up. Some \"suites\" are one big room.",
+   "check": "Ask whether there is a real door. A partition or curtain blocks less light and noise."
+  },
+  "bunk": {
+   "intro": "Only one hotel we read lists bunk beds: Westgate's Family Suite. Bunks give each child a bed without a second room.",
+   "check": "Ask the age or height limit for the top bunk and whether there is a rail."
+  },
+  "sleeps5": {
+   "intro": "These list 5 or more guests, usually counting a sofa bed.",
+   "check": "Book for everyone, kids included, and ask whether the sofa bed is counted."
+  },
+  "two-queens": {
+   "intro": "Two queens fit two parents and two kids in one room or one bedroom.",
+   "check": "Look for the word \"queen\" on the booking page; a double is narrower."
+  },
+  "breakfast": {
+   "intro": "Free breakfast can save a family of 4 a real amount each morning.",
+   "check": "Check it is included in your rate and what time it opens."
+  }
+ }
+}

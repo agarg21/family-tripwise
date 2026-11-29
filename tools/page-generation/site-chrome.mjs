@@ -43,6 +43,7 @@ export const destinations = [
       ["things-to-do/las-vegas-with-teens.html", "Las Vegas with teens"],
       ["where-to-stay/las-vegas-with-kids.html", "Where to stay (areas)"],
       ["where-to-stay/las-vegas-family-hotels.html", "Family hotels"],
+      ["where-to-stay/las-vegas-family-hotel-rooms.html", "Hotel rooms by setup"],
       ["family-itinerary/las-vegas-with-kids.html", "Family itinerary"],
       ["ski/skiing-near-las-vegas-with-kids.html", "Skiing near Las Vegas with kids"]
     ]
