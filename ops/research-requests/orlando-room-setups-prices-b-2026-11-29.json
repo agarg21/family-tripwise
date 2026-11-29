@@ -1,0 +1,110 @@
+{
+  "action": "G18",
+  "purpose": "Orlando room-setups page (G20, owner D60): family-of-4 Fri/Sat Jan 22-23, 2027 for hotels not in the G18 Orlando set",
+  "hotel_searches": [
+    {
+      "label": "orlr-hyatt-house-universal-jan22-1n",
+      "keyword": "Hyatt House Across from Universal Orlando Resort",
+      "location_coordinate": "28.4686,-81.4570",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Hyatt House"
+    },
+    {
+      "label": "orlr-hyatt-house-universal-jan23-1n",
+      "keyword": "Hyatt House Across from Universal Orlando Resort",
+      "location_coordinate": "28.4686,-81.4570",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Hyatt House"
+    },
+    {
+      "label": "orlr-cypress-harbour-jan22-1n",
+      "keyword": "Marriott's Cypress Harbour Villas",
+      "location_coordinate": "28.4005,-81.4560",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Cypress Harbour"
+    },
+    {
+      "label": "orlr-cypress-harbour-jan23-1n",
+      "keyword": "Marriott's Cypress Harbour Villas",
+      "location_coordinate": "28.4005,-81.4560",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Cypress Harbour"
+    },
+    {
+      "label": "orlr-drury-plaza-jan22-1n",
+      "keyword": "Drury Plaza Hotel Orlando - Disney Springs Area",
+      "location_coordinate": "28.3830,-81.5190",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Drury Plaza"
+    },
+    {
+      "label": "orlr-drury-plaza-jan23-1n",
+      "keyword": "Drury Plaza Hotel Orlando - Disney Springs Area",
+      "location_coordinate": "28.3830,-81.5190",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Drury Plaza"
+    },
+    {
+      "label": "orlr-embassy-lbv-south-jan22-1n",
+      "keyword": "Embassy Suites by Hilton Orlando Lake Buena Vista South",
+      "location_coordinate": "28.3330,-81.5370",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Embassy Suites"
+    },
+    {
+      "label": "orlr-embassy-lbv-south-jan23-1n",
+      "keyword": "Embassy Suites by Hilton Orlando Lake Buena Vista South",
+      "location_coordinate": "28.3330,-81.5370",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Embassy Suites"
+    }
+  ]
+}

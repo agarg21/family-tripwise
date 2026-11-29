@@ -1,0 +1,110 @@
+{
+  "action": "G18",
+  "purpose": "Orlando room-setups page (G20, owner D60): family-of-4 Fri/Sat Jan 22-23, 2027 for hotels not in the G18 Orlando set",
+  "hotel_searches": [
+    {
+      "label": "orlr-dockside-jan22-1n",
+      "keyword": "Universal Endless Summer Resort Dockside Inn and Suites",
+      "location_coordinate": "28.4631,-81.4655",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Dockside"
+    },
+    {
+      "label": "orlr-dockside-jan23-1n",
+      "keyword": "Universal Endless Summer Resort Dockside Inn and Suites",
+      "location_coordinate": "28.4631,-81.4655",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Dockside"
+    },
+    {
+      "label": "orlr-margaritaville-jan22-1n",
+      "keyword": "Margaritaville Resort Orlando",
+      "location_coordinate": "28.3365,-81.5968",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Margaritaville Resort Orlando"
+    },
+    {
+      "label": "orlr-margaritaville-jan23-1n",
+      "keyword": "Margaritaville Resort Orlando",
+      "location_coordinate": "28.3365,-81.5968",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Margaritaville Resort Orlando"
+    },
+    {
+      "label": "orlr-ri-seaworld-jan22-1n",
+      "keyword": "Residence Inn Orlando at SeaWorld",
+      "location_coordinate": "28.4075,-81.4580",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Residence Inn"
+    },
+    {
+      "label": "orlr-ri-seaworld-jan23-1n",
+      "keyword": "Residence Inn Orlando at SeaWorld",
+      "location_coordinate": "28.4075,-81.4580",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Residence Inn"
+    },
+    {
+      "label": "orlr-staybridge-lbv-jan22-1n",
+      "keyword": "Staybridge Suites Orlando Lake Buena Vista",
+      "location_coordinate": "28.3790,-81.5040",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Staybridge"
+    },
+    {
+      "label": "orlr-staybridge-lbv-jan23-1n",
+      "keyword": "Staybridge Suites Orlando Lake Buena Vista",
+      "location_coordinate": "28.3790,-81.5040",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Staybridge"
+    }
+  ]
+}
