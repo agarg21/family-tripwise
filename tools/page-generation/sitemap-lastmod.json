@@ -302,7 +302,7 @@
       "lastmod": "2026-11-29"
     },
     "where-to-stay/orlando-family-hotels.html": {
-      "sha256": "ba5466610c30ca033f8da4c573b1bbd088b8f8b185f66ca6cddf01a5cb503f91",
+      "sha256": "f9da8ad4354f522e075487e3957b5ee131285804d1ad3aa2d9d898476997fb21",
       "lastmod": "2026-11-29"
     },
     "things-to-do/orlando-with-kids.html": {
@@ -350,11 +350,15 @@
       "lastmod": "2026-11-29"
     },
     "where-to-stay/new-york-city-family-hotel-rooms.html": {
-      "sha256": "184def1dd464883c79830ea7cb551b570cb268a7beaa7557f78f2bdf78740d1f",
+      "sha256": "4bb3b761387d7ec22ca009512b207d744d90d83e3d8e9c9a61f8a0d95836c75e",
       "lastmod": "2026-11-29"
     },
     "where-to-stay/chicago-family-hotel-rooms.html": {
-      "sha256": "eee03f3daad387c69ee3a239a3b0518699c9ce9da45a7709f9bef178915ae960",
+      "sha256": "5c0f18cccc2058de0a9ed22fa9fc180f8b4272f273794ecd05a14238dc7c86e8",
+      "lastmod": "2026-11-29"
+    },
+    "where-to-stay/orlando-family-hotel-rooms.html": {
+      "sha256": "bf73d290d5a273eae34b7c186787c5ca5eb93806527a5fdf9f7cf5b056769d06",
       "lastmod": "2026-11-29"
     },
     "where-to-stay/san-antonio-family-hotels.html": {

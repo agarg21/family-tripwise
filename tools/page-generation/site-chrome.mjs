@@ -96,7 +96,8 @@ export const destinations = [
     name: "Orlando",
     guides: [
       ["things-to-do/orlando-with-kids.html", "Things to do with kids"],
-      ["where-to-stay/orlando-family-hotels.html", "Family suite hotels"]
+      ["where-to-stay/orlando-family-hotels.html", "Family suite hotels"],
+      ["where-to-stay/orlando-family-hotel-rooms.html", "Hotel rooms by setup"]
     ]
   },
   { name: "Washington, DC", short: "Washington DC", guides: [["where-to-stay/washington-dc-family-hotels.html", "Family hotels"], ["family-itinerary/washington-dc-with-kids.html", "Family itinerary"], ["ski/skiing-near-washington-dc-with-kids.html", "Skiing near DC with kids"]], similar: ["Boston", "New York City"] },
