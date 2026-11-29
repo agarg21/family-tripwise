@@ -1,0 +1,2602 @@
+[
+ {
+  "slug": "okemo",
+  "name": "Okemo",
+  "feed_key": "okemo",
+  "cam_page": "https://www.okemo.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": true,
+  "known": [
+   "https://www.okemo.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+   "https://www.okemo.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
+   "https://www.okemo.com/plan-your-trip/more-options/childcare.aspx",
+   "https://www.okemo.com/explore-the-resort/about-the-resort/getting-here.aspx",
+   "https://www.okemo.com/the-mountain/about-the-mountain/mountain-info.aspx",
+   "https://www.okemo.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+   "https://www.okemo.com/plan-your-trip/lift-access/tickets.aspx",
+   "https://www.okemo.com/policies?tc_1=5"
+  ],
+  "feed_cams": [
+   {
+    "name": "Snow Stake",
+    "role": "stake"
+   },
+   {
+    "name": "Summit",
+    "role": "summit"
+   },
+   {
+    "name": "Sugar House",
+    "role": "trail"
+   },
+   {
+    "name": "Roundhouse",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "mount-snow",
+  "name": "Mount Snow",
+  "feed_key": "mount-snow",
+  "cam_page": "https://www.mountsnow.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": true,
+  "known": [
+   "https://www.mountsnow.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+   "https://www.mountsnow.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
+   "https://www.mountsnow.com/explore-the-resort/during-your-stay/childcare.aspx",
+   "https://www.mountsnow.com/explore-the-resort/about-the-resort/getting-here.aspx",
+   "https://www.mountsnow.com/the-mountain/about-the-mountain/mountain-info.aspx",
+   "https://www.mountsnow.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+   "https://www.mountsnow.com/plan-your-trip/lift-access/lift-ticket-faqs.aspx",
+   "https://www.mountsnow.com/explore-the-resort/activities-and-events/winter-activities/snow-tubing.aspx"
+  ],
+  "feed_cams": [
+   {
+    "name": "Snow Stake",
+    "role": "stake"
+   },
+   {
+    "name": "Summit",
+    "role": "summit"
+   },
+   {
+    "name": "Somerset",
+    "role": "trail"
+   },
+   {
+    "name": "Carinthia",
+    "role": "trail"
+   },
+   {
+    "name": "Main Base Area",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "hunter-mountain",
+  "name": "Hunter Mountain",
+  "feed_key": "hunter",
+  "cam_page": "https://www.huntermtn.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": true,
+  "known": [
+   "https://www.huntermtn.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+   "https://www.huntermtn.com/plan-your-trip/ski-and-ride-lessons/first-timers",
+   "https://huntermtn.com/explore-the-resort/during-your-stay/childcare.aspx",
+   "https://www.huntermtn.com/explore-the-resort/about-the-resort/getting-here.aspx",
+   "https://www.huntermtn.com/the-mountain/about-the-mountain/mountain-info.aspx",
+   "https://www.huntermtn.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+   "https://www.huntermtn.com/plan-your-trip/lift-access/lift-ticket-faqs.aspx",
+   "https://www.huntermtn.com/"
+  ],
+  "feed_cams": [
+   {
+    "name": "Base Area",
+    "role": "base"
+   },
+   {
+    "name": "Midstation",
+    "role": "trail"
+   },
+   {
+    "name": "Hunter East",
+    "role": "trail"
+   },
+   {
+    "name": "Summit",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "windham",
+  "name": "Windham Mountain",
+  "feed_key": "windham",
+  "cam_page": "https://www.windhammountainclub.com/mountain-cam/",
+  "existing": true,
+  "known": [
+   "https://www.windhammountainclub.com/mountain-report/",
+   "https://www.windhammountainclub.com/kids-lessons/",
+   "https://www.windhammountainclub.com/getting-here/",
+   "https://www.windhammountainclub.com/mountain-cam/",
+   "https://www.windhammountainclub.com/lift-tickets/",
+   "https://www.windhammountainclub.com/faq/",
+   "https://www.windhammountainclub.com/tubing-park/"
+  ],
+  "feed_cams": [
+   {
+    "name": "Base",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "killington",
+  "name": "Killington",
+  "feed_key": "killington",
+  "cam_page": "https://killington.com/webcams",
+  "existing": true,
+  "known": [
+   "https://killington.com/hours",
+   "https://killington.com/lift-tickets",
+   "https://killington.com/snow-tubing",
+   "https://killington.com/child-care",
+   "https://killington.com/group-and-private-lessons",
+   "https://killington.com/transportation-parking-and-shuttles",
+   "https://killington.com/press-releases/killington-resort-begins-snowmaking-ahead-of-winter-202627",
+   "https://killington.com/webcams"
+  ],
+  "feed_cams": [
+   {
+    "name": "Killington base area",
+    "role": "base"
+   },
+   {
+    "name": "Killington summit lift top",
+    "role": "summit"
+   },
+   {
+    "name": "Killington mountain trails",
+    "role": "trail"
+   },
+   {
+    "name": "Chairlift over trail",
+    "role": "trail"
+   },
+   {
+    "name": "Killington summit clearing",
+    "role": "summit"
+   },
+   {
+    "name": "K-1 Lodge base",
+    "role": "base"
+   },
+   {
+    "name": "Trail base view",
+    "role": "trail"
+   }
+  ]
+ },
+ {
+  "slug": "jay-peak",
+  "name": "Jay Peak",
+  "feed_key": "jay-peak",
+  "cam_page": "https://jaypeakresort.com/resort/photo-day",
+  "existing": true,
+  "known": [
+   "https://jaypeakresort.com/resort/blog-updates/202627-opening-weekend",
+   "https://jaypeakresort.com/skiing-riding/tickets-passes/202627-lift-tickets",
+   "https://jaypeakresort.com/skiing-riding/lessons/kids-group-programs",
+   "https://jaypeakresort.com/skiing-riding/ski-and-ride-school/lessons",
+   "https://jaypeakresort.com/trip-planning/childcare",
+   "https://jaypeakresort.com/waterpark/rates",
+   "https://jaypeakresort.com/trip-planning/getting-here",
+   "https://jaypeakresort.com/resort/photo-day"
+  ],
+  "feed_cams": [
+   {
+    "name": "Jay Peak summit view",
+    "role": "summit"
+   },
+   {
+    "name": "Jay Peak summit trail",
+    "role": "summit"
+   },
+   {
+    "name": "Jay Peak mountain view",
+    "role": "trail"
+   }
+  ]
+ },
+ {
+  "slug": "stowe",
+  "name": "Stowe",
+  "feed_key": "stowe",
+  "cam_page": "https://www.stowe.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": true,
+  "known": [
+   "https://www.stowe.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+   "https://www.stowe.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
+   "https://www.stowe.com/explore-the-resort/during-your-stay/cubs-care-information.aspx",
+   "https://www.stowe.com/explore-the-resort/about-the-resort/getting-here",
+   "https://www.stowe.com/explore/planning-family.aspx",
+   "https://www.stowe.com/policies.aspx",
+   "https://www.stowe.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+   "https://www.stowe.com/plan-your-trip/lift-access/tickets.aspx"
+  ],
+  "feed_cams": [
+   {
+    "name": "Stowe Mountain Lodge base",
+    "role": "base"
+   },
+   {
+    "name": "Stowe snow stake",
+    "role": "stake"
+   },
+   {
+    "name": "Gondola line trail",
+    "role": "trail"
+   },
+   {
+    "name": "Village ice rink",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "sugarbush",
+  "name": "Sugarbush",
+  "feed_key": "sugarbush",
+  "cam_page": "https://www.sugarbush.com/mountain/webcams",
+  "existing": true,
+  "known": [
+   "https://www.sugarbush.com/things-to-do/events-calendar/lincoln-peak-opening-day",
+   "https://www.sugarbush.com/things-to-do/events-calendar/mt-ellen-opening-day",
+   "https://www.sugarbush.com/plan-your-trip/lift-tickets",
+   "https://www.sugarbush.com/plan-your-trip/deals-and-packages/third-best-deal-ticket",
+   "https://www.sugarbush.com/plan-your-trip/deals-and-packages/quad-pack",
+   "https://www.sugarbush.com/plan-your-trip/ski-and-ride/lessons/schoolhouse-lessons",
+   "https://www.sugarbush.com/plan-your-trip/lessons-and-camps/day-care-or-school",
+   "https://www.sugarbush.com/guest-services/directions"
+  ],
+  "feed_cams": [
+   {
+    "name": "Gate House base plaza",
+    "role": "base"
+   },
+   {
+    "name": "Snow stake",
+    "role": "stake"
+   },
+   {
+    "name": "Sugarbush Snow Stake",
+    "role": "stake"
+   },
+   {
+    "name": "Sugarbush summit view",
+    "role": "summit"
+   },
+   {
+    "name": "Sugarbush base lodge",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "stratton",
+  "name": "Stratton",
+  "feed_key": "stratton",
+  "cam_page": "https://www.stratton.com/the-mountain/webcams",
+  "existing": true,
+  "known": [
+   "https://www.stratton.com/things-to-do/events/opening-day",
+   "https://www.stratton.com/things-to-do/events/kids-ski-free",
+   "https://www.stratton.com/plan-your-trip/lift-tickets-season-pass",
+   "https://www.stratton.com/plan-your-trip/childcare",
+   "https://www.stratton.com/plan-your-trip/pre-arrival-guide",
+   "https://www.stratton.com/plan-your-trip/getting-here/resort-parking",
+   "https://www.stratton.com/plan-your-trip/getting-here/directions-to-stratton-mountain",
+   "https://www.stratton.com/the-mountain/webcams"
+  ],
+  "feed_cams": [
+   {
+    "name": "Snow Bowl trail",
+    "role": "trail"
+   },
+   {
+    "name": "Sun Bowl Base",
+    "role": "base"
+   },
+   {
+    "name": "Mid Mountain trail",
+    "role": "trail"
+   },
+   {
+    "name": "Stratton Main Base",
+    "role": "base"
+   },
+   {
+    "name": "Stratton base view",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "seven-springs",
+  "name": "Seven Springs",
+  "feed_key": "seven-springs",
+  "cam_page": "https://www.7springs.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": true,
+  "known": [
+   "https://www.7springs.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+   "https://www.7springs.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+   "https://www.7springs.com/plan-your-trip/ski-and-ride-lessons.aspx",
+   "https://www.7springs.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
+   "https://www.7springs.com/plan-your-winter-pa-trip.aspx",
+   "https://www.7springs.com/a-non-skiers-guide-to-seven-springs.aspx",
+   "https://www.7springs.com/explore-the-resort/about-the-resort/getting-here.aspx",
+   "https://www.7springs.com/the-mountain/mountain-conditions/mountain-cams.aspx"
+  ],
+  "feed_cams": [
+   {
+    "name": "Tubing park and base",
+    "role": "trail"
+   },
+   {
+    "name": "North Pole lift",
+    "role": "trail"
+   },
+   {
+    "name": "Beginner slope conveyor lifts",
+    "role": "trail"
+   },
+   {
+    "name": "Summit lift top",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "winter-park",
+  "name": "Winter Park",
+  "feed_key": "winter-park",
+  "cam_page": "https://www.winterparkresort.com/the-mountain/mountain-cams",
+  "existing": true,
+  "known": [
+   "https://www.winterparkresort.com/the-mountain/hours-of-operation",
+   "https://www.winterparkresort.com/plan-your-trip/lessons/ski-and-ride-school/kids-group-lessons",
+   "https://www.winterparkresort.com/plan-your-trip/deals-and-packages/kids-lesson-and-lift",
+   "https://www.winterparkresort.com/plan-your-trip/lift-tickets-ski-pass",
+   "https://www.winterparkresort.com/plan-your-trip/tickets-and-passes/coca-cola-tubing-hill",
+   "https://www.winterparkresort.com/plan-your-trip/getting-here/resort-parking",
+   "https://www.winterparkresort.com/plan-your-trip/getting-here/winter-park-express",
+   "https://www.winterparkresort.com/plan-your-trip/getting-here"
+  ],
+  "feed_cams": [
+   {
+    "name": "Winter Park snow stake",
+    "role": "stake"
+   },
+   {
+    "name": "Winter Park lower slopes",
+    "role": "trail"
+   },
+   {
+    "name": "Winter Park town view",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "bogus-basin",
+  "name": "Bogus Basin",
+  "feed_key": "bogus-basin",
+  "cam_page": "https://bogusbasin.org/your-mountain/conditions-webcams/",
+  "existing": true,
+  "known": [
+   "https://bogusbasin.org/your-mountain/conditions-webcams/",
+   "https://bogusbasin.org/your-mountain/operating-hours/",
+   "https://bogusbasin.org/your-mountain/things-to-do/winter-activities/alpine-skiing-snowboarding/",
+   "https://bogusbasin.org/lessons/alpine-lessons/alpine-group-lessons/",
+   "https://bogusbasin.org/lessons/alpine-lessons/alpine-group-lessons/mogul-mouse/",
+   "https://bogusbasin.org/lessons/pre-arrival-info/",
+   "https://bogusbasin.org/your-mountain/things-to-do/winter-activities/tubing-hill/",
+   "https://bogusbasin.org/about-bogus/culture/2026-27-season-pass-guide/"
+  ],
+  "feed_cams": [
+   {
+    "name": "Bogus Basin snow stake",
+    "role": "stake"
+   },
+   {
+    "name": "Bogus Basin Base Area",
+    "role": "base"
+   },
+   {
+    "name": "Summit lift top",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "breckenridge",
+  "name": "Breckenridge",
+  "feed_key": "breckenridge",
+  "cam_page": "https://www.breckenridge.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": true,
+  "known": [
+   "https://www.breckenridge.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+   "https://www.breckenridge.com/plan-your-trip/childcare.aspx",
+   "https://www.breckenridge.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
+   "https://www.breckenridge.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
+   "https://www.breckenridge.com/",
+   "https://www.breckenridge.com/plan-your-trip/lift-access/tickets.aspx",
+   "https://www.breckenridge.com/explore-the-resort/about-the-resort/getting-here.aspx",
+   "https://www.breckenridge.com/the-mountain/mountain-conditions/mountain-cams.aspx"
+  ],
+  "feed_cams": [
+   {
+    "name": "Mountain ridge view",
+    "role": "summit"
+   },
+   {
+    "name": "Bare mountain trail",
+    "role": "trail"
+   },
+   {
+    "name": "Breckenridge lift top",
+    "role": "summit"
+   },
+   {
+    "name": "Breck Snow Stake",
+    "role": "stake"
+   }
+  ]
+ },
+ {
+  "slug": "park-city",
+  "name": "Park City",
+  "feed_key": "park-city",
+  "cam_page": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": true,
+  "known": [
+   "https://www.parkcitymountain.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+   "https://www.parkcitymountain.com/plan-your-trip/childcare.aspx",
+   "https://www.parkcitymountain.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
+   "https://www.parkcitymountain.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
+   "https://www.parkcitymountain.com/",
+   "https://www.parkcitymountain.com/plan-your-trip/lift-access/tickets.aspx",
+   "https://www.parkcitymountain.com/explore-the-resort/about-the-resort/getting-here.aspx",
+   "https://www.parkcitymountain.com/the-mountain/mountain-conditions/mountain-cams.aspx"
+  ],
+  "feed_cams": [
+   {
+    "name": "Park City ridge panorama",
+    "role": "summit"
+   },
+   {
+    "name": "Base area from deck",
+    "role": "base"
+   },
+   {
+    "name": "Lift tower and pond",
+    "role": "trail"
+   },
+   {
+    "name": "Park City summit ridge",
+    "role": "summit"
+   },
+   {
+    "name": "Park City base plaza",
+    "role": "base"
+   },
+   {
+    "name": "Summit chairlift line",
+    "role": "summit"
+   },
+   {
+    "name": "Base lift terminal plaza",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "vail",
+  "name": "Vail",
+  "feed_key": "vail",
+  "cam_page": "https://www.vail.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": true,
+  "known": [
+   "https://www.vail.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+   "https://www.vail.com/explore-the-resort/about-the-resort/vail-basecamp.aspx",
+   "https://www.vail.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
+   "https://www.vail.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
+   "https://www.vail.com/",
+   "https://www.vail.com/plan-your-trip/lift-access/tickets.aspx",
+   "https://www.vail.com/travel-guide/activities-in-vail-besides-skiing.aspx",
+   "https://www.vail.com/explore-the-resort/about-the-resort/getting-here.aspx"
+  ],
+  "feed_cams": [
+   {
+    "name": "Vail summit snowgun view",
+    "role": "summit"
+   },
+   {
+    "name": "Vail summit ridge view",
+    "role": "summit"
+   },
+   {
+    "name": "Vail summit ridge view",
+    "role": "summit"
+   },
+   {
+    "name": "Vail high alpine ridge",
+    "role": "summit"
+   },
+   {
+    "name": "Vail Snow Stake",
+    "role": "stake"
+   }
+  ]
+ },
+ {
+  "slug": "keystone",
+  "name": "Keystone",
+  "feed_key": "keystone",
+  "cam_page": "https://www.keystoneresort.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": true,
+  "known": [
+   "https://www.keystoneresort.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+   "https://www.keystoneresort.com/plan-your-trip/childcare.aspx",
+   "https://www.keystoneresort.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
+   "https://www.keystoneresort.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
+   "https://www.keystoneresort.com/",
+   "https://www.keystoneresort.com/plan-your-trip/lift-access/tickets.aspx",
+   "https://www.keystoneresort.com/travel-guide/keystone-family-vacations.aspx",
+   "https://www.keystoneresort.com/explore-the-resort/about-the-resort/getting-here.aspx"
+  ],
+  "feed_cams": [
+   {
+    "name": "Keystone summit ridge view",
+    "role": "summit"
+   },
+   {
+    "name": "Keystone upper slope",
+    "role": "trail"
+   },
+   {
+    "name": "Keystone Lake village",
+    "role": "base"
+   },
+   {
+    "name": "Keystone summit lift top",
+    "role": "summit"
+   },
+   {
+    "name": "Keystone bridge base",
+    "role": "base"
+   },
+   {
+    "name": "Keystone Snow Stake",
+    "role": "stake"
+   }
+  ]
+ },
+ {
+  "slug": "copper-mountain",
+  "name": "Copper Mountain",
+  "feed_key": "copper",
+  "cam_page": "https://www.coppercolorado.com/the-mountain/webcams/",
+  "existing": true,
+  "known": [
+   "https://www.coppercolorado.com/events-activities/events-calendar/opening-day-2627/",
+   "https://www.coppercolorado.com/the-mountain/trail-lift-info/lift-hours/",
+   "https://www.coppercolorado.com/lessons-rentals/lessons/youth-group-lessons/",
+   "https://www.coppercolorado.com/tickets-passes/lift-tickets/tickets/",
+   "https://www.coppercolorado.com/lodging-amenities/mountain-sprouts-academy/",
+   "https://www.coppercolorado.com/events-activities/winter-activities/tubing-hill/",
+   "https://www.coppercolorado.com/the-mountain/getting-to-around-copper/parking/",
+   "https://www.coppercolorado.com/the-mountain/getting-to-around-copper/how-to-get-here/"
+  ],
+  "feed_cams": [
+   {
+    "name": "Snow stake",
+    "role": "stake"
+   },
+   {
+    "name": "Copper summit ridge view",
+    "role": "summit"
+   },
+   {
+    "name": "Copper race hill finish",
+    "role": "trail"
+   },
+   {
+    "name": "Copper base lift area",
+    "role": "base"
+   },
+   {
+    "name": "Summit lift top",
+    "role": "summit"
+   },
+   {
+    "name": "Copper trail with lift line",
+    "role": "trail"
+   }
+  ]
+ },
+ {
+  "slug": "telluride",
+  "name": "Telluride",
+  "feed_key": "telluride",
+  "cam_page": "https://tellurideskiresort.com/webcams/",
+  "existing": true,
+  "known": [
+   "https://tellurideskiresort.com/?faqs=how-can-i-submit-a-photo-for-my-pass-prior-to-arrival",
+   "https://tellurideskiresort.com/ski/",
+   "https://tellurideskiresort.com/ski-school/",
+   "https://tellurideskiresort.com/nursery/",
+   "https://tellurideskiresort.com/travel/",
+   "https://tellurideskiresort.com/webcams/"
+  ],
+  "feed_cams": [
+   {
+    "name": "Telluride base slope",
+    "role": "base"
+   },
+   {
+    "name": "Telluride Snow Stake",
+    "role": "stake"
+   },
+   {
+    "name": "Telluride peak view",
+    "role": "summit"
+   },
+   {
+    "name": "Telluride high mountain view",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "crested-butte",
+  "name": "Crested Butte",
+  "feed_key": "crested-butte",
+  "cam_page": "https://www.skicb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": true,
+  "known": [
+   "https://www.skicb.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+   "https://www.skicb.com/explore-the-resort/about-the-resort/crested-butte-basecamp.aspx",
+   "https://www.skicb.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
+   "https://www.skicb.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
+   "https://www.skicb.com/",
+   "https://www.skicb.com/explore-the-resort/about-the-resort/getting-here.aspx",
+   "https://www.skicb.com/travel-guide/crested-butte-winter-activities.aspx",
+   "https://www.skicb.com/travel-guide/crested-butte-family-vacation.aspx"
+  ],
+  "feed_cams": [
+   {
+    "name": "Base lift loading area",
+    "role": "base"
+   },
+   {
+    "name": "Summit lift top deck",
+    "role": "summit"
+   },
+   {
+    "name": "Base lift loading area",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "snowbird",
+  "name": "Snowbird",
+  "feed_key": "snowbird",
+  "cam_page": "https://www.snowbird.com/the-mountain/webcams/view-all-webcams/",
+  "existing": true,
+  "known": [
+   "https://www.snowbird.com/activities-events/events/events-calendar/opening-day/",
+   "https://www.snowbird.com/guiding-lessons/programs/youth-lessons/",
+   "https://www.snowbird.com/lodging-amenities/childcare/",
+   "https://www.snowbird.com/the-mountain/visitors-guide/getting-here/",
+   "https://www.snowbird.com/tickets-passes/tickets/",
+   "https://www.snowbird.com/guiding-lessons/policies/",
+   "https://www.snowbird.com/the-mountain/parking/parking-overview/",
+   "https://www.snowbird.com/the-mountain/visitors-guide/families/"
+  ],
+  "feed_cams": [
+   {
+    "name": "Snowbird snow stake",
+    "role": "stake"
+   },
+   {
+    "name": "Snowbird slope view",
+    "role": "trail"
+   },
+   {
+    "name": "Snowbird chairlift slope",
+    "role": "trail"
+   },
+   {
+    "name": "Snowbird upper mountain lift line",
+    "role": "trail"
+   },
+   {
+    "name": "Summit ridge panorama",
+    "role": "summit"
+   },
+   {
+    "name": "Snowbird summit ridge view",
+    "role": "summit"
+   },
+   {
+    "name": "Snowbird summit ridge view",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "alta",
+  "name": "Alta",
+  "feed_key": "alta",
+  "cam_page": "https://www.alta.com/weather",
+  "existing": true,
+  "known": [
+   "https://www.alta.com/events/opening-day",
+   "https://www.alta.com/ski-school/kids-first-time-ski-adventures",
+   "https://www.alta.com/ski-school/kids-lessons/beginner",
+   "https://www.alta.com/getting-here/navigating-two-base-areas",
+   "https://www.alta.com/plan-your-trip",
+   "https://www.alta.com/lift-ticket-faqs",
+   "https://shop.alta.com/lift-tickets",
+   "https://www.alta.com/getting-here/parking-info"
+  ],
+  "feed_cams": [
+   {
+    "name": "Alta base area",
+    "role": "base"
+   },
+   {
+    "name": "Alta snow stake",
+    "role": "stake"
+   },
+   {
+    "name": "Alta lift and slopes",
+    "role": "trail"
+   },
+   {
+    "name": "Alta mountain slopes view",
+    "role": "trail"
+   },
+   {
+    "name": "Alta snowy slopes",
+    "role": "trail"
+   },
+   {
+    "name": "Alta high ridge view",
+    "role": "summit"
+   },
+   {
+    "name": "Alta forested bowl view",
+    "role": "trail"
+   },
+   {
+    "name": "Alta mountain bowl view",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "jackson-hole",
+  "name": "Jackson Hole",
+  "feed_key": "jackson-hole",
+  "cam_page": "https://www.jacksonhole.com/live-mountain-cams",
+  "existing": true,
+  "known": [
+   "https://www.jacksonhole.com/events/opening-day-winter",
+   "https://www.jacksonhole.com/mountain-sports-school/children-lessons",
+   "https://www.jacksonhole.com/parents-guide-pioneers",
+   "https://www.jacksonhole.com/family-ski-vacations",
+   "https://www.jacksonhole.com/lift-tickets",
+   "https://www.jacksonhole.com/kids-on-snow",
+   "https://www.jacksonhole.com/by-car",
+   "https://www.jacksonhole.com/getting-around"
+  ],
+  "feed_cams": [
+   {
+    "name": "Base area lift terminal",
+    "role": "base"
+   },
+   {
+    "name": "Jackson Hole summit ridge",
+    "role": "summit"
+   },
+   {
+    "name": "Jackson Hole base lift",
+    "role": "base"
+   },
+   {
+    "name": "Base village ice rink",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "mt-bachelor",
+  "name": "Mt Bachelor",
+  "feed_key": "mt-bachelor",
+  "cam_page": "https://www.mtbachelor.com/the-mountain/webcams/",
+  "existing": true,
+  "known": [
+   "https://www.mtbachelor.com/the-mountain/hours-of-operation/",
+   "https://www.mtbachelor.com/lessons-rentals/lessons/group-lessons/youth-mountain-rippers-ski/",
+   "https://www.mtbachelor.com/the-mountain/services/daycare",
+   "https://www.mtbachelor.com/the-mountain/getting-to-around-mt-bachelor/first-timer-guide/",
+   "https://www.mtbachelor.com/tickets-passes/lift-tickets/ksf-tickets/",
+   "https://www.mtbachelor.com/the-mountain/getting-to-around-mt-bachelor/parking/",
+   "https://www.mtbachelor.com/the-mountain/getting-to-around-mt-bachelor/shuttle/cet-bus/",
+   "https://www.mtbachelor.com/events-activities/winter-activities/"
+  ],
+  "feed_cams": [
+   {
+    "name": "Top of Outback",
+    "role": "summit"
+   },
+   {
+    "name": "Top of Cloudchaser",
+    "role": "summit"
+   },
+   {
+    "name": "Mt Bachelor Snow Stake",
+    "role": "stake"
+   }
+  ]
+ },
+ {
+  "slug": "timberline",
+  "name": "Timberline",
+  "feed_key": "timberline",
+  "cam_page": "https://timberlinelodge.com/webcams/",
+  "existing": true,
+  "known": [
+   "https://timberlinelodge.com/mountain/lift-tickets/",
+   "https://timberlinelodge.com/lessons/kids-club/",
+   "https://timberlinelodge.com/lessons/",
+   "https://timberlinelodge.com/plan-your-trip/getting-to-timberline/",
+   "https://timberlinelodge.com/things-to-do/winter/",
+   "https://timberlinelodge.com/conditions/",
+   "https://timberlinelodge.com/webcams/"
+  ],
+  "feed_cams": [
+   {
+    "name": "Timberline Lodge front",
+    "role": "base"
+   },
+   {
+    "name": "Timberline Lodge base",
+    "role": "base"
+   },
+   {
+    "name": "Lift terminal and tower",
+    "role": "trail"
+   },
+   {
+    "name": "Chairlift line, Timberline",
+    "role": "trail"
+   },
+   {
+    "name": "Timberline parking lot",
+    "role": "base"
+   },
+   {
+    "name": "Lift line in fog",
+    "role": "trail"
+   }
+  ]
+ },
+ {
+  "slug": "heavenly",
+  "name": "Heavenly",
+  "feed_key": "heavenly",
+  "cam_page": "https://www.skiheavenly.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": true,
+  "known": [
+   "https://www.skiheavenly.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+   "https://www.skiheavenly.com/plan-your-trip/childcare.aspx",
+   "https://www.skiheavenly.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
+   "https://www.skiheavenly.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
+   "https://www.skiheavenly.com/",
+   "https://www.skiheavenly.com/plan-your-trip/lift-access/tickets.aspx",
+   "https://www.skiheavenly.com/travel-guide/heavenly-family-ski-guide.aspx",
+   "https://www.skiheavenly.com/explore-the-resort/about-the-resort/getting-here-and-parking.aspx"
+  ],
+  "feed_cams": [
+   {
+    "name": "Lake Tahoe summit view",
+    "role": "summit"
+   },
+   {
+    "name": "Heavenly lift top view",
+    "role": "summit"
+   },
+   {
+    "name": "Heavenly summit overlooking Lake Tahoe",
+    "role": "summit"
+   },
+   {
+    "name": "Heavenly lift base",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "kirkwood",
+  "name": "Kirkwood",
+  "feed_key": "kirkwood",
+  "cam_page": "https://www.kirkwood.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": true,
+  "known": [
+   "https://www.kirkwood.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+   "https://news.vailresorts.com/2026-11-20-Kirkwood-Mountain-Resort-to-Open-Monday,-Nov-23,-Nearly-Two-Weeks-Early-Following-Significant-Early-Season-Snowfall",
+   "https://www.kirkwood.com/",
+   "https://www.kirkwood.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
+   "https://www.kirkwood.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
+   "https://www.kirkwood.com/explore-the-resort/about-the-resort/kirkwood-basecamp.aspx",
+   "https://www.kirkwood.com/the-mountain/about-the-mountain/timber-creek.aspx",
+   "https://www.kirkwood.com/travel-guide/kirkwood-family-vacation.aspx"
+  ],
+  "feed_cams": [
+   {
+    "name": "Solitude lift base",
+    "role": "base"
+   },
+   {
+    "name": "Kirkwood base lifts",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "northstar",
+  "name": "Northstar",
+  "feed_key": "northstar",
+  "cam_page": "https://www.northstarcalifornia.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": true,
+  "known": [
+   "https://www.northstarcalifornia.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+   "https://www.northstarcalifornia.com/",
+   "https://www.northstarcalifornia.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
+   "https://www.northstarcalifornia.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
+   "https://www.northstarcalifornia.com/explore-the-resort/about-the-resort/northstar-basecamp.aspx",
+   "https://www.northstarcalifornia.com/travel-guide/lake-tahoe-family-ski-resorts.aspx",
+   "https://www.northstarcalifornia.com/explore-the-resort/activities-and-events/winter-activities.aspx?page=viewall",
+   "https://www.northstarcalifornia.com/explore-the-resort/about-the-resort/getting-here.aspx"
+  ],
+  "feed_cams": [
+   {
+    "name": "Northstar Snow Stake",
+    "role": "stake"
+   },
+   {
+    "name": "East Ridge summit sign",
+    "role": "summit"
+   },
+   {
+    "name": "Tahoe Zephyr Express loading",
+    "role": "base"
+   },
+   {
+    "name": "Northstar Village rink",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "stevens-pass",
+  "name": "Stevens Pass",
+  "feed_key": "stevens-pass",
+  "cam_page": "https://www.stevenspass.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": true,
+  "known": [
+   "https://www.stevenspass.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+   "https://blog.stevenspass.com/winter-parking-updates-oct-20-2026/",
+   "https://www.stevenspass.com/",
+   "https://www.stevenspass.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
+   "https://www.stevenspass.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
+   "https://www.stevenspass.com/explore-the-resort/during-your-stay/first-time-guide/family-guide.aspx",
+   "https://www.stevenspass.com/explore-the-resort/about-the-resort/getting-here-and-parking.aspx",
+   "https://www.stevenspass.com/the-mountain/mountain-conditions/mountain-cams.aspx"
+  ],
+  "feed_cams": [
+   {
+    "name": "Base plaza clock tower",
+    "role": "base"
+   },
+   {
+    "name": "Lift top terminal",
+    "role": "trail"
+   },
+   {
+    "name": "Snow stake",
+    "role": "stake"
+   },
+   {
+    "name": "Daisy lift bottom",
+    "role": "trail"
+   },
+   {
+    "name": "Stevens Pass upper slopes",
+    "role": "trail"
+   }
+  ]
+ },
+ {
+  "slug": "wolf-creek",
+  "name": "Wolf Creek",
+  "feed_key": "wolf-creek",
+  "cam_page": "https://wolfcreekski.com/webcams/",
+  "existing": true,
+  "known": [
+   "https://wolfcreekski.com/",
+   "https://wolfcreekski.com/wcs-snow-report/",
+   "https://wolfcreekski.com/tickets-passes/",
+   "https://wolfcreekski.com/lessons/",
+   "https://wolfcreekski.com/getting-to-wolf-creek/",
+   "https://wolfcreekski.com/the-mountain/",
+   "https://wolfcreekski.com/webcams/"
+  ],
+  "feed_cams": [
+   {
+    "name": "Wolf Creek lift line",
+    "role": "trail"
+   },
+   {
+    "name": "Wolf Creek base lodge",
+    "role": "base"
+   },
+   {
+    "name": "Wolf Creek summit view",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "deer-valley",
+  "name": "Deer Valley",
+  "feed_key": "deer-valley",
+  "cam_page": "https://www.deervalley.com/explore-the-mountain/webcams",
+  "existing": true,
+  "known": [
+   "https://www.deervalley.com/",
+   "https://www.deervalley.com/explore-the-mountain/hours-of-operation",
+   "https://www.deervalley.com/about-us/faqs",
+   "https://www.deervalley.com/things-to-do/activities/childrens-center",
+   "https://www.deervalley.com/plan-your-trip/tickets-and-passes/lift-tickets",
+   "https://www.deervalley.com/plan-your-trip/getting-here",
+   "https://www.deervalley.com/explore-the-mountain/webcams",
+   "https://www.deervalley.com/plan-your-trip/ski-school/ski-lessons-child-group-ages-5-6"
+  ],
+  "feed_cams": [
+   {
+    "name": "Deer Valley lift top view",
+    "role": "summit"
+   },
+   {
+    "name": "Deer Valley summit sign",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "holiday-valley",
+  "name": "Holiday Valley",
+  "feed_key": "holiday-valley",
+  "cam_page": "https://www.holidayvalley.com/webcams/",
+  "existing": true,
+  "known": [
+   "https://www.holidayvalley.com/event/opening-day-2026-27/",
+   "https://www.holidayvalley.com/lift-tickets/",
+   "https://www.holidayvalley.com/lessons/cubs-lessons/",
+   "https://www.holidayvalley.com/lessons/mountain-adventures/",
+   "https://www.holidayvalley.com/winter/rentals-repairs/",
+   "https://www.holidayvalley.com/activities/day-care/",
+   "https://www.holidayvalley.com/activities/tubing/",
+   "https://www.holidayvalley.com/directions/"
+  ],
+  "feed_cams": [
+   {
+    "name": "Top of Cindy's Run",
+    "role": "trail"
+   },
+   {
+    "name": "Tannenbaum Base Area",
+    "role": "base"
+   },
+   {
+    "name": "Morning Star lift line",
+    "role": "trail"
+   },
+   {
+    "name": "Mardi Gras Top",
+    "role": "summit"
+   },
+   {
+    "name": "Main Lodge Camera",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "schweitzer",
+  "name": "Schweitzer",
+  "feed_key": "schweitzer",
+  "cam_page": "https://www.schweitzer.com/mountain-info/webcam",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Schweitzer chairlift line",
+    "role": "trail"
+   },
+   {
+    "name": "Creekside Express base",
+    "role": "base"
+   },
+   {
+    "name": "Schweitzer summit view",
+    "role": "summit"
+   },
+   {
+    "name": "Schweitzer summit chairlift",
+    "role": "summit"
+   },
+   {
+    "name": "Chairlift on bare slope",
+    "role": "trail"
+   },
+   {
+    "name": "Schweitzer chairlift tower",
+    "role": "trail"
+   }
+  ]
+ },
+ {
+  "slug": "boyne-mountain",
+  "name": "Boyne Mountain",
+  "feed_key": "boyne-mountain",
+  "cam_page": "https://www.boynemountain.com/mountain-report#mountain-webcams",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Boyne Mountain base village",
+    "role": "base"
+   },
+   {
+    "name": "Boyne Mountain base village",
+    "role": "base"
+   },
+   {
+    "name": "Boyne Mountain summit view",
+    "role": "summit"
+   },
+   {
+    "name": "Boyne Mountain lift line",
+    "role": "trail"
+   },
+   {
+    "name": "Chairlift and groomed slope",
+    "role": "trail"
+   },
+   {
+    "name": "Boyne Mountain base slope",
+    "role": "base"
+   },
+   {
+    "name": "Base plaza lift terminal",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "crystal-mountain",
+  "name": "Crystal Mountain",
+  "feed_key": "crystal-mountain",
+  "cam_page": "https://www.crystalmountainresort.com/the-mountain/webcams",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Crystal Mountain summit panorama",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "mt-hood-meadows",
+  "name": "Mt Hood Meadows",
+  "feed_key": "mt-hood-meadows",
+  "cam_page": "https://www.skihood.com/mountain-report/mountain-cams",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Mt Hood Meadows snow stake",
+    "role": "stake"
+   }
+  ]
+ },
+ {
+  "slug": "arapahoe-basin",
+  "name": "Arapahoe Basin",
+  "feed_key": "arapahoe-basin",
+  "cam_page": "https://www.arapahoebasin.com/mountain-cams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Arapahoe Basin base area",
+    "role": "base"
+   },
+   {
+    "name": "Arapahoe Basin summit lift",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "alyeska",
+  "name": "Alyeska",
+  "feed_key": "alyeska",
+  "cam_page": "https://www.alyeskaresort.com/mountain-report/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "roundshot:602",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "aspen-snowmass",
+  "name": "Aspen Snowmass",
+  "feed_key": "aspen-snowmass",
+  "cam_page": "https://www.aspensnowmass.com/four-mountains/mountain-cams",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Panoramic summit view",
+    "role": "summit"
+   },
+   {
+    "name": "Summit panorama",
+    "role": "summit"
+   },
+   {
+    "name": "Valley panorama from ridge",
+    "role": "summit"
+   },
+   {
+    "name": "Snowmass base panorama",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "beaver-creek",
+  "name": "Beaver Creek",
+  "feed_key": "beaver-creek",
+  "cam_page": "https://www.beavercreek.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Beaver Creek groomed run",
+    "role": "trail"
+   },
+   {
+    "name": "Beaver Creek Village Plaza",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "cannon-mountain",
+  "name": "Cannon Mountain",
+  "feed_key": "cannon",
+  "cam_page": "https://www.cannonmt.com/webcam",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Cannon summit lift view",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "sierra-at-tahoe",
+  "name": "Sierra-at-Tahoe",
+  "feed_key": "sierra-at-tahoe",
+  "cam_page": "https://sierraattahoe.com/live-cams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Summit lift towers view",
+    "role": "summit"
+   },
+   {
+    "name": "Sierra base plaza",
+    "role": "base"
+   },
+   {
+    "name": "Sierra-at-Tahoe chairlift slope",
+    "role": "trail"
+   },
+   {
+    "name": "Sierra groomed run",
+    "role": "trail"
+   }
+  ]
+ },
+ {
+  "slug": "taos-ski-valley",
+  "name": "Taos Ski Valley",
+  "feed_key": "taos",
+  "cam_page": "https://www.skitaos.com/weather",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Base area lift and slope",
+    "role": "base"
+   },
+   {
+    "name": "Taos base chairlift",
+    "role": "base"
+   },
+   {
+    "name": "Highline Ridge Cat Walk",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "grand-targhee",
+  "name": "Grand Targhee",
+  "feed_key": "grand-targhee",
+  "cam_page": "https://www.grandtarghee.com/mountain/reports-hours/webcams",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Dreamcatcher lift base",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "whitefish-mountain",
+  "name": "Whitefish Mountain",
+  "feed_key": "whitefish",
+  "cam_page": "https://skiwhitefish.com/webcams",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Summit Snow Cam stake",
+    "role": "stake"
+   },
+   {
+    "name": "Base Lodge slope",
+    "role": "base"
+   },
+   {
+    "name": "Base lift loading area",
+    "role": "base"
+   },
+   {
+    "name": "Whitefish summit panorama",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "eldora",
+  "name": "Eldora",
+  "feed_key": "eldora",
+  "cam_page": "https://www.eldora.com/the-mountain/current-conditions/webcams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Snow stake",
+    "role": "stake"
+   },
+   {
+    "name": "Eldora chairlift slope",
+    "role": "trail"
+   },
+   {
+    "name": "Eldora lift loading area",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "smugglers-notch",
+  "name": "Smugglers' Notch",
+  "feed_key": "smugglers-notch",
+  "cam_page": "https://www.smuggs.com/conditions-stats/web-cams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Madonna lift base",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "solitude",
+  "name": "Solitude",
+  "feed_key": "solitude",
+  "cam_page": "https://www.solitudemountain.com/mountain-and-village/webcams",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Solitude lift and slope",
+    "role": "trail"
+   },
+   {
+    "name": "Lift loading area",
+    "role": "base"
+   },
+   {
+    "name": "Solitude wooded trail",
+    "role": "trail"
+   },
+   {
+    "name": "Lift loading queue",
+    "role": "base"
+   },
+   {
+    "name": "Apex Express base",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "49-degrees-north",
+  "name": "49 Degrees North",
+  "feed_key": "49-degrees-north",
+  "cam_page": "https://ski49n.com/webcams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Base area deck view",
+    "role": "base"
+   },
+   {
+    "name": "49DN Summit",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "afton-alps",
+  "name": "Afton Alps",
+  "feed_key": "afton-alps",
+  "cam_page": "https://www.aftonalps.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Afton Alps lift base",
+    "role": "base"
+   },
+   {
+    "name": "Afton Alps base slope",
+    "role": "base"
+   },
+   {
+    "name": "Afton Alps base slope",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "angel-fire",
+  "name": "Angel Fire",
+  "feed_key": "angel-fire",
+  "cam_page": "https://www.angelfireresort.com/weather/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Angel Fire lift base",
+    "role": "base"
+   },
+   {
+    "name": "Lift loading area",
+    "role": "base"
+   },
+   {
+    "name": "Angel Fire beginner slope",
+    "role": "trail"
+   },
+   {
+    "name": "Angel Fire summit view",
+    "role": "summit"
+   },
+   {
+    "name": "Angel Fire lower slope",
+    "role": "trail"
+   },
+   {
+    "name": "Angel Fire base lift",
+    "role": "base"
+   },
+   {
+    "name": "Angel Fire lift line",
+    "role": "trail"
+   }
+  ]
+ },
+ {
+  "slug": "attitash",
+  "name": "Attitash",
+  "feed_key": "attitash",
+  "cam_page": "https://www.attitash.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Attitash lift base area",
+    "role": "base"
+   },
+   {
+    "name": "Attitash base deck",
+    "role": "base"
+   },
+   {
+    "name": "Attitash Snow Stake",
+    "role": "stake"
+   }
+  ]
+ },
+ {
+  "slug": "bear-creek",
+  "name": "Bear Creek",
+  "feed_key": "bear-creek",
+  "cam_page": "https://www.bcmountainresort.com/activities/ski-snowboarding/mountain-webcam/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Bear Creek base area",
+    "role": "base"
+   },
+   {
+    "name": "Bear Creek base area",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "bear-valley",
+  "name": "Bear Valley",
+  "feed_key": "bear-valley",
+  "cam_page": "https://www.bearvalley.com/webcam",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Mokelumne Express base",
+    "role": "base"
+   },
+   {
+    "name": "Groomed trail, Bear Valley",
+    "role": "trail"
+   }
+  ]
+ },
+ {
+  "slug": "beech-mountain",
+  "name": "Beech Mountain",
+  "feed_key": "beech-mountain",
+  "cam_page": "https://www.beechmountainresort.com/mountain/webcams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Beech Mountain fog view",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "boreal",
+  "name": "Boreal",
+  "feed_key": "boreal",
+  "cam_page": "https://www.rideboreal.com/explore/webcams/snowstake-cam/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Boreal lift loading area",
+    "role": "base"
+   },
+   {
+    "name": "Boreal wooded base area",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "boston-mills-brandywine",
+  "name": "Boston Mills Brandywine",
+  "feed_key": "boston-mills-brandywine",
+  "cam_page": "https://www.bmbw.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Bare slope lift line",
+    "role": "trail"
+   },
+   {
+    "name": "Chairlift slope line",
+    "role": "trail"
+   },
+   {
+    "name": "Base slope and chairlift",
+    "role": "trail"
+   }
+  ]
+ },
+ {
+  "slug": "brian-head",
+  "name": "Brian Head",
+  "feed_key": "brian-head",
+  "cam_page": "https://www.brianhead.com/weather-conditions-webcams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Brian Head Snow Stake",
+    "role": "stake"
+   }
+  ]
+ },
+ {
+  "slug": "bridger-bowl",
+  "name": "Bridger Bowl",
+  "feed_key": "bridger-bowl",
+  "cam_page": "https://bridgerbowl.com/weather/webcams",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Bridger Bowl snow stake",
+    "role": "stake"
+   }
+  ]
+ },
+ {
+  "slug": "bristol-mountain",
+  "name": "Bristol Mountain",
+  "feed_key": "bristol-mountain",
+  "cam_page": "https://www.bristolmountain.com/webcam/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Bristol Mountain summit slope",
+    "role": "summit"
+   },
+   {
+    "name": "Covered carpet lift",
+    "role": "trail"
+   },
+   {
+    "name": "Snowmaking trail and lift line",
+    "role": "trail"
+   }
+  ]
+ },
+ {
+  "slug": "bromley",
+  "name": "Bromley",
+  "feed_key": "bromley",
+  "cam_page": "https://bromley.com/webcams",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Bromley lower slope",
+    "role": "trail"
+   },
+   {
+    "name": "Bromley foggy slope",
+    "role": "trail"
+   }
+  ]
+ },
+ {
+  "slug": "buck-hill",
+  "name": "Buck Hill",
+  "feed_key": "buck-hill",
+  "cam_page": "https://buckhill.com/skiing-snowboarding/webcams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Buck Hill Clock Tower",
+    "role": "trail"
+   }
+  ]
+ },
+ {
+  "slug": "caberfae-peaks",
+  "name": "Caberfae Peaks",
+  "feed_key": "caberfae-peaks",
+  "cam_page": "https://caberfaepeaks.com/live-cam-caberfae/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Chairlift loading area",
+    "role": "base"
+   },
+   {
+    "name": "Caberfae Peaks summit view",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "canaan-valley",
+  "name": "Canaan Valley",
+  "feed_key": "canaan-valley",
+  "cam_page": "https://www.canaanresort.com/resort-webcam",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Snowmaking slope view",
+    "role": "trail"
+   },
+   {
+    "name": "Canaan Valley lift line",
+    "role": "trail"
+   },
+   {
+    "name": "Canaan base lift area",
+    "role": "base"
+   },
+   {
+    "name": "Canaan base lift area",
+    "role": "base"
+   },
+   {
+    "name": "Chairlift slope view",
+    "role": "trail"
+   },
+   {
+    "name": "Snowmaking slope view",
+    "role": "trail"
+   }
+  ]
+ },
+ {
+  "slug": "crotched-mountain",
+  "name": "Crotched Mountain",
+  "feed_key": "crotched-mountain",
+  "cam_page": "https://www.crotchedmtn.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Crotched chairlift trail",
+    "role": "trail"
+   },
+   {
+    "name": "Summit trail junction",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "diamond-peak",
+  "name": "Diamond Peak",
+  "feed_key": "diamond-peak",
+  "cam_page": "https://www.diamondpeak.com/the-mountain/web-cams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Lodge deck picnic tables",
+    "role": "base"
+   },
+   {
+    "name": "Base lodge deck, chairlift",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "dodge-ridge",
+  "name": "Dodge Ridge",
+  "feed_key": "dodge-ridge",
+  "cam_page": "https://dodgeridge.com/webcams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Dodge Ridge lift top",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "donner-ski-ranch",
+  "name": "Donner Ski Ranch",
+  "feed_key": "donner-ski-ranch",
+  "cam_page": "https://www.donnerskiranch.com/webcams",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Base lift loading area",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "granby-ranch",
+  "name": "Granby Ranch",
+  "feed_key": "granby-ranch",
+  "cam_page": "https://granbyranch.com/live-web-cams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Granby Ranch base area",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "great-divide",
+  "name": "Great Divide",
+  "feed_key": "great-divide",
+  "cam_page": "https://www.skigd.com/webcam",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Great Divide summit ridge",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "greek-peak",
+  "name": "Greek Peak",
+  "feed_key": "greek-peak",
+  "cam_page": "https://www.greekpeak.net/ski-ride/webcams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Greek Peak Pow-Meter",
+    "role": "stake"
+   }
+  ]
+ },
+ {
+  "slug": "hidden-valley-pa",
+  "name": "Hidden Valley PA",
+  "feed_key": "hidden-valley-pa",
+  "cam_page": "https://www.hiddenvalleyresort.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Hidden Valley base lift",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "jack-frost-big-boulder",
+  "name": "Jack Frost Big Boulder",
+  "feed_key": "jack-frost-big-boulder",
+  "cam_page": "https://www.jfbb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Lower trail and lift",
+    "role": "trail"
+   },
+   {
+    "name": "Chairlift trail view",
+    "role": "trail"
+   },
+   {
+    "name": "Discovery Learning Area",
+    "role": "trail"
+   }
+  ]
+ },
+ {
+  "slug": "liberty",
+  "name": "Liberty",
+  "feed_key": "liberty",
+  "cam_page": "https://www.libertymountainresort.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Liberty base lift area",
+    "role": "base"
+   },
+   {
+    "name": "Lift line snowmaking slope",
+    "role": "trail"
+   },
+   {
+    "name": "Base village plaza",
+    "role": "base"
+   },
+   {
+    "name": "Summit lift top",
+    "role": "summit"
+   },
+   {
+    "name": "Strata Quad loading",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "lookout-pass",
+  "name": "Lookout Pass",
+  "feed_key": "lookout-pass",
+  "cam_page": "https://skilookout.com/webcams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Chair 1 base area",
+    "role": "base"
+   },
+   {
+    "name": "Summit lift top",
+    "role": "summit"
+   },
+   {
+    "name": "Chair 1 base",
+    "role": "base"
+   },
+   {
+    "name": "Chair 4 base",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "lutsen-mountains",
+  "name": "Lutsen Mountains",
+  "feed_key": "lutsen-mountains",
+  "cam_page": "https://www.lutsen.com/mountain-info/our-webcam",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Lutsen summit panorama",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "mad-river-glen",
+  "name": "Mad River Glen",
+  "feed_key": "mad-river-glen",
+  "cam_page": "https://www.madriverglen.com/live-web-cam/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Mad River Glen base lift",
+    "role": "base"
+   },
+   {
+    "name": "Single Chair lift line",
+    "role": "trail"
+   },
+   {
+    "name": "Base lodge rooftops",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "mad-river-mountain",
+  "name": "Mad River Mountain",
+  "feed_key": "mad-river-mountain",
+  "cam_page": "https://www.skimadriver.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "4 Star Express Lift",
+    "role": "trail"
+   },
+   {
+    "name": "Mad River base area",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "monarch",
+  "name": "Monarch",
+  "feed_key": "monarch",
+  "cam_page": "https://skimonarch.com/conditions/cams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Butterfly snow board",
+    "role": "stake"
+   },
+   {
+    "name": "Monarch snowy ridge trails",
+    "role": "trail"
+   },
+   {
+    "name": "Base area from deck",
+    "role": "base"
+   },
+   {
+    "name": "Monarch lift base",
+    "role": "base"
+   },
+   {
+    "name": "Snow stake",
+    "role": "stake"
+   }
+  ]
+ },
+ {
+  "slug": "mount-sunapee",
+  "name": "Mount Sunapee",
+  "feed_key": "mount-sunapee",
+  "cam_page": "https://www.mountsunapee.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Base lift loading area",
+    "role": "base"
+   },
+   {
+    "name": "Sunapee lift base",
+    "role": "base"
+   },
+   {
+    "name": "Mount Sunapee lift base",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "mt-ashland",
+  "name": "Mt Ashland",
+  "feed_key": "mt-ashland",
+  "cam_page": "https://www.mtashland.com/webcams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Mt Ashland Lodge",
+    "role": "base"
+   },
+   {
+    "name": "Lift tower summit view",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "mt-brighton",
+  "name": "Mt Brighton",
+  "feed_key": "mt-brighton",
+  "cam_page": "https://www.mtbrighton.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Mt Brighton base slope",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "mt-shasta-ski-park",
+  "name": "Mt Shasta Ski Park",
+  "feed_key": "mt-shasta-ski-park",
+  "cam_page": "https://www.skipark.com/winter/conditions",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Mt Shasta summit view",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "powder-mountain",
+  "name": "Powder Mountain",
+  "feed_key": "powder-mountain",
+  "cam_page": "https://powdermountain.com/conditions#webcams",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Powder Mountain summit ridge",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "powderhorn",
+  "name": "Powderhorn",
+  "feed_key": "powderhorn",
+  "cam_page": "https://www.powderhorn.com/webcams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Flat Top Fever base",
+    "role": "base"
+   },
+   {
+    "name": "Powderhorn chairlift line",
+    "role": "trail"
+   },
+   {
+    "name": "Snow stake",
+    "role": "stake"
+   }
+  ]
+ },
+ {
+  "slug": "sipapu",
+  "name": "Sipapu",
+  "feed_key": "sipapu",
+  "cam_page": "https://www.sipapu.ski/the-mountain/sipapu-webcams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Sipapu lift base",
+    "role": "base"
+   },
+   {
+    "name": "Sipapu base cabin",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "ski-santa-fe",
+  "name": "Ski Santa Fe",
+  "feed_key": "ski-santa-fe",
+  "cam_page": "https://www.skisantafe.com/conditions/webcams",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Chairlift and trail",
+    "role": "trail"
+   },
+   {
+    "name": "Santa Fe Express base",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "snow-trails",
+  "name": "Snow Trails",
+  "feed_key": "snow-trails",
+  "cam_page": "https://www.snowtrails.com/Cams",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Snow Trails slope",
+    "role": "trail"
+   },
+   {
+    "name": "Snow Trails slope",
+    "role": "trail"
+   },
+   {
+    "name": "Beginner lift base",
+    "role": "base"
+   },
+   {
+    "name": "Snow Trails slope",
+    "role": "trail"
+   },
+   {
+    "name": "Snow Trails lift slope",
+    "role": "trail"
+   }
+  ]
+ },
+ {
+  "slug": "snowbasin",
+  "name": "Snowbasin",
+  "feed_key": "snowbasin",
+  "cam_page": "https://www.snowbasin.com/the-mountain/web-cams",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Base lodge plaza",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "summit-at-snoqualmie",
+  "name": "Summit at Snoqualmie",
+  "feed_key": "summit-at-snoqualmie",
+  "cam_page": "https://www.summitatsnoqualmie.com/webcams#mobile-app-callout-anchor",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Summit chairlift in fog",
+    "role": "summit"
+   },
+   {
+    "name": "Base village plaza",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "sunlight",
+  "name": "Sunlight",
+  "feed_key": "sunlight",
+  "cam_page": "https://sunlightmtn.com/explore/mountain-status/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Storm/24 hour snow board",
+    "role": "stake"
+   },
+   {
+    "name": "Sunlight lift top",
+    "role": "summit"
+   },
+   {
+    "name": "Summit ridge view",
+    "role": "summit"
+   },
+   {
+    "name": "Storm snow board",
+    "role": "stake"
+   },
+   {
+    "name": "Summit lift top",
+    "role": "summit"
+   },
+   {
+    "name": "Summit ridge view",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "tamarack",
+  "name": "Tamarack",
+  "feed_key": "tamarack",
+  "cam_page": "https://tamarackidaho.com/about/webcams",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Tamarack summit ridge",
+    "role": "summit"
+   },
+   {
+    "name": "Summit Express top",
+    "role": "summit"
+   },
+   {
+    "name": "Mid Mountain snow stake",
+    "role": "stake"
+   },
+   {
+    "name": "Mountain Base weather view",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "terry-peak",
+  "name": "Terry Peak",
+  "feed_key": "terry-peak",
+  "cam_page": "https://terrypeak.com/webcams",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Chairlift line trail",
+    "role": "trail"
+   },
+   {
+    "name": "Chairlift line trail",
+    "role": "trail"
+   }
+  ]
+ },
+ {
+  "slug": "white-pass",
+  "name": "White Pass",
+  "feed_key": "white-pass",
+  "cam_page": "https://skiwhitepass.com/mountain-cams",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "White Pass 5800' snow stake",
+    "role": "stake"
+   },
+   {
+    "name": "White Pass base area",
+    "role": "base"
+   },
+   {
+    "name": "White Pass summit view",
+    "role": "summit"
+   },
+   {
+    "name": "Yurt area",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "whitetail",
+  "name": "Whitetail",
+  "feed_key": "whitetail",
+  "cam_page": "https://www.skiwhitetail.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Experts Choice Quad base",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "wildcat",
+  "name": "Wildcat",
+  "feed_key": "wildcat",
+  "cam_page": "https://www.skiwildcat.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Wildcat base lodge",
+    "role": "base"
+   },
+   {
+    "name": "Wildcat Snow Stake",
+    "role": "stake"
+   },
+   {
+    "name": "Wildcat base area",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "wilmot",
+  "name": "Wilmot",
+  "feed_key": "wilmot",
+  "cam_page": "https://www.wilmotmountain.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Covered carpet lift slope",
+    "role": "trail"
+   },
+   {
+    "name": "Wilmot main slope",
+    "role": "trail"
+   }
+  ]
+ },
+ {
+  "slug": "wintergreen",
+  "name": "Wintergreen",
+  "feed_key": "wintergreen",
+  "cam_page": "https://www.wintergreenresort.com/mountain-report-cams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Wintergreen trail view",
+    "role": "trail"
+   },
+   {
+    "name": "Wintergreen lift loading area",
+    "role": "base"
+   },
+   {
+    "name": "Wintergreen base lodge",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "winterplace",
+  "name": "Winterplace",
+  "feed_key": "winterplace",
+  "cam_page": "https://winterplace.com/mountain/resort-cam",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Lift 5 base",
+    "role": "base"
+   },
+   {
+    "name": "Winterplace base slope",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "wisp",
+  "name": "Wisp",
+  "feed_key": "wisp",
+  "cam_page": "https://www.wispresort.com/mountain-report-cams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Wisp lift line trail",
+    "role": "trail"
+   },
+   {
+    "name": "Base mini golf area",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "appalachian-ski-mtn",
+  "name": "Appalachian Ski Mtn",
+  "feed_key": "appalachian-ski-mtn",
+  "cam_page": "https://appskimtn.com/live-cams",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Appalachian slope looking down",
+    "role": "trail"
+   },
+   {
+    "name": "App Ski Mtn lift base",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "slug": "massanutten",
+  "name": "Massanutten",
+  "feed_key": "massanutten",
+  "cam_page": "https://www.massresort.com/snow-sports/conditions-webcams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Massanutten snowmaking slope",
+    "role": "trail"
+   },
+   {
+    "name": "Massanutten snowmaking trail",
+    "role": "trail"
+   },
+   {
+    "name": "Massanutten summit weatherstem",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "ski-cooper",
+  "name": "Ski Cooper",
+  "feed_key": "ski-cooper",
+  "cam_page": "https://www.skicooper.com/weather-webcams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "RidgeCam snowy clearing",
+    "role": "trail"
+   },
+   {
+    "name": "Snow stake",
+    "role": "stake"
+   },
+   {
+    "name": "PHQ Cam summit view",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "spirit-mountain",
+  "name": "Spirit Mountain",
+  "feed_key": "spirit-mountain",
+  "cam_page": "https://spiritmt.com/live-cam/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Spirit Mountain lift top",
+    "role": "summit"
+   }
+  ]
+ },
+ {
+  "slug": "bryce-resort",
+  "name": "Bryce Resort",
+  "feed_key": "bryce-resort",
+  "cam_page": "https://www.bryceresort.com/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Bryce chairlift slope",
+    "role": "trail"
+   }
+  ]
+ },
+ {
+  "slug": "cataloochee",
+  "name": "Cataloochee",
+  "feed_key": "cataloochee",
+  "cam_page": "https://cataloochee.com/the-mountain/webcams/",
+  "existing": false,
+  "known": [],
+  "feed_cams": [
+   {
+    "name": "Cataloochee base slope",
+    "role": "base"
+   }
+  ]
+ }
+]

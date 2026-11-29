@@ -1,0 +1,92 @@
+#!/usr/bin/env node
+// Ski sprint fact pages (owner D64, 2026-11-29). Plain code, no model: for each resort, read its home page,
+// find its own links to tickets, lessons, childcare, deals, getting-here, trail map and snow report, read
+// those pages once (the deal watcher's robots.txt, Crawl-delay and block-page rules), and keep only the
+// lines that can hold a family fact (prices, ages, passes, travel). Output goes to a workflow artifact,
+// not the repo: a later step quotes facts from it, and code checks every quote is in these lines.
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { fetchSource, pageText } from "./deal-watch.mjs";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+export const UA_TOKEN = "FamilyTripwiseFacts";
+export const UA = `${UA_TOKEN}/1.0 (+https://familytripwise.com/)`;
+const KINDS = [
+  ["tickets", /lift[- ]?tickets?|\btickets?\b|day[- ]passes?/i],
+  ["lessons", /lessons?|ski[- ]?school|snowsports? school|ski (and|&) ride|ride school|kids? (camps?|programs?)|learn to/i],
+  ["childcare", /child ?care|daycare|nursery|kids'? club/i],
+  ["deals", /deals?|offers?|specials?|kids ski free|discounts?/i],
+  ["passes", /season pass|passes\b|epic|ikon|indy/i],
+  ["getting_here", /getting here|directions|getting there|how to get|travel|location|parking|shuttle/i],
+  ["trail_map", /trail ?maps?|mountain map/i],
+  ["report", /snow report|conditions|mountain report|lift status|terrain status/i],
+];
+const FACT_LINE = /\$\s?\d|\b(age[sd]?|years?|yrs?|kids?|child(ren)?|youth|junior|toddler|teen|lessons?|tickets?|free|airport|miles|hours?|drive|minutes|shuttle|parking|epic|ikon|indy|mountain collective|season pass|opening|open(s|ed)?|closed|magic carpet|beginner|tubing|childcare|daycare|nursery|potty)\b/i;
+
+export function linksOf(html, base) {
+  const out = [];
+  const host = new URL(base).hostname.replace(/^www\./, "");
+  for (const m of html.matchAll(/<a\b[^>]*href=["']([^"'#]+)["'][^>]*>([\s\S]*?)<\/a>/gi)) {
+    let url;
+    try { url = new URL(m[1], base); } catch { continue; }
+    if (!/^https?:$/.test(url.protocol) || url.hostname.replace(/^www\./, "") !== host) continue;
+    const text = m[2].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 80);
+    out.push({ url: url.href.replace(/#.*$/, ""), text });
+  }
+  return out;
+}
+export function pickLinks(links, max = 9) {
+  const chosen = new Map();
+  for (const [kind, re] of KINDS) {
+    const hits = links.filter((l) => re.test(l.text) || re.test(decodeURIComponent(new URL(l.url).pathname).replace(/[-_/]/g, " ")));
+    for (const h of hits.slice(0, kind === "lessons" || kind === "tickets" ? 2 : 1)) if (!chosen.has(h.url)) chosen.set(h.url, { ...h, kind });
+  }
+  return [...chosen.values()].slice(0, max);
+}
+export function factLines(text) {
+  const seen = new Set();
+  return text.split("\n").map((l) => l.replace(/\s+/g, " ").trim()).filter((l) => l.length >= 4 && l.length <= 400 && FACT_LINE.test(l) && !seen.has(l) && seen.add(l)).slice(0, 120);
+}
+
+async function readResort(r, ctx, log) {
+  const home = r.home ?? new URL(r.cam_page).origin + "/";
+  const out = { slug: r.slug, name: r.name, home, read_at: new Date().toISOString(), pages: [] };
+  const h = await fetchSource(home, ctx);
+  if (h.kind !== "ok") { out.pages.push({ url: home, kind: h.kind, reason: h.reason }); log(`${r.slug}: home ${h.kind}`); }
+  const links = h.kind === "ok" ? pickLinks(linksOf(h.html, h.finalUrl ?? home)) : [];
+  const extra = (r.known ?? []).map((u) => ({ url: u, kind: "known", text: "" }));
+  const targets = [...new Map([...extra, ...links].map((l) => [l.url, l])).values()].slice(0, 12);
+  if (h.kind === "ok") { const t = pageText(h.html); out.pages.push({ url: home, kind: "home", title: t.title, lines: factLines([t.title, t.h1, ...t.lines].join("\n")) }); }
+  for (const l of targets) {
+    if (l.url === home) continue;
+    const res = await fetchSource(l.url, ctx);
+    if (res.kind !== "ok") { out.pages.push({ url: l.url, kind: l.kind, fetch: res.kind, reason: res.reason }); continue; }
+    const t = pageText(res.html);
+    out.pages.push({ url: l.url, kind: l.kind, title: t.title, lines: factLines([t.title, t.h1, ...t.lines].join("\n")) });
+  }
+  log(`${r.slug}: ${out.pages.filter((p) => p.lines).length}/${out.pages.length} pages read`);
+  return out;
+}
+
+async function main() {
+  const resorts = JSON.parse(fs.readFileSync(path.join(ROOT, "docs/plan/ski-sprint-resorts.json"), "utf8"));
+  const only = process.env.ONLY ? new Set(process.env.ONLY.split(",")) : null;
+  const list = resorts.filter((r) => !only || only.has(r.slug));
+  const ctxFor = () => ({ fetchImpl: fetch, robotsCache: new Map(), lastFetchAt: new Map(), sleep: (ms) => new Promise((res) => setTimeout(res, ms)), now: () => Date.now(), userAgent: UA, token: UA_TOKEN, minDelayS: 1 });
+  const results = [];
+  const queue = [...list];
+  // Different resorts are different hosts, so several run at once; each host is read one page at a time.
+  await Promise.all(Array.from({ length: 8 }, async () => {
+    const ctx = ctxFor();
+    while (queue.length) {
+      const r = queue.shift();
+      try { results.push(await readResort(r, ctx, console.log)); } catch (err) { results.push({ slug: r.slug, error: String(err).slice(0, 200) }); console.log(`${r.slug}: error ${err}`); }
+    }
+  }));
+  const dir = path.join(ROOT, "out");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "resort-fact-pages.json"), JSON.stringify(results.sort((a, b) => a.slug.localeCompare(b.slug)), null, 1));
+  console.log(`wrote ${results.length} resorts`);
+}
+if (process.argv[1] === fileURLToPath(import.meta.url)) main();

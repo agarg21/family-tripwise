@@ -1,0 +1,37 @@
+name: Resort fact pages
+
+# Ski sprint (owner D64, 2026-11-29): read each resort's own tickets, lessons, childcare, deals and
+# getting-here pages once, with robots.txt and Crawl-delay obeyed (tools/resort-facts-fetch.mjs), and keep
+# only fact-bearing lines as a workflow artifact (not committed). Started by hand; never on a schedule.
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Comma-separated resort slugs (blank = all)"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+      - name: Read fact pages
+        env:
+          ONLY: ${{ inputs.only }}
+        run: node tools/resort-facts-fetch.mjs
+      - name: Upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: resort-fact-pages
+          path: out/resort-fact-pages.json
+          retention-days: 14
