@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-11-29 transactions=11
-run: {id: 2026-11-29T18:04Z, started_at: 2026-11-29T18:04Z}
-last_public_release: 61192cba G20 Orlando family hotel rooms by setup (release.json 11-29)
+today: 2026-11-29 transactions=12
+run: none
+last_public_release: dcd601ff G16 theme-park Christmas prices SWO/SDC (release.json 11-29)
 active: none
 
 ## Holds (what, unblock)
@@ -26,4 +26,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 4 in 11-12 snapshot | ≥7 |
 
 ## Last run
-- 11-29 17:05Z G20 Orlando: new orlando-family-hotel-rooms.html (12 hotels, Jan 22-24 family-of-4 $191-$389) live 61192cba; 3 reviews pass (persona 3.67, design 4.0 c2). Next G20 Las Vegas.
+- 11-29 18:05Z G16 holiday parks: SeaWorld Orlando $61.99 sale (≈ $248, LTO 11-28) and Silver Dollar City $95 any-day (≈ $380; $79 Deal Day Nov 30 only, read 11-29) live dcd601ff; integrity c2 PASS_WITH_P3, persona 3.92, design 3.86.
+- Resort-status dispatch: first run after 18:30 UTC (none for today yet).
