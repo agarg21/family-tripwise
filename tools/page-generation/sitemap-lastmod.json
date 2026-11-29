@@ -6,12 +6,16 @@
       "lastmod": "2026-11-03"
     },
     "about.html": {
-      "sha256": "490a6ad9b84e8e3823b2a04b09d5fc03e443383de1ed6c24c5c97406b3726052",
-      "lastmod": "2026-11-13"
+      "sha256": "ac0b4e72ca732eb95d953495803d15f21752d2e2bb03ca0ceeea560e5ef6ed10",
+      "lastmod": "2026-11-29"
     },
     "contributors/miles-rowan.html": {
       "sha256": "d38296395cb5e072ec3688cafb3f422af900c12651226a146834ea87323882e9",
       "lastmod": "2026-11-13"
+    },
+    "contributors/apoorva-garg.html": {
+      "sha256": "57e97deb3d61dbec4825dcaad53ad566d1538f55c97895aa655660a868717d6c",
+      "lastmod": "2026-11-29"
     },
     "privacy.html": {
       "sha256": "7933ccf5092598e5da8e7dda2461646c406d15fce399247599df389ac6bb2dcd",
@@ -22,424 +26,424 @@
       "lastmod": "2026-11-08"
     },
     "this-week/index.html": {
-      "sha256": "a198db2065025f4c55641151902f45a623312b54542ca0779a8a5d8d13ea6627",
+      "sha256": "e0e77964cae4059bfd109c727e4039df74ee28d326ceeb6d9e3bcbff4b8c5bc6",
       "lastmod": "2026-11-29"
     },
     "deals/index.html": {
-      "sha256": "94b4c622f02e61d3cbd27f3def6a46cad149aee9dffb68a72322802b69c926de",
+      "sha256": "a730d0928a53d8fc4b963ed7439110b517db965d4a336862081a999242f09a39",
       "lastmod": "2026-11-29"
     },
     "deals/black-friday-family-travel-deals.html": {
-      "sha256": "c0eac92fbdb47d8ca0772a2d61e43d17a1988e4bc07a1d7c9bd3e8412ec0c6c0",
+      "sha256": "3d2c536e997bb0b4afc34a37fed383f79a7342f4a16835cf016319a16c3ce05c",
       "lastmod": "2026-11-29"
     },
     "deals/seaworld-passes.html": {
-      "sha256": "df4640062a7f8a7a0a8b7166ff1e43b329b01ffe228ce109919cb1bcc2845f02",
+      "sha256": "4a34831ec1765605a1209cfeb94df75c0a006ef13164bc544e5754c5c303f7ac",
       "lastmod": "2026-11-29"
     },
     "deals/six-flags-passes.html": {
-      "sha256": "5bcc447bd6282c5c0a03da2b8572b298cbddff65bfd7e2b451164f2235b8ca2a",
-      "lastmod": "2026-11-28"
+      "sha256": "3030df4e665080ffe75586e1c6279e80bea111283e8287bd8ee9a4895df69ef7",
+      "lastmod": "2026-11-29"
     },
     "deals/sesame-place-passes.html": {
-      "sha256": "a98fb66839a19533ab0a2cc6b5c3e7f1162f3a99df7c77a7c028f66cf2bfee38",
+      "sha256": "20b76553a587df543bc5bd8fdf3355826f2369f8daf5cea58926d351416ac033",
       "lastmod": "2026-11-29"
     },
     "deals/legoland-passes.html": {
-      "sha256": "591b9ddffb5fbb081996184809c16546f369cb9037e80babf888ddfc7152c20f",
-      "lastmod": "2026-11-27"
+      "sha256": "b3d21efecb0c742efb69ab90d54ba9565a1acad6488b77b2ad480c9b1cb826b6",
+      "lastmod": "2026-11-29"
     },
     "deals/busch-gardens-passes.html": {
-      "sha256": "b63725034056d820f0f214c2f01012cbf434cdf50c5461b18e48492c82f1ba60",
-      "lastmod": "2026-11-28"
+      "sha256": "94c59da7d7901db9bf208ce7739e401cf24b60294c4d013c0629ce0002c987ea",
+      "lastmod": "2026-11-29"
     },
     "deals/club-med-all-inclusive-kids-under-4.html": {
-      "sha256": "88b6e131c63634e7a5be45e8f3af46c22e44fe136e6317c2e8badac48f5e58da",
+      "sha256": "edb7d2090e27048a9148f8db0f986fb0e82ea02fff7ebf209caf532496fe71b1",
       "lastmod": "2026-11-29"
     },
     "deals/seaworld-orlando-2027-fun-card.html": {
-      "sha256": "bb26462a06c3843af5b91b4de67a90b15e6361bdc60319ebaacb4eae2965f7c1",
+      "sha256": "994401d8fd686423420935433ffec46a33b233bd99027dcf9a3460e37d010989",
       "lastmod": "2026-11-29"
     },
     "deals/seaworld-san-antonio-2027-season-pass.html": {
-      "sha256": "c4c82b7f9efc6399a2cc70f9d0ac019b6b094e200ba404663d0169127462179a",
+      "sha256": "70fe4531734e1e949230eb7e4f7872dc2ae399664fad9f0f9f3cb86fbc281eba",
       "lastmod": "2026-11-29"
     },
     "deals/sesame-place-san-diego-2027-silver-pass.html": {
-      "sha256": "66dd0cb509527f9f78b5f83e9057dbcecbb8a806612fe738a479eb9fe6243fa4",
+      "sha256": "894584747d00945cea53b5293ee10e54fd9032ed210d30b47d1c134c42a18ce0",
       "lastmod": "2026-11-29"
     },
     "deals/atlantis-bahamas-cyber-sale-2026.html": {
-      "sha256": "954df9ec68f912d1701f00a807b7115057d947dfc465d015a700ffeaa8c838bc",
+      "sha256": "11bdd46a8eaacdd629048ba73ecf26f0f1163ee2b49cdbafe2d901cd6b9504f8",
       "lastmod": "2026-11-29"
     },
     "deals/legoland-new-york-2027-season-pass.html": {
-      "sha256": "7717091c0bff3b541f2b74532c8802d3b1fade66ed945b1c41819c3e478de484",
+      "sha256": "7c802cb04c72c76ede5964d03a2e50b5b91cc3a6364f610330c593aa36ba5404",
       "lastmod": "2026-11-29"
     },
     "deals/legoland-california-annual-pass.html": {
-      "sha256": "2e086ed7005d4f6b90f8953dae8099a52b994d3df5c88603e968ced4593ddc76",
+      "sha256": "48f0650267a7a28e4a6236a8dc3e3f2dfcf151c21f498eb6f2965da6a020ceff",
       "lastmod": "2026-11-29"
     },
     "deals/legoland-florida-annual-pass.html": {
-      "sha256": "b8e3cc21348362f8fba7fa9915e00e46c26b23d288f0b856727a5bf60902bf2b",
+      "sha256": "b3a086ecf15d49bc38c1e3b6df2c1b27952625376391e0609db9538a56216699",
       "lastmod": "2026-11-29"
     },
     "deals/deer-valley-kids-ski-free-week.html": {
-      "sha256": "01c68cdab3be5508158970432c8a7f70975dcde12ffc8a0d72236fa425b5c92a",
+      "sha256": "90d303ca6e1549768c06f8891ac1643edda593f451c9b5d07b004769fbca3764",
       "lastmod": "2026-11-29"
     },
     "deals/beaches-black-friday-unlocked-2026.html": {
-      "sha256": "c99a8e995fadacf046a451622fb12679d139afc11009f978e9b2df76f1aa1c43",
+      "sha256": "77093da7f2cf28e029aa564cec07fd82af02dfdc1528ae0776faed47d62ef799",
       "lastmod": "2026-11-29"
     },
     "deals/six-flags-great-adventure-2027-silver-pass.html": {
-      "sha256": "dd56956ca55c672b37d85311a6fd466313e745bb3916f8a0497d0fd7cf1123f8",
+      "sha256": "617e485875dc80876c132816ae66969d4114ed07af77187264dcee374385ac80",
       "lastmod": "2026-11-29"
     },
     "deals/six-flags-fiesta-texas-2027-silver-pass.html": {
-      "sha256": "f3b45c4ca6d2494f5721f9cf337548c65113e20f33d09564456b96e3d1eafe65",
+      "sha256": "a2033456bac6dff73d249b5d4d80f5cb494031b42de3244c7cee0a48ef33ddc0",
       "lastmod": "2026-11-29"
     },
     "deals/six-flags-great-america-2027-silver-pass.html": {
-      "sha256": "104a1b0dd0662da456172eb0b241cdaf418e5ae00e789d33efc70415b95cd6e1",
+      "sha256": "6052071762b9588bde7c8db6905639c5f1e47cd9af1b67e2b97394bcdf47de4f",
       "lastmod": "2026-11-29"
     },
     "holidays/theme-park-christmas-events-with-kids.html": {
-      "sha256": "b5dc3f5a9ba86f408ec23372456e5a7d44077d48eacebf9a0069ee54fac21848",
+      "sha256": "31bd466ca0c366fad037957047d13531614dd6900094f2bf72ee450a4c8bda52",
       "lastmod": "2026-11-29"
     },
     "holidays/san-diego-christmas-with-kids.html": {
-      "sha256": "111ab80fb883ace369d475d461a8ba1e3a66cebcc4265b63ae9345b4e7d5492f",
-      "lastmod": "2026-11-28"
+      "sha256": "0704ad20c278c21bbab5d2e96f6be912c2412de36c614c848d04efae2e8408e9",
+      "lastmod": "2026-11-29"
     },
     "holidays/orlando-christmas-with-kids.html": {
-      "sha256": "6a292d08f7dcd76975aadc331e19f6b6909e0e38a8aa67cf43f7ef368ee9c740",
+      "sha256": "52e93444c163dedea99cf18e9f95ba131ce856289b6c4662d3a5cd0e2d8aa73b",
       "lastmod": "2026-11-29"
     },
     "holidays/san-antonio-christmas-with-kids.html": {
-      "sha256": "cba06b6ac53ae2e0b952743d0d8d0451b8c41dc569a86934d5e6e569743d062d",
+      "sha256": "4647fe4efd4cdd6fb8cac36bd521d67412a3affa9fea5bb5bf775d0307940fc2",
       "lastmod": "2026-11-29"
     },
     "holidays/washington-dc-christmas-with-kids.html": {
-      "sha256": "72bac0ceed816b653b965690f1ef6872b79d4f763f0dd0139f06022cc6ee0a21",
-      "lastmod": "2026-11-25"
+      "sha256": "979e403fd99957bd8c030010c346a80f90b34e5c44646430c5efe9b0f2057ec4",
+      "lastmod": "2026-11-29"
     },
     "holidays/new-york-city-christmas-with-kids.html": {
-      "sha256": "38975e72b65a3b0a37048db3898ed8aae7b96ea7f7b37cec868286d0f8c85ea0",
+      "sha256": "86d216c29e9cff746304199a85627e852fcae44b97714da6d7ac68de02c3ece5",
       "lastmod": "2026-11-29"
     },
     "holidays/chicago-christmas-with-kids.html": {
-      "sha256": "24e5ba512d2aa15c205454fd6c6b9d437508a4de9e09cb00459db7e9c0140795",
+      "sha256": "87c1f619e433d1ac500e1a276398bbebb78b938ca7496dc212cf08cd02daa66e",
       "lastmod": "2026-11-29"
     },
     "holidays/boston-christmas-with-kids.html": {
-      "sha256": "3737224a9805c842cf0220e3f9984c1f71b635b5cbaef0bbf7b037648f7532e3",
-      "lastmod": "2026-11-25"
+      "sha256": "8028979374f7654e499afd86cebdd62e3d6302d9f20ff7d0343e0defe508f72c",
+      "lastmod": "2026-11-29"
     },
     "holidays/las-vegas-christmas-with-kids.html": {
-      "sha256": "3f3a63bcc9701dd97f5e9473b8f28d1f5bce76ea1e474d4ea94afa2ec6228f27",
-      "lastmod": "2026-11-26"
+      "sha256": "51a434a8f159c5e6050ed8deaf53a87c492d16bad6f8775c17fc996df5a710ea",
+      "lastmod": "2026-11-29"
     },
     "ski/skiing-near-new-york-city-with-kids.html": {
-      "sha256": "7949f632e5933dc59a9a46fe6a7d84bf5fbae3e9b90fef339a6f8d3aaae0d151",
-      "lastmod": "2026-11-17"
+      "sha256": "2fe2f81eb293750642de6f09b38caf7fe9b2f13861a00513adf8bb7d05d773a9",
+      "lastmod": "2026-11-29"
     },
     "ski/skiing-near-boston-with-kids.html": {
-      "sha256": "9595fc9561c871a0123b35eb1ac24046b0bd9a5f928a9979b3f6e9be797c1b1c",
-      "lastmod": "2026-11-24"
+      "sha256": "16c4fbad324f998ed262a9ce1d60628d9638a1bdbbe878efa65b6cae323c676f",
+      "lastmod": "2026-11-29"
     },
     "ski/skiing-near-chicago-with-kids.html": {
-      "sha256": "7fb924b24e144fdf9603e03299ee9eb9678c5db3502f11a20400e9f974f3603d",
-      "lastmod": "2026-11-24"
+      "sha256": "8e80c0f594d318d9f6ed7b8f0caf24c4cde3e9cbb6e0da612a9bcc5faf66f944",
+      "lastmod": "2026-11-29"
     },
     "ski/skiing-near-washington-dc-with-kids.html": {
-      "sha256": "d65acc1973f1753997d082023d53e522181dd3670259cd1f5e2cac6f7ab9b9dd",
-      "lastmod": "2026-11-24"
+      "sha256": "093b7c72b493dadbd50c25f9934645cafa84d809f7544068b087d8a696e51874",
+      "lastmod": "2026-11-29"
     },
     "ski/skiing-near-las-vegas-with-kids.html": {
-      "sha256": "71b511f3a169c1b3cc14bcc4256a18e624c7bfa16440070338ad10ee58286dab",
-      "lastmod": "2026-11-25"
+      "sha256": "c55abd5804ed7d38a6f5b553bb46f91aa3b6ba476a6329f84f935cfeb1facac6",
+      "lastmod": "2026-11-29"
     },
     "ski/snow-tubing-near-new-york-city-with-kids.html": {
-      "sha256": "1ab315baddc9f79e772d5ae7d0d0cefc380557c1bab3888304e47c5db260ca03",
-      "lastmod": "2026-11-24"
+      "sha256": "893af1f8562c6beb9c72cc295273e92c743bbf5569f3ae1c0831faa41ff32c09",
+      "lastmod": "2026-11-29"
     },
     "ski/okemo-conditions.html": {
-      "sha256": "09367c8a0caee2463391a581da2245168f666eea54ef63dd3518445334012f2e",
-      "lastmod": "2026-11-28"
+      "sha256": "c340364e90f6c4a0a401745deaf46423e2e1e574afbcfdadd89dae0948aa21d3",
+      "lastmod": "2026-11-29"
     },
     "ski/mount-snow-conditions.html": {
-      "sha256": "26f2ac72c61aed491800f8f16a4b79f1cb51aa8330099ba4ecab060dcd89afd7",
+      "sha256": "c982f857f8852f082f73ab2dae08894cd128ef7ca2e290d20bd8facae59280fe",
       "lastmod": "2026-11-29"
     },
     "ski/hunter-mountain-conditions.html": {
-      "sha256": "f535be82fb36e412d703f4c96846cc2749e84c6d6fa647baea92df131860c930",
+      "sha256": "72319171e0c3e79f28e69a279ccb19a67fe80ce457018b352e4ef494a1c07a5a",
       "lastmod": "2026-11-29"
     },
     "ski/windham-conditions.html": {
-      "sha256": "c9a7948f65ef220a93bae2a35f3029866fa071c711efb199a541d62fb01afff0",
+      "sha256": "ac63bc85d99d6ab736ae7f926ffde3f2fd36712ddec40d0638d51444f8a15df2",
       "lastmod": "2026-11-29"
     },
     "ski/killington-conditions.html": {
-      "sha256": "78be48cd5e40cbc8e0961c20bc1cfdd1e8dd417ed07bbeeb44cc4f4f14da353f",
+      "sha256": "72d1a4df9029c4c111dda1169f6d544e0ebcc1357270480e25b92b53f07f1be3",
       "lastmod": "2026-11-29"
     },
     "ski/jay-peak-conditions.html": {
-      "sha256": "1ac0561cc91d5120109529a24ec7f88ae2b06097b9b242f188eba1d52c59f669",
+      "sha256": "669bdac3f307c2ebb23a017d65826d6da348c30f10f397190963f7eea4a929cc",
       "lastmod": "2026-11-29"
     },
     "ski/stowe-conditions.html": {
-      "sha256": "8cfe11575ce0c0abf71e670fd92e2f0e7158c16c8144b902b6f277b591aa2268",
+      "sha256": "686330c7b16019d933cbdf107a942e40d29bd0216b5c3522001a8cbf32cff7e7",
       "lastmod": "2026-11-29"
     },
     "ski/sugarbush-conditions.html": {
-      "sha256": "c7df783bbb3ac1d215dd07ee431a687becd41ca3d160b50299ec0ea685e9182d",
-      "lastmod": "2026-11-28"
+      "sha256": "49be6ef166039876768d932e08444b0c111ed837f1c67cfc539d7203a47727a8",
+      "lastmod": "2026-11-29"
     },
     "ski/stratton-conditions.html": {
-      "sha256": "18cb94a33068fb9682f131ba57e8eae9b859e5b143814232c93153ec78f0b0c7",
-      "lastmod": "2026-11-28"
+      "sha256": "bf0d278023bf27f545554dbe70d947e442051cf00d8059e6d2c150b290292aff",
+      "lastmod": "2026-11-29"
     },
     "ski/seven-springs-conditions.html": {
-      "sha256": "4d0e6748243227da5576e474b40cf030309420546e6c543d80c3c5c34318d09c",
+      "sha256": "f5ed234fec90cf62a74626f950d60903aac535db7b8dc65016ba579866babb2e",
       "lastmod": "2026-11-29"
     },
     "ski/winter-park-conditions.html": {
-      "sha256": "1d901066cab2ae867abb2ea96b6b0537a4a1d06d130a9d29e5248a68ac110e21",
-      "lastmod": "2026-11-28"
+      "sha256": "d385f19386afffcc72ba6518743f07d6a60904b890d67f35d54b64e4d09ce572",
+      "lastmod": "2026-11-29"
     },
     "ski/bogus-basin-conditions.html": {
-      "sha256": "f8e5e1aab90b1108877b49a52e2713d5135e900c61693a8505951221d430f067",
-      "lastmod": "2026-11-28"
+      "sha256": "d1e20ec076d3d08bef177c1986625cc113acc204e210348fffadf6fadb19b41c",
+      "lastmod": "2026-11-29"
     },
     "ski/breckenridge-conditions.html": {
-      "sha256": "ab621ea94b8ca52272c1fce21e7dba18042c60fc650387c550f08d2814b507dd",
+      "sha256": "64b1b49b166aa3ab1334365e2c5412b5bfce610a9983aa0f3c89ba66e830a59a",
       "lastmod": "2026-11-29"
     },
     "ski/park-city-conditions.html": {
-      "sha256": "1c0e0e552a96d02c58e4060e023a322932ba5f926c72783dfa1bafe6ef79f983",
+      "sha256": "90bed11c9ec4a464c86db3fd81703d02b404a3a373ab3e147c1d6278e8612467",
       "lastmod": "2026-11-29"
     },
     "ski/vail-conditions.html": {
-      "sha256": "f4a0b350b3568b9e12177928c8952fc94ddf1aad41306600d394e682e17534b7",
+      "sha256": "1ff4255782f0100a5eab5adb58437b08f2c57ebaf135cde7386e75156edc7783",
       "lastmod": "2026-11-29"
     },
     "ski/keystone-conditions.html": {
-      "sha256": "9d29fa2e8a8a3d5749747067d3dddcd11e217678fe9cfa61e293b8c95b17ae9b",
+      "sha256": "d776adbaaf7a2aea8165b393d8c91af861aa15dcf8c433e90a4af6cf815fb679",
       "lastmod": "2026-11-29"
     },
     "ski/copper-mountain-conditions.html": {
-      "sha256": "1e0f568a276dece507a441ea147478ef884c5bc572dbb04ab3b53c98504078be",
-      "lastmod": "2026-11-28"
+      "sha256": "8ae8b97fadadee4f118eb6d140b7e1530afcff494a6f032a6aff5bd57a5c32a5",
+      "lastmod": "2026-11-29"
     },
     "ski/telluride-conditions.html": {
-      "sha256": "d3a8f7116ed9077590164e4a0c540952fbda6c6fb92cec7264e778774bda6cd0",
-      "lastmod": "2026-11-28"
+      "sha256": "f14b08ba89b79aed17f9ecc41e2da7157bb91d4924ffe177a8f297c2c87c0efc",
+      "lastmod": "2026-11-29"
     },
     "ski/crested-butte-conditions.html": {
-      "sha256": "0d5e5e44f12994b6ac3593db3a598fa7f541095f85fcf42822cff625a20654ac",
+      "sha256": "5256c552fed0c3dfccb06c972310f849533d56e54c0329ea1d388b9ff54e368d",
       "lastmod": "2026-11-29"
     },
     "ski/snowbird-conditions.html": {
-      "sha256": "520c6b7f54bc0f825bf5dbff8522c75fb4507a023dd40db04fbfc4e439b8b372",
-      "lastmod": "2026-11-28"
+      "sha256": "deaefa38ee4674ff6fe539a670c8e737a2fef50e968a62c4b554c8e35953b982",
+      "lastmod": "2026-11-29"
     },
     "ski/alta-conditions.html": {
-      "sha256": "cb0b35a8b23ff6d70ced4d5cd103874979b8b4aad695fed9e5140db9961aac96",
-      "lastmod": "2026-11-28"
+      "sha256": "d2bc6d196c2d94ac229aac8f206c0f7e47d670aeb1e21395253e933c86f9aff5",
+      "lastmod": "2026-11-29"
     },
     "ski/jackson-hole-conditions.html": {
-      "sha256": "6348173a84786e1e6fd8edc9c6d450d098c7b4295e3172ec7dc6e80331aa32c0",
-      "lastmod": "2026-11-28"
+      "sha256": "5cd87b3b6d07c77fbcdfcbe067cd8b470ec36c34b5dcaa08851a7d4df957a560",
+      "lastmod": "2026-11-29"
     },
     "ski/mt-bachelor-conditions.html": {
-      "sha256": "667ce6534f8d5c74af41b73ee9c979a388e8ec4bcf43b4e30be3e3a9313df4c8",
-      "lastmod": "2026-11-28"
+      "sha256": "c7470464a65bfc85ffd58be017d484d38a09d76c17acaafe295a683d2f56474f",
+      "lastmod": "2026-11-29"
     },
     "ski/timberline-conditions.html": {
-      "sha256": "9cb48c090ef8d45b6dda9e01cc67cd1bc9fa77c690dbf69686a708f6440ad5cd",
-      "lastmod": "2026-11-28"
+      "sha256": "fde42ddcfed9f153ecfac868166cf096bddefee6487e80081af3c34e0a8a748e",
+      "lastmod": "2026-11-29"
     },
     "ski/heavenly-conditions.html": {
-      "sha256": "92993abba1d9e71e8ab4a20e73bcf517b0e31b621ea5d99128ad4f2452b1eaa9",
+      "sha256": "89d8f40c1d77201c0287fd3edd545ea1581ce87143fc936ddf512dafdfbf2c4d",
       "lastmod": "2026-11-29"
     },
     "ski/kirkwood-conditions.html": {
-      "sha256": "e806add464633ec130a9d0ba331e7a7402ccac0acee38ee06d6b19758757aea4",
+      "sha256": "2e0933a79327a642d71066d631c6a8caffdeb451b2053604a63bafa0058ec3e8",
       "lastmod": "2026-11-29"
     },
     "ski/northstar-conditions.html": {
-      "sha256": "cee6cd4d34837f6d167be08ca84ac5f833ff72e5c72c651b36e799d348cd47d6",
+      "sha256": "e641de8aba1684f20298facbf0bac322b8925ed86035d4c15ae4a8816680bad5",
       "lastmod": "2026-11-29"
     },
     "ski/stevens-pass-conditions.html": {
-      "sha256": "9d7149376fc204ec697a9c9100e0073f8e0530fa800dc725f22c1b20bc1a2e64",
-      "lastmod": "2026-11-28"
+      "sha256": "fc31d356758b66bf4923f380b406978b40a436f3d694f169fbe94d041ff6f308",
+      "lastmod": "2026-11-29"
     },
     "ski/wolf-creek-conditions.html": {
-      "sha256": "7ab967b0499b7d2dbb526c7d00e31f8d466fe37a16062569c7499417566d12af",
-      "lastmod": "2026-11-28"
+      "sha256": "716388b79691cff6e1555739037c72cb5d74b9595a4eb864e5ef2955ed28439f",
+      "lastmod": "2026-11-29"
     },
     "ski/deer-valley-conditions.html": {
-      "sha256": "750ea13c225df98453dd0baebfa8235e944cd9b05b7fedd2c787930db6cbd537",
-      "lastmod": "2026-11-28"
+      "sha256": "8270a91167b5a19454dddb8a55195bdbfd7f1697fec92da192fce5cd38728856",
+      "lastmod": "2026-11-29"
     },
     "ski/holiday-valley-conditions.html": {
-      "sha256": "65f2631dd2576505b90c1791b2fec98f503cf2c96f19b3a4c3bea72bb8107c46",
-      "lastmod": "2026-11-28"
+      "sha256": "db166485b544eeb5499f8acf4716a91f6a924a52257e48a7f88af9ba6598a816",
+      "lastmod": "2026-11-29"
     },
     "holidays/holiday-hotel-prices-family-of-4.html": {
-      "sha256": "de3f3f21bc8f75ab85bda7399811a4723eb9d26fe13e28b3008df8b0fb9fda05",
-      "lastmod": "2026-11-22"
+      "sha256": "94a1e3754fe1dc7fad6f326a796a8d0032e14f01bbfa70302e17545c59b3cdeb",
+      "lastmod": "2026-11-29"
     },
     "where-to-stay/cancun-family-resorts.html": {
-      "sha256": "3082b5711a8bc0713ff3cff1e1beebcfc02e37cc3b409b050378a20da05073f7",
-      "lastmod": "2026-11-22"
+      "sha256": "03aabf3c423ff844f79f791c8579e852f042bf07c1b951642bc88332918da131",
+      "lastmod": "2026-11-29"
     },
     "where-to-stay/orlando-family-hotels.html": {
-      "sha256": "3021647b52bb050e72deffb6409e090bcd720b5db97f1ed37e9b16885c35bea0",
-      "lastmod": "2026-11-22"
+      "sha256": "2cbaacd2bcd8f14cffdab158080e99be384366c8f3679e323334f9e75881d1ed",
+      "lastmod": "2026-11-29"
     },
     "things-to-do/orlando-with-kids.html": {
-      "sha256": "372a31d7bccddc2c1048efb812727ea95ad0f38e28d4bc04d251d799843568aa",
-      "lastmod": "2026-11-20"
+      "sha256": "4ad259bea9eb48034a465a22b8680df0b27dd9c167e2e49cab6977d6a5bb4398",
+      "lastmod": "2026-11-29"
     },
     "where-to-stay/washington-dc-family-hotels.html": {
-      "sha256": "d00e1ddbe8cbc42560e5ef33689be9d4ceb881bbe56f6db9fdf304136200864d",
-      "lastmod": "2026-11-22"
+      "sha256": "1663c0badf697aab9c07295351e5a66c151ae9c30870374b0d0afd2637b9d62a",
+      "lastmod": "2026-11-29"
     },
     "family-itinerary/washington-dc-with-kids.html": {
-      "sha256": "93ef76b315418e807ea5c04d66c985cc9d3a5c758842acb59c8d63a1a1597444",
-      "lastmod": "2026-11-20"
+      "sha256": "823d8fad87e837a945557c7733fb9b062c2196568f6f681d947bc4ef7e0d1bb2",
+      "lastmod": "2026-11-29"
     },
     "where-to-stay/boston-family-hotels.html": {
-      "sha256": "200f059fcc8da73fcd1bf8d5f65cf27b3303b00228b94001cc07e45d5371431e",
-      "lastmod": "2026-11-22"
+      "sha256": "4de196c87b40ab35bd024031de7ce19d9bca6dc3f9ee2e14829792f551bde5a2",
+      "lastmod": "2026-11-29"
     },
     "family-itinerary/boston-with-kids.html": {
-      "sha256": "dd5ecf5ba0b9f47cbd775a265c0a98b9b54664888d754fca4bcefedeeefbc5d5",
-      "lastmod": "2026-11-21"
+      "sha256": "d9f143d8a435ede609885a45b09fc2765abe29a336c6ffb388527c3ace20c4ca",
+      "lastmod": "2026-11-29"
     },
     "where-to-stay/puerto-vallarta-family-resorts.html": {
-      "sha256": "f6c37216e4fcf542314b7283b755530a7bc552211af5ed7dd94d6b63f26ff83e",
-      "lastmod": "2026-11-22"
+      "sha256": "fe9a21771cc70f400b7437c97510343e76b618045607c9c01f1ad7d561812e03",
+      "lastmod": "2026-11-29"
     },
     "where-to-stay/london-family-hotels.html": {
-      "sha256": "e8e1d89bab82ff367d683d8cd4555662928fb0113a2f62ae349774fd3d0da909",
-      "lastmod": "2026-11-05"
+      "sha256": "b829d14ce7903ffc79c3f8f2916c2b3499fedb525c9106ab89f03b27fc502f0c",
+      "lastmod": "2026-11-29"
     },
     "where-to-stay/san-diego-family-hotels.html": {
-      "sha256": "ae9a02964f23b469938b5213024d40e8f463c17b07d9f9402d410a3a44c6f9f1",
-      "lastmod": "2026-11-21"
+      "sha256": "7f2cc719782e94b3d862d2bcd92847c3c5315371d2956c664c4913c3d1abaffc",
+      "lastmod": "2026-11-29"
     },
     "where-to-stay/las-vegas-family-hotels.html": {
-      "sha256": "3efe56c1c47aaca6f8160da49b57ddd8605506adceb6c8e93c78dab6bc195c45",
-      "lastmod": "2026-11-23"
+      "sha256": "28a057cfdee763136e87893fe8f36fb1d905a0d1d5bfdeaac6bee34284965266",
+      "lastmod": "2026-11-29"
     },
     "where-to-stay/chicago-family-hotels.html": {
-      "sha256": "ae146e549a340134c34a04412aba90ab80b8c46020da740b252dd78011e507a8",
+      "sha256": "1c1f74284084059a87619434091ab85c60542f9a8dcaf21396ceeaa6b4153075",
       "lastmod": "2026-11-29"
     },
     "where-to-stay/new-york-city-family-hotels.html": {
-      "sha256": "3bf8a0ce80cdf393dacca34a27f9a34e7c67f1b39db9d54fb697ff5ecf211445",
-      "lastmod": "2026-11-27"
+      "sha256": "9680da16004e2cdaedc1e91e0afcac1a6f601551a613650caec421af804363c0",
+      "lastmod": "2026-11-29"
     },
     "where-to-stay/new-york-city-family-hotel-rooms.html": {
-      "sha256": "4ccb1d34de0f8beae6e4c24fcfa20419e99c990bc8d2985ba401cf090385014e",
-      "lastmod": "2026-11-28"
+      "sha256": "9eae10c1982cfee511998a0163c6b6b7f5eae497fa089af2ec9beee0b6218aef",
+      "lastmod": "2026-11-29"
     },
     "where-to-stay/chicago-family-hotel-rooms.html": {
-      "sha256": "1fcb1aed4d98fede4c2609de88c61c3d7bcb880120629c26238922cc8f5067c9",
+      "sha256": "8fa312cbf80fcafbaaa1ec0a2431bbf58bf1a685e2a23e52d0d3265fd4ffc295",
       "lastmod": "2026-11-29"
     },
     "where-to-stay/san-antonio-family-hotels.html": {
-      "sha256": "e7d361ccaba7298f40169c132c8986f9a607c5ac015cf4d6ad610e275daeed99",
-      "lastmod": "2026-11-21"
+      "sha256": "60e3bed9f3b6153ae1a7d914fecdcf217122c8696156d4846b42ceb0ff84fe78",
+      "lastmod": "2026-11-29"
     },
     "things-to-do/chicago-with-kids.html": {
-      "sha256": "92b8fe0767932d4f7f9b9868f06a284557b4a7df8b4b6da464bd9e4fad78cd30",
-      "lastmod": "2026-11-25"
+      "sha256": "5ea261ff55c2406f2920a1100ea39b2a092f528c718abdc3a5c8ba3aa98cc7bc",
+      "lastmod": "2026-11-29"
     },
     "where-to-stay/chicago-with-kids.html": {
-      "sha256": "84aef1c627e812c025c4807ca47c8b783a0a9a859e2106ae6dcadbeffd0099dc",
-      "lastmod": "2026-11-21"
+      "sha256": "4a7417aacb25fa4452e2236bf33111bb4a8cb1ea0d2f20e6ee671307d3f86a65",
+      "lastmod": "2026-11-29"
     },
     "family-itinerary/chicago-with-kids.html": {
-      "sha256": "fa8d0440b279c9e9ecacddecca566c461fb19a453d0f06ee83667f96fb6ef6c9",
-      "lastmod": "2026-11-08"
+      "sha256": "7a8f51f509932e87ba72417a0e97e5cd249625374d5c7b8abf80d53f8b26155c",
+      "lastmod": "2026-11-29"
     },
     "things-to-do/san-antonio-with-kids.html": {
-      "sha256": "23f64d9e38b486ee5f21f00540522c9d3afa08238d355b45e7c164d989303410",
-      "lastmod": "2026-11-22"
+      "sha256": "ea1ec05f04a55fce9a842a56418c770175a24b2119216046edf7896217c43e5c",
+      "lastmod": "2026-11-29"
     },
     "where-to-stay/san-antonio-with-kids.html": {
-      "sha256": "f6e1f13b7e80baad3f968043bd27aa681d9a6db732039fa6fc0a0bf4c99fe2e3",
-      "lastmod": "2026-11-23"
+      "sha256": "00880fd00e210e55ce0c9a746ff7e77d359a3a8694c9bbd4d940e4c6294202e6",
+      "lastmod": "2026-11-29"
     },
     "family-itinerary/san-antonio-with-kids.html": {
-      "sha256": "38777c9ce4ff606e9e85981b339476758b7ca7d11e8e3103864fda1bf4b1322c",
-      "lastmod": "2026-11-07"
+      "sha256": "b2238bcab08e584712c17aa5e4e6db43f10787795097b1a95d086d35d04de01f",
+      "lastmod": "2026-11-29"
     },
     "things-to-do/san-diego-with-kids.html": {
-      "sha256": "6defa1b1236c5753742f0fe67e660e13f5a27b9f947286c600c6bd3c8b052112",
-      "lastmod": "2026-11-23"
+      "sha256": "bd05cd22aaa9d1217faac6800ff51616c28b6522d1f6c9462c1c300681084ad7",
+      "lastmod": "2026-11-29"
     },
     "where-to-stay/san-diego-with-kids.html": {
-      "sha256": "2b00a9baa4f04beb73a008a0abc5aa724cdbc7b0cd571e115d031e02768332d5",
-      "lastmod": "2026-11-23"
+      "sha256": "88e7620a150f576eaead007c41de6cafe5726a719fabccf25979f72df792fb39",
+      "lastmod": "2026-11-29"
     },
     "family-itinerary/san-diego-with-kids.html": {
-      "sha256": "ba259605708b2dd0475856f1760a94fced0e96704ab6820bd511979c735e4e20",
-      "lastmod": "2026-11-25"
+      "sha256": "797e3143902f9be6dd46ce885a4093f14e820e1218af4233f4e34141592b9e49",
+      "lastmod": "2026-11-29"
     },
     "things-to-do/las-vegas-with-kids.html": {
-      "sha256": "1d868f609ec68096fb5e3da744484c0ca797d30f797f178961cf3ff07cd4e4ea",
-      "lastmod": "2026-11-10"
+      "sha256": "97179cf3a56c110475b0f97efc9317c4cbd0108fb9a89d6e8dcb46d68b1b6340",
+      "lastmod": "2026-11-29"
     },
     "where-to-stay/las-vegas-with-kids.html": {
-      "sha256": "a4510a79cb78a78682839333594bcc61785d8d6da327d3ee61c5b27a88606ca4",
-      "lastmod": "2026-11-22"
+      "sha256": "9586da322ef643be078fae4c4a9a6090622abc4857ed96f57433ec28fb81eedc",
+      "lastmod": "2026-11-29"
     },
     "family-itinerary/las-vegas-with-kids.html": {
-      "sha256": "472b2e4b35312c08402ff0a11d921d63a30416245e93d433fefa703c92b1a35b",
-      "lastmod": "2026-11-20"
+      "sha256": "0d11cc72851f82c00faabadc5115174fc7c2b1ba497b14721ea09a838334192f",
+      "lastmod": "2026-11-29"
     },
     "things-to-do/new-york-city-with-kids.html": {
-      "sha256": "7a0d87186b90e5e78c84348ded2d3fc6f4682674bcb10339d2c6dc3971c93221",
-      "lastmod": "2026-11-07"
+      "sha256": "b1a3cbb568361b8dd759feb806eebf90849c44b782529c138b4054e99f7e8862",
+      "lastmod": "2026-11-29"
     },
     "where-to-stay/new-york-city-with-kids.html": {
-      "sha256": "516e3718aff75c6163a1025e3d138191e1f494289d3c39429ce1f71f3d6c9586",
-      "lastmod": "2026-11-21"
+      "sha256": "9de776e26ba135c0828a110658efca2f2d39ace1e1e1436fc293f0b577af2687",
+      "lastmod": "2026-11-29"
     },
     "family-itinerary/new-york-city-with-kids.html": {
-      "sha256": "6806d413d49553fe3cd765f5c992319e6e1d8bebe2a7b1df7a2421142148847c",
-      "lastmod": "2026-11-07"
+      "sha256": "6ec18dfb7bebbd03e03503c7e19c11b8607038a8e1c52069418459b9e8ecc8af",
+      "lastmod": "2026-11-29"
     },
     "things-to-do/chicago-with-teens.html": {
-      "sha256": "2495ca548b85da7e442b9b494266df52370aea371850ef7d588c65321880076e",
-      "lastmod": "2026-11-08"
+      "sha256": "cd15357c2e4a40bdcf60c6bf720b97593d59d8971d0555f097e75063a8396676",
+      "lastmod": "2026-11-29"
     },
     "things-to-do/las-vegas-with-teens.html": {
-      "sha256": "a733e8cecfabfa71eb79951a4536436509a6c9eee1aff747e466123f8a82a6e2",
-      "lastmod": "2026-11-23"
+      "sha256": "ab92e57c74940ccbab8ce71673be36d4e37447ea37ed9bdb3c52a39b48d55813",
+      "lastmod": "2026-11-29"
     },
     "things-to-do/new-york-city-with-teens.html": {
-      "sha256": "22a452a7d36879df1e2d6a9ba64dd75e310e1dab977070c86113938148275a7b",
-      "lastmod": "2026-11-23"
+      "sha256": "f0cf0d1662bf66aefa4e7de7263672060ca575b028572a942d2950e067d74f71",
+      "lastmod": "2026-11-29"
     },
     "things-to-do/san-diego-with-teens.html": {
-      "sha256": "41c8db6b37816c477afb0a2100dd76f086c4e5b7850a2cc2453d419cf9121b35",
-      "lastmod": "2026-11-23"
+      "sha256": "42050112626c3b0baec6d1b3c28e59e2fc47118329dc9387ee2ac663ac0cae82",
+      "lastmod": "2026-11-29"
     },
     "things-to-do/san-diego-with-toddlers.html": {
-      "sha256": "2438fe7e1df3f46a084be036c878bcf768125ecd3332a63852b4fd2cf9df6ff6",
-      "lastmod": "2026-11-04"
+      "sha256": "5db7b1e2ec7e8b4058924bb6564d112b53d1c96c105c8d0b31614c8677b69a9c",
+      "lastmod": "2026-11-29"
     },
     "things-to-do/san-antonio-with-teens.html": {
-      "sha256": "82f1915ad9a51d31741afd8832db63352f9186542f06128f442c33f485ed04d9",
-      "lastmod": "2026-11-15"
+      "sha256": "b2ad54d6027894b164e859169360b2c0bb808c4e5514c6d485a41d33d3e03f1b",
+      "lastmod": "2026-11-29"
     }
   }
 }

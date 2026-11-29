@@ -27,7 +27,7 @@ import { writeHolidayCityPages, holidayCityUrls } from "./page-generation/holida
 import { writeSkiPages, skiUrls } from "./page-generation/ski-page.mjs";
 import { writeResortPages, resortUrls } from "./page-generation/resort-conditions-page.mjs";
 import { writeHolidayHotelStudyPage, holidayHotelStudyUrl } from "./page-generation/holiday-hotel-study-page.mjs";
-import { contributorCredit, milesProfilePage } from "./page-generation/contributors.mjs";
+import { contributorCredit, milesProfilePage, apoorvaProfilePage, apoorvaReviewer } from "./page-generation/contributors.mjs";
 import { siteHeader, siteFooter, siteEnd, addHolidayLink, allGuidePaths } from "./page-generation/site-chrome.mjs";
 
 const outDir = fileURLToPath(new URL("../site/", import.meta.url));
@@ -481,7 +481,7 @@ function aboutPage() {
             <h3 id="founder-name">Apoorva Garg</h3>
             <p><strong>Founder and publisher</strong></p>
             <p>Apoorva leads Family Tripwise and sets its direction: helping parents turn travel research into realistic family plans. As the person behind the project, he is accountable for its publishing approach and how AI is used.</p>
-            <p><a href="https://www.linkedin.com/in/apoorvag20/">Apoorva Garg on LinkedIn</a></p>
+            <p><a href="./contributors/apoorva-garg.html">Apoorva Garg's profile</a> · <a href="https://www.linkedin.com/in/apoorvag20/">Apoorva Garg on LinkedIn</a></p>
           </article>
           <article id="miles-rowan" aria-labelledby="ai-contributor-name">
             <h3 id="ai-contributor-name">Miles Rowan</h3>
@@ -607,6 +607,7 @@ writeSite("about.html", placeSitePageHero(aboutPage(), "about.html"));
 writeSite(dcItineraryPath, washingtonDcItineraryPage());
 writeSite(bostonItineraryPath, bostonItineraryPage());
 writeSite("contributors/miles-rowan.html", milesProfilePage());
+writeSite(apoorvaReviewer.path, apoorvaProfilePage());
 writeCancunResortPage(writeSite);
 writeOrlandoSuitePage(writeSite);
 writeOrlandoActivityPage(writeSite);
@@ -824,6 +825,7 @@ const sitemapUrls = [
   "https://familytripwise.com/",
   "https://familytripwise.com/about.html",
   "https://familytripwise.com/contributors/miles-rowan.html",
+  "https://familytripwise.com/contributors/apoorva-garg.html",
   ...legalSitemapUrls,
   thisWeekUrl,
   ...dealSitemapUrls(),

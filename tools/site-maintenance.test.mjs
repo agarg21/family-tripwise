@@ -127,8 +127,8 @@ test("Park Plaza gym/fee policy clock does not renew original room or price evid
 test("all canonical URLs have one explicit owner without renewing facts", async () => {
   const report = await maintenanceReport({ today: "2026-10-01" });
   assert.equal(report.summary.canonical_pages, expectedSitemapCount());
-  assert.equal(report.summary.utility_pages, 5);
-  assert.equal(report.summary.travel_pages, expectedSitemapCount() - 5);
+  assert.equal(report.summary.utility_pages, 6);
+  assert.equal(report.summary.travel_pages, expectedSitemapCount() - 6);
   assert.equal(report.summary.unclassified_pages, 0);
   assert.equal(report.summary.hotel_price_basis_gaps, 54);
   assert.equal(report.summary.planning_missing_page_source_notes, 2); // SD stay areas source list 2026-11-09

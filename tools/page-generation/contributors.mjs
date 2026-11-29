@@ -6,10 +6,15 @@ export const milesContributor = Object.freeze({
   role: "AI research contributor",
   path: "contributors/miles-rowan.html"
 });
+export const apoorvaReviewer = Object.freeze({
+  name: "Apoorva Garg",
+  role: "Founder and editor",
+  path: "contributors/apoorva-garg.html"
+});
 
 export function contributorCredit() {
-  // D23 batch 2 (persona review): the AI disclosure leads, in plain words, with the check and the method one tap away.
-  return `<p class="contributor-credit">Researched with AI (<a href="../${milesContributor.path}">${milesContributor.name}</a>) · sources linked and dated · <a href="../about.html">How we check</a></p>`;
+  // Owner D63 (11-29): the AI author and the human reviewer by name; the AI disclosure stays in the byline.
+  return `<p class="contributor-credit">By <a href="../${milesContributor.path}">${milesContributor.name}</a> (AI) · reviewed by <a href="../${apoorvaReviewer.path}">${apoorvaReviewer.name}</a> · <a href="../about.html">How we check</a></p>`;
 }
 
 export function milesProfilePage() {
@@ -58,4 +63,44 @@ export function milesProfilePage() {
 </body>
 </html>
 `), "contributors/miles-rowan.html");
+}
+
+export function apoorvaProfilePage() {
+  const person = { "@context": "https://schema.org", "@type": "Person", name: apoorvaReviewer.name, jobTitle: "Founder and editor, Family Tripwise", url: `https://familytripwise.com/${apoorvaReviewer.path}`, sameAs: ["https://www.linkedin.com/in/apoorvag20/"], worksFor: { "@type": "Organization", name: "Family Tripwise", url: "https://familytripwise.com/" } };
+  return withLinkPreview(`<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apoorva Garg | Founder and Editor | Family Tripwise</title>
+  <meta name="description" content="Apoorva Garg founded Family Tripwise and reviews its family travel research: prices for a family of 4, rooms that fit, and what kids can actually do.">
+  <link rel="canonical" href="https://familytripwise.com/${apoorvaReviewer.path}">
+  <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">${JSON.stringify(person)}</script>
+</head>
+<body>
+  ${siteHeader("../")}
+  <main id="main" class="container contributor-profile">
+    <section aria-labelledby="profile-name">
+      <p class="eyebrow">Founder and editor &middot; Family Tripwise</p>
+      <h1 id="profile-name">${apoorvaReviewer.name}</h1>
+      <p class="profile-intro">Apoorva has spent over 15 years building software and products, starting in a research lab and including years at Bloomberg.</p>
+      <p>He started Family Tripwise to make family trips easier to plan: checked prices for a family of 4, rooms that really fit, and what kids can actually do.</p>
+      <p>He sets the site's research standards and reviews the pages that carry his name. He lives in the New York City area with his family.</p>
+    </section>
+    <section aria-labelledby="facts-title">
+      <h2 id="facts-title">At a glance</h2>
+      <ul>
+        <li><strong>Role:</strong> founder and editor, Family Tripwise</li>
+        <li><strong>Background:</strong> technology and product; a research lab; Bloomberg</li>
+        <li><strong>Reviews:</strong> family travel costs, hotels for families, skiing with kids</li>
+        <li><strong>Works with:</strong> <a href="../${milesContributor.path}">${milesContributor.name}</a>, the site's AI researcher</li>
+      </ul>
+      <p><a href="https://www.linkedin.com/in/apoorvag20/">Apoorva Garg on LinkedIn</a> · <a href="../about.html">How we check</a></p>
+    </section>
+  </main>
+  ${siteFooter("../")}
+</body>
+</html>
+`, apoorvaReviewer.path);
 }

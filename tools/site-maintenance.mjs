@@ -36,7 +36,7 @@ import { holidayHotelStudyUrl } from "./page-generation/holiday-hotel-study-page
 import { roomSetupsUrls } from "./page-generation/room-setups-page.mjs";
 
 const ROOT = fileURLToPath(new URL("../", import.meta.url));
-const UTILITY = ["https://familytripwise.com/", "https://familytripwise.com/about.html", "https://familytripwise.com/contributors/miles-rowan.html", ...legalSitemapUrls];
+const UTILITY = ["https://familytripwise.com/", "https://familytripwise.com/about.html", "https://familytripwise.com/contributors/miles-rowan.html", "https://familytripwise.com/contributors/apoorva-garg.html", ...legalSitemapUrls];
 
 export function validateCoverage(urls, groups) {
   if (!Array.isArray(urls) || new Set(urls).size !== urls.length) throw new Error("Invalid or duplicate canonical inventory");

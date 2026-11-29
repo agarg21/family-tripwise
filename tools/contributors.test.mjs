@@ -17,7 +17,7 @@ test("all 37 guides have one disclosed AI credit immediately after their title",
     const html = readFileSync(path, "utf8");
     assert.equal(html.split(contributorCredit()).length - 1, 1, path);
     assert.ok(html.includes(`</h1>\n`), path);
-    assert.match(html, /<\/h1>\s*<p class="contributor-credit">Researched with AI \(<a href="\.\.\/contributors\/miles-rowan\.html">Miles Rowan<\/a>\)/, path);
+    assert.match(html, /<\/h1>\s*<p class="contributor-credit">By <a href="\.\.\/contributors\/miles-rowan\.html">Miles Rowan<\/a> \(AI\) · reviewed by <a href="\.\.\/contributors\/apoorva-garg\.html">Apoorva Garg<\/a>/, path);
     assert.ok(existsSync(resolve(dirname(path), `../${milesContributor.path}`)), path);
   }
 });
@@ -44,7 +44,7 @@ test("supporting profile inventory is complete without attributing non-guide pag
   assert.deepEqual(urls.filter(url => !inventory.urls.includes(url)), []);
   assert.deepEqual(inventory.urls.filter(url => !urls.includes(url) && !allDealUrls().includes(url)), []);
   assert.equal(urls.filter(url => url.endsWith(`/${milesContributor.path}`)).length, 1);
-  for (const path of ["index.html", "about.html", milesContributor.path]) {
+  for (const path of ["index.html", "about.html", milesContributor.path, "contributors/apoorva-garg.html"]) {
     assert.ok(!readFileSync(`site/${path}`, "utf8").includes(contributorCredit()), path);
   }
 });
