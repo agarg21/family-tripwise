@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-11-29 transactions=10
-run: none
+run: {id: 2026-11-29T17:05:00Z, started_at: 2026-11-29T17:05:00Z}
 last_public_release: bdfa1326 G16 Busch Williamsburg Christmas Town price re-read (release.json 11-29)
 active: {id: G20-orlando, branch: q/G20-orlando, next: read dataforseo-orlando-room-setups-prices-{a,b,c}-2026-11-29.json receipts, then build orlando-room-setups.json + page + 3 reviews (docs/research/orlando-room-setups-2026-11-29.md)}
 
