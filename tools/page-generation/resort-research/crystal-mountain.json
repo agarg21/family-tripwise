@@ -1,0 +1,102 @@
+{
+ "slug": "crystal-mountain",
+ "feed_key": "crystal-mountain",
+ "name": "Crystal Mountain",
+ "feed_cams": [
+  {
+   "name": "Crystal Mountain summit panorama",
+   "role": "summit"
+  }
+ ],
+ "town": "Crystal Mountain, Washington",
+ "state": "WA",
+ "region": "Pacific Northwest",
+ "observed_on": "2026-11-29",
+ "links": {
+  "report": "https://www.crystalmountainresort.com/the-mountain/mountain-report-and-webcams",
+  "tickets": "https://www.crystalmountainresort.com/plan-your-trip/tickets-and-passes",
+  "lessons": "https://www.crystalmountainresort.com/plan-your-trip/ski-and-snowboard-lessons",
+  "getting_here": "https://www.crystalmountainresort.com/discover-crystal/getting-here",
+  "trail_map": "https://www.crystalmountainresort.com/the-mountain/trail-maps",
+  "deals": "https://www.crystalmountainresort.com/plan-your-trip/special-offers",
+  "cams": "https://www.crystalmountainresort.com/the-mountain/webcams"
+ },
+ "opening": {
+  "date": "2026-11-28",
+  "text": "Crystal opened Nov 28 and 29 for limited operations on Chinook Express only.",
+  "quote": "We're opening this Saturday & Sunday November 28 & 29 for limited operations on Chinook Express only.",
+  "url": "https://www.crystalmountainresort.com/"
+ },
+ "facts": [
+  {
+   "field": "adult_day_ticket",
+   "text": "Adult day tickets are $49 on Nov 28 and 29, with only Chinook Express running.",
+   "value": "$49",
+   "price_basis": "adult day ticket, per person, limited-operations opening days Nov 28-29, 2026 only (Chinook Express only)",
+   "quote": "Ski and ride Chinook Express from 8:30 a.m. to 4 p.m. Adult day tickets are $49.",
+   "url": "https://www.crystalmountainresort.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "kids_ski_free",
+   "text": "Kids under 12 ski free at Crystal from December 12 to 18.",
+   "quote": "From December 12–18, kids under 12 ski free at Crystal Mountain.",
+   "url": "https://www.crystalmountainresort.com/plan-your-trip/special-offers",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "kids_ski_free",
+   "text": "Kids ski or ride free on Thursday and Friday nights when night skiing is available.",
+   "quote": "Kids can ski or ride free on Thursday and Friday nights when night skiing is available.",
+   "url": "https://www.crystalmountainresort.com/plan-your-trip/ski-and-snowboard-lessons/start-at-crystal",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "kids_ski_free",
+   "text": "Lift tickets are free for kids 4 and under.",
+   "quote": "Lift tickets for kids 4 and under are free.",
+   "url": "https://www.crystalmountainresort.com/plan-your-trip/ski-and-snowboard-lessons",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_ages",
+   "text": "Kids Group Lessons take children ages 4 to 12; 13 and older join adult lessons.",
+   "quote": "We accept children ages 4 to12-years-old for Kids Group Lessons. Children 13 and older go into Adult Group Lessons.",
+   "url": "https://www.crystalmountainresort.com/plan-your-trip/ski-and-snowboard-lessons",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "deal",
+   "text": "Crystal offers $62 lift tickets on the 2nd and 4th Tuesday of each month.",
+   "value": "$62",
+   "price_basis": "lift ticket, per person (age category not stated), every 2nd and 4th Tuesday of the month",
+   "quote": "Celebrate Crystal's founding year with $62 lift tickets every 2nd and 4th Tuesday of the month.",
+   "url": "https://www.crystalmountainresort.com/plan-your-trip/special-offers",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "season_pass",
+   "text": "Ikon Pass holders get 20% off daily ski and snowboard rentals at Crystal.",
+   "quote": "Ikon Pass holders get 20% off daily ski and snowboard rentals at Crystal Mountain this winter.",
+   "url": "https://www.crystalmountainresort.com/plan-your-trip/special-offers",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "parking",
+   "text": "Parking reservations are required if arriving before noon.",
+   "quote": "Parking reservations are required if arriving before noon.",
+   "url": "https://www.crystalmountainresort.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "drive_estimate",
+   "text": "Crystal says it is 90 minutes from Tacoma and 105 minutes from Seattle.",
+   "quote": "Crystal Mountain is just 90 minutes from Tacoma and 105 minutes from Seattle.",
+   "url": "https://www.crystalmountainresort.com/discover-crystal/getting-here",
+   "observed_on": "2026-11-29"
+  }
+ ],
+ "publish": true,
+ "blocked": [],
+ "notes": "Regular day ticket prices are date-based in a live calendar. The $49 figure is for the Nov 28-29 limited opening only. Black Friday ticket lines were ambiguous and skipped."
+}

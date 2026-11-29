@@ -1,0 +1,139 @@
+{
+  "slug": "snowbird",
+  "feed_key": "snowbird",
+  "name": "Snowbird",
+  "feed_cams": [
+    {
+      "name": "Snowbird snow stake",
+      "role": "stake"
+    },
+    {
+      "name": "Snowbird slope view",
+      "role": "trail"
+    },
+    {
+      "name": "Snowbird chairlift slope",
+      "role": "trail"
+    },
+    {
+      "name": "Snowbird upper mountain lift line",
+      "role": "trail"
+    },
+    {
+      "name": "Summit ridge panorama",
+      "role": "summit"
+    },
+    {
+      "name": "Snowbird summit ridge view",
+      "role": "summit"
+    },
+    {
+      "name": "Snowbird summit ridge view",
+      "role": "summit"
+    }
+  ],
+  "town": "Snowbird, Utah",
+  "state": "UT",
+  "region": "Rockies",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://www.snowbird.com/",
+    "tickets": "https://www.snowbird.com/tickets-passes/tickets/",
+    "lessons": "https://www.snowbird.com/guiding-lessons/programs/youth-lessons/",
+    "getting_here": "https://www.snowbird.com/the-mountain/visitors-guide/getting-here/",
+    "deals": "https://www.snowbird.com/tickets-passes/season-passes/season-pass-overview/",
+    "cams": "https://www.snowbird.com/the-mountain/webcams/view-all-webcams/"
+  },
+  "facts": [
+    {
+      "field": "child_ticket_ages",
+      "text": "Snowbird lists a Youth lift ticket for ages 7-12.",
+      "quote": "Youth (7-12)",
+      "url": "https://www.snowbird.com/tickets-passes/tickets/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "kids_ski_free",
+      "text": "Kids 6 and under still need a ticket to load the lift; redeem it online or at any ticket window.",
+      "quote": "Kids 6 and under need a ticket to load the lift. You can redeem it online in advance and print it at a Pick-Up Box or pick it up at any Ticket Window.",
+      "url": "https://www.snowbird.com/tickets-passes/tickets/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "kids_ski_free",
+      "text": "The Kids Freeloader Pass is free for anyone 18 and under with the purchase of an eligible pass.",
+      "quote": "The Kids Freeloader Pass is a FREE Pass for anyone 18 and under, included with a purchase of an eligible pass.",
+      "url": "https://www.snowbird.com/tickets-passes/season-passes/season-pass-overview/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "The Ikon Pass gives between 5 and 7 days at Snowbird; the Mountain Collective is also offered.",
+      "quote": "The Ikon Pass offers skiing at 70+ destinations worldwide with between 5 and 7 days at Snowbird. 2026-27 Ikon Passes are on sale now.",
+      "url": "https://www.snowbird.com/tickets-passes/season-passes/season-pass-overview/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Black Friday sale: save $100 on a Flex-5 Pass, now through November 30.",
+      "quote": "Save $100 on a Flex-5 Pass during the Black Friday Sale, now through November 30.",
+      "url": "https://www.snowbird.com/tickets-passes/season-passes/season-pass-overview/",
+      "observed_on": "2026-11-29",
+      "value": "$100",
+      "price_basis": "Off a Flex-5 season pass, Black Friday sale, through November 30"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Chickadee lessons are for ages 3-4, Kinderbirds ages 5-6 and Mountain Adventure ages 7-15.",
+      "quote": "Programs include instruction for Chickadees (ages 3-4), Kinderbirds (ages 5-6) and Mountain Adventure (ages 7-15).",
+      "url": "https://www.snowbird.com/the-mountain/visitors-guide/families/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Chickadee kids must be fully potty trained; no diapers or pull-ups.",
+      "quote": "Must be willing to participate, fully potty trained and able to use the bathroom independently. No diapers or pull-ups, please.",
+      "url": "https://www.snowbird.com/guiding-lessons/programs/youth-lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "childcare",
+      "text": "Childcare reservations must be made at least 48 hours in advance for guaranteed care.",
+      "quote": "Reservations must be made at least 48 hours in advance for guaranteed care.",
+      "url": "https://www.snowbird.com/lodging-amenities/childcare/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "childcare",
+      "text": "Snowbird childcare is provided by Superior Childcare and is available year-round from 8:30 am to 4:30 pm.",
+      "quote": "Childcare services are available year-round from 8:30 am - 4:30 pm. Multi-day packages and Canyon employee pricing are available as well. Space is subject to availability,",
+      "url": "https://www.snowbird.com/lodging-amenities/childcare/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "beginner_area",
+      "text": "The Baby Thunder Family Area has wide-open beginner terrain and a simple-to-load double chairlift.",
+      "quote": "With wide-open beginner terrain and a simple-to-load double chairlift, this is the ideal spot for your family.",
+      "url": "https://www.snowbird.com/the-mountain/visitors-guide/families/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "Most parking is free, first come first served; paid parking reservations begin at $30 and vary by date and lot.",
+      "quote": "Paid parking reservations begin at $30 and vary by date and lot.",
+      "url": "https://www.snowbird.com/the-mountain/parking/parking-overview/",
+      "observed_on": "2026-11-29",
+      "value": "$30",
+      "price_basis": "Per reservation, 'begin at' price for paid daily parking, varies by date and lot"
+    },
+    {
+      "field": "drive_estimate",
+      "text": "Snowbird is 6 miles up Little Cottonwood Canyon off SR-210, typically a quick drive from Salt Lake City.",
+      "quote": "Snowbird is located 6 miles up Little Cottonwood Canyon off of SR-210. Though it's typically a quick drive from Salt Lake City, visitors may experience delays due to road conditions, particularly on holidays, weekends and powder days.",
+      "url": "https://www.snowbird.com/the-mountain/visitors-guide/getting-here/",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "publish": true,
+  "notes": "Existing resort. Day ticket prices ($195 full day starting at, Youth $117) sit on separate lines from their labels, so no adult/child day ticket facts. Home page: scheduled to open Nov 25, 'Snowbird is OPEN'."
+}

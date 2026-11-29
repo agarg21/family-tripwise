@@ -1,0 +1,83 @@
+{
+  "slug": "mt-brighton",
+  "feed_key": "mt-brighton",
+  "name": "Mt Brighton",
+  "feed_cams": [
+    {
+      "name": "Mt Brighton base slope",
+      "role": "base"
+    }
+  ],
+  "town": "Brighton, Michigan",
+  "state": "MI",
+  "region": "Midwest",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://www.mtbrighton.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+    "tickets": "https://www.mtbrighton.com/plan-your-trip/lift-access/tickets.aspx",
+    "lessons": "https://www.mtbrighton.com/plan-your-trip/ski-and-ride-lessons.aspx",
+    "getting_here": "https://www.mtbrighton.com/explore-the-resort/about-the-resort/getting-here.aspx",
+    "trail_map": "https://www.mtbrighton.com/the-mountain/about-the-mountain/trail-map.aspx",
+    "deals": "https://www.mtbrighton.com/plan-your-trip/epic-mountain-rewards.aspx",
+    "cams": "https://www.mtbrighton.com/the-mountain/mountain-conditions/mountain-cams.aspx"
+  },
+  "facts": [
+    {
+      "field": "lesson_ages",
+      "text": "Child group lessons list an ages 3 to 4 group.",
+      "quote": "Child (Ages 3 - 4)",
+      "url": "https://www.mtbrighton.com/plan-your-trip/ski-and-ride-lessons.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Child group lessons also list ages 5 to 6 and ages 7 to 14 groups.",
+      "quote": "Child (Ages 5 - 6)",
+      "url": "https://www.mtbrighton.com/plan-your-trip/ski-and-ride-lessons.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "child_ticket_ages",
+      "text": "The lift ticket age selector lists Child as ages 5 to 12.",
+      "quote": "Child (Ages 5 - 12)",
+      "url": "https://www.mtbrighton.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Dew After Dark promo nights are Fridays in Jan and Feb, 3 to 10pm, with $49 lift tickets and $12 rentals.",
+      "value": "$49",
+      "price_basis": "per lift ticket, Dew After Dark promo nights, Fridays in Jan and Feb 3-10pm; rentals $12; year not stated on the page",
+      "quote": "Grab your friends for Dew After Dark Promo Nights happening every Friday in Jan & Feb from 3-10pm. $49 Lift Tickets/$12 Rentals.",
+      "url": "https://www.mtbrighton.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Free s'more making is offered Sundays in January and February, 1 to 2pm, by the base fire pits while supplies last.",
+      "quote": "Join free S’more making Sundays in Jan & Feb, 1–2pm, by the base fire pits while supplies last.",
+      "url": "https://www.mtbrighton.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Mt Brighton is on the Epic Pass; Epic Pass holders get 20% off group lessons.",
+      "quote": "As an Epic Pass holder, you get benefits like 20% off food, lodging, group lessons and more.",
+      "url": "https://www.mtbrighton.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "Mt Brighton has one parking lot with two entrances that gives access to the whole resort.",
+      "quote": "Mt. Brighton has one parking lot with two entrances that provides you access to the entire resort.",
+      "url": "https://www.mtbrighton.com/explore-the-resort/about-the-resort/getting-here.aspx",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "publish": true,
+  "blocked": [
+    "https://www.mtbrighton.com/plan-your-trip/lift-access/tickets.aspx",
+    "https://www.mtbrighton.com/the-mountain/about-the-mountain/night-skiing-and-riding.aspx"
+  ],
+  "notes": "Ticket and night-skiing pages blocked by robots; no day-ticket prices read. Promo-night dates are 'every Friday in Jan & Feb' with no year printed; shown as the coming season's."
+}

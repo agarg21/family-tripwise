@@ -1,0 +1,86 @@
+{
+  "slug": "lutsen-mountains",
+  "feed_key": "lutsen-mountains",
+  "name": "Lutsen Mountains",
+  "feed_cams": [
+    {
+      "name": "Lutsen summit panorama",
+      "role": "summit"
+    }
+  ],
+  "town": "Lutsen, Minnesota",
+  "state": "MN",
+  "region": "Midwest",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://www.lutsen.com/mountain-info/mountain-report",
+    "tickets": "https://www.lutsen.com/plan-purchase/tickets-passes",
+    "lessons": "https://www.lutsen.com/plan-purchase/lessons",
+    "trail_map": "https://www.lutsen.com/mountain-info/trail-map-mountain-stats",
+    "deals": "https://www.lutsen.com/plan-purchase/packages-specials",
+    "cams": "https://www.lutsen.com/mountain-info/our-webcam"
+  },
+  "facts": [
+    {
+      "field": "kids_ski_free",
+      "text": "Book a 3 to 5 night getaway and kids ski free: one free child lift ticket for each adult or young adult ticket.",
+      "quote": "Book a 3-5 night getaway at Lutsen Mountains and the kids ski free. For every adult or young adult lift ticket purchased, you will receive one free children's lift ticket, with added savings on rentals and lessons to keep the whole crew covered.",
+      "url": "https://www.lutsen.com/plan-purchase/packages-specials",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Half-Price Holiday Countdown: lift tickets and lodging at 50% off holiday rates from Opening Day through December 25.",
+      "quote": "From Opening Day through December 25, our Half-Price Holiday Countdown package lets you ski and stay at Lutsen Mountains for half the holiday price.",
+      "url": "https://www.lutsen.com/plan-purchase/packages-specials",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Stay Free Midweek: book a midweek getaway between January 3 and April 1 and lodging is free with two or more Adult Prime lift tickets.",
+      "quote": "Book a midweek getaway at Lutsen Mountains between January 3 and April 1 and your lodging is on us. Purchase two or more lift tickets at the Adult Prime rate for a 2-5 night stay and receive complimentary lodging, with added savings on rentals and lessons.",
+      "url": "https://www.lutsen.com/plan-purchase/packages-specials",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Lutsen offers a discount on lift tickets or reloads bought at least 10 days in advance.",
+      "quote": "Purchase your lift tickets or reloads at least 10 days in advance and save",
+      "url": "https://www.lutsen.com/plan-purchase/tickets-passes",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Legendary Season Passes work at Lutsen Mountains, Granite Peak and Snowriver Mountain Resort.",
+      "quote": "The Legendary Season Passes are your ticket to skiing at Lutsen Mountains, Granite Peak, and Snowriver Mountain Resort all season long.",
+      "url": "https://www.lutsen.com/plan-purchase/tickets-passes",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Ikon Pass add-ons are sold only with a Legendary Platinum Pass.",
+      "quote": "available exclusively with the purchase of a Legendary Platinum Pass, unlocking access to 70+ destinations worldwide.",
+      "url": "https://www.lutsen.com/plan-purchase/tickets-passes",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "snowmaking",
+      "text": "Snowmaking is working toward opening more terrain starting Friday, December 4.",
+      "quote": "Our snowmaking team continues to work toward opening additional terrain beginning Friday, December 4.",
+      "url": "https://www.lutsen.com/mountain-info/mountain-report",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "beginner_area",
+      "text": "Surface and gondola tickets cover beginner magic-carpet terrain; surface tickets are all ages and can be upgraded same day.",
+      "quote": "Beginner surface tickets for magic-carpet terrain, and scenic gondola rides to the Summit Chalet on Moose Mountain. Surface tickets are all ages and can be upgraded on-site the same day if you are ready to move up to the lifts.",
+      "url": "https://www.lutsen.com/plan-purchase/tickets-passes",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "publish": true,
+  "blocked": [
+    "https://www.lutsen.com/plan-purchase/lift-tickets-flex-3-packs"
+  ],
+  "notes": "Only beginner surface terrain was running Nov 28-29 per the mountain report; day-ticket and kids lesson age/price lines were incomplete in the page text, so not recorded."
+}

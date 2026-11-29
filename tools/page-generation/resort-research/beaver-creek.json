@@ -1,0 +1,114 @@
+{
+ "slug": "beaver-creek",
+ "feed_key": "beaver-creek",
+ "name": "Beaver Creek",
+ "feed_cams": [
+  {
+   "name": "Beaver Creek groomed run",
+   "role": "trail"
+  },
+  {
+   "name": "Beaver Creek Village Plaza",
+   "role": "base"
+  }
+ ],
+ "town": "Avon, Colorado",
+ "state": "CO",
+ "region": "Rockies",
+ "observed_on": "2026-11-29",
+ "links": {
+  "tickets": "https://www.beavercreek.com/plan-your-trip/lift-access/tickets.aspx",
+  "lessons": "https://www.beavercreek.com/plan-your-trip/ski-and-ride-lessons.aspx",
+  "getting_here": "https://www.beavercreek.com/explore-the-resort/planning-your-stay/getting-here.aspx",
+  "trail_map": "https://www.beavercreek.com/the-mountain/about-the-mountain/trail-map.aspx",
+  "deals": "https://www.beavercreek.com/plan-your-trip/stay/beaver-creek-special-offers.aspx",
+  "cams": "https://www.beavercreek.com/the-mountain/mountain-conditions/mountain-cams.aspx"
+ },
+ "facts": [
+  {
+   "field": "child_ticket_ages",
+   "text": "Beaver Creek lift tickets list children as ages 0 to 12.",
+   "quote": "Children (Ages 0-12)",
+   "url": "https://www.beavercreek.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_ages",
+   "text": "Full-day child group lessons run for ages 3 to 6 and ages 7 to 15.",
+   "quote": "Ages 3-6 Full Day:",
+   "url": "https://www.beavercreek.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_ages",
+   "text": "Half-day child group lessons are offered for ages 3 to 4.",
+   "quote": "Ages 3-4 Half Day:",
+   "url": "https://www.beavercreek.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "childcare",
+   "text": "Small World Nursery takes children from 24 months to 6 years old, open daily through the season.",
+   "quote": "The Small World Nursery at Beaver Creek accommodates children ages 24 months to 6 years old. We are open daily throughout the season.",
+   "url": "https://www.beavercreek.com/plan-your-trip/childcare.aspx",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "childcare",
+   "text": "Childcare programs include lunch and snacks, and the nursery is nut free.",
+   "quote": "Our classrooms are peanut-free and all of our programs include lunches & snacks.",
+   "url": "https://www.beavercreek.com/plan-your-trip/childcare.aspx",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "season_pass",
+   "text": "Epic Pass holders get 20% off food, lodging and group lessons at Beaver Creek.",
+   "quote": "As an Epic Pass holder, you get benefits like 20% off food, lodging, group lessons and more. See our",
+   "url": "https://www.beavercreek.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "deal",
+   "text": "Child group lessons get 20% off the third consecutive lesson day and every day after.",
+   "quote": "Save 20% on your child's third day in a row of group lessons - and every consecutive day after!",
+   "url": "https://www.beavercreek.com/plan-your-trip/ski-and-ride-lessons.aspx",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "parking",
+   "text": "Paid winter-season parking is $13 per vehicle.",
+   "value": "$13",
+   "price_basis": "per vehicle, paid winter-season parking as listed; lot and day not specified",
+   "quote": "$13 per vehicle",
+   "url": "https://www.beavercreek.com/explore-the-resort/planning-your-stay/getting-here.aspx",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "nearest_airport",
+   "text": "Eagle County Airport is 30 minutes west; Denver International is about two hours east.",
+   "quote": "Beaver Creek is located in the central Rocky Mountains of Colorado 30 minutes east of Eagle County Airport, two hours west of Denver International Airport and just minutes off of I-70.",
+   "url": "https://www.beavercreek.com/explore-the-resort/planning-your-stay/getting-here.aspx",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "shuttle",
+   "text": "Epic Mountain Express runs shared airport shuttles from Denver airport to most resort locations.",
+   "quote": "Epic Mountain Express offers frequent shuttle service daily, from DEN to most locations at the resort.",
+   "url": "https://www.beavercreek.com/explore-the-resort/planning-your-stay/getting-here.aspx",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "drive_estimate",
+   "text": "Beaver Creek says it is about 120 miles and 2 hours 15 minutes from Denver.",
+   "quote": "From Denver: 120 miles; 2 hours 15 minutes",
+   "url": "https://www.beavercreek.com/explore-the-resort/planning-your-stay/getting-here.aspx",
+   "observed_on": "2026-11-29"
+  }
+ ],
+ "publish": true,
+ "blocked": [
+  "https://www.beavercreek.com/plan-your-trip/lift-access/tickets.aspx",
+  "https://www.beavercreek.com/plan-your-trip/lift-access/passes.aspx"
+ ],
+ "notes": "Childcare day rates shown on page without clear program basis, so skipped. Lift ticket prices are behind robots-blocked tickets page."
+}

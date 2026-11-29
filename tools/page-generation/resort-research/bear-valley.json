@@ -1,0 +1,91 @@
+{
+  "slug": "bear-valley",
+  "feed_key": "bear-valley",
+  "name": "Bear Valley",
+  "feed_cams": [
+    {
+      "name": "Mokelumne Express base",
+      "role": "base"
+    },
+    {
+      "name": "Groomed trail, Bear Valley",
+      "role": "trail"
+    }
+  ],
+  "town": "Bear Valley, California",
+  "state": "CA",
+  "region": "West Coast",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://www.bearvalley.com/_files/ugd/93e5c3_725edab0e4b54e50bfc4adb8495f4443.pdf",
+    "tickets": "https://www.bearvalley.com/tickets",
+    "lessons": "https://www.bearvalley.com/lessons",
+    "getting_here": "https://www.bearvalley.com/parking-shuttles",
+    "trail_map": "https://www.bearvalley.com/trail-map",
+    "deals": "https://www.bearvalley.com/deals-discounts",
+    "cams": "https://www.bearvalley.com/webcam"
+  },
+  "facts": [
+    {
+      "field": "deal",
+      "text": "Black Friday: a 4-pack of Anytime lift tickets for ages 13+ works out to $79 each, $316 total, available 11/26 to 11/30.",
+      "value": "$79",
+      "price_basis": "per ticket, Anytime 4 Pack, 1 person ages 13+, $316 for the pack, Black Friday offer available 11/26-11/30, no blackout dates",
+      "quote": "Anytime 4 Pack: Only $316 ($79 Each) - BEST DEAL",
+      "url": "https://www.bearvalley.com/deals-discounts",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Bear Valley teaches skiers and snowboarders ages 3 and up.",
+      "quote": "We offer professional instruction for skiers and snowboarders ages 3 and up in a supportive, and fun environment.",
+      "url": "https://www.bearvalley.com/lessons",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "The Cub Club full-day program is for kids ages 6 to 12.",
+      "quote": "This fun and comprehensive program is a big day on the snow for children ages 6-12.",
+      "url": "https://www.bearvalley.com/lessons",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Kids ages 4 to 5 get a shorter, morning-only lesson session.",
+      "quote": "We offer a morning only session for students aged 4-5 years old.",
+      "url": "https://www.bearvalley.com/lessons",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "beginner_area",
+      "text": "First-level lessons include an introduction to the magic carpet.",
+      "quote": "The focus is on getting students familiar with the equipment; learning to control speed and STOP; and introduction to the magic carpet.",
+      "url": "https://www.bearvalley.com/lessons",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "The season pass covers Bear Valley, Dodge Ridge, China Peak and Mountain High, plus 3 days each at 14 partner resorts.",
+      "quote": "Enjoy unlimited skiing & snowboarding at Bear Valley, Dodge Ridge, China Peak, and Mountain High PLUS 3 days each at 14 more partner resorts.",
+      "url": "https://www.bearvalley.com/season-passes",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Children 5 and under get 2 free passes with a paying adult, per the season pass page.",
+      "quote": "CHILDREN 5 AND UNDER*- 2 FREE WITH PAYING ADULT",
+      "url": "https://www.bearvalley.com/season-passes",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "Preferred parking is in effect on weekends and holidays for the 26/27 season.",
+      "quote": "Preferred Parking will be in effect on weekends and holidays for the 26/27 season.",
+      "url": "https://www.bearvalley.com/parking-shuttles",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "blocked": [],
+  "notes": "Day-ticket prices are on separate lines from age labels, so no adult or child day ticket was recorded. Black Friday deal ends 11/30. The conditions PDF returned no readable text.",
+  "publish": true
+}

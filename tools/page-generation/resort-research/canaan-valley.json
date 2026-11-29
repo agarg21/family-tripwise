@@ -1,0 +1,139 @@
+{
+  "slug": "canaan-valley",
+  "feed_key": "canaan-valley",
+  "name": "Canaan Valley",
+  "feed_cams": [
+    {
+      "name": "Snowmaking slope view",
+      "role": "trail"
+    },
+    {
+      "name": "Canaan Valley lift line",
+      "role": "trail"
+    },
+    {
+      "name": "Canaan base lift area",
+      "role": "base"
+    },
+    {
+      "name": "Canaan base lift area",
+      "role": "base"
+    },
+    {
+      "name": "Chairlift slope view",
+      "role": "trail"
+    },
+    {
+      "name": "Snowmaking slope view",
+      "role": "trail"
+    }
+  ],
+  "town": "Davis, West Virginia",
+  "state": "WV",
+  "region": "Mid-Atlantic",
+  "observed_on": "2026-11-29",
+  "links": {
+    "tickets": "https://www.canaanresort.com/winter-activities/rfid-ski-pass",
+    "lessons": "https://www.canaanresort.com/winter-activities/lessons-programs",
+    "getting_here": "https://www.canaanresort.com/contact-directions",
+    "deals": "https://www.canaanresort.com/winter-activities/ski-deals-promotions",
+    "cams": "https://www.canaanresort.com/resort-webcam"
+  },
+  "facts": [
+    {
+      "field": "lesson_price",
+      "text": "The introductory Never Ever lesson is $25 including tax and fees, without rental equipment.",
+      "value": "$25",
+      "price_basis": "Per person, introductory Never Ever lesson, tax and fees included, rentals not included.",
+      "quote": "$25 inclusive of tax and fees - does not include rental equipment",
+      "url": "https://www.canaanresort.com/winter-activities/lessons-programs",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Group lessons are for ages 9+ at ability levels 1-4.",
+      "quote": "Ages 9+ for ability Levels 1-4",
+      "url": "https://www.canaanresort.com/winter-activities/lessons-programs",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_price",
+      "text": "Group lessons are $50 tax inclusive and do not include a lift ticket or rentals.",
+      "value": "$50",
+      "price_basis": "Per person, one-hour group lesson, tax inclusive; lift ticket and rentals not included.",
+      "quote": "$50 tax inclusive",
+      "url": "https://www.canaanresort.com/winter-activities/lessons-programs",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "A kids program for ages 6-12 (ski only) runs 2.5 hours at levels 1-5.",
+      "quote": "Ages 6-12 (ski only), Levels 1-5",
+      "url": "https://www.canaanresort.com/winter-activities/lessons-programs",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_price",
+      "text": "The kids program is $185 per student per session, tax inclusive.",
+      "value": "$185",
+      "price_basis": "Per child, per session of the 2.5-hour ages 6-12 program, tax inclusive.",
+      "quote": "$185 per student per session (tax inclusive)",
+      "url": "https://www.canaanresort.com/winter-activities/lessons-programs",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Children ages 4 and 5 need a one-hour private lesson; lessons are not available under age 4.",
+      "quote": "Children ages 4 & 5 will require a 1-hr private lesson.",
+      "url": "https://www.canaanresort.com/winter-activities/lessons-programs",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "beginner_area",
+      "text": "Critters Crawl is a dedicated beginner area with a magic carpet.",
+      "quote": "Critters Crawl: a dedicated beginner area perfect for first time sliders. Critters Crawl features a magic carpet surface lift making getting back up the slope a breeze.",
+      "url": "https://www.canaanresort.com/winter-activities/lessons-programs",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Book ski and snowboard lessons by December 1 to save 15%.",
+      "quote": "Our Snowsports School scheduling office is now open! Book your lessons by December 1 to receive 15% off.",
+      "url": "https://www.canaanresort.com/winter-activities/lessons-programs",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "tubing",
+      "text": "Snow tubing is $20 per person for a 2-hour session.",
+      "value": "$20",
+      "price_basis": "Per person, 2-hour tubing session, listed in the deals page.",
+      "quote": "Snow Tubing (2 Hour Session) - $20 per person",
+      "url": "https://www.canaanresort.com/winter-activities/ski-deals-promotions",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "tubing",
+      "text": "The tube park opening is delayed because of warm weather.",
+      "quote": "Due to warm weather conditions, our tube park opening is delayed. Stay tune for an opening day update soon.",
+      "url": "https://www.canaanresort.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "nearest_airport",
+      "text": "Elkins-Randolph County Airport is 38 miles away; Washington Dulles is 165 miles away.",
+      "quote": "38 miles from Elkins-Randolph County Airport (KEKN)",
+      "url": "https://www.canaanresort.com/contact-directions",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "drive_estimate",
+      "text": "The resort says it is about three hours from Pittsburgh and Washington, D.C.",
+      "quote": "Find us only three hours from Pittsburgh, Pennsylvania and Washington, D.C., and close to other hotspots:",
+      "url": "https://www.canaanresort.com/contact-directions",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "publish": true,
+  "blocked": [],
+  "notes": "Day ticket prices on the deals page are discount windows (Tuesday, Wednesday, snow-day) with unclear labels, so they are not recorded as standard day tickets. Passes and tickets may not be purchased online per the deals page."
+}

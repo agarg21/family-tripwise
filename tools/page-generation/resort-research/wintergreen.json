@@ -1,0 +1,98 @@
+{
+ "slug": "wintergreen",
+ "feed_key": "wintergreen",
+ "name": "Wintergreen",
+ "feed_cams": [
+  {
+   "name": "Wintergreen trail view",
+   "role": "trail"
+  },
+  {
+   "name": "Wintergreen lift loading area",
+   "role": "base"
+  },
+  {
+   "name": "Wintergreen base lodge",
+   "role": "base"
+  }
+ ],
+ "town": "Wintergreen, Virginia",
+ "state": "VA",
+ "region": "Mid-Atlantic",
+ "observed_on": "2026-11-29",
+ "links": {
+  "report": "https://www.wintergreenresort.com/mountain-report-cams/",
+  "tickets": "https://www.wintergreenresort.com/lift-tickets/",
+  "lessons": "https://www.wintergreenresort.com/lessons/",
+  "getting_here": "https://www.wintergreenresort.com/shuttle/",
+  "cams": "https://www.wintergreenresort.com/mountain-report-cams/"
+ },
+ "facts": [
+  {
+   "field": "child_ticket_ages",
+   "text": "Youth tickets are ages 6 to 12.",
+   "quote": "Youth: Ages 6-12",
+   "url": "https://www.wintergreenresort.com/lift-tickets/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "kids_ski_free",
+   "text": "Children 5 and under ski free with a ticketed adult, one child per ticketed adult.",
+   "quote": "Children: 5 & Under Ski FREE when accompanied by a ticketed adult.One child per ticketed adult.",
+   "url": "https://www.wintergreenresort.com/lift-tickets/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_ages",
+   "text": "Group lessons require participants to be at least 8 years old.",
+   "quote": "The minimum age for participants is 8 years old, and we will group each lesson by age.",
+   "url": "https://www.wintergreenresort.com/lessons/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_ages",
+   "text": "Early Bird private lessons require children to be at least 6 years old.",
+   "quote": "Requirements: Children must be at least 6 years old.",
+   "url": "https://www.wintergreenresort.com/lessons/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "season_pass",
+   "text": "Wintergreen is on the 2026-27 Indy Pass, with an Indy Add-On Pass for passholders.",
+   "quote": "We’re thrilled to be on the 2026-27 Indy Pass, a ski pass uniting 250+ of the world’s best family and independent-owned ski resorts.",
+   "url": "https://www.wintergreenresort.com/season-passes/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "season_pass",
+   "text": "Children 5 and younger and seniors 75 and older can get an honorary 2026-27 season pass.",
+   "quote": "Wintergreen is honoring children 5yo and younger and seniors 75yo and older with a 2026-27 Season Pass.",
+   "url": "https://www.wintergreenresort.com/season-passes/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "tubing",
+   "text": "A dedicated tubing shuttle runs from Grassy Ridge Road to The Plunge Tubing Park.",
+   "quote": "Yes, a dedicated tubing shuttle picks up on Grassy Ridge Road and runs directly to The Plunge Tubing Park and Discovery Ridge Adventure Center.",
+   "url": "https://www.wintergreenresort.com/shuttle/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "shuttle",
+   "text": "The resort shuttle is free for all guests.",
+   "quote": "Yes, the shuttle is completely free for all guests.",
+   "url": "https://www.wintergreenresort.com/shuttle/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "beginner_area",
+   "text": "Wintergreen has a Learning Area for beginners, visible on its mountain cam.",
+   "quote": "You can watch skiers swoosh down Dobie trail and beginners at the Learning Area during the winter.",
+   "url": "https://www.wintergreenresort.com/mountain-report-cams/",
+   "observed_on": "2026-11-29"
+  }
+ ],
+ "publish": true,
+ "blocked": [],
+ "notes": "Lift ticket price cells on the page text had no clear date or ticket labels, so day ticket prices were skipped. Kids programs start mid-December per the lessons page."
+}

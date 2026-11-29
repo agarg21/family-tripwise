@@ -1,0 +1,111 @@
+{
+  "slug": "whitefish-mountain",
+  "feed_key": "whitefish",
+  "name": "Whitefish Mountain",
+  "feed_cams": [
+    {
+      "name": "Summit Snow Cam stake",
+      "role": "stake"
+    },
+    {
+      "name": "Base Lodge slope",
+      "role": "base"
+    },
+    {
+      "name": "Base lift loading area",
+      "role": "base"
+    },
+    {
+      "name": "Whitefish summit panorama",
+      "role": "summit"
+    }
+  ],
+  "town": "Whitefish, Montana",
+  "state": "MT",
+  "region": "Rockies",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://skiwhitefish.com/snowreport/",
+    "tickets": "https://skiwhitefish.com/tickets/",
+    "lessons": "https://skiwhitefish.com/skiride-school/",
+    "getting_here": "https://skiwhitefish.com/getting-here/",
+    "trail_map": "https://skiwhitefish.com/trail-maps/",
+    "deals": "https://skiwhitefish.com/specials-packages/",
+    "cams": "https://skiwhitefish.com/webcams"
+  },
+  "facts": [
+    {
+      "field": "kids_ski_free",
+      "text": "Kids 6 and younger always ski free, but they need a lift ticket.",
+      "quote": "Kids 6 and younger always ski free — but they do need to have a lift ticket.",
+      "url": "https://skiwhitefish.com/tickets/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Buying online at least 48 hours ahead saves 10% on one-day lift tickets and up to 33% on multiday tickets.",
+      "quote": "Saving even more just takes a bit of planning! You can save 10% on one-day lift tickets and up to 33% on multiday tickets just by purchasing online at least 48 hours in advance.",
+      "url": "https://skiwhitefish.com/tickets/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Book 2+ weeknights of lodging and 2+ adult multiday tickets for 20% off lodging and 20% off tickets, Sunday to Thursday stays.",
+      "quote": "Save 20% on lodging and 20% on lift tickets when you book two or more weeknights in Whitefish Mountain Resort lodging and buy two or more adult multiday lift tickets!",
+      "url": "https://skiwhitefish.com/specials-packages/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Kids programs include Buckaroos (ages 3-4) and Half Pints (ages 5-6).",
+      "quote": "Buckaroos (ages 3-4)",
+      "url": "https://skiwhitefish.com/skiride-school/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Half Pints is for ages 5-6, and the Development Team is for ages 7-12.",
+      "quote": "Half Pints (ages 5-6)",
+      "url": "https://skiwhitefish.com/skiride-school/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "The First Time Lesson Package is for first-time skiers or snowboarders ages 7 and older.",
+      "quote": "The First Time Lesson Package is for first-time skiers or snowboarders only, ages 7 and older. No exceptions.",
+      "url": "https://skiwhitefish.com/learn-to-skiride/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "nearest_airport",
+      "text": "Glacier Park International Airport (FCA) is a 30-minute drive from the resort.",
+      "quote": "Conveniently located only a 30-minute drive from the resort,",
+      "url": "https://skiwhitefish.com/getting-here/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "drive_estimate",
+      "text": "The resort is a 6-mile drive from the town of Whitefish.",
+      "quote": "Whitefish Mountain Resort is only a 6-mile drive from the town of Whitefish, a community of skiers and snowboarders going back generations.",
+      "url": "https://skiwhitefish.com/getting-here/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "The resort has free parking lots at Glades Drive.",
+      "quote": "Follow Glades Drive to one of our free parking lots.",
+      "url": "https://skiwhitefish.com/getting-here/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "shuttle",
+      "text": "The SNOW bus gives free rides between the resort and downtown Whitefish every winter day.",
+      "quote": "provides free rides between the resort and downtown Whitefish every day of our winter and summer operating seasons. No tickets necessary! Check the schedule and map of bus stops to plan your day on the slopes and skip the hassle of parking.",
+      "url": "https://skiwhitefish.com/getting-here/",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "publish": true,
+  "blocked": [],
+  "notes": "Day ticket and lesson prices are printed as separate lines without clear age labels, so they are not recorded."
+}

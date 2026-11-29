@@ -1,0 +1,96 @@
+{
+  "slug": "beech-mountain",
+  "feed_key": "beech-mountain",
+  "name": "Beech Mountain",
+  "feed_cams": [
+    {
+      "name": "Beech Mountain fog view",
+      "role": "summit"
+    }
+  ],
+  "town": "Beech Mountain, North Carolina",
+  "state": "NC",
+  "region": "Southeast",
+  "observed_on": "2026-11-29",
+  "links": {
+    "tickets": "https://www.beechmountainresort.com/winter-slope-tickets/",
+    "lessons": "https://www.beechmountainresort.com/lessons/",
+    "deals": "https://www.beechmountainresort.com/specials/",
+    "getting_here": "https://www.beechmountainresort.com/directions/",
+    "trail_map": "https://www.beechmountainresort.com/mountain/winter-trail-map/",
+    "cams": "https://www.beechmountainresort.com/mountain/webcams/"
+  },
+  "opening": {
+    "date": "2026-12-04",
+    "text": "Tentative opening day is Friday, December 4, weather permitting.",
+    "quote": "We are now tentatively targeting Friday, December 4, for opening day of skiing, snowboarding, and tubing.",
+    "url": "https://www.beechmountainresort.com/"
+  },
+  "facts": [
+    {
+      "field": "kids_ski_free",
+      "text": "Kids ages 4 and under get free slope access.",
+      "quote": "Kids ages 4 and under enjoy complimentary slope access",
+      "url": "https://www.beechmountainresort.com/winter-slope-tickets/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Traxx ski and Learn to Ride snowboard programs are for ages 6 to 12.",
+      "quote": "Ages 6–12: Traxx Ski or Snowboard Learn to Ride",
+      "url": "https://www.beechmountainresort.com/lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Group first-time lessons are for ages 8 and older.",
+      "quote": "Ages 8+: Group First-Time Lesson",
+      "url": "https://www.beechmountainresort.com/lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "childcare",
+      "text": "Children 3 and under can't take lessons, and the resort has no childcare.",
+      "quote": "and childcare is not available at the resort.",
+      "url": "https://www.beechmountainresort.com/lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_price",
+      "text": "Traxx full-day program costs $200 and includes rentals, slope ticket, lunch and instruction.",
+      "value": "$200",
+      "price_basis": "per child, Traxx full-day ski program ages 6-12, includes rentals, slope ticket, lunch; price as listed on lessons page",
+      "quote": "Traxx ($200) – Rentals, Slope Ticket, Lunch, and Instruction",
+      "url": "https://www.beechmountainresort.com/lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_price",
+      "text": "A one-hour group lesson costs $45; rentals and slope ticket are sold separately.",
+      "value": "$45",
+      "price_basis": "per person, one-hour group first-time lesson; rentals and slope ticket sold separately",
+      "quote": "Group Lessons ($45) – 1 hour of instruction",
+      "url": "https://www.beechmountainresort.com/lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "On school snow days, K-12 students and teachers ski for $22 on an 8-hour flex ticket, and rentals are $15 on those days.",
+      "value": "$22",
+      "price_basis": "per student or teacher, 8-hour flex ticket, only on snow days when their K-12 school is closed; excludes Christmas period, MLK Day and Presidents Day; rentals $15",
+      "quote": "On snow days, students and teachers from closed K-12 schools ski for just $22, and ski or board rentals are only $15! Offer is valid for an 8-hour flex ticket and excludes the Christmas holiday period, Martin Luther King Day, and Presidents Day.",
+      "url": "https://www.beechmountainresort.com/specials/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Unlimited Season Pass holders get 3 free slope tickets at each partner resort, no blackout dates.",
+      "quote": "Show your Beech Mountain Resort Unlimited Season Pass and receive 3 free slope tickets at each of the following partner resorts, no blackout dates:",
+      "url": "https://www.beechmountainresort.com/season-passes/",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "publish": true,
+  "blocked": [],
+  "notes": "Day-ticket prices on the tickets page are printed as bare 'Adults 13-64: $X' lines under separate headings, so no adult/child day ticket was recorded (basis not clear in a single line). Page says opening day Nov 21 in one place and Dec 4 on the home page; home page is newer."
+}

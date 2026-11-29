@@ -1,0 +1,131 @@
+{
+  "slug": "copper-mountain",
+  "feed_key": "copper",
+  "name": "Copper Mountain",
+  "feed_cams": [
+    {
+      "name": "Snow stake",
+      "role": "stake"
+    },
+    {
+      "name": "Copper summit ridge view",
+      "role": "summit"
+    },
+    {
+      "name": "Copper race hill finish",
+      "role": "trail"
+    },
+    {
+      "name": "Copper base lift area",
+      "role": "base"
+    },
+    {
+      "name": "Summit lift top",
+      "role": "summit"
+    },
+    {
+      "name": "Copper trail with lift line",
+      "role": "trail"
+    }
+  ],
+  "town": "Copper Mountain, Colorado",
+  "state": "CO",
+  "region": "Rockies",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://www.coppercolorado.com/the-mountain/conditions-weather/weather-forecast/",
+    "tickets": "https://www.coppercolorado.com/tickets-passes/lift-tickets/tickets/",
+    "lessons": "https://www.coppercolorado.com/lessons-rentals/lessons/youth-group-lessons/",
+    "getting_here": "https://www.coppercolorado.com/the-mountain/getting-to-around-copper/how-to-get-here/",
+    "cams": "https://www.coppercolorado.com/the-mountain/webcams/"
+  },
+  "facts": [
+    {
+      "field": "kids_ski_free",
+      "text": "Children 4 and under ski and ride free on day lift tickets.",
+      "quote": "Children 4 and under ski/ride free.",
+      "url": "https://www.coppercolorado.com/tickets-passes/lift-tickets/tickets/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "kids_ski_free",
+      "text": "Season pass buyers get one free kid's pass (ages 17 and under) per adult pass; ages as of Nov 1, 2026.",
+      "quote": "Get one free kid's pass, now for ages 17 or under, with the purchase of an adult pass.",
+      "url": "https://www.coppercolorado.com/tickets-passes/season-passes/copper-season-pass/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Copper and Ikon Pass holders save 33% on winter stays at Copper.",
+      "quote": "Copper & Ikon Pass Holders save 33% on winter stays at Copper.",
+      "url": "https://www.coppercolorado.com/tickets-passes/season-passes/copper-season-pass/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "child_ticket_ages",
+      "text": "Kids Ski Free pass perk covers ages 17 or under.",
+      "quote": "New perk! Ages 17 or under qualify for Kids Ski Free",
+      "url": "https://www.coppercolorado.com/tickets-passes/season-passes/copper-season-pass/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Discounts on lodging, ski and ride lessons and rentals, up to 60%, now through Dec. 3.",
+      "quote": "Save up to 60%, now thru Dec. 3.",
+      "url": "https://www.coppercolorado.com/lessons-rentals/lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Youth group lessons are for ages 3-5 or 6-17.",
+      "quote": "Ages 3-5 years or 6-17 years",
+      "url": "https://www.coppercolorado.com/lessons-rentals/lessons/youth-group-lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Ages 3-5 lessons include a lift ticket and kids must be potty trained.",
+      "quote": "\u2714 Must be potty trained",
+      "url": "https://www.coppercolorado.com/lessons-rentals/lessons/youth-group-lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "tubing",
+      "text": "Tubing sessions are 1 hour and must be booked online in advance; a 36-inch minimum height applies.",
+      "quote": "There is a 36-inch height requirement for tubing.",
+      "url": "https://www.coppercolorado.com/events-activities/winter-activities/tubing-hill/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "tubing",
+      "text": "Tubing hill is closed until conditions allow opening for winter 26/27.",
+      "quote": "The Tubing Hill is closed until conditions allow opening for Winter 26/27.",
+      "url": "https://www.coppercolorado.com/events-activities/winter-activities/tubing-hill/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "Free parking 7 days a week in the Alpine and Far East lots during winter operating hours.",
+      "quote": "FREE Parking is available 7 days a week in the Alpine & Far East Lots",
+      "url": "https://www.coppercolorado.com/the-mountain/getting-to-around-copper/parking/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "shuttle",
+      "text": "The free Summit Stage bus runs from Frisco, Breckenridge, Silverthorne and Dillon to Copper.",
+      "quote": "If you're already within Summit County, you can hop on the free Summit Stage bus to take you to Copper.",
+      "url": "https://www.coppercolorado.com/the-mountain/getting-to-around-copper/how-to-get-here/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "nearest_airport",
+      "text": "Resort lists Denver International Airport and Eagle/Vail Airport.",
+      "quote": "Denver International Airport",
+      "url": "https://www.coppercolorado.com/the-mountain/getting-to-around-copper/how-to-get-here/",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "blocked": [],
+  "notes": "Day ticket and youth lesson prices are shown without clear labels in fetched text, so skipped.",
+  "publish": true
+}

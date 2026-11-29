@@ -1,0 +1,113 @@
+{
+  "slug": "caberfae-peaks",
+  "feed_key": "caberfae-peaks",
+  "name": "Caberfae Peaks",
+  "feed_cams": [
+    {
+      "name": "Chairlift loading area",
+      "role": "base"
+    },
+    {
+      "name": "Caberfae Peaks summit view",
+      "role": "summit"
+    }
+  ],
+  "town": "Cadillac, Michigan",
+  "state": "MI",
+  "region": "Midwest",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://caberfaepeaks.com/snow-report/",
+    "tickets": "https://caberfaepeaks.com/home/cool-deals/",
+    "lessons": "https://caberfaepeaks.com/home/lesson-info/",
+    "getting_here": "https://caberfaepeaks.com/home/directions/",
+    "trail_map": "https://caberfaepeaks.com/home/trail-map/",
+    "deals": "https://caberfaepeaks.com/home/cool-deals/",
+    "cams": "https://caberfaepeaks.com/live-cam-caberfae/"
+  },
+  "opening": {
+    "date": "2026-12-12",
+    "text": "Target opening date moved to Saturday, December 12th.",
+    "quote": "our target opening date has been adjusted to Saturday, December 12th.",
+    "url": "https://caberfaepeaks.com/snow-report/"
+  },
+  "facts": [
+    {
+      "field": "lesson_price",
+      "text": "The 55-minute beginner group lesson costs $20 per person.",
+      "value": "$20",
+      "price_basis": "per person, 55-minute beginner group lesson",
+      "quote": "55 minute group lesson is only $20",
+      "url": "https://caberfaepeaks.com/home/lesson-info/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Beginner group lessons are for ages 8 and up and last 55 minutes.",
+      "quote": "Beginner group lessons are for ages 8 years and up and are 55 minutes long.",
+      "url": "https://caberfaepeaks.com/home/lesson-rates-2/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "beginner_area",
+      "text": "Beginner group lessons stay on the Magic Carpet.",
+      "quote": "Beginner group lessons will stay on the Magic Carpet",
+      "url": "https://caberfaepeaks.com/home/lesson-info/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "child_day_ticket",
+      "text": "Lift tickets for children 8 and under are $10 each, bought at the ticket window.",
+      "value": "$10",
+      "price_basis": "children 8 and under, per lift ticket, bought at the ticket window",
+      "quote": "Lift tickets for children 8 and under are only $10 each, which can be purchased at the ticket window.",
+      "url": "https://caberfaepeaks.com/home/cool-deals/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "child_ticket_ages",
+      "text": "The kids' lift ticket price applies to children 8 and under.",
+      "quote": "Lift tickets for children 8 and under are only $10 each, which can be purchased at the ticket window.",
+      "url": "https://caberfaepeaks.com/home/cool-deals/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Four weekday lift tickets, valid Monday to Friday this season, not valid Dec 26, 2026 through Jan 3, 2027.",
+      "quote": "FOUR lift tickets valid Monday through Friday, from open to close during the 2026/2027 winter season, excluding the holiday week (Not Valid Dec 26, 2026 through January 3, 2027).",
+      "url": "https://caberfaepeaks.com/home/cool-deals/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Caberfae is not an Indy Pass partner for 2026-27.",
+      "quote": "Caberfae Peaks is not an Indy Pass partner for the 2026-27 season.",
+      "url": "https://caberfaepeaks.com/home/season-passes/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "New for 2026/2027: 50% off an Ikon Session Pass 3-Day with the purchase of a Peak Pass.",
+      "quote": "New for the 2026/2027 season, you can get 50% off an IKON Session Pass 3-Day with the purchase of a Peak Pass.",
+      "url": "https://caberfaepeaks.com/home/season-passes/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "snowmaking",
+      "text": "Snowmaking has started, and the crew runs the guns whenever temperatures allow.",
+      "quote": "We will keep the guns running whenever the temps allow and work to get the slopes open as soon as possible.",
+      "url": "https://caberfaepeaks.com/snow-report/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "drive_estimate",
+      "text": "The resort's directions page lists Grand Rapids as 106 miles away.",
+      "quote": "Grand Rapids : 106 Miles",
+      "url": "https://caberfaepeaks.com/home/directions/",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "blocked": [],
+  "notes": "Adult day ticket price not stated clearly on pages read; only discount-day prices shown, skipped.",
+  "publish": true
+}

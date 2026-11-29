@@ -1,0 +1,76 @@
+{
+  "slug": "cannon-mountain",
+  "feed_key": "cannon",
+  "name": "Cannon Mountain",
+  "feed_cams": [
+    {
+      "name": "Cannon summit lift view",
+      "role": "summit"
+    }
+  ],
+  "town": "Franconia, New Hampshire",
+  "state": "NH",
+  "region": "Northeast",
+  "observed_on": "2026-11-29",
+  "links": {
+    "tickets": "https://www.cannonmt.com/tickets",
+    "lessons": "https://www.cannonmt.com/lessons",
+    "report": "https://www.cannonmt.com/mountain-report",
+    "cams": "https://www.cannonmt.com/webcam"
+  },
+  "opening": {
+    "date": null,
+    "text": "Opening was postponed; the resort says it will open next week as soon as conditions and temps allow.",
+    "quote": "so we have made the decision to open next week as soon as conditions and temps allow.",
+    "url": "https://www.cannonmt.com/mountain-report"
+  },
+  "facts": [
+    {
+      "field": "kids_ski_free",
+      "text": "Children 5 and under ski free with an adult ticket purchase.",
+      "quote": "Child (5 and under) FREE with an adult ticket purchase.",
+      "url": "https://www.cannonmt.com/tickets",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Cannon offers lessons for anyone ages 3 and older.",
+      "quote": "We offer ski and snowboard lessons for all ability levels for anyone ages 3 and older.",
+      "url": "https://www.cannonmt.com/lessons",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Kinder private lessons are for ages 3-4 and run 45 minutes.",
+      "quote": "Kinder Private Lessons (ages 3–4)",
+      "url": "https://www.cannonmt.com/lessons",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Kids group lessons are for ages 5-14, half or full day, and include lunch.",
+      "quote": "Full and half-day group lessons (ages 5–14)",
+      "url": "https://www.cannonmt.com/lessons",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Cannon says you save $20 a ticket when you buy 26/27 lift tickets online.",
+      "value": "$20 off",
+      "price_basis": "per ticket, online purchase vs window, 26/27 lift tickets; ticket type and dates not stated on this line",
+      "quote": "Save $20 a Ticket When You Buy Online!",
+      "url": "https://www.cannonmt.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "beginner_area",
+      "text": "The Tuckerbrook Family Area ticket covers 3 chairlifts and 14 trails built for families and learners.",
+      "quote": "The Tuckerbrook Family Area ticket allows you to access 3 chairlifts and 14 trails designed and built just for families, learning and for those who want a relaxed skiing or riding experience apart from the big mountain.",
+      "url": "https://www.cannonmt.com/tickets",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "blocked": [],
+  "notes": "Day ticket prices ($104 and $119) appear as bare lines without the ticket names (likely off-peak and peak adult), so no day-ticket facts were recorded. Child 5 and under is free; no child price shown.",
+  "publish": true
+}

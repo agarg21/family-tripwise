@@ -1,0 +1,24 @@
+{
+ "slug": "cataloochee",
+ "feed_key": "cataloochee",
+ "name": "Cataloochee",
+ "feed_cams": [
+  {
+   "name": "Cataloochee base slope",
+   "role": "base"
+  }
+ ],
+ "town": "Maggie Valley, North Carolina",
+ "state": "NC",
+ "region": "Southeast",
+ "observed_on": "2026-11-29",
+ "links": {
+  "cams": "https://cataloochee.com/the-mountain/webcams/"
+ },
+ "facts": [],
+ "blocked": [
+  "https://cataloochee.com/ (robots)"
+ ],
+ "notes": "Only a robots response was read; no page text, so no facts.",
+ "publish": false
+}

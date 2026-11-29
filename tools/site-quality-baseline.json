@@ -1,10 +1,13 @@
 {
   "note": "Known page-quality gaps (tools/site-quality.mjs). Tests fail on any check a page passed before and on a new page not listed here. node tools/site-quality.mjs --write-baseline adds new pages and drops closed gaps; it refuses while an existing page has a regression.",
-  "recorded_on": "2026-11-15",
+  "recorded_on": "2026-11-29",
   "pages": {
     "index.html": [],
     "about.html": [],
     "contributors/miles-rowan.html": [],
+    "contributors/apoorva-garg.html": [
+      "hero"
+    ],
     "privacy.html": [],
     "terms.html": [],
     "this-week/index.html": [],
@@ -17,25 +20,15 @@
     "deals/busch-gardens-passes.html": [],
     "deals/club-med-all-inclusive-kids-under-4.html": [],
     "deals/seaworld-orlando-2027-fun-card.html": [],
-    "deals/busch-gardens-tampa-2027-fun-card.html": [],
-    "deals/busch-gardens-williamsburg-2027-fun-card.html": [
-      "hero"
-    ],
-    "deals/seaworld-san-diego-2027-fun-card.html": [],
     "deals/seaworld-san-antonio-2027-season-pass.html": [],
     "deals/sesame-place-san-diego-2027-silver-pass.html": [
       "hero"
     ],
-    "deals/legoland-california-hotel-kids-tickets-39.html": [],
-    "deals/legoland-florida-hotel-kids-tickets-39.html": [],
-    "deals/atlantis-bahamas-fall-into-paradise.html": [],
     "deals/atlantis-bahamas-cyber-sale-2026.html": [],
-    "deals/sesame-place-philadelphia-2027-season-pass.html": [],
     "deals/legoland-new-york-2027-season-pass.html": [],
     "deals/legoland-california-annual-pass.html": [],
     "deals/legoland-florida-annual-pass.html": [],
     "deals/deer-valley-kids-ski-free-week.html": [],
-    "deals/great-wolf-lodge-early-black-friday-sale.html": [],
     "deals/beaches-black-friday-unlocked-2026.html": [],
     "deals/six-flags-great-adventure-2027-silver-pass.html": [],
     "deals/six-flags-fiesta-texas-2027-silver-pass.html": [],
@@ -61,7 +54,6 @@
     "ski/windham-conditions.html": [],
     "ski/killington-conditions.html": [],
     "ski/jay-peak-conditions.html": [],
-    "ski/holiday-valley-conditions.html": [],
     "ski/stowe-conditions.html": [],
     "ski/sugarbush-conditions.html": [],
     "ski/stratton-conditions.html": [],
@@ -86,6 +78,214 @@
     "ski/stevens-pass-conditions.html": [],
     "ski/wolf-creek-conditions.html": [],
     "ski/deer-valley-conditions.html": [],
+    "ski/holiday-valley-conditions.html": [],
+    "ski/49-degrees-north-conditions.html": [
+      "hero"
+    ],
+    "ski/afton-alps-conditions.html": [
+      "hero"
+    ],
+    "ski/angel-fire-conditions.html": [
+      "hero"
+    ],
+    "ski/appalachian-ski-mtn-conditions.html": [
+      "hero"
+    ],
+    "ski/arapahoe-basin-conditions.html": [
+      "hero"
+    ],
+    "ski/aspen-snowmass-conditions.html": [
+      "hero"
+    ],
+    "ski/attitash-conditions.html": [
+      "hero"
+    ],
+    "ski/bear-creek-conditions.html": [
+      "hero"
+    ],
+    "ski/bear-valley-conditions.html": [
+      "hero"
+    ],
+    "ski/beaver-creek-conditions.html": [
+      "hero"
+    ],
+    "ski/beech-mountain-conditions.html": [
+      "hero"
+    ],
+    "ski/boreal-conditions.html": [
+      "hero"
+    ],
+    "ski/boston-mills-brandywine-conditions.html": [
+      "hero"
+    ],
+    "ski/boyne-mountain-conditions.html": [
+      "hero"
+    ],
+    "ski/brian-head-conditions.html": [
+      "hero"
+    ],
+    "ski/bridger-bowl-conditions.html": [
+      "hero"
+    ],
+    "ski/bristol-mountain-conditions.html": [
+      "hero"
+    ],
+    "ski/bromley-conditions.html": [
+      "hero"
+    ],
+    "ski/bryce-resort-conditions.html": [
+      "hero"
+    ],
+    "ski/buck-hill-conditions.html": [
+      "hero"
+    ],
+    "ski/caberfae-peaks-conditions.html": [
+      "hero"
+    ],
+    "ski/canaan-valley-conditions.html": [
+      "hero"
+    ],
+    "ski/cannon-mountain-conditions.html": [
+      "hero"
+    ],
+    "ski/crotched-mountain-conditions.html": [
+      "hero"
+    ],
+    "ski/crystal-mountain-conditions.html": [
+      "hero"
+    ],
+    "ski/diamond-peak-conditions.html": [
+      "hero"
+    ],
+    "ski/dodge-ridge-conditions.html": [
+      "hero"
+    ],
+    "ski/donner-ski-ranch-conditions.html": [
+      "hero"
+    ],
+    "ski/eldora-conditions.html": [
+      "hero"
+    ],
+    "ski/granby-ranch-conditions.html": [
+      "hero"
+    ],
+    "ski/grand-targhee-conditions.html": [
+      "hero"
+    ],
+    "ski/great-divide-conditions.html": [
+      "hero"
+    ],
+    "ski/greek-peak-conditions.html": [
+      "hero"
+    ],
+    "ski/hidden-valley-pa-conditions.html": [
+      "hero"
+    ],
+    "ski/jack-frost-big-boulder-conditions.html": [
+      "hero"
+    ],
+    "ski/liberty-conditions.html": [
+      "hero"
+    ],
+    "ski/lutsen-mountains-conditions.html": [
+      "hero"
+    ],
+    "ski/mad-river-mountain-conditions.html": [
+      "hero"
+    ],
+    "ski/massanutten-conditions.html": [
+      "hero"
+    ],
+    "ski/monarch-conditions.html": [
+      "hero"
+    ],
+    "ski/mount-sunapee-conditions.html": [
+      "hero"
+    ],
+    "ski/mt-ashland-conditions.html": [
+      "hero"
+    ],
+    "ski/mt-brighton-conditions.html": [
+      "hero"
+    ],
+    "ski/mt-shasta-ski-park-conditions.html": [
+      "hero"
+    ],
+    "ski/powder-mountain-conditions.html": [
+      "hero"
+    ],
+    "ski/powderhorn-conditions.html": [
+      "hero"
+    ],
+    "ski/schweitzer-conditions.html": [
+      "hero"
+    ],
+    "ski/sierra-at-tahoe-conditions.html": [
+      "hero"
+    ],
+    "ski/sipapu-conditions.html": [
+      "hero"
+    ],
+    "ski/ski-cooper-conditions.html": [
+      "hero"
+    ],
+    "ski/ski-santa-fe-conditions.html": [
+      "hero"
+    ],
+    "ski/snow-trails-conditions.html": [
+      "hero"
+    ],
+    "ski/snowbasin-conditions.html": [
+      "hero"
+    ],
+    "ski/solitude-conditions.html": [
+      "hero"
+    ],
+    "ski/spirit-mountain-conditions.html": [
+      "hero"
+    ],
+    "ski/summit-at-snoqualmie-conditions.html": [
+      "hero"
+    ],
+    "ski/sunlight-conditions.html": [
+      "hero"
+    ],
+    "ski/tamarack-conditions.html": [
+      "hero"
+    ],
+    "ski/taos-ski-valley-conditions.html": [
+      "hero"
+    ],
+    "ski/terry-peak-conditions.html": [
+      "hero"
+    ],
+    "ski/white-pass-conditions.html": [
+      "hero"
+    ],
+    "ski/whitefish-mountain-conditions.html": [
+      "hero"
+    ],
+    "ski/whitetail-conditions.html": [
+      "hero"
+    ],
+    "ski/wildcat-conditions.html": [
+      "hero"
+    ],
+    "ski/wilmot-conditions.html": [
+      "hero"
+    ],
+    "ski/wintergreen-conditions.html": [
+      "hero"
+    ],
+    "ski/winterplace-conditions.html": [
+      "hero"
+    ],
+    "ski/wisp-conditions.html": [
+      "hero"
+    ],
+    "ski/index.html": [
+      "hero"
+    ],
     "holidays/holiday-hotel-prices-family-of-4.html": [],
     "where-to-stay/cancun-family-resorts.html": [],
     "where-to-stay/orlando-family-hotels.html": [],
@@ -100,6 +300,9 @@
     "where-to-stay/las-vegas-family-hotels.html": [],
     "where-to-stay/chicago-family-hotels.html": [],
     "where-to-stay/new-york-city-family-hotels.html": [],
+    "where-to-stay/new-york-city-family-hotel-rooms.html": [],
+    "where-to-stay/chicago-family-hotel-rooms.html": [],
+    "where-to-stay/orlando-family-hotel-rooms.html": [],
     "where-to-stay/san-antonio-family-hotels.html": [],
     "things-to-do/chicago-with-kids.html": [
       "dated_sources"
@@ -123,10 +326,6 @@
     "things-to-do/new-york-city-with-teens.html": [],
     "things-to-do/san-diego-with-teens.html": [],
     "things-to-do/san-diego-with-toddlers.html": [],
-    "things-to-do/san-antonio-with-teens.html": [],
-    "where-to-stay/new-york-city-family-hotel-rooms.html": [],
-    "contributors/apoorva-garg.html": [
-      "hero"
-    ]
+    "things-to-do/san-antonio-with-teens.html": []
   }
 }

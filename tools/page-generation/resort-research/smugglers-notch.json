@@ -1,0 +1,24 @@
+{
+  "slug": "smugglers-notch",
+  "feed_key": "smugglers-notch",
+  "name": "Smugglers' Notch",
+  "feed_cams": [
+    {
+      "name": "Madonna lift base",
+      "role": "base"
+    }
+  ],
+  "town": "Jeffersonville, Vermont",
+  "state": "VT",
+  "region": "Northeast",
+  "observed_on": "2026-11-29",
+  "links": {
+    "cams": "https://www.smuggs.com/conditions-stats/web-cams/"
+  },
+  "facts": [],
+  "blocked": [
+    "https://www.smuggs.com/"
+  ],
+  "notes": "Only a robots-blocked page was fetched; no usable text.",
+  "publish": false
+}

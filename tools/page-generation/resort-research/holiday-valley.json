@@ -1,0 +1,120 @@
+{
+  "slug": "holiday-valley",
+  "feed_key": "holiday-valley",
+  "name": "Holiday Valley",
+  "feed_cams": [
+    {
+      "name": "Top of Cindy's Run",
+      "role": "trail"
+    },
+    {
+      "name": "Tannenbaum Base Area",
+      "role": "base"
+    },
+    {
+      "name": "Morning Star lift line",
+      "role": "trail"
+    },
+    {
+      "name": "Mardi Gras Top",
+      "role": "summit"
+    },
+    {
+      "name": "Main Lodge Camera",
+      "role": "base"
+    }
+  ],
+  "town": "Ellicottville, New York",
+  "state": "NY",
+  "region": "Northeast",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://www.holidayvalley.com/snow-report/",
+    "tickets": "https://www.holidayvalley.com/lift-tickets/",
+    "lessons": "https://www.holidayvalley.com/lessons/",
+    "getting_here": "https://www.holidayvalley.com/directions/",
+    "cams": "https://www.holidayvalley.com/webcams/"
+  },
+  "facts": [
+    {
+      "field": "lesson_ages",
+      "text": "Cubs lessons are for 4 and 5 year olds, based in Creekside Lodge next to the main lodge.",
+      "quote": "Cubs (4 and 5 year olds) programs are located in the Creekside Lodge, adjacent to the Holiday Valley Lodge.",
+      "url": "https://www.holidayvalley.com/lessons/cubs-lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Mountain Adventures kids lessons are for ages 6 to 11.",
+      "quote": "Ages 6 - 11",
+      "url": "https://www.holidayvalley.com/lessons/mountain-adventures/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Adult group lessons are for ages 12 and up.",
+      "quote": "At Holiday Valley, we tailor our Adult (age 12+) Lessons to make sure every moment on the slopes counts.",
+      "url": "https://www.holidayvalley.com/lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Lift tickets are included during class for children ages 4 and 5.",
+      "quote": "Lift tickets are included during class for children ages 4 and 5.",
+      "url": "https://www.holidayvalley.com/lessons/cubs-lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "childcare",
+      "text": "Ski-season drop-in care is for children ages 6 months to 5 years, inside the Holiday Valley Lodge.",
+      "quote": "Ski Season Drop-In Care is ideal for children ages 6 months to 5 years.",
+      "url": "https://www.holidayvalley.com/activities/day-care/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "tubing",
+      "text": "The tubing park is scheduled to open December 18, 2026.",
+      "quote": "The scheduled Opening Day for the Tubing Park is December 18, 2026*.",
+      "url": "https://www.holidayvalley.com/activities/tubing/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "tubing",
+      "text": "Tubing tickets must be bought online in advance.",
+      "quote": "Tubing Tickets Must Be Purchased In Advance Online",
+      "url": "https://www.holidayvalley.com/activities/tubing/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "beginner_area",
+      "text": "Cubs lessons use the Creekside area with the School Haus Quad and two carpet lifts.",
+      "quote": "Lessons take place in the Creekside area serviced by the School Haus Quad, Boardwalk Carpet, and Slippery Streets Carpet.",
+      "url": "https://www.holidayvalley.com/lessons/cubs-lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "drive_estimate",
+      "text": "Holiday Valley lists Buffalo, NY as 1 hour away.",
+      "quote": "Buffalo, NY 1 Hour",
+      "url": "https://www.holidayvalley.com/directions/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "drive_estimate",
+      "text": "Holiday Valley lists Cleveland, OH as 3 hours away.",
+      "quote": "Cleveland, OH 3 Hours",
+      "url": "https://www.holidayvalley.com/directions/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "nearest_airport",
+      "text": "Holiday Valley points flyers to Buffalo Airport and its limousine and airport shuttle services.",
+      "quote": "If you are flying in to the Buffalo Airport, check out the Buffalo Limousine or Buffalo Airport Shuttle for transportation to Holiday Valley.",
+      "url": "https://www.holidayvalley.com/directions/",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "publish": true,
+  "blocked": [],
+  "notes": "Day-ticket page lists Adult/Junior prices as unlabeled lines under headings (weekend/holiday, weekday, multi-day); the price lines do not name their ticket type, so none were recorded. Check the lift-tickets page."
+}

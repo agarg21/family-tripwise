@@ -1,0 +1,24 @@
+{
+  "slug": "alyeska",
+  "feed_key": "alyeska",
+  "name": "Alyeska",
+  "feed_cams": [
+    {
+      "name": "roundshot:602",
+      "role": "summit"
+    }
+  ],
+  "town": "Girdwood, Alaska",
+  "state": "AK",
+  "region": "Alaska",
+  "observed_on": "2026-11-29",
+  "links": {
+    "cams": "https://www.alyeskaresort.com/mountain-report/"
+  },
+  "facts": [],
+  "publish": false,
+  "blocked": [
+    "https://www.alyeskaresort.com/"
+  ],
+  "notes": "The only page fetched returned an error, so no facts were extracted."
+}

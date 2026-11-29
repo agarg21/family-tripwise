@@ -1,0 +1,95 @@
+{
+  "slug": "taos-ski-valley",
+  "feed_key": "taos",
+  "name": "Taos Ski Valley",
+  "feed_cams": [
+    {
+      "name": "Base area lift and slope",
+      "role": "base"
+    },
+    {
+      "name": "Taos base chairlift",
+      "role": "base"
+    },
+    {
+      "name": "Highline Ridge Cat Walk",
+      "role": "summit"
+    }
+  ],
+  "town": "Taos Ski Valley, New Mexico",
+  "state": "NM",
+  "region": "Southwest",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://www.skitaos.com/",
+    "tickets": "https://www.skitaos.com/tickets",
+    "lessons": "https://www.skitaos.com/lessons",
+    "getting_here": "https://www.skitaos.com/parking",
+    "deals": "https://www.skitaos.com/deals",
+    "cams": "https://www.skitaos.com/weather"
+  },
+  "facts": [
+    {
+      "field": "child_ticket_ages",
+      "text": "Taos lists a Child lift ticket for ages 7-12.",
+      "quote": "Ages 7 -12",
+      "url": "https://www.skitaos.com/tickets",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Winter 27 lift tickets start at $75 when booked 72 hours in advance.",
+      "quote": "Winter 27 lift tickets are now on sale, with prices starting at $75 when you book 72 hours in advance.",
+      "url": "https://www.skitaos.com/tickets",
+      "observed_on": "2026-11-29",
+      "value": "$75",
+      "price_basis": "'Starting at' price for a lift ticket booked at least 72 hours in advance; age group not stated"
+    },
+    {
+      "field": "childcare",
+      "text": "Childcare is for children ages 2 months to 3 years.",
+      "quote": "Childcare is available for children ages 2 months - 3 years.",
+      "url": "https://www.skitaos.com/childcare",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "childcare",
+      "text": "Childcare is open daily from 8AM to 4PM.",
+      "quote": "Open daily from 8AM - 4PM",
+      "url": "https://www.skitaos.com/childcare",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "A youth program is designed for advanced skiers ages 11-13.",
+      "quote": "Designed for advanced skiers ages 11-13 who are ready to push their limits exploring all that Taos has to offer.",
+      "url": "https://www.skitaos.com/lessons",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "The Kachina Plus pass includes an Ikon Base Pass and an Ikon Pass upgrade benefit.",
+      "quote": "26/27 Ikon Base Pass is a pass benefit of the Kachina Plus pass. The Ikon Pass upgrade is a benefit of the Kachina Plus pass.",
+      "url": "https://www.skitaos.com/season-passes",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Taos passholders get Buddy Tickets at 40% off the walk-up rate, with the number depending on pass type.",
+      "quote": "Buddy Ticket discount is based on the walk-up ticket rate (within 72 hours)",
+      "url": "https://www.skitaos.com/season-passes",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "Overnight RV parking is $30 plus tax a night Monday to Thursday and $45 plus tax Friday to Sunday and peak periods.",
+      "quote": "Overnight stays are $30 + tax per night (Monday - Thursday) and $45 + tax per night (Friday - Sunday & peak periods).",
+      "url": "https://www.skitaos.com/parking",
+      "observed_on": "2026-11-29",
+      "value": "$30",
+      "price_basis": "Per night per RV, overnight RV parking, $30 + tax Monday-Thursday, $45 + tax Friday-Sunday and peak periods"
+    }
+  ],
+  "publish": true,
+  "notes": "Childcare 'PRICING: $185' has no stated unit, so skipped. Day ticket prices by age not tied to labels in page text. Ticket page title: from $75 when you buy ahead."
+}

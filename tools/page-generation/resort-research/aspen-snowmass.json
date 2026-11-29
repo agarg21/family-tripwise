@@ -1,0 +1,57 @@
+{
+ "slug": "aspen-snowmass",
+ "feed_key": "aspen-snowmass",
+ "name": "Aspen Snowmass",
+ "feed_cams": [
+  {
+   "name": "Panoramic summit view",
+   "role": "summit"
+  },
+  {
+   "name": "Summit panorama",
+   "role": "summit"
+  },
+  {
+   "name": "Valley panorama from ridge",
+   "role": "summit"
+  },
+  {
+   "name": "Snowmass base panorama",
+   "role": "base"
+  }
+ ],
+ "town": "Aspen, Colorado",
+ "state": "CO",
+ "region": "Rockies",
+ "observed_on": "2026-11-29",
+ "links": {
+  "tickets": "https://www.aspensnowmass.com/",
+  "cams": "https://www.aspensnowmass.com/four-mountains/mountain-cams"
+ },
+ "facts": [
+  {
+   "field": "deal",
+   "text": "Book 30 days ahead and save up to 25% on lift tickets of four or more days across all four mountains.",
+   "quote": "Explore all four Aspen Snowmass mountains on one lift ticket, with terrain for every skier and rider. Book 30 days in advance and save up to 25% on four or more days.",
+   "url": "https://www.aspensnowmass.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "deal",
+   "text": "Save when you book ski and snowboard lessons seven days in advance.",
+   "quote": "Learn from the best Pros in the industry, with private and group lessons for every ability. Personalized instruction, expert guidance, and savings when you book seven days in advance.",
+   "url": "https://www.aspensnowmass.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "tubing",
+   "text": "Aspen Snowmass lists the Breathtaker Alpine Coaster and tubing as non-skiing activities.",
+   "quote": "Beyond the slopes, ride the Breathtaker Alpine Coaster, go tubing, or catch Ullr Nights under the stars.",
+   "url": "https://www.aspensnowmass.com/",
+   "observed_on": "2026-11-29"
+  }
+ ],
+ "blocked": [],
+ "notes": "Only the home page and an app terms page were readable; no ticket or lesson prices were printed.",
+ "publish": true
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "snowbasin",
+  "feed_key": "snowbasin",
+  "name": "Snowbasin",
+  "feed_cams": [
+    {
+      "name": "Base lodge plaza",
+      "role": "base"
+    }
+  ],
+  "town": "Huntsville, Utah",
+  "state": "UT",
+  "region": "Rockies",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://www.snowbasin.com/the-mountain/mountain-report/",
+    "tickets": "https://www.snowbasin.com/tickets-passes/lift-tickets/",
+    "lessons": "https://www.snowbasin.com/lessons/",
+    "getting_here": "https://www.snowbasin.com/about/getting-here/",
+    "trail_map": "https://www.snowbasin.com/the-mountain/trail-maps/",
+    "cams": "https://www.snowbasin.com/the-mountain/web-cams"
+  },
+  "facts": [
+    {
+      "field": "kids_ski_free",
+      "text": "Kids 4 and under ski free all season with a Basin Access Card.",
+      "quote": "Little ones ski free all season with a Basin Access Card.",
+      "url": "https://www.snowbasin.com/tickets-passes/lift-tickets/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "child_ticket_ages",
+      "text": "Day tickets: adults and teens 13-64, youth 5-12, seniors 65+.",
+      "quote": "Available for adults and teens (13-64), youth (5-12), and seniors (65+). Kids 4 and under ski free.",
+      "url": "https://www.snowbasin.com/tickets-passes/lift-tickets/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "beginner_area",
+      "text": "Little Cat Lift Ticket is valid on the Littlecat Express, gentle beginner terrain.",
+      "quote": "Valid on the Littlecat Express, this ticket gives newer skiers and riders room to practice and build confidence on Snowbasin\u2019s gentle beginner terrain.",
+      "url": "https://www.snowbasin.com/tickets-passes/lift-tickets/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Kids group lessons, half-day and full-day, for ages 3 to 12; full-day includes lunch.",
+      "quote": "Half-day and full-day group lessons for kids ages 3 to 12, with small class sizes so every child gets the attention they need.",
+      "url": "https://www.snowbasin.com/lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Learn & Earn for true beginners is for ages 4 and up.",
+      "quote": "Learn & Earn is for true beginners, ages 4 and up.",
+      "url": "https://www.snowbasin.com/lessons/learn-and-earn/?season=winter",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Freestyle group lesson for ages 7-15 in the terrain park.",
+      "quote": "Ages 7-15 | Ski & Snowboard | All Day",
+      "url": "https://www.snowbasin.com/lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Ikon pass holders get a free UTA Bus pass for 2026-27, same as Snowbasin pass holders.",
+      "quote": "Snowbasin pass holders and Ikon pass holders get a free UTA Bus pass for the 2026-27 winter season.",
+      "url": "https://www.snowbasin.com/about/getting-here/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Learn & Earn: three all-day group lessons and season-long rental unlock a Premier Season Pass.",
+      "quote": "Three all-day group lessons and a season-long rental build your skills one step at a time, from your first slide to turning with confidence. Finish all three and your Premier Season Pass unlocks for the rest of the winter, perks included.",
+      "url": "https://www.snowbasin.com/lessons/learn-and-earn/?season=winter",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "All parking is free with no reservations required.",
+      "quote": "Snowbasin offers more parking than any resort in Utah. All our parking is free, without reservations.",
+      "url": "https://www.snowbasin.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "drive_estimate",
+      "text": "Resort is 45 minutes north of Salt Lake City and its airport, one hour from Park City.",
+      "quote": "just 45 minutes north of Salt Lake City and the Salt Lake City International airport, and one hour from Park City.",
+      "url": "https://www.snowbasin.com/about/getting-here/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "nearest_airport",
+      "text": "Salt Lake City International Airport is about 45 minutes away.",
+      "quote": "just 45 minutes north of Salt Lake City and the Salt Lake City International airport",
+      "url": "https://www.snowbasin.com/about/getting-here/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "shuttle",
+      "text": "Round-trip UTA Ski Bus service and Park & Ride lots are available.",
+      "quote": "Utah Transportation Authority (UTA) operates several 'Park & Ride' lots in Weber and Davis County with free day or extended parking to encourage carpooling & public transportation.",
+      "url": "https://www.snowbasin.com/about/getting-here/",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "blocked": [],
+  "notes": "Winter day ticket prices are not in fetched text (prices load dynamically; text showed only summer ticket labels).",
+  "publish": true
+}

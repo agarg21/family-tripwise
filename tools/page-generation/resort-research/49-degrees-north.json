@@ -1,0 +1,76 @@
+{
+  "slug": "49-degrees-north",
+  "feed_key": "49-degrees-north",
+  "name": "49 Degrees North",
+  "feed_cams": [
+    {
+      "name": "Base area deck view",
+      "role": "base"
+    },
+    {
+      "name": "49DN Summit",
+      "role": "summit"
+    }
+  ],
+  "town": "Chewelah, Washington",
+  "state": "WA",
+  "region": "Pacific Northwest",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://ski49n.com/mountain-info/expanded-conditions",
+    "tickets": "https://ski49n.com/tickets/day-tickets",
+    "lessons": "https://ski49n.com/mountain-services/youth-lessons",
+    "getting_here": "https://ski49n.com/mountain-info/getting-here",
+    "trail_map": "https://ski49n.com/mountain-info/trail-map-stats",
+    "cams": "https://ski49n.com/webcams/"
+  },
+  "facts": [
+    {
+      "field": "lesson_ages",
+      "text": "49 North runs children and youth lessons for ages 2 to 12.",
+      "quote": "Children + Youth Lessons (Ages 2-12)",
+      "url": "https://ski49n.com/mountain-services/youth-lessons",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Group lessons here are for ages 7 to 12.",
+      "quote": "Group Lessons (Ages 7-12)",
+      "url": "https://ski49n.com/mountain-services/youth-lessons",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_price",
+      "text": "A one-hour Mommy & Me or Daddy & Me private lesson for 1 parent and 1 child costs $149.",
+      "value": "$149",
+      "price_basis": "per parent-and-child pair, 1-hour private lesson, as listed on the lessons page",
+      "quote": "1 hour lesson (1 parent & 1 child) - $149",
+      "url": "https://ski49n.com/mountain-services/youth-lessons",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "beginner_area",
+      "text": "Group lessons start and end in the Learning Area between Northern Spirit Express and the Gold Fever Conveyor.",
+      "quote": "All group lessons begin and end in the Learning Area located between Northern Spirit Express and the Gold Fever Conveyor.",
+      "url": "https://ski49n.com/mountain-services/youth-lessons",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "nearest_airport",
+      "text": "49 North's directions page lists Spokane International Airport and, for small planes, Sandpoint Airport.",
+      "quote": "Spokane International Airport / Sandpoint Airport, Chewelah (Small Planes)",
+      "url": "https://ski49n.com/mountain-info/getting-here",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "drive_estimate",
+      "text": "The resort is 10 miles outside Chewelah, Washington, along Flowery Trail Road.",
+      "quote": "49 Degrees North is located just 10 miles outside of Chewelah, Washington, and in the heart of the Colville National Forest along Flowery Trail Road.",
+      "url": "https://ski49n.com/mountain-info/getting-here",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "blocked": [],
+  "notes": "Day-ticket prices sit on separate lines from their age labels on the tickets page (date-based advance pricing), so no adult or child day ticket was recorded.",
+  "publish": true
+}

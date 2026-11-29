@@ -1,0 +1,56 @@
+{
+  "slug": "bryce-resort",
+  "feed_key": "bryce-resort",
+  "name": "Bryce Resort",
+  "feed_cams": [
+    {
+      "name": "Bryce chairlift slope",
+      "role": "trail"
+    }
+  ],
+  "town": "Basye, Virginia",
+  "state": "VA",
+  "region": "Mid-Atlantic",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://bryceresort.com/mountain-info/conditions",
+    "tickets": "https://bryceresort.com/tickets",
+    "lessons": "https://bryceresort.com/winter/ski-and-snowboard/ski-and-snowboard-lessons",
+    "getting_here": "https://bryceresort.com/information/directions",
+    "trail_map": "https://bryceresort.com/mountain-info/mountain-maps",
+    "cams": "https://www.bryceresort.com/"
+  },
+  "facts": [
+    {
+      "field": "lesson_ages",
+      "text": "A lesson option is for skiers ages 4.5 to 7 and snowboarders ages 6 to 7.",
+      "quote": "Skiers ages 4.5 to 7 and snowboarders ages 6 to 7.",
+      "url": "https://bryceresort.com/winter/ski-and-snowboard/ski-and-snowboard-lessons",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "First-time private lessons are for beginners ages 8 and older.",
+      "quote": "Beginner skiers and snowboarders only, ages 8 and older who are looking for an introduction to winter sports.",
+      "url": "https://bryceresort.com/winter/ski-and-snowboard/ski-and-snowboard-lessons",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Kinder private lessons are open to skiers and snowboarders of every ability, ages 3 and older.",
+      "quote": "Skiers and snowboarders of every ability ages 3 and older.",
+      "url": "https://bryceresort.com/winter/ski-and-snowboard/ski-and-snowboard-lessons",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "drive_estimate",
+      "text": "Bryce lists Charlottesville, Virginia as 1.5 hours away.",
+      "quote": "Charlottesville, VA: 1.5 hours",
+      "url": "https://bryceresort.com/information/directions",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "publish": true,
+  "blocked": [],
+  "notes": "Lesson prices are bare dollar lines under other headings, so none recorded. Home and tickets pages were mostly summer/bike-park content. Drive time is from other Virginia cities as the resort states it, not from NYC."
+}

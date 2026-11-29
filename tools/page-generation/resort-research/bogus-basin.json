@@ -1,0 +1,103 @@
+{
+  "slug": "bogus-basin",
+  "feed_key": "bogus-basin",
+  "name": "Bogus Basin",
+  "feed_cams": [
+    {
+      "name": "Bogus Basin snow stake",
+      "role": "stake"
+    },
+    {
+      "name": "Bogus Basin Base Area",
+      "role": "base"
+    },
+    {
+      "name": "Summit lift top",
+      "role": "summit"
+    }
+  ],
+  "town": "Boise, Idaho",
+  "state": "ID",
+  "region": "Rockies",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://bogusbasin.org/your-mountain/conditions-webcams/",
+    "tickets": "https://bogusbasin.org/your-mountain/things-to-do/winter-activities/alpine-skiing-snowboarding/",
+    "lessons": "https://bogusbasin.org/lessons/alpine-lessons/",
+    "getting_here": "https://bogusbasin.org/lessons/pre-arrival-info/",
+    "deals": "https://bogusbasin.org/tickets-passes/deals-discounts/",
+    "cams": "https://bogusbasin.org/your-mountain/conditions-webcams/"
+  },
+  "facts": [
+    {
+      "field": "lesson_ages",
+      "text": "Mogul Mouse kids lessons are for ages 4 to 6.",
+      "quote": "Mogul Mouse brings out the fun in winter sports! Designed specifically for children ages 4-6 years old.",
+      "url": "https://bogusbasin.org/lessons/alpine-lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Children in the Mogul Mouse lessons must be potty trained.",
+      "quote": "Children must be potty trained",
+      "url": "https://bogusbasin.org/lessons/alpine-lessons/alpine-group-lessons/mogul-mouse/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "childcare",
+      "text": "Parents must stay reachable by phone during kids lessons, and Bogus Basin has no daycare service.",
+      "quote": "Parents and/or guardians must be reachable by phone and available for any issues that come up during the lessons. We do not have daycare services to assist with these situations.",
+      "url": "https://bogusbasin.org/lessons/pre-arrival-info/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "kids_ski_free",
+      "text": "5th graders get three free lift tickets and 6th graders get two through the Idaho Ski Free Passport.",
+      "quote": "5th graders receive three (3) free lift tickets, 6th graders receive two (2) free lift tickets.",
+      "url": "https://bogusbasin.org/tickets-passes/deals-discounts/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "kids_ski_free",
+      "text": "The Idaho Ski Free Passport has a one-time $29 processing fee.",
+      "value": "$29",
+      "price_basis": "one-time processing fee for the 5th and 6th grade Idaho Ski Free Passport program, as the page states it",
+      "quote": "*A one-time $29 processing fee is required",
+      "url": "https://bogusbasin.org/tickets-passes/deals-discounts/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Fly Alaska Airlines into Boise and show your boarding pass within 48 hours of arrival to get a free lift ticket.",
+      "quote": "Fly Alaska Airlines and ski free at Bogus Basin! Simply present your boarding pass within 48 hours of your arrival date at the Bogus Creek Lodge ticket window to redeem your lift ticket.",
+      "url": "https://bogusbasin.org/tickets-passes/deals-discounts/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "tubing",
+      "text": "The tubing hill is for guests at least 3 years old.",
+      "quote": "Guests must be at least 3 years old",
+      "url": "https://bogusbasin.org/your-mountain/things-to-do/winter-activities/tubing-hill/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "drive_estimate",
+      "text": "The drive to Bogus Basin can take 1 hour from downtown Boise.",
+      "quote": "The drive to Bogus Basin can take 1 hour from downtown Boise.",
+      "url": "https://bogusbasin.org/lessons/pre-arrival-info/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "Bogus Basin has a 3+ carpool/family designated parking area.",
+      "quote": "3+ carpool/family designated parking area",
+      "url": "https://bogusbasin.org/lessons/pre-arrival-info/",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "publish": true,
+  "blocked": [
+    "https://bogusbasin.org/about-bogus/culture/2026-27-season-pass-guide/"
+  ],
+  "notes": "Day-ticket prices were not in the page text read. Mountain closed Nov 29 for heavy rain per the conditions page."
+}

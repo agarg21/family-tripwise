@@ -1,0 +1,105 @@
+{
+  "slug": "mad-river-mountain",
+  "feed_key": "mad-river-mountain",
+  "name": "Mad River Mountain",
+  "feed_cams": [
+    {
+      "name": "4 Star Express Lift",
+      "role": "trail"
+    },
+    {
+      "name": "Mad River base area",
+      "role": "base"
+    }
+  ],
+  "town": "Zanesfield, Ohio",
+  "state": "OH",
+  "region": "Midwest",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://www.skimadriver.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+    "tickets": "https://www.skimadriver.com/",
+    "lessons": "https://www.skimadriver.com/plan-your-trip/ski-and-ride-lessons.aspx",
+    "getting_here": "https://www.skimadriver.com/explore-the-resort/about-the-resort/getting-here.aspx",
+    "trail_map": "https://www.skimadriver.com/the-mountain/about-the-mountain/trail-maps.aspx",
+    "deals": "https://www.skimadriver.com/plan-your-trip/epic-mountain-rewards.aspx",
+    "cams": "https://www.skimadriver.com/the-mountain/mountain-conditions/mountain-cams.aspx"
+  },
+  "facts": [
+    {
+      "field": "child_ticket_ages",
+      "text": "Lift tickets list Child as ages 5-12 and Adult as ages 13-64.",
+      "quote": "Child (Ages 5 - 12)",
+      "url": "https://www.skimadriver.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Child group lessons are listed for ages 3-4, 5-6 and 7-14.",
+      "quote": "Child (Ages 3 - 4)",
+      "url": "https://www.skimadriver.com/plan-your-trip/ski-and-ride-lessons.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "A child group lesson level covers ages 5-6.",
+      "quote": "Child (Ages 5 - 6)",
+      "url": "https://www.skimadriver.com/plan-your-trip/ski-and-ride-lessons.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "A child group lesson level covers ages 7-14.",
+      "quote": "Child (Ages 7 - 14)",
+      "url": "https://www.skimadriver.com/plan-your-trip/ski-and-ride-lessons.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Epic Pass holders get 20% off food, lodging and group lessons through Epic Mountain Rewards.",
+      "quote": "As an Epic Pass holder, you get benefits like 20% off food, lodging, group lessons and more. See our",
+      "url": "https://www.skimadriver.com/plan-your-trip/ski-and-ride-lessons.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "tubing",
+      "text": "The resort has a family-friendly Avalanche Tubing Park.",
+      "quote": "Explore our expansive terrain offering, enjoy The Loft Music Series & apr&egrave;s, indulge in a Buckeye S'more (free on Sundays!), or visit our family-friendly Avalanche Tubing Park. Your winter staycation starts here, at Mad River Mtn.",
+      "url": "https://www.skimadriver.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "beginner_area",
+      "text": "The resort describes gentle, forgiving beginner terrain and a large rental fleet.",
+      "quote": "Mad River Mountain is the perfect place to learn to love snow and get introduced to the sport! Our resort offers gentle and forgiving beginner terrain, passionate and patient instructors to get you acclimated to skiing, and we offer a massive fleet of rental equipment to get you outfitted with either skis or a snowboard!",
+      "url": "https://www.skimadriver.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "A large open area in front of the lodge and rental building is the most convenient parking.",
+      "quote": "There is a large open area in front of these buildings available for parking. This is the most convenient parking for Mad River.",
+      "url": "https://www.skimadriver.com/explore-the-resort/about-the-resort/getting-here.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "drive_estimate",
+      "text": "Columbus, Ohio is listed as 45 minutes from the slopes.",
+      "quote": "Columbus, OH - 45 Minutes",
+      "url": "https://www.skimadriver.com/explore-the-resort/about-the-resort/getting-here.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "drive_estimate",
+      "text": "Dayton, Ohio is listed as 1 hour from the slopes.",
+      "quote": "Dayton, OH - 1 Hour",
+      "url": "https://www.skimadriver.com/explore-the-resort/about-the-resort/getting-here.aspx",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "publish": true,
+  "blocked": [
+    "https://www.skimadriver.com/plan-your-trip/lift-access/tickets.aspx"
+  ],
+  "notes": "Ticket price pages were blocked by robots, so no day ticket prices recorded."
+}

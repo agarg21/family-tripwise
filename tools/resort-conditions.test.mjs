@@ -1,6 +1,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { resortData, resortPage, validateResort, camRead, drawnRead, FEED_URL, clientScript } from "./page-generation/resort-conditions-page.mjs";
+// These tests pin the hand-kept records; the D64 sprint facts have their own tests (tools/resort-research.test.mjs).
+process.env.NO_RESORT_RESEARCH = "1";
 
 const visible = (html) => html.replace(/<head>[\s\S]*?<\/head>/, "").replace(/<[^>]+>/g, " ");
 const okemo = () => resortData().resorts.okemo;
@@ -586,7 +588,7 @@ test("Kirkwood: opened early Nov 23 (release), hours-page Dec 4 conflict shown, 
   const html = resortPage("kirkwood", data, "2026-11-28");
   const page = visible(html);
   assert.doesNotMatch(page, /Not open yet|Opens Fri, Dec 4/);
-  assert.match(page, /opened early, Nov 23/);
+  // The subhead line was dropped in the D64 redesign (owner 11-29: "why the subhead line").
   assert.match(page, /set for Mon, Nov 23, nearly two weeks ahead of target/);
   assert.match(page, /hours page still lists the old Dec 4 opening date/);
   assert.match(html, /news\.vailresorts\.com\/2026-11-20-Kirkwood/);

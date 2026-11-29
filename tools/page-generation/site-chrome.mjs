@@ -1,6 +1,7 @@
 // Shared site chrome: one header, one related-guides block and one footer for every guide page.
 // Every guide URL is listed here once; header, related links and the footer directory all read it,
 // so a new guide only needs one entry to become reachable from every page.
+import { researchGuides } from "./resort-research.mjs";
 
 export const destinations = [
   {
@@ -104,7 +105,10 @@ export const destinations = [
   { name: "Boston", guides: [["where-to-stay/boston-family-hotels.html", "Family hotels"], ["family-itinerary/boston-with-kids.html", "Family itinerary"], ["ski/skiing-near-boston-with-kids.html", "Skiing near Boston with kids"]], similar: ["Washington, DC", "New York City"] },
   { name: "London", short: "London, UK", guides: [["where-to-stay/london-family-hotels.html", "Family hotels and apartments"]], similar: ["New York City", "Boston"] },
   { name: "Cancun", guides: [["where-to-stay/cancun-family-resorts.html", "Family resorts"]], similar: ["Puerto Vallarta"] },
-  { name: "Puerto Vallarta", guides: [["where-to-stay/puerto-vallarta-family-resorts.html", "Family resorts"]], similar: ["Cancun"] }
+  { name: "Puerto Vallarta", guides: [["where-to-stay/puerto-vallarta-family-resorts.html", "Family resorts"]], similar: ["Cancun"] },
+  // D64 ski sprint (owner 11-29): the all-resorts hub plus the resorts researched in the sprint; the 31 hand-kept
+  // conditions pages stay in the NYC set above.
+  { name: "Ski resorts", short: "Ski conditions", skiHub: true, guides: [["ski/index.html", "All ski resort conditions"], ...researchGuides().map(([p, l]) => [p, l])] }
 ];
 
 // QUEUE G17 (owner D37): the seasonal guides, in the header menu and near the top of each city's guide pages.
@@ -192,9 +196,28 @@ export function addHolidayLink(html, path) {
 // Under a "ski conditions" heading the word repeats in every pill; drop it (design P3 11-20: long column at 390).
 const camPill = (label) => label.replace(/ conditions \(/, " (");
 
+/** Sprint resort pages: up to 12 nearby resorts (same state, then region, then the rest) and the all-resorts hub. */
+function skiHubRelated(prefix, current) {
+  if (current === "ski/index.html") return "";
+  const REGION = { Vermont: "Northeast", NY: "Northeast", "New Hampshire": "Northeast", Maine: "Northeast", Pennsylvania: "Mid-Atlantic", Colorado: "Rockies", Utah: "Rockies", Wyoming: "Rockies", Idaho: "Rockies", Oregon: "Pacific Northwest", Washington: "Pacific Northwest", California: "West Coast" };
+  const hand = destinations.filter((d) => !d.skiHub).flatMap((d) => d.guides).filter(([p]) => /^ski\/.+-conditions\.html$/.test(p))
+    .map(([p, l]) => ({ p, l, st: l.match(/\(([^)]+)\)/)?.[1] })).map((m) => ({ ...m, r: REGION[m.st] ?? "" }));
+  const meta = [...researchGuides().map(([p, l, r]) => ({ p, l, r, st: l.match(/\(([^)]+)\)/)?.[1] })), ...hand];
+  const me = meta.find((m) => m.p === current);
+  const score = (m) => (!me ? 2 : m.st === me.st ? 0 : m.r === me.r ? 1 : 2);
+  // The resorts either side in the hub's order come first, so every page has inbound links from its neighbours.
+  const own = researchGuides().map(([p]) => p);
+  const at = own.indexOf(current);
+  const sides = at < 0 ? [] : [own[at - 1], own[at + 1]].filter(Boolean);
+  const ranked = meta.filter((m) => m.p !== current && !sides.includes(m.p)).map((m, i) => [m, i]).sort(([a, i], [b, j]) => score(a) - score(b) || i - j).map(([m]) => m);
+  const near = [...sides.map((p) => meta.find((m) => m.p === p)), ...ranked].slice(0, 12);
+  return `<nav class="related-guides" aria-labelledby="related-guides-title"><h2 id="related-guides-title">More ski conditions nearby</h2><ul>${near.map((m) => `<li>${link(prefix, m.p, camPill(m.l), current)}</li>`).join("")}</ul><p class="related-this-week">${link(prefix, "ski/index.html", "All ski resort conditions, by region", current)}</p></nav>`;
+}
+
 export function relatedGuides(prefix, current) {
   const here = destinationFor(current);
   if (!here) return "";
+  if (here.skiHub) return skiHubRelated(prefix, current);
   const siblings = here.guides.filter(([p]) => p !== current);
   const similar = (here.similar || []).flatMap((name) => byName(name).guides.filter(([p]) => /where-to-stay\//.test(p)).map(([p, label]) => [p, `${byName(name).short || byName(name).name}: ${label.toLowerCase()}`]));
   const blocks = [];
@@ -256,8 +279,8 @@ export function siteFooter(prefix, current = "", { note = defaultNote } = {}) {
   // "New York City:" (persona/design P2, repeat 11-16 to 11-18: a Utah page's footer filed it under NYC).
   const isCam = ([p]) => /^ski\/.+-conditions\.html$/.test(p);
   const row = (name, guides) => `<li><span class="guide-directory-city">${escHtml(name)}:</span> ${guides.map(([p, label]) => link(prefix, p, label, current)).join('<span aria-hidden="true"> · </span>')}</li>`;
-  const cams = destinations.flatMap((d) => d.guides.filter(isCam));
-  const directory = destinations.map((d) => row(d.name, d.guides.filter((g) => !isCam(g))))
+  const cams = destinations.filter((d) => !d.skiHub).flatMap((d) => d.guides.filter(isCam));
+  const directory = destinations.map((d) => row(d.name, d.guides.filter((g) => !isCam(g) && !(d.skiHub && /-conditions\.html$/.test(g[0])))))
     .concat([["Eastern ski conditions", "east"], ["Western ski conditions", "west"]].map(([name, r]) => {
       const list = cams.filter(([p, label]) => skiRegion(p, label) === r).map(([p, label]) => [p, label.replace(/ conditions \(/, " (")]);
       return list.length ? row(name, list) : "";

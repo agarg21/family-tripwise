@@ -1,0 +1,90 @@
+{
+ "slug": "monarch",
+ "feed_key": "monarch",
+ "name": "Monarch",
+ "feed_cams": [
+  {
+   "name": "Butterfly snow board",
+   "role": "stake"
+  },
+  {
+   "name": "Monarch snowy ridge trails",
+   "role": "trail"
+  },
+  {
+   "name": "Base area from deck",
+   "role": "base"
+  },
+  {
+   "name": "Monarch lift base",
+   "role": "base"
+  },
+  {
+   "name": "Snow stake",
+   "role": "stake"
+  }
+ ],
+ "town": "Salida, Colorado",
+ "state": "CO",
+ "region": "Rockies",
+ "observed_on": "2026-11-29",
+ "links": {
+  "tickets": "https://skimonarch.com/tickets/",
+  "lessons": "https://skimonarch.com/lessons/",
+  "getting_here": "https://skimonarch.com/uphill-travel/",
+  "trail_map": "https://skimonarch.com/mountain-maps/",
+  "report": "https://skimonarch.com/conditions/cams/",
+  "cams": "https://skimonarch.com/conditions/cams/"
+ },
+ "facts": [
+  {
+   "field": "lesson_ages",
+   "text": "Monarch's child group lessons are for ages 3 to 6.",
+   "quote": "Child Lessons (Ages 3-6)",
+   "url": "https://skimonarch.com/lessons/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_ages",
+   "text": "Monarch's junior lessons are for ages 7 to 12.",
+   "quote": "Junior Lessons (Ages 7-12)",
+   "url": "https://skimonarch.com/lessons/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "childcare",
+   "text": "Monarch's Children's Center takes ages 3 to 6, Fridays to Sundays and on listed holiday dates.",
+   "quote": "Our Children’s Center offers childcare on Fri/Sat/Sun and during the following dates: 12/21/26 – 1/3/27; 1/18/27; 2/15/27 and 3/8/27 through 3/26/27.",
+   "url": "https://skimonarch.com/childcare/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_price",
+   "text": "A 3-pack of afternoon private lessons costs $777.",
+   "value": "$777",
+   "price_basis": "Per person, 3 afternoon private lessons of 2.5 hours, starting 1:00pm; excludes tickets and rental",
+   "quote": "3-PACK OF AFTERNOON PRIVATE LESSONS FOR $777",
+   "url": "https://skimonarch.com/lessons/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "deal",
+   "text": "Season pass holders from other mountains can ski or ride Monarch for $69 Monday to Friday.",
+   "value": "$69",
+   "price_basis": "Per person, weekday lift ticket with another resort's season pass, bought at the ticket window",
+   "quote": "Do you have a season pass at another mountain? Bring it to Monarch and ski or ride for $69, Monday through Friday.",
+   "url": "https://skimonarch.com/tickets/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "beginner_area",
+   "text": "The youngest group lesson uses the Safari surface lift, with at most 3 children per group.",
+   "quote": "Introduction to skiing (no snowboarding); Safari surface lift only; max of 3 children in a group.",
+   "url": "https://skimonarch.com/childcare/",
+   "observed_on": "2026-11-29"
+  }
+ ],
+ "blocked": [],
+ "notes": "Online day ticket prices are dynamic by date; no adult or child price was readable. Online tickets vary by day and rise with demand.",
+ "publish": true
+}
