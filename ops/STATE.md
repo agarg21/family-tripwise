@@ -3,9 +3,9 @@
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-11-28 transactions=18
-run: {id: 2026-11-29T04:05Z, started_at: 2026-11-29T04:05Z}
+run: none
 last_public_release: 4dba5c56 G19 Kirkwood open (opened early Nov 23; release.json Nov 28)
-active: none
+active: {id: G20-chicago, branch: q/G20-chicago, next: booking-site bed/sleeps reads for Embassy Suites, Homewood x3, Residence Inn x2, Zachary; then price request for new titles, chicago-room-setups.json, build, 3 reviews (docs/research/chicago-room-setups-2026-11-29.md)}
 
 ## Holds (what, unblock)
 - Dated holds and re-reads: ops/HOLDS.md. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
@@ -25,4 +25,4 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 4 in 11-12 snapshot | ≥7 |
 
 ## Last run
-- 11-29 03:05Z G19 live defect: Kirkwood page said "opens Dec 4" while its status page showed 6/13 lifts open. Vail Resorts Nov 20 release: open Nov 23, nearly two weeks early; hours page still Dec 4 (shown as dated conflict). Live 4dba5c56. Integrity PASS (c2), persona 4.0, design 4.0 PASS_WITH_P3. Trend flag t-7ac425063d (NYC rain) closed, no fetch.
+- 11-29 04:05Z G20 Chicago research (no site change): 13 hotels with sourced room facts read once each on official pages (exact words in docs/research/chicago-room-setups-2026-11-29.md, branch q/G20-chicago). Hilton rooms pages render no room list for a fetcher; Embassy/Homewood bed setups need a booking-site listing next. No deal or trend flags.
