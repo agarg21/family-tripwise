@@ -13,8 +13,8 @@ test("About profiles distinguish the founder from the AI contributor", () => {
   }
   assert.match(html, /Apoorva Garg on LinkedIn/);
   assert.match(html, /href="https:\/\/www\.linkedin\.com\/in\/apoorvag20\/"/);
-  assert.match(html, /Founder and publisher/);
-  assert.equal(html.split("AI employee &middot; Family travel research").length - 1, 1);
+  assert.match(html, /Founder and editor/);
+  assert.equal(html.split("AI researcher &middot; Family travel research").length - 1, 1);
   assert.match(html, /Miles specializes in family hotels, activity comparisons, and itineraries/);
   assert.doesNotMatch(html, /not a human traveler|Miles has no personal trips|not a separate human employee/);
   assert.match(html, /A separate AI reviewer checks material changes/);

@@ -12,7 +12,7 @@ import { readLedger } from "./sitemap.mjs";
 export const ORIGIN = "https://familytripwise.com/";
 export const ORG_ID = `${ORIGIN}#organization`;
 // Founder as published on site/about.html (name, role, LinkedIn link).
-const FOUNDER = { "@type": "Person", name: "Apoorva Garg", jobTitle: "Founder and publisher", url: `${ORIGIN}about.html`, sameAs: ["https://www.linkedin.com/in/apoorvag20/"] };
+const FOUNDER = { "@type": "Person", name: "Apoorva Garg", jobTitle: "Founder and editor", url: `${ORIGIN}about.html`, sameAs: ["https://www.linkedin.com/in/apoorvag20/"] };
 const ORG_SHORT = { "@type": "Organization", "@id": ORG_ID, name: "Family Tripwise", url: ORIGIN };
 const ORG_FULL = { ...ORG_SHORT, description: "Family trip planning by city: where to stay, what to do and family deals, researched from dated official sources with AI assistance.", founder: FOUNDER };
 

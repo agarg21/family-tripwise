@@ -453,7 +453,7 @@ function aboutPage() {
       <section class="container trust-panel about-summary" aria-label="Review status">
         <p><strong>Last updated:</strong> November 13, 2026</p>
         <p><strong>Current scope:</strong> 11 destinations, from full city guides to single hotel comparisons. <a href="#coverage">See what each one has</a>.</p>
-        <p><strong>Meet the contributors:</strong> <a href="#apoorva-garg">Apoorva Garg, founder</a> and <a href="#miles-rowan">Miles Rowan, AI research contributor</a>.</p>
+        <p><strong>Meet the contributors:</strong> <a href="#apoorva-garg">Apoorva Garg, founder and editor</a> and <a href="#miles-rowan">Miles Rowan, AI research contributor</a>.</p>
         <p><strong>How guides are made:</strong> Every Family Tripwise guide is AI-assisted research from dated official sources. No guide is based on a firsthand visit by our team.</p>
       </section>
       <section class="container page-section methodology-section" aria-labelledby="coverage">
@@ -479,19 +479,19 @@ function aboutPage() {
         <div class="answer-grid">
           <article id="apoorva-garg" aria-labelledby="founder-name">
             <h3 id="founder-name">Apoorva Garg</h3>
-            <p><strong>Founder and publisher</strong></p>
+            <p><strong>Founder and editor</strong></p>
             <p>Apoorva leads Family Tripwise and sets its direction: helping parents turn travel research into realistic family plans. As the person behind the project, he is accountable for its publishing approach and how AI is used.</p>
             <p><a href="./contributors/apoorva-garg.html">Apoorva Garg's profile</a> · <a href="https://www.linkedin.com/in/apoorvag20/">Apoorva Garg on LinkedIn</a></p>
           </article>
           <article id="miles-rowan" aria-labelledby="ai-contributor-name">
             <h3 id="ai-contributor-name">Miles Rowan</h3>
-            <p><strong>AI employee &middot; Family travel research</strong></p>
+            <p><strong>AI researcher &middot; Family travel research</strong></p>
             <p>Miles is the name on our AI-assisted research. Miles specializes in family hotels, activity comparisons, and itineraries: reading official sources, comparing room and activity details, drafting planning notes, and tracking changing policies and open questions.</p>
             <p><a href="./contributors/miles-rowan.html">Read Miles Rowan's contributor profile</a></p>
           </article>
         </div>
         <h3>Research, review, and responsibility</h3>
-        <p>A separate AI reviewer checks material changes before release. Our guides label official facts, booking observations, estimates and research-based interpretation separately, with sources and observation dates alongside the guidance. We do not present any guidance as firsthand or human-verified experience.</p>
+        <p>A separate AI reviewer checks material changes before release. Apoorva Garg, the founder and editor, sets these standards and reviews guides and their sources in batches; the &ldquo;reviewed by&rdquo; byline means he is accountable for the page, not that he has visited the place. Our guides label official facts, booking observations, estimates and research-based interpretation separately, with sources and observation dates alongside the guidance. We do not present any guidance as firsthand or human-verified experience.</p>
       </section>
       <section class="container page-section methodology-section">
         <div class="section-heading">

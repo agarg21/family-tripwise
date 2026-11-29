@@ -17,7 +17,7 @@ test("all 37 guides have one disclosed AI credit immediately after their title",
     const html = readFileSync(path, "utf8");
     assert.equal(html.split(contributorCredit()).length - 1, 1, path);
     assert.ok(html.includes(`</h1>\n`), path);
-    assert.match(html, /<\/h1>\s*<p class="contributor-credit">By <a href="\.\.\/contributors\/miles-rowan\.html">Miles Rowan<\/a> \(AI\) · reviewed by <a href="\.\.\/contributors\/apoorva-garg\.html">Apoorva Garg<\/a>/, path);
+    assert.match(html, /<\/h1>\s*<p class="contributor-credit">By <a href="\.\.\/contributors\/miles-rowan\.html">Miles Rowan<\/a> \(AI\) · reviewed&nbsp;by&nbsp;<a href="\.\.\/contributors\/apoorva-garg\.html">Apoorva&nbsp;Garg<\/a>/, path);
     assert.ok(existsSync(resolve(dirname(path), `../${milesContributor.path}`)), path);
   }
 });
@@ -27,13 +27,13 @@ test("Miles profile is generated, linked and honest about AI and historical attr
   assert.equal(html, milesProfilePage());
   assert.match(html, /rel="canonical" href="https:\/\/familytripwise.com\/contributors\/miles-rowan.html"/);
   assert.match(html, /<h1 id="profile-name">Miles Rowan<\/h1>/);
-  assert.equal(html.split("AI employee &middot; Family travel research").length - 1, 1);
+  assert.equal(html.split("AI researcher &middot; Family travel research").length - 1, 1);
   assert.match(html, /specializes in family hotel research, activity comparisons, and practical itineraries/);
   assert.match(html, /credit reflects ongoing research and guide maintenance/);
   assert.doesNotMatch(html, /Curious about|Meticulous about|Always leaving room/i);
   assert.match(html, /href="..\/about.html">our research and review process/);
   assert.doesNotMatch(html, /not a human|not a person|human memories|no personal hotel stays/);
-  assert.match(html, /href="..\/about.html#apoorva-garg"/);
+  assert.match(html, /href="[^"]*contributors\/apoorva-garg\.html"/);
   assert.doesNotMatch(html, /"@type"\s*:\s*"Person"|noindex/);
 });
 

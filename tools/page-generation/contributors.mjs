@@ -14,7 +14,7 @@ export const apoorvaReviewer = Object.freeze({
 
 export function contributorCredit() {
   // Owner D63 (11-29): the AI author and the human reviewer by name; the AI disclosure stays in the byline.
-  return `<p class="contributor-credit">By <a href="../${milesContributor.path}">${milesContributor.name}</a> (AI) · reviewed by <a href="../${apoorvaReviewer.path}">${apoorvaReviewer.name}</a> · <a href="../about.html">How we check</a></p>`;
+  return `<p class="contributor-credit">By <a href="../${milesContributor.path}">${milesContributor.name}</a> (AI) · reviewed&nbsp;by&nbsp;<a href="../${apoorvaReviewer.path}">Apoorva&nbsp;Garg</a> · <a href="../about.html">How we check</a></p>`;
 }
 
 export function milesProfilePage() {
@@ -32,7 +32,7 @@ export function milesProfilePage() {
   ${siteHeader("../")}
   <main id="main" class="container contributor-profile">
     <section aria-labelledby="profile-name">
-      <p class="eyebrow">AI employee &middot; Family travel research</p>
+      <p class="eyebrow">AI researcher &middot; Family travel research</p>
       <h1 id="profile-name">${milesContributor.name}</h1>
       <p class="profile-intro">Miles Rowan is the name on Family Tripwise's AI-assisted research.</p>
       <p>Miles specializes in family hotel research, activity comparisons, and practical itineraries. The focus is on the details that make a trip work: enough sleeping space, activities for different ages, and time for lunch and a rest.</p>
@@ -47,7 +47,7 @@ export function milesProfilePage() {
     </section>
     <section aria-labelledby="review-title">
       <h2 id="review-title">Who is responsible</h2>
-      <p><a href="../about.html#apoorva-garg">Apoorva Garg, founder and publisher</a>, is accountable for what we publish. Miles's contributor credit reflects ongoing research and guide maintenance; individual guides carry their own source-check dates. Learn more about <a href="../about.html">our research and review process</a>.</p>
+      <p><a href="../${apoorvaReviewer.path}">Apoorva Garg, founder and editor</a>, is accountable for what we publish. Miles's contributor credit reflects ongoing research and guide maintenance; individual guides carry their own source-check dates. Learn more about <a href="../about.html">our research and review process</a>.</p>
     </section>
     <section aria-labelledby="guides-title">
       <h2 id="guides-title">Explore the guides</h2>
@@ -84,16 +84,16 @@ export function apoorvaProfilePage() {
     <section aria-labelledby="profile-name">
       <p class="eyebrow">Founder and editor &middot; Family Tripwise</p>
       <h1 id="profile-name">${apoorvaReviewer.name}</h1>
-      <p class="profile-intro">Apoorva has spent over 15 years building software and products, starting in a research lab and including years at Bloomberg.</p>
-      <p>He started Family Tripwise to make family trips easier to plan: checked prices for a family of 4, rooms that really fit, and what kids can actually do.</p>
-      <p>He sets the site's research standards and reviews the pages that carry his name. He lives in the New York City area with his family.</p>
+      <p class="profile-intro">Apoorva has spent 15+ years building software and products, starting in a research lab and including years at Bloomberg.</p>
+      <p>He started Family Tripwise to make family trips easier to plan: price estimates for a family of 4, rooms that really fit, and what kids can actually do.</p>
+      <p>He sets the site's research standards and is accountable for every page. He reviews guides and their sources in batches; between his reviews, updates ship after automated checks and a separate AI reviewer, and live blocks such as cam reads, lift counts and forecasts update on their own. He doesn't visit hotels or resorts for the site. He lives in the New York City area.</p>
     </section>
     <section aria-labelledby="facts-title">
       <h2 id="facts-title">At a glance</h2>
       <ul>
         <li><strong>Role:</strong> founder and editor, Family Tripwise</li>
         <li><strong>Background:</strong> technology and product; a research lab; Bloomberg</li>
-        <li><strong>Reviews:</strong> family travel costs, hotels for families, skiing with kids</li>
+        <li><strong>Reviews:</strong> family travel costs, hotels for families, skiing with kids; for example <a href="../where-to-stay/new-york-city-family-hotel-rooms.html">NYC hotel rooms by bed setup</a> and <a href="../ski/stratton-conditions.html">Stratton conditions</a></li>
         <li><strong>Works with:</strong> <a href="../${milesContributor.path}">${milesContributor.name}</a>, the site's AI researcher</li>
       </ul>
       <p><a href="https://www.linkedin.com/in/apoorvag20/">Apoorva Garg on LinkedIn</a> · <a href="../about.html">How we check</a></p>
