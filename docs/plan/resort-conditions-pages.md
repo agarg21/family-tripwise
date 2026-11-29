@@ -81,6 +81,10 @@ Feed: `https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.js
   `fresh_snow` none / dusting / light / heavy, `visibility` clear / hazy / fog / whiteout, `snowmaking`
   on / off. Only fields that passed the D49 check are sent, and the verdict and line are rebuilt from
   those fields alone. Thin cover and Lifts not moving chips added 2026-11-16 (amber, "… on cams"); "Closed" is never sent (its chip stays unreachable; drop it when convenient).
+- Location (snowcam ed73166, 2026-11-29, DR2b): every resort, published or not, carries `"state": "VT"`
+  (two-letter US code), `"lat"`/`"lon"` (decimal degrees, the resort's map point, the same point the NWS
+  forecast uses) and `"tz"` (IANA zone, e.g. `America/New_York`), all from snowcam registry.yaml. They are
+  reference facts, not reads, so they are sent even when `publish` is false.
 - `publish: false` means the page shows "No read" and no condition claims. The snowcam pipeline flips
   it per resort after a separate automated accuracy check (owner D49, 2026-11-15, replacing the hand
   check): docs/plan/snowcam-accuracy-check.md. The owner spot-checks live pages now and then.
