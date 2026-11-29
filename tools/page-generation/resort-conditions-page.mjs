@@ -180,8 +180,8 @@ export function forecastHtml(f, r, now = new Date()) {
   const wet = typeof pc === "number" && Number.isFinite(pc) && pc >= 50 && pc <= 100;
   const aPct = (n) => `${/^(8|11$|18$)/.test(String(n)) ? "an" : "a"} ${n}%`;
   // Owner 11-29: "no snow" with a high precipitation chance read as "bare mountain"; say the wet part too.
-  const what = n72 < 0.05 ? (wet ? `No new snow in the forecast for the next 3 days, but ${aPct(Math.round(pc))} chance of rain or a mix in the next 24 hours` : "No new snow in the forecast for the next 3 days")
-    : n24 < 0.05 ? `No new snow in the next 24 hours${wet ? ` (${aPct(Math.round(pc))} chance of rain or a mix)` : ""}; ${amt(n72)} over the next 3 days`
+  const what = n72 < 0.05 ? (wet ? `No new snow in the forecast for the next 3 days, but ${aPct(Math.round(pc))} chance of precipitation, likely rain or a mix, in the next 24 hours` : "No new snow in the forecast for the next 3 days")
+    : n24 < 0.05 ? `No new snow in the next 24 hours${wet ? ` (${aPct(Math.round(pc))} chance of precipitation, likely rain or a mix)` : ""}; ${amt(n72)} over the next 3 days`
       : `${amt(n24).replace(/^./, (c) => c.toUpperCase())} in the next 24 hours, ${amt(n72)} over the next 3 days`;
   const day = localDay(f.fetched_at, r) === localDay(now.toISOString(), r) ? "" : ` ${short(localDay(f.fetched_at, r))}`;
   return `<p class="cam-read-label">Snow forecast · National Weather Service</p>
@@ -264,7 +264,7 @@ function readCard(r, read, today, fc = "") {
   const st = resortStatus(r, today);
   // Before opening day, cams often show snow-gun snow while our grade says thin and the forecast says none (owner 11-29).
   const preOpen = (r.status_not_open === true || (r.opening?.date && today < r.opening.date)) && !/^[1-9]\d*( of \d+)? lifts? open/.test(st?.chip ?? "");
-  fc = `${preOpen ? `<p class="holiday-note">${e(r.name)} isn't open yet, so white on its cams may be snow its guns made earlier rather than snowfall; made snow often covers only some trails at first.</p>
+  fc = `${preOpen ? `<p class="holiday-note">${e(r.name)} isn't open yet, so white on its cams may be early or man-made snow rather than fresh snowfall; early cover is often thin and on only some trails.</p>
         ` : ""}${fc}`;
   // The status line always reaches the resort's live lift report (persona P2, repeat): link the page the note
   // already names, or add one short link when it names none.
