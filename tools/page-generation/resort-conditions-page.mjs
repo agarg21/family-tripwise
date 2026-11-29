@@ -696,9 +696,9 @@ export function resortHub(data = resortData(), today = easternDate()) {
         <h2 id="${id}-title">${e(reg)} (${list.length})</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table">
-            <thead><tr><th scope="col">Resort</th><th scope="col">State</th><th scope="col" class="ski-hub-facts">On the page</th></tr></thead>
+            <thead><tr><th scope="col">Resort</th><th scope="col" class="ski-hub-facts">On the page</th></tr></thead>
             <tbody>
-${list.map((r) => `              <tr><th scope="row"><a href="./${e(r.slug)}-conditions.html">${e(r.name)}</a></th><td>${e(r.state)}</td><td class="ski-hub-facts">${e(r.tags.join(" · ") || "Cams and forecast")}</td></tr>`).join("\n")}
+${list.map((r) => `              <tr><th scope="row"><a href="./${e(r.slug)}-conditions.html">${e(r.name)}</a><br><small>${e(r.state)}</small></th><td class="ski-hub-facts">${e(r.tags.join(" · ") || "Cams and forecast")}</td></tr>`).join("\n")}
             </tbody>
           </table>
         </div>
