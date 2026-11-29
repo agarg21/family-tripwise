@@ -73,7 +73,7 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   assert.match(holidayCityPage("orlando", data, "2026-11-23"), /≈ \$120 to \$896/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-11-23"), /festival-of-trees/);
   assert.match(html, /where-to-stay\/orlando-family-hotels\.html/);
-  // Magic Show price read Nov 22 stays fresh to Dec 22.
+  // Magic Show price re-read Nov 29 stays fresh to Dec 29.
   // On Dec 21 every other read has gone stale: the only dollars left are on the Magic Show card and
   // Wekiva Island's last listed day (read Nov 26; its card leaves after Dec 21).
   const dec21 = holidayCityPage("orlando", data, "2026-12-21").match(/<main[\s\S]*<\/main>/)[0];
@@ -82,7 +82,7 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   const wek = holidayCityPage("orlando", data, "2026-11-26");
   assert.match(wek, /\$5 admission fee but doesn&#39;t say if it is per person or per car/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-12-22"), /wekiva/);
-  assert.doesNotMatch(holidayCityPage("orlando", data, "2026-12-23").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
+  assert.doesNotMatch(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-11-10"), /id="[^"]*san-diego/);
 });
 
@@ -280,7 +280,7 @@ test("NYC Christmas Carousel (Greeley Square): $40 for 4 riders, news line drops
   assert.ok(!holidayCityPage("new-york-city", undefined, "2027-01-03").includes('id="herald-christmas-carousel"'));
 });
 
-test("Orlando Magic Show Holiday Edition (re-read Nov 22): priced from the Jan 2 page, news line drops after Nov 22, price hides after Dec 22, card after Jan 2", () => {
+test("Orlando Magic Show Holiday Edition (re-read Nov 29): priced from the Jan 2 page, news line drops after Nov 22, price hides after Dec 29, card after Jan 2", () => {
   const ev = data.cities.orlando.events.find((x) => x.id === "holiday-magic-show");
   assert.equal(ev.cost_low, Math.round(4 * 49.99));
   assert.equal(ev.cost_high, Math.round(4 * 89.99));
@@ -289,10 +289,15 @@ test("Orlando Magic Show Holiday Edition (re-read Nov 22): priced from the Jan 2
   assert.ok(before.includes("Got Talent finalist Drew Thomas at Grande Lakes Orlando"));
   assert.match(card("2026-11-22"), /≈ \$200 to \$360/);
   assert.match(card("2026-11-22"), /none listed Dec 13 to Jan 1/);
-  assert.match(before, /Fri–Sat to Dec 12, plus Jan 2/);
+  assert.match(before, /Dec 4–6, Dec 11–12, plus Jan 2/);
+  assert.match(card("2026-11-29"), /Dec 4–6 and Dec 11–12 \(Fri 7 p\.m\., Sat and Sun 5 p\.m\.\)/);
+  assert.match(card("2026-11-29"), /December prices not read/);
+  assert.match(holidayCityPage("orlando", undefined, "2026-11-29"), /Holiday Pajama Party night Dec 23/);
+  assert.doesNotMatch(card("2026-11-29"), /Nov 23/);
   assert.ok(!holidayCityPage("orlando", undefined, "2026-11-23").includes("Got Talent finalist Drew Thomas at Grande Lakes Orlando"));
-  assert.doesNotMatch(card("2026-12-23"), /\$\d/);
-  assert.match(card("2026-12-23"), /Check live/);
+  assert.match(card("2026-12-29"), /≈ \$200 to \$360/);
+  assert.doesNotMatch(card("2026-12-30"), /\$\d/);
+  assert.match(card("2026-12-30"), /Check live/);
   assert.ok(card("2027-01-02"));
   assert.ok(!holidayCityPage("orlando", undefined, "2027-01-03").includes('id="holiday-magic-show"'));
 });

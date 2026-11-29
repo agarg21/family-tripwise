@@ -1355,14 +1355,14 @@
           "id": "holiday-magic-show",
           "name": "The Magic Show: Holiday Edition",
           "place": "JW Marriott, Grande Lakes Orlando (the show page also lists the Ritz-Carlton there)",
-          "dates": "Fri–Sat to Dec 12, plus Sun Nov 22, Mon Nov 23, Sun Dec 6 and Sat Jan 2, 2027; none listed Dec 13 to Jan 1; 5 or 7 p.m.",
-          "table_when": "Fri–Sat to Dec 12, plus Jan 2",
+          "dates": "Dec 4–6 and Dec 11–12 (Fri 7 p.m., Sat and Sun 5 p.m.), plus Sat Jan 2, 2027 at 5 p.m.; none listed Dec 13 to Jan 1",
+          "table_when": "Dec 4–6, Dec 11–12, plus Jan 2",
           "start_on": "2026-11-14",
           "end_on": "2027-01-02",
           "free": false,
           "cost_low": 200,
           "cost_high": 360,
-          "cost_basis": "$49.99 to $89.99 a seat on the Jan 2 show page; no child price posted; fees and tax not shown",
+          "cost_basis": "$49.99 to $89.99 a seat on the Jan 2 show page; December prices not read; no child price; fees and tax not shown",
           "cost_note": "Only the Jan 2 page we read lists prices; other dates may differ. The show pages list no child price or free age.",
           "kids": [
             "Magician Drew Thomas, an America's Got Talent finalist; the show page calls it great for all ages",
@@ -1372,8 +1372,8 @@
           "extra_label": "Before you buy",
           "extra": "All sales are final: no refunds or exchanges. Parking isn't included; eating at a partner restaurant gets it validated, per the show page.",
           "extra_stale": "All sales are final; parking isn't included. Check the show page.",
-          "watch": "Some nights have a second show (time not listed). The show calendar lists no dates Dec 13 to Jan 1, but its Jan 2 page says the show plays every Friday and Saturday, so check live before planning around those weeks. The resort's own event page still showed May dates on Nov 15, so book through the show's site.",
-          "observed_on": "2026-11-22",
+          "watch": "Sat Dec 5 and Sat Dec 12 each list a second show (time not listed). The show calendar lists no dates Dec 13 to Jan 1, but its Jan 2 page says the show plays every Friday and Saturday, so check live before planning around those weeks. The resort's own event page still showed May dates on Nov 15, so book through the show's site.",
+          "observed_on": "2026-11-29",
           "sources": [
             {
               "label": "Drew Thomas Magic: The Magic Show, Orlando",
@@ -1406,17 +1406,17 @@
             "1 hour 50 minutes, with one 15-minute intermission"
           ],
           "extra_label": "Before you buy",
-          "extra": "ASL-interpreted and audio-described show Dec 17 at 7:30 p.m.",
+          "extra": "ASL-interpreted and audio-described show Dec 17 at 7:30 p.m. Talkback after the Dec 6 2 p.m. show; Holiday Pajama Party night Dec 23 at 7:30 p.m.",
           "extra_stale": "ASL-interpreted and audio-described show Dec 17 at 7:30 p.m. Check the show page for prices.",
           "watch": "The ticket site lists 20 dates, ending Christmas Eve; it doesn't say which dates have the 2 p.m. or the 7:30 p.m. show.",
-          "observed_on": "2026-11-15",
+          "observed_on": "2026-11-29",
           "sources": [
             {
               "label": "Orlando Shakes: A Christmas Carol",
               "url": "https://orlandoshakes.org/show/carol26/"
             },
             {
-              "label": "Orlando Shakes ticket calendar",
+              "label": "Orlando Shakes ticket calendar (read Nov 15)",
               "url": "https://tickets.orlandoshakes.org/orlandoshakes/website/EventList.aspx?resize=true&SortBy=date&All=true&Attribute_Upcoming+Events=1"
             }
           ]
