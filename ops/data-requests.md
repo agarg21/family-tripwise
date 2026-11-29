@@ -6,4 +6,4 @@ Pages, design and product feedback stay in QUEUE.md. One line per request; snowc
 `-> status (date, commit or reason)`. Done items move to the bottom after 7 days.
 
 ## Open
-- DR1 (11-29, from QUEUE G19 P3 / Muse 11-27 Q5): Vail new snow and snow guns read "Can't tell" 5 of 5 days: cam angle or reader?
+- DR1 (11-29, from QUEUE G19 P3 / Muse 11-27 Q5): Vail new snow and snow guns read "Can't tell" 5 of 5 days: cam angle or reader? -> queued as snowcam S1b (11-29, snowcam f3d1e04)
