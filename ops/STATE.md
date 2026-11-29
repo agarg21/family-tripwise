@@ -2,10 +2,10 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-11-29 transactions=10
-run: {id: 2026-11-29T17:05:00Z, started_at: 2026-11-29T17:05:00Z}
-last_public_release: bdfa1326 G16 Busch Williamsburg Christmas Town price re-read (release.json 11-29)
-active: {id: G20-orlando, branch: q/G20-orlando, next: read dataforseo-orlando-room-setups-prices-{a,b,c}-2026-11-29.json receipts, then build orlando-room-setups.json + page + 3 reviews (docs/research/orlando-room-setups-2026-11-29.md)}
+today: 2026-11-29 transactions=11
+run: none
+last_public_release: 61192cba G20 Orlando family hotel rooms by setup (release.json 11-29)
+active: none
 
 ## Holds (what, unblock)
 - Dated holds and re-reads: ops/HOLDS.md. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
@@ -26,4 +26,4 @@ active: {id: G20-orlando, branch: q/G20-orlando, next: read dataforseo-orlando-r
 | Pages avg pos ≤20, ≥20 impr. | 5; 4 in 11-12 snapshot | ≥7 |
 
 ## Last run
-- 11-29 16:04Z G20 Orlando step 1: official room pages read once for 12 hotels (Cabana Bay, Dockside, Margaritaville, RI SeaWorld, Staybridge LBV, HI Suites, Hyatt House Universal, Cypress Harbour, Drury Plaza, Embassy LBV South, Club Wyndham + Wyndham Grand Bonnet Creek; Disney AoA client_error). 20 family-of-4 Jan 22-23 price searches requested (~$1.00 reserve). No public change. Manhattan menorah: no 2026 organizer page (11-29). 4 normal trend flags left.
+- 11-29 17:05Z G20 Orlando: new orlando-family-hotel-rooms.html (12 hotels, Jan 22-24 family-of-4 $191-$389) live 61192cba; 3 reviews pass (persona 3.67, design 4.0 c2). Next G20 Las Vegas.
