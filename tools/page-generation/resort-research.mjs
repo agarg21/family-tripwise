@@ -99,7 +99,7 @@ export function costCard(rec, facts) {
 
 const KIDS_ROWS = [
   ["lesson_ages", "Lessons"], ["lesson_price", "Lesson price"], ["childcare", "Childcare"], ["beginner_area", "Learning area"],
-  ["child_ticket_ages", "Kids' tickets"], ["kids_ski_free", "Kids ski free?"], ["tubing", "Tubing"], ["indoor_backup", "If the snow is thin"],
+  ["child_ticket_ages", "Kids' tickets"], ["kids_ski_free", "Kids ski free"], ["tubing", "Tubing"], ["indoor_backup", "If the snow is thin"],
 ];
 const DEAL_ROWS = [["deal", "Deal"], ["season_pass", "Passes"]];
 const TRAVEL_ROWS = [["drive_estimate", "Drive"], ["nearest_airport", "Fly"], ["train", "Train"], ["shuttle", "Shuttle"], ["parking", "Parking"]];
@@ -127,5 +127,5 @@ export function gatewayLinks(rec) {
 export function quickLinks(rec, camPage, statusPage) {
   const l = rec?.links ?? {};
   const items = [[camPage || l.cams, "Live cams"], [statusPage || l.report, "Snow report"], [l.trail_map, "Trail map"], [l.tickets, "Lift tickets"]].filter(([u]) => u);
-  return items.length ? `<nav class="ski-links" aria-label="${e(rec.name)} official pages">${items.map(([u, t], i) => `<a class="button${i === 0 ? " primary" : ""}" href="${e(u)}">${e(t)}</a>`).join("")}</nav>` : "";
+  return items.length ? `<nav class="ski-links" aria-label="${e(rec.name)} official pages">${items.map(([u, t], i) => `<a class="button ${i === 0 ? "primary" : "secondary"}" href="${e(u)}">${e(t)}</a>`).join("")}</nav>` : "";
 }

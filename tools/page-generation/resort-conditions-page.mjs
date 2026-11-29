@@ -694,7 +694,7 @@ ${list.map((r) => `              <tr><th scope="row"><a href="./${e(r.slug)}-con
           <h1>Ski Resort Conditions Today, With Kids Facts</h1>
           ${contributorCredit()}
           <p>Pick a resort for today's open status, our webcam read, the snow forecast, and kids' lesson and ticket facts from its own pages.</p>
-          <nav class="ski-links" aria-label="Regions">${REGIONS.filter((reg) => rows.some((r) => r.region === reg)).map((reg) => `<a class="button" href="#${reg.toLowerCase().replace(/[^a-z]+/g, "-")}-title">${e(reg)}</a>`).join("")}</nav>
+          <nav class="ski-links ski-regions" aria-label="Regions">${REGIONS.filter((reg) => rows.some((r) => r.region === reg)).map((reg) => `<a class="button secondary" href="#${reg.toLowerCase().replace(/[^a-z]+/g, "-")}-title">${e(reg)}</a>`).join("")}</nav>
         </div>
       </section>
 ${sections}
