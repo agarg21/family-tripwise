@@ -2,10 +2,10 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-11-29 transactions=1
-run: {id: 2026-11-29T06:04Z, started_at: 2026-11-29T06:04Z}
-last_public_release: 323abcaa owner session: site icons + resort wording (release.json 11-29 05:05Z)
-active: {id: G20-chicago, branch: q/G20-chicago, next: booking-site bed/sleeps reads for Embassy Suites, Homewood x3, Residence Inn x2, Zachary; then price request for new titles, chicago-room-setups.json, build, 3 reviews (docs/research/chicago-room-setups-2026-11-29.md)}
+today: 2026-11-29 transactions=2
+run: none
+last_public_release: e4caf5d0 G20 Chicago room-setups page (release.json 11-29 ~07:20Z)
+active: none
 
 ## Holds (what, unblock)
 - Dated holds and re-reads: ops/HOLDS.md. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
@@ -26,4 +26,4 @@ active: {id: G20-chicago, branch: q/G20-chicago, next: booking-site bed/sleeps r
 | Pages avg pos ≤20, ≥20 impr. | 5; 4 in 11-12 snapshot | ≥7 |
 
 ## Last run
-- 11-29 05:04Z Muse 11-29 answered (reviews/responses/2026-11-29-response.md); QUEUE trimmed 12,122 -> 11,515 B; STATE records owner release 323abcaa; daily re-render (Nov 29 self-drops) pushed 11203db6. G20-chicago still active on its branch (next: booking-site bed reads). No deal/trend flags.
+- 11-29 06:04Z G20 Chicago delivered: /where-to-stay/chicago-family-hotel-rooms.html live e4caf5d0 (12 hotels; 6 Suiteness listing reads; 8-search price receipt for 4 new hotels). Reviews: integrity PASS_WITH_P3 (applied), persona 3.83 (clarity 4/4/4), design 4.0 (cycle 2). Template P2/P3s queued in G20. Next G20 city: Orlando.
