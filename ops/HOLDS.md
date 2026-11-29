@@ -21,7 +21,8 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-11-29 | BF unpriced: Gatorland passes to Nov 29 (read 11-27); Hersheypark to Nov 30; Meow Wolf LV to Dec 9 (self-drops). Neon Museum NEON40 (Attractions Mag): not on neonmuseum.org 11-27; Dec 4.
 - 2026-11-30 | SA: Hemisfair card no $ (ends Dec 31); Grinch $ hide ~Dec 19. SeaWorld SA Xmas $49.99 (Cyber read 11-29) on SA Christmas + theme-park events pages hides after Nov 30; tickets page weekly limit: next read from Dec 6 (post-sale price). SA kids/teens/itin. still $53.99 (Nov 1) to Dec 1: move to the Dec 6 read or check live.
 - 2026-11-29 | Adventuredome Cyber $40/$20 (press): Nov 29. Universal USF (WESH): Dec 1.
-- 2026-11-29 | G16 re-reads Nov 29: Brookfield, Orlando Carol, Magic Show (NYC carousel done 11-29).
+- 2026-11-29 | G16 re-reads Nov 29: Orlando Carol, Magic Show (NYC carousel + Brookfield Holiday Magic done 11-29).
+- 2026-12-06 | Brookfield Holiday Magic: event page re-read 11-29 ($ hides Dec 30); /visit (day prices, stroller rules) read 11-22: re-read from Dec 6.
 - 2026-11-30 | Epic passes: none posted (11-28); Dec 2. Gracie: no 2026 page, Nov 30.
 - 2026-11-30 | Ski chips: Mt Snow 11-30, Windham Dec 2. Faneuil Santa Dec 2. Christkindl FAQ error 11-28 (no retry); plan page Dec 5. Met tree: Thu hours conflict; Dec 3.
 - 2026-11-30 | Menorah: NYC drops Dec 12 (Manhattan: no organizer page 11-26; from Nov 30); DC Dec 6 tickets unread.
