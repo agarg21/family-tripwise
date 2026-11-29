@@ -97,13 +97,16 @@ test("Mount Snow: no opening date claimed, childcare prices dated, five cams nam
   assert.doesNotMatch(visible(resortPage("mount-snow", resortData(), "2026-12-15")), /\$\d/);
 });
 
+// The hand-typed status_read path, without the daily code reads (resort-status.json), which supersede it
+// once a resort's status page is read by code (D57; deploy failure 11-29: Mount Snow's Nov 29 code read led).
+const NO_CODE_READS = { resorts: {} };
 test("status_read dates the resort's own status apart from the other facts (Mount Snow status re-read Nov 23, facts Nov 14)", () => {
   const data = resortData();
   assert.match(visible(resortPage("mount-snow", data, "2026-11-23")), /No lifts open when we checked Nov\s23\s*Mount Snow&#39;s\s+lift and terrain status page\s+showed 0 of 19 lifts open and no opening date\./);
   const f = { resorts: { "mount-snow": { publish: true, status: "Thin cover", line: "", read_at: "2026-11-30T15:10:00Z", cams_used: 2, cams_total: 5, fields: {}, cams: [] } } };
-  assert.match(visible(drawnRead("mount-snow", data, "2026-11-30", f, new Date("2026-11-30T15:30:00Z")).card), /when we checked Nov\s23[^]*0 of 19 lifts open/, "leads within 7 days of its own read");
+  assert.match(visible(drawnRead("mount-snow", data, "2026-11-30", f, new Date("2026-11-30T15:30:00Z"), NO_CODE_READS).card), /when we checked Nov\s23[^]*0 of 19 lifts open/, "leads within 7 days of its own read");
   const old = { ...f, resorts: { "mount-snow": { ...f.resorts["mount-snow"], read_at: "2026-12-01T15:10:00Z" } } };
-  assert.match(visible(drawnRead("mount-snow", data, "2026-12-01", old, new Date("2026-12-01T15:30:00Z")).card), /For open lifts, check Mount Snow's\s+snow report/, "drops after 7 days");
+  assert.match(visible(drawnRead("mount-snow", data, "2026-12-01", old, new Date("2026-12-01T15:30:00Z"), NO_CODE_READS).card), /For open lifts, check Mount Snow's\s+snow report/, "drops after 7 days");
   assert.deepEqual(validateResort({ ...data.resorts["mount-snow"], status_read: "Nov 16" }).filter((x) => x.startsWith("status_read")).length, 1);
 });
 
