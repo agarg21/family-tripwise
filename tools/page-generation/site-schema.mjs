@@ -77,7 +77,9 @@ export function siteSchema(html, pagePath, { ledger = readLedger() } = {}) {
     // disagree, so such a page carries no dateModified until its visible line is brought up to date.
     const lastmod = pageLastmod(pagePath, ledger);
     const visible = visibleLastUpdated(html);
-    if (lastmod && (!visible || visible === lastmod)) article.dateModified = lastmod;
+    // Ski conditions pages change daily but Google recrawls about weekly, so a dateModified only ever showed as a
+    // stale "6 days ago" in results (owner 11-29); they carry none. Visible dated facts on the page are unchanged.
+    if (lastmod && (!visible || visible === lastmod) && !/^ski\/[a-z0-9-]+-conditions\.html$/.test(pagePath)) article.dateModified = lastmod;
     article.author = { "@id": ORG_ID };
     article.publisher = { "@id": ORG_ID };
     graph.push(article);
@@ -88,7 +90,7 @@ export function siteSchema(html, pagePath, { ledger = readLedger() } = {}) {
 /** Adds (or refreshes) the page's site schema tag just before </body>. withLinkPreview() calls it, so every
  * generator that adds link previews writes the tag too; pagePath may be omitted (taken from the canonical). */
 export function withSiteSchema(html, pagePath, options) {
-  const clean = html.replace(TAG_RE, "");
+  const clean = withSiteIcons(html.replace(TAG_RE, ""), pagePath);
   const schema = siteSchema(clean, pagePath, options);
   if (!schema || !/<\/body>/i.test(clean)) return clean;
   const tag = `<script type="application/ld+json" data-site-schema>${JSON.stringify(schema).replaceAll("<", "\\u003c")}</script>`;
@@ -101,6 +103,21 @@ function htmlFiles(dir) {
     const full = join(dir, name);
     return statSync(full).isDirectory() ? htmlFiles(full) : name.endsWith(".html") ? [full] : [];
   });
+}
+
+// Site icons (owner 11-29: Google showed a generic globe because no page declared a favicon). Root files in site/,
+// linked relative to each page (seo-qa refuses root-absolute hrefs); added and replaced with the site schema.
+const ICON_RE = /<link [^>]*data-site-icon>/g;
+export function siteIcons(pagePath) {
+  const up = "../".repeat(Math.max(0, String(pagePath ?? "").split("/").length - 1)) || "./";
+  return `<link rel="icon" href="${up}favicon.ico" sizes="48x48" data-site-icon><link rel="icon" href="${up}favicon.svg" type="image/svg+xml" data-site-icon><link rel="apple-touch-icon" href="${up}apple-touch-icon.png" data-site-icon>`;
+}
+function withSiteIcons(html, pagePath) {
+  const clean = html.replace(ICON_RE, "");
+  // Callers without a path (withLinkPreview(html)) still get icons: the path comes from the canonical URL.
+  pagePath ??= clean.match(/<link rel="canonical" href="https:\/\/familytripwise\.com\/([^"#?]*)"/)?.[1]?.replace(/^$/, "index.html");
+  if (/<link rel="icon"/.test(clean) || !/<\/head>/i.test(clean) || pagePath === undefined) return clean;
+  return /<meta charset="utf-8"\s*\/?>/i.test(clean) ? clean.replace(/(<meta charset="utf-8"\s*\/?>)/i, `$1${siteIcons(pagePath)}`) : clean.replace(/<\/head>/i, `${siteIcons(pagePath)}</head>`);
 }
 
 /** Final generation pass (after writeSitemap, so dateModified reads today's ledger): every page in site/. */

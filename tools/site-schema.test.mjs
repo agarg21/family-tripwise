@@ -65,7 +65,8 @@ test("Article only on guide, holiday, ski and single-deal pages; it repeats the 
     assert.deepEqual(article.publisher, { "@id": ORG_ID }, page.path);
     assert.ok(!("datePublished" in article), `${page.path}: no invented publish date`);
     const visible = visibleLastUpdated(page.html);
-    if (visible && visible !== lastmods[page.path]) assert.ok(!("dateModified" in article), `${page.path}: visible date differs, no dateModified`);
+    if (/^ski\/[a-z0-9-]+-conditions\.html$/.test(page.path)) assert.ok(!("dateModified" in article), `${page.path}: conditions pages carry no dateModified (owner 11-29)`);
+    else if (visible && visible !== lastmods[page.path]) assert.ok(!("dateModified" in article), `${page.path}: visible date differs, no dateModified`);
     else assert.equal(article.dateModified, lastmods[page.path], page.path);
   }
   assert.ok(articles >= 60, `articles: ${articles}`);
