@@ -77,7 +77,9 @@ export function siteSchema(html, pagePath, { ledger = readLedger() } = {}) {
     // disagree, so such a page carries no dateModified until its visible line is brought up to date.
     const lastmod = pageLastmod(pagePath, ledger);
     const visible = visibleLastUpdated(html);
-    if (lastmod && (!visible || visible === lastmod)) article.dateModified = lastmod;
+    // Ski conditions pages change daily but Google recrawls about weekly, so a dateModified only ever showed as a
+    // stale "6 days ago" in results (owner 11-29); they carry none. Visible dated facts on the page are unchanged.
+    if (lastmod && (!visible || visible === lastmod) && !/^ski\/[a-z0-9-]+-conditions\.html$/.test(pagePath)) article.dateModified = lastmod;
     article.author = { "@id": ORG_ID };
     article.publisher = { "@id": ORG_ID };
     graph.push(article);
