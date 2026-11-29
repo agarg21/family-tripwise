@@ -2,8 +2,11 @@ name: Resort fact pages
 
 # Ski sprint (owner D64, 2026-11-29): read each resort's own tickets, lessons, childcare, deals and
 # getting-here pages once, with robots.txt and Crawl-delay obeyed (tools/resort-facts-fetch.mjs), and keep
-# only fact-bearing lines as a workflow artifact (not committed). Started by hand; never on a schedule.
+# only fact-bearing lines as a workflow artifact (not committed). Weekly (owner D63: kids facts, deals and
+# ticket prices re-read weekly), Saturdays; the operator then re-quotes changed facts (QUEUE G21).
 on:
+  schedule:
+    - cron: "23 15 * * 6"
   workflow_dispatch:
     inputs:
       only:
