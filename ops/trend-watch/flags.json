@@ -150,6 +150,42 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-f28459f541",
+      "city": "Orlando",
+      "title": "30 Best Things To Do with Kids in Orlando in December 2026, According to Mommy Poppins",
+      "links": [
+        {
+          "outlet": "Mommy Poppins",
+          "url": "https://mommypoppins.com/things-to-do-in-orlando-december-kids-families",
+          "published": "2026-11-29T00:00Z"
+        }
+      ],
+      "first_seen": "2026-11-29T18:05Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "family:kids",
+          "topic:christmas,holidays"
+        ],
+        "novelty": [
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": []
+      },
+      "matched_terms": [
+        "kids",
+        "family",
+        "kid friendly",
+        "christmas",
+        "holidays",
+        "2026"
+      ],
+      "score": 8,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
