@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-11-29 transactions=12
-run: {id: 2026-11-29T19:05Z, started_at: 2026-11-29T19:05Z}
-last_public_release: dcd601ff G16 theme-park Christmas prices SWO/SDC (release.json 11-29)
+today: 2026-11-29 transactions=13
+run: none
+last_public_release: e758db3c deploy re-run after test fix 221faf63: today's ski lift counts live (release.json 11-29)
 active: none
 
 ## Holds (what, unblock)
@@ -26,5 +26,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 4 in 11-12 snapshot | ≥7 |
 
 ## Last run
-- 11-29 18:05Z G16 holiday parks: SeaWorld Orlando $61.99 sale (≈ $248, LTO 11-28) and Silver Dollar City $95 any-day (≈ $380; $79 Deal Day Nov 30 only, read 11-29) live dcd601ff; integrity c2 PASS_WITH_P3, persona 3.92, design 3.86.
-- Resort-status dispatch: first run after 18:30 UTC (none for today yet).
+- 11-29 19:05Z live defect: deploy after the 18:41Z resort-status read went red (Mount Snow hand-status test read real code counts). Test isolated (eb1f0144, e13e95bf; integrity PASS_WITH_P3), deploy dispatched: release.json e758db3c, Breckenridge 18 of 35 lifts live. P3: other fixed-date resort tests (Dec 15-20) use real status data; pass NO_CODE_READS.
+- Trend flags: closed Chicago rain, Orlando office party, EPIC-CON (no family action). 4 Mommy Poppins December lists left as gap-check leads (mommypoppins.com fetch not granted 11-29; no retry).
