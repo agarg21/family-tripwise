@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-11-28 transactions=15
-run: {id: 2026-11-29T01:04Z, started_at: 2026-11-29T01:04Z}
-last_public_release: 3bb2766a G19 Keystone hours + Vail childcare re-read (release.json Nov 28)
+today: 2026-11-28 transactions=16
+run: none
+last_public_release: 26065782 G19 Crested Butte Basecamp re-read (release.json Nov 28)
 active: none
 
 ## Holds (what, unblock)
@@ -25,4 +25,4 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 4 in 11-12 snapshot | ≥7 |
 
 ## Last run
-- 11-29 00:04Z G20 step 1 merged d04baefc (code only, no site/ change, so no deploy): room-setups generator now takes a city JSON (tools/page-generation/room-setups-page.mjs, ROOM_SETUP_FILES; `page` block for wording/hero/links/receipts; party pinned to 2 adults + 2 kids). NYC page byte-identical. Integrity c1 FAIL P2 (any party accepted under "family of 4" labels) -> c2 PASS_WITH_P3. Persona/design not needed (no public change). Pending: trend flag t-d796f51236 (Macy's parade bands fundraising) for next run.
+- 11-29 01:04Z G19 Crested Butte Basecamp re-read Nov 28 (childcare still "does not offer"; Nov 23 opening line, helmet rentals unchanged); live 26065782. Integrity PASS_WITH_P3, persona 3.58 PASS (D28), design 4.0 PASS_WITH_P3. Trend flag t-d796f51236 (bands fundraising) closed, no family action. Pending: trend flag t-381b9e651b (100th parade crowds) next run.
