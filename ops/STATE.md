@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-11-28 transactions=14
-run: {id: 2026-11-29T00:04Z, started_at: 2026-11-29T00:04Z}
+today: 2026-11-28 transactions=15
+run: none
 last_public_release: 3bb2766a G19 Keystone hours + Vail childcare re-read (release.json Nov 28)
 active: none
 
@@ -25,4 +25,4 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 4 in 11-12 snapshot | ≥7 |
 
 ## Last run
-- 11-28 23:04Z G19 delivered 3bb2766a: Keystone hours page re-read (Peru Express now listed, regular hours 9-4, on-mountain lifts vary; tubing still "Coming Soon!"); Vail arrival page still says no childcare. Trend flag (100th Macy's parade coverage) closed search-only: page already had the Nov 28 move; entries expire today. Integrity c1 FAIL P2 (lift wording) -> c2 PASS_WITH_P3; persona 4.0 PASS; design 4.14 PASS_WITH_P3.
+- 11-29 00:04Z G20 step 1 merged d04baefc (code only, no site/ change, so no deploy): room-setups generator now takes a city JSON (tools/page-generation/room-setups-page.mjs, ROOM_SETUP_FILES; `page` block for wording/hero/links/receipts; party pinned to 2 adults + 2 kids). NYC page byte-identical. Integrity c1 FAIL P2 (any party accepted under "family of 4" labels) -> c2 PASS_WITH_P3. Persona/design not needed (no public change). Pending: trend flag t-d796f51236 (Macy's parade bands fundraising) for next run.
