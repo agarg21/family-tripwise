@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-11-29 transactions=1
-run: none
+run: {id: 2026-11-29T06:04Z, started_at: 2026-11-29T06:04Z}
 last_public_release: 323abcaa owner session: site icons + resort wording (release.json 11-29 05:05Z)
 active: {id: G20-chicago, branch: q/G20-chicago, next: booking-site bed/sleeps reads for Embassy Suites, Homewood x3, Residence Inn x2, Zachary; then price request for new titles, chicago-room-setups.json, build, 3 reviews (docs/research/chicago-room-setups-2026-11-29.md)}
 
