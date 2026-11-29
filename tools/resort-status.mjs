@@ -15,6 +15,21 @@ import { fetchSource, pageText } from "./deal-watch.mjs";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 export const DATA = path.join(ROOT, "tools/page-generation/resort-conditions.json");
 export const OUT = path.join(ROOT, "tools/page-generation/resort-status.json");
+// Snow-report lines (new snow, base depth, open/closed, surface), kept short and dated so the next parsers are written
+// from each resort's real wording (owner D63: open/closed, new snow and base depth on the pages). Not shown on pages.
+export const LINES_OUT = path.join(ROOT, "tools/page-generation/resort-status-lines.json");
+const SNOW_LINE = /\b(new snow|snowfall|fresh snow|overnight|24[ -]?h(ou)?rs?|48[ -]?h(ou)?rs?|72[ -]?h(ou)?rs?|7[ -]?day|base depth|base|mid[- ]mountain|summit|season (total|to date)|surface|conditions|open(ing)? (for|day|today)|closed|operating status|status)\b/i;
+export function snowLines(text) {
+  const out = [];
+  for (const l of text.split("\n")) {
+    const t = l.replace(/\s+/g, " ").trim();
+    if (t.length < 3 || t.length > 120 || !SNOW_LINE.test(t)) continue;
+    if (!/\d|\b(open|closed|powder|groomed|packed|icy|machine|spring|variable)\b/i.test(t)) continue;
+    if (!out.includes(t)) out.push(t);
+    if (out.length >= 30) break;
+  }
+  return out;
+}
 export const UA_TOKEN = "FamilyTripwiseStatus";
 export const UA = `${UA_TOKEN}/1.0 (+https://familytripwise.com/)`;
 export const LAST_DAY = "2027-04-15";
@@ -111,6 +126,7 @@ export async function readAll({ resorts, prev = {}, fetchImpl = fetch, now = () 
       L.forEach((l, i) => { if (/\b(lifts?|trails?|runs?)\b/i.test(l) && /open/i.test(l) && l.length < 80) log(`   ${slug} ctx: ${L.slice(Math.max(0, i - 2), i + 3).join(" | ")}`); });
     }
     out[slug] = { url: r.status_page, read_at: at.toISOString(), read_et: stamp, ...counts };
+    Object.defineProperty(out[slug], "lines", { value: snowLines(text), enumerable: false });
     log(`${slug}: ${counts.lifts ? `lifts ${counts.lifts.join("/")}` : "no lift count"}${counts.trails ? `, trails ${counts.trails.join("/")}` : ""} ${JSON.stringify(counts.evidence || {})}`);
   }
   return out;
@@ -134,6 +150,11 @@ async function main() {
   const merged = { note: "Lift and trail counts printed on each resort's own status page, read once a day by tools/resort-status.mjs (D57). Missing count = the page did not print one as text.", resorts: { ...prev.resorts, ...fresh } };
   for (const slug of Object.keys(merged.resorts)) if (!resorts[slug]) delete merged.resorts[slug];
   fs.writeFileSync(OUT, JSON.stringify(merged, null, 2) + "\n");
+  const prevLines = fs.existsSync(LINES_OUT) ? JSON.parse(fs.readFileSync(LINES_OUT, "utf8")).resorts || {} : {};
+  const lines = { ...prevLines };
+  for (const [slug, v] of Object.entries(fresh)) if (v.lines) lines[slug] = { read_et: v.read_et, lines: v.lines };
+  for (const slug of Object.keys(lines)) if (!resorts[slug]) delete lines[slug];
+  fs.writeFileSync(LINES_OUT, JSON.stringify({ note: "Short snow-report lines from each resort's status page, for writing parsers (not shown on pages).", resorts: lines }, null, 2) + "\n");
   const n = Object.values(fresh).filter((x) => x.lifts).length;
   console.log(`read ${Object.keys(fresh).length} status pages; ${n} with a lift count`);
 }

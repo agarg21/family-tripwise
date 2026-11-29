@@ -70,3 +70,9 @@ test("a denied page stays parked and is not fetched again", async () => {
   assert.equal(fetched, 0);
   assert.equal(out.a.kind, "denied");
 });
+
+test("snowLines keeps short dated snow-report lines with a number or a condition word", async () => {
+  const { snowLines } = await import("./resort-status.mjs");
+  const text = ["New Snow 24 Hrs 3\"", "Base Depth 18\" - 24\"", "Surface: Machine Groomed", "Buy tickets now", "Status: Open for the season", "x".repeat(200) + " base 2"].join("\n");
+  assert.deepEqual(snowLines(text), ["New Snow 24 Hrs 3\"", "Base Depth 18\" - 24\"", "Surface: Machine Groomed", "Status: Open for the season"]);
+});
