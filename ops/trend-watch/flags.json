@@ -1,6 +1,42 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-d796f51236",
+      "city": "New York City",
+      "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+      "links": [
+        {
+          "outlet": "KPBS (Arts & Culture)",
+          "url": "https://www.kpbs.org/news/national/2026/11/28/after-historic-macys-parade-postponement-marching-bands-fundraise-to-stay-in-new-york",
+          "published": "2026-11-28T22:30Z"
+        }
+      ],
+      "first_seen": "2026-11-29T00:05Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:parade,thanksgiving"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:thanksgiving day",
+          "place:macy's parade"
+        ]
+      },
+      "matched_terms": [
+        "parade",
+        "thanksgiving",
+        "new"
+      ],
+      "score": 8,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
