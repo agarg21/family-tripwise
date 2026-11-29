@@ -2182,8 +2182,8 @@
           "cost_high": 200,
           "cost_from": true,
           "cost_basis": "from $49.99 each for a chosen date",
-          "cost_read": "price checked Nov 22",
-          "cost_priced": "From $49.99 each on the date we read, during a Black Friday ticket sale; other dates may cost more.",
+          "cost_read": "price checked Nov 29",
+          "cost_priced": "From $49.99 each on the date we read, during a Cyber Monday ticket sale (no end date posted); other dates may cost more.",
           "kids": [
             "Photos with a cowboy-hat Texas Santa",
             "Tunnel of Lights walk-through",
@@ -2193,8 +2193,8 @@
           "extra_stale": "Tax, fees, parking; dinner with Santa.",
           "cost_note": "Included with park admission.",
           "watch": "Kids 5 and under: SeaWorld's home page (read Nov 1) offered a free Preschool Fun Card for 2026 visits. Check it's still open.",
-          "observed_on": "2026-11-22",
-          "price_until": "2026-11-29",
+          "observed_on": "2026-11-29",
+          "price_until": "2026-11-30",
           "sources": [
             {
               "label": "SeaWorld Christmas page (read Nov 26)",

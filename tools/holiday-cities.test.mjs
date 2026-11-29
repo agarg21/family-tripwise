@@ -491,12 +491,12 @@ test("R1 #12: NYC compact cards open from a name, cost and date row; nothing dro
   assert.match(chi, /<details class="ds-card-more"><summary>Ticket details, tips and sources<\/summary>/);
 });
 
-test("San Antonio SeaWorld sale price (read Nov 22, no end stated) shows to Nov 29 and hides after", () => {
+test("San Antonio SeaWorld sale price (read Nov 29, Cyber Monday, no end stated) shows to Nov 30 and hides after", () => {
   const ev = data.cities["san-antonio"].events.find((x) => x.id === "seaworld");
-  assert.equal(priceIsFresh(ev, "2026-11-29"), true);
-  assert.equal(priceIsFresh(ev, "2026-11-30"), false);
-  assert.match(holidayCityPage("san-antonio", data, "2026-11-29"), /From ≈ \$200/);
-  const after = holidayCityPage("san-antonio", data, "2026-11-30");
+  assert.equal(priceIsFresh(ev, "2026-11-30"), true);
+  assert.equal(priceIsFresh(ev, "2026-12-01"), false);
+  assert.match(holidayCityPage("san-antonio", data, "2026-11-30"), /From ≈ \$200/);
+  const after = holidayCityPage("san-antonio", data, "2026-12-01");
   assert.doesNotMatch(after, /≈ \$200|\$49\.99 each/);
   assert.match(after, /dates read Nov 3/);
 });
