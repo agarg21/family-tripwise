@@ -164,43 +164,6 @@
       ],
       "score": 10,
       "priority": "normal"
-    },
-    {
-      "id": "t-f0f0160571",
-      "city": "Orlando",
-      "title": "Thanksgiving dinner cost families more this year, new survey says",
-      "links": [
-        {
-          "outlet": "Orlando Weekly",
-          "url": "https://www.orlandoweekly.com/news/florida-news/thanksgiving-dinner-cost-families-more-this-year-new-survey-says/",
-          "published": "2026-11-29T20:12Z"
-        }
-      ],
-      "first_seen": "2026-11-29T20:52Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "family:families",
-          "topic:thanksgiving"
-        ],
-        "novelty": [
-          "this year",
-          "new",
-          "first",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": []
-      },
-      "matched_terms": [
-        "families",
-        "thanksgiving",
-        "this year",
-        "new",
-        "first"
-      ],
-      "score": 8,
-      "priority": "normal"
     }
   ],
   "source_alerts": [

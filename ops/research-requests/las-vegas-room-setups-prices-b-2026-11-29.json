@@ -1,0 +1,110 @@
+{
+  "action": "G18",
+  "purpose": "Las Vegas room-setups page (G20, owner D60): family-of-4 Fri/Sat Jan 22-23, 2027 for hotels not in the G18 Las Vegas set",
+  "hotel_searches": [
+    {
+      "label": "lvr-desert-club-jan22-1n",
+      "keyword": "Holiday Inn Club Vacations Las Vegas Desert Club Resort",
+      "location_coordinate": "36.1150,-115.1620",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Desert Club"
+    },
+    {
+      "label": "lvr-desert-club-jan23-1n",
+      "keyword": "Holiday Inn Club Vacations Las Vegas Desert Club Resort",
+      "location_coordinate": "36.1150,-115.1620",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Desert Club"
+    },
+    {
+      "label": "lvr-grand-desert-jan22-1n",
+      "keyword": "Club Wyndham Grand Desert Las Vegas",
+      "location_coordinate": "36.1080,-115.1650",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Grand Desert"
+    },
+    {
+      "label": "lvr-grand-desert-jan23-1n",
+      "keyword": "Club Wyndham Grand Desert Las Vegas",
+      "location_coordinate": "36.1080,-115.1650",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Grand Desert"
+    },
+    {
+      "label": "lvr-staybridge-lv-jan22-1n",
+      "keyword": "Staybridge Suites Las Vegas Stadium District",
+      "location_coordinate": "36.0850,-115.1820",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Staybridge"
+    },
+    {
+      "label": "lvr-staybridge-lv-jan23-1n",
+      "keyword": "Staybridge Suites Las Vegas Stadium District",
+      "location_coordinate": "36.0850,-115.1820",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Staybridge"
+    },
+    {
+      "label": "lvr-westgate-lv-jan22-1n",
+      "keyword": "Westgate Las Vegas Resort & Casino",
+      "location_coordinate": "36.1370,-115.1520",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Westgate"
+    },
+    {
+      "label": "lvr-westgate-lv-jan23-1n",
+      "keyword": "Westgate Las Vegas Resort & Casino",
+      "location_coordinate": "36.1370,-115.1520",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Westgate"
+    }
+  ]
+}
