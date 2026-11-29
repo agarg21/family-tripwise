@@ -5100,12 +5100,12 @@
             }
           ],
           "sensory_until": "2026-12-03",
-          "extra": "Penguin Encounter and igloo rentals. Parking is $17 at the Main (North) Gate, $20 at the South Gate.",
-          "extra_stale": "Penguin Encounter, igloo rentals and parking cost extra; check live.",
+          "extra": "Penguin Encounter, Dolphin Discovery and igloo rentals (no prices shown). Parking is $17 at the Main (North) Gate, $20 at the South Gate.",
+          "extra_stale": "Penguin Encounter, Dolphin Discovery, igloo rentals and parking cost extra; check live.",
           "cost_note": "The Holiday Magic page shows one starting price, not adult and child prices.",
-          "cost_priced": "Tickets starting at $29.95. Regular zoo day prices are $29.95 adults, $20.95 kids 3 to 11, free for 2 and under; the Holiday Magic page doesn't say they apply on its nights, so our estimate uses $29.95 for all 4.",
-          "watch": "Closed Thanksgiving and Christmas Day. Zoo rules: no strollers in Tropic World, Australia House, The Fragile Kingdom or Dolphin Bay.",
-          "observed_on": "2026-11-22",
+          "cost_priced": "Tickets starting at $29.95. Regular zoo day prices (visit page, read Nov 22) are $29.95 adults, $20.95 kids 3 to 11, free for 2 and under; the Holiday Magic page doesn't say they apply on its nights, so our estimate uses $29.95 for all 4.",
+          "watch": "Closed Thanksgiving and Christmas Day. The zoo says dress for the weather; Tropic World closes at 7 p.m., two hours before the event (animals may be off exhibit). The South Gate needs advance tickets and a parking reservation. Zoo rules (read Nov 22): no strollers in Tropic World, Australia House, The Fragile Kingdom or Dolphin Bay.",
+          "observed_on": "2026-11-29",
           "sources": [
             {
               "label": "Brookfield Zoo Chicago",
@@ -5116,7 +5116,7 @@
               "url": "https://www.brookfieldzoo.org/press-releases/holiday-magic-celebrates-45-years"
             },
             {
-              "label": "Brookfield Zoo Chicago visit page (prices, rules)",
+              "label": "Brookfield Zoo Chicago visit page (prices, rules; read Nov 22)",
               "url": "https://www.brookfieldzoo.org/visit"
             }
           ]
