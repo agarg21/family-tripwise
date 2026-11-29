@@ -3927,7 +3927,7 @@
       "town": "South Lake Tahoe, California",
       "observed_on": "2026-11-17",
       "drive": "Reno's airport is roughly a 1 hour 5 minute drive away, Heavenly says",
-      "subhead": "Heavenly's webcams and kid facts: opens Nov 20, childcare from 6 weeks, lessons from age 3.",
+      "subhead": "Heavenly's webcams and kid facts: open for 2026/27, childcare from 6 weeks, lessons from age 3.",
       "hero_slug": "heavenly-chairlift",
       "hero_alt": "Skiers waiting at a Heavenly chairlift station, with the lift climbing a snowy run between snow-covered pines",
       "hero_place": "A Heavenly chairlift in an earlier winter (photo date not stated): not today's conditions.",
@@ -3935,12 +3935,6 @@
       "lifts_total": 27,
       "trails_total": 113,
       "status_page": "https://www.skiheavenly.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
-      "opening": {
-        "date": "2026-11-20",
-        "source": "hours page",
-        "when": "Fri, Nov 20",
-        "text": "Heavenly's hours page says it plans to open for skiing Friday, Nov 20, 2026, on the California side, lifts 9am to 4pm."
-      },
       "cams_note": "The 4 Heavenly cam views our reader uses, in our own descriptive words",
       "cams": [
         {
@@ -3969,7 +3963,7 @@
       "plan": [
         {
           "label": "Season and hours",
-          "text": "Heavenly plans to open for skiing Fri, Nov 20, 2026, on the California side, lifts 9am to 4pm. No closing date posted. Until then the gondola runs 9am to 4pm for sightseeing only.",
+          "text": "Heavenly's hours page says \"Heavenly is now open for the 2026/27 ski and ride season!\" (read Nov 28): 7 days a week, 9am to 4pm. The gondola in Heavenly Village is open for sightseeing 9am to 4pm. No closing date posted.",
           "source": "hours"
         },
         {
@@ -4058,7 +4052,8 @@
       "sources": {
         "hours": {
           "label": "Heavenly hours of operation",
-          "url": "https://www.skiheavenly.com/explore-the-resort/about-the-resort/hours-of-operation.aspx"
+          "url": "https://www.skiheavenly.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "read": "2026-11-28"
         },
         "childcare": {
           "label": "Heavenly childcare and nursery",

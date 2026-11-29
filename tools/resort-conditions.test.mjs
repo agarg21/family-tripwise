@@ -566,12 +566,12 @@ test("Timberline: no opening date, closed note dated, kids 6 and under free, Kid
   assert.doesNotMatch(html, /holiday-nudge|related-this-week|More New York City family guides/);
 });
 
-test("Heavenly: opens Nov 20, childcare 6 weeks-6 years with prices, Ski & Play, free lodge parking, no ticket sum, no NYC lines", () => {
+test("Heavenly: open for 2026/27 (hours read Nov 28), childcare 6 weeks-6 years with prices, Ski & Play, free lodge parking, no ticket sum, no NYC lines", () => {
   const data = resortData();
-  const html = resortPage("heavenly", data, "2026-11-17");
+  const html = resortPage("heavenly", data, "2026-11-28");
   const page = visible(html);
-  assert.match(page, /Not open yet/);
-  assert.match(page, /Opens Fri, Nov 20/);
+  assert.doesNotMatch(page, /Not open yet|plans to open|Until then/);
+  assert.match(page, /now open for the 2026\/27 ski and ride season!(&quot;|") \(read Nov 28\)/);
   assert.match(page, /6 weeks to 6 years/);
   assert.match(page, /\$260/);
   assert.match(page, /\$300, or \$353 with rentals/);
