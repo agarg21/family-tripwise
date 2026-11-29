@@ -1,0 +1,533 @@
+{
+ "path": "where-to-stay/chicago-family-hotel-rooms.html",
+ "page": {
+  "city": "Chicago",
+  "short": "Chicago",
+  "title": "Chicago Family Hotel Rooms: Suites, Kitchens & 2 Bedrooms",
+  "description": "{n} Chicago hotels by room type for families: suites with a separate bedroom, kitchens, 2-bedroom units, two queens, connecting rooms and free breakfast, with sources.",
+  "schema_name": "Chicago family hotel rooms by setup",
+  "eyebrow": "Chicago · family hotel rooms",
+  "h1": "Chicago hotel rooms that fit a family",
+  "lead": "{n} hotels sorted by the room you need: a separate bedroom, a kitchen, 2 bedrooms, two queens, connecting rooms or free breakfast.",
+  "catch": "many Chicago suite \"two beds\" are two doubles, and a \"2-bedroom\" listing may be one bedroom plus a living room. Check both before you book.",
+  "hero": {
+   "src": "../images/chicago-shedd-lakefront-2012.webp",
+   "width": 1600,
+   "height": 1062,
+   "alt": "Shedd Aquarium on the Lake Michigan shore, with the Chicago skyline behind.",
+   "caption": "Shedd Aquarium and the skyline from the lakefront, August 2012 (an older photo). Photo by Madeleine_H via",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Shedd_Aquarium_-_7714039518.jpg",
+   "source_label": "Wikimedia Commons",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "license_label": "CC BY 2.0",
+   "note": "Resized and cropped."
+  },
+  "related": [
+   [
+    "./chicago-family-hotels.html",
+    "Chicago family hotels by trip style"
+   ],
+   [
+    "./chicago-with-kids.html",
+    "Where to stay in Chicago with kids"
+   ]
+  ],
+  "price_receipts": [
+   "dataforseo-g18-chicago-a-2026-11-21.json",
+   "dataforseo-g18-chicago-b-2026-11-21.json",
+   "dataforseo-g18-chicago-c-2026-11-21.json",
+   "dataforseo-chicago-room-setups-prices-a-2026-11-29.json"
+  ]
+ },
+ "read_on": "2026-11-29",
+ "party": {
+  "adults": 2,
+  "child_ages": [
+   5,
+   8
+  ]
+ },
+ "weekend": {
+  "fri": "2027-01-22",
+  "sat": "2027-01-23",
+  "label": "Fri–Sun, Jan 22–24, 2027"
+ },
+ "setups": {
+  "suite": {
+   "title": "Suites with a separate bedroom",
+   "short": "Separate bedroom"
+  },
+  "kitchen": {
+   "title": "Kitchen or kitchenette",
+   "short": "Kitchen"
+  },
+  "sleeps5": {
+   "title": "Rooms for 5 or more",
+   "short": "Sleeps 5+"
+  },
+  "two-queens": {
+   "title": "Two queen beds",
+   "short": "2 queens"
+  },
+  "connecting": {
+   "title": "Connecting rooms",
+   "short": "Connecting"
+  },
+  "breakfast": {
+   "title": "Free breakfast",
+   "short": "Free breakfast"
+  }
+ },
+ "hotels": [
+  {
+   "id": "embassy-suites",
+   "name": "Embassy Suites by Hilton Chicago Downtown Magnificent Mile",
+   "area": "Streeterville",
+   "price_title": "Embassy Suites by Hilton Chicago Downtown Magnificent Mile",
+   "setups": [
+    "suite",
+    "breakfast",
+    "sleeps5"
+   ],
+   "room": "2 Doubles 2 Room Suite",
+   "beds": "2 doubles and a sofa bed (listing: \"2 fulls, 1 sofa bed\")",
+   "sleeps": "6 (listing)",
+   "size": "475 sq ft (listing)",
+   "door": "Not stated (hotel: \"a separate living room\")",
+   "bathrooms": "1 (listing)",
+   "kitchen": "Mini fridge and microwave (hotel); no kitchen stated",
+   "breakfast": "Free made-to-order breakfast (hotel)",
+   "connecting": "Not stated",
+   "crib": "Free cribs (listing)",
+   "catch": "The beds are doubles, not queens, and 6 counts the sofa bed. The listing says \"2 bedrooms\"; the hotel says a bedroom and a living room.",
+   "source": {
+    "kind": "booking",
+    "label": "Suiteness listing",
+    "url": "https://www.suiteness.com/suites/united-states/illinois/chicago/embassy-suites-by-hilton-chicago-downtown-magnificent-mile/2-doubles-2-room-suite-high-floor-cityview"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.hilton.com/en/hotels/chirees-embassy-suites-chicago-downtown-magnificent-mile/rooms/"
+   },
+   "notes": {
+    "suite": "Bedroom with 2 doubles plus a living room",
+    "breakfast": "Made-to-order, free",
+    "sleeps5": "Sleeps 6 with the sofa bed"
+   }
+  },
+  {
+   "id": "homewood-grand",
+   "name": "Homewood Suites by Hilton Chicago-Downtown",
+   "area": "River North",
+   "price_title": "Homewood Suites by Hilton Chicago-Downtown",
+   "setups": [
+    "suite",
+    "two-queens",
+    "kitchen",
+    "breakfast",
+    "connecting",
+    "sleeps5"
+   ],
+   "room": "2 Queen Bed 1 Bedroom Suite",
+   "beds": "2 queens and a sofa bed (listing)",
+   "sleeps": "6 (listing)",
+   "size": "531 sq ft (listing)",
+   "door": "Not stated (listing: \"1 bedroom\")",
+   "bathrooms": "1 (listing)",
+   "kitchen": "Full kitchen with dishwasher (listing); \"full in-suite kitchens\" (hotel)",
+   "breakfast": "Free hot breakfast (hotel)",
+   "connecting": "Confirmed connecting rooms available (hotel)",
+   "crib": "Not available (hotel)",
+   "catch": "The hotel says cribs are not available, so bring a travel cot for a baby.",
+   "source": {
+    "kind": "booking",
+    "label": "Suiteness listing",
+    "url": "https://www.suiteness.com/suites/united-states/illinois/chicago/homewood-suites-by-hilton-chicago-downtown/2-queen-bed-1-bedroom-suite-non-smoking"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's page",
+    "url": "https://www.hilton.com/en/hotels/chihwhw-homewood-suites-chicago-downtown/hotel-info/"
+   },
+   "notes": {
+    "suite": "1-bedroom suite, 2 queens",
+    "two-queens": "2 queens plus a sofa bed (listing)",
+    "kitchen": "Full kitchen, dishwasher",
+    "breakfast": "Hot breakfast, free",
+    "connecting": "Hotel lists confirmed connecting rooms",
+    "sleeps5": "Sleeps 6 with the sofa bed"
+   }
+  },
+  {
+   "id": "homewood-magmile",
+   "name": "Homewood Suites by Hilton Chicago Downtown/Magnificent Mile",
+   "area": "Streeterville",
+   "price_title": "Homewood Suites by Hilton Chicago Downtown/Magnificent Mile",
+   "setups": [
+    "kitchen",
+    "breakfast"
+   ],
+   "room": "Suite with kitchen",
+   "beds": "Not stated",
+   "sleeps": "Not stated",
+   "size": "Not stated",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "\"suites with kitchens\" (hotel; appliances not stated)",
+   "breakfast": "Free hot breakfast (hotel)",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "The hotel's page did not show bed types or how many each suite sleeps. Check both before you book.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.hilton.com/en/hotels/chihuhw-homewood-suites-chicago-downtown-magnificent-mile/rooms/"
+   },
+   "notes": {
+    "kitchen": "Suites with kitchens",
+    "breakfast": "Hot breakfast, free"
+   }
+  },
+  {
+   "id": "homewood-south-loop",
+   "name": "Homewood Suites by Hilton Chicago Downtown South Loop",
+   "area": "South Loop",
+   "price_title": "Homewood Suites by Hilton Chicago Downtown South Loop",
+   "setups": [
+    "suite",
+    "two-queens",
+    "kitchen",
+    "breakfast",
+    "sleeps5"
+   ],
+   "room": "One-Bedroom Queen Suite with Two Queen Beds",
+   "beds": "Room name says 2 queens; the listing's bed line says \"2 kings\". Sofa bed not stated.",
+   "sleeps": "6 (listing)",
+   "size": "499 sq ft (listing)",
+   "door": "Not stated (listing: \"1 bedroom\")",
+   "bathrooms": "1 (listing)",
+   "kitchen": "Kitchen with microwave and dishwasher (listing); \"a fully-equipped kitchen\" (hotel)",
+   "breakfast": "Free hot breakfast (hotel)",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "The listing disagrees with itself on the beds. Ask the hotel what is in the bedroom.",
+   "source": {
+    "kind": "booking",
+    "label": "Suiteness listing",
+    "url": "https://www.suiteness.com/suites/united-states/illinois/chicago/homewood-suites-by-hilton-chicago-downtown-south-loop/one-bedroom-queen-suite-with-two-queen-beds-non-smoking-bdc/amp"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.hilton.com/en/hotels/chislhw-homewood-suites-chicago-downtown-south-loop/rooms/"
+   },
+   "notes": {
+    "suite": "1-bedroom suite",
+    "two-queens": "Named two queens; listing bed line says 2 kings",
+    "kitchen": "Full kitchen, dishwasher",
+    "breakfast": "Hot breakfast, free",
+    "sleeps5": "Sleeps 6 (listing)"
+   }
+  },
+  {
+   "id": "residence-inn-river-north",
+   "name": "Residence Inn Chicago Downtown/River North",
+   "area": "River North",
+   "price_title": "Residence Inn by Marriott Chicago Downtown/River North",
+   "setups": [
+    "suite",
+    "kitchen",
+    "sleeps5"
+   ],
+   "room": "Suite, 2 Bedrooms",
+   "beds": "2 doubles (listing); sofa bed not stated",
+   "sleeps": "6 (listing)",
+   "size": "844 sq ft (listing)",
+   "door": "2 bedrooms (listing); doors not stated",
+   "bathrooms": "1 (listing)",
+   "kitchen": "\"full-size kitchen\" (hotel); dishwasher and cookware (listing)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Free cribs (listing)",
+   "catch": "Two bedrooms but one bathroom, and the listing does not say where the 5th and 6th guests sleep.",
+   "source": {
+    "kind": "booking",
+    "label": "Suiteness listing",
+    "url": "https://www.suiteness.com/suites/united-states/illinois/chicago/residence-inn-by-marriott-chicago-downtown-river-north/suite-2-bedrooms"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.marriott.com/en-us/hotels/chirn-residence-inn-chicago-downtown-river-north/rooms/"
+   },
+   "notes": {
+    "suite": "2-bedroom suite, 1 bathroom",
+    "kitchen": "Full-size kitchen",
+    "sleeps5": "2-bedroom suite sleeps 6 (listing)"
+   }
+  },
+  {
+   "id": "residence-inn-loop",
+   "name": "Residence Inn Chicago Downtown/Loop",
+   "area": "The Loop",
+   "price_title": "Residence Inn by Marriott Chicago Downtown/Loop",
+   "setups": [
+    "suite",
+    "kitchen",
+    "sleeps5"
+   ],
+   "room": "Suite, 2 Bedrooms",
+   "beds": "Listing's bed line says \"2 fulls\"; its summary says 1 king. Sofa bed not stated.",
+   "sleeps": "5 (listing)",
+   "size": "900 sq ft (listing)",
+   "door": "2 bedrooms (listing); doors not stated",
+   "bathrooms": "1 (listing)",
+   "kitchen": "Kitchenette with dishwasher (hotel: \"suites with kitchenettes\"; listing: dishwasher, dining table)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Free cribs (listing)",
+   "catch": "The listing gives two different bed setups for this suite. The hotel also lists a three-bedroom suite.",
+   "source": {
+    "kind": "booking",
+    "label": "Suiteness listing",
+    "url": "https://www.suiteness.com/suites/united-states/illinois/chicago/residence-inn-chicago-downtown-loop/suite-2-bedrooms"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.marriott.com/en-us/hotels/chirl-residence-inn-chicago-downtown-loop/rooms/"
+   },
+   "notes": {
+    "suite": "2-bedroom suite, 900 sq ft",
+    "kitchen": "Kitchenette, dishwasher",
+    "sleeps5": "2-bedroom suite sleeps 5 (listing)"
+   }
+  },
+  {
+   "id": "hyatt-house-west-loop",
+   "name": "Hyatt House Chicago West Loop/Fulton Market",
+   "area": "West Loop",
+   "price_title": "Hyatt House Chicago / West Loop-Fulton Market",
+   "setups": [
+    "suite",
+    "two-queens",
+    "kitchen"
+   ],
+   "room": "One Bedroom Suite or Studio Kitchen Suite",
+   "beds": "One Bedroom Suite: king and a sleeper sofa. Studio Kitchen Suite: 2 queens and a sleeper sofa.",
+   "sleeps": "Not stated",
+   "size": "327 sq ft (one-bedroom); 365 sq ft (studio)",
+   "door": "Separate bedroom in the One Bedroom Suite (\"a separate bedroom and living room\"); door not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "Full kitchen: refrigerator, stove, microwave, pots and pans (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "The one-bedroom suite has a king only, so kids take the sleeper sofa. The studio has 2 queens but no separate room.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.hyatt.com/hyatt-house/en-US/chixl-hyatt-house-chicago-west-loop-fulton-market/rooms"
+   },
+   "notes": {
+    "suite": "One Bedroom Suite, king + sleeper sofa",
+    "two-queens": "Studio Kitchen Suite, 2 queens + sleeper sofa",
+    "kitchen": "Full kitchen with stove"
+   }
+  },
+  {
+   "id": "swissotel",
+   "name": "Swissotel Chicago",
+   "area": "Lakeshore East",
+   "price_title": "Swissotel Chicago",
+   "setups": [
+    "suite",
+    "connecting"
+   ],
+   "room": "Swissotel Kids Suite",
+   "beds": "\"One King Bed with Connecting Double Beds\"",
+   "sleeps": "Not stated",
+   "size": "1,072 sq ft",
+   "door": "Two rooms (\"a two-room layout with a dedicated space for children\")",
+   "bathrooms": "Not stated",
+   "kitchen": "Not stated",
+   "breakfast": "In the Kids Suite offer: breakfast for 2 adults and up to 2 children (a credit, subject to availability)",
+   "connecting": "Yes, the Kids Suite is a king room plus a connecting double-bed room",
+   "crib": "Not stated",
+   "catch": "Breakfast comes with the Kids Suite offer, not every rate. The kids' beds are doubles.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's Kids Suite page",
+    "url": "https://www.swissotel.com/hotels/chicago/promotions/family/swissotel-kids-suite/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's compare-rooms page",
+    "url": "https://www.swissotel.com/hotels/chicago/accommodation/compare-rooms/"
+   },
+   "notes": {
+    "suite": "Kids Suite, two rooms, 1,072 sq ft",
+    "connecting": "King room + connecting doubles room"
+   }
+  },
+  {
+   "id": "langham",
+   "name": "The Langham, Chicago",
+   "area": "River North",
+   "price_title": "The Langham, Chicago",
+   "setups": [
+    "suite"
+   ],
+   "room": "Club One-Bedroom Suite",
+   "beds": "Bed size not stated; a sofa bed in the parlor",
+   "sleeps": "4 (hotel)",
+   "size": "960 sq ft",
+   "door": "Separate bedroom (\"oversized main bedroom and separate parlor\"); door not stated",
+   "bathrooms": "Not stated (has a powder room)",
+   "kitchen": "Not stated",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "The hotel says 4 guests but not the bed size, so ask how 4 sleep. The cheaper Junior Suite also takes 4 but is one studio-style room.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's suite page",
+    "url": "https://www.langhamhotels.com/en/the-langham/chicago/stay/suites/club-one-bedroom-suite/"
+   },
+   "notes": {
+    "suite": "Bedroom + parlor with sofa bed, 960 sq ft"
+   }
+  },
+  {
+   "id": "four-seasons",
+   "name": "Four Seasons Hotel Chicago",
+   "area": "Gold Coast",
+   "price_title": "Four Seasons Hotel Chicago",
+   "setups": [
+    "suite"
+   ],
+   "room": "One-Bedroom Suite",
+   "beds": "King, a sofa bed and a crib. The smaller Lake-View Executive Suite has a king or 2 doubles, a sofa bed and a crib.",
+   "sleeps": "2 adults and 2 children (hotel)",
+   "size": "725 sq ft (Executive Suite 575)",
+   "door": "Not stated for the One-Bedroom Suite; the Executive Suite has \"large frosted-glass doors\"",
+   "bathrooms": "Not stated (has a guest powder room with shower)",
+   "kitchen": "No kitchen stated (\"Refrigerated private bar\")",
+   "breakfast": "Not stated",
+   "connecting": "The One-Bedroom Suite \"May be configured as two-bedroom suite\"",
+   "crib": "Yes, one crib (hotel)",
+   "catch": "Built for 2 adults and 2 children, no more. No kitchen is listed.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's suite page",
+    "url": "https://www.fourseasons.com/chicago/accommodations/suites/one_bedroom_suite/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's Executive Suite page",
+    "url": "https://www.fourseasons.com/chicago/accommodations/suites/lake_view_executive_suite/"
+   },
+   "notes": {
+    "suite": "King, sofa bed and crib, 725 sq ft"
+   }
+  },
+  {
+   "id": "intercontinental",
+   "name": "InterContinental Chicago Magnificent Mile",
+   "area": "Magnificent Mile",
+   "price_title": "InterContinental Chicago Magnificent Mile by IHG",
+   "setups": [
+    "suite",
+    "connecting"
+   ],
+   "room": "One Bedroom Suite",
+   "beds": "2 doubles or 1 king",
+   "sleeps": "Not stated",
+   "size": "660–980 sq ft",
+   "door": "Not stated (named \"One Bedroom Suite\")",
+   "bathrooms": "Not stated",
+   "kitchen": "Not stated",
+   "breakfast": "Not stated",
+   "connecting": "\"Connecting rooms available\" on request",
+   "crib": "Available; the page also says \"with fee\"",
+   "catch": "The two-bed version has doubles, not queens, and the page does not say how many it sleeps.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.ihg.com/intercontinental/hotels/us/en/chicago/ordha/hoteldetail/rooms"
+   },
+   "notes": {
+    "suite": "One Bedroom Suite, 2 doubles or a king",
+    "connecting": "Connecting rooms on request"
+   }
+  },
+  {
+   "id": "zachary",
+   "name": "Hotel Zachary",
+   "area": "Wrigleyville",
+   "price_title": "Hotel Zachary, Chicago, a Tribute Portfolio Hotel",
+   "setups": [
+    "suite",
+    "two-queens"
+   ],
+   "room": "Suite, 1 Bedroom, Balcony",
+   "beds": "1 full (listing); other beds not stated. The hotel also has \"Double Queen rooms\".",
+   "sleeps": "4 (listing)",
+   "size": "Not stated",
+   "door": "Not stated (listing: \"1 bedroom\"; hotel: \"private bedrooms and balconies\")",
+   "bathrooms": "1 (listing)",
+   "kitchen": "Not stated",
+   "breakfast": "Extra charge (listing)",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "The suite listing shows one double bed for 4 guests. Ask where the kids sleep.",
+   "source": {
+    "kind": "booking",
+    "label": "Suiteness listing",
+    "url": "https://www.suiteness.com/suites/united-states/illinois/chicago/hotel-zachary-chicago-a-tribute-portfolio-hotel/suite-1-king-bed-view"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.hotelzachary.com/accommodations/"
+   },
+   "notes": {
+    "suite": "1-bedroom suite with balcony",
+    "two-queens": "Double Queen rooms (hotel)"
+   }
+  }
+ ],
+ "sections": {
+  "suite": {
+   "intro": "A separate bedroom lets kids sleep while parents stay up. Some \"suites\" are one big room.",
+   "check": "\"2 bedrooms\" on a booking site can mean a bedroom plus a living room. Look at the floor plan."
+  },
+  "kitchen": {
+   "intro": "A kitchen saves on breakfasts and early dinners, and helps on cold days.",
+   "check": "\"Kitchenette\" can mean just a fridge and microwave. Check for a stovetop if you plan to cook."
+  },
+  "sleeps5": {
+   "intro": "These list 5 or more guests, usually counting a sofa bed.",
+   "check": "Book for everyone, kids included, and ask whether the sofa bed is counted."
+  },
+  "two-queens": {
+   "intro": "Two queens fit two parents and two kids. Many Chicago \"two-bed\" rooms have two doubles.",
+   "check": "Look for the word \"queen\" on the booking page. A double is about 6 inches narrower."
+  },
+  "connecting": {
+   "intro": "Two rooms joined by an inside door give two bathrooms and more beds.",
+   "check": "Ask whether the connection is guaranteed at booking, and get it in writing.",
+   "reported": {
+    "text": "A regular forum poster said a Hilton booking with \"confirmed\" connecting rooms was not connecting at check-in in January 2026.",
+    "label": "Tripadvisor forum thread",
+    "url": "https://www.tripadvisor.com/ShowTopic-g60763-i5-k15525136-Favorite_Hotel_w_Adjoining_Rooms_or_Suites-New_York_City_New_York.html",
+    "who": "A forum poster reported"
+   }
+  },
+  "breakfast": {
+   "intro": "Free breakfast can save a family of 4 a real amount over a weekend.",
+   "check": "Check it is included in your rate, and the hours."
+  }
+ }
+}

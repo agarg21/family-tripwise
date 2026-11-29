@@ -1521,6 +1521,7 @@ ${holidayTables}        </div>
           <h1>Chicago Family Hotels</h1>
           ${contributorCredit()}
           <p>${esc(liveFour ? (holidayList.length ? "10 hotels for a family of 4, with weekend and holiday prices" : "10 hotels for a family of 4, with weekend prices") : "10 hotels for a family of 4")}: pick by kitchen, breakfast or pool.</p>
+          <p>Need a separate bedroom, a kitchen or 2 bedrooms? <a href="./chicago-family-hotel-rooms.html">Compare Chicago hotel rooms by setup</a>.</p>
         </div>
       </section>
 ${chicagoCity.glance(hotels, [
