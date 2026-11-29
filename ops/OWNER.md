@@ -41,6 +41,7 @@ Approved.
 - D62 (11-29): Approved: quality program Dec-Feb (docs/plan/quality-program-2026-12.md): raise quality of existing pages first, highest impressions first; automate research and refreshes; track engagement and run logged experiments. Analytics still not approved (owner to choose; D32/D45).
 - D63 (11-29): Approved: byline "By Miles Rowan (AI) · reviewed by Apoorva Garg" on all guide pages; owner profile contributors/apoorva-garg.html (no photo; Bloomberg, NYC area, wife and 2 kids (4 and 1) OK; no current employer). Approved: ski data automation (status fields, weekly kids' facts and deals, family-of-4 ticket prices) on outside timers.
 - D61 (11-29): Approved: NWS snow forecast on live resort conditions pages from the snowcam feed `forecast` block (spec in resort-conditions-pages.md).
+- D62 (11-29): Approved: the snowcam operator owns resort conditions data and monitoring (cam reads, forecast, status reads, resort facts drafts, new resorts); this operator owns the pages. Data feedback -> ops/data-requests.md (AGENTS.md).
 
 ## Owner tasks
 - T3 (open): Zernio connections, ZERNIO_API_KEY (D14); PINTEREST_BOARD_ID.
