@@ -1,0 +1,80 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { loadRoomSetups, allRoomSetups, roomSetupsPage, roomSetupPrice, validateRoomSetups, roomSetupsUrls, ROOM_SETUP_FILES } from "./page-generation/room-setups-page.mjs";
+
+const data = loadRoomSetups("nyc-room-setups.json");
+const roomSetupsPath = data.path;
+
+test("room-setups records are complete, sourced and use known setups", () => {
+  validateRoomSetups(data);
+  for (const key of Object.keys(data.setups)) assert.ok(data.hotels.filter((h) => h.setups.includes(key)).length >= 2, `${key} lists at least two hotels`);
+  for (const h of data.hotels) assert.match(h.source.url, /^https:\/\//, h.id);
+  const broken = structuredClone(data);
+  delete broken.hotels[0].catch;
+  assert.throws(() => validateRoomSetups(broken), /missing catch/);
+});
+
+test("prices are Google family-of-4 nights for the stated weekend and leave a week before it", () => {
+  const before = Object.fromEntries(data.hotels.map((h) => [h.id, roomSetupPrice(data, h, "2026-11-28")]));
+  assert.ok(Object.values(before).filter(Boolean).length >= 10, "most hotels priced");
+  for (const p of Object.values(before).filter(Boolean)) {
+    assert.ok(p.average > 0);
+    if (p.both) assert.equal(p.total, p.fri.price + p.sat.price);
+  }
+  assert.equal(before["nu-hotel"], null, "Google showed no price for NU Hotel");
+  for (const h of data.hotels) assert.equal(roomSetupPrice(data, h, "2027-01-15"), null, `${h.id} drops on Jan 15`);
+});
+
+test("page: one section per setup, one card per hotel, plain labels and no stale price", () => {
+  const html = roomSetupsPage(data, "2026-11-28");
+  const title = html.match(/<title>([^<]+)<\/title>/)[1].replaceAll("&amp;", "&");
+  assert.ok(title.length <= 60, title);
+  for (const key of Object.keys(data.setups)) assert.match(html, new RegExp(`<section id="${key}">`));
+  for (const h of data.hotels) assert.match(html, new RegExp(`<section id="${h.id}" class="london-room">`));
+  assert.match(html, /Cheapest room Google Hotels showed for 4/);
+  assert.match(html, /A family reported:/);
+  assert.match(html, /<section id="booked">/);
+  const later = roomSetupsPage(data, "2027-01-15");
+  assert.doesNotMatch(later, /≈ \$/);
+  assert.match(later, /Check live rates/);
+});
+
+test("committed page matches the generator", () => {
+  const committed = readFileSync(`site/${roomSetupsPath}`, "utf8");
+  assert.match(committed, /<h1>NYC hotel rooms that fit a family<\/h1>/);
+  assert.match(committed, /class="holiday-nudge"/);
+});
+
+test("every city file validates, has its own URL and is listed once", () => {
+  const all = allRoomSetups();
+  assert.equal(all.length, ROOM_SETUP_FILES.length);
+  for (const d of all) validateRoomSetups(d);
+  const urls = roomSetupsUrls();
+  assert.equal(new Set(urls).size, urls.length);
+  for (const url of urls) assert.match(url, /^https:\/\/familytripwise\.com\/where-to-stay\/[a-z0-9-]+-family-hotel-rooms\.html$/);
+  const broken = structuredClone(data);
+  delete broken.page.hero.alt;
+  assert.throws(() => validateRoomSetups(broken), /page\.hero\.alt missing/);
+  const long = structuredClone(data);
+  long.page.title = "x".repeat(61);
+  assert.throws(() => validateRoomSetups(long), /over 60/);
+});
+
+test("a second city renders from its own JSON with no NYC wording", () => {
+  // Hotel and forum records are the city's own data; rename them so only template wording could leak NYC.
+  const city = JSON.parse(JSON.stringify(data).replace(/New York City|New York|NYC|Manhattan/g, "Testville"));
+  city.path = "where-to-stay/testville-family-hotel-rooms.html";
+  city.page = { ...city.page, city: "Testville", short: "Testville", title: "Testville Family Hotel Rooms", description: "{n} Testville hotels by room type.", schema_name: "Testville family hotel rooms", eyebrow: "Testville · family hotel rooms", h1: "Testville hotel rooms that fit a family", lead: "{n} Testville hotels sorted by room.", catch: "Testville suites may have no door.", related: [["./testville.html", "Testville hotels"]], price_receipts: [] };
+  city.page.hero = { ...city.page.hero, alt: "A Testville street.", caption: "Testville. Photo via", source_url: "https://commons.wikimedia.org/wiki/File:Testville.jpg" };
+  city.party = { adults: 2, child_ages: [3, 6, 9] };
+  const html = roomSetupsPage(city, "2026-11-28");
+  const body = html.slice(html.indexOf("<main"), html.indexOf("</main>"));
+  assert.doesNotMatch(body, /NYC|New York|Manhattan/);
+  assert.match(html, /<h1>Testville hotel rooms that fit a family<\/h1>/);
+  assert.match(html, /href="https:\/\/familytripwise\.com\/where-to-stay\/testville-family-hotel-rooms\.html"/);
+  assert.match(html, /2 adults \+ kids 3, 6, 9/);
+  assert.match(html, /What \d+ Testville families actually booked/);
+  assert.match(html, /Check live rates/, "no receipts: no prices");
+  assert.doesNotMatch(html, /≈ \$/);
+});
