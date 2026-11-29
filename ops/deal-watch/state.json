@@ -57,9 +57,6 @@
       "changed_at": "2026-11-29T10:37:39.676Z"
     },
     "great-wolf-fall-flash-sale": {
-      "url": "https://www.greatwolf.com/deals/fall-flash-sale",
-      "source_sig": "c88f8d9f9cf43d6e",
-      "status": "ok",
       "headline": "UP TO 40% OFF",
       "signal_hash": "6101adfcbcb77e78faeeb5c578caeb67",
       "set_hash": "f6178142778db3e989edb1ae5797a179",
@@ -78,7 +75,13 @@
       ],
       "line_hashes": "e9139d00 f3104bc0 91140a53 39d2cf92 64b47325 f2bf9270 e81683ed 57db3325 2324b2f6 add321da 8b55de54 d912802c ad2c85e7 4e66ded1 75cbff3f 169b8fe4 2904b18a 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf 3ccaf5ae",
       "first_seen_at": "2026-10-29T18:59:49.391Z",
-      "changed_at": "2026-10-29T18:59:49.391Z"
+      "changed_at": "2026-10-29T18:59:49.391Z",
+      "url": "https://www.greatwolf.com/deals/fall-flash-sale",
+      "source_sig": "c88f8d9f9cf43d6e",
+      "status": "error",
+      "reason": "HTTP 404",
+      "since": "2026-11-29T19:24:00.795Z",
+      "errors": 1
     },
     "beaches-specials": {
       "url": "https://www.beaches.com/specials/",
