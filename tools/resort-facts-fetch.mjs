@@ -39,7 +39,8 @@ export function linksOf(html, base) {
 export function pickLinks(links, max = 9) {
   const chosen = new Map();
   for (const [kind, re] of KINDS) {
-    const hits = links.filter((l) => re.test(l.text) || re.test(decodeURIComponent(new URL(l.url).pathname).replace(/[-_/]/g, " ")));
+    const pathText = (u) => { try { return decodeURIComponent(new URL(u).pathname); } catch { return new URL(u).pathname; } };
+    const hits = links.filter((l) => re.test(l.text) || re.test(pathText(l.url).replace(/[-_/]/g, " ")));
     for (const h of hits.slice(0, kind === "lessons" || kind === "tickets" ? 2 : 1)) if (!chosen.has(h.url)) chosen.set(h.url, { ...h, kind });
   }
   return [...chosen.values()].slice(0, max);
