@@ -1,0 +1,286 @@
+{
+  "note": "Short snow-report lines from each resort's status page, for writing parsers (not shown on pages).",
+  "resorts": {
+    "okemo": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:41"
+      },
+      "lines": []
+    },
+    "mount-snow": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:41"
+      },
+      "lines": []
+    },
+    "hunter-mountain": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:41"
+      },
+      "lines": []
+    },
+    "windham": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:41"
+      },
+      "lines": []
+    },
+    "killington": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:41"
+      },
+      "lines": [
+        "24 Hour",
+        "48 Hour",
+        "7 Day",
+        "5 inches of fresh snow",
+        "K-1 Gondola is now open for top-to-bottom terrain!",
+        "Please note that the Peak Walkway will remain closed to all traversing.",
+        "open 30 minutes before lifts until 4:30 p.m. Please note, K-1 Rentals is closed Nov. 28-29 for the Stifel Killington Cup",
+        "open for",
+        "All other lodges are closed at this time.",
+        "All uphill travel is currently closed. Our Killington Resort uphill travel route statuses will appear here and on",
+        "K-1 Base Area",
+        "Response within 24 hours"
+      ]
+    },
+    "jay-peak": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:41"
+      },
+      "lines": [
+        "Remains closed.",
+        "Uphill travel is closed.",
+        "Last 24 Hours",
+        "Last 48 Hours",
+        "Variable Conditions",
+        "Closed"
+      ]
+    },
+    "stowe": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:41"
+      },
+      "lines": []
+    },
+    "sugarbush": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:41"
+      },
+      "lines": []
+    },
+    "seven-springs": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:41"
+      },
+      "lines": []
+    },
+    "winter-park": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:41"
+      },
+      "lines": []
+    },
+    "bogus-basin": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:41"
+      },
+      "lines": [
+        "Closed today",
+        "Due to heavy rain on Friday, mountain operations are closed.",
+        "Due to heavy rain over the weekend, Bogus Basin is closed today, November 29th",
+        ") is open today."
+      ]
+    },
+    "breckenridge": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:41"
+      },
+      "lines": []
+    },
+    "park-city": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:41"
+      },
+      "lines": [
+        "Detailed insights on open trails and lift status are available on the Park City Mountain Resort’s"
+      ]
+    },
+    "vail": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:41"
+      },
+      "lines": []
+    },
+    "keystone": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:41"
+      },
+      "lines": []
+    },
+    "copper-mountain": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:41"
+      },
+      "lines": [
+        "Base area lifts hours: 9am - 4pm"
+      ]
+    },
+    "telluride": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:41"
+      },
+      "lines": [
+        "Requests take just a few minutes, and refunds are issued in under 24 hours.",
+        "Winter 2026-27 Target Opening Day December 5th – Closing Day April 4th",
+        "Winter Hours: 8:30 am – 4pm | DAILY | Opening Day – April 4, 2027",
+        "Located at the Gondola Station Telluride, adjacent to base of chair #8",
+        "Located across from the FREE Carhenge parking lot, at the base of lift #7",
+        "Fall Hours: 9am-4pm | M-F | Oct 26, 2026 – Opening Day",
+        "The Town of Telluride offers FREE parking at the Carhenge Lot at the base of Lift 7.",
+        "Base lifts open at 9am and close at 4pm",
+        "Closed October 25 th - November 19 th 2026,"
+      ]
+    },
+    "crested-butte": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:41"
+      },
+      "lines": []
+    },
+    "snowbird": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:41"
+      },
+      "lines": []
+    },
+    "alta": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:41"
+      },
+      "lines": []
+    },
+    "jackson-hole": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:41"
+      },
+      "lines": [
+        "Past 24 Hours",
+        "48 HOURS"
+      ]
+    },
+    "mt-bachelor": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:42"
+      },
+      "lines": [
+        "Closed Until Winter",
+        "Mt. Bachelor will re-open for winter operations on Opening Day, scheduled for December 4, 2026.",
+        "VIEW 24 HOUR WEATHER TABLE"
+      ]
+    },
+    "timberline": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:42"
+      },
+      "lines": [
+        "24 Hours",
+        "72 Hours",
+        "Base Depth at 6,000'",
+        "Timberline is Closed for Skiing & Snowboarding:",
+        "Closed"
+      ]
+    },
+    "heavenly": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:42"
+      },
+      "lines": []
+    },
+    "kirkwood": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:42"
+      },
+      "lines": []
+    },
+    "northstar": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:42"
+      },
+      "lines": []
+    },
+    "stevens-pass": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:42"
+      },
+      "lines": []
+    },
+    "wolf-creek": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:42"
+      },
+      "lines": [
+        "24 HOURS",
+        "48 HOURS",
+        "72 HOURS",
+        "24 hours",
+        "48 hours",
+        "72 hours",
+        "Packed Powder/ Powder with excellent early season conditions. Expect unmarked obstacles.",
+        "Closed",
+        "~Wolf Creek Ski Area is 100% open for 7-day a week operations!! All lifts are operating from 9:00 a.m. to 4:00 p.m.",
+        "~The Continental Espresso Bar will also be open. Base Camp Picnic Building is open."
+      ]
+    },
+    "deer-valley": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:42"
+      },
+      "lines": [
+        "Closed for the season"
+      ]
+    },
+    "holiday-valley": {
+      "read_et": {
+        "date": "2026-11-29",
+        "time": "13:42"
+      },
+      "lines": [
+        "PAST 24 HRS 0\"",
+        "Closed - Closed",
+        "24HRS",
+        "CLOSED:",
+        "Our group will review and follow up within 72 hours."
+      ]
+    }
+  }
+}
