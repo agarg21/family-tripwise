@@ -137,9 +137,9 @@ export function costCard(rec, facts) {
       .map((f) => `<li><strong>${LBL[f.field]}:</strong> ${e(f.text)} <small>${srcLink(f)}</small></li>`);
     const extra = (rec.extra_known ?? []).slice(0, Math.max(0, 2 - known.length));
     const blocked = (rec.blocked ?? []).some((u) => rec.links?.tickets && String(u).includes(String(rec.links.tickets).replace(/^https?:\/\/(www\.)?/, "").split(/[?#]/)[0]));
-    const why = blocked ? `${poss(name)} ticket page doesn't allow automated readers like ours` : `${poss(name)} day prices change by date or weren't listed by age on the pages we read`;
+    const why = blocked ? `${poss(name)} ticket page doesn't allow automated readers like ours` : `${poss(name)} ticket page didn't list adult and child day prices as text when we read it (some resorts price by date in a booking tool)`;
     const list = [...known, ...extra];
-    return `<div class="spend-save spend-save-missing" role="group" aria-label="Lift tickets for a family of 4"><p class="ss-title">Lift tickets for 2 adults + 2 kids, one day</p><p class="ss-lead">No family total yet</p>${list.length ? `<ul class="ski-cost-known">${list.join("")}</ul>` : ""}<p>${why}. Check${check} for your dates.</p></div>`;
+    return `<div class="spend-save spend-save-missing" role="group" aria-label="Lift tickets for a family of 4"><p class="ss-title">${list.length ? "What we could price" : "Lift tickets for 2 adults + 2 kids, one day"}</p><p class="ss-lead">No lift ticket total yet</p>${list.length ? `<ul class="ski-cost-known">${list.join("")}</ul>` : ""}<p>${why}. Check${check} for your dates.</p></div>`;
   }
   const n = (x) => `$${x.toLocaleString("en-US")}`;
   const from = fc.from ? "from " : "";

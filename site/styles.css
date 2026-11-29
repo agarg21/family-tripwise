@@ -3736,4 +3736,5 @@ details.detail-card.hotel-card:not([open]) { row-gap: 0; }
 .ski-links .button.secondary { border: 1px solid var(--c-teal-700); color: var(--c-teal-700); background: var(--c-surface); }
 .ski-facts { align-items: start; max-width: 640px; }
 .ski-facts > div:last-child:nth-child(odd) { grid-column: 1 / -1; }
-.cam-grades li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.spend-save.ski-cost p.holiday-note { font-size: var(--t-sm); color: var(--c-ink-muted); }
+.ski-page .holiday-table-wrap { max-width: 640px; }

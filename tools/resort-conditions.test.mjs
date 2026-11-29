@@ -690,20 +690,16 @@ test("Deer Valley's countdown day gets the neutral target chip, never 'Opening d
   assert.doesNotMatch(html, />Opening day</);
 });
 
-test("far ski pages list ski conditions by region, not NYC city guides", async () => {
+test("conditions pages list nearby ski conditions (own state first) and the all-resorts hub, not NYC city guides (D64)", async () => {
   const { relatedGuides } = await import("./page-generation/site-chrome.mjs");
   const west = relatedGuides("../", "ski/snowbird-conditions.html");
-  assert.match(west, /<h2 id="related-guides-title">More western ski conditions<\/h2>/);
-  assert.match(west, /<h2>Eastern ski conditions<\/h2>/);
+  assert.match(west, /<h2 id="related-guides-title">More ski conditions<\/h2>/);
   assert.doesNotMatch(west, /New York City guides|things-to-do\/new-york-city|where-to-stay\/new-york-city|family-itinerary\//);
-  assert.ok(west.indexOf("alta-conditions") < west.indexOf("okemo-conditions"), "own region first");
-  assert.ok(west.indexOf("alta-conditions") < west.indexOf("winter-park-conditions"), "own state first");
-  assert.match(west, />Skiing near New York City with kids</);
-  const pa = relatedGuides("../", "ski/seven-springs-conditions.html");
-  assert.match(pa, /More eastern ski conditions<\/h2>/);
-  assert.ok(pa.indexOf("okemo-conditions") < pa.indexOf("alta-conditions"));
-  // D64: eastern conditions pages list ski conditions too (persona/design reviews 11-29).
-  assert.match(relatedGuides("../", "ski/okemo-conditions.html"), /More eastern ski conditions/);
+  assert.match(west, /alta-conditions/);
+  assert.doesNotMatch(west, /okemo-conditions/);
+  assert.match(west, /href="\.\.\/ski\/index\.html"/);
+  const east = relatedGuides("../", "ski/okemo-conditions.html");
+  assert.ok(east.indexOf("stowe-conditions") > 0 && east.indexOf("stowe-conditions") < east.indexOf("index.html"));
 });
 
 test("cam by cam: sits after the planning facts, and an all-dark read is one line, not a table of No read rows", () => {

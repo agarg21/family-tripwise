@@ -212,13 +212,14 @@ function skiHubRelated(prefix, current) {
   const sides = at < 0 ? [] : [own[at - 1], own[at + 1]].filter(Boolean);
   const ranked = meta.filter((m) => m.p !== current && !sides.includes(m.p)).map((m, i) => [m, i]).sort(([a, i], [b, j]) => score(a) - score(b) || i - j).map(([m]) => m);
   const near = [...sides.map((p) => meta.find((m) => m.p === p)), ...ranked].slice(0, 12);
-  return `<nav class="related-guides" aria-labelledby="related-guides-title"><h2 id="related-guides-title">More ski conditions nearby</h2><ul>${near.map((m) => `<li>${link(prefix, m.p, camPill(m.l), current)}</li>`).join("")}</ul><p class="related-this-week">${link(prefix, "ski/index.html", "All ski resort conditions, by region", current)}</p></nav>`;
+  return `<nav class="related-guides" aria-labelledby="related-guides-title"><h2 id="related-guides-title">More ski conditions</h2><ul>${near.map((m) => `<li>${link(prefix, m.p, camPill(m.l), current)}</li>`).join("")}</ul><p class="related-hub">${link(prefix, "ski/index.html", "All ski resort conditions, by region", current)}</p></nav>`;
 }
 
 export function relatedGuides(prefix, current) {
   const here = destinationFor(current);
   if (!here) return "";
-  if (here.skiHub) return skiHubRelated(prefix, current);
+  // D64 (design review cycle 3): every conditions page uses one pattern: nearby resorts, then the all-resorts hub.
+  if (here.skiHub || /^ski\/.+-conditions\.html$/.test(current)) return skiHubRelated(prefix, current);
   const siblings = here.guides.filter(([p]) => p !== current);
   const similar = (here.similar || []).flatMap((name) => byName(name).guides.filter(([p]) => /where-to-stay\//.test(p)).map(([p, label]) => [p, `${byName(name).short || byName(name).name}: ${label.toLowerCase()}`]));
   const blocks = [];

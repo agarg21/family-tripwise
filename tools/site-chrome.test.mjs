@@ -63,7 +63,7 @@ test("every sitemap URL has at least 3 internal inbound links from other pages",
 test("each guide lists its destination's other guides, and hotel lists link itinerary and stay areas", () => {
   // The D64 sprint resorts list 12 nearby resorts and the hub instead (tested below).
   for (const d of destinations.filter((x) => !x.skiHub)) {
-    for (const [path] of d.guides) {
+    for (const [path] of d.guides.filter(([p]) => !/^ski\/.+-conditions\.html$/.test(p))) {
       const html = pages[path];
       const related = html.match(/<nav class="related-guides"[\s\S]*?<\/nav>/);
       assert.ok(related, `${path} lacks related guides`);
