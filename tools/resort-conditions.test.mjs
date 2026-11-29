@@ -115,7 +115,7 @@ test("the resort's own status leads with a short dated chip (persona review 11-1
   const ms = visible(resortPage("mount-snow", data, "2026-11-23"));
   assert.match(ms, /Is it open\? From Mount Snow's own site\s+No lifts open when we checked Nov\s23\s*Mount Snow&#39;s\s+lift and terrain status page\s+showed 0 of 19 lifts/);
   assert.ok(ms.indexOf("Is it open?") < ms.indexOf("What our webcam check shows"), "status before the cam read");
-  assert.doesNotMatch(visible(resortPage("mount-snow", data, "2026-12-01")), /No lifts open/, "the lift count drops 7 days after its read");
+  assert.doesNotMatch(visible(resortPage("mount-snow", data, "2026-12-01", null, new Date("2026-12-01T15:30:00Z"), NO_CODE_READS)), /No lifts open/, "the hand-typed lift count drops 7 days after its read");
   const ok = visible(resortPage("okemo", data, "2026-11-16"));
   assert.match(ok, /Not open yet\s*Opens Sat, Nov 21 at 9 a.m./);
   assert.match(visible(resortPage("okemo", data, "2026-11-21")), /Opening day/);
