@@ -681,8 +681,8 @@ test("Black Friday page: built from the same checks, ended offers drop, no unbac
   assert.match(top, /One visit: day tickets from ≈ \$248 for 4 on the cheapest dates/);
   // Top-card math adds up: a mixed "without" is named and matches the card; the early saving comes from the same figures.
   assert.match(top, /2 visits: save ≈ \$76/);
-  // San Diego's Fun Card went to one Two-Day Ticket on Nov 8; San Antonio's pass (read Nov 22) keeps a mixed "without".
-  const saDay = "2026-11-22";
+  // San Diego's Fun Card went to one Two-Day Ticket on Nov 8; San Antonio's pass (read Nov 22, re-read Nov 29) keeps a mixed "without".
+  const saDay = "2026-11-29";
   const sa = checks.find((c) => c.id === "seaworld-san-antonio-2027-season-pass");
   const mix = sa.v2.spend_save.without.parts.reduce((n, p) => n + p.unit_amount * p.qty, 0);
   assert.equal(Math.round(mix), spendSave(sa, saDay).without);
