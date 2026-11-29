@@ -86,7 +86,7 @@ export function apoorvaProfilePage() {
       <h1 id="profile-name">${apoorvaReviewer.name}</h1>
       <p class="profile-intro">Apoorva has spent 15+ years building software and products, starting in a research lab and including years at Bloomberg.</p>
       <p>He started Family Tripwise to make family trips easier to plan: price estimates for a family of 4, rooms that really fit, and what kids can actually do.</p>
-      <p>He sets the site's research standards and is accountable for every page. He reviews guides and their sources in batches; between his reviews, updates ship after automated checks and a separate AI reviewer, and live blocks such as cam reads, lift counts and forecasts update on their own. He doesn't visit hotels or resorts for the site. He lives in the New York City area.</p>
+      <p>He sets the site's research standards and is accountable for every page. He reviews guides and their sources in batches; between his reviews, updates ship after automated checks and a separate AI reviewer, and live blocks such as cam reads, lift counts and forecasts update on their own. He doesn't visit hotels or resorts for the site. He lives in the New York City area with his wife and their two kids, ages 4 and 1.</p>
     </section>
     <section aria-labelledby="facts-title">
       <h2 id="facts-title">At a glance</h2>
