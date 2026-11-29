@@ -473,7 +473,7 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
   // as conflicting (persona P1 11-29: Okemo lessons, childcare, drive, train and parking twice).
   const handText = [...(r.plan ?? []).map((p) => `${p.label} ${p.text}`), ...(r.getting_there ?? []), r.drive ?? "", ...(r.prices ?? []).map((p) => p.label)].join(" ");
   const covered = hand ? [[/lesson/i, ["lesson_ages", "lesson_price", "beginner_area"]], [/child ?care|nursery|daycare/i, ["childcare"]], [/parking/i, ["parking"]], [/train|amtrak/i, ["train"]],
-    [/airport|fly/i, ["nearest_airport"]], [/shuttle|bus/i, ["shuttle"]], [/tubing/i, ["tubing"]], [/hours'? drive|drive|by car|car:/i, ["drive_estimate"]], [/ski free|ride free/i, ["kids_ski_free"]]]
+    [/airport|fly/i, ["nearest_airport"]], [/shuttle|bus/i, ["shuttle"]], [/tubing/i, ["tubing"]], [/hours'? drive|drive|by car|car:/i, ["drive_estimate"]], [/ski free|ride free/i, ["kids_ski_free"]], [/./, (r.backup ?? []).length ? ["indoor_backup", "snowmaking"] : []]]
     .filter(([re]) => re.test(handText)).flatMap(([, f]) => f) : [];
   // A hand-kept family sum (cost_cue) wins over sprint ticket prices, which may be early-season (integrity P2 Jay Peak).
   const facts = allFacts.filter((f) => !covered.includes(f.field) && !(hand && r.cost_cue && ["adult_day_ticket", "child_day_ticket"].includes(f.field)));
@@ -482,9 +482,11 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
     ? `<details class="review-more"><summary>${e(r.price_heading ?? "Childcare prices")} on ${poss(r.name)} ${r.price_heading ? "pages" : "page"}, read ${obs}</summary><ul>${r.prices.map((p) => `<li>${e(p.label)}: <strong>${e(p.value)}</strong></li>`).join("")}</ul><p class="holiday-note">${e(r.price_basis)}</p></details>`
     : "";
   const deals = rec ? dealFacts(facts) : "";
-  const travel = [r.drive ? `<div><dt>Drive</dt><dd>${e(r.drive)}.${shortSrc("getting-here")}</dd></div>` : "", rec ? travelFacts(facts) : "", ...(r.getting_there ?? []).map((l) => `<div><dt>Getting there</dt><dd>${e(l)}${shortSrc("getting-here")}</dd></div>`)].filter(Boolean).join("\n          ");
+  // One drive line: a hand "Car:" line carries more (routes, other cities), so the short drive summary steps aside.
+  const travel = [r.drive && !(/\d[\d¼½¾.]*\s*hours?|[¼½¾]\s*hours?/i.test(r.drive) && (r.getting_there ?? []).some((l) => /^Car\b/i.test(l))) ? `<div><dt>Drive</dt><dd>${e(r.drive)}.${shortSrc("getting-here")}</dd></div>` : "", rec ? travelFacts(facts) : "", ...(r.getting_there ?? []).map((l) => `<div><dt>${/^Car\b/i.test(l) ? "Drive" : /^(Train|Amtrak)\b|Amtrak/i.test(l) ? "Train" : /^(Fly|Air)/i.test(l) ? "Fly" : /^Bus\b|shuttle/i.test(l) ? "Bus" : /^Parking/i.test(l) ? "Parking" : "Getting there"}</dt><dd>${e(l)}${shortSrc("getting-here")}</dd></div>`)].filter(Boolean).join("\n          ");
   const place = r.town.startsWith(`${r.name},`) ? e(r.town) : `${e(r.name)}, ${e(r.town)}`;
-  const recLinks = { name: r.name, town: r.town, region: rec?.region, links: { ...(rec?.links ?? {}), ...(!rec?.links?.tickets && r.sources?.tickets ? { tickets: r.sources.tickets.url } : {}) } };
+  const handKnown = fresh ? (r.prices ?? []).slice(0, 2).map((p) => `<li><strong>${e(p.label)}:</strong> ${e(p.value)} <small>${r.sources[p.source] ? `<a href="${e(r.sources[p.source].url)}">${e(r.sources[p.source].label)}</a>, ` : ""}read&nbsp;${obs}</small></li>`) : [];
+  const recLinks = { name: r.name, town: r.town, region: rec?.region, blocked: rec?.blocked, extra_known: handKnown, links: { ...(rec?.links ?? {}), ...(!rec?.links?.tickets && r.sources?.tickets ? { tickets: r.sources.tickets.url } : {}) } };
   const usedKeys = ["cams", "hours", "first-timers", "childcare", "getting-here", "mountain-info", "home", ...(r.extra_sources ?? [])].filter((k) => r.sources[k]);
   const usedSources = usedKeys.map(srcd).join(" · ");
   const readObs = (keys) => (keys.some((k) => r.sources[k]?.read && r.sources[k].read !== r.observed_on) ? `read ${obs} unless dated` : `read ${obs}`);

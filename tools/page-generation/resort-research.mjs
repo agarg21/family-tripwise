@@ -74,7 +74,12 @@ export function namedDates(text, read) {
   const y = Number(read.slice(0, 4)), out = [];
   const iso = (m, d) => `${m < 7 && Number(read.slice(5, 7)) >= 7 ? y + 1 : y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
   for (const m of String(text).matchAll(/\b(1[0-2]|0?[1-9])\/([0-3]?\d)\b/g)) out.push(iso(Number(m[1]), Number(m[2])));
-  for (const m of String(text).matchAll(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+([0-3]?\d)\b/gi)) out.push(iso(MONTH_IX[m[1].slice(0, 3).toLowerCase()], Number(m[2])));
+  for (const m of String(text).matchAll(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+([0-3]?\d)(?:st|nd|rd|th)?\b(?:\s*(?:to|through|thru|-|–|—)\s*([0-3]?\d)\b(?!\s*(?:am|pm|:)))?/gi)) {
+    const mo = MONTH_IX[m[1].slice(0, 3).toLowerCase()];
+    out.push(iso(mo, Number(m[2])));
+    // The end of a "December 12 to 18" range (integrity review cycle 2).
+    if (m[3] && Number(m[3]) >= Number(m[2])) out.push(iso(mo, Number(m[3])));
+  }
   return out;
 }
 /** A deal shows only while a date it names is today or later; a deal with no date shows with "no end date posted". */
@@ -84,7 +89,8 @@ const TIMED = /\b(through|thru|until|ends?|ending|valid|book (by|before)|sale|of
 function dealLive(f, today) {
   const both = `${f.text} ${f.quote}`;
   const d = namedDates(both, f.observed_on);
-  if (d.length && TIMED.test(both)) return d.some((x) => x >= today);
+  // Any fact whose named dates have all passed is old news (integrity cycle 2: "book … by Dec 1", "opens Dec 18").
+  if (d.length) return d.some((x) => x >= today);
   if (/\b(sale|black friday|cyber|limited[- ]time|flash)\b/i.test(both)) return false;
   if (/\buntil\b|early[- ]season|this (week|weekend)\b/i.test(both)) return ageDays(f.observed_on, today) <= 7;
   return true;
@@ -125,9 +131,15 @@ export function costCard(rec, facts) {
   const tix = rec.links?.tickets;
   const check = tix ? ` <a href="${e(tix)}">${poss(name)} ticket page</a>` : ` ${poss(name)} ticket page`;
   if (!fc.ok) {
-    // What was read, even without a family total (persona P1 11-29): up to two dated prices.
-    const known = [fc.a, fc.c, ...pick(facts, "lesson_price"), ...pick(facts, "childcare").filter((f) => hasPrice(f.text))].filter(Boolean).slice(0, 2);
-    return `<div class="spend-save spend-save-missing" role="group" aria-label="Lift tickets for a family of 4"><p class="ss-title">Lift tickets for 2 adults + 2 kids, one day</p><p class="ss-lead">No family total yet</p>${known.length ? `<ul class="ski-cost-known">${known.map((f) => `<li>${e(f.text)} <small>${srcLink(f)}</small></li>`).join("")}</ul>` : ""}<p>${poss(name)} day prices change by date or weren't both listed. Check${check} for your dates.</p></div>`;
+    // What was read, even without a family total (persona P1 11-29), each line labelled with what it prices.
+    const LBL = { adult_day_ticket: "Adult day ticket", child_day_ticket: "Child day ticket", lesson_price: "Lesson", childcare: "Childcare" };
+    const known = [fc.a, fc.c, ...pick(facts, "lesson_price"), ...pick(facts, "childcare").filter((f) => hasPrice(f.text))].filter(Boolean).slice(0, 2)
+      .map((f) => `<li><strong>${LBL[f.field]}:</strong> ${e(f.text)} <small>${srcLink(f)}</small></li>`);
+    const extra = (rec.extra_known ?? []).slice(0, Math.max(0, 2 - known.length));
+    const blocked = (rec.blocked ?? []).some((u) => rec.links?.tickets && String(u).includes(String(rec.links.tickets).replace(/^https?:\/\/(www\.)?/, "").split(/[?#]/)[0]));
+    const why = blocked ? `${poss(name)} ticket page doesn't allow automated readers like ours` : `${poss(name)} day prices change by date or weren't listed by age on the pages we read`;
+    const list = [...known, ...extra];
+    return `<div class="spend-save spend-save-missing" role="group" aria-label="Lift tickets for a family of 4"><p class="ss-title">Lift tickets for 2 adults + 2 kids, one day</p><p class="ss-lead">No family total yet</p>${list.length ? `<ul class="ski-cost-known">${list.join("")}</ul>` : ""}<p>${why}. Check${check} for your dates.</p></div>`;
   }
   const n = (x) => `$${x.toLocaleString("en-US")}`;
   const from = fc.from ? "from " : "";
@@ -135,9 +147,8 @@ export function costCard(rec, facts) {
   const free = pick(facts, "kids_ski_free")[0];
   return `<div class="spend-save ski-cost" role="group" aria-label="Lift tickets for a family of 4"><p class="ss-title">Lift tickets for 2 adults + 2 kids${ages ? ` aged ${e(ages)}` : ""}, one day (estimate)</p>
           <p class="ski-cost-total"><strong>≈ ${from}${n(fc.total)}</strong></p>
-          <p>Adult ${from}<strong>${n(fc.A)}</strong> · Child ${from}<strong>${n(fc.C)}</strong>. Our sum of ${poss(name)} listed prices, read ${e(short(fc.a.observed_on))}; check${check} for your dates.</p>
-          ${free ? `<p class="holiday-note">Younger kids: ${e(free.text)}</p>` : ""}
-          <details class="review-more"><summary>Price basis</summary><p>Adult: ${e(fc.a.price_basis)}.</p><p>Child: ${e(fc.c.price_basis)}.</p></details></div>`;
+          <p class="holiday-note">Adult ${from}<strong>${n(fc.A)}</strong> · Child ${from}<strong>${n(fc.C)}</strong>. Our sum of ${poss(name)} listed prices, read ${e(short(fc.a.observed_on))}; check${check} for your dates.</p>
+          <details class="review-more"><summary>Price basis${free ? " and younger kids" : ""}</summary>${free ? `<p>Younger kids: ${e(free.text)}</p>` : ""}<p>Adult: ${e(fc.a.price_basis)}.</p><p>Child: ${e(fc.c.price_basis)}.</p></details></div>`;
 }
 
 const KIDS_ROWS = [
