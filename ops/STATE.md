@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-11-29 transactions=2
-run: {id: 2026-11-29T07:04Z, started_at: 2026-11-29T07:04Z}
-last_public_release: e4caf5d0 G20 Chicago room-setups page (release.json 11-29 ~07:20Z)
+today: 2026-11-29 transactions=3
+run: none
+last_public_release: 5d80666b G16 BF/Cyber re-read SeaWorld SA + Sesame SD (release.json 11-29 ~07:50Z)
 active: none
 
 ## Holds (what, unblock)
@@ -26,4 +26,4 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 4 in 11-12 snapshot | ≥7 |
 
 ## Last run
-- 11-29 06:04Z G20 Chicago delivered: /where-to-stay/chicago-family-hotel-rooms.html live e4caf5d0 (12 hotels; 6 Suiteness listing reads; 8-search price receipt for 4 new hotels). Reviews: integrity PASS_WITH_P3 (applied), persona 3.83 (clarity 4/4/4), design 4.0 (cycle 2). Template P2/P3s queued in G20. Next G20 city: Orlando.
+- 11-29 07:04Z G16 row 1 delivered 5d80666b: SeaWorld San Antonio pass ($91.99) + Sesame Place SD Silver ($121.50) re-read: prices unchanged, now "Cyber Monday" (no end stated; Sesame file names endsnov30); listed to Nov 30; titles "Black Friday to Cyber Monday". Reviews: integrity PASS_WITH_P3 (c2), persona 4.0 (clarity 4+), design 4.1. P3s in ops/runs.
