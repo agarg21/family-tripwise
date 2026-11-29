@@ -11,3 +11,4 @@ Each official page read once (WebSearch on the operator domain, then one fetch).
 Decision: both cards stay listed to Nov 30 (no stated end; Cyber Monday label; Sesame file names say Nov 30). Re-read from Nov 30 evening ET or drop.
 
 SA Christmas page (holiday-cities.json seaworld row): price $49.99 a ticket moved to this Nov 29 read (Cyber Monday sale label, no end date posted); shown to Nov 30, then hides unless re-read.
+Theme-park Christmas events page (holiday-parks.json seaworld-san-antonio row): moved to the same Nov 29 read, shown to Nov 30.

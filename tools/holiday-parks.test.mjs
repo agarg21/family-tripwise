@@ -69,12 +69,12 @@ test("the committed page matches today's render", () => {
   assert.equal(committed.includes("Hersheypark"), easternDate() <= "2027-01-03");
 });
 
-test("SeaWorld San Antonio sale price (read Nov 22, no end stated) shows to Nov 29 and hides after", () => {
+test("SeaWorld San Antonio sale price (read Nov 29, Cyber Monday, no end stated) shows to Nov 30 and hides after", () => {
   const sa = data.parks.find((p) => p.id === "seaworld-san-antonio");
-  assert.equal(priceIsFresh(sa, "2026-11-29"), true);
-  assert.equal(priceIsFresh(sa, "2026-11-30"), false);
-  assert.match(holidayParksPage(data, "2026-11-29"), /about \$150/);
-  const after = holidayParksPage(data, "2026-11-30");
+  assert.equal(priceIsFresh(sa, "2026-11-30"), true);
+  assert.equal(priceIsFresh(sa, "2026-12-01"), false);
+  assert.match(holidayParksPage(data, "2026-11-30"), /about \$150/);
+  const after = holidayParksPage(data, "2026-12-01");
   assert.doesNotMatch(after, /about \$150|#seaworld-san-antonio[^\n]*≈ \$200/); // Hersheypark is also ≈ $200 (Nov 28)
   assert.match(after, /Nov 12 to Jan 4 is from our Nov 3 read/);
 });
