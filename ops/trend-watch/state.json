@@ -41,16 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l69f01ab745f9": "2026-11-30T00:00Z",
-    "t8a02be94ffcd": "2026-11-30T00:00Z",
-    "l9f7a3a667c1e": "2026-11-30T00:00Z",
-    "tce8f924aecc0": "2026-11-30T00:00Z",
-    "l8d45d162923e": "2026-11-30T00:00Z",
-    "tea69dc830042": "2026-11-30T00:00Z",
-    "l2b399a0faefa": "2026-11-30T00:00Z",
-    "tb9b0ef753763": "2026-11-30T00:00Z",
-    "l083be798b4fd": "2026-11-30T00:00Z",
-    "t929cba383cea": "2026-11-30T00:00Z",
     "lac356b3506b1": "2026-11-30T01:00Z",
     "t5d3644be4dae": "2026-11-30T01:00Z",
     "l07baa70b9b6c": "2026-11-30T01:00Z",
@@ -818,7 +808,9 @@
     "l1aab35bf1de9": "2026-12-04T15:00Z",
     "tbfd488390739": "2026-12-04T15:00Z",
     "l1547f0f2a886": "2026-12-04T15:00Z",
-    "t91f5e5b4523c": "2026-12-04T15:00Z"
+    "t91f5e5b4523c": "2026-12-04T15:00Z",
+    "lc71623afec7e": "2026-12-04T16:00Z",
+    "t01a8a8b6b779": "2026-12-04T16:00Z"
   },
   "recent": []
 }
