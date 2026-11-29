@@ -16,11 +16,11 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-11-29 | /deals/ checks end Dec 1 (Beaches BF), Dec 2 (LEGOLAND NY, stated), Jan 4 (Club Med); SeaWorld SA + Sesame SD re-read 11-29 (Cyber Monday, same $, listed to Nov 30; drop or re-read evening Nov 30).
 - 2026-11-29 | DC ZooLights (read Nov 10): re-read before queueing. NYC lantern: no age $ or end date (11-22; Queens end Nov 26). Polar Express: peak trains/times unstated (11-22; from Nov 29). Herald carousel re-read 11-29 (snow slide rule corrected; next from Dec 6).
 - 2026-11-29 | SA kids: Morgan's closed through at least Dec 5 (11-22); from Nov 29. SA teens: Holiday in the Park line drops by Jan 5.
-- 2026-11-29 | Boston Frog Pond: no dates/$ (11-22); Nov 29. Domino rink: no $ (11-22); from Nov 29. Fifth Ave car-free Dec 13: no 2026 nyc.gov notice (11-19); from Nov 30.
+- 2026-12-02 | Boston Frog Pond: no dates/$ (11-22); 11-29 robots.txt fetch not granted (no retry), FOPG page is Feb 2026 free-skate only; from Dec 2. Domino rink: no $ (11-22); from Nov 29. Fifth Ave car-free Dec 13: no 2026 nyc.gov notice (11-19); from Nov 30.
 - 2026-11-29 | AIC lion wreaths: no 2026 artic.edu page (11-27; Dec 1). SI Mall rink: news only (Nov 29).
 - 2026-11-29 | BF unpriced: Gatorland passes to Nov 29 (read 11-27); Hersheypark to Nov 30; Meow Wolf LV to Dec 9 (self-drops). Neon Museum NEON40 (Attractions Mag): not on neonmuseum.org 11-27; Dec 4.
 - 2026-11-30 | SA: Hemisfair card no $ (ends Dec 31); Grinch $ hide ~Dec 19. SeaWorld SA Xmas $49.99 (Cyber read 11-29) on SA Christmas + theme-park events pages hides after Nov 30; tickets page weekly limit: next read from Dec 6 (post-sale price). SA kids/teens/itin. still $53.99 (Nov 1) to Dec 1: move to the Dec 6 read or check live.
-- 2026-11-29 | Adventuredome Cyber $40/$20 (press): Nov 29. Universal USF (WESH): Dec 1.
+- 2026-12-01 | Universal USF (WESH): Dec 1. (Adventuredome Cyber lead closed 11-29: not on any official page.)
 - 2026-12-06 | Orlando Magic Show: re-read show calendar (Dec 4-6 dates past; Dec 11-12, Jan 2 left). Orlando Shakes Carol: show page read 11-29 (no regular $), ticket calendar 11-15: re-read from Dec 6.
 - 2026-12-06 | Brookfield Holiday Magic: event page re-read 11-29 ($ hides Dec 30); /visit (day prices, stroller rules) read 11-22: re-read from Dec 6.
 - 2026-11-30 | Epic passes: none posted (11-28); Dec 2. Gracie: no 2026 page, Nov 30.

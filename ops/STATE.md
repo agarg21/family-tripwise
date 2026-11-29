@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-11-29 transactions=7
-run: {id: 2026-11-29T12:05:16Z, started_at: 2026-11-29T12:05:16Z}
+run: none
 last_public_release: 5a28331b owner session byline/profile D63 (release.json 11-29)
 active: none
 
@@ -26,6 +26,4 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 4 in 11-12 snapshot | ≥7 |
 
 ## Last run
-- 11-29 11:04Z G09w: Great Wolf "Early Cyber Monday" flash ($74/$99 suites "starting at", today only) + Club Med countdown flags: watcher text only (GW pages read 11-23/11-27, weekly limit), no family-of-4 or regular rate -> no public change, flags deleted.
-- G16 delivered 55bb95aa: Orlando Christmas page, Magic Show calendar + Jan 2 page and Orlando Shakes Carol page re-read once: Magic Show dates now Dec 4-6, 11-12 + Jan 2 (past Nov dates gone), $49.99-$89.99 seat range unchanged (shows to Dec 29, "December prices not read"); Carol unchanged (no regular $), added Dec 6 talkback + Dec 23 pajama night; calendar source labelled Nov 15.
-- Reviews: integrity c1 FAIL (P2 calendar read date) -> c3 PASS; persona c1 4.25 (P2 Jan 2 price basis) -> c2 4.17; design 4.0 PASS_WITH_P3. Tests 0 fail, seo-qa 0 errors, browser-check 0.
+- 11-29 12:05Z: no flags; due holds Adventuredome Cyber (official page alias, no offer: lead closed) and Boston Frog Pond (robots.txt fetch not granted; FOPG page Feb 2026 only; from Dec 2): no public change, no transaction.
