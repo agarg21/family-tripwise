@@ -36,7 +36,7 @@ test("page: one section per setup, one card per hotel, plain labels and no stale
   assert.match(html, /A family reported:/);
   assert.match(html, /<section id="booked">/);
   const later = roomSetupsPage(data, "2027-01-15");
-  assert.doesNotMatch(later, /≈ \$/);
+  assert.doesNotMatch(later, /≈[\s\u00a0]\$/);
   assert.match(later, /Check live rates/);
 });
 

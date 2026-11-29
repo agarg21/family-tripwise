@@ -220,6 +220,7 @@ function orlandoSuitePageBody(today) {
       <p><strong>Disney plus Universal:</strong> no base here lists transport to both. Pick your parks first.</p>
       <details class="price-more"><summary>How these prices work</summary><p>${listing ? `Google Hotels listings for ${e(listing.party)}, a separate one-night search for each night, seen ${e(seenText(listing.seen))}. Room type, taxes and fees are not shown. "No price shown" means Google listed no price that day; it does not mean sold out.` : "No current family price: check the live rate for your dates and every child's age."}</p></details>
       <p class="quiet-links"><a href="../${orlandoCombinedRateCsvPath}" download>Download listing prices (CSV)</a> · <span data-meal-download><a href="../${orlandoMealCsvPath}" download>Download kitchen &amp; breakfast checks (CSV)</a></span></p>
+      <p>Need 2 bedrooms, a full kitchen or bunk beds? <a href="./orlando-family-hotel-rooms.html">Compare Orlando hotel rooms by setup</a>.</p>
       <p><a href="../things-to-do/orlando-with-kids.html">Plan non-park days: compare Orlando activity admission prices, hours and re-entry rules</a>.</p>
     </section>
     ${pricesSection(listing)}<section id="stay-check">

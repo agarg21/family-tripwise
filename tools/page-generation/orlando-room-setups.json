@@ -1,0 +1,507 @@
+{
+ "path": "where-to-stay/orlando-family-hotel-rooms.html",
+ "page": {
+  "city": "Orlando",
+  "short": "Orlando",
+  "title": "Orlando Family Hotel Rooms: 2 Bedrooms, Kitchens & Bunks",
+  "description": "{n} Orlando hotels by room type for families: 2-bedroom suites and villas, kitchens, separate bedrooms, bunk beds, two queens and free breakfast, with sources.",
+  "schema_name": "Orlando family hotel rooms by setup",
+  "eyebrow": "Orlando · family hotel rooms",
+  "h1": "Orlando hotel rooms that fit a family",
+  "lead": "{n} hotels near Disney, Universal and SeaWorld sorted by the room you need: 2 bedrooms, a kitchen, a separate bedroom, bunk beds, two queens or free breakfast.",
+  "catch": "in Orlando, \"kitchenette\" often means a fridge, microwave and sink, and some resorts set bed types at check-in. Check both before you book.",
+  "hero": {
+   "src": "../images/orlando-cabana-bay.webp",
+   "width": 1280,
+   "height": 919,
+   "alt": "Cabana Bay Beach Resort exterior photographed in December 2024.",
+   "caption": "Cabana Bay, a Universal-area resort on this page, December 31, 2024. Photo by Farragutful via",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cabana_Bay_Beach_Resort_01.jpg",
+   "source_label": "Wikimedia Commons",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "license_label": "CC BY-SA 4.0",
+   "note": "Resized and cropped; not a photo of a room."
+  },
+  "related": [
+   [
+    "./orlando-family-hotels.html",
+    "Orlando family suite hotels compared"
+   ],
+   [
+    "../things-to-do/orlando-with-kids.html",
+    "Things to do in Orlando with kids"
+   ]
+  ],
+  "price_receipts": [
+   "dataforseo-g18-orlando-a-2026-11-22.json",
+   "dataforseo-g18-orlando-b-2026-11-22.json",
+   "dataforseo-g18-orlando-c-2026-11-22.json",
+   "dataforseo-orlando-room-setups-prices-a-2026-11-29.json",
+   "dataforseo-orlando-room-setups-prices-b-2026-11-29.json",
+   "dataforseo-orlando-room-setups-prices-c-2026-11-29.json"
+  ]
+ },
+ "read_on": "2026-11-29",
+ "party": {
+  "adults": 2,
+  "child_ages": [
+   5,
+   8
+  ]
+ },
+ "weekend": {
+  "fri": "2027-01-22",
+  "sat": "2027-01-23",
+  "label": "Fri–Sun, Jan 22–24, 2027"
+ },
+ "setups": {
+  "two-bedroom": {
+   "title": "2-bedroom suites and villas",
+   "short": "2 bedrooms"
+  },
+  "kitchen": {
+   "title": "Kitchen or kitchenette",
+   "short": "Kitchen"
+  },
+  "suite": {
+   "title": "Suites with a separate bedroom",
+   "short": "Separate bedroom"
+  },
+  "bunk": {
+   "title": "Bunk beds",
+   "short": "Bunk beds"
+  },
+  "sleeps5": {
+   "title": "Rooms for 5 or more",
+   "short": "Sleeps 5+"
+  },
+  "two-queens": {
+   "title": "Two queen beds",
+   "short": "2 queens"
+  },
+  "breakfast": {
+   "title": "Free breakfast",
+   "short": "Free breakfast"
+  }
+ },
+ "hotels": [
+  {
+   "size": "430 sq ft (hotel)",
+   "door": "\"a sliding privacy partition\" (hotel); no door stated",
+   "bathrooms": "Not stated",
+   "kitchen": "Kitchenette: mini fridge, microwave, small sink (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Pack and plays on request (hotel)",
+   "sleeps": "6 (hotel)",
+   "id": "cabana-bay",
+   "name": "Universal Cabana Bay Beach Resort",
+   "area": "Universal Orlando",
+   "price_title": "Universal's Cabana Bay Beach Resort",
+   "setups": [
+    "kitchen",
+    "sleeps5",
+    "two-queens"
+   ],
+   "room": "Family Suite Interior Entry",
+   "beds": "2 queens and a full-size pull-out sofa",
+   "catch": "The living area is split off by a sliding partition; the page mentions no door. Its price was seen Nov 22, a week before the others.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's Family Suite page",
+    "url": "https://www.loewshotels.com/cabana-bay-hotel/rooms-showcase/family-suites-interior-entry"
+   },
+   "notes": {
+    "kitchen": "Kitchenette: mini fridge, microwave, sink",
+    "sleeps5": "Family Suite sleeps 6 with the sofa",
+    "two-queens": "Family Suite: 2 queens + sofa, 430 sq ft"
+   }
+  },
+  {
+   "size": "440 sq ft (hotel)",
+   "door": "2 bedrooms (hotel); doors not stated",
+   "bathrooms": "\"a bathroom with separate bath and vanity areas\" (hotel)",
+   "kitchen": "Kitchenette: mini fridge, microwave, sink, picnic table (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Pack and plays on request (hotel)",
+   "sleeps": "6 (hotel)",
+   "id": "dockside",
+   "name": "Universal Endless Summer Resort – Dockside Inn and Suites",
+   "area": "Universal Orlando",
+   "price_title": "Universal Endless Summer Resort - Dockside Inn and Suites",
+   "setups": [
+    "two-bedroom",
+    "kitchen",
+    "sleeps5",
+    "two-queens"
+   ],
+   "room": "2-Bedroom Suite",
+   "beds": "3 queens (hotel)",
+   "catch": "Two bedrooms and 3 queens fit in 440 sq ft, and the page describes a single bathroom. The standard 2-queen room is 313 sq ft and sleeps 4 at most.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's 2-Bedroom Suite page",
+    "url": "https://www.loewshotels.com/dockside-inn-and-suites/rooms-showcase/2-bedroom-suite"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's room list",
+    "url": "https://www.loewshotels.com/dockside-inn-and-suites/rooms-showcase"
+   },
+   "notes": {
+    "two-bedroom": "2 bedrooms, 3 queens, 440 sq ft",
+    "kitchen": "Kitchenette: mini fridge, microwave, sink",
+    "sleeps5": "2-Bedroom Suite sleeps 6",
+    "two-queens": "Standard 2 Queen room, 313 sq ft, sleeps 4"
+   }
+  },
+  {
+   "size": "1,131 sq ft minimum (Elite cottage, hotel)",
+   "door": "2 bedrooms (hotel); doors not stated",
+   "bathrooms": "2½ in the Premium cottage (hotel)",
+   "kitchen": "\"full-equipped kitchen\", washer/dryer (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "6 (hotel)",
+   "id": "margaritaville",
+   "name": "Margaritaville Resort Orlando",
+   "area": "Kissimmee, near Disney",
+   "price_title": "Margaritaville Resort Orlando",
+   "setups": [
+    "two-bedroom",
+    "kitchen",
+    "sleeps5"
+   ],
+   "room": "2-Bedroom Cottage",
+   "beds": "\"2 (various types)\"; \"Room/bed type depends on availability at check-in\" (hotel)",
+   "catch": "Bed types are set at check-in, not when you book. Some cottages have a private pool; the cheapest price may not.",
+   "source": {
+    "kind": "official",
+    "label": "Resort's 2-Bedroom Cottage page",
+    "url": "https://www.margaritavilleresorts.com/margaritaville-resort-orlando/stay/rooms/2-bedroom-cottage"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Resort's 2-Bedroom Villa page",
+    "url": "https://www.margaritavilleresorts.com/margaritaville-resort-orlando/stay/villas/2-bedroom-villa"
+   },
+   "notes": {
+    "two-bedroom": "2-bedroom cottage or villa, sleeps 6",
+    "kitchen": "Full kitchen, washer/dryer",
+    "sleeps5": "2-bedroom cottage sleeps 6"
+   }
+  },
+  {
+   "size": "Not stated",
+   "door": "2 bedrooms and \"a separate living area\" (hotel); doors not stated",
+   "bathrooms": "\"bathrooms\", plural (hotel); number not stated",
+   "kitchen": "Full kitchen: refrigerator, stovetop, microwave (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "Not stated",
+   "id": "residence-inn-seaworld",
+   "name": "Residence Inn Orlando at SeaWorld",
+   "area": "Near SeaWorld",
+   "price_title": "Residence Inn by Marriott Orlando at SeaWorld",
+   "setups": [
+    "two-bedroom",
+    "kitchen"
+   ],
+   "room": "Two-bedroom suite",
+   "beds": "Not stated",
+   "catch": "The hotel page gives no beds or guest limit for the 2-bedroom suite. Google priced only Saturday, maybe a smaller room.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.marriott.com/en-us/hotels/mcosw-residence-inn-orlando-at-seaworld/rooms/"
+   },
+   "notes": {
+    "two-bedroom": "2-bedroom suites with a living area",
+    "kitchen": "Full kitchen with stovetop in every suite"
+   }
+  },
+  {
+   "size": "Not stated",
+   "door": "1 bedroom plus a living, dining and kitchen area (hotel); door not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "Full kitchen, full-size fridge and dishwasher (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "5 (hotel: \"5 person max\")",
+   "id": "staybridge-universal",
+   "name": "Staybridge Suites Orlando Universal Blvd",
+   "area": "Universal Blvd, near Universal",
+   "price_title": "Staybridge Suites Orlando Universal Blvd",
+   "setups": [
+    "suite",
+    "kitchen",
+    "sleeps5",
+    "two-queens"
+   ],
+   "room": "2 Queen One Bedroom Suite",
+   "beds": "2 queens; \"Single Sofa Bed\" (hotel)",
+   "catch": "Max 5 guests. Our price search did not match this hotel; check the live rate.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.ihg.com/staybridge/hotels/us/en/orlando/mcoub/hoteldetail/rooms"
+   },
+   "notes": {
+    "suite": "1 bedroom with 2 queens + living area",
+    "kitchen": "Full kitchen with dishwasher",
+    "sleeps5": "One Bedroom Suite sleeps 5",
+    "two-queens": "2 queens in the bedroom"
+   }
+  },
+  {
+   "size": "595 sq ft (hotel)",
+   "door": "2 bedrooms (hotel); doors not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "Kitchenette or full kitchen, depending on the suite (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Crib on request (hotel)",
+   "sleeps": "Not stated",
+   "id": "holiday-inn-suites",
+   "name": "Holiday Inn Resort Orlando Suites – Waterpark",
+   "area": "Near Disney",
+   "price_title": "Holiday Inn Resort Orlando Suites - Waterpark by IHG",
+   "setups": [
+    "two-bedroom",
+    "bunk",
+    "kitchen"
+   ],
+   "room": "Two Bedroom Suite",
+   "beds": "1 queen + 1 bunk bed, 1 king + 1 bunk bed, or 1 queen + 2 single beds (hotel)",
+   "catch": "Three bed layouts share one name; ask which you get. Its price was seen Nov 22, a week before the others.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.ihg.com/holidayinnresorts/hotels/us/en/orlando/disfs/hoteldetail/rooms"
+   },
+   "notes": {
+    "two-bedroom": "2 bedrooms, 595 sq ft; 3-bedroom also listed",
+    "bunk": "Bunk bed in most 2-bedroom layouts",
+    "kitchen": "Kitchenette or full kitchen, by suite"
+   }
+  },
+  {
+   "size": "578 sq ft (hotel)",
+   "door": "Separate living room (hotel); door not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "Full kitchen (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "Not stated",
+   "id": "hyatt-house-universal",
+   "name": "Hyatt House Across from Universal Orlando Resort",
+   "area": "Across from Universal",
+   "price_title": "Hyatt House across from Universal Orlando Resort™",
+   "setups": [
+    "suite",
+    "kitchen",
+    "two-queens",
+    "bunk"
+   ],
+   "room": "One Bedroom Kitchen Suite",
+   "beds": "2 queens and a sofa bed (hotel)",
+   "catch": "The bunk-bed suite is a different room: a king, bunks and a sofa bed in 432 sq ft, no kitchen stated. Guest limits not stated.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.hyatt.com/hyatt-house/en-US/mcoxu-hyatt-house-across-from-universal-orlando-resort/rooms"
+   },
+   "notes": {
+    "suite": "1-bedroom suite: 2 queens + living room",
+    "kitchen": "Full kitchen in the 1-bedroom suite",
+    "two-queens": "2 queens + sofa bed, 578 sq ft",
+    "bunk": "Family Suite: king, bunks, sofa bed, 432 sq ft"
+   }
+  },
+  {
+   "size": "Not stated",
+   "door": "2 bedrooms, separate living and dining areas (hotel); doors not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "Full kitchen, washer/dryer (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "Not stated for this villa (resort: \"sleep up to eight guests\")",
+   "id": "cypress-harbour",
+   "name": "Marriott's Cypress Harbour Villas",
+   "area": "Orlando (exact area not checked)",
+   "price_title": "Marriott's Cypress Harbour Villas",
+   "setups": [
+    "two-bedroom",
+    "kitchen"
+   ],
+   "room": "Two-bedroom villa",
+   "beds": "Not stated",
+   "catch": "The page gives no beds or size for the villa. Google priced only Saturday, maybe a smaller villa.",
+   "source": {
+    "kind": "official",
+    "label": "Resort's rooms page",
+    "url": "https://www.marriott.com/en-us/hotels/mcocy-marriotts-cypress-harbour-villas/rooms/"
+   },
+   "notes": {
+    "two-bedroom": "2-bedroom villa, living and dining areas",
+    "kitchen": "Full kitchen, washer/dryer"
+   }
+  },
+  {
+   "size": "Not stated",
+   "door": "Yes: \"a quiet bedroom separated by a door\" (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "Not stated",
+   "breakfast": "Free hot breakfast, 6–10 am daily (hotel)",
+   "connecting": "Not stated",
+   "crib": "Free Pack 'n Plays; rollaways $15 a day plus tax (hotel)",
+   "sleeps": "Up to 6 in a suite (hotel)",
+   "id": "drury-plaza",
+   "name": "Drury Plaza Hotel Orlando – Disney Springs Area",
+   "area": "Disney Springs area",
+   "price_title": "Drury Plaza Hotel Orlando - Disney Springs Area",
+   "setups": [
+    "suite",
+    "breakfast",
+    "sleeps5",
+    "two-queens"
+   ],
+   "room": "Deluxe two-room suite",
+   "beds": "Bedroom bed not stated; pull-out queen sofa in the living area (hotel)",
+   "catch": "The page does not say which bed is in the suite's bedroom. A standard room tops out at 5.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's page",
+    "url": "https://www.druryhotels.com/locations/orlando-fl/drury-plaza-hotel-orlando"
+   },
+   "notes": {
+    "suite": "Bedroom behind a door + living area",
+    "breakfast": "Free hot breakfast, 6–10 am",
+    "sleeps5": "Suite sleeps up to 6",
+    "two-queens": "Double Queen Room Deluxe, up to 5"
+   }
+  },
+  {
+   "size": "Not stated",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "Not stated",
+   "breakfast": "Free made-to-order breakfast (hotel)",
+   "connecting": "Connecting rooms listed (hotel)",
+   "crib": "Cribs listed (hotel)",
+   "sleeps": "Not stated",
+   "id": "embassy-lbv-south",
+   "name": "Embassy Suites by Hilton Orlando Lake Buena Vista South",
+   "area": "Kissimmee, near Disney",
+   "price_title": "Embassy Suites by Hilton Orlando Lake Buena Vista South",
+   "setups": [
+    "breakfast"
+   ],
+   "room": "Suite (layout not on the page we read)",
+   "beds": "Photo caption: \"two comfortable queen beds\" (hotel)",
+   "catch": "We read only the hotel's home page: no suite layout, size or guest limit.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's home page",
+    "url": "https://www.hilton.com/en/hotels/mcolkes-embassy-suites-orlando-lake-buena-vista-south/"
+   },
+   "notes": {
+    "breakfast": "Made-to-order, free"
+   }
+  },
+  {
+   "size": "Not stated",
+   "door": "1 bedroom (resort); door not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "Full kitchen, washer/dryer in unit (resort)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "4 (resort: \"4 Guest Max\")",
+   "id": "club-wyndham-bonnet-creek",
+   "name": "Club Wyndham Bonnet Creek",
+   "area": "Bonnet Creek, near Disney",
+   "price_title": "Club Wyndham Bonnet Creek",
+   "setups": [
+    "suite",
+    "kitchen"
+   ],
+   "room": "1 Bedroom Deluxe",
+   "beds": "1 king and a double sleeper sofa (resort)",
+   "catch": "Sleeps 4 at most. We did not read 2-bedroom units here, and Google showed no price for our dates.",
+   "source": {
+    "kind": "official",
+    "label": "Resort's official page",
+    "url": "https://clubwyndham.wyndhamdestinations.com/us/en/resorts/wyndham-hotels-resorts/united-states-of-america/florida/orlando/club-wyndham-bonnet-creek"
+   },
+   "notes": {
+    "suite": "1 bedroom with king + sofa bed",
+    "kitchen": "Full kitchen, washer/dryer"
+   }
+  },
+  {
+   "size": "Not stated",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "Mini fridge and coffee maker (hotel); no kitchen stated",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "Not stated",
+   "id": "wyndham-grand-bonnet-creek",
+   "name": "Wyndham Grand Orlando Resort Bonnet Creek",
+   "area": "Bonnet Creek, near Disney",
+   "price_title": "Wyndham Grand Orlando Resort Bonnet Creek",
+   "setups": [
+    "bunk"
+   ],
+   "room": "Family bunk room",
+   "beds": "Bunk beds in some rooms (hotel); other beds not stated",
+   "catch": "Add the resort fee, $42 a day plus tax (hotel). Bunk room names and guest limits are not stated.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.wyndhamhotels.com/wyndham-grand/orlando-florida/wyndham-grand-orlando-resort-bonnet-creek/accommodations"
+   },
+   "notes": {
+    "bunk": "\"family bunk rooms\"; $42/day resort fee"
+   }
+  }
+ ],
+ "sections": {
+  "two-bedroom": {
+   "intro": "Two bedrooms let kids go to bed early while parents stay up, and many come with a kitchen.",
+   "check": "Count the beds, not just the bedrooms: some list a sofa bed as a bed. Ask how many bathrooms."
+  },
+  "kitchen": {
+   "intro": "A kitchen saves on breakfasts and park snacks, and helps with early dinners after a long park day.",
+   "check": "\"Kitchenette\" can mean just a fridge, microwave and sink. Look for a stovetop if you plan to cook."
+  },
+  "suite": {
+   "intro": "A separate bedroom lets kids nap or sleep while parents stay up. Some \"suites\" are one big room.",
+   "check": "Ask whether there is a real door. A partition or curtain blocks less light and noise."
+  },
+  "bunk": {
+   "intro": "Bunk rooms give each child a bed without paying for a second room.",
+   "check": "Ask the age or height limit for the top bunk and whether there is a rail."
+  },
+  "sleeps5": {
+   "intro": "These list 5 or more guests, usually counting a sofa bed.",
+   "check": "Book for everyone, kids included, and ask whether the sofa bed is counted."
+  },
+  "two-queens": {
+   "intro": "Two queens fit two parents and two kids in one room or one bedroom.",
+   "check": "Look for the word \"queen\" on the booking page; a double is narrower."
+  },
+  "breakfast": {
+   "intro": "Free breakfast can save a family of 4 a real amount on park days.",
+   "check": "Check it is included in your rate, and that it opens before you leave for the parks."
+  }
+ }
+}
