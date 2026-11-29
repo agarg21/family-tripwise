@@ -32,12 +32,12 @@ test("a published fresh read shows labelled fields, drops low-confidence ones, a
   const d = drawnRead("okemo", resortData(), "2026-12-19", feed(), now);
   const html = visible(d.card + d.table) + page;
   assert.match(html, /New snow\s+Light/);
-  assert.match(html, /Snow cover\s+Can&#39;t tell|Snow cover\s+Can't tell/, "every grade shows, unknown ones say so");
+  assert.match(html, /Couldn(&#39;|')t tell from the cams: [^<]*snow cover/, "unknown grades are named in one line (persona P1 11-29)");
   assert.doesNotMatch(html, /Snow looks good on cams/, "the grade pills replace the status chip");
   assert.match(html, /What our webcam check shows/);
   assert.match(html, /Is it open today\?/);
   assert.match(html, /Snow stake\s+4\.5 in\./);
-  assert.match(html, /Visibility\s+Can(&#39;|')t tell/, "conf under 0.6 is left out");
+  assert.match(html, /Couldn(&#39;|')t tell from the cams: [^<]*visibility/, "conf under 0.6 is left out");
   assert.match(html, /What our webcam check shows · Sat, Dec 19 at 10:10am ET/);
   assert.match(html, /4 of 4 cams readable this time/);
   assert.doesNotMatch(html, /opening day is/, "opening line drops after the date");
@@ -88,7 +88,7 @@ test("feed words on the D47 never-list never reach the page", () => {
   const card = visible(drawnRead("okemo", resortData(), "2026-12-19", f, now).card);
   assert.doesNotMatch(card, /Groomed|safe|Lifts\s+open|icy|Snow stake/i);
   assert.match(card, /New snow\s+Light/);
-  assert.match(card, /Snow cover\s+Can(&#39;|')t tell/);
+  assert.match(card, /Couldn(&#39;|')t tell from the cams: [^<]*snow cover/);
 });
 
 test("Mount Snow: no opening date claimed, childcare prices dated, five cams named", () => {

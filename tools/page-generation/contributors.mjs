@@ -14,7 +14,7 @@ export const apoorvaReviewer = Object.freeze({
 
 export function contributorCredit() {
   // Owner D63 (11-29): the AI author and the human reviewer by name; the AI disclosure stays in the byline.
-  return `<p class="contributor-credit">By <a href="../${milesContributor.path}">${milesContributor.name}</a> (AI) · reviewed&nbsp;by&nbsp;<a href="../${apoorvaReviewer.path}">Apoorva&nbsp;Garg</a> · <a href="../about.html">How we check</a></p>`;
+  return `<p class="contributor-credit">By <a href="../${milesContributor.path}">${milesContributor.name}</a> (AI) · reviewed&nbsp;by&nbsp;<a href="../${apoorvaReviewer.path}">Apoorva&nbsp;Garg</a> · <a href="../about.html">How&nbsp;we&nbsp;check</a></p>`;
 }
 
 export function milesProfilePage() {

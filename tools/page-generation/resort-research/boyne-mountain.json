@@ -1,96 +1,82 @@
 {
-  "slug": "boyne-mountain",
-  "feed_key": "boyne-mountain",
-  "name": "Boyne Mountain",
-  "feed_cams": [
-    {
-      "name": "Boyne Mountain base village",
-      "role": "base"
-    },
-    {
-      "name": "Boyne Mountain base village",
-      "role": "base"
-    },
-    {
-      "name": "Boyne Mountain summit view",
-      "role": "summit"
-    },
-    {
-      "name": "Boyne Mountain lift line",
-      "role": "trail"
-    },
-    {
-      "name": "Chairlift and groomed slope",
-      "role": "trail"
-    },
-    {
-      "name": "Boyne Mountain base slope",
-      "role": "base"
-    },
-    {
-      "name": "Base plaza lift terminal",
-      "role": "base"
-    }
-  ],
-  "town": "Boyne Falls, Michigan",
-  "state": "MI",
-  "region": "Midwest",
-  "observed_on": "2026-11-29",
-  "links": {
-    "tickets": "https://www.boynemountain.com/lift-tickets",
-    "deals": "https://www.boynemountain.com/deals-overview/cyber-sale",
-    "trail_map": "https://www.boynemountain.com/mountain-maps",
-    "cams": "https://www.boynemountain.com/mountain-report#mountain-webcams"
+ "slug": "boyne-mountain",
+ "feed_key": "boyne-mountain",
+ "name": "Boyne Mountain",
+ "feed_cams": [
+  {
+   "name": "Boyne Mountain base village",
+   "role": "base"
   },
-  "facts": [
-    {
-      "field": "kids_ski_free",
-      "text": "The Cyber Sale page says kids 5 and under sleep and ski or ride free.",
-      "quote": "Kids, 5 and under, sleep and ski/ride FREE",
-      "url": "https://www.boynemountain.com/deals-overview/cyber-sale",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "deal",
-      "text": "Cyber Sale lists discounted day passes at up to $15 off per guest.",
-      "value": "up to $15 off",
-      "price_basis": "Cyber Sale page, per guest, 'up to' discount on day passes; end date not stated",
-      "quote": "Discounted Day Passes - up to $15 off per guest",
-      "url": "https://www.boynemountain.com/deals-overview/cyber-sale",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "deal",
-      "text": "Friends & Family voucher holders can get lift tickets starting at only $49.",
-      "value": "from $49",
-      "price_basis": "Friends & Family voucher holders only, 'starting at' price per ticket; age and dates not stated",
-      "quote": "Redeem Friends & Family vouchers now with lift tickets starting at only $49!",
-      "url": "https://www.boynemountain.com/season-passes",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "season_pass",
-      "text": "The Boyne season pass covers both The Highlands and Boyne Mountain.",
-      "quote": "One pass, and you have the magic ticket to the combined excitement of The Highlands and Boyne Mountain.",
-      "url": "https://www.boynemountain.com/season-passes",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "season_pass",
-      "text": "Boyne's pass page lists an Ikon Add On.",
-      "quote": "Ikon Add On",
-      "url": "https://www.boynemountain.com/season-passes",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "tubing",
-      "text": "Boyne's season pass page lists free tubing as a pass benefit.",
-      "quote": "Free Tubing",
-      "url": "https://www.boynemountain.com/season-passes",
-      "observed_on": "2026-11-29"
-    }
-  ],
-  "blocked": [],
-  "notes": "Lift ticket page text had no usable prices. Cyber Sale page shows no end date; check live before promoting. Terms-of-sale page was read but holds no conditions report.",
-  "publish": true
+  {
+   "name": "Boyne Mountain base village",
+   "role": "base"
+  },
+  {
+   "name": "Boyne Mountain summit view",
+   "role": "summit"
+  },
+  {
+   "name": "Boyne Mountain lift line",
+   "role": "trail"
+  },
+  {
+   "name": "Chairlift and groomed slope",
+   "role": "trail"
+  },
+  {
+   "name": "Boyne Mountain base slope",
+   "role": "base"
+  },
+  {
+   "name": "Base plaza lift terminal",
+   "role": "base"
+  }
+ ],
+ "town": "Boyne Falls, Michigan",
+ "state": "MI",
+ "region": "Midwest",
+ "observed_on": "2026-11-29",
+ "links": {
+  "tickets": "https://www.boynemountain.com/lift-tickets",
+  "deals": "https://www.boynemountain.com/deals-overview/cyber-sale",
+  "trail_map": "https://www.boynemountain.com/mountain-maps",
+  "cams": "https://www.boynemountain.com/mountain-report#mountain-webcams"
+ },
+ "facts": [
+  {
+   "field": "kids_ski_free",
+   "text": "The Cyber Sale page says kids 5 and under sleep and ski or ride free.",
+   "quote": "Kids, 5 and under, sleep and ski/ride FREE",
+   "url": "https://www.boynemountain.com/deals-overview/cyber-sale",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "deal",
+   "text": "Cyber Sale lists discounted day passes at up to $15 off per guest.",
+   "value": "up to $15 off",
+   "price_basis": "Cyber Sale page, per guest, 'up to' discount on day passes; end date not stated",
+   "quote": "Discounted Day Passes - up to $15 off per guest",
+   "url": "https://www.boynemountain.com/deals-overview/cyber-sale",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "deal",
+   "text": "Friends & Family voucher holders can get lift tickets starting at only $49.",
+   "value": "from $49",
+   "price_basis": "Friends & Family voucher holders only, 'starting at' price per ticket; age and dates not stated",
+   "quote": "Redeem Friends & Family vouchers now with lift tickets starting at only $49!",
+   "url": "https://www.boynemountain.com/season-passes",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "season_pass",
+   "text": "The Boyne season pass covers both The Highlands and Boyne Mountain.",
+   "quote": "One pass, and you have the magic ticket to the combined excitement of The Highlands and Boyne Mountain.",
+   "url": "https://www.boynemountain.com/season-passes",
+   "observed_on": "2026-11-29"
+  }
+ ],
+ "blocked": [],
+ "notes": "Lift ticket page text had no usable prices. Cyber Sale page shows no end date; check live before promoting. Terms-of-sale page was read but holds no conditions report.",
+ "publish": true
 }

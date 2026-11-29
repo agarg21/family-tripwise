@@ -33,7 +33,14 @@ const HAND = () => JSON.parse(readFileSync(new URL("./resort-conditions.json", i
 /** Research-only resorts that get a page: not hand-kept, publish not false, a feed key and at least 3 quoted facts (D64 data bar). */
 export function researchOnlySlugs() {
   const hand = HAND();
-  return researchSlugs().filter((s) => { const r = researchFor(s); return !hand[s] && r?.publish !== false && r?.feed_key && (r.facts ?? []).length >= 3; });
+  // Bar (integrity review 11-29 P3): 5+ usable facts, 2+ of them for kids, 1+ on tickets or getting there.
+  const KIDS = ["lesson_ages", "lesson_price", "childcare", "child_ticket_ages", "kids_ski_free", "beginner_area"];
+  const TRIP = ["adult_day_ticket", "child_day_ticket", "season_pass", "deal", "nearest_airport", "drive_estimate", "shuttle", "train", "parking"];
+  return researchSlugs().filter((s) => {
+    const r = researchFor(s);
+    const f = usableFacts(r);
+    return !hand[s] && r?.publish !== false && r?.feed_key && f.length >= 5 && f.filter((x) => KIDS.includes(x.field)).length >= 2 && f.some((x) => TRIP.includes(x.field));
+  });
 }
 const STATE_SHORT = { "New York": "NY" };
 /** [path, label, region] for the site chrome, sorted by region then name. */
@@ -61,9 +68,40 @@ export function validateResearch(rec) {
 }
 
 /** Facts fit to show today: prices older than 30 days drop out; anything without its source is never kept. */
+const MONTH_IX = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
+/** ISO dates a deal line names ("11/30", "Nov 30", "December 7"), in the season that starts in the read's year. */
+export function namedDates(text, read) {
+  const y = Number(read.slice(0, 4)), out = [];
+  const iso = (m, d) => `${m < 7 && Number(read.slice(5, 7)) >= 7 ? y + 1 : y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+  for (const m of String(text).matchAll(/\b(1[0-2]|0?[1-9])\/([0-3]?\d)\b/g)) out.push(iso(Number(m[1]), Number(m[2])));
+  for (const m of String(text).matchAll(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+([0-3]?\d)\b/gi)) out.push(iso(MONTH_IX[m[1].slice(0, 3).toLowerCase()], Number(m[2])));
+  return out;
+}
+/** A deal shows only while a date it names is today or later; a deal with no date shows with "no end date posted". */
+// Integrity review 11-29 (P1): anything dated drops once its last named date passes; a sale with no end date
+// is not shown; an undated temporary price ("until more terrain opens") shows for 7 days after its read.
+const TIMED = /\b(through|thru|until|ends?|ending|valid|book (by|before)|sale|offer|deal|special|week|weekend|only|limited|event|\d+\s*-\s*\d+)\b/i;
+function dealLive(f, today) {
+  const both = `${f.text} ${f.quote}`;
+  const d = namedDates(both, f.observed_on);
+  if (d.length && TIMED.test(both)) return d.some((x) => x >= today);
+  if (/\b(sale|black friday|cyber|limited[- ]time|flash)\b/i.test(both)) return false;
+  if (/\buntil\b|early[- ]season|this (week|weekend)\b/i.test(both)) return ageDays(f.observed_on, today) <= 7;
+  return true;
+}
+/** Every number in the parent-facing text must be in the quote, whole (integrity review 11-29 P2: 95 facts said more). */
+export function numbersBacked(f) {
+  const nums = (x) => String(x ?? "").replace(/(\d),(\d{3})/g, "$1$2").match(/\d+(?:\.\d+)?/g) ?? [];
+  const q = new Set(nums(f.quote));
+  return nums(f.text).every((n) => q.has(n));
+}
+// A bare menu label ("Free Tubing", "Ikon Add On") is page chrome, not a fact.
+const substantive = (f) => String(f.quote).trim().split(/\s+/).length >= 3 || /\d/.test(f.quote);
+export const usableFacts = (rec) => (rec?.facts ?? []).filter((f) => f.text && f.url && f.quote && numbersBacked(f) && substantive(f));
 export function shownFacts(rec, today) {
   // A fact read after "today" (a test or replay date) is not shown either.
-  return (rec?.facts ?? []).filter((f) => f.text && f.url && f.quote && ageDays(f.observed_on, today) >= 0 && !(hasPrice(f.text) && ageDays(f.observed_on, today) > MAX_PRICE_AGE_DAYS));
+  return usableFacts(rec).filter((f) => ageDays(f.observed_on, today) >= 0 && !(hasPrice(f.text) && ageDays(f.observed_on, today) > MAX_PRICE_AGE_DAYS) && dealLive(f, today))
+    .map((f) => (f.field === "deal" && !namedDates(`${f.text} ${f.quote}`, f.observed_on).length ? { ...f, text: `${f.text.replace(/\.$/, "")} (no end date posted).` } : f));
 }
 const pick = (facts, field) => facts.filter((f) => f.field === field);
 const dollars = (s) => { const m = String(s ?? "").match(/\$(\d[\d,]*(?:\.\d+)?)/); return m ? Number(m[1].replaceAll(",", "")) : null; };
@@ -87,14 +125,19 @@ export function costCard(rec, facts) {
   const tix = rec.links?.tickets;
   const check = tix ? ` <a href="${e(tix)}">${poss(name)} ticket page</a>` : ` ${poss(name)} ticket page`;
   if (!fc.ok) {
-    const one = fc.a ?? fc.c;
-    const known = one ? ` ${e(one.text)} (${srcLink(one)}).` : "";
-    return `<div class="spend-save spend-save-missing" role="group" aria-label="Lift tickets for a family of 4"><p class="ss-title">Lift tickets for 2 adults + 2 kids, one day</p><p class="ss-lead">No family total yet</p><p>${poss(name)} prices change by date or weren't both listed.${known} Check${check} for your dates.</p></div>`;
+    // What was read, even without a family total (persona P1 11-29): up to two dated prices.
+    const known = [fc.a, fc.c, ...pick(facts, "lesson_price"), ...pick(facts, "childcare").filter((f) => hasPrice(f.text))].filter(Boolean).slice(0, 2);
+    return `<div class="spend-save spend-save-missing" role="group" aria-label="Lift tickets for a family of 4"><p class="ss-title">Lift tickets for 2 adults + 2 kids, one day</p><p class="ss-lead">No family total yet</p>${known.length ? `<ul class="ski-cost-known">${known.map((f) => `<li>${e(f.text)} <small>${srcLink(f)}</small></li>`).join("")}</ul>` : ""}<p>${poss(name)} day prices change by date or weren't both listed. Check${check} for your dates.</p></div>`;
   }
   const n = (x) => `$${x.toLocaleString("en-US")}`;
-  return `<div class="spend-save" role="group" aria-label="Lift tickets for a family of 4"><p class="ss-title">Lift tickets for 2 adults + 2 kids, one day (estimate)</p>
-          <div class="ss-row"><div><p>Adult</p><p><strong>${fc.from ? "from " : ""}${n(fc.A)}</strong></p></div><div><p>Child</p><p><strong>${fc.from ? "from " : ""}${n(fc.C)}</strong></p></div><div><p>Family of 4</p><p><strong>≈ ${fc.from ? "from " : ""}${n(fc.total)}</strong></p></div></div>
-          <p class="holiday-note">${e(fc.a.price_basis)}${fc.c.price_basis !== fc.a.price_basis ? `; child: ${e(fc.c.price_basis)}` : ""}. Our sum of ${poss(name)} listed prices, read ${e(short(fc.a.observed_on))}; check${check} for your dates.</p></div>`;
+  const from = fc.from ? "from " : "";
+  const ages = String(`${fc.c.text} ${fc.c.price_basis}`).match(/\(?(?:ages?\s*)?(\d{1,2}\s*[-–]\s*\d{1,2})\)?/i)?.[1]?.replace(/\s*[-–]\s*/, "–");
+  const free = pick(facts, "kids_ski_free")[0];
+  return `<div class="spend-save ski-cost" role="group" aria-label="Lift tickets for a family of 4"><p class="ss-title">Lift tickets for 2 adults + 2 kids${ages ? ` aged ${e(ages)}` : ""}, one day (estimate)</p>
+          <p class="ski-cost-total"><strong>≈ ${from}${n(fc.total)}</strong></p>
+          <p>Adult ${from}<strong>${n(fc.A)}</strong> · Child ${from}<strong>${n(fc.C)}</strong>. Our sum of ${poss(name)} listed prices, read ${e(short(fc.a.observed_on))}; check${check} for your dates.</p>
+          ${free ? `<p class="holiday-note">Younger kids: ${e(free.text)}</p>` : ""}
+          <details class="review-more"><summary>Price basis</summary><p>Adult: ${e(fc.a.price_basis)}.</p><p>Child: ${e(fc.c.price_basis)}.</p></details></div>`;
 }
 
 const KIDS_ROWS = [
@@ -104,8 +147,12 @@ const KIDS_ROWS = [
 const DEAL_ROWS = [["deal", "Deal"], ["season_pass", "Passes"]];
 const TRAVEL_ROWS = [["drive_estimate", "Drive"], ["nearest_airport", "Fly"], ["train", "Train"], ["shuttle", "Shuttle"], ["parking", "Parking"]];
 
+// One card per topic (persona P3 11-29: two "Lessons" cards); each fact keeps its own source and read date.
 function rows(facts, spec) {
-  return spec.flatMap(([field, label]) => pick(facts, field).slice(0, 2).map((f) => `<div><dt>${e(label)}</dt><dd>${e(f.text)} <small>${srcLink(f)}</small></dd></div>`)).join("\n          ");
+  return spec.map(([field, label]) => {
+    const list = pick(facts, field).slice(0, 3);
+    return list.length ? `<div><dt>${e(label)}</dt><dd>${list.map((f) => `<span class="ski-fact">${e(f.text)} <small>${srcLink(f)}</small></span>`).join("")}</dd></div>` : "";
+  }).filter(Boolean).join("\n          ");
 }
 export function kidsFacts(facts) { return rows(facts, KIDS_ROWS); }
 export function dealFacts(facts) { return rows(facts, DEAL_ROWS); }
@@ -117,8 +164,17 @@ const GATEWAYS = {
   Midwest: ["Chicago", "Minneapolis"], Rockies: ["Denver", "Salt Lake City"], Southwest: ["Albuquerque", "Phoenix"],
   "West Coast": ["San Francisco", "Los Angeles"], "Pacific Northwest": ["Seattle", "Portland"], Alaska: ["Anchorage"],
 };
+const STATE_GATEWAYS = {
+  Vermont: ["New York City", "Boston"], "New Hampshire": ["Boston", "New York City"], Maine: ["Boston", "Portland, Maine"], "New York": ["New York City", "Buffalo"],
+  Pennsylvania: ["Philadelphia", "Pittsburgh", "New York City"], Maryland: ["Washington, DC", "Baltimore"], Virginia: ["Washington, DC", "Richmond"], "West Virginia": ["Washington, DC", "Pittsburgh"],
+  "North Carolina": ["Charlotte", "Raleigh"], Michigan: ["Detroit", "Grand Rapids"], Ohio: ["Cleveland", "Columbus"], Minnesota: ["Minneapolis"], Wisconsin: ["Milwaukee", "Chicago"],
+  "South Dakota": ["Rapid City", "Denver"], Colorado: ["Denver"], Utah: ["Salt Lake City"], Wyoming: ["Jackson", "Salt Lake City"], Idaho: ["Boise", "Spokane"], Montana: ["Bozeman", "Missoula"],
+  "New Mexico": ["Albuquerque", "Santa Fe"], Arizona: ["Phoenix"], Nevada: ["Reno", "Las Vegas"], California: ["San Francisco", "Los Angeles", "Sacramento"], Oregon: ["Portland, Oregon"],
+  Washington: ["Seattle", "Spokane"], Alaska: ["Anchorage"],
+};
 export function gatewayLinks(rec) {
-  const g = GATEWAYS[rec.region] ?? ["New York City"];
+  const st = String(rec.town ?? "").split(",").pop().trim();
+  const g = STATE_GATEWAYS[st] ?? GATEWAYS[rec.region] ?? ["New York City"];
   const dest = encodeURIComponent(`${rec.name}, ${rec.town}`);
   return g.map((city) => `<a href="https://www.google.com/maps/dir/?api=1&amp;origin=${encodeURIComponent(city)}&amp;destination=${dest}">From ${e(city)}</a>`).join(" · ");
 }
@@ -127,5 +183,5 @@ export function gatewayLinks(rec) {
 export function quickLinks(rec, camPage, statusPage) {
   const l = rec?.links ?? {};
   const items = [[camPage || l.cams, "Live cams"], [statusPage || l.report, "Snow report"], [l.trail_map, "Trail map"], [l.tickets, "Lift tickets"]].filter(([u]) => u);
-  return items.length ? `<nav class="ski-links" aria-label="${e(rec.name)} official pages">${items.map(([u, t], i) => `<a class="button ${i === 0 ? "primary" : "secondary"}" href="${e(u)}">${e(t)}</a>`).join("")}</nav>` : "";
+  return items.length ? `<nav class="ski-links${items.length % 2 ? " ski-links-odd" : ""}" aria-label="${e(rec.name)} official pages">${items.map(([u, t], i) => `<a class="button secondary" href="${e(u)}">${e(t)}</a>`).join("")}</nav>` : "";
 }

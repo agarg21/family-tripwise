@@ -1,99 +1,85 @@
 {
-  "slug": "attitash",
-  "feed_key": "attitash",
-  "name": "Attitash",
-  "feed_cams": [
-    {
-      "name": "Attitash lift base area",
-      "role": "base"
-    },
-    {
-      "name": "Attitash base deck",
-      "role": "base"
-    },
-    {
-      "name": "Attitash Snow Stake",
-      "role": "stake"
-    }
-  ],
-  "town": "Bartlett, New Hampshire",
-  "state": "NH",
-  "region": "Northeast",
-  "observed_on": "2026-11-29",
-  "links": {
-    "report": "https://www.attitash.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-    "tickets": "https://www.attitash.com/plan-your-trip/lift-access/tickets.aspx",
-    "lessons": "https://www.attitash.com/plan-your-trip/ski-and-ride-lessons.aspx",
-    "getting_here": "https://www.attitash.com/explore-the-resort/about-the-resort/getting-here.aspx",
-    "trail_map": "https://www.attitash.com/the-mountain/about-the-mountain/trail-map.aspx",
-    "cams": "https://www.attitash.com/the-mountain/mountain-conditions/mountain-cams.aspx"
+ "slug": "attitash",
+ "feed_key": "attitash",
+ "name": "Attitash",
+ "feed_cams": [
+  {
+   "name": "Attitash lift base area",
+   "role": "base"
   },
-  "facts": [
-    {
-      "field": "child_ticket_ages",
-      "text": "Ticket age groups are Adult 18-64, Child 7-17, Senior 65+, and a separate Child 3-6 group.",
-      "quote": "Child (Ages 7 - 17)",
-      "url": "https://www.attitash.com/",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "lesson_ages",
-      "text": "Child group lessons are offered for ages 3-6 and ages 7-14.",
-      "quote": "Child (Ages 3 - 6)",
-      "url": "https://www.attitash.com/plan-your-trip/ski-and-ride-lessons.aspx",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "season_pass",
-      "text": "Epic Pass holders get 20% off food, lodging, group lessons and more at Attitash.",
-      "quote": "As an Epic Pass holder, you get benefits like 20% off food, lodging, group lessons and more.",
-      "url": "https://www.attitash.com/",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "childcare",
-      "text": "All children must be potty trained to join Ski & Ride School lessons.",
-      "quote": "Yes, all children are required to be potty trained to participate in Ski and Ride School lessons.",
-      "url": "https://www.attitash.com/plan-your-trip/ski-and-ride-lessons.aspx",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "parking",
-      "text": "Attitash has free parking at both the Attitash and Bear Peak base areas.",
-      "quote": "Attitash offers free parking at both the Attitash and Bear Peak base areas",
-      "url": "https://www.attitash.com/explore-the-resort/about-the-resort/getting-here.aspx",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "shuttle",
-      "text": "A free in-resort shuttle runs between parking lots and base areas every 5-10 minutes.",
-      "quote": "Attitash offers a free, in-resort shuttle between parking lots and mountain base areas throughout the day. You can expect this shuttle every 5-10 minutes.",
-      "url": "https://www.attitash.com/explore-the-resort/about-the-resort/getting-here.aspx",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "nearest_airport",
-      "text": "Resort lists Manchester Regional Airport, Burlington International and Boston-Logan as airports.",
-      "quote": "Manchester Regional Airport, NH",
-      "url": "https://www.attitash.com/explore-the-resort/about-the-resort/getting-here.aspx",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "drive_estimate",
-      "text": "The resort lists New York, NY as 325 miles away and Boston as 130 miles.",
-      "quote": "New York, NY | 325 miles",
-      "url": "https://www.attitash.com/explore-the-resort/about-the-resort/getting-here.aspx",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "beginner_area",
-      "text": "New this winter: Grandma's Glade, a beginner-friendly glade between Far Out and Inside Out.",
-      "quote": "Introducing Grandma's Glade, a beginner-friendly glade located between Far Out and Inside Out.",
-      "url": "https://www.attitash.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-      "observed_on": "2026-11-29"
-    }
-  ],
-  "blocked": [],
-  "notes": "Ticket prices not shown in fetched text (tickets page blocked by robots).",
-  "publish": true
+  {
+   "name": "Attitash base deck",
+   "role": "base"
+  },
+  {
+   "name": "Attitash Snow Stake",
+   "role": "stake"
+  }
+ ],
+ "town": "Bartlett, New Hampshire",
+ "state": "NH",
+ "region": "Northeast",
+ "observed_on": "2026-11-29",
+ "links": {
+  "report": "https://www.attitash.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+  "tickets": "https://www.attitash.com/plan-your-trip/lift-access/tickets.aspx",
+  "lessons": "https://www.attitash.com/plan-your-trip/ski-and-ride-lessons.aspx",
+  "getting_here": "https://www.attitash.com/explore-the-resort/about-the-resort/getting-here.aspx",
+  "trail_map": "https://www.attitash.com/the-mountain/about-the-mountain/trail-map.aspx",
+  "cams": "https://www.attitash.com/the-mountain/mountain-conditions/mountain-cams.aspx"
+ },
+ "facts": [
+  {
+   "field": "child_ticket_ages",
+   "text": "Ticket age groups are Adult 18-64, Child 7-17, Senior 65+, and a separate Child 3-6 group.",
+   "quote": "Child (Ages 7 - 17)",
+   "url": "https://www.attitash.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_ages",
+   "text": "Child group lessons are offered for ages 3-6 and ages 7-14.",
+   "quote": "Child (Ages 3 - 6)",
+   "url": "https://www.attitash.com/plan-your-trip/ski-and-ride-lessons.aspx",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "season_pass",
+   "text": "Epic Pass holders get 20% off food, lodging, group lessons and more at Attitash.",
+   "quote": "As an Epic Pass holder, you get benefits like 20% off food, lodging, group lessons and more.",
+   "url": "https://www.attitash.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "parking",
+   "text": "Attitash has free parking at both the Attitash and Bear Peak base areas.",
+   "quote": "Attitash offers free parking at both the Attitash and Bear Peak base areas",
+   "url": "https://www.attitash.com/explore-the-resort/about-the-resort/getting-here.aspx",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "shuttle",
+   "text": "A free in-resort shuttle runs between parking lots and base areas every 5-10 minutes.",
+   "quote": "Attitash offers a free, in-resort shuttle between parking lots and mountain base areas throughout the day. You can expect this shuttle every 5-10 minutes.",
+   "url": "https://www.attitash.com/explore-the-resort/about-the-resort/getting-here.aspx",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "nearest_airport",
+   "text": "Resort lists Manchester Regional Airport, Burlington International and Boston-Logan as airports.",
+   "quote": "Manchester Regional Airport, NH",
+   "url": "https://www.attitash.com/explore-the-resort/about-the-resort/getting-here.aspx",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "drive_estimate",
+   "text": "The resort lists New York, NY as 325 miles away and Boston as 130 miles.",
+   "quote": "New York, NY | 325 miles",
+   "url": "https://www.attitash.com/explore-the-resort/about-the-resort/getting-here.aspx",
+   "observed_on": "2026-11-29"
+  }
+ ],
+ "blocked": [],
+ "notes": "Ticket prices not shown in fetched text (tickets page blocked by robots).",
+ "publish": true
 }

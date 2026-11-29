@@ -95,7 +95,8 @@
   const [hh, mm] = new Date(live.read_at).toLocaleTimeString("en-GB", { timeZone: r.tz ?? "America/New_York", hour: "2-digit", minute: "2-digit", hour12: false }).split(":").map(Number);
   const mins = (hh % 24) * 60 + mm;
   if (mins < 9 * 60 + 30 || mins > 15 * 60 + 30) return null;
-  const near = (got, known) => Array.isArray(got) && typeof known === "number" && Math.abs(got[1] - known) <= known * 0.2;
+  // A research-only resort has no known totals yet (D64): its count shows when the page's own total is 2 or more.
+  const near = (got, known) => Array.isArray(got) && (typeof known === "number" ? Math.abs(got[1] - known) <= known * 0.2 : r.research_only === true && got[1] >= 2 && got[0] <= got[1]);
   const lifts = near(live.lifts, r.lifts_total) ? live.lifts : null;
   const trails = near(live.trails, r.trails_total) ? live.trails : null;
   if (!lifts && !trails) return null;
@@ -191,8 +192,11 @@
   // Fixed grade pills (owner 11-25); the overall chip only when no grade could be read, or for an older read.
   const grades = read.grades ?? [];
   const known = grades.some((g) => g.value);
-  const pills = known ? `<ul class="cam-grades">${read.stake ? `<li><span>Snow stake</span> <strong>${e(read.stake.replace(/^Snow stake: /, ""))}</strong></li>` : ""}${grades.map((g) => `<li class="cam-grade-${e(g.tone)}"><span>${e(g.label)}</span> <strong>${e(g.value ?? "Can't tell")}</strong></li>`).join("")}</ul>
-        ` : "";
+  // Only what the cams showed gets a pill; the rest is one quiet line (persona P1 11-29: five "Can't tell" cards).
+  const unknown = grades.filter((g) => !g.value).map((g) => g.label.toLowerCase());
+  const pills = known ? `<ul class="cam-grades">${read.stake ? `<li><span>Snow stake</span> <strong>${e(read.stake.replace(/^Snow stake: /, ""))}</strong></li>` : ""}${grades.filter((g) => g.value).map((g) => `<li class="cam-grade-${e(g.tone)}"><span>${e(g.label)}</span> <strong>${e(g.value)}</strong></li>`).join("")}</ul>
+        ${unknown.length ? `<p class="holiday-note">Couldn't tell from the cams: ${e(unknown.join(", "))}.</p>
+        ` : ""}` : "";
   return `<section id="ski-answer" class="container answer-box cam-read" aria-label="Cam read now">
         ${statusBlock}
         <p class="cam-read-label">What our webcam check shows · ${e(when)}${stale ? " (older read)" : ""}</p>
