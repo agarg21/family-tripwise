@@ -184,20 +184,21 @@
     },
     {
       "operator": "Carnival Cruise Line, cruises",
-      "deadline": "book Nov 17 to 26",
+      "deadline": "book Nov 27 to Dec 7, 2026",
       "kind": "Cruise sale",
-      "text": "3rd and 4th guests in your cabin pay $0 cruise fare on select cruises sailing through May 2027; ports not listed. Book Nov 17 to 26. Taxes, fees and deposits are charged for all 4; no age limit is stated. Onboard credit up to $125 a cabin on 3- to 5-day cruises, $250 on 6+ days. No fares shown, so we can't total it.",
+      "text": "Black Friday sale: 3rd and 4th guests in your cabin pay $0 cruise fare on select Early Saver sailings through April 2029. No fares shown, so we can't total it. Also instant savings of $12.50 a person (up to $25 a cabin) on 2- to 5-day cruises, $25 (up to $50 a cabin) on 6+ days. Taxes, fees and deposits are charged for all 4; no age limit is stated. Deposit $25 a person on most 2- to 9-day cruises (more on some ships and longer trips), not refundable. Ask for a quote for 2 adults + 2 kids in one cabin, with taxes, fees and port charges for all 4.",
       "lines": [
-        "3rd and 4th guests in your cabin pay $0 cruise fare on select cruises.",
-        "Eligible sailings through May 2027; ports not listed.",
+        "Black Friday sale: 3rd and 4th guests in your cabin pay $0 cruise fare on select Early Saver sailings through April 2029.",
+        "No fares shown, so we can't total it.",
+        "Also instant savings of $12.50 a person (up to $25 a cabin) on 2- to 5-day cruises, $25 (up to $50 a cabin) on 6+ days.",
         "Taxes, fees and deposits are charged for all 4. No age limit is stated.",
-        "Onboard credit up to $125 a cabin on 3- to 5-day cruises, $250 on 6+ days.",
-        "No fares shown, so we can't total it."
+        "Deposit $25 a person on most 2- to 9-day cruises (more on some ships and longer trips), not refundable.",
+        "Ask for a quote for 2 adults + 2 kids in one cabin, with taxes, fees and port charges for all 4."
       ],
       "source_label": "Carnival specials terms",
       "url": "https://www.carnival.com/legal/specials-terms-conditions",
-      "observed_on": "2026-11-20",
-      "list_until": "2026-11-26"
+      "observed_on": "2026-11-29",
+      "list_until": "2026-12-07"
     },
     {
       "operator": "Norwegian Cruise Line, cruises",
