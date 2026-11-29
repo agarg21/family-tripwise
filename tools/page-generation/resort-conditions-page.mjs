@@ -176,12 +176,15 @@ export function forecastHtml(f, r, now = new Date()) {
   const mins = (now.getTime() - at) / 60000;
   if (mins < -5 || mins > FORECAST_HIDE_MIN) return "";
   const amt = (x) => (x < 0.5 ? "under 1 in." : `about ${Math.round(x)} in.`);
-  const what = n72 < 0.05 ? "No snow in the forecast for the next 3 days"
-    : n24 < 0.05 ? `No snow in the next 24 hours; ${amt(n72)} over the next 3 days`
+  const pc = f.precip_chance_next24_pct;
+  const wet = typeof pc === "number" && Number.isFinite(pc) && pc >= 50 && pc <= 100;
+  // Owner 11-29: "no snow" with a high precipitation chance read as "bare mountain"; say the wet part too.
+  const what = n72 < 0.05 ? (wet ? `No new snow in the forecast for the next 3 days, but a ${Math.round(pc)}% chance of rain or a mix in the next 24 hours` : "No new snow in the forecast for the next 3 days")
+    : n24 < 0.05 ? `No new snow in the next 24 hours${wet ? ` (a ${Math.round(pc)}% chance of rain or a mix)` : ""}; ${amt(n72)} over the next 3 days`
       : `${amt(n24).replace(/^./, (c) => c.toUpperCase())} in the next 24 hours, ${amt(n72)} over the next 3 days`;
   const day = localDay(f.fetched_at, r) === localDay(now.toISOString(), r) ? "" : ` ${short(localDay(f.fetched_at, r))}`;
   return `<p class="cam-read-label">Snow forecast · National Weather Service</p>
-        <p class="cam-forecast"><strong>${e(what)}.</strong> <a href="${e(f.source_url)}">NWS forecast</a> for ${poss(r.name)} map point, updated ${e(localTime(f.fetched_at, r))} ${zoneLabel(r)}${e(day)}. A forecast, not measured snow; the base and summit can differ.</p>
+        <p class="cam-forecast"><strong>${e(what)}.</strong> <a href="${e(f.source_url)}">NWS forecast</a> for ${poss(r.name)} map point, updated ${e(localTime(f.fetched_at, r))} ${zoneLabel(r)}${e(day)}. A forecast of new snow, not snow already on the ground; the base and summit can differ.</p>
         `;
 }
 
@@ -258,6 +261,10 @@ function resortStatus(r, today) {
 function readCard(r, read, today, fc = "") {
   const camLink = `<a class="button primary" href="${e(r.cam_page)}">Watch ${poss(r.name)} own cams</a>`;
   const st = resortStatus(r, today);
+  // Before opening day, cams often show snow-gun snow while our grade says thin and the forecast says none (owner 11-29).
+  const preOpen = (r.status_not_open === true || (r.opening?.date && today < r.opening.date)) && !/^[1-9]\d*( of \d+)? lifts? open/.test(st?.chip ?? "");
+  fc = `${preOpen ? `<p class="holiday-note">${e(r.name)} isn't open yet, so snow on its cams may come from its snow guns rather than snowfall.</p>
+        ` : ""}${fc}`;
   // The status line always reaches the resort's live lift report (persona P2, repeat): link the page the note
   // already names, or add one short link when it names none.
   const named = /(lift and terrain status page|terrain and lift status page|status page|mountain report|trail report|conditions page|snow report)/i;

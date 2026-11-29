@@ -852,9 +852,11 @@ test("NWS snow forecast (D61): drawn only while 12 hours old or less, labelled a
     source: "US National Weather Service forecast", source_url: "https://forecast.weather.gov/MapClick.php?lat=43.4&lon=-72.7", basis: "forecast for the resort's map point", ...over });
   const r = { name: "Okemo" };
   const txt = (h) => visible(h).replace(/\s+/g, " ");
-  assert.match(txt(forecastHtml(fc(), r, now)), /About 2 in\. in the next 24 hours, about 5 in\. over the next 3 days\. NWS forecast for Okemo's map point, updated 8:18am ET\. A forecast, not measured snow/);
-  assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0 }), r, now)), /No snow in the forecast for the next 3 days\./);
-  assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0.3 }), r, now)), /No snow in the next 24 hours; under 1 in\. over the next 3 days/);
+  assert.match(txt(forecastHtml(fc(), r, now)), /About 2 in\. in the next 24 hours, about 5 in\. over the next 3 days\. NWS forecast for Okemo's map point, updated 8:18am ET\. A forecast of new snow, not snow already on the ground/);
+  assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0, precip_chance_next24_pct: 10 }), r, now)), /No new snow in the forecast for the next 3 days\./);
+  assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0, precip_chance_next24_pct: 81 }), r, now)), /No new snow in the forecast for the next 3 days, but a 81% chance of rain or a mix in the next 24 hours\./);
+  assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0.3 }), r, now)), /No new snow in the next 24 hours \(a 96% chance of rain or a mix\); under 1 in\./);
+  assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0.3, precip_chance_next24_pct: 10 }), r, now)), /No new snow in the next 24 hours; under 1 in\. over the next 3 days/);
   assert.equal(forecastHtml(fc({ fetched_at: "2026-12-19T03:30:00Z" }), r, now), "", "over 12 hours old: hidden");
   assert.equal(forecastHtml(fc({ source_url: "https://example.com/" }), r, now), "", "NWS links only");
   assert.equal(forecastHtml(fc({ snow_next24_in: "2" }), r, now), "");
@@ -881,4 +883,12 @@ test("NWS snow forecast (D61): drawn only while 12 hours old or less, labelled a
   assert.equal(run(page, now), drawnRead("okemo", resortData(), "2026-12-19", unpublished, now).card);
   assert.doesNotMatch(run(page, new Date("2026-12-20T02:00:00Z")), /Snow forecast/, "older than 12 hours on the visitor's clock: gone");
   assert.equal(run(resortPage("okemo", resortData(), "2026-12-19", feed({ publish: false }), now), now), "unchanged", "no read and no forecast: nothing to redraw");
+});
+
+test("before opening, the cam card says snow may be from snow guns (owner 11-29)", async () => {
+  const { resortPage, resortData } = await import("./page-generation/resort-conditions-page.mjs");
+  const data = resortData();
+  const pre = Object.keys(data.resorts ?? data).find((k) => (data.resorts ?? data)[k].status_not_open === true);
+  if (pre) assert.match(resortPage(pre, data, "2026-11-29"), /open yet, so snow on its cams may come from its snow guns/);
+  assert.doesNotMatch(resortPage("vail", data, "2026-11-29"), /snow guns rather than snowfall/);
 });
