@@ -11,11 +11,11 @@ NYC hotels test (title/H1 to query wording + licence-safe photos; NYC only, Chic
 
 ## R1 Review backlog (D44, docs/plan/review-backlog-2026-11.md)
 open · M/step · owner: D44/D46 · gate: none
-Steps 1-6, 8, #12 done (ops/runs; 6: re-render with each G18 holiday refresh; 8: tools/indexability-check.mjs, approvals in tools/indexability-approved.json) · 7 venue family-of-4 costs: most JS-only/blocked (docs/research/holiday-venue-costs-2026-11-13.md); Stone Zoo, Jingle Jets, Boston Pops still unpriced (Pops 11-25; Dec 2) · #11 brand pages: 5 done; Great Wolf gated (no observed family-of-4 price); deck: 5 cards/weekday. D53 (after G16): A) one 'what's on now' line on each ended deal page (brand page, else /deals/); B) recurring-deal pages Royal Caribbean, Norwegian, MSC, Great Wolf, ended one-offs fold in (canonical, sitemap); C) re-read July dates on the 8 #12 pages, LV first.
+Steps 1-6, 8, #12 done (ops/runs; 6: re-render with each G18 holiday refresh) · 7 venue family-of-4 costs: most JS-only/blocked (docs/research/holiday-venue-costs-2026-11-13.md); Stone Zoo, Jingle Jets, Boston Pops still unpriced (Pops 11-25; Dec 2) · #11 brand pages: 5 done; Great Wolf gated (no observed family-of-4 price); deck: 5 cards/weekday. D53 (after G16): A) one 'what's on now' line on each ended deal page (brand page, else /deals/); B) recurring-deal pages Royal Caribbean, Norwegian, MSC, Great Wolf, ended one-offs fold in (canonical, sitemap); C) re-read July dates on the 8 #12 pages, LV first.
 
 ## G19 Resort conditions pages (D47/D48, 11-14: fast)
 open · M · owner: D47/D48 · gate: none
-D61 forecast live 0bc91e1c (JS-only, hides after 12 h; shows once the feed sends `forecast`; P3s: label top margin, weekday on 'updated', 'map point' wording). D55/D57: code reads each status_page daily (resort-status.json); never re-read by hand. First run each ET day: from that file + hours/opening pages, update status_* for resorts not open yet; drop a resort once open. docs/plan/resort-conditions-pages.md. Live: 12 East + 12 West; Holiday Valley (woods hero; swap if a slope photo appears). P2s: dedupe sources; status card cost line (cam times + status link done 27215b93). Schweitzer held (no winter photo). cost_cue live on 5 resorts; Jackson Hole waits for a youth ticket $. GSC stale alarm done (owner session 11-26, ops-headroom.mjs). status_chip (neutral, "Opening moved/delayed/postponed" only) live 2aaf4b81. P3: Jackson Hole first-screen family-of-4 cost (needs youth $); webcam "checked" vs "read" wording; plan line home/childcare/getting-here undated keys, plainer "unless dated"; next P3s: Vail new snow/guns 'Can't tell' 5/5 days (Muse 11-27 Q5: cam angle vs read); NY vs states, region field; rest in ops/runs.
+D61 forecast live 0bc91e1c (JS-only, hides after 12 h; shows once the feed sends `forecast`). D55/D57: code reads each status_page daily (resort-status.json); never re-read by hand. First run each ET day: from that file + hours/opening pages, update status_* for resorts not open yet; drop a resort once open. docs/plan/resort-conditions-pages.md. Live: 12 East + 12 West; Holiday Valley (woods hero; swap if a slope photo appears). P2s: dedupe sources; status card cost line. Schweitzer held (no winter photo). cost_cue live on 5 resorts; Jackson Hole waits for a youth ticket $. status_chip (neutral, "Opening moved/delayed/postponed" only) live 2aaf4b81. P3: Jackson Hole first-screen family-of-4 cost (needs youth $); next: Vail new snow/guns 'Can't tell' 5/5 days (Muse 11-27 Q5: cam angle vs read); other P3s in ops/runs.
 
 ## G20 Room-setup pages by city (owner D60, 11-28)
 open · L (M per city) · owner: D60 Approved · gate: D8 budget
@@ -52,7 +52,7 @@ v3 (AGENTS.md Content Standard): spend-vs-save card at the top of every deal pag
 
 ## G12 Trip-cost data for the glance test
 open · M · owner: D20 Approved · gate: none for hotels (DataForSEO); flights need the SERPAPI_API_KEY secret (owner T3)
-Steps 1-4 done (LEGOLAND FL); Great Wolf/Atlantis no Google prices; flights need SERPAPI_API_KEY.
+Steps 1-4 done (LEGOLAND FL); Great Wolf/Atlantis no Google prices.
 
 ## G08 Post through Zernio
 open · S · owner: D14 Approved · gate: none
@@ -65,7 +65,7 @@ Fast lane: `node tools/social-queue.mjs <today> --fast <check-id>` puts a deal o
 ## G05 Daily fresh sweep (recurring; keep this item open)
 open · S per day · owner: D10/D11/D12 Approved · gate: none (G01 done)
 First run after 06:00 ET each day: run `node tools/this-week.mjs` and commit if site/this-week changed; check the recurring sources (official pages first; news/deal sites as leads only), add newly verified items, remove expired ones, edit tools/page-generation/fresh-items.json (research: docs/research/this-week-items-*.md), refresh /this-week/ and /deals/ (tools/page-generation/deal-checks.json; record in docs/research/deal-checks-*.md; add new verified checks), and queue the next day's posts (`node tools/social-queue.mjs <date>`, `node tools/social-cards.mjs <date>`, then `node tools/social-reels.mjs <date>` and commit its .mp4/.jpg with the queue; regenerate a current queue whenever its records change): about 5–6 across all platforms Nov–Dec, 2–3 off-season, never filler.
-Queued to Nov 25 (skips in file; no reels, D46); Nov 26+ next (SeaWorld Orlando waits for Nov 23 re-read; ZooLights DC re-read first). Beaches page only; Velas lead Nov 9. Blocked (no unchanged retry): margaritavilleatsea BF, beaches.com/specials, MSC, Rockefeller tree, macys.com, Disneyland, Kalahari, Aulani, Hyatt Inclusive, Dollywood, Disney Cruise. Hersheypark 2027 prices: re-read (unpublished Nov 8).
+No reels (D46). Beaches page only. Blocked (no unchanged retry): margaritavilleatsea BF, beaches.com/specials, MSC, Rockefeller tree, macys.com, Disneyland, Kalahari, Aulani, Hyatt Inclusive, Dollywood, Disney Cruise. 
 
 ## NOT NOW (do not select; the site itself is not frozen)
 - Newsletter (owner 11-03: too early), analytics (revisit when G16 pages launch), press pitches (after G16 pages), Pinterest (later), YouTube, TikTok.
