@@ -10,7 +10,7 @@ const today = "2026-11-03";
 test("season records validate and family figures are the published price times 4", () => {
   assert.deepEqual(validateHolidayParks(data, today), []);
   const byId = Object.fromEntries(data.parks.map((p) => [p.id, familyCost(p)]));
-  assert.equal(byId["busch-gardens-williamsburg"], 128);
+  assert.equal(byId["busch-gardens-williamsburg"], 160);
   assert.equal(byId["hersheypark"], 200);
   assert.equal(byId["legoland-florida"], 276);
   assert.equal(byId["six-flags-great-adventure"], 196);
@@ -23,7 +23,7 @@ test("table runs lowest price first and the page states the party and estimate",
   const html = holidayParksPage(data, today);
   assert.match(html, /2 adults and 2 kids aged 4 and 8/);
   assert.match(html, /lowest published price we saw/);
-  assert.match(html, /start at about \$128&nbsp;to&nbsp;\$316/);
+  assert.match(html, /start at about \$160&nbsp;to&nbsp;\$316/);
 });
 
 test("a date-only park is named without a family price", () => {
@@ -41,9 +41,15 @@ test("a park leaves after its season ends", () => {
 
 test("a price past the age limit is replaced by check live, never shown as current", () => {
   const williamsburg = data.parks.find((p) => p.id === "busch-gardens-williamsburg");
-  assert.equal(priceIsFresh(williamsburg, "2026-12-03"), true);
-  assert.equal(priceIsFresh(williamsburg, "2026-12-04"), false);
-  const html = holidayParksPage(data, "2026-12-29"); // newest price read Nov 28 (Hersheypark)
+  assert.equal(priceIsFresh(williamsburg, "2026-11-30"), true); // Cyber Monday sale price, read Nov 29, no end shown
+  assert.equal(priceIsFresh(williamsburg, "2026-12-01"), false);
+  const nov29 = holidayParksPage(data, "2026-11-29");
+  assert.match(nov29, /Busch Gardens Williamsburg, ≈ \$160 for 4 \(sale price\)/);
+  assert.match(nov29, /one day, sale price, estimate/);
+  const legolandFl = data.parks.find((p) => p.id === "legoland-florida"); // read Nov 3: 30-day age limit
+  assert.equal(priceIsFresh(legolandFl, "2026-12-03"), true);
+  assert.equal(priceIsFresh(legolandFl, "2026-12-04"), false);
+  const html = holidayParksPage(data, "2026-12-29"); // newest price read Nov 29 (sale prices hide after Nov 30; Hersheypark Nov 28)
   assert.doesNotMatch(html, /≈ \$/);
   assert.match(html, /Check live/);
   assert.doesNotMatch(html, /Ticket Costs for a Family of 4|lowest price first|lowest published price/);
