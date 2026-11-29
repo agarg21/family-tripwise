@@ -4094,7 +4094,7 @@
       "town": "south of Lake Tahoe, California",
       "observed_on": "2026-11-17",
       "drive": "Reno-Tahoe International Airport is 79.9 miles away, Kirkwood says",
-      "subhead": "Kirkwood's webcams and kid facts: opens Dec 4, lessons from age 3, no childcare, no prices posted yet.",
+      "subhead": "Kirkwood's webcams and kid facts: open for 2026/27 (opened early, Nov 23), lessons from age 3, no childcare, no prices posted yet.",
       "hero_slug": "kirkwood-skiers",
       "hero_alt": "Skiers on a sunny groomed slope at Kirkwood, with pines and a rocky snow-covered ridge behind",
       "hero_place": "Kirkwood in March 2008: not today's conditions.",
@@ -4102,12 +4102,6 @@
       "lifts_total": 13,
       "trails_total": 84,
       "status_page": "https://www.kirkwood.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
-      "opening": {
-        "date": "2026-12-04",
-        "source": "hours page",
-        "when": "Fri, Dec 4",
-        "text": "Kirkwood's hours page says it is scheduled to open for the 2026/27 winter season on Friday, Dec 4. Ticket office hours are \"coming soon\"."
-      },
       "cams_note": "The 2 Kirkwood cam views our reader uses, by the names in our cam feed",
       "cams": [
         {
@@ -4126,8 +4120,8 @@
       "plan": [
         {
           "label": "Season and hours",
-          "text": "Scheduled to open Fri, Dec 4, 2026. Ticket office hours are \"coming soon\" and no closing date is posted.",
-          "source": "hours"
+          "text": "Opened Mon, Nov 23, nearly two weeks early, with Chairs 5, 6 and 7 running 9am to 4pm on opening day (Vail Resorts release, Nov 20). Kirkwood's hours page still says Fri, Dec 4 and \"coming soon\" for ticket office hours (read Nov 28); no closing date posted.",
+          "source": "release"
         },
         {
           "label": "Lift hours",
@@ -4192,12 +4186,19 @@
         "basecamp",
         "timber-creek",
         "family-guide",
-        "parking"
+        "parking",
+        "release"
       ],
       "sources": {
         "hours": {
           "label": "Kirkwood hours of operation",
-          "url": "https://www.kirkwood.com/explore-the-resort/about-the-resort/hours-of-operation.aspx"
+          "url": "https://www.kirkwood.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "read": "2026-11-28"
+        },
+        "release": {
+          "label": "Vail Resorts news release: Kirkwood to open Nov 23 (Nov 20, 2026)",
+          "url": "https://news.vailresorts.com/2026-11-20-Kirkwood-Mountain-Resort-to-Open-Monday,-Nov-23,-Nearly-Two-Weeks-Early-Following-Significant-Early-Season-Snowfall",
+          "read": "2026-11-28"
         },
         "tickets": {
           "label": "Kirkwood home page",

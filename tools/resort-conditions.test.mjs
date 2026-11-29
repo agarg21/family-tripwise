@@ -581,12 +581,15 @@ test("Heavenly: open for 2026/27 (hours read Nov 28), childcare 6 weeks-6 years 
   assert.doesNotMatch(html, /holiday-nudge|related-this-week|More New York City family guides/);
 });
 
-test("Kirkwood: opens Dec 4, no childcare, lessons from 3, Timber Creek meeting spot, no prices, no NYC lines", () => {
+test("Kirkwood: opened early Nov 23 (release), hours-page Dec 4 conflict shown, no childcare, lessons from 3, Timber Creek meeting spot, no prices, no NYC lines", () => {
   const data = resortData();
-  const html = resortPage("kirkwood", data, "2026-11-17");
+  const html = resortPage("kirkwood", data, "2026-11-28");
   const page = visible(html);
-  assert.match(page, /Not open yet/);
-  assert.match(page, /Opens Fri, Dec 4/);
+  assert.doesNotMatch(page, /Not open yet|Opens Fri, Dec 4/);
+  assert.match(page, /opened early, Nov 23/);
+  assert.match(page, /Opened Mon, Nov 23, nearly two weeks early/);
+  assert.match(page, /hours page still says Fri, Dec 4/);
+  assert.match(html, /news\.vailresorts\.com\/2026-11-20-Kirkwood/);
   assert.match(page, /childcare is not offered/);
   assert.match(page, /Pre-Registration Tent/);
   assert.match(page, /no lift ticket, lesson or parking prices/);
