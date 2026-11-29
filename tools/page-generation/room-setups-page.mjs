@@ -34,7 +34,12 @@ export function validateRoomSetups(data) {
   for (const f of HERO_FIELDS) if (data.page.hero[f] === undefined || data.page.hero[f] === "") throw new Error(`${data.path}: page.hero.${f} missing`);
   if (data.page.title.length > 60) throw new Error(`${data.path}: title over 60 characters`);
   if (!data.page.related.length || data.page.related.some((r) => !Array.isArray(r) || r.length !== 2 || !r[0] || !r[1])) throw new Error(`${data.path}: page.related must be [url, text] pairs`);
-  if (!data.party?.adults || !data.party.child_ages?.length) throw new Error(`${data.path}: party missing`);
+  // Labels say "family of 4" and night() matches 2-adult searches: the party must be the D39 default, 2 adults + 2 kids.
+  if (data.party?.adults !== 2 || data.party.child_ages?.length !== 2 || !data.party.child_ages.every((a) => Number.isInteger(a) && a >= 0 && a < 18)) throw new Error(`${data.path}: party must be 2 adults + 2 child ages (family of 4)`);
+  const iso = /^\d{4}-\d{2}-\d{2}$/;
+  for (const [k, v] of [["weekend.fri", data.weekend?.fri], ["weekend.sat", data.weekend?.sat], ["read_on", data.read_on], ...(data.booked?.length ? [["booked_read_on", data.booked_read_on]] : [])]) if (!iso.test(v ?? "")) throw new Error(`${data.path}: ${k} must be YYYY-MM-DD`);
+  if (!data.weekend.label) throw new Error(`${data.path}: weekend.label missing`);
+  if (!/^\.\.\/images\/[a-z0-9-]+\.webp$/.test(data.page.hero.src) || !existsSync(new URL(`../../site/${data.page.hero.src.slice(3)}`, import.meta.url))) throw new Error(`${data.path}: hero.src ${data.page.hero.src} not found under site/images`);
   const ids = new Set();
   for (const h of data.hotels) {
     for (const f of FIELDS) if (h[f] === undefined || h[f] === "") throw new Error(`${h.id ?? "hotel"}: missing ${f}`);
@@ -53,10 +58,6 @@ export function validateRoomSetups(data) {
   return data;
 }
 
-const priceOf = (search, title) => {
-  const rows = search.results.filter((row) => row.title === title);
-  return rows.length === 1 && !rows[0].is_paid && rows[0].currency === "USD" && Number.isInteger(rows[0].price) && rows[0].price > 0 ? rows[0].price : null;
-};
 const etDay = (stamp) => new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(stamp.replace(" +00:00", "Z").replace(" ", "T")));
 // One night: the hotel's own keyword search (its exact Google title in `matched`), newest by checked_at. If that newest
 // search shows no price, the night is unpriced: an older figure is never carried forward.

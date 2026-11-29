@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
 import { loadRoomSetups, allRoomSetups, roomSetupsPage, roomSetupPrice, validateRoomSetups, roomSetupsUrls, ROOM_SETUP_FILES } from "./page-generation/room-setups-page.mjs";
 
 const data = loadRoomSetups("nyc-room-setups.json");
@@ -56,6 +56,13 @@ test("every city file validates, has its own URL and is listed once", () => {
   const broken = structuredClone(data);
   delete broken.page.hero.alt;
   assert.throws(() => validateRoomSetups(broken), /page\.hero\.alt missing/);
+  const five = structuredClone(data);
+  five.party.child_ages = [3, 6, 9];
+  assert.throws(() => validateRoomSetups(five), /family of 4/);
+  const hero = structuredClone(data);
+  hero.page.hero.src = "../images/missing-photo.webp";
+  assert.throws(() => validateRoomSetups(hero), /not found/);
+  for (const d of all) for (const file of d.page.price_receipts ?? []) assert.ok(existsSync(new URL(`../docs/research/${file}`, import.meta.url)), `${d.path}: receipt ${file} exists`);
   const long = structuredClone(data);
   long.page.title = "x".repeat(61);
   assert.throws(() => validateRoomSetups(long), /over 60/);
@@ -67,13 +74,13 @@ test("a second city renders from its own JSON with no NYC wording", () => {
   city.path = "where-to-stay/testville-family-hotel-rooms.html";
   city.page = { ...city.page, city: "Testville", short: "Testville", title: "Testville Family Hotel Rooms", description: "{n} Testville hotels by room type.", schema_name: "Testville family hotel rooms", eyebrow: "Testville · family hotel rooms", h1: "Testville hotel rooms that fit a family", lead: "{n} Testville hotels sorted by room.", catch: "Testville suites may have no door.", related: [["./testville.html", "Testville hotels"]], price_receipts: [] };
   city.page.hero = { ...city.page.hero, alt: "A Testville street.", caption: "Testville. Photo via", source_url: "https://commons.wikimedia.org/wiki/File:Testville.jpg" };
-  city.party = { adults: 2, child_ages: [3, 6, 9] };
+  city.party = { adults: 2, child_ages: [3, 6] };
   const html = roomSetupsPage(city, "2026-11-28");
   const body = html.slice(html.indexOf("<main"), html.indexOf("</main>"));
   assert.doesNotMatch(body, /NYC|New York|Manhattan/);
   assert.match(html, /<h1>Testville hotel rooms that fit a family<\/h1>/);
   assert.match(html, /href="https:\/\/familytripwise\.com\/where-to-stay\/testville-family-hotel-rooms\.html"/);
-  assert.match(html, /2 adults \+ kids 3, 6, 9/);
+  assert.match(html, /2 adults \+ kids 3, 6/);
   assert.match(html, /What \d+ Testville families actually booked/);
   assert.match(html, /Check live rates/, "no receipts: no prices");
   assert.doesNotMatch(html, /≈ \$/);
