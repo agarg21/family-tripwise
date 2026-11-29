@@ -44,3 +44,4 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-12-15 | LV Glittering Lights: $ hides Dec 22 (re-read before); Santa Tram nights undated (conflict).
 - owner | Disney On Ice Cyber Week (to Dec 6, 3rd party): robots fetch refused twice (owner session).
 - 2026-12-05 | Kirkwood: hours page still "Dec 4" (11-28) vs Vail release Nov 23 opening; re-read hours (lift/ticket office hours) from Dec 5; drop conflict line once updated.
+- 2026-12-09 | owner: GitHub token "snowcam-cron-trigger" (used by both cron-job.org jobs, incl. familytripwise resort-status daily 1:41pm ET) expires Dec 16; owner regenerates and pastes the new value into both jobs before then.
