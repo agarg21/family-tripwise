@@ -37,9 +37,9 @@ Steps 1, 2, 4 live. Persona P2s: NYC/LV glance boxes, itinerary plan box at 1280
 open · L · owner: D23 Approved (batches, all pages) · gate: all 3 reviews per batch (docs/plan/design-review.md)
 Released: batches 1-3r, itineraries 4b-4e, Cancun table, Boston, LV itinerary (SHAs: ops/runs). PV table withheld until a suite has an observed family price (persona 2.9; legalese); then add dc-ds.
 
-## G13 Page quality: weekly and on demand
-open · M · owner: none · gate: none
-3) SD hotels superseded by G18 SD (design 4.0, 11-07). 4) July-August checks: re-read facts by traffic (done pages and SHAs in ops/runs; SD stay hotel FAQs July 20 left; next by traffic). Weekly: site-health.mjs --links --write, persona + design of changed + top 3 pages. On demand: OWNER.md "review <page or all>".
+## G13 Quality program (owner D62, 11-29; docs/plan/quality-program-2026-12.md)
+open · L · owner: D62 Approved · gate: none
+1) Weekly by-code audit: extend site-maintenance/page-quality into one ranked score per page (facts age, prices, photos, long paragraphs, phone height, Not stated, links, GSC) → ops/page-quality/YYYY-MM-DD.json. 2) Upgrade top-down to the London layout and current reviews: NYC hotels, Chicago hotels, SD stay, LV teens, NYC teens, then the rest of hotels and things-to-do, then itineraries. Store the source's words per fact; one record per hotel shared across pages. 3) Experiments in ops/experiments.md (titles only where a query family has 100+ impressions in 28 days). No new URLs beyond G20/R2 without the demand test.
 
 ## G09w Deal-watch flags (recurring; keep this item open)
 open · S · owner: D15 Approved · gate: ops/deal-watch/flags.json has a pending flag (none → skip this item)
