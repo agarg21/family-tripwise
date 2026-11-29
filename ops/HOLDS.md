@@ -19,7 +19,7 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-11-29 | Boston Frog Pond: no dates/$ (11-22); Nov 29. Domino rink: no $ (11-22); from Nov 29. Fifth Ave car-free Dec 13: no 2026 nyc.gov notice (11-19); from Nov 30.
 - 2026-11-29 | AIC lion wreaths: no 2026 artic.edu page (11-27; Dec 1). SI Mall rink: news only (Nov 29).
 - 2026-11-29 | BF unpriced: Gatorland passes to Nov 29 (read 11-27); Hersheypark to Nov 30; Meow Wolf LV to Dec 9 (self-drops). Neon Museum NEON40 (Attractions Mag): not on neonmuseum.org 11-27; Dec 4.
-- 2026-11-29 | SA: Hemisfair card no $ (ends Dec 31); Grinch $ hide ~Dec 19. SeaWorld SA Xmas $49.99 (11-22) hides after Nov 29 (sale clock): re-read tickets from Nov 29; SA kids/teens/itin. still $53.99 (Nov 1) to Dec 1: move to the new read or check live.
+- 2026-11-30 | SA: Hemisfair card no $ (ends Dec 31); Grinch $ hide ~Dec 19. SeaWorld SA Xmas $49.99 (Cyber read 11-29) on SA Christmas + theme-park events pages hides after Nov 30; tickets page weekly limit: next read from Dec 6 (post-sale price). SA kids/teens/itin. still $53.99 (Nov 1) to Dec 1: move to the Dec 6 read or check live.
 - 2026-11-29 | Adventuredome Cyber $40/$20 (press): Nov 29. Universal USF (WESH): Dec 1.
 - 2026-11-29 | G16 re-reads Nov 29: Brookfield, Orlando Carol, NYC carousel, Magic Show.
 - 2026-11-30 | Epic passes: none posted (11-28); Dec 2. Gracie: no 2026 page, Nov 30.
