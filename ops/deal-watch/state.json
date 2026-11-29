@@ -33,11 +33,11 @@
       "source_sig": "760b3cb707bfd131",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack",
-      "signal_hash": "838f81d5338f7662cca019bc12dedba7",
-      "set_hash": "ccc8f9a85bf041af4d8cbefad4ab4b5f",
+      "signal_hash": "9834061e55194fba7d308f7ae95abb74",
+      "set_hash": "cb741f647871091c30c0c7a0a3c46e1d",
       "signal": [
-        "Black Friday Sale",
-        "Get 1 night free",
+        "Early Cyber Monday Sale",
+        "per night",
         "Book your next getaway and save on your stay.",
         "View Deal",
         "Find The Best Deal For Your Pack",
@@ -52,9 +52,9 @@
         "Flexible installments as low as 0% APR",
         "Always Free. Always Fun."
       ],
-      "line_hashes": "d3c2d482 b86bcf36 3c7d8c60 e65c0479 6196e3c2 42420030 d2e4bd0b a912d000 533e7ff8 169b8fe4 fdf55a91 75ffb9bb 1c9ab0c6 4050982d bc5b2d76",
+      "line_hashes": "d16c9020 85e5ec16 3c7d8c60 e65c0479 6196e3c2 42420030 d2e4bd0b a912d000 533e7ff8 169b8fe4 fdf55a91 75ffb9bb 1c9ab0c6 4050982d bc5b2d76",
       "first_seen_at": "2026-10-29T18:59:48.008Z",
-      "changed_at": "2026-11-27T12:44:11.638Z"
+      "changed_at": "2026-11-29T10:37:39.676Z"
     },
     "great-wolf-fall-flash-sale": {
       "url": "https://www.greatwolf.com/deals/fall-flash-sale",
@@ -92,11 +92,11 @@
       "source_sig": "8f5f02519786d221",
       "status": "ok",
       "headline": "All-Inclusive Vacations",
-      "signal_hash": "76f5497954e512ba8790654a270508c4",
-      "set_hash": "6db8f3fa6ee2e453a61cfa897ce40e74",
+      "signal_hash": "e91e394ae0bf8fa9acfb3821483f1182",
+      "set_hash": "82f93406e0e3935bacd90ac1a9810cd6",
       "signal": [
         "Alerts and promotions",
-        "Ends in: 2 days, 18 hours, 39 minutes and 26 seconds",
+        "Ends in: 1 days, 18 hours, 26 minutes and 31 seconds",
         "Black Friday's Biggest Savings End Soon",
         "Caribbean, Mexico, Canada, the Alps and more destinations with up to 50% Off*",
         "The Art of Free Time",
@@ -116,9 +116,9 @@
         "Some resorts offer skiing, trapeze lessons, or scuba diving (additional cost).",
         "Kids’ Clubs: Supervised activities for ages 4 months to 17 years."
       ],
-      "line_hashes": "72e0403c da0969f2 282e4d70 7cfce433 ec53ad30 0a560b71 00c8d063 251d75e0 1c84bf2e 0a065336 b8f50cbe 495beed4 2f4979b0 cbb0e8b7 cd5cf8fe 92c89e5b a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
+      "line_hashes": "72e0403c 63647adb 282e4d70 7cfce433 ec53ad30 0a560b71 00c8d063 251d75e0 1c84bf2e 0a065336 b8f50cbe 495beed4 2f4979b0 cbb0e8b7 cd5cf8fe 92c89e5b a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
       "first_seen_at": "2026-10-29T18:59:50.517Z",
-      "changed_at": "2026-11-28T13:13:30.457Z"
+      "changed_at": "2026-11-29T10:37:42.598Z"
     },
     "seaworld-orlando-tickets": {
       "url": "https://seaworld.com/orlando/tickets/",
@@ -510,16 +510,16 @@
       "source_sig": "58646f3b678dfa87",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack in Sandusky, OH",
-      "signal_hash": "0595d2efb58aea81e5a48c3c63497b17",
-      "set_hash": "2e570083b7bf1c0f6b0b9da0ecb8e496",
+      "signal_hash": "3987e489ad714c362f03aa3dc6590e8e",
+      "set_hash": "b462a3fde63c06ee0b2a24e1e075e2e8",
       "signal": [
         "Book Now",
         "Promo Code",
-        "Black Friday Sale .",
-        "Extended One Day Only: Buy one night, Get one free!",
+        "Early Cyber Monday Sale .",
+        "Flash Sale Today Only: Suites starting at $74 per night!",
         "Apply Promo",
-        "Black Friday Sale",
-        "Get 1 night free",
+        "Early Cyber Monday Sale",
+        "per night",
         "Book your next getaway and save on your stay.",
         "View Deal",
         "Find The Best Deal For Your Pack",
@@ -538,25 +538,25 @@
         "Always Free. Always Fun.",
         "How can I get the best resort deal on my Great Wolf vacation?"
       ],
-      "line_hashes": "1016c81a 1a77f051 435aa12a a07f7651 0d55d4f0 d3c2d482 b86bcf36 3c7d8c60 e65c0479 6196e3c2 c8359403 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
+      "line_hashes": "1016c81a 1a77f051 13a1db94 d7997692 0d55d4f0 d16c9020 85e5ec16 3c7d8c60 e65c0479 6196e3c2 c8359403 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
       "first_seen_at": "2026-11-02T21:47:09.968Z",
-      "changed_at": "2026-11-28T13:13:47.991Z"
+      "changed_at": "2026-11-29T10:38:01.695Z"
     },
     "great-wolf-early-black-friday-sale": {
       "url": "https://www.greatwolf.com/poconos/deals/early-black-friday-sale",
       "source_sig": "b171d69fe0ef419b",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack in Poconos, PA",
-      "signal_hash": "209acd2a152fc12a15429cbc078bf030",
-      "set_hash": "8ea2afa750ec919dba0e8aadeaeb6008",
+      "signal_hash": "07866136601ca55bae7e3120823f2409",
+      "set_hash": "712a9a0a0c285ef1a3ad1752a12f098f",
       "signal": [
         "Book Now",
         "Promo Code",
-        "Black Friday Sale .",
-        "Extended One Day Only: Buy one night, Get one free!",
+        "Early Cyber Monday Sale .",
+        "Flash Sale Today Only: Suites starting at $99 per night!",
         "Apply Promo",
-        "Black Friday Sale",
-        "Get 1 night free",
+        "Early Cyber Monday Sale",
+        "per night",
         "Book your next getaway and save on your stay.",
         "View Deal",
         "Find The Best Deal For Your Pack",
@@ -575,9 +575,9 @@
         "Always Free. Always Fun.",
         "How can I get the best resort deal on my Great Wolf vacation?"
       ],
-      "line_hashes": "1016c81a 1a77f051 435aa12a a07f7651 0d55d4f0 d3c2d482 b86bcf36 3c7d8c60 e65c0479 6196e3c2 51c24da7 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
+      "line_hashes": "1016c81a 1a77f051 13a1db94 de529276 0d55d4f0 d16c9020 85e5ec16 3c7d8c60 e65c0479 6196e3c2 51c24da7 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
       "first_seen_at": "2026-11-10T01:38:45.972Z",
-      "changed_at": "2026-11-28T13:13:50.140Z"
+      "changed_at": "2026-11-29T10:38:04.143Z"
     },
     "beaches-turks-caicos-specials": {
       "url": "https://www.beaches.com/resorts/turks-caicos/specials/",
