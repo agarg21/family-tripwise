@@ -14,14 +14,14 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-11-28 | NYC Rockefeller: ceremony page 11-25; Christmas guide 11-28 (holiday hours; no daily hours/stroller rules; /holidays/ tree page failed 11-25, no retry); re-read guide from Dec 5. NYC Christmas page: prices hide Dec 4 (Bronx Zoo 11-25: $ Dec 26, train/parking Dec 15; FAQs from Dec 1); Nov 25. Santa selfies: guide re-read 11-26, still no hours (from Dec 3). Chicago page: ZooLights read 11-20 ($ hide Dec 20); CTA fleet card Dec 23; Garfield re-read 11-25 (flower-shows page from Dec 2); Lightscape cue 11-25 (tickets page from Dec 2; EBT page 2025-26); prices hide Dec 5 (Metra Dec 14), Nov 26; parade conflict kept (11-25).
 - 2026-11-29 | LEGOLAND CA ($139) / FL ($99) BF passes to Nov 29: re-read via G09w. CA hotel pkg fetch withdrawn 2x.
 - 2026-11-29 | /deals/ checks end Dec 1 (Beaches BF), Dec 2 (LEGOLAND NY, stated), Jan 4 (Club Med); SeaWorld SA + Sesame SD re-read 11-29 (Cyber Monday, same $, listed to Nov 30; drop or re-read evening Nov 30).
-- 2026-11-29 | DC ZooLights (read Nov 10): re-read before queueing. NYC lantern: no age $ or end date (11-22; Queens end Nov 26). Polar Express: peak trains/times unstated (11-22; from Nov 29). Herald carousel re-read 11-22 (next from Nov 29).
+- 2026-11-29 | DC ZooLights (read Nov 10): re-read before queueing. NYC lantern: no age $ or end date (11-22; Queens end Nov 26). Polar Express: peak trains/times unstated (11-22; from Nov 29). Herald carousel re-read 11-29 (snow slide rule corrected; next from Dec 6).
 - 2026-11-29 | SA kids: Morgan's closed through at least Dec 5 (11-22); from Nov 29. SA teens: Holiday in the Park line drops by Jan 5.
 - 2026-11-29 | Boston Frog Pond: no dates/$ (11-22); Nov 29. Domino rink: no $ (11-22); from Nov 29. Fifth Ave car-free Dec 13: no 2026 nyc.gov notice (11-19); from Nov 30.
 - 2026-11-29 | AIC lion wreaths: no 2026 artic.edu page (11-27; Dec 1). SI Mall rink: news only (Nov 29).
 - 2026-11-29 | BF unpriced: Gatorland passes to Nov 29 (read 11-27); Hersheypark to Nov 30; Meow Wolf LV to Dec 9 (self-drops). Neon Museum NEON40 (Attractions Mag): not on neonmuseum.org 11-27; Dec 4.
 - 2026-11-30 | SA: Hemisfair card no $ (ends Dec 31); Grinch $ hide ~Dec 19. SeaWorld SA Xmas $49.99 (Cyber read 11-29) on SA Christmas + theme-park events pages hides after Nov 30; tickets page weekly limit: next read from Dec 6 (post-sale price). SA kids/teens/itin. still $53.99 (Nov 1) to Dec 1: move to the Dec 6 read or check live.
 - 2026-11-29 | Adventuredome Cyber $40/$20 (press): Nov 29. Universal USF (WESH): Dec 1.
-- 2026-11-29 | G16 re-reads Nov 29: Brookfield, Orlando Carol, NYC carousel, Magic Show.
+- 2026-11-29 | G16 re-reads Nov 29: Brookfield, Orlando Carol, Magic Show (NYC carousel done 11-29).
 - 2026-11-30 | Epic passes: none posted (11-28); Dec 2. Gracie: no 2026 page, Nov 30.
 - 2026-11-30 | Ski chips: Mt Snow 11-30, Windham Dec 2. Faneuil Santa Dec 2. Christkindl FAQ error 11-28 (no retry); plan page Dec 5. Met tree: Thu hours conflict; Dec 3.
 - 2026-11-30 | Menorah: NYC drops Dec 12 (Manhattan: no organizer page 11-26; from Nov 30); DC Dec 6 tickets unread.
