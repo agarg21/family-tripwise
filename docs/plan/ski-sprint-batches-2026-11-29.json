@@ -1,0 +1,759 @@
+[
+[
+{
+"slug": "okemo",
+"feed_key": "okemo",
+"name": "Okemo",
+"cam_page": "https://www.okemo.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": true
+},
+{
+"slug": "mount-snow",
+"feed_key": "mount-snow",
+"name": "Mount Snow",
+"cam_page": "https://www.mountsnow.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": true
+},
+{
+"slug": "hunter-mountain",
+"feed_key": "hunter",
+"name": "Hunter Mountain",
+"cam_page": "https://www.huntermtn.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": true
+},
+{
+"slug": "windham",
+"feed_key": "windham",
+"name": "Windham Mountain",
+"cam_page": "https://www.windhammountainclub.com/mountain-cam/",
+"existing": true
+},
+{
+"slug": "killington",
+"feed_key": "killington",
+"name": "Killington",
+"cam_page": "https://killington.com/webcams",
+"existing": true
+},
+{
+"slug": "jay-peak",
+"feed_key": "jay-peak",
+"name": "Jay Peak",
+"cam_page": "https://jaypeakresort.com/resort/photo-day",
+"existing": true
+},
+{
+"slug": "stowe",
+"feed_key": "stowe",
+"name": "Stowe",
+"cam_page": "https://www.stowe.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": true
+},
+{
+"slug": "sugarbush",
+"feed_key": "sugarbush",
+"name": "Sugarbush",
+"cam_page": "https://www.sugarbush.com/mountain/webcams",
+"existing": true
+},
+{
+"slug": "stratton",
+"feed_key": "stratton",
+"name": "Stratton",
+"cam_page": "https://www.stratton.com/the-mountain/webcams",
+"existing": true
+},
+{
+"slug": "seven-springs",
+"feed_key": "seven-springs",
+"name": "Seven Springs",
+"cam_page": "https://www.7springs.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": true
+},
+{
+"slug": "winter-park",
+"feed_key": "winter-park",
+"name": "Winter Park",
+"cam_page": "https://www.winterparkresort.com/the-mountain/mountain-cams",
+"existing": true
+}
+],
+[
+{
+"slug": "bogus-basin",
+"feed_key": "bogus-basin",
+"name": "Bogus Basin",
+"cam_page": "https://bogusbasin.org/your-mountain/conditions-webcams/",
+"existing": true
+},
+{
+"slug": "breckenridge",
+"feed_key": "breckenridge",
+"name": "Breckenridge",
+"cam_page": "https://www.breckenridge.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": true
+},
+{
+"slug": "park-city",
+"feed_key": "park-city",
+"name": "Park City",
+"cam_page": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": true
+},
+{
+"slug": "vail",
+"feed_key": "vail",
+"name": "Vail",
+"cam_page": "https://www.vail.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": true
+},
+{
+"slug": "keystone",
+"feed_key": "keystone",
+"name": "Keystone",
+"cam_page": "https://www.keystoneresort.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": true
+},
+{
+"slug": "copper-mountain",
+"feed_key": "copper",
+"name": "Copper Mountain",
+"cam_page": "https://www.coppercolorado.com/the-mountain/webcams/",
+"existing": true
+},
+{
+"slug": "telluride",
+"feed_key": "telluride",
+"name": "Telluride",
+"cam_page": "https://tellurideskiresort.com/webcams/",
+"existing": true
+},
+{
+"slug": "crested-butte",
+"feed_key": "crested-butte",
+"name": "Crested Butte",
+"cam_page": "https://www.skicb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": true
+},
+{
+"slug": "snowbird",
+"feed_key": "snowbird",
+"name": "Snowbird",
+"cam_page": "https://www.snowbird.com/the-mountain/webcams/view-all-webcams/",
+"existing": true
+},
+{
+"slug": "alta",
+"feed_key": "alta",
+"name": "Alta",
+"cam_page": "https://www.alta.com/weather",
+"existing": true
+},
+{
+"slug": "jackson-hole",
+"feed_key": "jackson-hole",
+"name": "Jackson Hole",
+"cam_page": "https://www.jacksonhole.com/live-mountain-cams",
+"existing": true
+}
+],
+[
+{
+"slug": "mt-bachelor",
+"feed_key": "mt-bachelor",
+"name": "Mt Bachelor",
+"cam_page": "https://www.mtbachelor.com/the-mountain/webcams/",
+"existing": true
+},
+{
+"slug": "timberline",
+"feed_key": "timberline",
+"name": "Timberline",
+"cam_page": "https://timberlinelodge.com/webcams/",
+"existing": true
+},
+{
+"slug": "heavenly",
+"feed_key": "heavenly",
+"name": "Heavenly",
+"cam_page": "https://www.skiheavenly.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": true
+},
+{
+"slug": "kirkwood",
+"feed_key": "kirkwood",
+"name": "Kirkwood",
+"cam_page": "https://www.kirkwood.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": true
+},
+{
+"slug": "northstar",
+"feed_key": "northstar",
+"name": "Northstar",
+"cam_page": "https://www.northstarcalifornia.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": true
+},
+{
+"slug": "stevens-pass",
+"feed_key": "stevens-pass",
+"name": "Stevens Pass",
+"cam_page": "https://www.stevenspass.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": true
+},
+{
+"slug": "wolf-creek",
+"feed_key": "wolf-creek",
+"name": "Wolf Creek",
+"cam_page": "https://wolfcreekski.com/webcams/",
+"existing": true
+},
+{
+"slug": "deer-valley",
+"feed_key": "deer-valley",
+"name": "Deer Valley",
+"cam_page": "https://www.deervalley.com/explore-the-mountain/webcams",
+"existing": true
+},
+{
+"slug": "holiday-valley",
+"feed_key": "holiday-valley",
+"name": "Holiday Valley",
+"cam_page": "https://www.holidayvalley.com/webcams/",
+"existing": true
+}
+],
+[
+{
+"slug": null,
+"feed_key": "schweitzer",
+"name": "Schweitzer",
+"cam_page": "https://www.schweitzer.com/mountain-info/webcam",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "boyne-mountain",
+"name": "Boyne Mountain",
+"cam_page": "https://www.boynemountain.com/mountain-report#mountain-webcams",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "crystal-mountain",
+"name": "Crystal Mountain",
+"cam_page": "https://www.crystalmountainresort.com/the-mountain/webcams",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "mt-hood-meadows",
+"name": "Mt Hood Meadows",
+"cam_page": "https://www.skihood.com/mountain-report/mountain-cams",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "arapahoe-basin",
+"name": "Arapahoe Basin",
+"cam_page": "https://www.arapahoebasin.com/mountain-cams/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "alyeska",
+"name": "Alyeska",
+"cam_page": "https://www.alyeskaresort.com/mountain-report/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "aspen-snowmass",
+"name": "Aspen Snowmass",
+"cam_page": "https://www.aspensnowmass.com/four-mountains/mountain-cams",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "beaver-creek",
+"name": "Beaver Creek",
+"cam_page": "https://www.beavercreek.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "cannon",
+"name": "Cannon Mountain",
+"cam_page": "https://www.cannonmt.com/webcam",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "sierra-at-tahoe",
+"name": "Sierra-at-Tahoe",
+"cam_page": "https://sierraattahoe.com/live-cams/",
+"existing": false
+}
+],
+[
+{
+"slug": null,
+"feed_key": "taos",
+"name": "Taos Ski Valley",
+"cam_page": "https://www.skitaos.com/weather",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "grand-targhee",
+"name": "Grand Targhee",
+"cam_page": "https://www.grandtarghee.com/mountain/reports-hours/webcams",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "whitefish",
+"name": "Whitefish Mountain",
+"cam_page": "https://skiwhitefish.com/webcams",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "eldora",
+"name": "Eldora",
+"cam_page": "https://www.eldora.com/the-mountain/current-conditions/webcams/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "smugglers-notch",
+"name": "Smugglers' Notch",
+"cam_page": "https://www.smuggs.com/conditions-stats/web-cams/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "solitude",
+"name": "Solitude",
+"cam_page": "https://www.solitudemountain.com/mountain-and-village/webcams",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "49-degrees-north",
+"name": "49 Degrees North",
+"cam_page": "https://ski49n.com/webcams/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "afton-alps",
+"name": "Afton Alps",
+"cam_page": "https://www.aftonalps.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "angel-fire",
+"name": "Angel Fire",
+"cam_page": "https://www.angelfireresort.com/weather/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "attitash",
+"name": "Attitash",
+"cam_page": "https://www.attitash.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": false
+}
+],
+[
+{
+"slug": null,
+"feed_key": "bear-creek",
+"name": "Bear Creek",
+"cam_page": "https://www.bcmountainresort.com/activities/ski-snowboarding/mountain-webcam/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "bear-valley",
+"name": "Bear Valley",
+"cam_page": "https://www.bearvalley.com/webcam",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "beech-mountain",
+"name": "Beech Mountain",
+"cam_page": "https://www.beechmountainresort.com/mountain/webcams/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "boreal",
+"name": "Boreal",
+"cam_page": "https://www.rideboreal.com/explore/webcams/snowstake-cam/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "boston-mills-brandywine",
+"name": "Boston Mills Brandywine",
+"cam_page": "https://www.bmbw.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "brian-head",
+"name": "Brian Head",
+"cam_page": "https://www.brianhead.com/weather-conditions-webcams/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "bridger-bowl",
+"name": "Bridger Bowl",
+"cam_page": "https://bridgerbowl.com/weather/webcams",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "bristol-mountain",
+"name": "Bristol Mountain",
+"cam_page": "https://www.bristolmountain.com/webcam/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "bromley",
+"name": "Bromley",
+"cam_page": "https://bromley.com/webcams",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "buck-hill",
+"name": "Buck Hill",
+"cam_page": "https://buckhill.com/skiing-snowboarding/webcams/",
+"existing": false
+}
+],
+[
+{
+"slug": null,
+"feed_key": "caberfae-peaks",
+"name": "Caberfae Peaks",
+"cam_page": "https://caberfaepeaks.com/live-cam-caberfae/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "canaan-valley",
+"name": "Canaan Valley",
+"cam_page": "https://www.canaanresort.com/resort-webcam",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "crotched-mountain",
+"name": "Crotched Mountain",
+"cam_page": "https://www.crotchedmtn.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "diamond-peak",
+"name": "Diamond Peak",
+"cam_page": "https://www.diamondpeak.com/the-mountain/web-cams/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "dodge-ridge",
+"name": "Dodge Ridge",
+"cam_page": "https://dodgeridge.com/webcams/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "donner-ski-ranch",
+"name": "Donner Ski Ranch",
+"cam_page": "https://www.donnerskiranch.com/webcams",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "granby-ranch",
+"name": "Granby Ranch",
+"cam_page": "https://granbyranch.com/live-web-cams/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "great-divide",
+"name": "Great Divide",
+"cam_page": "https://www.skigd.com/webcam",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "greek-peak",
+"name": "Greek Peak",
+"cam_page": "https://www.greekpeak.net/ski-ride/webcams/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "hidden-valley-pa",
+"name": "Hidden Valley PA",
+"cam_page": "https://www.hiddenvalleyresort.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": false
+}
+],
+[
+{
+"slug": null,
+"feed_key": "jack-frost-big-boulder",
+"name": "Jack Frost Big Boulder",
+"cam_page": "https://www.jfbb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "liberty",
+"name": "Liberty",
+"cam_page": "https://www.libertymountainresort.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "lookout-pass",
+"name": "Lookout Pass",
+"cam_page": "https://skilookout.com/webcams/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "lutsen-mountains",
+"name": "Lutsen Mountains",
+"cam_page": "https://www.lutsen.com/mountain-info/our-webcam",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "mad-river-glen",
+"name": "Mad River Glen",
+"cam_page": "https://www.madriverglen.com/live-web-cam/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "mad-river-mountain",
+"name": "Mad River Mountain",
+"cam_page": "https://www.skimadriver.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "monarch",
+"name": "Monarch",
+"cam_page": "https://skimonarch.com/conditions/cams/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "mount-sunapee",
+"name": "Mount Sunapee",
+"cam_page": "https://www.mountsunapee.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "mt-ashland",
+"name": "Mt Ashland",
+"cam_page": "https://www.mtashland.com/webcams/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "mt-brighton",
+"name": "Mt Brighton",
+"cam_page": "https://www.mtbrighton.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": false
+}
+],
+[
+{
+"slug": null,
+"feed_key": "mt-shasta-ski-park",
+"name": "Mt Shasta Ski Park",
+"cam_page": "https://www.skipark.com/winter/conditions",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "powder-mountain",
+"name": "Powder Mountain",
+"cam_page": "https://powdermountain.com/conditions#webcams",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "powderhorn",
+"name": "Powderhorn",
+"cam_page": "https://www.powderhorn.com/webcams/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "sipapu",
+"name": "Sipapu",
+"cam_page": "https://www.sipapu.ski/the-mountain/sipapu-webcams/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "ski-santa-fe",
+"name": "Ski Santa Fe",
+"cam_page": "https://www.skisantafe.com/conditions/webcams",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "snow-trails",
+"name": "Snow Trails",
+"cam_page": "https://www.snowtrails.com/Cams",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "snowbasin",
+"name": "Snowbasin",
+"cam_page": "https://www.snowbasin.com/the-mountain/web-cams",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "summit-at-snoqualmie",
+"name": "Summit at Snoqualmie",
+"cam_page": "https://www.summitatsnoqualmie.com/webcams#mobile-app-callout-anchor",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "sunlight",
+"name": "Sunlight",
+"cam_page": "https://sunlightmtn.com/explore/mountain-status/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "tamarack",
+"name": "Tamarack",
+"cam_page": "https://tamarackidaho.com/about/webcams",
+"existing": false
+}
+],
+[
+{
+"slug": null,
+"feed_key": "terry-peak",
+"name": "Terry Peak",
+"cam_page": "https://terrypeak.com/webcams",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "white-pass",
+"name": "White Pass",
+"cam_page": "https://skiwhitepass.com/mountain-cams",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "whitetail",
+"name": "Whitetail",
+"cam_page": "https://www.skiwhitetail.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "wildcat",
+"name": "Wildcat",
+"cam_page": "https://www.skiwildcat.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "wilmot",
+"name": "Wilmot",
+"cam_page": "https://www.wilmotmountain.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "wintergreen",
+"name": "Wintergreen",
+"cam_page": "https://www.wintergreenresort.com/mountain-report-cams/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "winterplace",
+"name": "Winterplace",
+"cam_page": "https://winterplace.com/mountain/resort-cam",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "wisp",
+"name": "Wisp",
+"cam_page": "https://www.wispresort.com/mountain-report-cams/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "appalachian-ski-mtn",
+"name": "Appalachian Ski Mtn",
+"cam_page": "https://appskimtn.com/live-cams",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "massanutten",
+"name": "Massanutten",
+"cam_page": "https://www.massresort.com/snow-sports/conditions-webcams/",
+"existing": false
+}
+],
+[
+{
+"slug": null,
+"feed_key": "ski-cooper",
+"name": "Ski Cooper",
+"cam_page": "https://www.skicooper.com/weather-webcams/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "spirit-mountain",
+"name": "Spirit Mountain",
+"cam_page": "https://spiritmt.com/live-cam/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "bryce-resort",
+"name": "Bryce Resort",
+"cam_page": "https://www.bryceresort.com/",
+"existing": false
+},
+{
+"slug": null,
+"feed_key": "cataloochee",
+"name": "Cataloochee",
+"cam_page": "https://cataloochee.com/the-mountain/webcams/",
+"existing": false
+}
+]
+]
