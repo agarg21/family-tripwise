@@ -1,0 +1,84 @@
+{
+  "action": "G18",
+  "purpose": "San Diego room-setups page (G20, owner D60): family-of-4 Fri/Sat Jan 22-23, 2027 for hotels not in the G18 San Diego set",
+  "hotel_searches": [
+    {
+      "label": "sdr-ri-lajolla-jan22-1n",
+      "keyword": "Residence Inn San Diego La Jolla",
+      "location_coordinate": "32.8740,-117.2270",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "La Jolla"
+    },
+    {
+      "label": "sdr-ri-lajolla-jan23-1n",
+      "keyword": "Residence Inn San Diego La Jolla",
+      "location_coordinate": "32.8740,-117.2270",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "La Jolla"
+    },
+    {
+      "label": "sdr-embassy-bay-jan22-1n",
+      "keyword": "Embassy Suites by Hilton San Diego Bay Downtown",
+      "location_coordinate": "32.7110,-117.1700",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Embassy"
+    },
+    {
+      "label": "sdr-embassy-bay-jan23-1n",
+      "keyword": "Embassy Suites by Hilton San Diego Bay Downtown",
+      "location_coordinate": "32.7110,-117.1700",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Embassy"
+    },
+    {
+      "label": "sdr-homewood-mv-jan22-1n",
+      "keyword": "Homewood Suites by Hilton San Diego Mission Valley/Zoo",
+      "location_coordinate": "32.7630,-117.1580",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Mission Valley"
+    },
+    {
+      "label": "sdr-homewood-mv-jan23-1n",
+      "keyword": "Homewood Suites by Hilton San Diego Mission Valley/Zoo",
+      "location_coordinate": "32.7630,-117.1580",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Mission Valley"
+    }
+  ]
+}

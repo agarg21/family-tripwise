@@ -1,0 +1,110 @@
+{
+  "action": "G18",
+  "purpose": "San Diego room-setups page (G20, owner D60): family-of-4 Fri/Sat Jan 22-23, 2027 for hotels not in the G18 San Diego set",
+  "hotel_searches": [
+    {
+      "label": "sdr-gpp-jan22-1n",
+      "keyword": "Grand Pacific Palisades Resort",
+      "location_coordinate": "33.1270,-117.3150",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Palisades"
+    },
+    {
+      "label": "sdr-gpp-jan23-1n",
+      "keyword": "Grand Pacific Palisades Resort",
+      "location_coordinate": "33.1270,-117.3150",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Palisades"
+    },
+    {
+      "label": "sdr-seapointe-jan22-1n",
+      "keyword": "Carlsbad Seapointe Resort",
+      "location_coordinate": "33.0960,-117.3080",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Seapointe"
+    },
+    {
+      "label": "sdr-seapointe-jan23-1n",
+      "keyword": "Carlsbad Seapointe Resort",
+      "location_coordinate": "33.0960,-117.3080",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Seapointe"
+    },
+    {
+      "label": "sdr-ri-carlsbad-jan22-1n",
+      "keyword": "Residence Inn San Diego Carlsbad",
+      "location_coordinate": "33.1360,-117.2780",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Carlsbad"
+    },
+    {
+      "label": "sdr-ri-carlsbad-jan23-1n",
+      "keyword": "Residence Inn San Diego Carlsbad",
+      "location_coordinate": "33.1360,-117.2780",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Carlsbad"
+    },
+    {
+      "label": "sdr-ri-gaslamp-jan22-1n",
+      "keyword": "Residence Inn San Diego Downtown/Gaslamp Quarter",
+      "location_coordinate": "32.7080,-117.1590",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Gaslamp"
+    },
+    {
+      "label": "sdr-ri-gaslamp-jan23-1n",
+      "keyword": "Residence Inn San Diego Downtown/Gaslamp Quarter",
+      "location_coordinate": "32.7080,-117.1590",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Gaslamp"
+    }
+  ]
+}
