@@ -120,8 +120,8 @@
       "end_on": "2027-01-04",
       "dates": "Select dates, Nov 6 to Jan 4",
       "admission": "included",
-      "ticket_each": 59.99,
-      "price_note": "$59.99 each, the lowest online day price we saw. Your date can cost more. Tax, fees and parking extra.",
+      "ticket_each": 61.99,
+      "price_note": "$61.99 each (ages 3 and up) in SeaWorld's Black Friday ticket sale when we read it; its home page relabelled the sale Cyber Monday the same day, with no end date in the text. Your date can cost more. Parking, tax and service fees extra.",
       "kids": [
         "Meet Santa, Rudolph and Bumble",
         "Sesame Street Christmas Parade",
@@ -133,10 +133,11 @@
       "source_url": "https://seaworld.com/orlando/events/christmas-celebration/",
       "price_source_label": "SeaWorld Orlando Limited-Time Offers page",
       "price_source_url": "https://seaworld.com/orlando/limited-time-offers/",
-      "price_observed_on": "2026-11-02",
+      "price_observed_on": "2026-11-28",
       "observed_on": "2026-11-03",
       "pass_check": "seaworld-orlando-2027-fun-card",
-      "date_note": "The page's FAQ gives the ice show as Nov 7 to Jan 5."
+      "date_note": "The page's FAQ gives the ice show as Nov 7 to Jan 5.",
+      "price_until": "2026-11-30"
     },
     {
       "id": "busch-gardens-tampa",
@@ -249,8 +250,8 @@
       "end_on": "2027-01-02",
       "dates": "Select dates, Nov 7 to Jan 2",
       "admission": "included",
-      "ticket_each": 79,
-      "price_note": "As low as $79 each on select days, bought online 24 hours ahead, plus tax; $95 on any day. Monday deals: Nov 9, 16, 23 and 30.",
+      "ticket_each": 95,
+      "price_note": "$95 each on any day, plus tax (tickets page, read Nov 3). Its $79 Deal Day price (special offers page, read Nov 29) is only for a Nov 30 visit, bought online at least 24 hours ahead; this price isn't sold by phone or at the gate.",
       "kids": [
         "More than 6.5 million lights",
         "Stars, Lights & Christmas Nights Parade",

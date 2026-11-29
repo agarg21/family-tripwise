@@ -14,7 +14,7 @@ test("season records validate and family figures are the published price times 4
   assert.equal(byId["hersheypark"], 200);
   assert.equal(byId["legoland-florida"], 276);
   assert.equal(byId["six-flags-great-adventure"], 196);
-  assert.equal(byId["silver-dollar-city"], 316);
+  assert.equal(byId["silver-dollar-city"], 380);
 });
 
 test("table runs lowest price first and the page states the party and estimate", () => {
@@ -23,7 +23,7 @@ test("table runs lowest price first and the page states the party and estimate",
   const html = holidayParksPage(data, today);
   assert.match(html, /2 adults and 2 kids aged 4 and 8/);
   assert.match(html, /lowest published price we saw/);
-  assert.match(html, /start at about \$160&nbsp;to&nbsp;\$316/);
+  assert.match(html, /start at about \$160&nbsp;to&nbsp;\$380/);
 });
 
 test("a date-only park is named without a family price", () => {
