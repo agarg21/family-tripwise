@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-11-29 transactions=9
-run: {id: 2026-11-29T15:04:43Z, started_at: 2026-11-29T15:04:43Z}
-last_public_release: e2e10809 G16 Carnival BF sale re-read (release.json 11-29)
+today: 2026-11-29 transactions=10
+run: none
+last_public_release: bdfa1326 G16 Busch Williamsburg Christmas Town price re-read (release.json 11-29)
 active: none
 
 ## Holds (what, unblock)
@@ -26,4 +26,4 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 4 in 11-12 snapshot | ≥7 |
 
 ## Last run
-- 11-29 14:05Z: no flags; Carnival terms re-read: Nov 17-26 sale replaced by Black Friday sale (book Nov 27-Dec 7, 3rd/4th guests $0 fare, $12.50-$25 pp off, $25 deposit); unpriced BF card to Dec 7; live e2e10809. Reviews: integrity FAIL (expiring code) -> PASS_WITH_P3, persona 3.53/3.83 PASS (D34), design 4.1 PASS_WITH_P3.
+- 11-29 15:04Z: no deal flags, 3 normal trend flags. Busch Gardens Williamsburg Christmas Town tickets page re-read: $39.99 "as low as" Cyber Monday sale (was $31.99 Nov 3), ≈ $160 for 4, hides after Nov 30; "sale price" label on sale-priced park cards. Live bdfa1326. Reviews: integrity PASS_WITH_P3, persona 3.92 -> 3.92 (P2 sale label fixed), design 3.86 PASS_WITH_P3 (D34).
