@@ -1,6 +1,123 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-47fa4d7c4e",
+      "city": "New York City",
+      "title": "21 Best Things To Do in NYC with Kids December 2026, from Mommy Poppins Editors",
+      "links": [
+        {
+          "outlet": "Mommy Poppins",
+          "url": "https://mommypoppins.com/new-york-city-kids/things-to-do-in-new-york-city-december-kids-families",
+          "published": "2026-11-29T00:00Z"
+        }
+      ],
+      "first_seen": "2026-11-29T15:05Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:kids",
+          "topic:christmas,holiday lights,hanukkah"
+        ],
+        "novelty": [
+          "new",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "kids",
+        "family",
+        "christmas",
+        "holiday lights",
+        "hanukkah",
+        "kwanzaa",
+        "new year's eve",
+        "new",
+        "2026"
+      ],
+      "score": 10,
+      "priority": "normal"
+    },
+    {
+      "id": "t-066451d47e",
+      "city": "Chicago",
+      "title": "Sunday forecast: Rain returns to Chicagoland as Thanksgiving weekend comes to a close, along with breezy and cooler conditions",
+      "links": [
+        {
+          "outlet": "WGN-TV (Chicago news)",
+          "url": "https://wgntv.com/weather/chicago-weather-sunday-11292026/",
+          "published": "2026-11-29T01:12Z"
+        }
+      ],
+      "first_seen": "2026-11-29T15:05Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "topic:thanksgiving"
+        ],
+        "novelty": [
+          "returns",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:sunday"
+        ]
+      },
+      "matched_terms": [
+        "thanksgiving",
+        "returns"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-502039db86",
+      "city": "Orlando",
+      "title": "Don We Now Our Gay Apparel: Orlando's Craziest Christmas Office Party Is Back This Weekend",
+      "links": [
+        {
+          "outlet": "Bungalower",
+          "url": "https://bungalower.com/2026/11/29/don-we-now-our-gay-apparel-orlandos-craziest-christmas-office-party-is-back-this/",
+          "published": "2026-11-29T14:45Z"
+        }
+      ],
+      "first_seen": "2026-11-29T15:05Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:christmas,holiday"
+        ],
+        "novelty": [
+          "is back",
+          "returns",
+          "this year",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:this weekend",
+          "place:renaissance theatre"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "holiday",
+        "is back",
+        "returns",
+        "this year",
+        "new"
+      ],
+      "score": 8,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
