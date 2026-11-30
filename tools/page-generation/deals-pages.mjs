@@ -476,7 +476,7 @@ function dealCheckPageV2(checks, check, today, ended) {
   const v3 = !ended && Boolean(spendSave(check, today)?.ok);
   const rows = check.terms.map(([label, value]) => `<tr role="row"><th scope="row" role="rowheader">${e(label)}</th><td role="cell">${e(String(value).replace(/\bUSD ?(?=\d)/g, "$"))}</td></tr>`).join("");
   const status = ended
-    ? `<p class="deal-status deal-status-ended" role="status"><strong>${endedLabel(check)} ${e(longDate(check.expires_on))}${dateNote(check)}.</strong> The details below are what the official page said when we checked; they are kept for reference only.</p>`
+    ? `<p class="deal-status deal-status-ended" role="status"><strong>${endedLabel(check)} ${e(longDate(check.expires_on))}.</strong> Kept for reference only.</p>`
     : `<p class="deal-status"><strong>${deadlineLabel(check)} ${e(longDate(check.expires_on))}</strong>${dateNote(check)}.</p>`;
   const sources = [
     [check.source_label, check.official_url, check.observed_on, "the offer terms"],
@@ -490,13 +490,14 @@ function dealCheckPageV2(checks, check, today, ended) {
       if (!sources.some(([, url]) => url === p.source.url)) sources.push([p.source.label, p.source.url, p.source.observed_on, "a price in the spend-vs-save estimate"]);
     }
   }
-  const bigBox = v.hide_big ? "" : `<div class="deal-big${v3 ? " deal-big-quiet" : ""}" aria-hidden="true"><span class="deal-big-number${v.big_number.length > 5 ? " deal-big-number-long" : ""}">${e(v.big_number)}</span><span class="deal-big-label">${e(v.big_label)}</span></div>`;
+  // An ended page keeps no promo badge (design review 2026-11-30: it read as a live sale).
+  const bigBox = v.hide_big || ended ? "" : `<div class="deal-big${v3 ? " deal-big-quiet" : ""}" aria-hidden="true"><span class="deal-big-number${v.big_number.length > 5 ? " deal-big-number-long" : ""}">${e(v.big_number)}</span><span class="deal-big-label">${e(v.big_label)}</span></div>`;
   const body = `    <main id="main" class="deal-v2">
       <section class="page-hero deal-hero">
         <div class="container deal-hero-grid">
           <div>
             <p class="eyebrow deal-context">${e(v.context)}</p>
-            <h1>${e(v.headline)}</h1>${!ended && (v.spend_save || v.spend_missing) ? `
+            <h1>${ended ? (check.deadline_stated === false ? "No longer listed: " : "Ended: ") : ""}${e(v.headline)}</h1>${!ended && (v.spend_save || v.spend_missing) ? `
             ${v3 && bigBox ? `<div class="ss-with-big">${spendSaveCard(check, today)}${bigBox}</div>` : spendSaveCard(check, today)}` : ""}
             ${ended ? "" : `<ul class="deal-chips" aria-label="Key terms"><li class="deal-chip-verdict deal-verdict-${e(s.verdict)}">${e(v.verdict_pill ?? VERDICT_TEXT[s.verdict])}</li><li>${e(deadlineLabel(check))} ${e(longDate(check.expires_on))}${check.deadline_stated === false ? "" : (v.date_note_short ? ` (${e(v.date_note_short)})` : dateNote(check))}</li>${v.chips.slice(0, HERO_CHIPS).map((x) => `<li>${e(x)}</li>`).join("")}</ul>`}
             ${ended ? status : ""}
@@ -506,7 +507,7 @@ function dealCheckPageV2(checks, check, today, ended) {
         </div>
       </section>
       <section id="deal-answer" class="container answer-box deal-glance" aria-label="Verdict, cost and savings">
-${ended ? `        <p class="deal-verdict">While it ran: ${e(v.saves.replace(/^Saves:\s*/, ""))}</p>${brandLink(check, true)}` : `        <p class="deal-verdict deal-verdict-${e(s.verdict)}"><strong>Our verdict:</strong> ${e(s.why)}</p>
+${ended ? `        <p><strong>While it ran:</strong> ${e(v.saves.replace(/^Saves:\s*/, ""))}</p>${check.expires_note ? `\n        <p class="deal-also"><strong>End date:</strong> ${e(check.expires_note)}.</p>` : ""}${brandLink(check, true)}` : `        <p class="deal-verdict deal-verdict-${e(s.verdict)}"><strong>Our verdict:</strong> ${e(s.why)}</p>
         <p><strong>Best for:</strong> ${e(v.best_for)}</p>
         <p><strong>Not for:</strong> ${e(v.not_for)}</p>
 ${v.chips.length > HERO_CHIPS ? `        <p class="deal-also"><strong>Also note:</strong> ${v.chips.slice(HERO_CHIPS).map((x) => e(x)).join(" · ")}</p>
@@ -523,7 +524,7 @@ ${heroFigure(v)}
         ${list(v.get)}
       </section>
       <section class="container page-section" aria-labelledby="deal-compare-title">
-        <h2 id="deal-compare-title">Is it a good deal?</h2>
+        <h2 id="deal-compare-title">${ended ? "Was it a good deal?" : "Is it a good deal?"}</h2>
         ${list(v.compare)}
       </section>
       <section class="container page-section" aria-labelledby="deal-catch-title">
@@ -855,7 +856,8 @@ const parkName = (check, brand) => (check.operator.startsWith(`${brand.name} `) 
 
 function brandLink(check, ended) {
   const b = brandFor(check);
-  if (!b) return "";
+  // OWNER D53 A: every ended deal page points to what is on now (the brand page, else /deals/).
+  if (!b) return ended ? `\n        <p class="deal-brand-link"><strong>Looking for a deal now?</strong> <a href="./">See which family travel deals we've checked are open now</a>.</p>` : "";
   return ended
     ? `\n        <p class="deal-brand-link"><strong>Looking for a ${e(b.name)} pass now?</strong> <a href="./${e(b.slug)}.html">${e(b.name)} passes for a family of 4, park by park</a>.</p>`
     : `\n        <p class="deal-brand-link">Comparing parks? See <a href="./${e(b.slug)}.html">${e(b.name)} passes for a family of 4, park by park</a>.</p>`;

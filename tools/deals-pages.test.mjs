@@ -334,7 +334,7 @@ test("G11 v2 deal page: parent-first order, $ not USD, verdict and money above t
   assert.match(ended, /This offer ended October 31, 2026\./);
   assert.doesNotMatch(ended, /How to get it/);
   assert.doesNotMatch(ended, /Our verdict|Best for:|Not for:|Trip cost:|<li>Book by/, "an ended page drops the live verdict, fit lines, cost line and book-by chip");
-  assert.match(ended, /While it ran: up to \$270/);
+  assert.match(ended, /While it ran:<\/strong> up to \$270/);
   assert.equal((ended.match(/This offer ended October 31, 2026/g) || []).length, 3, "once in the hero status, plus meta and og descriptions");
   assert.doesNotMatch(ended, /<li>Travel by November 6, 2026<\/li>/, "stored chips read as live, so an ended page drops them");
   assert.match(ended, /<meta name="description" content="[^"]*This offer ended October 31, 2026\.">/);
