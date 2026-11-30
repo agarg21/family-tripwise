@@ -1,4 +1,188 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": []
+  "flags": [
+    {
+      "source_id": "royal-caribbean-promotion-terms",
+      "operator": "Royal Caribbean",
+      "url": "https://www.royalcaribbean.com/terms-and-conditions/promotions?country=USA",
+      "check_id": "royal-caribbean-kids-sail-free",
+      "kind": "changed",
+      "detected_at": "2026-11-30T11:50:56.815Z",
+      "previous_headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
+      "headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
+      "added": [
+        "Cyber Monday",
+        "BOGO60, Free 3rd & 4th, Cyber Bonus and Cyber Monday",
+        "BOGO60, Free 3rd & 4th, Cyber Bonus, and Cyber Monday",
+        "”). The Promo Code provides the Recipient an instant savings per stateroom varying by stateroom category as follows:",
+        "$50 USD on Inside & Oceanview and $100 USD on Balcony, and Suite shown in USD and converted to the currency used for cruise purchase, applied as dollars off th…"
+      ],
+      "removed": [
+        "Black Friday"
+      ],
+      "added_count": 5,
+      "removed_count": 3
+    },
+    {
+      "source_id": "great-wolf-deals",
+      "operator": "Great Wolf Lodge",
+      "url": "https://www.greatwolf.com/deals",
+      "check_id": null,
+      "kind": "changed",
+      "detected_at": "2026-11-30T11:50:59.058Z",
+      "previous_headline": "Find The Best Deals For Your Pack",
+      "headline": "Find The Best Deals For Your Pack",
+      "added": [
+        "Cyber Monday Sale",
+        "per person"
+      ],
+      "removed": [
+        "Early Cyber Monday Sale",
+        "per night"
+      ],
+      "added_count": 2,
+      "removed_count": 2
+    },
+    {
+      "source_id": "great-wolf-fall-flash-sale",
+      "operator": "Great Wolf Lodge",
+      "url": "https://www.greatwolf.com/deals/fall-flash-sale",
+      "check_id": "great-wolf-lodge-fall-flash-sale",
+      "kind": "unreachable",
+      "detected_at": "2026-11-30T11:51:00.380Z",
+      "reason": "HTTP 404"
+    },
+    {
+      "source_id": "club-med-deals",
+      "operator": "Club Med",
+      "url": "https://www.clubmed.us/o/best-all-inclusive-vacation-deals",
+      "check_id": "club-med-all-inclusive-kids-under-4",
+      "kind": "changed",
+      "detected_at": "2026-11-30T11:51:02.633Z",
+      "previous_headline": "All-Inclusive Vacations",
+      "headline": "All-Inclusive Vacations",
+      "added": [
+        "Ends in: 0 days, 13 hours, 32 minutes and 3 seconds"
+      ],
+      "removed": [
+        "Ends in: 0 days, 23 hours, 31 minutes and 39 seconds"
+      ],
+      "added_count": 1,
+      "removed_count": 1
+    },
+    {
+      "source_id": "legoland-california-hotel-package",
+      "operator": "LEGOLAND California",
+      "url": "https://www.legoland.com/california/places-to-stay/vacation-packages/hotel-plus-ticket-package/",
+      "check_id": "legoland-california-hotel-kids-tickets-39",
+      "kind": "changed",
+      "detected_at": "2026-11-30T11:51:08.076Z",
+      "previous_headline": "Hotel + Ticket Package",
+      "headline": "Hotel + Ticket Package",
+      "added": [
+        "Cyber Week Sale:",
+        "Save up to 40% on Tickets, Passes & Hotel!"
+      ],
+      "removed": [
+        "Black Friday Package",
+        "Black Friday Passholder Hotel Rates",
+        "Last Chance! Black Friday Sale:",
+        "Save up to 50% on Tickets, Passes & Hotel!",
+        "View Black Friday Offers."
+      ],
+      "added_count": 2,
+      "removed_count": 8
+    },
+    {
+      "source_id": "atlantis-fall-into-paradise",
+      "operator": "Atlantis Paradise Island",
+      "url": "https://www.atlantisbahamas.com/fall-into-paradise-offer",
+      "check_id": "atlantis-bahamas-fall-into-paradise",
+      "kind": "changed",
+      "detected_at": "2026-11-30T11:51:12.667Z",
+      "previous_headline": "Atlantis Bahamas Special Offers",
+      "headline": "Atlantis Bahamas Special Offers",
+      "added": [
+        "Exclusive Cyber Monday Sale: Up to 30% Off + Up to $500 Resort Credit & More",
+        "Cyber Monday Sale"
+      ],
+      "removed": [
+        "Black Friday Sale"
+      ],
+      "added_count": 2,
+      "removed_count": 1
+    },
+    {
+      "source_id": "atlantis-cyber-sale",
+      "operator": "Atlantis Paradise Island",
+      "url": "https://www.atlantisbahamas.com/offers/cyber-sale",
+      "check_id": "atlantis-bahamas-cyber-sale-2026",
+      "kind": "changed",
+      "detected_at": "2026-11-30T11:51:15.015Z",
+      "previous_headline": "Cyber Black Friday Sale | Atlantis Bahamas",
+      "headline": "Cyber Monday Sale | Atlantis Bahamas",
+      "added": [
+        "Exclusive Cyber Monday Sale: Up to 30% + Resort Credit of Up to $500 & More",
+        "Exclusive Cyber Monday Offer Bonuses",
+        "Exclusive Cyber Monday Bonuses",
+        "Cyber Monday"
+      ],
+      "removed": [
+        "Exclusive Black Friday Sale: Up to 30% + Resort Credit of Up to $500 & More",
+        "Exclusive Black Friday Offer Bonuses",
+        "Exclusive Black Friday Bonuses",
+        "Black Friday"
+      ],
+      "added_count": 4,
+      "removed_count": 4
+    },
+    {
+      "source_id": "great-wolf-november-web-sale",
+      "operator": "Great Wolf Lodge",
+      "url": "https://greatwolf.com/sandusky/deals/november-web-sale",
+      "check_id": "great-wolf-lodge-november-web-sale",
+      "kind": "changed",
+      "detected_at": "2026-11-30T11:51:21.290Z",
+      "previous_headline": "Find The Best Deals For Your Pack in Sandusky, OH",
+      "headline": "Find The Best Deals For Your Pack in Sandusky, OH",
+      "added": [
+        "Cyber Monday Sale .",
+        "Flash Sale Today Only: Rooms starting at $29 per person!",
+        "Cyber Monday Sale",
+        "per person"
+      ],
+      "removed": [
+        "Early Cyber Monday Sale .",
+        "Flash Sale Today Only: Suites starting at $74 per night!",
+        "Early Cyber Monday Sale",
+        "per night"
+      ],
+      "added_count": 4,
+      "removed_count": 4
+    },
+    {
+      "source_id": "great-wolf-early-black-friday-sale",
+      "operator": "Great Wolf Lodge",
+      "url": "https://www.greatwolf.com/poconos/deals/early-black-friday-sale",
+      "check_id": "great-wolf-lodge-early-black-friday-sale",
+      "kind": "changed",
+      "detected_at": "2026-11-30T11:51:23.559Z",
+      "previous_headline": "Find The Best Deals For Your Pack in Poconos, PA",
+      "headline": "Find The Best Deals For Your Pack in Poconos, PA",
+      "added": [
+        "Cyber Monday Sale .",
+        "Flash Sale Today Only: Rooms starting at $33 per person!",
+        "Cyber Monday Sale",
+        "per person"
+      ],
+      "removed": [
+        "Early Cyber Monday Sale .",
+        "Flash Sale Today Only: Suites starting at $99 per night!",
+        "Early Cyber Monday Sale",
+        "per night"
+      ],
+      "added_count": 4,
+      "removed_count": 4
+    }
+  ]
 }
