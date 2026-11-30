@@ -3,8 +3,8 @@
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-11-29 transactions=16
-run: none
-last_public_release: cc00f56b G20 San Diego room-setups page live (release.json 11-30 00:5xZ)
+run: {id: 2026-11-30T02:04:40Z, started_at: 2026-11-30T02:04:40Z}
+last_public_release: 1753ba81 D64 ski sprint (owner session; release.json 11-30 02:0xZ)
 active: none
 
 ## Holds (what, unblock)
