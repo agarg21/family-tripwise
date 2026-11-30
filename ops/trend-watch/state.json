@@ -41,30 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l67d44cae3e3b": "2026-11-30T17:00Z",
-    "tc35f2dc9ab90": "2026-11-30T17:00Z",
-    "lbb191df2856f": "2026-11-30T17:00Z",
-    "tce1d02f83369": "2026-11-30T17:00Z",
-    "l99b664ba3a35": "2026-11-30T17:00Z",
-    "t0d36cebda47e": "2026-11-30T17:00Z",
-    "l021250ca13d7": "2026-11-30T17:00Z",
-    "t7f73101358f5": "2026-11-30T17:00Z",
-    "leb3f108e0893": "2026-11-30T17:00Z",
-    "t1c03bbdbcf4a": "2026-11-30T17:00Z",
-    "l497eec8d1593": "2026-11-30T17:00Z",
-    "t4cc0d6dc30d6": "2026-11-30T17:00Z",
-    "l860e22b296b0": "2026-11-30T17:00Z",
-    "t70519dd911ac": "2026-11-30T17:00Z",
-    "lbc66ed5c0daf": "2026-11-30T17:00Z",
-    "t255e73959bd9": "2026-11-30T17:00Z",
-    "ld03324a1da1a": "2026-11-30T17:00Z",
-    "tc3b97b3978d7": "2026-11-30T17:00Z",
-    "lf89cef1378ae": "2026-11-30T17:00Z",
-    "t268636b631cb": "2026-11-30T17:00Z",
-    "l17978774601e": "2026-11-30T17:00Z",
-    "te06b643dc0d0": "2026-11-30T17:00Z",
-    "lb13ccaa588dd": "2026-11-30T17:00Z",
-    "t744e7c481a6b": "2026-11-30T17:00Z",
     "lfaad4983f516": "2026-11-30T18:00Z",
     "t7d07afa2ac9e": "2026-11-30T18:00Z",
     "l754e23ae4140": "2026-11-30T18:00Z",
@@ -740,14 +716,21 @@
     "l536ef42bb93d": "2026-12-05T16:00Z",
     "te1bedbb73be1": "2026-12-05T16:00Z",
     "l28a4113eae04": "2026-12-05T16:00Z",
-    "t818a8b9ab3e7": "2026-12-05T16:00Z"
+    "t818a8b9ab3e7": "2026-12-05T16:00Z",
+    "l042f2a1f6b03": "2026-12-05T17:00Z",
+    "t882324e122f4": "2026-12-05T17:00Z",
+    "l9b65b38eb453": "2026-12-05T17:00Z",
+    "td6eaefbf75ae": "2026-12-05T17:00Z",
+    "l8c8d12f22405": "2026-12-05T17:00Z",
+    "t6a2ef388a986": "2026-12-05T17:00Z"
   },
   "recent": [
+    {"k":"9b65b38eb453","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/doctors-recommend-parents-do-not-buy-this-gift-their-children-this-holiday-season/U2YSQR3W3JCJRLZOBKIKUG27DY/","h":"Doctors recommend parents should not buy this gift for their children this holiday season","p":"2026-11-30T16:54Z","fs":"2026-11-30T17:05Z","t":"2026-11-30T16:54Z","s":6,"g":{"fit":["city:Orlando (local outlet)","family:parents","topic:holiday"],"novelty":["published<24h"],"actionable":["date:monday"]}},
+    {"k":"8c8d12f22405","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/music/photos-black-label-society-rocked-out-for-the-fans-at-orlandos-hard-rock-live/","h":"Photos: Black Label Society rocked out for the fans at Orlando's Hard Rock Live","p":"2026-11-30T16:39Z","fs":"2026-11-30T17:05Z","t":"2026-11-30T16:39Z","s":6,"g":{"fit":["city:Orlando","topic:holiday"],"novelty":["first","published<24h"],"actionable":[]}},
+    {"k":"042f2a1f6b03","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/times-square-nye-wishing-wall-2026/","h":"NYC's NYE Wishing Wall returns Dec 1; write your 2027 wishes on Times Square confetti","p":"2026-11-30T16:35Z","fs":"2026-11-30T17:05Z","t":"2026-11-30T16:35Z","s":8,"g":{"fit":["city:New York City","topic:holiday,new year's eve"],"novelty":["returns","new","2026","published<24h"],"actionable":["date:dec 1","place:times square"]},"e":["times square"],"f":"t-fc68fd6c16","pr":"normal"},
     {"k":"8a814b7126a0","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/macy-thanksgiving-parade-band-united-airlines/","h":"After the Macy's Thanksgiving Day Parade postponement left nearly 450 Texas high school band travelers stuck in New Yor…","p":"2026-11-30T15:51Z","fs":"2026-11-30T16:04Z","t":"2026-11-30T15:51Z","s":8,"g":{"fit":["city:New York City","topic:thanksgiving,parade"],"novelty":["new","published<24h"],"actionable":["date:thanksgiving day","place:macy's thanksgiving day parade"]},"b":["instagram"],"e":["macy's thanksgiving day parade","street pier"],"f":"t-504a528522","pr":"normal"},
     {"k":"28a4113eae04","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/11/30/fiesta-organizers-to-announce-battle-of-flowers-fiesta-flambeau-parade-routes/","h":"Fiesta organizers to announce Battle of Flowers, Fiesta Flambeau parade routes","p":"2026-11-30T15:51Z","fs":"2026-11-30T16:04Z","t":"2026-11-30T15:51Z","s":4,"g":{"fit":["city:San Antonio (local outlet)","topic:parade"],"novelty":["published<24h"],"actionable":["date:monday"]}},
     {"k":"caf684f20f6f","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/rainy-weather-complicating-the-return-home-for-many-thanksgiving-travelers/","h":"Rainy weather complicating the return home for many Thanksgiving travelers","p":"2026-11-30T15:40Z","fs":"2026-11-30T16:04Z","t":"2026-11-30T15:40Z","s":7,"g":{"fit":["city:New York City","topic:thanksgiving"],"novelty":["new","published<24h"],"actionable":["date:monday"]},"f":"t-002236d202","pr":"normal"},
-    {"k":"1b852d73b825","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/cook-county-courts-shift-to-paper-only-operations-monday-due-to-cybersecurity-incident/","h":"Cook County courts shift to paper-only operations Monday due to cybersecurity incident","p":"2026-11-30T15:19Z","fs":"2026-11-30T16:04Z","t":"2026-11-30T15:19Z","s":4,"g":{"fit":["city:Chicago (local outlet)","topic:thanksgiving"],"novelty":["published<24h"],"actionable":["date:monday"]}},
-    {"k":"fbd3d4b4c67c","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/seminole-county-dispatchers-support-callers-holidays/74556611","h":"Seminole County dispatchers receive support while helping callers during holiday season","p":"2026-11-30T15:16Z","fs":"2026-11-30T16:04Z","t":"2026-11-30T15:16Z","s":3,"g":{"fit":["city:Orlando (local outlet)","topic:holiday,holidays"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"cf419fd1e58f","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/families-invited-st-cloud-christmas-tree-lighting-dec-4/H5VZX647NRH3HCZTZF4YSYD64I/","h":"Families invited to St. Cloud Christmas tree lighting on Dec. 4","p":"2026-11-30T15:12Z","fs":"2026-11-30T16:04Z","t":"2026-11-30T15:12Z","s":6,"g":{"fit":["city:Orlando (local outlet)","family:families","topic:christmas,tree lighting,holiday"],"novelty":["published<24h"],"actionable":["date:dec. 4"]}}
+    {"k":"1b852d73b825","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/cook-county-courts-shift-to-paper-only-operations-monday-due-to-cybersecurity-incident/","h":"Cook County courts shift to paper-only operations Monday due to cybersecurity incident","p":"2026-11-30T15:19Z","fs":"2026-11-30T16:04Z","t":"2026-11-30T15:19Z","s":4,"g":{"fit":["city:Chicago (local outlet)","topic:thanksgiving"],"novelty":["published<24h"],"actionable":["date:monday"]}}
   ]
 }
