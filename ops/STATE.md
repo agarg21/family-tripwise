@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-11-29 transactions=14
-run: {id: 2026-11-30T00:04:48Z, started_at: 2026-11-30T00:04:48Z}
-last_public_release: 4be81d75 G20 Las Vegas room-setups page live (release.json 11-29 22:5xZ)
+today: 2026-11-29 transactions=15
+run: none
+last_public_release: cc00f56b G20 San Diego room-setups page live (release.json 11-30 00:5xZ)
 active: none
 
 ## Holds (what, unblock)
@@ -26,4 +26,4 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 4 in 11-12 snapshot | ≥7 |
 
 ## Last run
-- 11-29 23:05Z G20 San Diego: official room pages read for 15 hotels (Beach Village 2-BR villas, Carlsbad condos, Loews 2-BR, kitchenettes); 14 Jan 22-23 price searches requested. No release; next run builds the page from the receipts.
+- 11-30 00:05Z G20 San Diego: new where-to-stay/san-diego-family-hotel-rooms.html (15 hotels, Jan 22-24 family-of-4 Google prices; Hotel del villas/LEGOLAND Hotel check live) live cc00f56b; template dates each source (read_on) when older. Next G20 city: Boston.
