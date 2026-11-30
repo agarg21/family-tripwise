@@ -53,3 +53,11 @@ test("D64: every published research page clears the data bar and validates", () 
     assert.ok(usableFacts(r).length >= 5, slug);
   }
 });
+
+test("Is-it-open reads a Vail Resorts site's lift status page, not its cams or snow report (owner 11-30, Beaver Creek)", async () => {
+  const { statusPageFor } = await import("./page-generation/resort-research.mjs");
+  assert.equal(statusPageFor({ links: { cams: "https://www.beavercreek.com/the-mountain/mountain-conditions/mountain-cams.aspx" } }), "https://www.beavercreek.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx");
+  assert.equal(statusPageFor({ links: { report: "https://www.attitash.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx" } }), "https://www.attitash.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx");
+  assert.equal(statusPageFor({ links: { report: "https://example.com/report" } }), "https://example.com/report");
+  assert.equal(statusPageFor({ links: { cams: "https://example.com/cams" } }), null);
+});

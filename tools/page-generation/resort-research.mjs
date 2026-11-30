@@ -265,6 +265,20 @@ export function gatewayLinks(rec) {
 /** The resort's own pages as one-tap buttons (owner 11-29: "easy links to the resort's cam and conditions pages"). */
 export function quickLinks(rec, camPage, statusPage) {
   const l = rec?.links ?? {};
-  const items = [[camPage || l.cams, "Live cams"], [statusPage || l.report, "Snow report"], [l.trail_map, "Trail map"], [l.tickets, "Lift tickets"]].filter(([u]) => u);
+  const items = [[camPage || l.cams, "Live cams"], [statusPage || l.report, /status\.aspx/.test(statusPage || l.report || "") ? "Lift status" : "Snow report"], [l.trail_map, "Trail map"], [l.tickets, "Lift tickets"]].filter(([u]) => u);
   return items.length ? `<nav class="ski-links${items.length % 2 ? " ski-links-odd" : ""}" aria-label="${e(rec.name)} official pages">${items.map(([u, t], i) => `<a class="button secondary" href="${e(u)}">${e(t)}</a>`).join("")}</nav>` : "";
+}
+
+/** The page "Is it open?" reads (owner 11-30: Beaver Creek showed "Check live" because it had none). Vail Resorts
+ * sites keep lift counts on their status page, not the snow report or cams page: the western brands at
+ * terrain-and-lift-status.aspx (as Breckenridge, Vail and Keystone do), the eastern ones at lift-and-terrain-status.aspx
+ * (as Hunter and Seven Springs do). Other resorts keep their own report page. */
+export function statusPageFor(rec) {
+  const report = rec?.links?.report, cams = rec?.links?.cams ?? rec?.cam_page;
+  const vail = [report, cams].find((u) => /\/the-mountain\/mountain-conditions\//.test(u ?? ""));
+  if (vail && !/(terrain-and-lift|lift-and-terrain)-status\.aspx/.test(report ?? "")) {
+    const base = `${new URL(vail).origin}/the-mountain/mountain-conditions/`;
+    return `${base}${/snow-and-weather-report|mountain-cams\.aspx/.test(report ?? "") ? "lift-and-terrain-status.aspx" : "terrain-and-lift-status.aspx"}`;
+  }
+  return report ?? null;
 }

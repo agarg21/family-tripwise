@@ -8,7 +8,7 @@ import { siteHeader, siteEnd, addHolidayLink } from "./site-chrome.mjs";
 import { placeSitePageHero } from "./hero-photos.mjs";
 import { easternDate } from "./sitemap.mjs";
 import { withLinkPreview } from "./link-previews.mjs";
-import { researchFor, researchSlugs, researchOnlySlugs, validateResearch, shownFacts, costCard, familyCost, ticketPrices, kidsFacts, dealFacts, travelFacts, gatewayLinks, quickLinks, kidItems, kidsTable, agesIn } from "./resort-research.mjs";
+import { researchFor, researchSlugs, researchOnlySlugs, validateResearch, shownFacts, costCard, familyCost, ticketPrices, kidsFacts, dealFacts, travelFacts, gatewayLinks, quickLinks, kidItems, kidsTable, agesIn, statusPageFor } from "./resort-research.mjs";
 
 export const resortData = () => JSON.parse(readFileSync(new URL("./resort-conditions.json", import.meta.url), "utf8"));
 // Daily lift and trail counts read by code from each resort's own status page (tools/resort-status.mjs, D57).
@@ -296,13 +296,14 @@ function readCard(r, read, today, fc = "") {
   // The resort's own dated status leads, so a good cam read never reads as "open today".
   const openTile = st
     ? tile("Is it open?", st.chip ? `<span class="cam-read-chip deal-verdict-${e(st.variant)}">${e(st.chip)}</span>` : "See its report", statusText)
-    : tile("Is it open today?", "Check live", r.status_label ? `For updates, check <a href="${e(r.status_page)}">${e(r.status_label)}</a>.` : `For open lifts, check ${poss(r.name)} <a href="${e(r.status_page)}">snow report</a>.`);
+    // No dated count yet (owner 11-30: "what does check live mean?"): say so plainly and link the resort's page.
+    : tile("Is it open today?", r.live?.read_at ? "No recent lift count" : "Lift count not read yet", `${r.live?.read_at ? `We haven't had a lift count from ${poss(r.name)} site in the last 7 days.` : `We haven't read a lift count from ${poss(r.name)} site yet.`} ${r.status_label ? `Check <a href="${e(r.status_page)}">${e(r.status_label)}</a> for open lifts.` : `Check its <a href="${e(r.status_page)}">snow report</a> for open lifts.`}`);
   const kt = r.kid_tile;
   const kidTile = kt ? tile("Kid ticket", e(kt.big), `${e(kt.sub)}${kt.href ? ` <a href="${e(kt.href)}">Ticket page</a>.` : ""}`) : "";
   const howTo = (camNote) => `<details class="review-more ski-how"><summary>How we read this</summary>
           <ul>${camNote ? `<li>${camNote}</li>` : ""}<li>The snow forecast is the National Weather Service's for the resort's map point: new snow, not snow already on the ground; the base and summit can differ.</li><li>"Is it open?" comes from ${poss(r.name)} own site, with the time we checked; our cam read never says whether terrain is open.</li></ul></details>`;
   const wrap = (camTile, camNote, extra = "") => `<section id="ski-answer" class="container answer-box cam-read" aria-label="${e(r.name)} today">
-        <div class="ski-tiles">${openTile}${fc || tile("New snow coming?", "Check live", `The NWS forecast shows here with JavaScript on${r.status_label ? `; see <a href="${e(r.status_page)}">${e(r.status_label)}</a>` : `; see ${poss(r.name)} <a href="${e(r.status_page)}">snow report</a>`}.`)}${camTile}${kidTile}</div>
+        <div class="ski-tiles">${openTile}${fc || tile("New snow coming?", "Forecast not loaded", `The NWS forecast shows here with JavaScript on${r.status_label ? `; see <a href="${e(r.status_page)}">${e(r.status_label)}</a>` : `; see ${poss(r.name)} <a href="${e(r.status_page)}">snow report</a>`}.`)}${camTile}${kidTile}</div>
         ${preOpen ? `<p class="holiday-note">${e(r.name)} isn't open yet, so white on its cams may be early or man-made snow rather than fresh snowfall; early cover is often thin and on only some trails.</p>
         ` : ""}${extra}${howTo(camNote)}
         <p>${camLink}</p>
@@ -436,13 +437,15 @@ const openWhen = (iso) => `${new Date(`${iso}T12:00:00Z`).toLocaleDateString("en
 function researchRecord(rec) {
   return {
     name: rec.name, town: rec.town, feed_key: rec.feed_key, observed_on: rec.observed_on, research_only: true,
-    cam_page: rec.links?.cams ?? rec.cam_page, status_page: rec.links?.report ?? rec.links?.cams ?? rec.cam_page,
+    cam_page: rec.links?.cams ?? rec.cam_page, status_page: statusPageFor(rec) ?? rec.links?.cams ?? rec.cam_page,
     cams: [...new Map((rec.feed_cams ?? []).map((c) => [c.name, { name: c.name, reads: ROLE_READS[c.role] ?? "Snow cover", feed_name: c.name }])).values()],
     sources: {}, plan: [], getting_there: [], backup: [],
     // The resort's own posted opening date, quoted in the research file, drives "Not open yet" before it.
     // Only a date still ahead when read: a past date says nothing about today. "Target"/"tentative" stays a target.
     ...(/^\d{4}-\d{2}-\d{2}$/.test(rec.opening?.date ?? "") && rec.opening.date > rec.observed_on && rec.opening.quote && rec.opening.url ? { opening: { date: rec.opening.date, when: `${openWhen(rec.opening.date)}${/target|tentativ/i.test(rec.opening.quote) ? " (a target date)" : ""}`, text: `${/target|tentativ/i.test(rec.opening.quote) ? "Target opening day" : "Opening day"}: ${openWhen(rec.opening.date)}.`, source: "site", read: rec.observed_on, ...(/target|tentativ/i.test(rec.opening.quote) ? { target: true } : {}) } } : {}),
     ...(rec.tz ? { tz: rec.tz, tz_label: rec.tz_label } : {}),
+    // A derived lift status page is named as one, not as a snow report (integrity review 11-30).
+    ...(/(terrain-and-lift|lift-and-terrain)-status\.aspx/.test(statusPageFor(rec) ?? "") ? { status_label: `${rec.name}'s lift and terrain status page` } : {}),
   };
 }
 function validateResearchOnly(r) {
@@ -456,7 +459,7 @@ function validateResearchOnly(r) {
 function kidTileFor(r, hand, rec, today) {
   const t = hand?.tickets;
   if (t && ageDays(r.observed_on, today) <= MAX_PRICE_AGE_DAYS) return { big: t.kid, sub: `${t.kid_label ?? `Kid ${t.kid_ages}`}; adult ${t.adult}. ${t.short ?? ""}, read ${short(r.observed_on)}.`.replace(/\. ,/, ","), href: hand.sources?.tickets?.url };
-  if (!rec) return { big: "Check live", sub: `Kid prices: see ${poss(r.name)} ticket page.`, href: hand?.sources?.tickets?.url ?? r.status_page };
+  if (!rec) return { big: "Price not listed", sub: `Kid prices: see ${poss(r.name)} ticket page.`, href: hand?.sources?.tickets?.url ?? r.status_page };
   const facts = shownFacts(rec, today);
   const tp = ticketPrices(facts);
   const from = (f) => (/\bfrom\b|starting/i.test(`${f.price_basis} ${f.text}`) ? "from " : "");
@@ -469,7 +472,7 @@ function kidTileFor(r, hand, rec, today) {
   const free = facts.find((f) => f.field === "kids_ski_free");
   const bits = [ages, free].filter(Boolean);
   // Always a tile (persona P1 11-30): with no price, what the resort's own pages say about kids' tickets.
-  return { big: "Check live", sub: bits.length ? `${bits.map((f) => f.text.replace(/\.$/, "")).join(". ")}. Read ${short(bits[0].observed_on)}.` : `Kid prices weren't posted as text on ${poss(r.name)} pages we read.`, href: rec.links?.tickets ?? hand?.sources?.tickets?.url };
+  return { big: "Price not listed", sub: bits.length ? `${bits.map((f) => f.text.replace(/\.$/, "")).join(". ")}. Read ${short(bits[0].observed_on)}.` : `Kid prices weren't posted as text on ${poss(r.name)} pages we read.`, href: rec.links?.tickets ?? hand?.sources?.tickets?.url };
 }
 
 /** Hand-kept per-person ticket card (owner D65): adult, kid and youngest-kid tiles from the resort's posted prices. */
