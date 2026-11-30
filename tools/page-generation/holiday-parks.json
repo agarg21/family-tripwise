@@ -255,7 +255,7 @@
       "dates": "Select dates, Nov 7 to Jan 2",
       "admission": "included",
       "ticket_each": 95,
-      "price_note": "$95 each on any day, plus tax (tickets page, read Nov 3). Its $79 Deal Day price (special offers page, read Nov 29) is only for a Nov 30 visit, bought online at least 24 hours ahead; this price isn't sold by phone or at the gate.",
+      "price_note": "$95 each is the \"Always\" price for any open day through Jan 2 (tickets page, read Nov 30). That page also shows \"as low as\" $79 on select days bought online 24 hours ahead, but the special offers page (read Nov 29) said those days end Nov 30, so plan on $95.",
       "kids": [
         "More than 6.5 million lights",
         "Stars, Lights & Christmas Nights Parade",
@@ -267,7 +267,7 @@
       "source_url": "https://www.silverdollarcity.com/theme-park/festivals/an-old-time-christmas/",
       "price_source_label": "Silver Dollar City tickets page",
       "price_source_url": "https://www.silverdollarcity.com/tickets/",
-      "price_observed_on": "2026-11-03",
+      "price_observed_on": "2026-11-30",
       "observed_on": "2026-11-03",
       "table_note": "child price at checkout"
     }
