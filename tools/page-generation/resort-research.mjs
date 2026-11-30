@@ -211,7 +211,7 @@ export function agesIn(text) {
   return out.slice(0, 2).join(", ");
 }
 const MONEY = /\$\d{1,3}(?:,\d{3})+(?:\.\d\d)?|\$\d+(?:\.\d\d)?/g;
-const NOT_KID_PRICE = /adult|parent|senior|card\b|fee\b|pack\b|quad|save|\boff\b(?!-)|discount|add-on|added|additional|\bmore\b|extended|extra\b|surcharge|upgrade|deposit|processing|parking|teen/i;
+const NOT_KID_PRICE = /adult|parent|senior|card\b|fee\b|pack\b|quad|save|\boff\b(?!-)|discount|add-on|added|additional|\bmore\b|extended|extra\b|surcharge|upgrade|deposit|processing|parking|teen|box lunch|lunch add-on|lunch:/i;
 /** "$X" for one listed price, "from $X" for several (the lowest), so unrelated amounts are never shown as a range. */
 export function pricesIn(text) {
   const n = (String(text).match(MONEY) ?? []).map((x) => [x, Number(x.slice(1).replaceAll(",", ""))]);
