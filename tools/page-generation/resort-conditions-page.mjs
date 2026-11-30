@@ -228,8 +228,10 @@ function liveStatus(r, today) {
   const near = (got, known) => Array.isArray(got) && (typeof known === "number" ? Math.abs(got[1] - known) <= known * 0.2 : r.research_only === true && got[1] >= 2 && got[0] <= got[1]);
   const lifts = near(live.lifts, r.lifts_total) ? live.lifts : null;
   const trails = near(live.trails, r.trails_total) ? live.trails : null;
-  if (!lifts && !trails) return null;
   const when = `${localTime(live.read_at, r)} ${zoneLabel(r)} ${short(localDay(live.read_at, r)).replace(" ", "\u00a0")}`;
+  // The resort's own one-word status, where its page states one (D63: Bromley "closed").
+  if (!lifts && !trails && live.site_status === "closed") return { chip: age === 1 ? "Closed yesterday" : "Closed", variant: "skip", open: false, today: age === 0, text: `${poss(r.name)} site said closed (${when}).` };
+  if (!lifts && !trails) return null;
   const page = `${poss(r.name)} status page`;
   const pct = (x) => (x[0] > 0 && x[1] >= 20 ? ` (about ${Math.max(1, Math.round((100 * x[0]) / x[1]))}%)` : "");
   if (age === 1) {
@@ -245,6 +247,19 @@ function liveStatus(r, today) {
   }
   return { chip: trails[0] === 0 ? `No trails open (0 of ${trails[1]})` : `${trails[0]} of ${trails[1]} trails open${pct(trails)}`, variant: trails[0] === 0 ? "skip" : "neutral",
     open: trails[0] > 0, today: true, text: `Checked ${when} on ${page}.` };
+}
+
+/** The resort's own snow numbers from today's or yesterday's status read (D63): "Its page reports 0 in. of new
+ * snow in 24 hours, 5 in. in 48 hours; base 12–36 in." Read by code, dated with the read. */
+function siteSnow(r, today) {
+  const live = r.live;
+  if (!live?.read_et || ageDays(live.read_et.date, today) > 1 || ageDays(live.read_et.date, today) < 0) return "";
+  const inch = (x) => `${x} in.`;
+  const parts = [typeof live.new_24 === "number" ? `${inch(live.new_24)} of new snow in 24 hours` : "", typeof live.new_48 === "number" ? `${inch(live.new_48)} in 48 hours` : ""].filter(Boolean);
+  const base = Array.isArray(live.base) ? `base ${live.base.join("–")} in.` : "";
+  if (!parts.length && !base) return "";
+  const when = `${localTime(live.read_at, r)} ${zoneLabel(r)} ${short(live.read_et.date)}`;
+  return `${poss(r.name)} page reported ${[parts.join(", "), base].filter(Boolean).join("; ")} (read ${when}).`;
 }
 
 function resortStatus(r, today) {
@@ -294,10 +309,13 @@ function readCard(r, read, today, fc = "") {
           <p class="ski-tile-big">${big}</p>
           <p class="ski-tile-meta">${meta}</p></div>`;
   // The resort's own dated status leads, so a good cam read never reads as "open today".
+  const snowNow = siteSnow(r, today);
+  // Read today or yesterday, but the page carried no count (not the same as "never read", integrity 11-30).
+  const recentNoCount = Boolean(r.live?.read_et && ageDays(r.live.read_et.date, today) >= 0 && ageDays(r.live.read_et.date, today) <= 1 && !r.live.lifts && !r.live.trails);
   const openTile = st
-    ? tile("Is it open?", st.chip ? `<span class="cam-read-chip deal-verdict-${e(st.variant)}">${e(st.chip)}</span>` : "See its report", statusText)
+    ? tile("Is it open?", st.chip ? `<span class="cam-read-chip deal-verdict-${e(st.variant)}">${e(st.chip)}</span>` : "See its report", `${statusText}${snowNow ? ` ${e(snowNow)}` : ""}`)
     // No dated count yet (owner 11-30: "what does check live mean?"): say so plainly and link the resort's page.
-    : tile("Is it open today?", r.live?.read_at ? "No recent lift count" : "Lift count not read yet", `${r.live?.read_at ? `We haven't had a lift count from ${poss(r.name)} site in the last 7 days.` : `We haven't read a lift count from ${poss(r.name)} site yet.`} ${r.status_label ? `Check <a href="${e(r.status_page)}">${e(r.status_label)}</a> for open lifts.` : `Check its <a href="${e(r.status_page)}">snow report</a> for open lifts.`}`);
+    : tile("Is it open today?", recentNoCount ? "No lift count on its page" : r.live?.read_at ? "No recent lift count" : "Lift count not read yet", `${recentNoCount ? `${poss(r.name)} page showed no lift count when we read it (${e(localTime(r.live.read_at, r))} ${zoneLabel(r)} ${short(r.live.read_et.date)}).` : r.live?.read_at ? `We haven't had a lift count from ${poss(r.name)} site in the last 7 days.` : `We haven't read a lift count from ${poss(r.name)} site yet.`} ${r.status_label ? `Check <a href="${e(r.status_page)}">${e(r.status_label)}</a> for open lifts.` : `Check its <a href="${e(r.status_page)}">snow report</a> for open lifts.`}${snowNow ? ` ${e(snowNow)}` : ""}`);
   const kt = r.kid_tile;
   const kidTile = kt ? tile("Kid ticket", e(kt.big), `${e(kt.sub)}${kt.href ? ` <a href="${e(kt.href)}">Ticket page</a>.` : ""}`) : "";
   const howTo = (camNote) => `<details class="review-more ski-how"><summary>How we read this</summary>
@@ -665,6 +683,7 @@ ${Object.entries(fns).map(([k, v]) => `  const ${k} = ${v};`).join("\n")}
   ${camRead}
   ${forecastHtml}
   ${liveStatus}
+  ${siteSnow}
   ${resortStatus}
   ${readCard}
   ${camTable}

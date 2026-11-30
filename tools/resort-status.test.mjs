@@ -82,3 +82,13 @@ test("D63: label lines keep their value from the next line, and script snow numb
   assert.ok(snowLines('24 Hour\n5"\nBase Depth\n18 - 24 in').includes('Base Depth | 18 - 24 in'));
   assert.deepEqual(scriptSnowPairs('{"NewSnow24Hours":"3","Name":"x","LiftsOpen":5}'), ["NewSnow24Hours: 3", "LiftsOpen: 5"]);
 });
+
+test("D63 parseSnow: labelled new snow, base and the site's own closed word; conflicting values are dropped", async () => {
+  const { parseSnow } = await import("./resort-status.mjs");
+  assert.deepEqual(parseSnow(['Last 24 Hours | 0 "', 'Last 48 Hours | 2 "', 'Base Depth | 12 - 36 "']), { new_24: 0, new_48: 2, base: [12, 36] });
+  assert.deepEqual(parseSnow(["24 hours | 2”", "24 hours | 1”", "Base | 35”"]), { base: [35] }, "two different 24-hour values: dropped");
+  assert.deepEqual(parseSnow(['24HR | 30"']), {}, "30 in. in a day with no 48-hour figure behind it");
+  assert.deepEqual(parseSnow(["script status: closed", "script seasonSnowfallTotal: 4"]), { site_status: "closed" });
+  assert.deepEqual(parseSnow(["script status: closed", "script IsOpen: true"]), {}, "Vail Resorts per-lift status is not the site's status");
+  assert.deepEqual(parseSnow(["script total24hr: null", 'Base | 0"']), {});
+});

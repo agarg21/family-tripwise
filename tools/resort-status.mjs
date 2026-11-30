@@ -35,6 +35,39 @@ export function snowLines(text) {
   });
   return out;
 }
+/** New snow, base depth and the site's own open/closed word from the kept lines (D63; owner 11-29 "add the
+ * automation"). Only a labelled value counts: "24 Hour | 0\"", "Base Depth | 12 - 36\"", "script total24hr: 3",
+ * "script status: closed". Anything else stays unread. */
+export function parseSnow(lines) {
+  // Every labelled value is collected; a field whose values disagree (summit vs base, a mislabelled cell) is
+  // dropped rather than guessed (integrity: Diamond Peak lists "24HR | 30"" and "New Snow 24H Total | 0").
+  const got = { new_24: [], new_48: [], base: [], site_status: [] };
+  const UNIT = String.raw`\s*(?:"|”|in\b|inches)`;
+  const H = (n) => String.raw`(?:${n} ?h(?:ou)?rs?|last ${n} hours|${n}-hour|new snow ${n} ?h(?:ou)?rs?(?: total)?)(?: snow(?:fall)?| total)?`;
+  for (const l of lines ?? []) {
+    let m;
+    if ((m = l.match(new RegExp(String.raw`^${H(24)}\s*\|\s*(\d+(?:\.\d+)?)${UNIT}`, "i")))) got.new_24.push(Number(m[1]));
+    else if ((m = l.match(new RegExp(String.raw`^${H(48)}\s*\|\s*(\d+(?:\.\d+)?)${UNIT}`, "i")))) got.new_48.push(Number(m[1]));
+    else if ((m = l.match(new RegExp(String.raw`^(?:base(?: depth)?|base area depth)\s*\|\s*(\d+)\s*(?:(?:-|–)\s*(\d+))?${UNIT}`, "i")))) got.base.push(m[2] ? `${m[1]}-${m[2]}` : m[1]);
+    else if ((m = l.match(/^script (?:total24hr|newSnow24Hours?|snow24h(?:ours)?): (\d+(?:\.\d+)?)$/i))) got.new_24.push(Number(m[1]));
+    else if ((m = l.match(/^script (?:total48hr|newSnow48Hours?|snow48h(?:ours)?): (\d+(?:\.\d+)?)$/i))) got.new_48.push(Number(m[1]));
+    else if ((m = l.match(/^script (?:baseDepth|base): (\d+(?:\.\d+)?)$/i))) got.base.push(m[1]);
+    else if ((m = l.match(/^script status: (open|closed)$/))) got.site_status.push(m[1]);
+  }
+  // Vail Resorts pages carry per-lift and per-trail "Status" keys in their scripts: no single site status there.
+  if ((lines ?? []).some((l) => /^script (IsOpen|TrailType|Status|IsSeasonOpen):/.test(l))) got.site_status = [];
+  const out = {};
+  // More than 24" in a day is implausible unless the 48-hour figure backs it.
+  if (got.new_24.some((x) => x > 24) && !got.new_48.some((x) => x >= Math.max(...got.new_24))) got.new_24 = [];
+  for (const [k, v] of Object.entries(got)) {
+    const uniq = [...new Set(v.map(String))];
+    if (uniq.length !== 1) continue;
+    if (k === "base") { const b = uniq[0].split("-").map(Number); if (b.some((x) => x > 0)) out.base = b; }
+    else out[k] = k === "site_status" ? uniq[0] : Number(uniq[0]);
+  }
+  return out;
+}
+
 /** Snow and lift numbers some resorts keep only in page scripts (Vail Resorts pages print none as text):
  * "key: value" pairs whose key names snow, depth, base or lifts, from JSON-like script text. Short, for parsers. */
 export function scriptSnowPairs(html) {
@@ -143,14 +176,30 @@ export async function readAll({ resorts, prev = {}, fetchImpl = fetch, now = () 
       const L = text.split("\n");
       L.forEach((l, i) => { if (/\b(lifts?|trails?|runs?)\b/i.test(l) && /open/i.test(l) && l.length < 80) log(`   ${slug} ctx: ${L.slice(Math.max(0, i - 2), i + 3).join(" | ")}`); });
     }
-    out[slug] = { url: r.status_page, read_at: at.toISOString(), read_et: stamp, ...counts };
-    Object.defineProperty(out[slug], "lines", { value: [...snowLines(text), ...scriptSnowPairs(res.html).map((p) => `script ${p}`)], enumerable: false });
+    const lines = [...snowLines(text), ...scriptSnowPairs(res.html).map((p) => `script ${p}`)];
+    out[slug] = { url: r.status_page, read_at: at.toISOString(), read_et: stamp, ...counts, ...parseSnow(lines) };
+    Object.defineProperty(out[slug], "lines", { value: lines, enumerable: false });
     log(`${slug}: ${counts.lifts ? `lifts ${counts.lifts.join("/")}` : "no lift count"}${counts.trails ? `, trails ${counts.trails.join("/")}` : ""} ${JSON.stringify(counts.evidence || {})}`);
   }
   return out;
 }
 
 async function main() {
+  // --reparse: apply parseSnow to the kept lines of today's reads, without fetching anything.
+  if (process.argv.includes("--reparse")) {
+    const status = JSON.parse(fs.readFileSync(OUT, "utf8"));
+    const kept = JSON.parse(fs.readFileSync(LINES_OUT, "utf8")).resorts ?? {};
+    let n = 0;
+    for (const [slug, k] of Object.entries(kept)) {
+      const r = status.resorts?.[slug];
+      if (!r || r.read_et?.date !== k.read_et?.date) continue;
+      Object.assign(r, parseSnow(k.lines));
+      n++;
+    }
+    fs.writeFileSync(OUT, `${JSON.stringify(status, null, 2)}\n`);
+    console.log(`reparsed ${n} reads`);
+    return;
+  }
   const today = etStamp(new Date()).date;
   if (today > LAST_DAY) { console.log(`D57 daily reads end ${LAST_DAY}; nothing to do.`); return; }
   // Read only while lifts turn coast to coast: 12:30-3:29pm ET is 9:30am-12:29pm PT in either season,
