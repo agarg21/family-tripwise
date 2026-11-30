@@ -40,7 +40,8 @@ Approved.
 - D60 (11-28): Approved: room-setup pages (NYC model, where-to-stay/<city>-family-hotel-rooms.html) per city in demand order Chicago, Orlando, Las Vegas, San Diego, Boston, DC (FT-RES-199); only with 10+ hotels with sourced room facts. NYC page: add a "What NYC families actually booked" section (paraphrased, linked).
 - D62 (11-29): Approved: quality program Dec-Feb (docs/plan/quality-program-2026-12.md): raise quality of existing pages first, highest impressions first; automate research and refreshes; track engagement and run logged experiments. Analytics still not approved (owner to choose; D32/D45).
 - D63 (11-29): Approved: byline "By Miles Rowan (AI) · reviewed by Apoorva Garg" on all guide pages; owner profile contributors/apoorva-garg.html (no photo; Bloomberg, NYC area, wife and 2 kids (4 and 1) OK; no current employer). Approved: ski data automation (status fields, weekly kids' facts and deals, family-of-4 ticket prices) on outside timers.
-- D64 (11-29): Approved: ski sprint (2 days): crisp template for all resort pages; up to 74 new resort conditions pages (snowcam's 105); parallel research helpers; plan docs/plan/ski-sprint-2026-11-29.md.
+- D64 (11-29): Approved: ski sprint: crisp template, up to 74 new resort pages, parallel research (docs/plan/ski-sprint-2026-11-29.md).
+- D65 (11-30): Approved: ski pages show lift prices per adult and per kid, not family sums.
 - D61 (11-29): Approved: NWS snow forecast on live resort conditions pages from the snowcam feed `forecast` block (spec in resort-conditions-pages.md).
 - D62 (11-29): Approved: the snowcam operator owns resort conditions data and monitoring (cam reads, forecast, status reads, resort facts drafts, new resorts); this operator owns the pages. Data feedback -> ops/data-requests.md (AGENTS.md).
 

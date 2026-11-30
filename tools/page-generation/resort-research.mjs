@@ -125,30 +125,42 @@ export function familyCost(rec, facts) {
   return { ok: true, a, c, A, C, total: 2 * A + 2 * C, from };
 }
 
+/** Day-ticket prices per adult and per kid, so a family mixes and matches its own party (owner D65, 11-30:
+ * "show price per adult and per kid"), with the free age for small kids; no family sum. */
+export function ticketPrices(facts) {
+  const a = pick(facts, "adult_day_ticket").find((f) => dollars(f.value ?? f.text) !== null);
+  const c = pick(facts, "child_day_ticket").find((f) => dollars(f.value ?? f.text) !== null);
+  return { a, c, free: pick(facts, "kids_ski_free")[0], any: Boolean(a || c) };
+}
 export function costCard(rec, facts) {
-  const fc = familyCost(rec, facts);
   const name = rec.name;
   const tix = rec.links?.tickets;
   const check = tix ? ` <a href="${e(tix)}">${poss(name)} ticket page</a>` : ` ${poss(name)} ticket page`;
-  if (!fc.ok) {
-    // What was read, even without a family total (persona P1 11-29), each line labelled with what it prices.
-    const LBL = { adult_day_ticket: "Adult day ticket", child_day_ticket: "Child day ticket", lesson_price: "Lesson", childcare: "Childcare" };
-    const known = [fc.a, fc.c, ...pick(facts, "lesson_price"), ...pick(facts, "childcare").filter((f) => hasPrice(f.text))].filter(Boolean).slice(0, 2)
-      .map((f) => `<li><strong>${LBL[f.field]}:</strong> ${e(f.text)} <small>${srcLink(f)}</small></li>`);
-    const extra = (rec.extra_known ?? []).slice(0, Math.max(0, 2 - known.length));
-    const blocked = (rec.blocked ?? []).some((u) => rec.links?.tickets && String(u).includes(String(rec.links.tickets).replace(/^https?:\/\/(www\.)?/, "").split(/[?#]/)[0]));
-    const why = blocked ? `${poss(name)} ticket page doesn't allow automated readers like ours` : `${poss(name)} ticket page didn't list adult and child day prices as text when we read it (some resorts price by date in a booking tool)`;
-    const list = [...known, ...extra];
-    return `<div class="spend-save spend-save-missing" role="group" aria-label="Lift tickets for a family of 4"><p class="ss-title">${list.length ? "What we could price" : "Lift tickets for 2 adults + 2 kids, one day"}</p><p class="ss-lead">No lift ticket total yet</p>${list.length ? `<ul class="ski-cost-known">${list.join("")}</ul>` : ""}<p>${why}. Check${check} for your dates.</p></div>`;
+  const tp = ticketPrices(facts);
+  if (tp.any) {
+    const from = (f) => (/\bfrom\b|starting/i.test(`${f.price_basis} ${f.text}`) ? "from " : "");
+    const n = (f) => `$${dollars(f.value ?? f.text).toLocaleString("en-US")}`;
+    const ages = tp.c && (String(`${tp.c.text} ${tp.c.price_basis}`).match(/\(?(?:ages?\s*)?(\d{1,2}\s*[-–]\s*\d{1,2})\)?/i)?.[1]?.replace(/\s*[-–]\s*/, "–") ?? String(`${tp.c.text} ${tp.c.price_basis}`).match(/\b(\d{1,2} and (?:under|younger))\b/i)?.[1]);
+    const tile = (label, f) => `<div><p>${label}</p><p><strong>${f ? `${from(f)}${n(f)}` : "Not listed"}</strong></p></div>`;
+    const read = (tp.a ?? tp.c).observed_on;
+    return `<div class="spend-save ski-cost" role="group" aria-label="Lift ticket prices"><p class="ss-title">One-day lift ticket, per person</p>
+          <div class="ss-row ski-cost-row">${tile("Adult", tp.a)}${tile(`Kid${ages ? ` ${e(ages)}` : ""}`, tp.c)}</div>
+          ${tp.free ? `<p class="ski-cost-free"><strong>${/\bpass\b/i.test(tp.free.text) ? "Kids' season pass" : "Younger kids"}:</strong> ${e(tp.free.text)}</p>` : ""}
+          <p class="holiday-note">${poss(name)} listed prices, read ${e(short(read))}; mix and match for your family and check${check} for your dates.</p>
+          <details class="review-more"><summary>Price basis</summary>${tp.a ? `<p>Adult: ${e(tp.a.price_basis)}.</p>` : ""}${tp.c ? `<p>Kid: ${e(tp.c.price_basis)}.</p>` : ""}</details></div>`;
   }
-  const n = (x) => `$${x.toLocaleString("en-US")}`;
-  const from = fc.from ? "from " : "";
-  const ages = String(`${fc.c.text} ${fc.c.price_basis}`).match(/\(?(?:ages?\s*)?(\d{1,2}\s*[-–]\s*\d{1,2})\)?/i)?.[1]?.replace(/\s*[-–]\s*/, "–");
-  const free = pick(facts, "kids_ski_free")[0];
-  return `<div class="spend-save ski-cost" role="group" aria-label="Lift tickets for a family of 4"><p class="ss-title">Lift tickets for 2 adults + 2 kids${ages ? ` aged ${e(ages)}` : ""}, one day (estimate)</p>
-          <p class="ski-cost-total"><strong>≈ ${from}${n(fc.total)}</strong></p>
-          <p class="holiday-note">Adult ${from}<strong>${n(fc.A)}</strong> · Child ${from}<strong>${n(fc.C)}</strong>. Our sum of ${poss(name)} listed prices, read ${e(short(fc.a.observed_on))}; check${check} for your dates.</p>
-          <details class="review-more"><summary>Price basis${free ? " and younger kids" : ""}</summary>${free ? `<p>Younger kids: ${e(free.text)}</p>` : ""}<p>Adult: ${e(fc.a.price_basis)}.</p><p>Child: ${e(fc.c.price_basis)}.</p></details></div>`;
+  // What was read, even without ticket prices (persona P1 11-29), each line labelled with what it prices.
+  const LBL = { lesson_price: "Lesson", childcare: "Childcare" };
+  const known = [...pick(facts, "lesson_price"), ...pick(facts, "childcare").filter((f) => hasPrice(f.text))].slice(0, 2)
+    .map((f) => `<li><strong>${LBL[f.field]}:</strong> ${e(f.text)} <small>${srcLink(f)}</small></li>`);
+  const extra = (rec.extra_known ?? []).slice(0, Math.max(0, 2 - known.length));
+  const blocked = (rec.blocked ?? []).some((u) => rec.links?.tickets && String(u).includes(String(rec.links.tickets).replace(/^https?:\/\/(www\.)?/, "").split(/[?#]/)[0]));
+  const why = blocked ? `${poss(name)} ticket page doesn't allow automated readers like ours` : `${poss(name)} ticket page didn't list adult and kid day prices as text when we read it (some resorts price by date in a booking tool)`;
+  const list = [...known, ...extra];
+  // Still useful without prices (persona P2 11-30): the free age and a current ticket deal, if the page lists them.
+  const deal = pick(facts, "deal").find((f) => /ticket/i.test(f.text));
+  const more = [tp.free && `<p><strong>${/\bpass\b/i.test(tp.free.text) ? "Kids' season pass" : "Younger kids"}:</strong> ${e(tp.free.text)} <small>${srcLink(tp.free)}</small></p>`, deal && `<p><strong>Ticket deal:</strong> ${e(deal.text)} <small>${srcLink(deal)}</small></p>`].filter(Boolean).join("");
+  return `<div class="spend-save spend-save-missing" role="group" aria-label="Lift ticket prices"><p class="ss-title">${list.length ? "What we could price" : "One-day lift ticket, per person"}</p><p class="ss-lead">No lift ticket prices yet</p>${list.length ? `<ul class="ski-cost-known">${list.join("")}</ul>` : ""}${more}<p>${why}. Check${check} for your dates.</p></div>`;
 }
 
 const KIDS_ROWS = [
