@@ -3077,7 +3077,7 @@
         {
           "until": "2026-12-07",
           "name": "New Year's Eve",
-          "text": "free fireworks at midnight Thu Dec 31 at Grand Army Plaza, Prospect Park, with live music from 10 p.m.; RSVP recommended, not required, per the Prospect Park Alliance.",
+          "text": "free fireworks at midnight Thu Dec 31 at Grand Army Plaza, Prospect Park, with live music from 10 p.m.; RSVP optional, per the Prospect Park Alliance (Nov 30).",
           "href": "#prospect-park-nye-fireworks"
         },
         {
@@ -4440,7 +4440,7 @@
           "free": true,
           "cost_note": "Free, per the Prospect Park Alliance. A free RSVP is recommended but not required, and tickets aren't checked at the event.",
           "kids": [
-            "The Alliance's 46th annual New Year's Eve celebration, with a live band before the fireworks",
+            "The Alliance's 46th annual New Year's Eve celebration, with live entertainment before the fireworks",
             "Late for little kids: the fireworks are at midnight, and the Alliance lists no earlier family show"
           ],
           "extra": "Travel and food.",
@@ -4450,6 +4450,10 @@
             {
               "label": "Prospect Park Alliance New Year's Eve fireworks event page",
               "url": "https://www.prospectpark.org/event/new-years-eve-fireworks-in-prospect-park-3/"
+            },
+            {
+              "label": "Prospect Park Alliance New Year's Eve article, dated Nov 3",
+              "url": "https://www.prospectpark.org/new-years-eve-fireworks-in-prospect-park/"
             }
           ],
           "rank_after_free": true
