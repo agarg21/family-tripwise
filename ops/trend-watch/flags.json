@@ -164,6 +164,40 @@
       ],
       "score": 10,
       "priority": "normal"
+    },
+    {
+      "id": "t-3641050a9b",
+      "city": "New York City",
+      "title": "NYC leaders celebrate passage of bill that cracks down on sale of lithium-ion batteries",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/nyc-leaders-celebrate-passage-of-bill-that-cracks-down-on-sale-of-lithium-ion-batteries/",
+          "published": "2026-11-30T00:07Z"
+        }
+      ],
+      "first_seen": "2026-11-30T01:06Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:family"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:sunday"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "children",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
