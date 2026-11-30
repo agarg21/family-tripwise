@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-11-30 transactions=8
-run: {id: 2026-11-30T17:04Z, started_at: 2026-11-30T17:04Z}
+run: none
 last_public_release: cbced8f8 (release.json at claim; owner-session merge) after 9a31c459 G16 NYC Prospect Park NYE fireworks card
 active: none
 
@@ -27,8 +27,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 4 in 11-12 snapshot | ≥7 |
 
 ## Last run
+- 11-30 17:05Z no release: G16 row 10 NYE DC/Orlando: NCM Countdown to Noon page is 2025; OSC no 2026 NYE (Dinos In Lights Dec 1-31 lead; event page fetch not granted). 3 trend flags closed (2 non-family NYC news, Titusville parade outside Orlando area). Holds Dec 7.
 - 11-30 16:04Z no release: 4 trend flags closed. Orlando Mommy Poppins December list: fetch not granted (no retry; Chicago same 11-30); Gen Z jobs + PAWS pet-food drive not family travel. Gracie Mansion: no 2026 holiday page (hold Dec 7).
 - 11-30 15:05Z no release: trend flag t-9608ee71c2 (NYC Parks wreath exhibit) unverifiable on official pages (Arsenal page 2018-only; event pages client_error; Gothamist not granted): flag closed, hold Dec 3. Chicago/Orlando Mommy Poppins flags: Chicago list fetch not granted (no retry); both stay open.
 - 11-30 14:05Z G16 row 10 + trend flag: NYC Prospect Park NYE fireworks card (free, Thu Dec 31, music 10 p.m., midnight fireworks, RSVP optional; official pages read 11-30) + news line to Dec 7, live 9a31c459. MP NYE guide was 2025; SI Children's Museum/CMOM no 2026 NYE page (re-search Dec 7). 3 non-family trend flags closed. Reviews: integrity PASS_WITH_P3, persona 4.33 (clarity 5/5/4), design 4.14.
 - 11-30 13:05Z no release: Mt Snow opening hold re-checked (only an Oct 2025 Vail release; no 2026-27 date; page already says none). No deal flags; 6 normal trend flags left.
-- 11-30 12:05Z G09w: 9 deal-watch flags triaged. Atlantis card said book by Dec 8 (Cove only); now listed to Nov 30 with the conflict (terms Nov 29, page still 'Cyber Monday'), hub line fixed; live f1c7a2d0. Reviews: integrity FAIL (P2 hub line) -> PASS_WITH_P3, persona 3.6 (clarity 4/4/4), design 3.71 PASS_WITH_P3 (D34). RC Cyber Monday code, LEGOLAND CA Cyber Week, Great Wolf $29-33 pp: leads only.
