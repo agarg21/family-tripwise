@@ -854,7 +854,7 @@ test("NWS snow forecast (D61): drawn only while 12 hours old or less, labelled a
     source: "US National Weather Service forecast", source_url: "https://forecast.weather.gov/MapClick.php?lat=43.4&lon=-72.7", basis: "forecast for the resort's map point", ...over });
   const r = { name: "Okemo" };
   const txt = (h) => visible(h).replace(/\s+/g, " ");
-  assert.match(txt(forecastHtml(fc(), r, now)), /About 2 in\. in the next 24 hours, about 5 in\. over the next 3 days\. NWS 8:18am ET\./);
+  assert.match(txt(forecastHtml(fc(), r, now)), /About 2 in\. in the next 24 hours, about 5 in\. over the next 3 days\. NWS 8:18am ET \w+ \d+\./);
   assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0, precip_chance_next24_pct: 10 }), r, now)), /No new snow in the forecast for the next 3 days\./);
   assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0, precip_chance_next24_pct: 81 }), r, now)), /No new snow in the forecast for the next 3 days, but an 81% chance of precipitation, likely rain or a mix, in the next 24 hours\./);
   assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0.3 }), r, now)), /No new snow in the next 24 hours \(a 96% chance of precipitation, likely rain or a mix\); under 1 in\./);
