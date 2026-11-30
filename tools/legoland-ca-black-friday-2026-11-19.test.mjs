@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import { easternDate } from "./page-generation/sitemap.mjs";
 
 const raw = JSON.parse(readFileSync(new URL("./page-generation/deal-checks.json", import.meta.url), "utf8"));
 const checks = Array.isArray(raw) ? raw : raw.checks;
@@ -28,5 +29,7 @@ test("LEGOLAND California Black Friday sale is listed unpriced on the Black Frid
   assert.equal(u.list_until, "2026-11-29");
   assert.match(u.text, /from \$64 a person online; they started at \$69 online on Nov 14/);
   assert.doesNotMatch(u.text, /tier not named/);
-  assert.match(page("black-friday-family-travel-deals.html"), /<h3>LEGOLAND California, Carlsbad, CA<\/h3>/);
+  // The sale ended Nov 29 (re-read Nov 29): listed through then, gone after.
+  if (easternDate() <= "2026-11-29") assert.match(page("black-friday-family-travel-deals.html"), /<h3>LEGOLAND California, Carlsbad, CA<\/h3>/);
+  else assert.doesNotMatch(page("black-friday-family-travel-deals.html"), /<h3>LEGOLAND California, Carlsbad, CA<\/h3>/);
 });
