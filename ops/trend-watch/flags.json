@@ -1,110 +1,70 @@
 {
-  "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-fc68fd6c16",
-      "city": "New York City",
-      "title": "NYC's NYE Wishing Wall returns Dec 1; write your 2027 wishes on Times Square confetti",
-      "links": [
-        {
-          "outlet": "Secret NYC",
-          "url": "https://secretnyc.co/times-square-nye-wishing-wall-2026/",
-          "published": "2026-11-30T16:35Z"
-        }
-      ],
-      "first_seen": "2026-11-30T17:05Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "topic:holiday,new year's eve"
-        ],
-        "novelty": [
-          "returns",
-          "new",
-          "2026",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:dec 1",
-          "place:times square"
-        ]
-      },
-      "matched_terms": [
-        "holiday",
-        "new year's eve",
-        "returns",
-        "new",
-        "2026"
-      ],
-      "score": 8,
-      "priority": "normal"
-    }
-  ],
-  "source_alerts": [
-    {
-      "source_id": "gdelt-new-york-city",
-      "city": "New York City",
-      "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22New+York+City%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc",
-      "kind": "unreachable",
-      "reason": "fetch failed (TypeError)",
-      "detected_at": "2026-11-04T00:04Z"
-    },
-    {
-      "source_id": "gdelt-san-diego",
-      "city": "San Diego",
-      "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22San+Diego%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc",
-      "kind": "unreachable",
-      "reason": "HTTP 429",
-      "detected_at": "2026-11-04T01:07Z"
-    },
-    {
-      "source_id": "gdelt-san-antonio",
-      "city": "San Antonio",
-      "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22San+Antonio%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc",
-      "kind": "unreachable",
-      "reason": "HTTP 429",
-      "detected_at": "2026-11-04T08:04Z"
-    },
-    {
-      "source_id": "gdelt-chicago",
-      "city": "Chicago",
-      "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Chicago%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc",
-      "kind": "unreachable",
-      "reason": "fetch failed (TypeError)",
-      "detected_at": "2026-11-07T15:38Z"
-    },
-    {
-      "source_id": "gdelt-orlando",
-      "city": "Orlando",
-      "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Orlando%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc",
-      "kind": "unreachable",
-      "reason": "robots.txt unreachable (TypeError)",
-      "detected_at": "2026-11-07T22:59Z"
-    },
-    {
-      "source_id": "gdelt-washington-dc",
-      "city": "Washington DC",
-      "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc",
-      "kind": "unreachable",
-      "reason": "HTTP 429",
-      "detected_at": "2026-11-08T20:45Z"
-    },
-    {
-      "source_id": "dc-washingtonian",
-      "city": "Washington DC",
-      "url": "https://washingtonian.com/feed/",
-      "kind": "blocked",
-      "reason": "robots.txt HTTP 403",
-      "detected_at": "2026-11-15T05:05Z"
-    },
-    {
-      "source_id": "nyc-amny-lifestyle",
-      "city": "New York City",
-      "url": "https://www.amny.com/lifestyle/feed/",
-      "kind": "blocked",
-      "reason": "HTTP 403",
-      "detected_at": "2026-11-28T13:05Z"
-    }
-  ]
+ "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
+ "flags": [],
+ "source_alerts": [
+  {
+   "source_id": "gdelt-new-york-city",
+   "city": "New York City",
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22New+York+City%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc",
+   "kind": "unreachable",
+   "reason": "fetch failed (TypeError)",
+   "detected_at": "2026-11-04T00:04Z"
+  },
+  {
+   "source_id": "gdelt-san-diego",
+   "city": "San Diego",
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22San+Diego%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc",
+   "kind": "unreachable",
+   "reason": "HTTP 429",
+   "detected_at": "2026-11-04T01:07Z"
+  },
+  {
+   "source_id": "gdelt-san-antonio",
+   "city": "San Antonio",
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22San+Antonio%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc",
+   "kind": "unreachable",
+   "reason": "HTTP 429",
+   "detected_at": "2026-11-04T08:04Z"
+  },
+  {
+   "source_id": "gdelt-chicago",
+   "city": "Chicago",
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Chicago%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc",
+   "kind": "unreachable",
+   "reason": "fetch failed (TypeError)",
+   "detected_at": "2026-11-07T15:38Z"
+  },
+  {
+   "source_id": "gdelt-orlando",
+   "city": "Orlando",
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Orlando%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc",
+   "kind": "unreachable",
+   "reason": "robots.txt unreachable (TypeError)",
+   "detected_at": "2026-11-07T22:59Z"
+  },
+  {
+   "source_id": "gdelt-washington-dc",
+   "city": "Washington DC",
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc",
+   "kind": "unreachable",
+   "reason": "HTTP 429",
+   "detected_at": "2026-11-08T20:45Z"
+  },
+  {
+   "source_id": "dc-washingtonian",
+   "city": "Washington DC",
+   "url": "https://washingtonian.com/feed/",
+   "kind": "blocked",
+   "reason": "robots.txt HTTP 403",
+   "detected_at": "2026-11-15T05:05Z"
+  },
+  {
+   "source_id": "nyc-amny-lifestyle",
+   "city": "New York City",
+   "url": "https://www.amny.com/lifestyle/feed/",
+   "kind": "blocked",
+   "reason": "HTTP 403",
+   "detected_at": "2026-11-28T13:05Z"
+  }
+ ]
 }

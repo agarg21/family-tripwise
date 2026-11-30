@@ -10,3 +10,11 @@ Lead: Mommy Poppins NYC December list (flag) and its NYE guide. The guide read i
 | cmom.org Dec 26, 2026 event page | No Dec 31, 2026 / NYE event linked | No card; re-search from Dec 7 |
 
 No ages, stroller, viewing-area or security notes posted for Prospect Park. NYPL "Noon Year's Eve" branch events in the lead list are 2025.
+
+## 18:05Z add: Times Square Wishing Wall (trend flag t-fc68fd6c16; lead Secret NYC, Nov 30)
+
+| Source (read 2026-11-30) | Observed | Use |
+|---|---|---|
+| timessquarenyc.org/events/nye-wishing-wall (no page date; © 2026) | "Dec 1, 2026 - Dec 29, 2026", "December 1–29, 11:00 AM - 8:00 PM", "closed on December 25th"; "TSQ Plaza 45-46"; Fee "No Cost"; mobile wall "on the plazas"; online wishes via form or #ConfettiWish; digital wishes after Dec 26 print "on December 31st of the following year" | NYC Christmas page card + "New this season" line to Dec 7 |
+
+No age, stroller, line or indoor/outdoor notes on the page. Confetti-drop wording comes from the lead and the hashtag only; the card says the Alliance collects wishes for the Dec 31 celebration.
