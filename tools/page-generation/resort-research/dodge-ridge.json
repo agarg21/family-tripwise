@@ -1,0 +1,73 @@
+{
+  "slug": "dodge-ridge",
+  "feed_key": "dodge-ridge",
+  "name": "Dodge Ridge",
+  "feed_cams": [
+    {
+      "name": "Dodge Ridge lift top",
+      "role": "summit"
+    }
+  ],
+  "town": "Pinecrest, California",
+  "state": "CA",
+  "region": "West Coast",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://dodgeridge.com/snow-report/",
+    "tickets": "https://dodgeridge.com/winter-tickets-passes/",
+    "lessons": "https://dodgeridge.com/lessons/",
+    "getting_here": "https://dodgeridge.com/how-to-get-here/",
+    "trail_map": "https://dodgeridge.com/trail-maps/",
+    "cams": "https://dodgeridge.com/webcams/"
+  },
+  "opening": {
+    "date": "2026-11-21",
+    "text": "Opening Day was Saturday Nov 21.",
+    "quote": "Opening Day is Saturday Nov 21",
+    "url": "https://dodgeridge.com/"
+  },
+  "facts": [
+    {
+      "field": "lesson_ages",
+      "text": "Lessons are offered for anyone ages 4 and up.",
+      "quote": "We offer programs for anyone ages 4 and up.",
+      "url": "https://dodgeridge.com/lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_price",
+      "text": "Teens and adults 13 and up with their own pass or ticket and gear pay $100 for a group lesson after the discount.",
+      "value": "$100",
+      "price_basis": "per person, ages 13+ adult/teen group lesson, discounted rate for guests with their own pass or ticket and own gear; call the office to apply",
+      "quote": "No, we offer a discount for anyone 13 and up that has their own season pass/lift ticket AND their own gear. Please let us know by giving our office a call to apply that discount to your lesson. The lesson will cost $100 after the discount.",
+      "url": "https://dodgeridge.com/lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "Preferred paid parking in the Motherlode Lot on Saturdays, Sundays and holidays is $40 per vehicle, first come, first served.",
+      "value": "$40",
+      "price_basis": "per vehicle, preferred paid parking, Motherlode Lot, Saturdays, Sundays and holidays",
+      "quote": "in our Motherlode Lot on Saturdays, Sundays and holidays for $40 per vehicle, on a first-come, first-served basis.",
+      "url": "https://dodgeridge.com/how-to-get-here/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "The Cali Pass covers Dodge Ridge, Bear Valley, China Peak and Mountain High, plus 3 free days at 14 more West Coast resorts.",
+      "quote": "Get unlimited access to Dodge Ridge, Bear Valley, China Peak, and Mountain High, plus get 3 FREE days at 14 more West Coast resorts.",
+      "url": "https://dodgeridge.com/winter-tickets-passes/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Child season pass for ages 5 and under is free with an adult, teen, military or senior season pass, limit 2 per paid pass.",
+      "quote": "(Must be 5 or under as of Jan 1, 2027 to be eligible. Free with purchase of Adult / Teen, Military or Senior Season Pass. $99 without a paid pass – Limit 2 free Child passes per paid pass)",
+      "url": "https://dodgeridge.com/winter-tickets-passes/",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "blocked": [],
+  "notes": "Daily lift ticket prices are in a live shop calendar; not on pages read. Dodge Ridge home banner says multi-day lift passes as low as $79 a day, no basis given, skipped.",
+  "publish": true
+}

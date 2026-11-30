@@ -1,0 +1,100 @@
+{
+  "slug": "great-divide",
+  "feed_key": "great-divide",
+  "name": "Great Divide",
+  "feed_cams": [
+    {
+      "name": "Great Divide summit ridge",
+      "role": "summit"
+    }
+  ],
+  "town": "Marysville, Montana",
+  "state": "MT",
+  "region": "Rockies",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://www.skigd.com/weather-and-conditions",
+    "tickets": "https://www.skigd.com/lift-tickets",
+    "lessons": "https://www.skigd.com/lessons",
+    "getting_here": "https://www.skigd.com/directions-parking",
+    "trail_map": "https://www.skigd.com/trail-map",
+    "cams": "https://www.skigd.com/webcam"
+  },
+  "facts": [
+    {
+      "field": "lesson_ages",
+      "text": "Group lessons are for skiers 6+ and snowboarders 7+, two hours, max 8 students per instructor.",
+      "quote": "Ages: Snowboard 7+, Skiers 6+ \u2022 Max: 8 students per instructor",
+      "url": "https://www.skigd.com/lessons",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_price",
+      "text": "Group lessons cost $40 per person for two hours.",
+      "quote": "$40 per person",
+      "url": "https://www.skigd.com/lessons",
+      "observed_on": "2026-11-29",
+      "value": "$40",
+      "price_basis": "Per person, 2-hour group lesson, ages skiers 6+ and snowboarders 7+; lesson only"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "A 2-hour Backyard lesson for ages 3-5 includes equipment rental and needs a parent taking part.",
+      "quote": "2 hour lesson in the Backyard \u2022 Parent Participation Required \u2022 Includes equipment rental \u2022 Ages 3-5",
+      "url": "https://www.skigd.com/lessons",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_price",
+      "text": "The Backyard lesson for ages 3-5 is $20 per person.",
+      "quote": "$20 per person",
+      "url": "https://www.skigd.com/lessons",
+      "observed_on": "2026-11-29",
+      "value": "$20",
+      "price_basis": "Per child, 2-hour Backyard lesson, ages 3-5, includes equipment rental, parent participation required"
+    },
+    {
+      "field": "lesson_price",
+      "text": "Private lessons are $60 per person for one hour, all ages.",
+      "quote": "$60 per person",
+      "url": "https://www.skigd.com/lessons",
+      "observed_on": "2026-11-29",
+      "value": "$60",
+      "price_basis": "Per person, 1-hour private lesson, all ages and skill levels"
+    },
+    {
+      "field": "deal",
+      "text": "While terrain is limited, day tickets are $25 and Friday night skiing is $15; full-season prices apply once fully open.",
+      "quote": "While terrain is limited, day tickets are $25 and Friday night skiing is $15.",
+      "url": "https://www.skigd.com/lift-tickets",
+      "observed_on": "2026-11-29",
+      "value": "$25",
+      "price_basis": "Day ticket price while terrain is limited, no age group stated on the page; full-season prices take effect once fully open"
+    },
+    {
+      "field": "deal",
+      "text": "Three-ticket punch deal: 3 adult all-day tickets for $135 (a $195 value), transferable and never expire.",
+      "quote": "3 adult all-day lift tickets (a $195.00 value) for just $135.00. These are fully transferable and never expire.",
+      "url": "https://www.skigd.com/lift-tickets",
+      "observed_on": "2026-11-29",
+      "value": "$135",
+      "price_basis": "3 adult all-day lift tickets total, a bundle, transferable"
+    },
+    {
+      "field": "drive_estimate",
+      "text": "The resort says it is just 30 minutes from Helena.",
+      "quote": "Just 30 minutes from Helena - and the road ends at our front door.",
+      "url": "https://www.skigd.com/directions-parking",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "Four tiers of main-level parking plus an overflow lot; busy days can fill up and carpooling is encouraged.",
+      "quote": "Four tiers of main-level parking plus an overflow lot; holidays and powder weekends can fill up so carpooling is encouraged.",
+      "url": "https://www.skigd.com/directions-parking",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "publish": true,
+  "notes": "Standard full-season day ticket prices are not tied to adult/child labels in the page text; skipped. Home page says open Friday, Saturday and Sunday."
+}

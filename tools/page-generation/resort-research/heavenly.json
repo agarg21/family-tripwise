@@ -1,0 +1,114 @@
+{
+ "slug": "heavenly",
+ "feed_key": "heavenly",
+ "name": "Heavenly",
+ "feed_cams": [
+  {
+   "name": "Lake Tahoe summit view",
+   "role": "summit"
+  },
+  {
+   "name": "Heavenly lift top view",
+   "role": "summit"
+  },
+  {
+   "name": "Heavenly summit overlooking Lake Tahoe",
+   "role": "summit"
+  },
+  {
+   "name": "Heavenly lift base",
+   "role": "base"
+  }
+ ],
+ "town": "South Lake Tahoe, California",
+ "state": "CA",
+ "region": "West Coast",
+ "observed_on": "2026-11-29",
+ "links": {
+  "tickets": "https://www.skiheavenly.com/plan-your-trip/lift-access/tickets.aspx",
+  "lessons": "https://www.skiheavenly.com/plan-your-trip/ski-and-ride-lessons.aspx",
+  "getting_here": "https://www.skiheavenly.com/explore-the-resort/about-the-resort/getting-here-and-parking.aspx",
+  "deals": "https://www.skiheavenly.com/plan-your-trip/stay/heavenly-vacation-deals.aspx",
+  "cams": "https://www.skiheavenly.com/the-mountain/mountain-conditions/mountain-cams.aspx"
+ },
+ "facts": [
+  {
+   "field": "child_ticket_ages",
+   "text": "Heavenly lists a child ticket age group of ages 5 to 12.",
+   "quote": "Child (Ages 5 - 12)",
+   "url": "https://www.skiheavenly.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "child_ticket_ages",
+   "text": "Heavenly lists children ages 0 to 12 as one group.",
+   "quote": "Children (Ages 0-12)",
+   "url": "https://www.skiheavenly.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_ages",
+   "text": "Kids as young as 3 can enroll in ski programs; snowboard lessons typically start at ages 5 to 7.",
+   "quote": "Kids as young as 3 can enroll in ski programs. Snowboard lessons typically start at age 5–7.",
+   "url": "https://www.skiheavenly.com/travel-guide/heavenly-family-ski-guide.aspx",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "childcare",
+   "text": "On-site licensed child care takes children from 6 weeks to 6 years old.",
+   "quote": "Children aged 6 weeks to 6 years enjoy a play-based, fun, learning environment led by our caring professionally trained staff.",
+   "url": "https://www.skiheavenly.com/plan-your-trip/childcare.aspx",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "season_pass",
+   "text": "Epic Pass holders get 20% off food, lodging and group lessons at Heavenly.",
+   "quote": "As an Epic Pass holder, you get benefits like 20% off food, lodging, group lessons and more. See our",
+   "url": "https://www.skiheavenly.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "deal",
+   "text": "An Epic Pass sale on the home page ends December 7.",
+   "quote": "Unlock the maximum savings with an Epic Pass. Hurry, sale ends December 7.",
+   "url": "https://www.skiheavenly.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "deal",
+   "text": "First-timer lessons promise a free fourth lesson if you cannot do a qualifying green run by your third.",
+   "quote": "Learn to conquer a qualifying green run by your third lesson or enjoy your fourth lesson with us—absolutely free.",
+   "url": "https://www.skiheavenly.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "nearest_airport",
+   "text": "Reno Tahoe Airport is about a 1 hour 5 minute drive from Heavenly Village.",
+   "quote": "The drive takes rughly 1 hour and 5 minutes depending on traffic and weather conditions.",
+   "url": "https://www.skiheavenly.com/explore-the-resort/about-the-resort/getting-here-and-parking.aspx",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "parking",
+   "text": "California Base Area peak-period parking is $20 for 3 or fewer people and free for 4 or more.",
+   "value": "$20",
+   "price_basis": "California Base Area, peak periods, for 3 or fewer people; reservation required",
+   "quote": "A: At the California Base Area, parking during peak periods will cost $20 for 3 or fewer people. For 4+, it will be free.",
+   "url": "https://www.skiheavenly.com/explore-the-resort/about-the-resort/getting-here-and-parking.aspx",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "tubing",
+   "text": "Heavenly has a multi-lane tubing hill near the top of the gondola.",
+   "quote": "For high-energy kids (and parents!), the multi-lane tubing hill is a highlight.",
+   "url": "https://www.skiheavenly.com/travel-guide/heavenly-family-ski-guide.aspx",
+   "observed_on": "2026-11-29"
+  }
+ ],
+ "publish": true,
+ "blocked": [
+  "https://www.skiheavenly.com/plan-your-trip/lift-access/tickets.aspx",
+  "https://www.skiheavenly.com/plan-your-trip/lift-access/passes.aspx"
+ ],
+ "notes": "Lift ticket pages are robots-blocked, so no day ticket prices. Child care day rates lack clear labels in page text and were skipped."
+}

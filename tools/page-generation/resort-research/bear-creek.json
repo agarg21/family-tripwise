@@ -1,0 +1,104 @@
+{
+  "slug": "bear-creek",
+  "feed_key": "bear-creek",
+  "name": "Bear Creek",
+  "feed_cams": [
+    {
+      "name": "Bear Creek base area",
+      "role": "base"
+    },
+    {
+      "name": "Bear Creek base area",
+      "role": "base"
+    }
+  ],
+  "town": "Macungie, Pennsylvania",
+  "state": "PA",
+  "region": "Mid-Atlantic",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://www.bcmountainresort.com/activities/ski-snowboarding/ski-conditions/",
+    "tickets": "https://www.bcmountainresort.com/activities/ski-snowboarding/lift-tickets-packages/",
+    "lessons": "https://www.bcmountainresort.com/activities/ski-snowboarding/lessons-and-beginner-guide/",
+    "deals": "https://www.bcmountainresort.com/",
+    "cams": "https://www.bcmountainresort.com/activities/ski-snowboarding/mountain-webcam/"
+  },
+  "facts": [
+    {
+      "field": "child_ticket_ages",
+      "text": "Youth tickets (with seniors 61-69) cover ages 6 to 18; adult tickets are ages 19 to 60.",
+      "quote": "Ages 6-18 & 61-69. Valid open to Close.",
+      "url": "https://www.bcmountainresort.com/activities/ski-snowboarding/lift-tickets-packages/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "kids_ski_free",
+      "text": "Children 5 and under ski free, but the ticket must be picked up in person at Guest Services.",
+      "quote": "Valid Open to Close. Must purchase in-person at Guest Services.",
+      "url": "https://www.bcmountainresort.com/activities/ski-snowboarding/lift-tickets-packages/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "childcare",
+      "text": "Bear Creek no longer offers a daycare.",
+      "quote": "No. We no longer offer a daycare at Bear Creek.",
+      "url": "https://www.bcmountainresort.com/activities/ski-snowboarding/lift-tickets-packages/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Group lesson package is for ages 8 and up; ages 4-5 take one-on-one private lessons.",
+      "quote": "Includes a 2-hour group lesson for ages 8 and up",
+      "url": "https://www.bcmountainresort.com/activities/ski-snowboarding/lessons-and-beginner-guide/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_price",
+      "text": "Young children's private lesson (ages 4-5, 1 hour) starts at $199 and includes rental equipment.",
+      "quote": "Cost: Starting at $199",
+      "url": "https://www.bcmountainresort.com/activities/ski-snowboarding/lessons-and-beginner-guide/",
+      "observed_on": "2026-11-29",
+      "value": "$199",
+      "price_basis": "Per child, 1-hour private lesson for ages 4-5, 'starting at' price, rental equipment included"
+    },
+    {
+      "field": "lesson_price",
+      "text": "Beginner group lesson package with lift ticket and rentals starts at $137 on weekdays, $205 on weekends and holidays.",
+      "quote": "Cost: Starting at $137/package (Weekdays/Non-Holiday), Starting at $205/package (Weekends/Holidays), $75/Lesson only (does not include lift ticket or rental equipment)",
+      "url": "https://www.bcmountainresort.com/activities/ski-snowboarding/lessons-and-beginner-guide/",
+      "observed_on": "2026-11-29",
+      "value": "$137",
+      "price_basis": "Per person, 2-hour group lesson package (lift ticket, rentals, lesson), ages 8 and up, 'starting at' weekday price; $205 weekends/holidays"
+    },
+    {
+      "field": "kids_ski_free",
+      "text": "Children 5 and under get a free extended-day lift ticket (to 9pm) with a young children's private lesson.",
+      "quote": "complimentary extended day lift ticket valid until 9pm (ticket is not transferable)",
+      "url": "https://www.bcmountainresort.com/activities/ski-snowboarding/lessons-and-beginner-guide/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Black Friday 3-Pack lift ticket sale runs November 27-30, three days at a preseason price.",
+      "quote": "IT\u2019S BACK! Our popular Black Friday 3-Pack Lift Ticket Sale returns November 27-30. Grab three days on the mountain at a special preseason price and get ready for an incredible winter at Bear Creek.",
+      "url": "https://www.bcmountainresort.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "Bear Creek offers plenty of free parking, with a weekend and holiday shuttle from the lots.",
+      "quote": "Bear Creek offers plenty of free parking.",
+      "url": "https://www.bcmountainresort.com/activities/ski-snowboarding/lessons-and-beginner-guide/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "beginner_area",
+      "text": "A Discovery teaching area sits at the base of the mountain just off the plaza for beginner lessons.",
+      "quote": "you can proceed to the Discovery teaching area located at the base of the mountain (just off the plaza)",
+      "url": "https://www.bcmountainresort.com/activities/ski-snowboarding/lessons-and-beginner-guide/",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "publish": true,
+  "notes": "Adult/child day ticket dollar amounts are not tied to labels in the page text, so skipped. Lift ticket adds a $5 RFID card fee."
+}

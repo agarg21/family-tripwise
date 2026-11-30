@@ -1,0 +1,90 @@
+{
+  "slug": "kirkwood",
+  "feed_key": "kirkwood",
+  "name": "Kirkwood",
+  "feed_cams": [
+    {
+      "name": "Solitude lift base",
+      "role": "base"
+    },
+    {
+      "name": "Kirkwood base lifts",
+      "role": "base"
+    }
+  ],
+  "town": "Kirkwood, California",
+  "state": "CA",
+  "region": "West Coast",
+  "observed_on": "2026-11-29",
+  "links": {
+    "tickets": "https://www.kirkwood.com/plan-your-trip/lift-access/tickets.aspx",
+    "lessons": "https://www.kirkwood.com/plan-your-trip/ski-and-ride-lessons.aspx",
+    "deals": "https://www.kirkwood.com/plan-your-trip/stay/kirkwood-vacation-deals.aspx",
+    "cams": "https://www.kirkwood.com/the-mountain/mountain-conditions/mountain-cams.aspx"
+  },
+  "facts": [
+    {
+      "field": "child_ticket_ages",
+      "text": "The ticket form lists children as ages 5 to 12.",
+      "quote": "Child (Ages 5 - 12)",
+      "url": "https://www.kirkwood.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Epic Pass holders get 20% off food, lodging, group lessons and more.",
+      "quote": "As an Epic Pass holder, you get benefits like 20% off food, lodging, group lessons and more.",
+      "url": "https://www.kirkwood.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Cyber Sale: up to 35% off lodging; the sale ends December 7.",
+      "quote": "Save up to 35% on lodging during the Cyber Sale. Unlock the maximum savings with an Epic Pass. Hurry, sale ends December 7.",
+      "url": "https://www.kirkwood.com/plan-your-trip/stay/kirkwood-vacation-deals.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "childcare",
+      "text": "Kirkwood has no childcare; children 3 and up can take a Ski and Ride School lesson.",
+      "quote": "Childcare is not offered at Kirkwood. If your child is 3+, you can book a lesson at our Ski and Ride School.",
+      "url": "https://www.kirkwood.com/explore-the-resort/about-the-resort/kirkwood-basecamp.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Half-day morning lessons for ages 3 to 4 run 10:00am to 12:30pm.",
+      "quote": "Half-Day AM Lessons (ages 3-4): 10:00am - 12:30pm",
+      "url": "https://www.kirkwood.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "beginner_area",
+      "text": "Timber Creek is Kirkwood's dedicated beginner learning area with gentle terrain.",
+      "quote": "Kirkwood's hub for beginner skiers and snowboarders. Our dedicated learning area features gentle terrain and provides a stress-free setting where you can practice your turns, stops, and get comfortable on the mountain.",
+      "url": "https://www.kirkwood.com/the-mountain/about-the-mountain/timber-creek.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "Parking reservations are required for any lot on weekends and peak periods.",
+      "quote": "Parking Reservations are required for any lot at Kirkwood on weekends and peak periods.",
+      "url": "https://www.kirkwood.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "Vehicles with four or more people park free in the preferred VIP lots.",
+      "quote": "Vehicles with four or more people park for free in our preferred VIP lots.",
+      "url": "https://www.kirkwood.com/explore-the-resort/about-the-resort/kirkwood-basecamp.aspx",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "blocked": [
+    "https://www.kirkwood.com/plan-your-trip/lift-access/tickets.aspx",
+    "https://www.kirkwood.com/search/search-results.aspx?search=Lift%20Tickets",
+    "https://news.vailresorts.com/2026-11-20-Kirkwood-Mountain-Resort-to-Open-Monday,-Nov-23,-Nearly-Two-Weeks-Early-Following-Significant-Early-Season-Snowfall"
+  ],
+  "notes": "Ticket pages blocked by robots, so no day-ticket prices. The hours page still says Dec 4 opening while a Vail Resorts headline (not readable) says Nov 23; no opening date recorded.",
+  "publish": true
+}

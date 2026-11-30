@@ -1,0 +1,73 @@
+{
+ "slug": "ski-santa-fe",
+ "feed_key": "ski-santa-fe",
+ "name": "Ski Santa Fe",
+ "feed_cams": [
+  {
+   "name": "Chairlift and trail",
+   "role": "trail"
+  },
+  {
+   "name": "Santa Fe Express base",
+   "role": "base"
+  }
+ ],
+ "town": "Santa Fe, New Mexico",
+ "state": "NM",
+ "region": "Southwest",
+ "observed_on": "2026-11-29",
+ "links": {
+  "report": "https://www.skisantafe.com/conditions/lift-trail-report",
+  "tickets": "https://www.skisantafe.com/tickets-passes/day-tickets",
+  "lessons": "https://www.skisantafe.com/lessons-rentals/adult-lessons",
+  "getting_here": "https://www.skisantafe.com/getting-here/shuttle",
+  "cams": "https://www.skisantafe.com/conditions/webcams"
+ },
+ "facts": [
+  {
+   "field": "child_ticket_ages",
+   "text": "Lift ticket categories include Child (6-12) and Young Children (0-5).",
+   "quote": "Child (6-12)",
+   "url": "https://www.skisantafe.com/tickets-passes/day-tickets",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "kids_ski_free",
+   "text": "A Young Children (0-5) ticket category is listed on the day ticket page.",
+   "quote": "Young Children (0-5)",
+   "url": "https://www.skisantafe.com/tickets-passes/day-tickets",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_ages",
+   "text": "Adult lessons are for ages 12 and up.",
+   "quote": "AGES 12 AND UP",
+   "url": "https://www.skisantafe.com/lessons-rentals/adult-lessons",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "drive_estimate",
+   "text": "The resort is 16 miles from the Santa Fe Plaza.",
+   "quote": "Just 16 miles from the Santa Fe Plaza",
+   "url": "https://www.skisantafe.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "shuttle",
+   "text": "The RTD Mountain Trail Bus runs daily from the City of Santa Fe to Ski Santa Fe, with gear racks.",
+   "quote": "The RTD Mountain Trail Bus Route is a daily public transportation service available from the City of Santa Fe to Ski Santa Fe. This convenient and affordable option eliminates the need to drive, allowing you to relax and enjoy the scenic ride up the mountain.",
+   "url": "https://www.skisantafe.com/getting-here/shuttle",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "snowmaking",
+   "text": "Opening day for 2026/27 was November 26th, 2026.",
+   "quote": "2026/27 Opening Day - November 26th, 2026.",
+   "url": "https://www.skisantafe.com/tickets-passes/day-tickets",
+   "observed_on": "2026-11-29"
+  }
+ ],
+ "publish": true,
+ "blocked": [],
+ "notes": "Day ticket prices ($110, $132) are printed without clear category labels, so they are not recorded."
+}

@@ -95,7 +95,8 @@
   const [hh, mm] = new Date(live.read_at).toLocaleTimeString("en-GB", { timeZone: r.tz ?? "America/New_York", hour: "2-digit", minute: "2-digit", hour12: false }).split(":").map(Number);
   const mins = (hh % 24) * 60 + mm;
   if (mins < 9 * 60 + 30 || mins > 15 * 60 + 30) return null;
-  const near = (got, known) => Array.isArray(got) && typeof known === "number" && Math.abs(got[1] - known) <= known * 0.2;
+  // A research-only resort has no known totals yet (D64): its count shows when the page's own total is 2 or more.
+  const near = (got, known) => Array.isArray(got) && (typeof known === "number" ? Math.abs(got[1] - known) <= known * 0.2 : r.research_only === true && got[1] >= 2 && got[0] <= got[1]);
   const lifts = near(live.lifts, r.lifts_total) ? live.lifts : null;
   const trails = near(live.trails, r.trails_total) ? live.trails : null;
   if (!lifts && !trails) return null;
@@ -191,21 +192,24 @@
   // Fixed grade pills (owner 11-25); the overall chip only when no grade could be read, or for an older read.
   const grades = read.grades ?? [];
   const known = grades.some((g) => g.value);
-  const pills = known ? `<ul class="cam-grades">${read.stake ? `<li><span>Snow stake</span> <strong>${e(read.stake.replace(/^Snow stake: /, ""))}</strong></li>` : ""}${grades.map((g) => `<li class="cam-grade-${e(g.tone)}"><span>${e(g.label)}</span> <strong>${e(g.value ?? "Can't tell")}</strong></li>`).join("")}</ul>
-        ` : "";
+  // Only what the cams showed gets a pill; the rest is one quiet line (persona P1 11-29: five "Can't tell" cards).
+  const unknown = grades.filter((g) => !g.value).map((g) => g.label.toLowerCase());
+  const pills = known ? `<ul class="cam-grades">${read.stake ? `<li><span>Snow stake</span> <strong>${e(read.stake.replace(/^Snow stake: /, ""))}</strong></li>` : ""}${grades.filter((g) => g.value).map((g) => `<li class="cam-grade-${e(g.tone)}"><span>${e(g.label)}</span> <strong>${e(g.value)}</strong></li>`).join("")}</ul>
+        ${unknown.length ? `<p class="holiday-note">Couldn't tell from the cams: ${e(unknown.join(", "))}.</p>
+        ` : ""}` : "";
   return `<section id="ski-answer" class="container answer-box cam-read" aria-label="Cam read now">
         ${statusBlock}
         <p class="cam-read-label">What our webcam check shows · ${e(when)}${stale ? " (older read)" : ""}</p>
         ${closed}${known && !stale ? "" : `<p class="cam-read-head"><span class="cam-read-chip deal-verdict-${e(variant)}">${e(chip)}</span>${!known && read.line ? ` <strong>${e(read.line)}</strong>` : ""}</p>
         `}${pills}${!known && read.fields.length ? `<ul class="deal-chips">${read.fields.map((f) => `<li>${e(f)}</li>`).join("")}</ul>
-        ` : ""}<p class="holiday-note">We look at ${poss(r.name)} public webcams about once an hour from 7am to 4pm Eastern${zoneLabel(r) === "MT" ? " (5am to 2pm MT)" : zoneLabel(r) === "PT" ? " (4am to 1pm PT)" : ""} and describe what the pictures show (${e(read.cams_used)} of ${e(read.cams_total)} cams readable this time${stale ? ", more than 90 minutes ago" : ""}). It's our reading, not ${poss(r.name)} own report.</p>
+        ` : ""}<p class="holiday-note">We look at ${poss(r.name)} public webcams about once an hour from 7am to 4pm Eastern${zoneLabel(r) === "MT" ? " (5am to 2pm MT)" : zoneLabel(r) === "PT" ? " (4am to 1pm PT)" : zoneLabel(r) === "CT" ? " (6am to 3pm CT)" : zoneLabel(r) === "AKT" ? " (3am to noon AKT)" : ""} and describe what the pictures show (${e(read.cams_used)} of ${e(read.cams_total)} cams readable this time${stale ? ", more than 90 minutes ago" : ""}). It's our reading, not ${poss(r.name)} own report.</p>
         ${stale ? `<p><strong>Older read: check ${poss(r.name)} live cams before you leave.</strong></p>
         ` : ""}${fc}<p>${camLink}</p>
       </section>`;
 }
   function camTable(r, read) {
   if (read.state === "none") {
-    return `<p>${r.cams_note ? `${e(r.cams_note)} (see ${poss(r.name)} own <a href="${e(r.cam_page)}">cam page</a>, ${r.cams_from_feed ? "as listed in our cam feed" : "read"} ${short(r.observed_on)})` : `${poss(r.name)} ${r.cams.length} public cams, as named on its <a href="${e(r.cam_page)}">cam page</a> (read ${short(r.observed_on)})`}: ${r.cams.map((c) => e(c.name)).join(", ")}. ${read.js ? "Each cam's last read time shows here with JavaScript on." : r.history_below || read.had ? "Each cam's last read time shows here at our next recent read." : "Once our reads start, each cam's last read time shows here."}</p>`;
+    return `<p>${r.cams_note ? `${e(r.cams_note)} (see ${poss(r.name)} own <a href="${e(r.cam_page)}">cam page</a>, ${r.cams_from_feed ? "as listed in our cam feed" : "read"} ${short(r.observed_on)})` : `${poss(r.name)} ${r.cams.length} public cam${r.cams.length === 1 ? "" : "s"}, as named on its <a href="${e(r.cam_page)}">cam page</a> (read ${short(r.observed_on)})`}: ${r.cams.map((c) => e(c.name)).join(", ")}. ${read.js ? "Each cam's last read time shows here with JavaScript on." : r.history_below || read.had ? "Each cam's last read time shows here at our next recent read." : "Once our reads start, each cam's last read time shows here."}</p>`;
   }
   const byName = new Map((read.cams ?? []).map((c) => [c.name, c]));
   // No cam readable at the last check (night, frozen feeds): one line instead of a table of "No read" rows (persona P2, 11-18).
@@ -221,7 +225,7 @@
   }).join("\n");
   return `<div class="holiday-table-wrap">
           <table class="holiday-table">
-            <caption><span>${r.cams_note ? e(r.cams_note) : `${poss(r.name)} ${r.cams.length} public cams, as named on its cam page`} (read ${short(r.observed_on)}).</span></caption>
+            <caption><span>${r.cams_note ? e(r.cams_note) : `${poss(r.name)} ${r.cams.length} public cam${r.cams.length === 1 ? "" : "s"}, as named on its cam page`} (read ${short(r.observed_on)}).</span></caption>
             <thead><tr><th scope="col">Cam</th><th scope="col">What we read from it</th><th scope="col" class="cam-read-time">Last read (${zoneLabel(r)})</th></tr></thead>
             <tbody>
 ${rows}

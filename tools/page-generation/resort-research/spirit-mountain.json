@@ -1,0 +1,99 @@
+{
+ "slug": "spirit-mountain",
+ "feed_key": "spirit-mountain",
+ "name": "Spirit Mountain",
+ "feed_cams": [
+  {
+   "name": "Spirit Mountain lift top",
+   "role": "summit"
+  }
+ ],
+ "town": "Duluth, Minnesota",
+ "state": "MN",
+ "region": "Midwest",
+ "observed_on": "2026-11-29",
+ "links": {
+  "report": "https://spiritmt.com/current-conditions/",
+  "tickets": "https://spiritmt.com/winter/tickets-rentals/",
+  "lessons": "https://spiritmt.com/winter/lessons/",
+  "cams": "https://spiritmt.com/live-cam/"
+ },
+ "opening": {
+  "date": "2026-11-29",
+  "text": "Spirit Mountain was open Nov 29, 10am to 5pm, with some runs running.",
+  "quote": "We’re open again today from 10am-5pm! Powder Monkey, Bindle Stiff, and Downhill Musher will be open.",
+  "url": "https://spiritmt.com/"
+ },
+ "facts": [
+  {
+   "field": "child_ticket_ages",
+   "text": "Spirit Mountain lists a youth ticket for ages 6 to 12.",
+   "quote": "Youth 6-12",
+   "url": "https://spiritmt.com/winter/tickets-rentals/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_ages",
+   "text": "Wee Ski & Wee Board lessons are for ages 2 to 5.",
+   "quote": "Wee Ski & Wee Board (Ages 2-5)",
+   "url": "https://spiritmt.com/winter/lessons/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_ages",
+   "text": "Spirit Kids group lessons are for ages 6 to 12, all abilities.",
+   "quote": "Good for ages 6-12. All abilities welcome.",
+   "url": "https://spiritmt.com/winter/lessons/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_price",
+   "text": "Spirit Kids 2-hour group lesson is $75; rental and lift ticket are $20 each as add-ons.",
+   "value": "$75",
+   "price_basis": "per child, Spirit Kids group lesson (ages 6-12), 2 hours; add-ons $20 each",
+   "quote": "2 hour lesson = $75. Available from 10am-12pm or 1pm-3pm. Add-on rental for $20, add-on lift ticket for $20.",
+   "url": "https://spiritmt.com/winter/lessons/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_price",
+   "text": "Spirit Kids 4-hour group lesson is $140 and lunch is included.",
+   "value": "$140",
+   "price_basis": "per child, Spirit Kids group lesson (ages 6-12), 4 hours with lunch; add-ons $20 each",
+   "quote": "4 hour lesson = $140. Available from 10am-3pm with a 1 hour lunch from 12-1 (lunch is included). Add-on rental for $20, add-on lift ticket for $20.",
+   "url": "https://spiritmt.com/winter/lessons/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "kids_ski_free",
+   "text": "Every 4th grader can ski and snowboard free in Minnesota with the 4th Grade Passport.",
+   "quote": "The 4th Grade Passport offers every 4th grade student the opportunity to ski and snowboard for free in Minnesota!",
+   "url": "https://spiritmt.com/winter/season-passes/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "season_pass",
+   "text": "Indy Pass holders get 2 free days at Spirit plus a third discounted day.",
+   "quote": "Indy passholders receive 2 free days of skiing at Spirit plus a 3rd discounted day.",
+   "url": "https://spiritmt.com/winter/season-passes/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "tubing",
+   "text": "Snow tubing is for ages 3 and older, with a lift to carry tubers back up.",
+   "quote": "Snow Tubing is the perfect family activity for those ages 3 and older.",
+   "url": "https://spiritmt.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "beginner_area",
+   "text": "Spirit Mountain has a Prospector Beginner Area.",
+   "quote": "Prospector Beginner Area",
+   "url": "https://spiritmt.com/current-conditions/",
+   "observed_on": "2026-11-29"
+  }
+ ],
+ "publish": true,
+ "blocked": [],
+ "notes": "Day ticket prices are in a table whose figures were not in the page text, so no day ticket facts. Ticket counter vs online pricing not shown."
+}

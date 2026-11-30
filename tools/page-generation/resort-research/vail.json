@@ -1,0 +1,151 @@
+{
+  "slug": "vail",
+  "feed_key": "vail",
+  "name": "Vail",
+  "feed_cams": [
+    {
+      "name": "Vail summit snowgun view",
+      "role": "summit"
+    },
+    {
+      "name": "Vail summit ridge view",
+      "role": "summit"
+    },
+    {
+      "name": "Vail summit ridge view",
+      "role": "summit"
+    },
+    {
+      "name": "Vail high alpine ridge",
+      "role": "summit"
+    },
+    {
+      "name": "Vail Snow Stake",
+      "role": "stake"
+    }
+  ],
+  "town": "Vail, Colorado",
+  "state": "CO",
+  "region": "Rockies",
+  "observed_on": "2026-11-29",
+  "links": {
+    "tickets": "https://www.vail.com/plan-your-trip/lift-access/tickets.aspx",
+    "lessons": "https://www.vail.com/plan-your-trip/ski-and-ride-lessons.aspx",
+    "getting_here": "https://www.vail.com/explore-the-resort/about-the-resort/getting-here.aspx",
+    "deals": "https://www.vail.com/plan-your-trip/stay/vail-vacation-deals.aspx",
+    "cams": "https://www.vail.com/the-mountain/mountain-conditions/mountain-cams.aspx"
+  },
+  "opening": {
+    "date": null,
+    "text": "Vail's hours page says winter 2026/27 is open for the season.",
+    "quote": "Winter 2026/27 Open For The Season!",
+    "url": "https://www.vail.com/explore-the-resort/about-the-resort/hours-of-operation.aspx"
+  },
+  "facts": [
+    {
+      "field": "child_ticket_ages",
+      "text": "Vail's ticket age picker lists Child as ages 5 to 12.",
+      "quote": "Child (Ages 5 - 12)",
+      "url": "https://www.vail.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "child_ticket_ages",
+      "text": "Vail's ticket age picker lists Adult as ages 13 to 64.",
+      "quote": "Adult (Ages 13 - 64)",
+      "url": "https://www.vail.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Epic Pass holders get 20% off food, lodging, group lessons and more with Epic Mountain Rewards.",
+      "quote": "As an Epic Pass holder, you get benefits like 20% off food, lodging, group lessons and more.",
+      "url": "https://www.vail.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Half-day child group lessons are for ages 3 to 4.",
+      "quote": "Half Day (Ages 3-4):",
+      "url": "https://www.vail.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Full-day child group lessons are for ages 3 to 6.",
+      "quote": "Full Day (Ages 3-6):",
+      "url": "https://www.vail.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "A second full-day child group lesson is for ages 7 to 15.",
+      "quote": "Full Day (Ages 7-15):",
+      "url": "https://www.vail.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "All children must be potty trained to take part in ski and snowboard school lessons.",
+      "quote": "Yes, all children are required to be potty trained to participate in Ski and Snowboard School lessons.",
+      "url": "https://www.vail.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "childcare",
+      "text": "Vail does not currently offer childcare services.",
+      "quote": "We do not currently offer childcare services at Vail.",
+      "url": "https://www.vail.com/explore-the-resort/about-the-resort/vail-basecamp.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Learn to reach a green run by your third lesson or get your fourth lesson free.",
+      "quote": "Learn to conquer a qualifying green run by your third lesson or enjoy your fourth lesson with us—absolutely free.",
+      "url": "https://www.vail.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Cyber Sale: up to 35% off lodging, with sale ending December 7.",
+      "quote": "Save up to 35% on lodging during the Cyber Sale. Unlock the maximum savings with an Epic Pass. Hurry, sale ends December 7. Click for more offer details.",
+      "url": "https://www.vail.com/plan-your-trip/stay/vail-vacation-deals.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "tubing",
+      "text": "Sage Outdoor Adventures tubing runs daily mid-December to early April, 90-minute sessions, for ages 4 and up.",
+      "quote": "Sage Outdoor Adventures Snow Tubing runs sessions daily from mid-December through early April. Sessions are 90 minutes, include all gear, and are suitable for ages 4 and up.",
+      "url": "https://www.vail.com/travel-guide/activities-in-vail-besides-skiing.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "shuttle",
+      "text": "Vail offers free bus service in Vail Village and Lionshead Village.",
+      "quote": "Vail offers free bus services in Vail Village and Lionshead Village.",
+      "url": "https://www.vail.com/explore-the-resort/about-the-resort/vail-basecamp.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "The town offers free parking in satellite areas served by its free transit system.",
+      "quote": "As an additional option, the town offers free parking in satellite areas serviced by the town’s free transit system.",
+      "url": "https://www.vail.com/explore-the-resort/about-the-resort/getting-here.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "nearest_airport",
+      "text": "Vail is 119 miles west of Denver International Airport and 97 miles from downtown Denver.",
+      "quote": "Vail is located 119 miles west of Denver International Airport (DEN) and 97 miles from downtown Denver.",
+      "url": "https://www.vail.com/explore-the-resort/about-the-resort/getting-here.aspx",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "publish": true,
+  "blocked": [
+    "https://www.vail.com/plan-your-trip/lift-access/tickets.aspx",
+    "https://www.vail.com/plan-your-trip/lift-access/passes.aspx",
+    "https://www.vail.com/explore-the-resort/activities-and-events/winter-activities/adventure-ridge-activities/scenic-gondola-ride.aspx"
+  ],
+  "notes": "Ticket and pass pages blocked by robots; no day ticket dollar prices read."
+}

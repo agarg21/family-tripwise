@@ -1,0 +1,58 @@
+{
+  "slug": "mt-shasta-ski-park",
+  "feed_key": "mt-shasta-ski-park",
+  "name": "Mt Shasta Ski Park",
+  "feed_cams": [
+    {
+      "name": "Mt Shasta summit view",
+      "role": "summit"
+    }
+  ],
+  "town": "Mt. Shasta, California",
+  "state": "CA",
+  "region": "West Coast",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://www.skipark.com/winter/conditions",
+    "tickets": "https://www.skipark.com/winter/lift-tickets-1",
+    "lessons": "https://www.skipark.com/winter/lessons",
+    "getting_here": "https://www.skipark.com/winter/roads",
+    "trail_map": "https://www.skipark.com/winter/trail-map-stats",
+    "cams": "https://www.skipark.com/winter/conditions"
+  },
+  "facts": [
+    {
+      "field": "child_ticket_ages",
+      "text": "Lift ticket ages: Adult 13-64, Senior 65+, Junior 8-12, and Pup 7 and under.",
+      "quote": "Adult = 13 - 64 | Senior = 65+ | Junior = 8 - 12 | Pup = 7 & Under",
+      "url": "https://www.skipark.com/winter/lift-tickets-1",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "The 26/27 Indy Add-On Pass is on sale for Mt. Shasta Ski Park passholders.",
+      "quote": "The 26/27 Indy Add-On Pass is now on sale.",
+      "url": "https://www.skipark.com/winter/season-passes",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "A Mt. Shasta season pass includes 3 free days at 18 additional Western US winter destinations.",
+      "quote": "Receive 3 FREE days at 18 additional premier winter destinations around the Western US with your Mt. Shasta Ski Park season pass.",
+      "url": "https://www.skipark.com/winter/season-passes",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Active duty, veterans and retired military pay $50 for a lift ticket any day of the week, with ID.",
+      "value": "$50",
+      "price_basis": "per person, one lift ticket, any day, active duty, veterans and retired military with ID",
+      "quote": "We are proud to offer $50 lift tickets any day of the week to all active duty, veterans, and retired military personnel with ID.",
+      "url": "https://www.skipark.com/winter/lift-tickets-1",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "blocked": [],
+  "notes": "Adult and child day ticket prices are in a live shop, not in the page text read. Lesson prices are shown at the holiday rate online with weekday and weekend discounts applied in the cart.",
+  "publish": true
+}

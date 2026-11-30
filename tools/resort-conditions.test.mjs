@@ -1,6 +1,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { resortData, resortPage, validateResort, camRead, drawnRead, FEED_URL, clientScript } from "./page-generation/resort-conditions-page.mjs";
+// These tests pin the hand-kept records; the D64 sprint facts have their own tests (tools/resort-research.test.mjs).
+process.env.NO_RESORT_RESEARCH = "1";
 
 const visible = (html) => html.replace(/<head>[\s\S]*?<\/head>/, "").replace(/<[^>]+>/g, " ");
 const okemo = () => resortData().resorts.okemo;
@@ -30,12 +32,12 @@ test("a published fresh read shows labelled fields, drops low-confidence ones, a
   const d = drawnRead("okemo", resortData(), "2026-12-19", feed(), now);
   const html = visible(d.card + d.table) + page;
   assert.match(html, /New snow\s+Light/);
-  assert.match(html, /Snow cover\s+Can&#39;t tell|Snow cover\s+Can't tell/, "every grade shows, unknown ones say so");
+  assert.match(html, /Couldn(&#39;|')t tell from the cams: [^<]*snow cover/, "unknown grades are named in one line (persona P1 11-29)");
   assert.doesNotMatch(html, /Snow looks good on cams/, "the grade pills replace the status chip");
   assert.match(html, /What our webcam check shows/);
   assert.match(html, /Is it open today\?/);
   assert.match(html, /Snow stake\s+4\.5 in\./);
-  assert.match(html, /Visibility\s+Can(&#39;|')t tell/, "conf under 0.6 is left out");
+  assert.match(html, /Couldn(&#39;|')t tell from the cams: [^<]*visibility/, "conf under 0.6 is left out");
   assert.match(html, /What our webcam check shows · Sat, Dec 19 at 10:10am ET/);
   assert.match(html, /4 of 4 cams readable this time/);
   assert.doesNotMatch(html, /opening day is/, "opening line drops after the date");
@@ -86,7 +88,7 @@ test("feed words on the D47 never-list never reach the page", () => {
   const card = visible(drawnRead("okemo", resortData(), "2026-12-19", f, now).card);
   assert.doesNotMatch(card, /Groomed|safe|Lifts\s+open|icy|Snow stake/i);
   assert.match(card, /New snow\s+Light/);
-  assert.match(card, /Snow cover\s+Can(&#39;|')t tell/);
+  assert.match(card, /Couldn(&#39;|')t tell from the cams: [^<]*snow cover/);
 });
 
 test("Mount Snow: no opening date claimed, childcare prices dated, five cams named", () => {
@@ -589,7 +591,7 @@ test("Kirkwood: opened early Nov 23 (release), hours-page Dec 4 conflict shown, 
   const html = resortPage("kirkwood", data, "2026-11-28");
   const page = visible(html);
   assert.doesNotMatch(page, /Not open yet|Opens Fri, Dec 4/);
-  assert.match(page, /opened early, Nov 23/);
+  // The subhead line was dropped in the D64 redesign (owner 11-29: "why the subhead line").
   assert.match(page, /set for Mon, Nov 23, nearly two weeks ahead of target/);
   assert.match(page, /hours page still lists the old Dec 4 opening date/);
   assert.match(html, /news\.vailresorts\.com\/2026-11-20-Kirkwood/);
@@ -691,19 +693,16 @@ test("Deer Valley's countdown day gets the neutral target chip, never 'Opening d
   assert.doesNotMatch(html, />Opening day</);
 });
 
-test("far ski pages list ski conditions by region, not NYC city guides", async () => {
+test("conditions pages list nearby ski conditions (own state first) and the all-resorts hub, not NYC city guides (D64)", async () => {
   const { relatedGuides } = await import("./page-generation/site-chrome.mjs");
   const west = relatedGuides("../", "ski/snowbird-conditions.html");
-  assert.match(west, /<h2 id="related-guides-title">More western ski conditions<\/h2>/);
-  assert.match(west, /<h2>Eastern ski conditions<\/h2>/);
+  assert.match(west, /<h2 id="related-guides-title">More ski conditions<\/h2>/);
   assert.doesNotMatch(west, /New York City guides|things-to-do\/new-york-city|where-to-stay\/new-york-city|family-itinerary\//);
-  assert.ok(west.indexOf("alta-conditions") < west.indexOf("okemo-conditions"), "own region first");
-  assert.ok(west.indexOf("alta-conditions") < west.indexOf("winter-park-conditions"), "own state first");
-  assert.match(west, />Skiing near New York City with kids</);
-  const pa = relatedGuides("../", "ski/seven-springs-conditions.html");
-  assert.match(pa, /More eastern ski conditions<\/h2>/);
-  assert.ok(pa.indexOf("okemo-conditions") < pa.indexOf("alta-conditions"));
-  assert.match(relatedGuides("../", "ski/okemo-conditions.html"), /More New York City family guides/);
+  assert.match(west, /alta-conditions/);
+  assert.doesNotMatch(west, /okemo-conditions/);
+  assert.match(west, /href="\.\.\/ski\/index\.html"/);
+  const east = relatedGuides("../", "ski/okemo-conditions.html");
+  assert.ok(east.indexOf("stowe-conditions") > 0 && east.indexOf("stowe-conditions") < east.indexOf("index.html"));
 });
 
 test("cam by cam: sits after the planning facts, and an all-dark read is one line, not a table of No read rows", () => {
@@ -783,7 +782,7 @@ test("a status page that is an hours or ski page is never called a snow report o
 
 test("NYC-set pages keep western conditions pages out of the NYC guide list (persona P3 11-16/17)", async () => {
   const { readFile } = await import("node:fs/promises");
-  for (const page of ["site/ski/okemo-conditions.html", "site/where-to-stay/new-york-city-family-hotels.html"]) {
+  for (const page of ["site/where-to-stay/new-york-city-family-hotels.html"]) {
     const html = await readFile(new URL(`../${page}`, import.meta.url), "utf8");
     const nav = html.match(/<nav class="related-guides"[\s\S]*?<\/nav>/)[0];
     const [cityList, eastList = ""] = nav.split("<h2>Eastern ski conditions</h2>");

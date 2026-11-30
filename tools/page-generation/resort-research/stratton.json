@@ -1,0 +1,135 @@
+{
+  "slug": "stratton",
+  "feed_key": "stratton",
+  "name": "Stratton",
+  "feed_cams": [
+    {
+      "name": "Snow Bowl trail",
+      "role": "trail"
+    },
+    {
+      "name": "Sun Bowl Base",
+      "role": "base"
+    },
+    {
+      "name": "Mid Mountain trail",
+      "role": "trail"
+    },
+    {
+      "name": "Stratton Main Base",
+      "role": "base"
+    },
+    {
+      "name": "Stratton base view",
+      "role": "base"
+    }
+  ],
+  "town": "Stratton Mountain, Vermont",
+  "state": "VT",
+  "region": "Northeast",
+  "observed_on": "2026-11-29",
+  "links": {
+    "tickets": "https://www.stratton.com/plan-your-trip/lift-tickets-season-pass",
+    "deals": "https://www.stratton.com/things-to-do/events/kids-ski-free",
+    "cams": "https://www.stratton.com/the-mountain/webcams"
+  },
+  "opening": {
+    "date": null,
+    "text": "Stratton postponed its projected opening day and has no new date yet.",
+    "quote": "we are making the call to delay our projected opening date.",
+    "url": "https://www.stratton.com/things-to-do/events/opening-day"
+  },
+  "facts": [
+    {
+      "field": "kids_ski_free",
+      "text": "Kids Ski Free Week: skiers and riders 17 and under ski free Dec 5 through Dec 11, 2026.",
+      "quote": "From Saturday, December 5 through Friday, December 11, 2026, skiers & riders 17 and under ski and snowboard free at Stratton Mountain.",
+      "url": "https://www.stratton.com/things-to-do/events/kids-ski-free",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "kids_ski_free",
+      "text": "A second Kids Ski Free week runs March 22 to 28, 2027.",
+      "quote": "Join us for a second week of Kids Ski Free in March. We're running the same deals March 22 – 28, 2027.",
+      "url": "https://www.stratton.com/things-to-do/events/kids-ski-free",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "During Kids Ski Free Week, youth lessons are 60% off and rental packages 30% off, applied automatically for dates Dec 5 to 11, 2026.",
+      "quote": "Stratton is offering incredible additional savings to make more memories on the mountain, including 60% off youth lessons and 30% off equipment rental packages. See the links below for more information, and be sure to select a date from December 5 through December 11, 2026 to see these savings automatically applied to your cart.",
+      "url": "https://www.stratton.com/things-to-do/events/kids-ski-free",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Save up to 40% on lodging during Kids Ski Free Week.",
+      "quote": "Save up to 40% on lodging throughout Kids Ski Free Week.",
+      "url": "https://www.stratton.com/things-to-do/events/kids-ski-free",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "The 1 Day Summit Saver lift ticket is $127 with no blackout dates.",
+      "value": "$127",
+      "price_basis": "one 1 Day Summit Saver lift ticket, bought in advance, no blackout dates; age group not stated",
+      "quote": "lock in your lift ticket now at $127, with no blackout dates and direct lift access.",
+      "url": "https://www.stratton.com/things-to-do/events/kids-ski-free",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Summit Saver 2 to 4 day cards have single-day tickets for as low as $103, no blackouts.",
+      "value": "$103",
+      "price_basis": "per day, 2 to 4 day Summit Saver card, 'as low as' price, no blackouts; age group not stated",
+      "quote": "single-day tickets for as low as $103, no blackouts.",
+      "url": "https://www.stratton.com/things-to-do/events/kids-ski-free",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "childcare",
+      "text": "Stratton Child Care takes ages 6 weeks to 3.5 years.",
+      "quote": "Ages 6 Weeks To 3.5 Years Old",
+      "url": "https://www.stratton.com/plan-your-trip/childcare",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "childcare",
+      "text": "Childcare is open 8:30am to 4:00pm in ski season, and reservations are required.",
+      "quote": "Childcare is open from 8:30am - 4:00pm during the ski season. Please arrive by 9:15am. You may pick up at any time.",
+      "url": "https://www.stratton.com/plan-your-trip/childcare",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "The Child & I Ski program, where a parent skis along, is for children ages 2 to 4.",
+      "quote": "Children ages 2 to 4.",
+      "url": "https://www.stratton.com/plan-your-trip/childcare",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "tubing",
+      "text": "Tubing riders must be five years old and 42 inches tall.",
+      "quote": "Riders must be five-years-old and 42 inches tall to ride.",
+      "url": "https://www.stratton.com/plan-your-trip/pre-arrival-guide",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Ikon Pass and Stratton season pass holders can give friends 25% off regular-priced tickets.",
+      "quote": "Ikon Pass and Stratton Mountain season pass holders can give the gift of 25% off regular-priced tickets",
+      "url": "https://www.stratton.com/plan-your-trip/pre-arrival-guide",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "The Ikon Pass covers 70+ worldwide destinations, including Stratton.",
+      "quote": "Claim 70+ worldwide destinations with your Ikon Pass.",
+      "url": "https://www.stratton.com/",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "blocked": [],
+  "notes": "Day ticket prices are date-based and the page text names no adult or child day price. Child care pages disagree on lunch (one line says not included, another says included in winter child care), so no lunch fact was recorded.",
+  "publish": true
+}

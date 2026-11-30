@@ -1,0 +1,38 @@
+{
+  "slug": "lookout-pass",
+  "feed_key": "lookout-pass",
+  "name": "Lookout Pass",
+  "feed_cams": [
+    {
+      "name": "Chair 1 base area",
+      "role": "base"
+    },
+    {
+      "name": "Summit lift top",
+      "role": "summit"
+    },
+    {
+      "name": "Chair 1 base",
+      "role": "base"
+    },
+    {
+      "name": "Chair 4 base",
+      "role": "base"
+    }
+  ],
+  "town": "Mullan, Idaho",
+  "state": "ID",
+  "region": "Pacific Northwest",
+  "observed_on": "2026-11-29",
+  "tz": "America/Los_Angeles",
+  "tz_label": "PT",
+  "links": {
+    "cams": "https://skilookout.com/webcams/"
+  },
+  "facts": [],
+  "publish": false,
+  "blocked": [
+    "https://skilookout.com/"
+  ],
+  "notes": "Only the robots result was read for skilookout.com; no page text, so no facts."
+}

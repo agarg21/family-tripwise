@@ -8,6 +8,7 @@ import { siteHeader, siteEnd, addHolidayLink } from "./site-chrome.mjs";
 import { placeSitePageHero } from "./hero-photos.mjs";
 import { easternDate } from "./sitemap.mjs";
 import { withLinkPreview } from "./link-previews.mjs";
+import { researchFor, researchSlugs, researchOnlySlugs, validateResearch, shownFacts, costCard, familyCost, kidsFacts, dealFacts, travelFacts, gatewayLinks, quickLinks } from "./resort-research.mjs";
 
 export const resortData = () => JSON.parse(readFileSync(new URL("./resort-conditions.json", import.meta.url), "utf8"));
 // Daily lift and trail counts read by code from each resort's own status page (tools/resort-status.mjs, D57).
@@ -21,7 +22,8 @@ export const FEED_URL = "https://raw.githubusercontent.com/agarg21/snowcam-feed/
 export const CLIENT_PATH = "ski/cam-read.js";
 /** This resort's entry in the feed (keys may differ from our slugs, e.g. hunter-mountain -> hunter). */
 export const feedEntry = (slug, r, feed) => feed?.resorts?.[r.feed_key ?? slug] ?? null;
-export const resortUrls = () => Object.keys(resortData().resorts).map((s) => `https://familytripwise.com/${resortPath(s)}`);
+export const HUB_PATH = "ski/index.html";
+export const resortUrls = () => [...allResortSlugs().map((s) => `https://familytripwise.com/${resortPath(s)}`), "https://familytripwise.com/ski/"];
 
 const imageLock = JSON.parse(readFileSync(new URL("../images/commons-images.lock.json", import.meta.url), "utf8"));
 const MAX_PRICE_AGE_DAYS = 30;
@@ -80,9 +82,13 @@ const zoneLabel = (r) => r.tz_label ?? "ET";
 const ZONES = {
   Colorado: ["America/Denver", "MT"], Utah: ["America/Denver", "MT"], Wyoming: ["America/Denver", "MT"], Idaho: ["America/Boise", "MT"],
   Oregon: ["America/Los_Angeles", "PT"], California: ["America/Los_Angeles", "PT"], Washington: ["America/Los_Angeles", "PT"],
+  Nevada: ["America/Los_Angeles", "PT"], Montana: ["America/Denver", "MT"], "New Mexico": ["America/Denver", "MT"], "South Dakota": ["America/Denver", "MT"],
+  Arizona: ["America/Phoenix", "MT"], Alaska: ["America/Anchorage", "AKT"], Minnesota: ["America/Chicago", "CT"], Wisconsin: ["America/Chicago", "CT"],
+  Illinois: ["America/Chicago", "CT"], Iowa: ["America/Chicago", "CT"],
 };
 /** The resort's time zone from the state at the end of its town ("Vail, Colorado"); eastern resorts keep ET. */
 export function resortZone(r) {
+  if (r.tz && r.tz_label) return { tz: r.tz, tz_label: r.tz_label };
   const [tz, tz_label] = ZONES[String(r.town ?? "").split(",").pop().trim()] ?? ["America/New_York", "ET"];
   return { tz, tz_label };
 }
@@ -207,7 +213,8 @@ function liveStatus(r, today) {
   const [hh, mm] = new Date(live.read_at).toLocaleTimeString("en-GB", { timeZone: r.tz ?? "America/New_York", hour: "2-digit", minute: "2-digit", hour12: false }).split(":").map(Number);
   const mins = (hh % 24) * 60 + mm;
   if (mins < 9 * 60 + 30 || mins > 15 * 60 + 30) return null;
-  const near = (got, known) => Array.isArray(got) && typeof known === "number" && Math.abs(got[1] - known) <= known * 0.2;
+  // A research-only resort has no known totals yet (D64): its count shows when the page's own total is 2 or more.
+  const near = (got, known) => Array.isArray(got) && (typeof known === "number" ? Math.abs(got[1] - known) <= known * 0.2 : r.research_only === true && got[1] >= 2 && got[0] <= got[1]);
   const lifts = near(live.lifts, r.lifts_total) ? live.lifts : null;
   const trails = near(live.trails, r.trails_total) ? live.trails : null;
   if (!lifts && !trails) return null;
@@ -305,14 +312,17 @@ function readCard(r, read, today, fc = "") {
   // Fixed grade pills (owner 11-25); the overall chip only when no grade could be read, or for an older read.
   const grades = read.grades ?? [];
   const known = grades.some((g) => g.value);
-  const pills = known ? `<ul class="cam-grades">${read.stake ? `<li><span>Snow stake</span> <strong>${e(read.stake.replace(/^Snow stake: /, ""))}</strong></li>` : ""}${grades.map((g) => `<li class="cam-grade-${e(g.tone)}"><span>${e(g.label)}</span> <strong>${e(g.value ?? "Can't tell")}</strong></li>`).join("")}</ul>
-        ` : "";
+  // Only what the cams showed gets a pill; the rest is one quiet line (persona P1 11-29: five "Can't tell" cards).
+  const unknown = grades.filter((g) => !g.value).map((g) => g.label.toLowerCase());
+  const pills = known ? `<ul class="cam-grades">${read.stake ? `<li><span>Snow stake</span> <strong>${e(read.stake.replace(/^Snow stake: /, ""))}</strong></li>` : ""}${grades.filter((g) => g.value).map((g) => `<li class="cam-grade-${e(g.tone)}"><span>${e(g.label)}</span> <strong>${e(g.value)}</strong></li>`).join("")}</ul>
+        ${unknown.length ? `<p class="holiday-note">Couldn't tell from the cams: ${e(unknown.join(", "))}.</p>
+        ` : ""}` : "";
   return `<section id="ski-answer" class="container answer-box cam-read" aria-label="Cam read now">
         ${statusBlock}
         <p class="cam-read-label">What our webcam check shows · ${e(when)}${stale ? " (older read)" : ""}</p>
         ${closed}${known && !stale ? "" : `<p class="cam-read-head"><span class="cam-read-chip deal-verdict-${e(variant)}">${e(chip)}</span>${!known && read.line ? ` <strong>${e(read.line)}</strong>` : ""}</p>
         `}${pills}${!known && read.fields.length ? `<ul class="deal-chips">${read.fields.map((f) => `<li>${e(f)}</li>`).join("")}</ul>
-        ` : ""}<p class="holiday-note">We look at ${poss(r.name)} public webcams about once an hour from 7am to 4pm Eastern${zoneLabel(r) === "MT" ? " (5am to 2pm MT)" : zoneLabel(r) === "PT" ? " (4am to 1pm PT)" : ""} and describe what the pictures show (${e(read.cams_used)} of ${e(read.cams_total)} cams readable this time${stale ? ", more than 90 minutes ago" : ""}). It's our reading, not ${poss(r.name)} own report.</p>
+        ` : ""}<p class="holiday-note">We look at ${poss(r.name)} public webcams about once an hour from 7am to 4pm Eastern${zoneLabel(r) === "MT" ? " (5am to 2pm MT)" : zoneLabel(r) === "PT" ? " (4am to 1pm PT)" : zoneLabel(r) === "CT" ? " (6am to 3pm CT)" : zoneLabel(r) === "AKT" ? " (3am to noon AKT)" : ""} and describe what the pictures show (${e(read.cams_used)} of ${e(read.cams_total)} cams readable this time${stale ? ", more than 90 minutes ago" : ""}). It's our reading, not ${poss(r.name)} own report.</p>
         ${stale ? `<p><strong>Older read: check ${poss(r.name)} live cams before you leave.</strong></p>
         ` : ""}${fc}<p>${camLink}</p>
       </section>`;
@@ -320,7 +330,7 @@ function readCard(r, read, today, fc = "") {
 
 function camTable(r, read) {
   if (read.state === "none") {
-    return `<p>${r.cams_note ? `${e(r.cams_note)} (see ${poss(r.name)} own <a href="${e(r.cam_page)}">cam page</a>, ${r.cams_from_feed ? "as listed in our cam feed" : "read"} ${short(r.observed_on)})` : `${poss(r.name)} ${r.cams.length} public cams, as named on its <a href="${e(r.cam_page)}">cam page</a> (read ${short(r.observed_on)})`}: ${r.cams.map((c) => e(c.name)).join(", ")}. ${read.js ? "Each cam's last read time shows here with JavaScript on." : r.history_below || read.had ? "Each cam's last read time shows here at our next recent read." : "Once our reads start, each cam's last read time shows here."}</p>`;
+    return `<p>${r.cams_note ? `${e(r.cams_note)} (see ${poss(r.name)} own <a href="${e(r.cam_page)}">cam page</a>, ${r.cams_from_feed ? "as listed in our cam feed" : "read"} ${short(r.observed_on)})` : `${poss(r.name)} ${r.cams.length} public cam${r.cams.length === 1 ? "" : "s"}, as named on its <a href="${e(r.cam_page)}">cam page</a> (read ${short(r.observed_on)})`}: ${r.cams.map((c) => e(c.name)).join(", ")}. ${read.js ? "Each cam's last read time shows here with JavaScript on." : r.history_below || read.had ? "Each cam's last read time shows here at our next recent read." : "Once our reads start, each cam's last read time shows here."}</p>`;
   }
   const byName = new Map((read.cams ?? []).map((c) => [c.name, c]));
   // No cam readable at the last check (night, frozen feeds): one line instead of a table of "No read" rows (persona P2, 11-18).
@@ -336,7 +346,7 @@ function camTable(r, read) {
   }).join("\n");
   return `<div class="holiday-table-wrap">
           <table class="holiday-table">
-            <caption><span>${r.cams_note ? e(r.cams_note) : `${poss(r.name)} ${r.cams.length} public cams, as named on its cam page`} (read ${short(r.observed_on)}).</span></caption>
+            <caption><span>${r.cams_note ? e(r.cams_note) : `${poss(r.name)} ${r.cams.length} public cam${r.cams.length === 1 ? "" : "s"}, as named on its cam page`} (read ${short(r.observed_on)}).</span></caption>
             <thead><tr><th scope="col">Cam</th><th scope="col">What we read from it</th><th scope="col" class="cam-read-time">Last read (${zoneLabel(r)})</th></tr></thead>
             <tbody>
 ${rows}
@@ -405,12 +415,42 @@ ${rows}
 `;
 }
 
+/** Every resort with a page: the hand-kept records plus research-only resorts from the D64 sprint. */
+export function allResortSlugs(data = resortData()) {
+  return [...Object.keys(data.resorts), ...researchOnlySlugs()];
+}
+// What each snowcam cam role can show (feed contract docs/plan/resort-conditions-pages.md).
+const ROLE_READS = { base: "Snow cover, lifts moving, how busy", summit: "Falling snow, visibility, snow cover", trail: "Snow cover, snowmaking", stake: "New snow on the stake, in inches" };
+const openWhen = (iso) => `${new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "short", timeZone: "UTC" })}, ${short(iso)}`;
+/** A page record for a research-only resort: official links and cams from the research file, no hand-kept extras. */
+function researchRecord(rec) {
+  return {
+    name: rec.name, town: rec.town, feed_key: rec.feed_key, observed_on: rec.observed_on, research_only: true,
+    cam_page: rec.links?.cams ?? rec.cam_page, status_page: rec.links?.report ?? rec.links?.cams ?? rec.cam_page,
+    cams: [...new Map((rec.feed_cams ?? []).map((c) => [c.name, { name: c.name, reads: ROLE_READS[c.role] ?? "Snow cover", feed_name: c.name }])).values()],
+    sources: {}, plan: [], getting_there: [], backup: [],
+    // The resort's own posted opening date, quoted in the research file, drives "Not open yet" before it.
+    // Only a date still ahead when read: a past date says nothing about today. "Target"/"tentative" stays a target.
+    ...(/^\d{4}-\d{2}-\d{2}$/.test(rec.opening?.date ?? "") && rec.opening.date > rec.observed_on && rec.opening.quote && rec.opening.url ? { opening: { date: rec.opening.date, when: `${openWhen(rec.opening.date)}${/target|tentativ/i.test(rec.opening.quote) ? " (a target date)" : ""}`, text: `${/target|tentativ/i.test(rec.opening.quote) ? "Target opening day" : "Opening day"}: ${openWhen(rec.opening.date)}.`, source: "site", read: rec.observed_on, ...(/target|tentativ/i.test(rec.opening.quote) ? { target: true } : {}) } } : {}),
+    ...(rec.tz ? { tz: rec.tz, tz_label: rec.tz_label } : {}),
+  };
+}
+function validateResearchOnly(r) {
+  const errors = [];
+  for (const k of ["name", "town", "cam_page", "status_page", "observed_on"]) if (!r[k]) errors.push(`missing ${k}`);
+  if (!r.cams.length) errors.push("cams");
+  return errors;
+}
+
 export function resortPage(slug, data = resortData(), today = easternDate(), feed = null, now = new Date(), status = statusData()) {
-  const base = { ...withZone(data.resorts[slug]), live: status.resorts?.[slug] };
+  const rec = researchFor(slug);
+  const hand = data.resorts[slug];
+  if (!hand && !rec) throw new Error(`no record for ${slug}`);
+  const base = { ...withZone(hand ?? researchRecord(rec)), live: status.resorts?.[slug] };
   const history = camHistory(base, feed?.history?.[base.feed_key ?? slug], now);
   const r = history ? { ...base, history_below: true } : base;
-  const errors = validateResort(r);
-  if (errors.length) throw new Error(`resort-conditions.json ${slug}: ${errors.join("; ")}`);
+  const errors = [...(hand ? validateResort(r) : validateResearchOnly(r)), ...(rec ? validateResearch(rec).map((x) => `research ${x}`) : [])];
+  if (errors.length) throw new Error(`resort ${slug}: ${errors.join("; ")}`);
   const path = resortPath(slug);
   const url = `https://familytripwise.com/${path}`;
   const entry = feedEntry(slug, r, feed);
@@ -422,70 +462,99 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
   const fresh = ageDays(r.observed_on, today) <= MAX_PRICE_AGE_DAYS;
   const obs = short(r.observed_on);
   const src = (k) => `<a href="${e(r.sources[k].url)}">${e(r.sources[k].label)}</a>`;
-  // A source read on another day than observed_on says so next to its link.
   const srcd = (k) => `${src(k)}${r.sources[k].read && r.sources[k].read !== r.observed_on ? ` (read ${short(r.sources[k].read)})` : ""}`;
-  // A list that already dates one of its links says "unless dated" instead of stacking "(read A) (read B)" (G19 P3, 11-22).
-  const readObs = (keys) => (keys.some((k) => r.sources[k]?.read && r.sources[k].read !== r.observed_on) ? `read ${obs} unless dated` : `read ${obs}`);
-  const plan = r.plan.map((p) => `<li><strong>${e(p.label)}:</strong> ${e(p.text)}</li>`).join("");
+  const allFacts = rec ? shownFacts(rec, today) : [];
+  const shortSrc = (k) => r.sources[k] ? ` <small><a href="${e(r.sources[k].url)}">${e(r.sources[k].label)}</a>, read&nbsp;${e(short(r.sources[k].read ?? r.observed_on))}</small>` : "";
+  // Hand-kept plan lines (checked earlier, kept) first, then the sprint's quoted facts.
+  const handRows = [...(r.plan ?? []).map((p) => `<div><dt>${e(p.label)}</dt><dd>${e(p.text)}${shortSrc(p.source)}</dd></div>`)];
   const tub = r.tubing && nextTubing(r.tubing, today);
-  const tubing = tub ? `<li><strong>Tubing:</strong> ${e(r.tubing.text)} ${tub[0] <= today ? "Dates now" : "Next dates"}: ${short(tub[0])}${tub[1] !== tub[0] ? `–${short(tub[1])}` : ""}. Ages not listed.</li>` : "";
-  const prices = !(r.prices ?? []).length ? "" : fresh
-    ? `<p><strong>${e(r.price_heading ?? "Childcare prices")} on ${poss(r.name)} ${r.price_heading ? "pages" : "page"}, read ${obs}:</strong></p><ul>${r.prices.map((p) => `<li>${e(p.label)}: <strong>${e(p.value)}</strong></li>`).join("")}</ul><p class="holiday-note">${e(r.price_basis)}</p>`
-    : `<p>Our ${e(r.name)} ${e(r.price_meta ?? "childcare")} check is too old to show; check live.</p>`;
+  if (tub) handRows.push(`<div><dt>Tubing</dt><dd>${e(r.tubing.text)} ${tub[0] <= today ? "Dates now" : "Next dates"}: ${short(tub[0])}${tub[1] !== tub[0] ? `–${short(tub[1])}` : ""}. Ages not listed.${shortSrc(r.tubing.source)}</dd></div>`);
+  // On a hand-kept page, a sprint fact on a topic the page already covers is left out, so the two never read
+  // as conflicting (persona P1 11-29: Okemo lessons, childcare, drive, train and parking twice).
+  const handText = [...(r.plan ?? []).map((p) => `${p.label} ${p.text}`), ...(r.getting_there ?? []), r.drive ?? "", ...(r.prices ?? []).map((p) => p.label)].join(" ");
+  const covered = hand ? [[/lesson/i, ["lesson_ages", "lesson_price", "beginner_area"]], [/child ?care|nursery|daycare/i, ["childcare"]], [/parking/i, ["parking"]], [/train|amtrak/i, ["train"]],
+    [/airport|fly/i, ["nearest_airport"]], [/shuttle|bus/i, ["shuttle"]], [/tubing/i, ["tubing"]], [/hours'? drive|drive|by car|car:/i, ["drive_estimate"]], [/ski free|ride free/i, ["kids_ski_free"]], [/./, (r.backup ?? []).length ? ["indoor_backup", "snowmaking"] : []]]
+    .filter(([re]) => re.test(handText)).flatMap(([, f]) => f) : [];
+  // A hand-kept family sum (cost_cue) wins over sprint ticket prices, which may be early-season (integrity P2 Jay Peak).
+  const facts = allFacts.filter((f) => !covered.includes(f.field) && !(hand && r.cost_cue && ["adult_day_ticket", "child_day_ticket"].includes(f.field)));
+  const kidRows = [...handRows, kidsFacts(facts)].filter(Boolean).join("\n          ");
+  // When the cost card already lists the hand prices (no ticket total, no cost cue), they aren't repeated below.
+  const pricesInCard = rec && !r.cost_cue && !familyCost({ name: r.name }, allFacts).ok && (r.prices ?? []).length <= 2;
+  const prices = !(r.prices ?? []).length || pricesInCard ? "" : fresh
+    ? `<details class="review-more"><summary>${e(r.price_heading ?? "Childcare prices")} on ${poss(r.name)} ${r.price_heading ? "pages" : "page"}, read ${obs}</summary><ul>${r.prices.map((p) => `<li>${e(p.label)}: <strong>${e(p.value)}</strong></li>`).join("")}</ul><p class="holiday-note">${e(r.price_basis)}</p></details>`
+    : "";
+  const deals = rec ? dealFacts(facts) : "";
+  // One drive line: a hand "Car:" line carries more (routes, other cities), so the short drive summary steps aside.
+  const travel = [r.drive && !(/\d[\d¼½¾.]*\s*hours?|[¼½¾]\s*hours?/i.test(r.drive) && (r.getting_there ?? []).some((l) => /^Car\b/i.test(l))) ? `<div><dt>Drive</dt><dd>${e(r.drive)}.${shortSrc("getting-here")}</dd></div>` : "", rec ? travelFacts(facts) : "", ...(r.getting_there ?? []).map((l) => `<div><dt>${/^Car\b/i.test(l) ? "Drive" : /^(Train|Amtrak)\b|Amtrak/i.test(l) ? "Train" : /^(Fly|Air)/i.test(l) ? "Fly" : /^Bus\b|shuttle/i.test(l) ? "Bus" : /^Parking/i.test(l) ? "Parking" : "Getting there"}</dt><dd>${e(l)}${shortSrc("getting-here")}</dd></div>`)].filter(Boolean).join("\n          ");
+  const place = r.town.startsWith(`${r.name},`) ? e(r.town) : `${e(r.name)}, ${e(r.town)}`;
+  const handKnown = fresh ? (r.prices ?? []).slice(0, 2).map((p) => `<li><strong>${e(p.label)}:</strong> ${e(p.value)} <small>${r.sources[p.source] ? `<a href="${e(r.sources[p.source].url)}">${e(r.sources[p.source].label)}</a>, ` : ""}read&nbsp;${obs}</small></li>`) : [];
+  const recLinks = { name: r.name, town: r.town, region: rec?.region, blocked: rec?.blocked, extra_known: handKnown, links: { ...(rec?.links ?? {}), ...(!rec?.links?.tickets && r.sources?.tickets ? { tickets: r.sources.tickets.url } : {}) } };
   const usedKeys = ["cams", "hours", "first-timers", "childcare", "getting-here", "mountain-info", "home", ...(r.extra_sources ?? [])].filter((k) => r.sources[k]);
   const usedSources = usedKeys.map(srcd).join(" · ");
-  const planKeys = [...(r.extra_sources ?? []).filter((k) => k !== "tubing"), "first-timers", "hours"];
-  const backupKeys = r.backup_sources ?? ["mountain-info", "hours"];
-  const place = r.town.startsWith(`${r.name},`) ? e(r.town) : `${e(r.name)}, ${e(r.town)}`;
-  // Cam by cam sits after the planning facts, before the method box: it is empty until reads start (persona P2, 11-18).
-  const body = `    <main id="main" class="holiday-page" data-cam-read="${e(JSON.stringify(clientConfig(slug, r, entry, read, now)))}">
-      <section class="page-hero">
+  const readObs = (keys) => (keys.some((k) => r.sources[k]?.read && r.sources[k].read !== r.observed_on) ? `read ${obs} unless dated` : `read ${obs}`);
+  const ne = /, (Vermont|New York|New Hampshire|Massachusetts|Connecticut|Pennsylvania|New Jersey|Maine)$/.test(r.town);
+  const body = `    <main id="main" class="holiday-page ski-page" data-cam-read="${e(JSON.stringify(clientConfig(slug, r, entry, read, now)))}">
+      <section class="page-hero ski-hero">
         <div class="container">
           <p class="eyebrow">${place} · Ski conditions</p>
           <h1>${e(r.name)} Conditions and Webcams Today</h1>
-          <p>${e(r.subhead)} ${e(r.drive)}.</p>
-${r.cost_cue && fresh ? (r.cost_cue_basis
-    ? `          <p class="cost-cue"><strong>${e(r.cost_cue)}</strong></p>
-          <p class="cost-cue-basis">${e(r.cost_cue_basis)} Read ${obs}; prices below.</p>
-`
-    : `          <p><strong>${e(r.cost_cue)}</strong> (read ${obs}; prices below).</p>
-`) : ""}          ${contributorCredit()}
+          ${contributorCredit()}
+          ${quickLinks(recLinks, r.cam_page, r.status_page)}
         </div>
       </section>
       ${readCard(r, shown, today)}
-${history}      <section class="container page-section" aria-labelledby="plan-title">
-        <h2 id="plan-title">Plan the day with kids</h2>
-        <ul>${plan}${tubing}</ul>
-        ${prices}
-        <p><strong>Lift tickets and lessons:</strong> ${e(r.unpriced)} See ${src("tickets")}.</p>
-        <p class="holiday-source">From ${[r.sources.home && src("home"), ...(r.extra_sources ?? []).filter((k) => k !== "tubing").map(srcd), srcd("first-timers"), r.sources.childcare && src("childcare"), src("getting-here")].filter(Boolean).join(", ")} and ${srcd("hours")}, ${readObs(planKeys)}.</p>
+${history}      <section class="container page-section" aria-labelledby="cost-title">
+        <h2 id="cost-title">What a ski day costs a family of 4</h2>
+        ${rec && !(hand && r.cost_cue) && familyCost(recLinks, allFacts).ok ? costCard(recLinks, allFacts) : `${r.cost_cue && fresh ? (r.cost_cue_basis
+    ? `<p class="cost-cue"><strong>${e(r.cost_cue)}</strong></p>
+        <p class="cost-cue-basis">${e(r.cost_cue_basis)} Read ${obs}.</p>`
+    : `<p><strong>${e(r.cost_cue)}</strong> (read ${obs}).</p>`) : ""}
+        ${hand && !rec ? `<p><strong>Lift tickets and lessons:</strong> ${e(r.unpriced)} See ${src("tickets")} (read ${short(r.sources.tickets.read ?? r.observed_on)}).</p>` : r.cost_cue && fresh ? "" : costCard(recLinks, facts)}`}
       </section>
-      <section class="container page-section" aria-labelledby="getting-title">
-        <h2 id="getting-title">${e(r.getting_heading ?? "Getting there from New York City")}</h2>
-        <ul>${r.getting_there.map((l) => `<li>${e(l)}</li>`).join("")}</ul>
-${r.nyc_link === false ? "" : `        <p>Closer hills for a day trip: <a href="./skiing-near-new-york-city-with-kids.html">skiing near New York City with kids</a>${/, Vermont$/.test(r.town) ? ` or <a href="./skiing-near-boston-with-kids.html">skiing near Boston with kids</a>` : ""}.</p>
+      <section class="container page-section" aria-labelledby="kids-title">
+        <h2 id="kids-title">${e(r.name)} with kids</h2>
+        ${kidRows ? `<dl class="hotel-facts ski-facts">
+          ${kidRows}
+        </dl>` : `<p>We haven't found ${poss(r.name)} kids' lesson and ticket details yet; see its <a href="${e(r.status_page)}">own site</a>.</p>`}
+        ${prices}
+      </section>
+${deals ? `      <section class="container page-section" aria-labelledby="deals-title">
+        <h2 id="deals-title">Passes and deals</h2>
+        <dl class="hotel-facts ski-facts">
+          ${deals}
+        </dl>
+      </section>
+` : ""}      <section class="container page-section" aria-labelledby="getting-title">
+        <h2 id="getting-title">${e(r.getting_heading ?? (hand ? "Getting there from New York City" : "Getting there"))}</h2>
+        ${travel ? `<dl class="hotel-facts ski-facts">
+          ${travel}
+        </dl>` : ""}
+        <p>Directions on Google Maps: ${gatewayLinks(recLinks)}.</p>
+        <p>Compare other resorts: <a href="./index.html">ski conditions for every resort we cover, by region</a>.</p>
+${r.nyc_link === false || !(ne || hand) ? "" : `        <p>Closer hills for a day trip: <a href="./skiing-near-new-york-city-with-kids.html">skiing near New York City with kids</a>${/, Vermont$/.test(r.town) ? ` or <a href="./skiing-near-boston-with-kids.html">skiing near Boston with kids</a>` : ""}.</p>
 `}      </section>
-      <section class="container page-section" aria-labelledby="backup-title">
+${(r.backup ?? []).length ? `      <section class="container page-section" aria-labelledby="backup-title">
         <h2 id="backup-title">If the snow is thin</h2>
         <ul>${r.backup.map((l) => `<li>${e(l).replace(e(`${r.name}'s policies page`), r.sources.policies ? src("policies") : e(`${r.name}'s policies page`)).replace("its tubing page", r.sources.tubing ? `its ${src("tubing")} page` : "its tubing page")}</li>`).join("")}</ul>
-        <p class="holiday-source">From ${backupKeys.map(srcd).join(" and ")}, ${readObs(backupKeys)}.</p>
+        <p class="holiday-source">From ${(r.backup_sources ?? ["mountain-info", "hours"]).filter((k) => r.sources[k]).map(srcd).join(" and ")}, ${readObs((r.backup_sources ?? ["mountain-info", "hours"]).filter((k) => r.sources[k]))}.</p>
       </section>
-      <section class="container page-section" aria-labelledby="cams-title">
+` : ""}      <section class="container page-section" aria-labelledby="cams-title">
         <h2 id="cams-title">Cam by cam</h2>
         <div id="cam-table">${camTable(r, shown)}</div>
       </section>
       <section class="container trust-panel" aria-label="How we read the cams">
-        <p><strong>How we read the cams:</strong> a program looks at ${poss(r.name)} public webcam pictures and notes only what a picture can show: fresh snow, snow cover, snowmaking, moving lifts, how busy the base looks, visibility and the snow stake. Each read shows its time; after 90 minutes it is marked older, after 6 hours it is hidden. We never say whether terrain is safe, icy, groomed or open; ${poss(r.name)} own report decides that. We don't show the cam pictures or count people. A snow forecast, when shown, is the National Weather Service's for the resort's map point, hidden once it is 12 hours old.</p>
-        <p class="holiday-source">Sources: ${usedSources}${readObs(usedKeys) === `read ${obs}` ? ` (read ${obs})` : `. Read ${obs} unless dated`}. We haven't skied ${e(r.name)}.</p>
+        <p><strong>How we check:</strong> a program looks at ${poss(r.name)} public webcam pictures and notes only what a picture can show: fresh snow, snow cover, snowmaking, moving lifts, how busy the base looks, visibility and the snow stake. Each read shows its time; after 90 minutes it is marked older, after 6 hours it is hidden. We never say whether terrain is safe, icy, groomed or open; ${poss(r.name)} own report decides that. A snow forecast, when shown, is the National Weather Service's for the resort's map point, hidden once it is 12 hours old. Kids, ticket and travel facts are copied from ${poss(r.name)} own pages, each linked with the day we read it.</p>
+        <p class="holiday-source">${usedKeys.length ? `Sources: ${usedSources}${readObs(usedKeys) === `read ${obs}` ? ` (read ${obs})` : `. Read ${obs} unless dated`}. ` : "Each fact above links the resort page it came from. "}We haven't skied ${e(r.name)}.</p>
       </section>
     </main>`;
+  const kidsBits = facts.some((f) => f.field === "lesson_ages") || (r.plan ?? []).some((p) => p.label === "Lessons") ? "kids' lesson ages, " : "";
   const html = `<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>${e(r.name)} Conditions and Webcams Today, With Kids Tips</title>
-    <meta name="description" content="${r.meta_description ? e(r.meta_description) : `${e(r.name)} conditions: links to its own webcams and snow report, our dated cam reads once they start, plus ${r.opening ? "opening day, " : ""}kids' lesson ages${(r.prices ?? []).length ? `, ${e(r.price_meta ?? "childcare")}` : ""}${r.plan.some((p) => p.label === "Parking") ? " and parking" : ""} for families, from ${poss(r.name)} pages we read and date.`}">
+    <meta name="description" content="${r.meta_description ? e(r.meta_description) : `${e(r.name)} conditions today: is it open, our dated webcam read, the snow forecast, ${kidsBits}lift ticket prices for a family of 4 and one-tap links to ${poss(r.name)} own cams and snow report.`}">
     <link rel="canonical" href="${url}">
     <link rel="stylesheet" href="../styles.css">
   </head>
@@ -497,9 +566,10 @@ ${body}
   </body>
 </html>
 `;
+  if (!r.hero_slug) return addHolidayLink(withLinkPreview(html, path), path);
   const img = imageLock[r.hero_slug];
   // The page sits in the NYC guide set, which carries a one-line holiday link under the photo.
-  return addHolidayLink(withLinkPreview(placeSitePageHero(html, path, `<img src="../${e(img.path)}"${r.hero_position ? ` style="object-position:${e(r.hero_position)}"` : ""} alt="${e(r.hero_alt)}" width="${img.width}" height="${img.height}" loading="eager" fetchpriority="high" decoding="async">
+  return addHolidayLink(withLinkPreview(placeSitePageHero(html, path, `<img src="../${e(img.path)}"${r.hero_position ? ` style="object-position:${e(r.hero_position)}"` : ""} alt="${e(r.hero_alt)}" width="${img.width}" height="${img.height}" loading="lazy" decoding="async">
           <figcaption>${e(r.hero_place)} Photo: ${e(img.artist.split(" from ")[0])} via <a href="${e(img.source_page)}">Wikimedia Commons</a>, ${img.license_url ? `<a href="${e(img.license_url)}">${e(img.license)}</a>` : e(img.license)}. Resized and cropped.</figcaption>`), path), path);
 }
 
@@ -596,5 +666,78 @@ ${Object.entries(fns).map(([k, v]) => `  const ${k} = ${v};`).join("\n")}
 export function writeResortPages(writeSite, today = easternDate(), feed = null) {
   const data = resortData(), status = statusData();
   writeSite(CLIENT_PATH, clientScript());
-  for (const slug of Object.keys(data.resorts)) writeSite(resortPath(slug), resortPage(slug, data, today, feed, new Date(), status));
+  writeSite(HUB_PATH, resortHub(data, today));
+  for (const slug of allResortSlugs(data)) writeSite(resortPath(slug), resortPage(slug, data, today, feed, new Date(), status));
+}
+
+// D64 hub: every resort page, by region, with what each page has (owner 11-29: "get to 100s of ski resorts").
+const REGION_OF = { Vermont: "Northeast", "New York": "Northeast", "New Hampshire": "Northeast", Maine: "Northeast", Massachusetts: "Northeast", Pennsylvania: "Mid-Atlantic",
+  Maryland: "Mid-Atlantic", Virginia: "Mid-Atlantic", "West Virginia": "Mid-Atlantic", Colorado: "Rockies", Utah: "Rockies", Wyoming: "Rockies", Idaho: "Rockies", Montana: "Rockies",
+  Oregon: "Pacific Northwest", Washington: "Pacific Northwest", California: "West Coast", Nevada: "West Coast" };
+const REGIONS = ["Northeast", "Mid-Atlantic", "Southeast", "Midwest", "Rockies", "Southwest", "West Coast", "Pacific Northwest", "Alaska"];
+export function hubRows(data = resortData(), today = easternDate()) {
+  return allResortSlugs(data).map((slug) => {
+    const hand = data.resorts[slug];
+    const rec = researchFor(slug);
+    const town = hand?.town ?? rec.town;
+    const state = town.split(",").pop().trim();
+    const facts = rec ? shownFacts(rec, today) : [];
+    const kids = (hand?.plan ?? []).some((p) => /lesson/i.test(p.label)) || facts.some((f) => ["lesson_ages", "childcare", "child_ticket_ages"].includes(f.field));
+    const free = facts.some((f) => f.field === "kids_ski_free") || (hand?.plan ?? []).some((p) => /ski free|ride free|free lift/i.test(p.text));
+    const total = rec ? familyCost({ name: hand?.name ?? rec.name }, facts).ok : false;
+    const tags = [kids && "Kids lessons", free && "Kids ski free", facts.some((f) => f.field === "deal") && "Deals", total && "Family ticket total"].filter(Boolean);
+    return { slug, name: hand?.name ?? rec.name, state, region: REGION_OF[state] ?? rec?.region ?? "Northeast", kids, free, total, tags };
+  }).sort((a, b) => REGIONS.indexOf(a.region) - REGIONS.indexOf(b.region) || a.state.localeCompare(b.state) || a.name.localeCompare(b.name));
+}
+export function resortHub(data = resortData(), today = easternDate()) {
+  const rows = hubRows(data, today);
+  const url = "https://familytripwise.com/ski/";
+  const sections = REGIONS.map((reg) => {
+    const list = rows.filter((r) => r.region === reg);
+    if (!list.length) return "";
+    const id = reg.toLowerCase().replace(/[^a-z]+/g, "-");
+    return `      <section class="container page-section" aria-labelledby="${id}-title">
+        <h2 id="${id}-title">${e(reg)} (${list.length})</h2>
+        <div class="holiday-table-wrap">
+          <table class="holiday-table">
+            <thead><tr><th scope="col">Resort</th><th scope="col" class="ski-hub-facts">On the page</th></tr></thead>
+            <tbody>
+${list.map((r) => `              <tr><th scope="row"><a href="./${e(r.slug)}-conditions.html">${e(r.name)}</a><br><small>${e(r.state)}</small></th><td class="ski-hub-facts">${e(r.tags.join(" · ") || "Cams and forecast")}</td></tr>`).join("\n")}
+            </tbody>
+          </table>
+        </div>
+      </section>`;
+  }).filter(Boolean).join("\n");
+  const body = `    <main id="main" class="holiday-page ski-page">
+      <section class="page-hero ski-hero">
+        <div class="container">
+          <p class="eyebrow">Ski conditions · ${rows.length} US resorts</p>
+          <h1>Ski Resort Conditions Today, With Kids Facts</h1>
+          ${contributorCredit()}
+          <p>Pick a resort: its page shows whether it's open, our webcam read, the snow forecast, and kids' lesson and ticket facts from its own pages.</p>
+          <nav class="ski-links ski-regions" aria-label="Regions">${REGIONS.filter((reg) => rows.some((r) => r.region === reg)).map((reg) => `<a class="button secondary" href="#${reg.toLowerCase().replace(/[^a-z]+/g, "-")}-title">${e(reg)}</a>`).join("")}</nav>
+        </div>
+      </section>
+${sections}
+      <section class="container trust-panel" aria-label="How we check">
+        <p><strong>How we check:</strong> each resort page reads the resort's public webcams about once an hour, shows the National Weather Service snow forecast, and copies kids, ticket and travel facts from the resort's own pages, each linked with the day we read it. "Kids ski free" means the resort's page names an offer; check its terms. We haven't skied these resorts.</p>
+      </section>
+    </main>`;
+  return withLinkPreview(`<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ski Resort Conditions Today: ${rows.length} US Resorts With Webcams and Kids Facts</title>
+    <meta name="description" content="Conditions for ${rows.length} US ski resorts by region: open status, our dated webcam reads, the snow forecast, and kids' lesson and ticket facts from each resort's own pages.">
+    <link rel="canonical" href="${url}">
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+  <body>
+    ${siteHeader("../", HUB_PATH)}
+${body}
+    ${siteEnd("../", HUB_PATH)}
+  </body>
+</html>
+`, HUB_PATH);
 }

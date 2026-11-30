@@ -1,0 +1,115 @@
+{
+  "slug": "schweitzer",
+  "feed_key": "schweitzer",
+  "name": "Schweitzer",
+  "feed_cams": [
+    {
+      "name": "Schweitzer chairlift line",
+      "role": "trail"
+    },
+    {
+      "name": "Creekside Express base",
+      "role": "base"
+    },
+    {
+      "name": "Schweitzer summit view",
+      "role": "summit"
+    },
+    {
+      "name": "Schweitzer summit chairlift",
+      "role": "summit"
+    },
+    {
+      "name": "Chairlift on bare slope",
+      "role": "trail"
+    },
+    {
+      "name": "Schweitzer chairlift tower",
+      "role": "trail"
+    }
+  ],
+  "town": "Sandpoint, Idaho",
+  "state": "ID",
+  "region": "Pacific Northwest",
+  "observed_on": "2026-11-29",
+  "tz": "America/Los_Angeles",
+  "tz_label": "PT",
+  "links": {
+    "report": "https://www.schweitzer.com/mountain-info/mountain-report",
+    "tickets": "https://www.schweitzer.com/plan-your-trip/tickets-and-passes",
+    "lessons": "https://www.schweitzer.com/plan-your-trip/lessons",
+    "getting_here": "https://www.schweitzer.com/discover-schweitzer/directions",
+    "deals": "https://www.schweitzer.com/plan-your-trip/deals-and-packages",
+    "cams": "https://www.schweitzer.com/mountain-info/webcam"
+  },
+  "facts": [
+    {
+      "field": "kids_ski_free",
+      "text": "Kids 12 and under ski free December 12 to 18, 2026.",
+      "quote": "From Saturday, December 12, through Friday, December 18, 2026, skiers & riders 12 and under ski free at Schweitzer!",
+      "url": "https://www.schweitzer.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "kids_ski_free",
+      "text": "Kids under 4 (and seniors over 80) ski free.",
+      "quote": "Seniors over 80 & Kids under 4 ski free",
+      "url": "https://www.schweitzer.com/plan-your-trip/tickets-and-passes",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Black Friday rollback: a 3-pack of lift tickets for $199 until November 30.",
+      "value": "$199",
+      "price_basis": "per 3-pack of lift tickets, Black Friday and Cyber Monday rollback, through November 30; blackout dates apply to 3-packs",
+      "quote": "This Black Friday & Cyber Monday, we're rolling back the price on our 3-packs. From now until November 30, snag a 3-pack of lift tickets for only $199; that's only $67 a day!",
+      "url": "https://www.schweitzer.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Stay and Ski Free: two free single-day lift tickets per night of an early-season stay.",
+      "quote": "Book your early winter season stay at Schweitzer and get two free single-day lift tickets per night of your stay!",
+      "url": "https://www.schweitzer.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Schweitzer sells Unlimited and Sunday-Friday passes and is part of the Ikon Pass.",
+      "quote": "start planning next year's powder adventures with a Schweitzer Unlimited Pass, Schweitzer Sunday - Friday Pass, or seek unique at 70+ destinations with Ikon Pass.",
+      "url": "https://www.schweitzer.com/plan-your-trip/tickets-and-passes",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "nearest_airport",
+      "text": "Spokane has 20 direct flights, including from Seattle and Denver, per Schweitzer.",
+      "quote": "Choose from one of the 20 direct flights arriving into Spokane including Boise, Denver, Seattle, Portland, Oakland, Salt Lake City, Dallas-Ft. Worth, Atlanta, Sacramento, San Jose, San Francisco, Minneapolis, Phoenix, LA, Las Vegas, San Diego, and Chicago.",
+      "url": "https://www.schweitzer.com/discover-schweitzer/directions",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "drive_estimate",
+      "text": "Schweitzer lists the drive from Spokane as 1.5 hours.",
+      "quote": "From Spokane (1.5 hours)",
+      "url": "https://www.schweitzer.com/discover-schweitzer/directions",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "shuttle",
+      "text": "In winter a transit connector runs from the Red Barn park-and-ride to Schweitzer Village.",
+      "quote": "In winter, there’s also a connector to Schweitzer, that can be caught from the bottom park-n-ride lot at the Red Barn to get dropped off right in the Schweitzer Village.",
+      "url": "https://www.schweitzer.com/discover-schweitzer/directions",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "Schweitzer has both free and paid parking lots around the mountain.",
+      "quote": "Schweitzer has a variety of parking lots around the mountain - both free and paid.",
+      "url": "https://www.schweitzer.com/discover-schweitzer/directions",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "blocked": [],
+  "notes": "Day-ticket prices are date-based and not shown on readable labeled lines. 3-pack deal ends November 30.",
+  "publish": true
+}

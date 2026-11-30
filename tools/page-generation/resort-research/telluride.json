@@ -1,0 +1,109 @@
+{
+  "slug": "telluride",
+  "feed_key": "telluride",
+  "name": "Telluride",
+  "feed_cams": [
+    {
+      "name": "Telluride base slope",
+      "role": "base"
+    },
+    {
+      "name": "Telluride Snow Stake",
+      "role": "stake"
+    },
+    {
+      "name": "Telluride peak view",
+      "role": "summit"
+    },
+    {
+      "name": "Telluride high mountain view",
+      "role": "summit"
+    }
+  ],
+  "town": "Telluride, Colorado",
+  "state": "CO",
+  "region": "Rockies",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://tellurideskiresort.com/snow-report/",
+    "tickets": "https://tellurideskiresort.com/ski/",
+    "lessons": "https://tellurideskiresort.com/ski-school/",
+    "getting_here": "https://tellurideskiresort.com/travel/",
+    "deals": "https://tellurideskiresort.com/specialty-camps/",
+    "cams": "https://tellurideskiresort.com/webcams/"
+  },
+  "opening": {
+    "date": "2026-12-05",
+    "text": "Target opening day is December 5, 2026; target closing April 4, 2027.",
+    "quote": "Winter 2026-27 Target Opening Day December 5th – Closing Day April 4th",
+    "url": "https://tellurideskiresort.com/?faqs=how-can-i-submit-a-photo-for-my-pass-prior-to-arrival"
+  },
+  "facts": [
+    {
+      "field": "childcare",
+      "text": "The Cubs Camp Nursery offers full-day and morning childcare plus a one-hour private cub lesson.",
+      "quote": "Telluride Ski Resort Cubs Camp Nursery offers full day child care (8:30am-4pm), morning child care (8:30am-12:30pm) and a one-hour private cub lesson (typically taught between the hours of 9am-12:30pm).",
+      "url": "https://tellurideskiresort.com/ski-school/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "childcare",
+      "text": "In winter the nursery takes children from 1 to 4 years old.",
+      "quote": "Winter Seasons: 1 year – 4 years",
+      "url": "https://tellurideskiresort.com/nursery/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Cubs lessons don't require potty training.",
+      "quote": "Cubs DO NOT need to be potty-trained",
+      "url": "https://tellurideskiresort.com/nursery/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "The Otters ski school program requires potty training.",
+      "quote": "Otters NEED to be potty-trained",
+      "url": "https://tellurideskiresort.com/nursery/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "beginner_area",
+      "text": "The Otters program is a full day, 9am to 3pm, on the magic carpet, with lunch indoors.",
+      "quote": "The otter’s program through our ski school is a full day program (9:00 a.m. – 3:00 p.m.). The objective is to spend the whole day skiing (on the magic carpet). They come inside for lunch.",
+      "url": "https://tellurideskiresort.com/nursery/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Telluride's website has an Epic Pass Partnership page.",
+      "quote": "Epic Pass Partnership",
+      "url": "https://tellurideskiresort.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "nearest_airport",
+      "text": "Telluride Airport (TEX) is about 15 minutes from the resort, with flights via Denver Air Connection.",
+      "quote": "Denver Air Connection offers year-round flights into Telluride (TEX), located just 15 minutes from Telluride Ski Resort.",
+      "url": "https://tellurideskiresort.com/travel/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "shuttle",
+      "text": "The free gondola links Telluride and Mountain Village, so a car isn't needed in town.",
+      "quote": "Using the free Telluride-Mountain Village Gondola to get around Telluride during your stay is easy. A car is not necessary if you plan to stay in the pedestrian-friendly, resort areas of Telluride and Mountain Village.",
+      "url": "https://tellurideskiresort.com/travel/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "The Town of Telluride offers free parking at the Carhenge Lot at the base of Lift 7.",
+      "quote": "The Town of Telluride offers FREE parking at the Carhenge Lot at the base of Lift 7.",
+      "url": "https://tellurideskiresort.com/ski/",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "blocked": [],
+  "notes": "Day-ticket and lesson prices appear on unlabeled separate lines, so none recorded. Opening date is a target.",
+  "publish": true
+}

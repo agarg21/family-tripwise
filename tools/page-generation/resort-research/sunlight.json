@@ -1,0 +1,110 @@
+{
+ "slug": "sunlight",
+ "feed_key": "sunlight",
+ "name": "Sunlight",
+ "feed_cams": [
+  {
+   "name": "Storm/24 hour snow board",
+   "role": "stake"
+  },
+  {
+   "name": "Sunlight lift top",
+   "role": "summit"
+  },
+  {
+   "name": "Summit ridge view",
+   "role": "summit"
+  },
+  {
+   "name": "Storm snow board",
+   "role": "stake"
+  },
+  {
+   "name": "Summit lift top",
+   "role": "summit"
+  },
+  {
+   "name": "Summit ridge view",
+   "role": "summit"
+  }
+ ],
+ "town": "Glenwood Springs, Colorado",
+ "state": "CO",
+ "region": "Rockies",
+ "observed_on": "2026-11-29",
+ "links": {
+  "report": "https://sunlightmtn.com/explore/mountain-status/",
+  "tickets": "https://sunlightmtn.com/lift-tickets/",
+  "lessons": "https://sunlightmtn.com/ski-lessons/",
+  "getting_here": "https://sunlightmtn.com/explore/parking-shuttles/",
+  "trail_map": "https://sunlightmtn.com/explore/trail-maps/",
+  "cams": "https://sunlightmtn.com/explore/mountain-status/"
+ },
+ "opening": {
+  "date": "2026-12-11",
+  "text": "Sunlight's opening day is December 11.",
+  "quote": "Opening Day on December 11th!",
+  "url": "https://sunlightmtn.com/"
+ },
+ "facts": [
+  {
+   "field": "lesson_ages",
+   "text": "Sunlight's lessons start at age 3.",
+   "quote": "Our Colorado ski lessons are designed for every age (as young as 3 years old) and ability",
+   "url": "https://sunlightmtn.com/ski-lessons/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_ages",
+   "text": "Sunlight has separate lessons for ages 3 to 6 and ages 7 to 12.",
+   "quote": "Lessons for Ages 3 to 6",
+   "url": "https://sunlightmtn.com/ski-lessons/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "deal",
+   "text": "Six transferable full-day lift tickets in one deal; offer ends Nov. 30, 2026.",
+   "quote": "Pack More Powder: 6 Lift Tickets, 1 Sweet Deal! Offer Ends Nov. 30, 2026!",
+   "url": "https://sunlightmtn.com/lift-tickets/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "season_pass",
+   "text": "Sunlight season passes include extra ski-free days at partner resorts.",
+   "quote": "Additional “ski free” days at a host of other Resorts, including Loveland, Monarch, Powderhorn, Ski Cooper, and Snowy Range in Wyoming(excluding 10 day, mid week and corporate pass products).",
+   "url": "https://sunlightmtn.com/season-passes/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "season_pass",
+   "text": "Sunlight pass holders can add the Indy Pass for 30% off.",
+   "quote": "Already bought your Sunlight Season Pass? Add the Indy Pass for 30% off.",
+   "url": "https://sunlightmtn.com/season-passes/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "parking",
+   "text": "Parking at Sunlight is always free, though lots can fill on busy days.",
+   "quote": "Parking at Sunlight Mountain is always free, but spaces can fill up quickly, especially on busy days.",
+   "url": "https://sunlightmtn.com/explore/parking-shuttles/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "shuttle",
+   "text": "A town shuttle to the mountain runs Friday to Monday.",
+   "quote": "Town Shuttle Available Friday to Monday.",
+   "url": "https://sunlightmtn.com/explore/parking-shuttles/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "shuttle",
+   "text": "The shuttle runs daily from December 21 to January 4.",
+   "quote": "December 21st-January 4th the shuttle runs daily.",
+   "url": "https://sunlightmtn.com/explore/parking-shuttles/",
+   "observed_on": "2026-11-29"
+  }
+ ],
+ "blocked": [],
+ "notes": "Tickets are listed 'From $74' with no adult or child basis, so no day ticket recorded.",
+ "publish": true
+}

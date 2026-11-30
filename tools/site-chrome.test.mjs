@@ -61,8 +61,9 @@ test("every sitemap URL has at least 3 internal inbound links from other pages",
 });
 
 test("each guide lists its destination's other guides, and hotel lists link itinerary and stay areas", () => {
-  for (const d of destinations) {
-    for (const [path] of d.guides) {
+  // The D64 sprint resorts list 12 nearby resorts and the hub instead (tested below).
+  for (const d of destinations.filter((x) => !x.skiHub)) {
+    for (const [path] of d.guides.filter(([p]) => !/^ski\/.+-conditions\.html$/.test(p))) {
       const html = pages[path];
       const related = html.match(/<nav class="related-guides"[\s\S]*?<\/nav>/);
       assert.ok(related, `${path} lacks related guides`);
@@ -157,8 +158,10 @@ test("G19: the footer lists ski conditions pages on eastern and western lines, n
   assert.match(west, /vail-conditions\.html" aria-current="page"/);
   assert.doesNotMatch(east, /vail|snowbird|jackson-hole/);
   assert.doesNotMatch(west, /okemo|seven-springs|stowe/);
-  // Every conditions page in the link set is still in the footer (inbound links unchanged).
-  const cams = destinations.flatMap((d) => d.guides).filter(([p]) => /^ski\/.+-conditions\.html$/.test(p));
+  // Every hand-kept conditions page is still in the footer (inbound links unchanged); the D64 sprint pages are
+  // reached from the "Ski resorts" row's hub link instead.
+  assert.match(footer, /href="\.\.\/ski\/index\.html"/);
+  const cams = destinations.filter((d) => !d.skiHub).flatMap((d) => d.guides).filter(([p]) => /^ski\/.+-conditions\.html$/.test(p));
   for (const [p] of cams) assert.ok(footer.includes(`href="../${p}"`), p);
 });
 
@@ -170,5 +173,16 @@ test("G19 P3: the NYC ski guide link names itself in the footer (no vague \"Skii
     const footer = html.split('<footer class="site-footer">')[1];
     assert.match(footer, />Skiing near New York City with kids<\/a>/, path);
     assert.doesNotMatch(html, /Skiing nearby/, path);
+  }
+});
+
+test("D64 sprint resort pages link up to 12 nearby resorts and the all-resorts hub, which lists every resort page", () => {
+  const hub = destinations.find((d) => d.skiHub);
+  const all = pages["ski/index.html"];
+  for (const [path] of hub.guides.slice(1)) {
+    const related = pages[path].match(/<nav class="related-guides"[\s\S]*?<\/nav>/)[0];
+    assert.match(related, /href="\.\.\/ski\/index\.html"/, path);
+    assert.ok((related.match(/<li>/g) ?? []).length <= 12, path);
+    assert.ok(all.includes(`href="./${path.replace("ski/", "")}"`), `hub misses ${path}`);
   }
 });

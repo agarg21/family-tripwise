@@ -1,0 +1,134 @@
+{
+  "slug": "tamarack",
+  "feed_key": "tamarack",
+  "name": "Tamarack",
+  "feed_cams": [
+    {
+      "name": "Tamarack summit ridge",
+      "role": "summit"
+    },
+    {
+      "name": "Summit Express top",
+      "role": "summit"
+    },
+    {
+      "name": "Mid Mountain snow stake",
+      "role": "stake"
+    },
+    {
+      "name": "Mountain Base weather view",
+      "role": "base"
+    }
+  ],
+  "town": "Donnelly, Idaho",
+  "state": "ID",
+  "region": "Rockies",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://tamarackidaho.com/the-mountain/snow-report",
+    "tickets": "https://tamarackidaho.com/tickets-passes",
+    "lessons": "https://tamarackidaho.com/activities/winter-sports-school",
+    "getting_here": "https://tamarackidaho.com/getting-here",
+    "trail_map": "https://tamarackidaho.com/the-mountain/maps",
+    "deals": "https://tamarackidaho.com/packages-and-deals",
+    "cams": "https://tamarackidaho.com/about/webcams"
+  },
+  "facts": [
+    {
+      "field": "childcare",
+      "text": "Basecamp childcare serves children from 6 weeks to 12 years.",
+      "quote": "6 weeks to 12 years",
+      "url": "https://tamarackidaho.com/basecamp",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "childcare",
+      "text": "Basecamp day camps for ages 5-12 cost $70 a day per child.",
+      "value": "$70",
+      "price_basis": "per child, per day; themed day camps for ages 5-12; 2026/27 season",
+      "quote": "$70 a day per child",
+      "url": "https://tamarackidaho.com/basecamp",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "childcare",
+      "text": "Basecamp winter childcare is marked as opening soon for winter 26/27.",
+      "quote": "OPENING SOON FOR WINTER 26/27",
+      "url": "https://tamarackidaho.com/basecamp",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Tam Tots, a one-hour lesson for age 3, starts at 9AM.",
+      "quote": "It\u2019s never too early to get out and enjoy the winter. Our Tam Tots program is a specially designed lesson that will help your little one become familiar with sliding on the snow.",
+      "url": "https://tamarackidaho.com/activities/winter-sports-school",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Group lessons are offered for ages 4-6, 7-12 and 13+; private lessons are age 4 and up.",
+      "quote": "Age: 4 and up",
+      "url": "https://tamarackidaho.com/activities/winter-sports-school",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Trailblazers is for children ages 4-12 with previous skiing experience.",
+      "quote": "Trailblazers is designed for children ages 4-12 who have previous skiing experience.",
+      "url": "https://tamarackidaho.com/activities/winter-sports-school",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "26/27 All Season Passholders save 10% on all Winter Sports School lessons.",
+      "quote": "26/27 All Season Passholders save 10% on all Winter Sports School lessons.",
+      "url": "https://tamarackidaho.com/activities/winter-sports-school",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "kids_ski_free",
+      "text": "Every K-12 student in Valley County, Idaho can get a free All Season Pass.",
+      "quote": "Every K-12 student in Valley County Idaho can get a FREE All Season Pass at Tamarack Resort.",
+      "url": "https://tamarackidaho.com/tickets-passes",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Pre-purchase day lift tickets at least 10 days in advance to save.",
+      "quote": "Pre-purchase at least 10 days in advance and save on your lift tickets!",
+      "url": "https://tamarackidaho.com/tickets-passes",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Black Friday: book 3+ nights to unlock 30% off lodging, lessons, rentals and Basecamp childcare. End date not stated.",
+      "quote": "Book 3 or more nights of lodging to unlock 30% off lodging, lessons, rentals, yoga classes, Basecamp Childcare, spa treatments, and more.",
+      "url": "https://tamarackidaho.com/black-friday",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "When you book through the resort in winter you get 15% off lift tickets.",
+      "quote": "In winter, enjoy 15% off lift tickets.",
+      "url": "https://tamarackidaho.com/packages-and-deals",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "nearest_airport",
+      "text": "Boise is the closest commercial airport, a little under 2 hours' drive.",
+      "quote": "Boise, Idaho is the closest commercial airport to Tamarack Resort. Once you land in Boise it is a short drive, a little under 2 hours, to Tamarack Resort.",
+      "url": "https://tamarackidaho.com/getting-here",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "shuttle",
+      "text": "The Tamarack shuttle from the Treasure Valley is free for All Season Passholders; reservation required.",
+      "quote": "Tamarack All Season Passholders ride free \u2014 Reservation required.",
+      "url": "https://tamarackidaho.com/getting-here",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "blocked": [],
+  "notes": "Day ticket prices not in fetched text. Lesson prices are non-holiday/holiday pairs under unlabeled headings so skipped. Black Friday deal page gives no end date.",
+  "publish": true
+}

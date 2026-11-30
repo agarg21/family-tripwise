@@ -1,0 +1,32 @@
+{
+  "slug": "mad-river-glen",
+  "feed_key": "mad-river-glen",
+  "name": "Mad River Glen",
+  "feed_cams": [
+    {
+      "name": "Mad River Glen base lift",
+      "role": "base"
+    },
+    {
+      "name": "Single Chair lift line",
+      "role": "trail"
+    },
+    {
+      "name": "Base lodge rooftops",
+      "role": "base"
+    }
+  ],
+  "town": "Waitsfield, Vermont",
+  "state": "VT",
+  "region": "Northeast",
+  "observed_on": "2026-11-29",
+  "links": {
+    "cams": "https://www.madriverglen.com/live-web-cam/"
+  },
+  "facts": [],
+  "blocked": [
+    "https://www.madriverglen.com/"
+  ],
+  "notes": "The only page the reader fetched (the home page) was blocked: robots.txt came back as an HTML page, so no text was read and no facts could be recorded.",
+  "publish": false
+}

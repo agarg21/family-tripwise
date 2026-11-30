@@ -3716,3 +3716,25 @@ details.hotel-card > summary h3.hotel-card-title:first-child { margin-top: 0; }
 .tap-link-list li { max-width: none; }
 /* A closed card keeps no grid gap for its hidden content, so the title sits centred (design review 11-20). */
 details.detail-card.hotel-card:not([open]) { row-gap: 0; }
+/* Ski conditions pages, D64 sprint: one-tap official links and a compact facts grid. */
+.ski-links { display: grid; grid-template-columns: repeat(4, minmax(0, max-content)); gap: var(--s-2); margin-top: var(--s-3); }
+@media (max-width: 560px) { .ski-links { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.ski-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ski-facts dt { font-size: var(--t-sm); font-weight: 700; color: var(--c-ink-muted); }
+.ski-facts dd { margin: 0; }
+.ski-facts small { display: block; margin-top: var(--s-1); font-size: var(--t-sm); color: var(--c-ink-muted); }
+@media (max-width: 560px) { .ski-facts { grid-template-columns: 1fr; } }
+.ski-regions { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 560px) { .ski-regions { grid-template-columns: repeat(2, minmax(0, 1fr)); } .ski-links-odd .button:last-child { grid-column: 1 / -1; } }
+.ski-facts dd { font-weight: 400; }
+.ski-fact { display: block; }
+.ski-fact + .ski-fact { margin-top: var(--s-2); }
+.ski-cost .ski-cost-total { margin: var(--s-1) 0 var(--s-2); font-size: var(--t-num); line-height: 1.1; }
+.ski-cost-known { margin: var(--s-2) 0; padding-left: var(--s-5); }
+.ski-cost-known small { display: block; color: var(--c-ink-muted); font-size: var(--t-sm); }
+.holiday-table th.ski-hub-facts, .holiday-table td.ski-hub-facts { text-align: left; }
+.ski-links .button.secondary { border: 1px solid var(--c-teal-700); color: var(--c-teal-700); background: var(--c-surface); }
+.ski-facts { align-items: start; max-width: 640px; }
+.ski-facts > div:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.spend-save.ski-cost p.holiday-note { font-size: var(--t-sm); color: var(--c-ink-muted); }
+.ski-page .holiday-table-wrap { max-width: 640px; }

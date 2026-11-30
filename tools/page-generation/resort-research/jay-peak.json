@@ -1,0 +1,104 @@
+{
+ "slug": "jay-peak",
+ "feed_key": "jay-peak",
+ "name": "Jay Peak",
+ "feed_cams": [
+  {
+   "name": "Jay Peak summit view",
+   "role": "summit"
+  },
+  {
+   "name": "Jay Peak summit trail",
+   "role": "summit"
+  },
+  {
+   "name": "Jay Peak mountain view",
+   "role": "trail"
+  }
+ ],
+ "town": "Jay, Vermont",
+ "state": "VT",
+ "region": "Northeast",
+ "observed_on": "2026-11-29",
+ "links": {
+  "tickets": "https://jaypeakresort.com/skiing-riding/tickets-passes/202627-lift-tickets",
+  "lessons": "https://jaypeakresort.com/skiing-riding/lessons/kids-group-programs",
+  "getting_here": "https://jaypeakresort.com/trip-planning/getting-here",
+  "deals": "https://jaypeakresort.com/trip-planning/deals-discounts",
+  "report": "https://jaypeakresort.com/resort/blog-updates/202627-opening-weekend",
+  "cams": "https://jaypeakresort.com/resort/photo-day"
+ },
+ "opening": {
+  "date": "2026-11-28",
+  "text": "Jay Peak opens to the public Saturday and Sunday, Nov 28-29.",
+  "quote": "We open to the general public Saturday and Sunday, November 28-29.",
+  "url": "https://jaypeakresort.com/resort/blog-updates/202627-opening-weekend"
+ },
+ "facts": [
+  {
+   "field": "adult_day_ticket",
+   "text": "Early-season one-day lift tickets are $69 for adults.",
+   "value": "$69",
+   "price_basis": "Per person, 1-day lift ticket, early-season price; stays until more terrain opens",
+   "quote": "Early Season 1-Day Lift Tickets are just $69 for Adults, Juniors and Seniors.",
+   "url": "https://jaypeakresort.com/skiing-riding/tickets-passes/202627-lift-tickets",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "child_day_ticket",
+   "text": "Early-season one-day lift tickets are $69 for juniors too.",
+   "value": "$69",
+   "price_basis": "Per person, Junior 1-day lift ticket, early-season price; stays until more terrain opens",
+   "quote": "Early Season 1-Day Lift Tickets are just $69 for Adults, Juniors and Seniors.",
+   "url": "https://jaypeakresort.com/skiing-riding/tickets-passes/202627-lift-tickets",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "child_ticket_ages",
+   "text": "Jay Peak lists Junior tickets as ages 6 to 18.",
+   "quote": "Junior (6-18)",
+   "url": "https://jaypeakresort.com/skiing-riding/tickets-passes/202627-lift-tickets",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_ages",
+   "text": "Jay Peak's kids group programs are designed for ages 4 to 13.",
+   "quote": "Our kids programs are specifically designed for ages 4 to 13.",
+   "url": "https://jaypeakresort.com/skiing-riding/lessons/kids-group-programs",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "childcare",
+   "text": "JayCare takes children from 6 weeks to 4 years old.",
+   "quote": "Ages 6 weeks to 4 years",
+   "url": "https://jaypeakresort.com/trip-planning/childcare",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "childcare",
+   "text": "Resort-guest child care is closed until December 2026.",
+   "quote": "RESORT GUEST Child care Services closed until December 2026",
+   "url": "https://jaypeakresort.com/trip-planning/childcare",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "deal",
+   "text": "A transferable 4-pack of one-day lift tickets costs $329 plus tax.",
+   "value": "$329",
+   "price_basis": "Four 1-day lift tickets together, fully transferable, plus tax",
+   "quote": "all 4 tickets for $329+tx.",
+   "url": "https://jaypeakresort.com/trip-planning/deals-discounts",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "indoor_backup",
+   "text": "The opening-weekend package includes free arrival-day access to the Pump House Indoor Waterpark.",
+   "quote": "free day-of-arrival access to the Pump House Indoor Waterpark",
+   "url": "https://jaypeakresort.com/resort/blog-updates/202627-opening-weekend",
+   "observed_on": "2026-11-29"
+  }
+ ],
+ "blocked": [],
+ "notes": "Existing hand-checked record; ticket prices are the early-season rate and rise when more terrain opens.",
+ "publish": true
+}

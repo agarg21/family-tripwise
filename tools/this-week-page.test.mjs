@@ -105,7 +105,8 @@ test("every card shows its check date and official link; family notes are labell
 
 test("every destination has a section anchor, and every guide's related block links to it", () => {
   const html = thisWeekPage(items, latestObservation);
-  for (const d of destinations) {
+  // The D64 ski resorts set has no city events; its pages link the resort hub instead.
+  for (const d of destinations.filter((x) => !x.skiHub)) {
     assert.ok(html.includes(`id="${citySlug(d.name)}"`), d.name);
     const guide = readFileSync(new URL(d.guides[0][0], site), "utf8");
     assert.ok(guide.includes(`href="../this-week/#${citySlug(d.name)}"`), `${d.guides[0][0]} links its this-week section`);

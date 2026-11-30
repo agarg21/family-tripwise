@@ -45,9 +45,20 @@ export function pickLinks(links, max = 9) {
   }
   return [...chosen.values()].slice(0, max);
 }
+// A bare price line ("$89") is useless without its label on the line above ("Adult (13-64)"), so such pairs are
+// also kept as "label | price" (" | " marks the page's line break; owner D64: family-of-4 ticket totals).
 export function factLines(text) {
   const seen = new Set();
-  return text.split("\n").map((l) => l.replace(/\s+/g, " ").trim()).filter((l) => l.length >= 4 && l.length <= 400 && FACT_LINE.test(l) && !seen.has(l) && seen.add(l)).slice(0, 120);
+  const all = text.split("\n").map((l) => l.replace(/\s+/g, " ").trim()).filter(Boolean);
+  const out = [];
+  all.forEach((l, i) => {
+    if (l.length >= 4 && l.length <= 400 && FACT_LINE.test(l)) out.push(l);
+    if (/\$\s?\d/.test(l) && l.length <= 40 && i > 0) {
+      const prev = all[i - 1];
+      if (prev.length <= 80 && !/\$\s?\d/.test(prev)) out.push(`${prev} | ${l}`);
+    }
+  });
+  return out.filter((l) => !seen.has(l) && seen.add(l)).slice(0, 160);
 }
 
 async function readResort(r, ctx, log) {

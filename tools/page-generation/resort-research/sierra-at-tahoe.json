@@ -1,0 +1,107 @@
+{
+  "slug": "sierra-at-tahoe",
+  "feed_key": "sierra-at-tahoe",
+  "name": "Sierra-at-Tahoe",
+  "feed_cams": [
+    {
+      "name": "Summit lift towers view",
+      "role": "summit"
+    },
+    {
+      "name": "Sierra base plaza",
+      "role": "base"
+    },
+    {
+      "name": "Sierra-at-Tahoe chairlift slope",
+      "role": "trail"
+    },
+    {
+      "name": "Sierra groomed run",
+      "role": "trail"
+    }
+  ],
+  "town": "Twin Bridges, California",
+  "state": "CA",
+  "region": "West Coast",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://sierraattahoe.com/weather-snow-report/",
+    "tickets": "https://sierraattahoe.com/lift-tickets/",
+    "lessons": "https://sierraattahoe.com/lessons/",
+    "getting_here": "https://sierraattahoe.com/getting-here/",
+    "deals": "https://sierraattahoe.com/deals/",
+    "cams": "https://sierraattahoe.com/live-cams/"
+  },
+  "facts": [
+    {
+      "field": "child_ticket_ages",
+      "text": "The lift ticket rates table lists Child as ages 5 to 12.",
+      "quote": "Child (5-12)",
+      "url": "https://sierraattahoe.com/lift-tickets/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "The Kids Lesson 3-PAK is for kids ages 3 to 13.",
+      "quote": "Start them right! Appropriate for kids ages 3 – 13, lock in 3 lessons at a discounted rate. Includes 3 days of lessons, lift tickets + equipment rentals.",
+      "url": "https://sierraattahoe.com/deals/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "A Lift Ticket 3-PAK works out to $97 a day for any three days, with no blackout dates, for one person.",
+      "value": "$97",
+      "price_basis": "per person, per day, in a Lift Ticket 3-PAK of 3 days; no blackout dates; listed on the home page",
+      "quote": "Ski any day for just $97 with a Lift Ticket 3-PAK—no blackout dates, no pressure.",
+      "url": "https://sierraattahoe.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "Weekend and holiday parking reservations are $25 a day, free for passholders and cars with 4 or more people.",
+      "value": "$25",
+      "price_basis": "per day, per car, weekend and holiday parking reservation for non-passholders with fewer than 4 people",
+      "quote": "Reservations are $25/day or FREE for Sierra Passholders + those carpooling with 4 or more people in a car.",
+      "url": "https://sierraattahoe.com/lift-tickets/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "beginner_area",
+      "text": "Sierra has 11 acres of beginner-specific sculpted terrain.",
+      "quote": "11 acres of beginner-specific sculpted terrain.",
+      "url": "https://sierraattahoe.com/lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Sierra lists the Ikon Pass in its Tickets + Passes menu.",
+      "quote": "Ikon Pass at Sierra",
+      "url": "https://sierraattahoe.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "drive_estimate",
+      "text": "Sierra says it is about 1.5 hours from Sacramento and 3 hours from the Bay Area by car.",
+      "quote": "Sierra-at-Tahoe is the closest resort from Sacramento and the Bay Area — just a 1.5 hour or 3 hour drive respectivley.",
+      "url": "https://sierraattahoe.com/getting-here/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "nearest_airport",
+      "text": "Sacramento and Reno-Tahoe airports are the ones named, under two hours away.",
+      "quote": "Sacramento (SMF) and Reno-Tahoe (RNO) airports make it simple to land, grab a car or shuttle and be shredding the gnar in under two hours.",
+      "url": "https://sierraattahoe.com/getting-here/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "shuttle",
+      "text": "The Tahoe Ski Bus runs a round trip to Sierra from the Bay Area.",
+      "quote": "Catch a round-trip ride up to Sierra from the Bay Area on the Tahoe Ski Bus",
+      "url": "https://sierraattahoe.com/getting-here/",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "publish": true,
+  "blocked": [],
+  "notes": "Single-day ticket rates are printed as bare lines ('$70/79') under a table with unlabeled columns, so no adult/child day ticket recorded."
+}

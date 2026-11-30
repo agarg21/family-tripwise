@@ -1,0 +1,83 @@
+{
+ "slug": "mount-sunapee",
+ "feed_key": "mount-sunapee",
+ "name": "Mount Sunapee",
+ "feed_cams": [
+  {
+   "name": "Base lift loading area",
+   "role": "base"
+  },
+  {
+   "name": "Sunapee lift base",
+   "role": "base"
+  },
+  {
+   "name": "Mount Sunapee lift base",
+   "role": "base"
+  }
+ ],
+ "town": "Newbury, New Hampshire",
+ "state": "NH",
+ "region": "Northeast",
+ "observed_on": "2026-11-29",
+ "links": {
+  "report": "https://www.mountsunapee.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+  "lessons": "https://www.mountsunapee.com/plan-your-trip/ski-and-ride-lessons.aspx",
+  "getting_here": "https://www.mountsunapee.com/explore-the-resort/about-the-resort/getting-here.aspx",
+  "trail_map": "https://www.mountsunapee.com/the-mountain/about-the-mountain/trail-maps.aspx",
+  "cams": "https://www.mountsunapee.com/the-mountain/mountain-conditions/mountain-cams.aspx"
+ },
+ "facts": [
+  {
+   "field": "lesson_ages",
+   "text": "Child group lessons include an ages 4-6 group.",
+   "quote": "Child (Ages 4 - 6)",
+   "url": "https://www.mountsunapee.com/plan-your-trip/ski-and-ride-lessons.aspx",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_ages",
+   "text": "Private lessons for 3-year-olds are 1 hour for one child; 2-hour private lessons are for ages 4 and above.",
+   "quote": "Private lessons for children age 3 years old are 1 hour and limited to 1 participant",
+   "url": "https://www.mountsunapee.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_ages",
+   "text": "All children must be potty trained to take ski school lessons.",
+   "quote": "Yes, all children are required to be potty trained to participate in Ski and Ride School lessons.",
+   "url": "https://www.mountsunapee.com/plan-your-trip/ski-and-ride-lessons.aspx",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "child_ticket_ages",
+   "text": "Child lift tickets are listed as ages 5-12.",
+   "quote": "Child (Ages 5 - 12)",
+   "url": "https://www.mountsunapee.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "season_pass",
+   "text": "Epic Pass holders get 20% off food, lodging, group lessons and more.",
+   "quote": "As an Epic Pass holder, you get benefits like 20% off food, lodging, group lessons and more. See our",
+   "url": "https://www.mountsunapee.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "nearest_airport",
+   "text": "Manchester-Boston Regional Airport (MHT) is within an hour's drive; Boston-Logan within two hours.",
+   "quote": "Located within an hour’s drive of Mount Sunapee, Manchester-Boston Regional Airport provides daily direct service to and from 12 U.S. cities, with many more one-stop connections available.",
+   "url": "https://www.mountsunapee.com/explore-the-resort/about-the-resort/getting-here.aspx",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "drive_estimate",
+   "text": "Mount Sunapee is 20 minutes off Interstate 89 and described as the closest big mountain to Boston.",
+   "quote": "Mount Sunapee is conveniently located 20 minutes off of Interstate 89 and is the closest big mountain in Boston's backyard.",
+   "url": "https://www.mountsunapee.com/explore-the-resort/about-the-resort/getting-here.aspx",
+   "observed_on": "2026-11-29"
+  }
+ ],
+ "publish": true,
+ "notes": "Lift ticket and pass pages blocked by robots, so no day ticket prices. Child lessons 'Ages 4-6' fact is an age-group label from the lessons page selector."
+}

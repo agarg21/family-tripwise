@@ -1,0 +1,81 @@
+{
+ "slug": "granby-ranch",
+ "feed_key": "granby-ranch",
+ "name": "Granby Ranch",
+ "feed_cams": [
+  {
+   "name": "Granby Ranch base area",
+   "role": "base"
+  }
+ ],
+ "town": "Granby, Colorado",
+ "state": "CO",
+ "region": "Rockies",
+ "observed_on": "2026-11-29",
+ "links": {
+  "report": "https://granbyranch.com/mountain-info/",
+  "tickets": "https://granbyranch.com/tickets-passes/",
+  "lessons": "https://granbyranch.com/ski-snowboard-lessons/",
+  "cams": "https://granbyranch.com/live-web-cams/"
+ },
+ "opening": {
+  "date": "2026-11-25",
+  "text": "Granby Ranch posted that the first turns of the 2026/27 season were Nov 25, lifts open at 9am.",
+  "quote": "See you Nov 25th for the first turns of the season",
+  "url": "https://granbyranch.com/"
+ },
+ "facts": [
+  {
+   "field": "lesson_ages",
+   "text": "Half-day Tyke group lessons are for ages 4 to 5, skiers only.",
+   "quote": "Get your little shredders out on the slopes! For ages 4–5, skiers only.",
+   "url": "https://granbyranch.com/ski-snowboard-lessons/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_ages",
+   "text": "The Tiny Tracks beginner lesson for ages 3 to 5 includes rental, lift ticket and lesson.",
+   "quote": "First-time and beginner children skiers ages 3–5. Package includes equipment rental, lift ticket, and lesson.",
+   "url": "https://granbyranch.com/ski-snowboard-lessons/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "childcare",
+   "text": "Granby Ranch does not offer childcare.",
+   "quote": "We do not offer childcare.",
+   "url": "https://granbyranch.com/tickets-passes/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "parking",
+   "text": "Granby Ranch has two free parking areas within walking distance of the slopes, plus an overflow lot with shuttle.",
+   "quote": "Yes. We have two separate, free parking areas, all within walking distance of the slopes.",
+   "url": "https://granbyranch.com/tickets-passes/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "tubing",
+   "text": "No tubing is offered, and sledding and tubing are not allowed within ski area boundaries.",
+   "quote": "No tubing services are offered at this time.",
+   "url": "https://granbyranch.com/tickets-passes/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "season_pass",
+   "text": "Granby Ranch lists the Indy Pass among its passes.",
+   "quote": "Indy Pass",
+   "url": "https://granbyranch.com/tickets-passes/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "deal",
+   "text": "Retired military and veterans get 20% off day lift tickets.",
+   "quote": "For retired military and veterans, we offer 20% off of day lift tickets.",
+   "url": "https://granbyranch.com/tickets-passes/",
+   "observed_on": "2026-11-29"
+  }
+ ],
+ "blocked": [],
+ "notes": "Lesson prices are given as ranges next to separate lines, so skipped. Day ticket prices not printed.",
+ "publish": true
+}

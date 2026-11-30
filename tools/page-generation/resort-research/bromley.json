@@ -1,0 +1,96 @@
+{
+ "slug": "bromley",
+ "feed_key": "bromley",
+ "name": "Bromley",
+ "feed_cams": [
+  {
+   "name": "Bromley lower slope",
+   "role": "trail"
+  },
+  {
+   "name": "Bromley foggy slope",
+   "role": "trail"
+  }
+ ],
+ "town": "Peru, Vermont",
+ "state": "VT",
+ "region": "Northeast",
+ "observed_on": "2026-11-29",
+ "links": {
+  "report": "https://bromley.com/snow-report",
+  "tickets": "https://bromley.com/lift-tickets",
+  "lessons": "https://bromley.com/lessons",
+  "getting_here": "https://bromley.com/uphill-travel",
+  "trail_map": "https://bromley.com/trail-map",
+  "cams": "https://bromley.com/webcams"
+ },
+ "opening": {
+  "date": null,
+  "text": "Bromley could not open this weekend because of warm ground temperatures.",
+  "quote": "We gave it everything we had to open this weekend, but some things, like warm ground temperatures, are out of our control.",
+  "url": "https://bromley.com/snow-report"
+ },
+ "facts": [
+  {
+   "field": "kids_ski_free",
+   "text": "Bromley says kids ages five and under ski free.",
+   "quote": "For ages five and under, the mountain is always",
+   "url": "https://bromley.com/lift-tickets",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_ages",
+   "text": "Mighty Moose group lessons start at age 3.",
+   "quote": "From first turns to confident cruising, Mighty Moose teaches skiers as young as 3 years old.",
+   "url": "https://bromley.com/lessons",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_ages",
+   "text": "KidsRule group lessons are for ages 6 to 12.",
+   "quote": "From first turns to deep carves, this tried-and-true program prioritizes fun, safety, and progression. (for ages 6-12)",
+   "url": "https://bromley.com/lessons",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "deal",
+   "text": "$15 off the window rate on lift tickets this weekend only, valid through Monday, 11/30.",
+   "value": "$15",
+   "price_basis": "off the 1-day window rate, Cyber Weekend sale, valid through Monday 11/30/2026; ticket category not specified",
+   "quote": "Stock up on snow days! Score $15 off the window rate this weekend only. No blackouts, no purchase limit. Offer valid through Monday, 11/30.",
+   "url": "https://bromley.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "deal",
+   "text": "15% off KidsRule group lessons is advertised on the home page.",
+   "quote": "15% off KidsRule Group Lessons!",
+   "url": "https://bromley.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "season_pass",
+   "text": "Bromley Unlimited Passholders can buy a discounted Ikon Session 3-Day Pass.",
+   "quote": "Bonus: Unlimited Passholders are eligible for a discounted Ikon Session 3-Day Pass at checkout.",
+   "url": "https://bromley.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "parking",
+   "text": "General parking is always free at Bromley.",
+   "quote": "General parking is always free at Bromley",
+   "url": "https://bromley.com/snow-report",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "beginner_area",
+   "text": "Bromley has a kids carpet for its Mighty Moose lesson program.",
+   "quote": "Kid's Carpet (Mighty Moose Only)",
+   "url": "https://bromley.com/snow-report",
+   "observed_on": "2026-11-29"
+  }
+ ],
+ "publish": true,
+ "blocked": [],
+ "notes": "Day ticket price of $114 is a Cyber Weekend sale price with no age basis on the page, so skipped. Kids-ski-free quote is the page line before the word free."
+}

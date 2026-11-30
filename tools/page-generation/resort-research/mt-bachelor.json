@@ -1,0 +1,106 @@
+{
+ "slug": "mt-bachelor",
+ "feed_key": "mt-bachelor",
+ "name": "Mt Bachelor",
+ "feed_cams": [
+  {
+   "name": "Top of Outback",
+   "role": "summit"
+  },
+  {
+   "name": "Top of Cloudchaser",
+   "role": "summit"
+  },
+  {
+   "name": "Mt Bachelor Snow Stake",
+   "role": "stake"
+  }
+ ],
+ "town": "Bend, Oregon",
+ "state": "OR",
+ "region": "Pacific Northwest",
+ "observed_on": "2026-11-29",
+ "links": {
+  "tickets": "https://www.mtbachelor.com/tickets-passes/lift-tickets/",
+  "lessons": "https://www.mtbachelor.com/lessons-rentals/signature-programs/",
+  "getting_here": "https://www.mtbachelor.com/the-mountain/getting-to-around-mt-bachelor/parking/",
+  "deals": "https://www.mtbachelor.com/tickets-passes/lift-tickets/ksf-tickets/",
+  "cams": "https://www.mtbachelor.com/the-mountain/webcams/"
+ },
+ "opening": {
+  "date": "2026-12-04",
+  "text": "Opening day is scheduled for December 4, conditions permitting.",
+  "quote": "Mt. Bachelor is closed until winter Opening Day, scheduled for December 4th (conditions permitting).",
+  "url": "https://www.mtbachelor.com/the-mountain/hours-of-operation/"
+ },
+ "facts": [
+  {
+   "field": "kids_ski_free",
+   "text": "Kids ages 6 to 12 ski free as many days as their parents with a special Kids Ski Free adult multi-day ticket bought online in advance.",
+   "quote": "Kids ages 6-12 ski FREE the same number of days as their parents with the advance online purchase of a special \"Kids Ski Free\" 3-of-5 Day, 4-of-6 Day, or 5-of-8 Day Adult Lift Ticket.",
+   "url": "https://www.mtbachelor.com/tickets-passes/lift-tickets/ksf-tickets/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "kids_ski_free",
+   "text": "Lift tickets are free for ages 5 and under but still need a free ticket from a window.",
+   "quote": "Lift tickets are FREE for ages 5 & under, but still require a valid ticket to access the lifts.",
+   "url": "https://www.mtbachelor.com/tickets-passes/lift-tickets/ksf-tickets/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_ages",
+   "text": "Youth group lessons are for ages 3 to 12.",
+   "quote": "Youth Group Lessons: (Ages 3-12)",
+   "url": "https://www.mtbachelor.com/lessons-rentals/lessons/group-lessons/youth-mountain-rippers-ski/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "childcare",
+   "text": "The state-licensed childcare center takes children from six weeks to 10 years old.",
+   "quote": "Mt. Bachelor’s Childcare Center in the West Village Lodge is a state-licensed facility offering care for children aged six weeks to 10 years old.",
+   "url": "https://www.mtbachelor.com/the-mountain/services/daycare",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "deal",
+   "text": "$99 lift tickets every Thursday in January, February and March.",
+   "value": "$99",
+   "price_basis": "lift ticket, per person (age category not stated), Thursdays in Jan-Mar",
+   "quote": "Get $99 lift tickets every Thursday in January, February, and March.",
+   "url": "https://www.mtbachelor.com/tickets-passes/lift-tickets/ksf-tickets/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "season_pass",
+   "text": "Ikon Friends and Family Tickets save 35% on lift tickets with no blackout dates.",
+   "quote": "Share your Ikon Friends and Family Tickets so your crew can save 35% on lift tickets. No blackout dates.",
+   "url": "https://www.mtbachelor.com/tickets-passes/lift-tickets/ksf-tickets/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "tubing",
+   "text": "Tubing is a two-hour session on a 375-foot groomed snow hill.",
+   "quote": "Experience a two-hour snow tubing session on Mt. Bachelor’s 375-foot groomed snow hill.",
+   "url": "https://www.mtbachelor.com/events-activities/winter-activities/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "beginner_area",
+   "text": "Free and discounted tickets cover some beginner terrain through April 18, 2027.",
+   "quote": "Mt. Bachelor offers free and discounted tickets to access some of our beginner terrain. Learning Progression tickets and terrain zones are available through April 18, 2027.",
+   "url": "https://www.mtbachelor.com/tickets-passes/lift-tickets/ksf-tickets/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "shuttle",
+   "text": "A Cascades East Transit shuttle connects Bend to the mountain.",
+   "quote": "Mt. Bachelor partners with CET to provide shuttle service to and from the mountain.",
+   "url": "https://www.mtbachelor.com/the-mountain/getting-to-around-mt-bachelor/shuttle/cet-bus/",
+   "observed_on": "2026-11-29"
+  }
+ ],
+ "publish": true,
+ "blocked": [],
+ "notes": "Day ticket prices are a date-based table with unlabeled cells, so skipped. Existing hand-checked kids lines are not duplicated."
+}

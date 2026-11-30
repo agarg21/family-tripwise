@@ -1,0 +1,99 @@
+{
+  "slug": "alta",
+  "feed_key": "alta",
+  "name": "Alta",
+  "feed_cams": [
+    {
+      "name": "Alta base area",
+      "role": "base"
+    },
+    {
+      "name": "Alta snow stake",
+      "role": "stake"
+    },
+    {
+      "name": "Alta lift and slopes",
+      "role": "trail"
+    },
+    {
+      "name": "Alta mountain slopes view",
+      "role": "trail"
+    },
+    {
+      "name": "Alta snowy slopes",
+      "role": "trail"
+    },
+    {
+      "name": "Alta high ridge view",
+      "role": "summit"
+    },
+    {
+      "name": "Alta forested bowl view",
+      "role": "trail"
+    },
+    {
+      "name": "Alta mountain bowl view",
+      "role": "summit"
+    }
+  ],
+  "town": "Alta, Utah",
+  "state": "UT",
+  "region": "Rockies",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://www.alta.com/lift-terrain-status",
+    "tickets": "https://shop.alta.com/lift-tickets",
+    "lessons": "https://www.alta.com/ski-school",
+    "getting_here": "https://www.alta.com/getting-here/parking-info",
+    "cams": "https://www.alta.com/weather"
+  },
+  "facts": [
+    {
+      "field": "nearest_airport",
+      "text": "Salt Lake City airport is the closest, 32 miles away, about 45 minutes in ideal road conditions.",
+      "quote": "Salt Lake International Airport (SLC) is the closest airport, conveniently located 32 miles away. Travel time from the airport to Alta is approximately 45 minutes under ideal road conditions.",
+      "url": "https://www.alta.com/plan-your-trip",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "Paid parking reservations are required Friday to Sunday and holiday periods from 8am to 1pm.",
+      "quote": "Paid parking reservations are required at Alta Friday–Sunday & holiday periods from 8am–1pm.",
+      "url": "https://www.alta.com/plan-your-trip",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "Buying a full-day lift ticket online gives a parking key that takes $15 off a parking reservation.",
+      "value": "$15",
+      "price_basis": "parking reservation discount at checkout when you have a full-day lift ticket purchased online; amount as stated on the ticket shop page",
+      "quote": "Your parking key will provide a $15 savings at checkout",
+      "url": "https://shop.alta.com/lift-tickets",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Alta's tickets and passes menu lists Ikon and Mountain Collective.",
+      "quote": "Ikon and Mountain Collective",
+      "url": "https://www.alta.com/plan-your-trip",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "beginner_area",
+      "text": "Beginner-area lift tickets are for Alta's Sunnyside lift.",
+      "quote": "Beginner Area Lift Tickets and Sunnyside At 3 Lift Tickets provide skiing at Alta's Sunnyside lift.",
+      "url": "https://shop.alta.com/lift-tickets",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "shuttle",
+      "text": "Alta lists the UTA Ski Bus and private airport shuttles as ways to get there.",
+      "quote": "Transportation options to get you to and from Alta—from the UTA Ski Bus to private airport shuttles.",
+      "url": "https://www.alta.com/plan-your-trip",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "publish": true,
+  "blocked": [],
+  "notes": "Day-ticket prices are not printed on the pages read (shop is a live calendar); no adult/child day ticket recorded."
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "boreal",
+  "feed_key": "boreal",
+  "name": "Boreal",
+  "feed_cams": [
+    {
+      "name": "Boreal lift loading area",
+      "role": "base"
+    },
+    {
+      "name": "Boreal wooded base area",
+      "role": "base"
+    }
+  ],
+  "town": "Soda Springs, California",
+  "state": "CA",
+  "region": "West Coast",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://www.rideboreal.com/explore/status-conditions/recent-snowfall/",
+    "tickets": "https://www.rideboreal.com/day-access/tickets/iride/",
+    "lessons": "https://www.rideboreal.com/lessons/classes-clinics/classes-overview/",
+    "getting_here": "https://www.rideboreal.com/explore/status-conditions/directions-parking/",
+    "cams": "https://www.rideboreal.com/explore/webcams/snowstake-cam/"
+  },
+  "facts": [
+    {
+      "field": "kids_ski_free",
+      "text": "Kids ski free with ages 12 and under: one free kid's season pass with each adult season pass.",
+      "quote": "Kids Ski Free, ages 12 & under. Unlock one free kid's season pass with each adult season pass purchase.",
+      "url": "https://www.rideboreal.com/passes-memberships/passes-memberships-overview/comparison/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "A free kid's pass (ages 12 and under) comes with each adult pass purchased.",
+      "quote": "FREE Kid's Pass (ages 12 & under) with each adult pass purchased",
+      "url": "https://www.rideboreal.com/passes-memberships/passes-memberships-overview/comparison/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "The season pass gives 30% off group and private lessons.",
+      "quote": "30% off Group & Private Lessons**",
+      "url": "https://www.rideboreal.com/passes-memberships/passes-memberships-overview/comparison/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "child_ticket_ages",
+      "text": "Boreal's kids iRide Pass is for ages 12 and under.",
+      "quote": "Kids iRide Pass (ages 12 & under) is",
+      "url": "https://www.rideboreal.com/day-access/tickets/iride/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "Overnight parking is not permitted in the Boreal and Woodward lot in winter or summer.",
+      "quote": "Overnight parking is absolutely not permitted in any portion of the Boreal / Woodward parking lot in either winter or summer.",
+      "url": "https://www.rideboreal.com/explore/status-conditions/directions-parking/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "There are free charging stations on the west end of the Woodward Tahoe facility.",
+      "quote": "Free charging stations are location on the west end of the Woodward Tahoe facility.",
+      "url": "https://www.rideboreal.com/explore/status-conditions/directions-parking/",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "blocked": [],
+  "notes": "The iRide ticket page prices are labelled for the 25/26 season, so no day ticket prices were recorded. The pass offers are marked as for the 26/27 season once Boreal opens for it. Home page says Boreal is open daily 9am-8pm.",
+  "publish": true
+}

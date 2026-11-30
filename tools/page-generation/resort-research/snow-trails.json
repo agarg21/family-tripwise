@@ -1,0 +1,111 @@
+{
+ "slug": "snow-trails",
+ "feed_key": "snow-trails",
+ "name": "Snow Trails",
+ "feed_cams": [
+  {
+   "name": "Snow Trails slope",
+   "role": "trail"
+  },
+  {
+   "name": "Snow Trails slope",
+   "role": "trail"
+  },
+  {
+   "name": "Beginner lift base",
+   "role": "base"
+  },
+  {
+   "name": "Snow Trails slope",
+   "role": "trail"
+  },
+  {
+   "name": "Snow Trails lift slope",
+   "role": "trail"
+  }
+ ],
+ "town": "Mansfield, Ohio",
+ "state": "OH",
+ "region": "Midwest",
+ "observed_on": "2026-11-29",
+ "links": {
+  "report": "https://www.snowtrails.com/snow-report",
+  "tickets": "https://www.snowtrails.com/shared/equipment-rentals",
+  "lessons": "https://www.snowtrails.com/shared/lessons",
+  "deals": "https://www.snowtrails.com/footer/other-discounts",
+  "cams": "https://www.snowtrails.com/Cams"
+ },
+ "opening": {
+  "date": null,
+  "text": "Opening depends on snowmaking, generally the second week of December.",
+  "quote": "Opening dates depend on Snowmaking conditions, with operations generally beginning in the second week of December.",
+  "url": "https://www.snowtrails.com/"
+ },
+ "facts": [
+  {
+   "field": "kids_ski_free",
+   "text": "Kids 5 and under get a free lift ticket with a paying adult.",
+   "quote": "Ages 5 & Under — Receive Free Lift Ticket with paying Adult. Save $10 on Equipment Rentals.",
+   "url": "https://www.snowtrails.com/footer/other-discounts",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "kids_ski_free",
+   "text": "Kids ages 6 to 12 save $10 on lift tickets and equipment rentals.",
+   "value": "$10",
+   "price_basis": "Per child ages 6-12, off lift ticket and rentals",
+   "quote": "Ages 6- 12 — Save $10 on Lift Tickets & Equipment Rentals (excludes Helmet Rentals).",
+   "url": "https://www.snowtrails.com/footer/other-discounts",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_price",
+   "text": "Group lessons are $25 per guest for up to 1 hour, ages 9 and up.",
+   "value": "$25",
+   "price_basis": "Per guest, group lesson up to 1 hour, ages 9 and up",
+   "quote": "Up to 1 Hour. $25 per guest.",
+   "url": "https://www.snowtrails.com/shared/lessons",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "lesson_ages",
+   "text": "Kids under 9 can take private lessons or the Children's Polar Programs for ages 4 to 9.",
+   "quote": "Children Under 9 years of age can take Private Lessons or enroll in our all-inclusive Children's Polar Programs (ages 4-9). Group lessons are only available for ages 9 and up.",
+   "url": "https://www.snowtrails.com/shared/lessons",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "tubing",
+   "text": "Vertical Descent Tubing Park has the longest tubing lanes in Ohio at 1,100 feet.",
+   "quote": "the Vertical Descent Tubing Park featuring the longest Tubing Lanes in Ohio at 1,100 feet.",
+   "url": "https://www.snowtrails.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "beginner_area",
+   "text": "The beginner area has gradual slopes and conveyor carpet lifts.",
+   "quote": "Snow Trails features one of the most user-friendly Beginners Area in the Midwest, with gradual grade slopes and Conveyor Carpet Lifts.",
+   "url": "https://www.snowtrails.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "drive_estimate",
+   "text": "Snow Trails is 1.5 miles off I-71, near Cleveland and Columbus.",
+   "quote": "just 1.5 miles off I-71. We're conveniently located near Cleveland and near Columbus, easily accessible for day trips from both cities.",
+   "url": "https://www.snowtrails.com/",
+   "observed_on": "2026-11-29"
+  },
+  {
+   "field": "snowmaking",
+   "text": "Opening dates depend on snowmaking, generally from the second week of December.",
+   "quote": "Opening dates depend on Snowmaking conditions, with operations generally beginning in the second week of December.",
+   "url": "https://www.snowtrails.com/",
+   "observed_on": "2026-11-29"
+  }
+ ],
+ "blocked": [
+  "https://www.snowtrails.com/TrailMap (error)"
+ ],
+ "notes": "Tickets must be booked online in advance; day ticket prices not printed on readable pages.",
+ "publish": true
+}

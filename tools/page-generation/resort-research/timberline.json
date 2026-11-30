@@ -1,0 +1,112 @@
+{
+  "slug": "timberline",
+  "feed_key": "timberline",
+  "name": "Timberline",
+  "feed_cams": [
+    {
+      "name": "Timberline Lodge front",
+      "role": "base"
+    },
+    {
+      "name": "Timberline Lodge base",
+      "role": "base"
+    },
+    {
+      "name": "Lift terminal and tower",
+      "role": "trail"
+    },
+    {
+      "name": "Chairlift line, Timberline",
+      "role": "trail"
+    },
+    {
+      "name": "Timberline parking lot",
+      "role": "base"
+    },
+    {
+      "name": "Lift line in fog",
+      "role": "trail"
+    }
+  ],
+  "town": "Timberline Lodge, Oregon",
+  "state": "OR",
+  "region": "Pacific Northwest",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://timberlinelodge.com/conditions/",
+    "tickets": "https://timberlinelodge.com/mountain/lift-tickets/",
+    "lessons": "https://timberlinelodge.com/lessons/",
+    "getting_here": "https://timberlinelodge.com/plan-your-trip/getting-to-timberline/",
+    "cams": "https://timberlinelodge.com/webcams/"
+  },
+  "facts": [
+    {
+      "field": "deal",
+      "text": "Three midweek lift tickets cost $189 in total, which the resort says is $63 per ticket.",
+      "value": "$189",
+      "price_basis": "for 3 midweek lift tickets (one per person, any three), as the resort states; $63 per ticket; no dates printed on the page",
+      "quote": "Get 3 midweek lift tickets for $189. That's more the 50% off at just $63 per ticket!",
+      "url": "https://timberlinelodge.com/mountain/lift-tickets/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "child_ticket_ages",
+      "text": "Child anytime tickets are for ages 6 and under, with the purchase of an adult lift ticket.",
+      "quote": "(6 and under, with the purchase of an adult lift ticket)",
+      "url": "https://timberlinelodge.com/mountain/lift-tickets/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Kids Club ski and snowboard lessons are for ages 4 to 12.",
+      "quote": "Early Instruction Kids Club Age 4-12",
+      "url": "https://timberlinelodge.com/lessons/kids-club/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Kids Club classes hold at most 3 kids ages 4 to 6 and 6 kids ages 7 to 12.",
+      "quote": "Kids Club classes have a maximum class size of three for ages 4-6, and six for ages 7-12.",
+      "url": "https://timberlinelodge.com/lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Kids Club includes an all-mountain lift ticket, and lunch for half-day and full-day.",
+      "quote": "A full day all-mountain lift ticket is included with Kids Club.",
+      "url": "https://timberlinelodge.com/lessons/kids-club/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "beginner_area",
+      "text": "Summit Pass lift tickets are valid only at the beginner ski and snowboard area in Government Camp.",
+      "quote": "Summit Pass lift tickets area valid only at Timberline's beginner ski and snowboard area, Summit Pass, in Government Camp.",
+      "url": "https://timberlinelodge.com/mountain/lift-tickets/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "Parking at Timberline is free and first-come, first-served.",
+      "quote": "Parking at Timberline is free and first-come, first-served, with separate areas for day use, overnight guests, and buses.",
+      "url": "https://timberlinelodge.com/plan-your-trip/getting-to-timberline/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "drive_estimate",
+      "text": "Timberline is just over an hour's drive from Portland.",
+      "quote": "Timberline Lodge is just over an hour's drive from Portland depending on traffic and weather conditions.",
+      "url": "https://timberlinelodge.com/plan-your-trip/getting-to-timberline/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "shuttle",
+      "text": "Mt. Hood Express runs a shuttle from Sandy to Timberline.",
+      "quote": "Mt. Hood Express offers shuttle service from Sandy.",
+      "url": "https://timberlinelodge.com/lessons/",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "publish": true,
+  "blocked": [],
+  "notes": "Winter lift ticket prices are bare dollar lines under table headers not on the same line, and the page says winter tickets go on sale when the season starts; no adult/child day ticket recorded. Timberline is closed for skiing until there is enough snow; no opening date stated."
+}

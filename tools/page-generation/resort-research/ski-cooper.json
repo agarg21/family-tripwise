@@ -1,0 +1,72 @@
+{
+  "slug": "ski-cooper",
+  "feed_key": "ski-cooper",
+  "name": "Ski Cooper",
+  "feed_cams": [
+    {
+      "name": "RidgeCam snowy clearing",
+      "role": "trail"
+    },
+    {
+      "name": "Snow stake",
+      "role": "stake"
+    },
+    {
+      "name": "PHQ Cam summit view",
+      "role": "summit"
+    }
+  ],
+  "town": "Leadville, Colorado",
+  "state": "CO",
+  "region": "Rockies",
+  "observed_on": "2026-11-29",
+  "links": {
+    "tickets": "https://www.skicooper.com/buy-passes/",
+    "lessons": "https://www.skicooper.com/ski-snowboard-lessons/",
+    "cams": "https://www.skicooper.com/weather-webcams/"
+  },
+  "facts": [
+    {
+      "field": "lesson_ages",
+      "text": "Ski lessons are for ages 3 and up, and snowboard lessons for ages 6 and up.",
+      "quote": "Ages 3 & Up for Ski Lessons | Ages 6 & Up for Snowboard Lessons",
+      "url": "https://www.skicooper.com/ski-snowboard-lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_price",
+      "text": "Kids ski lessons for ages 3-5 are $99 for one child or $69 each for two or more.",
+      "value": "$99",
+      "price_basis": "per child, 1-hour kids ski lesson, ages 3-5; $69 each for two or more",
+      "quote": "$99 for 1 child ($69 each for 2 or more)",
+      "url": "https://www.skicooper.com/ski-snowboard-lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_price",
+      "text": "First-timer group lessons for ages 6 and up are $119 per person.",
+      "value": "$119",
+      "price_basis": "per person, First-Timer Group Lesson, ages 6 and up",
+      "quote": "$119 per person",
+      "url": "https://www.skicooper.com/ski-snowboard-lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "beginner_area",
+      "text": "Cooper has acres of learning terrain served by Colorado's longest Magic Carpet conveyor lift.",
+      "quote": "Cooper has acres of learning terrain, served by Colorado’s longest Magic Carpet conveyor lift",
+      "url": "https://www.skicooper.com/learn-to-ski/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "A Cooper season pass gets 3 free days at each partner resort.",
+      "quote": "Ski 3 free days at each partner resort",
+      "url": "https://www.skicooper.com/buy-passes/",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "blocked": [],
+  "notes": "Day-ticket prices are not in the page text read (the page says online and window day prices are the same). Home page still says 2025-26 in places; the weekend shuttle page says no shuttle for 2025-26, so no shuttle fact. Lesson booking by phone opens Nov 16, 2026.",
+  "publish": true
+}

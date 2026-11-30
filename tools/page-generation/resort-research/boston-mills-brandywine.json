@@ -1,0 +1,95 @@
+{
+  "slug": "boston-mills-brandywine",
+  "feed_key": "boston-mills-brandywine",
+  "name": "Boston Mills Brandywine",
+  "feed_cams": [
+    {
+      "name": "Bare slope lift line",
+      "role": "trail"
+    },
+    {
+      "name": "Chairlift slope line",
+      "role": "trail"
+    },
+    {
+      "name": "Base slope and chairlift",
+      "role": "trail"
+    }
+  ],
+  "town": "Peninsula, Ohio",
+  "state": "OH",
+  "region": "Midwest",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://www.bmbw.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+    "tickets": "https://www.bmbw.com/",
+    "lessons": "https://www.bmbw.com/plan-your-trip/ski-and-ride-lessons.aspx",
+    "getting_here": "https://www.bmbw.com/explore-the-resort/about-the-resort/getting-here.aspx",
+    "trail_map": "https://www.bmbw.com/the-mountain/about-the-mountain/trail-map.aspx",
+    "deals": "https://www.bmbw.com/plan-your-trip/epic-mountain-rewards.aspx",
+    "cams": "https://www.bmbw.com/the-mountain/mountain-conditions/mountain-cams.aspx"
+  },
+  "facts": [
+    {
+      "field": "child_ticket_ages",
+      "text": "Lift tickets list Child as ages 5-12 and Adult as ages 13-64.",
+      "quote": "Child (Ages 5 - 12)",
+      "url": "https://www.bmbw.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Child group lessons are listed for ages 3-6 and 7-14.",
+      "quote": "Child (Ages 3 - 6)",
+      "url": "https://www.bmbw.com/plan-your-trip/ski-and-ride-lessons.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Group lessons for ages 7-14 are listed as a child lesson group.",
+      "quote": "Child (Ages 7 - 14)",
+      "url": "https://www.bmbw.com/plan-your-trip/ski-and-ride-lessons.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Epic Pass holders get 20% off food, lodging and group lessons through Epic Mountain Rewards.",
+      "quote": "As an Epic Pass holder, you get benefits like 20% off food, lodging, group lessons and more. See our",
+      "url": "https://www.bmbw.com/plan-your-trip/ski-and-ride-lessons.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "beginner_area",
+      "text": "The resort describes gentle, forgiving beginner terrain and a large rental fleet.",
+      "quote": "Boston Mills/Brandywine is the perfect place to learn to love snow and get introduced to the sport! Our resort offers gentle and forgiving beginner terrain, passionate and patient instructors to get you acclimated, and we offer a massive fleet of rental equipment to get you outfitted with either skis or a snowboard!",
+      "url": "https://www.bmbw.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "tubing",
+      "text": "Polar Blast Snow Tubing is family friendly and sits next to Brandywine, sharing its driveway.",
+      "quote": "Polar Blast Snow Tubing Park",
+      "url": "https://www.bmbw.com/explore-the-resort/about-the-resort/getting-here.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "Boston Mills parking is in front of the lodge off Riverview Road, with all spaces open to guests.",
+      "quote": "Boston Mills parking can be found directly in front of the lodge off Riverview Road. All spaces are available for guest parking!",
+      "url": "https://www.bmbw.com/explore-the-resort/about-the-resort/getting-here.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "drive_estimate",
+      "text": "The two resorts are about five minutes apart by car, and lift tickets work at both.",
+      "quote": "The resorts are located approximately five minutes apart by car and your lift tickets and season passes are valid at both Boston Mills and Brandywine. We are conveniently located near Cleveland and Akron, for a perfect family winter destination.",
+      "url": "https://www.bmbw.com/explore-the-resort/about-the-resort/getting-here.aspx",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "publish": true,
+  "blocked": [
+    "https://www.bmbw.com/plan-your-trip/lift-access/tickets.aspx"
+  ],
+  "notes": "Ticket price pages were blocked by robots, so no day ticket prices recorded."
+}

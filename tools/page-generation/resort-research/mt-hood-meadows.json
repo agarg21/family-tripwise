@@ -1,0 +1,25 @@
+{
+  "slug": "mt-hood-meadows",
+  "feed_key": "mt-hood-meadows",
+  "name": "Mt Hood Meadows",
+  "feed_cams": [
+    {
+      "name": "Mt Hood Meadows snow stake",
+      "role": "stake"
+    }
+  ],
+  "town": "Mt. Hood, Oregon",
+  "state": "OR",
+  "region": "Pacific Northwest",
+  "observed_on": "2026-11-29",
+  "links": {
+    "cams": "https://www.skihood.com/mountain-report/mountain-cams"
+  },
+  "facts": [],
+  "publish": false,
+  "blocked": [
+    "https://www.skihood.com/",
+    "https://www.skihood.com/explore/rules-of-use"
+  ],
+  "notes": "The pages fetched returned no usable text, so no facts were extracted."
+}

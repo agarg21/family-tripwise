@@ -1,0 +1,106 @@
+{
+  "slug": "okemo",
+  "feed_key": "okemo",
+  "name": "Okemo",
+  "feed_cams": [
+    {
+      "name": "Snow Stake",
+      "role": "stake"
+    },
+    {
+      "name": "Summit",
+      "role": "summit"
+    },
+    {
+      "name": "Sugar House",
+      "role": "trail"
+    },
+    {
+      "name": "Roundhouse",
+      "role": "base"
+    }
+  ],
+  "town": "Ludlow, Vermont",
+  "state": "VT",
+  "region": "Northeast",
+  "observed_on": "2026-11-29",
+  "links": {
+    "lessons": "https://www.okemo.com/plan-your-trip/ski-and-ride-lessons.aspx",
+    "getting_here": "https://www.okemo.com/explore-the-resort/about-the-resort/getting-here.aspx",
+    "cams": "https://www.okemo.com/the-mountain/mountain-conditions/mountain-cams.aspx"
+  },
+  "facts": [
+    {
+      "field": "childcare",
+      "text": "Okemo Child Care takes ages 37 to 59 months for $195; only full-day registration is offered.",
+      "value": "$195",
+      "price_basis": "per child, Ready for PreK program; page says only full day registration is available",
+      "quote": "Ages 37 months to 59 months - $195",
+      "url": "https://www.okemo.com/plan-your-trip/more-options/childcare.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "childcare",
+      "text": "Okemo Child Care takes ages 18 to 36 months for $210; only full-day registration is offered.",
+      "value": "$210",
+      "price_basis": "per child, Toddler and Twos program; page says only full day registration is available",
+      "quote": "Ages 18 months to 36 months - $210",
+      "url": "https://www.okemo.com/plan-your-trip/more-options/childcare.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Okemo's lesson picker lists child lessons starting at ages 3-4.",
+      "quote": "Child (Ages 3 - 4)",
+      "url": "https://www.okemo.com/plan-your-trip/ski-and-ride-lessons.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Save 20% on the third day of child group lessons and second day of adult group lessons, and each day after.",
+      "quote": "Save 20% on your third day of Child Group Lessons and your second day of Adult Group Lessons - and every consecutive day after!",
+      "url": "https://www.okemo.com/plan-your-trip/ski-and-ride-lessons.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Epic Pass holders get 20% off food, lodging, group lessons and more.",
+      "quote": "As an Epic Pass holder, you get benefits like 20% off food, lodging, group lessons and more.",
+      "url": "https://www.okemo.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Okemo's Epic Pass sale ends December 7.",
+      "quote": "Unlock the maximum savings with an Epic Pass. Hurry, sale ends December 7.",
+      "url": "https://www.okemo.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "nearest_airport",
+      "text": "Albany, Bradley (Hartford) and Manchester airports are each about a 2-hour drive.",
+      "quote": "Albany (ALB), Hartford Springfield's Bradley International (BDL), and Manchester (MHT) airports are each about a 2-hour drive.",
+      "url": "https://www.okemo.com/explore-the-resort/about-the-resort/getting-here.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "train",
+      "text": "Amtrak's Ethan Allen Express from NYC serves Rutland, VT, 25 miles away.",
+      "quote": "Amtrak's Ethan Allen Express From NYC serves nearby Rutland, VT (25 miles).",
+      "url": "https://www.okemo.com/explore-the-resort/about-the-resort/getting-here.aspx",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "General parking is free, first come, first served.",
+      "quote": "General Parking - Free",
+      "url": "https://www.okemo.com/explore-the-resort/about-the-resort/getting-here.aspx",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "blocked": [
+    "https://www.okemo.com/plan-your-trip/lift-access/tickets.aspx"
+  ],
+  "notes": "Lift ticket page blocked by robots, so no day ticket prices. Existing hand-checked kids lines should be kept.",
+  "publish": true
+}

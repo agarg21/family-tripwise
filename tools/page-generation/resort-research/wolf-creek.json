@@ -1,0 +1,38 @@
+{
+  "slug": "wolf-creek",
+  "feed_key": "wolf-creek",
+  "name": "Wolf Creek",
+  "feed_cams": [
+    {
+      "name": "Wolf Creek lift line",
+      "role": "trail"
+    },
+    {
+      "name": "Wolf Creek base lodge",
+      "role": "base"
+    },
+    {
+      "name": "Wolf Creek summit view",
+      "role": "summit"
+    }
+  ],
+  "town": "Pagosa Springs, Colorado",
+  "state": "CO",
+  "region": "Rockies",
+  "observed_on": "2026-11-29",
+  "links": {
+    "cams": "https://wolfcreekski.com/webcams/"
+  },
+  "facts": [],
+  "blocked": [
+    "https://wolfcreekski.com/",
+    "https://wolfcreekski.com/wcs-snow-report/",
+    "https://wolfcreekski.com/tickets-passes/",
+    "https://wolfcreekski.com/lessons/",
+    "https://wolfcreekski.com/getting-to-wolf-creek/",
+    "https://wolfcreekski.com/the-mountain/",
+    "https://wolfcreekski.com/webcams/"
+  ],
+  "notes": "Every page the reader tried was blocked by robots.txt or returned no text, so no facts could be recorded.",
+  "publish": false
+}

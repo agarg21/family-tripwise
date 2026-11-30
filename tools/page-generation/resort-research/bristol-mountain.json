@@ -1,0 +1,65 @@
+{
+  "slug": "bristol-mountain",
+  "feed_key": "bristol-mountain",
+  "name": "Bristol Mountain",
+  "feed_cams": [
+    {
+      "name": "Bristol Mountain summit slope",
+      "role": "summit"
+    },
+    {
+      "name": "Covered carpet lift",
+      "role": "trail"
+    },
+    {
+      "name": "Snowmaking trail and lift line",
+      "role": "trail"
+    }
+  ],
+  "town": "Canandaigua, New York",
+  "state": "NY",
+  "region": "Northeast",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://www.bristolmountain.com/conditions/",
+    "tickets": "https://www.bristolmountain.com/lift-tickets/",
+    "lessons": "https://www.bristolmountain.com/lessons/",
+    "trail_map": "https://www.bristolmountain.com/trail-map/",
+    "cams": "https://www.bristolmountain.com/webcam/"
+  },
+  "facts": [
+    {
+      "field": "deal",
+      "text": "Twilight Saturday and Sunday nights: 3 lift tickets for $119 from 4pm to close, then $42 for each extra person.",
+      "value": "$119",
+      "price_basis": "per group of 3, twilight lift tickets 4pm to close, Saturday and Sunday nights; $42 for each additional person",
+      "quote": "A group of 3 can ski or ride for $119 from 4pm-close on Saturday & Sunday nights . Each additional person is only $42.",
+      "url": "https://www.bristolmountain.com/lift-tickets/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "First-time group lessons for ages 4 to 6 are 2 hours, weekends and holidays at 10am and 1pm.",
+      "quote": "2-hour class lesson, available on weekends & holidays at 10am & 1pm.",
+      "url": "https://www.bristolmountain.com/lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Private lessons are for ages 3 and up, sold by the hour, with no lift ticket or rentals included.",
+      "quote": "Ages 3+. Sold in 1-hour increments. No lift access or rental equipment included. All ability levels.",
+      "url": "https://www.bristolmountain.com/lessons/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "beginner_area",
+      "text": "The first-time group package includes a 4-hour lift ticket for the Lunar Launch and Sunset lifts only, plus a 4-hour rental.",
+      "quote": "Package includes 4-hour lift ticket (access to the Lunar Launch & Sunset Chair only) & 4-hour rental",
+      "url": "https://www.bristolmountain.com/lessons/",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "blocked": [],
+  "notes": "Lift ticket prices are date-based (advance purchase) and the age labels sit on separate lines from the prices, so no adult or child day ticket was recorded.",
+  "publish": true
+}

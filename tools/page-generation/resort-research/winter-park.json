@@ -1,0 +1,130 @@
+{
+  "slug": "winter-park",
+  "feed_key": "winter-park",
+  "name": "Winter Park",
+  "feed_cams": [
+    {
+      "name": "Winter Park snow stake",
+      "role": "stake"
+    },
+    {
+      "name": "Winter Park lower slopes",
+      "role": "trail"
+    },
+    {
+      "name": "Winter Park town view",
+      "role": "base"
+    }
+  ],
+  "town": "Winter Park, Colorado",
+  "state": "CO",
+  "region": "Rockies",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://www.winterparkresort.com/the-mountain/mountain-report",
+    "tickets": "https://www.winterparkresort.com/plan-your-trip/lift-tickets-ski-pass",
+    "lessons": "https://www.winterparkresort.com/plan-your-trip/snowboard-ski-lessons",
+    "getting_here": "https://www.winterparkresort.com/plan-your-trip/getting-here",
+    "deals": "https://www.winterparkresort.com/plan-your-trip/deals-and-packages",
+    "cams": "https://www.winterparkresort.com/the-mountain/mountain-cams"
+  },
+  "opening": {
+    "date": null,
+    "text": "The resort says it is now open for skiing and riding.",
+    "quote": "Now open for skiing & Riding",
+    "url": "https://www.winterparkresort.com/"
+  },
+  "facts": [
+    {
+      "field": "kids_ski_free",
+      "text": "A free kids lift ticket comes with a kids group lesson, including lesson packs and multi-week lessons.",
+      "quote": "Free kids lift ticket with the purchase of a kids group lesson, including lesson packs and multi-week lessons.",
+      "url": "https://www.winterparkresort.com/plan-your-trip/snowboard-ski-lessons",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Book by November 30 to get the kids-ski-free lesson-and-lift deal.",
+      "quote": "Book by November 30 to save! Kids ski free",
+      "url": "https://www.winterparkresort.com/plan-your-trip/deals-and-packages/kids-lesson-and-lift",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "deal",
+      "text": "Lodging offer: save on winter lodging and get a $100 dining credit; the line lists no dates.",
+      "value": "$100",
+      "price_basis": "dining credit with a winter lodging booking; page line gives no dates or minimum stay",
+      "quote": "Save on lodging and score a $100 dining credit. Pair this deal with any other offering to save on lodging, lift and rentals.",
+      "url": "https://www.winterparkresort.com/plan-your-trip/deals-and-packages/kids-lesson-and-lift",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Ski + Ride School pairs kids 4 and up with instructors.",
+      "quote": "pairs kids 4 and up with expert instructors who meet them where they’re at.",
+      "url": "https://www.winterparkresort.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Ikon, Ikon Base, Winter Park Season and Midweek pass holders can share 25% off a regular-price lift ticket with friends and family.",
+      "quote": "Ikon Pass, Ikon Base Pass, Winter Park Season Pass, and Winter Park Midweek Pass Holders can share 25% off a regular-price lift ticket with their friends and family to use this winter. Restrictions apply.",
+      "url": "https://www.winterparkresort.com/plan-your-trip/lift-tickets-ski-pass",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "tubing",
+      "text": "Tubing is open to all ages; riders must be at least 36 inches tall.",
+      "quote": "All ages are welcome on the tubing hill! However, guests must be at least 36” tall.",
+      "url": "https://www.winterparkresort.com/plan-your-trip/tickets-and-passes/coca-cola-tubing-hill",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "beginner_area",
+      "text": "The Gemini Express near the base reaches beginner terrain like Discovery Park.",
+      "quote": "The Gemini Express is on the Winter Park side of the mountain, right near the base, and is an excellent way to access beginner terrain like Discovery Park.",
+      "url": "https://www.winterparkresort.com/",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "North Bench offers free walk-in, walk-out parking to the main base area.",
+      "quote": "Located near the north entrance of the Resort, North Bench offers free walk-in/walk-out parking to the main base area.",
+      "url": "https://www.winterparkresort.com/plan-your-trip/getting-here/resort-parking",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "parking",
+      "text": "Vintage Lot parking is $15 a day Monday to Friday, $40 on weekends and holidays.",
+      "value": "$15",
+      "price_basis": "per day, Vintage Lot (paid, closest to the tubing hill), $15 Monday-Friday and $40 Saturdays, Sundays and holiday periods; rates subject to change",
+      "quote": "Parking in the Vintage Lot is $15 per day Monday - Friday, and $40 per day on Saturdays, Sundays, and Holiday periods.",
+      "url": "https://www.winterparkresort.com/plan-your-trip/getting-here/resort-parking",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "shuttle",
+      "text": "All resort shuttle services are free.",
+      "quote": "All resort shuttle services are free.",
+      "url": "https://www.winterparkresort.com/plan-your-trip/getting-here/resort-parking",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "nearest_airport",
+      "text": "Denver International Airport is the gateway, a 90-mile drive from the resort.",
+      "quote": "Denver International Airport is the gateway to Winter Park. A 90-mile drive from the airport to Winter Park.",
+      "url": "https://www.winterparkresort.com/plan-your-trip/getting-here",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "train",
+      "text": "The Winter Park Express is a seasonal train from Denver Union Station to the resort.",
+      "quote": "The Winter Park Express is a seasonal train between Denver Union Station and the doorstep of the ski resort.",
+      "url": "https://www.winterparkresort.com/plan-your-trip/getting-here/winter-park-express",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "blocked": [],
+  "notes": "Home page shows 'lift tickets from $107/day' without saying which ticket, so no adult or child day ticket was recorded.",
+  "publish": true
+}

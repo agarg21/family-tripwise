@@ -1,0 +1,84 @@
+{
+  "slug": "white-pass",
+  "feed_key": "white-pass",
+  "name": "White Pass",
+  "feed_cams": [
+    {
+      "name": "White Pass 5800' snow stake",
+      "role": "stake"
+    },
+    {
+      "name": "White Pass base area",
+      "role": "base"
+    },
+    {
+      "name": "White Pass summit view",
+      "role": "summit"
+    },
+    {
+      "name": "Yurt area",
+      "role": "base"
+    }
+  ],
+  "town": "Naches, Washington",
+  "state": "WA",
+  "region": "Pacific Northwest",
+  "observed_on": "2026-11-29",
+  "links": {
+    "report": "https://skiwhitepass.com/the-mountain/snow-report",
+    "tickets": "https://skiwhitepass.com/the-mountain/lift-tickets",
+    "lessons": "https://skiwhitepass.com/lessons-and-rentals/group-private-instruction",
+    "trail_map": "https://skiwhitepass.com/the-mountain/trail-maps",
+    "deals": "https://skiwhitepass.com/lessons-and-rentals/discount-packages",
+    "cams": "https://skiwhitepass.com/mountain-cams"
+  },
+  "facts": [
+    {
+      "field": "lesson_ages",
+      "text": "Group ski and snowboard lessons are for ages 6 and up only.",
+      "quote": "AGES 6 & UP ONLY",
+      "url": "https://skiwhitepass.com/lessons-and-rentals/group-private-instruction",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "Private lessons are available for ages 3 and up.",
+      "quote": "Private lessons are scheduled at 9 am, 10 am, 11 am, Noon, 1 pm and 2 pm. Available for ages 3 and up.",
+      "url": "https://skiwhitepass.com/lessons-and-rentals/group-private-instruction",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_ages",
+      "text": "A special 2-hour ski experience for ages 4 and 5 includes rental equipment.",
+      "quote": "Special 2-hour ski experience for our guests ages 4 & 5 / Rental Equipment Included.",
+      "url": "https://skiwhitepass.com/lessons-and-rentals/group-private-instruction",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "lesson_price",
+      "text": "A private lesson for one person is $156 for 1 hour.",
+      "value": "$156",
+      "price_basis": "per lesson, one person, 1-hour private lesson, lift ticket not included",
+      "quote": "One Person 1- Hour $156",
+      "url": "https://skiwhitepass.com/lessons-and-rentals/group-private-instruction",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "season_pass",
+      "text": "Unrestricted season pass holders get free skiing at partner resorts through the Powder Alliance.",
+      "quote": "free skiing at partner resorts through the Powder Alliance",
+      "url": "https://skiwhitepass.com/the-mountain/season-passes",
+      "observed_on": "2026-11-29"
+    },
+    {
+      "field": "beginner_area",
+      "text": "A new beginner-focused lodge is under construction in Lot C.",
+      "quote": "Learn about our new beginner focused lodge now under construction in Lot C!",
+      "url": "https://skiwhitepass.com/",
+      "observed_on": "2026-11-29"
+    }
+  ],
+  "blocked": [],
+  "notes": "Lift tickets 'start at just' $72 off-peak and $93 peak (date-based, rises as inventory sells) but the page text does not say which age the figures are for, so no day ticket facts recorded. Tickets for Dec. 19 and beyond are on sale; earlier dates after Opening Day is called.",
+  "publish": true
+}
