@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-11-29 transactions=15
-run: {id: 2026-11-30T01:05:51Z, started_at: 2026-11-30T01:05:51Z}
+today: 2026-11-29 transactions=16
+run: none
 last_public_release: cc00f56b G20 San Diego room-setups page live (release.json 11-30 00:5xZ)
 active: none
 
@@ -26,4 +26,4 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 4 in 11-12 snapshot | ≥7 |
 
 ## Last run
-- 11-30 00:05Z G20 San Diego: new where-to-stay/san-diego-family-hotel-rooms.html (15 hotels, Jan 22-24 family-of-4 Google prices; Hotel del villas/LEGOLAND Hotel check live) live cc00f56b; template dates each source (read_on) when older. Next G20 city: Boston.
+- 11-30 01:05Z G16 row 1: LEGOLAND CA Black Friday sale re-read: ends Nov 29, no Cyber Monday extension; CA/FL BF rows drop on schedule. No public change. FL page fetch not granted (no retry). Next G20 city: Boston.
