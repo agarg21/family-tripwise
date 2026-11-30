@@ -156,11 +156,12 @@ export function costCard(rec, facts) {
   const extra = (rec.extra_known ?? []).slice(0, Math.max(0, 2 - known.length));
   const blocked = (rec.blocked ?? []).some((u) => rec.links?.tickets && String(u).includes(String(rec.links.tickets).replace(/^https?:\/\/(www\.)?/, "").split(/[?#]/)[0]));
   const why = blocked ? `${poss(name)} ticket page doesn't allow automated readers like ours` : `${poss(name)} ticket page didn't list adult and kid day prices as text when we read it (some resorts price by date in a booking tool)`;
-  const list = [...known, ...extra];
+  // Lesson and childcare prices live in the kids table now (persona P2 11-30: "no lift ticket prices" then childcare).
+  const list = [];
   // Still useful without prices (persona P2 11-30): the free age and a current ticket deal, if the page lists them.
   const deal = pick(facts, "deal").find((f) => /ticket/i.test(f.text));
   const more = [tp.free && `<p><strong>${/\bpass\b/i.test(tp.free.text) ? "Kids' season pass" : "Younger kids"}:</strong> ${e(tp.free.text)} <small>${srcLink(tp.free)}</small></p>`, deal && `<p><strong>Ticket deal:</strong> ${e(deal.text)} <small>${srcLink(deal)}</small></p>`].filter(Boolean).join("");
-  return `<div class="spend-save spend-save-missing" role="group" aria-label="Lift ticket prices"><p class="ss-title">${list.length ? "What we could price" : "One-day lift ticket, per person"}</p><p class="ss-lead">No lift ticket prices yet</p>${list.length ? `<ul class="ski-cost-known">${list.join("")}</ul>` : ""}${more}<p>${why}. Check${check} for your dates.</p></div>`;
+  return `<div class="spend-save spend-save-missing" role="group" aria-label="Lift ticket prices"><p class="ss-title">One-day lift ticket, per person</p><p class="ss-lead">No lift ticket prices yet</p>${list.length ? `<ul class="ski-cost-known">${list.join("")}</ul>` : ""}${more}<p>${why}. Check${check} for your dates.</p></div>`;
 }
 
 const KIDS_ROWS = [
@@ -178,6 +179,65 @@ function rows(facts, spec) {
   }).filter(Boolean).join("\n          ");
 }
 export function kidsFacts(facts) { return rows(facts, KIDS_ROWS); }
+/** Kids facts as table items: one per fact, labelled by topic, with its dated source link. */
+export function kidItems(facts) {
+  // One row per product (persona P2 11-30): lesson prices join Lessons, kid day prices join Kids' tickets.
+  const JOIN = { "Lesson price": "Lessons", "Kids ski free": "Kids' tickets" };
+  const PRICED = new Set(["lesson_price", "childcare", "child_day_ticket", "tubing"]);
+  return [...KIDS_ROWS, ["child_day_ticket", "Kids' tickets"]].flatMap(([field, label]) => pick(facts, field).slice(0, 3).map((f) => ({ label: JOIN[label] ?? label, text: f.text, src: srcLink(f), price: PRICED.has(field) ? undefined : false })));
+}
+// Ages and prices pulled verbatim out of each fact's text, so the table never states more than the fact
+// (integrity review 11-30): only age-labelled numbers ("ages 3-6", "6 and under", "18 to 36 months"), never dates,
+// heights, clock times or booking windows; adult bands (13+) never land in a kids row.
+const AGE_PATTERNS = [
+  /\bages?\s+(\d{1,2}\s+and\s+\d{1,2})\b/gi,
+  /\bfrom (?:the )?ages?\s+(\d{1,2})\b(?!\s*(?:-|–|to|and|&|months?|years?|weeks?))/gi,
+  /\bages?\s+(\d{1,2}(?:\.\d)?(?:\s*(?:weeks?|months?|years?))?(?:\s*(?:-|–|to|through)\s*\d{1,2}(?:\.\d)?(?:\s*(?:months?|years?))?|\s*(?:and|&)\s*(?:under|up|older|younger)|\+)?)/gi,
+  /(?<![\d.])(\d{1,2}\s*(?:weeks?|months?)\s*(?:-|–|to)\s*\d{1,2}\s*(?:months?|years?))/gi,
+  /(?<![\d.])(\d{1,2}(?:\.\d)?\s*(?:-|–|to)\s*\d{1,2}\s*(?:years?|yrs?|months?)(?:\s*old)?)/gi,
+  /\b(?:kids|children|child|toddlers?)\s+(\d{1,2}\s+(?:and|&)\s+(?:under|younger))/gi,
+];
+export function agesIn(text) {
+  const t = String(text);
+  if (/\bno (childcare|daycare|child care)\b|doesn't offer|does not offer|don't mention|doesn't mention|not mention|none named|not offered|isn't offered/i.test(t)) return "";
+  const out = [];
+  for (const re of AGE_PATTERNS) for (const m of t.matchAll(re)) {
+    let x = m[1].replace(/\s*(?:-|to|through|and)\s*(?=\d)/i, "–").replace(/\s+/g, " ").trim();
+    if (/^from/i.test(m[0])) x = `${x} and up`;
+    const lo = Number(x.match(/\d+/)?.[0]);
+    if (!/months?|weeks?/i.test(x) && lo >= 13) continue;
+    if (!out.some((o) => o.includes(x) || x.includes(o))) out.push(x);
+  }
+  return out.slice(0, 2).join(", ");
+}
+const MONEY = /\$\d{1,3}(?:,\d{3})+(?:\.\d\d)?|\$\d+(?:\.\d\d)?/g;
+const NOT_KID_PRICE = /adult|parent|senior|card\b|fee\b|pack\b|quad|save|\boff\b(?!-)|discount|add-on|added|additional|\bmore\b|extended|extra\b|surcharge|upgrade|deposit|processing|parking|teen|box lunch|lunch add-on|lunch:/i;
+/** "$X" for one listed price, "from $X" for several (the lowest), so unrelated amounts are never shown as a range. */
+export function pricesIn(text) {
+  const n = (String(text).match(MONEY) ?? []).map((x) => [x, Number(x.slice(1).replaceAll(",", ""))]);
+  if (!n.length) return "";
+  const lo = n.reduce((a, b) => (b[1] < a[1] ? b : a));
+  return n.length === 1 || n.every((x) => x[1] === lo[1]) ? lo[0] : `from ${lo[0]}`;
+}
+export const kidPriceText = (text) => (NOT_KID_PRICE.test(String(text)) ? "" : String(text));
+/** "What · Ages · Prices listed" table (owner 11-30), one row per topic with ages or prices; every fact, with its
+ * source, stays in the "Details and sources" list below it. */
+export function kidsTable(items) {
+  const byTopic = new Map();
+  for (const it of items) {
+    const a = agesIn(it.text), p = it.price === false ? "" : pricesIn(kidPriceText(it.text));
+    if (!a && !p) continue;
+    const row = byTopic.get(it.label) ?? { ages: [], prices: [] };
+    if (a) row.ages.push(a);
+    if (p) row.prices.push(kidPriceText(it.text));
+    byTopic.set(it.label, row);
+  }
+  if (!byTopic.size) return "";
+  const cell = (xs, none) => e([...new Set(xs)].slice(0, 2).join("; ") || none);
+  return `<div class="holiday-table-wrap"><table class="holiday-table ski-kids-table"><thead><tr><th scope="col">What</th><th scope="col">Ages</th><th scope="col">Prices listed</th></tr></thead><tbody>
+${[...byTopic].map(([label, r]) => `            <tr><th scope="row">${e(label)}</th><td>${e([...new Set(r.ages.join(", ").split(", "))].slice(0, 3).join(", ") || "–")}</td><td>${e(pricesIn(r.prices.join(" ")) || "Not listed")}</td></tr>`).join("\n")}
+          </tbody></table></div>`;
+}
 export function dealFacts(facts) { return rows(facts, DEAL_ROWS); }
 export function travelFacts(facts) { return rows(facts, TRAVEL_ROWS); }
 

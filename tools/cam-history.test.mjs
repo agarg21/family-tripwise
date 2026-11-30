@@ -24,8 +24,9 @@ test("one row per local day, last 5 days, dated, no 'today' wording, resort name
   assert.match(html, /Tue Nov 24/);
   assert.doesNotMatch(html, /Nov 18|Today/);
   assert.doesNotMatch(html, /\d:\d\dpm|\d:\d\dam/, "no time of day (owner 11-25)");
-  assert.match(html, /<td class="cam-grade-watch">Thin or patchy<\/td><td class="cam-grade-unknown">Can&#39;t tell<\/td><td class="cam-grade-plain">Running<\/td>/);
-  assert.match(html, /<th scope="col">Snow cover<\/th><th scope="col">New snow<\/th><th scope="col">Snow guns<\/th>/);
+  // A column no day could tell is left out (persona P2 11-30): this fixture never reads new snow.
+  assert.match(html, /<td class="cam-grade-watch">Thin or patchy<\/td><td class="cam-grade-plain">Running<\/td>/);
+  assert.match(html, /<th scope="col">Snow cover<\/th><th scope="col">Snow guns<\/th>/);
   assert.equal(camHistory(r, [], new Date()), "");
 });
 

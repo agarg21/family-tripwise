@@ -1,6 +1,6 @@
 {
   "note": "Known page-quality gaps (tools/site-quality.mjs). Tests fail on any check a page passed before and on a new page not listed here. node tools/site-quality.mjs --write-baseline adds new pages and drops closed gaps; it refuses while an existing page has a regression.",
-  "recorded_on": "2026-11-29",
+  "recorded_on": "2026-11-30",
   "pages": {
     "index.html": [],
     "about.html": [],
@@ -26,8 +26,6 @@
     ],
     "deals/atlantis-bahamas-cyber-sale-2026.html": [],
     "deals/legoland-new-york-2027-season-pass.html": [],
-    "deals/legoland-california-annual-pass.html": [],
-    "deals/legoland-florida-annual-pass.html": [],
     "deals/deer-valley-kids-ski-free-week.html": [],
     "deals/beaches-black-friday-unlocked-2026.html": [],
     "deals/six-flags-great-adventure-2027-silver-pass.html": [],
