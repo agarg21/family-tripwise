@@ -76,3 +76,9 @@ test("snowLines keeps short dated snow-report lines with a number or a condition
   const text = ["New Snow 24 Hrs 3\"", "Base Depth 18\" - 24\"", "Surface: Machine Groomed", "Buy tickets now", "Status: Open for the season", "x".repeat(200) + " base 2"].join("\n");
   assert.deepEqual(snowLines(text), ["New Snow 24 Hrs 3\"", "Base Depth 18\" - 24\"", "Surface: Machine Groomed", "Status: Open for the season"]);
 });
+
+test("D63: label lines keep their value from the next line, and script snow numbers are captured as key: value", async () => {
+  const { snowLines, scriptSnowPairs } = await import("./resort-status.mjs");
+  assert.ok(snowLines('24 Hour\n5"\nBase Depth\n18 - 24 in').includes('Base Depth | 18 - 24 in'));
+  assert.deepEqual(scriptSnowPairs('{"NewSnow24Hours":"3","Name":"x","LiftsOpen":5}'), ["NewSnow24Hours: 3", "LiftsOpen: 5"]);
+});

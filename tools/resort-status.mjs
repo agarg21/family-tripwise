@@ -22,12 +22,29 @@ export const LINES_OUT = path.join(ROOT, "tools/page-generation/resort-status-li
 const SNOW_LINE = /\b(new snow|snowfall|fresh snow|overnight|24[ -]?h(ou)?rs?|48[ -]?h(ou)?rs?|72[ -]?h(ou)?rs?|7[ -]?day|base depth|base|mid[- ]mountain|summit|season (total|to date)|surface|conditions|open(ing)? (for|day|today)|closed|operating status|status)\b/i;
 export function snowLines(text) {
   const out = [];
-  for (const l of text.split("\n")) {
-    const t = l.replace(/\s+/g, " ").trim();
-    if (t.length < 3 || t.length > 120 || !SNOW_LINE.test(t)) continue;
-    if (!/\d|\b(open|closed|powder|groomed|packed|icy|machine|spring|variable)\b/i.test(t)) continue;
-    if (!out.includes(t)) out.push(t);
-    if (out.length >= 30) break;
+  const all = text.split("\n").map((l) => l.replace(/\s+/g, " ").trim()).filter(Boolean);
+  all.forEach((t, i) => {
+    if (out.length >= 40) return;
+    if (t.length >= 3 && t.length <= 120 && SNOW_LINE.test(t) && /\d|\b(open|closed|powder|groomed|packed|icy|machine|spring|variable)\b/i.test(t) && !out.includes(t)) out.push(t);
+    // A label line ("24 Hour", "Base Depth") with its value on the next line ("5\"", "18 - 24 in") is kept as "label | value".
+    const next = all[i + 1];
+    if (next && t.length <= 40 && SNOW_LINE.test(t) && !/\d\s*("|in|cm)/i.test(t) && /^[\d.\-– ]+\s*("|”|in\.?|inches|cm)?$/i.test(next)) {
+      const pair = `${t} | ${next}`;
+      if (!out.includes(pair)) out.push(pair);
+    }
+  });
+  return out;
+}
+/** Snow and lift numbers some resorts keep only in page scripts (Vail Resorts pages print none as text):
+ * "key: value" pairs whose key names snow, depth, base or lifts, from JSON-like script text. Short, for parsers. */
+export function scriptSnowPairs(html) {
+  const out = [];
+  for (const m of String(html).matchAll(/"([A-Za-z0-9_]{2,40})"\s*:\s*("?)(-?\d+(?:\.\d+)?|[A-Za-z][A-Za-z ]{0,30})\2/g)) {
+    const [, key, , value] = m;
+    if (!/snow|depth|base|lift|trail|terrain|open|status|surface|24|48|72|overnight/i.test(key)) continue;
+    const pair = `${key}: ${value}`;
+    if (!out.includes(pair)) out.push(pair);
+    if (out.length >= 40) break;
   }
   return out;
 }
@@ -127,7 +144,7 @@ export async function readAll({ resorts, prev = {}, fetchImpl = fetch, now = () 
       L.forEach((l, i) => { if (/\b(lifts?|trails?|runs?)\b/i.test(l) && /open/i.test(l) && l.length < 80) log(`   ${slug} ctx: ${L.slice(Math.max(0, i - 2), i + 3).join(" | ")}`); });
     }
     out[slug] = { url: r.status_page, read_at: at.toISOString(), read_et: stamp, ...counts };
-    Object.defineProperty(out[slug], "lines", { value: snowLines(text), enumerable: false });
+    Object.defineProperty(out[slug], "lines", { value: [...snowLines(text), ...scriptSnowPairs(res.html).map((p) => `script ${p}`)], enumerable: false });
     log(`${slug}: ${counts.lifts ? `lifts ${counts.lifts.join("/")}` : "no lift count"}${counts.trails ? `, trails ${counts.trails.join("/")}` : ""} ${JSON.stringify(counts.evidence || {})}`);
   }
   return out;
