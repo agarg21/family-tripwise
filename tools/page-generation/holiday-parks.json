@@ -269,7 +269,8 @@
       "price_source_url": "https://www.silverdollarcity.com/tickets/",
       "price_observed_on": "2026-11-30",
       "observed_on": "2026-11-03",
-      "table_note": "child price at checkout"
+      "table_note": "any-day price · child price at checkout",
+      "figure_label": "any-day price; $79 select days may have ended"
     }
   ],
   "date_only_note": "Universal Orlando: Nov 14 to Jan 3. Included with tickets at Universal Studios Florida and Islands of Adventure, Universal's FAQ says; it doesn't say so for Epic Universe, which has new holiday decor this year. No year printed; we read it as this season. We could not read a day-ticket price.",

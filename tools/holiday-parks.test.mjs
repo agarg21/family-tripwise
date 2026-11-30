@@ -49,6 +49,12 @@ test("a price past the age limit is replaced by check live, never shown as curre
   const legolandFl = data.parks.find((p) => p.id === "legoland-florida"); // read Nov 3: 30-day age limit
   assert.equal(priceIsFresh(legolandFl, "2026-12-03"), true);
   assert.equal(priceIsFresh(legolandFl, "2026-12-04"), false);
+  const sdc = data.parks.find((p) => p.id === "silver-dollar-city"); // tickets page read Nov 30
+  assert.equal(priceIsFresh(sdc, "2026-12-30"), true);
+  assert.equal(priceIsFresh(sdc, "2026-12-31"), false);
+  const sdcCard = holidayParksPage(data, "2026-12-01").split('id="silver-dollar-city"')[1].split("</article>")[0];
+  assert.match(sdcCard, /any-day price; \$79 select days may have ended/);
+  assert.doesNotMatch(sdcCard, /lowest price we saw/);
   const html = holidayParksPage(data, "2026-12-31"); // newest price read Nov 30 (Silver Dollar City; sale prices hide after Nov 30)
   assert.doesNotMatch(html, /≈ \$/);
   assert.match(html, /Check live/);
