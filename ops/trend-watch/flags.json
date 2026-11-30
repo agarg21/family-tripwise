@@ -120,6 +120,75 @@
       ],
       "score": 9,
       "priority": "normal"
+    },
+    {
+      "id": "t-0d87b76419",
+      "city": "New York City",
+      "title": "NYC found just 15% of vulnerable homeless people last winter. Now it's changing course.",
+      "links": [
+        {
+          "outlet": "Gothamist",
+          "url": "https://gothamist.com/news/nyc-found-just-15-of-its-most-vulnerable-homeless-residents-last-winter-now-its-changing-tactics",
+          "published": "2026-11-30T11:00Z"
+        }
+      ],
+      "first_seen": "2026-11-30T11:05Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:snow"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:january 23",
+          "place:central park"
+        ]
+      },
+      "matched_terms": [
+        "snow",
+        "new"
+      ],
+      "score": 8,
+      "priority": "normal"
+    },
+    {
+      "id": "t-df2a6217ee",
+      "city": "San Antonio",
+      "title": "How a San Antonio surgery center cares for patients who can't sit through a typical dental visit",
+      "links": [
+        {
+          "outlet": "San Antonio Report",
+          "url": "https://sanantonioreport.org/san-antonio-surgery-center-dental-visit-mac-university-health/",
+          "published": "2026-11-30T11:00Z"
+        }
+      ],
+      "first_seen": "2026-11-30T11:05Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "family:children"
+        ],
+        "novelty": [
+          "first",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:november 30"
+        ]
+      },
+      "matched_terms": [
+        "children",
+        "first",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
