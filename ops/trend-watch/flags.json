@@ -1,6 +1,113 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-504a528522",
+      "city": "New York City",
+      "title": "After the Macy's Thanksgiving Day Parade postponement left nearly 450 Texas high school band travelers stuck in New York, United Airlines added three unplanned…",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/macy-thanksgiving-parade-band-united-airlines/",
+          "published": "2026-11-30T15:51Z"
+        }
+      ],
+      "first_seen": "2026-11-30T16:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:thanksgiving,parade"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:instagram"
+        ],
+        "actionable": [
+          "date:thanksgiving day",
+          "place:macy's thanksgiving day parade"
+        ]
+      },
+      "matched_terms": [
+        "thanksgiving",
+        "parade",
+        "new",
+        "instagram"
+      ],
+      "score": 10,
+      "priority": "normal"
+    },
+    {
+      "id": "t-002236d202",
+      "city": "New York City",
+      "title": "Rainy weather complicating the return home for many Thanksgiving travelers",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/rainy-weather-complicating-the-return-home-for-many-thanksgiving-travelers/",
+          "published": "2026-11-30T15:40Z"
+        }
+      ],
+      "first_seen": "2026-11-30T16:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:thanksgiving"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:monday"
+        ]
+      },
+      "matched_terms": [
+        "thanksgiving",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-a2d139abb9",
+      "city": "Orlando",
+      "title": "Titusville Christmas Parade will follow route through downtown",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/titusville-christmas-parade-will-follow-route-through-downtown/W4N77B6TQFDDXMPWKPLM4DLJ3Q/",
+          "published": "2026-11-30T15:09Z"
+        }
+      ],
+      "first_seen": "2026-11-30T16:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando (local outlet)",
+          "topic:christmas,parade"
+        ],
+        "novelty": [
+          "returns",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:saturday",
+          "place:titusville christmas parade"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "parade",
+        "returns"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
