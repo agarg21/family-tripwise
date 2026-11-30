@@ -77,6 +77,75 @@
       ],
       "score": 9,
       "priority": "normal"
+    },
+    {
+      "id": "t-a0e1239d47",
+      "city": "New York City",
+      "title": "Early Addition: The latest Gen Z trend? Applying for jobs in person.",
+      "links": [
+        {
+          "outlet": "Gothamist",
+          "url": "https://gothamist.com/news/early-addition-the-latest-gen-z-trend-applying-for-jobs-in-person",
+          "published": "2026-11-30T15:00Z"
+        }
+      ],
+      "first_seen": "2026-11-30T15:05Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:christmas,tree lighting"
+        ],
+        "novelty": [
+          "new",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:january 09"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "tree lighting",
+        "new",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-ee192d0021",
+      "city": "Chicago",
+      "title": "PAWS Chicago holding pet food drive for Giving Tuesday",
+      "links": [
+        {
+          "outlet": "WGN-TV (Chicago news)",
+          "url": "https://wgntv.com/news/chicago-news/paws-chicago-holding-pet-food-drive-for-giving-tuesday/",
+          "published": "2026-11-30T14:13Z"
+        }
+      ],
+      "first_seen": "2026-11-30T15:05Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "family:families"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:tuesday"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
