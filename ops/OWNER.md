@@ -50,4 +50,4 @@ Approved.
 
 ## Open
 - O52 Open (owner): #9 go/no-go, #18 questions.
-- O54 (11-30): Release q/G09w-atlantis-bf2? Live Atlantis: book by Dec 8; official 11-30: Nov 29. QA+design pass; persona 3.87 (clarity 4/5/4; shareability low). Rec: yes; skip shareability on ended pages.
+- O54 (11-30): Release q/G09w-atlantis-bf2? Live Atlantis: book by Dec 8; official 11-30: Nov 29. QA+design pass; persona 3.87 (clarity 4/5/4). Rec: yes; no shareability for ended pages.
