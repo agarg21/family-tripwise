@@ -117,7 +117,7 @@
     "two-queens"
    ],
    "room": "Oceanview Villa – 2 Bedroom",
-   "catch": "No current Google price for the villas: Google's Hotel del price is the main hotel's cheapest room. Ask for the full villa total.",
+   "catch": "Google lists Beach Village as one hotel, not by villa type, so no villa price is shown here. Ask for the full villa total.",
    "source": {
     "kind": "official",
     "label": "Hotel's 2-bedroom villa page",
@@ -160,8 +160,8 @@
    "catch": "The resort says it cannot guarantee the bed setup in its 2-bedrooms. A photo caption says two queens; the room page does not.",
    "source": {
     "kind": "official",
-    "label": "Resort's Two Bedroom Condo Suite page",
-    "url": "https://www.grandpacificpalisades.com/guestrooms/two-bedroom-condo-suite/"
+    "label": "Resort's rooms page",
+    "url": "https://www.grandpacificpalisades.com/guestrooms/"
    },
    "source2": {
     "kind": "official",
@@ -354,7 +354,8 @@
    "source2": {
     "kind": "official",
     "label": "Resort's FAQ page",
-    "url": "https://paradisepoint.com/hotel-frequently-asked-questions/"
+    "url": "https://paradisepoint.com/hotel-frequently-asked-questions/",
+    "read_on": "2026-11-14"
    },
    "notes": {
     "suite": "Garden Bungalow: a separate king bedroom + queen sofa sleeper",
@@ -382,11 +383,12 @@
     "kitchen"
    ],
    "room": "Bay Family Suite",
-   "catch": "Guest limit not stated; ask. This suite page was read Nov 14, not re-read Nov 29.",
+   "catch": "Guest limit not stated; ask. The suite page was read Nov 14.",
    "source": {
     "kind": "official",
     "label": "Hotel's Bay Family Suite page",
-    "url": "https://www.bahiahotel.com/rooms/bay-family-suite"
+    "url": "https://www.bahiahotel.com/rooms/bay-family-suite",
+    "read_on": "2026-11-14"
    },
    "notes": {
     "two-queens": "Bay Family Suite: two queens + sofa, plus a queen next door, 675 sq ft",
@@ -532,7 +534,8 @@
    "source2": {
     "kind": "official",
     "label": "Hotel's info page",
-    "url": "https://www.hilton.com/en/hotels/sanhahw-homewood-suites-san-diego-downtown-bayside/hotel-info/"
+    "url": "https://www.hilton.com/en/hotels/sanhahw-homewood-suites-san-diego-downtown-bayside/hotel-info/",
+    "read_on": "2026-11-14"
    },
    "notes": {
     "kitchen": "Full in-suite kitchens",
