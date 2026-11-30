@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-11-29 transactions=16
-run: {id: 2026-11-30T02:04:40Z, started_at: 2026-11-30T02:04:40Z}
+today: 2026-11-29 transactions=17
+run: none
 last_public_release: 1753ba81 D64 ski sprint (owner session; release.json 11-30 02:0xZ)
 active: none
 
@@ -26,4 +26,4 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 4 in 11-12 snapshot | ≥7 |
 
 ## Last run
-- 11-30 01:05Z G16 row 1: LEGOLAND CA Black Friday sale re-read: ends Nov 29, no Cyber Monday extension; CA/FL BF rows drop on schedule. No public change. FL page fetch not granted (no retry). Next G20 city: Boston.
+- 11-30 02:05Z G09w: 2 deal-watch flags closed, no public change (Fiesta Texas pass line now also says Ends 11/30, card already lists to Nov 30; Club Med countdown only). docs/research/deal-checks-2026-11-30-flags.md. Next G20 city: Boston.
