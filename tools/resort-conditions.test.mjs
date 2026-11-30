@@ -108,7 +108,7 @@ test("status_read dates the resort's own status apart from the other facts (Moun
   const f = { resorts: { "mount-snow": { publish: true, status: "Thin cover", line: "", read_at: "2026-11-30T15:10:00Z", cams_used: 2, cams_total: 5, fields: {}, cams: [] } } };
   assert.match(visible(drawnRead("mount-snow", data, "2026-11-30", f, new Date("2026-11-30T15:30:00Z"), NO_CODE_READS).card), /when we checked Nov\s23[^]*0 of 19 lifts open/, "leads within 7 days of its own read");
   const old = { ...f, resorts: { "mount-snow": { ...f.resorts["mount-snow"], read_at: "2026-12-01T15:10:00Z" } } };
-  assert.match(visible(drawnRead("mount-snow", data, "2026-12-01", old, new Date("2026-12-01T15:30:00Z"), NO_CODE_READS).card), /No lift count yet[\s\S]*Open lifts: its\s+snow report/, "drops after 7 days");
+  assert.match(visible(drawnRead("mount-snow", data, "2026-12-01", old, new Date("2026-12-01T15:30:00Z"), NO_CODE_READS).card), /Lift count not read yet[\s\S]*Open lifts: its\s+snow report/, "drops after 7 days");
   assert.deepEqual(validateResort({ ...data.resorts["mount-snow"], status_read: "Nov 16" }).filter((x) => x.startsWith("status_read")).length, 1);
 });
 
@@ -181,7 +181,7 @@ test("feed wiring: feed keys and cam names map to our resorts (hunter-mountain r
   assert.doesNotMatch(visible(drawnRead("hunter-mountain", data, "2026-11-22", f, now).card), /lifts? open on/, "no lift-count chip without a status-page count");
   assert.match(visible(drawnRead("windham", data, "2026-11-25", { resorts: {} }, new Date("2026-11-25T15:30:00Z")).card), /No lifts open when we checked Nov\s25[^]*0 of 12 lifts and 0 of 60 trails open/);
   assert.match(visible(drawnRead("hunter-mountain", data, "2026-11-16", { resorts: { hunter: { ...f.resorts.hunter, read_at: "2026-11-16T15:10:00Z" } } }, new Date("2026-11-16T15:30:00Z")).card), /Fair on cams/);
-  assert.match(visible(dh.card), /No lift count yet[\s\S]*Open lifts: its\s+snow report/, "a status read over 7 days old does not lead");
+  assert.match(visible(dh.card), /Lift count not read yet[\s\S]*Open lifts: its\s+snow report/, "a status read over 7 days old does not lead");
 });
 
 test("page script: committed copy matches the generator, requests only the feed, and re-ages the deploy-time read", async () => {
