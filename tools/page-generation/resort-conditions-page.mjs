@@ -634,6 +634,7 @@ function clientConfig(slug, r, entry, read, now = new Date()) {
 /** The card and cam table the page script draws for a feed read (tests and fixture QA). */
 export function drawnRead(slug, data, today, feed, now = new Date(), status = statusData()) {
   const r = { ...withZone(data.resorts[slug]), live: status.resorts?.[slug] };
+  r.kid_tile = kidTileFor(r, data.resorts[slug], researchFor(slug), today);
   const entry = feedEntry(slug, r, feed);
   const read = camRead(entry, now);
   return { card: readCard(r, read, today, forecastHtml(entry?.forecast, r, now)), table: camTable(r, read) };
