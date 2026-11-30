@@ -27,6 +27,7 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 4 in 11-12 snapshot | ≥7 |
 
 ## Last run
+- 11-30 13:05Z no release: Mt Snow opening hold re-checked (only an Oct 2025 Vail release; no 2026-27 date; page already says none). No deal flags; 6 normal trend flags left.
 - 11-30 12:05Z G09w: 9 deal-watch flags triaged. Atlantis card said book by Dec 8 (Cove only); now listed to Nov 30 with the conflict (terms Nov 29, page still 'Cyber Monday'), hub line fixed; live f1c7a2d0. Reviews: integrity FAIL (P2 hub line) -> PASS_WITH_P3, persona 3.6 (clarity 4/4/4), design 3.71 PASS_WITH_P3 (D34). RC Cyber Monday code, LEGOLAND CA Cyber Week, Great Wolf $29-33 pp: leads only.
 - 11-30 11:05Z G16 step 3: Silver Dollar City tickets re-read ($95 any-day, $79 select-day conflict labelled; price stays to Dec 30), live 8cb87e62. Reviews: integrity FAIL (P2 "lowest price" label) -> PASS_WITH_P3, persona 4.17, design 4.0. Great Wolf Poconos Cyber Monday ($33/person, 4 guests, today only, no stay dates/regular rate): no public change.
 - 11-30 10:04Z no release: holds checked (Bellagio 2026 display still news-only; Stratton opening still undated, Nov 20 update; Fifth Ave car-free no 2026 notice). HOLDS dates moved.
