@@ -156,11 +156,12 @@ export function costCard(rec, facts) {
   const extra = (rec.extra_known ?? []).slice(0, Math.max(0, 2 - known.length));
   const blocked = (rec.blocked ?? []).some((u) => rec.links?.tickets && String(u).includes(String(rec.links.tickets).replace(/^https?:\/\/(www\.)?/, "").split(/[?#]/)[0]));
   const why = blocked ? `${poss(name)} ticket page doesn't allow automated readers like ours` : `${poss(name)} ticket page didn't list adult and kid day prices as text when we read it (some resorts price by date in a booking tool)`;
-  const list = [...known, ...extra];
+  // Lesson and childcare prices live in the kids table now (persona P2 11-30: "no lift ticket prices" then childcare).
+  const list = [];
   // Still useful without prices (persona P2 11-30): the free age and a current ticket deal, if the page lists them.
   const deal = pick(facts, "deal").find((f) => /ticket/i.test(f.text));
   const more = [tp.free && `<p><strong>${/\bpass\b/i.test(tp.free.text) ? "Kids' season pass" : "Younger kids"}:</strong> ${e(tp.free.text)} <small>${srcLink(tp.free)}</small></p>`, deal && `<p><strong>Ticket deal:</strong> ${e(deal.text)} <small>${srcLink(deal)}</small></p>`].filter(Boolean).join("");
-  return `<div class="spend-save spend-save-missing" role="group" aria-label="Lift ticket prices"><p class="ss-title">${list.length ? "What we could price" : "One-day lift ticket, per person"}</p><p class="ss-lead">No lift ticket prices yet</p>${list.length ? `<ul class="ski-cost-known">${list.join("")}</ul>` : ""}${more}<p>${why}. Check${check} for your dates.</p></div>`;
+  return `<div class="spend-save spend-save-missing" role="group" aria-label="Lift ticket prices"><p class="ss-title">One-day lift ticket, per person</p><p class="ss-lead">No lift ticket prices yet</p>${list.length ? `<ul class="ski-cost-known">${list.join("")}</ul>` : ""}${more}<p>${why}. Check${check} for your dates.</p></div>`;
 }
 
 const KIDS_ROWS = [
@@ -180,7 +181,9 @@ function rows(facts, spec) {
 export function kidsFacts(facts) { return rows(facts, KIDS_ROWS); }
 /** Kids facts as table items: one per fact, labelled by topic, with its dated source link. */
 export function kidItems(facts) {
-  return KIDS_ROWS.flatMap(([field, label]) => pick(facts, field).slice(0, 3).map((f) => ({ label, text: f.text, src: srcLink(f) })));
+  // One row per product (persona P2 11-30): lesson prices join Lessons, kid day prices join Kids' tickets.
+  const JOIN = { "Lesson price": "Lessons", "Kids ski free": "Kids' tickets" };
+  return [...KIDS_ROWS, ["child_day_ticket", "Kids' tickets"]].flatMap(([field, label]) => pick(facts, field).slice(0, 3).map((f) => ({ label: JOIN[label] ?? label, text: f.text, src: srcLink(f) })));
 }
 // Ages and prices pulled verbatim out of each fact's text, so the table never states more than the fact.
 const AGE_RE = /\b(?:ages?\s+)?\d{1,2}(?:\s*(?:months?|mo\.?|weeks?|years?|yrs?))?\s*(?:-|–|to|through)\s*\d{1,2}(?:\s*(?:months?|weeks?|years?|yrs?))?|\b\d{1,2}\s+(?:and|&)\s+(?:under|younger|up|older)\b|\bunder\s+\d{1,2}\b|\bages?\s+\d{1,2}\+?/gi;

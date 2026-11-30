@@ -455,7 +455,7 @@ function validateResearchOnly(r) {
 function kidTileFor(r, hand, rec, today) {
   const t = hand?.tickets;
   if (t && ageDays(r.observed_on, today) <= MAX_PRICE_AGE_DAYS) return { big: t.kid, sub: `${t.kid_label ?? `Kid ${t.kid_ages}`}; adult ${t.adult}. ${t.short ?? ""}, read ${short(r.observed_on)}.`.replace(/\. ,/, ","), href: hand.sources?.tickets?.url };
-  if (!rec) return undefined;
+  if (!rec) return { big: "Check live", sub: `Kid prices: see ${poss(r.name)} ticket page.`, href: hand?.sources?.tickets?.url ?? r.status_page };
   const facts = shownFacts(rec, today);
   const tp = ticketPrices(facts);
   const from = (f) => (/\bfrom\b|starting/i.test(`${f.price_basis} ${f.text}`) ? "from " : "");
@@ -465,8 +465,10 @@ function kidTileFor(r, hand, rec, today) {
     return { big: `${from(tp.c)}${amt(tp.c)}`, sub: `Kid${ages ? ` ${ages[1]}–${ages[2]}` : ""}${tp.a && amt(tp.a) ? `; adult ${from(tp.a)}${amt(tp.a)}` : ""}. Read ${short(tp.c.observed_on)}.`, href: rec.links?.tickets };
   }
   const ages = facts.find((f) => f.field === "child_ticket_ages");
-  if (ages) return { big: "Check live", sub: `${ages.text} Read ${short(ages.observed_on)}.`, href: rec.links?.tickets };
-  return undefined;
+  const free = facts.find((f) => f.field === "kids_ski_free");
+  const bits = [ages, free].filter(Boolean);
+  // Always a tile (persona P1 11-30): with no price, what the resort's own pages say about kids' tickets.
+  return { big: "Check live", sub: bits.length ? `${bits.map((f) => f.text.replace(/\.$/, "")).join(". ")}. Read ${short(bits[0].observed_on)}.` : `Kid prices weren't posted as text on ${poss(r.name)} pages we read.`, href: rec.links?.tickets };
 }
 
 /** Hand-kept per-person ticket card (owner D65): adult, kid and youngest-kid tiles from the resort's posted prices. */
