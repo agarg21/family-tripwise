@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-11-30 transactions=3
-run: {id: 2026-11-30T08:05Z, started_at: 2026-11-30T08:05Z}
-last_public_release: 856bc05c Merge open-status-pages (owner session; release.json 11-30 08:05Z)
+today: 2026-11-30 transactions=4
+run: none
+last_public_release: 7b4f9508 G16 row 10 LEGOLAND CA $69 to Dec 6 + Kids' NYE (SD Christmas, theme-park pages)
 active: none
 
 ## Holds (what, unblock)
@@ -27,5 +27,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 4 in 11-12 snapshot | ≥7 |
 
 ## Last run
-- 11-30 07:05Z G16 calendar row 8 (capture by Nov 30): Boston/Chicago/Orlando/SA Hanukkah re-searched; no 2026 organizer pages (Kissimmee, Choose Chicago 2025; Pearl fetch not granted), no cards; last re-search Dec 3. No public change.
-- Prior 06:04Z: Muse 11-30 answered; ops trim.
+- 11-30 08:05Z G16 row 10 (NYE): LEGOLAND CA Kids' New Year's Eve read; SD Christmas + theme-park cards re-priced $69 each (sale to Dec 6, ≈$276 for 4) + Dec 31 line, live 7b4f9508. Reviews: integrity PASS_WITH_P3, persona 4.17 (cycle 2), design 4.0. First Night Boston still last season. Closed 2 generic trend flags (Cyber Monday news, Sunday travel).
+- Prior 07:05Z: G16 row 8 Hanukkah re-search, no public change.
