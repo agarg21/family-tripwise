@@ -1,6 +1,116 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-8668282d25",
+      "city": "New York City",
+      "title": "More than 50 NYC kids turned 300 feet of Lower Manhattan construction fencing into 'A Children's Garden' for a new Battery Park City waterfront art gallery",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/battery-park-city-construction-art-gallery-children/",
+          "published": "2026-11-30T18:40Z"
+        }
+      ],
+      "first_seen": "2026-11-30T19:06Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:kids",
+          "topic:thanksgiving,parade"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:instagram"
+        ],
+        "actionable": [
+          "date:thanksgiving day",
+          "place:children's garden"
+        ]
+      },
+      "matched_terms": [
+        "kids",
+        "children's",
+        "thanksgiving",
+        "parade",
+        "new",
+        "instagram"
+      ],
+      "score": 12,
+      "priority": "normal"
+    },
+    {
+      "id": "t-9449e19bae",
+      "city": "New York City",
+      "title": "Thanksgiving may be over, but the holiday travel rush is not",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/thanksgiving-may-be-over-but-the-holiday-travel-rush-is-not/",
+          "published": "2026-11-30T18:33Z"
+        }
+      ],
+      "first_seen": "2026-11-30T19:06Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:families",
+          "topic:thanksgiving,holiday"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": []
+      },
+      "matched_terms": [
+        "families",
+        "thanksgiving",
+        "holiday",
+        "new"
+      ],
+      "score": 8,
+      "priority": "normal"
+    },
+    {
+      "id": "t-c905b5ee53",
+      "city": "Orlando",
+      "title": "Orange County Library System announces Colson Whitehead visit and holiday events",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/orange-county-library-system-announces-colson-whitehead-visit-holiday-events/SBXPNKOUGJHOJPDD2AWTENSPSM/",
+          "published": "2026-11-30T18:28Z"
+        }
+      ],
+      "first_seen": "2026-11-30T19:06Z",
+      "signals": {
+        "fit": [
+          "city:Orlando (local outlet)",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "announces",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:orange county library",
+          "price:tickets"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "announces"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
