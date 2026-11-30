@@ -202,7 +202,7 @@ export function forecastHtml(f, r, now = new Date()) {
   const big = n72 < 0.05 ? "None in the next 3 days" : n24 < 0.05 ? `${amt(n72).replace(/^./, (c) => c.toUpperCase())} in 3 days` : `${amt(n24).replace(/^./, (c) => c.toUpperCase())} in 24 hours`;
   return `<div class="ski-tile"><p class="cam-read-label">New snow coming?</p>
           <p class="ski-tile-big">${e(big)}</p>
-          <p class="ski-tile-meta">${e(what)}. <a href="${e(f.source_url)}">NWS</a>, ${e(localTime(f.fetched_at, r))} ${zoneLabel(r)}${e(day)}.</p></div>
+          <p class="ski-tile-meta">${e(what)}. <a href="${e(f.source_url)}">NWS</a> ${e(localTime(f.fetched_at, r))} ${zoneLabel(r)}${e(day)}.</p></div>
         `;
 }
 
@@ -302,7 +302,7 @@ function readCard(r, read, today, fc = "") {
   const howTo = (camNote) => `<details class="review-more ski-how"><summary>How we read this</summary>
           <ul>${camNote ? `<li>${camNote}</li>` : ""}<li>The snow forecast is the National Weather Service's for the resort's map point: new snow, not snow already on the ground; the base and summit can differ.</li><li>"Is it open?" comes from ${poss(r.name)} own site, with the time we checked; our cam read never says whether terrain is open.</li></ul></details>`;
   const wrap = (camTile, camNote, extra = "") => `<section id="ski-answer" class="container answer-box cam-read" aria-label="${e(r.name)} today">
-        <div class="ski-tiles">${openTile}${fc || tile("New snow coming?", "Check live", `See ${poss(r.name)} <a href="${e(r.status_page)}">snow report</a>; the NWS forecast shows here with JavaScript on.`)}${camTile}${kidTile}</div>
+        <div class="ski-tiles">${openTile}${fc || tile("New snow coming?", "Check live", `The NWS forecast shows here with JavaScript on${r.status_label ? `; see <a href="${e(r.status_page)}">${e(r.status_label)}</a>` : `; see ${poss(r.name)} <a href="${e(r.status_page)}">snow report</a>`}.`)}${camTile}${kidTile}</div>
         ${preOpen ? `<p class="holiday-note">${e(r.name)} isn't open yet, so white on its cams may be early or man-made snow rather than fresh snowfall; early cover is often thin and on only some trails.</p>
         ` : ""}${extra}${howTo(camNote)}
         <p>${camLink}</p>
