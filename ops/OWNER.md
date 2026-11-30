@@ -50,4 +50,4 @@ Approved.
 
 ## Open
 - O52 Open (owner): #9 go/no-go, #18 questions.
-- O53 (11-27): Release Atlantis book-by fix (Dec 8 -> Nov 29, seen by our watch; branch q/G09w-atlantis-bf) despite persona 3.47 < 3.5 (unpriced card)? Rec: yes, the live Dec 8 is likely wrong.
+- O54 (11-30, replaces O53): Release branch q/G09w-atlantis-bf2? The live Atlantis page says book by Dec 8; atlantisbahamas.com read 11-30 says Nov 29 (sale over). It also makes all 13 ended deal pages read as ended (D53 A link). Integrity and design pass; persona 3.87 < 4 only because ended pages score low on shareability (clarity 4/5/4, avg 4.08 without it). Rec: yes, and exempt ended deal pages from shareability.
