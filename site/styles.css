@@ -3741,3 +3741,4 @@ details.detail-card.hotel-card:not([open]) { row-gap: 0; }
 .ski-cost .ski-cost-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .ski-cost .ski-cost-row strong { font-size: var(--t-num); }
 .spend-save.ski-cost .ski-cost-free { margin-top: var(--s-2); }
+.ski-cost .ski-cost-row.ski-cost-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }

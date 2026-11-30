@@ -122,6 +122,12 @@ export function validateResort(r) {
   // Owner D65 (11-30): per-adult and per-kid prices, not family sums; a sum would still need the word estimate.
   if (r.cost_cue && !(hasPrice(r.cost_cue) && (r.prices ?? []).length && (/estimate/.test(`${r.cost_cue} ${r.cost_cue_basis ?? ""}`) || (/\badult\b/i.test(r.cost_cue) && /posted/i.test(r.cost_cue_basis ?? "") && !/family|our sum/i.test(r.cost_cue))))) errors.push("cost_cue needs a price, a prices list and either the word estimate or per-adult posted prices");
   if (r.cost_cue_basis && !r.cost_cue) errors.push("cost_cue_basis needs cost_cue");
+  // D65 per-person tickets: every dollar figure must already be in this resort's own dated prices list.
+  if (r.tickets) {
+    const listed = (r.prices ?? []).map((p) => `${p.label} ${p.value}`).join(" ");
+    for (const m of [r.tickets.adult, r.tickets.kid, r.tickets.young, r.tickets.other].join(" ").match(/\$\d[\d,]*/g) ?? []) if (!listed.includes(m)) errors.push(`tickets ${m} not in prices`);
+    if (!r.tickets.adult || !r.tickets.kid || !r.tickets.when) errors.push("tickets needs adult, kid and when");
+  }
   for (const line of [...(r.getting_there ?? []), ...(r.backup ?? [])]) if (hasPrice(line)) errors.push("line holds a price");
   for (const k of [...(r.extra_sources ?? []), ...(r.backup_sources ?? [])]) if (!r.sources?.[k]) errors.push(`source ${k}`);
   for (const s of Object.values(r.sources ?? {})) if (!/^https:\/\//.test(s.url ?? "") || !s.label) errors.push("source");
@@ -443,6 +449,15 @@ function validateResearchOnly(r) {
   return errors;
 }
 
+/** Hand-kept per-person ticket card (owner D65): adult, kid and youngest-kid tiles from the resort's posted prices. */
+function handTicketCard(r, ticketLink, obs) {
+  const t = r.tickets;
+  const tile = (label, v) => `<div><p>${e(label)}</p><p><strong>${e(v)}</strong></p></div>`;
+  return `<div class="spend-save ski-cost" role="group" aria-label="Lift ticket prices"><p class="ss-title">One-day lift ticket, per person</p>
+          <div class="ss-row ski-cost-row${t.young ? " ski-cost-3" : ""}">${tile("Adult", t.adult)}${tile(`Kid ${t.kid_ages}`, t.kid)}${t.young ? tile(`Age ${t.young_ages}`, t.young) : ""}</div>
+          <p class="holiday-note">${e(t.when)}. ${e(t.other ?? "")} ${e(t.note ?? "")} ${poss(r.name)} posted prices, read ${obs}; mix and match for your family and check ${ticketLink} for your dates.</p></div>`;
+}
+
 export function resortPage(slug, data = resortData(), today = easternDate(), feed = null, now = new Date(), status = statusData()) {
   const rec = researchFor(slug);
   const hand = data.resorts[slug];
@@ -477,10 +492,10 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
     [/airport|fly/i, ["nearest_airport"]], [/shuttle|bus/i, ["shuttle"]], [/tubing/i, ["tubing"]], [/hours'? drive|drive|by car|car:/i, ["drive_estimate"]], [/ski free|ride free/i, ["kids_ski_free"]], [/./, (r.backup ?? []).length ? ["indoor_backup", "snowmaking"] : []]]
     .filter(([re]) => re.test(handText)).flatMap(([, f]) => f) : [];
   // A hand-kept family sum (cost_cue) wins over sprint ticket prices, which may be early-season (integrity P2 Jay Peak).
-  const facts = allFacts.filter((f) => !covered.includes(f.field) && !(hand && r.cost_cue && ["adult_day_ticket", "child_day_ticket"].includes(f.field)));
+  const facts = allFacts.filter((f) => !covered.includes(f.field) && !(hand && (r.cost_cue || r.tickets) && ["adult_day_ticket", "child_day_ticket"].includes(f.field)));
   const kidRows = [...handRows, kidsFacts(facts)].filter(Boolean).join("\n          ");
   // When the cost card already lists the hand prices (no ticket total, no cost cue), they aren't repeated below.
-  const pricesInCard = rec && !r.cost_cue && !ticketPrices(allFacts).any && (r.prices ?? []).length <= 2;
+  const pricesInCard = rec && !r.cost_cue && !r.tickets && !ticketPrices(allFacts).any && (r.prices ?? []).length <= 2;
   const prices = !(r.prices ?? []).length || pricesInCard ? "" : fresh
     ? `<details class="review-more"><summary>${e(r.price_heading ?? "Childcare prices")} on ${poss(r.name)} ${r.price_heading ? "pages" : "page"}, read ${obs}</summary><ul>${r.prices.map((p) => `<li>${e(p.label)}: <strong>${e(p.value)}</strong></li>`).join("")}</ul><p class="holiday-note">${e(r.price_basis)}</p></details>`
     : "";
@@ -506,7 +521,8 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
       ${readCard(r, shown, today)}
 ${history}      <section class="container page-section" aria-labelledby="cost-title">
         <h2 id="cost-title">Lift ticket prices</h2>
-        ${rec && !(hand && r.cost_cue) && ticketPrices(allFacts).any ? costCard(recLinks, allFacts) : `${r.cost_cue && fresh ? (r.cost_cue_basis
+        ${r.tickets && fresh ? `${handTicketCard(r, src("tickets"), obs)}${r.unpriced ? `
+        <p class="holiday-note">${e(r.unpriced)}</p>` : ""}` : rec && !(hand && r.cost_cue) && ticketPrices(allFacts).any ? costCard(recLinks, allFacts) : `${r.cost_cue && fresh ? (r.cost_cue_basis
     ? `<p class="cost-cue"><strong>${e(r.cost_cue)}</strong></p>
         <p class="cost-cue-basis">${e(r.cost_cue_basis)} Read ${obs}.</p>`
     : `<p><strong>${e(r.cost_cue)}</strong> (read ${obs}).</p>`) : ""}
@@ -685,7 +701,7 @@ export function hubRows(data = resortData(), today = easternDate()) {
     const facts = rec ? shownFacts(rec, today) : [];
     const kids = (hand?.plan ?? []).some((p) => /lesson/i.test(p.label)) || facts.some((f) => ["lesson_ages", "childcare", "child_ticket_ages"].includes(f.field));
     const free = facts.some((f) => f.field === "kids_ski_free") || (hand?.plan ?? []).some((p) => /ski free|ride free|free lift/i.test(p.text));
-    const total = (rec ? ticketPrices(facts).any : false) || Boolean(hand?.cost_cue);
+    const total = (rec ? ticketPrices(facts).any : false) || Boolean(hand?.cost_cue || hand?.tickets);
     const tags = [kids && "Kids lessons", free && "Kids ski free", facts.some((f) => f.field === "deal") && "Deals", total && "Ticket prices"].filter(Boolean);
     return { slug, name: hand?.name ?? rec.name, state, region: REGION_OF[state] ?? rec?.region ?? "Northeast", kids, free, total, tags };
   }).sort((a, b) => REGIONS.indexOf(a.region) - REGIONS.indexOf(b.region) || a.state.localeCompare(b.state) || a.name.localeCompare(b.name));

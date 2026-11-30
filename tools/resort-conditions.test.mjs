@@ -296,7 +296,7 @@ test("Jay Peak: public opening Nov 28 with a passholder day, family-of-4 ticket 
   const closed = visible(resortPage("jay-peak", data, "2026-11-27", null, new Date("2026-11-27T19:10:00Z"), still));
   assert.match(closed, /Not open to the public today\s*Opens to everyone Sat, Nov 28/);
   assert.doesNotMatch(closed, /Open to passholders today|No lifts open/, "a 0-lift read on the passholder day adds no count line");
-  assert.match(visible(resortPage("jay-peak", data, "2026-11-16")), /about \$481 on a weekend, \$399 midweek/);
+  assert.match(visible(resortPage("jay-peak", data, "2026-11-16")), /One-day lift ticket, per person[\s\S]*\$125[\s\S]*\$102[\s\S]*\$67/);
   assert.doesNotMatch(visible(resortPage("jay-peak", data, "2026-12-17")), /\$\d/);
 });
 
@@ -505,7 +505,7 @@ test("Snowbird: opening moved up to Nov 25 (read Nov 27), group lessons from Dec
   assert.doesNotMatch(after, /Target opening day|>Opening day</);
   assert.match(page, /Dec 12, 2026 to Apr 11, 2027/);
   assert.match(page, /6 weeks to 12 years/);
-  assert.match(page, /from \$624/);
+  assert.match(page, /from \$195[\s\S]*from \$117/);
   assert.match(page, /\$195 \/ \$117/);
   assert.match(page, /6 and under ski free but need a ticket/);
   assert.doesNotMatch(html.split("<main")[1].split("</main>")[0], /skiing-near-new-york-city-with-kids/);
@@ -551,7 +551,7 @@ test("Mt Bachelor: opens Dec 4, kids 5 and under free, childcare 6 weeks-10 year
   assert.match(page, /5 and under ski free/);
   assert.match(page, /6 weeks to 10 years/);
   assert.match(page, /from \$279/);
-  assert.match(page, /\$626/);
+  assert.match(page, /\$164–\$224[\s\S]*\$104–\$137/);
   assert.match(page, /no childcare session rate/);
   assert.doesNotMatch(html.split("<main")[1].split("</main>")[0], /skiing-near-new-york-city-with-kids/);
   assert.doesNotMatch(html, /holiday-nudge|related-this-week|More New York City family guides/);
@@ -565,7 +565,7 @@ test("Timberline: no opening date, closed note dated, kids 6 and under free, Kid
   assert.doesNotMatch(page, /Not open yet/);
   assert.match(page, /6 and under ski free/);
   assert.match(page, /Kids Club, ages 4 to 12/);
-  assert.match(page, /\$524/);
+  assert.match(page, /\$161[\s\S]*\$101/);
   assert.match(page, /no childcare/);
   assert.doesNotMatch(html.split("<main")[1].split("</main>")[0], /skiing-near-new-york-city-with-kids/);
   assert.doesNotMatch(html, /holiday-nudge|related-this-week|More New York City family guides/);
@@ -656,11 +656,9 @@ test("Wolf Creek: pass road closure note, lessons from 5, no childcare named, fa
   const html = resortPage("wolf-creek", data, "2026-11-18");
   const page = visible(html);
   assert.match(page, /was closing Wolf Creek Pass \(US 160\) from Mon, Nov 16/);
-  assert.match(page, /All-day ticket \$96 adult, \$47 child 6-12, \$6 age 5 and under on regular days/);
+  assert.match(page, /\$96[\s\S]*\$47[\s\S]*\$6/);
   assert.match(page, /ages 5-8/);
   assert.match(page, /None named on the Wolf Creek pages we read/);
-  assert.match(page, /\$286 \(our sum of posted prices, estimate\)/);
-  assert.match(page, /\$334/);
   assert.match(page, /No tax line/);
   assert.doesNotMatch(html.split("<main")[1].split("</main>")[0], /skiing-near-new-york-city-with-kids/);
   assert.doesNotMatch(html, /holiday-nudge|related-this-week|More New York City family guides/);
@@ -728,8 +726,7 @@ test("Holiday Valley: new tentative opening Dec 4 (read Nov 27), first-screen fa
   const page = visible(resortPage("holiday-valley", data, "2026-11-18"));
   assert.match(page, /Not open yet\s*Opens Fri, Dec 4 \(new tentative date, weather permitting\)/);
   assert.match(visible(resortPage("holiday-valley", data, "2026-11-27")), /Not open yet\s*Opens Fri, Dec 4 \(new tentative date, weather permitting\)\s*\(Holiday Valley's opening day page, read\u00a0?\s?Nov\s?27\)/);
-  assert.match(page, /All Day ticket \$120 adult, \$95 junior on weekends and holidays; \$100 \/ \$81 weekdays/);
-  assert.match(page, /about \$450 on a weekend or holiday, \$382 on a weekday/);
+  assert.match(page, /\$120[\s\S]*\$95[\s\S]*doesn(&#39;|')t post junior ages/);
   assert.match(page, /lists no time from New York City/);
   assert.doesNotMatch(page, /before any tax/);
   assert.doesNotMatch(visible(resortPage("holiday-valley", data, "2026-12-17")), /\$\d/);

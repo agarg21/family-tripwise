@@ -820,16 +820,6 @@
       "price_meta": "ticket prices",
       "prices": [
         {
-          "label": "Family of 4 lift tickets, one day (2 adults, 2 kids 6-18, bought online ahead)",
-          "value": "about $481 on a weekend, $399 midweek (Mon-Thu), $496 on holidays, with 6% tax (our sum)",
-          "source": "tickets"
-        },
-        {
-          "label": "Family of 4 with little kids, one day (2 adults, 2 kids 5 and under, bought online ahead)",
-          "value": "about $407 on a weekend, $329 midweek, $420 on holidays, with 6% tax (our sum)",
-          "source": "tickets"
-        },
-        {
           "label": "Day ticket bought online ahead: adult 19-64 / junior 6-18",
           "value": "$125 / $102 weekends; $105 / $83 midweek; $129 / $105 holidays",
           "source": "tickets"
@@ -914,8 +904,16 @@
         }
       },
       "cams_from_feed": true,
-      "cost_cue": "Day ticket, bought online ahead: adult $125, kid 6-18 $102 on weekends; $105 / $83 midweek; age 5 and under $67",
-      "cost_cue_basis": "Posted regular-season prices, before 6% tax; holidays cost more. Early-season tickets may be lower now; check live."
+      "tickets": {
+        "adult": "$125",
+        "kid": "$102",
+        "kid_ages": "6–18",
+        "young": "$67",
+        "young_ages": "5 and under",
+        "when": "Weekend day ticket bought online ahead (Fri–Sun), before 6% tax",
+        "other": "Midweek $105 adult, $83 kid, $50 age 5 and under; holidays $129 / $105 / $69.",
+        "note": "Regular-season prices; early-season tickets may be lower now."
+      }
     },
     "stowe": {
       "name": "Stowe",
@@ -2955,8 +2953,6 @@
       "observed_on": "2026-11-17",
       "drive": "It's 6 miles up Little Cottonwood Canyon",
       "subhead": "Snowbird's webcams and kid facts: kids 6 and under ski free, childcare from 6 weeks, lessons from age 3.",
-      "cost_cue": "Full-day ticket from $195 adult, $117 kid 7-12; kids 6 and under free (they still need a ticket)",
-      "cost_cue_basis": "Posted starting-at online prices, 2+ weeks ahead; weekend, peak and holiday dates likely cost more; tax not stated.",
       "hero_slug": "snowbird-aerial-tram",
       "hero_alt": "Snowbird's red Aerial Tram cabin near the top of Hidden Peak, with snowy Wasatch peaks and a groomed run below",
       "hero_place": "Snowbird's Aerial Tram at Hidden Peak in an earlier winter (photo date not stated): not today's conditions.",
@@ -3055,16 +3051,6 @@
       "price_basis": "From Snowbird's winter lift ticket, youth lesson and parking pages. Ticket prices are starting-at prices for buying online 2 or more weeks ahead (up to 15% less than the window, whose prices aren't listed) and rise with demand. Peak dates include every Fri-Sun from Dec 11 to Apr 4, plus Dec 21-23 and Feb 16-17; holidays are Dec 24-Jan 1, Jan 16-17 and Feb 13-15. So a weekend day likely costs more than our sums. No tax line on the page. Lesson peak dates: Dec 21-Jan 4, Feb 11-21, Mar 11-28; per child not stated; later pick-up to 4:30pm adds $65. Tickets are non-refundable.",
       "prices": [
         {
-          "label": "Family of 4 lift tickets, one full day (2 adults 13-64, 2 kids 7-12, bought online ahead)",
-          "value": "from $624 (our sum of the lowest starting-at prices)",
-          "source": "tickets"
-        },
-        {
-          "label": "Family of 4 with 2 kids 6 and under, one full day",
-          "value": "from $390 (our sum: kids free)",
-          "source": "tickets"
-        },
-        {
           "label": "Full-day ticket, starting at: adult 13-64 / youth 7-12",
           "value": "$195 / $117 (half day $166 / $99; Chickadee lift only $42)",
           "source": "tickets"
@@ -3155,6 +3141,15 @@
           "label": "Snowbird webcams",
           "url": "https://www.snowbird.com/the-mountain/webcams/view-all-webcams/"
         }
+      },
+      "tickets": {
+        "adult": "from $195",
+        "kid": "from $117",
+        "kid_ages": "7–12",
+        "young": "Free",
+        "young_ages": "6 and under (still need a ticket)",
+        "when": "Full-day starting-at price online, 2+ weeks ahead; tax not stated",
+        "other": "Half day from $166 adult, $99 kid; weekend, peak and holiday dates likely cost more."
       }
     },
     "alta": {
@@ -3636,21 +3631,6 @@
       "price_basis": "From Mt Bachelor's ticket table, read on its Kids Ski Free page, valid Dec 4, 2026 to Apr 18, 2027. Tier 1 is early season and most Monday-Thursday dates, Tier 2 most Fridays, Tier 3 most Saturdays and Sundays; holiday Tier 4 is Dec 26-31, Jan 17-18 and Feb 14-15. The page says single-day tickets bought online on the day cost $25 less than the window. No tax line. Mountain Rippers prices are \"starting at\" and don't say per child. The Kids Ski Free add-on price isn't shown.",
       "prices": [
         {
-          "label": "Family of 4 lift tickets, one full day on a usual Saturday or Sunday (Tier 3; 2 adults 19-64, 2 kids 6-12)",
-          "value": "$626 (our sum of posted table prices, estimate; online day-of may be less)",
-          "source": "tickets"
-        },
-        {
-          "label": "Same family on most Mon-Thu dates (Tier 1)",
-          "value": "$536 (our sum of posted table prices, estimate)",
-          "source": "tickets"
-        },
-        {
-          "label": "Family of 4 with 2 kids 5 and under, usual weekend day",
-          "value": "$388 (our sum: kids free, estimate)",
-          "source": "tickets"
-        },
-        {
           "label": "Full-day ticket, adult 19-64 / youth 6-12",
           "value": "$164-$224 / $104-$137 by tier (teen 13-18: $124-$174)",
           "source": "tickets"
@@ -3732,8 +3712,15 @@
           "url": "https://www.mtbachelor.com/the-mountain/webcams/"
         }
       },
-      "cost_cue": "Full-day ticket $164-$224 adult, $104-$137 kid 6-12, by date; kids 5 and under free (they need a child ticket from a window)",
-      "cost_cue_basis": "Posted table prices by tier; online day-of may be less."
+      "tickets": {
+        "adult": "$164–$224",
+        "kid": "$104–$137",
+        "kid_ages": "6–12",
+        "young": "Free",
+        "young_ages": "5 and under (child ticket from a window)",
+        "when": "Full-day posted table price, by date tier",
+        "other": "Teens 13–18: $124–$174."
+      }
     },
     "timberline": {
       "name": "Timberline",
@@ -3832,21 +3819,6 @@
       "price_basis": "From Timberline's lift tickets page, read Nov 17. Peak is Saturdays, Sundays, opening day and Nov 23-27, Dec 21-Jan 1, Jan 18 and Feb 15; off-peak is other weekdays. The page says winter tickets go on sale when the 2026/27 season starts and doesn't label the table with a season. Full-day tickets run 9am to close. No tax line. Kids Club prices don't say per child.",
       "prices": [
         {
-          "label": "Family of 4 lift tickets, one peak day such as a Saturday (2 adults 19-64, 2 juniors 7-12)",
-          "value": "$524 (our sum of posted table prices, estimate)",
-          "source": "tickets"
-        },
-        {
-          "label": "Same family on an off-peak weekday",
-          "value": "$424 (our sum of posted table prices, estimate)",
-          "source": "tickets"
-        },
-        {
-          "label": "Family of 4 with 2 kids 6 and under, peak day",
-          "value": "$322 (our sum: kids free, estimate)",
-          "source": "tickets"
-        },
-        {
           "label": "Full-day ticket, adult / junior 7-12 / teen 13-18",
           "value": "$161 / $101 / $149 peak; $129 / $83 / $112 off-peak",
           "source": "tickets"
@@ -3919,8 +3891,15 @@
           "url": "https://timberlinelodge.com/webcams/"
         }
       },
-      "cost_cue": "Full-day ticket $161 adult, $101 junior 7-12 on peak days; $129 / $83 off-peak; kids 6 and under free",
-      "cost_cue_basis": "Posted table prices; peak is weekends, opening day and holiday dates."
+      "tickets": {
+        "adult": "$161",
+        "kid": "$101",
+        "kid_ages": "7–12",
+        "young": "Free",
+        "young_ages": "6 and under",
+        "when": "Peak day (weekends, opening day, holidays), posted table price",
+        "other": "Off-peak $129 adult, $83 kid; teens 13–18 $149 peak, $112 off-peak."
+      }
     },
     "heavenly": {
       "name": "Heavenly",
@@ -4637,21 +4616,6 @@
       "price_meta": "lift ticket and kids' lesson prices",
       "prices": [
         {
-          "label": "Family of 4 lift tickets, regular day (2 adults 13-64, 2 kids 6-12)",
-          "value": "$286 (our sum of posted prices, estimate)",
-          "source": "tickets"
-        },
-        {
-          "label": "Same family on a peak date",
-          "value": "$334 (our sum of posted prices, estimate)",
-          "source": "tickets"
-        },
-        {
-          "label": "Family of 4 with 2 kids 5 and under, regular day",
-          "value": "$204 (our sum: tots $6 each, estimate)",
-          "source": "tickets"
-        },
-        {
           "label": "All-day ticket, adult / child 6-12 / tot 5 and under",
           "value": "$96 / $47 / $6 regular; $110 / $57 / $6 peak",
           "source": "tickets"
@@ -4724,9 +4688,16 @@
           "url": "https://wolfcreekski.com/webcams/"
         }
       },
-      "meta_description": "Wolf Creek conditions: a link to its own webcams and snow report, our dated cam reads once they pass a check, plus the Wolf Creek Pass road closure, kids' lesson ages and family-of-4 lift ticket prices, from Wolf Creek pages we read and date.",
-      "cost_cue": "All-day ticket $96 adult, $47 child 6-12, $6 age 5 and under on regular days; $110 / $57 / $6 peak",
-      "cost_cue_basis": "Posted prices."
+      "meta_description": "Wolf Creek conditions: a link to its own webcams and snow report, our dated cam reads once they pass a check, plus the Wolf Creek Pass road closure, kids' lesson ages and lift ticket prices per adult and per kid, from Wolf Creek pages we read and date.",
+      "tickets": {
+        "adult": "$96",
+        "kid": "$47",
+        "kid_ages": "6–12",
+        "young": "$6",
+        "young_ages": "5 and under",
+        "when": "All-day ticket on a regular day, posted price",
+        "other": "Peak dates $110 adult, $57 kid, $6 age 5 and under."
+      }
     },
     "deer-valley": {
       "name": "Deer Valley",
@@ -4965,11 +4936,6 @@
       "price_meta": "ticket prices",
       "prices": [
         {
-          "label": "Family of 4 lift tickets, one full day (2 adults, 2 juniors)",
-          "value": "about $450 on a weekend or holiday, $382 on a weekday, including four one-time $5 RFID cards (our sum; tax not stated)",
-          "source": "tickets"
-        },
-        {
           "label": "All Day ticket: adult / junior",
           "value": "$120 / $95 weekends and holidays; $100 / $81 weekdays",
           "source": "tickets"
@@ -5077,9 +5043,14 @@
         }
       },
       "cams_from_feed": true,
-      "cost_cue": "All Day ticket $120 adult, $95 junior on weekends and holidays; $100 / $81 weekdays",
-      "cost_cue_basis": "Posted prices, plus a one-time $5 RFID card each; junior ages and tax not posted.",
-      "getting_heading": "Getting there"
+      "getting_heading": "Getting there",
+      "tickets": {
+        "adult": "$120",
+        "kid": "$95",
+        "kid_ages": "junior (ages not posted)",
+        "when": "All Day ticket, weekends and holidays, plus a one-time $5 RFID card each; tax not posted",
+        "other": "Weekdays $100 adult, $81 junior. Holiday Valley doesn't post junior ages or a free age for small kids; ask before you buy."
+      }
     }
   }
 }
