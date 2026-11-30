@@ -522,7 +522,7 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
   const kidRows = [...handRows, kidsFacts(facts)].filter(Boolean).join("\n          ");
   // The hand-kept price list feeds the table too (owner 11-30: Breckenridge childcare showed "Not listed").
   // Hand prices route by their own label; ticket lines stay in the ticket card (integrity review 11-30).
-  const priceTopic = (l) => (/child ?care|daycare|nursery/i.test(l) ? "Childcare" : /lesson|school|rippers|cubs|adventures|camp|kids club|pups/i.test(l) ? "Lessons" : /tub/i.test(l) ? "Tubing" : null);
+  const priceTopic = (l) => (/child ?care|daycare|nursery|infant care|pre-?k care|toddler care/i.test(l) ? "Childcare" : /lesson|school|rippers|cubs|adventures|camp|kids club|pups/i.test(l) ? "Lessons" : /tub/i.test(l) ? "Tubing" : null);
   const priceItems = fresh ? (r.prices ?? []).filter((p) => priceTopic(p.label) && !/^Family of 4|^Same family/.test(p.label)).map((p) => ({ label: priceTopic(p.label), text: `${p.label}: ${p.value}` })) : [];
   const kidTable = kidsTable([...(r.plan ?? []).filter((p) => /lesson|child ?care|kids'? tickets?|tubing|ski free/i.test(p.label)).map((p) => ({ label: /lesson/i.test(p.label) ? "Lessons" : /care/i.test(p.label) ? "Childcare" : /tubing/i.test(p.label) ? "Tubing" : "Kids' tickets", text: p.text, price: false })), ...priceItems, ...kidItems(facts)]);
   // When the cost card already lists the hand prices (no ticket total, no cost cue), they aren't repeated below.

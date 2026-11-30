@@ -190,6 +190,8 @@ export function kidItems(facts) {
 // (integrity review 11-30): only age-labelled numbers ("ages 3-6", "6 and under", "18 to 36 months"), never dates,
 // heights, clock times or booking windows; adult bands (13+) never land in a kids row.
 const AGE_PATTERNS = [
+  /\bages?\s+(\d{1,2}\s+and\s+\d{1,2})\b/gi,
+  /\bfrom (?:the )?ages?\s+(\d{1,2})\b(?!\s*(?:-|–|to|and|&|months?|years?|weeks?))/gi,
   /\bages?\s+(\d{1,2}(?:\.\d)?(?:\s*(?:weeks?|months?|years?))?(?:\s*(?:-|–|to|through)\s*\d{1,2}(?:\.\d)?(?:\s*(?:months?|years?))?|\s*(?:and|&)\s*(?:under|up|older|younger)|\+)?)/gi,
   /(?<![\d.])(\d{1,2}\s*(?:weeks?|months?)\s*(?:-|–|to)\s*\d{1,2}\s*(?:months?|years?))/gi,
   /(?<![\d.])(\d{1,2}(?:\.\d)?\s*(?:-|–|to)\s*\d{1,2}\s*(?:years?|yrs?|months?)(?:\s*old)?)/gi,
@@ -197,10 +199,11 @@ const AGE_PATTERNS = [
 ];
 export function agesIn(text) {
   const t = String(text);
-  if (/\bno (childcare|daycare|child care)\b|doesn't offer|does not offer/i.test(t)) return "";
+  if (/\bno (childcare|daycare|child care)\b|doesn't offer|does not offer|don't mention|doesn't mention|not mention|none named|not offered|isn't offered/i.test(t)) return "";
   const out = [];
   for (const re of AGE_PATTERNS) for (const m of t.matchAll(re)) {
-    const x = m[1].replace(/\s*(?:-|to|through)\s*(?=\d)/i, "–").replace(/\s+/g, " ").trim();
+    let x = m[1].replace(/\s*(?:-|to|through|and)\s*(?=\d)/i, "–").replace(/\s+/g, " ").trim();
+    if (/^from/i.test(m[0])) x = `${x} and up`;
     const lo = Number(x.match(/\d+/)?.[0]);
     if (!/months?|weeks?/i.test(x) && lo >= 13) continue;
     if (!out.some((o) => o.includes(x) || x.includes(o))) out.push(x);
@@ -208,7 +211,7 @@ export function agesIn(text) {
   return out.slice(0, 2).join(", ");
 }
 const MONEY = /\$\d{1,3}(?:,\d{3})+(?:\.\d\d)?|\$\d+(?:\.\d\d)?/g;
-const NOT_KID_PRICE = /adult|parent|senior|card\b|fee\b|pack\b|quad|save|\boff\b|discount|add-on|deposit|processing|rental|parking|lunch|helmet|teen/i;
+const NOT_KID_PRICE = /adult|parent|senior|card\b|fee\b|pack\b|quad|save|\boff\b(?!-)|discount|add-on|added|additional|\bmore\b|extended|extra\b|surcharge|upgrade|deposit|processing|parking|teen/i;
 /** "$X" for one listed price, "from $X" for several (the lowest), so unrelated amounts are never shown as a range. */
 export function pricesIn(text) {
   const n = (String(text).match(MONEY) ?? []).map((x) => [x, Number(x.slice(1).replaceAll(",", ""))]);
