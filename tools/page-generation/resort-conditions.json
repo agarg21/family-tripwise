@@ -914,8 +914,8 @@
         }
       },
       "cams_from_feed": true,
-      "cost_cue": "Family of 4: about $481 a weekend day, $399 midweek",
-      "cost_cue_basis": "Lift tickets for 2 adults and 2 kids 6-18, bought online ahead, with 6% tax; weekend is Fri-Sun. With 2 kids 5 and under: $407 weekend, $329 midweek. Our sum of posted prices, estimate."
+      "cost_cue": "Day ticket, bought online ahead: adult $125, kid 6-18 $102 on weekends; $105 / $83 midweek; age 5 and under $67",
+      "cost_cue_basis": "Posted regular-season prices, before 6% tax; holidays cost more. Early-season tickets may be lower now; check live."
     },
     "stowe": {
       "name": "Stowe",
@@ -2955,8 +2955,8 @@
       "observed_on": "2026-11-17",
       "drive": "It's 6 miles up Little Cottonwood Canyon",
       "subhead": "Snowbird's webcams and kid facts: kids 6 and under ski free, childcare from 6 weeks, lessons from age 3.",
-      "cost_cue": "Family of 4: from about $624 for a day of lift tickets",
-      "cost_cue_basis": "2 adults + 2 kids 7-12, starting-at online price (2+ weeks ahead); weekend, peak and holiday dates likely cost more; tax not stated. Kids 6 and under free (need a ticket): from $390. Our estimate.",
+      "cost_cue": "Full-day ticket from $195 adult, $117 kid 7-12; kids 6 and under free (they still need a ticket)",
+      "cost_cue_basis": "Posted starting-at online prices, 2+ weeks ahead; weekend, peak and holiday dates likely cost more; tax not stated.",
       "hero_slug": "snowbird-aerial-tram",
       "hero_alt": "Snowbird's red Aerial Tram cabin near the top of Hidden Peak, with snowy Wasatch peaks and a groomed run below",
       "hero_place": "Snowbird's Aerial Tram at Hidden Peak in an earlier winter (photo date not stated): not today's conditions.",
@@ -3732,8 +3732,8 @@
           "url": "https://www.mtbachelor.com/the-mountain/webcams/"
         }
       },
-      "cost_cue": "Family of 4: about $626 a usual weekend day, $536 most Mon-Thu",
-      "cost_cue_basis": "Lift tickets for 2 adults and 2 kids 6-12. With 2 kids 5 and under (free, but they need a child ticket from a window): $388 a usual weekend day. Our sum of posted table prices, estimate."
+      "cost_cue": "Full-day ticket $164-$224 adult, $104-$137 kid 6-12, by date; kids 5 and under free (they need a child ticket from a window)",
+      "cost_cue_basis": "Posted table prices by tier; online day-of may be less."
     },
     "timberline": {
       "name": "Timberline",
@@ -3919,8 +3919,8 @@
           "url": "https://timberlinelodge.com/webcams/"
         }
       },
-      "cost_cue": "Family of 4: about $524 a peak day, $424 off-peak",
-      "cost_cue_basis": "Lift tickets for 2 adults and 2 kids 7-12; peak is weekends, opening day and holiday dates (listed below). With 2 kids 6 and under: $322 a peak day. Our sum of posted table prices, estimate."
+      "cost_cue": "Full-day ticket $161 adult, $101 junior 7-12 on peak days; $129 / $83 off-peak; kids 6 and under free",
+      "cost_cue_basis": "Posted table prices; peak is weekends, opening day and holiday dates."
     },
     "heavenly": {
       "name": "Heavenly",
@@ -4725,7 +4725,8 @@
         }
       },
       "meta_description": "Wolf Creek conditions: a link to its own webcams and snow report, our dated cam reads once they pass a check, plus the Wolf Creek Pass road closure, kids' lesson ages and family-of-4 lift ticket prices, from Wolf Creek pages we read and date.",
-      "cost_cue": "Family of 4 lift tickets (2 adults, 2 kids 6-12): about $286 a regular day; $204 if both kids are 5 or under (our sum of posted prices, estimate)"
+      "cost_cue": "All-day ticket $96 adult, $47 child 6-12, $6 age 5 and under on regular days; $110 / $57 / $6 peak",
+      "cost_cue_basis": "Posted prices."
     },
     "deer-valley": {
       "name": "Deer Valley",
@@ -5076,8 +5077,8 @@
         }
       },
       "cams_from_feed": true,
-      "cost_cue": "Family of 4: about $450 a weekend or holiday day, $382 a weekday",
-      "cost_cue_basis": "2 adults + 2 juniors, All Day tickets plus a one-time $5 RFID card each. Junior ages, any free age for small kids and holiday dates aren't posted; tax not stated. Our sum, estimate.",
+      "cost_cue": "All Day ticket $120 adult, $95 junior on weekends and holidays; $100 / $81 weekdays",
+      "cost_cue_basis": "Posted prices, plus a one-time $5 RFID card each; junior ages and tax not posted.",
       "getting_heading": "Getting there"
     }
   }
