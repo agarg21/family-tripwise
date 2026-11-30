@@ -145,7 +145,7 @@ export function costCard(rec, facts) {
     const read = (tp.a ?? tp.c).observed_on;
     return `<div class="spend-save ski-cost" role="group" aria-label="Lift ticket prices"><p class="ss-title">One-day lift ticket, per person</p>
           <div class="ss-row ski-cost-row">${tile("Adult", tp.a)}${tile(`Kid${ages ? ` ${e(ages)}` : ""}`, tp.c)}</div>
-          ${tp.free ? `<p class="ski-cost-free"><strong>Younger kids:</strong> ${e(tp.free.text)}</p>` : ""}
+          ${tp.free ? `<p class="ski-cost-free"><strong>${/\bpass\b/i.test(tp.free.text) ? "Kids' season pass" : "Younger kids"}:</strong> ${e(tp.free.text)}</p>` : ""}
           <p class="holiday-note">${poss(name)} listed prices, read ${e(short(read))}; mix and match for your family and check${check} for your dates.</p>
           <details class="review-more"><summary>Price basis</summary>${tp.a ? `<p>Adult: ${e(tp.a.price_basis)}.</p>` : ""}${tp.c ? `<p>Kid: ${e(tp.c.price_basis)}.</p>` : ""}</details></div>`;
   }
@@ -159,7 +159,7 @@ export function costCard(rec, facts) {
   const list = [...known, ...extra];
   // Still useful without prices (persona P2 11-30): the free age and a current ticket deal, if the page lists them.
   const deal = pick(facts, "deal").find((f) => /ticket/i.test(f.text));
-  const more = [tp.free && `<p><strong>Younger kids:</strong> ${e(tp.free.text)} <small>${srcLink(tp.free)}</small></p>`, deal && `<p><strong>Ticket deal:</strong> ${e(deal.text)} <small>${srcLink(deal)}</small></p>`].filter(Boolean).join("");
+  const more = [tp.free && `<p><strong>${/\bpass\b/i.test(tp.free.text) ? "Kids' season pass" : "Younger kids"}:</strong> ${e(tp.free.text)} <small>${srcLink(tp.free)}</small></p>`, deal && `<p><strong>Ticket deal:</strong> ${e(deal.text)} <small>${srcLink(deal)}</small></p>`].filter(Boolean).join("");
   return `<div class="spend-save spend-save-missing" role="group" aria-label="Lift ticket prices"><p class="ss-title">${list.length ? "What we could price" : "One-day lift ticket, per person"}</p><p class="ss-lead">No lift ticket prices yet</p>${list.length ? `<ul class="ski-cost-known">${list.join("")}</ul>` : ""}${more}<p>${why}. Check${check} for your dates.</p></div>`;
 }
 

@@ -912,7 +912,9 @@
         "young_ages": "5 and under",
         "when": "Weekend day ticket bought online ahead (Fri–Sun), before 6% tax",
         "other": "Midweek $105 adult, $83 kid, $50 age 5 and under; holidays $129 / $105 / $69.",
-        "note": "Regular-season prices; early-season tickets may be lower now."
+        "note": "Regular-season prices; early-season tickets may be lower now.",
+        "short": "Weekend, bought online ahead, before 6% tax",
+        "young_label": "5 and under"
       }
     },
     "stowe": {
@@ -3048,7 +3050,7 @@
       ],
       "price_heading": "Ticket, lesson and parking prices",
       "price_meta": "lift ticket and lesson prices",
-      "price_basis": "From Snowbird's winter lift ticket, youth lesson and parking pages. Ticket prices are starting-at prices for buying online 2 or more weeks ahead (up to 15% less than the window, whose prices aren't listed) and rise with demand. Peak dates include every Fri-Sun from Dec 11 to Apr 4, plus Dec 21-23 and Feb 16-17; holidays are Dec 24-Jan 1, Jan 16-17 and Feb 13-15. So a weekend day likely costs more than our sums. No tax line on the page. Lesson peak dates: Dec 21-Jan 4, Feb 11-21, Mar 11-28; per child not stated; later pick-up to 4:30pm adds $65. Tickets are non-refundable.",
+      "price_basis": "From Snowbird's winter lift ticket, youth lesson and parking pages. Ticket prices are starting-at prices for buying online 2 or more weeks ahead (up to 15% less than the window, whose prices aren't listed) and rise with demand. Peak dates include every Fri-Sun from Dec 11 to Apr 4, plus Dec 21-23 and Feb 16-17; holidays are Dec 24-Jan 1, Jan 16-17 and Feb 13-15. So a weekend day likely costs more than these starting-at prices. No tax line on the page. Lesson peak dates: Dec 21-Jan 4, Feb 11-21, Mar 11-28; per child not stated; later pick-up to 4:30pm adds $65. Tickets are non-refundable.",
       "prices": [
         {
           "label": "Full-day ticket, starting at: adult 13-64 / youth 7-12",
@@ -3149,7 +3151,9 @@
         "young": "Free",
         "young_ages": "6 and under (still need a ticket)",
         "when": "Full-day starting-at price online, 2+ weeks ahead; tax not stated",
-        "other": "Half day from $166 adult, $99 kid; weekend, peak and holiday dates likely cost more."
+        "other": "Half day from $166 adult, $99 kid; weekend, peak and holiday dates likely cost more.",
+        "short": "Starting-at online price, 2+ weeks ahead",
+        "young_label": "6 and under"
       }
     },
     "alta": {
@@ -3719,7 +3723,9 @@
         "young": "Free",
         "young_ages": "5 and under (child ticket from a window)",
         "when": "Full-day posted table price, by date tier",
-        "other": "Teens 13–18: $124–$174."
+        "other": "Teens 13–18: $124–$174.",
+        "short": "Posted table price; varies by date",
+        "young_label": "5 and under"
       }
     },
     "timberline": {
@@ -3898,7 +3904,9 @@
         "young": "Free",
         "young_ages": "6 and under",
         "when": "Peak day (weekends, opening day, holidays), posted table price",
-        "other": "Off-peak $129 adult, $83 kid; teens 13–18 $149 peak, $112 off-peak."
+        "other": "Off-peak $129 adult, $83 kid; teens 13–18 $149 peak, $112 off-peak.",
+        "short": "Peak day: weekends and holidays",
+        "young_label": "6 and under"
       }
     },
     "heavenly": {
@@ -4696,7 +4704,9 @@
         "young": "$6",
         "young_ages": "5 and under",
         "when": "All-day ticket on a regular day, posted price",
-        "other": "Peak dates $110 adult, $57 kid, $6 age 5 and under."
+        "other": "Peak dates $110 adult, $57 kid, $6 age 5 and under.",
+        "short": "Regular day, posted price",
+        "young_label": "5 and under"
       }
     },
     "deer-valley": {
@@ -5049,7 +5059,9 @@
         "kid": "$95",
         "kid_ages": "junior (ages not posted)",
         "when": "All Day ticket, weekends and holidays, plus a one-time $5 RFID card each; tax not posted",
-        "other": "Weekdays $100 adult, $81 junior. Holiday Valley doesn't post junior ages or a free age for small kids; ask before you buy."
+        "other": "Weekdays $100 adult, $81 junior. Holiday Valley doesn't post junior ages or a free age for small kids; ask before you buy.",
+        "short": "Weekends and holidays; junior ages not posted, so ask",
+        "kid_label": "Junior"
       }
     }
   }

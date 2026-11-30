@@ -453,9 +453,11 @@ function validateResearchOnly(r) {
 function handTicketCard(r, ticketLink, obs) {
   const t = r.tickets;
   const tile = (label, v) => `<div><p>${e(label)}</p><p><strong>${e(v)}</strong></p></div>`;
+  // One short line under the tiles; other days and caveats sit in "Price basis" (design review 11-30: 57-word note).
   return `<div class="spend-save ski-cost" role="group" aria-label="Lift ticket prices"><p class="ss-title">One-day lift ticket, per person</p>
-          <div class="ss-row ski-cost-row${t.young ? " ski-cost-3" : ""}">${tile("Adult", t.adult)}${tile(`Kid ${t.kid_ages}`, t.kid)}${t.young ? tile(`Age ${t.young_ages}`, t.young) : ""}</div>
-          <p class="holiday-note">${e(t.when)}. ${e(t.other ?? "")} ${e(t.note ?? "")} ${poss(r.name)} posted prices, read ${obs}; mix and match for your family and check ${ticketLink} for your dates.</p></div>`;
+          <div class="ss-row ski-cost-row${t.young ? " ski-cost-3" : ""}">${tile("Adult", t.adult)}${tile(t.kid_label ?? `Kid ${t.kid_ages}`, t.kid)}${t.young ? tile(t.young_label ?? t.young_ages, t.young) : ""}</div>
+          <p class="holiday-note">${e(t.short ?? t.when)}. Read ${obs}; check ${ticketLink} for your dates.</p>
+          <details class="review-more"><summary>Price basis and other days</summary><p>${e(t.when)}.</p>${t.other ? `<p>${e(t.other)}</p>` : ""}${t.note ? `<p>${e(t.note)}</p>` : ""}</details></div>`;
 }
 
 export function resortPage(slug, data = resortData(), today = easternDate(), feed = null, now = new Date(), status = statusData()) {
