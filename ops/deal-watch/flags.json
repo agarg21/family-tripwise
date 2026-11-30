@@ -1,4 +1,41 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": []
+  "flags": [
+    {
+      "source_id": "club-med-deals",
+      "operator": "Club Med",
+      "url": "https://www.clubmed.us/o/best-all-inclusive-vacation-deals",
+      "check_id": "club-med-all-inclusive-kids-under-4",
+      "kind": "changed",
+      "detected_at": "2026-11-30T01:59:57.228Z",
+      "previous_headline": "All-Inclusive Vacations",
+      "headline": "All-Inclusive Vacations",
+      "added": [
+        "Ends in: 0 days, 23 hours, 31 minutes and 39 seconds"
+      ],
+      "removed": [
+        "Ends in: 1 days, 18 hours, 26 minutes and 31 seconds"
+      ],
+      "added_count": 1,
+      "removed_count": 1
+    },
+    {
+      "source_id": "six-flags-fiesta-texas-silver-pass",
+      "operator": "Six Flags Fiesta Texas",
+      "url": "https://www.sixflags.com/fiestatexas/special-offers",
+      "check_id": "six-flags-fiesta-texas-2027-silver-pass",
+      "kind": "changed",
+      "detected_at": "2026-11-30T02:00:04.808Z",
+      "previous_headline": "Special Offers",
+      "headline": "Special Offers",
+      "added": [
+        "Get a 2027 Silver Pass for the price of a 2027 Good Any Day Ticket. Ends 11/30. Plus, a FREE Bring-A-Friend ticket with new passes, renewals and memberships."
+      ],
+      "removed": [
+        "Get a 2027 Silver Pass for the price of a 2027 Good Any Day Ticket. Ends 11/27. Plus, a FREE Bring-A-Friend ticket with new passes, renewals and memberships."
+      ],
+      "added_count": 1,
+      "removed_count": 1
+    }
+  ]
 }

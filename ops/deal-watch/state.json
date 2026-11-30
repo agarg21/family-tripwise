@@ -81,7 +81,7 @@
       "status": "error",
       "reason": "HTTP 404",
       "since": "2026-11-29T19:24:00.795Z",
-      "errors": 1
+      "errors": 2
     },
     "beaches-specials": {
       "url": "https://www.beaches.com/specials/",
@@ -95,11 +95,11 @@
       "source_sig": "8f5f02519786d221",
       "status": "ok",
       "headline": "All-Inclusive Vacations",
-      "signal_hash": "e91e394ae0bf8fa9acfb3821483f1182",
-      "set_hash": "82f93406e0e3935bacd90ac1a9810cd6",
+      "signal_hash": "7cc2a6cd7a20089904b38bc6f974f722",
+      "set_hash": "3c1ae4ff4cd09581a5b96cbcd62e349d",
       "signal": [
         "Alerts and promotions",
-        "Ends in: 1 days, 18 hours, 26 minutes and 31 seconds",
+        "Ends in: 0 days, 23 hours, 31 minutes and 39 seconds",
         "Black Friday's Biggest Savings End Soon",
         "Caribbean, Mexico, Canada, the Alps and more destinations with up to 50% Off*",
         "The Art of Free Time",
@@ -119,9 +119,9 @@
         "Some resorts offer skiing, trapeze lessons, or scuba diving (additional cost).",
         "Kids’ Clubs: Supervised activities for ages 4 months to 17 years."
       ],
-      "line_hashes": "72e0403c 63647adb 282e4d70 7cfce433 ec53ad30 0a560b71 00c8d063 251d75e0 1c84bf2e 0a065336 b8f50cbe 495beed4 2f4979b0 cbb0e8b7 cd5cf8fe 92c89e5b a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
+      "line_hashes": "72e0403c a2a94dcf 282e4d70 7cfce433 ec53ad30 0a560b71 00c8d063 251d75e0 1c84bf2e 0a065336 b8f50cbe 495beed4 2f4979b0 cbb0e8b7 cd5cf8fe 92c89e5b a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
       "first_seen_at": "2026-10-29T18:59:50.517Z",
-      "changed_at": "2026-11-29T10:37:42.598Z"
+      "changed_at": "2026-11-30T01:59:57.228Z"
     },
     "seaworld-orlando-tickets": {
       "url": "https://seaworld.com/orlando/tickets/",
@@ -347,11 +347,11 @@
       "source_sig": "596bb8bea1a76d98",
       "status": "ok",
       "headline": "Special Offers",
-      "signal_hash": "54b28d48e9aea4c925559b94fe8e5a8f",
-      "set_hash": "e44c494d754adbbc14a54425d6ce7091",
+      "signal_hash": "c1417b68f7b80bcd8b71de269ec464bd",
+      "set_hash": "794ab2a9c129d0af18639a728c1cd50b",
       "signal": [
         "Black Friday Deal: Buy a Day, Get the Year Free",
-        "Get a 2027 Silver Pass for the price of a 2027 Good Any Day Ticket. Ends 11/27. Plus, a FREE Bring-A-Friend ticket with new passes, renewals and memberships.",
+        "Get a 2027 Silver Pass for the price of a 2027 Good Any Day Ticket. Ends 11/30. Plus, a FREE Bring-A-Friend ticket with new passes, renewals and memberships.",
         "Black Friday Deal",
         "Free General Parking*",
         "Buy during the Black Friday Deal and get a FREE Bring-A-Friend ticket. Use by 1/4/27.",
@@ -364,9 +364,9 @@
         "Promo Code",
         "Enter Promo Code"
       ],
-      "line_hashes": "9d946690 f6fe3a67 c97fe8eb d0f4fbc9 9e640c0d a557871d edc9f1ad 8d8ffec7 8f0b7162 b4b1a22b b3c57586 1a77f051 b1aa8bc3",
+      "line_hashes": "9d946690 73235d9a c97fe8eb d0f4fbc9 9e640c0d a557871d edc9f1ad 8d8ffec7 8f0b7162 b4b1a22b b3c57586 1a77f051 b1aa8bc3",
       "first_seen_at": "2026-11-06T17:33:40.676Z",
-      "changed_at": "2026-11-28T13:13:37.891Z"
+      "changed_at": "2026-11-30T02:00:04.808Z"
     },
     "six-flags-great-america-silver-pass": {
       "url": "https://www.sixflags.com/greatamerica/special-offers",
