@@ -517,7 +517,10 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
   // A hand-kept family sum (cost_cue) wins over sprint ticket prices, which may be early-season (integrity P2 Jay Peak).
   const facts = allFacts.filter((f) => !covered.includes(f.field) && !(hand && (r.cost_cue || r.tickets) && ["adult_day_ticket", "child_day_ticket"].includes(f.field)));
   const kidRows = [...handRows, kidsFacts(facts)].filter(Boolean).join("\n          ");
-  const kidTable = kidsTable([...(r.plan ?? []).map((p) => ({ label: p.label, text: p.text })), ...kidItems(facts)]);
+  // The hand-kept price list feeds the table too (owner 11-30: Breckenridge childcare showed "Not listed").
+  const priceTopic = (l) => (/care|nursery|club\b(?!.*lesson)/i.test(l) ? "Childcare" : /lesson|school|rippers|cubs|adventures|camp|program/i.test(l) ? "Lessons" : /tub/i.test(l) ? "Tubing" : /rental/i.test(l) ? "Rentals" : /ticket/i.test(l) ? "Kids' tickets" : null);
+  const priceItems = fresh ? (r.prices ?? []).filter((p) => priceTopic(p.label) && !/^Family of 4|^Same family/.test(p.label)).map((p) => ({ label: priceTopic(p.label), text: `${p.label}: ${p.value}` })) : [];
+  const kidTable = kidsTable([...(r.plan ?? []).map((p) => ({ label: p.label, text: p.text })), ...priceItems, ...kidItems(facts)]);
   // When the cost card already lists the hand prices (no ticket total, no cost cue), they aren't repeated below.
   const pricesInCard = rec && !r.cost_cue && !r.tickets && !ticketPrices(allFacts).any && (r.prices ?? []).length <= 2;
   const prices = !(r.prices ?? []).length || pricesInCard ? "" : fresh

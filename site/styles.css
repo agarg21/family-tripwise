@@ -3755,3 +3755,4 @@ details.detail-card.hotel-card:not([open]) { row-gap: 0; }
 @media (max-width: 380px) { .ski-tiles { grid-template-columns: 1fr; } }
 .ski-photo-credit { font-size: var(--t-xs, var(--t-sm)); line-height: 1.3; color: var(--c-ink-muted); }
 .ski-page .hero-photo img { max-height: 220px; object-fit: cover; }
+.ski-kids-table th, .ski-kids-table td { text-align: left; }

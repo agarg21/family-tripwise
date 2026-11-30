@@ -212,13 +212,13 @@ export function kidsTable(items) {
     if (!a && !p) continue;
     const row = byTopic.get(it.label) ?? { ages: [], prices: [] };
     if (a) row.ages.push(a);
-    if (p) row.prices.push(p);
+    if (p) row.prices.push(it.text);
     byTopic.set(it.label, row);
   }
   if (!byTopic.size) return "";
   const cell = (xs, none) => e([...new Set(xs)].slice(0, 2).join("; ") || none);
   return `<div class="holiday-table-wrap"><table class="holiday-table ski-kids-table"><thead><tr><th scope="col">What</th><th scope="col">Ages</th><th scope="col">Prices listed</th></tr></thead><tbody>
-${[...byTopic].map(([label, r]) => `            <tr><th scope="row">${e(label)}</th><td>${cell(r.ages, "–")}</td><td>${cell(r.prices, "Not listed")}</td></tr>`).join("\n")}
+${[...byTopic].map(([label, r]) => `            <tr><th scope="row">${e(label)}</th><td>${cell(r.ages, "–")}</td><td>${e(pricesIn(r.prices.join(" ")) || "Not listed")}</td></tr>`).join("\n")}
           </tbody></table></div>`;
 }
 export function dealFacts(facts) { return rows(facts, DEAL_ROWS); }
