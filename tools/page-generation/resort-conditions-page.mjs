@@ -255,10 +255,11 @@ function siteSnow(r, today) {
   const live = r.live;
   if (!live?.read_et || ageDays(live.read_et.date, today) > 1 || ageDays(live.read_et.date, today) < 0) return "";
   const inch = (x) => `${x} in.`;
-  // One compact line (design review 11-30): "0 in. new (24 h) · 2 in. (48 h) · base 12–36 in. · Jay Peak, 1:41pm ET Nov 30".
-  const parts = [typeof live.new_24 === "number" ? `${inch(live.new_24)} new (24 h)` : "", typeof live.new_48 === "number" ? `${inch(live.new_48)} (48 h)` : "", Array.isArray(live.base) ? `base ${live.base.join("–")} in.` : ""].filter(Boolean);
+  // One compact line, plainly past amounts with our read time (design + integrity reviews 11-30):
+  // "0 in. past 24 h · 2 in. past 48 h · base 12–36 in. (we read it 1:41pm ET Nov 30)".
+  const parts = [typeof live.new_24 === "number" ? `${inch(live.new_24)} past 24 h` : "", typeof live.new_48 === "number" ? `${inch(live.new_48)} past 48 h` : "", Array.isArray(live.base) ? `base ${live.base.join("–")} in.` : ""].filter(Boolean);
   if (!parts.length) return "";
-  return `${parts.join(" · ")} · ${r.name}, ${localTime(live.read_at, r)} ${zoneLabel(r)} ${short(live.read_et.date)}`;
+  return `${parts.join(" · ")} (we read it ${localTime(live.read_at, r)} ${zoneLabel(r)} ${short(live.read_et.date)})`;
 }
 
 function resortStatus(r, today) {
@@ -320,8 +321,8 @@ function readCard(r, read, today, fc = "") {
   const howTo = (camNote) => `<details class="review-more ski-how"><summary>How we read this</summary>
           <ul>${camNote ? `<li>${camNote}</li>` : ""}<li>The snow forecast is the National Weather Service's for the resort's map point: new snow, not snow already on the ground; the base and summit can differ.</li><li>"Is it open?" comes from ${poss(r.name)} own site, with the time we checked; our cam read never says whether terrain is open.</li></ul></details>`;
   const wrap = (camTile, camNote, extra = "") => `<section id="ski-answer" class="container answer-box cam-read" aria-label="${e(r.name)} today">
-        <div class="ski-tiles">${openTile}${fc ? (snowNow ? fc.replace(/<\/div>\s*$/, `<p class="ski-tile-meta"><strong>Resort reports:</strong> ${e(snowNow)}</p></div>
-        `) : fc) : tile("New snow coming?", "Forecast not loaded", `${snowNow ? `<strong>Resort reports:</strong> ${e(snowNow)}. ` : ""}The NWS forecast shows here with JavaScript on${r.status_label ? `; see <a href="${e(r.status_page)}">${e(r.status_label)}</a>` : `; see ${poss(r.name)} <a href="${e(r.status_page)}">snow report</a>`}.`)}${camTile}${kidTile}</div>
+        <div class="ski-tiles">${openTile}${fc ? (snowNow ? fc.replace(/<\/div>\s*$/, `<p class="ski-tile-meta"><strong>${e(poss(r.name))} own report:</strong> ${e(snowNow)}</p></div>
+        `) : fc) : tile("New snow coming?", "Forecast not loaded", `${snowNow ? `<strong>${e(poss(r.name))} own report:</strong> ${e(snowNow)}.<br>` : ""}The NWS forecast shows here with JavaScript on${r.status_label ? `; see <a href="${e(r.status_page)}">${e(r.status_label)}</a>` : `; see ${poss(r.name)} <a href="${e(r.status_page)}">snow report</a>`}.`)}${camTile}${kidTile}</div>
         ${preOpen ? `<p class="holiday-note">${e(r.name)} isn't open yet, so white on its cams may be early or man-made snow rather than fresh snowfall; early cover is often thin and on only some trails.</p>
         ` : ""}${extra}${howTo(camNote)}
         <p>${camLink}</p>

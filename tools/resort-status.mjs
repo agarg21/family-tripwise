@@ -66,7 +66,9 @@ export function parseSnow(lines) {
   // Vail Resorts pages carry per-lift and per-trail "Status" keys in their scripts: no single site status there.
   if ((lines ?? []).some((l) => /^script (IsOpen|TrailType|Status|IsSeasonOpen):/.test(l))) got.site_status = [];
   // A bare script "status" key counts only when the page's own text says the same word (integrity P3 11-30).
-  if (got.site_status.length && !(lines ?? []).some((l) => !l.startsWith("script ") && new RegExp(String.raw`\b${got.site_status[0]}\b`, "i").test(l))) got.site_status = [];
+  // ...and only with a site-level line: a lone "Closed" line or "not be able to open" (integrity P3 11-30;
+  // "Uphill travel is closed" doesn't count).
+  if (got.site_status.length && !(lines ?? []).some((l) => !l.startsWith("script ") && (l.trim().toLowerCase() === got.site_status[0] || (got.site_status[0] === "closed" && /not be able to open/i.test(l))))) got.site_status = [];
   const out = {};
   // More than 24" in a day is implausible unless the 48-hour figure backs it.
   if (got.new_24.some((x) => x > 24) && !got.new_48.some((x) => x >= Math.max(...got.new_24))) got.new_24 = [];

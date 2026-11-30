@@ -90,6 +90,7 @@ test("D63 parseSnow: labelled new snow, base and the site's own closed word; con
   assert.deepEqual(parseSnow(['24HR | 30"']), {}, "30 in. in a day with no 48-hour figure behind it");
   assert.deepEqual(parseSnow(["script status: closed", "script seasonSnowfallTotal: 4", "Closed"]), { site_status: "closed" });
   assert.deepEqual(parseSnow(["script status: closed"]), {}, "the page's own text must say closed too");
+  assert.deepEqual(parseSnow(["script status: closed", "Uphill travel is closed"]), {}, "a lift or trail line is not the site");
   assert.deepEqual(parseSnow(['Base | 12"', "Base Depth | 6"]), {}, "a unitless conflicting base still conflicts");
   assert.deepEqual(parseSnow(['24h Snowfall | 0 "']), { new_24: 0 });
   assert.deepEqual(parseSnow(["script status: closed", "script IsOpen: true"]), {}, "Vail Resorts per-lift status is not the site's status");
