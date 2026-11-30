@@ -297,13 +297,13 @@ function readCard(r, read, today, fc = "") {
   const openTile = st
     ? tile("Is it open?", st.chip ? `<span class="cam-read-chip deal-verdict-${e(st.variant)}">${e(st.chip)}</span>` : "See its report", statusText)
     // No dated count yet (owner 11-30: "what does check live mean?"): say so plainly and link the resort's page.
-    : tile("Is it open today?", "Lift count not read yet", r.status_label ? `We haven't read a lift count from ${poss(r.name)} site yet. Check <a href="${e(r.status_page)}">${e(r.status_label)}</a> for open lifts.` : `We haven't read a lift count from ${poss(r.name)} site yet. Check its <a href="${e(r.status_page)}">snow report</a> for open lifts.`);
+    : tile("Is it open today?", r.live?.read_at ? "No recent lift count" : "Lift count not read yet", `${r.live?.read_at ? `We haven't had a lift count from ${poss(r.name)} site in the last 7 days.` : `We haven't read a lift count from ${poss(r.name)} site yet.`} ${r.status_label ? `Check <a href="${e(r.status_page)}">${e(r.status_label)}</a> for open lifts.` : `Check its <a href="${e(r.status_page)}">snow report</a> for open lifts.`}`);
   const kt = r.kid_tile;
   const kidTile = kt ? tile("Kid ticket", e(kt.big), `${e(kt.sub)}${kt.href ? ` <a href="${e(kt.href)}">Ticket page</a>.` : ""}`) : "";
   const howTo = (camNote) => `<details class="review-more ski-how"><summary>How we read this</summary>
           <ul>${camNote ? `<li>${camNote}</li>` : ""}<li>The snow forecast is the National Weather Service's for the resort's map point: new snow, not snow already on the ground; the base and summit can differ.</li><li>"Is it open?" comes from ${poss(r.name)} own site, with the time we checked; our cam read never says whether terrain is open.</li></ul></details>`;
   const wrap = (camTile, camNote, extra = "") => `<section id="ski-answer" class="container answer-box cam-read" aria-label="${e(r.name)} today">
-        <div class="ski-tiles">${openTile}${fc || tile("New snow coming?", "Check live", `The NWS forecast shows here with JavaScript on${r.status_label ? `; see <a href="${e(r.status_page)}">${e(r.status_label)}</a>` : `; see ${poss(r.name)} <a href="${e(r.status_page)}">snow report</a>`}.`)}${camTile}${kidTile}</div>
+        <div class="ski-tiles">${openTile}${fc || tile("New snow coming?", "Forecast not loaded", `The NWS forecast shows here with JavaScript on${r.status_label ? `; see <a href="${e(r.status_page)}">${e(r.status_label)}</a>` : `; see ${poss(r.name)} <a href="${e(r.status_page)}">snow report</a>`}.`)}${camTile}${kidTile}</div>
         ${preOpen ? `<p class="holiday-note">${e(r.name)} isn't open yet, so white on its cams may be early or man-made snow rather than fresh snowfall; early cover is often thin and on only some trails.</p>
         ` : ""}${extra}${howTo(camNote)}
         <p>${camLink}</p>
@@ -444,6 +444,8 @@ function researchRecord(rec) {
     // Only a date still ahead when read: a past date says nothing about today. "Target"/"tentative" stays a target.
     ...(/^\d{4}-\d{2}-\d{2}$/.test(rec.opening?.date ?? "") && rec.opening.date > rec.observed_on && rec.opening.quote && rec.opening.url ? { opening: { date: rec.opening.date, when: `${openWhen(rec.opening.date)}${/target|tentativ/i.test(rec.opening.quote) ? " (a target date)" : ""}`, text: `${/target|tentativ/i.test(rec.opening.quote) ? "Target opening day" : "Opening day"}: ${openWhen(rec.opening.date)}.`, source: "site", read: rec.observed_on, ...(/target|tentativ/i.test(rec.opening.quote) ? { target: true } : {}) } } : {}),
     ...(rec.tz ? { tz: rec.tz, tz_label: rec.tz_label } : {}),
+    // A derived lift status page is named as one, not as a snow report (integrity review 11-30).
+    ...(/(terrain-and-lift|lift-and-terrain)-status\.aspx/.test(statusPageFor(rec) ?? "") ? { status_label: `${rec.name}'s lift and terrain status page` } : {}),
   };
 }
 function validateResearchOnly(r) {

@@ -181,7 +181,7 @@ test("feed wiring: feed keys and cam names map to our resorts (hunter-mountain r
   assert.doesNotMatch(visible(drawnRead("hunter-mountain", data, "2026-11-22", f, now).card), /lifts? open on/, "no lift-count chip without a status-page count");
   assert.match(visible(drawnRead("windham", data, "2026-11-25", { resorts: {} }, new Date("2026-11-25T15:30:00Z")).card), /No lifts open when we checked Nov\s25[^]*0 of 12 lifts and 0 of 60 trails open/);
   assert.match(visible(drawnRead("hunter-mountain", data, "2026-11-16", { resorts: { hunter: { ...f.resorts.hunter, read_at: "2026-11-16T15:10:00Z" } } }, new Date("2026-11-16T15:30:00Z")).card), /Fair on cams/);
-  assert.match(visible(dh.card), /Lift count not read yet[\s\S]*Check its\s+snow report/, "a status read over 7 days old does not lead");
+  assert.match(visible(dh.card), /No recent lift count[\s\S]*Check its\s+snow report/, "a status read over 7 days old does not lead");
 });
 
 test("page script: committed copy matches the generator, requests only the feed, and re-ages the deploy-time read", async () => {

@@ -265,7 +265,7 @@ export function gatewayLinks(rec) {
 /** The resort's own pages as one-tap buttons (owner 11-29: "easy links to the resort's cam and conditions pages"). */
 export function quickLinks(rec, camPage, statusPage) {
   const l = rec?.links ?? {};
-  const items = [[camPage || l.cams, "Live cams"], [statusPage || l.report, "Snow report"], [l.trail_map, "Trail map"], [l.tickets, "Lift tickets"]].filter(([u]) => u);
+  const items = [[camPage || l.cams, "Live cams"], [statusPage || l.report, /status\.aspx/.test(statusPage || l.report || "") ? "Lift status" : "Snow report"], [l.trail_map, "Trail map"], [l.tickets, "Lift tickets"]].filter(([u]) => u);
   return items.length ? `<nav class="ski-links${items.length % 2 ? " ski-links-odd" : ""}" aria-label="${e(rec.name)} official pages">${items.map(([u, t], i) => `<a class="button secondary" href="${e(u)}">${e(t)}</a>`).join("")}</nav>` : "";
 }
 
