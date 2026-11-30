@@ -419,6 +419,7 @@ ${city.glance(hotels, [
       <section class="container trust-panel" aria-label="Review status">
         <p><strong>Hotel facts checked:</strong> official pages re-read November 14, 2026 (each card says what is older). <strong>Online-review themes sampled:</strong> July 18-21, 2026. ${liveFour ? `<strong>Google family prices seen:</strong> ${sanDiegoSeenLong}.` : "No current family price shown."}</p>
         <p>August checks did not provide consistent family totals, so compare the same room and occupancy plus taxes and parking before booking. <a href="#price-basis">Price basis</a>.</p>
+        <p>Need 2 bedrooms, a full kitchen or connecting rooms? <a href="./san-diego-family-hotel-rooms.html">Compare San Diego hotel rooms by setup</a>.</p>
       </section>
       <section id="hotel-comparison" class="band" data-glance-first>
         <div class="container">

@@ -1,0 +1,665 @@
+{
+ "path": "where-to-stay/san-diego-family-hotel-rooms.html",
+ "page": {
+  "city": "San Diego",
+  "short": "San Diego",
+  "title": "San Diego Family Hotel Rooms: 2 Bedrooms & Kitchens",
+  "description": "{n} San Diego hotels by room type for families: 2-bedroom condos and villas, kitchens, separate bedrooms, connecting rooms, two queens and free breakfast, with sources.",
+  "schema_name": "San Diego family hotel rooms by setup",
+  "eyebrow": "San Diego · family hotel rooms",
+  "h1": "San Diego hotel rooms that fit a family",
+  "lead": "{n} hotels from Coronado to Carlsbad sorted by the room you need: 2 bedrooms, a kitchen, a separate bedroom, connecting rooms, two queens or free breakfast.",
+  "catch": "the 2-bedroom condos with full kitchens are in Carlsbad (North County), a drive from downtown and the zoo. Some hotels add daily parking or resort fees that Google's price may leave out. Ask for the full total.",
+  "hero": {
+   "src": "../images/san-diego-mission-bay.webp",
+   "width": 1280,
+   "height": 982,
+   "alt": "Mission Bay in San Diego from above: blue bay water, sandy islands, the ocean beach beyond and neighborhoods all around.",
+   "caption": "Mission Bay from the air; four hotels on this page sit on the bay. Photo: Alfred Twu via",
+   "source_url": "https://commons.wikimedia.org/wiki/File:21a-san-diego-mission-bay.jpg",
+   "source_label": "Wikimedia Commons",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "license_label": "CC0 (public domain)",
+   "note": "Resized; not a photo of a room."
+  },
+  "related": [
+   [
+    "./san-diego-family-hotels.html",
+    "San Diego family hotels compared"
+   ],
+   [
+    "./san-diego-with-kids.html",
+    "Where to stay in San Diego with kids"
+   ],
+   [
+    "../things-to-do/san-diego-with-kids.html",
+    "Things to do in San Diego with kids"
+   ]
+  ],
+  "price_receipts": [
+   "dataforseo-g18-sd-a-2026-11-21.json",
+   "dataforseo-g18-sd-b-2026-11-21.json",
+   "dataforseo-g18-sd-c-2026-11-21.json",
+   "dataforseo-g18-sd-d-2026-11-21.json",
+   "dataforseo-g18-sd-e-2026-11-21.json",
+   "dataforseo-g18-sd-f-2026-11-21.json",
+   "dataforseo-g18-sd-g-2026-11-21.json",
+   "dataforseo-g18-sd-h-2026-11-21.json",
+   "dataforseo-g18-sd-i-2026-11-21.json",
+   "dataforseo-g18-sd-j-2026-11-21.json",
+   "dataforseo-san-diego-room-setups-prices-a-2026-11-29.json",
+   "dataforseo-san-diego-room-setups-prices-b-2026-11-29.json"
+  ]
+ },
+ "read_on": "2026-11-29",
+ "party": {
+  "adults": 2,
+  "child_ages": [
+   5,
+   8
+  ]
+ },
+ "weekend": {
+  "fri": "2027-01-22",
+  "sat": "2027-01-23",
+  "label": "Fri–Sun, Jan 22–24, 2027"
+ },
+ "setups": {
+  "two-bedroom": {
+   "title": "2-bedroom condos, villas and suites",
+   "short": "2 bedrooms"
+  },
+  "kitchen": {
+   "title": "Kitchen or kitchenette",
+   "short": "Kitchen"
+  },
+  "suite": {
+   "title": "Suites with a separate bedroom",
+   "short": "Separate bedroom"
+  },
+  "connecting": {
+   "title": "Connecting rooms",
+   "short": "Connecting"
+  },
+  "sleeps5": {
+   "title": "Rooms for 5 or more",
+   "short": "Sleeps 5+"
+  },
+  "two-queens": {
+   "title": "Two queen beds",
+   "short": "2 queens"
+  },
+  "breakfast": {
+   "title": "Free breakfast",
+   "short": "Free breakfast"
+  }
+ },
+ "hotels": [
+  {
+   "size": "1,240 sq ft (hotel)",
+   "door": "2 bedrooms (hotel)",
+   "bathrooms": "2 (hotel)",
+   "kitchen": "Full kitchen; villa kitchens list a Wolf cooktop, oven and Sub-Zero refrigerator (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "6-10 (hotel)",
+   "beds": "\"1 King Bed + 2 Queen Beds + 2 Sofa Beds\" (hotel)",
+   "id": "hotel-del-beach-village",
+   "name": "Hotel del Coronado: Beach Village",
+   "area": "Coronado, on the beach at the Hotel del",
+   "price_title": "Beach Village at The Del",
+   "setups": [
+    "two-bedroom",
+    "kitchen",
+    "suite",
+    "sleeps5",
+    "two-queens"
+   ],
+   "room": "Oceanview Villa – 2 Bedroom",
+   "catch": "No current Google price for the villas: Google's Hotel del price is the main hotel's cheapest room. Ask for the full villa total.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's 2-bedroom villa page",
+    "url": "https://www.hoteldel.com/stay/beach-village/2-bedroom-ocean-view-villa-suite/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's Beach Village page",
+    "url": "https://www.hoteldel.com/stay/beach-village/"
+   },
+   "notes": {
+    "two-bedroom": "Oceanview Villa: 2 bedrooms, 2 baths, 1,240 sq ft",
+    "kitchen": "Full kitchens in the villas and cottages",
+    "suite": "1-bedroom villas: 700 sq ft, sleep 2-4",
+    "sleeps5": "2-bedroom villa sleeps 6-10",
+    "two-queens": "Oceanview Villa Room: 2 queens + sofa bed, 535 sq ft"
+   }
+  },
+  {
+   "size": "1,179 sq ft (hotel)",
+   "door": "2 bedrooms (hotel)",
+   "bathrooms": "\"two bathrooms in most units\" (hotel)",
+   "kitchen": "\"a fully equipped kitchen\" with oven, microwave, stove and dishwasher (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "6 (Two Bedroom Condo Suite); 5 (Ocean View 2-bedroom) (hotel)",
+   "beds": "Ocean View 2-bedroom: California king in the main bedroom, \"One Twin and Full Bed in most second bedrooms\", plus a queen sofa sleeper (hotel)",
+   "id": "grand-pacific-palisades",
+   "name": "Grand Pacific Palisades Resort",
+   "area": "Carlsbad, Armada Drive",
+   "price_title": "Grand Pacific Palisades Resort",
+   "setups": [
+    "two-bedroom",
+    "kitchen",
+    "suite",
+    "sleeps5"
+   ],
+   "room": "Two Bedroom Condo Suite",
+   "catch": "The resort says it cannot guarantee the bed setup in its 2-bedrooms. A photo caption says two queens; the room page does not.",
+   "source": {
+    "kind": "official",
+    "label": "Resort's Two Bedroom Condo Suite page",
+    "url": "https://www.grandpacificpalisades.com/guestrooms/two-bedroom-condo-suite/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Resort's Ocean View 2-bedroom page",
+    "url": "https://www.grandpacificpalisades.com/guestrooms/ocean-view-two-bedroom-condo-suite/"
+   },
+   "notes": {
+    "two-bedroom": "2-bedroom condo, 1,179 sq ft, full kitchen",
+    "kitchen": "Full kitchen with oven, stove and dishwasher",
+    "suite": "1-bedroom condo: 729 sq ft, sleeps 4, full kitchen",
+    "sleeps5": "2-bedroom condo sleeps 6 (ocean view: 5)"
+   }
+  },
+  {
+   "size": "1,066 sq ft (hotel)",
+   "door": "2 bedrooms (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "\"Full-Size Kitchen Appliances\" (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "6 (hotel)",
+   "beds": "King in one bedroom, \"a twin bed and full-size bed\" in the second, plus a queen sofa sleeper (hotel)",
+   "id": "carlsbad-seapointe",
+   "name": "Carlsbad Seapointe Resort",
+   "area": "Carlsbad, Surfside Lane",
+   "price_title": "Carlsbad Seapointe Resort",
+   "setups": [
+    "two-bedroom",
+    "kitchen",
+    "suite",
+    "sleeps5"
+   ],
+   "room": "Garden View Two Bedroom Condo Suite",
+   "catch": "\"Room and bedding configurations may vary based on availability at the time of check-in.\" Google showed a Saturday price only.",
+   "source": {
+    "kind": "official",
+    "label": "Resort's Garden View 2-bedroom page",
+    "url": "https://www.carlsbadseapointe.com/guestrooms/garden-view-two-bedroom-condo-suite/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Resort's rooms page",
+    "url": "https://www.carlsbadseapointe.com/guestrooms"
+   },
+   "notes": {
+    "two-bedroom": "Garden View 2-bedroom condo, 1,066 sq ft",
+    "kitchen": "Full-size kitchen appliances",
+    "suite": "1-bedroom condo: 785 sq ft, sleeps 4, full kitchen",
+    "sleeps5": "2-bedroom condo sleeps 6"
+   }
+  },
+  {
+   "size": "Not stated",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "\"Fully equipped kitchens\" (hotel)",
+   "breakfast": "\"Free Full American and Hot Breakfast\" (hotel)",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "\"accommodates up to 6 guests\" (hotel; suite type not stated)",
+   "beds": "\"Each guest suite has a full-size sofa sleeper\"; other beds not listed (hotel)",
+   "id": "residence-inn-carlsbad",
+   "name": "Residence Inn San Diego Carlsbad",
+   "area": "Carlsbad, Faraday Avenue",
+   "price_title": "Residence Inn by Marriott San Diego Carlsbad",
+   "setups": [
+    "two-bedroom",
+    "kitchen",
+    "breakfast",
+    "sleeps5"
+   ],
+   "room": "Two-bedroom suite",
+   "catch": "Beds for each suite type are not listed; ask. Parking is free (hotel). Google showed a Friday price only.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.marriott.com/en-us/hotels/sancb-residence-inn-san-diego-carlsbad/rooms/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's overview page",
+    "url": "https://www.marriott.com/en-us/hotels/sancb-residence-inn-san-diego-carlsbad/overview/"
+   },
+   "notes": {
+    "two-bedroom": "Studio, 1- and 2-bedroom suites",
+    "kitchen": "Fully equipped kitchens",
+    "breakfast": "Free hot breakfast",
+    "sleeps5": "Up to 6 guests (suite type not stated)"
+   }
+  },
+  {
+   "size": "1,406 sq ft (hotel)",
+   "door": "2 bedrooms (hotel)",
+   "bathrooms": "3 full, shower only (hotel)",
+   "kitchen": "Wet bar and mini fridge; \"Microwave can be requested for an additional fee\" (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "\"Cribs available upon request\" (hotel)",
+   "sleeps": "Max 8 (hotel; a pop-up on the same site says up to 6)",
+   "beds": "\"2 King bedrooms, 1 King & 2 Double bedrooms, or double beds in both rooms\", plus a full-size sofa bed and a Murphy bed (hotel)",
+   "id": "loews-coronado-bay",
+   "name": "Loews Coronado Bay Resort",
+   "area": "Coronado, Coronado Bay Road (south of the village)",
+   "price_title": "Loews Coronado Bay Resort",
+   "setups": [
+    "two-bedroom",
+    "sleeps5"
+   ],
+   "room": "Coronado Two Bedroom Suite",
+   "catch": "No kitchen stated. Standard rooms have 2 doubles, not queens, for up to 4. Google showed a Saturday price only.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's 2-bedroom suite page",
+    "url": "https://www.loewshotels.com/coronado-bay-resort/rooms-showcase/coronado-two-bedroom-suite"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.loewshotels.com/coronado-bay-resort/rooms-showcase"
+   },
+   "notes": {
+    "two-bedroom": "2-bedroom suite: 3 bathrooms, 1,406 sq ft",
+    "sleeps5": "2-bedroom suite, max 8"
+   }
+  },
+  {
+   "size": "About 671 sq ft (hotel)",
+   "door": "\"a one-bedroom retreat\" (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "No kitchen stated; the Garden Studio lists a microwave (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "\"Can connect with rooms to create a 2- or 3-bedroom layout\" (hotel)",
+   "crib": "Not stated",
+   "sleeps": "Not stated",
+   "beds": "\"two queen beds\" (hotel)",
+   "id": "mission-bay-resort",
+   "name": "San Diego Mission Bay Resort",
+   "area": "Mission Bay, East Mission Bay Drive",
+   "price_title": "San Diego Mission Bay Resort",
+   "setups": [
+    "suite",
+    "two-queens",
+    "connecting"
+   ],
+   "room": "Shoreline Suite",
+   "catch": "No kitchen stated. Google's price is the cheapest room for 4, likely not the suite.",
+   "source": {
+    "kind": "official",
+    "label": "Resort's suites page",
+    "url": "https://www.missionbayresort.com/resort-suites/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Resort's rooms page",
+    "url": "https://www.missionbayresort.com/resort-rooms/"
+   },
+   "notes": {
+    "suite": "Shoreline Suite: one bedroom, two queens, about 671 sq ft",
+    "two-queens": "Garden Studio: 1 king or 2 queens, about 480 sq ft",
+    "connecting": "Shoreline Suite connects to make 2 or 3 bedrooms"
+   }
+  },
+  {
+   "size": "Not stated",
+   "door": "\"A separate king bedroom\" (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "Wet bar in the Garden Bungalow; \"full kitchen\" stated only for the Presidential Suite North (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "\"Several connecting options\" for Lanai Garden Two Queen rooms (hotel)",
+   "crib": "Pack and plays free (hotel FAQ, read Nov 14)",
+   "sleeps": "Not stated",
+   "beds": "King in \"A separate king bedroom\" plus a \"queen sofa sleeper\" (hotel)",
+   "id": "paradise-point",
+   "name": "Paradise Point Resort & Spa",
+   "area": "Mission Bay, Vacation Road",
+   "price_title": "Paradise Point Resort & Spa",
+   "setups": [
+    "suite",
+    "two-queens",
+    "connecting"
+   ],
+   "room": "Garden Bungalow",
+   "catch": "The bungalow page lists no size or guest limit. Ask how many it sleeps. Google showed a Friday price only.",
+   "source": {
+    "kind": "official",
+    "label": "Resort's accommodations page",
+    "url": "https://www.paradisepoint.com/san-diego-accommodations/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Resort's FAQ page",
+    "url": "https://paradisepoint.com/hotel-frequently-asked-questions/"
+   },
+   "notes": {
+    "suite": "Garden Bungalow: a separate king bedroom + queen sofa sleeper",
+    "two-queens": "Lanai Garden Two Queen rooms",
+    "connecting": "Lanai Garden Two Queen: several connecting options"
+   }
+  },
+  {
+   "size": "675 sq ft (hotel)",
+   "door": "The third queen is in a connecting room (hotel)",
+   "bathrooms": "2 (hotel)",
+   "kitchen": "Refrigerator, microwave and toaster; no stove stated (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Built in: the suite comes with a connecting room (hotel)",
+   "crib": "Not stated",
+   "sleeps": "Not stated",
+   "beds": "\"3 Queen Beds, Plus a Full-Sized Sofa Bed\": two queens and a pull-out sofa in the suite, one queen in the connecting room (hotel)",
+   "id": "bahia",
+   "name": "Bahia Resort Hotel",
+   "area": "Mission Bay",
+   "price_title": "Bahia Resort Hotel",
+   "setups": [
+    "two-queens",
+    "connecting",
+    "kitchen"
+   ],
+   "room": "Bay Family Suite",
+   "catch": "Guest limit not stated; ask. This suite page was read Nov 14, not re-read Nov 29.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's Bay Family Suite page",
+    "url": "https://www.bahiahotel.com/rooms/bay-family-suite"
+   },
+   "notes": {
+    "two-queens": "Bay Family Suite: two queens + sofa, plus a queen next door, 675 sq ft",
+    "connecting": "Bay Family Suite includes a connecting room, 2 bathrooms",
+    "kitchen": "Fridge, microwave and toaster (no stove stated)"
+   }
+  },
+  {
+   "size": "430 sq ft (hotel)",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "Studio: microwave, mini-fridge, coffee maker, cookware on request. Suites: \"kitchenette with a full-size refrigerator and microwave\" (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "\"connecting room options are also available (call for availability)\" (hotel)",
+   "crib": "Not stated",
+   "sleeps": "Not stated",
+   "beds": "\"2 Queens, Plus a Full-Sized Sofa Bed (Based on Availability)\" (hotel)",
+   "id": "catamaran",
+   "name": "Catamaran Resort Hotel and Spa",
+   "area": "Mission Bay, Mission Boulevard",
+   "price_title": "Catamaran Resort Hotel and Spa",
+   "setups": [
+    "kitchen",
+    "two-queens",
+    "connecting"
+   ],
+   "room": "Studio",
+   "catch": "No stovetop stated, and the sofa bed is \"based on availability\": ask for it in writing. Google showed a Friday price only.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's Studio page",
+    "url": "https://www.catamaranresort.com/rooms/studio"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.catamaranresort.com/rooms/rooms-overview"
+   },
+   "notes": {
+    "kitchen": "Studio: microwave, mini-fridge, cookware on request",
+    "two-queens": "Studio: 2 queens + full sofa bed, 430 sq ft",
+    "connecting": "Studios connect (call for availability)"
+   }
+  },
+  {
+   "size": "Not stated",
+   "door": "No bedroom stated: NINJAGO, LEGO Friends and Adventure rooms have \"a separate children's sleeping area\" (resort)",
+   "bathrooms": "Not stated",
+   "kitchen": "Not stated",
+   "breakfast": "\"hot breakfast buffet\" (resort, read Nov 14)",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "Rooms up to 5; NINJAGO, LEGO Friends and Adventure suites up to 7 (resort)",
+   "beds": "Not stated",
+   "id": "legoland-hotels",
+   "name": "LEGOLAND California Hotel and Castle Hotel",
+   "area": "Carlsbad, at LEGOLAND California",
+   "price_title": "LEGOLAND® Hotel California",
+   "setups": [
+    "sleeps5",
+    "breakfast"
+   ],
+   "room": "Themed rooms (NINJAGO, LEGO Friends, Adventure, DUPLO, Pirate)",
+   "catch": "Bed types are not listed in the text we read; ask before booking. No current Google price for 4 at the LEGOLAND Hotel.",
+   "source": {
+    "kind": "official",
+    "label": "LEGOLAND Hotel room types page",
+    "url": "https://www.legoland.com/california/places-to-stay/legoland-hotel/room-types/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Castle Hotel room types page",
+    "url": "https://www.legoland.com/california/places-to-stay/legoland-castle-hotel/room-types/"
+   },
+   "notes": {
+    "sleeps5": "Rooms sleep up to 5, some suites up to 7",
+    "breakfast": "Hot breakfast buffet"
+   }
+  },
+  {
+   "size": "Not stated",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "\"In-Room Kitchen\" (hotel)",
+   "breakfast": "\"Free hot breakfast\" (hotel)",
+   "connecting": "\"Connecting Rooms\" (hotel)",
+   "crib": "\"Cribs\" (hotel)",
+   "sleeps": "Not stated",
+   "beds": "Not stated",
+   "id": "homewood-mission-valley",
+   "name": "Homewood Suites San Diego Mission Valley/Zoo",
+   "area": "Mission Valley, Camino Del Rio South",
+   "price_title": "Homewood Suites by Hilton San Diego Mission Valley/Zoo",
+   "setups": [
+    "kitchen",
+    "breakfast",
+    "connecting"
+   ],
+   "room": "Suite (types not listed in the text we read)",
+   "catch": "Self-parking is \"$27.00 per day\" (hotel). Beds appear only in photo captions; ask.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.hilton.com/en/hotels/sanmzhw-homewood-suites-san-diego-mission-valley-zoo/rooms/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's home page",
+    "url": "https://www.hilton.com/en/hotels/sanmzhw-homewood-suites-san-diego-mission-valley-zoo/"
+   },
+   "notes": {
+    "kitchen": "In-room kitchen",
+    "breakfast": "Free hot breakfast",
+    "connecting": "Connecting rooms listed"
+   }
+  },
+  {
+   "size": "Not stated",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "\"full in-suite kitchens\" (hotel, read Nov 14)",
+   "breakfast": "\"Free hot breakfast\" (hotel)",
+   "connecting": "Connecting rooms (hotel, read Nov 14)",
+   "crib": "Cribs (hotel, read Nov 14)",
+   "sleeps": "Not stated",
+   "beds": "Not stated",
+   "id": "homewood-bayside",
+   "name": "Homewood Suites San Diego Downtown/Bayside",
+   "area": "Downtown, Bayside",
+   "price_title": "Homewood Suites by Hilton San Diego Downtown/Bayside",
+   "setups": [
+    "kitchen",
+    "breakfast",
+    "connecting"
+   ],
+   "room": "Suite (types not listed in the text we read)",
+   "catch": "Room types and beds are not listed in the text we read; ask.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.hilton.com/en/hotels/sanhahw-homewood-suites-san-diego-downtown-bayside/rooms/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's info page",
+    "url": "https://www.hilton.com/en/hotels/sanhahw-homewood-suites-san-diego-downtown-bayside/hotel-info/"
+   },
+   "notes": {
+    "kitchen": "Full in-suite kitchens",
+    "breakfast": "Free hot breakfast",
+    "connecting": "Connecting rooms"
+   }
+  },
+  {
+   "size": "Not stated",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "Not stated",
+   "breakfast": "\"Free made-to-order breakfast\" and an evening reception (hotel)",
+   "connecting": "\"Confirmed Connecting rooms: Available\" (hotel)",
+   "crib": "\"Cribs: Available\" (hotel)",
+   "sleeps": "Not stated",
+   "beds": "Not stated",
+   "id": "embassy-suites-bay",
+   "name": "Embassy Suites San Diego Bay Downtown",
+   "area": "Downtown, Pacific Highway",
+   "price_title": "Embassy Suites by Hilton San Diego Bay Downtown",
+   "setups": [
+    "breakfast",
+    "connecting"
+   ],
+   "room": "Suite (layout not listed in the text we read)",
+   "catch": "Valet parking is \"$70.00\" (unit not stated). The page does not describe the suite; ask whether the bedroom has a door.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.hilton.com/en/hotels/sandnes-embassy-suites-san-diego-bay-downtown/rooms/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's info page",
+    "url": "https://www.hilton.com/en/hotels/sandnes-embassy-suites-san-diego-bay-downtown/hotel-info/"
+   },
+   "notes": {
+    "breakfast": "Free made-to-order breakfast",
+    "connecting": "Confirmed connecting rooms available"
+   }
+  },
+  {
+   "size": "Not stated",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "\"All La Jolla suites include full kitchens\" (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "Not stated",
+   "beds": "Not stated",
+   "id": "residence-inn-la-jolla",
+   "name": "Residence Inn San Diego La Jolla",
+   "area": "La Jolla, Gilman Drive",
+   "price_title": "Residence Inn by Marriott San Diego La Jolla",
+   "setups": [
+    "kitchen"
+   ],
+   "room": "Family Suite (layout not listed in the text we read)",
+   "catch": "The rooms page names Family Suites, with a note about stairs, but no layout; ask about beds and stairs.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.marriott.com/en-us/hotels/lajca-residence-inn-san-diego-la-jolla/rooms/"
+   },
+   "notes": {
+    "kitchen": "Full kitchens in all suites"
+   }
+  },
+  {
+   "size": "Not stated",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "\"fully equipped kitchens with full sized appliances\" (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "sleeps": "Not stated",
+   "beds": "A pullout sofa for extra guests; other beds not listed (hotel)",
+   "id": "residence-inn-gaslamp",
+   "name": "Residence Inn San Diego Downtown/Gaslamp Quarter",
+   "area": "Downtown, Gaslamp Quarter",
+   "price_title": "Residence Inn by Marriott San Diego Downtown/Gaslamp Quarter",
+   "setups": [
+    "kitchen"
+   ],
+   "room": "Suite (types not listed in the text we read)",
+   "catch": "Breakfast is not stated on the rooms page; ask. No current Google price for 4.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.marriott.com/en-us/hotels/sanrg-residence-inn-san-diego-downtown-gaslamp-quarter/rooms/"
+   },
+   "notes": {
+    "kitchen": "Full kitchens with full-size appliances"
+   }
+  }
+ ],
+ "sections": {
+  "two-bedroom": {
+   "intro": "Two bedrooms let kids sleep early while parents stay up. In San Diego most are condo-style units in Carlsbad, plus villas and suites in Coronado.",
+   "check": "Count the beds, not just the bedrooms: several second bedrooms have a twin and a full, not two queens. Ask how many bathrooms."
+  },
+  "kitchen": {
+   "intro": "A kitchen saves on breakfasts and snacks for a family of 4, and helps with early dinners after the beach or the zoo.",
+   "check": "\"Kitchenette\" can mean just a fridge and microwave. Look for a stovetop if you plan to cook."
+  },
+  "suite": {
+   "intro": "A separate bedroom lets kids nap or sleep while parents stay up. Some \"suites\" are one big room.",
+   "check": "Ask whether there is a real door. A partition or curtain blocks less light and noise."
+  },
+  "connecting": {
+   "intro": "Two connecting rooms give each pair its own bathroom and a door between them.",
+   "check": "Most hotels can't promise a connection until check-in. Ask for \"confirmed connecting\" and get it in writing."
+  },
+  "sleeps5": {
+   "intro": "These list 5 or more guests, usually counting a sofa bed.",
+   "check": "Book for everyone, kids included, and ask whether the sofa bed is counted."
+  },
+  "two-queens": {
+   "intro": "Two queens fit two parents and two kids in one room or one bedroom.",
+   "check": "Look for the word \"queen\" on the booking page; a double is narrower."
+  },
+  "breakfast": {
+   "intro": "Free breakfast can save a family of 4 a real amount each morning.",
+   "check": "Check it is included in your rate and what time it opens."
+  }
+ }
+}

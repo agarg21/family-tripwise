@@ -33,6 +33,7 @@ export const destinations = [
       ["things-to-do/san-diego-with-teens.html", "San Diego with teens"],
       ["where-to-stay/san-diego-with-kids.html", "Where to stay (areas)"],
       ["where-to-stay/san-diego-family-hotels.html", "Family hotels"],
+      ["where-to-stay/san-diego-family-hotel-rooms.html", "Hotel rooms by setup"],
       ["family-itinerary/san-diego-with-kids.html", "Family itinerary"]
     ]
   },

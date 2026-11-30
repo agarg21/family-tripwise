@@ -334,7 +334,7 @@
       "lastmod": "2026-11-29"
     },
     "where-to-stay/san-diego-family-hotels.html": {
-      "sha256": "0014208c51befea5d7df18e3382e24a547503aea467f4f70d5894ce2263a81ba",
+      "sha256": "ff430005bc3a6d9cb3876448fc3fe3670104e9d9e62e8c6f75f7fb86e199295f",
       "lastmod": "2026-11-29"
     },
     "where-to-stay/las-vegas-family-hotels.html": {
@@ -363,6 +363,10 @@
     },
     "where-to-stay/las-vegas-family-hotel-rooms.html": {
       "sha256": "7c917dedbdff0dc7fab293fdf287dde2b0f89bd2e9cbf5b497478656ddb8bf2e",
+      "lastmod": "2026-11-29"
+    },
+    "where-to-stay/san-diego-family-hotel-rooms.html": {
+      "sha256": "8f190e30385d98d0e9c54339cb1a150f7d4a5a21be70949c2358a7fc1d8398b8",
       "lastmod": "2026-11-29"
     },
     "where-to-stay/san-antonio-family-hotels.html": {
