@@ -198,6 +198,42 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-e2e7af2afc",
+      "city": "San Diego",
+      "title": "'Something special for everyone': What to expect for December Nights 2026",
+      "links": [
+        {
+          "outlet": "FOX 5 San Diego (local news)",
+          "url": "https://fox5sandiego.com/news/local-news/san-diego/city-hosts-annual-winter-celebration/",
+          "published": "2026-11-30T02:02Z"
+        }
+      ],
+      "first_seen": "2026-11-30T02:04Z",
+      "signals": {
+        "fit": [
+          "city:San Diego",
+          "topic:festival,holiday"
+        ],
+        "novelty": [
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:friday",
+          "place:balboa park",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "festival",
+        "holiday",
+        "2026"
+      ],
+      "score": 9,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
