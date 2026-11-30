@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-11-30 transactions=2
-run: {id: 2026-11-30T07:05Z, started_at: 2026-11-30T07:05Z}
+today: 2026-11-30 transactions=3
+run: none
 last_public_release: 4c331b91 Merge ski-tiles (owner session; release.json 11-30 06:0xZ)
 active: none
 
@@ -27,5 +27,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 4 in 11-12 snapshot | ≥7 |
 
 ## Last run
-- 11-30 06:04Z Muse 11-30 answered: #5 LEGOLAND rows verified gone live (open now (7), earliest Six Flags Nov 30; fixed 228bdfc0); D65 priced cards on 8/85 resorts (Jay Peak spot-check); Vail DR1 answered by snowcam. Ops trim: OWNER 6,131->6,004, QUEUE 12,022->11,834 (G20 SHAs to ops/runs). No public change.
-- Prior 05:04Z: Atlantis ended-page held for O54; 228bdfc0 LEGOLAND BF tests date-aware.
+- 11-30 07:05Z G16 calendar row 8 (capture by Nov 30): Boston/Chicago/Orlando/SA Hanukkah re-searched; no 2026 organizer pages (Kissimmee, Choose Chicago 2025; Pearl fetch not granted), no cards; last re-search Dec 3. No public change.
+- Prior 06:04Z: Muse 11-30 answered; ops trim.
