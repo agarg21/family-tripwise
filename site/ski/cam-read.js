@@ -81,8 +81,12 @@
     : n24 < 0.05 ? `No new snow in the next 24 hours${wet ? ` (${aPct(Math.round(pc))} chance of precipitation, likely rain or a mix)` : ""}; ${amt(n72)} over the next 3 days`
       : `${amt(n24).replace(/^./, (c) => c.toUpperCase())} in the next 24 hours, ${amt(n72)} over the next 3 days`;
   const day = localDay(f.fetched_at, r) === localDay(now.toISOString(), r) ? "" : ` ${short(localDay(f.fetched_at, r))}`;
-  return `<p class="cam-read-label">Snow forecast · National Weather Service</p>
-        <p class="cam-forecast"><strong>${e(what)}.</strong> <a href="${e(f.source_url)}">NWS forecast</a> for ${poss(r.name)} map point, updated ${e(localTime(f.fetched_at, r))} ${zoneLabel(r)}${e(day)}. A forecast of new snow, not snow already on the ground; the base and summit can differ.</p>
+  // Answer tile (owner 11-30): a short answer, then the forecast sentence and its source; the "forecast, not snow
+  // on the ground" caveat sits in the card's "How we read this" list.
+  const big = n72 < 0.05 ? "None in the next 3 days" : n24 < 0.05 ? `${amt(n72).replace(/^./, (c) => c.toUpperCase())} in 3 days` : `${amt(n24).replace(/^./, (c) => c.toUpperCase())} in 24 hours`;
+  return `<div class="ski-tile"><p class="cam-read-label">New snow coming?</p>
+          <p class="ski-tile-big">${e(big)}</p>
+          <p class="ski-tile-meta">${e(what)}. <a href="${e(f.source_url)}">NWS forecast</a> for ${poss(r.name)} map point, updated ${e(localTime(f.fetched_at, r))} ${zoneLabel(r)}${e(day)}.</p></div>
         `;
 }
   function liveStatus(r, today) {
@@ -147,65 +151,60 @@
   return { chip, variant: n === 0 || (typeof n !== "number" && r.status_not_open) ? "skip" : "neutral", text: chip ? `${e(r.status_note)}.` : `${e(r.status_note)} (checked\u00a0${nb(read)}).` };
 }
   function readCard(r, read, today, fc = "") {
+  // Answer tiles (owner 11-30): Is it open? · New snow coming? · On the cams · Kid ticket, each a short answer
+  // with a small source/time line; the long explanations sit in one "How we read this" dropdown.
   const camLink = `<a class="button primary" href="${e(r.cam_page)}">Watch ${poss(r.name)} own cams</a>`;
   const st = resortStatus(r, today);
   // Before opening day, cams often show snow-gun snow while our grade says thin and the forecast says none (owner 11-29).
   const preOpen = (r.status_not_open === true || (r.opening?.date && today < r.opening.date)) && !/^[1-9]\d*( of \d+)? lifts? open/.test(st?.chip ?? "");
-  fc = `${preOpen ? `<p class="holiday-note">${e(r.name)} isn't open yet, so white on its cams may be early or man-made snow rather than fresh snowfall; early cover is often thin and on only some trails.</p>
-        ` : ""}${fc}`;
-  // The status line always reaches the resort's live lift report (persona P2, repeat): link the page the note
-  // already names, or add one short link when it names none.
   const named = /(lift and terrain status page|terrain and lift status page|status page|mountain report|trail report|conditions page|snow report)/i;
   const statusText = !st ? "" : r.status_label
     ? `${st.text} Updates: <a href="${e(r.status_page)}">${e(r.status_label)}</a>.`
     : named.test(st.text)
       ? st.text.replace(named, (m) => `<a href="${e(r.status_page)}">${m}</a>`)
       : `${st.text} Live lifts: ${poss(r.name)} <a href="${e(r.status_page)}">snow report</a>.`;
+  const tile = (q, big, meta) => `<div class="ski-tile"><p class="cam-read-label">${q}</p>
+          <p class="ski-tile-big">${big}</p>
+          <p class="ski-tile-meta">${meta}</p></div>`;
   // The resort's own dated status leads, so a good cam read never reads as "open today".
-  const statusBlock = st
-    ? `<p class="cam-read-label">Is it open? From ${poss(r.name)} own site</p>
-        <p class="cam-read-status">${st.chip ? `<span class="cam-read-chip deal-verdict-${e(st.variant)}">${e(st.chip)}</span>` : ""}${statusText}</p>`
-    : `<p class="cam-read-label">Is it open today?</p>
-        <p class="cam-read-status">${r.status_label ? `For updates, check <a href="${e(r.status_page)}">${e(r.status_label)}</a>.` : `For open lifts, check ${poss(r.name)} <a href="${e(r.status_page)}">snow report</a>.`}</p>`;
-  if (read.state === "none") {
-    return `<section id="ski-answer" class="container answer-box cam-read" aria-label="${e(r.name)} today">
-        ${statusBlock}
-        <p class="cam-read-label">What our webcam check shows</p>
-        <p class="cam-read-status">${read.js ? "" : r.history_below || read.had ? "No recent cam read from us. " : "No cam read from us yet. "}${e(read.reason)}${r.history_below ? ` Our last clear reads, <a href="#cam-history">day by day, are below</a>.` : ""}</p>
-        ${fc}<p>${camLink}</p>
+  const openTile = st
+    ? tile("Is it open?", st.chip ? `<span class="cam-read-chip deal-verdict-${e(st.variant)}">${e(st.chip)}</span>` : "See its report", statusText)
+    : tile("Is it open today?", "Check live", r.status_label ? `For updates, check <a href="${e(r.status_page)}">${e(r.status_label)}</a>.` : `For open lifts, check ${poss(r.name)} <a href="${e(r.status_page)}">snow report</a>.`);
+  const kt = r.kid_tile;
+  const kidTile = kt ? tile("Kid ticket", e(kt.big), `${e(kt.sub)}${kt.href ? ` <a href="${e(kt.href)}">Ticket page</a>.` : ""}`) : "";
+  const howTo = (camNote) => `<details class="review-more ski-how"><summary>How we read this</summary>
+          <ul>${camNote ? `<li>${camNote}</li>` : ""}<li>The snow forecast is the National Weather Service's for the resort's map point: new snow, not snow already on the ground; the base and summit can differ.</li><li>"Is it open?" comes from ${poss(r.name)} own site, with the time we checked; our cam read never says whether terrain is open.</li></ul></details>`;
+  const wrap = (camTile, camNote, extra = "") => `<section id="ski-answer" class="container answer-box cam-read" aria-label="${e(r.name)} today">
+        <div class="ski-tiles">${openTile}${fc}${camTile}${kidTile}</div>
+        ${preOpen ? `<p class="holiday-note">${e(r.name)} isn't open yet, so white on its cams may be early or man-made snow rather than fresh snowfall; early cover is often thin and on only some trails.</p>
+        ` : ""}${extra}${howTo(camNote)}
+        <p>${camLink}</p>
       </section>`;
+  const hist = r.history_below ? ` Our last clear reads, <a href="#cam-history">day by day, are below</a>.` : "";
+  if (read.state === "none") {
+    return wrap(tile("What our webcam check shows", "No cam read right now", `${read.js ? "" : r.history_below || read.had ? "No recent cam read from us. " : "No cam read from us yet. "}${e(read.reason)}${hist}`), "");
   }
   if (read.status === "No read" || !read.cams_used) {
-    return `<section id="ski-answer" class="container answer-box cam-read" aria-label="${e(r.name)} today">
-        ${statusBlock}
-        <p class="cam-read-label">What our webcam check shows</p>
-        <p class="cam-read-status">No cam read right now: our program could not read the pictures (checked ${e(localTime(read.read_at, r))} ${zoneLabel(r)}).${r.history_below ? ` Our last clear reads, <a href="#cam-history">day by day, are below</a>.` : ""}</p>
-        ${fc}<p>${camLink}</p>
-      </section>`;
+    return wrap(tile("What our webcam check shows", "No cam read right now", `Our program could not read the pictures (checked ${e(localTime(read.read_at, r))} ${zoneLabel(r)}).${hist}`), "");
   }
   const stale = read.state === "stale";
   const chip = stale ? "Older read" : CHIP_LABELS[read.status];
   const variant = stale ? "only_for" : STATUSES[read.status];
   const readDay = localDay(read.read_at, r);
   const when = `${new Date(`${readDay}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "short", timeZone: "UTC" })}, ${short(readDay)} at ${localTime(read.read_at, r)} ${zoneLabel(r)}${zoneLabel(r) === "ET" ? "" : ` (${r.name} time)`}`;
-  const closed = read.status === "Closed" ? `<p><strong>${e(r.name)} says it is closed.</strong> The cam read below is context only.</p>` : "";
-  // Fixed grade pills (owner 11-25); the overall chip only when no grade could be read, or for an older read.
+  const closed = read.status === "Closed" ? `<p><strong>${e(r.name)} says it is closed.</strong> The cam read is context only.</p>
+        ` : "";
   const grades = read.grades ?? [];
   const known = grades.some((g) => g.value);
   // Only what the cams showed gets a pill; the rest is one quiet line (persona P1 11-29: five "Can't tell" cards).
   const unknown = grades.filter((g) => !g.value).map((g) => g.label.toLowerCase());
-  const pills = known ? `<ul class="cam-grades">${read.stake ? `<li><span>Snow stake</span> <strong>${e(read.stake.replace(/^Snow stake: /, ""))}</strong></li>` : ""}${grades.filter((g) => g.value).map((g) => `<li class="cam-grade-${e(g.tone)}"><span>${e(g.label)}</span> <strong>${e(g.value)}</strong></li>`).join("")}</ul>
-        ${unknown.length ? `<p class="holiday-note">Couldn't tell from the cams: ${e(unknown.join(", "))}.</p>
-        ` : ""}` : "";
-  return `<section id="ski-answer" class="container answer-box cam-read" aria-label="Cam read now">
-        ${statusBlock}
-        <p class="cam-read-label">What our webcam check shows · ${e(when)}${stale ? " (older read)" : ""}</p>
-        ${closed}${known && !stale ? "" : `<p class="cam-read-head"><span class="cam-read-chip deal-verdict-${e(variant)}">${e(chip)}</span>${!known && read.line ? ` <strong>${e(read.line)}</strong>` : ""}</p>
-        `}${pills}${!known && read.fields.length ? `<ul class="deal-chips">${read.fields.map((f) => `<li>${e(f)}</li>`).join("")}</ul>
-        ` : ""}<p class="holiday-note">We look at ${poss(r.name)} public webcams about once an hour from 7am to 4pm Eastern${zoneLabel(r) === "MT" ? " (5am to 2pm MT)" : zoneLabel(r) === "PT" ? " (4am to 1pm PT)" : zoneLabel(r) === "CT" ? " (6am to 3pm CT)" : zoneLabel(r) === "AKT" ? " (3am to noon AKT)" : ""} and describe what the pictures show (${e(read.cams_used)} of ${e(read.cams_total)} cams readable this time${stale ? ", more than 90 minutes ago" : ""}). It's our reading, not ${poss(r.name)} own report.</p>
-        ${stale ? `<p><strong>Older read: check ${poss(r.name)} live cams before you leave.</strong></p>
-        ` : ""}${fc}<p>${camLink}</p>
-      </section>`;
+  const pills = known ? `<ul class="cam-grades">${read.stake ? `<li><span>Snow stake</span> <strong>${e(read.stake.replace(/^Snow stake: /, ""))}</strong></li>` : ""}${grades.filter((g) => g.value).map((g) => `<li class="cam-grade-${e(g.tone)}"><span>${e(g.label)}</span> <strong>${e(g.value)}</strong></li>`).join("")}</ul>` : "";
+  const big = known && !stale ? pills : `<span class="cam-read-chip deal-verdict-${e(variant)}">${e(chip)}</span>${!known && read.line ? ` ${e(read.line)}` : ""}${known ? pills : ""}`;
+  const meta = `${stale ? "Older read, more than 90 minutes ago: check the live cams before you leave. " : ""}${e(read.cams_used)} of ${e(read.cams_total)} cams readable this time.${unknown.length && known ? ` Couldn't tell from the cams: ${e(unknown.join(", "))}.` : ""}${!known && read.fields.length ? ` ${e(read.fields.join("; "))}.` : ""}`;
+  const camNote = `We look at ${poss(r.name)} public webcams about once an hour from 7am to 4pm Eastern${zoneLabel(r) === "MT" ? " (5am to 2pm MT)" : zoneLabel(r) === "PT" ? " (4am to 1pm PT)" : zoneLabel(r) === "CT" ? " (6am to 3pm CT)" : zoneLabel(r) === "AKT" ? " (3am to noon AKT)" : ""} and describe what the pictures show. It's our reading, not ${poss(r.name)} own report.`;
+  return wrap(`<div class="ski-tile ski-tile-cams"><p class="cam-read-label">What our webcam check shows · ${e(when)}${stale ? " (older read)" : ""}</p>
+          <div class="ski-tile-big">${big}</div>
+          <p class="ski-tile-meta">${meta}</p></div>`, camNote, closed);
 }
   function camTable(r, read) {
   if (read.state === "none") {

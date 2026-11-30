@@ -178,6 +178,49 @@ function rows(facts, spec) {
   }).filter(Boolean).join("\n          ");
 }
 export function kidsFacts(facts) { return rows(facts, KIDS_ROWS); }
+/** Kids facts as table items: one per fact, labelled by topic, with its dated source link. */
+export function kidItems(facts) {
+  return KIDS_ROWS.flatMap(([field, label]) => pick(facts, field).slice(0, 3).map((f) => ({ label, text: f.text, src: srcLink(f) })));
+}
+// Ages and prices pulled verbatim out of each fact's text, so the table never states more than the fact.
+const AGE_RE = /\b(?:ages?\s+)?\d{1,2}(?:\s*(?:months?|mo\.?|weeks?|years?|yrs?))?\s*(?:-|–|to|through)\s*\d{1,2}(?:\s*(?:months?|weeks?|years?|yrs?))?|\b\d{1,2}\s+(?:and|&)\s+(?:under|younger|up|older)\b|\bunder\s+\d{1,2}\b|\bages?\s+\d{1,2}\+?/gi;
+export function agesIn(text) {
+  const t = String(text);
+  const out = [];
+  for (const m of t.matchAll(AGE_RE)) {
+    const x = m[0], after = t.slice(m.index + x.length, m.index + x.length + 4), before = t.slice(Math.max(0, m.index - 30), m.index);
+    if (/^\s*(?::\d|am|pm|a\.m|p\.m)/i.test(after)) continue;
+    // Bare "9 to 11" is a clock or a date unless it carries a unit or sits right after "age(s)", "kids" or "children".
+    const unit = /months?|weeks?|years?|yrs?|mo\b|under|younger|older|up\b|^ages?/i.test(x);
+    if (!unit && !/\b(ages?|kids?|children|child|youth|juniors?)\b[^.;]*$/i.test(before)) continue;
+    out.push(x.replace(/\s*(?:-|to|through)\s*(?=\d)/i, "–").replace(/^ages?\s+/i, "").trim());
+  }
+  return [...new Set(out)].slice(0, 2).join(", ");
+}
+export function pricesIn(text) {
+  const n = (String(text).match(/\$\d[\d,]*(?:\.\d\d)?/g) ?? []).map((x) => [x, Number(x.slice(1).replaceAll(",", ""))]);
+  if (!n.length) return "";
+  const lo = n.reduce((a, b) => (b[1] < a[1] ? b : a)), hi = n.reduce((a, b) => (b[1] > a[1] ? b : a));
+  return lo[1] === hi[1] ? lo[0] : `${lo[0]}–${hi[0]}`;
+}
+/** "What · Ages · Prices listed" table (owner 11-30), one row per topic with ages or prices; every fact, with its
+ * source, stays in the "Details and sources" list below it. */
+export function kidsTable(items) {
+  const byTopic = new Map();
+  for (const it of items) {
+    const a = agesIn(it.text), p = pricesIn(it.text);
+    if (!a && !p) continue;
+    const row = byTopic.get(it.label) ?? { ages: [], prices: [] };
+    if (a) row.ages.push(a);
+    if (p) row.prices.push(p);
+    byTopic.set(it.label, row);
+  }
+  if (!byTopic.size) return "";
+  const cell = (xs, none) => e([...new Set(xs)].slice(0, 2).join("; ") || none);
+  return `<div class="holiday-table-wrap"><table class="holiday-table ski-kids-table"><thead><tr><th scope="col">What</th><th scope="col">Ages</th><th scope="col">Prices listed</th></tr></thead><tbody>
+${[...byTopic].map(([label, r]) => `            <tr><th scope="row">${e(label)}</th><td>${cell(r.ages, "–")}</td><td>${cell(r.prices, "Not listed")}</td></tr>`).join("\n")}
+          </tbody></table></div>`;
+}
 export function dealFacts(facts) { return rows(facts, DEAL_ROWS); }
 export function travelFacts(facts) { return rows(facts, TRAVEL_ROWS); }
 
