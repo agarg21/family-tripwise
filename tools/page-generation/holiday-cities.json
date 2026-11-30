@@ -484,11 +484,10 @@
           "start_on": "2026-11-21",
           "end_on": "2027-01-03",
           "table_when": "Select dates, Nov 21 to Jan 3",
-          "cost_low": 256,
-          "cost_high": 256,
+          "cost_low": 276,
+          "cost_high": 276,
           "cost_from": true,
-          "cost_basis": "from $64 each online (Black Friday price, ends Nov 29); gate price $139",
-          "cost_read": "price checked Nov 28",
+          "cost_basis": "2 adults + 2 kids; from $69 each (sale ends Dec 6); gate $139 each",
           "kids": [
             "Feed LEGO reindeer; the giant LEGO tree lights up with snow at 5 p.m. on event nights",
             "Photos with LEGO characters"
@@ -496,16 +495,21 @@
           "extra": "Parking and tax.",
           "extra_stale": "Parking and tax.",
           "cost_note": "Included with park admission. The dates on LEGOLAND's page carry no year; we read them as this season.",
-          "watch": "Fireworks on Dec 5, Dec 12 and Dec 19 to 31 only. Early ride access and the dance party come with the Holiday Sleepover hotel stay.",
+          "watch": "Fireworks on Dec 5, Dec 12 and Dec 19 to 31 only. Dec 31 is Kids' New Year's Eve: an early fireworks countdown with live music, included with a ticket (time not posted). Early ride access and the dance party come with the Holiday Sleepover hotel stay.",
           "observed_on": "2026-11-28",
+          "price_observed_on": "2026-11-30",
           "sources": [
             {
               "label": "LEGOLAND California",
               "url": "https://www.legoland.com/california/things-to-do/seasonal-events/holidays/"
+            },
+            {
+              "label": "LEGOLAND Kids' New Year's Eve (price and Dec 31 event, read Nov 30)",
+              "url": "https://www.legoland.com/california/things-to-do/seasonal-events/kids-new-years-eve/"
             }
           ],
           "table_cost_note": "$556 at the gate",
-          "price_until": "2026-11-29"
+          "price_until": "2026-12-06"
         },
         {
           "id": "jingle-jets",

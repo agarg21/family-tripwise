@@ -18,7 +18,7 @@ test("city records validate and family ranges follow their published prices", ()
   assert.equal(by["jungle-bells"].cost_low, 2 * 73 + 2 * 63);
   assert.equal(by["jungle-bells"].cost_high, 2 * 78 + 2 * 68);
   assert.equal(by["seaworld-christmas"].cost_low, Math.round(4 * 59.99));
-  assert.equal(by["legoland-bricktacular"].cost_low, 4 * 64);
+  assert.equal(by["legoland-bricktacular"].cost_low, 4 * 69);
 });
 
 test("the page leads with what is free and the paid range", () => {
@@ -528,9 +528,9 @@ test("NYC parade move credits the Mayor's Office (Nov 25); 8:30 a.m. start credi
 });
 
 test("a sale price hides after price_until with its own reason", () => {
-  assert.equal(priceIsFresh(by["legoland-bricktacular"], "2026-11-29"), true);
-  assert.equal(priceIsFresh(by["legoland-bricktacular"], "2026-11-30"), false);
-  const card = holidayCityPage("san-diego", data, "2026-11-30").match(/<article id="legoland-bricktacular"[\s\S]*?<\/article>/)[0];
-  assert.doesNotMatch(card, /\$64|\$256|too old to show/);
-  assert.match(card, /sale price we read on Nov 28 showed only to Nov 29; it may have ended/);
+  assert.equal(priceIsFresh(by["legoland-bricktacular"], "2026-12-06"), true);
+  assert.equal(priceIsFresh(by["legoland-bricktacular"], "2026-12-07"), false);
+  const card = holidayCityPage("san-diego", data, "2026-12-07").match(/<article id="legoland-bricktacular"[\s\S]*?<\/article>/)[0];
+  assert.doesNotMatch(card, /\$69|\$276|too old to show/);
+  assert.match(card, /sale price we read on Nov 30 showed only to Dec 6; it may have ended/);
 });

@@ -87,9 +87,14 @@ test("SeaWorld San Antonio sale price (read Nov 29, Cyber Monday, no end stated)
 
 test("a sale price hides after price_until with its own reason", () => {
   const lego = data.parks.find((p) => p.id === "legoland-california");
-  assert.equal(priceIsFresh(lego, "2026-11-29"), true);
-  assert.equal(priceIsFresh(lego, "2026-11-30"), false);
+  assert.equal(priceIsFresh(lego, "2026-12-06"), true);
+  assert.equal(priceIsFresh(lego, "2026-12-07"), false);
+  const card = holidayParksPage(data, "2026-12-07").match(/<article id="legoland-california"[\s\S]*?<\/article>/)[0];
+  assert.doesNotMatch(card, /\$69|\$276|too old to show/);
+  assert.match(card, /sale price we read on Nov 30 showed only to Dec 6; it may have ended/);
+});
+
+test("a stated sale end shows on the visible price line", () => {
   const card = holidayParksPage(data, "2026-11-30").match(/<article id="legoland-california"[\s\S]*?<\/article>/)[0];
-  assert.doesNotMatch(card, /\$64|\$256|too old to show/);
-  assert.match(card, /sale price we read on Nov 28 showed only to Nov 29; it may have ended/);
+  assert.match(card, /one day, sale price to Dec 6, estimate/);
 });

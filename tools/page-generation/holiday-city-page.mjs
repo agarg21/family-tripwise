@@ -19,7 +19,8 @@ const e = (v) => String(v ?? "").replaceAll("&", "&amp;").replaceAll("<", "&lt;"
 const short = (iso) => { const [, m, d] = iso.split("-").map(Number); return `${MONTHS[m - 1]} ${d}`; };
 const ageDays = (from, to) => (Date.parse(`${to}T00:00:00Z`) - Date.parse(`${from}T00:00:00Z`)) / 86400000;
 // price_until: a sale price with no stated end hides after this date even inside the age limit.
-export const priceIsFresh = (ev, today = easternDate()) => ageDays(ev.observed_on, today) <= MAX_PRICE_AGE_DAYS && !(ev.price_until && today > ev.price_until);
+const priceReadOn = (ev) => ev.price_observed_on ?? ev.observed_on;
+export const priceIsFresh = (ev, today = easternDate()) => ageDays(priceReadOn(ev), today) <= MAX_PRICE_AGE_DAYS && !(ev.price_until && today > ev.price_until);
 const priced = (ev) => ev.cost_low > 0;
 // A field may be a string or dated parts: [{ text, until }, "always"]. Parts past their date drop, and a part-list that ends up empty renders nothing.
 const dated = (v, today) => (Array.isArray(v) ? v.filter((p) => typeof p === "string" || today <= p.until).map((p) => (typeof p === "string" ? p : p.text)).join(" ") : v ?? "");
@@ -99,14 +100,14 @@ function costCell(ev, today) {
   return paidCard(ev, today) ? `<span class="holiday-nowrap">${range(ev)}</span>${ev.table_cost_note ? `<small>${e(dated(ev.table_cost_note, today))}</small>` : ""}` : "Check live";
 }
 function figure(ev, today) {
-  const checked = ev.cost_read ?? `price checked ${short(ev.observed_on)}`;
+  const checked = ev.cost_read ?? `price checked ${short(priceReadOn(ev))}`;
   if (ev.free) return `<p class="holiday-figure">Free<small>${ev.free_note ? `${e(ev.free_note)}; ` : ""}checked ${short(ev.observed_on)}</small></p>`;
   if (ev.free_with) return `<p class="holiday-figure holiday-figure-text">${e(ev.free_with)}<small>${paidCard(ev, today) ? `4 rentals ${range(ev)}, estimate, ${checked}` : "check live for rental prices"}</small></p>`;
   if (ev.cost_label) return `<p class="holiday-figure holiday-figure-text">${e(ev.cost_label)}<small>checked ${short(ev.observed_on)}</small></p>`;
   if (paidCard(ev, today)) return `<p class="holiday-figure">${range(ev)}<small>tickets for 4, estimate${ev.cost_basis ? `; ${e(ev.cost_basis)}` : " from published prices"}, ${checked}</small></p>`;
   // figure_note_priced: a short pointer to dated price text in the card details (cost_priced), shown only while that text shows.
   if (!priced(ev) && ev.figure_note_priced && ev.cost_priced && fresh(ev, today)) return `<p class="holiday-figure holiday-figure-text">Check live<small>${e(ev.figure_note_priced)}</small></p>`;
-  return `<p class="holiday-figure holiday-figure-text">Check live<small>${priced(ev) ? (ev.price_until && today > ev.price_until ? `the sale price we read on ${short(ev.observed_on)} showed only to ${short(ev.price_until)}; it may have ended` : `our last price check, ${short(ev.observed_on)}, is too old to show`) : `we couldn't read a price on ${short(ev.price_read_on ?? ev.observed_on)}`}</small></p>`;
+  return `<p class="holiday-figure holiday-figure-text">Check live<small>${priced(ev) ? (ev.price_until && today > ev.price_until ? `the sale price we read on ${short(priceReadOn(ev))} showed only to ${short(ev.price_until)}; it may have ended` : `our last price check, ${short(priceReadOn(ev))}, is too old to show`) : `we couldn't read a price on ${short(ev.price_read_on ?? ev.observed_on)}`}</small></p>`;
 }
 const kidLine = (k, today) => {
   if (typeof k === "string") return k;
