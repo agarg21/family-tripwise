@@ -3870,9 +3870,9 @@
           ],
           "extra": "Skate aids $26, socks or a lock $6.24 each, bag check $6.24 an item.",
           "watch": "Under-14s need an adult, and you can't carry a child while skating. There's no re-entry.",
-          "observed_on": "2026-11-03",
+          "observed_on": "2026-11-30",
           "free_with": "Free with your own skates",
-          "cost_priced": "Rentals run $18.72 to $64.48 each, fee included, cheaper off-peak.",
+          "cost_priced": "Rentals run $18.72 to $64.48 each, fee included, plus tax; cheaper off-peak.",
           "extra_stale": "Skate aids, socks, locks and bag check; check live.",
           "watch_priced": "A non-skating adult gets in free per two kids under 14; extras cost $11.29.",
           "sources": [
@@ -3991,6 +3991,7 @@
           "cost_note": "Prices vary by night; the ticket calendar shows each night's tier.",
           "kids": [
             "A trail of light displays, with wheelchair-accessible paths",
+            "Strollers allowed (leave scooters and bikes at home); allow 45 to 75 minutes",
             "No strobes, but some flashing lights",
             {
               "text": "Sensory-friendly session from 4 p.m., Dec 3 and Dec 18",
@@ -4002,8 +4003,8 @@
             }
           ],
           "extra": "Travel and food.",
-          "watch": "Earplugs are available at the box office. Trail length and stroller rules aren't on the page.",
-          "observed_on": "2026-11-03",
+          "watch": "Entry is by 15-minute window; don't arrive more than 15 minutes early. Earplugs are available at the box office.",
+          "observed_on": "2026-11-30",
           "cost_priced": "Fees included. Adult $29 Value nights, $39 off-peak, $44 peak; child 3-11 $15, $22, $28; age 0-2 free.",
           "sensory_until": "2026-12-18",
           "sources": [
