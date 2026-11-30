@@ -11,7 +11,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { fetchSource, pageText } from "./deal-watch.mjs";
-import { researchFor, researchOnlySlugs } from "./page-generation/resort-research.mjs";
+import { researchFor, researchOnlySlugs, statusPageFor } from "./page-generation/resort-research.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 export const DATA = path.join(ROOT, "tools/page-generation/resort-conditions.json");
@@ -161,7 +161,7 @@ async function main() {
   const { resorts: hand } = JSON.parse(fs.readFileSync(DATA, "utf8"));
   // D64: the sprint resorts' snow report pages (links.report in their research files) are read the same way.
   const resorts = { ...hand };
-  for (const slug of researchOnlySlugs()) { const r = researchFor(slug); if (r?.links?.report && !resorts[slug]) resorts[slug] = { status_page: r.links.report }; }
+  for (const slug of researchOnlySlugs()) { const page = statusPageFor(researchFor(slug)); if (page && !resorts[slug]) resorts[slug] = { status_page: page }; }
   const prev = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, "utf8")) : { resorts: {} };
   // At most one read per resort per ET day (D57); a second run the same day keeps the first read.
   // A dry run reads one resort (STATUS_ONLY, default vail) so testing never re-reads every page (review 11-26).
