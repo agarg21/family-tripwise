@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-11-30 transactions=5
-run: {id: 2026-11-30T11:05Z, started_at: 2026-11-30T11:05Z}
-last_public_release: 6d966aff G16 row 6 Goodman Carol re-read (Chicago Christmas page)
+today: 2026-11-30 transactions=6
+run: none
+last_public_release: 8cb87e62 G16 holiday parks: Silver Dollar City tickets re-read Nov 30
 active: none
 
 ## Holds (what, unblock)
@@ -27,6 +27,7 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 4 in 11-12 snapshot | ≥7 |
 
 ## Last run
+- 11-30 11:05Z G16 step 3: Silver Dollar City tickets re-read ($95 any-day, $79 select-day conflict labelled; price stays to Dec 30), live 8cb87e62. Reviews: integrity FAIL (P2 "lowest price" label) -> PASS_WITH_P3, persona 4.17, design 4.0. Great Wolf Poconos Cyber Monday ($33/person, 4 guests, today only, no stay dates/regular rate): no public change.
 - 11-30 10:04Z no release: holds checked (Bellagio 2026 display still news-only; Stratton opening still undated, Nov 20 update; Fifth Ave car-free no 2026 notice). HOLDS dates moved.
 - 11-30 09:05Z G16 row 6: Goodman A Christmas Carol re-read; Chicago Christmas card shows "no tickets Nov 23/Nov 30, call", code SENSORY, sensory bags; live 6d966aff. Reviews: integrity PASS_WITH_P3 (c2), persona 4.17 (c2), design 4.0. Henderson WinterFest still 2025 (no card).
 - Prior 08:05Z: G16 row 10 (NYE): LEGOLAND CA Kids' New Year's Eve read; SD Christmas + theme-park cards re-priced $69 each (sale to Dec 6, ≈$276 for 4) + Dec 31 line, live 7b4f9508. Reviews: integrity PASS_WITH_P3, persona 4.17 (cycle 2), design 4.0. First Night Boston still last season. Closed 2 generic trend flags (Cyber Monday news, Sunday travel).
