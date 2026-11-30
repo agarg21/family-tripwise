@@ -50,4 +50,4 @@ Approved.
 
 ## Open
 - O52 Open (owner): #9 go/no-go, #18 questions.
-- O54 (11-30): Release q/G09w-atlantis-bf2? Live: book by Dec 8; official 11-30: Nov 29. QA+design pass; persona 3.87 (clarity 4/5/4). Rec: yes.
+- O54 (11-30): Release q/G09w-atlantis-bf2? Live since f1c7a2d0: listed to Nov 30 (terms Nov 29, page still says Cyber Monday). Branch adds the ended template. QA+design pass; persona 3.87. Rec: yes (merge main first).
