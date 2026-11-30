@@ -5165,14 +5165,16 @@
           "sensory_until": "2026-12-27",
           "cost_note": "The show page lists no general ticket prices; it says prices include all fees.",
           "kids": [
+            "No tickets showed on the show page Nov 23 or Nov 30: call (312) 443-3800 before you plan",
             "Children under 5 are not allowed in the theater",
+            "Sensory bags are available at every show",
             {
-              "text": "Sensory-friendly (relaxed) show Sun Dec 27, 2 p.m.: softer sound, low house lights, quiet areas, free to leave and come back",
+              "text": "Sensory-friendly (relaxed) show Sun Dec 27, 2 p.m.: softer sound, low house lights, free to talk and leave your seat. Online, use code SENSORY",
               "until": "2026-12-27"
             }
           ],
-          "extra": "Tickets; the show page posts no prices. Box office (312) 443-3800.",
-          "watch": "When we read the page on Nov 23 its ticket box showed no tickets available; check live or call before you plan around it. Running time isn't posted.",
+          "extra": "Tickets; the show page posts no prices.",
+          "watch": "The show page's ticket box said no tickets are available on both reads; the box office can confirm. Running time wasn't posted when we read the page on Nov 23.",
           "sources": [
             {
               "label": "Goodman Theatre A Christmas Carol page",
@@ -5183,7 +5185,7 @@
               "url": "https://www.goodmantheatre.org/tickets/accessibility/sensory-friendly-performances/"
             }
           ],
-          "observed_on": "2026-11-23"
+          "observed_on": "2026-11-30"
         },
         {
           "id": "garfield-winter-show",
