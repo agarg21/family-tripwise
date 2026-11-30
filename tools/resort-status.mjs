@@ -43,7 +43,16 @@ export function parseSnow(lines) {
   // dropped rather than guessed (integrity: Diamond Peak lists "24HR | 30"" and "New Snow 24H Total | 0").
   const got = { new_24: [], new_48: [], base: [], site_status: [] };
   const UNIT = String.raw`\s*(?:"|”|in\b|inches)`;
-  const H = (n) => String.raw`(?:${n} ?h(?:ou)?rs?|last ${n} hours|${n}-hour|new snow ${n} ?h(?:ou)?rs?(?: total)?)(?: snow(?:fall)?| total)?`;
+  const H = (n) => String.raw`(?:${n} ?h(?:ours?|rs?)?|last ${n} hours|past ${n} hours|${n}-hour|new snow ${n} ?h(?:ours?|rs?)?(?: total)?)(?: snow(?:fall)?| total)?`;
+  // Every labelled number counts toward the conflict check, with or without a unit (integrity 11-30, Diamond
+  // Peak "Base | 12"" and "Base Depth | 6"); only a value with an inch unit can be shown.
+  const seen = { new_24: [], new_48: [], base: [] };
+  for (const l of lines ?? []) {
+    let m;
+    if ((m = l.match(new RegExp(String.raw`^${H(24)}\s*\|\s*(\d+(?:\.\d+)?)\b`, "i")))) seen.new_24.push(String(Number(m[1])));
+    else if ((m = l.match(new RegExp(String.raw`^${H(48)}\s*\|\s*(\d+(?:\.\d+)?)\b`, "i")))) seen.new_48.push(String(Number(m[1])));
+    else if ((m = l.match(/^(?:base(?: depth)?|base area depth)\s*\|\s*(\d+)\s*(?:(?:-|–)\s*(\d+))?/i))) seen.base.push(m[2] ? `${m[1]}-${m[2]}` : m[1]);
+  }
   for (const l of lines ?? []) {
     let m;
     if ((m = l.match(new RegExp(String.raw`^${H(24)}\s*\|\s*(\d+(?:\.\d+)?)${UNIT}`, "i")))) got.new_24.push(Number(m[1]));
@@ -56,12 +65,15 @@ export function parseSnow(lines) {
   }
   // Vail Resorts pages carry per-lift and per-trail "Status" keys in their scripts: no single site status there.
   if ((lines ?? []).some((l) => /^script (IsOpen|TrailType|Status|IsSeasonOpen):/.test(l))) got.site_status = [];
+  // A bare script "status" key counts only when the page's own text says the same word (integrity P3 11-30).
+  if (got.site_status.length && !(lines ?? []).some((l) => !l.startsWith("script ") && new RegExp(String.raw`\b${got.site_status[0]}\b`, "i").test(l))) got.site_status = [];
   const out = {};
   // More than 24" in a day is implausible unless the 48-hour figure backs it.
   if (got.new_24.some((x) => x > 24) && !got.new_48.some((x) => x >= Math.max(...got.new_24))) got.new_24 = [];
   for (const [k, v] of Object.entries(got)) {
     const uniq = [...new Set(v.map(String))];
     if (uniq.length !== 1) continue;
+    if (seen[k] && seen[k].some((x) => x !== uniq[0])) continue;
     if (k === "base") { const b = uniq[0].split("-").map(Number); if (b.some((x) => x > 0)) out.base = b; }
     else out[k] = k === "site_status" ? uniq[0] : Number(uniq[0]);
   }
@@ -193,6 +205,7 @@ async function main() {
     for (const [slug, k] of Object.entries(kept)) {
       const r = status.resorts?.[slug];
       if (!r || r.read_et?.date !== k.read_et?.date) continue;
+      for (const f of ["new_24", "new_48", "base", "site_status"]) delete r[f];
       Object.assign(r, parseSnow(k.lines));
       n++;
     }
