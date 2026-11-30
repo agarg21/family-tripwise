@@ -3766,3 +3766,8 @@ details.detail-card.hotel-card:not([open]) { row-gap: 0; }
 .cam-read .ski-how + p { margin-top: var(--s-4); }
 .ski-kids-details { margin-top: var(--s-3); }
 .holiday-table.ski-kids-table th, .holiday-table.ski-kids-table td { text-align: left; }
+.holiday-table.ski-kids-table thead th:last-child, .holiday-table.ski-kids-table td:last-child { text-align: left; }
+@media (max-width: 400px) {
+  .ski-tile { display: block; }
+}
+.ski-kids-details + .review-more { margin-top: var(--s-2); }

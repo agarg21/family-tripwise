@@ -183,45 +183,56 @@ export function kidsFacts(facts) { return rows(facts, KIDS_ROWS); }
 export function kidItems(facts) {
   // One row per product (persona P2 11-30): lesson prices join Lessons, kid day prices join Kids' tickets.
   const JOIN = { "Lesson price": "Lessons", "Kids ski free": "Kids' tickets" };
-  return [...KIDS_ROWS, ["child_day_ticket", "Kids' tickets"]].flatMap(([field, label]) => pick(facts, field).slice(0, 3).map((f) => ({ label: JOIN[label] ?? label, text: f.text, src: srcLink(f) })));
+  const PRICED = new Set(["lesson_price", "childcare", "child_day_ticket", "tubing"]);
+  return [...KIDS_ROWS, ["child_day_ticket", "Kids' tickets"]].flatMap(([field, label]) => pick(facts, field).slice(0, 3).map((f) => ({ label: JOIN[label] ?? label, text: f.text, src: srcLink(f), price: PRICED.has(field) ? undefined : false })));
 }
-// Ages and prices pulled verbatim out of each fact's text, so the table never states more than the fact.
-const AGE_RE = /\b(?:ages?\s+)?\d{1,2}(?:\s*(?:months?|mo\.?|weeks?|years?|yrs?))?\s*(?:-|–|to|through)\s*\d{1,2}(?:\s*(?:months?|weeks?|years?|yrs?))?|\b\d{1,2}\s+(?:and|&)\s+(?:under|younger|up|older)\b|\bunder\s+\d{1,2}\b|\bages?\s+\d{1,2}\+?/gi;
+// Ages and prices pulled verbatim out of each fact's text, so the table never states more than the fact
+// (integrity review 11-30): only age-labelled numbers ("ages 3-6", "6 and under", "18 to 36 months"), never dates,
+// heights, clock times or booking windows; adult bands (13+) never land in a kids row.
+const AGE_PATTERNS = [
+  /\bages?\s+(\d{1,2}(?:\.\d)?(?:\s*(?:weeks?|months?|years?))?(?:\s*(?:-|–|to|through)\s*\d{1,2}(?:\.\d)?(?:\s*(?:months?|years?))?|\s*(?:and|&)\s*(?:under|up|older|younger)|\+)?)/gi,
+  /(?<![\d.])(\d{1,2}\s*(?:weeks?|months?)\s*(?:-|–|to)\s*\d{1,2}\s*(?:months?|years?))/gi,
+  /(?<![\d.])(\d{1,2}(?:\.\d)?\s*(?:-|–|to)\s*\d{1,2}\s*(?:years?|yrs?|months?)(?:\s*old)?)/gi,
+  /\b(?:kids|children|child|toddlers?)\s+(\d{1,2}\s+(?:and|&)\s+(?:under|younger))/gi,
+];
 export function agesIn(text) {
   const t = String(text);
+  if (/\bno (childcare|daycare|child care)\b|doesn't offer|does not offer/i.test(t)) return "";
   const out = [];
-  for (const m of t.matchAll(AGE_RE)) {
-    const x = m[0], after = t.slice(m.index + x.length, m.index + x.length + 4), before = t.slice(Math.max(0, m.index - 30), m.index);
-    if (/^\s*(?::\d|am|pm|a\.m|p\.m)/i.test(after)) continue;
-    // Bare "9 to 11" is a clock or a date unless it carries a unit or sits right after "age(s)", "kids" or "children".
-    const unit = /months?|weeks?|years?|yrs?|mo\b|under|younger|older|up\b|^ages?/i.test(x);
-    if (!unit && !/\b(ages?|kids?|children|child|youth|juniors?)\b[^.;]*$/i.test(before)) continue;
-    out.push(x.replace(/\s*(?:-|to|through)\s*(?=\d)/i, "–").replace(/^ages?\s+/i, "").trim());
+  for (const re of AGE_PATTERNS) for (const m of t.matchAll(re)) {
+    const x = m[1].replace(/\s*(?:-|to|through)\s*(?=\d)/i, "–").replace(/\s+/g, " ").trim();
+    const lo = Number(x.match(/\d+/)?.[0]);
+    if (!/months?|weeks?/i.test(x) && lo >= 13) continue;
+    if (!out.some((o) => o.includes(x) || x.includes(o))) out.push(x);
   }
-  return [...new Set(out)].slice(0, 2).join(", ");
+  return out.slice(0, 2).join(", ");
 }
+const MONEY = /\$\d{1,3}(?:,\d{3})+(?:\.\d\d)?|\$\d+(?:\.\d\d)?/g;
+const NOT_KID_PRICE = /adult|parent|senior|card\b|fee\b|pack\b|quad|save|\boff\b|discount|add-on|deposit|processing|rental|parking|lunch|helmet|teen/i;
+/** "$X" for one listed price, "from $X" for several (the lowest), so unrelated amounts are never shown as a range. */
 export function pricesIn(text) {
-  const n = (String(text).match(/\$\d[\d,]*(?:\.\d\d)?/g) ?? []).map((x) => [x, Number(x.slice(1).replaceAll(",", ""))]);
+  const n = (String(text).match(MONEY) ?? []).map((x) => [x, Number(x.slice(1).replaceAll(",", ""))]);
   if (!n.length) return "";
-  const lo = n.reduce((a, b) => (b[1] < a[1] ? b : a)), hi = n.reduce((a, b) => (b[1] > a[1] ? b : a));
-  return lo[1] === hi[1] ? lo[0] : `${lo[0]}–${hi[0]}`;
+  const lo = n.reduce((a, b) => (b[1] < a[1] ? b : a));
+  return n.length === 1 || n.every((x) => x[1] === lo[1]) ? lo[0] : `from ${lo[0]}`;
 }
+export const kidPriceText = (text) => (NOT_KID_PRICE.test(String(text)) ? "" : String(text));
 /** "What · Ages · Prices listed" table (owner 11-30), one row per topic with ages or prices; every fact, with its
  * source, stays in the "Details and sources" list below it. */
 export function kidsTable(items) {
   const byTopic = new Map();
   for (const it of items) {
-    const a = agesIn(it.text), p = pricesIn(it.text);
+    const a = agesIn(it.text), p = it.price === false ? "" : pricesIn(kidPriceText(it.text));
     if (!a && !p) continue;
     const row = byTopic.get(it.label) ?? { ages: [], prices: [] };
     if (a) row.ages.push(a);
-    if (p) row.prices.push(it.text);
+    if (p) row.prices.push(kidPriceText(it.text));
     byTopic.set(it.label, row);
   }
   if (!byTopic.size) return "";
   const cell = (xs, none) => e([...new Set(xs)].slice(0, 2).join("; ") || none);
   return `<div class="holiday-table-wrap"><table class="holiday-table ski-kids-table"><thead><tr><th scope="col">What</th><th scope="col">Ages</th><th scope="col">Prices listed</th></tr></thead><tbody>
-${[...byTopic].map(([label, r]) => `            <tr><th scope="row">${e(label)}</th><td>${cell(r.ages, "–")}</td><td>${e(pricesIn(r.prices.join(" ")) || "Not listed")}</td></tr>`).join("\n")}
+${[...byTopic].map(([label, r]) => `            <tr><th scope="row">${e(label)}</th><td>${e([...new Set(r.ages.join(", ").split(", "))].slice(0, 3).join(", ") || "–")}</td><td>${e(pricesIn(r.prices.join(" ")) || "Not listed")}</td></tr>`).join("\n")}
           </tbody></table></div>`;
 }
 export function dealFacts(facts) { return rows(facts, DEAL_ROWS); }

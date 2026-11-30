@@ -854,7 +854,7 @@ test("NWS snow forecast (D61): drawn only while 12 hours old or less, labelled a
     source: "US National Weather Service forecast", source_url: "https://forecast.weather.gov/MapClick.php?lat=43.4&lon=-72.7", basis: "forecast for the resort's map point", ...over });
   const r = { name: "Okemo" };
   const txt = (h) => visible(h).replace(/\s+/g, " ");
-  assert.match(txt(forecastHtml(fc(), r, now)), /About 2 in\. in the next 24 hours, about 5 in\. over the next 3 days\. NWS forecast for Okemo's map point, updated 8:18am ET\./);
+  assert.match(txt(forecastHtml(fc(), r, now)), /About 2 in\. in the next 24 hours, about 5 in\. over the next 3 days\. NWS, 8:18am ET\./);
   assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0, precip_chance_next24_pct: 10 }), r, now)), /No new snow in the forecast for the next 3 days\./);
   assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0, precip_chance_next24_pct: 81 }), r, now)), /No new snow in the forecast for the next 3 days, but an 81% chance of precipitation, likely rain or a mix, in the next 24 hours\./);
   assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0.3 }), r, now)), /No new snow in the next 24 hours \(a 96% chance of precipitation, likely rain or a mix\); under 1 in\./);
@@ -866,7 +866,7 @@ test("NWS snow forecast (D61): drawn only while 12 hours old or less, labelled a
   assert.equal(forecastHtml(null, r, now), "");
   // Shown in the card with or without a cam read; the static page never shows it.
   const withRead = feed({ forecast: fc() });
-  assert.match(visible(drawnRead("okemo", resortData(), "2026-12-19", withRead, now).card), /New snow coming\?[\s\S]*NWS forecast/);
+  assert.match(visible(drawnRead("okemo", resortData(), "2026-12-19", withRead, now).card), /New snow coming\?[\s\S]*NWS/);
   const unpublished = feed({ publish: false, forecast: fc() });
   const dark = visible(drawnRead("okemo", resortData(), "2026-12-19", unpublished, now).card);
   assert.match(dark, /New snow coming\?[\s\S]*No cam read from us yet/);

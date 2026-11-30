@@ -5,6 +5,8 @@ import { readFileSync } from "node:fs";
 const raw = JSON.parse(readFileSync(new URL("./page-generation/deal-checks.json", import.meta.url), "utf8"));
 const checks = Array.isArray(raw) ? raw : raw.checks;
 const season = JSON.parse(readFileSync(new URL("./page-generation/black-friday.json", import.meta.url), "utf8"));
+// Listed items drop after list_until (ET), so page checks only apply while listed.
+const listed = (u) => new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" }) <= u.list_until;
 const page = (p) => readFileSync(new URL(`../site/deals/${p}`, import.meta.url), "utf8");
 
 test("LEGOLAND California Black Friday sale (read Nov 19): annual pass page no longer says 'not a sale'", () => {
@@ -28,5 +30,6 @@ test("LEGOLAND California Black Friday sale is listed unpriced on the Black Frid
   assert.equal(u.list_until, "2026-11-29");
   assert.match(u.text, /from \$64 a person online; they started at \$69 online on Nov 14/);
   assert.doesNotMatch(u.text, /tier not named/);
-  assert.match(page("black-friday-family-travel-deals.html"), /<h3>LEGOLAND California, Carlsbad, CA<\/h3>/);
+  if (listed(u)) assert.match(page("black-friday-family-travel-deals.html"), /<h3>LEGOLAND California, Carlsbad, CA<\/h3>/);
+  else assert.doesNotMatch(page("black-friday-family-travel-deals.html"), /<h3>LEGOLAND California, Carlsbad, CA<\/h3>/);
 });

@@ -8,7 +8,7 @@ import { siteHeader, siteEnd, addHolidayLink } from "./site-chrome.mjs";
 import { placeSitePageHero } from "./hero-photos.mjs";
 import { easternDate } from "./sitemap.mjs";
 import { withLinkPreview } from "./link-previews.mjs";
-import { researchFor, researchSlugs, researchOnlySlugs, validateResearch, shownFacts, costCard, familyCost, ticketPrices, kidsFacts, dealFacts, travelFacts, gatewayLinks, quickLinks, kidItems, kidsTable } from "./resort-research.mjs";
+import { researchFor, researchSlugs, researchOnlySlugs, validateResearch, shownFacts, costCard, familyCost, ticketPrices, kidsFacts, dealFacts, travelFacts, gatewayLinks, quickLinks, kidItems, kidsTable, agesIn } from "./resort-research.mjs";
 
 export const resortData = () => JSON.parse(readFileSync(new URL("./resort-conditions.json", import.meta.url), "utf8"));
 // Daily lift and trail counts read by code from each resort's own status page (tools/resort-status.mjs, D57).
@@ -202,7 +202,7 @@ export function forecastHtml(f, r, now = new Date()) {
   const big = n72 < 0.05 ? "None in the next 3 days" : n24 < 0.05 ? `${amt(n72).replace(/^./, (c) => c.toUpperCase())} in 3 days` : `${amt(n24).replace(/^./, (c) => c.toUpperCase())} in 24 hours`;
   return `<div class="ski-tile"><p class="cam-read-label">New snow coming?</p>
           <p class="ski-tile-big">${e(big)}</p>
-          <p class="ski-tile-meta">${e(what)}. <a href="${e(f.source_url)}">NWS forecast</a> for ${poss(r.name)} map point, updated ${e(localTime(f.fetched_at, r))} ${zoneLabel(r)}${e(day)}.</p></div>
+          <p class="ski-tile-meta">${e(what)}. <a href="${e(f.source_url)}">NWS</a>, ${e(localTime(f.fetched_at, r))} ${zoneLabel(r)}${e(day)}.</p></div>
         `;
 }
 
@@ -302,7 +302,7 @@ function readCard(r, read, today, fc = "") {
   const howTo = (camNote) => `<details class="review-more ski-how"><summary>How we read this</summary>
           <ul>${camNote ? `<li>${camNote}</li>` : ""}<li>The snow forecast is the National Weather Service's for the resort's map point: new snow, not snow already on the ground; the base and summit can differ.</li><li>"Is it open?" comes from ${poss(r.name)} own site, with the time we checked; our cam read never says whether terrain is open.</li></ul></details>`;
   const wrap = (camTile, camNote, extra = "") => `<section id="ski-answer" class="container answer-box cam-read" aria-label="${e(r.name)} today">
-        <div class="ski-tiles">${openTile}${fc}${camTile}${kidTile}</div>
+        <div class="ski-tiles">${openTile}${fc || tile("New snow coming?", "Check live", `See ${poss(r.name)} <a href="${e(r.status_page)}">snow report</a>; the NWS forecast shows here with JavaScript on.`)}${camTile}${kidTile}</div>
         ${preOpen ? `<p class="holiday-note">${e(r.name)} isn't open yet, so white on its cams may be early or man-made snow rather than fresh snowfall; early cover is often thin and on only some trails.</p>
         ` : ""}${extra}${howTo(camNote)}
         <p>${camLink}</p>
@@ -403,7 +403,8 @@ export function camHistory(r, entries, now = new Date()) {
   const days = [...byDay.keys()].sort().reverse();
   if (!days.length) return "";
   // Same grades as the card, one row per day, no time of day (owner 11-25: conditions hold over a day).
-  const cols = GRADES.filter(([key]) => HISTORY_GRADES.includes(key));
+  // A column no day could tell is left out (persona P2 11-30).
+  const cols = GRADES.filter(([key]) => HISTORY_GRADES.includes(key) && days.some((d) => byDay.get(d).has(key)));
   const rows = days.map((day) => {
     const label = new Date(`${day}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" }).replace(",", "");
     const g = byDay.get(day);
@@ -461,14 +462,14 @@ function kidTileFor(r, hand, rec, today) {
   const from = (f) => (/\bfrom\b|starting/i.test(`${f.price_basis} ${f.text}`) ? "from " : "");
   const amt = (f) => String(f.value ?? f.text).match(/\$\d[\d,]*/)?.[0];
   if (tp.c && amt(tp.c)) {
-    const ages = String(`${tp.c.text} ${tp.c.price_basis}`).match(/(\d{1,2})\s*[-–]\s*(\d{1,2})/);
-    return { big: `${from(tp.c)}${amt(tp.c)}`, sub: `Kid${ages ? ` ${ages[1]}–${ages[2]}` : ""}${tp.a && amt(tp.a) ? `; adult ${from(tp.a)}${amt(tp.a)}` : ""}. Read ${short(tp.c.observed_on)}.`, href: rec.links?.tickets };
+    const ages = agesIn(`${tp.c.text} ${tp.c.price_basis}`) || agesIn(tp.c.quote);
+    return { big: `${from(tp.c)}${amt(tp.c)}`, sub: `Kid${ages ? ` ${ages}` : ""}${tp.a && amt(tp.a) ? `; adult ${from(tp.a)}${amt(tp.a)}` : ""}. Read ${short(tp.c.observed_on)}.`, href: rec.links?.tickets ?? hand?.sources?.tickets?.url };
   }
-  const ages = facts.find((f) => f.field === "child_ticket_ages");
+  const ages = facts.find((f) => f.field === "child_ticket_ages" && agesIn(f.text));
   const free = facts.find((f) => f.field === "kids_ski_free");
   const bits = [ages, free].filter(Boolean);
   // Always a tile (persona P1 11-30): with no price, what the resort's own pages say about kids' tickets.
-  return { big: "Check live", sub: bits.length ? `${bits.map((f) => f.text.replace(/\.$/, "")).join(". ")}. Read ${short(bits[0].observed_on)}.` : `Kid prices weren't posted as text on ${poss(r.name)} pages we read.`, href: rec.links?.tickets };
+  return { big: "Check live", sub: bits.length ? `${bits.map((f) => f.text.replace(/\.$/, "")).join(". ")}. Read ${short(bits[0].observed_on)}.` : `Kid prices weren't posted as text on ${poss(r.name)} pages we read.`, href: rec.links?.tickets ?? hand?.sources?.tickets?.url };
 }
 
 /** Hand-kept per-person ticket card (owner D65): adult, kid and youngest-kid tiles from the resort's posted prices. */
@@ -520,9 +521,10 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
   const facts = allFacts.filter((f) => !covered.includes(f.field) && !(hand && (r.cost_cue || r.tickets) && ["adult_day_ticket", "child_day_ticket"].includes(f.field)));
   const kidRows = [...handRows, kidsFacts(facts)].filter(Boolean).join("\n          ");
   // The hand-kept price list feeds the table too (owner 11-30: Breckenridge childcare showed "Not listed").
-  const priceTopic = (l) => (/care|nursery|club\b(?!.*lesson)/i.test(l) ? "Childcare" : /lesson|school|rippers|cubs|adventures|camp|program/i.test(l) ? "Lessons" : /tub/i.test(l) ? "Tubing" : /rental/i.test(l) ? "Rentals" : /ticket/i.test(l) ? "Kids' tickets" : null);
+  // Hand prices route by their own label; ticket lines stay in the ticket card (integrity review 11-30).
+  const priceTopic = (l) => (/child ?care|daycare|nursery/i.test(l) ? "Childcare" : /lesson|school|rippers|cubs|adventures|camp|kids club|pups/i.test(l) ? "Lessons" : /tub/i.test(l) ? "Tubing" : null);
   const priceItems = fresh ? (r.prices ?? []).filter((p) => priceTopic(p.label) && !/^Family of 4|^Same family/.test(p.label)).map((p) => ({ label: priceTopic(p.label), text: `${p.label}: ${p.value}` })) : [];
-  const kidTable = kidsTable([...(r.plan ?? []).map((p) => ({ label: p.label, text: p.text })), ...priceItems, ...kidItems(facts)]);
+  const kidTable = kidsTable([...(r.plan ?? []).filter((p) => /lesson|child ?care|kids'? tickets?|tubing|ski free/i.test(p.label)).map((p) => ({ label: /lesson/i.test(p.label) ? "Lessons" : /care/i.test(p.label) ? "Childcare" : /tubing/i.test(p.label) ? "Tubing" : "Kids' tickets", text: p.text, price: false })), ...priceItems, ...kidItems(facts)]);
   // When the cost card already lists the hand prices (no ticket total, no cost cue), they aren't repeated below.
   const pricesInCard = rec && !r.cost_cue && !r.tickets && !ticketPrices(allFacts).any && (r.prices ?? []).length <= 2;
   const prices = !(r.prices ?? []).length || pricesInCard ? "" : fresh
@@ -616,7 +618,7 @@ ${body}
   const img = imageLock[r.hero_slug];
   // The page sits in the NYC guide set, which carries a one-line holiday link under the photo.
   return addHolidayLink(withLinkPreview(placeSitePageHero(html, path, `<img src="../${e(img.path)}"${r.hero_position ? ` style="object-position:${e(r.hero_position)}"` : ""} alt="${e(r.hero_alt)}" width="${img.width}" height="${img.height}" loading="lazy" decoding="async">
-          <figcaption class="ski-photo-credit">${e(r.hero_place)} Photo: ${e(img.artist.split(" from ")[0])} · <a href="${e(img.source_page)}">Wikimedia Commons</a> · ${img.license_url ? `<a href="${e(img.license_url)}">${e(img.license)}</a>` : e(img.license)} · cropped</figcaption>`), path), path);
+          <figcaption class="ski-photo-credit">${e(r.hero_place)} Photo: ${e(img.artist.split(" from ")[0])} · <a href="${e(img.source_page)}">Wikimedia Commons</a> · ${img.license_url ? `<a href="${e(img.license_url)}">${e(img.license)}</a>` : e(img.license)} · resized, cropped</figcaption>`), path), path);
 }
 
 // What the page script needs to redraw the card and cam table (no prices, no typed condition text).
