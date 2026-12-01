@@ -400,6 +400,112 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-6621de99a3",
+      "city": "Orlando",
+      "title": "Universal Orlando's new annual pass tiers, with Epic Universe access, are here. Here's the full price breakdown",
+      "links": [
+        {
+          "outlet": "News 6 ClickOrlando (theme parks)",
+          "url": "https://www.clickorlando.com/news/local/2026/12/01/universal-orlandos-new-annual-pass-tiers-with-epic-universe-access-are-here-heres-the-full-price-breakdown/",
+          "published": "2026-12-01T17:48Z"
+        }
+      ],
+      "first_seen": "2026-12-01T20:59Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:universal"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:epic universe"
+        ]
+      },
+      "matched_terms": [
+        "universal",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-607a302172",
+      "city": "Orlando",
+      "title": "New Orlando drive-in movie theater opens Dec. 11",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/new-orlando-drive-in-movie-theater-opens-dec-11/3Z35G5GMQFG7FD4X5X3UTN2J2A/",
+          "published": "2026-12-01T20:06Z"
+        }
+      ],
+      "first_seen": "2026-12-01T20:59Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:christmas,holiday"
+        ],
+        "novelty": [
+          "new",
+          "opens",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:dec. 11"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "holiday",
+        "new",
+        "opens"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-e6824ac7b0",
+      "city": "San Antonio",
+      "title": "San Antonio Krampus Parade returns this Friday with sendup of its most zealous critics",
+      "links": [
+        {
+          "outlet": "San Antonio Current",
+          "url": "https://www.sacurrent.com/arts/things-to-do/san-antonio-krampus-parade-returns-this-friday-with-sendup-of-its-most-zealous-critics/",
+          "published": "2026-12-01T20:26Z"
+        }
+      ],
+      "first_seen": "2026-12-01T20:59Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:parade"
+        ],
+        "novelty": [
+          "returns",
+          "returning",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:friday",
+          "place:san antonio krampus parade",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "parade",
+        "returns",
+        "returning"
+      ],
+      "score": 9,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
