@@ -68,24 +68,6 @@
       "removed_count": 1
     },
     {
-      "source_id": "legoland-california-hotel-package",
-      "operator": "LEGOLAND California",
-      "url": "https://www.legoland.com/california/places-to-stay/vacation-packages/hotel-plus-ticket-package/",
-      "check_id": "legoland-california-hotel-kids-tickets-39",
-      "kind": "changed",
-      "detected_at": "2026-12-01T02:33:36.095Z",
-      "previous_headline": "Hotel + Ticket Package",
-      "headline": "Hotel + Ticket Package",
-      "added": [
-        "Cyber Week Sale"
-      ],
-      "removed": [
-        "Black Friday Sale"
-      ],
-      "added_count": 1,
-      "removed_count": 1
-    },
-    {
       "source_id": "six-flags-great-adventure-silver-pass",
       "operator": "Six Flags Great Adventure",
       "url": "https://www.sixflags.com/greatadventure/special-offers",

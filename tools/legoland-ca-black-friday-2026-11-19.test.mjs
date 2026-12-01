@@ -30,6 +30,18 @@ test("LEGOLAND California Black Friday sale is listed unpriced on the Black Frid
   assert.match(u.text, /from \$64 a person online; they started at \$69 online on Nov 14/);
   assert.doesNotMatch(u.text, /tier not named/);
   // The sale ended Nov 29 (re-read Nov 29): listed through then, gone after.
-  if (easternDate() <= "2026-11-29") assert.match(page("black-friday-family-travel-deals.html"), /<h3>LEGOLAND California, Carlsbad, CA<\/h3>/);
-  else assert.doesNotMatch(page("black-friday-family-travel-deals.html"), /<h3>LEGOLAND California, Carlsbad, CA<\/h3>/);
+  if (easternDate() <= "2026-11-29") assert.match(page("black-friday-family-travel-deals.html"), /deals\/black-friday-sale\//);
+  else assert.doesNotMatch(page("black-friday-family-travel-deals.html"), /california\/deals\/black-friday-sale\//);
+});
+
+test("LEGOLAND California Cyber Week sale (read Nov 30) is listed unpriced to Dec 6, then drops", () => {
+  const u = season.unconfirmed.find((x) => x.url.endsWith("/california/deals/cyber-week-sale/"));
+  assert.equal(u.observed_on, "2026-11-30");
+  assert.equal(u.list_until, "2026-12-06");
+  // The sale's ticket "from" price equals the pre-sale online price (Nov 14), so it is never framed as a saving.
+  assert.match(u.text, /from \$69 a person online, the same starting price we saw online on Nov 14/);
+  assert.match(u.text, /doesn't say which pass/);
+  const listed = /california\/deals\/cyber-week-sale\//.test(page("black-friday-family-travel-deals.html"));
+  const today = easternDate();
+  assert.equal(listed, today >= "2026-11-30" && today <= "2026-12-06");
 });

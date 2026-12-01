@@ -236,6 +236,23 @@
       "list_until": "2026-11-29"
     },
     {
+      "operator": "LEGOLAND California, Carlsbad, CA",
+      "deadline": "sale ends Dec 6",
+      "kind": "Theme park sale",
+      "text": "Cyber Week sale to Dec 6. Day tickets from $69 a person online, the same starting price we saw online on Nov 14, before the sales. \"Up to 50%\" is measured against the $139 gate price. Annual passes from $149 each (\"save up to $110\"); the page doesn't say which pass. Hotel + ticket packages from $134 a person a night (based on 2 adults + 2 kids, before tax; resort fee extra) for stays Jan 3 to May 28, 2027, non-refundable. Parking extra.",
+      "lines": [
+        "Cyber Week sale. Day tickets from $69 a person online, the same starting price we saw online on Nov 14, before the sales.",
+        "\"Up to 50%\" is measured against the $139 gate price.",
+        "Annual passes from $149 each (\"save up to $110\"); the page doesn't say which pass. Non-refundable, no monthly payments.",
+        "Hotel + ticket packages from $134 a person a night (based on 2 adults + 2 kids, before tax; resort fee extra).",
+        "Package stays Jan 3 to May 28, 2027, non-refundable. Parking extra."
+      ],
+      "source_label": "LEGOLAND California Cyber Week page",
+      "url": "https://www.legoland.com/california/deals/cyber-week-sale/",
+      "observed_on": "2026-11-30",
+      "list_until": "2026-12-06"
+    },
+    {
       "operator": "LEGOLAND Florida, Winter Haven, FL",
       "deadline": "sale ends Nov 29",
       "kind": "Theme park sale",
