@@ -534,3 +534,13 @@ test("a sale price hides after price_until with its own reason", () => {
   assert.doesNotMatch(card, /\$69|\$276|too old to show/);
   assert.match(card, /sale price we read on Nov 30 showed only to Dec 6; it may have ended/);
 });
+
+test("source line drops the card-wide 'unless noted' date when every source carries its own read date (P3 12-01)", () => {
+  const html = holidayCityPage("san-diego", data, "2026-12-01");
+  const jb = html.match(/<article id="jungle-bells"[\s\S]*?<\/article>/)[0];
+  assert.match(jb, /Zoo tickets \(read Dec 1\)<\/a><\/p>/);
+  assert.doesNotMatch(jb, /unless noted/);
+  // A card with an undated source keeps the suffix.
+  const mixed = sd.events.find((ev) => !ev.sources.every((s) => /\(read /.test(s.label)));
+  if (mixed) assert.match(html.match(new RegExp(`<article id="${mixed.id}"[\\s\\S]*?</article>`))[0], /unless noted\)<\/p>/);
+});
