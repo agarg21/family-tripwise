@@ -1,4 +1,4 @@
-# OWNER (≤4 KB)
+# OWNER (≤6 KB)
 Approved.
 
 ## Decisions
@@ -50,4 +50,5 @@ Approved.
 
 ## Open
 - O52 Open (owner): #9 go/no-go, #18 questions.
-- O54 (11-30): Release q/G09w-atlantis-bf2? Live since f1c7a2d0: listed to Nov 30 (terms Nov 29, page still says Cyber Monday). Branch adds the ended template. QA+design pass; persona 3.87. Rec: yes (merge main first).
+- O54 (11-30): Release q/G09w-atlantis-bf2 (ended-deal template; QA+design pass, persona 3.87)? Rec: yes.
+- O55 (12-01): OWNER limit 6 KB -> 8 KB (Muse 12-01 #1)? Rec: yes.
