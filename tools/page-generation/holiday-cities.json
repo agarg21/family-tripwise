@@ -6350,6 +6350,39 @@
           ]
         }
       ],
+      "christmas_days": {
+        "until": "2026-12-25",
+        "eve_unknown": true,
+        "unknown_inline": true,
+        "unknown_short": {
+          "summerlin-holidays": "Rock Rink and holiday train (Downtown Summerlin)"
+        },
+        "items": [
+          {
+            "id": "ethel-m-cactus-garden",
+            "short": "Ethel M Cactus Garden",
+            "dec24": "open to 8 p.m. (shorter hours; Santa ends Dec 23)",
+            "dec25": "closed"
+          },
+          {
+            "id": "magical-forest",
+            "short": "Magical Forest (Opportunity Village)",
+            "dec24": "open (Dec 24 is on its schedule); regular Thursday hours 5:30 to 9 p.m., Christmas Eve hours not confirmed",
+            "dec25": "closed",
+            "dec25_note": "not on its date list"
+          },
+          {
+            "id": "summerlin-holidays",
+            "short": "Santa Chalet (Downtown Summerlin)",
+            "dec24": "Santa's last day, hours not listed"
+          },
+          {
+            "id": "bass-pro-santa",
+            "short": "Bass Pro Santa",
+            "dec24": "last day, hours not listed (times on its booking page)"
+          }
+        ]
+      },
       "highlights": [
         {
           "id": "ethel-m-cactus-garden",

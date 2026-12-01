@@ -622,6 +622,20 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(chiSection, /as we read them, Nov 9 to Nov 30;/);
   assert.doesNotMatch(chiSection, /#cta-holiday-train|#metra-holiday-train|#navy-pier-nye-fireworks|\$\d/);
   assert.match(chiSection.match(/<details[\s\S]*?<\/details>/)[0], /hours not posted: 5 outings[\s\S]*#garfield-winter-show/);
+  // Las Vegas: Ethel M and Magical Forest closed Dec 25 (Magical Forest: not on its date list); two Santa last days on the Eve.
+  assert.deepEqual(validateChristmasDays(data.cities["las-vegas"]), []);
+  const lvSection = holidayCityPage("las-vegas", data, "2026-12-01").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
+  assert.match(lvSection, /Closed Fri Dec 25:<\/strong> <a href="#ethel-m-cactus-garden">[^\n]*#magical-forest">[^<]*<\/a> \(not on its date list\)\./);
+  assert.match(lvSection, /#ethel-m-cactus-garden">Ethel M Cactus Garden<\/a>: open to 8 p\.m\./);
+  assert.match(lvSection, /as we read them, Nov 10 to Nov 11;/);
+  assert.doesNotMatch(lvSection, /#summerlin-parade|\$\d/);
+  // unknown_inline: no outing is confirmed open Dec 25, so the unknowns are a visible line, not a collapsed list.
+  assert.match(lvSection, /Might be open Thu Dec 24 and Fri Dec 25, check first:<\/strong> <a href="#summerlin-holidays">Rock Rink and holiday train \(Downtown Summerlin\)<\/a>[^\n]*#glittering-lights[^\n]*#enchant-las-vegas[^\n]*\(no Christmas Eve or Day hours posted\)\.<\/li>/);
+  assert.match(holidayCityPage("las-vegas", data, "2026-12-25"), /Might be open Fri Dec 25, check first:[^\n]*\(no Christmas hours posted\)/);
+  assert.match(validateChristmasDays({ ...data.cities["las-vegas"], christmas_days: { ...data.cities["las-vegas"].christmas_days, unknown_inline: "yes", unknown_short: { nope: "x" } } }).join(), /unknown_inline is true or false.*unknown unknown_short nope/);
+  assert.doesNotMatch(lvSection, /<details/);
+  assert.equal(holidayCityPage("las-vegas", data, "2026-12-26").includes("holiday-xmas-title"), false);
+  assert.doesNotMatch(holidayCityPage("las-vegas", data, "2026-12-25"), /Christmas Eve, Thu|Closed Thu Dec 24/);
   // Other cities have no block yet: no section.
   assert.equal(holidayCityPage("boston", data, "2026-12-01").includes("holiday-xmas-title"), false);
   const bad = { ...nyc, christmas_days: { until: "2026-12-24", skip: ["nope"], items: [{ id: "rockefeller-tree", dec25: "maybe" }, { id: "met-christmas-tree", dec24: "$5 entry" }, { id: "bryant-park-rink", dec25: "open" }, { id: "lightscape", dec24: "x", dec25_note: "y" }] } };

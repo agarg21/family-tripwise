@@ -167,6 +167,8 @@ export function validateChristmasDays(city) {
   const errors = [];
   if (!ISO.test(block.until ?? "") || block.until.slice(5) !== "12-25") errors.push("christmas_days: until must be an ISO Dec 25");
   for (const id of block.skip ?? []) if (!city.events.some((ev) => ev.id === id)) errors.push(`christmas_days: unknown skip ${id}`);
+  if (block.unknown_inline !== undefined && typeof block.unknown_inline !== "boolean") errors.push("christmas_days: unknown_inline is true or false");
+  for (const id of Object.keys(block.unknown_short ?? {})) if (!city.events.some((ev) => ev.id === id)) errors.push(`christmas_days: unknown unknown_short ${id}`);
   for (const it of block.items ?? []) {
     if (!city.events.some((ev) => ev.id === it.id)) errors.push(`christmas_days: unknown ${it.id}`);
     if (!["open", "closed", undefined].includes(it.dec25)) errors.push(`christmas_days ${it.id}: dec25 is open, closed or absent`);
@@ -213,6 +215,10 @@ function christmasDaysSection(city, events, today, link) {
   const eveToo = Boolean(block.eve_unknown) && today <= eve;
   const unknownLabel = eveToo && !running.some((ev) => eveListed.has(ev.id)) ? "Christmas Eve and Day" : "Christmas Day";
   const unknownTail = eveToo && running.some((ev) => eveListed.has(ev.id)) ? " (Eve too, unless listed above)" : "";
+  // unknown_inline (persona P2, Las Vegas 12-01): opt-in; when no outing is confirmed open on Dec 25, name the unknowns as a visible
+  // "Might be open" line instead of a collapsed list, so the page answers Christmas Day in plain words.
+  // unknown_short: a shorter name for an unknown outing in that line (Summerlin: Santa ends Dec 24, the rink and train run on).
+  const inline = Boolean(block.unknown_inline) && !openDay.length && running.length > 0;
   const reads = items.map((it) => it.read ?? open.get(it.id).observed_on).sort();
   const readSpan = reads[0] === reads.at(-1) ? short(reads[0]) : `${short(reads[0])} to ${short(reads.at(-1))}`;
   const day = (iso) => `${weekday(iso)} ${short(iso)}`;
@@ -222,8 +228,9 @@ function christmasDaysSection(city, events, today, link) {
           ${eveItems.length > 3 ? `<li><strong>Christmas Eve, ${e(day(eve))}:</strong><ul>${eveItems.map((it) => `<li>${shortLink(it)}: ${e(it.dec24)}</li>`).join("")}</ul></li>` : eveItems.length ? `<li><strong>Christmas Eve, ${e(day(eve))}:</strong> ${end(eveItems.map((it) => `${shortLink(it)}: ${e(it.dec24)}`).join("; "))}.</li>` : ""}${eveClosed.length ? `
           <li><strong>Closed ${e(day(eve))}:</strong> ${eveClosed.map(namedEve).join("; ")}.</li>` : ""}
           ${openDay.length ? `<li><strong>Open ${e(day(xmas))}:</strong> ${openDay.map(named).join("; ")}.</li>` : ""}
-          ${closedDay.length ? `<li><strong>Closed ${e(day(xmas))}:</strong> ${closedDay.map(named).join("; ")}.</li>` : ""}
-        </ul>${running.length ? `
+          ${closedDay.length ? `<li><strong>Closed ${e(day(xmas))}:</strong> ${closedDay.map(named).join("; ")}.</li>` : ""}${inline ? `
+          <li><strong>Might be open ${eveToo ? `${e(day(eve))} and ` : ""}${e(day(xmas))}, check first:</strong> ${running.map((ev) => `<a href="#${e(ev.id)}">${e(block.unknown_short?.[ev.id] ?? ev.name)}</a>`).join("; ")} (no Christmas ${eveToo ? "Eve or Day " : ""}hours posted).</li>` : ""}
+        </ul>${running.length && !inline ? `
         <details class="holiday-news-more"><summary>${unknownLabel} hours not posted${unknownTail}: ${running.length === 1 ? "1 outing" : `${running.length} outings`} in season then</summary><p class="holiday-note">Some run on select dates only. Their cards show dates and regular hours where posted; check before you go.</p><ul class="holiday-picks">${running.map((ev) => `<li>${link(ev)}</li>`).join("")}</ul></details>` : ""}
         <p class="holiday-note">From the organizers' pages as we read them, ${readSpan}; each card shows its sources. Holiday hours change, so check the day before.</p>
       </section>
