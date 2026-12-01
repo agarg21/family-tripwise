@@ -172,11 +172,12 @@ export function validateChristmasDays(city) {
     if (!["open", "closed", undefined].includes(it.dec25)) errors.push(`christmas_days ${it.id}: dec25 is open, closed or absent`);
     if (!it.dec25 && !it.dec24) errors.push(`christmas_days ${it.id}: needs dec24 or dec25`);
     if (it.dec25_note && !it.dec25) errors.push(`christmas_days ${it.id}: dec25_note needs dec25`);
+    if (it.dec24_note && it.dec24 !== "closed") errors.push(`christmas_days ${it.id}: dec24_note needs dec24 "closed"`);
     // The card's own record must speak to Dec 24/25: this block summarises recorded facts, it never adds new ones.
     const ev = city.events.find((x) => x.id === it.id);
     if (ev && !/Dec(ember)?\s(\d{1,2},\s)*2[45]\b|Dec(ember)?\s\d{1,2} to 2[45]\b|Christmas (Eve|Day)|Christmas \(Dec 25\)/.test(JSON.stringify([ev.dates, ev.kids, ev.watch]))) errors.push(`christmas_days ${it.id}: its record says nothing about Dec 24 or 25`);
     if (it.read !== undefined && !ISO.test(it.read)) errors.push(`christmas_days ${it.id}: read must be an ISO date`);
-    if (/\$\d/.test(`${it.dec24 ?? ""} ${it.dec25_note ?? ""}`)) errors.push(`christmas_days ${it.id}: holds a price`);
+    if (/\$\d/.test(`${it.dec24 ?? ""} ${it.dec24_note ?? ""} ${it.dec25_note ?? ""}`)) errors.push(`christmas_days ${it.id}: holds a price`);
   }
   return errors;
 }
@@ -197,23 +198,33 @@ function christmasDaysSection(city, events, today, link) {
   const openDay = items.filter((it) => it.dec25 === "open");
   const closedDay = items.filter((it) => it.dec25 === "closed");
   // The Christmas Eve line leaves after Dec 24 (no past dates on the page).
-  const eveItems = today <= eve ? items.filter((it) => it.dec24) : [];
+  // dec24 "closed": its own "Closed" line, like Dec 25 (persona P2, Chicago 12-01), so the Eve list holds only outings that run.
+  const eveItems = today <= eve ? items.filter((it) => it.dec24 && it.dec24 !== "closed") : [];
+  const eveClosed = today <= eve ? items.filter((it) => it.dec24 === "closed") : [];
+  const namedEve = (it) => `${shortLink(it)}${it.dec24_note ? ` (${e(it.dec24_note)})` : ""}`;
   // skip: outings whose own schedule rules out both days (for example Sundays only), so they are not listed as unknown.
   // An outing with only a Christmas Eve fact that runs past Dec 24 still has no Christmas Day answer: it joins the unknown list.
   const known = new Set([...items.filter((it) => it.dec25 || open.get(it.id).end_on < xmas).map((it) => it.id), ...(block.skip ?? [])]);
   const running = events.filter((ev) => !known.has(ev.id) && ev.start_on <= xmas && ev.end_on >= eve && !ev.end_unconfirmed);
   // read: an item's own read date when its Dec 24-25 fact was read later than the card (persona P2, DC 12-01).
+  // eve_unknown: the unknown list also lacks Christmas Eve hours (persona P2, Chicago 12-01). When some listed outings have an
+  // Eve fact above (Orlando: Now Snowing, Nutcracker), say so instead of claiming no Eve hours for all of them.
+  const eveListed = new Set(eveItems.map((it) => it.id));
+  const eveToo = Boolean(block.eve_unknown) && today <= eve;
+  const unknownLabel = eveToo && !running.some((ev) => eveListed.has(ev.id)) ? "Christmas Eve and Day" : "Christmas Day";
+  const unknownTail = eveToo && running.some((ev) => eveListed.has(ev.id)) ? " (Eve too, unless listed above)" : "";
   const reads = items.map((it) => it.read ?? open.get(it.id).observed_on).sort();
   const readSpan = reads[0] === reads.at(-1) ? short(reads[0]) : `${short(reads[0])} to ${short(reads.at(-1))}`;
   const day = (iso) => `${weekday(iso)} ${short(iso)}`;
   return `      <section class="container page-section" aria-labelledby="holiday-xmas-title">
         <h2 id="holiday-xmas-title">${today <= eve ? `Open on Christmas Eve and Christmas Day ${xmas.slice(0, 4)}?` : `Open on Christmas Day ${xmas.slice(0, 4)}?`}</h2>
         <ul class="holiday-picks">
-          ${eveItems.length > 3 ? `<li><strong>Christmas Eve, ${e(day(eve))}:</strong><ul>${eveItems.map((it) => `<li>${shortLink(it)}: ${e(it.dec24)}</li>`).join("")}</ul></li>` : eveItems.length ? `<li><strong>Christmas Eve, ${e(day(eve))}:</strong> ${end(eveItems.map((it) => `${shortLink(it)}: ${e(it.dec24)}`).join("; "))}.</li>` : ""}
+          ${eveItems.length > 3 ? `<li><strong>Christmas Eve, ${e(day(eve))}:</strong><ul>${eveItems.map((it) => `<li>${shortLink(it)}: ${e(it.dec24)}</li>`).join("")}</ul></li>` : eveItems.length ? `<li><strong>Christmas Eve, ${e(day(eve))}:</strong> ${end(eveItems.map((it) => `${shortLink(it)}: ${e(it.dec24)}`).join("; "))}.</li>` : ""}${eveClosed.length ? `
+          <li><strong>Closed ${e(day(eve))}:</strong> ${eveClosed.map(namedEve).join("; ")}.</li>` : ""}
           ${openDay.length ? `<li><strong>Open ${e(day(xmas))}:</strong> ${openDay.map(named).join("; ")}.</li>` : ""}
           ${closedDay.length ? `<li><strong>Closed ${e(day(xmas))}:</strong> ${closedDay.map(named).join("; ")}.</li>` : ""}
         </ul>${running.length ? `
-        <details class="holiday-news-more"><summary>Christmas Day hours not posted: ${running.length === 1 ? "1 outing" : `${running.length} outings`} in season then</summary><p class="holiday-note">Some run on select dates only. Their cards show dates and regular hours where posted; check before you go.</p><ul class="holiday-picks">${running.map((ev) => `<li>${link(ev)}</li>`).join("")}</ul></details>` : ""}
+        <details class="holiday-news-more"><summary>${unknownLabel} hours not posted${unknownTail}: ${running.length === 1 ? "1 outing" : `${running.length} outings`} in season then</summary><p class="holiday-note">Some run on select dates only. Their cards show dates and regular hours where posted; check before you go.</p><ul class="holiday-picks">${running.map((ev) => `<li>${link(ev)}</li>`).join("")}</ul></details>` : ""}
         <p class="holiday-note">From the organizers' pages as we read them, ${readSpan}; each card shows its sources. Holiday hours change, so check the day before.</p>
       </section>
 `;

@@ -494,7 +494,8 @@ test("R1 #12: NYC compact cards open from a name, cost and date row; nothing dro
   assert.match(nyc, /<details class="holiday-news-more"><summary>\d+ more new this season<\/summary>/);
   assert.equal((nyc.split('<section class="container holiday-news"')[1].split("<details")[0].match(/<li>/g) ?? []).length, 4);
   const chi = holidayCityPage("chicago", undefined, "2026-11-20");
-  assert.doesNotMatch(chi, /holiday-card-compact|holiday-news-more/);
+  // The Christmas Eve/Day section (G16 row 9) reuses the folded-list style; the compact-card layout stays NYC-only.
+  assert.doesNotMatch(chi.replace(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/, ""), /holiday-card-compact|holiday-news-more/);
   assert.match(chi, /<details class="ds-card-more"><summary>Ticket details, tips and sources<\/summary>/);
 });
 
@@ -597,7 +598,7 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(orlSection, /#universal-holidays/);
   // Eve-only facts for outings that run past Dec 24 (Now Snowing to Dec 31, the ballet to Dec 27) still get the Christmas Day unknown line.
   const unknownList = orlSection.match(/<details[\s\S]*?<\/details>/)[0];
-  assert.match(unknownList, /Christmas Day hours not posted: 9 outings in season then/);
+  assert.match(unknownList, /Christmas Day hours not posted \(Eve too, unless listed above\): 9 outings in season then/);
   assert.match(unknownList, /#now-snowing[\s\S]*#orlando-ballet-nutcracker|#orlando-ballet-nutcracker[\s\S]*#now-snowing/);
   assert.doesNotMatch(unknownList, /#bass-pro-santa|#crayola-christmas/);
   // DC: "Dec 22 to 24" (Frost Fair storytimes) counts as the record speaking to Dec 24; ZooLights has no nights Dec 24-25 (skip).
@@ -608,8 +609,21 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(dcSection, /as we read them, Nov 4 to Nov 20;/);
   assert.doesNotMatch(dcSection, /#zoolights|#holiday-market|#mount-vernon|\$\d/);
   assert.match(dcSection.match(/<details[\s\S]*?<\/details>/)[0], /#national-tree[\s\S]*#frost-fair/);
+  // Chicago: ZooLights closed both days (its own read date), Christkindlmarket's last downtown day, 4 closed Dec 25.
+  assert.deepEqual(validateChristmasDays(data.cities.chicago), []);
+  assert.match(validateChristmasDays({ ...data.cities.chicago, christmas_days: { until: "2026-12-25", items: [{ id: "zoolights", dec24: "open", dec24_note: "x" }] } }).join(), /dec24_note needs dec24 "closed"/);
+  const chiSection = holidayCityPage("chicago", data, "2026-12-01").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
+  assert.match(chiSection, /Closed Fri Dec 25:<\/strong> <a href="#zoolights">[\s\S]*#holiday-magic[\s\S]*#winter-wonderfest[\s\S]*#chicago-lightscape/);
+  // Closed on Dec 24 gets its own line, outside the Eve list (persona P2); the unknown list covers both days.
+  assert.match(chiSection, /Closed Thu Dec 24:<\/strong> <a href="#zoolights">ZooLights \(Lincoln Park Zoo\)<\/a>; <a href="#holiday-magic">Holiday Magic \(Brookfield Zoo\)<\/a> \(not on its event dates\)\.<\/li>/);
+  assert.doesNotMatch(chiSection.split("Closed Thu")[0], /#zoolights|#holiday-magic/);
+  assert.match(chiSection, /Christmas Eve and Day hours not posted: 5 outings/);
+  assert.doesNotMatch(holidayCityPage("chicago", data, "2026-12-25"), /Closed Thu Dec 24|Christmas Eve and Day hours/);
+  assert.match(chiSection, /as we read them, Nov 9 to Nov 30;/);
+  assert.doesNotMatch(chiSection, /#cta-holiday-train|#metra-holiday-train|#navy-pier-nye-fireworks|\$\d/);
+  assert.match(chiSection.match(/<details[\s\S]*?<\/details>/)[0], /hours not posted: 5 outings[\s\S]*#garfield-winter-show/);
   // Other cities have no block yet: no section.
-  assert.equal(holidayCityPage("chicago", data, "2026-12-01").includes("holiday-xmas-title"), false);
+  assert.equal(holidayCityPage("boston", data, "2026-12-01").includes("holiday-xmas-title"), false);
   const bad = { ...nyc, christmas_days: { until: "2026-12-24", skip: ["nope"], items: [{ id: "rockefeller-tree", dec25: "maybe" }, { id: "met-christmas-tree", dec24: "$5 entry" }, { id: "bryant-park-rink", dec25: "open" }, { id: "lightscape", dec24: "x", dec25_note: "y" }] } };
   const errors = validateChristmasDays(bad).join("\n");
   assert.match(errors, /until must be an ISO Dec 25/);

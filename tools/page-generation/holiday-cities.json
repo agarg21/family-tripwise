@@ -771,6 +771,7 @@
       ],
       "christmas_days": {
         "until": "2026-12-25",
+        "eve_unknown": true,
         "skip": [
           "holiday-magic-show"
         ],
@@ -4739,6 +4740,53 @@
           "why": "Each has one sensory night, dated on its card."
         }
       ],
+      "christmas_days": {
+        "until": "2026-12-25",
+        "eve_unknown": true,
+        "items": [
+          {
+            "id": "christkindlmarket",
+            "short": "Christkindlmarket downtown",
+            "dec24": "last day, hours not listed (Wrigleyville runs to Dec 31; its Dec 25 hours not posted)"
+          },
+          {
+            "id": "zoolights",
+            "short": "ZooLights (Lincoln Park Zoo)",
+            "read": "2026-11-30",
+            "dec25": "closed",
+            "dec24": "closed"
+          },
+          {
+            "id": "holiday-magic",
+            "short": "Holiday Magic (Brookfield Zoo)",
+            "dec25": "closed",
+            "dec24": "closed",
+            "dec24_note": "not on its event dates"
+          },
+          {
+            "id": "winter-wonderfest",
+            "short": "Winter WonderFest (Navy Pier)",
+            "dec25": "closed",
+            "dec24": "holiday hours, times not posted"
+          },
+          {
+            "id": "chicago-lightscape",
+            "short": "Lightscape (Botanic Garden)",
+            "dec25": "closed",
+            "dec24": "hours not posted"
+          },
+          {
+            "id": "long-grove-vintage-holidays",
+            "short": "Long Grove Vintage Holidays",
+            "dec24": "last day, no schedule posted for it"
+          },
+          {
+            "id": "bass-pro-santa",
+            "short": "Bass Pro Santa (Bolingbrook)",
+            "dec24": "last day, hours not listed"
+          }
+        ]
+      },
       "also": {
         "observed_on": "2026-11-04",
         "source_label": "Choose Chicago news release",
