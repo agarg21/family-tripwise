@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-01 transactions=7
-run: {id: 2026-12-01T15:04Z, started_at: 2026-12-01T15:04Z}
-last_public_release: 7f2ae8f3 SD Christmas cards drop past dates from Good to know (Skating, Jungle Bells Santa, Jingle Jets nights left; stepped from/until parts; live)
+today: 2026-12-01 transactions=8
+run: none
+last_public_release: 23b62d79 NYC Christmas page: "Open on Christmas Eve and Christmas Day 2026?" from recorded card facts (live)
 active: none
 
 ## Holds (what, unblock)
@@ -29,9 +29,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 in 11-29 snapshot (195 pages) | ≥7 |
 
 ## Last run
+- 12-01 15:04Z released 23b62d79 (live): NYC Christmas page answers what is open/closed Dec 24-25 from facts already on its cards (Rockefeller tree lit 24 h; Grand Central, Met, AMNH, Times Square wall, Merchant's House closed; 11 more "no Christmas hours posted"). Integrity PASS_WITH_P3 c2, design 4.1, persona 4.0 (clarity 5/4/4). Next: other cities' christmas_days blocks (calendar row 9); new normal trend flag Universal Orlando passes.
 - 12-01 14:05Z no release: 3 trend flags closed (DC Heurich Christmas Markt Dec 3-6: organiser page has no price/hours/kids rules, Humanitix not granted; NYC Nutcracker roundup and Orlando drive-in: leads/not trip items). Union Square market: still no readable official page (hold Dec 7).
 - 12-01 13:05Z G09w: SeaWorld Orlando "Reindeer Run Offer" flags = participants-only ticket ($77.99, to Dec 20); no card, no post; flags deleted. No release.
 - 12-01 12:05Z released 7f2ae8f3 (live): SD Christmas page "Good to know" lines no longer show past dates (Skating Nov 30 closure, Jungle Bells Santa Nov 27-29, Jingle Jets Nov nights); stepped from/until parts self-trim; validator checks dated parts. Integrity PASS_WITH_P3 c2, design 4.0, persona 3.83 (D34; clarity 4/4/4). 2 new normal trend flags (NYC Nutcracker, DC Heurich Markt).
 - 12-01 11:04Z released b0886198 (live): holiday card source line no longer ends "(read Nov 1 unless noted)" when every source carries its own read date (5 cards: SD Jungle Bells/Wild Holidays, Orlando Gatorland/Crayola, DC USDA market). Integrity PASS_WITH_P3, design 4.0, persona 4.17 (clarity 5/4/4).
-- 12-01 10:04Z released 49e793b0 (live): SD Christmas Jungle Bells + Wild Holidays prices (Nov 1, would hide Dec 2) re-read Dec 1, unchanged ($78/$68; Value Days $73/$63). Integrity PASS_WITH_P3, design 4.0, persona 4.2 (clarity 4/5/4).
-- 12-01 09:04Z released 66e3c113 (live): BF page soonest line named LEGOLAND NY Dec 2 while Beaches/Westgate/NCL had Dec 1 deadlines; now adds "Three sales we can't price have earlier deadlines, today, December 1". Integrity PASS_WITH_P3 c2, design 4.0, persona 3.6 (D34; clarity 4/4/4).
