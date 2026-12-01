@@ -366,7 +366,8 @@
           "cost_low": 272,
           "cost_high": 292,
           "cost_basis": "$78 ages 12+, $68 ages 3 to 11; online Value Days $73 / $63 where offered",
-          "cost_read": "price checked Nov 1",
+          "cost_read": "price checked Dec 1",
+          "price_observed_on": "2026-12-01",
           "kids": [
             "Light shows from 5 p.m., kids' stage shows and roaming performers",
             "Santa's Factory photo spot at Treetops Plaza"
@@ -382,7 +383,7 @@
               "url": "https://zoo.sandiegozoo.org/jungle-bells"
             },
             {
-              "label": "Zoo tickets",
+              "label": "Zoo tickets (read Dec 1)",
               "url": "https://zoo.sandiegozoo.org/tickets"
             }
           ]
@@ -455,7 +456,8 @@
           "cost_low": 272,
           "cost_high": 292,
           "cost_basis": "$78 ages 12+, $68 ages 3 to 11; online Value Days $73 / $63 where offered",
-          "cost_read": "price checked Nov 1",
+          "cost_read": "price checked Dec 1",
+          "price_observed_on": "2026-12-01",
           "kids": [
             "Story time from 4 p.m., musical tunnel of light 5 to 8 p.m.",
             "Photo with Santa at Safari Base Camp on listed dates"
@@ -471,7 +473,7 @@
               "url": "https://sdzsafaripark.org/wild-holidays"
             },
             {
-              "label": "Park tickets",
+              "label": "Park tickets (read Dec 1)",
               "url": "https://sdzsafaripark.org/tickets"
             }
           ]
