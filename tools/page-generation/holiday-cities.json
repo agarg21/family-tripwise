@@ -769,6 +769,51 @@
           "why": "The costliest outing we could price, with a midnight finish, so weigh it against your kids' bedtime."
         }
       ],
+      "christmas_days": {
+        "until": "2026-12-25",
+        "skip": [
+          "holiday-magic-show"
+        ],
+        "items": [
+          {
+            "id": "crayola-christmas",
+            "short": "Crayola Colorful Christmas",
+            "dec25": "closed",
+            "dec24": "10 a.m. to 4 p.m."
+          },
+          {
+            "id": "frontyard",
+            "short": "Frontyard Holiday Festival",
+            "dec25": "closed",
+            "dec24": "closed"
+          },
+          {
+            "id": "orlando-ballet-nutcracker",
+            "short": "Orlando Ballet Nutcracker",
+            "dec24": "family show at 1 p.m. (one theater note says 2 p.m.; confirm before you buy)"
+          },
+          {
+            "id": "orlando-shakes-christmas-carol",
+            "short": "Orlando Shakes Christmas Carol",
+            "dec24": "last date, show time not listed"
+          },
+          {
+            "id": "disney-springs",
+            "short": "Disney Springs Santa",
+            "dec24": "last day, virtual queue only"
+          },
+          {
+            "id": "bass-pro-santa",
+            "short": "Bass Pro Santa",
+            "dec24": "last day, hours not listed"
+          },
+          {
+            "id": "now-snowing",
+            "short": "Now Snowing",
+            "dec24": "final night for Santa photos"
+          }
+        ]
+      },
       "also": {
         "observed_on": "2026-11-04",
         "source_label": "Visit Orlando guide",
@@ -3386,7 +3431,7 @@
           {
             "id": "bfpl-santa",
             "short": "Brookfield Place Santa",
-            "dec24": "last day; hours not listed"
+            "dec24": "last day, hours not listed"
           }
         ]
       },

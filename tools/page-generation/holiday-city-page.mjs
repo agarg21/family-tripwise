@@ -174,7 +174,7 @@ export function validateChristmasDays(city) {
     if (it.dec25_note && !it.dec25) errors.push(`christmas_days ${it.id}: dec25_note needs dec25`);
     // The card's own record must speak to Dec 24/25: this block summarises recorded facts, it never adds new ones.
     const ev = city.events.find((x) => x.id === it.id);
-    if (ev && !/Dec(ember)?\s2[45]|Christmas (Eve|Day)|Christmas \(Dec 25\)/.test(JSON.stringify([ev.dates, ev.kids, ev.watch]))) errors.push(`christmas_days ${it.id}: its record says nothing about Dec 24 or 25`);
+    if (ev && !/Dec(ember)?\s(\d{1,2},\s)*2[45]\b|Christmas (Eve|Day)|Christmas \(Dec 25\)/.test(JSON.stringify([ev.dates, ev.kids, ev.watch]))) errors.push(`christmas_days ${it.id}: its record says nothing about Dec 24 or 25`);
     if (/\$\d/.test(`${it.dec24 ?? ""} ${it.dec25_note ?? ""}`)) errors.push(`christmas_days ${it.id}: holds a price`);
   }
   return errors;
@@ -190,6 +190,7 @@ function christmasDaysSection(city, events, today, link) {
   // short: a shorter link name for these dense lists (design P3); the card keeps the full name.
   const shortLink = (it) => `<a href="#${e(it.id)}">${e(it.short ?? open.get(it.id).name)}</a>`;
   const named = (it) => `${shortLink(it)}${it.dec25_note ? ` (${e(it.dec25_note)})` : ""}`;
+  // More than 3 Christmas Eve items: one per line (design P3, NYC 12-01); up to 3 stay on one line.
   // One closing period for the line, even when the last item ends in "p.m." (no "..").
   const end = (v) => v.replace(/[.\s]+$/, "");
   const openDay = items.filter((it) => it.dec25 === "open");
@@ -197,7 +198,8 @@ function christmasDaysSection(city, events, today, link) {
   // The Christmas Eve line leaves after Dec 24 (no past dates on the page).
   const eveItems = today <= eve ? items.filter((it) => it.dec24) : [];
   // skip: outings whose own schedule rules out both days (for example Sundays only), so they are not listed as unknown.
-  const known = new Set([...items.map((it) => it.id), ...(block.skip ?? [])]);
+  // An outing with only a Christmas Eve fact that runs past Dec 24 still has no Christmas Day answer: it joins the unknown list.
+  const known = new Set([...items.filter((it) => it.dec25 || open.get(it.id).end_on < xmas).map((it) => it.id), ...(block.skip ?? [])]);
   const running = events.filter((ev) => !known.has(ev.id) && ev.start_on <= xmas && ev.end_on >= eve && !ev.end_unconfirmed);
   const reads = items.map((it) => open.get(it.id).observed_on).sort();
   const readSpan = reads[0] === reads.at(-1) ? short(reads[0]) : `${short(reads[0])} to ${short(reads.at(-1))}`;
@@ -205,11 +207,11 @@ function christmasDaysSection(city, events, today, link) {
   return `      <section class="container page-section" aria-labelledby="holiday-xmas-title">
         <h2 id="holiday-xmas-title">${today <= eve ? `Open on Christmas Eve and Christmas Day ${xmas.slice(0, 4)}?` : `Open on Christmas Day ${xmas.slice(0, 4)}?`}</h2>
         <ul class="holiday-picks">
-          ${eveItems.length ? `<li><strong>Christmas Eve, ${e(day(eve))}:</strong> ${end(eveItems.map((it) => `${shortLink(it)}: ${e(it.dec24)}`).join("; "))}.</li>` : ""}
+          ${eveItems.length > 3 ? `<li><strong>Christmas Eve, ${e(day(eve))}:</strong><ul>${eveItems.map((it) => `<li>${shortLink(it)}: ${e(it.dec24)}</li>`).join("")}</ul></li>` : eveItems.length ? `<li><strong>Christmas Eve, ${e(day(eve))}:</strong> ${end(eveItems.map((it) => `${shortLink(it)}: ${e(it.dec24)}`).join("; "))}.</li>` : ""}
           ${openDay.length ? `<li><strong>Open ${e(day(xmas))}:</strong> ${openDay.map(named).join("; ")}.</li>` : ""}
           ${closedDay.length ? `<li><strong>Closed ${e(day(xmas))}:</strong> ${closedDay.map(named).join("; ")}.</li>` : ""}
         </ul>${running.length ? `
-        <details class="holiday-news-more"><summary>${running.length} more outings on then: no Christmas hours posted</summary><p class="holiday-note">Their cards show regular hours where posted; check before you go.</p><ul class="holiday-picks">${running.map((ev) => `<li>${link(ev)}</li>`).join("")}</ul></details>` : ""}
+        <details class="holiday-news-more"><summary>${running.length} more outings in season then: no Christmas Day hours posted</summary><p class="holiday-note">Some run on select dates only. Their cards show dates and regular hours where posted; check before you go.</p><ul class="holiday-picks">${running.map((ev) => `<li>${link(ev)}</li>`).join("")}</ul></details>` : ""}
         <p class="holiday-note">From the organizers' pages as we read them, ${readSpan}; each card shows its sources. Holiday hours change, so check the day before.</p>
       </section>
 `;

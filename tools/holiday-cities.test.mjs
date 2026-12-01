@@ -571,7 +571,7 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(dec1, /Open on Christmas Eve and Christmas Day 2026\?/);
   // Date order: Christmas Eve first.
   assert.ok(dec1.indexOf("Christmas Eve, Thu Dec 24:") < dec1.indexOf("Open Fri Dec 25:"));
-  assert.match(dec1, /no Christmas hours posted/);
+  assert.match(dec1, /no Christmas Day hours posted/);
   assert.doesNotMatch(dec1, /\.\.<\/li>/);
   assert.match(dec1, /6:30\u00a0p\.m\.;/);
   // From Dec 25 Brookfield Santa (to Dec 24) has gone, so the Eve line would end "p.m."; on Dec 24 it ends with one period.
@@ -586,6 +586,20 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(dec25, /Open on Christmas Day 2026\?/);
   assert.doesNotMatch(dec25, /Christmas Eve|Dec 24/);
   assert.equal(section("2026-12-26"), "");
+  // Orlando: a closed-days list ("closed Dec 14, 15, 24, 25") counts as the record speaking to Dec 24-25.
+  const orl = data.cities.orlando;
+  assert.deepEqual(validateChristmasDays(orl), []);
+  const orlSection = holidayCityPage("orlando", data, "2026-12-01").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
+  assert.match(orlSection, /Closed Fri Dec 25:[^\n]*#crayola-christmas[^\n]*#frontyard/);
+  assert.match(orlSection, /Christmas Eve, Thu Dec 24:<\/strong><ul><li><a href="#crayola-christmas">Crayola Colorful Christmas<\/a>: 10.a\.m\. to 4.p\.m\.<\/li>/);
+  // The magic show lists no dates Dec 13 to Jan 1 (skip), and outings over by Dec 23 are not "on then".
+  assert.doesNotMatch(orlSection, /#holiday-magic-show|#mickeys-party|#lake-eola|\$\d/);
+  assert.match(orlSection, /#universal-holidays/);
+  // Eve-only facts for outings that run past Dec 24 (Now Snowing to Dec 31, the ballet to Dec 27) still get the Christmas Day unknown line.
+  const unknownList = orlSection.match(/<details[\s\S]*?<\/details>/)[0];
+  assert.match(unknownList, /9 more outings in season then/);
+  assert.match(unknownList, /#now-snowing[\s\S]*#orlando-ballet-nutcracker|#orlando-ballet-nutcracker[\s\S]*#now-snowing/);
+  assert.doesNotMatch(unknownList, /#bass-pro-santa|#crayola-christmas/);
   // Other cities have no block yet: no section.
   assert.equal(holidayCityPage("chicago", data, "2026-12-01").includes("holiday-xmas-title"), false);
   const bad = { ...nyc, christmas_days: { until: "2026-12-24", skip: ["nope"], items: [{ id: "rockefeller-tree", dec25: "maybe" }, { id: "met-christmas-tree", dec24: "$5 entry" }, { id: "bryant-park-rink", dec25: "open" }, { id: "lightscape", dec24: "x", dec25_note: "y" }] } };
