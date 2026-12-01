@@ -2559,6 +2559,35 @@
           "why": "Two nights only, with a lit maze, a camel and fireworks."
         }
       ],
+      "christmas_days": {
+        "until": "2026-12-25",
+        "skip": [
+          "zoolights"
+        ],
+        "items": [
+          {
+            "id": "seasons-greenings",
+            "short": "Season's Greenings (Botanic Garden)",
+            "dec25": "closed"
+          },
+          {
+            "id": "twb-nutcracker",
+            "short": "Washington Ballet Nutcracker",
+            "dec24": "shows at 11 a.m. and 4 p.m.",
+            "read": "2026-11-20"
+          },
+          {
+            "id": "frost-fair",
+            "short": "Folger Frost Fair",
+            "dec24": "free family storytime at 10:30 a.m."
+          },
+          {
+            "id": "bass-pro-santa",
+            "short": "Bass Pro Santa (Hanover, MD)",
+            "dec24": "last day; check the store's booking page for Santa slots"
+          }
+        ]
+      },
       "also": {
         "observed_on": "2026-11-04",
         "source_label": "Destination DC December guide",
