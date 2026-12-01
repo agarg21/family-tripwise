@@ -41,34 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l396a845c880a": "2026-12-01T02:00Z",
-    "tc2dddcc8a7b5": "2026-12-01T02:00Z",
-    "l73244ea7a8de": "2026-12-01T02:00Z",
-    "tf745abd24df4": "2026-12-01T02:00Z",
-    "ld39a89d9a3d2": "2026-12-01T02:00Z",
-    "t1cdf2570bb16": "2026-12-01T02:00Z",
-    "l8418f8708a04": "2026-12-01T02:00Z",
-    "t76a3cd74b944": "2026-12-01T02:00Z",
-    "lfb008f67e7a4": "2026-12-01T02:00Z",
-    "tc5e26efaa424": "2026-12-01T02:00Z",
-    "l3337a9b32851": "2026-12-01T03:00Z",
-    "td111f9aef013": "2026-12-01T03:00Z",
-    "l0132c6a878c4": "2026-12-01T03:00Z",
-    "t612b63ac3186": "2026-12-01T03:00Z",
-    "l647b5916ff1d": "2026-12-01T03:00Z",
-    "t90d46b2db57c": "2026-12-01T03:00Z",
-    "l93acdf90b48f": "2026-12-01T03:00Z",
-    "td7838084670b": "2026-12-01T03:00Z",
-    "l473292e067f8": "2026-12-01T03:00Z",
-    "t7f6889267a2c": "2026-12-01T03:00Z",
-    "l344fd0ebdec4": "2026-12-01T03:00Z",
-    "tf7de8753a7d3": "2026-12-01T03:00Z",
-    "l21447a21917f": "2026-12-01T04:00Z",
-    "t7c61cf9adce1": "2026-12-01T04:00Z",
-    "lef1e43be2e34": "2026-12-01T04:00Z",
-    "t203ad283ad36": "2026-12-01T04:00Z",
-    "l9c3ae1b328f3": "2026-12-01T04:00Z",
-    "tb6a5d4917fa0": "2026-12-01T04:00Z",
     "l5ac08fe8e1d5": "2026-12-01T05:00Z",
     "td9ae0c679a00": "2026-12-01T05:00Z",
     "l29dbd35d10ed": "2026-12-01T05:00Z",
@@ -618,9 +590,18 @@
     "l7086c579acaa": "2026-12-06T01:00Z",
     "t43914041bb2d": "2026-12-06T01:00Z",
     "l21aa9dc2e403": "2026-12-06T01:00Z",
-    "t0215b9f66d17": "2026-12-06T01:00Z"
+    "t0215b9f66d17": "2026-12-06T01:00Z",
+    "le2d1f2adb99b": "2026-12-06T04:00Z",
+    "t2f2822bde8bb": "2026-12-06T04:00Z",
+    "ld1c094bc9f71": "2026-12-06T04:00Z",
+    "tb10506eb4a75": "2026-12-06T04:00Z",
+    "l2649639d9cee": "2026-12-06T04:00Z",
+    "t7275bbc8f0a1": "2026-12-06T04:00Z"
   },
   "recent": [
+    {"k":"d1c094bc9f71","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/former-palm-beach-county-clerk-remain-jailed/74571220","h":"Appeals court orders former Palm Beach County clerk to remain jailed before trial","p":"2026-12-01T03:37Z","fs":"2026-12-01T04:04Z","t":"2026-12-01T03:37Z","s":4,"g":{"fit":["city:Orlando (local outlet)","family:child"],"novelty":["published<24h"],"actionable":["place:palm beach"]},"e":["palm beach"]},
+    {"k":"2649639d9cee","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/dc/2026/11/ovechkins-latest-assist-helps-kids-battling-cancer-at-medstar-georgetown-hospital/","h":"Ovechkin's latest assist helps kids battling cancer at MedStar Georgetown Hospital","p":"2026-12-01T03:07Z","fs":"2026-12-01T04:04Z","t":"2026-12-01T03:07Z","s":7,"g":{"fit":["city:Washington DC","family:kids"],"novelty":["first","published<24h"],"actionable":["price:$2"]},"f":"t-06b22b7293","pr":"normal"},
+    {"k":"e2d1f2adb99b","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/10-improv-night/2026-11-30/","h":"$10 Improv Night","p":"2026-12-01T03:00Z","fs":"2026-12-01T04:04Z","t":"2026-12-01T03:00Z","s":6,"g":{"fit":["city:Chicago (local outlet)","family:kids"],"novelty":["new","published<24h"],"actionable":["price:$1"]}},
     {"k":"21aa9dc2e403","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/weather/chicago-could-break-27-year-record-for-latest-first-snow/","h":"Chicago could break 27-year record for latest first snow","p":"2026-12-01T00:35Z","fs":"2026-12-01T01:04Z","t":"2026-12-01T00:35Z","s":7,"g":{"fit":["city:Chicago","topic:snow"],"novelty":["first","new","published<24h"],"actionable":["date:sunday"]},"f":"t-3a326f1dbf","pr":"normal"},
     {"k":"6e25319e9e4e","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/decades-old-industrial-pollution-impacting-families-in-brooklyn/","h":"Decades-old industrial pollution impacting families in Brooklyn","p":"2026-11-30T23:47Z","fs":"2026-12-01T00:05Z","t":"2026-11-30T23:47Z","s":6,"g":{"fit":["city:New York City","family:families"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"70e6fd49b9fe","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/news/politics/data-centers-virginia-loudoun-county-transmission-lines-bipartisan-american-affordability-and-jobs-ac/65-d728324c-9640-4297-bb1c-b8706a6b31d5","h":"House to vote on bill that critics say would limit public input on Virginia power lines","p":"2026-11-30T23:27Z","fs":"2026-12-01T00:05Z","t":"2026-11-30T23:27Z","s":3,"g":{"fit":["city:Washington DC (local outlet)","family:families"],"novelty":["published<24h"],"actionable":[]}},
@@ -635,7 +616,6 @@
     {"k":"2d10c5a8e8bd","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/arts/photos-multicultural-party-fusionfest-took-over-loch-haven-park/","h":"Photos: Multicultural party FusionFest took over Loch Haven Park","p":"2026-11-30T20:14Z","fs":"2026-11-30T21:05Z","t":"2026-11-30T20:14Z","s":9,"g":{"fit":["city:Orlando","family:family","topic:holiday"],"novelty":["debut","this year","first","published<24h"],"actionable":["place:loch haven park"]},"e":["loch haven park"],"f":"t-f749d583bb","pr":"normal"},
     {"k":"b79d810e1c67","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/sanford-seeks-help-naming-its-newest-holiday-nutcracker-character/L5HEFO6HY5FILJTFMWTVQNN7YI/","h":"Sanford seeks help naming its newest holiday nutcracker character","p":"2026-11-30T18:47Z","fs":"2026-11-30T19:06Z","t":"2026-11-30T18:47Z","s":6,"g":{"fit":["city:Orlando (local outlet)","topic:holiday,nutcracker"],"novelty":["new","published<24h"],"actionable":["date:december 10"]}},
     {"k":"d8f611cab275","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/9-children-receive-custom-therapy-bikes-nemours-childrens-hospital-orlando/XGI5PNWKIJAFBN2NPSXHQZCV7I/","h":"9 children to receive custom therapy bikes at Nemours Children's Hospital in Orlando","p":"2026-11-30T18:43Z","fs":"2026-11-30T19:06Z","t":"2026-11-30T18:43Z","s":6,"g":{"fit":["city:Orlando","family:children","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"c8f1756bf2ec","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/battery-park-city-construction-art-gallery-children/","h":"More than 50 NYC kids turned 300 feet of Lower Manhattan construction fencing into 'A Children's Garden' for a new Batt…","p":"2026-11-30T18:40Z","fs":"2026-11-30T19:06Z","t":"2026-11-30T18:40Z","s":10,"g":{"fit":["city:New York City","family:kids","topic:thanksgiving,parade"],"novelty":["new","published<24h"],"actionable":["date:thanksgiving day","place:children's garden"]},"b":["instagram"],"e":["children's garden","battery park"],"f":"t-8668282d25","pr":"normal"},
-    {"k":"51e30bfd3a9c","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/thanksgiving-may-be-over-but-the-holiday-travel-rush-is-not/","h":"Thanksgiving may be over, but the holiday travel rush is not","p":"2026-11-30T18:33Z","fs":"2026-11-30T19:06Z","t":"2026-11-30T18:33Z","s":8,"g":{"fit":["city:New York City","family:families","topic:thanksgiving,holiday"],"novelty":["new","published<24h"],"actionable":[]},"f":"t-9449e19bae","pr":"normal"}
+    {"k":"c8f1756bf2ec","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/battery-park-city-construction-art-gallery-children/","h":"More than 50 NYC kids turned 300 feet of Lower Manhattan construction fencing into 'A Children's Garden' for a new Batt…","p":"2026-11-30T18:40Z","fs":"2026-11-30T19:06Z","t":"2026-11-30T18:40Z","s":10,"g":{"fit":["city:New York City","family:kids","topic:thanksgiving,parade"],"novelty":["new","published<24h"],"actionable":["date:thanksgiving day","place:children's garden"]},"b":["instagram"],"e":["children's garden","battery park"],"f":"t-8668282d25","pr":"normal"}
   ]
 }
