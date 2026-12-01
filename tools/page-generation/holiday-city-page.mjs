@@ -23,7 +23,8 @@ const priceReadOn = (ev) => ev.price_observed_on ?? ev.observed_on;
 export const priceIsFresh = (ev, today = easternDate()) => ageDays(priceReadOn(ev), today) <= MAX_PRICE_AGE_DAYS && !(ev.price_until && today > ev.price_until);
 const priced = (ev) => ev.cost_low > 0;
 // A field may be a string or dated parts: [{ text, until }, "always"]. Parts past their date drop, and a part-list that ends up empty renders nothing.
-const dated = (v, today) => (Array.isArray(v) ? v.filter((p) => typeof p === "string" || today <= p.until).map((p) => (typeof p === "string" ? p : p.text)).join(" ") : v ?? "");
+// A part may also carry `from`, so stepped parts (a shrinking "nights left" list) show one at a time.
+const dated = (v, today) => (Array.isArray(v) ? v.filter((p) => typeof p === "string" || (today <= p.until && !(p.from && today < p.from))).map((p) => (typeof p === "string" ? p : p.text)).join(" ") : v ?? "");
 
 export function validateHolidayCity(city) {
   const errors = [];
@@ -35,7 +36,8 @@ export function validateHolidayCity(city) {
     if (!ev.sources?.length) errors.push(`${ev.id}: sources`);
     for (const src of ev.sources ?? []) if (!/^https:\/\//.test(src.url ?? "") || !src.label) errors.push(`${ev.id}: source`);
     // Dollar text must be able to hide when the read goes stale.
-    for (const key of ["cost_note", "watch", "dates", "figure_note_priced", "place", "table_when", "answer_when"]) if (/\$\d/.test(ev[key] ?? "")) errors.push(`${ev.id}: ${key} holds a price`);
+    for (const key of ["cost_note", "watch", "dates", "figure_note_priced", "place", "table_when", "answer_when"]) if (/\$\d/.test(Array.isArray(ev[key]) ? ev[key].map((x) => (typeof x === "string" ? x : x.text)).join(" ") : ev[key] ?? "")) errors.push(`${ev.id}: ${key} holds a price`);
+    for (const key of ["watch", "extra", "cost_note"]) for (const x of Array.isArray(ev[key]) ? ev[key] : []) if (typeof x !== "string" && (!x.text || !ISO.test(x.until ?? "") || (x.from && !(ISO.test(x.from) && x.from <= x.until)))) errors.push(`${ev.id}: ${key} part needs text and an ISO until`);
     if (/\$\d/.test(ev.extra) && !ev.extra_stale) errors.push(`${ev.id}: extra needs extra_stale`);
     if (ev.extra_observed_on && !ISO.test(ev.extra_observed_on)) errors.push(`${ev.id}: bad extra_observed_on`);
     if (ev.price_until && !ISO.test(ev.price_until)) errors.push(`${ev.id}: bad price_until`);

@@ -281,7 +281,13 @@
           "extra_stale": "Parking; helmets, bring your own.",
           "cost_note": "No separate child price. No refund if a small child decides not to skate.",
           "cost_priced": "$40 to $45 through Dec 17, $45 from Dec 18; $35 before noon on select dates and all day Dec 1 and 8.",
-          "watch": "No skate aids are offered. Weekday openings Dec 1 to 17 are 4 p.m. (Fri 2 p.m.). Closed 4 to 6 p.m. Nov 30.",
+          "watch": [
+            "No skate aids are offered. Weekday openings Dec 1 to 17 are 4 p.m. (Fri 2 p.m.).",
+            {
+              "text": "Closed 4 to 6 p.m. Nov 30.",
+              "until": "2026-11-30"
+            }
+          ],
           "observed_on": "2026-11-04",
           "sources": [
             {
@@ -375,7 +381,22 @@
           "extra": "The page doesn't say if Santa photos cost extra. We didn't see a parking price.",
           "extra_stale": "The page doesn't say if Santa photos cost extra. We didn't see a parking price.",
           "cost_note": "Activities are included with every zoo ticket, except on Dec 24.",
-          "watch": "Santa is also there on Nov 27 to 29 and some December weekends, noon to 4 or 6 p.m. We didn't confirm which Value Days fall in these dates.",
+          "watch": [
+            {
+              "text": "Santa is also there on Nov 27 to 29 and some December weekends, noon to 4 or 6 p.m.",
+              "until": "2026-11-29"
+            },
+            {
+              "text": "Santa is also there on Dec 5 to 6 and 12 to 13, before Jungle Bells starts, noon to 4 or 6 p.m.",
+              "until": "2026-12-06"
+            },
+            {
+              "text": "Santa is also there on Dec 12 to 13, before Jungle Bells starts, noon to 4 or 6 p.m.",
+              "from": "2026-12-07",
+              "until": "2026-12-13"
+            },
+            "We didn't confirm which Value Days fall in these dates."
+          ],
           "observed_on": "2026-11-01",
           "sources": [
             {
@@ -527,7 +548,36 @@
           ],
           "extra": "We didn't see a parking price.",
           "cost_note": "Prices show only as images on the museum's page, so we can't quote them. Tickets are sold online only, not on site; Midway members get 20% off.",
-          "watch": "Nights: Nov 27 to 29, Dec 4 to 6, 11 to 13, 17 to 23, 26 to 30. Nov 29 and Dec 5 are dog nights. Rain or shine, no refunds or exchanges.",
+          "watch": [
+            {
+              "text": "Nights: Nov 27 to 29, Dec 4 to 6, 11 to 13, 17 to 23, 26 to 30. Nov 29 and Dec 5 are dog nights.",
+              "until": "2026-11-29"
+            },
+            {
+              "text": "Nights left: Dec 4 to 6, 11 to 13, 17 to 23 and 26 to 30.",
+              "until": "2026-12-06"
+            },
+            {
+              "text": "Nights left: Dec 11 to 13, 17 to 23 and 26 to 30.",
+              "from": "2026-12-07",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Nights left: Dec 17 to 23 and 26 to 30.",
+              "from": "2026-12-14",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Nights left: Dec 26 to 30.",
+              "from": "2026-12-24",
+              "until": "2026-12-30"
+            },
+            {
+              "text": "Dec 5 is a dog night.",
+              "until": "2026-12-05"
+            },
+            "Rain or shine, no refunds or exchanges."
+          ],
           "observed_on": "2026-11-17",
           "sources": [
             {

@@ -544,3 +544,17 @@ test("source line drops the card-wide 'unless noted' date when every source carr
   const mixed = sd.events.find((ev) => !ev.sources.every((s) => /\(read /.test(s.label)));
   if (mixed) assert.match(html.match(new RegExp(`<article id="${mixed.id}"[\\s\\S]*?</article>`))[0], /unless noted\)<\/p>/);
 });
+
+test("stepped dated parts show one at a time and never list nights already past", () => {
+  const data = holidayCitiesData();
+  const goodToKnow = (day) => holidayCityPage("san-diego", data, day).match(/Good to know:<\/strong> Nights left:[^<]*/)?.[0] ?? "";
+  assert.match(goodToKnow("2026-12-01"), /Nights left: Dec 4 to 6, 11 to 13/);
+  assert.equal((goodToKnow("2026-12-07").match(/Nights left/g) ?? []).length, 1);
+  assert.doesNotMatch(goodToKnow("2026-12-07"), /Dec 4 to 6|dog night/);
+  assert.match(goodToKnow("2026-12-24"), /Nights left: Dec 26 to 30\. Rain/);
+  assert.equal(goodToKnow("2026-12-31"), "");
+  const bad = { ...data.cities["san-diego"], events: data.cities["san-diego"].events.map((ev) => (ev.id === "jingle-jets" ? { ...ev, watch: [{ text: "x", until: "2026-12-06", from: "2026-12-07" }, { text: "$5 off", until: "2026-12-06" }] } : ev)) };
+  const errors = validateHolidayCity(bad).join("\n");
+  assert.match(errors, /jingle-jets: watch part needs text and an ISO until/);
+  assert.match(errors, /jingle-jets: watch holds a price/);
+});
