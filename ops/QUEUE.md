@@ -39,7 +39,7 @@ Released: batches 1-3r, itineraries 4b-4e, Cancun table, Boston, LV itinerary (S
 
 ## G13 Quality program (owner D62, 11-29; docs/plan/quality-program-2026-12.md)
 open · L · owner: D62 Approved · gate: none
-1) Weekly by-code audit, one ranked score per page → ops/page-quality/. 2) Upgrade top-down (NYC hotels, Chicago hotels, SD stay, LV teens, NYC teens, rest of hotels/things-to-do, itineraries) to the London layout and current reviews; source words per fact; one record per hotel. 3) Experiments in ops/experiments.md (titles only at 100+ impressions/28d). See plan.
+1) Done 11-30 (0b10e37b): `node tools/page-audit.mjs --write` Mondays → ops/page-quality/<date>-audit.md (ranked; top: NYC, Chicago, LV, SD hotels, NYC teens). Not yet scored: price samples current, 60-day merge flag, phone height; P3s: links_in counts nav, short price notes count as long paras. 2) Upgrade top-down (NYC hotels, Chicago hotels, SD stay, LV teens, NYC teens, rest of hotels/things-to-do, itineraries) to the London layout and current reviews; source words per fact; one record per hotel. 3) Experiments in ops/experiments.md (titles only at 100+ impressions/28d). See plan.
 
 ## G09w Deal-watch flags (recurring; keep this item open)
 open · S · owner: D15 Approved · gate: ops/deal-watch/flags.json has a pending flag (none → skip this item)
