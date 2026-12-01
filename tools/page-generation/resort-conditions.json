@@ -1547,7 +1547,14 @@
         {
           "label": "Kids Ski Free",
           "text": "A free kids lift ticket (ages 4 to 14) with a kids group lesson, multi-week lesson or kids 5-pack; no blackout dates listed. The lessons page says book by November 30.",
-          "source": "kids-ski-free"
+          "source": "kids-ski-free",
+          "until": "2026-11-30"
+        },
+        {
+          "label": "Kids ski free",
+          "text": "The lessons page lists a free kids lift ticket with a kids group lesson, lesson pack or multi-week lesson. The deals page said book by November 30, so check the offer is still on before you count on it.",
+          "source": "lessons",
+          "replaces": "kids_ski_free"
         },
         {
           "label": "Book ahead",
@@ -1625,6 +1632,11 @@
         "first-timers": {
           "label": "Winter Park kids group lessons",
           "url": "https://www.winterparkresort.com/plan-your-trip/lessons/ski-and-ride-school/kids-group-lessons"
+        },
+        "lessons": {
+          "label": "Winter Park ski and ride lessons",
+          "url": "https://www.winterparkresort.com/plan-your-trip/snowboard-ski-lessons",
+          "read": "2026-11-29"
         },
         "kids-ski-free": {
           "label": "Winter Park Kids Ski Free",

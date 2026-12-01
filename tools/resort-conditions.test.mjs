@@ -894,3 +894,19 @@ test("before opening, the cam card says snow may be from snow guns (owner 11-29)
   if (pre) assert.match(resortPage(pre, data, "2026-11-29"), /open yet, so white on its cams may be early or man-made snow/);
   assert.doesNotMatch(resortPage("vail", data, "2026-11-29"), /early or man-made snow/);
 });
+
+test("a hand plan line with `until` leaves the page the day after (Winter Park 'book by November 30', 12-01)", () => {
+  const data = resortData();
+  const wp = data.resorts["winter-park"];
+  const line = wp.plan.find((p) => p.until);
+  assert.ok(line, "Winter Park keeps a dated plan line");
+  const on = visible(resortPage("winter-park", data, line.until, null, now));
+  const after = visible(resortPage("winter-park", data, "2026-12-01", null, now));
+  assert.ok(on.includes("The lessons page says book by November 30"));
+  assert.ok(!after.includes("The lessons page says book by November 30"));
+  // The current fact keeps its caveat and is not repeated bare in the first-screen kid tile (integrity P2 12-01).
+  assert.ok(after.includes("check the offer is still on"));
+  assert.ok(!after.includes("A free kids lift ticket comes with"));
+  const bad = { ...wp, plan: [{ ...line, until: "Nov 30" }] };
+  assert.ok(validateResort(bad).some((x) => /until must be an ISO date/.test(x)));
+});

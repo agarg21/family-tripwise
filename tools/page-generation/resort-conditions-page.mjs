@@ -116,7 +116,7 @@ export function validateResort(r) {
   if ((r.prices ?? []).length && !r.price_basis) errors.push("missing price_basis");
   if (!r.cams?.length) errors.push("cams");
   for (const k of ["name", "town", "drive", "subhead", "unpriced", "status_note", "price_heading", "price_meta"]) if (hasPrice(r[k])) errors.push(`${k} holds a price`);
-  for (const p of r.plan ?? []) { if (hasPrice(p.text)) errors.push(`plan ${p.label} holds a price`); if (!r.sources[p.source]) errors.push(`plan ${p.label}: source`); }
+  for (const p of r.plan ?? []) { if (p.until !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(p.until)) errors.push(`plan ${p.label}: until must be an ISO date`); if (p.replaces !== undefined && p.replaces !== "kids_ski_free") errors.push(`plan ${p.label}: replaces`); if (hasPrice(p.text)) errors.push(`plan ${p.label} holds a price`); if (!r.sources[p.source]) errors.push(`plan ${p.label}: source`); }
   for (const p of r.prices ?? []) if (!hasPrice(p.value) || !r.sources[p.source]) errors.push(`price ${p.label}`);
   // Optional first-screen cost cue (persona P2, repeat): a sum already in prices, labelled estimate and dated.
   // Owner D65 (11-30): per-adult and per-kid prices, not family sums; a sum would still need the word estimate.
@@ -206,6 +206,9 @@ export function forecastHtml(f, r, now = new Date()) {
         `;
 }
 
+// A hand plan line with a dated deadline ("book by November 30") carries `until` and leaves every page and
+// the /ski/ hub tags the day after (Winter Park Kids Ski Free showed "book by November 30" on Dec 1).
+export const currentHand = (h, today) => (h?.plan ? { ...h, plan: h.plan.filter((p) => !p.until || p.until >= today) } : h);
 const nextTubing = (t, today) => t.blocks.find(([, end]) => end >= today);
 
 /** The resort's own dated status as a short chip plus its line, or null (persona review 11-16: a one-word
@@ -488,7 +491,9 @@ function kidTileFor(r, hand, rec, today) {
     return { big: `${from(tp.c)}${amt(tp.c)}`, sub: `Kid${ages ? ` ${ages}` : ""}${tp.a && amt(tp.a) ? `; adult ${from(tp.a)}${amt(tp.a)}` : ""}. Read ${short(tp.c.observed_on)}.`, href: rec.links?.tickets ?? hand?.sources?.tickets?.url };
   }
   const ages = facts.find((f) => f.field === "child_ticket_ages" && agesIn(f.text));
-  const free = facts.find((f) => f.field === "kids_ski_free");
+  // A hand line marked `replaces: "kids_ski_free"` (with its own caveat) speaks for the offer, so the tile doesn't
+  // repeat the sprint fact bare (integrity P2 12-01, Winter Park: deals page said book by Nov 30).
+  const free = !(hand?.plan ?? []).some((p) => p.replaces === "kids_ski_free") && facts.find((f) => f.field === "kids_ski_free");
   // One sentence about free skiing, not two (persona P2 11-30, Grand Targhee).
   const bits = (ages && free && /\bfree\b/i.test(ages.text) ? [free] : [ages, free]).filter(Boolean);
   // Always a tile (persona P1 11-30): with no price, what the resort's own pages say about kids' tickets.
@@ -508,7 +513,7 @@ function handTicketCard(r, ticketLink, obs) {
 
 export function resortPage(slug, data = resortData(), today = easternDate(), feed = null, now = new Date(), status = statusData()) {
   const rec = researchFor(slug);
-  const hand = data.resorts[slug];
+  const hand = currentHand(data.resorts[slug], today);
   if (!hand && !rec) throw new Error(`no record for ${slug}`);
   const base = { ...withZone(hand ?? researchRecord(rec)), live: status.resorts?.[slug] };
   base.kid_tile = kidTileFor(base, hand, rec, today);
@@ -534,11 +539,12 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
   const handRows = [...(r.plan ?? []).map((p) => `<div><dt>${e(p.label)}</dt><dd>${e(p.text)}${shortSrc(p.source)}</dd></div>`)];
   const tub = r.tubing && nextTubing(r.tubing, today);
   if (tub) handRows.push(`<div><dt>Tubing</dt><dd>${e(r.tubing.text)} ${tub[0] <= today ? "Dates now" : "Next dates"}: ${short(tub[0])}${tub[1] !== tub[0] ? `–${short(tub[1])}` : ""}. Ages not listed.${shortSrc(r.tubing.source)}</dd></div>`);
-  // On a hand-kept page, a sprint fact on a topic the page already covers is left out, so the two never read
+  // On a hand-kept page, a sprint fact on a topic the page already covers is left out ("Skis and boards ride free"
+  // on a train line is not a kids-ski-free topic: Winter Park, 12-01), so the two never read
   // as conflicting (persona P1 11-29: Okemo lessons, childcare, drive, train and parking twice).
   const handText = [...(r.plan ?? []).map((p) => `${p.label} ${p.text}`), ...(r.getting_there ?? []), r.drive ?? "", ...(r.prices ?? []).map((p) => p.label)].join(" ");
   const covered = hand ? [[/lesson/i, ["lesson_ages", "lesson_price", "beginner_area"]], [/child ?care|nursery|daycare/i, ["childcare"]], [/parking/i, ["parking"]], [/train|amtrak/i, ["train"]],
-    [/airport|fly/i, ["nearest_airport"]], [/shuttle|bus/i, ["shuttle"]], [/tubing/i, ["tubing"]], [/hours'? drive|drive|by car|car:/i, ["drive_estimate"]], [/ski free|ride free/i, ["kids_ski_free"]], [/./, (r.backup ?? []).length ? ["indoor_backup", "snowmaking"] : []]]
+    [/airport|fly/i, ["nearest_airport"]], [/shuttle|bus/i, ["shuttle"]], [/tubing/i, ["tubing"]], [/hours'? drive|drive|by car|car:/i, ["drive_estimate"]], [/ski free|kids? ride free/i, ["kids_ski_free"]], [/./, (r.backup ?? []).length ? ["indoor_backup", "snowmaking"] : []]]
     .filter(([re]) => re.test(handText)).flatMap(([, f]) => f) : [];
   // A hand-kept family sum (cost_cue) wins over sprint ticket prices, which may be early-season (integrity P2 Jay Peak).
   const facts = allFacts.filter((f) => !covered.includes(f.field) && !(hand && (r.cost_cue || r.tickets) && ["adult_day_ticket", "child_day_ticket"].includes(f.field)));
@@ -750,7 +756,7 @@ const REGION_OF = { Vermont: "Northeast", "New York": "Northeast", "New Hampshir
 const REGIONS = ["Northeast", "Mid-Atlantic", "Southeast", "Midwest", "Rockies", "Southwest", "West Coast", "Pacific Northwest", "Alaska"];
 export function hubRows(data = resortData(), today = easternDate()) {
   return allResortSlugs(data).map((slug) => {
-    const hand = data.resorts[slug];
+    const hand = currentHand(data.resorts[slug], today);
     const rec = researchFor(slug);
     const town = hand?.town ?? rec.town;
     const state = town.split(",").pop().trim();
