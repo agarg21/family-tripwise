@@ -749,3 +749,18 @@ test("deal seo_title stays at 60 characters, keeps the operator name first and i
   for (const t of ["x".repeat(61), "Too short", ": $79 a Person and more words here", "Another Park 2027 Pass: $79 a Person", `${titled[0].v2.seo_title.split(":")[0]}: USD 79 a person`]) assert.ok(bad(t), t);
   assert.ok(!bad(titled[0].v2.seo_title));
 });
+
+// Dec 1 P3: the "Earliest posted deadline" line named a Dec 2 priced offer while three unpriced sales had Dec 1 deadlines.
+test("Black Friday soonest line counts unpriced sales with earlier posted deadlines, not listing horizons", () => {
+  const real = JSON.parse(readFileSync(new URL("./page-generation/black-friday.json", import.meta.url), "utf8"));
+  const day = "2026-12-01";
+  const live = asOf(day);
+  const soonestLine = (season) => /<p class="bf-soonest"><strong>Earliest posted deadline:<\/strong>(.*?)<\/p>/.exec(blackFridayPage(live, day, season))?.[1] ?? "";
+  // Beaches (Dec 1), Westgate and Norwegian (posted Dec 1 deadlines) before LEGOLAND New York's Dec 2.
+  assert.match(soonestLine(real), /LEGOLAND New York Resort<\/a>, book by December 2\. Three sales we can't price have earlier deadlines, today, December 1: <a href="#bf-unpriced-title">see below<\/a>\.$/);
+  // A row with no posted deadline, or "no end date stated", is a listing horizon, not a deadline.
+  const horizon = { ...real, unconfirmed: real.unconfirmed.map((u) => (u.list_until === day ? { ...u, deadline: /Westgate/.test(u.operator) ? undefined : "no end date stated" } : u)) };
+  assert.match(soonestLine(horizon), /book by December 2\. One sale we can't price has an earlier deadline, today, December 1:/);
+  // Next day the Dec 1 rows are gone and the line names no sooner sale.
+  assert.doesNotMatch(/<p class="bf-soonest"><strong>Earliest posted deadline:.*?<\/p>/.exec(blackFridayPage(asOf("2026-12-02"), "2026-12-02", real))?.[0] ?? "", /earlier deadline/);
+});

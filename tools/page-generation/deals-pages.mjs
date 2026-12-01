@@ -1068,6 +1068,14 @@ export function blackFridayPage(checks, today = easternDate(), season = blackFri
     ? (real.length ? `Biggest saving: ≈\u00a0${usd(saving(real[0]))} for a family of 4 on a ${real[0].operator} ${topIsPass ? "pass" : "offer"} (${usd(topSides.without)} without, ${usd(topSides.with)} with${topIsPass ? `, ${real[0].v2.spend_save.unit_short.replace(/^(\d+) park /, "$1 ")}` : ""}; estimate). No offer we read promises deeper Black Friday cuts.` : `Black Friday is ${shortDate(season.black_friday)}. No open offer we checked can be priced as a real saving today.`)
     : `Black Friday has passed.${real.length ? " These offers are still open, each priced in dollars for a family of 4." : ""}`;
   const soonest = real.filter((c) => c.deadline_stated !== false).sort((a, b) => a.expires_on.localeCompare(b.expires_on))[0];
+  // The soonest line names a priced offer; unpriced sales with an earlier posted deadline are counted, not hidden
+  // (Dec 1: three had Dec 1 deadlines). Unconfirmed rows count only with a posted deadline: list_until alone is our listing horizon.
+  const soonerEnds = soonest ? [
+    ...unpricedSales.filter((c) => c.deadline_stated !== false).map((c) => c.expires_on),
+    ...unconfirmed.filter((u) => u.deadline && !/^no end date/i.test(u.deadline)).map((u) => u.list_until)
+  ].filter((d) => d < soonest.expires_on).sort() : [];
+  const soonerWhen = soonerEnds.length ? `${soonerEnds.every((d) => d === soonerEnds[0]) ? "" : "the first "}${soonerEnds[0] === today ? "today, " : ""}${shortDate(soonerEnds[0])}` : "";
+  const soonerLine = soonerEnds.length ? ` ${soonerEnds.length === 1 ? "One sale" : `${["Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine"][soonerEnds.length - 2] ?? soonerEnds.length} sales`} we can't price ${soonerEnds.length === 1 ? "has an earlier deadline" : "have earlier deadlines"}, ${soonerWhen}: <a href="#bf-unpriced-title">see below</a>.` : "";
   const mon = (iso) => shortDate(iso).replace(/^([A-Z][a-z]{2})[a-z]+/, "$1");
   const payoff = (c, r) => breakEven(c, r).replace(/<[^>]+>/g, "").replace(/\s*\(estimate.*$/s, "").trim();
   const ages = (r) => r.party.replace(/^2 adults and 2 kids /, "kids ");
@@ -1129,7 +1137,7 @@ ${savers ? `      <section id="deals-answer" class="container answer-box deals-s
         <p class="savers-note">${topPasses ? "Estimates for 2 adults and 2 kids, visiting by the end of 2027, against the lowest ticket prices we saw. Tickets only: no tax, fees, parking or travel. You save this only if you use every visit." : "Estimates for 2 adults and 2 kids, against booking the same trip without the offer. Passes save this only if you use all the visits."}</p>
         <ul class="savers" role="list">${savers}</ul>${littleKids.length === 2 ? `
         <p class="bf-soonest"><strong>Kids under 6?</strong> <a href="#${e(littleKids[0].id)}">${e(littleKids[0].operator.replace(/ Resort$/, ""))}</a>, aimed at ages 2 to 12, saves ≈\u00a0${e(usd(saving(littleKids[0])))} over ${e(littleKids[0].v2.spend_save.unit_short.replace(/^(\d+) park /, "$1 "))}. <a href="#${e(littleKids[1].id)}">${e(littleKids[1].operator)}</a>, built around Sesame Street, saves ≈\u00a0${e(usd(saving(littleKids[1])))} over ${e(littleKids[1].v2.spend_save.unit_short.replace(/^(\d+) park /, "$1 "))}.</p>` : ""}${soonest ? `
-        <p class="bf-soonest"><strong>Earliest posted deadline:</strong> <a href="./${e(soonest.id)}.html">${e(soonest.operator)}</a>, book by ${e(shortDate(soonest.expires_on))}.</p>` : ""}
+        <p class="bf-soonest"><strong>Earliest posted deadline:</strong> <a href="./${e(soonest.id)}.html">${e(soonest.operator)}</a>, book by ${e(shortDate(soonest.expires_on))}.${soonerLine}</p>` : ""}
       </section>
 ` : `      <section id="deals-answer" class="container answer-box" aria-label="Biggest savings">
         <p>No open offer we checked saves a family of 4 at least ${REAL_DEAL_MIN_PCT}% today. Offers appear here once we can price them.</p>
