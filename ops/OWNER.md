@@ -1,8 +1,8 @@
-# OWNER (≤4 KB)
+# OWNER (≤6 KB)
 Approved.
 
 ## Decisions
-- D1 Operating model: Approved: cloud task (hourly to 12-08, then 4h) to 2027-01-15 17:00 ET; 1 transaction/run; not owner's Mac.
+- D1 Operating model: Approved: cloud task (hourly to 12-08, then 4h) to 2027-01-15 17:00 ET; 1 txn/run; not owner's Mac.
 - D4 Batches: Approved: staleness sweep, nav, Coronado link, heroes, lodging readability; no URL/index changes.
 - D5 Byline Miles Rowan.
 - D7 Sources: Approved: official pages ≤1/URL/run and /week, robots.txt; any public site readable; no logins/forms/bypass.
@@ -25,7 +25,7 @@ Approved.
 - D34 Holiday fast track (11-04): Approved for G16 pages/posts: integrity pass, clarity ≥4 each, persona and design avg ≥3.5, no design item <3; 4th cycle ok; design P2s fixed in 48 h.
 - D35–D43: Approved: shareability for deals/posts/cards only; G17; reels; LEGOLAND FL photo; O46–O50; Zernio stats; LV page.
 - D39 Hotel prices (11-05): Approved: no Tuesday samples; normal Fri–Sun weekend + Christmas/New Year weekend tables, dated (G18).
-- D42 Outreach (11-10): Approved: owner session emails/DMs venues' public contacts for facts; cite "<venue>, by email, date"; no names/addresses in repo.
+- D42 Outreach (11-10): Approved: owner session emails/DMs venues' public contacts; cite "<venue>, by email, date"; no names/addresses in repo.
 - D44 Review (11-11): Approved: review-2026-11-11.md is plan of record; backlog = QUEUE R1.
 - D45 (11-11): keep pace; 4 city ski pages; #15 no; no analytics.
 - D46 (11-11): Approved: page per pass brand; ended deal pages point there, off sitemap; social 3/day, reels off; Bing later; review deck.
@@ -38,7 +38,7 @@ Approved.
 - D58 (11-27): Approved: OWNER.md limit 4 KB -> 6 KB; Muse reviews answered daily (AGENTS).
 - D59 (11-27): Approved: ~55 more resort conditions pages (cam scan 11-27) as each resort passes the automated read check; snowcam code repo public, model and frames stay private.
 - D60 (11-28): Approved: room-setup pages (NYC model, where-to-stay/<city>-family-hotel-rooms.html) per city in demand order Chicago, Orlando, Las Vegas, San Diego, Boston, DC (FT-RES-199); only with 10+ hotels with sourced room facts. NYC page: add a "What NYC families actually booked" section (paraphrased, linked).
-- D62 (11-29): Approved: quality program Dec-Feb (docs/plan/quality-program-2026-12.md): raise quality of existing pages first, highest impressions first; automate research and refreshes; track engagement and run logged experiments. Analytics still not approved (owner to choose; D32/D45).
+- D62 (11-29): Approved: quality program Dec-Feb (docs/plan/quality-program-2026-12.md): raise existing pages first, highest impressions first; automate research/refreshes; logged experiments. Analytics still not approved.
 - D63 (11-29): Approved: byline "By Miles Rowan (AI) · reviewed by Apoorva Garg" on all guide pages; owner profile contributors/apoorva-garg.html (no photo; Bloomberg, NYC area, wife and 2 kids (4 and 1) OK; no current employer). Approved: ski data automation (status fields, weekly kids' facts and deals, family-of-4 ticket prices) on outside timers.
 - D64 (11-29): Approved: ski sprint: crisp template, up to 74 new resort pages, parallel research (docs/plan/ski-sprint-2026-11-29.md).
 - D65 (11-30): Approved: ski pages show lift prices per adult and per kid, not family sums.
@@ -50,4 +50,5 @@ Approved.
 
 ## Open
 - O52 Open (owner): #9 go/no-go, #18 questions.
-- O53 (11-27): Release Atlantis book-by fix (Dec 8 -> Nov 29, seen by our watch; branch q/G09w-atlantis-bf) despite persona 3.47 < 3.5 (unpriced card)? Rec: yes, the live Dec 8 is likely wrong.
+- O54 (11-30): Approved by owner 12-01 ("approve O54"): release q/G09w-atlantis-bf2 (ended-deal template; merge main first).
+- O55 (12-01): OWNER limit 6 KB -> 8 KB (Muse 12-01 #1)? Rec: yes.

@@ -14,3 +14,5 @@ Weekly limit: /offers/cyber-sale last read 2026-11-23; book-by change seen only 
 | Fees | 21% charge; resort fee $77.00 Coral/Royal, $82.50 Cove/Reef; gratuities 12+ up to $14/$30/$52; Harborside $20.52 + $6.25 pp | same | none |
 
 Decision: the live card said "book by December 8"; it now shows the offer ended November 29 (expires_on 2026-11-29, observed_on kept at the Nov 23 full read; the Nov 30 read is in the terms). Supersedes branch q/G09w-atlantis-bf (O53 moot). Unpriced; not promoted or posted (D22).
+
+Addendum 2026-12-01: a later automated watch on November 30 still saw the page headed "Exclusive Cyber Monday Sale" ("book during Cyber Week"), so the record on main (f1c7a2d0) lists the sale through November 30 with `deadline_stated: false`; that version was kept when this branch merged. The Nov 29 decision above is superseded.

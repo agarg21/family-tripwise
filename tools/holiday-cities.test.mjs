@@ -18,7 +18,7 @@ test("city records validate and family ranges follow their published prices", ()
   assert.equal(by["jungle-bells"].cost_low, 2 * 73 + 2 * 63);
   assert.equal(by["jungle-bells"].cost_high, 2 * 78 + 2 * 68);
   assert.equal(by["seaworld-christmas"].cost_low, Math.round(4 * 59.99));
-  assert.equal(by["legoland-bricktacular"].cost_low, 4 * 64);
+  assert.equal(by["legoland-bricktacular"].cost_low, 4 * 69);
 });
 
 test("the page leads with what is free and the paid range", () => {
@@ -38,7 +38,7 @@ test("events drop after their dates", () => {
 });
 
 test("an old read hides every dollar figure", () => {
-  const today = "2026-12-27";
+  const today = "2027-01-02";
   assert.equal(priceIsFresh(by.lightscape, today), false);
   const main = holidayCityPage("san-diego", data, today).match(/<main[\s\S]*<\/main>/)[0];
   assert.doesNotMatch(main, /\$\d/);
@@ -143,7 +143,7 @@ test("NYC: published prices, what's free, and passed sessions leave", () => {
   assert.match(dec15, /≈ \$90 to \$122/);
   assert.doesNotMatch(dec15, /\$4 a ride|parking \$22/);
   assert.match(dec15, /Holiday Train \(tickets for ages 3 and up\) and parking; check live/);
-  const stale = holidayCityPage("new-york-city", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0]; // after the newest NYC price read (Nov 29, Herald carousel) goes stale
+  const stale = holidayCityPage("new-york-city", data, "2026-12-31").match(/<main[\s\S]*<\/main>/)[0]; // after the newest NYC price reads (Nov 30: Lightscape, Bryant Park rink) go stale
   assert.doesNotMatch(stale, /\$\d/);
   assert.match(stale, /Free with your own skates/);
   assert.equal(openEvents(nyc, "2027-03-01").length, 0);
@@ -528,9 +528,72 @@ test("NYC parade move credits the Mayor's Office (Nov 25); 8:30 a.m. start credi
 });
 
 test("a sale price hides after price_until with its own reason", () => {
-  assert.equal(priceIsFresh(by["legoland-bricktacular"], "2026-11-29"), true);
-  assert.equal(priceIsFresh(by["legoland-bricktacular"], "2026-11-30"), false);
-  const card = holidayCityPage("san-diego", data, "2026-11-30").match(/<article id="legoland-bricktacular"[\s\S]*?<\/article>/)[0];
-  assert.doesNotMatch(card, /\$64|\$256|too old to show/);
-  assert.match(card, /sale price we read on Nov 28 showed only to Nov 29; it may have ended/);
+  assert.equal(priceIsFresh(by["legoland-bricktacular"], "2026-12-06"), true);
+  assert.equal(priceIsFresh(by["legoland-bricktacular"], "2026-12-07"), false);
+  const card = holidayCityPage("san-diego", data, "2026-12-07").match(/<article id="legoland-bricktacular"[\s\S]*?<\/article>/)[0];
+  assert.doesNotMatch(card, /\$69|\$276|too old to show/);
+  assert.match(card, /sale price we read on Nov 30 showed only to Dec 6; it may have ended/);
+});
+
+test("source line drops the card-wide 'unless noted' date when every source carries its own read date (P3 12-01)", () => {
+  const html = holidayCityPage("san-diego", data, "2026-12-01");
+  const jb = html.match(/<article id="jungle-bells"[\s\S]*?<\/article>/)[0];
+  assert.match(jb, /Zoo tickets \(read Dec 1\)<\/a><\/p>/);
+  assert.doesNotMatch(jb, /unless noted/);
+  // A card with an undated source keeps the suffix.
+  const mixed = sd.events.find((ev) => !ev.sources.every((s) => /\(read /.test(s.label)));
+  if (mixed) assert.match(html.match(new RegExp(`<article id="${mixed.id}"[\\s\\S]*?</article>`))[0], /unless noted\)<\/p>/);
+});
+
+test("stepped dated parts show one at a time and never list nights already past", () => {
+  const data = holidayCitiesData();
+  const goodToKnow = (day) => holidayCityPage("san-diego", data, day).match(/Good to know:<\/strong> Nights left:[^<]*/)?.[0] ?? "";
+  assert.match(goodToKnow("2026-12-01"), /Nights left: Dec 4 to 6, 11 to 13/);
+  assert.equal((goodToKnow("2026-12-07").match(/Nights left/g) ?? []).length, 1);
+  assert.doesNotMatch(goodToKnow("2026-12-07"), /Dec 4 to 6|dog night/);
+  assert.match(goodToKnow("2026-12-24"), /Nights left: Dec 26 to 30\. Rain/);
+  assert.equal(goodToKnow("2026-12-31"), "");
+  const bad = { ...data.cities["san-diego"], events: data.cities["san-diego"].events.map((ev) => (ev.id === "jingle-jets" ? { ...ev, watch: [{ text: "x", until: "2026-12-06", from: "2026-12-07" }, { text: "$5 off", until: "2026-12-06" }] } : ev)) };
+  const errors = validateHolidayCity(bad).join("\n");
+  assert.match(errors, /jingle-jets: watch part needs text and an ISO until/);
+  assert.match(errors, /jingle-jets: watch holds a price/);
+});
+
+test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the rest as unknown and drops after Dec 25 (G16 row 9)", async () => {
+  const { validateChristmasDays } = await import("./page-generation/holiday-city-page.mjs");
+  const data = holidayCitiesData();
+  const nyc = data.cities["new-york-city"];
+  assert.deepEqual(validateChristmasDays(nyc), []);
+  const section = (day) => holidayCityPage("new-york-city", data, day).match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
+  const dec1 = section("2026-12-01");
+  assert.match(dec1, /Open Fri Dec 25:<\/strong> <a href="#rockefeller-tree">/);
+  assert.match(dec1, /Closed Fri Dec 25:[^\n]*#grand-central-train-show">Grand Central train show<\/a>[^\n]*#merchants-house-christmas-carol">[^<]*<\/a> \(no show\)/);
+  assert.match(dec1, /Open on Christmas Eve and Christmas Day 2026\?/);
+  // Date order: Christmas Eve first.
+  assert.ok(dec1.indexOf("Christmas Eve, Thu Dec 24:") < dec1.indexOf("Open Fri Dec 25:"));
+  assert.match(dec1, /no Christmas hours posted/);
+  assert.doesNotMatch(dec1, /\.\.<\/li>/);
+  assert.match(dec1, /6:30\u00a0p\.m\.;/);
+  // From Dec 25 Brookfield Santa (to Dec 24) has gone, so the Eve line would end "p.m."; on Dec 24 it ends with one period.
+  const eveOnly = section("2026-12-24").match(/Christmas Eve[^\n]*/)[0];
+  assert.doesNotMatch(eveOnly, /\.\.<\/li>/);
+  assert.doesNotMatch(dec1, /#holiday-nostalgia-train|#prospect-park-nye-fireworks|#macys-santaland|\$\d/);
+  // AMNH's listing ends Dec 20 (unconfirmed): it leaves the section with its card.
+  assert.match(dec1, /#amnh-origami-tree/);
+  assert.doesNotMatch(section("2026-12-21"), /#amnh-origami-tree/);
+  const dec25 = section("2026-12-25");
+  assert.match(dec25, /Open Fri Dec 25/);
+  assert.match(dec25, /Open on Christmas Day 2026\?/);
+  assert.doesNotMatch(dec25, /Christmas Eve|Dec 24/);
+  assert.equal(section("2026-12-26"), "");
+  // Other cities have no block yet: no section.
+  assert.equal(holidayCityPage("chicago", data, "2026-12-01").includes("holiday-xmas-title"), false);
+  const bad = { ...nyc, christmas_days: { until: "2026-12-24", skip: ["nope"], items: [{ id: "rockefeller-tree", dec25: "maybe" }, { id: "met-christmas-tree", dec24: "$5 entry" }, { id: "bryant-park-rink", dec25: "open" }, { id: "lightscape", dec24: "x", dec25_note: "y" }] } };
+  const errors = validateChristmasDays(bad).join("\n");
+  assert.match(errors, /until must be an ISO Dec 25/);
+  assert.match(errors, /unknown skip nope/);
+  assert.match(errors, /dec25 is open, closed or absent/);
+  assert.match(errors, /met-christmas-tree: holds a price/);
+  assert.match(errors, /bryant-park-rink: its record says nothing about Dec 24 or 25/);
+  assert.match(errors, /lightscape: dec25_note needs dec25/);
 });

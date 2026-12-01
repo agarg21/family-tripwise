@@ -507,7 +507,7 @@ function dealCheckPageV2(checks, check, today, ended) {
         </div>
       </section>
       <section id="deal-answer" class="container answer-box deal-glance" aria-label="Verdict, cost and savings">
-${ended ? `        <p><strong>While it ran:</strong> ${e(v.saves.replace(/^Saves:\s*/, ""))}</p>${check.expires_note ? `\n        <p class="deal-also"><strong>End date:</strong> ${e(check.expires_note)}.</p>` : ""}${brandLink(check, true)}` : `        <p class="deal-verdict deal-verdict-${e(s.verdict)}"><strong>Our verdict:</strong> ${e(s.why)}</p>
+${ended ? `        <p><strong>While it ran:</strong> ${e(v.saves.replace(/^Saves:\s*/, ""))}</p>\n        <p class="deal-also">${endedDateLine(check)}</p>${brandLink(check, true)}` : `        <p class="deal-verdict deal-verdict-${e(s.verdict)}"><strong>Our verdict:</strong> ${e(s.why)}</p>
         <p><strong>Best for:</strong> ${e(v.best_for)}</p>
         <p><strong>Not for:</strong> ${e(v.not_for)}</p>
 ${v.chips.length > HERO_CHIPS ? `        <p class="deal-also"><strong>Also note:</strong> ${v.chips.slice(HERO_CHIPS).map((x) => e(x)).join(" · ")}</p>
@@ -518,20 +518,34 @@ ${v.chips.length > HERO_CHIPS ? `        <p class="deal-also"><strong>Also note:
         ${priceSampleLine(v, today)}` : ""}`}`}
       </section>
 ${heroFigure(v)}
-      <section class="container page-section" aria-labelledby="deal-get-title">
+${ended ? `      <section class="container page-section" aria-labelledby="deal-was-title">
+        <h2 id="deal-was-title">What the offer was</h2>
+        <p>${check.deadline_stated === false ? "We stopped listing this offer; check the official page for what is on now." : `This offer ended ${e(longDate(check.expires_on))}.`} Below is what we wrote while it ran, kept for reference.</p>
+        <details class="deal-terms-details">
+          <summary>Show what it included, whether it was worth it and the catch</summary>
+          <h3>What a family of 4 got</h3>
+          <p>${e(v.family)}</p>
+          ${list(v.get)}
+          <h3>Was it a good deal?</h3>
+          ${list(v.compare)}
+          <h3>The catch</h3>
+          ${list(v.catch, "deal-catch")}
+        </details>
+      </section>
+` : `      <section class="container page-section" aria-labelledby="deal-get-title">
         <h2 id="deal-get-title">What a family of 4 gets</h2>
         <p>${e(v.family)}</p>
         ${list(v.get)}
       </section>
       <section class="container page-section" aria-labelledby="deal-compare-title">
-        <h2 id="deal-compare-title">${ended ? "Was it a good deal?" : "Is it a good deal?"}</h2>
+        <h2 id="deal-compare-title">Is it a good deal?</h2>
         ${list(v.compare)}
       </section>
       <section class="container page-section" aria-labelledby="deal-catch-title">
         <h2 id="deal-catch-title">The catch</h2>
         ${list(v.catch, "deal-catch")}
       </section>
-      ${ended ? "" : `<section class="container page-section" aria-labelledby="deal-how-title">
+`}      ${ended ? "" : `<section class="container page-section" aria-labelledby="deal-how-title">
         <h2 id="deal-how-title">How to get it</h2>
         <ol>${v.how.map((x) => `<li>${e(x)}</li>`).join("")}</ol>
         <p><a href="${e(check.official_url)}">Go to the ${e(check.source_label)}</a> (terms checked ${e(longDate(check.observed_on))}).</p>${brandLink(check, false)}
@@ -560,7 +574,8 @@ ${heroFigure(v)}
             </table>
           </div>
         </details>
-        <p><strong>Unclear on the offer page:</strong></p>
+${ended && check.expires_note && check.deadline_stated === false ? `        <p id="deal-why-stopped"><strong>Why we stopped listing it (our note):</strong> ${e(check.expires_note)}.</p>
+` : ""}        <p><strong>Unclear on the offer page:</strong></p>
         ${list(check.unclear.map((x) => String(x).replace(/\bUSD ?(?=\d)/g, "$")))}
         <p class="review-label">Official page, checked ${e(longDate(check.observed_on))}: <a href="${e(check.official_url)}">${e(check.source_label)}</a>.</p>
       </section>
@@ -854,6 +869,13 @@ export const brandPageUrl = (brand) => `https://familytripwise.com/deals/${brand
 export const brandFor = (check) => PASS_BRANDS.find((b) => b.match(check));
 const parkName = (check, brand) => (check.operator.startsWith(`${brand.name} `) ? check.operator.slice(brand.name.length + 1) : check.operator);
 
+// An ended page states its end date in plain words (persona review 2026-12-01: evidence notes read as jargon).
+// With no posted end date, our evidence note sits under Full terms as "Why we stopped listing it (our note)".
+function endedDateLine(check) {
+  if (check.deadline_stated === false) return `<strong>End date:</strong> not clear on the official page, so we listed it through ${e(longDate(check.expires_on))}${check.expires_note ? ` (<a href="#deal-why-stopped">why</a>)` : ""}.`;
+  return `<strong>End date:</strong> ${e(longDate(check.expires_on))}${check.expires_note ? ` (${e(check.expires_note)})` : ""}.`;
+}
+
 function brandLink(check, ended) {
   const b = brandFor(check);
   // OWNER D53 A: every ended deal page points to what is on now (the brand page, else /deals/).
@@ -1070,6 +1092,14 @@ export function blackFridayPage(checks, today = easternDate(), season = blackFri
     ? (real.length ? `Biggest saving: ≈\u00a0${usd(saving(real[0]))} for a family of 4 on a ${real[0].operator} ${topIsPass ? "pass" : "offer"} (${usd(topSides.without)} without, ${usd(topSides.with)} with${topIsPass ? `, ${real[0].v2.spend_save.unit_short.replace(/^(\d+) park /, "$1 ")}` : ""}; estimate). No offer we read promises deeper Black Friday cuts.` : `Black Friday is ${shortDate(season.black_friday)}. No open offer we checked can be priced as a real saving today.`)
     : `Black Friday has passed.${real.length ? " These offers are still open, each priced in dollars for a family of 4." : ""}`;
   const soonest = real.filter((c) => c.deadline_stated !== false).sort((a, b) => a.expires_on.localeCompare(b.expires_on))[0];
+  // The soonest line names a priced offer; unpriced sales with an earlier posted deadline are counted, not hidden
+  // (Dec 1: three had Dec 1 deadlines). Unconfirmed rows count only with a posted deadline: list_until alone is our listing horizon.
+  const soonerEnds = soonest ? [
+    ...unpricedSales.filter((c) => c.deadline_stated !== false).map((c) => c.expires_on),
+    ...unconfirmed.filter((u) => u.deadline && !/^no end date/i.test(u.deadline)).map((u) => u.list_until)
+  ].filter((d) => d < soonest.expires_on).sort() : [];
+  const soonerWhen = soonerEnds.length ? `${soonerEnds.every((d) => d === soonerEnds[0]) ? "" : "the first "}${soonerEnds[0] === today ? "today, " : ""}${shortDate(soonerEnds[0])}` : "";
+  const soonerLine = soonerEnds.length ? ` ${soonerEnds.length === 1 ? "One sale" : `${["Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine"][soonerEnds.length - 2] ?? soonerEnds.length} sales`} we can't price ${soonerEnds.length === 1 ? "has an earlier deadline" : "have earlier deadlines"}, ${soonerWhen}: <a href="#bf-unpriced-title">see below</a>.` : "";
   const mon = (iso) => shortDate(iso).replace(/^([A-Z][a-z]{2})[a-z]+/, "$1");
   const payoff = (c, r) => breakEven(c, r).replace(/<[^>]+>/g, "").replace(/\s*\(estimate.*$/s, "").trim();
   const ages = (r) => r.party.replace(/^2 adults and 2 kids /, "kids ");
@@ -1131,7 +1161,7 @@ ${savers ? `      <section id="deals-answer" class="container answer-box deals-s
         <p class="savers-note">${topPasses ? "Estimates for 2 adults and 2 kids, visiting by the end of 2027, against the lowest ticket prices we saw. Tickets only: no tax, fees, parking or travel. You save this only if you use every visit." : "Estimates for 2 adults and 2 kids, against booking the same trip without the offer. Passes save this only if you use all the visits."}</p>
         <ul class="savers" role="list">${savers}</ul>${littleKids.length === 2 ? `
         <p class="bf-soonest"><strong>Kids under 6?</strong> <a href="#${e(littleKids[0].id)}">${e(littleKids[0].operator.replace(/ Resort$/, ""))}</a>, aimed at ages 2 to 12, saves ≈\u00a0${e(usd(saving(littleKids[0])))} over ${e(littleKids[0].v2.spend_save.unit_short.replace(/^(\d+) park /, "$1 "))}. <a href="#${e(littleKids[1].id)}">${e(littleKids[1].operator)}</a>, built around Sesame Street, saves ≈\u00a0${e(usd(saving(littleKids[1])))} over ${e(littleKids[1].v2.spend_save.unit_short.replace(/^(\d+) park /, "$1 "))}.</p>` : ""}${soonest ? `
-        <p class="bf-soonest"><strong>Earliest posted deadline:</strong> <a href="./${e(soonest.id)}.html">${e(soonest.operator)}</a>, book by ${e(shortDate(soonest.expires_on))}.</p>` : ""}
+        <p class="bf-soonest"><strong>Earliest posted deadline:</strong> <a href="./${e(soonest.id)}.html">${e(soonest.operator)}</a>, book by ${e(shortDate(soonest.expires_on))}.${soonerLine}</p>` : ""}
       </section>
 ` : `      <section id="deals-answer" class="container answer-box" aria-label="Biggest savings">
         <p>No open offer we checked saves a family of 4 at least ${REAL_DEAL_MIN_PCT}% today. Offers appear here once we can price them.</p>

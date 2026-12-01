@@ -335,9 +335,14 @@ test("G11 v2 deal page: parent-first order, $ not USD, verdict and money above t
   assert.doesNotMatch(ended, /How to get it/);
   assert.doesNotMatch(ended, /Our verdict|Best for:|Not for:|Trip cost:|<li>Book by/, "an ended page drops the live verdict, fit lines, cost line and book-by chip");
   assert.match(ended, /While it ran:<\/strong> up to \$270/);
-  assert.equal((ended.match(/This offer ended October 31, 2026/g) || []).length, 3, "once in the hero status, plus meta and og descriptions");
+  assert.equal((ended.match(/This offer ended October 31, 2026/g) || []).length, 4, "hero status, the 'What the offer was' note, plus meta and og descriptions");
   assert.doesNotMatch(ended, /<li>Travel by November 6, 2026<\/li>/, "stored chips read as live, so an ended page drops them");
   assert.match(ended, /<meta name="description" content="[^"]*This offer ended October 31, 2026\.">/);
+  // Ended pages (persona review 2026-12-01): a plain end date, and the live-sounding advice folded under "What the offer was".
+  assert.match(ended, /<strong>End date:<\/strong> October 31, 2026/);
+  assert.match(ended, /<h2 id="deal-was-title">What the offer was<\/h2>\s*<p>This offer ended October 31, 2026\. Below is what we wrote while it ran/);
+  assert.doesNotMatch(ended, /Is it a good deal\?|<h2 id="deal-get-title">/);
+  assert.match(ended, /<details class="deal-terms-details">\s*<summary>Show what it included/);
   assert.match(html, /<li>Travel by November 6, 2026<\/li>/);
   assert.doesNotMatch(own, /within the next week|offset/);
   assert.match(dealsHubPage(asOf("2026-10-30"), "2026-10-30"), /Beaches: \$135 resort credit per child 5 and under/);
@@ -748,4 +753,19 @@ test("deal seo_title stays at 60 characters, keeps the operator name first and i
   const bad = (seo_title) => validateDealV2({ ...titled[0], v2: { ...titled[0].v2, seo_title } }, { today }).some((p) => /seo_title/.test(p));
   for (const t of ["x".repeat(61), "Too short", ": $79 a Person and more words here", "Another Park 2027 Pass: $79 a Person", `${titled[0].v2.seo_title.split(":")[0]}: USD 79 a person`]) assert.ok(bad(t), t);
   assert.ok(!bad(titled[0].v2.seo_title));
+});
+
+// Dec 1 P3: the "Earliest posted deadline" line named a Dec 2 priced offer while three unpriced sales had Dec 1 deadlines.
+test("Black Friday soonest line counts unpriced sales with earlier posted deadlines, not listing horizons", () => {
+  const real = JSON.parse(readFileSync(new URL("./page-generation/black-friday.json", import.meta.url), "utf8"));
+  const day = "2026-12-01";
+  const live = asOf(day);
+  const soonestLine = (season) => /<p class="bf-soonest"><strong>Earliest posted deadline:<\/strong>(.*?)<\/p>/.exec(blackFridayPage(live, day, season))?.[1] ?? "";
+  // Beaches (Dec 1), Westgate and Norwegian (posted Dec 1 deadlines) before LEGOLAND New York's Dec 2.
+  assert.match(soonestLine(real), /LEGOLAND New York Resort<\/a>, book by December 2\. Three sales we can't price have earlier deadlines, today, December 1: <a href="#bf-unpriced-title">see below<\/a>\.$/);
+  // A row with no posted deadline, or "no end date stated", is a listing horizon, not a deadline.
+  const horizon = { ...real, unconfirmed: real.unconfirmed.map((u) => (u.list_until === day ? { ...u, deadline: /Westgate/.test(u.operator) ? undefined : "no end date stated" } : u)) };
+  assert.match(soonestLine(horizon), /book by December 2\. One sale we can't price has an earlier deadline, today, December 1:/);
+  // Next day the Dec 1 rows are gone and the line names no sooner sale.
+  assert.doesNotMatch(/<p class="bf-soonest"><strong>Earliest posted deadline:.*?<\/p>/.exec(blackFridayPage(asOf("2026-12-02"), "2026-12-02", real))?.[0] ?? "", /earlier deadline/);
 });

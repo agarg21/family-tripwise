@@ -1,0 +1,5605 @@
+{
+ "generated_on": "2026-11-30",
+ "tool": "tools/page-audit.mjs",
+ "checks": [
+  "hero",
+  "og",
+  "glance",
+  "no_placeholders",
+  "dated_sources"
+ ],
+ "penalties": {
+  "site_check": 8,
+  "facts_over_90": 12,
+  "facts_over_180": 6,
+  "long_paragraph": 4,
+  "not_stated": 1,
+  "no_photo": 10,
+  "one_photo": 3,
+  "few_links_in": 8,
+  "raw_design": 2,
+  "no_fact_date": 5
+ },
+ "gsc": {
+  "file": "2026-11-30.json",
+  "period_start": "2026-11-01",
+  "period_end": "2026-11-28"
+ },
+ "off_sitemap_gsc": [
+  {
+   "page": "deals/seaworld-san-diego-2027-fun-card.html",
+   "impressions": 79,
+   "clicks": 1,
+   "position": 12.86
+  },
+  {
+   "page": "deals/norwegian-free-2nd-guest-3rd-4th-free.html",
+   "impressions": 73,
+   "clicks": 2,
+   "position": 8.67
+  },
+  {
+   "page": "deals/margaritaville-at-sea-black-friday-early-access.html",
+   "impressions": 64,
+   "clicks": 0,
+   "position": 8.84
+  },
+  {
+   "page": "deals/sesame-place-philadelphia-2027-season-pass.html",
+   "impressions": 36,
+   "clicks": 1,
+   "position": 9.28
+  },
+  {
+   "page": "deals/busch-gardens-tampa-2027-fun-card.html",
+   "impressions": 36,
+   "clicks": 0,
+   "position": 20.92
+  },
+  {
+   "page": "deals/beaches-first-passport-credit.html",
+   "impressions": 31,
+   "clicks": 0,
+   "position": 7.03
+  },
+  {
+   "page": "deals/atlantis-bahamas-fall-into-paradise.html",
+   "impressions": 15,
+   "clicks": 0,
+   "position": 18.67
+  },
+  {
+   "page": "deals/great-wolf-lodge-november-web-sale.html",
+   "impressions": 12,
+   "clicks": 1,
+   "position": 6
+  },
+  {
+   "page": "deals/legoland-florida-hotel-kids-tickets-39.html",
+   "impressions": 12,
+   "clicks": 0,
+   "position": 52.08
+  },
+  {
+   "page": "deals/royal-caribbean-kids-sail-free.html",
+   "impressions": 4,
+   "clicks": 0,
+   "position": 6.75
+  },
+  {
+   "page": "deals/msc-cruises-35-off-kids-sail-free.html",
+   "impressions": 3,
+   "clicks": 0,
+   "position": 5.33
+  },
+  {
+   "page": "deals/great-wolf-lodge-fall-flash-sale.html",
+   "impressions": 1,
+   "clicks": 0,
+   "position": 6
+  },
+  {
+   "page": "deals/legoland-california-annual-pass.html",
+   "impressions": 1,
+   "clicks": 0,
+   "position": 59
+  }
+ ],
+ "pages": [
+  {
+   "page": "where-to-stay/new-york-city-family-hotels.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 4865,
+    "photos": 1,
+    "long_paragraphs_above_fold": 3,
+    "not_stated": 1,
+    "dollar_figures": 169,
+    "fact_dates": 35,
+    "oldest_fact_date": "2026-07-25",
+    "newest_fact_date": "2026-11-21",
+    "facts_over_90_days": 4,
+    "oldest_fact_age_days": 128,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 605,
+    "clicks": 1,
+    "position": 55.19
+   },
+   "score": 72,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-25 (128 days; 4 over 90)",
+    "-12 3 paragraph(s) over 30 words above the first section",
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 286.8,
+   "rank": 1
+  },
+  {
+   "page": "where-to-stay/chicago-family-hotels.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 4177,
+    "photos": 1,
+    "long_paragraphs_above_fold": 2,
+    "not_stated": 7,
+    "dollar_figures": 146,
+    "fact_dates": 35,
+    "oldest_fact_date": "2026-07-23",
+    "newest_fact_date": "2026-11-21",
+    "facts_over_90_days": 8,
+    "oldest_fact_age_days": 130,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 344,
+    "clicks": 1,
+    "position": 48.5
+   },
+   "score": 70,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-23 (130 days; 8 over 90)",
+    "-8 2 paragraph(s) over 30 words above the first section",
+    "-7 7 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 282.9,
+   "rank": 2
+  },
+  {
+   "page": "where-to-stay/las-vegas-family-hotels.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 4290,
+    "photos": 1,
+    "long_paragraphs_above_fold": 3,
+    "not_stated": 1,
+    "dollar_figures": 112,
+    "fact_dates": 21,
+    "oldest_fact_date": "2026-07-22",
+    "newest_fact_date": "2026-11-22",
+    "facts_over_90_days": 1,
+    "oldest_fact_age_days": 131,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 262,
+    "clicks": 0,
+    "position": 61.44
+   },
+   "score": 72,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-22 (131 days; 1 over 90)",
+    "-12 3 paragraph(s) over 30 words above the first section",
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 253.1,
+   "rank": 3
+  },
+  {
+   "page": "where-to-stay/san-diego-family-hotels.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 5283,
+    "photos": 1,
+    "long_paragraphs_above_fold": 2,
+    "not_stated": 0,
+    "dollar_figures": 216,
+    "fact_dates": 39,
+    "oldest_fact_date": "2026-08-17",
+    "newest_fact_date": "2026-11-21",
+    "facts_over_90_days": 9,
+    "oldest_fact_age_days": 105,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 488,
+    "clicks": 0,
+    "position": 62.72
+   },
+   "score": 77,
+   "reasons": [
+    "-12 oldest dated fact 2026-08-17 (105 days; 9 over 90)",
+    "-8 2 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 228.5,
+   "rank": 4
+  },
+  {
+   "page": "things-to-do/new-york-city-with-teens.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 3351,
+    "photos": 1,
+    "long_paragraphs_above_fold": 3,
+    "not_stated": 1,
+    "dollar_figures": 36,
+    "fact_dates": 20,
+    "oldest_fact_date": "2026-07-26",
+    "newest_fact_date": "2026-11-11",
+    "facts_over_90_days": 1,
+    "oldest_fact_age_days": 127,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 133,
+    "clicks": 1,
+    "position": 57.77
+   },
+   "score": 72,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-26 (127 days; 1 over 90)",
+    "-12 3 paragraph(s) over 30 words above the first section",
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 225.9,
+   "rank": 5
+  },
+  {
+   "page": "things-to-do/chicago-with-kids.html",
+   "kind": "content",
+   "failing_checks": [
+    "dated_sources"
+   ],
+   "signals": {
+    "words": 2888,
+    "photos": 1,
+    "long_paragraphs_above_fold": 3,
+    "not_stated": 1,
+    "dollar_figures": 34,
+    "fact_dates": 9,
+    "oldest_fact_date": "2026-07-23",
+    "newest_fact_date": "2026-11-25",
+    "facts_over_90_days": 2,
+    "oldest_fact_age_days": 130,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 36,
+    "clicks": 0,
+    "position": 61.72
+   },
+   "score": 64,
+   "reasons": [
+    "-8 site check dated_sources",
+    "-12 oldest dated fact 2026-07-23 (130 days; 2 over 90)",
+    "-12 3 paragraph(s) over 30 words above the first section",
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 223.5,
+   "rank": 6
+  },
+  {
+   "page": "where-to-stay/san-antonio-family-hotels.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 4665,
+    "photos": 1,
+    "long_paragraphs_above_fold": 3,
+    "not_stated": 0,
+    "dollar_figures": 202,
+    "fact_dates": 12,
+    "oldest_fact_date": "2026-07-26",
+    "newest_fact_date": "2026-11-21",
+    "facts_over_90_days": 2,
+    "oldest_fact_age_days": 127,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 92,
+    "clicks": 0,
+    "position": 44.73
+   },
+   "score": 73,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-26 (127 days; 2 over 90)",
+    "-12 3 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 203.6,
+   "rank": 7
+  },
+  {
+   "page": "things-to-do/chicago-with-teens.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2095,
+    "photos": 1,
+    "long_paragraphs_above_fold": 2,
+    "not_stated": 1,
+    "dollar_figures": 12,
+    "fact_dates": 13,
+    "oldest_fact_date": "2026-07-23",
+    "newest_fact_date": "2026-11-08",
+    "facts_over_90_days": 1,
+    "oldest_fact_age_days": 130,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 145,
+    "clicks": 0,
+    "position": 43.5
+   },
+   "score": 76,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-23 (130 days; 1 over 90)",
+    "-8 2 paragraph(s) over 30 words above the first section",
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 196.6,
+   "rank": 8
+  },
+  {
+   "page": "family-itinerary/las-vegas-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2036,
+    "photos": 1,
+    "long_paragraphs_above_fold": 5,
+    "not_stated": 0,
+    "dollar_figures": 24,
+    "fact_dates": 26,
+    "oldest_fact_date": "2026-07-23",
+    "newest_fact_date": "2026-11-20",
+    "facts_over_90_days": 6,
+    "oldest_fact_age_days": 130,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 76,
+    "clicks": 1,
+    "position": 9.33
+   },
+   "score": 73,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-23 (130 days; 6 over 90)",
+    "-12 5 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 196.2,
+   "rank": 9
+  },
+  {
+   "page": "family-itinerary/new-york-city-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2017,
+    "photos": 1,
+    "long_paragraphs_above_fold": 3,
+    "not_stated": 0,
+    "dollar_figures": 29,
+    "fact_dates": 17,
+    "oldest_fact_date": "2026-07-26",
+    "newest_fact_date": "2026-11-03",
+    "facts_over_90_days": 1,
+    "oldest_fact_age_days": 127,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 73,
+    "clicks": 0,
+    "position": 12.36
+   },
+   "score": 73,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-26 (127 days; 1 over 90)",
+    "-12 3 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 194.7,
+   "rank": 10
+  },
+  {
+   "page": "family-itinerary/san-antonio-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2103,
+    "photos": 1,
+    "long_paragraphs_above_fold": 4,
+    "not_stated": 0,
+    "dollar_figures": 35,
+    "fact_dates": 15,
+    "oldest_fact_date": "2026-07-27",
+    "newest_fact_date": "2026-11-01",
+    "facts_over_90_days": 1,
+    "oldest_fact_age_days": 126,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 62,
+    "clicks": 1,
+    "position": 10.92
+   },
+   "score": 73,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-27 (126 days; 1 over 90)",
+    "-12 4 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 188.4,
+   "rank": 11
+  },
+  {
+   "page": "where-to-stay/san-antonio-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1813,
+    "photos": 1,
+    "long_paragraphs_above_fold": 2,
+    "not_stated": 0,
+    "dollar_figures": 24,
+    "fact_dates": 10,
+    "oldest_fact_date": "2026-07-26",
+    "newest_fact_date": "2026-11-21",
+    "facts_over_90_days": 1,
+    "oldest_fact_age_days": 127,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 143,
+    "clicks": 0,
+    "position": 32.98
+   },
+   "score": 77,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-26 (127 days; 1 over 90)",
+    "-8 2 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 187.9,
+   "rank": 12
+  },
+  {
+   "page": "things-to-do/san-antonio-with-teens.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2647,
+    "photos": 1,
+    "long_paragraphs_above_fold": 4,
+    "not_stated": 2,
+    "dollar_figures": 26,
+    "fact_dates": 6,
+    "oldest_fact_date": "2026-07-27",
+    "newest_fact_date": "2026-11-15",
+    "facts_over_90_days": 1,
+    "oldest_fact_age_days": 126,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 43,
+    "clicks": 0,
+    "position": 22.35
+   },
+   "score": 71,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-27 (126 days; 1 over 90)",
+    "-12 4 paragraph(s) over 30 words above the first section",
+    "-2 2 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 187.3,
+   "rank": 13
+  },
+  {
+   "page": "family-itinerary/san-diego-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2127,
+    "photos": 1,
+    "long_paragraphs_above_fold": 3,
+    "not_stated": 0,
+    "dollar_figures": 46,
+    "fact_dates": 21,
+    "oldest_fact_date": "2026-07-31",
+    "newest_fact_date": "2026-11-25",
+    "facts_over_90_days": 3,
+    "oldest_fact_age_days": 122,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 56,
+    "clicks": 1,
+    "position": 23.54
+   },
+   "score": 73,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-31 (122 days; 3 over 90)",
+    "-12 3 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 184.5,
+   "rank": 14
+  },
+  {
+   "page": "things-to-do/san-antonio-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2896,
+    "photos": 1,
+    "long_paragraphs_above_fold": 2,
+    "not_stated": 0,
+    "dollar_figures": 33,
+    "fact_dates": 12,
+    "oldest_fact_date": "2026-07-26",
+    "newest_fact_date": "2026-11-22",
+    "facts_over_90_days": 1,
+    "oldest_fact_age_days": 127,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 85,
+    "clicks": 0,
+    "position": 60.53
+   },
+   "score": 77,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-26 (127 days; 1 over 90)",
+    "-8 2 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 170.8,
+   "rank": 15
+  },
+  {
+   "page": "family-itinerary/chicago-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2099,
+    "photos": 1,
+    "long_paragraphs_above_fold": 2,
+    "not_stated": 0,
+    "dollar_figures": 20,
+    "fact_dates": 16,
+    "oldest_fact_date": "2026-07-23",
+    "newest_fact_date": "2026-11-08",
+    "facts_over_90_days": 1,
+    "oldest_fact_age_days": 130,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 72,
+    "clicks": 0,
+    "position": 18.07
+   },
+   "score": 77,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-23 (130 days; 1 over 90)",
+    "-8 2 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 165.4,
+   "rank": 16
+  },
+  {
+   "page": "things-to-do/new-york-city-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2873,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 1,
+    "dollar_figures": 33,
+    "fact_dates": 6,
+    "oldest_fact_date": "2026-07-24",
+    "newest_fact_date": "2026-11-02",
+    "facts_over_90_days": 2,
+    "oldest_fact_age_days": 129,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 102,
+    "clicks": 1,
+    "position": 33.86
+   },
+   "score": 80,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-24 (129 days; 2 over 90)",
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 153.7,
+   "rank": 17
+  },
+  {
+   "page": "things-to-do/las-vegas-with-teens.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2075,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 1,
+    "dollar_figures": 10,
+    "fact_dates": 17,
+    "oldest_fact_date": "2026-07-22",
+    "newest_fact_date": "2026-11-06",
+    "facts_over_90_days": 4,
+    "oldest_fact_age_days": 131,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 349,
+    "clicks": 2,
+    "position": 35.6
+   },
+   "score": 84,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-22 (131 days; 4 over 90)",
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 151.2,
+   "rank": 18
+  },
+  {
+   "page": "where-to-stay/las-vegas-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1508,
+    "photos": 1,
+    "long_paragraphs_above_fold": 2,
+    "not_stated": 0,
+    "dollar_figures": 16,
+    "fact_dates": 5,
+    "oldest_fact_date": "2026-07-22",
+    "newest_fact_date": "2026-11-22",
+    "facts_over_90_days": 2,
+    "oldest_fact_age_days": 131,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 44,
+    "clicks": 0,
+    "position": 13.23
+   },
+   "score": 77,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-22 (131 days; 2 over 90)",
+    "-8 2 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 149.3,
+   "rank": 19
+  },
+  {
+   "page": "things-to-do/san-diego-with-teens.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1214,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 16,
+    "fact_dates": 3,
+    "oldest_fact_date": "2026-07-20",
+    "newest_fact_date": "2026-11-01",
+    "facts_over_90_days": 1,
+    "oldest_fact_age_days": 133,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 79,
+    "clicks": 0,
+    "position": 26.68
+   },
+   "score": 81,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-20 (133 days; 1 over 90)",
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 139.1,
+   "rank": 20
+  },
+  {
+   "page": "things-to-do/san-diego-with-toddlers.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1232,
+    "photos": 1,
+    "long_paragraphs_above_fold": 2,
+    "not_stated": 0,
+    "dollar_figures": 24,
+    "fact_dates": 3,
+    "oldest_fact_date": "2026-07-31",
+    "newest_fact_date": "2026-11-01",
+    "facts_over_90_days": 1,
+    "oldest_fact_age_days": 122,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 32,
+    "clicks": 0,
+    "position": 26.53
+   },
+   "score": 77,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-31 (122 days; 1 over 90)",
+    "-8 2 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 139,
+   "rank": 21
+  },
+  {
+   "page": "deals/legoland-passes.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 962,
+    "photos": 2,
+    "long_paragraphs_above_fold": 2,
+    "not_stated": 0,
+    "dollar_figures": 16,
+    "fact_dates": 8,
+    "oldest_fact_date": "2026-11-20",
+    "newest_fact_date": "2026-11-27",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 10,
+    "raw_design_values": 0,
+    "links_out": 97
+   },
+   "links_in": 2,
+   "gsc": {
+    "impressions": 130,
+    "clicks": 2,
+    "position": 13.62
+   },
+   "score": 84,
+   "reasons": [
+    "-8 2 paragraph(s) over 30 words above the first section",
+    "-8 2 sitemap page(s) link here"
+   ],
+   "priority": 128.5,
+   "rank": 22
+  },
+  {
+   "page": "deals/sesame-place-san-diego-2027-silver-pass.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 2093,
+    "photos": 0,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 64,
+    "fact_dates": 12,
+    "oldest_fact_date": "2026-11-01",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 29,
+    "raw_design_values": 0,
+    "links_out": 106
+   },
+   "links_in": 13,
+   "gsc": {
+    "impressions": 22,
+    "clicks": 0,
+    "position": 7.59
+   },
+   "score": 78,
+   "reasons": [
+    "-8 site check hero",
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-10 no photo"
+   ],
+   "priority": 121.5,
+   "rank": 23
+  },
+  {
+   "page": "things-to-do/las-vegas-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2361,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 18,
+    "fact_dates": 15,
+    "oldest_fact_date": "2026-08-03",
+    "newest_fact_date": "2026-11-01",
+    "facts_over_90_days": 13,
+    "oldest_fact_age_days": 119,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 24,
+    "clicks": 0,
+    "position": 42.38
+   },
+   "score": 81,
+   "reasons": [
+    "-12 oldest dated fact 2026-08-03 (119 days; 13 over 90)",
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 107.2,
+   "rank": 24
+  },
+  {
+   "page": "holidays/new-york-city-christmas-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 7511,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 6,
+    "dollar_figures": 142,
+    "fact_dates": 70,
+    "oldest_fact_date": "2026-10-10",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 51,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 123,
+    "clicks": 2,
+    "position": 9.26
+   },
+   "score": 87,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-6 6 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 103.4,
+   "rank": 25
+  },
+  {
+   "page": "deals/legoland-new-york-2027-season-pass.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2524,
+    "photos": 1,
+    "long_paragraphs_above_fold": 3,
+    "not_stated": 0,
+    "dollar_figures": 87,
+    "fact_dates": 19,
+    "oldest_fact_date": "2026-10-30",
+    "newest_fact_date": "2026-11-20",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 31,
+    "raw_design_values": 0,
+    "links_out": 106
+   },
+   "links_in": 13,
+   "gsc": {
+    "impressions": 37,
+    "clicks": 1,
+    "position": 16.11
+   },
+   "score": 85,
+   "reasons": [
+    "-12 3 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 93.7,
+   "rank": 26
+  },
+  {
+   "page": "where-to-stay/new-york-city-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1542,
+    "photos": 1,
+    "long_paragraphs_above_fold": 3,
+    "not_stated": 0,
+    "dollar_figures": 18,
+    "fact_dates": 4,
+    "oldest_fact_date": "2026-11-11",
+    "newest_fact_date": "2026-11-21",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 19,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 36,
+    "clicks": 1,
+    "position": 12
+   },
+   "score": 85,
+   "reasons": [
+    "-12 3 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 93.1,
+   "rank": 27
+  },
+  {
+   "page": "deals/seaworld-san-antonio-2027-season-pass.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2183,
+    "photos": 1,
+    "long_paragraphs_above_fold": 2,
+    "not_stated": 2,
+    "dollar_figures": 65,
+    "fact_dates": 15,
+    "oldest_fact_date": "2026-11-01",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 29,
+    "raw_design_values": 0,
+    "links_out": 106
+   },
+   "links_in": 13,
+   "gsc": {
+    "impressions": 60,
+    "clicks": 0,
+    "position": 8.92
+   },
+   "score": 87,
+   "reasons": [
+    "-8 2 paragraph(s) over 30 words above the first section",
+    "-2 2 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 90.1,
+   "rank": 28
+  },
+  {
+   "page": "family-itinerary/washington-dc-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1538,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 7,
+    "fact_dates": 12,
+    "oldest_fact_date": "2026-07-01",
+    "newest_fact_date": "2026-11-20",
+    "facts_over_90_days": 1,
+    "oldest_fact_age_days": 152,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 20,
+    "clicks": 0,
+    "position": 13.8
+   },
+   "score": 85,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-01 (152 days; 1 over 90)",
+    "-3 one photo"
+   ],
+   "priority": 80.9,
+   "rank": 29
+  },
+  {
+   "page": "index.html",
+   "kind": "hub",
+   "failing_checks": [],
+   "signals": {
+    "words": 1329,
+    "photos": 1,
+    "long_paragraphs_above_fold": 4,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 0,
+    "oldest_fact_date": null,
+    "newest_fact_date": null,
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": null,
+    "raw_design_values": 0,
+    "links_out": 93
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 20,
+    "clicks": 1,
+    "position": 1.3
+   },
+   "score": 85,
+   "reasons": [
+    "-12 4 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 80.9,
+   "rank": 30
+  },
+  {
+   "page": "deals/six-flags-fiesta-texas-2027-silver-pass.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2286,
+    "photos": 1,
+    "long_paragraphs_above_fold": 2,
+    "not_stated": 5,
+    "dollar_figures": 66,
+    "fact_dates": 20,
+    "oldest_fact_date": "2026-11-04",
+    "newest_fact_date": "2026-11-28",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 26,
+    "raw_design_values": 0,
+    "links_out": 106
+   },
+   "links_in": 13,
+   "gsc": {
+    "impressions": 15,
+    "clicks": 1,
+    "position": 7
+   },
+   "score": 84,
+   "reasons": [
+    "-8 2 paragraph(s) over 30 words above the first section",
+    "-5 5 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 80,
+   "rank": 31
+  },
+  {
+   "page": "where-to-stay/cancun-family-resorts.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 4824,
+    "photos": 1,
+    "long_paragraphs_above_fold": 2,
+    "not_stated": 0,
+    "dollar_figures": 61,
+    "fact_dates": 29,
+    "oldest_fact_date": "2026-09-23",
+    "newest_fact_date": "2026-11-22",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 68,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 64,
+    "clicks": 0,
+    "position": 28.77
+   },
+   "score": 89,
+   "reasons": [
+    "-8 2 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 77.2,
+   "rank": 32
+  },
+  {
+   "page": "where-to-stay/san-diego-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1775,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 1,
+    "dollar_figures": 20,
+    "fact_dates": 8,
+    "oldest_fact_date": "2026-11-01",
+    "newest_fact_date": "2026-11-21",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 29,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 371,
+    "clicks": 0,
+    "position": 35.47
+   },
+   "score": 92,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 76.3,
+   "rank": 33
+  },
+  {
+   "page": "where-to-stay/chicago-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1463,
+    "photos": 1,
+    "long_paragraphs_above_fold": 2,
+    "not_stated": 0,
+    "dollar_figures": 15,
+    "fact_dates": 8,
+    "oldest_fact_date": "2026-11-07",
+    "newest_fact_date": "2026-11-21",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 23,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 57,
+    "clicks": 0,
+    "position": 17.56
+   },
+   "score": 89,
+   "reasons": [
+    "-8 2 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 75.4,
+   "rank": 34
+  },
+  {
+   "page": "deals/six-flags-great-america-2027-silver-pass.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2320,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 4,
+    "dollar_figures": 65,
+    "fact_dates": 24,
+    "oldest_fact_date": "2026-11-06",
+    "newest_fact_date": "2026-11-28",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 24,
+    "raw_design_values": 0,
+    "links_out": 106
+   },
+   "links_in": 13,
+   "gsc": {
+    "impressions": 38,
+    "clicks": 0,
+    "position": 8.29
+   },
+   "score": 89,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-4 4 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 69.1,
+   "rank": 35
+  },
+  {
+   "page": "things-to-do/san-diego-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 3260,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 35,
+    "fact_dates": 28,
+    "oldest_fact_date": "2026-10-30",
+    "newest_fact_date": "2026-11-15",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 31,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 262,
+    "clicks": 0,
+    "position": 60.19
+   },
+   "score": 93,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 63.3,
+   "rank": 36
+  },
+  {
+   "page": "things-to-do/orlando-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2229,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 3,
+    "dollar_figures": 43,
+    "fact_dates": 10,
+    "oldest_fact_date": "2026-10-13",
+    "newest_fact_date": "2026-11-20",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 48,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 457,
+    "clicks": 0,
+    "position": 62.55
+   },
+   "score": 94,
+   "reasons": [
+    "-3 3 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 59,
+   "rank": 37
+  },
+  {
+   "page": "where-to-stay/washington-dc-family-hotels.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2008,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 32,
+    "fact_dates": 15,
+    "oldest_fact_date": "2026-09-30",
+    "newest_fact_date": "2026-11-22",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 61,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 140,
+    "clicks": 0,
+    "position": 45.03
+   },
+   "score": 93,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 57,
+   "rank": 38
+  },
+  {
+   "page": "where-to-stay/boston-family-hotels.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2999,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 30,
+    "fact_dates": 26,
+    "oldest_fact_date": "2026-10-01",
+    "newest_fact_date": "2026-11-22",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 60,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 127,
+    "clicks": 0,
+    "position": 45.98
+   },
+   "score": 93,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 56,
+   "rank": 39
+  },
+  {
+   "page": "deals/black-friday-family-travel-deals.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2504,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 2,
+    "dollar_figures": 108,
+    "fact_dates": 23,
+    "oldest_fact_date": "2026-11-03",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 27,
+    "raw_design_values": 0,
+    "links_out": 103
+   },
+   "links_in": 8,
+   "gsc": {
+    "impressions": 31,
+    "clicks": 1,
+    "position": 7.48
+   },
+   "score": 91,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-2 2 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 54,
+   "rank": 40
+  },
+  {
+   "page": "deals/busch-gardens-passes.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 806,
+    "photos": 2,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 13,
+    "fact_dates": 12,
+    "oldest_fact_date": "2026-11-14",
+    "newest_fact_date": "2026-11-27",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 16,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 1,
+   "gsc": {
+    "impressions": 44,
+    "clicks": 0,
+    "position": 23.52
+   },
+   "score": 92,
+   "reasons": [
+    "-8 1 sitemap page(s) link here"
+   ],
+   "priority": 51.9,
+   "rank": 41
+  },
+  {
+   "page": "ski/snowbird-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1433,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 3,
+    "dollar_figures": 19,
+    "fact_dates": 22,
+    "oldest_fact_date": "2026-11-17",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 13,
+    "raw_design_values": 0,
+    "links_out": 103
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 13,
+    "clicks": 1,
+    "position": 19.31
+   },
+   "score": 90,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-3 3 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 48.1,
+   "rank": 42
+  },
+  {
+   "page": "holidays/chicago-christmas-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 3819,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 63,
+    "fact_dates": 43,
+    "oldest_fact_date": "2026-11-04",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 26,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 56,
+    "clicks": 2,
+    "position": 8.89
+   },
+   "score": 93,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 47.8,
+   "rank": 43
+  },
+  {
+   "page": "where-to-stay/puerto-vallarta-family-resorts.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2711,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 10,
+    "fact_dates": 18,
+    "oldest_fact_date": "2026-10-03",
+    "newest_fact_date": "2026-11-22",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 58,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 53,
+    "clicks": 1,
+    "position": 30.96
+   },
+   "score": 93,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 47.3,
+   "rank": 44
+  },
+  {
+   "page": "ski/windham-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1164,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 2,
+    "dollar_figures": 11,
+    "fact_dates": 23,
+    "oldest_fact_date": "2026-11-15",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 15,
+    "raw_design_values": 0,
+    "links_out": 100
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 13,
+    "clicks": 0,
+    "position": 25.08
+   },
+   "score": 91,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-2 2 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 43.3,
+   "rank": 45
+  },
+  {
+   "page": "ski/jay-peak-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1206,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 35,
+    "fact_dates": 17,
+    "oldest_fact_date": "2026-11-16",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 14,
+    "raw_design_values": 0,
+    "links_out": 100
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 35,
+    "clicks": 0,
+    "position": 37.14
+   },
+   "score": 93,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 43.2,
+   "rank": 46
+  },
+  {
+   "page": "ski/killington-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1295,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 13,
+    "fact_dates": 22,
+    "oldest_fact_date": "2026-11-16",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 14,
+    "raw_design_values": 0,
+    "links_out": 100
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 34,
+    "clicks": 0,
+    "position": 26.97
+   },
+   "score": 93,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 42.9,
+   "rank": 47
+  },
+  {
+   "page": "deals/six-flags-great-adventure-2027-silver-pass.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2290,
+    "photos": 1,
+    "long_paragraphs_above_fold": 2,
+    "not_stated": 5,
+    "dollar_figures": 65,
+    "fact_dates": 23,
+    "oldest_fact_date": "2026-11-03",
+    "newest_fact_date": "2026-11-28",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 27,
+    "raw_design_values": 0,
+    "links_out": 106
+   },
+   "links_in": 13,
+   "gsc": {
+    "impressions": 2,
+    "clicks": 0,
+    "position": 4.5
+   },
+   "score": 84,
+   "reasons": [
+    "-8 2 paragraph(s) over 30 words above the first section",
+    "-5 5 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 41.4,
+   "rank": 48
+  },
+  {
+   "page": "where-to-stay/london-family-hotels.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2123,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 28,
+    "fact_dates": 11,
+    "oldest_fact_date": "2026-09-30",
+    "newest_fact_date": "2026-11-05",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 61,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 23,
+    "clicks": 0,
+    "position": 15.04
+   },
+   "score": 93,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 39.1,
+   "rank": 49
+  },
+  {
+   "page": "ski/skiing-near-new-york-city-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1780,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 2,
+    "dollar_figures": 30,
+    "fact_dates": 17,
+    "oldest_fact_date": "2026-11-10",
+    "newest_fact_date": "2026-11-10",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 20,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 9,
+    "clicks": 0,
+    "position": 21.33
+   },
+   "score": 91,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-2 2 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 38.9,
+   "rank": 50
+  },
+  {
+   "page": "contributors/miles-rowan.html",
+   "kind": "site",
+   "failing_checks": [],
+   "signals": {
+    "words": 201,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 0,
+    "oldest_fact_date": null,
+    "newest_fact_date": null,
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": null,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 163,
+   "gsc": {
+    "impressions": 20,
+    "clicks": 0,
+    "position": 6.6
+   },
+   "score": 93,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 37.7,
+   "rank": 51
+  },
+  {
+   "page": "ski/timberline-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1316,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 1,
+    "dollar_figures": 24,
+    "fact_dates": 23,
+    "oldest_fact_date": "2026-11-17",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 13,
+    "raw_design_values": 0,
+    "links_out": 104
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 11,
+    "clicks": 0,
+    "position": 7.27
+   },
+   "score": 92,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 36.7,
+   "rank": 52
+  },
+  {
+   "page": "deals/seaworld-orlando-2027-fun-card.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2784,
+    "photos": 1,
+    "long_paragraphs_above_fold": 3,
+    "not_stated": 3,
+    "dollar_figures": 87,
+    "fact_dates": 20,
+    "oldest_fact_date": "2026-10-28",
+    "newest_fact_date": "2026-11-28",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 33,
+    "raw_design_values": 0,
+    "links_out": 106
+   },
+   "links_in": 14,
+   "gsc": {
+    "impressions": 1,
+    "clicks": 0,
+    "position": 7
+   },
+   "score": 82,
+   "reasons": [
+    "-12 3 paragraph(s) over 30 words above the first section",
+    "-3 3 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 36,
+   "rank": 53
+  },
+  {
+   "page": "deals/sesame-place-passes.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 802,
+    "photos": 2,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 10,
+    "fact_dates": 6,
+    "oldest_fact_date": "2026-11-20",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 10,
+    "raw_design_values": 0,
+    "links_out": 97
+   },
+   "links_in": 2,
+   "gsc": {
+    "impressions": 3,
+    "clicks": 0,
+    "position": 7
+   },
+   "score": 88,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-8 2 sitemap page(s) link here"
+   ],
+   "priority": 36,
+   "rank": 54
+  },
+  {
+   "page": "holidays/las-vegas-christmas-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2306,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 42,
+    "fact_dates": 19,
+    "oldest_fact_date": "2026-11-09",
+    "newest_fact_date": "2026-11-21",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 21,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 13,
+    "clicks": 0,
+    "position": 9.85
+   },
+   "score": 93,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 33.7,
+   "rank": 55
+  },
+  {
+   "page": "holidays/washington-dc-christmas-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 3465,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 1,
+    "dollar_figures": 39,
+    "fact_dates": 44,
+    "oldest_fact_date": "2026-11-03",
+    "newest_fact_date": "2026-11-25",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 27,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 106,
+    "clicks": 1,
+    "position": 9.62
+   },
+   "score": 96,
+   "reasons": [
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 31,
+   "rank": 56
+  },
+  {
+   "page": "this-week/index.html",
+   "kind": "hub",
+   "failing_checks": [],
+   "signals": {
+    "words": 6073,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 3,
+    "dollar_figures": 123,
+    "fact_dates": 33,
+    "oldest_fact_date": "2026-10-28",
+    "newest_fact_date": "2026-11-28",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 33,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 17,
+    "clicks": 0,
+    "position": 9.12
+   },
+   "score": 94,
+   "reasons": [
+    "-3 3 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 31,
+   "rank": 57
+  },
+  {
+   "page": "ski/sugarbush-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1169,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 3,
+    "dollar_figures": 15,
+    "fact_dates": 17,
+    "oldest_fact_date": "2026-11-16",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 14,
+    "raw_design_values": 0,
+    "links_out": 100
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 15,
+    "clicks": 0,
+    "position": 11.53
+   },
+   "score": 94,
+   "reasons": [
+    "-3 3 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 30,
+   "rank": 58
+  },
+  {
+   "page": "ski/copper-mountain-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1220,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 2,
+    "dollar_figures": 7,
+    "fact_dates": 25,
+    "oldest_fact_date": "2026-11-17",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 13,
+    "raw_design_values": 0,
+    "links_out": 99
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 18,
+    "clicks": 0,
+    "position": 46.78
+   },
+   "score": 95,
+   "reasons": [
+    "-2 2 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 26.2,
+   "rank": 59
+  },
+  {
+   "page": "deals/index.html",
+   "kind": "hub",
+   "failing_checks": [],
+   "signals": {
+    "words": 1504,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 1,
+    "dollar_figures": 53,
+    "fact_dates": 14,
+    "oldest_fact_date": "2026-10-28",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 33,
+    "raw_design_values": 0,
+    "links_out": 112
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 45,
+    "clicks": 1,
+    "position": 26.42
+   },
+   "score": 96,
+   "reasons": [
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 26.1,
+   "rank": 60
+  },
+  {
+   "page": "holidays/orlando-christmas-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 4182,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 1,
+    "dollar_figures": 50,
+    "fact_dates": 53,
+    "oldest_fact_date": "2026-11-02",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 28,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 41,
+    "clicks": 0,
+    "position": 8.15
+   },
+   "score": 96,
+   "reasons": [
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 25.6,
+   "rank": 61
+  },
+  {
+   "page": "ski/seven-springs-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1114,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 1,
+    "dollar_figures": 0,
+    "fact_dates": 20,
+    "oldest_fact_date": "2026-11-17",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 13,
+    "raw_design_values": 0,
+    "links_out": 106
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 38,
+    "clicks": 0,
+    "position": 26.26
+   },
+   "score": 96,
+   "reasons": [
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 25.1,
+   "rank": 62
+  },
+  {
+   "page": "where-to-stay/orlando-family-hotels.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2804,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 49,
+    "fact_dates": 15,
+    "oldest_fact_date": "2026-09-24",
+    "newest_fact_date": "2026-11-22",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 67,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 152,
+    "clicks": 0,
+    "position": 54.49
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 24.8,
+   "rank": 63
+  },
+  {
+   "page": "ski/heavenly-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1341,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 1,
+    "dollar_figures": 7,
+    "fact_dates": 24,
+    "oldest_fact_date": "2026-11-17",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 13,
+    "raw_design_values": 0,
+    "links_out": 104
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 33,
+    "clicks": 0,
+    "position": 25.76
+   },
+   "score": 96,
+   "reasons": [
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 24.3,
+   "rank": 64
+  },
+  {
+   "page": "holidays/san-diego-christmas-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 3365,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 64,
+    "fact_dates": 43,
+    "oldest_fact_date": "2026-11-01",
+    "newest_fact_date": "2027-01-03",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 29,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 127,
+    "clicks": 2,
+    "position": 10.5
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 24,
+   "rank": 65
+  },
+  {
+   "page": "ski/snow-tubing-near-new-york-city-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1432,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 19,
+    "fact_dates": 11,
+    "oldest_fact_date": "2026-11-24",
+    "newest_fact_date": "2026-11-24",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 6,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 4,
+    "clicks": 0,
+    "position": 29.75
+   },
+   "score": 93,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 23.3,
+   "rank": 66
+  },
+  {
+   "page": "ski/crested-butte-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1212,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 1,
+    "dollar_figures": 1,
+    "fact_dates": 22,
+    "oldest_fact_date": "2026-11-17",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 13,
+    "raw_design_values": 0,
+    "links_out": 99
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 27,
+    "clicks": 0,
+    "position": 37.07
+   },
+   "score": 96,
+   "reasons": [
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 23.2,
+   "rank": 67
+  },
+  {
+   "page": "deals/beaches-black-friday-unlocked-2026.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1744,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 2,
+    "dollar_figures": 43,
+    "fact_dates": 9,
+    "oldest_fact_date": "2026-10-29",
+    "newest_fact_date": "2026-11-03",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 32,
+    "raw_design_values": 0,
+    "links_out": 105
+   },
+   "links_in": 12,
+   "gsc": {
+    "impressions": 10,
+    "clicks": 0,
+    "position": 11.1
+   },
+   "score": 95,
+   "reasons": [
+    "-2 2 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 22.3,
+   "rank": 68
+  },
+  {
+   "page": "ski/holiday-valley-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1224,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 1,
+    "dollar_figures": 34,
+    "fact_dates": 18,
+    "oldest_fact_date": "2026-11-16",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 14,
+    "raw_design_values": 0,
+    "links_out": 100
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 22,
+    "clicks": 0,
+    "position": 23.05
+   },
+   "score": 96,
+   "reasons": [
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 22.1,
+   "rank": 69
+  },
+  {
+   "page": "contributors/apoorva-garg.html",
+   "kind": "site",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 186,
+    "photos": 0,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 0,
+    "oldest_fact_date": null,
+    "newest_fact_date": null,
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": null,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 163,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 78,
+   "reasons": [
+    "-8 site check hero",
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-10 no photo"
+   ],
+   "priority": 22,
+   "rank": 70
+  },
+  {
+   "page": "ski/boreal-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 608,
+    "photos": 0,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 10,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 6,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 78,
+   "reasons": [
+    "-8 site check hero",
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-10 no photo"
+   ],
+   "priority": 22,
+   "rank": 71
+  },
+  {
+   "page": "ski/buck-hill-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 640,
+    "photos": 0,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 10,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 20,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 78,
+   "reasons": [
+    "-8 site check hero",
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-10 no photo"
+   ],
+   "priority": 22,
+   "rank": 72
+  },
+  {
+   "page": "ski/grand-targhee-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 721,
+    "photos": 0,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 2,
+    "fact_dates": 14,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 106
+   },
+   "links_in": 13,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 78,
+   "reasons": [
+    "-8 site check hero",
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-10 no photo"
+   ],
+   "priority": 22,
+   "rank": 73
+  },
+  {
+   "page": "ski/powder-mountain-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 619,
+    "photos": 0,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 2,
+    "fact_dates": 11,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 103
+   },
+   "links_in": 16,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 78,
+   "reasons": [
+    "-8 site check hero",
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-10 no photo"
+   ],
+   "priority": 22,
+   "rank": 74
+  },
+  {
+   "page": "ski/spirit-mountain-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 664,
+    "photos": 0,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 4,
+    "fact_dates": 13,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 11,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 78,
+   "reasons": [
+    "-8 site check hero",
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-10 no photo"
+   ],
+   "priority": 22,
+   "rank": 75
+  },
+  {
+   "page": "ski/wisp-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 687,
+    "photos": 0,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 8,
+    "fact_dates": 13,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 106
+   },
+   "links_in": 17,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 78,
+   "reasons": [
+    "-8 site check hero",
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-10 no photo"
+   ],
+   "priority": 22,
+   "rank": 76
+  },
+  {
+   "page": "ski/mount-snow-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 940,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 1,
+    "fact_dates": 15,
+    "oldest_fact_date": "2026-11-14",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 16,
+    "raw_design_values": 0,
+    "links_out": 100
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 78,
+    "clicks": 0,
+    "position": 14.99
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 21.9,
+   "rank": 77
+  },
+  {
+   "page": "ski/stratton-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1133,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 1,
+    "fact_dates": 18,
+    "oldest_fact_date": "2026-11-16",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 14,
+    "raw_design_values": 0,
+    "links_out": 100
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 68,
+    "clicks": 1,
+    "position": 15.28
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 21.3,
+   "rank": 78
+  },
+  {
+   "page": "where-to-stay/las-vegas-family-hotel-rooms.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 3112,
+    "photos": 1,
+    "long_paragraphs_above_fold": 2,
+    "not_stated": 20,
+    "dollar_figures": 46,
+    "fact_dates": 23,
+    "oldest_fact_date": "2026-11-22",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 8,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 79,
+   "reasons": [
+    "-8 2 paragraph(s) over 30 words above the first section",
+    "-10 20 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 21,
+   "rank": 79
+  },
+  {
+   "page": "where-to-stay/san-diego-family-hotel-rooms.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 4187,
+    "photos": 1,
+    "long_paragraphs_above_fold": 2,
+    "not_stated": 31,
+    "dollar_figures": 77,
+    "fact_dates": 39,
+    "oldest_fact_date": "2026-11-14",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 16,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 79,
+   "reasons": [
+    "-8 2 paragraph(s) over 30 words above the first section",
+    "-10 31 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 21,
+   "rank": 80
+  },
+  {
+   "page": "family-itinerary/boston-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1498,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 14,
+    "fact_dates": 7,
+    "oldest_fact_date": "2026-11-21",
+    "newest_fact_date": "2026-11-21",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 9,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 54,
+    "clicks": 2,
+    "position": 8.78
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 20.3,
+   "rank": 81
+  },
+  {
+   "page": "ski/terry-peak-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 628,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 2,
+    "dollar_figures": 8,
+    "fact_dates": 12,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 11,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 80,
+   "reasons": [
+    "-8 site check hero",
+    "-2 2 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-10 no photo"
+   ],
+   "priority": 20,
+   "rank": 82
+  },
+  {
+   "page": "ski/vail-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1131,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 22,
+    "oldest_fact_date": "2026-11-17",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 13,
+    "raw_design_values": 0,
+    "links_out": 99
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 44,
+    "clicks": 1,
+    "position": 27.59
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 19.5,
+   "rank": 83
+  },
+  {
+   "page": "holidays/theme-park-christmas-events-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2339,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 49,
+    "fact_dates": 34,
+    "oldest_fact_date": "2026-11-01",
+    "newest_fact_date": "2027-01-03",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 29,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 42,
+    "clicks": 0,
+    "position": 13.67
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 19.3,
+   "rank": 84
+  },
+  {
+   "page": "ski/mt-bachelor-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1414,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 1,
+    "dollar_figures": 21,
+    "fact_dates": 23,
+    "oldest_fact_date": "2026-11-17",
+    "newest_fact_date": "2026-12-04",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 13,
+    "raw_design_values": 0,
+    "links_out": 104
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 13,
+    "clicks": 0,
+    "position": 41.85
+   },
+   "score": 96,
+   "reasons": [
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 19.2,
+   "rank": 85
+  },
+  {
+   "page": "ski/keystone-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1145,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 1,
+    "fact_dates": 20,
+    "oldest_fact_date": "2026-11-17",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 13,
+    "raw_design_values": 0,
+    "links_out": 99
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 40,
+    "clicks": 0,
+    "position": 22.55
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 19.1,
+   "rank": 86
+  },
+  {
+   "page": "holidays/san-antonio-christmas-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 4086,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 68,
+    "fact_dates": 41,
+    "oldest_fact_date": "2026-11-01",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 29,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 39,
+    "clicks": 1,
+    "position": 8.56
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 19,
+   "rank": 87
+  },
+  {
+   "page": "ski/winter-park-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1265,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 9,
+    "fact_dates": 19,
+    "oldest_fact_date": "2026-11-17",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 13,
+    "raw_design_values": 0,
+    "links_out": 99
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 33,
+    "clicks": 0,
+    "position": 41.09
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 18.3,
+   "rank": 88
+  },
+  {
+   "page": "ski/skiing-near-boston-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1470,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 37,
+    "fact_dates": 14,
+    "oldest_fact_date": "2026-11-24",
+    "newest_fact_date": "2026-11-24",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 6,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 2,
+    "clicks": 0,
+    "position": 8
+   },
+   "score": 93,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 18.1,
+   "rank": 89
+  },
+  {
+   "page": "deals/six-flags-passes.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 959,
+    "photos": 2,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 2,
+    "dollar_figures": 34,
+    "fact_dates": 6,
+    "oldest_fact_date": "2026-11-28",
+    "newest_fact_date": "2026-11-28",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 2,
+    "raw_design_values": 0,
+    "links_out": 99
+   },
+   "links_in": 4,
+   "gsc": {
+    "impressions": 3,
+    "clicks": 0,
+    "position": 4.33
+   },
+   "score": 94,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-2 2 \"Not stated\" unknown(s) to research (never delete the label)"
+   ],
+   "priority": 18,
+   "rank": 90
+  },
+  {
+   "page": "ski/afton-alps-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 597,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 11,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 27,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 91
+  },
+  {
+   "page": "ski/arapahoe-basin-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 582,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 9,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 100
+   },
+   "links_in": 29,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 92
+  },
+  {
+   "page": "ski/bear-creek-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 594,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 3,
+    "fact_dates": 8,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 106
+   },
+   "links_in": 42,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 93
+  },
+  {
+   "page": "ski/bear-valley-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 592,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 9,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 7,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 94
+  },
+  {
+   "page": "ski/beaver-creek-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 633,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 1,
+    "fact_dates": 13,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 100
+   },
+   "links_in": 28,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 95
+  },
+  {
+   "page": "ski/beech-mountain-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 676,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 7,
+    "fact_dates": 12,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 3,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 96
+  },
+  {
+   "page": "ski/boston-mills-brandywine-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 574,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 8,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 25,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 97
+  },
+  {
+   "page": "ski/brian-head-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 649,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 14,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 103
+   },
+   "links_in": 16,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 98
+  },
+  {
+   "page": "ski/bridger-bowl-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 571,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 8,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 16,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 99
+  },
+  {
+   "page": "ski/bromley-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 618,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 2,
+    "fact_dates": 12,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 100
+   },
+   "links_in": 17,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 100
+  },
+  {
+   "page": "ski/caberfae-peaks-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 629,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 5,
+    "fact_dates": 12,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 16,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 101
+  },
+  {
+   "page": "ski/canaan-valley-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 637,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 6,
+    "fact_dates": 11,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 106
+   },
+   "links_in": 39,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 102
+  },
+  {
+   "page": "ski/crotched-mountain-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 607,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 12,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 100
+   },
+   "links_in": 16,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 103
+  },
+  {
+   "page": "ski/crystal-mountain-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 652,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 2,
+    "fact_dates": 13,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 104
+   },
+   "links_in": 9,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 104
+  },
+  {
+   "page": "ski/diamond-peak-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 771,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 5,
+    "fact_dates": 17,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 6,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 105
+  },
+  {
+   "page": "ski/dodge-ridge-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 584,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 2,
+    "fact_dates": 7,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 6,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 106
+  },
+  {
+   "page": "ski/donner-ski-ranch-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 592,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 1,
+    "fact_dates": 8,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 6,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 107
+  },
+  {
+   "page": "ski/granby-ranch-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 569,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 9,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 101
+   },
+   "links_in": 27,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 108
+  },
+  {
+   "page": "ski/great-divide-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 624,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 7,
+    "fact_dates": 10,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 8,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 109
+  },
+  {
+   "page": "ski/greek-peak-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 635,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 2,
+    "fact_dates": 12,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 100
+   },
+   "links_in": 16,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 110
+  },
+  {
+   "page": "ski/hidden-valley-pa-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 633,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 11,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 106
+   },
+   "links_in": 31,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 111
+  },
+  {
+   "page": "ski/index.html",
+   "kind": "hub",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 849,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 0,
+    "oldest_fact_date": null,
+    "newest_fact_date": null,
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": null,
+    "raw_design_values": 0,
+    "links_out": 148
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 112
+  },
+  {
+   "page": "ski/jack-frost-big-boulder-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 611,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 9,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 103
+   },
+   "links_in": 20,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 113
+  },
+  {
+   "page": "ski/liberty-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 623,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 13,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 106
+   },
+   "links_in": 30,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 114
+  },
+  {
+   "page": "ski/lutsen-mountains-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 657,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 11,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 11,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 115
+  },
+  {
+   "page": "ski/mad-river-mountain-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 582,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 10,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 11,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 116
+  },
+  {
+   "page": "ski/massanutten-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 673,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 15,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 106
+   },
+   "links_in": 27,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 117
+  },
+  {
+   "page": "ski/monarch-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 537,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 2,
+    "fact_dates": 7,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 101
+   },
+   "links_in": 21,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 118
+  },
+  {
+   "page": "ski/mount-sunapee-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 571,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 9,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 100
+   },
+   "links_in": 16,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 119
+  },
+  {
+   "page": "ski/mt-ashland-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 625,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 1,
+    "fact_dates": 12,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 104
+   },
+   "links_in": 8,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 120
+  },
+  {
+   "page": "ski/mt-brighton-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 607,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 4,
+    "fact_dates": 10,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 11,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 121
+  },
+  {
+   "page": "ski/powderhorn-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 558,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 10,
+    "fact_dates": 8,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 101
+   },
+   "links_in": 21,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 122
+  },
+  {
+   "page": "ski/schweitzer-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 655,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 2,
+    "fact_dates": 14,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 103
+   },
+   "links_in": 10,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 123
+  },
+  {
+   "page": "ski/sierra-at-tahoe-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 668,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 3,
+    "fact_dates": 13,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 6,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 124
+  },
+  {
+   "page": "ski/sipapu-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 731,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 3,
+    "fact_dates": 15,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 4,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 125
+  },
+  {
+   "page": "ski/ski-santa-fe-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 566,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 8,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 3,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 126
+  },
+  {
+   "page": "ski/snow-trails-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 597,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 1,
+    "fact_dates": 10,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 11,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 127
+  },
+  {
+   "page": "ski/snowbasin-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 637,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 13,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 103
+   },
+   "links_in": 13,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 128
+  },
+  {
+   "page": "ski/solitude-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 564,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 10,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 103
+   },
+   "links_in": 13,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 129
+  },
+  {
+   "page": "ski/summit-at-snoqualmie-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 573,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 8,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 104
+   },
+   "links_in": 8,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 130
+  },
+  {
+   "page": "ski/tamarack-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 672,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 14,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 106
+   },
+   "links_in": 5,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 131
+  },
+  {
+   "page": "ski/taos-ski-valley-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 590,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 2,
+    "fact_dates": 9,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 4,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 132
+  },
+  {
+   "page": "ski/white-pass-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 569,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 2,
+    "fact_dates": 8,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 104
+   },
+   "links_in": 9,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 133
+  },
+  {
+   "page": "ski/whitefish-mountain-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 681,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 13,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 5,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 134
+  },
+  {
+   "page": "ski/wildcat-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 568,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 10,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 101
+   },
+   "links_in": 16,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 135
+  },
+  {
+   "page": "ski/wilmot-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 619,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 5,
+    "fact_dates": 11,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 107
+   },
+   "links_in": 12,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 136
+  },
+  {
+   "page": "ski/wintergreen-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 631,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 13,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 106
+   },
+   "links_in": 22,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 137
+  },
+  {
+   "page": "ski/winterplace-conditions.html",
+   "kind": "content",
+   "failing_checks": [
+    "hero"
+   ],
+   "signals": {
+    "words": 590,
+    "photos": 0,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 4,
+    "fact_dates": 10,
+    "oldest_fact_date": "2026-11-29",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 1,
+    "raw_design_values": 0,
+    "links_out": 106
+   },
+   "links_in": 21,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 82,
+   "reasons": [
+    "-8 site check hero",
+    "-10 no photo"
+   ],
+   "priority": 18,
+   "rank": 138
+  },
+  {
+   "page": "about.html",
+   "kind": "site",
+   "failing_checks": [],
+   "signals": {
+    "words": 1265,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 1,
+    "oldest_fact_date": "2026-11-13",
+    "newest_fact_date": "2026-11-13",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 17,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 28,
+    "clicks": 0,
+    "position": 8.04
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 17.6,
+   "rank": 139
+  },
+  {
+   "page": "where-to-stay/chicago-family-hotel-rooms.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 3222,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 34,
+    "dollar_figures": 70,
+    "fact_dates": 28,
+    "oldest_fact_date": "2026-11-21",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 9,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 83,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-10 34 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 17,
+   "rank": 140
+  },
+  {
+   "page": "where-to-stay/new-york-city-family-hotel-rooms.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 5028,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 46,
+    "dollar_figures": 93,
+    "fact_dates": 43,
+    "oldest_fact_date": "2026-11-21",
+    "newest_fact_date": "2026-11-28",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 9,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 83,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-10 46 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 17,
+   "rank": 141
+  },
+  {
+   "page": "where-to-stay/orlando-family-hotel-rooms.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 3263,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 33,
+    "dollar_figures": 67,
+    "fact_dates": 28,
+    "oldest_fact_date": "2026-11-22",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 8,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 83,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-10 33 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 17,
+   "rank": 142
+  },
+  {
+   "page": "ski/stowe-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 988,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 1,
+    "fact_dates": 17,
+    "oldest_fact_date": "2026-11-16",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 14,
+    "raw_design_values": 0,
+    "links_out": 100
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 20,
+    "clicks": 0,
+    "position": 39.15
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 16.2,
+   "rank": 143
+  },
+  {
+   "page": "deals/deer-valley-kids-ski-free-week.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2029,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 35,
+    "fact_dates": 12,
+    "oldest_fact_date": "2026-11-02",
+    "newest_fact_date": "2026-11-14",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 28,
+    "raw_design_values": 0,
+    "links_out": 105
+   },
+   "links_in": 11,
+   "gsc": {
+    "impressions": 19,
+    "clicks": 0,
+    "position": 18.89
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 16,
+   "rank": 144
+  },
+  {
+   "page": "ski/skiing-near-las-vegas-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1022,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 1,
+    "dollar_figures": 20,
+    "fact_dates": 8,
+    "oldest_fact_date": "2026-11-25",
+    "newest_fact_date": "2026-11-25",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 5,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 1,
+    "clicks": 0,
+    "position": 20
+   },
+   "score": 92,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 16,
+   "rank": 145
+  },
+  {
+   "page": "terms.html",
+   "kind": "site",
+   "failing_checks": [],
+   "signals": {
+    "words": 472,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 1,
+    "oldest_fact_date": "2026-10-28",
+    "newest_fact_date": "2026-10-28",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 33,
+    "raw_design_values": 0,
+    "links_out": 92
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 16,
+    "clicks": 1,
+    "position": 3.88
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 15.3,
+   "rank": 146
+  },
+  {
+   "page": "ski/alta-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1225,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 1,
+    "dollar_figures": 8,
+    "fact_dates": 18,
+    "oldest_fact_date": "2026-11-17",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 13,
+    "raw_design_values": 0,
+    "links_out": 103
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 6,
+    "clicks": 0,
+    "position": 49.17
+   },
+   "score": 96,
+   "reasons": [
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 15.2,
+   "rank": 147
+  },
+  {
+   "page": "ski/bogus-basin-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1384,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 13,
+    "fact_dates": 22,
+    "oldest_fact_date": "2026-11-17",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 13,
+    "raw_design_values": 0,
+    "links_out": 106
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 15,
+    "clicks": 0,
+    "position": 20.67
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 15,
+   "rank": 148
+  },
+  {
+   "page": "holidays/boston-christmas-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1485,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 3,
+    "fact_dates": 17,
+    "oldest_fact_date": "2026-10-28",
+    "newest_fact_date": "2026-11-25",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 33,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 14,
+    "clicks": 2,
+    "position": 8.86
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 14.7,
+   "rank": 149
+  },
+  {
+   "page": "deals/atlantis-bahamas-cyber-sale-2026.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2182,
+    "photos": 1,
+    "long_paragraphs_above_fold": 2,
+    "not_stated": 3,
+    "dollar_figures": 50,
+    "fact_dates": 7,
+    "oldest_fact_date": "2026-10-30",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 31,
+    "raw_design_values": 0,
+    "links_out": 105
+   },
+   "links_in": 11,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 86,
+   "reasons": [
+    "-8 2 paragraph(s) over 30 words above the first section",
+    "-3 3 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 14,
+   "rank": 150
+  },
+  {
+   "page": "ski/wolf-creek-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1063,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 20,
+    "fact_dates": 18,
+    "oldest_fact_date": "2026-11-15",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 15,
+    "raw_design_values": 0,
+    "links_out": 99
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 11,
+    "clicks": 0,
+    "position": 14.09
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 13.8,
+   "rank": 151
+  },
+  {
+   "page": "ski/stevens-pass-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1160,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 18,
+    "oldest_fact_date": "2026-11-17",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 13,
+    "raw_design_values": 0,
+    "links_out": 104
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 8,
+    "clicks": 0,
+    "position": 8.13
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 12.5,
+   "rank": 152
+  },
+  {
+   "page": "deals/club-med-all-inclusive-kids-under-4.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1750,
+    "photos": 1,
+    "long_paragraphs_above_fold": 2,
+    "not_stated": 1,
+    "dollar_figures": 33,
+    "fact_dates": 7,
+    "oldest_fact_date": "2026-10-28",
+    "newest_fact_date": "2026-11-02",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 33,
+    "raw_design_values": 0,
+    "links_out": 105
+   },
+   "links_in": 11,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 88,
+   "reasons": [
+    "-8 2 paragraph(s) over 30 words above the first section",
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 12,
+   "rank": 153
+  },
+  {
+   "page": "holidays/holiday-hotel-prices-family-of-4.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1884,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 152,
+    "fact_dates": 0,
+    "oldest_fact_date": null,
+    "newest_fact_date": null,
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": null,
+    "raw_design_values": 0,
+    "links_out": 95
+   },
+   "links_in": 3,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 88,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-3 one photo",
+    "-5 no dated check in the visible text"
+   ],
+   "priority": 12,
+   "rank": 154
+  },
+  {
+   "page": "ski/kirkwood-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1185,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 23,
+    "oldest_fact_date": "2026-11-17",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 13,
+    "raw_design_values": 0,
+    "links_out": 104
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 7,
+    "clicks": 0,
+    "position": 26
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 12,
+   "rank": 155
+  },
+  {
+   "page": "privacy.html",
+   "kind": "site",
+   "failing_checks": [],
+   "signals": {
+    "words": 768,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 1,
+    "oldest_fact_date": "2026-11-15",
+    "newest_fact_date": "2026-11-15",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 15,
+    "raw_design_values": 0,
+    "links_out": 92
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 6,
+    "clicks": 0,
+    "position": 5.33
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 11.4,
+   "rank": 156
+  },
+  {
+   "page": "ski/breckenridge-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1093,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 13,
+    "fact_dates": 19,
+    "oldest_fact_date": "2026-11-17",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 13,
+    "raw_design_values": 0,
+    "links_out": 99
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 6,
+    "clicks": 0,
+    "position": 49.67
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 11.4,
+   "rank": 157
+  },
+  {
+   "page": "ski/skiing-near-chicago-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1104,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 2,
+    "dollar_figures": 30,
+    "fact_dates": 9,
+    "oldest_fact_date": "2026-11-24",
+    "newest_fact_date": "2026-11-24",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 6,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 91,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-2 2 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 9,
+   "rank": 158
+  },
+  {
+   "page": "ski/deer-valley-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1309,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 1,
+    "dollar_figures": 15,
+    "fact_dates": 21,
+    "oldest_fact_date": "2026-11-14",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 16,
+    "raw_design_values": 0,
+    "links_out": 103
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 1,
+    "clicks": 0,
+    "position": 11
+   },
+   "score": 96,
+   "reasons": [
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 8,
+   "rank": 159
+  },
+  {
+   "page": "ski/telluride-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1080,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 16,
+    "fact_dates": 16,
+    "oldest_fact_date": "2026-11-17",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 13,
+    "raw_design_values": 0,
+    "links_out": 99
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 2,
+    "clicks": 0,
+    "position": 75.5
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 7.8,
+   "rank": 160
+  },
+  {
+   "page": "ski/skiing-near-washington-dc-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1283,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 52,
+    "fact_dates": 12,
+    "oldest_fact_date": "2026-11-24",
+    "newest_fact_date": "2026-11-24",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 6,
+    "raw_design_values": 0,
+    "links_out": 94
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 93,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 7,
+   "rank": 161
+  },
+  {
+   "page": "deals/seaworld-passes.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 947,
+    "photos": 2,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 1,
+    "dollar_figures": 18,
+    "fact_dates": 9,
+    "oldest_fact_date": "2026-11-15",
+    "newest_fact_date": "2026-11-29",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 15,
+    "raw_design_values": 0,
+    "links_out": 98
+   },
+   "links_in": 3,
+   "gsc": {
+    "impressions": 9,
+    "clicks": 0,
+    "position": 21.22
+   },
+   "score": 99,
+   "reasons": [
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)"
+   ],
+   "priority": 4.3,
+   "rank": 162
+  },
+  {
+   "page": "ski/jackson-hole-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1386,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 1,
+    "dollar_figures": 12,
+    "fact_dates": 24,
+    "oldest_fact_date": "2026-11-17",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 13,
+    "raw_design_values": 0,
+    "links_out": 106
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 96,
+   "reasons": [
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 4,
+   "rank": 163
+  },
+  {
+   "page": "ski/northstar-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1191,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 1,
+    "dollar_figures": 3,
+    "fact_dates": 16,
+    "oldest_fact_date": "2026-11-17",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 13,
+    "raw_design_values": 0,
+    "links_out": 104
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 96,
+   "reasons": [
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 4,
+   "rank": 164
+  },
+  {
+   "page": "ski/hunter-mountain-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 930,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 17,
+    "oldest_fact_date": "2026-11-10",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 20,
+    "raw_design_values": 0,
+    "links_out": 100
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 3,
+   "rank": 165
+  },
+  {
+   "page": "ski/okemo-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 974,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 5,
+    "fact_dates": 17,
+    "oldest_fact_date": "2026-11-14",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 16,
+    "raw_design_values": 0,
+    "links_out": 100
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 3,
+   "rank": 166
+  },
+  {
+   "page": "ski/park-city-conditions.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1300,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 9,
+    "fact_dates": 20,
+    "oldest_fact_date": "2026-11-17",
+    "newest_fact_date": "2026-11-30",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 13,
+    "raw_design_values": 0,
+    "links_out": 103
+   },
+   "links_in": 166,
+   "gsc": {
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 3,
+   "rank": 167
+  }
+ ]
+}

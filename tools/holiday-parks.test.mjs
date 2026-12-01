@@ -49,7 +49,13 @@ test("a price past the age limit is replaced by check live, never shown as curre
   const legolandFl = data.parks.find((p) => p.id === "legoland-florida"); // read Nov 3: 30-day age limit
   assert.equal(priceIsFresh(legolandFl, "2026-12-03"), true);
   assert.equal(priceIsFresh(legolandFl, "2026-12-04"), false);
-  const html = holidayParksPage(data, "2026-12-29"); // newest price read Nov 29 (sale prices hide after Nov 30; Hersheypark Nov 28)
+  const sdc = data.parks.find((p) => p.id === "silver-dollar-city"); // tickets page read Nov 30
+  assert.equal(priceIsFresh(sdc, "2026-12-30"), true);
+  assert.equal(priceIsFresh(sdc, "2026-12-31"), false);
+  const sdcCard = holidayParksPage(data, "2026-12-01").split('id="silver-dollar-city"')[1].split("</article>")[0];
+  assert.match(sdcCard, /any-day price; \$79 select days may have ended/);
+  assert.doesNotMatch(sdcCard, /lowest price we saw/);
+  const html = holidayParksPage(data, "2026-12-31"); // newest price read Nov 30 (Silver Dollar City; sale prices hide after Nov 30)
   assert.doesNotMatch(html, /≈ \$/);
   assert.match(html, /Check live/);
   assert.doesNotMatch(html, /Ticket Costs for a Family of 4|lowest price first|lowest published price/);
@@ -87,9 +93,14 @@ test("SeaWorld San Antonio sale price (read Nov 29, Cyber Monday, no end stated)
 
 test("a sale price hides after price_until with its own reason", () => {
   const lego = data.parks.find((p) => p.id === "legoland-california");
-  assert.equal(priceIsFresh(lego, "2026-11-29"), true);
-  assert.equal(priceIsFresh(lego, "2026-11-30"), false);
+  assert.equal(priceIsFresh(lego, "2026-12-06"), true);
+  assert.equal(priceIsFresh(lego, "2026-12-07"), false);
+  const card = holidayParksPage(data, "2026-12-07").match(/<article id="legoland-california"[\s\S]*?<\/article>/)[0];
+  assert.doesNotMatch(card, /\$69|\$276|too old to show/);
+  assert.match(card, /sale price we read on Nov 30 showed only to Dec 6; it may have ended/);
+});
+
+test("a stated sale end shows on the visible price line", () => {
   const card = holidayParksPage(data, "2026-11-30").match(/<article id="legoland-california"[\s\S]*?<\/article>/)[0];
-  assert.doesNotMatch(card, /\$64|\$256|too old to show/);
-  assert.match(card, /sale price we read on Nov 28 showed only to Nov 29; it may have ended/);
+  assert.match(card, /one day, sale price to Dec 6, estimate/);
 });

@@ -174,19 +174,23 @@
       "end_on": "2027-01-03",
       "dates": "Nov 21-29, Dec 5-6, 12-13, 19-31, Jan 1-3",
       "admission": "included",
-      "ticket_each": 64,
-      "price_note": "From $64 each online, a Black Friday price that ends Nov 29. The gate price is $139.",
+      "ticket_each": 69,
+      "price_note": "From $69 each, a sale price that ends Dec 6. The gate price is $139 each.",
       "kids": [
         "Feed LEGO reindeer at Reindeer Refuel",
         "Giant LEGO tree lights up with snow every event night at 5 p.m.",
         "Photos with LEGO characters"
       ],
       "extra": "Parking and tax.",
-      "watch": "Fireworks on Dec 5, Dec 12 and Dec 19-31 only. Early ride access and the holiday dance party come with the Holiday Sleepover hotel stay.",
+      "watch": "Fireworks on Dec 5, Dec 12 and Dec 19-31 only; Dec 31 is Kids' New Year's Eve, an early fireworks countdown included with a ticket (time not posted). Early ride access and the holiday dance party come with the Holiday Sleepover hotel stay.",
       "source_label": "LEGOLAND California Christmas Bricktacular page",
       "source_url": "https://www.legoland.com/california/things-to-do/seasonal-events/holidays/",
       "observed_on": "2026-11-28",
-      "price_until": "2026-11-29",
+      "price_observed_on": "2026-11-30",
+      "price_source_label": "LEGOLAND California Kids' New Year's Eve page (also the Dec 31 event)",
+      "price_source_url": "https://www.legoland.com/california/things-to-do/seasonal-events/kids-new-years-eve/",
+      "price_until": "2026-12-06",
+      "sale_ends": "2026-12-06",
       "date_note": "The dates carry no year; we read them as this season."
     },
     {
@@ -251,7 +255,7 @@
       "dates": "Select dates, Nov 7 to Jan 2",
       "admission": "included",
       "ticket_each": 95,
-      "price_note": "$95 each on any day, plus tax (tickets page, read Nov 3). Its $79 Deal Day price (special offers page, read Nov 29) is only for a Nov 30 visit, bought online at least 24 hours ahead; this price isn't sold by phone or at the gate.",
+      "price_note": "$95 each is the \"Always\" price for any open day through Jan 2 (tickets page, read Nov 30). That page also shows \"as low as\" $79 on select days bought online 24 hours ahead, but the special offers page (read Nov 29) said those days end Nov 30, so plan on $95.",
       "kids": [
         "More than 6.5 million lights",
         "Stars, Lights & Christmas Nights Parade",
@@ -263,9 +267,10 @@
       "source_url": "https://www.silverdollarcity.com/theme-park/festivals/an-old-time-christmas/",
       "price_source_label": "Silver Dollar City tickets page",
       "price_source_url": "https://www.silverdollarcity.com/tickets/",
-      "price_observed_on": "2026-11-03",
+      "price_observed_on": "2026-11-30",
       "observed_on": "2026-11-03",
-      "table_note": "child price at checkout"
+      "table_note": "any-day price · child price at checkout",
+      "figure_label": "any-day price; $79 select days may have ended"
     }
   ],
   "date_only_note": "Universal Orlando: Nov 14 to Jan 3. Included with tickets at Universal Studios Florida and Islands of Adventure, Universal's FAQ says; it doesn't say so for Epic Universe, which has new holiday decor this year. No year printed; we read it as this season. We could not read a day-ticket price.",

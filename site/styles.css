@@ -3743,3 +3743,31 @@ details.detail-card.hotel-card:not([open]) { row-gap: 0; }
 .spend-save.ski-cost .ski-cost-free { margin-top: var(--s-2); }
 .ski-cost .ski-cost-row.ski-cost-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .spend-save.ski-cost > * + *, .spend-save.spend-save-missing > * + * { margin-top: var(--s-2); }
+/* Ski answer tiles (owner 11-30): question, short answer, small source line. */
+.ski-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-2); }
+.ski-tile { padding: var(--s-3); border: 1px solid var(--c-line); border-radius: var(--r-md); background: var(--c-surface); }
+.ski-tile .cam-read-label { margin: 0 0 var(--s-1); }
+.ski-tile-big { margin: 0; font-size: var(--t-lg); font-weight: 700; line-height: 1.25; }
+.ski-tile-big .cam-grades { margin: 0; }
+.ski-tile-meta { margin: var(--s-1) 0 0; font-size: var(--t-sm); color: var(--c-ink-muted); }
+.ski-how ul { margin: var(--s-2) 0 0; padding-left: var(--s-5); font-size: var(--t-sm); }
+.ski-photo-credit { font-size: var(--t-xs, var(--t-sm)); line-height: 1.3; color: var(--c-ink-muted); }
+.ski-page .hero-photo img { max-height: 220px; object-fit: cover; }
+.ski-kids-table th, .ski-kids-table td { text-align: left; }
+.ski-tile-big .cam-read-chip { padding: 0; border: 0; background: none; font: inherit; color: inherit; }
+/* Phones: one tile per row, question beside its answer (design review 11-30: 150px tiles wrapped to 10 lines). */
+@media (max-width: 560px) {
+  .ski-tiles { grid-template-columns: 1fr; }
+  .ski-tile { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); column-gap: var(--s-3); align-items: baseline; padding: var(--s-2) var(--s-3); }
+  .ski-tile > .cam-read-label { grid-row: 1 / span 2; margin: 0; }
+  .ski-tile > .ski-tile-big, .ski-tile > .ski-tile-meta { grid-column: 2; }
+}
+.ski-how { margin-top: var(--s-3); }
+.cam-read .ski-how + p { margin-top: var(--s-4); }
+.ski-kids-details { margin-top: var(--s-3); }
+.holiday-table.ski-kids-table th, .holiday-table.ski-kids-table td { text-align: left; }
+.holiday-table.ski-kids-table thead th:last-child, .holiday-table.ski-kids-table td:last-child { text-align: left; }
+@media (max-width: 400px) {
+  .ski-tile { display: block; }
+}
+.ski-kids-details + .review-more { margin-top: var(--s-2); }

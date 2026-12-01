@@ -108,14 +108,14 @@ test("status_read dates the resort's own status apart from the other facts (Moun
   const f = { resorts: { "mount-snow": { publish: true, status: "Thin cover", line: "", read_at: "2026-11-30T15:10:00Z", cams_used: 2, cams_total: 5, fields: {}, cams: [] } } };
   assert.match(visible(drawnRead("mount-snow", data, "2026-11-30", f, new Date("2026-11-30T15:30:00Z"), NO_CODE_READS).card), /when we checked Nov\s23[^]*0 of 19 lifts open/, "leads within 7 days of its own read");
   const old = { ...f, resorts: { "mount-snow": { ...f.resorts["mount-snow"], read_at: "2026-12-01T15:10:00Z" } } };
-  assert.match(visible(drawnRead("mount-snow", data, "2026-12-01", old, new Date("2026-12-01T15:30:00Z"), NO_CODE_READS).card), /For open lifts, check Mount Snow's\s+snow report/, "drops after 7 days");
+  assert.match(visible(drawnRead("mount-snow", data, "2026-12-01", old, new Date("2026-12-01T15:30:00Z"), NO_CODE_READS).card), /Lift count not read yet[\s\S]*Check its\s+snow report/, "drops after 7 days");
   assert.deepEqual(validateResort({ ...data.resorts["mount-snow"], status_read: "Nov 16" }).filter((x) => x.startsWith("status_read")).length, 1);
 });
 
 test("the resort's own status leads with a short dated chip (persona review 11-16)", () => {
   const data = resortData();
   const ms = visible(resortPage("mount-snow", data, "2026-11-23"));
-  assert.match(ms, /Is it open\? From Mount Snow's own site\s+No lifts open when we checked Nov\s23\s*Mount Snow&#39;s\s+lift and terrain status page\s+showed 0 of 19 lifts/);
+  assert.match(ms, /Is it open\?\s+No lifts open when we checked Nov\s23\s*Mount Snow&#39;s\s+lift and terrain status page\s+showed 0 of 19 lifts/);
   assert.ok(ms.indexOf("Is it open?") < ms.indexOf("What our webcam check shows"), "status before the cam read");
   assert.doesNotMatch(visible(resortPage("mount-snow", data, "2026-12-01", null, new Date("2026-12-01T15:30:00Z"), NO_CODE_READS)), /No lifts open/, "the hand-typed lift count drops 7 days after its read");
   const ok = visible(resortPage("okemo", data, "2026-11-16"));
@@ -181,7 +181,7 @@ test("feed wiring: feed keys and cam names map to our resorts (hunter-mountain r
   assert.doesNotMatch(visible(drawnRead("hunter-mountain", data, "2026-11-22", f, now).card), /lifts? open on/, "no lift-count chip without a status-page count");
   assert.match(visible(drawnRead("windham", data, "2026-11-25", { resorts: {} }, new Date("2026-11-25T15:30:00Z")).card), /No lifts open when we checked Nov\s25[^]*0 of 12 lifts and 0 of 60 trails open/);
   assert.match(visible(drawnRead("hunter-mountain", data, "2026-11-16", { resorts: { hunter: { ...f.resorts.hunter, read_at: "2026-11-16T15:10:00Z" } } }, new Date("2026-11-16T15:30:00Z")).card), /Fair on cams/);
-  assert.match(visible(dh.card), /For open lifts, check Hunter Mountain's\s+snow report/, "a status read over 7 days old does not lead");
+  assert.match(visible(dh.card), /No recent lift count[\s\S]*Check its\s+snow report/, "a status read over 7 days old does not lead");
 });
 
 test("page script: committed copy matches the generator, requests only the feed, and re-ages the deploy-time read", async () => {
@@ -854,7 +854,7 @@ test("NWS snow forecast (D61): drawn only while 12 hours old or less, labelled a
     source: "US National Weather Service forecast", source_url: "https://forecast.weather.gov/MapClick.php?lat=43.4&lon=-72.7", basis: "forecast for the resort's map point", ...over });
   const r = { name: "Okemo" };
   const txt = (h) => visible(h).replace(/\s+/g, " ");
-  assert.match(txt(forecastHtml(fc(), r, now)), /About 2 in\. in the next 24 hours, about 5 in\. over the next 3 days\. NWS forecast for Okemo's map point, updated 8:18am ET\. A forecast of new snow, not snow already on the ground/);
+  assert.match(txt(forecastHtml(fc(), r, now)), /About 2 in\. in the next 24 hours, about 5 in\. over the next 3 days\. NWS 8:18am ET \w+ \d+\./);
   assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0, precip_chance_next24_pct: 10 }), r, now)), /No new snow in the forecast for the next 3 days\./);
   assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0, precip_chance_next24_pct: 81 }), r, now)), /No new snow in the forecast for the next 3 days, but an 81% chance of precipitation, likely rain or a mix, in the next 24 hours\./);
   assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0.3 }), r, now)), /No new snow in the next 24 hours \(a 96% chance of precipitation, likely rain or a mix\); under 1 in\./);
@@ -866,10 +866,10 @@ test("NWS snow forecast (D61): drawn only while 12 hours old or less, labelled a
   assert.equal(forecastHtml(null, r, now), "");
   // Shown in the card with or without a cam read; the static page never shows it.
   const withRead = feed({ forecast: fc() });
-  assert.match(visible(drawnRead("okemo", resortData(), "2026-12-19", withRead, now).card), /Snow forecast · National Weather Service/);
+  assert.match(visible(drawnRead("okemo", resortData(), "2026-12-19", withRead, now).card), /New snow coming\?[\s\S]*NWS/);
   const unpublished = feed({ publish: false, forecast: fc() });
   const dark = visible(drawnRead("okemo", resortData(), "2026-12-19", unpublished, now).card);
-  assert.match(dark, /No cam read from us yet[\s\S]*Snow forecast/);
+  assert.match(dark, /New snow coming\?[\s\S]*No cam read from us yet/);
   for (const f of [withRead, unpublished]) assert.doesNotMatch(visible(resortPage("okemo", resortData(), "2026-12-19", f, now)), /Snow forecast ·|next 24 hours/);
   // Page script: a stored forecast draws on an unpublished page, and is dropped once 12 hours old.
   const unescape = (v) => v.replaceAll("&quot;", '"').replaceAll("&#39;", "'").replaceAll("&lt;", "<").replaceAll("&gt;", ">").replaceAll("&amp;", "&");
@@ -893,4 +893,20 @@ test("before opening, the cam card says snow may be from snow guns (owner 11-29)
   const pre = Object.keys(data.resorts ?? data).find((k) => (data.resorts ?? data)[k].status_not_open === true);
   if (pre) assert.match(resortPage(pre, data, "2026-11-29"), /open yet, so white on its cams may be early or man-made snow/);
   assert.doesNotMatch(resortPage("vail", data, "2026-11-29"), /early or man-made snow/);
+});
+
+test("a hand plan line with `until` leaves the page the day after (Winter Park 'book by November 30', 12-01)", () => {
+  const data = resortData();
+  const wp = data.resorts["winter-park"];
+  const line = wp.plan.find((p) => p.until);
+  assert.ok(line, "Winter Park keeps a dated plan line");
+  const on = visible(resortPage("winter-park", data, line.until, null, now));
+  const after = visible(resortPage("winter-park", data, "2026-12-01", null, now));
+  assert.ok(on.includes("The lessons page says book by November 30"));
+  assert.ok(!after.includes("The lessons page says book by November 30"));
+  // The current fact keeps its caveat and is not repeated bare in the first-screen kid tile (integrity P2 12-01).
+  assert.ok(after.includes("check the offer is still on"));
+  assert.ok(!after.includes("A free kids lift ticket comes with"));
+  const bad = { ...wp, plan: [{ ...line, until: "Nov 30" }] };
+  assert.ok(validateResort(bad).some((x) => /until must be an ISO date/.test(x)));
 });
