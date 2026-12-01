@@ -39,7 +39,7 @@ test("LEGOLAND California Cyber Week sale (read Nov 30) is listed unpriced to De
   assert.equal(u.observed_on, "2026-11-30");
   assert.equal(u.list_until, "2026-12-06");
   // The sale's ticket "from" price equals the pre-sale online price (Nov 14), so it is never framed as a saving.
-  assert.match(u.text, /from \$69 a person online, the same starting price we saw online on Nov 14/);
+  assert.match(u.text, /Tickets from \$69 a person online, the same starting price we saw online on Nov 14/);
   assert.match(u.text, /doesn't say which pass/);
   const listed = /california\/deals\/cyber-week-sale\//.test(page("black-friday-family-travel-deals.html"));
   const today = easternDate();
