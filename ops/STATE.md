@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-01 transactions=1
-run: {id: 2026-12-01T06:04Z, started_at: 2026-12-01T06:04Z}
+run: none
 last_public_release: 615818e4 daily Dec 1 refresh (Nov 30 BF rows dropped; Muse 12-01 #3)
 active: none
 
@@ -29,8 +29,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 in 11-29 snapshot (195 pages) | ≥7 |
 
 ## Last run
+- 12-01 06:04Z no release: Club Med flag closed (deals page read once: standing kids-under-4 offer unchanged; BF countdown replaced by "Cyber Sale" countdown, no date/$, no card). DC trend flag (hospital charity story) closed: nothing to plan. 3 deal-watch flags left (SWO x2 Reindeer Run: pages readable from Dec 3; Six Flags GA).
 - 12-01 05:04Z released 615818e4 (live): daily Dec 1 refresh dropped all Nov 30 offers (Muse #3); Muse 12-01 answered; integrity PASS_WITH_P3.
 - 12-01 04:04Z no release: 3 Great Wolf flags closed (watcher-only: "Today Only" flash sale gained "based on 4 guests", ends Nov 30 ET before any release; no card, D22). 4 deal-watch flags left (Club Med countdown, SWO x2, Six Flags GA).
 - 12-01 03:04Z G09w released f44eaba0 (live): LEGOLAND CA Cyber Week sale (read 11-30, ends Dec 6) as an unpriced BF-page card; tickets from $69 = pre-sale online price, so no card/post (D22). Integrity PASS_WITH_P3, persona c2 3.92, design 3.86. 7 deal-watch flags left (Great Wolf x3, Club Med, SWO x2, Six Flags GA): one batch per run.
 - 12-01 02:04Z no release: 2 trend flags closed. Chicago Light of Christmas Drive Thru (Rate Field, Choose Chicago: opens Nov 19, 5-9 pm listed to Dec 23): no price, end date or organiser page, held as lead (docs/research/chicago-light-of-christmas-lead-2026-11-30.md). WGN first-snow record: weather news, nothing to plan.
-- 12-01 01:04Z no release: 2 trend flags closed. Chicago ZooLights (Choose Chicago listing): lpzoo.org re-read 11-30, all facts unchanged, Dec 1 closed-vs-open conflict still on the zoo page (live note self-drops Dec 2); docs/research/chicago-zoolights-reread-2026-11-30.md. SA Fiesta 2027 parade routes: April 2027 news, nothing to plan now.

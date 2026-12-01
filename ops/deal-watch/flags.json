@@ -2,22 +2,6 @@
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
   "flags": [
     {
-      "source_id": "club-med-deals",
-      "operator": "Club Med",
-      "url": "https://www.clubmed.us/o/best-all-inclusive-vacation-deals",
-      "check_id": "club-med-all-inclusive-kids-under-4",
-      "kind": "changed",
-      "detected_at": "2026-12-01T02:33:31.054Z",
-      "previous_headline": "All-Inclusive Vacations",
-      "headline": "All-Inclusive Vacations",
-      "added": [],
-      "removed": [
-        "Ends in: 0 days, 13 hours, 32 minutes and 3 seconds"
-      ],
-      "added_count": 0,
-      "removed_count": 1
-    },
-    {
       "source_id": "seaworld-orlando-tickets",
       "operator": "SeaWorld Orlando",
       "url": "https://seaworld.com/orlando/tickets/",
