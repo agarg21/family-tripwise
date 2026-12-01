@@ -1,4 +1,141 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": []
+  "flags": [
+    {
+      "source_id": "great-wolf-deals",
+      "operator": "Great Wolf Lodge",
+      "url": "https://www.greatwolf.com/deals",
+      "check_id": null,
+      "kind": "changed",
+      "detected_at": "2026-12-01T02:33:29.762Z",
+      "previous_headline": "Find The Best Deals For Your Pack",
+      "headline": "Find The Best Deals For Your Pack",
+      "added": [
+        "per person, based on 4 guests"
+      ],
+      "removed": [
+        "per person"
+      ],
+      "added_count": 1,
+      "removed_count": 1
+    },
+    {
+      "source_id": "club-med-deals",
+      "operator": "Club Med",
+      "url": "https://www.clubmed.us/o/best-all-inclusive-vacation-deals",
+      "check_id": "club-med-all-inclusive-kids-under-4",
+      "kind": "changed",
+      "detected_at": "2026-12-01T02:33:31.054Z",
+      "previous_headline": "All-Inclusive Vacations",
+      "headline": "All-Inclusive Vacations",
+      "added": [],
+      "removed": [
+        "Ends in: 0 days, 13 hours, 32 minutes and 3 seconds"
+      ],
+      "added_count": 0,
+      "removed_count": 1
+    },
+    {
+      "source_id": "seaworld-orlando-tickets",
+      "operator": "SeaWorld Orlando",
+      "url": "https://seaworld.com/orlando/tickets/",
+      "check_id": null,
+      "kind": "changed",
+      "detected_at": "2026-12-01T02:33:32.210Z",
+      "previous_headline": "SeaWorld Orlando Tickets & Admission",
+      "headline": "SeaWorld Orlando Tickets & Admission",
+      "added": [
+        "Reindeer Run Offer"
+      ],
+      "removed": [],
+      "added_count": 1,
+      "removed_count": 0
+    },
+    {
+      "source_id": "seaworld-orlando-fun-card",
+      "operator": "SeaWorld Orlando",
+      "url": "https://seaworld.com/orlando/tickets/fun-card/",
+      "check_id": "seaworld-orlando-2027-fun-card",
+      "kind": "changed",
+      "detected_at": "2026-12-01T02:33:33.829Z",
+      "previous_headline": "SeaWorld Orlando Fun Card: Unlimited Visits All Year",
+      "headline": "SeaWorld Orlando Fun Card: Unlimited Visits All Year",
+      "added": [
+        "Reindeer Run Offer"
+      ],
+      "removed": [],
+      "added_count": 1,
+      "removed_count": 1
+    },
+    {
+      "source_id": "legoland-california-hotel-package",
+      "operator": "LEGOLAND California",
+      "url": "https://www.legoland.com/california/places-to-stay/vacation-packages/hotel-plus-ticket-package/",
+      "check_id": "legoland-california-hotel-kids-tickets-39",
+      "kind": "changed",
+      "detected_at": "2026-12-01T02:33:36.095Z",
+      "previous_headline": "Hotel + Ticket Package",
+      "headline": "Hotel + Ticket Package",
+      "added": [
+        "Cyber Week Sale"
+      ],
+      "removed": [
+        "Black Friday Sale"
+      ],
+      "added_count": 1,
+      "removed_count": 1
+    },
+    {
+      "source_id": "six-flags-great-adventure-silver-pass",
+      "operator": "Six Flags Great Adventure",
+      "url": "https://www.sixflags.com/greatadventure/special-offers",
+      "check_id": "six-flags-great-adventure-2027-silver-pass",
+      "kind": "changed",
+      "detected_at": "2026-12-01T02:33:37.406Z",
+      "previous_headline": "Special Offers",
+      "headline": "Special Offers",
+      "added": [],
+      "removed": [
+        "Black Friday Deal: Buy a Day, Get the Summer Free. Extended through 11/30!"
+      ],
+      "added_count": 0,
+      "removed_count": 1
+    },
+    {
+      "source_id": "great-wolf-november-web-sale",
+      "operator": "Great Wolf Lodge",
+      "url": "https://greatwolf.com/sandusky/deals/november-web-sale",
+      "check_id": "great-wolf-lodge-november-web-sale",
+      "kind": "changed",
+      "detected_at": "2026-12-01T02:33:49.778Z",
+      "previous_headline": "Find The Best Deals For Your Pack in Sandusky, OH",
+      "headline": "Find The Best Deals For Your Pack in Sandusky, OH",
+      "added": [
+        "Flash Sale Today Only: Rooms starting at $29 per person, based on 4 guests!"
+      ],
+      "removed": [
+        "Flash Sale Today Only: Rooms starting at $29 per person!"
+      ],
+      "added_count": 1,
+      "removed_count": 1
+    },
+    {
+      "source_id": "great-wolf-early-black-friday-sale",
+      "operator": "Great Wolf Lodge",
+      "url": "https://www.greatwolf.com/poconos/deals/early-black-friday-sale",
+      "check_id": "great-wolf-lodge-early-black-friday-sale",
+      "kind": "changed",
+      "detected_at": "2026-12-01T02:33:52.067Z",
+      "previous_headline": "Find The Best Deals For Your Pack in Poconos, PA",
+      "headline": "Find The Best Deals For Your Pack in Poconos, PA",
+      "added": [
+        "Flash Sale Today Only: Rooms starting at $33 per person, based on 4 guests!"
+      ],
+      "removed": [
+        "Flash Sale Today Only: Rooms starting at $33 per person!"
+      ],
+      "added_count": 1,
+      "removed_count": 1
+    }
+  ]
 }

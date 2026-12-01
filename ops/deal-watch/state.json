@@ -33,11 +33,11 @@
       "source_sig": "760b3cb707bfd131",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack",
-      "signal_hash": "a3315df51dc6c50a5441fe363bbe311b",
-      "set_hash": "4bab0a25cfda227070a7e962f9a97f8a",
+      "signal_hash": "c4178ce541fdc9379ced7a7cee92c58a",
+      "set_hash": "5a96eab19f912d5171cc83c5dd26f10d",
       "signal": [
         "Cyber Monday Sale",
-        "per person",
+        "per person, based on 4 guests",
         "Book your next getaway and save on your stay.",
         "View Deal",
         "Find The Best Deal For Your Pack",
@@ -52,9 +52,9 @@
         "Flexible installments as low as 0% APR",
         "Always Free. Always Fun."
       ],
-      "line_hashes": "b7d80d39 f1a55160 3c7d8c60 e65c0479 6196e3c2 42420030 d2e4bd0b a912d000 533e7ff8 169b8fe4 fdf55a91 75ffb9bb 1c9ab0c6 4050982d bc5b2d76",
+      "line_hashes": "b7d80d39 bbd9a439 3c7d8c60 e65c0479 6196e3c2 42420030 d2e4bd0b a912d000 533e7ff8 169b8fe4 fdf55a91 75ffb9bb 1c9ab0c6 4050982d bc5b2d76",
       "first_seen_at": "2026-10-29T18:59:48.008Z",
-      "changed_at": "2026-11-30T11:50:59.058Z"
+      "changed_at": "2026-12-01T02:33:29.762Z"
     },
     "great-wolf-fall-flash-sale": {
       "headline": "UP TO 40% OFF",
@@ -95,11 +95,10 @@
       "source_sig": "8f5f02519786d221",
       "status": "ok",
       "headline": "All-Inclusive Vacations",
-      "signal_hash": "8128b0619572e305d306c71360548ddd",
-      "set_hash": "1b7c85b7339bd589cddd9b61d49e702c",
+      "signal_hash": "ea1859db8b91658f248d9b10810e979f",
+      "set_hash": "0ea6a7191750b66bf27914cac5aa045b",
       "signal": [
         "Alerts and promotions",
-        "Ends in: 0 days, 13 hours, 32 minutes and 3 seconds",
         "Black Friday's Biggest Savings End Soon",
         "Caribbean, Mexico, Canada, the Alps and more destinations with up to 50% Off*",
         "The Art of Free Time",
@@ -117,23 +116,25 @@
         "Cancel/modify free 61+ days prior",
         "Experience Luxury the Club Med way when booking our exclusive collection where you have all the resort activities within easy reach, plus a space that is exclu…",
         "Some resorts offer skiing, trapeze lessons, or scuba diving (additional cost).",
-        "Kids’ Clubs: Supervised activities for ages 4 months to 17 years."
+        "Kids’ Clubs: Supervised activities for ages 4 months to 17 years.",
+        "A Credit Card (VISA, MasterCard, American Express and Discover card)"
       ],
-      "line_hashes": "72e0403c eff28c97 282e4d70 7cfce433 ec53ad30 0a560b71 00c8d063 251d75e0 1c84bf2e 0a065336 b8f50cbe 495beed4 2f4979b0 cbb0e8b7 cd5cf8fe 92c89e5b a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
+      "line_hashes": "72e0403c 282e4d70 7cfce433 ec53ad30 0a560b71 00c8d063 251d75e0 1c84bf2e 0a065336 b8f50cbe 495beed4 2f4979b0 cbb0e8b7 cd5cf8fe 92c89e5b a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
       "first_seen_at": "2026-10-29T18:59:50.517Z",
-      "changed_at": "2026-11-30T11:51:02.633Z"
+      "changed_at": "2026-12-01T02:33:31.054Z"
     },
     "seaworld-orlando-tickets": {
       "url": "https://seaworld.com/orlando/tickets/",
       "source_sig": "af9196f0572b2541",
       "status": "ok",
       "headline": "SeaWorld Orlando Tickets & Admission",
-      "signal_hash": "85a7d7d225362131cadea0fec3b54e41",
-      "set_hash": "643383abb19a42a299e67d66ebc43161",
+      "signal_hash": "28a9d0e16a69809b2064b5ddf97b171b",
+      "set_hash": "e9e35d9b35f8f548d332750c5a4118da",
       "signal": [
         "Cyber Monday",
         "Free Florida Teacher Card",
         "Free Preschool Card",
+        "Reindeer Run Offer",
         "Total savings of",
         "Biggest Sale of the Year",
         "The following may not be eligible and should be verified at Guest Relations: Promotional/discount tickets (group sales tickets) and promotional multi-day ticke…",
@@ -168,21 +169,22 @@
         "$225.00 total",
         "$132.00/day"
       ],
-      "line_hashes": "4be69465 a5b02ddc 314eb380 b300b7c5 223dd902 065d09ad 112ce306 958b1680 a047a7e7 a745954d 11dbf8ea f4ba6ec6 f47e5834 e6c53acf fa72f215 53fce29f 29d9e4b4 fba5d8e5 c6913cc3 33000bfc 95cd2f82 2e316f5b b6e94ac9 b2076150 24647e1a 312b8162 6563df75 886fda0c 6b339a42 8562d36b 5bf46ba0 e19d3c77 27edbf51 fd40c84b 3b16ef1d abbaaab5 6a6606a8 42841e2f b013edc2 21878ed0 30a1f266 b92949ad 7ec787ac 771e60ba 275c14e8 3f0c2ca3 2fcdbfb3 7664d055",
+      "line_hashes": "4be69465 a5b02ddc 314eb380 af0c8d0f b300b7c5 223dd902 065d09ad 112ce306 958b1680 a047a7e7 a745954d 11dbf8ea f4ba6ec6 f47e5834 e6c53acf fa72f215 53fce29f 29d9e4b4 fba5d8e5 c6913cc3 33000bfc 95cd2f82 2e316f5b b6e94ac9 b2076150 24647e1a 312b8162 6563df75 886fda0c 6b339a42 8562d36b 5bf46ba0 e19d3c77 27edbf51 fd40c84b 3b16ef1d abbaaab5 6a6606a8 42841e2f b013edc2 21878ed0 30a1f266 b92949ad 7ec787ac 771e60ba 275c14e8 3f0c2ca3 2fcdbfb3 7664d055",
       "first_seen_at": "2026-10-29T18:59:51.741Z",
-      "changed_at": "2026-11-28T13:13:31.525Z"
+      "changed_at": "2026-12-01T02:33:32.210Z"
     },
     "seaworld-orlando-fun-card": {
       "url": "https://seaworld.com/orlando/tickets/fun-card/",
       "source_sig": "2065334f178d3359",
       "status": "ok",
       "headline": "SeaWorld Orlando Fun Card: Unlimited Visits All Year",
-      "signal_hash": "015c202ae96d01e87e664245172ef407",
-      "set_hash": "1b33c881c5bf40050c4b1d4cd3661a57",
+      "signal_hash": "cbe322d9382b810e8bb6655358d6601b",
+      "set_hash": "1cb2aad1444200a91809903565e6311c",
       "signal": [
         "Cyber Monday",
         "Free Florida Teacher Card",
         "Free Preschool Card",
+        "Reindeer Run Offer",
         "Total savings of",
         "Biggest Sale of the Year",
         "Save Up to 40%",
@@ -207,12 +209,11 @@
         "Children under 3 enter for free",
         "Monthly Payments with 0% APR available",
         "EZpay credit card holder must be over the age of 18 and present to redeem EZpay vouchers. Once your initial 12-month EZpay commitment is satisfied, your accoun…",
-        "Annual payments $198.00",
-        "for 11 mos. at 0% APR, $20.50 due today"
+        "Annual payments $198.00"
       ],
-      "line_hashes": "4be69465 a5b02ddc 314eb380 b300b7c5 223dd902 f4ba6ec6 a745954d 11dbf8ea 858bd3a8 bf54df14 0913a706 0291c759 7613c955 a5d32fa2 596de351 379b68e4 6f7630c3 867f6eda f503bcb9 19a5300a f54d1b0b f3efb331 75684412 1316956d 18317ae4 8ff36105 6d588d8c 70c7984f 06674418 33b99e4e 789a6977 1f0c9d1f 6078cf01 d01ca257 f4a716a6 2bff0651 8fdb3909 24abf88f b7f639ce 1b2e2f30 a959a7ab d8d779ca be8d2a05 554ff618 afac7981 e79b068d 8363e58f a77a18b4 d51d339e b0a849be cf167956 6fdcad75 8c7d9812 299e79a8 1d40fb34 d4d4950c dfddf783 f80bca19 89c74d48 ca0631f2",
+      "line_hashes": "4be69465 a5b02ddc 314eb380 af0c8d0f b300b7c5 223dd902 f4ba6ec6 a745954d 11dbf8ea 858bd3a8 bf54df14 0913a706 0291c759 7613c955 a5d32fa2 596de351 379b68e4 6f7630c3 867f6eda f503bcb9 19a5300a f54d1b0b f3efb331 75684412 1316956d 18317ae4 8ff36105 6d588d8c 70c7984f 06674418 33b99e4e 789a6977 1f0c9d1f 6078cf01 d01ca257 f4a716a6 2bff0651 8fdb3909 24abf88f b7f639ce 1b2e2f30 a959a7ab d8d779ca be8d2a05 554ff618 afac7981 e79b068d 8363e58f a77a18b4 d51d339e b0a849be cf167956 6fdcad75 8c7d9812 299e79a8 1d40fb34 d4d4950c dfddf783 f80bca19 89c74d48",
       "first_seen_at": "2026-10-29T18:59:53.588Z",
-      "changed_at": "2026-11-28T13:13:33.036Z"
+      "changed_at": "2026-12-01T02:33:33.829Z"
     },
     "margaritaville-at-sea-black-friday": {
       "headline": "Cruise Deals",
@@ -293,10 +294,10 @@
       "source_sig": "aad8cefa2857d8e6",
       "status": "ok",
       "headline": "Hotel + Ticket Package",
-      "signal_hash": "fd710c2dbc1bb01dafdd601ecfc7a561",
-      "set_hash": "1df96133b6a06900463fd7f9a7c26cb5",
+      "signal_hash": "f0cf9d4928c5048006d4db3ac62b6078",
+      "set_hash": "d913ef104e694bc99d03db446f9b2ef5",
       "signal": [
-        "Black Friday Sale",
+        "Cyber Week Sale",
         "Cyber Week Sale:",
         "Save up to 40% on Tickets, Passes & Hotel!",
         "Don't miss out on holiday fun! Make your next family getaway even more AWESOME with a stay at one of our kid-themed hotels starting at just $144 per person, pe…",
@@ -306,17 +307,17 @@
         "Errors will be corrected where discovered, and LEGOLAND California Resort and/or LEGOLAND Vacations reserve the right to revoke any stated offer and to correct…",
         "Trip protection can provide you with peace of mind in case unexpected events, such as illness, injury, or unforeseen circumstances force you to cancel or delay…"
       ],
-      "line_hashes": "d3c2d482 a5212af9 0765096b a85144ee d37b94f1 4d8bef99 831e4d66 ba7543fa b9fc9856",
+      "line_hashes": "ac83cdb1 a5212af9 0765096b a85144ee d37b94f1 4d8bef99 831e4d66 ba7543fa b9fc9856",
       "first_seen_at": "2026-10-29T18:59:57.757Z",
-      "changed_at": "2026-11-30T11:51:08.076Z"
+      "changed_at": "2026-12-01T02:33:36.095Z"
     },
     "six-flags-great-adventure-silver-pass": {
       "url": "https://www.sixflags.com/greatadventure/special-offers",
       "source_sig": "51671cce7475c0cf",
       "status": "ok",
       "headline": "Special Offers",
-      "signal_hash": "ebabc57ac81df2c88dc66cabe432fadb",
-      "set_hash": "81b081e5e344d3c762c88ce4095cba37",
+      "signal_hash": "519ed06e37a86baf305dc56e08c600bf",
+      "set_hash": "75786d1338613b59adda6b5c1cb1d3dc",
       "signal": [
         "Black Friday Deal EXTENDED through 11/30",
         "Buy a day, get the summer free! Get a 2027 Silver Pass for the price of a Good Any Day ticket before time runs out.",
@@ -331,13 +332,12 @@
         "Payment plans available on select orders $49+",
         "Save time and buy parking online before you get to the park!",
         "Off-Site Vacation Packages",
-        "Black Friday Deal: Buy a Day, Get the Summer Free. Extended through 11/30!",
         "Promo Code",
         "Enter Promo Code"
       ],
-      "line_hashes": "45f0e6b5 576b73de c97fe8eb d0f4fbc9 26dacf8f f3c96747 edc9f1ad 472785b0 8d8ffec7 c66dea1f b4b1a22b f5757b73 6d2c1cfa adbc92be 1a77f051 b1aa8bc3",
+      "line_hashes": "45f0e6b5 576b73de c97fe8eb d0f4fbc9 26dacf8f f3c96747 edc9f1ad 472785b0 8d8ffec7 c66dea1f b4b1a22b f5757b73 6d2c1cfa 1a77f051 b1aa8bc3",
       "first_seen_at": "2026-11-06T09:30:15.459Z",
-      "changed_at": "2026-11-28T13:13:36.785Z"
+      "changed_at": "2026-12-01T02:33:37.406Z"
     },
     "six-flags-fiesta-texas-silver-pass": {
       "url": "https://www.sixflags.com/fiestatexas/special-offers",
@@ -511,13 +511,13 @@
       "source_sig": "58646f3b678dfa87",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack in Sandusky, OH",
-      "signal_hash": "29b98efdef53fede4ad52891c29ef9be",
-      "set_hash": "23e3f8da6afca6465f62819cf2f23747",
+      "signal_hash": "c0e5c8b4db114950db882622e66ea06d",
+      "set_hash": "d63c7fb7d64e97bde2e4ead6217673ba",
       "signal": [
         "Book Now",
         "Promo Code",
         "Cyber Monday Sale .",
-        "Flash Sale Today Only: Rooms starting at $29 per person!",
+        "Flash Sale Today Only: Rooms starting at $29 per person, based on 4 guests!",
         "Apply Promo",
         "Cyber Monday Sale",
         "per person",
@@ -539,22 +539,22 @@
         "Always Free. Always Fun.",
         "How can I get the best resort deal on my Great Wolf vacation?"
       ],
-      "line_hashes": "1016c81a 1a77f051 7099fbb7 18084582 0d55d4f0 b7d80d39 f1a55160 3c7d8c60 e65c0479 6196e3c2 c8359403 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
+      "line_hashes": "1016c81a 1a77f051 7099fbb7 2d8be01a 0d55d4f0 b7d80d39 f1a55160 3c7d8c60 e65c0479 6196e3c2 c8359403 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
       "first_seen_at": "2026-11-02T21:47:09.968Z",
-      "changed_at": "2026-11-30T11:51:21.290Z"
+      "changed_at": "2026-12-01T02:33:49.778Z"
     },
     "great-wolf-early-black-friday-sale": {
       "url": "https://www.greatwolf.com/poconos/deals/early-black-friday-sale",
       "source_sig": "b171d69fe0ef419b",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack in Poconos, PA",
-      "signal_hash": "3d0faad59e4efda15bda83f42fc2967c",
-      "set_hash": "a44b57f7b22c60a1c63e596586215fd6",
+      "signal_hash": "ec87bbd6d54209fe8c9ca45048b1e0da",
+      "set_hash": "f1658a2a9f2cb81393598b5b9f27265c",
       "signal": [
         "Book Now",
         "Promo Code",
         "Cyber Monday Sale .",
-        "Flash Sale Today Only: Rooms starting at $33 per person!",
+        "Flash Sale Today Only: Rooms starting at $33 per person, based on 4 guests!",
         "Apply Promo",
         "Cyber Monday Sale",
         "per person",
@@ -576,9 +576,9 @@
         "Always Free. Always Fun.",
         "How can I get the best resort deal on my Great Wolf vacation?"
       ],
-      "line_hashes": "1016c81a 1a77f051 7099fbb7 2c5d047c 0d55d4f0 b7d80d39 f1a55160 3c7d8c60 e65c0479 6196e3c2 51c24da7 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
+      "line_hashes": "1016c81a 1a77f051 7099fbb7 acd3bf92 0d55d4f0 b7d80d39 f1a55160 3c7d8c60 e65c0479 6196e3c2 51c24da7 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
       "first_seen_at": "2026-11-10T01:38:45.972Z",
-      "changed_at": "2026-11-30T11:51:23.559Z"
+      "changed_at": "2026-12-01T02:33:52.067Z"
     },
     "beaches-turks-caicos-specials": {
       "url": "https://www.beaches.com/resorts/turks-caicos/specials/",
