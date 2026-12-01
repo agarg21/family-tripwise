@@ -1,6 +1,79 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-18201351f5",
+      "city": "New York City",
+      "title": "5 magical ways to see 'The Nutcracker' in NYC this holiday season",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/where-to-see-the-nutcracker-nyc/",
+          "published": "2026-12-01T11:05Z"
+        }
+      ],
+      "first_seen": "2026-12-01T12:05Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:nutcracker,holiday,holiday market"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "nutcracker",
+        "holiday",
+        "holiday market",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-6c952bc0e3",
+      "city": "Washington DC",
+      "title": "A German-style Christmas Markt with spiced wine, 40+ handpicked local vendors, & tickets from $13 opens this Thursday in a D.C. castle garden",
+      "links": [
+        {
+          "outlet": "Secret DC",
+          "url": "https://secretdc.com/christmas-markt-at-the-heurich-house-museum/",
+          "published": "2026-12-01T11:18Z"
+        }
+      ],
+      "first_seen": "2026-12-01T12:05Z",
+      "signals": {
+        "fit": [
+          "city:Washington DC",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "opens",
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:thursday",
+          "place:castle garden",
+          "price:tickets"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "opens",
+        "first"
+      ],
+      "score": 9,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
