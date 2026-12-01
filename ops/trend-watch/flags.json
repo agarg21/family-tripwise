@@ -72,6 +72,43 @@
       ],
       "score": 9,
       "priority": "normal"
+    },
+    {
+      "id": "t-ae7412f655",
+      "city": "Orlando",
+      "title": "New Drive-In Movie Theater Opening on West Colonial Drive",
+      "links": [
+        {
+          "outlet": "Bungalower",
+          "url": "https://bungalower.com/2026/12/01/new-drive-in-movie-theater-opening-on-west-colonial-drive/",
+          "published": "2026-12-01T12:38Z"
+        }
+      ],
+      "first_seen": "2026-12-01T13:06Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:christmas,holiday"
+        ],
+        "novelty": [
+          "new",
+          "opening",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:friday",
+          "place:drive in movie theater"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "holiday",
+        "new",
+        "opening"
+      ],
+      "score": 8,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
