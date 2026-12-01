@@ -24,7 +24,7 @@ const OUT_DIR = join(ROOT, "ops", "page-quality");
 const MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
 const MON_RE = "Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?";
 const FACT_DATE_RE = new RegExp(
-  `\\b(?:checked|read|observed|verified|updated|as of|re-read|seen)\\b[^.;|]{0,40}?\\b(?:(${MON_RE})\\.? (\\d{1,2}),? (\\d{4})|(\\d{4})-(\\d{2})-(\\d{2}))`,
+  `\\b(?:checked|read|observed|verified|updated|as of|re-read|seen)\\b[^.;|]{0,40}?\\b(?:(${MON_RE})\\.? (\\d{1,2})(?!\\d)(?:st|nd|rd|th)?(?:,? (\\d{4}))?|(\\d{4})-(\\d{2})-(\\d{2}))`,
   "gi",
 );
 const RAW_COLOR_RE = /#[0-9a-f]{3,8}\b|\brgba?\(/gi;
@@ -40,14 +40,20 @@ function daysBetween(a, b) {
 }
 
 /** ISO dates written next to "checked/read/observed/verified/updated/as of" in the visible text. */
-export function factDates(text) {
+/** A date written without a year ("read Nov 16") is taken as its latest occurrence on or before `today`. */
+export function factDates(text, today = null) {
   const out = [];
   for (const m of text.matchAll(FACT_DATE_RE)) {
     let iso;
     if (m[1]) {
       const mi = monthIndex(m[1]);
       if (mi < 0) continue;
-      iso = `${m[3]}-${String(mi + 1).padStart(2, "0")}-${m[2].padStart(2, "0")}`;
+      const md = `${String(mi + 1).padStart(2, "0")}-${m[2].padStart(2, "0")}`;
+      if (m[3]) iso = `${m[3]}-${md}`;
+      else if (today) {
+        const year = Number(today.slice(0, 4));
+        iso = `${year}-${md}` > today ? `${year - 1}-${md}` : `${year}-${md}`;
+      } else continue;
     } else iso = `${m[4]}-${m[5]}-${m[6]}`;
     if (!Number.isNaN(Date.parse(`${iso}T00:00:00Z`))) out.push(iso);
   }
@@ -80,7 +86,7 @@ export function pageSignals(html, page, { today, siteDir = SITE_DIR, pageSet = n
   const longFoldParas = (fold.match(/<p\b[\s\S]*?<\/p>/gi) || [])
     .map(p => stripTags(p).split(/\s+/).filter(Boolean).length)
     .filter(n => n > 30).length;
-  const dates = factDates(text);
+  const dates = factDates(text, today);
   const oldest = dates[0] ?? null;
   const styles = [...html.matchAll(/<style\b[^>]*>([\s\S]*?)<\/style>/gi)].map(m => m[1]).join("\n")
     + [...html.matchAll(/\sstyle\s*=\s*"([^"]*)"/gi)].map(m => m[1]).join("\n");
@@ -123,7 +129,7 @@ export function scorePage(row) {
   if (s.oldest_fact_age_days !== null && s.oldest_fact_age_days > 90) hit(PENALTIES.facts_over_90, `oldest dated fact ${s.oldest_fact_date} (${s.oldest_fact_age_days} days; ${s.facts_over_90_days} over 90)`);
   if (s.oldest_fact_age_days !== null && s.oldest_fact_age_days > 180) hit(PENALTIES.facts_over_180, "a dated fact is over 180 days old");
   if (s.long_paragraphs_above_fold) hit(PENALTIES.long_paragraph * Math.min(3, s.long_paragraphs_above_fold), `${s.long_paragraphs_above_fold} paragraph(s) over 30 words above the first section`);
-  if (s.not_stated) hit(Math.min(10, s.not_stated * PENALTIES.not_stated), `${s.not_stated} "Not stated"`);
+  if (s.not_stated) hit(Math.min(10, s.not_stated * PENALTIES.not_stated), `${s.not_stated} "Not stated" unknown(s) to research (never delete the label)`);
   if (s.photos === 0) hit(PENALTIES.no_photo, "no photo");
   else if (s.photos === 1) hit(PENALTIES.one_photo, "one photo");
   if (row.links_in < 3) hit(PENALTIES.few_links_in, `${row.links_in} sitemap page(s) link here`);
@@ -184,6 +190,12 @@ export function auditPages({ siteDir = SITE_DIR, today, gsc = null } = {}) {
   return rows;
 }
 
+/** GSC page rows for URLs that are not in the sitemap (ended deals, old URLs): impressions the audit cannot score. */
+export function offSitemapGsc(rows, gsc) {
+  const seen = new Set(rows.map(r => r.page));
+  return (gsc?.rows ?? []).filter(r => !seen.has(urlToPage(r.url))).map(r => ({ page: urlToPage(r.url), impressions: r.impressions, clicks: r.clicks, position: r.average_position })).sort((a, b) => b.impressions - a.impressions);
+}
+
 export function markdown(rows, { today, gsc }) {
   const lines = [
     `# Page audit ${today} (G13 step 1; tools/page-audit.mjs)`,
@@ -198,6 +210,12 @@ export function markdown(rows, { today, gsc }) {
   }
   const avg = rows.length ? Math.round(rows.reduce((s, r) => s + r.score, 0) / rows.length) : 0;
   lines.push("", `Average score ${avg}. Pages scoring 100: ${rows.filter(r => r.score === 100).length}. Full rows: the -audit.json file.`, "");
+  const off = offSitemapGsc(rows, gsc);
+  if (off.length) {
+    lines.push("GSC pages not in the sitemap (not scored; check they still answer or point somewhere useful):", "");
+    for (const o of off) lines.push(`- ${o.page}: ${o.impressions} impressions, position ${o.position}`);
+    lines.push("");
+  }
   return lines.join("\n");
 }
 
@@ -208,7 +226,7 @@ function main(argv) {
   if (argv.includes("--json")) { console.log(JSON.stringify(rows, null, 2)); return; }
   if (argv.includes("--write")) {
     const base = join(OUT_DIR, `${today}-audit`);
-    writeFileSync(`${base}.json`, `${JSON.stringify({ generated_on: today, tool: "tools/page-audit.mjs", checks: CHECKS, penalties: PENALTIES, gsc: gsc && { file: gsc.file, period_start: gsc.period_start, period_end: gsc.period_end }, pages: rows }, null, 1)}\n`);
+    writeFileSync(`${base}.json`, `${JSON.stringify({ generated_on: today, tool: "tools/page-audit.mjs", checks: CHECKS, penalties: PENALTIES, gsc: gsc && { file: gsc.file, period_start: gsc.period_start, period_end: gsc.period_end }, off_sitemap_gsc: offSitemapGsc(rows, gsc), pages: rows }, null, 1)}\n`);
     writeFileSync(`${base}.md`, markdown(rows, { today, gsc }));
     console.log(`wrote ops/page-quality/${today}-audit.json and .md`);
   }

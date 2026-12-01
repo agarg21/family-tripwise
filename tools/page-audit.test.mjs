@@ -8,6 +8,10 @@ import { auditPages, factDates, newestGsc, pageKind, priority, scorePage } from 
 test("factDates reads dates next to checked/read/observed words only", () => {
   const text = "Prices read November 27, 2026 for 2 adults. Opened in 1999. Facts checked 2026-07-25. Event on Dec 3, 2026. As of Aug. 4, 2026 the pool is open.";
   assert.deepEqual(factDates(text), ["2026-07-25", "2026-08-04", "2026-11-27"]);
+  // Year-less dates take their latest occurrence on or before today; without today they are skipped.
+  const short = "Checked 1:41pm ET Nov 30 on the status page. Lessons read Dec 16. Seen Nov 21. A peak seen in January 2013 is a photo, not a check.";
+  assert.deepEqual(factDates(short, "2026-11-30"), ["2025-12-16", "2026-11-21", "2026-11-30"]);
+  assert.deepEqual(factDates(short), []);
 });
 
 test("scorePage subtracts for stale facts, long top paragraphs, missing photo and few inbound links", () => {
