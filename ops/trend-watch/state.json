@@ -41,22 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "la200d85856de": "2026-12-01T01:00Z",
-    "tc0dce2ce6743": "2026-12-01T01:00Z",
-    "l4c61a968c377": "2026-12-01T01:00Z",
-    "t159fb787105b": "2026-12-01T01:00Z",
-    "l82c2054a9ccf": "2026-12-01T01:00Z",
-    "te07c99b3dcb6": "2026-12-01T01:00Z",
-    "l95fc06e2cf50": "2026-12-01T01:00Z",
-    "t77ede83a2f55": "2026-12-01T01:00Z",
-    "l7a06b35e038d": "2026-12-01T01:00Z",
-    "tbbc66b7abf79": "2026-12-01T01:00Z",
-    "l2f470cbf4b88": "2026-12-01T01:00Z",
-    "t189dc46eed4a": "2026-12-01T01:00Z",
-    "leb27a89a85b2": "2026-12-01T01:00Z",
-    "t311d1215d991": "2026-12-01T01:00Z",
-    "l43a0e7e29db6": "2026-12-01T01:00Z",
-    "tae7ac9473fd8": "2026-12-01T01:00Z",
     "l396a845c880a": "2026-12-01T02:00Z",
     "tc2dddcc8a7b5": "2026-12-01T02:00Z",
     "l73244ea7a8de": "2026-12-01T02:00Z",
@@ -630,12 +614,18 @@
     "l33e89e5e2f5f": "2026-12-06T00:00Z",
     "tf68b812d3c1d": "2026-12-06T00:00Z",
     "l70e6fd49b9fe": "2026-12-06T00:00Z",
-    "t3f37f2f544ec": "2026-12-06T00:00Z"
+    "t3f37f2f544ec": "2026-12-06T00:00Z",
+    "l7086c579acaa": "2026-12-06T01:00Z",
+    "t43914041bb2d": "2026-12-06T01:00Z",
+    "l21aa9dc2e403": "2026-12-06T01:00Z",
+    "t0215b9f66d17": "2026-12-06T01:00Z"
   },
   "recent": [
+    {"k":"21aa9dc2e403","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/weather/chicago-could-break-27-year-record-for-latest-first-snow/","h":"Chicago could break 27-year record for latest first snow","p":"2026-12-01T00:35Z","fs":"2026-12-01T01:04Z","t":"2026-12-01T00:35Z","s":7,"g":{"fit":["city:Chicago","topic:snow"],"novelty":["first","new","published<24h"],"actionable":["date:sunday"]},"f":"t-3a326f1dbf","pr":"normal"},
     {"k":"6e25319e9e4e","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/decades-old-industrial-pollution-impacting-families-in-brooklyn/","h":"Decades-old industrial pollution impacting families in Brooklyn","p":"2026-11-30T23:47Z","fs":"2026-12-01T00:05Z","t":"2026-11-30T23:47Z","s":6,"g":{"fit":["city:New York City","family:families"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"70e6fd49b9fe","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/news/politics/data-centers-virginia-loudoun-county-transmission-lines-bipartisan-american-affordability-and-jobs-ac/65-d728324c-9640-4297-bb1c-b8706a6b31d5","h":"House to vote on bill that critics say would limit public input on Virginia power lines","p":"2026-11-30T23:27Z","fs":"2026-12-01T00:05Z","t":"2026-11-30T23:27Z","s":3,"g":{"fit":["city:Washington DC (local outlet)","family:families"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"8c96bb3c6e93","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/illinois/houser-discusses-illini-trip/","h":"'Truly miraculous': Marching Illini raise $350K, shine in delayed Macy's parade performance","p":"2026-11-30T23:12Z","fs":"2026-12-01T00:05Z","t":"2026-11-30T23:12Z","s":5,"g":{"fit":["city:Chicago (local outlet)","topic:parade"],"novelty":["published<24h"],"actionable":["date:saturday","price:$3"]}},
+    {"k":"7086c579acaa","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/light-of-christmas-drive-thru/2026-11-30/","h":"Light Of Christmas Drive Thru","p":"2026-11-30T23:00Z","fs":"2026-12-01T01:04Z","t":"2026-11-30T23:00Z","s":7,"g":{"fit":["city:Chicago","topic:christmas,light show,holiday"],"novelty":["opens","2026","published<24h"],"actionable":["date:november 19"]},"f":"t-f26d8b5bf6","pr":"normal"},
     {"k":"e7181a16b574","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/politics/2026/11/30/cook-county-court-cybersecurity-hack","h":"Cook County courts still snarled after 'cybersecurity incident' on Thanksgiving","p":"2026-11-30T22:37Z","fs":"2026-12-01T00:05Z","t":"2026-11-30T22:37Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:thanksgiving"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"22e76d8867e4","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/zoolights-presented-by-invesco-and-comed/2026-11-30/","h":"ZooLights Presented by Invesco and ComEd","p":"2026-11-30T22:30Z","fs":"2026-12-01T00:05Z","t":"2026-11-30T22:30Z","s":7,"g":{"fit":["city:Chicago","topic:zoolights,zoo,holiday"],"novelty":["returns","published<24h"],"actionable":["place:zoolights"]},"e":["zoolights","lincoln park zoo"],"f":"t-d124ac5779","pr":"normal"},
     {"k":"b9c8b3b709ae","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/lightscape-at-chicago-botanic-garden/2026-11-30/","h":"Lightscape at Chicago Botanic Garden","p":"2026-11-30T22:30Z","fs":"2026-12-01T00:05Z","t":"2026-11-30T22:30Z","s":5,"g":{"fit":["city:Chicago","topic:botanic garden,lights,holidays"],"novelty":["published<24h"],"actionable":["place:lightscape"]},"e":["lightscape","chicago botanic garden"]},
@@ -646,7 +636,6 @@
     {"k":"b79d810e1c67","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/sanford-seeks-help-naming-its-newest-holiday-nutcracker-character/L5HEFO6HY5FILJTFMWTVQNN7YI/","h":"Sanford seeks help naming its newest holiday nutcracker character","p":"2026-11-30T18:47Z","fs":"2026-11-30T19:06Z","t":"2026-11-30T18:47Z","s":6,"g":{"fit":["city:Orlando (local outlet)","topic:holiday,nutcracker"],"novelty":["new","published<24h"],"actionable":["date:december 10"]}},
     {"k":"d8f611cab275","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/9-children-receive-custom-therapy-bikes-nemours-childrens-hospital-orlando/XGI5PNWKIJAFBN2NPSXHQZCV7I/","h":"9 children to receive custom therapy bikes at Nemours Children's Hospital in Orlando","p":"2026-11-30T18:43Z","fs":"2026-11-30T19:06Z","t":"2026-11-30T18:43Z","s":6,"g":{"fit":["city:Orlando","family:children","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"c8f1756bf2ec","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/battery-park-city-construction-art-gallery-children/","h":"More than 50 NYC kids turned 300 feet of Lower Manhattan construction fencing into 'A Children's Garden' for a new Batt…","p":"2026-11-30T18:40Z","fs":"2026-11-30T19:06Z","t":"2026-11-30T18:40Z","s":10,"g":{"fit":["city:New York City","family:kids","topic:thanksgiving,parade"],"novelty":["new","published<24h"],"actionable":["date:thanksgiving day","place:children's garden"]},"b":["instagram"],"e":["children's garden","battery park"],"f":"t-8668282d25","pr":"normal"},
-    {"k":"51e30bfd3a9c","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/thanksgiving-may-be-over-but-the-holiday-travel-rush-is-not/","h":"Thanksgiving may be over, but the holiday travel rush is not","p":"2026-11-30T18:33Z","fs":"2026-11-30T19:06Z","t":"2026-11-30T18:33Z","s":8,"g":{"fit":["city:New York City","family:families","topic:thanksgiving,holiday"],"novelty":["new","published<24h"],"actionable":[]},"f":"t-9449e19bae","pr":"normal"},
-    {"k":"124980679703","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/orange-county-library-system-announces-colson-whitehead-visit-holiday-events/SBXPNKOUGJHOJPDD2AWTENSPSM/","h":"Orange County Library System announces Colson Whitehead visit and holiday events","p":"2026-11-30T18:28Z","fs":"2026-11-30T19:06Z","t":"2026-11-30T18:28Z","s":7,"g":{"fit":["city:Orlando (local outlet)","topic:holiday"],"novelty":["announces","published<24h"],"actionable":["place:orange county library","price:tickets"]},"e":["orange county library"],"f":"t-c905b5ee53","pr":"normal"}
+    {"k":"51e30bfd3a9c","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/thanksgiving-may-be-over-but-the-holiday-travel-rush-is-not/","h":"Thanksgiving may be over, but the holiday travel rush is not","p":"2026-11-30T18:33Z","fs":"2026-11-30T19:06Z","t":"2026-11-30T18:33Z","s":8,"g":{"fit":["city:New York City","family:families","topic:thanksgiving,holiday"],"novelty":["new","published<24h"],"actionable":[]},"f":"t-9449e19bae","pr":"normal"}
   ]
 }
