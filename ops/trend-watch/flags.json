@@ -1,41 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-1c76526913",
-      "city": "Orlando",
-      "title": "Universal Orlando annual passes just got EPIC! New passes include Epic Universe access",
-      "links": [
-        {
-          "outlet": "WFTV 9 (local news)",
-          "url": "https://www.wftv.com/news/local/universal-orlando-annual-passes-just-got-epic-new-passes-include-epic-universe-access/BM3NCXEAIVG4HAZTWC2TNOB3TQ/",
-          "published": "2026-12-01T14:23Z"
-        }
-      ],
-      "first_seen": "2026-12-01T15:05Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "topic:universal"
-        ],
-        "novelty": [
-          "new",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:jan. 4",
-          "place:epic universe"
-        ]
-      },
-      "matched_terms": [
-        "universal",
-        "new"
-      ],
-      "score": 8,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
