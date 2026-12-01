@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-01 transactions=9
-run: {id: 2026-12-01T17:05:13Z, started_at: 2026-12-01T17:05:13Z}
+run: none
 last_public_release: 372dc8a5 ended deal page template (O54): 19 ended deal pages read as ended (Ended:/No longer listed: h1, no promo badge, plain End date, advice folded under "What the offer was", link to open deals) (live)
 active: none
 
@@ -28,8 +28,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 in 11-29 snapshot (195 pages) | ≥7 |
 
 ## Last run
+- 12-01 17:05Z no release: trend flag Universal Epic Universe annual passes (WFTV): official page still "details early December", visits from Jan 4, 2027, no price or public sale date; flag closed, hold Dec 8.
 - 12-01 16:04Z released 372dc8a5 (live; O54): ended-deal template merged with main and re-reviewed: 19 ended deal pages (h1 prefix, no badge, plain End date, "What the offer was" folded advice, our end-date note outside the official terms). Integrity PASS_WITH_P3 c3, design 4.1 c2, persona 3.8 c2 (D34; clarity 4/5/5). P3s: one h1 label, double colon, ended <title>/og:title, 4 v1 cruise ended pages, open deals first in "More checks". Remote branch delete failed (left).
 - 12-01 15:04Z released 23b62d79 (live): NYC Christmas page answers what is open/closed Dec 24-25 from facts already on its cards (Rockefeller tree lit 24 h; Grand Central, Met, AMNH, Times Square wall, Merchant's House closed; 11 more "no Christmas hours posted"). Integrity PASS_WITH_P3 c2, design 4.1, persona 4.0 (clarity 5/4/4). Next: other cities' christmas_days blocks (calendar row 9); new normal trend flag Universal Orlando passes.
 - 12-01 14:05Z no release: 3 trend flags closed (DC Heurich Christmas Markt Dec 3-6: organiser page has no price/hours/kids rules, Humanitix not granted; NYC Nutcracker roundup and Orlando drive-in: leads/not trip items). Union Square market: still no readable official page (hold Dec 7).
 - 12-01 13:05Z G09w: SeaWorld Orlando "Reindeer Run Offer" flags = participants-only ticket ($77.99, to Dec 20); no card, no post; flags deleted. No release.
-- 12-01 12:05Z released 7f2ae8f3 (live): SD Christmas page "Good to know" lines no longer show past dates (Skating Nov 30 closure, Jungle Bells Santa Nov 27-29, Jingle Jets Nov nights); stepped from/until parts self-trim; validator checks dated parts. Integrity PASS_WITH_P3 c2, design 4.0, persona 3.83 (D34; clarity 4/4/4). 2 new normal trend flags (NYC Nutcracker, DC Heurich Markt).
