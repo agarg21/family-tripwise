@@ -332,6 +332,74 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-96d32fcd0a",
+      "city": "San Diego",
+      "title": "SeaWorld, Legoland and Belmont Park close during the Southern California storm",
+      "links": [
+        {
+          "outlet": "FOX 5 San Diego (local news)",
+          "url": "https://fox5sandiego.com/news/local-news/san-diego-theme-parks-closed-storm/",
+          "published": "2026-12-01T19:53Z"
+        }
+      ],
+      "first_seen": "2026-12-01T20:04Z",
+      "signals": {
+        "fit": [
+          "city:San Diego",
+          "topic:seaworld,legoland"
+        ],
+        "novelty": [
+          "announced",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:belmont park"
+        ]
+      },
+      "matched_terms": [
+        "seaworld",
+        "legoland",
+        "announced"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-80cd88fa66",
+      "city": "Orlando",
+      "title": "Orlando International Airport announces holiday entertainment schedule through Dec. 28",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/orlando-international-airport-announces-holiday-entertainment-schedule-through-dec-28/VELOLE5AYBF23BV2TVEIGVLL7Y/",
+          "published": "2026-12-01T19:04Z"
+        }
+      ],
+      "first_seen": "2026-12-01T20:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:holiday,santa"
+        ],
+        "novelty": [
+          "announces",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:dec. 28"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "santa",
+        "announces"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
