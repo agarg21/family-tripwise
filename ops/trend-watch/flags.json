@@ -473,6 +473,84 @@
       ],
       "score": 9,
       "priority": "normal"
+    },
+    {
+      "id": "t-7aee710cd9",
+      "city": "New York City",
+      "title": "New York City's 12 December gridlock alert days begin tomorrow, and the DOT is urging drivers across all five boroughs to take the subway or bus instead",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/nyc-december-gridlock-alert-days/",
+          "published": "2026-12-01T22:40Z"
+        }
+      ],
+      "first_seen": "2026-12-01T23:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:instagram"
+        ],
+        "actionable": [
+          "date:tomorrow"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "new",
+        "instagram"
+      ],
+      "score": 9,
+      "priority": "normal"
+    },
+    {
+      "id": "t-e550bd45fa",
+      "city": "Washington DC",
+      "title": "The world's first stepping holiday show returns to D.C.'s Arena Stage with a drum-major Nutcracker and a 50-year Go-Go tribute December 4–23",
+      "links": [
+        {
+          "outlet": "Secret DC",
+          "url": "https://secretdc.com/step-afrika-holiday-live-show-dc/",
+          "published": "2026-12-01T22:30Z"
+        }
+      ],
+      "first_seen": "2026-12-01T23:04Z",
+      "signals": {
+        "fit": [
+          "city:Washington DC",
+          "topic:holiday,nutcracker"
+        ],
+        "novelty": [
+          "first",
+          "returns",
+          "returning",
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:sold out"
+        ],
+        "actionable": [
+          "date:december 4",
+          "place:d c 's arena"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "nutcracker",
+        "first",
+        "returns",
+        "returning",
+        "sold out"
+      ],
+      "score": 10,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
