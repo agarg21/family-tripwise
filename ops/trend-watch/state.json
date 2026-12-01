@@ -41,18 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l1b5cf2a77c79": "2026-12-01T14:00Z",
-    "t6a465568138c": "2026-12-01T14:00Z",
-    "l925847c78e79": "2026-12-01T14:00Z",
-    "tf585e6b437c8": "2026-12-01T14:00Z",
-    "l34ecb4f035b2": "2026-12-01T14:00Z",
-    "t34bfa3d94545": "2026-12-01T14:00Z",
-    "l10e810f366e2": "2026-12-01T15:00Z",
-    "t117ba51b6668": "2026-12-01T15:00Z",
-    "l63bdab179ce0": "2026-12-01T15:00Z",
-    "tdf8944b7b2a7": "2026-12-01T15:00Z",
-    "la2545d5235fe": "2026-12-01T15:00Z",
-    "t652fe2b4bb3e": "2026-12-01T15:00Z",
     "la21474d769fb": "2026-12-01T16:00Z",
     "t6a29c224cca0": "2026-12-01T16:00Z",
     "lbad01523087d": "2026-12-01T16:00Z",
@@ -568,9 +556,27 @@
     "lf34bb261092e": "2026-12-06T13:00Z",
     "tae6b586c8220": "2026-12-06T13:00Z",
     "l55a1062df1c8": "2026-12-06T13:00Z",
-    "t82dba1315c11": "2026-12-06T13:00Z"
+    "t82dba1315c11": "2026-12-06T13:00Z",
+    "lbb0b5a396a12": "2026-12-06T15:00Z",
+    "t502f8b83e7c1": "2026-12-06T15:00Z",
+    "l343f61be11de": "2026-12-06T15:00Z",
+    "tafb6d7bba428": "2026-12-06T15:00Z",
+    "l35f3a5234727": "2026-12-06T15:00Z",
+    "t7797087a2f37": "2026-12-06T15:00Z",
+    "lf3b64d6a5090": "2026-12-06T15:00Z",
+    "tfb377c611e70": "2026-12-06T15:00Z",
+    "la1f0f429c0d4": "2026-12-06T15:00Z",
+    "t05dabcf247c5": "2026-12-06T15:00Z",
+    "l6dd9f74d9cb7": "2026-12-06T15:00Z",
+    "t76ee617071b1": "2026-12-06T15:00Z"
   },
   "recent": [
+    {"k":"343f61be11de","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/01/dragon-and-unicorn-themed-playground-debuts-in-north-lawndale/","h":"Dragon And Unicorn-Themed Playground Debuts In North Lawndale","p":"2026-12-01T14:45Z","fs":"2026-12-01T15:05Z","t":"2026-12-01T14:45Z","s":5,"g":{"fit":["city:Chicago (local outlet)","family:family"],"novelty":["debuts","published<24h"],"actionable":[]}},
+    {"k":"35f3a5234727","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/01/the-incredible-story-of-chicagos-1st-christmas-tree-lighting/","h":"The Incredible Story Of Chicago's 1st Christmas Tree Lighting","p":"2026-12-01T14:43Z","fs":"2026-12-01T15:05Z","t":"2026-12-01T14:43Z","s":4,"g":{"fit":["city:Chicago","topic:christmas,tree lighting"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"a1f0f429c0d4","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/chicagos-winter-overnight-parking-ban-takes-effect/","h":"Chicago's winter overnight parking ban takes effect","p":"2026-12-01T14:37Z","fs":"2026-12-01T15:05Z","t":"2026-12-01T14:37Z","s":5,"g":{"fit":["city:Chicago","topic:snow"],"novelty":["published<24h"],"actionable":["date:tuesday"]}},
+    {"k":"f3b64d6a5090","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/01/2-beverly-women-pen-books-on-surviving-cancer-the-fight-we-never-saw-coming/","h":"2 Beverly Women Pen Books On Surviving Cancer: 'The Fight We Never Saw Coming'","p":"2026-12-01T14:24Z","fs":"2026-12-01T15:05Z","t":"2026-12-01T14:24Z","s":3,"g":{"fit":["city:Chicago (local outlet)","family:family"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"6dd9f74d9cb7","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/universal-orlando-annual-passes-just-got-epic-new-passes-include-epic-universe-access/BM3NCXEAIVG4HAZTWC2TNOB3TQ/","h":"Universal Orlando annual passes just got EPIC! New passes include Epic Universe access","p":"2026-12-01T14:23Z","fs":"2026-12-01T15:05Z","t":"2026-12-01T14:23Z","s":8,"g":{"fit":["city:Orlando","topic:universal"],"novelty":["new","published<24h"],"actionable":["date:jan. 4","place:epic universe"]},"e":["epic universe"],"f":"t-1c76526913","pr":"normal"},
+    {"k":"bb0b5a396a12","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/new-movies-nyc-december-2026/","h":"9 major new movies hitting NYC theaters this December — including 'Dunesday,' 'Violent Night 2,' and a Spider-Man exten…","p":"2026-12-01T13:40Z","fs":"2026-12-01T15:05Z","t":"2026-12-01T13:40Z","s":6,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"f34bb261092e","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/home-alone-filming-location-winnetka-chicago/","h":"Just 20 miles north of downtown Chicago, the real-life 'Home Alone' neighborhood still features the exact grocery store…","p":"2026-12-01T13:00Z","fs":"2026-12-01T13:06Z","t":"2026-12-01T13:00Z","s":4,"g":{"fit":["city:Chicago","topic:ice rink,holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"55a1062df1c8","c":"Orlando","o":"bungalower.com","n":"Bungalower","u":"https://bungalower.com/2026/12/01/new-drive-in-movie-theater-opening-on-west-colonial-drive/","h":"New Drive-In Movie Theater Opening on West Colonial Drive","p":"2026-12-01T12:38Z","fs":"2026-12-01T13:06Z","t":"2026-12-01T12:38Z","s":8,"g":{"fit":["city:Orlando","topic:christmas,holiday"],"novelty":["new","opening","published<24h"],"actionable":["date:friday","place:drive in movie theater"]},"e":["drive in movie theater"],"f":"t-ae7412f655","pr":"normal"},
     {"k":"886f56dc5234","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/01/winter-garden-shoppers-describe-stampede-for-black-friday-target-gift-card-promotion/","h":"Winter Garden shoppers describe 'stampede' for Black Friday Target gift card promotion","p":"2026-12-01T11:41Z","fs":"2026-12-01T12:05Z","t":"2026-12-01T11:41Z","s":5,"g":{"fit":["city:Orlando (local outlet)","topic:black friday"],"novelty":["published<24h"],"actionable":["date:black friday","place:garden"]},"e":["garden","garden village"]},
@@ -585,12 +591,6 @@
     {"k":"2649639d9cee","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/dc/2026/11/ovechkins-latest-assist-helps-kids-battling-cancer-at-medstar-georgetown-hospital/","h":"Ovechkin's latest assist helps kids battling cancer at MedStar Georgetown Hospital","p":"2026-12-01T03:07Z","fs":"2026-12-01T04:04Z","t":"2026-12-01T03:07Z","s":7,"g":{"fit":["city:Washington DC","family:kids"],"novelty":["first","published<24h"],"actionable":["price:$2"]},"f":"t-06b22b7293","pr":"normal"},
     {"k":"e2d1f2adb99b","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/10-improv-night/2026-11-30/","h":"$10 Improv Night","p":"2026-12-01T03:00Z","fs":"2026-12-01T04:04Z","t":"2026-12-01T03:00Z","s":6,"g":{"fit":["city:Chicago (local outlet)","family:kids"],"novelty":["new","published<24h"],"actionable":["price:$1"]}},
     {"k":"21aa9dc2e403","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/weather/chicago-could-break-27-year-record-for-latest-first-snow/","h":"Chicago could break 27-year record for latest first snow","p":"2026-12-01T00:35Z","fs":"2026-12-01T01:04Z","t":"2026-12-01T00:35Z","s":7,"g":{"fit":["city:Chicago","topic:snow"],"novelty":["first","new","published<24h"],"actionable":["date:sunday"]},"f":"t-3a326f1dbf","pr":"normal"},
-    {"k":"6e25319e9e4e","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/decades-old-industrial-pollution-impacting-families-in-brooklyn/","h":"Decades-old industrial pollution impacting families in Brooklyn","p":"2026-11-30T23:47Z","fs":"2026-12-01T00:05Z","t":"2026-11-30T23:47Z","s":6,"g":{"fit":["city:New York City","family:families"],"novelty":["new","published<24h"],"actionable":[]}},
-    {"k":"70e6fd49b9fe","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/news/politics/data-centers-virginia-loudoun-county-transmission-lines-bipartisan-american-affordability-and-jobs-ac/65-d728324c-9640-4297-bb1c-b8706a6b31d5","h":"House to vote on bill that critics say would limit public input on Virginia power lines","p":"2026-11-30T23:27Z","fs":"2026-12-01T00:05Z","t":"2026-11-30T23:27Z","s":3,"g":{"fit":["city:Washington DC (local outlet)","family:families"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"8c96bb3c6e93","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/illinois/houser-discusses-illini-trip/","h":"'Truly miraculous': Marching Illini raise $350K, shine in delayed Macy's parade performance","p":"2026-11-30T23:12Z","fs":"2026-12-01T00:05Z","t":"2026-11-30T23:12Z","s":5,"g":{"fit":["city:Chicago (local outlet)","topic:parade"],"novelty":["published<24h"],"actionable":["date:saturday","price:$3"]}},
-    {"k":"7086c579acaa","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/light-of-christmas-drive-thru/2026-11-30/","h":"Light Of Christmas Drive Thru","p":"2026-11-30T23:00Z","fs":"2026-12-01T01:04Z","t":"2026-11-30T23:00Z","s":7,"g":{"fit":["city:Chicago","topic:christmas,light show,holiday"],"novelty":["opens","2026","published<24h"],"actionable":["date:november 19"]},"f":"t-f26d8b5bf6","pr":"normal"},
-    {"k":"e7181a16b574","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/politics/2026/11/30/cook-county-court-cybersecurity-hack","h":"Cook County courts still snarled after 'cybersecurity incident' on Thanksgiving","p":"2026-11-30T22:37Z","fs":"2026-12-01T00:05Z","t":"2026-11-30T22:37Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:thanksgiving"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"22e76d8867e4","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/zoolights-presented-by-invesco-and-comed/2026-11-30/","h":"ZooLights Presented by Invesco and ComEd","p":"2026-11-30T22:30Z","fs":"2026-12-01T00:05Z","t":"2026-11-30T22:30Z","s":7,"g":{"fit":["city:Chicago","topic:zoolights,zoo,holiday"],"novelty":["returns","published<24h"],"actionable":["place:zoolights"]},"e":["zoolights","lincoln park zoo"],"f":"t-d124ac5779","pr":"normal"},
-    {"k":"b9c8b3b709ae","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/lightscape-at-chicago-botanic-garden/2026-11-30/","h":"Lightscape at Chicago Botanic Garden","p":"2026-11-30T22:30Z","fs":"2026-12-01T00:05Z","t":"2026-11-30T22:30Z","s":5,"g":{"fit":["city:Chicago","topic:botanic garden,lights,holidays"],"novelty":["published<24h"],"actionable":["place:lightscape"]},"e":["lightscape","chicago botanic garden"]}
+    {"k":"6e25319e9e4e","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/decades-old-industrial-pollution-impacting-families-in-brooklyn/","h":"Decades-old industrial pollution impacting families in Brooklyn","p":"2026-11-30T23:47Z","fs":"2026-12-01T00:05Z","t":"2026-11-30T23:47Z","s":6,"g":{"fit":["city:New York City","family:families"],"novelty":["new","published<24h"],"actionable":[]}}
   ]
 }
