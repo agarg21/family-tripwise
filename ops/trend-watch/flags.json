@@ -34,6 +34,195 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-6c1b473602",
+      "city": "New York City",
+      "title": "Not just for Christmas: Brooklyn's Bay Ridge Holiday House has transformed its facade year-round since 1989 — and the multi-story spectacle is completely free…",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/brooklyn-bay-ridge-holiday-house/",
+          "published": "2026-12-01T16:47Z"
+        }
+      ],
+      "first_seen": "2026-12-01T17:05Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:christmas,holiday"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:instagram"
+        ],
+        "actionable": [
+          "date:24/7",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "holiday",
+        "first",
+        "instagram"
+      ],
+      "score": 10,
+      "priority": "normal"
+    },
+    {
+      "id": "t-e334f498ef",
+      "city": "New York City",
+      "title": "Macy's just unveiled its 2026 holiday windows: an animated blue hippo floats above a miniature NYC skyline in the flagship store's winter-long public display",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/macys-holiday-windows-2026/",
+          "published": "2026-12-01T16:36Z"
+        }
+      ],
+      "first_seen": "2026-12-01T17:05Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:holiday,christmas"
+        ],
+        "novelty": [
+          "unveiled",
+          "first",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:instagram"
+        ],
+        "actionable": []
+      },
+      "matched_terms": [
+        "holiday",
+        "christmas",
+        "unveiled",
+        "first",
+        "2026",
+        "instagram"
+      ],
+      "score": 8,
+      "priority": "normal"
+    },
+    {
+      "id": "t-a536404558",
+      "city": "New York City",
+      "title": "The American Museum of Natural History's 13-foot Origami Holiday Tree is back: see over 1,000 hand-folded 'animal athletes' in the Hall of Gems and Minerals",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/the-american-museum-of-natural-historys-13-foot-origami-holiday-tree/",
+          "published": "2026-12-01T16:34Z"
+        }
+      ],
+      "first_seen": "2026-12-01T17:05Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:museum,holiday,christmas"
+        ],
+        "novelty": [
+          "is back",
+          "first",
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:instagram"
+        ],
+        "actionable": [
+          "place:american museum"
+        ]
+      },
+      "matched_terms": [
+        "museum",
+        "holiday",
+        "christmas",
+        "is back",
+        "first",
+        "instagram"
+      ],
+      "score": 9,
+      "priority": "normal"
+    },
+    {
+      "id": "t-093b6d051c",
+      "city": "Orlando",
+      "title": "IAAPA Expo returned to OCCC, with some surprising and hopeful trends",
+      "links": [
+        {
+          "outlet": "Orlando Weekly",
+          "url": "https://www.orlandoweekly.com/arts/orlando-theme-parks/iaapa-expo-returned-to-occc-with-some-surprising-and-hopeful-trends/",
+          "published": "2026-12-01T17:00Z"
+        }
+      ],
+      "first_seen": "2026-12-01T17:05Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:theme park"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:orange county convention center"
+        ]
+      },
+      "matched_terms": [
+        "theme park",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-50da1ed371",
+      "city": "San Antonio",
+      "title": "Ready to get the 2026 holiday started? Here's a list of events in San Antonio.",
+      "links": [
+        {
+          "outlet": "San Antonio Report",
+          "url": "https://sanantonioreport.org/2026-holiday-season-events-san-antonio/",
+          "published": "2026-11-30T22:22Z"
+        }
+      ],
+      "first_seen": "2026-12-01T17:05Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:holiday,zoo,lights"
+        ],
+        "novelty": [
+          "first",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:november 30",
+          "place:zoo lights"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "zoo",
+        "lights",
+        "santa",
+        "first",
+        "2026"
+      ],
+      "score": 8,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
