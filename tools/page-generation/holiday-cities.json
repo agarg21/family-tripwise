@@ -3343,6 +3343,53 @@
           "why": "The dates are on the card."
         }
       ],
+      "christmas_days": {
+        "until": "2026-12-25",
+        "skip": [
+          "holiday-nostalgia-train"
+        ],
+        "items": [
+          {
+            "id": "rockefeller-tree",
+            "short": "Rockefeller Center tree",
+            "dec25": "open",
+            "dec25_note": "lit for 24 hours",
+            "dec24": "lit"
+          },
+          {
+            "id": "grand-central-train-show",
+            "short": "Grand Central train show",
+            "dec25": "closed"
+          },
+          {
+            "id": "met-christmas-tree",
+            "short": "The Met tree",
+            "dec25": "closed"
+          },
+          {
+            "id": "amnh-origami-tree",
+            "short": "Natural History Museum tree",
+            "dec25": "closed"
+          },
+          {
+            "id": "times-square-wishing-wall",
+            "short": "Times Square wishing wall",
+            "dec25": "closed"
+          },
+          {
+            "id": "merchants-house-christmas-carol",
+            "short": "Merchant's House Christmas Carol",
+            "dec25": "closed",
+            "dec25_note": "no show",
+            "dec24": "shows at 4 and 6:30 p.m."
+          },
+          {
+            "id": "bfpl-santa",
+            "short": "Brookfield Place Santa",
+            "dec24": "last day; hours not listed"
+          }
+        ]
+      },
       "also": {
         "observed_on": "2026-11-03",
         "source_label": "NYC Tourism holiday release",
