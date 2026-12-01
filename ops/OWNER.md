@@ -50,5 +50,4 @@ Approved.
 
 ## Open
 - O52 Open (owner): #9 go/no-go, #18 questions.
-- O54 (11-30): Approved by owner 12-01 ("approve O54"): release q/G09w-atlantis-bf2 (ended-deal template; merge main first).
 - O55 (12-01): OWNER limit 6 KB -> 8 KB (Muse 12-01 #1)? Rec: yes.
