@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-01 transactions=13
-run: {id: 2026-12-01T22:05:45Z, started_at: 2026-12-01T22:05:45Z}
+today: 2026-12-01 transactions=14
+run: none
 last_public_release: 44110fff Chicago Christmas page: open/closed Dec 24-25; closed-on-Eve line (Chicago, Orlando) (G16 row 9) (live)
 active: none
 
@@ -28,8 +28,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 in 11-29 snapshot (195 pages) | ≥7 |
 
 ## Last run
+- 12-01 22:05Z no release: 13 deal-watch flags (post-Cyber) closed from extracts, all read within 7 days or uncardable (Great Wolf up to 50% to Dec 6, no $; SWO Holiday Sale $69.99 no end date: Tickets read Dec 3; Atlantis/RC Travel Tuesday one day; Six Flags BF ended as listed). No public change. Next: normal trend flags (13) or row 9 SD/SA/Boston/LV.
 - 12-01 21:05Z no release: trend flag Universal new pass tiers (News 6): official uoap-types + FL resident prices pages still old tiers, "Epic passes are coming", no prices; flag closed, hold Dec 8 (uoap-types read twice today: next read not before Dec 8). Next: row 9 SD/SA/Boston/LV or normal trend flags.
 - 12-01 20:04Z released 44110fff (live): Chicago Christmas page answers Dec 24-25 (ZooLights + Holiday Magic closed Dec 24; ZooLights, Holiday Magic, WonderFest, Lightscape closed Dec 25; Christkindl/Long Grove/Bass Pro last day Eve; 5 with no Eve/Day hours). Generator: dec24 "closed" gets its own line (Orlando Frontyard moved); eve_unknown label (Chicago, Orlando). Integrity PASS_WITH_P3 c3, design 3.86/4.0 c2, persona 3.75/3.75 c3 (clarity 4/4/4). Next: row 9 other cities (SD, SA, Boston, LV) or normal trend flags.
 - 12-01 19:05Z released e018d88c (live): DC Christmas page answers Dec 24-25 (Ballet Eve 11/4, Folger storytime, Bass Pro last day; Season's Greenings closed Dec 25; 7 unknown; ZooLights no nights). Summary label reworded on NYC/Orlando/DC. Integrity PASS_WITH_P3 c2, design 4.0, persona 3.92 c2 (clarity 4/4/4). Next: Chicago christmas_days.
 - 12-01 18:04Z released b3b2fe10 (live): Orlando Christmas page answers Dec 24-25 (Crayola Eve 10-4, Crayola/Frontyard closed Dec 25, Eve last days, 9 in season with no Christmas Day hours). Integrity PASS_WITH_P3 c2, design 4.0, persona 3.92 c2 (clarity 4/4/4). Next: DC/Chicago christmas_days; 5 normal NYC/Orlando/SA trend flags (Macy's windows + AMNH tree already carded).
-- 12-01 17:05Z no release: trend flag Universal Epic Universe annual passes (WFTV): official page still "details early December", visits from Jan 4, 2027, no price or public sale date; flag closed, hold Dec 8.
