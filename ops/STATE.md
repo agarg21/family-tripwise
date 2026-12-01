@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-11-30 transactions=13
-run: {id: 2026-12-01T04:04Z, started_at: 2026-12-01T04:04Z}
+run: none
 last_public_release: f44eaba0 LEGOLAND CA Cyber Week unpriced card on the BF page (owner session c5e4898a: ski snow/open status)
 active: none
 
@@ -28,8 +28,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 in 11-29 snapshot (195 pages) | ≥7 |
 
 ## Last run
+- 12-01 04:04Z no release: 3 Great Wolf flags closed (watcher-only: "Today Only" flash sale gained "based on 4 guests", ends Nov 30 ET before any release; no card, D22). 4 deal-watch flags left (Club Med countdown, SWO x2, Six Flags GA).
 - 12-01 03:04Z G09w released f44eaba0 (live): LEGOLAND CA Cyber Week sale (read 11-30, ends Dec 6) as an unpriced BF-page card; tickets from $69 = pre-sale online price, so no card/post (D22). Integrity PASS_WITH_P3, persona c2 3.92, design 3.86. 7 deal-watch flags left (Great Wolf x3, Club Med, SWO x2, Six Flags GA): one batch per run.
 - 12-01 02:04Z no release: 2 trend flags closed. Chicago Light of Christmas Drive Thru (Rate Field, Choose Chicago: opens Nov 19, 5-9 pm listed to Dec 23): no price, end date or organiser page, held as lead (docs/research/chicago-light-of-christmas-lead-2026-11-30.md). WGN first-snow record: weather news, nothing to plan.
 - 12-01 01:04Z no release: 2 trend flags closed. Chicago ZooLights (Choose Chicago listing): lpzoo.org re-read 11-30, all facts unchanged, Dec 1 closed-vs-open conflict still on the zoo page (live note self-drops Dec 2); docs/research/chicago-zoolights-reread-2026-11-30.md. SA Fiesta 2027 parade routes: April 2027 news, nothing to plan now.
 - 12-01 00:05Z G13 step 1 (no public page change): tools/page-audit.mjs ranks 167 sitemap pages by code score x GSC impressions; first list ops/page-quality/2026-11-30-audit.md (NYC hotels first: July facts, long top paragraphs). Integrity c2 PASS_WITH_P3. Main 0b10e37b. 2 normal trend flags (Chicago ZooLights, SA Fiesta 2027) left for next run.
-- 11-30 22:04Z no release: FusionFest trend flag closed (Orlando Weekly photos of a past Loch Haven Park festival; annual, nothing to plan until next year). Monday scoreboard refreshed from the 11-29 GSC snapshot.
