@@ -32,22 +32,6 @@
       "removed": [],
       "added_count": 1,
       "removed_count": 1
-    },
-    {
-      "source_id": "six-flags-great-adventure-silver-pass",
-      "operator": "Six Flags Great Adventure",
-      "url": "https://www.sixflags.com/greatadventure/special-offers",
-      "check_id": "six-flags-great-adventure-2027-silver-pass",
-      "kind": "changed",
-      "detected_at": "2026-12-01T02:33:37.406Z",
-      "previous_headline": "Special Offers",
-      "headline": "Special Offers",
-      "added": [],
-      "removed": [
-        "Black Friday Deal: Buy a Day, Get the Summer Free. Extended through 11/30!"
-      ],
-      "added_count": 0,
-      "removed_count": 1
     }
   ]
 }
