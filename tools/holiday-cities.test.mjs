@@ -730,3 +730,13 @@ test("Dated parts in dates, table_when, answer_when and extra drop as their days
   assert.match(party("2026-12-21"), /When:<\/strong> Tue Dec 22, 2026/);
   for (const slug of Object.keys(holidayCitiesData().cities)) assert.deepEqual(validateHolidayCity(holidayCitiesData().cities[slug]), [], slug);
 });
+
+test("NYC Gansevoort Forest (District page read Dec 2): free card with the Jan 18 weekday caveat, news line to Dec 9", () => {
+  const dec2 = holidayCityPage("new-york-city", undefined, "2026-12-02");
+  assert.ok(dec2.includes('id="gansevoort-forest"'));
+  assert.ok(dec2.includes("Jan 18, 2027 is a Monday"));
+  assert.ok(dec2.includes("after dark, no ticket listed, on view to Jan 18"));
+  const dec10 = holidayCityPage("new-york-city", undefined, "2026-12-10");
+  assert.ok(!dec10.includes("after dark, no ticket listed, on view to Jan 18"));
+  assert.ok(dec10.includes('id="gansevoort-forest"'));
+});

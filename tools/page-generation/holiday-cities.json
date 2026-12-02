@@ -3643,6 +3643,12 @@
       ],
       "news": [
         {
+          "until": "2026-12-09",
+          "name": "Gansevoort Forest",
+          "text": "about 300 lit trees and giant snowpeople fill the Meatpacking District's plazas after dark, no ticket listed, on view to Jan 18 (District page, read Dec 2; it says Sunday, but Jan 18 is a Monday).",
+          "href": "#gansevoort-forest"
+        },
+        {
           "until": "2026-12-08",
           "name": "Origami tree",
           "text": "the Natural History Museum's tree is on view to Jan 20, included with any ticket: ≈ $118 for 2 adults + 2 kids 3 to 12 from outside NY State; NY residents with ID pay what you wish, per the museum (Dec 1).",
@@ -5111,6 +5117,41 @@
             {
               "label": "Big Apple Circus New York page and FAQ",
               "url": "https://bigapplecircus.com/"
+            }
+          ]
+        },
+        {
+          "id": "gansevoort-forest",
+          "name": "Gansevoort Forest light display, Meatpacking District",
+          "place": "Gansevoort Plaza and the plazas along Ninth Avenue, Meatpacking District, Manhattan",
+          "dates": "Open now; the District lists \"through Sunday, January 18\" with no year (see Good to know). Lit as evening falls; no hours posted.",
+          "table_when": "Now to Jan 18, after dark",
+          "answer_when": "now to Jan 18, after dark",
+          "start_on": "2026-12-02",
+          "end_on": "2027-01-18",
+          "end_unconfirmed": true,
+          "free": true,
+          "free_note": "open public plazas, no ticket listed",
+          "cost_note": "No ticket listed: it's on open public plazas and the District's page lists no ticket or booking. Secret NYC (third party) calls it free.",
+          "kids": [
+            "About 300 trees and shrubs lit after dark, plus light frames and giant snowpeople figures, per the Meatpacking District",
+            "Outdoors and walk-through, with no booking listed"
+          ],
+          "extra": "Travel and food.",
+          "watch": "Parts run onto cobblestone streets, per the District, which posts no stroller, transit or parking notes. Its page says \"through Sunday, January 18\", but Jan 18, 2027 is a Monday, so check the end date before planning a last-weekend visit.",
+          "observed_on": "2026-12-02",
+          "sources": [
+            {
+              "label": "Meatpacking District: Lights on the Cobbles, The Gansevoort Forest (read Dec 2)",
+              "url": "https://meatpacking-district.com/lights-on-the-cobbles-the-gansevoort-forest"
+            },
+            {
+              "label": "Meatpacking District 2026 holiday guide (read Dec 2)",
+              "url": "https://meatpacking-district.com/holiday-experience"
+            },
+            {
+              "label": "Secret NYC, Dec 2 headline only, article not read (third party)",
+              "url": "https://secretnyc.co/gansevoort-forest-meatpacking-holidays/"
             }
           ]
         },
