@@ -109,6 +109,44 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-aeedd04c94",
+      "city": "San Diego",
+      "title": "'Holiday Wonderland' returns to Gallagher Square at Petco Park for sixth year",
+      "links": [
+        {
+          "outlet": "FOX 5 San Diego (local news)",
+          "url": "https://fox5sandiego.com/san-diego-guide/things-to-do/holiday-wonderland-petco-park-returns/",
+          "published": "2026-12-02T21:47Z"
+        }
+      ],
+      "first_seen": "2026-12-02T22:04Z",
+      "signals": {
+        "fit": [
+          "city:San Diego",
+          "family:family friendly",
+          "topic:holiday,lights,christmas"
+        ],
+        "novelty": [
+          "returns",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:dec. 4",
+          "place:wonderland"
+        ]
+      },
+      "matched_terms": [
+        "family friendly",
+        "holiday",
+        "lights",
+        "christmas",
+        "returns"
+      ],
+      "score": 10,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
