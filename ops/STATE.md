@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-01 transactions=19
-run: {id: 2026-12-02T04:04:08Z, started_at: 2026-12-02T04:04:08Z}
-last_public_release: d8ab1e9a DC Christmas: Step Afrika! holiday show card (unpriced), Enchant free-kid dates step daily (live)
+today: 2026-12-01 transactions=20
+run: none
+last_public_release: 53a7dc84 NYC Christmas: NYC DOT Gridlock Alert days news line (dates step daily, drops Dec 8) (live)
 active: none
 
 ## Holds (what, unblock)
@@ -28,8 +28,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 in 11-29 snapshot (195 pages) | ≥7 |
 
 ## Last run
+- 12-02 04:04Z released 53a7dc84 (live): trend flag NYC Gridlock Alert days: NYC DOT release (Sep 10, read Dec 1) lists Dec 2-4, 8-11, 15-18, 23; NYC Christmas news line steps past dates daily, drops after Dec 8. SD storm closure (one day) and Hudson Yards (Santa card live) closed no-fetch. Integrity PASS_WITH_P3, persona 4.25, design 4.0 (all c1). Next: normal trend flags (7) or SD row 9.
 - 12-02 03:04Z released d8ab1e9a (live): trend flag DC Step Afrika!: unpriced card from stepafrika.org (Dec 4-23, gaps, earliest 1 p.m./noon shows, Santa Dec 12), news to Dec 8; Enchant news/card lines drop past dates daily (`from`). 5 flags closed no-fetch. Integrity PASS_WITH_P3 c2, persona 4.08 c2, design 4.0 c1. Next: normal trend flags (9) or SD row 9.
 - 12-02 02:04Z released 279fa848 (live): trend flag AMNH origami tree: museum list shows it to Jan 20 (year misprinted "2026"), included with any admission; NYC Christmas card kept to Jan 20 (was dropping Dec 20), $118 for 4 re-read Dec 1, news line to Dec 8. Theme/hall claims (Secret NYC) unverified, not used. Integrity PASS_WITH_P3 c2, persona 4.0 c2, design 3.86 c1. Next: normal trend flags (15) or SD row 9.
 - 12-02 01:05Z released 996c299a (live): Boston Christmas page answers Dec 24-25: Eve Pops Kids' Matinee 11 a.m. (last), Stone Zoo ZooLights usual 4-9:30 (no Eve change; no year on zoo page; re-read 12-01); Dec 25 nothing confirmed open, ZooLights closed; Nutcracker check first (schedule image-only, re-read 12-01). Generator opt-in say_none_open. Integrity PASS_WITH_P3 c2, design 4.0 c1, persona 3.67 c2 (clarity 4/4/4). Next: SD row 9 (needs re-reads) or normal trend flags (16).
 - 12-02 00:05Z released a838262b (live): SA Christmas page answers Dec 24-25 from recorded facts: zoo Santa to 5 p.m. Eve, zoo open by day Dec 25 (Locals Day, Nov 9 read), Rock rink closes 7 p.m. Eve / daily 11-10 Dec 25 (no closure listed); Grinch + Bass Pro Santa last day Eve; 5 unknown (Hemisfair skipped). Generator: 2+ open Dec 25 one per line; unknown_short in collapsed list. Integrity PASS c2, design 4.0 c1, persona 3.83 c2 (clarity 4/4/4). Next: Boston row 9 (SD needs re-reads) or normal trend flags (16).
-- 12-01 23:04Z released ea0330c7 (live): LV Christmas page answers Dec 24-25 from recorded facts (Ethel M Eve to 8 p.m., closed Dec 25; Magical Forest Eve on schedule, Dec 25 not on date list; Summerlin/Bass Pro Santa last day; 4 "might be open, check first"). Generator: opt-in unknown_inline + unknown_short. Integrity PASS_WITH_P3 c3, design 4.0 c1, persona 3.83 c3 (clarity 5/4/4). Next: SA (Rock, Zoo Lights Eve facts) or Boston; SD has one Dec 24 fact (needs re-reads); normal trend flags (15).

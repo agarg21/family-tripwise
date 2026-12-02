@@ -41,42 +41,6 @@
       "priority": "normal"
     },
     {
-      "id": "t-9154517276",
-      "city": "New York City",
-      "title": "Hudson Yards Goes All Out for the Holidays; Here's What Families Shouldn't Miss",
-      "links": [
-        {
-          "outlet": "Mommy Poppins",
-          "url": "https://mommypoppins.com/new-york-city-kids/christmashanukkah/hudson-yards-shine-bright-holidays",
-          "published": "2026-12-01T00:00Z"
-        }
-      ],
-      "first_seen": "2026-12-01T18:05Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "family:families",
-          "topic:holidays,holiday"
-        ],
-        "novelty": [
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "place:hudson yards"
-        ]
-      },
-      "matched_terms": [
-        "families",
-        "kids",
-        "family friendly",
-        "holidays",
-        "holiday"
-      ],
-      "score": 7,
-      "priority": "normal"
-    },
-    {
       "id": "t-37a9b76a90",
       "city": "Chicago",
       "title": "10 free things to do in Chicago this December 2026",
@@ -106,40 +70,6 @@
         "holiday",
         "ice skating",
         "2026"
-      ],
-      "score": 7,
-      "priority": "normal"
-    },
-    {
-      "id": "t-96d32fcd0a",
-      "city": "San Diego",
-      "title": "SeaWorld, Legoland and Belmont Park close during the Southern California storm",
-      "links": [
-        {
-          "outlet": "FOX 5 San Diego (local news)",
-          "url": "https://fox5sandiego.com/news/local-news/san-diego-theme-parks-closed-storm/",
-          "published": "2026-12-01T19:53Z"
-        }
-      ],
-      "first_seen": "2026-12-01T20:04Z",
-      "signals": {
-        "fit": [
-          "city:San Diego",
-          "topic:seaworld,legoland"
-        ],
-        "novelty": [
-          "announced",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "place:belmont park"
-        ]
-      },
-      "matched_terms": [
-        "seaworld",
-        "legoland",
-        "announced"
       ],
       "score": 7,
       "priority": "normal"
@@ -247,42 +177,6 @@
         "parade",
         "returns",
         "returning"
-      ],
-      "score": 9,
-      "priority": "normal"
-    },
-    {
-      "id": "t-7aee710cd9",
-      "city": "New York City",
-      "title": "New York City's 12 December gridlock alert days begin tomorrow, and the DOT is urging drivers across all five boroughs to take the subway or bus instead",
-      "links": [
-        {
-          "outlet": "Secret NYC",
-          "url": "https://secretnyc.co/nyc-december-gridlock-alert-days/",
-          "published": "2026-12-01T22:40Z"
-        }
-      ],
-      "first_seen": "2026-12-01T23:04Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "topic:holiday"
-        ],
-        "novelty": [
-          "new",
-          "published<24h"
-        ],
-        "momentum": [
-          "buzz:instagram"
-        ],
-        "actionable": [
-          "date:tomorrow"
-        ]
-      },
-      "matched_terms": [
-        "holiday",
-        "new",
-        "instagram"
       ],
       "score": 9,
       "priority": "normal"
