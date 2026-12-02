@@ -110,6 +110,42 @@
       ],
       "score": 9,
       "priority": "normal"
+    },
+    {
+      "id": "t-c573c1ad29",
+      "city": "New York City",
+      "title": "2026 Christmas tree lighting held at Bryant Park Winter Village",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/2026-christmas-tree-lighting-held-at-bryant-park-winter-village/",
+          "published": "2026-12-02T04:32Z"
+        }
+      ],
+      "first_seen": "2026-12-02T05:05Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:christmas,tree lighting,fireworks"
+        ],
+        "novelty": [
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:tuesday",
+          "place:bryant park winter village"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "tree lighting",
+        "fireworks",
+        "2026"
+      ],
+      "score": 8,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
