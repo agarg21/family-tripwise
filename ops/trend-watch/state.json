@@ -41,16 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l2a67eea3df08": "2026-12-02T20:00Z",
-    "t56ec9b6576d3": "2026-12-02T20:00Z",
-    "l799c62a63e8c": "2026-12-02T20:00Z",
-    "tc448bfe6d9f8": "2026-12-02T20:00Z",
-    "l6b8132fcc242": "2026-12-02T20:00Z",
-    "t2f9ca3e7f3e0": "2026-12-02T20:00Z",
-    "le7049db01cec": "2026-12-02T20:00Z",
-    "ted86c2267c8a": "2026-12-02T20:00Z",
-    "l607a7b001154": "2026-12-02T20:00Z",
-    "t8932ce7939b3": "2026-12-02T20:00Z",
     "l9c6f8a5a8d56": "2026-12-02T23:00Z",
     "t732d83ec5606": "2026-12-02T23:00Z",
     "l0d96626c05c8": "2026-12-02T23:00Z",
@@ -542,9 +532,14 @@
     "l6954a8c31839": "2026-12-07T19:00Z",
     "ta084c262f45d": "2026-12-07T19:00Z",
     "ld8c664521a9c": "2026-12-07T19:00Z",
-    "td9276302d9b1": "2026-12-07T19:00Z"
+    "td9276302d9b1": "2026-12-07T19:00Z",
+    "l07611ecb955c": "2026-12-07T20:00Z",
+    "tddb2c3a96822": "2026-12-07T20:00Z",
+    "lcb8ee515a240": "2026-12-07T20:00Z",
+    "t634678d21280": "2026-12-07T20:00Z"
   },
   "recent": [
+    {"k":"cb8ee515a240","c":"Washington DC","o":"washingtoncitypaper.com","n":"Washington City Paper","u":"https://washingtoncitypaper.com/article/797498/from-go-go-santa-to-eliza-mclamb-city-papers-picks-for-this-week-in-d-c/","h":"From Go-Go Santa to Eliza McLamb, City Paper's Picks for This Week in D.C.","p":"2026-12-02T19:37Z","fs":"2026-12-02T20:05Z","t":"2026-12-02T19:37Z","s":4,"g":{"fit":["city:Washington DC","topic:santa,nutcracker,christmas"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"fe85e0e1c1ac","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/america-little-tahiti-4-hour-flight-nyc-no-passport-required/","h":"America's 'Little Tahiti' is a 4-hour flight from NYC with no passport required, hiding lush volcanic peaks, powder-whi…","p":"2026-12-02T18:50Z","fs":"2026-12-02T19:15Z","t":"2026-12-02T18:50Z","s":4,"g":{"fit":["city:New York City","topic:holiday,christmas"],"novelty":["published<24h"],"actionable":[]},"b":["instagram"]},
     {"k":"d8c664521a9c","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/community/ballet-san-antonio-nutcracker-christmas-tobin-center/273-6f9d4685-51cf-4d66-ae8a-bb8a88565af0","h":"Ballet San Antonio's 'The Nutcracker' returning to the Tobin Center for 41st season","p":"2026-12-02T18:31Z","fs":"2026-12-02T19:15Z","t":"2026-12-02T18:31Z","s":8,"g":{"fit":["city:San Antonio","topic:nutcracker"],"novelty":["returning","published<24h"],"actionable":["date:dec. 4","place:tobin center"]},"e":["tobin center","h e b performance hall"],"f":"t-09f8521b32","pr":"normal"},
     {"k":"d692f633151f","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/winter-garden-hallmark-christmas-town/74590968","h":"Winter Garden celebrates holidays as an official Hallmark Christmas Town","p":"2026-12-02T18:26Z","fs":"2026-12-02T19:15Z","t":"2026-12-02T18:26Z","s":4,"g":{"fit":["city:Orlando (local outlet)","topic:holidays,christmas"],"novelty":["published<24h"],"actionable":["place:garden"]},"e":["garden"]},

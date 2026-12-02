@@ -35,6 +35,41 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-da5d6f6cb3",
+      "city": "Orlando",
+      "title": "Hanukkah Events, Gatorland's Ho-Ho-Ho-Down, and More Festive Things To Do in Orlando this Weekend",
+      "links": [
+        {
+          "outlet": "Mommy Poppins",
+          "url": "https://mommypoppins.com/things-to-do-in-orlando-this-weekend-kids-families",
+          "published": "2026-12-02T00:00Z"
+        }
+      ],
+      "first_seen": "2026-12-02T20:05Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "family:family friendly",
+          "topic:hanukkah,holiday"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:this weekend"
+        ]
+      },
+      "matched_terms": [
+        "family friendly",
+        "kids",
+        "hanukkah",
+        "holiday"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
