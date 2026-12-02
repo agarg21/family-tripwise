@@ -1,4 +1,146 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": []
+  "flags": [
+    {
+      "source_id": "royal-caribbean-promotion-terms",
+      "operator": "Royal Caribbean",
+      "url": "https://www.royalcaribbean.com/terms-and-conditions/promotions?country=USA",
+      "check_id": "royal-caribbean-kids-sail-free",
+      "kind": "changed",
+      "detected_at": "2026-12-02T17:34:00.847Z",
+      "previous_headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
+      "headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
+      "added": [
+        "BOGO60, Free 3rd & 4 th , and Last Chance",
+        "BOGO60, and Free 3rd & 4th,",
+        "BOGO60, Free 3rd & 4th, and Last Chance",
+        "Bonus Offer! Last Chance",
+        "Bonus Offer! Last-Chance Savings"
+      ],
+      "removed": [
+        "provides an OBC per stateroom varying by stateroom category booked and sailing length as follows: 5 nights or less, $25 OBC for Inside and Ocean View, $50 OBC …",
+        "OBC has no cash value, is applicable to cruise only, non-transferable, not redeemable for cash, and will expire if not used by 10:00PM on the final night."
+      ],
+      "added_count": 5,
+      "removed_count": 8
+    },
+    {
+      "source_id": "club-med-deals",
+      "operator": "Club Med",
+      "url": "https://www.clubmed.us/o/best-all-inclusive-vacation-deals",
+      "check_id": "club-med-all-inclusive-kids-under-4",
+      "kind": "changed",
+      "detected_at": "2026-12-02T17:34:03.906Z",
+      "previous_headline": "All-Inclusive Vacations",
+      "headline": "All-Inclusive Vacations",
+      "added": [
+        "Ends in: 1 days, 7 hours, 36 minutes and 52 seconds",
+        "Book by January 4, 2027 | Travel by July 2, 2027"
+      ],
+      "removed": [
+        "Ends in: 2 days, 5 hours, 14 minutes and 4 seconds",
+        "Book by January 4 , 2027 | Travel by July 2, 2027"
+      ],
+      "added_count": 2,
+      "removed_count": 2
+    },
+    {
+      "source_id": "seaworld-orlando-tickets",
+      "operator": "SeaWorld Orlando",
+      "url": "https://seaworld.com/orlando/tickets/",
+      "check_id": null,
+      "kind": "changed",
+      "detected_at": "2026-12-02T17:34:05.068Z",
+      "previous_headline": "SeaWorld Orlando Tickets & Admission",
+      "headline": "SeaWorld Orlando Tickets & Admission",
+      "added": [
+        "Holiday Sale! Save Up to 55%",
+        "for as little as $30/day.",
+        "Save Up to 55%",
+        "$104.00 total",
+        "$118.00/day",
+        "$164.00 total",
+        "$167.99/day"
+      ],
+      "removed": [],
+      "added_count": 7,
+      "removed_count": 0
+    },
+    {
+      "source_id": "ncl-promotion-terms",
+      "operator": "Norwegian Cruise Line",
+      "url": "https://www.ncl.com/cruise-deals/promotion-terms",
+      "check_id": "norwegian-free-2nd-guest-3rd-4th-free",
+      "kind": "changed",
+      "detected_at": "2026-12-02T17:34:07.829Z",
+      "previous_headline": "Terms & Conditions",
+      "headline": "Terms & Conditions",
+      "added": [
+        "Up to $750 USD Onboard Credit Per Stateroom"
+      ],
+      "removed": [
+        "Free Pre-Paid Gratuities for Select Sailings and Staterooms"
+      ],
+      "added_count": 1,
+      "removed_count": 1
+    },
+    {
+      "source_id": "legoland-california-hotel-package",
+      "operator": "LEGOLAND California",
+      "url": "https://www.legoland.com/california/places-to-stay/vacation-packages/hotel-plus-ticket-package/",
+      "check_id": "legoland-california-hotel-kids-tickets-39",
+      "kind": "changed",
+      "detected_at": "2026-12-02T17:34:09.157Z",
+      "previous_headline": "Hotel + Ticket Package",
+      "headline": "Hotel + Ticket Package",
+      "added": [
+        "Cyber Week Sale:",
+        "Save up to 40% on Tickets, Passes & Hotel!"
+      ],
+      "removed": [],
+      "added_count": 2,
+      "removed_count": 0
+    },
+    {
+      "source_id": "atlantis-fall-into-paradise",
+      "operator": "Atlantis Paradise Island",
+      "url": "https://www.atlantisbahamas.com/fall-into-paradise-offer",
+      "check_id": "atlantis-bahamas-fall-into-paradise",
+      "kind": "changed",
+      "detected_at": "2026-12-02T17:34:13.563Z",
+      "previous_headline": "Atlantis Bahamas Special Offers",
+      "headline": "Atlantis Bahamas Special Offers",
+      "added": [
+        "Exclusive Cyber Week Sale: Up to 30% Off + Up to $500 Resort Credit & More",
+        "Cyber Week Sale"
+      ],
+      "removed": [
+        "Exclusive Travel Tuesday Sale: Up to 30% Off + Up to $500 Resort Credit & More",
+        "Travel Tuesday Sale"
+      ],
+      "added_count": 2,
+      "removed_count": 2
+    },
+    {
+      "source_id": "atlantis-cyber-sale",
+      "operator": "Atlantis Paradise Island",
+      "url": "https://www.atlantisbahamas.com/offers/cyber-sale",
+      "check_id": "atlantis-bahamas-cyber-sale-2026",
+      "kind": "changed",
+      "detected_at": "2026-12-02T17:34:15.925Z",
+      "previous_headline": "Cyber Monday Sale | Atlantis Bahamas",
+      "headline": "Cyber Week Sale | Atlantis Bahamas",
+      "added": [
+        "Exclusive Cyber Week Sale: Up to 30% Off + Up to $500 Resort Credit & More",
+        "Book now through December 8 for stays from December 1–27, 2026, and from January 3 through November 15, 2027."
+      ],
+      "removed": [
+        "Exclusive Travel Tuesday Sale: Up to 30% Off + Up to $500 Resort Credit & More",
+        "Book now through November 29 for stays from December 1–27, 2026, and from January 3 through November 15, 2027.",
+        "SPEND $500 ON GIFT CARDS & RECEIVE A BONUS $100 GIFT CARD"
+      ],
+      "added_count": 2,
+      "removed_count": 3
+    }
+  ]
 }
