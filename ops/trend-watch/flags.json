@@ -79,46 +79,6 @@
       "priority": "normal"
     },
     {
-      "id": "t-a536404558",
-      "city": "New York City",
-      "title": "The American Museum of Natural History's 13-foot Origami Holiday Tree is back: see over 1,000 hand-folded 'animal athletes' in the Hall of Gems and Minerals",
-      "links": [
-        {
-          "outlet": "Secret NYC",
-          "url": "https://secretnyc.co/the-american-museum-of-natural-historys-13-foot-origami-holiday-tree/",
-          "published": "2026-12-01T16:34Z"
-        }
-      ],
-      "first_seen": "2026-12-01T17:05Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "topic:museum,holiday,christmas"
-        ],
-        "novelty": [
-          "is back",
-          "first",
-          "published<24h"
-        ],
-        "momentum": [
-          "buzz:instagram"
-        ],
-        "actionable": [
-          "place:american museum"
-        ]
-      },
-      "matched_terms": [
-        "museum",
-        "holiday",
-        "christmas",
-        "is back",
-        "first",
-        "instagram"
-      ],
-      "score": 9,
-      "priority": "normal"
-    },
-    {
       "id": "t-093b6d051c",
       "city": "Orlando",
       "title": "IAAPA Expo returned to OCCC, with some surprising and hopeful trends",
