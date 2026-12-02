@@ -6353,6 +6353,65 @@
           "table_when": "Nov 25 to Jan 3, closed Tuesdays"
         },
         {
+          "id": "west-lawn-tree-lighting",
+          "name": "Holiday Tree Lighting at West Lawn Park",
+          "place": "West Lawn Park, 4233 W. 65th St., Southwest Side",
+          "dates": "Friday, Dec 4, 2026, 6 to 8 p.m.",
+          "table_when": "Fri Dec 4, 6 to 8 p.m.",
+          "answer_when": "Fri Dec 4, Southwest Side",
+          "start_on": "2026-12-04",
+          "end_on": "2026-12-04",
+          "free": true,
+          "cost_note": "Free: the Park District lists the event fee as zero.",
+          "kids": [
+            "Games, hot chocolate and crafts, per the Park District",
+            "Pictures with Santa",
+            "The Park District lists it as a kids (\"Youth\") event; no age limit posted"
+          ],
+          "extra": "Travel and food.",
+          "watch": "The Park District page doesn't say whether you need to register, and lists no parking, stroller or indoor/outdoor notes. A neighborhood park event, not a big show.",
+          "observed_on": "2026-12-02",
+          "sources": [
+            {
+              "label": "Chicago Park District: Holiday Tree Lighting at West Lawn (read Dec 2)",
+              "url": "https://www.chicagoparkdistrict.com/events/holiday-tree-lighting-west-lawn"
+            },
+            {
+              "label": "Greater Southwest News-Herald, Nov 30 (third party; lead only)",
+              "url": "https://southwestregionalpublishing.com/2026/11/30/tree-lighting-christmas-market-santa-skate-fill-archer-corridor-weekend/"
+            }
+          ]
+        },
+        {
+          "id": "ssa39-christmas-market",
+          "name": "Christmas Market on Archer Avenue",
+          "place": "4808 S. Archer Ave., Brighton Park, Southwest Side",
+          "dates": "Fri Dec 4 to Sun Dec 6, 2026, noon to 9 p.m. daily.",
+          "table_when": "Dec 4 to 6, noon to 9",
+          "answer_when": "Dec 4 to 6, Brighton Park",
+          "start_on": "2026-12-04",
+          "end_on": "2026-12-06",
+          "free": true,
+          "cost_note": "Free admission, per SSA 39 (the Archer Avenue business district). Food, drinks and Santa photos may cost extra; no prices posted.",
+          "kids": [
+            "Kids activities and pictures with Santa, per SSA 39, the local business district",
+            "Live entertainment and food vendors"
+          ],
+          "extra": "Food and drinks; SSA 39 posts no prices, including for Santa photos.",
+          "watch": "SSA 39 lists an open-air bar; it doesn't say how much is outdoors, so dress for the cold. It lists no parking, stroller or photo-price details. A Nov 30 local news story lists 10 p.m. closing; SSA 39 says 9.",
+          "observed_on": "2026-12-02",
+          "sources": [
+            {
+              "label": "SSA 39 home page, market flyer and posts (read Dec 2)",
+              "url": "https://www.ssa39.org/"
+            },
+            {
+              "label": "Greater Southwest News-Herald, Nov 30 (third party; lead only)",
+              "url": "https://southwestregionalpublishing.com/2026/11/30/tree-lighting-christmas-market-santa-skate-fill-archer-corridor-weekend/"
+            }
+          ]
+        },
+        {
           "id": "ccm-winter-weeks",
           "name": "Winter Weeks of Play at Chicago Children's Museum",
           "place": "Navy Pier, 700 E. Grand Ave, Streeterville",
@@ -6369,11 +6428,11 @@
           "cost_basis": "$21 a person with proof of Illinois residency, $25 otherwise, age 1 and up",
           "kids": [
             "Winter Celebration Dance Party: 11:15 a.m. on Dec 31, 1:15 p.m. on Jan 1",
-              "Under 1 free; strollers allowed, with stroller parking by many exhibits"
+            "Under 1 free; strollers allowed, with stroller parking by many exhibits"
           ],
           "cost_note": "Everyone age 1 and up pays admission, adults included; under 1 free. The museum lists no fees on its ticket page.",
           "cost_priced": "$21 a person with proof of Illinois residency, $25 a person otherwise.",
-              "extra_label": "Costs extra",
+          "extra_label": "Costs extra",
           "extra": "None listed. Free workshop passes go out at each workshop 1 hour before it starts; space is limited.",
           "watch": "Tickets are for entry periods, and the museum encourages buying ahead. Re-entry may be limited on busy days.",
           "observed_on": "2026-12-02",
@@ -6416,6 +6475,19 @@
         }
       ],
       "news": [
+        {
+          "until": "2026-12-04",
+          "name": "Free Southwest Side weekend",
+          "text": "Fri Dec 4: free tree lighting with Santa, crafts and cocoa at West Lawn Park, 6 to 8 p.m. Dec 4 to 6: free-entry Christmas market on Archer Ave, noon to 9 (checked Dec 2).",
+          "href": "#west-lawn-tree-lighting"
+        },
+        {
+          "from": "2026-12-05",
+          "until": "2026-12-06",
+          "name": "Free Christmas market",
+          "text": "free entry, kids activities and Santa pictures on Archer Ave in Brighton Park, noon to 9 through Sun Dec 6 (checked Dec 2).",
+          "href": "#ssa39-christmas-market"
+        },
         {
           "until": "2026-12-09",
           "name": "New Year's Eve for little kids",
@@ -6485,7 +6557,8 @@
       "hero_position": "50% 52%",
       "hero_narrow": true,
       "answer_note": "estimate for the {n} priced outings; some are starting prices, so you may pay more. Skate rental and Museum of Science and Industry admission aren't included.",
-      "table_note": "Estimates, not quotes; we don't know whether tax or fees are added."
+      "table_note": "Estimates, not quotes; we don't know whether tax or fees are added.",
+      "answer_free_limit": 4
     },
     "boston": {
       "place": "Boston",

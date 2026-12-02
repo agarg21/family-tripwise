@@ -2,41 +2,6 @@
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
   "flags": [
     {
-      "id": "t-e6e9a5e67e",
-      "city": "Chicago",
-      "title": "A free tree lighting and a Christmas market are coming to Chicago's southwest side this weekend",
-      "links": [
-        {
-          "outlet": "Secret Chicago",
-          "url": "https://secretchicago.com/free-tree-lighting-christmas-market-archer-avenue-corridor-december-2026/",
-          "published": "2026-12-02T17:22Z"
-        }
-      ],
-      "first_seen": "2026-12-02T19:15Z",
-      "signals": {
-        "fit": [
-          "city:Chicago",
-          "topic:tree lighting,christmas market"
-        ],
-        "novelty": [
-          "first",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:this weekend",
-          "price:free"
-        ]
-      },
-      "matched_terms": [
-        "tree lighting",
-        "christmas market",
-        "first"
-      ],
-      "score": 8,
-      "priority": "normal"
-    },
-    {
       "id": "t-da5d6f6cb3",
       "city": "Orlando",
       "title": "Hanukkah Events, Gatorland's Ho-Ho-Ho-Down, and More Festive Things To Do in Orlando this Weekend",
