@@ -38,6 +38,80 @@
       ],
       "score": 10,
       "priority": "normal"
+    },
+    {
+      "id": "t-241d9deed9",
+      "city": "New York City",
+      "title": "Rockefeller Center Christmas tree to be lit tonight",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/rockefeller-center-christmas-tree-lighting-2026/",
+          "published": "2026-12-02T18:22Z"
+        },
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/all-eyes-on-rockefeller-center/",
+          "published": "2026-12-02T22:45Z"
+        }
+      ],
+      "first_seen": "2026-12-02T19:15Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:christmas,holiday"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:tonight",
+          "place:rockefeller center"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "tree lighting",
+        "new"
+      ],
+      "score": 8,
+      "priority": "normal"
+    },
+    {
+      "id": "t-a49fc929a5",
+      "city": "Orlando",
+      "title": "Groundbreaking for new $140M aquarium on the Space Coast",
+      "links": [
+        {
+          "outlet": "WESH 2 (local news)",
+          "url": "https://www.wesh.com/article/space-coast-bowen-aquarium-groundbreaking/74593121",
+          "published": "2026-12-02T22:44Z"
+        }
+      ],
+      "first_seen": "2026-12-02T23:05Z",
+      "signals": {
+        "fit": [
+          "city:Orlando (local outlet)",
+          "topic:aquarium"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:bowen aquarium",
+          "price:$1"
+        ]
+      },
+      "matched_terms": [
+        "aquarium",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
