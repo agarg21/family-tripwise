@@ -143,7 +143,7 @@ test("NYC: published prices, what's free, and passed sessions leave", () => {
   assert.match(dec15, /≈ \$90 to \$122/);
   assert.doesNotMatch(dec15, /\$4 a ride|parking \$22/);
   assert.match(dec15, /Holiday Train \(tickets for ages 3 and up\) and parking; check live/);
-  const stale = holidayCityPage("new-york-city", data, "2026-12-31").match(/<main[\s\S]*<\/main>/)[0]; // after the newest NYC price reads (Nov 30: Lightscape, Bryant Park rink) go stale
+  const stale = holidayCityPage("new-york-city", data, "2027-01-01").match(/<main[\s\S]*<\/main>/)[0]; // after the newest NYC price reads (Dec 1: AMNH tree; Nov 30: Lightscape, Bryant Park rink) go stale
   assert.doesNotMatch(stale, /\$\d/);
   assert.match(stale, /Free with your own skates/);
   assert.equal(openEvents(nyc, "2027-03-01").length, 0);
@@ -419,17 +419,19 @@ test("San Antonio Magik Theatre Grinch (read Nov 19): $92 to $110 for 4 plus fee
   assert.ok(!holidayCityPage("san-antonio", undefined, "2026-12-25").includes('id="magik-grinch"'));
 });
 
-test("NYC Origami Holiday Tree at AMNH (read Nov 19): ≈ $118 for 4 outside NY State, residents line, quiet-day tip drops after Nov 24, card after Dec 20 window", () => {
+test("NYC Origami Holiday Tree at AMNH (re-read Dec 1): ≈ $118 for 4 outside NY State, residents line, quiet-day tip drops after Nov 24, card stays to the museum's Jan 20 listing", () => {
   const page = holidayCityPage("new-york-city", undefined, "2026-11-19");
   const card = page.match(/id="amnh-origami-tree"[\s\S]*?<\/article>/)[0];
   assert.match(card, /≈ \$118/);
   assert.match(card, /2 × \$37 \+ 2 × \$22/);
-  assert.match(card, /no closing date posted/);
+  assert.match(card, /exhibitions list shows it to January 20 \(it prints &quot;2026&quot;, read as 2027\)/);
+  assert.doesNotMatch(card, /unless noted/);
   assert.match(page, /NY residents ≈ \$78/);
   assert.match(page, /Cold or wet day:<\/strong>[^\n]*#amnh-origami-tree/);
   assert.ok(!page.includes("Origami Holiday Tree, American Museum of Natural History: opens Nov 23"));
   assert.ok(!holidayCityPage("new-york-city", undefined, "2026-11-25").includes("Best ticket availability: Mon Nov 23"));
-  assert.ok(!holidayCityPage("new-york-city", undefined, "2026-12-21").includes('id="amnh-origami-tree"'));
+  assert.ok(holidayCityPage("new-york-city", undefined, "2026-12-21").includes('id="amnh-origami-tree"'));
+  assert.ok(!holidayCityPage("new-york-city", undefined, "2027-01-21").includes('id="amnh-origami-tree"'));
 });
 
 test("DC National Menorah lighting (read Nov 19): free ticket needed, Sun Dec 6 3:30 p.m., drops after Dec 6", () => {
@@ -579,9 +581,8 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   const eveOnly = section("2026-12-24").match(/Christmas Eve[^\n]*/)[0];
   assert.doesNotMatch(eveOnly, /\.\.<\/li>/);
   assert.doesNotMatch(dec1, /#holiday-nostalgia-train|#prospect-park-nye-fireworks|#macys-santaland|\$\d/);
-  // AMNH's listing ends Dec 20 (unconfirmed): it leaves the section with its card.
+  // AMNH's listing end (Jan 20, year misprinted) stays unconfirmed: the tree is never listed as "no Christmas hours posted".
   assert.match(dec1, /#amnh-origami-tree/);
-  assert.doesNotMatch(section("2026-12-21"), /#amnh-origami-tree/);
   const dec25 = section("2026-12-25");
   assert.match(dec25, /Open Fri Dec 25/);
   assert.match(dec25, /Open on Christmas Day 2026\?/);
