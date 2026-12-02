@@ -1,0 +1,10 @@
+{
+  "action": "G16",
+  "purpose": "Holiday calendar row 11 (winter break deals): price the 'without the deal' side of LEGOLAND California's Ultimate Holiday Sleepover package (stays now to Jan 2, 2027) for a family of 4 over the Christmas-week weekend, as 1-night + 2-night pairs with the same check-in (2 adults + kids 5 and 8).",
+  "hotel_searches": [
+    { "label": "legoland-hotel-dec26-1n", "keyword": "LEGOLAND Hotel Carlsbad California", "location_code": 2840, "check_in": "2026-12-26", "check_out": "2026-12-27", "adults": 2, "children": [5, 8], "match": "LEGOLAND Hotel" },
+    { "label": "legoland-hotel-dec26-2n", "keyword": "LEGOLAND Hotel Carlsbad California", "location_code": 2840, "check_in": "2026-12-26", "check_out": "2026-12-28", "adults": 2, "children": [5, 8], "match": "LEGOLAND Hotel" },
+    { "label": "legoland-castle-dec26-1n", "keyword": "LEGOLAND Castle Hotel Carlsbad California", "location_code": 2840, "check_in": "2026-12-26", "check_out": "2026-12-27", "adults": 2, "children": [5, 8], "match": "LEGOLAND Castle" },
+    { "label": "legoland-castle-dec26-2n", "keyword": "LEGOLAND Castle Hotel Carlsbad California", "location_code": 2840, "check_in": "2026-12-26", "check_out": "2026-12-28", "adults": 2, "children": [5, 8], "match": "LEGOLAND Castle" }
+  ]
+}
