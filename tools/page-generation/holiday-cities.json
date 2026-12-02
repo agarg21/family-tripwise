@@ -3244,7 +3244,7 @@
         {
           "until": "2026-12-08",
           "name": "Origami tree",
-          "text": "the Natural History Museum's 13-foot origami tree is on its exhibitions list to January 20 (printed \"2026\"), included with any admission ($118 for 4 from outside NY State; NY residents pay what you wish), per the museum (Dec 1).",
+          "text": "the Natural History Museum's tree is on view to Jan 20, included with any ticket: ≈ $118 for 2 adults + 2 kids 3 to 12 from outside NY State; NY residents with ID pay what you wish, per the museum (Dec 1).",
           "href": "#amnh-origami-tree"
         },
         {
@@ -4340,8 +4340,8 @@
           "id": "amnh-origami-tree",
           "name": "Origami Holiday Tree at the Natural History Museum",
           "place": "American Museum of Natural History, Upper West Side (Central Park West at 79th St)",
-          "dates": "On view since Mon Nov 23, 2026. The museum's exhibitions list shows it to January 20 (it prints \"2026\", read as 2027). Museum open daily 10 a.m. to 5:30 p.m., with longer hours on some holiday days; closed Thanksgiving (Nov 26) and Christmas (Dec 25).",
-          "table_when": "To Jan 20, per the museum's list",
+          "dates": "On view since Mon Nov 23, 2026. On view to January 20, per the museum's exhibitions list. Museum open daily 10 a.m. to 5:30 p.m., with longer hours on some holiday days; closed Thanksgiving (Nov 26) and Christmas (Dec 25).",
+          "table_when": "To Jan 20 (museum list)",
           "answer_when": "to Jan 20",
           "start_on": "2026-11-23",
           "end_on": "2027-01-20",
@@ -4363,7 +4363,7 @@
           ],
           "extra_label": "Costs extra",
           "extra": "The butterfly vivarium, other ticketed exhibitions and the planetarium show are not in general admission.",
-          "watch": "Pay what you wish is only for New York State residents with ID. The museum's tree page is still 2024's, so this year's theme and spot aren't posted there; ask at the desk. The end date's year is misprinted on the museum list: check before a January visit. Fold strollers to carry them up the Central Park West steps.",
+          "watch": "Pay what you wish is only for New York State residents with ID. The museum's tree page is still 2024's, so this year's theme and spot aren't posted there; ask at the desk. The museum's list prints the end as \"January 20, 2026\", likely meaning 2027: check before a January visit. Fold strollers to carry them up the Central Park West steps.",
           "observed_on": "2026-12-01",
           "sources": [
             {
