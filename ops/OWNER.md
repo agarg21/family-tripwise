@@ -52,4 +52,5 @@ Approved.
 
 ## Open
 - O52 Open (owner): #9 go/no-go, #18 questions.
-- O55 (12-01): OWNER limit 6 KB -> 8 KB (Muse 12-01 #1)? Rec: yes.
+- O55: OWNER limit 8 KB? Rec: yes.
+- O56: release unpriced deal fixes at persona<4 (no price; HOLDS Atlantis)? Rec: yes.
