@@ -41,40 +41,6 @@
       "priority": "normal"
     },
     {
-      "id": "t-37a9b76a90",
-      "city": "Chicago",
-      "title": "10 free things to do in Chicago this December 2026",
-      "links": [
-        {
-          "outlet": "Choose Chicago (articles)",
-          "url": "https://www.choosechicago.com/blog/free-cheap/10-free-things-to-do-in-chicago/",
-          "published": "2026-12-01T14:00Z"
-        }
-      ],
-      "first_seen": "2026-12-01T18:05Z",
-      "signals": {
-        "fit": [
-          "city:Chicago",
-          "topic:holiday,ice skating"
-        ],
-        "novelty": [
-          "2026",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "price:free"
-        ]
-      },
-      "matched_terms": [
-        "holiday",
-        "ice skating",
-        "2026"
-      ],
-      "score": 7,
-      "priority": "normal"
-    },
-    {
       "id": "t-80cd88fa66",
       "city": "Orlando",
       "title": "Orlando International Airport announces holiday entertainment schedule through Dec. 28",
@@ -104,42 +70,6 @@
         "holiday",
         "santa",
         "announces"
-      ],
-      "score": 7,
-      "priority": "normal"
-    },
-    {
-      "id": "t-607a302172",
-      "city": "Orlando",
-      "title": "New Orlando drive-in movie theater opens Dec. 11",
-      "links": [
-        {
-          "outlet": "WFTV 9 (local news)",
-          "url": "https://www.wftv.com/news/local/new-orlando-drive-in-movie-theater-opens-dec-11/3Z35G5GMQFG7FD4X5X3UTN2J2A/",
-          "published": "2026-12-01T20:06Z"
-        }
-      ],
-      "first_seen": "2026-12-01T20:59Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "topic:christmas,holiday"
-        ],
-        "novelty": [
-          "new",
-          "opens",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:dec. 11"
-        ]
-      },
-      "matched_terms": [
-        "christmas",
-        "holiday",
-        "new",
-        "opens"
       ],
       "score": 7,
       "priority": "normal"
@@ -179,74 +109,6 @@
         "returning"
       ],
       "score": 9,
-      "priority": "normal"
-    },
-    {
-      "id": "t-248863cdbc",
-      "city": "Chicago",
-      "title": "Lakeview East Chamber of Commerce Announces Return of \"Wrigleyville Wonderland,\" Chicago's Largest Holiday Pop-Up District",
-      "links": [
-        {
-          "outlet": "Choose Chicago (events)",
-          "url": "https://www.choosechicago.com/event/lakeview-east-chamber-of-commerce-announces-return-of-wrigleyville-wonderland-chicagos-largest-holiday-pop-up-district/2026-12-01/",
-          "published": "2026-12-01T17:00Z"
-        }
-      ],
-      "first_seen": "2026-12-02T00:05Z",
-      "signals": {
-        "fit": [
-          "city:Chicago",
-          "topic:holiday,pop up"
-        ],
-        "novelty": [
-          "announces",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "place:wrigleyville wonderland"
-        ]
-      },
-      "matched_terms": [
-        "holiday",
-        "pop up",
-        "announces"
-      ],
-      "score": 7,
-      "priority": "normal"
-    },
-    {
-      "id": "t-534403ffed",
-      "city": "Chicago",
-      "title": "Christmas came early for Chicago: $69K from first night of winter parking ban",
-      "links": [
-        {
-          "outlet": "WGN-TV (Chicago news)",
-          "url": "https://wgntv.com/news/wgn-investigates/chicago-makes-69k-on-first-night-of-winter-parking-ban/",
-          "published": "2026-12-02T03:31Z"
-        }
-      ],
-      "first_seen": "2026-12-02T04:04Z",
-      "signals": {
-        "fit": [
-          "city:Chicago",
-          "topic:christmas"
-        ],
-        "novelty": [
-          "first",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:tuesday",
-          "price:$6"
-        ]
-      },
-      "matched_terms": [
-        "christmas",
-        "first"
-      ],
-      "score": 8,
       "priority": "normal"
     }
   ],

@@ -4929,6 +4929,14 @@
             "id": "bass-pro-santa",
             "short": "Bass Pro Santa (Bolingbrook)",
             "dec24": "last day, hours not listed"
+          },
+          {
+            "id": "morton-illumination",
+            "short": "Morton Arboretum grounds (Lisle)",
+            "read": "2026-12-02",
+            "dec25": "open",
+            "dec25_note": "free by day; members only before 9 a.m., closing time not posted; buildings and Children's Garden closed; Illumination not confirmed",
+            "dec24": "closes 3 p.m. (last entry 2 p.m.); not a listed free day; Illumination not confirmed"
           }
         ]
       },
@@ -5347,9 +5355,13 @@
           "extra_stale": "Train ride and premium parking cost extra; check live.",
           "cost_note": "Prices vary by day and time, and buying ahead costs less.",
           "cost_priced": "Adults start at $22. Cheaper tickets on select nights for EBT, LINK and WIC cardholders: $10 adult, $5 child.",
-          "watch": "You can't reach the trail until your ticket's entry time.",
+          "watch": "You can't reach the trail until your ticket's entry time. Christmas Day: the arboretum's hours page says its grounds are open and free to the public by day (members only 7-9 a.m.; buildings and Children's Garden closed); it doesn't say whether Illumination runs Dec 24 or 25.",
           "observed_on": "2026-11-04",
           "sources": [
+            {
+              "label": "Hours, incl. Dec 24-25 (read Dec 2)",
+              "url": "https://mortonarb.org/visit-the-arboretum/hours/"
+            },
             {
               "label": "Illumination",
               "url": "https://mortonarb.org/explore/activities/exhibitions/illumination/"

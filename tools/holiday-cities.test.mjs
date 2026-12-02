@@ -624,11 +624,13 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   // Closed on Dec 24 gets its own line, outside the Eve list (persona P2); the unknown list covers both days.
   assert.match(chiSection, /Closed Thu Dec 24:<\/strong> <a href="#zoolights">ZooLights \(Lincoln Park Zoo\)<\/a>; <a href="#holiday-magic">Holiday Magic \(Brookfield Zoo\)<\/a> \(not on its event dates\)\.<\/li>/);
   assert.doesNotMatch(chiSection.split("Closed Thu")[0], /#zoolights|#holiday-magic/);
-  assert.match(chiSection, /Christmas Eve and Day hours not posted: 5 outings/);
+  assert.match(chiSection, /Christmas Eve and Day hours not posted: 4 outings/);
+  // Morton Arboretum grounds: free by day Dec 25 (hours page read Dec 2); Illumination itself not confirmed, so it leaves the unknown list.
+  assert.match(chiSection, /Open Fri Dec 25:<\/strong> <a href="#morton-illumination">Morton Arboretum grounds \(Lisle\)<\/a> \(free by day;[^)]*Illumination not confirmed\)\./);
   assert.doesNotMatch(holidayCityPage("chicago", data, "2026-12-25"), /Closed Thu Dec 24|Christmas Eve and Day hours/);
-  assert.match(chiSection, /as we read them, Nov 9 to Nov 30;/);
+  assert.match(chiSection, /as we read them, Nov 9 to Dec 2;/);
   assert.doesNotMatch(chiSection, /#cta-holiday-train|#metra-holiday-train|#navy-pier-nye-fireworks|\$\d/);
-  assert.match(chiSection.match(/<details[\s\S]*?<\/details>/)[0], /hours not posted: 5 outings[\s\S]*#garfield-winter-show/);
+  assert.match(chiSection.match(/<details[\s\S]*?<\/details>/)[0], /hours not posted: 4 outings[\s\S]*#garfield-winter-show/);
   // Las Vegas: Ethel M and Magical Forest closed Dec 25 (Magical Forest: not on its date list); two Santa last days on the Eve.
   assert.deepEqual(validateChristmasDays(data.cities["las-vegas"]), []);
   const lvSection = holidayCityPage("las-vegas", data, "2026-12-01").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
