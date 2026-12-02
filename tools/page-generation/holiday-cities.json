@@ -5738,6 +5738,30 @@
           "sensory": true
         }
       ],
+      "christmas_days": {
+        "until": "2026-12-25",
+        "eve_unknown": true,
+        "unknown_inline": true,
+        "say_none_open": true,
+        "unknown_short": {
+          "nutcracker": "Boston Ballet’s Nutcracker (runs to Dec 31; its schedule is posted as an image)"
+        },
+        "items": [
+          {
+            "id": "holiday-pops-kids",
+            "short": "Pops Kids’ Matinee",
+            "dec24": "11 a.m., the last Kids’ Matinee of the season"
+          },
+          {
+            "id": "zoolights",
+            "short": "Stone Zoo ZooLights",
+            "read": "2026-12-01",
+            "dec24": "usual hours 4 to 9:30 p.m., no Eve change listed (zoo’s page gives no year)",
+            "dec25": "closed",
+            "dec25_note": "zoo’s page gives no year"
+          }
+        ]
+      },
       "also": {
         "items": []
       },

@@ -167,6 +167,8 @@ export function validateChristmasDays(city) {
   const errors = [];
   if (!ISO.test(block.until ?? "") || block.until.slice(5) !== "12-25") errors.push("christmas_days: until must be an ISO Dec 25");
   for (const id of block.skip ?? []) if (!city.events.some((ev) => ev.id === id)) errors.push(`christmas_days: unknown skip ${id}`);
+  if (block.say_none_open !== undefined && typeof block.say_none_open !== "boolean") errors.push("christmas_days: say_none_open is true or false");
+  if (block.say_none_open && (block.items ?? []).some((it) => it.dec25 === "open")) errors.push("christmas_days: say_none_open with an outing open Dec 25");
   if (block.unknown_inline !== undefined && typeof block.unknown_inline !== "boolean") errors.push("christmas_days: unknown_inline is true or false");
   for (const id of Object.keys(block.unknown_short ?? {})) if (!city.events.some((ev) => ev.id === id)) errors.push(`christmas_days: unknown unknown_short ${id}`);
   for (const it of block.items ?? []) {
@@ -222,6 +224,8 @@ function christmasDaysSection(city, events, today, link) {
   // The collapsed list uses unknown_short too (San Antonio 12-02: "Christmas Celebration" alone doesn't say SeaWorld).
   const unknownLink = (ev) => (block.unknown_short?.[ev.id] ? `<a href="#${e(ev.id)}">${e(block.unknown_short[ev.id])}</a>` : link(ev));
   const inline = Boolean(block.unknown_inline) && !openDay.length && running.length > 0;
+  // say_none_open (persona P2, Boston 12-02): opt-in plain Christmas Day answer when no outing is confirmed open on Dec 25.
+  const noneOpen = Boolean(block.say_none_open) && !openDay.length;
   const reads = items.map((it) => it.read ?? open.get(it.id).observed_on).sort();
   const readSpan = reads[0] === reads.at(-1) ? short(reads[0]) : `${short(reads[0])} to ${short(reads.at(-1))}`;
   const day = (iso) => `${weekday(iso)} ${short(iso)}`;
@@ -231,7 +235,8 @@ function christmasDaysSection(city, events, today, link) {
           ${eveItems.length > 3 ? `<li><strong>Christmas Eve, ${e(day(eve))}:</strong><ul>${eveItems.map((it) => `<li>${shortLink(it)}: ${e(it.dec24)}</li>`).join("")}</ul></li>` : eveItems.length ? `<li><strong>Christmas Eve, ${e(day(eve))}:</strong> ${end(eveItems.map((it) => `${shortLink(it)}: ${e(it.dec24)}`).join("; "))}.</li>` : ""}${eveClosed.length ? `
           <li><strong>Closed ${e(day(eve))}:</strong> ${eveClosed.map(namedEve).join("; ")}.</li>` : ""}
           ${openDay.length > 1 ? `<li><strong>Open ${e(day(xmas))}:</strong><ul>${openDay.map((it) => `<li>${shortLink(it)}${it.dec25_note ? `: ${e(it.dec25_note)}` : ""}</li>`).join("")}</ul></li>` : openDay.length ? `<li><strong>Open ${e(day(xmas))}:</strong> ${openDay.map(named).join("; ")}.</li>` : ""}
-          ${closedDay.length ? `<li><strong>Closed ${e(day(xmas))}:</strong> ${closedDay.map(named).join("; ")}.</li>` : ""}${inline ? `
+          ${noneOpen ? `<li><strong>Christmas Day, ${e(day(xmas))}:</strong> nothing on this page is confirmed open.</li>
+          ` : ""}${closedDay.length ? `<li><strong>Closed ${e(day(xmas))}:</strong> ${closedDay.map(named).join("; ")}.</li>` : ""}${inline ? `
           <li><strong>Might be open ${eveToo ? `${e(day(eve))} and ` : ""}${e(day(xmas))}, check first:</strong> ${running.map((ev) => `<a href="#${e(ev.id)}">${e(block.unknown_short?.[ev.id] ?? ev.name)}</a>`).join("; ")} (no Christmas ${eveToo ? "Eve or Day " : ""}hours posted).</li>` : ""}
         </ul>${running.length && !inline ? `
         <details class="holiday-news-more"><summary>${unknownLabel} hours not posted${unknownTail}: ${running.length === 1 ? "1 outing" : `${running.length} outings`} in season then</summary><p class="holiday-note">Some run on select dates only. Their cards show dates and regular hours where posted; check before you go.</p><ul class="holiday-picks">${running.map((ev) => `<li>${unknownLink(ev)}</li>`).join("")}</ul></details>` : ""}
