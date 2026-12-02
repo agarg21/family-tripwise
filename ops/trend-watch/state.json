@@ -41,20 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "la9e4fa7d3577": "2026-12-02T15:00Z",
-    "tae2e34240a74": "2026-12-02T15:00Z",
-    "l80acc67c64f9": "2026-12-02T15:00Z",
-    "t990e5daf8b0d": "2026-12-02T15:00Z",
-    "lb938d5ee3736": "2026-12-02T15:00Z",
-    "t151c4eed5303": "2026-12-02T15:00Z",
-    "l3d98c73ea0c9": "2026-12-02T15:00Z",
-    "tf76385fe894d": "2026-12-02T15:00Z",
-    "le2ce3be70f3a": "2026-12-02T15:00Z",
-    "t624accc14f5d": "2026-12-02T15:00Z",
-    "l7da70372f1a1": "2026-12-02T15:00Z",
-    "t1e7c9126ecb7": "2026-12-02T15:00Z",
-    "l7fbcdfa15f63": "2026-12-02T15:00Z",
-    "t0cbaba11e1a9": "2026-12-02T15:00Z",
     "lb5a1057800fe": "2026-12-02T16:00Z",
     "tde6ff39f8170": "2026-12-02T16:00Z",
     "l4d585b65e843": "2026-12-02T16:00Z",
@@ -512,9 +498,24 @@
     "l9c3a3eadf119": "2026-12-07T14:00Z",
     "t0d0f815567d9": "2026-12-07T14:00Z",
     "l87bc3a13198a": "2026-12-07T14:00Z",
-    "t61bf866ad650": "2026-12-07T14:00Z"
+    "t61bf866ad650": "2026-12-07T14:00Z",
+    "l9188cf3b8250": "2026-12-07T15:00Z",
+    "t89953bb12065": "2026-12-07T15:00Z",
+    "lf0f1ea7d083f": "2026-12-07T15:00Z",
+    "t5687cc63fb06": "2026-12-07T15:00Z",
+    "l8b723120d42b": "2026-12-07T15:00Z",
+    "t44b7d0e0e49d": "2026-12-07T15:00Z",
+    "l3479fff3d0a4": "2026-12-07T15:00Z",
+    "t01e4cc266dc0": "2026-12-07T15:00Z",
+    "lc8350b1d9896": "2026-12-07T15:00Z",
+    "t6246ca431e11": "2026-12-07T15:00Z"
   },
   "recent": [
+    {"k":"f0f1ea7d083f","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/02/california-clippers-new-owners-vow-to-keep-beloved-bars-speakeasy-vibe/","h":"California Clipper's New Owners Vow To Keep Beloved Bar's Speakeasy Vibe","p":"2026-12-02T14:49Z","fs":"2026-12-02T15:05Z","t":"2026-12-02T14:49Z","s":5,"g":{"fit":["city:Chicago (local outlet)","topic:lights"],"novelty":["new","published<24h"],"actionable":[]}},
+    {"k":"9188cf3b8250","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/columbus-circle-holiday-market-december-central-park/","h":"Columbus Circle Holiday Market returns to Central Park for its 20th year with a larger seating area, plus free Broadway…","p":"2026-12-02T14:41Z","fs":"2026-12-02T15:05Z","t":"2026-12-02T14:41Z","s":9,"g":{"fit":["city:New York City","topic:holiday market,lights,holiday"],"novelty":["returns","published<24h"],"actionable":["date:december 25","place:columbus circle holiday market","price:free"]},"e":["columbus circle holiday market","central park"],"f":"t-07209dfcfe","pr":"normal"},
+    {"k":"8b723120d42b","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/02/16-things-to-do-outside-in-chicago-this-december/","h":"15 Things To Do Outside In Chicago This December","p":"2026-12-02T14:27Z","fs":"2026-12-02T15:05Z","t":"2026-12-02T14:27Z","s":4,"g":{"fit":["city:Chicago","topic:zoo,lights,ice skating"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"3479fff3d0a4","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/02/an-impossible-choice-struggle-and-fear-in-chicago-or-danger-and-poverty-in-the-country-they-fled/","h":"An Impossible Choice: Struggle And Fear In Chicago Or Danger And Poverty In The Country They Fled?","p":"2026-12-02T14:18Z","fs":"2026-12-02T15:05Z","t":"2026-12-02T14:18Z","s":4,"g":{"fit":["city:Chicago","family:family"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"c8350b1d9896","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/give-holiday-magic-methodist-childrens-hospital-december-donation-days-toys-gifts-patients-families-blankets-toiletries/273-13f271b1-c56a-4bb8-8f71-7f9feda8f1b8","h":"Give a little holiday magic: Methodist Children's Hospital sets December donation days","p":"2026-12-02T14:17Z","fs":"2026-12-02T15:05Z","t":"2026-12-02T14:17Z","s":7,"g":{"fit":["city:San Antonio (local outlet)","family:children's","topic:holiday,holidays"],"novelty":["new","published<24h"],"actionable":[]},"f":"t-7822628924","pr":"normal"},
     {"k":"fd1b57d52026","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/gansevoort-forest-meatpacking-holidays/","h":"Fiber-optic ribbons, ground projections and giant snowpeople: A free forest of about 300 trees glows in the Meatpacking…","p":"2026-12-02T13:40Z","fs":"2026-12-02T14:05Z","t":"2026-12-02T13:40Z","s":8,"g":{"fit":["city:New York City","family:kids","topic:light show"],"novelty":["published<24h"],"actionable":["date:january 18","price:free"]},"b":["instagram"],"f":"t-c9d8fa6b1e","pr":"normal"},
     {"k":"78cb80b7dc5a","c":"Orlando","o":"bungalower.com","n":"Bungalower","u":"https://bungalower.com/2026/12/02/krampusfest-returns-to-the-milk-district-this-weekend-with-holiday-mischief-and/","h":"KrampusFest Returns to The Milk District This Weekend With Holiday Mischief and 140 Vendors","p":"2026-12-02T13:40Z","fs":"2026-12-02T14:05Z","t":"2026-12-02T13:40Z","s":9,"g":{"fit":["city:Orlando (local outlet)","family:children","topic:holiday,santa,festival"],"novelty":["returns","published<24h"],"actionable":["date:this weekend","place:plaza"]},"e":["plaza"],"f":"t-edd8a5c590","pr":"normal"},
     {"k":"633b98b7d633","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/02/with-hyde-park-post-office-closed-indefinitely-family-owned-mail-center-opens-to-fill-gap/","h":"With Hyde Park Post Office Closed Indefinitely, Family-Owned Mail Center Opens To Fill Gap","p":"2026-12-02T13:37Z","fs":"2026-12-02T14:05Z","t":"2026-12-02T13:37Z","s":8,"g":{"fit":["city:Chicago (local outlet)","family:family","topic:grand opening"],"novelty":["opens","grand opening","published<24h"],"actionable":["place:with hyde park"]},"e":["with hyde park","owned mail center"],"f":"t-3048610c20","pr":"normal"},
@@ -533,11 +534,6 @@
     {"k":"c21f699a6de6","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/wgn-investigates/family-claims-chicago-man-cremated-without-permission/","h":"Family claims Chicago man cremated without permission","p":"2026-12-02T03:27Z","fs":"2026-12-02T04:04Z","t":"2026-12-02T03:27Z","s":5,"g":{"fit":["city:Chicago","family:family"],"novelty":["published<24h"],"actionable":["place:humboldt park"]},"e":["humboldt park"]},
     {"k":"08f9cd967b2f","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/life/pets/dc-community-comes-together-rescue-black-kitten-black-friday-thanks-internet-reddit-void-cat-giving-tuesday-district-brandywine-valley-spca/65-7fcd0c7e-2deb-4088-9906-17fed8b1e51f","h":"DC community comes together to rescue a black kitten on Black Friday","p":"2026-12-02T03:15Z","fs":"2026-12-02T04:04Z","t":"2026-12-02T03:15Z","s":4,"g":{"fit":["city:Washington DC (local outlet)","topic:black friday"],"novelty":["published<24h"],"actionable":["date:black friday"]}},
     {"k":"f6d600e7ab29","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/weather/chicago-weather-wednesday-12022026/","h":"Wednesday forecast: String of unseasonably warm early December temperatures gets underway in Chicagoland","p":"2026-12-02T01:58Z","fs":"2026-12-02T14:05Z","t":"2026-12-02T01:58Z","s":5,"g":{"fit":["city:Chicago","topic:christmas,lights,holiday"],"novelty":["published<24h"],"actionable":["date:wednesday"]}},
-    {"k":"7a09432b8b43","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/upper-west-side-barn-owls-nest-destroyed-charges/","h":"Charges to be filed after barn owl nest was destroyed on Upper West Side, official says","p":"2026-12-02T00:30Z","fs":"2026-12-02T04:04Z","t":"2026-12-02T00:30Z","s":6,"g":{"fit":["city:New York City","family:family"],"novelty":["new","published<24h"],"actionable":[]}},
-    {"k":"063af1bee34e","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/charges-to-be-filed-after-owls-nest-was-destroyed-on-uws/","h":"Charges to be filed after owls' nest was destroyed on UWS","p":"2026-12-02T00:20Z","fs":"2026-12-02T04:04Z","t":"2026-12-02T00:20Z","s":6,"g":{"fit":["city:New York City","family:family"],"novelty":["new","published<24h"],"actionable":[]}},
-    {"k":"5d2836a56ed9","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/entertainment/events/fiesta/texas-cavaliers-river-parade-theme-medal-grand-marshals-historic/273-904533c9-bdf9-41fb-a31b-b234aad2152c","h":"Texas Cavaliers reveal 2027 River Parade theme, name youngest grand marshals in its history","p":"2026-12-02T00:18Z","fs":"2026-12-02T04:04Z","t":"2026-12-02T00:18Z","s":5,"g":{"fit":["city:San Antonio (local outlet)","topic:parade"],"novelty":["published<24h"],"actionable":["date:april 19","place:river parade"]},"e":["river parade","texas cavaliers river parade"]},
-    {"k":"5b9a5fe104c5","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/n-j-man-grateful-to-be-able-to-sing-again-after-double-lung-transplant/","h":"N.J. man grateful to be able to sing again after double lung transplant","p":"2026-12-01T23:46Z","fs":"2026-12-02T00:05Z","t":"2026-12-01T23:46Z","s":6,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["new","published<24h"],"actionable":[]}},
-    {"k":"49ee747f67fb","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/arts/sports-and-recreation/spurs-fans-in-san-antonio-wont-be-able-to-watch-new-series-about-manu-ginobilis-life/","h":"Spurs fans in San Antonio won't be able to watch new series about Manu Ginóbili's life","p":"2026-12-01T23:00Z","fs":"2026-12-01T23:04Z","t":"2026-12-01T23:00Z","s":6,"g":{"fit":["city:San Antonio","topic:disney"],"novelty":["new","first","published<24h"],"actionable":[]}},
-    {"k":"ae8bc36048d3","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/nyc-december-gridlock-alert-days/","h":"New York City's 12 December gridlock alert days begin tomorrow, and the DOT is urging drivers across all five boroughs…","p":"2026-12-01T22:40Z","fs":"2026-12-01T23:04Z","t":"2026-12-01T22:40Z","s":7,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["new","published<24h"],"actionable":["date:tomorrow"]},"b":["instagram"],"f":"t-7aee710cd9","pr":"normal"}
+    {"k":"7a09432b8b43","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/upper-west-side-barn-owls-nest-destroyed-charges/","h":"Charges to be filed after barn owl nest was destroyed on Upper West Side, official says","p":"2026-12-02T00:30Z","fs":"2026-12-02T04:04Z","t":"2026-12-02T00:30Z","s":6,"g":{"fit":["city:New York City","family:family"],"novelty":["new","published<24h"],"actionable":[]}}
   ]
 }
