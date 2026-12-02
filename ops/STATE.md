@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-02 transactions=12
-run: {id: 2026-12-02T17:05Z, started_at: 2026-12-02T17:05Z}
-last_public_release: 4840f1b0 P3 staleness: SD Christmas Jingle Jets, Wild Holidays, Bricktacular remaining dates only (live)
+today: 2026-12-02 transactions=13
+run: none
+last_public_release: da80cc20 G16 trend: Rockefeller lighting tonight + NYC DOT street closures (live)
 active: none
 
 ## Holds (what, unblock)
@@ -28,6 +28,7 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 33 in 11-30 snapshot (109 page rows; 11-29 had 195) | ≥7 |
 
 ## Last run
+- 12-02 17:05Z released da80cc20 (live): G16 high flag t-7480ba7020 Rockefeller lighting: NYC Christmas news line "Tree lighting tonight" (drops Dec 3) + card names NYC DOT closures (46th-52nd Sts, 5th/6th Aves; NYPD discretion; read Dec 2). NYPD 2017 advisory and 2025 tree article not used; daily tree hours still unknown. Integrity PASS_WITH_P3, persona 3.92 (clarity 4/5/4), design 4.0. NEXT: NYC weekend list flag t-4c90027a2c.
 - 12-02 16:04Z released 4840f1b0 (live): SD Christmas page: Jingle Jets, Wild Holidays, Bricktacular When lines, table cells and Bricktacular fireworks line now dated parts (past Nov dates gone; lists step down). Flags closed: Columbus Circle market (no 2026 official page readable; held), SA hospital donation days (not an outing). Integrity PASS c2, persona 4.0, design 4.0. NEXT: high flag t-7480ba7020 Rockefeller tree lighting (tonight) + NYC weekend list flag.
 - 12-02 15:04Z released 74706a92 (live): G16 trend NYC Gansevoort Forest (Meatpacking District page read Dec 2): free card (open plazas, no ticket listed; end_unconfirmed, District says "Sunday, January 18" but Jan 18, 2027 is a Monday) + news line to Dec 9. 3 flags closed (Hyde Park mail center, Orlando KrampusFest not built). Integrity FAIL c1 (news credited "free" to District) -> PASS_WITH_P3 c2; persona 4.25; design 4.0. Next flags: Columbus Circle market (NYC), SA hospital donation days.
 - 12-02 14:04Z released 28cd3ca3 (live): staleness sweep (D4) on 7 Christmas city pages. Generator: dates/table_when/answer_when/extra/cost_note take dated parts; validator checks parts reach end_on. Past one-offs gone (Alamo Nov 28, Thanksgiving closures, Nov kids nights, Dec 1 sensory) and lists now shrink daily (Summerlin nights left, Mickey's party, ZooLights). Integrity PASS_WITH_P3 c3, persona 4.0 c2 (4/4/4 all), design 4.0 c1. New trend flags (3) for next run.
