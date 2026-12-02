@@ -320,6 +320,40 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-534403ffed",
+      "city": "Chicago",
+      "title": "Christmas came early for Chicago: $69K from first night of winter parking ban",
+      "links": [
+        {
+          "outlet": "WGN-TV (Chicago news)",
+          "url": "https://wgntv.com/news/wgn-investigates/chicago-makes-69k-on-first-night-of-winter-parking-ban/",
+          "published": "2026-12-02T03:31Z"
+        }
+      ],
+      "first_seen": "2026-12-02T04:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:tuesday",
+          "price:$6"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "first"
+      ],
+      "score": 8,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
