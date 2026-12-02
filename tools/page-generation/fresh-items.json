@@ -141,6 +141,13 @@
           }
         },
         {
+          "from_on": "2026-12-03",
+          "post": {
+            "cost": "Free Mon Dec 7, 14 (Dec 14 booking opens Dec 7, 11 a.m. CT); else $7-$12 each (family of 4: $28-$48, est.).",
+            "catch": "Buy ahead; on the day it's $20 each."
+          }
+        },
+        {
           "from_on": "2026-12-08",
           "cost": "Fixed-date tickets $7 to $12 per person bought in advance, by date; $20 bought on the day or for a flexible ticket. Any gate tickets left are $20 and cash only. Free on Monday, December 14 with a reservation.",
           "post": {
@@ -947,7 +954,16 @@
           "checked_on": "2026-11-05"
         }
       ],
-      "news_place": "JetBlue flights"
+      "news_place": "JetBlue flights",
+      "changes": [
+        {
+          "from_on": "2026-12-01",
+          "when": "Peak bag prices apply all of December and January 1 to 18. Off-peak prices return January 19; the next peak dates are February 11 to 22 (Presidents' week). JetBlue says to check Manage Trips for bag fees on bookings made before November 3.",
+          "post": {
+            "when": "Peak bag prices all of December and Jan 1 to 18; next peak Feb 11 to 22."
+          }
+        }
+      ]
     },
     {
       "id": "nyc-bryant-park-cozy-igloos-2026",
@@ -1491,6 +1507,15 @@
         "cost": "≈ $30 for a family of 4 (est.): kids 17 and under free, adults $15 museum admission.",
         "catch": "Our pick for older kids and teens into skating; Mingei lists no hands-on activities."
       },
+      "changes": [
+        {
+          "from_on": "2026-11-27",
+          "when": "On view November 21, 2026 to May 9, 2027 (Mingei's exhibition page). Museum hours: Tuesday to Thursday, Saturday and Sunday 10 a.m. to 5 p.m.; Friday 10 a.m. to 8 p.m.; closed Mondays and Christmas Day.",
+          "post": {
+            "when": "On view to May 9, 2027; Tue-Sun 10 a.m.-5 p.m., Fri to 8 p.m.; closed Mon and Christmas Day."
+          }
+        }
+      ],
       "more_sources": [
         {
           "label": "Mingei visit page (prices, hours)",
