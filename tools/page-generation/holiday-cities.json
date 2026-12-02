@@ -2528,10 +2528,37 @@
           "href": "#great-american-christmas-market"
         },
         {
+          "until": "2026-11-20",
+          "name": "Enchant Christmas",
+          "href": "#enchant",
+          "text": "free kid tickets on Fri Nov 20 and Tue-Wed Dec 1-2 and 8-9, up to 2 per order with at least 1 paid adult ticket, while the 2,500 last (per Enchant)."
+        },
+        {
+          "from": "2026-11-21",
+          "until": "2026-12-01",
+          "name": "Enchant Christmas",
+          "href": "#enchant",
+          "text": "free kid tickets Tue-Wed Dec 1-2 and 8-9, up to 2 per order with at least 1 paid adult ticket, while the 2,500 last (per Enchant)."
+        },
+        {
+          "from": "2026-12-02",
+          "until": "2026-12-02",
+          "name": "Enchant Christmas",
+          "href": "#enchant",
+          "text": "free kid tickets Wed Dec 2 and Tue-Wed Dec 8-9, up to 2 per order with at least 1 paid adult ticket, while the 2,500 last (per Enchant)."
+        },
+        {
+          "from": "2026-12-03",
           "until": "2026-12-09",
           "name": "Enchant Christmas",
-          "text": "free kid tickets on Fri Nov 20 and Tue-Wed Dec 1-2 and 8-9, up to 2 per order with at least 1 paid adult ticket, while the 2,500 last (per Enchant).",
-          "href": "#enchant"
+          "href": "#enchant",
+          "text": "free kid tickets Tue-Wed Dec 8-9, up to 2 per order with at least 1 paid adult ticket, while the 2,500 last (per Enchant)."
+        },
+        {
+          "until": "2026-12-08",
+          "name": "Step Afrika! holiday show",
+          "text": "step-dance holiday show at Arena Stage, Dec 4 to 23; Santa visits Sat Dec 12 between shows (per Step Afrika!).",
+          "href": "#step-afrika"
         }
       ],
       "highlights": [
@@ -2642,10 +2669,6 @@
           {
             "text": "Georgetown Jingle, free music along M Street: Dec 6",
             "until": "2026-12-06"
-          },
-          {
-            "text": "Step Afrika! Magical Musical Holiday Step Show, Arena Stage: Dec 4 to 23",
-            "until": "2026-12-23"
           },
           {
             "text": "Skating at Canal Park, The Wharf and Washington Harbour: this winter's dates aren't on the tourism guide, so check each rink",
@@ -3047,6 +3070,21 @@
             "Kids need their own add-on tickets for activities",
             {
               "text": "Free kid tickets on Fri Nov 20 and Tue-Wed Dec 1-2 and 8-9: up to 2 per order with at least 1 paid adult ticket, while the 2,500 last; ages not stated (read Nov 18)",
+              "until": "2026-11-20"
+            },
+            {
+              "text": "Free kid tickets Tue-Wed Dec 1-2 and 8-9: up to 2 per order with at least 1 paid adult ticket, while the 2,500 last; ages not stated (read Nov 18)",
+              "from": "2026-11-21",
+              "until": "2026-12-01"
+            },
+            {
+              "text": "Free kid tickets Wed Dec 2 and Tue-Wed Dec 8-9: up to 2 per order with at least 1 paid adult ticket, while the 2,500 last; ages not stated (read Nov 18)",
+              "from": "2026-12-02",
+              "until": "2026-12-02"
+            },
+            {
+              "text": "Free kid tickets Tue-Wed Dec 8-9: up to 2 per order with at least 1 paid adult ticket, while the 2,500 last; ages not stated (read Nov 18)",
+              "from": "2026-12-03",
               "until": "2026-12-09"
             }
           ],
@@ -3189,6 +3227,36 @@
             {
               "label": "Warner Theatre visit and policies",
               "url": "https://www.warnertheatredc.com/plan-your-visit"
+            }
+          ]
+        },
+        {
+          "id": "step-afrika",
+          "name": "Step Afrika!’s Magical Musical Holiday Step Show",
+          "place": "Arena Stage, Washington, DC",
+          "dates": "Fri Dec 4 to Wed Dec 23, 2026; no shows Dec 7-8, 14-15 or 21",
+          "table_when": "Dec 4 to 23",
+          "answer_when": "Dec 4 to 23",
+          "start_on": "2026-12-04",
+          "end_on": "2026-12-23",
+          "free": false,
+          "cost_note": "Step Afrika!’s event page lists no regular ticket prices; tickets sell on Arena Stage’s ticket site, so compare dates, seats and fees there.",
+          "kids": [
+            "Billed as family-friendly, with DJ Nutcracker and his Arctic friends",
+            "Earliest shows: 1 p.m. on Sat-Sun Dec 5-6, 12-13 and 19-20; noon on Wed Dec 9, 16 and 23 and Tue Dec 22. Other shows start at 5, 6 or 7 p.m.",
+            {
+              "text": "Santa at Arena Stage on Sat Dec 12, between the 1 p.m. and 6 p.m. shows",
+              "until": "2026-12-12"
+            }
+          ],
+          "extra_label": "Before you buy",
+          "extra": "No running time, age guidance or sensory-friendly show is posted on the company’s page.",
+          "watch": "We read Step Afrika!’s own event page; Arena Stage’s show page didn’t open for us, so check its page for prices, seating and lap-child rules before you buy.",
+          "observed_on": "2026-12-01",
+          "sources": [
+            {
+              "label": "Step Afrika! event page, Arena Stage 2026 (read Dec 1)",
+              "url": "https://www.stepafrika.org/events/sammhss2026/"
             }
           ]
         }

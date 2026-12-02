@@ -307,6 +307,11 @@ test("DC Enchant free kid tickets (read Nov 18): news line and card line drop af
   assert.ok(before.includes("free kid tickets on Fri Nov 20 and Tue-Wed Dec 1-2 and 8-9, up to 2"));
   assert.ok(before.includes("Free kid tickets on Fri Nov 20 and Tue-Wed Dec 1-2 and 8-9:"));
   assert.ok(before.includes("kids-light-up-the-night"));
+  // Stepped lines (from/until): no past dates in the news or card line (persona P2 12-02).
+  const dec3 = holidayCityPage("washington-dc", undefined, "2026-12-03");
+  assert.ok(dec3.includes("free kid tickets Tue-Wed Dec 8-9, up to 2"));
+  assert.ok(dec3.includes("Free kid tickets Tue-Wed Dec 8-9: up to 2"));
+  assert.ok(!/Nov 20 and Tue|Dec 1-2 and|Wed Dec 2 and Tue/.test(dec3));
   const after = holidayCityPage("washington-dc", undefined, "2026-12-10");
   assert.ok(!/free kid tickets on Fri Nov 20/i.test(after));
   assert.ok(after.includes('id="enchant"'));

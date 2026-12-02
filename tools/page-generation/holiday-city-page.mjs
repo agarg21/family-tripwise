@@ -114,6 +114,7 @@ function figure(ev, today) {
 const kidLine = (k, today) => {
   if (typeof k === "string") return k;
   if (k.until && today > k.until) return null;
+  if (k.from && today < k.from) return null;
   return k.stale && !fresh(k, today) ? k.stale : k.text;
 };
 // Short cost for a compact card's closed row.
@@ -274,7 +275,8 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const freeParts = [...free.filter((ev) => !shownHighlights.has(ev.id)).map((ev) => `${link(ev)}, ${e(ev.answer_when ?? ev.table_when ?? "") || nb(short(ev.start_on))}`), ...freeEntry.map((ev) => `${link(ev)} entry`)];
   const freeShown = city.answer_free_limit ? freeParts.slice(0, city.answer_free_limit) : freeParts;
   const freeSummary = `${freeShown.join("; ")}${freeParts.length > freeShown.length ? `; ${freeParts.length - freeShown.length} more below` : ""}`;
-  const news = (city.news ?? []).filter((n) => today <= n.until);
+  // from: a news line may start later (a shrinking date list, persona P2 DC 12-02: no past dates in the line).
+  const news = (city.news ?? []).filter((n) => today <= n.until && !(n.from && today < n.from));
   // news_limit (R1 #12): show the first n, the rest open from one line.
   const newsShown = city.news_limit ? news.slice(0, city.news_limit) : news;
   const newsMore = news.slice(newsShown.length);

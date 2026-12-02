@@ -2,116 +2,6 @@
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
   "flags": [
     {
-      "id": "t-6c1b473602",
-      "city": "New York City",
-      "title": "Not just for Christmas: Brooklyn's Bay Ridge Holiday House has transformed its facade year-round since 1989 — and the multi-story spectacle is completely free…",
-      "links": [
-        {
-          "outlet": "Secret NYC",
-          "url": "https://secretnyc.co/brooklyn-bay-ridge-holiday-house/",
-          "published": "2026-12-01T16:47Z"
-        }
-      ],
-      "first_seen": "2026-12-01T17:05Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "topic:christmas,holiday"
-        ],
-        "novelty": [
-          "first",
-          "published<24h"
-        ],
-        "momentum": [
-          "buzz:instagram"
-        ],
-        "actionable": [
-          "date:24/7",
-          "price:free"
-        ]
-      },
-      "matched_terms": [
-        "christmas",
-        "holiday",
-        "first",
-        "instagram"
-      ],
-      "score": 10,
-      "priority": "normal"
-    },
-    {
-      "id": "t-e334f498ef",
-      "city": "New York City",
-      "title": "Macy's just unveiled its 2026 holiday windows: an animated blue hippo floats above a miniature NYC skyline in the flagship store's winter-long public display",
-      "links": [
-        {
-          "outlet": "Secret NYC",
-          "url": "https://secretnyc.co/macys-holiday-windows-2026/",
-          "published": "2026-12-01T16:36Z"
-        }
-      ],
-      "first_seen": "2026-12-01T17:05Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "topic:holiday,christmas"
-        ],
-        "novelty": [
-          "unveiled",
-          "first",
-          "2026",
-          "published<24h"
-        ],
-        "momentum": [
-          "buzz:instagram"
-        ],
-        "actionable": []
-      },
-      "matched_terms": [
-        "holiday",
-        "christmas",
-        "unveiled",
-        "first",
-        "2026",
-        "instagram"
-      ],
-      "score": 8,
-      "priority": "normal"
-    },
-    {
-      "id": "t-093b6d051c",
-      "city": "Orlando",
-      "title": "IAAPA Expo returned to OCCC, with some surprising and hopeful trends",
-      "links": [
-        {
-          "outlet": "Orlando Weekly",
-          "url": "https://www.orlandoweekly.com/arts/orlando-theme-parks/iaapa-expo-returned-to-occc-with-some-surprising-and-hopeful-trends/",
-          "published": "2026-12-01T17:00Z"
-        }
-      ],
-      "first_seen": "2026-12-01T17:05Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "topic:theme park"
-        ],
-        "novelty": [
-          "first",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "place:orange county convention center"
-        ]
-      },
-      "matched_terms": [
-        "theme park",
-        "first"
-      ],
-      "score": 7,
-      "priority": "normal"
-    },
-    {
       "id": "t-50da1ed371",
       "city": "San Antonio",
       "title": "Ready to get the 2026 holiday started? Here's a list of events in San Antonio.",
@@ -148,45 +38,6 @@
         "2026"
       ],
       "score": 8,
-      "priority": "normal"
-    },
-    {
-      "id": "t-979ee04721",
-      "city": "New York City",
-      "title": "Trader Joe's viral $2.99 mini totes return to NYC tomorrow in holiday jewel tones",
-      "links": [
-        {
-          "outlet": "Secret NYC",
-          "url": "https://secretnyc.co/trader-joes-mini-totes-2026-holiday-jewel-tones/",
-          "published": "2026-12-01T17:46Z"
-        }
-      ],
-      "first_seen": "2026-12-01T18:05Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "topic:holiday"
-        ],
-        "novelty": [
-          "first",
-          "2026",
-          "published<24h"
-        ],
-        "momentum": [
-          "buzz:viral"
-        ],
-        "actionable": [
-          "date:tomorrow",
-          "price:$2"
-        ]
-      },
-      "matched_terms": [
-        "holiday",
-        "first",
-        "2026",
-        "viral"
-      ],
-      "score": 10,
       "priority": "normal"
     },
     {
@@ -255,40 +106,6 @@
         "holiday",
         "ice skating",
         "2026"
-      ],
-      "score": 7,
-      "priority": "normal"
-    },
-    {
-      "id": "t-618c171208",
-      "city": "Orlando",
-      "title": "Santa's working overtime at Florida's first Spirit Christmas store",
-      "links": [
-        {
-          "outlet": "Orlando Weekly",
-          "url": "https://www.orlandoweekly.com/arts/things-to-do/santas-working-overtime-at-floridas-first-spirit-christmas-store/",
-          "published": "2026-12-01T17:10Z"
-        }
-      ],
-      "first_seen": "2026-12-01T18:05Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "topic:santa,christmas"
-        ],
-        "novelty": [
-          "first",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "place:garden village mall"
-        ]
-      },
-      "matched_terms": [
-        "santa",
-        "christmas",
-        "first"
       ],
       "score": 7,
       "priority": "normal"
@@ -468,48 +285,6 @@
         "instagram"
       ],
       "score": 9,
-      "priority": "normal"
-    },
-    {
-      "id": "t-e550bd45fa",
-      "city": "Washington DC",
-      "title": "The world's first stepping holiday show returns to D.C.'s Arena Stage with a drum-major Nutcracker and a 50-year Go-Go tribute December 4–23",
-      "links": [
-        {
-          "outlet": "Secret DC",
-          "url": "https://secretdc.com/step-afrika-holiday-live-show-dc/",
-          "published": "2026-12-01T22:30Z"
-        }
-      ],
-      "first_seen": "2026-12-01T23:04Z",
-      "signals": {
-        "fit": [
-          "city:Washington DC",
-          "topic:holiday,nutcracker"
-        ],
-        "novelty": [
-          "first",
-          "returns",
-          "returning",
-          "published<24h"
-        ],
-        "momentum": [
-          "buzz:sold out"
-        ],
-        "actionable": [
-          "date:december 4",
-          "place:d c 's arena"
-        ]
-      },
-      "matched_terms": [
-        "holiday",
-        "nutcracker",
-        "first",
-        "returns",
-        "returning",
-        "sold out"
-      ],
-      "score": 10,
       "priority": "normal"
     },
     {
