@@ -1,0 +1,110 @@
+{
+ "action": "G18",
+ "purpose": "R3/D66 + G18: re-price before the holiday-study pitch (docs/plan/link-building-30-day-2026-12.md); same searches as g18-lv-c-2026-11-22.json, re-run 2026-12-02",
+ "hotel_searches": [
+  {
+   "label": "lv-vdara-jan01-1n",
+   "keyword": "Vdara Hotel & Spa Las Vegas",
+   "location_coordinate": "36.1095,-115.1773",
+   "check_in": "2027-01-01",
+   "check_out": "2027-01-02",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Vdara"
+  },
+  {
+   "label": "lv-vdara-jan02-1n",
+   "keyword": "Vdara Hotel & Spa Las Vegas",
+   "location_coordinate": "36.1095,-115.1773",
+   "check_in": "2027-01-02",
+   "check_out": "2027-01-03",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Vdara"
+  },
+  {
+   "label": "lv-grand-chateau-jan22-1n",
+   "keyword": "Marriott's Grand Chateau Las Vegas",
+   "location_coordinate": "36.1076,-115.1680",
+   "check_in": "2027-01-22",
+   "check_out": "2027-01-23",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Grand Chateau"
+  },
+  {
+   "label": "lv-grand-chateau-jan23-1n",
+   "keyword": "Marriott's Grand Chateau Las Vegas",
+   "location_coordinate": "36.1076,-115.1680",
+   "check_in": "2027-01-23",
+   "check_out": "2027-01-24",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Grand Chateau"
+  },
+  {
+   "label": "lv-grand-chateau-dec25-1n",
+   "keyword": "Marriott's Grand Chateau Las Vegas",
+   "location_coordinate": "36.1076,-115.1680",
+   "check_in": "2026-12-25",
+   "check_out": "2026-12-26",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Grand Chateau"
+  },
+  {
+   "label": "lv-grand-chateau-dec26-1n",
+   "keyword": "Marriott's Grand Chateau Las Vegas",
+   "location_coordinate": "36.1076,-115.1680",
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Grand Chateau"
+  },
+  {
+   "label": "lv-grand-chateau-jan01-1n",
+   "keyword": "Marriott's Grand Chateau Las Vegas",
+   "location_coordinate": "36.1076,-115.1680",
+   "check_in": "2027-01-01",
+   "check_out": "2027-01-02",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Grand Chateau"
+  },
+  {
+   "label": "lv-grand-chateau-jan02-1n",
+   "keyword": "Marriott's Grand Chateau Las Vegas",
+   "location_coordinate": "36.1076,-115.1680",
+   "check_in": "2027-01-02",
+   "check_out": "2027-01-03",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Grand Chateau"
+  }
+ ]
+}

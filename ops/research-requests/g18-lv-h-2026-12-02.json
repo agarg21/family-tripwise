@@ -1,0 +1,58 @@
+{
+ "action": "G18",
+ "purpose": "R3/D66 + G18: re-price before the holiday-study pitch (docs/plan/link-building-30-day-2026-12.md); same searches as g18-lv-h-2026-11-22.json, re-run 2026-12-02",
+ "hotel_searches": [
+  {
+   "label": "lv-red-rock-dec25-1n",
+   "keyword": "Red Rock Casino Resort & Spa Las Vegas",
+   "location_coordinate": "36.1570,-115.3104",
+   "check_in": "2026-12-25",
+   "check_out": "2026-12-26",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Red Rock"
+  },
+  {
+   "label": "lv-red-rock-dec26-1n",
+   "keyword": "Red Rock Casino Resort & Spa Las Vegas",
+   "location_coordinate": "36.1570,-115.3104",
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Red Rock"
+  },
+  {
+   "label": "lv-red-rock-jan01-1n",
+   "keyword": "Red Rock Casino Resort & Spa Las Vegas",
+   "location_coordinate": "36.1570,-115.3104",
+   "check_in": "2027-01-01",
+   "check_out": "2027-01-02",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Red Rock"
+  },
+  {
+   "label": "lv-red-rock-jan02-1n",
+   "keyword": "Red Rock Casino Resort & Spa Las Vegas",
+   "location_coordinate": "36.1570,-115.3104",
+   "check_in": "2027-01-02",
+   "check_out": "2027-01-03",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Red Rock"
+  }
+ ]
+}
