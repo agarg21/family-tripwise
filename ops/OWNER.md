@@ -44,8 +44,10 @@ Approved.
 - D65 (11-30): Approved: ski pages show lift prices per adult and per kid, not family sums.
 - D61 (11-29): Approved: NWS snow forecast on live resort conditions pages from the snowcam feed `forecast` block (spec in resort-conditions-pages.md).
 - D62 (11-29): Approved: the snowcam operator owns resort conditions data and monitoring (cam reads, forecast, status reads, resort facts drafts, new resorts); this operator owns the pages. Data feedback -> ops/data-requests.md (AGENTS.md).
+- D66 (12-02): Approved: authority plan, docs/plan/authority-2026-12.md (new data URLs; owner sends each pitch).
 
 ## Owner tasks
+- T4: join Source of Sources, Qwoted (D66).
 - T3 (open): Zernio connections, ZERNIO_API_KEY (D14); PINTEREST_BOARD_ID.
 
 ## Open
