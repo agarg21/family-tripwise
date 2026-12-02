@@ -25,26 +25,6 @@
       "removed_count": 8
     },
     {
-      "source_id": "club-med-deals",
-      "operator": "Club Med",
-      "url": "https://www.clubmed.us/o/best-all-inclusive-vacation-deals",
-      "check_id": "club-med-all-inclusive-kids-under-4",
-      "kind": "changed",
-      "detected_at": "2026-12-02T17:34:03.906Z",
-      "previous_headline": "All-Inclusive Vacations",
-      "headline": "All-Inclusive Vacations",
-      "added": [
-        "Ends in: 1 days, 7 hours, 36 minutes and 52 seconds",
-        "Book by January 4, 2027 | Travel by July 2, 2027"
-      ],
-      "removed": [
-        "Ends in: 2 days, 5 hours, 14 minutes and 4 seconds",
-        "Book by January 4 , 2027 | Travel by July 2, 2027"
-      ],
-      "added_count": 2,
-      "removed_count": 2
-    },
-    {
       "source_id": "seaworld-orlando-tickets",
       "operator": "SeaWorld Orlando",
       "url": "https://seaworld.com/orlando/tickets/",
@@ -83,23 +63,6 @@
       ],
       "added_count": 1,
       "removed_count": 1
-    },
-    {
-      "source_id": "legoland-california-hotel-package",
-      "operator": "LEGOLAND California",
-      "url": "https://www.legoland.com/california/places-to-stay/vacation-packages/hotel-plus-ticket-package/",
-      "check_id": "legoland-california-hotel-kids-tickets-39",
-      "kind": "changed",
-      "detected_at": "2026-12-02T17:34:09.157Z",
-      "previous_headline": "Hotel + Ticket Package",
-      "headline": "Hotel + Ticket Package",
-      "added": [
-        "Cyber Week Sale:",
-        "Save up to 40% on Tickets, Passes & Hotel!"
-      ],
-      "removed": [],
-      "added_count": 2,
-      "removed_count": 0
     }
   ]
 }
