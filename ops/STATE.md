@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-02 transactions=3
-run: {id: 2026-12-02T08:05Z, started_at: 2026-12-02T08:05Z}
-last_public_release: 155393b8 Orlando Christmas page: Holiday on the Drive card (College Park, Thu Dec 3 5-9 p.m., Santa, snow slide; no price posted) (live)
+today: 2026-12-02 transactions=4
+run: none
+last_public_release: fba6293c Orlando Christmas page: Orlando Ballet Nutcracker card re-read Dec 2 (unchanged, no price); Wekiva news line no past date (live)
 active: none
 
 ## Holds (what, unblock)
@@ -28,8 +28,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 in 11-29 snapshot (195 pages) | ≥7 |
 
 ## Last run
+- 12-02 08:05Z released fba6293c (live): trend flag Orlando Ballet Nutcracker (Orlando Weekly Dec 2): ballet + Dr. Phillips pages re-read Dec 2, all unchanged (no single-ticket $, Dec 22-24 time conflict kept); card dated Dec 2. Wekiva news line drops past Nov 29 tree lighting. Flags now empty. Integrity PASS_WITH_P3, persona 4.17 (clarity 5/4/4), design 4.0 (all c1). Next: G05 sweep after 06:00 ET, then holds due / next calendar row.
 - 12-02 07:04Z released 155393b8 (live): trend flag Orlando Weekly → orlando.gov Holiday on the Drive 2026 page (read Dec 2): Thu Dec 3, 5-9 p.m., Edgewater Dr, Santa, snow slide, carolers, carriage rides; no price/parking/Santa hours. Unpriced card + news line, both drop Dec 4. Organizer site fetch not granted. DC Smithsonian APA museum flag closed (nothing to visit). Integrity PASS c3, persona 4.0 c2 (clarity 5/4/4), design 4.14 c1. Next: trend flag Orlando Ballet Nutcracker (already a card) or next calendar row.
 - 12-02 06:04Z released 6e07a136 (live): G16 row 9 San Diego: zoo Jungle Bells page re-read Dec 2 (Dec 19-Jan 3 excl. Dec 24; Santa's Factory Eve noon-4, Dec 25 noon-8; zoo daytime hours not posted) → Open Dec 25: San Diego Zoo; Eve: zoo Santa, Del Santa photos last day; Jingle Jets/Wild Holidays evenings not on Dec 24-25; 5 unknown (collapsed). Safari Park page fetch not granted. 4 trend flags closed no-publish (Bryant Park past; MCO no official 2026 release; Krampus; SA Report fetch not granted). Integrity PASS_WITH_P3 c2, persona 3.75 c1 (clarity 4/4/4), design 4.0 c1. Next: trend flags (2) or row 9 done for all 8 cities → next calendar row.
 - 12-02 05:04Z released fdcd3db2 (live): trend flag Choose Chicago free list → Morton Arboretum hours page (read Dec 2): grounds open and free by day Dec 25 (members only before 9; buildings, Children's Garden closed; Illumination not confirmed); Dec 24 grounds close 3 p.m. Chicago now has one Dec 25 open answer. Sing-Along not on a 2026 official page (not used). 3 flags closed no-fetch. Integrity PASS c2, persona 3.92 c2 (clarity 4/4/4), design 4.14 c1. Next: normal trend flags (4) or SD row 9.
 - 12-02 04:04Z released 53a7dc84 (live): trend flag NYC Gridlock Alert days: NYC DOT release (Sep 10, read Dec 1) lists Dec 2-4, 8-11, 15-18, 23; NYC Christmas news line steps past dates daily, drops after Dec 8. SD storm closure (one day) and Hudson Yards (Santa card live) closed no-fetch. Integrity PASS_WITH_P3, persona 4.25, design 4.0 (all c1). Next: normal trend flags (7) or SD row 9.
-- 12-02 03:04Z released d8ab1e9a (live): trend flag DC Step Afrika!: unpriced card from stepafrika.org (Dec 4-23, gaps, earliest 1 p.m./noon shows, Santa Dec 12), news to Dec 8; Enchant news/card lines drop past dates daily (`from`). 5 flags closed no-fetch. Integrity PASS_WITH_P3 c2, persona 4.08 c2, design 4.0 c1. Next: normal trend flags (9) or SD row 9.
