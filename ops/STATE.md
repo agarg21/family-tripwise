@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-01 transactions=15
-run: {id: 2026-12-02T00:05Z, started_at: 2026-12-02T00:05Z}
-last_public_release: ea0330c7 LV Christmas page: open/closed Dec 24-25, visible 'Might be open' line (G16 row 9) (live)
+today: 2026-12-01 transactions=16
+run: none
+last_public_release: a838262b SA Christmas page: open Dec 24-25 (zoo by day, Rock rink; Eve last days) (G16 row 9) (live)
 active: none
 
 ## Holds (what, unblock)
@@ -28,8 +28,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 in 11-29 snapshot (195 pages) | ≥7 |
 
 ## Last run
+- 12-02 00:05Z released a838262b (live): SA Christmas page answers Dec 24-25 from recorded facts: zoo Santa to 5 p.m. Eve, zoo open by day Dec 25 (Locals Day, Nov 9 read), Rock rink closes 7 p.m. Eve / daily 11-10 Dec 25 (no closure listed); Grinch + Bass Pro Santa last day Eve; 5 unknown (Hemisfair skipped). Generator: 2+ open Dec 25 one per line; unknown_short in collapsed list. Integrity PASS c2, design 4.0 c1, persona 3.83 c2 (clarity 4/4/4). Next: Boston row 9 (SD needs re-reads) or normal trend flags (16).
 - 12-01 23:04Z released ea0330c7 (live): LV Christmas page answers Dec 24-25 from recorded facts (Ethel M Eve to 8 p.m., closed Dec 25; Magical Forest Eve on schedule, Dec 25 not on date list; Summerlin/Bass Pro Santa last day; 4 "might be open, check first"). Generator: opt-in unknown_inline + unknown_short. Integrity PASS_WITH_P3 c3, design 4.0 c1, persona 3.83 c3 (clarity 5/4/4). Next: SA (Rock, Zoo Lights Eve facts) or Boston; SD has one Dec 24 fact (needs re-reads); normal trend flags (15).
 - 12-01 22:05Z no release: 13 deal-watch flags (post-Cyber) closed from extracts, all read within 7 days or uncardable (Great Wolf up to 50% to Dec 6, no $; SWO Holiday Sale $69.99 no end date: Tickets read Dec 3; Atlantis/RC Travel Tuesday one day; Six Flags BF ended as listed). No public change. Next: normal trend flags (13) or row 9 SD/SA/Boston/LV.
 - 12-01 21:05Z no release: trend flag Universal new pass tiers (News 6): official uoap-types + FL resident prices pages still old tiers, "Epic passes are coming", no prices; flag closed, hold Dec 8 (uoap-types read twice today: next read not before Dec 8). Next: row 9 SD/SA/Boston/LV or normal trend flags.
 - 12-01 20:04Z released 44110fff (live): Chicago Christmas page answers Dec 24-25 (ZooLights + Holiday Magic closed Dec 24; ZooLights, Holiday Magic, WonderFest, Lightscape closed Dec 25; Christkindl/Long Grove/Bass Pro last day Eve; 5 with no Eve/Day hours). Generator: dec24 "closed" gets its own line (Orlando Frontyard moved); eve_unknown label (Chicago, Orlando). Integrity PASS_WITH_P3 c3, design 3.86/4.0 c2, persona 3.75/3.75 c3 (clarity 4/4/4). Next: row 9 other cities (SD, SA, Boston, LV) or normal trend flags.
-- 12-01 19:05Z released e018d88c (live): DC Christmas page answers Dec 24-25 (Ballet Eve 11/4, Folger storytime, Bass Pro last day; Season's Greenings closed Dec 25; 7 unknown; ZooLights no nights). Summary label reworded on NYC/Orlando/DC. Integrity PASS_WITH_P3 c2, design 4.0, persona 3.92 c2 (clarity 4/4/4). Next: Chicago christmas_days.
