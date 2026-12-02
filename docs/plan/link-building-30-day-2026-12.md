@@ -5,7 +5,10 @@ Owner session, 2026-12-02, under D66 (docs/plan/authority-2026-12.md). It builds
 ## What I changed from the handoff
 
 - **Weekend Wild citation not found.** On Dec 2 the live Chicago guide (getweekendwild.com/chicago/) has no "tripwise" text and no link to us. Its only research sources are Condé Nast Traveler and National Geographic. GSC's Links report may be stale, or the link may sit on a subpage. Before any "thanks for citing us" line, the owner opens the GSC Links report and finds the exact linking URL. The draft below works without that line.
-- **Las Vegas price pitch is too thin to lead.** The −24% figure is the median of 4 matched hotels, only 1 of which cost more. NYC is the strong finding: +98% median, all 6 matched hotels cost more, range +7% to +252%. Lead with NYC. Pitch Las Vegas only if a refresh gives 8 or more matched hotels.
+- **Las Vegas price pitch is too thin to lead.** I re-priced NYC and Las Vegas on Dec 2: 19 DataForSEO batches, about $0.60; the D8 ledger now stands at about $9 of $20.
+  - Las Vegas: still only 4 matched hotels. The median moved from −24% (Nov 22, 1 of 4 cost more) to −10% (Dec 2, 0 of 4 cost more). The direction holds, but the size isn't stable.
+  - NYC: the direction held in both reads. Nov 21: all 6 matched hotels cost more, typical +98%. Dec 2: all 4 matched hotels cost more, typical +128%, range +55% to +168%. On Dec 2, only 4 of the 12 hotels we track still showed a price for both Christmas nights.
+  - Lead with NYC. Las Vegas moves to wave 2 unless a wider hotel set gives 8 or more matches.
 - **Mommy Poppins is a weak first-wave fit.** Its December guide (Drew Kristofik, Nov 29) links only to its own pages. Its "What's open on Christmas?" sidebar points to its own articles. Keep it for a January tip, not a link ask.
 - **The study URL loses its finding on Dec 18.** The code removes a weekend set 7 days before its first night (`weekendLive`). After that, an editor's citation would point at a page that no longer shows the number. A frozen, dated "2026 edition" section is a blocker before pitching.
 
@@ -28,7 +31,7 @@ Owner session, 2026-12-02, under D66 (docs/plan/authority-2026-12.md). It builds
 ## Ranked 30-day plan
 
 1. **Dec 3–6: unblock the price pitch.**
-   - Re-price NYC and Las Vegas through the DataForSEO workflow (D8: $8.49 of $20 spent; this needs about $5–8). Widen NYC from 6 to up to 12 matched hotels and Las Vegas from 4 to up to 11.
+   - Done Dec 2: NYC and Las Vegas re-priced (receipts `docs/research/dataforseo-g18-{nyc,lv}-*-2026-12-02.json`). Still to do: point the study and the hotel pages at the Dec 2 receipts.
    - Add a frozen "2026 edition" section that keeps the dated rows after Dec 18.
    - Add a city-level CSV download, one chart and a visible "prices checked <date>" line (the audit flagged that the date is missing).
    - Release through normal QA and reviews.
@@ -51,7 +54,7 @@ Owner session, 2026-12-02, under D66 (docs/plan/authority-2026-12.md). It builds
 | 2 | **El Diario NY**, follow-up to its Nov 9 story on record NYC hotel rates. | Same-hotel family-of-4 rows for Christmas weekend vs a January weekend, the matched count, one chart, a CSV and a 3-line method. Spanish summary on request. | holidays/holiday-hotel-prices-family-of-4.html (2026 edition section) | Plan step 1 done. Numbers in the draft replaced with the refreshed ones. |
 | 3 | **Orlando Parenting Magazine**, "What's open in Orlando on Christmas Day". | 2026-confirmed Dec 24–25 open/closed list with official sources and family prices, from our Orlando Christmas page (released Dec 1). | holidays/orlando-christmas-with-kids.html | I couldn't load their page on Dec 2; check that it is still live and for which year. Re-read our Orlando facts that week. |
 | 4 | **Little Brits Abroad**, "San Diego with kids", where-to-stay section. The author covers Hotel del Coronado from its website ("only visited, not stayed"). | Our dated Hotel del Beach Village room facts (sleeps, kitchen, connecting) and 2–3 beachfront alternatives with kitchens, for families choosing between a rental and a hotel. | where-to-stay/san-diego-family-hotel-rooms.html | Low link odds: the post links no outside guides. Send as a helpful source note, not a link ask. |
-| 5 | **Las Vegas Review-Journal**, tourism reporter who covered Thanksgiving rates (Codex found this; I couldn't load the article). | Refreshed Las Vegas rows, if 8 or more hotels match. | holidays/holiday-hotel-prices-family-of-4.html | Refresh result. If fewer than 8 hotels match, swap in San Diego Family Magazine with the SD Christmas cost chart. |
+| 5 | **San Diego Family Magazine**, December holiday events roundup (Codex found this; I couldn't load it on Dec 2). Replaces the Las Vegas Review-Journal: the Dec 2 refresh still matched only 4 Las Vegas hotels. | A small chart of family-of-4 ticket estimates for events already in their roundup, with free options and parking or fee exclusions. | holidays/san-diego-christmas-with-kids.html | Check that the roundup is live. Re-read SD event prices that week (zoo and Safari Park were re-read Dec 1). |
 
 ## Facts and prices to refresh before outreach
 
@@ -96,7 +99,7 @@ Subject: NYC hotels for a family of 4: Christmas weekend vs January
 >
 > Following your Nov 9 story on record NYC hotel rates: we priced the same Manhattan and Brooklyn hotels for two adults and two kids (5 and 8) on Christmas weekend (Dec 25–27) and on a January weekend (Jan 22–24).
 >
-> Christmas weekend cost more at all [6] hotels we could match. The typical hotel was up [98%], and the range ran from [+7%] to [+252%]. For example, the New York Marriott Marquis was [$824] for two nights in January and [$1,814] at Christmas. Prices are Google Hotels results we pulled on [Nov 21]. Taxes and fees may be extra, and room types vary.
+> Christmas weekend cost more every time we checked. On Dec 2, only 4 of the 12 hotels we track still showed a price for both Christmas nights. All 4 cost more than the January weekend, typically +128% (from +55% to +168%). For example, the New York Marriott Marquis was $824 for two nights in January and $1,921 over Christmas. Our Nov 21 check had the same pattern: 6 of 6 hotels cost more, typically +98%. Prices are Google Hotels results for that party. Taxes and fees may be extra, and room types vary.
 >
 > I can send the hotel-by-hotel rows, a CSV and a chart, and a short summary in Spanish if that's useful.
 >
@@ -105,4 +108,4 @@ Subject: NYC hotels for a family of 4: Christmas weekend vs January
 > Apoorva Garg
 > Family Tripwise
 
-Bracketed figures are the Nov 21 sample. Replace them with the refreshed numbers before sending.
+The figures are the Dec 2 read. Send only after the study page shows these numbers in its frozen 2026 edition (plan step 1), and re-check them if more than a week has passed.
