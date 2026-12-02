@@ -53,6 +53,49 @@
         "source_note": "",
         "items": []
       },
+      "christmas_days": {
+        "until": "2026-12-25",
+        "eve_unknown": true,
+        "unknown_short": {
+          "del-lightshow": "Hotel del light show",
+          "skating-by-the-sea": "Skating by the Sea (Hotel del)",
+          "lightscape": "Lightscape (Botanic Garden, Encinitas)",
+          "seaworld-christmas": "SeaWorld Christmas Celebration",
+          "legoland-bricktacular": "LEGOLAND Christmas Bricktacular"
+        },
+        "items": [
+          {
+            "id": "jungle-bells",
+            "short": "San Diego Zoo",
+            "read": "2026-12-02",
+            "dec24": "Santa's Factory noon to 4 p.m.; no Jungle Bells that night",
+            "dec25": "open",
+            "dec25_note": "Jungle Bells lights to 8 p.m.; Santa's Factory noon to 8 p.m.; daytime zoo hours not posted"
+          },
+          {
+            "id": "del-lightshow",
+            "short": "Hotel del Coronado Santa photos",
+            "dec24": "last day (book a slot; hours not posted)"
+          },
+          {
+            "id": "wild-holidays",
+            "short": "Wild Holidays evenings (Safari Park)",
+            "read": "2026-11-04",
+            "dec24": "closed",
+            "dec24_note": "not on its event dates",
+            "dec25": "closed",
+            "dec25_note": "not on its event dates; daytime park hours not posted"
+          },
+          {
+            "id": "jingle-jets",
+            "short": "Jingle Jets evenings (USS Midway)",
+            "dec24": "closed",
+            "dec24_note": "not on its list of nights",
+            "dec25": "closed",
+            "dec25_note": "not on its list of nights"
+          }
+        ]
+      },
       "events": [
         {
           "id": "december-nights",
@@ -310,7 +353,7 @@
           "kids": [
             "A short 10-minute show; the 5 p.m. show suits an early bedtime",
             {
-              "text": "Photos with Santa on Dec 4-6, 11-13 and 18-24 are booked separately and may cost money: reserve one slot per family; one printed 5x7 photo included",
+              "text": "Photos with Santa on Dec 4 to 6, Dec 11 to 13 and Dec 18 to 24 are booked separately and may cost money: reserve one slot per family; one printed 5x7 photo included",
               "until": "2026-12-24"
             }
           ],
@@ -395,12 +438,20 @@
               "from": "2026-12-07",
               "until": "2026-12-13"
             },
+            {
+              "text": "Santa's Factory: Dec 18 to 23, noon to 8 p.m.",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Santa's Factory: Christmas Eve noon to 4 p.m. (no Jungle Bells that night); Christmas Day noon to 8 p.m.",
+              "until": "2026-12-25"
+            },
             "We didn't confirm which Value Days fall in these dates."
           ],
           "observed_on": "2026-11-01",
           "sources": [
             {
-              "label": "Jungle Bells (read Nov 4)",
+              "label": "Jungle Bells (read Dec 2)",
               "url": "https://zoo.sandiegozoo.org/jungle-bells"
             },
             {
@@ -486,7 +537,13 @@
           "extra": "Optional safaris. We didn't see a parking price.",
           "extra_stale": "Optional safaris. We didn't see a parking price.",
           "cost_note": "Activities are included with admission or membership.",
-          "watch": "Many habitats and the Africa Tram close before dark; the park suggests arriving early. Santa's hours differ by date; he takes breaks.",
+          "watch": [
+            "Many habitats and the Africa Tram close before dark; the park suggests arriving early. Santa's hours differ by date; he takes breaks.",
+            {
+              "text": "No Wild Holidays evenings on Christmas Eve or Christmas Day (not on its dates).",
+              "until": "2026-12-25"
+            }
+          ],
           "observed_on": "2026-11-01",
           "sources": [
             {
@@ -575,6 +632,10 @@
             {
               "text": "Dec 5 is a dog night.",
               "until": "2026-12-05"
+            },
+            {
+              "text": "No nights on Christmas Eve or Christmas Day (not on its list).",
+              "until": "2026-12-23"
             },
             "Rain or shine, no refunds or exchanges."
           ],

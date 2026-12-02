@@ -666,8 +666,19 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(bosSection, /Might be open Thu Dec 24 and Fri Dec 25, check first:<\/strong> <a href="#nutcracker">/);
   assert.doesNotMatch(bosSection, /#pru-santa|#first-night|<details/);
   assert.equal(holidayCityPage("boston", data, "2026-12-26").includes("holiday-xmas-title"), false);
-  // Cities with no block yet: no section.
-  assert.equal(holidayCityPage("san-diego", data, "2026-12-01").includes("holiday-xmas-title"), false);
+  // San Diego (12-02): zoo open Dec 25 (Jungle Bells + Santa's Factory, read Dec 2); Midway and Safari Park evenings not on either day.
+  assert.deepEqual(validateChristmasDays(data.cities["san-diego"]), []);
+  const sdSection = holidayCityPage("san-diego", data, "2026-12-02").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
+  assert.match(sdSection, /Open Fri Dec 25:<\/strong> <a href="#jungle-bells">San Diego Zoo<\/a> \(Jungle Bells lights to 8 p\.m\./);
+  assert.match(sdSection, /Closed Fri Dec 25:<\/strong>[^\n]*#wild-holidays[^\n]*#jingle-jets/);
+  assert.match(sdSection, /#jungle-bells">San Diego Zoo<\/a>: Santa&#39;s Factory noon to 4 p\.m\./);
+  const sdUnknown = sdSection.match(/<details[\s\S]*?<\/details>/)[0];
+  assert.match(sdUnknown, /5 outings[\s\S]*LEGOLAND Christmas Bricktacular/);
+  assert.doesNotMatch(sdUnknown, /#jungle-bells|#wild-holidays|#jingle-jets|#holiday-wonderland|#north-pole-limited/);
+  assert.match(sdSection, /as we read them, Nov 4 to Dec 2;/);
+  assert.doesNotMatch(sdSection, /\$\d/);
+  assert.equal(holidayCityPage("san-diego", data, "2026-12-25").includes("Christmas Eve, Thu"), false);
+  assert.equal(holidayCityPage("san-diego", data, "2026-12-26").includes("holiday-xmas-title"), false);
   const bad = { ...nyc, christmas_days: { until: "2026-12-24", skip: ["nope"], items: [{ id: "rockefeller-tree", dec25: "maybe" }, { id: "met-christmas-tree", dec24: "$5 entry" }, { id: "bryant-park-rink", dec25: "open" }, { id: "lightscape", dec24: "x", dec25_note: "y" }] } };
   const errors = validateChristmasDays(bad).join("\n");
   assert.match(errors, /until must be an ISO Dec 25/);
