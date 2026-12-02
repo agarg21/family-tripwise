@@ -146,6 +146,72 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-c1d00def36",
+      "city": "Orlando",
+      "title": "College Park throws a Holiday on the Drive this week",
+      "links": [
+        {
+          "outlet": "Orlando Weekly",
+          "url": "https://www.orlandoweekly.com/arts/things-to-do/college-park-throws-a-holiday-on-the-drive-this-week/",
+          "published": "2026-12-02T06:04Z"
+        }
+      ],
+      "first_seen": "2026-12-02T06:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:college park"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-e9f3bc8efa",
+      "city": "Washington DC",
+      "title": "Commission thinks a Smithsonian Asian Pacific American museum is not far off",
+      "links": [
+        {
+          "outlet": "WTOP (DC)",
+          "url": "https://wtop.com/national/2026/12/commission-thinks-a-smithsonian-asian-pacific-american-museum-is-not-far-off/",
+          "published": "2026-12-02T05:01Z"
+        }
+      ],
+      "first_seen": "2026-12-02T06:04Z",
+      "signals": {
+        "fit": [
+          "city:Washington DC",
+          "topic:museum"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:wednesday"
+        ]
+      },
+      "matched_terms": [
+        "museum",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
