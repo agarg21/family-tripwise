@@ -688,3 +688,13 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(errors, /bryant-park-rink: its record says nothing about Dec 24 or 25/);
   assert.match(errors, /lightscape: dec25_note needs dec25/);
 });
+
+test("Orlando Holiday on the Drive (city page read Dec 2): card and news line drop after Dec 3", () => {
+  const dec2 = holidayCityPage("orlando", undefined, "2026-12-02");
+  assert.ok(dec2.includes('id="holiday-on-the-drive"'));
+  assert.ok(dec2.includes("Thu Dec 3, 2026, 5 to 9 p.m."));
+  assert.ok(/College Park(&#39;|'|’)s one-night holiday event/.test(dec2));
+  const dec4 = holidayCityPage("orlando", undefined, "2026-12-04");
+  assert.ok(!/one-night holiday event/.test(dec4));
+  assert.ok(!dec4.includes('id="holiday-on-the-drive"'));
+});

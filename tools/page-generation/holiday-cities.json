@@ -1585,6 +1585,32 @@
           ]
         },
         {
+          "id": "holiday-on-the-drive",
+          "name": "Holiday on the Drive in College Park",
+          "place": "Edgewater Drive, College Park, Orlando",
+          "dates": "Thu Dec 3, 2026, 5 to 9 p.m.",
+          "start_on": "2026-12-03",
+          "end_on": "2026-12-03",
+          "table_when": "Thu Dec 3, 5 to 9 p.m.",
+          "answer_when": "Thu Dec 3",
+          "cost_note": "No entry price on the city's page, and it doesn't say if carriage rides or crafts cost extra.",
+          "kids": [
+            "Santa Claus, a snow slide and hands-on activities for kids",
+            "Carolers, carriage rides, arts and crafts, live music and food trucks"
+          ],
+          "extra": "The city page lists no parking or transit details.",
+          "extra_stale": "The city page lists no parking or transit details.",
+          "extra_label": "Getting there",
+          "watch": "A one-evening event run by The Drive College Park. The city page lists no Santa hours, snow-slide ages or stroller rules.",
+          "observed_on": "2026-12-02",
+          "sources": [
+            {
+              "label": "City of Orlando: Holiday on the Drive 2026 (read Dec 2)",
+              "url": "https://www.orlando.gov/Events/Holiday-on-the-Drive-2026"
+            }
+          ]
+        },
+        {
           "id": "jingle-eve",
           "name": "Jingle Eve in Ivanhoe Village",
           "place": "Gaston Edwards Park and Orange Avenue / Virginia Drive, Ivanhoe Village",
@@ -1646,6 +1672,12 @@
         }
       ],
       "news": [
+        {
+          "until": "2026-12-03",
+          "name": "Holiday on the Drive",
+          "text": "College Park's one-night holiday event is Thu Dec 3, 5 to 9 p.m. on Edgewater Drive, with Santa and a snow slide; entry price not posted (per the city).",
+          "href": "#holiday-on-the-drive"
+        },
         {
           "until": "2026-11-21",
           "name": "Jingle Eve",
@@ -3377,31 +3409,31 @@
           "href": "#amnh-origami-tree"
         },
         {
-         "until": "2026-12-02",
-         "name": "Gridlock Alert days",
-         "text": "NYC DOT names Wed-Fri Dec 2-4, Tue-Fri Dec 8-11 and 15-18, and Wed Dec 23; it urges visitors not to drive then (NYC DOT, read Dec 1). Take the subway or bus to the tree and windows.",
-         "href": "https://www.nyc.gov/html/dot/html/pr2026/nyc-dot-announce-gridlock-alert.shtml"
+          "until": "2026-12-02",
+          "name": "Gridlock Alert days",
+          "text": "NYC DOT names Wed-Fri Dec 2-4, Tue-Fri Dec 8-11 and 15-18, and Wed Dec 23; it urges visitors not to drive then (NYC DOT, read Dec 1). Take the subway or bus to the tree and windows.",
+          "href": "https://www.nyc.gov/html/dot/html/pr2026/nyc-dot-announce-gridlock-alert.shtml"
         },
         {
-         "until": "2026-12-03",
-         "from": "2026-12-03",
-         "name": "Gridlock Alert days",
-         "text": "NYC DOT names Thu-Fri Dec 3-4, Tue-Fri Dec 8-11 and 15-18, and Wed Dec 23; it urges visitors not to drive then (NYC DOT, read Dec 1). Take the subway or bus to the tree and windows.",
-         "href": "https://www.nyc.gov/html/dot/html/pr2026/nyc-dot-announce-gridlock-alert.shtml"
+          "until": "2026-12-03",
+          "from": "2026-12-03",
+          "name": "Gridlock Alert days",
+          "text": "NYC DOT names Thu-Fri Dec 3-4, Tue-Fri Dec 8-11 and 15-18, and Wed Dec 23; it urges visitors not to drive then (NYC DOT, read Dec 1). Take the subway or bus to the tree and windows.",
+          "href": "https://www.nyc.gov/html/dot/html/pr2026/nyc-dot-announce-gridlock-alert.shtml"
         },
         {
-         "until": "2026-12-04",
-         "from": "2026-12-04",
-         "name": "Gridlock Alert days",
-         "text": "NYC DOT names Fri Dec 4, Tue-Fri Dec 8-11 and 15-18, and Wed Dec 23; it urges visitors not to drive then (NYC DOT, read Dec 1). Take the subway or bus to the tree and windows.",
-         "href": "https://www.nyc.gov/html/dot/html/pr2026/nyc-dot-announce-gridlock-alert.shtml"
+          "until": "2026-12-04",
+          "from": "2026-12-04",
+          "name": "Gridlock Alert days",
+          "text": "NYC DOT names Fri Dec 4, Tue-Fri Dec 8-11 and 15-18, and Wed Dec 23; it urges visitors not to drive then (NYC DOT, read Dec 1). Take the subway or bus to the tree and windows.",
+          "href": "https://www.nyc.gov/html/dot/html/pr2026/nyc-dot-announce-gridlock-alert.shtml"
         },
         {
-         "until": "2026-12-08",
-         "from": "2026-12-05",
-         "name": "Gridlock Alert days",
-         "text": "NYC DOT names Tue-Fri Dec 8-11 and 15-18, and Wed Dec 23; it urges visitors not to drive then (NYC DOT, read Dec 1). Take the subway or bus to the tree and windows.",
-         "href": "https://www.nyc.gov/html/dot/html/pr2026/nyc-dot-announce-gridlock-alert.shtml"
+          "until": "2026-12-08",
+          "from": "2026-12-05",
+          "name": "Gridlock Alert days",
+          "text": "NYC DOT names Tue-Fri Dec 8-11 and 15-18, and Wed Dec 23; it urges visitors not to drive then (NYC DOT, read Dec 1). Take the subway or bus to the tree and windows.",
+          "href": "https://www.nyc.gov/html/dot/html/pr2026/nyc-dot-announce-gridlock-alert.shtml"
         },
         {
           "until": "2026-12-07",
