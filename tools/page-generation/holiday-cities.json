@@ -109,20 +109,21 @@
           "cost_note": "Free: the city calls it its largest free holiday festival.",
           "kids": [
             "Saturday starts at noon, so little ones can go in daylight",
-            "SeaWorld family activities and photo spot at the Palm Stage"
+            "SeaWorld family activities and photo spot at the Palm Stage",
+            "Kids 18 and under ride MTS buses and trolleys free with a Youth PRONTO card or app"
           ],
-          "extra": "Food. We didn't see a parking price.",
-          "extra_stale": "Food. We didn't see a parking price.",
-          "watch": "Last year's city page listed free shuttles from City College, downtown and Little Italy; the 2026 page wasn't updated when we read it, so check before relying on them. We found no stroller rules.",
-          "observed_on": "2026-11-04",
+          "extra": "Food. Parking is free in the City College garages, next to a shuttle stop; we didn't see other parking prices.",
+          "extra_stale": "Food. Parking is free in the City College garages, next to a shuttle stop; we didn't see other parking prices.",
+          "watch": "Free shuttles run from City College (16th & B), downtown (3rd Ave & A St) and Little Italy (Beech & Kettner); the last one in leaves at 8:30 p.m., the last one back at 10:15 p.m. No stroller rules posted.",
+          "observed_on": "2026-11-24",
           "sources": [
             {
-              "label": "City of San Diego",
+              "label": "City of San Diego (read Nov 24)",
               "url": "https://www.sandiego.gov/december-nights"
             },
             {
-              "label": "Shuttles (2025 page)",
-              "url": "https://www.sandiego.gov/december-nights/getting-there/shuttles"
+              "label": "2026 Getting There guide (read Dec 2)",
+              "url": "https://www.sandiego.gov/sites/default/files/2026-11/bpdn-getting-there.pdf"
             }
           ],
           "event_markup": {
