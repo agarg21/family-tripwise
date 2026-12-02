@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-02 transactions=10
-run: {id: 2026-12-02T15:04:32Z, started_at: 2026-12-02T15:04:32Z}
-last_public_release: 28cd3ca3 P3 sweep: past dates drop from 7 Christmas city pages via dated parts (live)
+today: 2026-12-02 transactions=11
+run: none
+last_public_release: 74706a92 G16 trend: NYC Gansevoort Forest free card + news line (live)
 active: none
 
 ## Holds (what, unblock)
@@ -28,8 +28,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 33 in 11-30 snapshot (109 page rows; 11-29 had 195) | ≥7 |
 
 ## Last run
+- 12-02 15:04Z released 74706a92 (live): G16 trend NYC Gansevoort Forest (Meatpacking District page read Dec 2): free card (open plazas, no ticket listed; end_unconfirmed, District says "Sunday, January 18" but Jan 18, 2027 is a Monday) + news line to Dec 9. 3 flags closed (Hyde Park mail center, Orlando KrampusFest not built). Integrity FAIL c1 (news credited "free" to District) -> PASS_WITH_P3 c2; persona 4.25; design 4.0. Next flags: Columbus Circle market (NYC), SA hospital donation days.
 - 12-02 14:04Z released 28cd3ca3 (live): staleness sweep (D4) on 7 Christmas city pages. Generator: dates/table_when/answer_when/extra/cost_note take dated parts; validator checks parts reach end_on. Past one-offs gone (Alamo Nov 28, Thanksgiving closures, Nov kids nights, Dec 1 sensory) and lists now shrink daily (Summerlin nights left, Mickey's party, ZooLights). Integrity PASS_WITH_P3 c3, persona 4.0 c2 (4/4/4 all), design 4.0 c1. New trend flags (3) for next run.
 - 12-02 13:04Z released ad33f628 (live): past-date clauses removed from 4 "Good to know" lines (SA Alamo Nov 28 closure, Chicago Garfield Thanksgiving, Busch Tampa Nov 13 lighting, Six Flags GA Nov 20 passholders). Manhattan menorah: no 2026 schedule (chabad.org listing undated). Integrity PASS_WITH_P3, persona 4.08 (clarity 4/5/4), design 4.0.
 - 12-02 12:04Z released da09e5df (live): SD December Nights (Dec 4-5) card + /this-week/ item use the 2026 city Getting There guide (read Dec 2): free shuttles from City College/downtown/Little Italy, last to park 8:30 p.m., last back 10:15 p.m.; free City College garages; kids 18 and under ride MTS free (Youth PRONTO). Replaces the "2025 shuttles" caution. Integrity PASS_WITH_P3, persona 4.08 (clarity 4/4/4), design 4.0 (all c1; P3s fixed).
 - 12-02 11:05Z released 1d7c1653 (live): G05 daily sweep. /this-week/ daily refresh had no change; queued Dec 3 posts (Mingei Skate Craft, JetBlue peak bags, Chicago ZooLights; cards 200). No queue had been written since Nov 25 (Nov 26-Dec 2 posted nothing): G05 must queue the next day each ET day. `changes` phases: JetBlue drops past Nov 19-30, Mingei drops Thanksgiving, ZooLights post gives Dec 14 booking time (Dec 7, 11 a.m. CT). Integrity PASS_WITH_P3 c2, persona 3.98 c2 (clarity 4 all), design 3.86 c2 (D34).
-- 12-02 10:04Z G16 row 11 winter-break deals scan (docs/research/winter-break-deals-2026-12-02.md): LEGOLAND CA Ultimate Holiday Sleepover (from $144 pp/night, stays to Jan 2) chosen; DataForSEO Dec 26 hotel request committed (4 searches, ~$0.02); card from Dec 7 (ticket $ after the Dec 6 sale). Great Wolf unpriced, Club Med flash sale ended. No site change.
