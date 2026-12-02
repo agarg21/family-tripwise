@@ -424,7 +424,7 @@ test("NYC Origami Holiday Tree at AMNH (re-read Dec 1): ≈ $118 for 4 outside N
   const card = page.match(/id="amnh-origami-tree"[\s\S]*?<\/article>/)[0];
   assert.match(card, /≈ \$118/);
   assert.match(card, /2 × \$37 \+ 2 × \$22/);
-  assert.match(card, /On view to January 20, per the museum&#39;s exhibitions list/);
+  assert.match(card, /2026 to January 20, per the museum&#39;s exhibitions list/);
   assert.match(card, /prints the end as &quot;January 20, 2026&quot;, likely meaning 2027/);
   assert.doesNotMatch(card, /unless noted/);
   assert.match(page, /NY residents ≈ \$78/);
