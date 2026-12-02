@@ -41,18 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l7d0fd8704ff0": "2026-12-02T00:00Z",
-    "tb129f65de1ea": "2026-12-02T00:00Z",
-    "l2ab84b21e1e3": "2026-12-02T00:00Z",
-    "t4491a0c30c4a": "2026-12-02T00:00Z",
-    "lad777ec683f3": "2026-12-02T00:00Z",
-    "tfe76e0bff9fc": "2026-12-02T00:00Z",
-    "l2e4b274dd6eb": "2026-12-02T00:00Z",
-    "t25047c529f5d": "2026-12-02T00:00Z",
-    "l272aa145c28a": "2026-12-02T00:00Z",
-    "tb9aa6ad01904": "2026-12-02T00:00Z",
-    "la132fa1a42e9": "2026-12-02T00:00Z",
-    "t34ef6fc1e6b5": "2026-12-02T00:00Z",
     "l94cae5f752a3": "2026-12-02T02:00Z",
     "tc21bc35f01e0": "2026-12-02T02:00Z",
     "l31d0450d94e4": "2026-12-02T02:00Z",
@@ -550,9 +538,14 @@
     "l49ee747f67fb": "2026-12-06T23:00Z",
     "t81329233c99b": "2026-12-06T23:00Z",
     "ld97150f84850": "2026-12-06T23:00Z",
-    "t7991eb468e98": "2026-12-06T23:00Z"
+    "t7991eb468e98": "2026-12-06T23:00Z",
+    "l5b9a5fe104c5": "2026-12-07T00:00Z",
+    "tf94db08f378e": "2026-12-07T00:00Z",
+    "l13a800fdac21": "2026-12-07T00:00Z",
+    "t4491a0c30c4a": "2026-12-07T00:00Z"
   },
   "recent": [
+    {"k":"5b9a5fe104c5","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/n-j-man-grateful-to-be-able-to-sing-again-after-double-lung-transplant/","h":"N.J. man grateful to be able to sing again after double lung transplant","p":"2026-12-01T23:46Z","fs":"2026-12-02T00:05Z","t":"2026-12-01T23:46Z","s":6,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"49ee747f67fb","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/arts/sports-and-recreation/spurs-fans-in-san-antonio-wont-be-able-to-watch-new-series-about-manu-ginobilis-life/","h":"Spurs fans in San Antonio won't be able to watch new series about Manu Ginóbili's life","p":"2026-12-01T23:00Z","fs":"2026-12-01T23:04Z","t":"2026-12-01T23:00Z","s":6,"g":{"fit":["city:San Antonio","topic:disney"],"novelty":["new","first","published<24h"],"actionable":[]}},
     {"k":"ae8bc36048d3","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/nyc-december-gridlock-alert-days/","h":"New York City's 12 December gridlock alert days begin tomorrow, and the DOT is urging drivers across all five boroughs…","p":"2026-12-01T22:40Z","fs":"2026-12-01T23:04Z","t":"2026-12-01T22:40Z","s":7,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["new","published<24h"],"actionable":["date:tomorrow"]},"b":["instagram"],"f":"t-7aee710cd9","pr":"normal"},
     {"k":"d97150f84850","c":"Washington DC","o":"secretdc.com","n":"Secret DC","u":"https://secretdc.com/step-afrika-holiday-live-show-dc/","h":"The world's first stepping holiday show returns to D.C.'s Arena Stage with a drum-major Nutcracker and a 50-year Go-Go…","p":"2026-12-01T22:30Z","fs":"2026-12-01T23:04Z","t":"2026-12-01T22:30Z","s":8,"g":{"fit":["city:Washington DC","topic:holiday,nutcracker"],"novelty":["first","returns","returning","published<24h"],"actionable":["date:december 4","place:d c 's arena"]},"b":["sold out"],"e":["d c 's arena"],"f":"t-e550bd45fa","pr":"normal"},
@@ -572,7 +565,6 @@
     {"k":"08d082488ff3","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/trader-joes-mini-totes-2026-holiday-jewel-tones/","h":"Trader Joe's viral $2.99 mini totes return to NYC tomorrow in holiday jewel tones","p":"2026-12-01T17:46Z","fs":"2026-12-01T18:05Z","t":"2026-12-01T17:46Z","s":8,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["first","2026","published<24h"],"actionable":["date:tomorrow","price:$2"]},"b":["viral"],"f":"t-979ee04721","pr":"normal"},
     {"k":"63b31c385979","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/arts/things-to-do/santas-working-overtime-at-floridas-first-spirit-christmas-store/","h":"Santa's working overtime at Florida's first Spirit Christmas store","p":"2026-12-01T17:10Z","fs":"2026-12-01T18:05Z","t":"2026-12-01T17:10Z","s":7,"g":{"fit":["city:Orlando","topic:santa,christmas"],"novelty":["first","published<24h"],"actionable":["place:garden village mall"]},"e":["garden village mall"],"f":"t-618c171208","pr":"normal"},
     {"k":"5d38bbafcf58","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/dazzling-nights-shines-leu-gardens-orlando/EJ55SKWZ75FWPOWC7IEAMLHJ2Y/","h":"'Dazzling Nights' shines at Leu Gardens in Orlando","p":"2026-12-01T17:09Z","fs":"2026-12-01T18:05Z","t":"2026-12-01T17:09Z","s":5,"g":{"fit":["city:Orlando","topic:holiday"],"novelty":["published<24h"],"actionable":["place:leu gardens"]},"e":["leu gardens","orlando's leu gardens"]},
-    {"k":"b7390d91d6f8","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/arts/orlando-theme-parks/iaapa-expo-returned-to-occc-with-some-surprising-and-hopeful-trends/","h":"IAAPA Expo returned to OCCC, with some surprising and hopeful trends","p":"2026-12-01T17:00Z","fs":"2026-12-01T17:05Z","t":"2026-12-01T17:00Z","s":7,"g":{"fit":["city:Orlando","topic:theme park"],"novelty":["first","published<24h"],"actionable":["place:orange county convention center"]},"e":["orange county convention center"],"f":"t-093b6d051c","pr":"normal"},
-    {"k":"512aafc130bc","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/community/san-antonio-military-family-children-book-roxie-cat/273-b5c7e5e8-949c-4be7-9871-6e8e4246ad79","h":"San Antonio military family releases first children's book starring beloved cat","p":"2026-12-01T16:58Z","fs":"2026-12-01T17:05Z","t":"2026-12-01T16:58Z","s":6,"g":{"fit":["city:San Antonio","family:family"],"novelty":["first","published<24h"],"actionable":[]}}
+    {"k":"b7390d91d6f8","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/arts/orlando-theme-parks/iaapa-expo-returned-to-occc-with-some-surprising-and-hopeful-trends/","h":"IAAPA Expo returned to OCCC, with some surprising and hopeful trends","p":"2026-12-01T17:00Z","fs":"2026-12-01T17:05Z","t":"2026-12-01T17:00Z","s":7,"g":{"fit":["city:Orlando","topic:theme park"],"novelty":["first","published<24h"],"actionable":["place:orange county convention center"]},"e":["orange county convention center"],"f":"t-093b6d051c","pr":"normal"}
   ]
 }
