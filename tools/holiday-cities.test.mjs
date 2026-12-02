@@ -636,6 +636,16 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.doesNotMatch(lvSection, /<details/);
   assert.equal(holidayCityPage("las-vegas", data, "2026-12-26").includes("holiday-xmas-title"), false);
   assert.doesNotMatch(holidayCityPage("las-vegas", data, "2026-12-25"), /Christmas Eve, Thu|Closed Thu Dec 24/);
+  // San Antonio: zoo (Locals Day) and The Rock (daily, no Christmas closure listed) open Dec 25; 4 Eve facts; unknown_short in the collapsed list.
+  assert.deepEqual(validateChristmasDays(data.cities["san-antonio"]), []);
+  const saSection = holidayCityPage("san-antonio", data, "2026-12-01").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
+  assert.match(saSection, /Open Fri Dec 25:<\/strong><ul><li><a href="#zoo-lights">San Antonio Zoo<\/a>: open by day[^\n]*<li><a href="#rock-holidays">Rink at The Rock<\/a>: 11 a\.m\. to 10 p\.m\./);
+  assert.match(saSection, /#rock-holidays">Rink at The Rock<\/a>: closes 7 p\.m\./);
+  assert.match(saSection, /as we read them, Nov 9 to Nov 19;/);
+  const saUnknown = saSection.match(/<details[\s\S]*?<\/details>/)[0];
+  assert.match(saUnknown, /Christmas Eve and Day hours not posted: 5 outings[\s\S]*#seaworld">Christmas Celebration \(SeaWorld\)<\/a>/);
+  assert.doesNotMatch(saUnknown, /#zoo-lights|#rock-holidays|#caverns|#bass-pro-santa|#holidays-at-hemisfair/);
+  assert.doesNotMatch(saSection, /\$\d/);
   // Other cities have no block yet: no section.
   assert.equal(holidayCityPage("boston", data, "2026-12-01").includes("holiday-xmas-title"), false);
   const bad = { ...nyc, christmas_days: { until: "2026-12-24", skip: ["nope"], items: [{ id: "rockefeller-tree", dec25: "maybe" }, { id: "met-christmas-tree", dec24: "$5 entry" }, { id: "bryant-park-rink", dec25: "open" }, { id: "lightscape", dec24: "x", dec25_note: "y" }] } };

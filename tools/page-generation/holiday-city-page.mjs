@@ -197,6 +197,7 @@ function christmasDaysSection(city, events, today, link) {
   // More than 3 Christmas Eve items: one per line (design P3, NYC 12-01); up to 3 stay on one line.
   // One closing period for the line, even when the last item ends in "p.m." (no "..").
   const end = (v) => v.replace(/[.\s]+$/, "");
+  // Two or more open on Dec 25: one per line, like the Eve list (persona/design P2-P3, San Antonio 12-02).
   const openDay = items.filter((it) => it.dec25 === "open");
   const closedDay = items.filter((it) => it.dec25 === "closed");
   // The Christmas Eve line leaves after Dec 24 (no past dates on the page).
@@ -218,6 +219,8 @@ function christmasDaysSection(city, events, today, link) {
   // unknown_inline (persona P2, Las Vegas 12-01): opt-in; when no outing is confirmed open on Dec 25, name the unknowns as a visible
   // "Might be open" line instead of a collapsed list, so the page answers Christmas Day in plain words.
   // unknown_short: a shorter name for an unknown outing in that line (Summerlin: Santa ends Dec 24, the rink and train run on).
+  // The collapsed list uses unknown_short too (San Antonio 12-02: "Christmas Celebration" alone doesn't say SeaWorld).
+  const unknownLink = (ev) => (block.unknown_short?.[ev.id] ? `<a href="#${e(ev.id)}">${e(block.unknown_short[ev.id])}</a>` : link(ev));
   const inline = Boolean(block.unknown_inline) && !openDay.length && running.length > 0;
   const reads = items.map((it) => it.read ?? open.get(it.id).observed_on).sort();
   const readSpan = reads[0] === reads.at(-1) ? short(reads[0]) : `${short(reads[0])} to ${short(reads.at(-1))}`;
@@ -227,11 +230,11 @@ function christmasDaysSection(city, events, today, link) {
         <ul class="holiday-picks">
           ${eveItems.length > 3 ? `<li><strong>Christmas Eve, ${e(day(eve))}:</strong><ul>${eveItems.map((it) => `<li>${shortLink(it)}: ${e(it.dec24)}</li>`).join("")}</ul></li>` : eveItems.length ? `<li><strong>Christmas Eve, ${e(day(eve))}:</strong> ${end(eveItems.map((it) => `${shortLink(it)}: ${e(it.dec24)}`).join("; "))}.</li>` : ""}${eveClosed.length ? `
           <li><strong>Closed ${e(day(eve))}:</strong> ${eveClosed.map(namedEve).join("; ")}.</li>` : ""}
-          ${openDay.length ? `<li><strong>Open ${e(day(xmas))}:</strong> ${openDay.map(named).join("; ")}.</li>` : ""}
+          ${openDay.length > 1 ? `<li><strong>Open ${e(day(xmas))}:</strong><ul>${openDay.map((it) => `<li>${shortLink(it)}${it.dec25_note ? `: ${e(it.dec25_note)}` : ""}</li>`).join("")}</ul></li>` : openDay.length ? `<li><strong>Open ${e(day(xmas))}:</strong> ${openDay.map(named).join("; ")}.</li>` : ""}
           ${closedDay.length ? `<li><strong>Closed ${e(day(xmas))}:</strong> ${closedDay.map(named).join("; ")}.</li>` : ""}${inline ? `
           <li><strong>Might be open ${eveToo ? `${e(day(eve))} and ` : ""}${e(day(xmas))}, check first:</strong> ${running.map((ev) => `<a href="#${e(ev.id)}">${e(block.unknown_short?.[ev.id] ?? ev.name)}</a>`).join("; ")} (no Christmas ${eveToo ? "Eve or Day " : ""}hours posted).</li>` : ""}
         </ul>${running.length && !inline ? `
-        <details class="holiday-news-more"><summary>${unknownLabel} hours not posted${unknownTail}: ${running.length === 1 ? "1 outing" : `${running.length} outings`} in season then</summary><p class="holiday-note">Some run on select dates only. Their cards show dates and regular hours where posted; check before you go.</p><ul class="holiday-picks">${running.map((ev) => `<li>${link(ev)}</li>`).join("")}</ul></details>` : ""}
+        <details class="holiday-news-more"><summary>${unknownLabel} hours not posted${unknownTail}: ${running.length === 1 ? "1 outing" : `${running.length} outings`} in season then</summary><p class="holiday-note">Some run on select dates only. Their cards show dates and regular hours where posted; check before you go.</p><ul class="holiday-picks">${running.map((ev) => `<li>${unknownLink(ev)}</li>`).join("")}</ul></details>` : ""}
         <p class="holiday-note">From the organizers' pages as we read them, ${readSpan}; each card shows its sources. Holiday hours change, so check the day before.</p>
       </section>
 `;

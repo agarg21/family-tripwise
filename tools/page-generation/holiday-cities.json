@@ -1737,6 +1737,46 @@
           "why": "Whole-day parks where the holiday shows and lights come with admission on select dates."
         }
       ],
+      "christmas_days": {
+        "until": "2026-12-25",
+        "eve_unknown": true,
+        "unknown_short": {
+          "six-flags": "Holiday in the Park (Six Flags Fiesta Texas)",
+          "seaworld": "Christmas Celebration (SeaWorld)",
+          "illuminate": "Illuminate (Botanical Garden)",
+          "jw-ice": "ice! (JW Marriott Hill Country)"
+        },
+        "skip": [
+          "holidays-at-hemisfair"
+        ],
+        "items": [
+          {
+            "id": "zoo-lights",
+            "short": "San Antonio Zoo",
+            "read": "2026-11-09",
+            "dec24": "Santa photos until 5 p.m.; Zoo Lights evening hours not posted",
+            "dec25": "open",
+            "dec25_note": "open by day (its calendar lists Dec 25 as a Locals Day; see the Zoo Lights card); Zoo Lights evening hours not posted"
+          },
+          {
+            "id": "rock-holidays",
+            "short": "Rink at The Rock",
+            "dec24": "closes 7 p.m.",
+            "dec25": "open",
+            "dec25_note": "11 a.m. to 10 p.m. on its daily schedule; no Christmas Day closure listed"
+          },
+          {
+            "id": "magik-grinch",
+            "short": "Grinch musical (Magik Theatre)",
+            "dec24": "last day, showtimes not listed (check the theater's calendar)"
+          },
+          {
+            "id": "bass-pro-santa",
+            "short": "Bass Pro Santa",
+            "dec24": "last day, hours not listed (times on its booking page)"
+          }
+        ]
+      },
       "also": {
         "observed_on": "2026-11-04",
         "source_label": "Visit San Antonio holiday guide",
