@@ -6317,13 +6317,12 @@
           "cost_basis": "$21 a person with proof of Illinois residency, $25 otherwise, age 1 and up",
           "kids": [
             "Winter Celebration Dance Party: 11:15 a.m. on Dec 31, 1:15 p.m. on Jan 1",
-            "A daytime New Year's Eve: the museum closes at 2 p.m. that day",
-            "Under 1 free; strollers allowed, with stroller parking by many exhibits"
+              "Under 1 free; strollers allowed, with stroller parking by many exhibits"
           ],
           "cost_note": "Everyone age 1 and up pays admission, adults included; under 1 free. The museum lists no fees on its ticket page.",
-          "cost_priced": "$21 a person with Illinois ID, $25 a person otherwise.",
-          "extra_label": "Workshops",
-      "extra": "Free with admission. Passes go out at each workshop 1 hour before it starts; space is limited.",
+          "cost_priced": "$21 a person with proof of Illinois residency, $25 a person otherwise.",
+              "extra_label": "Costs extra",
+          "extra": "None listed. Free workshop passes go out at each workshop 1 hour before it starts; space is limited.",
           "watch": "Tickets are for entry periods, and the museum encourages buying ahead. Re-entry may be limited on busy days.",
           "observed_on": "2026-12-02",
           "sources": [
@@ -6368,7 +6367,7 @@
         {
           "until": "2026-12-09",
           "name": "New Year's Eve for little kids",
-          "text": "Chicago Children's Museum at Navy Pier holds a Winter Celebration Dance Party at 11:15 a.m. Thu Dec 31 (open 10 to 2). Tickets for 4 ≈ $84 with Illinois ID, $100 otherwise (checked Dec 2).",
+          "text": "Chicago Children's Museum at Navy Pier: dance party 11:15 a.m. Thu Dec 31, open 10 to 2. Tickets for 4 ≈ $84 for Illinois residents, $100 otherwise (checked Dec 2).",
           "href": "#ccm-winter-weeks"
         },
         {
