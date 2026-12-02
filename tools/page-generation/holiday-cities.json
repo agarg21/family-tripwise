@@ -112,9 +112,10 @@
             "SeaWorld family activities and photo spot at the Palm Stage",
             "Kids 18 and under ride MTS buses and trolleys free with a Youth PRONTO card or app"
           ],
-          "extra": "Food. Parking is free in the City College garages, next to a shuttle stop; we didn't see other parking prices.",
-          "extra_stale": "Food. Parking is free in the City College garages, next to a shuttle stop; we didn't see other parking prices.",
-          "watch": "Free shuttles run from City College (16th & B), downtown (3rd Ave & A St) and Little Italy (Beech & Kettner); the last one in leaves at 8:30 p.m., the last one back at 10:15 p.m. No stroller rules posted.",
+          "extra_label": "Costs and parking",
+          "extra": "Food. Parking is free in the City College garages, next to a shuttle stop; the 2026 guide lists no prices for other lots.",
+          "extra_stale": "Food. Parking is free in the City College garages, next to a shuttle stop; the 2026 guide lists no prices for other lots.",
+          "watch": "Free shuttles run from City College (16th & B), downtown (3rd Ave & A St) and Little Italy (Beech & Kettner); last shuttle to the park 8:30 p.m., last shuttle back 10:15 p.m. We found no stroller rules.",
           "observed_on": "2026-11-24",
           "sources": [
             {
