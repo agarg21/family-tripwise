@@ -3756,6 +3756,12 @@
         },
         {
           "until": "2026-12-09",
+          "name": "Aquarium winter break",
+          "text": "the New York Aquarium in Coney Island adds Holiday Tides, Dec 26-31, 11 a.m.-3 p.m.: ice carving, stories, songs and crafts, included with admission (≈ $112 to $122 for 2 adults + 2 kids 3 to 12; aquarium prices read Dec 2).",
+          "href": "#ny-aquarium-holiday-tides"
+        },
+        {
+          "until": "2026-12-09",
           "name": "Gansevoort Forest",
           "text": "about 300 lit trees and giant snowpeople fill the Meatpacking District's plazas after dark, no ticket listed, on view to Jan 18 (District page, read Dec 2; it says Sunday, but Jan 18 is a Monday).",
           "href": "#gansevoort-forest"
@@ -5233,6 +5239,52 @@
             {
               "label": "Big Apple Circus New York page and FAQ",
               "url": "https://bigapplecircus.com/"
+            }
+          ]
+        },
+        {
+          "id": "ny-aquarium-holiday-tides",
+          "name": "Holiday Tides at the New York Aquarium",
+          "place": "New York Aquarium, Coney Island, Brooklyn",
+          "dates": [
+            "Sat Dec 26 to Thu Dec 31, 2026, 11 a.m. to 3 p.m., per the aquarium.",
+            "The aquarium's winter hours (Nov 1 to Mar 25) list 10 a.m. to 3:30 p.m., with the park closing at 4:30."
+          ],
+          "table_when": "Dec 26-31, 11 a.m.-3 p.m.",
+          "answer_when": "Dec 26 to 31",
+          "start_on": "2026-12-26",
+          "end_on": "2026-12-31",
+          "cost_low": 112,
+          "cost_high": 122,
+          "cost_basis": "2 adults (13+) + 2 kids 3 to 12, off-peak to peak admission",
+          "table_cost_note": "aquarium admission; price depends on whether your day is peak",
+          "cost_priced": "Admission, off-peak / peak: adult 13+ $29.95 / $32.95, child 3 to 12 $25.95 / $27.95, 2 and under free.",
+          "cost_note": "Holiday Tides is free with an aquarium ticket or membership, per the aquarium. Its ticket page doesn't say which late-December days are peak, and shows no tax or fees.",
+          "kids": [
+            "Ice-carving demonstrations, seasonal stories and songs, and crafts, billed for all ages",
+            "Animal enrichment treats, the 4D theater show and the Aquatheater, per the event page",
+            "Under-3s are free"
+          ],
+          "extra_label": "Costs extra",
+          "extra": "None listed for the event. Travel and food.",
+          "watch": "Every guest needs a date-specific ticket, per the aquarium; buy for your day. The event page lists no location inside the aquarium, stroller or sensory notes.",
+          "observed_on": "2026-12-02",
+          "sources": [
+            {
+              "label": "New York Aquarium: Holiday Tides (read Dec 2)",
+              "url": "https://nyaquarium.com/holiday-tides"
+            },
+            {
+              "label": "New York Aquarium: tickets and hours (read Dec 2)",
+              "url": "https://nyaquarium.com/tickets"
+            },
+            {
+              "label": "New York Aquarium: events list (read Dec 2)",
+              "url": "https://nyaquarium.com/things-to-do/events"
+            },
+            {
+              "label": "Secret NYC, Dec 2 headline only, article not read (third party)",
+              "url": "https://secretnyc.co/ny-aquarium-holiday-tides-coney-island/"
             }
           ]
         },
