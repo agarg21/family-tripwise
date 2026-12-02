@@ -3749,6 +3749,12 @@
       ],
       "news": [
         {
+          "until": "2026-12-02",
+          "name": "Tree lighting tonight",
+          "text": "Rockefeller Center lighting event Wed Dec 2, 7 to 10 p.m. (main NBC show 8 p.m. ET); no public tickets. Streets around the tree close to traffic (NYC DOT, Dec 2). Small kids: watch on TV, visit another evening.",
+          "href": "#rockefeller-tree"
+        },
+        {
           "until": "2026-12-09",
           "name": "Gansevoort Forest",
           "text": "about 300 lit trees and giant snowpeople fill the Meatpacking District's plazas after dark, no ticket listed, on view to Jan 18 (District page, read Dec 2; it says Sunday, but Jan 18 is a Monday).",
@@ -4676,7 +4682,7 @@
               "until": "2026-12-02"
             },
             {
-              "text": "Lighting night: no public tickets; security checks, street closures and a crowd that builds from early afternoon",
+              "text": "Lighting night: no public tickets; security checks and a crowd that builds from early afternoon. Closing to traffic Dec 2 at NYPD discretion, per NYC DOT: 46th to 52nd Streets between 5th and 6th Avenues, and 5th and 6th Avenues from 46th to 52nd (hours not listed)",
               "until": "2026-12-02"
             },
             {
@@ -4697,6 +4703,10 @@
             {
               "label": "Rockefeller Center Christmas guide, read Nov 28",
               "url": "https://www.rockefellercenter.com/magazine/events/christmas-at-rockefeller-center-magical-experiences/"
+            },
+            {
+              "label": "NYC DOT weekly traffic advisory, read Dec 2",
+              "url": "https://www.nyc.gov/html/dot/html/motorist/weektraf.shtml"
             },
             {
               "label": "Rockefeller Center lighting ceremony page, read Nov 25",
