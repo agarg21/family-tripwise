@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-02 transactions=6
-run: {id: 2026-12-02T11:05Z, started_at: 2026-12-02T11:05Z}
-last_public_release: fba6293c Orlando Christmas page: Orlando Ballet Nutcracker card re-read Dec 2 (unchanged, no price); Wekiva news line no past date (live)
+today: 2026-12-02 transactions=7
+run: none
+last_public_release: 1d7c1653 G05: Dec 3 social queue (Mingei, JetBlue, ZooLights); /this-week/ JetBlue + Mingei text drop past dates (live)
 active: none
 
 ## Holds (what, unblock)
@@ -28,8 +28,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 33 in 11-30 snapshot (109 page rows; 11-29 had 195) | ≥7 |
 
 ## Last run
+- 12-02 11:05Z released 1d7c1653 (live): G05 daily sweep. /this-week/ daily refresh had no change; queued Dec 3 posts (Mingei Skate Craft, JetBlue peak bags, Chicago ZooLights; cards 200). No queue had been written since Nov 25 (Nov 26-Dec 2 posted nothing): G05 must queue the next day each ET day. `changes` phases: JetBlue drops past Nov 19-30, Mingei drops Thanksgiving, ZooLights post gives Dec 14 booking time (Dec 7, 11 a.m. CT). Integrity PASS_WITH_P3 c2, persona 3.98 c2 (clarity 4 all), design 3.86 c2 (D34).
 - 12-02 10:04Z G16 row 11 winter-break deals scan (docs/research/winter-break-deals-2026-12-02.md): LEGOLAND CA Ultimate Holiday Sleepover (from $144 pp/night, stays to Jan 2) chosen; DataForSEO Dec 26 hotel request committed (4 searches, ~$0.02); card from Dec 7 (ticket $ after the Dec 6 sale). Great Wolf unpriced, Club Med flash sale ended. No site change.
 - 12-02 09:04Z Muse 12-02 answered (reviews/responses/2026-12-02-response.md): ops trim HOLDS 15,172→13,827, QUEUE 12,019→11,883; scoreboard to 11-30 snapshot (39/7,129; 117/184); BF Dec 1 rows verified gone live. No site change. Integrity PASS_WITH_P3 (P3s fixed). Next: G05 sweep after 06:00 ET, then holds due.
 - 12-02 08:05Z released fba6293c (live): trend flag Orlando Ballet Nutcracker (Orlando Weekly Dec 2): ballet + Dr. Phillips pages re-read Dec 2, all unchanged (no single-ticket $, Dec 22-24 time conflict kept); card dated Dec 2. Wekiva news line drops past Nov 29 tree lighting. Flags now empty. Integrity PASS_WITH_P3, persona 4.17 (clarity 5/4/4), design 4.0 (all c1). Next: G05 sweep after 06:00 ET, then holds due / next calendar row.
 - 12-02 07:04Z released 155393b8 (live): trend flag Orlando Weekly → orlando.gov Holiday on the Drive 2026 page (read Dec 2): Thu Dec 3, 5-9 p.m., Edgewater Dr, Santa, snow slide, carolers, carriage rides; no price/parking/Santa hours. Unpriced card + news line, both drop Dec 4. Organizer site fetch not granted. DC Smithsonian APA museum flag closed (nothing to visit). Integrity PASS c3, persona 4.0 c2 (clarity 5/4/4), design 4.14 c1. Next: trend flag Orlando Ballet Nutcracker (already a card) or next calendar row.
-- 12-02 06:04Z released 6e07a136 (live): G16 row 9 San Diego: zoo Jungle Bells page re-read Dec 2 (Dec 19-Jan 3 excl. Dec 24; Santa's Factory Eve noon-4, Dec 25 noon-8; zoo daytime hours not posted) → Open Dec 25: San Diego Zoo; Eve: zoo Santa, Del Santa photos last day; Jingle Jets/Wild Holidays evenings not on Dec 24-25; 5 unknown (collapsed). Safari Park page fetch not granted. 4 trend flags closed no-publish (Bryant Park past; MCO no official 2026 release; Krampus; SA Report fetch not granted). Integrity PASS_WITH_P3 c2, persona 3.75 c1 (clarity 4/4/4), design 4.0 c1. Next: trend flags (2) or row 9 done for all 8 cities → next calendar row.
