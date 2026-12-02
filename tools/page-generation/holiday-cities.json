@@ -1054,7 +1054,7 @@
               "until": "2026-12-22"
             },
             {
-              "text": "Merry Morning Breakfast, Sat Dec 5 at 9 a.m., up to 4 per family; booking opens Nov 28",
+              "text": "Merry Morning Breakfast, Sat Dec 5 at 9 a.m., up to 4 per family; booking from Nov 28",
               "until": "2026-12-05"
             }
           ],
@@ -1275,10 +1275,35 @@
           "id": "legoland-bricktacular",
           "name": "Christmas Bricktacular",
           "place": "LEGOLAND Florida, Winter Haven",
-          "dates": "Nov 21 to 22, 27 to 29, Dec 5 to 6, 12 to 13, Dec 18 to Jan 3",
+          "dates": [
+            {
+              "text": "Dec 5 to 6, 12 to 13, Dec 18 to Jan 3",
+              "until": "2026-12-06"
+            },
+            {
+              "text": "Dec 12 to 13, Dec 18 to Jan 3",
+              "until": "2026-12-13",
+              "from": "2026-12-07"
+            },
+            {
+              "text": "Dec 18 to Jan 3",
+              "until": "2027-01-03",
+              "from": "2026-12-14"
+            }
+          ],
           "start_on": "2026-11-21",
           "end_on": "2027-01-03",
-          "table_when": "Select dates, Nov 21 to Jan 3",
+          "table_when": [
+            {
+              "text": "Select dates to Jan 3",
+              "until": "2026-12-17"
+            },
+            {
+              "text": "Dec 18 to Jan 3",
+              "until": "2027-01-03",
+              "from": "2026-12-18"
+            }
+          ],
           "cost_low": 276,
           "cost_high": 276,
           "cost_from": true,
@@ -1309,10 +1334,70 @@
           "id": "mickeys-party",
           "name": "Mickey's Very Merry Christmas Party",
           "place": "Magic Kingdom, Walt Disney World",
-          "dates": "Nov 8, 9, 12, 13, 15, 17, 19, 20, 24, 25, 27, 29; Dec 1, 3, 4, 6, 8, 10, 11, 13, 15, 17, 18, 20, 22, 2026; 7 p.m. to midnight",
+          "dates": [
+            {
+              "text": "Dec 3, 4, 6, 8, 10, 11, 13, 15, 17, 18, 20, 22, 2026; 7 p.m. to midnight",
+              "until": "2026-12-03"
+            },
+            {
+              "text": "Dec 4, 6, 8, 10, 11, 13, 15, 17, 18, 20, 22, 2026; 7 p.m. to midnight",
+              "until": "2026-12-04",
+              "from": "2026-12-04"
+            },
+            {
+              "text": "Dec 6, 8, 10, 11, 13, 15, 17, 18, 20, 22, 2026; 7 p.m. to midnight",
+              "until": "2026-12-06",
+              "from": "2026-12-05"
+            },
+            {
+              "text": "Dec 8, 10, 11, 13, 15, 17, 18, 20, 22, 2026; 7 p.m. to midnight",
+              "until": "2026-12-08",
+              "from": "2026-12-07"
+            },
+            {
+              "text": "Dec 10, 11, 13, 15, 17, 18, 20, 22, 2026; 7 p.m. to midnight",
+              "until": "2026-12-10",
+              "from": "2026-12-09"
+            },
+            {
+              "text": "Dec 11, 13, 15, 17, 18, 20, 22, 2026; 7 p.m. to midnight",
+              "until": "2026-12-11",
+              "from": "2026-12-11"
+            },
+            {
+              "text": "Dec 13, 15, 17, 18, 20, 22, 2026; 7 p.m. to midnight",
+              "until": "2026-12-13",
+              "from": "2026-12-12"
+            },
+            {
+              "text": "Dec 15, 17, 18, 20, 22, 2026; 7 p.m. to midnight",
+              "until": "2026-12-15",
+              "from": "2026-12-14"
+            },
+            {
+              "text": "Dec 17, 18, 20, 22, 2026; 7 p.m. to midnight",
+              "until": "2026-12-17",
+              "from": "2026-12-16"
+            },
+            {
+              "text": "Dec 18, 20, 22, 2026; 7 p.m. to midnight",
+              "until": "2026-12-18",
+              "from": "2026-12-18"
+            },
+            {
+              "text": "Dec 20, 22, 2026; 7 p.m. to midnight",
+              "until": "2026-12-20",
+              "from": "2026-12-19"
+            },
+            {
+              "text": "Tue Dec 22, 2026; 7 p.m. to midnight",
+              "until": "2026-12-22",
+              "from": "2026-12-21"
+            }
+          ],
           "start_on": "2026-11-08",
           "end_on": "2026-12-22",
-          "table_when": "Select nights, Nov 8 to Dec 22",
+          "table_when": "Select nights to Dec 22",
           "cost_low": 736,
           "cost_high": 896,
           "cost_basis": "$189 to $229 each by date, $10 less for ages 3 to 9; plus tax",
@@ -1404,7 +1489,10 @@
           "table_when": "Select nights, Nov 13 to Jan 17",
           "sensory_until": "2027-01-12",
           "kids": [
-            "Sensory-friendly nights Dec 1 and Jan 12",
+            {
+              "text": "Sensory-friendly night Tue Jan 12",
+              "until": "2027-01-12"
+            },
             "Santa visits Dec 20 to 23",
             "3/4-mile path, about 1 to 1½ hours"
           ],
@@ -1901,7 +1989,7 @@
           "start_on": "2026-11-27",
           "end_on": "2027-01-11",
           "table_when": "Nightly, Nov 27 to Jan 11",
-          "answer_when": "from Nov 27",
+          "answer_when": "nightly to Jan 11",
           "free": true,
           "cost_note": "Free: the River Walk says viewing the lights takes no ticket.",
           "kids": [
@@ -1963,33 +2051,75 @@
           "id": "alamo-saturdays",
           "name": "Free Saturdays at the Alamo",
           "place": "Alamo Plaza and Plaza de Valero",
-          "dates": "Nov 28, 6 to 8 p.m. tree lighting; Dec 5, 10 a.m. to 2 p.m. living history; Dec 12, 10 a.m. to 2 p.m. Cowboy Santa; Dec 19, 6 to 8 p.m. holiday movie",
-          "start_on": "2026-11-28",
-          "end_on": "2026-12-19",
-          "table_when": "4 Saturdays, Nov 28 to Dec 19",
-          "answer_when": "from Nov 28",
-          "free": true,
-          "cost_note": "Free: the Alamo lists all four as free.",
-          "kids": [
+          "dates": [
             {
-              "text": "Cowboy Santa and Mrs. Claus, with free photos, Dec 12",
+              "text": "Dec 5, 10 a.m. to 2 p.m. living history;",
+              "until": "2026-12-05"
+            },
+            {
+              "text": "Dec 12, 10 a.m. to 2 p.m. Cowboy Santa;",
               "until": "2026-12-12"
             },
+            "Dec 19, 6 to 8 p.m. holiday movie"
+          ],
+          "start_on": "2026-11-28",
+          "end_on": "2026-12-19",
+          "table_when": [
+            {
+              "text": "3 Saturdays, Dec 5 to 19",
+              "until": "2026-12-05"
+            },
+            {
+              "text": "2 Saturdays, Dec 12 and 19",
+              "until": "2026-12-12",
+              "from": "2026-12-06"
+            },
+            {
+              "text": "Sat Dec 19",
+              "until": "2026-12-19",
+              "from": "2026-12-13"
+            }
+          ],
+          "answer_when": [
+            {
+              "text": "Sat Dec 5, 12 and 19",
+              "until": "2026-12-05"
+            },
+            {
+              "text": "Sat Dec 12 and 19",
+              "until": "2026-12-12",
+              "from": "2026-12-06"
+            },
+            {
+              "text": "Sat Dec 19",
+              "until": "2026-12-19",
+              "from": "2026-12-13"
+            }
+          ],
+          "free": true,
+          "cost_note": "Free: the Alamo lists each Saturday event as free.",
+          "kids": [
             {
               "text": "Frontier life demonstrations and a band, Dec 5",
               "until": "2026-12-05"
+            },
+            {
+              "text": "Cowboy Santa and Mrs. Claus, with free photos, Dec 12",
+              "until": "2026-12-12"
             },
             "Holiday movie on the pavilion screen, Dec 19; bring a chair or blanket"
           ],
           "extra": "Parking; we saw no price.",
           "extra_stale": "Parking; we saw no price.",
-          "watch": "Dec 5 includes a musket firing, which is loud. The film isn't named. Scaffolding now covers the church's front (west) facade, so front photos will show it; no end date is posted (Alamo notice Nov 23, read Nov 24).",
+          "watch": [
+            {
+              "text": "Dec 5 includes a musket firing, which is loud.",
+              "until": "2026-12-05"
+            },
+            "The film isn't named. Scaffolding now covers the church's front (west) facade, so front photos will show it; no end date is posted (Alamo notice Nov 23, read Nov 24)."
+          ],
           "observed_on": "2026-11-04",
           "sources": [
-            {
-              "label": "Tree lighting",
-              "url": "https://www.thealamo.org/visit/christmas-tree-lighting"
-            },
             {
               "label": "Christmas at the Alamo",
               "url": "https://www.thealamo.org/visit/christmas-at-the-alamo"
@@ -2073,7 +2203,7 @@
           "start_on": "2026-11-28",
           "end_on": "2026-12-31",
           "table_when": "Nov 28 to Dec 31, select days",
-          "answer_when": "from Nov 28",
+          "answer_when": "select days to Dec 31",
           "cost_label": "No price posted",
           "cost_note": "Hemisfair's page lists no tickets or prices for any of these; check the event page before you go.",
           "kids": [
@@ -2091,7 +2221,42 @@
               "until": "2026-12-20"
             }
           ],
-          "extra": "Shopping at the holiday market stalls (Nov 28; Dec 5, 6, 12, 13, 19, 20; no hours posted).",
+          "extra": [
+            {
+              "text": "Shopping at the holiday market stalls (Dec 5, 6, 12, 13, 19 and 20; no hours posted).",
+              "until": "2026-12-05"
+            },
+            {
+              "text": "Shopping at the holiday market stalls (Dec 6, 12, 13, 19 and 20; no hours posted).",
+              "until": "2026-12-06",
+              "from": "2026-12-06"
+            },
+            {
+              "text": "Shopping at the holiday market stalls (Dec 12, 13, 19 and 20; no hours posted).",
+              "until": "2026-12-12",
+              "from": "2026-12-07"
+            },
+            {
+              "text": "Shopping at the holiday market stalls (Dec 13, 19 and 20; no hours posted).",
+              "until": "2026-12-13",
+              "from": "2026-12-13"
+            },
+            {
+              "text": "Shopping at the holiday market stalls (Dec 19 and 20; no hours posted).",
+              "until": "2026-12-19",
+              "from": "2026-12-14"
+            },
+            {
+              "text": "Shopping at the holiday market stalls (Sun Dec 20; no hours posted).",
+              "until": "2026-12-20",
+              "from": "2026-12-20"
+            },
+            {
+              "text": "Nothing else listed.",
+              "until": "2026-12-31",
+              "from": "2026-12-21"
+            }
+          ],
           "watch": "No movie times, market hours, parking prices or stroller notes on the page. Dec 31 'Celebrate in Civic' (8 p.m. to midnight) is first come, first served, no outside food; midnight fireworks are loud for small kids.",
           "observed_on": "2026-11-24",
           "sources": [
@@ -2120,7 +2285,7 @@
               "until": "2026-12-22"
             },
             {
-              "text": "Merry Morning Breakfast, Sat Dec 5 at 9 a.m., up to 4 per family; booking opens Nov 28",
+              "text": "Merry Morning Breakfast, Sat Dec 5 at 9 a.m., up to 4 per family; booking from Nov 28",
               "until": "2026-12-05"
             }
           ],
@@ -2177,12 +2342,12 @@
           "id": "rock-holidays",
           "name": "Holidays at The Rock",
           "place": "The Rock at La Cantera, Frost Plaza",
-          "dates": "Nov 21 to Jan 3; tree lighting Sat Nov 21, 7 to 10 p.m.; free movies Dec 18 to Jan 2",
+          "dates": "Nov 21 to Jan 3; free movies Dec 18 to Jan 2",
           "start_on": "2026-11-21",
           "end_on": "2027-01-03",
           "table_when": "Nov 21 to Jan 3",
           "cost_label": "Free entry; skating extra",
-          "cost_note": "Tree lighting and movies are free, with free parking at the lighting. Skating needs a ticket; no price is listed.",
+          "cost_note": "Movies are free. Skating needs a ticket; no price is listed.",
           "kids": [
             "Outdoor Glice rink (Glice is a synthetic-ice brand); bring skates or rent on site",
             "Kids 7 and under need an adult skating with them; 12 and under need an adult on site",
@@ -2190,7 +2355,7 @@
           ],
           "extra": "Skating; book online to be sure of entry (walk-ups depend on rental skate sizes left); tickets are non-refundable.",
           "extra_stale": "Skating; book online to be sure of entry (walk-ups depend on rental skate sizes left); tickets are non-refundable.",
-          "watch": "Rink days vary: Thu to Sun 4 to 10 p.m. for Dec 1 to 18, then daily 11 a.m. to 10 p.m. to Jan 3. Closed Thanksgiving and New Year's Eve; closes 7 p.m. Christmas Eve. Some movies are not for little kids, so check the list.",
+          "watch": "Rink days vary: Thu to Sun 4 to 10 p.m. for Dec 1 to 18, then daily 11 a.m. to 10 p.m. to Jan 3. Closed New Year's Eve; closes 7 p.m. Christmas Eve. Some movies are not for little kids, so check the list.",
           "observed_on": "2026-11-11",
           "sources": [
             {
@@ -2265,9 +2430,9 @@
               "until": "2026-12-24"
             },
             {
-              "text": "Community Locals Days (Nov 26, 27, Dec 4 and 25) list $8 admission; other days may cost more",
+              "text": "Community Locals Days (Dec 4 and 25) list $8 admission; other days may cost more",
               "observed_on": "2026-11-09",
-              "stale": "Community Locals Days with special admission (see the zoo's event calendar): Nov 26, 27, Dec 4 and 25",
+              "stale": "Community Locals Days with special admission (see the zoo's event calendar): Dec 4 and 25",
               "until": "2026-12-25"
             },
             {
@@ -2294,7 +2459,17 @@
           "id": "illuminate",
           "name": "Illuminate",
           "place": "San Antonio Botanical Garden",
-          "dates": "Nov 20, 2026 to Jan 10, 2027; timed entry 5:30 to 9 p.m.; sensory night Dec 1; Family Night Dec 11, 6 to 9 p.m.",
+          "dates": [
+            {
+              "text": "Nov 20, 2026 to Jan 10, 2027; timed entry 5:30 to 9 p.m.; Family Night Dec 11, 6 to 9 p.m.",
+              "until": "2026-12-11"
+            },
+            {
+              "text": "Nov 20, 2026 to Jan 10, 2027; timed entry 5:30 to 9 p.m.",
+              "until": "2027-01-10",
+              "from": "2026-12-12"
+            }
+          ],
           "start_on": "2026-11-20",
           "end_on": "2027-01-10",
           "table_when": "Nov 20 to Jan 10",
@@ -2314,8 +2489,18 @@
           ],
           "extra": "Parking: $20 pass bought ahead, or free on Old Austin Rd. until full.",
           "extra_stale": "Parking pass bought ahead, or free on Old Austin Rd. until full.",
-          "cost_note": "Timed tickets; Family Night and the sensory night come with a regular ticket.",
-          "watch": "Pick an early slot for small kids. On Dec 1, choose entry between 5:30 and 7 p.m.; the trail can be walked without sound.",
+          "cost_note": [
+            {
+              "text": "Timed tickets; Family Night (Dec 11) comes with a regular ticket.",
+              "until": "2026-12-11"
+            },
+            {
+              "text": "Timed tickets.",
+              "until": "2027-01-10",
+              "from": "2026-12-12"
+            }
+          ],
+          "watch": "Pick an early slot for small kids.",
           "observed_on": "2026-11-04",
           "sources": [
             {
@@ -2325,10 +2510,6 @@
             {
               "label": "Family Night",
               "url": "https://sabgtx.org/event/family-night-at-illuminate/"
-            },
-            {
-              "label": "Sensory night",
-              "url": "https://sabgtx.org/event/sensory-friendly-night-at-illuminate/"
             }
           ]
         },
@@ -2807,7 +2988,7 @@
           "id": "holiday-market",
           "name": "DowntownDC Holiday Market",
           "place": "F Street NW, 7th to 9th Streets",
-          "dates": "Nov 13 to Dec 23, 2026, closed Thanksgiving; Mon to Thu noon to 8 p.m., Fri and Sat 11 a.m. to 9 p.m., Sun 11 a.m. to 8 p.m.",
+          "dates": "Nov 13 to Dec 23, 2026; Mon to Thu noon to 8 p.m., Fri and Sat 11 a.m. to 9 p.m., Sun 11 a.m. to 8 p.m.",
           "start_on": "2026-11-13",
           "end_on": "2026-12-23",
           "table_when": "Nov 13 to Dec 23",
@@ -2985,7 +3166,7 @@
               "until": "2026-12-22"
             },
             {
-              "text": "Merry Morning Breakfast, Sat Dec 5 at 9 a.m., up to 4 per family; booking opens Nov 28 (price not posted)",
+              "text": "Merry Morning Breakfast, Sat Dec 5 at 9 a.m., up to 4 per family; booking from Nov 28 (price not posted)",
               "until": "2026-12-05"
             }
           ],
@@ -3061,7 +3242,7 @@
           "extra": "Tax, transaction fees, and rides, which aren't priced on the page.",
           "extra_stale": "Tax, transaction fees, and rides, which aren't priced on the page.",
           "cost_note": "Price is per vehicle, not per person; buying early saves the most.",
-          "watch": "The carnival is closed on Thanksgiving; the light drive runs. This one is outside DC and is a drive-through, so you need a car.",
+          "watch": "This one is outside DC and is a drive-through, so you need a car.",
           "sources": [
             {
               "label": "NOVA Parks: Bull Run",
@@ -3074,7 +3255,46 @@
           "id": "zoolights",
           "name": "ZooLights",
           "place": "Smithsonian's National Zoo",
-          "dates": "Select nights only: Nov 20-22, 27-29; Dec 4-6, 11-13, 18-23, 26-30; Jan 2-3, 2027. 5 to 9 p.m., Sundays to 8 p.m.; last entry 30 minutes before close. Dec 16 is 21+ only; Dec 8 and 9 are Member Nights",
+          "dates": [
+            {
+              "text": "Select nights only: Dec 4-6, 11-13, 18-23, 26-30; Jan 2-3, 2027.",
+              "until": "2026-12-06"
+            },
+            {
+              "text": "Select nights only: Dec 11-13, 18-23, 26-30; Jan 2-3, 2027.",
+              "until": "2026-12-13",
+              "from": "2026-12-07"
+            },
+            {
+              "text": "Select nights only: Dec 18-23, 26-30; Jan 2-3, 2027.",
+              "until": "2026-12-23",
+              "from": "2026-12-14"
+            },
+            {
+              "text": "Select nights only: Dec 26-30; Jan 2-3, 2027.",
+              "until": "2026-12-30",
+              "from": "2026-12-24"
+            },
+            {
+              "text": "Select nights only: Jan 2-3, 2027.",
+              "until": "2027-01-03",
+              "from": "2026-12-31"
+            },
+            "5 to 9 p.m., Sundays to 8 p.m.; last entry 30 minutes before close.",
+            {
+              "text": "Dec 8 and 9 are Member Nights;",
+              "until": "2026-12-08"
+            },
+            {
+              "text": "Dec 9 is a Member Night;",
+              "until": "2026-12-09",
+              "from": "2026-12-09"
+            },
+            {
+              "text": "Dec 16 is 21+ only.",
+              "until": "2026-12-16"
+            }
+          ],
           "start_on": "2026-11-20",
           "end_on": "2027-01-03",
           "table_when": "Select nights, Nov 20 to Jan 3",
@@ -3085,7 +3305,25 @@
           "kids": [
             "Animal lanterns across ocean, desert, grassland, rainforest and polar areas",
             "Winter maze, mini-train and carousel at extra cost",
-            "Saturday carolers on Dec 5, 12, 19 and 26"
+            {
+              "text": "Saturday carolers on Dec 5, 12, 19 and 26",
+              "until": "2026-12-05"
+            },
+            {
+              "text": "Saturday carolers on Dec 12, 19 and 26",
+              "until": "2026-12-12",
+              "from": "2026-12-06"
+            },
+            {
+              "text": "Saturday carolers on Dec 19 and 26",
+              "until": "2026-12-19",
+              "from": "2026-12-13"
+            },
+            {
+              "text": "Saturday carolers on Dec 26",
+              "until": "2026-12-26",
+              "from": "2026-12-20"
+            }
           ],
           "extra": "Parking $30 ahead or $40 that day; maze, mini-train and carousel $6 each; light-up glasses $3.",
           "extra_stale": "Parking and the maze, mini-train and carousel cost extra.",
@@ -3118,8 +3356,8 @@
           "kids": [
             "Paved trail, half a mile to about 0.6 mile one-way by NOVA Parks' own pages, stroller and wheelchair accessible",
             {
-              "text": "Kids Nights Nov 11, 16, 23, 30, Dec 14, Jan 2: one free child 2 to 12 per paying guest, so ≈ $38 for 4 ($46 on Dec 14). The page gives no year; read Nov 3",
-              "stale": "Kids Nights Nov 11, 16, 23, 30, Dec 14, Jan 2: one free child 2 to 12 per paying guest. The page gives no year; read Nov 3",
+              "text": "Kids Nights Dec 14 and Jan 2: one free child 2 to 12 per paying guest, so ≈ $38 for 4 ($46 on Dec 14). The page gives no year; read Nov 3",
+              "stale": "Kids Nights Dec 14 and Jan 2: one free child 2 to 12 per paying guest. The page gives no year; read Nov 3",
               "until": "2027-01-02",
               "observed_on": "2026-11-03"
             },
@@ -4201,7 +4439,17 @@
             "Free photos with Santa on your own phone; helpers take them and props are provided",
             "First come, first served; the park recommends arriving early"
           ],
-          "extra": "For weekend visitors: Club Santa, a separate ticketed Santa meet with skate rental and a heated lounge: Sat-Sun Nov 28-29 and Dec 5-6, entries 10 a.m. and 11:45 a.m.; price not listed on the park's pages.",
+          "extra": [
+            {
+              "text": "For weekend visitors: Club Santa, a separate ticketed Santa meet with skate rental and a heated lounge: Sat-Sun Dec 5-6, entries 10 a.m. and 11:45 a.m.; price not listed on the park's pages.",
+              "until": "2026-12-06"
+            },
+            {
+              "text": "No extra costs listed for the free photos.",
+              "from": "2026-12-07",
+              "until": "2026-12-18"
+            }
+          ],
           "watch": "New spot this year, behind the carousel; enter from 40th St between 5th and 6th Aves. One park heading still says Dec 15-19 (wrong weekdays); the event calendar and Club Santa page say Dec 14-18, so check the calendar the week before. No sensory-friendly times or stroller notes are posted.",
           "observed_on": "2026-11-26",
           "sources": [
@@ -4223,7 +4471,7 @@
           "id": "herald-christmas-carousel",
           "name": "Christmas Carousel, Herald Holiday Fair",
           "place": "Greeley Square, Broadway at W 33rd St, near Herald Square",
-          "dates": "Nov 12, 2026 to Jan 2, 2027, 10 a.m. to 10 p.m. daily; closed Thanksgiving Day",
+          "dates": "Nov 12, 2026 to Jan 2, 2027, 10 a.m. to 10 p.m. daily",
           "table_when": "Nov 12 to Jan 2",
           "start_on": "2026-11-12",
           "end_on": "2027-01-02",
@@ -4530,7 +4778,13 @@
           "id": "amnh-origami-tree",
           "name": "Origami Holiday Tree at the Natural History Museum",
           "place": "American Museum of Natural History, Upper West Side (Central Park West at 79th St)",
-          "dates": "On view Mon Nov 23, 2026 to January 20, per the museum's exhibitions list. Museum open daily 10 a.m. to 5:30 p.m., with longer hours on some holiday days; closed Thanksgiving (Nov 26) and Christmas (Dec 25).",
+          "dates": [
+            "On view Mon Nov 23, 2026 to January 20, per the museum's exhibitions list. Museum open daily 10 a.m. to 5:30 p.m., with longer hours on some holiday days.",
+            {
+              "text": "Closed Christmas Day (Dec 25).",
+              "until": "2026-12-25"
+            }
+          ],
           "table_when": "To Jan 20 (museum list)",
           "answer_when": "to Jan 20",
           "start_on": "2026-11-23",
@@ -4675,7 +4929,7 @@
           "kids": [
             "Model trains inside a glass conservatory, more outdoors",
             {
-              "text": "Sensory-friendly mornings: Nov 21 and Jan 9, 9 to 11 a.m., with music off",
+              "text": "Sensory-friendly morning: Sat Jan 9, 9 to 11 a.m., with music off",
               "until": "2027-01-09"
             },
             "Allow about 3 hours, per NYBG's guide from last season"
@@ -4711,7 +4965,18 @@
           "id": "merchants-house-christmas-carol",
           "name": "A Christmas Carol at the Merchant's House",
           "place": "Merchant's House Museum, 29 East 4th St, NoHo, Manhattan",
-          "dates": "Tue Nov 24, 2026 to Sun Jan 3, 2027. Most nights 7 p.m.; Saturdays 6 and 8 or 8:30 p.m.; Sundays 6 p.m.; Christmas Eve 4 and 6:30 p.m.; New Year's Eve 6 and 8:30 p.m. No shows Mondays, Thanksgiving or Christmas Day.",
+          "dates": [
+            "Tue Nov 24, 2026 to Sun Jan 3, 2027. Most nights 7 p.m.; Saturdays 6 and 8 or 8:30 p.m.; Sundays 6 p.m.; Christmas Eve 4 and 6:30 p.m.; New Year's Eve 6 and 8:30 p.m.",
+            {
+              "text": "No shows Mondays or Christmas Day.",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "No shows Mondays.",
+              "until": "2027-01-03",
+              "from": "2026-12-26"
+            }
+          ],
           "table_when": "Nov 24 to Jan 3, evenings, about 70 min",
           "answer_when": "Nov 24 to Jan 3",
           "start_on": "2026-11-24",
@@ -4795,7 +5060,7 @@
             "About 2 hours; recommended for ages 5 and up",
             "Sensory-friendly show: adjusted light and sound levels; break areas and relaxed entry and exit per its own page (read Nov 9)",
             {
-              "text": "Audio-described shows Sun Nov 29, 5 p.m. and Wed Dec 2, 7 p.m.",
+              "text": "Audio-described show Wed Dec 2, 7 p.m.",
               "until": "2026-12-02"
             }
           ],
@@ -5289,7 +5554,23 @@
           "id": "zoolights",
           "name": "ZooLights",
           "place": "Lincoln Park Zoo, Lincoln Park",
-          "dates": "Nov 20, 2026 to Jan 3, 2027, 4:30 to 9 p.m. Closed Nov 26, Dec 8, 15, 24, 25",
+          "dates": [
+            "Nov 20, 2026 to Jan 3, 2027, 4:30 to 9 p.m.",
+            {
+              "text": "Closed Dec 8, 15, 24 and 25.",
+              "until": "2026-12-08"
+            },
+            {
+              "text": "Closed Dec 15, 24 and 25.",
+              "until": "2026-12-15",
+              "from": "2026-12-09"
+            },
+            {
+              "text": "Closed Dec 24 and 25.",
+              "until": "2026-12-25",
+              "from": "2026-12-16"
+            }
+          ],
           "start_on": "2026-11-20",
           "end_on": "2027-01-03",
           "cost_low": 28,
@@ -5304,8 +5585,13 @@
           ],
           "kids": [
             {
-              "text": "Free Mondays with a reservation: Nov 23, 30, Dec 7, 14. Tickets release a week ahead, 11 a.m. CT",
-              "until": "2026-12-14"
+              "text": "Free Mondays with a reservation: Dec 7 and 14. Tickets release a week ahead, 11 a.m. CT",
+              "until": "2026-12-07"
+            },
+            {
+              "text": "Free Monday with a reservation: Dec 14. Tickets release a week ahead, 11 a.m. CT",
+              "until": "2026-12-14",
+              "from": "2026-12-08"
             },
             {
               "text": "Santa nightly through Dec 23; photos cost extra",
@@ -5348,11 +5634,11 @@
           "id": "long-grove-vintage-holidays",
           "name": "Vintage Holidays in Long Grove",
           "place": "Historic Downtown Long Grove, in the northwest suburbs (Lake County)",
-          "dates": "Nov 20 to Dec 24, 2026. Kickoff Fri Nov 20, 5 to 8 p.m.; bridge and tree lighting 7:30 p.m.",
+          "dates": "Nov 20 to Dec 24, 2026.",
           "start_on": "2026-11-20",
           "end_on": "2026-12-24",
-          "table_when": "Nov 20 to Dec 24; kickoff Fri Nov 20, 5 to 8 p.m.",
-          "answer_when": "suburbs, from Nov 20",
+          "table_when": "Nov 20 to Dec 24",
+          "answer_when": "suburbs, to Dec 24",
           "free": true,
           "cost_note": "Free admission, per Visit Lake County, the county tourism board.",
           "kids": [
@@ -5365,13 +5651,23 @@
               "until": "2026-11-28"
             },
             {
-              "text": "Santa in the village Nov 29, Dec 5, 6 and 20, 11 a.m. to 3 p.m. (subject to change)",
-              "until": "2026-12-20"
+              "text": "Santa in the village Dec 5, 6 and 20, 11 a.m. to 3 p.m. (subject to change)",
+              "until": "2026-12-05"
+            },
+            {
+              "text": "Santa in the village Sun Dec 6 and 20, 11 a.m. to 3 p.m. (subject to change)",
+              "until": "2026-12-06",
+              "from": "2026-12-06"
+            },
+            {
+              "text": "Santa in the village Sun Dec 20, 11 a.m. to 3 p.m. (subject to change)",
+              "until": "2026-12-20",
+              "from": "2026-12-07"
             }
           ],
           "extra": "Horse-drawn carriage rides, weekends Nov 21 to Dec 20: $15 a seat, 5 and under free on a lap. About $45 for 2 adults and kids 4 and 8 (estimate).",
           "extra_stale": "Horse-drawn carriage rides on weekends to Dec 20 cost extra; check live.",
-          "watch": "A suburban outing: the organizer lists no transit, parking or stroller notes, so plan on driving. The kickoff is the same night as the Millennium Park tree lighting. Carriages need a waiver, no refunds; sign-up said coming soon when we read it.",
+          "watch": "A suburban outing: the organizer lists no transit, parking or stroller notes, so plan on driving. Carriages need a waiver, no refunds; sign-up said coming soon when we read it.",
           "observed_on": "2026-11-09",
           "sources": [
             {
@@ -5407,7 +5703,7 @@
               "until": "2026-12-22"
             },
             {
-              "text": "Merry Morning Breakfast, Sat Dec 5 at 9 a.m., up to 4 per family; booking opens Nov 28 (price not posted)",
+              "text": "Merry Morning Breakfast, Sat Dec 5 at 9 a.m., up to 4 per family; booking from Nov 28 (price not posted)",
               "until": "2026-12-05"
             }
           ],
@@ -5472,7 +5768,13 @@
           "id": "chicago-lightscape",
           "name": "Lightscape at the Chicago Botanic Garden",
           "place": "Glencoe, in the north suburbs",
-          "dates": "Nov 13, 2026 to Jan 3, 2027; most nights 4:30 to 10:30 p.m., last entry 8:45; closed Thanksgiving and Christmas Day",
+          "dates": [
+            "Nov 13, 2026 to Jan 3, 2027; most nights 4:30 to 10:30 p.m., last entry 8:45.",
+            {
+              "text": "Closed Christmas Day.",
+              "until": "2026-12-25"
+            }
+          ],
           "start_on": "2026-11-13",
           "end_on": "2027-01-03",
           "free": false,
@@ -5525,7 +5827,7 @@
           "cost_high": 40,
           "cost_basis": "$10 a ticket; Metra lists no child price or age rule, so we count all 4",
           "kids": [
-            "Tickets on sale from Monday, Nov 16 at noon at shop.metra.com; Metra expects them to sell out fast",
+            "Tickets on sale from Nov 16 at shop.metra.com; Metra said they would sell out fast, so check what's left",
             "Decorated trains with holiday characters make round trips, per Metra",
             "Metra Electric rides (Dec 12, 13 and 19) go to a winter wonderland at Millennium Station with games, treats and Santa"
           ],
@@ -5559,8 +5861,18 @@
             "Check CTA's schedule for today's line, then find the train in CTA Train Tracker (a candy cane) or the bus in CTA's holiday bus tracker (live only while it runs)",
             "Santa waves from a sleigh on the train and from the bus roof hatch, per CTA",
             {
-              "text": "Photos with Santa on the train Sat Nov 28, Dec 5, 12 and 19, on your own device; first come, one set-up per family",
-              "until": "2026-12-19"
+              "text": "Photos with Santa on the train Sat Dec 5, 12 and 19, on your own device; first come, one set-up per family",
+              "until": "2026-12-05"
+            },
+            {
+              "text": "Photos with Santa on the train Sat Dec 12 and 19, on your own device; first come, one set-up per family",
+              "until": "2026-12-12",
+              "from": "2026-12-06"
+            },
+            {
+              "text": "Photos with Santa on the train Sat Dec 19, on your own device; first come, one set-up per family",
+              "until": "2026-12-19",
+              "from": "2026-12-13"
             }
           ],
           "extra_label": "Fare",
@@ -5588,7 +5900,13 @@
           "id": "winter-wonderfest",
           "name": "Wintrust Winter WonderFest",
           "place": "Festival Hall, Navy Pier",
-          "dates": "Nov 27, 2026 to Jan 3, 2027, from 10 a.m.; opening weekend to 10 p.m. Fri and Sat, 8 p.m. Sun; Tue Dec 1 closes at 5 p.m. Closed Dec 25",
+          "dates": [
+            "Nov 27, 2026 to Jan 3, 2027, from 10 a.m.",
+            {
+              "text": "Closed Dec 25.",
+              "until": "2026-12-25"
+            }
+          ],
           "start_on": "2026-11-27",
           "end_on": "2027-01-03",
           "cost_low": 108,
@@ -5609,7 +5927,7 @@
               "until": "2026-12-24"
             },
             {
-              "text": "Free Winter Fireworks Saturdays 8 p.m., Nov 28 to Dec 26 (Navy Pier event listing).",
+              "text": "Free Winter Fireworks Saturdays to Dec 26, 8 p.m. (Navy Pier event listing).",
               "until": "2026-12-26"
             }
           ],
@@ -5625,7 +5943,48 @@
           "id": "holiday-magic",
           "name": "Holiday Magic",
           "place": "Brookfield Zoo Chicago, Brookfield",
-          "dates": "Select dates Nov 21, 2026 to Jan 3, 2027, 3 to 9 p.m. Not listed: Nov 26, Nov 30 to Dec 2, Dec 7 to 9, Dec 14 to 16, Dec 24, 25",
+          "dates": [
+            "Select dates Nov 21, 2026 to Jan 3, 2027, 3 to 9 p.m.",
+            {
+              "text": "Not listed: Dec 2, Dec 7 to 9, Dec 14 to 16, Dec 24 and 25.",
+              "until": "2026-12-02"
+            },
+            {
+              "text": "Not listed: Dec 7 to 9, Dec 14 to 16, Dec 24 and 25.",
+              "until": "2026-12-07",
+              "from": "2026-12-03"
+            },
+            {
+              "text": "Not listed: Dec 8 and 9, Dec 14 to 16, Dec 24 and 25.",
+              "until": "2026-12-08",
+              "from": "2026-12-08"
+            },
+            {
+              "text": "Not listed: Dec 9, Dec 14 to 16, Dec 24 and 25.",
+              "until": "2026-12-09",
+              "from": "2026-12-09"
+            },
+            {
+              "text": "Not listed: Dec 14 to 16, Dec 24 and 25.",
+              "until": "2026-12-14",
+              "from": "2026-12-10"
+            },
+            {
+              "text": "Not listed: Dec 15 and 16, Dec 24 and 25.",
+              "until": "2026-12-15",
+              "from": "2026-12-15"
+            },
+            {
+              "text": "Not listed: Dec 16, Dec 24 and 25.",
+              "until": "2026-12-16",
+              "from": "2026-12-16"
+            },
+            {
+              "text": "Not listed: Dec 24 and 25.",
+              "until": "2026-12-25",
+              "from": "2026-12-17"
+            }
+          ],
           "start_on": "2026-11-21",
           "end_on": "2027-01-03",
           "cost_low": 120,
@@ -5634,8 +5993,18 @@
           "table_cost_note": "from, no child price shown",
           "kids": [
             {
-              "text": "Santa, free with admission, 4 to 8:30 p.m. (Fridays 5:30 to 8:30): Nov 21, 22, 27 to 29; Dec 4 to 6, 11 to 13, 18 to 23",
-              "until": "2026-12-23"
+              "text": "Santa, free with admission, 4 to 8:30 p.m. (Fridays 5:30 to 8:30): Dec 4 to 6, 11 to 13, 18 to 23",
+              "until": "2026-12-06"
+            },
+            {
+              "text": "Santa, free with admission, 4 to 8:30 p.m. (Fridays 5:30 to 8:30): Dec 11 to 13, 18 to 23",
+              "until": "2026-12-13",
+              "from": "2026-12-07"
+            },
+            {
+              "text": "Santa, free with admission, 4 to 8:30 p.m. (Fridays 5:30 to 8:30): Dec 18 to 23",
+              "until": "2026-12-23",
+              "from": "2026-12-14"
             },
             "Light tunnels, a maze and a carousel, weather permitting",
             "A quiet sensory space at the Hamill Family Play Zoo every Holiday Magic night",
@@ -5649,7 +6018,13 @@
           "extra_stale": "Penguin Encounter, Dolphin Discovery, igloo rentals and parking cost extra; check live.",
           "cost_note": "The Holiday Magic page shows one starting price, not adult and child prices.",
           "cost_priced": "Tickets starting at $29.95. Regular zoo day prices (visit page, read Nov 22) are $29.95 adults, $20.95 kids 3 to 11, free for 2 and under; the Holiday Magic page doesn't say they apply on its nights, so our estimate uses $29.95 for all 4.",
-          "watch": "Closed Thanksgiving and Christmas Day. The zoo says dress for the weather; Tropic World closes at 7 p.m., two hours before the event (animals may be off exhibit). The South Gate needs advance tickets and a parking reservation. Zoo rules (read Nov 22): no strollers in Tropic World, Australia House, The Fragile Kingdom or Dolphin Bay.",
+          "watch": [
+            {
+              "text": "Closed Christmas Day.",
+              "until": "2026-12-25"
+            },
+            "The zoo says dress for the weather; Tropic World closes at 7 p.m., two hours before the event (animals may be off exhibit). The South Gate needs advance tickets and a parking reservation. Zoo rules (read Nov 22): no strollers in Tropic World, Australia House, The Fragile Kingdom or Dolphin Bay."
+          ],
           "observed_on": "2026-11-29",
           "sources": [
             {
@@ -6107,8 +6482,38 @@
           "id": "pru-santa",
           "name": "Santa in the City at the Prudential Center",
           "place": "Hynes Court, Prudential Center, Back Bay",
-          "dates": "Saturdays Nov 28, Dec 5, 12 and 19, 2026, 12 to 6 p.m.",
-          "table_when": "Saturdays Nov 28 to Dec 19, 12 to 6 p.m.",
+          "dates": [
+            {
+              "text": "Saturdays Dec 5, 12 and 19, 2026, 12 to 6 p.m.",
+              "until": "2026-12-05"
+            },
+            {
+              "text": "Saturdays Dec 12 and 19, 2026, 12 to 6 p.m.",
+              "until": "2026-12-12",
+              "from": "2026-12-06"
+            },
+            {
+              "text": "Sat Dec 19, 2026, 12 to 6 p.m.",
+              "until": "2026-12-19",
+              "from": "2026-12-13"
+            }
+          ],
+          "table_when": [
+            {
+              "text": "Saturdays Dec 5 to 19, 12 to 6 p.m.",
+              "until": "2026-12-05"
+            },
+            {
+              "text": "Sat Dec 12 and 19, 12 to 6 p.m.",
+              "until": "2026-12-12",
+              "from": "2026-12-06"
+            },
+            {
+              "text": "Sat Dec 19, 12 to 6 p.m.",
+              "until": "2026-12-19",
+              "from": "2026-12-13"
+            }
+          ],
           "start_on": "2026-11-28",
           "end_on": "2026-12-19",
           "cost_label": "Check live",
@@ -6131,7 +6536,14 @@
           "id": "zoolights",
           "name": "ZooLights at Stone Zoo",
           "place": "Stone Zoo, Stoneham, MA",
-          "dates": "Nov 20 to Jan 3, 4 to 9:30 p.m. (last entry 8:30 p.m.); closed Thanksgiving and Christmas Day. The zoo's page gives no year; check before you book.",
+          "dates": [
+            "Nov 20 to Jan 3, 4 to 9:30 p.m. (last entry 8:30 p.m.).",
+            {
+              "text": "Closed Christmas Day.",
+              "until": "2026-12-25"
+            },
+            "The zoo's page gives no year; check before you book."
+          ],
           "table_when": "Nov 20 to Jan 3, evenings (no year on the zoo's page)",
           "start_on": "2026-11-20",
           "end_on": "2027-01-03",
@@ -6471,16 +6883,44 @@
           "id": "summerlin-parade",
           "name": "Downtown Summerlin Holiday Parade",
           "place": "Park Centre Drive, Downtown Summerlin (west Las Vegas)",
-          "dates": "Fridays and Saturdays, Nov 20 to Dec 19, 2026, at 6 p.m.; no parade Fri Nov 27",
+          "dates": "Fridays and Saturdays to Dec 19, 2026, at 6 p.m.",
           "start_on": "2026-11-20",
           "end_on": "2026-12-19",
-          "table_when": "Fri and Sat, Nov 20 to Dec 19, 6 p.m.",
-          "answer_when": "Fri and Sat from Nov 20",
+          "table_when": "Fri and Sat to Dec 19, 6 p.m.",
+          "answer_when": "Fri and Sat to Dec 19",
           "cost_label": "No ticket listed",
           "cost_note": "The organizer's parade page lists no ticket or price.",
           "kids": [
             "Starts at 6 p.m., an early-evening show",
-            "Nine Friday and Saturday nights (none on Fri Nov 27), so you can pick a night that fits"
+            {
+              "text": "Six Friday and Saturday nights left (Dec 4, 5, 11, 12, 18 and 19), so you can pick a night that fits",
+              "until": "2026-12-04"
+            },
+            {
+              "text": "Five Friday and Saturday nights left (Dec 5, 11, 12, 18 and 19), so you can pick a night that fits",
+              "until": "2026-12-05",
+              "from": "2026-12-05"
+            },
+            {
+              "text": "Four Friday and Saturday nights left (Dec 11, 12, 18 and 19), so you can pick a night that fits",
+              "until": "2026-12-11",
+              "from": "2026-12-06"
+            },
+            {
+              "text": "Three Friday and Saturday nights left (Dec 12, 18 and 19), so you can pick a night that fits",
+              "until": "2026-12-12",
+              "from": "2026-12-12"
+            },
+            {
+              "text": "Last two nights: Fri Dec 18 and Sat Dec 19",
+              "until": "2026-12-18",
+              "from": "2026-12-13"
+            },
+            {
+              "text": "Last night: Sat Dec 19",
+              "until": "2026-12-19",
+              "from": "2026-12-19"
+            }
           ],
           "extra": "The parade page has no parking notes.",
           "extra_label": "Parking",
@@ -6576,7 +7016,7 @@
               "until": "2026-12-22"
             },
             {
-              "text": "Merry Morning Breakfast, Sat Dec 5 at 9 a.m., up to 4 per family; booking opens Nov 28",
+              "text": "Merry Morning Breakfast, Sat Dec 5 at 9 a.m., up to 4 per family; booking from Nov 28",
               "until": "2026-12-05"
             }
           ],
@@ -6599,10 +7039,31 @@
           "id": "magical-forest",
           "name": "Opportunity Village Magical Forest",
           "place": "Opportunity Village, 6300 W. Oakey Blvd., Las Vegas",
-          "dates": "Nov 27 to 29, Dec 3 to 24 and Dec 26, 2026 to Jan 1, 2027; 5:30 to 9 p.m. Sun to Thu, to 9:30 p.m. Fri and Sat",
+          "dates": [
+            {
+              "text": "Dec 3 to 24 and Dec 26, 2026 to Jan 1, 2027;",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "Dec 26, 2026 to Jan 1, 2027;",
+              "until": "2027-01-01",
+              "from": "2026-12-25"
+            },
+            "5:30 to 9 p.m. Sun to Thu, to 9:30 p.m. Fri and Sat"
+          ],
           "start_on": "2026-11-27",
           "end_on": "2027-01-01",
-          "table_when": "Nov 27 to Jan 1, select nights",
+          "table_when": [
+            {
+              "text": "Dec 3 to Jan 1, select nights",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "Dec 26 to Jan 1",
+              "until": "2027-01-01",
+              "from": "2026-12-25"
+            }
+          ],
           "cost_note": "Tickets are for one date, can't be refunded and are best booked online; kids 3 and under are free. We couldn't read a single-ticket price.",
           "kids": [
             "Forest Express train, a 50-foot Avalanche Slide, a carousel and 8-hole mini golf",
@@ -6611,7 +7072,14 @@
           ],
           "extra": "Midway games, $5 each.",
           "extra_stale": "Midway games.",
-          "watch": "Free parking in the College of Southern Nevada lot. Diaper bags are allowed; backpacks aren't. No outside food except water. Nov 30 to Dec 2 and Dec 25 aren't on the date list. We saw no stroller notes.",
+          "watch": [
+            "Free parking in the College of Southern Nevada lot. Diaper bags are allowed; backpacks aren't. No outside food except water.",
+            {
+              "text": "Dec 25 isn't on the date list.",
+              "until": "2026-12-25"
+            },
+            "We saw no stroller notes."
+          ],
           "watch_priced": "Groups of 10 or more pay $19 each ($21 on peak nights).",
           "observed_on": "2026-11-10",
           "sources": [
@@ -6669,7 +7137,7 @@
         {
           "id": "summerlin-parade",
           "label": "No ticket listed",
-          "note": "a street parade, Fri and Sat at 6 p.m., Nov 20 to Dec 19",
+          "note": "a street parade, Fri and Sat to Dec 19, 6 p.m.",
           "until": "2026-12-19"
         }
       ]

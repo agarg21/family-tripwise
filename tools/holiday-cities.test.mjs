@@ -384,10 +384,14 @@ test("Chicago CTA Holiday Train and Bus (read Nov 18): just the CTA fare, fare e
   const card = page.match(/id="cta-holiday-train"[\s\S]*?<\/article>/)[0];
   assert.match(card, /Just the CTA fare/);
   assert.match(card, /About \$6\.25 for 4 on one &#39;L&#39; ride, estimate/);
-  assert.match(card, /Sat Nov 28, Dec 5, 12 and 19/);
+  assert.match(card, /Sat Dec 5, 12 and 19/);
+  // The photo dates shrink as Saturdays pass (no past dates on the page).
+  const photos = (d) => holidayCityPage("chicago", undefined, d).match(/id="cta-holiday-train"[\s\S]*?<\/article>/)[0];
+  assert.match(photos("2026-12-06"), /Sat Dec 12 and 19/);
+  assert.match(photos("2026-12-13"), /Sat Dec 19,/);
   assert.match(page, /href="#cta-holiday-train">CTA Holiday Train and Bus<\/a>: Santa rides/);
   assert.ok(!holidayCityPage("chicago", undefined, "2026-11-28").includes("Santa rides the Holiday Bus from Tue Nov 24"));
-  assert.ok(!holidayCityPage("chicago", undefined, "2026-12-20").includes("Sat Nov 28, Dec 5, 12 and 19"));
+  assert.ok(!holidayCityPage("chicago", undefined, "2026-12-20").includes("Photos with Santa on the train"));
   assert.ok(!holidayCityPage("chicago", undefined, "2026-12-23").includes('id="cta-holiday-train"'));
 });
 
@@ -452,7 +456,8 @@ test("DC National Menorah lighting (read Nov 19): free ticket needed, Sun Dec 6 
 
 test("NYC Ballet Nutcracker (re-read Nov 26): audio-described show dates, fees, no rush, line drops after Dec 2", () => {
   const card = (d) => holidayCityPage("new-york-city", undefined, d).match(/id="nycb-nutcracker"[\s\S]*?<\/article>/)[0];
-  assert.match(card("2026-11-26"), /Audio-described shows Sun Nov 29, 5\sp\.m\. and Wed Dec 2, 7\sp\.m\./);
+  assert.match(card("2026-12-02"), /Audio-described show Wed Dec 2, 7\sp\.m\./);
+  assert.doesNotMatch(card("2026-12-02"), /Nov 29/);
   assert.match(card("2026-11-26"), /show no prices/);
   assert.match(card("2026-11-26"), /couldn.t read a price on Nov 26/);
   assert.match(card("2026-11-26"), /\$30 rush seats/);
@@ -697,4 +702,31 @@ test("Orlando Holiday on the Drive (city page read Dec 2): card and news line dr
   const dec4 = holidayCityPage("orlando", undefined, "2026-12-04");
   assert.ok(!/one-night holiday event/.test(dec4));
   assert.ok(!dec4.includes('id="holiday-on-the-drive"'));
+});
+
+test("Dated parts in dates, table_when, answer_when and extra drop as their days pass (past-date sweep, Dec 2)", () => {
+  const sa = (d) => holidayCityPage("san-antonio", undefined, d);
+  const alamo = (d) => sa(d).match(/id="alamo-saturdays"[\s\S]*?<\/article>/)[0];
+  assert.match(alamo("2026-12-02"), /When:<\/strong> Dec 5, 10 a\.m\. to 2 p\.m\. living history; Dec 12/);
+  assert.doesNotMatch(sa("2026-12-02"), /Nov 28, 6 to 8 p\.m\. tree lighting|4 Saturdays/);
+  assert.match(sa("2026-12-02"), /3 Saturdays, Dec 5 to 19/);
+  assert.match(sa("2026-12-06"), /2 Saturdays, Dec 12 and 19/);
+  assert.doesNotMatch(alamo("2026-12-06"), /living history|musket/);
+  assert.match(alamo("2026-12-13"), /When:<\/strong> Dec 19, 6 to 8 p\.m\. holiday movie<\/p>/);
+  const extra = (d) => holidayCityPage("new-york-city", undefined, d).match(/id="bryant-park-santa"[\s\S]*?<\/article>/)[0];
+  assert.match(extra("2026-12-02"), /Sat-Sun Dec 5-6/);
+  assert.match(extra("2026-12-07"), /No extra costs listed for the free photos\./);
+  assert.doesNotMatch(extra("2026-12-07"), /ticketed Santa meet/);
+  const magic = (d) => holidayCityPage("chicago", undefined, d).match(/id="holiday-magic"[\s\S]*?<\/article>/)[0];
+  assert.match(magic("2026-12-10"), /Not listed: Dec 14 to 16, Dec 24 and 25\./);
+  assert.doesNotMatch(magic("2026-12-10"), /Dec 7 to 9|Nov 26/);
+  const parade = (d) => holidayCityPage("las-vegas", undefined, d).match(/id="summerlin-parade"[\s\S]*?<\/article>/)[0];
+  assert.match(parade("2026-12-05"), /Five Friday and Saturday nights left \(Dec 5, 11/);
+  assert.match(parade("2026-12-12"), /Three Friday and Saturday nights left \(Dec 12, 18 and 19\)/);
+  assert.match(parade("2026-12-19"), /Last night: Sat Dec 19/);
+  for (const d of ["2026-12-06", "2026-12-12", "2026-12-15", "2026-12-19"]) assert.equal((parade(d).match(/nights left|Last (two )?night/g) ?? []).length, 1, d);
+  const party = (d) => holidayCityPage("orlando", undefined, d).match(/id="mickeys-party"[\s\S]*?<\/article>/)[0];
+  assert.match(party("2026-12-05"), /When:<\/strong> Dec 6, 8, 10/);
+  assert.match(party("2026-12-21"), /When:<\/strong> Tue Dec 22, 2026/);
+  for (const slug of Object.keys(holidayCitiesData().cities)) assert.deepEqual(validateHolidayCity(holidayCitiesData().cities[slug]), [], slug);
 });

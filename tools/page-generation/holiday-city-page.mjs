@@ -37,8 +37,10 @@ export function validateHolidayCity(city) {
     for (const src of ev.sources ?? []) if (!/^https:\/\//.test(src.url ?? "") || !src.label) errors.push(`${ev.id}: source`);
     // Dollar text must be able to hide when the read goes stale.
     for (const key of ["cost_note", "watch", "dates", "figure_note_priced", "place", "table_when", "answer_when"]) if (/\$\d/.test(Array.isArray(ev[key]) ? ev[key].map((x) => (typeof x === "string" ? x : x.text)).join(" ") : ev[key] ?? "")) errors.push(`${ev.id}: ${key} holds a price`);
-    for (const key of ["watch", "extra", "cost_note"]) for (const x of Array.isArray(ev[key]) ? ev[key] : []) if (typeof x !== "string" && (!x.text || !ISO.test(x.until ?? "") || (x.from && !(ISO.test(x.from) && x.from <= x.until)))) errors.push(`${ev.id}: ${key} part needs text and an ISO until`);
-    if (/\$\d/.test(ev.extra) && !ev.extra_stale) errors.push(`${ev.id}: extra needs extra_stale`);
+    for (const key of ["watch", "extra", "cost_note", "dates", "table_when", "answer_when"]) for (const x of Array.isArray(ev[key]) ? ev[key] : []) if (typeof x !== "string" && (!x.text || !ISO.test(x.until ?? "") || (x.from && !(ISO.test(x.from) && x.from <= x.until)))) errors.push(`${ev.id}: ${key} part needs text and an ISO until`);
+    if (/\$\d/.test(Array.isArray(ev.extra) ? ev.extra.map((x) => (typeof x === "string" ? x : x.text)).join(" ") : ev.extra) && !ev.extra_stale) errors.push(`${ev.id}: extra needs extra_stale`);
+    // A dated-part list must not run dry before the event ends (an empty When line or Ticket line).
+    for (const key of ["dates", "cost_note", "extra", "watch", "table_when", "answer_when"]) if (Array.isArray(ev[key]) && (!ev[key].length || (ev[key].every((x) => typeof x !== "string") && ev[key].reduce((m, x) => (x.until > m ? x.until : m), "") < ev.end_on && ["dates", "cost_note", "extra", "table_when"].includes(key)))) errors.push(`${ev.id}: ${key} parts end before end_on`);
     if (ev.extra_observed_on && !ISO.test(ev.extra_observed_on)) errors.push(`${ev.id}: bad extra_observed_on`);
     if (ev.price_until && !ISO.test(ev.price_until)) errors.push(`${ev.id}: bad price_until`);
     for (const k of ev.kids ?? []) if (/\$\d/.test(typeof k === "string" ? k : k.stale ?? "") ) errors.push(`${ev.id}: kid line holds a price without a stale form`);
@@ -46,6 +48,7 @@ export function validateHolidayCity(city) {
   for (const ev of city.events.filter((x) => x.event_markup)) {
     const m = ev.event_markup;
     if (ev.end_unconfirmed) errors.push(`${ev.id}: event_markup needs confirmed dates`);
+    if (typeof ev.dates !== "string") errors.push(`${ev.id}: event_markup needs a plain dates string`);
     if (!m.locality || !/^[A-Z]{2}$/.test(m.region ?? "")) errors.push(`${ev.id}: event_markup needs locality and a 2-letter region`);
     if (ageDays(ev.start_on, ev.end_on) > MAX_MARKUP_SPAN_DAYS) errors.push(`${ev.id}: event_markup is for dated events, not season-long runs`);
     // Organizer only from the organizer's own page in the record: its URL must be one of the event's sources.
@@ -91,7 +94,7 @@ export const openEvents = (city, today = easternDate()) => {
   return city.events.filter((ev) => today <= ev.end_on).sort((a, b) => rank(a) - rank(b) || (rank(a) === 3 ? a.cost_low - b.cost_low : 0) || a.start_on.localeCompare(b.start_on));
 };
 
-const whenText = (ev) => ev.table_when ? e(ev.table_when) : `${ev.start_on === ev.end_on ? nb(short(ev.start_on)) : `${nb(short(ev.start_on))} to ${nb(short(ev.end_on))}`}${ev.table_note ? `, ${e(ev.table_note)}` : ""}`;
+const whenText = (ev, today = easternDate()) => ev.table_when ? e(dated(ev.table_when, today)) : `${ev.start_on === ev.end_on ? nb(short(ev.start_on)) : `${nb(short(ev.start_on))} to ${nb(short(ev.end_on))}`}${ev.table_note ? `, ${e(ev.table_note)}` : ""}`;
 const nb = (v) => e(v).replaceAll(" ", "&nbsp;");
 const range = (ev) => (ev.cost_low === ev.cost_high ? `${ev.cost_from ? "From " : ""}≈ $${ev.cost_low}` : `≈ $${ev.cost_low} to $${ev.cost_high}`);
 function costCell(ev, today) {
@@ -132,17 +135,17 @@ function card(ev, today, compact = false) {
   const kids = ev.kids.map((k) => kidLine(typeof k === "string" ? k : { observed_on: ev.observed_on, ...k }, today)).filter(Boolean);
   // Every source carries its own "(read <date>)": no card-wide "unless noted" suffix (it read as a contradiction, 12-01 P3).
   const sources = ev.sources.map((s) => `<a href="${e(s.url)}">${e(s.label)}</a>`).join(" · ");
-  const details = `<p><strong>Ticket:</strong> ${isFresh && ev.cost_priced ? `${e(ev.cost_priced)} ` : ""}${e(ev.cost_note)}</p>
+  const details = `<p><strong>Ticket:</strong> ${isFresh && ev.cost_priced ? `${e(ev.cost_priced)} ` : ""}${e(dated(ev.cost_note, today))}</p>
             <p><strong>Good to know:</strong> ${e(dated(ev.watch, today))}${isFresh && ev.watch_priced ? ` ${e(ev.watch_priced)}` : ""}</p>
             <p class="holiday-source">${sources}${ev.sources.every((s) => /\(read /.test(s.label)) ? "" : ` (read ${short(ev.observed_on)} unless noted)`}</p>`;
   const body = `<p class="holiday-place">${e(ev.place)}</p>
             ${figure(ev, today)}
-            <p class="holiday-dates"><strong>When:</strong> ${e(ev.dates)}</p>
+            <p class="holiday-dates"><strong>When:</strong> ${e(dated(ev.dates, today))}</p>
             <ul>${kids.map((k) => `<li>${e(k)}</li>`).join("")}</ul>
-            <p><strong>${e(ev.extra_label ?? "Costs extra")}:</strong> ${e(fresh({ observed_on: ev.extra_observed_on ?? ev.observed_on }, today) ? ev.extra : ev.extra_stale ?? ev.extra)}</p>`;
+            <p><strong>${e(ev.extra_label ?? "Costs extra")}:</strong> ${e(fresh({ observed_on: ev.extra_observed_on ?? ev.observed_on }, today) ? dated(ev.extra, today) : ev.extra_stale ?? dated(ev.extra, today))}</p>`;
   // compact (city.compact_cards, R1 #12): the card opens from a one-line row (name, cost, dates); nothing is dropped.
   if (compact) return `          <article id="${e(ev.id)}" class="holiday-card holiday-card-compact">
-            <details><summary><h3>${e(ev.name)}</h3><span class="holiday-card-glance">${glanceCost(ev, today)} · ${whenText(ev)}</span></summary>
+            <details><summary><h3>${e(ev.name)}</h3><span class="holiday-card-glance">${glanceCost(ev, today)} · ${whenText(ev, today)}</span></summary>
             ${body}
             ${details}
             </details>
@@ -272,7 +275,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const lead = !events.length ? "This season's events have ended. We update this page when organizers publish their next dates."
     : (paid.length ? "Dates, what's free and ticket costs for 2 adults and 2 kids." : "Dates and what's free. Check each organizer's page for current ticket prices.");
   const shownHighlights = new Set(city.answer_free_skip_highlights ? (city.highlights ?? []).filter((h) => today <= h.until).map((h) => h.id) : []);
-  const freeParts = [...free.filter((ev) => !shownHighlights.has(ev.id)).map((ev) => `${link(ev)}, ${e(ev.answer_when ?? ev.table_when ?? "") || nb(short(ev.start_on))}`), ...freeEntry.map((ev) => `${link(ev)} entry`)];
+  const freeParts = [...free.filter((ev) => !shownHighlights.has(ev.id)).map((ev) => `${link(ev)}, ${e(dated(ev.answer_when ?? ev.table_when, today)) || nb(short(ev.start_on))}`), ...freeEntry.map((ev) => `${link(ev)} entry`)];
   const freeShown = city.answer_free_limit ? freeParts.slice(0, city.answer_free_limit) : freeParts;
   const freeSummary = `${freeShown.join("; ")}${freeParts.length > freeShown.length ? `; ${freeParts.length - freeShown.length} more below` : ""}`;
   // from: a news line may start later (a shrinking date list, persona P2 DC 12-02: no past dates in the line).
@@ -287,7 +290,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
     return list.length === p.ids.length || ((p.sensory || p.partial) && list.length) ? `<li><strong>${e(p.label)}:</strong> ${list.map(link).join(", ")}. ${e(dated(p.why, today))}</li>` : "";
   }).join("");
   const also = city.also.items.filter((i) => today <= i.until);
-  const rows = events.map((ev) => `              <tr><th scope="row"><a href="#${e(ev.id)}">${e(ev.name)}</a><small>${e(ev.place)}</small><small class="holiday-when-inline">${whenText(ev)}</small></th><td class="holiday-when">${whenText(ev)}</td><td class="holiday-cost">${costCell(ev, today)}</td></tr>`).join("\n");
+  const rows = events.map((ev) => `              <tr><th scope="row"><a href="#${e(ev.id)}">${e(ev.name)}</a><small>${e(ev.place)}</small><small class="holiday-when-inline">${whenText(ev, today)}</small></th><td class="holiday-when">${whenText(ev, today)}</td><td class="holiday-cost">${costCell(ev, today)}</td></tr>`).join("\n");
   const plural = events.length === 1 ? "outing" : `${events.length} outings`;
   const img = imageLock[city.hero_slug];
   const body = `    <main id="main" class="holiday-page">
