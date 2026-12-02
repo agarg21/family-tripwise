@@ -1,6 +1,156 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-50d8d85719",
+      "city": "New York City",
+      "title": "For the first time ever, NYC's only oceanfront aquarium is throwing a winter festival with penguins, sea lions, otters, and giant ice sculptures",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/ny-aquarium-holiday-tides-coney-island/",
+          "published": "2026-12-02T18:13Z"
+        }
+      ],
+      "first_seen": "2026-12-02T19:15Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:aquarium,festival,holiday"
+        ],
+        "novelty": [
+          "first",
+          "this year",
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:dec. 26",
+          "place:york aquarium"
+        ]
+      },
+      "matched_terms": [
+        "aquarium",
+        "festival",
+        "holiday",
+        "first",
+        "this year",
+        "new",
+        "debuting",
+        "first ever"
+      ],
+      "score": 8,
+      "priority": "normal"
+    },
+    {
+      "id": "t-e6e9a5e67e",
+      "city": "Chicago",
+      "title": "A free tree lighting and a Christmas market are coming to Chicago's southwest side this weekend",
+      "links": [
+        {
+          "outlet": "Secret Chicago",
+          "url": "https://secretchicago.com/free-tree-lighting-christmas-market-archer-avenue-corridor-december-2026/",
+          "published": "2026-12-02T17:22Z"
+        }
+      ],
+      "first_seen": "2026-12-02T19:15Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "topic:tree lighting,christmas market"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:this weekend",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "tree lighting",
+        "christmas market",
+        "first"
+      ],
+      "score": 8,
+      "priority": "normal"
+    },
+    {
+      "id": "t-78b0eaef63",
+      "city": "Orlando",
+      "title": "College Park's Holiday on the Drive Returns Thursday, Dec. 3",
+      "links": [
+        {
+          "outlet": "Bungalower",
+          "url": "https://bungalower.com/2026/12/02/college-parks-holiday-on-the-drive-returns-thursday-dec-3/",
+          "published": "2026-12-02T18:21Z"
+        }
+      ],
+      "first_seen": "2026-12-02T19:15Z",
+      "signals": {
+        "fit": [
+          "city:Orlando (local outlet)",
+          "family:family friendly",
+          "topic:holiday,christmas,santa"
+        ],
+        "novelty": [
+          "returns",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:thursday",
+          "place:college park"
+        ]
+      },
+      "matched_terms": [
+        "family friendly",
+        "holiday",
+        "christmas",
+        "santa",
+        "returns"
+      ],
+      "score": 9,
+      "priority": "normal"
+    },
+    {
+      "id": "t-09f8521b32",
+      "city": "San Antonio",
+      "title": "Ballet San Antonio's 'The Nutcracker' returning to the Tobin Center for 41st season",
+      "links": [
+        {
+          "outlet": "KENS 5 (local news)",
+          "url": "https://www.kens5.com/article/news/community/ballet-san-antonio-nutcracker-christmas-tobin-center/273-6f9d4685-51cf-4d66-ae8a-bb8a88565af0",
+          "published": "2026-12-02T18:31Z"
+        }
+      ],
+      "first_seen": "2026-12-02T19:15Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:nutcracker"
+        ],
+        "novelty": [
+          "returning",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:dec. 4",
+          "place:tobin center"
+        ]
+      },
+      "matched_terms": [
+        "nutcracker",
+        "returning"
+      ],
+      "score": 8,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
