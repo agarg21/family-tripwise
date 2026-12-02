@@ -3316,6 +3316,33 @@
           "href": "#amnh-origami-tree"
         },
         {
+         "until": "2026-12-02",
+         "name": "Gridlock Alert days",
+         "text": "NYC DOT names Wed-Fri Dec 2-4, Tue-Fri Dec 8-11 and 15-18, and Wed Dec 23; it urges visitors not to drive then. Take the subway or bus to the tree and windows (NYC DOT, read Dec 1).",
+         "href": "https://www.nyc.gov/html/dot/html/pr2026/nyc-dot-announce-gridlock-alert.shtml"
+        },
+        {
+         "until": "2026-12-03",
+         "from": "2026-12-03",
+         "name": "Gridlock Alert days",
+         "text": "NYC DOT names Thu-Fri Dec 3-4, Tue-Fri Dec 8-11 and 15-18, and Wed Dec 23; it urges visitors not to drive then. Take the subway or bus to the tree and windows (NYC DOT, read Dec 1).",
+         "href": "https://www.nyc.gov/html/dot/html/pr2026/nyc-dot-announce-gridlock-alert.shtml"
+        },
+        {
+         "until": "2026-12-04",
+         "from": "2026-12-04",
+         "name": "Gridlock Alert days",
+         "text": "NYC DOT names Fri Dec 4, Tue-Fri Dec 8-11 and 15-18, and Wed Dec 23; it urges visitors not to drive then. Take the subway or bus to the tree and windows (NYC DOT, read Dec 1).",
+         "href": "https://www.nyc.gov/html/dot/html/pr2026/nyc-dot-announce-gridlock-alert.shtml"
+        },
+        {
+         "until": "2026-12-08",
+         "from": "2026-12-05",
+         "name": "Gridlock Alert days",
+         "text": "NYC DOT names Tue-Fri Dec 8-11 and 15-18, and Wed Dec 23; it urges visitors not to drive then. Take the subway or bus to the tree and windows (NYC DOT, read Dec 1).",
+         "href": "https://www.nyc.gov/html/dot/html/pr2026/nyc-dot-announce-gridlock-alert.shtml"
+        },
+        {
           "until": "2026-12-07",
           "name": "New Year's Eve",
           "text": "free fireworks at midnight Thu Dec 31 at Grand Army Plaza, Prospect Park, with live music from 10 p.m.; RSVP optional, per the Prospect Park Alliance (Nov 30).",
