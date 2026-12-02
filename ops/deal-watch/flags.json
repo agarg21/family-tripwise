@@ -100,47 +100,6 @@
       "removed": [],
       "added_count": 2,
       "removed_count": 0
-    },
-    {
-      "source_id": "atlantis-fall-into-paradise",
-      "operator": "Atlantis Paradise Island",
-      "url": "https://www.atlantisbahamas.com/fall-into-paradise-offer",
-      "check_id": "atlantis-bahamas-fall-into-paradise",
-      "kind": "changed",
-      "detected_at": "2026-12-02T17:34:13.563Z",
-      "previous_headline": "Atlantis Bahamas Special Offers",
-      "headline": "Atlantis Bahamas Special Offers",
-      "added": [
-        "Exclusive Cyber Week Sale: Up to 30% Off + Up to $500 Resort Credit & More",
-        "Cyber Week Sale"
-      ],
-      "removed": [
-        "Exclusive Travel Tuesday Sale: Up to 30% Off + Up to $500 Resort Credit & More",
-        "Travel Tuesday Sale"
-      ],
-      "added_count": 2,
-      "removed_count": 2
-    },
-    {
-      "source_id": "atlantis-cyber-sale",
-      "operator": "Atlantis Paradise Island",
-      "url": "https://www.atlantisbahamas.com/offers/cyber-sale",
-      "check_id": "atlantis-bahamas-cyber-sale-2026",
-      "kind": "changed",
-      "detected_at": "2026-12-02T17:34:15.925Z",
-      "previous_headline": "Cyber Monday Sale | Atlantis Bahamas",
-      "headline": "Cyber Week Sale | Atlantis Bahamas",
-      "added": [
-        "Exclusive Cyber Week Sale: Up to 30% Off + Up to $500 Resort Credit & More",
-        "Book now through December 8 for stays from December 1–27, 2026, and from January 3 through November 15, 2027."
-      ],
-      "removed": [
-        "Exclusive Travel Tuesday Sale: Up to 30% Off + Up to $500 Resort Credit & More",
-        "Book now through November 29 for stays from December 1–27, 2026, and from January 3 through November 15, 2027.",
-        "SPEND $500 ON GIFT CARDS & RECEIVE A BONUS $100 GIFT CARD"
-      ],
-      "added_count": 2,
-      "removed_count": 3
     }
   ]
 }
