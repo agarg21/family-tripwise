@@ -11,6 +11,7 @@ import { holidayHotelStudy, studyToday, STUDY_SETS } from "./holiday-hotel-study
 
 export const holidayHotelStudyPath = "holidays/holiday-hotel-prices-family-of-4.html";
 export const holidayHotelStudyUrl = `https://familytripwise.com/${holidayHotelStudyPath}`;
+export const STUDY_CSV = "downloads/holiday-hotel-prices-family-of-4.csv";
 const imageLock = JSON.parse(readFileSync(new URL("../images/commons-images.lock.json", import.meta.url), "utf8"));
 const HERO = { slug: "san-diego-hotel-del-coronado-2019", alt: "The Hotel del Coronado's white walls and red roofs seen from the beach in San Diego", place: "Hotel del Coronado, San Diego, one of the hotels compared here, 2019 (an older photo)", placeOnly: "Hotel del Coronado, San Diego, 2019 (an older photo)" };
 // A city's typical change is named in the short answer only when at least this many hotels were priced both weekends.
@@ -26,8 +27,9 @@ const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
 const cell = (cmp) => {
   if (!cmp) return `<td class="holiday-cost">—<small>no hotel compared</small></td>`;
   const verdict = cmp.up === cmp.hotels ? `all ${cmp.hotels} cost more` : cmp.down === cmp.hotels ? `all ${cmp.hotels} cost less` : `${cmp.up} of ${cmp.hotels} cost more`;
-  const few = cmp.hotels < MIN_HOTELS ? `${plural(cmp.hotels, "hotel")} only` : verdict;
-  return `<td class="holiday-cost">${pct(cmp.medianChange)}<small>${e(few)}</small></td>`;
+  // Same rule as the city cards (design review 12-03): under MIN_HOTELS hotels, no figure, just "too few".
+  if (cmp.hotels < MIN_HOTELS) return `<td class="holiday-cost">Too few<small>${e(plural(cmp.hotels, "hotel"))} only</small></td>`;
+  return `<td class="holiday-cost">${pct(cmp.medianChange)}<small>${e(verdict)}</small></td>`;
 };
 
 const hotelLine = (title, city) => {
@@ -61,12 +63,15 @@ const cityCard = (city) => {
 export function holidayHotelStudyPage(today = studyToday()) {
   const cities = holidayHotelStudy(today);
   // Each city's prices come from one observation date set; when cities differ, say which date goes with which (integrity P2, 11-14).
+  // Date first ("Dec 2, 2026 for New York City and Las Vegas; …") so the check date reads as a dated check (page audit, 11-30).
   const dated = (dates) => `${dates.map(short).join(" and ")}, ${dates.at(-1).slice(0, 4)}`;
   const groups = new Map();
   for (const c of cities) { const key = [...c.seen].sort().join(); groups.set(key, [...(groups.get(key) || []), c.name]); }
-  const ordered = [...groups.entries()].sort((a, b) => a[1].length - b[1].length);
+  // Newest read first; a big group is "the other places" and goes last.
+  const ordered = [...groups.entries()].sort((a, b) => (a[1].length > 4) - (b[1].length > 4) || b[0].localeCompare(a[0]));
+  const names = (list) => list.length > 1 ? `${list.slice(0, -1).join(", ")} and ${list.at(-1)}` : list[0];
   const seenText = ordered.length === 1 ? dated(ordered[0][0].split(","))
-    : ordered.map(([key, names], i) => `${i === ordered.length - 1 ? "other places" : names.join(", ")} ${dated(key.split(","))}`).join("; ");
+    : ordered.map(([key, list]) => `${dated(key.split(","))} for ${list.length > 4 ? "the other places" : names(list)}`).join("; ");
   const hasXmas = cities.some((c) => c.christmas);
   const hasNy = cities.some((c) => c.newYear);
   const live = hasXmas || hasNy;
@@ -82,6 +87,8 @@ export function holidayHotelStudyPage(today = studyToday()) {
   const list = (group) => group.map((c) => `${e(c.name)} ${pct(c[lead].medianChange)}`).join(", ");
   const pairsTotal = cities.reduce((n, c) => n + (c[lead]?.hotels ?? 0), 0);
   const pairs = cities.flatMap((c) => c[lead]?.pairs ?? []);
+  const csvCount = (set) => cities.reduce((n, c) => n + (c[set]?.hotels ?? 0), 0);
+  const csvLabel = [hasXmas ? `${csvCount("christmas")} Christmas` : "", hasNy ? `${csvCount("newYear")} New Year` : ""].filter(Boolean).join(", ");
   const upCount = pairs.filter((p) => p.change > 0).length;
   const title = live ? (hasXmas ? "Christmas Hotel Prices for a Family of 4: 10 Places Compared" : "New Year Hotel Prices for a Family of 4: 10 Places Compared") : "Holiday Hotel Prices for a Family of 4, by City";
   const h1 = live ? `Do hotels cost more on ${leadName}? Same hotels, family of 4, ${cities.length} places` : "Holiday hotel prices for a family of 4, by city";
@@ -90,10 +97,11 @@ export function holidayHotelStudyPage(today = studyToday()) {
         <p class="holiday-answer-figure"><span>Biggest ${e(leadName)} jump (places with ${MIN_HOTELS}+ hotels)</span><strong>${e(top.name)}: ${pct(top[lead].medianChange)}</strong><small>Typical of ${top[lead].hotels} hotels. ${top[lead].example ? `Example: ${e(top[lead].example.title)}, ${usd(top[lead].example.normal)} (${STUDY_SETS.weekend.short}) → ${usd(top[lead].example.holiday)} (${e(STUDY_SETS[lead].short)}) for 2 nights.` : `Hotels ranged from ${pct(top[lead].low)} to ${pct(top[lead].high)}.`} An estimate, not a quote; taxes and fees may be extra.</small></p>
         <ul>
           ${pricier.length ? `<li><strong>Pricier:</strong> ${list(pricier)}</li>` : ""}
-          ${flat.length ? `<li><strong>About the same (within 10%):</strong> ${list(flat)}</li>` : ""}
+          ${flat.length ? `<li><strong>About the same (less than 10% apart):</strong> ${list(flat)}</li>` : ""}
           ${cheaper.length ? `<li><strong>Cheaper:</strong> ${list(cheaper)}</li>` : ""}
           <li><strong>Overall:</strong> ${upCount} of ${pairsTotal} hotels cost more on ${e(leadName)} than on a normal January weekend</li>
-          <li><strong>Prices seen:</strong> ${e(seenText)}. They change fast; check live.</li>
+          <li><strong>Sample:</strong> the hotels each city's family-hotel page compares (not a random sample), priced through Google Hotels; <a href="#how-we-check">how we check</a></li>
+          <li><strong>Prices seen</strong> ${e(seenText)}. They change fast; check live.</li>
         </ul>
       </section>` : "";
   const body = `    <main id="main" class="holiday-page">
@@ -101,24 +109,25 @@ export function holidayHotelStudyPage(today = studyToday()) {
         <div class="container">
           <p class="eyebrow">Family hotel prices · ${cities.length} US and Mexico destinations</p>
           <h1>${e(h1)}</h1>
-          <p>${live ? `We priced the same hotels for 2 adults and kids 5 and 8 on a normal weekend (${e(STUDY_SETS.weekend.short)}) and on the holiday weekends. Totals are for 2 nights.` : "Our holiday weekend prices are too close to their dates, or past, so we no longer show them."}</p>
+          <p>${live ? `Same hotels, 2 adults and kids 5 and 8: a January weekend (${e(STUDY_SETS.weekend.short)}) vs the holiday weekends. 2-night totals.` : "Our holiday weekend prices are too close to their dates, or past, so we no longer show them."}</p>
           ${contributorCredit()}
         </div>
       </section>
 ${answer}
 ${live ? `      <section class="container page-section" aria-labelledby="study-table-title">
         <h2 id="study-table-title">Holiday weekend vs a January weekend</h2>
-        <p class="holiday-note">Typical change: the middle hotel's change in its 2-night price, comparing only hotels priced for both nights of both weekends.</p>
+        <p>Typical change = the middle hotel's change in its 2-night price; family of 4, same hotels, both nights priced both weekends.</p>
         <div class="holiday-table-wrap">
           <table class="holiday-table holiday-study-table">
-            <caption>Family of 4, same hotels, 2 nights. Google Hotels prices seen ${e(seenText)}.</caption>
+            <caption>Family of 4, same hotels, 2 nights.</caption>
             <thead><tr><th scope="col">Place</th>${hasXmas ? `<th scope="col">Christmas, ${e(STUDY_SETS.christmas.short)}</th>` : ""}${hasNy ? `<th scope="col">New Year, ${e(STUDY_SETS.newYear.short)}</th>` : ""}</tr></thead>
             <tbody>
 ${rows}
             </tbody>
           </table>
         </div>
-        <ul><li>A holiday weekend was not always pricier in our sample.</li><li>"Only" means too few hotels priced to call a trend.</li></ul>
+        <p class="holiday-download"><a class="button secondary" href="../${STUDY_CSV}" download>Download the data (CSV: ${csvLabel} comparisons)</a></p>
+        <p class="holiday-note">Every hotel compared: both 2-night totals, the change and the date each price was seen. "Too few" means fewer than ${MIN_HOTELS} hotels priced both weekends.</p>
       </section>
       <section class="container page-section" aria-labelledby="study-cities-title">
         <h2 id="study-cities-title">City by city</h2>
@@ -130,8 +139,8 @@ ${cities.map(cityCard).filter(Boolean).join("\n")}
         <h2 id="study-next-title">Planning a holiday trip?</h2>
         <p>Holiday outings and their family-of-4 costs: <a href="../holidays/theme-park-christmas-events-with-kids.html">theme park Christmas events</a> · <a href="../holidays/new-york-city-christmas-with-kids.html">Christmas in New York City</a> · <a href="../holidays/chicago-christmas-with-kids.html">Christmas in Chicago</a> · <a href="../deals/index.html">family travel deals</a>.</p>
       </section>
-      <section class="container trust-panel" aria-label="How we check">
-        <p><strong>How we check:</strong> each night is a separate 1-night Google Hotels search for 2 adults and kids 5 and 8, collected through DataForSEO on ${e(seenText)}, in US dollars. A 2-night figure adds the Friday and Saturday prices; it is an estimate, not a quote. Google does not show the room type or which taxes and fees are included. We compare a hotel only when both nights of both weekends had a price; "no price" never means sold out. We have not stayed at these hotels. Each weekend leaves this page 7 days before it starts. Receipts: docs/research/dataforseo-g18-*.json in github.com/agarg21/family-tripwise.</p>
+      <section class="container trust-panel" id="how-we-check" aria-label="How we check">
+        <p><strong>How we check:</strong> each night is a separate 1-night Google Hotels search for 2 adults and kids 5 and 8, collected through DataForSEO on ${e(seenText)}, in US dollars. A 2-night figure adds the Friday and Saturday prices; it is an estimate, not a quote. Google does not show the room type or which taxes and fees are included. We compare a hotel only when both nights of both weekends had a price; "no price" never means sold out. We have not stayed at these hotels. Each weekend leaves this page 7 days before it starts. New York City and Las Vegas were re-priced on Dec 2 for this page; other places keep their latest weekly read. <a href="https://github.com/agarg21/family-tripwise/tree/main/docs/research">Receipts</a>: the dataforseo-g18 files.</p>
       </section>
     </main>`;
   const description = live ? `The same hotels priced for a family of 4 on a January weekend and on ${hasXmas ? "Christmas and New Year weekends" : "New Year's weekend"} in ${cities.length} places: which cost more, which cost less. Dated Google Hotels prices.` : "Holiday weekend hotel prices for a family of 4, by city, from dated Google Hotels prices.";
@@ -157,6 +166,18 @@ ${body}
           <figcaption>${e(live ? HERO.place : HERO.placeOnly)}. Photo: ${e(img.artist)} via <a href="${e(img.source_page)}">Wikimedia Commons</a>, <a href="${e(img.license_url)}">${e(img.license)}</a>. Resized.</figcaption>`), holidayHotelStudyPath);
 }
 
+// One row per hotel compared, for writers and planners who want the numbers (R3, OWNER D66). Same live rule as the page:
+// a holiday weekend leaves 7 days before it starts, and only a header row stays once none is live.
+const csvCell = (v) => `"${String(v ?? "").replaceAll('"', '""')}"`;
+export function holidayHotelStudyCsv(today = studyToday()) {
+  const head = ["City", "Hotel", "Holiday weekend", "Normal weekend", "Normal weekend, 2 nights (USD)", "Holiday weekend, 2 nights (USD)", "Change", "Party", "Prices seen", "Basis"];
+  const rows = holidayHotelStudy(today).flatMap((c) => ["christmas", "newYear"].flatMap((set) => (c[set]?.pairs ?? []).map((p) => [
+    c.name, p.title, STUDY_SETS[set].label, STUDY_SETS.weekend.label, Math.round(p.normal), Math.round(p.holiday), pct(p.change).replace("−", "-"),
+    "2 adults, kids 5 and 8", c.seen.join(" and "), "Google Hotels via DataForSEO, two 1-night searches per weekend; estimate, not a quote; taxes and fees may be extra; room type not shown"])));
+  return `${[head, ...rows].map((r) => r.map(csvCell).join(",")).join("\n")}\n`;
+}
+
 export function writeHolidayHotelStudyPage(writeSite, today = studyToday()) {
   writeSite(holidayHotelStudyPath, holidayHotelStudyPage(today));
+  writeSite(STUDY_CSV, holidayHotelStudyCsv(today));
 }
