@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-02 transactions=20
-run: {id: 2026-12-03T03:04Z, started_at: 2026-12-03T03:04Z}
+today: 2026-12-02 transactions=21
+run: none
 last_public_release: ccce6ad4 G16 DC tree-lighting road closures line (live)
 active: none
 
@@ -28,8 +28,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 33 in 11-30 snapshot (109 page rows; 11-29 had 195) | ≥7 |
 
 ## Last run
+- 12-03 03:04Z no release (decision): trend flag t-cbe09e379e KPBS SD weekend arts picks closed (adult arts list: pottery, Mahler, chili, evening Kitschmas pageant; no stated family event; KPBS fetch not granted, no retry). NEXT: deal flags SWO tickets + NCL (from Dec 3 ET), RC (Dec 5); else holds due / G16 calendar.
 - 12-03 02:04Z no release (decision): calendar row 8 Manhattan menorah re-search: no organizer page (JTA Dec 2 + NYC Tourism Dec 4-11 "at sundown", already in the Brooklyn card watch line); closed, no card. NEXT: deal flags SWO tickets + NCL (from Dec 3 ET), RC (Dec 5); else holds due / G16 calendar.
 - 12-03 01:04Z released ccce6ad4 (live): trend flag t-a490b62b1d: DC Christmas page news line (until Dec 3) for Thu Dec 3 tree-lighting road closures (some streets near the Ellipse 1-8 p.m., more from 5; no parking on nearby blocks 9:30-8; MPD advisory read Dec 2, added to tree card sources). Integrity PASS_WITH_P3 (wording P3s applied), persona 4.08 (clarity 4/4/4), design 4.0. NEXT: deal flags SWO tickets + NCL (from Dec 3 ET), RC (Dec 5); else holds due / G16 calendar.
 - 12-03 00:04Z no release (decision): trend flags closed: Rockefeller lit tonight (duplicate of t-7480ba7020, carded da80cc20), Space Coast aquarium groundbreaking (not an outing). NEXT: deal flags SWO tickets + NCL (from Dec 3 ET), RC (Dec 5); else holds due / G16 calendar.
 - 12-02 23:04Z no release (decision): trend flag t-aeedd04c94 SD Holiday Wonderland closed (already carded, Padres page read Nov 28; FOX 5 fetch not granted). No flags left. NEXT: deal flags SWO tickets + NCL (from Dec 3), RC (Dec 5); else holds due / G16 calendar.
-- 12-02 22:04Z no release (decision): 3 trend flags closed. Orlando (Gatorland already carded; Hanukkah: only 2025 official pages, Kissimmee + IAC), Chicago Hanukkah (no 2026 official page; Mommy Poppins not granted), Hazleton PA (outside NYC page scope). Research docs/research/trend-hanukkah-weekend-flags-2026-12-02.md. NEXT: deal flags SWO tickets + NCL (from Dec 3), RC (Dec 5); else holds due / G16 calendar.
