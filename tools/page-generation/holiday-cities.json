@@ -2910,6 +2910,12 @@
           "href": "#great-american-christmas-market"
         },
         {
+          "until": "2026-12-03",
+          "name": "Tree lighting road closures",
+          "text": "On Thu Dec 3, some streets near the Ellipse close 1 to 8 p.m. for the ticketed lighting, more from 5 p.m.; no parking on nearby blocks 9:30 a.m. to 8 p.m. (DC police; may change).",
+          "href": "#national-tree"
+        },
+        {
           "until": "2026-11-20",
           "name": "Enchant Christmas",
           "href": "#enchant",
@@ -3249,6 +3255,10 @@
             {
               "label": "Lottery notice (read Nov 4)",
               "url": "https://www.nps.gov/whho/learn/news/2026-national-christmas-tree-lighting-ticket-lottery-opens-oct-28.htm"
+            },
+            {
+              "label": "DC police traffic advisory, Dec 2 (read Dec 2)",
+              "url": "https://mpdc.dc.gov/release/TRAFFIC-ADVISORY-2026-NATIONAL-CHRISTMAS-TREE-LIGHTING"
             }
           ],
           "observed_on": "2026-11-25"
