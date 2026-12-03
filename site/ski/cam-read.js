@@ -187,7 +187,7 @@
     // No dated count yet (owner 11-30: "what does check live mean?"): say so plainly and link the resort's page.
     : tile("Is it open today?", recentNoCount ? "No lift count on its page" : r.live?.read_at ? "No recent lift count" : "Lift count not read yet", `${recentNoCount ? `${poss(r.name)} page showed no lift count when we read it (${e(localTime(r.live.read_at, r))} ${zoneLabel(r)} ${short(r.live.read_et.date)}).` : r.live?.read_at ? `We haven't had a lift count from ${poss(r.name)} site in the last 7 days.` : `We haven't read a lift count from ${poss(r.name)} site yet.`} ${r.status_label ? `Check <a href="${e(r.status_page)}">${e(r.status_label)}</a> for open lifts.` : `Check its <a href="${e(r.status_page)}">snow report</a> for open lifts.`}`);
   const kt = r.kid_tile;
-  const kidTile = kt ? tile("Kid ticket", e(kt.big), `${e(kt.sub)}${kt.href ? ` <a href="${e(kt.href)}">Ticket page</a>.` : ""}`) : "";
+  const kidTile = kt ? tile("Kid ticket", e(kt.big), `${e(kt.sub)}${kt.href ? ` <a href="${e(kt.href)}">${e(kt.link ?? "Ticket page")}</a>.` : ""}`) : "";
   const howTo = (camNote) => `<details class="review-more ski-how"><summary>How we read this</summary>
           <ul>${camNote ? `<li>${camNote}</li>` : ""}<li>The snow forecast is the National Weather Service's for the resort's map point: new snow, not snow already on the ground; the base and summit can differ.</li><li>"Is it open?" comes from ${poss(r.name)} own site, with the time we checked; our cam read never says whether terrain is open.</li></ul></details>`;
   const wrap = (camTile, camNote, extra = "") => `<section id="ski-answer" class="container answer-box cam-read" aria-label="${e(r.name)} today">

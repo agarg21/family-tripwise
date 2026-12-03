@@ -8,7 +8,7 @@ import { siteHeader, siteEnd, addHolidayLink } from "./site-chrome.mjs";
 import { placeSitePageHero } from "./hero-photos.mjs";
 import { easternDate } from "./sitemap.mjs";
 import { withLinkPreview } from "./link-previews.mjs";
-import { researchFor, researchSlugs, researchOnlySlugs, validateResearch, shownFacts, costCard, familyCost, ticketPrices, kidsFacts, dealFacts, travelFacts, gatewayLinks, quickLinks, kidItems, kidsTable, agesIn, statusPageFor } from "./resort-research.mjs";
+import { researchFor, researchSlugs, researchOnlySlugs, validateResearch, shownFacts, namedDates, costCard, familyCost, ticketPrices, kidsFacts, dealFacts, travelFacts, gatewayLinks, quickLinks, kidItems, kidsTable, agesIn, statusPageFor } from "./resort-research.mjs";
 
 export const resortData = () => JSON.parse(readFileSync(new URL("./resort-conditions.json", import.meta.url), "utf8"));
 // Daily lift and trail counts read by code from each resort's own status page (tools/resort-status.mjs, D57).
@@ -320,7 +320,7 @@ function readCard(r, read, today, fc = "") {
     // No dated count yet (owner 11-30: "what does check live mean?"): say so plainly and link the resort's page.
     : tile("Is it open today?", recentNoCount ? "No lift count on its page" : r.live?.read_at ? "No recent lift count" : "Lift count not read yet", `${recentNoCount ? `${poss(r.name)} page showed no lift count when we read it (${e(localTime(r.live.read_at, r))} ${zoneLabel(r)} ${short(r.live.read_et.date)}).` : r.live?.read_at ? `We haven't had a lift count from ${poss(r.name)} site in the last 7 days.` : `We haven't read a lift count from ${poss(r.name)} site yet.`} ${r.status_label ? `Check <a href="${e(r.status_page)}">${e(r.status_label)}</a> for open lifts.` : `Check its <a href="${e(r.status_page)}">snow report</a> for open lifts.`}`);
   const kt = r.kid_tile;
-  const kidTile = kt ? tile("Kid ticket", e(kt.big), `${e(kt.sub)}${kt.href ? ` <a href="${e(kt.href)}">Ticket page</a>.` : ""}`) : "";
+  const kidTile = kt ? tile("Kid ticket", e(kt.big), `${e(kt.sub)}${kt.href ? ` <a href="${e(kt.href)}">${e(kt.link ?? "Ticket page")}</a>.` : ""}`) : "";
   const howTo = (camNote) => `<details class="review-more ski-how"><summary>How we read this</summary>
           <ul>${camNote ? `<li>${camNote}</li>` : ""}<li>The snow forecast is the National Weather Service's for the resort's map point: new snow, not snow already on the ground; the base and summit can differ.</li><li>"Is it open?" comes from ${poss(r.name)} own site, with the time we checked; our cam read never says whether terrain is open.</li></ul></details>`;
   const wrap = (camTile, camNote, extra = "") => `<section id="ski-answer" class="container answer-box cam-read" aria-label="${e(r.name)} today">
@@ -477,8 +477,36 @@ function validateResearchOnly(r) {
   return errors;
 }
 
-/** The "Kid ticket" answer tile (owner 11-30): the kid day price with its ages, else the kid ticket ages; dated. */
+/** A kids-ski-free week from the resort's own page that is on now or starts within 14 days (persona P2 12-03,
+ * Stratton: the tile led "Price not listed" the week kids ski free). Only an unconditional "ski free" with one
+ * short date range; a free week tied to a stay, pass or adult purchase stays in the plain fact text. */
+export function freeWeekFor(facts, hand, today) {
+  if ((hand?.plan ?? []).some((p) => p.replaces === "kids_ski_free")) return null;
+  const weeks = facts.filter((f) => f.field === "kids_ski_free" && /\b(ski|ride)s?\b[^.]*\bfree\b/i.test(f.text)
+    && !/\b(book|stay|lodging|night|purchase|buy|bought|pass|package|with (a|an|each|every|the|one)|accompan\w*|paying|ticketed|per|lessons?|residents?|students?|grade\w*|register\w*|proof|card|members?)\b/i.test(`${f.text} ${f.quote}`))
+    .map((f) => ({ f, d: namedDates(f.text, f.observed_on) }))
+    .filter(({ d }) => d.length === 2 && d[1] > d[0] && ageDays(d[0], d[1]) <= 14 && d[1] >= today && ageDays(today, d[0]) <= 14)
+    .sort((x, y) => x.d[0].localeCompare(y.d[0]));
+  if (!weeks.length) return null;
+  const { f, d } = weeks[0];
+  // An age limit the fact states; without one the tile would make every kid look eligible (integrity P3 12-03).
+  const who = f.text.match(/\b(\d+ and (?:under|younger)|under \d+)\b/i)?.[1];
+  if (!who) return null;
+  const [m0, m1] = [short(d[0]), short(d[1])];
+  const range = m0.split(" ")[0] === m1.split(" ")[0] ? `${m0}\u2013${m1.split(" ")[1]}` : `${m0}\u2013${m1}`;
+  return { fact: f, range, who: `Kids ${who}`, on: d[0] <= today };
+}
+
+/** The "Kid ticket" answer tile (owner 11-30): the kid day price with its ages, else the kid ticket ages; dated.
+ * A free week on now or within 14 days leads the tile; the usual answer follows as "other days". */
 function kidTileFor(r, hand, rec, today) {
+  const base = kidTileBase(r, hand, rec, today);
+  const fw = rec && freeWeekFor(shownFacts(rec, today), hand, today);
+  if (!fw) return base;
+  const other = base.big === "Price not listed" ? "price not listed" : `kid ${base.big}`;
+  return { big: `Free ${fw.range}`, sub: `${fw.who} ski free ${fw.range}${fw.on ? " (on now)" : ""}, per ${poss(r.name)} own page. Other days: ${other}. Read ${short(fw.fact.observed_on)}.`, href: fw.fact.url, link: "Offer\u00a0page" };
+}
+function kidTileBase(r, hand, rec, today) {
   const t = hand?.tickets;
   if (t && ageDays(r.observed_on, today) <= MAX_PRICE_AGE_DAYS) return { big: t.kid, sub: `${t.kid_label ?? `Kid ${t.kid_ages}`}; adult ${t.adult}. ${t.short ?? ""}, read ${short(r.observed_on)}.`.replace(/\. ,/, ","), href: hand.sources?.tickets?.url };
   if (!rec) return { big: "Price not listed", sub: `Kid prices: see ${poss(r.name)} ticket page.`, href: hand?.sources?.tickets?.url ?? r.status_page };

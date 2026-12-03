@@ -2,6 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { namedDates, shownFacts, numbersBacked, familyCost, validateResearch, researchOnlySlugs, researchFor, usableFacts } from "./page-generation/resort-research.mjs";
 
+const visible = (html) => html.replace(/<head>[\s\S]*?<\/head>/, "").replace(/<[^>]+>/g, " ");
 const fact = (field, text, quote = text, extra = {}) => ({ field, text, quote, url: "https://example.com/p", observed_on: "2026-11-29", ...extra });
 const rec = (facts) => ({ slug: "x", name: "X", town: "Town, Vermont", observed_on: "2026-11-29", facts });
 
@@ -60,4 +61,20 @@ test("Is-it-open reads a Vail Resorts site's lift status page, not its cams or s
   assert.equal(statusPageFor({ links: { report: "https://www.attitash.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx" } }), "https://www.attitash.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx");
   assert.equal(statusPageFor({ links: { report: "https://example.com/report" } }), "https://example.com/report");
   assert.equal(statusPageFor({ links: { cams: "https://example.com/cams" } }), null);
+});
+
+test("persona P2 12-03 (Stratton): a kids-ski-free week on now or within 14 days leads the Kid ticket tile; conditional offers never do", async () => {
+  const { freeWeekFor, resortPage } = await import("./page-generation/resort-conditions-page.mjs");
+  const week = fact("kids_ski_free", "Kids 17 and under ski free Dec 5 through Dec 11, 2026.");
+  assert.equal(freeWeekFor([week], null, "2026-11-20"), null, "more than 14 days out");
+  assert.deepEqual({ ...freeWeekFor([week], null, "2026-12-03"), fact: undefined }, { fact: undefined, range: "Dec 5–11", who: "Kids 17 and under", on: false });
+  assert.equal(freeWeekFor([week], null, "2026-12-11").on, true);
+  assert.equal(freeWeekFor([week], null, "2026-12-12"), null, "gone the day after");
+  for (const t of ["Book a 3-night stay and kids ski free Dec 5 to 11.", "Kids ski free Dec 5 to 11 with each adult ticket purchase.", "Kids ski free Dec 5 to 11 with a season pass.", "Kids 12 and under ski free Dec 5 to 11 when accompanied by a paying adult.", "Kids 12 and under ski free Dec 5 to 11 for Vermont residents.", "A second Kids Ski Free week runs Dec 5 to 11."]) assert.equal(freeWeekFor([fact("kids_ski_free", t)], null, "2026-12-03"), null, t);
+  assert.equal(freeWeekFor([fact("kids_ski_free", "Kids ski free all of January 2 to 31.")], null, "2026-12-30"), null, "a month-long range is not a week");
+  assert.equal(freeWeekFor([week], { plan: [{ replaces: "kids_ski_free" }] }, "2026-12-03"), null, "a hand line that speaks for the offer wins");
+  const tile = (day) => visible(resortPage("stratton", undefined, day)).match(/Kid ticket\s+([\s\S]{0,240})/)?.[1] ?? "";
+  assert.match(tile("2026-12-03"), /^Free Dec 5–11\s+Kids 17 and under ski free Dec 5–11, per Stratton&#39;s own page\. Other days: price not listed\. Read Nov 29\.\s+Offer\u00a0page/);
+  assert.match(tile("2026-12-08"), /\(on now\)/);
+  assert.match(tile("2026-12-12"), /^Price not listed/);
 });
