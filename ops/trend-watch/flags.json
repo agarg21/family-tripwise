@@ -1,6 +1,43 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-52a45db1a3",
+      "city": "Orlando",
+      "title": "Southern Hill Farms celebrates third annual Christmas festival, winter u-pick season",
+      "links": [
+        {
+          "outlet": "WESH 2 (local news)",
+          "url": "https://www.wesh.com/article/southern-hill-farms-celebrates-third-annual-christmas-festival-winter-u-pick-season/74598098",
+          "published": "2026-12-03T10:47Z"
+        }
+      ],
+      "first_seen": "2026-12-03T11:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando (local outlet)",
+          "family:family friendly",
+          "topic:christmas,festival,holiday"
+        ],
+        "novelty": [
+          "returns",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": []
+      },
+      "matched_terms": [
+        "family friendly",
+        "christmas",
+        "festival",
+        "holiday",
+        "snow",
+        "returns"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
