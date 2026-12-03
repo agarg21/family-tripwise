@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-03 transactions=9
-run: {id: 2026-12-03T14:04Z, started_at: 2026-12-03T14:04Z}
-last_public_release: 0259e607 G19 Holiday Valley opening chip + sources re-read Dec 3 (still tentative Dec 4; live)
+today: 2026-12-03 transactions=10
+run: none
+last_public_release: 757beea3 G16 Orlando Christmas: Mickey's party sold out (Disney Dec 3), Dazzling Nights $ re-read Dec 3 (live)
 active: none
 
 ## Holds (what, unblock)
@@ -28,9 +28,9 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 33 in 11-30 snapshot (109 page rows; 11-29 had 195) | ≥7 |
 
 ## Last run
+- 12-03 14:04Z G16 hold: Orlando Christmas Nov-4 prices (hide Dec 5): Disney page Dec 3 says all 2026 Mickey's party nights sold out, no $: card 'Sold out' (new sold_out field: no $, sorts last, out of range, now $112-$360), pick + /this-week/ item dropped; Dazzling Nights $ re-read Dec 3 (unchanged $136 for 4). Live 757beea3. Integrity c3 PASS_WITH_P3, persona 4.17 (clarity 5/4/4), design 4.14. NEXT: trend flag t-1a8d4921df (Frontyard), other Nov-4 $ hiding Dec 5 (SD skating, SA Illuminate/Six Flags, DC Bull Run/ZooLights/Meadowlark/Mt Vernon, Chicago Morton), RC flag Dec 5.
 - 12-03 13:05Z G19 hold: Holiday Valley opening-day page re-read Dec 3: still tentative Fri Dec 4, 9-4:30 (unchanged); chip and Sources line now read Dec 3. Live 0259e607. Integrity c2 PASS (c1 P2 Sources date), persona 3.83 (clarity 4/5/4), design 4.0. NEXT: RC flag (Dec 5), holds due.
 - 12-03 12:04Z G16 trend flag t-52a45db1a3: Southern Hill Farms (Clermont) Christmas Festival verified on farm pages Dec 3 (weekends Dec 5-20, 1-8 p.m., $27.94 a ticket, one price all ages, ≈ $112 for 4 est.); card + news line on Orlando Christmas page, /this-week/ item (expires Dec 20). Live b32350c6. Integrity PASS_WITH_P3 (c2; c1 P2 address extract), persona 4.25 (clarity 4/5/5), design PASS_WITH_P3 4.0. NEXT: RC flag (Dec 5), holds due.
 - 12-03 11:04Z G16 hold: Met plan-your-visit re-read Dec 3: Thursday open 10-5 (11-26 'closed' was the Thanksgiving banner); NYC Christmas Met card now lists all days' hours, price checked Dec 3 (unchanged $60 for 4). Live fab3fa88. Integrity PASS_WITH_P3, persona 4.08 (clarity 4/5/4), design 4.0. NEXT: Orlando trend flag (Southern Hill Farms), RC flag (Dec 5), holds due.
 - 12-03 10:04Z G16 LEGOLAND FL Bricktacular re-read Dec 3: $59 each online (sale to Dec 6, gate $129) ≈ $236 for 4 on Orlando Christmas + theme-park pages (hides Dec 7); drone dates now Dec 5-6, 12-13, 19-30. Live e60b590c. Integrity PASS_WITH_P3 (c2), persona 3.92 (clarity 4/4/4), design 4.0. NYBG 2026 pages client_error (no retry; hold Dec 10). NEXT: RC flag (Dec 5), holds due.
 - 12-03 09:04Z merged dfaf9642 (main; no site/ diff today, no deploy): SA 'Holidays at The Rock' free-movie line drops each title after its date (Dec 21/22/24, gone Dec 27). Integrity PASS_WITH_P3 (c2), persona 3.83 (clarity 4/4/4), design 4.0. Verify live Dec 21. NEXT: RC flag (Dec 5), holds due, next P3 (Lincoln Park Dec 21/28).
-- 12-03 08:04Z merged 135a2c5b (main; no site/ diff today so no deploy): Chicago Lightscape kid line steps down to 'Family Night with Santa: Wed Dec 16' Dec 10-16, drops Dec 17 (daily deploy re-renders). Integrity PASS_WITH_P3, persona 3.92 (clarity 4/4/4), design 4.0. Verify live Dec 10. NEXT: RC flag (Dec 5), holds due, next P3 (Rock movies Dec 20-26).
