@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-02 transactions=21
-run: {id: 2026-12-03T04:06Z, started_at: 2026-12-03T04:06Z}
-last_public_release: 2542e4c0 owner-session R3 holiday hotel study (live; operator last ccce6ad4)
+today: 2026-12-02 transactions=22
+run: none
+last_public_release: dbbf5c63 P3 Metra + LEGOLAND FL drone remaining dates (live; owner session 2542e4c0 before)
 active: none
 
 ## Holds (what, unblock)
@@ -12,7 +12,7 @@ active: none
 - Each run, at claim (step 3): if https://familytripwise.com/release.json sha is newer than last_public_release (owner-session releases skip STATE), record it in the claim commit.
 - Each run, before any ops commit: `node --test tools/ops-state.test.mjs` (QUEUE ≤12 KB; trim finished history, don't append).
 - Muse 2026-12-02 answered (reviews/responses/2026-12-02-response.md); owner ask O55 (OWNER 8 KB).
-- P3 fixes (one per run): untouched past single dates on Christmas pages (convert to dated parts: Metra When/kids Dec 5-13, Bricktacular drone Dec 5/12, Lightscape Family Nights Dec 9/16, Rock movies Dec 20-26, Lincoln Park 'Dec 21 and 28 not free Mondays', WonderFest 'Dec 24 and 31 holiday hours', Dec 25 'Not listed/Closed Dec 24 and 25', Macy's 'book from Nov 20'; Orlando kids Crayola Thanksgiving); Six Flags GA Good to know now only "no parking price" (merge into Costs extra); SD jungle-bells/wild-holidays observed_on Nov 1 older than any source (separate item: shifts clocks); SD kids page zoo $ still "checked November 1" (same $); Grand Central train show expiry (runs to Feb 21: re-verify); BF soonest label "Earliest posted deadline" vs earlier unpriced line (persona P3: "Earliest priced deadline"). Ended deal pages: <title>/og:title ended marker; 4 v1 cruise ended pages onto the O54 template; one h1 label.
+- P3 fixes (one per run): untouched past single dates on Christmas pages (convert to dated parts: Lightscape Family Nights Dec 9/16, Rock movies Dec 20-26, Lincoln Park 'Dec 21 and 28 not free Mondays', WonderFest 'Dec 24 and 31 holiday hours', Dec 25 'Not listed/Closed Dec 24 and 25', Macy's 'book from Nov 20'; Orlando kids Crayola Thanksgiving); Six Flags GA Good to know now only "no parking price" (merge into Costs extra); SD jungle-bells/wild-holidays observed_on Nov 1 older than any source (separate item: shifts clocks); SD kids page zoo $ still "checked November 1" (same $); Grand Central train show expiry (runs to Feb 21: re-verify); BF soonest label "Earliest posted deadline" vs earlier unpriced line (persona P3: "Earliest priced deadline"). Ended deal pages: <title>/og:title ended marker; 4 v1 cruise ended pages onto the O54 template; one h1 label.
 - /this-week/: first run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD kids/teens ticket $ (11-01): re-observe after Dec 1.
 - Zernio: FB only. Skips: Six Flags GA P2s; LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - G13 audit: Mondays `node tools/page-audit.mjs --write`, work the ranked list top-down (first: 11-30).
@@ -28,8 +28,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 33 in 11-30 snapshot (109 page rows; 11-29 had 195) | ≥7 |
 
 ## Last run
+- 12-03 04:06Z released dbbf5c63 (live): P3 dated parts: Chicago Metra Holiday Train (When/table/answer/kid lines step down Dec 5→19; 'on sale from Nov 16' dropped) + Orlando LEGOLAND FL drone show dates (Good to know + visible bullet). Integrity PASS_WITH_P3, persona 4.33 (clarity 5/5/5), design 4.14. NEXT: deal flags SWO tickets + NCL (from Dec 3 ET), RC (Dec 5); else next P3 (Lightscape Dec 9/16) / holds due.
 - 12-03 03:04Z no release (decision): trend flag t-cbe09e379e KPBS SD weekend arts picks closed (adult arts list: pottery, Mahler, chili, evening Kitschmas pageant; no stated family event; KPBS fetch not granted, no retry). NEXT: deal flags SWO tickets + NCL (from Dec 3 ET), RC (Dec 5); else holds due / G16 calendar.
 - 12-03 02:04Z no release (decision): calendar row 8 Manhattan menorah re-search: no organizer page (JTA Dec 2 + NYC Tourism Dec 4-11 "at sundown", already in the Brooklyn card watch line); closed, no card. NEXT: deal flags SWO tickets + NCL (from Dec 3 ET), RC (Dec 5); else holds due / G16 calendar.
 - 12-03 01:04Z released ccce6ad4 (live): trend flag t-a490b62b1d: DC Christmas page news line (until Dec 3) for Thu Dec 3 tree-lighting road closures (some streets near the Ellipse 1-8 p.m., more from 5; no parking on nearby blocks 9:30-8; MPD advisory read Dec 2, added to tree card sources). Integrity PASS_WITH_P3 (wording P3s applied), persona 4.08 (clarity 4/4/4), design 4.0. NEXT: deal flags SWO tickets + NCL (from Dec 3 ET), RC (Dec 5); else holds due / G16 calendar.
 - 12-03 00:04Z no release (decision): trend flags closed: Rockefeller lit tonight (duplicate of t-7480ba7020, carded da80cc20), Space Coast aquarium groundbreaking (not an outing). NEXT: deal flags SWO tickets + NCL (from Dec 3 ET), RC (Dec 5); else holds due / G16 calendar.
-- 12-02 23:04Z no release (decision): trend flag t-aeedd04c94 SD Holiday Wonderland closed (already carded, Padres page read Nov 28; FOX 5 fetch not granted). No flags left. NEXT: deal flags SWO tickets + NCL (from Dec 3), RC (Dec 5); else holds due / G16 calendar.
