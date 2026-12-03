@@ -30,7 +30,7 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-12-07 | NYC Union Square Holiday Market (trend flag 11-28, Secret NYC: open, ~200 vendors, free entry): unverified. Re-searched Dec 1: only urbanspacenyc.com/union-square-holiday-market/ (302 to hfbrandsandmarkets.com root, not granted 11-28; no unchanged retry); unionsquarenyc.org has no market page. Re-search for another official page from Dec 7; card only if dates/hours read there.
 - 2026-12-01 | NYC teens: High Line re-read Dec 1; broadway.org, NYC Parks July 26. Orlando kids: facts 11-20 (Disney Springs parking: re-read/soften); Dec 4.
 - 2026-12-01 | SA Briscoe (read 11-22): drops after Dec 6. Alamo scaffolding news line (notice Nov 23) drops Dec 6; re-read the notice from Dec 1.
-- 2026-12-01 | Holiday Valley: opening moved to Dec 4, tentative (read 11-27; page summary still Nov 27); re-read opening page from Dec 3; hours page 2025-26. Deer Valley: chip Dec 5; ticket $ JS-only; home/hours Dec 1.
+- 2026-12-05 | Holiday Valley: opening page re-read Dec 3 (still tentative Dec 4, unchanged; live 0259e607); lifts by code; re-read opening page from Dec 10 only if code shows 0 lifts; hours page 2025-26. Deer Valley: chip Dec 5; ticket $ JS-only; home/hours Dec 1.
 - 2026-12-01 | Breckenridge: hours 11-24 (no season dates; status held). Park City: target Nov 25 (11-24); status pages not granted 11-25; from Dec 1.
 - 2026-12-02 | SD itin.: zoo hours (11-25: only Nov 1-25 shown) from Dec 2; Balboa parking to end 2026.
 - 2026-12-02 | Stowe opening TBD (11-25; Dec 2).
