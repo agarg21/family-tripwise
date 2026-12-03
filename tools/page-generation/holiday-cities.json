@@ -6127,15 +6127,17 @@
               "url": "https://mortonarb.org/visit-the-arboretum/hours/"
             },
             {
-              "label": "Illumination",
+              "label": "Illumination (read Dec 3; no prices listed)",
               "url": "https://mortonarb.org/explore/activities/exhibitions/illumination/"
             },
             {
-              "label": "Oct 1 release",
+              "label": "Oct 1 release (read Dec 3)",
               "url": "https://mortonarb.org/news/public-tickets-for-illumination-at-the-morton-arboretum-on-sale-oct-15/"
             }
           ],
-          "cost_read": "price from Oct 1 release, read Nov 4"
+          "cost_read": "price from Oct 1 release, read Dec 3",
+          "price_observed_on": "2026-12-03",
+          "extra_observed_on": "2026-12-03"
         },
         {
           "id": "chicago-lightscape",
