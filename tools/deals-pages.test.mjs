@@ -11,7 +11,29 @@ const today = easternDate();
 // A check is known on a day only once every source it cites had been read (a later re-read of one
 // supporting page, e.g. a special-offers page, moves the check's first renderable day).
 const lastRead = (c) => [c.observed_on, ...(c.v2?.extra_sources ?? []).map((s) => s.observed_on)].sort().at(-1);
-const asOf = (day) => checks.filter((c) => lastRead(c) <= day);
+// SeaWorld Orlando Fun Card as read Nov 28, 2026 (Cyber Monday, $61.99 day tickets), so renders pinned to Nov 28-Dec 2 keep
+// seeing it after the Dec 3 Holiday Sale re-read (docs/research/deal-checks-2026-12-03-seaworld-orlando.md).
+const swoNov28 = (c) => {
+  const s = structuredClone(c);
+  const src = (label, url) => ({ label, url, observed_on: "2026-11-28" });
+  Object.assign(s, { observed_on: "2026-11-28", expires_on: "2026-11-30", official_url: "https://seaworld.com/orlando/tickets/fun-card-b/", source_label: "SeaWorld Orlando 2027 Fun Card page", hub_deadline: "none in the official page text (checked November 28, 2026); now labelled Cyber Monday; the banner file name says Nov 30, so it may end then.", expires_note: "no end date in the page text; relabelled Cyber Monday on Nov 28; a banner file name says Nov 30" });
+  s.score.scored_on = "2026-11-28";
+  s.terms = s.terms.map(([k, v]) => [k, k.startsWith("Our estimate") ? "On USD 61.99 day tickets and USD 104.99 cards: 1 visit USD 248 vs USD 420, so a day ticket is cheaper; 2 visits USD 496 vs USD 420, about USD 76 saved; 3 visits USD 744 vs USD 420, about USD 324 saved." : v]);
+  const ss = s.v2.spend_save;
+  Object.assign(ss, { unit: "3 visits on the cheapest online ticket dates", unit_short: "3 park visits" });
+  ss.without.includes = "Four single-day tickets for each visit, bought online for the cheapest dates; no parking.";
+  delete s.v2.saver_flag;
+  Object.assign(ss.without.parts[0], { what: "Single-Day Ticket bought online, $61.99 a person (4 people × 3 visits)", unit_amount: 61.99, qty: 12, source: src("SeaWorld Orlando Limited-Time Offers page", "https://seaworld.com/orlando/limited-time-offers/") });
+  ss.with.parts[0].source = src("SeaWorld Orlando 2027 Fun Card page", "https://seaworld.com/orlando/tickets/fun-card-b/");
+  ss.note = "Rough estimate, not a quote: $61.99 is the lowest online day price, $151.99 is shown beside it, SeaWorld shows no child price, and tax and parking are not counted on either side.";
+  ss.verdict_line = "For Florida residents or return trips. One visit: a day ticket is cheaper. Two visits: saves ≈ $76. Three: ≈ $324.";
+  s.v2.post.verdict = "Only for 2+ visits: 2 visits save ≈ $76 (15%); for 1 visit, day tickets are cheaper.";
+  s.v2.saves = s.v2.saves.replace("$69.99", "$61.99");
+  s.v2.not_for = s.v2.not_for.replace("$69.99", "$61.99");
+  return s;
+};
+const checksBeforeDec3 = checks.map((c) => (c.id === "seaworld-orlando-2027-fun-card" ? swoNov28(c) : c));
+const asOf = (day) => (day < "2026-12-03" ? checksBeforeDec3 : checks).filter((c) => lastRead(c) <= day);
 
 const base = {
   id: "x-deal", operator: "Operator", category: "Cruise", title: "A deal", headline: "Kids free on select dates.",
@@ -129,7 +151,8 @@ test("G02b: terms table keeps table semantics when stacked; status line does not
 test("SeaWorld Fun Card check keeps the record's per-person basis, unclear prices and no family total", () => {
   const sw = checks.find((c) => c.id === "seaworld-orlando-2027-fun-card");
   assert.ok(sw, "added 2026-10-28 (docs/research/deal-checks-2026-10-28.md)");
-  assert.equal(sw.official_url, "https://seaworld.com/orlando/tickets/fun-card-b/", "2027 Fun Card page read midday ET November 28, 2026 (docs/research/deal-checks-2026-11-28-seaworld-orlando.md)");
+  assert.equal(sw.official_url, "https://seaworld.com/orlando/tickets/", "Tickets page read December 3, 2026 (docs/research/deal-checks-2026-12-03-seaworld-orlando.md)");
+  assert.ok(sw.v2.extra_sources.some((src) => src.url === "https://seaworld.com/orlando/tickets/fun-card-b/"), "the 2027 Fun Card page (read November 28) stays a dated source");
   assert.ok(sw.v2.extra_sources.some((src) => src.url === "https://seaworld.com/orlando/tickets/fun-card/"), "the Fun Card page (read November 13) stays a dated source");
   assert.ok(sw.v2.extra_sources.some((src) => src.url === "https://seaworld.com/orlando/limited-time-offers/" && src.observed_on === "2026-11-28"), "the offers page (annual pass price) stays a dated source");
   assert.ok(sw.unclear.some((u) => /Fun Card page showed USD 144\.99/.test(u)), "the conflicting Fun Card page read stays flagged");
@@ -719,7 +742,7 @@ test("Black Friday page: built from the same checks, ended offers drop, no unbac
 
 test("saver_flag: shows a possible end on hub and Black Friday rows, follows expires_on, drops with the check", () => {
   // The biggest current saving, so the flag shows in the hub savings box too.
-  const busch = checks.find((c) => c.id === "seaworld-orlando-2027-fun-card");
+  const busch = checksBeforeDec3.find((c) => c.id === "seaworld-orlando-2027-fun-card");
   const day = "2026-11-28";
   const flagged = { ...busch, expires_on: "2026-11-30", hub_deadline: "a promo file name says Nov 30, so it may end then.", v2: { ...busch.v2, saver_flag: "May end Nov 30" } };
   const plain = { ...busch, expires_on: "2026-11-30", hub_deadline: undefined, v2: { ...busch.v2, saver_flag: undefined } };

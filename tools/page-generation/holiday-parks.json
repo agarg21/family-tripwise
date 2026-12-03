@@ -120,8 +120,8 @@
       "end_on": "2027-01-04",
       "dates": "Select dates, Nov 6 to Jan 4",
       "admission": "included",
-      "ticket_each": 61.99,
-      "price_note": "$61.99 each (ages 3 and up) in SeaWorld's Black Friday ticket sale when we read it; its home page relabelled the sale Cyber Monday the same day, with no end date in the text. Your date can cost more. Parking, tax and service fees extra.",
+      "ticket_each": 69.99,
+      "price_note": "$69.99 each (ages 3 and up) in SeaWorld's Holiday Sale when we read it, with no end date in the text (a banner file name says Dec 6). Your date can cost more. Parking, tax and service fees extra.",
       "kids": [
         "Meet Santa, Rudolph and Bumble",
         "Sesame Street Christmas Parade",
@@ -131,13 +131,13 @@
       "watch": "No reservation needed. Many shows are indoors, rain or shine.",
       "source_label": "SeaWorld Orlando Christmas Celebration page",
       "source_url": "https://seaworld.com/orlando/events/christmas-celebration/",
-      "price_source_label": "SeaWorld Orlando Limited-Time Offers page",
-      "price_source_url": "https://seaworld.com/orlando/limited-time-offers/",
-      "price_observed_on": "2026-11-28",
+      "price_source_label": "SeaWorld Orlando Tickets page",
+      "price_source_url": "https://seaworld.com/orlando/tickets/",
+      "price_observed_on": "2026-12-03",
       "observed_on": "2026-11-03",
       "pass_check": "seaworld-orlando-2027-fun-card",
       "date_note": "The page's FAQ gives the ice show as Nov 7 to Jan 5.",
-      "price_until": "2026-11-30"
+      "price_until": "2026-12-06"
     },
     {
       "id": "busch-gardens-tampa",
