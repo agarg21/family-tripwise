@@ -1417,13 +1417,47 @@
           "cost_read": "price checked Nov 3",
           "table_cost_note": "$516 at the gate",
           "kids": [
-            "LEGO Santa drone show and a light trail",
+            {
+              "text": "LEGO Santa drone show (Dec 5, Dec 12 and Dec 19 to 30) and a light trail",
+              "until": "2026-12-05"
+            },
+            {
+              "text": "LEGO Santa drone show (Dec 12 and Dec 19 to 30) and a light trail",
+              "from": "2026-12-06",
+              "until": "2026-12-12"
+            },
+            {
+              "text": "LEGO Santa drone show (Dec 19 to 30) and a light trail",
+              "from": "2026-12-13",
+              "until": "2026-12-30"
+            },
+            {
+              "text": "A light trail",
+              "from": "2026-12-31",
+              "until": "2027-01-03"
+            },
             "Feed reindeer and mail a letter to the North Pole"
           ],
           "extra": "Parking and tax.",
           "extra_stale": "Parking and tax.",
           "cost_note": "Included with park admission.",
-          "watch": "The drone show runs Dec 5, Dec 12 and Dec 19 to 30 only. Ornament building is for hotel guests. Winter Haven is outside Orlando, so check the drive.",
+          "watch": [
+            {
+              "text": "The drone show runs Dec 5, Dec 12 and Dec 19 to 30 only.",
+              "until": "2026-12-05"
+            },
+            {
+              "text": "The drone show runs Dec 12 and Dec 19 to 30 only.",
+              "from": "2026-12-06",
+              "until": "2026-12-12"
+            },
+            {
+              "text": "The drone show runs Dec 19 to 30 only.",
+              "from": "2026-12-13",
+              "until": "2026-12-30"
+            },
+            "Ornament building is for hotel guests. Winter Haven is outside Orlando, so check the drive."
+          ],
           "observed_on": "2026-11-03",
           "sources": [
             {
@@ -6037,18 +6071,91 @@
           "id": "metra-holiday-train",
           "name": "Metra Holiday Train",
           "place": "Six Metra lines; Santa at Millennium Station on Metra Electric",
-          "dates": "Dec 5: BNSF, Milwaukee North, Rock Island. Dec 12: Metra Electric, UP Northwest. Dec 13: Metra Electric. Dec 19: Metra Electric, UP North.",
-          "table_when": "Dec 5, 12, 13 and 19",
-          "answer_when": "Dec 5 to 19",
+          "dates": [
+            {
+              "text": "Dec 5: BNSF, Milwaukee North, Rock Island. Dec 12: Metra Electric, UP Northwest. Dec 13: Metra Electric. Dec 19: Metra Electric, UP North.",
+              "until": "2026-12-05"
+            },
+            {
+              "text": "Dec 12: Metra Electric, UP Northwest. Dec 13: Metra Electric. Dec 19: Metra Electric, UP North.",
+              "from": "2026-12-06",
+              "until": "2026-12-12"
+            },
+            {
+              "text": "Dec 13: Metra Electric. Dec 19: Metra Electric, UP North.",
+              "from": "2026-12-13",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Dec 19: Metra Electric, UP North.",
+              "from": "2026-12-14",
+              "until": "2026-12-19"
+            }
+          ],
+          "table_when": [
+            {
+              "text": "Dec 5, 12, 13 and 19",
+              "until": "2026-12-05"
+            },
+            {
+              "text": "Dec 12, 13 and 19",
+              "from": "2026-12-06",
+              "until": "2026-12-12"
+            },
+            {
+              "text": "Dec 13 and 19",
+              "from": "2026-12-13",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Dec 19",
+              "from": "2026-12-14",
+              "until": "2026-12-19"
+            }
+          ],
+          "answer_when": [
+            {
+              "text": "Dec 5 to 19",
+              "until": "2026-12-05"
+            },
+            {
+              "text": "Dec 12 to 19",
+              "from": "2026-12-06",
+              "until": "2026-12-12"
+            },
+            {
+              "text": "Dec 13 to 19",
+              "from": "2026-12-13",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Dec 19",
+              "from": "2026-12-14",
+              "until": "2026-12-19"
+            }
+          ],
           "start_on": "2026-12-05",
           "end_on": "2026-12-19",
           "cost_low": 40,
           "cost_high": 40,
           "cost_basis": "$10 a ticket; Metra lists no child price or age rule, so we count all 4",
           "kids": [
-            "Tickets on sale from Nov 16 at shop.metra.com; Metra said they would sell out fast, so check what's left",
+            "Tickets are sold at shop.metra.com; Metra said they would sell out fast, so check what's left",
             "Decorated trains with holiday characters make round trips, per Metra",
-            "Metra Electric rides (Dec 12, 13 and 19) go to a winter wonderland at Millennium Station with games, treats and Santa"
+            {
+              "text": "Metra Electric rides (Dec 12, 13 and 19) go to a winter wonderland at Millennium Station with games, treats and Santa",
+              "until": "2026-12-12"
+            },
+            {
+              "text": "Metra Electric rides (Dec 13 and 19) go to a winter wonderland at Millennium Station with games, treats and Santa",
+              "from": "2026-12-13",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "The Dec 19 Metra Electric ride goes to a winter wonderland at Millennium Station with games, treats and Santa",
+              "from": "2026-12-14",
+              "until": "2026-12-19"
+            }
           ],
           "extra_label": "Other costs",
           "extra": "None listed on Metra's page.",
