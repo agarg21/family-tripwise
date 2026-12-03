@@ -361,7 +361,7 @@ test("Boston Faneuil Hall lighting (read Nov 18): unpriced Nov 21 card, not coun
   assert.ok(!after.includes('id="faneuil-lighting"') && !after.includes('href="#faneuil-lighting"'));
 });
 
-test("NYC Brookfield Place (read Nov 19): free sold-out Nutcracker Nov 21-22 and Santa selfies Dec 5-24, each drops after its end", () => {
+test("NYC Brookfield Place (read Nov 19; Santa hours Dec 3): free sold-out Nutcracker Nov 21-22 and Santa selfies Dec 5-24, each drops after its end", () => {
   const before = holidayCityPage("new-york-city", undefined, "2026-11-19");
   const nut = before.match(/id="bfpl-nutcracker"[\s\S]*?<\/article>/)[0];
   assert.match(nut, /sold out/);
@@ -375,7 +375,11 @@ test("NYC Brookfield Place (read Nov 19): free sold-out Nutcracker Nov 21-22 and
   const after = holidayCityPage("new-york-city", undefined, "2026-11-23");
   assert.ok(!after.includes('id="bfpl-nutcracker"') && !after.includes("This weekend, Sat Nov 21") && !after.includes("This weekend, Nov 21-22"));
   const santa = after.match(/id="bfpl-santa"[\s\S]*?<\/article>/)[0];
-  assert.match(santa, /hours vary/);
+  assert.match(santa, /closed Mondays/);
+  // Hours read Dec 3 on the event page: two sessions a day, virtual queue from 15 minutes before.
+  assert.match(santa, /10\u00a0a\.m\. to 2\u00a0p\.m\. and 4 to 7\u00a0p\.m\.|10 a\.m\. to 2 p\.m\. and 4 to 7 p\.m\./);
+  assert.match(santa, /15 minutes before each session/);
+  assert.doesNotMatch(santa, /hours vary/);
   assert.ok(!holidayCityPage("new-york-city", undefined, "2026-12-25").includes('id="bfpl-santa"'));
 });
 

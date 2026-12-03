@@ -1019,7 +1019,7 @@
           {
             "id": "bass-pro-santa",
             "short": "Bass Pro Santa",
-            "dec24": "last day, hours not listed"
+            "dec24": "last day, 10 a.m. to 2 p.m. and 4 to 7 p.m."
           },
           {
             "id": "now-snowing",
@@ -4261,7 +4261,7 @@
           {
             "id": "bfpl-santa",
             "short": "Brookfield Place Santa",
-            "dec24": "last day, hours not listed"
+            "dec24": "last day, 10 a.m. to 2 p.m. and 4 to 7 p.m."
           }
         ]
       },
@@ -4724,29 +4724,30 @@
         {
           "id": "bfpl-santa",
           "name": "Selfies with Santa at Brookfield Place",
-          "place": "Brookfield Place, Lower Manhattan",
-          "dates": "Dec 5 to Dec 24, 2026; hours vary and are not listed",
-          "table_when": "Dec 5 to Dec 24; hours vary",
+          "place": "Winter Garden, Brookfield Place, Lower Manhattan",
+          "dates": "Dec 5 to Dec 24, 2026; Tue to Sat 10 a.m. to 2 p.m. and 4 to 7 p.m., Sun 10 a.m. to 2 p.m. and 4 to 6 p.m., closed Mondays",
+          "table_when": "Dec 5 to Dec 24; closed Mondays",
           "answer_when": "Dec 5 to 24",
           "start_on": "2026-12-05",
           "end_on": "2026-12-24",
           "free": true,
           "cost_note": "Free: Brookfield Place calls it a complimentary selfie with Santa.",
           "kids": [
-            "Sign up on site to join a digital queue; there's a kids activity area",
-            "No advance booking is listed"
+            "Join a virtual queue on site by QR code, from 15 minutes before each session; you get a text when Santa is ready",
+            "Use your own phone or camera; Santa's helpers can take the family shot",
+            "Kids activity area (North Pole Post) while you wait"
           ],
           "extra": "None listed (no paid photo packages posted).",
-          "watch": "The guide gives no hours (\"various hours\" on the Nutcracker page) and doesn't say where in the building Santa sits or whose camera takes the selfie. No age rules or sensory-friendly times are posted.",
-          "observed_on": "2026-11-19",
+          "watch": "First come, first served: the queue can close early when a session fills, so arrive near the start. No age rules or sensory-friendly times are posted.",
+          "observed_on": "2026-12-03",
           "sources": [
+            {
+              "label": "Brookfield Place Selfies with Santa page",
+              "url": "https://www.bfplny.com/events/selfies-with-santa/"
+            },
             {
               "label": "Brookfield Place 2026 holiday guide",
               "url": "https://www.bfplny.com/visit/guides/holidays-at-brookfield-place-2026/"
-            },
-            {
-              "label": "Brookfield Place Nutcracker page",
-              "url": "https://www.bfplny.com/events/the-nutcracker/"
             }
           ]
         },
@@ -5700,7 +5701,7 @@
           {
             "id": "bass-pro-santa",
             "short": "Bass Pro Santa (Bolingbrook)",
-            "dec24": "last day, hours not listed"
+            "dec24": "last day, 10 a.m. to 2 p.m. and 4 to 7 p.m."
           },
           {
             "id": "morton-illumination",
