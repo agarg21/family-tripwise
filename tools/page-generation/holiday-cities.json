@@ -5256,8 +5256,8 @@
           "end_on": "2027-01-10",
           "free": false,
           "cost_low": 100,
-          "cost_high": 112,
-          "cost_note": "NYBG's show page says the All-Garden Pass includes the show. We did not see whether tax or fees are added.",
+          "cost_high": 100,
+          "cost_note": "NYBG's show page says the All-Garden Pass includes the show. The admission page (read Dec 3) states no year and does not say whether tax or fees are added.",
           "kids": [
             "Model trains inside a glass conservatory, more outdoors",
             {
@@ -5270,12 +5270,12 @@
           "watch": "Last season NYBG called weekdays the quietest and Dec 20 to Jan 3 the busiest, with timed entry by day. Check whether that holds this year.",
           "observed_on": "2026-11-03",
           "cost_basis": "All-Garden Pass, no year stated; the show price may differ",
-          "cost_priced": "Adult $35 weekday, $39 weekend; child $15, $17; under 2 free. The admission page states no year and no child age. Last season's show tickets charged kids $25-$27, so check your date.",
+          "cost_priced": "Adult $35, child 2-12 $15, under 2 free (NYBG admission page, read Dec 3; one price shown, no weekday or weekend split). Last season's show tickets charged kids $25-$27, so check your date.",
           "sensory_until": "2027-01-09",
           "extra_stale": "Parking; check live.",
           "sources": [
             {
-              "label": "NYBG admission page",
+              "label": "NYBG admission page (read Dec 3)",
               "url": "https://www.nybg.org/visit/admission/"
             },
             {
@@ -5291,7 +5291,8 @@
               "url": "https://www.nybg.org/planttalk/plan-your-perfect-day-at-the-holiday-train-show/"
             }
           ],
-          "table_cost_note": "All-Garden Pass; show price may differ"
+          "table_cost_note": "All-Garden Pass; show price may differ",
+          "price_observed_on": "2026-12-03"
         },
         {
           "id": "merchants-house-christmas-carol",

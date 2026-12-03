@@ -136,7 +136,14 @@ test("NYC: published prices, what's free, and passed sessions leave", () => {
   assert.equal(n["bronx-zoo"].cost_low, Math.round(2 * 29.95 + 2 * 14.95));
   assert.equal(n["bronx-zoo"].cost_high, Math.round(2 * 37.95 + 2 * 22.95));
   assert.equal(n["nybg-train-show"].cost_low, 2 * 35 + 2 * 15);
-  assert.equal(n["nybg-train-show"].cost_high, 2 * 39 + 2 * 17);
+  // Admission page re-read Dec 3: one price ($35 adult, $15 child 2-12), no weekend split; shown to Jan 2, hidden after.
+  assert.equal(n["nybg-train-show"].cost_high, 2 * 35 + 2 * 15);
+  const nybg = (day) => holidayCityPage("new-york-city", data, day).match(/id="nybg-train-show"[\s\S]*?<\/article>/)[0];
+  assert.match(nybg("2026-12-04"), /≈ \$100/);
+  assert.doesNotMatch(nybg("2026-12-04"), /\$112|\$39|\$22/);
+  assert.match(nybg("2026-12-04"), /Parking; check live\./);
+  assert.match(nybg("2027-01-02"), /≈ \$100/);
+  assert.doesNotMatch(nybg("2027-01-03"), /\$\d/);
   assert.equal(n["bryant-park-rink"].cost_low, Math.round(4 * 18.72));
   assert.equal(n["bryant-park-rink"].cost_high, Math.round(4 * 64.48));
   const now = holidayCityPage("new-york-city", data, "2026-11-04");
