@@ -1381,19 +1381,20 @@
           "extra": "Parking isn't included; valet must be prepaid, or a free shuttle runs from an off-site garage.",
           "extra_stale": "Parking isn't included; valet must be prepaid, or a free shuttle runs from an off-site garage.",
           "cost_note": "Prices vary by night and entry time. Entry closes 5 minutes after your time slot.",
-          "cost_priced": "Adults from $35, children 4 to 12 from $33; packages with food and photos from $266 for a family of 4.",
+          "cost_priced": "Adults from $35, children 4 to 12 from $33; a Family 4-Pack from $266.",
           "watch": "No closing time or stroller rule on the page.",
-          "observed_on": "2026-12-03",
+          "observed_on": "2026-11-04",
           "sources": [
             {
-              "label": "Dazzling Nights (read Dec 3)",
+              "label": "Dazzling Nights (read Nov 4; under-3 rule and parking re-read Dec 3)",
               "url": "https://www.dazzlingorlando.com/"
             },
             {
-              "label": "Dazzling Nights tickets (read Dec 3)",
+              "label": "Dazzling Nights tickets (prices read Dec 3)",
               "url": "https://www.dazzlingorlando.com/tickets"
             }
-          ]
+          ],
+          "price_observed_on": "2026-12-03"
         },
         {
           "id": "seaworld-christmas",
@@ -1601,7 +1602,7 @@
           "cost_high": 896,
           "cost_basis": "$189 to $229 each by date, $10 less for ages 3 to 9; plus tax",
           "kids": [
-            "Parade, fireworks, stage show and characters",
+            "Fireworks, characters and rides, per Disney's page",
             "Cookies and drinks included at set spots",
             "Runs to midnight; you can enter from 4 p.m."
           ],
