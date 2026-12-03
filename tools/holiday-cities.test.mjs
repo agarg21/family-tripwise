@@ -63,7 +63,7 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   assert.equal(o["mickeys-party"].cost_high, 2 * 229 + 2 * 219);
   assert.equal(o["dazzling-nights"].cost_low, 2 * 35 + 2 * 33);
   assert.equal(o["seaworld-christmas"].cost_low, Math.round(4 * 59.99));
-  assert.equal(o["legoland-bricktacular"].cost_low, 4 * 69);
+  assert.equal(o["legoland-bricktacular"].cost_low, 4 * 59); // sale price read Dec 3, to Dec 6
   assert.equal(o["crayola-christmas"].cost_low, Math.round(4 * 30.99));
   assert.equal(o["gatorland-ho-down"].cost_low, Math.round(2 * 34.99 + 2 * 24.99));
   assert.equal(o["festival-of-trees"].cost_low, 2 * 23 + 2 * 15);

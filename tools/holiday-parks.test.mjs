@@ -12,7 +12,7 @@ test("season records validate and family figures are the published price times 4
   const byId = Object.fromEntries(data.parks.map((p) => [p.id, familyCost(p)]));
   assert.equal(byId["busch-gardens-williamsburg"], 160);
   assert.equal(byId["hersheypark"], 200);
-  assert.equal(byId["legoland-florida"], 276);
+  assert.equal(byId["legoland-florida"], 236);
   assert.equal(byId["six-flags-great-adventure"], 196);
   assert.equal(byId["silver-dollar-city"], 380);
 });
@@ -46,9 +46,9 @@ test("a price past the age limit is replaced by check live, never shown as curre
   const nov29 = holidayParksPage(data, "2026-11-29");
   assert.match(nov29, /Busch Gardens Williamsburg, ≈ \$160 for 4 \(sale price\)/);
   assert.match(nov29, /one day, sale price, estimate/);
-  const legolandFl = data.parks.find((p) => p.id === "legoland-florida"); // read Nov 3: 30-day age limit
-  assert.equal(priceIsFresh(legolandFl, "2026-12-03"), true);
-  assert.equal(priceIsFresh(legolandFl, "2026-12-04"), false);
+  const legolandFl = data.parks.find((p) => p.id === "legoland-florida"); // sale price read Dec 3, ends Dec 6
+  assert.equal(priceIsFresh(legolandFl, "2026-12-06"), true);
+  assert.equal(priceIsFresh(legolandFl, "2026-12-07"), false);
   const sdc = data.parks.find((p) => p.id === "silver-dollar-city"); // tickets page read Nov 30
   assert.equal(priceIsFresh(sdc, "2026-12-30"), true);
   assert.equal(priceIsFresh(sdc, "2026-12-31"), false);

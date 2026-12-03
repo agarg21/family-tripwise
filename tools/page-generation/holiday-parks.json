@@ -202,21 +202,24 @@
       "end_on": "2027-01-03",
       "dates": "Nov 21-22, 27-29, Dec 5-6, 12-13, 18-31, Jan 1-3",
       "admission": "included",
-      "ticket_each": 69,
-      "price_note": "From $69 each online. The gate price is $129. Parking and tax extra.",
+      "ticket_each": 59,
+      "price_note": "From $59 each online, a sale price that ends Dec 6. The gate price is $129 each. Parking and tax extra.",
       "kids": [
         "LEGO Santa drone show",
         "Light Up LEGOLAND light trail",
         "Feed reindeer, and mail a letter to the North Pole"
       ],
       "extra": "LEGO Santa's Workshop ornament building is for hotel guests.",
-      "watch": "The drone show runs Dec 5, Dec 12 and Dec 19-30 only. Before Dec 18 the event is weekends plus Thanksgiving Friday.",
+      "watch": "The drone show runs Dec 5-6, Dec 12-13 and Dec 19-30 only. Before Dec 18 the event is weekends plus Thanksgiving Friday.",
       "source_label": "LEGOLAND Florida Christmas Bricktacular guide",
       "source_url": "https://www.legoland.com/florida/blog/legoland-christmas-bricktacular-guide/",
       "observed_on": "2026-11-03",
-      "price_source_label": "LEGOLAND Florida holiday events page",
+      "price_source_label": "LEGOLAND Florida holiday events page (also drone dates)",
       "price_source_url": "https://www.legoland.com/florida/things-to-do/seasonal-events/holidays-at-legoland/",
-      "price_observed_on": "2026-11-03"
+      "price_observed_on": "2026-12-03",
+      "figure_label": "gate $129 each (≈ $516 for 4)",
+      "price_until": "2026-12-06",
+      "sale_ends": "2026-12-06"
     },
     {
       "id": "six-flags-great-adventure",

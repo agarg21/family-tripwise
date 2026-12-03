@@ -1410,25 +1410,27 @@
               "from": "2026-12-18"
             }
           ],
-          "cost_low": 276,
-          "cost_high": 276,
+          "cost_low": 236,
+          "cost_high": 236,
           "cost_from": true,
-          "cost_basis": "from $69 each online; gate price $129",
-          "cost_read": "price checked Nov 3",
+          "cost_basis": "from $59 each online, a sale price to Dec 6; gate price $129",
+          "cost_read": "price checked Dec 3",
+          "price_observed_on": "2026-12-03",
+          "price_until": "2026-12-06",
           "table_cost_note": "$516 at the gate",
           "kids": [
             {
-              "text": "LEGO Santa drone show (Dec 5, Dec 12 and Dec 19 to 30) and a light trail",
-              "until": "2026-12-05"
+              "text": "LEGO Santa drone show (Dec 5 to 6, 12 to 13 and 19 to 30) and a light trail",
+              "until": "2026-12-06"
             },
             {
-              "text": "LEGO Santa drone show (Dec 12 and Dec 19 to 30) and a light trail",
-              "from": "2026-12-06",
-              "until": "2026-12-12"
+              "text": "LEGO Santa drone show (Dec 12 to 13 and Dec 19 to 30) and a light trail",
+              "from": "2026-12-07",
+              "until": "2026-12-13"
             },
             {
               "text": "LEGO Santa drone show (Dec 19 to 30) and a light trail",
-              "from": "2026-12-13",
+              "from": "2026-12-14",
               "until": "2026-12-30"
             },
             {
@@ -1443,17 +1445,17 @@
           "cost_note": "Included with park admission.",
           "watch": [
             {
-              "text": "The drone show runs Dec 5, Dec 12 and Dec 19 to 30 only.",
-              "until": "2026-12-05"
+              "text": "The drone show runs Dec 5 to 6, 12 to 13 and 19 to 30 only.",
+              "until": "2026-12-06"
             },
             {
-              "text": "The drone show runs Dec 12 and Dec 19 to 30 only.",
-              "from": "2026-12-06",
-              "until": "2026-12-12"
+              "text": "The drone show runs Dec 12 to 13 and Dec 19 to 30 only.",
+              "from": "2026-12-07",
+              "until": "2026-12-13"
             },
             {
               "text": "The drone show runs Dec 19 to 30 only.",
-              "from": "2026-12-13",
+              "from": "2026-12-14",
               "until": "2026-12-30"
             },
             "Ornament building is for hotel guests. Winter Haven is outside Orlando, so check the drive."
