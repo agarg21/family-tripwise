@@ -74,6 +74,47 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-a490b62b1d",
+      "city": "Washington DC",
+      "title": "DC road closures for Thursday's National Christmas Tree Lighting",
+      "links": [
+        {
+          "outlet": "WTOP (DC)",
+          "url": "https://wtop.com/dc/2026/12/dc-road-closures-for-thursdays-national-christmas-tree-lighting/",
+          "published": "2026-12-02T20:07Z"
+        },
+        {
+          "outlet": "WUSA9 (local news)",
+          "url": "https://www.wusa9.com/article/life/holidays/national-christmas-tree-lighting-will-cause-some-road-closures/65-37a34914-adf5-47a5-87a1-d13eb607efc3",
+          "published": "2026-12-02T23:49Z"
+        }
+      ],
+      "first_seen": "2026-12-02T21:05Z",
+      "signals": {
+        "fit": [
+          "city:Washington DC (local outlet)",
+          "topic:christmas,tree lighting"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [
+          "outlets:2"
+        ],
+        "actionable": [
+          "date:thursday",
+          "place:thursday's national christmas tree lighting"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "tree lighting",
+        "holiday"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
