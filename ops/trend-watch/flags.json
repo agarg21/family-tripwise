@@ -1,6 +1,43 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-522004bf6b",
+      "city": "New York City",
+      "title": "David Bowie would have turned 80 in 2027, and Nordstrom's West 57th Street flagship is celebrating with a free, museum-like pop-up featuring messages from the…",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/david-bowie-nordstrom-nyc-birthday-exclusive/",
+          "published": "2026-12-03T14:40Z"
+        }
+      ],
+      "first_seen": "2026-12-03T15:06Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:museum,pop up,holiday"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:instagram"
+        ],
+        "actionable": [
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "museum",
+        "pop up",
+        "holiday",
+        "instagram"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
