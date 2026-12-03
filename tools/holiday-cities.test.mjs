@@ -382,7 +382,7 @@ test("NYC Brookfield Place (read Nov 19; Santa hours Dec 3): free sold-out Nutcr
   assert.doesNotMatch(santa, /hours vary/);
   // Brookfield's hours belong to Brookfield only: other cities' Santa Eve lines keep their own wording.
   for (const city of ["orlando", "chicago"]) {
-    const eve = holidayCityPage(city, undefined, "2026-12-03").match(/Christmas Eve, Thu Dec 24:[\s\S]*?<\/li>/)?.[0] ?? "";
+    const eve = holidayCityPage(city, undefined, "2026-12-03").match(/Christmas Eve, Thu Dec 24:[\s\S]*?<\/ul>/)?.[0] ?? "";
     assert.match(eve, /Bass Pro Santa/);
     assert.doesNotMatch(eve, /4 to 7\u00a0?p\.m\.|4 to 7 p\.m\./);
   }
