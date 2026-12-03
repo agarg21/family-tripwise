@@ -102,7 +102,10 @@ test("San Antonio: family ranges follow their published prices and stale reads h
   assert.match(html, /No strollers, ice chests or carriers/
   );
   assert.match(html, /4 more below/);
-  assert.doesNotMatch(holidayCityPage("san-antonio", data, "2026-12-20").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
+  // Illuminate and Six Flags re-read Dec 3: only their dollars show Dec 20 and Jan 2; none Jan 3.
+  assert.deepEqual([...new Set(holidayCityPage("san-antonio", data, "2026-12-20").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$126", "$140", "$20", "$26.99,", "$29.99", "$29.99,", "$3", "$32.99", "$35", "$9.99"]);
+  assert.match(holidayCityPage("san-antonio", data, "2027-01-02"), /From ≈ \$140<small>[^<]*price checked Dec 3/);
+  assert.doesNotMatch(holidayCityPage("san-antonio", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
 });
 
 test("Washington, DC: family ranges follow their published prices and stale reads hide dollars", () => {

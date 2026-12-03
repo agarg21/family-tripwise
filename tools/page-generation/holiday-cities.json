@@ -2726,7 +2726,7 @@
           "cost_low": 126,
           "cost_high": 126,
           "cost_basis": "$32.99 adult, $29.99 child, with the $3 fee each",
-          "cost_read": "price checked Nov 4",
+          "cost_read": "price checked Dec 3",
           "cost_priced": "Adult $29.99, child 3 to 12 $26.99, plus $3 fee each.",
           "kids": [
             "Glowing light trail with handcrafted lanterns",
@@ -2753,14 +2753,16 @@
           "observed_on": "2026-11-04",
           "sources": [
             {
-              "label": "Garden: Illuminate",
+              "label": "Garden: Illuminate (read Dec 3)",
               "url": "https://sabgtx.org/exhibition/illuminate/"
             },
             {
-              "label": "Family Night",
+              "label": "Family Night (read Nov 4)",
               "url": "https://sabgtx.org/event/family-night-at-illuminate/"
             }
-          ]
+          ],
+          "price_observed_on": "2026-12-03",
+          "extra_observed_on": "2026-12-03"
         },
         {
           "id": "jw-ice",
@@ -2811,7 +2813,7 @@
           "id": "six-flags",
           "name": "Holiday in the Park",
           "place": "Six Flags Fiesta Texas",
-          "dates": "Select dates, Nov 21, 2026 to Jan 4, 2027; fireworks Dec 26 to 30 and Dec 31",
+          "dates": "Select dates, Nov 21, 2026 to Jan 4, 2027; fireworks nightly Dec 26 to 31",
           "start_on": "2026-11-21",
           "end_on": "2027-01-04",
           "table_when": "Select dates, Nov 21 to Jan 4",
@@ -2819,21 +2821,25 @@
           "cost_high": 140,
           "cost_from": true,
           "cost_basis": "from as low as $35 each online, no child price",
-          "cost_read": "price checked Nov 4",
+          "cost_read": "price checked Dec 3",
           "cost_priced": "As low as $35 each, online only.",
           "kids": [
-            "Looney Tunes Christmas show and a sing-along led by elves",
-            "Santa's Cottage, characters and a holiday fountain show"
+            "Looney Tunes holiday songs, a tree lighting and The Majesty of Christmas show",
+            "Santa's Cottage, Looney Tunes and DC characters, and a holiday fountain"
           ],
-          "extra": "Processing fee up to $9.99, tax, parking unclear; a $69 2027 pass includes parking.",
-          "extra_stale": "Processing fee, tax, and parking unclear.",
-          "cost_note": "Included with a park ticket on select dates.",
-          "watch": "Hours aren't on the event page; check the park calendar. S'mores and Santa photos cost extra.",
-          "observed_on": "2026-11-04",
+          "extra": "Processing fee up to $9.99 and tax; parking is sold separately, price not on the ticket page.",
+          "extra_stale": "Processing fee, tax and parking; check live.",
+          "cost_note": "Included with a park ticket on select dates; 2027 Silver, Gold and Prestige passes include it.",
+          "watch": "Hours aren't on the event page; check the park calendar. The ticket page shows no child or toddler price, so we count 4 tickets; check the age rule when you buy. Santa photo packages, food and some holiday experiences cost extra.",
+          "observed_on": "2026-12-03",
           "sources": [
             {
-              "label": "Six Flags Fiesta Texas",
+              "label": "Six Flags Fiesta Texas: event (read Dec 3)",
               "url": "https://www.sixflags.com/fiestatexas/events/holiday-in-the-park"
+            },
+            {
+              "label": "Daily tickets (read Dec 3)",
+              "url": "https://www.sixflags.com/fiestatexas/daily-tickets"
             }
           ]
         },
