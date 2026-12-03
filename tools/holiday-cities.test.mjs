@@ -187,7 +187,10 @@ test("Chicago: records, top range and dated lines", () => {
   assert.match(holidayCityPage("chicago", data, "2026-12-30"), /id="ccm-winter-weeks"[\s\S]*?\$84/);
   // Morton Illumination price re-read Dec 3 (Oct 1 release): shows through its Jan 2 last night, then the card leaves.
   assert.match(holidayCityPage("chicago", data, "2027-01-02"), /id="morton-illumination"[\s\S]*?≈ \$88[\s\S]*?read Dec 3/);
-  assert.doesNotMatch(holidayCityPage("chicago", data, "2026-12-05"), /price from Oct 1 release, read Nov 4/);
+  assert.match(holidayCityPage("chicago", data, "2026-12-05"), /id="morton-illumination"[\s\S]*?≈ \$88[\s\S]*?read Dec 3/);
+  const jan2Rest = holidayCityPage("chicago", data, "2027-01-02").match(/<main[\s\S]*<\/main>/)[0]
+    .replace(/<article id="morton-illumination"[\s\S]*?<\/article>/, "").replace(/\$88\b/g, "");
+  assert.doesNotMatch(jan2Rest, /\$\d/);
   const stale = holidayCityPage("chicago", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0];
   assert.doesNotMatch(stale, /\$\d/);
   assert.match(stale, /Free with your own skates/);
