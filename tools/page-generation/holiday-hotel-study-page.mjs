@@ -87,7 +87,8 @@ export function holidayHotelStudyPage(today = studyToday()) {
   const list = (group) => group.map((c) => `${e(c.name)} ${pct(c[lead].medianChange)}`).join(", ");
   const pairsTotal = cities.reduce((n, c) => n + (c[lead]?.hotels ?? 0), 0);
   const pairs = cities.flatMap((c) => c[lead]?.pairs ?? []);
-  const csvRows = cities.reduce((n, c) => n + (c.christmas?.hotels ?? 0) + (c.newYear?.hotels ?? 0), 0);
+  const csvCount = (set) => cities.reduce((n, c) => n + (c[set]?.hotels ?? 0), 0);
+  const csvLabel = [hasXmas ? `${csvCount("christmas")} Christmas` : "", hasNy ? `${csvCount("newYear")} New Year` : ""].filter(Boolean).join(", ");
   const upCount = pairs.filter((p) => p.change > 0).length;
   const title = live ? (hasXmas ? "Christmas Hotel Prices for a Family of 4: 10 Places Compared" : "New Year Hotel Prices for a Family of 4: 10 Places Compared") : "Holiday Hotel Prices for a Family of 4, by City";
   const h1 = live ? `Do hotels cost more on ${leadName}? Same hotels, family of 4, ${cities.length} places` : "Holiday hotel prices for a family of 4, by city";
@@ -125,7 +126,7 @@ ${rows}
             </tbody>
           </table>
         </div>
-        <p class="holiday-download"><a class="button secondary" href="../${STUDY_CSV}" download>Download the data (CSV, ${csvRows} hotel pairs)</a></p>
+        <p class="holiday-download"><a class="button secondary" href="../${STUDY_CSV}" download>Download the data (CSV: ${csvLabel} comparisons)</a></p>
         <p class="holiday-note">Every hotel compared: both 2-night totals, the change and the date each price was seen. "Too few" means fewer than ${MIN_HOTELS} hotels priced both weekends.</p>
       </section>
       <section class="container page-section" aria-labelledby="study-cities-title">
