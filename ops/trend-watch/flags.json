@@ -35,6 +35,74 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-0dc801e81c",
+      "city": "San Antonio",
+      "title": "Toy prices up 13.2% ahead of the holiday shopping season",
+      "links": [
+        {
+          "outlet": "KSAT 12 (local news)",
+          "url": "https://www.ksat.com/news/local/2026/12/03/toy-prices-up-132-ahead-of-the-holiday-shopping-season/",
+          "published": "2026-12-03T20:29Z"
+        }
+      ],
+      "first_seen": "2026-12-03T21:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio (local outlet)",
+          "family:families",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "this year",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": []
+      },
+      "matched_terms": [
+        "families",
+        "holiday",
+        "this year"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-b77d36db23",
+      "city": "San Antonio",
+      "title": "San Antonio teens can now open their own Waymo accounts",
+      "links": [
+        {
+          "outlet": "San Antonio Current",
+          "url": "https://www.sacurrent.com/news/texas-news/san-antonio-teens-can-now-open-their-own-waymo-accounts/",
+          "published": "2026-12-03T20:06Z"
+        }
+      ],
+      "first_seen": "2026-12-03T21:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "family:parents"
+        ],
+        "novelty": [
+          "now open",
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:wednesday"
+        ]
+      },
+      "matched_terms": [
+        "parents",
+        "now open",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
