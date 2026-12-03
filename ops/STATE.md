@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-03 transactions=5
-run: {id: 2026-12-03T10:04Z, started_at: 2026-12-03T10:04Z}
-last_public_release: ea541322 G09w NCL Dec sale card on Black Friday page (live; cd41296f before)
+today: 2026-12-03 transactions=6
+run: none
+last_public_release: e60b590c G16 LEGOLAND FL Bricktacular $59 sale (Orlando Christmas + theme-park pages; live)
 active: none
 
 ## Holds (what, unblock)
@@ -28,6 +28,7 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 33 in 11-30 snapshot (109 page rows; 11-29 had 195) | ≥7 |
 
 ## Last run
+- 12-03 10:04Z G16 LEGOLAND FL Bricktacular re-read Dec 3: $59 each online (sale to Dec 6, gate $129) ≈ $236 for 4 on Orlando Christmas + theme-park pages (hides Dec 7); drone dates now Dec 5-6, 12-13, 19-30. Live e60b590c. Integrity PASS_WITH_P3 (c2), persona 3.92 (clarity 4/4/4), design 4.0. NYBG 2026 pages client_error (no retry; hold Dec 10). NEXT: RC flag (Dec 5), holds due.
 - 12-03 09:04Z merged dfaf9642 (main; no site/ diff today, no deploy): SA 'Holidays at The Rock' free-movie line drops each title after its date (Dec 21/22/24, gone Dec 27). Integrity PASS_WITH_P3 (c2), persona 3.83 (clarity 4/4/4), design 4.0. Verify live Dec 21. NEXT: RC flag (Dec 5), holds due, next P3 (Lincoln Park Dec 21/28).
 - 12-03 08:04Z merged 135a2c5b (main; no site/ diff today so no deploy): Chicago Lightscape kid line steps down to 'Family Night with Santa: Wed Dec 16' Dec 10-16, drops Dec 17 (daily deploy re-renders). Integrity PASS_WITH_P3, persona 3.92 (clarity 4/4/4), design 4.0. Verify live Dec 10. NEXT: RC flag (Dec 5), holds due, next P3 (Rock movies Dec 20-26).
 - 12-03 07:04Z Muse 12-03 answered (no release): LEGOLAND NY Dec 2 card verified gone live; Vail cover drop routed to snowcam (DR3); Macy's parade recap trend flag closed (past event). NEXT: RC flag (Dec 5), holds due (31), P3 dated parts (Lightscape Dec 9/16).
