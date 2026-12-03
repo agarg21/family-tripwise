@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-03 transactions=15
-run: {id: 2026-12-03T21:04:39Z, started_at: 2026-12-03T21:04:39Z}
-last_public_release: 57e939d1 G19 Stratton opening day Sat Dec 5 (live)
+today: 2026-12-03 transactions=16
+run: none
+last_public_release: 7b5e2ab6 G16 NYC Brookfield Place Santa hours (live)
 active: none
 
 ## Holds (what, unblock)
@@ -28,8 +28,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 33 in 11-30 snapshot (109 page rows; 11-29 had 195) | ≥7 |
 
 ## Last run
+- 12-03 21:04Z G16 hold: NYC Brookfield Place Santa selfies (starts Dec 5) event page read Dec 3: Winter Garden; Tue-Sat 10-2 and 4-7, Sun 10-2 and 4-6, closed Mon; QR virtual queue from 15 min before; own phone/camera. Card, table row, Eve line updated. Live 7b5e2ab6. Integrity c1 FAIL (P0: sed also put the hours on 2 Bass Pro Eve lines; reverted + test) -> c2 PASS_WITH_P3; persona 4.33 (clarity 5/4/4); design 4.14. 3 SA trend flags closed (beer, toy prices, Waymo). NEXT: RC flag Dec 5, holds due.
 - 12-03 20:04Z G09w Atlantis flags: watch Dec 3 shows Cyber Week sale now book by Dec 17, credit $250 from 4 nights (was 5), Cove up to 30% + $300; offer-page fetch not granted (no retry), /specials read. Record updated on q/G09w-atlantis-dec17 (supersedes the Dec 8 branch), tests/seo-qa/browser-check green; held, no reviews: unpriced, persona fail expected (O56). Fall Into Paradise + Club Med countdown flags closed. NEXT: new trend flag, RC flag Dec 5, holds due.
 - 12-03 19:05Z G19 hold: Stratton opening page re-read by hand Dec 3 (status page blocks the code reader): opening day now Sat Dec 5 (Dec 2 update; weather-dependent, lifts/trails/time not final) = Kids Ski Free Week start. 'Is it open?' tile: Not open yet, opens Sat Dec 5; Dec 5 neutral 'Target opening day'; old postponed status removed; Sources 'read Dec 3'. Live 57e939d1. Integrity PASS_WITH_P3, persona 3.67 (clarity 4/4/4; guide bar), design 4.0. NEXT: RC flag Dec 5, holds due.
 - 12-03 18:04Z G16 hold: SD Skating by the Sea Nov-4 price (hide Dec 5) re-read Dec 3 on hoteldel.com (new URL /events/skating-by-the-sea/): $40-45 to Dec 17, $45 Dec 18-Jan 3, $35 value sessions unchanged (≈ $140-$180 for 4). New generator field cost_steps: low rises to $160 Dec 15, $180 Dec 18; value-session list drops past dates. Source lists Mon Dec 14 before noon vs 4 p.m. weekday opening: shown as 'check'. Live 92d3a5f1. Integrity c2 PASS_WITH_P3, persona 4.17 (clarity 4/5/4), design 4.0. NEXT: RC flag Dec 5, holds due.
 - 12-03 17:05Z G16 hold: SA Christmas Nov-4 prices (hide Dec 5) re-read Dec 3: Illuminate $29.99/$26.99 +$3 fee, parking $20/free unchanged (≈ $126); Six Flags event page now has no $, daily-tickets page 'as low as $35' online + fee ≤$9.99 unchanged (from ≈ $140); unre-read $69 pass and elf sing-along dropped; toddler-price gap stated. 3 trend flags closed (museum director news, big band concert, Bungalower list: not granted before). Live 00122052. Integrity c2 PASS_WITH_P3, persona 4.2 (clarity 5/4/4), design 4.0. NEXT: SD skating $ (hide Dec 5), RC flag Dec 5.
-- 12-03 16:04Z G16 hold: Chicago Morton Illumination Nov-4 price (hide Dec 5) re-read Dec 3: event page lists no prices; Oct 1 release unchanged ($22 adult start; railroad $9, parking $18): card keeps ≈ $88, "read Dec 3" (shows to Jan 2). Bowie80 Nordstrom trend flag closed (store pop-up). Live b32737ae. Integrity PASS_WITH_P3 (test P3s fixed), persona 3.83 (clarity 4/4/4), design 3.86 (D34). NEXT: SD skating / SA Illuminate+Six Flags $ (hide Dec 5), 3 new trend flags, RC flag Dec 5.
