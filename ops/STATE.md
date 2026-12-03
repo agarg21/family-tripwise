@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-03 transactions=13
-run: {id: 2026-12-03T18:04:20Z, started_at: 2026-12-03T18:04:20Z}
-last_public_release: 00122052 G16 SA Christmas: Illuminate + Six Flags $ re-read Dec 3 (live)
+today: 2026-12-03 transactions=14
+run: none
+last_public_release: 92d3a5f1 G16 SD Christmas: Skating by the Sea $ re-read Dec 3 (live)
 active: none
 
 ## Holds (what, unblock)
@@ -28,9 +28,9 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 33 in 11-30 snapshot (109 page rows; 11-29 had 195) | ≥7 |
 
 ## Last run
+- 12-03 18:04Z G16 hold: SD Skating by the Sea Nov-4 price (hide Dec 5) re-read Dec 3 on hoteldel.com (new URL /events/skating-by-the-sea/): $40-45 to Dec 17, $45 Dec 18-Jan 3, $35 value sessions unchanged (≈ $140-$180 for 4). New generator field cost_steps: low rises to $160 Dec 15, $180 Dec 18; value-session list drops past dates. Source lists Mon Dec 14 before noon vs 4 p.m. weekday opening: shown as 'check'. Live 92d3a5f1. Integrity c2 PASS_WITH_P3, persona 4.17 (clarity 4/5/4), design 4.0. NEXT: RC flag Dec 5, holds due.
 - 12-03 17:05Z G16 hold: SA Christmas Nov-4 prices (hide Dec 5) re-read Dec 3: Illuminate $29.99/$26.99 +$3 fee, parking $20/free unchanged (≈ $126); Six Flags event page now has no $, daily-tickets page 'as low as $35' online + fee ≤$9.99 unchanged (from ≈ $140); unre-read $69 pass and elf sing-along dropped; toddler-price gap stated. 3 trend flags closed (museum director news, big band concert, Bungalower list: not granted before). Live 00122052. Integrity c2 PASS_WITH_P3, persona 4.2 (clarity 5/4/4), design 4.0. NEXT: SD skating $ (hide Dec 5), RC flag Dec 5.
 - 12-03 16:04Z G16 hold: Chicago Morton Illumination Nov-4 price (hide Dec 5) re-read Dec 3: event page lists no prices; Oct 1 release unchanged ($22 adult start; railroad $9, parking $18): card keeps ≈ $88, "read Dec 3" (shows to Jan 2). Bowie80 Nordstrom trend flag closed (store pop-up). Live b32737ae. Integrity PASS_WITH_P3 (test P3s fixed), persona 3.83 (clarity 4/4/4), design 3.86 (D34). NEXT: SD skating / SA Illuminate+Six Flags $ (hide Dec 5), 3 new trend flags, RC flag Dec 5.
 - 12-03 15:05Z G16 hold: DC Christmas Nov-4 prices (hide Dec 5) re-read Dec 3 on official pages: Bull Run $30-45/vehicle, ZooLights $10 (+parking $30/$40), Meadowlark $19/$23, Mt Vernon $58/$36 all unchanged; Mt Vernon stroller/wagon rule no longer on page (card now says so; blanket for lawn). Details on 3 cards keep Nov 4 reads (price_observed_on/extra_observed_on). Frontyard trend flag dropped (already covered; Bungalower fetch not granted). Live f2999188. Integrity c2 PASS_WITH_P3, persona 4.0 (clarity 4/4/4), design 3.86 (D34). NEXT: NYC trend flag t-522004bf6b (Nordstrom Bowie pop-up), SD skating/SA Illuminate+Six Flags/Chicago Morton $ (hide Dec 5), RC flag Dec 5.
 - 12-03 14:04Z G16 hold: Orlando Christmas Nov-4 prices (hide Dec 5): Disney page Dec 3 says all 2026 Mickey's party nights sold out, no $: card 'Sold out' (new sold_out field: no $, sorts last, out of range, now $112-$360), pick + /this-week/ item dropped; Dazzling Nights $ re-read Dec 3 (unchanged $136 for 4). Live 757beea3. Integrity c3 PASS_WITH_P3, persona 4.17 (clarity 5/4/4), design 4.14. NEXT: trend flag t-1a8d4921df (Frontyard), other Nov-4 $ hiding Dec 5 (SD skating, SA Illuminate/Six Flags, DC Bull Run/ZooLights/Meadowlark/Mt Vernon, Chicago Morton), RC flag Dec 5.
 - 12-03 13:05Z G19 hold: Holiday Valley opening-day page re-read Dec 3: still tentative Fri Dec 4, 9-4:30 (unchanged); chip and Sources line now read Dec 3. Live 0259e607. Integrity c2 PASS (c1 P2 Sources date), persona 3.83 (clarity 4/5/4), design 4.0. NEXT: RC flag (Dec 5), holds due.
-- 12-03 12:04Z G16 trend flag t-52a45db1a3: Southern Hill Farms (Clermont) Christmas Festival verified on farm pages Dec 3 (weekends Dec 5-20, 1-8 p.m., $27.94 a ticket, one price all ages, ≈ $112 for 4 est.); card + news line on Orlando Christmas page, /this-week/ item (expires Dec 20). Live b32350c6. Integrity PASS_WITH_P3 (c2; c1 P2 address extract), persona 4.25 (clarity 4/5/5), design PASS_WITH_P3 4.0. NEXT: RC flag (Dec 5), holds due.
