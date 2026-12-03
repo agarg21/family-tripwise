@@ -6037,6 +6037,11 @@
             "Kids under 3 free; most visitors spend 45 to 75 minutes",
             {
               "text": "Family Nights with Santa: Wed Dec 9 and 16",
+              "until": "2026-12-09"
+            },
+            {
+              "text": "Family Night with Santa: Wed Dec 16",
+              "from": "2026-12-10",
               "until": "2026-12-16"
             },
             {

@@ -326,8 +326,12 @@ test("Chicago Lightscape (read Nov 18): unpriced card, news line drops after Nov
   assert.ok(before.includes("Sensory night Wed Dec 2"));
   assert.doesNotMatch(before.match(/id="chicago-lightscape"[\s\S]*?<\/article>/)[0], /\$\d+ for 4|≈ \$/);
   assert.ok(!holidayCityPage("chicago", undefined, "2026-11-26").includes("20 of its 24 installations are new this year"));
+  assert.ok(holidayCityPage("chicago", undefined, "2026-12-09").includes("Family Nights with Santa: Wed Dec 9 and 16"));
+  const dec10 = holidayCityPage("chicago", undefined, "2026-12-10");
+  assert.ok(dec10.includes("Family Night with Santa: Wed Dec 16") && !dec10.includes("Dec 9 and 16"));
+  assert.ok(holidayCityPage("chicago", undefined, "2026-12-16").includes("Family Night with Santa: Wed Dec 16"));
   const dec = holidayCityPage("chicago", undefined, "2026-12-17");
-  assert.ok(!dec.includes("Family Nights with Santa") && !dec.includes("Sensory night Wed Dec 2"));
+  assert.ok(!dec.includes("Family Night") && !dec.includes("Sensory night Wed Dec 2"));
   assert.ok(!holidayCityPage("chicago", undefined, "2027-01-04").includes('id="chicago-lightscape"'));
 });
 
