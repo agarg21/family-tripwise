@@ -2491,7 +2491,25 @@
           "kids": [
             "Outdoor Glice rink (Glice is a synthetic-ice brand); bring skates or rent on site",
             "Kids 7 and under need an adult skating with them; 12 and under need an adult on site",
-            "Free movies include Elf Dec 20, The Grinch Dec 21, Rudolph Dec 23 and Frozen Dec 26"
+            {
+              "text": "Free movies include Elf Dec 20, The Grinch Dec 21, Rudolph Dec 23 and Frozen Dec 26",
+              "until": "2026-12-20"
+            },
+            {
+              "text": "Free movies include The Grinch Dec 21, Rudolph Dec 23 and Frozen Dec 26",
+              "from": "2026-12-21",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "Free movies include Rudolph Dec 23 and Frozen Dec 26",
+              "from": "2026-12-22",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Free movies include Frozen Dec 26",
+              "from": "2026-12-24",
+              "until": "2026-12-26"
+            }
           ],
           "extra": "Skating; book online to be sure of entry (walk-ups depend on rental skate sizes left); tickets are non-refundable.",
           "extra_stale": "Skating; book online to be sure of entry (walk-ups depend on rental skate sizes left); tickets are non-refundable.",

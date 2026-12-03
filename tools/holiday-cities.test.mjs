@@ -746,3 +746,17 @@ test("NYC Gansevoort Forest (District page read Dec 2): free card with the Jan 1
   assert.ok(!dec10.includes("after dark, no ticket listed, on view to Jan 18"));
   assert.ok(dec10.includes('id="gansevoort-forest"'));
 });
+
+test("San Antonio Rock movies list steps down as each listed date passes", () => {
+  const card = (d) => holidayCityPage("san-antonio", undefined, d).match(/id="rock-holidays"[\s\S]*?<\/article>/)[0];
+  assert.ok(card("2026-12-20").includes("Elf Dec 20, The Grinch Dec 21, Rudolph Dec 23 and Frozen Dec 26"));
+  const d21 = card("2026-12-21");
+  assert.ok(d21.includes("include The Grinch Dec 21, Rudolph Dec 23 and Frozen Dec 26") && !d21.includes("Elf"));
+  const d22 = card("2026-12-22");
+  assert.ok(d22.includes("include Rudolph Dec 23 and Frozen Dec 26") && !d22.includes("Grinch Dec 21"));
+  assert.ok(card("2026-12-23").includes("Rudolph Dec 23"));
+  const d24 = card("2026-12-24");
+  assert.ok(d24.includes("include Frozen Dec 26") && !d24.includes("Rudolph"));
+  assert.ok(card("2026-12-26").includes("Frozen Dec 26"));
+  assert.ok(!card("2026-12-27").includes("Free movies include"));
+});
