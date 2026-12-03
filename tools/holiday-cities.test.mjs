@@ -38,7 +38,7 @@ test("events drop after their dates", () => {
 });
 
 test("an old read hides every dollar figure", () => {
-  const today = "2027-01-02";
+  const today = "2027-01-03";
   assert.equal(priceIsFresh(by.lightscape, today), false);
   const main = holidayCityPage("san-diego", data, today).match(/<main[\s\S]*<\/main>/)[0];
   assert.doesNotMatch(main, /\$\d/);
@@ -792,4 +792,18 @@ test("Orlando Mickey's party: sold out from Dec 3 (Disney page read Dec 3), no p
   assert.equal(ids.at(-1), "mickeys-party");
   assert.match(holidayCityPage("orlando", undefined, "2026-12-04"), /id="dazzling-nights"[\s\S]*?From ≈ \$136/);
   assert.match(holidayCityPage("orlando", undefined, "2027-01-02"), /id="dazzling-nights"[\s\S]*?From ≈ \$136/);
+});
+
+test("cost_steps change the skating card as value sessions end (Hotel del read Dec 3)", () => {
+  const card = (today) => openEvents(sd, today).find((ev) => ev.id === "skating-by-the-sea");
+  assert.equal(card("2026-12-04").cost_low, 4 * 35);
+  assert.match(card("2026-12-04").cost_priced, /before noon Dec 5, 6, 12 and 13, and all day Dec 8 \(from 4 p.m.\)/);
+  assert.doesNotMatch(card("2026-12-07").cost_priced, /Dec 5|Dec 6/);
+  assert.equal(card("2026-12-15").cost_low, 4 * 40);
+  assert.doesNotMatch(card("2026-12-15").cost_priced, /\$35/);
+  assert.equal(card("2026-12-18").cost_low, 4 * 45);
+  assert.match(holidayCityPage("san-diego", data, "2026-12-18"), /≈ \$180<small>tickets for 4, estimate; \$45 each, skates included/);
+  assert.match(holidayCityPage("san-diego", data, "2026-12-04"), /≈ \$140 to \$180<small>tickets for 4, estimate; \$35 to \$45 each by date and time, skates included, price checked Dec 3/);
+  const bad = { ...sd, events: sd.events.map((ev) => (ev.id === "skating-by-the-sea" ? { ...ev, cost_steps: [{ from: "2026-12-15", cost_low: 999 }] } : ev)) };
+  assert.ok(validateHolidayCity(bad).some((x) => /cost_steps\[0\] cost range/.test(x)));
 });

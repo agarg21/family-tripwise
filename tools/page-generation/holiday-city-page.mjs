@@ -43,6 +43,14 @@ export function validateHolidayCity(city) {
     for (const key of ["dates", "cost_note", "extra", "watch", "table_when", "answer_when"]) if (Array.isArray(ev[key]) && (!ev[key].length || (ev[key].every((x) => typeof x !== "string") && ev[key].reduce((m, x) => (x.until > m ? x.until : m), "") < ev.end_on && ["dates", "cost_note", "extra", "table_when"].includes(key)))) errors.push(`${ev.id}: ${key} parts end before end_on`);
     if (ev.extra_observed_on && !ISO.test(ev.extra_observed_on)) errors.push(`${ev.id}: bad extra_observed_on`);
     if (ev.price_until && !ISO.test(ev.price_until)) errors.push(`${ev.id}: bad price_until`);
+    // cost_steps: later price steps from the same read (value days ending, peak pricing starting); each needs an ISO from inside the run, in order.
+    const STEP_KEYS = ["from", "cost_low", "cost_high", "cost_basis", "cost_priced"];
+    (ev.cost_steps ?? []).forEach((st, i, all) => {
+      if (!ISO.test(st.from ?? "") || st.from <= ev.start_on || st.from > ev.end_on || (i && st.from <= all[i - 1].from)) errors.push(`${ev.id}: cost_steps[${i}] needs an ISO from after start_on, by end_on, in order`);
+      if (Object.keys(st).some((k) => !STEP_KEYS.includes(k))) errors.push(`${ev.id}: cost_steps[${i}] only sets ${STEP_KEYS.slice(1).join(", ")}`);
+      const m = stepped(ev, st.from);
+      if (!(m.cost_high >= m.cost_low && m.cost_low > 0)) errors.push(`${ev.id}: cost_steps[${i}] cost range`);
+    });
     if (ev.sold_out && (!ISO.test(ev.sold_out.from ?? "") || !ev.sold_out.note || /\$\d/.test(ev.sold_out.note) || ev.sold_out.from > ev.observed_on)) errors.push(`${ev.id}: sold_out needs an ISO from no later than observed_on and a note without $`);
     for (const k of ev.kids ?? []) if (/\$\d/.test(typeof k === "string" ? k : k.stale ?? "") ) errors.push(`${ev.id}: kid line holds a price without a stale form`);
   }
@@ -90,11 +98,13 @@ export function eventJsonLd(ev, pageUrl) {
 }
 const jsonLdScript = (obj) => `<script type="application/ld+json">${JSON.stringify(obj).replaceAll("<", "\\u003c")}</script>`;
 // sold_out: { from, note }: from that day the card shows "Sold out" instead of a price, leaves the price range and sorts last.
+// The card as of today: later cost_steps replace the price fields from their date.
+export const stepped = (ev, today) => (ev.cost_steps ?? []).filter((st) => today >= st.from).reduce((acc, { from, ...rest }) => ({ ...acc, ...rest }), ev);
 const soldOut = (ev, today) => Boolean(ev.sold_out && today >= ev.sold_out.from);
 const paidCard = (ev, today) => priced(ev) && fresh(ev, today) && !soldOut(ev, today);
 export const openEvents = (city, today = easternDate()) => {
   const rank = (ev) => (soldOut(ev, today) ? 5 : ev.free ? 0 : ev.free_with ? 1 : ev.rank_after_free ? 2.5 : ev.cost_label ? 2 : paidCard(ev, today) ? 3 : 4);
-  return city.events.filter((ev) => today <= ev.end_on).sort((a, b) => rank(a) - rank(b) || (rank(a) === 3 ? a.cost_low - b.cost_low : 0) || a.start_on.localeCompare(b.start_on));
+  return city.events.filter((ev) => today <= ev.end_on).map((ev) => stepped(ev, today)).sort((a, b) => rank(a) - rank(b) || (rank(a) === 3 ? a.cost_low - b.cost_low : 0) || a.start_on.localeCompare(b.start_on));
 };
 
 const whenText = (ev, today = easternDate()) => ev.table_when ? e(dated(ev.table_when, today)) : `${ev.start_on === ev.end_on ? nb(short(ev.start_on)) : `${nb(short(ev.start_on))} to ${nb(short(ev.end_on))}`}${ev.table_note ? `, ${e(ev.table_note)}` : ""}`;

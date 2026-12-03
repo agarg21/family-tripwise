@@ -311,33 +311,66 @@
           "id": "skating-by-the-sea",
           "name": "Skating by the Sea",
           "place": "Hotel del Coronado, Coronado",
-          "dates": "Nov 20, 2026 to Jan 3, 2027. Dec 1 to 17 opens later on weekdays",
+          "dates": [
+            {
+              "text": "Nov 20, 2026 to Jan 3, 2027. Dec 1 to 17 opens 4 p.m. on weekdays (Fri 2 p.m.)",
+              "until": "2026-12-17"
+            },
+            {
+              "text": "Through Jan 3, 2027: daily 10 a.m. to 10 p.m.",
+              "from": "2026-12-18",
+              "until": "2027-01-03"
+            }
+          ],
           "start_on": "2026-11-20",
           "end_on": "2027-01-03",
           "table_when": "Nov 20 to Jan 3",
           "cost_low": 140,
           "cost_high": 180,
-          "cost_basis": "$35 to $45 each by date, skates included",
+          "cost_basis": "$35 to $45 each by date and time, skates included",
           "kids": [
             "Beachfront rink; double-runner skates in toddler sizes",
             "Under 12 needs a skating adult; no strollers on the ice"
           ],
-          "extra": "Parking; helmets, bring your own.",
+          "extra": "Parking (standard rates; $10 off self-parking if you shop or dine). Helmets: bring your own.",
           "extra_stale": "Parking; helmets, bring your own.",
-          "cost_note": "No separate child price. No refund if a small child decides not to skate.",
-          "cost_priced": "$40 to $45 through Dec 17, $45 from Dec 18; $35 before noon on select dates and all day Dec 1 and 8.",
+          "cost_note": "No separate child price. No refund if a small child decides not to skate. Resort guests, members, military and first responders get a discount, not on value sessions.",
+          "cost_priced": "$40 to $45 by date and time through Dec 17; $45 Dec 18 to Jan 3. $35 value sessions: before noon Dec 5, 6, 12 and 13, and all day Dec 8 (from 4 p.m.). The page also lists Monday Dec 14 before noon, when weekday hours start at 4 p.m.: check.",
           "watch": [
-            "No skate aids are offered. Weekday openings Dec 1 to 17 are 4 p.m. (Fri 2 p.m.).",
+            "No skate aids are offered.",
             {
-              "text": "Closed 4 to 6 p.m. Nov 30.",
-              "until": "2026-11-30"
-            }
+              "text": "Dec 1 to 17 opens 4 p.m. Mondays to Thursdays, 2 p.m. Fridays, 10 a.m. weekends.",
+              "until": "2026-12-17"
+            },
+            "Schedule is subject to change."
           ],
-          "observed_on": "2026-11-04",
+          "observed_on": "2026-12-03",
           "sources": [
             {
               "label": "Hotel del Coronado",
-              "url": "https://hoteldel.com/events/skating/"
+              "url": "https://www.hoteldel.com/events/skating-by-the-sea/"
+            }
+          ],
+          "cost_steps": [
+            {
+              "from": "2026-12-07",
+              "cost_priced": "$40 to $45 by date and time through Dec 17; $45 Dec 18 to Jan 3. $35 value sessions: all day Dec 8 (from 4 p.m.) and before noon Dec 12 and 13. The page also lists Monday Dec 14 before noon, when weekday hours start at 4 p.m.: check."
+            },
+            {
+              "from": "2026-12-09",
+              "cost_priced": "$40 to $45 by date and time through Dec 17; $45 Dec 18 to Jan 3. $35 value sessions: before noon Dec 12 and 13. The page also lists Monday Dec 14 before noon, when weekday hours start at 4 p.m.: check."
+            },
+            {
+              "from": "2026-12-15",
+              "cost_low": 160,
+              "cost_basis": "$40 to $45 each by date and time, skates included",
+              "cost_priced": "$40 to $45 by date and time through Dec 17; $45 Dec 18 to Jan 3."
+            },
+            {
+              "from": "2026-12-18",
+              "cost_low": 180,
+              "cost_basis": "$45 each, skates included",
+              "cost_priced": "$45 each, Dec 18 to Jan 3."
             }
           ]
         },
