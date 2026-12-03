@@ -3252,7 +3252,8 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
 .holiday-table caption { text-align: left; font-size: var(--t-sm); color: var(--c-ink-muted); margin-bottom: var(--s-2); }
 .holiday-table th, .holiday-table td { padding: var(--s-2); border-bottom: 1px solid var(--c-line); vertical-align: top; text-align: left; }
 .holiday-table thead th { font-size: var(--t-sm); color: var(--c-ink-muted); }
-.holiday-table thead th:last-child, .holiday-table .holiday-cost { text-align: right; }
+.holiday-table thead th:last-child, .holiday-table .holiday-cost, .holiday-study-table thead th:not(:first-child) { text-align: right; }
+.holiday-download { margin-top: var(--s-3); }
 .holiday-table tbody tr:nth-child(odd) { background: var(--c-paper); }
 .holiday-table tbody th small { display: block; font-size: var(--t-sm); font-weight: 400; color: var(--c-ink-muted); }
 .holiday-table .holiday-when { font-size: var(--t-sm); }

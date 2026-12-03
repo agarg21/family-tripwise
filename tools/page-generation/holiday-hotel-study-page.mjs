@@ -27,8 +27,9 @@ const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
 const cell = (cmp) => {
   if (!cmp) return `<td class="holiday-cost">—<small>no hotel compared</small></td>`;
   const verdict = cmp.up === cmp.hotels ? `all ${cmp.hotels} cost more` : cmp.down === cmp.hotels ? `all ${cmp.hotels} cost less` : `${cmp.up} of ${cmp.hotels} cost more`;
-  const few = cmp.hotels < MIN_HOTELS ? `${plural(cmp.hotels, "hotel")} only` : verdict;
-  return `<td class="holiday-cost">${pct(cmp.medianChange)}<small>${e(few)}</small></td>`;
+  // Same rule as the city cards (design review 12-03): under MIN_HOTELS hotels, no figure, just "too few".
+  if (cmp.hotels < MIN_HOTELS) return `<td class="holiday-cost">Too few<small>${e(plural(cmp.hotels, "hotel"))} only</small></td>`;
+  return `<td class="holiday-cost">${pct(cmp.medianChange)}<small>${e(verdict)}</small></td>`;
 };
 
 const hotelLine = (title, city) => {
@@ -86,6 +87,7 @@ export function holidayHotelStudyPage(today = studyToday()) {
   const list = (group) => group.map((c) => `${e(c.name)} ${pct(c[lead].medianChange)}`).join(", ");
   const pairsTotal = cities.reduce((n, c) => n + (c[lead]?.hotels ?? 0), 0);
   const pairs = cities.flatMap((c) => c[lead]?.pairs ?? []);
+  const csvRows = cities.reduce((n, c) => n + (c.christmas?.hotels ?? 0) + (c.newYear?.hotels ?? 0), 0);
   const upCount = pairs.filter((p) => p.change > 0).length;
   const title = live ? (hasXmas ? "Christmas Hotel Prices for a Family of 4: 10 Places Compared" : "New Year Hotel Prices for a Family of 4: 10 Places Compared") : "Holiday Hotel Prices for a Family of 4, by City";
   const h1 = live ? `Do hotels cost more on ${leadName}? Same hotels, family of 4, ${cities.length} places` : "Holiday hotel prices for a family of 4, by city";
@@ -113,18 +115,18 @@ export function holidayHotelStudyPage(today = studyToday()) {
 ${answer}
 ${live ? `      <section class="container page-section" aria-labelledby="study-table-title">
         <h2 id="study-table-title">Holiday weekend vs a January weekend</h2>
-        <p class="holiday-note">Typical change: the middle hotel's change in its 2-night price, comparing only hotels priced for both nights of both weekends.</p>
+        <p>Typical change = the middle hotel's change in its 2-night price; family of 4, same hotels, both nights priced both weekends.</p>
         <div class="holiday-table-wrap">
           <table class="holiday-table holiday-study-table">
-            <caption>Family of 4, same hotels, 2 nights. Google Hotels prices seen ${e(seenText)}.</caption>
+            <caption>Family of 4, same hotels, 2 nights.</caption>
             <thead><tr><th scope="col">Place</th>${hasXmas ? `<th scope="col">Christmas, ${e(STUDY_SETS.christmas.short)}</th>` : ""}${hasNy ? `<th scope="col">New Year, ${e(STUDY_SETS.newYear.short)}</th>` : ""}</tr></thead>
             <tbody>
 ${rows}
             </tbody>
           </table>
         </div>
-        <ul><li>A holiday weekend was not always pricier in our sample.</li><li>"Only" means too few hotels priced to call a trend.</li></ul>
-        <p class="holiday-note"><a href="../${STUDY_CSV}" download>Download every hotel compared (CSV)</a>: city, hotel, both 2-night totals, change and the date each price was seen.</p>
+        <p class="holiday-download"><a class="button secondary" href="../${STUDY_CSV}" download>Download the data (CSV, ${csvRows} hotel pairs)</a></p>
+        <p class="holiday-note">Every hotel compared: both 2-night totals, the change and the date each price was seen. "Too few" means fewer than ${MIN_HOTELS} hotels priced both weekends.</p>
       </section>
       <section class="container page-section" aria-labelledby="study-cities-title">
         <h2 id="study-cities-title">City by city</h2>
