@@ -3,8 +3,8 @@
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-02 transactions=21
-run: none
-last_public_release: ccce6ad4 G16 DC tree-lighting road closures line (live)
+run: {id: 2026-12-03T04:06Z, started_at: 2026-12-03T04:06Z}
+last_public_release: 2542e4c0 owner-session R3 holiday hotel study (live; operator last ccce6ad4)
 active: none
 
 ## Holds (what, unblock)
