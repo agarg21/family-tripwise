@@ -1,0 +1,80 @@
+{
+  "note": "Our own posts' numbers from Zernio analytics (QUEUE G17). Public-safe summary: counts and watch metrics only. avg_watch_s is Reels only; skip_rate_pct is Instagram Reels only, Meta's estimate of views that left in the first 3 seconds; still_watching_3s is Facebook's share of plays still watching at 3 s. See README.md.",
+  "month": "2026-12",
+  "analytics_access": true,
+  "checked_on": "2026-12-03",
+  "posts": [
+    {
+      "entry_id": "2026-12-03-san-diego-mingei-skate-craft-2026",
+      "item_id": "san-diego-mingei-skate-craft-2026",
+      "platform": "facebook",
+      "media": "image",
+      "posted_on": "2026-12-03",
+      "url": "https://www.facebook.com/1340141542524854_122114786367528950",
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "impressions": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "profile_views": 0,
+        "link_clicks": 0,
+        "engagement_rate_pct": 0
+      },
+      "metrics_as_of": "2026-12-03T13:47:26Z",
+      "sync": "synced",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "entry_id": "2026-12-03-san-diego-mingei-skate-craft-2026",
+      "item_id": "san-diego-mingei-skate-craft-2026",
+      "platform": "instagram",
+      "media": "image",
+      "posted_on": "2026-12-03",
+      "url": "https://www.instagram.com/p/DgfMpUaFLiR/",
+      "ig_type": "FEED",
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "impressions": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "profile_views": 0,
+        "link_clicks": 0,
+        "engagement_rate_pct": 0
+      },
+      "metrics_as_of": "2026-12-03T13:47:09Z",
+      "sync": "synced",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "entry_id": "2026-12-03-san-diego-mingei-skate-craft-2026",
+      "item_id": "san-diego-mingei-skate-craft-2026",
+      "platform": "threads",
+      "media": "image",
+      "posted_on": "2026-12-03",
+      "url": "https://www.threads.com/@familytripwise/post/DgfMlJ4Di1f",
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "impressions": 0,
+        "likes": 0,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "profile_views": 0,
+        "link_clicks": 0,
+        "engagement_rate_pct": 0
+      },
+      "metrics_as_of": "2026-12-03T13:47:05Z",
+      "sync": "synced",
+      "checked_on": "2026-12-03"
+    }
+  ]
+}
