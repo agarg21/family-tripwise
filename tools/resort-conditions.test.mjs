@@ -321,13 +321,19 @@ test("Sugarbush: Lincoln Peak opening Nov 21 conditions permitting; ticket deals
   assert.doesNotMatch(visible(resortPage("sugarbush", data, "2026-12-17")), /\$\d/);
 });
 
-test("Stratton: opening postponed from Nov 25 (no new date, read Nov 25); Kids Ski Free Week and childcare priced; no lift ticket prices or family-of-4 sum invented", () => {
+test("Stratton: opening day set for Sat Dec 5 (Dec 2 update, read Dec 3) as a weather-dependent date; Kids Ski Free Week and childcare priced; no lift ticket prices or family-of-4 sum invented", () => {
   const data = resortData();
-  const page = visible(resortPage("stratton", data, "2026-11-25"));
-  assert.match(page, /Not open when we checked Nov\s25\s*Stratton&#39;s opening day page \(Nov 20 update\) says opening is postponed from Wed, Nov 25; no new date yet\./);
-  assert.doesNotMatch(page, /Opens Wed|Opening day|Target opening day/, "no projected date after the resort postponed it");
-  assert.doesNotMatch(visible(resortPage("stratton", data, "2026-11-25")), /Opening day|Not open yet/, "no opening-day chip on the old date");
-  assert.doesNotMatch(visible(resortPage("stratton", data, "2026-12-03")), /Not open when|postponed/, "the dated status hides 7 days after its read");
+  const page = visible(resortPage("stratton", data, "2026-12-03"));
+  assert.match(page, /Not open yet/);
+  assert.match(page, /Opens Sat, Dec 5 \(new date, can change with weather\)/);
+  assert.match(page, /opening day page, read\s+Dec\s3/);
+  assert.doesNotMatch(page, /postponed from Wed, Nov 25; no new date yet/, "the old no-date status is gone");
+  // On the day, a date the resort says can move gets only a neutral target chip, never "Opening day".
+  const day = visible(resortPage("stratton", data, "2026-12-05"));
+  assert.match(day, /Target opening day/);
+  assert.doesNotMatch(day, /Not open yet/);
+  assert.doesNotMatch(day, /cam-read-chip[^"]*">Opening day/, "no positive opening-day chip on a weather-dependent date");
+  assert.match(resortPage("stratton", data, "2026-12-03"), /Stratton opening day<\/a> \(read Dec 3\)/);
   assert.match(page, /17 and under/);
   assert.match(page, /\$209/);
   assert.match(page, /can.{0,6}t sum a family-of-4 day/);

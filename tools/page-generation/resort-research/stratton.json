@@ -34,10 +34,11 @@
     "cams": "https://www.stratton.com/the-mountain/webcams"
   },
   "opening": {
-    "date": null,
-    "text": "Stratton postponed its projected opening day and has no new date yet.",
-    "quote": "we are making the call to delay our projected opening date.",
-    "url": "https://www.stratton.com/things-to-do/events/opening-day"
+    "date": "2026-12-05",
+    "text": "Opening day is Saturday, December 5 (Dec 2 update); the date can change with weather, and lifts, trails and opening time are not final.",
+    "quote": "Opening Day is now Saturday, December 5.",
+    "url": "https://www.stratton.com/things-to-do/events/opening-day",
+    "observed_on": "2026-12-03"
   },
   "facts": [
     {

@@ -1316,6 +1316,7 @@
       "sources": {
         "hours": {
           "label": "Stratton opening day",
+          "read": "2026-12-03",
           "url": "https://www.stratton.com/things-to-do/events/opening-day"
         },
         "ksf": {
@@ -1357,9 +1358,14 @@
       },
       "cams_from_feed": true,
       "status_page": "https://www.stratton.com/the-mountain/mountain-report",
-      "status_note": "Stratton's opening day page (Nov 20 update) says opening is postponed from Wed, Nov 25; no new date yet",
-      "status_read": "2026-11-25",
-      "status_not_open": true
+      "opening": {
+        "date": "2026-12-05",
+        "source": "opening day page",
+        "read": "2026-12-03",
+        "text": "Stratton's opening day page (Dec 2 update) set opening day for Sat, Dec 5, after postponing it from Nov 25. It says the date can change with weather, and lifts, trails and opening time are not final.",
+        "when": "Sat, Dec 5 (new date, can change with weather)",
+        "target": true
+      }
     },
     "seven-springs": {
       "name": "Seven Springs",
