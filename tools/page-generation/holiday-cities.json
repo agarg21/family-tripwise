@@ -3896,7 +3896,7 @@
         {
           "until": "2026-12-03",
           "name": "The Met Christmas tree",
-          "text": "its 20-foot tree over a Neapolitan Nativity is on view to Tue Jan 5 (closed Wednesdays), free with admission: ≈ $60 for 4 (2 × $30 adults, kids 12 and under free), per the Met (Nov 26).",
+          "text": "its 20-foot tree over a Neapolitan Nativity is on view to Tue Jan 5 (closed Wednesdays), free with admission: ≈ $60 for 4 (2 × $30 adults, kids 12 and under free), per the Met (price checked Dec 3).",
           "href": "#met-christmas-tree"
         },
         {
@@ -5024,7 +5024,7 @@
           "id": "met-christmas-tree",
           "name": "Christmas Tree and Neapolitan Crèche at The Met",
           "place": "The Met Fifth Avenue, 1000 Fifth Ave, Upper East Side: Medieval Sculpture Hall, Gallery 305, Floor 1",
-          "dates": "On view through Wed Jan 6, 2027, but the Met is closed Wednesdays, so the last day to see it is Tue Jan 5. Fri and Sat 10 a.m. to 9 p.m.; also closed Dec 25 and Jan 1. Check other days’ hours on the Met page.",
+          "dates": "On view through Wed Jan 6, 2027, but the Met is closed Wednesdays, so the last day to see it is Tue Jan 5. Sun to Tue and Thu 10 a.m. to 5 p.m.; Fri and Sat 10 a.m. to 9 p.m.; also closed Dec 25 and Jan 1.",
           "table_when": "To Tue Jan 5 (last open day)",
           "answer_when": "to Jan 5",
           "start_on": "2026-11-26",
@@ -5043,6 +5043,7 @@
           ],
           "watch": "Pay what you wish online needs a New York State billing address; NJ and CT students pay what you wish in person with ID. No advance tickets needed.",
           "observed_on": "2026-11-26",
+          "price_observed_on": "2026-12-03",
           "sources": [
             {
               "label": "The Met: Christmas Tree and Neapolitan Baroque Crèche (2026)",
@@ -5053,7 +5054,7 @@
               "url": "https://metmuseum.org/hubs/holidays-at-the-met"
             },
             {
-              "label": "The Met: Plan your visit (hours, prices)",
+              "label": "The Met: Plan your visit (hours, prices; read Dec 3)",
               "url": "https://www.metmuseum.org/plan-your-visit"
             }
           ],

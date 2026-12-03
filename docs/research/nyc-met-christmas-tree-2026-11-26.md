@@ -16,3 +16,11 @@ Family of 4 estimate: 2 × $30 adults + 2 kids 12 and under free ≈ $60 (outsid
 
 Last open day: Jan 6, 2027 is a Wednesday and the Met is closed Wednesdays, so the card shows Tue Jan 5 as the last day to see it (derived from the two facts above).
 start_on 2026-11-26 is the read date (page says "now on view", no opening date printed), not an opening date; the Met was closed that day (Thanksgiving).
+
+## Re-read 2026-12-03 (plan-your-visit only)
+
+| Source | Observed value | Change vs previous |
+|---|---|---|
+| metmuseum.org/plan-your-visit | Sun, Mon, Tue, Thu 10 am–5 pm; Wed closed; Fri–Sat 10 am–9 pm; closed Thanksgiving Day, Dec 25, Jan 1, first Monday in May; banner "open today 10 am–5 pm" (Thursday). Adults $30, seniors $22, students $17, kids 12 and under free; NY residents and NY/NJ/CT students pay what you wish. No stroller rules. No special Dec/Jan hours. | Thursday conflict resolved: Thursday is open 10–5 (the Nov 26 "closed" read was the Thanksgiving banner). Prices unchanged. |
+
+Card now lists all open days' hours; "check other days" removed.
