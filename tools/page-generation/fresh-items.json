@@ -1569,9 +1569,9 @@
       "city": "Orlando",
       "title": "Christmas Festival at Southern Hill Farms, Clermont: weekends Dec 5 to 20",
       "when": "Saturdays and Sundays Dec 5, 6, 12, 13, 19 and 20, 2026, 1 to 8 p.m., at Southern Hill Farms in Clermont, west of Orlando.",
-      "cost": "$27.94 a ticket, one ticket for every age (no child price listed): about $112 for a family of 4, estimate. Food, drinks and u-pick flowers cost extra; cashless.",
+      "cost": "$27.94 a ticket, one ticket for every age (no child price listed): about $112 for 2 adults + 2 kids, estimate, plus a $0.30 card fee. Food, drinks and u-pick flowers cost extra; cashless.",
       "booking": "Tickets are required online in advance; no refunds. The order form asks for names of children 2 and under but does not say they are free. Parking is on grass; no parking price listed.",
-      "family": "Fun Zone farm rides and bounce houses, Santa 1:30 to 5:30 p.m., snow showers, a petting zoo and a holiday movie at 6:30 p.m. No pets. Winter u-pick (no entry fee; you pay for what you pick) runs 9 a.m. to noon Dec 5, 6, 12 and 13.",
+      "family": "Fun Zone farm rides and bounce houses, Santa 1:30 to 5:30 p.m., snow showers, a petting zoo and a holiday movie at 6:30 p.m. No pets. Winter u-pick (no entry fee) runs 9 a.m. to noon Dec 5, 6, 12 and 13.",
       "official_url": "https://southernhillfarms.com/event/christmas-festival-at-southern-hill-farms/",
       "source_label": "Southern Hill Farms event page",
       "observed_on": "2026-12-03",
@@ -1580,8 +1580,8 @@
       "expires_on": "2026-12-20",
       "third_party": false,
       "post": {
-        "when": "Weekends Dec 5 to 20, 1-8 p.m., Southern Hill Farms, Clermont (west of Orlando).",
-        "cost": "$27.94 a ticket, about $112 for 4 (estimate).",
+        "when": "Weekends Dec 5 to 20, 1 to 8 p.m., Southern Hill Farms, Clermont (west of Orlando).",
+        "cost": "$27.94 a ticket, about $112 for 2 adults + 2 kids (estimate).",
         "catch": "Buy online ahead, no refunds; no child price; cashless."
       },
       "more_sources": [
