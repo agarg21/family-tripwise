@@ -4899,8 +4899,8 @@
       "opening": {
         "date": "2026-12-04",
         "source": "opening day page",
-        "read": "2026-11-27",
-        "text": "Holiday Valley's opening day page now gives a new tentative opening date of Fri, Dec 4, 9am to 4:30pm (moved from Nov 27; its page summary still says Nov 27), subject to change with the weather.",
+        "read": "2026-12-03",
+        "text": "Holiday Valley's opening day page still gives a tentative opening date of Fri, Dec 4, 9am to 4:30pm (moved from Nov 27; its page summary still says Nov 27), subject to change with the weather.",
         "when": "Fri, Dec 4 (new tentative date, weather permitting)",
         "target": true
       },
@@ -5027,7 +5027,7 @@
       "sources": {
         "hours": {
           "label": "Holiday Valley opening day page",
-          "read": "2026-11-27",
+          "read": "2026-12-03",
           "url": "https://www.holidayvalley.com/event/opening-day-2026-27/"
         },
         "tickets": {

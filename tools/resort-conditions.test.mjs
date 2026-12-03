@@ -721,11 +721,11 @@ test("cam by cam: sits after the planning facts, and an all-dark read is one lin
   assert.doesNotMatch(t2, /No cam gave a usable picture/);
 });
 
-test("Holiday Valley: new tentative opening Dec 4 (read Nov 27), first-screen family-of-4 sum with RFID cards, no NYC drive time invented, prices hide after 30 days", () => {
+test("Holiday Valley: new tentative opening Dec 4 (re-read Dec 3), first-screen family-of-4 sum with RFID cards, no NYC drive time invented, prices hide after 30 days", () => {
   const data = resortData();
   const page = visible(resortPage("holiday-valley", data, "2026-11-18"));
   assert.match(page, /Not open yet\s*Opens Fri, Dec 4 \(new tentative date, weather permitting\)/);
-  assert.match(visible(resortPage("holiday-valley", data, "2026-11-27")), /Not open yet\s*Opens Fri, Dec 4 \(new tentative date, weather permitting\)\s*\(Holiday Valley's opening day page, read\u00a0?\s?Nov\s?27\)/);
+  assert.match(visible(resortPage("holiday-valley", data, "2026-12-03")), /Not open yet\s*Opens Fri, Dec 4 \(new tentative date, weather permitting\)\s*\(Holiday Valley's opening day page, read\u00a0?\s?Dec\s?3\)/);
   assert.match(page, /\$120[\s\S]*\$95[\s\S]*doesn(&#39;|')t post junior ages/);
   assert.match(page, /lists no time from New York City/);
   assert.doesNotMatch(page, /before any tax/);
