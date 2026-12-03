@@ -1,46 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-1a8d4921df",
-      "city": "Orlando",
-      "title": "S'mores, Snowfall, and Christmas Downtown: A Night at the Frontyard Holiday Festival",
-      "links": [
-        {
-          "outlet": "Bungalower",
-          "url": "https://bungalower.com/2026/12/03/smores-snowfall-and-christmas-downtown-a-night-at-the-frontyard-holiday-festival/",
-          "published": "2026-12-03T13:48Z"
-        }
-      ],
-      "first_seen": "2026-12-03T14:05Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "family:kids",
-          "topic:christmas,holiday,festival"
-        ],
-        "novelty": [
-          "this year",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:wednesday",
-          "place:frontyard holiday festival"
-        ]
-      },
-      "matched_terms": [
-        "kids",
-        "christmas",
-        "holiday",
-        "festival",
-        "lights",
-        "this year"
-      ],
-      "score": 10,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",

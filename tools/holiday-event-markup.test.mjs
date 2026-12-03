@@ -56,12 +56,13 @@ test("markup drops when an event ends or its read passes 30 days", () => {
   assert.equal(markupEvents(boston, "2026-11-27").length, 2);
   assert.equal(markupEvents(boston, "2026-11-28").length, 0);
   assert.equal(markupEvents(data.cities.chicago, "2026-11-27").length, 0);
-  // Lottery-only National Christmas Tree lighting stays unmarked; DC markup (read Nov 4) hides from Dec 5 until re-read.
+  // Lottery-only National Christmas Tree lighting stays unmarked; Mount Vernon re-read Dec 3 keeps its markup to its Dec 20 end.
   assert.ok(!data.cities["washington-dc"].events.find((ev) => ev.id === "national-tree").event_markup);
   assert.deepEqual(markupEvents(data.cities["washington-dc"], "2026-12-04").map((ev) => ev.id).sort(), ["mount-vernon", "wharf-boat-parade"]);
   // Macy's parade markup removed Nov 25: the Saturday date is reported by NBC New York and AP, not yet read on an official page.
   assert.deepEqual(markupEvents(data.cities["new-york-city"], "2026-11-17").map((ev) => ev.id), []);
-  assert.equal(markupEvents(data.cities["washington-dc"], "2026-12-05").length, 0);
+  assert.deepEqual(markupEvents(data.cities["washington-dc"], "2026-12-05").map((ev) => ev.id), ["mount-vernon"]);
+  assert.equal(markupEvents(data.cities["washington-dc"], "2026-12-21").length, 0);
 });
 
 test("organizer must come from the event's own sources; performer only with a group type", () => {

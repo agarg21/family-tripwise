@@ -1,0 +1,11 @@
+# DC Christmas page: Nov-4 prices re-read, 2026-12-03 (QUEUE G16; prices were due to hide Dec 5)
+
+| Source | Observed 2026-12-03 | Change vs 2026-11-04 |
+|---|---|---|
+| novaparks.com events/bull-run-festival-of-lights | Nov 14, 2026-Jan 3, 2027, weather permitting; Mon-Thu 5:30-9:30, Fri-Sun and holidays 5:30-10; $30-45 per vehicle online by date ("Save up to $20"), no tier dates, no gate price; excl. tax and transaction fees; entry to Holiday Village, Stable and Carnival (petting zoo at carnival) included; rides and camel rides extra, unpriced; bus $75 | Unchanged (bus price new, not used) |
+| nationalzoo.si.edu visit/events/zoolights | Nov 20, 2026-Jan 3, 2027; Mon-Sat 5-9 (last entry 8:30), Sun 5-8 (7:30); $10, ages 3+, 2 and under free; parking $30 ahead/$40 day-of; maze $6, Choo Choo $6, carousel $6, glasses $3; member nights Dec 8, 9; Dec 16 21+ $19; nonrefundable, exchanges to 48 h; carolers each Saturday in December; no stroller info; no list of open nights on this page (nights from the Oct 8 release, read Nov 10) | Unchanged |
+| novaparks.com events/winter-walk-of-lights/ticket-information | Nov 11, 2026-Jan 3, 2027; 5:30-10 to Dec 3, 5-10 from Dec 4; admission ends 9:30; $19 online/$24 door Nov 11-Dec 3 and Jan 1-3; $23 online only Dec 4-31; excl. tax and fees; no child price | Unchanged |
+| novaparks.com facility/winter-walk-of-lights | Kids Nights Nov 11, 16, 23, 30, Dec 14, Jan 2: one free child 2-12 per paying guest (BOGO ticket added online), no year shown; advance tickets not refundable | First read (same terms as promotions page Nov 3) |
+| mountvernon.org christmas-illuminations-at-mount-vernon | Dec 19-20, 2026, 5:30-8:30; fireworks about 8; $58 ages 12+, $36 ages 6-11, 5 and under free (members $46.40/$28.80); mansion tour $5; s'mores $8 for 2, $16 for 4; free parking first come; blanket or lawn chair for east lawn, no seating; straw-bale maze, Aladdin the Camel | Prices unchanged; stroller/wagon rule no longer on page (removed from card) |
+
+Trend flag t-1a8d4921df (Bungalower, Frontyard Holiday Festival, Orlando): already on the Orlando Christmas page (official page re-read 11-27); outlet fetch not granted (no retry); flag dropped. Official page next readable from Dec 4.

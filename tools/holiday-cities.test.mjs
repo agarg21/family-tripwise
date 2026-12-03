@@ -119,7 +119,9 @@ test("Washington, DC: family ranges follow their published prices and stale read
   assert.match(html, /family-itinerary\/washington-dc-with-kids\.html/);
   assert.match(html, /Select nights only/);
   assert.match(html, /≈ \$38 for 4 \(\$46 on Dec 14\)/);
-  assert.doesNotMatch(holidayCityPage("washington-dc", data, "2026-12-20").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
+  // Bull Run, ZooLights, Meadowlark and Mount Vernon prices re-read Dec 3: still shown Dec 20, hidden once that read passes 30 days.
+  assert.match(holidayCityPage("washington-dc", data, "2026-12-20"), /≈ \$40<small>tickets for 4, estimate; \$10 each/);
+  assert.doesNotMatch(holidayCityPage("washington-dc", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
 });
 
 test("NYC: published prices, what's free, and passed sessions leave", () => {

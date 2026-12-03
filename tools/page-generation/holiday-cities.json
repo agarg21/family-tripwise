@@ -3492,10 +3492,10 @@
           "cost_low": 30,
           "cost_high": 45,
           "cost_basis": "$30 to $45 a vehicle online, by date",
-          "cost_read": "price checked Nov 4",
+          "cost_read": "price checked Dec 3",
           "kids": [
             "A light drive you do from your own car",
-            "Carnival at the end with a petting zoo, Holiday Village and Stable, included",
+            "Holiday Village, Stable and carnival with a petting zoo at the end, included",
             "Carnival rides and camel rides cost extra"
           ],
           "extra": "Tax, transaction fees, and rides, which aren't priced on the page.",
@@ -3508,7 +3508,7 @@
               "url": "https://www.novaparks.com/events/bull-run-festival-of-lights"
             }
           ],
-          "observed_on": "2026-11-04"
+          "observed_on": "2026-12-03"
         },
         {
           "id": "zoolights",
@@ -3560,7 +3560,7 @@
           "cost_low": 40,
           "cost_high": 40,
           "cost_basis": "$10 each, ages 3 and up; 2 and under free",
-          "cost_read": "price checked Nov 4",
+          "cost_read": "price checked Dec 3",
           "kids": [
             "Animal lanterns across ocean, desert, grassland, rainforest and polar areas",
             "Winter maze, mini-train and carousel at extra cost",
@@ -3594,11 +3594,11 @@
               "url": "https://nationalzoo.si.edu/visit/events/zoolights"
             },
             {
-              "label": "Zoo release, Oct 8",
+              "label": "Zoo release, Oct 8 (read Nov 10)",
               "url": "https://nationalzoo.si.edu/news/zoolights-returns-nov-20-smithsonians-national-zoo-and-conservation-biology-institute"
             }
           ],
-          "observed_on": "2026-11-04"
+          "observed_on": "2026-12-03"
         },
         {
           "id": "meadowlark",
@@ -3611,14 +3611,14 @@
           "cost_low": 76,
           "cost_high": 92,
           "cost_basis": "$19 each online to Dec 3 and Jan 1 to 3, $23 Dec 4 to 31; no child price shown",
-          "cost_read": "price checked Nov 4",
+          "cost_read": "price checked Dec 3",
           "kids": [
             "Paved trail, half a mile to about 0.6 mile one-way by NOVA Parks' own pages, stroller and wheelchair accessible",
             {
-              "text": "Kids Nights Dec 14 and Jan 2: one free child 2 to 12 per paying guest, so ≈ $38 for 4 ($46 on Dec 14). The page gives no year; read Nov 3",
-              "stale": "Kids Nights Dec 14 and Jan 2: one free child 2 to 12 per paying guest. The page gives no year; read Nov 3",
+              "text": "Kids Nights Dec 14 and Jan 2: one free child 2 to 12 per paying guest, so ≈ $38 for 4 ($46 on Dec 14). The page gives no year; read Dec 3",
+              "stale": "Kids Nights Dec 14 and Jan 2: one free child 2 to 12 per paying guest. The page gives no year; read Dec 3",
               "until": "2027-01-02",
-              "observed_on": "2026-11-03"
+              "observed_on": "2026-12-03"
             },
             "Hot drinks, pretzels and make-your-own s'mores for sale"
           ],
@@ -3632,6 +3632,10 @@
               "url": "https://www.novaparks.com/events/winter-walk-of-lights/ticket-information"
             },
             {
+              "label": "NOVA Parks: Winter Walk of Lights (special nights, read Dec 3)",
+              "url": "https://www.novaparks.com/facility/winter-walk-of-lights"
+            },
+            {
               "label": "Rules and FAQs (read Nov 3)",
               "url": "https://www.novaparks.com/events/winter-walk-of-lights/rules-faqs"
             },
@@ -3640,7 +3644,7 @@
               "url": "https://www.novaparks.com/events/winter-walk-of-lights/promotions"
             }
           ],
-          "observed_on": "2026-11-04"
+          "observed_on": "2026-12-03"
         },
         {
           "id": "enchant",
@@ -3707,23 +3711,23 @@
           "cost_low": 152,
           "cost_high": 152,
           "cost_basis": "$58 ages 12+, $36 ages 6 to 11, 5 and under free; your 4-year-old is free",
-          "cost_read": "price checked Nov 4",
+          "cost_read": "price checked Dec 3",
           "kids": [
             "Straw-bale kids' maze filled with Christmas lights",
             "Aladdin the Camel and carols in the field",
             "Fireworks over the Potomac"
           ],
-          "extra": "Parking is free, first come. Mansion tour add-on $5; s'mores kit $8 for 2.",
+          "extra": "Parking is free, first come. Mansion tour add-on $5; s'mores kit $16 for 4.",
           "extra_stale": "Parking is free, first come. Mansion tour and s'mores kits cost extra.",
           "cost_note": "Separate from daytime estate tickets: the estate closes between the two.",
-          "watch": "Large strollers and stroller wagons aren't allowed on the east lawn; the page gives no other stroller rule. Fireworks are loud and late for small kids.",
+          "watch": "The page gives no stroller rule. No seats on the east lawn for the fireworks: bring a blanket or lawn chair. Fireworks are loud and late for small kids.",
           "sources": [
             {
               "label": "Mount Vernon event page",
               "url": "https://www.mountvernon.org/plan-your-visit/calendar/events/christmas-illuminations-at-mount-vernon"
             }
           ],
-          "observed_on": "2026-11-04",
+          "observed_on": "2026-12-03",
           "event_markup": {
             "locality": "Mount Vernon",
             "region": "VA",
