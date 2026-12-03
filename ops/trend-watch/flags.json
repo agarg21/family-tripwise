@@ -1,6 +1,40 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-cbe09e379e",
+      "city": "San Diego",
+      "title": "Top 10 weekend arts picks in San Diego: Kitschmas, pottery, Mahler and chili",
+      "links": [
+        {
+          "outlet": "KPBS (Arts & Culture)",
+          "url": "https://www.kpbs.org/news/2026/12/02/top-10-weekend-arts-picks-in-san-diego-kitschmas-pottery-mahler-and-chili",
+          "published": "2026-12-02T22:10Z"
+        }
+      ],
+      "first_seen": "2026-12-03T02:05Z",
+      "signals": {
+        "fit": [
+          "city:San Diego",
+          "family:kid",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:woo studios"
+        ]
+      },
+      "matched_terms": [
+        "kid",
+        "christmas"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
