@@ -836,7 +836,17 @@
       "seo_title": "Orlando Christmas With Kids: Free & Paid, Family of 4 Cost",
       "card": "holidays-orlando",
       "party": "2 adults + 2 kids, ages 4 and 8",
-      "answer_note": "estimate; most are starting prices, and tax or parking can add more. Mickey's party is the top figure.",
+      "answer_note": [
+        {
+          "text": "estimate; most are starting prices, and tax or parking can add more. Mickey's party is the top figure.",
+          "until": "2026-12-02"
+        },
+        {
+          "text": "estimate; most are starting prices, and tax or parking can add more. Mickey's party is sold out, so it is not in this range.",
+          "from": "2026-12-03",
+          "until": "2027-01-31"
+        }
+      ],
       "check_note": "SeaWorld and LEGOLAND prices come from our last price reads; Gatorland and Crayola from Nov 20, dated on each card.",
       "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card.",
       "hero_slug": "lake-eola-fountain-night-2016",
@@ -935,7 +945,8 @@
           "ids": [
             "mickeys-party"
           ],
-          "why": "The costliest outing we could price, with a midnight finish, so weigh it against your kids' bedtime."
+          "why": "The costliest outing we could price, with a midnight finish, so weigh it against your kids' bedtime.",
+          "until": "2026-12-02"
         }
       ],
       "christmas_days": {
@@ -1372,11 +1383,15 @@
           "cost_note": "Prices vary by night and entry time. Entry closes 5 minutes after your time slot.",
           "cost_priced": "Adults from $35, children 4 to 12 from $33; packages with food and photos from $266 for a family of 4.",
           "watch": "No closing time or stroller rule on the page.",
-          "observed_on": "2026-11-04",
+          "observed_on": "2026-12-03",
           "sources": [
             {
-              "label": "Dazzling Nights",
+              "label": "Dazzling Nights (read Dec 3)",
               "url": "https://www.dazzlingorlando.com/"
+            },
+            {
+              "label": "Dazzling Nights tickets (read Dec 3)",
+              "url": "https://www.dazzlingorlando.com/tickets"
             }
           ]
         },
@@ -1592,15 +1607,40 @@
           ],
           "extra": "Tax; dessert parties, dining and PhotoPass.",
           "extra_stale": "Tax; dessert parties, dining and PhotoPass.",
-          "cost_note": "A separate party ticket; no regular park ticket needed. Disney's page doesn't list a price for under 3.",
-          "watch": "The priciest of the outings we could price. Hotels, parking and park days are not counted.",
-          "observed_on": "2026-11-04",
+          "cost_note": [
+            {
+              "text": "A separate party ticket; no regular park ticket needed. Disney's page doesn't list a price for under 3.",
+              "until": "2026-12-02"
+            },
+            {
+              "text": "Disney's page says all 2026 event dates have sold out and no longer shows prices (read Dec 3). It is a separate party ticket; no regular park ticket needed.",
+              "from": "2026-12-03",
+              "until": "2026-12-22"
+            }
+          ],
+          "watch": [
+            {
+              "text": "The priciest of the outings we could price. Hotels, parking and park days are not counted.",
+              "until": "2026-12-02"
+            },
+            {
+              "text": "Sold out on Disney's own page; we did not check other sellers. Hotels, parking and park days are not counted.",
+              "from": "2026-12-03",
+              "until": "2026-12-22"
+            }
+          ],
+          "observed_on": "2026-12-03",
           "sources": [
             {
-              "label": "Walt Disney World",
+              "label": "Walt Disney World party page (read Dec 3)",
               "url": "https://disneyworld.disney.go.com/events-tours/magic-kingdom/mickeys-very-merry-christmas-party/"
             }
-          ]
+          ],
+          "price_observed_on": "2026-11-04",
+          "sold_out": {
+            "from": "2026-12-03",
+            "note": "all 2026 nights, per Disney's page, read Dec 3"
+          }
         },
         {
           "id": "universal-holidays",

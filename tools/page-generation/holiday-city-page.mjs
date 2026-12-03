@@ -43,6 +43,7 @@ export function validateHolidayCity(city) {
     for (const key of ["dates", "cost_note", "extra", "watch", "table_when", "answer_when"]) if (Array.isArray(ev[key]) && (!ev[key].length || (ev[key].every((x) => typeof x !== "string") && ev[key].reduce((m, x) => (x.until > m ? x.until : m), "") < ev.end_on && ["dates", "cost_note", "extra", "table_when"].includes(key)))) errors.push(`${ev.id}: ${key} parts end before end_on`);
     if (ev.extra_observed_on && !ISO.test(ev.extra_observed_on)) errors.push(`${ev.id}: bad extra_observed_on`);
     if (ev.price_until && !ISO.test(ev.price_until)) errors.push(`${ev.id}: bad price_until`);
+    if (ev.sold_out && (!ISO.test(ev.sold_out.from ?? "") || !ev.sold_out.note || /\$\d/.test(ev.sold_out.note) || ev.sold_out.from > ev.observed_on)) errors.push(`${ev.id}: sold_out needs an ISO from no later than observed_on and a note without $`);
     for (const k of ev.kids ?? []) if (/\$\d/.test(typeof k === "string" ? k : k.stale ?? "") ) errors.push(`${ev.id}: kid line holds a price without a stale form`);
   }
   for (const ev of city.events.filter((x) => x.event_markup)) {
@@ -88,9 +89,11 @@ export function eventJsonLd(ev, pageUrl) {
   };
 }
 const jsonLdScript = (obj) => `<script type="application/ld+json">${JSON.stringify(obj).replaceAll("<", "\\u003c")}</script>`;
-const paidCard = (ev, today) => priced(ev) && fresh(ev, today);
+// sold_out: { from, note }: from that day the card shows "Sold out" instead of a price, leaves the price range and sorts last.
+const soldOut = (ev, today) => Boolean(ev.sold_out && today >= ev.sold_out.from);
+const paidCard = (ev, today) => priced(ev) && fresh(ev, today) && !soldOut(ev, today);
 export const openEvents = (city, today = easternDate()) => {
-  const rank = (ev) => (ev.free ? 0 : ev.free_with ? 1 : ev.rank_after_free ? 2.5 : ev.cost_label ? 2 : paidCard(ev, today) ? 3 : 4);
+  const rank = (ev) => (soldOut(ev, today) ? 5 : ev.free ? 0 : ev.free_with ? 1 : ev.rank_after_free ? 2.5 : ev.cost_label ? 2 : paidCard(ev, today) ? 3 : 4);
   return city.events.filter((ev) => today <= ev.end_on).sort((a, b) => rank(a) - rank(b) || (rank(a) === 3 ? a.cost_low - b.cost_low : 0) || a.start_on.localeCompare(b.start_on));
 };
 
@@ -99,6 +102,7 @@ const nb = (v) => e(v).replaceAll(" ", "&nbsp;");
 const range = (ev) => (ev.cost_low === ev.cost_high ? `${ev.cost_from ? "From " : ""}≈ $${ev.cost_low}` : `≈ $${ev.cost_low} to $${ev.cost_high}`);
 function costCell(ev, today) {
   // free_note: a short caveat that must travel with "Free" (for example sold out ahead).
+  if (soldOut(ev, today)) return `Sold out<small>${e(ev.sold_out.note)}</small>`;
   if (ev.free) return `Free${ev.free_note ? `<small>${e(ev.free_note)}</small>` : ""}`;
   if (ev.free_with) return `${e(ev.free_with)}${paidCard(ev, today) ? `<small>rentals ${range(ev)}</small>` : ""}`;
   if (ev.cost_label) return e(ev.cost_label);
@@ -106,6 +110,7 @@ function costCell(ev, today) {
 }
 function figure(ev, today) {
   const checked = ev.cost_read ?? `price checked ${short(priceReadOn(ev))}`;
+  if (soldOut(ev, today)) return `<p class="holiday-figure holiday-figure-text">Sold out<small>${e(ev.sold_out.note)}</small></p>`;
   if (ev.free) return `<p class="holiday-figure">Free<small>${ev.free_note ? `${e(ev.free_note)}; ` : ""}checked ${short(ev.observed_on)}</small></p>`;
   if (ev.free_with) return `<p class="holiday-figure holiday-figure-text">${e(ev.free_with)}<small>${paidCard(ev, today) ? `4 rentals ${range(ev)}, estimate, ${checked}` : "check live for rental prices"}</small></p>`;
   if (ev.cost_label) return `<p class="holiday-figure holiday-figure-text">${e(ev.cost_label)}<small>checked ${short(ev.observed_on)}</small></p>`;
@@ -124,6 +129,7 @@ const kidLine = (k, today) => {
 function glanceCost(ev, today) {
   // Caveats that must travel with the figure (free_note, table_cost_note) come along, as in costCell.
   const note = (v) => (v ? ` (${e(v)})` : "");
+  if (soldOut(ev, today)) return `<strong>Sold out</strong>${note(ev.sold_out.note)}`;
   if (ev.free) return `<strong>Free</strong>${note(ev.free_note)}`;
   if (ev.free_with) return `<strong>${e(ev.free_with)}</strong>`;
   if (ev.cost_label) return `<strong>${e(ev.cost_label)}</strong>`;
@@ -264,7 +270,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const paid = events.filter((ev) => !ev.free && !ev.free_with && paidCard(ev, today));
   const low = paid.length ? Math.min(...paid.map((ev) => ev.cost_low)) : null;
   const high = paid.length ? Math.max(...paid.map((ev) => ev.cost_high)) : null;
-  const unpriced = events.filter((ev) => !ev.free && !ev.free_with && !ev.cost_label && !paidCard(ev, today));
+  const unpriced = events.filter((ev) => !ev.free && !ev.free_with && !ev.cost_label && !soldOut(ev, today) && !paidCard(ev, today));
   const count = events.length === 1 ? "1 Outing" : `${events.length}&nbsp;Outings`;
   const place = nb(city.place);
   const anyCost = paid.length > 0;
@@ -303,7 +309,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
         </div>
       </section>
 ${events.length ? `      <section id="holiday-answer" class="container answer-box" aria-label="The short answer">
-        ${paid.length ? `<p class="holiday-answer-figure"><span>Paid outings: tickets for 4, per outing</span><strong>≈ $${low}${high > low ? ` to $${high}` : ""}</strong><small>${e(answerNote(city.answer_note, paid.length))}</small></p>` : city.answer_free_figure && free.length ? `<p class="holiday-answer-figure"><span>${e(city.answer_free_figure.label)}</span><strong>${free.length} of ${events.length} free</strong><small>${e(city.answer_free_figure.note)}</small></p>` : ""}
+        ${paid.length ? `<p class="holiday-answer-figure"><span>Paid outings: tickets for 4, per outing</span><strong>≈ $${low}${high > low ? ` to $${high}` : ""}</strong><small>${e(answerNote(dated(city.answer_note, today), paid.length))}</small></p>` : city.answer_free_figure && free.length ? `<p class="holiday-answer-figure"><span>${e(city.answer_free_figure.label)}</span><strong>${free.length} of ${events.length} free</strong><small>${e(city.answer_free_figure.note)}</small></p>` : ""}
         <ul>
           ${(city.highlights ?? []).filter((h) => byId(h.id) && today <= h.until).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${h.note ? `, ${e(h.note)}` : ""}</li>`).join("")}
           ${free.length || freeEntry.length ? `<li><strong>Free:</strong> ${freeSummary}</li>` : ""}

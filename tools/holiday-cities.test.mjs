@@ -75,15 +75,17 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-11-23"), /festival-of-trees/);
   assert.match(html, /where-to-stay\/orlando-family-hotels\.html/);
   // Magic Show price re-read Nov 29 stays fresh to Dec 29.
-  // On Dec 21 every other read has gone stale: the only dollars left are on the Magic Show card and
-  // Wekiva Island's last listed day (read Nov 26; its card leaves after Dec 21).
+  // On Dec 21 the only dollars left are on the Magic Show card, Wekiva Island's last listed day (read Nov 26;
+  // its card leaves after Dec 21) and Dazzling Nights (re-read Dec 3, fresh to Jan 2: $35/$33 each, $136 for 4, $266 4-pack).
   const dec21 = holidayCityPage("orlando", data, "2026-12-21").match(/<main[\s\S]*<\/main>/)[0];
-  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$10,", "$15", "$15,", "$200", "$360", "$49.99", "$5", "$89.99"]);
+  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$10,", "$136", "$15", "$15,", "$200", "$266", "$33", "$35", "$35,", "$360", "$49.99", "$5", "$89.99"]);
   // Wekiva Island: the admission fee has no stated unit, so it stays in Ticket details and the figure says Check live.
   const wek = holidayCityPage("orlando", data, "2026-11-26");
   assert.match(wek, /\$5 admission fee but doesn&#39;t say if it is per person or per car/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-12-22"), /wekiva/);
-  assert.doesNotMatch(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
+  // Dec 30: only Dazzling Nights (read Dec 3) still shows dollars; Jan 3 none.
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$136", "$266", "$33", "$35", "$35,"]);
+  assert.doesNotMatch(holidayCityPage("orlando", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-11-10"), /id="[^"]*san-diego/);
 });
 
@@ -760,4 +762,23 @@ test("San Antonio Rock movies list steps down as each listed date passes", () =>
   assert.ok(d24.includes("include Frozen Dec 26") && !d24.includes("Rudolph"));
   assert.ok(card("2026-12-26").includes("Frozen Dec 26"));
   assert.ok(!card("2026-12-27").includes("Free movies include"));
+});
+
+test("Orlando Mickey's party: sold out from Dec 3 (Disney page read Dec 3), no price, sorts last, out of the range", () => {
+  const party = (d) => holidayCityPage("orlando", undefined, d).match(/id="mickeys-party"[\s\S]*?<\/article>/)[0];
+  const dec2 = party("2026-12-02");
+  assert.match(dec2, /≈ \$736 to \$896/);
+  assert.doesNotMatch(dec2, /Sold out/);
+  for (const d of ["2026-12-03", "2026-12-04", "2026-12-22"]) {
+    const card = party(d);
+    assert.match(card, /Sold out<small>all 2026 nights, per Disney&#39;s page, read Dec 3/, d);
+    assert.doesNotMatch(card, /\$\d/, d);
+  }
+  const page = holidayCityPage("orlando", undefined, "2026-12-03");
+  assert.doesNotMatch(page, /\$896/);
+  assert.doesNotMatch(page, /Disney&#39;s big night/);
+  const ids = [...page.matchAll(/<article id="([^"]+)"/g)].map((m) => m[1]);
+  assert.equal(ids.at(-1), "mickeys-party");
+  assert.match(holidayCityPage("orlando", undefined, "2026-12-04"), /id="dazzling-nights"[\s\S]*?From ≈ \$136/);
+  assert.match(holidayCityPage("orlando", undefined, "2027-01-02"), /id="dazzling-nights"[\s\S]*?From ≈ \$136/);
 });
