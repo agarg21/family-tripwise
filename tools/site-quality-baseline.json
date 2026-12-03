@@ -1,6 +1,6 @@
 {
   "note": "Known page-quality gaps (tools/site-quality.mjs). Tests fail on any check a page passed before and on a new page not listed here. node tools/site-quality.mjs --write-baseline adds new pages and drops closed gaps; it refuses while an existing page has a regression.",
-  "recorded_on": "2026-11-30",
+  "recorded_on": "2026-12-02",
   "pages": {
     "index.html": [],
     "about.html": [],
@@ -19,18 +19,8 @@
     "deals/legoland-passes.html": [],
     "deals/busch-gardens-passes.html": [],
     "deals/club-med-all-inclusive-kids-under-4.html": [],
-    "deals/seaworld-orlando-2027-fun-card.html": [],
-    "deals/seaworld-san-antonio-2027-season-pass.html": [],
-    "deals/sesame-place-san-diego-2027-silver-pass.html": [
-      "hero"
-    ],
-    "deals/atlantis-bahamas-cyber-sale-2026.html": [],
     "deals/legoland-new-york-2027-season-pass.html": [],
     "deals/deer-valley-kids-ski-free-week.html": [],
-    "deals/beaches-black-friday-unlocked-2026.html": [],
-    "deals/six-flags-great-adventure-2027-silver-pass.html": [],
-    "deals/six-flags-fiesta-texas-2027-silver-pass.html": [],
-    "deals/six-flags-great-america-2027-silver-pass.html": [],
     "holidays/theme-park-christmas-events-with-kids.html": [],
     "holidays/san-diego-christmas-with-kids.html": [],
     "holidays/orlando-christmas-with-kids.html": [],
