@@ -10,7 +10,10 @@ Owner session, 2026-12-02, under D66 (docs/plan/authority-2026-12.md). It builds
   - NYC: the direction held in both reads. Nov 21: all 6 matched hotels cost more, typical +98%. Dec 2: all 4 matched hotels cost more, typical +128%, range +55% to +168%. On Dec 2, only 4 of the 12 hotels we track still showed a price for both Christmas nights.
   - Lead with NYC. Las Vegas moves to wave 2 unless a wider hotel set gives 8 or more matches.
 - **Mommy Poppins is a weak first-wave fit.** Its December guide (Drew Kristofik, Nov 29) links only to its own pages. Its "What's open on Christmas?" sidebar points to its own articles. Keep it for a January tip, not a link ask.
-- **The study URL loses its finding on Dec 18.** The code removes a weekend set 7 days before its first night (`weekendLive`). After that, an editor's citation would point at a page that no longer shows the number. A frozen, dated "2026 edition" section is a blocker before pitching.
+- **The study URL loses its Christmas finding on Dec 18.** The price protocol (D39, docs/plan/hotel-price-samples.md "Never") bars showing a price within 7 days of arrival. So the Christmas comparison leaves on Dec 18 and the New Year comparison on Dec 25, and after Dec 25 the page has no figures. A frozen "2026 edition" would break that rule.
+  - Within the rule: pitch by Dec 10 so writers use the number while it is live. From Dec 18 the page still leads with New Year's.
+  - Next: add Presidents' Day weekend (Feb 12–14, 2027) so the URL always carries a live finding.
+  - Keeping an archived Christmas 2026 result after the holiday needs an owner decision (asked Dec 3).
 
 ## Pages: where clicks are near, and where authority is the gap
 
@@ -31,14 +34,11 @@ Owner session, 2026-12-02, under D66 (docs/plan/authority-2026-12.md). It builds
 ## Ranked 30-day plan
 
 1. **Dec 3–6: unblock the price pitch.**
-   - Done Dec 2: NYC and Las Vegas re-priced (receipts `docs/research/dataforseo-g18-{nyc,lv}-*-2026-12-02.json`). Still to do: point the study and the hotel pages at the Dec 2 receipts.
-   - Add a frozen "2026 edition" section that keeps the dated rows after Dec 18.
-   - Add a city-level CSV download, one chart and a visible "prices checked <date>" line (the audit flagged that the date is missing).
-   - Release through normal QA and reviews.
-2. **Dec 3–8: build the Weekend Wild offer.**
-   - From official hotel pages, check room setups (sleeps, bedrooms, kitchen, connecting rooms, cribs) for the 8 hotels in Weekend Wild's San Diego list: Manchester Grand Hyatt, Residence Inn Downtown/Bayfront, Hotel La Jolla, The Dana on Mission Bay, Hyatt Regency Mission Bay, Best Western Poway, Omni San Diego, Residence Inn Downtown.
-   - Add the ones that pass the data bar to our San Diego rooms page, so the offer also deepens our own evidence.
-   - The owner confirms the Chicago link in GSC first.
+   - Done Dec 2: NYC and Las Vegas re-priced (receipts `docs/research/dataforseo-g18-{nyc,lv}-*-2026-12-02.json`).
+   - Done Dec 3 (branch r3-study, in review): the study uses the Dec 2 prices, has a date-first "Prices seen" line, a shorter top and a CSV of every compared hotel.
+   - Still to do: the operator's G18 refresh moves the NYC and Las Vegas hotel pages to the Dec 2 receipts.
+   - No frozen edition (see the 7-day rule above). One chart stays optional.
+2. **Weekend Wild offer: research after they reply.** The draft offers to check the 8 hotels, so the table isn't needed before sending. Once they say yes, check room setups (sleeps, bedrooms, kitchen, connecting rooms, cribs) on official pages for: Manchester Grand Hyatt, Residence Inn Downtown/Bayfront, Hotel La Jolla, The Dana on Mission Bay, Hyatt Regency Mission Bay, Best Western Poway, Omni San Diego, Residence Inn Downtown. Add the ones that pass the data bar to our San Diego rooms page. The owner confirms the Chicago link in GSC before using the thanks line.
 3. **Dec 8–10: send wave 1, five pitches, each owner-approved.** Prospects are listed below. Log each one in the tracker.
 4. **Dec 3–24: keep the Christmas pages current** (operator G16). Re-read Dec 24–25 hours and prices weekly. Run at most one title test (NYC Christmas) if the query family qualifies.
 5. **Dec 3–31: refresh the core hotel pages** (operator G13). NYC, SD, Chicago and LV hotel pages, oldest facts first.
@@ -51,7 +51,7 @@ Owner session, 2026-12-02, under D66 (docs/plan/authority-2026-12.md). It builds
 | # | Prospect and exact spot | What we give them | Our URL | Before sending |
 |---|---|---|---|---|
 | 1 | **Weekend Wild**, San Diego guide, "Family-Friendly Hotels in San Diego". 8 hotels with a family score; no room types or sleeps-5 info (only 2 have a kitchenette tag). | Room setups for their 8 hotels: sleeps, bedrooms, kitchen, connecting rooms, cribs. Official sources and dates, one small table. We keep it current. | where-to-stay/san-diego-family-hotel-rooms.html | Plan step 2 done. Chicago link confirmed or the thanks line removed. Decline any paid placement (they sell sponsorships). |
-| 2 | **El Diario NY**, follow-up to its Nov 9 story on record NYC hotel rates. | Same-hotel family-of-4 rows for Christmas weekend vs a January weekend, the matched count, one chart, a CSV and a 3-line method. Spanish summary on request. | holidays/holiday-hotel-prices-family-of-4.html (2026 edition section) | Plan step 1 done. Numbers in the draft replaced with the refreshed ones. |
+| 2 | **El Diario NY**, follow-up to its Nov 9 story on record NYC hotel rates. | Same-hotel family-of-4 rows for Christmas weekend vs a January weekend, the matched count, one chart, a CSV and a 3-line method. Spanish summary on request. | holidays/holiday-hotel-prices-family-of-4.html | r3-study live; send by Dec 10 (Christmas rows leave Dec 18). |
 | 3 | **Orlando Parenting Magazine**, "What's open in Orlando on Christmas Day". | 2026-confirmed Dec 24–25 open/closed list with official sources and family prices, from our Orlando Christmas page (released Dec 1). | holidays/orlando-christmas-with-kids.html | I couldn't load their page on Dec 2; check that it is still live and for which year. Re-read our Orlando facts that week. |
 | 4 | **Little Brits Abroad**, "San Diego with kids", where-to-stay section. The author covers Hotel del Coronado from its website ("only visited, not stayed"). | Our dated Hotel del Beach Village room facts (sleeps, kitchen, connecting) and 2–3 beachfront alternatives with kitchens, for families choosing between a rental and a hotel. | where-to-stay/san-diego-family-hotel-rooms.html | Low link odds: the post links no outside guides. Send as a helpful source note, not a link ask. |
 | 5 | **San Diego Family Magazine**, December holiday events roundup (Codex found this; I couldn't load it on Dec 2). Replaces the Las Vegas Review-Journal: the Dec 2 refresh still matched only 4 Las Vegas hotels. | A small chart of family-of-4 ticket estimates for events already in their roundup, with free options and parking or fee exclusions. | holidays/san-diego-christmas-with-kids.html | Check that the roundup is live. Re-read SD event prices that week (zoo and Safari Park were re-read Dec 1). |
@@ -108,4 +108,4 @@ Subject: NYC hotels for a family of 4: Christmas weekend vs January
 > Apoorva Garg
 > Family Tripwise
 
-The figures are the Dec 2 read. Send only after the study page shows these numbers in its frozen 2026 edition (plan step 1), and re-check them if more than a week has passed.
+The figures are the Dec 2 read. Send only after the study page shows them (r3-study live), by Dec 10, while the Christmas comparison is still on the page (it leaves Dec 18). Re-check the figures if more than a week has passed.

@@ -94,9 +94,10 @@ export function holidayHotelStudyPage(today = studyToday()) {
         <p class="holiday-answer-figure"><span>Biggest ${e(leadName)} jump (places with ${MIN_HOTELS}+ hotels)</span><strong>${e(top.name)}: ${pct(top[lead].medianChange)}</strong><small>Typical of ${top[lead].hotels} hotels. ${top[lead].example ? `Example: ${e(top[lead].example.title)}, ${usd(top[lead].example.normal)} (${STUDY_SETS.weekend.short}) → ${usd(top[lead].example.holiday)} (${e(STUDY_SETS[lead].short)}) for 2 nights.` : `Hotels ranged from ${pct(top[lead].low)} to ${pct(top[lead].high)}.`} An estimate, not a quote; taxes and fees may be extra.</small></p>
         <ul>
           ${pricier.length ? `<li><strong>Pricier:</strong> ${list(pricier)}</li>` : ""}
-          ${flat.length ? `<li><strong>About the same (within 10%):</strong> ${list(flat)}</li>` : ""}
+          ${flat.length ? `<li><strong>About the same (less than 10% apart):</strong> ${list(flat)}</li>` : ""}
           ${cheaper.length ? `<li><strong>Cheaper:</strong> ${list(cheaper)}</li>` : ""}
           <li><strong>Overall:</strong> ${upCount} of ${pairsTotal} hotels cost more on ${e(leadName)} than on a normal January weekend</li>
+          <li><strong>Sample:</strong> the hotels each city's family-hotel page compares (not a random sample), priced through Google Hotels; <a href="#how-we-check">how we check</a></li>
           <li><strong>Prices seen</strong> ${e(seenText)}. They change fast; check live.</li>
         </ul>
       </section>` : "";
@@ -135,8 +136,8 @@ ${cities.map(cityCard).filter(Boolean).join("\n")}
         <h2 id="study-next-title">Planning a holiday trip?</h2>
         <p>Holiday outings and their family-of-4 costs: <a href="../holidays/theme-park-christmas-events-with-kids.html">theme park Christmas events</a> · <a href="../holidays/new-york-city-christmas-with-kids.html">Christmas in New York City</a> · <a href="../holidays/chicago-christmas-with-kids.html">Christmas in Chicago</a> · <a href="../deals/index.html">family travel deals</a>.</p>
       </section>
-      <section class="container trust-panel" aria-label="How we check">
-        <p><strong>How we check:</strong> each night is a separate 1-night Google Hotels search for 2 adults and kids 5 and 8, collected through DataForSEO on ${e(seenText)}, in US dollars. A 2-night figure adds the Friday and Saturday prices; it is an estimate, not a quote. Google does not show the room type or which taxes and fees are included. We compare a hotel only when both nights of both weekends had a price; "no price" never means sold out. We have not stayed at these hotels. Each weekend leaves this page 7 days before it starts. Receipts: docs/research/dataforseo-g18-*.json in github.com/agarg21/family-tripwise.</p>
+      <section class="container trust-panel" id="how-we-check" aria-label="How we check">
+        <p><strong>How we check:</strong> each night is a separate 1-night Google Hotels search for 2 adults and kids 5 and 8, collected through DataForSEO on ${e(seenText)}, in US dollars. A 2-night figure adds the Friday and Saturday prices; it is an estimate, not a quote. Google does not show the room type or which taxes and fees are included. We compare a hotel only when both nights of both weekends had a price; "no price" never means sold out. We have not stayed at these hotels. Each weekend leaves this page 7 days before it starts. New York City and Las Vegas were re-priced on Dec 2 for this page; other places keep their latest weekly read. <a href="https://github.com/agarg21/family-tripwise/tree/main/docs/research">Receipts</a>: the dataforseo-g18 files.</p>
       </section>
     </main>`;
   const description = live ? `The same hotels priced for a family of 4 on a January weekend and on ${hasXmas ? "Christmas and New Year weekends" : "New Year's weekend"} in ${cities.length} places: which cost more, which cost less. Dated Google Hotels prices.` : "Holiday weekend hotel prices for a family of 4, by city, from dated Google Hotels prices.";
