@@ -69,8 +69,9 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   assert.equal(o["festival-of-trees"].cost_low, 2 * 23 + 2 * 15);
   const html = holidayCityPage("orlando", data, "2026-11-04");
   assert.match(html, /≈ \$76 to \$896/);
-  // Festival of Trees (Nov 14-22) leaves after its end; the range falls back to Gatorland.
-  assert.match(holidayCityPage("orlando", data, "2026-11-23"), /≈ \$120 to \$896/);
+  // Festival of Trees (Nov 14-22) leaves after its end; the range falls back to Southern Hill Farms ($27.94 x 4, read Dec 3).
+  assert.equal(o["southern-hill-christmas-festival"].cost_low, Math.round(4 * 27.94));
+  assert.match(holidayCityPage("orlando", data, "2026-11-23"), /≈ \$112 to \$896/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-11-23"), /festival-of-trees/);
   assert.match(html, /where-to-stay\/orlando-family-hotels\.html/);
   // Magic Show price re-read Nov 29 stays fresh to Dec 29.

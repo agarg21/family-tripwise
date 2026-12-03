@@ -1218,6 +1218,47 @@
           ]
         },
         {
+          "id": "southern-hill-christmas-festival",
+          "name": "Christmas Festival at Southern Hill Farms",
+          "place": "Southern Hill Farms, 16651 Schofield Road, Clermont (west of Orlando)",
+          "dates": "Sat and Sun Dec 5, 6, 12, 13, 19 and 20, 2026, 1 to 8 p.m.",
+          "start_on": "2026-12-05",
+          "end_on": "2026-12-20",
+          "table_when": "Weekends, Dec 5 to 20, 1 to 8 p.m.",
+          "answer_when": "Dec 5 to 20 (weekends)",
+          "cost_low": 112,
+          "cost_high": 112,
+          "cost_basis": "$27.94 a ticket × 4; the farm lists one ticket for every age, with no child price",
+          "cost_read": "price checked Dec 3",
+          "cost_note": "Tickets are required online in advance, and the farm gives no refunds. The order form asks for the names of children 2 and under but does not say they are free.",
+          "kids": [
+            "Fun Zone rides all day: farm train, carousel, jump pillows, giant slide and bounce houses (some have height or weight limits)",
+            "Santa 1:30 to 5:30 p.m., snow showers, petting zoo and playground",
+            {
+              "text": "Holiday movie nightly at 6:30 p.m. (Dec 5: How the Grinch Stole Christmas)",
+              "until": "2026-12-20"
+            }
+          ],
+          "extra_label": "Costs extra",
+          "extra": "Food trucks, treats, drinks and u-pick flowers. Cashless: cards and phone wallets only. Parking is on grass; we saw no parking price.",
+          "watch": "A working farm with no paved lot: you park and walk on grass. No pets. The page shows no light show and no stroller rules; weather can change or cancel a day.",
+          "observed_on": "2026-12-03",
+          "sources": [
+            {
+              "label": "Southern Hill Farms Christmas Festival (read Dec 3)",
+              "url": "https://southernhillfarms.com/event/christmas-festival-at-southern-hill-farms/"
+            },
+            {
+              "label": "Southern Hill Farms tickets (read Dec 3)",
+              "url": "https://southernhillfarms.ticketspice.com/christmas-festival-2026"
+            },
+            {
+              "label": "Southern Hill Farms events calendar (read Dec 3)",
+              "url": "https://southernhillfarms.com/events/"
+            }
+          ]
+        },
+        {
           "id": "gatorland-ho-down",
           "name": "Holiday Ho, Ho, Ho-Down",
           "place": "Gatorland, south Orlando",
@@ -1904,6 +1945,12 @@
         }
       ],
       "news": [
+        {
+          "until": "2026-12-10",
+          "name": "Southern Hill Farms",
+          "text": "(Clermont, west of Orlando) holds its third Christmas Festival on weekends Dec 5 to 20, with Santa, snow showers and farm rides; $27.94 a ticket.",
+          "href": "#southern-hill-christmas-festival"
+        },
         {
           "until": "2026-12-03",
           "name": "Holiday on the Drive",
