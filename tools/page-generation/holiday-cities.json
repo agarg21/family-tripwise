@@ -3598,7 +3598,9 @@
               "url": "https://nationalzoo.si.edu/news/zoolights-returns-nov-20-smithsonians-national-zoo-and-conservation-biology-institute"
             }
           ],
-          "observed_on": "2026-12-03"
+          "observed_on": "2026-11-04",
+          "price_observed_on": "2026-12-03",
+          "extra_observed_on": "2026-12-03"
         },
         {
           "id": "meadowlark",
@@ -3644,7 +3646,9 @@
               "url": "https://www.novaparks.com/events/winter-walk-of-lights/promotions"
             }
           ],
-          "observed_on": "2026-12-03"
+          "observed_on": "2026-11-04",
+          "price_observed_on": "2026-12-03",
+          "extra_observed_on": "2026-12-03"
         },
         {
           "id": "enchant",
@@ -3720,14 +3724,14 @@
           "extra": "Parking is free, first come. Mansion tour add-on $5; s'mores kit $16 for 4.",
           "extra_stale": "Parking is free, first come. Mansion tour and s'mores kits cost extra.",
           "cost_note": "Separate from daytime estate tickets: the estate closes between the two.",
-          "watch": "The page gives no stroller rule. No seats on the east lawn for the fireworks: bring a blanket or lawn chair. Fireworks are loud and late for small kids.",
+          "watch": "Read Dec 3: the page gives no stroller rule, and there are no seats on the east lawn for the fireworks, so bring a blanket or lawn chair. Fireworks are loud and late for small kids.",
           "sources": [
             {
               "label": "Mount Vernon event page",
               "url": "https://www.mountvernon.org/plan-your-visit/calendar/events/christmas-illuminations-at-mount-vernon"
             }
           ],
-          "observed_on": "2026-12-03",
+          "observed_on": "2026-11-04",
           "event_markup": {
             "locality": "Mount Vernon",
             "region": "VA",
@@ -3735,7 +3739,9 @@
               "name": "George Washington's Mount Vernon",
               "url": "https://www.mountvernon.org/plan-your-visit/calendar/events/christmas-illuminations-at-mount-vernon"
             }
-          }
+          },
+          "price_observed_on": "2026-12-03",
+          "extra_observed_on": "2026-12-03"
         },
         {
           "id": "gaylord-ice",

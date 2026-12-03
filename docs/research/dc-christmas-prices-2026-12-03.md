@@ -9,3 +9,5 @@
 | mountvernon.org christmas-illuminations-at-mount-vernon | Dec 19-20, 2026, 5:30-8:30; fireworks about 8; $58 ages 12+, $36 ages 6-11, 5 and under free (members $46.40/$28.80); mansion tour $5; s'mores $8 for 2, $16 for 4; free parking first come; blanket or lawn chair for east lawn, no seating; straw-bale maze, Aladdin the Camel | Prices unchanged; stroller/wagon rule no longer on page (removed from card) |
 
 Trend flag t-1a8d4921df (Bungalower, Frontyard Holiday Festival, Orlando): already on the Orlando Christmas page (official page re-read 11-27); outlet fetch not granted (no retry); flag dropped. Official page next readable from Dec 4.
+
+Scope (integrity review c1): ZooLights, Meadowlark and Mount Vernon cards keep their Nov 3/4 detail reads (lanterns, capacity note, trail, food, maze lights, carols, Potomac fireworks, estate closing); only prices and "Costs extra" lines (price_observed_on / extra_observed_on Dec 3) and the Mount Vernon stroller/blanket line (labelled "Read Dec 3") are renewed. Bull Run's card lines were all re-seen Dec 3.

@@ -56,7 +56,7 @@ test("markup drops when an event ends or its read passes 30 days", () => {
   assert.equal(markupEvents(boston, "2026-11-27").length, 2);
   assert.equal(markupEvents(boston, "2026-11-28").length, 0);
   assert.equal(markupEvents(data.cities.chicago, "2026-11-27").length, 0);
-  // Lottery-only National Christmas Tree lighting stays unmarked; Mount Vernon re-read Dec 3 keeps its markup to its Dec 20 end.
+  // Lottery-only National Christmas Tree lighting stays unmarked; markup follows the price read: Mount Vernon (dates and prices re-read Dec 3) keeps it to its Dec 20 end.
   assert.ok(!data.cities["washington-dc"].events.find((ev) => ev.id === "national-tree").event_markup);
   assert.deepEqual(markupEvents(data.cities["washington-dc"], "2026-12-04").map((ev) => ev.id).sort(), ["mount-vernon", "wharf-boat-parade"]);
   // Macy's parade markup removed Nov 25: the Saturday date is reported by NBC New York and AP, not yet read on an official page.
