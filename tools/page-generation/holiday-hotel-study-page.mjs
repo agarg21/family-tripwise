@@ -11,6 +11,7 @@ import { holidayHotelStudy, studyToday, STUDY_SETS } from "./holiday-hotel-study
 
 export const holidayHotelStudyPath = "holidays/holiday-hotel-prices-family-of-4.html";
 export const holidayHotelStudyUrl = `https://familytripwise.com/${holidayHotelStudyPath}`;
+export const STUDY_CSV = "downloads/holiday-hotel-prices-family-of-4.csv";
 const imageLock = JSON.parse(readFileSync(new URL("../images/commons-images.lock.json", import.meta.url), "utf8"));
 const HERO = { slug: "san-diego-hotel-del-coronado-2019", alt: "The Hotel del Coronado's white walls and red roofs seen from the beach in San Diego", place: "Hotel del Coronado, San Diego, one of the hotels compared here, 2019 (an older photo)", placeOnly: "Hotel del Coronado, San Diego, 2019 (an older photo)" };
 // A city's typical change is named in the short answer only when at least this many hotels were priced both weekends.
@@ -61,12 +62,15 @@ const cityCard = (city) => {
 export function holidayHotelStudyPage(today = studyToday()) {
   const cities = holidayHotelStudy(today);
   // Each city's prices come from one observation date set; when cities differ, say which date goes with which (integrity P2, 11-14).
+  // Date first ("Dec 2, 2026 for New York City and Las Vegas; …") so the check date reads as a dated check (page audit, 11-30).
   const dated = (dates) => `${dates.map(short).join(" and ")}, ${dates.at(-1).slice(0, 4)}`;
   const groups = new Map();
   for (const c of cities) { const key = [...c.seen].sort().join(); groups.set(key, [...(groups.get(key) || []), c.name]); }
-  const ordered = [...groups.entries()].sort((a, b) => a[1].length - b[1].length);
+  // Newest read first; a big group is "the other places" and goes last.
+  const ordered = [...groups.entries()].sort((a, b) => (a[1].length > 4) - (b[1].length > 4) || b[0].localeCompare(a[0]));
+  const names = (list) => list.length > 1 ? `${list.slice(0, -1).join(", ")} and ${list.at(-1)}` : list[0];
   const seenText = ordered.length === 1 ? dated(ordered[0][0].split(","))
-    : ordered.map(([key, names], i) => `${i === ordered.length - 1 ? "other places" : names.join(", ")} ${dated(key.split(","))}`).join("; ");
+    : ordered.map(([key, list]) => `${dated(key.split(","))} for ${list.length > 4 ? "the other places" : names(list)}`).join("; ");
   const hasXmas = cities.some((c) => c.christmas);
   const hasNy = cities.some((c) => c.newYear);
   const live = hasXmas || hasNy;
@@ -93,7 +97,7 @@ export function holidayHotelStudyPage(today = studyToday()) {
           ${flat.length ? `<li><strong>About the same (within 10%):</strong> ${list(flat)}</li>` : ""}
           ${cheaper.length ? `<li><strong>Cheaper:</strong> ${list(cheaper)}</li>` : ""}
           <li><strong>Overall:</strong> ${upCount} of ${pairsTotal} hotels cost more on ${e(leadName)} than on a normal January weekend</li>
-          <li><strong>Prices seen:</strong> ${e(seenText)}. They change fast; check live.</li>
+          <li><strong>Prices seen</strong> ${e(seenText)}. They change fast; check live.</li>
         </ul>
       </section>` : "";
   const body = `    <main id="main" class="holiday-page">
@@ -101,7 +105,7 @@ export function holidayHotelStudyPage(today = studyToday()) {
         <div class="container">
           <p class="eyebrow">Family hotel prices · ${cities.length} US and Mexico destinations</p>
           <h1>${e(h1)}</h1>
-          <p>${live ? `We priced the same hotels for 2 adults and kids 5 and 8 on a normal weekend (${e(STUDY_SETS.weekend.short)}) and on the holiday weekends. Totals are for 2 nights.` : "Our holiday weekend prices are too close to their dates, or past, so we no longer show them."}</p>
+          <p>${live ? `Same hotels, 2 adults and kids 5 and 8: a January weekend (${e(STUDY_SETS.weekend.short)}) vs the holiday weekends. 2-night totals.` : "Our holiday weekend prices are too close to their dates, or past, so we no longer show them."}</p>
           ${contributorCredit()}
         </div>
       </section>
@@ -119,6 +123,7 @@ ${rows}
           </table>
         </div>
         <ul><li>A holiday weekend was not always pricier in our sample.</li><li>"Only" means too few hotels priced to call a trend.</li></ul>
+        <p class="holiday-note"><a href="../${STUDY_CSV}" download>Download every hotel compared (CSV)</a>: city, hotel, both 2-night totals, change and the date each price was seen.</p>
       </section>
       <section class="container page-section" aria-labelledby="study-cities-title">
         <h2 id="study-cities-title">City by city</h2>
@@ -157,6 +162,18 @@ ${body}
           <figcaption>${e(live ? HERO.place : HERO.placeOnly)}. Photo: ${e(img.artist)} via <a href="${e(img.source_page)}">Wikimedia Commons</a>, <a href="${e(img.license_url)}">${e(img.license)}</a>. Resized.</figcaption>`), holidayHotelStudyPath);
 }
 
+// One row per hotel compared, for writers and planners who want the numbers (R3, OWNER D66). Same live rule as the page:
+// a holiday weekend leaves 7 days before it starts, and only a header row stays once none is live.
+const csvCell = (v) => `"${String(v ?? "").replaceAll('"', '""')}"`;
+export function holidayHotelStudyCsv(today = studyToday()) {
+  const head = ["City", "Hotel", "Holiday weekend", "Normal weekend", "Normal weekend, 2 nights (USD)", "Holiday weekend, 2 nights (USD)", "Change", "Party", "Prices seen", "Basis"];
+  const rows = holidayHotelStudy(today).flatMap((c) => ["christmas", "newYear"].flatMap((set) => (c[set]?.pairs ?? []).map((p) => [
+    c.name, p.title, STUDY_SETS[set].label, STUDY_SETS.weekend.label, Math.round(p.normal), Math.round(p.holiday), pct(p.change).replace("−", "-"),
+    "2 adults, kids 5 and 8", c.seen.join(" and "), "Google Hotels via DataForSEO, two 1-night searches per weekend; estimate, not a quote; taxes and fees may be extra; room type not shown"])));
+  return `${[head, ...rows].map((r) => r.map(csvCell).join(",")).join("\n")}\n`;
+}
+
 export function writeHolidayHotelStudyPage(writeSite, today = studyToday()) {
   writeSite(holidayHotelStudyPath, holidayHotelStudyPage(today));
+  writeSite(STUDY_CSV, holidayHotelStudyCsv(today));
 }
