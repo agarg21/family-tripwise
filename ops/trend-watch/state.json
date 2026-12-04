@@ -1,18 +1,18 @@
 {
   "note": "Written only by .github/workflows/trend-watch.yml (tools/trend-watch.mjs). Per-source status, dedupe keys and recent relevant items (short titles and links only). Do not edit by hand.",
   "sources": {
-    "nyc-secret-nyc": {"url":"https://secretnyc.co/feed/","source_sig":"461d5c95fae22ded","status":"ok","ok_since":"2026-11-03T16:52Z"},
+    "nyc-secret-nyc": {"url":"https://secretnyc.co/feed/","source_sig":"461d5c95fae22ded","status":"error","reason":"fetch failed (TimeoutError)","since":"2026-12-04T18:04Z","ok_since":"2026-11-03T16:52Z","errors":1},
     "nyc-amny-lifestyle": {"url":"https://www.amny.com/lifestyle/feed/","source_sig":"d8ab4c2946dff56b","status":"denied","reason":"HTTP 403","since":"2026-11-28T13:05Z","ok_since":"2026-11-03T16:52Z"},
     "nyc-gothamist": {"url":"https://gothamist.com/feed","source_sig":"c2a76773004ec35d","status":"ok","ok_since":"2026-11-03T16:52Z"},
     "nyc-cbs-new-york": {"url":"https://www.cbsnews.com/newyork/latest/rss/main","source_sig":"d29952f5881fd79d","status":"ok","ok_since":"2026-11-03T16:52Z"},
     "nyc-mommy-poppins": {"url":"https://mommypoppins.com/rss.xml","source_sig":"ab5e9777cc31b436","status":"ok","ok_since":"2026-11-03T16:52Z"},
     "chi-choose-chicago": {"url":"https://www.choosechicago.com/feed/","source_sig":"115001ca25db23d6","status":"ok","ok_since":"2026-11-03T16:52Z"},
     "chi-choose-chicago-events": {"url":"https://www.choosechicago.com/events/feed/","source_sig":"0137b37f261a95ea","status":"ok","ok_since":"2026-11-03T16:52Z"},
-    "chi-secret-chicago": {"url":"https://secretchicago.com/feed/","source_sig":"a1155f7df909f14c","status":"ok","ok_since":"2026-11-03T16:52Z"},
+    "chi-secret-chicago": {"url":"https://secretchicago.com/feed/","source_sig":"a1155f7df909f14c","status":"error","reason":"fetch failed (TimeoutError)","since":"2026-12-04T18:04Z","ok_since":"2026-11-03T16:52Z","errors":1},
     "chi-block-club": {"url":"https://blockclubchicago.org/feed/","source_sig":"fe2644feb4386dc5","status":"ok","ok_since":"2026-11-03T16:52Z"},
     "chi-sun-times": {"url":"https://chicago.suntimes.com/rss/index.xml","source_sig":"34daffb1ba4fc5d8","status":"ok","ok_since":"2026-11-03T16:52Z"},
     "chi-wgn-chicago-news": {"url":"https://wgntv.com/news/chicago-news/feed/","source_sig":"802cae6219b03e70","status":"ok","ok_since":"2026-11-03T16:52Z"},
-    "sd-secret-san-diego": {"url":"https://secretsandiego.com/feed/","source_sig":"9a78a94fa9f367c7","status":"ok","ok_since":"2026-11-03T16:52Z"},
+    "sd-secret-san-diego": {"url":"https://secretsandiego.com/feed/","source_sig":"9a78a94fa9f367c7","status":"error","reason":"fetch failed (TimeoutError)","since":"2026-12-04T18:04Z","ok_since":"2026-11-03T16:52Z","errors":1},
     "sd-kpbs-arts-culture": {"url":"https://www.kpbs.org/news/arts-culture.rss","source_sig":"53658d44c90f710a","status":"ok","ok_since":"2026-11-03T16:52Z"},
     "sd-times-of-san-diego-arts": {"url":"https://timesofsandiego.com/arts/feed/","source_sig":"8e31f49c077713ee","status":"ok","ok_since":"2026-11-03T16:52Z"},
     "sd-fox5-local": {"url":"https://fox5sandiego.com/news/local-news/feed/","source_sig":"159f5fbed0fc29ba","status":"ok","ok_since":"2026-11-03T16:52Z"},
@@ -41,10 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "lcce1e34a1ba9": "2026-12-04T18:00Z",
-    "tebdc26082bdf": "2026-12-04T18:00Z",
-    "laf2d8f5d6672": "2026-12-04T18:00Z",
-    "tbb582c748058": "2026-12-04T18:00Z",
     "le00ed49d9aad": "2026-12-04T19:00Z",
     "te201f538344e": "2026-12-04T19:00Z",
     "l601cbce5eda6": "2026-12-04T19:00Z",
@@ -606,9 +602,18 @@
     "l5172595e56d3": "2026-12-09T17:00Z",
     "t19c99a72d3df": "2026-12-09T17:00Z",
     "l5058ee9f74ce": "2026-12-09T17:00Z",
-    "tf9d6ad16fa03": "2026-12-09T17:00Z"
+    "tf9d6ad16fa03": "2026-12-09T17:00Z",
+    "l92a0570cf1a3": "2026-12-09T18:00Z",
+    "t700f044ff87c": "2026-12-09T18:00Z",
+    "l7fa76bcadaf0": "2026-12-09T18:00Z",
+    "t5f8c994531c2": "2026-12-09T18:00Z",
+    "lfb44d2aadb16": "2026-12-09T18:00Z",
+    "t91e1c32f40f5": "2026-12-09T18:00Z"
   },
   "recent": [
+    {"k":"92a0570cf1a3","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/halifax-health-hospice-celebrates-25-years-annual-run-walk-port-orange/QLOFKNO2ENFJLFTEAFPY6H43RM/","h":"Halifax Health Hospice celebrates 25 years of annual run and walk in Port Orange","p":"2026-12-04T17:50Z","fs":"2026-12-04T18:04Z","t":"2026-12-04T17:50Z","s":3,"g":{"fit":["city:Orlando (local outlet)","family:family"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"7fa76bcadaf0","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/brevard-zoo-welcomes-second-baby-giraffe-2026/VS4CTPOILNBTDOBXITNYJNDXMU/","h":"Brevard Zoo welcomes second baby giraffe of 2026","p":"2026-12-04T17:26Z","fs":"2026-12-04T18:04Z","t":"2026-12-04T17:26Z","s":6,"g":{"fit":["city:Orlando (local outlet)","topic:zoo"],"novelty":["first","2026","published<24h"],"actionable":["place:brevard zoo"]},"e":["brevard zoo"]},
+    {"k":"fb44d2aadb16","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/food-drink/christmas-pop-up-bars-where-you-can-drink-and-be-merry-in-orlando/","h":"Christmas pop-up bars where you can drink and be merry in Orlando","p":"2026-12-04T17:14Z","fs":"2026-12-04T18:04Z","t":"2026-12-04T17:14Z","s":6,"g":{"fit":["city:Orlando","family:family","topic:christmas,pop up,holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"5172595e56d3","c":"Washington DC","o":"washingtoncitypaper.com","n":"Washington City Paper","u":"https://washingtoncitypaper.com/article/797770/home-for-the-holidays/","h":"Home for the Holidays","p":"2026-12-04T17:04Z","fs":"2026-12-04T17:05Z","t":"2026-12-04T17:04Z","s":4,"g":{"fit":["city:Washington DC (local outlet)","topic:holidays"],"novelty":["published<24h"],"actionable":["price:free"]}},
     {"k":"71c1ca591415","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/harry-potter-forbidden-forest-westchester-christmas/","h":"This enchanting Harry Potter forest, 40 miles from NYC, feels like an open-air holiday village tucked in the woods — wi…","p":"2026-12-04T16:37Z","fs":"2026-12-04T17:05Z","t":"2026-12-04T16:37Z","s":7,"g":{"fit":["city:New York City","topic:holiday,lights,holidays"],"novelty":["this year","new","published<24h"],"actionable":["place:wizarding world"]},"e":["wizarding world"],"f":"t-139ba8fa8e","pr":"normal"},
     {"k":"5058ee9f74ce","c":"Washington DC","o":"washingtoncitypaper.com","n":"Washington City Paper","u":"https://washingtoncitypaper.com/article/797751/hanukkah-spectacular-is-less-charlie-brown-christmas-more-oedipus-rex/","h":"Hanukkah Spectacular Is Less Charlie Brown Christmas, More Oedipus Rex","p":"2026-12-04T16:17Z","fs":"2026-12-04T17:05Z","t":"2026-12-04T16:17Z","s":4,"g":{"fit":["city:Washington DC (local outlet)","topic:hanukkah,christmas"],"novelty":["published<24h"],"actionable":["place:hanukkah spectacular"]},"e":["hanukkah spectacular"]},
@@ -621,9 +626,6 @@
     {"k":"3c2f468a6f15","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/cedar-lakes-camp-minisink-hudson-valley/","h":"Just 90 minutes from New York City, Cedar Lakes Estate offers a cozy 500-acre winter escape with curling, private sauna…","p":"2026-12-04T13:40Z","fs":"2026-12-04T14:04Z","t":"2026-12-04T13:40Z","s":7,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["new","published<24h"],"actionable":["price:$2"]},"b":["instagram"],"f":"t-0b0381e64b","pr":"normal"},
     {"k":"5ef9480c63bf","c":"Washington DC","o":"washingtoncitypaper.com","n":"Washington City Paper","u":"https://washingtoncitypaper.com/article/797704/delicious-dish-catching-up-with-yuletide-torch-singer-ana-gasteyer/","h":"Delicious Dish: Catching Up with Yuletide Torch Singer Ana Gasteyer","p":"2026-12-04T13:30Z","fs":"2026-12-04T14:04Z","t":"2026-12-04T13:30Z","s":5,"g":{"fit":["city:Washington DC","topic:christmas"],"novelty":["published<24h"],"actionable":["date:sunday"]}},
     {"k":"12c66acdd07e","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/04/pretty-much-just-a-grinch-anonymous-letter-takes-aim-at-winter-springs-commissioners-christmas-display/","h":"'Pretty much just a Grinch': Anonymous letter takes aim at Winter Springs commissioner's Christmas display","p":"2026-12-04T13:28Z","fs":"2026-12-04T14:04Z","t":"2026-12-04T13:28Z","s":6,"g":{"fit":["city:Orlando (local outlet)","family:family","topic:christmas,lights"],"novelty":["published<24h"],"actionable":["place:springs"]},"e":["springs"]},
-    {"k":"5801efac7156","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/hear-ye-holiday-adventurers-new-braunfels-renaissance-faire-opens-two-december-weekends-jousting-knights-quests-feast-entertainment-parking/273-701a440b-409e-4908-990d-7b506b956901","h":"Hear ye, holiday adventurers: New Braunfels Renaissance Faire opens for two December weekends","p":"2026-12-04T13:11Z","fs":"2026-12-04T14:04Z","t":"2026-12-04T13:11Z","s":7,"g":{"fit":["city:San Antonio (local outlet)","topic:holiday"],"novelty":["new","opens","published<24h"],"actionable":["date:dec. 4","price:tickets"]},"f":"t-f99bc0e431","pr":"normal"},
-    {"k":"4dbc488037aa","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/you-better-watch-out-krampus-parade-spooky-holiday-twist-san-antonio-costumes-procession-nightlife-pereida-music-parking/273-312e8e88-01b2-441a-94dd-eb6bfeebf933","h":"You better watch out: Krampus Parade brings a spooky holiday twist to San Antonio tonight","p":"2026-12-04T13:02Z","fs":"2026-12-04T13:04Z","t":"2026-12-04T13:02Z","s":6,"g":{"fit":["city:San Antonio","topic:parade,holiday"],"novelty":["published<24h"],"actionable":["date:tonight","place:krampus parade"]},"e":["krampus parade"],"f":"t-925a8e3bc8","pr":"normal"},
-    {"k":"55c2ab9fb74e","c":"Orlando","o":"bungalower.com","n":"Bungalower","u":"https://bungalower.com/2026/12/04/christmas-comes-to-life-in-downtown-orlando-tonight/","h":"Christmas Comes to Life in Downtown Orlando Tonight","p":"2026-12-04T12:39Z","fs":"2026-12-04T13:04Z","t":"2026-12-04T12:39Z","s":8,"g":{"fit":["city:Orlando","topic:christmas,holiday,tree lighting"],"novelty":["returns","published<24h"],"actionable":["date:tonight","place:lake eola park"]},"e":["lake eola park"],"f":"t-ca82fa3f1b","pr":"normal"},
-    {"k":"3a329f1593a9","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/04/heres-whats-happening-in-central-florida-on-friday-dec-4/","h":"Here's what's happening in Central Florida on Friday, Dec. 4","p":"2026-12-04T12:17Z","fs":"2026-12-04T13:04Z","t":"2026-12-04T12:17Z","s":7,"g":{"fit":["city:Orlando","topic:tree lighting"],"novelty":["launch","published<24h"],"actionable":["date:friday"]},"f":"t-90cf47b35d","pr":"normal"}
+    {"k":"5801efac7156","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/hear-ye-holiday-adventurers-new-braunfels-renaissance-faire-opens-two-december-weekends-jousting-knights-quests-feast-entertainment-parking/273-701a440b-409e-4908-990d-7b506b956901","h":"Hear ye, holiday adventurers: New Braunfels Renaissance Faire opens for two December weekends","p":"2026-12-04T13:11Z","fs":"2026-12-04T14:04Z","t":"2026-12-04T13:11Z","s":7,"g":{"fit":["city:San Antonio (local outlet)","topic:holiday"],"novelty":["new","opens","published<24h"],"actionable":["date:dec. 4","price:tickets"]},"f":"t-f99bc0e431","pr":"normal"}
   ]
 }
