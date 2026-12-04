@@ -34,7 +34,7 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-12-01 | Breckenridge: hours 11-24 (no season dates; status held). Park City: target Nov 25 (11-24); status pages not granted 11-25; from Dec 1.
 - 2026-12-17 | SD itin.: zoo hours re-read Dec 3 (9-5 shown Dec 2-17 only); re-read from Dec 17 for later dates; Balboa parking to end 2026; "other sources July 31" >90 days (re-read on next re-price).
 - 2026-12-02 | Stowe opening TBD (11-25; Dec 2).
-- 2026-12-04 | DC itin. facts 11-20 (due Dec 4); NMNH tips/dining, Zoo summer hours, NMAH hours 11-06; NASM pass FAQ unread.
+- 2026-12-18 | DC itin. facts re-read Dec 4 (due Dec 18); Wonderplace + NASM release Nov 20; NMAH Dec calendar client_error Dec 4; NASM pass-release window still unstated.
 - 2026-12-05 | Boston itin. facts 11-21 (due Dec 5); Aquarium $, MBTA fares unknown (mbta.com robots blocks AI).
 - 2026-12-05 | VDP Puerto Vallarta BF (read 11-28, unpriced, listed to Dec 6; book Nov 2-Dec 6): re-read once for rates/basis or an extension.
 - 2026-12-09 | JetBlue bag card: read 11-25 (unchanged), expires Dec 16; re-read legal/fees from Dec 9 to extend through Jan 18.
