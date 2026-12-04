@@ -1,6 +1,40 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-d09385d70b",
+      "city": "San Antonio",
+      "title": "San Antonio security firm hired to protect Krampus Parade party cancels last minute due to 'beliefs'",
+      "links": [
+        {
+          "outlet": "San Antonio Current",
+          "url": "https://www.sacurrent.com/news/san-antonio-news/san-antonio-security-firm-hired-to-protect-krampus-parade-party-cancels-last-minute-due-to-beliefs/",
+          "published": "2026-12-04T20:01Z"
+        }
+      ],
+      "first_seen": "2026-12-04T20:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:parade"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:krampus parade"
+        ]
+      },
+      "matched_terms": [
+        "parade",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
