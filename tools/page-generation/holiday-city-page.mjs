@@ -147,7 +147,7 @@ function glanceCost(ev, today) {
 }
 function card(ev, today, compact = false) {
   const isFresh = fresh(ev, today);
-  // extra_observed_on: the extra line's own read date when it is older than the card's; its $ text hides on its own clock.
+  // extra_observed_on: the extra line's own read date when it differs from the card's; its $ text hides on its own clock.
   const kids = ev.kids.map((k) => kidLine(typeof k === "string" ? k : { observed_on: ev.observed_on, ...k }, today)).filter(Boolean);
   // Every source carries its own "(read <date>)": no card-wide "unless noted" suffix (it read as a contradiction, 12-01 P3).
   const sources = ev.sources.map((s) => `<a href="${e(s.url)}">${e(s.label)}</a>`).join(" · ");

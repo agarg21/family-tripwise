@@ -1110,14 +1110,14 @@
           "extra": "Skating $15 for 30 minutes; train $10 and wagon $7 a person; private carriage $85 for up to 4.",
           "extra_stale": "Skating, train, wagon and carriage rides; check live.",
           "watch": "The town's page doesn't list snow times; those are from the tourism board. One line on its page runs the event to Jan 1, 2027; we use Dec 31. Santa photos run through Dec 24 at a package price. We found no stroller rules.",
-          "observed_on": "2026-11-04",
+          "observed_on": "2026-12-03",
           "sources": [
             {
-              "label": "Celebration Town Center",
+              "label": "Celebration Town Center (read Dec 3)",
               "url": "https://celebrationtowncenter.com/events/now-snowing-nightly-2026"
             },
             {
-              "label": "Experience Kissimmee",
+              "label": "Experience Kissimmee (read Nov 4)",
               "url": "https://www.experiencekissimmee.com/list/celebrate-holidays-kissimmee"
             }
           ],
@@ -1724,18 +1724,19 @@
           "observed_on": "2026-11-04",
           "sources": [
             {
-              "label": "Gaylord Palms ice!",
+              "label": "Gaylord Palms ice! (read Nov 4)",
               "url": "https://www.christmasatgaylordpalms.com/ice"
             },
             {
-              "label": "Tickets",
+              "label": "Tickets (read Nov 4)",
               "url": "https://tickets.gaylordpalms.com/eventperformances.asp?evt=162"
             },
             {
-              "label": "FAQ",
+              "label": "FAQ (read Dec 3)",
               "url": "https://www.christmasatgaylordpalms.com/faqs"
             }
-          ]
+          ],
+          "extra_observed_on": "2026-12-03"
         },
         {
           "id": "asian-lantern",

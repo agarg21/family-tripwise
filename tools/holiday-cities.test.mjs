@@ -76,15 +76,16 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   assert.match(html, /where-to-stay\/orlando-family-hotels\.html/);
   // Magic Show price re-read Nov 29 stays fresh to Dec 29.
   // On Dec 21 the only dollars left are on the Magic Show card, Wekiva Island's last listed day (read Nov 26;
-  // its card leaves after Dec 21) and Dazzling Nights (re-read Dec 3, fresh to Jan 2: $35/$33 each, $136 for 4, $266 4-pack).
+  // its card leaves after Dec 21), Dazzling Nights (re-read Dec 3, fresh to Jan 2: $35/$33 each, $136 for 4, $266 4-pack)
+  // and the Dec 3 re-read Costs extra lines (Now Snowing rides $15/$10/$7/$85, Gaylord parking $38/$55).
   const dec21 = holidayCityPage("orlando", data, "2026-12-21").match(/<main[\s\S]*<\/main>/)[0];
-  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$10,", "$136", "$15", "$15,", "$200", "$266.", "$33", "$35", "$35,", "$360", "$49.99", "$5", "$89.99"]);
+  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$10", "$10,", "$136", "$15", "$15,", "$200", "$266.", "$33", "$35", "$35,", "$360", "$38", "$49.99", "$5", "$55", "$7", "$85", "$89.99"]);
   // Wekiva Island: the admission fee has no stated unit, so it stays in Ticket details and the figure says Check live.
   const wek = holidayCityPage("orlando", data, "2026-11-26");
   assert.match(wek, /\$5 admission fee but doesn&#39;t say if it is per person or per car/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-12-22"), /wekiva/);
-  // Dec 30: only Dazzling Nights (read Dec 3) still shows dollars; Jan 3 none.
-  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$136", "$266.", "$33", "$35", "$35,"]);
+  // Dec 30: only Dec 3 reads still show dollars (Dazzling Nights, Now Snowing rides, Gaylord parking); Jan 3 none.
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$10", "$136", "$15", "$266.", "$33", "$35", "$35,", "$38", "$55", "$7", "$85"]);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-11-10"), /id="[^"]*san-diego/);
 });
@@ -823,4 +824,16 @@ test("cost_steps change the skating card as value sessions end (Hotel del read D
   assert.match(holidayCityPage("san-diego", data, "2026-12-04"), /≈ \$140 to \$180<small>tickets for 4, estimate; \$35 to \$45 each by date and time, skates included, price checked Dec 3/);
   const bad = { ...sd, events: sd.events.map((ev) => (ev.id === "skating-by-the-sea" ? { ...ev, cost_steps: [{ from: "2026-12-15", cost_low: 999 }] } : ev)) };
   assert.ok(validateHolidayCity(bad).some((x) => /cost_steps\[0\] cost range/.test(x)));
+});
+
+test("Orlando Now Snowing rides and Gaylord parking keep their Dec 3 re-read prices to Jan 2", () => {
+  const card = (html, id) => html.match(new RegExp(`<article id="${id}"[\\s\\S]*?</article>`))[0];
+  for (const d of ["2026-12-06", "2027-01-02"]) {
+    const html = holidayCityPage("orlando", undefined, d);
+    if (d <= "2026-12-31") assert.match(card(html, "now-snowing"), /Skating \$15 for 30 minutes; train \$10 and wagon \$7 a person; private carriage \$85 for up to 4\./);
+    assert.match(card(html, "ice-gaylord"), /Day-guest parking \$38 self, \$55 valet, plus tax, per entry\./);
+    assert.match(card(html, "ice-gaylord"), /FAQ \(read Dec 3\)/);
+  }
+  const late = holidayCityPage("orlando", undefined, "2027-01-03");
+  if (late.includes('id="ice-gaylord"')) assert.doesNotMatch(card(late, "ice-gaylord"), /\$38/);
 });
