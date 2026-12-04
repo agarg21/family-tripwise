@@ -32,7 +32,7 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-12-01 | SA Briscoe (read 11-22): drops after Dec 6. Alamo scaffolding news line (notice Nov 23) drops Dec 6; re-read the notice from Dec 1.
 - 2026-12-05 | Holiday Valley: opening page re-read Dec 3 (still tentative Dec 4, unchanged; live 0259e607); lifts by code; re-read opening page from Dec 10 only if code shows 0 lifts; hours page 2025-26. Deer Valley: chip Dec 5; ticket $ JS-only; home/hours Dec 1.
 - 2026-12-01 | Breckenridge: hours 11-24 (no season dates; status held). Park City: target Nov 25 (11-24); status pages not granted 11-25; from Dec 1.
-- 2026-12-02 | SD itin.: zoo hours (11-25: only Nov 1-25 shown) from Dec 2; Balboa parking to end 2026.
+- 2026-12-17 | SD itin.: zoo hours re-read Dec 3 (9-5 shown Dec 2-17 only); re-read from Dec 17 for later dates; Balboa parking to end 2026; "other sources July 31" >90 days (re-read on next re-price).
 - 2026-12-02 | Stowe opening TBD (11-25; Dec 2).
 - 2026-12-04 | DC itin. facts 11-20 (due Dec 4); NMNH tips/dining, Zoo summer hours, NMAH hours 11-06; NASM pass FAQ unread.
 - 2026-12-05 | Boston itin. facts 11-21 (due Dec 5); Aquarium $, MBTA fares unknown (mbta.com robots blocks AI).
