@@ -6,7 +6,7 @@ import { stripSiteChrome } from "./page-generation/site-chrome.mjs";
 
 const read = (path) => readFileSync(path, "utf8");
 const html = read(`site/${dcItineraryPath}`);
-const research = read("docs/research/washington-dc-itinerary-facts-2026-11-20.md");
+const research = read("docs/research/washington-dc-itinerary-facts-2026-12-04.md");
 
 test("DC itinerary is generated, canonical, in the sitemap and linked from the DC hotels page", () => {
   assert.equal(html, washingtonDcItineraryPage());
@@ -27,12 +27,12 @@ test("short answer leads with the plan, the pass catch and observed costs only",
 });
 
 test("every venue card carries an official source and the observation date; research record lists every source", () => {
-  assert.equal(dcItineraryCheckedOn, "2026-11-20");
+  assert.equal(dcItineraryCheckedOn, "2026-12-04");
   for (const venue of dcVenues) {
     const card = html.match(new RegExp(`<article class="detail-card" id="venue-${venue.id}">[\\s\\S]*?</article>`))[0];
     assert.ok(card.includes(`href="${venue.source}"`), venue.id);
-    assert.match(card, /Official fact, checked November 20, 2026 unless dated/);
-    assert.ok(research.includes(venue.source.replace(/\/$/, "")), venue.source);
+    assert.match(card, /Official fact, checked December 4, 2026 unless dated/);
+    assert.ok(research.includes(`| ${venue.source} `) || research.includes(`| ${venue.source} (`), venue.source);
   }
   for (const [url] of dcVenues.flatMap((venue) => venue.extraSources || [])) assert.ok(research.includes(url), url);
   assert.ok(research.includes(dcMetro.source));
@@ -49,26 +49,30 @@ test("page makes no route, stroller-practicality, firsthand or forward review-da
 test("maintenance clock is dated and never renews facts", () => {
   const before = dcItineraryMaintenance("2026-10-26");
   assert.equal(before.evidence_state, "not-yet-observed-at-report-date");
-  const after = dcItineraryMaintenance("2026-12-05");
+  const after = dcItineraryMaintenance("2026-12-19");
   assert.equal(after.automatic_fact_renewal, false);
   assert.ok(after.official.every((row) => row.freshness.state === "review-due"));
-  const fresh = dcItineraryMaintenance("2026-11-21").official;
-  assert.ok(fresh.filter((row) => row.checked_on === "2026-11-20").every((row) => row.freshness.state === "within-review-interval"));
-  // sources not re-read on 2026-11-20 keep their own older date
-  assert.ok(fresh.filter((row) => row.checked_on === "2026-11-06").length >= 3);
+  const fresh = dcItineraryMaintenance("2026-12-05").official;
+  assert.ok(fresh.filter((row) => row.checked_on === "2026-12-04").every((row) => row.freshness.state === "within-review-interval"));
+  // sources not re-read on 2026-12-04 keep their own older date
+  assert.ok(fresh.filter((row) => row.checked_on === "2026-11-20").length >= 2);
 });
 
-test("facts not re-shown on the re-read keep their older date on the page", () => {
-  assert.ok(dcOlderFacts.length >= 1);
-  for (const row of dcOlderFacts) assert.equal(row.checked_on, "2026-11-06");
-  const card = html.match(/<article class="detail-card" id="venue-natural-history">[\s\S]*?<\/article>/)[0];
-  assert.match(card, /Visitor tips<\/a> \(read November 6\)/);
+test("facts not re-read keep their older date; American History hours are labelled undated", () => {
+  for (const row of dcOlderFacts) assert.ok(row.checked_on < "2026-12-04");
+  const space = html.match(/<article class="detail-card" id="venue-air-and-space">[\s\S]*?<\/article>/)[0];
+  assert.match(space, /Gallery opening release<\/a> \(read November 20\)/);
   const history = html.match(/<article class="detail-card" id="venue-american-history">[\s\S]*?<\/article>/)[0];
-  assert.match(history, /from its visit page on November 6; the page showed no hours on November 20, so check before you go/);
+  assert.match(history, /undated fact sheet\. Its visit page shows no hours, so check before you go/);
+  assert.match(history, /Wonderplace page<\/a> \(read November 20\)/);
   const text = stripSiteChrome(html).replace(/<[^>]+>/g, " ");
-  assert.doesNotMatch(text, /there is no storage|October 27/);
+  assert.doesNotMatch(text, /there is no storage|October 27|Ocean Terrace closes at 3/);
   assert.match(text, /its visit page mentions no lockers or bag storage/);
-  assert.equal(dcItineraryMaintenance("2026-11-21").older_facts[0].freshness.state, "review-due");
+  assert.match(text, /Ocean Terrace \(first floor\) 11:30 a\.m\.–2 p\.m\./);
+  assert.match(text, /the hours page says 4 p\.m\. \(last entry 3:30 p\.m\.\); the visit page and FAQ say 3:30 p\.m\./);
+  const rows = dcItineraryMaintenance("2026-12-05").official;
+  assert.equal(rows.find((row) => row.url.includes("wonderplace")).checked_on, "2026-11-20");
+  assert.equal(rows.find((row) => row.url.includes("seven-year-transformation")).checked_on, "2026-11-20");
 });
 
 test("Monument closure days and the Air and Space gallery release are dated, not forward claims", () => {
