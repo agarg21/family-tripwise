@@ -1,6 +1,121 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-925a8e3bc8",
+      "city": "San Antonio",
+      "title": "Krampus Parade returns to King William neighborhood for third year",
+      "links": [
+        {
+          "outlet": "KSAT 12 (local news)",
+          "url": "https://www.ksat.com/news/local/2026/12/04/krampus-parade-returns-to-king-william-neighborhood-for-third-year/",
+          "published": "2026-12-04T13:59Z"
+        },
+        {
+          "outlet": "KENS 5 (local news)",
+          "url": "https://www.kens5.com/article/news/local/you-better-watch-out-krampus-parade-spooky-holiday-twist-san-antonio-costumes-procession-nightlife-pereida-music-parking/273-312e8e88-01b2-441a-94dd-eb6bfeebf933",
+          "published": "2026-12-04T13:02Z"
+        }
+      ],
+      "first_seen": "2026-12-04T13:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:parade,holiday"
+        ],
+        "novelty": [
+          "returns",
+          "published<24h"
+        ],
+        "momentum": [
+          "outlets:2"
+        ],
+        "actionable": [
+          "date:friday",
+          "place:krampus parade"
+        ]
+      },
+      "matched_terms": [
+        "parade",
+        "holiday",
+        "returns"
+      ],
+      "score": 10,
+      "priority": "normal"
+    },
+    {
+      "id": "t-0b0381e64b",
+      "city": "New York City",
+      "title": "Just 90 minutes from New York City, Cedar Lakes Estate offers a cozy 500-acre winter escape with curling, private saunas, clear igloo dinners and cabins from $…",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/cedar-lakes-camp-minisink-hudson-valley/",
+          "published": "2026-12-04T13:40Z"
+        }
+      ],
+      "first_seen": "2026-12-04T14:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:instagram"
+        ],
+        "actionable": [
+          "price:$2"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "new",
+        "instagram"
+      ],
+      "score": 9,
+      "priority": "normal"
+    },
+    {
+      "id": "t-f99bc0e431",
+      "city": "San Antonio",
+      "title": "Hear ye, holiday adventurers: New Braunfels Renaissance Faire opens for two December weekends",
+      "links": [
+        {
+          "outlet": "KENS 5 (local news)",
+          "url": "https://www.kens5.com/article/news/local/hear-ye-holiday-adventurers-new-braunfels-renaissance-faire-opens-two-december-weekends-jousting-knights-quests-feast-entertainment-parking/273-701a440b-409e-4908-990d-7b506b956901",
+          "published": "2026-12-04T13:11Z"
+        }
+      ],
+      "first_seen": "2026-12-04T14:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio (local outlet)",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "new",
+          "opens",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:dec. 4",
+          "price:tickets"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "new",
+        "opens"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
