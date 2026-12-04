@@ -1112,13 +1112,17 @@
           "kids": [
             "15 minutes of snow every half hour from 6 p.m., on Washington Street",
             "Free Holiday Train on the Northeast Lawn",
-            "Tree lighting Fri Dec 4, 5:30 to 9:30 p.m., with snow and photos with Santa"
+            {
+              "text": "Tree lighting Fri Dec 4, 5:30 to 9:30 p.m.: music from 5:30, main stage show at 7 p.m., then the lighting (no exact time); the city lists snowfall and Santa photos that night",
+              "until": "2026-12-04"
+            },
+            "Light-and-music tree show nightly Dec 4 to Jan 6 at 5:45, 6:45, 7:45, 8:45 and 9:45 p.m., by Washington St and Rosalind Ave"
           ],
           "extra": "Parking in downtown lots and garages; we saw no price. The city suggests SunRail, rideshare or the free LYMMO.",
           "extra_stale": "Parking in downtown lots and garages; we saw no price. The city suggests SunRail, rideshare or the free LYMMO.",
           "extra_label": "Getting there",
           "watch": "Santa is first come: you scan a QR code on site to join the line, and it may close before 9 p.m. The city's page shows both 9 and 9:30 p.m. as the end. Free movies run on the East Lawn Dec 5, 12 and 19 at 7 p.m. We found no stroller rules.",
-          "observed_on": "2026-11-04",
+          "observed_on": "2026-12-04",
           "sources": [
             {
               "label": "City: Santa",
@@ -1137,7 +1141,15 @@
               "url": "https://www.orlando.gov/Events/2026-Tree-Lighting-Celebration"
             },
             {
-              "label": "Downtown Orlando",
+              "label": "City: tree show",
+              "url": "https://www.orlando.gov/Events/Eola-Wonderland-Christmas-Tree-Show-2026"
+            },
+            {
+              "label": "City: holiday list",
+              "url": "https://www.orlando.gov/Events/2026-City-of-Orlando-Holiday-Happenings"
+            },
+            {
+              "label": "Downtown Orlando (read Nov 4)",
               "url": "https://www.downtownorlando.com/Fun/Things-to-Do/Downtown-for-the-Holidays"
             }
           ],
@@ -2073,6 +2085,19 @@
         }
       ],
       "news": [
+        {
+          "until": "2026-12-04",
+          "name": "Lake Eola",
+          "text": "free tree lighting tonight, Fri Dec 4, 5:30 to 9:30 p.m.; weekend snow from Sat Dec 5; a nightly tree show runs to Jan 6 (per the city).",
+          "href": "#lake-eola"
+        },
+        {
+          "from": "2026-12-05",
+          "until": "2026-12-06",
+          "name": "Lake Eola",
+          "text": "free this weekend: train, snow every half hour from 6 p.m. and Santa; plus a nightly light-and-music tree show to Jan 6 (per the city).",
+          "href": "#lake-eola"
+        },
         {
           "until": "2026-12-10",
           "name": "Southern Hill Farms",
