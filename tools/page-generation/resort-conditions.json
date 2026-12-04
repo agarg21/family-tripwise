@@ -3584,7 +3584,9 @@
         "date": "2026-12-04",
         "source": "hours page",
         "when": "Fri, Dec 4",
-        "text": "Mt Bachelor's hours page says it is closed until winter opening day, scheduled for Friday, Dec 4, 2026 (conditions permitting). Winter lift hours aren't posted yet."
+        "text": "Mt Bachelor's hours page lists winter opening day as Friday, Dec 4, 2026, conditions permitting.",
+        "read": "2026-11-29",
+        "target": true
       },
       "cams_note": "The 3 Mt Bachelor cam views our reader uses, by the names in our cam feed",
       "cams": [
