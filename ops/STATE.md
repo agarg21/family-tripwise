@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-04 transactions=9
-run: {id: 2026-12-04T18:04Z, started_at: 2026-12-04T18:04Z}
-last_public_release: 52eedf7b SA Christmas page: New Braunfels Renaissance Faire card + weekend news lines (official read Dec 4; live)
+today: 2026-12-04 transactions=10
+run: none
+last_public_release: 3348076e NYC Christmas page: Harry Potter Forbidden Forest card + news line (ticket page/organiser read Dec 4; live)
 active: none
 
 ## Holds (what, unblock)
@@ -28,9 +28,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 33 in 11-30 snapshot (109 page rows; 11-29 had 195) | ≥7 |
 
 ## Last run
+- 12-04 18:04Z G16 trend flag Harry Potter Forbidden Forest (Westchester): Fever ticket page + organiser read Dec 4 (to Jan 3, 5:15-8:30 p.m. entries, ≈ $172-$180 for 4 + $15 parking); NYC Christmas card + news line to Dec 11. Live 3348076e. Integrity c2 PASS_WITH_P3, persona 3.92 (clarity 4/4/4), design 4.0. NEXT: RC flag Dec 5, holds due, /this-week/ first run Dec 5.
 - 12-04 17:04Z G16 trend flags closed (no release): DC neighborhood yard lights (private homes: blocker) and NYC Mommy Poppins 'worth it' roundup (opinion list, fetch not granted). New flag t-139ba8fa8e (Harry Potter Forbidden Forest, Westchester) arrived 17:05Z. NEXT: that flag, RC flag Dec 5, holds due (28), /this-week/ first run Dec 5.
 - 12-04 16:04Z G16 trend flag New Braunfels Ren Faire: official pages read Dec 4 (Dec 4-6, 11-13; $15 Fri/$20 Sat-Sun, no kids' price; parking $5-$10); SA Christmas card ($60-$80 for 4, estimate) + news lines to Dec 13. Live 52eedf7b. Integrity c2 PASS_WITH_P3 (P3s fixed), persona 4.0 (clarity 4/4/4), design 4.0. KENS article fetch not granted. NEXT: 2 trend flags (DC lights, NYC attractions), RC flag Dec 5, holds due.
 - 12-04 15:04Z G16 trend flags closed (no release): SA Krampus Parade (news only, no organiser/city 2026 page; tonight only; not small-kid fit) and Cedar Lakes Estate (Hudson Valley resort stay, out of NYC page scope). NEXT: New Braunfels Ren Faire flag, RC flag Dec 5, holds due.
 - 12-04 14:04Z G16 trend (2 Orlando flags): Lake Eola city pages re-read Dec 4 (tree lighting, snow, train, Santa unchanged; new on card: Eola Wonderland light-and-music tree show nightly to Jan 6; movies East Lawn). Card checked Dec 4; news line Dec 4 only + Dec 5-6 weekend line. Live 81cd43f3. Integrity c2 PASS, persona 4.05 (clarity 5/4/4), design 4.0. Sensory Night Dec 13 lead (no time). NEXT: RC flag Dec 5, 3 trend flags, holds due.
-- 12-04 13:05Z Muse 12-04 answered (6 Qs): GSC Dec 3 run was late, not failed (12-04 snapshot: 42 clicks/7,817 impr, 121/184 indexed); Vail Dec 2 artifact row routed as DR4; NYC/LV Dec 2 receipts move still open (G18, before Dec 8); lapsed cards drop at build. HOLDS/QUEUE trimmed. NPS flag: residents-only wording, no free day to Jan 31, no page uses it; flag deleted. NEXT: G18 NYC/LV re-price onto Dec 2 receipts, RC flag Dec 5.
-- 12-04 12:04Z G09w flag LEGOLAND CA package: banner only ("Last Chance" Cyber Week, up to $110), matches Nov 30 read (ends Dec 6); no change; flag deleted. Trend flag SA vouchers closed (not travel). NEXT: NPS flag (wording only), RC flag Dec 5, holds due.
