@@ -94,15 +94,15 @@
       "source_sig": "8f5f02519786d221",
       "status": "ok",
       "headline": "Choose Your Kind of Free Time",
-      "signal_hash": "fc9ceb8b67955da7096841a66a882dca",
-      "set_hash": "6565486ea91a503bc4fee6f22638e89b",
+      "signal_hash": "1be94de5f68550facf7f356050a4b811",
+      "set_hash": "327f520e6f29e923b6cdb1d6b4d5af88",
       "signal": [
         "The Art of Free Time",
         "Toll Free Number",
         "Enjoy up to 40% Off* December holidays and Spring 2027 escapes to the Caribbean, Mexico, and Canada.",
         "Up to $300 Instant Savings pp/week** | Kids under 4 stay FREE** | No Single Supplement**",
         "Up to $300 Instant Air Credit when booking flight with us**",
-        "Book by January 5 , 2027 | Travel by July 2, 2027",
+        "Book by January 5 , 2027 | Travel by July 2, 2027.",
         "Up to 40% OFF*",
         "Up to $810 Savings",
         "Up to 50% OFF*",
@@ -114,9 +114,9 @@
         "A Credit Card (VISA, MasterCard, American Express and Discover card)",
         "You may cancel your booking free of charge within a specified grace period after reservation. This ensures you have the flexibility to adjust your plans shortl…"
       ],
-      "line_hashes": "ec53ad30 00c8d063 40ab5747 3fc99a7f ba3a339b 51ea5752 2f4979b0 ba18b224 cd5cf8fe 662f52a1 a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
+      "line_hashes": "ec53ad30 00c8d063 40ab5747 3fc99a7f ba3a339b 456e8de2 2f4979b0 ba18b224 cd5cf8fe 662f52a1 a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
       "first_seen_at": "2026-10-29T18:59:50.517Z",
-      "changed_at": "2026-12-04T10:19:27.981Z"
+      "changed_at": "2026-12-04T19:14:17.532Z"
     },
     "seaworld-orlando-tickets": {
       "url": "https://seaworld.com/orlando/tickets/",
@@ -311,10 +311,11 @@
       "source_sig": "51671cce7475c0cf",
       "status": "ok",
       "headline": "Special Offers",
-      "signal_hash": "39088fffdff914dd05356dfb00104dc3",
-      "set_hash": "dff1305d096269e015cba6318200b467",
+      "signal_hash": "6702c87d01664eccdf16dc0dafd25a3e",
+      "set_hash": "c431c3ebfddef57d8451be36d6c14cf8",
       "signal": [
         "Free General Parking*",
+        "RENEWAL SPECIAL! Renew 12/1-12/27 and get a free Daily Fast Lane Ultimate to use any day through Labor Day 2027.^",
         "$20 initiation fee due today",
         "Save $14",
         "*Plus processing fee of up to $9.99 & applicable taxes.",
@@ -327,20 +328,21 @@
         "Promo Code",
         "Enter Promo Code"
       ],
-      "line_hashes": "d0f4fbc9 8c428328 f060788e edc9f1ad 472785b0 8d8ffec7 c66dea1f b4b1a22b f5757b73 6d2c1cfa 1a77f051 b1aa8bc3",
+      "line_hashes": "d0f4fbc9 ec5ac9d5 8c428328 f060788e edc9f1ad 472785b0 8d8ffec7 c66dea1f b4b1a22b f5757b73 6d2c1cfa 1a77f051 b1aa8bc3",
       "first_seen_at": "2026-11-06T09:30:15.459Z",
-      "changed_at": "2026-12-01T21:31:32.612Z"
+      "changed_at": "2026-12-04T19:14:24.172Z"
     },
     "six-flags-fiesta-texas-silver-pass": {
       "url": "https://www.sixflags.com/fiestatexas/special-offers",
       "source_sig": "596bb8bea1a76d98",
       "status": "ok",
       "headline": "Special Offers",
-      "signal_hash": "856901089abef8f82d40854f2419558b",
-      "set_hash": "1295a7e5e512d9a6474bb12da8023174",
+      "signal_hash": "86efb96415d35bcb61e68da4cde9a77a",
+      "set_hash": "3ea2eccb87ceedea2a3fae5ef91e8623",
       "signal": [
         "Free Parking & Access to parks in TX & OK, including Schlitterbahn",
         "Free General Parking*",
+        "RENEWAL SPECIAL! Renew 12/1-12/27 and get a free Daily Fast Lane Ultimate to use any day through Labor Day 2027.^",
         "$20 initiation fee due today",
         "Save $15",
         "*Plus processing fees of up to $9.99 & applicable taxes.",
@@ -350,20 +352,21 @@
         "Promo Code",
         "Enter Promo Code"
       ],
-      "line_hashes": "b9b8bd64 d0f4fbc9 8c428328 fe77377e a4444d8a 8d8ffec7 8f0b7162 b4b1a22b 1a77f051 b1aa8bc3",
+      "line_hashes": "b9b8bd64 d0f4fbc9 ec5ac9d5 8c428328 fe77377e a4444d8a 8d8ffec7 8f0b7162 b4b1a22b 1a77f051 b1aa8bc3",
       "first_seen_at": "2026-11-06T17:33:40.676Z",
-      "changed_at": "2026-12-01T21:31:33.894Z"
+      "changed_at": "2026-12-04T19:14:25.332Z"
     },
     "six-flags-great-america-silver-pass": {
       "url": "https://www.sixflags.com/greatamerica/special-offers",
       "source_sig": "bd1c7accdecb6e49",
       "status": "ok",
       "headline": "Special Offers",
-      "signal_hash": "da2ea11da02d79b7f4142c099a0a63a7",
-      "set_hash": "3947063044d4257340327409d7ba999d",
+      "signal_hash": "e73892189848f2ca987f829939daa37c",
+      "set_hash": "35abf6f83ae79fc5f5427b4719df076e",
       "signal": [
         "Free Parking & Access to Cedar Point",
         "Free General Parking*",
+        "RENEWAL SPECIAL! Renew 12/1-12/27 and get a free Daily Fast Lane Ultimate to use any day through Labor Day 2027.^",
         "$20 initiation fee due today",
         "Save $10",
         "*Plus processing fee of up to $9.99 & applicable taxes.",
@@ -372,9 +375,9 @@
         "Promo Code",
         "Enter Promo Code"
       ],
-      "line_hashes": "7a48a711 d0f4fbc9 8c428328 9520249b edc9f1ad b4b1a22b c5c9d62b 1a77f051 b1aa8bc3",
+      "line_hashes": "7a48a711 d0f4fbc9 ec5ac9d5 8c428328 9520249b edc9f1ad b4b1a22b c5c9d62b 1a77f051 b1aa8bc3",
       "first_seen_at": "2026-11-06T17:33:41.665Z",
-      "changed_at": "2026-12-01T21:31:34.721Z"
+      "changed_at": "2026-12-04T19:14:26.309Z"
     },
     "atlantis-fall-into-paradise": {
       "url": "https://www.atlantisbahamas.com/fall-into-paradise-offer",
