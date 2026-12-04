@@ -1,6 +1,42 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-34b38ffaac",
+      "city": "San Antonio",
+      "title": "Where are TEFA dollars being spent? Here are the top 15 school recipients of vouchers in San Antonio.",
+      "links": [
+        {
+          "outlet": "San Antonio Report",
+          "url": "https://sanantonioreport.org/tefa-dollars-top-15-school-recipients-of-vouchers-in-san-antonio/",
+          "published": "2026-12-04T11:00Z"
+        }
+      ],
+      "first_seen": "2026-12-04T11:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "family:families"
+        ],
+        "novelty": [
+          "first",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:december 4"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "first",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
