@@ -6,8 +6,8 @@
       "source_sig": "d3df1a793506eadd",
       "status": "ok",
       "headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
-      "signal_hash": "76787cd3cd0889d7dbd3c0e1fff1eacc",
-      "set_hash": "cdbdadf161fa661ef0d271697d59eae7",
+      "signal_hash": "0e44ced10c1a80ecc72be04059b09ba7",
+      "set_hash": "0888104a3f1b60919174a56b91b87061",
       "signal": [
         "Biggest Sale of the Year",
         "Score incredible deals on your boldest vacation yet. Act now before this offer sets sail.",
@@ -24,9 +24,9 @@
         "BOGO60, and Free 3rd & 4th,",
         "BOGO60, Free 3rd & 4th, and Last Chance"
       ],
-      "line_hashes": "223dd902 5b91ab1e 77ecc636 93cf0bbb 2c8978ef 1a4e31ee 80488761 b8e6d519 3ca2678a 831c72e8 d90a034e d8da8387 4d357ce6 84419e9e 53261a84 3232e6c7 3394a2d9 74ac894b 9fb3fdf5 3a049695 dbe0ff61 b8eda397 bd6f2774 50018a15 a29697e4 d9833c08 88c1465e b3216e06 c8acd7ce e5aa3f9a e184415f 88a7ee38 5a5c4160 c8b64be1 66eba39e 378d8c67 20111022 6ef3a3f2 812f0bd2 d5b151d1",
+      "line_hashes": "223dd902 5b91ab1e 77ecc636 93cf0bbb 2c8978ef 1a4e31ee 80488761 b8e6d519 3ca2678a 831c72e8 d90a034e d8da8387 4d357ce6 84419e9e 53261a84 bd6f2774 50018a15 a29697e4 d9833c08 3232e6c7 3394a2d9 74ac894b 9fb3fdf5 88c1465e b3216e06 c8acd7ce e5aa3f9a e184415f 88a7ee38 5a5c4160 c8b64be1 66eba39e 378d8c67 20111022 6ef3a3f2 812f0bd2 d5b151d1",
       "first_seen_at": "2026-10-29T18:59:45.734Z",
-      "changed_at": "2026-12-03T19:38:46.531Z"
+      "changed_at": "2026-12-04T10:19:25.431Z"
     },
     "great-wolf-deals": {
       "url": "https://www.greatwolf.com/deals",
@@ -93,35 +93,30 @@
       "url": "https://www.clubmed.us/o/best-all-inclusive-vacation-deals",
       "source_sig": "8f5f02519786d221",
       "status": "ok",
-      "headline": "All-Inclusive Vacations",
-      "signal_hash": "d75c4e21d0f5778c81442716d6045bbe",
-      "set_hash": "39e82459098c09a39e9ee2cf741f016b",
+      "headline": "Choose Your Kind of Free Time",
+      "signal_hash": "fc9ceb8b67955da7096841a66a882dca",
+      "set_hash": "6565486ea91a503bc4fee6f22638e89b",
       "signal": [
-        "Alerts and promotions",
-        "Ends in: 0 days, 5 hours, 30 minutes and 30 seconds",
-        "Cyber Sale:",
-        "Up to 50% Off* + extra 10% savings on our premium rooms**",
         "The Art of Free Time",
-        "Cyber Sale",
         "Toll Free Number",
-        "Save up to 40%* and escape to the Caribbean, Canada, or Mexico this holiday season, Spring Break, and early summer.",
-        "Up to $300 Instant Savings pp/week**",
-        "Save up to $300 in Instant Air Credit when you book your flight with us**",
-        "Kids under 4 stay FREE**",
-        "Book by January 4, 2027 | Travel by July 2, 2027",
+        "Enjoy up to 40% Off* December holidays and Spring 2027 escapes to the Caribbean, Mexico, and Canada.",
+        "Up to $300 Instant Savings pp/week** | Kids under 4 stay FREE** | No Single Supplement**",
+        "Up to $300 Instant Air Credit when booking flight with us**",
+        "Book by January 5 , 2027 | Travel by July 2, 2027",
         "Up to 40% OFF*",
-        "Up to $810 Savings*",
+        "Up to $810 Savings",
         "Up to 50% OFF*",
-        "Book early and save more",
+        "Book Summer 2027 and save more",
         "Cancel/modify free 61+ days prior",
         "Experience Luxury the Club Med way when booking our exclusive collection where you have all the resort activities within easy reach, plus a space that is exclu…",
         "Some resorts offer skiing, trapeze lessons, or scuba diving (additional cost).",
         "Kids’ Clubs: Supervised activities for ages 4 months to 17 years.",
-        "A Credit Card (VISA, MasterCard, American Express and Discover card)"
+        "A Credit Card (VISA, MasterCard, American Express and Discover card)",
+        "You may cancel your booking free of charge within a specified grace period after reservation. This ensures you have the flexibility to adjust your plans shortl…"
       ],
-      "line_hashes": "72e0403c 1555c900 a0ab0819 610eb99b ec53ad30 a2a7cd99 00c8d063 251d75e0 1c84bf2e 0a065336 b8f50cbe e00c0f7e 2f4979b0 cbb0e8b7 cd5cf8fe 92c89e5b a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
+      "line_hashes": "ec53ad30 00c8d063 40ab5747 3fc99a7f ba3a339b 51ea5752 2f4979b0 ba18b224 cd5cf8fe 662f52a1 a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
       "first_seen_at": "2026-10-29T18:59:50.517Z",
-      "changed_at": "2026-12-03T19:38:49.792Z"
+      "changed_at": "2026-12-04T10:19:27.981Z"
     },
     "seaworld-orlando-tickets": {
       "url": "https://seaworld.com/orlando/tickets/",
@@ -292,22 +287,24 @@
       "source_sig": "aad8cefa2857d8e6",
       "status": "ok",
       "headline": "Hotel + Ticket Package",
-      "signal_hash": "f0cf9d4928c5048006d4db3ac62b6078",
-      "set_hash": "d913ef104e694bc99d03db446f9b2ef5",
+      "signal_hash": "9d164470b89d9095db3ef9a3c1d04a38",
+      "set_hash": "8fbaecd6bfbf6b2f00aae4b87944c455",
       "signal": [
         "Cyber Week Sale",
-        "Cyber Week Sale:",
+        "Last Chance! Cyber Week Sale:",
         "Save up to 40% on Tickets, Passes & Hotel!",
         "Don't miss out on holiday fun! Make your next family getaway even more AWESOME with a stay at one of our kid-themed hotels starting at just $144 per person, pe…",
         "By selecting one of our LEGOLAND Vacations Partner Hotels, you’ll enjoy package benefits like Hopper Tickets, early park access and free breakfast at select pa…",
         "Ticket type is dependent on the dates of your stay and the ticket offer included in your package for the specific dates you have chosen will be displayed to yo…",
         "Offer subject to availability.",
         "Errors will be corrected where discovered, and LEGOLAND California Resort and/or LEGOLAND Vacations reserve the right to revoke any stated offer and to correct…",
-        "Trip protection can provide you with peace of mind in case unexpected events, such as illness, injury, or unforeseen circumstances force you to cancel or delay…"
+        "Trip protection can provide you with peace of mind in case unexpected events, such as illness, injury, or unforeseen circumstances force you to cancel or delay…",
+        "Last Chance for Cyber Week Savings!",
+        "Save up to $110 on Passes, Tickets, & Hotels"
       ],
-      "line_hashes": "ac83cdb1 a5212af9 0765096b a85144ee d37b94f1 4d8bef99 831e4d66 ba7543fa b9fc9856",
+      "line_hashes": "ac83cdb1 30dc0d6c 0765096b a85144ee d37b94f1 4d8bef99 831e4d66 ba7543fa b9fc9856 0f94edd0 f06a8f7e b86557fc",
       "first_seen_at": "2026-10-29T18:59:57.757Z",
-      "changed_at": "2026-12-02T17:34:09.157Z"
+      "changed_at": "2026-12-04T10:19:33.052Z"
     },
     "six-flags-great-adventure-silver-pass": {
       "url": "https://www.sixflags.com/greatadventure/special-offers",
@@ -579,8 +576,8 @@
       "source_sig": "5d30391f4649f7f1",
       "status": "ok",
       "headline": "Entrance Passes",
-      "signal_hash": "dacac71726002000625e483f6ad4d066",
-      "set_hash": "6240b24ffe5f556cee4a6b02fa5cb6f9",
+      "signal_hash": "a35788158b1030e658b6793b4cecf495",
+      "set_hash": "b15e972f29291d69c1ce0ade71ebafdb",
       "signal": [
         "Most of the sites managed by the National Park Service are free to visit,",
         ", military, and others may save money on entrance",
@@ -590,16 +587,15 @@
         "offer an annual pass valid at multiple national parks, federal recreational",
         "$35 annual pass, good for one (1) year. Will cover the entrance fee at",
         "is available for $250. This pass covers the entrance fee and any nonresident fees for",
-        "Free entrance days",
+        "Free entrance days only apply to US citizens and residents. Nonresidents must pay entrance and any nonresident fees unless they have the Non-Resident Annual Pa…",
         "$100 nonresident fee",
         "This $100 nonresident fee at these parks also applies to nonresidents in",
         "2026 Free Entrance Days in the National Parks",
-        "Come experience the national parks! All National Park Service sites that charge an entrance fee will offer free admission to everyone (other fees, including ti…",
-        "Beginning in 2026, free entrance on these days will be for US citizens and residents only. Nonresidents will pay the regular entrance fee and any applicable no…"
+        "Come experience the national parks! All National Park Service sites that charge an entrance fee will offer free admission to everyone (other fees, including ti…"
       ],
-      "line_hashes": "67c5a138 153b6bb9 73495751 f44e6caa 35e17eca ffdd08f5 e946cca4 41b78748 a230ab86 185b0e9a f3c9e166 0274f07e a34d4d44 64757956 a809c04f f18ea185",
+      "line_hashes": "67c5a138 153b6bb9 73495751 f44e6caa 35e17eca ffdd08f5 e946cca4 41b78748 bfce7367 185b0e9a f3c9e166 0274f07e a34d4d44 64757956 a809c04f f18ea185",
       "first_seen_at": "2026-10-29T19:00:07.608Z",
-      "changed_at": "2026-11-17T14:38:39.664Z"
+      "changed_at": "2026-12-04T10:19:50.129Z"
     }
   }
 }

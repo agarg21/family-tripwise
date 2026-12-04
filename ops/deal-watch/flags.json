@@ -24,8 +24,77 @@
         "Unlock a world of possibilities faster with Royal ONE Rewards℠. Offer ends Dec 2, 2026."
       ],
       "added_count": 0,
-      "removed_count": 2,
-      "updated_at": "2026-12-03T19:38:46.531Z"
+      "removed_count": 3,
+      "updated_at": "2026-12-04T10:19:25.431Z"
+    },
+    {
+      "source_id": "club-med-deals",
+      "operator": "Club Med",
+      "url": "https://www.clubmed.us/o/best-all-inclusive-vacation-deals",
+      "check_id": "club-med-all-inclusive-kids-under-4",
+      "kind": "changed",
+      "detected_at": "2026-12-04T10:19:27.981Z",
+      "previous_headline": "All-Inclusive Vacations",
+      "headline": "Choose Your Kind of Free Time",
+      "added": [
+        "Enjoy up to 40% Off* December holidays and Spring 2027 escapes to the Caribbean, Mexico, and Canada.",
+        "Up to $300 Instant Savings pp/week** | Kids under 4 stay FREE** | No Single Supplement**",
+        "Up to $300 Instant Air Credit when booking flight with us**",
+        "Book by January 5 , 2027 | Travel by July 2, 2027",
+        "Up to $810 Savings",
+        "Book Summer 2027 and save more"
+      ],
+      "removed": [
+        "Alerts and promotions",
+        "Ends in: 0 days, 5 hours, 30 minutes and 30 seconds",
+        "Cyber Sale:",
+        "Up to 50% Off* + extra 10% savings on our premium rooms**",
+        "Cyber Sale",
+        "Save up to 40%* and escape to the Caribbean, Canada, or Mexico this holiday season, Spring Break, and early summer.",
+        "Up to $300 Instant Savings pp/week**",
+        "Save up to $300 in Instant Air Credit when you book your flight with us**"
+      ],
+      "added_count": 6,
+      "removed_count": 12
+    },
+    {
+      "source_id": "legoland-california-hotel-package",
+      "operator": "LEGOLAND California",
+      "url": "https://www.legoland.com/california/places-to-stay/vacation-packages/hotel-plus-ticket-package/",
+      "check_id": "legoland-california-hotel-kids-tickets-39",
+      "kind": "changed",
+      "detected_at": "2026-12-04T10:19:33.052Z",
+      "previous_headline": "Hotel + Ticket Package",
+      "headline": "Hotel + Ticket Package",
+      "added": [
+        "Last Chance! Cyber Week Sale:",
+        "Last Chance for Cyber Week Savings!",
+        "Save up to $110 on Passes, Tickets, & Hotels",
+        "Save Now"
+      ],
+      "removed": [
+        "Cyber Week Sale:"
+      ],
+      "added_count": 4,
+      "removed_count": 1
+    },
+    {
+      "source_id": "nps-fee-free-days",
+      "operator": "National Park Service",
+      "url": "https://www.nps.gov/planyourvisit/fee-free-parks.htm",
+      "check_id": null,
+      "kind": "changed",
+      "detected_at": "2026-12-04T10:19:50.129Z",
+      "previous_headline": "Entrance Passes",
+      "headline": "Entrance Passes",
+      "added": [
+        "Free entrance days only apply to US citizens and residents. Nonresidents must pay entrance and any nonresident fees unless they have the Non-Resident Annual Pa…"
+      ],
+      "removed": [
+        "Free entrance days"
+      ],
+      "added_count": 1,
+      "removed_count": 1
     }
   ]
 }
