@@ -85,6 +85,13 @@ Feed: `https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.js
   (two-letter US code), `"lat"`/`"lon"` (decimal degrees, the resort's map point, the same point the NWS
   forecast uses) and `"tz"` (IANA zone, e.g. `America/New_York`), all from snowcam registry.yaml. They are
   reference facts, not reads, so they are sent even when `publish` is false.
+- Retractions (snowcam, 2026-12-04, DR4): the feed carries a top-level
+  `"retracted": {"vail": {"2026-12-02T15:20:52+00:00": ["snow_cover"]}}`, resort key -> an earlier
+  snapshot's `read_at` (same string) -> public field names whose published value was a known artifact
+  (so far: tied cam votes picked at random before snowcam 2dc512b, 12-03). Treat a listed field of that
+  read as never published: drop it from history rows (a read left with no gradable field is skipped as
+  today). Entries stay in the feed for 7 days after their `read_at`, longer than the 5-day table; an
+  empty object means nothing is retracted. Snowcam never edits old snapshots.
 - `publish: false` means the page shows "No read" and no condition claims. The snowcam pipeline flips
   it per resort after a separate automated accuracy check (owner D49, 2026-11-15, replacing the hand
   check): docs/plan/snowcam-accuracy-check.md. The owner spot-checks live pages now and then.
