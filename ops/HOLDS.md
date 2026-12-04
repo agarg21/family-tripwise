@@ -61,3 +61,4 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-12-10 | Chicago Lightscape: check live page shows 'Family Night with Santa: Wed Dec 16' (not 'Dec 9 and 16') after the Dec 10 daily deploy (135a2c5b).
 - 2026-12-10 | Orlando AK holiday (WESH lead): Disney AK pages Dec 4 show none; re-search official from Dec 10.
 - 2026-12-18 | Orlando kids: facts re-read Dec 4 (form older from Dec 18); Disney Springs stub Nov 20 + Dec 4 (retry Dec 18); SEA LIFE package Oct 13.
+- 2026-12-04 | Club Med offer page read Dec 4: book by Jan 5, 2027 (was Jan 4), travel by July 2, 'December holidays and Spring 2027' (early summer dropped), Cyber Sale gone; T&C PDF fetch not granted (no retry). Card update held on q/G09w-clubmed (integrity PASS_WITH_P3 c2, design 4.0 PASS_WITH_P3, persona 3.4, clarity 4/4/4: unpriced; O56). Release if O56 yes; live page keeps the Oct 28 dated read (book by Jan 4, drops a day early). Branch moot after Jan 5.
