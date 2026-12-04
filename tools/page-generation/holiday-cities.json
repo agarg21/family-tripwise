@@ -175,6 +175,48 @@
           }
         },
         {
+          "id": "ob-holiday-parade",
+          "name": "Ocean Beach Holiday Parade and crooked tree lighting",
+          "place": "Newport Avenue, Ocean Beach",
+          "dates": "Sat Dec 5, 2026: tree lighting 5 p.m., parade from 5:05 p.m.",
+          "table_when": "Sat Dec 5, 5 p.m.",
+          "answer_when": "Sat Dec 5 from 5 p.m.",
+          "start_on": "2026-12-05",
+          "end_on": "2026-12-05",
+          "cost_label": "No ticket listed",
+          "cost_note": "The organizer's page lists fees only for parade entries and volunteers, not for watching from Newport Avenue.",
+          "kids": [
+            "Tree lighting at 5 p.m., parade right after, so it's an early-evening outing",
+            "This year's theme: \"Jingle Jungle Boogie!\"",
+            "The crooked tree stands in the sand at Newport and Abbott, near OB Pier (Times of San Diego, Nov 30)"
+          ],
+          "extra": "Food, if you buy any. We didn't see a parking price.",
+          "watch": "Same evening as December Nights and the Little Italy tree lighting, so pick one. The organizer gives only Newport Ave: no start or end point, road closures, parking or stroller notes.",
+          "observed_on": "2026-12-04",
+          "sources": [
+            {
+              "label": "Ocean Beach Community Foundation",
+              "url": "https://obcommunityfoundation.org/community-events/ob-holiday-parade/"
+            },
+            {
+              "label": "Ocean Beach MainStreet Association",
+              "url": "https://oceanbeachsandiego.com/resources/local-news/ob-holiday-parade"
+            },
+            {
+              "label": "Times of San Diego (news, Nov 30)",
+              "url": "https://timesofsandiego.com/community/2026/11/30/jingle-jungle-and-boogie-at-annual-ocean-beach-holiday-parade/"
+            }
+          ],
+          "event_markup": {
+            "locality": "San Diego",
+            "region": "CA",
+            "organizer": {
+              "name": "Ocean Beach Community Foundation",
+              "url": "https://obcommunityfoundation.org/community-events/ob-holiday-parade/"
+            }
+          }
+        },
+        {
           "id": "parade-of-lights",
           "name": "San Diego Bay Parade of Lights",
           "place": "Embarcadero and Coronado waterfront",
@@ -861,7 +903,15 @@
           "until": "2026-12-23"
         }
       ],
-      "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card."
+      "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card.",
+      "news": [
+        {
+          "until": "2026-12-05",
+          "name": "Ocean Beach Holiday Parade",
+          "text": "Sat Dec 5 on Newport Ave. The crooked tree is lit at 5 p.m. and the parade starts at 5:05; the organizer lists no ticket.",
+          "href": "#ob-holiday-parade"
+        }
+      ]
     },
     "orlando": {
       "place": "Orlando",

@@ -345,6 +345,28 @@
       }
     },
     {
+      "id": "san-diego-ob-holiday-parade-2026",
+      "type": "event",
+      "city": "San Diego",
+      "title": "Ocean Beach Holiday Parade and crooked tree lighting",
+      "when": "Saturday, December 5, 2026: tree lighting at 5 p.m., parade from 5:05 p.m. on Newport Avenue, Ocean Beach.",
+      "cost": "No ticket listed; the organizer lists fees only for parade entries and volunteers.",
+      "booking": "The organizer lists no spectator tickets or sign-up, and no route ends, road closures or parking; check its page before you go.",
+      "family": "An early-evening parade: the tree is lit at 5 p.m. and the parade follows. Same evening as December Nights and the Little Italy tree lighting, so pick one.",
+      "official_url": "https://obcommunityfoundation.org/community-events/ob-holiday-parade/",
+      "source_label": "Ocean Beach Community Foundation parade page",
+      "observed_on": "2026-12-04",
+      "starts_on": "2026-12-05",
+      "sort_on": "2026-12-05",
+      "expires_on": "2026-12-05",
+      "third_party": false,
+      "post": {
+        "when": "Saturday, Dec 5: tree lighting 5 p.m., parade from 5:05 p.m. on Newport Ave, Ocean Beach.",
+        "cost": "No ticket listed by the organizer.",
+        "catch": "Same night as December Nights; no road closure or parking details posted."
+      }
+    },
+    {
       "id": "dc-smithsonian-zoolights-2026",
       "type": "event",
       "city": "Washington, DC",
