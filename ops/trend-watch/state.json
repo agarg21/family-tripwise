@@ -41,30 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "le5f33faacf67": "2026-12-04T15:00Z",
-    "te5ca126ad473": "2026-12-04T15:00Z",
-    "l64d6d265a21c": "2026-12-04T15:00Z",
-    "t3884694c75d0": "2026-12-04T15:00Z",
-    "l9e8c629a6c34": "2026-12-04T15:00Z",
-    "tde75eab25c11": "2026-12-04T15:00Z",
-    "l021af1c50f95": "2026-12-04T15:00Z",
-    "t9e1cce1fb04f": "2026-12-04T15:00Z",
-    "l76d2909f0df3": "2026-12-04T15:00Z",
-    "t589a9b0963c5": "2026-12-04T15:00Z",
-    "l34ec95aa2981": "2026-12-04T15:00Z",
-    "tf1c3b211fda8": "2026-12-04T15:00Z",
-    "la3ec1ff01629": "2026-12-04T15:00Z",
-    "t980c3fd1f7fd": "2026-12-04T15:00Z",
-    "l881e2ed31ccb": "2026-12-04T15:00Z",
-    "t3c513e4b38ac": "2026-12-04T15:00Z",
-    "l308fd4f04c0a": "2026-12-04T15:00Z",
-    "tcfe469aeee00": "2026-12-04T15:00Z",
-    "l1aab35bf1de9": "2026-12-04T15:00Z",
-    "tbfd488390739": "2026-12-04T15:00Z",
-    "l1547f0f2a886": "2026-12-04T15:00Z",
-    "t91f5e5b4523c": "2026-12-04T15:00Z",
-    "lc71623afec7e": "2026-12-04T16:00Z",
-    "t01a8a8b6b779": "2026-12-04T16:00Z",
     "lcce1e34a1ba9": "2026-12-04T18:00Z",
     "tebdc26082bdf": "2026-12-04T18:00Z",
     "laf2d8f5d6672": "2026-12-04T18:00Z",
@@ -612,9 +588,19 @@
     "l5801efac7156": "2026-12-09T14:00Z",
     "tece2907e6790": "2026-12-09T14:00Z",
     "l5ef9480c63bf": "2026-12-09T14:00Z",
-    "tc58117c93d68": "2026-12-09T14:00Z"
+    "tc58117c93d68": "2026-12-09T14:00Z",
+    "lbb8116a7ff15": "2026-12-09T16:00Z",
+    "t2d4b9e5ade31": "2026-12-09T16:00Z",
+    "l8e41ddb91cd7": "2026-12-09T16:00Z",
+    "ta25db2e9c195": "2026-12-09T16:00Z",
+    "l91425f822724": "2026-12-09T16:00Z",
+    "t04d9f50fcb57": "2026-12-09T16:00Z",
+    "l79ab39a9f134": "2026-12-09T16:00Z",
+    "t535cf212a26d": "2026-12-09T16:00Z"
   },
   "recent": [
+    {"k":"bb8116a7ff15","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/early-addition-if-it-isnt-lana-del-rey-singing-about-pancakes-and-christmas","h":"Early Addition: If it isn't Lana Del Rey singing about pancakes and Christmas","p":"2026-12-04T15:00Z","fs":"2026-12-04T16:04Z","t":"2026-12-04T15:00Z","s":3,"g":{"fit":["city:New York City (local outlet)","topic:christmas,holiday"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"79ab39a9f134","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/arts/things-to-do/the-best-places-to-check-out-christmas-lights-in-the-san-antonio-area-for-the-2026-holiday-season/","h":"The best places to check out Christmas lights in the San Antonio area for the 2026 holiday season","p":"2026-12-04T14:10Z","fs":"2026-12-04T16:04Z","t":"2026-12-04T14:10Z","s":6,"g":{"fit":["city:San Antonio","topic:christmas lights,holiday"],"novelty":["first","2026","published<24h"],"actionable":[]}},
     {"k":"87e1b34682c2","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/04/krampus-parade-returns-to-king-william-neighborhood-for-third-year/","h":"Krampus Parade returns to King William neighborhood for third year","p":"2026-12-04T13:59Z","fs":"2026-12-04T14:04Z","t":"2026-12-04T13:59Z","s":8,"g":{"fit":["city:San Antonio","topic:parade,holiday"],"novelty":["returns","published<24h"],"actionable":["date:friday","place:krampus parade"]},"e":["krampus parade"],"f":"t-925a8e3bc8","pr":"normal"},
     {"k":"4216c4185113","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/little-trees-big-joy-hospital-brings-christmas-magic-100-young-patients-miniature-bedside-livestream-caroling-families-celebration/273-83c878c1-aa91-4c34-bbe4-d6fba137bb01","h":"Little trees, big joy: Hospital brings Christmas magic to 100 young patients","p":"2026-12-04T13:48Z","fs":"2026-12-04T14:04Z","t":"2026-12-04T13:48Z","s":5,"g":{"fit":["city:San Antonio (local outlet)","family:children's","topic:christmas,tree lighting"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"3c2f468a6f15","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/cedar-lakes-camp-minisink-hudson-valley/","h":"Just 90 minutes from New York City, Cedar Lakes Estate offers a cozy 500-acre winter escape with curling, private sauna…","p":"2026-12-04T13:40Z","fs":"2026-12-04T14:04Z","t":"2026-12-04T13:40Z","s":7,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["new","published<24h"],"actionable":["price:$2"]},"b":["instagram"],"f":"t-0b0381e64b","pr":"normal"},
@@ -629,7 +615,6 @@
     {"k":"ffd92cd45b28","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/tefa-dollars-top-15-school-recipients-of-vouchers-in-san-antonio/","h":"Where are TEFA dollars being spent? Here are the top 15 school recipients of vouchers in San Antonio.","p":"2026-12-04T11:00Z","fs":"2026-12-04T11:04Z","t":"2026-12-04T11:00Z","s":7,"g":{"fit":["city:San Antonio","family:families"],"novelty":["first","2026","published<24h"],"actionable":["date:december 4"]},"f":"t-34b38ffaac","pr":"normal"},
     {"k":"9373388bafa6","c":"San Diego","o":"kpbs.org","n":"KPBS (Arts & Culture)","u":"https://www.kpbs.org/news/arts-culture/2026/12/04/how-a-solar-hanukkah-project-brought-light-to-a-village-in-uganda","h":"How a solar Hanukkah project brought light to a village in Uganda","p":"2026-12-04T10:00Z","fs":"2026-12-04T11:04Z","t":"2026-12-04T10:00Z","s":3,"g":{"fit":["city:San Diego (local outlet)","topic:hanukkah,holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"206632fa0233","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/04/dollars-sense-tis-the-season-for-scammers/","h":"Dollars & Sense: Tis the Season for Scammers","p":"2026-12-04T10:00Z","fs":"2026-12-04T11:04Z","t":"2026-12-04T10:00Z","s":4,"g":{"fit":["city:Orlando (local outlet)","topic:thanksgiving,black friday,holiday"],"novelty":["published<24h"],"actionable":["date:black friday"]}},
-    {"k":"5b4095e24262","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/joffrey-ballet-the-nutcracker-chicago/","h":"Joffrey Ballet: The Nutcracker – Chicago","p":"2026-12-04T06:00Z","fs":"2026-12-04T11:04Z","t":"2026-12-04T06:00Z","s":4,"g":{"fit":["city:Chicago","topic:nutcracker,holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"fe2237067b70","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/04/lake-jesup-life/","h":"\"Lake Jesup Life\"","p":"2026-12-04T04:48Z","fs":"2026-12-04T11:04Z","t":"2026-12-04T04:48Z","s":3,"g":{"fit":["city:Orlando (local outlet)","family:family"],"novelty":["published<24h"],"actionable":[]}}
+    {"k":"5b4095e24262","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/joffrey-ballet-the-nutcracker-chicago/","h":"Joffrey Ballet: The Nutcracker – Chicago","p":"2026-12-04T06:00Z","fs":"2026-12-04T11:04Z","t":"2026-12-04T06:00Z","s":4,"g":{"fit":["city:Chicago","topic:nutcracker,holiday"],"novelty":["published<24h"],"actionable":[]}}
   ]
 }
