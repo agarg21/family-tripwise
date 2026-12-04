@@ -243,10 +243,10 @@
       "operator": "Club Med",
       "category": "All-inclusive",
       "title": "Club Med all-inclusive offer: kids under 4 stay free, up to 40% off",
-      "headline": "Book by January 4, 2027 and travel by July 2, 2027 in the Caribbean, Canada or Mexico; only children under 4 are shown as free, and the conditions behind the asterisks were not readable on the offer page.",
+      "headline": "Book by January 5, 2027 and travel by July 2, 2027 in the Caribbean, Canada or Mexico; only children under 4 are shown as free, and the conditions behind the asterisks were not readable on the offer page.",
       "family_of_four": "Only children under 4 are shown as staying free. Children 4 and older pay a price the offer page does not show, so a family with two school-age kids should not expect free child stays. The other savings are per person per week and an air credit when flights are booked with Club Med; how they apply depends on footnoted conditions the page did not display.",
       "terms": [
-        ["Book by", "January 4, 2027 (official page text seen November 2, 2026; it said January 6 on October 28)."],
+        ["Book by", "January 5, 2027 (official page text seen December 4, 2026; it said January 4 from November 2 to December 1, and January 6 on October 28)."],
         ["Travel by", "July 2, 2027 (no start date shown); the page names the holiday season, spring break and early summer."],
         ["Where", "Caribbean, Canada or Mexico resorts; the page does not list which resorts qualify."],
         ["Discount", "Save up to 40%, with conditions in a footnote."],
@@ -266,10 +266,10 @@
       "family_total": null,
       "official_url": "https://www.clubmed.us/o/best-all-inclusive-vacation-deals",
       "source_label": "Club Med all-inclusive vacation deals page",
-      "observed_on": "2026-10-28",
-      "expires_on": "2027-01-04",
+      "observed_on": "2026-12-04",
+      "expires_on": "2027-01-05",
       "score": {
-        "scored_on": "2026-10-29",
+        "scored_on": "2026-12-04",
         "family_value": {
           "level": "unknown",
           "basis": "No family total for a named party and dates was observed on the official site, so savings against the regular price cannot be rated. Child prices for ages 4 and up are not shown."
@@ -325,7 +325,7 @@
           "The page does not list which resorts qualify, and the toddler club (ages 2 to 3) costs extra."
         ],
         "how": [
-          "Book by January 4, 2027 for travel by July 2, 2027 at a Club Med resort in the Caribbean, Canada or Mexico.",
+          "Book by January 5, 2027 for travel by July 2, 2027 at a Club Med resort in the Caribbean, Canada or Mexico.",
           "Price your exact dates on clubmed.us with every child's age entered, and ask for the full offer terms behind the asterisks.",
           "Before you pay, ask about per-child fees, minimum stays and kids club prices at your resort."
         ],
@@ -343,7 +343,7 @@
         },
         "pros": [
           "Kids under 4 are shown as staying free.",
-          "A long window: book by January 4 and travel by July 2, 2027, including spring break and early summer.",
+          "A long window: book by January 5 and travel by July 2, 2027, including spring break and early summer.",
           "Family resorts have kids clubs with circus, trapeze and sports."
         ],
         "cons": [

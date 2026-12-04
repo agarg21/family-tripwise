@@ -559,7 +559,8 @@ test("owner D22: only a real deal (priced, saves at least 5%) is promoted on /de
   const lca = checks.find((x) => x.id === "legoland-california-hotel-kids-tickets-39");
   // A priced real deal still open and read by this date (SeaWorld Orlando, Busch Tampa and the LEGOLAND Florida pass were re-read later).
   const busch = checks.find((x) => x.id === "legoland-florida-hotel-kids-tickets-39");
-  const club = checks.find((x) => x.id === "club-med-all-inclusive-kids-under-4");
+  // An unpriced deal open on this date (Club Med was re-read Dec 4, so it is not listed as of Nov 14).
+  const club = checks.find((x) => x.id === "atlantis-bahamas-fall-into-paradise");
   assert.equal(REAL_DEAL_MIN_PCT, 5);
   assert.ok(spendSave(lca, today).save_pct < 5, "LEGOLAND California costs about the same with the package");
   assert.equal(isRealDeal(lca, today), false);
