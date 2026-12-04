@@ -2193,6 +2193,19 @@
           "name": "Alamo Church",
           "text": "scaffolding now covers its famous front; no end date posted. The church stays open daily, 9 a.m. to 5:30 p.m., tickets reserved online (Alamo notice, Nov 23).",
           "href": "https://www.thealamo.org/alamo-trust/pressroom/the-alamo-church-remains-open-during-preservation-work"
+        },
+        {
+          "until": "2026-12-06",
+          "name": "New Braunfels Renaissance Faire",
+          "text": "open this weekend and next (Dec 4 to 6, 11 to 13) in New Braunfels, northeast of the city: $15 Friday or $20 Saturday or Sunday tickets, kids' price not posted (per the faire).",
+          "href": "#nb-renfaire"
+        },
+        {
+          "from": "2026-12-07",
+          "until": "2026-12-13",
+          "name": "New Braunfels Renaissance Faire",
+          "text": "last weekend Dec 11 to 13 in New Braunfels, northeast of the city: $15 Friday or $20 Saturday or Sunday tickets, kids' price not posted (per the faire).",
+          "href": "#nb-renfaire"
         }
       ],
       "picks": [
@@ -3022,6 +3035,59 @@
             {
               "label": "Caverns Nov 2 release (prices, dates)",
               "url": "https://naturalbridgecaverns.com/2026/11/02/christmas-at-the-caverns-returns-with-holiday-magic-above-and-below-ground-2/"
+            }
+          ]
+        },
+        {
+          "id": "nb-renfaire",
+          "name": "New Braunfels Renaissance Faire",
+          "place": "1370 Church Hill Drive, New Braunfels, northeast of San Antonio",
+          "dates": "Two weekends: Dec 4 to 6 and Dec 11 to 13, 2026. Fridays 5 to 10 p.m., Saturdays 10 a.m. to 8 p.m., Sundays 10 a.m. to 6 p.m.",
+          "start_on": "2026-12-04",
+          "end_on": "2026-12-13",
+          "table_when": "Dec 4 to 6 and 11 to 13",
+          "answer_when": "Dec 4 to 13",
+          "free": false,
+          "cost_low": 60,
+          "cost_high": 80,
+          "cost_basis": "$15 Friday or $20 Saturday or Sunday each, counting kids at the adult price since no kids' price is posted",
+          "table_cost_note": "plus parking from $5",
+          "kids": [
+            "Jousting knights, archery, games and rides, the faire says",
+            "Santa and his elves: not confirmed for 2026 yet (the schedule page still shows 2025)",
+            "Open rain or shine, with rain cover and heating stations"
+          ],
+          "extra_label": "Parking",
+          "extra": "$8 online or $10 on the day in school lots; $5 at Canyon High School with a short shuttle; Royal Parking near the gate $25 online.",
+          "extra_stale": "Parking is extra: school lots, a shuttle lot or Royal Parking near the gate.",
+          "cost_priced": "Single-day tickets $15 Fridays, $20 Saturdays and Sundays; a weekend pass is $40 and all six days $70. The faire lists no kids' price, free age, fees or tax.",
+          "cost_note": "Buying online skips the box office line. Ask info@nbrenfaire.com if small children need a ticket.",
+          "watch": "Outside the city: check the drive from your hotel. No stroller rules are posted. Under 6: a daytime Saturday or Sunday visit avoids the 5 to 10 p.m. Friday hours. Costumes welcome; no pets in Heritage Village (service animals allowed) and bladed props must be peace-tied, per the 2025 schedule page.",
+          "observed_on": "2026-12-04",
+          "sources": [
+            {
+              "label": "Faire tickets page",
+              "url": "https://www.nbrenfaire.com/tickets"
+            },
+            {
+              "label": "Faire plan-your-visit page",
+              "url": "https://www.nbrenfaire.com/plan-your-visit"
+            },
+            {
+              "label": "Faire FAQ",
+              "url": "https://www.nbrenfaire.com/faq"
+            },
+            {
+              "label": "Faire schedule page (2025)",
+              "url": "https://www.nbrenfaire.com/schedule"
+            },
+            {
+              "label": "Faire home page",
+              "url": "https://www.nbrenfaire.com/"
+            },
+            {
+              "label": "Visit New Braunfels event listing",
+              "url": "https://www.visitnbtx.com/events/new-braunfels-renaissance-faire-4"
             }
           ]
         },
