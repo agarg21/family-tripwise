@@ -30,12 +30,12 @@
       "lastmod": "2026-12-04"
     },
     "deals/index.html": {
-      "sha256": "1d573cd217a5dd3748ad4d5f1ddbf60de6484b386b7da91413a048666081a789",
-      "lastmod": "2026-12-03"
+      "sha256": "32b9ac647f616088e0769047a5674f7e98ddfc6be13f6c63b150d090b3835edc",
+      "lastmod": "2026-12-04"
     },
     "deals/black-friday-family-travel-deals.html": {
-      "sha256": "86d4def3b44904ee21600786cae78142e4d3e1ab81f427c218a557c50e24468c",
-      "lastmod": "2026-12-03"
+      "sha256": "ea161b51b083ac41f8b3707a1a0befa1d2c59bb96f9412160c6666dc78056e85",
+      "lastmod": "2026-12-04"
     },
     "deals/seaworld-passes.html": {
       "sha256": "0e255bea108f23ab54b5f61c4a5b18d74fdb8f4f1b703d07a968c585dd048210",
@@ -54,20 +54,24 @@
       "lastmod": "2026-12-03"
     },
     "deals/busch-gardens-passes.html": {
-      "sha256": "473b85666939dd3862cab076c0c94004a85bd49fa8b1305ab71a05707821302e",
-      "lastmod": "2026-11-29"
+      "sha256": "179764f5704a516cee8da5ca00b50a2667f2eeb56f5c095fa3f703f162dfe9d2",
+      "lastmod": "2026-12-04"
     },
     "deals/club-med-all-inclusive-kids-under-4.html": {
-      "sha256": "2758d3a904616bc9a7414748db61d669e39b464529e67ec521cc75cfb87a0250",
-      "lastmod": "2026-12-03"
+      "sha256": "070ef15c2469db8559f8762a97302fdc57eec798389e3b3df355b3cbfc097c90",
+      "lastmod": "2026-12-04"
     },
     "deals/seaworld-orlando-2027-fun-card.html": {
-      "sha256": "216846b38c92ad8cdb65629f61f6404386d39ac21c422cd8a669d150d0bcb437",
-      "lastmod": "2026-12-03"
+      "sha256": "718a12b1a75f44d5ccf132cca1651a15fa3b9c4b9d03ca58139a976078524163",
+      "lastmod": "2026-12-04"
+    },
+    "deals/busch-gardens-tampa-2027-fun-card.html": {
+      "sha256": "0258e6b62e42a37b8cf5d285126c622950121a693e55199f21023b7214561e7d",
+      "lastmod": "2026-12-04"
     },
     "deals/deer-valley-kids-ski-free-week.html": {
-      "sha256": "451bdec40f45095fa976febdefeaac35c0cc0b5bd97ff28ea9c20798ee069731",
-      "lastmod": "2026-12-03"
+      "sha256": "6193b24192d9ba3bd3f23997a567488c421fca20973736981d6a775d6316a128",
+      "lastmod": "2026-12-04"
     },
     "holidays/theme-park-christmas-events-with-kids.html": {
       "sha256": "66dc9b0a28dbdbb2555f19b579139d08fdbe9e97b7c398e4df06d1f2613f5dfc",
