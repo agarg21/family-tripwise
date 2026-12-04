@@ -28,27 +28,6 @@
       "updated_at": "2026-12-04T10:19:25.431Z"
     },
     {
-      "source_id": "legoland-california-hotel-package",
-      "operator": "LEGOLAND California",
-      "url": "https://www.legoland.com/california/places-to-stay/vacation-packages/hotel-plus-ticket-package/",
-      "check_id": "legoland-california-hotel-kids-tickets-39",
-      "kind": "changed",
-      "detected_at": "2026-12-04T10:19:33.052Z",
-      "previous_headline": "Hotel + Ticket Package",
-      "headline": "Hotel + Ticket Package",
-      "added": [
-        "Last Chance! Cyber Week Sale:",
-        "Last Chance for Cyber Week Savings!",
-        "Save up to $110 on Passes, Tickets, & Hotels",
-        "Save Now"
-      ],
-      "removed": [
-        "Cyber Week Sale:"
-      ],
-      "added_count": 4,
-      "removed_count": 1
-    },
-    {
       "source_id": "nps-fee-free-days",
       "operator": "National Park Service",
       "url": "https://www.nps.gov/planyourvisit/fee-free-parks.htm",

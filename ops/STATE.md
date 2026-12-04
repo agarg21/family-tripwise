@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-04 transactions=6
-run: {id: 2026-12-04T12:04Z, started_at: 2026-12-04T12:04Z}
+run: none
 last_public_release: e384f9dc SD kids page + itinerary ticket prices re-read Dec 4 (live)
 active: none
 
@@ -28,8 +28,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 33 in 11-30 snapshot (109 page rows; 11-29 had 195) | ≥7 |
 
 ## Last run
+- 12-04 12:04Z G09w flag LEGOLAND CA package: banner only ("Last Chance" Cyber Week, up to $110), matches Nov 30 read (ends Dec 6); no change; flag deleted. Trend flag SA vouchers closed (not travel). NEXT: NPS flag (wording only), RC flag Dec 5, holds due.
 - 12-04 11:04Z G09w flag Club Med: offer page read Dec 4: book by Jan 5, 2027 (was Jan 4); early-summer wording dropped; Cyber Sale gone. Card update on q/G09w-clubmed: integrity PASS_WITH_P3 (c2), design 4.0, persona 3.4 (clarity 4/4/4; unpriced, usefulness 3, share 2) -> held for O56 (HOLDS). Flag deleted. NEXT: remaining flags (Legoland CA, NPS, RC from Dec 5), holds due.
 - 12-04 10:05Z G16 hold: SD kids page + itinerary ticket $ re-read Dec 4 (Birch, NCM, Fleet, ferry, Belmont, LEGOLAND help article; all unchanged; zoo/Safari from Dec 1 read). Re-dated table/header/facts; itinerary basis line fixed (integrity c1 P2) + test. Live e384f9dc. Integrity PASS_WITH_P3 (c2), persona 4.25 / 4.0 (clarity all ≥4), design 4.0. NEXT: RC flag Dec 5, holds due.
 - 12-04 09:04Z G09w hold: Busch Gardens Tampa Fun Card relisted (Holiday Sale $104.99, was $94.99 to Nov 27; file name ends Dec 6): family of 4, 2 days ≈ $576 → $420, save ≈ $156 (27%); leads /deals/; OG image regenerated. Live efda1f33. Integrity PASS (c2), persona 4.07 (clarity 5/5/4), design 4.14. NEXT: RC flag Dec 5, holds due.
 - 12-04 08:05Z G16/G13 hold: DC itinerary facts re-read Dec 4 (11 official pages): NMNH cafés now Ocean Terrace 11:30-2, Atrium 11-3 (Day 1 lunch fixed); Zoo indoor closing conflict shown (hours page 4 p.m. vs visit/FAQ 3:30, plan 3:30) + construction notice; NASM no outside food, re-entry needs new pass; NMAH hours from undated fact sheet (visit page silent). Live cad6a760. Integrity PASS_WITH_P3 (c2), persona 3.67 (clarity 4/4/4), design 4.0. NEXT: RC flag Dec 5, holds due.
-- 12-04 07:05Z G16 hold: Orlando kids facts re-read Dec 4 (14 official pages): Gatorland up to $36.99/$26.99 (≈ $128 for 4, was $120) on the kids page and the Christmas Ho-Down card; Crayola price re-dated Dec 4; Disney Springs parking softened (page stub again); past Thanksgiving hours dropped. Live f20945e3. Integrity PASS_WITH_P3 (c2), persona 4.08 / 3.92 (clarity all 4), design 4.0. NEXT: RC flag Dec 5, holds due.
