@@ -41,10 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "lcc8e8685e9bb": "2026-12-04T02:00Z",
-    "t574a329a3bf1": "2026-12-04T02:00Z",
-    "l5e32b57261b3": "2026-12-04T02:00Z",
-    "tc1215d0c6374": "2026-12-04T02:00Z",
     "le5f33faacf67": "2026-12-04T15:00Z",
     "te5ca126ad473": "2026-12-04T15:00Z",
     "l64d6d265a21c": "2026-12-04T15:00Z",
@@ -578,9 +574,12 @@
     "lf48bd48e0ab2": "2026-12-09T01:00Z",
     "t57e9598aab08": "2026-12-09T01:00Z",
     "l4172b41aea49": "2026-12-09T01:00Z",
-    "t22a89a016892": "2026-12-09T01:00Z"
+    "t22a89a016892": "2026-12-09T01:00Z",
+    "l9b0db1e602ad": "2026-12-09T02:00Z",
+    "tabdf13866292": "2026-12-09T02:00Z"
   },
   "recent": [
+    {"k":"9b0db1e602ad","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/disneys-animal-kingdom-holiday-experiences/74604555","h":"Disney's Animal Kingdom brings back holiday fan-favorite experiences with extended park hours","p":"2026-12-04T01:59Z","fs":"2026-12-04T02:06Z","t":"2026-12-04T01:59Z","s":7,"g":{"fit":["city:Orlando","topic:disney,holiday,santa"],"novelty":["this year","new","published<24h"],"actionable":["place:disney's animal kingdom"]},"d":1,"e":["disney's animal kingdom"],"f":"t-47ffb90797","pr":"normal"},
     {"k":"16c29064a311","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/inside-house-of-holiday-new-yorks-largest-christmas-store/","h":"Inside House of Holiday, New York's largest Christmas store","p":"2026-12-04T01:00Z","fs":"2026-12-04T01:14Z","t":"2026-12-04T01:00Z","s":6,"g":{"fit":["city:New York City","topic:holiday,christmas"],"novelty":["new","first","published<24h"],"actionable":[]}},
     {"k":"4172b41aea49","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/life/animals/meet-dmvs-newest-good-pups-k9s-trained-sniff-hidden-electronic-evidence/65-87532e5d-5a5d-4325-b525-6f8768d0a972","h":"Meet the DMV's newest good pups: K9s trained to sniff out hidden electronic evidence","p":"2026-12-04T00:39Z","fs":"2026-12-04T01:14Z","t":"2026-12-04T00:39Z","s":3,"g":{"fit":["city:Washington DC (local outlet)","family:child"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"30aacb9765c5","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/44th-annual-wreath-interpretations-exhibit-on-display-at-central-parks-arsenal-gallery/","h":"44th Annual Wreath Interpretations Exhibit on display at Central Park's Arsenal Gallery","p":"2026-12-04T00:14Z","fs":"2026-12-04T01:14Z","t":"2026-12-04T00:14Z","s":9,"g":{"fit":["city:New York City","family:all ages","topic:holiday"],"novelty":["new","opens","published<24h"],"actionable":["place:central park"]},"e":["central park"],"f":"t-a1d6597973","pr":"normal"},
@@ -599,7 +598,6 @@
     {"k":"513901d91651","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/03/texas-eats-ksat-community-hosts-season-of-giving-donation-drive/","h":"Texas Eats, KSAT Community hosts Season of Giving donation drive","p":"2026-12-03T20:47Z","fs":"2026-12-03T21:04Z","t":"2026-12-03T20:47Z","s":6,"g":{"fit":["city:San Antonio","family:families","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"82cc9403d46b","c":"San Diego","o":"kpbs.org","n":"KPBS (Arts & Culture)","u":"https://www.kpbs.org/news/arts-culture/2026/12/03/john-waters-vomits-up-christmas-cheer-again","h":"John Waters vomits up Christmas cheer ... again","p":"2026-12-03T20:41Z","fs":"2026-12-03T21:04Z","t":"2026-12-03T20:41Z","s":4,"g":{"fit":["city:San Diego","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"02b025f8447f","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/03/toy-prices-up-132-ahead-of-the-holiday-shopping-season/","h":"Toy prices up 13.2% ahead of the holiday shopping season","p":"2026-12-03T20:29Z","fs":"2026-12-03T21:04Z","t":"2026-12-03T20:29Z","s":7,"g":{"fit":["city:San Antonio (local outlet)","family:families","topic:holiday"],"novelty":["this year","published<24h"],"actionable":[]},"f":"t-0dc801e81c","pr":"normal"},
-    {"k":"da1db2149558","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/news/texas-news/san-antonio-teens-can-now-open-their-own-waymo-accounts/","h":"San Antonio teens can now open their own Waymo accounts","p":"2026-12-03T20:06Z","fs":"2026-12-03T21:04Z","t":"2026-12-03T20:06Z","s":7,"g":{"fit":["city:San Antonio","family:parents"],"novelty":["now open","first","published<24h"],"actionable":["date:wednesday"]},"f":"t-b77d36db23","pr":"normal"},
-    {"k":"df9a214e545f","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/news/texas-news/san-antonio-zoo-launches-locally-brewed-beer-to-support-conservation-efforts/","h":"San Antonio Zoo launches locally brewed beer to support conservation efforts","p":"2026-12-03T19:54Z","fs":"2026-12-03T20:05Z","t":"2026-12-03T19:54Z","s":7,"g":{"fit":["city:San Antonio","topic:zoo"],"novelty":["launches","first","published<24h"],"actionable":["place:san antonio zoo"]},"e":["san antonio zoo"],"f":"t-813175be4c","pr":"normal"}
+    {"k":"da1db2149558","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/news/texas-news/san-antonio-teens-can-now-open-their-own-waymo-accounts/","h":"San Antonio teens can now open their own Waymo accounts","p":"2026-12-03T20:06Z","fs":"2026-12-03T21:04Z","t":"2026-12-03T20:06Z","s":7,"g":{"fit":["city:San Antonio","family:parents"],"novelty":["now open","first","published<24h"],"actionable":["date:wednesday"]},"f":"t-b77d36db23","pr":"normal"}
   ]
 }
