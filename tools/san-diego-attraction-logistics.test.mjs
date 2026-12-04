@@ -51,7 +51,7 @@ test("family-of-4 costs are sums of the dated official prices in each record", (
   };
   for (const record of records) {
     assert.ok(record.familyCost && record.priceDetail && record.priceUrl, `${record.name} lacks a cost cell`);
-    assert.match(record.priceChecked, /^2026-(10-30|11-01|11-15)$/);
+    assert.match(record.priceChecked, /^2026-(11-15|12-01|12-04)$/);
     if (/Zoo/.test(record.name)) assert.match(record.priceDetail, /≈ \$272 on online Value Days/);
     if (expected[record.name] !== undefined) {
       const shown = Number(record.familyCost.match(/\$(\d+)/)[1]);
@@ -84,7 +84,7 @@ test("renders the visible index and download from the same embedded records", ()
   assert.equal((section.match(/>Official source<\/a>/g) || []).length, 12);
   assert.match(section, /Venue facts checked November 15, 2026\./);
   assert.match(section, /Setting, time, weather and transport labels are Family Tripwise planning estimates\./);
-  assert.match(section, /Dollar prices: official, read November 1, 2026 \(LEGOLAND October 30; SeaWorld November 15\)\./);
+  assert.match(section, /Dollar prices: official, read December 4, 2026 \(zoo and Safari Park December 1; SeaWorld November 15\)\./);
   assert.match(section, /class="ds-cost-note"><strong>Family of 4 estimate \(2 adults, 2 kids aged 4 and 8; official prices\):<\/strong>/);
   assert.match(section, /id="download-san-diego-attraction-logistics"/);
   assert.match(section, /new Blob\(\[csv\]/);
@@ -155,4 +155,15 @@ test("preserves all-ages and teen technical indexability without requesting inde
   assert.match(evidence, /there is no verified technical indexing defect to repair/i);
   assert.match(evidence, /The teen page remains unchanged/);
   assert.doesNotMatch(evidence, /request indexing in GSC/i);
+});
+
+// 2026-12-04: the itinerary's answer-box basis line must carry the same price-read date as its header (integrity P2).
+test("the San Diego itinerary states one ticket-price read date", () => {
+  const itin = readFileSync(new URL("../site/family-itinerary/san-diego-with-kids.html", import.meta.url), "utf8");
+  const header = itin.match(/<strong>Prices checked:<\/strong> ([A-Z][a-z]+) (\d+), 2026/);
+  assert.ok(header, "expected the Prices checked header");
+  const basis = itin.match(/Estimate from official prices read ([A-Z][a-z]+) (\d+), 2026/);
+  assert.ok(basis, "expected the answer-box basis line");
+  assert.equal(basis[1].slice(0, 3), header[1].slice(0, 3));
+  assert.equal(basis[2], header[2]);
 });
