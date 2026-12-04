@@ -1,45 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-139ba8fa8e",
-      "city": "New York City",
-      "title": "This enchanting Harry Potter forest, 40 miles from NYC, feels like an open-air holiday village tucked in the woods — with Butterbeer, hot chocolate and 4,000 t…",
-      "links": [
-        {
-          "outlet": "Secret NYC",
-          "url": "https://secretnyc.co/harry-potter-forbidden-forest-westchester-christmas/",
-          "published": "2026-12-04T16:37Z"
-        }
-      ],
-      "first_seen": "2026-12-04T17:05Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "topic:holiday,lights,holidays"
-        ],
-        "novelty": [
-          "this year",
-          "new",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "place:wizarding world"
-        ]
-      },
-      "matched_terms": [
-        "holiday",
-        "lights",
-        "holidays",
-        "christmas",
-        "this year",
-        "new"
-      ],
-      "score": 7,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",

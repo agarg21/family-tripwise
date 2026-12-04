@@ -4095,6 +4095,12 @@
       ],
       "news": [
         {
+          "until": "2026-12-11",
+          "name": "Harry Potter forest trail",
+          "text": "after-dark woodland trail in Westchester (FDR State Park), to Jan 3. ≈ $172 to $180 for 2 adults + 2 kids (estimate; booking fees not shown), plus $15 parking booked ahead (ticket page and organiser, read Dec 4).",
+          "href": "#hp-forbidden-forest"
+        },
+        {
           "until": "2026-12-02",
           "name": "Tree lighting tonight",
           "text": "Rockefeller Center lighting event Wed Dec 2, 7 to 10 p.m. (main NBC show 8 p.m. ET); no public tickets. Streets around the tree close to traffic (NYC DOT, Dec 2). Small kids: watch on TV, visit another evening.",
@@ -5248,6 +5254,55 @@
               "url": "https://catskillmountainrailroad.com/polar-express-faq/"
             }
           ]
+        },
+        {
+          "id": "hp-forbidden-forest",
+          "name": "Harry Potter: A Forbidden Forest Experience",
+          "place": "Franklin D. Roosevelt State Park, Yorktown Heights, Westchester (north of the city, off Taconic State Parkway exit 16)",
+          "dates": "Open now to Jan 3, 2027, per the ticket page; timed entries start between 5:15 and 8:30 p.m. The page says Christmas dates were added, but showed no prices for Dec 24 or 25 when we looked.",
+          "table_when": "Now to Jan 3, evenings",
+          "answer_when": "now to Jan 3, evenings",
+          "start_on": "2026-12-04",
+          "end_on": "2027-01-03",
+          "free": false,
+          "cost_low": 172,
+          "cost_high": 180,
+          "cost_basis": "2 adults + 2 kids: Family Bundle $42.90 a person (at least 4 tickets, at most 2 adults), or $49.90 an adult and $39.90 a child under 16 as listed Dec 4",
+          "table_cost_note": "plus parking $15 online",
+          "cost_priced": "The ticket page listed adults $49.90, children under 16 $39.90 and a Family Bundle at $42.90 a person (at least 4 tickets, at most 2 adults); under 3 free. Its header also shows \"from $31.90\", so some times may cost less. Booking fees at checkout are not shown.",
+          "cost_note": "Entry is by timed ticket booked online; the organiser's page urges booking before times sell out.",
+          "kids": [
+            "A lit woodland trail after dark with creatures from the films and spots to practice spells, per NY State Parks' launch release (2022, the first season)",
+            "Hot chocolate with toasted marshmallows and Butterbeer on sale, per the ticket page (prices not shown)",
+            "Takes about 60 to 90 minutes; under 12s need an adult with them"
+          ],
+          "extra_label": "Parking",
+          "extra": "$15 booked online ahead or $20 on site, per the organiser; food and drinks extra.",
+          "watch": "Outside the city: you need a car or a ride. The organiser calls the trail stroller-accessible but says most of it is not a hard surface and can be uneven. It is an outdoor winter trail, so dress warm. Our tip for under 5s: the 5:15 p.m. entry is the earliest.",
+          "observed_on": "2026-12-04",
+          "sources": [
+            {
+              "label": "Fever ticket page: Harry Potter: A Forbidden Forest Experience, New York (read Dec 4)",
+              "url": "https://feverup.com/m/746151"
+            },
+            {
+              "label": "Organiser page: Forbidden Forest Experience, Westchester (read Dec 4)",
+              "url": "https://hpforbiddenforestexperience.com/westchester/"
+            },
+            {
+              "label": "NY State Parks event listing (read Dec 4)",
+              "url": "https://parks.ny.gov/visit/events/harry-potter-forbidden-forest-experience"
+            },
+            {
+              "label": "NY State Parks launch release (Aug 12, 2022; read Dec 4)",
+              "url": "https://parks.ny.gov/news/press-releases/new-york-state-parks-welcomes-harry-potter-forbidden-forest-experience-franklin"
+            },
+            {
+              "label": "Secret NYC, Dec 4 headline only, article not read (third party)",
+              "url": "https://secretnyc.co/harry-potter-forbidden-forest-westchester-christmas/"
+            }
+          ],
+          "extra_stale": "Parking (cheaper booked online ahead), food and drinks."
         },
         {
           "id": "amnh-origami-tree",

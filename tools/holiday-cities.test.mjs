@@ -162,7 +162,11 @@ test("NYC: published prices, what's free, and passed sessions leave", () => {
   assert.match(dec15, /≈ \$90 to \$122/);
   assert.doesNotMatch(dec15, /\$4 a ride|parking \$22/);
   assert.match(dec15, /Holiday Train \(tickets for ages 3 and up\) and parking; check live/);
-  const stale = holidayCityPage("new-york-city", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0]; // after the newest NYC price reads (Dec 3: Met tree; Dec 1: AMNH tree; Nov 30: Lightscape, Bryant Park rink) go stale
+  // Harry Potter forest (Fever ticket page read Dec 4): Family Bundle $42.90 x 4 to adult/child $49.90/$39.90; shown to its Jan 3 end.
+  assert.equal(n["hp-forbidden-forest"].cost_low, Math.round(4 * 42.9));
+  assert.equal(n["hp-forbidden-forest"].cost_high, Math.round(2 * 49.9 + 2 * 39.9));
+  assert.match(holidayCityPage("new-york-city", data, "2027-01-03").match(/<article id="hp-forbidden-forest"[\s\S]*?<\/article>/)[0], /≈ \$172 to \$180/);
+  const stale = holidayCityPage("new-york-city", data, "2027-01-04").match(/<main[\s\S]*<\/main>/)[0]; // after the newest NYC price reads (Dec 4: Harry Potter forest, ends Jan 3; Dec 3: Met tree; Dec 1: AMNH tree; Nov 30: Lightscape, Bryant Park rink) go stale
   assert.doesNotMatch(stale, /\$\d/);
   assert.match(stale, /Free with your own skates/);
   assert.equal(openEvents(nyc, "2027-03-01").length, 0);
