@@ -1,6 +1,43 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-56ab3fd280",
+      "city": "San Diego",
+      "title": "Ocean Beach prepares its crooked tree for their annual holiday parade",
+      "links": [
+        {
+          "outlet": "FOX 5 San Diego (local news)",
+          "url": "https://fox5sandiego.com/news/local-news/ocean-beach-holiday-parade-tree/",
+          "published": "2026-12-04T03:51Z"
+        }
+      ],
+      "first_seen": "2026-12-04T04:04Z",
+      "signals": {
+        "fit": [
+          "city:San Diego",
+          "family:family",
+          "topic:holiday,parade,tree lighting"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:saturday",
+          "place:ocean beach"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "holiday",
+        "parade",
+        "tree lighting"
+      ],
+      "score": 8,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
