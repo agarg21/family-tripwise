@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-04 transactions=7
-run: {id: 2026-12-04T14:04:28Z, started_at: 2026-12-04T14:04:28Z}
-last_public_release: e384f9dc SD kids page + itinerary ticket prices re-read Dec 4 (live)
+today: 2026-12-04 transactions=8
+run: none
+last_public_release: 81cd43f3 Orlando Lake Eola re-read Dec 4: tree lighting tonight + nightly tree show to Jan 6 (live)
 active: none
 
 ## Holds (what, unblock)
@@ -28,6 +28,7 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 33 in 11-30 snapshot (109 page rows; 11-29 had 195) | ≥7 |
 
 ## Last run
+- 12-04 14:04Z G16 trend (2 Orlando flags): Lake Eola city pages re-read Dec 4 (tree lighting, snow, train, Santa unchanged; new on card: Eola Wonderland light-and-music tree show nightly to Jan 6; movies East Lawn). Card checked Dec 4; news line Dec 4 only + Dec 5-6 weekend line. Live 81cd43f3. Integrity c2 PASS, persona 4.05 (clarity 5/4/4), design 4.0. Sensory Night Dec 13 lead (no time). NEXT: RC flag Dec 5, 3 trend flags, holds due.
 - 12-04 13:05Z Muse 12-04 answered (6 Qs): GSC Dec 3 run was late, not failed (12-04 snapshot: 42 clicks/7,817 impr, 121/184 indexed); Vail Dec 2 artifact row routed as DR4; NYC/LV Dec 2 receipts move still open (G18, before Dec 8); lapsed cards drop at build. HOLDS/QUEUE trimmed. NPS flag: residents-only wording, no free day to Jan 31, no page uses it; flag deleted. NEXT: G18 NYC/LV re-price onto Dec 2 receipts, RC flag Dec 5.
 - 12-04 12:04Z G09w flag LEGOLAND CA package: banner only ("Last Chance" Cyber Week, up to $110), matches Nov 30 read (ends Dec 6); no change; flag deleted. Trend flag SA vouchers closed (not travel). NEXT: NPS flag (wording only), RC flag Dec 5, holds due.
 - 12-04 11:04Z G09w flag Club Med: offer page read Dec 4: book by Jan 5, 2027 (was Jan 4); early-summer wording dropped; Cyber Sale gone. Card update on q/G09w-clubmed: integrity PASS_WITH_P3 (c2), design 4.0, persona 3.4 (clarity 4/4/4; unpriced, usefulness 3, share 2) -> held for O56 (HOLDS). Flag deleted. NEXT: remaining flags (Legoland CA, NPS, RC from Dec 5), holds due.
