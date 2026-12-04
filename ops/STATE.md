@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-04 transactions=0
-run: {id: 2026-12-04T05:04Z, started_at: 2026-12-04T05:04Z}
-last_public_release: 2a650e36 SD itinerary zoo hours Dec 2-17 + zoo $ on Dec 1 read (live)
+today: 2026-12-04 transactions=1
+run: none
+last_public_release: 43e693e2 SD OB Holiday Parade card + /this-week/ + Boston empty Free bullet fix (live)
 active: none
 
 ## Holds (what, unblock)
@@ -28,8 +28,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 33 in 11-30 snapshot (109 page rows; 11-29 had 195) | ≥7 |
 
 ## Last run
+- 12-04 05:04Z G16 trend flag t-56ab3fd280: OB Holiday Parade verified on organizer (OB Community Foundation) + OB MainStreet pages Dec 4: Sat Dec 5, tree 5 p.m., parade 5:05, Newport Ave, no ticket listed; card + New this season line on SD Christmas page, /this-week/ item (expires Dec 5). Also fixed Boston's empty 'Free:' answer bullet (date rollover). Live 43e693e2. Integrity PASS (cycle 2, P2 free:false markup fixed), persona 4.2 (clarity 4/5/4), design 4.3. Daily this-week refresh included. NEXT: Mt Bachelor notice ends Dec 4 (seo-qa 7-day warn), RC flag Dec 5, holds due.
 - 12-04 04:03Z G16 hold: SD itinerary zoo hours re-read Dec 3 (plan-your-visit: 9-5 shown Dec 2-17; was 'only through Nov 25'); zoo ticket row moved to the Dec 1 re-read (unchanged $), cost card 'zoo Dec 1'. Live 2a650e36. Integrity PASS_WITH_P3, persona 4.08 (clarity 4/5/4), design 4.14. NEXT: trend flag t-56ab3fd280 (OB crooked tree parade, SD), RC flag Dec 5, holds due.
 - 12-04 03:04Z G16 trend flag: Animal Kingdom holiday (WESH): article fetch not granted; Disney AK + events-tours pages (Dec 4) show no holiday experiences or extra hours; not verifiable, no public change; flag closed, hold Dec 10. NEXT: RC flag Dec 5, holds due.
 - 12-04 02:05Z G16: DC National Christmas Tree card: table 'when' drops 'lighting Dec 3 (lottery)', Good to know now 'open before visits start Dec 5', start_on Dec 5 (HOLDS 'lighting text: edit Dec 4'). Live 65238fc6. Integrity PASS_WITH_P3, persona 4.0 (clarity 4/4/4), design 4.0. NYC Wreath Interpretations flag: 2026 event page client_error (no retry), held to Dec 11. NEXT: Animal Kingdom trend flag, RC flag Dec 5, holds due.
 - 12-04 01:04Z G16 trend flags: SD December Nights (KPBS) official page re-read Dec 4: Dec 4 4-10, Dec 5 noon-10, free, no rain/cancellation notice; unchanged, page stands, no public change. NYC scam-call flag closed (off-topic). NEXT: RC flag Dec 5, holds due.
-- 12-04 00:04Z G16 hold: Orlando Christmas Now Snowing ride $ and Gaylord day parking $ (Nov 4 reads, would hide Dec 5) re-read Dec 3 on celebrationtowncenter.com + Gaylord FAQ: unchanged (skating $15/30 min, train $10, wagon $7 pp, carriage $85 up to 4; parking $38 self/$55 valet + tax per entry); now show to Jan 2. Live d155b1e7. Integrity PASS_WITH_P3, persona 3.83 (clarity 4/4/4; D34), design 4.0. NEXT: RC flag Dec 5, 2 new trend flags, holds due.
