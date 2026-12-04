@@ -12,3 +12,6 @@ Decisions:
 - Krampus Parade: no official 2026 page found, so no date, time, route or closure can be published as fact. News describes it as a horned-demon procession at night; even if verified it would be a "skip with small kids" note, not a card. Event is tonight only (Fri Dec 4), so it drops. No card, no post.
 - Cedar Lakes Estate: a paid rural resort stay about 90 minutes from NYC (curling, saunas, igloo dinners, cabins), not an NYC holiday event; outside the NYC Christmas page's scope. No card.
 - Left in flags.json: t-f99bc0e431 (New Braunfels Renaissance Faire, two December weekends) for the next run.
+
+## 2026-12-04 21:05Z: flag t-d09385d70b (San Antonio Current, security firm cancels for the Krampus Parade party)
+- Same event as above (tonight only, Fri Dec 4; no official 2026 page). A news story about the organiser's security vendor, not a family outing; nothing to verify or publish. Closed without a fetch; no card, no post.
