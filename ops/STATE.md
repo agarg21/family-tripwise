@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-03 transactions=19
-run: {id: 2026-12-04T01:04Z, started_at: 2026-12-04T01:04Z}
+today: 2026-12-03 transactions=20
+run: none
 last_public_release: d155b1e7 Orlando Now Snowing rides + Gaylord parking re-read Dec 3 (live)
 active: none
 
@@ -28,8 +28,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 33 in 11-30 snapshot (109 page rows; 11-29 had 195) | ≥7 |
 
 ## Last run
+- 12-04 01:04Z G16 trend flags: SD December Nights (KPBS) official page re-read Dec 4: Dec 4 4-10, Dec 5 noon-10, free, no rain/cancellation notice; unchanged, page stands, no public change. NYC scam-call flag closed (off-topic). NEXT: RC flag Dec 5, holds due.
 - 12-04 00:04Z G16 hold: Orlando Christmas Now Snowing ride $ and Gaylord day parking $ (Nov 4 reads, would hide Dec 5) re-read Dec 3 on celebrationtowncenter.com + Gaylord FAQ: unchanged (skating $15/30 min, train $10, wagon $7 pp, carriage $85 up to 4; parking $38 self/$55 valet + tax per entry); now show to Jan 2. Live d155b1e7. Integrity PASS_WITH_P3, persona 3.83 (clarity 4/4/4; D34), design 4.0. NEXT: RC flag Dec 5, 2 new trend flags, holds due.
 - 12-03 23:04Z G16 hold: NYC NYBG Train Show price (Nov 3 read, would hide Dec 4) re-read Dec 3 on the admission page: adult $35, child 2-12 $15, under 2 free, one price (weekend $39/$17 gone) -> ≈ $100 for 4 (hides Jan 3); show/ticket-info pages client_error (no retry). Live ece4b183. Integrity PASS_WITH_P3, persona 3.92 (clarity 4/4/4; guide bar), design 4.57. NEXT: RC flag Dec 5, holds due.
 - 12-03 22:05Z G19 P2: Kid ticket tile now leads with a kids-ski-free week on now or within 14 days (unconditional, age-limited, <=14-day dated range from the resort's own page; drops the day after): Stratton 'Free Dec 5-11', Crystal + Schweitzer 'Free Dec 12-18'; other days follow. Live fa4073cd. Integrity c2 PASS_WITH_P3, persona 3.92 (clarity 4/4/4; guide bar), design 4.0. RC flag held to Dec 5 (weekly limit). NEXT: RC flag Dec 5, holds due.
 - 12-03 21:04Z G16 hold: NYC Brookfield Place Santa selfies (starts Dec 5) event page read Dec 3: Winter Garden; Tue-Sat 10-2 and 4-7, Sun 10-2 and 4-6, closed Mon; QR virtual queue from 15 min before; own phone/camera. Card, table row, Eve line updated. Live 7b5e2ab6. Integrity c1 FAIL (P0: sed also put the hours on 2 Bass Pro Eve lines; reverted + test) -> c2 PASS_WITH_P3; persona 4.33 (clarity 5/4/4); design 4.14. 3 SA trend flags closed (beer, toy prices, Waymo). NEXT: RC flag Dec 5, holds due.
-- 12-03 20:04Z G09w Atlantis flags: watch Dec 3 shows Cyber Week sale now book by Dec 17, credit $250 from 4 nights (was 5), Cove up to 30% + $300; offer-page fetch not granted (no retry), /specials read. Record updated on q/G09w-atlantis-dec17 (supersedes the Dec 8 branch), tests/seo-qa/browser-check green; held, no reviews: unpriced, persona fail expected (O56). Fall Into Paradise + Club Med countdown flags closed. NEXT: new trend flag, RC flag Dec 5, holds due.
