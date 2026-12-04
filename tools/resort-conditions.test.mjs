@@ -647,11 +647,17 @@ test("A target opening date gets a neutral chip on the day, never 'Opening day'"
 
 test("Conditions-permitting openings (Alta, Holiday Valley) get the neutral chip on the day; Alta's read is dated Nov 24", () => {
   const data = resortData();
+  // Without a same-day code read (deploy failure 12-04: Holiday Valley's 1:42pm read, 0 of 13 lifts, led instead).
   for (const [slug, day] of [["alta", "2026-11-25"], ["holiday-valley", "2026-12-04"]]) {
-    const html = resortPage(slug, data, day);
+    const html = resortPage(slug, data, day, null, new Date(`${day}T15:00:00Z`), { resorts: {} });
     assert.match(html, /Target opening day/, slug);
     assert.doesNotMatch(html, />Opening day</, slug);
   }
+  // A same-day code read showing no lifts turning leads on a target day, so a postponed opening is never hidden.
+  const hv = { resorts: { "holiday-valley": { url: "https://www.holidayvalley.com/snow-report/", read_at: "2026-12-04T18:42:24.271Z", read_et: { date: "2026-12-04", time: "13:42" }, lifts: [0, 13], evidence: { lifts: "0 of 13 OPEN LIFTS" } } } };
+  const hvHtml = resortPage("holiday-valley", data, "2026-12-04", null, new Date("2026-12-04T19:00:00Z"), hv);
+  assert.match(hvHtml, /No lifts open \(0 of 13\)/);
+  assert.doesNotMatch(hvHtml, /Target opening day/);
   const alta = visible(resortPage("alta", data, "2026-11-25"));
   assert.match(alta, /no UTA ski bus that day/);
   assert.match(visible(resortPage("alta", data, "2026-11-24")), /read\u00a0?\s?Nov\s?24/);

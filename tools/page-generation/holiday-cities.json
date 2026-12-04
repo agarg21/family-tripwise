@@ -4844,9 +4844,40 @@
           "id": "macys-santaland",
           "name": "Macy's Santaland",
           "place": "Macy's Herald Square, Midtown Manhattan",
-          "dates": "Opens in November; Macy's release gives no opening or closing date. Book free from Friday, Nov 20, up to 7 days before your visit.",
-          "table_when": "Opens in Nov; book from Nov 20",
-          "answer_when": "book from Nov 20",
+          "dates": [
+            "Macy's release says it opens in November and gives no closing date.",
+            {
+              "text": "Book free from Friday, Nov 20, up to 7 days before your visit.",
+              "until": "2026-11-20"
+            },
+            {
+              "text": "Macy's said free bookings open from Nov 20; each slot is released 7 days before the visit.",
+              "from": "2026-11-21",
+              "until": "2026-12-24"
+            }
+          ],
+          "table_when": [
+            {
+              "text": "Opens in Nov; book from Nov 20",
+              "until": "2026-11-20"
+            },
+            {
+              "text": "Free slots open 7 days ahead",
+              "from": "2026-11-21",
+              "until": "2026-12-24"
+            }
+          ],
+          "answer_when": [
+            {
+              "text": "book from Nov 20",
+              "until": "2026-11-20"
+            },
+            {
+              "text": "free slots open 7 days ahead",
+              "from": "2026-11-21",
+              "until": "2026-12-24"
+            }
+          ],
           "start_on": "2026-11-20",
           "end_on": "2026-12-24",
           "end_unconfirmed": true,
@@ -6227,6 +6258,11 @@
             },
             {
               "text": "Dec 21 and 28 are not free Mondays.",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "Dec 28 is not a free Monday.",
+              "from": "2026-12-22",
               "until": "2026-12-28"
             },
             "Security screening at entry: walk through scanners at the East and West Gates; bags and strollers may be inspected. Leave outside food and drinks at home."
@@ -6614,7 +6650,21 @@
           "cost_note": "Children 2 and under are free; everyone 3 and up needs a ticket.",
           "cost_priced": "$27 online at least 48 hours ahead; $32 within 48 hours or at the door.",
           "watch": [
-            "Some dates close at 5 p.m.; Dec 24 and 31 have holiday hours, times not shown. The page doesn't mention strollers.",
+            {
+              "text": "Some dates close at 5 p.m.; Dec 24 and 31 have holiday hours, times not shown.",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "Some dates close at 5 p.m.; Dec 31 has holiday hours, times not shown.",
+              "from": "2026-12-25",
+              "until": "2026-12-31"
+            },
+            {
+              "text": "Some dates close at 5 p.m.",
+              "from": "2027-01-01",
+              "until": "2027-01-03"
+            },
+            "The page doesn't mention strollers.",
             {
               "text": "Santa photos are a separate Navy Pier event (to Dec 24).",
               "until": "2026-12-24"

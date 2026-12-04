@@ -844,3 +844,23 @@ test("Orlando Now Snowing rides and Gaylord parking keep their Dec 3 re-read pri
   const late = holidayCityPage("orlando", undefined, "2027-01-03");
   if (late.includes('id="ice-gaylord"')) assert.doesNotMatch(card(late, "ice-gaylord"), /\$38/);
 });
+
+test("Single past dates step down (Dec 4 sweep): Macy's booking date, Lincoln Park non-free Mondays, WonderFest holiday hours", () => {
+  const card = (slug, id, d) => holidayCityPage(slug, undefined, d).match(new RegExp(`id="${id}"[\\s\\S]*?<\\/article>`))[0];
+  const macys = card("new-york-city", "macys-santaland", "2026-12-04");
+  assert.match(macys, /Free slots open 7 days ahead/);
+  assert.match(macys, /said free bookings open from Nov 20; each slot is released 7 days before the visit\./);
+  assert.match(card("new-york-city", "macys-santaland", "2026-11-21"), /Free slots open 7 days ahead/);
+  assert.doesNotMatch(macys, /book from Nov 20|Book free from Friday/);
+  assert.match(card("new-york-city", "macys-santaland", "2026-11-20"), /book from Nov 20/);
+  const lpz = (d) => card("chicago", "zoolights", d);
+  assert.match(lpz("2026-12-21"), /Dec 21 and 28 are not free Mondays\./);
+  assert.match(lpz("2026-12-22"), /Dec 28 is not a free Monday\./);
+  assert.doesNotMatch(lpz("2026-12-22"), /Dec 21 and 28/);
+  const wf = (d) => card("chicago", "winter-wonderfest", d);
+  assert.match(wf("2026-12-24"), /Dec 24 and 31 have holiday hours/);
+  assert.match(wf("2026-12-25"), /Dec 31 has holiday hours/);
+  assert.doesNotMatch(wf("2026-12-25"), /Dec 24 and 31/);
+  assert.match(wf("2027-01-01"), /Some dates close at 5 p\.m\. The page doesn&#39;t mention strollers\./);
+  assert.doesNotMatch(wf("2027-01-01"), /holiday hours/);
+});
