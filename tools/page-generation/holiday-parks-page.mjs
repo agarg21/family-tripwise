@@ -29,7 +29,7 @@ export const priceIsFresh = (park, today = easternDate()) => ageDays(priceObserv
 export function validateHolidayParks(data, today = easternDate()) {
   const errors = [];
   for (const p of data.parks) {
-    for (const key of ["id", "name", "place", "event", "dates", "price_note", "extra", "watch", "source_label", "source_url"]) if (!p[key]) errors.push(`${p.id}: missing ${key}`);
+    for (const key of ["id", "name", "place", "event", "dates", "price_note", "extra", "source_label", "source_url"]) if (!p[key]) errors.push(`${p.id}: missing ${key}`);
     for (const key of ["start_on", "end_on", "observed_on"]) if (!ISO.test(p[key] ?? "")) errors.push(`${p.id}: bad ${key}`);
     if (!["included", "separate"].includes(p.admission)) errors.push(`${p.id}: admission`);
     if (!(p.ticket_each > 0)) errors.push(`${p.id}: ticket_each`);
@@ -43,6 +43,9 @@ export function validateHolidayParks(data, today = easternDate()) {
 
 export const openParks = (data, today = easternDate()) => data.parks.filter((p) => today <= p.end_on).sort((a, b) => a.ticket_each - b.ticket_each || a.name.localeCompare(b.name));
 
+// A card shows "Good to know" only when it has a note or a live tip (Dec 4 P3: a lone "no parking price" belongs under Costs extra).
+const goodToKnow = (p, today) => [p.watch ? e(p.watch) : "", p.tip && today <= p.tip_until ? `${e(p.tip)}${priceIsFresh(p, today) ? ` ${e(p.tip_price)}` : ""}` : ""].filter(Boolean).join(" ");
+
 function card(p, today) {
   const priceSource = p.price_source_url ? `<a href="${e(p.price_source_url)}">${e(p.price_source_label)}</a> (price, read ${short(p.price_observed_on)})` : "";
   return `          <article id="${e(p.id)}" class="holiday-card">
@@ -54,8 +57,8 @@ function card(p, today) {
             <p><strong>Costs extra:</strong> ${e(p.extra)}</p>
             <details class="ds-card-more"><summary>Ticket details, tips and sources</summary>
             <p><strong>Ticket:</strong> ${p.admission === "included" ? "the event comes with a regular park ticket." : "this event has its own ticket."}${priceIsFresh(p, today) ? ` ${e(p.price_note)}` : ""}</p>
-            <p><strong>Good to know:</strong> ${e(p.watch)}${p.tip && today <= p.tip_until ? ` ${e(p.tip)}${priceIsFresh(p, today) ? ` ${e(p.tip_price)}` : ""}` : ""}</p>
-            <p class="holiday-source"><a href="${e(p.source_url)}">${e(p.source_label)}</a> (read ${short(p.observed_on)})${priceSource ? ` · ${priceSource}` : ""}${p.date_note ? `. ${e(p.date_note)}` : ""}</p>
+${goodToKnow(p, today) ? `            <p><strong>Good to know:</strong> ${goodToKnow(p, today)}</p>
+` : ""}            <p class="holiday-source"><a href="${e(p.source_url)}">${e(p.source_label)}</a> (read ${short(p.observed_on)})${priceSource ? ` · ${priceSource}` : ""}${p.date_note ? `. ${e(p.date_note)}` : ""}</p>
             </details>
           </article>`;
 }
