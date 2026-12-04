@@ -1,6 +1,44 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-a1d6597973",
+      "city": "New York City",
+      "title": "44th Annual Wreath Interpretations Exhibit on display at Central Park's Arsenal Gallery",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/44th-annual-wreath-interpretations-exhibit-on-display-at-central-parks-arsenal-gallery/",
+          "published": "2026-12-04T00:14Z"
+        }
+      ],
+      "first_seen": "2026-12-04T01:14Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:all ages",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "new",
+          "opens",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:central park"
+        ]
+      },
+      "matched_terms": [
+        "all ages",
+        "holiday",
+        "new",
+        "opens"
+      ],
+      "score": 9,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
