@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {calculateAdmissionBudget} from '../src/shared/admission-budget.mjs';
 import {admissionTariffs} from './page-generation/orlando-activity-data.mjs';
-const task={travelerAges:[30,35,2,13],asOf:'2026-11-20',visitDate:'2026-11-22'};
+const task={travelerAges:[30,35,2,13],asOf:'2026-12-04',visitDate:'2026-12-06'};
 
 test('sparse party cannot hide missing travelers behind a custom iterator',()=>{
   const ages=[30,,13];let called=false;
@@ -36,7 +36,7 @@ test('accessor indices and custom prototypes are rejected without executing gett
 test('ordinary arrays retain complete-party arithmetic and detached result ownership',()=>{
   const before=JSON.stringify(admissionTariffs),result=calculateAdmissionBudget(admissionTariffs,task);
   const rows=Object.fromEntries(result.records.map(r=>[r.id,r]));
-  assert.deepEqual(['science-center','crayola','mennello','leu','gatorland'].map(id=>rows[id].publishedAdmissionSubtotalCents),[10700,9297,1900,4000,10497]);
+  assert.deepEqual(['science-center','crayola','mennello','leu','gatorland'].map(id=>rows[id].publishedAdmissionSubtotalCents),[10700,9297,1900,4000,11097]);
   assert.deepEqual(result.travelerAges,task.travelerAges);
   for(let size=1;size<=14;size++) {
     const ages=Array(size).fill(30),out=calculateAdmissionBudget(admissionTariffs,{...task,travelerAges:ages});

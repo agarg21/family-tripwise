@@ -7,21 +7,21 @@ import { compareOrlandoAdmission, admissionCliArguments } from "./orlando-admiss
 import { activities, admissionTariffs, checkedOn, seaLifeTicket } from "./page-generation/orlando-activity-data.mjs";
 import { orlandoActivityPage } from "./page-generation/orlando-activity-page.mjs";
 
-const task = { travelerAges:[30,35,2,13], asOf:"2026-11-20", visitDate:"2026-11-22" };
+const task = { travelerAges:[30,35,2,13], asOf:"2026-12-04", visitDate:"2026-12-06" };
 const byId = result => Object.fromEntries(result.records.map(record => [record.id,record]));
 
 test("legacy family examples equal all maintained numeric page budgets", () => {
   const rows = byId(compareOrlandoAdmission({...task,travelerAges:[30,35,3,10]}));
   for (const row of activities) assert.equal(rows[row.id].publishedAdmissionSubtotalCents, row.budget === null ? null : Math.round(row.budget*100), row.id);
-  assert.equal(checkedOn,"2026-11-20");
+  assert.equal(checkedOn,"2026-12-04");
   assert.equal(seaLifeTicket.checked_on,"2026-10-13");
 });
 
 test("two adults with ages two and thirteen cross distinct ticket boundaries", () => {
   const rows = byId(compareOrlandoAdmission(task));
-  assert.deepEqual(["science-center","crayola","mennello","leu","gatorland"].map(id=>rows[id].publishedAdmissionSubtotalCents),[10700,9297,1900,4000,10497]);
+  assert.deepEqual(["science-center","crayola","mennello","leu","gatorland"].map(id=>rows[id].publishedAdmissionSubtotalCents),[10700,9297,1900,4000,11097]);
   assert.deepEqual(rows["science-center"].guests.map(g=>g.ticket),["Standard adult","Standard adult","Youth","Teen"]);
-  assert.equal(rows.gatorland.guests[3].cents,3499);
+  assert.equal(rows.gatorland.guests[3].cents,3699);
   assert.equal(rows.crayola.guests[2].cents,0);
 });
 
@@ -49,7 +49,7 @@ test("all child boundaries retain exact cents and explicit free bands", () => {
     assert.equal(rows.crayola.guests[1].cents,age<3?0:3099);
     assert.equal(rows.mennello.guests[1].cents,age<6?0:age<18?300:800);
     assert.equal(rows.leu.guests[1].cents,age<4?0:age<18?1000:1500);
-    assert.equal(rows.gatorland.guests[1].cents,age<3?0:age<13?2499:3499);
+    assert.equal(rows.gatorland.guests[1].cents,age<3?0:age<13?2699:3699);
     assert.equal(rows["science-center"].guests[1].cents,age<2?null:age<13?2200:age<18?2700:2900);
   }
 });
@@ -76,8 +76,8 @@ test("standard rate is not silently replaced by a conditional senior concession"
 });
 
 test("freshness boundary is separate from arithmetic and never implies dated availability", () => {
-  const fresh = byId(compareOrlandoAdmission({...task,visitDate:"2026-12-03"}));
-  const stale = byId(compareOrlandoAdmission({...task,visitDate:"2026-12-04"}));
+  const fresh = byId(compareOrlandoAdmission({...task,visitDate:"2026-12-17"}));
+  const stale = byId(compareOrlandoAdmission({...task,visitDate:"2026-12-18"}));
   assert.equal(fresh.crayola.status,"published-subtotal-not-quote");
   assert.equal(stale.crayola.status,"historical-subtotal-needs-recheck");
   assert.equal(stale.crayola.publishedAdmissionSubtotalCents,9297);
@@ -109,7 +109,7 @@ test("result changes cannot mutate maintained rates, party or exclusions", () =>
 });
 
 test("offline CLI is reproducible and rejects duplicate, empty or unknown arguments", () => {
-  const args=["--ages","30,35,2,13","--as-of","2026-11-20","--visit-date","2026-11-22"];
+  const args=["--ages","30,35,2,13","--as-of","2026-12-04","--visit-date","2026-12-06"];
   assert.deepEqual(admissionCliArguments(args),task);
   const output=JSON.parse(execFileSync(process.execPath,["tools/orlando-admission-budget.mjs",...args],{encoding:"utf8"}));
   assert.deepEqual(output,compareOrlandoAdmission(task));

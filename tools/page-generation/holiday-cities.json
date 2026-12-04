@@ -930,7 +930,7 @@
           "until": "2027-01-31"
         }
       ],
-      "check_note": "SeaWorld and LEGOLAND prices come from our last price reads; Gatorland and Crayola from Nov 20, dated on each card.",
+      "check_note": "SeaWorld and LEGOLAND prices come from our last price reads; Gatorland and Crayola from Dec 4, dated on each card.",
       "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card.",
       "hero_slug": "lake-eola-fountain-night-2016",
       "hero_position": "50% 28%",
@@ -1361,10 +1361,10 @@
           "start_on": "2026-12-05",
           "end_on": "2026-12-20",
           "table_when": "Weekends, Dec 5 to 20",
-          "cost_low": 120,
-          "cost_high": 120,
-          "cost_basis": "$34.99 adults, $24.99 ages 3 to 12, before $3 off each online; 2 and under free",
-          "cost_read": "price checked Nov 20",
+          "cost_low": 128,
+          "cost_high": 128,
+          "cost_basis": "$36.99 adults, $26.99 ages 3 to 12, before $3 off each online; 2 and under free",
+          "cost_read": "price checked Dec 4",
           "kids": [
             "Holiday characters, music and treats",
             "Gator park open 10 a.m. to 5 p.m., so it's a daytime outing",
@@ -1378,9 +1378,10 @@
           "cost_note": "Included with regular admission, per Kissimmee's tourism board.",
           "watch": "Dates come from Kissimmee's tourism board and Visit Orlando; Gatorland's events page still showed Halloween when we looked in early November. Mostly outdoors.",
           "observed_on": "2026-11-20",
+          "price_observed_on": "2026-12-04",
           "sources": [
             {
-              "label": "Gatorland hours and prices (read Nov 20)",
+              "label": "Gatorland hours and prices (read Dec 4)",
               "url": "https://www.gatorland.com/plan-your-visit/hours-and-prices/"
             },
             {
@@ -1404,7 +1405,7 @@
           "cost_low": 124,
           "cost_high": 124,
           "cost_basis": "$30.99 each plus tax; 2 and under free",
-          "cost_read": "price checked Nov 20",
+          "cost_read": "price checked Dec 4",
           "kids": [
             "Holiday crafts, a scavenger hunt and a crayon character in holiday dress",
             "Mail a letter to Santa; a singing Christmas tree and a 10-minute singing light show",
@@ -1426,17 +1427,18 @@
           "cost_note": "Orlando's tourism board says it's included with admission; Crayola's page doesn't say so outright. Children under 15 need an adult with them (FAQ, Oct 27).",
           "watch": "Indoors. Crayola's page doesn't mention Santa himself.",
           "observed_on": "2026-11-20",
+          "price_observed_on": "2026-12-04",
           "sources": [
             {
               "label": "Crayola event page (read Nov 20)",
               "url": "https://www.crayolaexperience.com/orlando/things-to-do/colorful-christmas"
             },
             {
-              "label": "Crayola prices (read Nov 20)",
+              "label": "Crayola prices (read Dec 4)",
               "url": "https://www.crayolaexperience.com/orlando/plan-your-visit/faqs"
             },
             {
-              "label": "Crayola hours (read Nov 20)",
+              "label": "Crayola hours (read Dec 4)",
               "url": "https://www.crayolaexperience.com/orlando/plan-your-visit/hours"
             },
             {
