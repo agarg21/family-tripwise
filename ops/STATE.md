@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-04 transactions=6
-run: {id: 2026-12-04T13:05Z, started_at: 2026-12-04T13:05Z}
+today: 2026-12-04 transactions=7
+run: none
 last_public_release: e384f9dc SD kids page + itinerary ticket prices re-read Dec 4 (live)
 active: none
 
@@ -11,7 +11,7 @@ active: none
 - Dated holds and re-reads: ops/HOLDS.md. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
 - Each run, at claim (step 3): if https://familytripwise.com/release.json sha is newer than last_public_release (owner-session releases skip STATE), record it in the claim commit.
 - Each run, before any ops commit: `node --test tools/ops-state.test.mjs` (QUEUE ≤12 KB; trim finished history, don't append).
-- Muse 2026-12-03 answered (reviews/responses/2026-12-03-response.md). Until O55: no new OWNER lines; new owner asks go in that day's response "Asks".
+- Muse 2026-12-04 answered (reviews/responses/2026-12-04-response.md; ask A1 HOLDS 24 KB). Until O55: no new OWNER lines; new owner asks go in that day's response "Asks".
 - P3 fixes (one per run): untouched past single dates on Christmas pages (convert to dated parts: Lincoln Park 'Dec 21 and 28 not free Mondays', WonderFest 'Dec 24 and 31 holiday hours', Dec 25 'Not listed/Closed Dec 24 and 25', Macy's 'book from Nov 20'; Orlando kids Crayola Thanksgiving); Six Flags GA Good to know now only "no parking price" (merge into Costs extra); SD jungle-bells/wild-holidays observed_on Nov 1 older than any source (separate item: shifts clocks); SD kids page zoo $ still "checked November 1" (same $); Grand Central train show expiry (runs to Feb 21: re-verify); BF soonest label "Earliest posted deadline" vs earlier unpriced line (persona P3: "Earliest priced deadline"). Ended deal pages: <title>/og:title ended marker; 4 v1 cruise ended pages onto the O54 template; one h1 label.
 - /this-week/: first run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4). SD where-to-stay Coronado ferry 'read Nov 1' (upgrade-page-data ~1528): re-date to Dec 4 read (P3).
 - Zernio: FB only. Skips: Six Flags GA P2s; LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
@@ -28,8 +28,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 33 in 11-30 snapshot (109 page rows; 11-29 had 195) | ≥7 |
 
 ## Last run
+- 12-04 13:05Z Muse 12-04 answered (6 Qs): GSC Dec 3 run was late, not failed (12-04 snapshot: 42 clicks/7,817 impr, 121/184 indexed); Vail Dec 2 artifact row routed as DR4; NYC/LV Dec 2 receipts move still open (G18, before Dec 8); lapsed cards drop at build. HOLDS/QUEUE trimmed. NPS flag: residents-only wording, no free day to Jan 31, no page uses it; flag deleted. NEXT: G18 NYC/LV re-price onto Dec 2 receipts, RC flag Dec 5.
 - 12-04 12:04Z G09w flag LEGOLAND CA package: banner only ("Last Chance" Cyber Week, up to $110), matches Nov 30 read (ends Dec 6); no change; flag deleted. Trend flag SA vouchers closed (not travel). NEXT: NPS flag (wording only), RC flag Dec 5, holds due.
 - 12-04 11:04Z G09w flag Club Med: offer page read Dec 4: book by Jan 5, 2027 (was Jan 4); early-summer wording dropped; Cyber Sale gone. Card update on q/G09w-clubmed: integrity PASS_WITH_P3 (c2), design 4.0, persona 3.4 (clarity 4/4/4; unpriced, usefulness 3, share 2) -> held for O56 (HOLDS). Flag deleted. NEXT: remaining flags (Legoland CA, NPS, RC from Dec 5), holds due.
 - 12-04 10:05Z G16 hold: SD kids page + itinerary ticket $ re-read Dec 4 (Birch, NCM, Fleet, ferry, Belmont, LEGOLAND help article; all unchanged; zoo/Safari from Dec 1 read). Re-dated table/header/facts; itinerary basis line fixed (integrity c1 P2) + test. Live e384f9dc. Integrity PASS_WITH_P3 (c2), persona 4.25 / 4.0 (clarity all ≥4), design 4.0. NEXT: RC flag Dec 5, holds due.
 - 12-04 09:04Z G09w hold: Busch Gardens Tampa Fun Card relisted (Holiday Sale $104.99, was $94.99 to Nov 27; file name ends Dec 6): family of 4, 2 days ≈ $576 → $420, save ≈ $156 (27%); leads /deals/; OG image regenerated. Live efda1f33. Integrity PASS (c2), persona 4.07 (clarity 5/5/4), design 4.14. NEXT: RC flag Dec 5, holds due.
-- 12-04 08:05Z G16/G13 hold: DC itinerary facts re-read Dec 4 (11 official pages): NMNH cafés now Ocean Terrace 11:30-2, Atrium 11-3 (Day 1 lunch fixed); Zoo indoor closing conflict shown (hours page 4 p.m. vs visit/FAQ 3:30, plan 3:30) + construction notice; NASM no outside food, re-entry needs new pass; NMAH hours from undated fact sheet (visit page silent). Live cad6a760. Integrity PASS_WITH_P3 (c2), persona 3.67 (clarity 4/4/4), design 4.0. NEXT: RC flag Dec 5, holds due.

@@ -26,24 +26,6 @@
       "added_count": 0,
       "removed_count": 3,
       "updated_at": "2026-12-04T10:19:25.431Z"
-    },
-    {
-      "source_id": "nps-fee-free-days",
-      "operator": "National Park Service",
-      "url": "https://www.nps.gov/planyourvisit/fee-free-parks.htm",
-      "check_id": null,
-      "kind": "changed",
-      "detected_at": "2026-12-04T10:19:50.129Z",
-      "previous_headline": "Entrance Passes",
-      "headline": "Entrance Passes",
-      "added": [
-        "Free entrance days only apply to US citizens and residents. Nonresidents must pay entrance and any nonresident fees unless they have the Non-Resident Annual Pa…"
-      ],
-      "removed": [
-        "Free entrance days"
-      ],
-      "added_count": 1,
-      "removed_count": 1
     }
   ]
 }
