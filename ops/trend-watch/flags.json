@@ -73,6 +73,85 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-a4d5c2e433",
+      "city": "New York City",
+      "title": "Crowds pack NYC's Temple Emanu-El for 1st night of Hanukkah",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/crowds-pack-nycs-temple-emanu-el-for-1st-night-of-hanukkah/",
+          "published": "2026-12-05T05:03Z"
+        }
+      ],
+      "first_seen": "2026-12-05T06:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:hanukkah"
+        ],
+        "novelty": [
+          "first",
+          "new",
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:crowds,packed"
+        ],
+        "actionable": [
+          "date:friday"
+        ]
+      },
+      "matched_terms": [
+        "hanukkah",
+        "first",
+        "new",
+        "crowds",
+        "packed"
+      ],
+      "score": 9,
+      "priority": "normal"
+    },
+    {
+      "id": "t-c1d58b3cdf",
+      "city": "San Antonio",
+      "title": "Photos: San Antonio's third annual Krampus Parade brings alternative holiday cheer to King William District",
+      "links": [
+        {
+          "outlet": "San Antonio Report",
+          "url": "https://sanantonioreport.org/san-antonio-third-annual-krampus-parade-king-william/",
+          "published": "2026-12-05T05:44Z"
+        }
+      ],
+      "first_seen": "2026-12-05T06:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:parade,holiday"
+        ],
+        "novelty": [
+          "first",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:crowds"
+        ],
+        "actionable": [
+          "date:december 4",
+          "place:krampus parade"
+        ]
+      },
+      "matched_terms": [
+        "parade",
+        "holiday",
+        "first",
+        "2026",
+        "crowds"
+      ],
+      "score": 10,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
