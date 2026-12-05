@@ -10,7 +10,7 @@ Evidence: docs/research/growth-strategy-2026-11-03.md. New URLs, no year in the 
 NYC hotels test (title/H1 to query wording + licence-safe photos; NYC only, Chicago/SD controls, 4 weeks; plan 11-26): not started. 4 city ski + NYC tubing live. NYE: unannounced 11-25; recheck 12-08. School breaks: spring-break deals page + CPS breaks (docs/research 11-26).
 
 ## R3 Authority (owner D66, 12-02; owner session; operator skips)
-Plan docs/plan/authority-2026-12.md; 30-day: docs/plan/link-building-30-day-2026-12.md. Study on Dec 2 NYC+LV prices (released 12-03); NYC+LV hotel pages: move to Dec 2 receipts (G18) before Dec 8 pitches. Order (timeliness): Christmas-weekend hotel jump (re-read, pitch); deal reality check; family ski day cost; Christmas Day open; family-room premium. Pitches/answers need per-message owner OK.
+Plan docs/plan/authority-2026-12.md; 30-day: docs/plan/link-building-30-day-2026-12.md. Study + NYC/LV hotel pages on Dec 2 prices (released 12-03, 12-05). Queued P3: Residence Inn area differs between NYC pages. Order (timeliness): Christmas-weekend hotel jump (re-read, pitch); deal reality check; family ski day cost; Christmas Day open; family-room premium. Pitches/answers need per-message owner OK.
 
 ## R1 Review backlog (D44, docs/plan/review-backlog-2026-11.md)
 open · M/step · owner: D44/D46 · gate: none
@@ -26,7 +26,7 @@ Model: tools/page-generation/room-setups-page.mjs (generic since 11-29: a city =
 
 ## G18 Hotel prices: weekend + holiday samples (owner D39, 11-05)
 open · M · owner: D39 Approved (all hotel pages) · gate: D8 budget
-Protocol docs/plan/hotel-price-samples.md; sweep docs/plan/retros/2026-11-05-hotel-price-scenario.md. Weekly refresh (SHAs: ops/runs): NYC, Chicago, SD, SA Nov 21; DC, Boston, Orlando, LV, Cancun (re-check hand-typed study skips), PV Nov 22; next NYC/Chicago/SD/SA from Nov 28; next SA re-price: re-read July 26 review themes/linked pages; LV MGM (4) + Hilton rooms facts still July 22 (labelled older, O50): re-read when reachable.
+Protocol docs/plan/hotel-price-samples.md; sweep docs/plan/retros/2026-11-05-hotel-price-scenario.md. Weekly refresh (SHAs: ops/runs): NYC, Chicago, SD, SA Nov 21; DC, Boston, Orlando, Cancun (re-check hand-typed study skips), PV Nov 22; NYC + LV Dec 2 (owner session, R3); next NYC/Chicago/SD/SA from Nov 28; next SA re-price: re-read July 26 review themes/linked pages; LV MGM (4) + Hilton rooms facts still July 22 (labelled older, O50): re-read when reachable.
 
 ## G17 Reach: internal links + social formats (owner D37, 11-04)
 open · M · owner: D37 Approved · gate: none; after G16 Black Friday follow-ups
