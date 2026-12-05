@@ -79,6 +79,82 @@
       ],
       "score": 10,
       "priority": "normal"
+    },
+    {
+      "id": "t-ae055bc3eb",
+      "city": "San Diego",
+      "title": "Ronald McDonald House donates 100 themed Christmas trees to families spending holidays in hospital",
+      "links": [
+        {
+          "outlet": "FOX 5 San Diego (local news)",
+          "url": "https://fox5sandiego.com/news/local-news/san-diego/ronald-mcdonald-house-free-trees/",
+          "published": "2026-12-05T06:44Z"
+        }
+      ],
+      "first_seen": "2026-12-05T07:04Z",
+      "signals": {
+        "fit": [
+          "city:San Diego",
+          "family:families",
+          "topic:christmas,holidays"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "christmas",
+        "holidays"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-44816d161a",
+      "city": "San Diego",
+      "title": "San Diego's December Nights returns to Balboa Park with holiday festivities, food and performances",
+      "links": [
+        {
+          "outlet": "10News San Diego (local news)",
+          "url": "https://www.10news.com/news/local-news/san-diegos-december-nights-returns-to-balboa-park-with-holiday-festivities-food-and-performances",
+          "published": "2026-12-05T06:35Z"
+        },
+        {
+          "outlet": "FOX 5 San Diego (local news)",
+          "url": "https://fox5sandiego.com/news/local-news/december-nights-balboa-park-49th-season/",
+          "published": "2026-12-05T06:22Z"
+        }
+      ],
+      "first_seen": "2026-12-05T07:04Z",
+      "signals": {
+        "fit": [
+          "city:San Diego",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "returns",
+          "published<24h"
+        ],
+        "momentum": [
+          "outlets:2"
+        ],
+        "actionable": [
+          "place:balboa park"
+        ]
+      },
+      "matched_terms": [
+        "festival",
+        "lights",
+        "holiday",
+        "returns"
+      ],
+      "score": 9,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
