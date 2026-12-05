@@ -961,12 +961,18 @@ ${holidayTable(hotels, set, heading, friLabel, satLabel, today).replace(/^ *<h3>
       const oneNightText = (member) => `${member.hotel.shortName} ${dollars(member.w.average)}, ${oneNight(member.w)}${member.w.average < low.w.average ? `, no ${member.w.fri.nightly !== null ? "Saturday" : "Friday"} price` : ""}`;
       const cheaperOne = oneNightOnly.filter((member) => member.w.average < low.w.average);
       const dearerOne = oneNightOnly.filter((member) => member.w.average >= low.w.average);
+      const short = [...parts];
       for (const member of cheaperOne) parts.push(oneNightText(member));
       const more = dearerOne.length ? [`One night priced: ${dearerOne.map(oneNightText).join("; ")}.`] : [];
       if (dearerOne.length) parts.push(`${dearerOne.length} more with one night priced, listed below`);
       if (unpriced.length) parts.push(`no price shown: ${unpriced.join(", ")}`);
-      // A bracket over about 25 words moves its unpriced names to the details line (LV design P2, 12-04).
-      if (unpriced.length && parts.join("; ").split(/\s+/).length > 25) { parts.pop(); more.push(`No price shown: ${unpriced.join(", ")}.`); }
+      // A bracket over about 25 words keeps its lead and "up to" figures; one-night and unpriced names move to the
+      // group's details line (design P2s 12-04, LV then NYC).
+      if (parts.join("; ").split(/\s+/).length > 25) {
+        parts.splice(0, parts.length, ...short);
+        more.splice(0, more.length, ...(cheaperOne.length || dearerOne.length ? [`One night priced: ${[...cheaperOne, ...dearerOne].map(oneNightText).join("; ")}.`] : []), ...(unpriced.length ? [`No price shown: ${unpriced.join(", ")}.`] : []));
+        if (cheaperOne.length + dearerOne.length) parts.push(`${cheaperOne.length + dearerOne.length} more with one night priced, listed below`);
+      }
       // A group led by one priced night (SA Wild Oak, persona P2 11-21) is not a "From" figure: name the night and list it after both-night groups.
       const lead = low.w.both ? `From ≈ ${dollars(low.w.average)}` : `${dollars(low.w.average)} ${oneNight(low.w)}`;
       return { low: low.w.average, both: low.w.both, lead, label, parts: low.w.both ? parts : [`${low.hotel.shortName}, no ${low.w.fri.nightly !== null ? "Saturday" : "Friday"} price shown${low.hotel.glanceLowNote ? `, ${low.hotel.glanceLowNote}` : ""}`, ...parts.slice(1)], more, names: members.map((member) => member.hotel.name) };
