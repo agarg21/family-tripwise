@@ -575,6 +575,9 @@
       "since": "2026-11-03T12:02:24.329Z"
     },
     "nps-fee-free-days": {
+      "url": "https://www.nps.gov/planyourvisit/fee-free-parks.htm",
+      "source_sig": "5d30391f4649f7f1",
+      "status": "ok",
       "headline": "Entrance Passes",
       "signal_hash": "a35788158b1030e658b6793b4cecf495",
       "set_hash": "b15e972f29291d69c1ce0ade71ebafdb",
@@ -595,13 +598,7 @@
       ],
       "line_hashes": "67c5a138 153b6bb9 73495751 f44e6caa 35e17eca ffdd08f5 e946cca4 41b78748 bfce7367 185b0e9a f3c9e166 0274f07e a34d4d44 64757956 a809c04f f18ea185",
       "first_seen_at": "2026-10-29T19:00:07.608Z",
-      "changed_at": "2026-12-04T10:19:50.129Z",
-      "url": "https://www.nps.gov/planyourvisit/fee-free-parks.htm",
-      "source_sig": "5d30391f4649f7f1",
-      "status": "error",
-      "reason": "HTTP 504",
-      "since": "2026-12-05T01:54:28.660Z",
-      "errors": 1
+      "changed_at": "2026-12-04T10:19:50.129Z"
     }
   }
 }
