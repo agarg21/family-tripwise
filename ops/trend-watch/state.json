@@ -41,20 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l8a814b7126a0": "2026-12-05T16:00Z",
-    "t8cf43d8075f7": "2026-12-05T16:00Z",
-    "lcaf684f20f6f": "2026-12-05T16:00Z",
-    "tc1cf127648bc": "2026-12-05T16:00Z",
-    "l1b852d73b825": "2026-12-05T16:00Z",
-    "tad11f585b59d": "2026-12-05T16:00Z",
-    "lfbd3d4b4c67c": "2026-12-05T16:00Z",
-    "t21a23b29ecd9": "2026-12-05T16:00Z",
-    "lcf419fd1e58f": "2026-12-05T16:00Z",
-    "tc335bf105fd4": "2026-12-05T16:00Z",
-    "l536ef42bb93d": "2026-12-05T16:00Z",
-    "te1bedbb73be1": "2026-12-05T16:00Z",
-    "l28a4113eae04": "2026-12-05T16:00Z",
-    "t818a8b9ab3e7": "2026-12-05T16:00Z",
     "l042f2a1f6b03": "2026-12-05T17:00Z",
     "t882324e122f4": "2026-12-05T17:00Z",
     "l9b65b38eb453": "2026-12-05T17:00Z",
@@ -640,9 +626,18 @@
     "l4177d473d616": "2026-12-10T15:00Z",
     "t81903e098ccf": "2026-12-10T15:00Z",
     "l6f90d4813b13": "2026-12-10T15:00Z",
-    "t7d4984d47bcc": "2026-12-10T15:00Z"
+    "t7d4984d47bcc": "2026-12-10T15:00Z",
+    "l9f08a20ba0e1": "2026-12-10T16:00Z",
+    "t9e0535e73486": "2026-12-10T16:00Z",
+    "lb8f2e8b3a012": "2026-12-10T16:00Z",
+    "td903f68271b6": "2026-12-10T16:00Z",
+    "lbd3850ed1a04": "2026-12-10T16:00Z",
+    "t16cde654cdb3": "2026-12-10T16:00Z"
   },
   "recent": [
+    {"k":"b8f2e8b3a012","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/holiday-business-booms-in-small-space-at-the-bunuelo-factory/","h":"Holiday business booms in small space at The Buñuelo Factory","p":"2026-12-05T16:00Z","fs":"2026-12-05T16:04Z","t":"2026-12-05T16:00Z","s":7,"g":{"fit":["city:San Antonio","topic:holiday,christmas,holidays"],"novelty":["first","2026","published<24h"],"actionable":["date:december 5"]},"f":"t-30b6a3ee52","pr":"normal"},
+    {"k":"9f08a20ba0e1","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/coast-guard-cutter-mackinaw-celebrates-27th-annual-christmas-ship-voyage/","h":"Coast Guard Cutter Mackinaw celebrates 27th annual Christmas Ship voyage","p":"2026-12-05T15:13Z","fs":"2026-12-05T16:04Z","t":"2026-12-05T15:13Z","s":7,"g":{"fit":["city:Chicago","family:families","topic:christmas"],"novelty":["published<24h"],"actionable":["date:saturday"]},"f":"t-e995617dca","pr":"normal"},
+    {"k":"bd3850ed1a04","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/food-restaurant/2026/12/dmv-foodie-guide-collab-dinners-festivals-and-other-culinary-events-in-december/","h":"DMV Foodie Guide: Collab dinners, festivals and other culinary events in December","p":"2026-12-05T15:05Z","fs":"2026-12-05T16:04Z","t":"2026-12-05T15:05Z","s":3,"g":{"fit":["city:Washington DC (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"4177d473d616","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/obama-presidential-center-releasing-more-tickets-december-9-2026/","h":"Chicago's Obama Presidential Center is releasing its next round of tickets December 9","p":"2026-12-05T15:00Z","fs":"2026-12-05T15:04Z","t":"2026-12-05T15:00Z","s":7,"g":{"fit":["city:Chicago","topic:museum"],"novelty":["published<24h"],"actionable":["date:december 9","place:chicago's obama presidential center","price:tickets"]},"e":["chicago's obama presidential center","obama presidential center"],"f":"t-527bea9f5a","pr":"normal"},
     {"k":"a4fa90ccc20d","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/painted-village-sky-winter-technicolor-tannersville/","h":"The 'Painted Village in the Sky' is 2 hours from Manhattan: a technicolor Main Street, frozen waterfall views and an an…","p":"2026-12-05T14:40Z","fs":"2026-12-05T15:04Z","t":"2026-12-05T14:40Z","s":7,"g":{"fit":["city:New York City","topic:festival,snow"],"novelty":["new","published<24h"],"actionable":["place:painted village"]},"b":["instagram"],"e":["painted village"],"f":"t-80b6933730","pr":"normal"},
     {"k":"6f90d4813b13","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/lake-eola-5k-benefitting-share-your-christmas/74619671","h":"SUNDAY: Lake Eola 5K benefiting Share Your Christmas","p":"2026-12-05T14:23Z","fs":"2026-12-05T15:04Z","t":"2026-12-05T14:23Z","s":5,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["published<24h"],"actionable":["date:sunday"]}},
@@ -653,8 +648,6 @@
     {"k":"3cc387b633b2","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/dc/2026/12/cora-masters-barrys-23m-swan-song-southeast-dc-tennis-center-expands/","h":"Cora Masters Barry celebrates $23M expansion of Southeast DC tennis center","p":"2026-12-05T11:11Z","fs":"2026-12-05T12:04Z","t":"2026-12-05T11:11Z","s":8,"g":{"fit":["city:Washington DC","family:children"],"novelty":["opening","published<24h"],"actionable":["place:learning center","price:$2"]},"e":["learning center"],"f":"t-0b76e5e467","pr":"normal"},
     {"k":"22c2fb5727e2","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego/ronald-mcdonald-house-free-trees/","h":"Ronald McDonald House donates 100 themed Christmas trees to families spending holidays in hospital","p":"2026-12-05T06:44Z","fs":"2026-12-05T07:04Z","t":"2026-12-05T06:44Z","s":7,"g":{"fit":["city:San Diego","family:families","topic:christmas,holidays"],"novelty":["published<24h"],"actionable":["price:free"]},"f":"t-ae055bc3eb","pr":"normal"},
     {"k":"83b2921c4914","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/san-diegos-december-nights-returns-to-balboa-park-with-holiday-festivities-food-and-performances","h":"San Diego's December Nights returns to Balboa Park with holiday festivities, food and performances","p":"2026-12-05T06:35Z","fs":"2026-12-05T07:04Z","t":"2026-12-05T06:35Z","s":7,"g":{"fit":["city:San Diego","topic:holiday"],"novelty":["returns","published<24h"],"actionable":["place:balboa park"]},"e":["balboa park"],"f":"t-44816d161a","pr":"normal"},
-    {"k":"00fd69921cc4","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/december-nights-balboa-park-49th-season/","h":"Annual December Nights kicks off in Balboa Park","p":"2026-12-05T06:22Z","fs":"2026-12-05T07:04Z","t":"2026-12-05T06:22Z","s":6,"g":{"fit":["city:San Diego","topic:festival,lights"],"novelty":["published<24h"],"actionable":["place:balboa park","price:free"]},"e":["balboa park","san diego's balboa park"],"f":"t-44816d161a","pr":"normal"},
-    {"k":"76e140d21269","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/san-antonio-third-annual-krampus-parade-king-william/","h":"Photos: San Antonio's third annual Krampus Parade brings alternative holiday cheer to King William District","p":"2026-12-05T05:44Z","fs":"2026-12-05T06:04Z","t":"2026-12-05T05:44Z","s":8,"g":{"fit":["city:San Antonio","topic:parade,holiday"],"novelty":["first","2026","published<24h"],"actionable":["date:december 4","place:krampus parade"]},"b":["crowds"],"e":["krampus parade"],"f":"t-c1d58b3cdf","pr":"high"},
-    {"k":"b30f186c6c33","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/crowds-pack-nycs-temple-emanu-el-for-1st-night-of-hanukkah/","h":"Crowds pack NYC's Temple Emanu-El for 1st night of Hanukkah","p":"2026-12-05T05:03Z","fs":"2026-12-05T06:04Z","t":"2026-12-05T05:03Z","s":7,"g":{"fit":["city:New York City","topic:hanukkah"],"novelty":["first","new","published<24h"],"actionable":["date:friday"]},"b":["crowds","packed"],"f":"t-a4d5c2e433","pr":"normal"}
+    {"k":"00fd69921cc4","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/december-nights-balboa-park-49th-season/","h":"Annual December Nights kicks off in Balboa Park","p":"2026-12-05T06:22Z","fs":"2026-12-05T07:04Z","t":"2026-12-05T06:22Z","s":6,"g":{"fit":["city:San Diego","topic:festival,lights"],"novelty":["published<24h"],"actionable":["place:balboa park","price:free"]},"e":["balboa park","san diego's balboa park"],"f":"t-44816d161a","pr":"normal"}
   ]
 }

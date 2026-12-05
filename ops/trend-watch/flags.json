@@ -70,6 +70,76 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-e995617dca",
+      "city": "Chicago",
+      "title": "Coast Guard Cutter Mackinaw celebrates 27th annual Christmas Ship voyage",
+      "links": [
+        {
+          "outlet": "WGN-TV (Chicago news)",
+          "url": "https://wgntv.com/news/chicago-news/coast-guard-cutter-mackinaw-celebrates-27th-annual-christmas-ship-voyage/",
+          "published": "2026-12-05T15:13Z"
+        }
+      ],
+      "first_seen": "2026-12-05T16:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "family:families",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:saturday"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "christmas"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-30b6a3ee52",
+      "city": "San Antonio",
+      "title": "Holiday business booms in small space at The Buñuelo Factory",
+      "links": [
+        {
+          "outlet": "San Antonio Report",
+          "url": "https://sanantonioreport.org/holiday-business-booms-in-small-space-at-the-bunuelo-factory/",
+          "published": "2026-12-05T16:00Z"
+        }
+      ],
+      "first_seen": "2026-12-05T16:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:holiday,christmas,holidays"
+        ],
+        "novelty": [
+          "first",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:december 5"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "christmas",
+        "holidays",
+        "first",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
