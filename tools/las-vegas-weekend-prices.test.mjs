@@ -7,7 +7,7 @@ import { weekendPrice } from "./page-generation/weekend-hotel-samples.mjs";
 import { easternDate } from "./page-generation/sitemap.mjs";
 import { createFamilyHotelPages } from "./page-generation/family-hotel-pages.mjs";
 
-const searches = [..."abcdefgh".split(""), "retry"].flatMap((part) => readReceipt(`dataforseo-g18-lv-${part}-2026-11-22.json`).searches);
+const searches = [..."abcdefgh".split(""), "retry"].flatMap((part) => readReceipt(`dataforseo-g18-lv-${part}-2026-12-02.json`).searches);
 const page = readFileSync(new URL("../site/where-to-stay/las-vegas-family-hotels.html", import.meta.url), "utf8");
 const pages = createFamilyHotelPages({ esc: (value) => String(value), pageShell: (value) => value });
 const html = (today) => pages.lasVegasFamilyHotelPage(today).body;
@@ -15,14 +15,14 @@ const weekend = (prefix, title) => weekendPrice(searches, { prefix, title, tags:
 
 test("figures come from the receipts; one priced night is never doubled; unpriced hotels say so", () => {
   const excalibur = weekend("lv-excalibur", "Excalibur Hotel & Casino");
-  assert.deepEqual([excalibur.fri.nightly, excalibur.sat.nightly, excalibur.average, excalibur.total], [189, 254, 222, 443]);
+  assert.deepEqual([excalibur.fri.nightly, excalibur.sat.nightly, excalibur.average, excalibur.total], [162, 237, 200, 399]);
   const nyny = weekend("lv-new-york-new-york", "New York-New York Hotel & Casino");
-  assert.deepEqual([nyny.fri.nightly, nyny.sat.nightly, nyny.both, nyny.total], [288, null, false, null]);
-  const built = html("2026-11-22");
-  assert.match(built, /\$288 a night<\/strong> <small>\(Friday only\)/);
-  for (const name of ["Tahiti Village", "Hilton Vacation Club Cancun Resort Las Vegas"]) assert.equal(weekend(pages.hotelCatalog["las-vegas"].find((hotel) => hotel.google.title === name).google.prefix, name).any, false, name);
-  assert.equal((built.match(/No price shown on Nov 22/g) || []).length, 4, "2 unpriced hotel cards, plus 2 holiday notes");
-  assert.equal((built.match(/<strong>No price shown<\/strong><br><small>on Nov 22/g) || []).length, 2, "2 unpriced table rows (D52 compact cell)");
+  assert.deepEqual([nyny.fri.nightly, nyny.sat.nightly, nyny.both, nyny.total], [254, null, false, null]);
+  const built = html("2026-12-03");
+  assert.match(built, /\$254 a night<\/strong> <small>\(Friday only\)/);
+  for (const name of ["Tahiti Village", "Hilton Vacation Club Cancun Resort Las Vegas", "Marriott's Grand Chateau"]) assert.equal(weekend(pages.hotelCatalog["las-vegas"].find((hotel) => hotel.google.title === name).google.prefix, name).any, false, name);
+  assert.equal((built.match(/No price shown on Dec 2/g) || []).length, 5, "3 unpriced hotel cards, plus 2 holiday notes");
+  assert.equal((built.match(/<strong>No price shown<\/strong><br><small>on Dec 2/g) || []).length, 3, "3 unpriced table rows (D52 compact cell)");
 });
 
 test("committed page has no weeknight, leads with the weekend and never says sold out as a fact", () => {
@@ -37,23 +37,23 @@ test("committed page has no weeknight, leads with the weekend and never says sol
 });
 
 test("the table ranks both-night averages, then one-night figures, then unpriced; From compares like with like", () => {
-  const built = html("2026-11-22");
+  const built = html("2026-12-03");
   const table = built.match(/<table class="comparison-table hotel-comparison[^"]*">[\s\S]*?<\/table>/)[0];
   const both = [...table.matchAll(/<td><strong>≈ \$([\d,]+) a night/g)].map((match) => Number(match[1].replace(",", "")));
-  assert.deepEqual(both, [222, 340, 411, 494]);
+  assert.deepEqual(both, [200, 340, 424, 587]);
   const one = [...table.matchAll(/<td><strong>\$([\d,]+) a night<\/strong> <small>\((Friday|Saturday) only\)/g)].map((match) => Number(match[1].replace(",", "")));
-  assert.deepEqual(one, [288, 514, 543, 3571]);
-  assert.ok(table.indexOf("≈ $494") < table.indexOf("$288 a night") && table.indexOf("$3,571 a night") < table.indexOf("No price shown"));
+  assert.deepEqual(one, [254, 429, 3571]);
+  assert.ok(table.indexOf("≈ $587") < table.indexOf("$254 a night") && table.indexOf("$3,571 a night") < table.indexOf("No price shown"));
   const glance = built.match(/<section id="las-vegas-budget-glance"[\s\S]*?<\/section>/)[0];
-  assert.match(glance, /From ≈ \$340<\/strong> Strip pools, suites and kitchens <small>\(Mandalay Bay, 2 nights ≈ \$679; both-night prices up to \$494 a night; 3 more with one night priced, listed below\)/);
+  assert.match(glance, /From ≈ \$340<\/strong> Strip pools, suites and kitchens <small>\(Mandalay Bay, 2 nights ≈ \$679; both-night prices up to \$587 a night; 1 more with one night priced, listed below\)/);
   // One-night prices above the lead move to the group's details line (LV persona P2, 11-22), still labelled with their night.
-  assert.match(glance, /<details>[\s\S]*One night priced: Vdara \$514, Saturday only; Grand Chateau \$543, Saturday only; Four Seasons \$3,571, Friday only\./);
+  assert.match(glance, /<details>[\s\S]*One night priced: Four Seasons \$3,571, Friday only\. No price shown: Grand Chateau\./ /* a bracket over ~25 words moves its unpriced names here (design P2 12-04) */);
   // The glance's 2-night sum is the table's Fri + Sat sum for the same hotel (never a nightly figure doubled).
   for (const [, name, total] of glance.matchAll(/[(;] ?([^,;()]+), 2 nights ≈ \$([\d,]+)/g)) assert.ok(table.includes(`2 nights ≈ $${total}`), `${name} 2-night sum ${total} not in table`);
-  assert.equal([...glance.matchAll(/2 nights ≈/g)].length, 3);
+  assert.equal([...glance.matchAll(/2 nights ≈/g)].length, 2);
   // A one-night figure is never shown beside a "From" without saying it covers one night only.
-  assert.match(glance, /\(Excalibur, 2 nights ≈ \$443; 1 more with one night priced, listed below\)/);
-  assert.match(glance, /One night priced: New York-New York \$288, Friday only\./);
+  assert.match(glance, /\(Excalibur, 2 nights ≈ \$399; 1 more with one night priced, listed below\)/);
+  assert.match(glance, /One night priced: New York-New York \$254, Friday only\./);
   assert.match(glance, /taxes, resort fees and parking not shown/);
   assert.match(glance, /Some of these pools are seasonal/);
 });
