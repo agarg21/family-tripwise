@@ -32,7 +32,6 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-12-17 | SD itin.: zoo hours re-read Dec 3 (9-5 shown Dec 2-17 only); re-read from Dec 17 for later dates; Balboa parking to end 2026; "other sources July 31" >90 days (re-read on next re-price).
 - 2026-12-18 | DC itin. facts re-read Dec 4 (due Dec 18); Wonderplace + NASM release Nov 20; NMAH Dec calendar client_error Dec 4; NASM pass-release window still unstated.
 - 2026-12-19 | Boston itin. facts Dec 5 (due Dec 19); Aquarium $/holiday hours, MBTA fares unknown.
-- 2026-12-05 | VDP PV BF (unpriced, listed to Dec 6): re-read once for rates or an extension.
 - 2026-12-09 | JetBlue bag card: read 11-25 (unchanged), expires Dec 16; re-read legal/fees from Dec 9 to extend through Jan 18.
 - 2026-12-10 | Ski ticket/tubing/childcare $ hide Dec 16-17 on most resort pages (self-hiding).
 - 2026-12-14 | G18/Q19 hotels (+Cancun, PV): regen by Dec 18 (Xmas drops), Dec 25 (NY), Jan 12 (LV/Chi/SA Jan 19 $), Jan 15; Jan 8: PV example-stay, SD/NYC/Orlando/London listings; guard tests.
