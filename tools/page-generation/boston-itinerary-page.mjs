@@ -1,6 +1,6 @@
 // Boston itinerary with kids (Q15b). Every venue fact below was read on the official page
 // named in `source` on that venue's `checkedOn` (or the extra source's own date); see
-// docs/research/boston-itinerary-facts-2026-11-21.md (earlier reads: -2026-11-07, -2026-11-09 MoS FAQ, -2026-10-27 first read).
+// docs/research/boston-itinerary-facts-2026-12-05.md (earlier reads: -2026-11-21, -2026-11-07, -2026-11-09 MoS FAQ, -2026-10-27 first read).
 // Rest blocks and day shapes are Family Tripwise planning estimates, not route or timing claims.
 import { contributorCredit } from "./contributors.mjs";
 import { siteHeader, siteEnd, addHolidayLink } from "./site-chrome.mjs";
@@ -9,7 +9,7 @@ import { withLinkPreview } from "./link-previews.mjs";
 import { heroPhotoSection } from "./hero-photos.mjs";
 
 export const bostonItineraryPath = "family-itinerary/boston-with-kids.html";
-export const bostonItineraryCheckedOn = "2026-11-21";
+export const bostonItineraryCheckedOn = "2026-12-05";
 const monthNames = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const dateLabel = (iso) => { const [y, m, d] = iso.split("-").map(Number); return `${monthNames[m - 1]} ${d}, ${y}`; };
 const checkedLabel = dateLabel(bostonItineraryCheckedOn);
@@ -21,7 +21,7 @@ export const bostonVenues = [
     id: "museum-of-science",
     name: "Museum of Science",
     source: "https://www.mos.org/visit/hours",
-    extraSource: ["https://www.mos.org/visit/faq", "Visitor FAQs", "2026-11-21"],
+    extraSource: ["https://www.mos.org/visit/visitor-faq", "Visitor FAQs", "2026-12-05"],
     hours: "Exhibit Halls open daily, 9 a.m.–5 p.m. Closed Thanksgiving and Christmas; closes at 2 p.m. the day before Thanksgiving and on Christmas Eve.",
     entry: "Exhibit Halls: adult $33, child (3–11) $28, senior (60+) $29; children under 3 free. Timed tickets are no longer required: pick your visit date. Planetarium, Omni and 4-D shows are $6 add-ons.",
     rules: [
@@ -46,9 +46,9 @@ export const bostonVenues = [
     id: "aquarium",
     name: "New England Aquarium",
     source: "https://www.neaq.org/visit/",
-    extraSource: ["https://www.neaq.org/visit/frequently-asked-questions/", "Aquarium FAQs", "2026-11-21"],
+    extraSource: ["https://www.neaq.org/visit/frequently-asked-questions/", "Aquarium FAQs", "2026-12-05"],
     hours: "Fall hours: weekdays 9 a.m.–5 p.m.; Saturday and Sunday 9 a.m.–6 p.m. The page does not give the season dates, so check hours for your trip.",
-    entry: "Timed tickets; buy ahead to guarantee entry, as weekends and holidays often sell out. Prices were not shown on the visit pages we could read; the ticket site did not load for us.",
+    entry: "Timed tickets; buy ahead to guarantee entry, as weekends and holidays often sell out. Prices are not shown on its visit pages; check its ticket site for your date.",
     rules: [
       "You may leave and come back in; you may be asked to show your ticket. The FAQ states no time limit.",
       "Strollers are allowed but the Aquarium strongly recommends leaving them at home or in the car; it has none to borrow or rent and no place to check them. Lockers $5 small, $7 large.",
@@ -60,7 +60,7 @@ export const bostonVenues = [
     id: "uss-constitution",
     name: "USS Constitution and USS Constitution Museum",
     source: "https://ussconstitutionmuseum.org/hours-admission/",
-    hours: "Museum open daily 10 a.m.–5 p.m. (closed Thanksgiving, Christmas and New Year's Day). The ship is open Wednesday–Sunday, 10 a.m.–4 p.m.",
+    hours: "Museum open daily 10 a.m.–5 p.m. (closed Thanksgiving, Christmas and New Year's Day). The ship is open Wednesday–Sunday, 10 a.m.–4 p.m., and is closed Christmas Day and New Year's Day; the Museum closes at 2 p.m. on December 24.",
     entry: "Ship: free, first come, first served. Museum: suggested admission $15 per person ($25 pay-it-forward, free to $10 reduced).",
     rules: [
       "Everyone boarding the ship goes through security; adults need a federal or state photo ID, visitors under 18 do not.",
@@ -71,8 +71,8 @@ export const bostonVenues = [
     id: "swan-boats",
     name: "Swan Boats, Public Garden",
     source: "https://swanboats.com/plan-your-visit/",
-    hours: "Closed for the season; the operator says it returns in April 2027. Its page showed no 2027 dates, hours or fares on November 21.",
-    entry: "Pay by cash or card; individuals need no reservation. Check the operator page for 2027 fares.",
+    hours: "Closed for the season. The operator says it reopens Saturday, April 17, 2027; from April 18 it lists daily hours of 10 a.m.–4 p.m. to June 20, then 10 a.m.–5 p.m. to September 6.",
+    entry: "Fares listed on its page (no year stated): adult $5, child 2–15 $3.50, senior 65+ $4.50, under 2 free. Pay by cash or card at the dock; no reservation needed.",
     rules: [
       "Rides last 10–15 minutes and do not run in rain, high wind or extreme heat.",
       "Strollers fold onto the boat or stay on the unsecured patio by the dock."
@@ -123,7 +123,7 @@ const swaps = [
   ["Rain or cold", "The Museum of Science, Children's Museum and Aquarium are indoor anchors; switch the ship day for one of them."],
   ["Babies and toddlers", "Under 3 free at the Museum of Science; under 12 months free at the Children's Museum. The Aquarium advises against strollers and the ship does not allow them on board."],
   ["Only two days", "Keep Day 1 and Day 2. Drop the ship, which needs photo ID for adults, no stroller and a Wednesday–Sunday date."],
-  ["Spring and summer trips", "The Swan Boats in the Public Garden (10–15 minute rides) are closed now and return in April 2027, the operator says. Check its page for dates and fares before adding one."],
+  ["Spring and summer trips", "The Swan Boats in the Public Garden (10–15 minute rides) are closed now and reopen April 17, 2027, the operator says. Its listed fares show no year, so confirm them before adding one."],
   ["Teens", "Keep the same skeleton. Swap the long rest for a later Museum of Science show and let them pick the Day 2 stop."]
 ];
 
@@ -208,7 +208,7 @@ ${bostonVenues.map(bostonVenueCard).join("\n")}
           <h2>MBTA rules for children</h2>
         </div>
         <ul>${bostonTransit.facts.map((fact) => `<li>${e(fact)}</li>`).join("")}</ul>
-        <p class="review-label">Official fact, checked ${checkedLabel}: <a href="${e(bostonTransit.source)}">MBTA free-ride rules</a>. Adult fares are not shown here: the MBTA fares site's robots.txt blocks AI agents, so we do not read it. Check <a href="https://www.mbta.com/fares">MBTA fares</a> and its trip planner yourself.</p>
+        <p class="review-label">Official fact, checked ${checkedLabel}: <a href="${e(bostonTransit.source)}">MBTA free-ride rules</a>. Adult fares are not shown here: our earlier check found the MBTA fares site's robots.txt blocks AI agents, so we do not read it. Check <a href="https://www.mbta.com/fares">MBTA fares</a> and its trip planner yourself.</p>
       </section>
       <section class="container page-section">
         <div class="section-heading">
@@ -243,7 +243,7 @@ export function bostonItineraryMaintenance(today) {
   return {
     page_url: `https://familytripwise.com/${bostonItineraryPath}`,
     model_path: "tools/page-generation/boston-itinerary-page.mjs",
-    record_path: "docs/research/boston-itinerary-facts-2026-11-21.md",
+    record_path: "docs/research/boston-itinerary-facts-2026-12-05.md",
     automatic_fact_renewal: false,
     evidence_state: today < "2026-10-27" ? "not-yet-observed-at-report-date" : "dated-records-available",
     official: official.map(([url, on]) => ({ url, checked_on: on, freshness: ageState(on, 14, today) })),

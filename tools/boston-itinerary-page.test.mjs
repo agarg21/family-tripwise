@@ -6,7 +6,7 @@ import { stripSiteChrome } from "./page-generation/site-chrome.mjs";
 
 const read = (path) => readFileSync(path, "utf8");
 const html = read(`site/${bostonItineraryPath}`);
-const research = read("docs/research/boston-itinerary-facts-2026-11-21.md");
+const research = read("docs/research/boston-itinerary-facts-2026-12-05.md");
 
 test("Boston itinerary is generated, canonical, in the sitemap and linked from the Boston hotels page", () => {
   assert.equal(html, bostonItineraryPage());
@@ -30,12 +30,12 @@ test("short answer leads with the plan, the weekday/stroller catch and observed 
 });
 
 test("every venue card carries an official source and the observation date; research record lists every source", () => {
-  assert.equal(bostonItineraryCheckedOn, "2026-11-21");
+  assert.equal(bostonItineraryCheckedOn, "2026-12-05");
   for (const venue of bostonVenues) {
     const card = html.match(new RegExp(`<article class="detail-card" id="venue-${venue.id}">[\\s\\S]*?</article>`))[0];
     assert.ok(card.includes(`href="${venue.source}"`), venue.id);
     assert.equal(venue.extraSource?.[2] ?? bostonItineraryCheckedOn, bostonItineraryCheckedOn, venue.id);
-    assert.match(card, /Official fact, checked November 21, 2026/);
+    assert.match(card, /Official fact, checked December 5, 2026/);
     assert.ok(research.includes(venue.source), venue.source);
     if (venue.extraSource) assert.ok(research.includes(venue.extraSource[0]), venue.extraSource[0]);
   }
@@ -55,10 +55,17 @@ test("page makes no route, stroller-practicality, firsthand, re-entry or forward
 
 test("maintenance clock is dated and never renews facts", () => {
   assert.equal(bostonItineraryMaintenance("2026-10-26").evidence_state, "not-yet-observed-at-report-date");
-  const after = bostonItineraryMaintenance("2026-12-06");
+  const after = bostonItineraryMaintenance("2026-12-20");
   assert.equal(after.automatic_fact_renewal, false);
   assert.ok(after.official.every((row) => row.freshness.state === "review-due"));
-  assert.ok(after.official.every((row) => row.checked_on === "2026-11-21"));
-  assert.ok(bostonItineraryMaintenance("2026-11-30").official.every((row) => row.freshness.state === "within-review-interval"));
-  assert.ok(bostonItineraryMaintenance("2026-11-21").official.every((row) => row.freshness.state === "within-review-interval"));
+  assert.ok(after.official.every((row) => row.checked_on === "2026-12-05"));
+  assert.ok(bostonItineraryMaintenance("2026-12-14").official.every((row) => row.freshness.state === "within-review-interval"));
+  assert.ok(bostonItineraryMaintenance("2026-12-05").official.every((row) => row.freshness.state === "within-review-interval"));
+});
+
+test("Swan Boats facts keep their source labels; Aquarium price line carries no stale load claim", () => {
+  const card = html.match(/<article class="detail-card" id="venue-swan-boats">[\s\S]*?<\/article>/)[0];
+  assert.match(card, /the operator says it reopens Saturday, April 17, 2027/i);
+  assert.match(card, /no year stated/);
+  assert.doesNotMatch(html, /did not load for us/);
 });
