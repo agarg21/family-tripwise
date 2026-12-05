@@ -2349,12 +2349,12 @@
           "cost_note": "Free: the River Walk says viewing the lights takes no ticket.",
           "kids": [
             "About 200,000 lights in the cypress trees over the river",
-            "Boat caroling on select December evenings; we saw no schedule"
+            "Boat caroling on select December evenings, weekdays usually 5 to 10 p.m.; free to watch from the banks (riding needs a ticket; we saw no price)"
           ],
           "extra": "Parking, food and any river boat ride; we saw no prices.",
           "extra_stale": "Parking, food and any river boat ride; we saw no prices.",
           "watch": "The River Walk is a public park open all day, but no lighting hours are posted. We found no stroller or step-free route notes for ordinary nights, so check your route.",
-          "observed_on": "2026-11-04",
+          "observed_on": "2026-12-05",
           "sources": [
             {
               "label": "River Walk lights page",
@@ -2363,6 +2363,10 @@
             {
               "label": "Visit San Antonio lights guide",
               "url": "https://www.visitsanantonio.com/holidays/holiday-lights/"
+            },
+            {
+              "label": "Boat caroling",
+              "url": "https://www.thesanantonioriverwalk.com/events/ford-holiday-boat-caroling/"
             }
           ]
         },
@@ -2459,10 +2463,10 @@
               "until": "2026-12-05"
             },
             {
-              "text": "Cowboy Santa and Mrs. Claus, with free photos, Dec 12",
+              "text": "Cowboy Santa and Mrs. Claus in front of the Alamo Church, with free photos, Dec 12",
               "until": "2026-12-12"
             },
-            "Holiday movie on the pavilion screen, Dec 19; bring a chair or blanket"
+            "Free showing of The Muppet Christmas Carol, Dec 19, 6 to 8 p.m.; bring blankets, chairs and a cooler (no glass)"
           ],
           "extra": "Parking; we saw no price.",
           "extra_stale": "Parking; we saw no price.",
@@ -2471,9 +2475,13 @@
               "text": "Dec 5 includes a musket firing, which is loud.",
               "until": "2026-12-05"
             },
-            "The film isn't named. Scaffolding now covers the church's front (west) facade, so front photos will show it; no end date is posted (Alamo notice Nov 23, read Nov 24)."
+            {
+              "text": "At Cowboy Santa the Alamo may photograph or film guests for its marketing; to opt out, call 210-225-1391.",
+              "until": "2026-12-12"
+            },
+            "Scaffolding now covers the church's front (west) facade, so front photos will show it; no end date is posted (Alamo notice Nov 23, read Nov 24)."
           ],
-          "observed_on": "2026-11-04",
+          "observed_on": "2026-12-01",
           "sources": [
             {
               "label": "Christmas at the Alamo",
@@ -2485,7 +2493,7 @@
             },
             {
               "label": "Movie night",
-              "url": "https://www.thealamo.org/visit/movies-in-the-park"
+              "url": "https://www.thealamo.org/visit/holiday-movie-night-at-the-alamo"
             },
             {
               "label": "Scaffolding notice (Nov 23)",
