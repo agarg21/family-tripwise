@@ -1,31 +1,4 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": [
-    {
-      "source_id": "royal-caribbean-promotion-terms",
-      "operator": "Royal Caribbean",
-      "url": "https://www.royalcaribbean.com/terms-and-conditions/promotions?country=USA",
-      "check_id": "royal-caribbean-kids-sail-free",
-      "kind": "changed",
-      "detected_at": "2026-12-02T17:34:00.847Z",
-      "previous_headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
-      "headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
-      "added": [
-        "BOGO60, Free 3rd & 4 th , and Last Chance",
-        "BOGO60, and Free 3rd & 4th,",
-        "BOGO60, Free 3rd & 4th, and Last Chance",
-        "Bonus Offer! Last Chance",
-        "Bonus Offer! Last-Chance Savings"
-      ],
-      "removed": [
-        "provides an OBC per stateroom varying by stateroom category booked and sailing length as follows: 5 nights or less, $25 OBC for Inside and Ocean View, $50 OBC …",
-        "OBC has no cash value, is applicable to cruise only, non-transferable, not redeemable for cash, and will expire if not used by 10:00PM on the final night.",
-        "Limited time Cyber offer",
-        "Unlock a world of possibilities faster with Royal ONE Rewards℠. Offer ends Dec 2, 2026."
-      ],
-      "added_count": 0,
-      "removed_count": 3,
-      "updated_at": "2026-12-04T10:19:25.431Z"
-    }
-  ]
+  "flags": []
 }
