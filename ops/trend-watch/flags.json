@@ -1,40 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-b43049d108",
-      "city": "San Diego",
-      "title": "Looking for NYE plans? Hard Rock Hotel San Diego is hosting a Midnight Masquerade",
-      "links": [
-        {
-          "outlet": "FOX 5 San Diego (local news)",
-          "url": "https://fox5sandiego.com/san-diego-guide/things-to-do/hard-rock-hotel-san-diego-nye/",
-          "published": "2026-12-05T18:57Z"
-        }
-      ],
-      "first_seen": "2026-12-05T18:57Z",
-      "signals": {
-        "fit": [
-          "city:San Diego",
-          "topic:new year's eve"
-        ],
-        "novelty": [
-          "new",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:new year's eve"
-        ]
-      },
-      "matched_terms": [
-        "new year's eve",
-        "new"
-      ],
-      "score": 7,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",

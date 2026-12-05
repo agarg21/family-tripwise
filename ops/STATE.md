@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-05 transactions=10
-run: {id: 2026-12-05T19:04:21Z, started_at: 2026-12-05T19:04:21Z}
+run: none
 last_public_release: 3705b009 resort-status daily counts (live; after 3c126f77 BF VDP PV drop)
 active: none
 
@@ -15,6 +15,7 @@ active: none
 - P3 fixes (one per run): Christmas single dates done (30ea48e8); Crayola Thanksgiving already self-drops (until Nov 27); Six Flags GA Good to know merged (c299b84d; P3s: no test for the no-watch branch, 'so check Santa photos' wording); SD jungle-bells/wild-holidays observed_on Nov 1 older than any source (separate item: shifts clocks); SD kids page zoo $ still "checked November 1" (same $); Grand Central train show expiry (runs to Feb 21: re-verify); BF soonest label "Earliest posted deadline" vs earlier unpriced line (persona P3: "Earliest priced deadline"). Ended deal pages: <title>/og:title ended marker; 4 v1 cruise ended pages onto the O54 template; one h1 label.
 - /this-week/: first run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4). SD where-to-stay Coronado ferry 'read Nov 1' (upgrade-page-data ~1528): re-date to Dec 4 read (P3).
 - Zernio: FB only. Skips: Six Flags GA P2s; LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
+- resort-facts.yml: Sat 15:23Z cron did not fire Dec 5 (last run Nov 29 17:30Z, dispatch). If still no Dec 5/6 run, `gh workflow run resort-facts.yml` from Dec 6 17:31Z (weekly fetch limit), then process the artifact per G19.
 - G13 audit: Mondays `node tools/page-audit.mjs --write`, work the ranked list top-down (first: 11-30).
 - GSC: newest snapshot 11-30 (data to Nov 28); scoreboard refreshed 12-02 (Muse 12-02 #4).
 
@@ -28,8 +29,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 33 in 11-30 snapshot (109 page rows; 11-29 had 195) | ≥7 |
 
 ## Last run
+- 12-05 19:04Z Trend flag t-b43049d108 closed: Hard Rock Hotel SD 'Midnight Masquerade' NYE is a Gaslamp nightclub party (Discotech/KPBS listings; FOX 5 fetch not granted, no retry), not a family outing. resort-facts.yml Sat cron missed: dispatch from Dec 6 17:31Z (hold). No release. NEXT: holds due (SeaWorld SA Dec 6).
 - 12-05 18:04Z Hold VDP PV BF re-read Dec 5: official page says "this special offer has expired" (no rates/footnotes; posted end was Dec 6). Card dropped from BF unpriced list (7 to 6). Live 3c126f77. Integrity PASS_WITH_P3, persona 3.8 (clarity 4/5/4, D34), design 4.0. NEXT: holds due (SeaWorld SA Dec 6); resort-status dispatch after 18:30Z if no ET read.
 - 12-05 17:04Z Trend flags closed, nothing to publish: t-e995617dca Mackinaw Christmas Ship (Navy Pier tree delivery today, trees go to pre-registered families via agencies; not a family outing; WGN fetch not granted, no retry); t-30b6a3ee52 Buñuelo Factory (business feature). No release. NEXT: holds due (VDP PV BF re-read, SeaWorld SA Dec 6).
 - 12-05 16:04Z G16 trend t-527bea9f5a: Obama Center museum adds tickets Wed Dec 9 10 a.m. CT (2nd Wednesday rule, tickets + FAQ read Dec 5): /this-week/ Chicago card, $106 family of 4 ($82 IL), drops Dec 9. Live d3ed7d66. Integrity PASS_WITH_P3 (fixed), persona 4.0 (clarity 4/5/4), design 4.14. t-80b6933730 Tannersville closed (Feb festival). NEXT: flags t-e995617dca (Mackinaw), t-30b6a3ee52; holds due.
 - 12-05 15:04Z G19 Kirkwood hours page re-read Dec 5 ("Open for Winter", pass office hours; old Dec 4 conflict dropped). Live 3fe7902f. Integrity PASS_WITH_P3, persona 4.0, design 4.0. Rockefeller guide re-read: unchanged. NEXT: trend flags t-80b6933730, t-527bea9f5a; holds due.
-- 12-05 14:04Z G16 trend t-47bf908e0e: Westchester's Winter Wonderland drive-thru (Kensico Dam, Valhalla) card + news line on NYC Christmas page: ≈ $46 a car incl. fee (Fever Dec 5; organiser says $44-65), evenings to Dec 31, car needed, no restroom stops. Live fd93631d. Integrity c2 PASS, persona 3.83 (clarity 4/4/4, D34), design 4.0. NEXT: holds due.
