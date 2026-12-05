@@ -965,6 +965,8 @@ ${holidayTable(hotels, set, heading, friLabel, satLabel, today).replace(/^ *<h3>
       const more = dearerOne.length ? [`One night priced: ${dearerOne.map(oneNightText).join("; ")}.`] : [];
       if (dearerOne.length) parts.push(`${dearerOne.length} more with one night priced, listed below`);
       if (unpriced.length) parts.push(`no price shown: ${unpriced.join(", ")}`);
+      // A bracket over about 25 words moves its unpriced names to the details line (LV design P2, 12-04).
+      if (unpriced.length && parts.join("; ").split(/\s+/).length > 25) { parts.pop(); more.push(`No price shown: ${unpriced.join(", ")}.`); }
       // A group led by one priced night (SA Wild Oak, persona P2 11-21) is not a "From" figure: name the night and list it after both-night groups.
       const lead = low.w.both ? `From ≈ ${dollars(low.w.average)}` : `${dollars(low.w.average)} ${oneNight(low.w)}`;
       return { low: low.w.average, both: low.w.both, lead, label, parts: low.w.both ? parts : [`${low.hotel.shortName}, no ${low.w.fri.nightly !== null ? "Saturday" : "Friday"} price shown${low.hotel.glanceLowNote ? `, ${low.hotel.glanceLowNote}` : ""}`, ...parts.slice(1)], more, names: members.map((member) => member.hotel.name) };
@@ -1178,7 +1180,7 @@ ${faqs.map(([question, answer]) => `          <details class="detail-card hotel-
 ${lasVegasHotelSources.map(([label, href]) => `          <li><a href="${esc(href)}">${esc(label)}</a></li>`).join("\n")}
           <li><a href="https://commons.wikimedia.org/wiki/File:Hotel_Excalibur-2022_(4).jpg">Excalibur photo source and attribution</a> by Alberto-g-rovi; <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0 license</a></li>
           <li>Public Expedia, Booking.com, Hotels.com, Tripadvisor, Trip.com, Hilton, and Marriott price or review pages checked July 22, 2026; exact URLs and evidence limits are recorded in the evidence pack.</li>
-          <li>Google Hotels listing prices for 2 adults and kids 5 and 8, Friday and Saturday nights of ${esc(liveFour ? g18Sets.weekend.label : "dates no longer shown")}${holidayList.length ? ` and ${holidayList.join(" and ")} weekends` : ""}, seen ${lasVegasSeenLong} via DataForSEO (receipts docs/research/dataforseo-g18-lv-*-2026-11-22.json in github.com/agarg21/family-tripwise). Official facts reread: docs/research/las-vegas-hotel-facts-2026-11-05.md.</li>
+          <li>Google Hotels listing prices for 2 adults and kids 5 and 8, Friday and Saturday nights of ${esc(liveFour ? g18Sets.weekend.label : "dates no longer shown")}${holidayList.length ? ` and ${holidayList.join(" and ")} weekends` : ""}, seen ${lasVegasSeenLong} via DataForSEO (receipts docs/research/dataforseo-g18-lv-*-2026-12-02.json in github.com/agarg21/family-tripwise). Official facts reread: docs/research/las-vegas-hotel-facts-2026-11-05.md.</li>
         </ul>
         </details>
       </section>
@@ -2419,18 +2421,22 @@ const nycTrypGoogleTitle = "TRYP by Wyndham New York City Times Square South";
 const nycSearches = "abcdefghij".split("").flatMap((part) => readReceipt(`dataforseo-g18-nyc-${part}-2026-12-02.json`).searches);
 const nycSeen = "Dec 2";
 const nycSeenLong = "December 2, 2026";
-const nycCity = weekendCity({ key: "nyc", searches: nycSearches, seen: nycSeen, seenLong: nycSeenLong });
+const nycCity = weekendCity({ key: "nyc", searches: nycSearches, seen: nycSeen, seenLong: nycSeenLong, likeForLike: true }); // persona P2 12-04: "From" uses both-night prices
 const nycSets = g18Sets;
 const { setPrice: nycSet, figure: nycFigure, oneNight: nycOneNight, weekendDetail: nycWeekendDetail, noPrice: nycNoPrice, weekendHead: nycWeekendHead, priceCell: nycPriceCell, compactPriceCell: nycCompactPriceCell, csvCell: nycCsvCell, holidayTable: nycHolidayTable, holidayNames: nycHolidayNames, glance: nycGlance } = nycCity;
 const nycFive = [nycBeaconName, nycTrypName, nycRadioName];
 const nycFiveGoogle = { [nycBeaconName]: { prefix: "nyc5-beacon", title: "Hotel Beacon", short: "Hotel Beacon" }, [nycTrypName]: { prefix: "nyc5-tryp", title: nycTrypGoogleTitle, short: "TRYP Times Square" }, [nycRadioName]: { prefix: "nyc5-radio-city", title: "Radio City Apartments", short: "Radio City Apartments" } };
 // Family of 5 sits on the same weekend; it leaves the page a week before arrival with the family-of-4 figures.
 function nycListings(today = nycToday) {
-  const rows = nycFive.map((name) => { const google = nycFiveGoogle[name]; return { name, ...google, weekend: weekendPrice(nycSearches, { prefix: google.prefix, title: google.title, tags: nycSets.weekend.tags, childAges: nycKids }) }; });
-  if (!rows.every((row) => row.weekend.any && weekendLive(row.weekend, today))) return null;
+  const all = nycFive.map((name) => { const google = nycFiveGoogle[name]; return { name, ...google, weekend: weekendPrice(nycSearches, { prefix: google.prefix, title: google.title, tags: nycSets.weekend.tags, childAges: nycKids }) }; });
+  // Priced hotels show their family-of-5 figure; the others say no price was shown (integrity P2 12-04: Dec 2 priced Radio City only).
+  const rows = all.filter((row) => row.weekend.any && weekendLive(row.weekend, today));
+  if (!rows.length) return null;
+  const unpriced = all.filter((row) => !rows.includes(row));
   const line = (w) => (w.both ? `${nycFigure(w)} a night (${nycWeekendDetail(w)})` : `${dollars(w.average)}, ${nycOneNight(w)} (${nycWeekendDetail(w)})`);
-  return { rows, line, party: `2 adults and ${kidsText(nycKids)}`,
-    text: Object.fromEntries(rows.map((row) => [row.name, `Google Hotels, family of 5 (2 adults and ${kidsText(nycKids)}), ${nycSets.weekend.label}: ${line(row.weekend)}, seen ${nycSeenLong}. Room type not shown; not a quote; hotels have not confirmed 3 kids in this room.`])),
+  return { rows, unpriced, line, party: `2 adults and ${kidsText(nycKids)}`,
+    text: Object.fromEntries([...rows.map((row) => [row.name, `Google Hotels, family of 5 (2 adults and ${kidsText(nycKids)}), ${nycSets.weekend.label}: ${line(row.weekend)}, seen ${nycSeenLong}. Room type not shown; not a quote; hotels have not confirmed 3 kids in this room.`]),
+      ...unpriced.map((row) => [row.name, `No family-of-5 price shown on ${nycSeen} (not sold out); check live rate.`])]),
     cell: Object.fromEntries(rows.map((row) => [row.name, `${line(row.weekend)}; seen ${nycSeen}`])) };
 }
 
@@ -2516,10 +2522,12 @@ function newYorkCityFamilyHotelPage(today = nycToday) {
               </tr>`).join("\n");
 
   const holidayNames = nycHolidayNames(hotels, today);
+  // Built from the data (integrity P2 12-04: a hard-coded "Four Seasons showed only Friday" went false on Dec 2).
+  const nycOneNightNote = (list, day) => { const one = list.map((hotel) => ({ hotel, w: nycSet(hotel, "weekend", day) })).filter((row) => row.w?.any && !row.w.both); return one.length ? ` ${one.map((row) => `${row.hotel.shortName} showed only ${row.w.fri.nightly !== null ? "Friday" : "Saturday"}, at ${dollars(row.w.average)}`).join("; ")}.` : ""; };
   const priced = hotels.map((hotel) => ({ hotel, w: nycSet(hotel, "weekend", today) })).filter((row) => row.w?.both).sort((a, b) => a.w.average - b.w.average);
   const liveFour = priced.length > 0;
   const costAnswer = liveFour
-    ? `For a family of 4 (${q18Party}), a normal weekend, ${nycSets.weekend.label}, showed about ${dollars(priced[0].w.average)} a night (${priced[0].hotel.shortName}) to ${dollars(priced.at(-1).w.average)} a night (${priced.at(-1).hotel.shortName}) on Google Hotels, seen ${nycSeenLong}. Four Seasons Downtown showed only Friday, at ${dollars(nycSet(hotels.find((hotel) => hotel.shortName === "Four Seasons Downtown"), "weekend", today).average)}. Room type, taxes and fees were not shown, so these are estimates, not quotes. ${holidayNames.length ? `${holidayNames.join(" and ")} weekend${holidayNames.length > 1 ? "s" : ""} cost${holidayNames.length > 1 ? "" : "s"} more at most of these hotels. ` : ""}Parking, food and a second room may be extra.`
+    ? `For a family of 4 (${q18Party}), a normal weekend, ${nycSets.weekend.label}, showed about ${dollars(priced[0].w.average)} a night (${priced[0].hotel.shortName}) to ${dollars(priced.at(-1).w.average)} a night (${priced.at(-1).hotel.shortName}) on Google Hotels, seen ${nycSeenLong}.${nycOneNightNote(hotels, today)} Room type, taxes and fees were not shown, so these are estimates, not quotes. ${holidayNames.length ? `${holidayNames.join(" and ")} weekend${holidayNames.length > 1 ? "s" : ""} cost${holidayNames.length > 1 ? "" : "s"} more at most of these hotels. ` : ""}Parking, food and a second room may be extra.`
     : "No current family price is shown, so check the live rate for your exact room, party and dates. Parking, food, extras and a second room may be extra.";
   const faqs = [
     ["What is the best family hotel in New York City?", "There is no single best hotel for every family; Homewood Suites is a good first look for its kitchen and breakfast. Hotel Beacon, Homewood, Residence Inn, and Radio City Apartments solve different kitchen or occupancy needs. Embassy Suites adds breakfast, TRYP has a specific large-family room, Marriott Marquis puts Broadway at the door, Conrad creates separate Downtown living space, and Four Seasons is the indoor-pool luxury comparison."],
@@ -2539,11 +2547,11 @@ function newYorkCityFamilyHotelPage(today = nycToday) {
   };
 
   const family5 = listing
-    ? `        <details class="price-more"><summary>Family of 5? Prices for 3 hotels</summary>
+    ? `        <details class="price-more"><summary>Family of 5? Prices for ${listing.rows.length === 1 ? "1 hotel" : `${listing.rows.length} hotels`}</summary>
         <ul class="pick-list price-rows">
 ${[...listing.rows].sort((x, y) => x.weekend.average - y.weekend.average).map((row) => `          <li><span class="pick-chip">${esc(nycFigure(row.weekend))}/night</span> <span><a href="${anchor(row.name)}">${esc(row.short)}</a> · ${esc(row.weekend.both ? nycWeekendDetail(row.weekend) : `${nycOneNight(row.weekend)}; ${nycWeekendDetail(row.weekend)}`)}</span></li>`).join("\n")}
         </ul>
-        <p class="price-basis">2 adults + ${esc(kidsText(nycKids))} · Fri–Sun, Jan 22–24, 2027 · Google Hotels, seen ${esc(nycSeen)} · room type not shown · not a quote · 3 kids not confirmed.</p></details>
+        <p class="price-basis">2 adults + ${esc(kidsText(nycKids))} · Fri–Sun, Jan 22–24, 2027 · Google Hotels, seen ${esc(nycSeen)} · room type not shown · not a quote · 3 kids not confirmed.${listing.unpriced.length ? ` No price shown: ${esc(listing.unpriced.map((row) => row.short).join(", "))} (not sold out).` : ""}</p></details>
 `
     : "";
 
@@ -2626,7 +2634,7 @@ ${faqs.map(([question, answer]) => `          <details class="detail-card hotel-
 ${newYorkCityHotelSources.map(([label, href]) => `          <li><a href="${esc(href)}">${esc(label)}</a></li>`).join("\n")}
           <li><a href="https://commons.wikimedia.org/wiki/File:Central_Park_New_York_City_New_York_23_cropped.jpg">New York City photo source</a>, Jet Lowe / National Park Service, public domain.</li>
           <li>Public Expedia and Booking.com review pages checked July 25, 2026; exact URLs, sample freshness, conflicts, and evidence limits are recorded in the evidence pack.</li>
-          <li>Google Hotels listing prices via DataForSEO, seen ${nycSeenLong}, including the family-of-5 listings.</li>
+          <li>Google Hotels listing prices via DataForSEO, seen ${nycSeenLong}, including the family-of-5 searches.</li>
         </ul>
         </details>
       </section>
