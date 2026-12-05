@@ -4095,6 +4095,12 @@
       ],
       "news": [
         {
+          "until": "2026-12-12",
+          "name": "Westchester drive-thru lights",
+          "text": "back at Kensico Dam, Valhalla: a 1.2-mile drive past lights, 30 to 60 minutes, evenings to Dec 31. ≈ $46 a car with fee, any party size (ticket page and organiser, read Dec 5). Car needed; book a slot.",
+          "href": "#westchester-winter-wonderland"
+        },
+        {
           "until": "2026-12-11",
           "name": "Harry Potter forest trail",
           "text": "after-dark woodland trail in Westchester (FDR State Park), to Jan 3. ≈ $172 to $180 for 2 adults + 2 kids (estimate; booking fees not shown), plus $15 parking booked ahead (ticket page and organiser, read Dec 4).",
@@ -5334,6 +5340,54 @@
             }
           ],
           "extra_stale": "Parking (cheaper booked online ahead), food and drinks."
+        },
+        {
+          "id": "westchester-winter-wonderland",
+          "name": "Westchester's Winter Wonderland drive-thru lights",
+          "place": "Kensico Dam Plaza, Valhalla, Westchester (by car only)",
+          "dates": "Open now to Thu Dec 31, per the organiser; timed entries every 15 minutes from 5:30 to 9:45 p.m. The ticket page lists dates Dec 4 to 31 (read Dec 5).",
+          "table_when": "Now to Dec 31, 5:30 to 9:45 p.m.",
+          "answer_when": "now to Dec 31, evenings",
+          "start_on": "2026-11-27",
+          "end_on": "2026-12-31",
+          "free": false,
+          "cost_low": 46,
+          "cost_high": 46,
+          "cost_basis": "one regular car, any party size: $42 + $3.92 booking fee on the ticket page (Dec 5); priced per car, not per person",
+          "table_cost_note": "per car, fee included; car needed",
+          "cost_priced": "The ticket page listed a General Admission Car at $42 plus a $3.92 booking fee, and a Specialty Vehicle (transit vans, limos, mini buses) at $65 plus $5.52. The organiser's own page says $44 to $65 per car. We saw no weekday or weekend price difference.",
+          "cost_note": "Book a timed slot ahead online; the organiser has a box office on site but says it may be sold out.",
+          "kids": [
+            "A 1.2-mile drive past light displays set to holiday music, about 30 minutes depending on traffic, per the organiser (the ticket page says 30 to 60 minutes)",
+            "Everyone stays in the car; kids can wave to Santa on the way, per the FAQ",
+            "No age limit; the ticket page warns of some flashing lights"
+          ],
+          "extra_label": "No stops",
+          "extra": "No restrooms and no food during the drive-thru, per the FAQ; you may not leave the car.",
+          "watch": "You need a car (1 Bronx River Parkway, Valhalla, per the organiser). Arrive within your slot or you may be turned away. Rain or shine, and the ticket page says no refunds (date changes up to 48 hours ahead). Our tip for small kids: take a 5:30 p.m. slot and use a restroom before you go.",
+          "observed_on": "2026-12-05",
+          "sources": [
+            {
+              "label": "Fever ticket page: Westchester's Winter Wonderland 2026 (read Dec 5)",
+              "url": "https://feverup.com/m/773008"
+            },
+            {
+              "label": "Organiser page: Westchester's Winter Wonderland (read Dec 5)",
+              "url": "https://wwinterwonderland.com/"
+            },
+            {
+              "label": "Organiser FAQs (read Dec 5)",
+              "url": "https://www.wwinterwonderland.com/faqs"
+            },
+            {
+              "label": "Westchester County events listing (read Dec 5)",
+              "url": "https://events.westchestergov.com/eventdetail/165932/-/westchester-winter-wonderland-drive-through-holiday-light-extravaganza"
+            },
+            {
+              "label": "Secret NYC, Dec 5 headline only, article not read (third party)",
+              "url": "https://secretnyc.co/valhalla-new-york-kensico-dam-drive-thru-light-show/"
+            }
+          ]
         },
         {
           "id": "amnh-origami-tree",

@@ -1,43 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-47bf908e0e",
-      "city": "New York City",
-      "title": "New York's real-life 'Valhalla' is just 45 minutes from NYC, and this Christmas a 1.2-mile drive-thru light show is glowing at the foot of its 307-foot dam",
-      "links": [
-        {
-          "outlet": "Secret NYC",
-          "url": "https://secretnyc.co/valhalla-new-york-kensico-dam-drive-thru-light-show/",
-          "published": "2026-12-05T12:00Z"
-        }
-      ],
-      "first_seen": "2026-12-05T13:04Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "topic:christmas,light show,holiday"
-        ],
-        "novelty": [
-          "new",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "place:kensico dam plaza"
-        ]
-      },
-      "matched_terms": [
-        "christmas",
-        "light show",
-        "holiday",
-        "winter wonderland",
-        "new"
-      ],
-      "score": 7,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
