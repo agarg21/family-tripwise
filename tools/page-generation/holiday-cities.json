@@ -1510,12 +1510,22 @@
             "New: Miracles, a nighttime orca show, back for the first time since 2019; times on the park's show schedule",
             "Meet Santa, Rudolph and Bumble",
             "Sesame Street Christmas Parade",
-            "Many shows indoors, rain or shine"
+            "Many shows indoors, rain or shine",
+            {
+              "text": "Dec 31: midnight fireworks, included with admission",
+              "until": "2026-12-31"
+            }
           ],
           "extra": "Parking, tax and fees; Dinner with Santa on select nights.",
           "extra_stale": "Parking, tax and fees; Dinner with Santa on select nights.",
           "cost_note": "Included with park admission, no reservation needed. Your date can cost more.",
-          "watch": "Fireworks at park close, nightly until Jan 1. The FAQ gives the ice show as Nov 7 to Jan 5.",
+          "watch": [
+            "Fireworks at park close, nightly until Jan 1. The FAQ gives the ice show as Nov 7 to Jan 5.",
+            {
+              "text": "Dec 31: the midnight fireworks are included with admission; DJs play 8:30 p.m. to 12:30 a.m. (Sesame Street Land to 11 p.m.). Reserved seats for the 11:30 p.m. ice show and the fireworks cost extra per guest age 3 and up (non-refundable).",
+              "until": "2026-12-31"
+            }
+          ],
           "observed_on": "2026-11-02",
           "sources": [
             {
@@ -1529,6 +1539,10 @@
             {
               "label": "Tickets",
               "url": "https://seaworld.com/orlando/limited-time-offers/"
+            },
+            {
+              "label": "SeaWorld New Year's Eve (read Dec 5)",
+              "url": "https://seaworld.com/orlando/events/new-years-eve/"
             }
           ]
         },
@@ -1593,7 +1607,11 @@
               "from": "2026-12-31",
               "until": "2027-01-03"
             },
-            "Feed reindeer and mail a letter to the North Pole"
+            "Feed reindeer and mail a letter to the North Pole",
+            {
+              "text": "Dec 31: Kids' New Year's Eve, fireworks at a kid-friendly hour and a DJ dance party",
+              "until": "2026-12-31"
+            }
           ],
           "extra": "Parking and tax.",
           "extra_stale": "Parking and tax.",
@@ -1613,7 +1631,15 @@
               "from": "2026-12-14",
               "until": "2026-12-30"
             },
-            "Ornament building is for hotel guests. Winter Haven is outside Orlando, so check the drive."
+            "Ornament building is for hotel guests. Winter Haven is outside Orlando, so check the drive.",
+            {
+              "text": "Dec 31 is Kids' New Year's Eve: fireworks “at a kid-friendly hour” (time not posted) and a DJ dance party, included with a park ticket. Reserved VIP fireworks seats cost extra (price not posted).",
+              "until": "2026-12-31"
+            },
+            {
+              "text": "The online sale price on this card ends Dec 6, so check your Dec 31 price.",
+              "until": "2026-12-06"
+            }
           ],
           "observed_on": "2026-11-03",
           "sources": [
@@ -1624,6 +1650,10 @@
             {
               "label": "LEGOLAND prices",
               "url": "https://www.legoland.com/florida/things-to-do/seasonal-events/holidays-at-legoland/"
+            },
+            {
+              "label": "LEGOLAND Kids' New Year's Eve (read Dec 5)",
+              "url": "https://www.legoland.com/florida/things-to-do/seasonal-events/kids-new-year-s-eve/"
             }
           ]
         },
@@ -2085,6 +2115,13 @@
         }
       ],
       "news": [
+        {
+          "from": "2026-12-05",
+          "until": "2026-12-31",
+          "name": "New Year's Eve",
+          "text": "LEGOLAND Florida (Winter Haven) holds a Kids' New Year's Eve with fireworks at a kid-friendly hour (time not posted); SeaWorld's fireworks are at midnight. Both come with a park ticket.",
+          "href": "#legoland-bricktacular"
+        },
         {
           "until": "2026-12-04",
           "name": "Lake Eola",
