@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-05 transactions=2
-run: {id: 2026-12-05T10:04Z, started_at: 2026-12-05T10:04Z}
-last_public_release: 3d911673 Boston itinerary official facts re-read Dec 5 (Swan Boats reopen Apr 17, 2027; ship holiday closures) (live)
+today: 2026-12-05 transactions=3
+run: none
+last_public_release: 127476be Six Flags Great Adventure Gold Pass at Silver price check ($95 vs $39 tickets) + brand page re-priced (live)
 active: none
 
 ## Holds (what, unblock)
@@ -28,6 +28,7 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 33 in 11-30 snapshot (109 page rows; 11-29 had 195) | ≥7 |
 
 ## Last run
+- 12-05 10:04Z G09w Six Flags re-price (HOLDS Dec 5): GA Daily Tickets read Dec 5 (lowest $39, was $49); new check Gold at Silver price $95 (Dec 4 read): 3 visits ≈ $468 vs ≈ $380, ≈ $88 (19%), est.; no end date, listed to Dec 11; brand page lead/tips re-worded. Live 127476be. Integrity c2 PASS_WITH_P3, persona 4.0 (clarity 4/5/4), design 4.14. NEXT: FT/GAm Gold checks, /this-week/ after 06:00 ET, holds due.
 - 12-05 09:04Z G13 Boston itinerary 14-day re-read (8 official pages Dec 5): Swan Boats now posts Apr 17, 2027 reopening + hours (fares no year); ship Christmas/New Year closures added; stale Aquarium 'did not load' line removed. Live 3d911673. Integrity c2 PASS_WITH_P3, persona 4.0 (clarity 4/4/4), design 4.0. Christkindl daleyplaza page client_error (no retry). NEXT: /this-week/ first run after 06:00 ET, holds due.
 - 12-05 08:04Z G16 trend flags t-44816d161a (December Nights, already on SD page from official sources, ends Dec 5) and t-ae055bc3eb (RMH tree donation, not an outing) closed, no release. NEXT: /this-week/ first run after 06:00 ET Dec 5, holds due.
 - 12-05 07:03Z G16 trend flags t-c1d58b3cdf (SA Krampus Parade, one night Dec 4, past) and t-a4d5c2e433 (Temple Emanu-El first-night crowds, no 2026 public event) closed, no release. NEXT: /this-week/ first run after 06:00 ET Dec 5, holds due.
