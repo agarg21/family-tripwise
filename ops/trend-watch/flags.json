@@ -1,41 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-1fac83b288",
-      "city": "San Diego",
-      "title": "Making the holidays brighter: seniors find family and community at Lantern Crest",
-      "links": [
-        {
-          "outlet": "10News San Diego (local news)",
-          "url": "https://www.10news.com/news/local-news/making-the-holidays-brighter-seniors-find-family-and-community-at-lantern-crest",
-          "published": "2026-12-04T23:51Z"
-        }
-      ],
-      "first_seen": "2026-12-05T00:04Z",
-      "signals": {
-        "fit": [
-          "city:San Diego (local outlet)",
-          "family:family",
-          "topic:holidays,holiday"
-        ],
-        "novelty": [
-          "new",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": []
-      },
-      "matched_terms": [
-        "family",
-        "holidays",
-        "holiday",
-        "new"
-      ],
-      "score": 7,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
