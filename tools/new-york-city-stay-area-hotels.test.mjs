@@ -57,12 +57,12 @@ test("NYC prices match the hotel page while live; the expired render shows none 
       assert.ok(cardOf(`nyc-hotel-${n}`).includes("No price shown"));
     }
     assert.match(section, /Four Seasons Downtown<\/a><b>≈\s\$[\d,]+ <small>may be a larger room or two rooms<\/small>/);
-    // Nov 21: Kimberly had no price either night (Nov 14: Saturday only).
-    assert.doesNotMatch(section, /Saturday only/);
+    // Dec 2 (R3): one-night figures name their night.
+    assert.match(section, /Radio City<\/a><b>\$398 <small>Saturday only<\/small>/);
     // One-hotel areas show that hotel's figure without "from" (oneHotel, persona P2 11-12).
-    assert.match(section, /Upper West Side<\/span>\s*<strong class="area-hotel-from">≈\s\$[\d,]+<\/strong>\s*<p class="area-hotel-unit">a night, family of 4 · 1 hotel in our guide · room size not checked/);
+    assert.match(section, /Brooklyn Heights \/ Downtown Brooklyn<\/span>\s*<strong class="area-hotel-from">\$781<\/strong>\s*<p class="area-hotel-unit">a night, Saturday only, family of 4 · 1 hotel in our guide · room size not checked/);
     assert.doesNotMatch(section, /area-hotel-from">from [^<]+<\/strong>\s*<p class="area-hotel-unit">[^<]*1 hotel in our guide/);
-    assert.match(section, /Family of 4 \(2 adults \+ kids 5 and 8\), Fri–Sun, Jan 22–24, 2027 · ≈ is the average of the Friday and Saturday nights · Google Hotels, seen November 21, 2026 · estimates, not quotes\./);
+    assert.match(section, /Family of 4 \(2 adults \+ kids 5 and 8\), Fri–Sun, Jan 22–24, 2027 · ≈ is the average of the Friday and Saturday nights · Google Hotels, seen December 2, 2026 · estimates, not quotes\./);
   } else {
     // From January 15, 2027 this fails until `node tools/generate-pages.mjs` re-renders the page.
     assert.doesNotMatch(section, /Jan 22|\$\d/);
@@ -93,9 +93,9 @@ test("the new-york-city stay cost glance sits under the page top and repeats the
       assert.equal(figure.replace("From", "from"), head, area);
     }
     assert.match(glance, /Family of 4 \(2 adults \+ kids 5 and 8\), Fri–Sun, Jan 22–24, 2027 \(estimate for all 4 guests; taxes and fees may be extra\)/);
-    assert.match(glance, /<p class="q18-basis">Google Hotels, seen November 21, 2026; ≈ is the Fri–Sat average\. Google does not show room size or how many rooms: confirm it sleeps 4\. <a/);
+    assert.match(glance, /<p class="q18-basis">Google Hotels, seen December 2, 2026; ≈ is the Fri–Sat average\. Google does not show room size or how many rooms: confirm it sleeps 4\. <a/);
     assert.doesNotMatch(glance, /room type not shown|price for 4 guests/);
-    assert.match(glance, /<p class="q18-basis">Long Island City: none in our guide yet\.<\/p>/);
+    assert.match(glance, /<p class="q18-basis">Upper West Side: no price for this weekend\. Long Island City: none in our guide yet\.<\/p>/); // Dec 2: Beacon unpriced
   }
   const expired = pages.newYorkCityStayAreaGlance("2027-01-15");
   assert.doesNotMatch(expired, /Jan 22|\$\d/);

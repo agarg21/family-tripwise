@@ -87,18 +87,19 @@ test("keeps visible FAQ and schema aligned", () => {
 test("G18: shows the Fri-Sun family-of-4 weekend; no lone weeknight; the July samples are gone", () => {
   const html = readFileSync(pagePath, "utf8");
   // Rows run lowest weekend price first, unpriced last (G13).
-  const expected = ["≈ $336", "≈ $355", "≈ $412", "≈ $460", "≈ $475", "≈ $571", "≈ $588", "≈ $686", "≈ $892", "≈ $2,507", "No price shown", "No price shown"];
+  const expected = ["≈ $311", "$373", "≈ $381", "$398", "≈ $412", "≈ $669", "≈ $686", "$781", "≈ $2,642", "No price shown", "No price shown", "No price shown"];
   const table = html.match(/<table class="comparison-table hotel-comparison nyc-compare[^"]*">([\s\S]*?)<\/table>/)[1];
   const rows = [...table.matchAll(/<tr>\s*<td>([\s\S]*?)<\/tr>/g)];
   assert.equal(rows.length, 12);
   rows.forEach((row, index) => assert.ok(row[0].includes(`<strong>${expected[index]}`), `row ${index}`));
-  // Nov 21 re-run: TRYP still found (no "did not find" note); Kimberly shows no price on either night.
+  // Dec 2 re-run (R3): every hotel found; Beacon, Embassy Suites and Kimberly show no price; one-night figures say which night.
   assert.doesNotMatch(table, /did not find this hotel/);
-  assert.doesNotMatch(table, /Saturday only/);
+  assert.match(table, /\$398 a night<\/strong> <small>\(Saturday only\)<\/small>/);
+  assert.match(table, /\$373 a night<\/strong> <small>\(Friday only\)<\/small>/);
   // D52 (#12): the table keeps the nightly figure, 2-night sum and a live-rate link; the Fri/Sat split and other-search figures live in the card.
-  assert.match(html, /Fri \$530, Sat \$612 · 2 nights ≈ \$1,142\. Sat also \$530 in another search/);
-  assert.match(html, /Fri \$395, Sat \$429 · 2 nights ≈ \$824\. Fri also \$341 in another search; Sat also \$371 in another search/);
-  assert.match(rows[5][0], /2 nights ≈ \$1,142 · <a href="https:\/\/www\.google\.com\/travel\/search\?q=[^"]*">live rate<\/a>/);
+  assert.match(html, /Fri \$669, Sat \$669 · 2 nights ≈ \$1,338\. Sat also \$580 in another search/);
+  assert.match(html, /Fri \$395, Sat \$429 · 2 nights ≈ \$824\. Google Hotels estimate/);
+  assert.match(rows[5][0], /2 nights ≈ \$1,338 · <a href="https:\/\/www\.google\.com\/travel\/search\?q=[^"]*">live rate<\/a>/);
   // Integrity P1 (11-20): every hotel keeps a Google Hotels live-rate link in the table and in its card.
   assert.equal((html.match(/https:\/\/www\.google\.com\/travel\/search\?q=/g) || []).length, 24);
   assert.doesNotMatch(table, /Family of 5/);
@@ -114,7 +115,8 @@ test("G18: shows the Fri-Sun family-of-4 weekend; no lone weeknight; the July sa
   assert.doesNotMatch(html, /Older 2-adult|two-adult|Expedia, checked|\$(?:331|226|227|190|221|205|352|375|593|664|904|654)\b/);
   const blocks = schemas(html);
   const items = blocks.find((block) => block["@type"] === "ItemList").itemListElement;
-  assert.match(items[1].description, /Google Hotels listing ≈ \$475 per night for 2 adults \+ kids 5 and 8 \(Fri–Sun, Jan 22–24, 2027\)/);
+  assert.match(items[2].description, /Google Hotels listing ≈ \$311 per night for 2 adults \+ kids 5 and 8 \(Fri–Sun, Jan 22–24, 2027\)/);
+  assert.match(items[1].description, /Google Hotels listing \$373 per night, Friday only for 2 adults \+ kids 5 and 8/);
   assert.match(items[4].description, /no current family-of-4 price shown; check live rate/);
   assert.doesNotMatch(JSON.stringify(blocks), /Jul(?:y)? 25, 2026.*price|not a family-room quote/);
 });
@@ -123,17 +125,15 @@ test("glance leads with labelled family-of-4 prices; family of 5 stays separate"
   const html = readFileSync(pagePath, "utf8");
   const glance = html.match(/<section id="nyc-budget-glance"[^>]*>([\s\S]*?)<\/section>/)[1];
   assert.match(glance, /Family of 4, Fri–Sun, Jan 22–24, 2027 \(estimate\)/);
-  assert.match(glance, /<strong>From ≈ \$336<\/strong> Midtown and Times Square <small>\(Radio City, 2 nights ≈ \$671, apartment type not shown; group up to \$475 a night; no price shown: Embassy Suites\)<\/small>/);
-  assert.match(glance, /<strong>From ≈ \$460<\/strong> Central Park and Upper West Side <small>\(Residence Inn, 2 nights ≈ \$920; group up to \$588 a night\)<\/small>/);
-  assert.match(glance, /<strong>From ≈ \$571<\/strong> Midtown East <small>\(Lotte Palace, 2 nights ≈ \$1,142; no price shown: Kimberly\)<\/small>/);
-  assert.match(glance, /<strong>From ≈ \$686<\/strong> Downtown and Brooklyn <small>\(Conrad, 2 nights ≈ \$1,371; Four Seasons up to \$2,507 a night\)<\/small>/);
+  assert.match(glance, /<strong>From ≈ \$311<\/strong> Central Park and Upper West Side <small>\(Residence Inn, 2 nights ≈ \$622; no price shown: Beacon\)<\/small>/);
+  assert.match(glance, /<strong>From ≈ \$669<\/strong> Midtown East <small>\(Lotte Palace, 2 nights ≈ \$1,338; no price shown: Kimberly\)<\/small>/);
+  assert.match(glance, /<strong>From ≈ \$686<\/strong> Downtown and Brooklyn <small>\(Conrad, 2 nights ≈ \$1,371; Four Seasons up to \$2,642 a night\)<\/small>/);
+  assert.match(glance, /<strong>\$373 Friday only<\/strong> Midtown and Times Square <small>\(Homewood, no Saturday price shown; group up to \$412; no price shown: Embassy Suites\)<\/small>/);
   const box = html.match(/<section id="nyc-hotel-answer"[^>]*>([\s\S]*?)<\/section>/)[1];
-  assert.match(box, /<details class="price-more"><summary>Family of 5\? Prices for 3 hotels<\/summary>/);
-  assert.match(box, /<span class="pick-chip">\$413\/night<\/span> <span><a href="#nyc-hotel-6">TRYP Times Square<\/a> · Saturday only; Friday: no price shown<\/span>/);
-  assert.match(box, /<span class="pick-chip">≈ \$571\/night<\/span> <span><a href="#nyc-hotel-4">Radio City Apartments<\/a> · Fri \$541, Sat \$601 · 2 nights ≈ \$1,142<\/span>/);
-  assert.match(box, /2 adults \+ kids 4, 8 and 12 · Fri–Sun, Jan 22–24, 2027 · Google Hotels, seen Nov 21 · room type not shown · not a quote · 3 kids not confirmed\./);
-  assert.match(box, /Radio City ≈ \$336, Homewood ≈ \$475, Residence Inn ≈ \$460, Beacon ≈ \$588 \(Radio City: apartment type not shown\)<\/span>/);
-  assert.match(box, /Four Seasons Downtown ≈ \$2,507 \(may be a larger room or two rooms\)<\/span>/);
+  // Dec 2 (R3): Beacon and TRYP showed no family-of-5 price, so the family-of-5 block stays off until all three are priced.
+  assert.doesNotMatch(box, /Family of 5\? Prices for/);
+  assert.match(box, /Radio City \$398 \(Saturday only\), Homewood \$373 \(Friday only\), Residence Inn ≈ \$311, Beacon \(Radio City: apartment type not shown\)<\/span>/);
+  assert.match(box, /Four Seasons Downtown ≈ \$2,642 \(may be a larger room or two rooms\)<\/span>/);
   assert.match(box, /<strong>Main catch:<\/strong> beds and how many people a room allows differ by exact room/);
   for (const p of box.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)) assert.ok(p[1].replace(/<[^>]+>|·/g, "").trim().split(/\s+/).length <= 30, p[1]);
   assert.ok(html.indexOf('id="nyc-budget-glance"') < html.indexOf('id="hotel-comparison"'));
@@ -178,7 +178,7 @@ test("portable comparison preserves same records, current prices and source rout
     assert.equal(row[16], "https://familytripwise.com/where-to-stay/new-york-city-family-hotels.html#hotel-comparison");
     if (["Hotel Beacon", "Radio City Apartments", "TRYP by Wyndham New York City Times Square / Midtown"].includes(hotel.name)) assert.ok(row[7].length > 0);
     else assert.equal(row[7], "");
-    if (listingsLive && hotel.name === "Hotel Beacon") assert.match(row[7], /^Google Hotels, family of 5 \(2 adults and kids 4, 8 and 12\), Fri–Sun, Jan 22–24, 2027: ≈ \$1,330 a night/);
+    if (listingsLive && hotel.name === "Hotel Beacon") assert.equal(row[7], "No current family-of-5 price; check live rate."); // Dec 2: Beacon and TRYP unpriced for 5
     assert.ok(!row.some((cell) => /^\s*[=+\-@]/.test(cell)));
   }
   assert.match(html, /<section id="hotel-comparison" class="band" data-glance-first>/);
