@@ -41,12 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l042f2a1f6b03": "2026-12-05T17:00Z",
-    "t882324e122f4": "2026-12-05T17:00Z",
-    "l9b65b38eb453": "2026-12-05T17:00Z",
-    "td6eaefbf75ae": "2026-12-05T17:00Z",
-    "l8c8d12f22405": "2026-12-05T17:00Z",
-    "t6a2ef388a986": "2026-12-05T17:00Z",
     "lc8f1756bf2ec": "2026-12-05T19:00Z",
     "tc053e9c15c71": "2026-12-05T19:00Z",
     "l51e30bfd3a9c": "2026-12-05T19:00Z",
@@ -632,9 +626,15 @@
     "lb8f2e8b3a012": "2026-12-10T16:00Z",
     "td903f68271b6": "2026-12-10T16:00Z",
     "lbd3850ed1a04": "2026-12-10T16:00Z",
-    "t16cde654cdb3": "2026-12-10T16:00Z"
+    "t16cde654cdb3": "2026-12-10T16:00Z",
+    "lcc3fa6939279": "2026-12-10T18:00Z",
+    "t4cb8f643bdce": "2026-12-10T18:00Z",
+    "l85a43abd9547": "2026-12-10T18:00Z",
+    "teac4b24a2489": "2026-12-10T18:00Z"
   },
   "recent": [
+    {"k":"cc3fa6939279","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/san-diego-guide/things-to-do/hard-rock-hotel-san-diego-nye/","h":"Looking for NYE plans? Hard Rock Hotel San Diego is hosting a Midnight Masquerade","p":"2026-12-05T18:57Z","fs":"2026-12-05T18:57Z","t":"2026-12-05T18:57Z","s":7,"g":{"fit":["city:San Diego","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]},"f":"t-b43049d108","pr":"normal"},
+    {"k":"85a43abd9547","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/05/christmas-descends-on-central-florida-with-multiple-events-saturday-night/","h":"Christmas descends on Central Florida with multiple events Saturday night","p":"2026-12-05T16:59Z","fs":"2026-12-05T18:57Z","t":"2026-12-05T16:59Z","s":6,"g":{"fit":["city:Orlando","topic:christmas,holiday,tree lighting"],"novelty":["published<24h"],"actionable":["date:saturday","place:lake eola tree lighting"]},"e":["lake eola tree lighting"]},
     {"k":"b8f2e8b3a012","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/holiday-business-booms-in-small-space-at-the-bunuelo-factory/","h":"Holiday business booms in small space at The Buñuelo Factory","p":"2026-12-05T16:00Z","fs":"2026-12-05T16:04Z","t":"2026-12-05T16:00Z","s":7,"g":{"fit":["city:San Antonio","topic:holiday,christmas,holidays"],"novelty":["first","2026","published<24h"],"actionable":["date:december 5"]},"f":"t-30b6a3ee52","pr":"normal"},
     {"k":"9f08a20ba0e1","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/coast-guard-cutter-mackinaw-celebrates-27th-annual-christmas-ship-voyage/","h":"Coast Guard Cutter Mackinaw celebrates 27th annual Christmas Ship voyage","p":"2026-12-05T15:13Z","fs":"2026-12-05T16:04Z","t":"2026-12-05T15:13Z","s":7,"g":{"fit":["city:Chicago","family:families","topic:christmas"],"novelty":["published<24h"],"actionable":["date:saturday"]},"f":"t-e995617dca","pr":"normal"},
     {"k":"bd3850ed1a04","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/food-restaurant/2026/12/dmv-foodie-guide-collab-dinners-festivals-and-other-culinary-events-in-december/","h":"DMV Foodie Guide: Collab dinners, festivals and other culinary events in December","p":"2026-12-05T15:05Z","fs":"2026-12-05T16:04Z","t":"2026-12-05T15:05Z","s":3,"g":{"fit":["city:Washington DC (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
@@ -646,8 +646,6 @@
     {"k":"f616545baef6","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/hancock-michigan-little-finland-getaway/","h":"America's 'Little Finland' has steaming canal-side saunas, warm cardamom bakeries, and a midwinter festival straight ou…","p":"2026-12-05T12:02Z","fs":"2026-12-05T12:04Z","t":"2026-12-05T12:02Z","s":6,"g":{"fit":["city:New York City","topic:festival"],"novelty":["first","published<24h"],"actionable":[]}},
     {"k":"754dabca92ea","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/valhalla-new-york-kensico-dam-drive-thru-light-show/","h":"New York's real-life 'Valhalla' is just 45 minutes from NYC, and this Christmas a 1.2-mile drive-thru light show is glo…","p":"2026-12-05T12:00Z","fs":"2026-12-05T13:04Z","t":"2026-12-05T12:00Z","s":7,"g":{"fit":["city:New York City","topic:christmas,light show,holiday"],"novelty":["new","published<24h"],"actionable":["place:kensico dam plaza"]},"e":["kensico dam plaza","westchester's winter wonderland"],"f":"t-47bf908e0e","pr":"normal"},
     {"k":"3cc387b633b2","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/dc/2026/12/cora-masters-barrys-23m-swan-song-southeast-dc-tennis-center-expands/","h":"Cora Masters Barry celebrates $23M expansion of Southeast DC tennis center","p":"2026-12-05T11:11Z","fs":"2026-12-05T12:04Z","t":"2026-12-05T11:11Z","s":8,"g":{"fit":["city:Washington DC","family:children"],"novelty":["opening","published<24h"],"actionable":["place:learning center","price:$2"]},"e":["learning center"],"f":"t-0b76e5e467","pr":"normal"},
-    {"k":"22c2fb5727e2","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego/ronald-mcdonald-house-free-trees/","h":"Ronald McDonald House donates 100 themed Christmas trees to families spending holidays in hospital","p":"2026-12-05T06:44Z","fs":"2026-12-05T07:04Z","t":"2026-12-05T06:44Z","s":7,"g":{"fit":["city:San Diego","family:families","topic:christmas,holidays"],"novelty":["published<24h"],"actionable":["price:free"]},"f":"t-ae055bc3eb","pr":"normal"},
-    {"k":"83b2921c4914","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/san-diegos-december-nights-returns-to-balboa-park-with-holiday-festivities-food-and-performances","h":"San Diego's December Nights returns to Balboa Park with holiday festivities, food and performances","p":"2026-12-05T06:35Z","fs":"2026-12-05T07:04Z","t":"2026-12-05T06:35Z","s":7,"g":{"fit":["city:San Diego","topic:holiday"],"novelty":["returns","published<24h"],"actionable":["place:balboa park"]},"e":["balboa park"],"f":"t-44816d161a","pr":"normal"},
-    {"k":"00fd69921cc4","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/december-nights-balboa-park-49th-season/","h":"Annual December Nights kicks off in Balboa Park","p":"2026-12-05T06:22Z","fs":"2026-12-05T07:04Z","t":"2026-12-05T06:22Z","s":6,"g":{"fit":["city:San Diego","topic:festival,lights"],"novelty":["published<24h"],"actionable":["place:balboa park","price:free"]},"e":["balboa park","san diego's balboa park"],"f":"t-44816d161a","pr":"normal"}
+    {"k":"22c2fb5727e2","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego/ronald-mcdonald-house-free-trees/","h":"Ronald McDonald House donates 100 themed Christmas trees to families spending holidays in hospital","p":"2026-12-05T06:44Z","fs":"2026-12-05T07:04Z","t":"2026-12-05T06:44Z","s":7,"g":{"fit":["city:San Diego","family:families","topic:christmas,holidays"],"novelty":["published<24h"],"actionable":["price:free"]},"f":"t-ae055bc3eb","pr":"normal"}
   ]
 }
