@@ -29,3 +29,10 @@
 |---|---|---|---|
 | t-d16b47415c Paterson balcony collapse (CBS New York) | Not fetched (accident news) | Injury news in Paterson, NJ; no public event | Closed: not a family outing, outside NYC page scope. |
 | t-a30d1ae22d Winter Park first night of Hanukkah (News 6 ClickOrlando) | Story fetch not granted Dec 5 (no retry); one WebSearch | Only past-year items (2022 News 6 "16-foot menorah lit for 1st night"; Chanukah on the Park listings); no official 2026 Winter Park or organiser page with dates | Closed unbuilt: one-night first-night lighting (Dec 4, already past); no official 2026 page. |
+
+## 2026-12-05 07:03Z run
+
+| Flag | Source checked | Observed value | Decision |
+|---|---|---|---|
+| t-c1d58b3cdf San Antonio Krampus Parade, King William (San Antonio Report photos) | Not fetched (photo recap). One WebSearch: SA Current listing "returns to haunt King William on Friday, Dec. 4" (third-party; no official organiser page surfaced) | One-night parade, Fri Dec 4, 2026, already past; horned-demon costume parade | Closed unbuilt: past one-night event; a 2027 date would be a new lead only from an organiser page. |
+| t-a4d5c2e433 Temple Emanu-El first night of Hanukkah (CBS New York video) | Not fetched (crowd video). One WebSearch: emanuelnyc.org results are past-year candle-lighting reflections; no 2026 public family event page | First-night (Dec 4) congregation lighting, already past | Closed unbuilt: no official 2026 public family event; the NYC Christmas page already lists the Grand Army Plaza menorah nightly. |
