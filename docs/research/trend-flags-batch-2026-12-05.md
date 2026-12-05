@@ -43,3 +43,10 @@
 |---|---|---|---|
 | t-44816d161a December Nights returns to Balboa Park (10News, FOX 5) | Story fetch not granted Dec 5 (no retry). Our SD Christmas page card: City of San Diego page (read Nov 24) and 2026 Getting There guide (read Dec 2) | Fri Dec 4 4-10 p.m., Sat Dec 5 noon-10 p.m., free; shuttles and free City College parking already on the card | Closed: already covered from official sources; the card self-drops after Dec 5. Nothing new to verify. |
 | t-ae055bc3eb Ronald McDonald House themed trees for hospital families (FOX 5) | Not fetched (charity story) | Donation to families staying in hospital over the holidays | Closed: not a public family outing. |
+
+## 2026-12-05 13:04Z run
+
+| Flag | Source checked | Observed value | Decision |
+|---|---|---|---|
+| t-0b76e5e467 Southeast DC tennis center expansion (WTOP) | Not fetched (facility news) | $23M expansion of a community tennis center; no dated public family event | Closed: not a holiday outing; no event, date or price for families. |
+| t-c1d58b3cdf San Antonio Krampus Parade (re-flagged) | Not re-fetched | Same past one-night parade (Fri Dec 4) closed in the 07:03Z run | Closed again: past event; unchanged lead. |

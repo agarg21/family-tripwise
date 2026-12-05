@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-05 transactions=5
-run: {id: 2026-12-05T13:04:31Z, started_at: 2026-12-05T13:04:31Z}
-last_public_release: 0e8d2f56 Six Flags Fiesta Texas Gold Pass at Silver price check ($90 vs $35 tickets) + brand page (live)
+today: 2026-12-05 transactions=6
+run: none
+last_public_release: 498193ce Six Flags Great America Gold Pass at Silver price check ($89 vs $69 tickets) + brand page (live)
 active: none
 
 ## Holds (what, unblock)
@@ -28,8 +28,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 33 in 11-30 snapshot (109 page rows; 11-29 had 195) | ≥7 |
 
 ## Last run
+- 12-05 13:04Z G09w Six Flags Great America: Daily Tickets read Dec 5 (Good Any Day $69, same as Nov 28). New check Gold at Silver $89 (Dec 4, was $99): 2 visits ≈ $552 vs ≈ $356, ≈ $196 (36%), est.; listed to Dec 11; top saver on /deals/ + BF. Live 498193ce. Integrity c2 PASS_WITH_P3, persona c2 4.0 (clarity 4/5/4), design 4.14. Trend flags tennis + Krampus repeat closed. NEXT: flag t-47bf908e0e (Kensico Dam lights), holds due.
 - 12-05 12:04Z G09w Six Flags Fiesta Texas: Daily Tickets read Dec 5 ($35, same as Dec 3 read: weekly fetch limit missed, noted). New check Gold at Silver $90 (Dec 4): 3 visits ≈ $420 vs ≈ $360, ≈ $60 (14%), est.; listed to Dec 11. Brand page 'Earlier offers no longer listed' when a park has open + ended offers. Live 0e8d2f56. Integrity PASS_WITH_P3, persona 4.0 (clarity 5/5/4), design 4.29. NEXT: trend flag t-0b76e5e467, GAm Gold check, holds due.
 - 12-05 11:04Z Muse 12-05 answered (reviews/responses/2026-12-05-response.md). P1 HOLDS 16,358 -> 15,901 (Stowe/Breck/Park City opening waits now read by code; LEGOLAND CA extension left to the watch; Meow Wolf self-drops). /this-week/ unchanged at 06:04 ET. LV Dec 2 samples verified live; NYC July room facts = next G13 step 2. NEXT: holds due, NYC G13 step 2.
 - 12-05 10:04Z G09w Six Flags re-price (HOLDS Dec 5): GA Daily Tickets read Dec 5 (lowest $39, was $49); new check Gold at Silver price $95 (Dec 4 read): 3 visits ≈ $468 vs ≈ $380, ≈ $88 (19%), est.; no end date, listed to Dec 11; brand page lead/tips re-worded. Live 127476be. Integrity c2 PASS_WITH_P3, persona 4.0 (clarity 4/5/4), design 4.14. NEXT: FT/GAm Gold checks, /this-week/ after 06:00 ET, holds due.
 - 12-05 09:04Z G13 Boston itinerary 14-day re-read (8 official pages Dec 5): Swan Boats now posts Apr 17, 2027 reopening + hours (fares no year); ship Christmas/New Year closures added; stale Aquarium 'did not load' line removed. Live 3d911673. Integrity c2 PASS_WITH_P3, persona 4.0 (clarity 4/4/4), design 4.0. Christkindl daleyplaza page client_error (no retry). NEXT: /this-week/ first run after 06:00 ET, holds due.
-- 12-05 08:04Z G16 trend flags t-44816d161a (December Nights, already on SD page from official sources, ends Dec 5) and t-ae055bc3eb (RMH tree donation, not an outing) closed, no release. NEXT: /this-week/ first run after 06:00 ET Dec 5, holds due.
