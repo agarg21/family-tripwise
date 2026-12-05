@@ -80,6 +80,40 @@
       ],
       "score": 9,
       "priority": "normal"
+    },
+    {
+      "id": "t-1fac83b288",
+      "city": "San Diego",
+      "title": "Making the holidays brighter: seniors find family and community at Lantern Crest",
+      "links": [
+        {
+          "outlet": "10News San Diego (local news)",
+          "url": "https://www.10news.com/news/local-news/making-the-holidays-brighter-seniors-find-family-and-community-at-lantern-crest",
+          "published": "2026-12-04T23:51Z"
+        }
+      ],
+      "first_seen": "2026-12-05T00:04Z",
+      "signals": {
+        "fit": [
+          "city:San Diego (local outlet)",
+          "family:family",
+          "topic:holidays,holiday"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": []
+      },
+      "matched_terms": [
+        "family",
+        "holidays",
+        "holiday",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
