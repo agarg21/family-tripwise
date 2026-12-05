@@ -34,6 +34,48 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-34d8c5c978",
+      "city": "New York City",
+      "title": "Sneak peek at the holiday train display on Long Island",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/sneak-peek-at-the-holiday-train-display-on-long-island/",
+          "published": "2026-12-05T00:15Z"
+        },
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/wyandanch-lafrancis-hardiman-elementary-school-freon-leak/",
+          "published": "2026-12-04T22:46Z"
+        }
+      ],
+      "first_seen": "2026-12-04T23:10Z",
+      "signals": {
+        "fit": [
+          "city:New York City (local outlet)",
+          "family:all ages",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "opening",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:this weekend",
+          "place:long island",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "all ages",
+        "holiday",
+        "opening"
+      ],
+      "score": 10,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
