@@ -4127,7 +4127,7 @@
       "plan": [
         {
           "label": "Season and hours",
-          "text": "Opened early: set for Mon, Nov 23, nearly two weeks ahead of target, with Chairs 5, 6 and 7 planned 9am to 4pm on opening day (Vail Resorts release, Nov 20). Kirkwood's hours page still lists the old Dec 4 opening date and ticket office hours \"coming soon\" (read Nov 28); no closing date posted.",
+          "text": "Opened early: set for Mon, Nov 23, nearly two weeks ahead of target, with Chairs 5, 6 and 7 planned 9am to 4pm on opening day (Vail Resorts release, Nov 20). Kirkwood's hours page now says \"Open for Winter\" and lists pass offices: Village 8am to 4pm, Timber Creek 8am to close (read Dec 5); no lift hours or closing date posted.",
           "source": "release"
         },
         {
@@ -4200,7 +4200,7 @@
         "hours": {
           "label": "Kirkwood hours of operation",
           "url": "https://www.kirkwood.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
-          "read": "2026-11-28"
+          "read": "2026-12-05"
         },
         "release": {
           "label": "Vail Resorts news release: Kirkwood to open Nov 23 (Nov 20, 2026)",
