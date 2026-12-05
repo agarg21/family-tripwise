@@ -4576,6 +4576,203 @@
       }
     },
     {
+      "id": "six-flags-fiesta-texas-gold-pass-silver-price",
+      "og_card": "Six Flags Fiesta Texas Gold Pass at the Silver price: $90 a person, visits all of 2026 and 2027",
+      "operator": "Six Flags Fiesta Texas",
+      "category": "Theme park pass",
+      "title": "Six Flags Fiesta Texas Gold Pass at the Silver price: $90 a person, visits all of 2026 and 2027",
+      "headline": "Six Flags Fiesta Texas now sells its Gold Pass, valid all of 2026 and 2027, at the Silver price of $90 a person, with no end date posted; no child price or age rule is shown and the processing fee and tax are extra.",
+      "family_of_four": "Passes are priced per person at $90, so a family of 2 adults and 2 kids pays about $360 before a processing fee of up to $9.99 and tax. The pages show no child price or age rule, so we count four people. No family total for named dates was observed.",
+      "terms": [
+        ["Headline", "\"Now at Silver Price\" (Season Passes page, read December 4, 2026). The Silver card says \"FREE UPGRADE TO GOLD\"; the Silver and Gold price blocks read the same."],
+        ["Price shown", "Gold Pass \"Valid all 2026 & 2027 $90/ea* $105 Save $15\" (Season Passes page, December 4, 2026). Prestige $199 each, renewals $189. \"*Plus processing fee of up to $9.99 & applicable taxes.\" On November 19 Gold was $99 each."],
+        ["Travel window", "Valid all of 2026 and 2027, so the rest of this year's Holiday in the Park dates (to January 4) are included. No blackout dates are stated on the December 4 read."],
+        ["Book by", "No end date is posted; we list this check through December 11, a week from our read."],
+        ["Parks covered", "Gold covers all Six Flags parks in Texas and Oklahoma (pass page read November 6, 2026); Silver listed Fiesta Texas and Hurricane Harbor San Antonio."],
+        ["Child ages", "Not stated on the pass or ticket pages."],
+        ["Parking", "The December 4 read did not show whether general parking is included with Gold. The pass page read November 6 listed free general parking with Silver."],
+        ["Prices on the daily tickets page, for comparison", "Read December 5, 2026: Park Ticket \"As low as $35\", \"A day of thrills, plus Holiday in the Park on select dates\"; which dates are $35 is not listed. Plus a processing fee of up to $9.99 and taxes; online only. No Good Any Day or 2027 ticket price is shown. Same $35 on December 3."]
+      ],
+      "unclear": [
+        "The pages show no child price and no age rule, so we count every family member as paying.",
+        "Whether Gold includes general parking was not readable on December 4.",
+        "Which dates the $35 Park Ticket applies to is not listed, and no 2027 ticket price is shown.",
+        "No end date is posted for the Silver-price Gold Pass."
+      ],
+      "before_booking": [
+        "Check at checkout whether young children need a pass, and what the processing fee and tax come to.",
+        "Check whether parking is included before you count on it.",
+        "Price your own dates: $35 is the lowest ticket shown, not every date's price."
+      ],
+      "family_total": null,
+      "official_url": "https://www.sixflags.com/fiestatexas/season-passes",
+      "source_label": "Six Flags Fiesta Texas Season Passes page",
+      "observed_on": "2026-12-04",
+      "expires_on": "2026-12-11",
+      "deadline_stated": false,
+      "expires_note": "no end date stated; listed for a week from our check",
+      "score": {
+        "scored_on": "2026-12-05",
+        "family_value": {
+          "level": "unknown",
+          "basis": "No family total for a named party and dates was observed; passes are priced per person with no child price shown."
+        },
+        "appeal": {
+          "level": "medium",
+          "fits": "Families who live within a drive of San Antonio and will go three times or more by the end of 2027."
+        },
+        "novelty": {
+          "level": "none_found",
+          "checked_on": "2026-12-05",
+          "links": []
+        },
+        "verdict": "only_for",
+        "who": "Families within a drive of San Antonio who will go three times or more by the end of 2027.",
+        "why": "At the lowest $35 ticket shown December 5, two visits cost less than a $90 pass and three cost more, so it pays off from the 3rd visit."
+      },
+      "v2": {
+        "page_title": "Six Flags Fiesta Texas Gold Pass: $90 a Person, Valid All 2026 and 2027",
+        "seo_title": "Six Flags Fiesta Texas Gold Pass: $90 a Person",
+        "context": "Six Flags Fiesta Texas, in San Antonio, TX: a theme park with a water park",
+        "context_source": {
+          "label": "Six Flags Fiesta Texas Season Passes page",
+          "url": "https://www.sixflags.com/fiestatexas/season-passes",
+          "observed_on": "2026-12-04",
+          "covers": "the Gold Pass at the Silver price; the parks covered are from the pass page read November 6"
+        },
+        "big_number": "$90",
+        "big_label": "a person: visits all of 2026 and 2027",
+        "headline": "Six Flags Fiesta Texas: a $90 Gold Pass for visits all of 2026 and 2027",
+        "chips": [
+          "Gold at the Silver price",
+          "No child price shown",
+          "Parking not confirmed"
+        ],
+        "best_for": "Families within a drive of San Antonio, going three times or more by the end of 2027.",
+        "not_for": "One or two visits: at $35 tickets, two visits cost less without a pass.",
+        "cost": "Trip cost: the estimate counts passes or day tickets only; add the fee, tax, parking, food and your drive.",
+        "spend_save": {
+          "party": "2 adults and 2 kids aged 5 and 8",
+          "unit": "3 visits at today's lowest $35 ticket",
+          "unit_short": "3 visits at $35 tickets",
+          "pays_off_from": 3,
+          "verdict_line": "Worth it only for 3+ visits at $35 tickets. For 1 or 2 visits, day tickets cost less.",
+          "basis": "Fees, tax and parking not counted.",
+          "note": "Rough estimate, not a quote: $35 is the lowest Park Ticket price shown December 5, on select Holiday in the Park dates that are not listed. No 2027 ticket price is shown, so your saving depends on your dates. We count all four; no child price or age rule is shown.",
+          "without": {
+            "includes": "Four $35 tickets for each of 3 visits, if your dates are priced at $35; no parking.",
+            "parts": [
+              {
+                "what": "Park Ticket as low as $35 a person (4 people × 3 visits)",
+                "unit_amount": 35,
+                "qty": 12,
+                "from": "terms",
+                "source": {
+                  "label": "Six Flags Fiesta Texas Daily Tickets page",
+                  "url": "https://www.sixflags.com/fiestatexas/daily-tickets",
+                  "observed_on": "2026-12-05"
+                }
+              }
+            ]
+          },
+          "with": {
+            "includes": "Four Gold Passes at the Silver price: visits all of 2026 and 2027.",
+            "parts": [
+              {
+                "what": "Gold Pass at the Silver price, $90 a person",
+                "unit_amount": 90,
+                "qty": 4,
+                "from": "terms",
+                "source": {
+                  "label": "Six Flags Fiesta Texas Season Passes page",
+                  "url": "https://www.sixflags.com/fiestatexas/season-passes",
+                  "observed_on": "2026-12-04"
+                }
+              }
+            ]
+          }
+        },
+        "saves": "Saves: from your 3rd visit, one $90 pass costs less than three $35 tickets. The page shows a $105 crossed-out price; we saw Gold at $99 on November 19.",
+        "family": "Example family of 4: 2 adults and 2 kids aged 5 and 8, so four passes.",
+        "get": [
+          "Visits all of 2026 and 2027, so the rest of this year's Holiday in the Park dates count too.",
+          "All Six Flags parks in Texas and Oklahoma, per the pass page read in November.",
+          "Gold at the current Silver price (\"Now at Silver Price\"), with no end date posted."
+        ],
+        "compare": [
+          "Buy it if you can go three times or more by the end of 2027.",
+          "For one or two visits, $35 day tickets cost less on the dates they apply.",
+          "Prestige costs $199 a person ($189 to renew)."
+        ],
+        "catch": [
+          "No child price or age rule is shown, so check at checkout whether young kids need a pass.",
+          "Whether parking is included was not readable on December 4; check before counting on it.",
+          "A fee of up to $9.99 and tax are extra; blackout dates are not stated."
+        ],
+        "how": [
+          "Buy online on the Six Flags Fiesta Texas Season Passes page; no end date is posted, so the price could change.",
+          "Pick the Gold Pass, the same price as Silver, unless you want Prestige.",
+          "Check the fee, tax, parking and any under-age rule at checkout before you pay."
+        ],
+        "extra_sources": [
+          {
+            "label": "Six Flags Fiesta Texas Daily Tickets page",
+            "url": "https://www.sixflags.com/fiestatexas/daily-tickets",
+            "observed_on": "2026-12-05",
+            "covers": "the $35 lowest Park Ticket used for the comparison"
+          },
+          {
+            "label": "Six Flags Fiesta Texas Season Passes page",
+            "url": "https://www.sixflags.com/fiestatexas/memberships-and-season-passes",
+            "observed_on": "2026-11-06",
+            "covers": "the pass chart: Gold covers all Texas and Oklahoma parks; Silver listed free general parking"
+          },
+          {
+            "label": "Six Flags Fiesta Texas Holiday in the Park page",
+            "url": "https://www.sixflags.com/fiestatexas/events/holiday-in-the-park",
+            "observed_on": "2026-12-03",
+            "covers": "holiday event dates and activities"
+          }
+        ],
+        "things_to_do": {
+          "items": [
+            "Holiday in the Park runs on select dates to Jan 4, with nightly fireworks Dec 26 to 30 and on New Year's Eve; it's included with admission.",
+            "Santa's Cottage, Looney Tunes characters and holiday shows; Santa photo packages and s'mores cost extra.",
+            "Check the park's height rules for small kids before you go; we did not read them."
+          ],
+          "source": {
+            "label": "Six Flags Fiesta Texas Holiday in the Park page",
+            "url": "https://www.sixflags.com/fiestatexas/events/holiday-in-the-park",
+            "observed_on": "2026-12-03",
+            "covers": "holiday dates, fireworks and kids' activities"
+          }
+        },
+        "pros": [
+          "At $35 tickets, it pays off from the 3rd visit.",
+          "It runs through all of 2027 and covers this year's holiday dates.",
+          "Covers all Six Flags parks in Texas and Oklahoma, per the November pass page."
+        ],
+        "cons": [
+          "One or two visits cost less with day tickets.",
+          "No child price or age rule is shown.",
+          "Fee, tax and possibly parking are extra; blackout dates are not stated."
+        ],
+        "post": {
+          "title": "Six Flags Fiesta Texas Gold Pass: $90 a person for all of 2026 and 2027",
+          "hook": "Near San Antonio? Six Flags Fiesta Texas's Gold Pass is now $90 a person, good for all of 2026 and 2027.",
+          "verdict": "Only for 3+ visits.",
+          "catch": "The catch: fee and tax are extra, and no child price is shown."
+        },
+        "hero_image": {
+          "slug": "six-flags-fiesta-texas-krypton-coaster",
+          "alt": "A blue steel roller coaster with a red track and a tall loop rising beside a rocky quarry wall at Six Flags Fiesta Texas, under a blue sky with white clouds",
+          "caption": "A roller coaster at Six Flags Fiesta Texas in San Antonio (an older photo, not taken by Family Tripwise; the park may have changed)."
+        },
+        "verdict_pill": "Only for 3+ visits",
+        "og_image": "images/og/deals/six-flags-fiesta-texas-gold-pass-silver-price.png"
+      }
+    },
+    {
       "id": "six-flags-great-adventure-2027-silver-pass",
       "og_card": "Six Flags Great Adventure 2027 Silver Pass, $79 a person with parking, through Labor Day 2027; buy by Nov 30 (extended)",
       "operator": "Six Flags Great Adventure",

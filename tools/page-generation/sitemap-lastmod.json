@@ -30,11 +30,11 @@
       "lastmod": "2026-12-05"
     },
     "deals/index.html": {
-      "sha256": "b50c39382ab982039b02c9bdf528193a1a303bf00fb2fd0f197d883fe0b323c1",
+      "sha256": "f6b9b4d5e89d146d91d035f56058067262f6774415ec4370643cede8c0491948",
       "lastmod": "2026-12-05"
     },
     "deals/black-friday-family-travel-deals.html": {
-      "sha256": "6ca42db3a3fce2cfc1d2a8af566eb06eb19ebb005638b3960cabd579225403a2",
+      "sha256": "8a508992b09ac7ba6838cb9d426e64df3ee4ce93030176f9742e57810604b553",
       "lastmod": "2026-12-05"
     },
     "deals/seaworld-passes.html": {
@@ -42,7 +42,7 @@
       "lastmod": "2026-12-03"
     },
     "deals/six-flags-passes.html": {
-      "sha256": "de7e1d6a226fa1d61ef14ea03b3700949b342fb1a82101831332839274667833",
+      "sha256": "e192d32549d8df0fea9778f4fa676048560eff8d19715832c729ba33ca5afa17",
       "lastmod": "2026-12-05"
     },
     "deals/sesame-place-passes.html": {
@@ -58,23 +58,27 @@
       "lastmod": "2026-12-04"
     },
     "deals/club-med-all-inclusive-kids-under-4.html": {
-      "sha256": "afd13e103a36b7fb5c770bce99319c3f2d897954f4d5724801f2536a72ccb466",
+      "sha256": "8268ae586f49b6cf5a56633de30518fd271ebe859bba2d064973cb46b263cd75",
       "lastmod": "2026-12-05"
     },
     "deals/seaworld-orlando-2027-fun-card.html": {
-      "sha256": "7794d8839db463a6abd3ceb41e141dd8fb0988a6965e31ee5426e96b39cf2a5c",
+      "sha256": "0a97f78cf819d7f0ee37325e5189eab8afa10490ba3587434218eb06b373e355",
       "lastmod": "2026-12-05"
     },
     "deals/busch-gardens-tampa-2027-fun-card.html": {
-      "sha256": "a3adfe03614d8796d88b8a8ccaa486e35c828dfd54d0459a783d54b72ac8205f",
+      "sha256": "b87474a162224b40e8040a7fbf7b8b7476543437796561106df973e5fb315a9c",
       "lastmod": "2026-12-05"
     },
     "deals/deer-valley-kids-ski-free-week.html": {
-      "sha256": "34a6f26a7f6760056047aa62c35f0e14e502cc1a4c2eaf7a706ed49ae4bdfa9c",
+      "sha256": "9dcbfd1860171ce4cb3f91673619ffcac7dfe5685f1e626b697ba3a35a39110f",
       "lastmod": "2026-12-05"
     },
     "deals/six-flags-great-adventure-gold-pass-silver-price.html": {
-      "sha256": "60fa730670599e0956159b98f74fdf214aaaa2009b8133251dad40e10908e07f",
+      "sha256": "d2bf826e69545702ce556dc286114e2404a3049bd363b4a12cc0ceec2477274b",
+      "lastmod": "2026-12-05"
+    },
+    "deals/six-flags-fiesta-texas-gold-pass-silver-price.html": {
+      "sha256": "4bd5ba0ed3afd5e7cd32dbd1b6986ca88b8160370ec3bd7e8b98badb635e831e",
       "lastmod": "2026-12-05"
     },
     "holidays/theme-park-christmas-events-with-kids.html": {

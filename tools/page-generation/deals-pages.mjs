@@ -986,7 +986,7 @@ export function brandPage(checks, brand, today = easternDate()) {
     const save = saved > 0 ? `, saving <strong>≈&nbsp;${e(usd(saved))} (${Math.round((saved / f.without) * 100)}%)</strong>` : "";
     return `<li><strong>${place}, ${e(c.v2.spend_save.unit_short)}:</strong> ≈&nbsp;${e(usd(f.without))} in day tickets vs <strong>≈&nbsp;${e(usd(f.withPass))}</strong> in 4 passes${save}. Seen ${e(longDate(c.observed_on))}. ${check}.</li>`;
   };
-  const rows = !open.length && ended.length ? ended.map(endedLine).join("") : open.map(noteLine).join("") + (ended.length ? `<li><strong>No longer listed:</strong> ${ended.map((c) => `<a href="#${e(c.id)}">${e(parkName(c, brand))}</a>`).join(", ")} (last prices we saw, with dates, below).</li>` : "");
+  const rows = !open.length && ended.length ? ended.map(endedLine).join("") : open.map(noteLine).join("") + (ended.length ? `<li><strong>${ended.some((c) => open.some((o) => parkName(o, brand) === parkName(c, brand))) ? "Earlier offers no longer listed" : "No longer listed"}:</strong> ${ended.map((c) => `<a href="#${e(c.id)}">${e(parkName(c, brand))}</a>`).join(", ")} (last prices we saw, with dates, below).</li>` : "");
 
   const photo = [...open, ...ended].find((c) => c.v2?.hero_image && imageLock[c.v2.hero_image.slug]);
   const img = photo && imageLock[photo.v2.hero_image.slug];
