@@ -38,10 +38,11 @@ test("committed page and CSV carry the Jan 22-24 family of 5, never the MLK samp
   const today = process.env.FT_BUILD_DATE || easternDate();
   for (const text of [page, csv]) assert.doesNotMatch(text, /November 8-13|Jan 15|Jan 18|Jan 19|January 15|\$1,160|\$305|\$798/);
   if (today < "2027-01-15") {
-    // Dec 2 (R3): Beacon and TRYP showed no family-of-5 price, so no family-of-5 figure is published (all three or none).
-    assert.doesNotMatch(page, /Family of 5\? Prices for/);
+    // Dec 2 (R3): Radio City priced for 5; Beacon and TRYP show none and say so.
+    assert.match(page, /≈ \$609\/night<\/span> <span><a href="#nyc-hotel-4">Radio City Apartments<\/a> · Fri \$666, Sat \$551 · 2 nights ≈ \$1,217/);
     assert.match(csv, /Family-of-5 listing price \(Google Hotels; not a quote\)/);
-    assert.match(csv, /No current family-of-5 price; check live rate\./);
+    assert.match(csv, /family of 5 \(2 adults and kids 4, 8 and 12\), Fri–Sun, Jan 22–24, 2027: ≈ \$609 a night/);
+    assert.match(csv, /No family-of-5 price shown on Dec 2 \(not sold out\); check live rate\./);
   } else {
     // From January 15, 2027 this fails until `node tools/generate-pages.mjs` re-renders the page.
     for (const text of [page, csv]) assert.doesNotMatch(text, /\$1,330|\$2,659|Jan 22/);

@@ -127,11 +127,14 @@ test("glance leads with labelled family-of-4 prices; family of 5 stays separate"
   assert.match(glance, /Family of 4, Fri–Sun, Jan 22–24, 2027 \(estimate\)/);
   assert.match(glance, /<strong>From ≈ \$311<\/strong> Central Park and Upper West Side <small>\(Residence Inn, 2 nights ≈ \$622; no price shown: Beacon\)<\/small>/);
   assert.match(glance, /<strong>From ≈ \$669<\/strong> Midtown East <small>\(Lotte Palace, 2 nights ≈ \$1,338; no price shown: Kimberly\)<\/small>/);
-  assert.match(glance, /<strong>From ≈ \$686<\/strong> Downtown and Brooklyn <small>\(Conrad, 2 nights ≈ \$1,371; Four Seasons up to \$2,642 a night\)<\/small>/);
-  assert.match(glance, /<strong>\$373 Friday only<\/strong> Midtown and Times Square <small>\(Homewood, no Saturday price shown; group up to \$412; no price shown: Embassy Suites\)<\/small>/);
+  assert.match(glance, /<strong>From ≈ \$686<\/strong> Downtown and Brooklyn <small>\(Conrad, 2 nights ≈ \$1,371; Four Seasons up to \$2,642 a night; 1 more with one night priced, listed below\)<\/small>/);
+  // From compares both-night prices (persona P2 12-04); the cheaper one-night Homewood stays in the bullet, labelled.
+  assert.match(glance, /<strong>From ≈ \$381<\/strong> Midtown and Times Square <small>\(TRYP, 2 nights ≈ \$762; group up to \$412 a night; Homewood \$373, Friday only, no Saturday price; 1 more with one night priced, listed below\)<\/small>/);
   const box = html.match(/<section id="nyc-hotel-answer"[^>]*>([\s\S]*?)<\/section>/)[1];
-  // Dec 2 (R3): Beacon and TRYP showed no family-of-5 price, so the family-of-5 block stays off until all three are priced.
-  assert.doesNotMatch(box, /Family of 5\? Prices for/);
+  // Dec 2 (R3): only Radio City showed a family-of-5 price; the block shows it and names the two with none (integrity P2 12-04).
+  assert.match(box, /<details class="price-more"><summary>Family of 5\? Prices for 1 hotel<\/summary>/);
+  assert.match(box, /<span class="pick-chip">≈ \$609\/night<\/span> <span><a href="#nyc-hotel-4">Radio City Apartments<\/a> · Fri \$666, Sat \$551 · 2 nights ≈ \$1,217<\/span>/);
+  assert.match(box, /3 kids not confirmed\. No price shown: Hotel Beacon, TRYP Times Square \(not sold out\)\./);
   assert.match(box, /Radio City \$398 \(Saturday only\), Homewood \$373 \(Friday only\), Residence Inn ≈ \$311, Beacon \(Radio City: apartment type not shown\)<\/span>/);
   assert.match(box, /Four Seasons Downtown ≈ \$2,642 \(may be a larger room or two rooms\)<\/span>/);
   assert.match(box, /<strong>Main catch:<\/strong> beds and how many people a room allows differ by exact room/);
@@ -178,7 +181,8 @@ test("portable comparison preserves same records, current prices and source rout
     assert.equal(row[16], "https://familytripwise.com/where-to-stay/new-york-city-family-hotels.html#hotel-comparison");
     if (["Hotel Beacon", "Radio City Apartments", "TRYP by Wyndham New York City Times Square / Midtown"].includes(hotel.name)) assert.ok(row[7].length > 0);
     else assert.equal(row[7], "");
-    if (listingsLive && hotel.name === "Hotel Beacon") assert.equal(row[7], "No current family-of-5 price; check live rate."); // Dec 2: Beacon and TRYP unpriced for 5
+    if (listingsLive && hotel.name === "Hotel Beacon") assert.equal(row[7], "No family-of-5 price shown on Dec 2 (not sold out); check live rate.");
+    if (listingsLive && hotel.name === "Radio City Apartments") assert.match(row[7], /^Google Hotels, family of 5 \(2 adults and kids 4, 8 and 12\), Fri–Sun, Jan 22–24, 2027: ≈ \$609 a night/);
     assert.ok(!row.some((cell) => /^\s*[=+\-@]/.test(cell)));
   }
   assert.match(html, /<section id="hotel-comparison" class="band" data-glance-first>/);
