@@ -1459,6 +1459,38 @@
       }
     },
     {
+      "id": "chicago-obama-center-ticket-release-2026-12",
+      "type": "news",
+      "city": "Chicago",
+      "title": "Obama Presidential Center museum: new tickets on sale Wed Dec 9; $106 for a family of 4",
+      "when": "The museum adds ticket availability on the second Wednesday of each month at 10 a.m. CT, which this month is Wednesday, December 9, 2026. Tickets cover visit dates about six months out. Museum hours: Monday 1 to 8 p.m., Tuesday to Sunday 10 a.m. to 5 p.m.; closed Christmas Day.",
+      "cost": "$30 a person 12 and up, $23 ages 3 to 11, free 2 and under (the FAQ also says 3 and under). 2 adults + 2 kids aged 3 to 11 pay $106 in ticket prices (no fees listed; parking extra); Illinois residents pay $82 (adults $26, kids $15) and can get free Tuesday tickets online, if slots remain, with proof of residency. Garage parking is $22 for up to 4 hours.",
+      "booking": "Timed-entry tickets; book online ahead. The front desk sells tickets only if any are left. Up to 9 tickets an order, with 10 minutes to check out. Babies and children need a ticket too, including free ones. Tickets are non-refundable; you can ask to reschedule up to 72 hours ahead.",
+      "family": "Plan about two hours; the tickets page gives last entry as 3:15 p.m. (6:15 p.m. Mondays), so book an earlier slot, and arrive 10 minutes early. Wagons and double-wide strollers are not allowed. Family restrooms are on the Museum's lower levels and at Home Court. The free outdoor playground is open 6 a.m. to 9 p.m. Some exhibits may close January 4 to February 26, 2027, with whole floors closed on some weekdays in late January and February, and the museum is closed April 11 to 15, 2027.",
+      "official_url": "https://www.obama.org/visit/museum-tickets/",
+      "source_label": "Obama Presidential Center Museum Tickets page",
+      "more_sources": [
+        {
+          "label": "Visitor FAQ (strollers, parking, closures)",
+          "url": "https://www.obama.org/visit/faq/"
+        }
+      ],
+      "observed_on": "2026-12-05",
+      "starts_on": "2026-12-05",
+      "sort_on": "2026-12-09",
+      "expires_on": "2026-12-09",
+      "third_party": false,
+      "post": {
+        "when": "New museum tickets go on sale Wed Dec 9 at 10 a.m. CT, for visits about six months out.",
+        "cost": "$106 for 2 adults + 2 kids 3-11 (2 and under free). Illinois residents $82; free Tuesday slots online.",
+        "catch": "Book online, non-refundable; no double-wide strollers or wagons."
+      },
+      "credit": {
+        "label": "Secret Chicago (local news)",
+        "url": "https://secretchicago.com/obama-presidential-center-releasing-more-tickets-december-9-2026/"
+      }
+    },
+    {
       "id": "orlando-festival-of-trees-2026",
       "type": "event",
       "city": "Orlando",
