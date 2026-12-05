@@ -22,3 +22,10 @@
 | Flag | Source checked | Observed value | Decision |
 |---|---|---|---|
 | t-2e0f2f8b17 Hanukkah in Crown Heights (CBS New York, first night of Hanukkah) | CBS story not fetched (community news). One WebSearch for a Jewish Children's Museum family event; one WebSearch on jcm.museum (only old "Planning Your Visit" and group-tour pages); NYC Tourism event page read Dec 5 | NYC Tourism "Hanukkah Family Fest 2025": Dec 14-22, 2025, free, advance booking, Jewish Children's Museum, 792 Eastern Pkwy; page marks it past. No 2026 dates on any official page found | Closed unbuilt: no official 2026 event (last year's dates are never carried forward). The NYC Christmas page already has the Grand Army Plaza menorah (every night Dec 4-11). A 2026 JCM page would be a new lead. |
+
+## 2026-12-05 06:04Z run
+
+| Flag | Source checked | Observed value | Decision |
+|---|---|---|---|
+| t-d16b47415c Paterson balcony collapse (CBS New York) | Not fetched (accident news) | Injury news in Paterson, NJ; no public event | Closed: not a family outing, outside NYC page scope. |
+| t-a30d1ae22d Winter Park first night of Hanukkah (News 6 ClickOrlando) | Story fetch not granted Dec 5 (no retry); one WebSearch | Only past-year items (2022 News 6 "16-foot menorah lit for 1st night"; Chanukah on the Park listings); no official 2026 Winter Park or organiser page with dates | Closed unbuilt: one-night first-night lighting (Dec 4, already past); no official 2026 page. |
