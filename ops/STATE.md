@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-04 transactions=15
-run: {id: 2026-12-05T03:04Z, started_at: 2026-12-05T03:04Z}
+run: none
 last_public_release: c299b84d Theme-park Christmas: Six Flags Great Adventure 'no parking price' under Costs extra; Good to know only with content (live)
 active: none
 
@@ -28,8 +28,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 33 in 11-30 snapshot (109 page rows; 11-29 had 195) | ≥7 |
 
 ## Last run
+- 12-05 03:04Z G16 trend flag t-2e0f2f8b17 closed (no release): Crown Heights Hanukkah news; Jewish Children's Museum family fest has only 2025 dates (NYC Tourism), no official 2026 page; Grand Army Plaza menorah already on NYC page. NEXT: RC flag Dec 5, /this-week/ first run after 06:00 ET Dec 5, holds due.
 - 12-05 02:04Z G16 trend flag t-34d8c5c978 closed (no release): CBS Long Island train display, unnamed and outside NYC scope. NEXT: trend t-2e0f2f8b17 (Crown Heights Hanukkah), RC flag Dec 5, /this-week/ first run after 06:00 ET Dec 5.
 - 12-05 01:04Z G16 trend flag t-1fac83b288 closed (no release): 10News story on a senior-living community, not a family outing. NEXT: RC flag Dec 5, /this-week/ first run after 06:00 ET Dec 5, holds due.
 - 12-05 00:04Z G16 trend flags closed (no release): NJPAC holiday market (Newark, no free/kids content on njpac.org), Brevard Zoo giraffe (no viewing date, out of scope). NEXT: RC flag Dec 5, /this-week/ first run after 06:00 ET Dec 5, holds due.
 - 12-04 23:10Z P3 Six Flags Great Adventure card: lone "Good to know: no parking price" moved under Costs extra; Good to know renders only with content. Live c299b84d. Integrity PASS_WITH_P3, persona 4.08 (clarity 5/4/4), design 4.3. RC flag waits to Dec 5 (weekly read). NEXT: RC flag Dec 5, /this-week/ first run Dec 5, holds due.
-- 12-04 22:05Z Live defect: deploy red since 18:44Z (Holiday Valley test pinned target chip; today's code read 0/13 leads by design): test isolates code reads. Same release: Macy's 'book from Nov 20' -> 'free slots open 7 days ahead', Lincoln Park/WonderFest dated parts. Live 30ea48e8. Integrity PASS_WITH_P3, persona 4.0 (clarity 4/4/4), design 4.0. NEXT: RC flag Dec 5, holds due, /this-week/ first run Dec 5.
