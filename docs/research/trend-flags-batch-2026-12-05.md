@@ -10,3 +10,9 @@
 | Flag | Source checked | Observed value | Decision |
 |---|---|---|---|
 | t-1fac83b288 Lantern Crest seniors holiday story, San Diego (10News) | None fetched: headline and outlet only | A senior-living community human-interest story ("seniors find family and community") | Closed without a fetch: not a public family outing, no event, date or venue for families with kids. |
+
+## 2026-12-05 02:04Z run
+
+| Flag | Source checked | Observed value | Decision |
+|---|---|---|---|
+| t-34d8c5c978 Long Island holiday train display sneak peek (CBS New York video) | CBS video page: fetch permission not granted (no retry). One WebSearch: candidates are the LI Garden Railway Society display at Cradle of Aviation (Garden City, museum admission) and the Town of Babylon History Museum model train exhibit (listing sites only) | Headline does not name the display; no official page tied to the story | Closed: Long Island (Nassau/Suffolk) is outside the NYC holiday page's five-borough scope, and the story's display cannot be identified on an official page. |
