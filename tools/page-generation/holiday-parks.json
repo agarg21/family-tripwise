@@ -97,7 +97,7 @@
       "dates": "Select dates, Nov 13 to Jan 3",
       "admission": "included",
       "ticket_each": 50,
-      "price_note": "Family 4-Pack, $50 a person, with free parking for one car. Plus a $4.95 fee per pack and tax. The page also shows $99.95; it doesn't say what that price is for.",
+      "price_note": "Family 4-Pack, $50 a person (4 tickets for one open day through Jan 3), with free parking for one car. Plus a $4.95 fee per pack and tax. Kids 2 and under are free. A single 1-Day ticket is $49.99 plus a $2.99 fee and tax; parking is not listed with it. Each is shown beside an unlabelled price ($99.95 for the pack, $89.95 for the 1-Day); we used the labelled one.",
       "kids": [
         "Santa and his 9 reindeer at the airfield",
         "TREEville candy-themed tree walk with treat stops",
@@ -108,6 +108,9 @@
       "source_label": "Hersheypark Christmas Candylane page",
       "source_url": "https://www.hersheypark.com/plan-your-visit/christmas-candylane",
       "observed_on": "2026-11-28",
+      "price_source_label": "Hersheypark Tickets page",
+      "price_source_url": "https://www.hersheypark.com/tickets-and-passes/tickets",
+      "price_observed_on": "2026-12-05",
       "table_note": "parking included",
       "date_note": "The Nov 13 start is from our Nov 3 read; the page now says through Jan 3."
     },

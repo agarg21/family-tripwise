@@ -55,7 +55,10 @@ test("a price past the age limit is replaced by check live, never shown as curre
   const sdcCard = holidayParksPage(data, "2026-12-01").split('id="silver-dollar-city"')[1].split("</article>")[0];
   assert.match(sdcCard, /any-day price; \$79 select days may have ended/);
   assert.doesNotMatch(sdcCard, /lowest price we saw/);
-  const html = holidayParksPage(data, "2026-12-31"); // newest price read Nov 30 (Silver Dollar City; sale prices hide after Nov 30)
+  const hershey = data.parks.find((p) => p.id === "hersheypark"); // tickets page read Dec 5: fresh past the Jan 3 season end (30 days to Jan 4)
+  assert.equal(priceIsFresh(hershey, "2027-01-03"), true);
+  assert.equal(priceIsFresh(hershey, "2027-01-05"), false);
+  const html = holidayParksPage(data, "2027-01-04"); // Hersheypark (Dec 5) has left; every other price read is past 30 days or its sale end
   assert.doesNotMatch(html, /≈ \$/);
   assert.match(html, /Check live/);
   assert.doesNotMatch(html, /Ticket Costs for a Family of 4|lowest price first|lowest published price/);
