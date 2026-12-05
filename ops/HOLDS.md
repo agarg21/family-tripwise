@@ -19,9 +19,9 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-11-29 | AIC lion wreaths: no 2026 artic.edu page (11-27; Dec 1). SI Mall rink: news only; re-search (from Nov 29).
 - 2026-11-29 | BF unpriced: Meow Wolf LV to Dec 9 (self-drops). Neon Museum NEON40 (Attractions Mag): not on neonmuseum.org 11-27; Dec 4.
 - 2026-11-30 | SA: Hemisfair card no $ (ends Dec 31); Grinch $ hide ~Dec 19. SeaWorld SA tickets page: next read from Dec 6 (post-sale price). SA kids/teens/itin. still $53.99 (Nov 1) to Dec 1: move to the Dec 6 read or check live.
-- 2026-12-01 | Universal USF (WESH): Dec 1.
 - 2026-12-06 | Orlando Magic Show: re-read show calendar (Dec 4-6 dates past; Dec 11-12, Jan 2 left). Orlando Shakes Carol: show page read 11-29 (no regular $), ticket calendar 11-15: re-read from Dec 6.
 - 2026-12-06 | Brookfield Holiday Magic: event page re-read 11-29 ($ hides Dec 30); /visit (day prices, stroller rules) read 11-22: re-read from Dec 6.
+- 2026-12-01 | Universal USF (WESH): Dec 1.
 - 2026-12-02 | Epic passes: none posted (11-28); Dec 2. Gracie: no 2026 holiday page (re-searched 11-30, only 2018-23 items); Dec 7. Orlando + Chicago Mommy Poppins December lists: fetch not granted (11-29, 11-30; flags closed, no retry); check their official venues in the city-page re-reads.
 - 2026-12-02 | Ski chips: Mt Snow re-checked 11-30 (only Vail release is Oct 2025, no 2026-27 date; code status 0/19 lifts Nov 29; page unchanged), next Dec 3; Windham Dec 2. Faneuil Santa: no Santa page in a faneuilhallmarketplace.com search (Dec 2); Dec 9. Christkindl pages error (11-28, Dec 5; no retry). Met tree: hours re-read Dec 3 (Thu open; all days on card; price hides Jan 3; next from Dec 10 only if needed).
 - 2026-12-03 | Menorah: NYC line drops Dec 12 (no official 2026 Manhattan times; searches done); DC Dec 6 tickets unread.
@@ -35,7 +35,7 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-12-02 | Stowe opening TBD (11-25; Dec 2).
 - 2026-12-18 | DC itin. facts re-read Dec 4 (due Dec 18); Wonderplace + NASM release Nov 20; NMAH Dec calendar client_error Dec 4; NASM pass-release window still unstated.
 - 2026-12-19 | Boston itin. facts Dec 5 (due Dec 19); Aquarium $/holiday hours, MBTA fares unknown.
-- 2026-12-05 | VDP Puerto Vallarta BF (read 11-28, unpriced, listed to Dec 6; book Nov 2-Dec 6): re-read once for rates/basis or an extension.
+- 2026-12-05 | VDP PV BF (unpriced, listed to Dec 6): re-read once for rates or an extension.
 - 2026-12-09 | JetBlue bag card: read 11-25 (unchanged), expires Dec 16; re-read legal/fees from Dec 9 to extend through Jan 18.
 - 2026-12-10 | Ski ticket/tubing/childcare $ hide Dec 16-17 on most resort pages (self-hiding).
 - 2026-12-14 | G18/Q19 hotels (+Cancun, PV): regen by Dec 18 (Xmas drops), Dec 25 (NY), Jan 12 (LV/Chi/SA Jan 19 $), Jan 15; Jan 8: PV example-stay, SD/NYC/Orlando/London listings; guard tests.
@@ -61,4 +61,4 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-12-10 | Orlando AK holiday (WESH lead): Disney AK pages Dec 4 show none; re-search official from Dec 10.
 - 2026-12-18 | Orlando kids: facts re-read Dec 4 (form older from Dec 18); Disney Springs stub Nov 20 + Dec 4 (retry Dec 18); SEA LIFE package Oct 13.
 - 2026-12-04 | Club Med (/deals/ check): read Dec 4, book by Jan 5 (live page: Jan 4, Oct 28 read). Held on q/G09w-clubmed (integrity+design pass, persona 3.4 unpriced): release if O56 yes; moot after Jan 5.
-- 2026-12-06 | Six Flags Gold-at-Silver (Dec 4 pass reads: FT $90, GAm $89): GA check live 127476be (GA tickets $39 Dec 5; listed to Dec 11, re-read GA season-passes from Dec 11). Next: FT then GAm, re-read each Daily Tickets page (FT/GAm last Nov 28), one new check per run. Persona P2s (brand page): 'No longer listed: Great Adventure' beside open GA row -> 'earlier $79 offer'; open card heading generic.
+- 2026-12-06 | Six Flags Gold-at-Silver (Dec 4 pass reads: FT $90, GAm $89): GA check live 127476be (listed to Dec 11; re-read GA passes page from Dec 11). Next FT, then GAm: re-read Daily Tickets (last Nov 28), one check per run. Brand P2s: ended list names GA beside open GA; generic open-card heading.
