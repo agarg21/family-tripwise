@@ -1,52 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-2e0f2f8b17",
-      "city": "New York City",
-      "title": "Hanukkah brings a message of resilience, pride to Brooklyn's Crown Heights",
-      "links": [
-        {
-          "outlet": "CBS New York",
-          "url": "https://www.cbsnews.com/newyork/news/first-night-of-hanukkah-brooklyn-crown-heights/",
-          "published": "2026-12-05T01:20Z"
-        },
-        {
-          "outlet": "CBS New York",
-          "url": "https://www.cbsnews.com/newyork/video/hanukkah-brings-a-message-of-resilience-pride-to-brooklyn/",
-          "published": "2026-12-05T01:09Z"
-        }
-      ],
-      "first_seen": "2026-12-05T01:45Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "family:children's",
-          "topic:hanukkah,festival,lights"
-        ],
-        "novelty": [
-          "new",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "place:jewish children's museum"
-        ]
-      },
-      "matched_terms": [
-        "children's",
-        "hanukkah",
-        "festival",
-        "lights",
-        "museum",
-        "holiday",
-        "new",
-        "first"
-      ],
-      "score": 9,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",

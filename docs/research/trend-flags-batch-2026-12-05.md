@@ -16,3 +16,9 @@
 | Flag | Source checked | Observed value | Decision |
 |---|---|---|---|
 | t-34d8c5c978 Long Island holiday train display sneak peek (CBS New York video) | CBS video page: fetch permission not granted (no retry). One WebSearch: candidates are the LI Garden Railway Society display at Cradle of Aviation (Garden City, museum admission) and the Town of Babylon History Museum model train exhibit (listing sites only) | Headline does not name the display; no official page tied to the story | Closed: Long Island (Nassau/Suffolk) is outside the NYC holiday page's five-borough scope, and the story's display cannot be identified on an official page. |
+
+## 2026-12-05 03:04Z run
+
+| Flag | Source checked | Observed value | Decision |
+|---|---|---|---|
+| t-2e0f2f8b17 Hanukkah in Crown Heights (CBS New York, first night of Hanukkah) | CBS story not fetched (community news). One WebSearch for a Jewish Children's Museum family event; one WebSearch on jcm.museum (only old "Planning Your Visit" and group-tour pages); NYC Tourism event page read Dec 5 | NYC Tourism "Hanukkah Family Fest 2025": Dec 14-22, 2025, free, advance booking, Jewish Children's Museum, 792 Eastern Pkwy; page marks it past. No 2026 dates on any official page found | Closed unbuilt: no official 2026 event (last year's dates are never carried forward). The NYC Christmas page already has the Grand Army Plaza menorah (every night Dec 4-11). A 2026 JCM page would be a new lead. |
