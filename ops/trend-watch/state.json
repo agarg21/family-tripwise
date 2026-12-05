@@ -41,22 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l523c8ea784d6": "2026-12-05T11:00Z",
-    "td7484d131420": "2026-12-05T11:00Z",
-    "l67f770cb66fd": "2026-12-05T11:00Z",
-    "t88c1974d5578": "2026-12-05T11:00Z",
-    "lb5abd6bff533": "2026-12-05T11:00Z",
-    "t37e87b8146cc": "2026-12-05T11:00Z",
-    "l0e2d0ecb0b10": "2026-12-05T11:00Z",
-    "tdba02d3a889c": "2026-12-05T11:00Z",
-    "l133eec5b4278": "2026-12-05T12:00Z",
-    "t4eabf9ba60ae": "2026-12-05T12:00Z",
-    "l972875e913f5": "2026-12-05T12:00Z",
-    "t9f5bb3fbc930": "2026-12-05T12:00Z",
-    "l30aadf96d1b2": "2026-12-05T12:00Z",
-    "t1af04e3b79c1": "2026-12-05T12:00Z",
-    "ld12f8313a0b2": "2026-12-05T12:00Z",
-    "tb2f3dc3a0c4a": "2026-12-05T12:00Z",
     "l8dc6d41cc157": "2026-12-05T14:00Z",
     "t00afa6616ff0": "2026-12-05T14:00Z",
     "lf799fc61ce51": "2026-12-05T14:00Z",
@@ -648,9 +632,15 @@
     "l00fd69921cc4": "2026-12-10T07:00Z",
     "t63423448d310": "2026-12-10T07:00Z",
     "l83b2921c4914": "2026-12-10T07:00Z",
-    "t9314e11e490c": "2026-12-10T07:00Z"
+    "t9314e11e490c": "2026-12-10T07:00Z",
+    "lf616545baef6": "2026-12-10T12:00Z",
+    "ta1cfdbc900d6": "2026-12-10T12:00Z",
+    "l3cc387b633b2": "2026-12-10T12:00Z",
+    "t51fb9aab41e5": "2026-12-10T12:00Z"
   },
   "recent": [
+    {"k":"f616545baef6","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/hancock-michigan-little-finland-getaway/","h":"America's 'Little Finland' has steaming canal-side saunas, warm cardamom bakeries, and a midwinter festival straight ou…","p":"2026-12-05T12:02Z","fs":"2026-12-05T12:04Z","t":"2026-12-05T12:02Z","s":6,"g":{"fit":["city:New York City","topic:festival"],"novelty":["first","published<24h"],"actionable":[]}},
+    {"k":"3cc387b633b2","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/dc/2026/12/cora-masters-barrys-23m-swan-song-southeast-dc-tennis-center-expands/","h":"Cora Masters Barry celebrates $23M expansion of Southeast DC tennis center","p":"2026-12-05T11:11Z","fs":"2026-12-05T12:04Z","t":"2026-12-05T11:11Z","s":8,"g":{"fit":["city:Washington DC","family:children"],"novelty":["opening","published<24h"],"actionable":["place:learning center","price:$2"]},"e":["learning center"],"f":"t-0b76e5e467","pr":"normal"},
     {"k":"22c2fb5727e2","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego/ronald-mcdonald-house-free-trees/","h":"Ronald McDonald House donates 100 themed Christmas trees to families spending holidays in hospital","p":"2026-12-05T06:44Z","fs":"2026-12-05T07:04Z","t":"2026-12-05T06:44Z","s":7,"g":{"fit":["city:San Diego","family:families","topic:christmas,holidays"],"novelty":["published<24h"],"actionable":["price:free"]},"f":"t-ae055bc3eb","pr":"normal"},
     {"k":"83b2921c4914","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/san-diegos-december-nights-returns-to-balboa-park-with-holiday-festivities-food-and-performances","h":"San Diego's December Nights returns to Balboa Park with holiday festivities, food and performances","p":"2026-12-05T06:35Z","fs":"2026-12-05T07:04Z","t":"2026-12-05T06:35Z","s":7,"g":{"fit":["city:San Diego","topic:holiday"],"novelty":["returns","published<24h"],"actionable":["place:balboa park"]},"e":["balboa park"],"f":"t-44816d161a","pr":"normal"},
     {"k":"00fd69921cc4","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/december-nights-balboa-park-49th-season/","h":"Annual December Nights kicks off in Balboa Park","p":"2026-12-05T06:22Z","fs":"2026-12-05T07:04Z","t":"2026-12-05T06:22Z","s":6,"g":{"fit":["city:San Diego","topic:festival,lights"],"novelty":["published<24h"],"actionable":["place:balboa park","price:free"]},"e":["balboa park","san diego's balboa park"],"f":"t-44816d161a","pr":"normal"},
@@ -662,7 +652,6 @@
     {"k":"29095b13395b","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/martin-county-detective-stops-drunk-driver-parade-route/74618073","h":"Florida detective stops drunken driver headed 'straight toward' Christmas parade route","p":"2026-12-05T02:50Z","fs":"2026-12-05T03:04Z","t":"2026-12-05T02:50Z","s":3,"g":{"fit":["city:Orlando (local outlet)","topic:christmas,parade"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"7b1795e850bf","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/man-who-helped-stop-attempted-hijacking-lights-menorah-on-long-island/","h":"Man who helped stop attempted hijacking lights menorah on Long Island","p":"2026-12-05T02:03Z","fs":"2026-12-05T03:04Z","t":"2026-12-05T02:03Z","s":8,"g":{"fit":["city:New York City","topic:lights,menorah"],"novelty":["new","published<24h"],"actionable":["date:friday","place:long island"]},"e":["long island"]},
     {"k":"ce79e023fdb7","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/orlando-magic-youth-foundation-raises-over-200000-central-florida-youth/DJY4E4KHFZDXFGD7SCDY43GR5U/","h":"Orlando Magic Youth Foundation raises over $200,000 for Central Florida youth","p":"2026-12-05T01:58Z","fs":"2026-12-05T03:04Z","t":"2026-12-05T01:58Z","s":7,"g":{"fit":["city:Orlando","topic:festival"],"novelty":["published<24h"],"actionable":["date:feb. 27","place:orlando wine festival","price:$2"]},"e":["orlando wine festival"],"f":"t-b961a01e3a","pr":"normal"},
-    {"k":"6e96d77fa50e","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/young-artists-sell-their-creations-at-queens-marketplace/","h":"Young artists sell their creations at Queens marketplace","p":"2026-12-05T01:31Z","fs":"2026-12-05T01:45Z","t":"2026-12-05T01:31Z","s":6,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["new","published<24h"],"actionable":[]}},
-    {"k":"3723ca01647e","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/first-night-of-hanukkah-brooklyn-crown-heights/","h":"Hanukkah brings a message of resilience, pride to Brooklyn's Crown Heights","p":"2026-12-05T01:20Z","fs":"2026-12-05T01:45Z","t":"2026-12-05T01:20Z","s":9,"g":{"fit":["city:New York City","family:children's","topic:hanukkah,festival,lights"],"novelty":["new","published<24h"],"actionable":["place:jewish children's museum"]},"e":["jewish children's museum"],"f":"t-2e0f2f8b17","pr":"normal"}
+    {"k":"6e96d77fa50e","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/young-artists-sell-their-creations-at-queens-marketplace/","h":"Young artists sell their creations at Queens marketplace","p":"2026-12-05T01:31Z","fs":"2026-12-05T01:45Z","t":"2026-12-05T01:31Z","s":6,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["new","published<24h"],"actionable":[]}}
   ]
 }
