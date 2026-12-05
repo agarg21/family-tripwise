@@ -30,11 +30,11 @@
       "lastmod": "2026-12-05"
     },
     "deals/index.html": {
-      "sha256": "32b9ac647f616088e0769047a5674f7e98ddfc6be13f6c63b150d090b3835edc",
-      "lastmod": "2026-12-04"
+      "sha256": "b50c39382ab982039b02c9bdf528193a1a303bf00fb2fd0f197d883fe0b323c1",
+      "lastmod": "2026-12-05"
     },
     "deals/black-friday-family-travel-deals.html": {
-      "sha256": "4c094081380f65e04b67ce5c25a347d901fabcbc332c3528444f4320870d7cdc",
+      "sha256": "6ca42db3a3fce2cfc1d2a8af566eb06eb19ebb005638b3960cabd579225403a2",
       "lastmod": "2026-12-05"
     },
     "deals/seaworld-passes.html": {
@@ -42,8 +42,8 @@
       "lastmod": "2026-12-03"
     },
     "deals/six-flags-passes.html": {
-      "sha256": "e158cb5e145705a17c6e587b6b506b8d64ca73305126eedd1b63015e9cfa50e8",
-      "lastmod": "2026-12-01"
+      "sha256": "de7e1d6a226fa1d61ef14ea03b3700949b342fb1a82101831332839274667833",
+      "lastmod": "2026-12-05"
     },
     "deals/sesame-place-passes.html": {
       "sha256": "519a0cb323084d33eb35a8117c4c5b072d5e8dbdcc027e25e07d7a86ccd7e735",
@@ -58,20 +58,24 @@
       "lastmod": "2026-12-04"
     },
     "deals/club-med-all-inclusive-kids-under-4.html": {
-      "sha256": "070ef15c2469db8559f8762a97302fdc57eec798389e3b3df355b3cbfc097c90",
-      "lastmod": "2026-12-04"
+      "sha256": "afd13e103a36b7fb5c770bce99319c3f2d897954f4d5724801f2536a72ccb466",
+      "lastmod": "2026-12-05"
     },
     "deals/seaworld-orlando-2027-fun-card.html": {
-      "sha256": "718a12b1a75f44d5ccf132cca1651a15fa3b9c4b9d03ca58139a976078524163",
-      "lastmod": "2026-12-04"
+      "sha256": "7794d8839db463a6abd3ceb41e141dd8fb0988a6965e31ee5426e96b39cf2a5c",
+      "lastmod": "2026-12-05"
     },
     "deals/busch-gardens-tampa-2027-fun-card.html": {
-      "sha256": "0258e6b62e42a37b8cf5d285126c622950121a693e55199f21023b7214561e7d",
-      "lastmod": "2026-12-04"
+      "sha256": "a3adfe03614d8796d88b8a8ccaa486e35c828dfd54d0459a783d54b72ac8205f",
+      "lastmod": "2026-12-05"
     },
     "deals/deer-valley-kids-ski-free-week.html": {
-      "sha256": "6193b24192d9ba3bd3f23997a567488c421fca20973736981d6a775d6316a128",
-      "lastmod": "2026-12-04"
+      "sha256": "34a6f26a7f6760056047aa62c35f0e14e502cc1a4c2eaf7a706ed49ae4bdfa9c",
+      "lastmod": "2026-12-05"
+    },
+    "deals/six-flags-great-adventure-gold-pass-silver-price.html": {
+      "sha256": "60fa730670599e0956159b98f74fdf214aaaa2009b8133251dad40e10908e07f",
+      "lastmod": "2026-12-05"
     },
     "holidays/theme-park-christmas-events-with-kids.html": {
       "sha256": "0942e04c35a12ca3d8cdfc3a0d251cceffecaf981be3f613bdbabf397eb0fba4",

@@ -794,11 +794,11 @@ export const PASS_BRANDS = [
     seo_title: "Six Flags Pass Prices for a Family of 4 | Family Tripwise",
     context: "Six Flags: theme parks in NJ, San Antonio and near Chicago",
     compact: true,
-    lead: "Each park sells its own 2027 Silver Pass. Here is when four passes beat day tickets for 2 adults and 2 kids.",
+    lead: "Each park sells its own season pass, priced per person. Here is when four passes beat day tickets for 2 adults and 2 kids.",
     visit_tip: "Count the visits you will really make before the pass ends: for one visit, a day ticket costs less or the same.",
     age_tip: "Price a pass for every family member: the pass pages show no child price or age rule. Great America's 2026 terms list a free Pre-K Pass for ages 3 to 5; check whether it applies in 2027.",
-    check_tip: "Check the processing fee (up to $9.99) and tax, the blackout dates and the parking footnote at checkout: Silver lists free general parking at all three parks.",
-    description: "Six Flags 2027 Silver Pass prices at Great Adventure (NJ), Fiesta Texas and Great America, checked on Six Flags' own pages: what four passes cost a family of 4 against day tickets, and from which visit a pass pays off."
+    check_tip: "Check the processing fee (up to $9.99) and tax, the blackout dates and parking at checkout: in November, Silver listed free general parking at all three parks.",
+    description: "Six Flags season pass prices at Great Adventure (NJ), Fiesta Texas and Great America, checked on Six Flags' own pages: what four passes cost a family of 4 against day tickets, and from which visit a pass pays off."
   },
   {
     slug: "sesame-place-passes",

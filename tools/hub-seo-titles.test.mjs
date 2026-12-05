@@ -47,8 +47,8 @@ test("ski title names lift ticket prices only while the page shows them, and cou
 
 test("deal hub titles stay short on any day", () => {
   const checks = readDealChecks();
-  // Days on or after the newest check read (Busch Gardens Tampa, Dec 4).
-  for (const day of ["2026-12-04", "2026-12-06", "2027-01-10"]) {
+  // Days on or after the newest check read (Six Flags Great Adventure tickets, Dec 5).
+  for (const day of ["2026-12-05", "2026-12-06", "2027-01-10"]) {
     for (const html of [dealsHubPage(checks, day), blackFridayPage(checks, day)]) {
       const title = titleOf(html);
       assert.ok(title.length <= 60, `${day}: ${title}`);
