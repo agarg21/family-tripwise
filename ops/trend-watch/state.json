@@ -41,14 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l8dc6d41cc157": "2026-12-05T14:00Z",
-    "t00afa6616ff0": "2026-12-05T14:00Z",
-    "lf799fc61ce51": "2026-12-05T14:00Z",
-    "tf7b753ef69b0": "2026-12-05T14:00Z",
-    "l194bbaba05b2": "2026-12-05T15:00Z",
-    "t810282dde1ae": "2026-12-05T15:00Z",
-    "laac8fcc99673": "2026-12-05T15:00Z",
-    "t2f43f76b6ea5": "2026-12-05T15:00Z",
     "l8a814b7126a0": "2026-12-05T16:00Z",
     "t8cf43d8075f7": "2026-12-05T16:00Z",
     "lcaf684f20f6f": "2026-12-05T16:00Z",
@@ -642,9 +634,18 @@
     "l8b65c04f6c18": "2026-12-10T13:00Z",
     "t7bdaba4028b2": "2026-12-10T13:00Z",
     "le68e850553e3": "2026-12-10T13:00Z",
-    "tada5a2892ea4": "2026-12-10T13:00Z"
+    "tada5a2892ea4": "2026-12-10T13:00Z",
+    "la4fa90ccc20d": "2026-12-10T15:00Z",
+    "tefa94912685d": "2026-12-10T15:00Z",
+    "l4177d473d616": "2026-12-10T15:00Z",
+    "t81903e098ccf": "2026-12-10T15:00Z",
+    "l6f90d4813b13": "2026-12-10T15:00Z",
+    "t7d4984d47bcc": "2026-12-10T15:00Z"
   },
   "recent": [
+    {"k":"4177d473d616","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/obama-presidential-center-releasing-more-tickets-december-9-2026/","h":"Chicago's Obama Presidential Center is releasing its next round of tickets December 9","p":"2026-12-05T15:00Z","fs":"2026-12-05T15:04Z","t":"2026-12-05T15:00Z","s":7,"g":{"fit":["city:Chicago","topic:museum"],"novelty":["published<24h"],"actionable":["date:december 9","place:chicago's obama presidential center","price:tickets"]},"e":["chicago's obama presidential center","obama presidential center"],"f":"t-527bea9f5a","pr":"normal"},
+    {"k":"a4fa90ccc20d","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/painted-village-sky-winter-technicolor-tannersville/","h":"The 'Painted Village in the Sky' is 2 hours from Manhattan: a technicolor Main Street, frozen waterfall views and an an…","p":"2026-12-05T14:40Z","fs":"2026-12-05T15:04Z","t":"2026-12-05T14:40Z","s":7,"g":{"fit":["city:New York City","topic:festival,snow"],"novelty":["new","published<24h"],"actionable":["place:painted village"]},"b":["instagram"],"e":["painted village"],"f":"t-80b6933730","pr":"normal"},
+    {"k":"6f90d4813b13","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/lake-eola-5k-benefitting-share-your-christmas/74619671","h":"SUNDAY: Lake Eola 5K benefiting Share Your Christmas","p":"2026-12-05T14:23Z","fs":"2026-12-05T15:04Z","t":"2026-12-05T14:23Z","s":5,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["published<24h"],"actionable":["date:sunday"]}},
     {"k":"8b65c04f6c18","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/even-when-the-weathers-frightful-these-nyc-holiday-markets-are-delightful","h":"Even when the weather's frightful, these NYC holiday markets are delightful","p":"2026-12-05T13:00Z","fs":"2026-12-05T13:04Z","t":"2026-12-05T13:00Z","s":6,"g":{"fit":["city:New York City","topic:holiday,holiday market,christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve","place:union square holiday market"]},"e":["union square holiday market"]},
     {"k":"e68e850553e3","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/arts/things-to-do/everything-we-saw-as-san-antonios-2026-krampus-parade-brought-yuletide-scares/","h":"Everything we saw as San Antonio's 2026 Krampus Parade brought Yuletide scares","p":"2026-12-05T12:27Z","fs":"2026-12-05T13:04Z","t":"2026-12-05T12:27Z","s":7,"g":{"fit":["city:San Antonio","topic:parade"],"novelty":["first","2026","published<24h"],"actionable":["place:krampus parade"]},"e":["krampus parade"],"f":"t-c1d58b3cdf","pr":"high"},
     {"k":"f616545baef6","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/hancock-michigan-little-finland-getaway/","h":"America's 'Little Finland' has steaming canal-side saunas, warm cardamom bakeries, and a midwinter festival straight ou…","p":"2026-12-05T12:02Z","fs":"2026-12-05T12:04Z","t":"2026-12-05T12:02Z","s":6,"g":{"fit":["city:New York City","topic:festival"],"novelty":["first","published<24h"],"actionable":[]}},
@@ -654,9 +655,6 @@
     {"k":"83b2921c4914","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/san-diegos-december-nights-returns-to-balboa-park-with-holiday-festivities-food-and-performances","h":"San Diego's December Nights returns to Balboa Park with holiday festivities, food and performances","p":"2026-12-05T06:35Z","fs":"2026-12-05T07:04Z","t":"2026-12-05T06:35Z","s":7,"g":{"fit":["city:San Diego","topic:holiday"],"novelty":["returns","published<24h"],"actionable":["place:balboa park"]},"e":["balboa park"],"f":"t-44816d161a","pr":"normal"},
     {"k":"00fd69921cc4","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/december-nights-balboa-park-49th-season/","h":"Annual December Nights kicks off in Balboa Park","p":"2026-12-05T06:22Z","fs":"2026-12-05T07:04Z","t":"2026-12-05T06:22Z","s":6,"g":{"fit":["city:San Diego","topic:festival,lights"],"novelty":["published<24h"],"actionable":["place:balboa park","price:free"]},"e":["balboa park","san diego's balboa park"],"f":"t-44816d161a","pr":"normal"},
     {"k":"76e140d21269","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/san-antonio-third-annual-krampus-parade-king-william/","h":"Photos: San Antonio's third annual Krampus Parade brings alternative holiday cheer to King William District","p":"2026-12-05T05:44Z","fs":"2026-12-05T06:04Z","t":"2026-12-05T05:44Z","s":8,"g":{"fit":["city:San Antonio","topic:parade,holiday"],"novelty":["first","2026","published<24h"],"actionable":["date:december 4","place:krampus parade"]},"b":["crowds"],"e":["krampus parade"],"f":"t-c1d58b3cdf","pr":"high"},
-    {"k":"b30f186c6c33","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/crowds-pack-nycs-temple-emanu-el-for-1st-night-of-hanukkah/","h":"Crowds pack NYC's Temple Emanu-El for 1st night of Hanukkah","p":"2026-12-05T05:03Z","fs":"2026-12-05T06:04Z","t":"2026-12-05T05:03Z","s":7,"g":{"fit":["city:New York City","topic:hanukkah"],"novelty":["first","new","published<24h"],"actionable":["date:friday"]},"b":["crowds","packed"],"f":"t-a4d5c2e433","pr":"normal"},
-    {"k":"c92d3057fbdc","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/paterson-new-jersey-balcony-collapse/","h":"7 kids, 3 adults hurt in Paterson, N.J., balcony collapse, officials say","p":"2026-12-05T04:54Z","fs":"2026-12-05T05:04Z","t":"2026-12-05T04:54Z","s":6,"g":{"fit":["city:New York City (local outlet)","family:kids"],"novelty":["new","published<24h"],"actionable":["date:friday"]},"f":"t-d16b47415c","pr":"normal"},
-    {"k":"ac1c9a05e19a","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/paterson-balcony-collapse-sends-7-kids-3-adults-to-hospital-officials-say/","h":"Paterson balcony collapse sends 7 kids, 3 adults to hospital, officials say","p":"2026-12-05T04:46Z","fs":"2026-12-05T05:04Z","t":"2026-12-05T04:46Z","s":7,"g":{"fit":["city:New York City","family:kids"],"novelty":["new","published<24h"],"actionable":["date:friday"]},"f":"t-d16b47415c","pr":"normal"},
-    {"k":"8dc14ee02c12","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/05/winter-park-celebrates-on-first-night-of-hanukkah/","h":"Winter Park celebrates on first night of Hanukkah","p":"2026-12-05T04:21Z","fs":"2026-12-05T05:04Z","t":"2026-12-05T04:21Z","s":8,"g":{"fit":["city:Orlando","family:families","topic:hanukkah,holiday"],"novelty":["first","published<24h"],"actionable":[]},"f":"t-a30d1ae22d","pr":"normal"}
+    {"k":"b30f186c6c33","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/crowds-pack-nycs-temple-emanu-el-for-1st-night-of-hanukkah/","h":"Crowds pack NYC's Temple Emanu-El for 1st night of Hanukkah","p":"2026-12-05T05:03Z","fs":"2026-12-05T06:04Z","t":"2026-12-05T05:03Z","s":7,"g":{"fit":["city:New York City","topic:hanukkah"],"novelty":["first","new","published<24h"],"actionable":["date:friday"]},"b":["crowds","packed"],"f":"t-a4d5c2e433","pr":"normal"}
   ]
 }

@@ -1,6 +1,77 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-80b6933730",
+      "city": "New York City",
+      "title": "The 'Painted Village in the Sky' is 2 hours from Manhattan: a technicolor Main Street, frozen waterfall views and an annual ice sculpture festival",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/painted-village-sky-winter-technicolor-tannersville/",
+          "published": "2026-12-05T14:40Z"
+        }
+      ],
+      "first_seen": "2026-12-05T15:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:festival,snow"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:instagram"
+        ],
+        "actionable": [
+          "place:painted village"
+        ]
+      },
+      "matched_terms": [
+        "festival",
+        "snow",
+        "new",
+        "instagram"
+      ],
+      "score": 9,
+      "priority": "normal"
+    },
+    {
+      "id": "t-527bea9f5a",
+      "city": "Chicago",
+      "title": "Chicago's Obama Presidential Center is releasing its next round of tickets December 9",
+      "links": [
+        {
+          "outlet": "Secret Chicago",
+          "url": "https://secretchicago.com/obama-presidential-center-releasing-more-tickets-december-9-2026/",
+          "published": "2026-12-05T15:00Z"
+        }
+      ],
+      "first_seen": "2026-12-05T15:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "topic:museum"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:december 9",
+          "place:chicago's obama presidential center",
+          "price:tickets"
+        ]
+      },
+      "matched_terms": [
+        "museum"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
