@@ -2220,6 +2220,13 @@
       ],
       "news": [
         {
+          "from": "2026-12-05",
+          "until": "2026-12-31",
+          "name": "New Year's Eve",
+          "text": "before-midnight picks on Dec 31: Hemisfair Kids Countdown at 8 p.m. (no price posted); SeaWorld fireworks at 9:15 p.m. Six Flags fireworks: time not posted.",
+          "href": "#holidays-at-hemisfair"
+        },
+        {
           "until": "2026-11-27",
           "name": "Travis Park tree lighting",
           "text": "free, Fri Nov 27, 4 to 7 p.m.; the tree is lit at 6 p.m. (City of San Antonio, Nov 18).",
@@ -3029,12 +3036,22 @@
           "kids": [
             "Photos with a cowboy-hat Texas Santa",
             "Tunnel of Lights walk-through",
-            "O Wondrous Night show, with puppets and live animals"
+            "O Wondrous Night show, with puppets and live animals",
+            {
+              "text": "Dec 31: New Year's Eve fireworks at 9:15 p.m., one night only (check what your ticket covers)",
+              "until": "2026-12-31"
+            }
           ],
           "extra": "Tax, fees, parking; dinner with Santa.",
           "extra_stale": "Tax, fees, parking; dinner with Santa.",
           "cost_note": "Included with park admission.",
-          "watch": "Kids 5 and under: SeaWorld's home page (read Nov 1) offered a free Preschool Fun Card for 2026 visits. Check it's still open.",
+          "watch": [
+            "Kids 5 and under: SeaWorld's home page (read Nov 1) offered a free Preschool Fun Card for 2026 visits. Check it's still open.",
+            {
+              "text": "Dec 31: fireworks at 9:15 p.m., weather permitting, seen from viewing areas around the park. The New Year's Eve page shows no separate fireworks ticket but doesn't say what admission covers or the park's hours that day, so check both. A New Year's Eve buffet is sold (price not posted).",
+              "until": "2026-12-31"
+            }
+          ],
           "observed_on": "2026-11-29",
           "price_until": "2026-11-30",
           "sources": [
@@ -3045,6 +3062,10 @@
             {
               "label": "SeaWorld tickets",
               "url": "https://seaworld.com/san-antonio/tickets/"
+            },
+            {
+              "label": "SeaWorld New Year's Eve (read Dec 5)",
+              "url": "https://seaworld.com/san-antonio/events/new-years-eve/"
             }
           ]
         },
