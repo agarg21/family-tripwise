@@ -36,3 +36,10 @@
 |---|---|---|---|
 | t-c1d58b3cdf San Antonio Krampus Parade, King William (San Antonio Report photos) | Not fetched (photo recap). One WebSearch: SA Current listing "returns to haunt King William on Friday, Dec. 4" (third-party; no official organiser page surfaced) | One-night parade, Fri Dec 4, 2026, already past; horned-demon costume parade | Closed unbuilt: past one-night event; a 2027 date would be a new lead only from an organiser page. |
 | t-a4d5c2e433 Temple Emanu-El first night of Hanukkah (CBS New York video) | Not fetched (crowd video). One WebSearch: emanuelnyc.org results are past-year candle-lighting reflections; no 2026 public family event page | First-night (Dec 4) congregation lighting, already past | Closed unbuilt: no official 2026 public family event; the NYC Christmas page already lists the Grand Army Plaza menorah nightly. |
+
+## 2026-12-05 08:04Z run
+
+| Flag | Source checked | Observed value | Decision |
+|---|---|---|---|
+| t-44816d161a December Nights returns to Balboa Park (10News, FOX 5) | Story fetch not granted Dec 5 (no retry). Our SD Christmas page card: City of San Diego page (read Nov 24) and 2026 Getting There guide (read Dec 2) | Fri Dec 4 4-10 p.m., Sat Dec 5 noon-10 p.m., free; shuttles and free City College parking already on the card | Closed: already covered from official sources; the card self-drops after Dec 5. Nothing new to verify. |
+| t-ae055bc3eb Ronald McDonald House themed trees for hospital families (FOX 5) | Not fetched (charity story) | Donation to families staying in hospital over the holidays | Closed: not a public family outing. |

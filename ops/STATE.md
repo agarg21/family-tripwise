@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-05 transactions=1
-run: {id: 2026-12-05T08:04Z, started_at: 2026-12-05T08:04Z}
+run: none
 last_public_release: 8d623001 (release.json; includes owner-session 784b19cc G18 NYC + LV hotel pages on Dec 2 prices) after 35976033 BF RC Last Chance card (live)
 active: none
 
@@ -28,8 +28,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 33 in 11-30 snapshot (109 page rows; 11-29 had 195) | ≥7 |
 
 ## Last run
+- 12-05 08:04Z G16 trend flags t-44816d161a (December Nights, already on SD page from official sources, ends Dec 5) and t-ae055bc3eb (RMH tree donation, not an outing) closed, no release. NEXT: /this-week/ first run after 06:00 ET Dec 5, holds due.
 - 12-05 07:03Z G16 trend flags t-c1d58b3cdf (SA Krampus Parade, one night Dec 4, past) and t-a4d5c2e433 (Temple Emanu-El first-night crowds, no 2026 public event) closed, no release. NEXT: /this-week/ first run after 06:00 ET Dec 5, holds due.
 - 12-05 06:04Z G16 trend flags t-d16b47415c (Paterson balcony collapse, accident news) and t-a30d1ae22d (Winter Park first-night Hanukkah, past one-night event; story fetch not granted, no 2026 official page) closed, no release. NEXT: /this-week/ first run after 06:00 ET Dec 5, holds due.
 - 12-05 05:04Z G09w RC flag: Last Chance sale card on Black Friday page (live 35976033; integrity P3, persona 4.1, design 3.86 D34). NEXT: 2 new trend flags (ea4d8052), /this-week/ first run after 06:00 ET Dec 5, holds due.
 - 12-05 04:04Z G16 trend flag t-b961a01e3a closed (no release): WFTV story on Orlando Magic Youth Foundation fundraising (charity golf/wine-auction events, adult fundraisers, not a family outing). NEXT: RC flag Dec 5, /this-week/ first run after 06:00 ET Dec 5, holds due.
-- 12-05 03:04Z G16 trend flag t-2e0f2f8b17 closed (no release): Crown Heights Hanukkah news; Jewish Children's Museum family fest has only 2025 dates (NYC Tourism), no official 2026 page; Grand Army Plaza menorah already on NYC page. NEXT: RC flag Dec 5, /this-week/ first run after 06:00 ET Dec 5, holds due.
