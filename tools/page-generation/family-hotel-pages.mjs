@@ -2551,7 +2551,7 @@ function newYorkCityFamilyHotelPage(today = nycToday) {
         <ul class="pick-list price-rows">
 ${[...listing.rows].sort((x, y) => x.weekend.average - y.weekend.average).map((row) => `          <li><span class="pick-chip">${esc(nycFigure(row.weekend))}/night</span> <span><a href="${anchor(row.name)}">${esc(row.short)}</a> · ${esc(row.weekend.both ? nycWeekendDetail(row.weekend) : `${nycOneNight(row.weekend)}; ${nycWeekendDetail(row.weekend)}`)}</span></li>`).join("\n")}
         </ul>
-        <p class="price-basis">2 adults + ${esc(kidsText(nycKids))} · Fri–Sun, Jan 22–24, 2027 · Google Hotels, seen ${esc(nycSeen)} · room type not shown · not a quote · 3 kids not confirmed.${listing.unpriced.length ? ` No price shown: ${esc(listing.unpriced.map((row) => row.short).join(", "))} (not sold out).` : ""}</p></details>
+        <p class="price-basis">2 adults + ${esc(kidsText(nycKids))} · Fri–Sun, Jan 22–24, 2027 · Google Hotels, seen ${esc(nycSeen)} · room type not shown · not a quote · 3 kids not confirmed.</p>${listing.unpriced.length ? `<p class="price-basis">No price shown for 5: ${esc(listing.unpriced.map((row) => row.short).join(", "))} (not sold out).</p>` : ""}</details>
 `
     : "";
 

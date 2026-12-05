@@ -134,7 +134,7 @@ test("glance leads with labelled family-of-4 prices; family of 5 stays separate"
   // Dec 2 (R3): only Radio City showed a family-of-5 price; the block shows it and names the two with none (integrity P2 12-04).
   assert.match(box, /<details class="price-more"><summary>Family of 5\? Prices for 1 hotel<\/summary>/);
   assert.match(box, /<span class="pick-chip">≈ \$609\/night<\/span> <span><a href="#nyc-hotel-4">Radio City Apartments<\/a> · Fri \$666, Sat \$551 · 2 nights ≈ \$1,217<\/span>/);
-  assert.match(box, /3 kids not confirmed\. No price shown: Hotel Beacon, TRYP Times Square \(not sold out\)\./);
+  assert.match(box, /3 kids not confirmed\.<\/p><p class="price-basis">No price shown for 5: Hotel Beacon, TRYP Times Square \(not sold out\)\.<\/p>/);
   assert.match(box, /Radio City \$398 \(Saturday only\), Homewood \$373 \(Friday only\), Residence Inn ≈ \$311, Beacon \(Radio City: apartment type not shown\)<\/span>/);
   assert.match(box, /Four Seasons Downtown ≈ \$2,642 \(may be a larger room or two rooms\)<\/span>/);
   assert.match(box, /<strong>Main catch:<\/strong> beds and how many people a room allows differ by exact room/);
