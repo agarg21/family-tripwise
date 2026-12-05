@@ -34,6 +34,86 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-c1d58b3cdf",
+      "city": "San Antonio",
+      "title": "Photos: San Antonio's third annual Krampus Parade brings alternative holiday cheer to King William District",
+      "links": [
+        {
+          "outlet": "San Antonio Report",
+          "url": "https://sanantonioreport.org/san-antonio-third-annual-krampus-parade-king-william/",
+          "published": "2026-12-05T05:44Z"
+        },
+        {
+          "outlet": "San Antonio Current",
+          "url": "https://www.sacurrent.com/arts/things-to-do/everything-we-saw-as-san-antonios-2026-krampus-parade-brought-yuletide-scares/",
+          "published": "2026-12-05T12:27Z"
+        }
+      ],
+      "first_seen": "2026-12-05T06:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:parade,holiday"
+        ],
+        "novelty": [
+          "first",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [
+          "outlets:2",
+          "buzz:crowds"
+        ],
+        "actionable": [
+          "date:december 4",
+          "place:krampus parade"
+        ]
+      },
+      "matched_terms": [
+        "parade",
+        "first",
+        "2026"
+      ],
+      "score": 12,
+      "priority": "high"
+    },
+    {
+      "id": "t-47bf908e0e",
+      "city": "New York City",
+      "title": "New York's real-life 'Valhalla' is just 45 minutes from NYC, and this Christmas a 1.2-mile drive-thru light show is glowing at the foot of its 307-foot dam",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/valhalla-new-york-kensico-dam-drive-thru-light-show/",
+          "published": "2026-12-05T12:00Z"
+        }
+      ],
+      "first_seen": "2026-12-05T13:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:christmas,light show,holiday"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:kensico dam plaza"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "light show",
+        "holiday",
+        "winter wonderland",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
