@@ -1,6 +1,80 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-d16b47415c",
+      "city": "New York City",
+      "title": "Paterson balcony collapse sends 7 kids, 3 adults to hospital, officials say",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/paterson-balcony-collapse-sends-7-kids-3-adults-to-hospital-officials-say/",
+          "published": "2026-12-05T04:46Z"
+        },
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/paterson-new-jersey-balcony-collapse/",
+          "published": "2026-12-05T04:54Z"
+        }
+      ],
+      "first_seen": "2026-12-05T05:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:kids"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:friday"
+        ]
+      },
+      "matched_terms": [
+        "kids",
+        "children",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-a30d1ae22d",
+      "city": "Orlando",
+      "title": "Winter Park celebrates on first night of Hanukkah",
+      "links": [
+        {
+          "outlet": "News 6 ClickOrlando (local news)",
+          "url": "https://www.clickorlando.com/news/local/2026/12/05/winter-park-celebrates-on-first-night-of-hanukkah/",
+          "published": "2026-12-05T04:21Z"
+        }
+      ],
+      "first_seen": "2026-12-05T05:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "family:families",
+          "topic:hanukkah,holiday"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": []
+      },
+      "matched_terms": [
+        "families",
+        "hanukkah",
+        "holiday",
+        "first"
+      ],
+      "score": 8,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
