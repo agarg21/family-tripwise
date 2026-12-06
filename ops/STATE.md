@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-06 transactions=7
-run: {id: 2026-12-06T12:04:10Z, started_at: 2026-12-06T12:04:10Z}
-last_public_release: 77c22620 Orlando Christmas page: Orlando Shakes Carol card re-read (Dec 6 ticket calendar: dates left; talkback/ASL/pajama notes self-drop) (live)
+today: 2026-12-06 transactions=8
+run: none
+last_public_release: 9cae1acd NYC Christmas page: Herald carousel + Polar Express $ re-read Dec 6 (market/rocking horse listed Dec 4-Jan 2) (live)
 active: none
 
 ## Holds (what, unblock)
@@ -29,8 +29,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
 
 ## Last run
+- 12-06 12:04Z G16 holds NYC Herald carousel + Polar Express (Kingston): both official pages read Dec 6; prices unchanged (price_observed_on Dec 6); Herald market + rocking horse now listed Dec 4-Jan 2 (was Dec 2; shown as listed, not 'open'); Polar peak trains/times still unstated. Live 9cae1acd. Integrity FAIL c1 (P2 'open since') -> PASS_WITH_P3 c2; persona 4.17 (clarity 4/4/4); design 4.0 PASS. NEXT: Carnival terms, other due holds; resort-facts from 17:31Z; Dec 7 LEGOLAND re-reads.
 - 12-06 11:04Z G16 hold Orlando Shakes Carol: show page (Dec 5 copy) unchanged, still no regular $; ticket calendar Dec 6: 13 dates left. Card notes now dated parts (Dec 6 talkback drops Dec 7; test). Live 77c22620. Integrity PASS_WITH_P3, persona 3.92 (clarity 4/4/4), design 4.1 PASS; P3s fixed. NEXT: Carnival terms, DC Polar Express/Herald carousel; resort-facts dispatch from 17:31Z; Dec 7 LEGOLAND re-reads.
 - 12-06 10:04Z G16 hold Busch Williamsburg: Christmas Town tickets page read Dec 6: Holiday Sale $33.99 each (no end; shown to Dec 6 only), any-day $69.99, Fun Card $75.99; Fireside Feast $45/$22 (≈ $134 for 4) on card. Live 94736ba0. Integrity PASS_WITH_P3, persona 4.0 -> c2 4.2 (clarity 4/5/4), design 4.0. NEXT: holds due (Carnival terms, DC Polar Express/carousel, Orlando Shakes Carol), Dec 7 LEGOLAND re-reads.
 - 12-06 09:04Z G16 holds SeaWorld SA + Brookfield: SeaWorld tickets page unreadable (?m=1 robots-disallowed; plain URL not granted, no retry); home page Dec 6: Preschool Card still open (tip re-dated, drops after Dec 31). Brookfield /visit unchanged (Dec 5). seo-qa false 'will fail' on SA kids 'read Dec 6, 2026' fixed (detector + test). Live 1fc689ef. Integrity c2 PASS, persona 4.17 (clarity 4/4/4), design 4.0. NEXT: Shakes Carol, Carnival terms, DC Polar Express/Herald; /this-week/ after 06:00 ET; resort-facts from 17:31Z.
 - 12-06 08:04Z G16 hold SA Morgan's: official park-hours list read Dec 6: closed Nov 2-Feb 26, reopens Feb 27, 2027 (water park Mar 6); page no longer says 'through at least Dec 5'. Live 9d8f1be4. Integrity PASS_WITH_P3, persona 4.08 (clarity 4/4/4), design 4.14 (P3s fixed). /calendar/ fetch not granted (no retry). NEXT: other Dec 6 holds (Shakes Carol, Brookfield /visit, SeaWorld SA post-sale, Carnival terms, DC Polar Express/Herald); /this-week/ after 06:00 ET; resort-facts from 17:31Z.
-- 12-06 07:04Z G16 hold Orlando Magic Show: show calendar + Dec 18 page read Dec 6: 16 shows Dec 6-Jan 2 (was none Dec 13-Jan 1), $49.99-$89.99/seat unchanged. Card dates now one part per show (no passed date shown; test). Live 953b83e3. Integrity c2 PASS_WITH_P3, persona 4.25 (clarity 4/5/4), design 4.14. NEXT: other Dec 6 holds (Shakes Carol, Brookfield /visit, SA Morgan's/SeaWorld, Carnival terms, DC Polar Express/Herald), resort-facts from 17:31Z.
