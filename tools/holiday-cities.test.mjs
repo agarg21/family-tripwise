@@ -366,7 +366,7 @@ test("DC Enchant free kid tickets (read Nov 18): news line and card line drop af
   assert.ok(after.includes('id="enchant"'));
 });
 
-test("Chicago Lightscape (read Nov 18): unpriced card, news line drops after Nov 25, family and sensory lines drop, card after Jan 3", () => {
+test("Chicago Lightscape (read Nov 18, re-read Dec 6): unpriced card, news line drops after Nov 25, family and sensory lines drop, card after Jan 3", () => {
   const before = holidayCityPage("chicago", undefined, "2026-11-18");
   assert.ok(before.includes('id="chicago-lightscape"'));
   assert.ok(before.includes("20 of its 24 installations are new this year"));
@@ -382,7 +382,7 @@ test("Chicago Lightscape (read Nov 18): unpriced card, news line drops after Nov
   assert.ok(!holidayCityPage("chicago", undefined, "2027-01-04").includes('id="chicago-lightscape"'));
   // Dec 6 re-read (main page + FAQs): costs line stays to the Jan 3 close; 21+ nights named.
   const dec20 = holidayCityPage("chicago", undefined, "2026-12-20").match(/id="chicago-lightscape"[\s\S]*?<\/article>/)[0];
-  assert.ok(dec20.includes("Under $30 a ticket on many lower-priced dates") && dec20.includes("parking $18 a car booked ahead"));
+  assert.ok(dec20.includes("Under $30 a ticket on many gold, blue and purple calendar dates") && dec20.includes("parking $18 a car booked ahead"));
   assert.ok(dec20.includes("Thu Dec 10 and Fri Jan 1 are 21+ only"));
 });
 
