@@ -2010,29 +2010,193 @@
           "id": "holiday-magic-show",
           "name": "The Magic Show: Holiday Edition",
           "place": "JW Marriott, Grande Lakes Orlando (the show page also lists the Ritz-Carlton there)",
-          "dates": "Dec 4–6 and Dec 11–12 (Fri 7 p.m., Sat and Sun 5 p.m.), plus Sat Jan 2, 2027 at 5 p.m.; none listed Dec 13 to Jan 1",
-          "table_when": "Dec 4–6, Dec 11–12, plus Jan 2",
+          "dates": [
+            {
+              "text": "Sun Dec 6 at 5 p.m., then Dec 11–13, 18–22, 24, 26–28 and 31, plus Jan 1–2, 2027. Most shows 5 p.m.; 7 p.m. on Fri Dec 11, Mon Dec 21, Tue Dec 22 and Mon Dec 28.",
+              "until": "2026-12-06"
+            },
+            {
+              "text": "Dec 11–13, 18–22, 24, 26–28 and 31, plus Jan 1–2, 2027. Most shows 5 p.m.; 7 p.m. on Fri Dec 11, Mon Dec 21, Tue Dec 22 and Mon Dec 28.",
+              "from": "2026-12-07",
+              "until": "2026-12-11"
+            },
+            {
+              "text": "Dec 12–13, 18–22, 24, 26–28 and 31, plus Jan 1–2, 2027. Most shows 5 p.m.; 7 p.m. on Mon Dec 21, Tue Dec 22 and Mon Dec 28.",
+              "from": "2026-12-12",
+              "until": "2026-12-12"
+            },
+            {
+              "text": "Dec 13, 18–22, 24, 26–28 and 31, plus Jan 1–2, 2027. Most shows 5 p.m.; 7 p.m. on Mon Dec 21, Tue Dec 22 and Mon Dec 28.",
+              "from": "2026-12-13",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Dec 18–22, 24, 26–28 and 31, plus Jan 1–2, 2027. Most shows 5 p.m.; 7 p.m. on Mon Dec 21, Tue Dec 22 and Mon Dec 28.",
+              "from": "2026-12-14",
+              "until": "2026-12-18"
+            },
+            {
+              "text": "Dec 19–22, 24, 26–28 and 31, plus Jan 1–2, 2027. Most shows 5 p.m.; 7 p.m. on Mon Dec 21, Tue Dec 22 and Mon Dec 28.",
+              "from": "2026-12-19",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "Dec 20–22, 24, 26–28 and 31, plus Jan 1–2, 2027. Most shows 5 p.m.; 7 p.m. on Mon Dec 21, Tue Dec 22 and Mon Dec 28.",
+              "from": "2026-12-20",
+              "until": "2026-12-20"
+            },
+            {
+              "text": "Dec 21–22, 24, 26–28 and 31, plus Jan 1–2, 2027. Most shows 5 p.m.; 7 p.m. on Mon Dec 21, Tue Dec 22 and Mon Dec 28.",
+              "from": "2026-12-21",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "Dec 22, 24, 26–28 and 31, plus Jan 1–2, 2027. Most shows 5 p.m.; 7 p.m. on Tue Dec 22 and Mon Dec 28.",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "Dec 24, 26–28 and 31, plus Jan 1–2, 2027. Most shows 5 p.m.; 7 p.m. on Mon Dec 28.",
+              "from": "2026-12-23",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "Dec 26–28 and 31, plus Jan 1–2, 2027. Most shows 5 p.m.; 7 p.m. on Mon Dec 28.",
+              "from": "2026-12-25",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "Dec 27–28 and 31, plus Jan 1–2, 2027. Most shows 5 p.m.; 7 p.m. on Mon Dec 28.",
+              "from": "2026-12-27",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "Dec 28 and 31, plus Jan 1–2, 2027. Most shows 5 p.m.; 7 p.m. on Mon Dec 28.",
+              "from": "2026-12-28",
+              "until": "2026-12-28"
+            },
+            {
+              "text": "Dec 31, plus Jan 1–2, 2027. All at 5 p.m.",
+              "from": "2026-12-29",
+              "until": "2026-12-31"
+            },
+            {
+              "text": "Jan 1–2, 2027. All at 5 p.m.",
+              "from": "2027-01-01",
+              "until": "2027-01-01"
+            },
+            {
+              "text": "Sat Jan 2, 2027 at 5 p.m.",
+              "from": "2027-01-02",
+              "until": "2027-01-02"
+            }
+          ],
+          "table_when": [
+            {
+              "text": "Dec 6 to Jan 2, select dates",
+              "until": "2026-12-06"
+            },
+            {
+              "text": "Dec 11 to Jan 2, select dates",
+              "from": "2026-12-07",
+              "until": "2026-12-11"
+            },
+            {
+              "text": "Dec 12 to Jan 2, select dates",
+              "from": "2026-12-12",
+              "until": "2026-12-12"
+            },
+            {
+              "text": "Dec 13 to Jan 2, select dates",
+              "from": "2026-12-13",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Dec 18 to Jan 2, select dates",
+              "from": "2026-12-14",
+              "until": "2026-12-18"
+            },
+            {
+              "text": "Dec 19 to Jan 2, select dates",
+              "from": "2026-12-19",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "Dec 20 to Jan 2, select dates",
+              "from": "2026-12-20",
+              "until": "2026-12-20"
+            },
+            {
+              "text": "Dec 21 to Jan 2, select dates",
+              "from": "2026-12-21",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "Dec 22 to Jan 2, select dates",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "Dec 24 to Jan 2, select dates",
+              "from": "2026-12-23",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "Dec 26 to Jan 2, select dates",
+              "from": "2026-12-25",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "Dec 27 to Jan 2, select dates",
+              "from": "2026-12-27",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "Dec 28 to Jan 2, select dates",
+              "from": "2026-12-28",
+              "until": "2026-12-28"
+            },
+            {
+              "text": "Dec 31 to Jan 2",
+              "from": "2026-12-29",
+              "until": "2026-12-31"
+            },
+            {
+              "text": "Jan 1 to Jan 2",
+              "from": "2027-01-01",
+              "until": "2027-01-01"
+            },
+            {
+              "text": "Jan 2",
+              "from": "2027-01-02",
+              "until": "2027-01-02"
+            }
+          ],
           "start_on": "2026-11-14",
           "end_on": "2027-01-02",
           "free": false,
           "cost_low": 200,
           "cost_high": 360,
-          "cost_basis": "$49.99 to $89.99 a seat on the Jan 2 show page; December prices not read; no child price; fees and tax not shown",
-          "cost_note": "Only the Jan 2 page we read lists prices; other dates may differ. The show pages list no child price or free age.",
+          "cost_basis": "$49.99 to $89.99 a seat on the Dec 18 and Jan 2 show pages; no child price; fees and tax not shown",
+          "cost_note": "Price depends on the seat tier, from general admission to the front row; the show pages list no child price or free age.",
           "kids": [
             "Magician Drew Thomas, an America's Got Talent finalist; the show page calls it great for all ages",
-            "Small audience: designed for fewer than 100 guests; the Jan 2 show is listed as one hour",
+            "Small audience: designed for fewer than 100 guests; the Dec 18 and Jan 2 shows are each listed as one hour",
             "No minimum age on the show pages"
           ],
           "extra_label": "Before you buy",
           "extra": "All sales are final: no refunds or exchanges. Parking isn't included; eating at a partner restaurant gets it validated, per the show page.",
           "extra_stale": "All sales are final; parking isn't included. Check the show page.",
-          "watch": "Sat Dec 5 and Sat Dec 12 each list a second show (time not listed). The show calendar lists no dates Dec 13 to Jan 1, but its Jan 2 page says the show plays every Friday and Saturday, so check live before planning around those weeks. The resort's own event page still showed May dates on Nov 15, so book through the show's site.",
-          "observed_on": "2026-11-29",
+          "watch": "The show calendar lists a second show on many weekend and holiday dates without its time; check the date's own page. The resort's own event page still showed May dates on Nov 15, so book through the show's site.",
+          "observed_on": "2026-12-06",
           "sources": [
             {
               "label": "Drew Thomas Magic: The Magic Show, Orlando",
               "url": "https://www.drewthomasmagicwowshow.com/the-magic-show-orlando-drew-thomas"
+            },
+            {
+              "label": "Show page for Fri Dec 18 (read Dec 6)",
+              "url": "https://www.drewthomasmagicwowshow.com/event-details-registration/friday-december-18-2026-5-00pm-the-magic-show-holiday-edition-by-agt-finalist-drew-thomas"
             },
             {
               "label": "Show page for Sat Jan 2, 2027",

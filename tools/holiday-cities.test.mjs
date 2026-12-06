@@ -74,7 +74,7 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   assert.match(holidayCityPage("orlando", data, "2026-11-23"), /≈ \$112 to \$896/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-11-23"), /festival-of-trees/);
   assert.match(html, /where-to-stay\/orlando-family-hotels\.html/);
-  // Magic Show price re-read Nov 29 stays fresh to Dec 29.
+  // Magic Show price re-read Dec 6 stays fresh to its last show (Jan 2).
   // On Dec 21 the only dollars left are on the Magic Show card, Wekiva Island's last listed day (read Nov 26;
   // its card leaves after Dec 21), Dazzling Nights (re-read Dec 3, fresh to Jan 2: $35/$33 each, $136 for 4, $266 4-pack)
   // and the Dec 3 re-read Costs extra lines (Now Snowing rides $15/$10/$7/$85, Gaylord parking $38/$55),
@@ -85,9 +85,9 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   const wek = holidayCityPage("orlando", data, "2026-11-26");
   assert.match(wek, /\$5 admission fee but doesn&#39;t say if it is per person or per car/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-12-22"), /wekiva/);
-  // Dec 30: only Dec 3 reads (Dazzling Nights, Now Snowing rides, Gaylord parking) and Crayola's Dec 4 read show dollars;
+  // Dec 30: only Dec 3 reads (Dazzling Nights, Now Snowing rides, Gaylord parking), Crayola's Dec 4 read and the Magic Show's Dec 6 read show dollars;
   // Jan 3 (Crayola's last day, read 30 days earlier) only Crayola; Jan 4 none.
-  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$10", "$124", "$136", "$15", "$266.", "$30.99", "$33", "$35", "$35,", "$38", "$55", "$7", "$85"]);
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$10", "$124", "$136", "$15", "$200", "$266.", "$30.99", "$33", "$35", "$35,", "$360", "$38", "$49.99", "$55", "$7", "$85", "$89.99"]);
   assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$124", "$30.99"]);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2027-01-04").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-11-10"), /id="[^"]*san-diego/);
@@ -311,26 +311,40 @@ test("NYC Christmas Carousel (Greeley Square): $40 for 4 riders, news line drops
   assert.ok(!holidayCityPage("new-york-city", undefined, "2027-01-03").includes('id="herald-christmas-carousel"'));
 });
 
-test("Orlando Magic Show Holiday Edition (re-read Nov 29): priced from the Jan 2 page, news line drops after Nov 22, price hides after Dec 29, card after Jan 2", () => {
+test("Orlando Magic Show Holiday Edition (re-read Dec 6): priced from the Dec 18 and Jan 2 pages, dates step down as shows pass, card after Jan 2", () => {
   const ev = data.cities.orlando.events.find((x) => x.id === "holiday-magic-show");
   assert.equal(ev.cost_low, Math.round(4 * 49.99));
   assert.equal(ev.cost_high, Math.round(4 * 89.99));
   const card = (day) => holidayCityPage("orlando", undefined, day).match(/id="holiday-magic-show"[\s\S]*?<\/article>/)?.[0];
-  const before = holidayCityPage("orlando", undefined, "2026-11-22");
-  assert.ok(before.includes("Got Talent finalist Drew Thomas at Grande Lakes Orlando"));
-  assert.match(card("2026-11-22"), /≈ \$200 to \$360/);
-  assert.match(card("2026-11-22"), /none listed Dec 13 to Jan 1/);
-  assert.match(before, /Dec 4–6, Dec 11–12, plus Jan 2/);
-  assert.match(card("2026-11-29"), /Dec 4–6 and Dec 11–12 \(Fri 7 p\.m\., Sat and Sun 5 p\.m\.\)/);
-  assert.match(card("2026-11-29"), /December prices not read/);
-  assert.match(holidayCityPage("orlando", undefined, "2026-11-29"), /Holiday Pajama Party night Dec 23/);
-  assert.doesNotMatch(card("2026-11-29"), /Nov 23/);
-  assert.ok(!holidayCityPage("orlando", undefined, "2026-11-23").includes("Got Talent finalist Drew Thomas at Grande Lakes Orlando"));
-  assert.match(card("2026-12-29"), /≈ \$200 to \$360/);
-  assert.doesNotMatch(card("2026-12-30"), /\$\d/);
-  assert.match(card("2026-12-30"), /Check live/);
-  assert.ok(card("2027-01-02"));
-  assert.ok(!holidayCityPage("orlando", undefined, "2027-01-03").includes('id="holiday-magic-show"'));
+  const page = (day) => holidayCityPage("orlando", undefined, day);
+  assert.ok(page("2026-11-22").includes("Got Talent finalist Drew Thomas at Grande Lakes Orlando"));
+  assert.ok(!page("2026-11-23").includes("Got Talent finalist Drew Thomas at Grande Lakes Orlando"));
+  assert.match(card("2026-12-06"), /Sun Dec 6 at 5 p\.m\., then Dec 11–13, 18–22/);
+  assert.match(page("2026-12-06"), /Dec 6 to Jan 2, select dates/);
+  assert.match(card("2026-12-06"), /Dec 18 and Jan 2 show pages/);
+  assert.doesNotMatch(card("2026-12-06"), /December prices not read|none listed Dec 13/);
+  // No passed show date is listed once it is over.
+  const when = (day) => card(day).match(/When:<\/strong>([^<]*)/)[1];
+  assert.doesNotMatch(when("2026-12-07"), /Dec 6/);
+  assert.match(card("2026-12-07"), /^[\s\S]*When:<\/strong> Dec 11–13/);
+  assert.doesNotMatch(when("2026-12-14"), /Dec 11|Dec 13|11–13/);
+  assert.match(page("2026-12-14"), /Dec 18 to Jan 2/);
+  assert.doesNotMatch(when("2026-12-23"), /Dec 18|Dec 21|Dec 22|18–22/);
+  // Every past show date leaves the card and the table the day after it.
+  const shows = ["2026-12-06", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"];
+  for (const d of shows) {
+    const next = new Date(Date.parse(d) + 864e5).toISOString().slice(0, 10);
+    const day = Number(d.slice(8));
+    const re = d.startsWith("2027") ? /Jan 1[,–.]/ : new RegExp(`Dec ${day}(?!\\d)|[ ,]${day}(?=[,.–]| and)`);
+    assert.doesNotMatch(when(next).replace(/7 p\.m\. on .*$/, ""), re, `${d} still listed on ${next}`);
+    const row = page(next).match(/href="#holiday-magic-show"[\s\S]*?class="holiday-when">([^<]*)/)[1];
+    assert.ok(Date.parse(`${row.split(" to ")[0].replace(/,.*/, "")} ${row.startsWith("Jan") ? 2027 : 2026}`) > Date.parse(d), `${row} on ${next}`);
+  }
+  assert.match(page("2026-12-25"), /Dec 26 to Jan 2, select dates/);
+  assert.match(when("2026-12-29"), /^ Dec 31, plus Jan 1–2, 2027\. All at 5 p\.m\.$/);
+  assert.match(when("2027-01-02"), /^ Sat Jan 2, 2027 at 5 p\.m\.$/);
+  assert.match(card("2027-01-02"), /≈ \$200 to \$360/);
+  assert.ok(!page("2027-01-03").includes('id="holiday-magic-show"'));
 });
 
 test("DC Enchant free kid tickets (read Nov 18): news line and card line drop after Dec 9", () => {
