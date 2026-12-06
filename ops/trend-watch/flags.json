@@ -1,6 +1,46 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-c15c62e972",
+      "city": "New York City",
+      "title": "The fourth-generation family behind Japan's Michelin-listed Fukiya Ryokan is opening a Greenwich Village bathhouse that bans talking in the sauna and baths, wi…",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/silent-japanese-bathhouse-greenwich-village-furoya/",
+          "published": "2026-12-06T14:40Z"
+        }
+      ],
+      "first_seen": "2026-12-06T15:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:family",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "opening",
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:instagram"
+        ],
+        "actionable": [
+          "place:greenwich village",
+          "price:$6"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "holiday",
+        "opening",
+        "instagram"
+      ],
+      "score": 12,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
