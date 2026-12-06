@@ -38,21 +38,21 @@
       "text": "Group ski and snowboard lessons are for ages 6 and up only.",
       "quote": "AGES 6 & UP ONLY",
       "url": "https://skiwhitepass.com/lessons-and-rentals/group-private-instruction",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Private lessons are available for ages 3 and up.",
       "quote": "Private lessons are scheduled at 9 am, 10 am, 11 am, Noon, 1 pm and 2 pm. Available for ages 3 and up.",
       "url": "https://skiwhitepass.com/lessons-and-rentals/group-private-instruction",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "A special 2-hour ski experience for ages 4 and 5 includes rental equipment.",
       "quote": "Special 2-hour ski experience for our guests ages 4 & 5 / Rental Equipment Included.",
       "url": "https://skiwhitepass.com/lessons-and-rentals/group-private-instruction",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_price",
@@ -61,21 +61,14 @@
       "price_basis": "per lesson, one person, 1-hour private lesson, lift ticket not included",
       "quote": "One Person 1- Hour $156",
       "url": "https://skiwhitepass.com/lessons-and-rentals/group-private-instruction",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "Unrestricted season pass holders get free skiing at partner resorts through the Powder Alliance.",
       "quote": "free skiing at partner resorts through the Powder Alliance",
       "url": "https://skiwhitepass.com/the-mountain/season-passes",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "beginner_area",
-      "text": "A new beginner-focused lodge is under construction in Lot C.",
-      "quote": "Learn about our new beginner focused lodge now under construction in Lot C!",
-      "url": "https://skiwhitepass.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "blocked": [],

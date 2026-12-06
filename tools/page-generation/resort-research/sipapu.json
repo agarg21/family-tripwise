@@ -37,14 +37,14 @@
       "text": "Kids 12 and under ski free at all Power Pass resorts, with proof of age at the ticket window.",
       "quote": "Kids 12 and under ski free at all Power Pass resorts. When you purchase your ticket for the kids, you’ll need to provide proof of age at the ticket window.",
       "url": "https://www.sipapu.ski/lift-tickets/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "kids_ski_free",
       "text": "Register your child aged 12 and younger for the free Power Kids pass and show proof of age.",
       "quote": "Just register your child aged 12 & younger for their FREE Power Kids pass, provide proof of age, and you’re good to go.",
       "url": "https://www.sipapu.ski/lift-tickets/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
@@ -53,14 +53,14 @@
       "price_basis": "\"start at\" price for a lift ticket on the cheapest dates; prices vary by demand; age not stated",
       "quote": "Lift tickets start at just $19 and go up from there. The earlier you buy, the more you save.",
       "url": "https://www.sipapu.ski/lift-tickets/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
       "text": "Stay 2 nights in the hotel and get 2 free lift tickets, used on check-in day or the day after.",
       "quote": "Stay 2 nights in the hotel this winter and get 2 FREE lift tickets with your stay! Tickets must be used on your check-in day, or the day following.",
       "url": "https://www.sipapu.ski/specials/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
@@ -69,7 +69,7 @@
       "price_basis": "resort credit with a lift ticket on select dates (green on the ticket calendar); buy by 11:59 PM the day before",
       "quote": "On select dates this winter, buy a lift ticket and get $10 in resort credit to spend",
       "url": "https://www.sipapu.ski/specials/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
@@ -78,42 +78,42 @@
       "price_basis": "reservation fee for the free first-time beginner lesson, needed with a lift ticket purchase",
       "quote": "Learn the basics of skiing or snowboarding in this FREE 2-hour first-time beginner lesson with the purchase of a lift ticket. To book, select your lift ticket to purchase, then add the FREE never ever lesson. $10 reservation fee required to secure a spot.",
       "url": "https://www.sipapu.ski/never-ever-lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "The free first-time beginner lesson is for ages 13 and up only.",
       "quote": "Ages 13+ only.",
       "url": "https://www.sipapu.ski/never-ever-lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Group lessons are listed for ages 6 and up.",
       "quote": "Ages 6+. Ticket & rentals must be purchased",
       "url": "https://www.sipapu.ski/lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Private lessons are for ages 3 and up, and parents must be reachable by cell phone.",
       "quote": "Ages 3+. Parents must be available by cell phone.",
       "url": "https://www.sipapu.ski/lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "beginner_area",
       "text": "Beginner group lessons use a beginner area with a Magic Carpet and a Beginner lift.",
       "quote": "Beginner skiers and snowboarders will experience hands-on instruction during our group lessons in our beginner terrain area, which includes a Magic Carpet and Beginner lift.",
       "url": "https://www.sipapu.ski/lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "drive_estimate",
       "text": "Sipapu is 20 scenic miles southeast of Taos on Highway 518.",
       "quote": "Conveniently located on Highway 518, Sipapu is just 20 scenic miles southeast of Taos in northwestern New Mexico.",
       "url": "https://www.sipapu.ski/directions-to-sipapu/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "publish": true,

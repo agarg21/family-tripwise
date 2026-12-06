@@ -33,23 +33,23 @@
     {
       "field": "child_ticket_ages",
       "text": "Online day tickets: Adult & Teen covers ages 13-74; Junior covers ages 6-12.",
-      "quote": "Junior (6-12) \u2013 Online",
+      "quote": "Junior (6-12) – Online",
       "url": "https://www.powderhorn.com/tickets27/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "The Children's Learning Center is for ages 3-7: private lessons for all ages, required for ages 3-4, group lessons only for ages 5-7.",
-      "quote": "The Children\u2019s Learning Center (CLC) is for children ages 3-7. Private lessons are available for all ages and required for ages 3-4, group lessons are only available for ages 5-7.",
+      "quote": "The Children’s Learning Center (CLC) is for children ages 3-7. Private lessons are available for all ages and required for ages 3-4, group lessons are only available for ages 5-7.",
       "url": "https://www.powderhorn.com/daily-lessons-bundles-ages-8/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_price",
       "text": "Two-hour group lessons for ages 8 and up are $149 per student.",
       "quote": "$149",
       "url": "https://www.powderhorn.com/daily-lessons-bundles-ages-8/",
-      "observed_on": "2026-11-29",
+      "observed_on": "2026-12-05",
       "value": "$149",
       "price_basis": "Per student, 2-hour group lesson, ages 8+; lesson only (add-ons for tickets and rentals are extra)"
     },
@@ -58,7 +58,7 @@
       "text": "One-hour private lessons are $199.",
       "quote": "$199",
       "url": "https://www.powderhorn.com/daily-lessons-bundles-ages-8/",
-      "observed_on": "2026-11-29",
+      "observed_on": "2026-12-05",
       "value": "$199",
       "price_basis": "Per student, 1-hour private lesson; lesson only"
     },
@@ -67,39 +67,30 @@
       "text": "Free learn-to-ski: first-timers can try up to three days of one discipline with free rentals, tickets and group lessons, for a limited time each season.",
       "quote": "for a limited time each season, guests who have never skied and never snowboarded can try up to three days of a single discipline with free rentals, tickets, and group lessons.",
       "url": "https://www.powderhorn.com/daily-lessons-bundles-ages-8/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
       "text": "Mission Affordable: $49 two-hour lesson, $25 ticket add-on and $25 rental package for $99 total.",
       "quote": "Lessons are $49 for two hours, with a $25 dollar ticket add on, and a $25 full rental package for a total of only $99.",
       "url": "https://www.powderhorn.com/daily-lessons-bundles-ages-8/",
-      "observed_on": "2026-11-29",
+      "observed_on": "2026-12-05",
       "value": "$99",
       "price_basis": "Per person, 2-hour group lesson plus ticket add-on and full rental package, for those not qualifying for the free learn-to-ski"
-    },
-    {
-      "field": "deal",
-      "text": "Winter 4-Pack: four shareable all-mountain day tickets for $69.75 a day if bought before prices increase December 2.",
-      "quote": "Get four flexible All-Mountain Day Tickets that can be used by any person, any operating day this Winter. Reload four RFID cards from home or pick up new cards at the Ticket Office, and enjoy access to the mountain without blackouts or capacity restrictions for just $69.75 a day when you buy before prices increase December 2.",
-      "url": "https://www.powderhorn.com/tickets27/",
-      "observed_on": "2026-11-29",
-      "value": "$69.75",
-      "price_basis": "Per day, in a package of four shareable all-mountain day tickets, any person, buy before prices increase December 2"
     },
     {
       "field": "season_pass",
       "text": "Powderhorn season passes list Junior as ages 6-12.",
       "quote": "JUNIOR (6-12)",
       "url": "https://www.powderhorn.com/season-passes/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "parking",
       "text": "A free shuttle runs from the lower lots on high-volume days.",
-      "quote": "On high-volume days when lower parking lots are being filled, we will be running a shuttle \u2013 available to our guests at no cost.",
+      "quote": "On high-volume days when lower parking lots are being filled, we will be running a shuttle – available to our guests at no cost.",
       "url": "https://www.powderhorn.com/parking/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "publish": true,

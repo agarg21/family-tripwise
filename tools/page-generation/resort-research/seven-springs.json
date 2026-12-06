@@ -37,42 +37,42 @@
    "text": "Seven Springs lists a child ticket age group of ages 5 to 12.",
    "quote": "Child (Ages 5 - 12)",
    "url": "https://www.7springs.com/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "child_ticket_ages",
    "text": "Seven Springs lists children ages 0 to 12 as one group.",
    "quote": "Children (Ages 0-12)",
    "url": "https://www.7springs.com/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "lesson_ages",
    "text": "Tiny Trailblazers lessons are for ages 3 to 6.",
    "quote": "Tiny Trailblazers (ages 3-6):",
    "url": "https://www.7springs.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "lesson_ages",
    "text": "Mountain Explorers lessons are for ages 7 to 15.",
    "quote": "Mountain Explorers (ages 7-15):",
    "url": "https://www.7springs.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "season_pass",
    "text": "Epic Pass holders get 20% off food, lodging and group lessons at Seven Springs.",
    "quote": "As an Epic Pass holder, you get benefits like 20% off food, lodging, group lessons and more. See our",
    "url": "https://www.7springs.com/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "tubing",
    "text": "Seven Springs calls its snow tubing park the largest in the region.",
    "quote": "Grab a tube and slide at the largest snow tubing park in the region.",
    "url": "https://www.7springs.com/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "parking",
@@ -81,28 +81,28 @@
    "price_basis": "preferred paid parking at the Blitzen Lot, per day; unit beyond per day not stated",
    "quote": "$30 per day",
    "url": "https://www.7springs.com/explore-the-resort/about-the-resort/getting-here.aspx",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "shuttle",
    "text": "Free shuttles run from the day lots to the base area, main lodge and snow tubing park.",
    "quote": "Free shuttle service is available from these lots to the base area, main lodge, snow tubing park and more.",
    "url": "https://www.7springs.com/explore-the-resort/about-the-resort/getting-here.aspx",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "drive_estimate",
    "text": "Seven Springs says it is about an hour southeast of Pittsburgh by car.",
    "quote": "Seven Springs is located approximately one hour’s drive southeast of Pittsburgh",
    "url": "https://www.7springs.com/explore-the-resort/about-the-resort/getting-here.aspx",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "deal",
    "text": "An Epic Pass sale on the home page ends December 7.",
    "quote": "Unlock the maximum savings with an Epic Pass. Hurry, sale ends December 7.",
    "url": "https://www.7springs.com/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   }
  ],
  "publish": true,

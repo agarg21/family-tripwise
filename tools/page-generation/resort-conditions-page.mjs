@@ -532,7 +532,8 @@ function kidTileBase(r, hand, rec, today) {
   if (!rec) return { big: "Price not listed", sub: `Kid prices: see ${poss(r.name)} ticket page.`, href: hand?.sources?.tickets?.url ?? r.status_page };
   const facts = shownFacts(rec, today);
   const tp = ticketPrices(facts);
-  const from = (f) => (/\bfrom\b|starting/i.test(`${f.price_basis} ${f.text}`) ? "from " : "");
+  // A weekday-only "from" price says so (persona P2 12-06, Bear Creek: weekends cost more).
+  const from = (f) => (/\bfrom\b|starting/i.test(`${f.price_basis} ${f.text}`) ? (/\bweekdays?\b/i.test(f.text) ? "weekdays from " : "from ") : "");
   const amt = (f) => String(f.value ?? f.text).match(/\$\d[\d,]*/)?.[0];
   if (tp.c && amt(tp.c)) {
     const ages = agesIn(`${tp.c.text} ${tp.c.price_basis}`) || agesIn(tp.c.quote);

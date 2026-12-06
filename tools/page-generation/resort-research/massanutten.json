@@ -30,74 +30,53 @@
   },
   "facts": [
     {
-      "field": "kids_ski_free",
-      "text": "Kids 6 and under ski free all season.",
-      "quote": "Kids 6 and under ski free all season.",
-      "url": "https://www.massresort.com/",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "deal",
-      "text": "Book a winter stay by December 1 and kids ski free with an adult lift ticket purchase.",
-      "quote": "Book your winter stay by December 1 and kids ski free with the purchase of an adult lift ticket.",
-      "url": "https://www.massresort.com/lodging/specials-packages/",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "deal",
-      "text": "Free lift tickets for kids 12 and under are part of the lodging package.",
-      "quote": "Free Lift Tickets for Kids 12 & Under",
-      "url": "https://www.massresort.com/lodging/specials-packages/",
-      "observed_on": "2026-11-29"
-    },
-    {
       "field": "lesson_ages",
       "text": "Theo's Cub Club is for kids ages 7 to 12.",
       "quote": "Theo’s Cub Club gives kids ages 7 to 12 a fun, supportive place to learn on the mountain.",
       "url": "https://www.massresort.com/snow-sports/ski-lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Children ages 3-6 must have their own instructor and cannot be combined with older participants.",
       "quote": "Children ages 3-6 must have their own instructor and cannot be combined with older participants.",
       "url": "https://www.massresort.com/snow-sports/ski-lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "beginner_area",
       "text": "Massanutten has a dedicated learning area with carpet lifts and beginner-friendly runs.",
       "quote": "Massanutten has a dedicated learning area with carpet lifts, PSIA-certified instructors, and a range of beginner-friendly runs.",
       "url": "https://www.massresort.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "drive_estimate",
       "text": "Massanutten says it is about 2 hours from Washington, DC and 2.5 hours from Baltimore.",
       "quote": "Massanutten Resort is about 2 hours from Washington, DC, 1.5 hours from Richmond, 2.5 hours from Baltimore, and 4.5 hours from Charlotte.",
       "url": "https://www.massresort.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "tubing",
       "text": "Snow tubing has 14 lanes on a 900-foot hill with a conveyor lift back up.",
       "quote": "Fly down 14 lanes on a 900-foot tubing hill, then ride the conveyor lift back up for another round.",
       "url": "https://www.massresort.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "indoor_backup",
       "text": "The Indoor Waterpark is heated to 84 degrees year-round.",
       "quote": "Escape the winter chill at our Indoor Waterpark, heated to 84 degrees year-round.",
       "url": "https://www.massresort.com/lodging/specials-packages/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "Massanutten is partnered with Indy Pass.",
       "quote": "Through our partnerships with Indy Pass and Loam Pass, there are even more reasons to visit Massanutten.",
       "url": "https://www.massresort.com/plan-your-visit/tickets-passes/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "blocked": [],

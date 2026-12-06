@@ -44,7 +44,7 @@
       "price_basis": "Per day lift ticket, from price, only when bundled with lodging; rooms from $121 per night for stays Nov 20 to Dec 26.",
       "quote": "Book early with rooms starting at just $121 a night when you stay from November 20 through December 26. Plus, lift tickets start at just $99/day when bundled with lodging.",
       "url": "https://www.sugarbush.com/plan-your-trip/lift-tickets",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
@@ -53,49 +53,49 @@
       "price_basis": "One TBD lift ticket, any day plus a bonus spring day; ticket type as on the TBD page.",
       "quote": "$99. Any day. Plus a bonus spring day.",
       "url": "https://www.sugarbush.com/plan-your-trip/deals-and-packages/third-best-deal-ticket",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "An Ikon Pass gives access to Lincoln Peak and Mt. Ellen at Sugarbush plus 70+ locations worldwide.",
       "quote": "A Sugarbush Season Pass gives you access to Lincoln Peak and/or Mt. Ellen depending on the type of Sugarbush Pass you purchase. An Ikon Pass gives you access to both Lincoln Peak and Mt. Ellen at Sugarbush as well as 70+ locations worldwide, including nearby Stratton and Mont Tremblant.",
       "url": "https://www.sugarbush.com/plan-your-trip/season-passes?utm_source=Home+Page&amp;utm_medium=Home+Page+Alert&amp;utm_campaign=Season+Passes&amp;utm_id=Season+Passes",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Schoolhouse kids lessons are for ages 3 to 12, grouped by age and ability.",
       "quote": "Schoolhouse lessons are designed for kids ages 3 to 12, with programs grouped by age and ability. Whether your child is brand new to the sport or ready to explore more terrain, we have a fun and supportive program for them.",
       "url": "https://www.sugarbush.com/plan-your-trip/ski-and-ride/lessons/schoolhouse-lessons",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Mt. Ellen kids lessons are for ages 6-12, on weekends and select peak dates.",
       "quote": "Mt. Ellen offers Kids Lessons",
       "url": "https://www.sugarbush.com/plan-your-trip/ski-and-ride/lessons/schoolhouse-lessons",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "childcare",
       "text": "Sugarbush Day School cares for children from 6 weeks of age, open Monday through Friday with limited availability.",
       "quote": "The Sugarbush Day School is open Monday through Friday with limited availability. For weekday reservations, please call us at 802-583-6717, and our team will be happy to assist you!",
       "url": "https://www.sugarbush.com/plan-your-trip/lessons-and-camps/day-care-or-school",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "childcare",
       "text": "Day School programs run Nursery (6 weeks to 18 months), Toddler (18 months to 2.5 years) and Pre-K (2.5+).",
       "quote": "We offer age-appropriate programs for children from 6 weeks to 3+ years of age:",
       "url": "https://www.sugarbush.com/plan-your-trip/lessons-and-camps/day-care-or-school",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "shuttle",
       "text": "The free Mad Bus runs between the two mountains and parts of the Mad River Valley.",
       "quote": "The Mad Bus provides free transportation between our two mountains and throughout some of the Mad River Valley.",
       "url": "https://www.sugarbush.com/guest-services/directions",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "publish": true,

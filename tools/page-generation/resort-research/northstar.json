@@ -37,49 +37,49 @@
       "text": "Lift tickets list Child as ages 5-12; Teen is ages 13-18 and Adult is ages 19-64.",
       "quote": "Child (Ages 5 - 12)",
       "url": "https://www.northstarcalifornia.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Child group lessons are for ages 3-14.",
       "quote": "Ages 3-14",
       "url": "https://www.northstarcalifornia.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "First-timer and beginner skills child lessons focus on ages 7 and up.",
       "quote": "Focused on first-timer and beginner skills for ages 7+.",
       "url": "https://www.northstarcalifornia.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "Epic Pass sale ends December 7, and Epic Pass holders get 20% off lessons and more.",
       "quote": "Unlock the maximum savings with an Epic Pass. Hurry, sale ends December 7.",
       "url": "https://www.northstarcalifornia.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
       "text": "Save up to 35% on lodging during the Cyber Sale, which ends December 7.",
       "quote": "Save up to 35% on lodging during the Cyber Sale. Unlock the maximum savings with an Epic Pass. Hurry, sale ends December 7. Click for more offer details.",
       "url": "https://www.northstarcalifornia.com/plan-your-trip/stay/northstar-special-offers.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "nearest_airport",
       "text": "Reno-Tahoe International Airport (RNO) is about 45 minutes away, with shuttles or car rentals.",
       "quote": "Fly into Reno-Tahoe International Airport (RNO), about 45 minutes away. Shuttles or car rentals are available.",
       "url": "https://www.northstarcalifornia.com/travel-guide/lake-tahoe-family-ski-resorts.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "drive_estimate",
       "text": "Northstar is a 3.5 to 4 hour drive from San Francisco and 2.5 to 3 hours from Sacramento.",
       "quote": "Northstar is a 3.5–4-hour drive from San Francisco, and 2.5–3 hours from Sacramento.",
       "url": "https://www.northstarcalifornia.com/travel-guide/lake-tahoe-family-ski-resorts.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "parking",
@@ -88,21 +88,21 @@
       "price_basis": "Per vehicle reservation at the Village View lots on weekends and peak periods, for vehicles with 3 or fewer occupants.",
       "quote": "Reservations will be free for vehicles with 4+ occupants and $20 for vehicles with 3 or fewer occupants.",
       "url": "https://www.northstarcalifornia.com/explore-the-resort/about-the-resort/getting-here.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "parking",
       "text": "Castle Peak Lots are free every day, with no reservations needed.",
       "quote": "The Castle Peak Lots are our largest parking lots and are free every day of the week, with no reservations required.",
       "url": "https://www.northstarcalifornia.com/explore-the-resort/about-the-resort/getting-here.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "tubing",
       "text": "Families can enjoy snow tubing and ice skating beyond skiing.",
       "quote": "Ice skating and tubing",
       "url": "https://www.northstarcalifornia.com/travel-guide/lake-tahoe-family-ski-resorts.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "publish": true,

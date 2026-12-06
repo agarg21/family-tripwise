@@ -29,21 +29,21 @@
       "text": "Kids 6 and under and seniors 70 and over get free daily lift tickets.",
       "quote": "Kids 6 & under and Seniors 70 & over receive FREE daily lift tickets!",
       "url": "https://www.mtashland.com/lift-tickets/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Group lessons for children ages 4 to 6 are called Snow Scooters.",
       "quote": "Group Lessons for Children aged 4 to 6",
       "url": "https://www.mtashland.com/lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Group lessons for children ages 7 to 12 are called Ridge Runners.",
       "quote": "Group Lessons for Children aged 7 to 12",
       "url": "https://www.mtashland.com/lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_price",
@@ -52,7 +52,7 @@
       "price_basis": "per child, Snow Scooters group lesson (ages 4-6), as listed; lessons page says first-time and beginner packages include lift ticket and rental",
       "quote": "Snow Scooters – $64",
       "url": "https://www.mtashland.com/lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_price",
@@ -61,7 +61,7 @@
       "price_basis": "per child, Ridge Runners group lesson (ages 7-12), as listed on the lessons page",
       "quote": "Ridge Runners – $64",
       "url": "https://www.mtashland.com/lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_price",
@@ -70,14 +70,14 @@
       "price_basis": "per person, two-hour group lesson ages 13+; lift ticket and rentals not included; shortened to 1 hour with 2 or fewer students",
       "quote": "Two Hour* Group Lesson – $53",
       "url": "https://www.mtashland.com/lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "beginner_area",
       "text": "The Learning Center sits next to the lodge on beginner-friendly terrain.",
       "quote": "Our Learning Center is located next to the ski lodge on terrain perfectly suited to learning winter sports.",
       "url": "https://www.mtashland.com/lessons-rentals/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "parking",
@@ -86,21 +86,21 @@
       "price_basis": "day-use parking permit for the Mt. Ashland lot; page doesn't say per vehicle",
       "quote": "Permit is required to park in the Mt. Ashland parking lot. We sell day-use permits for $6 and annual permits for $30.",
       "url": "https://www.mtashland.com/getting-here/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "nearest_airport",
       "text": "Medford International Airport has daily flights from Portland, Seattle, San Francisco and more.",
       "quote": "The Medford International Airport features daily flights from Portland, Seattle, San Francisco, and more.",
       "url": "https://www.mtashland.com/getting-here/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "drive_estimate",
       "text": "From I-5 Exit 6, the paved access road to the ski area is 8.5 miles.",
       "quote": "Traveling North or South on I-5, take Exit 6 and follow the signs 8.5 miles via the paved access road.",
       "url": "https://www.mtashland.com/getting-here/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "blocked": [],

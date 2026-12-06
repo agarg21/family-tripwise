@@ -37,7 +37,7 @@
       "text": "Children ages 6 and under always ski free at Diamond Peak.",
       "quote": "Children ages 6 and under always ski free at Diamond Peak.",
       "url": "https://www.diamondpeak.com/tickets-passes-rentals/special-offers/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
@@ -46,51 +46,51 @@
       "price_basis": "lift ticket on select dates in the 2026-27 season, online booking only; age and exact dates not stated in the quote",
       "quote": "we will offer discounted $60 lift tickets on select dates this season. Offer only available to book online.",
       "url": "https://www.diamondpeak.com/tickets-passes-rentals/special-offers/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
-      "text": "Discounted $60 first-timer learn-to-ski or ride packages on select dates, booked online only.",
+      "text": "$60 lift tickets on select dates this season for the 60th anniversary, booked online only.",
       "value": "$60",
-      "price_basis": "first-timer learn to ski/ride package on select dates in the 2026-27 season, online booking only; exact dates not stated in the quote",
-      "quote": "we will offer discounted $60 First-Timer Learn to Ski/Ride packages on select dates this season. Offer only available to book online.",
+      "price_basis": "Per person, 1-day lift ticket, select dates only, online only",
+      "quote": "we will offer discounted $60 lift tickets on select dates this season. Offer only available to book online.",
       "url": "https://www.diamondpeak.com/tickets-passes-rentals/special-offers/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
       "text": "A parent interchangeable ticket lets parents take turns skiing while the other watches the little ones in the lodge.",
       "quote": "A transferable lift ticket that allows parents to take turns skiing while the other watches the little ones in the Base Lodge.",
       "url": "https://www.diamondpeak.com/tickets-passes-rentals/special-offers/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "The Child Ski & Ride Center runs lessons for ages 3 to 6.",
       "quote": "Child Ski & Ride Center | Ages 3–6",
       "url": "https://www.diamondpeak.com/lessons/child-ski-center/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Two-hour group ski lessons are for ages 4 to 6.",
-      "quote": "2 Hour Group Ski Lessons (ages 4-6)",
+      "quote": "Group Ski Lessons (ages 4-6)",
       "url": "https://www.diamondpeak.com/lessons/child-ski-center/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Private ski or snowboard lessons by the hour are offered for children ages 3 to 6.",
       "quote": "Private ski or snowboard lessons are offered by the hour for children ages 3-6.",
       "url": "https://www.diamondpeak.com/lessons/child-ski-center/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "beginner_area",
       "text": "Pete's Powerline surface lift is used only for Child Ski & Ride Center lessons.",
       "quote": "Pete's Powerline surface lift is a dedicated lift for Child Ski & Ride Center lessons only.",
       "url": "https://www.diamondpeak.com/the-mountain/mountain-report/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "parking",
@@ -99,28 +99,28 @@
       "price_basis": "per vehicle reservation on select weekends and holidays for preferred slope-side parking; standard parking is free",
       "quote": "Preferred parking reservations will cost $30 (weekends) or $40 (holidays) and will guarantee that we hold a spot for your standard-sized vehicle in our paid parking lot until 12pm.",
       "url": "https://www.diamondpeak.com/visit/getting-here-parking/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "shuttle",
       "text": "Diamond Peak runs a free ski shuttle this winter.",
       "quote": "Ride the Free Diamond Peak Ski Shuttle this winter!",
       "url": "https://www.diamondpeak.com/visit/getting-here-parking/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "nearest_airport",
       "text": "Diamond Peak is about 30 miles from the Reno-Tahoe airport.",
       "quote": "only 30 miles from the Reno-Tahoe airport",
       "url": "https://www.diamondpeak.com/visit/getting-here-parking/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "Diamond Peak season passes are unrestricted with no blackout dates and include bonus tickets to partner resorts.",
       "quote": "Our passes are unrestricted and have no blackout dates! Perks include bonus tickets to partner resorts, discounts, and more.",
       "url": "https://www.diamondpeak.com/tickets-passes-rentals/season-passes/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "publish": true,

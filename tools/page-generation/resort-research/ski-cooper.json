@@ -31,7 +31,7 @@
       "text": "Ski lessons are for ages 3 and up, and snowboard lessons for ages 6 and up.",
       "quote": "Ages 3 & Up for Ski Lessons | Ages 6 & Up for Snowboard Lessons",
       "url": "https://www.skicooper.com/ski-snowboard-lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_price",
@@ -40,7 +40,7 @@
       "price_basis": "per child, 1-hour kids ski lesson, ages 3-5; $69 each for two or more",
       "quote": "$99 for 1 child ($69 each for 2 or more)",
       "url": "https://www.skicooper.com/ski-snowboard-lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_price",
@@ -49,21 +49,21 @@
       "price_basis": "per person, First-Timer Group Lesson, ages 6 and up",
       "quote": "$119 per person",
       "url": "https://www.skicooper.com/ski-snowboard-lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "beginner_area",
       "text": "Cooper has acres of learning terrain served by Colorado's longest Magic Carpet conveyor lift.",
       "quote": "Cooper has acres of learning terrain, served by Colorado’s longest Magic Carpet conveyor lift",
       "url": "https://www.skicooper.com/learn-to-ski/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "A Cooper season pass gets 3 free days at each partner resort.",
       "quote": "Ski 3 free days at each partner resort",
       "url": "https://www.skicooper.com/buy-passes/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "blocked": [],

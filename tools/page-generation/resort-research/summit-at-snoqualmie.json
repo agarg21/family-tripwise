@@ -24,38 +24,6 @@
   },
   "facts": [
     {
-      "field": "deal",
-      "text": "Black Friday sale day tickets start at $58 and are valid open to close.",
-      "value": "$58",
-      "price_basis": "'from' sale price for day tickets valid open-close; guest age and dates not stated",
-      "quote": "Day Tickets from $58",
-      "url": "https://www.summitatsnoqualmie.com/deals/cyber-deals",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "deal",
-      "text": "Flex ticket packs of 2, 3 or 4 days go as low as $61 per day.",
-      "value": "$61",
-      "price_basis": "per day, Flex Ticket Pack of 2-4 days; 'as low as' price, ticket type and age not stated",
-      "quote": "Get more flexibility and hit the mountain for as low as $61 per day with a ticket pack.",
-      "url": "https://www.summitatsnoqualmie.com/tickets/flex-ticket-packs",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "deal",
-      "text": "The fall sale on ticket packs ends December 2.",
-      "quote": "Fall sale ends December 2nd. Shop now to lock in the best deal on ticket packs.",
-      "url": "https://www.summitatsnoqualmie.com/tickets/flex-ticket-packs",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "deal",
-      "text": "The Black Friday sale takes 20% off private alpine and Nordic lessons.",
-      "quote": "Save 20% on private alpine and Nordic lessons and make this winter one to remember.",
-      "url": "https://www.summitatsnoqualmie.com/deals/cyber-deals",
-      "observed_on": "2026-11-29"
-    },
-    {
       "field": "child_ticket_ages",
       "text": "Summit's ticket pack picker lists a Child category for ages 0-6.",
       "quote": "Child (0-6)",
@@ -67,21 +35,28 @@
       "text": "Beginner tickets cover carpet lifts or beginner chairlifts at a lower price.",
       "quote": "For newer skiers and riders, these tickets provide access to beginner terrain with your choice of carpet lifts or beginner chairlifts—perfect for building confidence and practicing your skills at a lower price.",
       "url": "https://www.summitatsnoqualmie.com/tickets",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "Summit season passes include 3 free days at Boyne sister resorts and 50% off after.",
       "quote": "3 free days at Boyne Sister Resorts and 50% off thereafter",
       "url": "https://www.summitatsnoqualmie.com/season-passes",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "tubing",
       "text": "Season pass includes access to 50% off tubing tickets at The Summit Tubing Center.",
       "quote": "Includes access to 50% off tubing tickets at The Summit Tubing Center",
       "url": "https://www.summitatsnoqualmie.com/season-passes",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
+    },
+    {
+      "field": "tubing",
+      "text": "At the tubing park, children 44 inches or shorter must ride with an adult.",
+      "quote": "Children 44\" or shorter must ride with an adult and be under adult supervision at all times.",
+      "url": "https://www.summitatsnoqualmie.com/activities/snow-tubing",
+      "observed_on": "2026-12-05"
     }
   ],
   "blocked": [],

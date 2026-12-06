@@ -24,51 +24,51 @@
     {
       "field": "lesson_ages",
       "text": "Ski lessons for ages 4-6 run twice daily in small groups led by children's ski specialists.",
-      "quote": "Ski lessons for children ages 4-6 are offered twice daily and led by experienced children\u2019s ski specialists who focus on making skiing fun and engaging!",
+      "quote": "Ski lessons for children ages 4-6 are offered twice daily and led by experienced children’s ski specialists who focus on making skiing fun and engaging!",
       "url": "https://bridgerbowl.com/lessons",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "A young skier program is offered for preschool to kindergarten age children.",
       "quote": "Young skiers from preschool to kindergarten age will enjoy the outdoors and learn to ski through play and adventure!",
       "url": "https://bridgerbowl.com/lessons",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "The first-time intro to skiing and riding lesson is for ages 7 and up, one purchase per person.",
       "quote": "Intro to skiing and riding lesson for first time skiers and riders only. One time purchase per participant.",
       "url": "https://bridgerbowl.com/lessons",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "shuttle",
       "text": "Bridger runs a free winter bus service to and from the mountain.",
       "quote": "contracting with local bus companies to offer a FREE bus service to and from the mountain during the winter operational season",
       "url": "https://bridgerbowl.com/mountain/getting-here",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "drive_estimate",
       "text": "Bridger Bowl is about 16 miles and roughly 30 minutes from downtown Bozeman, depending on road conditions.",
       "quote": "Bridger Bowl is located just north of Bozeman in the Bridger Mountain Range, about 16 miles from downtown and roughly 30 minutes from town depending on road conditions.",
       "url": "https://bridgerbowl.com/mountain/getting-here",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "parking",
       "text": "Parking is free, first come first serve, with lot shuttles on weekends and holidays.",
       "quote": "Bridger Bowl offers free parking to guests on a first come first serve basis. Parking lot shuttles will run on weekends and holidays during the winter operating season.",
       "url": "https://bridgerbowl.com/mountain/getting-here",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "Season passes use the resort's own Bridger Bowl Card; the resort lists Full, Value and Midweek passes.",
       "quote": "Midweek Season Pass",
       "url": "https://bridgerbowl.com/tickets-passes/season-passes",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "publish": true,

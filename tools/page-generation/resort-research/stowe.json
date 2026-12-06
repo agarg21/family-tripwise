@@ -43,56 +43,56 @@
       "text": "Stowe's ticket age picker lists Child as ages 5 to 12.",
       "quote": "Child (Ages 5 - 12)",
       "url": "https://www.stowe.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "child_ticket_ages",
       "text": "Stowe's ticket age picker lists Adult as ages 13 to 64.",
       "quote": "Adult (Ages 13 - 64)",
       "url": "https://www.stowe.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "Epic Pass is accepted at Stowe, and the Epic Day Pass saves up to 50% versus lift tickets.",
       "quote": "Save up to 50% vs. Lift Tickets with Epic Day Pass, or get unlimited access with an Epic Pass.",
       "url": "https://www.stowe.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "Epic Pass holders get 20% off food, lodging, group lessons and more with Epic Mountain Rewards.",
       "quote": "As an Epic Pass holder, you get benefits like 20% off food, lodging, group lessons and more.",
       "url": "https://www.stowe.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Child group lessons at Stowe are for ages 3 to 14.",
       "quote": "Ages 3-14",
       "url": "https://www.stowe.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Ages 3 to 6 are placed in smaller groups by ability level.",
       "quote": "Ages 3-6: Placed in smaller groups by ability level",
       "url": "https://www.stowe.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "All children must be potty trained to take part in ski and ride school lessons.",
       "quote": "Yes, all children are required to be potty trained to participate in Ski and Ride School lessons.",
       "url": "https://www.stowe.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "childcare",
       "text": "Cubs Childcare welcomes children ages 24 months through 5 years.",
       "quote": "We welcome children ages 24 months through 5 years.",
       "url": "https://www.stowe.com/explore-the-resort/during-your-stay/cubs-care-information.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "childcare",
@@ -101,28 +101,28 @@
       "price_basis": "Cubs Childcare Sunday half day (8:30-12:30), per child as listed; full-day rate not recorded",
       "quote": "We are now offering 1/2 days on Sunday mornings from 8:30-12:30 for $200.",
       "url": "https://www.stowe.com/explore-the-resort/during-your-stay/cubs-care-information.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "shuttle",
       "text": "A free Mountain Road Shuttle runs from Stowe Village and Mountain Road to the resort.",
       "quote": "Free service from Stowe Village and Mountain Road to the resort.",
       "url": "https://www.stowe.com/explore-the-resort/about-the-resort/getting-here",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "parking",
       "text": "Main base lots are paid Friday to Sunday and holidays from December 12 to April 4; carpools of 4 or more park free.",
       "quote": "Primary lots in the Mansfield Base and Gondola areas are pay to park during peak times: Friday through Sunday and Holiday periods from December 12 to April 4th. Carpooling is free with 4 or more in your vehicle with validation from our parking team to reduce traffic on the access road.",
       "url": "https://www.stowe.com/explore-the-resort/about-the-resort/getting-here",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "nearest_airport",
       "text": "From Burlington International Airport it is a 40-minute, mostly interstate drive to Stowe.",
       "quote": "From Burlington International Airport, it's just a 40-minute, mostly interstate drive to Stowe.",
       "url": "https://www.stowe.com/explore-the-resort/about-the-resort/getting-here",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "publish": true,

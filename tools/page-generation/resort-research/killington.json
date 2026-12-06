@@ -50,56 +50,56 @@
       "text": "Children ages 6 and under (and Super Seniors 80+) get a complimentary lift ticket, validated at Guest Services.",
       "quote": "Children ages 6 and under and Super Seniors ages 80+ receive a complimentary lift ticket, which must be validated at any Guest Services location with the ticket holder present.",
       "url": "https://killington.com/lift-tickets",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "kids_ski_free",
       "text": "Kids ages 12 and under ski free when you buy a 5+ day adult date-specific lift ticket.",
       "quote": "Kids ages 12 & under ski free when you purchase a 5+ day adult date-specific lift ticket",
       "url": "https://killington.com/lift-tickets",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
       "text": "Kids 12 and under ski free with a 5+ day adult date-specific ticket; not valid on K-Ticket Vouchers.",
       "quote": "One more thing to know: kids 12 and under ski free with the purchase of a 5+ day adult date-specific ticket. That offer does not apply to K-Ticket Vouchers.",
       "url": "https://killington.com/k-tickets-and-k-days",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "Ikon Pass holders get 7 days at Killington and Pico; Ikon Base Pass holders get 5 days.",
       "quote": "Ikon Pass holders get 7 days at Killington and Pico. Ikon Base Pass holders get 5 days at Killington and Pico.",
       "url": "https://killington.com/lift-tickets",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "childcare",
       "text": "Killington childcare cannot accept children younger than 6 months.",
       "quote": "We are unable to accept children younger than 6 months.",
       "url": "https://killington.com/child-care",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "childcare",
       "text": "Killington childcare is in Ramshead Base Lodge, with indoor care and daily outdoor activities.",
       "quote": "The Killington childcare program, located in Ramshead Base Lodge, provides indoor care with age-appropriate toys and games and daily outdoor activities year-round (weather permitting).",
       "url": "https://killington.com/child-care",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Ministars is the youngest group program for ages 4-6; private lessons start at age 3.",
       "quote": "Our youngest program, Ministars, takes children ages 4 to 6 for a full day of learning and progression-zone time. Private lessons are available for ages 3 and up.",
       "url": "https://killington.com/about-ski-snowboard-lessons",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_price",
       "text": "Ministars (ages 4-6) lessons start at $267.",
       "quote": "Starting at $267",
       "url": "https://killington.com/about-ski-snowboard-lessons",
-      "observed_on": "2026-11-29",
+      "observed_on": "2026-12-05",
       "value": "$267",
       "price_basis": "Per child, Ministars full-day group program for ages 4-6, 'starting at' price"
     },
@@ -108,7 +108,7 @@
       "text": "One-hour private lessons for ages 3-4 start at $247.",
       "quote": "Starting at $247",
       "url": "https://killington.com/about-ski-snowboard-lessons",
-      "observed_on": "2026-11-29",
+      "observed_on": "2026-12-05",
       "value": "$247",
       "price_basis": "Per child, 1-hour private lesson for ages 3-4, 'starting at' price"
     },
@@ -117,7 +117,7 @@
       "text": "Youth group lessons for ages 7-15 start at $218.",
       "quote": "Starting at $218",
       "url": "https://killington.com/about-ski-snowboard-lessons",
-      "observed_on": "2026-11-29",
+      "observed_on": "2026-12-05",
       "value": "$218",
       "price_basis": "Per child, youth full-day group lesson for ages 7-15, 'starting at' price"
     },
@@ -126,14 +126,14 @@
       "text": "Parking is free at all five base lodge lots, with drop-off and pick-up at each.",
       "quote": "All five base lodge lots are free, with drop-off and pick-up at every one so you can unload passengers and gear before you park.",
       "url": "https://killington.com/transportation-parking-and-shuttles",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "shuttle",
       "text": "Resort shuttles loop between open base lodges and parking areas from 30 minutes before lifts open until 5:00 p.m.",
       "quote": "Resort shuttles loop between all open base lodges and parking areas starting 30 minutes before the lifts open until 5:00 p.m.",
       "url": "https://killington.com/transportation-parking-and-shuttles",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "publish": true,

@@ -30,21 +30,21 @@
    "text": "Spirit Mountain lists a youth ticket for ages 6 to 12.",
    "quote": "Youth 6-12",
    "url": "https://spiritmt.com/winter/tickets-rentals/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "lesson_ages",
    "text": "Wee Ski & Wee Board lessons are for ages 2 to 5.",
    "quote": "Wee Ski & Wee Board (Ages 2-5)",
    "url": "https://spiritmt.com/winter/lessons/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "lesson_ages",
    "text": "Spirit Kids group lessons are for ages 6 to 12, all abilities.",
    "quote": "Good for ages 6-12. All abilities welcome.",
    "url": "https://spiritmt.com/winter/lessons/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "lesson_price",
@@ -53,7 +53,7 @@
    "price_basis": "per child, Spirit Kids group lesson (ages 6-12), 2 hours; add-ons $20 each",
    "quote": "2 hour lesson = $75. Available from 10am-12pm or 1pm-3pm. Add-on rental for $20, add-on lift ticket for $20.",
    "url": "https://spiritmt.com/winter/lessons/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "lesson_price",
@@ -62,35 +62,35 @@
    "price_basis": "per child, Spirit Kids group lesson (ages 6-12), 4 hours with lunch; add-ons $20 each",
    "quote": "4 hour lesson = $140. Available from 10am-3pm with a 1 hour lunch from 12-1 (lunch is included). Add-on rental for $20, add-on lift ticket for $20.",
    "url": "https://spiritmt.com/winter/lessons/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "kids_ski_free",
    "text": "Every 4th grader can ski and snowboard free in Minnesota with the 4th Grade Passport.",
    "quote": "The 4th Grade Passport offers every 4th grade student the opportunity to ski and snowboard for free in Minnesota!",
    "url": "https://spiritmt.com/winter/season-passes/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "season_pass",
    "text": "Indy Pass holders get 2 free days at Spirit plus a third discounted day.",
    "quote": "Indy passholders receive 2 free days of skiing at Spirit plus a 3rd discounted day.",
    "url": "https://spiritmt.com/winter/season-passes/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "tubing",
    "text": "Snow tubing is for ages 3 and older, with a lift to carry tubers back up.",
    "quote": "Snow Tubing is the perfect family activity for those ages 3 and older.",
    "url": "https://spiritmt.com/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "beginner_area",
    "text": "Spirit Mountain has a Prospector Beginner Area.",
    "quote": "Prospector Beginner Area",
    "url": "https://spiritmt.com/current-conditions/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   }
  ],
  "publish": true,

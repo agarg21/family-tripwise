@@ -31,7 +31,7 @@
       "price_basis": "4-pack of transferable 1-day lift tickets, \"starting at\" price, valid any day in 2026-27; $40 off if bought before Dec 1, 2026",
       "quote": "Mission Affordable 4-Packs are back, starting at just $279! Get four fully transferable lift tickets valid any day during the 2026–27 ski season, and save $40 when you purchase before December 1, 2026.",
       "url": "https://www.wispresort.com/mountain-report-cams/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "kids_ski_free",
@@ -40,49 +40,49 @@
       "price_basis": "RFID card fee (one-time, reusable) for the free child ticket; one child per ticketed adult",
       "quote": "Children: 5 & Under Ski FREE when accompanied by a ticketed adult with a $5 RFID card. One child per ticketed adult.",
       "url": "https://www.wispresort.com/lift-tickets/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "child_ticket_ages",
       "text": "Wisp youth lift tickets are for ages 6 to 12.",
       "quote": "Youth: Ages 6-12",
       "url": "https://www.wispresort.com/lift-tickets/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "child_ticket_ages",
       "text": "Wisp adult lift tickets are for ages 13 to 74.",
       "quote": "Adult: Ages 13-74",
       "url": "https://www.wispresort.com/lift-tickets/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Private lessons start at age 5; group lessons are for guests 8 and older.",
       "quote": "Private Instruction caters to ages five & older, while Group Lessons are offered to guests eight & older.",
       "url": "https://www.wispresort.com/winterlessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Wisp Kids full-day programs are designed for ages 5 to 12.",
       "quote": "Designed for ages 5-12 years",
       "url": "https://www.wispresort.com/winterlessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
       "text": "Ace's Free Learn-to Ski + Snowboard Program gives first-timers ages 8 and up free lessons.",
       "quote": "This program is open to first-time skiers and snowboarders ages 8 and up.",
       "url": "https://www.wispresort.com/aces-free-learn-to-ski-snowboard-program/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
       "text": "Free learn-to program: three 1.5-hour group lessons with rental gear and a lift ticket.",
       "quote": "Program includes three 1 1/2 hour group lessons, rental equipment, and lift ticket.",
       "url": "https://www.wispresort.com/aces-free-learn-to-ski-snowboard-program/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
@@ -91,28 +91,28 @@
       "price_basis": "season pass for graduates of the free learn-to program, valid rest of 2026-27 season",
       "quote": "After Completing all three lessons, graduates will earn a $69 season pass, valid for the remainder of the 2026-27 winter season.",
       "url": "https://www.wispresort.com/aces-free-learn-to-ski-snowboard-program/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
       "text": "Wednesday night lift ticket deals run from 4:30pm to close beginning in January 2027, not on holidays.",
       "quote": "Downhill Deals on Lift Tickets are available from 4:30 – close on Wednesdays beginning in January 2027.",
       "url": "https://www.wispresort.com/downhill-deals/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "tubing",
       "text": "Thursday-evening 4-hour tubing sessions run 4pm to 8pm beginning January 2027, not on holidays.",
       "quote": "Tubing is available in 4-Hour sessions on Thursday evenings and is open from 4pm – 8pm beginning January 2027.",
       "url": "https://www.wispresort.com/downhill-deals/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
       "text": "Stay slope-side and ski free midweek.",
       "quote": "Stay slope-side and ski FREE midweek.",
       "url": "https://www.wispresort.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "publish": true,

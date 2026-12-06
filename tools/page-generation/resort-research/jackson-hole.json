@@ -40,68 +40,61 @@
   "facts": [
     {
       "field": "adult_day_ticket",
-      "text": "Cyber Monday sale: single-day adult lift tickets start at $81.",
-      "value": "$81",
-      "price_basis": "adult, single-day, 'starting at' Cyber Monday sale price; sale dates not stated",
-      "quote": "Up to 50% off Single-day adult lift tickets starting at $81.",
+      "text": "Single-day adult lift tickets start at $85.",
+      "value": "$85",
+      "price_basis": "Per adult (19-64), single-day lift ticket, 'starting at' (lowest listed price; varies by date)",
+      "quote": "Single-day adult lift tickets starting at $85.",
       "url": "https://www.jacksonhole.com/lift-tickets",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "child_ticket_ages",
       "text": "Youth tickets are ages 5-12; teens are 13-18.",
       "quote": "Youth: 5-12",
       "url": "https://www.jacksonhole.com/lift-tickets",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "kids_ski_free",
       "text": "Children 4 and under ski free.",
       "quote": "Children 4 and under ski free.",
       "url": "https://www.jacksonhole.com/lift-tickets",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "kids_ski_free",
       "text": "The Kids on Snow event page says 12 and under ski free; the event runs December 11-13, 2026.",
       "quote": "12 and under ski free",
       "url": "https://www.jacksonhole.com/kids-on-snow",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
       "text": "Teton Village hosts a Kids on Snow event on December 11-13, 2026.",
       "quote": "Discover the magic of winter at Teton Village’s Kids on Snow event! December 11-13, 2026.",
       "url": "https://www.jacksonhole.com/kids-on-snow",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Pioneer lessons are for ages 3-4, Rough Riders 5-7 and Explorers 8-14.",
       "quote": "Pioneer Lessons (Ages 3-4)",
       "url": "https://www.jacksonhole.com/mountain-sports-school/children-lessons",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "childcare",
       "text": "One-on-one nanny care is offered for children ages 5 months to 36 months.",
       "quote": "Jackson Hole’s Mountain Sports School offers one-on-one nanny care for children ages 5 months to 36 months.",
       "url": "https://www.jacksonhole.com/mountain-sports-school/children-lessons",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "Ikon Pass and Mountain Collective holders need lift reservations for 2026-27.",
       "quote": "To help manage capacity and offer the best guest experience, we will require lift reservations for all Ikon Pass and Mountain Collective passholders for the 2026-27 season.",
       "url": "https://www.jacksonhole.com/lift-tickets",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "deal",
-      "text": "Season pass holders from anywhere get discounted lift tickets on listed dates in 2026/27, including Nov. 27 to Dec. 11.",
-      "quote": "Skiers and snowboarders who own a valid 2026-27 winter resort season pass ANYWHERE in the world can enjoy lift ticket discounts when traveling to Jackson Hole. Valid Winter 2026/27: Nov. 27 to Dec. 11; Jan. 4 to Jan. 15; Mar. 22 to Apr. 11.",
-      "url": "https://www.jacksonhole.com/deals",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "nearest_airport",
@@ -115,14 +108,14 @@
       "text": "Cars with 4 or more people can park free in the Ranch Lot.",
       "quote": "TVA invites any car with 4 or more occupants to park for free in the Ranch Lot.",
       "url": "https://www.jacksonhole.com/by-car",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "beginner_area",
       "text": "The Teewinot lift, reached directly from the base, is a mellow beginner slope.",
       "quote": "The Teewinot lift, which is accessed directly from the base, is as mellow and flat as any beginner slope in the country.",
       "url": "https://www.jacksonhole.com/family-ski-vacations",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "blocked": [

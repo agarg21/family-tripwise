@@ -794,7 +794,7 @@
   "cam_page": "https://www.jacksonhole.com/live-mountain-cams",
   "existing": true,
   "known": [
-   "https://www.jacksonhole.com/events/opening-day-winter",
+   "https://www.jacksonhole.com/deals",
    "https://www.jacksonhole.com/mountain-sports-school/children-lessons",
    "https://www.jacksonhole.com/parents-guide-pioneers",
    "https://www.jacksonhole.com/family-ski-vacations",
@@ -2267,7 +2267,9 @@
   "feed_key": "summit-at-snoqualmie",
   "cam_page": "https://www.summitatsnoqualmie.com/webcams#mobile-app-callout-anchor",
   "existing": false,
-  "known": [],
+  "known": [
+   "https://www.summitatsnoqualmie.com/tickets/flex-ticket-packs"
+  ],
   "feed_cams": [
    {
     "name": "Summit chairlift in fog",
@@ -2319,7 +2321,9 @@
   "feed_key": "tamarack",
   "cam_page": "https://tamarackidaho.com/about/webcams",
   "existing": false,
-  "known": [],
+  "known": [
+   "https://tamarackidaho.com/getting-here"
+  ],
   "feed_cams": [
    {
     "name": "Tamarack summit ridge",

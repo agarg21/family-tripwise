@@ -26,45 +26,58 @@
  "facts": [
   {
    "field": "child_ticket_ages",
-   "text": "Lift ticket categories include Child (6-12) and Young Children (0-5).",
+   "text": "Child tickets are for ages 6 to 12.",
    "quote": "Child (6-12)",
    "url": "https://www.skisantafe.com/tickets-passes/day-tickets",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
-   "field": "kids_ski_free",
-   "text": "A Young Children (0-5) ticket category is listed on the day ticket page.",
-   "quote": "Young Children (0-5)",
+   "field": "child_day_ticket",
+   "text": "Child (ages 6-12) full-day tickets start at $68.",
+   "value": "$68",
+   "price_basis": "Per person, child full-day ticket, starting at the lower of two listed full-day prices ($68 and $76); the page does not say which dates each price applies to",
+   "quote": "Child (6-12) | $68",
    "url": "https://www.skisantafe.com/tickets-passes/day-tickets",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
+  },
+  {
+   "field": "child_day_ticket",
+   "text": "Young children (ages 0-5) tickets are listed at $22.",
+   "value": "$22",
+   "price_basis": "Per child age 0-5, ticket as listed in the ticket table (not free)",
+   "quote": "Young Children (0-5) | $22",
+   "url": "https://www.skisantafe.com/tickets-passes/day-tickets",
+   "observed_on": "2026-12-05"
   },
   {
    "field": "lesson_ages",
    "text": "Adult lessons are for ages 12 and up.",
    "quote": "AGES 12 AND UP",
    "url": "https://www.skisantafe.com/lessons-rentals/adult-lessons",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "drive_estimate",
    "text": "The resort is 16 miles from the Santa Fe Plaza.",
    "quote": "Just 16 miles from the Santa Fe Plaza",
    "url": "https://www.skisantafe.com/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "shuttle",
    "text": "The RTD Mountain Trail Bus runs daily from the City of Santa Fe to Ski Santa Fe, with gear racks.",
    "quote": "The RTD Mountain Trail Bus Route is a daily public transportation service available from the City of Santa Fe to Ski Santa Fe. This convenient and affordable option eliminates the need to drive, allowing you to relax and enjoy the scenic ride up the mountain.",
    "url": "https://www.skisantafe.com/getting-here/shuttle",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
-   "field": "snowmaking",
-   "text": "Opening day for 2026/27 was November 26th, 2026.",
-   "quote": "2026/27 Opening Day - November 26th, 2026.",
+   "field": "adult_day_ticket",
+   "text": "Adult (ages 24-61) full-day tickets start at $110.",
+   "value": "$110",
+   "price_basis": "Per person, adult full-day ticket, starting at the lower of two listed full-day prices ($110 and $132); the page does not say which dates each price applies to",
+   "quote": "Adult (24-61) | $110",
    "url": "https://www.skisantafe.com/tickets-passes/day-tickets",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   }
  ],
  "publish": true,

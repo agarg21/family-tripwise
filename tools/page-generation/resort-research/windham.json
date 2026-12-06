@@ -26,7 +26,7 @@
       "text": "Tickets for ages 6 and under are bought in person with a qualifying adult ticket or pass, at $45 plus a $5 RFID card fee if needed.",
       "quote": "6 & under tickets are not available for online purchase, however they can be purchased in person any day of the season with a qualifying adult ticket or pass. 6 & Under tickets are available at a rate of $45, plus a $5 RFID media fee if you do not already have a card.",
       "url": "https://www.windhammountainclub.com/lift-tickets/",
-      "observed_on": "2026-11-29",
+      "observed_on": "2026-12-05",
       "value": "$45",
       "price_basis": "Per child age 6 and under, day ticket, in person only with a qualifying adult ticket or pass, plus $5 RFID card fee if no card"
     },
@@ -35,42 +35,42 @@
       "text": "Windham sells a separate 6 & Under day ticket.",
       "quote": "How do I purchase tickets for a child who is 6 or under?",
       "url": "https://www.windhammountainclub.com/lift-tickets/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "Windham no longer honors the Ikon Pass, including the Session Pass.",
       "quote": "Windham Mountain Club is no longer a partner of Ikon Pass",
       "url": "https://www.windhammountainclub.com/lift-tickets/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Kids' daily programs welcome ages 3 to 12.",
       "quote": "Our daily programs welcome aspiring snowsports enthusiasts ages 3 to 12 and cultivate a love for the mountain that lasts a lifetime.",
       "url": "https://www.windhammountainclub.com/kids-lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Age 3 participants must be fully potty trained; no diapers or pull-ups.",
       "quote": "All participants must be fully potty trained, no diapers or pull-ups are permitted.",
       "url": "https://www.windhammountainclub.com/kids-lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "tubing",
-      "text": "The Tubing Park opens December 19th, 2026 for the 26-27 winter season.",
-      "quote": "The Tubing Park will open December 19th, 2026 for the \u201926 \u2013 \u201927 Winter Season.",
+      "text": "The Tubing Park is tentatively scheduled to open December 19.",
+      "quote": "The Tubing Park is tentatively scheduled to open December 19th.",
       "url": "https://www.windhammountainclub.com/tubing-park/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "tubing",
       "text": "Snow tubing is $55 per ticket per 2-hour session.",
       "quote": "Snow Tubing tickets are available in sessions for $55.00 per ticket per 2-hour session.",
       "url": "https://www.windhammountainclub.com/tubing-park/",
-      "observed_on": "2026-11-29",
+      "observed_on": "2026-12-05",
       "value": "$55",
       "price_basis": "Per person, per 2-hour tubing session"
     },
@@ -79,35 +79,35 @@
       "text": "Tubing has no height or age limits, but guests must be able to sit up in their own tube.",
       "quote": "No height or age limits; all guests must be able to sit up in their individual tubes.",
       "url": "https://www.windhammountainclub.com/tubing-park/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "parking",
       "text": "Parking is free at Windham Mountain Club.",
       "quote": "Parking is free at Windham Mountain Club.",
       "url": "https://www.windhammountainclub.com/faq/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "drive_estimate",
       "text": "Windham is just over two hours from NYC and under an hour from Albany.",
       "quote": "Just over two hours from the concrete jungle of NYC and under an hour from Albany, Windham Mountain greets arriving visitors with Catskills comfort and big-mountain amenities.",
       "url": "https://www.windhammountainclub.com/getting-here/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "train",
       "text": "Amtrak runs daily between NYC Penn Station and Hudson, NY, a 40 minute drive from Windham.",
-      "quote": "Amtrak operates daily between NYC\u2019s Penn Station and Hudson, NY\u2013 a 40 minute drive from Windham Mountain.",
+      "quote": "Amtrak operates daily between NYC’s Penn Station and Hudson, NY– a 40 minute drive from Windham Mountain.",
       "url": "https://www.windhammountainclub.com/getting-here/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "shuttle",
       "text": "Adirondack Trailways runs from Port Authority to the Windham bus stop.",
       "quote": "Adirondack Trailways also runs from Port Authority to the Windham bus stop.",
       "url": "https://www.windhammountainclub.com/getting-here/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "publish": true,

@@ -31,21 +31,21 @@
       "text": "SkiWee teaches children ages 5 to 12 in a private learning area next to the main resort center.",
       "quote": "Children ages 5-12 can learn the basics in a private learning area adjacent to the main resort center.",
       "url": "https://winterplace.com/tickets-passes/lift-tickets",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Group lessons have a minimum age of 8.",
       "quote": "Minimum age 8 to participate in group lessons.",
       "url": "https://winterplace.com/tickets-passes/lift-tickets",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Private lessons are open to kids as young as 6.",
       "quote": "Ages as young as 6 can participate in a private lesson.",
       "url": "https://winterplace.com/learn-to/take-a-lesson",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_price",
@@ -54,21 +54,21 @@
       "price_basis": "private lesson, first person; each additional person $70, up to 3 people; excludes lift ticket and rentals",
       "quote": "you must first purchase a private lesson for $119 and then each additional person would cost $70 (up to 3 people)",
       "url": "https://winterplace.com/learn-to/take-a-lesson",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "child_ticket_ages",
       "text": "Lift tickets list Junior/Senior as under 12 and 65+.",
       "quote": "Junior/Senior (Under 12 and 65+)",
       "url": "https://winterplace.com/tickets-passes/lift-tickets",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
       "text": "Buying lift tickets ahead of time saves up to 5%.",
       "quote": "You can save up to 5% off of lift tickets when you buy ahead of time.",
       "url": "https://winterplace.com/tickets-passes/deals",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "tubing",
@@ -77,7 +77,7 @@
       "price_basis": "per snowtubing ticket, open to close, Mondays and Thursdays 3pm-9pm, excludes holiday periods, MLK and Presidents' weekends",
       "quote": "Every Monday and Thursday snowtubing tickets will be $30 for an open to close ticket. (Hours 3:00pm-9:00pm) - excluding Holiday Periods, MLK, and President's Weekend.",
       "url": "https://winterplace.com/tickets-passes/deals",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "publish": true,

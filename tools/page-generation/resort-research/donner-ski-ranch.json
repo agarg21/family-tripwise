@@ -27,7 +27,7 @@
       "text": "Donner Ski Ranch does not offer group lessons, only private lessons.",
       "quote": "(WE DO NOT OFFER GROUP LESSONS)",
       "url": "https://www.donnerskiranch.com/lessons",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_price",
@@ -36,7 +36,7 @@
       "price_basis": "Five 1-hour private lessons for one student, whole pack price.",
       "quote": "Green to Black Pack - 5 lessons for $550",
       "url": "https://www.donnerskiranch.com/lessons",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_price",
@@ -45,42 +45,42 @@
       "price_basis": "Per additional person added to a private lesson.",
       "quote": "You can have up to 5 people in a lesson. Make sure that you check the add-on for the number of people in the lesson. Each additional person in the lesson is $80.",
       "url": "https://www.donnerskiranch.com/lessons",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "beginner_area",
       "text": "Parents who want to teach their own kids can use the moving carpet, which needs a ticket for everyone using it.",
       "quote": "teach their kids themselves can use our moving carpet",
       "url": "https://www.donnerskiranch.com/lessons",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "parking",
       "text": "Parking is free at Donner Ski Ranch.",
       "quote": "FREE PARKING!",
       "url": "https://www.donnerskiranch.com/passes-lift-tickets",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "snowmaking",
       "text": "The lift status page lists opening day as Saturday, November 28.",
       "quote": "Opening Day: Saturday, November 28",
       "url": "https://www.donnerskiranch.com/liftstatus",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
       "text": "Groups of 20 or more get 10% off lift tickets, tubing and rentals.",
       "quote": "Groups of 20 or more receive 10% off lift ticket or tubing ticket purchases, as well as ski and snowboard equipment rentals.",
       "url": "https://www.donnerskiranch.com/passes-lift-tickets",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "drive_estimate",
       "text": "The resort is just off I-80 at exit 174, about 3 miles along Highway 40.",
       "quote": "From I-80, take exit 174, Norden/Soda Springs. Traveling from the west, at the stop sign turn right onto Highway 40 / Donner Pass Road. From the east, at the stop sign turn left onto Highway 40 / Donner Pass Road. Follow the signs to the ski resorts. We’re about 3 miles ahead.",
       "url": "https://www.donnerskiranch.com/contact",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "publish": true,

@@ -48,65 +48,56 @@
       "text": "Kids 12 and under ski free December 12 to 18, 2026.",
       "quote": "From Saturday, December 12, through Friday, December 18, 2026, skiers & riders 12 and under ski free at Schweitzer!",
       "url": "https://www.schweitzer.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "kids_ski_free",
       "text": "Kids under 4 (and seniors over 80) ski free.",
       "quote": "Seniors over 80 & Kids under 4 ski free",
       "url": "https://www.schweitzer.com/plan-your-trip/tickets-and-passes",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "deal",
-      "text": "Black Friday rollback: a 3-pack of lift tickets for $199 until November 30.",
-      "value": "$199",
-      "price_basis": "per 3-pack of lift tickets, Black Friday and Cyber Monday rollback, through November 30; blackout dates apply to 3-packs",
-      "quote": "This Black Friday & Cyber Monday, we're rolling back the price on our 3-packs. From now until November 30, snag a 3-pack of lift tickets for only $199; that's only $67 a day!",
-      "url": "https://www.schweitzer.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
       "text": "Stay and Ski Free: two free single-day lift tickets per night of an early-season stay.",
       "quote": "Book your early winter season stay at Schweitzer and get two free single-day lift tickets per night of your stay!",
       "url": "https://www.schweitzer.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
-      "text": "Schweitzer sells Unlimited and Sunday-Friday passes and is part of the Ikon Pass.",
-      "quote": "start planning next year's powder adventures with a Schweitzer Unlimited Pass, Schweitzer Sunday - Friday Pass, or seek unique at 70+ destinations with Ikon Pass.",
+      "text": "Schweitzer sells Unlimited and Sunday–Friday passes and is on the Ikon Pass.",
+      "quote": "Choose from the Schweitzer Unlimited Pass, Schweitzer Sunday–Friday Pass, or Ikon Pass for access to more than 70 destinations.",
       "url": "https://www.schweitzer.com/plan-your-trip/tickets-and-passes",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "nearest_airport",
       "text": "Spokane has 20 direct flights, including from Seattle and Denver, per Schweitzer.",
       "quote": "Choose from one of the 20 direct flights arriving into Spokane including Boise, Denver, Seattle, Portland, Oakland, Salt Lake City, Dallas-Ft. Worth, Atlanta, Sacramento, San Jose, San Francisco, Minneapolis, Phoenix, LA, Las Vegas, San Diego, and Chicago.",
       "url": "https://www.schweitzer.com/discover-schweitzer/directions",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "drive_estimate",
       "text": "Schweitzer lists the drive from Spokane as 1.5 hours.",
       "quote": "From Spokane (1.5 hours)",
       "url": "https://www.schweitzer.com/discover-schweitzer/directions",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "shuttle",
       "text": "In winter a transit connector runs from the Red Barn park-and-ride to Schweitzer Village.",
       "quote": "In winter, there’s also a connector to Schweitzer, that can be caught from the bottom park-n-ride lot at the Red Barn to get dropped off right in the Schweitzer Village.",
       "url": "https://www.schweitzer.com/discover-schweitzer/directions",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "parking",
       "text": "Schweitzer has both free and paid parking lots around the mountain.",
       "quote": "Schweitzer has a variety of parking lots around the mountain - both free and paid.",
       "url": "https://www.schweitzer.com/discover-schweitzer/directions",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "blocked": [],

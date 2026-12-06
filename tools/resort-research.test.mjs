@@ -74,7 +74,8 @@ test("persona P2 12-03 (Stratton): a kids-ski-free week on now or within 14 days
   assert.equal(freeWeekFor([fact("kids_ski_free", "Kids ski free all of January 2 to 31.")], null, "2026-12-30"), null, "a month-long range is not a week");
   assert.equal(freeWeekFor([week], { plan: [{ replaces: "kids_ski_free" }] }, "2026-12-03"), null, "a hand line that speaks for the offer wins");
   const tile = (day) => visible(resortPage("stratton", undefined, day)).match(/Kid ticket\s+([\s\S]{0,240})/)?.[1] ?? "";
-  assert.match(tile("2026-12-03"), /^Free Dec 5–11\s+Kids 17 and under ski free Dec 5–11, per Stratton&#39;s own page\. Other days: price not listed\. Read Nov 29\.\s+Offer\u00a0page/);
+  // The tile reads the live record (re-read Dec 5 by the weekly fact reader), so the first check is on its read day.
+  assert.match(tile("2026-12-05"), /^Free Dec 5–11\s+Kids 17 and under ski free Dec 5–11 \(on now\), per Stratton&#39;s own page\. Other days: price not listed\. Read Dec 5\.\s+Offer\u00a0page/);
   assert.match(tile("2026-12-08"), /\(on now\)/);
   assert.match(tile("2026-12-12"), /^Price not listed/);
 });
@@ -92,4 +93,12 @@ test("kids facts show a repeated source once per run of same-source facts", () =
   // Same source, not side by side (A, B, A): each keeps its link.
   const split = kidsFacts([f("Ages 3 and up.", "https://a.example/lessons"), f("Half days for 4 to 5.", "https://a.example/kids"), f("Cub Club ages 6 to 12.", "https://a.example/lessons")]);
   assert.equal((split.match(/href="https:\/\/a\.example\/lessons"/g) ?? []).length, 2);
+});
+
+// Persona P2 12-06 (Bear Creek): a weekday-only "from" price is labelled weekdays in the tile and the ticket card.
+test("weekday-only starting prices say weekdays", async () => {
+  const { resortPage } = await import("./page-generation/resort-conditions-page.mjs");
+  const html = visible(resortPage("bear-creek", undefined, "2026-12-06"));
+  assert.match(html, /Kid ticket\s+weekdays from \$49/);
+  assert.match(html, /adult weekdays from \$55/);
 });
