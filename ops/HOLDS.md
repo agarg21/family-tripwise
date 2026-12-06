@@ -18,7 +18,7 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-11-29 | AIC lion wreaths: no 2026 artic.edu page (11-27; Dec 1). SI Mall rink: news only; re-search (from Nov 29).
 - 2026-11-29 | BF unpriced: Neon Museum NEON40 (Attractions Mag): not on neonmuseum.org 11-27; Dec 4.
 - 2026-12-13 | SA: Hemisfair card no $ (ends Dec 31); Grinch $ hide ~Dec 19. SeaWorld SA tickets: Dec 6 /tickets/?m=1 robots-disallowed, plain /tickets/ fetch not granted (no retry); home page read Dec 6 (Preschool Card open, live 1fc689ef; 'Save up to 55%', no $). Try another official SA price page (special-offers/visit-san-antonio) from Dec 13. SA kids/teens/itin. still dated Nov 1 'from $53.99'.
-- 2026-12-06 | Orlando Magic Show re-read Dec 6 (953b83e3: Dec 6-Jan 2 shows, dates step down per show, $ fresh to Jan 2; no re-read needed). Orlando Shakes Carol: show page read 11-29 (no regular $), ticket calendar 11-15: re-read from Dec 6.
+- 2026-12-06 | Orlando Magic Show re-read Dec 6 (953b83e3: Dec 6-Jan 2 shows, dates step down per show, $ fresh to Jan 2; no re-read needed). Orlando Shakes Carol: show page Dec 5 + ticket calendar Dec 6 (77c22620; still no regular $, 13 dates left, notes self-drop); re-read only for a price, from Dec 13.
 - 2026-12-20 | Brookfield Holiday Magic: event page re-read 11-29 ($ hides Dec 30); /visit re-read Dec 5 (unchanged; live 1fc689ef): next only if the event page changes.
 - 2026-12-01 | Universal USF (WESH): Dec 1.
 - 2026-12-02 | Epic passes: none posted (11-28); Dec 2. Gracie: no 2026 holiday page (re-searched 11-30, only 2018-23 items); Dec 7. Orlando + Chicago Mommy Poppins December lists: fetch not granted (11-29, 11-30; flags closed, no retry); check their official venues in the city-page re-reads.
