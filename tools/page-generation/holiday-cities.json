@@ -3478,7 +3478,7 @@
             "id": "twb-nutcracker",
             "short": "Washington Ballet Nutcracker",
             "dec24": "shows at 11 a.m. and 4 p.m.",
-            "read": "2026-11-20"
+            "read": "2026-12-05"
           },
           {
             "id": "frost-fair",
@@ -4099,12 +4099,12 @@
           "start_on": "2026-11-28",
           "end_on": "2026-12-27",
           "free": false,
-          "cost_priced": "The ballet's group form lists seat prices of $61 to $180 for Saturday matinees and $49 to $170 for Saturday and Sunday evenings, before its discount for groups of 10 or more (read Nov 20).",
-          "figure_note_priced": "no single-ticket price on Nov 20; group seat prices in Ticket details",
+          "cost_priced": "The ballet's group form lists seat prices of $61 to $180 for Friday shows and weekend matinees, $51 to $170 for Saturday evenings and Thursdays, and $49 to $159 for Sunday evenings, Tuesdays and Wednesdays, before its discount for groups of 10 or more (read Dec 5).",
+          "figure_note_priced": "no single-ticket price on Dec 5; group seat prices in Ticket details",
           "cost_note": "The ballet's site shows no single-ticket prices; its Buy Tickets link goes to Ticketmaster, so compare seats, dates and fees there.",
           "kids": [
             "About 2 hours, so best for kids who can sit that long",
-            "Earliest shows: Sundays 1pm, Saturdays 2pm from Dec 5, Christmas Eve 11am and 4pm; the rest start at 6 or 7pm (read Nov 20)",
+            "Earliest shows: Sundays 1pm, Saturdays 2pm from Dec 5, Christmas Eve 11am and 4pm; the rest start at 6 or 7pm (read Dec 5)",
             "No age limit posted; the theater is all-ages"
           ],
           "extra_label": "Before you buy",
@@ -4114,13 +4114,18 @@
             {
               "text": "The Nutcracker Tea Party (Sun Dec 6, 3pm, Mellon Auditorium) adds treats and cast appearances, and its ticket includes a front-orchestra seat at that day's 1pm or 6pm show; no price is posted on its page (read Nov 20).",
               "until": "2026-12-06"
+            },
+            {
+              "text": "Tue Dec 22: the show page lists 7pm but its group form lists 6pm (read Dec 5), so check the time on your ticket.",
+              "until": "2026-12-22"
             }
           ],
           "observed_on": "2026-11-09",
-          "price_read_on": "2026-11-20",
+          "price_read_on": "2026-12-05",
+          "price_observed_on": "2026-12-05",
           "sources": [
             {
-              "label": "Washington Ballet Nutcracker page (read Nov 20)",
+              "label": "Washington Ballet Nutcracker page (read Dec 5)",
               "url": "https://www.washingtonballet.org/events/the-nutcracker-2026/"
             },
             {
@@ -5793,7 +5798,7 @@
           "start_on": "2026-11-27",
           "end_on": "2027-01-03",
           "free": false,
-          "price_read_on": "2026-11-26",
+          "price_read_on": "2026-12-05",
           "cost_note": "The ballet's pages we read show no prices; its show page says phone, online and box-office sales carry fees, so check the seat map and total at checkout.",
           "kids": [
             "About 2 hours; recommended for ages 5 and up",
@@ -5809,7 +5814,7 @@
           "observed_on": "2026-11-26",
           "sources": [
             {
-              "label": "NYC Ballet Nutcracker page",
+              "label": "NYC Ballet Nutcracker page (read Dec 5)",
               "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker"
             },
             {

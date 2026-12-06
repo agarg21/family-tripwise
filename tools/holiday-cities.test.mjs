@@ -499,12 +499,13 @@ test("DC National Menorah lighting (read Nov 19): free ticket needed, Sun Dec 6 
   assert.ok(!holidayCityPage("washington-dc", undefined, "2026-12-07").includes('id="national-menorah"'));
 });
 
-test("NYC Ballet Nutcracker (re-read Nov 26): audio-described show dates, fees, no rush, line drops after Dec 2", () => {
+test("NYC Ballet Nutcracker (re-read Nov 26, show page Dec 5): audio-described show dates, fees, no rush, line drops after Dec 2", () => {
   const card = (d) => holidayCityPage("new-york-city", undefined, d).match(/id="nycb-nutcracker"[\s\S]*?<\/article>/)[0];
   assert.match(card("2026-12-02"), /Audio-described show Wed Dec 2, 7\sp\.m\./);
   assert.doesNotMatch(card("2026-12-02"), /Nov 29/);
   assert.match(card("2026-11-26"), /show no prices/);
-  assert.match(card("2026-11-26"), /couldn.t read a price on Nov 26/);
+  assert.match(card("2026-12-05"), /couldn.t read a price on Dec 5/);
+  assert.match(card("2026-12-05"), /NYC Ballet Nutcracker page \(read Dec 5\)/);
   assert.match(card("2026-11-26"), /\$30 rush seats/);
   assert.match(card("2026-11-26"), /exchanged into The Nutcracker/);
   assert.doesNotMatch(card("2026-11-26"), /\$20/);
@@ -526,14 +527,18 @@ test("NYC Winter Lantern Festival Queens (read Nov 19): $72 to $100 for 4, uncon
   assert.ok(holidayCityPage("new-york-city", undefined, "2026-11-23").includes('id="winter-lantern-festival-queens"'));
 });
 
-test("DC Nutcracker Tea Party line drops after Dec 6 and the price pointer follows the dated price text", () => {
+test("DC Nutcracker Tea Party line drops after Dec 6; group price text re-read Dec 5 shows to the close; Dec 22 time conflict line", () => {
   const data = holidayCitiesData();
   const card = (d) => holidayCityPage("washington-dc", data, d).split('id="twb-nutcracker"')[1].split("</article>")[0];
   assert.match(card("2026-12-06"), /Nutcracker Tea Party \(Sun Dec 6/);
   assert.doesNotMatch(card("2026-12-07"), /Tea Party \(Sun Dec 6/);
   assert.match(card("2026-11-20"), /group seat prices in Ticket details/);
   assert.match(card("2026-11-20"), /\$61 to \$180/);
-  assert.doesNotMatch(card("2026-12-10"), /group seat prices in Ticket details|\$61/);
+  // Re-read Dec 5 (same group prices): the pointer and price text now show through the Dec 27 close.
+  assert.match(card("2026-12-27"), /no single-ticket price on Dec 5; group seat prices in Ticket details/);
+  assert.match(card("2026-12-10"), /\$51 to \$170 for Saturday evenings and Thursdays[\s\S]*\$49 to \$159 for Sunday evenings[\s\S]*\(read Dec 5\)/);
+  assert.match(card("2026-12-22"), /Tue Dec 22: the show page lists 7pm but its group form lists 6pm/);
+  assert.doesNotMatch(card("2026-12-23"), /Tue Dec 22: the show page/);
 });
 
 test("R1 #12: NYC compact cards open from a name, cost and date row; nothing dropped; other cities unchanged", () => {
@@ -663,7 +668,7 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   const dcSection = holidayCityPage("washington-dc", data, "2026-12-01").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
   assert.match(dcSection, /Closed Fri Dec 25:<\/strong> <a href="#seasons-greenings">/);
   assert.match(dcSection, /#twb-nutcracker">Washington Ballet Nutcracker<\/a>: shows at 11 a\.m\. and 4 p\.m\./);
-  assert.match(dcSection, /as we read them, Nov 4 to Nov 20;/);
+  assert.match(dcSection, /as we read them, Nov 4 to Dec 5;/);
   assert.doesNotMatch(dcSection, /#zoolights|#holiday-market|#mount-vernon|\$\d/);
   assert.match(dcSection.match(/<details[\s\S]*?<\/details>/)[0], /#national-tree[\s\S]*#frost-fair/);
   // Chicago: ZooLights closed both days (its own read date), Christkindlmarket's last downtown day, 4 closed Dec 25.
