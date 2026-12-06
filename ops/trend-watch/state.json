@@ -41,26 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l8e6ad160b2aa": "2026-12-06T12:00Z",
-    "t51f9d75e4a9d": "2026-12-06T12:00Z",
-    "lcf14384dd60e": "2026-12-06T12:00Z",
-    "t33a303730117": "2026-12-06T12:00Z",
-    "lf3ec7b6cc579": "2026-12-06T12:00Z",
-    "t38b0366f2395": "2026-12-06T12:00Z",
-    "l4b6c88d91bd8": "2026-12-06T12:00Z",
-    "t1b363e636415": "2026-12-06T12:00Z",
-    "l8520d176a6b0": "2026-12-06T12:00Z",
-    "t7b036cbd5a1d": "2026-12-06T12:00Z",
-    "l4d6a715b5dc8": "2026-12-06T12:00Z",
-    "tf1fd231fd377": "2026-12-06T12:00Z",
-    "l886f56dc5234": "2026-12-06T12:00Z",
-    "t4c1db27d009d": "2026-12-06T12:00Z",
-    "l0fbbe7f0558e": "2026-12-06T12:00Z",
-    "t4b1034e63a38": "2026-12-06T12:00Z",
-    "lf34bb261092e": "2026-12-06T13:00Z",
-    "tae6b586c8220": "2026-12-06T13:00Z",
-    "l55a1062df1c8": "2026-12-06T13:00Z",
-    "t82dba1315c11": "2026-12-06T13:00Z",
     "lbb0b5a396a12": "2026-12-06T15:00Z",
     "t502f8b83e7c1": "2026-12-06T15:00Z",
     "l343f61be11de": "2026-12-06T15:00Z",
@@ -590,9 +570,19 @@
     "l88c39b3f3b5e": "2026-12-11T04:00Z",
     "tcb7dcf360283": "2026-12-11T04:00Z",
     "l9d3926d7d934": "2026-12-11T04:00Z",
-    "tccefd76d050a": "2026-12-11T04:00Z"
+    "tccefd76d050a": "2026-12-11T04:00Z",
+    "lf104960525e4": "2026-12-11T13:00Z",
+    "tbbb36e5b7264": "2026-12-11T13:00Z",
+    "l052b2a630dc4": "2026-12-11T13:00Z",
+    "t5334557d03e7": "2026-12-11T13:00Z",
+    "le6d6bd7757d7": "2026-12-11T13:00Z",
+    "t281d7d9850da": "2026-12-11T13:00Z",
+    "lf00384448a26": "2026-12-11T13:00Z",
+    "t28dc001d3a74": "2026-12-11T13:00Z"
   },
   "recent": [
+    {"k":"f104960525e4","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/stunning-nordic-spa-90-minute-flight-nyc-unveils-22m-epsom/","h":"This stunning Nordic spa 90-minutes from NYC unveils a $22M expansion next week — doubling in size with a steaming ther…","p":"2026-12-06T13:00Z","fs":"2026-12-06T13:04Z","t":"2026-12-06T13:00Z","s":8,"g":{"fit":["city:New York City","topic:snow"],"novelty":["unveils","new","2026","published<24h"],"actionable":["date:tuesday","price:$2"]},"f":"t-790d5f0741","pr":"normal"},
+    {"k":"052b2a630dc4","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/el-ni%C3%B1o-dims-hopes-for-a-white-winter-in-nyc","h":"El Niño dims hopes for a white winter in NYC","p":"2026-12-06T13:00Z","fs":"2026-12-06T13:04Z","t":"2026-12-06T13:00Z","s":4,"g":{"fit":["city:New York City","topic:snow"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"2db2eaa50467","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/features/chicago-woman-launches-nonprofit-to-help-young-parents-find-success/","h":"'Still Possible': Chicago woman launches nonprofit to help young parents find success","p":"2026-12-06T04:02Z","fs":"2026-12-06T04:04Z","t":"2026-12-06T04:02Z","s":6,"g":{"fit":["city:Chicago","family:parents"],"novelty":["launches","published<24h"],"actionable":[]}},
     {"k":"88c39b3f3b5e","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/crime/thanksgiving-heist-nearly-300000-in-jewelry-stolen-from-northeast-san-antonio-home/273-148b479f-73c8-4dca-b051-adb7ec6af29f","h":"Thanksgiving heist: Nearly $300,000 in jewelry stolen from northeast San Antonio home","p":"2026-12-06T03:52Z","fs":"2026-12-06T04:04Z","t":"2026-12-06T03:52Z","s":7,"g":{"fit":["city:San Antonio","family:family","topic:thanksgiving"],"novelty":["published<24h"],"actionable":["price:$3"]},"f":"t-6d3c4ac10c","pr":"normal"},
     {"k":"820c9705545a","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/news/2026/12/05/the-city-is-for-everyone-volunteers-help-light-up-altgeld-gardens-for-the-holidays","h":"'The city is for everyone': Volunteers help light up Altgeld Gardens for the holidays","p":"2026-12-06T03:10Z","fs":"2026-12-06T04:04Z","t":"2026-12-06T03:10Z","s":4,"g":{"fit":["city:Chicago (local outlet)","topic:holidays"],"novelty":["published<24h"],"actionable":["place:altgeld gardens"]},"e":["altgeld gardens"]},
@@ -601,6 +591,8 @@
     {"k":"9d3926d7d934","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/dc/2026/12/santas-little-helpers-dc-national-guard-delivers-thousands-of-toys-to-childrens-national-hospital/","h":"Santa's little helpers: DC National Guard delivers thousands of toys to Children's National Hospital","p":"2026-12-05T22:22Z","fs":"2026-12-06T04:04Z","t":"2026-12-05T22:22Z","s":6,"g":{"fit":["city:Washington DC","family:children's","topic:santa,holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"363ddbf9f795","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/music/2026/12/05/jennifer-hudson-wows-vatican-at-christmas-concert-with-songs-popularized-by-aretha-franklin","h":"Jennifer Hudson wows Vatican at Christmas concert with songs popularized by Aretha Franklin","p":"2026-12-05T21:11Z","fs":"2026-12-06T04:04Z","t":"2026-12-05T21:11Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"cc3fa6939279","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/san-diego-guide/things-to-do/hard-rock-hotel-san-diego-nye/","h":"Looking for NYE plans? Hard Rock Hotel San Diego is hosting a Midnight Masquerade","p":"2026-12-05T18:57Z","fs":"2026-12-05T18:57Z","t":"2026-12-05T18:57Z","s":7,"g":{"fit":["city:San Diego","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]},"f":"t-b43049d108","pr":"normal"},
+    {"k":"e6d6bd7757d7","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/art-and-faith-of-the-creche-holiday-exhibition/2026-12-05/","h":"Art and Faith of the Crèche Holiday Exhibition","p":"2026-12-05T17:00Z","fs":"2026-12-06T13:04Z","t":"2026-12-05T17:00Z","s":4,"g":{"fit":["city:Chicago (local outlet)","topic:holiday,museum"],"novelty":["published<24h"],"actionable":["place:loyola university museum"]},"e":["loyola university museum"]},
+    {"k":"f00384448a26","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/wreath-workshops-at-winterland/2026-12-05/","h":"Wreath Workshops at Winterland","p":"2026-12-05T17:00Z","fs":"2026-12-06T13:04Z","t":"2026-12-05T17:00Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"85a43abd9547","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/05/christmas-descends-on-central-florida-with-multiple-events-saturday-night/","h":"Christmas descends on Central Florida with multiple events Saturday night","p":"2026-12-05T16:59Z","fs":"2026-12-05T18:57Z","t":"2026-12-05T16:59Z","s":6,"g":{"fit":["city:Orlando","topic:christmas,holiday,tree lighting"],"novelty":["published<24h"],"actionable":["date:saturday","place:lake eola tree lighting"]},"e":["lake eola tree lighting"]},
     {"k":"b8f2e8b3a012","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/holiday-business-booms-in-small-space-at-the-bunuelo-factory/","h":"Holiday business booms in small space at The Buñuelo Factory","p":"2026-12-05T16:00Z","fs":"2026-12-05T16:04Z","t":"2026-12-05T16:00Z","s":7,"g":{"fit":["city:San Antonio","topic:holiday,christmas,holidays"],"novelty":["first","2026","published<24h"],"actionable":["date:december 5"]},"f":"t-30b6a3ee52","pr":"normal"},
     {"k":"9f08a20ba0e1","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/coast-guard-cutter-mackinaw-celebrates-27th-annual-christmas-ship-voyage/","h":"Coast Guard Cutter Mackinaw celebrates 27th annual Christmas Ship voyage","p":"2026-12-05T15:13Z","fs":"2026-12-05T16:04Z","t":"2026-12-05T15:13Z","s":7,"g":{"fit":["city:Chicago","family:families","topic:christmas"],"novelty":["published<24h"],"actionable":["date:saturday"]},"f":"t-e995617dca","pr":"normal"},
@@ -608,8 +600,6 @@
     {"k":"4177d473d616","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/obama-presidential-center-releasing-more-tickets-december-9-2026/","h":"Chicago's Obama Presidential Center is releasing its next round of tickets December 9","p":"2026-12-05T15:00Z","fs":"2026-12-05T15:04Z","t":"2026-12-05T15:00Z","s":7,"g":{"fit":["city:Chicago","topic:museum"],"novelty":["published<24h"],"actionable":["date:december 9","place:chicago's obama presidential center","price:tickets"]},"e":["chicago's obama presidential center","obama presidential center"],"f":"t-527bea9f5a","pr":"normal"},
     {"k":"a4fa90ccc20d","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/painted-village-sky-winter-technicolor-tannersville/","h":"The 'Painted Village in the Sky' is 2 hours from Manhattan: a technicolor Main Street, frozen waterfall views and an an…","p":"2026-12-05T14:40Z","fs":"2026-12-05T15:04Z","t":"2026-12-05T14:40Z","s":7,"g":{"fit":["city:New York City","topic:festival,snow"],"novelty":["new","published<24h"],"actionable":["place:painted village"]},"b":["instagram"],"e":["painted village"],"f":"t-80b6933730","pr":"normal"},
     {"k":"6f90d4813b13","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/lake-eola-5k-benefitting-share-your-christmas/74619671","h":"SUNDAY: Lake Eola 5K benefiting Share Your Christmas","p":"2026-12-05T14:23Z","fs":"2026-12-05T15:04Z","t":"2026-12-05T14:23Z","s":5,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["published<24h"],"actionable":["date:sunday"]}},
-    {"k":"8b65c04f6c18","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/even-when-the-weathers-frightful-these-nyc-holiday-markets-are-delightful","h":"Even when the weather's frightful, these NYC holiday markets are delightful","p":"2026-12-05T13:00Z","fs":"2026-12-05T13:04Z","t":"2026-12-05T13:00Z","s":6,"g":{"fit":["city:New York City","topic:holiday,holiday market,christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve","place:union square holiday market"]},"e":["union square holiday market"]},
-    {"k":"e68e850553e3","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/arts/things-to-do/everything-we-saw-as-san-antonios-2026-krampus-parade-brought-yuletide-scares/","h":"Everything we saw as San Antonio's 2026 Krampus Parade brought Yuletide scares","p":"2026-12-05T12:27Z","fs":"2026-12-05T13:04Z","t":"2026-12-05T12:27Z","s":7,"g":{"fit":["city:San Antonio","topic:parade"],"novelty":["first","2026","published<24h"],"actionable":["place:krampus parade"]},"e":["krampus parade"],"f":"t-c1d58b3cdf","pr":"high"},
-    {"k":"f616545baef6","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/hancock-michigan-little-finland-getaway/","h":"America's 'Little Finland' has steaming canal-side saunas, warm cardamom bakeries, and a midwinter festival straight ou…","p":"2026-12-05T12:02Z","fs":"2026-12-05T12:04Z","t":"2026-12-05T12:02Z","s":6,"g":{"fit":["city:New York City","topic:festival"],"novelty":["first","published<24h"],"actionable":[]}}
+    {"k":"8b65c04f6c18","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/even-when-the-weathers-frightful-these-nyc-holiday-markets-are-delightful","h":"Even when the weather's frightful, these NYC holiday markets are delightful","p":"2026-12-05T13:00Z","fs":"2026-12-05T13:04Z","t":"2026-12-05T13:00Z","s":6,"g":{"fit":["city:New York City","topic:holiday,holiday market,christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve","place:union square holiday market"]},"e":["union square holiday market"]}
   ]
 }

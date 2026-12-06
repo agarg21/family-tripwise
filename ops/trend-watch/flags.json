@@ -1,6 +1,45 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-790d5f0741",
+      "city": "New York City",
+      "title": "This stunning Nordic spa 90-minutes from NYC unveils a $22M expansion next week — doubling in size with a steaming thermal lazy river in the snow & Epsom salt…",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/stunning-nordic-spa-90-minute-flight-nyc-unveils-22m-epsom/",
+          "published": "2026-12-06T13:00Z"
+        }
+      ],
+      "first_seen": "2026-12-06T13:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:snow"
+        ],
+        "novelty": [
+          "unveils",
+          "new",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:tuesday",
+          "price:$2"
+        ]
+      },
+      "matched_terms": [
+        "snow",
+        "unveils",
+        "new",
+        "2026"
+      ],
+      "score": 8,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
