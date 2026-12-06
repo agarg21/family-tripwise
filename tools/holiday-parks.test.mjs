@@ -47,6 +47,10 @@ test("a price past the age limit is replaced by check live, never shown as curre
   assert.match(dec6, /Busch Gardens Williamsburg, ≈ \$136 for 4 \(sale price\)/);
   assert.match(dec6, /one day, sale price, estimate/);
   assert.match(dec6, /≈ \$134 for our family of 4/); // Santa's Fireside Feast: 2 x $45 + 2 x $22, read Dec 6
+  assert.match(dec6, /sale end not posted, check live/);
+  const dec7Card = holidayParksPage(data, "2026-12-07").split('id="busch-gardens-williamsburg"')[1].split("</article>")[0];
+  assert.doesNotMatch(dec7Card, /\$33\.99|≈ \$136|Holiday Sale/);
+  assert.match(dec7Card, /showed only to Dec 6/);
   const legolandFl = data.parks.find((p) => p.id === "legoland-florida"); // sale price read Dec 3, ends Dec 6
   assert.equal(priceIsFresh(legolandFl, "2026-12-06"), true);
   assert.equal(priceIsFresh(legolandFl, "2026-12-07"), false);
