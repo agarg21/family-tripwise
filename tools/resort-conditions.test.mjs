@@ -919,8 +919,9 @@ test("a hand plan line with `until` leaves the page the day after (Winter Park '
   assert.ok(on.includes("The lessons page says book by November 30"));
   assert.ok(!after.includes("The lessons page says book by November 30"));
   // The current fact keeps its caveat and is not repeated bare in the first-screen kid tile (integrity P2 12-01).
-  assert.ok(after.includes("check the offer is still on"));
-  assert.ok(!after.includes("A free kids lift ticket comes with"));
+  // Dec 6 re-read: the lessons page ties the free ticket to Multi-Week Lessons only; the hand line keeps the caveat.
+  assert.ok(after.includes("ask before counting on it"));
+  assert.ok(!after.includes("the lessons page no longer ties"));
   const bad = { ...wp, plan: [{ ...line, until: "Nov 30" }] };
   assert.ok(validateResort(bad).some((x) => /until must be an ISO date/.test(x)));
 });

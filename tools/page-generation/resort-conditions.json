@@ -1558,7 +1558,7 @@
         },
         {
           "label": "Kids ski free",
-          "text": "The lessons page lists a free kids lift ticket with a kids group lesson, lesson pack or multi-week lesson. The deals page said book by November 30, so check the offer is still on before you count on it.",
+          "text": "Multi-Week Lessons (four full days on four weekends) come with a free lift ticket, per the lessons page. The free ticket with group lessons and 5-packs had a Nov 30 book-by date; ask before counting on it.",
           "source": "lessons",
           "replaces": "kids_ski_free"
         },
@@ -1642,7 +1642,7 @@
         "lessons": {
           "label": "Winter Park ski and ride lessons",
           "url": "https://www.winterparkresort.com/plan-your-trip/snowboard-ski-lessons",
-          "read": "2026-11-29"
+          "read": "2026-12-06"
         },
         "kids-ski-free": {
           "label": "Winter Park Kids Ski Free",
