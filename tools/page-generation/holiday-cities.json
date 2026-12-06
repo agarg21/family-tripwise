@@ -1213,6 +1213,34 @@
           "answer_when": "Nov 27 to Dec 31"
         },
         {
+          "id": "heritage-square",
+          "name": "Holidays in Heritage Square",
+          "place": "Orange County Regional History Center (the 1927 courthouse), 65 E. Central Blvd., downtown Orlando",
+          "dates": "Fri, Sat and Sun, Dec 4 to 20, 2026: downtown events 5:30 to 10 p.m.; History Center 5 to 8 p.m.",
+          "start_on": "2026-12-04",
+          "end_on": "2026-12-20",
+          "table_when": "Fri to Sun, Dec 4 to 20, evenings",
+          "answer_when": "Fri to Sun, Dec 4 to 20",
+          "cost_label": "Museum free 5 to 8 p.m.; square: no price posted",
+          "cost_note": "The History Center is free to enter 5 to 8 p.m. on these nights. The page posts no price for the square's activities.",
+          "kids": [
+            "Holiday Projection Show lighting up the old courthouse",
+            "Face painters, glitter tattoos and character visits",
+            "Mini market, plus seasonal activities inside the museum"
+          ],
+          "extra": "Park in the Library Parking Garage, 112 E. Central Blvd. (no rate shown).",
+          "extra_stale": "Park in the Library Parking Garage, 112 E. Central Blvd. (no rate shown).",
+          "extra_label": "Getting there",
+          "watch": "Part of the Downtown for the Holidays celebration. No projection show times or length, character names, age or stroller rules posted.",
+          "observed_on": "2026-12-05",
+          "sources": [
+            {
+              "label": "Orange County Regional History Center: Holidays in Heritage Square",
+              "url": "https://www.thehistorycenter.org/event/holidays-in-heritage-square/"
+            }
+          ]
+        },
+        {
           "id": "disney-springs",
           "name": "Disney Springs Christmas Tree Stroll",
           "place": "Disney Springs, Walt Disney World",
@@ -2115,6 +2143,13 @@
         }
       ],
       "news": [
+        {
+          "from": "2026-12-05",
+          "until": "2026-12-20",
+          "name": "Heritage Square",
+          "text": "downtown Orlando, Fri to Sun to Dec 20: a projection show on the old courthouse, face painting and characters; the History Center inside is free 5 to 8 p.m.",
+          "href": "#heritage-square"
+        },
         {
           "from": "2026-12-05",
           "until": "2026-12-31",
