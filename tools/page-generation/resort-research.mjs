@@ -171,11 +171,13 @@ const KIDS_ROWS = [
 const DEAL_ROWS = [["deal", "Deal"], ["season_pass", "Passes"]];
 const TRAVEL_ROWS = [["drive_estimate", "Drive"], ["nearest_airport", "Fly"], ["train", "Train"], ["shuttle", "Shuttle"], ["parking", "Parking"]];
 
-// One card per topic (persona P3 11-29: two "Lessons" cards); each fact keeps its own source and read date.
+// One card per topic (persona P3 11-29: two "Lessons" cards); each fact keeps its own source and read date (shown once per run of same-source facts).
 function rows(facts, spec) {
   return spec.map(([field, label]) => {
     const list = pick(facts, field).slice(0, 3);
-    return list.length ? `<div><dt>${e(label)}</dt><dd>${list.map((f) => `<span class="ski-fact">${e(f.text)} <small>${srcLink(f)}</small></span>`).join("")}</dd></div>` : "";
+    // Dedupe sources (G19 P2): consecutive facts from the same page and read date show that source once, after the last of them.
+    const same = (a, b) => b && a.url === b.url && a.observed_on === b.observed_on;
+    return list.length ? `<div><dt>${e(label)}</dt><dd>${list.map((f, i) => `<span class="ski-fact">${e(f.text)}${same(f, list[i + 1]) ? "" : ` <small>${srcLink(f)}</small>`}</span>`).join("")}</dd></div>` : "";
   }).filter(Boolean).join("\n          ");
 }
 export function kidsFacts(facts) { return rows(facts, KIDS_ROWS); }

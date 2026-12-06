@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { namedDates, shownFacts, numbersBacked, familyCost, validateResearch, researchOnlySlugs, researchFor, usableFacts } from "./page-generation/resort-research.mjs";
+import { namedDates, shownFacts, numbersBacked, familyCost, validateResearch, researchOnlySlugs, researchFor, usableFacts, kidsFacts } from "./page-generation/resort-research.mjs";
 
 const visible = (html) => html.replace(/<head>[\s\S]*?<\/head>/, "").replace(/<[^>]+>/g, " ");
 const fact = (field, text, quote = text, extra = {}) => ({ field, text, quote, url: "https://example.com/p", observed_on: "2026-11-29", ...extra });
@@ -77,4 +77,16 @@ test("persona P2 12-03 (Stratton): a kids-ski-free week on now or within 14 days
   assert.match(tile("2026-12-03"), /^Free Dec 5–11\s+Kids 17 and under ski free Dec 5–11, per Stratton&#39;s own page\. Other days: price not listed\. Read Nov 29\.\s+Offer\u00a0page/);
   assert.match(tile("2026-12-08"), /\(on now\)/);
   assert.match(tile("2026-12-12"), /^Price not listed/);
+});
+
+// G19 P2: consecutive facts from the same page and read date carry one source link, after the last of them.
+test("kids facts show a repeated source once per run of same-source facts", () => {
+  const f = (text, url, observed_on = "2026-11-29") => ({ field: "lesson_ages", text, url, observed_on });
+  const html = kidsFacts([f("Ages 3 and up.", "https://a.example/lessons"), f("Cub Club ages 6 to 12.", "https://a.example/lessons"), f("Half days for 4 to 5.", "https://a.example/kids")]);
+  assert.equal((html.match(/href="https:\/\/a\.example\/lessons"/g) ?? []).length, 1);
+  assert.equal((html.match(/href="https:\/\/a\.example\/kids"/g) ?? []).length, 1);
+  assert.match(html, /Ages 3 and up\.<\/span><span class="ski-fact">Cub Club ages 6 to 12\. <small><a href="https:\/\/a\.example\/lessons">/);
+  // A different read date is a different observation: both keep their source.
+  const dated = kidsFacts([f("Ages 3 and up.", "https://a.example/lessons", "2026-11-20"), f("Cub Club ages 6 to 12.", "https://a.example/lessons")]);
+  assert.equal((dated.match(/href="https:\/\/a\.example\/lessons"/g) ?? []).length, 2);
 });
