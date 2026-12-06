@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-06 transactions=9
-run: {id: 2026-12-06T14:04Z, started_at: 2026-12-06T14:04Z}
+today: 2026-12-06 transactions=10
+run: none
 last_public_release: 9702e826 BF page: Carnival card renamed Cyber sale, same terms (terms re-read Dec 6) (live)
 active: none
 
@@ -29,8 +29,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
 
 ## Last run
+- 12-06 14:04Z G16 hold Saks + trend flag (no release): saksfifthavenue.com 'Saks Holiday 2026' and NYC store page read Dec 6: no light show/window times or end date, so no NYC card (hold from Dec 13). Trend flag Nordic spa expansion (Secret NYC) closed: adult spa a flight from NYC, outside the NYC Christmas page's kids scope. NEXT: remaining Dec 6 holds; resort-facts dispatch from 17:31Z; Dec 7 LEGOLAND re-reads.
 - 12-06 13:04Z G16 hold Carnival terms: specials terms read Dec 6: sale renamed "Future Fun Early Saver Cyber Sale" (PEH/GH7), same terms, Nov 27-Dec 7, no later sale; CYBERDEAL bundles need CHEERS! $45 pp/day (not used). BF card reworded + checked Dec 6. Live 9702e826. Integrity PASS_WITH_P3 (c2), persona page 3.73 (clarity 4/4/4; card-only 3.47 with shareability), design 3.86 PASS (D34). NEXT: remaining Dec 6 holds; resort-facts dispatch from 17:31Z; Dec 7 LEGOLAND re-reads.
 - 12-06 12:04Z G16 holds NYC Herald carousel + Polar Express (Kingston): both official pages read Dec 6; prices unchanged (price_observed_on Dec 6); Herald market + rocking horse now listed Dec 4-Jan 2 (was Dec 2; shown as listed, not 'open'); Polar peak trains/times still unstated. Live 9cae1acd. Integrity FAIL c1 (P2 'open since') -> PASS_WITH_P3 c2; persona 4.17 (clarity 4/4/4); design 4.0 PASS. NEXT: Carnival terms, other due holds; resort-facts from 17:31Z; Dec 7 LEGOLAND re-reads.
 - 12-06 11:04Z G16 hold Orlando Shakes Carol: show page (Dec 5 copy) unchanged, still no regular $; ticket calendar Dec 6: 13 dates left. Card notes now dated parts (Dec 6 talkback drops Dec 7; test). Live 77c22620. Integrity PASS_WITH_P3, persona 3.92 (clarity 4/4/4), design 4.1 PASS; P3s fixed. NEXT: Carnival terms, DC Polar Express/Herald carousel; resort-facts dispatch from 17:31Z; Dec 7 LEGOLAND re-reads.
 - 12-06 10:04Z G16 hold Busch Williamsburg: Christmas Town tickets page read Dec 6: Holiday Sale $33.99 each (no end; shown to Dec 6 only), any-day $69.99, Fun Card $75.99; Fireside Feast $45/$22 (≈ $134 for 4) on card. Live 94736ba0. Integrity PASS_WITH_P3, persona 4.0 -> c2 4.2 (clarity 4/5/4), design 4.0. NEXT: holds due (Carnival terms, DC Polar Express/carousel, Orlando Shakes Carol), Dec 7 LEGOLAND re-reads.
-- 12-06 09:04Z G16 holds SeaWorld SA + Brookfield: SeaWorld tickets page unreadable (?m=1 robots-disallowed; plain URL not granted, no retry); home page Dec 6: Preschool Card still open (tip re-dated, drops after Dec 31). Brookfield /visit unchanged (Dec 5). seo-qa false 'will fail' on SA kids 'read Dec 6, 2026' fixed (detector + test). Live 1fc689ef. Integrity c2 PASS, persona 4.17 (clarity 4/4/4), design 4.0. NEXT: Shakes Carol, Carnival terms, DC Polar Express/Herald; /this-week/ after 06:00 ET; resort-facts from 17:31Z.
