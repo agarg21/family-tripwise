@@ -497,7 +497,7 @@ export const activityPages = {
         stroller: "Accessibility-led park",
         rain: "Mostly outdoor",
         nap: "Large-site exit",
-        summary: "An inclusive theme park, closed for the season until Feb 27, 2027 (park hours list read Dec 6, 2026).",
+        summary: "An inclusive theme park, closed for the season; reopens Feb 27, 2027 (park hours list read Dec 6, 2026).",
       },
       {
         name: "Natural Bridge Caverns",
@@ -562,7 +562,7 @@ export const activityPages = {
       ["Japanese Tea Garden", "Free short garden pairing", "30-75 min", "Free", "Brackenridge Park", "Outdoor", "Heat and route-specific access", "Hours: the city page says both 7 a.m.-5 p.m. and dawn to dusk, so plan for 7 a.m.-5 p.m."],
       ["San Antonio Missions", "History and free Junior Ranger context", "1.5-4 hrs", "Free", "South Side", "Mostly outdoor", "Separate sites and unequal facility hours", "Park open 9 a.m.-5 p.m., grounds sunrise to sunset; closed Thanksgiving, Christmas, New Year's Day"],
       ["San Antonio Botanical Garden", "Nature and younger-child outdoor play", "2-3 hrs", "≈ $62 Mon-Thu, ≈ $74 Fri-Sun ($18/$22 adult, $13/$15 ages 3-13); parking free", "Near Brackenridge", "Mostly outdoor", "Heat, splash and event variability", "Hours seen Nov 15, 2026: 9 a.m.-4 p.m. (they change seasonally); closed Thanksgiving, Christmas, New Year's Day"],
-      ["Morgan's Wonderland", "Inclusive theme-park day", "Half-full day", "Closed for the season (see Check now). When open: ≈ $100 ($30 adult, $20 ages 3-13; the page also shows unlabeled $28 and $22 prices, so check which applies); guests with special needs free", "Northeast", "Mostly outdoor", "Closed for the season", "Park hours list read Dec 6, 2026: closed Nov 2 to Feb 26, 2027; reopens Feb 27 (10 a.m.-5 p.m.); water park from Mar 6"],
+      ["Morgan's Wonderland", "Inclusive theme-park day", "Half-full day", "Closed for the season (see Check now). When open: ≈ $100 ($30 adult, $20 ages 3-13; the page also shows unlabeled $28 and $22 prices, so check which applies); guests with special needs free", "Northeast", "Mostly outdoor", "Closed for the season", "Park hours list read Dec 6, 2026: closed Nov 2 to Feb 26, 2027; reopens Feb 27 (10 a.m.-5 p.m. that weekend); water park from Mar 6"],
       ["Natural Bridge Caverns", "Cave or adventure anchor", "2-5 hrs", "Paid; no tour price on the official page Nov 1; check live. Parking $10", "North of city", "Tour-specific", "Terrain, fixed tour, drive and add-ons", "Official site says a tour takes about 75 minutes but posts no times; check your tour live"],
       ["Six Flags Fiesta Texas", "Ride-led full day", "Full day", "From ≈ $196 ($49 a ticket online, kids at the adult price; no child price shown) plus taxes and a fee up to $9.99", "Northwest", "Weather-sensitive", "Height splits, heat, lines, closures", "Dated hours, rides, height rules"],
       ["SeaWorld San Antonio", "Animals, shows and rides", "Full day", "From ≈ $216 ($53.99 a ticket, ages 3+); parking, taxes and fees extra", "West", "Weather-sensitive", "Height splits, schedules, park-ticket choice", "Dated hours, accessibility, Aquatica terms"]
