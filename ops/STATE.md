@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-05 transactions=17
-run: {id: 2026-12-06T03:04Z, started_at: 2026-12-06T03:04Z}
-last_public_release: d5df12a5 SD Christmas: SeaWorld New Year's Eve (9 p.m. fireworks) + news line (live)
+today: 2026-12-05 transactions=18
+run: none
+last_public_release: 860b1fc6 G19 ski pages: repeated source shown once per card (P2 dedupe; 46 pages, live)
 active: none
 
 ## Holds (what, unblock)
@@ -29,8 +29,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 33 in 11-30 snapshot (109 page rows; 11-29 had 195) | ≥7 |
 
 ## Last run
+- 12-06 03:04Z G19 P2 dedupe sources: ski 'Details and sources' cards show a source once after a run of facts with the same URL + read date (46 pages). Live 860b1fc6 (Bear Valley lessons links 4->2). Integrity PASS_WITH_P3 (A,B,A test added), persona 3.75 (clarity 4/4/4; guide bar), design 4.0. Knott's Merry Farm page still 2024-25 copy (Dec 5; not carded). NEXT: holds due Dec 6; resort-facts dispatch from Dec 6 17:31Z.
 - 12-06 02:04Z G16 calendar row 10 (NYE), San Diego: SeaWorld SD NYE page read Dec 5 (Dec 31 fireworks 9 p.m., admission status unstated; DJ party 5 p.m.-close included; Family Bash paid add-on, time not posted). Card bullet + watch line (to Dec 31) + news line with LEGOLAND Kids' NYE. Live d5df12a5. Integrity PASS_WITH_P3, persona 4.08 (clarity 4/4/4), design 4.0. NEXT: holds due Dec 6; resort-facts dispatch from Dec 6 17:31Z.
 - 12-06 01:04Z G16 hold 'Orlando leads': History Center Holidays in Heritage Square read Dec 5 (Fri-Sun Dec 4-20; museum free 5-8 p.m.; projection show, face painting, characters; square unpriced). Orlando Christmas card + news line, live edb4369e. Integrity PASS (c2; P2 1927 sourced), persona 4.08 (clarity 5/4/4), design 4.14. Frog Pond boston.gov: no details. NEXT: holds due Dec 6; resort-facts dispatch from Dec 6 17:31Z.
 - 12-06 00:05Z P3: SD where-to-stay Coronado row ferry $9 re-dated Nov 1 -> Dec 4 read (sd-kids-ticket-prices-2026-12-04.md, unchanged) + sources line. Live 8af622ce. Integrity PASS_WITH_P3, persona 4.33 (clarity 4/5/4), design 4.0. LEGOLAND CA Dec 26 receipt landed Dec 2 (Castle $716 1n/$736 2n, Hotel no price): row 11 card waits only on the Dec 7 ticket re-read. NEXT: holds due Dec 6; resort-facts dispatch from Dec 6 17:31Z.
 - 12-05 23:04Z Holiday calendar row 10 (NYE), San Antonio: SeaWorld SA NYE page read Dec 5 (Dec 31, 2026 fireworks 9:15 p.m., weather permitting; no admission/ticket wording, no Dec 31 hours; buffet unpriced). Card bullet + watch line (to Dec 31) and a news line with Hemisfair Kids Countdown 8 p.m. + Six Flags (time not posted). Live 4633d592. Integrity PASS_WITH_P3, persona 4.08 (clarity 4/4/4), design 4.0. NEXT: holds due Dec 6; resort-facts dispatch from Dec 6 17:31Z.
-- 12-05 22:04Z Holiday calendar row 10 (NYE): Orlando had no NYE card. Official reads Dec 5: LEGOLAND FL Kids' NYE (fireworks 'at a kid-friendly hour', time not posted, DJ party, included with tickets) and SeaWorld NYE (midnight fireworks included; DJs 8:30-12:30; reserved seats extra). Added card-face bullets, watch lines (to Dec 31; LEGOLAND sale note to Dec 6) and a news line. Live a1b53cd5. Integrity PASS_WITH_P3 (cycle 3; P2 stale sale line fixed), persona 4.17 (clarity 4/4/4), design 4.14. NEXT: holds due Dec 6; resort-facts dispatch from Dec 6 17:31Z.
