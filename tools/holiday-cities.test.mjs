@@ -883,3 +883,10 @@ test("Single past dates step down (Dec 4 sweep): Macy's booking date, Lincoln Pa
   assert.match(wf("2027-01-01"), /Some dates close at 5 p\.m\. The page doesn&#39;t mention strollers\./);
   assert.doesNotMatch(wf("2027-01-01"), /holiday hours/);
 });
+
+test("SA SeaWorld preschool card line drops after Dec 31, 2026 while the card stays to Jan 4", () => {
+  assert.match(holidayCityPage("san-antonio", data, "2026-12-06"), /Preschool Card, with free visits through Dec 31, 2026/);
+  const jan = holidayCityPage("san-antonio", data, "2027-01-02");
+  assert.match(jan, /Christmas Celebration/);
+  assert.doesNotMatch(jan, /Preschool Card/);
+});

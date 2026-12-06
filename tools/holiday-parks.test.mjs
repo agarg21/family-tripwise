@@ -68,8 +68,8 @@ test("the preschool tip drops its price when stale and the whole tip after 2026"
   assert.match(holidayParksPage(data, today), /about \$150/);
   const stale = holidayParksPage(data, "2026-12-04");
   assert.doesNotMatch(stale, /\$150/);
-  assert.match(stale, /Preschool Fun Card/);
-  assert.doesNotMatch(holidayParksPage(data, "2027-01-02"), /Preschool Fun Card/);
+  assert.match(stale, /Preschool Card/);
+  assert.doesNotMatch(holidayParksPage(data, "2027-01-02"), /Preschool Card/);
 });
 
 test("after every season ends the page says so and shows no park count", () => {

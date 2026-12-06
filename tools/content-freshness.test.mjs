@@ -127,6 +127,14 @@ test("ignores JSON-LD payloads", () => {
   assert.deepEqual(findExpiredOperationalNotices(html, { now }), []);
 });
 
+test("a 'read <date>' observation date is not a closure end, but the closure range still is (SA Morgan's, 2026-12-06)", () => {
+  const later = new Date("2026-12-10T12:00:00Z");
+  const html = "<p>Park hours list read Dec 6, 2026: closed Nov 2 to Feb 26, 2027; reopens Feb 27.</p><p>It is closed for the season: the official park hours list read Dec 6, 2026 shows it closed.</p>";
+  assert.deepEqual(findExpiredOperationalNotices(html, { now: later }), []);
+  const afterEnd = new Date("2027-03-01T12:00:00Z");
+  assert.deepEqual(findExpiredOperationalNotices("<p>Park hours list read Dec 6, 2026: closed Nov 2 to Feb 26, 2027.</p>", { now: afterEnd }).map((x) => x.endDate), ["2027-02-26"]);
+});
+
 test("allows explicitly resolved historical closures", () => {
   const html = "<p>The attraction closed July 21-26, 2025, then reopened.</p>";
   assert.deepEqual(findExpiredOperationalNotices(html, { now }), []);
