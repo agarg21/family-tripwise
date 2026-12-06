@@ -5324,13 +5324,14 @@
             "Snow slide from age 5 and 42 inches tall; kids 5 to 6 ride with a paying adult, 7+ alone if they can carry the tube up the stairs",
             "VR sleigh ride: recommended minimum age 2; under-7s ride with an adult",
             {
-              "text": "Food market (11 a.m. to 9 p.m.) and a giant rocking horse photo, both open since Dec 4 ($30 a group of up to 4, or 5 with kids at staff discretion; age 3+; riders climb a ladder on their own)",
-              "stale": "Food market (11 a.m. to 9 p.m.) and a giant rocking horse photo, both open since Dec 4 (age 3+; riders climb a ladder on their own); check the price"
+              "text": "Food market (11 a.m. to 9 p.m.) and giant rocking horse photo: listed Dec 4 to Jan 2 on the Partnership's page (read Dec 6); horse $30 a group of up to 4 adults, or 5 with kids at staff discretion; age 3+; riders climb a ladder on their own",
+              "stale": "Food market (11 a.m. to 9 p.m.) and giant rocking horse photo: listed Dec 4 to Jan 2 on the Partnership's page (read Dec 6); age 3+; riders climb a ladder on their own; check the price"
             }
           ],
           "extra": "VR sleigh ride $10 a person; snow slide $7 a ride or $15 for 3 rides (one person); rocking horse photo $30 a group.",
           "watch": "The carousel and slide close in bad weather; the covered sleigh ride can run in moderate weather. The slide has stairs and you carry your tube. Each ride means rejoining the line. The page says nothing on strollers. Ask on site whether a small child riding with you needs a ticket.",
-          "observed_on": "2026-12-06",
+          "observed_on": "2026-11-29",
+          "price_observed_on": "2026-12-06",
           "sources": [
             {
               "label": "34th Street Partnership: Christmas Carousel",
@@ -5603,7 +5604,8 @@
           ],
           "extra": "Travel to Kingston and food; online booking fees are not stated. No refunds.",
           "watch": "The railroad does not say which trains are peak or list departure times on its event page or FAQ, so check your date when booking; it says tickets have sold out quickly in past years. Arrive about 45 minutes early: the platform is unheated and trains run in any weather.",
-          "observed_on": "2026-12-06",
+          "observed_on": "2026-11-29",
+          "price_observed_on": "2026-12-06",
           "sources": [
             {
               "label": "Catskill Mountain Railroad: The Polar Express",
