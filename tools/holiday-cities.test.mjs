@@ -895,8 +895,8 @@ test("Orlando Shakes Carol card drops passed show notes (Dec 6 read)", () => {
   const card = (today) => holidayCityPage("orlando", undefined, today).split('id="orlando-shakes-christmas-carol"')[1].split("</article>")[0];
   assert.match(card("2026-12-06"), /Talkback after the Dec 6/);
   assert.doesNotMatch(card("2026-12-07"), /Talkback|left Dec 6/);
-  assert.match(card("2026-12-07"), /shows left Dec 9, 11-13/);
+  assert.match(card("2026-12-07"), /shows left Dec 9, 11–13/);
   assert.doesNotMatch(card("2026-12-18"), /Dec 17/);
-  assert.match(card("2026-12-24"), /Show times vary by date/);
+  assert.match(card("2026-12-24"), /ticket calendar for your date/);
   assert.doesNotMatch(card("2026-12-24"), /Dec 23 at/);
 });

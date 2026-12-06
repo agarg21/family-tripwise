@@ -2238,16 +2238,16 @@
               "text": "Holiday Pajama Party night Dec 23 at 7:30 p.m.",
               "until": "2026-12-23"
             },
-            "Show times vary by date: check the ticket calendar before you go."
+            "Check the ticket calendar for your date's show time."
           ],
-          "extra_stale": "Show times vary by date: check the ticket calendar before you go.",
+          "extra_stale": "Check the ticket calendar for your date's show time.",
           "watch": [
             {
-              "text": "Ticket calendar on Dec 6: shows left Dec 6, 9, 11-13, 16-20 and 22-24; it doesn't say which dates have the 2 p.m. or the 7:30 p.m. show.",
+              "text": "Ticket calendar on Dec 6: shows left Dec 6, 9, 11–13, 16–20 and 22–24; it doesn't say which dates have the 2 p.m. or the 7:30 p.m. show.",
               "until": "2026-12-06"
             },
             {
-              "text": "Ticket calendar on Dec 6: shows left Dec 9, 11-13, 16-20 and 22-24 (none Dec 7, 8, 10, 14, 15 or 21); it doesn't say which dates have the 2 p.m. or the 7:30 p.m. show.",
+              "text": "Ticket calendar on Dec 6: shows left Dec 9, 11–13, 16–20 and 22–24; it doesn't say which dates have the 2 p.m. or the 7:30 p.m. show.",
               "from": "2026-12-07",
               "until": "2026-12-09"
             },
