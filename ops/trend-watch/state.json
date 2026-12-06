@@ -41,16 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l08d082488ff3": "2026-12-06T18:00Z",
-    "t5526dee56e0a": "2026-12-06T18:00Z",
-    "l358670983204": "2026-12-06T18:00Z",
-    "t80c482394f1d": "2026-12-06T18:00Z",
-    "leda9fc236931": "2026-12-06T18:00Z",
-    "tefc755db65cc": "2026-12-06T18:00Z",
-    "l5d38bbafcf58": "2026-12-06T18:00Z",
-    "t4557ea807f16": "2026-12-06T18:00Z",
-    "l63b31c385979": "2026-12-06T18:00Z",
-    "ta1e0d1268030": "2026-12-06T18:00Z",
     "lf3b1ae7fa22a": "2026-12-06T20:00Z",
     "t61de6abe7f29": "2026-12-06T20:00Z",
     "lb1d216722766": "2026-12-06T20:00Z",
@@ -554,9 +544,12 @@
     "l785765781d3b": "2026-12-11T16:00Z",
     "td97805198a9b": "2026-12-11T16:00Z",
     "l6707ba7c47b2": "2026-12-11T16:00Z",
-    "tccd1b53c8605": "2026-12-11T16:00Z"
+    "tccd1b53c8605": "2026-12-11T16:00Z",
+    "l599ccc37962a": "2026-12-11T19:00Z",
+    "tba8878e920b3": "2026-12-11T19:00Z"
   },
   "recent": [
+    {"k":"599ccc37962a","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/san-diego-guide/things-to-do/proper-nyenyd-petco-park/","h":"PROPER NYE/NYD: Star-studded electronic music festival returning to Petco Park","p":"2026-12-06T18:06Z","fs":"2026-12-06T19:05Z","t":"2026-12-06T18:06Z","s":8,"g":{"fit":["city:San Diego","topic:festival"],"novelty":["returning","new","published<24h"],"actionable":["date:dec. 1","place:petco park"]},"e":["petco park"],"f":"t-38190e1311","pr":"normal"},
     {"k":"6707ba7c47b2","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/photography/2026/12/06/lake-view-celebrates-hanukkah-with-menorah-car-parade","h":"Lake View celebrates Hanukkah with Menorah Car Parade","p":"2026-12-06T15:41Z","fs":"2026-12-06T16:04Z","t":"2026-12-06T15:41Z","s":4,"g":{"fit":["city:Chicago (local outlet)","topic:hanukkah,menorah,parade"],"novelty":["published<24h"],"actionable":["place:menorah car parade"]},"e":["menorah car parade"]},
     {"k":"4c16471095c9","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/national/military-news/fort-hood-survivors-families-nidal-hasan-execution/285-ff632356-5bf5-4fbd-b0cc-4da6246da07b","h":"Fort Hood survivors, families reflect on loss and justice after Nidal Hasan's execution","p":"2026-12-06T14:45Z","fs":"2026-12-06T15:04Z","t":"2026-12-06T14:45Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","family:families"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"3c36b32247a0","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/silent-japanese-bathhouse-greenwich-village-furoya/","h":"The fourth-generation family behind Japan's Michelin-listed Fukiya Ryokan is opening a Greenwich Village bathhouse that…","p":"2026-12-06T14:40Z","fs":"2026-12-06T15:04Z","t":"2026-12-06T14:40Z","s":10,"g":{"fit":["city:New York City","family:family","topic:holiday"],"novelty":["opening","published<24h"],"actionable":["place:greenwich village","price:$6"]},"b":["instagram"],"e":["greenwich village"],"f":"t-c15c62e972","pr":"normal"},
