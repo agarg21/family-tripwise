@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-06 transactions=14
-run: {id: 2026-12-06T19:04Z, started_at: 2026-12-06T19:04Z}
+run: none
 last_public_release: 7abd1e4c G19 weekly resort facts (Dec 5 read: re-quoted prices, lapsed deals dropped, weekday labels, PC/WP parking) (live)
 active: none
 
@@ -29,8 +29,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
 
 ## Last run
+- 12-06 19:04Z G09w/hold SWO Fun Card page re-read Dec 6: $104.99 Holiday Sale unchanged, 'endsdic6' file-name hint; card already drops after Dec 6, so no page change (docs/research/deal-checks-2026-12-06-seaworld-orlando.md). Many HOLDS 'due' lines are stale (TWB read Dec 5, Orlando Nutcracker Dec 2): trim per Muse Q1. NEXT: Dec 7 lapsed-card check; LEGOLAND re-reads.
 - 12-06 18:04Z G19 weekly resort facts: Dec 5 reader artifact processed; 58 stale quotes in 32 records re-quoted or dropped (lapsed BF deals), 797 facts re-dated Dec 5; new ticket $ keep Bear Creek/Santa Fe/Summit above the data bar; 'weekdays from' label; Park City + Winter Park parking rows fixed. Live 7abd1e4c. Integrity PASS_WITH_P3 (c3), persona 3.83 (4/4/4), design 4.0. NEXT: Dec 7 LEGOLAND re-reads; Dec 7 lapsed-card check.
 - 12-06 17:04Z G16 trend flag t-7ab9fc5bf1 (Mommy Poppins NYC lights itineraries): fetch not granted (no retry); roundup of displays already on the NYC Christmas page; closed, no release. resort-facts cron ran Dec 5 22:24Z (no dispatch). NEXT: G19 resort-facts artifact; Dec 7 LEGOLAND re-reads.
 - 12-06 16:04Z G16 hold Chicago Lightscape: garden main page + FAQ read Dec 6 (tickets page client_error): under $30 on many gold/blue/purple dates, $3 fee, parking $18/$25, 21+ Dec 10 + Jan 1, Santa nights now "Jingle Jam" Dec 9/16. Card observed Dec 6 (costs show to Jan 3 close). Live fc3877f6. Integrity PASS_WITH_P3, persona 3.67 (clarity 4/4/4), design 4.0 PASS; P3s fixed. AIC wreaths: no 2026 page (from Dec 13). Flags closed: t-c15c62e972 (adult spa), t-f593511a4d (Lightscape guide). NEXT: flag t-7ab9fc5bf1 (NYC lights itineraries, Mommy Poppins); resort-facts dispatch from 17:31Z; Dec 7 LEGOLAND re-reads.
 - 12-06 15:04Z G16 hold Dyker tours: booking page read Dec 6: walking $35 pp (~90 min), bus $75/seat (~4 h), no child price, 'all tickets are sold out right now' + waitlist. Card line reworded, price fresh to Jan 5. Live d421dbef. Integrity PASS_WITH_P3 (2 fixed), persona 4.1 (clarity 4/5/4), design 4.0 PASS. Open trend flag t-c15c62e972 (adult silent bathhouse, normal). NEXT: that flag; resort-facts dispatch from 17:31Z; Dec 7 LEGOLAND re-reads.
-- 12-06 14:04Z G16 hold Saks + trend flag (no release): saksfifthavenue.com 'Saks Holiday 2026' and NYC store page read Dec 6: no light show/window times or end date, so no NYC card (hold from Dec 13). Trend flag Nordic spa expansion (Secret NYC) closed: adult spa a flight from NYC, outside the NYC Christmas page's kids scope. NEXT: remaining Dec 6 holds; resort-facts dispatch from 17:31Z; Dec 7 LEGOLAND re-reads.
