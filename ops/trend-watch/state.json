@@ -41,18 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "lbb0b5a396a12": "2026-12-06T15:00Z",
-    "t502f8b83e7c1": "2026-12-06T15:00Z",
-    "l343f61be11de": "2026-12-06T15:00Z",
-    "tafb6d7bba428": "2026-12-06T15:00Z",
-    "l35f3a5234727": "2026-12-06T15:00Z",
-    "t7797087a2f37": "2026-12-06T15:00Z",
-    "lf3b64d6a5090": "2026-12-06T15:00Z",
-    "tfb377c611e70": "2026-12-06T15:00Z",
-    "la1f0f429c0d4": "2026-12-06T15:00Z",
-    "t05dabcf247c5": "2026-12-06T15:00Z",
-    "l6dd9f74d9cb7": "2026-12-06T15:00Z",
-    "t76ee617071b1": "2026-12-06T15:00Z",
     "le1710252492a": "2026-12-06T17:00Z",
     "ta4151d81f086": "2026-12-06T17:00Z",
     "l8f654fe91b73": "2026-12-06T17:00Z",
@@ -578,9 +566,18 @@
     "le6d6bd7757d7": "2026-12-11T13:00Z",
     "t281d7d9850da": "2026-12-11T13:00Z",
     "lf00384448a26": "2026-12-11T13:00Z",
-    "t28dc001d3a74": "2026-12-11T13:00Z"
+    "t28dc001d3a74": "2026-12-11T13:00Z",
+    "l3c36b32247a0": "2026-12-11T15:00Z",
+    "t81bbee21587d": "2026-12-11T15:00Z",
+    "l4c16471095c9": "2026-12-11T15:00Z",
+    "t3462ab6503c3": "2026-12-11T15:00Z",
+    "l98220821ccc8": "2026-12-11T15:00Z",
+    "t19be6f078d35": "2026-12-11T15:00Z"
   },
   "recent": [
+    {"k":"4c16471095c9","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/national/military-news/fort-hood-survivors-families-nidal-hasan-execution/285-ff632356-5bf5-4fbd-b0cc-4da6246da07b","h":"Fort Hood survivors, families reflect on loss and justice after Nidal Hasan's execution","p":"2026-12-06T14:45Z","fs":"2026-12-06T15:04Z","t":"2026-12-06T14:45Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","family:families"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"3c36b32247a0","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/silent-japanese-bathhouse-greenwich-village-furoya/","h":"The fourth-generation family behind Japan's Michelin-listed Fukiya Ryokan is opening a Greenwich Village bathhouse that…","p":"2026-12-06T14:40Z","fs":"2026-12-06T15:04Z","t":"2026-12-06T14:40Z","s":10,"g":{"fit":["city:New York City","family:family","topic:holiday"],"novelty":["opening","published<24h"],"actionable":["place:greenwich village","price:$6"]},"b":["instagram"],"e":["greenwich village"],"f":"t-c15c62e972","pr":"normal"},
+    {"k":"98220821ccc8","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/dc/2026/12/when-home-for-the-holidays-is-childrens-national-hospital/","h":"When home for the holidays is Children's National Hospital","p":"2026-12-06T13:29Z","fs":"2026-12-06T15:04Z","t":"2026-12-06T13:29Z","s":5,"g":{"fit":["city:Washington DC (local outlet)","family:children's","topic:holidays,holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"f104960525e4","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/stunning-nordic-spa-90-minute-flight-nyc-unveils-22m-epsom/","h":"This stunning Nordic spa 90-minutes from NYC unveils a $22M expansion next week — doubling in size with a steaming ther…","p":"2026-12-06T13:00Z","fs":"2026-12-06T13:04Z","t":"2026-12-06T13:00Z","s":8,"g":{"fit":["city:New York City","topic:snow"],"novelty":["unveils","new","2026","published<24h"],"actionable":["date:tuesday","price:$2"]},"f":"t-790d5f0741","pr":"normal"},
     {"k":"052b2a630dc4","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/el-ni%C3%B1o-dims-hopes-for-a-white-winter-in-nyc","h":"El Niño dims hopes for a white winter in NYC","p":"2026-12-06T13:00Z","fs":"2026-12-06T13:04Z","t":"2026-12-06T13:00Z","s":4,"g":{"fit":["city:New York City","topic:snow"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"2db2eaa50467","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/features/chicago-woman-launches-nonprofit-to-help-young-parents-find-success/","h":"'Still Possible': Chicago woman launches nonprofit to help young parents find success","p":"2026-12-06T04:02Z","fs":"2026-12-06T04:04Z","t":"2026-12-06T04:02Z","s":6,"g":{"fit":["city:Chicago","family:parents"],"novelty":["launches","published<24h"],"actionable":[]}},
@@ -597,9 +594,6 @@
     {"k":"b8f2e8b3a012","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/holiday-business-booms-in-small-space-at-the-bunuelo-factory/","h":"Holiday business booms in small space at The Buñuelo Factory","p":"2026-12-05T16:00Z","fs":"2026-12-05T16:04Z","t":"2026-12-05T16:00Z","s":7,"g":{"fit":["city:San Antonio","topic:holiday,christmas,holidays"],"novelty":["first","2026","published<24h"],"actionable":["date:december 5"]},"f":"t-30b6a3ee52","pr":"normal"},
     {"k":"9f08a20ba0e1","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/coast-guard-cutter-mackinaw-celebrates-27th-annual-christmas-ship-voyage/","h":"Coast Guard Cutter Mackinaw celebrates 27th annual Christmas Ship voyage","p":"2026-12-05T15:13Z","fs":"2026-12-05T16:04Z","t":"2026-12-05T15:13Z","s":7,"g":{"fit":["city:Chicago","family:families","topic:christmas"],"novelty":["published<24h"],"actionable":["date:saturday"]},"f":"t-e995617dca","pr":"normal"},
     {"k":"bd3850ed1a04","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/food-restaurant/2026/12/dmv-foodie-guide-collab-dinners-festivals-and-other-culinary-events-in-december/","h":"DMV Foodie Guide: Collab dinners, festivals and other culinary events in December","p":"2026-12-05T15:05Z","fs":"2026-12-05T16:04Z","t":"2026-12-05T15:05Z","s":3,"g":{"fit":["city:Washington DC (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"4177d473d616","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/obama-presidential-center-releasing-more-tickets-december-9-2026/","h":"Chicago's Obama Presidential Center is releasing its next round of tickets December 9","p":"2026-12-05T15:00Z","fs":"2026-12-05T15:04Z","t":"2026-12-05T15:00Z","s":7,"g":{"fit":["city:Chicago","topic:museum"],"novelty":["published<24h"],"actionable":["date:december 9","place:chicago's obama presidential center","price:tickets"]},"e":["chicago's obama presidential center","obama presidential center"],"f":"t-527bea9f5a","pr":"normal"},
-    {"k":"a4fa90ccc20d","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/painted-village-sky-winter-technicolor-tannersville/","h":"The 'Painted Village in the Sky' is 2 hours from Manhattan: a technicolor Main Street, frozen waterfall views and an an…","p":"2026-12-05T14:40Z","fs":"2026-12-05T15:04Z","t":"2026-12-05T14:40Z","s":7,"g":{"fit":["city:New York City","topic:festival,snow"],"novelty":["new","published<24h"],"actionable":["place:painted village"]},"b":["instagram"],"e":["painted village"],"f":"t-80b6933730","pr":"normal"},
-    {"k":"6f90d4813b13","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/lake-eola-5k-benefitting-share-your-christmas/74619671","h":"SUNDAY: Lake Eola 5K benefiting Share Your Christmas","p":"2026-12-05T14:23Z","fs":"2026-12-05T15:04Z","t":"2026-12-05T14:23Z","s":5,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["published<24h"],"actionable":["date:sunday"]}},
-    {"k":"8b65c04f6c18","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/even-when-the-weathers-frightful-these-nyc-holiday-markets-are-delightful","h":"Even when the weather's frightful, these NYC holiday markets are delightful","p":"2026-12-05T13:00Z","fs":"2026-12-05T13:04Z","t":"2026-12-05T13:00Z","s":6,"g":{"fit":["city:New York City","topic:holiday,holiday market,christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve","place:union square holiday market"]},"e":["union square holiday market"]}
+    {"k":"4177d473d616","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/obama-presidential-center-releasing-more-tickets-december-9-2026/","h":"Chicago's Obama Presidential Center is releasing its next round of tickets December 9","p":"2026-12-05T15:00Z","fs":"2026-12-05T15:04Z","t":"2026-12-05T15:00Z","s":7,"g":{"fit":["city:Chicago","topic:museum"],"novelty":["published<24h"],"actionable":["date:december 9","place:chicago's obama presidential center","price:tickets"]},"e":["chicago's obama presidential center","obama presidential center"],"f":"t-527bea9f5a","pr":"normal"}
   ]
 }
