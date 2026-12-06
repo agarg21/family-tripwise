@@ -80,3 +80,20 @@ test("a day's row is its last read with a gradable field, not a later all-Can't-
   assert.equal((html.match(/<tr><th scope="row">/g) ?? []).length, 1, "a day with no clear read gets no row");
   assert.match(html, /Tue Nov 24<\/th><td class="cam-grade-watch">Thin or patchy/);
 });
+
+test("retracted fields (snowcam DR4) are dropped from history; a read left with no gradable field is skipped", () => {
+  const r = { ...resortData().resorts["mount-snow"], name: "Mount Snow", tz: "America/New_York" };
+  const good = { fields: { snow_cover: { value: "good", conf: 0.9 } } };
+  const latest = { resorts: {}, retracted: { "mount-snow": { "2026-11-24T21:00:00Z": ["snow_cover"], "2026-11-23T21:00:00Z": ["snow_cover", "snowmaking"] } } };
+  const entries = buildHistory([snap("2026-11-24T15:00:00Z", good), snap("2026-11-24T21:00:00Z"), snap("2026-11-23T21:00:00Z"), latest])["mount-snow"];
+  assert.deepEqual(entries.find((x) => x.read_at === "2026-11-24T21:00:00Z").fields, { snowmaking: { value: "on", conf: 0.9 } });
+  const html = camHistory(r, entries, new Date("2026-11-24T23:00:00Z"));
+  assert.match(html, /Tue Nov 24<\/th><td class="cam-grade-good">Good/, "the day's earlier, unretracted cover read shows");
+  assert.doesNotMatch(html, /Thin or patchy/);
+  assert.doesNotMatch(html, /Mon Nov 23/, "a read with every gradable field retracted gives no row");
+  // Lists for one read merge across snapshots.
+  const two = buildHistory([snap("2026-11-24T21:00:00Z"), { resorts: {}, retracted: { "mount-snow": { "2026-11-24T21:00:00Z": ["snow_cover"] } } }, { resorts: {}, retracted: { "mount-snow": { "2026-11-24T21:00:00Z": ["snowmaking"] } } }])["mount-snow"];
+  assert.deepEqual(two[0].fields, {});
+  // Malformed lists are ignored, not fatal.
+  assert.deepEqual(buildHistory([snap("2026-11-24T15:00:00Z"), { resorts: {}, retracted: { "mount-snow": ["x"] } }, { retracted: [] }])["mount-snow"][0].fields, snap("x").resorts["mount-snow"].fields);
+});

@@ -394,12 +394,32 @@ export function buildHistory(snapshots) {
   // A read any snapshot marked unpublishable is withdrawn everywhere (integrity P3, 11-25).
   const withdrawn = new Set();
   for (const snap of snapshots ?? []) for (const [key, f] of Object.entries(snap?.resorts ?? {})) if (f && f.publish !== true && f.read_at) withdrawn.add(`${key} ${f.read_at}`);
+  // Retracted fields (snowcam DR4, 12-04; contract in docs/plan/resort-conditions-pages.md): resort -> earlier
+  // read_at -> field names whose published value was a known artifact. Treated as never published; any
+  // snapshot's list counts (entries stay 7 days, longer than the table). Only `fields` are filtered: history
+  // rows show grades only; `status`/`line` of a partly retracted read must never be shown (integrity P3).
+  const retracted = new Map();
+  for (const snap of snapshots ?? []) {
+    const r = snap?.retracted;
+    if (!r || typeof r !== "object" || Array.isArray(r)) continue;
+    for (const [key, reads] of Object.entries(r)) {
+      if (!reads || typeof reads !== "object" || Array.isArray(reads)) continue;
+      for (const [at, names] of Object.entries(reads)) {
+        if (!Array.isArray(names)) continue;
+        const set = retracted.get(`${key} ${at}`) ?? new Set();
+        for (const n of names) set.add(String(n));
+        retracted.set(`${key} ${at}`, set);
+      }
+    }
+  }
   for (const snap of snapshots ?? []) {
     for (const [key, f] of Object.entries(snap?.resorts ?? {})) {
       if (!f || f.publish !== true || !f.cams_used || !Object.hasOwn(STATUSES, String(f.status)) || f.status === "No read" || f.status === "Closed") continue;
       if (withdrawn.has(`${key} ${f.read_at}`)) continue;
       if (!Number.isFinite(Date.parse(f.read_at ?? ""))) continue;
-      (out[key] ??= new Map()).set(f.read_at, { read_at: f.read_at, status: f.status, line: String(f.line ?? ""), fields: f.fields ?? {} });
+      const gone = retracted.get(`${key} ${f.read_at}`);
+      const fields = gone ? Object.fromEntries(Object.entries(f.fields ?? {}).filter(([name]) => !gone.has(name))) : f.fields ?? {};
+      (out[key] ??= new Map()).set(f.read_at, { read_at: f.read_at, status: f.status, line: String(f.line ?? ""), fields });
     }
   }
   return Object.fromEntries(Object.entries(out).map(([k, m]) => [k, [...m.values()].sort((a, b) => Date.parse(b.read_at) - Date.parse(a.read_at))]));
