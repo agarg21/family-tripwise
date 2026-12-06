@@ -89,4 +89,7 @@ test("kids facts show a repeated source once per run of same-source facts", () =
   // A different read date is a different observation: both keep their source.
   const dated = kidsFacts([f("Ages 3 and up.", "https://a.example/lessons", "2026-11-20"), f("Cub Club ages 6 to 12.", "https://a.example/lessons")]);
   assert.equal((dated.match(/href="https:\/\/a\.example\/lessons"/g) ?? []).length, 2);
+  // Same source, not side by side (A, B, A): each keeps its link.
+  const split = kidsFacts([f("Ages 3 and up.", "https://a.example/lessons"), f("Half days for 4 to 5.", "https://a.example/kids"), f("Cub Club ages 6 to 12.", "https://a.example/lessons")]);
+  assert.equal((split.match(/href="https:\/\/a\.example\/lessons"/g) ?? []).length, 2);
 });
