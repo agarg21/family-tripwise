@@ -32,28 +32,28 @@
       "text": "Kids ages 4 and under get free slope access.",
       "quote": "Kids ages 4 and under enjoy complimentary slope access",
       "url": "https://www.beechmountainresort.com/winter-slope-tickets/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Traxx ski and Learn to Ride snowboard programs are for ages 6 to 12.",
       "quote": "Ages 6–12: Traxx Ski or Snowboard Learn to Ride",
       "url": "https://www.beechmountainresort.com/lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Group first-time lessons are for ages 8 and older.",
       "quote": "Ages 8+: Group First-Time Lesson",
       "url": "https://www.beechmountainresort.com/lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "childcare",
       "text": "Children 3 and under can't take lessons, and the resort has no childcare.",
       "quote": "and childcare is not available at the resort.",
       "url": "https://www.beechmountainresort.com/lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_price",
@@ -62,7 +62,7 @@
       "price_basis": "per child, Traxx full-day ski program ages 6-12, includes rentals, slope ticket, lunch; price as listed on lessons page",
       "quote": "Traxx ($200) – Rentals, Slope Ticket, Lunch, and Instruction",
       "url": "https://www.beechmountainresort.com/lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_price",
@@ -71,7 +71,7 @@
       "price_basis": "per person, one-hour group first-time lesson; rentals and slope ticket sold separately",
       "quote": "Group Lessons ($45) – 1 hour of instruction",
       "url": "https://www.beechmountainresort.com/lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
@@ -80,14 +80,14 @@
       "price_basis": "per student or teacher, 8-hour flex ticket, only on snow days when their K-12 school is closed; excludes Christmas period, MLK Day and Presidents Day; rentals $15",
       "quote": "On snow days, students and teachers from closed K-12 schools ski for just $22, and ski or board rentals are only $15! Offer is valid for an 8-hour flex ticket and excludes the Christmas holiday period, Martin Luther King Day, and Presidents Day.",
       "url": "https://www.beechmountainresort.com/specials/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "Unlimited Season Pass holders get 3 free slope tickets at each partner resort, no blackout dates.",
       "quote": "Show your Beech Mountain Resort Unlimited Season Pass and receive 3 free slope tickets at each of the following partner resorts, no blackout dates:",
       "url": "https://www.beechmountainresort.com/season-passes/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "publish": true,

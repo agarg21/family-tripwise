@@ -49,72 +49,72 @@
    "text": "Park City lists its child lift ticket age group as ages 5 to 12.",
    "quote": "Child (Ages 5 - 12)",
    "url": "https://www.parkcitymountain.com/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "lesson_ages",
    "text": "Park City's youngest lessons are for ages 3 to 4.",
    "quote": "Ages 3-4: Half Day Lessons (Canyons Village)",
    "url": "https://www.parkcitymountain.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "childcare",
    "text": "Little Adventures Children's Center takes kids from 6 weeks to 6 years old.",
    "quote": "Little Adventures Children's Center at Canyons Village welcomes kids 6 weeks to 6 years of age.",
    "url": "https://www.parkcitymountain.com/plan-your-trip/childcare.aspx",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "parking",
-   "text": "Mountain Village parking reservations are free November 20 to December 4, then $29.",
+   "text": "Mountain Village paid reservation parking is $29 from December 14 to April 3.",
    "value": "$29",
-   "price_basis": "Per vehicle, Mountain Village surface-lot reservation, December 5 to April 3",
-   "quote": "Paid Reservation Parking - $29*: December 5 – April 3",
+   "price_basis": "Per vehicle, Mountain Village surface-lot reservation, December 14 to April 3",
+   "quote": "Paid Reservation Parking - $29*: December 14 – April 3",
    "url": "https://www.parkcitymountain.com/explore-the-resort/about-the-resort/getting-here.aspx",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "parking",
    "text": "Mountain Village lots are free early season but still need an advance reservation.",
    "quote": "All Mountain Village lots are free early season BUT still require an advanced reservation",
    "url": "https://www.parkcitymountain.com/explore-the-resort/about-the-resort/getting-here.aspx",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "deal",
    "text": "Epic Pass sale ends December 7.",
    "quote": "Unlock the maximum savings with an Epic Pass. Hurry, sale ends December 7.",
    "url": "https://www.parkcitymountain.com/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "season_pass",
    "text": "Epic Pass holders get 20% off food, lodging, group lessons and more at Park City.",
    "quote": "As an Epic Pass holder, you get benefits like 20% off food, lodging, group lessons and more.",
    "url": "https://www.parkcitymountain.com/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "nearest_airport",
    "text": "Park City says non-stop flights from over 70 U.S. cities reach Salt Lake City International.",
    "quote": "non-stop flights from over 70 U.S. cities into Salt Lake City International airport",
    "url": "https://www.parkcitymountain.com/explore-the-resort/about-the-resort/getting-here.aspx",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "shuttle",
    "text": "Park City runs a free public transit system around town.",
    "quote": "getting around town is easy thanks to our free, bio-diesel, bike and ski-friendly public transportation system.",
    "url": "https://www.parkcitymountain.com/explore-the-resort/about-the-resort/getting-here.aspx",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "beginner_area",
    "text": "The resort lists gentle beginner slopes and supervised play zones.",
    "quote": "Yes! The resort features gentle beginner slopes, acclaimed ski schools, family-friendly dining & shopping options, supervised play zones, and kid-friendly events year-round.",
    "url": "https://www.parkcitymountain.com/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   }
  ],
  "blocked": [

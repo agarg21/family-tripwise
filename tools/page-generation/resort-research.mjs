@@ -138,7 +138,8 @@ export function costCard(rec, facts) {
   const check = tix ? ` <a href="${e(tix)}">${poss(name)} ticket page</a>` : ` ${poss(name)} ticket page`;
   const tp = ticketPrices(facts);
   if (tp.any) {
-    const from = (f) => (/\bfrom\b|starting/i.test(`${f.price_basis} ${f.text}`) ? "from " : "");
+    // A weekday-only "from" price says so (persona P2 12-06, Bear Creek: weekends cost more).
+    const from = (f) => (/\bfrom\b|starting/i.test(`${f.price_basis} ${f.text}`) ? (/\bweekdays?\b/i.test(f.text) ? "weekdays from " : "from ") : "");
     const n = (f) => `$${dollars(f.value ?? f.text).toLocaleString("en-US")}`;
     const ages = tp.c && (String(`${tp.c.text} ${tp.c.price_basis}`).match(/\(?(?:ages?\s*)?(\d{1,2}\s*[-–]\s*\d{1,2})\)?/i)?.[1]?.replace(/\s*[-–]\s*/, "–") ?? String(`${tp.c.text} ${tp.c.price_basis}`).match(/\b(\d{1,2} and (?:under|younger))\b/i)?.[1]);
     const tile = (label, f) => `<div><p>${label}</p><p><strong>${f ? `${from(f)}${n(f)}` : "Not listed"}</strong></p></div>`;

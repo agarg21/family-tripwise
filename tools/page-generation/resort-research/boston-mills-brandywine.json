@@ -35,56 +35,56 @@
       "text": "Lift tickets list Child as ages 5-12 and Adult as ages 13-64.",
       "quote": "Child (Ages 5 - 12)",
       "url": "https://www.bmbw.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Child group lessons are listed for ages 3-6 and 7-14.",
       "quote": "Child (Ages 3 - 6)",
       "url": "https://www.bmbw.com/plan-your-trip/ski-and-ride-lessons.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Group lessons for ages 7-14 are listed as a child lesson group.",
       "quote": "Child (Ages 7 - 14)",
       "url": "https://www.bmbw.com/plan-your-trip/ski-and-ride-lessons.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "Epic Pass holders get 20% off food, lodging and group lessons through Epic Mountain Rewards.",
       "quote": "As an Epic Pass holder, you get benefits like 20% off food, lodging, group lessons and more. See our",
       "url": "https://www.bmbw.com/plan-your-trip/ski-and-ride-lessons.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "beginner_area",
       "text": "The resort describes gentle, forgiving beginner terrain and a large rental fleet.",
       "quote": "Boston Mills/Brandywine is the perfect place to learn to love snow and get introduced to the sport! Our resort offers gentle and forgiving beginner terrain, passionate and patient instructors to get you acclimated, and we offer a massive fleet of rental equipment to get you outfitted with either skis or a snowboard!",
       "url": "https://www.bmbw.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "tubing",
       "text": "Polar Blast Snow Tubing is family friendly and sits next to Brandywine, sharing its driveway.",
       "quote": "Polar Blast Snow Tubing Park",
       "url": "https://www.bmbw.com/explore-the-resort/about-the-resort/getting-here.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "parking",
       "text": "Boston Mills parking is in front of the lodge off Riverview Road, with all spaces open to guests.",
       "quote": "Boston Mills parking can be found directly in front of the lodge off Riverview Road. All spaces are available for guest parking!",
       "url": "https://www.bmbw.com/explore-the-resort/about-the-resort/getting-here.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "drive_estimate",
       "text": "The two resorts are about five minutes apart by car, and lift tickets work at both.",
       "quote": "The resorts are located approximately five minutes apart by car and your lift tickets and season passes are valid at both Boston Mills and Brandywine. We are conveniently located near Cleveland and Akron, for a perfect family winter destination.",
       "url": "https://www.bmbw.com/explore-the-resort/about-the-resort/getting-here.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "publish": true,

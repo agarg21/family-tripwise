@@ -30,21 +30,21 @@
       "text": "Juniors are ages 6-12. Children age 5 and under get free slope access with an accompanying adult holding a same-session ticket.",
       "quote": "Juniors are age 6-12. Children age 5 and under receive free slope access with an accompanying adult with same-session ticket.",
       "url": "https://appskimtn.com/ski-tickets",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "kids_ski_free",
       "text": "Children age 5 and under get free slope access with an accompanying adult who has a same-session ticket.",
       "quote": "Juniors are age 6-12. Children age 5 and under receive free slope access with an accompanying adult with same-session ticket.",
       "url": "https://appskimtn.com/ski-tickets",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Beginner group lessons are for ages 6 and up, in small classes taught on beginner terrain.",
       "quote": "Ages 6 and up.",
       "url": "https://appskimtn.com/lessons",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_price",
@@ -53,21 +53,21 @@
       "price_basis": "Per person, Beginner 1 one-hour group lesson, as listed on the lessons page.",
       "quote": "$37 per person",
       "url": "https://appskimtn.com/lessons",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Skiwee and Cruiser Camp are for skiers age 4-10 and snowboarders ages 7-12.",
       "quote": "Skiwee and Cruiser Camp programs are designed to teach beginning skiers and snowboarders. These are instruction and play programs for skiers age 4-10 and snowboarders ages 7-12.",
       "url": "https://appskimtn.com/lessons",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "childcare",
       "text": "The nursery is for children ages 1-4.",
       "quote": "The nursery is for children ages 1-4.",
       "url": "https://appskimtn.com/nursery",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_price",
@@ -76,14 +76,14 @@
       "price_basis": "Per person, 1-hour private lesson, as listed on the lessons page.",
       "quote": "— $81 per person",
       "url": "https://appskimtn.com/lessons",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "tubing",
-      "text": "Appalachian Ice Arena opens for ice skating Friday, Nov 27, with daily sessions.",
-      "quote": "The Appalachian Ice Arena will open on a regular schedule for Ice Skating on Friday, Nov 27. Sessions are offered daily from Noon-2pm, 3-5pm and every evening from 7-9pm. The […]",
+      "text": "The Appalachian Ice Arena is open for ice skating, with sessions Noon-2pm, 3-5pm and 7-9pm.",
+      "quote": "The Appalachian Ice Arena is open on a regular schedule with sessions offered from Noon-2pm, 3-5pm and 7-9pm.",
       "url": "https://appskimtn.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "publish": true,

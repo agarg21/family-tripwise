@@ -33,84 +33,84 @@
       "text": "Child group lessons are listed by age group, starting with ages 3-4.",
       "quote": "Child (Ages 3 - 4)",
       "url": "https://www.skicb.com/plan-your-trip/ski-and-ride-lessons.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Child group lessons for first-timers and beginners are for ages 7 to 14.",
       "quote": "Focused on first-timer and beginner skills for ages 7+.",
       "url": "https://www.skicb.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Private lessons for 3-year-olds are 1 hour for one child; 2-hour private lessons are for ages 4 and above.",
       "quote": "Private lessons for children age 3 years old are 1 hour and limited to 1 participant",
       "url": "https://www.skicb.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "All children must be potty trained to take ski school lessons.",
       "quote": "Yes, all children are required to be potty trained to participate in Ski and Ride School lessons.",
       "url": "https://www.skicb.com/plan-your-trip/ski-and-ride-lessons.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "childcare",
       "text": "Crested Butte Mountain Resort does not offer childcare services.",
       "quote": "Crested Butte Mountain Resort does not offer childcare services.",
       "url": "https://www.skicb.com/explore-the-resort/about-the-resort/crested-butte-basecamp.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "child_ticket_ages",
       "text": "Epic Pass children's ages are listed as 0-12.",
       "quote": "Children (Ages 0-12)",
       "url": "https://www.skicb.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "Crested Butte promotes the Epic Pass, with a pass sale ending December 7.",
       "quote": "Unlock the maximum savings with an Epic Pass. Hurry, sale ends December 7.",
       "url": "https://www.skicb.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
       "text": "Cyber Sale offers up to 35% off lodging, sale ends December 7.",
       "quote": "Save up to 35% on lodging during the Cyber Sale. Unlock the maximum savings with an Epic Pass. Hurry, sale ends December 7.",
       "url": "https://www.skicb.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
       "text": "Lesson deal: 20% off the third consecutive day of child group lessons and the second day of adult group lessons.",
       "quote": "Save 20% on your third day of Child Group Lessons and your second day of Adult Group Lessons - and every consecutive day after!",
       "url": "https://www.skicb.com/plan-your-trip/ski-and-ride-lessons.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "nearest_airport",
       "text": "Gunnison-Crested Butte Regional Airport (GUC) is 30-40 minutes from Crested Butte.",
       "quote": "Gunnison-Crested Butte Regional Airport (GUC) is located 30-40 minutes from Crested Butte in Gunnison, CO and is serviced by both American Airlines and United Airlines.",
       "url": "https://www.skicb.com/explore-the-resort/about-the-resort/getting-here.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "shuttle",
       "text": "The Mountain Express and Gunnison Valley RTA buses are free and stop at the base area.",
-      "quote": "The Gunnison RTA and Mountain Express are both free and drop you off right in the base area \u2013 closer than any parking lot could get you.",
+      "quote": "The Gunnison RTA and Mountain Express are both free and drop you off right in the base area – closer than any parking lot could get you.",
       "url": "https://www.skicb.com/explore-the-resort/about-the-resort/crested-butte-basecamp.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "parking",
       "text": "The Lodge at Mountaineer Square offers heated day parking for $30 per vehicle.",
       "quote": "The Lodge at Mountaineer Square offers heated day parking for $30 per vehicle.",
       "url": "https://www.skicb.com/explore-the-resort/about-the-resort/getting-here.aspx",
-      "observed_on": "2026-11-29",
+      "observed_on": "2026-12-05",
       "value": "$30",
       "price_basis": "Per vehicle, heated day parking at Lodge at Mountaineer Square garage"
     }

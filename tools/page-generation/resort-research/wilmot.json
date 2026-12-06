@@ -30,23 +30,23 @@
       "text": "Child lift tickets are ages 5-12; adult/teen tickets ages 13-64; seniors 65+.",
       "quote": "Child (Ages 5 - 12)",
       "url": "https://www.wilmotmountain.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "child_ticket_ages",
       "text": "Adult lift ticket age group is 13 to 64.",
       "quote": "Adult (Ages 13 - 64)",
       "url": "https://www.wilmotmountain.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
-      "text": "Night skiing: $39 lift tickets and $12 rentals online, select Fridays in Jan and Feb, 3-9pm.",
-      "value": "$39",
-      "price_basis": "night lift ticket, online price, select Fridays in January and February 3-9pm; $12 is the online rental price; per person not stated",
-      "quote": "Take a study break and hit the slopes on select Fridays from 3-9pm in Jan & Feb. $39 night lift tickets and $12 rentals online.",
+      "text": "Friday night skiing: $45 lift tickets and $12 rentals bought online, every non-holiday Friday this season.",
+      "value": "$45",
+      "price_basis": "Per person, Friday night lift ticket and rental, bought online, non-holiday Fridays",
+      "quote": "Enjoy night skiing with only $45 lift tickets and $12 rentals when purchased online. Every Friday (non-holiday) through the season.",
       "url": "https://www.wilmotmountain.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
@@ -55,56 +55,56 @@
       "price_basis": "saving on gear rental when booked online; unit and gear type not stated",
       "quote": "Rent your gear online and save $11 this winter!",
       "url": "https://www.wilmotmountain.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "Epic Pass holders get 20% off food, lodging, group lessons and more at Wilmot.",
       "quote": "As an Epic Pass holder, you get benefits like 20% off food, lodging, group lessons and more.",
       "url": "https://www.wilmotmountain.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Child group lessons are for ages 3-4 and ages 5-12; adult lessons ages 13+.",
       "quote": "Child (Ages 3 - 4)",
       "url": "https://www.wilmotmountain.com/plan-your-trip/ski-and-ride-lessons.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Private lessons for 3-year-olds are 1 hour and limited to 1 participant.",
       "quote": "Private lessons for children age 3 years old are 1 hour and limited to 1 participant",
       "url": "https://www.wilmotmountain.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "parking",
       "text": "Ski parking is anywhere in the main lot by the ski lodge; tubing has its own lot at the Tubing Lodge.",
       "quote": "Ski & Snowboard parking is located anywhere in the main lot by the ski lodge.",
       "url": "https://www.wilmotmountain.com/explore-the-resort/about-the-resort/getting-here.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "tubing",
       "text": "Tubing parking is at the Tubing Lodge a quarter mile south of the ski lodge entrance on Fox River Rd.",
       "quote": "Tubing parking is located at the Tubing Lodge located &frac14; mile South of ski lodge entrance on Fox River Rd.",
       "url": "https://www.wilmotmountain.com/explore-the-resort/about-the-resort/getting-here.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "drive_estimate",
       "text": "Wilmot is an hour north of Chicago and 45 minutes south of Milwaukee, on the IL/WI state line.",
       "quote": "Wilmot Mountain is an hour north of Chicago and 45 minutes south of Milwaukee.",
       "url": "https://www.wilmotmountain.com/explore-the-resort/about-the-resort/getting-here.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "nearest_airport",
       "text": "Milwaukee Mitchell International Airport is 50 minutes north; O'Hare is 60 minutes south.",
       "quote": "Located 50 minutes north of Wilmot Mountain",
       "url": "https://www.wilmotmountain.com/explore-the-resort/about-the-resort/getting-here.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "blocked": [],

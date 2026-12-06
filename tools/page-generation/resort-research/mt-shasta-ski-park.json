@@ -26,21 +26,21 @@
       "text": "Lift ticket ages: Adult 13-64, Senior 65+, Junior 8-12, and Pup 7 and under.",
       "quote": "Adult = 13 - 64 | Senior = 65+ | Junior = 8 - 12 | Pup = 7 & Under",
       "url": "https://www.skipark.com/winter/lift-tickets-1",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "The 26/27 Indy Add-On Pass is on sale for Mt. Shasta Ski Park passholders.",
       "quote": "The 26/27 Indy Add-On Pass is now on sale.",
       "url": "https://www.skipark.com/winter/season-passes",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "A Mt. Shasta season pass includes 3 free days at 18 additional Western US winter destinations.",
       "quote": "Receive 3 FREE days at 18 additional premier winter destinations around the Western US with your Mt. Shasta Ski Park season pass.",
       "url": "https://www.skipark.com/winter/season-passes",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
@@ -49,7 +49,7 @@
       "price_basis": "per person, one lift ticket, any day, active duty, veterans and retired military with ID",
       "quote": "We are proud to offer $50 lift tickets any day of the week to all active duty, veterans, and retired military personnel with ID.",
       "url": "https://www.skipark.com/winter/lift-tickets-1",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "blocked": [],

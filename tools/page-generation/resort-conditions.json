@@ -1557,8 +1557,8 @@
           "until": "2026-11-30"
         },
         {
-          "label": "Kids ski free",
-          "text": "Multi-Week Lessons (four full days on four weekends) come with a free lift ticket, per the lessons page. The free ticket with group lessons and 5-packs had a Nov 30 book-by date; ask before counting on it.",
+          "label": "Free ticket with lessons",
+          "text": "Multi-Week Lessons (four full days on four weekends) come with a free lift ticket, per the lessons page.",
           "source": "lessons",
           "replaces": "kids_ski_free"
         },
@@ -1593,12 +1593,12 @@
         },
         {
           "label": "Village Parking Garage, full day",
-          "value": "$55 Sat–Sun, $45 Mon–Fri ($25 from noon)",
+          "value": "$50 Sat–Sun, $40 Mon–Fri ($25 from noon; read Dec 5)",
           "source": "getting-here"
         },
         {
           "label": "Vintage Lot, full day",
-          "value": "$40 weekends and holidays, $15 Mon–Fri",
+          "value": "$35 weekends and holidays, $10 Mon–Fri (read Dec 5)",
           "source": "getting-here"
         },
         {
@@ -2105,8 +2105,8 @@
           "source": "childcare"
         },
         {
-          "label": "Mountain Village surface lots, from Dec 5",
-          "value": "$29 a car with a reservation (free reservation until then; free after noon)",
+          "label": "Mountain Village surface lots, from Dec 14",
+          "value": "$29 a car with a reservation (free early-season reservation Nov 20 to Dec 13; free after noon; read Dec 5)",
           "source": "getting-here"
         },
         {
@@ -2120,7 +2120,7 @@
           "source": "getting-here"
         }
       ],
-      "price_basis": "Childcare rates are the winter session table, paid daily, so read them per child per day; the page doesn't say whether the extended-day fee is per day. Parking rates are per car per day. The parking page gives Dec 5 in one place and Dec 12 in another for when paid reservations start, and noon or 1pm for the reservation cut-off.",
+      "price_basis": "Childcare rates are the winter session table, paid daily, so read them per child per day; the page doesn't say whether the extended-day fee is per day. Parking rates are per car per day. On Dec 5 the parking page listed free early-season reservations Nov 20 to Dec 13 and paid ones from Dec 14, though its FAQ still said paid from Dec 5; it gives noon or 1pm for the reservation cut-off.",
       "unpriced": "Park City's pages we could read show childcare and parking rates but no lift ticket or lesson prices, so we can't sum a family-of-4 day; check live.",
       "getting_heading": "Getting there from Salt Lake City",
       "getting_there": [

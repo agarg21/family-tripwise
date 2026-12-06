@@ -53,14 +53,14 @@
       "text": "Salt Lake City airport is the closest, 32 miles away, about 45 minutes in ideal road conditions.",
       "quote": "Salt Lake International Airport (SLC) is the closest airport, conveniently located 32 miles away. Travel time from the airport to Alta is approximately 45 minutes under ideal road conditions.",
       "url": "https://www.alta.com/plan-your-trip",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "parking",
       "text": "Paid parking reservations are required Friday to Sunday and holiday periods from 8am to 1pm.",
       "quote": "Paid parking reservations are required at Alta Friday–Sunday & holiday periods from 8am–1pm.",
       "url": "https://www.alta.com/plan-your-trip",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "parking",
@@ -69,28 +69,28 @@
       "price_basis": "parking reservation discount at checkout when you have a full-day lift ticket purchased online; amount as stated on the ticket shop page",
       "quote": "Your parking key will provide a $15 savings at checkout",
       "url": "https://shop.alta.com/lift-tickets",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "Alta's tickets and passes menu lists Ikon and Mountain Collective.",
       "quote": "Ikon and Mountain Collective",
       "url": "https://www.alta.com/plan-your-trip",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "beginner_area",
       "text": "Beginner-area lift tickets are for Alta's Sunnyside lift.",
       "quote": "Beginner Area Lift Tickets and Sunnyside At 3 Lift Tickets provide skiing at Alta's Sunnyside lift.",
       "url": "https://shop.alta.com/lift-tickets",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "shuttle",
       "text": "Alta lists the UTA Ski Bus and private airport shuttles as ways to get there.",
       "quote": "Transportation options to get you to and from Alta—from the UTA Ski Bus to private airport shuttles.",
       "url": "https://www.alta.com/plan-your-trip",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "publish": true,

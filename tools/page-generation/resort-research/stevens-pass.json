@@ -46,14 +46,14 @@
       "text": "Child group lessons list ages 3 to 6 and ages 7 to 14 groups.",
       "quote": "Child (Ages 3 - 6)",
       "url": "https://www.stevenspass.com/plan-your-trip/ski-and-ride-lessons.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "child_ticket_ages",
       "text": "The lift ticket age selector lists Child as ages 7 to 12.",
       "quote": "Child (Ages 7 - 12)",
       "url": "https://www.stevenspass.com/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "parking",
@@ -62,7 +62,7 @@
       "price_basis": "per vehicle, paid reservation on peak weekends and holidays when reservations are required before 10am; carpools free",
       "quote": "Paid: $20 for vehicles that do not meet carpool requirements",
       "url": "https://www.stevenspass.com/explore-the-resort/about-the-resort/getting-here-and-parking.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "parking",
@@ -70,35 +70,35 @@
       "price_basis": "free, peak weekend and holiday parking reservations",
       "quote": "Free: Carpools (4+ people or a single adult with two kids 12 and under)",
       "url": "https://www.stevenspass.com/explore-the-resort/about-the-resort/getting-here-and-parking.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "drive_estimate",
       "text": "Stevens Pass lists Seattle as 78 miles and 2 to 2.5 hours away.",
       "quote": "From Seattle: 78 miles; 2 -2.5 hours",
       "url": "https://www.stevenspass.com/explore-the-resort/about-the-resort/getting-here-and-parking.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "shuttle",
       "text": "A shuttle runs only from the Yodelin satellite lot, and only when needed.",
       "quote": "At this time, shuttle service is limited to satellite lots at Yodelin and only when needed.",
       "url": "https://www.stevenspass.com/explore-the-resort/about-the-resort/getting-here-and-parking.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
       "text": "Epic Pass holders save 20% on group lessons with Epic Mountain Rewards.",
       "quote": "Pass Holders save 20% off group lessons with Epic Mountain Rewards.",
       "url": "https://www.stevenspass.com/plan-your-trip/ski-and-ride-lessons/first-timers.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "deal",
       "text": "Save 20% on the third day of child group lessons and second day of adult lessons, and every consecutive day after.",
       "quote": "Save 20% on your third day of Child Group Lessons and your second day of Adult Group Lessons - and every consecutive day after!",
       "url": "https://www.stevenspass.com/plan-your-trip/ski-and-ride-lessons.aspx",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "publish": true,

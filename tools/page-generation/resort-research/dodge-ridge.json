@@ -32,7 +32,7 @@
       "text": "Lessons are offered for anyone ages 4 and up.",
       "quote": "We offer programs for anyone ages 4 and up.",
       "url": "https://dodgeridge.com/lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_price",
@@ -41,7 +41,7 @@
       "price_basis": "per person, ages 13+ adult/teen group lesson, discounted rate for guests with their own pass or ticket and own gear; call the office to apply",
       "quote": "No, we offer a discount for anyone 13 and up that has their own season pass/lift ticket AND their own gear. Please let us know by giving our office a call to apply that discount to your lesson. The lesson will cost $100 after the discount.",
       "url": "https://dodgeridge.com/lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "parking",
@@ -50,21 +50,21 @@
       "price_basis": "per vehicle, preferred paid parking, Motherlode Lot, Saturdays, Sundays and holidays",
       "quote": "in our Motherlode Lot on Saturdays, Sundays and holidays for $40 per vehicle, on a first-come, first-served basis.",
       "url": "https://dodgeridge.com/how-to-get-here/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "The Cali Pass covers Dodge Ridge, Bear Valley, China Peak and Mountain High, plus 3 free days at 14 more West Coast resorts.",
       "quote": "Get unlimited access to Dodge Ridge, Bear Valley, China Peak, and Mountain High, plus get 3 FREE days at 14 more West Coast resorts.",
       "url": "https://dodgeridge.com/winter-tickets-passes/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "Child season pass for ages 5 and under is free with an adult, teen, military or senior season pass, limit 2 per paid pass.",
       "quote": "(Must be 5 or under as of Jan 1, 2027 to be eligible. Free with purchase of Adult / Teen, Military or Senior Season Pass. $99 without a paid pass – Limit 2 free Child passes per paid pass)",
       "url": "https://dodgeridge.com/winter-tickets-passes/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "blocked": [],

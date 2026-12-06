@@ -22,26 +22,17 @@
   "facts": [
     {
       "field": "kids_ski_free",
-      "text": "Skiers and riders ages 6 and under ski free.",
-      "quote": "Young skiers and riders (ages 6 and under) can join in on the fun at no cost!",
+      "text": "Children ages 6 and under ski free (a ticket is still required).",
+      "quote": "Children ages 6 and under ski free with",
       "url": "https://www.greekpeak.net/lift-tickets/",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "deal",
-      "text": "All-day lift tickets are $48 every Tuesday.",
-      "value": "$48",
-      "price_basis": "per all-day lift ticket, every Tuesday, Weekly Lift Ticket Specials",
-      "quote": "$48 lift tickets all day long",
-      "url": "https://www.greekpeak.net/ski-ride/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Group lessons are for ages 6 and up; lift access and rentals are sold separately.",
       "quote": "Lessons are available for ages 6+ and may include other participants with similar ability levels. Lift access and rental equipment are sold separately.",
       "url": "https://www.greekpeak.net/ski-ride/lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_price",
@@ -50,42 +41,51 @@
       "price_basis": "per person, 1.5-hour group lesson; lift access and rental sold separately",
       "quote": "1½-Hour Lesson — $170 per person",
       "url": "https://www.greekpeak.net/ski-ride/lessons/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "beginner_area",
-      "text": "The Beginner Area Pass covers gentle beginner slopes and Chair #3.",
-      "quote": "Just starting out? Our Beginner Area Pass provides access to gentle, beginner-friendly slopes, and Chair #3, ideal for first-timers and those working on their skills.",
+      "text": "Greek Peak sells a Beginner Area Pass.",
+      "quote": "Beginner Area Pass",
       "url": "https://www.greekpeak.net/lift-tickets/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
-      "text": "Greek Peak promotes the Indy Pass as an add-on to its own season pass.",
-      "quote": "The Indy Pass is a great add on to the Greek Peak Season Pass.",
+      "text": "Greek Peak suggests adding an Indy Pass to its own season pass.",
+      "quote": "Add an Indy Pass to your Greek Peak season",
       "url": "https://www.greekpeak.net/ski-ride/season-pass-details-perks/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "snowmaking",
       "text": "Greek Peak says it finished a snowmaking expansion ahead of schedule.",
       "quote": "Greek Peak Mountain Resort Completes $3 Million Snowmaking Expansion Ahead of Schedule",
       "url": "https://www.greekpeak.net/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "tubing",
       "text": "Greek Peak offers snow tubing alongside skiing.",
       "quote": "From skiing and snow tubing to lodging at Hope Lake Lodge",
       "url": "https://www.greekpeak.net/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "indoor_backup",
       "text": "On-site extras include Hope Lake Lodge, Cascades Indoor Waterpark and a spa.",
       "quote": "lodging at Hope Lake Lodge, Cascades Indoor Waterpark, Waterfalls Spa",
       "url": "https://www.greekpeak.net/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
+    },
+    {
+      "field": "adult_day_ticket",
+      "text": "A 1-day lift ticket is $120.",
+      "value": "$120",
+      "price_basis": "Per person, 1-day lift ticket, open to close, bought online (lift tickets are sold online only); the page lists one 1-day price with no separate child price (ages 6 and under ski free); a higher holiday rate applies",
+      "quote": "1-Day Lift Ticket | $120",
+      "url": "https://www.greekpeak.net/lift-tickets/",
+      "observed_on": "2026-12-05"
     }
   ],
   "blocked": [],

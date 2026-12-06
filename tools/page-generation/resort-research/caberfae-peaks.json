@@ -39,72 +39,49 @@
       "price_basis": "per person, 55-minute beginner group lesson",
       "quote": "55 minute group lesson is only $20",
       "url": "https://caberfaepeaks.com/home/lesson-info/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "lesson_ages",
       "text": "Beginner group lessons are for ages 8 and up and last 55 minutes.",
       "quote": "Beginner group lessons are for ages 8 years and up and are 55 minutes long.",
       "url": "https://caberfaepeaks.com/home/lesson-rates-2/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "beginner_area",
       "text": "Beginner group lessons stay on the Magic Carpet.",
       "quote": "Beginner group lessons will stay on the Magic Carpet",
       "url": "https://caberfaepeaks.com/home/lesson-info/",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "child_day_ticket",
-      "text": "Lift tickets for children 8 and under are $10 each, bought at the ticket window.",
-      "value": "$10",
-      "price_basis": "children 8 and under, per lift ticket, bought at the ticket window",
-      "quote": "Lift tickets for children 8 and under are only $10 each, which can be purchased at the ticket window.",
-      "url": "https://caberfaepeaks.com/home/cool-deals/",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "child_ticket_ages",
-      "text": "The kids' lift ticket price applies to children 8 and under.",
-      "quote": "Lift tickets for children 8 and under are only $10 each, which can be purchased at the ticket window.",
-      "url": "https://caberfaepeaks.com/home/cool-deals/",
-      "observed_on": "2026-11-29"
-    },
-    {
-      "field": "deal",
-      "text": "Four weekday lift tickets, valid Monday to Friday this season, not valid Dec 26, 2026 through Jan 3, 2027.",
-      "quote": "FOUR lift tickets valid Monday through Friday, from open to close during the 2026/2027 winter season, excluding the holiday week (Not Valid Dec 26, 2026 through January 3, 2027).",
-      "url": "https://caberfaepeaks.com/home/cool-deals/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "Caberfae is not an Indy Pass partner for 2026-27.",
       "quote": "Caberfae Peaks is not an Indy Pass partner for the 2026-27 season.",
       "url": "https://caberfaepeaks.com/home/season-passes/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "season_pass",
       "text": "New for 2026/2027: 50% off an Ikon Session Pass 3-Day with the purchase of a Peak Pass.",
       "quote": "New for the 2026/2027 season, you can get 50% off an IKON Session Pass 3-Day with the purchase of a Peak Pass.",
       "url": "https://caberfaepeaks.com/home/season-passes/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "snowmaking",
-      "text": "Snowmaking has started, and the crew runs the guns whenever temperatures allow.",
-      "quote": "We will keep the guns running whenever the temps allow and work to get the slopes open as soon as possible.",
+      "text": "The snowmaking team is standing by to open the ski area as soon as it can.",
+      "quote": "Our snowmaking team remains at the ready and will continue to do everything they can to get the ski area open as soon as possible.",
       "url": "https://caberfaepeaks.com/snow-report/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     },
     {
       "field": "drive_estimate",
       "text": "The resort's directions page lists Grand Rapids as 106 miles away.",
       "quote": "Grand Rapids : 106 Miles",
       "url": "https://caberfaepeaks.com/home/directions/",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-05"
     }
   ],
   "blocked": [],

@@ -44,36 +44,20 @@
  },
  "facts": [
   {
-   "field": "kids_ski_free",
-   "text": "The Cyber Sale page says kids 5 and under sleep and ski or ride free.",
-   "quote": "Kids, 5 and under, sleep and ski/ride FREE",
-   "url": "https://www.boynemountain.com/deals-overview/cyber-sale",
-   "observed_on": "2026-11-29"
-  },
-  {
-   "field": "deal",
-   "text": "Cyber Sale lists discounted day passes at up to $15 off per guest.",
-   "value": "up to $15 off",
-   "price_basis": "Cyber Sale page, per guest, 'up to' discount on day passes; end date not stated",
-   "quote": "Discounted Day Passes - up to $15 off per guest",
-   "url": "https://www.boynemountain.com/deals-overview/cyber-sale",
-   "observed_on": "2026-11-29"
-  },
-  {
    "field": "deal",
    "text": "Friends & Family voucher holders can get lift tickets starting at only $49.",
    "value": "from $49",
    "price_basis": "Friends & Family voucher holders only, 'starting at' price per ticket; age and dates not stated",
    "quote": "Redeem Friends & Family vouchers now with lift tickets starting at only $49!",
    "url": "https://www.boynemountain.com/season-passes",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "season_pass",
    "text": "The Boyne season pass covers both The Highlands and Boyne Mountain.",
    "quote": "One pass, and you have the magic ticket to the combined excitement of The Highlands and Boyne Mountain.",
    "url": "https://www.boynemountain.com/season-passes",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   }
  ],
  "blocked": [],

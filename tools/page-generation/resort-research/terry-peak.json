@@ -40,7 +40,7 @@
    "price_basis": "adult (13-69) full-day lift ticket, per person, \"starting at\" price for Fri/weekends/holidays, 2026/27 season; online vs window not stated",
    "quote": "Adult full-day tickets start at $78 on Fridays, weekends, and holidays, and drop to $70 Monday through Thursday.",
    "url": "https://terrypeak.com/daily-lift-tickets",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "child_day_ticket",
@@ -49,35 +49,35 @@
    "price_basis": "junior (6-12) full-day lift ticket, per person, \"starting at\" price for weekends/holidays, 2026/27 season; online vs window not stated",
    "quote": "Junior tickets (ages 6-12) start at $58 on weekends and holidays and $54 on weekdays.",
    "url": "https://terrypeak.com/daily-lift-tickets",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "child_ticket_ages",
    "text": "Terry Peak lists a junior ticket for ages 6 to 12.",
    "quote": "Junior (Ages 6–12)",
    "url": "https://terrypeak.com/daily-lift-tickets",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "kids_ski_free",
    "text": "Kids five and under ski free with a paying parent.",
    "quote": "kids five and under ski free with a paying parent.",
    "url": "https://terrypeak.com/daily-lift-tickets",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "lesson_ages",
    "text": "Snow Puppies ski lessons are for ages 4 and 5.",
    "quote": "Terry Peak Ski Resort offers skiing lessons for four and five-year-olds – an age group we call our “Snow Puppies.”",
    "url": "https://terrypeak.com/lessons/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "lesson_ages",
    "text": "Snow Tigers lessons cover ages 6 to 12 for skiing and 7 to 12 for snowboarding.",
    "quote": "Terry Peak Ski Area offers skiing lessons for 6-12-year-olds and snowboarding lessons for 7-12-year-olds – an age group we call our \"Snow Tigers.\"",
    "url": "https://terrypeak.com/lessons/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "lesson_price",
@@ -86,7 +86,7 @@
    "price_basis": "per child, Snow Puppy single session for ages 4-5, one 2-hour session; page says includes rental, helmet and lift ticket",
    "quote": "Single Session Snow Puppy: $99",
    "url": "https://terrypeak.com/lessons/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "lesson_price",
@@ -95,7 +95,7 @@
    "price_basis": "per child, Snow Tiger Blue Package (ages 6-12), one 2-hour group lesson with rental, helmet and all-area ticket",
    "quote": "Blue Package: $145",
    "url": "https://terrypeak.com/lessons/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "lesson_price",
@@ -104,35 +104,35 @@
    "price_basis": "per child, Kids Klub, three Sunday sessions (ages 6-12)",
    "quote": "$169 for The Three-week Session",
    "url": "https://terrypeak.com/lessons/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "beginner_area",
    "text": "A Beginner Area ticket covers the #4 chairlift and snow carpet only.",
    "quote": "Yes, Terry Peak offers a Beginner Area ticket covering the #4 chairlift and snow carpet only.",
    "url": "https://terrypeak.com/daily-lift-tickets",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "snowmaking",
    "text": "Snowmaking covers roughly 85% of the mountain.",
    "quote": "Terry Peak is the only ski area in the US with three high-speed quads and a snowmaking system covering roughly 85% of the mountain.",
    "url": "https://terrypeak.com/daily-lift-tickets",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "nearest_airport",
    "text": "Terry Peak is about 45 minutes from Rapid City Regional Airport.",
    "quote": "Terry Peak is at 21120 Stewart Slope Road in Lead, South Dakota — about 45 minutes from Rapid City Regional Airport and 10 minutes from Deadwood.",
    "url": "https://terrypeak.com/",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   },
   {
    "field": "season_pass",
    "text": "Adult Terry Peak season pass buyers get 25% off an Indy Pass.",
    "quote": "If you purchase an Adult Terry Peak Season, you will receive 25% off your INDY Pass by providing your Terry Peak Season Pass Receipt.",
    "url": "https://terrypeak.com/season-passes",
-   "observed_on": "2026-11-29"
+   "observed_on": "2026-12-05"
   }
  ],
  "publish": true,
