@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-06 transactions=15
-run: {id: 2026-12-06T22:05:00Z, started_at: 2026-12-06T22:05:00Z}
-last_public_release: 7abd1e4c G19 weekly resort facts (Dec 5 read: re-quoted prices, lapsed deals dropped, weekday labels, PC/WP parking) (live)
+today: 2026-12-06 transactions=16
+run: none
+last_public_release: 1c2ddc16 G16 Grand Central train show back on /this-week/ (re-read Dec 6, shown to Jan 3) (live)
 active: none
 
 ## Holds (what, unblock)
@@ -12,7 +12,7 @@ active: none
 - Each run, at claim (step 3): if https://familytripwise.com/release.json sha is newer than last_public_release (owner-session releases skip STATE), record it in the claim commit.
 - Each run, before any ops commit: `node --test tools/ops-state.test.mjs` (QUEUE ≤12 KB; trim finished history, don't append).
 - Muse 2026-12-06 answered (reviews/responses/2026-12-06-response.md; asks A1/O55/O56 open; HOLDS trim order in its Q1). Dec 7 ET first run: check /deals/ + BF page live for lapsed Dec 6 cards (build vs data bug). Until O55: no new OWNER lines; new owner asks go in that day's response "Asks".
-- P3 fixes (one per run): Christmas single dates done (30ea48e8); Crayola Thanksgiving already self-drops (until Nov 27); Six Flags GA Good to know merged (c299b84d; P3s: no test for the no-watch branch, 'so check Santa photos' wording); SD jungle-bells/wild-holidays observed_on Nov 1 older than any source (separate item: shifts clocks); Grand Central train show expiry (runs to Feb 21: re-verify); BF soonest label "Earliest posted deadline" vs earlier unpriced line (persona P3: "Earliest priced deadline"). Ended deal pages: <title>/og:title ended marker; 4 v1 cruise ended pages onto the O54 template; one h1 label.
+- P3 fixes (one per run): Christmas single dates done (30ea48e8); Crayola Thanksgiving already self-drops (until Nov 27); Six Flags GA Good to know merged (c299b84d; P3s: no test for the no-watch branch, 'so check Santa photos' wording); SD jungle-bells/wild-holidays observed_on Nov 1 older than any source (separate item: shifts clocks); BF soonest label "Earliest posted deadline" vs earlier unpriced line (persona P3: "Earliest priced deadline"). Ended deal pages: <title>/og:title ended marker; 4 v1 cruise ended pages onto the O54 template; one h1 label.
 - /this-week/: first run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: Six Flags GA P2s; LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 5 artifact processed 12-06 (7abd1e4c); next cron Sat Dec 12 (dispatch from Dec 13 17:31Z if missing).
@@ -29,8 +29,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
 
 ## Last run
+- 12-06 22:05Z G16 P3 Grand Central train show: /this-week/ item had expired Nov 30 though the show runs to Feb 21; exhibits, know-before and sponsor deck re-read Dec 6 (unchanged), shown to Jan 3 (re-read from Jan 2). Live 1c2ddc16. Integrity PASS_WITH_P3 (fixed: short cost line), persona 4.08 (clarity 5/4/4), design 4.0. NEXT: trend flag t-7e9e9df0c1 (Melbourne Square play area); Dec 7 lapsed-card check; LEGOLAND re-reads.
 - 12-06 20:04Z G16 trend flag t-38190e1311 (PROPER NYE/NYD, Petco Park EDM festival via FOX 5): nightlife festival, not a family outing; closed, no release. NEXT: Dec 7 lapsed-card check; LEGOLAND re-reads.
 - 12-06 19:04Z G09w/hold SWO Fun Card page re-read Dec 6: $104.99 Holiday Sale unchanged, 'endsdic6' file-name hint; card already drops after Dec 6, so no page change (docs/research/deal-checks-2026-12-06-seaworld-orlando.md). Many HOLDS 'due' lines are stale (TWB read Dec 5, Orlando Nutcracker Dec 2): trim per Muse Q1. NEXT: Dec 7 lapsed-card check; LEGOLAND re-reads.
 - 12-06 18:04Z G19 weekly resort facts: Dec 5 reader artifact processed; 58 stale quotes in 32 records re-quoted or dropped (lapsed BF deals), 797 facts re-dated Dec 5; new ticket $ keep Bear Creek/Santa Fe/Summit above the data bar; 'weekdays from' label; Park City + Winter Park parking rows fixed. Live 7abd1e4c. Integrity PASS_WITH_P3 (c3), persona 3.83 (4/4/4), design 4.0. NEXT: Dec 7 LEGOLAND re-reads; Dec 7 lapsed-card check.
 - 12-06 17:04Z G16 trend flag t-7ab9fc5bf1 (Mommy Poppins NYC lights itineraries): fetch not granted (no retry); roundup of displays already on the NYC Christmas page; closed, no release. resort-facts cron ran Dec 5 22:24Z (no dispatch). NEXT: G19 resort-facts artifact; Dec 7 LEGOLAND re-reads.
-- 12-06 16:04Z G16 hold Chicago Lightscape: garden main page + FAQ read Dec 6 (tickets page client_error): under $30 on many gold/blue/purple dates, $3 fee, parking $18/$25, 21+ Dec 10 + Jan 1, Santa nights now "Jingle Jam" Dec 9/16. Card observed Dec 6 (costs show to Jan 3 close). Live fc3877f6. Integrity PASS_WITH_P3, persona 3.67 (clarity 4/4/4), design 4.0 PASS; P3s fixed. AIC wreaths: no 2026 page (from Dec 13). Flags closed: t-c15c62e972 (adult spa), t-f593511a4d (Lightscape guide). NEXT: flag t-7ab9fc5bf1 (NYC lights itineraries, Mommy Poppins); resort-facts dispatch from 17:31Z; Dec 7 LEGOLAND re-reads.
