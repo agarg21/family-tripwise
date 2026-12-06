@@ -463,12 +463,22 @@
           "cost_read": "price checked Nov 15",
           "kids": [
             "Meet Santa and two reindeer; snowfall every night",
-            "New Christmas parade and Dolphin Island Christmas; nightly tree lighting"
+            "New Christmas parade and Dolphin Island Christmas; nightly tree lighting",
+            {
+              "text": "Dec 31: fireworks at 9 p.m. and a family DJ party from 5 p.m. (DJ party included with admission)",
+              "until": "2026-12-31"
+            }
           ],
           "extra": "Parking; scavenger-hunt map.",
           "extra_stale": "Parking; scavenger-hunt map.",
           "cost_note": "Included with park admission. Your date can cost more.",
-          "watch": "Fireworks on Dec 12 and Dec 31 only. SeaWorld's page prints the end year as 2026; we read it as Jan 3, 2027.",
+          "watch": [
+            "Fireworks on Dec 12 and Dec 31 only. SeaWorld's page prints the end year as 2026; we read it as Jan 3, 2027.",
+            {
+              "text": "Dec 31: the New Year's Eve page lists fireworks at 9 p.m. Its DJ party (5 p.m. to park close) is included with admission, but the page doesn't say whether the fireworks are, or give the park's Dec 31 hours, so check both. An optional Family Bash (characters, party hats, a countdown to 2027) costs extra per adult and child on top of admission, by reservation; its time isn't posted (read Dec 5).",
+              "until": "2026-12-31"
+            }
+          ],
           "observed_on": "2026-11-15",
           "sources": [
             {
@@ -478,6 +488,10 @@
             {
               "label": "Tickets",
               "url": "https://seaworld.com/san-diego/tickets/special-offers/"
+            },
+            {
+              "label": "SeaWorld New Year's Eve (read Dec 5)",
+              "url": "https://seaworld.com/san-diego/events/new-years-eve/"
             }
           ]
         },
@@ -905,6 +919,13 @@
       ],
       "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card.",
       "news": [
+        {
+          "from": "2026-12-05",
+          "until": "2026-12-31",
+          "name": "New Year's Eve",
+          "text": "Dec 31 picks for kids: SeaWorld fireworks at 9 p.m. (check what admission covers) and LEGOLAND's Kids' New Year's Eve countdown with early fireworks (time not posted).",
+          "href": "#seaworld-christmas"
+        },
         {
           "until": "2026-12-05",
           "name": "Ocean Beach Holiday Parade",
