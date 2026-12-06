@@ -39,7 +39,7 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-12-15 | LV Glittering Lights: $ hides Dec 22 (re-read before); Santa Tram nights undated (conflict).
 - owner | Disney On Ice Cyber Week (to Dec 6, 3rd party): robots fetch refused twice (owner session).
 - 2026-12-09 | owner: GitHub token "snowcam-cron-trigger" (used by both cron-job.org jobs, incl. familytripwise resort-status daily 1:41pm ET) expires Dec 16; owner regenerates and pastes the new value into both jobs before then.
-- 2026-12-06 | Carnival BF sale (terms read 11-29, book to Dec 7, card self-drops Dec 7): re-read terms from Dec 6 for a Cyber/next sale.
+- 2026-12-13 | Carnival: terms re-read Dec 6 (renamed Cyber sale, same terms, live 9702e826; card self-drops after Dec 7; no later sale posted): re-read terms from Dec 13 only if a new Carnival sale is flagged.
 - 2026-12-06 | NYE row 10: LEGOLAND CA $69 sale (read 11-30, ends Dec 6) hides after Dec 6 on SD Christmas + theme-park pages; re-read the CA tickets/NYE page from Dec 7 for the post-sale price and Dec 31 countdown time. First Night Boston: firstnightboston.org still last season's (11-30); our Nov 10 card stays (no times); re-search from Dec 14 (2025 schedule came ~Dec 26). Navy Pier + Hemisfair NYE carded 11-24.
 - 2026-12-07 | LV Bellagio Conservatory holiday display: 2026 open per news only (Fox5/News3LV/LV Sun, Nov 17-18); no official 2026 page surfaced 11-30 (LVCVA releases read are Nov 2024 and Nov 2025 only; mgmresorts not searchable); re-search Dec 7.
 - 2026-12-07 | NYC NYE: Prospect Park fireworks card (read 11-30; news line drops Dec 7). SI Children's Museum + CMOM no 2026 NYE page (11-30): re-search from Dec 7; NYPL Noon Year's Eve branch events (2025 only).
