@@ -1,43 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-7ab9fc5bf1",
-      "city": "New York City",
-      "title": "Holiday Lights Itineraries in NYC\u20145 Christmas Lights Worth Making a Night Of",
-      "links": [
-        {
-          "outlet": "Mommy Poppins",
-          "url": "https://mommypoppins.com/new-york-city-kids/christmashanukkah/holiday-lights-itineraries-nyc-kids-families",
-          "published": "2026-12-06T00:00Z"
-        }
-      ],
-      "first_seen": "2026-12-06T16:04Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "family:kid friendly",
-          "topic:holiday lights,christmas lights,holiday"
-        ],
-        "novelty": [
-          "new",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": []
-      },
-      "matched_terms": [
-        "kid friendly",
-        "holiday lights",
-        "christmas lights",
-        "holiday",
-        "santa",
-        "new"
-      ],
-      "score": 8,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
