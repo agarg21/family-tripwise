@@ -1,41 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-7e9e9df0c1",
-      "city": "Orlando",
-      "title": "Melbourne Square is set to reopen its space-themed Children's Play Area tomorrow",
-      "links": [
-        {
-          "outlet": "WFTV 9 (local news)",
-          "url": "https://www.wftv.com/news/local/melbourne-square-is-set-reopen-its-space-themed-childrens-play-area-tomorrow/Y5LC4TPHZJHCTFZU52IVZ376E4/",
-          "published": "2026-12-06T21:39Z"
-        }
-      ],
-      "first_seen": "2026-12-06T22:05Z",
-      "signals": {
-        "fit": [
-          "city:Orlando (local outlet)",
-          "family:children's"
-        ],
-        "novelty": [
-          "opening",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:tomorrow",
-          "place:melbourne square"
-        ]
-      },
-      "matched_terms": [
-        "children's",
-        "opening"
-      ],
-      "score": 7,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
