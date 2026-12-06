@@ -890,3 +890,13 @@ test("SA SeaWorld preschool card line drops after Dec 31, 2026 while the card st
   assert.match(jan, /Christmas Celebration/);
   assert.doesNotMatch(jan, /Preschool Card/);
 });
+
+test("Orlando Shakes Carol card drops passed show notes (Dec 6 read)", () => {
+  const card = (today) => holidayCityPage("orlando", undefined, today).split('id="orlando-shakes-christmas-carol"')[1].split("</article>")[0];
+  assert.match(card("2026-12-06"), /Talkback after the Dec 6/);
+  assert.doesNotMatch(card("2026-12-07"), /Talkback|left Dec 6/);
+  assert.match(card("2026-12-07"), /shows left Dec 9, 11-13/);
+  assert.doesNotMatch(card("2026-12-18"), /Dec 17/);
+  assert.match(card("2026-12-24"), /Show times vary by date/);
+  assert.doesNotMatch(card("2026-12-24"), /Dec 23 at/);
+});

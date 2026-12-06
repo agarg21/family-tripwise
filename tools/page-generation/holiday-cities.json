@@ -2225,17 +2225,46 @@
             "1 hour 50 minutes, with one 15-minute intermission"
           ],
           "extra_label": "Before you buy",
-          "extra": "ASL-interpreted and audio-described show Dec 17 at 7:30 p.m. Talkback after the Dec 6 2 p.m. show; Holiday Pajama Party night Dec 23 at 7:30 p.m.",
-          "extra_stale": "ASL-interpreted and audio-described show Dec 17 at 7:30 p.m. Check the show page for prices.",
-          "watch": "The ticket site lists 20 dates, ending Christmas Eve; it doesn't say which dates have the 2 p.m. or the 7:30 p.m. show.",
-          "observed_on": "2026-11-29",
+          "extra": [
+            {
+              "text": "Talkback after the Dec 6 2 p.m. show.",
+              "until": "2026-12-06"
+            },
+            {
+              "text": "ASL-interpreted and audio-described show Dec 17 at 7:30 p.m.",
+              "until": "2026-12-17"
+            },
+            {
+              "text": "Holiday Pajama Party night Dec 23 at 7:30 p.m.",
+              "until": "2026-12-23"
+            },
+            "Show times vary by date: check the ticket calendar before you go."
+          ],
+          "extra_stale": "Show times vary by date: check the ticket calendar before you go.",
+          "watch": [
+            {
+              "text": "Ticket calendar on Dec 6: shows left Dec 6, 9, 11-13, 16-20 and 22-24; it doesn't say which dates have the 2 p.m. or the 7:30 p.m. show.",
+              "until": "2026-12-06"
+            },
+            {
+              "text": "Ticket calendar on Dec 6: shows left Dec 9, 11-13, 16-20 and 22-24 (none Dec 7, 8, 10, 14, 15 or 21); it doesn't say which dates have the 2 p.m. or the 7:30 p.m. show.",
+              "from": "2026-12-07",
+              "until": "2026-12-09"
+            },
+            {
+              "text": "The ticket calendar (read Dec 6) lists shows to Christmas Eve; it doesn't say which dates have the 2 p.m. or the 7:30 p.m. show.",
+              "from": "2026-12-10",
+              "until": "2026-12-24"
+            }
+          ],
+          "observed_on": "2026-12-05",
           "sources": [
             {
               "label": "Orlando Shakes: A Christmas Carol",
               "url": "https://orlandoshakes.org/show/carol26/"
             },
             {
-              "label": "Orlando Shakes ticket calendar (read Nov 15)",
+              "label": "Orlando Shakes ticket calendar (read Dec 6)",
               "url": "https://tickets.orlandoshakes.org/orlandoshakes/website/EventList.aspx?resize=true&SortBy=date&All=true&Attribute_Upcoming+Events=1"
             }
           ]
