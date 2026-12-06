@@ -2,42 +2,6 @@
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
   "flags": [
     {
-      "id": "t-f593511a4d",
-      "city": "Chicago",
-      "title": "Lightscape at Chicago Botanic Garden: A Family Guide to the Holiday Light Show",
-      "links": [
-        {
-          "outlet": "Mommy Poppins",
-          "url": "https://mommypoppins.com/chicago-kids/christmashanukkah/lightscape-at-chicago-botanic-garden-christmas-lights",
-          "published": "2026-12-06T00:00Z"
-        }
-      ],
-      "first_seen": "2026-12-06T16:04Z",
-      "signals": {
-        "fit": [
-          "city:Chicago",
-          "family:family",
-          "topic:botanic garden,holiday,light show"
-        ],
-        "novelty": [
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "place:lightscape"
-        ]
-      },
-      "matched_terms": [
-        "family",
-        "botanic garden",
-        "holiday",
-        "light show",
-        "winter wonderland"
-      ],
-      "score": 7,
-      "priority": "normal"
-    },
-    {
       "id": "t-7ab9fc5bf1",
       "city": "New York City",
       "title": "Holiday Lights Itineraries in NYC\u20145 Christmas Lights Worth Making a Night Of",
