@@ -12,10 +12,10 @@
       "end_on": "2027-01-03",
       "dates": "Select dates, Nov 13 to Jan 3",
       "admission": "separate",
-      "ticket_each": 39.99,
-      "price_note": "As low as $39.99 each, ages 3 and up, for one date you pick; other dates may cost more. Cyber Monday sale, no end date shown; $91.99 at the gate. Any-day ticket $71.99 plus service fees. Parking and tax extra.",
-      "price_observed_on": "2026-11-29",
-      "price_until": "2026-11-30",
+      "ticket_each": 33.99,
+      "price_note": "As low as $33.99 each, ages 3 and up, for one date you pick; other dates may cost more. Holiday Sale, no end date shown, so we show it only to Dec 6; $91.99 at the gate. Any-day ticket $69.99 plus service fees. Parking and tax extra.",
+      "price_observed_on": "2026-12-06",
+      "price_until": "2026-12-06",
       "price_source_label": "Christmas Town tickets page",
       "price_source_url": "https://buschgardens.com/williamsburg/events/christmas-town/tickets-and-upgrades/",
       "kids": [
@@ -23,7 +23,7 @@
         "Over ten million lights",
         "Christmas Town Express train ride"
       ],
-      "extra": "Santa's Fireside Feast costs extra and needs a reservation.",
+      "extra": "Santa's Fireside Feast costs extra and needs a reservation: $45 ages 10+, $22 ages 3 to 9 (≈ $134 for our family of 4), plus fees and tax.",
       "watch": "A separate event ticket, unlike the other parks here. Members get in with most memberships.",
       "source_label": "Busch Gardens Williamsburg Christmas Town pages",
       "source_url": "https://buschgardens.com/williamsburg/events/christmas-town/tickets-and-upgrades/",

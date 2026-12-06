@@ -10,7 +10,7 @@ const today = "2026-11-03";
 test("season records validate and family figures are the published price times 4", () => {
   assert.deepEqual(validateHolidayParks(data, today), []);
   const byId = Object.fromEntries(data.parks.map((p) => [p.id, familyCost(p)]));
-  assert.equal(byId["busch-gardens-williamsburg"], 160);
+  assert.equal(byId["busch-gardens-williamsburg"], 136);
   assert.equal(byId["hersheypark"], 200);
   assert.equal(byId["legoland-florida"], 236);
   assert.equal(byId["six-flags-great-adventure"], 196);
@@ -23,7 +23,7 @@ test("table runs lowest price first and the page states the party and estimate",
   const html = holidayParksPage(data, today);
   assert.match(html, /2 adults and 2 kids aged 4 and 8/);
   assert.match(html, /lowest published price we saw/);
-  assert.match(html, /start at about \$160&nbsp;to&nbsp;\$380/);
+  assert.match(html, /start at about \$136&nbsp;to&nbsp;\$380/);
 });
 
 test("a date-only park is named without a family price", () => {
@@ -41,11 +41,12 @@ test("a park leaves after its season ends", () => {
 
 test("a price past the age limit is replaced by check live, never shown as current", () => {
   const williamsburg = data.parks.find((p) => p.id === "busch-gardens-williamsburg");
-  assert.equal(priceIsFresh(williamsburg, "2026-11-30"), true); // Cyber Monday sale price, read Nov 29, no end shown
-  assert.equal(priceIsFresh(williamsburg, "2026-12-01"), false);
-  const nov29 = holidayParksPage(data, "2026-11-29");
-  assert.match(nov29, /Busch Gardens Williamsburg, ≈ \$160 for 4 \(sale price\)/);
-  assert.match(nov29, /one day, sale price, estimate/);
+  assert.equal(priceIsFresh(williamsburg, "2026-12-06"), true); // Holiday Sale price, read Dec 6, no end shown: shown to Dec 6 only
+  assert.equal(priceIsFresh(williamsburg, "2026-12-07"), false);
+  const dec6 = holidayParksPage(data, "2026-12-06");
+  assert.match(dec6, /Busch Gardens Williamsburg, ≈ \$136 for 4 \(sale price\)/);
+  assert.match(dec6, /one day, sale price, estimate/);
+  assert.match(dec6, /≈ \$134 for our family of 4/); // Santa's Fireside Feast: 2 x $45 + 2 x $22, read Dec 6
   const legolandFl = data.parks.find((p) => p.id === "legoland-florida"); // sale price read Dec 3, ends Dec 6
   assert.equal(priceIsFresh(legolandFl, "2026-12-06"), true);
   assert.equal(priceIsFresh(legolandFl, "2026-12-07"), false);
