@@ -1,43 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-38190e1311",
-      "city": "San Diego",
-      "title": "PROPER NYE/NYD: Star-studded electronic music festival returning to Petco Park",
-      "links": [
-        {
-          "outlet": "FOX 5 San Diego (local news)",
-          "url": "https://fox5sandiego.com/san-diego-guide/things-to-do/proper-nyenyd-petco-park/",
-          "published": "2026-12-06T18:06Z"
-        }
-      ],
-      "first_seen": "2026-12-06T19:05Z",
-      "signals": {
-        "fit": [
-          "city:San Diego",
-          "topic:festival"
-        ],
-        "novelty": [
-          "returning",
-          "new",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:dec. 1",
-          "place:petco park"
-        ]
-      },
-      "matched_terms": [
-        "festival",
-        "returning",
-        "new"
-      ],
-      "score": 8,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
