@@ -81,6 +81,12 @@ Feed: `https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.js
   `fresh_snow` none / dusting / light / heavy, `visibility` clear / hazy / fog / whiteout, `snowmaking`
   on / off. Only fields that passed the D49 check are sent, and the verdict and line are rebuilt from
   those fields alone. Thin cover and Lifts not moving chips added 2026-11-16 (amber, "… on cams"); "Closed" is never sent (its chip stays unreachable; drop it when convenient).
+- Carried reads (snowcam 7e7228c, 2026-12-06): a cam whose newest frame shows the same view as its last read, or
+  calm weather, keeps that read for up to 3 hours; `cams[].read_at` is then the read's own (older) time and it
+  counts in `cams_used`. When no cam read stands, a published resort is `No read` with no fields; its `line` is
+  either the no-view reason or null, never an unchecked condition. (Before this fix, 0-21 published resorts per
+  daytime snapshot since 11-29 sent a status and line with empty `fields`; render no chip or condition from
+  `status`/`line` when `fields` is empty.)
 - Location (snowcam ed73166, 2026-11-29, DR2b): every resort, published or not, carries `"state": "VT"`
   (two-letter US code), `"lat"`/`"lon"` (decimal degrees, the resort's map point, the same point the NWS
   forecast uses) and `"tz"` (IANA zone, e.g. `America/New_York`), all from snowcam registry.yaml. They are
