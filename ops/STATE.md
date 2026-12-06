@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-06 transactions=2
-run: {id: 2026-12-06T07:04Z, started_at: 2026-12-06T07:04Z}
-last_public_release: 43b1eb38 G19 cam history drops snowcam-retracted fields (DR4 page side; live Dec 6, Vail Dec 2 row now Good)
+today: 2026-12-06 transactions=3
+run: none
+last_public_release: 953b83e3 Orlando Christmas: Magic Show re-read Dec 6 (new Dec 13-Jan 1 shows; dates drop per show; live)
 active: none
 
 ## Holds (what, unblock)
@@ -29,8 +29,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
 
 ## Last run
+- 12-06 07:04Z G16 hold Orlando Magic Show: show calendar + Dec 18 page read Dec 6: 16 shows Dec 6-Jan 2 (was none Dec 13-Jan 1), $49.99-$89.99/seat unchanged. Card dates now one part per show (no passed date shown; test). Live 953b83e3. Integrity c2 PASS_WITH_P3, persona 4.25 (clarity 4/5/4), design 4.14. NEXT: other Dec 6 holds (Shakes Carol, Brookfield /visit, SA Morgan's/SeaWorld, Carnival terms, DC Polar Express/Herald), resort-facts from 17:31Z.
 - 12-06 06:04Z Muse 12-06 answered. Found DR4 page side never built: cam-history tables ignored the feed's `retracted` map (Vail Dec 2 showed a retracted 'Thin'). buildHistory now drops retracted fields; live 43b1eb38 (Vail Dec 2 Good, Snoqualmie Dec 2 Thin). Tools-only pushes don't trigger deploy: dispatched. Integrity PASS_WITH_P3, persona 3.67 (clarity 4/4/4), design 4.0. NEXT: holds due Dec 6; resort-facts dispatch from Dec 6 17:31Z.
 - 12-06 05:04Z G19 hold: Winter Park deals page still 'Book by Nov 30' (Dec 6); lessons page now ties the free lift ticket to Multi-Week Lessons only. Kids ski free line rewritten, live 69294256. Integrity PASS_WITH_P3, persona 3.67 (clarity 4/4/4; guide bar), design 4.0. NEXT: holds due Dec 6; resort-facts dispatch from Dec 6 17:31Z.
 - 12-06 04:03Z G16 row 6 Nutcracker re-reads Dec 5: TWB group seat $ unchanged, now split by day and shown to the Dec 27 close (was hiding Dec 10); Tue Dec 22 7pm vs 6pm conflict line; NYCB still unpriced (VIP Sweet Seats bundle, no $). Live 7488217. Integrity PASS_WITH_P3, persona 4.08 (clarity 4/4/4), design 4.1. Trend flag t-6d3c4ac10c (SA jewelry theft) is not family travel: close. NEXT: holds due Dec 6; resort-facts dispatch from Dec 6 17:31Z.
 - 12-06 03:04Z G19 P2 dedupe sources: ski 'Details and sources' cards show a source once after a run of facts with the same URL + read date (46 pages). Live 860b1fc6 (Bear Valley lessons links 4->2). Integrity PASS_WITH_P3 (A,B,A test added), persona 3.75 (clarity 4/4/4; guide bar), design 4.0. Knott's Merry Farm page still 2024-25 copy (Dec 5; not carded). NEXT: holds due Dec 6; resort-facts dispatch from Dec 6 17:31Z.
-- 12-06 02:04Z G16 calendar row 10 (NYE), San Diego: SeaWorld SD NYE page read Dec 5 (Dec 31 fireworks 9 p.m., admission status unstated; DJ party 5 p.m.-close included; Family Bash paid add-on, time not posted). Card bullet + watch line (to Dec 31) + news line with LEGOLAND Kids' NYE. Live d5df12a5. Integrity PASS_WITH_P3, persona 4.08 (clarity 4/4/4), design 4.0. NEXT: holds due Dec 6; resort-facts dispatch from Dec 6 17:31Z.
