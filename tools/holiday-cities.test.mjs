@@ -157,11 +157,19 @@ test("NYC: published prices, what's free, and passed sessions leave", () => {
   const later = holidayCityPage("new-york-city", data, "2026-11-17");
   assert.doesNotMatch(later, /id="vessel-lighting"/);
   assert.doesNotMatch(holidayCityPage("new-york-city", data, "2026-12-04"), /Sensory Inclusive Night/);
-  // Bronx Zoo extra line keeps its own Nov 14 read: train/parking $ hide after Dec 14 while the Nov 25 ticket range still shows.
-  const dec15 = holidayCityPage("new-york-city", data, "2026-12-15").match(/<article id="bronx-zoo"[\s\S]*?<\/article>/)[0];
-  assert.match(dec15, /≈ \$90 to \$122/);
-  assert.doesNotMatch(dec15, /\$4 a ride|parking \$22/);
-  assert.match(dec15, /Holiday Train \(tickets for ages 3 and up\) and parking; check live/);
+  // Bronx Zoo tickets, FAQs, schedule and event page re-read Dec 6: Deal Days Dec 3/10/17 ($90 low end) end after Dec 17;
+  // train/parking $ and ticket range show to the Jan 3 close; nights list shrinks.
+  const bz = (day) => holidayCityPage("new-york-city", data, day).match(/<article id="bronx-zoo"[\s\S]*?<\/article>/)[0];
+  assert.match(bz("2026-12-08"), /≈ \$90 to \$122/);
+  assert.match(bz("2026-12-08"), /Deal Days Dec 10 and 17/);
+  assert.match(bz("2026-12-08"), /Dec 10-13, 17-23/);
+  assert.match(bz("2026-12-15"), /Last Deal Day Dec 17/);
+  assert.match(bz("2026-12-15"), /\$4 a ride/);
+  assert.doesNotMatch(bz("2026-12-15"), /Dec 10-13/);
+  assert.match(bz("2026-12-18"), /≈ \$122 to \$142/);
+  assert.doesNotMatch(bz("2026-12-18"), /\$29\.95|≈ \$90/);
+  assert.match(bz("2027-01-03"), /≈ \$122 to \$142/);
+  assert.match(bz("2027-01-03"), /parking \$22/);
   // Harry Potter forest (Fever ticket page read Dec 4): Family Bundle $42.90 x 4 to adult/child $49.90/$39.90; shown to its Jan 3 end.
   assert.equal(n["hp-forbidden-forest"].cost_low, Math.round(4 * 42.9));
   assert.equal(n["hp-forbidden-forest"].cost_high, Math.round(2 * 49.9 + 2 * 39.9));

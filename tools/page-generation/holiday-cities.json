@@ -5815,13 +5815,33 @@
           "id": "bronx-zoo",
           "name": "Bronx Zoo Holiday Lights",
           "place": "Bronx Zoo",
-          "dates": "Select nights, Nov 21, 2026 to Jan 3, 2027",
+          "dates": [
+            {
+              "text": "Select nights to Jan 3, 2027: Dec 6, 10-13, 17-23, 26-31 and Jan 2-3",
+              "until": "2026-12-06"
+            },
+            {
+              "text": "Select nights to Jan 3, 2027: Dec 10-13, 17-23, 26-31 and Jan 2-3",
+              "from": "2026-12-07",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Select nights to Jan 3, 2027: Dec 17-23, 26-31 and Jan 2-3",
+              "from": "2026-12-14",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Select nights to Jan 3, 2027: Dec 26-31 and Jan 2-3",
+              "from": "2026-12-24",
+              "until": "2027-01-03"
+            }
+          ],
           "start_on": "2026-11-21",
           "end_on": "2027-01-03",
           "free": false,
           "cost_low": 90,
           "cost_high": 122,
-          "cost_note": "The tickets page says one Holiday Lights ticket gives two experiences: animals from 1 p.m., then the lights. It does not say which nights are Deal Days (other dated nights may cost the struck price), or whether tax or fees are added.",
+          "cost_note": "The tickets page says one Holiday Lights ticket gives two experiences: animals from 1 p.m., then the lights. It doesn't say whether tax or fees are added. Sales are final; a dated ticket can be upgraded to any-night for a fee, if space allows.",
           "kids": [
             "Arrive from 1 p.m. with a Holiday Lights ticket to see animals by day, then stay for the lights",
             "New this year: the Children's Zoo Farmyard opens for the lights, 3 to 8:30 p.m.",
@@ -5831,13 +5851,12 @@
               "until": "2026-12-03"
             }
           ],
-          "extra": "Holiday Train: tickets for ages 3 and up, 4:30 to 9 p.m. ($4 a ride, Nov 14 read). Car parking $22 (Nov 14 read).",
-          "watch": "Everyone entering after noon needs a Holiday Lights ticket; a daytime-only visit means arriving 10 a.m. to noon and leaving by 4:30 p.m. Event page and FAQs (Nov 14): open 1-9 p.m., lights from 4:30 p.m., last entry 8 p.m.; bring your own stroller (some buildings ask you to park it outside; rentals are limited); rain or shine, and a storm closure gets new tickets.",
-          "observed_on": "2026-11-25",
-          "cost_priced": "Dated tickets: adult $29.95 on the zoo's \"Deal Days\" (shown struck from $37.95), child 3-12 $14.95 (from $22.95), age 2 and under free. An any-night ticket ($42.95 adult, $27.95 child) is ≈ $142 for 4.",
+          "extra": "Holiday Train: tickets for ages 3 and up, 4:30 to 9 p.m. ($4 a ride, $3 members). Car parking $22, first come.",
+          "watch": "Everyone entering after noon needs a Holiday Lights ticket; a daytime-only visit means arriving 10 a.m. to noon and leaving by 4:30 p.m. FAQs (Dec 6): open 1-9 p.m., lights from 4:30 p.m., last entry 8 p.m.; bring your own stroller (some buildings ask you to park it outside; rentals are limited); rain or shine, and a storm closure gets new tickets.",
+          "observed_on": "2026-12-06",
+          "cost_priced": "Deal Days Dec 10 and 17: adult $29.95, child 3-12 $14.95, 2 and under free, the zoo's lowest price of the season. Other dated nights show $37.95 adult, $22.95 child (≈ $122 for 4). Any-night tickets ($42.95 adult, $27.95 child) ≈ $142 for 4.",
           "sensory_until": "2026-12-03",
           "extra_stale": "Holiday Train (tickets for ages 3 and up) and parking; check live.",
-          "extra_observed_on": "2026-11-14",
           "sources": [
             {
               "label": "Bronx Zoo tickets page",
@@ -5848,12 +5867,25 @@
               "url": "https://bronxzoo.com/holiday-lights/schedule"
             },
             {
-              "label": "Bronx Zoo event page (read Nov 14)",
+              "label": "Bronx Zoo event page",
               "url": "https://bronxzoo.com/holiday-lights"
             },
             {
-              "label": "Holiday Lights FAQs (read Nov 14)",
+              "label": "Holiday Lights FAQs",
               "url": "https://bronxzoo.com/holiday-lights/faqs"
+            }
+          ],
+          "cost_steps": [
+            {
+              "from": "2026-12-11",
+              "cost_priced": "Last Deal Day Dec 17: adult $29.95, child 3-12 $14.95, 2 and under free, the zoo's lowest price of the season. Other dated nights show $37.95 adult, $22.95 child (≈ $122 for 4). Any-night tickets ($42.95 adult, $27.95 child) ≈ $142 for 4."
+            },
+            {
+              "from": "2026-12-18",
+              "cost_low": 122,
+              "cost_high": 142,
+              "cost_basis": "dated or any-night tickets",
+              "cost_priced": "The last Deal Day was Dec 17. Dated tickets show $37.95 adult, $22.95 child 3-12 (≈ $122 for 4); any-night $42.95 and $27.95 (≈ $142). 2 and under free."
             }
           ]
         },

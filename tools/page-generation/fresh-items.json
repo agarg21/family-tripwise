@@ -187,19 +187,19 @@
       "type": "event",
       "city": "New York City",
       "title": "Bronx Zoo Holiday Lights: about $90 to $122 for a family of 4, kids 2 and under free",
-      "when": "Select dates from November 21, 2026 to January 3, 2027; the tickets page shows which dates and times are available. Sensory Inclusive Night: December 3.",
-      "cost": "Date-specific tickets: adults (13+) $29.95 to $37.95 and children 3 to 12 $14.95 to $22.95, depending on the date; children 2 and under free. Any-night tickets: $42.95 adult, $27.95 child. Holiday Train $4 ($3 for members).",
+      "when": "Select nights to January 3, 2027: open 1 to 9 p.m., lights from 4:30 p.m., last entry 8 p.m.",
+      "cost": "Date-specific tickets: adults (13+) $29.95 to $37.95 and children 3 to 12 $14.95 to $22.95; the $29.95/$14.95 Deal Days are Dec 3, 10 and 17. Children 2 and under free. Any-night tickets: $42.95 adult, $27.95 child. Holiday Train $4 ($3 for members).",
       "booking": "Tickets are required and must be reserved in advance.",
       "family": "New this year: the Children's Zoo Farmyard opens during Holiday Lights, and the ticket lets you arrive at 1 p.m. to see animals before the lights. 2 adults + 2 kids aged 3 to 12 on a picked date: about $90 to $122 (estimate from the published prices; taxes and fees not stated).",
       "official_url": "https://bronxzoo.com/holiday-lights/tickets",
       "source_label": "Bronx Zoo Holiday Lights tickets page",
-      "observed_on": "2026-11-10",
+      "observed_on": "2026-12-06",
       "starts_on": "2026-11-21",
       "sort_on": "2026-11-21",
       "expires_on": "2027-01-03",
       "third_party": false,
       "post": {
-        "when": "Select dates, Nov 21 to Jan 3. Sensory Inclusive Night Dec 3.",
+        "when": "Select nights, Nov 21 to Jan 3.",
         "cost": "Picked-date tickets (family of 4, kids 3-12: about $90 to $122, est.); under 3 free.",
         "catch": "Reserve ahead; picked-date tickets cost less than any-night tickets, which are $42.95 per adult."
       },
@@ -207,6 +207,10 @@
         {
           "label": "Bronx Zoo Holiday Lights info page",
           "url": "https://bronxzoo.com/holiday-lights"
+        },
+        {
+          "label": "Bronx Zoo Holiday Lights FAQs",
+          "url": "https://bronxzoo.com/holiday-lights/faqs"
         }
       ]
     },
