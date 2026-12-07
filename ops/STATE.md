@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-07 transactions=6
-run: {id: 2026-12-07T14:05Z, started_at: 2026-12-07T14:05Z}
-last_public_release: 161323a5 12-07 13:3xZ: picks row 1, in-body links to Chicago/LV/DC ski + NYC tubing pages from 11 city pages (live)
+today: 2026-12-07 transactions=7
+run: none
+last_public_release: 610087e6 12-07 14:3xZ: picks row 2, LEGOLAND pass-price links from SD things-to-do, SD itinerary, Orlando Christmas (live)
 active: none
 
 ## Holds (what, unblock)
@@ -16,7 +16,7 @@ active: none
 - /this-week/: first run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: Six Flags GA P2s; LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 5 artifact processed 12-06 (7abd1e4c); next cron Sat Dec 12 (dispatch from Dec 13 17:31Z if missing).
-- G13 audit: Mondays `node tools/page-audit.mjs --write` (12-07 done), work the ranked list top-down. Rhea picks (ops/seo-lead/picks-2026-12-07.md) rank right after G16: row 1 done 161323a5; rows 2-3 open. P3 (row 1): lone 5th card at 1280 on Chicago/NYC grids (auto-fit grid later); LV links could give drive time if the ski page records it.
+- G13 audit: Mondays `node tools/page-audit.mjs --write` (12-07 done), work the ranked list top-down. Rhea picks (ops/seo-lead/picks-2026-12-07.md) rank right after G16: row 1 done 161323a5; row 2 done 610087e6; row 3 (meta ≤155) open; row 4 waits owner. P3 (row 1): lone 5th card at 1280 on Chicago/NYC grids (auto-fit grid later); LV links could give drive time if the ski page records it.
 - GSC: newest snapshot 12-04 (data to Dec 2); scoreboard refreshed 12-06 (Muse 12-06 #3). Pointer follows each new snapshot.
 
 ## Scoreboard (Mondays: newest ops/gsc-snapshots/*.md + live checks)
@@ -29,8 +29,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
 
 ## Last run
+- 12-07 14:05Z Picks row 2: LEGOLAND pass-price links from SD things-to-do (card), SD itinerary (list card), Orlando Christmas (related_links; Orlando/NYC things-to-do do not mention LEGOLAND) (live 610087e6, 3 URLs checked). Integrity PASS, persona 3.83 (clarity 4/5/4), design 4.14. Trend flag t-b269884668 (Hochul child-care tax plan) closed: policy news, no trip action. NEXT: picks row 3 (meta ≤155 + seo-qa check).
 - 12-07 13:05Z Picks row 1 (owner-approved): one in-body link each from Chicago/LV/NYC things-to-do, Chicago/LV/NYC/DC itineraries and Chicago/LV/NYC/DC Christmas pages to the Chicago/LV/DC ski and NYC tubing pages (live 161323a5, all 11 URLs checked). Integrity PASS_WITH_P3, persona 3.92 (clarity 4/4/4), design 4.0. NEXT: picks row 2 (LEGOLAND passes links); new trend flag (6e60d459) first.
 - 12-07 12:04Z G16 NYE re-search (row 10 holds): SI Children's Museum, NCM, Dr. Phillips still 2025 only; CMOM names an annual NYE Ball Drop (no date/time); no cards, re-search Dec 14. OSC Dinos page read: Orlando 'More to look up' line now to Jan 5, included with admission, own source (live e78d3f9e). Integrity PASS_WITH_P3, persona 4.0 (clarity 4/4/4), design 4.0. NEXT: picks row 1 (ski page links); Atlantis waits O56.
 - 12-07 11:04Z Muse 12-07 answered; HOLDS trimmed 16,288→15,720, QUEUE 12,132; G13 Monday audit written; /this-week/ unchanged. No release. NEXT: Atlantis hold (due Dec 7); picks row 1 (ski page links); scoreboard after the Dec 7 GSC snapshot.
 - 12-07 10:04Z G09w LEGOLAND CA package flag (watch: "up to 25%", Book Early from $129; $144 Sleepover gone): page read Dec 2, so not re-read (weekly); flag closed, row 11 hold moved to Dec 9. Receipt: Castle $716 Dec 26 1n (2+2), Hotel no price; no card (from-price vs dated quote not like for like). NEXT: /this-week/ refresh after 06:00 ET; picks row 1; LEGOLAND CA ticket $ from Dec 8.
-- 12-07 09:04Z G09w Great Wolf flags x3 (Jingle All the Waves Sale): official Webster sale page read Dec 7: up to 40%, book by Dec 13, stays Dec 7-Apr 1, no price/basis; no card (D22, Great Wolf gated); flags closed, no release. NEXT: LEGOLAND CA flag (Book Early up to 25%, from $129) with G16 row 11 hold; /this-week/ refresh after 06:00 ET; picks row 1.
