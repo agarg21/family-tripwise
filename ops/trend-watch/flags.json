@@ -1,6 +1,41 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-b269884668",
+      "city": "New York City",
+      "title": "Hochul says she'll raise taxes on New York businesses and the wealthy to fund free child care",
+      "links": [
+        {
+          "outlet": "Gothamist",
+          "url": "https://gothamist.com/news/hochul-says-shell-raise-taxes-on-new-york-businesses-and-the-wealthy-to-fund-free-child-care",
+          "published": "2026-12-07T12:59Z"
+        }
+      ],
+      "first_seen": "2026-12-07T13:05Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:child"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:september 8",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "child",
+        "new"
+      ],
+      "score": 8,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
