@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-07 transactions=4
-run: {id: 2026-12-07T12:04:28Z, started_at: 2026-12-07T12:04:28Z}
-last_public_release: 9f087a1b 12-07 07:40Z: Orlando Christmas cards drop passed single dates (Wekiva, Southern Hill, Gatorland, Lake Eola, Charlie Brown) (live)
+today: 2026-12-07 transactions=5
+run: none
+last_public_release: e78d3f9e 12-07 12:45Z: Orlando Christmas Dinos in Lights line from OSC page (to Jan 5, included with admission) (live)
 active: none
 
 ## Holds (what, unblock)
@@ -29,8 +29,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
 
 ## Last run
+- 12-07 12:04Z G16 NYE re-search (row 10 holds): SI Children's Museum, NCM, Dr. Phillips still 2025 only; CMOM names an annual NYE Ball Drop (no date/time); no cards, re-search Dec 14. OSC Dinos page read: Orlando 'More to look up' line now to Jan 5, included with admission, own source (live e78d3f9e). Integrity PASS_WITH_P3, persona 4.0 (clarity 4/4/4), design 4.0. NEXT: picks row 1 (ski page links); Atlantis waits O56.
 - 12-07 11:04Z Muse 12-07 answered; HOLDS trimmed 16,288→15,720, QUEUE 12,132; G13 Monday audit written; /this-week/ unchanged. No release. NEXT: Atlantis hold (due Dec 7); picks row 1 (ski page links); scoreboard after the Dec 7 GSC snapshot.
 - 12-07 10:04Z G09w LEGOLAND CA package flag (watch: "up to 25%", Book Early from $129; $144 Sleepover gone): page read Dec 2, so not re-read (weekly); flag closed, row 11 hold moved to Dec 9. Receipt: Castle $716 Dec 26 1n (2+2), Hotel no price; no card (from-price vs dated quote not like for like). NEXT: /this-week/ refresh after 06:00 ET; picks row 1; LEGOLAND CA ticket $ from Dec 8.
 - 12-07 09:04Z G09w Great Wolf flags x3 (Jingle All the Waves Sale): official Webster sale page read Dec 7: up to 40%, book by Dec 13, stays Dec 7-Apr 1, no price/basis; no card (D22, Great Wolf gated); flags closed, no release. NEXT: LEGOLAND CA flag (Book Early up to 25%, from $129) with G16 row 11 hold; /this-week/ refresh after 06:00 ET; picks row 1.
 - 12-07 08:04Z G16 trend flag t-24df38c331 (Wicker Park indoor farmers market, Choose Chicago): weekly Sundays to Mar 7, no named kids/holiday programming; not built, flag closed. Union Square Holiday Market hold: official dates Nov 12-Dec 24 (USQ Partnership release), hours unread (Urbanspace hours page not granted); still held, from Dec 10. No release. NEXT: /this-week/ refresh after 06:00 ET; LEGOLAND CA from Dec 8.
-- 12-07 07:04Z G16 P3 Orlando Christmas past single dates: Wekiva/Southern Hill/Gatorland/Lake Eola/Charlie Brown now step down by day (no fact changed); cost_priced takes dated parts. Live 9f087a1b. Integrity PASS_WITH_P3 (cycle 2), persona 4.08 (clarity 4/4/4), design 4.0. NEXT: trend flag t-24df38c331 (Wicker Park market); /this-week/ refresh after 06:00 ET; LEGOLAND CA from Dec 8.
