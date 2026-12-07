@@ -358,8 +358,8 @@ ${events.map((ev) => card(ev, today, city.compact_cards)).join("\n")}
       </section>
 ${also.length ? `      <section class="container page-section" aria-labelledby="holiday-also-title">
         <h2 id="holiday-also-title">More to look up</h2>
-        <p>Dates from the <a href="${e(city.also.source_url)}">${e(city.also.source_label)}</a>, ${e(city.also.source_note)}, read ${short(city.also.observed_on)}. It lists no prices for these, and we haven't checked them further.</p>
-        <ul class="holiday-picks">${also.map((i) => `<li>${e(i.text)}</li>`).join("")}</ul>
+        <p>${also.some((i) => i.source_url) ? "Unless a line names its own source, dates" : "Dates"} from the <a href="${e(city.also.source_url)}">${e(city.also.source_label)}</a>, ${e(city.also.source_note)}, read ${short(city.also.observed_on)}. It lists no prices for these, and we haven't checked ${also.some((i) => i.source_url) ? "those lines" : "them"} further.</p>
+        <ul class="holiday-picks">${also.map((i) => `<li>${e(i.text)}${i.source_url ? ` (<a href="${e(i.source_url)}">${e(i.source_label)}</a>, read ${short(i.observed_on)})` : ""}</li>`).join("")}</ul>
       </section>\n` : ""}` : ""}      <section class="container page-section" aria-labelledby="holiday-more-title">
         <h2 id="holiday-more-title">Planning the rest of the trip</h2>
         <ul class="holiday-picks">

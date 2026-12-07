@@ -1114,8 +1114,11 @@
             "until": "2027-01-03"
           },
           {
-            "text": "Dinos in Lights, Orlando Science Center: select dates, Nov and Dec",
-            "until": "2026-12-31"
+            "text": "Dinos in Lights, Orlando Science Center: short shows every 30 minutes, 11 a.m. to 3:30 p.m., through Jan 5; included with general admission",
+            "until": "2027-01-05",
+            "source_label": "science center page",
+            "source_url": "https://www.osc.org/dinos-in-lights-2027/",
+            "observed_on": "2026-12-07"
           }
         ]
       },
