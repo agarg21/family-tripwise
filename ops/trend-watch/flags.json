@@ -36,6 +36,39 @@
       ],
       "score": 9,
       "priority": "normal"
+    },
+    {
+      "id": "t-9884a85187",
+      "city": "New York City",
+      "title": "NYC faces a snow-free December after a record-warm November — but 2027 could bring a major snowstorm",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/meteorologists-predict-snow-free-december-nyc-2026/",
+          "published": "2026-12-07T16:32Z"
+        }
+      ],
+      "first_seen": "2026-12-07T17:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:snow"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "snow",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
