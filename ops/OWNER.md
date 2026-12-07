@@ -39,12 +39,13 @@ Approved.
 - D59 (11-27): Approved: ~55 more resort conditions pages (cam scan 11-27) as each resort passes the automated read check; snowcam code repo public, model and frames stay private.
 - D60 (11-28): Approved: room-setup pages (NYC model, where-to-stay/<city>-family-hotel-rooms.html) per city in demand order Chicago, Orlando, Las Vegas, San Diego, Boston, DC (FT-RES-199); only with 10+ hotels with sourced room facts. NYC page: add a "What NYC families actually booked" section (paraphrased, linked).
 - D62 (11-29): Approved: quality program Dec-Feb (docs/plan/quality-program-2026-12.md): raise existing pages first, highest impressions first; automate research/refreshes; logged experiments. Analytics still not approved.
-- D63 (11-29): Approved: byline "By Miles Rowan (AI) · reviewed by Apoorva Garg" on all guide pages; owner profile contributors/apoorva-garg.html (no photo; Bloomberg, NYC area, wife and 2 kids (4 and 1) OK; no current employer). Approved: ski data automation (status fields, weekly kids' facts and deals, family-of-4 ticket prices) on outside timers.
+- D63 (11-29): Approved: byline "By Miles Rowan (AI) · reviewed by Apoorva Garg"; profile contributors/apoorva-garg.html (no photo; Bloomberg, NYC area, wife+2 kids OK; no current employer). Approved: ski data automation (status fields, weekly kids' facts and deals, family-of-4 ticket prices) on outside timers.
 - D64 (11-29): Approved: ski sprint: crisp template, up to 74 new resort pages, parallel research (docs/plan/ski-sprint-2026-11-29.md).
 - D65 (11-30): Approved: ski pages show lift prices per adult and per kid, not family sums.
 - D61 (11-29): Approved: NWS snow forecast on live resort conditions pages from the snowcam feed `forecast` block (spec in resort-conditions-pages.md).
 - D62 (11-29): Approved: the snowcam operator owns resort conditions data and monitoring (cam reads, forecast, status reads, resort facts drafts, new resorts); this operator owns the pages. Data feedback -> ops/data-requests.md (AGENTS.md).
-- D66 (12-02): Approved: authority plan, docs/plan/authority-2026-12.md (new data URLs; owner sends each pitch).
+- D66 (12-02): Approved: authority plan, docs/plan/authority-2026-12.md.
+- D67 (12-07): Approved: holiday study keeps dated past results.
 
 ## Owner tasks
 - T4: join Source of Sources, Qwoted (D66).
