@@ -249,7 +249,7 @@
         {
           "id": "holiday-bowl-parade",
           "name": "Port of San Diego Holiday Bowl Parade",
-          "place": "Downtown bayfront: North Harbor Drive and Pacific Highway",
+          "place": "Downtown San Diego bayside streets",
           "dates": "Mon Dec 28, 2026, from 8 a.m.",
           "table_when": "Mon Dec 28, 8 a.m.",
           "answer_when": "Mon Dec 28, 8 a.m.",
@@ -258,8 +258,8 @@
           "free": true,
           "cost_note": "Free: \"Street-side viewing of the parade is FREE!\" Grandstand seats are sold on Eventbrite; we didn't see a price.",
           "kids": [
-            "Giant character balloons, floats, marching bands and drill teams (Visit San Diego)",
-            "A morning parade, so no late night; a 5K run/walk goes first at 7:45 a.m."
+            "Giant character balloons, floats, marching bands and drill teams",
+            "Morning parade (8 a.m.), so plan an early start: roads close at 6:30 a.m. and a 5K run/walk goes first at 7:45"
           ],
           "extra": "Parking is limited; the organizer suggests transit or the San Diego Trolley.",
           "extra_label": "Getting there",
@@ -277,11 +277,7 @@
           ],
           "event_markup": {
             "locality": "San Diego",
-            "region": "CA",
-            "organizer": {
-              "name": "Holiday Bowl",
-              "url": "https://holidaybowl.com/?p=19194"
-            }
+            "region": "CA"
           }
         },
         {

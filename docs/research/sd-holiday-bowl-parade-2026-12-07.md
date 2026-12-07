@@ -8,4 +8,6 @@ Lead: 10News San Diego, "Matchups set for Poinsettia Bowl and Holiday Bowl at Sn
 | sandiego.org event listing be738643cb4b11f1a7f2 (Visit San Diego) | "Dec 28, 2026", "Starts at 8:00am"; "Bayside Streets of Downtown San Diego"; giant character balloons, drill teams, floats, marching bands | Agrees with organizer |
 | portofsandiego.org parade page | Still the previous parade only (Fri Jan 2, 2026, 10 a.m.); not used | Stale |
 
+Card place line uses Visit San Diego's "Bayside Streets of Downtown"; closed streets in Good to know. Event markup carries no organizer (organizer naming not quoted).
+
 Not observed: start/end point, run length, grandstand price, stroller notes.
