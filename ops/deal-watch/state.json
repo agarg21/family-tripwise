@@ -123,8 +123,8 @@
       "source_sig": "af9196f0572b2541",
       "status": "ok",
       "headline": "SeaWorld Orlando Tickets & Admission",
-      "signal_hash": "87b81a1306d6ec2d737b18399b66437a",
-      "set_hash": "fb2b45595214265a5eb0f8f9bbbdb7e3",
+      "signal_hash": "97884415ff719b651a78a27bed82b37f",
+      "set_hash": "12a57126e4ae55d1e8e578d41a98ac54",
       "signal": [
         "Holiday Sale",
         "Free Florida Teacher Card",
@@ -147,10 +147,10 @@
         "$164.00 total",
         "$167.99/day",
         "Holiday Sale! Save Up to 20%",
-        "Add All-Day Dining for just $40 and eat all day during your visit.",
+        "Add All-Day Dining for just $45 and eat all day during your visit.",
         "Save Up to 20%",
         "Holiday Sale! Save Over 45%",
-        "three parks for $45/day",
+        "three parks for $43/day",
         "for about $30/day.",
         "Save Over 45%",
         "$129.00 total",
@@ -159,11 +159,11 @@
         "$132.00/day",
         "Four Parks: Unlimited Visits + Free Parking",
         "Holiday Sale! Save Over 30%",
-        "$45/park"
+        "$52.25/day"
       ],
-      "line_hashes": "22283310 a5b02ddc 314eb380 af0c8d0f b300b7c5 065d09ad c65d66bd 958b1680 7ed8bd3a 168a2045 11dbf8ea f4ba6ec6 21df3c3f ad0b236c 3b5a4b3a ab21adb8 fba5d8e5 886fda0c 49464cbd 33000bfc 3e7f56bf 312b8162 ed5d702c b2aa5369 8562d36b 5bf46ba0 b82e0435 a704b450 fd40c84b b16643a8 abbaaab5 6a6606a8 c64ddf39 b013edc2 21878ed0 d16936ac 30a1f266 3fc9e308 7ec787ac 771e60ba 275c14e8 3f0c2ca3 2fcdbfb3 7664d055",
+      "line_hashes": "22283310 a5b02ddc 314eb380 af0c8d0f b300b7c5 065d09ad c65d66bd 958b1680 7ed8bd3a 168a2045 11dbf8ea f4ba6ec6 21df3c3f ad0b236c 3b5a4b3a ab21adb8 fba5d8e5 886fda0c 49464cbd 33000bfc 3e7f56bf f38939dd ed5d702c b2aa5369 22c205b5 5bf46ba0 b82e0435 a704b450 fd40c84b b16643a8 abbaaab5 6a6606a8 c64ddf39 b3503dcb 21878ed0 d16936ac 30a1f266 3fc9e308 7ec787ac 771e60ba 275c14e8 3f0c2ca3 2fcdbfb3 7664d055",
       "first_seen_at": "2026-10-29T18:59:51.741Z",
-      "changed_at": "2026-12-02T17:34:05.068Z"
+      "changed_at": "2026-12-07T23:00:09.488Z"
     },
     "seaworld-orlando-fun-card": {
       "url": "https://seaworld.com/orlando/tickets/fun-card/",
@@ -287,11 +287,10 @@
       "source_sig": "aad8cefa2857d8e6",
       "status": "ok",
       "headline": "Save up to 25% Hotel + Ticket Packages",
-      "signal_hash": "e7b2bed570a4a34920a64e47f05ae4f2",
-      "set_hash": "748e596aad8ee936bc4e63cf3428ba9b",
+      "signal_hash": "6ca590c8453150f0f0fadd66e934f4c3",
+      "set_hash": "3cb7db93b4da820b173c8529fc7d1454",
       "signal": [
         "Book Early & Save Package",
-        "Cyber Week Sale",
         "Don't miss out on holiday fun! Make your next family getaway even more AWESOME with up to 25% off a stay at one of our kid-themed hotels starting at just $129 …",
         "By selecting one of our LEGOLAND Vacations Partner Hotels, you’ll enjoy package benefits like Hopper Tickets, early park access and free breakfast at select pa…",
         "Ticket type is dependent on the dates of your stay and the ticket offer included in your package for the specific dates you have chosen will be displayed to yo…",
@@ -299,19 +298,20 @@
         "Errors will be corrected where discovered, and LEGOLAND California Resort and/or LEGOLAND Vacations reserve the right to revoke any stated offer and to correct…",
         "Trip protection can provide you with peace of mind in case unexpected events, such as illness, injury, or unforeseen circumstances force you to cancel or delay…"
       ],
-      "line_hashes": "6ea02fd2 ac83cdb1 9c6f987c d37b94f1 4d8bef99 831e4d66 ba7543fa b9fc9856",
+      "line_hashes": "6ea02fd2 9c6f987c d37b94f1 4d8bef99 831e4d66 ba7543fa b9fc9856",
       "first_seen_at": "2026-10-29T18:59:57.757Z",
-      "changed_at": "2026-12-07T08:38:46.281Z"
+      "changed_at": "2026-12-07T23:00:13.473Z"
     },
     "six-flags-great-adventure-silver-pass": {
       "url": "https://www.sixflags.com/greatadventure/special-offers",
       "source_sig": "51671cce7475c0cf",
       "status": "ok",
       "headline": "Special Offers",
-      "signal_hash": "6702c87d01664eccdf16dc0dafd25a3e",
-      "set_hash": "c431c3ebfddef57d8451be36d6c14cf8",
+      "signal_hash": "eefbde5e0de55fdfede8a7c772d5eb26",
+      "set_hash": "b64617941efc90ded924f46d4e952c1c",
       "signal": [
-        "Free General Parking*",
+        "Free Parking & Access to Dorney Park",
+        "Free General Parking",
         "RENEWAL SPECIAL! Renew 12/1-12/27 and get a free Daily Fast Lane Ultimate to use any day through Labor Day 2027.^",
         "$20 initiation fee due today",
         "Save $14",
@@ -325,21 +325,21 @@
         "Promo Code",
         "Enter Promo Code"
       ],
-      "line_hashes": "d0f4fbc9 ec5ac9d5 8c428328 f060788e edc9f1ad 472785b0 8d8ffec7 c66dea1f b4b1a22b f5757b73 6d2c1cfa 1a77f051 b1aa8bc3",
+      "line_hashes": "c88596b1 bf54df14 ec5ac9d5 8c428328 f060788e edc9f1ad 472785b0 8d8ffec7 c66dea1f b4b1a22b f5757b73 6d2c1cfa 1a77f051 b1aa8bc3",
       "first_seen_at": "2026-11-06T09:30:15.459Z",
-      "changed_at": "2026-12-04T19:14:24.172Z"
+      "changed_at": "2026-12-07T23:00:14.766Z"
     },
     "six-flags-fiesta-texas-silver-pass": {
       "url": "https://www.sixflags.com/fiestatexas/special-offers",
       "source_sig": "596bb8bea1a76d98",
       "status": "ok",
       "headline": "Special Offers",
-      "signal_hash": "86efb96415d35bcb61e68da4cde9a77a",
-      "set_hash": "3ea2eccb87ceedea2a3fae5ef91e8623",
+      "signal_hash": "883ffbcf50c01d8bb9140a9972a420cc",
+      "set_hash": "436a6c87c26338305a4891e92893dc36",
       "signal": [
         "Free Parking & Access to parks in TX & OK, including Schlitterbahn",
-        "Free General Parking*",
-        "RENEWAL SPECIAL! Renew 12/1-12/27 and get a free Daily Fast Lane Ultimate to use any day through Labor Day 2027.^",
+        "Free General Parking",
+        "RENEWAL SPECIAL! Renew 12/1-12/27 and get a free Daily Fast Lane Ultimate to use February 1 through Labor Day 2027.^",
         "$20 initiation fee due today",
         "Save $15",
         "*Plus processing fees of up to $9.99 & applicable taxes.",
@@ -349,20 +349,20 @@
         "Promo Code",
         "Enter Promo Code"
       ],
-      "line_hashes": "b9b8bd64 d0f4fbc9 ec5ac9d5 8c428328 fe77377e a4444d8a 8d8ffec7 8f0b7162 b4b1a22b 1a77f051 b1aa8bc3",
+      "line_hashes": "b9b8bd64 bf54df14 d58de782 8c428328 fe77377e a4444d8a 8d8ffec7 8f0b7162 b4b1a22b 1a77f051 b1aa8bc3",
       "first_seen_at": "2026-11-06T17:33:40.676Z",
-      "changed_at": "2026-12-04T19:14:25.332Z"
+      "changed_at": "2026-12-07T23:00:16.057Z"
     },
     "six-flags-great-america-silver-pass": {
       "url": "https://www.sixflags.com/greatamerica/special-offers",
       "source_sig": "bd1c7accdecb6e49",
       "status": "ok",
       "headline": "Special Offers",
-      "signal_hash": "e73892189848f2ca987f829939daa37c",
-      "set_hash": "35abf6f83ae79fc5f5427b4719df076e",
+      "signal_hash": "ed7f7c6fc796fddb786c7b773b657803",
+      "set_hash": "9f97c8197b3d95e868290179d79d6c37",
       "signal": [
         "Free Parking & Access to Cedar Point",
-        "Free General Parking*",
+        "Free General Parking",
         "RENEWAL SPECIAL! Renew 12/1-12/27 and get a free Daily Fast Lane Ultimate to use any day through Labor Day 2027.^",
         "$20 initiation fee due today",
         "Save $10",
@@ -372,9 +372,9 @@
         "Promo Code",
         "Enter Promo Code"
       ],
-      "line_hashes": "7a48a711 d0f4fbc9 ec5ac9d5 8c428328 9520249b edc9f1ad b4b1a22b c5c9d62b 1a77f051 b1aa8bc3",
+      "line_hashes": "7a48a711 bf54df14 ec5ac9d5 8c428328 9520249b edc9f1ad b4b1a22b c5c9d62b 1a77f051 b1aa8bc3",
       "first_seen_at": "2026-11-06T17:33:41.665Z",
-      "changed_at": "2026-12-04T19:14:26.309Z"
+      "changed_at": "2026-12-07T23:00:16.889Z"
     },
     "atlantis-fall-into-paradise": {
       "url": "https://www.atlantisbahamas.com/fall-into-paradise-offer",
