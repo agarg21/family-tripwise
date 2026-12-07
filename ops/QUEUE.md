@@ -10,11 +10,11 @@ Evidence: docs/research/growth-strategy-2026-11-03.md. New URLs, no year in the 
 NYC hotels test (title/H1 to query wording + licence-safe photos; NYC only, Chicago/SD controls, 4 weeks; plan 11-26): not started. 4 city ski + NYC tubing live. NYE: unannounced 11-25; recheck 12-08. School breaks: spring-break deals page + CPS breaks (docs/research 11-26).
 
 ## R3 Authority (owner D66, 12-02; owner session; operator: D67 build only)
-Plan docs/plan/authority-2026-12.md; 30-day: docs/plan/link-building-30-day-2026-12.md. Wave 1 sent 12-07 (ops/outreach-2026-12.md); D67 past-results section live 7afb9483 (12-07; re-run tools/holiday-hotel-study-snapshot.mjs with any study re-price before a set leaves). Order (timeliness): Christmas-weekend hotel jump (re-read, pitch); deal reality check; family ski day cost; Christmas Day open; family-room premium. Pitches/answers need per-message owner OK.
+Plan docs/plan/authority-2026-12.md; 30-day: docs/plan/link-building-30-day-2026-12.md. Wave 1 sent 12-07 (ops/outreach-2026-12.md); D67 past results live 7afb9483 (snapshot rule: STATE). Order (timeliness): Christmas-weekend hotel jump (re-read, pitch); deal reality check; family ski day cost; Christmas Day open; family-room premium. Pitches/answers need per-message owner OK.
 
 ## R1 Review backlog (D44, docs/plan/review-backlog-2026-11.md)
 open · M/step · owner: D44/D46 · gate: none
-Steps 1-6, 8, #12 done (ops/runs; 6: re-render with each G18 holiday refresh) · 7 venue family-of-4 costs: most JS-only/blocked (docs/research/holiday-venue-costs-2026-11-13.md); Stone Zoo, Jingle Jets, Boston Pops still unpriced (Pops 11-25; Dec 2) · #11 brand pages: 5 done; Great Wolf gated (no observed family-of-4 price); deck: 5 cards/weekday. D53 (after G16): A) one 'what's on now' line on each ended deal page (brand page, else /deals/); B) recurring-deal pages Royal Caribbean, Norwegian, MSC, Great Wolf, ended one-offs fold in (canonical, sitemap); C) re-read July dates on the 8 #12 pages, LV first.
+Steps 1-6, 8, #12 done (ops/runs) · 7 venue family-of-4 costs: most JS-only/blocked (docs/research/holiday-venue-costs-2026-11-13.md); Stone Zoo, Jingle Jets, Boston Pops still unpriced (Pops 11-25; Dec 2) · #11 brand pages: 5 done; Great Wolf gated (no observed family-of-4 price); deck: 5 cards/weekday. D53 (after G16): A) one 'what's on now' line on each ended deal page (brand page, else /deals/); B) recurring-deal pages Royal Caribbean, Norwegian, MSC, Great Wolf, ended one-offs fold in (canonical, sitemap); C) re-read July dates on the 8 #12 pages, LV first.
 
 ## G19 Resort conditions pages (D47/D48; D64 sprint 11-29: 99 pages + /ski/ hub)
 open · M · owner: D47/D48/D64 · gate: none
