@@ -81,15 +81,15 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   // and Crayola (price re-read Dec 4, fresh to Jan 3: $30.99 each, $124 for 4; Gatorland's card ends Dec 20),
   // plus LEGOLAND Florida (tickets page read Dec 7: $69 online to Jan 3, $276 for 4, gate $129 = $516).
   const dec21 = holidayCityPage("orlando", data, "2026-12-21").match(/<main[\s\S]*<\/main>/)[0];
-  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$10", "$10,", "$124", "$129,", "$136", "$15", "$15,", "$200", "$266.", "$276", "$30.99", "$33", "$35", "$35,", "$360", "$38", "$49.99", "$5", "$516", "$55", "$69", "$7", "$85", "$89.99"]);
+  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$10", "$10,", "$124", "$129", "$136", "$15", "$15,", "$200", "$266.", "$276", "$30.99", "$33", "$35", "$35,", "$360", "$38", "$49.99", "$5", "$516", "$55", "$69", "$7", "$85", "$89.99"]);
   // Wekiva Island: the admission fee has no stated unit, so it stays in Ticket details and the figure says Check live.
   const wek = holidayCityPage("orlando", data, "2026-11-26");
   assert.match(wek, /\$5 admission fee but doesn&#39;t say if it is per person or per car/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-12-22"), /wekiva/);
   // Dec 30: only Dec 3 reads (Dazzling Nights, Now Snowing rides, Gaylord parking), Crayola's Dec 4 read and the Magic Show's Dec 6 read show dollars;
   // Jan 3 (Crayola's last day, read 30 days earlier) Crayola and LEGOLAND Florida (offer to Jan 3); Jan 4 none.
-  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$10", "$124", "$129,", "$136", "$15", "$200", "$266.", "$276", "$30.99", "$33", "$35", "$35,", "$360", "$38", "$49.99", "$516", "$55", "$69", "$7", "$85", "$89.99"]);
-  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$124", "$129,", "$276", "$30.99", "$516", "$69"]);
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$10", "$124", "$129", "$136", "$15", "$200", "$266.", "$276", "$30.99", "$33", "$35", "$35,", "$360", "$38", "$49.99", "$516", "$55", "$69", "$7", "$85", "$89.99"]);
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$124", "$129", "$276", "$30.99", "$516", "$69"]);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2027-01-04").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-11-10"), /id="[^"]*san-diego/);
 });
