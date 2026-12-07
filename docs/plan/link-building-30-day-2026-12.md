@@ -109,3 +109,16 @@ Subject: NYC hotels for a family of 4: Christmas weekend vs January
 > Family Tripwise
 
 The figures are the Dec 2 read. The study page shows them (live Dec 3). Send by Dec 10, after the NYC hotel page also moves to the Dec 2 prices, while the Christmas comparison is still on the page (it leaves Dec 18). Re-check the figures if more than a week has passed.
+
+## D67 spec: dated past results on the holiday study (operator lane, due Dec 17)
+
+Owner D67 (2026-12-07): the study keeps a dated past-results section after each holiday, as planning help for next year. This is an exception to the 7-day and past-stay rule, for this page only.
+
+- **When it shows:** once a holiday weekend leaves the live comparison (7 days before its first night), a section "What we found: <holiday> <year>" appears below the live content and stays.
+- **Content:** per city, the typical change, the count of matched hotels ("N of M cost more"), the range, both weekends' dates, and the date each price was seen. Use the receipts the page used last; no re-pricing.
+- **Labels:**
+  - Top of the section: "Past prices, seen <dates>, for <holiday> <year>. Not current and not for booking; use them to judge how much the holiday costs vs a normal weekend."
+  - No "book now" or live-rate links in the section.
+- **CSV:** keep those rows, with a column "Status: past (<holiday> <year>)".
+- **Live part unchanged:** the live comparison still drops at 7 days. After Dec 25 the top of the page leads with the past-results summary until the next holiday set (Presidents' Day weekend) is priced.
+- **Integrity:** figures must equal the last live render (snapshot the computed study into a committed JSON at the moment a set leaves, or recompute from the same receipts; a test asserts they match).

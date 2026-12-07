@@ -9,8 +9,8 @@ Evidence: docs/research/growth-strategy-2026-11-03.md. New URLs, no year in the 
 ## R2 Owner-session sprint: ski, NYE, school breaks (D54/D56; operator skips)
 NYC hotels test (title/H1 to query wording + licence-safe photos; NYC only, Chicago/SD controls, 4 weeks; plan 11-26): not started. 4 city ski + NYC tubing live. NYE: unannounced 11-25; recheck 12-08. School breaks: spring-break deals page + CPS breaks (docs/research 11-26).
 
-## R3 Authority (owner D66, 12-02; owner session; operator skips)
-Plan docs/plan/authority-2026-12.md; 30-day: docs/plan/link-building-30-day-2026-12.md. Wave 1 sent 12-07 (ops/outreach-2026-12.md); D67 past-results section by Dec 18. Order (timeliness): Christmas-weekend hotel jump (re-read, pitch); deal reality check; family ski day cost; Christmas Day open; family-room premium. Pitches/answers need per-message owner OK.
+## R3 Authority (owner D66, 12-02; owner session; operator: D67 build only)
+Plan docs/plan/authority-2026-12.md; 30-day: docs/plan/link-building-30-day-2026-12.md. Wave 1 sent 12-07 (ops/outreach-2026-12.md); D67 past-results section: operator builds (site lane) by Dec 17, spec in the 30-day plan doc. Order (timeliness): Christmas-weekend hotel jump (re-read, pitch); deal reality check; family ski day cost; Christmas Day open; family-room premium. Pitches/answers need per-message owner OK.
 
 ## R1 Review backlog (D44, docs/plan/review-backlog-2026-11.md)
 open · M/step · owner: D44/D46 · gate: none
