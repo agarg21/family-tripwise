@@ -172,3 +172,12 @@ test("a source read on an earlier day than the item shows its own checked date",
   const html = thisWeekPage([{ ...base, more_sources: more }], "2026-10-28");
   assert.match(html, /Official pages, checked October 28, 2026: <a href="https:\/\/example.org\/x">Official page<\/a>, <a href="https:\/\/example.org\/help">Older help page<\/a> \(checked October 20, 2026\)\./);
 });
+
+test("Bronx Zoo Holiday Lights (re-read Dec 6): Deal Day wording steps down, no $90 after the last Deal Day", () => {
+  const item = readFreshItems().find((x) => x.id === "nyc-bronx-zoo-holiday-lights-2026");
+  assert.match(resolveFreshItem(item, "2026-12-08").cost, /Dec 10 and 17/);
+  assert.match(resolveFreshItem(item, "2026-12-12").cost, /last Deal Day \(Thursday Dec 17\)/);
+  const late = resolveFreshItem(item, "2026-12-18");
+  for (const t of [late.title, late.cost, late.family, late.post.cost]) assert.doesNotMatch(t, /\$90|\$29\.95|Deal Day/);
+  assert.match(late.title, /up to about \$122/);
+});

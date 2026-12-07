@@ -161,14 +161,14 @@ test("NYC: published prices, what's free, and passed sessions leave", () => {
   // train/parking $ and ticket range show to the Jan 3 close; nights list shrinks.
   const bz = (day) => holidayCityPage("new-york-city", data, day).match(/<article id="bronx-zoo"[\s\S]*?<\/article>/)[0];
   assert.match(bz("2026-12-08"), /≈ \$90 to \$122/);
-  assert.match(bz("2026-12-08"), /Deal Days Dec 10 and 17/);
+  assert.match(bz("2026-12-08"), /Deal Days Thu Dec 10 and 17/);
   assert.match(bz("2026-12-08"), /Dec 10-13, 17-23/);
-  assert.match(bz("2026-12-15"), /Last Deal Day Dec 17/);
+  assert.match(bz("2026-12-15"), /Last Deal Day Thu Dec 17/);
   assert.match(bz("2026-12-15"), /\$4 a ride/);
   assert.doesNotMatch(bz("2026-12-15"), /Dec 10-13/);
-  assert.match(bz("2026-12-18"), /≈ \$122 to \$142/);
+  assert.match(bz("2026-12-18"), /≈ \$142<small>tickets for 4, estimate; any-night tickets; dated tickets up to ≈ \$122/);
   assert.doesNotMatch(bz("2026-12-18"), /\$29\.95|≈ \$90/);
-  assert.match(bz("2027-01-03"), /≈ \$122 to \$142/);
+  assert.match(bz("2027-01-03"), /≈ \$142/);
   assert.match(bz("2027-01-03"), /parking \$22/);
   // Harry Potter forest (Fever ticket page read Dec 4): Family Bundle $42.90 x 4 to adult/child $49.90/$39.90; shown to its Jan 3 end.
   assert.equal(n["hp-forbidden-forest"].cost_low, Math.round(4 * 42.9));

@@ -5841,7 +5841,7 @@
           "free": false,
           "cost_low": 90,
           "cost_high": 122,
-          "cost_note": "The tickets page says one Holiday Lights ticket gives two experiences: animals from 1 p.m., then the lights. It doesn't say whether tax or fees are added. Sales are final; a dated ticket can be upgraded to any-night for a fee, if space allows.",
+          "cost_note": "One ticket covers animals from 1 p.m., then the lights. Tax and fees aren't stated. Sales are final; dated tickets can be upgraded to any-night for a fee.",
           "kids": [
             "Arrive from 1 p.m. with a Holiday Lights ticket to see animals by day, then stay for the lights",
             "New this year: the Children's Zoo Farmyard opens for the lights, 3 to 8:30 p.m.",
@@ -5854,7 +5854,7 @@
           "extra": "Holiday Train: tickets for ages 3 and up, 4:30 to 9 p.m. ($4 a ride, $3 members). Car parking $22, first come.",
           "watch": "Everyone entering after noon needs a Holiday Lights ticket; a daytime-only visit means arriving 10 a.m. to noon and leaving by 4:30 p.m. FAQs (Dec 6): open 1-9 p.m., lights from 4:30 p.m., last entry 8 p.m.; bring your own stroller (some buildings ask you to park it outside; rentals are limited); rain or shine, and a storm closure gets new tickets.",
           "observed_on": "2026-12-06",
-          "cost_priced": "Deal Days Dec 10 and 17: adult $29.95, child 3-12 $14.95, 2 and under free, the zoo's lowest price of the season. Other dated nights show $37.95 adult, $22.95 child (≈ $122 for 4). Any-night tickets ($42.95 adult, $27.95 child) ≈ $142 for 4.",
+          "cost_priced": "Deal Days Thu Dec 10 and 17, the zoo's lowest price: $29.95 adult, $14.95 child 3-12 (≈ $90 for 4). Other dated nights: up to the full price, $37.95 and $22.95 (≈ $122). Any-night: $42.95 adult, $27.95 child (≈ $142 for 4). 2 and under free.",
           "sensory_until": "2026-12-03",
           "extra_stale": "Holiday Train (tickets for ages 3 and up) and parking; check live.",
           "sources": [
@@ -5878,14 +5878,14 @@
           "cost_steps": [
             {
               "from": "2026-12-11",
-              "cost_priced": "Last Deal Day Dec 17: adult $29.95, child 3-12 $14.95, 2 and under free, the zoo's lowest price of the season. Other dated nights show $37.95 adult, $22.95 child (≈ $122 for 4). Any-night tickets ($42.95 adult, $27.95 child) ≈ $142 for 4."
+              "cost_priced": "Last Deal Day Thu Dec 17, the zoo's lowest price: $29.95 adult, $14.95 child 3-12 (≈ $90 for 4). Other dated nights: up to the full price, $37.95 and $22.95 (≈ $122). Any-night: $42.95 adult, $27.95 child (≈ $142 for 4). 2 and under free."
             },
             {
               "from": "2026-12-18",
-              "cost_low": 122,
+              "cost_low": 142,
               "cost_high": 142,
-              "cost_basis": "dated or any-night tickets",
-              "cost_priced": "The last Deal Day was Dec 17. Dated tickets show $37.95 adult, $22.95 child 3-12 (≈ $122 for 4); any-night $42.95 and $27.95 (≈ $142). 2 and under free."
+              "cost_basis": "any-night tickets; dated tickets up to ≈ $122",
+              "cost_priced": "Deal Days are over. Dated tickets: up to the full price the page shows, $37.95 adult and $22.95 child 3-12 (≈ $122 for 4); it doesn't say which nights cost what, so check your night. Any-night: $42.95 adult, $27.95 child (≈ $142 for 4). 2 and under free."
             }
           ]
         },
