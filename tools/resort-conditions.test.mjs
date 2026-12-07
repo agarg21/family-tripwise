@@ -151,9 +151,11 @@ test("source footers never stack two read dates; undated lists keep the plain re
   assert.match(visible(resortPage("okemo", data, "2026-11-22")), /\(read Nov \d+\)\. We haven't skied Okemo/);
 });
 
-test("Windham: public tickets, under-7 and tubing prices dated, no opening date or adult price, two cams named", () => {
+test("Windham: public tickets, under-7 and tubing prices dated, tentative opening date, no adult price, two cams named", () => {
   const html = visible(resortPage("windham", resortData(), "2026-11-15"));
-  assert.doesNotMatch(html, /Not open yet|Opens |too old to show/);
+  assert.doesNotMatch(html, /too old to show/);
+  // Home page read Dec 6: "Tentative Opening Day is December 12th" stays a target, never a firm date.
+  assert.match(html, /Not open yet\s+Opens Sat, Dec 12 \(tentative, can move with weather\)/);
   assert.match(html, /Kids&#39; ticket and tubing prices on Windham Mountain's pages, read Nov 15/);
   assert.match(html, /\$45 a ticket/);
   assert.match(html, /\$55 a ticket \(one rider\) for a 2-hour session/);
@@ -179,7 +181,9 @@ test("feed wiring: feed keys and cam names map to our resorts (hunter-mountain r
   assert.doesNotMatch(w, /lift closed/, "never-list words in no_read are dropped");
   assert.match(visible(drawnRead("hunter-mountain", data, "2026-11-25", { resorts: { hunter: { ...f.resorts.hunter, read_at: "2026-11-25T15:10:00Z" } } }, new Date("2026-11-25T15:30:00Z")).card), /Not open when we checked Nov\s25\s*Hunter&#39;s hours page says lifts are closed/, "the resort's own dated status leads the card");
   assert.doesNotMatch(visible(drawnRead("hunter-mountain", data, "2026-11-22", f, now).card), /lifts? open on/, "no lift-count chip without a status-page count");
-  assert.match(visible(drawnRead("windham", data, "2026-11-25", { resorts: {} }, new Date("2026-11-25T15:30:00Z")).card), /No lifts open when we checked Nov\s25[^]*0 of 12 lifts and 0 of 60 trails open/);
+  // With no opening date and no code read yet, the dated status note leads (synthetic Nov 25 record: no live read then).
+  const noOpen = { ...data, resorts: { ...data.resorts, windham: { ...data.resorts.windham, opening: undefined, status_read: "2026-11-25" } } };
+  assert.match(visible(drawnRead("windham", noOpen, "2026-11-25", { resorts: {} }, new Date("2026-11-25T15:30:00Z")).card), /No lifts open when we checked Nov\s25[^]*0 of 12 lifts and 0 of 60 trails open/);
   assert.match(visible(drawnRead("hunter-mountain", data, "2026-11-16", { resorts: { hunter: { ...f.resorts.hunter, read_at: "2026-11-16T15:10:00Z" } } }, new Date("2026-11-16T15:30:00Z")).card), /Fair on cams/);
   assert.match(visible(dh.card), /No recent lift count[\s\S]*Check its\s+snow report/, "a status read over 7 days old does not lead");
 });

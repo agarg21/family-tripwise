@@ -468,8 +468,9 @@
       "plan": [
         {
           "label": "Opening day",
-          "text": "Windham's pages we read give no winter opening date yet, and its snow report showed 0 of 12 lifts and 0 of 60 trails open on Nov 22; check it before you drive.",
-          "source": "hours"
+          "text": "Windham's home page says its tentative opening day is Sat, Dec 12 (read Dec 6, when it showed 0 of 12 lifts and 0 of 60 trails open). Tentative means the date can move with weather; check before you drive.",
+          "source": "home",
+          "until": "2026-12-12"
         },
         {
           "label": "Tickets",
@@ -552,6 +553,11 @@
           "url": "https://www.windhammountainclub.com/mountain-report/",
           "read": "2026-11-22"
         },
+        "home": {
+          "label": "Windham home page",
+          "url": "https://www.windhammountainclub.com/",
+          "read": "2026-12-06"
+        },
         "first-timers": {
           "label": "Windham kids' lessons",
           "url": "https://www.windhammountainclub.com/kids-lessons/"
@@ -577,9 +583,17 @@
           "url": "https://www.windhammountainclub.com/tubing-park/"
         }
       },
-      "status_note": "Windham's snow report showed 0 of 12 lifts and 0 of 60 trails open and no opening date",
+      "status_note": "Windham's home page showed 0 of 12 lifts and 0 of 60 trails open, with a tentative Dec 12 opening day",
       "status_lifts_open": 0,
-      "status_read": "2026-11-25"
+      "status_read": "2026-12-06",
+      "opening": {
+        "date": "2026-12-12",
+        "source": "home page",
+        "read": "2026-12-06",
+        "text": "Windham's home page says \"Winter 26/27 Tentative Opening Day is December 12th!\" A tentative date can move with weather; lifts and trails for the day are not posted.",
+        "when": "Sat, Dec 12 (tentative, can move with weather)",
+        "target": true
+      }
     },
     "killington": {
       "name": "Killington",
