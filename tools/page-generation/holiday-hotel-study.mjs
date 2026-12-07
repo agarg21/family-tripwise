@@ -39,8 +39,8 @@ export const STUDY_CITIES = Object.freeze([
 export const STUDY_KIDS = Object.freeze([5, 8]);
 export const STUDY_SETS = Object.freeze({
   weekend: { tags: ["jan22", "jan23"], label: "Fri–Sun, Jan 22–24, 2027", short: "Jan 22–24" },
-  christmas: { tags: ["dec25", "dec26"], label: "Christmas weekend, Fri Dec 25 – Sun Dec 27, 2026", short: "Dec 25–27" },
-  newYear: { label: "New Year's weekend, Fri Jan 1 – Sun Jan 3, 2027", short: "Jan 1–3" }
+  christmas: { tags: ["dec25", "dec26"], label: "Christmas weekend, Fri Dec 25 – Sun Dec 27, 2026", short: "Dec 25–27", firstNight: "2026-12-25", holiday: "Christmas", year: 2026 },
+  newYear: { label: "New Year's weekend, Fri Jan 1 – Sun Jan 3, 2027", short: "Jan 1–3", firstNight: "2027-01-01", holiday: "New Year's", year: 2027 }
 });
 
 const median = (values) => {
@@ -66,7 +66,7 @@ export function studyCity(city, today) {
   });
   const compare = (set) => {
     const pairs = hotels.filter((h) => !h.skip.weekend && !h.skip[set] && h.sets.weekend.live && h.sets[set].live && h.sets.weekend.both && h.sets[set].both)
-      .map((h) => ({ title: h.name, normal: h.sets.weekend.total, holiday: h.sets[set].total, change: pctChange(h.sets[set].total, h.sets.weekend.total) }));
+      .map((h) => ({ title: h.name, normal: h.sets.weekend.total, holiday: h.sets[set].total, change: pctChange(h.sets[set].total, h.sets.weekend.total), seen: [...new Set([h.sets.weekend.seen, h.sets[set].seen])].sort() }));
     if (!pairs.length) return null;
     return { pairs, hotels: pairs.length, medianChange: Math.round(median(pairs.map((p) => p.change))),
       medianNormal: Math.round(median(pairs.map((p) => p.normal))), medianHoliday: Math.round(median(pairs.map((p) => p.holiday))),
@@ -74,7 +74,8 @@ export function studyCity(city, today) {
       example: [...pairs].sort((x, y) => Math.abs(x.change - median(pairs.map((p) => p.change))) - Math.abs(y.change - median(pairs.map((p) => p.change))))
         .find((p) => Math.abs(p.change - median(pairs.map((q) => q.change))) <= 10) ?? null,
       low: Math.min(...pairs.map((p) => p.change)), high: Math.max(...pairs.map((p) => p.change)),
-      up: pairs.filter((p) => p.change > 0).length, down: pairs.filter((p) => p.change < 0).length };
+      up: pairs.filter((p) => p.change > 0).length, down: pairs.filter((p) => p.change < 0).length,
+      seen: [...new Set(pairs.flatMap((p) => p.seen))].sort() };
   };
   const seen = [...new Set(hotels.flatMap((h) => Object.values(h.sets).map((s) => s.seen)))].sort();
   const skipped = hotels.flatMap((h) => Object.entries(h.skip).filter(([set]) => h.sets.weekend.live && h.sets[set].live).map(([set, why]) => ({ name: h.name, set, why })));
@@ -83,3 +84,30 @@ export function studyCity(city, today) {
 
 export const studyToday = () => process.env.FT_BUILD_DATE || new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 export const holidayHotelStudy = (today = studyToday()) => STUDY_CITIES.map((city) => studyCity(city, today));
+
+// OWNER D67 (12-07): once a holiday weekend leaves the live comparison, the page keeps a dated "What we found" section.
+// The figures are frozen in holiday-hotel-study-past.json, written by `node tools/holiday-hotel-study-snapshot.mjs`
+// from the same receipts the live page used on its last live day (tools/holiday-hotel-study.test.mjs checks they match
+// while the set is still live). No re-pricing; past figures are never shown as current.
+export const PAST_FILE = new URL("./holiday-hotel-study-past.json", import.meta.url);
+const addDays = (iso, days) => new Date(Date.parse(`${iso}T12:00:00Z`) + days * 86400000).toISOString().slice(0, 10);
+// Same rule as weekendLive: a weekend leaves 7 days before its first night.
+export const studyLeavesOn = (set) => addDays(STUDY_SETS[set].firstNight, -7);
+export const HOLIDAY_SETS = Object.freeze(["christmas", "newYear"]);
+
+export function studySnapshot(set) {
+  const lastLive = addDays(studyLeavesOn(set), -1);
+  const cities = holidayHotelStudy(lastLive).filter((c) => c[set]).map((c) => {
+    const cmp = c[set];
+    return { id: c.id, name: c.name, hotels: cmp.hotels, up: cmp.up, down: cmp.down, medianChange: cmp.medianChange, low: cmp.low, high: cmp.high, seen: cmp.seen,
+      pairs: cmp.pairs.map((p) => ({ title: p.title, normal: Math.round(p.normal), holiday: Math.round(p.holiday), change: p.change, seen: p.seen })) };
+  });
+  const s = STUDY_SETS[set];
+  return { set, holiday: s.holiday, year: s.year, holidayLabel: s.label, normalLabel: STUDY_SETS.weekend.label, leftOn: studyLeavesOn(set), lastLive, cities };
+}
+
+const readPast = () => { try { return JSON.parse(fs.readFileSync(PAST_FILE, "utf8")); } catch { return { sets: [] }; } };
+// Past sets shown on `today`: only those that have left the live comparison, newest first.
+export const pastStudySets = (today = studyToday(), file = readPast()) =>
+  file.sets.filter((p) => p.leftOn <= today).sort((a, b) => b.leftOn.localeCompare(a.leftOn));
+export const readPastStudyFile = readPast;

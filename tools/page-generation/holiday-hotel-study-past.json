@@ -1,0 +1,1077 @@
+{
+ "note": "Frozen holiday-study figures (OWNER D67). Written by tools/holiday-hotel-study-snapshot.mjs; never edit by hand.",
+ "sets": [
+  {
+   "set": "christmas",
+   "holiday": "Christmas",
+   "year": 2026,
+   "holidayLabel": "Christmas weekend, Fri Dec 25 – Sun Dec 27, 2026",
+   "normalLabel": "Fri–Sun, Jan 22–24, 2027",
+   "leftOn": "2026-12-18",
+   "lastLive": "2026-12-17",
+   "cities": [
+    {
+     "id": "nyc",
+     "name": "New York City",
+     "hotels": 4,
+     "up": 4,
+     "down": 0,
+     "medianChange": 128,
+     "low": 55,
+     "high": 168,
+     "seen": [
+      "2026-12-02"
+     ],
+     "pairs": [
+      {
+       "title": "New York Marriott Marquis",
+       "normal": 824,
+       "holiday": 1921,
+       "change": 133,
+       "seen": [
+        "2026-12-02"
+       ]
+      },
+      {
+       "title": "Conrad New York Downtown",
+       "normal": 1371,
+       "holiday": 3037,
+       "change": 122,
+       "seen": [
+        "2026-12-02"
+       ]
+      },
+      {
+       "title": "Lotte New York Palace",
+       "normal": 1338,
+       "holiday": 3586,
+       "change": 168,
+       "seen": [
+        "2026-12-02"
+       ]
+      },
+      {
+       "title": "Four Seasons Hotel New York Downtown",
+       "normal": 5284,
+       "holiday": 8164,
+       "change": 55,
+       "seen": [
+        "2026-12-02"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "chicago",
+     "name": "Chicago",
+     "hotels": 8,
+     "up": 4,
+     "down": 4,
+     "medianChange": 0,
+     "low": -50,
+     "high": 19,
+     "seen": [
+      "2026-11-21"
+     ],
+     "pairs": [
+      {
+       "title": "Embassy Suites by Hilton Chicago Downtown Magnificent Mile",
+       "normal": 566,
+       "holiday": 593,
+       "change": 5,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Homewood Suites by Hilton Chicago-Downtown",
+       "normal": 457,
+       "holiday": 546,
+       "change": 19,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Residence Inn by Marriott Chicago Downtown/River North",
+       "normal": 474,
+       "holiday": 488,
+       "change": 3,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Sable at Navy Pier Chicago, Curio Collection by Hilton",
+       "normal": 1104,
+       "holiday": 556,
+       "change": -50,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Swissotel Chicago",
+       "normal": 1020,
+       "holiday": 702,
+       "change": -31,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "InterContinental Chicago Magnificent Mile by IHG",
+       "normal": 951,
+       "holiday": 774,
+       "change": -19,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Hilton Chicago",
+       "normal": 557,
+       "holiday": 542,
+       "change": -3,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Four Seasons Hotel Chicago",
+       "normal": 3110,
+       "holiday": 3160,
+       "change": 2,
+       "seen": [
+        "2026-11-21"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "orlando",
+     "name": "Orlando",
+     "hotels": 2,
+     "up": 1,
+     "down": 1,
+     "medianChange": -3,
+     "low": -29,
+     "high": 22,
+     "seen": [
+      "2026-11-22"
+     ],
+     "pairs": [
+      {
+       "title": "Universal's Cabana Bay Beach Resort",
+       "normal": 605,
+       "holiday": 428,
+       "change": -29,
+       "seen": [
+        "2026-11-22"
+       ]
+      },
+      {
+       "title": "Holiday Inn Resort Orlando Suites - Waterpark by IHG",
+       "normal": 381,
+       "holiday": 463,
+       "change": 22,
+       "seen": [
+        "2026-11-22"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sd",
+     "name": "San Diego",
+     "hotels": 10,
+     "up": 6,
+     "down": 4,
+     "medianChange": 2,
+     "low": -32,
+     "high": 143,
+     "seen": [
+      "2026-11-21"
+     ],
+     "pairs": [
+      {
+       "title": "Bahia Resort Hotel",
+       "normal": 478,
+       "holiday": 494,
+       "change": 3,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "San Diego Mission Bay Resort",
+       "normal": 838,
+       "holiday": 827,
+       "change": -1,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Hyatt Regency Mission Bay Spa and Marina",
+       "normal": 653,
+       "holiday": 596,
+       "change": -9,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Paradise Point Resort & Spa",
+       "normal": 600,
+       "holiday": 677,
+       "change": 13,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Catamaran Resort Hotel and Spa",
+       "normal": 634,
+       "holiday": 602,
+       "change": -5,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Homewood Suites by Hilton San Diego Downtown/Bayside",
+       "normal": 543,
+       "holiday": 629,
+       "change": 16,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "LEGOLAND® Castle Hotel",
+       "normal": 548,
+       "holiday": 1331,
+       "change": 143,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Hotel del Coronado",
+       "normal": 1276,
+       "holiday": 1903,
+       "change": 49,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "The Dana on Mission Bay",
+       "normal": 584,
+       "holiday": 588,
+       "change": 1,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Manchester Grand Hyatt San Diego",
+       "normal": 830,
+       "holiday": 566,
+       "change": -32,
+       "seen": [
+        "2026-11-21"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sa",
+     "name": "San Antonio",
+     "hotels": 8,
+     "up": 5,
+     "down": 3,
+     "medianChange": 4,
+     "low": -16,
+     "high": 58,
+     "seen": [
+      "2026-11-21"
+     ],
+     "pairs": [
+      {
+       "title": "JW Marriott San Antonio Hill Country Resort & Spa",
+       "normal": 1080,
+       "holiday": 908,
+       "change": -16,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "La Cantera Resort & Spa, A Signia Hilton Resort",
+       "normal": 1001,
+       "holiday": 1014,
+       "change": 1,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Homewood Suites by Hilton San Antonio-Riverwalk/Downtown",
+       "normal": 386,
+       "holiday": 381,
+       "change": -1,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Home2 Suites by Hilton San Antonio Riverwalk",
+       "normal": 403,
+       "holiday": 489,
+       "change": 21,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Drury Plaza Hotel San Antonio Riverwalk",
+       "normal": 359,
+       "holiday": 568,
+       "change": 58,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Hotel Contessa",
+       "normal": 712,
+       "holiday": 700,
+       "change": -2,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Hyatt Regency San Antonio Riverwalk",
+       "normal": 509,
+       "holiday": 610,
+       "change": 20,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Omni La Mansión del Rio",
+       "normal": 561,
+       "holiday": 599,
+       "change": 7,
+       "seen": [
+        "2026-11-21"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dc",
+     "name": "Washington DC",
+     "hotels": 3,
+     "up": 1,
+     "down": 2,
+     "medianChange": -6,
+     "low": -8,
+     "high": 1,
+     "seen": [
+      "2026-11-22"
+     ],
+     "pairs": [
+      {
+       "title": "Embassy Suites by Hilton Washington DC Convention Center",
+       "normal": 416,
+       "holiday": 392,
+       "change": -6,
+       "seen": [
+        "2026-11-22"
+       ]
+      },
+      {
+       "title": "Homewood Suites by Hilton Washington, D.C. Downtown",
+       "normal": 358,
+       "holiday": 330,
+       "change": -8,
+       "seen": [
+        "2026-11-22"
+       ]
+      },
+      {
+       "title": "Pendry Washington DC - The Wharf",
+       "normal": 1252,
+       "holiday": 1260,
+       "change": 1,
+       "seen": [
+        "2026-11-22"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "boston",
+     "name": "Boston",
+     "hotels": 2,
+     "up": 1,
+     "down": 1,
+     "medianChange": 3,
+     "low": -7,
+     "high": 12,
+     "seen": [
+      "2026-11-22"
+     ],
+     "pairs": [
+      {
+       "title": "Hilton Boston Park Plaza",
+       "normal": 478,
+       "holiday": 535,
+       "change": 12,
+       "seen": [
+        "2026-11-22"
+       ]
+      },
+      {
+       "title": "The Langham, Boston",
+       "normal": 1270,
+       "holiday": 1187,
+       "change": -7,
+       "seen": [
+        "2026-11-22"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "lv",
+     "name": "Las Vegas",
+     "hotels": 4,
+     "up": 0,
+     "down": 4,
+     "medianChange": -10,
+     "low": -44,
+     "high": -3,
+     "seen": [
+      "2026-12-02"
+     ],
+     "pairs": [
+      {
+       "title": "Mandalay Bay",
+       "normal": 679,
+       "holiday": 656,
+       "change": -3,
+       "seen": [
+        "2026-12-02"
+       ]
+      },
+      {
+       "title": "Vdara Hotel & Spa",
+       "normal": 848,
+       "holiday": 778,
+       "change": -8,
+       "seen": [
+        "2026-12-02"
+       ]
+      },
+      {
+       "title": "Excalibur Hotel & Casino",
+       "normal": 399,
+       "holiday": 350,
+       "change": -12,
+       "seen": [
+        "2026-12-02"
+       ]
+      },
+      {
+       "title": "Las Vegas Hilton at Resorts World",
+       "normal": 1173,
+       "holiday": 658,
+       "change": -44,
+       "seen": [
+        "2026-12-02"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cancun",
+     "name": "Cancun",
+     "hotels": 2,
+     "up": 1,
+     "down": 1,
+     "medianChange": 21,
+     "low": -9,
+     "high": 50,
+     "seen": [
+      "2026-11-22"
+     ],
+     "pairs": [
+      {
+       "title": "Sunscape Cancun Resort & Spa",
+       "normal": 1137,
+       "holiday": 1708,
+       "change": 50,
+       "seen": [
+        "2026-11-22"
+       ]
+      },
+      {
+       "title": "Hyatt Ziva Cancun",
+       "normal": 2926,
+       "holiday": 2667,
+       "change": -9,
+       "seen": [
+        "2026-11-22"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "newYear",
+   "holiday": "New Year's",
+   "year": 2027,
+   "holidayLabel": "New Year's weekend, Fri Jan 1 – Sun Jan 3, 2027",
+   "normalLabel": "Fri–Sun, Jan 22–24, 2027",
+   "leftOn": "2026-12-25",
+   "lastLive": "2026-12-24",
+   "cities": [
+    {
+     "id": "nyc",
+     "name": "New York City",
+     "hotels": 4,
+     "up": 3,
+     "down": 1,
+     "medianChange": 17,
+     "low": -16,
+     "high": 34,
+     "seen": [
+      "2026-12-02"
+     ],
+     "pairs": [
+      {
+       "title": "TRYP by Wyndham New York City Times Square South",
+       "normal": 762,
+       "holiday": 1018,
+       "change": 34,
+       "seen": [
+        "2026-12-02"
+       ]
+      },
+      {
+       "title": "New York Marriott Marquis",
+       "normal": 824,
+       "holiday": 1072,
+       "change": 30,
+       "seen": [
+        "2026-12-02"
+       ]
+      },
+      {
+       "title": "Conrad New York Downtown",
+       "normal": 1371,
+       "holiday": 1412,
+       "change": 3,
+       "seen": [
+        "2026-12-02"
+       ]
+      },
+      {
+       "title": "Four Seasons Hotel New York Downtown",
+       "normal": 5284,
+       "holiday": 4464,
+       "change": -16,
+       "seen": [
+        "2026-12-02"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "chicago",
+     "name": "Chicago",
+     "hotels": 8,
+     "up": 2,
+     "down": 6,
+     "medianChange": -21,
+     "low": -38,
+     "high": 3,
+     "seen": [
+      "2026-11-21"
+     ],
+     "pairs": [
+      {
+       "title": "Embassy Suites by Hilton Chicago Downtown Magnificent Mile",
+       "normal": 566,
+       "holiday": 532,
+       "change": -6,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Homewood Suites by Hilton Chicago-Downtown",
+       "normal": 457,
+       "holiday": 472,
+       "change": 3,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Residence Inn by Marriott Chicago Downtown/River North",
+       "normal": 474,
+       "holiday": 320,
+       "change": -32,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Sable at Navy Pier Chicago, Curio Collection by Hilton",
+       "normal": 1104,
+       "holiday": 688,
+       "change": -38,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Swissotel Chicago",
+       "normal": 1020,
+       "holiday": 641,
+       "change": -37,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "InterContinental Chicago Magnificent Mile by IHG",
+       "normal": 951,
+       "holiday": 690,
+       "change": -27,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Hilton Chicago",
+       "normal": 557,
+       "holiday": 573,
+       "change": 3,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Four Seasons Hotel Chicago",
+       "normal": 3110,
+       "holiday": 2657,
+       "change": -15,
+       "seen": [
+        "2026-11-21"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "orlando",
+     "name": "Orlando",
+     "hotels": 2,
+     "up": 2,
+     "down": 0,
+     "medianChange": 2,
+     "low": 2,
+     "high": 2,
+     "seen": [
+      "2026-11-22"
+     ],
+     "pairs": [
+      {
+       "title": "Universal's Cabana Bay Beach Resort",
+       "normal": 605,
+       "holiday": 618,
+       "change": 2,
+       "seen": [
+        "2026-11-22"
+       ]
+      },
+      {
+       "title": "Holiday Inn Resort Orlando Suites - Waterpark by IHG",
+       "normal": 381,
+       "holiday": 388,
+       "change": 2,
+       "seen": [
+        "2026-11-22"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sd",
+     "name": "San Diego",
+     "hotels": 10,
+     "up": 5,
+     "down": 4,
+     "medianChange": 1,
+     "low": -11,
+     "high": 31,
+     "seen": [
+      "2026-11-21"
+     ],
+     "pairs": [
+      {
+       "title": "Bahia Resort Hotel",
+       "normal": 478,
+       "holiday": 624,
+       "change": 31,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "San Diego Mission Bay Resort",
+       "normal": 838,
+       "holiday": 836,
+       "change": 0,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Hyatt Regency Mission Bay Spa and Marina",
+       "normal": 653,
+       "holiday": 641,
+       "change": -2,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Paradise Point Resort & Spa",
+       "normal": 600,
+       "holiday": 695,
+       "change": 16,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Catamaran Resort Hotel and Spa",
+       "normal": 634,
+       "holiday": 564,
+       "change": -11,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Homewood Suites by Hilton San Diego Downtown/Bayside",
+       "normal": 543,
+       "holiday": 537,
+       "change": -1,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "LEGOLAND® Castle Hotel",
+       "normal": 548,
+       "holiday": 558,
+       "change": 2,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Hotel del Coronado",
+       "normal": 1276,
+       "holiday": 1529,
+       "change": 20,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "The Dana on Mission Bay",
+       "normal": 584,
+       "holiday": 630,
+       "change": 8,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Manchester Grand Hyatt San Diego",
+       "normal": 830,
+       "holiday": 787,
+       "change": -5,
+       "seen": [
+        "2026-11-21"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sa",
+     "name": "San Antonio",
+     "hotels": 8,
+     "up": 6,
+     "down": 2,
+     "medianChange": 13,
+     "low": -14,
+     "high": 125,
+     "seen": [
+      "2026-11-21"
+     ],
+     "pairs": [
+      {
+       "title": "Hyatt Regency Hill Country Resort and Villas",
+       "normal": 1056,
+       "holiday": 1120,
+       "change": 6,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "La Cantera Resort & Spa, A Signia Hilton Resort",
+       "normal": 1001,
+       "holiday": 946,
+       "change": -5,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Embassy Suites by Hilton San Antonio Riverwalk Downtown",
+       "normal": 356,
+       "holiday": 800,
+       "change": 125,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Homewood Suites by Hilton San Antonio-Riverwalk/Downtown",
+       "normal": 386,
+       "holiday": 448,
+       "change": 16,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Drury Plaza Hotel San Antonio Riverwalk",
+       "normal": 359,
+       "holiday": 682,
+       "change": 90,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Hotel Contessa",
+       "normal": 712,
+       "holiday": 783,
+       "change": 10,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "Hyatt Regency San Antonio Riverwalk",
+       "normal": 509,
+       "holiday": 681,
+       "change": 34,
+       "seen": [
+        "2026-11-21"
+       ]
+      },
+      {
+       "title": "San Antonio Marriott Rivercenter on the River Walk",
+       "normal": 665,
+       "holiday": 572,
+       "change": -14,
+       "seen": [
+        "2026-11-21"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dc",
+     "name": "Washington DC",
+     "hotels": 2,
+     "up": 2,
+     "down": 0,
+     "medianChange": 22,
+     "low": 14,
+     "high": 30,
+     "seen": [
+      "2026-11-22"
+     ],
+     "pairs": [
+      {
+       "title": "Embassy Suites by Hilton Washington DC Convention Center",
+       "normal": 416,
+       "holiday": 474,
+       "change": 14,
+       "seen": [
+        "2026-11-22"
+       ]
+      },
+      {
+       "title": "Homewood Suites by Hilton Washington, D.C. Downtown",
+       "normal": 358,
+       "holiday": 467,
+       "change": 30,
+       "seen": [
+        "2026-11-22"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "boston",
+     "name": "Boston",
+     "hotels": 2,
+     "up": 0,
+     "down": 2,
+     "medianChange": -10,
+     "low": -17,
+     "high": -4,
+     "seen": [
+      "2026-11-22"
+     ],
+     "pairs": [
+      {
+       "title": "Hilton Boston Park Plaza",
+       "normal": 478,
+       "holiday": 460,
+       "change": -4,
+       "seen": [
+        "2026-11-22"
+       ]
+      },
+      {
+       "title": "The Langham, Boston",
+       "normal": 1270,
+       "holiday": 1058,
+       "change": -17,
+       "seen": [
+        "2026-11-22"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "lv",
+     "name": "Las Vegas",
+     "hotels": 3,
+     "up": 1,
+     "down": 1,
+     "medianChange": 0,
+     "low": -13,
+     "high": 3,
+     "seen": [
+      "2026-12-02"
+     ],
+     "pairs": [
+      {
+       "title": "Mandalay Bay",
+       "normal": 679,
+       "holiday": 590,
+       "change": -13,
+       "seen": [
+        "2026-12-02"
+       ]
+      },
+      {
+       "title": "Excalibur Hotel & Casino",
+       "normal": 399,
+       "holiday": 409,
+       "change": 3,
+       "seen": [
+        "2026-12-02"
+       ]
+      },
+      {
+       "title": "Las Vegas Hilton at Resorts World",
+       "normal": 1173,
+       "holiday": 1169,
+       "change": 0,
+       "seen": [
+        "2026-12-02"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cancun",
+     "name": "Cancun",
+     "hotels": 2,
+     "up": 2,
+     "down": 0,
+     "medianChange": 22,
+     "low": 3,
+     "high": 40,
+     "seen": [
+      "2026-11-22"
+     ],
+     "pairs": [
+      {
+       "title": "Sunscape Cancun Resort & Spa",
+       "normal": 1137,
+       "holiday": 1588,
+       "change": 40,
+       "seen": [
+        "2026-11-22"
+       ]
+      },
+      {
+       "title": "Hyatt Ziva Cancun",
+       "normal": 2926,
+       "holiday": 3024,
+       "change": 3,
+       "seen": [
+        "2026-11-22"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pv",
+     "name": "Puerto Vallarta",
+     "hotels": 1,
+     "up": 1,
+     "down": 0,
+     "medianChange": 23,
+     "low": 23,
+     "high": 23,
+     "seen": [
+      "2026-11-22"
+     ],
+     "pairs": [
+      {
+       "title": "Hilton Vallarta Riviera All-Inclusive Resort",
+       "normal": 2370,
+       "holiday": 2923,
+       "change": 23,
+       "seen": [
+        "2026-11-22"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
