@@ -1,28 +1,4 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": [
-    {
-      "source_id": "legoland-california-hotel-package",
-      "operator": "LEGOLAND California",
-      "url": "https://www.legoland.com/california/places-to-stay/vacation-packages/hotel-plus-ticket-package/",
-      "check_id": "legoland-california-hotel-kids-tickets-39",
-      "kind": "changed",
-      "detected_at": "2026-12-07T08:38:46.281Z",
-      "previous_headline": "Hotel + Ticket Package",
-      "headline": "Save up to 25% Hotel + Ticket Packages",
-      "added": [
-        "Book Early & Save Package",
-        "Don't miss out on holiday fun! Make your next family getaway even more AWESOME with up to 25% off a stay at one of our kid-themed hotels starting at just $129 …"
-      ],
-      "removed": [
-        "Last Chance! Cyber Week Sale:",
-        "Save up to 40% on Tickets, Passes & Hotel!",
-        "Don't miss out on holiday fun! Make your next family getaway even more AWESOME with a stay at one of our kid-themed hotels starting at just $144 per person, pe…",
-        "Last Chance for Cyber Week Savings!",
-        "Save up to $110 on Passes, Tickets, & Hotels"
-      ],
-      "added_count": 2,
-      "removed_count": 6
-    }
-  ]
+  "flags": []
 }
