@@ -7536,16 +7536,28 @@
           "sensory_until": "2026-12-27",
           "cost_note": "The show page lists no general ticket prices; it says prices include all fees.",
           "kids": [
-            "No tickets showed on the show page Nov 23 or Nov 30: call (312) 443-3800 before you plan",
+            "No regular tickets showed on the show page Nov 23, Nov 30 or Dec 7: call (312) 443-3800 before you plan",
             "Children under 5 are not allowed in the theater",
             "Sensory bags are available at every show",
             {
               "text": "Sensory-friendly (relaxed) show Sun Dec 27, 2 p.m.: softer sound, low house lights, free to talk and leave your seat. Online, use code SENSORY",
               "until": "2026-12-27"
+            },
+            {
+              "text": "Sensory show tickets: $30 to $50 each plus a $9 handling fee, so 4 seats ≈ $120 to $200 before that fee (show page, Dec 7)",
+              "observed_on": "2026-12-07",
+              "stale": "Sensory show tickets: the show page listed a price range; check it live",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "Added ASL-interpreted show Fri Dec 11, 7:30 p.m.: $50 a seat with code SIGN, fee included",
+              "observed_on": "2026-12-07",
+              "stale": "Added ASL-interpreted show Fri Dec 11, 7:30 p.m.: use code SIGN",
+              "until": "2026-12-11"
             }
           ],
-          "extra": "Tickets; the show page posts no prices.",
-          "watch": "The show page's ticket box said no tickets are available on both reads; the box office can confirm. Running time wasn't posted when we read the page on Nov 23.",
+          "extra": "Tickets; the show page posts prices only for its sensory and accessible shows.",
+          "watch": "The show page's ticket box said no tickets are available on all three reads; the box office can confirm. Running time wasn't posted on Nov 23 or Dec 7.",
           "sources": [
             {
               "label": "Goodman Theatre A Christmas Carol page",
@@ -7556,7 +7568,7 @@
               "url": "https://www.goodmantheatre.org/tickets/accessibility/sensory-friendly-performances/"
             }
           ],
-          "observed_on": "2026-11-30"
+          "observed_on": "2026-12-07"
         },
         {
           "id": "garfield-winter-show",
