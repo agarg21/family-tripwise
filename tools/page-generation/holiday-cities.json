@@ -7534,7 +7534,7 @@
           "end_on": "2026-12-31",
           "cost_label": "Check live",
           "sensory_until": "2026-12-27",
-          "cost_note": "The show page lists no general ticket prices; it says prices include all fees.",
+          "cost_note": "The show page lists no general ticket prices; it says prices include all fees, though its sensory-show link adds a handling fee.",
           "kids": [
             "No regular tickets showed on the show page Nov 23, Nov 30 or Dec 7: call (312) 443-3800 before you plan",
             "Children under 5 are not allowed in the theater",
@@ -7550,7 +7550,7 @@
               "until": "2026-12-27"
             },
             {
-              "text": "Added ASL-interpreted show Fri Dec 11, 7:30 p.m.: $50 a seat with code SIGN, fee included",
+              "text": "Added ASL-interpreted show Fri Dec 11, 7:30 p.m.: $50 a seat with code SIGN, fee included; call to confirm seats",
               "observed_on": "2026-12-07",
               "stale": "Added ASL-interpreted show Fri Dec 11, 7:30 p.m.: use code SIGN",
               "until": "2026-12-11"
@@ -7560,11 +7560,11 @@
           "watch": "The show page's ticket box said no tickets are available on all three reads; the box office can confirm. Running time wasn't posted on Nov 23 or Dec 7.",
           "sources": [
             {
-              "label": "Goodman Theatre A Christmas Carol page",
+              "label": "Goodman Theatre A Christmas Carol page (read Dec 7)",
               "url": "https://www.goodmantheatre.org/show/a-christmas-carol-2026/"
             },
             {
-              "label": "Goodman Theatre sensory-friendly performances",
+              "label": "Goodman Theatre sensory-friendly performances (read Nov 30)",
               "url": "https://www.goodmantheatre.org/tickets/accessibility/sensory-friendly-performances/"
             }
           ],
