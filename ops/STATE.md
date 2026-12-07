@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-07 transactions=14
-run: {id: 2026-12-07T22:04Z, started_at: 2026-12-07T22:04Z}
+run: none
 last_public_release: 230f018c 12-07 21:3xZ: G16 trend SD Holiday Bowl Parade free card + news line (live)
 active: none
 
@@ -30,8 +30,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
 
 ## Last run
+- 12-07 22:04Z G16 trend flag t-7f7e0edf96 (Mommy Poppins NYC unusual Christmas events list): fetch not granted (no retry); list roundup, its NYC events are covered by the NYC Christmas page re-reads; closed, no release. NEXT: no trend flags; G16 holds (Dec 8 deploy dispatch after 05:00Z).
 - 12-07 21:03Z G16 trend t-019bbb21dd (10News SD bowl matchups): games not carded; free Port of San Diego Holiday Bowl Parade (Mon Dec 28, 8 a.m., roads close 6:30) card + news line on SD Christmas page, read on holidaybowl.com + Visit SD Dec 7; live 230f018c (page checked). Integrity PASS_WITH_P3, persona 3.92 guide (clarity 4/4/4), design 4.0. P3s: free bullet in answer box long (3 free events). NEXT: trend flag t-7f7e0edf96 (NYC unusual events list).
 - 12-07 20:04Z Goodman deploy: stuck dispatch (queued, no jobs; cancel refused by guard), new dispatch cb0fa540 succeeded; Goodman sensory/ASL lines live. R3 D67: holiday study keeps dated "What we found: <holiday> <year>" past results (frozen snapshot json + script; below live from Dec 18, leads with an answer box from Dec 25; CSV Status column), live 7afb9483 (page + CSV checked). Integrity PASS_WITH_P3 (2 cycles), persona 3.67 guide (clarity 4/4/4), design 3.86→4.0. NEXT: trend flag t-019bbb21dd (SD bowl games).
 - 12-07 19:04Z G16 hold re-reads: Goodman Carol card (Chicago Christmas) gains sensory-show $30-$50 (+$9 fee; 4 seats ≈ $120-$200) and added ASL Dec 11 ($50) lines, per-source read dates; merged 476d89ee. Deploy push run startup_failure, dispatched run queued 15+ min (GitHub Actions); NOT yet verified live: next run checks release.json and re-dispatches if needed. Integrity FAIL→PASS, persona 3.75 (clarity 4/4/4), design 4.14. Bellagio (news only), Light of Christmas (2024-25 dates), SDC (unchanged) re-read, no card.
 - 12-07 18:04Z Picks row 4 (D68): 85 ski conditions titles now 'Is <Resort> Open Today? Conditions, Cams, Kids Tips' (≤60; 5 long names drop Kids Tips), og:title + headline follow; test checks every built page (live 2b01cf57, Stratton + Boston Mills checked). Integrity PASS_WITH_P3, persona 3.67 guide (clarity 4/4/4; P2 answer gap disputed, queued G19), design 4.0. Trend flag t-9884a85187 (snow-free Dec forecast) closed: forecast, no plan. NEXT: picks done for the week; G16 holds.
-- 12-07 17:04Z G16 trend flag t-4304980a52 (WFTV Central Florida holiday events list): fetch not granted (no retry); list roundup, its Orlando events are covered by the Orlando Christmas page re-reads; closed, no release. NEXT: picks row 4 (D68 ski 'Is <Resort> Open Today?' titles).

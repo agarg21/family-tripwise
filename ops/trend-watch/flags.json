@@ -1,44 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-7f7e0edf96",
-      "city": "New York City",
-      "title": "Unique Christmas Events in NYC: 12 Unusual Holiday Activities for Families",
-      "links": [
-        {
-          "outlet": "Mommy Poppins",
-          "url": "https://mommypoppins.com/new-york-city-kids/christmashanukkah/unusual-christmas-events-nyc-kids-families",
-          "published": "2026-12-07T00:00Z"
-        }
-      ],
-      "first_seen": "2026-12-07T21:04Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "family:families",
-          "topic:christmas,holiday,ice skating"
-        ],
-        "novelty": [
-          "new",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "place:rockefeller center"
-        ]
-      },
-      "matched_terms": [
-        "families",
-        "christmas",
-        "holiday",
-        "ice skating",
-        "new"
-      ],
-      "score": 9,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
