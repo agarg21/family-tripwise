@@ -102,6 +102,7 @@ export const activityPages = {
       ["San Diego stay areas", "Use this before finalizing activities if the hotel base, parking, beach route, pool, or midday reset drives the trip.", "../where-to-stay/san-diego-with-kids.html", "Open where to stay in San Diego with kids"],
       ["San Diego family hotels", "Use this when exact room setup, pool value, breakfast, kitchen, and rough nightly range matter before activity order.", "../where-to-stay/san-diego-family-hotels.html", "Open San Diego family hotels"],
       ["San Diego family itinerary", "Use this after choosing anchors to sequence 1-day, 2-day, toddler, teen, and rainy-day plans without overpacking.", "../family-itinerary/san-diego-with-kids.html", "Open the San Diego family itinerary"],
+      ["LEGOLAND passes", "Going to LEGOLAND California more than once? Compare what passes cost a family of 4 against day tickets.", "../deals/legoland-passes.html", "Open LEGOLAND pass prices for a family of 4"],
       ["How claims are handled", "Review the methodology page for source policy, human-review boundaries, and model-derived planning notes.", "../about.html", "Read the methodology"]
     ],
     logisticsIndex: [
@@ -2477,7 +2478,8 @@ export const itineraryPages = {
       ["Choose the main stop", "Compare the zoo, Mission Bay, Balboa Park, Birch Aquarium, La Jolla and Coronado by age, rain and cost.", "../things-to-do/san-diego-with-kids.html", "Open San Diego things to do with kids"],
       ["Toddler swaps", "Use shorter outings and a nap-first day when the youngest sets the pace.", "../things-to-do/san-diego-with-toddlers.html", "Open San Diego with toddlers"],
       ["Teen swaps", "Trade playground breaks for coast, food and more say in the plan.", "../things-to-do/san-diego-with-teens.html", "Open San Diego with teens"],
-      ["Choose where to stay", "Mission Bay, Downtown, La Jolla, Coronado and Mission Valley each change how long each day's trip back is.", "../where-to-stay/san-diego-with-kids.html", "Open where to stay in San Diego with kids"]
+      ["Choose where to stay", "Mission Bay, Downtown, La Jolla, Coronado and Mission Valley each change how long each day's trip back is.", "../where-to-stay/san-diego-with-kids.html", "Open where to stay in San Diego with kids"],
+      ["LEGOLAND passes", "Planning LEGOLAND more than once a year? Compare what passes cost a family of 4 against day tickets.", "../deals/legoland-passes.html", "Open LEGOLAND pass prices for a family of 4"]
     ],
     answerBox: {
       id: "san-diego-itinerary-answer",
