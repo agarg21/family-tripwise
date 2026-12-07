@@ -41,16 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l2c9d52dda725": "2026-12-07T18:00Z",
-    "tbba3f4757dfa": "2026-12-07T18:00Z",
-    "lfe5c416450e7": "2026-12-07T18:00Z",
-    "t8a25ac0ee84f": "2026-12-07T18:00Z",
-    "l01fa291b40b5": "2026-12-07T18:00Z",
-    "te5787abc747a": "2026-12-07T18:00Z",
-    "l13ec1452d466": "2026-12-07T18:00Z",
-    "t91a8a3e36212": "2026-12-07T18:00Z",
-    "la02cb46317aa": "2026-12-07T18:00Z",
-    "t11325f553688": "2026-12-07T18:00Z",
     "lfe85e0e1c1ac": "2026-12-07T19:00Z",
     "t9af2bb0d041c": "2026-12-07T19:00Z",
     "le173b2b09040": "2026-12-07T19:00Z",
@@ -494,9 +484,27 @@
     "l90ae9b40f8c1": "2026-12-12T17:00Z",
     "tf30d3ce933f1": "2026-12-12T17:00Z",
     "l4135cfb63e47": "2026-12-12T17:00Z",
-    "td2df79e5678b": "2026-12-12T17:00Z"
+    "td2df79e5678b": "2026-12-12T17:00Z",
+    "l45fe66cab10f": "2026-12-12T18:00Z",
+    "tc959fa1d1878": "2026-12-12T18:00Z",
+    "l89044ca846fd": "2026-12-12T18:00Z",
+    "t95c5360efdc7": "2026-12-12T18:00Z",
+    "l9283574c768c": "2026-12-12T18:00Z",
+    "te6202500e5a9": "2026-12-12T18:00Z",
+    "l8bb487a7adf1": "2026-12-12T18:00Z",
+    "tfc7910672a80": "2026-12-12T18:00Z",
+    "laf01d3a0ad53": "2026-12-12T18:00Z",
+    "t597da7d82252": "2026-12-12T18:00Z",
+    "l6b79a054bc45": "2026-12-12T18:00Z",
+    "t09d76393604e": "2026-12-12T18:00Z"
   },
   "recent": [
+    {"k":"6b79a054bc45","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/crime/gymnastics-coach-sentencing-sexual-assault-child-kendall-county/273-c93779eb-85f7-4045-95b2-06a7b2c8e773","h":"Former gymnastics coach sentenced to 18 years for sexually assaulting child at Kendall County camp, D.A. says","p":"2026-12-07T18:01Z","fs":"2026-12-07T18:04Z","t":"2026-12-07T18:01Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","family:child"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"45fe66cab10f","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/kathy-hochul-op-ed-raising-taxes-free-childcare/","h":"Gov. Hochul announces plan to raise taxes on corporations, the rich to fund free childcare","p":"2026-12-07T17:35Z","fs":"2026-12-07T18:04Z","t":"2026-12-07T17:35Z","s":7,"g":{"fit":["city:New York City","topic:universal"],"novelty":["announces","new","announced","published<24h"],"actionable":["price:free"]}},
+    {"k":"8bb487a7adf1","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/alabama-family-finds-9-foot-alligator-doorstep-brevard-county/ATYY7TIHMJCYFP7Y4ZLOJHTLNI/","h":"Alabama family finds 9-foot alligator on doorstep in Brevard County","p":"2026-12-07T17:29Z","fs":"2026-12-07T18:04Z","t":"2026-12-07T17:29Z","s":6,"g":{"fit":["city:Orlando (local outlet)","family:family"],"novelty":["new","published<24h"],"actionable":["date:saturday"]}},
+    {"k":"89044ca846fd","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/hochul-announces-plan-to-raise-taxes-to-fund-free-childcare/","h":"Hochul announces plan to raise taxes to fund free childcare","p":"2026-12-07T17:28Z","fs":"2026-12-07T18:04Z","t":"2026-12-07T17:28Z","s":7,"g":{"fit":["city:New York City","topic:universal"],"novelty":["announces","new","announced","published<24h"],"actionable":["price:free"]}},
+    {"k":"9283574c768c","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/07/hideouts-holiday-bazaar-to-showcase-local-micro-cake-bakers-and-cooks/","h":"Hideout's Holiday Bazaar To Showcase Local Micro Cake Bakers And Cooks","p":"2026-12-07T17:26Z","fs":"2026-12-07T18:04Z","t":"2026-12-07T17:26Z","s":5,"g":{"fit":["city:Chicago (local outlet)","topic:holiday,free event"],"novelty":["published<24h"],"actionable":["date:saturday","price:free"]}},
+    {"k":"af01d3a0ad53","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/news/florida-news/floridas-preliminary-snap-error-rate-now-exceeds-15-new-report-says/","h":"Florida's preliminary SNAP error rate now exceeds 15%, new report says","p":"2026-12-07T17:11Z","fs":"2026-12-07T18:04Z","t":"2026-12-07T17:11Z","s":6,"g":{"fit":["city:Orlando","family:children"],"novelty":["new","first","published<24h"],"actionable":[]}},
     {"k":"1c2de3270f68","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/two-time-olympic-mountain-village-upstate-ny-swiss-alps-nordic/","h":"This two-time Olympic mountain village in Upstate NY looks straight out of the Swiss Alps — with frozen-lake dog sleddi…","p":"2026-12-07T17:00Z","fs":"2026-12-07T17:04Z","t":"2026-12-07T17:00Z","s":6,"g":{"fit":["city:New York City","topic:snow"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"54c463e499e0","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/meteorologists-predict-snow-free-december-nyc-2026/","h":"NYC faces a snow-free December after a record-warm November — but 2027 could bring a major snowstorm","p":"2026-12-07T16:32Z","fs":"2026-12-07T17:04Z","t":"2026-12-07T16:32Z","s":7,"g":{"fit":["city:New York City","topic:snow"],"novelty":["first","published<24h"],"actionable":["price:free"]},"f":"t-9884a85187","pr":"normal"},
     {"k":"90ae9b40f8c1","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/amc-theatres-new-movies-chicago/","h":"Here are the 10 biggest holiday movies hitting Chicago theatres — from 'Avengers: Doomsday' to 'Dune: Part Three'","p":"2026-12-07T15:30Z","fs":"2026-12-07T17:04Z","t":"2026-12-07T15:30Z","s":6,"g":{"fit":["city:Chicago","topic:holiday"],"novelty":["first","published<24h"],"actionable":[]}},
@@ -517,11 +525,6 @@
     {"k":"178dbed476b5","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/menorah-lighting-and-concert-at-grand-army-plaza-in-brooklyn/","h":"Menorah lighting and concert at Grand Army Plaza in Brooklyn","p":"2026-12-07T05:40Z","fs":"2026-12-07T07:04Z","t":"2026-12-07T05:40Z","s":5,"g":{"fit":["city:New York City","topic:menorah,hanukkah"],"novelty":["published<24h"],"actionable":["place:grand army plaza"]},"e":["grand army plaza"]},
     {"k":"11aee4ad80f0","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/news/education/montgomery-county-schools-seek-community-input-as-closure-consolidation-study-continues/65-b4a203b5-bcb8-4516-b48e-fa7af93b3294","h":"Montgomery County schools seek community input as closure and consolidation study continues","p":"2026-12-07T05:02Z","fs":"2026-12-07T07:04Z","t":"2026-12-07T05:02Z","s":3,"g":{"fit":["city:Washington DC (local outlet)","family:families"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"2eadc9488f7c","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/sports/sdsu-to-play-unlv-in-hawaii-bowl-on-christmas-eve","h":"SDSU to play UNLV in Hawaii Bowl on Christmas Eve","p":"2026-12-07T01:49Z","fs":"2026-12-07T07:04Z","t":"2026-12-07T01:49Z","s":5,"g":{"fit":["city:San Diego","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
-    {"k":"9ef248685367","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/49th-annual-toys-for-tots-motorcycle-parade/","h":"49th annual Toys for Tots Motorcycle Parade rolls through Chicago despite rain","p":"2026-12-06T23:58Z","fs":"2026-12-07T00:05Z","t":"2026-12-06T23:58Z","s":8,"g":{"fit":["city:Chicago","family:children","topic:parade,christmas"],"novelty":["published<24h"],"actionable":["date:sunday","place:tots motorcycle parade"]},"e":["tots motorcycle parade"],"f":"t-32c87d6b33","pr":"normal"},
-    {"k":"bd5de281b07c","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/weather/2026/12/06/chicago-no-snow-record-super-el-nino-weather","h":"Chicago officially breaks 27-year record for no snow as 'Super El Niño' shows its strength","p":"2026-12-06T22:26Z","fs":"2026-12-07T00:05Z","t":"2026-12-06T22:26Z","s":4,"g":{"fit":["city:Chicago","topic:snow"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"c4447200a566","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/melbourne-square-is-set-reopen-its-space-themed-childrens-play-area-tomorrow/Y5LC4TPHZJHCTFZU52IVZ376E4/","h":"Melbourne Square is set to reopen its space-themed Children's Play Area tomorrow","p":"2026-12-06T21:39Z","fs":"2026-12-06T22:05Z","t":"2026-12-06T21:39Z","s":7,"g":{"fit":["city:Orlando (local outlet)","family:children's"],"novelty":["opening","published<24h"],"actionable":["date:tomorrow","place:melbourne square"]},"e":["melbourne square","join melbourne square"],"f":"t-7e9e9df0c1","pr":"normal"},
-    {"k":"d304b630de94","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/brevard-zoo-welcomes-new-masai-giraffe-calf/KQ3KTJB6D5BXBIWSTEBP7WY7A4/","h":"Brevard Zoo welcomes a new Masai giraffe calf","p":"2026-12-06T21:26Z","fs":"2026-12-06T22:05Z","t":"2026-12-06T21:26Z","s":6,"g":{"fit":["city:Orlando (local outlet)","topic:zoo"],"novelty":["new","announced","published<24h"],"actionable":["place:brevard zoo"]},"e":["brevard zoo"]},
-    {"k":"599ccc37962a","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/san-diego-guide/things-to-do/proper-nyenyd-petco-park/","h":"PROPER NYE/NYD: Star-studded electronic music festival returning to Petco Park","p":"2026-12-06T18:06Z","fs":"2026-12-06T19:05Z","t":"2026-12-06T18:06Z","s":8,"g":{"fit":["city:San Diego","topic:festival"],"novelty":["returning","new","published<24h"],"actionable":["date:dec. 1","place:petco park"]},"e":["petco park"],"f":"t-38190e1311","pr":"normal"},
-    {"k":"66ac5554a6a7","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/wicker-parks-indoor-farmers-market/2026-12-06/","h":"Wicker Park's Indoor Farmer's Market","p":"2026-12-06T16:00Z","fs":"2026-12-07T07:04Z","t":"2026-12-06T16:00Z","s":7,"g":{"fit":["city:Chicago (local outlet)","family:family friendly"],"novelty":["returns","published<24h"],"actionable":["place:wicker park's indoor farmer's market","price:free"]},"e":["wicker park's indoor farmer's market","wicker park"],"f":"t-24df38c331","pr":"normal"}
+    {"k":"9ef248685367","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/49th-annual-toys-for-tots-motorcycle-parade/","h":"49th annual Toys for Tots Motorcycle Parade rolls through Chicago despite rain","p":"2026-12-06T23:58Z","fs":"2026-12-07T00:05Z","t":"2026-12-06T23:58Z","s":8,"g":{"fit":["city:Chicago","family:children","topic:parade,christmas"],"novelty":["published<24h"],"actionable":["date:sunday","place:tots motorcycle parade"]},"e":["tots motorcycle parade"],"f":"t-32c87d6b33","pr":"normal"}
   ]
 }
