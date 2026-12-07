@@ -97,8 +97,9 @@ test("D67: each holiday set has a frozen snapshot equal to its last live render 
     assert.ok(snap, `${set}: no snapshot; run node tools/holiday-hotel-study-snapshot.mjs`);
     assert.equal(snap.leftOn, studyLeavesOn(set));
     // Same rule as the live page: the set is shown on its last live day and gone on leftOn.
+    if (today >= snap.leftOn) continue; // frozen: later re-pricing may replace its receipts
     assert.ok(holidayHotelStudy(snap.lastLive).some((c) => c[set]) && !holidayHotelStudy(snap.leftOn).some((c) => c[set]));
-    if (today < snap.leftOn) assert.deepEqual(JSON.parse(JSON.stringify(studySnapshot(set))), snap, `${set}: receipts changed since the snapshot; run node tools/holiday-hotel-study-snapshot.mjs`);
+    assert.deepEqual(JSON.parse(JSON.stringify(studySnapshot(set))), snap, `${set}: receipts changed since the snapshot; run node tools/holiday-hotel-study-snapshot.mjs`);
   }
 });
 
@@ -110,13 +111,16 @@ test("D67: past section appears only after a set leaves, below live content, lab
   const past = main.slice(main.indexOf('id="past-christmas-2026"'), main.indexOf("</section>", main.indexOf('id="past-christmas-2026"')));
   const t = text(`<main>${past}</main>`);
   assert.match(t, /Past prices, seen Nov 21, Nov 22 and Dec 2, 2026, for Christmas 2026\. Not current and not for booking; use them to judge how much the holiday costs vs a normal weekend\./);
-  assert.match(t, /New York City Seen Dec 2, 2026 \+128% 4 of 4 cost more \+55% to \+168%/, "same figures the live page showed");
+  assert.match(t, /New York City Seen Dec 2 \+128% all 4 cost more \+55% to \+168%/, "same figures the live page showed");
   assert.match(t, /Christmas weekend, Fri Dec 25 – Sun Dec 27, 2026 vs Fri–Sun, Jan 22–24, 2027/);
   assert.ok(!/<a\s/i.test(past), "no links (booking or live rates) in the past section");
   const dec25 = holidayHotelStudyPage("2026-12-25");
   const m25 = text(dec25);
   assert.ok(m25.indexOf("What we found: New Year's 2027") < m25.indexOf("What we found: Christmas 2026"), "newest past set first");
   assert.ok(m25.indexOf("What we found: New Year") < m25.indexOf("Planning a holiday trip?"), "past summary leads the page");
+  assert.ok(dec25.indexOf('id="holiday-answer"') < dec25.indexOf("hero-photo"), "lead mode: the glance sits above the photo");
+  assert.ok(m25.includes("Biggest Christmas 2026 jump (places with 3+ hotels) New York City: +128%"));
+  assert.match(t, /Puerto Vallarta — no hotel compared/, "a place with no pair stays as a row");
 });
 
 test("D67: past results stay QA-clean long after the stay dates pass", () => {
@@ -125,6 +129,6 @@ test("D67: past results stay QA-clean long after the stay dates pass", () => {
   assert.match(html, /What we found: Christmas 2026/);
   assert.deepEqual(findPastStaySamples(html, { now: later }), []);
   assert.deepEqual(findExpiredOperationalNotices(html, { now: later }), []);
-    for (const line of holidayHotelStudyCsv("2027-03-01").split("\n")) assert.deepEqual(findPastStaySamples(`<p>${line}</p>`, { now: later }), []);
+  for (const line of holidayHotelStudyCsv("2027-03-01").split("\n")) assert.deepEqual(findPastStaySamples(`<p>${line}</p>`, { now: later }), []);
   assert.deepEqual(pastStudySets("2027-03-01").map((p) => p.set), ["newYear", "christmas"]);
 });

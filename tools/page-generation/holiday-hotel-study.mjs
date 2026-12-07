@@ -97,8 +97,10 @@ export const HOLIDAY_SETS = Object.freeze(["christmas", "newYear"]);
 
 export function studySnapshot(set) {
   const lastLive = addDays(studyLeavesOn(set), -1);
-  const cities = holidayHotelStudy(lastLive).filter((c) => c[set]).map((c) => {
+  // A place with no hotel priced on both weekends stays as a "No hotel compared" row, as on the live table (review P3).
+  const cities = holidayHotelStudy(lastLive).map((c) => {
     const cmp = c[set];
+    if (!cmp) return { id: c.id, name: c.name, hotels: 0, up: 0, down: 0, medianChange: null, low: null, high: null, seen: [], pairs: [] };
     return { id: c.id, name: c.name, hotels: cmp.hotels, up: cmp.up, down: cmp.down, medianChange: cmp.medianChange, low: cmp.low, high: cmp.high, seen: cmp.seen,
       pairs: cmp.pairs.map((p) => ({ title: p.title, normal: Math.round(p.normal), holiday: Math.round(p.holiday), change: p.change, seen: p.seen })) };
   });

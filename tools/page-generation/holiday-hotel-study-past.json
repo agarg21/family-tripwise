@@ -531,6 +531,18 @@
        ]
       }
      ]
+    },
+    {
+     "id": "pv",
+     "name": "Puerto Vallarta",
+     "hotels": 0,
+     "up": 0,
+     "down": 0,
+     "medianChange": null,
+     "low": null,
+     "high": null,
+     "seen": [],
+     "pairs": []
     }
    ]
   },
