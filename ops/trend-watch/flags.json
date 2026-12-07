@@ -2,40 +2,6 @@
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
   "flags": [
     {
-      "id": "t-019bbb21dd",
-      "city": "San Diego",
-      "title": "Matchups set for Poinsettia Bowl and Holiday Bowl at Snapdragon Stadium",
-      "links": [
-        {
-          "outlet": "10News San Diego (local news)",
-          "url": "https://www.10news.com/sports/matchups-set-for-poinsettia-bowl-and-holiday-bowl-at-snapdragon-stadium",
-          "published": "2026-12-07T19:11Z"
-        }
-      ],
-      "first_seen": "2026-12-07T20:04Z",
-      "signals": {
-        "fit": [
-          "city:San Diego (local outlet)",
-          "topic:holiday"
-        ],
-        "novelty": [
-          "announced",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:dec. 23",
-          "place:snapdragon stadium"
-        ]
-      },
-      "matched_terms": [
-        "holiday",
-        "announced"
-      ],
-      "score": 7,
-      "priority": "normal"
-    },
-    {
       "id": "t-7f7e0edf96",
       "city": "New York City",
       "title": "Unique Christmas Events in NYC: 12 Unusual Holiday Activities for Families",
