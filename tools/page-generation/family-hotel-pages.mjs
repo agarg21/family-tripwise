@@ -495,7 +495,7 @@ ${sanDiegoHotelSources.map(([label, href]) => `          <li><a href="${esc(href
 
   return pageShell({
     title: "Top Family Hotels in San Diego: 12 Options by Trip Style",
-    description: "Compare 12 San Diego family hotels by trip style, room setup, pools, breakfast or kitchen needs, map location, dated price samples, and sampled online review themes.",
+    description: "Compare 12 San Diego family hotels by dated price samples, room setup, pools, breakfast or kitchens, map location and online review themes.",
     canonical: "where-to-stay/san-diego-family-hotels.html",
     body
   });
@@ -1196,7 +1196,7 @@ ${lasVegasHotelSources.map(([label, href]) => `          <li><a href="${esc(href
 
   return pageShell({
     title: "Top Family Hotels in Las Vegas: 10 Options by Trip Style",
-    description: "Compare 10 Las Vegas family hotels by trip style, nightly price for a family of 4, room setup, pools, casino or non-gaming context, location, and sampled online-review themes.",
+    description: "Compare 10 Las Vegas family hotels by nightly price for a family of 4, room setup, pools, casino or non-gaming, location and online-review themes.",
     canonical: "where-to-stay/las-vegas-family-hotels.html",
     nav: [["./las-vegas-with-kids.html", "Where to stay"], ["../things-to-do/las-vegas-with-kids.html", "Things to do"], ["../family-itinerary/las-vegas-with-kids.html", "Itinerary"]],
     body
@@ -1606,7 +1606,7 @@ ${chicagoHotelSources.map(([label, href]) => `          <li><a href="${esc(href)
 
   return pageShell({
     title: "Top Family Hotels in Chicago: 10 Options by Trip Style",
-    description: "Compare 10 Chicago family hotels by trip style, room setup, breakfast or kitchens, indoor pools, location, nightly price for a family of 4, and sampled online-review themes.",
+    description: "Compare 10 Chicago family hotels by nightly price for a family of 4, room setup, breakfast or kitchens, indoor pools, location and online-review themes.",
     canonical: "where-to-stay/chicago-family-hotels.html",
     nav: [["./chicago-with-kids.html", "Where to stay"], ["../things-to-do/chicago-with-kids.html", "Things to do"], ["../family-itinerary/chicago-with-kids.html", "Itinerary"]],
     body
@@ -2187,7 +2187,7 @@ ${sanAntonioHotelSources.map(([label, href]) => `          <li><a href="${esc(hr
 
   return pageShell({
     title: "Top Family Hotels in San Antonio: 12 Options by Trip Style",
-    description: "Compare 12 San Antonio family hotels and resorts by trip style, nightly price for a family of 4, pools and lazy rivers, room setup, breakfast or kitchens, and recent online-review themes.",
+    description: "Compare 12 San Antonio family hotels by nightly price for a family of 4, pools and lazy rivers, room setup, breakfast or kitchens and online-review themes.",
     canonical: "where-to-stay/san-antonio-family-hotels.html",
     nav: [["./san-antonio-with-kids.html", "Where to stay"], ["../things-to-do/san-antonio-with-kids.html", "Things to do"], ["../family-itinerary/san-antonio-with-kids.html", "Itinerary"]],
     body

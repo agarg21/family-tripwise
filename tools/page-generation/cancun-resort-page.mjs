@@ -208,7 +208,7 @@ export function cancunResortPage(today = cancunToday()) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${title.replaceAll("&", "&amp;")}</title>
-  <meta name="description" content="Compare six Cancun-area all-inclusive family resorts by exact room category, child club ages, airport-transfer terms and unresolved costs. Source-linked policy checks.">
+  <meta name="description" content="Compare six Cancun-area all-inclusive family resorts by exact room category, kids' club ages, airport-transfer terms and unresolved costs, with sources.">
   <link rel="canonical" href="${canonical}">
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="../cancun-resorts.css?v=ft-g18">

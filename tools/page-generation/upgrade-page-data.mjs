@@ -1166,7 +1166,7 @@ export const activityPages = {
     clusterEyebrow: "Next steps",
     clusterTitle: "Where to stay and a day-by-day plan",
     description:
-      "Plan San Diego with toddlers using short-session activities, stroller notes, nap-friendly timing, bathroom/reset planning, beach choices, and rainy-day options.",
+      "Plan San Diego with toddlers: short-session activities, stroller notes, nap-friendly timing, bathroom and reset stops, beach choices and rainy-day options.",
     city: "San Diego",
     sources: [
       ["San Diego Zoo tickets", "https://zoo.sandiegozoo.org/tickets"],
@@ -1638,7 +1638,7 @@ export const stayPages = {
   "where-to-stay/new-york-city-with-kids.html": {
     title: "Where to Stay in New York City With Kids: 5 Areas Compared",
     description:
-      "Compare five New York City family stay areas by the first two days, midday reset, child pace, transit and access checks, cost tradeoffs, and nearby anchors.",
+      "Compare five New York City family stay areas by the first two days, midday reset, child pace, transit and access checks, cost tradeoffs and nearby sights.",
     city: "New York City",
     schemaName: "New York City family stay area options",
     constraintLed: true,

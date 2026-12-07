@@ -143,7 +143,7 @@ ${cities.map(cityCard).filter(Boolean).join("\n")}
         <p><strong>How we check:</strong> each night is a separate 1-night Google Hotels search for 2 adults and kids 5 and 8, collected through DataForSEO on ${e(seenText)}, in US dollars. A 2-night figure adds the Friday and Saturday prices; it is an estimate, not a quote. Google does not show the room type or which taxes and fees are included. We compare a hotel only when both nights of both weekends had a price; "no price" never means sold out. We have not stayed at these hotels. Each weekend leaves this page 7 days before it starts. New York City and Las Vegas were re-priced on Dec 2 for this page; other places keep their latest weekly read. <a href="https://github.com/agarg21/family-tripwise/tree/main/docs/research">Receipts</a>: the dataforseo-g18 files.</p>
       </section>
     </main>`;
-  const description = live ? `The same hotels priced for a family of 4 on a January weekend and on ${hasXmas ? "Christmas and New Year weekends" : "New Year's weekend"} in ${cities.length} places: which cost more, which cost less. Dated Google Hotels prices.` : "Holiday weekend hotel prices for a family of 4, by city, from dated Google Hotels prices.";
+  const description = live ? `The same hotels priced for a family of 4 on a January weekend vs ${hasXmas ? "Christmas and New Year weekends" : "New Year's weekend"} in ${cities.length} places: which cost more. Dated Google Hotels prices.` : "Holiday weekend hotel prices for a family of 4, by city, from dated Google Hotels prices.";
   const html = `<!doctype html>
 <html lang="en">
   <head>

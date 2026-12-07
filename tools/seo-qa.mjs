@@ -174,6 +174,14 @@ for (const filePath of htmlFiles) {
     }
   }
 
+  // Rhea picks 2026-12-07 row 3: Google truncates snippets past ~160 characters. Generators aim for 155
+  // (tools/page-generation/meta-description.mjs); redirect stubs and noindex pages are skipped.
+  if (!/<meta\s+name=["']robots["'][^>]*noindex/i.test(html) && !/http-equiv=["']refresh/i.test(html)) {
+    const meta = html.match(/<meta\s+name="description"\s+content="([^"]*)"/i)?.[1];
+    const text = meta && meta.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+    if (text && [...text].length > 160) errors.push(`${rel} meta description is ${[...text].length} characters (max 160; aim for 155, answer first)`);
+  }
+
   extractJsonLd(html).forEach((json, index) => {
     try {
       JSON.parse(json);

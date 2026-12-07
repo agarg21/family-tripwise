@@ -110,7 +110,7 @@ export function privacyPage() {
   return shell({
     path: "privacy.html",
     title: "Privacy Policy | Family Tripwise",
-    description: "How Family Tripwise handles data: no accounts, analytics, advertising or cookies of our own; what our host and photo sources receive; how map links work; email, social accounts and data deletion requests.",
+    description: "How Family Tripwise handles data: no accounts, analytics, ads or cookies of our own; what our host and photo sources receive; map links; deletion requests.",
     eyebrow: "Privacy",
     h1: "Privacy policy",
     intro: "What information this site and our social media accounts collect (very little), what other services receive when you use the site, and how to ask us to delete anything.",
@@ -150,7 +150,7 @@ export function termsPage() {
   return shell({
     path: "terms.html",
     title: "Terms of Use | Family Tripwise",
-    description: "Terms for using Family Tripwise: dated family travel planning information, not bookings or professional advice; confirm details on official sources; how you may use our content.",
+    description: "Terms for using Family Tripwise: dated family travel planning information, not bookings or advice; confirm details on official sources; using our content.",
     eyebrow: "Terms",
     h1: "Terms of use",
     intro: "The rules for using Family Tripwise's guides, deal checks, event listings, downloads and social posts.",

@@ -6,6 +6,7 @@ import { contributorCredit } from "./contributors.mjs";
 import { siteHeader, siteEnd, addHolidayLink } from "./site-chrome.mjs";
 import { easternDate } from "./sitemap.mjs";
 import { withLinkPreview } from "./link-previews.mjs";
+import { capMeta, fitMeta } from "./meta-description.mjs";
 import { placeSitePageHero } from "./hero-photos.mjs";
 
 export const skiData = () => JSON.parse(readFileSync(new URL("./ski-near-cities.json", import.meta.url), "utf8"));
@@ -41,7 +42,7 @@ export const skiTitle = (city, n, fresh) => {
 
 export function validateSkiCity(city) {
   const errors = [];
-  if (city.description && (/\$\d/.test(city.description) || city.description.length > 160)) errors.push("description: no prices, at most 160 characters");
+  if (city.description && (/\$\d/.test(city.description) || [...city.description].length > 155)) errors.push("description: no prices, at most 155 characters");
   if (!ISO.test(city.observed_on ?? "")) errors.push("bad observed_on");
   for (const key of ["place", "short", "party", "subhead", "hero_slug", "hero_alt", "hero_place"]) if (!city[key]) errors.push(`missing ${key}`);
   if (city.hero_slug && !imageLock[city.hero_slug]) errors.push(`hero ${city.hero_slug} not self-hosted`);
@@ -185,7 +186,7 @@ ${passes}
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>${e(kind === "tubing" ? tubingTitle(city, n, fresh) : skiTitle(city, n, fresh))}</title>
-    <meta name="description" content="${city.description ? e(city.description) : kind === "tubing" ? `Snow tubing near ${place} with kids: ${n} parks, minimum heights, riding with a parent and ${fresh ? "prices for a family of 4" : "where to check prices"}, from pages we read and date.` : `Skiing near ${place} with kids: ${n} family hills, kids' lesson ages, ${city.passes?.length ? "kids-ski-free rules, grade-school passes" : "free and cheap tickets for little kids"} and ${fresh ? "lift ticket prices for a family of 4" : "where to check lift ticket prices"}, from pages we read and date.`}">
+    <meta name="description" content="${e(city.description ? capMeta(city.description) : fitMeta([kind === "tubing" ? `Snow tubing near ${city.place} with kids: ${n} parks, minimum heights, riding with a parent and ${fresh ? "prices for a family of 4" : "where to check prices"}` : `Skiing near ${city.place} with kids: ${n} family hills, kids' lesson ages, ${city.passes?.length ? "kids-ski-free rules, grade-school passes" : "free and cheap tickets for little kids"} and ${fresh ? "lift ticket prices for a family of 4" : "where to check lift ticket prices"}`, "From pages we read and date."]))}">
     <link rel="canonical" href="${url}">
     <link rel="stylesheet" href="../styles.css">
   </head>

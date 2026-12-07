@@ -152,7 +152,7 @@ ${day.blocks.map(([label, text]) => `            <section><h4>${e(label)}</h4><p
 function bostonItineraryPageBody() {
   const title = "Boston Itinerary With Kids: 3 Days Around Museum Hours and Rest";
   const seoTitle = "Boston Itinerary With Kids: 3 Days Around Museums and Rest"; // R1 step 2: <title> ≤60 chars; H1 keeps title
-  const description = `A 3-day Boston itinerary with kids built on official Museum of Science, Children's Museum, Aquarium and USS Constitution hours and rules checked ${checkedLabel}, with rest blocks and swaps.`;
+  const description = `A 3-day Boston itinerary with kids: Museum of Science, Children's Museum, Aquarium and USS Constitution hours checked ${checkedLabel}, with rest blocks.`;
   const body = `    <main id="main">
       <section class="page-hero">
         <div class="container">

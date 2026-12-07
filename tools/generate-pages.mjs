@@ -433,7 +433,7 @@ function aboutPage() {
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>How Family Tripwise Builds Family Travel Guides</title>
-    <meta name="description" content="Learn how Family Tripwise researches family travel guides, including age fit, stroller friction, lodging base, weather backups, source checks, and update discipline.">
+    <meta name="description" content="How Family Tripwise researches family travel guides: age fit, stroller friction, lodging base, weather backups, source checks and how we update pages.">
     <link rel="canonical" href="https://familytripwise.com/about.html">
     <link rel="stylesheet" href="./styles.css">
     <style>

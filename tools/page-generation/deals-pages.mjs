@@ -3,6 +3,7 @@
 // before today's America/New_York date leaves the hub; its own page stays and says the offer ended (or that we stopped listing it, when no deadline was stated).
 // No build date is shown, so pages change only when checks are added, edited or end.
 // tools/this-week.mjs re-renders these pages daily in the Pages deploy workflow.
+import { capMeta, META_MAX } from "./meta-description.mjs";
 import { readFileSync } from "node:fs";
 import { contributorCredit } from "./contributors.mjs";
 import { siteHeader, siteFooter } from "./site-chrome.mjs";
@@ -13,6 +14,17 @@ import { placeSitePageHero } from "./hero-photos.mjs";
 const imageLock = JSON.parse(readFileSync(new URL("../images/commons-images.lock.json", import.meta.url), "utf8"));
 // Free licences only: no NonCommercial or NoDerivatives photos (OWNER D17).
 const FREE_LICENCE = /^(?:CC0|Public domain|CC BY(?:-SA)? \d\.\d(?: [A-Za-z]+)?)$/;
+
+
+/** Meta description at most 155 characters (Rhea picks 12-07 row 3): headline and deadline always, context first when it fits. */
+export function dealMeta(context, headline, tail) {
+  const strip = (x) => String(x).trim().replace(/[.\s]+$/, "");
+  const full = `${strip(context)}. ${strip(headline)}. ${tail}`;
+  if ([...full].length <= META_MAX) return full;
+  const short = `${strip(headline)}. ${tail}`;
+  if ([...short].length <= META_MAX) return short;
+  return `${capMeta(`${strip(headline)}.`, META_MAX - [...tail].length - 1)} ${tail}`;
+}
 
 export const dealsHubPath = "deals/index.html";
 export const dealsHubUrl = "https://familytripwise.com/deals/";
@@ -588,7 +600,7 @@ ${otherChecks(checks, check, today)}
     </main>`;
   return page({
     title: !ended && v.seo_title ? v.seo_title : `${v.page_title} | Family Tripwise`,
-    description: `${v.context}. ${v.headline}. ${ended ? endedLabel(check) : deadlineLabel(check)} ${longDate(check.expires_on)}.`,
+    description: dealMeta(v.context, v.headline, `${ended ? endedLabel(check) : deadlineLabel(check)} ${longDate(check.expires_on)}.`),
     canonical: dealPageUrl(check),
     path: dealPagePath(check),
     body,
@@ -750,7 +762,7 @@ ${trustPanel}
     </main>`;
   return placeSitePageHero(page({
     title: "Family Travel Deals, Checked for a Family of 4",
-    description: "Current family travel offers with the terms that matter to parents: child ages, occupancy, blackout dates, minimum stays and fees, each checked on the official page.",
+    description: "Current family travel offers with the terms parents need: child ages, occupancy, blackout dates, minimum stays and fees, each checked on the official page.",
     canonical: dealsHubUrl,
     path: dealsHubPath,
     body
@@ -782,7 +794,7 @@ export const PASS_BRANDS = [
     lead: "Each park sells its own yearly pass (Fun Card or season pass). Here is when one beats day tickets for 2 adults and 2 kids.",
     age_tip: "Price one pass for each family member who needs a ticket: San Diego and San Antonio let under-3s in free; the Orlando offer page states no age rule.",
     check_tip: "Check parking (extra with the Orlando and San Diego Fun Cards in our checks; included with the San Antonio pass), the blockout dates and any automatic renewal on the official page.",
-    description: "SeaWorld Fun Card and season pass prices at Orlando, San Diego and San Antonio, checked on SeaWorld's own pages: what four passes cost a family of 4 against day tickets, and from which visit a pass pays off."
+    description: "SeaWorld Fun Card and pass prices in Orlando, San Diego and San Antonio: what four cost a family of 4 vs day tickets, and from which visit a pass pays off."
   },
   {
     slug: "six-flags-passes",
@@ -798,7 +810,7 @@ export const PASS_BRANDS = [
     visit_tip: "Count the visits you will really make before the pass ends: for one visit, a day ticket costs less or the same.",
     age_tip: "Price a pass for every family member: the pass pages show no child price or age rule. Great America's 2026 terms list a free Pre-K Pass for ages 3 to 5; check whether it applies in 2027.",
     check_tip: "Check the processing fee (up to $9.99) and tax, the blackout dates and parking at checkout: in November, Silver listed free general parking at all three parks.",
-    description: "Six Flags season pass prices at Great Adventure (NJ), Fiesta Texas and Great America, checked on Six Flags' own pages: what four passes cost a family of 4 against day tickets, and from which visit a pass pays off."
+    description: "Six Flags pass prices at Great Adventure, Fiesta Texas and Great America: what four passes cost a family of 4 vs day tickets, and when a pass pays off."
   },
   {
     slug: "sesame-place-passes",
@@ -817,7 +829,7 @@ export const PASS_BRANDS = [
     few_visits: [{ id: "sesame-place-philadelphia-2027-season-pass", visits: 2, part: 0, part_match: /^Two Day Ticket/, qty: 4, what: "one 2-day ticket each, from $31.99, 2nd visit within 6 months" }],
     age_tip: "Price a pass for each family member who needs one: Philadelphia's passes are for ages 2 and up; San Diego's tickets page lets under-3s in free, but its FAQ says under 2, so check.",
     check_tip: "Check parking (Philadelphia's Bronze pass includes none; Silver lists free general parking at both parks, in Philadelphia based on availability), the blockout dates and, in San Diego, the automatic renewal of full-pay passes.",
-    description: "Sesame Place 2027 season pass prices at Philadelphia (Langhorne, PA), checked on Sesame Place's own pages, and San Diego's last seen price: what four passes cost a family of 4 against day tickets, and from which visit a pass pays off."
+    description: "Sesame Place 2027 pass prices in Philadelphia, plus San Diego's last seen price: what four passes cost a family of 4 vs day tickets, and when one pays off."
   },
   {
     slug: "legoland-passes",
@@ -839,7 +851,7 @@ export const PASS_BRANDS = [
     },
     age_tip: "Price a pass for each family member aged 2 and up: day tickets are needed from age 2 at all three parks; New York's pass page says ages 2+ need a pass, and the California and Florida pass pages state no age rule.",
     check_tip: "Check parking (no Standard pass includes it; Preferred includes free standard parking at all three parks), the Standard blockout calendar (52 dates in New York, 86 in California, 83 in Florida) and any tax at checkout.",
-    description: "LEGOLAND pass prices at New York (Goshen), California (Carlsbad) and Florida (Winter Haven), checked on LEGOLAND's own pages: what four passes cost a family of 4 against day tickets, and from which visit a pass pays off."
+    description: "LEGOLAND pass prices in New York, California and Florida: what four passes cost a family of 4 vs day tickets, and from which visit a pass pays off."
   },
   {
     slug: "busch-gardens-passes",
@@ -861,7 +873,7 @@ export const PASS_BRANDS = [
     },
     age_tip: "Price a card for each family member who needs a ticket: Tampa Bay lets kids 2 and under in free; Williamsburg's cards and tickets are for ages 3 and up.",
     check_tip: "Check parking (extra with both Fun Cards; from $34 in Tampa Bay, per its FAQ, no price shown in Williamsburg), tax and fees, the blockout dates (8 days in 2027 at Tampa Bay) and whether each card renews automatically at checkout.",
-    description: "Busch Gardens 2027 Fun Card prices at Tampa Bay, Florida and Williamsburg, Virginia, checked on Busch Gardens' own pages: what four cards cost a family of 4 against day tickets, and from which day a card pays off."
+    description: "Busch Gardens 2027 Fun Card prices at Tampa Bay and Williamsburg: what four cards cost a family of 4 vs day tickets, and from which day a card pays off."
   }
 ];
 export const brandPagePath = (brand) => `deals/${brand.slug}.html`;
@@ -1216,12 +1228,12 @@ ${u.deadline ? `            <p class="deal-deadline"><strong>Deadline:</strong> 
     </main>`;
   const html = page({
     title: "Black Friday Family Travel Deals, Priced for a Family of 4",
-    description: "Black Friday and other open family travel offers with the real savings estimated in dollars for 2 adults and 2 kids, from dated prices. Offers leave the page when they end.",
+    description: "Black Friday and other open family travel offers, with real savings in dollars for 2 adults and 2 kids from dated prices. Offers drop off when they end.",
     canonical: blackFridayUrl,
     path: blackFridayPath,
     body,
     // The share image names a figure, so it is used only while that figure is still the page's top saving.
-    ...(season.og && real[0]?.id === season.og.check && saving(real[0]) === season.og.save ? { og: { title: "Black Friday Family Travel Deals, Priced for a Family of 4", description: "Black Friday and other open family travel offers with the real savings estimated in dollars for 2 adults and 2 kids, from dated prices. Offers leave the page when they end.", image: `https://familytripwise.com/${season.og.image}`, alt: season.og.alt } } : {})
+    ...(season.og && real[0]?.id === season.og.check && saving(real[0]) === season.og.save ? { og: { title: "Black Friday Family Travel Deals, Priced for a Family of 4", description: "Black Friday and other open family travel offers, with real savings in dollars for 2 adults and 2 kids from dated prices. Offers drop off when they end.", image: `https://familytripwise.com/${season.og.image}`, alt: season.og.alt } } : {})
   });
   // The banner shows the biggest priced saving on this page; with no photo available the page simply has none.
   const banner = (season.banner_checks ?? []).map((id) => real.find((c) => c.id === id));
@@ -1303,7 +1315,7 @@ ${otherChecks(checks, check, today)}
     </main>`;
   return page({
     title: `${check.title}: Family Deal Check | Family Tripwise`,
-    description: `${check.headline}`.slice(0, 300),
+    description: capMeta(check.headline),
     canonical: dealPageUrl(check),
     path: dealPagePath(check),
     body

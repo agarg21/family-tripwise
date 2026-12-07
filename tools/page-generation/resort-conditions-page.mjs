@@ -8,6 +8,7 @@ import { siteHeader, siteEnd, addHolidayLink } from "./site-chrome.mjs";
 import { placeSitePageHero } from "./hero-photos.mjs";
 import { easternDate } from "./sitemap.mjs";
 import { withLinkPreview } from "./link-previews.mjs";
+import { capMeta, META_MAX } from "./meta-description.mjs";
 import { researchFor, researchSlugs, researchOnlySlugs, validateResearch, shownFacts, namedDates, costCard, familyCost, ticketPrices, kidsFacts, dealFacts, travelFacts, gatewayLinks, quickLinks, kidItems, kidsTable, agesIn, statusPageFor } from "./resort-research.mjs";
 
 export const resortData = () => JSON.parse(readFileSync(new URL("./resort-conditions.json", import.meta.url), "utf8"));
@@ -87,6 +88,18 @@ const ZONES = {
   Illinois: ["America/Chicago", "CT"], Iowa: ["America/Chicago", "CT"],
 };
 /** The resort's time zone from the state at the end of its town ("Vail, Colorado"); eastern resorts keep ET. */
+
+/** Answer first ("Is X open today?"), then the most useful facts that fit in 155 characters (Rhea picks 12-07 row 3). */
+export function conditionsMeta(name, kidsBits) {
+  const kids = kidsBits ? "kids' lesson ages, " : "";
+  const options = [
+    `Is ${name} open today? Our dated webcam read, the snow forecast, ${kids}adult and kid lift ticket prices, and links to ${name}${/s$/.test(name) ? "'" : "'s"} own cams.`,
+    `Is ${name} open today? Our dated webcam read, the snow forecast, ${kids}adult and kid lift ticket prices, and links to its own cams.`,
+    `Is ${name} open today? Our dated webcam read, snow forecast, ${kids}adult and kid lift ticket prices and its own cams.`
+  ];
+  return options.find((o) => [...o].length <= META_MAX) ?? capMeta(options.at(-1));
+}
+
 export function resortZone(r) {
   if (r.tz && r.tz_label) return { tz: r.tz, tz_label: r.tz_label };
   const [tz, tz_label] = ZONES[String(r.town ?? "").split(",").pop().trim()] ?? ["America/New_York", "ET"];
@@ -680,7 +693,7 @@ ${(r.backup ?? []).length ? `      <section class="container page-section" aria-
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>${e(r.name)} Conditions and Webcams Today, With Kids Tips</title>
-    <meta name="description" content="${r.meta_description ? e(r.meta_description) : `${e(r.name)} conditions today: is it open, our dated webcam read, the snow forecast, ${kidsBits}lift ticket prices per adult and per kid, and one-tap links to ${poss(r.name)} own cams and snow report.`}">
+    <meta name="description" content="${e(r.meta_description ? capMeta(r.meta_description) : conditionsMeta(r.name, kidsBits))}">
     <link rel="canonical" href="${url}">
     <link rel="stylesheet" href="../styles.css">
   </head>
@@ -857,7 +870,7 @@ ${sections}
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Ski Resort Conditions Today: ${rows.length} US Resorts With Webcams and Kids Facts</title>
-    <meta name="description" content="Conditions for ${rows.length} US ski resorts by region: open status, our dated webcam reads, the snow forecast, and kids' lesson and ticket facts from each resort's own pages.">
+    <meta name="description" content="Conditions for ${rows.length} US ski resorts by region: open status, our dated webcam reads, the snow forecast, and kids' lesson and ticket facts from resort pages.">
     <link rel="canonical" href="${url}">
     <link rel="stylesheet" href="../styles.css">
   </head>

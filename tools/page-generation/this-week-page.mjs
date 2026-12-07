@@ -215,7 +215,7 @@ export function thisWeekPage(items, today = easternDate()) {
   const byCity = (name) => current.filter((item) => item.city === name);
   const withItems = destinations.filter((d) => !d.skiHub && byCity(d.name).length);
   const title = "Family Events and Deadlines This Week, by City | Family Tripwise";
-  const description = "Dated family events, ticket deadlines and news by city, each with the date we checked it and labelled when it does not come from an official page. Items drop off when they end.";
+  const description = "Family events, ticket deadlines and news by city, each dated and labelled when not from an official page. Items drop off when they end.";
   // Date and city first, then the verified short cost line whole (post.top_cost when it needs its own conditions up front).
   const upcoming = upcomingItems(current, today).map((item) => `<li><span class="fresh-up-when">${e(item.sort_on >= today ? longDate(item.sort_on).replace(/, \d{4}$/, "") : `Through ${longDate(item.expires_on).replace(/, \d{4}$/, "")}`)} · ${e(item.city)}</span> <a href="#${e(item.id)}">${e(item.title)}</a> <span class="fresh-up-cost">${e(item.post?.top_cost ?? item.post?.cost ?? item.cost)}</span></li>`).join("");
   const withoutItems = destinations.filter((d) => !d.skiHub && !byCity(d.name).length);
