@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-06 transactions=19
-run: {id: 2026-12-07T03:04Z, started_at: 2026-12-07T03:04Z}
-last_public_release: 9e75a854 G16 Bronx Zoo Holiday Lights re-read Dec 6 (Deal Days named, train/parking/prices to Jan 3) (live)
+today: 2026-12-06 transactions=20
+run: none
+last_public_release: a3b43f9d G19 Windham tentative opening Sat Dec 12 (home page read Dec 6) (live)
 active: none
 
 ## Holds (what, unblock)
@@ -29,8 +29,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
 
 ## Last run
+- 12-07 03:04Z G19 hold Windham/Mount Snow opening: Windham home page Dec 6 posts a tentative opening Sat Dec 12 (target chip "Not open yet", plan line until Dec 12); Mount Snow hours page still no date. Live a3b43f9d. Integrity PASS_WITH_P3 (until fixed), persona 3.5 (clarity 4/4/4), design 4.0. NEXT: Dec 7 lapsed-card check (first run); LEGOLAND re-reads; /this-week/ refresh.
 - 12-07 02:04Z G16 hold Bronx Zoo Holiday Lights: tickets, FAQs, schedule, event page re-read Dec 6; Deal Days named (Thu Dec 10, 17; $90 low end steps out after Dec 17, then ≈ $142 any-night, dated up to ≈ $122), train/parking re-dated, NYC Christmas card + /this-week/ item (dated changes). Live 9e75a854. Integrity PASS_WITH_P3 (cycle 2), persona 3.83 (clarity 4/5/4), design 4.0. NEXT: Dec 7 lapsed-card check (first run); LEGOLAND re-reads; /this-week/ refresh.
 - 12-07 01:04Z G16 trend flag t-32c87d6b33 (Chicagoland Toys for Tots Motorcycle Parade via WGN): one-day parade already ran Dec 6; closed, no release. NEXT: Dec 7 lapsed-card check (first run); LEGOLAND re-reads; /this-week/ refresh.
 - 12-07 00:04Z G16 hold re-read: SD Jingle Jets (USS Midway) event page re-read Dec 6: nights, ages, refunds unchanged; ticket $ still images only, store page client_error (no retry). No page change, no release (docs/research/sd-jingle-jets-2026-12-06.md). HOLDS: dropped moot Margaritaville clause. NEXT: Dec 7 lapsed-card check; LEGOLAND re-reads.
 - 12-06 23:04Z G16 trend flag t-7e9e9df0c1 (Melbourne Square mall play area, Melbourne FL via WFTV): outside the Orlando area and not a holiday/trip item; closed, no release. NEXT: Dec 7 lapsed-card check (first run); LEGOLAND re-reads; /this-week/ refresh.
-- 12-06 22:05Z G16 P3 Grand Central train show: /this-week/ item had expired Nov 30 though the show runs to Feb 21; exhibits, know-before and sponsor deck re-read Dec 6 (unchanged), shown to Jan 3 (re-read from Jan 2). Live 1c2ddc16. Integrity PASS_WITH_P3 (fixed: short cost line), persona 4.08 (clarity 5/4/4), design 4.0. NEXT: trend flag t-7e9e9df0c1 (Melbourne Square play area); Dec 7 lapsed-card check; LEGOLAND re-reads.
