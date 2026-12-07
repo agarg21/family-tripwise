@@ -4389,43 +4389,43 @@
     },
     {
       "id": "six-flags-great-adventure-gold-pass-silver-price",
-      "og_card": "Six Flags Great Adventure Gold Pass at the Silver price: $95 a person, visits all of 2026 and 2027",
+      "og_card": "Six Flags Great Adventure Gold Pass at the Silver price: $95 a person for the 2027 season",
       "operator": "Six Flags Great Adventure",
       "category": "Theme park pass",
-      "title": "Six Flags Great Adventure Gold Pass at the Silver price: $95 a person, visits all of 2026 and 2027",
-      "headline": "Six Flags Great Adventure now sells its Gold Pass, valid all of 2026 and 2027, at the Silver price of $95 a person, with no end date posted; no child price or age rule is shown and the processing fee and tax are extra.",
+      "title": "Six Flags Great Adventure Gold Pass at the Silver price: $95 a person for the 2027 season",
+      "headline": "Six Flags Great Adventure now sells its Gold Pass for the 2027 season (one official page also says the rest of 2026) at the Silver price of $95 a person, with no end date posted; no child price or age rule is shown and the processing fee and tax are extra.",
       "family_of_four": "Passes are priced per person at $95, so a family of 2 adults and 2 kids pays about $380 before a processing fee of up to $9.99 and tax. The pages show no child price or age rule, so we count four people. No family total for named dates was observed.",
       "terms": [
-        ["Headline", "\"Now at Silver Price\" (Season Passes page, read December 4, 2026). The Silver card says \"FREE UPGRADE TO GOLD\"; the Silver and Gold price blocks read the same."],
-        ["Price shown", "Gold Pass \"Valid all 2026 & 2027 $95/ea* $109 Save $14\" (Season Passes page, December 4, 2026). Prestige $249 each, renewals $239. Gold membership: $20 initiation and $8 a month, renewing automatically after 12 months. \"*Plus processing fee of up to $9.99 & applicable taxes.\" On November 6 Gold was $105 each."],
-        ["Travel window", "Valid all of 2026 and 2027, so the rest of this year's Holiday in the Park dates are included. No blackout dates are stated."],
-        ["Book by", "No end date is posted; we list this check through December 11, a week from our read."],
+        ["Headline", "\"Now at Silver Price\" (Season Passes page, read December 4, 2026; same heading on the Special Offers page, read December 7). The Silver card says \"FREE UPGRADE TO GOLD\"; the Silver and Gold price blocks read the same."],
+        ["Price shown", "Gold Pass \"Valid all 2026 & 2027 $95/ea* $109 Save $14\" (Season Passes page, December 4, 2026). The Special Offers page, read December 7, still shows Gold at \"$95/ea* $109 Save $14\" with \"Visits All 2027 Season\". Prestige $249 each, renewals $239. Gold membership: $20 initiation and $8 a month, renewing automatically after 12 months. \"*Plus processing fee of up to $9.99 & applicable taxes.\" On November 6 Gold was $105 each."],
+        ["Travel window", "The 2027 season. The Season Passes page (December 4) said \"Valid all 2026 & 2027\", which would include the rest of this year's Holiday in the Park dates; the Special Offers page (December 7) says \"Visits All 2027 Season\", so check before counting on 2026 visits. No blackout dates are stated."],
+        ["Book by", "No end date is posted; we list this check through December 14, a week from our December 7 re-read."],
         ["Parks covered", "Gold covers all East Coast Six Flags parks (pass chart read November 6, 2026); that chart listed Great Adventure, Wild Safari and Hurricane Harbor New Jersey for Silver."],
         ["Child ages", "Not stated on the pass or ticket pages."],
-        ["Parking", "The December 4 read did not show whether general parking is included. The pass chart read November 6 listed free general parking with Silver."],
+        ["Parking", "\"Free General Parking\" is listed with the Gold Pass, under the heading \"Free Parking & Access to Dorney Park\" (Special Offers page, read December 7, 2026). The daily parking price is not shown."],
         ["Renewal special", "Current passholders who renew December 1 to 27 get a free Daily Fast Lane Ultimate to use through Labor Day 2027 (footnote not shown)."],
         ["Prices on the daily tickets page, for comparison", "Read December 5, 2026: Park Ticket \"As low as $39\", \"A day of thrills, plus Holiday in the Park on select dates\"; which dates are $39 is not listed. Plus a processing fee of up to $9.99 and taxes. No Good Any Day or 2027 ticket price is shown. On November 28 the lowest Park Ticket was $49."]
       ],
       "unclear": [
         "The pages show no child price and no age rule, so we count every family member as paying.",
-        "Whether Gold includes general parking was not readable on December 4.",
+        "The Special Offers page (December 7) lists \"Visits All 2027 Season\" for Gold; the Season Passes page (December 4) said \"Valid all 2026 & 2027\".",
         "Which dates the $39 Park Ticket applies to is not listed, and no 2027 ticket price is shown.",
         "No end date is posted for the Silver-price Gold Pass."
       ],
       "before_booking": [
         "Check at checkout whether young children need a pass, and what the processing fee and tax come to.",
-        "Check whether parking is included before you count on it.",
+        "Check which dates the pass covers (2026 and 2027, or the 2027 season) before you buy.",
         "Price your own dates: $39 is the lowest ticket shown, not every date's price."
       ],
       "family_total": null,
-      "official_url": "https://www.sixflags.com/greatadventure/season-passes",
-      "source_label": "Six Flags Great Adventure Season Passes page",
-      "observed_on": "2026-12-04",
-      "expires_on": "2026-12-11",
+      "official_url": "https://www.sixflags.com/greatadventure/special-offers",
+      "source_label": "Six Flags Great Adventure Special Offers page",
+      "observed_on": "2026-12-07",
+      "expires_on": "2026-12-14",
       "deadline_stated": false,
       "expires_note": "no end date stated; listed for a week from our check",
       "score": {
-        "scored_on": "2026-12-05",
+        "scored_on": "2026-12-07",
         "family_value": {
           "level": "unknown",
           "basis": "No family total for a named party and dates was observed; passes are priced per person with no child price shown."
@@ -4444,29 +4444,29 @@
         "why": "At the lowest $39 ticket shown December 5, two visits cost less than a $95 pass and three cost more, so it pays off from the 3rd visit."
       },
       "v2": {
-        "page_title": "Six Flags Great Adventure Gold Pass: $95 a Person, Valid All 2026 and 2027",
+        "page_title": "Six Flags Great Adventure Gold Pass: $95 a Person for 2027",
         "seo_title": "Six Flags Great Adventure Gold Pass: $95 a Person",
         "context": "Six Flags Great Adventure, in Jackson, NJ: a theme park with a safari and a water park",
         "context_source": {
-          "label": "Six Flags Great Adventure Season Passes page",
-          "url": "https://www.sixflags.com/greatadventure/season-passes",
-          "observed_on": "2026-12-04",
-          "covers": "the Gold Pass at the Silver price; the parks covered are from the pass chart read November 6, and Jackson, NJ from the Holiday in the Park page read November 3"
+          "label": "Six Flags Great Adventure Special Offers page",
+          "url": "https://www.sixflags.com/greatadventure/special-offers",
+          "observed_on": "2026-12-07",
+          "covers": "the Gold Pass at the Silver price, with free general parking; the parks covered are from the pass chart read November 6, and Jackson, NJ from the Holiday in the Park page read November 3"
         },
         "big_number": "$95",
-        "big_label": "a person: visits all of 2026 and 2027",
-        "headline": "Six Flags Great Adventure: a $95 Gold Pass for visits all of 2026 and 2027",
-        "chips": ["Gold at the Silver price", "No child price shown", "Parking not confirmed"],
+        "big_label": "a person: the 2027 season",
+        "headline": "Six Flags Great Adventure: a $95 Gold Pass for the 2027 season",
+        "chips": ["Gold at the Silver price", "Parking included", "No child price shown"],
         "best_for": "Families within a drive of Jackson, NJ, going three times or more by the end of 2027.",
         "not_for": "One or two visits: at $39 tickets, two visits cost less without a pass.",
-        "cost": "Trip cost: the estimate counts passes or day tickets only; add the fee, tax, parking, food and your drive.",
+        "cost": "Trip cost: the estimate counts passes or day tickets only; add the fee, tax, food and your drive. The pass includes general parking; day-ticket parking is not counted.",
         "spend_save": {
           "party": "2 adults and 2 kids aged 5 and 8",
           "unit": "3 visits at today's lowest $39 ticket",
           "unit_short": "3 visits at $39 tickets",
           "pays_off_from": 3,
           "verdict_line": "Worth it only for 3+ visits at $39 tickets. For 1 or 2 visits, day tickets cost less.",
-          "basis": "Fees, tax and parking not counted.",
+          "basis": "Fees, tax and day-ticket parking not counted; the pass includes general parking.",
           "note": "Rough estimate, not a quote: $39 is the lowest Park Ticket price shown December 5, on select Holiday in the Park dates that are not listed. No 2027 ticket price is shown, so your saving depends on your dates. We count all four; no child price or age rule is shown.",
           "without": {
             "includes": "Four $39 tickets for each of 3 visits, if your dates are priced at $39; no parking.",
@@ -4485,7 +4485,7 @@
             ]
           },
           "with": {
-            "includes": "Four Gold Passes at the Silver price: visits all of 2026 and 2027.",
+            "includes": "Four Gold Passes at the Silver price: the 2027 season, with free general parking.",
             "parts": [
               {
                 "what": "Gold Pass at the Silver price, $95 a person",
@@ -4493,9 +4493,9 @@
                 "qty": 4,
                 "from": "terms",
                 "source": {
-                  "label": "Six Flags Great Adventure Season Passes page",
-                  "url": "https://www.sixflags.com/greatadventure/season-passes",
-                  "observed_on": "2026-12-04"
+                  "label": "Six Flags Great Adventure Special Offers page",
+                  "url": "https://www.sixflags.com/greatadventure/special-offers",
+                  "observed_on": "2026-12-07"
                 }
               }
             ]
@@ -4504,8 +4504,8 @@
         "saves": "Saves: from your 3rd visit, one $95 pass costs less than three $39 tickets. The page shows a $109 crossed-out price; we saw Gold at $105 on November 6.",
         "family": "Example family of 4: 2 adults and 2 kids aged 5 and 8, so four passes.",
         "get": [
-          "Visits all of 2026 and 2027, so the rest of this year's Holiday in the Park dates count too.",
-          "All East Coast Six Flags parks, per the pass chart read in November.",
+          "Visits in the 2027 season; one official page also says the rest of 2026, so check before counting on Holiday in the Park.",
+          "Free general parking, and all East Coast Six Flags parks (pass chart read in November); the Gold tier is headed \"Free Parking & Access to Dorney Park\".",
           "Gold at the current Silver price (\"Now at Silver Price\"), with no end date posted."
         ],
         "compare": [
@@ -4515,13 +4515,13 @@
         ],
         "catch": [
           "No child price or age rule is shown, so check at checkout whether young kids need a pass.",
-          "Whether parking is included was not readable on December 4; check before counting on it.",
+          "One page says visits all of 2026 and 2027, a newer one says the 2027 season: check the dates before you buy.",
           "A fee of up to $9.99 and tax are extra; blackout dates are not stated."
         ],
         "how": [
           "Buy online on the Six Flags Great Adventure Season Passes page; no end date is posted, so the price could change.",
           "Pick the one-time pass ($95), not the monthly membership, unless you want to pay $8 a month.",
-          "Check the fee, tax, parking and any under-age rule at checkout before you pay."
+          "Check the fee, tax and any under-age rule at checkout before you pay."
         ],
         "extra_sources": [
           {
@@ -4532,6 +4532,12 @@
           },
           {
             "label": "Six Flags Great Adventure Season Passes page",
+            "url": "https://www.sixflags.com/greatadventure/season-passes",
+            "observed_on": "2026-12-04",
+            "covers": "Gold \"Valid all 2026 & 2027\" at $95, Prestige and the monthly membership"
+          },
+          {
+            "label": "Six Flags Great Adventure Season Passes page (pass chart)",
             "url": "https://www.sixflags.com/greatadventure/season-passes",
             "observed_on": "2026-11-06",
             "covers": "the pass chart: Gold covers all East Coast parks; Silver listed free general parking"
@@ -4559,18 +4565,18 @@
         "pros": [
           "At $39 tickets, it pays off from the 3rd visit.",
           "It runs through all of 2027, longer than the old Silver Pass.",
-          "Covers all East Coast Six Flags parks, per the November 6 pass chart."
+          "Free general parking; covers all East Coast Six Flags parks, per the November 6 pass chart."
         ],
         "cons": [
           "One or two visits cost less with day tickets.",
           "No child price or age rule is shown.",
-          "Fee, tax and possibly parking are extra; blackout dates are not stated."
+          "Fee and tax are extra; blackout dates are not stated."
         ],
         "post": {
-          "title": "Six Flags Great Adventure Gold Pass: $95 a person for all of 2026 and 2027",
-          "hook": "Near NYC or Philly? Six Flags Great Adventure's Gold Pass is now $95 a person, good for all of 2026 and 2027.",
+          "title": "Six Flags Great Adventure Gold Pass: $95 a person for the 2027 season",
+          "hook": "Near NYC or Philly? Six Flags Great Adventure's Gold Pass is now $95 a person, good for the 2027 season.",
           "verdict": "Only for 3+ visits.",
-          "catch": "The catch: fee and tax are extra, and no child price is shown."
+          "catch": "The catch: fee and tax are extra, no child price is shown, and the rest of 2026 may not be included."
         },
         "hero_image": {
           "slug": "six-flags-great-adventure-wonder-wheel",
