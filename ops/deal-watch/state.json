@@ -33,15 +33,15 @@
       "source_sig": "760b3cb707bfd131",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack",
-      "signal_hash": "ced5b0acbbc4fa1d08877a5c72d1183c",
-      "set_hash": "92c66b4eac899f7b3929c84a971f422b",
+      "signal_hash": "6d52be3704e891d70e91fd24269afdfe",
+      "set_hash": "44b4ef832c18c20570fcba79065c6809",
       "signal": [
-        "Cyber Monday Sale",
-        "per person, based on 4 guests",
+        "Jingle All the Waves Sale",
         "Book your next getaway and save on your stay.",
         "View Deal",
         "Find The Best Deal For Your Pack",
         "We’ve got great vacation deals and resort packages for an unforgettable family getaway at Great Wolf Lodge. These deals provide exceptional value—book now to s…",
+        "to get this deal.",
         "Save on a 2+ night stay when booking within 60 days of arrival.",
         "Save on a 3+ night stay when booking within 60 days of arrival.",
         "Early Saver Deal",
@@ -51,9 +51,9 @@
         "Flexible installments as low as 0% APR",
         "Always Free. Always Fun."
       ],
-      "line_hashes": "b7d80d39 bbd9a439 3c7d8c60 e65c0479 6196e3c2 42420030 a912d000 533e7ff8 169b8fe4 fdf55a91 75ffb9bb 1c9ab0c6 4050982d bc5b2d76",
+      "line_hashes": "e375cabe 3c7d8c60 e65c0479 6196e3c2 42420030 d2e4bd0b a912d000 533e7ff8 169b8fe4 fdf55a91 75ffb9bb 1c9ab0c6 4050982d bc5b2d76",
       "first_seen_at": "2026-10-29T18:59:48.008Z",
-      "changed_at": "2026-12-01T21:31:24.617Z"
+      "changed_at": "2026-12-07T08:38:39.752Z"
     },
     "great-wolf-fall-flash-sale": {
       "headline": "UP TO 40% OFF",
@@ -286,25 +286,22 @@
       "url": "https://www.legoland.com/california/places-to-stay/vacation-packages/hotel-plus-ticket-package/",
       "source_sig": "aad8cefa2857d8e6",
       "status": "ok",
-      "headline": "Hotel + Ticket Package",
-      "signal_hash": "9d164470b89d9095db3ef9a3c1d04a38",
-      "set_hash": "8fbaecd6bfbf6b2f00aae4b87944c455",
+      "headline": "Save up to 25% Hotel + Ticket Packages",
+      "signal_hash": "e7b2bed570a4a34920a64e47f05ae4f2",
+      "set_hash": "748e596aad8ee936bc4e63cf3428ba9b",
       "signal": [
+        "Book Early & Save Package",
         "Cyber Week Sale",
-        "Last Chance! Cyber Week Sale:",
-        "Save up to 40% on Tickets, Passes & Hotel!",
-        "Don't miss out on holiday fun! Make your next family getaway even more AWESOME with a stay at one of our kid-themed hotels starting at just $144 per person, pe…",
+        "Don't miss out on holiday fun! Make your next family getaway even more AWESOME with up to 25% off a stay at one of our kid-themed hotels starting at just $129 …",
         "By selecting one of our LEGOLAND Vacations Partner Hotels, you’ll enjoy package benefits like Hopper Tickets, early park access and free breakfast at select pa…",
         "Ticket type is dependent on the dates of your stay and the ticket offer included in your package for the specific dates you have chosen will be displayed to yo…",
         "Offer subject to availability.",
         "Errors will be corrected where discovered, and LEGOLAND California Resort and/or LEGOLAND Vacations reserve the right to revoke any stated offer and to correct…",
-        "Trip protection can provide you with peace of mind in case unexpected events, such as illness, injury, or unforeseen circumstances force you to cancel or delay…",
-        "Last Chance for Cyber Week Savings!",
-        "Save up to $110 on Passes, Tickets, & Hotels"
+        "Trip protection can provide you with peace of mind in case unexpected events, such as illness, injury, or unforeseen circumstances force you to cancel or delay…"
       ],
-      "line_hashes": "ac83cdb1 30dc0d6c 0765096b a85144ee d37b94f1 4d8bef99 831e4d66 ba7543fa b9fc9856 0f94edd0 f06a8f7e b86557fc",
+      "line_hashes": "6ea02fd2 ac83cdb1 9c6f987c d37b94f1 4d8bef99 831e4d66 ba7543fa b9fc9856",
       "first_seen_at": "2026-10-29T18:59:57.757Z",
-      "changed_at": "2026-12-04T10:19:33.052Z"
+      "changed_at": "2026-12-07T08:38:46.281Z"
     },
     "six-flags-great-adventure-silver-pass": {
       "url": "https://www.sixflags.com/greatadventure/special-offers",
@@ -500,14 +497,16 @@
       "source_sig": "58646f3b678dfa87",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack in Sandusky, OH",
-      "signal_hash": "582efa4d452d8d16baac7198850a1a4b",
-      "set_hash": "cba3b67be474f97f5d8facdb2baec94e",
+      "signal_hash": "48f216bbc93ab52e9bae06a193d79061",
+      "set_hash": "01a8f605bf8f73d322a63bf65b184a31",
       "signal": [
         "Book Now",
         "Promo Code",
-        "Book now before December 6th and save up to 50%!",
+        "Jingle All the Waves Sale .",
+        "Book now before Dec. 13 and save up to 40%!",
         "Apply Promo",
-        "Book your next getaway and save on your stay.",
+        "Jingle All the Waves Sale",
+        "Book now and save on your next getaway",
         "View Deal",
         "Find The Best Deal For Your Pack",
         "We’ve got great vacation deals and resort packages for an unforgettable family getaway at Great Wolf Lodge Sandusky. These deals provide exceptional value—book…",
@@ -524,26 +523,27 @@
         "Heroes Day Pass Savings",
         "Always Free. Always Fun.",
         "How can I get the best resort deal on my Great Wolf vacation?",
-        "Mid-week stay dates often have the best rates, and we recommend booking your stay as far out as possible as rates tend to increase when you book closer to the …",
-        "What can I use a promotion code for?"
+        "Mid-week stay dates often have the best rates, and we recommend booking your stay as far out as possible as rates tend to increase when you book closer to the …"
       ],
-      "line_hashes": "1016c81a 1a77f051 e3fbc87b 0d55d4f0 3c7d8c60 e65c0479 6196e3c2 c8359403 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
+      "line_hashes": "1016c81a 1a77f051 e4423512 b3bd7e13 0d55d4f0 e375cabe 7599fa1a e65c0479 6196e3c2 c8359403 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
       "first_seen_at": "2026-11-02T21:47:09.968Z",
-      "changed_at": "2026-12-01T21:31:44.417Z"
+      "changed_at": "2026-12-07T08:38:59.340Z"
     },
     "great-wolf-early-black-friday-sale": {
       "url": "https://www.greatwolf.com/poconos/deals/early-black-friday-sale",
       "source_sig": "b171d69fe0ef419b",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack in Poconos, PA",
-      "signal_hash": "307fc9b115a53b0f7cf0b595cf6347c4",
-      "set_hash": "d5d04df4819c917ecb4c1b56a55958af",
+      "signal_hash": "ba3874458c8a1e455909b497cc8201d6",
+      "set_hash": "f15d422ffbc0172bfaf110a5ce67549b",
       "signal": [
         "Book Now",
         "Promo Code",
-        "Book now before December 6th and save up to 50%!",
+        "Jingle All the Waves Sale .",
+        "Book now before Dec. 13 and save up to 40%!",
         "Apply Promo",
-        "Book your next getaway and save on your stay.",
+        "Jingle All the Waves Sale",
+        "Book now and save on your next getaway",
         "View Deal",
         "Find The Best Deal For Your Pack",
         "We’ve got great vacation deals and resort packages for an unforgettable family getaway at Great Wolf Lodge Poconos. These deals provide exceptional value—book …",
@@ -560,12 +560,11 @@
         "Heroes Day Pass Savings",
         "Always Free. Always Fun.",
         "How can I get the best resort deal on my Great Wolf vacation?",
-        "Mid-week stay dates often have the best rates, and we recommend booking your stay as far out as possible as rates tend to increase when you book closer to the …",
-        "What can I use a promotion code for?"
+        "Mid-week stay dates often have the best rates, and we recommend booking your stay as far out as possible as rates tend to increase when you book closer to the …"
       ],
-      "line_hashes": "1016c81a 1a77f051 e3fbc87b 0d55d4f0 3c7d8c60 e65c0479 6196e3c2 51c24da7 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
+      "line_hashes": "1016c81a 1a77f051 e4423512 b3bd7e13 0d55d4f0 e375cabe 7599fa1a e65c0479 6196e3c2 51c24da7 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
       "first_seen_at": "2026-11-10T01:38:45.972Z",
-      "changed_at": "2026-12-01T21:31:46.907Z"
+      "changed_at": "2026-12-07T08:39:01.775Z"
     },
     "beaches-turks-caicos-specials": {
       "url": "https://www.beaches.com/resorts/turks-caicos/specials/",
