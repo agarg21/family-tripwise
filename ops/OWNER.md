@@ -48,7 +48,7 @@ Approved.
 - D67 (12-07): Approved: holiday study keeps dated past results.
 
 ## Owner tasks
-- T4: join Source of Sources, Qwoted (D66).
+- T4: Qwoted live 12-07; Source of Sources site down.
 - T3 (open): Zernio connections, ZERNIO_API_KEY (D14); PINTEREST_BOARD_ID.
 
 ## Open
