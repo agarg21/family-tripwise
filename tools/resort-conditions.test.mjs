@@ -1,5 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { readdirSync, readFileSync } from "node:fs";
 import { resortData, resortPage, validateResort, camRead, drawnRead, FEED_URL, clientScript, conditionsTitle, TITLE_MAX } from "./page-generation/resort-conditions-page.mjs";
 // These tests pin the hand-kept records; the D64 sprint facts have their own tests (tools/resort-research.test.mjs).
 process.env.NO_RESORT_RESEARCH = "1";
@@ -935,10 +936,19 @@ test("a hand plan line with `until` leaves the page the day after (Winter Park '
 test("conditions titles ask 'Is <Resort> Open Today?' within 60 characters (picks 12-07 row 4, D68)", () => {
   assert.equal(conditionsTitle("Stratton"), "Is Stratton Open Today? Conditions, Cams, Kids Tips");
   assert.equal(conditionsTitle("Boston Mills Brandywine"), "Is Boston Mills Brandywine Open Today? Conditions, Cams");
-  for (const r of Object.values(resortData().resorts ?? resortData())) {
+  let checked = 0;
+  for (const r of Object.values(resortData().resorts)) {
     if (!r?.name) continue;
+    checked++;
     const t = conditionsTitle(r.name);
     assert.ok([...t].length <= TITLE_MAX, `${t} is over ${TITLE_MAX}`);
     assert.ok(t.startsWith(`Is ${r.name} Open Today?`), t);
+  }
+  assert.ok(checked > 0);
+  // Built pages include research-record resorts the hand list above skips.
+  const dir = new URL("../site/ski/", import.meta.url);
+  for (const f of readdirSync(dir).filter((n) => n.endsWith("-conditions.html"))) {
+    const t = readFileSync(new URL(f, dir), "utf8").match(/<title>([^<]*)<\/title>/)[1].replace(/&amp;/g, "&").replace(/&#39;/g, "'");
+    assert.ok([...t].length <= TITLE_MAX && /^Is .+ Open Today\?/.test(t), `${f}: ${t}`);
   }
 });
