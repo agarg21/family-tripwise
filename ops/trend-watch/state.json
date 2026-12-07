@@ -41,18 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "lae8bc36048d3": "2026-12-06T23:00Z",
-    "tcfada662f27f": "2026-12-06T23:00Z",
-    "ld613d51ef216": "2026-12-06T23:00Z",
-    "tb5d416a31366": "2026-12-06T23:00Z",
-    "l49ee747f67fb": "2026-12-06T23:00Z",
-    "t81329233c99b": "2026-12-06T23:00Z",
-    "ld97150f84850": "2026-12-06T23:00Z",
-    "t7991eb468e98": "2026-12-06T23:00Z",
-    "l5b9a5fe104c5": "2026-12-07T00:00Z",
-    "tf94db08f378e": "2026-12-07T00:00Z",
-    "l13a800fdac21": "2026-12-07T00:00Z",
-    "t4491a0c30c4a": "2026-12-07T00:00Z",
     "l7a09432b8b43": "2026-12-07T04:00Z",
     "t6f1fa981753d": "2026-12-07T04:00Z",
     "l063af1bee34e": "2026-12-07T04:00Z",
@@ -524,9 +512,15 @@
     "lc4447200a566": "2026-12-11T22:00Z",
     "t7d6feec127ce": "2026-12-11T22:00Z",
     "ld304b630de94": "2026-12-11T22:00Z",
-    "t093693d88c00": "2026-12-11T22:00Z"
+    "t093693d88c00": "2026-12-11T22:00Z",
+    "lbd5de281b07c": "2026-12-12T00:00Z",
+    "t88df78d816f8": "2026-12-12T00:00Z",
+    "l9ef248685367": "2026-12-12T00:00Z",
+    "tb57d796e67ed": "2026-12-12T00:00Z"
   },
   "recent": [
+    {"k":"9ef248685367","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/49th-annual-toys-for-tots-motorcycle-parade/","h":"49th annual Toys for Tots Motorcycle Parade rolls through Chicago despite rain","p":"2026-12-06T23:58Z","fs":"2026-12-07T00:05Z","t":"2026-12-06T23:58Z","s":8,"g":{"fit":["city:Chicago","family:children","topic:parade,christmas"],"novelty":["published<24h"],"actionable":["date:sunday","place:tots motorcycle parade"]},"e":["tots motorcycle parade"],"f":"t-32c87d6b33","pr":"normal"},
+    {"k":"bd5de281b07c","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/weather/2026/12/06/chicago-no-snow-record-super-el-nino-weather","h":"Chicago officially breaks 27-year record for no snow as 'Super El Niño' shows its strength","p":"2026-12-06T22:26Z","fs":"2026-12-07T00:05Z","t":"2026-12-06T22:26Z","s":4,"g":{"fit":["city:Chicago","topic:snow"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"c4447200a566","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/melbourne-square-is-set-reopen-its-space-themed-childrens-play-area-tomorrow/Y5LC4TPHZJHCTFZU52IVZ376E4/","h":"Melbourne Square is set to reopen its space-themed Children's Play Area tomorrow","p":"2026-12-06T21:39Z","fs":"2026-12-06T22:05Z","t":"2026-12-06T21:39Z","s":7,"g":{"fit":["city:Orlando (local outlet)","family:children's"],"novelty":["opening","published<24h"],"actionable":["date:tomorrow","place:melbourne square"]},"e":["melbourne square","join melbourne square"],"f":"t-7e9e9df0c1","pr":"normal"},
     {"k":"d304b630de94","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/brevard-zoo-welcomes-new-masai-giraffe-calf/KQ3KTJB6D5BXBIWSTEBP7WY7A4/","h":"Brevard Zoo welcomes a new Masai giraffe calf","p":"2026-12-06T21:26Z","fs":"2026-12-06T22:05Z","t":"2026-12-06T21:26Z","s":6,"g":{"fit":["city:Orlando (local outlet)","topic:zoo"],"novelty":["new","announced","published<24h"],"actionable":["place:brevard zoo"]},"e":["brevard zoo"]},
     {"k":"599ccc37962a","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/san-diego-guide/things-to-do/proper-nyenyd-petco-park/","h":"PROPER NYE/NYD: Star-studded electronic music festival returning to Petco Park","p":"2026-12-06T18:06Z","fs":"2026-12-06T19:05Z","t":"2026-12-06T18:06Z","s":8,"g":{"fit":["city:San Diego","topic:festival"],"novelty":["returning","new","published<24h"],"actionable":["date:dec. 1","place:petco park"]},"e":["petco park"],"f":"t-38190e1311","pr":"normal"},
@@ -546,9 +540,6 @@
     {"k":"68ac31f1aa19","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/chicago-santa-speedo-run-video-from-northalsted/","h":"Chicago Santa Speedo Run video from Northalsted","p":"2026-12-05T23:47Z","fs":"2026-12-06T04:04Z","t":"2026-12-05T23:47Z","s":6,"g":{"fit":["city:Chicago","topic:santa"],"novelty":["first","published<24h"],"actionable":[]}},
     {"k":"9d3926d7d934","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/dc/2026/12/santas-little-helpers-dc-national-guard-delivers-thousands-of-toys-to-childrens-national-hospital/","h":"Santa's little helpers: DC National Guard delivers thousands of toys to Children's National Hospital","p":"2026-12-05T22:22Z","fs":"2026-12-06T04:04Z","t":"2026-12-05T22:22Z","s":6,"g":{"fit":["city:Washington DC","family:children's","topic:santa,holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"363ddbf9f795","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/music/2026/12/05/jennifer-hudson-wows-vatican-at-christmas-concert-with-songs-popularized-by-aretha-franklin","h":"Jennifer Hudson wows Vatican at Christmas concert with songs popularized by Aretha Franklin","p":"2026-12-05T21:11Z","fs":"2026-12-06T04:04Z","t":"2026-12-05T21:11Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"cc3fa6939279","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/san-diego-guide/things-to-do/hard-rock-hotel-san-diego-nye/","h":"Looking for NYE plans? Hard Rock Hotel San Diego is hosting a Midnight Masquerade","p":"2026-12-05T18:57Z","fs":"2026-12-05T18:57Z","t":"2026-12-05T18:57Z","s":7,"g":{"fit":["city:San Diego","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]},"f":"t-b43049d108","pr":"normal"},
-    {"k":"e6d6bd7757d7","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/art-and-faith-of-the-creche-holiday-exhibition/2026-12-05/","h":"Art and Faith of the Crèche Holiday Exhibition","p":"2026-12-05T17:00Z","fs":"2026-12-06T13:04Z","t":"2026-12-05T17:00Z","s":4,"g":{"fit":["city:Chicago (local outlet)","topic:holiday,museum"],"novelty":["published<24h"],"actionable":["place:loyola university museum"]},"e":["loyola university museum"]},
-    {"k":"f00384448a26","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/wreath-workshops-at-winterland/2026-12-05/","h":"Wreath Workshops at Winterland","p":"2026-12-05T17:00Z","fs":"2026-12-06T13:04Z","t":"2026-12-05T17:00Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"85a43abd9547","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/05/christmas-descends-on-central-florida-with-multiple-events-saturday-night/","h":"Christmas descends on Central Florida with multiple events Saturday night","p":"2026-12-05T16:59Z","fs":"2026-12-05T18:57Z","t":"2026-12-05T16:59Z","s":6,"g":{"fit":["city:Orlando","topic:christmas,holiday,tree lighting"],"novelty":["published<24h"],"actionable":["date:saturday","place:lake eola tree lighting"]},"e":["lake eola tree lighting"]}
+    {"k":"cc3fa6939279","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/san-diego-guide/things-to-do/hard-rock-hotel-san-diego-nye/","h":"Looking for NYE plans? Hard Rock Hotel San Diego is hosting a Midnight Masquerade","p":"2026-12-05T18:57Z","fs":"2026-12-05T18:57Z","t":"2026-12-05T18:57Z","s":7,"g":{"fit":["city:San Diego","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]},"f":"t-b43049d108","pr":"normal"}
   ]
 }
