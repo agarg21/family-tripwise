@@ -1678,7 +1678,7 @@
       "city": "New York City",
       "title": "Free Santa visits at the Midtown ferry terminal holiday market",
       "when": "Last market days: Sat Dec 12 (Santa 3 to 5 p.m.) and Sat-Sun Dec 19-20 (Santa 4 to 6 p.m.), 2026; market 11 a.m. to 8 p.m. NY Waterway Midtown Ferry Terminal, W 39th St and 12th Ave (Pier 79).",
-      "cost": "Free: the ferry company calls it free holiday family fun and lists no market prices; anything bought at the stalls is extra. From New Jersey, kids under 12 ride NY Waterway ferries free (up to 2 per paying adult) Nov 27 to Jan 3, not on Belford or Metro-North routes.",
+      "cost": "Free: the ferry company calls it free holiday family fun; stall purchases are extra. On NY Waterway ferries, kids under 12 ride free (up to 2 per paying adult) Nov 27 to Jan 3, not on Belford or Metro-North routes.",
       "booking": "The page mentions no tickets or reservations. Dates and times may change, so check the page before you go.",
       "family": "Kids' crafts and letters to Santa, noon to 5 p.m. on most market days; choirs on Dec 12 and Dec 19. No stroller, age or indoor/outdoor details are posted.",
       "official_url": "https://www.nywaterway.com/WinterWaterway.aspx",
@@ -1700,7 +1700,7 @@
       "third_party": false,
       "post": {
         "when": "Sat Dec 12, Santa 3-5 p.m.; Sat-Sun Dec 19-20, Santa 4-6 p.m.",
-        "cost": "Free; stall purchases extra. NJ kids under 12 ride the ferry free.",
+        "cost": "Free; stall purchases extra. Kids under 12 ride NY Waterway ferries free.",
         "catch": "Dates and times may change; no stroller or indoor details posted."
       },
       "changes": [
@@ -1710,6 +1710,14 @@
           "family": "Kids' crafts and letters to Santa, noon to 5 p.m. on most market days; a choir on Dec 19. No stroller, age or indoor/outdoor details are posted.",
           "post": {
             "when": "Sat-Sun Dec 19-20, Santa 4-6 p.m."
+          }
+        },
+        {
+          "from_on": "2026-12-20",
+          "when": "Last day: Sun Dec 20, 2026 (Santa 4 to 6 p.m.); market 11 a.m. to 8 p.m. NY Waterway Midtown Ferry Terminal, W 39th St and 12th Ave (Pier 79).",
+          "family": "Kids' crafts and letters to Santa, noon to 5 p.m. on most market days. No stroller, age or indoor/outdoor details are posted.",
+          "post": {
+            "when": "Sun Dec 20, Santa 4-6 p.m."
           }
         }
       ]

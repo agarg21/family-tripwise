@@ -4598,9 +4598,16 @@
       ],
       "news": [
         {
-          "until": "2026-12-13",
+          "until": "2026-12-12",
           "name": "Free Santa at the ferry terminal",
-          "text": "NY Waterway's Winter Waterway market, Midtown ferry terminal (W 39th St and 12th Ave): free Santa Sat Dec 12, 3 to 5 p.m., and Dec 19-20, 4 to 6 p.m.; kids' crafts and choirs. Market 11 a.m. to 8 p.m. (ferry company page, read Dec 7).",
+          "text": "free Santa Sat Dec 12, 3 to 5 p.m., and Dec 19-20, 4 to 6 p.m., at NY Waterway's Midtown ferry terminal (W 39th St and 12th Ave), plus kids' crafts (ferry company page, read Dec 7).",
+          "href": "#winter-waterway-market"
+        },
+        {
+          "from": "2026-12-13",
+          "until": "2026-12-19",
+          "name": "Free Santa at the ferry terminal",
+          "text": "last weekend: free Santa Sat-Sun Dec 19-20, 4 to 6 p.m., at NY Waterway's Midtown ferry terminal (W 39th St and 12th Ave), plus kids' crafts (ferry company page, read Dec 7).",
           "href": "#winter-waterway-market"
         },
         {
@@ -6417,26 +6424,37 @@
           "place": "NY Waterway Midtown Ferry Terminal, W 39th St and 12th Ave (Pier 79), Manhattan's West Side",
           "dates": [
             {
-              "text": "Sat Dec 12,",
+              "text": "Sat Dec 12, Sat Dec 19 and Sun Dec 20, 2026,",
               "until": "2026-12-12"
             },
-            "Sat Dec 19 and Sun Dec 20, 2026, 11 a.m. to 8 p.m.; activity times vary by day.",
             {
-              "text": "Its calendar also lists kids' activities Sun Dec 13, 11 a.m. to 4 p.m.",
-              "until": "2026-12-13"
-            }
+              "text": "Sat Dec 19 and Sun Dec 20, 2026,",
+              "from": "2026-12-13",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "Sun Dec 20, 2026,",
+              "from": "2026-12-20",
+              "until": "2026-12-20"
+            },
+            "11 a.m. to 8 p.m.; activity times vary by day."
           ],
           "start_on": "2026-11-27",
           "end_on": "2026-12-20",
           "table_when": [
             {
-              "text": "Sat Dec 12, Sat-Sun Dec 19-20, 11 a.m.-8 p.m.",
+              "text": "Sat Dec 12, Sat-Sun Dec 19-20, 11 a.m.-8 p.m.",
               "until": "2026-12-12"
             },
             {
-              "text": "Sat-Sun Dec 19-20, 11 a.m.-8 p.m.",
-              "until": "2026-12-20",
-              "from": "2026-12-13"
+              "text": "Sat-Sun Dec 19-20, 11 a.m.-8 p.m.",
+              "from": "2026-12-13",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "Sun Dec 20, 11 a.m.-8 p.m.",
+              "from": "2026-12-20",
+              "until": "2026-12-20"
             }
           ],
           "answer_when": [
@@ -6446,12 +6464,17 @@
             },
             {
               "text": "Sat-Sun Dec 19-20",
-              "until": "2026-12-20",
-              "from": "2026-12-13"
+              "from": "2026-12-13",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "Sun Dec 20",
+              "from": "2026-12-20",
+              "until": "2026-12-20"
             }
           ],
           "free": true,
-          "cost_note": "Free: the ferry company calls it free holiday family fun and lists no market prices. Anything you buy from the market stalls is extra.",
+          "cost_note": "Free: the ferry company calls it free holiday family fun. Stall purchases are extra.",
           "kids": [
             {
               "text": "Free Santa visits Sat Dec 12, 3 to 5 p.m.",
@@ -6459,6 +6482,11 @@
             },
             {
               "text": "Free Santa visits Sat Dec 19 and Sun Dec 20, 4 to 6 p.m.",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "Free Santa visits Sun Dec 20, 4 to 6 p.m.",
+              "from": "2026-12-20",
               "until": "2026-12-20"
             },
             "Family holiday crafts and letters to Santa, noon to 5 p.m. on most market days",
@@ -6467,7 +6495,7 @@
               "until": "2026-12-12"
             },
             {
-              "text": "Balloons and/or face painting Sun Dec 13, 11 a.m. to 4 p.m.",
+              "text": "Balloons, face painting or both on Sun Dec 13, 11 a.m. to 4 p.m. (on its events calendar)",
               "until": "2026-12-13"
             },
             {
@@ -6475,9 +6503,9 @@
               "until": "2026-12-19"
             }
           ],
-          "extra_label": "Coming from New Jersey",
-          "extra": "Kids under 12 ride NY Waterway ferries free, up to 2 per paying adult, Nov 27 to Jan 3 (not Belford or Metro-North routes). We did not read adult fares.",
-          "watch": "The ferry company says dates and times may change. It posts no stroller, age or indoor/outdoor details, and no Santa photo prices or line rules, so go early in a Santa window.",
+          "extra_label": "Getting there by ferry",
+          "extra": "Kids under 12 ride NY Waterway ferries free, up to 2 per paying adult, Nov 27 to Jan 3 (not Belford or Metro-North routes). Adult fares: check NY Waterway.",
+          "watch": "Dates and times may change, the ferry company says. No stroller, age, indoor/outdoor or Santa photo details are posted. Our tip: arrive early in a Santa window.",
           "observed_on": "2026-12-07",
           "sources": [
             {

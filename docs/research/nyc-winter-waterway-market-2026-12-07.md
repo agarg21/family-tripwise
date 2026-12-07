@@ -14,4 +14,4 @@ Lead: Secret NYC, Dec 7 2026 ("Free Santa visits ... this Midtown ferry terminal
 | nywaterway.com/KidsFreeHolidays.aspx | Kids Ride Free Nov 27, 2026 to Jan 3, 2027; under 12; up to 2 per paying adult; not Belford or Metro-North routes | new |
 | nywaterway.com/Holidays.aspx | old 2020 landing page; nothing used | n/a |
 
-Built: NYC Christmas page card `winter-waterway-market` + "New this week" line (until Dec 13); /this-week/ item (expires Dec 20, wording drops Dec 12 from Dec 13). Adult ferry fares not read.
+Built: NYC Christmas page card `winter-waterway-market` + "New this week" line (Dec 12 wording to Dec 12, Dec 19-20 wording Dec 13-19); /this-week/ item (expires Dec 20, wording drops Dec 12 from Dec 13, Dec 19 from Dec 20). Adult ferry fares not read.
