@@ -2,13 +2,13 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-07 transactions=11
-run: {id: 2026-12-07T20:04:15Z, started_at: 2026-12-07T20:04:15Z}
-last_public_release: 2b01cf57 12-07 18:3xZ: picks row 4 (D68) ski conditions titles 'Is <Resort> Open Today?' on 85 pages (live)
+today: 2026-12-07 transactions=13
+run: none
+last_public_release: 7afb9483 12-07 20:4xZ: R3 D67 holiday study dated past results (live; Goodman 476d89ee live via cb0fa540)
 active: none
 
 ## Holds (what, unblock)
-- 476d89ee (Goodman card) merged 12-07 19:2xZ, deploy not live yet (push run startup_failure; dispatch 47900551763 queued). Next run: if release.json sha != 476d89ee (or later), dispatch deploy-pages.yml; when live, confirm the sensory line on /holidays/chicago-christmas-with-kids.html, set last_public_release, today +1.
+- D67 study past results (7afb9483): if the study receipts are re-priced before Dec 18 (Christmas) / Dec 25 (New Year), run `node tools/holiday-hotel-study-snapshot.mjs` in the same commit (test fails otherwise). P3s: answer box could add seen dates; past label ~33 words; box Christmas bullet repeats headline; range cells wrap at 390.
 - Dated holds and re-reads: ops/HOLDS.md. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
 - Each run, at claim (step 3): if https://familytripwise.com/release.json sha is newer than last_public_release (owner-session releases skip STATE), record it in the claim commit.
 - Each run, before any ops commit: `node --test tools/ops-state.test.mjs` (QUEUE ≤12 KB; trim finished history, don't append).
@@ -30,8 +30,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
 
 ## Last run
+- 12-07 20:04Z Goodman deploy: stuck dispatch (queued, no jobs; cancel refused by guard), new dispatch cb0fa540 succeeded; Goodman sensory/ASL lines live. R3 D67: holiday study keeps dated "What we found: <holiday> <year>" past results (frozen snapshot json + script; below live from Dec 18, leads with an answer box from Dec 25; CSV Status column), live 7afb9483 (page + CSV checked). Integrity PASS_WITH_P3 (2 cycles), persona 3.67 guide (clarity 4/4/4), design 3.86→4.0. NEXT: trend flag t-019bbb21dd (SD bowl games).
 - 12-07 19:04Z G16 hold re-reads: Goodman Carol card (Chicago Christmas) gains sensory-show $30-$50 (+$9 fee; 4 seats ≈ $120-$200) and added ASL Dec 11 ($50) lines, per-source read dates; merged 476d89ee. Deploy push run startup_failure, dispatched run queued 15+ min (GitHub Actions); NOT yet verified live: next run checks release.json and re-dispatches if needed. Integrity FAIL→PASS, persona 3.75 (clarity 4/4/4), design 4.14. Bellagio (news only), Light of Christmas (2024-25 dates), SDC (unchanged) re-read, no card.
 - 12-07 18:04Z Picks row 4 (D68): 85 ski conditions titles now 'Is <Resort> Open Today? Conditions, Cams, Kids Tips' (≤60; 5 long names drop Kids Tips), og:title + headline follow; test checks every built page (live 2b01cf57, Stratton + Boston Mills checked). Integrity PASS_WITH_P3, persona 3.67 guide (clarity 4/4/4; P2 answer gap disputed, queued G19), design 4.0. Trend flag t-9884a85187 (snow-free Dec forecast) closed: forecast, no plan. NEXT: picks done for the week; G16 holds.
 - 12-07 17:04Z G16 trend flag t-4304980a52 (WFTV Central Florida holiday events list): fetch not granted (no retry); list roundup, its Orlando events are covered by the Orlando Christmas page re-reads; closed, no release. NEXT: picks row 4 (D68 ski 'Is <Resort> Open Today?' titles).
 - 12-07 16:04Z G16 trend t-afdcd6955e: NY Waterway Winter Waterway market (free Santa Dec 12, 19-20) card + news line on NYC Christmas page, /this-week/ item crediting Secret NYC (live 7192a3bf, both URLs checked). Integrity FAIL→PASS, persona 3.83→4.0 (clarity 5/4/4), design 4.0. NEXT: picks row 4 (D68); trend flag t-4304980a52 (Orlando WFTV list).
-- 12-07 15:04Z Picks row 3: meta descriptions ≤155 on 151 pages (ski "Is X open today?", deal metas keep catch + ended line via meta_headline), seo-qa fails >160, test fails >155/"…"/USD (live d0964841, 4 URLs checked). Integrity PASS_WITH_P3 (3 cycles), persona 4.0 (clarity 4/4/4), design 4.0. NEXT: G16/picks done for the week; trend flags (2 new, c7a74422).
