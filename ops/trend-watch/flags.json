@@ -1,6 +1,79 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-afdcd6955e",
+      "city": "New York City",
+      "title": "Free Santa visits, face painting, balloon artists and a choir: this Midtown ferry terminal holiday market has only three weekends left",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/santa-holiday-market-midtown-ferry-winter-waterway/",
+          "published": "2026-12-07T14:40Z"
+        }
+      ],
+      "first_seen": "2026-12-07T15:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:santa,holiday market,holiday"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:instagram"
+        ],
+        "actionable": [
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "santa",
+        "holiday market",
+        "holiday",
+        "instagram"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-4304980a52",
+      "city": "Orlando",
+      "title": "Holiday events in Central Florida 2026: Lights, festivals and family celebrations",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/holiday-events-central-florida-2026-lights-festivals-family-celebrations/KMUTS5TGERCNJCZZNOIW5EZESU/",
+          "published": "2026-12-07T14:47Z"
+        }
+      ],
+      "first_seen": "2026-12-07T15:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "family:family",
+          "topic:holiday,lights"
+        ],
+        "novelty": [
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "holiday",
+        "lights",
+        "2026"
+      ],
+      "score": 9,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
