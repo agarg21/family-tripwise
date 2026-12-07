@@ -247,6 +247,44 @@
           "extra_label": "Getting there"
         },
         {
+          "id": "holiday-bowl-parade",
+          "name": "Port of San Diego Holiday Bowl Parade",
+          "place": "Downtown bayfront: North Harbor Drive and Pacific Highway",
+          "dates": "Mon Dec 28, 2026, from 8 a.m.",
+          "table_when": "Mon Dec 28, 8 a.m.",
+          "answer_when": "Mon Dec 28, 8 a.m.",
+          "start_on": "2026-12-28",
+          "end_on": "2026-12-28",
+          "free": true,
+          "cost_note": "Free: \"Street-side viewing of the parade is FREE!\" Grandstand seats are sold on Eventbrite; we didn't see a price.",
+          "kids": [
+            "Giant character balloons, floats, marching bands and drill teams (Visit San Diego)",
+            "A morning parade, so no late night; a 5K run/walk goes first at 7:45 a.m."
+          ],
+          "extra": "Parking is limited; the organizer suggests transit or the San Diego Trolley.",
+          "extra_label": "Getting there",
+          "watch": "Roads close 6:30 to 11:45 a.m.: North Harbor Drive (Grape St to Pacific Hwy) and Pacific Hwy (W Broadway to W Harbor Dr). The organizer gives no start point, end point or run time.",
+          "observed_on": "2026-12-07",
+          "sources": [
+            {
+              "label": "Holiday Bowl (parade organizer)",
+              "url": "https://holidaybowl.com/?p=19194"
+            },
+            {
+              "label": "Visit San Diego event listing",
+              "url": "https://www.sandiego.org/events-festivals/san-diego-holiday-bowl-parade/be738643cb4b11f1a7f2"
+            }
+          ],
+          "event_markup": {
+            "locality": "San Diego",
+            "region": "CA",
+            "organizer": {
+              "name": "Holiday Bowl",
+              "url": "https://holidaybowl.com/?p=19194"
+            }
+          }
+        },
+        {
           "id": "north-pole-limited",
           "name": "North Pole Limited train",
           "place": "Campo Depot, east San Diego County",
@@ -919,6 +957,13 @@
       ],
       "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card.",
       "news": [
+        {
+          "from": "2026-12-07",
+          "until": "2026-12-28",
+          "name": "Holiday Bowl Parade",
+          "text": "Mon Dec 28 at 8 a.m. on the downtown bayfront: giant balloons, floats and bands. Watching from the street is free.",
+          "href": "#holiday-bowl-parade"
+        },
         {
           "from": "2026-12-05",
           "until": "2026-12-31",
