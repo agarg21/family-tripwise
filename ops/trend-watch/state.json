@@ -41,16 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "lf64fa644f637": "2026-12-07T21:00Z",
-    "t590b5fc5d06c": "2026-12-07T21:00Z",
-    "l153b2110d23b": "2026-12-07T21:00Z",
-    "t2f20c0e75b28": "2026-12-07T21:00Z",
-    "l4f33bc6a6ac6": "2026-12-07T21:00Z",
-    "tff498fd2fc1f": "2026-12-07T21:00Z",
-    "l54f5ac6a3431": "2026-12-07T21:00Z",
-    "t17da96936232": "2026-12-07T21:00Z",
-    "l63811642d51d": "2026-12-07T21:00Z",
-    "t45ac30c2ae75": "2026-12-07T21:00Z",
     "l50d8b25a38dd": "2026-12-07T22:00Z",
     "tb7653c6fe894": "2026-12-07T22:00Z",
     "lc2a4437f6f39": "2026-12-07T22:00Z",
@@ -472,9 +462,23 @@
     "l98ee5e3ab78c": "2026-12-12T20:00Z",
     "t2cd5ebe6d945": "2026-12-12T20:00Z",
     "l973c0d97a72a": "2026-12-12T20:00Z",
-    "t28cc75316cbb": "2026-12-12T20:00Z"
+    "t28cc75316cbb": "2026-12-12T20:00Z",
+    "l0b61c9e9a336": "2026-12-12T21:00Z",
+    "tca49ae698d53": "2026-12-12T21:00Z",
+    "l5f890b3b6186": "2026-12-12T21:00Z",
+    "t32218f5b8224": "2026-12-12T21:00Z",
+    "l8ac0b2dbe5b7": "2026-12-12T21:00Z",
+    "t8a889a1d60b3": "2026-12-12T21:00Z",
+    "l537cd94c3631": "2026-12-12T21:00Z",
+    "t96b661ce7348": "2026-12-12T21:00Z",
+    "l7bd9e01aed10": "2026-12-12T21:00Z",
+    "tf9ac5b4af846": "2026-12-12T21:00Z"
   },
   "recent": [
+    {"k":"7bd9e01aed10","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/crime/bcso-asks-help-finding-man-caught-video-stealing-mail-near-seaworld-san-antonio-texas-w-loop-1604-n/273-47ee1896-4ec7-4a13-a5d6-7838dc3304e4","h":"BCSO asks for help finding man caught on video stealing mail near SeaWorld","p":"2026-12-07T20:59Z","fs":"2026-12-07T21:04Z","t":"2026-12-07T20:59Z","s":4,"g":{"fit":["city:San Antonio (local outlet)","topic:seaworld"],"novelty":["published<24h"],"actionable":["date:sunday"]}},
+    {"k":"5f890b3b6186","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/regal-bar-reindeer-room-pop-up/","h":"La Mesa bar transforms into holiday pop-up","p":"2026-12-07T20:19Z","fs":"2026-12-07T21:04Z","t":"2026-12-07T20:19Z","s":4,"g":{"fit":["city:San Diego (local outlet)","topic:holiday,pop up,christmas"],"novelty":["published<24h"],"actionable":["date:saturday"]}},
+    {"k":"8ac0b2dbe5b7","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego-zoo-jungle-bells/","h":"Jungle Bells to start at the San Diego Zoo on December 19th","p":"2026-12-07T20:13Z","fs":"2026-12-07T21:04Z","t":"2026-12-07T20:13Z","s":6,"g":{"fit":["city:San Diego","topic:zoo,holiday,holiday lights"],"novelty":["published<24h"],"actionable":["date:december 19th","place:san diego zoo"]},"e":["san diego zoo"]},
+    {"k":"537cd94c3631","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/07/former-san-antonio-boxing-coach-sentenced-to-life-in-prison-for-sexual-abuse-of-a-child/","h":"Former San Antonio boxing coach sentenced to life in prison for sexual abuse of a child","p":"2026-12-07T20:09Z","fs":"2026-12-07T21:04Z","t":"2026-12-07T20:09Z","s":4,"g":{"fit":["city:San Antonio","family:child"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"c665232c254b","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/american-girl-looking-back-exhibition-new-york-historical/","h":"American Girl turns 40 with a major NYC museum exhibition in 2027","p":"2026-12-07T19:29Z","fs":"2026-12-07T20:04Z","t":"2026-12-07T19:29Z","s":4,"g":{"fit":["city:New York City","topic:museum"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"98ee5e3ab78c","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/sports/matchups-set-for-poinsettia-bowl-and-holiday-bowl-at-snapdragon-stadium","h":"Matchups set for Poinsettia Bowl and Holiday Bowl at Snapdragon Stadium","p":"2026-12-07T19:11Z","fs":"2026-12-07T20:04Z","t":"2026-12-07T19:11Z","s":7,"g":{"fit":["city:San Diego (local outlet)","topic:holiday"],"novelty":["announced","published<24h"],"actionable":["date:dec. 23","place:snapdragon stadium"]},"e":["snapdragon stadium"],"f":"t-019bbb21dd","pr":"normal"},
     {"k":"973c0d97a72a","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (things to do)","u":"https://www.ksat.com/texas-eats/2026/12/07/kicking-off-the-season-of-giving-donation-drive-at-pinstack/","h":"Kicking off the Season of Giving Donation Drive at Pinstack","p":"2026-12-07T18:43Z","fs":"2026-12-07T20:04Z","t":"2026-12-07T18:43Z","s":5,"g":{"fit":["city:San Antonio (local outlet)","topic:holiday"],"novelty":["new","published<24h"],"actionable":[]}},
@@ -499,10 +503,6 @@
     {"k":"31e1e52d980c","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/07/dollars-sense-holiday-returns-arent-always-free/","h":"Dollars & Sense: Holiday returns aren't always free","p":"2026-12-07T13:04Z","fs":"2026-12-07T15:04Z","t":"2026-12-07T13:04Z","s":6,"g":{"fit":["city:Orlando (local outlet)","topic:holiday"],"novelty":["returns","published<24h"],"actionable":["price:free"]}},
     {"k":"fd564ed558bd","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/hochul-says-shell-raise-taxes-on-new-york-businesses-and-the-wealthy-to-fund-free-child-care","h":"Hochul says she'll raise taxes on New York businesses and the wealthy to fund free child care","p":"2026-12-07T12:59Z","fs":"2026-12-07T13:05Z","t":"2026-12-07T12:59Z","s":8,"g":{"fit":["city:New York City","family:child"],"novelty":["new","published<24h"],"actionable":["date:september 8","price:free"]},"f":"t-b269884668","pr":"normal"},
     {"k":"c8e77d65f025","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/founder-of-she-did-that-holiday-bazaar-shares-gift-ideas-previews-this-years-event/","h":"Founder of She Did That. Holiday Bazaar shares gift ideas, previews this year's event","p":"2026-12-07T12:43Z","fs":"2026-12-07T13:05Z","t":"2026-12-07T12:43Z","s":5,"g":{"fit":["city:New York City (local outlet)","topic:holiday"],"novelty":["this year","2026","published<24h"],"actionable":[]}},
-    {"k":"24490796c800","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/national/2026/12/americans-observe-the-85th-anniversary-of-pearl-harbor-attack-that-thrust-the-us-into-wwii/","h":"Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII","p":"2026-12-07T11:47Z","fs":"2026-12-07T13:05Z","t":"2026-12-07T11:47Z","s":6,"g":{"fit":["city:Washington DC (local outlet)","topic:museum"],"novelty":["new","published<24h"],"actionable":["place:national world war ii museum"]},"e":["national world war ii museum"]},
-    {"k":"7df4d3ca2666","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/dc/2026/12/shining-a-spotlight-on-jewish-history-at-the-national-menorah-lighting/","h":"Shining a spotlight on Jewish history at the National Menorah Lighting","p":"2026-12-07T10:50Z","fs":"2026-12-07T13:05Z","t":"2026-12-07T10:50Z","s":6,"g":{"fit":["city:Washington DC (local outlet)","topic:menorah,hanukkah,chanukah"],"novelty":["new","this year","published<24h"],"actionable":["place:national menorah lighting"]},"e":["national menorah lighting"]},
-    {"k":"178dbed476b5","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/menorah-lighting-and-concert-at-grand-army-plaza-in-brooklyn/","h":"Menorah lighting and concert at Grand Army Plaza in Brooklyn","p":"2026-12-07T05:40Z","fs":"2026-12-07T07:04Z","t":"2026-12-07T05:40Z","s":5,"g":{"fit":["city:New York City","topic:menorah,hanukkah"],"novelty":["published<24h"],"actionable":["place:grand army plaza"]},"e":["grand army plaza"]},
-    {"k":"11aee4ad80f0","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/news/education/montgomery-county-schools-seek-community-input-as-closure-consolidation-study-continues/65-b4a203b5-bcb8-4516-b48e-fa7af93b3294","h":"Montgomery County schools seek community input as closure and consolidation study continues","p":"2026-12-07T05:02Z","fs":"2026-12-07T07:04Z","t":"2026-12-07T05:02Z","s":3,"g":{"fit":["city:Washington DC (local outlet)","family:families"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"2eadc9488f7c","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/sports/sdsu-to-play-unlv-in-hawaii-bowl-on-christmas-eve","h":"SDSU to play UNLV in Hawaii Bowl on Christmas Eve","p":"2026-12-07T01:49Z","fs":"2026-12-07T07:04Z","t":"2026-12-07T01:49Z","s":5,"g":{"fit":["city:San Diego","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}}
+    {"k":"24490796c800","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/national/2026/12/americans-observe-the-85th-anniversary-of-pearl-harbor-attack-that-thrust-the-us-into-wwii/","h":"Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII","p":"2026-12-07T11:47Z","fs":"2026-12-07T13:05Z","t":"2026-12-07T11:47Z","s":6,"g":{"fit":["city:Washington DC (local outlet)","topic:museum"],"novelty":["new","published<24h"],"actionable":["place:national world war ii museum"]},"e":["national world war ii museum"]}
   ]
 }
