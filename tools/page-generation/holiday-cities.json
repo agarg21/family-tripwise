@@ -4534,6 +4534,13 @@
             }
           ]
         }
+      ],
+      "snow_links": [
+        [
+          "../ski/skiing-near-washington-dc-with-kids.html",
+          "Skiing near Washington, DC with kids",
+          "a winter day out, with kids' lesson ages and lift ticket prices"
+        ]
       ]
     },
     "new-york-city": {
@@ -6394,7 +6401,14 @@
       ],
       "hero_slug": "rockefeller-center-christmas-snow",
       "hero_alt": "The Rockefeller Center Christmas tree at night, seen down a snowy promenade lined with lit angels and snow-covered shrubs",
-      "hero_place": "Rockefeller Center in December 2020, an older photo, not this season."
+      "hero_place": "Rockefeller Center in December 2020, an older photo, not this season.",
+      "snow_links": [
+        [
+          "../ski/snow-tubing-near-new-york-city-with-kids.html",
+          "Snow tubing near New York City with kids",
+          "a winter day out, with height rules and prices"
+        ]
+      ]
     },
     "chicago": {
       "place": "Chicago",
@@ -7670,7 +7684,14 @@
       "hero_narrow": true,
       "answer_note": "estimate for the {n} priced outings; some are starting prices, so you may pay more. Skate rental and Museum of Science and Industry admission aren't included.",
       "table_note": "Estimates, not quotes; we don't know whether tax or fees are added.",
-      "answer_free_limit": 4
+      "answer_free_limit": 4,
+      "snow_links": [
+        [
+          "../ski/skiing-near-chicago-with-kids.html",
+          "Skiing near Chicago with kids",
+          "a winter day out, with kids' lesson ages and lift ticket prices"
+        ]
+      ]
     },
     "boston": {
       "place": "Boston",
@@ -8576,6 +8597,13 @@
           "note": "a street parade, Fri and Sat to Dec 19, 6 p.m.",
           "until": "2026-12-19"
         }
+      ],
+      "snow_links": [
+        [
+          "../ski/skiing-near-las-vegas-with-kids.html",
+          "Skiing near Las Vegas with kids",
+          "a snow day out, with kids' lesson ages and lift ticket prices"
+        ]
       ]
     }
   }

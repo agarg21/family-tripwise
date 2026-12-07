@@ -849,7 +849,8 @@ export const activityPages = {
     clusterLinks: [
       ["Where to stay in Chicago", "Choose the lodging base before finalizing activities. Museum Campus, Loop, River North, Lincoln Park, and Hyde Park routes create different transit and reset patterns.", "../where-to-stay/chicago-with-kids.html", "Open where to stay in Chicago with kids"],
       ["Chicago family itinerary", "Turn one anchor, one flexible reset, meals, and weather backups into a realistic route instead of a museum checklist.", "../family-itinerary/chicago-with-kids.html", "Open the Chicago family itinerary"],
-      ["Chicago with teens", "Use the teen guide when architecture, art, food, skyline views, and older-child pacing matter more than younger-child play.", "./chicago-with-teens.html", "Open Chicago with teens"]
+      ["Chicago with teens", "Use the teen guide when architecture, art, food, skyline views, and older-child pacing matter more than younger-child play.", "./chicago-with-teens.html", "Open Chicago with teens"],
+      ["Skiing near Chicago", "For a winter day out of town, compare the family ski hills near Chicago by kids' lesson ages and lift ticket prices.", "../ski/skiing-near-chicago-with-kids.html", "Open skiing near Chicago with kids"]
     ],
     officialChecksEyebrow: "Before locking the day",
     officialChecksTitle: "Three checks that can change the shortlist",
@@ -1115,7 +1116,8 @@ export const activityPages = {
       ["Where to stay in Las Vegas", "Choose the hotel base before finalizing activities. Pool setup, smoke exposure, resort walking, fees, and room location can change the whole family plan.", "../where-to-stay/las-vegas-with-kids.html", "Open where to stay in Las Vegas with kids"],
       ["Family hotels in Las Vegas", "Compare named hotels by pool role, room setup, smoke and walking friction, rough nightly total, and the activity zone each property supports.", "../where-to-stay/las-vegas-family-hotels.html", "Compare Las Vegas family hotels"],
       ["Las Vegas family itinerary", "Turn pool time, one classic visual stop, and age-specific anchors into a realistic route instead of a Strip marathon.", "../family-itinerary/las-vegas-with-kids.html", "Open the Las Vegas family itinerary"],
-      ["Las Vegas with teens", "Use the teen guide when Red Rock, immersive exhibits, shows, food, and later evenings matter more than toddler pacing.", "../things-to-do/las-vegas-with-teens.html", "Open Las Vegas with teens"]
+      ["Las Vegas with teens", "Use the teen guide when Red Rock, immersive exhibits, shows, food, and later evenings matter more than toddler pacing.", "../things-to-do/las-vegas-with-teens.html", "Open Las Vegas with teens"],
+      ["Skiing near Las Vegas", "For a winter snow day, compare the ski hills near Las Vegas by kids' lesson ages and lift ticket prices.", "../ski/skiing-near-las-vegas-with-kids.html", "Open skiing near Las Vegas with kids"]
     ],
     visibleFaqs: true,
     faqs: [
@@ -1452,7 +1454,8 @@ export const activityPages = {
     clusterLinks: [
       ["New York City with teens", "Use the specialist when an older child should choose the skyline, media, art, live-performance, sports, or neighborhood anchor and the exact age, ticket, sensory, or evening rule matters.", "./new-york-city-with-teens.html", "Open New York City with teens"],
       ["Where to stay in New York City", "Choose the base before final activity order. Upper West Side, Midtown, Downtown, Brooklyn, and Queens create different transport and reset patterns; named hotels remain a separate comparison job.", "../where-to-stay/new-york-city-with-kids.html", "Compare New York City stay areas"],
-      ["New York City family itinerary", "Turn one activity anchor, one flexible block, meals, and a weather swap into a realistic one-, two-, or three-day sequence.", "../family-itinerary/new-york-city-with-kids.html", "Build the New York City family itinerary"]
+      ["New York City family itinerary", "Turn one activity anchor, one flexible block, meals, and a weather swap into a realistic one-, two-, or three-day sequence.", "../family-itinerary/new-york-city-with-kids.html", "Build the New York City family itinerary"],
+      ["Snow tubing near New York City", "For a winter day out of the city, compare snow tubing parks by minimum height, riding with a parent and price for a family of 4.", "../ski/snow-tubing-near-new-york-city-with-kids.html", "Open snow tubing near New York City with kids"]
     ],
     officialChecksEyebrow: "Before locking the day",
     officialChecksTitle: "Four checks that can change the shortlist",
@@ -1882,7 +1885,8 @@ export const itineraryPages = {
       ["Choose the main stop", "Compare 12 current choices by age, weather, cost, pace, and planning friction before placing one into the day.", "../things-to-do/chicago-with-kids.html", "Open Chicago things to do with kids"],
       ["Give teens one real choice", "Use the older-kid guide when architecture, science, art, skyline, sports, movement, immersive media, or comedy should shape the route.", "../things-to-do/chicago-with-teens.html", "Open Chicago with teens"],
       ["Choose the stay area", "Compare River North, Streeterville, Lincoln Park, the Loop, and South Loop before assuming a map pin reflects the daily effort.", "../where-to-stay/chicago-with-kids.html", "Compare Chicago stay areas"],
-      ["Compare named hotels", "Use the ten-hotel page for rough nightly totals, room setup, pool role, official facts, sampled online-review themes, and maps.", "../where-to-stay/chicago-family-hotels.html", "Compare Chicago family hotels"]
+      ["Compare named hotels", "Use the ten-hotel page for rough nightly totals, room setup, pool role, official facts, sampled online-review themes, and maps.", "../where-to-stay/chicago-family-hotels.html", "Compare Chicago family hotels"],
+      ["Add a ski day", "For a winter trip, compare the family ski hills near Chicago by kids' lesson ages and lift ticket prices before swapping out a city day.", "../ski/skiing-near-chicago-with-kids.html", "Open skiing near Chicago with kids"]
     ],
     answerBox: {
       id: "chicago-itinerary-answer",
@@ -2023,7 +2027,8 @@ export const itineraryPages = {
       ["Choose your main stops", "Compare 12 current choices by age, heat, rain, budget, nap fit, and planning friction before placing one into the day.", "../things-to-do/las-vegas-with-kids.html", "Open Las Vegas things to do with kids"],
       ["Give teens one real choice", "Use the older-kid guide when a thrill, desert, immersive, skyline, history, or game stop should shape the route.", "../things-to-do/las-vegas-with-teens.html", "Open Las Vegas with teens"],
       ["Choose the base type", "Compare Center Strip, South Strip, suite, west-side, and Downtown bases before assuming the map reflects the daily effort.", "../where-to-stay/las-vegas-with-kids.html", "Compare Las Vegas stay bases"],
-      ["Compare named hotels", "Use the ten-hotel page for rough nightly totals, room setup, pool role, official facts, recent online-review themes, and maps.", "../where-to-stay/las-vegas-family-hotels.html", "Compare Las Vegas family hotels"]
+      ["Compare named hotels", "Use the ten-hotel page for rough nightly totals, room setup, pool role, official facts, recent online-review themes, and maps.", "../where-to-stay/las-vegas-family-hotels.html", "Compare Las Vegas family hotels"],
+      ["Add a snow day", "For a winter trip, compare the ski hills near Las Vegas by kids' lesson ages and lift ticket prices before giving one day to the mountains.", "../ski/skiing-near-las-vegas-with-kids.html", "Open skiing near Las Vegas with kids"]
     ],
     answerBox: {
       id: "las-vegas-itinerary-answer",
@@ -2178,7 +2183,8 @@ export const itineraryPages = {
       ["Choose the main stop", "Compare 12 current choices by age, weather, cost and pace before placing one into the day.", "../things-to-do/new-york-city-with-kids.html", "Open New York City things to do with kids"],
       ["Give teens one real choice", "Use the older-kid guide when skyline, theatre, sports, art, food or a photo payoff should shape the day.", "../things-to-do/new-york-city-with-teens.html", "Open New York City with teens"],
       ["Choose the stay area", "Compare Upper West Side, Midtown, Downtown/Tribeca, Brooklyn and Long Island City by how far each day's trip back is.", "../where-to-stay/new-york-city-with-kids.html", "Compare New York City stay areas"],
-      ["Compare named hotels", "Use the 12-hotel page for rough nightly totals, room setup, official facts, sampled online-review themes and maps.", "../where-to-stay/new-york-city-family-hotels.html", "Compare New York City family hotels"]
+      ["Compare named hotels", "Use the 12-hotel page for rough nightly totals, room setup, official facts, sampled online-review themes and maps.", "../where-to-stay/new-york-city-family-hotels.html", "Compare New York City family hotels"],
+      ["Add a snow tubing day", "For a winter day out, compare snow tubing parks near New York City by minimum height, riding with a parent and price.", "../ski/snow-tubing-near-new-york-city-with-kids.html", "Open snow tubing near New York City with kids"]
     ],
     answerBox: {
       id: "new-york-city-itinerary-answer",

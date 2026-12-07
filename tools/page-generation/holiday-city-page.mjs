@@ -366,7 +366,7 @@ ${also.length ? `      <section class="container page-section" aria-labelledby="
           <li><a href="${e(city.things_href ?? `../things-to-do/${slug}-with-kids.html`)}">${e(city.things_label ?? `Things to do in ${city.place} with kids`)}</a>, all year</li>
           <li><a href="${e(city.stay_href ?? `../where-to-stay/${slug}-with-kids.html`)}">${e(city.stay_label ?? `Where to stay in ${city.place} with kids`)}</a></li>
           <li><a href="./theme-park-christmas-events-with-kids.html">Theme park Christmas events, compared</a></li>
-        </ul>
+${(city.snow_links ?? []).map(([href, label, note]) => `          <li><a href="${e(href)}">${e(label)}</a>${note ? `: ${e(note)}` : ""}</li>\n`).join("")}        </ul>
       </section>
       <section class="container trust-panel" aria-label="How we check">
         <p><strong>How we check:</strong> we read organizer or official tourism pages on the date shown, and say so when a fact comes only from a news report. ${e(city.check_note)} We have not been to these events.${anyCost ? " Family figures add the published prices for 2 adults and 2 kids." : ""}</p>

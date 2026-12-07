@@ -94,15 +94,15 @@
       "lastmod": "2026-12-07"
     },
     "holidays/washington-dc-christmas-with-kids.html": {
-      "sha256": "01bdc48d01d3e6d8122a065a1daf5aa57d7583cc96051c5bc32738655c8d40a8",
+      "sha256": "c10b0f369ad00f28a2133829eac370ac0d2cdb22f602e0fc94dee1ad7d4e854a",
       "lastmod": "2026-12-07"
     },
     "holidays/new-york-city-christmas-with-kids.html": {
-      "sha256": "63b3a34dcb9d54fc641a28e9e5a814b5573a5574bb3609cb00c5376c05548669",
+      "sha256": "7deda22b247c712a7c3b9dcc79c549c1905bea71e7533f739c8ca86d02aa1d0e",
       "lastmod": "2026-12-07"
     },
     "holidays/chicago-christmas-with-kids.html": {
-      "sha256": "6771878343cb6002db66ae04de11c8a4cd6eb31f6d0f797e815ed05e016c0f70",
+      "sha256": "ffdd44efd94d04c90c024a1c40e036c770ddb7f0f0cef17b74918b7117a76898",
       "lastmod": "2026-12-07"
     },
     "holidays/boston-christmas-with-kids.html": {
@@ -110,7 +110,7 @@
       "lastmod": "2026-12-06"
     },
     "holidays/las-vegas-christmas-with-kids.html": {
-      "sha256": "eea3a3a5fa32a2a4e1ccefe8b903175198d31f6d443e51536d8fc729c09853d7",
+      "sha256": "8b3c4646ab2830f5f3e1773bb6b16d97635130e6f8bc86acbb25e2f3ffe4de3e",
       "lastmod": "2026-12-07"
     },
     "ski/skiing-near-new-york-city-with-kids.html": {
@@ -502,8 +502,8 @@
       "lastmod": "2026-11-29"
     },
     "family-itinerary/washington-dc-with-kids.html": {
-      "sha256": "56502bd8ddc72d6433f4263dd6c33d152db1973dc4032e8a6dfdf5f615d6a334",
-      "lastmod": "2026-12-04"
+      "sha256": "f964b50a447a0907352c69ca3caaea0c423802eea0e4243e515c1c03a9ea2663",
+      "lastmod": "2026-12-07"
     },
     "where-to-stay/boston-family-hotels.html": {
       "sha256": "37568a22dc7cc0ea25c12d836d9751258e81b9196dbed15b8dfbfeb662e6781c",
@@ -562,16 +562,16 @@
       "lastmod": "2026-11-29"
     },
     "things-to-do/chicago-with-kids.html": {
-      "sha256": "e72988bd2fc62df625c21d923d72660ad6680487fccd324d63116fd2f89aa0cb",
-      "lastmod": "2026-11-29"
+      "sha256": "4edd4383554aa7b4e278851ea1637c0b262e333d0f6a098e9718bbd833ec9909",
+      "lastmod": "2026-12-07"
     },
     "where-to-stay/chicago-with-kids.html": {
       "sha256": "1bb261e741264785080f03846ca3f8aada41f269c537fcd850f7027229c0450e",
       "lastmod": "2026-11-29"
     },
     "family-itinerary/chicago-with-kids.html": {
-      "sha256": "38b0833f09c51e0bc2cdcee67986cab14f560e29828c9f1e96f0602fc23583f5",
-      "lastmod": "2026-11-29"
+      "sha256": "e0be5b173d89899451cc9a742d7bb478de4b9b6e088ed1846a1eccce1c8798b8",
+      "lastmod": "2026-12-07"
     },
     "things-to-do/san-antonio-with-kids.html": {
       "sha256": "9cdce1a9b1e7d75ea229e3cab2db76324c9981cc4480d6efa531a646d7e22e9e",
@@ -598,28 +598,28 @@
       "lastmod": "2026-12-04"
     },
     "things-to-do/las-vegas-with-kids.html": {
-      "sha256": "00eb264ef512447576fb28849b048299af27520516202a779b07f17959f327b3",
-      "lastmod": "2026-11-29"
+      "sha256": "5b4f664e76b04aa426ab7d17d5a755d7a914b9bbb7d1bdf16eaf234284eefe2b",
+      "lastmod": "2026-12-07"
     },
     "where-to-stay/las-vegas-with-kids.html": {
       "sha256": "97e905277560b321b2936ba9f4e510e6cc1a43f55e8b086d85fda6486e9c76ea",
       "lastmod": "2026-12-04"
     },
     "family-itinerary/las-vegas-with-kids.html": {
-      "sha256": "031e274ccbab48a6479fe885c9fa4df479c00f5cc89ccfb6487fdc7c2e339dd1",
-      "lastmod": "2026-11-29"
+      "sha256": "9843a88635013bcf65c91665b0c772c424956a4383dfd3d52635c246cdf734b2",
+      "lastmod": "2026-12-07"
     },
     "things-to-do/new-york-city-with-kids.html": {
-      "sha256": "1b2a4e71c298858a054c53ce18a6c95c5199b46782ffe93fc4f1915f0392e127",
-      "lastmod": "2026-11-29"
+      "sha256": "16025fc621b177b3563ddc05fd004a6f7439bb9be5f5775582be8a8b88894f22",
+      "lastmod": "2026-12-07"
     },
     "where-to-stay/new-york-city-with-kids.html": {
       "sha256": "c42a16de059ba4ef8cbcd39ef8f2a50c9762d445fa9420601da09ad60d1e270b",
       "lastmod": "2026-12-04"
     },
     "family-itinerary/new-york-city-with-kids.html": {
-      "sha256": "ae87bc2b992508b411a4d5349eb28a60e52b20293d77ffc8e9e05f9d32f37696",
-      "lastmod": "2026-11-29"
+      "sha256": "199704cb38ca42b77e25fda27638f3ddab3acfabad2e86492d3ee4cbe65e142c",
+      "lastmod": "2026-12-07"
     },
     "things-to-do/chicago-with-teens.html": {
       "sha256": "81313163ae260d676f1dd8b425fd976f91e234e005d174a772a969db1dd04c5a",

@@ -228,6 +228,7 @@ ${dcVenues.map(dcVenueCard).join("\n")}
           <h2>Choose the room before the route</h2>
         </div>
         <p>A midday rest only works if the room is close enough and fits everyone. Compare room setups and kitchens in the <a href="../where-to-stay/washington-dc-family-hotels.html">Washington DC family hotels guide</a>, and read its <a href="../where-to-stay/washington-dc-family-hotels.html#rest">museum-rest notes</a> before planning a room return.</p>
+        <p>Winter trip? Compare the <a href="../ski/skiing-near-washington-dc-with-kids.html">family ski hills near Washington, DC</a> by kids' lesson ages and lift ticket prices before giving one day to the slopes.</p>
       </section>
     </main>`;
   return withLinkPreview(`<!doctype html>
