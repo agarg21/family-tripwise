@@ -1142,7 +1142,24 @@
           "extra": "Parking in downtown lots and garages; we saw no price. The city suggests SunRail, rideshare or the free LYMMO.",
           "extra_stale": "Parking in downtown lots and garages; we saw no price. The city suggests SunRail, rideshare or the free LYMMO.",
           "extra_label": "Getting there",
-          "watch": "Santa is first come: you scan a QR code on site to join the line, and it may close before 9 p.m. The city's page shows both 9 and 9:30 p.m. as the end. Free movies run on the East Lawn Dec 5, 12 and 19 at 7 p.m. We found no stroller rules.",
+          "watch": [
+            "Santa is first come: you scan a QR code on site to join the line, and it may close before 9 p.m. The city's page shows both 9 and 9:30 p.m. as the end.",
+            {
+              "text": "Free movies run on the East Lawn Dec 5, 12 and 19 at 7 p.m.",
+              "until": "2026-12-05"
+            },
+            {
+              "text": "Free movies run on the East Lawn Dec 12 and 19 at 7 p.m.",
+              "from": "2026-12-06",
+              "until": "2026-12-12"
+            },
+            {
+              "text": "Free movie on the East Lawn Dec 19 at 7 p.m.",
+              "from": "2026-12-13",
+              "until": "2026-12-19"
+            },
+            "We found no stroller rules."
+          ],
           "observed_on": "2026-12-04",
           "sources": [
             {
@@ -1344,7 +1361,23 @@
           "table_when": "Nov 29 to Dec 21, mostly Fri to Sun",
           "answer_when": "Nov 29 to Dec 21",
           "figure_note_priced": "entry fee and event prices in Ticket details",
-          "cost_priced": "Wekiva Island lists a $5 admission fee but doesn't say if it is per person or per car. Ornament decorating with the elves and making reindeer feed with Mrs. Claus are $15, stories with Mrs. Claus $10, and Donuts with Santa (Sun Dec 6 and 20, 9 to 11 a.m.) $15; each includes cocoa (read Nov 26).",
+          "cost_priced": [
+            "Wekiva Island lists a $5 admission fee but doesn't say if it is per person or per car.",
+            {
+              "text": "Ornament decorating with the elves and making reindeer feed with Mrs. Claus are $15, stories with Mrs. Claus $10, and Donuts with Santa (Sun Dec 6 and 20, 9 to 11 a.m.) $15; each includes cocoa (read Nov 26).",
+              "until": "2026-12-06"
+            },
+            {
+              "text": "Ornament decorating with the elves and making reindeer feed with Mrs. Claus are $15, stories with Mrs. Claus $10, and Donuts with Santa (Sun Dec 20, 9 to 11 a.m.) $15; each includes cocoa (read Nov 26).",
+              "from": "2026-12-07",
+              "until": "2026-12-20"
+            },
+            {
+              "text": "Ornament decorating with the elves and making reindeer feed with Mrs. Claus are $15 and stories with Mrs. Claus $10; each includes cocoa (read Nov 26).",
+              "from": "2026-12-21",
+              "until": "2026-12-21"
+            }
+          ],
           "cost_note": "Select events need an extra ticket, booked on the island's FareHarbor page. The page doesn't say if the Santa visit, movies or tree lighting cost extra.",
           "kids": [
             {
@@ -1354,6 +1387,16 @@
             "Visit Santa in his Workshop and Mrs. Claus in her bakery; nightly \"snow\" flurries and a 30-foot tree",
             {
               "text": "Outdoor movies 7 to 9 p.m. (no price listed): The Polar Express Dec 6, The Grinch Dec 13 (Grinch visit 1 to 5 p.m.), A Christmas Carol Dec 20",
+              "until": "2026-12-06"
+            },
+            {
+              "text": "Outdoor movies 7 to 9 p.m. (no price listed): The Grinch Dec 13 (Grinch visit 1 to 5 p.m.), A Christmas Carol Dec 20",
+              "from": "2026-12-07",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Outdoor movie 7 to 9 p.m. (no price listed): A Christmas Carol Dec 20",
+              "from": "2026-12-14",
               "until": "2026-12-20"
             },
             {
@@ -1363,7 +1406,34 @@
           ],
           "extra": "Event tickets and food. We saw no parking price.",
           "extra_label": "Costs extra",
-          "watch": "The page has no year on its schedule (its copyright reads 2026). Only Dec 6, 11, 12 and 13 say \"with Santa\"; other Workshop lines just say open. No age, stroller or rain rules posted.",
+          "watch": [
+            "The page has no year on its schedule (its copyright reads 2026).",
+            {
+              "text": "Only Dec 6, 11, 12 and 13 say \"with Santa\"; other Workshop lines just say open.",
+              "until": "2026-12-06"
+            },
+            {
+              "text": "Only Dec 11, 12 and 13 say \"with Santa\"; other Workshop lines just say open.",
+              "from": "2026-12-07",
+              "until": "2026-12-11"
+            },
+            {
+              "text": "Only Dec 12 and 13 say \"with Santa\"; other Workshop lines just say open.",
+              "from": "2026-12-12",
+              "until": "2026-12-12"
+            },
+            {
+              "text": "Only Dec 13 says \"with Santa\"; other Workshop lines just say open.",
+              "from": "2026-12-13",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "No remaining Workshop date says \"with Santa\"; the lines just say open.",
+              "from": "2026-12-14",
+              "until": "2026-12-21"
+            },
+            "No age, stroller or rain rules posted."
+          ],
           "observed_on": "2026-11-26",
           "sources": [
             {
@@ -1376,7 +1446,37 @@
           "id": "southern-hill-christmas-festival",
           "name": "Christmas Festival at Southern Hill Farms",
           "place": "Southern Hill Farms, 16651 Schofield Road, Clermont (west of Orlando)",
-          "dates": "Sat and Sun Dec 5, 6, 12, 13, 19 and 20, 2026, 1 to 8 p.m.",
+          "dates": [
+            {
+              "text": "Sat and Sun Dec 5, 6, 12, 13, 19 and 20, 2026, 1 to 8 p.m.",
+              "until": "2026-12-05"
+            },
+            {
+              "text": "Sat and Sun Dec 6, 12, 13, 19 and 20, 2026, 1 to 8 p.m.",
+              "from": "2026-12-06",
+              "until": "2026-12-06"
+            },
+            {
+              "text": "Sat and Sun Dec 12, 13, 19 and 20, 2026, 1 to 8 p.m.",
+              "from": "2026-12-07",
+              "until": "2026-12-12"
+            },
+            {
+              "text": "Sat and Sun Dec 13, 19 and 20, 2026, 1 to 8 p.m.",
+              "from": "2026-12-13",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Sat and Sun Dec 19 and 20, 2026, 1 to 8 p.m.",
+              "from": "2026-12-14",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "Sun Dec 20, 2026, 1 to 8 p.m.",
+              "from": "2026-12-20",
+              "until": "2026-12-20"
+            }
+          ],
           "start_on": "2026-12-05",
           "end_on": "2026-12-20",
           "table_when": "Weekends, Dec 5 to 20, 1 to 8 p.m.",
@@ -1392,6 +1492,11 @@
             "Santa 1:30 to 5:30 p.m., snow showers, petting zoo and playground",
             {
               "text": "Holiday movie nightly at 6:30 p.m. (Dec 5: How the Grinch Stole Christmas)",
+              "until": "2026-12-05"
+            },
+            {
+              "text": "Holiday movie nightly at 6:30 p.m.",
+              "from": "2026-12-06",
               "until": "2026-12-20"
             }
           ],
@@ -1418,7 +1523,37 @@
           "id": "gatorland-ho-down",
           "name": "Holiday Ho, Ho, Ho-Down",
           "place": "Gatorland, south Orlando",
-          "dates": "Sat and Sun Dec 5, 6, 12, 13, 19 and 20, 2026",
+          "dates": [
+            {
+              "text": "Sat and Sun Dec 5, 6, 12, 13, 19 and 20, 2026",
+              "until": "2026-12-05"
+            },
+            {
+              "text": "Sat and Sun Dec 6, 12, 13, 19 and 20, 2026",
+              "from": "2026-12-06",
+              "until": "2026-12-06"
+            },
+            {
+              "text": "Sat and Sun Dec 12, 13, 19 and 20, 2026",
+              "from": "2026-12-07",
+              "until": "2026-12-12"
+            },
+            {
+              "text": "Sat and Sun Dec 13, 19 and 20, 2026",
+              "from": "2026-12-13",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Sat and Sun Dec 19 and 20, 2026",
+              "from": "2026-12-14",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "Sun Dec 20, 2026",
+              "from": "2026-12-20",
+              "until": "2026-12-20"
+            }
+          ],
           "start_on": "2026-12-05",
           "end_on": "2026-12-20",
           "table_when": "Weekends, Dec 5 to 20",
@@ -1918,19 +2053,43 @@
           "id": "charlie-brown",
           "name": "A Charlie Brown Christmas: Live on Stage",
           "place": "Orlando Family Stage, Loch Haven Park",
-          "dates": "Nov 23 to Dec 27, 2026; relaxed show Dec 13, 2 p.m.",
+          "dates": [
+            {
+              "text": "Nov 23 to Dec 27, 2026; relaxed show Dec 13, 2 p.m.",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Nov 23 to Dec 27, 2026",
+              "from": "2026-12-14",
+              "until": "2026-12-27"
+            }
+          ],
           "start_on": "2026-11-23",
           "end_on": "2026-12-27",
           "table_when": "Nov 23 to Dec 27",
           "sensory_until": "2026-12-13",
           "kids": [
             "All ages; 90 minutes with an intermission",
-            "Relaxed performance Dec 13, 2 p.m."
+            {
+              "text": "Relaxed performance Dec 13, 2 p.m.",
+              "until": "2026-12-13"
+            }
           ],
           "extra": "We didn't see a parking price.",
           "extra_stale": "We didn't see a parking price.",
           "cost_note": "The theater's page doesn't list single-ticket prices.",
-          "watch": "Uses fog and haze effects. ASL-interpreted show Dec 5, audio-described Dec 19, both 2 p.m.",
+          "watch": [
+            "Uses fog and haze effects.",
+            {
+              "text": "ASL-interpreted show Dec 5, audio-described Dec 19, both 2 p.m.",
+              "until": "2026-12-05"
+            },
+            {
+              "text": "Audio-described show Dec 19, 2 p.m.",
+              "from": "2026-12-06",
+              "until": "2026-12-19"
+            }
+          ],
           "observed_on": "2026-11-04",
           "sources": [
             {

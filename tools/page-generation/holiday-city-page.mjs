@@ -37,7 +37,7 @@ export function validateHolidayCity(city) {
     for (const src of ev.sources ?? []) if (!/^https:\/\//.test(src.url ?? "") || !src.label) errors.push(`${ev.id}: source`);
     // Dollar text must be able to hide when the read goes stale.
     for (const key of ["cost_note", "watch", "dates", "figure_note_priced", "place", "table_when", "answer_when"]) if (/\$\d/.test(Array.isArray(ev[key]) ? ev[key].map((x) => (typeof x === "string" ? x : x.text)).join(" ") : ev[key] ?? "")) errors.push(`${ev.id}: ${key} holds a price`);
-    for (const key of ["watch", "extra", "cost_note", "dates", "table_when", "answer_when"]) for (const x of Array.isArray(ev[key]) ? ev[key] : []) if (typeof x !== "string" && (!x.text || !ISO.test(x.until ?? "") || (x.from && !(ISO.test(x.from) && x.from <= x.until)))) errors.push(`${ev.id}: ${key} part needs text and an ISO until`);
+    for (const key of ["watch", "extra", "cost_note", "cost_priced", "dates", "table_when", "answer_when"]) for (const x of Array.isArray(ev[key]) ? ev[key] : []) if (typeof x !== "string" && (!x.text || !ISO.test(x.until ?? "") || (x.from && !(ISO.test(x.from) && x.from <= x.until)))) errors.push(`${ev.id}: ${key} part needs text and an ISO until`);
     if (/\$\d/.test(Array.isArray(ev.extra) ? ev.extra.map((x) => (typeof x === "string" ? x : x.text)).join(" ") : ev.extra) && !ev.extra_stale) errors.push(`${ev.id}: extra needs extra_stale`);
     // A dated-part list must not run dry before the event ends (an empty When line or Ticket line).
     for (const key of ["dates", "cost_note", "extra", "watch", "table_when", "answer_when"]) if (Array.isArray(ev[key]) && (!ev[key].length || (ev[key].every((x) => typeof x !== "string") && ev[key].reduce((m, x) => (x.until > m ? x.until : m), "") < ev.end_on && ["dates", "cost_note", "extra", "table_when"].includes(key)))) errors.push(`${ev.id}: ${key} parts end before end_on`);
@@ -126,7 +126,7 @@ function figure(ev, today) {
   if (ev.cost_label) return `<p class="holiday-figure holiday-figure-text">${e(ev.cost_label)}<small>checked ${short(ev.observed_on)}</small></p>`;
   if (paidCard(ev, today)) return `<p class="holiday-figure">${range(ev)}<small>tickets for 4, estimate${ev.cost_basis ? `; ${e(ev.cost_basis)}` : " from published prices"}, ${checked}</small></p>`;
   // figure_note_priced: a short pointer to dated price text in the card details (cost_priced), shown only while that text shows.
-  if (!priced(ev) && ev.figure_note_priced && ev.cost_priced && fresh(ev, today)) return `<p class="holiday-figure holiday-figure-text">Check live<small>${e(ev.figure_note_priced)}</small></p>`;
+  if (!priced(ev) && ev.figure_note_priced && dated(ev.cost_priced, today) && fresh(ev, today)) return `<p class="holiday-figure holiday-figure-text">Check live<small>${e(ev.figure_note_priced)}</small></p>`;
   return `<p class="holiday-figure holiday-figure-text">Check live<small>${priced(ev) ? (ev.price_until && today > ev.price_until ? `the sale price we read on ${short(priceReadOn(ev))} showed only to ${short(ev.price_until)}; it may have ended` : `our last price check, ${short(priceReadOn(ev))}, is too old to show`) : `we couldn't read a price on ${short(ev.price_read_on ?? ev.observed_on)}`}</small></p>`;
 }
 const kidLine = (k, today) => {
@@ -151,7 +151,7 @@ function card(ev, today, compact = false) {
   const kids = ev.kids.map((k) => kidLine(typeof k === "string" ? k : { observed_on: ev.observed_on, ...k }, today)).filter(Boolean);
   // Every source carries its own "(read <date>)": no card-wide "unless noted" suffix (it read as a contradiction, 12-01 P3).
   const sources = ev.sources.map((s) => `<a href="${e(s.url)}">${e(s.label)}</a>`).join(" · ");
-  const details = `<p><strong>Ticket:</strong> ${isFresh && ev.cost_priced ? `${e(ev.cost_priced)} ` : ""}${e(dated(ev.cost_note, today))}</p>
+  const details = `<p><strong>Ticket:</strong> ${isFresh && dated(ev.cost_priced, today) ? `${e(dated(ev.cost_priced, today))} ` : ""}${e(dated(ev.cost_note, today))}</p>
             <p><strong>Good to know:</strong> ${e(dated(ev.watch, today))}${isFresh && ev.watch_priced ? ` ${e(ev.watch_priced)}` : ""}</p>
             <p class="holiday-source">${sources}${ev.sources.every((s) => /\(read /.test(s.label)) ? "" : ` (read ${short(ev.observed_on)} unless noted)`}</p>`;
   const body = `<p class="holiday-place">${e(ev.place)}</p>

@@ -76,12 +76,12 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   assert.match(html, /where-to-stay\/orlando-family-hotels\.html/);
   // Magic Show price re-read Dec 6 stays fresh to its last show (Jan 2).
   // On Dec 21 the only dollars left are on the Magic Show card, Wekiva Island's last listed day (read Nov 26;
-  // its card leaves after Dec 21), Dazzling Nights (re-read Dec 3, fresh to Jan 2: $35/$33 each, $136 for 4, $266 4-pack)
+  // its card leaves after Dec 21; Dec 21 drops the past donut line: "$15 and stories ... $10;"), Dazzling Nights (re-read Dec 3, fresh to Jan 2: $35/$33 each, $136 for 4, $266 4-pack)
   // and the Dec 3 re-read Costs extra lines (Now Snowing rides $15/$10/$7/$85, Gaylord parking $38/$55),
   // and Crayola (price re-read Dec 4, fresh to Jan 3: $30.99 each, $124 for 4; Gatorland's card ends Dec 20),
   // plus LEGOLAND Florida (tickets page read Dec 7: $69 online to Jan 3, $276 for 4, gate $129 = $516).
   const dec21 = holidayCityPage("orlando", data, "2026-12-21").match(/<main[\s\S]*<\/main>/)[0];
-  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$10", "$10,", "$124", "$129", "$136", "$15", "$15,", "$200", "$266.", "$276", "$30.99", "$33", "$35", "$35,", "$360", "$38", "$49.99", "$5", "$516", "$55", "$69", "$7", "$85", "$89.99"]);
+  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$10", "$124", "$129", "$136", "$15", "$200", "$266.", "$276", "$30.99", "$33", "$35", "$35,", "$360", "$38", "$49.99", "$5", "$516", "$55", "$69", "$7", "$85", "$89.99"]);
   // Wekiva Island: the admission fee has no stated unit, so it stays in Ticket details and the figure says Check live.
   const wek = holidayCityPage("orlando", data, "2026-11-26");
   assert.match(wek, /\$5 admission fee but doesn&#39;t say if it is per person or per car/);
@@ -916,4 +916,24 @@ test("Orlando Shakes Carol card drops passed show notes (Dec 6 read)", () => {
   assert.doesNotMatch(card("2026-12-18"), /Dec 17/);
   assert.match(card("2026-12-24"), /ticket calendar for your date/);
   assert.doesNotMatch(card("2026-12-24"), /Dec 23 at/);
+});
+
+test("Orlando single past dates step down (Dec 7 sweep): Wekiva movies, Santa days and donuts, farm and Gatorland weekends, Lake Eola movies, Charlie Brown ASL", () => {
+  const card = (id, d) => holidayCityPage("orlando", undefined, d).match(new RegExp(`id="${id}"[\\s\\S]*?<\\/article>`))[0];
+  const wk = card("wekiva-winter-wonderland", "2026-12-07");
+  assert.doesNotMatch(wk, /Polar Express Dec 6|Dec 6, 11|Dec 6 and 20/);
+  assert.match(wk, /The Grinch Dec 13/);
+  assert.match(wk, /Only Dec 11, 12 and 13 say/);
+  assert.match(wk, /Donuts with Santa \(Sun Dec 20, 9 to 11 a\.m\.\) \$15/);
+  assert.match(card("wekiva-winter-wonderland", "2026-12-06"), /Polar Express Dec 6/);
+  assert.doesNotMatch(card("wekiva-winter-wonderland", "2026-12-14"), /Grinch Dec 13|Only Dec/);
+  assert.match(card("wekiva-winter-wonderland", "2026-12-14"), /No remaining Workshop date says &quot;with Santa&quot;/);
+  assert.doesNotMatch(card("charlie-brown", "2026-12-14"), /Dec 13/);
+  assert.match(card("charlie-brown", "2026-12-13"), /relaxed show Dec 13, 2 p\.m\./);
+  assert.match(card("southern-hill-christmas-festival", "2026-12-07"), /Sat and Sun Dec 12, 13, 19 and 20, 2026, 1 to 8 p\.m\./);
+  assert.doesNotMatch(card("southern-hill-christmas-festival", "2026-12-07"), /Dec 5: How the Grinch/);
+  assert.match(card("gatorland-ho-down", "2026-12-20"), /Sun Dec 20, 2026/);
+  assert.match(card("lake-eola", "2026-12-07"), /East Lawn Dec 12 and 19 at 7 p\.m\./);
+  assert.match(card("lake-eola", "2026-12-07"), /Santa is first come[\s\S]*We found no stroller rules\./);
+  assert.match(card("charlie-brown", "2026-12-07"), /Uses fog and haze effects\. Audio-described show Dec 19, 2 p\.m\./);
 });
