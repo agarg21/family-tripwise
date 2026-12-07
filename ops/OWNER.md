@@ -44,8 +44,8 @@ Approved.
 - D65 (11-30): Approved: ski pages show lift prices per adult and per kid, not family sums.
 - D61 (11-29): Approved: NWS snow forecast on live resort conditions pages from the snowcam feed `forecast` block (spec in resort-conditions-pages.md).
 - D62 (11-29): Approved: the snowcam operator owns resort conditions data and monitoring (cam reads, forecast, status reads, resort facts drafts, new resorts); this operator owns the pages. Data feedback -> ops/data-requests.md (AGENTS.md).
-- D66 (12-02): Approved: authority plan, docs/plan/authority-2026-12.md (new data URLs; owner sends each pitch).
-- D67 (12-07): Approved: holiday study keeps a dated past-results section after each holiday, framed as next-year planning (exception to the 7-day/past-stay rule for that page only).
+- D66 (12-02): Approved: authority plan, docs/plan/authority-2026-12.md.
+- D67 (12-07): Approved: holiday study keeps dated past results (study page only).
 
 ## Owner tasks
 - T4: join Source of Sources, Qwoted (D66).
