@@ -1,0 +1,6 @@
+# Trend and hold leads checked 2026-12-07 (08:04Z run)
+
+| Lead | Source (read 2026-12-07) | Observed | Decision |
+|---|---|---|---|
+| Wicker Park's Indoor Farmer's Market (flag t-24df38c331) | choosechicago.com/event/series/wicker-parks-indoor-farmers-market/ (tourism board listing) | Sundays Dec 6, 2026 to Mar 7, 2027, "second winter season"; Royal Palms Shuffleboard Club, 1750 N. Milwaukee Ave.; listing hours 10 a.m.-6 p.m.; "free, family-friendly programming" (no detail); organiser not named; no holiday programming | Not built: a weekly winter farmers market with no named kids or holiday programming does not fit the Chicago Christmas page or /this-week/ bar. Flag closed. |
+| Union Square Holiday Market, NYC (HOLDS line, Secret NYC lead 11-28) | unionsquarenyc.org release "Urbanspace Announces 2026 Holiday Market Schedule..." (dated Nov 30) | "November 12 – December 24"; "hundreds of local makers, artisans and food vendors"; weekly Made in NYC vendor; wine and beer; no hours, admission, kids or stroller notes | Dates now official. Hours page urbanspacemarkets.com/pages/market-hours-info: fetch not granted (no retry). nyctourism.com Urbanspace page: "open daily from mid-November through December 24", no year, no hours. Still held: no card without official hours and free-entry wording. |
