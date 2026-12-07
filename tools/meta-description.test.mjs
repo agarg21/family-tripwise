@@ -45,7 +45,7 @@ function htmlFiles(dir) {
   });
 }
 
-test("every indexable generated page has a meta description of at most 155 characters", () => {
+test("every indexable generated page has a meta description of at most 155 characters, never cut mid-thought", () => {
   const over = [];
   for (const file of htmlFiles(new URL("../site/", import.meta.url).pathname)) {
     const html = readFileSync(file, "utf8");
@@ -54,6 +54,8 @@ test("every indexable generated page has a meta description of at most 155 chara
     assert.ok(raw, `${file} has no meta description`);
     const text = raw.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
     if (len(text) > META_MAX) over.push(`${len(text)} ${file}`);
+    if (text.includes("…")) over.push(`cut mid-thought: ${file}`);
+    if (/\bUSD \d/.test(text)) over.push(`USD instead of $: ${file}`);
   }
   assert.deepEqual(over, []);
 });

@@ -19,7 +19,7 @@ const FREE_LICENCE = /^(?:CC0|Public domain|CC BY(?:-SA)? \d\.\d(?: [A-Za-z]+)?)
 /** Meta description at most 155 characters (Rhea picks 12-07 row 3): headline and deadline always, context first when it fits. */
 export function dealMeta(context, headline, tail) {
   const strip = (x) => String(x).trim().replace(/[.\s]+$/, "");
-  const full = `${strip(context)}. ${strip(headline)}. ${tail}`;
+  const full = context ? `${strip(context)}. ${strip(headline)}. ${tail}` : `${strip(headline)}. ${tail}`;
   if ([...full].length <= META_MAX) return full;
   const short = `${strip(headline)}. ${tail}`;
   if ([...short].length <= META_MAX) return short;
@@ -600,7 +600,7 @@ ${otherChecks(checks, check, today)}
     </main>`;
   return page({
     title: !ended && v.seo_title ? v.seo_title : `${v.page_title} | Family Tripwise`,
-    description: dealMeta(v.context, v.headline, `${ended ? endedLabel(check) : deadlineLabel(check)} ${longDate(check.expires_on)}.`),
+    description: dealMeta(v.context, check.meta_headline ?? v.headline, `${ended ? endedLabel(check) : deadlineLabel(check)} ${longDate(check.expires_on)}.`),
     canonical: dealPageUrl(check),
     path: dealPagePath(check),
     body,
@@ -1315,7 +1315,7 @@ ${otherChecks(checks, check, today)}
     </main>`;
   return page({
     title: `${check.title}: Family Deal Check | Family Tripwise`,
-    description: capMeta(check.headline),
+    description: check.meta_headline ? dealMeta("", check.meta_headline, `${ended ? endedLabel(check) : deadlineLabel(check)} ${longDate(check.expires_on)}.`) : capMeta(check.headline),
     canonical: dealPageUrl(check),
     path: dealPagePath(check),
     body

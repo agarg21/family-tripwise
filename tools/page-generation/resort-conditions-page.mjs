@@ -93,7 +93,6 @@ const ZONES = {
 export function conditionsMeta(name, kidsBits) {
   const kids = kidsBits ? "kids' lesson ages, " : "";
   const options = [
-    `Is ${name} open today? Our dated webcam read, the snow forecast, ${kids}adult and kid lift ticket prices, and links to ${name}${/s$/.test(name) ? "'" : "'s"} own cams.`,
     `Is ${name} open today? Our dated webcam read, the snow forecast, ${kids}adult and kid lift ticket prices, and links to its own cams.`,
     `Is ${name} open today? Our dated webcam read, snow forecast, ${kids}adult and kid lift ticket prices and its own cams.`
   ];
