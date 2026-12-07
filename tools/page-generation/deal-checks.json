@@ -3,7 +3,7 @@
   "checks": [
     {
       "id": "royal-caribbean-kids-sail-free",
-    "meta_headline": "Royal Caribbean: kids 12 and under sail free on select 3+ night sailings; every guest pays taxes, fees and port costs",
+      "meta_headline": "Royal Caribbean: kids 12 and under sail free on select 3+ night sailings; every guest pays taxes, fees and port costs",
       "og_card": "Kids 12 and under pay no cruise fare on select sailings; taxes, fees and port expenses still apply",
       "operator": "Royal Caribbean",
       "category": "Cruise",
@@ -60,7 +60,7 @@
     },
     {
       "id": "great-wolf-lodge-fall-flash-sale",
-    "meta_headline": "Great Wolf Lodge: up to 40% off rooms to Feb 11, 2027, priced for 2 guests; extra guests and activity passes cost more",
+      "meta_headline": "Great Wolf Lodge: up to 40% off rooms to Feb 11, 2027, priced for 2 guests; extra guests and activity passes cost more",
       "og_card": "Up to 40% off water park resort suites; activity passes and extra-guest fees cost extra",
       "operator": "Great Wolf Lodge",
       "category": "Water park resort",
@@ -842,7 +842,7 @@
     },
     {
       "id": "busch-gardens-williamsburg-2027-fun-card",
-    "meta_headline": "Busch Gardens Williamsburg: Feb–Sept 2027 visits plus Water Country USA, $113.99 a person",
+      "meta_headline": "Busch Gardens Williamsburg: Feb–Sept 2027 visits plus Water Country USA, $113.99 a person",
       "hub_deadline": "none in the official page text (checked November 20, 2026); banner file names say \"soon\", with no date.",
       "og_card": "$113.99 a person for unlimited 2027 visits to Busch Gardens Williamsburg and Water Country USA (Feb to Sept); parking extra",
       "operator": "Busch Gardens Williamsburg",
@@ -1086,7 +1086,7 @@
     },
     {
       "id": "margaritaville-at-sea-black-friday-early-access",
-    "meta_headline": "Margaritaville at Sea: 65% off fares, 3rd and 4th guests $0; all still pay taxes and port fees",
+      "meta_headline": "Margaritaville at Sea: 65% off; 3rd/4th guests $0 on select sailings; all pay taxes and port fees",
       "og_card": "A 65% off sale, and 3rd and 4th guests sail free on select sailings; taxes, fees and port expenses still apply",
       "operator": "Margaritaville at Sea",
       "category": "Cruise",
@@ -1157,7 +1157,7 @@
     },
     {
       "id": "norwegian-free-2nd-guest-3rd-4th-free",
-    "meta_headline": "Norwegian: free 3rd and 4th guest fares on select sailings only when guests 1 and 2 pay full fare",
+      "meta_headline": "Norwegian: free 3rd and 4th guest fares on select sailings only when guests 1 and 2 pay full fare",
       "og_card": "3rd and 4th guests sail free on select sailings when guests 1 and 2 pay full fare",
       "operator": "Norwegian Cruise Line",
       "category": "Cruise",
@@ -1218,7 +1218,7 @@
     },
     {
       "id": "msc-cruises-35-off-kids-sail-free",
-    "meta_headline": "MSC: up to 35% off guests 1 and 2; kids 17 and under sail free as 3rd and 4th guests but pay fees and taxes",
+      "meta_headline": "MSC: up to 35% off; kids 17 and under sail free as 3rd/4th guests on select sailings but pay fees and taxes",
       "og_card": "Kids 17 and under sail free as 3rd and 4th guests on select sailings; they still pay taxes and fees",
       "operator": "MSC Cruises",
       "category": "Cruise",
