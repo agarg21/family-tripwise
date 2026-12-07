@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-06 transactions=17
-run: {id: 2026-12-07T01:04Z, started_at: 2026-12-07T01:04Z}
+today: 2026-12-06 transactions=18
+run: none
 last_public_release: 1c2ddc16 G16 Grand Central train show back on /this-week/ (re-read Dec 6, shown to Jan 3) (live)
 active: none
 
@@ -29,8 +29,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
 
 ## Last run
+- 12-07 01:04Z G16 trend flag t-32c87d6b33 (Chicagoland Toys for Tots Motorcycle Parade via WGN): one-day parade already ran Dec 6; closed, no release. NEXT: Dec 7 lapsed-card check (first run); LEGOLAND re-reads; /this-week/ refresh.
 - 12-07 00:04Z G16 hold re-read: SD Jingle Jets (USS Midway) event page re-read Dec 6: nights, ages, refunds unchanged; ticket $ still images only, store page client_error (no retry). No page change, no release (docs/research/sd-jingle-jets-2026-12-06.md). HOLDS: dropped moot Margaritaville clause. NEXT: Dec 7 lapsed-card check; LEGOLAND re-reads.
 - 12-06 23:04Z G16 trend flag t-7e9e9df0c1 (Melbourne Square mall play area, Melbourne FL via WFTV): outside the Orlando area and not a holiday/trip item; closed, no release. NEXT: Dec 7 lapsed-card check (first run); LEGOLAND re-reads; /this-week/ refresh.
 - 12-06 22:05Z G16 P3 Grand Central train show: /this-week/ item had expired Nov 30 though the show runs to Feb 21; exhibits, know-before and sponsor deck re-read Dec 6 (unchanged), shown to Jan 3 (re-read from Jan 2). Live 1c2ddc16. Integrity PASS_WITH_P3 (fixed: short cost line), persona 4.08 (clarity 5/4/4), design 4.0. NEXT: trend flag t-7e9e9df0c1 (Melbourne Square play area); Dec 7 lapsed-card check; LEGOLAND re-reads.
 - 12-06 20:04Z G16 trend flag t-38190e1311 (PROPER NYE/NYD, Petco Park EDM festival via FOX 5): nightlife festival, not a family outing; closed, no release. NEXT: Dec 7 lapsed-card check; LEGOLAND re-reads.
-- 12-06 19:04Z G09w/hold SWO Fun Card page re-read Dec 6: $104.99 Holiday Sale unchanged, 'endsdic6' file-name hint; card already drops after Dec 6, so no page change (docs/research/deal-checks-2026-12-06-seaworld-orlando.md). Many HOLDS 'due' lines are stale (TWB read Dec 5, Orlando Nutcracker Dec 2): trim per Muse Q1. NEXT: Dec 7 lapsed-card check; LEGOLAND re-reads.
