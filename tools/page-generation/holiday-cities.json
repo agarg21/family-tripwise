@@ -1628,13 +1628,13 @@
               "from": "2026-12-18"
             }
           ],
-          "cost_low": 236,
-          "cost_high": 236,
+          "cost_low": 276,
+          "cost_high": 276,
           "cost_from": true,
-          "cost_basis": "from $59 each online, a sale price to Dec 6; gate price $129",
-          "cost_read": "price checked Dec 3",
-          "price_observed_on": "2026-12-03",
-          "price_until": "2026-12-06",
+          "cost_basis": "from $69 each online (offer listed to Jan 3); gate price $129",
+          "cost_read": "price checked Dec 7",
+          "price_observed_on": "2026-12-07",
+          "price_until": "2027-01-03",
           "table_cost_note": "$516 at the gate",
           "kids": [
             {
@@ -1697,8 +1697,12 @@
               "url": "https://www.legoland.com/florida/blog/legoland-christmas-bricktacular-guide/"
             },
             {
-              "label": "LEGOLAND prices",
+              "label": "LEGOLAND drone dates",
               "url": "https://www.legoland.com/florida/things-to-do/seasonal-events/holidays-at-legoland/"
+            },
+            {
+              "label": "LEGOLAND tickets (price, read Dec 7)",
+              "url": "https://www.legoland.com/florida/tickets-passes/tickets/"
             },
             {
               "label": "LEGOLAND Kids' New Year's Eve (read Dec 5)",

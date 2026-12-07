@@ -206,8 +206,8 @@
       "end_on": "2027-01-03",
       "dates": "Nov 21-22, 27-29, Dec 5-6, 12-13, 18-31, Jan 1-3",
       "admission": "included",
-      "ticket_each": 59,
-      "price_note": "From $59 each online, a sale price that ends Dec 6. The gate price is $129 each. Parking and tax extra.",
+      "ticket_each": 69,
+      "price_note": "From $69 each online (offer listed to Jan 3; tickets valid to Jan 10). The gate price is $129 each. Parking and tax extra.",
       "kids": [
         "LEGO Santa drone show",
         "Light Up LEGOLAND light trail",
@@ -218,12 +218,12 @@
       "source_label": "LEGOLAND Florida Christmas Bricktacular guide",
       "source_url": "https://www.legoland.com/florida/blog/legoland-christmas-bricktacular-guide/",
       "observed_on": "2026-11-03",
-      "price_source_label": "LEGOLAND Florida holiday events page (also drone dates)",
-      "price_source_url": "https://www.legoland.com/florida/things-to-do/seasonal-events/holidays-at-legoland/",
-      "price_observed_on": "2026-12-03",
+      "price_source_label": "LEGOLAND Florida tickets page",
+      "price_source_url": "https://www.legoland.com/florida/tickets-passes/tickets/",
+      "price_observed_on": "2026-12-07",
       "figure_label": "gate $129 each (≈ $516 for 4)",
-      "price_until": "2026-12-06",
-      "sale_ends": "2026-12-06"
+      "price_until": "2027-01-03",
+      "sale_ends": "2027-01-03"
     },
     {
       "id": "six-flags-great-adventure",

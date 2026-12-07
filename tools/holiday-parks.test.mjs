@@ -12,7 +12,7 @@ test("season records validate and family figures are the published price times 4
   const byId = Object.fromEntries(data.parks.map((p) => [p.id, familyCost(p)]));
   assert.equal(byId["busch-gardens-williamsburg"], 136);
   assert.equal(byId["hersheypark"], 200);
-  assert.equal(byId["legoland-florida"], 236);
+  assert.equal(byId["legoland-florida"], 276); // $69 online, tickets page read Dec 7
   assert.equal(byId["six-flags-great-adventure"], 196);
   assert.equal(byId["silver-dollar-city"], 380);
 });
@@ -51,9 +51,13 @@ test("a price past the age limit is replaced by check live, never shown as curre
   const dec7Card = holidayParksPage(data, "2026-12-07").split('id="busch-gardens-williamsburg"')[1].split("</article>")[0];
   assert.doesNotMatch(dec7Card, /\$33\.99|≈ \$136|Holiday Sale/);
   assert.match(dec7Card, /showed only to Dec 6/);
-  const legolandFl = data.parks.find((p) => p.id === "legoland-florida"); // sale price read Dec 3, ends Dec 6
-  assert.equal(priceIsFresh(legolandFl, "2026-12-06"), true);
-  assert.equal(priceIsFresh(legolandFl, "2026-12-07"), false);
+  const legolandFl = data.parks.find((p) => p.id === "legoland-florida"); // $69 offer read Dec 7, ends Jan 3
+  assert.equal(priceIsFresh(legolandFl, "2027-01-03"), true);
+  assert.equal(priceIsFresh(legolandFl, "2027-01-04"), false);
+  const flCard = holidayParksPage(data, "2026-12-07").split('id="legoland-florida"')[1].split("</article>")[0];
+  assert.match(flCard, /≈ \$276/);
+  assert.match(flCard, /sale price to Jan 3/);
+  assert.doesNotMatch(flCard, /\$59|\$236/);
   const sdc = data.parks.find((p) => p.id === "silver-dollar-city"); // tickets page read Nov 30
   assert.equal(priceIsFresh(sdc, "2026-12-30"), true);
   assert.equal(priceIsFresh(sdc, "2026-12-31"), false);
