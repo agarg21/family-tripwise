@@ -89,6 +89,13 @@ const ZONES = {
 };
 /** The resort's time zone from the state at the end of its town ("Vail, Colorado"); eastern resorts keep ET. */
 
+export const TITLE_MAX = 60;
+/** Searchers ask "is <resort> open today?", so the title asks it; ≤60 characters, dropping the tail words when the name is long (Rhea picks 12-07 row 4, owner D68). */
+export function conditionsTitle(name) {
+  const options = [`Is ${name} Open Today? Conditions, Cams, Kids Tips`, `Is ${name} Open Today? Conditions, Cams`, `Is ${name} Open Today?`];
+  return options.find((o) => [...o].length <= TITLE_MAX) ?? options.at(-1);
+}
+
 /** Answer first ("Is X open today?"), then the most useful facts that fit in 155 characters (Rhea picks 12-07 row 3). */
 export function conditionsMeta(name, kidsBits) {
   const kids = kidsBits ? "kids' lesson ages, " : "";
@@ -691,7 +698,7 @@ ${(r.backup ?? []).length ? `      <section class="container page-section" aria-
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>${e(r.name)} Conditions and Webcams Today, With Kids Tips</title>
+    <title>${e(conditionsTitle(r.name))}</title>
     <meta name="description" content="${e(r.meta_description ? capMeta(r.meta_description) : conditionsMeta(r.name, kidsBits))}">
     <link rel="canonical" href="${url}">
     <link rel="stylesheet" href="../styles.css">

@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { resortData, resortPage, validateResort, camRead, drawnRead, FEED_URL, clientScript } from "./page-generation/resort-conditions-page.mjs";
+import { resortData, resortPage, validateResort, camRead, drawnRead, FEED_URL, clientScript, conditionsTitle, TITLE_MAX } from "./page-generation/resort-conditions-page.mjs";
 // These tests pin the hand-kept records; the D64 sprint facts have their own tests (tools/resort-research.test.mjs).
 process.env.NO_RESORT_RESEARCH = "1";
 
@@ -930,4 +930,15 @@ test("a hand plan line with `until` leaves the page the day after (Winter Park '
   assert.ok(!after.includes("the lessons page no longer ties"));
   const bad = { ...wp, plan: [{ ...line, until: "Nov 30" }] };
   assert.ok(validateResort(bad).some((x) => /until must be an ISO date/.test(x)));
+});
+
+test("conditions titles ask 'Is <Resort> Open Today?' within 60 characters (picks 12-07 row 4, D68)", () => {
+  assert.equal(conditionsTitle("Stratton"), "Is Stratton Open Today? Conditions, Cams, Kids Tips");
+  assert.equal(conditionsTitle("Boston Mills Brandywine"), "Is Boston Mills Brandywine Open Today? Conditions, Cams");
+  for (const r of Object.values(resortData().resorts ?? resortData())) {
+    if (!r?.name) continue;
+    const t = conditionsTitle(r.name);
+    assert.ok([...t].length <= TITLE_MAX, `${t} is over ${TITLE_MAX}`);
+    assert.ok(t.startsWith(`Is ${r.name} Open Today?`), t);
+  }
 });
