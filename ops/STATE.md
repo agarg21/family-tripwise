@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-07 transactions=9
-run: {id: 2026-12-07T17:04Z, started_at: 2026-12-07T17:04Z}
+today: 2026-12-07 transactions=10
+run: none
 last_public_release: 7192a3bf 12-07 16:5xZ: G16 trend NYC Winter Waterway market card + /this-week/ item (live)
 active: none
 
@@ -29,8 +29,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
 
 ## Last run
+- 12-07 17:04Z G16 trend flag t-4304980a52 (WFTV Central Florida holiday events list): fetch not granted (no retry); list roundup, its Orlando events are covered by the Orlando Christmas page re-reads; closed, no release. NEXT: picks row 4 (D68 ski 'Is <Resort> Open Today?' titles).
 - 12-07 16:04Z G16 trend t-afdcd6955e: NY Waterway Winter Waterway market (free Santa Dec 12, 19-20) card + news line on NYC Christmas page, /this-week/ item crediting Secret NYC (live 7192a3bf, both URLs checked). Integrity FAIL→PASS, persona 3.83→4.0 (clarity 5/4/4), design 4.0. NEXT: picks row 4 (D68); trend flag t-4304980a52 (Orlando WFTV list).
 - 12-07 15:04Z Picks row 3: meta descriptions ≤155 on 151 pages (ski "Is X open today?", deal metas keep catch + ended line via meta_headline), seo-qa fails >160, test fails >155/"…"/USD (live d0964841, 4 URLs checked). Integrity PASS_WITH_P3 (3 cycles), persona 4.0 (clarity 4/4/4), design 4.0. NEXT: G16/picks done for the week; trend flags (2 new, c7a74422).
 - 12-07 14:05Z Picks row 2: LEGOLAND pass-price links from SD things-to-do (card), SD itinerary (list card), Orlando Christmas (related_links; Orlando/NYC things-to-do do not mention LEGOLAND) (live 610087e6, 3 URLs checked). Integrity PASS, persona 3.83 (clarity 4/5/4), design 4.14. Trend flag t-b269884668 (Hochul child-care tax plan) closed: policy news, no trip action. NEXT: picks row 3 (meta ≤155 + seo-qa check).
 - 12-07 13:05Z Picks row 1 (owner-approved): one in-body link each from Chicago/LV/NYC things-to-do, Chicago/LV/NYC/DC itineraries and Chicago/LV/NYC/DC Christmas pages to the Chicago/LV/DC ski and NYC tubing pages (live 161323a5, all 11 URLs checked). Integrity PASS_WITH_P3, persona 3.92 (clarity 4/4/4), design 4.0. NEXT: picks row 2 (LEGOLAND passes links); new trend flag (6e60d459) first.
-- 12-07 12:04Z G16 NYE re-search (row 10 holds): SI Children's Museum, NCM, Dr. Phillips still 2025 only; CMOM names an annual NYE Ball Drop (no date/time); no cards, re-search Dec 14. OSC Dinos page read: Orlando 'More to look up' line now to Jan 5, included with admission, own source (live e78d3f9e). Integrity PASS_WITH_P3, persona 4.0 (clarity 4/4/4), design 4.0. NEXT: picks row 1 (ski page links); Atlantis waits O56.
