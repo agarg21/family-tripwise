@@ -2,7 +2,7 @@
 Approved.
 
 ## Decisions
-- D1 Operating model: Approved: cloud task (hourly to 12-08, then 4h) to 2027-01-15 17:00 ET; 1 txn/run; not owner's Mac.
+- D1 Operating model: Approved: cloud task (every 4 hours from 2026-12-08) to 2027-01-15 17:00 ET; 1 txn/run; not owner's Mac.
 - D4 Batches: Approved: staleness sweep, nav, Coronado link, heroes, lodging readability; no URL/index changes.
 - D5 Byline Miles Rowan.
 - D7 Sources: Approved: official pages ≤1/URL/run and /week, robots.txt; any public site readable; no logins/forms/bypass.
