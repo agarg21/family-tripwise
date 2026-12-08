@@ -2,39 +2,6 @@
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
   "flags": [
     {
-      "id": "t-f847e8b080",
-      "city": "Chicago",
-      "title": "This free holiday market takes over a 10,000 sq ft venue near Chicago for one day only this month",
-      "links": [
-        {
-          "outlet": "Secret Chicago",
-          "url": "https://secretchicago.com/holiday-market-at-palmhouse-evanston-december-2026/",
-          "published": "2026-12-07T22:33Z"
-        }
-      ],
-      "first_seen": "2026-12-07T23:04Z",
-      "signals": {
-        "fit": [
-          "city:Chicago",
-          "topic:holiday market"
-        ],
-        "novelty": [
-          "first",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "price:free"
-        ]
-      },
-      "matched_terms": [
-        "holiday market",
-        "first"
-      ],
-      "score": 7,
-      "priority": "normal"
-    },
-    {
       "id": "t-50da1ed371",
       "city": "San Antonio",
       "title": "Ready to get the 2026 holidays started? Here's a list of events in San Antonio.",

@@ -10,3 +10,9 @@
 | Lead | Source (read 2026-12-07 ET) | Observed | Decision |
 |---|---|---|---|
 | SAUCED Night Market holiday edition, Chicago Athletic Association (flag t-cb631c640a, Secret Chicago) | saucedmarket.com/chicago (organiser page; no year shown, weekdays match 2026; meta description still names an Oct 2-3 HOSTE market); choosechicago.com/event/sauced-night-market/2026-12-12/ (listing) | "Friday and Saturday, December 11 and 12 from 5 to 10 p.m."; 12 S Michigan Ave; "Free to attend, all ages", RSVP link; 21+ to drink; no kids, Santa or stroller notes | Not built: a two-night evening vendor and cocktail market with no named kids or holiday programming does not meet the Chicago Christmas page or /this-week/ bar (same call as the Wicker Park market); the page already carries Christkindlmarket. Flag closed. |
+
+## 2026-12-08 01:04Z run (ET Dec 7)
+
+| Lead | Source (read 2026-12-07 ET) | Observed | Decision |
+|---|---|---|---|
+| The Holiday Market at Palmhouse, Evanston (flag t-f847e8b080, Secret Chicago) | thecraftmap.com listing (third party, unclaimed); Secret Chicago article fetch not granted (no retry); no organiser page found in search (only an Eventbrite link) | Sat Dec 12, 2026; Palmhouse, 619 Howard St, Evanston; "shop local, sip seasonal cocktails, enjoy festive bites"; no hours, price, kids, Santa or stroller notes; organiser not named | Not built: one-day suburban vendor and cocktail market with no named kids or holiday programming and no organiser source (same bar as SAUCED and Wicker Park). Flag closed. |

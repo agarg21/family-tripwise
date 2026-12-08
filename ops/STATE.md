@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-07 transactions=16
-run: {id: 2026-12-08T01:04Z, started_at: 2026-12-08T01:04Z}
+run: none
 last_public_release: a9ace697 12-07 23:5xZ: G09w Six Flags Great Adventure Gold card: parking included, 2027-season hedge (live)
 active: none
 
@@ -30,6 +30,7 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
 
 ## Last run
+- 12-08 01:04Z G16 trend flag t-f847e8b080 (Palmhouse Evanston holiday market): only a third-party listing readable (Dec 12, cocktails/vendors, no kids programming, organiser unnamed); not built, flag closed, no release. NEXT: trend flag t-50da1ed371 (SA Report holiday list); Dec 8 deploy dispatch after 05:00Z.
 - 12-08 00:03Z G16 trend flag t-cb631c640a (SAUCED Night Market, Chicago Athletic Association): organiser page read: Fri-Sat Dec 11-12, 5-10 p.m., free, all ages, 21+ to drink, no kids/holiday programming; not built (same bar as Wicker Park market), flag closed, no release. NEXT: trend flag t-f847e8b080 (Evanston Palmhouse market); Dec 8 deploy dispatch after 05:00Z.
 - 12-07 23:04Z G09w 5 flags (SeaWorld Orlando, LEGOLAND CA package, Six Flags GAd/FT/GAm offers): GAd Special Offers read Dec 7: Gold $95 lists Free General Parking, "Visits All 2027 Season" (vs Dec 4 "all 2026 & 2027"); card now "Parking included", leads with the 2027 season (conflict shown), listed to Dec 14; other 4 flags closed, no change. Deploy failed once (post 429>420 chars), fixed a9ace697, live (page checked). Integrity FAIL→PASS_WITH_P3, persona 4.3 (clarity 5/5/5), design 4.29. NEXT: 2 new trend flags.
 - 12-07 22:04Z G16 trend flag t-7f7e0edf96 (Mommy Poppins NYC unusual Christmas events list): fetch not granted (no retry); list roundup, its NYC events are covered by the NYC Christmas page re-reads; closed, no release. NEXT: no trend flags; G16 holds (Dec 8 deploy dispatch after 05:00Z).
