@@ -2208,7 +2208,7 @@ export const itineraryPages = {
         older: "The Children's Museum is aimed at about 6 and under (our estimate). If your older child would be bored, swap in the American Museum of Natural History, whose visit page shows no price, so check live. With two kids 13 and up, the Intrepid is ≈ $152 and the Statue of Liberty ferry ≈ $104.",
         hotels: ["Compare hotel prices", "../where-to-stay/new-york-city-family-hotels.html"],
         catch: "The Children's Museum lists no Monday hours, and strollers stay at its free check. The Bronx Zoo price is its winter rate, through Mar 25, 2027.",
-        basis: "Estimate from official prices read Nov 2, 2026 (Intrepid Nov 1), listed below. Hotel, food, parking, fees and subway ($3 a ride, read Oct 10) extra."
+        basis: "Estimate from official prices read Nov 2, 2026 (Intrepid Nov 1), listed below. Hotel, food, parking, fees and subway ($3 a ride each, read Oct 10) extra."
       },
       collapseDayPlans: true,
       clusterEyebrow: "Next steps",
@@ -2219,7 +2219,7 @@ export const itineraryPages = {
         { label: "Children's Museum of Manhattan prices", text: "Adults and children 1 to 18: $17 online, $18 in person; under 12 months free.", source: "https://cmom.org/visit/", sourceLabel: "Children's Museum visit page" },
         { label: "Children's Museum hours and strollers", text: "Tuesday to Sunday, 10 a.m. to 5 p.m.; Monday is not listed. 212 West 83rd Street. Walk-up tickets are available, but reserving holds your spot. Strollers are not allowed in exhibit areas; stroller and coat check is free.", checked: "November 3, 2026", source: "https://cmom.org/plan-your-visit/", sourceLabel: "Children's Museum plan your visit" },
         { label: "Staten Island Ferry", text: "The ride is free and takes about 25 minutes, between Whitehall Terminal in Lower Manhattan and St. George Terminal. The page does not say whether you may stay on board for the return, so plan to get off and reboard.", checked: "November 3, 2026", source: "https://www.nyc.gov/html/dot/html/ferrybus/sif-traveler-info.shtml", sourceLabel: "Staten Island Ferry traveler information" },
-        { label: "Staten Island Ferry timetable", text: "Runs every day, year-round. Weekends and listed holidays (including Christmas and New Year's Day): about every 30 minutes, from its timetable. Weekday rush hours: about every 15 minutes. Schedules can change without notice.", checked: "December 8, 2026", source: "https://www.nyc.gov/html/dot/html/ferrybus/siferryschedule.shtml", sourceLabel: "Staten Island Ferry schedule" },
+        { label: "Staten Island Ferry timetable", text: "Runs every day, year-round. From its timetable: weekends and listed holidays (including Christmas and New Year's Day) about every 30 minutes; weekday rush hours about every 15 minutes. Schedules can change without notice.", checked: "December 8, 2026", source: "https://www.nyc.gov/html/dot/html/ferrybus/siferryschedule.shtml", sourceLabel: "Staten Island Ferry schedule" },
         { label: "Bronx Zoo", text: "Winter season through March 25, 2027: adult 13 and up $28.95; child 3 to 12 $20.95; 2 and under free. Car parking $22. We did not record its hours, so check your day.", source: "https://bronxzoo.com/plan-your-visit/hours-and-rates", sourceLabel: "Bronx Zoo hours and rates" },
         { label: "Intrepid Museum prices", text: "Adults 13 to 64 $38; children 5 to 12 $28; 4 and under free; add-ons extra. For kids 4 and 8, ≈ $104 for four; when the younger child turns 5, ≈ $132.", checked: "November 1, 2026", source: "https://intrepidmuseum.org/plan-your-visit/visitor-information/tickets", sourceLabel: "Intrepid tickets" },
         { label: "Intrepid Museum hours", text: "October 1 to March 31: daily 10 a.m. to 5 p.m., last entry 4 p.m. Closed Thanksgiving and Christmas Day. Hours can change daily.", checked: "November 3, 2026", source: "https://intrepidmuseum.org/plan-your-visit/visitor-information", sourceLabel: "Intrepid visitor information" },
@@ -2247,7 +2247,7 @@ export const itineraryPages = {
     pivotComparisonClass: "itinerary-pivot-comparison",
     dayPlans: [
       ["One-day first look", "Short visits and first-time families who want one easy New York City day (not a Monday if you want the Children's Museum)", [
-        ["First", "The Children's Museum of Manhattan on West 83rd Street, from 10 a.m. Older kids: the American Museum of Natural History instead (strollers welcome; use the 81st Street entrance). Pick two or three halls before you go in."],
+        ["First", "The Children's Museum of Manhattan on West 83rd Street, from 10 a.m. Older kids: the American Museum of Natural History instead (strollers welcome; suggested stroller entrance: 81st Street/Rose Center). Pick two or three halls before you go in."],
         ["Then", "Lunch, then Central Park or a hotel break. Keep this even if the morning runs long."],
         ["Last", "A playground, a neighborhood dinner or an early trip back. Add a Midtown ticket only if you drop something else."]
       ], "Stop after one big stop and an easy finish. Downtown, Brooklyn and a second ticket are the first things to leave out."],
