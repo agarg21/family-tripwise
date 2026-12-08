@@ -164,7 +164,7 @@
 }
   function seasonLine(r, today) {
   const s = r.season_open;
-  if (!s || (s.date && s.date >= today)) return "";
+  if (!s || (s.date && s.date >= today) || (s.until && today > s.until)) return "";
   const src = s.href ? `<a href="${e(s.href)}">${e(s.src)}</a>` : e(s.src);
   return s.quote ? ` ${src} said \u201c${e(s.quote)}\u201d (read\u00a0${short(s.read).replace(" ", "\u00a0")}).`
     : ` Season opening was set for ${e(s.when)} per ${src} (read\u00a0${short(s.read).replace(" ", "\u00a0")}).`;
@@ -195,7 +195,7 @@
     // One label for every "no count today" case (persona P2 12-07: the "Is <Resort> Open Today?" title met three
     // different labels). The reader takes counts from the page's text only, so the line says what we could read,
     // not what the page shows in a browser; a dated, sourced season-opening line follows where we have one.
-    : tile("Is it open today?", "No lift count today", `${recentNoCount ? `${poss(r.name)} page gave no lift count we could read (${ageDays(r.live.read_et.date, today) === 1 ? "yesterday, " : ""}${e(localTime(r.live.read_at, r))} ${zoneLabel(r)} ${short(r.live.read_et.date)}).` : r.live?.read_at ? `We haven't had a lift count from ${poss(r.name)} site in the last 7 days.` : `We haven't read a lift count from ${poss(r.name)} site yet.`}${seasonLine(r, today)} ${r.status_label ? `Check <a href="${e(r.status_page)}">${e(r.status_label)}</a> for open lifts.` : `Check its <a href="${e(r.status_page)}">snow report</a> for open lifts.`}`);
+    : tile("Is it open today?", "No lift count today", `${r.status_label ? `Check <a href="${e(r.status_page)}">${e(r.status_label)}</a> for open lifts.` : `Check its <a href="${e(r.status_page)}">snow report</a> for open lifts.`} ${recentNoCount ? `Its page gave no count we could read (${ageDays(r.live.read_et.date, today) === 1 ? "yesterday, " : ""}${e(localTime(r.live.read_at, r))} ${zoneLabel(r)} ${short(r.live.read_et.date)}).` : r.live?.read_at ? `We've had no count from its site in 7 days.` : `We haven't read a count from its site yet.`}${seasonLine(r, today)}`);
   const kt = r.kid_tile;
   const kidTile = kt ? tile("Kid ticket", e(kt.big), `${e(kt.sub)}${kt.href ? ` <a href="${e(kt.href)}">${e(kt.link ?? "Ticket page")}</a>.` : ""}`) : "";
   const howTo = (camNote) => `<details class="review-more ski-how"><summary>How we read this</summary>

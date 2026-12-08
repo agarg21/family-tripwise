@@ -318,7 +318,7 @@ function resortStatus(r, today) {
  * what the resort posted, never a claim that it opened or is open today. Built in resortPage as r.season_open. */
 function seasonLine(r, today) {
   const s = r.season_open;
-  if (!s || (s.date && s.date >= today)) return "";
+  if (!s || (s.date && s.date >= today) || (s.until && today > s.until)) return "";
   const src = s.href ? `<a href="${e(s.href)}">${e(s.src)}</a>` : e(s.src);
   return s.quote ? ` ${src} said \u201c${e(s.quote)}\u201d (read\u00a0${short(s.read).replace(" ", "\u00a0")}).`
     : ` Season opening was set for ${e(s.when)} per ${src} (read\u00a0${short(s.read).replace(" ", "\u00a0")}).`;
@@ -350,7 +350,7 @@ function readCard(r, read, today, fc = "") {
     // One label for every "no count today" case (persona P2 12-07: the "Is <Resort> Open Today?" title met three
     // different labels). The reader takes counts from the page's text only, so the line says what we could read,
     // not what the page shows in a browser; a dated, sourced season-opening line follows where we have one.
-    : tile("Is it open today?", "No lift count today", `${recentNoCount ? `${poss(r.name)} page gave no lift count we could read (${ageDays(r.live.read_et.date, today) === 1 ? "yesterday, " : ""}${e(localTime(r.live.read_at, r))} ${zoneLabel(r)} ${short(r.live.read_et.date)}).` : r.live?.read_at ? `We haven't had a lift count from ${poss(r.name)} site in the last 7 days.` : `We haven't read a lift count from ${poss(r.name)} site yet.`}${seasonLine(r, today)} ${r.status_label ? `Check <a href="${e(r.status_page)}">${e(r.status_label)}</a> for open lifts.` : `Check its <a href="${e(r.status_page)}">snow report</a> for open lifts.`}`);
+    : tile("Is it open today?", "No lift count today", `${r.status_label ? `Check <a href="${e(r.status_page)}">${e(r.status_label)}</a> for open lifts.` : `Check its <a href="${e(r.status_page)}">snow report</a> for open lifts.`} ${recentNoCount ? `Its page gave no count we could read (${ageDays(r.live.read_et.date, today) === 1 ? "yesterday, " : ""}${e(localTime(r.live.read_at, r))} ${zoneLabel(r)} ${short(r.live.read_et.date)}).` : r.live?.read_at ? `We've had no count from its site in 7 days.` : `We haven't read a count from its site yet.`}${seasonLine(r, today)}`);
   const kt = r.kid_tile;
   const kidTile = kt ? tile("Kid ticket", e(kt.big), `${e(kt.sub)}${kt.href ? ` <a href="${e(kt.href)}">${e(kt.link ?? "Ticket page")}</a>.` : ""}`) : "";
   const howTo = (camNote) => `<details class="review-more ski-how"><summary>How we read this</summary>
@@ -511,12 +511,19 @@ const openWhen = (iso) => `${new Date(`${iso}T12:00:00Z`).toLocaleDateString("en
  * (a dated opening day, or the site's own "open for the season" words). Undated, other wording: nothing. */
 function seasonOpenFor(r, rec) {
   const iso = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d ?? "");
-  if (r.opening && iso(r.opening.date) && r.opening.when) return { date: r.opening.date, when: `${r.opening.when}${r.opening.target && !/target/i.test(r.opening.when) ? " (a target date)" : ""}`, src: `${r.name}${/s$/.test(r.name) ? "'" : "'s"} ${r.opening.source ?? "site"}`, read: r.opening.read ?? r.observed_on };
-  const o = rec?.opening;
-  if (!o?.quote || !o.url) return null;
   const src = `${r.name}${/s$/.test(r.name) ? "'" : "'s"} site`;
-  if (iso(o.date)) return { date: o.date, when: `${openWhen(o.date)}${/target|tentativ/i.test(o.quote) ? " (a target date)" : ""}`, src, href: o.url, read: rec.observed_on };
-  if (/open for the season/i.test(o.quote) && o.quote.length <= 80) return { quote: o.quote, src, href: o.url, read: rec.observed_on };
+  const target = (t) => /target|tentativ|weather|permitting/i.test(t ?? "");
+  // Short tile line (design P2 12-08): the date only; the posted wording stays in the page's own opening record.
+  const hand = r.opening && iso(r.opening.date) ? { date: r.opening.date, when: `${openWhen(r.opening.date)}${r.opening.target || target(r.opening.when) ? " (a target date)" : ""}`, src: `${r.name}${/s$/.test(r.name) ? "'" : "'s"} ${r.opening.source ?? "site"}`, read: r.opening.read ?? r.observed_on } : null;
+  const o = rec?.opening?.quote && rec.opening.url ? rec.opening : null;
+  // Only season-opening wording: "We're open again today" or a weekend of limited operations is not a season
+  // opening (integrity P2 12-08, Spirit Mountain / Crystal).
+  const res = o && iso(o.date) && /opening day|for the season|target|tentativ/i.test(o.quote) ? { date: o.date, when: `${openWhen(o.date)}${target(o.quote) ? " (a target date)" : ""}`, src, href: o.url, read: rec.observed_on } : null;
+  // Two dated sources that disagree: the later read wins (integrity P2 12-08, Telluride Nov 26 read Nov 17 vs Dec 5 read Nov 29).
+  if (hand && res && hand.date !== res.date) return res.read > hand.read ? res : hand;
+  if (hand || res) return hand ?? res;
+  // The site's own "open for the season" words, shown for 14 days after the read, never all season (integrity P3).
+  if (o && /open for the season/i.test(o.quote) && o.quote.length <= 80) return { quote: o.quote, src, href: o.url, read: rec.observed_on, until: new Date(Date.parse(`${rec.observed_on}T00:00:00Z`) + 14 * 864e5).toISOString().slice(0, 10) };
   return null;
 }
 

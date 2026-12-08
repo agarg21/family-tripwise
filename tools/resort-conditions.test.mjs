@@ -959,13 +959,13 @@ test("no lift count today: one label, honest reader line, dated season-opening l
   const card = (html) => visible(html.match(/<section id="ski-answer"[\s\S]*?<\/section>/)[0]);
   const today = card(resortPage("okemo", data, "2026-12-07", null, new Date("2026-12-07T19:00:00Z"), st("2026-12-07", "2026-12-07T18:41:00Z")));
   assert.match(today, /Is it open today\?\s+No lift count today/);
-  assert.match(today, /gave no lift count we could read \(1:41pm ET Dec 7\)/);
+  assert.match(today, /gave no count we could read \(1:41pm ET Dec 7\)/);
   assert.doesNotMatch(today, /showed no lift count|No recent lift count|Lift count not read yet/);
-  assert.match(today, /Season opening was set for Sat, Nov 21 at 9 a\.m\. per\s+Okemo&#39;s site\s+\(read\s+Nov\s14\)/);
+  assert.match(today, /Season opening was set for Sat, Nov\s21 per\s+Okemo&#39;s site\s+\(read\s+Nov\s14\)/);
   const next = card(resortPage("okemo", data, "2026-12-08", null, new Date("2026-12-08T14:00:00Z"), st("2026-12-07", "2026-12-07T18:41:00Z")));
   assert.match(next, /\(yesterday, 1:41pm ET Dec 7\)/, "a read from yesterday says so");
   const never = card(resortPage("okemo", data, "2026-12-07", null, new Date("2026-12-07T19:00:00Z"), { resorts: {} }));
-  assert.match(never, /No lift count today[\s\S]*haven't read a lift count/);
+  assert.match(never, /No lift count today[\s\S]*haven't read a count/);
   // Before the posted date the page leads with "Not open yet", never a season line.
   const before = card(resortPage("okemo", data, "2026-11-20", null, new Date("2026-11-20T19:00:00Z"), { resorts: {} }));
   assert.doesNotMatch(before, /Season opening was set/);
