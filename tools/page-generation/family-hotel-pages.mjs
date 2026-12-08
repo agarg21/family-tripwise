@@ -693,10 +693,13 @@ const lasVegasReread = {
   "Marriott's Grand Chateau": { priceNote: "Villa size is the main comparison point; larger villas and high dates cost more. Marriott lists no resort fees and valet-only parking at $25 a day (read Nov 5, 2026)." },
   "Hilton Vacation Club Cancun Resort Las Vegas": {
     strengths: ["Hilton Grand Vacations lists two seasonal heated pools with waterslides", "Free parking and residence-style layouts can fit a car-based family trip"],
-    familySetup: "Hilton Grand Vacations lists two seasonal heated outdoor pools with waterslides; Hilton lists free self-parking, non-smoking rooms, and resort residences. Hilton says cribs and confirmed connecting rooms are unavailable, while Expedia lists free cribs on request. Treat crib availability as unresolved and confirm it directly if needed.",
-    priceNote: "Hilton lists a daily resort charge with no amount (read Nov 5, 2026); Expedia listed about $39.55 a night (July 22, 2026). Confirm the current charge."
+    familySetup: "Hilton Grand Vacations lists two seasonal heated outdoor pools with waterslides; Hilton lists free self-parking, non-smoking rooms, and resort residences. Hilton says cribs and confirmed connecting rooms are unavailable, while Expedia lists free cribs on request (parking and cribs read Dec 8, 2026). Treat crib availability as unresolved and confirm it directly if needed.",
+    priceNote: "Expedia lists a resort fee of $39.55 per room per night (read Dec 8, 2026); Hilton lists a daily resort charge with no amount (read Nov 5, 2026). Confirm the current charge."
   },
   "Excalibur Hotel & Casino": { priceNote: "Renovated rooms and event dates can cost much more." },
+  "Las Vegas Hilton at Resorts World": {
+    familySetup: "Hilton lists two-queen rooms that sleep 4 (rooms page read Dec 8, 2026). Resorts World lists a large multi-pool complex; the Athena infinity area is 21+, so families should verify which all-ages pools are operating."
+  },
   "Red Rock Casino Resort & Spa": {
     familySetup: "Official pages list a pool for registered guests, bowling, cinema, arcade or Kids Quest, and proximity to Red Rock Canyon. Kids Quest lists ages 30 months to 12 at $15 per child per hour, food extra (read Nov 5, 2026); call ahead on holidays.",
     priceNote: "Premium rooms can cost more, and the hotel says a nightly resort fee applies (amount not stated; read Nov 5, 2026).",
@@ -716,6 +719,7 @@ const lasVegasHotelSources = [
   ["Tahiti Village suites and amenities", "https://tahitivillage.com/"],
   ["Hilton Vacation Club Cancun Resort", "https://www.hilton.com/en/hotels/lascngv-hilton-vacation-club-cancun-resort-las-vegas/"],
   ["Hilton Cancun Resort hotel information", "https://www.hilton.com/en/hotels/lascngv-hilton-vacation-club-cancun-resort-las-vegas/hotel-info/"],
+  ["Cancun Resort fees on Expedia (third-party listing, read Dec 8, 2026)", "https://www.expedia.com/Las-Vegas-Hotels-Cancun-Resort-By-Diamond-Resorts.h1144016.Hotel-Information"],
   ["Excalibur rooms", "https://excalibur.mgmresorts.com/en/hotel.html"],
   ["New York-New York hotel", "https://newyorknewyork.mgmresorts.com/en.html"],
   ["New York-New York amenities", "https://newyorknewyork.mgmresorts.com/en/amenities.html"],
@@ -1179,7 +1183,7 @@ ${faqs.map(([question, answer]) => `          <details class="detail-card hotel-
       </section>
       <section class="container page-section source-section">
         <div class="section-heading"><p class="eyebrow">Sources checked</p><h2>How the hotel information was checked</h2></div>
-        <p>${liveFour ? `Google family prices seen ${lasVegasSeenLong}. ` : "No current family price shown. "}Official facts reread November 5, 2026: Four Seasons, Grand Chateau, Tahiti Village, Cancun Resort, Red Rock activities, Resorts World pool count. Older: Mandalay Bay, Vdara, Excalibur, New York-New York and the Hilton room page, from July 22, 2026 (we could not read them this time). Online reviews sampled July 22, 2026. Four room-capacity records spot-checked ${esc(lasVegasRoomCapacityChecked)}. This does not renew prices or other hotel facts.</p>
+        <p>${liveFour ? `Google family prices seen ${lasVegasSeenLong}. ` : "No current family price shown. "}Official facts reread November 5, 2026: Four Seasons, Grand Chateau, Tahiti Village, Cancun Resort, Red Rock activities, Resorts World pool count. Reread December 8, 2026: Resorts World Hilton rooms, Cancun Resort cribs, parking and Expedia resort fee. Older: Mandalay Bay, Vdara, Excalibur and New York-New York, from July 22, 2026 (we could not read them this time). Online reviews sampled July 22, 2026. Four room-capacity records spot-checked ${esc(lasVegasRoomCapacityChecked)}. This does not renew prices or other hotel facts.</p>
         <details class="detail-card hotel-card"><summary><strong class="hotel-card-title">Method and all sources</strong></summary>
         <p>Room and amenity facts come from official property pages. Online-review notes paraphrase a small directional sample from public booking and review sites; they are not representative ratings or firsthand stays. ${liveFour ? "Nightly prices are Google Hotels listing prices for a family of 4 on dated nights, not booking quotes; each one comes off this page a week before its date." : `No current family price is shown: the Google Hotels prices seen ${lasVegasSeenLong} were for dates now less than a week away or past.`}</p>
         <ul class="source-list">

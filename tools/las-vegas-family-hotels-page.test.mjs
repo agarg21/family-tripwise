@@ -55,7 +55,7 @@ test("publishes one canonical ten-hotel Las Vegas comparison", () => {
   }
   assert.doesNotMatch(html, /rough total nightly price|Rough total\/night/);
   if (weekendLive) assert.match(html, /Google family prices seen December 2, 2026/);
-  assert.match(html, /Older: Mandalay Bay, Vdara, Excalibur, New York-New York and the Hilton room page, from July 22, 2026/);
+  assert.match(html, /Older: Mandalay Bay, Vdara, Excalibur and New York-New York, from July 22, 2026/);
   assert.match(html, /Hilton says cribs and confirmed connecting rooms are unavailable, while Expedia lists free cribs on request/);
   assert.match(html, /images\/las-vegas-excalibur-2022\.webp/);
   assert.match(html, /width="1600" height="1068"/);
