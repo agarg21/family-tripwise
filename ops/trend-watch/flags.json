@@ -1,6 +1,44 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-78b1d92c3f",
+      "city": "San Antonio",
+      "title": "Developer starts work to reopen a 'Broadway icon.' This time, it's not for new cars.",
+      "links": [
+        {
+          "outlet": "San Antonio Report",
+          "url": "https://sanantonioreport.org/developer-broadway-icon-cavender-cars-san-antonio/",
+          "published": "2026-12-08T21:14Z"
+        }
+      ],
+      "first_seen": "2026-12-08T22:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "family:family"
+        ],
+        "novelty": [
+          "new",
+          "first",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:december 8"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "new",
+        "first",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
