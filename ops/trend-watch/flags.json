@@ -67,6 +67,39 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-93cd21b408",
+      "city": "San Diego",
+      "title": "OB's Jefferson Jay salutes season with sequel to 'Hunt for Holiday Spirit' children's book",
+      "links": [
+        {
+          "outlet": "Times of San Diego (Arts)",
+          "url": "https://timesofsandiego.com/arts/2026/12/08/ocean-beach-jefferson-jay-sequel-hunt-holiday-spirit-book/",
+          "published": "2026-12-08T19:15Z"
+        }
+      ],
+      "first_seen": "2026-12-08T19:47Z",
+      "signals": {
+        "fit": [
+          "city:San Diego (local outlet)",
+          "family:children's",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": []
+      },
+      "matched_terms": [
+        "children's",
+        "holiday",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
