@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-08 transactions=2
-run: {id: 2026-12-08T10:04Z, started_at: 2026-12-08T10:04Z}
+run: none
 last_public_release: 88e1daa9 12-08 08:4xZ: SD Christmas Safari Park/zoo re-read (Santa hours by date; $ fresh to Jan 3) (live)
 active: none
 
@@ -30,8 +30,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
 
 ## Last run
+- 12-08 10:04Z G16 hold Bloomingdale's windows (no release): no official 2026 page (newsroom 2023-25 only; events page redirect stub); trade-press Ralph Lauren windows = lead only; from Dec 15. NEXT: G05 sweep after 06:00 ET.
 - 12-08 09:04Z G09w RC terms flag (no release): new "BOGO60, Free 3rd & 4th, and $800 Savings" sale + Share the Savings/Tampa OBC headings seen by the watcher; terms page read Dec 5 (weekly limit), cruise-deals stored copy still Last Chance, no US terms page found; flag closed, re-read from Dec 12 (HOLDS). NEXT: G05 sweep after 06:00 ET.
 - 12-08 08:04Z G16 hold SD zoo + Safari Park re-read (Dec 7-8; prices unchanged): live 88e1daa9: Wild Holidays card shows Santa hours by date (Dec 12-13 daytime, Dec 18-23, Eve 10-3; drop after Dec 24), Value Days caveat; prices fresh to Jan 3. Integrity FAIL->PASS_WITH_P3, persona 4.17->4.33, design 4.0. NEXT: G09w RC terms flag (6b92562c); G05 after 06:00 ET.
 - 12-08 07:04Z G16 hold re-read (no release): Universal promo + FAQ pages: new 2-park tier prices (Platinum $949.99, Gold $669.99 pp plus tax) but Epic-inclusive passes on sale "later in December", no price/date; no card; hold moved to Dec 15. NEXT: G05 sweep after 06:00 ET.
 - 12-08 06:03Z G16 holds (no release): LEGOLAND CA post-sale $ unread (tickets/NYE pages read Dec 7, weekly limit -> Dec 14; holidays page stale stored copy; Dec 4 blog confirms dates/fireworks, $69 header pre-dates sale end); Step Afrika! Arena Stage 2026-27 page same redirect (no retry). NEXT: G05 sweep after 06:00 ET.
-- 12-08 05:04Z Dec 8 deploy dispatch: live f024fd05; Dec 7 lapses dropped (BF unpriced 5->2, RC Last Chance + Vail Cyber Sale gone, NCL line kept); /this-week/ Dec 8 refresh committed 5f179937 (tests + seo-qa pass). NEXT: holds due today (holds-due: 26), G05 sweep after 06:00 ET.
