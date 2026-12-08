@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; every 4 hours from 2026-12-08 (hourly 2026-10-27 to 2026-12-08 10:00 ET for the Black Friday window); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-08 transactions=11
-run: none
+run: {id: 2026-12-08T20:04:01Z, started_at: 2026-12-08T20:04:01Z}
 last_public_release: 0389e203 12-08 19:5xZ: G13 rank 4 Chicago with kids dated checks card + ≤30-word top lines (live)
 active: none
 
