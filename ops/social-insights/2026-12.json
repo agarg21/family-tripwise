@@ -2,7 +2,7 @@
   "note": "Our own posts' numbers from Zernio analytics (QUEUE G17). Public-safe summary: counts and watch metrics only. avg_watch_s is Reels only; skip_rate_pct is Instagram Reels only, Meta's estimate of views that left in the first 3 seconds; still_watching_3s is Facebook's share of plays still watching at 3 s. See README.md.",
   "month": "2026-12",
   "analytics_access": true,
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-07",
   "posts": [
     {
       "entry_id": "2026-12-03-chicago-zoolights-2026",
@@ -24,9 +24,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-07T01:25:19Z",
+      "metrics_as_of": "2026-12-08T00:09:17Z",
       "sync": "synced",
-      "checked_on": "2026-12-06"
+      "checked_on": "2026-12-07"
     },
     {
       "entry_id": "2026-12-03-nyc-jetblue-holiday-bag-fees-2026",
@@ -47,9 +47,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-07T01:25:22Z",
+      "metrics_as_of": "2026-12-08T00:09:23Z",
       "sync": "synced",
-      "checked_on": "2026-12-06"
+      "checked_on": "2026-12-07"
     },
     {
       "entry_id": "2026-12-03-nyc-jetblue-holiday-bag-fees-2026",
@@ -71,9 +71,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-07T01:25:19Z",
+      "metrics_as_of": "2026-12-08T00:09:17Z",
       "sync": "synced",
-      "checked_on": "2026-12-06"
+      "checked_on": "2026-12-07"
     },
     {
       "entry_id": "2026-12-03-san-diego-mingei-skate-craft-2026",
@@ -94,9 +94,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-07T01:25:22Z",
+      "metrics_as_of": "2026-12-08T00:09:23Z",
       "sync": "synced",
-      "checked_on": "2026-12-06"
+      "checked_on": "2026-12-07"
     },
     {
       "entry_id": "2026-12-03-san-diego-mingei-skate-craft-2026",
@@ -119,9 +119,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-07T01:25:19Z",
+      "metrics_as_of": "2026-12-08T00:09:18Z",
       "sync": "synced",
-      "checked_on": "2026-12-06"
+      "checked_on": "2026-12-07"
     },
     {
       "entry_id": "2026-12-03-san-diego-mingei-skate-craft-2026",
@@ -143,9 +143,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 10
       },
-      "metrics_as_of": "2026-12-07T01:25:19Z",
+      "metrics_as_of": "2026-12-08T00:09:17Z",
       "sync": "synced",
-      "checked_on": "2026-12-06"
+      "checked_on": "2026-12-07"
     }
   ]
 }
