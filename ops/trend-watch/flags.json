@@ -2,40 +2,6 @@
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
   "flags": [
     {
-      "id": "t-cb631c640a",
-      "city": "Chicago",
-      "title": "A 40-vendor holiday market is popping up at the Chicago Athletic Association this weekend—and entrance is free",
-      "links": [
-        {
-          "outlet": "Secret Chicago",
-          "url": "https://secretchicago.com/sauced-night-market-chicago-2026/",
-          "published": "2026-12-07T22:56Z"
-        }
-      ],
-      "first_seen": "2026-12-07T23:04Z",
-      "signals": {
-        "fit": [
-          "city:Chicago",
-          "topic:holiday market,christmas"
-        ],
-        "novelty": [
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:this weekend",
-          "place:chicago sauced night market",
-          "price:free"
-        ]
-      },
-      "matched_terms": [
-        "holiday market",
-        "christmas"
-      ],
-      "score": 7,
-      "priority": "normal"
-    },
-    {
       "id": "t-f847e8b080",
       "city": "Chicago",
       "title": "This free holiday market takes over a 10,000 sq ft venue near Chicago for one day only this month",

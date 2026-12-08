@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-07 transactions=15
-run: {id: 2026-12-08T00:03Z, started_at: 2026-12-08T00:03Z}
+today: 2026-12-07 transactions=16
+run: none
 last_public_release: a9ace697 12-07 23:5xZ: G09w Six Flags Great Adventure Gold card: parking included, 2027-season hedge (live)
 active: none
 
@@ -30,8 +30,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
 
 ## Last run
+- 12-08 00:03Z G16 trend flag t-cb631c640a (SAUCED Night Market, Chicago Athletic Association): organiser page read: Fri-Sat Dec 11-12, 5-10 p.m., free, all ages, 21+ to drink, no kids/holiday programming; not built (same bar as Wicker Park market), flag closed, no release. NEXT: trend flag t-f847e8b080 (Evanston Palmhouse market); Dec 8 deploy dispatch after 05:00Z.
 - 12-07 23:04Z G09w 5 flags (SeaWorld Orlando, LEGOLAND CA package, Six Flags GAd/FT/GAm offers): GAd Special Offers read Dec 7: Gold $95 lists Free General Parking, "Visits All 2027 Season" (vs Dec 4 "all 2026 & 2027"); card now "Parking included", leads with the 2027 season (conflict shown), listed to Dec 14; other 4 flags closed, no change. Deploy failed once (post 429>420 chars), fixed a9ace697, live (page checked). Integrity FAIL→PASS_WITH_P3, persona 4.3 (clarity 5/5/5), design 4.29. NEXT: 2 new trend flags.
 - 12-07 22:04Z G16 trend flag t-7f7e0edf96 (Mommy Poppins NYC unusual Christmas events list): fetch not granted (no retry); list roundup, its NYC events are covered by the NYC Christmas page re-reads; closed, no release. NEXT: no trend flags; G16 holds (Dec 8 deploy dispatch after 05:00Z).
 - 12-07 21:03Z G16 trend t-019bbb21dd (10News SD bowl matchups): games not carded; free Port of San Diego Holiday Bowl Parade (Mon Dec 28, 8 a.m., roads close 6:30) card + news line on SD Christmas page, read on holidaybowl.com + Visit SD Dec 7; live 230f018c (page checked). Integrity PASS_WITH_P3, persona 3.92 guide (clarity 4/4/4), design 4.0. P3s: free bullet in answer box long (3 free events). NEXT: trend flag t-7f7e0edf96 (NYC unusual events list).
 - 12-07 20:04Z Goodman deploy: stuck dispatch (queued, no jobs; cancel refused by guard), new dispatch cb0fa540 succeeded; Goodman sensory/ASL lines live. R3 D67: holiday study keeps dated "What we found: <holiday> <year>" past results (frozen snapshot json + script; below live from Dec 18, leads with an answer box from Dec 25; CSV Status column), live 7afb9483 (page + CSV checked). Integrity PASS_WITH_P3 (2 cycles), persona 3.67 guide (clarity 4/4/4), design 3.86→4.0. NEXT: trend flag t-019bbb21dd (SD bowl games).
-- 12-07 19:04Z G16 hold re-reads: Goodman Carol card (Chicago Christmas) gains sensory-show $30-$50 (+$9 fee; 4 seats ≈ $120-$200) and added ASL Dec 11 ($50) lines, per-source read dates; merged 476d89ee. Deploy push run startup_failure, dispatched run queued 15+ min (GitHub Actions); NOT yet verified live: next run checks release.json and re-dispatches if needed. Integrity FAIL→PASS, persona 3.75 (clarity 4/4/4), design 4.14. Bellagio (news only), Light of Christmas (2024-25 dates), SDC (unchanged) re-read, no card.
