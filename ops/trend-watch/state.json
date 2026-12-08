@@ -41,24 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l7fdd05a9ddeb": "2026-12-08T04:00Z",
-    "teab149ccae35": "2026-12-08T04:00Z",
-    "l57cdcb6cdbb5": "2026-12-08T04:00Z",
-    "t59a324f59f92": "2026-12-08T04:00Z",
-    "l3e056e843df3": "2026-12-08T04:00Z",
-    "t756e85427403": "2026-12-08T04:00Z",
-    "lcadc3e040710": "2026-12-08T04:00Z",
-    "t1dbcfe637f70": "2026-12-08T04:00Z",
-    "l7ad7e7b10911": "2026-12-08T04:00Z",
-    "t59edadd1425f": "2026-12-08T04:00Z",
-    "l6cdb405e1a70": "2026-12-08T06:00Z",
-    "te604d5d953fa": "2026-12-08T06:00Z",
-    "lc6cdf2566267": "2026-12-08T06:00Z",
-    "t7bec95c47666": "2026-12-08T06:00Z",
-    "le34ee1390d88": "2026-12-08T06:00Z",
-    "t4b922a6952ad": "2026-12-08T06:00Z",
-    "l60aaab48cf2e": "2026-12-08T06:00Z",
-    "t2eeeee68328e": "2026-12-08T06:00Z",
     "l873fd1cf6c96": "2026-12-08T11:00Z",
     "t390d7c67f2a1": "2026-12-08T11:00Z",
     "l3d96c89719bb": "2026-12-08T11:00Z",
@@ -480,9 +462,18 @@
     "l705c9c26bf6b": "2026-12-13T03:00Z",
     "t2946bdd30f50": "2026-12-13T03:00Z",
     "ldcf313532667": "2026-12-13T03:00Z",
-    "tcd9b5bb1f67a": "2026-12-13T03:00Z"
+    "tcd9b5bb1f67a": "2026-12-13T03:00Z",
+    "lde7d71dee093": "2026-12-13T10:00Z",
+    "te614675d3b35": "2026-12-13T10:00Z",
+    "l3c4f49e23570": "2026-12-13T10:00Z",
+    "tb86630ddb033": "2026-12-13T10:00Z",
+    "l016c78a7e017": "2026-12-13T10:00Z",
+    "t250f130bbd70": "2026-12-13T10:00Z"
   },
   "recent": [
+    {"k":"016c78a7e017","c":"San Antonio","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/08/oh-my-god-viral-video-shows-biker-strike-child-during-stunt-on-tampa-riverwalk/","h":"'OH MY GOD!' Viral video shows biker strike child during stunt on Tampa Riverwalk","p":"2026-12-08T10:00Z","fs":"2026-12-08T10:04Z","t":"2026-12-08T10:00Z","s":5,"g":{"fit":["city:San Antonio","family:child"],"novelty":["published<24h"],"actionable":["place:tampa riverwalk"]},"b":["viral"],"e":["tampa riverwalk","tampa's riverwalk"],"f":"t-53517435b9","pr":"normal"},
+    {"k":"de7d71dee093","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/mayor-mamdani-wants-more-taxes-on-the-rich-even-after-gov-hochuls-pledge","h":"Mayor Mamdani wants more taxes on the rich, even after Gov. Hochul's pledge","p":"2026-12-08T09:00Z","fs":"2026-12-08T10:04Z","t":"2026-12-08T09:00Z","s":4,"g":{"fit":["city:New York City (local outlet)","topic:universal"],"novelty":["published<24h"],"actionable":["price:free"]}},
+    {"k":"3c4f49e23570","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/north-county-news/oceanside-families-fear-ice-near-schools-as-district-expands-support","h":"Oceanside families fear ICE near schools as district expands support","p":"2026-12-08T05:21Z","fs":"2026-12-08T10:04Z","t":"2026-12-08T05:21Z","s":3,"g":{"fit":["city:San Diego (local outlet)","family:families"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"705c9c26bf6b","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/crime/family-seeks-help-identifying-driver-hit-and-run-south-hausman-road-miguel-erica-cantu-san-antonio-texas/273-554b6556-8faa-4177-ac55-e826713ff85e","h":"Family seeks help identifying driver after hit-and-run on South Hausman Road","p":"2026-12-08T02:19Z","fs":"2026-12-08T03:04Z","t":"2026-12-08T02:19Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","family:family"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"1484e79be565","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/sports/san-diego-bowl-games-teams-announced/","h":"Matchups announced for Onion Holiday Bowl, Poinsettia Bowl in San Diego","p":"2026-12-08T02:15Z","fs":"2026-12-08T03:04Z","t":"2026-12-08T02:15Z","s":7,"g":{"fit":["city:San Diego","topic:holiday"],"novelty":["announced","published<24h"],"actionable":["place:san diego's snapdragon stadium"]},"e":["san diego's snapdragon stadium"],"f":"t-780582c047","pr":"normal"},
     {"k":"25039a014989","c":"San Diego","o":"kpbs.org","n":"KPBS (Arts & Culture)","u":"https://www.kpbs.org/news/arts-culture/2026/12/07/a-big-love-letter-to-filipino-culture-at-national-citys-seafood-city","h":"A 'big love letter' to Filipino culture at National City's Seafood City","p":"2026-12-08T02:08Z","fs":"2026-12-08T03:04Z","t":"2026-12-08T02:08Z","s":3,"g":{"fit":["city:San Diego (local outlet)","topic:pop up"],"novelty":["published<24h"],"actionable":[]}},
@@ -508,8 +499,6 @@
     {"k":"6b79a054bc45","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/crime/gymnastics-coach-sentencing-sexual-assault-child-kendall-county/273-c93779eb-85f7-4045-95b2-06a7b2c8e773","h":"Former gymnastics coach sentenced to 18 years for sexually assaulting child at Kendall County camp, D.A. says","p":"2026-12-07T18:01Z","fs":"2026-12-07T18:04Z","t":"2026-12-07T18:01Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","family:child"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"45fe66cab10f","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/kathy-hochul-op-ed-raising-taxes-free-childcare/","h":"Gov. Hochul announces plan to raise taxes on corporations, the rich to fund free childcare","p":"2026-12-07T17:35Z","fs":"2026-12-07T18:04Z","t":"2026-12-07T17:35Z","s":7,"g":{"fit":["city:New York City","topic:universal"],"novelty":["announces","new","announced","published<24h"],"actionable":["price:free"]}},
     {"k":"8bb487a7adf1","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/alabama-family-finds-9-foot-alligator-doorstep-brevard-county/ATYY7TIHMJCYFP7Y4ZLOJHTLNI/","h":"Alabama family finds 9-foot alligator on doorstep in Brevard County","p":"2026-12-07T17:29Z","fs":"2026-12-07T18:04Z","t":"2026-12-07T17:29Z","s":6,"g":{"fit":["city:Orlando (local outlet)","family:family"],"novelty":["new","published<24h"],"actionable":["date:saturday"]}},
-    {"k":"89044ca846fd","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/hochul-announces-plan-to-raise-taxes-to-fund-free-childcare/","h":"Hochul announces plan to raise taxes to fund free childcare","p":"2026-12-07T17:28Z","fs":"2026-12-07T18:04Z","t":"2026-12-07T17:28Z","s":7,"g":{"fit":["city:New York City","topic:universal"],"novelty":["announces","new","announced","published<24h"],"actionable":["price:free"]}},
-    {"k":"9283574c768c","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/07/hideouts-holiday-bazaar-to-showcase-local-micro-cake-bakers-and-cooks/","h":"Hideout's Holiday Bazaar To Showcase Local Micro Cake Bakers And Cooks","p":"2026-12-07T17:26Z","fs":"2026-12-07T18:04Z","t":"2026-12-07T17:26Z","s":5,"g":{"fit":["city:Chicago (local outlet)","topic:holiday,free event"],"novelty":["published<24h"],"actionable":["date:saturday","price:free"]}},
-    {"k":"af01d3a0ad53","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/news/florida-news/floridas-preliminary-snap-error-rate-now-exceeds-15-new-report-says/","h":"Florida's preliminary SNAP error rate now exceeds 15%, new report says","p":"2026-12-07T17:11Z","fs":"2026-12-07T18:04Z","t":"2026-12-07T17:11Z","s":6,"g":{"fit":["city:Orlando","family:children"],"novelty":["new","first","published<24h"],"actionable":[]}}
+    {"k":"89044ca846fd","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/hochul-announces-plan-to-raise-taxes-to-fund-free-childcare/","h":"Hochul announces plan to raise taxes to fund free childcare","p":"2026-12-07T17:28Z","fs":"2026-12-07T18:04Z","t":"2026-12-07T17:28Z","s":7,"g":{"fit":["city:New York City","topic:universal"],"novelty":["announces","new","announced","published<24h"],"actionable":["price:free"]}}
   ]
 }

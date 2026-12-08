@@ -1,6 +1,41 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-53517435b9",
+      "city": "San Antonio",
+      "title": "'OH MY GOD!' Viral video shows biker strike child during stunt on Tampa Riverwalk",
+      "links": [
+        {
+          "outlet": "News 6 ClickOrlando (local news)",
+          "url": "https://www.clickorlando.com/news/local/2026/12/08/oh-my-god-viral-video-shows-biker-strike-child-during-stunt-on-tampa-riverwalk/",
+          "published": "2026-12-08T10:00Z"
+        }
+      ],
+      "first_seen": "2026-12-08T10:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "family:child"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:viral"
+        ],
+        "actionable": [
+          "place:tampa riverwalk"
+        ]
+      },
+      "matched_terms": [
+        "child",
+        "viral"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
