@@ -2449,7 +2449,7 @@ function nycListings(today = nycToday) {
 const nycRoomChecks = {
   [nycBeaconName]: ["Beds: the official two-bedroom suite page lists two doubles, a king, a queen sofa bed and two bathrooms; the booking label said four double beds.", "Kids: capacity wording allows up to two children, so confirm a party with three.", "Renovation: weekday work 9 a.m. to 5 p.m. was announced with no end date or floors; ask about your dates."],
   [nycRadioName]: ["Beds: the official page lists one queen, two twins and a sofa bed; the booking engine listed a queen, two doubles and a sofa bed.", "Capacity: five guests plus one child 12 or under.", "Deposit: a separate deposit is due at check-in; refundability not stated."],
-  [nycTrypName]: ["Room: the TRYP FAMILY room lists two queens, a sofa bed, a bunk bed and one bathroom; published capacity eight.", "Kitchen: a mini refrigerator and coffee maker are listed; no cooking equipment is listed.", "Fees: on October 11 the official booking price included the resort fee and City Hotel Fee; Google listings may not, so check current fees."]
+  [nycTrypName]: ["Room: the TRYP FAMILY room lists two queens, a sofa bed, a bunk bed and one bathroom; published capacity eight.", "Kitchen: on October 11 a mini refrigerator and coffee maker were listed (the December 8 overview adds a microwave in every room; no stove or kitchen is listed).", "Fees: on October 11 the official booking price included the resort fee and City Hotel Fee; Google listings may not, so check current fees."]
 };
 
 // Q19 (OWNER D26, 2026-11-02): the July 25 two-adult samples are gone from the page and CSV; records keep them as history.
@@ -2471,8 +2471,8 @@ const nycPickPrice = (name, today) => {
 };
 const nycFactsRead = {
   "Embassy Suites by Hilton New York Manhattan Times Square": "Breakfast, reception, cribs and the mandatory charge re-read Nov 5, 2026; room layouts last read July 25, 2026.",
-  [nycTrypName]: "Hotel overview re-read Nov 5, 2026; family-room details last read July 25 and October 11, 2026.",
-  "New York Marriott Marquis": "Connecting and two-double rooms re-read Nov 5, 2026; crib, rollaway and charge details last read July 25, 2026."
+  [nycTrypName]: "Hotel overview re-read Dec 8, 2026 (every room lists a mini-refrigerator and microwave); family-room details last read July 25 and October 11, 2026.",
+  "New York Marriott Marquis": "Overview re-read Dec 8, 2026: parking $150 a day (on-site or valet; tax not stated). Connecting and two-double rooms re-read Nov 5, 2026; crib, rollaway and charge details last read July 25, 2026."
 };
 const nycFactsLine = (hotel) => nycFactsRead[hotel.name] || "Official hotel pages re-read Nov 5, 2026.";
 const nycPriceContext = (hotel, today) => `${nycSet(hotel, "weekend", today)?.any ? "Google's price does not name a room, so price" : "Price"} ${hotel.priceAsk} for your dates.`;
