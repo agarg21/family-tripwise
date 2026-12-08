@@ -41,14 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "lef20282c68c7": "2026-12-08T17:00Z",
-    "t4edabebb2e30": "2026-12-08T17:00Z",
-    "l419722609066": "2026-12-08T17:00Z",
-    "t1ce70152306b": "2026-12-08T17:00Z",
-    "lb5e70b166b58": "2026-12-08T17:00Z",
-    "tfddb9ecaac94": "2026-12-08T17:00Z",
-    "la3a53b2f22d1": "2026-12-08T17:00Z",
-    "t1fd4b7785ed9": "2026-12-08T17:00Z",
     "lc478ae646ca5": "2026-12-08T20:00Z",
     "t4a84f310e9e8": "2026-12-08T20:00Z",
     "l170011e4464e": "2026-12-08T20:00Z",
@@ -442,9 +434,15 @@
     "lf3e972e4dbe4": "2026-12-13T16:00Z",
     "te05f4481f78d": "2026-12-13T16:00Z",
     "lb52096a671a0": "2026-12-13T16:00Z",
-    "t8642e14099d7": "2026-12-13T16:00Z"
+    "t8642e14099d7": "2026-12-13T16:00Z",
+    "la766ef10f046": "2026-12-13T17:00Z",
+    "t2930c56e2fa3": "2026-12-13T17:00Z",
+    "l9233962a7e29": "2026-12-13T17:00Z",
+    "t2f14e27befe2": "2026-12-13T17:00Z"
   },
   "recent": [
+    {"k":"9233962a7e29","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/music/live-music-picks-previews/shaun-cassidy-brings-his-unwrapped-holiday-show-to-orlandos-plaza-live/","h":"Shaun Cassidy brings his Unwrapped holiday show to Orlando's Plaza Live","p":"2026-12-08T17:00Z","fs":"2026-12-08T17:04Z","t":"2026-12-08T17:00Z","s":8,"g":{"fit":["city:Orlando","topic:holiday"],"novelty":["new","first","published<24h"],"actionable":["date:wednesday","place:orlando's plaza"]},"e":["orlando's plaza"],"f":"t-0aa512ca9b","pr":"normal"},
+    {"k":"a766ef10f046","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/08/winter-park-businessman-pleads-no-contest-in-child-sex-case/","h":"Winter Park businessman Alan Chambers pleads no contest in child sex case","p":"2026-12-08T16:43Z","fs":"2026-12-08T17:04Z","t":"2026-12-08T16:43Z","s":6,"g":{"fit":["city:Orlando","family:child"],"novelty":["this year","published<24h"],"actionable":[]}},
     {"k":"b52096a671a0","c":"Washington DC","o":"washingtoncitypaper.com","n":"Washington City Paper","u":"https://washingtoncitypaper.com/article/798238/dc-gets-to-keep-childrens-hospital-but-east-of-the-river-distance-matters/","h":"D.C. Gets to Keep Children's Hospital, But East of the River \"Distance Matters\"","p":"2026-12-08T15:58Z","fs":"2026-12-08T16:04Z","t":"2026-12-08T15:58Z","s":5,"g":{"fit":["city:Washington DC","family:children's"],"novelty":["published<24h"],"actionable":["place:medstar washington hospital center"]},"e":["medstar washington hospital center"]},
     {"k":"95b7b560c83e","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/arts/things-to-do/san-antonios-free-new-years-eve-celebration-returns-with-fireworks-live-music-and-carnival-rides/","h":"San Antonio's free New Year's Eve celebration returns with fireworks, live music and carnival rides","p":"2026-12-08T15:53Z","fs":"2026-12-08T16:04Z","t":"2026-12-08T15:53Z","s":8,"g":{"fit":["city:San Antonio","topic:new year's eve,fireworks"],"novelty":["new","returns","first","published<24h"],"actionable":["date:new year's eve","price:free"]},"f":"t-1e90e6071f","pr":"normal"},
     {"k":"f30ae7bfaec6","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/08/where-to-find-santa-in-san-antonio-for-holiday-photos/","h":"Where to find Santa in San Antonio for holiday photos","p":"2026-12-08T13:41Z","fs":"2026-12-08T16:04Z","t":"2026-12-08T13:41Z","s":4,"g":{"fit":["city:San Antonio","topic:santa,holiday"],"novelty":["published<24h"],"actionable":[]}},
@@ -473,8 +471,6 @@
     {"k":"7abeb2fd66b9","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/holiday-market-at-palmhouse-evanston-december-2026/","h":"This free holiday market takes over a 10,000 sq ft venue near Chicago for one day only this month","p":"2026-12-07T22:33Z","fs":"2026-12-07T23:04Z","t":"2026-12-07T22:33Z","s":7,"g":{"fit":["city:Chicago","topic:holiday market"],"novelty":["first","published<24h"],"actionable":["price:free"]},"f":"t-f847e8b080","pr":"normal"},
     {"k":"ce1818e0224d","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/news/health/childrens-national-plans-new-hospital-campus-at-former-walter-reed-site-in-dc-federal-bowser/65-fc3cdfee-4810-4395-9828-efb15288e4ce","h":"Children's National plans new hospital campus at former Walter Reed site in D.C.","p":"2026-12-07T22:12Z","fs":"2026-12-07T23:04Z","t":"2026-12-07T22:12Z","s":6,"g":{"fit":["city:Washington DC","family:children's"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"a3287686ea39","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/baby-formula-food-pantry-new-york-new-jersey/","h":"Baby formula can be hard to find at Tri-State Area food pantries. Here's how to get help.","p":"2026-12-07T21:52Z","fs":"2026-12-07T23:04Z","t":"2026-12-07T21:52Z","s":3,"g":{"fit":["city:New York City (local outlet)","family:parents"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"dfa20bd0b4bb","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/07/two-weeks-underwater-catalina-drive-families-come-home-to-mold-flooded-houses-and-soaked-belongings/","h":"Two Weeks Underwater: Catalina Drive families come home to mold, flooded houses and soaked belongings","p":"2026-12-07T21:09Z","fs":"2026-12-07T23:04Z","t":"2026-12-07T21:09Z","s":5,"g":{"fit":["city:Orlando (local outlet)","family:families"],"novelty":["returning","published<24h"],"actionable":[]}},
-    {"k":"7bd9e01aed10","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/crime/bcso-asks-help-finding-man-caught-video-stealing-mail-near-seaworld-san-antonio-texas-w-loop-1604-n/273-47ee1896-4ec7-4a13-a5d6-7838dc3304e4","h":"BCSO asks for help finding man caught on video stealing mail near SeaWorld","p":"2026-12-07T20:59Z","fs":"2026-12-07T21:04Z","t":"2026-12-07T20:59Z","s":4,"g":{"fit":["city:San Antonio (local outlet)","topic:seaworld"],"novelty":["published<24h"],"actionable":["date:sunday"]}},
-    {"k":"5f890b3b6186","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/regal-bar-reindeer-room-pop-up/","h":"La Mesa bar transforms into holiday pop-up","p":"2026-12-07T20:19Z","fs":"2026-12-07T21:04Z","t":"2026-12-07T20:19Z","s":4,"g":{"fit":["city:San Diego (local outlet)","topic:holiday,pop up,christmas"],"novelty":["published<24h"],"actionable":["date:saturday"]}}
+    {"k":"dfa20bd0b4bb","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/07/two-weeks-underwater-catalina-drive-families-come-home-to-mold-flooded-houses-and-soaked-belongings/","h":"Two Weeks Underwater: Catalina Drive families come home to mold, flooded houses and soaked belongings","p":"2026-12-07T21:09Z","fs":"2026-12-07T23:04Z","t":"2026-12-07T21:09Z","s":5,"g":{"fit":["city:Orlando (local outlet)","family:families"],"novelty":["returning","published<24h"],"actionable":[]}}
   ]
 }
