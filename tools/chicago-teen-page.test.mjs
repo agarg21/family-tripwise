@@ -40,7 +40,7 @@ test("keeps one canonical, indexable eight-choice Chicago teen page", () => {
   assert.match(html, /<link rel="canonical" href="https:\/\/familytripwise\.com\/things-to-do\/chicago-with-teens\.html">/);
   assert.doesNotMatch(html, /<meta[^>]+name="robots"[^>]+noindex/i);
   assert.equal((sitemap.match(/https:\/\/familytripwise\.com\/things-to-do\/chicago-with-teens\.html/g) || []).length, 1);
-  assert.match(html, /Venue facts read:<\/strong> November 8, 2026 \(a few pages older, dated in Sources\)/);
+  assert.match(html, /Venue facts read:<\/strong> December 8, 2026 \(cruise, 360 CHICAGO, Second City\) and November 8, 2026 \(others, dated in Sources\)/);
   for (const name of names) assert.ok(html.includes(name), `missing ${name}`);
   assert.equal((html.match(/<tbody>[\s\S]*?<\/tbody>/)?.[0].match(/<tr>/g) || []).length, 8);
 });

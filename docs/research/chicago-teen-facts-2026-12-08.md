@@ -1,0 +1,12 @@
+# Chicago with teens: July 23 source re-reads (2026-12-08)
+
+G13 audit rank 8 (things-to-do/chicago-with-teens.html). Official pages read once each on 2026-12-08; extracted facts only.
+
+| Source | Observed 2026-12-08 | Change vs previous |
+|---|---|---|
+| https://www.architecture.org/city-tours/river-cruise | "The River Cruise season has been extended through December 20!"; "Starting November 28, enjoy Friday, Saturday and Sunday departures"; "Starting at $57"; every person needs a ticket incl. infants; 90 min; "All tours depart rain or shine"; guests who cannot climb to the upper deck may use the bow deck or "climate-controlled cabin"; no 2027 dates | Season was listed to Nov 22 (Nov 8 read); now extended to Dec 20, Fri-Sun. Page shows the extension. |
+| https://www.architecture.org/city-tours/accessibility-and-safety | Refers First Lady cruise accessibility to cruisechicago.com/accessibility; bus and Frank Lloyd Wright notes only | July 23 "First Lady not wheelchair accessible" wording no longer on this page: dropped from the table, replaced with the cruise page's deck/cabin note. |
+| https://360chicago.com/ | Daily 9 a.m.-11 p.m. (last entry stated as 1 hour before close and as 10 pm); General Admission from $27 Adult (12+), $19 Child (age band not defined); TILT 42 in minimum; tax not stated; no cloudy-day/visibility policy | Replaces the July 23 /experience read; the July "can remain open when visibility is poor" line is not renewed (removed). Nov 1 ticket-page prices unchanged. |
+| https://www.secondcity.com/show-finder/chicago | "does not admit children under the age of 13"; "Children 13-17 years old must be accompanied by an adult"; "$6.95 per ticket fee" online/phone; no show titles or prices listed | Replaces the July 23 /shows/chicago link. Fee added to the cost cell. FAQ (Nov 8) "unless noted" wording kept. |
+| https://www.choosechicago.com/articles/families/top-10-chicago-must-dos-with-teens-or-tweens/ (tourism board, third party) | Published Feb 4, 2026, modified Sep 28, 2026; includes Griffin MSI, Navy Pier/Flyover, architecture boat tours, 360 CHICAGO among 13 ideas | URL moved (old -2 slug); link only, no fact published from it. |
+| https://www.artic.edu/visit/explore-on-your-own/mobile-app-audio-tours | Fetch served an undated stored copy (free app, Teen Tour, no rentable devices) | Renews nothing; now link only. Free-app/teen-voice facts rest on the Nov 8 teen audio guide read. |

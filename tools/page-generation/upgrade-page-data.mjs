@@ -2624,9 +2624,9 @@ export const teenPages = {
     removeGeneratedAgeSections: true,
     baseReplacements: [
       ["<h1>Things to do in Chicago with teens</h1>", "<h1>Things to Do in Chicago With Teens: 8 Picks by Trip Style</h1>"],
-      ["<p>A focused activity guide for teens in Chicago, with the main kids guide kept as the broader planning hub.</p>", "<p>Family-of-4 estimate (2 adults + 2 teens 14-17, prices read Nov 1, 2026): Art Institute ≈ $116 · 360 CHICAGO from ≈ $108 with tax · river cruise from ≈ $228 (season listed to Nov 22) · Lakefront Trail free.</p>"],
-      ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Venue facts read:</strong> November 8, 2026 (a few pages older, dated in Sources) <span aria-hidden=\"true\">·</span> <strong>Ticket prices checked:</strong> November 1, 2026</p>"],
-      ["<p><strong>How this guide was built:</strong> Family Tripwise compares official attraction and hotel information, family logistics, search-intent research, and practical planning tradeoffs like age fit, stroller friction, weather backup, nap timing, walking distance, and lodging base.</p>", "<p>Teen fit, time, walking, weather, and flexibility labels are Family Tripwise editorial estimates; dollar prices are official prices read November 1, 2026 (TILT add-on November 8). Check the exact ticket, event, age or height rule, weather policy, and accessibility details before committing.</p>"],
+      ["<p>A focused activity guide for teens in Chicago, with the main kids guide kept as the broader planning hub.</p>", "<p>Family of 4, 2 teens 14-17, Nov 1 prices: Art Institute ≈ $116; 360 CHICAGO ≈ $108+; river cruise ≈ $228+ (Fri-Sun to Dec 20); Lakefront Trail free.</p>"],
+      ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Venue facts read:</strong> December 8, 2026 (cruise, 360 CHICAGO, Second City) and November 8, 2026 (others, dated in Sources) <span aria-hidden=\"true\">·</span> <strong>Ticket prices checked:</strong> November 1, 2026</p>"],
+      ["<p><strong>How this guide was built:</strong> Family Tripwise compares official attraction and hotel information, family logistics, search-intent research, and practical planning tradeoffs like age fit, stroller friction, weather backup, nap timing, walking distance, and lodging base.</p>", "<p>Teen fit, time and flexibility labels are Family Tripwise editorial estimates; dollar prices are official prices read Nov 1, 2026 (TILT Nov 8). Check the exact ticket before buying.</p>"],
       ["<img src=\"https://commons.wikimedia.org/wiki/Special:Redirect/file/Millennium%20park%2Cchicago.JPG\" alt=\"Millennium Park in Chicago at dusk.\" loading=\"eager\" decoding=\"async\">", "<img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Millennium_park%2Cchicago.JPG/1280px-Millennium_park%2Cchicago.JPG\" alt=\"Millennium Park in Chicago at dusk.\" width=\"1280\" height=\"960\" loading=\"eager\" decoding=\"async\">"],
       ["<figcaption>Photo: Behnazkhazai, Wikimedia Commons, CC BY-SA 3.0. <a href=\"https://commons.wikimedia.org/wiki/File:Millennium_park,chicago.JPG\">License and source</a>.</figcaption>", "<figcaption>Photo: Behnazkhazai via <a href=\"https://commons.wikimedia.org/wiki/File:Millennium_park,chicago.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. No editorial changes; Family Tripwise serves a resized copy.</figcaption>"]
     ],
@@ -2643,19 +2643,19 @@ export const teenPages = {
       ["Movement and route choice", "One Lakefront Trail segment", "Agree on the mode, distance, turnaround, and photo or food goal so the teen has agency without an aimless route."],
       ["Older-kid evening", "One selected Second City show", "Live comedy can feel distinctly different from the daytime plan when the exact rating, age rule, and return timing fit."]
     ],
-    comparisonNote: "Dollar prices are official prices read November 1, 2026 (TILT add-on Nov 8); checks are official facts read Nov 8 (Flyover height Nov 3). Time, area, format and flexibility labels are editorial estimates, not venue guarantees.",
-    comparisonCostNote: "Family of 4 estimate (2 adults, 2 teens 14‑17; official prices read Nov 1, 2026): Art Institute ≈ $116; 360 CHICAGO from ≈ $108 (tax included); architecture cruise from ≈ $228 (2026 season listed to Nov 22).",
+    comparisonNote: "Prices: official, read Nov 1, 2026 (TILT Nov 8). Checks: official facts read Nov 8 or Dec 8 (Flyover height Nov 3). Time, area and flexibility are editorial estimates.",
+    comparisonCostNote: "Family of 4 estimate (2 adults, 2 teens 14‑17; prices read Nov 1, 2026): Art Institute ≈ $116; 360 CHICAGO from ≈ $108 (tax included); architecture cruise from ≈ $228 (Fri-Sun to Dec 20, read Dec 8).",
     comparisonClass: "teen-comparison ds-table chi-teen-ds",
     comparisonHeaders: ["Activity", "Teen reason", "Time", "Area / format", "Flexibility", "Check before choosing", "Pair nearby", "Cost"],
     rows: [
-      ["Chicago Architecture Center river cruise", "City story, skyline photos, and a fixed narrative instead of another gallery", "About 90 min", "River North / exposed cruise", "Low", "Rain or shine; First Lady boat not wheelchair accessible; check boat", "Riverwalk meal", "From $57 a person; everyone needs a ticket, infants too. 2026 season listed to Nov 22"],
+      ["Chicago Architecture Center river cruise", "City story, skyline photos, and a fixed narrative instead of another gallery", "About 90 min", "River North / exposed cruise", "Low", "Rain or shine; upper deck by stairs, else bow deck or heated cabin", "Riverwalk meal", "From $57 a person; everyone needs a ticket, infants too. Fri-Sun departures to Dec 20 (read Dec 8)"],
       ["Griffin Museum of Science and Industry", "A choose-your-mission visit built around U-505, engineering, storms, or another current exhibit", "3-5 hrs", "Hyde Park / large indoor museum", "Medium", "U-505 tour: extra timed ticket, about 25 min, no strollers", "Hyde Park meal", "Paid; prices did not load on the official page Nov 1; check live. Add-ons and parking extra"],
       ["Art Institute Teen Audio Guide", "Self-paced art context voiced and produced by Chicago teens", "2-3 hrs", "Loop / large indoor museum", "High", "App, galleries, admission and hours", "Millennium Park", "$32 adult, $26 ages 14-17, under 14 free; Chicago residents ages 14-17 free; some exhibitions extra; audio guide free"],
       ["360 CHICAGO and optional TILT", "Skyline and photo payoff with an opt-in physical thrill", "60-90 min", "Streeterville / contained indoor visit", "Medium", "Visibility; TILT 42 in+, add-on only", "Magnificent Mile meal", "From $27 ages 12+, from $19 ages 3-11, tax included; varies by day and time. TILT add-on $14-18 a person (read Nov 8; tax not stated)"],
       ["Wrigley Field tour or selected game", "Sports culture, stadium details, and a behind-the-scenes or live-game goal", "Tour 75-90 min, or game length", "Wrigleyville / stadium route", "Low", "Tour or game; ballpark: no backpacks, cashless", "Wrigleyville meal", "Paid; no tour price on the official page Nov 1; check live"],
       ["Lakefront Trail, one bounded segment", "Movement, route choice, skyline photos, and a teen-chosen turnaround goal", "60-120 min", "Lakefront / exposed route", "High", "Repairs 63rd St to Foster Ave (notice Sept 15, 2026); weather", "Exit-area meal", "Free; bike rental extra"],
       ["Flyover at Navy Pier", "Immersive media and a shared sensory reaction with less route navigation", "About 25-30 min (ride 8-10 min)", "Navy Pier / contained indoor visit", "Medium", "40 in+; wind, mist, scents; closed Thanksgiving, Christmas", "Streeterville meal", "Paid; no price on the official page Nov 1; check live"],
-      ["Second City, one selected show", "Live comedy, audience input, and an evening that is not built around younger kids", "Show-dependent", "Old Town / indoor seated show", "Low", "13+ unless noted; 13-17 with an adult; rating", "Early Old Town meal", "Paid; price depends on the show; check live"]
+      ["Second City, one selected show", "Live comedy, audience input, and an evening that is not built around younger kids", "Show-dependent", "Old Town / indoor seated show", "Low", "13+ unless noted; 13-17 with an adult; rating", "Early Old Town meal", "Paid; price depends on the show; $6.95 online fee per ticket (read Dec 8); check live"]
     ],
     detailsEyebrow: "High-friction choices",
     detailsTitle: "Four choices that need an exact check",
@@ -2684,7 +2684,7 @@ export const teenPages = {
     officialChecksTitle: "Three checks that can change a teen plan",
     officialChecks: [
       ["Exact product, not attraction name", "Griffin MSI add-ons, Wrigley tours and games, Flyover films, and Second City productions are different products. Select the exact one before checking age, content, duration, accessibility, and total price.", [["https://www.griffinmsi.org/tours/u-505-submarine-on-board-tour", "Griffin MSI U-505 tour"], ["https://www.mlb.com/cubs/ballpark/tours", "Wrigley Field tours"], ["https://www.experienceflyover.com/chicago/plan-your-visit/frequently-asked-questions/", "Flyover Chicago FAQ"], ["https://www.secondcity.com/shows/chicago", "Second City Chicago shows"]]],
-      ["Weather, visibility, and route", "The architecture cruise and Lakefront Trail are exposed. 360 CHICAGO can remain open when visibility is poor. Recheck conditions and the exact route or ticket near the visit.", [["https://www.architecture.org/city-tours/river-cruise", "Chicago Architecture Center river cruise"], ["https://www.chicagoparkdistrict.com/lakefront-trail", "Chicago Park District Lakefront Trail"], ["https://360chicago.com/experience", "360 CHICAGO experience"]]],
+      ["Weather, visibility, and route", "The architecture cruise and Lakefront Trail are exposed; cruises depart rain or shine (read Dec 8). 360 CHICAGO's home page states no cloudy-day policy, so check visibility before buying.", [["https://www.architecture.org/city-tours/river-cruise", "Chicago Architecture Center river cruise"], ["https://www.chicagoparkdistrict.com/lakefront-trail", "Chicago Park District Lakefront Trail"], ["https://360chicago.com/", "360 CHICAGO home page"]]],
       ["Age, height, and adult accompaniment", "The official TILT minimum is 42 inches, and TILT is sold only as an add-on to admission (read Nov 8). Second City generally excludes children under 13 unless noted, and ages 13-17 require an adult. Check the exact product again before buying.", [["https://360chicago.com/faqs/tilt", "360 CHICAGO TILT FAQ"], ["https://www.secondcity.com/faqs", "Second City theater FAQ"]]]
     ],
     visibleFaqs: true,
@@ -2694,7 +2694,7 @@ export const teenPages = {
       ["What can families do in Chicago with teens when the weather is bad?", "Use Griffin MSI, the Art Institute, or a selected show as the main indoor anchor; Flyover is a short add-on, about 25-30 minutes. Recheck tickets and routes, and remember that a large museum can still involve substantial walking."],
       ["Can teenagers explore Chicago attractions on their own?", "This guide does not make independent-roaming or safety assurances. Check the venue's minor policy, the exact route, transit conditions, time of day, and your own family's supervision plan."]
     ],
-    sourcesIntro: "Official cruise, Griffin MSI, Art Institute teen guide, TILT FAQ, Wrigley, Lakefront Trail, Navy Pier Flyover and Second City FAQ pages read November 8, 2026; Architecture Center accessibility, 360 CHICAGO experience, Art Institute app, Second City shows and Choose Chicago pages checked July 23, 2026 (older); Flyover FAQ read November 3, 2026; ticket prices, including the Wrigley tours page, checked November 1, 2026. Reopen the exact ticket or event page near the visit for changing details.",
+    sourcesIntro: "Read December 8, 2026: Architecture Center river cruise and accessibility pages, 360 CHICAGO home page, Second City Chicago show finder, Choose Chicago teens list. Read November 8: Griffin MSI, Art Institute teen guide, TILT FAQ, Wrigley, Lakefront Trail, Navy Pier Flyover, Second City FAQ. Flyover FAQ November 3. Art Institute app page: link only (undated copy). Ticket prices, including Wrigley tours, checked November 1, 2026. Reopen the exact ticket page near the visit.",
     sources: [
       ["Chicago Architecture Center river cruise", "https://www.architecture.org/city-tours/river-cruise"],
       ["Chicago Architecture Center accessibility and safety", "https://www.architecture.org/city-tours/accessibility-and-safety"],
@@ -2702,16 +2702,16 @@ export const teenPages = {
       ["Griffin Museum of Science and Industry", "https://www.griffinmsi.org/about"],
       ["Art Institute Teen Audio Guide", "https://www.artic.edu/learn-with-us/teens/teen-audio-guide"],
       ["Art Institute mobile app and audio tours", "https://www.artic.edu/visit/explore-on-your-own/mobile-app-audio-tours"],
-      ["360 CHICAGO experience", "https://360chicago.com/experience"],
+      ["360 CHICAGO home page", "https://360chicago.com/"],
       ["360 CHICAGO TILT FAQ", "https://360chicago.com/faqs/tilt"],
       ["Wrigley Field tours", "https://www.mlb.com/cubs/ballpark/tours"],
       ["Wrigley Field information guide", "https://www.mlb.com/cubs/ballpark/information/guide"],
       ["Chicago Park District Lakefront Trail", "https://www.chicagoparkdistrict.com/lakefront-trail"],
       ["Flyover at Navy Pier", "https://navypier.org/pier-locations/flyover/"],
       ["Flyover Chicago rider and sensory FAQ", "https://www.experienceflyover.com/chicago/plan-your-visit/frequently-asked-questions/"],
-      ["Second City Chicago shows", "https://www.secondcity.com/shows/chicago"],
+      ["Second City Chicago show finder", "https://www.secondcity.com/show-finder/chicago"],
       ["Second City theater FAQ", "https://www.secondcity.com/faqs"],
-      ["Choose Chicago activities for teens or tweens", "https://www.choosechicago.com/articles/families/top-10-chicago-must-dos-with-teens-or-tweens-2/"],
+      ["Choose Chicago activities for teens or tweens", "https://www.choosechicago.com/articles/families/top-10-chicago-must-dos-with-teens-or-tweens/"],
       ["Shedd Aquarium lakefront photo source and license", "https://commons.wikimedia.org/wiki/File:The_Shedd_Aquarium_-_7714039518.jpg"],
       ["CC BY 2.0 license", "https://creativecommons.org/licenses/by/2.0/"]
     ]
