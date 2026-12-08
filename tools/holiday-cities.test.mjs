@@ -180,7 +180,7 @@ test("NYC: published prices, what's free, and passed sessions leave", () => {
   assert.equal(n["hp-forbidden-forest"].cost_low, Math.round(4 * 42.9));
   assert.equal(n["hp-forbidden-forest"].cost_high, Math.round(2 * 49.9 + 2 * 39.9));
   assert.match(holidayCityPage("new-york-city", data, "2027-01-03").match(/<article id="hp-forbidden-forest"[\s\S]*?<\/article>/)[0], /≈ \$172 to \$180/);
-  const stale = holidayCityPage("new-york-city", data, "2027-01-04").match(/<main[\s\S]*<\/main>/)[0]; // after the newest NYC price reads (Dec 4: Harry Potter forest, ends Jan 3; Dec 3: Met tree; Dec 1: AMNH tree; Nov 30: Lightscape, Bryant Park rink) go stale
+  const stale = holidayCityPage("new-york-city", data, "2027-01-07").match(/<main[\s\S]*<\/main>/)[0]; // after the newest NYC price reads (Dec 7: Elf Experience coat check; Dec 4: Harry Potter forest, ends Jan 3; Dec 3: Met tree; Dec 1: AMNH tree; Nov 30: Lightscape, Bryant Park rink) go stale
   assert.doesNotMatch(stale, /\$\d/);
   assert.match(stale, /Free with your own skates/);
   assert.equal(openEvents(nyc, "2027-03-01").length, 0);
@@ -666,14 +666,15 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.deepEqual(validateChristmasDays(nyc), []);
   const section = (day) => holidayCityPage("new-york-city", data, day).match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
   const dec1 = section("2026-12-01");
-  assert.match(dec1, /Open Fri Dec 25:<\/strong> <a href="#rockefeller-tree">/);
+  assert.match(dec1, /Open Fri Dec 25:<\/strong><ul><li><a href="#rockefeller-tree">[^\n]*<li><a href="#elf-experience">Elf Experience<\/a>: 11 a\.m\. to 5 p\.m\.<\/li>/);
   assert.match(dec1, /Closed Fri Dec 25:[^\n]*#grand-central-train-show">Grand Central train show<\/a>[^\n]*#merchants-house-christmas-carol">[^<]*<\/a> \(no show\)/);
   assert.match(dec1, /Open on Christmas Eve and Christmas Day 2026\?/);
   // Date order: Christmas Eve first.
   assert.ok(dec1.indexOf("Christmas Eve, Thu Dec 24:") < dec1.indexOf("Open Fri Dec 25:"));
   assert.match(dec1, /Christmas Day hours not posted:/);
   assert.doesNotMatch(dec1, /\.\.<\/li>/);
-  assert.match(dec1, /6:30\u00a0p\.m\.;/);
+  // Four or more Eve items render as a list (Elf Experience added Dec 8), so each item ends without a separator.
+  assert.match(dec1, /6:30\u00a0p\.m\.<\/li>/);
   // From Dec 25 Brookfield Santa (to Dec 24) has gone, so the Eve line would end "p.m."; on Dec 24 it ends with one period.
   const eveOnly = section("2026-12-24").match(/Christmas Eve[^\n]*/)[0];
   assert.doesNotMatch(eveOnly, /\.\.<\/li>/);

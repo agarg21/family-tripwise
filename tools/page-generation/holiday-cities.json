@@ -4688,6 +4688,12 @@
       ],
       "news": [
         {
+          "until": "2026-12-15",
+          "name": "Elf Experience",
+          "text": "a 40-minute walk-through of Elf movie rooms (Candy Cane Forest, Santa's Workshop) at Rockefeller Center, daily 10 a.m.-10 p.m. to Jan 18. No ticket prices posted; under-3s free, no strollers inside (official site, Dec 7 copy).",
+          "href": "#elf-experience"
+        },
+        {
           "until": "2026-12-12",
           "name": "Free Santa at the ferry terminal",
           "text": "free Santa Sat Dec 12, 3 to 5 p.m., and Dec 19-20, 4 to 6 p.m., at NY Waterway's Midtown ferry terminal (W 39th St and 12th Ave), plus kids' crafts (ferry company page, read Dec 7).",
@@ -4992,6 +4998,13 @@
             "dec25": "open",
             "dec25_note": "lit for 24 hours",
             "dec24": "lit"
+          },
+          {
+            "id": "elf-experience",
+            "short": "Elf Experience",
+            "dec25": "open",
+            "dec25_note": "11 a.m. to 5 p.m.",
+            "dec24": "11 a.m. to 5 p.m."
           },
           {
             "id": "grand-central-train-show",
@@ -6301,6 +6314,43 @@
               "url": "https://business.nyctourism.com/press-media/press-releases/holidays-in-nyc-press-release-2026"
             }
           ]
+        },
+        {
+          "id": "elf-experience",
+          "name": "The Elf Experience at HERO",
+          "place": "HERO, Rink Level, Rockefeller Center, West 49th Street, Midtown Manhattan",
+          "dates": [
+            "Open daily to Mon Jan 18, 2027, 10 a.m. to 10 p.m., with timed entry every 15 minutes, per the official site.",
+            {
+              "text": "Short days: Dec 24, 25 and 31 and Jan 1, 11 a.m. to 5 p.m.",
+              "until": "2027-01-01"
+            }
+          ],
+          "table_when": "To Jan 18, 10 a.m.-10 p.m.",
+          "answer_when": "to Jan 18, timed entry",
+          "start_on": "2026-11-14",
+          "end_on": "2027-01-18",
+          "free": false,
+          "cost_note": "The official site lists no ticket prices, so check live; a processing fee is added to every ticket. Kids 2 and under are free; senior (65+) and student discounts exist.",
+          "kids": [
+            "About 40 minutes, walking through rooms from the Elf movie: Papa Elf's storybook, the Candy Cane Forest, Santa's Workshop, the North Pole, then back to Gimbels",
+            "All ages welcome; kids 2 and under free; kids must come with an adult",
+            "Strollers aren't allowed inside: check them on arrival"
+          ],
+          "extra": "Coat check $3; order changes cost $5. The VIP bundle adds an item the site values at up to $30; no bundle price is posted.",
+          "watch": "Arrive no more than 5 minutes before your slot; 15 minutes late can mean a later entry. All sales are final. Guests with sensory processing needs, epilepsy or claustrophobia are asked to tell staff. Address: W 49th St (the site lists both 15 and 19).",
+          "observed_on": "2026-12-07",
+          "sources": [
+            {
+              "label": "The Elf Experience official site (Dec 7 copy, fetched Dec 8)",
+              "url": "https://www.elftheexperience.com/"
+            },
+            {
+              "label": "Rockefeller Center family guide lists it (stored copy, date not shown)",
+              "url": "https://www.rockefellercenter.com/family-and-kids-guide/"
+            }
+          ],
+          "extra_stale": "Coat check and order changes cost extra; the VIP bundle adds a gift item. No bundle price is posted."
         },
         {
           "id": "nycb-nutcracker",

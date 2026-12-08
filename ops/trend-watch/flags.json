@@ -2,42 +2,6 @@
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
   "flags": [
     {
-      "id": "t-819d908526",
-      "city": "New York City",
-      "title": "Step Inside The Elf Experience at Rockefeller Center: Is It Worth It for Families?",
-      "links": [
-        {
-          "outlet": "Mommy Poppins",
-          "url": "https://mommypoppins.com/new-york-city-kids/christmashanukkah/elf-experience-review-worth-it-kids-families",
-          "published": "2026-12-08T00:00Z"
-        }
-      ],
-      "first_seen": "2026-12-08T16:04Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "family:families",
-          "topic:holiday"
-        ],
-        "novelty": [
-          "new",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "place:rockefeller center",
-          "price:ticket"
-        ]
-      },
-      "matched_terms": [
-        "families",
-        "holiday",
-        "new"
-      ],
-      "score": 10,
-      "priority": "normal"
-    },
-    {
       "id": "t-0aa512ca9b",
       "city": "Orlando",
       "title": "Shaun Cassidy brings his Unwrapped holiday show to Orlando's Plaza Live",
