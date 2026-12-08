@@ -499,8 +499,8 @@
       "source_sig": "58646f3b678dfa87",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack in Sandusky, OH",
-      "signal_hash": "48f216bbc93ab52e9bae06a193d79061",
-      "set_hash": "01a8f605bf8f73d322a63bf65b184a31",
+      "signal_hash": "ffc59281c042ed91ea0acc89e46742df",
+      "set_hash": "e64e96bf353765c87d26e7f87c66c2d6",
       "signal": [
         "Book Now",
         "Promo Code",
@@ -518,26 +518,26 @@
         "Save on a 3+ night stay when booking within 60 days of arrival.",
         "Early Saver Deal",
         "Howling Heroes Offer",
-        "Special offer for members of any auto or vehicle club!",
         "Flexible installments as low as 0% APR",
         "Book a full day pass and receive free access to select attractions.",
         "Free Attractions",
         "Heroes Day Pass Savings",
         "Always Free. Always Fun.",
         "How can I get the best resort deal on my Great Wolf vacation?",
-        "Mid-week stay dates often have the best rates, and we recommend booking your stay as far out as possible as rates tend to increase when you book closer to the …"
+        "Mid-week stay dates often have the best rates, and we recommend booking your stay as far out as possible as rates tend to increase when you book closer to the …",
+        "What can I use a promotion code for?"
       ],
-      "line_hashes": "1016c81a 1a77f051 e4423512 b3bd7e13 0d55d4f0 e375cabe 7599fa1a e65c0479 6196e3c2 c8359403 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
+      "line_hashes": "1016c81a 1a77f051 e4423512 b3bd7e13 0d55d4f0 e375cabe 7599fa1a e65c0479 6196e3c2 c8359403 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
       "first_seen_at": "2026-11-02T21:47:09.968Z",
-      "changed_at": "2026-12-07T08:38:59.340Z"
+      "changed_at": "2026-12-08T20:34:15.702Z"
     },
     "great-wolf-early-black-friday-sale": {
       "url": "https://www.greatwolf.com/poconos/deals/early-black-friday-sale",
       "source_sig": "b171d69fe0ef419b",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack in Poconos, PA",
-      "signal_hash": "ba3874458c8a1e455909b497cc8201d6",
-      "set_hash": "f15d422ffbc0172bfaf110a5ce67549b",
+      "signal_hash": "7ace68310de5f8b26957197ad95ef00a",
+      "set_hash": "66b3c829543e5cc0c69d10232413b5de",
       "signal": [
         "Book Now",
         "Promo Code",
@@ -555,18 +555,18 @@
         "Save on a 3+ night stay when booking within 60 days of arrival.",
         "Early Saver Deal",
         "Howling Heroes Offer",
-        "Special offer for members of any auto or vehicle club!",
         "Flexible installments as low as 0% APR",
         "Book a full day pass and receive free access to select attractions.",
         "Free Attractions",
         "Heroes Day Pass Savings",
         "Always Free. Always Fun.",
         "How can I get the best resort deal on my Great Wolf vacation?",
-        "Mid-week stay dates often have the best rates, and we recommend booking your stay as far out as possible as rates tend to increase when you book closer to the …"
+        "Mid-week stay dates often have the best rates, and we recommend booking your stay as far out as possible as rates tend to increase when you book closer to the …",
+        "What can I use a promotion code for?"
       ],
-      "line_hashes": "1016c81a 1a77f051 e4423512 b3bd7e13 0d55d4f0 e375cabe 7599fa1a e65c0479 6196e3c2 51c24da7 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
+      "line_hashes": "1016c81a 1a77f051 e4423512 b3bd7e13 0d55d4f0 e375cabe 7599fa1a e65c0479 6196e3c2 51c24da7 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
       "first_seen_at": "2026-11-10T01:38:45.972Z",
-      "changed_at": "2026-12-07T08:39:01.775Z"
+      "changed_at": "2026-12-08T20:34:17.919Z"
     },
     "beaches-turks-caicos-specials": {
       "url": "https://www.beaches.com/resorts/turks-caicos/specials/",
@@ -580,8 +580,8 @@
       "source_sig": "5d30391f4649f7f1",
       "status": "ok",
       "headline": "Entrance Passes",
-      "signal_hash": "a35788158b1030e658b6793b4cecf495",
-      "set_hash": "b15e972f29291d69c1ce0ade71ebafdb",
+      "signal_hash": "dacac71726002000625e483f6ad4d066",
+      "set_hash": "6240b24ffe5f556cee4a6b02fa5cb6f9",
       "signal": [
         "Most of the sites managed by the National Park Service are free to visit,",
         ", military, and others may save money on entrance",
@@ -591,15 +591,16 @@
         "offer an annual pass valid at multiple national parks, federal recreational",
         "$35 annual pass, good for one (1) year. Will cover the entrance fee at",
         "is available for $250. This pass covers the entrance fee and any nonresident fees for",
-        "Free entrance days only apply to US citizens and residents. Nonresidents must pay entrance and any nonresident fees unless they have the Non-Resident Annual Pa…",
+        "Free entrance days",
         "$100 nonresident fee",
         "This $100 nonresident fee at these parks also applies to nonresidents in",
         "2026 Free Entrance Days in the National Parks",
-        "Come experience the national parks! All National Park Service sites that charge an entrance fee will offer free admission to everyone (other fees, including ti…"
+        "Come experience the national parks! All National Park Service sites that charge an entrance fee will offer free admission to everyone (other fees, including ti…",
+        "Beginning in 2026, free entrance on these days will be for US citizens and residents only. Nonresidents will pay the regular entrance fee and any applicable no…"
       ],
-      "line_hashes": "67c5a138 153b6bb9 73495751 f44e6caa 35e17eca ffdd08f5 e946cca4 41b78748 bfce7367 185b0e9a f3c9e166 0274f07e a34d4d44 64757956 a809c04f f18ea185",
+      "line_hashes": "67c5a138 153b6bb9 73495751 f44e6caa 35e17eca ffdd08f5 e946cca4 41b78748 a230ab86 185b0e9a f3c9e166 0274f07e a34d4d44 64757956 a809c04f f18ea185",
       "first_seen_at": "2026-10-29T19:00:07.608Z",
-      "changed_at": "2026-12-04T10:19:50.129Z"
+      "changed_at": "2026-12-08T20:34:19.866Z"
     }
   }
 }
