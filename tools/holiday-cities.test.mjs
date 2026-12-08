@@ -40,7 +40,12 @@ test("events drop after their dates", () => {
 test("an old read hides every dollar figure", () => {
   const today = "2027-01-03";
   assert.equal(priceIsFresh(by.lightscape, today), false);
-  const main = holidayCityPage("san-diego", data, today).match(/<main[\s\S]*<\/main>/)[0];
+  // The zoo and Safari Park prices were re-read Dec 7-8, so they still show on Jan 3, their last night.
+  assert.match(holidayCityPage("san-diego", data, today).match(/<article id="wild-holidays"[\s\S]*?<\/article>/)[0], /\$272 to \$292/);
+  // Aged to a Dec 1 read, every figure hides.
+  const aged = structuredClone(data);
+  for (const ev of aged.cities["san-diego"].events) if (["jungle-bells", "wild-holidays"].includes(ev.id)) ev.price_observed_on = "2026-12-01";
+  const main = holidayCityPage("san-diego", aged, today).match(/<main[\s\S]*<\/main>/)[0];
   assert.doesNotMatch(main, /\$\d/);
   assert.match(main, /Check live/);
 });
@@ -633,7 +638,7 @@ test("a sale price hides after price_until with its own reason", () => {
 test("source line drops the card-wide 'unless noted' date when every source carries its own read date (P3 12-01)", () => {
   const html = holidayCityPage("san-diego", data, "2026-12-01");
   const jb = html.match(/<article id="jungle-bells"[\s\S]*?<\/article>/)[0];
-  assert.match(jb, /Zoo tickets \(read Dec 1\)<\/a><\/p>/);
+  assert.match(jb, /Zoo tickets \(read Dec 7\)<\/a><\/p>/);
   assert.doesNotMatch(jb, /unless noted/);
   // A card with an undated source keeps the suffix.
   const mixed = sd.events.find((ev) => !ev.sources.every((s) => /\(read /.test(s.label)));
@@ -761,7 +766,9 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   const sdUnknown = sdSection.match(/<details[\s\S]*?<\/details>/)[0];
   assert.match(sdUnknown, /5 outings[\s\S]*LEGOLAND Christmas Bricktacular/);
   assert.doesNotMatch(sdUnknown, /#jungle-bells|#wild-holidays|#jingle-jets|#holiday-wonderland|#north-pole-limited/);
-  assert.match(sdSection, /as we read them, Nov 4 to Dec 2;/);
+  assert.match(sdSection, /as we read them, Nov 10 to Dec 8;/);
+  // Dec 8 re-read: Safari Park evenings closed Dec 24, but Santa is at Safari Base Camp by day.
+  assert.match(sdSection, /Closed Thu Dec 24:<\/strong> <a href="#wild-holidays">[^<]*<\/a> \(not on its event dates; Santa is at Safari Base Camp 10 a\.m\. to 3 p\.m\.\)/);
   assert.doesNotMatch(sdSection, /\$\d/);
   assert.equal(holidayCityPage("san-diego", data, "2026-12-25").includes("Christmas Eve, Thu"), false);
   assert.equal(holidayCityPage("san-diego", data, "2026-12-26").includes("holiday-xmas-title"), false);
@@ -936,4 +943,12 @@ test("Orlando single past dates step down (Dec 7 sweep): Wekiva movies, Santa da
   assert.match(card("lake-eola", "2026-12-07"), /East Lawn Dec 12 and 19 at 7 p\.m\./);
   assert.match(card("lake-eola", "2026-12-07"), /Santa is first come[\s\S]*We found no stroller rules\./);
   assert.match(card("charlie-brown", "2026-12-07"), /Uses fog and haze effects\. Audio-described show Dec 19, 2 p\.m\./);
+});
+
+test("Safari Park Santa lines show his dated hours and drop after Christmas Eve (Dec 8 re-read)", () => {
+  const card = (today) => holidayCityPage("san-diego", data, today).match(/<article id="wild-holidays"[\s\S]*?<\/article>/)?.[0] ?? "";
+  assert.match(card("2026-12-08"), /<li>Photo with Santa at Safari Base Camp: Sat-Sun Dec 12 to 13, 10 a\.m\. to 5 p\.m\./);
+  assert.match(card("2026-12-20"), /<li>Photo with Santa at Safari Base Camp: Dec 18 to 23/);
+  assert.doesNotMatch(card("2026-12-20"), /Dec 12 to 13/);
+  for (const today of ["2026-12-26", "2027-01-03"]) assert.doesNotMatch(card(today), /Santa/);
 });

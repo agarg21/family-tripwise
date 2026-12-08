@@ -80,9 +80,9 @@
           {
             "id": "wild-holidays",
             "short": "Wild Holidays evenings (Safari Park)",
-            "read": "2026-11-04",
+            "read": "2026-12-08",
             "dec24": "closed",
-            "dec24_note": "not on its event dates",
+            "dec24_note": "not on its event dates; Santa is at Safari Base Camp 10 a.m. to 3 p.m.",
             "dec25": "closed",
             "dec25_note": "not on its event dates; daytime park hours not posted"
           },
@@ -540,8 +540,8 @@
           "cost_low": 272,
           "cost_high": 292,
           "cost_basis": "$78 ages 12+, $68 ages 3 to 11; online Value Days $73 / $63 where offered",
-          "cost_read": "price checked Dec 1",
-          "price_observed_on": "2026-12-01",
+          "cost_read": "price checked Dec 7",
+          "price_observed_on": "2026-12-07",
           "kids": [
             "Light shows from 5 p.m., kids' stage shows and roaming performers",
             "Santa's Factory photo spot at Treetops Plaza"
@@ -580,7 +580,7 @@
               "url": "https://zoo.sandiegozoo.org/jungle-bells"
             },
             {
-              "label": "Zoo tickets (read Dec 1)",
+              "label": "Zoo tickets (read Dec 7)",
               "url": "https://zoo.sandiegozoo.org/tickets"
             }
           ]
@@ -673,30 +673,45 @@
           "cost_low": 272,
           "cost_high": 292,
           "cost_basis": "$78 ages 12+, $68 ages 3 to 11; online Value Days $73 / $63 where offered",
-          "cost_read": "price checked Dec 1",
-          "price_observed_on": "2026-12-01",
+          "cost_read": "price checked Dec 8",
+          "price_observed_on": "2026-12-08",
           "kids": [
-            "Story time from 4 p.m., musical tunnel of light 5 to 8 p.m.",
-            "Photo with Santa at Safari Base Camp on listed dates"
+            "Story time from 4 p.m., Bridge of Lights tunnel 5 to 8 p.m., holiday music shows each evening",
+            {
+              "text": "Photo with Santa at Safari Base Camp: Sat-Sun Dec 12 to 13, 10 a.m. to 5 p.m. (daytime, no lights); Dec 18 to 23, noon to 8 p.m.; Christmas Eve, 10 a.m. to 3 p.m.",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Photo with Santa at Safari Base Camp: Dec 18 to 23, noon to 8 p.m.; Christmas Eve, 10 a.m. to 3 p.m.",
+              "from": "2026-12-14",
+              "until": "2026-12-24"
+            }
           ],
-          "extra": "Optional safaris. We didn't see a parking price.",
-          "extra_stale": "Optional safaris. We didn't see a parking price.",
+          "extra": [
+            "Optional safaris.",
+            {
+              "text": "The page doesn't say if Santa photos cost extra.",
+              "until": "2026-12-24"
+            },
+            "We didn't see a parking price."
+          ],
           "cost_note": "Activities are included with admission or membership.",
           "watch": [
-            "Many habitats and the Africa Tram close before dark; the park suggests arriving early. Santa's hours differ by date; he takes breaks.",
+            "Many habitats and the Africa Tram close before dark; the park suggests arriving early.",
             {
               "text": "No Wild Holidays evenings on Christmas Eve or Christmas Day (not on its dates).",
               "until": "2026-12-25"
-            }
+            },
+            "We didn't confirm which Value Days fall in these dates."
           ],
-          "observed_on": "2026-11-01",
+          "observed_on": "2026-12-08",
           "sources": [
             {
-              "label": "Wild Holidays (read Nov 4)",
+              "label": "Wild Holidays (read Dec 8)",
               "url": "https://sdzsafaripark.org/wild-holidays"
             },
             {
-              "label": "Park tickets (read Dec 1)",
+              "label": "Park tickets (read Dec 8)",
               "url": "https://sdzsafaripark.org/tickets"
             }
           ]

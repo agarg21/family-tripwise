@@ -1,0 +1,12 @@
+# San Diego Zoo + Safari Park re-read, 2026-12-08 (QUEUE G16, HOLDS "zoo + Safari Park $ ... next from Dec 8")
+
+Each page read once after a WebSearch on the official domain. Extracted facts only. The fetch tool served stored copies for two pages; their retrieval times are given and used as the read dates.
+
+| Source | Observed value | Change vs previous |
+|---|---|---|
+| sdzsafaripark.org/wild-holidays (copy retrieved Dec 8 06:27Z) | "Select Evenings November 28, 2026–January 3, 2027"; nights Nov 28-29, Dec 18-23, Dec 26-Jan 3; Dec 24-25 not event dates; open to 8 p.m. on event nights. Story "'Twas the Night before Wild Holidays" 4, 5, 6, 7 p.m.; Bridge of Lights 5-8 p.m. continuous; music shows (Light Up the Holidays medleys, Holiday Troubadour, Turtle Doves, Sweater Weather) through the evening. Santa at Safari Base Camp: Nov 27-29 and Dec 18-23 noon-8 p.m.; Dec 5-6 and 12-13 10 a.m.-5 p.m.; Dec 24 10 a.m.-3 p.m. No Santa photo price. "Wild Holidays activities and entertainment are included with admission tickets or membership." Many habitats and Africa Tram close before dark; "Come early!". No parking price. | Dates unchanged vs Nov 4. New: Santa hours by date (Dec 12-13 daytime, Dec 24 10-3); "musical tunnel of light" is the Bridge of Lights; "he takes breaks" not seen this read (dropped). |
+| sdzsafaripark.org/tickets (Dec 8) | 1-Day Any Day $78 ages 12+, $68 ages 3-11; Value Days $73 / $63 (online, advance, select days); 2-Visit $130 / $120. No parking price, no sale end, no under-3 rule. Promo "Wild Holidays 2026 Select Nights Nov 28 - Jan 3". | Unchanged vs Dec 1 |
+| zoo.sandiegozoo.org/tickets (copy retrieved Dec 7 19:24Z) | Same 1-Day, Value Days and 2-Visit prices; Value Days calendar link (sdzwa.org/value-days), no 2026 calendar on the page; Jungle Bells promo "Select Dates December 19th to January 3rd". | Unchanged vs Dec 1 |
+| Value Days calendar | Search shows only a 2025 PDF calendar; 2026 Value Days dates unconfirmed. | none |
+
+Page effect (SD Christmas page): Jungle Bells and Wild Holidays family-of-4 estimates (≈ $272 to $292, 2 adults + 2 kids 3-11, before parking) now dated Dec 7 / Dec 8, so they show through each event's last night (Jan 3). Wild Holidays card: kid lines and Santa hours from this read (Dec 12-13 daytime Santa; Dec 18-23 and Christmas Eve hours), Santa photo cost unstated. Christmas Eve line: Safari Park evenings closed, Santa 10 a.m.-3 p.m.
