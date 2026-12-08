@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; every 4 hours from 2026-12-08 (hourly 2026-10-27 to 2026-12-08 10:00 ET for the Black Friday window); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-08 transactions=6
-run: none
+run: {id: 2026-12-08T15:04Z, started_at: 2026-12-08T15:04Z}
 last_public_release: 6c521ca1 12-08 14:3xZ: G16 Orlando Christmas free Lake Eola film titles + Polar Express movie night Dec 16 (live)
 active: none
 
