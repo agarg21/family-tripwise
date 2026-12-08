@@ -651,7 +651,7 @@ export const activityPages = {
       ["<p>Balance big museums, lakefront time, architecture views, parks, and neighborhood meals without turning every day into a transit marathon.</p>", "<p>Family-of-4 estimate (2 adults, kids 4 and 8; prices read Nov 2, 2026), tickets only: Lincoln Park Zoo free · Art Institute ≈ $64 · Children's Museum ≈ $100.</p>"],
       ["<h1>Things to do in Chicago with kids</h1>", "<h1>Things to Do in Chicago With Kids: 12 Picks by Age and Trip Style</h1>"],
       ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Garfield Park admission and hours checked:</strong> November 25, 2026 <span aria-hidden=\"true\">·</span> <strong>Other attraction sources checked:</strong> July 23, 2026 <span aria-hidden=\"true\">·</span> <strong>Ticket prices checked:</strong> November 2, 2026</p>"],
-      ["Family Tripwise compares official attraction and hotel information, family logistics, search-intent research, and practical planning tradeoffs like age fit, stroller friction, weather backup, nap timing, walking distance, and lodging base.", "Family Tripwise compares official attraction information, current city sources, family logistics, and practical planning tradeoffs such as age fit, stroller friction, weather backup, nap timing, and location."],
+      ["Family Tripwise compares official attraction and hotel information, family logistics, search-intent research, and practical planning tradeoffs like age fit, stroller friction, weather backup, nap timing, walking distance, and lodging base.", "Family Tripwise compares official attraction facts, city sources and family tradeoffs: age fit, strollers, weather backup, nap timing and location."],
       ["<div><dt>Best toddler ideas</dt><dd>Lincoln Park Zoo, Maggie Daley Park</dd></div>", "<div><dt>Younger-child day</dt><dd>Chicago Children's Museum or Lincoln Park Zoo</dd></div>"],
       ["<div><dt>Best teen ideas</dt><dd>architecture boat tour, food halls and neighborhoods</dd></div>", "<div><dt>Older-kid day</dt><dd>Architecture cruise, Art Institute, or 360 CHICAGO</dd></div>"],
     ],
@@ -810,7 +810,7 @@ export const activityPages = {
       },
     ],
     compactDetails: true,
-    comparisonNote: "Family of 4 estimate: 2 adults, kids 4 and 8, tickets only, visitor prices read Nov 2, 2026 (Garfield Oct 13). Other labels are editorial estimates, not venue guarantees. Swipe sideways for more.",
+    comparisonNote: "Family of 4 estimate: 2 adults, kids 4 and 8, tickets only, visitor prices read Nov 2, 2026 (Garfield Nov 25). Other labels are editorial estimates, not venue guarantees. Swipe sideways for more.",
     quickEyebrow: "Choose a trip shape",
     quickTitle: "Five useful ways to start",
     quickNote: "These are starting routes, not universal rankings. Choose by child interest, age mix, weather, budget, and how much museum time the family actually enjoys.",
@@ -857,7 +857,7 @@ export const activityPages = {
     officialChecksTitle: "Three checks that can change the shortlist",
     officialChecks: [
       ["Tickets and large museums", "Timed entry, special exhibits, shows, and add-ons vary. Pick the exact museum first and check its current admission and calendar before treating Museum Campus or Hyde Park as a complete plan.", [["https://www.fieldmuseum.org/landing/visiting-with-kids", "Field Museum with kids"], ["https://www.sheddaquarium.org/plan-a-visit", "Shedd plan a visit"], ["https://www.griffinmsi.org/", "Griffin Museum of Science and Industry"]]],
-      ["Younger-child and lower-cost day", "Lincoln Park Zoo has free general admission; Art Institute admission is free for children under 14; Garfield Park Conservatory's current model differs for Chicago residents and other visitors. Recheck before promising a free day.", [["https://www.lpzoo.org/visit/", "Lincoln Park Zoo visit"], ["https://www.artic.edu/learn-with-us/families", "Art Institute families"], ["https://garfieldconservatory.org/visit/", "Garfield Park Conservatory visit"]]],
+      ["Younger-child and lower-cost day", "Lincoln Park Zoo has free general admission and Art Institute admission is free for children under 14 (both read Nov 2, 2026). Garfield Park Conservatory admission differs for Chicago residents and other visitors (read Nov 25, 2026). Recheck before promising a free day.", [["https://www.lpzoo.org/visit/hours-location/", "Lincoln Park Zoo hours and admission"], ["https://www.artic.edu/learn-with-us/families", "Art Institute families"], ["https://garfieldconservatory.org/visit/", "Garfield Park Conservatory visit"]]],
       ["Season, weather, and water", "River cruises, beach swimming, and skyline views change with season and weather. Check the exact cruise, beach dashboard, and visibility near the visit.", [["https://www.architecture.org/city-tours/river-cruise", "Chicago Architecture Center river cruise"], ["https://www.chicagoparkdistrict.com/beaches", "Chicago Park District beaches"], ["https://www.chicagoparkdistrict.com/beach-dashboard", "Chicago beach swim-status dashboard"]]]
     ],
     visibleFaqs: true,
@@ -866,7 +866,7 @@ export const activityPages = {
       ["What can families do for free in Chicago?", "Lincoln Park Zoo and the public parks are the clearest free choices. Children under 14 receive free Art Institute admission, while Garfield Park Conservatory has current resident and nonresident rules to verify. Transport, parking, food, and seasonal conditions still affect the day."],
       ["What is a useful rainy-day activity in Chicago with kids?", "Choose one substantial indoor anchor by interest: Shedd, Field, Griffin MSI, Adler, Art Institute, or Chicago Children's Museum. Indoor does not always mean low-crowd or low-walking, so keep the rest of the route light."]
     ],
-    sourcesIntro: "Ticket prices read November 2, 2026 (Garfield Park October 13); other official attraction and city sources checked July 23, 2026. Recheck tickets, hours, exhibitions, weather, water conditions, and operating details for the exact visit date.",
+    sourcesIntro: "Ticket prices read November 2, 2026 (Garfield Park November 25); other official attraction and city sources checked July 23, 2026. Recheck tickets, hours, exhibitions, weather, water conditions, and operating details for the exact visit date.",
     sources: [
       ["Field Museum with kids", "https://www.fieldmuseum.org/landing/visiting-with-kids"],
       ["Field Museum tickets and pricing", "https://www.fieldmuseum.org/landing/tickets-and-pricing"],
