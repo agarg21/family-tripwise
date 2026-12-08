@@ -6,27 +6,29 @@
       "source_sig": "d3df1a793506eadd",
       "status": "ok",
       "headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
-      "signal_hash": "0e44ced10c1a80ecc72be04059b09ba7",
-      "set_hash": "0888104a3f1b60919174a56b91b87061",
+      "signal_hash": "b6e7b0d5a5dc0e2bbf55ec99ac7d0e09",
+      "set_hash": "01897b3ec08eb328728156e294e5ecf4",
       "signal": [
-        "Biggest Sale of the Year",
-        "Score incredible deals on your boldest vacation yet. Act now before this offer sets sail.",
-        "Shop Black Friday Deals",
         "Redeem cruise credit",
         "Promo Dashboard Campaigns",
         "PROMOTIONS",
         ", and provides 60% off the cruise fare of the second guest booked in the same stateroom as the first, full fare paying guest.",
         "Free 3rd & 4th",
         "and provides $0 cruise fare on third and fourth guests. Taxes, fees, and port expenses are additional and apply to all guests.",
+        "$800 Savings",
         ", and provides an instant savings per stateroom, varying by stateroom category booked, sailing length as follows: 5 nights or less, savings of $125 USD for Ins…",
-        "BOGO60, Free 3rd & 4 th , and Last Chance",
+        "BOGO60, Free 3rd & 4th, and $800 Savings",
         "are combinable with each other as well as promotional OBCs, Next Cruise offers, instant savings, restricted discounts (for example, Seniors, Residents, Militar…",
         "BOGO60, and Free 3rd & 4th,",
-        "BOGO60, Free 3rd & 4th, and Last Chance"
+        "BOGO60, Free 3rd & 4th, and",
+        "are not combinable with any other offer or promotion, including, but not limited to, Standard Group, Interline, Travel Agent, Travel Agent Friends and Family, …",
+        "Alaska & Europe Air Promotion",
+        "(“Offer Period”)",
+        "(“Offer Cruise”)"
       ],
-      "line_hashes": "223dd902 5b91ab1e 77ecc636 93cf0bbb 2c8978ef 1a4e31ee 80488761 b8e6d519 3ca2678a 831c72e8 d90a034e d8da8387 4d357ce6 84419e9e 53261a84 bd6f2774 50018a15 a29697e4 d9833c08 3232e6c7 3394a2d9 74ac894b 9fb3fdf5 88c1465e b3216e06 c8acd7ce e5aa3f9a e184415f 88a7ee38 5a5c4160 c8b64be1 66eba39e 378d8c67 20111022 6ef3a3f2 812f0bd2 d5b151d1",
+      "line_hashes": "93cf0bbb 2c8978ef 1a4e31ee 80488761 b8e6d519 3ca2678a 13b0391a 831c72e8 ac6086ef d8da8387 4d357ce6 fcbc4b40 53261a84 3232e6c7 3394a2d9 74ac894b 9fb3fdf5 50018a15 a29697e4 d9833c08 bd6f2774 c258f2e8 1a30c8f7 88c1465e b3216e06 c8acd7ce e5aa3f9a e184415f 66eba39e ad03c09d 945902bc b558db64 29fc4b43 88a7ee38 5a5c4160 20111022 812f0bd2 d5b151d1",
       "first_seen_at": "2026-10-29T18:59:45.734Z",
-      "changed_at": "2026-12-04T10:19:25.431Z"
+      "changed_at": "2026-12-08T08:18:11.657Z"
     },
     "great-wolf-deals": {
       "url": "https://www.greatwolf.com/deals",
