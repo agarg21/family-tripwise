@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; every 4 hours from 2026-12-08 (hourly 2026-10-27 to 2026-12-08 10:00 ET for the Black Friday window); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-08 transactions=10
-run: {id: 2026-12-08T19:04Z, started_at: 2026-12-08T19:04Z}
-last_public_release: f2919efd 12-08 18:3xZ: G16 trend NYC Elf Experience card (live)
+today: 2026-12-08 transactions=11
+run: none
+last_public_release: 0389e203 12-08 19:5xZ: G13 rank 4 Chicago with kids dated checks card + ≤30-word top lines (live)
 active: none
 
 ## Holds (what, unblock)
@@ -17,7 +17,7 @@ active: none
 - /this-week/: first run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: Six Flags GA P2s; LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 5 artifact processed 12-06 (7abd1e4c); next cron Sat Dec 12 (dispatch from Dec 13 17:31Z if missing).
-- G13 audit: Mondays `node tools/page-audit.mjs --write` (12-07 done), work the ranked list top-down. Rhea picks (ops/seo-lead/picks-2026-12-07.md) rank right after G16: row 1 done 161323a5; row 2 done 610087e6; row 3 done d0964841; row 4 done 2b01cf57 (P2 disputed: ~46 pages lack a recent lift count, title promise; follow-up in G19). Row 3 P3s: pass guides could lead with a family-of-4 $; Beaches/Atlantis metas lost the company line; Six Flags "Listed until" wording. P3 (row 1): lone 5th card at 1280 on Chicago/NYC grids (auto-fit grid later); LV links could give drive time if the ski page records it.
+- G13 audit: Mondays `node tools/page-audit.mjs --write` (12-07 done), work the ranked list top-down (ranks 1-4 done 12-08; next rank 5 NYC with teens). Rank 4 P3s: July 23 "other sources" on Chicago kids (re-read Choose Chicago, CTA, Lakefront, fieldmuseum /visit, artic families, griffinmsi home, CAF cruise); cruise/beach items in December; starter Day 3 Shedd unpriced; glance "has family-of-4 estimates" (Shedd check live). Rhea picks (ops/seo-lead/picks-2026-12-07.md) rank right after G16: row 1 done 161323a5; row 2 done 610087e6; row 3 done d0964841; row 4 done 2b01cf57 (P2 disputed: ~46 pages lack a recent lift count, title promise; follow-up in G19). Row 3 P3s: pass guides could lead with a family-of-4 $; Beaches/Atlantis metas lost the company line; Six Flags "Listed until" wording. P3 (row 1): lone 5th card at 1280 on Chicago/NYC grids (auto-fit grid later); LV links could give drive time if the ski page records it.
 - GSC: newest snapshot 12-04 (data to Dec 2); scoreboard refreshed 12-06 (Muse 12-06 #3). Pointer follows each new snapshot.
 
 ## Scoreboard (Mondays: newest ops/gsc-snapshots/*.md + live checks)
@@ -30,8 +30,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
 
 ## Last run
+- 12-08 19:04Z G13 rank 4 Chicago with kids (live 0389e203): checks card dates admission facts (LPZ + Art Institute read Nov 2, Garfield Nov 25; zoo link to hours page), dated_sources passes; 3 top lines ≤30 words; Garfield "Oct 13" labels now Nov 25. Integrity PASS_WITH_P3 (2 cycles), persona 3.92 guide (clarity 4/4/4; P2 date conflict fixed), design 4.0. Trend t-0aa512ca9b (Shaun Cassidy adult concert) closed, nothing to plan. NEXT: trend flags t-2728d338c4, t-0b54fa1bb1 (likely close); G13 rank 5.
 - 12-08 18:04Z G16 trend t-819d908526 NYC Elf Experience (live f2919efd): official site (Dec 7 copy): HERO, Rockefeller Center, to Jan 18, daily 10-10, short days Dec 24/25/31/Jan 1 11-5, ~40 min, under-3s free, no strollers, no ticket prices (Check live). Card + news line + Christmas Eve/Day entry. Integrity FAIL (room list untraced, source label) -> PASS_WITH_P3, persona 3.83, design 3.86 (D34). Dispatched resort-status.yml 18:30Z (no Dec 8 read). NEXT: Orlando Shaun Cassidy flag; Elf $ re-read from Dec 15; G16 row 11 from Dec 9.
 - 12-08 17:05Z G16 trend t-1e90e6071f SA NYE (live da58bec6): saparks.org CelebrateSA page (mod. Dec 4, read Dec 8): free, Thu Dec 31 6 p.m.-midnight at Hemisfair, Kids Countdown 6-8, rides/games extra (no $), midnight fireworks. SA news line + Hemisfair card (own dated bullet, 8 p.m. 'Celebrate in Civic' conflict shown). Integrity FAIL (live music unverified) -> PASS_WITH_P3, persona 3.92 -> 4.08, design 3.86 (D34). NEXT: trend flags Elf Experience NYC, Orlando Shaun Cassidy; G16 row 11 from Dec 9.
 - 12-08 16:03Z G13 rank 3 LV family hotels (live f52c3cc6): Dec 8 reads: Cancun Resort Expedia resort fee $39.55/room/night (unchanged), Hilton cribs/connecting not available + free self-parking (crib conflict dated), Resorts World Hilton two-queen rooms sleep 4; facts line drops Hilton room page from July list. MGM pages unreadable (proxy), July labels kept. Integrity PASS_WITH_P3, persona 3.92 (guide bar), design 4.0 (3.86). NEXT: 2 normal trend flags (Elf Experience NYC, SA NYE); G16 row 11 from Dec 9.
 - 12-08 15:04Z G13 rank 2 Chicago family hotels (live 326bc3ab): Dec 8 official reads replace July lines: Embassy rooms (two-room suites, king or two doubles, fridge/microwave), Homewood (private bedrooms, no bed types), Sable (no pool listed), Langham (Kids Suite unchanged; child fees 6+ in Club rooms/suites). Hilton Chicago rooms + Swissotel accor fetches not granted; Residence Inn/Swissotel stored copies renew nothing. Integrity PASS_WITH_P3, persona 4.08, design 4.0. NEXT: G16 row 11 LEGOLAND CA from Dec 9; G05 Dec 10 queue tomorrow.
-- 12-08 14:04Z G16 hold Orlando Luminary (live 6c521ca1): city reads Dec 8: Polar Express family movie night Wed Dec 16 at Luminary Green Park (market 5:30, film 7, no price) + free Lake Eola films Elf Dec 12 and A Christmas Story Dec 19, 7 p.m., as news lines and card line (self-drop). Integrity PASS_WITH_P3, persona 4.17, design 4.14. NEXT: G16 row 11 LEGOLAND CA package from Dec 9; G05 Dec 10 queue tomorrow.
