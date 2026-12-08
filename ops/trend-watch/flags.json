@@ -73,6 +73,42 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-96a1324059",
+      "city": "New York City",
+      "title": "Long Island holiday gift card giveaway goes viral",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/long-island-holiday-gift-card-giveaway-goes-viral/",
+          "published": "2026-12-08T00:04Z"
+        }
+      ],
+      "first_seen": "2026-12-08T01:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:viral"
+        ],
+        "actionable": [
+          "place:long island"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "new",
+        "viral"
+      ],
+      "score": 9,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
