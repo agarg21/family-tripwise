@@ -162,6 +162,13 @@
   if (r.status_chip && typeof n !== "number" && !r.status_not_open) return { chip, variant: "neutral", text: `${e(r.status_note)} (read\u00a0${nb(read)}).` };
   return { chip, variant: n === 0 || (typeof n !== "number" && r.status_not_open) ? "skip" : "neutral", text: chip ? `${e(r.status_note)}.` : `${e(r.status_note)} (checked\u00a0${nb(read)}).` };
 }
+  function seasonLine(r, today) {
+  const s = r.season_open;
+  if (!s || (s.date && s.date >= today)) return "";
+  const src = s.href ? `<a href="${e(s.href)}">${e(s.src)}</a>` : e(s.src);
+  return s.quote ? ` ${src} said \u201c${e(s.quote)}\u201d (read\u00a0${short(s.read).replace(" ", "\u00a0")}).`
+    : ` Season opening was set for ${e(s.when)} per ${src} (read\u00a0${short(s.read).replace(" ", "\u00a0")}).`;
+}
   function readCard(r, read, today, fc = "") {
   // Answer tiles (owner 11-30): Is it open? · New snow coming? · On the cams · Kid ticket, each a short answer
   // with a small source/time line; the long explanations sit in one "How we read this" dropdown.
@@ -185,7 +192,10 @@
   const openTile = st
     ? tile("Is it open?", st.chip ? `<span class="cam-read-chip deal-verdict-${e(st.variant)}">${e(st.chip)}</span>` : "See its report", statusText)
     // No dated count yet (owner 11-30: "what does check live mean?"): say so plainly and link the resort's page.
-    : tile("Is it open today?", recentNoCount ? "No lift count on its page" : r.live?.read_at ? "No recent lift count" : "Lift count not read yet", `${recentNoCount ? `${poss(r.name)} page showed no lift count when we read it (${e(localTime(r.live.read_at, r))} ${zoneLabel(r)} ${short(r.live.read_et.date)}).` : r.live?.read_at ? `We haven't had a lift count from ${poss(r.name)} site in the last 7 days.` : `We haven't read a lift count from ${poss(r.name)} site yet.`} ${r.status_label ? `Check <a href="${e(r.status_page)}">${e(r.status_label)}</a> for open lifts.` : `Check its <a href="${e(r.status_page)}">snow report</a> for open lifts.`}`);
+    // One label for every "no count today" case (persona P2 12-07: the "Is <Resort> Open Today?" title met three
+    // different labels). The reader takes counts from the page's text only, so the line says what we could read,
+    // not what the page shows in a browser; a dated, sourced season-opening line follows where we have one.
+    : tile("Is it open today?", "No lift count today", `${recentNoCount ? `${poss(r.name)} page gave no lift count we could read (${ageDays(r.live.read_et.date, today) === 1 ? "yesterday, " : ""}${e(localTime(r.live.read_at, r))} ${zoneLabel(r)} ${short(r.live.read_et.date)}).` : r.live?.read_at ? `We haven't had a lift count from ${poss(r.name)} site in the last 7 days.` : `We haven't read a lift count from ${poss(r.name)} site yet.`}${seasonLine(r, today)} ${r.status_label ? `Check <a href="${e(r.status_page)}">${e(r.status_label)}</a> for open lifts.` : `Check its <a href="${e(r.status_page)}">snow report</a> for open lifts.`}`);
   const kt = r.kid_tile;
   const kidTile = kt ? tile("Kid ticket", e(kt.big), `${e(kt.sub)}${kt.href ? ` <a href="${e(kt.href)}">${e(kt.link ?? "Ticket page")}</a>.` : ""}`) : "";
   const howTo = (camNote) => `<details class="review-more ski-how"><summary>How we read this</summary>

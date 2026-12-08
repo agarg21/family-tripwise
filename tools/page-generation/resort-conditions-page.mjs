@@ -314,6 +314,16 @@ function resortStatus(r, today) {
   return { chip, variant: n === 0 || (typeof n !== "number" && r.status_not_open) ? "skip" : "neutral", text: chip ? `${e(r.status_note)}.` : `${e(r.status_note)} (checked\u00a0${nb(read)}).` };
 }
 
+/** The resort's own posted season opening, once that date has passed (G19 row 4 P2, 12-07): a dated statement of
+ * what the resort posted, never a claim that it opened or is open today. Built in resortPage as r.season_open. */
+function seasonLine(r, today) {
+  const s = r.season_open;
+  if (!s || (s.date && s.date >= today)) return "";
+  const src = s.href ? `<a href="${e(s.href)}">${e(s.src)}</a>` : e(s.src);
+  return s.quote ? ` ${src} said \u201c${e(s.quote)}\u201d (read\u00a0${short(s.read).replace(" ", "\u00a0")}).`
+    : ` Season opening was set for ${e(s.when)} per ${src} (read\u00a0${short(s.read).replace(" ", "\u00a0")}).`;
+}
+
 function readCard(r, read, today, fc = "") {
   // Answer tiles (owner 11-30): Is it open? · New snow coming? · On the cams · Kid ticket, each a short answer
   // with a small source/time line; the long explanations sit in one "How we read this" dropdown.
@@ -337,7 +347,10 @@ function readCard(r, read, today, fc = "") {
   const openTile = st
     ? tile("Is it open?", st.chip ? `<span class="cam-read-chip deal-verdict-${e(st.variant)}">${e(st.chip)}</span>` : "See its report", statusText)
     // No dated count yet (owner 11-30: "what does check live mean?"): say so plainly and link the resort's page.
-    : tile("Is it open today?", recentNoCount ? "No lift count on its page" : r.live?.read_at ? "No recent lift count" : "Lift count not read yet", `${recentNoCount ? `${poss(r.name)} page showed no lift count when we read it (${e(localTime(r.live.read_at, r))} ${zoneLabel(r)} ${short(r.live.read_et.date)}).` : r.live?.read_at ? `We haven't had a lift count from ${poss(r.name)} site in the last 7 days.` : `We haven't read a lift count from ${poss(r.name)} site yet.`} ${r.status_label ? `Check <a href="${e(r.status_page)}">${e(r.status_label)}</a> for open lifts.` : `Check its <a href="${e(r.status_page)}">snow report</a> for open lifts.`}`);
+    // One label for every "no count today" case (persona P2 12-07: the "Is <Resort> Open Today?" title met three
+    // different labels). The reader takes counts from the page's text only, so the line says what we could read,
+    // not what the page shows in a browser; a dated, sourced season-opening line follows where we have one.
+    : tile("Is it open today?", "No lift count today", `${recentNoCount ? `${poss(r.name)} page gave no lift count we could read (${ageDays(r.live.read_et.date, today) === 1 ? "yesterday, " : ""}${e(localTime(r.live.read_at, r))} ${zoneLabel(r)} ${short(r.live.read_et.date)}).` : r.live?.read_at ? `We haven't had a lift count from ${poss(r.name)} site in the last 7 days.` : `We haven't read a lift count from ${poss(r.name)} site yet.`}${seasonLine(r, today)} ${r.status_label ? `Check <a href="${e(r.status_page)}">${e(r.status_label)}</a> for open lifts.` : `Check its <a href="${e(r.status_page)}">snow report</a> for open lifts.`}`);
   const kt = r.kid_tile;
   const kidTile = kt ? tile("Kid ticket", e(kt.big), `${e(kt.sub)}${kt.href ? ` <a href="${e(kt.href)}">${e(kt.link ?? "Ticket page")}</a>.` : ""}`) : "";
   const howTo = (camNote) => `<details class="review-more ski-how"><summary>How we read this</summary>
@@ -494,6 +507,19 @@ export function allResortSlugs(data = resortData()) {
 // What each snowcam cam role can show (feed contract docs/plan/resort-conditions-pages.md).
 const ROLE_READS = { base: "Snow cover, lifts moving, how busy", summit: "Falling snow, visibility, snow cover", trail: "Snow cover, snowmaking", stake: "New snow on the stake, in inches" };
 const openWhen = (iso) => `${new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "short", timeZone: "UTC" })}, ${short(iso)}`;
+/** Source of the season-opening line: the page's own opening record, else the research file's quoted opening
+ * (a dated opening day, or the site's own "open for the season" words). Undated, other wording: nothing. */
+function seasonOpenFor(r, rec) {
+  const iso = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d ?? "");
+  if (r.opening && iso(r.opening.date) && r.opening.when) return { date: r.opening.date, when: `${r.opening.when}${r.opening.target && !/target/i.test(r.opening.when) ? " (a target date)" : ""}`, src: `${r.name}${/s$/.test(r.name) ? "'" : "'s"} ${r.opening.source ?? "site"}`, read: r.opening.read ?? r.observed_on };
+  const o = rec?.opening;
+  if (!o?.quote || !o.url) return null;
+  const src = `${r.name}${/s$/.test(r.name) ? "'" : "'s"} site`;
+  if (iso(o.date)) return { date: o.date, when: `${openWhen(o.date)}${/target|tentativ/i.test(o.quote) ? " (a target date)" : ""}`, src, href: o.url, read: rec.observed_on };
+  if (/open for the season/i.test(o.quote) && o.quote.length <= 80) return { quote: o.quote, src, href: o.url, read: rec.observed_on };
+  return null;
+}
+
 /** A page record for a research-only resort: official links and cams from the research file, no hand-kept extras. */
 function researchRecord(rec) {
   return {
@@ -585,6 +611,8 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
   if (!hand && !rec) throw new Error(`no record for ${slug}`);
   const base = { ...withZone(hand ?? researchRecord(rec)), live: status.resorts?.[slug] };
   base.kid_tile = kidTileFor(base, hand, rec, today);
+  const so = seasonOpenFor(base, rec);
+  if (so) base.season_open = so;
   const history = camHistory(base, feed?.history?.[base.feed_key ?? slug], now);
   const r = history ? { ...base, history_below: true } : base;
   const errors = [...(hand ? validateResort(r) : validateResearchOnly(r)), ...(rec ? validateResearch(rec).map((x) => `research ${x}`) : [])];
@@ -722,7 +750,7 @@ ${body}
 // `entry` is the deploy-time feed read, only when it was publishable then.
 const ENTRY_KEYS = ["publish", "status", "line", "read_at", "cams_used", "cams_total", "fields", "stake_inches", "stake_conf", "cams"];
 function clientConfig(slug, r, entry, read, now = new Date()) {
-  const keep = ["kid_tile", "name", "observed_on", "cam_page", "status_page", "status_note", "status_read", "status_lifts_open", "status_not_open", "status_chip", "opening", "cams_note", "tz", "tz_label", "status_label", "history_below", "live", "lifts_total", "trails_total"];
+  const keep = ["kid_tile", "name", "observed_on", "cam_page", "status_page", "status_note", "status_read", "status_lifts_open", "status_not_open", "status_chip", "opening", "cams_note", "tz", "tz_label", "status_label", "history_below", "live", "lifts_total", "trails_total", "season_open"];
   return { ...Object.fromEntries(keep.filter((k) => r[k] !== undefined).map((k) => [k, r[k]])), feed_key: r.feed_key ?? slug,
     ...(entry?.forecast && forecastHtml(entry.forecast, r, now) ? { forecast: entry.forecast } : {}),
     ...(read.state === "none" && read.had ? { had: true } : {}),
@@ -734,6 +762,8 @@ function clientConfig(slug, r, entry, read, now = new Date()) {
 export function drawnRead(slug, data, today, feed, now = new Date(), status = statusData()) {
   const r = { ...withZone(data.resorts[slug]), live: status.resorts?.[slug] };
   r.kid_tile = kidTileFor(r, data.resorts[slug], researchFor(slug), today);
+  const so = seasonOpenFor(r, researchFor(slug));
+  if (so) r.season_open = so;
   const entry = feedEntry(slug, r, feed);
   const read = camRead(entry, now);
   return { card: readCard(r, read, today, forecastHtml(entry?.forecast, r, now)), table: camTable(r, read) };
@@ -761,6 +791,7 @@ ${Object.entries(fns).map(([k, v]) => `  const ${k} = ${v};`).join("\n")}
   ${liveStatus}
   ${siteSnow}
   ${resortStatus}
+  ${seasonLine}
   ${readCard}
   ${camTable}
   const main = document.querySelector("[data-cam-read]");
