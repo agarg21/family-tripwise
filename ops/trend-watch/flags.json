@@ -36,6 +36,73 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-2728d338c4",
+      "city": "New York City",
+      "title": "The Essence Festival needs a home. Newark's ready to party.",
+      "links": [
+        {
+          "outlet": "Gothamist",
+          "url": "https://gothamist.com/news/the-essence-festival-needs-a-home-newarks-ready-to-party",
+          "published": "2026-12-08T18:51Z"
+        }
+      ],
+      "first_seen": "2026-12-08T19:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City (local outlet)",
+          "topic:festival"
+        ],
+        "novelty": [
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:july 5",
+          "place:essence festival"
+        ]
+      },
+      "matched_terms": [
+        "festival",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-0b54fa1bb1",
+      "city": "New York City",
+      "title": "Plaque commemorating Knicks' NBA title unveiled in Lower Manhattan",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/plaque-commemorating-knicks-nba-title-unveiled-in-lower-manhattan/",
+          "published": "2026-12-08T18:05Z"
+        }
+      ],
+      "first_seen": "2026-12-08T19:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:parade"
+        ],
+        "novelty": [
+          "unveiled",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:tuesday"
+        ]
+      },
+      "matched_terms": [
+        "parade",
+        "unveiled"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
