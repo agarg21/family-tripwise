@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { mkdtempSync, mkdirSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { auditPages, factDates, newestGsc, pageKind, priority, scorePage } from "./page-audit.mjs";
+import { auditPages, factDates, newestGsc, pageKind, pageSignals, priority, scorePage } from "./page-audit.mjs";
 
 test("factDates reads dates next to checked/read/observed words only", () => {
   const text = "Prices read November 27, 2026 for 2 adults. Opened in 1999. Facts checked 2026-07-25. Event on Dec 3, 2026. As of Aug. 4, 2026 the pool is open.";
@@ -65,4 +65,12 @@ test("the repository has a GSC snapshot with page rows for the audit to join", (
   const gsc = newestGsc();
   assert.ok(gsc && gsc.rows.length > 0);
   assert.ok(gsc.rows.every(r => typeof r.url === "string" && typeof r.impressions === "number"));
+});
+
+test("long top paragraphs skip closed <details> but count open ones", () => {
+  const p = "<p>word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word</p>";
+  const html = (inner) => `<html><body><main><section class="page-hero"><h1>T</h1></section>${inner}<h2>First</h2>${p}</main></body></html>`;
+  assert.equal(pageSignals(html(p)).long_paragraphs_above_fold, 1);
+  assert.equal(pageSignals(html(`<details><summary>More</summary>${p}${p}</details>`)).long_paragraphs_above_fold, 0);
+  assert.equal(pageSignals(html(`<details open><summary>More</summary>${p}</details>`)).long_paragraphs_above_fold, 1);
 });

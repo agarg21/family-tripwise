@@ -83,7 +83,9 @@ export function pageSignals(html, page, { today, siteDir = SITE_DIR, pageSet = n
   const main = mainHtml(html);
   const text = stripTags(main);
   const fold = aboveFold(html);
-  const longFoldParas = (fold.match(/<p\b[\s\S]*?<\/p>/gi) || [])
+  // Paragraphs inside a closed <details> are not on the first screen (G13 12-08: NYC hotels scored 3 long paragraphs,
+  // 2 of them the glance's collapsed "Hotels in each group" lines), so they do not count; an open one does.
+  const longFoldParas = (fold.replace(/<details\b(?![^>]*\bopen\b)[^>]*>[\s\S]*?<\/details>/gi, "").match(/<p\b[\s\S]*?<\/p>/gi) || [])
     .map(p => stripTags(p).split(/\s+/).filter(Boolean).length)
     .filter(n => n > 30).length;
   const dates = factDates(text, today);
