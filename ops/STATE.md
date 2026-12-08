@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; every 4 hours from 2026-12-08 (hourly 2026-10-27 to 2026-12-08 10:00 ET for the Black Friday window); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-08 transactions=7
-run: {id: 2026-12-08T16:04Z, started_at: 2026-12-08T16:04Z}
-last_public_release: 326bc3ab 12-08 15:5xZ: G13 Chicago family hotels Dec 8 official reads (live)
+today: 2026-12-08 transactions=8
+run: none
+last_public_release: f52c3cc6 12-08 16:5xZ: G13 Las Vegas family hotels Dec 8 reads (live)
 active: none
 
 ## Holds (what, unblock)
@@ -30,8 +30,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
 
 ## Last run
+- 12-08 16:03Z G13 rank 3 LV family hotels (live f52c3cc6): Dec 8 reads: Cancun Resort Expedia resort fee $39.55/room/night (unchanged), Hilton cribs/connecting not available + free self-parking (crib conflict dated), Resorts World Hilton two-queen rooms sleep 4; facts line drops Hilton room page from July list. MGM pages unreadable (proxy), July labels kept. Integrity PASS_WITH_P3, persona 3.92 (guide bar), design 4.0 (3.86). NEXT: 2 normal trend flags (Elf Experience NYC, SA NYE); G16 row 11 from Dec 9.
 - 12-08 15:04Z G13 rank 2 Chicago family hotels (live 326bc3ab): Dec 8 official reads replace July lines: Embassy rooms (two-room suites, king or two doubles, fridge/microwave), Homewood (private bedrooms, no bed types), Sable (no pool listed), Langham (Kids Suite unchanged; child fees 6+ in Club rooms/suites). Hilton Chicago rooms + Swissotel accor fetches not granted; Residence Inn/Swissotel stored copies renew nothing. Integrity PASS_WITH_P3, persona 4.08, design 4.0. NEXT: G16 row 11 LEGOLAND CA from Dec 9; G05 Dec 10 queue tomorrow.
 - 12-08 14:04Z G16 hold Orlando Luminary (live 6c521ca1): city reads Dec 8: Polar Express family movie night Wed Dec 16 at Luminary Green Park (market 5:30, film 7, no price) + free Lake Eola films Elf Dec 12 and A Christmas Story Dec 19, 7 p.m., as news lines and card line (self-drop). Integrity PASS_WITH_P3, persona 4.17, design 4.14. NEXT: G16 row 11 LEGOLAND CA package from Dec 9; G05 Dec 10 queue tomorrow.
 - 12-08 13:04Z G13 NYC family hotels (live 94a5594a): TRYP card now dates the Dec 8 overview (microwave + fridge in every room; old 'no cooking equipment' line corrected), Marquis parking $150/day (tax not stated). Hotel-wide 'max 8 guests' left out (no room type). Integrity FAIL->PASS, persona 4.08, design 4.14. NEXT: G16 row 11 LEGOLAND CA package re-read from Dec 9; G05 Dec 10 queue tomorrow.
 - 12-08 12:05Z G13 rank 1 NYC hotels (0f0f36f4, tools only): July room facts (Embassy layouts, TRYP family room, Marquis crib/rollaway/charge) not re-observable on official pages (2 stored copies); new: TRYP all rooms list a microwave, Marquis parking $150/day (fold into next NYC hotels release). Audit no longer counts collapsed <details> as long top paragraphs (NYC 3->1). Integrity PASS_WITH_P3. NEXT: G16 holds; G05 Dec 10 queue tomorrow.
-- 12-08 11:04Z G05 sweep (live 76196e9b): no queues had been written since Dec 3. Wrote Dec 8 and 9 queues with 6 posts (Six Flags GA skipped), fixed the card sentence splitter ("p.m. Mondays") and 2 persona P2s, and closed trend flag t-53517435b9. Reviews: integrity PASS_WITH_P3, persona 4.2, design 4.0. NEXT: G05 should queue Dec 10 each day (no queue was written Dec 4-7), then G16 holds.
