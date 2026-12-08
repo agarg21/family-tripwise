@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; every 4 hours from 2026-12-08 (hourly 2026-10-27 to 2026-12-08 10:00 ET for the Black Friday window); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-08 transactions=8
-run: none
+run: {id: 2026-12-08T17:04Z, started_at: 2026-12-08T17:04Z}
 last_public_release: f52c3cc6 12-08 16:5xZ: G13 Las Vegas family hotels Dec 8 reads (live)
 active: none
 
