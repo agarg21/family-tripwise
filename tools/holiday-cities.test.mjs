@@ -952,3 +952,17 @@ test("Safari Park Santa lines show his dated hours and drop after Christmas Eve 
   assert.doesNotMatch(card("2026-12-20"), /Dec 12 to 13/);
   for (const today of ["2026-12-26", "2027-01-03"]) assert.doesNotMatch(card(today), /Santa/);
 });
+
+test("Orlando movie nights (city list read Dec 8): Lake Eola titles and Luminary Polar Express step off as dates pass", () => {
+  const dec8 = holidayCityPage("orlando", undefined, "2026-12-08");
+  assert.ok(dec8.includes("Elf Sat Dec 12 and A Christmas Story Sat Dec 19"));
+  assert.ok(dec8.includes("The Polar Express (movie)</a>: family movie night Wed Dec 16"));
+  const dec13 = holidayCityPage("orlando", undefined, "2026-12-13");
+  assert.ok(!/Elf Sat Dec 12/.test(dec13));
+  assert.ok(dec13.includes("A Christmas Story, Sat Dec 19 at 7 p.m."));
+  assert.ok(dec13.includes("family movie night Wed Dec 16"));
+  const dec17 = holidayCityPage("orlando", undefined, "2026-12-17");
+  assert.ok(!/family movie night Wed Dec 16/.test(dec17));
+  const dec20 = holidayCityPage("orlando", undefined, "2026-12-20");
+  assert.ok(!/A Christmas Story/.test(dec20));
+});

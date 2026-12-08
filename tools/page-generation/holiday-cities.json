@@ -1210,10 +1210,15 @@
             {
               "text": "Free movies run on the East Lawn Dec 12 and 19 at 7 p.m.",
               "from": "2026-12-06",
+              "until": "2026-12-07"
+            },
+            {
+              "text": "Free movies on the East Lawn at 7 p.m.: Elf Sat Dec 12, A Christmas Story Sat Dec 19. Bring blankets or lawn chairs (city list, read Dec 8).",
+              "from": "2026-12-08",
               "until": "2026-12-12"
             },
             {
-              "text": "Free movie on the East Lawn Dec 19 at 7 p.m.",
+              "text": "Free movie on the East Lawn: A Christmas Story, Sat Dec 19 at 7 p.m. Bring blankets or lawn chairs (city list, read Dec 8).",
               "from": "2026-12-13",
               "until": "2026-12-19"
             },
@@ -2579,6 +2584,27 @@
         }
       ],
       "news": [
+        {
+          "from": "2026-12-08",
+          "until": "2026-12-12",
+          "name": "Lake Eola movie nights",
+          "text": "free outdoor films on the East Lawn at 7 p.m., Elf Sat Dec 12 and A Christmas Story Sat Dec 19. Bring blankets or lawn chairs (per the city).",
+          "href": "#lake-eola"
+        },
+        {
+          "from": "2026-12-13",
+          "until": "2026-12-19",
+          "name": "Lake Eola movie night",
+          "text": "free outdoor film on the East Lawn, A Christmas Story, Sat Dec 19 at 7 p.m. Bring blankets or lawn chairs (per the city).",
+          "href": "#lake-eola"
+        },
+        {
+          "from": "2026-12-08",
+          "until": "2026-12-16",
+          "name": "The Polar Express (movie)",
+          "text": "family movie night Wed Dec 16 at Luminary Green Park in Creative Village, market from 5:30 p.m. and film at 7; no price listed (per the city's holiday list).",
+          "href": "https://www.orlando.gov/Events/2026-City-of-Orlando-Holiday-Happenings"
+        },
         {
           "from": "2026-12-05",
           "until": "2026-12-20",
