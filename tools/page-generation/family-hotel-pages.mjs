@@ -119,7 +119,7 @@ const sanDiegoFamilyHotels = [
     olderSample: { amount: "$396", source: "Expedia/Hotels.com", seen: "2026-07-18", party: null },
     strengths: ["Official pages expose studios/suites with kitchenettes and some sofa-bed language", "Bay/beach access and Pacific Beach dining can fit families who want a walkable coastal base", "Location positives recur in online review patterns"],
     tradeoffs: ["Cribs and rollaways are request-only and not guaranteed", "Restaurant kitchen renovation from Nov 9, 2026: modified hours and a limited menu, no end date posted", "Older/musty-room and small-pool conflicts appear in public signals"],
-    familySetup: "Official FAQ lists a $46 resort fee, $47 self-parking, $50 valet, request-only cribs and rollaways, plus kitchenettes with a mini refrigerator, microwave, and more kitchen items on request for some studios/suites; exact sofa-bed and building status need verification. From Nov 9, 2026 the resort is renovating its restaurant kitchen, so the restaurant runs modified hours with a limited menu (no end date posted).",
+    familySetup: "Official FAQ lists a $46 resort fee (unit not stated), $47 self-parking and $50 valet per day, request-only cribs and rollaways, plus kitchenettes with a mini refrigerator, microwave, and more kitchen items on request for some studios/suites. Studios list two queens plus a sofa bed \"based on availability\"; suites one king plus a sofa bed. From Nov 9, 2026 the resort is renovating its restaurant kitchen, so the restaurant runs modified hours with a limited menu (no end date posted).",
     priceNote: "Room view, renovation status, and weekend dates can move the total substantially.",
     reviewSignal: "Bay/beach location, Pacific Beach convenience, pool/arcade, tropical grounds, and family beach practicality positives; conflicts around older rooms, mustiness, pool size, and resort-value expectations.",
     parentCheck: "Verify exact room/building/renovation status, parking, room layout, sofa-bed availability, crib/rollaway handling, pool/beach operations, noise exposure, and final total.",
@@ -154,7 +154,7 @@ const sanDiegoFamilyHotels = [
     olderSample: null,
     strengths: ["Official pages list themed rooms, kids sleeping area, breakfast, pool, entertainment, and in-room treasure hunt", "Can reduce morning friction when LEGOLAND is the core trip", "Strong child-theme positives appear in online review patterns"],
     tradeoffs: ["Not a clean San Diego city-base for zoo, Mission Bay, Downtown, or La Jolla days", "Package/per-person pricing must not be compared as a plain room rate"],
-    familySetup: "Official pages list a separate kids sleeping area in every room, a pool heated to 80°F year-round, early park access, Pack 'N Plays by request, and room capacity by exact room size. Parking is generally not included: current support lists $40 self-parking and $55 overnight valet, with named passholder exceptions.",
+    familySetup: "Official pages list a separate kids sleeping area in every room, a pool heated to 80°F year-round, early park access, Pack 'N Plays by request, and LEGOLAND Hotel room capacity by exact room size. Parking is generally not included: current support lists $40 self-parking and $55 overnight valet, with named passholder exceptions.",
     priceNote: "Compare room, tickets, breakfast, and parking as one family total.",
     reviewSignal: "Child-theme, bunk/kids sleeping areas, breakfast convenience, activities, and park proximity positives; conflicts around value, parking cost, food quality, and whether more than one or two nights is worth it.",
     parentCheck: "Compare room-total versus package-per-person total, tickets, parking, exact capacity, breakfast crowding, pool hours, early-access rules, cancellation, and whether North County fits the rest of the itinerary.",
@@ -188,7 +188,7 @@ const sanDiegoFamilyHotels = [
     olderSample: { amount: "$406", source: "Expedia", seen: "2026-07-21", party: "2 adults" },
     strengths: ["Beachfront location creates a distinct La Jolla trip shape", "The official site lists a heated pool and hot tub", "Beach, location, staff, and refreshed-room positives recur in online review patterns"],
     tradeoffs: ["Parking availability, billed days and tax basis need checking", "Exact kitchen and sofa-bed setups remain room-specific"],
-    familySetup: "Official room pages show two-queen rooms plus selected suites with sofa beds, kitchenettes, or a full kitchen. The site lists a heated pool and hot tub (the children's wading pool seen in August was not in the text read Nov 14, so ask); verify the exact room name because room features are not property-wide.",
+    familySetup: "Official room pages show two-queen rooms, king rooms with a kitchenette, and a one-bedroom suite with a sleeper sofa and full kitchen; none lists a maximum occupancy. The site lists a heated pool and hot tub (the children's wading pool seen in August was not in the text read Nov 14 or Dec 8, so ask).",
     priceNote: "Larger rooms and peak dates can move much higher.",
     reviewSignal: "Beach access, location, staff, and refreshed-room positives recur; fees, noise/value, and room-condition variability appear in conflicts.",
     parentCheck: "Verify current pool operations, exact room kitchen and bedding, parking availability and billed days, rate-specific fee inclusion, final total, and cancellation terms.",
@@ -205,7 +205,7 @@ const sanDiegoFamilyHotels = [
     olderSample: { amount: "$619", source: "Expedia", seen: "2026-07-21", party: "2 adults" },
     strengths: ["Official materials expose multiple room neighborhoods and guaranteed connecting-room selection or request", "Cribs, select rollaways, heated pools, beach experiences, and an ages 4-12 kids program are documented", "Beach, setting, history, and resort-experience positives recur"],
     tradeoffs: ["The five room neighborhoods do not offer the same room or pool experience", "Crowding and value are recurring conflicts at a very high total price"],
-    familySetup: "Five room neighborhoods offer materially different rooms and access; Shore House villas have one to three bedrooms, living areas, and full kitchens. Official pages list guaranteed connecting selection/request, complimentary cribs, select rollaways, heated pools, an ages 4-12 program, a $50 mandatory charge, and restoration completion in June 2025.",
+    familySetup: "Five room neighborhoods differ in rooms and access; Shore House villas have one to three bedrooms (sleeping up to 4 to 11 by size), a living room with a sofa bed, and full kitchens. Official pages list guaranteed connecting selection/request, complimentary cribs, select rollaways, heated pools, an ages 4-12 program, a $50 mandatory charge per room per night, and restoration finished June 2025.",
     priceNote: "Premium dates, views, villas, parking, and larger family layouts can move far higher.",
     reviewSignal: "Beach, setting, history, pools, and the resort experience recur positively; room-neighborhood fit, crowding, service consistency, and value recur as conflicts.",
     parentCheck: "Choose the exact neighborhood and room first, then verify pool access, connecting-room handling, final total with parking, kids-program schedule, and cancellation terms.",
@@ -259,20 +259,25 @@ const sanDiegoHotelSources = [
   ["Paradise Point amenities", "https://paradisepoint.com/resort/beach-resort-amenities/"],
   ["Catamaran Resort FAQ", "https://www.catamaranresort.com/faqs"],
   ["Catamaran rooms", "https://www.catamaranresort.com/rooms/rooms-overview"],
+  ["Catamaran Studio room", "https://www.catamaranresort.com/rooms/studio"],
   ["Homewood Suites Downtown/Bayside", "https://www.hilton.com/en/hotels/sanhahw-homewood-suites-san-diego-downtown-bayside/"],
   ["LEGOLAND Hotel", "https://www.legoland.com/california/places-to-stay/legoland-hotel/"],
+  ["LEGOLAND Castle Hotel room types", "https://www.legoland.com/california/places-to-stay/legoland-castle-hotel/room-types/"],
   ["LEGOLAND hotel parking support", "https://california-support.legoland.com/hc/en-us/articles/360001573591-Is-parking-included-with-my-stay-at-the-LEGOLAND-California-Hotel-or-Castle-Hotel"],
   ["Loews Coronado Bay Resort", "https://www.loewshotels.com/coronado-bay-resort"],
   ["Loews Coronado Bay services and amenities", "https://www.loewshotels.com/coronado-bay-resort/discover/services-amenities"],
   ["Loews Coronado Bay FAQ", "https://www.loewshotels.com/coronado-bay-resort/faqs"],
   ["Loews Coronado Bay shuttle service", "https://www.loewshotels.com/coronado-bay-resort/shuttle-service"],
   ["La Jolla Shores Hotel accommodations", "https://www.ljshoreshotel.com/accommodations/"],
+  ["La Jolla Shores Hotel beachfront rooms", "https://www.ljshoreshotel.com/beachfront/"],
+  ["La Jolla Shores Hotel coastal-view rooms", "https://www.ljshoreshotel.com/coastal-view/"],
   ["La Jolla Shores Hotel FAQ", "https://www.ljshoreshotel.com/faqs/"],
   ["La Jolla Shores Hotel resort policies", "https://www.ljshoreshotel.com/resort-policies/"],
   ["La Jolla Shores price and verified-review context", "https://www.expedia.com/La-Jolla-Hotels-La-Jolla-Shores-Hotel.h25973.Hotel-Information"],
   ["La Jolla Shores recent-review context", "https://www.tripadvisor.com/Hotel_Review-g32578-d217262-Reviews-La_Jolla_Shores_Hotel-La_Jolla_San_Diego_California.html"],
   ["Hotel del Coronado FAQ", "https://www.hoteldel.com/faq/"],
   ["Hotel del Coronado rooms", "https://www.hoteldel.com/stay/"],
+  ["Hotel del Coronado Shore House villas", "https://www.hoteldel.com/stay/shore-house/"],
   ["Hotel del Coronado price and verified-review context", "https://www.expedia.com/Coronado-Hotels-Hotel-Del-Coronado.h7496.Hotel-Information"],
   ["Hotel del Coronado recent-review context", "https://www.tripadvisor.com/Hotel_Review-g32250-d125137-Reviews-Hotel_Del_Coronado-Coronado_California.html"],
   ["The Dana on Mission Bay FAQ", "https://thedana.com/san-diego-hotel/faq/"],
@@ -301,13 +306,13 @@ const sanDiegoFactsRead = {
   "San Diego Mission Bay Resort": "Official amenities and FAQ pages re-read Nov 14, 2026.",
   "Hyatt Regency Mission Bay Spa and Marina": "FAQ and policies pages re-read Nov 14, 2026; main and room pages not readable, so slide count, children's pool and room details last read Aug 17, 2026.",
   "Paradise Point Resort & Spa": "Official amenities and FAQ pages re-read Nov 14, 2026.",
-  "Catamaran Resort Hotel and Spa": "Official FAQ re-read Nov 14, 2026; sofa-bed details by room last read Aug 17, 2026.",
+  "Catamaran Resort Hotel and Spa": "Official FAQ re-read Nov 14, 2026; rooms overview and Studio pages read Nov 29, 2026.",
   "Homewood Suites San Diego Downtown/Bayside": "Hilton hotel-info page re-read Nov 14, 2026; exact suite facts Oct 11, 2026.",
-  "LEGOLAND Hotel or Castle Hotel": "LEGOLAND Hotel and parking pages re-read Nov 14, 2026; Castle Hotel page last read Aug 17, 2026.",
+  "LEGOLAND Hotel or Castle Hotel": "LEGOLAND Hotel and parking pages re-read Nov 14, 2026; Castle Hotel room-types page re-read Dec 8, 2026 (no capacity or bed types stated).",
   "Loews Coronado Bay Resort": "Official FAQ and amenities pages re-read Nov 14, 2026.",
-  "La Jolla Shores Hotel": "Accommodations and FAQ pages re-read Nov 14, 2026; room kitchen and sofa-bed details last read Aug 17, 2026.",
-  "Hotel del Coronado": "Official FAQ re-read Nov 14, 2026; Shore House villa details last read Aug 17, 2026.",
-  "The Dana on Mission Bay": "Official FAQ re-read Nov 14, 2026; room capacities last read Aug 17, 2026.",
+  "La Jolla Shores Hotel": "Accommodations and FAQ pages re-read Nov 14, 2026; beachfront and coastal-view room pages read Dec 8, 2026.",
+  "Hotel del Coronado": "Official FAQ re-read Nov 14, 2026; Shore House page re-read Dec 8, 2026.",
+  "The Dana on Mission Bay": "Official FAQ re-read Nov 14, 2026; rooms page re-read Dec 8, 2026.",
   "Manchester Grand Hyatt San Diego": "FAQ re-read Nov 14, 2026; room pages not readable, so suite layouts last read Aug 17, 2026."
 };
 
@@ -482,7 +487,13 @@ ${hotelCards}
           <p class="eyebrow">Sources checked</p>
           <h2>How the hotel information was checked</h2>
         </div>
-        <p>We re-read each hotel's official FAQ, fee or amenities pages on November 14, 2026; what a card could not re-read keeps its older date. Room layouts on pages we could not re-read keep their August 17, 2026 check, and each card says so. <span data-room-source-scope>The Homewood card's separate October 11, 2026 exact-suite check covers sleeping spaces and kitchen equipment only; its review sample keeps its July date.</span> Fee notes: Loews, La Jolla Shores and Dana fees re-read November 14 (first checked October 6, October 5 and October 8); Dana's card-authorization policy and Loews's $1.99 processing fee keep their October dates. Cards link official sources. Hyatt Mission Bay and Manchester Grand Hyatt post no parking amount on the pages we could read. Reviews paraphrase a small directional sample, not representative ratings or firsthand stays.</p>
+        <p>We re-read each hotel's official FAQ, fee or amenities pages on November 14, 2026; what a card could not re-read keeps its older date.</p>
+        <ul class="pick-list">
+          <li>Room pages read November 29 (Catamaran) or December 8, 2026 (Dana, Hotel del, La Jolla Shores, LEGOLAND Castle); the Hyatts' room pages block automated reading, so those keep an August 17, 2026 check.</li>
+          <li><span data-room-source-scope>The Homewood card's separate October 11, 2026 exact-suite check covers sleeping spaces and kitchen equipment only; its review sample keeps its July date.</span> </li>
+          <li>Fee notes: Loews, La Jolla Shores and Dana fees re-read November 14 (first checked October 6, October 5 and October 8); Dana's card-authorization policy and Loews's $1.99 processing fee keep their October dates. Neither Hyatt posts a parking amount on pages we could read.</li>
+          <li>Reviews paraphrase a small directional sample, not representative ratings or firsthand stays.</li>
+        </ul>
         <ul class="source-list">
 ${sanDiegoHotelSources.map(([label, href]) => `          <li><a href="${esc(href)}">${esc(label)}</a></li>`).join("\n")}
           <li><a href="https://commons.wikimedia.org/wiki/File:2019_Hotel_del_Coronado_from_beach.jpg">Hotel del Coronado photo source and attribution</a> by Beyond My Ken; <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 license</a></li>

@@ -89,7 +89,10 @@ test("covers 12 named hotel options with dated price samples and map links", () 
   assert.doesNotMatch(html, /What online reviews commonly mention|recurring positives and concerns/);
   assert.doesNotMatch(html, /review[- ]signal/i);
   // G13 2026-11-14: the wading pool was not in the official text read Nov 14, so the page asks instead of asserting it.
-  assert.match(html, /heated pool and hot tub \(the children(?:'|&#39;)s wading pool seen in August was not in the text read Nov 14, so ask\)/i);
+  // G13 2026-12-08: room pages re-read Dec 8; still no wading pool in the text.
+  assert.match(html, /heated pool and hot tub \(the children(?:'|&#39;)s wading pool seen in August was not in the text read Nov 14 or Dec 8, so ask\)/i);
+  assert.match(html, /Shore House page re-read Dec 8, 2026/);
+  assert.doesNotMatch(html, /Castle Hotel page last read Aug 17|room capacities last read Aug 17|sofa-bed details by room last read Aug 17/);
   assert.match(html, /parking availability and billed days/i);
   assert.doesNotMatch(html, /La Jolla Shores[^]*?current construction, pool\/deck operations/i);
   assert.match(html, /three heated pools \(two family pools and one adult pool\), no-reservation Coronado Village shuttle service/i);

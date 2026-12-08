@@ -61,7 +61,8 @@ test("fee rendering does not renew unrelated hotel or historical price evidence"
   assert.equal(sanDiegoCurrentFeeNote("constructor"), null);
   assert.equal(sanDiegoCurrentFeeNote("toString"), null);
   assert.match(html, /re-read each hotel(?:'|&#39;)s official FAQ, fee or amenities pages on November 14, 2026; what a card could not re-read keeps its older date/);
-  assert.match(html, /keep their August 17, 2026 check, and each card says so/);
+  // G13 2026-12-08: readable room pages re-read Nov 29 / Dec 8; only the Hyatts keep the Aug 17 room check.
+  assert.match(html, /Hyatts(?:'|&#39;) room pages block automated reading, so those keep an August 17, 2026 check/);
   assert.match(html, /Loews, La Jolla Shores and Dana fees re-read November 14 \(first checked October 6, October 5 and October 8\)/);
   assert.match(html, /so these are estimates, not quotes/);
   for (const range of ["$340-$630+", "$375-$500+", "$270-$350+", "$240-$360+", "$395-$740+", "$265-$350+", "$235-$360+", "$350-$550+", "$600-$900+", "$250-$400+", "$300-$450+"]) assert.ok(!html.includes(range), range);
