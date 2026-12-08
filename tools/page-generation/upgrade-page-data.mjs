@@ -2170,7 +2170,7 @@ export const itineraryPages = {
     baseReplacements: [
       ["<h1>New York City itinerary with kids</h1>", "<h1>New York City Itinerary With Kids: Realistic 1, 2 and 3 Day Plans</h1>"],
       ["<p>A starter family itinerary for New York City with morning, afternoon, and evening pacing, rainy-day swaps, and age adjustments.</p>", "<p>Three realistic plans for kids 4 and 8: one part of town a day, with a break built in. Swap stops for age, weather and your hotel.</p>"],
-      ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Prices checked:</strong> November 2, 2026 (Intrepid November 1). <strong>Ferry facts, Children's Museum and Intrepid hours:</strong> November 3, 2026. <strong>Other sources:</strong> July 26, 2026</p>"],
+      ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Prices checked:</strong> November 2, 2026 (Intrepid November 1). <strong>Ferry facts, Children's Museum and Intrepid hours:</strong> November 3, 2026. <strong>Parks, ferry schedule and museum stroller rules:</strong> December 8, 2026</p>"],
       ["<p><strong>How this guide was built:</strong> Family Tripwise compares official attraction and hotel information, family logistics, search-intent research, and practical planning tradeoffs like age fit, stroller friction, weather backup, nap timing, walking distance, and lodging base.</p>", "<p>These plans are our suggestions. Prices and hours come from official pages; age fit and time are our estimates.</p>"],
       ["<img src=\"https://commons.wikimedia.org/wiki/Special:Redirect/file/Central%20Park%20New%20York%20City%20New%20York%2023%20cropped.jpg\" alt=\"A bridge and trees in Central Park, New York City.\" loading=\"eager\" decoding=\"async\">", "<img src=\"https://upload.wikimedia.org/wikipedia/commons/0/06/Spirit_of_America_-_Staten_Island_Ferry.jpg\" style=\"object-position:50% 44%\" alt=\"An orange Staten Island Ferry crosses New York Harbor with the Statue of Liberty behind it.\" loading=\"eager\" decoding=\"async\">"],
       ["<figcaption>Photo: Jet Lowe / National Park Service, public domain via Wikimedia Commons. <a href=\"https://commons.wikimedia.org/wiki/File:Central_Park_New_York_City_New_York_23_cropped.jpg\">License and source</a>.</figcaption>", "<figcaption>The free Staten Island Ferry passing the Statue of Liberty, May 2012 (an older photo). Photo: InSapphoWeTrust via <a href=\"https://commons.wikimedia.org/wiki/File:Spirit_of_America_-_Staten_Island_Ferry.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>. Resized and cropped.</figcaption>"]
@@ -2208,21 +2208,26 @@ export const itineraryPages = {
         older: "The Children's Museum is aimed at about 6 and under (our estimate). If your older child would be bored, swap in the American Museum of Natural History, whose visit page shows no price, so check live. With two kids 13 and up, the Intrepid is ≈ $152 and the Statue of Liberty ferry ≈ $104.",
         hotels: ["Compare hotel prices", "../where-to-stay/new-york-city-family-hotels.html"],
         catch: "The Children's Museum lists no Monday hours, and strollers stay at its free check. The Bronx Zoo price is its winter rate, through Mar 25, 2027.",
-        basis: "Estimate from official prices read Nov 2, 2026 (Intrepid Nov 1). Children's Museum $17 online from age 1; Bronx Zoo $28.95 adult, $20.95 ages 3 to 12; Intrepid $38 adult, $28 ages 5 to 12, 4 and under free. Hotel, food, parking, fees and subway ($3 a ride per full-fare rider, read Oct 10) extra."
+        basis: "Estimate from official prices read Nov 2, 2026 (Intrepid Nov 1), listed below. Hotel, food, parking, fees and subway ($3 a ride, read Oct 10) extra."
       },
       collapseDayPlans: true,
       clusterEyebrow: "Next steps",
       collapseFacts: true,
       factsTitle: "Official prices and hours we used",
-      factsNote: "As published on each venue's own pages. Prices read November 2, 2026 (Intrepid November 1); hours and ferry facts read November 3, 2026. Other venue facts on this page date from July 26, 2026. Confirm hours and prices for your exact date.",
+      factsNote: "As published on each venue's own pages. Prices read November 2, 2026 (Intrepid November 1); hours and ferry facts read November 3, 2026; park hours, the ferry timetable and the natural history museum's stroller rules read December 8, 2026. Confirm hours and prices for your exact date.",
       facts: [
         { label: "Children's Museum of Manhattan prices", text: "Adults and children 1 to 18: $17 online, $18 in person; under 12 months free.", source: "https://cmom.org/visit/", sourceLabel: "Children's Museum visit page" },
         { label: "Children's Museum hours and strollers", text: "Tuesday to Sunday, 10 a.m. to 5 p.m.; Monday is not listed. 212 West 83rd Street. Walk-up tickets are available, but reserving holds your spot. Strollers are not allowed in exhibit areas; stroller and coat check is free.", checked: "November 3, 2026", source: "https://cmom.org/plan-your-visit/", sourceLabel: "Children's Museum plan your visit" },
         { label: "Staten Island Ferry", text: "The ride is free and takes about 25 minutes, between Whitehall Terminal in Lower Manhattan and St. George Terminal. The page does not say whether you may stay on board for the return, so plan to get off and reboard.", checked: "November 3, 2026", source: "https://www.nyc.gov/html/dot/html/ferrybus/sif-traveler-info.shtml", sourceLabel: "Staten Island Ferry traveler information" },
+        { label: "Staten Island Ferry timetable", text: "Runs every day, year-round. Weekends and listed holidays (including Christmas and New Year's Day): about every 30 minutes, from its timetable. Weekday rush hours: about every 15 minutes. Schedules can change without notice.", checked: "December 8, 2026", source: "https://www.nyc.gov/html/dot/html/ferrybus/siferryschedule.shtml", sourceLabel: "Staten Island Ferry schedule" },
         { label: "Bronx Zoo", text: "Winter season through March 25, 2027: adult 13 and up $28.95; child 3 to 12 $20.95; 2 and under free. Car parking $22. We did not record its hours, so check your day.", source: "https://bronxzoo.com/plan-your-visit/hours-and-rates", sourceLabel: "Bronx Zoo hours and rates" },
         { label: "Intrepid Museum prices", text: "Adults 13 to 64 $38; children 5 to 12 $28; 4 and under free; add-ons extra. For kids 4 and 8, ≈ $104 for four; when the younger child turns 5, ≈ $132.", checked: "November 1, 2026", source: "https://intrepidmuseum.org/plan-your-visit/visitor-information/tickets", sourceLabel: "Intrepid tickets" },
         { label: "Intrepid Museum hours", text: "October 1 to March 31: daily 10 a.m. to 5 p.m., last entry 4 p.m. Closed Thanksgiving and Christmas Day. Hours can change daily.", checked: "November 3, 2026", source: "https://intrepidmuseum.org/plan-your-visit/visitor-information", sourceLabel: "Intrepid visitor information" },
         { label: "American Museum of Natural History", text: "Its visit page shows no prices. New York, New Jersey and Connecticut residents with ID choose what they pay for general admission.", source: "https://www.amnh.org/plan-your-visit", sourceLabel: "AMNH plan your visit" },
+        { label: "Central Park", text: "Open 6 a.m. to 1 a.m., every day of the year. Restrooms are free, except the one at the Central Park Zoo, which needs a purchase.", checked: "December 8, 2026", source: "https://www.centralparknyc.org/visit", sourceLabel: "Central Park Conservancy planning a visit" },
+        { label: "The Battery", text: "The Battery Playscape is open daily, 7 a.m. to 6 p.m. Three public restrooms, open 9 a.m. to 4:30 p.m. SeaGlass Carousel tickets are $6.", checked: "December 8, 2026", source: "https://www.thebattery.org/faq/", sourceLabel: "The Battery FAQ" },
+        { label: "Brooklyn Bridge Park", text: "Free entry. Open daily, 6 a.m. to 1 a.m.; playgrounds sunrise to sunset.", checked: "December 8, 2026", source: "https://brooklynbridgepark.org/about/faqs/", sourceLabel: "Brooklyn Bridge Park FAQs" },
+        { label: "Natural history museum with a stroller", text: "Strollers are welcome throughout; the suggested stroller entrance is 81st Street/Rose Center. Double strollers are not usually allowed in special exhibitions. Every public floor has an elevator. The 81st Street subway entrance into the museum is not wheelchair accessible.", checked: "December 8, 2026", source: "https://www.amnh.org/plan-your-visit/accessibility", sourceLabel: "AMNH accessibility" },
         { label: "Statue of Liberty ferry", text: "Adult 13 and up $26; ages 4 to 12 $17; under 4 free. Island museums cost nothing extra. Four people 13 and up ≈ $104; kids 4 and 8 ≈ $86.", source: "https://www.nps.gov/stli/planyourvisit/fees.htm", sourceLabel: "National Park Service fees" }
       ]
     },
@@ -2242,7 +2247,7 @@ export const itineraryPages = {
     pivotComparisonClass: "itinerary-pivot-comparison",
     dayPlans: [
       ["One-day first look", "Short visits and first-time families who want one easy New York City day (not a Monday if you want the Children's Museum)", [
-        ["First", "The Children's Museum of Manhattan on West 83rd Street, from 10 a.m. Older kids: the American Museum of Natural History instead. Pick two or three halls before you go in."],
+        ["First", "The Children's Museum of Manhattan on West 83rd Street, from 10 a.m. Older kids: the American Museum of Natural History instead (strollers welcome; use the 81st Street entrance). Pick two or three halls before you go in."],
         ["Then", "Lunch, then Central Park or a hotel break. Keep this even if the morning runs long."],
         ["Last", "A playground, a neighborhood dinner or an early trip back. Add a Midtown ticket only if you drop something else."]
       ], "Stop after one big stop and an easy finish. Downtown, Brooklyn and a second ticket are the first things to leave out."],
@@ -2279,7 +2284,7 @@ export const itineraryPages = {
       ["What should families skip on a short New York City trip?", "Skip crossing the city for several stops, more than one big stop in a half day, and a late ticket every evening. Keep one part of town, one main stop, a meal or break, and a clear point to stop."],
       ["How should families change the itinerary for bad weather?", "Move the main stop to one indoor choice, keep the meal and hotel break close to it, and drop the ferry, park, bridge or skyline stop when conditions do not fit. Recheck venue, weather and MTA information before leaving."]
     ],
-    sourcesIntro: "Ticket prices read November 2, 2026 (Intrepid November 1); ferry facts and Children's Museum and Intrepid hours read November 3, 2026; subway fare read October 10, 2026; other official attraction, park, theatre and transit sources checked July 26, 2026. Recheck schedules, service and elevator status, tickets, weather, access and exact routes for your dates.",
+    sourcesIntro: "Ticket prices read November 2, 2026 (Intrepid November 1); ferry facts and Children's Museum and Intrepid hours read November 3, 2026; subway fare read October 10, 2026; MTA accessible-station and elevator pages read November 11, 2026; Central Park, The Battery, Brooklyn Bridge Park, the ferry timetable and AMNH accessibility checked December 8, 2026. The Broadway League list and the AMNH sensory page are links only; this page states no facts from them. Recheck schedules, service and elevator status, tickets, weather, access and exact routes for your dates.",
     sources: [
       ["Children's Museum of Manhattan visit and prices", "https://cmom.org/visit/"],
       ["Children's Museum of Manhattan plan your visit", "https://cmom.org/plan-your-visit/"],
@@ -2296,9 +2301,12 @@ export const itineraryPages = {
       ["AMNH accessibility", "https://www.amnh.org/plan-your-visit/accessibility"],
       ["AMNH sensory resources", "https://www.amnh.org/plan-your-visit/accessibility/sensory-resources-for-visitors"],
       ["Central Park Conservancy visitor information", "https://www.centralparknyc.org/"],
+      ["Central Park Conservancy planning a visit", "https://www.centralparknyc.org/visit"],
       ["NYC DOT Staten Island Ferry schedule", "https://www.nyc.gov/html/dot/html/ferrybus/siferryschedule.shtml"],
       ["The Battery visitor information", "https://www.thebattery.org/"],
+      ["The Battery FAQ (hours and restrooms)", "https://www.thebattery.org/faq/"],
       ["Brooklyn Bridge Park visitor information", "https://brooklynbridgepark.org/"],
+      ["Brooklyn Bridge Park FAQs", "https://brooklynbridgepark.org/about/faqs/"],
       ["Broadway League current shows and advisories", "https://www.broadway.org/shows"],
       ["Staten Island Ferry photo source and attribution (CC BY-SA 2.0)", "https://commons.wikimedia.org/wiki/File:Spirit_of_America_-_Staten_Island_Ferry.jpg"],
       ["CC BY-SA 2.0 license", "https://creativecommons.org/licenses/by-sa/2.0/"]
