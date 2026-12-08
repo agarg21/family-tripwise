@@ -36,45 +36,6 @@
       ],
       "score": 10,
       "priority": "normal"
-    },
-    {
-      "id": "t-1e90e6071f",
-      "city": "San Antonio",
-      "title": "San Antonio's free New Year's Eve celebration returns with fireworks, live music and carnival rides",
-      "links": [
-        {
-          "outlet": "San Antonio Current",
-          "url": "https://www.sacurrent.com/arts/things-to-do/san-antonios-free-new-years-eve-celebration-returns-with-fireworks-live-music-and-carnival-rides/",
-          "published": "2026-12-08T15:53Z"
-        }
-      ],
-      "first_seen": "2026-12-08T16:04Z",
-      "signals": {
-        "fit": [
-          "city:San Antonio",
-          "topic:new year's eve,fireworks"
-        ],
-        "novelty": [
-          "new",
-          "returns",
-          "first",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:new year's eve",
-          "price:free"
-        ]
-      },
-      "matched_terms": [
-        "new year's eve",
-        "fireworks",
-        "new",
-        "returns",
-        "first"
-      ],
-      "score": 8,
-      "priority": "normal"
     }
   ],
   "source_alerts": [

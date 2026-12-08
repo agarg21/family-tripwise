@@ -2727,7 +2727,7 @@
           "from": "2026-12-05",
           "until": "2026-12-31",
           "name": "New Year's Eve",
-          "text": "before-midnight picks on Dec 31: Hemisfair Kids Countdown at 8 p.m. (no price posted); SeaWorld fireworks at 9:15 p.m. Six Flags fireworks: time not posted.",
+          "text": "free CelebrateSA party at Hemisfair, Thu Dec 31, 6 p.m. to midnight, Kids Countdown at 8 p.m. and midnight fireworks; rides extra. SeaWorld fireworks 9:15 p.m.",
           "href": "#holidays-at-hemisfair"
         },
         {
@@ -3115,7 +3115,7 @@
           "end_on": "2026-12-31",
           "table_when": "Nov 28 to Dec 31, select days",
           "answer_when": "select days to Dec 31",
-          "cost_label": "No price posted",
+          "cost_label": "Prices not posted (NYE entry free)",
           "cost_note": "Hemisfair's page lists no tickets or prices for any of these; check the event page before you go.",
           "kids": [
             {
@@ -3128,52 +3128,60 @@
             },
             "Kids Countdown, Yanaguana Garden, Thu Dec 31, 6 to 8 p.m., counting down at 8 p.m.",
             {
+              "text": "Free CelebrateSA party, Thu Dec 31, 6 p.m. to midnight (Parks Foundation, read Dec 8; Hemisfair lists 'Celebrate in Civic' at 8 p.m.); midnight fireworks are loud for small kids",
+              "until": "2026-12-31"
+            },
+            {
               "text": "Family-friendly holiday movies Dec 3, 10, 17 and 20 (no times posted)",
               "until": "2026-12-20"
             }
           ],
           "extra": [
             {
-              "text": "Shopping at the holiday market stalls (Dec 5, 6, 12, 13, 19 and 20; no hours posted).",
+              "text": "Shopping at the holiday market stalls (Dec 5, 6, 12, 13, 19 and 20; no hours posted). New Year's Eve carnival rides and games, Thu Dec 31 (no prices posted).",
               "until": "2026-12-05"
             },
             {
-              "text": "Shopping at the holiday market stalls (Dec 6, 12, 13, 19 and 20; no hours posted).",
+              "text": "Shopping at the holiday market stalls (Dec 6, 12, 13, 19 and 20; no hours posted). New Year's Eve carnival rides and games, Thu Dec 31 (no prices posted).",
               "until": "2026-12-06",
               "from": "2026-12-06"
             },
             {
-              "text": "Shopping at the holiday market stalls (Dec 12, 13, 19 and 20; no hours posted).",
+              "text": "Shopping at the holiday market stalls (Dec 12, 13, 19 and 20; no hours posted). New Year's Eve carnival rides and games, Thu Dec 31 (no prices posted).",
               "until": "2026-12-12",
               "from": "2026-12-07"
             },
             {
-              "text": "Shopping at the holiday market stalls (Dec 13, 19 and 20; no hours posted).",
+              "text": "Shopping at the holiday market stalls (Dec 13, 19 and 20; no hours posted). New Year's Eve carnival rides and games, Thu Dec 31 (no prices posted).",
               "until": "2026-12-13",
               "from": "2026-12-13"
             },
             {
-              "text": "Shopping at the holiday market stalls (Dec 19 and 20; no hours posted).",
+              "text": "Shopping at the holiday market stalls (Dec 19 and 20; no hours posted). New Year's Eve carnival rides and games, Thu Dec 31 (no prices posted).",
               "until": "2026-12-19",
               "from": "2026-12-14"
             },
             {
-              "text": "Shopping at the holiday market stalls (Sun Dec 20; no hours posted).",
+              "text": "Shopping at the holiday market stalls (Sun Dec 20; no hours posted). New Year's Eve carnival rides and games, Thu Dec 31 (no prices posted).",
               "until": "2026-12-20",
               "from": "2026-12-20"
             },
             {
-              "text": "Nothing else listed.",
+              "text": "New Year's Eve carnival rides and games, Thu Dec 31 (no prices posted).",
               "until": "2026-12-31",
               "from": "2026-12-21"
             }
           ],
-          "watch": "No movie times, market hours, parking prices or stroller notes on the page. Dec 31 'Celebrate in Civic' (8 p.m. to midnight) is first come, first served, no outside food; midnight fireworks are loud for small kids.",
+          "watch": "No movie times, market hours, ride prices, parking prices or stroller notes posted. Dec 31: Hemisfair lists 'Celebrate in Civic' 8 p.m. to midnight (first come, first served, no outside food); the Parks Foundation lists the party from 6 p.m. Midnight fireworks are loud for small kids.",
           "observed_on": "2026-11-24",
           "sources": [
             {
               "label": "Holidays at Hemisfair page",
               "url": "https://hemisfair.org/holidays-at-hemisfair/"
+            },
+            {
+              "label": "San Antonio Parks Foundation CelebrateSA page (read Dec 8)",
+              "url": "https://saparks.org/events/celebrate-sa-nye-party-and-countdown-4/"
             }
           ]
         },
