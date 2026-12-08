@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-08 transactions=4
-run: {id: 2026-12-08T13:04:06Z, started_at: 2026-12-08T13:04:06Z}
-last_public_release: 76196e9b 12-08 11:2xZ: G05 Dec 8-9 social queues (6 posts) + Obama /this-week/ cost wording (live)
+today: 2026-12-08 transactions=5
+run: none
+last_public_release: 94a5594a 12-08 13:3xZ: G13 NYC family hotels TRYP microwave + Marquis parking $150 (Dec 8 official reads) (live)
 active: none
 
 ## Holds (what, unblock)
@@ -30,8 +30,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
 
 ## Last run
+- 12-08 13:04Z G13 NYC family hotels (live 94a5594a): TRYP card now dates the Dec 8 overview (microwave + fridge in every room; old 'no cooking equipment' line corrected), Marquis parking $150/day (tax not stated). Hotel-wide 'max 8 guests' left out (no room type). Integrity FAIL->PASS, persona 4.08, design 4.14. NEXT: G16 row 11 LEGOLAND CA package re-read from Dec 9; G05 Dec 10 queue tomorrow.
 - 12-08 12:05Z G13 rank 1 NYC hotels (0f0f36f4, tools only): July room facts (Embassy layouts, TRYP family room, Marquis crib/rollaway/charge) not re-observable on official pages (2 stored copies); new: TRYP all rooms list a microwave, Marquis parking $150/day (fold into next NYC hotels release). Audit no longer counts collapsed <details> as long top paragraphs (NYC 3->1). Integrity PASS_WITH_P3. NEXT: G16 holds; G05 Dec 10 queue tomorrow.
 - 12-08 11:04Z G05 sweep (live 76196e9b): no queues had been written since Dec 3. Wrote Dec 8 and 9 queues with 6 posts (Six Flags GA skipped), fixed the card sentence splitter ("p.m. Mondays") and 2 persona P2s, and closed trend flag t-53517435b9. Reviews: integrity PASS_WITH_P3, persona 4.2, design 4.0. NEXT: G05 should queue Dec 10 each day (no queue was written Dec 4-7), then G16 holds.
 - 12-08 10:04Z G16 hold Bloomingdale's windows (no release): no official 2026 page (newsroom 2023-25 only; events page redirect stub); trade-press Ralph Lauren windows = lead only; from Dec 15. NEXT: G05 sweep after 06:00 ET.
 - 12-08 09:04Z G09w RC terms flag (no release): new "BOGO60, Free 3rd & 4th, and $800 Savings" sale + Share the Savings/Tampa OBC headings seen by the watcher; terms page read Dec 5 (weekly limit), cruise-deals stored copy still Last Chance, no US terms page found; flag closed, re-read from Dec 12 (HOLDS). NEXT: G05 sweep after 06:00 ET.
-- 12-08 08:04Z G16 hold SD zoo + Safari Park re-read (Dec 7-8; prices unchanged): live 88e1daa9: Wild Holidays card shows Santa hours by date (Dec 12-13 daytime, Dec 18-23, Eve 10-3; drop after Dec 24), Value Days caveat; prices fresh to Jan 3. Integrity FAIL->PASS_WITH_P3, persona 4.17->4.33, design 4.0. NEXT: G09w RC terms flag (6b92562c); G05 after 06:00 ET.
