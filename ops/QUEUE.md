@@ -42,7 +42,7 @@ Released batches: ops/runs. PV table withheld until a suite has an observed fami
 
 ## G13 Quality program (owner D62, 11-29; docs/plan/quality-program-2026-12.md)
 open · L · owner: D62 Approved · gate: none
-1) Done 11-30 (0b10e37b): `node tools/page-audit.mjs --write` Mondays → ops/page-quality/<date>-audit.md. Unscored: price samples, 60-day merge flag, phone height; P3s: links_in counts nav, short price notes count as long paras. 2) Upgrade top-down (NYC hotels, Chicago hotels, SD stay, LV teens, NYC teens, rest of hotels/things-to-do, itineraries) to the London layout and current reviews; source words per fact; one record per hotel. 3) Experiments in ops/experiments.md (titles only at 100+ impressions/28d). See plan.
+1) Done 11-30 (0b10e37b): `node tools/page-audit.mjs --write` Mondays → ops/page-quality/<date>-audit.md. Unscored: price samples, 60-day merge flag, phone height; P3s: links_in counts nav, short price notes count as long paras. 2) Upgrade top-down (NYC hotels, Chicago hotels, SD stay, LV teens, NYC teens, rest of hotels/things-to-do, itineraries) to the London layout and current reviews; source words per fact; one record per hotel. 12-08: NYC hotels July facts not renewable from official pages (docs/research/nyc-hotels-stale-facts-reread-2026-12-08.md); next NYC re-price adds TRYP microwave + Marquis $150 parking and drops or re-sources the July sub-facts; audit skips closed <details> (0f0f36f4). 3) Experiments in ops/experiments.md (titles only at 100+ impressions/28d). See plan.
 
 ## G09w Deal-watch flags (recurring; keep this item open)
 open · S · owner: D15 Approved · gate: ops/deal-watch/flags.json has a pending flag (none → skip this item)
