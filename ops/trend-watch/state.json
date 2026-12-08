@@ -41,12 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l0ef90ccced85": "2026-12-08T00:00Z",
-    "tef35a33f0939": "2026-12-08T00:00Z",
-    "la175940d33d3": "2026-12-08T00:00Z",
-    "t596cc204ddbe": "2026-12-08T00:00Z",
-    "l40024cc67316": "2026-12-08T00:00Z",
-    "tf38cc0fa8167": "2026-12-08T00:00Z",
     "l8151578d1e7c": "2026-12-08T02:00Z",
     "t017954e94d93": "2026-12-08T02:00Z",
     "l4971de7e7bd6": "2026-12-08T02:00Z",
@@ -472,9 +466,15 @@
     "ldfa20bd0b4bb": "2026-12-12T23:00Z",
     "t02d7fa4bbfc9": "2026-12-12T23:00Z",
     "lce1818e0224d": "2026-12-12T23:00Z",
-    "t46e634bb4149": "2026-12-12T23:00Z"
+    "t46e634bb4149": "2026-12-12T23:00Z",
+    "l2fd12750ad89": "2026-12-13T00:00Z",
+    "ta23048e3e095": "2026-12-13T00:00Z",
+    "l68e68275499c": "2026-12-13T00:00Z",
+    "t625162939d06": "2026-12-13T00:00Z"
   },
   "recent": [
+    {"k":"68e68275499c","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/2026-holiday-season-events-san-antonio/","h":"Ready to get the 2026 holidays started? Here's a list of events in San Antonio.","p":"2026-12-07T23:07Z","fs":"2026-12-08T00:04Z","t":"2026-12-07T23:07Z","s":8,"g":{"fit":["city:San Antonio","topic:holidays,holiday,zoo"],"novelty":["first","2026","published<24h"],"actionable":["date:december 7","place:zoo lights"]},"e":["zoo lights"],"f":"t-50da1ed371","pr":"normal"},
+    {"k":"2fd12750ad89","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/help-available-for-families-in-need-as-baby-formula-costs-soar/","h":"Help available for families in need as baby formula costs soar","p":"2026-12-07T23:02Z","fs":"2026-12-08T00:04Z","t":"2026-12-07T23:02Z","s":6,"g":{"fit":["city:New York City","family:families"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"d9d2ed412974","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/sauced-night-market-chicago-2026/","h":"A 40-vendor holiday market is popping up at the Chicago Athletic Association this weekend—and entrance is free","p":"2026-12-07T22:56Z","fs":"2026-12-07T23:04Z","t":"2026-12-07T22:56Z","s":7,"g":{"fit":["city:Chicago","topic:holiday market,christmas"],"novelty":["published<24h"],"actionable":["date:this weekend","place:chicago sauced night market","price:free"]},"e":["chicago sauced night market","sauced night market"],"f":"t-cb631c640a","pr":"normal"},
     {"k":"7abeb2fd66b9","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/holiday-market-at-palmhouse-evanston-december-2026/","h":"This free holiday market takes over a 10,000 sq ft venue near Chicago for one day only this month","p":"2026-12-07T22:33Z","fs":"2026-12-07T23:04Z","t":"2026-12-07T22:33Z","s":7,"g":{"fit":["city:Chicago","topic:holiday market"],"novelty":["first","published<24h"],"actionable":["price:free"]},"f":"t-f847e8b080","pr":"normal"},
     {"k":"ce1818e0224d","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/news/health/childrens-national-plans-new-hospital-campus-at-former-walter-reed-site-in-dc-federal-bowser/65-fc3cdfee-4810-4395-9828-efb15288e4ce","h":"Children's National plans new hospital campus at former Walter Reed site in D.C.","p":"2026-12-07T22:12Z","fs":"2026-12-07T23:04Z","t":"2026-12-07T22:12Z","s":6,"g":{"fit":["city:Washington DC","family:children's"],"novelty":["new","published<24h"],"actionable":[]}},
@@ -501,8 +501,6 @@
     {"k":"d3d7448e33ba","c":"Washington DC","o":"washingtoncitypaper.com","n":"Washington City Paper","u":"https://washingtoncitypaper.com/article/792852/roadtrip-ideas-to-catch-epic-holiday-light-displays/","h":"Roadtrip Ideas to Catch Epic Holiday Light Displays","p":"2026-12-07T15:00Z","fs":"2026-12-07T15:04Z","t":"2026-12-07T15:00Z","s":5,"g":{"fit":["city:Washington DC (local outlet)","family:family","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"f4cbd1501f0f","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/holiday-events-central-florida-2026-lights-festivals-family-celebrations/KMUTS5TGERCNJCZZNOIW5EZESU/","h":"Holiday events in Central Florida 2026: Lights, festivals and family celebrations","p":"2026-12-07T14:47Z","fs":"2026-12-07T15:04Z","t":"2026-12-07T14:47Z","s":9,"g":{"fit":["city:Orlando","family:family","topic:holiday,lights"],"novelty":["2026","published<24h"],"actionable":["price:free"]},"f":"t-4304980a52","pr":"normal"},
     {"k":"2d8d9ccb850a","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/christmas-ham-dinner-four-set-cost-91-this-year/XBETS7NJSJDZTHFXRM7AV22UHQ/","h":"Christmas ham dinner for four set to cost $91 this year","p":"2026-12-07T14:45Z","fs":"2026-12-07T15:04Z","t":"2026-12-07T14:45Z","s":6,"g":{"fit":["city:Orlando (local outlet)","topic:christmas"],"novelty":["this year","new","published<24h"],"actionable":["price:$9"]}},
-    {"k":"51413696abb5","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/santa-holiday-market-midtown-ferry-winter-waterway/","h":"Free Santa visits, face painting, balloon artists and a choir: this Midtown ferry terminal holiday market has only thre…","p":"2026-12-07T14:40Z","fs":"2026-12-07T15:04Z","t":"2026-12-07T14:40Z","s":5,"g":{"fit":["city:New York City","topic:santa,holiday market,holiday"],"novelty":["published<24h"],"actionable":["price:free"]},"b":["instagram"],"f":"t-afdcd6955e","pr":"normal"},
-    {"k":"b476aae45ef8","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/orlando-doctor-warns-parents-inspect-toys-hidden-hazards/KPHSINPMHZFIJO5WZYMFTRQNCE/","h":"Orlando doctor warns parents to inspect toys for hidden hazards","p":"2026-12-07T14:24Z","fs":"2026-12-07T15:04Z","t":"2026-12-07T14:24Z","s":6,"g":{"fit":["city:Orlando","family:parents"],"novelty":["this year","published<24h"],"actionable":[]}},
-    {"k":"7b50f98c0c8b","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/chabad-oviedo-winter-springs-host-community-chanukah-celebration-tonight/5L2UAT56GJBWBFJIHR3JBXPBKQ/","h":"Chabad of Oviedo-Winter Springs to host community Chanukah celebration tonight","p":"2026-12-07T14:09Z","fs":"2026-12-07T15:04Z","t":"2026-12-07T14:09Z","s":6,"g":{"fit":["city:Orlando (local outlet)","topic:chanukah,menorah"],"novelty":["published<24h"],"actionable":["date:tonight","place:oviedo winter springs","price:free"]},"e":["oviedo winter springs"]}
+    {"k":"51413696abb5","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/santa-holiday-market-midtown-ferry-winter-waterway/","h":"Free Santa visits, face painting, balloon artists and a choir: this Midtown ferry terminal holiday market has only thre…","p":"2026-12-07T14:40Z","fs":"2026-12-07T15:04Z","t":"2026-12-07T14:40Z","s":5,"g":{"fit":["city:New York City","topic:santa,holiday market,holiday"],"novelty":["published<24h"],"actionable":["price:free"]},"b":["instagram"],"f":"t-afdcd6955e","pr":"normal"}
   ]
 }

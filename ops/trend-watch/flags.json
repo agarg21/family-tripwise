@@ -67,6 +67,46 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-50da1ed371",
+      "city": "San Antonio",
+      "title": "Ready to get the 2026 holidays started? Here's a list of events in San Antonio.",
+      "links": [
+        {
+          "outlet": "San Antonio Report",
+          "url": "https://sanantonioreport.org/2026-holiday-season-events-san-antonio/",
+          "published": "2026-12-07T23:07Z"
+        }
+      ],
+      "first_seen": "2026-12-08T00:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:holidays,holiday,zoo"
+        ],
+        "novelty": [
+          "first",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:december 7",
+          "place:zoo lights"
+        ]
+      },
+      "matched_terms": [
+        "holidays",
+        "holiday",
+        "zoo",
+        "lights",
+        "santa",
+        "first",
+        "2026"
+      ],
+      "score": 8,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
