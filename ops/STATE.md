@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-07 transactions=17
-run: {id: 2026-12-08T04:04Z, started_at: 2026-12-08T04:04Z}
+run: none
 last_public_release: 56827781 12-08 04:5xZ: G19 no-count tile on ~46 resort pages: 'No lift count today', action first, dated season-opening line (live)
 active: none
 
@@ -30,10 +30,10 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
 
 ## Last run
+- 12-08 04:04Z G16 trend flag t-780582c047 (FOX 5 SD bowl matchups): duplicate of t-019bbb21dd; parade card already live (230f018c, checked); closed, no release. NEXT: Dec 8 deploy dispatch after 05:00Z, then /this-week/ refresh and holds due.
 - 12-08 03:04Z G19 row-4 P2: no-count 'Is it open today?' tile now one label 'No lift count today', resort link first, honest reader line ('gave no count we could read', +'yesterday' client-side), dated 'Season opening was set for <date> per <source> (read <date>)' (season-opening wording only; later read wins; quotes hide 14 days after read). Live 56827781 (okemo, telluride checked). Integrity FAIL→PASS_WITH_P3, persona 3.83→4.0 (clarity 4/4/4), design FAIL→4.14. NEXT: new trend flag (8dccc014); Dec 8 deploy dispatch after 05:00Z.
 - 12-08 02:04Z G16 trend flags t-50da1ed371 (SA Report holiday list: fetch not granted, no retry; SA events covered by SA Christmas page re-reads) and t-96a1324059 (LI gift card giveaway: nothing to plan) closed; no release. NEXT: no trend/deal flags; Dec 8 deploy dispatch after 05:00Z, then /this-week/ refresh and holds due.
 - 12-08 01:04Z G16 trend flag t-f847e8b080 (Palmhouse Evanston holiday market): only a third-party listing readable (Dec 12, cocktails/vendors, no kids programming, organiser unnamed); not built, flag closed, no release. NEXT: trend flag t-50da1ed371 (SA Report holiday list); Dec 8 deploy dispatch after 05:00Z.
 - 12-08 00:03Z G16 trend flag t-cb631c640a (SAUCED Night Market, Chicago Athletic Association): organiser page read: Fri-Sat Dec 11-12, 5-10 p.m., free, all ages, 21+ to drink, no kids/holiday programming; not built (same bar as Wicker Park market), flag closed, no release. NEXT: trend flag t-f847e8b080 (Evanston Palmhouse market); Dec 8 deploy dispatch after 05:00Z.
 - 12-07 23:04Z G09w 5 flags (SeaWorld Orlando, LEGOLAND CA package, Six Flags GAd/FT/GAm offers): GAd Special Offers read Dec 7: Gold $95 lists Free General Parking, "Visits All 2027 Season" (vs Dec 4 "all 2026 & 2027"); card now "Parking included", leads with the 2027 season (conflict shown), listed to Dec 14; other 4 flags closed, no change. Deploy failed once (post 429>420 chars), fixed a9ace697, live (page checked). Integrity FAIL→PASS_WITH_P3, persona 4.3 (clarity 5/5/5), design 4.29. NEXT: 2 new trend flags.
 - 12-07 22:04Z G16 trend flag t-7f7e0edf96 (Mommy Poppins NYC unusual Christmas events list): fetch not granted (no retry); list roundup, its NYC events are covered by the NYC Christmas page re-reads; closed, no release. NEXT: no trend flags; G16 holds (Dec 8 deploy dispatch after 05:00Z).
-- 12-07 21:03Z G16 trend t-019bbb21dd (10News SD bowl matchups): games not carded; free Port of San Diego Holiday Bowl Parade (Mon Dec 28, 8 a.m., roads close 6:30) card + news line on SD Christmas page, read on holidaybowl.com + Visit SD Dec 7; live 230f018c (page checked). Integrity PASS_WITH_P3, persona 3.92 guide (clarity 4/4/4), design 4.0. P3s: free bullet in answer box long (3 free events). NEXT: trend flag t-7f7e0edf96 (NYC unusual events list).
