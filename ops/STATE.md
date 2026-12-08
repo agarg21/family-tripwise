@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly from 2026-10-27 10:00 until 2026-12-08 10:00 ET (owner 2026-10-29: hourly through the Black Friday deal window), then every 4 hours; ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-07 transactions=17
-run: none
+run: {id: 2026-12-08T04:04Z, started_at: 2026-12-08T04:04Z}
 last_public_release: 56827781 12-08 04:5xZ: G19 no-count tile on ~46 resort pages: 'No lift count today', action first, dated season-opening line (live)
 active: none
 
