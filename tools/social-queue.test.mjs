@@ -136,6 +136,7 @@ test("sentence split keeps time zones with their times and never loses text", ()
   assert.deepEqual(sentences("Arrive at 1 p.m. to see animals. Then lights at 4 p.m. Doors close at 9 p.m. PT."), ["Arrive at 1 p.m. to see animals.", "Then lights at 4 p.m.", "Doors close at 9 p.m. PT."]);
   assert.deepEqual(sentences("Open until 10 a.m. Saturday, November 7. Then it closes."), ["Open until 10 a.m. Saturday, November 7.", "Then it closes."], "a day name after a.m. continues the sentence");
   assert.deepEqual(sentences("Doors at 6 p.m. December 3 only. Bring a coat."), ["Doors at 6 p.m. December 3 only.", "Bring a coat."], "a month name after p.m. continues the sentence");
+  assert.deepEqual(sentences("Last entry 3:15 p.m. (6:15 p.m. Mondays), so book early. Arrive 10 minutes early."), ["Last entry 3:15 p.m. (6:15 p.m. Mondays), so book early.", "Arrive 10 minutes early."], "a plural day name after p.m. continues the sentence");
   assert.deepEqual(sentences("Shown in the Enid A. Haupt Conservatory. Open daily."), ["Shown in the Enid A. Haupt Conservatory.", "Open daily."], "a middle initial does not end a sentence");
   assert.deepEqual(sentences("Near St. Louis and Mt. Vernon. Bring a coat."), ["Near St. Louis and Mt. Vernon.", "Bring a coat."], "St./Mt. do not end a sentence");
   const lottery = buildQueue("2026-11-04", { records: [fixtureEvent], previous: () => null });

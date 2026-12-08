@@ -85,7 +85,7 @@ const imageLock = () => JSON.parse(readFileSync(join(root, "tools/images/commons
 // A day or month name after "a.m."/"p.m." continues the sentence ("until 10 a.m. Saturday, November 7").
 // A single-letter initial or a short title/place abbreviation never ends a sentence ("Enid A. Haupt", "St. Louis").
 const NAME_ABBREV = /(?:^|[\s(])(?:[A-Z]|St|Mt|Ft|Dr|Mr|Mrs|Ms)\.$/;
-const DAY_OR_MONTH = /^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|January|February|March|April|May|June|July|August|September|October|November|December)\b/;
+const DAY_OR_MONTH = /^(Mondays?|Tuesdays?|Wednesdays?|Thursdays?|Fridays?|Saturdays?|Sundays?|January|February|March|April|May|June|July|August|September|October|November|December)\b/;
 export function sentences(text) {
   const out = [];
   let current = "";
