@@ -16,3 +16,10 @@
 | Lead | Source (read 2026-12-07 ET) | Observed | Decision |
 |---|---|---|---|
 | The Holiday Market at Palmhouse, Evanston (flag t-f847e8b080, Secret Chicago) | thecraftmap.com listing (third party, unclaimed); Secret Chicago article fetch not granted (no retry); no organiser page found in search (only an Eventbrite link) | Sat Dec 12, 2026; Palmhouse, 619 Howard St, Evanston; "shop local, sip seasonal cocktails, enjoy festive bites"; no hours, price, kids, Santa or stroller notes; organiser not named | Not built: one-day suburban vendor and cocktail market with no named kids or holiday programming and no organiser source (same bar as SAUCED and Wicker Park). Flag closed. |
+
+## 2026-12-08 02:04Z run (ET Dec 7)
+
+| Lead | Source (read 2026-12-07 ET) | Observed | Decision |
+|---|---|---|---|
+| San Antonio Report 2026 holiday events list (flag t-50da1ed371) | sanantonioreport.org article fetch not granted (no retry) | Nothing read; flag terms name zoo lights and Santa, which the SA Christmas page already carries from official reads (Zoo Lights priced 2120d18e; River Walk, Alamo re-read Dec 1-5) | Not built: a roundup lead with no new readable event; its SA events are covered by the SA Christmas page re-reads (ops/HOLDS.md). Flag closed. |
+| Long Island holiday gift card giveaway goes viral (flag t-96a1324059, CBS New York video) | Not fetched (headline only) | A local giveaway news clip; no event, place or date a family can plan | Not built: nothing a family can plan or book (same call as t-b269884668). Flag closed. |
