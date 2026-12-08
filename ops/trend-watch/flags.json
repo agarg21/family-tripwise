@@ -1,6 +1,82 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-819d908526",
+      "city": "New York City",
+      "title": "Step Inside The Elf Experience at Rockefeller Center: Is It Worth It for Families?",
+      "links": [
+        {
+          "outlet": "Mommy Poppins",
+          "url": "https://mommypoppins.com/new-york-city-kids/christmashanukkah/elf-experience-review-worth-it-kids-families",
+          "published": "2026-12-08T00:00Z"
+        }
+      ],
+      "first_seen": "2026-12-08T16:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:families",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:rockefeller center",
+          "price:ticket"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "holiday",
+        "new"
+      ],
+      "score": 10,
+      "priority": "normal"
+    },
+    {
+      "id": "t-1e90e6071f",
+      "city": "San Antonio",
+      "title": "San Antonio's free New Year's Eve celebration returns with fireworks, live music and carnival rides",
+      "links": [
+        {
+          "outlet": "San Antonio Current",
+          "url": "https://www.sacurrent.com/arts/things-to-do/san-antonios-free-new-years-eve-celebration-returns-with-fireworks-live-music-and-carnival-rides/",
+          "published": "2026-12-08T15:53Z"
+        }
+      ],
+      "first_seen": "2026-12-08T16:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:new year's eve,fireworks"
+        ],
+        "novelty": [
+          "new",
+          "returns",
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "fireworks",
+        "new",
+        "returns",
+        "first"
+      ],
+      "score": 8,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
