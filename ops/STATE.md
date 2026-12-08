@@ -2,14 +2,14 @@
 
 authority: owner-directed cloud scheduled task; every 4 hours from 2026-12-08 (hourly 2026-10-27 to 2026-12-08 10:00 ET for the Black Friday window); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-08 transactions=9
-run: {id: 2026-12-08T18:04Z, started_at: 2026-12-08T18:04Z}
-last_public_release: da58bec6 12-08 17:4xZ: G16 SA free CelebrateSA NYE party (live)
+today: 2026-12-08 transactions=10
+run: none
+last_public_release: f2919efd 12-08 18:3xZ: G16 trend NYC Elf Experience card (live)
 active: none
 
 ## Holds (what, unblock)
 - D67 study past results (7afb9483): if the study receipts are re-priced before Dec 18 (Christmas) / Dec 25 (New Year), run `node tools/holiday-hotel-study-snapshot.mjs` in the same commit (test fails otherwise). P3s: answer box could add seen dates; past label ~33 words; box Christmas bullet repeats headline; range cells wrap at 390.
-- Dated holds and re-reads: ops/HOLDS.md. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
+- Dated holds and re-reads: ops/HOLDS.md. Elf Experience NYC: ticket $ not on official site (Dec 7 copy); re-read elftheexperience.com from Dec 15. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
 - Each run, at claim (step 3): if https://familytripwise.com/release.json sha is newer than last_public_release (owner-session releases skip STATE), record it in the claim commit.
 - Each run, before any ops commit: `node --test tools/ops-state.test.mjs` (QUEUE ≤12 KB; trim finished history, don't append).
 - Muse 2026-12-07 answered (reviews/responses/2026-12-07-response.md; asks A1/O55/O56 open). HOLDS trim (a) done 12-07 (15,720). Dec 8 deploy dispatched 05:04Z, lapses verified live. Until O55: no new OWNER lines; owner asks go in that day's response "Asks".
@@ -30,8 +30,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
 
 ## Last run
+- 12-08 18:04Z G16 trend t-819d908526 NYC Elf Experience (live f2919efd): official site (Dec 7 copy): HERO, Rockefeller Center, to Jan 18, daily 10-10, short days Dec 24/25/31/Jan 1 11-5, ~40 min, under-3s free, no strollers, no ticket prices (Check live). Card + news line + Christmas Eve/Day entry. Integrity FAIL (room list untraced, source label) -> PASS_WITH_P3, persona 3.83, design 3.86 (D34). Dispatched resort-status.yml 18:30Z (no Dec 8 read). NEXT: Orlando Shaun Cassidy flag; Elf $ re-read from Dec 15; G16 row 11 from Dec 9.
 - 12-08 17:05Z G16 trend t-1e90e6071f SA NYE (live da58bec6): saparks.org CelebrateSA page (mod. Dec 4, read Dec 8): free, Thu Dec 31 6 p.m.-midnight at Hemisfair, Kids Countdown 6-8, rides/games extra (no $), midnight fireworks. SA news line + Hemisfair card (own dated bullet, 8 p.m. 'Celebrate in Civic' conflict shown). Integrity FAIL (live music unverified) -> PASS_WITH_P3, persona 3.92 -> 4.08, design 3.86 (D34). NEXT: trend flags Elf Experience NYC, Orlando Shaun Cassidy; G16 row 11 from Dec 9.
 - 12-08 16:03Z G13 rank 3 LV family hotels (live f52c3cc6): Dec 8 reads: Cancun Resort Expedia resort fee $39.55/room/night (unchanged), Hilton cribs/connecting not available + free self-parking (crib conflict dated), Resorts World Hilton two-queen rooms sleep 4; facts line drops Hilton room page from July list. MGM pages unreadable (proxy), July labels kept. Integrity PASS_WITH_P3, persona 3.92 (guide bar), design 4.0 (3.86). NEXT: 2 normal trend flags (Elf Experience NYC, SA NYE); G16 row 11 from Dec 9.
 - 12-08 15:04Z G13 rank 2 Chicago family hotels (live 326bc3ab): Dec 8 official reads replace July lines: Embassy rooms (two-room suites, king or two doubles, fridge/microwave), Homewood (private bedrooms, no bed types), Sable (no pool listed), Langham (Kids Suite unchanged; child fees 6+ in Club rooms/suites). Hilton Chicago rooms + Swissotel accor fetches not granted; Residence Inn/Swissotel stored copies renew nothing. Integrity PASS_WITH_P3, persona 4.08, design 4.0. NEXT: G16 row 11 LEGOLAND CA from Dec 9; G05 Dec 10 queue tomorrow.
 - 12-08 14:04Z G16 hold Orlando Luminary (live 6c521ca1): city reads Dec 8: Polar Express family movie night Wed Dec 16 at Luminary Green Park (market 5:30, film 7, no price) + free Lake Eola films Elf Dec 12 and A Christmas Story Dec 19, 7 p.m., as news lines and card line (self-drop). Integrity PASS_WITH_P3, persona 4.17, design 4.14. NEXT: G16 row 11 LEGOLAND CA package from Dec 9; G05 Dec 10 queue tomorrow.
-- 12-08 13:04Z G13 NYC family hotels (live 94a5594a): TRYP card now dates the Dec 8 overview (microwave + fridge in every room; old 'no cooking equipment' line corrected), Marquis parking $150/day (tax not stated). Hotel-wide 'max 8 guests' left out (no room type). Integrity FAIL->PASS, persona 4.08, design 4.14. NEXT: G16 row 11 LEGOLAND CA package re-read from Dec 9; G05 Dec 10 queue tomorrow.
