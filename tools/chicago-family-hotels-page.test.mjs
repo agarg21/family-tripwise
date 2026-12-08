@@ -105,7 +105,11 @@ test("publishes one canonical ten-hotel Chicago comparison", () => {
   assert.match(html, /7am-10pm on the pool page versus 5am-10pm on amenities/);
   assert.doesNotMatch(html, /locker rooms are unavailable|Occasional daytime construction may continue/);
   assert.doesNotMatch(html, /August 10-12 closure|scheduled to reopen after August 12|checked August 13/);
-  assert.match(html, /Kids Suite page, read November 14, 2026, lists an 8th-floor play room for hotel guests/);
+  assert.match(html, /Kids Suite page, re-read December 8, 2026, lists an 8th-floor play room for hotel guests/);
+  assert.match(html, /rooms page, read December 8, 2026, lists two-room suites with a separate living room, a king or two double beds/);
+  assert.match(html, /amenities list, read December 8, 2026, names no pool/);
+  assert.match(html, /added fees for children 6 and older in Club rooms and suites/);
+  assert.doesNotMatch(html, /In July the hotel had no pool|exact bedding last read July 23/);
   assert.match(html, /still says the Kids Suite is suspended, so ask/);
   assert.match(html, /The Google price is not a specialty-layout quote/);
   assert.match(html, /The Google price is not a Kids Suite quote/);
