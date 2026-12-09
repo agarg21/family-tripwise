@@ -1660,6 +1660,72 @@
           ]
         },
         {
+          "id": "orlando-renaissance-festival",
+          "name": "Orlando Renaissance Festival",
+          "place": "Southport Community Park, southeast Orlando",
+          "dates": [
+            {
+              "text": "Sat and Sun Dec 12, 13, 19 and 20, 2026, 10 a.m. to 5:30 p.m.",
+              "until": "2026-12-12"
+            },
+            {
+              "text": "Sat and Sun Dec 13, 19 and 20, 2026, 10 a.m. to 5:30 p.m.",
+              "from": "2026-12-13",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Sat and Sun Dec 19 and 20, 2026, 10 a.m. to 5:30 p.m.",
+              "from": "2026-12-14",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "Sun Dec 20, 2026, 10 a.m. to 5:30 p.m.",
+              "from": "2026-12-20",
+              "until": "2026-12-20"
+            }
+          ],
+          "start_on": "2026-12-12",
+          "end_on": "2026-12-20",
+          "table_when": "Weekends, Dec 12 to 20, 10 a.m. to 5:30 p.m.",
+          "answer_when": "Dec 12 to 20 (weekends)",
+          "cost_low": 106,
+          "cost_high": 106,
+          "cost_basis": "$30 adults, $23 kids, before processing fees; 2 and under free",
+          "cost_read": "price checked Dec 9",
+          "cost_note": "Buy online or at the ticket booth outside the entrance, the festival says.",
+          "kids": [
+            "Stage shows, artisan market and festival food",
+            "No holiday theme posted: a medieval fair on December weekends",
+            {
+              "text": "Older kids only: Randal's Grand Adventure, a 90-minute tabletop quest for ages 10+, $60 extra",
+              "stale": "Older kids only: Randal's Grand Adventure, a 90-minute tabletop quest for ages 10+, extra ticket",
+              "observed_on": "2026-12-09"
+            }
+          ],
+          "extra_label": "Before you go",
+          "extra": "3505 E. Landstreet, Orlando 32827. Parking is free. No pets. Rain or shine, no weather refunds.",
+          "watch": "The festival posts no stroller rules, no age range for the kids' ticket and no fee amount.",
+          "observed_on": "2026-12-09",
+          "sources": [
+            {
+              "label": "Orlando Renaissance Festival home page (read Dec 9)",
+              "url": "https://www.orlandorenaissancefestival.com/"
+            },
+            {
+              "label": "Orlando Renaissance Festival FAQ: prices, parking, pets (read Dec 9)",
+              "url": "https://www.orlandorenaissancefestival.com/faq.html"
+            },
+            {
+              "label": "Randal's Grand Adventure (read Dec 9)",
+              "url": "https://www.orlandorenaissancefestival.com/randals-grand-adventure.html"
+            },
+            {
+              "label": "Mommy Poppins Orlando weekend list, Dec 9 (third party; headline lead only, not read)",
+              "url": "https://mommypoppins.com/things-to-do-in-orlando-this-weekend-kids-families"
+            }
+          ]
+        },
+        {
           "id": "gatorland-ho-down",
           "name": "Holiday Ho, Ho, Ho-Down",
           "place": "Gatorland, south Orlando",
@@ -2660,6 +2726,13 @@
         }
       ],
       "news": [
+        {
+          "from": "2026-12-09",
+          "until": "2026-12-20",
+          "name": "Orlando Renaissance Festival",
+          "text": "medieval fair at Southport Community Park, weekends to Dec 20, 10 a.m. to 5:30 p.m.: about $106 for 4 before fees, free parking.",
+          "href": "#orlando-renaissance-festival"
+        },
         {
           "from": "2026-12-08",
           "until": "2026-12-12",

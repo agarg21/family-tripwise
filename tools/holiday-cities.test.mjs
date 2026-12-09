@@ -74,9 +74,11 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   assert.equal(o["festival-of-trees"].cost_low, 2 * 23 + 2 * 15);
   const html = holidayCityPage("orlando", data, "2026-11-04");
   assert.match(html, /≈ \$76 to \$896/);
-  // Festival of Trees (Nov 14-22) leaves after its end; the range falls back to Southern Hill Farms ($27.94 x 4, read Dec 3).
+  // Festival of Trees (Nov 14-22) leaves after its end; the range falls back to the Orlando Renaissance Festival
+  // ($30 adults + $23 kids before fees, FAQ read Dec 9; Dec 12-20), below Southern Hill Farms ($27.94 x 4, read Dec 3).
   assert.equal(o["southern-hill-christmas-festival"].cost_low, Math.round(4 * 27.94));
-  assert.match(holidayCityPage("orlando", data, "2026-11-23"), /≈ \$112 to \$896/);
+  assert.equal(o["orlando-renaissance-festival"].cost_low, 2 * 30 + 2 * 23);
+  assert.match(holidayCityPage("orlando", data, "2026-11-23"), /≈ \$106 to \$896/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-11-23"), /festival-of-trees/);
   assert.match(html, /where-to-stay\/orlando-family-hotels\.html/);
   // Magic Show price re-read Dec 6 stays fresh to its last show (Jan 2).
