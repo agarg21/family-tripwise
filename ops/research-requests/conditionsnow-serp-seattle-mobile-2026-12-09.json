@@ -1,0 +1,22 @@
+{
+ "action": "Q20",
+ "purpose": "Conditions Now SERP check: same searches from Seattle on mobile, to test whether the 2026-12-09 US-desktop capture can be trusted (owner saw different results); D18",
+ "keywords": [
+  "snoqualmie pass",
+  "snoqualmie pass weather",
+  "snoqualmie pass webcam",
+  "stevens pass webcam",
+  "north dakota road conditions",
+  "caltrans cameras"
+ ],
+ "serp_keywords": [
+  "snoqualmie pass",
+  "snoqualmie pass weather",
+  "snoqualmie pass webcam",
+  "stevens pass webcam",
+  "north dakota road conditions",
+  "caltrans cameras"
+ ],
+ "serp_location_name": "Seattle,Washington,United States",
+ "serp_device": "mobile"
+}

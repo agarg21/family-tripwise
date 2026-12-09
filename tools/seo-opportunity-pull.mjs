@@ -43,7 +43,12 @@ function preflight(input) {
     serp_keywords: taskStrings(ownData(input, "serp_keywords"), 12, false),
     // Optional competitor domains (Conditions Now Q20, owner 2026-12-09): Labs domain overview + top ranked keywords each.
     domains: Object.hasOwn(input, "domains") ? taskStrings(ownData(input, "domains"), 5, false) : Object.freeze([]),
+    // Optional SERP settings (Conditions Now, owner 2026-12-09): a city location and mobile device, defaults US/desktop.
+    serp_location_name: Object.hasOwn(input, "serp_location_name") ? ownData(input, "serp_location_name") : null,
+    serp_device: Object.hasOwn(input, "serp_device") ? ownData(input, "serp_device") : "desktop",
   });
+  if (batch.serp_location_name !== null && !/^[A-Za-z .'-]+,[A-Za-z .'-]+,United States$/.test(batch.serp_location_name)) throw new Error("Invalid SERP location");
+  if (!["desktop", "mobile"].includes(batch.serp_device)) throw new Error("Invalid SERP device");
   if (batch.domains.some((d) => !/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(d))) throw new Error("Invalid research domain");
   if (!Number.isFinite(batch.prior_spend_usd) || batch.prior_spend_usd < 0 || ![5, APPROVED_CUMULATIVE_CEILING_USD].includes(batch.cumulative_ceiling_usd)) throw new Error("Invalid authorized research budget");
   if (batch.serp_keywords.some((k) => !batch.keywords.includes(k))) throw new Error("Invalid SERP subset");
@@ -116,7 +121,9 @@ export async function runBatch(batch, output, { auth, fetcher = fetch } = {}) {
   }
   const base = { location_code: 2840, language_code: "en" };
   report.keywords = keywordRows(await call("dataforseo_labs/google/keyword_overview/live", { ...base, keywords: batch.keywords, include_clickstream_data: false }, "keyword-overview"), batch.keywords); await save();
-  for (const keyword of batch.serp_keywords) { report.serps.push(serpRows(await call("serp/google/organic/live/advanced", { ...base, keyword, depth: 10, device: "desktop", os: "windows" }, keyword), keyword)); await save(); }
+  for (const keyword of batch.serp_keywords) { const where = batch.serp_location_name ? { location_name: batch.serp_location_name, language_code: "en" } : base;
+    report.serp_settings = { location: batch.serp_location_name ?? "United States", device: batch.serp_device };
+    report.serps.push(serpRows(await call("serp/google/organic/live/advanced", { ...where, keyword, depth: 10, device: batch.serp_device, os: batch.serp_device === "mobile" ? "ios" : "windows" }, keyword), keyword)); await save(); }
   report.domains = [];
   for (const domain of batch.domains) {
     const ov = (await call("dataforseo_labs/google/domain_rank_overview/live", { ...base, target: domain }, `overview ${domain}`)).tasks?.[0]?.result?.[0]?.items?.[0]?.metrics || {};
@@ -154,9 +161,11 @@ export async function cumulativeSpend(dir) {
 // keywords; budget fields come from code and the receipt ledger, never from the request.
 export async function requestBatch(request, researchDir) {
   if (!request || typeof request !== "object" || Array.isArray(request)) throw new Error("Invalid research request");
-  for (const key of Object.keys(request)) if (!["action", "keywords", "serp_keywords", "domains", "purpose"].includes(key)) throw new Error(`Unexpected request field ${key}`);
+  for (const key of Object.keys(request)) if (!["action", "keywords", "serp_keywords", "domains", "purpose", "serp_location_name", "serp_device"].includes(key)) throw new Error(`Unexpected request field ${key}`);
   if (request.purpose !== undefined && (typeof request.purpose !== "string" || request.purpose.length > 300)) throw new Error("Request purpose must be a short string");
   return { action: request.action, keywords: request.keywords, serp_keywords: request.serp_keywords ?? [], domains: request.domains ?? [],
+    ...(Object.hasOwn(request, "serp_location_name") ? { serp_location_name: request.serp_location_name } : {}),
+    ...(Object.hasOwn(request, "serp_device") ? { serp_device: request.serp_device } : {}),
     prior_spend_usd: Math.max(await cumulativeSpend(researchDir), RECORDED_SPEND_FLOOR_USD), cumulative_ceiling_usd: APPROVED_CUMULATIVE_CEILING_USD, batch_ceiling_usd: 0.5 };
 }
 function envAuth() {
