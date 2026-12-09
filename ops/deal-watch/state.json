@@ -6,9 +6,10 @@
       "source_sig": "d3df1a793506eadd",
       "status": "ok",
       "headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
-      "signal_hash": "b6e7b0d5a5dc0e2bbf55ec99ac7d0e09",
-      "set_hash": "01897b3ec08eb328728156e294e5ecf4",
+      "signal_hash": "0d8ce47a6b4ba8b6b95f31b83adf22d8",
+      "set_hash": "3bcdf9b818b036cf76228a2cf2d5c8bb",
       "signal": [
+        "Enjoy special perks and savings made just for Crown & Anchor Society members. Offers ends Jan 4, 2027.",
         "Redeem cruise credit",
         "Promo Dashboard Campaigns",
         "PROMOTIONS",
@@ -20,22 +21,18 @@
         "BOGO60, Free 3rd & 4th, and $800 Savings",
         "are combinable with each other as well as promotional OBCs, Next Cruise offers, instant savings, restricted discounts (for example, Seniors, Residents, Militar…",
         "BOGO60, and Free 3rd & 4th,",
-        "BOGO60, Free 3rd & 4th, and",
-        "are not combinable with any other offer or promotion, including, but not limited to, Standard Group, Interline, Travel Agent, Travel Agent Friends and Family, …",
-        "Alaska & Europe Air Promotion",
-        "(“Offer Period”)",
-        "(“Offer Cruise”)"
+        "BOGO60, Free 3rd & 4th, and"
       ],
-      "line_hashes": "93cf0bbb 2c8978ef 1a4e31ee 80488761 b8e6d519 3ca2678a 13b0391a 831c72e8 ac6086ef d8da8387 4d357ce6 fcbc4b40 53261a84 3232e6c7 3394a2d9 74ac894b 9fb3fdf5 50018a15 a29697e4 d9833c08 bd6f2774 c258f2e8 1a30c8f7 88c1465e b3216e06 c8acd7ce e5aa3f9a e184415f 66eba39e ad03c09d 945902bc b558db64 29fc4b43 88a7ee38 5a5c4160 20111022 812f0bd2 d5b151d1",
+      "line_hashes": "3e6590f8 93cf0bbb 2c8978ef 1a4e31ee 80488761 b8e6d519 3ca2678a 13b0391a 831c72e8 ac6086ef d8da8387 4d357ce6 fcbc4b40 53261a84 3232e6c7 3394a2d9 74ac894b 9fb3fdf5 50018a15 a29697e4 d9833c08 bd6f2774 c258f2e8 1a30c8f7 88c1465e b3216e06 c8acd7ce e5aa3f9a 07674471 e184415f 66eba39e ad03c09d 945902bc b558db64 29fc4b43 88a7ee38 5a5c4160 20111022 812f0bd2 d5b151d1",
       "first_seen_at": "2026-10-29T18:59:45.734Z",
-      "changed_at": "2026-12-08T08:18:11.657Z"
+      "changed_at": "2026-12-09T21:20:41.220Z"
     },
     "great-wolf-deals": {
       "url": "https://www.greatwolf.com/deals",
       "source_sig": "760b3cb707bfd131",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack",
-      "signal_hash": "6d52be3704e891d70e91fd24269afdfe",
+      "signal_hash": "80415351d245f58c206b2607564a4a24",
       "set_hash": "44b4ef832c18c20570fcba79065c6809",
       "signal": [
         "Jingle All the Waves Sale",
@@ -48,12 +45,12 @@
         "Save on a 3+ night stay when booking within 60 days of arrival.",
         "Early Saver Deal",
         "Howling Heroes Offer",
-        "Special offer for guests 65 years and older!",
         "Special offer for members of any auto or vehicle club!",
+        "Special offer for guests 65 years and older!",
         "Flexible installments as low as 0% APR",
         "Always Free. Always Fun."
       ],
-      "line_hashes": "e375cabe 3c7d8c60 e65c0479 6196e3c2 42420030 d2e4bd0b a912d000 533e7ff8 169b8fe4 fdf55a91 75ffb9bb 1c9ab0c6 4050982d bc5b2d76",
+      "line_hashes": "e375cabe 3c7d8c60 e65c0479 6196e3c2 42420030 d2e4bd0b a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 4050982d bc5b2d76",
       "first_seen_at": "2026-10-29T18:59:48.008Z",
       "changed_at": "2026-12-07T08:38:39.752Z"
     },
@@ -407,13 +404,13 @@
       "source_sig": "b0625acd65a49ac9",
       "status": "ok",
       "headline": "Holiday Savings | Atlantis Bahamas",
-      "signal_hash": "3a552173950ac079a85d7c360e3b51da",
-      "set_hash": "22f7c516a3e32ad52402a1bda57db16b",
+      "signal_hash": "647c1ff0aff8220a8afb67322abfb70b",
+      "set_hash": "572dfc555507441c3fedfd79728db5ba",
       "signal": [
         "Unwrap Holiday Savings:",
         "Save up to 30% + Enjoy up to $500 in Resort Credits.",
         "Book Now",
-        "Holiday Savings",
+        "Exclusive Holiday Savings",
         "Save up to 30% + Enjoy up to $500 in Resort Credits",
         "OFFER HIGHLIGHTS",
         "Save up to 30%",
@@ -422,6 +419,7 @@
         "Kids ages 5 and under eat free.",
         "Book now through December 17, 2026, for stays now through November 15, 2027.",
         "Save Up to 30% at The Cove + $300 in Resort Credit",
+        "Holiday Savings",
         "savings of up to 30% and a $300 resort credit",
         "Receive $50 more for each additional night, up to $600 total.",
         "Kids 5 & Under Eat Free",
@@ -430,9 +428,9 @@
         "Offer is valid at The Coral, The Royal, The Reef, and Harborside.",
         "No crossover dates: All stay dates must fall entirely within a single promotion’s eligible dates to qualify."
       ],
-      "line_hashes": "2af81e38 c95daace 1016c81a 1f5e28bc 35fde5e9 be34208a 52c33681 98c78177 eb2c20cf aac45192 ae932ea6 29b7d82e d78bb6b3 879bf1a3 81f1b1c0 420d105e e1e2e9f9 a9cb5781 8a85f0cf 12481936 d5c33f4f 04beb6ec 6537a457 ad354133 42904419 dab1cc32 322183ee c9df4116 b6d0ad84 d76c57e9 be85a392 f0e82cd9 1b07a513 d1f15954 032605a2 a8ca5468 a8eb3e22 86821c17 9aa77306 4d5eb302 08ea2b6d 31baef5c",
+      "line_hashes": "2af81e38 c95daace 1016c81a c954e6d6 35fde5e9 be34208a 52c33681 98c78177 eb2c20cf aac45192 ae932ea6 29b7d82e 1f5e28bc d78bb6b3 879bf1a3 81f1b1c0 420d105e e1e2e9f9 a9cb5781 8a85f0cf 12481936 d5c33f4f 04beb6ec 6537a457 ad354133 42904419 dab1cc32 322183ee c9df4116 b6d0ad84 d76c57e9 be85a392 f0e82cd9 1b07a513 d1f15954 032605a2 a8ca5468 a8eb3e22 86821c17 9aa77306 4d5eb302 08ea2b6d 31baef5c",
       "first_seen_at": "2026-11-24T12:38:52.599Z",
-      "changed_at": "2026-12-09T05:55:06.574Z"
+      "changed_at": "2026-12-09T21:20:58.174Z"
     },
     "walt-disney-world-special-offers": {
       "url": "https://disneyworld.disney.go.com/special-offers/",
@@ -495,8 +493,8 @@
       "source_sig": "58646f3b678dfa87",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack in Sandusky, OH",
-      "signal_hash": "48f216bbc93ab52e9bae06a193d79061",
-      "set_hash": "01a8f605bf8f73d322a63bf65b184a31",
+      "signal_hash": "82361e3e2d5ac5272818e44b49849862",
+      "set_hash": "f03c14cdb048b656daad7ed5b7e819fc",
       "signal": [
         "Book Now",
         "Promo Code",
@@ -515,25 +513,25 @@
         "Early Saver Deal",
         "Howling Heroes Offer",
         "Special offer for members of any auto or vehicle club!",
+        "Special offer for guests 65 years and older!",
         "Flexible installments as low as 0% APR",
         "Book a full day pass and receive free access to select attractions.",
         "Free Attractions",
         "Heroes Day Pass Savings",
         "Always Free. Always Fun.",
-        "How can I get the best resort deal on my Great Wolf vacation?",
-        "Mid-week stay dates often have the best rates, and we recommend booking your stay as far out as possible as rates tend to increase when you book closer to the …"
+        "How can I get the best resort deal on my Great Wolf vacation?"
       ],
-      "line_hashes": "1016c81a 1a77f051 e4423512 b3bd7e13 0d55d4f0 e375cabe 7599fa1a e65c0479 6196e3c2 c8359403 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
+      "line_hashes": "1016c81a 1a77f051 e4423512 b3bd7e13 0d55d4f0 e375cabe 7599fa1a e65c0479 6196e3c2 c8359403 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
       "first_seen_at": "2026-11-02T21:47:09.968Z",
-      "changed_at": "2026-12-09T05:55:13.719Z"
+      "changed_at": "2026-12-09T21:21:05.414Z"
     },
     "great-wolf-early-black-friday-sale": {
       "url": "https://www.greatwolf.com/poconos/deals/early-black-friday-sale",
       "source_sig": "b171d69fe0ef419b",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack in Poconos, PA",
-      "signal_hash": "ba3874458c8a1e455909b497cc8201d6",
-      "set_hash": "f15d422ffbc0172bfaf110a5ce67549b",
+      "signal_hash": "a6d279a0e82fb5b438234c63586c09d4",
+      "set_hash": "7658214c44f94371297c843df6dd840b",
       "signal": [
         "Book Now",
         "Promo Code",
@@ -552,17 +550,17 @@
         "Early Saver Deal",
         "Howling Heroes Offer",
         "Special offer for members of any auto or vehicle club!",
+        "Special offer for guests 65 years and older!",
         "Flexible installments as low as 0% APR",
         "Book a full day pass and receive free access to select attractions.",
         "Free Attractions",
         "Heroes Day Pass Savings",
         "Always Free. Always Fun.",
-        "How can I get the best resort deal on my Great Wolf vacation?",
-        "Mid-week stay dates often have the best rates, and we recommend booking your stay as far out as possible as rates tend to increase when you book closer to the …"
+        "How can I get the best resort deal on my Great Wolf vacation?"
       ],
-      "line_hashes": "1016c81a 1a77f051 e4423512 b3bd7e13 0d55d4f0 e375cabe 7599fa1a e65c0479 6196e3c2 51c24da7 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
+      "line_hashes": "1016c81a 1a77f051 e4423512 b3bd7e13 0d55d4f0 e375cabe 7599fa1a e65c0479 6196e3c2 51c24da7 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
       "first_seen_at": "2026-11-10T01:38:45.972Z",
-      "changed_at": "2026-12-09T05:55:15.949Z"
+      "changed_at": "2026-12-09T21:21:07.846Z"
     },
     "beaches-turks-caicos-specials": {
       "url": "https://www.beaches.com/resorts/turks-caicos/specials/",

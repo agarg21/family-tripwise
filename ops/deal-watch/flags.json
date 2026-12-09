@@ -1,4 +1,70 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": []
+  "flags": [
+    {
+      "source_id": "royal-caribbean-promotion-terms",
+      "operator": "Royal Caribbean",
+      "url": "https://www.royalcaribbean.com/terms-and-conditions/promotions?country=USA",
+      "check_id": "royal-caribbean-kids-sail-free",
+      "kind": "changed",
+      "detected_at": "2026-12-09T21:20:41.220Z",
+      "previous_headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
+      "headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
+      "added": [
+        "Enjoy special perks and savings made just for Crown & Anchor Society members. Offers ends Jan 4, 2027.",
+        "Escape Soon & Save More Loyalty Offer"
+      ],
+      "removed": [],
+      "added_count": 2,
+      "removed_count": 0
+    },
+    {
+      "source_id": "atlantis-cyber-sale",
+      "operator": "Atlantis Paradise Island",
+      "url": "https://www.atlantisbahamas.com/offers/cyber-sale",
+      "check_id": "atlantis-bahamas-cyber-sale-2026",
+      "kind": "changed",
+      "detected_at": "2026-12-09T21:20:58.174Z",
+      "previous_headline": "Holiday Savings | Atlantis Bahamas",
+      "headline": "Holiday Savings | Atlantis Bahamas",
+      "added": [
+        "Exclusive Holiday Savings"
+      ],
+      "removed": [],
+      "added_count": 1,
+      "removed_count": 0
+    },
+    {
+      "source_id": "great-wolf-november-web-sale",
+      "operator": "Great Wolf Lodge",
+      "url": "https://greatwolf.com/sandusky/deals/november-web-sale",
+      "check_id": "great-wolf-lodge-november-web-sale",
+      "kind": "changed",
+      "detected_at": "2026-12-09T21:21:05.414Z",
+      "previous_headline": "Find The Best Deals For Your Pack in Sandusky, OH",
+      "headline": "Find The Best Deals For Your Pack in Sandusky, OH",
+      "added": [
+        "Special offer for guests 65 years and older!"
+      ],
+      "removed": [],
+      "added_count": 1,
+      "removed_count": 0
+    },
+    {
+      "source_id": "great-wolf-early-black-friday-sale",
+      "operator": "Great Wolf Lodge",
+      "url": "https://www.greatwolf.com/poconos/deals/early-black-friday-sale",
+      "check_id": "great-wolf-lodge-early-black-friday-sale",
+      "kind": "changed",
+      "detected_at": "2026-12-09T21:21:07.846Z",
+      "previous_headline": "Find The Best Deals For Your Pack in Poconos, PA",
+      "headline": "Find The Best Deals For Your Pack in Poconos, PA",
+      "added": [
+        "Special offer for guests 65 years and older!"
+      ],
+      "removed": [],
+      "added_count": 1,
+      "removed_count": 0
+    }
+  ]
 }
