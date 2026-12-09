@@ -31,7 +31,7 @@ test("all 37 cards retain exact source-model values and only page-level provenan
 });
 
 test("deterministic 333-field queue prioritizes exact budgets without inventing prices or dates", async () => {
-  const data = records(), before = JSON.stringify(data), report = activityCardQualityReport(data, { today: "2026-12-20" });
+  const data = records(), before = JSON.stringify(data), report = activityCardQualityReport(data, { today: "2027-03-10" });
   assert.deepEqual(report.summary, { retained_pages: 3, attractions: 37, fields: 333, atomic_source_gaps: 333, unpriced_exact_visit_budgets: 37 });
   assert.equal(report.automatic_fact_renewal, false); assert.equal(report.automatic_publication, false);
   assert.equal(report.other_activity_models.length, 3);
@@ -39,7 +39,7 @@ test("deterministic 333-field queue prioritizes exact budgets without inventing 
   assert.ok(report.tasks.every(task => task.verified_on === null && task.page_note_age.state === "review-due"));
   assert.ok(report.tasks.some(task => task.retained_value === "Free"));
   assert.equal(JSON.stringify(data), before);
-  assert.deepEqual(report, activityCardQualityReport(records(), { today: "2026-12-20" }));
+  assert.deepEqual(report, activityCardQualityReport(records(), { today: "2027-03-10" }));
   const historical = JSON.parse(await readFile(new URL("../ops/page-quality/2026-10-01-activity-cards.json", import.meta.url), "utf8"));
   assert.deepEqual(historical, activityCardQualityReport(historical.pages, { today: historical.as_of }));
   const previous = historical.pages.find(p => p.page_url.endsWith("chicago-with-kids.html"));

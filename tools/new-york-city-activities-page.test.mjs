@@ -42,7 +42,7 @@ test("publishes one canonical 12-choice New York City activity decision page", (
 
   assert.match(html, /<title>Things to Do in New York City With Kids: 12 Picks by Age<\/title>/);
   assert.match(html, /<h1>Things to Do in New York City With Kids: 12 Picks by Age and Trip Style<\/h1>/);
-  assert.match(html, /Venue facts checked:<\/strong> July 24, 2026/);
+  assert.match(html, /Venue facts checked:<\/strong> December 9, 2026 \(some December 8\)/);
   assert.match(html, /<link rel="canonical" href="https:\/\/familytripwise\.com\/things-to-do\/new-york-city-with-kids\.html">/);
   assert.doesNotMatch(html, /<meta[^>]+name="robots"[^>]+noindex/i);
   assert.equal((sitemap.match(/https:\/\/familytripwise\.com\/things-to-do\/new-york-city-with-kids\.html/g) || []).length, 1);
