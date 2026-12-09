@@ -1,41 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-09d38b840d",
-      "city": "San Antonio",
-      "title": "San Antonio Zoo's beloved anteater 'Hogan' marks 10th birthday with special celebration",
-      "links": [
-        {
-          "outlet": "KENS 5 (local news)",
-          "url": "https://www.kens5.com/article/news/local/san-antonio-texas-satx-zoo-anteater-hogan-birthday-special-celebration-methodist-childrens-hospital-patients-families-december-2026/273-4b81aa70-7c7a-4ac4-9931-70f63da7ab28",
-          "published": "2026-12-09T17:01Z"
-        }
-      ],
-      "first_seen": "2026-12-09T17:04Z",
-      "signals": {
-        "fit": [
-          "city:San Antonio",
-          "family:families",
-          "topic:zoo"
-        ],
-        "novelty": [
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "place:san antonio zoo"
-        ]
-      },
-      "matched_terms": [
-        "families",
-        "children's",
-        "zoo"
-      ],
-      "score": 7,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
