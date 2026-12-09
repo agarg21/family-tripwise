@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; every 4 hours from 2026-12-08 (hourly 2026-10-27 to 2026-12-08 10:00 ET for the Black Friday window); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-08 transactions=19
-run: none
+run: {id: 2026-12-09T04:04:11Z, started_at: 2026-12-09T04:04:11Z}
 last_public_release: d95d6a59 12-09 03:4xZ: G13 rank 12 LV itinerary Dec 8 route sources (live)
 active: none
 
