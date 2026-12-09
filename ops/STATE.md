@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-09 transactions=15
-run: none
+run: {id: 2026-12-09T20:04Z, started_at: 2026-12-09T20:04Z}
 last_public_release: ac2e59ed 12-09 19:4xZ: G16 trend Noel Noel SD card (live)
 active: none
 
