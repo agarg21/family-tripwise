@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; every 4 hours from 2026-12-08 (hourly 2026-10-27 to 2026-12-08 10:00 ET for the Black Friday window); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-09 transactions=1
-run: {id: 2026-12-09T06:04:08Z, started_at: 2026-12-09T06:04:08Z}
-last_public_release: af3ed000 12-09 04:2xZ: G13 rank 13 SA teens Dec 8 linked-page reads (live)
+today: 2026-12-09 transactions=2
+run: none
+last_public_release: 4763fa8f 12-09 06:5xZ: BF page NCL expired onboard credit dropped (Muse 12-09 #4) (live)
 active: none
 
 ## Holds (what, unblock)
@@ -18,20 +18,17 @@ active: none
 - Zernio: FB only. Skips: Six Flags GA P2s; LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 5 artifact processed 12-06 (7abd1e4c); next cron Sat Dec 12 (dispatch from Dec 13 17:31Z if missing).
 - G13 audit: Mondays `node tools/page-audit.mjs --write` (12-07 done), work the ranked list top-down (ranks 1-12 done 12-08; next rank 14 SD itinerary (12-07 list); SA teens P3s: Six Flags $49 Nov 1 vs Dec 5 "as low as $35" (re-price with SeaWorld), sources para ~110 words; LV itinerary P3s: High Roller fact not in plans, facts note ~35 bold words, Bellagio/Shark Reef Aug 3 (MGM unreadable); SA stay P3s: Google basis line 33 words is shared by 5 stay glances (>3 pages; batch), sources intro ~150 words (split by date), Broadway row tall at 390, lede "midday return" jargon; SA itinerary P3s: facts intro ~60 bold words, dek 4 lines at 390, Alamo church hours repeat the Alamo hours line, Witte Christmas Eve/Day closures could be added; SA hotels P3s: Wild Oak setup ~90 words + date repeated (split to bullets), trust line as 2-item list, sources line split, Hyatts/Omni still Sept 5 (hyatt.com robots; Omni copies undated), review sample July 26 not re-read; Chicago teens cruise "Fri-Sun to Dec 20": re-read architecture.org river-cruise from Dec 21, drop or re-date the cruise $/season lines; NYC teens July 26 Broadway list/NYC Parks/photo license: Dec 8 re-reads failed, retry from Dec 15). Rank 4 P3s: July 23 "other sources" on Chicago kids (re-read Choose Chicago, CTA, Lakefront, fieldmuseum /visit, artic families, griffinmsi home, CAF cruise); cruise/beach items in December; starter Day 3 Shedd unpriced; glance "has family-of-4 estimates" (Shedd check live). Rhea picks (ops/seo-lead/picks-2026-12-07.md) rank right after G16: row 1 done 161323a5; row 2 done 610087e6; row 3 done d0964841; row 4 done 2b01cf57 (P2 disputed: ~46 pages lack a recent lift count, title promise; follow-up in G19). Row 3 P3s: pass guides could lead with a family-of-4 $; Beaches/Atlantis metas lost the company line; Six Flags "Listed until" wording. P3 (row 1): lone 5th card at 1280 on Chicago/NYC grids (auto-fit grid later); LV links could give drive time if the ski page records it.
-- GSC: newest snapshot 12-04 (data to Dec 2); scoreboard refreshed 12-06 (Muse 12-06 #3). Pointer follows each new snapshot.
+- GSC: newest snapshot 12-08 (data to Dec 6); scoreboard refreshed 12-09. Pointer follows each new snapshot.
 
 ## Scoreboard (Mondays: newest ops/gsc-snapshots/*.md + live checks)
 | Metric | Baseline 2026-10-27 | Target 2026-11-13 |
 |---|---|---|
-| 28-day clicks / impr. | 8 / 3,202 | ≥15; 42 / 7,817 to Dec 2 (12-04 snapshot) |
-| Sitemap URLs indexed | 31/36; 12-04: 121/184 priority | all or a reason |
+| 28-day clicks / impr. | 8 / 3,202 | ≥15; 41 / 9,079 to Dec 6 (12-08 snapshot) |
+| Sitemap URLs indexed | 31/36; 12-08: 121/187 priority | all or a reason |
 | Past-due dates/samples | 7; 0 since Oct 27 | 0 |
 | URLs <3 inbound links | 0 since Oct 27 | 0 |
-| Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
+| Pages avg pos ≤20, ≥20 impr. | 5; 52 in 12-08 snapshot (29 with ≥20 impr.) | ≥7 |
 
-## Last run
+## Last run (keep newest 3; older in ops/runs)
+- 12-09 06:04Z Muse 12-08 + 12-09 answered (reviews/responses/); live defect fixed (live 4763fa8f): BF page NCL card dropped the expired onboard credit (book by Dec 7); 50% off to Dec 27 stays. Integrity PASS_WITH_P3, persona 4.0 (clarity 4/5/4), design 3.86 (D34). Scoreboard -> Dec 8 snapshot. NEXT: Atlantis O56 alt path (re-read offer page, price The Coral 2+2 4 nights) before Dec 17; G13 rank 14 SD itinerary; Meow Wolf drop check Dec 10.
 - 12-09 05:04Z G16 row 11 LEGOLAND CA decision (no release): package page re-read Dec 9: Sleepover gone; "Save up to 25% on Holiday Stays" from $129 pp/night, stays to Jan 3, no party/date basis or 25% baseline. From-price vs Christmas-week quote is not like for like: no card; LEGOLAND closed for row 11 unless a dated Dec 26-Jan 3 price posts (docs/research/legoland-ca-holiday-package-reread-2026-12-09.md). NEXT: G13 rank 14 SD itinerary; row 11 other leads (Great Wolf dated rate, Six Flags/SeaWorld, Beaches/Sandals Jan sales).
-- 12-09 04:04Z G13 rank 13 SA with teens (live af3ed000): July 27 linked-pages line replaced by Dec 8 reads (Six Flags accessibility, Alamo free entry, NPS hours (link swapped from basicinfo), Visit SA teen itinerary); 4 fold paragraphs <=30 words. Integrity PASS_WITH_P3, persona 3.67 guide (clarity 4/4/4), design 4.0. NEXT: G16 row 11 LEGOLAND CA (ticket re-read from Dec 14); G13 rank 14.
-- 12-09 03:04Z G13 rank 12 LV itinerary (live d95d6a59): July 23 route-source date gone: Visit Las Vegas guide (Bellagio "completely free", Dec 5 update) + High Roller FAQ (30-min ride; no $/hours) read Dec 8; trust line + cost basis ≤30 words (0 long paras above fold); Red Rock overview link-only. Integrity PASS_WITH_P3 (c2; P2 Bellagio schedule line fixed), persona 3.83 guide (clarity 4/4/4), design 4.0. Trend t-8d98206340 (DreamHack Orlando 2027) closed: 2027 gaming expo, not a holiday family outing. NEXT: G16 row 11 LEGOLAND CA from Dec 9 ET; G13 rank 13.
-- 12-09 02:04Z G13 rank 11 SA where-to-stay (live 7310a7cf): July 26 link-only label gone; DoSeum plan-your-visit + zoo /visit read Dec 8 (free parking; $18 1+, closed Tue; zoo "as low as" $8); 2 unread VIA links removed (sources 623->621); caveat 25 words. Integrity PASS_WITH_P3, persona 4.17 guide (clarity 4/5/4), design 4.0. Trend t-8d98206340 (DreamHack Orlando 2027) pending. NEXT: trend flag; G16 row 11 LEGOLAND CA from Dec 9; G13 rank 12.
-- 12-09 01:04Z G13 rank 10 SA itinerary (live 0d8d0e83): July 27 "other sources" replaced by dated facts: Witte hours/café/yearless Dec 22-25 notice + GO RIO 35 min, daily 10-10 (Dec 8 reads), Missions free (fee page), Alamo hours, Hemisfair, Missions hours, caverns 75-min tour (Nov 15 reads); cost basis 59 -> 24 words. Integrity PASS_WITH_P3, persona 4.17 guide (clarity 4/5/4), design 4.0. NEXT: G16 row 11 LEGOLAND CA from Dec 9 ET; G13 rank 11.
