@@ -2012,7 +2012,7 @@ export const itineraryPages = {
     baseReplacements: [
       ["<h1>Las Vegas itinerary with kids</h1>", "<h1>Las Vegas Itinerary With Kids: Realistic 1, 2 and 3 Day Plans</h1>"],
       ["<p>A starter family itinerary for Las Vegas with morning, afternoon, and evening pacing, rainy-day swaps, and age adjustments.</p>", "<p>Give each day one main outing and one hotel break, then swap stops for age, heat and weather.</p>"],
-      ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Official facts read:</strong> DISCOVERY Children's Museum November 7, 2026; Springs Preserve November 2; Red Rock Canyon November 3; Omega Mart November 1; AREA15 and Neon Museum November 20; Bellagio and Shark Reef August 3 (older); other route sources July 23, 2026 (older)</p>"],
+      ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Official facts read:</strong> November 1 to December 8, 2026. <strong>Older:</strong> Bellagio and Shark Reef pages, August 3, 2026</p>"],
       ["<p><strong>How this guide was built:</strong> Family Tripwise compares official attraction and hotel information, family logistics, search-intent research, and practical planning tradeoffs like age fit, stroller friction, weather backup, nap timing, walking distance, and lodging base.</p>", "<p>These are suggested day plans, not timed routes. Check tickets, hours and weather for your dates.</p>"],
       ["<img src=\"https://commons.wikimedia.org/wiki/Special:Redirect/file/Bellagio%20fountain%20show%202010%20las%20vegas.JPG\" alt=\"The Bellagio fountains and Las Vegas Strip at night.\" loading=\"eager\" decoding=\"async\">", "<img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Bellagio_fountain_show_2010_las_vegas.JPG/1280px-Bellagio_fountain_show_2010_las_vegas.JPG\" alt=\"The Bellagio fountains and Las Vegas Strip at night.\" width=\"1280\" height=\"850\" loading=\"eager\" decoding=\"async\">"],
       ["<figcaption>Photo: chensiyuan, Wikimedia Commons, CC BY-SA 4.0. <a href=\"https://commons.wikimedia.org/wiki/File:Bellagio_fountain_show_2010_las_vegas.JPG\">License and source</a>.</figcaption>", "<figcaption>Photo: Chensiyuan via <a href=\"https://commons.wikimedia.org/wiki/File:Bellagio_fountain_show_2010_las_vegas.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. No editorial changes; Family Tripwise serves a resized copy.</figcaption>"]
@@ -2049,14 +2049,14 @@ export const itineraryPages = {
         swapsTitle: "Kids under 6 or over 10?",
         hotels: ["Next step: compare hotel prices", "../where-to-stay/las-vegas-family-hotels.html"],
         catch: "DISCOVERY closes most Mondays and major holidays, and opens at noon Sundays. Springs Preserve closes Tuesdays and Wednesdays. The 3-day order works if you arrive Tuesday to Saturday.",
-        basis: "Estimate from official prices: DISCOVERY $20 each (read Nov 7), Springs Preserve $18.95 adult, $10.95 child (read Nov 2), Bellagio free (read Aug 3). Hotel, food, parking and transport extra; taxes and online fees not checked."
+        basis: "Prices read: DISCOVERY Nov 7, Springs Nov 2, Bellagio free (Aug 3; Visit Las Vegas Dec 8). Hotel, food, travel extra; taxes, fees unchecked."
       },
       collapseDayPlans: true,
       openDayPlans: 1,
       clusterEyebrow: "Next steps",
       collapseFacts: true,
-      factsTitle: "Official hours and prices: DISCOVERY, Springs Preserve, Red Rock",
-      factsNote: "Each item below was read on the venue's own page on the date shown. Elsewhere on this page, Bellagio and Shark Reef facts are older (August 3, 2026) and remaining route facts older still (July 23, 2026). Confirm hours for your exact date.",
+      factsTitle: "Official hours and prices we used",
+      factsNote: "Each item was read on the date shown. Bellagio's and Shark Reef's own pages were last read August 3, 2026; we could not re-read them since. Confirm hours for your exact date.",
       facts: [
         { label: "DISCOVERY hours", text: "Tuesday to Saturday 10 a.m. to 5 p.m.; Sunday noon to 5 p.m. Closed Mondays, except during summer, spring and winter breaks and on select Mondays when Clark County schools are closed.", source: "https://discoverykidslv.org/hours-directions/", sourceLabel: "DISCOVERY hours page" },
         { label: "DISCOVERY holiday closures", text: "Closed Thanksgiving, Christmas Eve, Christmas Day, New Year's Day and Easter.", source: "https://discoverykidslv.org/hours-directions/", sourceLabel: "DISCOVERY hours page" },
@@ -2064,7 +2064,9 @@ export const itineraryPages = {
         { label: "DISCOVERY children", text: "Visitors under 18 must be accompanied by an adult.", source: "https://discoverykidslv.org/visit/buy-tickets/", sourceLabel: "DISCOVERY tickets page" },
         { label: "DISCOVERY visit basics", text: "Built for ages 0-12. Strollers allowed, with stroller parking next to Toddler Town. Own snacks in designated areas; no cakes or large platters. Free parking in the museum garage. No lockers.", source: "https://discoverykidslv.org/about/faq/", sourceLabel: "DISCOVERY FAQ" },
         { label: "Springs Preserve", text: "Open Thursday to Monday, 9 a.m. to 4 p.m. Visitors $18.95 per adult, $10.95 per child ages 3-17; age 2 and under free; Nevada residents $9.95 and $4.95.", source: "https://www.springspreserve.org/visitor-information/tickets.html", sourceLabel: "Springs Preserve tickets page", checked: "November 2, 2026" },
-        { label: "Red Rock Canyon Scenic Drive", text: "$20 a private vehicle for the day. A timed-entry reservation is required October 1 to May 31 for entry 8 a.m. to 5 p.m. No reservation fee listed.", source: "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon-national-conservation-area/planning-your-visit", sourceLabel: "BLM Red Rock planning page", checked: "November 3, 2026" }
+        { label: "Red Rock Canyon Scenic Drive", text: "$20 a private vehicle for the day. A timed-entry reservation is required October 1 to May 31 for entry 8 a.m. to 5 p.m. No reservation fee listed.", source: "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon-national-conservation-area/planning-your-visit", sourceLabel: "BLM Red Rock planning page", checked: "November 3, 2026" },
+        { label: "Bellagio Conservatory and fountains", text: "Free to see on Bellagio's own pages (read August 3, 2026). Visit Las Vegas, the city's official tourism site, also calls both completely free (updated December 5). Bellagio's own pages list the display dates and fountain schedule; check them before going.", source: "https://www.visitlasvegas.com/experience/post/things-to-do-in-las-vegas-with-kids/", sourceLabel: "Visit Las Vegas family guide", checked: "December 8, 2026" },
+        { label: "High Roller", text: "A 30-minute ride on a wheel 550 feet above the Strip. Its FAQ page lists no prices, hours or age rules, so check live.", source: "https://www.caesars.com/linq/high-roller/how-much-are-high-roller-tickets", sourceLabel: "High Roller FAQ", checked: "December 8, 2026" }
       ]
     },
     hideQuickSection: true,
@@ -2138,14 +2140,14 @@ export const itineraryPages = {
       ["What should families skip on a short Las Vegas trip?", "Skip repeated resort crossings, multiple major tickets in one day, and a firm late plan every night. Keep Bellagio, one stop that fits your kids' ages, a meal plan, and a real stop rule."],
       ["How should families change the itinerary for heat or rain?", "Move the main block to a current indoor attraction, keep the meal and hotel break close to that choice, and drop the outdoor or pool block when conditions or access do not fit. Recheck current venue and weather information before leaving."]
     ],
-    sourcesIntro: "Prices and hours read on the dates shown above. AREA15 (its home page) and the Neon Museum visit FAQ re-read November 20, 2026. Older, not re-read: Bellagio and Shark Reef (August 3, 2026; the MGM pages could not be read) and other official sources, checked July 23, 2026. The day plans are our suggestions: choose the route shape first, then check the exact attractions, hotel entrance, transport, weather, and tickets for your dates. Recheck schedules, operating status, tickets, weather, reservations, accessibility, and minor policies for the exact date.",
+    sourcesIntro: "Prices and hours read on the dates shown above. AREA15 (its home page) and the Neon Museum visit FAQ re-read November 20, 2026; the Visit Las Vegas family guide and the High Roller FAQ checked December 8, 2026. Older, not re-read: Bellagio and Shark Reef (August 3, 2026; the MGM pages could not be read). The Red Rock overview is a link only; this page states no facts from it. The day plans are our suggestions: choose the route shape first, then check the exact attractions, hotel entrance, transport, weather, and tickets for your dates. Recheck schedules, operating status, tickets, weather, reservations, accessibility, and minor policies for the exact date.",
     sources: [
-      ["Visit Las Vegas family guide", "https://www.visitlasvegas.com/experience/post/things-to-do-in-las-vegas-with-kids/"],
+      ["Visit Las Vegas family guide (read December 8, 2026)", "https://www.visitlasvegas.com/experience/post/things-to-do-in-las-vegas-with-kids/"],
       ["Bellagio fountains", "https://bellagio.mgmresorts.com/en/entertainment/fountains-of-bellagio.html"],
       ["Bellagio Conservatory", "https://bellagio.mgmresorts.com/en/entertainment/conservatory-botanical-garden.html"],
       ["DISCOVERY Children's Museum FAQ (read November 7, 2026)", "https://discoverykidslv.org/about/faq/"],
       ["Shark Reef Aquarium", "https://mandalaybay.mgmresorts.com/en/entertainment/shark-reef-aquarium.html"],
-      ["High Roller", "https://www.caesars.com/linq/things-to-do/attractions/high-roller"],
+      ["High Roller FAQ (read December 8, 2026)", "https://www.caesars.com/linq/high-roller/how-much-are-high-roller-tickets"],
       ["AREA15 visit information (its home page was read November 20, 2026)", "https://www.area15.com/visit-us"],
       ["Red Rock Canyon NCA", "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon"],
       ["Red Rock planning your visit (read November 3, 2026)", "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon-national-conservation-area/planning-your-visit"],

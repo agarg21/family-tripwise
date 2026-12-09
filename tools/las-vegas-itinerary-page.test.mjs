@@ -30,7 +30,9 @@ test("keeps one canonical, indexable Las Vegas family-itinerary page", () => {
   assert.match(html, /<link rel="canonical" href="https:\/\/familytripwise\.com\/family-itinerary\/las-vegas-with-kids\.html">/);
   assert.doesNotMatch(html, /<meta[^>]+name="robots"[^>]+noindex/i);
   assert.equal((sitemap.match(/https:\/\/familytripwise\.com\/family-itinerary\/las-vegas-with-kids\.html/g) || []).length, 1);
-  assert.match(html, /Official facts read:<\/strong> DISCOVERY Children's Museum November 7, 2026;.*Bellagio and Shark Reef August 3 \(older\); other route sources July 23, 2026 \(older\)/);
+  assert.match(html, /Official facts read:<\/strong> November 1 to December 8, 2026\. <strong>Older:<\/strong> Bellagio and Shark Reef pages, August 3, 2026/);
+  // G13 rank 12 (Dec 8): the July 23 route-source date is gone (Visit Las Vegas + High Roller FAQ re-read; Red Rock overview link-only).
+  assert.doesNotMatch(html, /July 23, 2026/);
 });
 
 test("renders one compact selection, execution, pivot, and stop-rule flow", () => {
@@ -157,10 +159,13 @@ test("leads with a family-of-4 ticket plan and dated official facts", () => {
   assert.match(box, /1 day \u2248 \$80/);
   assert.match(box, /3 days \u2248 \$140/);
   assert.match(box, /estimate/i);
-  assert.match(box, /\$20 each \(read Nov 7\).*\$18\.95 adult, \$10\.95 child \(read Nov 2\).*Bellagio free \(read Aug 3\)/);
+  assert.match(box, /Prices read: DISCOVERY Nov 7, Springs Nov 2, Bellagio free \(Aug 3; Visit Las Vegas Dec 8\)\. Hotel, food, travel extra; taxes, fees unchecked\./);
   assert.doesNotMatch(box, /USD/);
   const facts = html.match(/<section id="las-vegas-itinerary-answer-facts"[\s\S]*?<\/section>/)?.[0] || "";
-  assert.equal((facts.match(/<li>/g) || []).length, 7);
+  assert.equal((facts.match(/<li>/g) || []).length, 9);
+  assert.equal((facts.match(/\(checked December 8, 2026\)/g) || []).length, 2);
+  assert.match(facts, /High Roller:<\/strong> A 30-minute ride[\s\S]*?lists no prices, hours or age rules/);
+  assert.match(facts, /Bellagio Conservatory and fountains:<\/strong> Free to see on Bellagio's own pages \(read August 3, 2026\)/);
   assert.equal((facts.match(/\(checked November 7, 2026\)/g) || []).length, 5);
   assert.equal((facts.match(/\(checked November 3, 2026\)/g) || []).length, 1);
   assert.doesNotMatch(html, /read Oct 27|checked October 27/);
@@ -187,6 +192,6 @@ test("review #12: lower detail sits in closed blocks without dropping content", 
   assert.match(html, /<summary>Central base, pool-led base or a hotel move<\/summary>[\s\S]*?Keep one central base/);
   assert.match(html, /<summary>See the 4 rules<\/summary>[\s\S]*?One main job per half day/);
   assert.match(html, /<summary>How we checked: sources, dates and what to confirm<\/summary>[\s\S]*?choose the route shape first[\s\S]*?class="source-list"/);
-  assert.match(html, /AREA15 and Neon Museum November 20/);
+  assert.match(html, /AREA15 \(its home page\) and the Neon Museum visit FAQ re-read November 20, 2026/);
   assert.match(html, /<ul class="pick-list">[\s\S]*?Compare 12 current choices by age[\s\S]*?ten-hotel page for rough nightly totals/);
 });
