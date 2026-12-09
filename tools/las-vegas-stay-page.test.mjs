@@ -30,7 +30,7 @@ test("keeps one canonical, indexable five-base Las Vegas stay page", () => {
   assert.match(html, /<link rel="canonical" href="https:\/\/familytripwise\.com\/where-to-stay\/las-vegas-with-kids\.html">/);
   assert.doesNotMatch(html, /<meta[^>]+name="robots"[^>]+noindex/i);
   assert.equal((sitemap.match(/https:\/\/familytripwise\.com\/where-to-stay\/las-vegas-with-kids\.html/g) || []).length, 1);
-  assert.match(html, /Area and transport sources checked:<\/strong> July 22 and November 12, 2026/);
+  assert.match(html, /Area and transport sources checked:<\/strong> November 12 and December 9, 2026 \(two MGM resort pages: July 22; see sources\)/);
   assert.equal((html.match(/<tbody>[\s\S]*?<\/tbody>/)?.[0].match(/<tr>/g) || []).length, 5);
 
   for (const required of ["Center Strip", "South Strip", "Near-Strip suite base", "West side / Summerlin", "Downtown / Fremont"]) {
@@ -85,7 +85,8 @@ test("aligns visible FAQ, schema, image attribution, sources, and cluster routes
     "las-vegas-with-teens.html",
     "family-itinerary/las-vegas-with-kids.html",
     "www.lvmonorail.com/route-map/",
-    "www.rtcsnv.com/ways-to-travel/transit/",
+    "www.rtcsnv.com/ways-to-travel/fares-passes/",
+    "vegasexperience.com/viva-vision-light-show-schedule/",
     "images/las-vegas-strip-from-strat-2025.webp",
     "Robert Conforti for the David Aughinbaugh II Photo Collection",
     "david.aughinbaugh.com",

@@ -76,8 +76,9 @@ test("Las Vegas prices match the hotel page while live; the expired render shows
 });
 
 test("the Las Vegas stay page dates its re-read sources and no longer promises total-night ranges", () => {
-  assert.match(stay, /Area and transport sources checked:<\/strong> July 22 and November 12, 2026/);
-  assert.match(stay, /Fremont Street checked July 22, 2026\. Monorail route, High Roller, Red Rock Canyon and the city curfew guide re-read November 12, 2026/);
+  assert.match(stay, /Area and transport sources checked:<\/strong> November 12 and December 9, 2026 \(two MGM resort pages: July 22; see sources\)/);
+  assert.match(stay, /Bellagio fountains \(MGM pages\) checked July 22, 2026\. They were not readable November 12 or December 9\. Monorail route, High Roller, Red Rock Canyon and the city curfew guide re-read November 12; RTC fares and the Fremont Street light-show schedule read December 9/);
+  assert.match(stay, /\$8 for 24 hours, kids 5 and under free \(RTC, read Dec 9\)/);
   assert.doesNotMatch(stay, /rough total-night ranges|rough nightly total/);
 });
 

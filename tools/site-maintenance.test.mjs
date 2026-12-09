@@ -200,6 +200,11 @@ test("bounded source cycle carries denials and does not publish or renew claims"
   prior.sources = prior.sources.filter(source => source.url !== movedFamilyPage);
   prior.summary.sources = prior.sources.length;
   for (const page of prior.pages) if (page.sources) page.sources = page.sources.filter(url => url !== movedFamilyPage);
+  // Reconciled source removal: the LV stay page cites RTC's fares page instead of the general transit page (old URL was a carried 403; fares page read 2026-12-09, G13 rank 18; docs/research/las-vegas-stay-rereads-2026-12-09.md).
+  const movedRtcTransit = "https://www.rtcsnv.com/ways-to-travel/transit/";
+  prior.sources = prior.sources.filter(source => source.url !== movedRtcTransit);
+  prior.summary.sources = prior.sources.length;
+  for (const page of prior.pages) if (page.sources) page.sources = page.sources.filter(url => url !== movedRtcTransit);
   const denied = new Set(prior.sources.filter(source => [401, 403].includes(source.http_status) || ["access-denied-carried-forward", "challenge-or-empty-review"].includes(source.state)).map(source => source.url));
   let calls = 0;
   const result = await maintenanceCycle({ today: "2026-10-01", collect: true, previous: prior, limit: 1, fetcher: async url => {
