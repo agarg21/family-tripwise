@@ -82,12 +82,16 @@ This repository is for building a family travel planning site and AI product. Th
 
 ## Writers and lanes (owner, 2026-12-07)
 
-Three writers share this repo. Each writes only its own files; a writer that needs a change in another lane leaves a line for that lane's owner instead of editing it.
+Three writers share this repo (refined by the owner session at the owner's request, 2026-12-09). Each writes only its own files; a writer that needs a change in another lane leaves a line for that lane's owner instead of editing it.
 
 - **Operator** (cloud scheduled task, Operator Cycle below): `site/`, `tools/`, `src/`, `.github/`, `reviews/responses/` and `ops/` except `ops/seo-lead/` and `ops/outreach-*.md`. Still the only writer of public pages and generators.
 - **Rhea** (the owner's CellCog AI employee, SEO and growth lead): `ops/seo-lead/` (weekly GSC picks, triage evidence, journalist-request log, scoreboard) and the outreach trackers `ops/outreach-*.md`. Rhea never commits to `site/`, `tools/`, `src/` or `.github/`. Each Monday Rhea adds a new dated `ops/seo-lead/picks-YYYY-MM-DD.md` and afterwards edits only its `Owner` lines.
-- **Owner session** (Claude Code on the owner's machine): QUEUE R items with the owner, `docs/plan/`, `ops/OWNER.md`. Journalist-request scanning and pitch drafting moved to Rhea on 2026-12-07; the owner still approves and sends every message from his own email.
+- **Owner session** (Claude in a cloud session, working live with the owner): QUEUE R items, `docs/plan/`, `ops/OWNER.md`, and this "Writers and lanes" section when the owner asks. It turns owner requests into decisions, plans and research findings; it does not change `site/` or `tools/`.
+- **Read-only or narrow writers:** Muse writes only `reviews/muse/`; the snowcam operator only `ops/data-requests.md` answers and its feed contract (D62); the owner's Conditions Now session only `ops/research-requests/conditionsnow-*` (its receipts land in `docs/research/dataforseo-conditionsnow-*` and count against the shared D8 budget).
+- **Outreach (one owner):** Rhea drafts every outbound message (journalist-request answers and pitches for R3 findings) into the owner's Gmail Drafts and logs it in `ops/outreach-*.md`; the owner session supplies the finding, numbers and URL. Only the owner sends, or names one draft for a session to send; whoever sends logs the date in the tracker. One pitch per outlet per finding; one follow-up after 7 days.
+- **Approvals (one record each):** an owner yes lives in `ops/OWNER.md` (D-rows, written by the owner session) or, for a single picks row, in its `Owner` cell as `approved <date>: "<owner's words>"`. Never record the same approval in both. The operator treats either as Approved; nothing else counts.
 - **Picks become work:** the newest `ops/seo-lead/picks-*.md` is a queue item ranked right after G16 (live-site defects and G09w flags still first). Take its top open row, one per run, under the normal transaction, QA and review rules, and set that row's `Status` to the release SHA or `skip: <reason>`. A row marked `Owner: approved <date>` by Rhea (owner's yes given in Rhea's CellCog chat) counts as an Approved `ops/OWNER.md` row for that row only.
+- **Run order (every 4 hours):** live-site defects and Muse P0/P1 → G09w flags → G16 (to Dec 31) → top open picks row → Muse P2 → the rest of QUEUE top to bottom. One transaction per run still holds.
 - **Git conflicts:** never discard another writer's change; re-read, keep theirs, redo yours.
 
 ## Operator Cycle (from 2026-10-27)
