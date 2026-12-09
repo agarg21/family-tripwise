@@ -3,8 +3,8 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-09 transactions=14
-run: none
-last_public_release: 63107beb 12-09 18:31Z: G13 rank 20 LV teens AREA15/Red Rock Dec 9 reads (live)
+run: {id: 2026-12-09T19:04Z, started_at: 2026-12-09T19:04Z}
+last_public_release: 64f62f5c 12-09 (trend-watch deploy; prior 63107beb 18:31Z: G13 rank 20 LV teens AREA15/Red Rock Dec 9 reads (live))
 active: none
 
 ## Holds (what, unblock)
