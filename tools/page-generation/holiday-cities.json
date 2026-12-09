@@ -247,6 +247,40 @@
           "extra_label": "Getting there"
         },
         {
+          "id": "noel-noel-rady-shell",
+          "name": "Noel Noel: San Diego Symphony holiday concert",
+          "place": "The Rady Shell at Jacobs Park, behind the Convention Center on the bay",
+          "dates": "Fri Dec 18 at 7:30 p.m., Sat Dec 19 at 6 p.m., Sun Dec 20 at 4:30 p.m.",
+          "table_when": "Dec 18 to 20",
+          "answer_when": "Dec 18 to 20; Sun at 4:30 p.m.",
+          "start_on": "2026-12-18",
+          "end_on": "2026-12-20",
+          "free": false,
+          "cost_note": "The symphony's event pages showed no ticket prices on Dec 9 (price shown as \"--\"); check live. Kids 2 and up need a ticket; under 2 sit on a lap free.",
+          "kids": [
+            "Holiday sing-alongs with the San Diego Children's Choir; Jason Mraz is a special guest (the page doesn't say which night)",
+            "Sunday's 4:30 p.m. show: stay to watch the Bay Parade of Lights pass the Embarcadero about 6:10 to 6:40 p.m., subject to change"
+          ],
+          "extra_label": "Before you go",
+          "extra": "Outdoors, rain or shine, no refunds. Strollers are checked with ushers. No outside food or coolers; one soft bag per person. Gates open about 90 minutes early.",
+          "watch": "No age limit or run time posted; the venue asks parents to judge whether a full concert suits their child. Prepaid parking is through Ace Parking; we saw no rate.",
+          "observed_on": "2026-12-09",
+          "sources": [
+            {
+              "label": "San Diego Symphony: Noel Noel (read Dec 9)",
+              "url": "https://www.sandiegosymphony.org/performances/noel-noel-2026-rady-shell/"
+            },
+            {
+              "label": "The Rady Shell: Noel Noel 2026 (read Dec 9)",
+              "url": "https://www.theshell.org/performances/noel-noel-2026/"
+            },
+            {
+              "label": "Rady Shell FAQ: kids, strollers, bags (read Dec 9)",
+              "url": "https://www.theshell.org/plan-your-visit/rady-shell-faq/"
+            }
+          ]
+        },
+        {
           "id": "holiday-bowl-parade",
           "name": "Port of San Diego Holiday Bowl Parade",
           "place": "Downtown San Diego bayside streets",
@@ -968,6 +1002,12 @@
       ],
       "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card.",
       "news": [
+        {
+          "until": "2026-12-20",
+          "name": "Noel Noel at the Rady Shell",
+          "text": "Dec 18 to 20: the symphony's Christmas sing-along with a children's choir and guest Jason Mraz. After Sunday's 4:30 p.m. show, watch the Parade of Lights. No prices posted Dec 9.",
+          "href": "#noel-noel-rady-shell"
+        },
         {
           "from": "2026-12-07",
           "until": "2026-12-28",
