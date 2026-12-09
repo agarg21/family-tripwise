@@ -1,6 +1,82 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-60970adf0f",
+      "city": "Chicago",
+      "title": "Unique Holidays, Christmas Train, and More Top Things To Do in Chicago This Weekend",
+      "links": [
+        {
+          "outlet": "Mommy Poppins",
+          "url": "https://mommypoppins.com/chicago-kids/things-to-do-in-chicago-this-weekend-kids-families",
+          "published": "2026-12-09T00:00Z"
+        }
+      ],
+      "first_seen": "2026-12-09T20:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "family:family friendly",
+          "topic:holidays,christmas,holiday"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:sold out,waitlist"
+        ],
+        "actionable": [
+          "date:this weekend"
+        ]
+      },
+      "matched_terms": [
+        "family friendly",
+        "holidays",
+        "christmas",
+        "holiday",
+        "hanukkah",
+        "sold out",
+        "waitlist"
+      ],
+      "score": 9,
+      "priority": "normal"
+    },
+    {
+      "id": "t-bb0fff1dde",
+      "city": "Orlando",
+      "title": "WWE Bringing $100 Million Performance Center and WrestleMania to Downtown Orlando",
+      "links": [
+        {
+          "outlet": "Bungalower",
+          "url": "https://bungalower.com/2026/12/09/wwe-bringing-100-million-performance-center-and-wrestlemania-to-downtown-orlando/",
+          "published": "2026-12-09T19:04Z"
+        }
+      ],
+      "first_seen": "2026-12-09T20:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "family:family"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:monday",
+          "place:million performance center",
+          "price:$1"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "new"
+      ],
+      "score": 9,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",

@@ -41,28 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "lb3057f62f053": "2026-12-09T19:00Z",
-    "t22d090493619": "2026-12-09T19:00Z",
-    "l15bfeca28ee3": "2026-12-09T19:00Z",
-    "t291ad91bb84f": "2026-12-09T19:00Z",
-    "l57c2c3df1e70": "2026-12-09T19:00Z",
-    "tdb536fe9c06d": "2026-12-09T19:00Z",
-    "l98ab2b385b82": "2026-12-09T19:00Z",
-    "ta8d78257f832": "2026-12-09T19:00Z",
-    "l291a882b8452": "2026-12-09T19:00Z",
-    "t472476cfd135": "2026-12-09T19:00Z",
-    "lbfe931435521": "2026-12-09T19:00Z",
-    "t24f80e8596cc": "2026-12-09T19:00Z",
-    "l7322173e159e": "2026-12-09T19:00Z",
-    "tc25978e0f32c": "2026-12-09T19:00Z",
-    "ld50f638d32cf": "2026-12-09T20:00Z",
-    "t6029743050c2": "2026-12-09T20:00Z",
-    "l0bc1dd29aa00": "2026-12-09T20:00Z",
-    "te9d0d0da3ae6": "2026-12-09T20:00Z",
-    "ldd9d16b296a6": "2026-12-09T20:00Z",
-    "t2b03feacebfc": "2026-12-09T20:00Z",
-    "l3583a3cb4e80": "2026-12-09T20:00Z",
-    "t171a193eb158": "2026-12-09T20:00Z",
     "lf6c94a95977b": "2026-12-09T23:00Z",
     "t0c575a86cc7b": "2026-12-09T23:00Z",
     "l56c2bd6e3242": "2026-12-09T23:00Z",
@@ -436,9 +414,20 @@
     "le2dc9ad28498": "2026-12-14T18:00Z",
     "tbc7ccb13edcf": "2026-12-14T18:00Z",
     "l636fc531b07a": "2026-12-14T18:00Z",
-    "tebad6d32b0c2": "2026-12-14T18:00Z"
+    "tebad6d32b0c2": "2026-12-14T18:00Z",
+    "l4f33bc6a6ac6": "2026-12-14T20:00Z",
+    "t82fb9dcbdb3d": "2026-12-14T20:00Z",
+    "l307c6fa2b514": "2026-12-14T20:00Z",
+    "t8dcf55ad6f2e": "2026-12-14T20:00Z",
+    "ld62a569b790e": "2026-12-14T20:00Z",
+    "t5e551682dba5": "2026-12-14T20:00Z",
+    "l186eedf0d95c": "2026-12-14T20:00Z",
+    "t8f2f8e874bee": "2026-12-14T20:00Z"
   },
   "recent": [
+    {"k":"186eedf0d95c","c":"Washington DC","o":"washingtoncitypaper.com","n":"Washington City Paper","u":"https://washingtoncitypaper.com/article/798567/from-pop-punk-to-early-music-city-papers-picks-for-this-week-in-d-c/","h":"From Pop Punk to Early Music, City Paper's Picks for This Week in D.C.","p":"2026-12-09T20:03Z","fs":"2026-12-09T20:04Z","t":"2026-12-09T20:03Z","s":5,"g":{"fit":["city:Washington DC","topic:christmas"],"novelty":["published<24h"],"actionable":["place:angelika's union market"]},"e":["angelika's union market","green spring gardens"]},
+    {"k":"307c6fa2b514","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/ronald-mcdonald-house-central-florida-celebrate-30-years-helping-families/B3EVTMA2RVBGBFO2XFJARRW3UY/","h":"Ronald McDonald House Central Florida to celebrate 30 years of helping families","p":"2026-12-09T19:49Z","fs":"2026-12-09T20:04Z","t":"2026-12-09T19:49Z","s":5,"g":{"fit":["city:Orlando","family:families"],"novelty":["published<24h"],"actionable":["date:dec. 13"]}},
+    {"k":"d62a569b790e","c":"Orlando","o":"bungalower.com","n":"Bungalower","u":"https://bungalower.com/2026/12/09/wwe-bringing-100-million-performance-center-and-wrestlemania-to-downtown-orlando/","h":"WWE Bringing $100 Million Performance Center and WrestleMania to Downtown Orlando","p":"2026-12-09T19:04Z","fs":"2026-12-09T20:04Z","t":"2026-12-09T19:04Z","s":9,"g":{"fit":["city:Orlando","family:family"],"novelty":["new","published<24h"],"actionable":["date:monday","place:million performance center","price:$1"]},"e":["million performance center","wwe performance center"],"f":"t-bb0fff1dde","pr":"normal"},
     {"k":"bbd76fe0d531","c":"San Diego","o":"kpbs.org","n":"KPBS (Arts & Culture)","u":"https://www.kpbs.org/news/arts-culture/2026/12/09/top-10-weekend-arts-picks-in-san-diego-poetry-holiday-jazz-and-nearly-400-artists-in-one-place","h":"Top 10 weekend arts picks in San Diego: Poetry, holiday jazz and nearly 400 artists in one place","p":"2026-12-09T18:40Z","fs":"2026-12-09T18:52Z","t":"2026-12-09T18:40Z","s":6,"g":{"fit":["city:San Diego","topic:holiday,museum"],"novelty":["published<24h"],"actionable":["date:this weekend","place:san diego museum"]},"e":["san diego museum"]},
     {"k":"636fc531b07a","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/music/trans-siberian-orchestras-al-pitrelli-talks-christmas-prog-and-longevity-ahead-of-sa-shows/","h":"Trans-Siberian Orchestra's Al Pitrelli talks Christmas, prog and longevity ahead of SA shows","p":"2026-12-09T18:22Z","fs":"2026-12-09T18:52Z","t":"2026-12-09T18:22Z","s":8,"g":{"fit":["city:San Antonio","topic:christmas,holiday"],"novelty":["first","published<24h"],"actionable":["date:saturday","place:san antonio's frost bank center"]},"e":["san antonio's frost bank center"],"f":"t-cc1e54bd22","pr":"normal"},
     {"k":"42cc7afc2f85","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/life/pets/forgotten-friends/betty-survived-heartbreak-now-she-just-needs-a-family-to-love-forgotten-friends/273-70ada4ba-363e-45da-b10e-4e013a203450","h":"Betty survived heartbreak, but now has a family to love | Forgotten Friends","p":"2026-12-09T18:14Z","fs":"2026-12-09T18:52Z","t":"2026-12-09T18:14Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","family:family"],"novelty":["published<24h"],"actionable":[]}},
@@ -466,8 +455,6 @@
     {"k":"16c69f1b923e","c":"Washington DC","o":"secretdc.com","n":"Secret DC","u":"https://secretdc.com/amc-theatres-movie-deals-dc/","h":"6 beloved holiday classics are returning to D.C.-area AMC Theatres® at discounted prices this December","p":"2026-12-09T12:51Z","fs":"2026-12-09T13:04Z","t":"2026-12-09T12:51Z","s":6,"g":{"fit":["city:Washington DC","topic:holiday"],"novelty":["returning","first","published<24h"],"actionable":[]}},
     {"k":"ab96efc3bb5b","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/life/animals/unwrap-some-puppy-love-san-antonio-shelter-hosts-first-tail-waggin-tamalada-enrichment-donations-kennels-fostering-adoption-treats/273-51b8860f-61f6-4f15-bc87-3a485dcaabeb","h":"Unwrap some puppy love: San Antonio shelter hosts first Tail Waggin' Tamalada","p":"2026-12-09T12:49Z","fs":"2026-12-09T13:04Z","t":"2026-12-09T12:49Z","s":8,"g":{"fit":["city:San Antonio","topic:holiday"],"novelty":["first","published<24h"],"actionable":["date:dec. 12","price:free"]},"f":"t-d55cba4081","pr":"normal"},
     {"k":"deb4399842f1","c":"Orlando","o":"bungalower.com","n":"Bungalower","u":"https://bungalower.com/2026/12/09/dinosaurs-get-into-the-holiday-spirit-at-orlando-science-center/","h":"Dinosaurs Get Into the Holiday Spirit at Orlando Science Center","p":"2026-12-09T12:39Z","fs":"2026-12-09T13:04Z","t":"2026-12-09T12:39Z","s":9,"g":{"fit":["city:Orlando","family:kids","topic:holiday,lights"],"novelty":["returns","published<24h"],"actionable":["place:orlando science center"]},"e":["orlando science center"],"f":"t-c3a6ac4dd1","pr":"normal"},
-    {"k":"cffccfcab010","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/aaa-florida-holiday-travel-forecast-2026/74649964","h":"AAA: Nearly 7.2M Floridians expected to travel for year-end holidays","p":"2026-12-09T12:28Z","fs":"2026-12-09T13:04Z","t":"2026-12-09T12:28Z","s":5,"g":{"fit":["city:Orlando (local outlet)","topic:holidays"],"novelty":["2026","published<24h"],"actionable":[]}},
-    {"k":"ae7f97a25f2f","c":"Washington DC","o":"secretdc.com","n":"Secret DC","u":"https://secretdc.com/the-anthem-muppet-christmas-carol-national-symphony-orchestra/","h":"Michael Caine's Scrooge, Kermit as Bob Cratchit, and the National Symphony Orchestra playing Miles Goodman's score live…","p":"2026-12-09T12:22Z","fs":"2026-12-09T13:04Z","t":"2026-12-09T12:22Z","s":6,"g":{"fit":["city:Washington DC (local outlet)","topic:christmas"],"novelty":["first","published<24h"],"actionable":["date:this weekend"]}},
-    {"k":"2425afc802d6","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/architecture-design/2026/12/09/department-interior-deal-chicago-harbor-lighthouse-safer-waters","h":"Deal could turn Chicago's deteriorating lighthouse into a public museum","p":"2026-12-09T11:30Z","fs":"2026-12-09T15:04Z","t":"2026-12-09T11:30Z","s":4,"g":{"fit":["city:Chicago","topic:museum"],"novelty":["published<24h"],"actionable":[]}}
+    {"k":"cffccfcab010","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/aaa-florida-holiday-travel-forecast-2026/74649964","h":"AAA: Nearly 7.2M Floridians expected to travel for year-end holidays","p":"2026-12-09T12:28Z","fs":"2026-12-09T13:04Z","t":"2026-12-09T12:28Z","s":5,"g":{"fit":["city:Orlando (local outlet)","topic:holidays"],"novelty":["2026","published<24h"],"actionable":[]}}
   ]
 }
