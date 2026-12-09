@@ -1,45 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-ad8d92dcff",
-      "city": "New York City",
-      "title": "Free 'European-style' Lidl holiday market in Deer Park on Dec. 12-13: $1 waffles, German bratwurst, hot cocoa, plus live music and photos with Santa",
-      "links": [
-        {
-          "outlet": "Secret NYC",
-          "url": "https://secretnyc.co/european-lidl-deer-park-christmas-market/",
-          "published": "2026-12-09T13:40Z"
-        }
-      ],
-      "first_seen": "2026-12-09T14:04Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "topic:holiday market,santa,holiday"
-        ],
-        "novelty": [
-          "published<24h"
-        ],
-        "momentum": [
-          "buzz:instagram"
-        ],
-        "actionable": [
-          "date:dec. 12",
-          "place:deer park",
-          "price:free"
-        ]
-      },
-      "matched_terms": [
-        "holiday market",
-        "santa",
-        "holiday",
-        "instagram"
-      ],
-      "score": 9,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",

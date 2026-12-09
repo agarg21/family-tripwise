@@ -3854,6 +3854,12 @@
           "name": "Step Afrika! holiday show",
           "text": "step-dance holiday show at Arena Stage, Dec 4 to 23; Santa visits Sat Dec 12 between shows (per Step Afrika!).",
           "href": "#step-afrika"
+        },
+        {
+          "until": "2026-12-13",
+          "name": "Lidl holiday market",
+          "href": "#lidl-holiday-market-springfield",
+          "text": "free entry at the Lidl store in Springfield, VA, Sat-Sun Dec 12-13, noon-6 p.m.: Santa photos, kids' activities, $1 cocoa and waffles (Lidl, read Dec 9)."
         }
       ],
       "highlights": [
@@ -4630,6 +4636,39 @@
               "url": "https://www.stepafrika.org/events/sammhss2026/"
             }
           ]
+        },
+        {
+          "id": "lidl-holiday-market-springfield",
+          "name": "Lidl Holiday Market, Springfield, VA",
+          "place": "Outside DC: Lidl store, 6801 Commerce St., Springfield, Virginia",
+          "dates": "Sat-Sun Dec 12-13, noon to 6 p.m. each day, rain or shine, per Lidl.",
+          "table_when": "Sat-Sun Dec 12-13, noon-6 p.m.",
+          "answer_when": "Sat-Sun Dec 12-13, noon-6 p.m.",
+          "start_on": "2026-12-12",
+          "end_on": "2026-12-13",
+          "free": true,
+          "free_note": "free entry; treats $1 each",
+          "cost_note": "Free and open to the public, per Lidl.",
+          "kids": [
+            "Photos with Santa (Lidl posts no times or photo cost)",
+            "Kids' activities and live music (no schedule or details posted)",
+            "Hot cocoa in a souvenir cup, waffles and German bratwurst, while supplies last"
+          ],
+          "extra": "Treats are $1 each, which Lidl calls a donation to local food banks.",
+          "watch": "Lidl posts no Santa hours, parking, transit, restroom or stroller notes. The Chantilly market was Dec 5-6.",
+          "observed_on": "2026-12-09",
+          "sources": [
+            {
+              "label": "Lidl US press release: Holiday Markets, Dec 1 (read Dec 9)",
+              "url": "https://mediacenter.lidl.com/pressreleases/2026/lidl-us-holiday-market"
+            },
+            {
+              "label": "Lidl: Holiday Market page (read Dec 9)",
+              "url": "https://www.lidl.com/c/lidl-holiday-market/s10107362"
+            }
+          ],
+          "cost_priced": "A cocoa and a waffle each for 2 adults + 2 kids ≈ $8 (our estimate from Lidl’s $1 price).",
+          "extra_stale": "Treats (check prices on the day)."
         }
       ],
       "snow_links": [
@@ -4692,6 +4731,19 @@
           "name": "Fifth Avenue car-free Sunday",
           "text": "closed to cars, 48th to 57th Street, Sun Dec 13 only, noon-6 p.m.: live entertainment and food, no ticket listed (Fifth Avenue Association, Dec 8 copy).",
           "href": "#fifth-ave-open-street"
+        },
+        {
+          "until": "2026-12-13",
+          "name": "Lidl holiday market",
+          "text": "free entry at the Lidl store in Deer Park, Long Island, Sat-Sun Dec 12-13, noon-6 p.m.: Santa photos, kids' activities, $1 cocoa and waffles (Lidl, read Dec 9). Next: Livingston, NJ, Dec 19-20.",
+          "href": "#lidl-holiday-markets-ny-nj"
+        },
+        {
+          "from": "2026-12-14",
+          "until": "2026-12-20",
+          "name": "Lidl holiday market",
+          "text": "free entry at the Lidl store in Livingston, NJ, Sat-Sun Dec 19-20, noon-6 p.m.: Santa photos, kids' activities, $1 cocoa and waffles (Lidl, read Dec 9).",
+          "href": "#lidl-holiday-markets-ny-nj"
         },
         {
           "until": "2026-12-15",
@@ -6538,6 +6590,70 @@
               "url": "https://nyc.streetsblog.org/2026/12/02/fifth-avenue-holiday-open-street-returns-for-only-six-hours"
             }
           ]
+        },
+        {
+          "id": "lidl-holiday-markets-ny-nj",
+          "name": "Lidl Holiday Markets (Long Island and New Jersey)",
+          "place": "Outside NYC, at Lidl stores in Deer Park (Long Island) and Livingston, NJ",
+          "dates": [
+            {
+              "text": "Deer Park: Sat-Sun Dec 12-13. Livingston: Sat-Sun Dec 19-20.",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Livingston, NJ: Sat-Sun Dec 19-20 (the Deer Park weekend is over).",
+              "from": "2026-12-14",
+              "until": "2026-12-20"
+            },
+            "Noon to 6 p.m. each day, rain or shine, per Lidl."
+          ],
+          "table_when": [
+            {
+              "text": "Deer Park Dec 12-13; Livingston Dec 19-20; noon-6 p.m.",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Livingston Dec 19-20, noon-6 p.m.",
+              "from": "2026-12-14",
+              "until": "2026-12-20"
+            }
+          ],
+          "answer_when": [
+            {
+              "text": "Dec 12-13 (Deer Park) or Dec 19-20 (Livingston), noon-6 p.m.",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Dec 19-20 (Livingston, NJ), noon-6 p.m.",
+              "from": "2026-12-14",
+              "until": "2026-12-20"
+            }
+          ],
+          "start_on": "2026-12-12",
+          "end_on": "2026-12-20",
+          "free": true,
+          "free_note": "free entry; treats $1 each",
+          "cost_note": "Free and open to the public, per Lidl.",
+          "kids": [
+            "Photos with Santa (Lidl posts no times or photo cost)",
+            "Kids' activities and live music (no schedule or details posted)",
+            "Hot cocoa in a souvenir cup, waffles and German bratwurst, while supplies last"
+          ],
+          "extra": "Treats are $1 each, which Lidl calls a donation to local food banks.",
+          "watch": "Addresses: 450 Commack Rd., Deer Park; 599 W Mt. Pleasant Ave. (Route 10), Livingston. Lidl posts no Santa hours, parking, transit, restroom or stroller notes.",
+          "observed_on": "2026-12-09",
+          "sources": [
+            {
+              "label": "Lidl US press release: Holiday Markets, Dec 1 (read Dec 9)",
+              "url": "https://mediacenter.lidl.com/pressreleases/2026/lidl-us-holiday-market"
+            },
+            {
+              "label": "Lidl: Holiday Market page (read Dec 9)",
+              "url": "https://www.lidl.com/c/lidl-holiday-market/s10107362"
+            }
+          ],
+          "cost_priced": "A cocoa and a waffle each for 2 adults + 2 kids ≈ $8 (our estimate from Lidl’s $1 price).",
+          "extra_stale": "Treats (check prices on the day)."
         },
         {
           "id": "times-square-wishing-wall",
