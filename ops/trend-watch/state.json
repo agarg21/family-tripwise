@@ -41,12 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l92a0570cf1a3": "2026-12-09T18:00Z",
-    "t700f044ff87c": "2026-12-09T18:00Z",
-    "l7fa76bcadaf0": "2026-12-09T18:00Z",
-    "t5f8c994531c2": "2026-12-09T18:00Z",
-    "lfb44d2aadb16": "2026-12-09T18:00Z",
-    "t91e1c32f40f5": "2026-12-09T18:00Z",
     "lb3057f62f053": "2026-12-09T19:00Z",
     "t22d090493619": "2026-12-09T19:00Z",
     "l15bfeca28ee3": "2026-12-09T19:00Z",
@@ -428,9 +422,18 @@
     "l24f89c8dd4ad": "2026-12-14T17:00Z",
     "tda17b71aea84": "2026-12-14T17:00Z",
     "l40789844a4cf": "2026-12-14T17:00Z",
-    "tf2f31b8947fa": "2026-12-14T17:00Z"
+    "tf2f31b8947fa": "2026-12-14T17:00Z",
+    "l5584063a6be5": "2026-12-14T18:00Z",
+    "tdcdae5475450": "2026-12-14T18:00Z",
+    "lac91e00dd50f": "2026-12-14T18:00Z",
+    "taee9606642f4": "2026-12-14T18:00Z",
+    "ld18099be3251": "2026-12-14T18:00Z",
+    "tfbde7926c8f3": "2026-12-14T18:00Z"
   },
   "recent": [
+    {"k":"5584063a6be5","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/gwyneth-paltrow-goop-kitchen-nyc-broadway-manhattan/","h":"In 2021, Gwyneth Paltrow's Goop Kitchen started in Santa Monica; now its second NYC spot at 378 Broadway in Tribeca del…","p":"2026-12-09T17:40Z","fs":"2026-12-09T18:04Z","t":"2026-12-09T17:40Z","s":5,"g":{"fit":["city:New York City","topic:santa,christmas market"],"novelty":["published<24h"],"actionable":["price:free"]},"b":["instagram"],"f":"t-aa9b2162b0","pr":"normal"},
+    {"k":"d18099be3251","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/morning-news/jason-mraz-san-diego-holiday/","h":"Jason Mraz to perform new holiday song with San Diego Symphony","p":"2026-12-09T17:26Z","fs":"2026-12-09T18:04Z","t":"2026-12-09T17:26Z","s":8,"g":{"fit":["city:San Diego","topic:holiday,snow"],"novelty":["new","published<24h"],"actionable":["date:dec. 18","place:jacobs park"]},"e":["jacobs park"],"f":"t-527fa65dde","pr":"normal"},
+    {"k":"ac91e00dd50f","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/forbidden-forest-experience-westchester-new-york/","h":"Time is running out to see Harry Potter's Forbidden Forest near NYC, featuring 4,000+ lights and life-sized creatures","p":"2026-12-09T17:16Z","fs":"2026-12-09T18:04Z","t":"2026-12-09T17:16Z","s":6,"g":{"fit":["city:New York City","topic:lights"],"novelty":["first","published<24h"],"actionable":[]}},
     {"k":"8a975356c4f0","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/09/blue-kite-wellness-opens-south-side-office-for-kids-and-families/","h":"Blue Kite Wellness Opens South Side Office For Kids And Families","p":"2026-12-09T17:02Z","fs":"2026-12-09T17:04Z","t":"2026-12-09T17:02Z","s":6,"g":{"fit":["city:Chicago (local outlet)","family:kids"],"novelty":["opens","published<24h"],"actionable":["place:skill building center"]},"e":["skill building center"]},
     {"k":"24f89c8dd4ad","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/san-antonio-texas-satx-zoo-anteater-hogan-birthday-special-celebration-methodist-childrens-hospital-patients-families-december-2026/273-4b81aa70-7c7a-4ac4-9931-70f63da7ab28","h":"San Antonio Zoo's beloved anteater 'Hogan' marks 10th birthday with special celebration","p":"2026-12-09T17:01Z","fs":"2026-12-09T17:04Z","t":"2026-12-09T17:01Z","s":7,"g":{"fit":["city:San Antonio","family:families","topic:zoo"],"novelty":["published<24h"],"actionable":["place:san antonio zoo"]},"e":["san antonio zoo"],"f":"t-09d38b840d","pr":"normal"},
     {"k":"bb46d043a772","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/north-america-only-ice-hotel-90-minute-nyc-40-000/","h":"North America's only ice hotel is a 90-minute trip from NYC — carved from 40,000 tons of snow with outdoor hot tubs","p":"2026-12-09T17:00Z","fs":"2026-12-09T17:04Z","t":"2026-12-09T17:00Z","s":4,"g":{"fit":["city:New York City","topic:snow"],"novelty":["published<24h"],"actionable":[]}},
@@ -459,8 +462,6 @@
     {"k":"cebc80bb203a","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/coastal/mission-beach-venomous-snake/","h":"Rare venomous sea snake washes ashore, prompts warning for San Diego beachgoers","p":"2026-12-09T07:03Z","fs":"2026-12-09T10:04Z","t":"2026-12-09T07:03Z","s":5,"g":{"fit":["city:San Diego","topic:museum"],"novelty":["published<24h"],"actionable":["place:mission beach"]},"e":["mission beach","san diego natural history museum"]},
     {"k":"a0c39edb0258","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/dreamhack-orlando-2027-orange-county-convention-center/74644723","h":"Globetrotting gaming festival DreamHack to make Orlando debut","p":"2026-12-09T01:36Z","fs":"2026-12-09T02:04Z","t":"2026-12-09T01:36Z","s":7,"g":{"fit":["city:Orlando","topic:festival"],"novelty":["debut","first ever","published<24h"],"actionable":["place:orange county convention center"]},"e":["orange county convention center"],"f":"t-8d98206340","pr":"normal"},
     {"k":"1d97755deea5","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/mamdani-rallies-supporters-behind-8b-plan-to-tax-nycs-wealthiest","h":"Mamdani rallies supporters behind $8B plan to tax NYC's wealthiest","p":"2026-12-09T01:27Z","fs":"2026-12-09T02:04Z","t":"2026-12-09T01:27Z","s":6,"g":{"fit":["city:New York City","topic:universal"],"novelty":["published<24h"],"actionable":["place:kings theatre","price:$8"]},"e":["kings theatre"]},
-    {"k":"6327df752195","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/inside-nycs-only-hanukkah-pop-up-bar-in-tribeca/","h":"Inside NYC's only Hanukkah pop-up bar in Tribeca","p":"2026-12-09T01:00Z","fs":"2026-12-09T02:04Z","t":"2026-12-09T01:00Z","s":6,"g":{"fit":["city:New York City","topic:hanukkah,pop up"],"novelty":["first","published<24h"],"actionable":[]}},
-    {"k":"34bcce497d45","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/you-updated-your-will-did-you-update-your-beneficiaries-sponsored/","h":"You updated your will. Did you update your beneficiaries?","p":"2026-12-09T00:00Z","fs":"2026-12-09T00:04Z","t":"2026-12-09T00:00Z","s":7,"g":{"fit":["city:San Antonio","family:families"],"novelty":["first","2026","published<24h"],"actionable":["date:december 8"]},"f":"t-ad3948eb82","pr":"normal"},
-    {"k":"dc2fadd2fa19","c":"New York City","o":"mommypoppins.com","n":"Mommy Poppins","u":"https://mommypoppins.com/new-york-city-kids/weekend-events/things-to-do-in-new-york-city-this-weekend-kids-families","h":"Holiday Shows, PickleBowl, Unsilent Night, and More Things To Do in NYC this Weekend with Kids","p":"2026-12-09T00:00Z","fs":"2026-12-09T15:04Z","t":"2026-12-09T00:00Z","s":9,"g":{"fit":["city:New York City","family:kids","topic:holiday,holidays"],"novelty":["new","published<24h"],"actionable":["date:this weekend"]},"f":"t-4c90027a2c","pr":"normal"}
+    {"k":"6327df752195","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/inside-nycs-only-hanukkah-pop-up-bar-in-tribeca/","h":"Inside NYC's only Hanukkah pop-up bar in Tribeca","p":"2026-12-09T01:00Z","fs":"2026-12-09T02:04Z","t":"2026-12-09T01:00Z","s":6,"g":{"fit":["city:New York City","topic:hanukkah,pop up"],"novelty":["first","published<24h"],"actionable":[]}}
   ]
 }
