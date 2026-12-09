@@ -239,16 +239,14 @@
     },
     {
       "operator": "Norwegian Cruise Line, cruises",
-      "deadline": "50% off: book by Dec 27, 11:59 p.m. ET · onboard credit: book by Dec 7",
+      "deadline": "book by Dec 27, 11:59 p.m. ET",
       "kind": "Cruise sale",
-      "text": "Sale: 50% off all cruises, booked Dec 2 to 27, 2026 (11:59 p.m. ET). All open sailings, every guest in the cabin. Not charters or inaugural sailings. Which fare the 50% comes off isn't stated, and no fares are shown, so we can't total it. Kids as guests 3 and 4 pay $0 fare on select sailings when guests 1 and 2 pay full fare. No child ages stated. Not in Studio or Solo cabins. Whether the 50% off combines with kids sailing free isn't stated. Onboard credit on select sailings, booked Dec 2 to 7: $50 to $750 a cabin, by cabin type and length, for guests 1 and 2. Only Balcony cabins and up, 4+ nights. Not Inside or Oceanview. Service charges are extra. Ask for a quote for 2 adults + 2 kids in one cabin, with taxes, fees and port charges for all 4.",
+      "text": "Sale: 50% off all cruises, booked Dec 2 to 27, 2026 (11:59 p.m. ET). All open sailings, every guest in the cabin. Not charters or inaugural sailings. Which fare the 50% comes off isn't stated, and no fares are shown, so we can't total it. Kids as guests 3 and 4 pay $0 fare on select sailings when guests 1 and 2 pay full fare. No child ages stated. Not in Studio or Solo cabins. Whether the 50% off combines with kids sailing free isn't stated. Service charges are extra. Ask for a quote for 2 adults + 2 kids in one cabin, with taxes, fees and port charges for all 4.",
       "lines": [
         "Sale: 50% off all cruises, booked Dec 2 to 27, 2026 (11:59 p.m. ET). All open sailings, every guest in the cabin. Not charters or inaugural sailings.",
         "Which fare the 50% comes off isn't stated, and no fares are shown, so we can't total it.",
         "Kids as guests 3 and 4 pay $0 fare on select sailings when guests 1 and 2 pay full fare. No child ages stated. Not in Studio or Solo cabins.",
         "Whether the 50% off combines with kids sailing free isn't stated.",
-        "Onboard credit on select sailings, booked Dec 2 to 7: $50 to $750 a cabin, by cabin type and length, for guests 1 and 2.",
-        "Only Balcony cabins and up, 4+ nights. Not Inside or Oceanview.",
         "Service charges are extra. Ask for a quote for 2 adults + 2 kids in one cabin, with taxes, fees and port charges for all 4."
       ],
       "source_label": "Norwegian promotion terms",
