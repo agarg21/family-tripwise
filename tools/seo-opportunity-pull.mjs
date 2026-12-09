@@ -42,7 +42,7 @@ function preflight(input) {
     keywords: taskStrings(ownData(input, "keywords"), 200, true),
     serp_keywords: taskStrings(ownData(input, "serp_keywords"), 12, false),
     // Optional competitor domains (Conditions Now Q20, owner 2026-12-09): Labs domain overview + top ranked keywords each.
-    domains: Object.hasOwn(input, "domains") ? taskStrings(ownData(input, "domains"), 6, false) : Object.freeze([]),
+    domains: Object.hasOwn(input, "domains") ? taskStrings(ownData(input, "domains"), 5, false) : Object.freeze([]),
   });
   if (batch.domains.some((d) => !/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(d))) throw new Error("Invalid research domain");
   if (!Number.isFinite(batch.prior_spend_usd) || batch.prior_spend_usd < 0 || ![5, APPROVED_CUMULATIVE_CEILING_USD].includes(batch.cumulative_ceiling_usd)) throw new Error("Invalid authorized research budget");
