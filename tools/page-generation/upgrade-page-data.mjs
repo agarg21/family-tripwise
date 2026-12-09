@@ -1157,9 +1157,9 @@ export const activityPages = {
     frontComparisonClass: "sd-teen-glance sd-toddler-glance",
     baseReplacements: [
       ["<h1>Things to do in San Diego with toddlers</h1>", "<h1>Things to Do in San Diego With Toddlers: Naps, Strollers, Beaches and Short Stops</h1>"],
-      ["<p>Compare short-session activities by nap timing, stroller and bathroom logistics, weather backup, and how easily the family can leave.</p>", "<p>One short outing each morning, then a nap. Family of 4 (2 adults, kids 3 and 5), tickets-only estimate: Mission Bay free · Children's Museum ≈ $90 · San Diego Zoo ≈ $292.</p>"],
+      ["<p>Compare short-session activities by nap timing, stroller and bathroom logistics, weather backup, and how easily the family can leave.</p>", "<p>One outing each morning, then a nap. Family of 4 (2 adults, kids 3 and 5), ticket estimate: Mission Bay free · Children's Museum ≈ $90 · Zoo ≈ $292.</p>"],
       ["<strong>Source note:</strong> Official venue links are below. Age, duration, access, nap, and route labels are Family Tripwise planning estimates; confirm current conditions before going.", "<strong>Source note:</strong> Official links are below. Stroller, nap and route notes are our planning estimates."],
-      ["<p><strong>Last updated:</strong> July 20, 2026</p>", "<p><strong>Ticket prices checked:</strong> November 1, 2026 <span aria-hidden=\"true\">·</span> <strong>Free-entry and venue facts checked:</strong> July 31, 2026 (Coronado beach July 13)</p>"]
+      ["<p><strong>Last updated:</strong> July 20, 2026</p>", "<p><strong>Ticket prices checked:</strong> December 4, 2026 (zoo December 7) <span aria-hidden=\"true\">·</span> <strong>Free-entry and park facts checked:</strong> December 8, 2026 (Coronado beach July 13; its page did not load December 9)</p>"]
     ],
     title: "Things to Do in San Diego With Toddlers: Naps, Strollers, Beaches and Short Stops",
     seoTitle: "Things to Do in San Diego With Toddlers: 6 Picks Around Naps", // R1 step 2: <title> ≤60 chars; H1 keeps title
@@ -1174,7 +1174,7 @@ export const activityPages = {
       ["Birch Aquarium plan your visit", "https://aquarium.ucsd.edu/plan-your-visit"],
       ["The New Children's Museum visit", "https://thinkplaycreate.org/visit/"],
       ["Fleet Science Center hours and admission", "https://www.fleetscience.org/hours-admission"],
-      ["Balboa Park visitor info", "https://balboapark.org/plan-your-visit/"],
+      ["Balboa Park FAQs (no park admission, stroller-friendly paths)", "https://balboapark.org/balboa-park-faqs/"],
       ["City of San Diego: Mission Bay Park", "https://www.sandiego.gov/park-and-recreation/parks/regional/missionbay"],
       ["City of Coronado: Coronado Beach", "https://www.coronado.ca.us/244/Coronado-Beach"],
       ["Flagship Coronado ferry routes and schedules (operator)", "https://www.flagshipsd.com/cruises/flagship-ferry"],
@@ -1213,7 +1213,7 @@ export const activityPages = {
       ["Mission Bay", "Toddlers get open-ended sand and water play without a fixed attraction schedule.", "Best for babies through preschoolers when adults verify the exact bayfront spot.", "Gear load, sun, water conditions, and sandy stroller frustration.", "Arrive early, keep the session short, and leave before lunch pressure builds.", "Use your hotel or beach facilities as the bathroom plan.", "Check beach status, parking and shade.", "A nap and pool rather than another major attraction."],
       ["San Diego Zoo bus tour", "Toddlers get animal payoff without walking every path.", "Best for toddlers who can handle a bus ride and short viewing stops.", "The zoo is too big if adults chase completion.", "Start with the bus tour, then choose one animal zone.", "Food/restrooms are inside, but do not wait until urgent.", "Buy ahead in busy periods.", "A playground or hotel reset."],
       ["Birch Aquarium", "Toddlers like the tanks and manageable size.", "Best for toddlers and preschoolers.", "It may be over quickly, which is fine if planned as a short stop.", "Plan on about 90 minutes.", "Verify food/restroom setup for the day.", "Check ticket windows.", "La Jolla Shores, not a long Cove hike."],
-      ["The New Children's Museum", "Hands-on installations give younger children an indoor stop Downtown.", "Best for toddlers through early elementary kids.", "Weekly hours or event closures can change; closed Tuesdays when read November 1.", "Use it for a morning, then leave for lunch and a nap.", "Plan lunch nearby and check restrooms and stroller rules on arrival.", "Check hours and closures.", "A hotel nap rather than another attraction."],
+      ["The New Children's Museum", "Hands-on installations give younger children an indoor stop Downtown.", "Best for toddlers through early elementary kids.", "Weekly hours or event closures can change; closed Tuesdays when read December 4.", "Use it for a morning, then leave for lunch and a nap.", "Plan lunch nearby and check restrooms and stroller rules on arrival.", "Check hours and closures.", "A hotel nap rather than another attraction."],
       ["Balboa Park playground / gardens", "Toddlers get movement without a full paid attraction.", "Best for toddlers who need a reset.", "The park can sprawl if you wander without a plan.", "Choose one playground/garden area and stop.", "Check restrooms nearby.", "No booking.", "The zoo bus tour or one short museum."],
       ["Coronado beach walk", "Toddlers like the simpler beach-town pace.", "Best for older toddlers and preschoolers.", "Bridge/ferry logistics can add friction.", "Use it when you want a calmer half day.", "Plan snacks and bathrooms before beach time.", "Check ferry timing (no child fare shown when read) or parking if driving.", "An early dinner or ferry ride."]
     ],
