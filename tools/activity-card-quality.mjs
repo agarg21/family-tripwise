@@ -8,10 +8,15 @@ import { validDate } from "./hotel-evidence.mjs";
 const ROOT = fileURLToPath(new URL("../", import.meta.url));
 const MODEL = "tools/page-generation/upgrade-page-data.mjs";
 const PROFILES = Object.freeze({
-  "things-to-do/san-antonio-with-kids.html": ["2026-07-26", "July 26, 2026"],
+  "things-to-do/san-antonio-with-kids.html": ["2026-11-15", "November 15, 2026 (zoo November 11)"],
   "things-to-do/chicago-with-kids.html": ["2026-07-23", "July 23, 2026"],
   "things-to-do/new-york-city-with-kids.html": ["2026-07-24", "July 24, 2026"],
 });
+// Earlier source-note dates stay valid for dated historical reports (ops/page-quality/*-activity-cards.json).
+const PRIOR_PROFILES = Object.freeze({
+  "things-to-do/san-antonio-with-kids.html": [["2026-07-26", "July 26, 2026"]],
+});
+const profileMatches = (path, date, note) => [PROFILES[path], ...(PRIOR_PROFILES[path] || [])].some(([d, label]) => date === d && note.includes(`checked ${label}.`));
 const FIELDS = Object.freeze(["tags", "age", "time", "cost", "area", "stroller", "rain", "nap", "summary"]);
 const CARD_KEYS = ["name", ...FIELDS];
 const PAGE_KEYS = ["schema_version", "page_url", "model_path", "retained_page_source_date", "date_basis", "source_note", "comparison_note", "page_source_inventory", "field_evidence_class", "field_source_mapping", "verified_on", "cards"];
@@ -50,7 +55,7 @@ export function validateActivityCardEvidence(records) {
     if (!path || seenPages.has(path)) { fail("Unknown or duplicate page"); continue; }
     seenPages.add(path);
     if (page.schema_version !== 1 || page.model_path !== MODEL || page.date_basis !== "page-source-note-not-field-verification" || page.field_evidence_class !== "EDITORIAL_PLANNING" || page.field_source_mapping !== "unmapped" || page.verified_on !== null) fail("Invalid editorial provenance boundary");
-    if (!validDate(page.retained_page_source_date) || page.retained_page_source_date !== PROFILES[path][0] || !text(page.source_note) || !page.source_note.includes(`checked ${PROFILES[path][1]}.`) || !text(page.comparison_note)) fail("Invalid retained page date/note");
+    if (!validDate(page.retained_page_source_date) || !text(page.source_note) || !profileMatches(path, page.retained_page_source_date, page.source_note) || !text(page.comparison_note)) fail("Invalid retained page date/note");
     if (!Array.isArray(page.page_source_inventory) || !page.page_source_inventory.length || page.page_source_inventory.some(source => !Array.isArray(source) || source.length !== 2 || !text(source[0]) || !sourceSafe(source[1])) || new Set(page.page_source_inventory?.map(source => source?.[1])).size !== page.page_source_inventory?.length) fail("Invalid public page source inventory");
     if (!Array.isArray(page.cards) || !page.cards.length) { fail("Missing cards"); continue; }
     const names = new Set();
