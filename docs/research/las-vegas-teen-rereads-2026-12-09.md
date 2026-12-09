@@ -10,3 +10,5 @@ Official pages read once each on 2026-12-09 (WebFetch; extracted facts only).
 | MGM pages (Bellagio Conservatory/fountains, Big Apple Coaster) | Not fetched: mgmresorts.com search rejected Dec 8 and returned nothing Dec 9 (no retry) | Stay labelled "last read July 22". |
 
 Lead closed same run: trend flag t-09d38b840d (KENS 5, San Antonio Zoo anteater Hogan's 10th birthday with Methodist Children's Hospital patients and families). KENS page fetch not granted (no retry); sazoo.org search shows no Hogan event page. Headline frames a hospital-patient celebration, not a public outing; no card.
+
+Date basis: the BLM overview is a stored copy retrieved 2026-12-09 00:41 UTC (Dec 8 evening ET); the page labels the read by its UTC retrieval date, Dec 9. The AREA15 Level 1 page (Dec 9) restates the under-18 accompaniment rule, so the header "visit rules checked Dec 9" covers it.
