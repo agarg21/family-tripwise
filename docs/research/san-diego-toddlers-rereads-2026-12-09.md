@@ -5,6 +5,7 @@ Page: site/things-to-do/san-diego-with-toddlers.html. Replaces the "Ticket price
 | Source | Observed value | Read | Change vs previous |
 |---|---|---|---|
 | zoo.sandiegozoo.org/tickets | 1-Day $78 ages 12+, $68 ages 3-11; Value Days $73 / $63 (select days, online) | Dec 7 copy (docs/research/sd-zoo-safari-reread-2026-12-08.md) | Unchanged vs Nov 1 (≈ $292; ≈ $272 Value Days) |
+| zoo.sandiegozoo.org/plan-your-visit | Access facts behind the editorial "Moderate: steep grades" stroller cell | Dec 3 (docs/research/sd-zoo-hours-2026-12-03.md) | Unchanged |
 | aquarium.ucsd.edu/plan-your-visit | Online $34.95 13+, $29.95 3-12; walk-up $39.95 / $34.95; complimentary 3-hour parking, limited | Dec 4 (docs/research/sd-kids-ticket-prices-2026-12-04.md) | Unchanged |
 | thinkplaycreate.org/visit/ | $25 adults, $20 children 1+, under 1 free; closed Tuesdays | Dec 4 (same) | Unchanged |
 | fleetscience.org/hours-admission | $29.95 13+, $24.95 3-12 | Dec 4 (same) | Unchanged |

@@ -1157,7 +1157,7 @@ export const activityPages = {
     frontComparisonClass: "sd-teen-glance sd-toddler-glance",
     baseReplacements: [
       ["<h1>Things to do in San Diego with toddlers</h1>", "<h1>Things to Do in San Diego With Toddlers: Naps, Strollers, Beaches and Short Stops</h1>"],
-      ["<p>Compare short-session activities by nap timing, stroller and bathroom logistics, weather backup, and how easily the family can leave.</p>", "<p>One outing each morning, then a nap. Family of 4 (2 adults, kids 3 and 5), ticket estimate: Mission Bay free · Children's Museum ≈ $90 · Zoo ≈ $292.</p>"],
+      ["<p>Compare short-session activities by nap timing, stroller and bathroom logistics, weather backup, and how easily the family can leave.</p>", "<p>One outing each morning, then a nap. Family of 4 (2 adults, kids 3 and 5), ticket estimate: Mission&nbsp;Bay&nbsp;free&nbsp;· Children's&nbsp;Museum&nbsp;≈&nbsp;$90&nbsp;· Zoo&nbsp;≈&nbsp;$292.</p>"],
       ["<strong>Source note:</strong> Official venue links are below. Age, duration, access, nap, and route labels are Family Tripwise planning estimates; confirm current conditions before going.", "<strong>Source note:</strong> Official links are below. Stroller, nap and route notes are our planning estimates."],
       ["<p><strong>Last updated:</strong> July 20, 2026</p>", "<p><strong>Ticket prices checked:</strong> December 4, 2026 (zoo December 7) <span aria-hidden=\"true\">·</span> <strong>Free-entry and park facts checked:</strong> December 8, 2026 (Coronado beach July 13; its page did not load December 9)</p>"]
     ],
