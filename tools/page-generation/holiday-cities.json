@@ -217,6 +217,36 @@
           }
         },
         {
+          "id": "march-of-the-toys",
+          "name": "Meet the Brass: March of the Toys (San Diego Symphony, ages 0-5)",
+          "place": "Jacobs Music Center, downtown San Diego",
+          "dates": "Sat Dec 12 at 10 a.m. and 11:30 a.m.",
+          "table_when": "Sat Dec 12, 10 and 11:30 a.m.",
+          "answer_when": "Sat Dec 12, 10 or 11:30 a.m.",
+          "start_on": "2026-12-12",
+          "end_on": "2026-12-12",
+          "free": false,
+          "cost_note": "The symphony's event page showed no ticket price on Dec 9 (price shown as \"--\"); check live. Every person needs a ticket, babies in arms too. Seating is general admission.",
+          "kids": [
+            "A 30-minute, sensory-friendly brass concert made for ages 0 to 5",
+            "Arrive early for crafts and hands-on instrument exploration before the show"
+          ],
+          "extra_label": "Before you go",
+          "extra": "Everyone needs a ticket, babies in arms too. A quiet room, sensory kits (on request) and social stories are offered. Parking is through Ace Parking's page for this concert.",
+          "watch": "No stroller rules or parking rate posted on the event page.",
+          "observed_on": "2026-12-09",
+          "sources": [
+            {
+              "label": "San Diego Symphony: Meet the Brass: March of the Toys (read Dec 9)",
+              "url": "https://www.sandiegosymphony.org/performances/meet-the-brass-march-sk/"
+            },
+            {
+              "label": "San Diego Symphony 2026-27 kids and family concerts release (Feb 13, read Dec 9)",
+              "url": "https://www.sandiegosymphony.org/media/dn2iy0ej/san-diego-symphony-2026-27-symphony-kids-and-family-concerts-announce.pdf"
+            }
+          ]
+        },
+        {
           "id": "parade-of-lights",
           "name": "San Diego Bay Parade of Lights",
           "place": "Embarcadero and Coronado waterfront",
@@ -1002,6 +1032,12 @@
       ],
       "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card.",
       "news": [
+        {
+          "until": "2026-12-12",
+          "name": "March of the Toys for ages 0-5",
+          "text": "Sat Dec 12 at 10 or 11:30 a.m. A 30-minute, sensory-friendly symphony brass concert for little kids, with crafts before. No prices posted Dec 9.",
+          "href": "#march-of-the-toys"
+        },
         {
           "until": "2026-12-20",
           "name": "Noel Noel at the Rady Shell",
