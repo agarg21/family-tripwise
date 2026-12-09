@@ -38,7 +38,8 @@ test("keeps one canonical, indexable five-area San Antonio stay page", () => {
   assert.match(html, /<link rel="canonical" href="https:\/\/familytripwise\.com\/where-to-stay\/san-antonio-with-kids\.html">/);
   assert.doesNotMatch(html, /<meta[^>]+name="robots"[^>]+noindex/i);
   assert.equal((sitemap.match(/https:\/\/familytripwise\.com\/where-to-stay\/san-antonio-with-kids\.html/g) || []).length, 1);
-  assert.match(html, /Area and transport sources checked:<\/strong> November 7-9, 2026 \(other linked VIA, DoSeum and zoo pages: July 26, 2026\)/);
+  assert.match(html, /Area and transport sources checked:<\/strong> November 7-9, 2026 \(DoSeum and zoo visit pages: December 8, 2026\)/);
+  assert.doesNotMatch(html, /July 26, 2026/); // G13 rank 11: no undated-renewal of the July link-only label
   assert.match(html, /Downtown area page read November 9, 2026: it calls the River Walk “our most popular attraction”/);
   assert.match(html, /suggests walking the River Walk(&#39;|'|&rsquo;|’)s Museum Reach to Pearl \(read Nov 8\)/);
   assert.equal((html.match(/<tbody>[\s\S]*?<\/tbody>/)?.[0].match(/<tr>/g) || []).length, 5);
@@ -89,8 +90,9 @@ test("aligns visible FAQ, schema, image attribution, sources, and cluster routes
     "san-antonio-family-hotels.html",
     "san-antonio-with-teens.html",
     "family-itinerary/san-antonio-with-kids.html",
-    "www.viainfo.net/trip-planning/",
-    "www.viainfo.net/how-to-ride/",
+    "www.viainfo.net/fares/",
+    "thedoseum.org/plan-your-visit",
+    "DoSeum parking and the zoo garage are free",
     "thesanantonioriverwalk.com/plan-your-trip/maps/",
     "neighborhood-guide/la-cantera-district/",
     "The_San_Antonio_River_Walk.jpg",
