@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; every 4 hours from 2026-12-08 (hourly 2026-10-27 to 2026-12-08 10:00 ET for the Black Friday window); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-09 transactions=0
-run: {id: 2026-12-09T05:03:55Z, started_at: 2026-12-09T05:03:55Z}
+today: 2026-12-09 transactions=1
+run: none
 last_public_release: af3ed000 12-09 04:2xZ: G13 rank 13 SA teens Dec 8 linked-page reads (live)
 active: none
 
@@ -30,8 +30,8 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 in 12-04 snapshot (205 page rows) | ≥7 |
 
 ## Last run
+- 12-09 05:04Z G16 row 11 LEGOLAND CA decision (no release): package page re-read Dec 9: Sleepover gone; "Save up to 25% on Holiday Stays" from $129 pp/night, stays to Jan 3, no party/date basis or 25% baseline. From-price vs Christmas-week quote is not like for like: no card; LEGOLAND closed for row 11 unless a dated Dec 26-Jan 3 price posts (docs/research/legoland-ca-holiday-package-reread-2026-12-09.md). NEXT: G13 rank 14 SD itinerary; row 11 other leads (Great Wolf dated rate, Six Flags/SeaWorld, Beaches/Sandals Jan sales).
 - 12-09 04:04Z G13 rank 13 SA with teens (live af3ed000): July 27 linked-pages line replaced by Dec 8 reads (Six Flags accessibility, Alamo free entry, NPS hours (link swapped from basicinfo), Visit SA teen itinerary); 4 fold paragraphs <=30 words. Integrity PASS_WITH_P3, persona 3.67 guide (clarity 4/4/4), design 4.0. NEXT: G16 row 11 LEGOLAND CA (ticket re-read from Dec 14); G13 rank 14.
 - 12-09 03:04Z G13 rank 12 LV itinerary (live d95d6a59): July 23 route-source date gone: Visit Las Vegas guide (Bellagio "completely free", Dec 5 update) + High Roller FAQ (30-min ride; no $/hours) read Dec 8; trust line + cost basis ≤30 words (0 long paras above fold); Red Rock overview link-only. Integrity PASS_WITH_P3 (c2; P2 Bellagio schedule line fixed), persona 3.83 guide (clarity 4/4/4), design 4.0. Trend t-8d98206340 (DreamHack Orlando 2027) closed: 2027 gaming expo, not a holiday family outing. NEXT: G16 row 11 LEGOLAND CA from Dec 9 ET; G13 rank 13.
 - 12-09 02:04Z G13 rank 11 SA where-to-stay (live 7310a7cf): July 26 link-only label gone; DoSeum plan-your-visit + zoo /visit read Dec 8 (free parking; $18 1+, closed Tue; zoo "as low as" $8); 2 unread VIA links removed (sources 623->621); caveat 25 words. Integrity PASS_WITH_P3, persona 4.17 guide (clarity 4/5/4), design 4.0. Trend t-8d98206340 (DreamHack Orlando 2027) pending. NEXT: trend flag; G16 row 11 LEGOLAND CA from Dec 9; G13 rank 12.
 - 12-09 01:04Z G13 rank 10 SA itinerary (live 0d8d0e83): July 27 "other sources" replaced by dated facts: Witte hours/café/yearless Dec 22-25 notice + GO RIO 35 min, daily 10-10 (Dec 8 reads), Missions free (fee page), Alamo hours, Hemisfair, Missions hours, caverns 75-min tour (Nov 15 reads); cost basis 59 -> 24 words. Integrity PASS_WITH_P3, persona 4.17 guide (clarity 4/5/4), design 4.0. NEXT: G16 row 11 LEGOLAND CA from Dec 9 ET; G13 rank 11.
-- 12-09 00:04Z G13 rank 9 SA family hotels (live 4340e1b2): official pages Dec 8 (Wild Oak, Home2, Drury, Contessa, Marriott Rivercenter) + stored copies Oct 23-Dec 1 (Embassy, Homewood, La Cantera, JW); per-card date lines; Hilton/Drury/Contessa/Marriott parking + fee facts; Embassy "rooftop" dropped; Wild Oak 3BR sleeps 12. Integrity PASS_WITH_P3, persona 4.1 guide (clarity 4/5/4), design 4.0. Trend t-ad3948eb82 (sponsored wills article) closed. NEXT: G16 row 11 LEGOLAND CA from Dec 9; G13 rank 10.
