@@ -2977,7 +2977,7 @@ export const teenPages = {
       ["<h1>Things to do in San Diego with teens</h1>", "<h1>Things to Do in San Diego With Teens: Coast, Zoo, Museums and Rainy-Day Plans</h1>"],
       ["<p>Compare coast, zoo, museum, ferry, and weather-backup options by teen interest, route friction, time, and mixed-age fit.</p>", "<p>Family of 4 (2 adults, 2 teens 13-16), tickets-only estimate: La Jolla coast free · SeaWorld from ≈ $240 · San Diego Zoo ≈ $312.</p>"],
       ["<strong>Source note:</strong> Official venue links are below. Age, duration, access, nap, and route labels are Family Tripwise planning estimates; confirm current conditions before going.", "<strong>Source note:</strong> Official links are below. Route and access notes are our planning estimates."],
-      ["<p><strong>Last updated:</strong> July 20, 2026</p>", "<p><strong>Ticket prices checked:</strong> December 4, 2026 (zoo December 7, SeaWorld December 9) <span aria-hidden=\"true\">·</span> <strong>Coast, beach and zoo visit facts checked:</strong> December 8-9, 2026</p>"]
+      ["<p><strong>Last updated:</strong> July 20, 2026</p>", "<p><strong>Ticket prices checked:</strong> December 4, 2026 (zoo December 7, SeaWorld December 9) <span aria-hidden=\"true\">·</span> <strong>La Jolla Cove, Mission Bay and zoo bus-tour facts checked:</strong> December 8-9, 2026</p>"]
     ],
     title: "Things to Do in San Diego With Teens: Coast, Zoo, Museums and Rainy-Day Plans",
     seoTitle: "Things to Do in San Diego With Teens: 8 Picks by Trip Style", // R1 step 2: <title> ≤60 chars; H1 keeps title
