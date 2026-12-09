@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; every 4 hours from 2026-12-08 (hourly 2026-10-27 to 2026-12-08 10:00 ET for the Black Friday window); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-09 transactions=1
-run: none
+run: {id: 2026-12-09T06:04:08Z, started_at: 2026-12-09T06:04:08Z}
 last_public_release: af3ed000 12-09 04:2xZ: G13 rank 13 SA teens Dec 8 linked-page reads (live)
 active: none
 
