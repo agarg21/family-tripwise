@@ -70,6 +70,41 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-cc1e54bd22",
+      "city": "San Antonio",
+      "title": "Trans-Siberian Orchestra's Al Pitrelli talks Christmas, prog and longevity ahead of SA shows",
+      "links": [
+        {
+          "outlet": "San Antonio Current",
+          "url": "https://www.sacurrent.com/music/trans-siberian-orchestras-al-pitrelli-talks-christmas-prog-and-longevity-ahead-of-sa-shows/",
+          "published": "2026-12-09T18:22Z"
+        }
+      ],
+      "first_seen": "2026-12-09T18:52Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:christmas,holiday"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:saturday",
+          "place:san antonio's frost bank center"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "holiday",
+        "first"
+      ],
+      "score": 8,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
