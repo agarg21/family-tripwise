@@ -4688,6 +4688,12 @@
       ],
       "news": [
         {
+          "until": "2026-12-13",
+          "name": "Fifth Avenue car-free Sunday",
+          "text": "closed to cars, 48th to 57th Street, Sun Dec 13 only, noon-6 p.m.: live entertainment and food, no ticket listed (Fifth Avenue Association, Dec 8 copy).",
+          "href": "#fifth-ave-open-street"
+        },
+        {
           "until": "2026-12-15",
           "name": "Elf Experience",
           "text": "a 40-minute walk-through of Elf movie rooms (Candy Cane Forest, Santa's Workshop) at Rockefeller Center, daily 10 a.m.-10 p.m. to Jan 18. No ticket prices posted; under-3s free, no strollers inside (official site, Dec 7 copy).",
@@ -6500,6 +6506,36 @@
             {
               "label": "Secret NYC, Dec 2 headline only, article not read (third party)",
               "url": "https://secretnyc.co/gansevoort-forest-meatpacking-holidays/"
+            }
+          ]
+        },
+        {
+          "id": "fifth-ave-open-street",
+          "name": "Fifth Avenue Holiday Open Streets (car-free)",
+          "place": "Fifth Avenue from 48th to 57th Street, Midtown Manhattan (by Rockefeller Center and Saks)",
+          "dates": "Sunday, Dec 13, 2026, noon to 6 p.m. The one date the Fifth Avenue Association lists.",
+          "table_when": "Sun Dec 13, noon-6 p.m.",
+          "answer_when": "Sun Dec 13, noon-6 p.m.",
+          "start_on": "2026-12-13",
+          "end_on": "2026-12-13",
+          "free": true,
+          "free_note": "open street, no ticket listed",
+          "cost_note": "No ticket listed: it's an open street, and the Fifth Avenue Association's page lists no ticket, cost or booking.",
+          "kids": [
+            "Nine blocks of Fifth Avenue closed to cars, near the Rockefeller Center tree",
+            "Live entertainment, food and drinks, and brand experiences, per the organizer (no kids' activities listed)"
+          ],
+          "extra": "Food, drinks and shopping.",
+          "watch": "The organizer posts no stroller or restroom notes and says more details are coming. Nearest subway: 47-50 St Rockefeller Ctr (B, D, F, M), 5 Av/53 St (E, M), 5 Av/59 St (N, R, W). Streetsblog (third party, Dec 2) reports no City Hall or DOT announcement yet.",
+          "observed_on": "2026-12-08",
+          "sources": [
+            {
+              "label": "Fifth Avenue Association: Fifth Avenue Holiday Open Streets 2026 (stored copy Dec 8)",
+              "url": "https://fifthavenue.nyc/holiday-open-streets-2026"
+            },
+            {
+              "label": "Streetsblog NYC, Dec 2 (third party)",
+              "url": "https://nyc.streetsblog.org/2026/12/02/fifth-avenue-holiday-open-street-returns-for-only-six-hours"
             }
           ]
         },
