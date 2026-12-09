@@ -1,4 +1,87 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": []
+  "flags": [
+    {
+      "source_id": "atlantis-fall-into-paradise",
+      "operator": "Atlantis Paradise Island",
+      "url": "https://www.atlantisbahamas.com/fall-into-paradise-offer",
+      "check_id": "atlantis-bahamas-fall-into-paradise",
+      "kind": "changed",
+      "detected_at": "2026-12-09T05:55:04.456Z",
+      "previous_headline": "Atlantis Bahamas Special Offers",
+      "headline": "Atlantis Bahamas Special Offers",
+      "added": [
+        "Unwrap Holiday Savings:",
+        "Save up to 30% + Enjoy up to $500 in Resort Credits.",
+        "Holiday Savings"
+      ],
+      "removed": [
+        "Cyber Week Sale"
+      ],
+      "added_count": 3,
+      "removed_count": 1
+    },
+    {
+      "source_id": "atlantis-cyber-sale",
+      "operator": "Atlantis Paradise Island",
+      "url": "https://www.atlantisbahamas.com/offers/cyber-sale",
+      "check_id": "atlantis-bahamas-cyber-sale-2026",
+      "kind": "changed",
+      "detected_at": "2026-12-09T05:55:06.574Z",
+      "previous_headline": "Cyber Week Sale | Atlantis Bahamas",
+      "headline": "Holiday Savings | Atlantis Bahamas",
+      "added": [
+        "Unwrap Holiday Savings:",
+        "Save up to 30% + Enjoy up to $500 in Resort Credits.",
+        "Holiday Savings",
+        "Resort Credit is only applicable to new reservations booked under the “Holiday Savings” offer for stays at The Coral, The Royal, The Reef, and Harborside.",
+        "Resort Credit is only applicable to new reservations booked under the “Holiday Savings” offer for stays at The Cove.",
+        "Stay 4-nights, and receive $300 resort credit, stay 5-nights, and receive $350 resort credit, stay 6-nights and receive $400 resort credit, stay 7-nights and r…"
+      ],
+      "removed": [
+        "Discover Paradise & Save",
+        "25% off PLAYTIME WITH DOLPHINS!",
+        "25% OFF SWIM & WONDER",
+        "25% Off Snorkel the Ruins of Atlantis!",
+        "UNFORGETTABLE FAMILY FUN, NOW 25% OFF",
+        "Save on Crush and Atlantis Kids Adventures",
+        "25% OFF round of golf",
+        "25% off Mandara Spa Service"
+      ],
+      "added_count": 6,
+      "removed_count": 16
+    },
+    {
+      "source_id": "great-wolf-november-web-sale",
+      "operator": "Great Wolf Lodge",
+      "url": "https://greatwolf.com/sandusky/deals/november-web-sale",
+      "check_id": "great-wolf-lodge-november-web-sale",
+      "kind": "changed",
+      "detected_at": "2026-12-09T05:55:13.719Z",
+      "previous_headline": "Find The Best Deals For Your Pack in Sandusky, OH",
+      "headline": "Find The Best Deals For Your Pack in Sandusky, OH",
+      "added": [
+        "Special offer for members of any auto or vehicle club!"
+      ],
+      "removed": [],
+      "added_count": 1,
+      "removed_count": 0
+    },
+    {
+      "source_id": "great-wolf-early-black-friday-sale",
+      "operator": "Great Wolf Lodge",
+      "url": "https://www.greatwolf.com/poconos/deals/early-black-friday-sale",
+      "check_id": "great-wolf-lodge-early-black-friday-sale",
+      "kind": "changed",
+      "detected_at": "2026-12-09T05:55:15.949Z",
+      "previous_headline": "Find The Best Deals For Your Pack in Poconos, PA",
+      "headline": "Find The Best Deals For Your Pack in Poconos, PA",
+      "added": [
+        "Special offer for members of any auto or vehicle club!"
+      ],
+      "removed": [],
+      "added_count": 1,
+      "removed_count": 0
+    }
+  ]
 }

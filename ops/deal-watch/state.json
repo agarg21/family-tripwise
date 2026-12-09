@@ -383,33 +383,37 @@
       "source_sig": "2aa6730b6f942847",
       "status": "ok",
       "headline": "Atlantis Bahamas Special Offers",
-      "signal_hash": "124f0b93eac53ff93ca3ae2202ba4f11",
-      "set_hash": "19fac2c52a59412c8caad9fac58eb811",
+      "signal_hash": "df42da4ee34753c666f86012bff88693",
+      "set_hash": "56caa659c10d57b33554ed4a9b09739a",
       "signal": [
+        "Unwrap Holiday Savings:",
+        "Save up to 30% + Enjoy up to $500 in Resort Credits.",
+        "Book Now",
         "Curated stays with exclusive savings",
         "Featured Offer",
         "Save up to 30% + Enjoy up to $500 in Resort Credits",
-        "Book Now",
         "Save Up to 30% at The Cove and a $300 resort credit",
         "Flight + Hotel: Save Up to 40% + Complimentary Daily Breakfast for Two",
         "Book your flight and hotel together through Atlantis and enjoy up to 40% savings, plus complimentary daily breakfast for two, so every morning in paradise star…",
         "Worry Free Hurricane Guarantee",
-        "Cyber Week Sale"
+        "Holiday Savings"
       ],
-      "line_hashes": "cd95b1bb d1c7f69c 35fde5e9 1016c81a 1e90f156 e0705f92 4ed9c925 31baef5c ac83cdb1",
+      "line_hashes": "2af81e38 c95daace 1016c81a cd95b1bb d1c7f69c 35fde5e9 1e90f156 e0705f92 4ed9c925 31baef5c 1f5e28bc",
       "first_seen_at": "2026-10-29T18:59:59.192Z",
-      "changed_at": "2026-12-03T19:38:59.613Z"
+      "changed_at": "2026-12-09T05:55:04.456Z"
     },
     "atlantis-cyber-sale": {
       "url": "https://www.atlantisbahamas.com/offers/cyber-sale",
       "source_sig": "b0625acd65a49ac9",
       "status": "ok",
-      "headline": "Cyber Week Sale | Atlantis Bahamas",
-      "signal_hash": "071d4c34df78d35e12b6e22f542e7591",
-      "set_hash": "7e3f7aa90f1f1ae2e9f25f0ca88567e4",
+      "headline": "Holiday Savings | Atlantis Bahamas",
+      "signal_hash": "3a552173950ac079a85d7c360e3b51da",
+      "set_hash": "22f7c516a3e32ad52402a1bda57db16b",
       "signal": [
+        "Unwrap Holiday Savings:",
+        "Save up to 30% + Enjoy up to $500 in Resort Credits.",
         "Book Now",
-        "Discover Paradise & Save",
+        "Holiday Savings",
         "Save up to 30% + Enjoy up to $500 in Resort Credits",
         "OFFER HIGHLIGHTS",
         "Save up to 30%",
@@ -417,26 +421,18 @@
         "Receive $250 for a 4-night stay, plus $50 for each additional night, reaching $500 for stays of 9 nights or more.",
         "Kids ages 5 and under eat free.",
         "Book now through December 17, 2026, for stays now through November 15, 2027.",
-        "25% off PLAYTIME WITH DOLPHINS!",
-        "25% OFF SWIM & WONDER",
-        "25% Off Snorkel the Ruins of Atlantis!",
-        "UNFORGETTABLE FAMILY FUN, NOW 25% OFF",
-        "Save on Crush and Atlantis Kids Adventures",
-        "25% OFF round of golf",
-        "25% off Mandara Spa Service",
-        "Enjoy 25% off any enhanced service when you book a Mandara Spa session. Limited availability.",
-        "25% off Tennis & Pickleball",
-        "Savings included on Tennis & Pickleball",
         "Save Up to 30% at The Cove + $300 in Resort Credit",
-        "The Cove Cyber Week Sale",
         "savings of up to 30% and a $300 resort credit",
         "Receive $50 more for each additional night, up to $600 total.",
         "Kids 5 & Under Eat Free",
-        "Up to 30% Savings"
+        "Up to 30% Savings",
+        "Offer valid on new reservations only, for travel December 1 - 27, and January 3 though November 15, 2027. Offer will not be honored for reservations canceled a…",
+        "Offer is valid at The Coral, The Royal, The Reef, and Harborside.",
+        "No crossover dates: All stay dates must fall entirely within a single promotion’s eligible dates to qualify."
       ],
-      "line_hashes": "1016c81a dd151943 35fde5e9 be34208a 52c33681 98c78177 eb2c20cf aac45192 ae932ea6 9adccc34 2ca161e1 1cd9bb2e 207ca3fb 29ddd659 ace1e91b d567b122 2ea6ff6c 0a1924f4 96c79652 29b7d82e 9948933c d78bb6b3 879bf1a3 81f1b1c0 420d105e e1e2e9f9 a9cb5781 8a85f0cf 12481936 d5c33f4f 04beb6ec 6537a457 ad354133 e012e6e7 dab1cc32 322183ee c9df4116 b6d0ad84 d76c57e9 be85a392 f0e82cd9 1b07a513 d1f15954 032605a2 a8ca5468 a8eb3e22 86821c17 868cc77b b2aa2caf 08ea2b6d ee00453d 31baef5c",
+      "line_hashes": "2af81e38 c95daace 1016c81a 1f5e28bc 35fde5e9 be34208a 52c33681 98c78177 eb2c20cf aac45192 ae932ea6 29b7d82e d78bb6b3 879bf1a3 81f1b1c0 420d105e e1e2e9f9 a9cb5781 8a85f0cf 12481936 d5c33f4f 04beb6ec 6537a457 ad354133 42904419 dab1cc32 322183ee c9df4116 b6d0ad84 d76c57e9 be85a392 f0e82cd9 1b07a513 d1f15954 032605a2 a8ca5468 a8eb3e22 86821c17 9aa77306 4d5eb302 08ea2b6d 31baef5c",
       "first_seen_at": "2026-11-24T12:38:52.599Z",
-      "changed_at": "2026-12-03T19:39:01.924Z"
+      "changed_at": "2026-12-09T05:55:06.574Z"
     },
     "walt-disney-world-special-offers": {
       "url": "https://disneyworld.disney.go.com/special-offers/",
@@ -499,8 +495,8 @@
       "source_sig": "58646f3b678dfa87",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack in Sandusky, OH",
-      "signal_hash": "ffc59281c042ed91ea0acc89e46742df",
-      "set_hash": "e64e96bf353765c87d26e7f87c66c2d6",
+      "signal_hash": "48f216bbc93ab52e9bae06a193d79061",
+      "set_hash": "01a8f605bf8f73d322a63bf65b184a31",
       "signal": [
         "Book Now",
         "Promo Code",
@@ -518,26 +514,26 @@
         "Save on a 3+ night stay when booking within 60 days of arrival.",
         "Early Saver Deal",
         "Howling Heroes Offer",
+        "Special offer for members of any auto or vehicle club!",
         "Flexible installments as low as 0% APR",
         "Book a full day pass and receive free access to select attractions.",
         "Free Attractions",
         "Heroes Day Pass Savings",
         "Always Free. Always Fun.",
         "How can I get the best resort deal on my Great Wolf vacation?",
-        "Mid-week stay dates often have the best rates, and we recommend booking your stay as far out as possible as rates tend to increase when you book closer to the …",
-        "What can I use a promotion code for?"
+        "Mid-week stay dates often have the best rates, and we recommend booking your stay as far out as possible as rates tend to increase when you book closer to the …"
       ],
-      "line_hashes": "1016c81a 1a77f051 e4423512 b3bd7e13 0d55d4f0 e375cabe 7599fa1a e65c0479 6196e3c2 c8359403 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
+      "line_hashes": "1016c81a 1a77f051 e4423512 b3bd7e13 0d55d4f0 e375cabe 7599fa1a e65c0479 6196e3c2 c8359403 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
       "first_seen_at": "2026-11-02T21:47:09.968Z",
-      "changed_at": "2026-12-08T20:34:15.702Z"
+      "changed_at": "2026-12-09T05:55:13.719Z"
     },
     "great-wolf-early-black-friday-sale": {
       "url": "https://www.greatwolf.com/poconos/deals/early-black-friday-sale",
       "source_sig": "b171d69fe0ef419b",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack in Poconos, PA",
-      "signal_hash": "7ace68310de5f8b26957197ad95ef00a",
-      "set_hash": "66b3c829543e5cc0c69d10232413b5de",
+      "signal_hash": "ba3874458c8a1e455909b497cc8201d6",
+      "set_hash": "f15d422ffbc0172bfaf110a5ce67549b",
       "signal": [
         "Book Now",
         "Promo Code",
@@ -555,18 +551,18 @@
         "Save on a 3+ night stay when booking within 60 days of arrival.",
         "Early Saver Deal",
         "Howling Heroes Offer",
+        "Special offer for members of any auto or vehicle club!",
         "Flexible installments as low as 0% APR",
         "Book a full day pass and receive free access to select attractions.",
         "Free Attractions",
         "Heroes Day Pass Savings",
         "Always Free. Always Fun.",
         "How can I get the best resort deal on my Great Wolf vacation?",
-        "Mid-week stay dates often have the best rates, and we recommend booking your stay as far out as possible as rates tend to increase when you book closer to the …",
-        "What can I use a promotion code for?"
+        "Mid-week stay dates often have the best rates, and we recommend booking your stay as far out as possible as rates tend to increase when you book closer to the …"
       ],
-      "line_hashes": "1016c81a 1a77f051 e4423512 b3bd7e13 0d55d4f0 e375cabe 7599fa1a e65c0479 6196e3c2 51c24da7 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
+      "line_hashes": "1016c81a 1a77f051 e4423512 b3bd7e13 0d55d4f0 e375cabe 7599fa1a e65c0479 6196e3c2 51c24da7 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
       "first_seen_at": "2026-11-10T01:38:45.972Z",
-      "changed_at": "2026-12-08T20:34:17.919Z"
+      "changed_at": "2026-12-09T05:55:15.949Z"
     },
     "beaches-turks-caicos-specials": {
       "url": "https://www.beaches.com/resorts/turks-caicos/specials/",
