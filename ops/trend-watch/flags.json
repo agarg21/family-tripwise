@@ -1,42 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-8d98206340",
-      "city": "Orlando",
-      "title": "Globetrotting gaming festival DreamHack to make Orlando debut",
-      "links": [
-        {
-          "outlet": "WESH 2 (local news)",
-          "url": "https://www.wesh.com/article/dreamhack-orlando-2027-orange-county-convention-center/74644723",
-          "published": "2026-12-09T01:36Z"
-        }
-      ],
-      "first_seen": "2026-12-09T02:04Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "topic:festival"
-        ],
-        "novelty": [
-          "debut",
-          "first ever",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "place:orange county convention center"
-        ]
-      },
-      "matched_terms": [
-        "festival",
-        "debut",
-        "first ever"
-      ],
-      "score": 7,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
