@@ -195,6 +195,11 @@ test("bounded source cycle carries denials and does not publish or renew claims"
   prior.sources = prior.sources.filter(source => source.url !== movedTeenGuide);
   prior.summary.sources = prior.sources.length;
   for (const page of prior.pages) if (page.sources) page.sources = page.sources.filter(url => url !== movedTeenGuide);
+  // Reconciled source removal: the Art Institute family page moved (old URL was a carried 403; the itinerary links learn-with-us/families/planning-your-visit since 2026-12-09, G13 rank 17).
+  const movedFamilyPage = "https://www.artic.edu/visit/who-s-visiting/families";
+  prior.sources = prior.sources.filter(source => source.url !== movedFamilyPage);
+  prior.summary.sources = prior.sources.length;
+  for (const page of prior.pages) if (page.sources) page.sources = page.sources.filter(url => url !== movedFamilyPage);
   const denied = new Set(prior.sources.filter(source => [401, 403].includes(source.http_status) || ["access-denied-carried-forward", "challenge-or-empty-review"].includes(source.state)).map(source => source.url));
   let calls = 0;
   const result = await maintenanceCycle({ today: "2026-10-01", collect: true, previous: prior, limit: 1, fetcher: async url => {

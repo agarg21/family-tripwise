@@ -32,7 +32,10 @@ test("keeps one canonical, indexable Chicago family-itinerary page", () => {
   assert.equal((sitemap.match(/https:\/\/familytripwise\.com\/family-itinerary\/chicago-with-kids\.html/g) || []).length, 1);
   assert.match(html, /Prices, Children's Museum and zoo hours:<\/strong> November 2, 2026/);
   assert.match(html, /Other venue hours:<\/strong> November 8, 2026/);
-  assert.match(html, /Other listed pages:<\/strong> July 23, 2026 \(older\)/);
+  // G13 rank 17 (Dec 9): the July 23 "other listed pages" date is gone (CTA, zoo visit, lakefront, cruise re-read Dec 8-9).
+  assert.match(html, /Transit, lakefront and river cruise pages:<\/strong> December 8 to 9, 2026/);
+  assert.doesNotMatch(html, /July 23, 2026/);
+  assert.doesNotMatch(html, /Runs March to November/);
 });
 
 test("renders one compact selection, execution, pivot, and stop-rule flow", () => {
@@ -125,7 +128,7 @@ test("aligns schema, visible FAQ, sources, image, and all four cluster routes", 
     "../where-to-stay/chicago-with-kids.html",
     "../where-to-stay/chicago-family-hotels.html",
     "transitchicago.com/accessibility/default.aspx",
-    "fieldmuseum.org/visit",
+    "fieldmuseum.org/\"",
     "sheddaquarium.org/plan-a-visit",
     "images/chicago-lincoln-park-boardwalk-2010.webp",
     "Alanscottwalker",
