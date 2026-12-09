@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-09 transactions=7
-run: {id: 2026-12-09T12:04Z, started_at: 2026-12-09T12:04Z}
-last_public_release: 319ab849 12-09 11:2xZ: NYC kids venue facts re-read (live)
+today: 2026-12-09 transactions=8
+run: none
+last_public_release: 67df1521 12-09 12:3xZ: NYC Fifth Ave car-free Sunday card (live)
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 52 in 12-08 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-09 12:04Z G16 hold Fifth Ave car-free (live 67df1521): Fifth Avenue Association page (Dec 8 copy): Holiday Open Streets Sun Dec 13 noon-6, 48th-57th St, no ticket/kids/stroller notes; Streetsblog (third party): no City Hall/DOT notice. NYC Christmas card + first news line (until Dec 13), no Event markup. Integrity PASS_WITH_P3, persona 4.08 (clarity 5/5/4), design 4.0. NEXT: G13 rank 17 Chicago itinerary; Meow Wolf drop check Dec 10.
 - 12-09 11:04Z G13 rank 16 NYC things to do with kids (live 319ab849): July 24 venue-facts date gone; CMOM, Statue NPS, Bronx Zoo, Intrepid, NYSCI, Rockefeller tickets read Dec 9, Transit/High Line Dec 8 (prices unchanged); adds Bronx Zoo winter closures + rentals, Transit hours/no eating, NYSCI ages 2-17, 3-day ≈$218 in top line. Integrity PASS, persona 4.08 (clarity 4/5/4), design 4.0. NEXT: G13 rank 17 Chicago itinerary; Meow Wolf drop check Dec 10.
 - 12-09 10:04Z G13 rank 15 SA kids things to do (live 501887f1): July 26 "other linked pages" gone: Junior Ranger (free, any age, book at Mission San José), Morgan's plan-your-visit, caverns home read Dec 9; Missions basicinfo -> fees (free, Nov 15); Six Flags home navigation-only (fetch not granted); 2 fold paras <=30 words. Integrity PASS_WITH_P3, persona 4.08 (clarity 4/5/4), design 4.0. NEXT: G13 rank 16 NYC kids; Meow Wolf drop check Dec 10.
-- 12-09 09:04Z G13 rank 14 SD itinerary (live e62ea65b): July 31 "other sources" gone; Mission Bay + La Jolla Cove city pages and Balboa Park FAQs read (stored copies Dec 8): no fee listed, swimming areas/restrooms, Cove lifeguard station + seal rule; Balboa link -> FAQs. Integrity PASS_WITH_P3, persona 4.25 (clarity 4/5/4), design 4.0. NEXT: G13 rank 15 SA kids; Meow Wolf drop check Dec 10.
