@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; every 4 hours from 2026-12-08 (hourly 2026-10-27 to 2026-12-08 10:00 ET for the Black Friday window); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-09 transactions=2
-run: {id: 2026-12-09T07:04:08Z, started_at: 2026-12-09T07:04:08Z}
+today: 2026-12-09 transactions=3
+run: none
 last_public_release: 4763fa8f 12-09 06:5xZ: BF page NCL expired onboard credit dropped (Muse 12-09 #4) (live)
 active: none
 
@@ -30,5 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 52 in 12-08 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-09 07:04Z G09w Atlantis flags (decision, no release): offer now "Holiday Savings", read Dec 9: book through Dec 17, up to 30% 4+ nights, credit from $250 at 4 nights, blackout Dec 28-Jan 2; still no price, so no card/promotion (D22); held Dec 17 branch superseded (rebuild if O56 yes). Flags closed. NEXT: Great Wolf auto-club flags (2), G13 rank 14 SD itinerary; Meow Wolf drop check Dec 10.
 - 12-09 06:04Z Muse 12-08 + 12-09 answered (reviews/responses/); live defect fixed (live 4763fa8f): BF page NCL card dropped the expired onboard credit (book by Dec 7); 50% off to Dec 27 stays. Integrity PASS_WITH_P3, persona 4.0 (clarity 4/5/4), design 3.86 (D34). Scoreboard -> Dec 8 snapshot. NEXT: Atlantis O56 alt path (re-read offer page, price The Coral 2+2 4 nights) before Dec 17; G13 rank 14 SD itinerary; Meow Wolf drop check Dec 10.
 - 12-09 05:04Z G16 row 11 LEGOLAND CA decision (no release): package page re-read Dec 9: Sleepover gone; "Save up to 25% on Holiday Stays" from $129 pp/night, stays to Jan 3, no party/date basis or 25% baseline. From-price vs Christmas-week quote is not like for like: no card; LEGOLAND closed for row 11 unless a dated Dec 26-Jan 3 price posts (docs/research/legoland-ca-holiday-package-reread-2026-12-09.md). NEXT: G13 rank 14 SD itinerary; row 11 other leads (Great Wolf dated rate, Six Flags/SeaWorld, Beaches/Sandals Jan sales).
