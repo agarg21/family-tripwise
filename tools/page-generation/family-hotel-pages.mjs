@@ -1698,7 +1698,7 @@ const sanAntonioFamilyHotels = [
     shortName: "Wild Oak",
     olderSample: { amount: "$249", basis: "before taxes", source: "Expedia" },
     strengths: ["Official inventory includes studios and one- to three-bedroom villas", "Villas publish kitchens and in-room laundry; the resort publishes pools, slides, and a lazy river"],
-    familySetup: "This is a vacation-club property, and some promotional offers may involve a sales presentation. Official room categories checked September 30, 2026: studios and one-bedroom villas sleep up to four; two-bedroom villas sleep up to eight total, with a six-adult limit. For five guests, a two-bedroom villa is the smallest published category to check, not a guarantee of availability, water access, or price. Confirm the assigned kitchen, laundry, and beds.",
+    familySetup: "This is a vacation-club property, and some promotional offers involve a 120-minute sales presentation. Official resort page re-read December 8, 2026: studios and one-bedroom villas sleep up to four, two-bedroom villas up to eight (a September 30 check also listed a six-adult limit) and three-bedroom villas up to twelve. For five guests, a two-bedroom villa is the smallest published category to check, not a guarantee of availability, water access, or price. Confirm the assigned kitchen, laundry, and beds.",
     roomSource: ["Official Wild Oak room categories", "https://www.hyattvacationclub.com/resorts/wild-oak-ranch"],
     reviewSignal: "A recent family-heavy public sample often praised villa space, kitchens, pools, the lazy river, activities, and grounds. It also surfaced early restaurant closing, sales-presentation offers, firm beds, and cashless snack-purchase friction.",
     priceNote: "A public one-night example was about $249 before taxes; taxes, a villa or busy dates may add to it.",
@@ -1715,8 +1715,8 @@ const sanAntonioFamilyHotels = [
     priceRange: "Check live rate",
     shortName: "Embassy Suites",
     olderSample: { amount: "$165", basis: "total", source: "Expedia" },
-    strengths: ["Hilton publishes two-room suites and free made-to-order breakfast", "An outdoor rooftop pool and evening reception add useful hotel-reset options"],
-    familySetup: "Choose the exact suite rather than assuming every listing has the same beds or occupancy. The hotel is central, while valet parking can materially change a car-based trip.",
+    strengths: ["Hilton publishes two-room suites and free made-to-order breakfast", "Hilton lists an outdoor pool and a complimentary evening reception"],
+    familySetup: "Choose the exact suite rather than assuming every listing has the same beds or occupancy. The hotel is central, but Hilton lists no self-parking, only $62 valet (unit not stated), plus a daily Texas Recovery Fee with no amount shown.",
     reviewSignal: "A recent public sample often praised the room space, breakfast, location, and staff. It also surfaced high valet cost and occasional maintenance or service variation.",
     priceNote: "A public one-night example was about $165 total before parking; larger suites and event dates can move higher.",
     parentCheck: "Confirm exact suite beds and occupancy, breakfast timing, pool status, parking, and final total.",
@@ -1732,7 +1732,7 @@ const sanAntonioFamilyHotels = [
     shortName: "Homewood",
     olderSample: { amount: "$156", basis: "total", source: "Expedia" },
     strengths: ["Hilton publishes full in-suite kitchens and free hot breakfast", "The hotel offers an outdoor pool in a central River Walk location"],
-    familySetup: "Studio and one-bedroom layouts solve different sleep needs. Confirm the actual door separation, beds, occupancy, kitchen equipment, and parking before treating the brand name as enough.",
+    familySetup: "Studio and one-bedroom layouts solve different sleep needs. Confirm the actual door separation, beds, occupancy and kitchen equipment. Hilton lists no self-parking, only $61.70 valet (unit not stated).",
     reviewSignal: "Recent public reviews often praised spacious suites, kitchens, breakfast, location, and staff. They also surfaced expensive parking, dated details, repair concerns, and isolated room-odor or cleanliness problems.",
     priceNote: "A public one-night example was about $156 total before parking; larger suites and event dates can move higher.",
     parentCheck: "Confirm studio versus one-bedroom layout, beds, kitchen equipment, pool status, parking, and final total.",
@@ -1748,7 +1748,7 @@ const sanAntonioFamilyHotels = [
     shortName: "Home2",
     olderSample: { amount: "$143", basis: "total", source: "public listing" },
     strengths: ["Hilton publishes in-suite kitchens and free breakfast", "Some public two-queen-and-sofa inventory lists occupancy up to six"],
-    familySetup: "This is the 118 Soledad Street Riverwalk property, not the separate Home2 Suites Downtown location. Most rooms are studios, and exact beds, occupancy, and bathroom privacy need checking.",
+    familySetup: "This is the 118 Soledad Street Riverwalk property, not the separate Home2 Suites Downtown location. Most rooms are studios, and exact beds, occupancy, and bathroom privacy need checking. Hilton lists free hot breakfast, an outdoor pool, no self-parking and $60 valet (unit not stated).",
     reviewSignal: "A recent family-heavy public sample often praised spacious studios, kitchenette utility, location, and staff. It also surfaced basic breakfast, expensive valet parking, barn-door bathroom privacy, and a May report that the pool was under construction.",
     priceNote: "A public one-night example was about $143 total before parking; exact room and demand can move higher.",
     parentCheck: "Confirm the 118 Soledad property, exact beds and occupancy, bathroom setup, current pool operation, parking, and final total.",
@@ -1764,7 +1764,7 @@ const sanAntonioFamilyHotels = [
     shortName: "Drury",
     olderSample: { amount: "$151", basis: "total", source: "Expedia" },
     strengths: ["Drury publishes free hot breakfast and its evening 5:30 Kickback", "The property has rooftop outdoor and indoor pools plus in-room microwaves and refrigerators"],
-    familySetup: "The included food can reduce meal friction, but busy breakfast, elevator, and pool periods may matter. Compare a standard room with the all-suite tower before paying.",
+    familySetup: "Drury lists breakfast 6-9:30 a.m. weekdays and 7-10 a.m. weekends, the Kickback 5:30-7 p.m., a two-room suite with a door between bedroom and living area, and overnight valet at $43 + tax per night. Busy breakfast, elevator and pool periods may matter.",
     reviewSignal: "A recent public sample often praised breakfast, the evening food, location, value, staff, and pools. It also surfaced slow or crowded elevators, buffet lines, pool-towel shortages, and valet cost.",
     priceNote: "A public one-night example was about $151 total before parking; suite categories and event dates can move higher.",
     parentCheck: "Confirm the exact room or suite, current food schedule, pool operations, parking, and final total.",
@@ -1780,7 +1780,7 @@ const sanAntonioFamilyHotels = [
     shortName: "Contessa",
     olderSample: { amount: "$192", basis: "total", source: "Expedia" },
     strengths: ["The property publishes an all-suite layout with separate living space", "A heated rooftop pool adds a contained Downtown reset"],
-    familySetup: "A suite label does not guarantee enough beds for the family. Confirm the sofa-bed or other sleeping surface, registered occupancy, and whether the living zone provides the separation needed.",
+    familySetup: "A suite label does not guarantee enough beds for the family. The hotel lists a refrigerator but does not list a microwave, valet at $53 plus tax (unit not stated), and a daily destination fee with no amount shown. Confirm the sleeping surfaces and registered occupancy.",
     reviewSignal: "A recent public sample often praised suite space, location, staff, and the rooftop pool. It also surfaced third-guest bedding not being prepared, no microwave, worn decor, and high parking or total price.",
     priceNote: "A public one-night example was about $192 total before parking; room category and strong-demand dates can move higher.",
     parentCheck: "Confirm exact bedding and occupancy, living-room separation, microwave need, pool status, parking, and final total.",
@@ -1812,7 +1812,7 @@ const sanAntonioFamilyHotels = [
     shortName: "Marriott Rivercenter",
     olderSample: { amount: "$281", basis: "total", source: "Expedia" },
     strengths: ["Marriott lists an indoor pool but also labels the amenity Indoor/Outdoor Pool; confirm the current configuration", "Direct Rivercenter access can simplify meals, weather pivots, and a first-visit route"],
-    familySetup: "Published two-queen rooms accommodate four, while some larger suites differ. Convention volume, current pool operation, and expensive parking can matter as much as the map location.",
+    familySetup: "Published two-queen rooms accommodate four, while some larger suites differ. Marriott lists self-parking at $47 and valet at $70 a day, plus a $30 daily destination fee that includes a $15 daily food and drink credit. Convention volume can matter too.",
     reviewSignal: "A recent mostly general-traveler sample often praised the location, mall access, cleanliness, staff, and pool. It also surfaced high parking and total cost plus a busier convention-hotel feel.",
     priceNote: "A public one-night example was about $281 total before parking; suites, conventions, and event dates can move higher.",
     parentCheck: "Confirm exact room occupancy, current pool configuration and operation, event calendar, parking, and final total.",
@@ -1859,6 +1859,22 @@ const sanAntonioHotelSources = [
   ["Omni La Mansion del Rio", "https://www.omnihotels.com/hotels/san-antonio-la-mansion-del-rio"],
   ["Omni La Mansion del Rio pool", "https://www.omnihotels.com/hotels/san-antonio-la-mansion-del-rio/wellness/pool"]
 ];
+
+// G13 12-08: official pages per card. A "copy" date = WebFetch served a stored copy retrieved that day.
+const sanAntonioFactsRead = {
+  "Hyatt Regency Hill Country Resort and Villas": "Official facts last read September 5, 2026 (Hyatt pages block automated reading).",
+  "JW Marriott San Antonio Hill Country Resort and Spa": "Experiences page read from an October 23, 2026 copy; room-work notice September 22, 2026.",
+  "Signia by Hilton La Cantera Resort and Spa": "Resort amenities page read from a November 26, 2026 copy.",
+  "Hyatt Vacation Club at Wild Oak Ranch": "Resort page re-read December 8, 2026.",
+  "Embassy Suites by Hilton San Antonio Riverwalk Downtown": "Hilton pages read November 10 and November 24, 2026 (stored copies).",
+  "Homewood Suites by Hilton San Antonio-Riverwalk/Downtown": "Hilton hotel-info page read from a December 1, 2026 copy.",
+  "Home2 Suites by Hilton San Antonio Riverwalk": "Hilton hotel-info page re-read December 8, 2026; kitchens from the September 5 read.",
+  "Drury Plaza Hotel San Antonio Riverwalk": "Drury hotel page re-read December 8, 2026.",
+  "Hotel Contessa": "Amenities page re-read December 8, 2026.",
+  "Hyatt Regency San Antonio Riverwalk": "Official facts last read September 5, 2026 (Hyatt pages block automated reading).",
+  "San Antonio Marriott Rivercenter on the River Walk": "Overview and experiences pages re-read December 8, 2026; room occupancy from the September 5 read.",
+  "Omni La Mansion del Rio": "Official facts last read September 5, 2026 (December pages came back undated)."
+};
 
 const sanAntonioPriceBasisFor = (today = q18Today) => {
   const live = sanAntonioFamilyHotels.some((hotel) => sanAntonioCity.setPrice(hotel, "weekend", today)?.any);
@@ -2066,6 +2082,7 @@ function sanAntonioFamilyHotelPage(today = q18Today) {
             <section><h4>Why compare it</h4><ul>${hotel.strengths.map((item) => `<li>${esc(item)}</li>`).join("")}</ul></section>
             <section><h4>Room and family setup</h4><p>${esc(hotel.familySetup)}${hotel.roomSource ? ` <a href="${esc(hotel.roomSource[1])}">${esc(hotel.roomSource[0])}</a>.` : ""}</p></section>${hotel.operationalNotice ? `
             <p><strong>Before planning room rest:</strong> ${esc(hotel.operationalNotice)} ${hotel.operationalSources.map(([label, url]) => `<a href="${esc(url)}">${esc(label)}</a>`).join("; ")}.</p>` : ""}
+            <p class="hotel-facts-date">${esc(sanAntonioFactsRead[hotel.name])}</p>
             <section><h4>Themes in online reviews sampled July 2026</h4><p>${esc(hotel.reviewSignal)}</p></section>
             <section><h4>Price context and key check</h4><p>${esc(priceHint(hotel))} ${esc(parentHint(hotel))}</p></section>
           </details>`).join("\n");
@@ -2150,7 +2167,7 @@ ${city.glance(hotels, [
         <p><a class="text-link" href="./san-antonio-with-kids.html">Compare San Antonio stay areas before choosing a property</a></p>
       </section>
       <section class="container trust-panel" aria-label="Information freshness">
-        <p><strong>Official hotel facts rechecked:</strong> September 5, 2026. <strong>Online-review sources checked:</strong> July 26, 2026. ${liveFour ? `<strong>Google family prices seen:</strong> ${sanAntonioSeenLong}.` : "No current family price shown."}</p>
+        <p><strong>Official hotel pages:</strong> 9 of 12 read October 23 to December 8, 2026; each card dates its own. <strong>Online-review sample:</strong> July 26, 2026 (older, not re-read). ${liveFour ? `<strong>Google family prices seen:</strong> ${sanAntonioSeenLong}.` : "No current family price shown."}</p>
       </section>
       <section id="hotel-comparison" class="band" data-glance-first>
         <div class="container">
@@ -2196,6 +2213,7 @@ ${faqs.map(([question, answer]) => `          <article class="activity-card faq-
         <ul class="source-list">
 ${sanAntonioHotelSources.map(([label, href]) => `          <li><a href="${esc(href)}">${esc(label)}</a></li>`).join("\n")}
           <li><a href="https://commons.wikimedia.org/wiki/File:Hyatt_Regency_(35877874016).jpg">Hyatt Regency atrium photo source</a> by Phil Roeder; <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0 license</a>.</li>
+          <li>Official pages: Wild Oak, Home2, Drury, Contessa and Marriott Rivercenter re-read December 8, 2026; Embassy Suites, Homewood, La Cantera and JW Marriott read from stored copies dated October 23 to December 1, 2026; both Hyatt Regency hotels and Omni keep their September 5, 2026 read.</li>
           <li>Public Expedia and Booking.com review pages checked July 26, 2026; exact URLs, candidate decisions, sample freshness, conflicts and limits are kept in our research records.</li>
         </ul>
       </section>

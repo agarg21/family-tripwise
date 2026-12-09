@@ -151,6 +151,10 @@ test("saved all-page repeat reproduces its historical model and rejects later wo
       assert.match(currentRecord.basis, /Check live rate/);
       assert.deepEqual({ ...record, basis: currentRecord.basis }, currentRecord);
       chicagoPriceChanges.push(record.id);
+    } else if (record.id.startsWith("san-antonio-") && /-(room|activities)$/.test(record.id) && record.basis !== currentRecord.basis) {
+      // G13 (2026-12-08): official re-read corrected San Antonio room and strength lines; only the wording may differ.
+      if (record.id.endsWith("wild-oak-ranch-room")) assert.match(currentRecord.basis, /the July 26 sample is not a five-person quote/);
+      assert.deepEqual({ ...record, basis: currentRecord.basis }, currentRecord);
     } else if (record.id === "san-antonio-hyatt-vacation-club-at-wild-oak-ranch-room") {
       // Q18 (2026-10-31): the five-guest check now says "sample" because the planning band was retired; nothing else changed.
       assert.equal(currentRecord.basis.replace("the July 26 sample is not", "the July 26 planning band is not"), record.basis);

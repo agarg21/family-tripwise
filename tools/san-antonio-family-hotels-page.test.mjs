@@ -61,8 +61,10 @@ test("publishes one canonical 12-hotel San Antonio comparison", () => {
   }
   assert.doesNotMatch(html, /planning band|planning ceiling|planning range/);
   assert.doesNotMatch(html, /approximate total nightly price|rough total nightly price/);
-  assert.match(html, /Official hotel facts rechecked:<\/strong> September 5, 2026/);
-  assert.match(html, /Online-review sources checked:<\/strong> July 26, 2026/);
+  assert.match(html, /Official hotel pages:<\/strong> 9 of 12 read October 23 to December 8, 2026; each card dates its own\./);
+  assert.match(html, /Online-review sample:<\/strong> July 26, 2026 \(older, not re-read\)/);
+  assert.equal((html.match(/class="hotel-facts-date"/g) || []).length, 12);
+  assert.match(html, /Official facts last read September 5, 2026 \(Hyatt pages block automated reading\)/);
   assert.match(html, /Google family prices seen:<\/strong> November 21, 2026/);
   assert.match(html, /current River Bluff limit is five entry wristbands per room/);
   assert.match(html, /Hyatt publishes a rooftop pool/);
@@ -107,14 +109,14 @@ test("gives five guests a conditional Wild Oak room start without conflating pri
 
   assert.ok(row && card, "Wild Oak comparison and card exist");
   assert.match(row, /Check the studio or villa, rate, and water access/);
-  assert.match(card, /Official room categories checked September 30, 2026/);
+  assert.match(card, /Official resort page re-read December 8, 2026/);
   assert.match(card, /studios and one-bedroom villas sleep up to four/);
-  assert.match(card, /two-bedroom villas sleep up to eight total, with a six-adult limit/);
+  assert.match(card, /two-bedroom villas up to eight \(a September 30 check also listed a six-adult limit\) and three-bedroom villas up to twelve/);
   assert.match(card, /smallest published category to check, not a guarantee of availability, water access, or price/);
   assert.match(card, /hyattvacationclub\.com\/resorts\/wild-oak-ranch">Official Wild Oak room categories<\/a>/);
   assert.match(card, /the Google price is for 2 adults and 2 kids, not a five-person quote/);
   assert.match(card, /\$281 a night<\/strong> <small>\(Friday only\)<\/small>/);
-  assert.equal((html.match(/Official room categories checked September 30, 2026/g) || []).length, 1);
+  assert.equal((html.match(/Official resort page re-read December 8, 2026/g) || []).length, 1);
 });
 
 test("keeps visible FAQ and schema aligned", () => {
