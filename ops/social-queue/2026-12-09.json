@@ -54,45 +54,10 @@
       }
     },
     {
-      "id": "2026-12-09-nyc-jetblue-holiday-bag-fees-2026",
-      "item_id": "nyc-jetblue-holiday-bag-fees-2026",
-      "kind": "this-week",
-      "scheduled_at": "2026-12-09T12:30:00-05:00",
-      "expires_at": "2026-12-16T00:00:00-05:00",
-      "source": {
-        "official_url": "https://www.jetblue.com/legal/fees",
-        "label": "JetBlue Optional Services and Fees",
-        "observed_on": "2026-11-25"
-      },
-      "page": "https://familytripwise.com/this-week/",
-      "image": {
-        "path": "site/social/cards/nyc-jetblue-holiday-bag-fees-2026-8710b9c5a9.jpg",
-        "url": "https://familytripwise.com/social/cards/nyc-jetblue-holiday-bag-fees-2026-8710b9c5a9.jpg",
-        "width": 1080,
-        "height": 1350,
-        "alt": "Family travel news · JetBlue flights. JetBlue raised checked bags to $55 and $75 on peak dates. Checked on the official page November 25, 2026."
-      },
-      "platforms": {
-        "threads": {
-          "text": "JetBlue raised checked bags to $55 and $75 on peak dates\n\nWhen: Peak bag prices all of December and Jan 1 to 18; next peak Feb 11 to 22.\n\nCost: ≈ $220 for a family of 4 (est.): 2 people check 1 bag each, there and back.\n\nMain and EvenMore, per bag: $55 first, $75 second, 24+ hours ahead (was $49, $69); under 24 hours, $70+, $85+.\n\nChecked on jetblue.com on November 25.\n\n#FamilyTravel",
-          "link": "https://familytripwise.com/this-week/?utm_source=threads&utm_medium=social&utm_campaign=2026-12-09-nyc-jetblue-holiday-bag-fees-2026#nyc-jetblue-holiday-bag-fees-2026"
-        },
-        "facebook": {
-          "text": "JetBlue raised checked bags to $55 and $75 on peak dates\n\nWhen: Peak bag prices all of December and Jan 1 to 18; next peak Feb 11 to 22.\n\nCost: ≈ $220 for a family of 4 (est.): 2 people check 1 bag each, there and back.\n\nMain and EvenMore, per bag: $55 first, $75 second, 24+ hours ahead (was $49, $69); under 24 hours, $70+, $85+.\n\nChecked on jetblue.com on November 25.",
-          "link": "https://familytripwise.com/this-week/?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-09-nyc-jetblue-holiday-bag-fees-2026#nyc-jetblue-holiday-bag-fees-2026"
-        },
-        "pinterest": {
-          "title": "JetBlue raised checked bags to $55 and $75 on peak dates",
-          "text": "When: Peak bag prices all of December and Jan 1 to 18; next peak Feb 11 to 22.\n\nCost: ≈ $220 for a family of 4 (est.): 2 people check 1 bag each, there and back.\n\nMain and EvenMore, per bag: $55 first, $75 second, 24+ hours ahead (was $49, $69); under 24 hours, $70+, $85+.\n\nChecked on jetblue.com on November 25.",
-          "link": "https://familytripwise.com/this-week/?utm_source=pinterest&utm_medium=social&utm_campaign=2026-12-09-nyc-jetblue-holiday-bag-fees-2026#new-york-city"
-        }
-      }
-    },
-    {
       "id": "2026-12-09-orlando-southern-hill-christmas-festival-2026",
       "item_id": "orlando-southern-hill-christmas-festival-2026",
       "kind": "this-week",
-      "scheduled_at": "2026-12-09T19:30:00-05:00",
+      "scheduled_at": "2026-12-09T12:30:00-05:00",
       "expires_at": "2026-12-20T00:00:00-05:00",
       "source": {
         "official_url": "https://southernhillfarms.com/event/christmas-festival-at-southern-hill-farms/",
@@ -112,10 +77,45 @@
           "text": "Christmas Festival at Southern Hill Farms, Clermont: weekends Dec 5 to 20\n\nWhen: Weekends Dec 5 to 20, 1 to 8 p.m., Southern Hill Farms, Clermont (west of Orlando).\n\nCost: $27.94 a ticket, about $112 for 2 adults + 2 kids (estimate).\n\nBuy online ahead, no refunds; no child price; cashless.\n\nChecked on southernhillfarms.com on December 3.\n\n#OrlandoWithKids",
           "link": "https://familytripwise.com/this-week/?utm_source=threads&utm_medium=social&utm_campaign=2026-12-09-orlando-southern-hill-christmas-festival-2026#orlando-southern-hill-christmas-festival-2026"
         },
+        "facebook": {
+          "text": "Christmas Festival at Southern Hill Farms, Clermont: weekends Dec 5 to 20\n\nWhen: Weekends Dec 5 to 20, 1 to 8 p.m., Southern Hill Farms, Clermont (west of Orlando).\n\nCost: $27.94 a ticket, about $112 for 2 adults + 2 kids (estimate).\n\nBuy online ahead, no refunds; no child price; cashless.\n\nChecked on southernhillfarms.com on December 3.",
+          "link": "https://familytripwise.com/this-week/?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-09-orlando-southern-hill-christmas-festival-2026#orlando-southern-hill-christmas-festival-2026"
+        },
         "pinterest": {
           "title": "Christmas Festival at Southern Hill Farms, Clermont: weekends Dec 5 to 20",
           "text": "When: Weekends Dec 5 to 20, 1 to 8 p.m., Southern Hill Farms, Clermont (west of Orlando).\n\nCost: $27.94 a ticket, about $112 for 2 adults + 2 kids (estimate).\n\nBuy online ahead, no refunds; no child price; cashless.\n\nChecked on southernhillfarms.com on December 3.",
           "link": "https://familytripwise.com/this-week/?utm_source=pinterest&utm_medium=social&utm_campaign=2026-12-09-orlando-southern-hill-christmas-festival-2026#orlando"
+        }
+      }
+    },
+    {
+      "id": "2026-12-09-nyc-jetblue-holiday-bag-fees-2026",
+      "item_id": "nyc-jetblue-holiday-bag-fees-2026",
+      "kind": "this-week",
+      "scheduled_at": "2026-12-09T19:30:00-05:00",
+      "expires_at": "2026-12-30T00:00:00-05:00",
+      "source": {
+        "official_url": "https://www.jetblue.com/legal/fees",
+        "label": "JetBlue Optional Services and Fees",
+        "observed_on": "2026-12-09"
+      },
+      "page": "https://familytripwise.com/this-week/",
+      "image": {
+        "path": "site/social/cards/nyc-jetblue-holiday-bag-fees-2026-e480304810.jpg",
+        "url": "https://familytripwise.com/social/cards/nyc-jetblue-holiday-bag-fees-2026-e480304810.jpg",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Family travel news · JetBlue flights. JetBlue raised checked bags to $55 and $75 on peak dates. Checked on the official page December 9, 2026."
+      },
+      "platforms": {
+        "threads": {
+          "text": "JetBlue raised checked bags to $55 and $75 on peak dates\n\nWhen: Peak bag prices all of December and Jan 1 to 18; next peak Feb 11 to 22.\n\nCost: ≈ $220 for a family of 4 (est.): 2 people check 1 bag each, there and back.\n\nMain and EvenMore, per bag: $55 first, $75 second, 24+ hours ahead (was $49, $69); under 24 hours, $70, $85.\n\nChecked on jetblue.com on December 9.\n\n#FamilyTravel",
+          "link": "https://familytripwise.com/this-week/?utm_source=threads&utm_medium=social&utm_campaign=2026-12-09-nyc-jetblue-holiday-bag-fees-2026#nyc-jetblue-holiday-bag-fees-2026"
+        },
+        "pinterest": {
+          "title": "JetBlue raised checked bags to $55 and $75 on peak dates",
+          "text": "When: Peak bag prices all of December and Jan 1 to 18; next peak Feb 11 to 22.\n\nCost: ≈ $220 for a family of 4 (est.): 2 people check 1 bag each, there and back.\n\nMain and EvenMore, per bag: $55 first, $75 second, 24+ hours ahead (was $49, $69); under 24 hours, $70, $85.\n\nChecked on jetblue.com on December 9.",
+          "link": "https://familytripwise.com/this-week/?utm_source=pinterest&utm_medium=social&utm_campaign=2026-12-09-nyc-jetblue-holiday-bag-fees-2026#new-york-city"
         }
       }
     }
