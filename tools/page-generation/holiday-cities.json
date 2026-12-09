@@ -8110,6 +8110,38 @@
           ]
         },
         {
+          "id": "st-lucia-andersonville",
+          "name": "St. Lucia candlelight procession in Andersonville",
+          "place": "Swedish American Museum and Clark Street, Andersonville",
+          "dates": "Sunday, Dec 13, 2026: crowning 4 p.m., procession 4:45 p.m., performance at the tree 5 p.m.",
+          "table_when": "Sun Dec 13, from 4 p.m.",
+          "answer_when": "Sun Dec 13, 4 p.m., Andersonville",
+          "start_on": "2026-12-13",
+          "end_on": "2026-12-13",
+          "cost_note": "The museum's holiday page lists no price or tickets for watching the procession on Clark Street (read Dec 9). Check the museum's page or call before you go.",
+          "kids": [
+            "Lucia in a crown of candles and her choir sing Swedish Christmas carols",
+            "4 p.m. crowning at the museum, then a procession up candlelit Clark Street to Balmoral and back",
+            "5 p.m. performance at the Christmas tree on Farragut Ave",
+            "Under-24s can sign up to walk in the procession (museum form)",
+            "Sold out: the museum's Breakfast with Tomten, Dec 12-13"
+          ],
+          "extra_label": "Good to know",
+          "extra": "Outdoors after dark in December. The procession ends at a 7 p.m. Christmas concert at Ebenezer Lutheran Church, 1650 W. Foster Ave.",
+          "watch": "A Mommy Poppins weekend list (Dec 9) shows noon and \"free\"; the museum's page says 4 p.m. and posts no price. Go by the museum. No stroller or parking notes posted.",
+          "observed_on": "2026-12-09",
+          "sources": [
+            {
+              "label": "Swedish American Museum: Holidays at the Museum (read Dec 9)",
+              "url": "https://swedishamericanmuseum.org/holidays-at-the-museum"
+            },
+            {
+              "label": "Mommy Poppins Chicago weekend list, Dec 9 (third party; lead only)",
+              "url": "https://mommypoppins.com/chicago-kids/things-to-do-in-chicago-this-weekend-kids-families"
+            }
+          ]
+        },
+        {
           "id": "navy-pier-nye-fireworks",
           "name": "Navy Pier New Year's Eve fireworks",
           "place": "Navy Pier, 600 E. Grand Ave, Streeterville",
@@ -8137,6 +8169,12 @@
         }
       ],
       "news": [
+        {
+          "until": "2026-12-13",
+          "name": "St. Lucia in Andersonville",
+          "text": "Sun Dec 13, 4 p.m.: Lucia crowned at the Swedish American Museum, then a candlelit choir procession up Clark Street. No price posted.",
+          "href": "#st-lucia-andersonville"
+        },
         {
           "until": "2026-12-04",
           "name": "Free Southwest Side weekend",
