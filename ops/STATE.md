@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-09 transactions=17
-run: {id: 2026-12-09T22:04:08Z, started_at: 2026-12-09T22:04:08Z}
-last_public_release: 226fed37 12-09 21:3xZ: G16 Chicago St. Lucia card (live)
+today: 2026-12-09 transactions=18
+run: none
+last_public_release: c2b2244a 12-09 22:3xZ: G16 Orlando Renaissance Festival card (live)
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 52 in 12-08 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-09 22:04Z G16 trend flag (live c2b2244a): Orlando Renaissance Festival card + news line (official home/FAQ read Dec 9: weekends to Dec 20, 10-5:30, Southport Community Park; ≈$106 for 4 before fees; free parking). Closed KSAT Home Alone flag + 4 deal-watch flags (RC loyalty, Atlantis heading, Great Wolf 65+; no change). Integrity PASS_WITH_P3 (cycle 2), persona 4.0, design 4.0. NEXT: no pending flags; top open picks row / G13 rank 21 SD teens.
 - 12-09 21:04Z G16 trend flags (live 226fed37): Chicago Mommy Poppins list -> St. Lucia procession Andersonville Sun Dec 13 card + news line (Swedish American Museum holidays page read Dec 9: crowning 4, procession 4:45 up Clark St, tree 5, concert 7 Ebenezer; no price; MP 'noon, free' shown as conflict); WWE Orlando flag closed (facility plan). Integrity PASS_WITH_P3 (cycle 2), persona 4.0 (4/4/4), design 4.0. NEXT: 4 deal-watch flags (RC, Atlantis, Great Wolf x2) first; trend t-da5d6f6cb3, t-a276beaadf; G13 rank 21.
 - 12-09 20:04Z G16 SD March of the Toys (live 8a52d5da): symphony page + release read Dec 9: Sat Dec 12 10/11:30 a.m., ages 0-5, sensory-friendly; no $ (check live); drops Dec 13. Flag t-cc1e54bd22 (TSO SA, no $/kid policy) closed. Integrity PASS_WITH_P3, persona 4.17 (5/4/4), design 4.14. NEXT: flags t-60970adf0f (Chicago Mommy Poppins list; check venues officially), t-bb0fff1dde (WWE Orlando, likely close); G13 rank 21.
-- 12-09 19:04Z G16 trend flag t-527fa65dde (live ac2e59ed): Noel Noel SD Symphony at the Rady Shell Dec 18-20 card + news line (symphony + Shell pages, Shell FAQ read Dec 9; no $ posted, under 2 lap free; Sun 4:30 show then Parade of Lights ~6:10). t-aa9b2162b0 Goop Kitchen closed (no family event). Integrity PASS_WITH_P3, persona 4.0 (clarity 4/4/4), design 4.14. NEXT: flag t-cc1e54bd22 (SA TSO); lead: SD Symphony March of the Toys Sat Dec 13 ages 0-5; G13 rank 21 SD teens.
