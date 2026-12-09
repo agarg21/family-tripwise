@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-09 transactions=11
-run: {id: 2026-12-09T16:04Z, started_at: 2026-12-09T16:04Z}
-last_public_release: 73e654b5 12-09 15:4xZ: Lidl Holiday Markets cards on NYC + DC Christmas pages (live)
+today: 2026-12-09 transactions=12
+run: none
+last_public_release: 84472235 12-09 16:4xZ: Unsilent Night card on NYC Christmas page (live)
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 52 in 12-08 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-09 16:04Z G16 trend flag t-4c90027a2c (Mommy Poppins NYC weekend roundup) -> Unsilent Night (live 84472235): organizer schedule + FAQ read Dec 9: free, Sun Dec 13 meet 5:45 p.m. Washington Sq arch -> Tompkins Sq, under a mile/hour, families bring toddlers in strollers; card + news line drop after Dec 13. PickleBowl (adult sports fit) not carded. Integrity FAIL (P2 four-parts not in record) -> PASS; persona 4.33 (clarity 5/5/4); design 4.0. NEXT: G13 rank 19 SD toddlers; Meow Wolf drop check Dec 10.
 - 12-09 15:04Z G16 trend flag t-ad8d92dcff Lidl Holiday Markets (live 73e654b5): Lidl press release (Dec 1) + market page read Dec 9: free, noon-6, $1 treats (food banks), Santa photos. NYC card Deer Park Dec 12-13 + Livingston NJ Dec 19-20 (dated parts), DC card Springfield VA Dec 12-13; news lines. Integrity FAIL (P2 'Secret NYC first') -> PASS; persona 3.85 (clarity 4/4/4, D34); design 4.0. NEXT: trend flag t-4c90027a2c (NYC weekend roundup); G13 rank 19 SD toddlers; Meow Wolf drop check Dec 10.
 - 12-09 14:03Z G16 trend flags closed (OSC dinos already carded; SA Tamalada unverified) + G13 rank 18 LV where-to-stay (live 53c1bcab): RTC fares (Deuce $8/24h, kids 5 and under free) and Fremont canopy show (hourly 6pm-2am, free) read Dec 9; MGM pages unreadable, kept July 22. Integrity PASS_WITH_P3, persona 4.0 (clarity 4/4/4), design 4.3. NEXT: trend flag t-ad8d92dcff Lidl Deer Park (Dec 12-13); G13 rank 19 SD toddlers; Meow Wolf drop check Dec 10.
-- 12-09 13:04Z G13 rank 17 Chicago itinerary (live 9d083672): July 23 'other listed pages' gone: CTA accessibility (110/146 stations), maps, alerts, zoo visit, Griffin home read Dec 9, Lakefront Trail Dec 8; cruise fact was wrong (March-Nov) -> extended to Dec 20 Fri-Sun (Dec 8 read); 2 answer-box lines <=30 words. Integrity PASS_WITH_P3, persona 4.0 (clarity 4/5/4), design 4.0. NEXT: G13 rank 18 LV where-to-stay; trend flags OSC dinos, SA Tamalada; Meow Wolf drop check Dec 10.
