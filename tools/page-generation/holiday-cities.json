@@ -4739,6 +4739,12 @@
           "href": "#lidl-holiday-markets-ny-nj"
         },
         {
+          "until": "2026-12-13",
+          "name": "Unsilent Night",
+          "text": "a free boombox music walk, Washington Square arch to Tompkins Square, Sun Dec 13, meet 5:45 p.m.; families bring toddlers in strollers, per the organizer (read Dec 9).",
+          "href": "#unsilent-night-nyc"
+        },
+        {
           "from": "2026-12-14",
           "until": "2026-12-20",
           "name": "Lidl holiday market",
@@ -6654,6 +6660,36 @@
           ],
           "cost_priced": "A cocoa and a waffle each for 2 adults + 2 kids ≈ $8 (our estimate from Lidl’s $1 price).",
           "extra_stale": "Treats (check prices on the day)."
+        },
+        {
+          "id": "unsilent-night-nyc",
+          "name": "Unsilent Night (free boombox music walk)",
+          "place": "Washington Square Park arch to Tompkins Square Park, Greenwich Village to the East Village",
+          "dates": "Sunday, Dec 13, 2026: meet at the Washington Square arch at 5:45 p.m.; the walk starts at 6 p.m. and ends in under an hour and under a mile, per the organizer.",
+          "table_when": "Sun Dec 13, meet 5:45 p.m.",
+          "answer_when": "Sun Dec 13, 5:45 p.m.",
+          "start_on": "2026-12-13",
+          "end_on": "2026-12-13",
+          "free": true,
+          "free_note": "no ticket",
+          "cost_note": "Free: \"always been free and open to the public,\" per the organizer's FAQ.",
+          "kids": [
+            "Walking street concert: each person plays one of four parts of the piece from a phone speaker or boombox",
+            "Families welcome: the FAQ says people bring children, \"even infants and toddlers in strollers\""
+          ],
+          "extra": "Nothing to buy; bring a phone and a Bluetooth speaker.",
+          "watch": "Download your part of the track before you go; the organizer hands out a few vintage boomboxes. Outdoors after dark in December, under a mile on foot; no rain plan, restroom or accessibility notes posted.",
+          "observed_on": "2026-12-09",
+          "sources": [
+            {
+              "label": "Unsilent Night: New York, NY 2026 schedule (read Dec 9)",
+              "url": "https://www.unsilentnight.com/schedule/newyorkny2026/"
+            },
+            {
+              "label": "Unsilent Night: FAQ (read Dec 9)",
+              "url": "https://www.unsilentnight.com/faq"
+            }
+          ]
         },
         {
           "id": "times-square-wishing-wall",
