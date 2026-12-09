@@ -41,18 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l3c2f468a6f15": "2026-12-09T14:00Z",
-    "t7239a3097062": "2026-12-09T14:00Z",
-    "l12c66acdd07e": "2026-12-09T14:00Z",
-    "t1f74d318153f": "2026-12-09T14:00Z",
-    "l87e1b34682c2": "2026-12-09T14:00Z",
-    "ta70e9b30d22b": "2026-12-09T14:00Z",
-    "l4216c4185113": "2026-12-09T14:00Z",
-    "t4ed3d28705ef": "2026-12-09T14:00Z",
-    "l5801efac7156": "2026-12-09T14:00Z",
-    "tece2907e6790": "2026-12-09T14:00Z",
-    "l5ef9480c63bf": "2026-12-09T14:00Z",
-    "tc58117c93d68": "2026-12-09T14:00Z",
     "lbb8116a7ff15": "2026-12-09T16:00Z",
     "t2d4b9e5ade31": "2026-12-09T16:00Z",
     "l8e41ddb91cd7": "2026-12-09T16:00Z",
@@ -422,9 +410,18 @@
     "l16c69f1b923e": "2026-12-14T13:00Z",
     "t1b5bc5285793": "2026-12-14T13:00Z",
     "lae7f97a25f2f": "2026-12-14T13:00Z",
-    "tdb50605fc33e": "2026-12-14T13:00Z"
+    "tdb50605fc33e": "2026-12-14T13:00Z",
+    "l1c6a630f4376": "2026-12-14T14:00Z",
+    "t7f9724f105f5": "2026-12-14T14:00Z",
+    "l61b262e63f65": "2026-12-14T14:00Z",
+    "t497993c20d1c": "2026-12-14T14:00Z",
+    "la8adc37700b0": "2026-12-14T14:00Z",
+    "t49f26b3797d7": "2026-12-14T14:00Z"
   },
   "recent": [
+    {"k":"61b262e63f65","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/09/rashid-johnson-comes-home-with-new-mca-show-25-years-after-his-1st-exhibit-there/","h":"Rashid Johnson Comes Home With New MCA Show, 25 Years After His 1st Exhibit There","p":"2026-12-09T13:44Z","fs":"2026-12-09T14:04Z","t":"2026-12-09T13:44Z","s":6,"g":{"fit":["city:Chicago","topic:museum"],"novelty":["new","returns","published<24h"],"actionable":[]}},
+    {"k":"a8adc37700b0","c":"Washington DC","o":"secretdc.com","n":"Secret DC","u":"https://secretdc.com/bright-nights-at-cameron-run-regional-park-alexandria-2026/","h":"Lighted mini golf, a giant maze and a scavenger hunt join Alexandria's Bright Nights at Cameron Run this season — Light…","p":"2026-12-09T13:44Z","fs":"2026-12-09T14:04Z","t":"2026-12-09T13:44Z","s":6,"g":{"fit":["city:Washington DC (local outlet)","topic:santa"],"novelty":["this season","new","first","published<24h"],"actionable":["price:tickets"]}},
+    {"k":"1c6a630f4376","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/european-lidl-deer-park-christmas-market/","h":"Free 'European-style' Lidl holiday market in Deer Park on Dec. 12-13: $1 waffles, German bratwurst, hot cocoa, plus liv…","p":"2026-12-09T13:40Z","fs":"2026-12-09T14:04Z","t":"2026-12-09T13:40Z","s":7,"g":{"fit":["city:New York City","topic:holiday market,santa,holiday"],"novelty":["published<24h"],"actionable":["date:dec. 12","place:deer park","price:free"]},"b":["instagram"],"e":["deer park"],"f":"t-ad8d92dcff","pr":"normal"},
     {"k":"0275064743ce","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/09/parents-furious-as-brevard-public-schools-grapples-with-60m-deficit-i-dont-trust-any-board-member/","h":"Parents furious as Brevard Public Schools grapples with $60M deficit: 'I don't trust any board member'","p":"2026-12-09T12:56Z","fs":"2026-12-09T13:04Z","t":"2026-12-09T12:56Z","s":4,"g":{"fit":["city:Orlando (local outlet)","family:parents"],"novelty":["published<24h"],"actionable":["price:$6"]},"b":["packed"]},
     {"k":"16c69f1b923e","c":"Washington DC","o":"secretdc.com","n":"Secret DC","u":"https://secretdc.com/amc-theatres-movie-deals-dc/","h":"6 beloved holiday classics are returning to D.C.-area AMC Theatres® at discounted prices this December","p":"2026-12-09T12:51Z","fs":"2026-12-09T13:04Z","t":"2026-12-09T12:51Z","s":6,"g":{"fit":["city:Washington DC","topic:holiday"],"novelty":["returning","first","published<24h"],"actionable":[]}},
     {"k":"ab96efc3bb5b","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/life/animals/unwrap-some-puppy-love-san-antonio-shelter-hosts-first-tail-waggin-tamalada-enrichment-donations-kennels-fostering-adoption-treats/273-51b8860f-61f6-4f15-bc87-3a485dcaabeb","h":"Unwrap some puppy love: San Antonio shelter hosts first Tail Waggin' Tamalada","p":"2026-12-09T12:49Z","fs":"2026-12-09T13:04Z","t":"2026-12-09T12:49Z","s":8,"g":{"fit":["city:San Antonio","topic:holiday"],"novelty":["first","published<24h"],"actionable":["date:dec. 12","price:free"]},"f":"t-d55cba4081","pr":"normal"},
@@ -454,9 +451,6 @@
     {"k":"be16982fbd2e","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/warm-love-cool-dreams-lineup-chicago-2027/","h":"Bladee, Twin Peaks, Animal Collective to headline Chicago's Warm Love, Cool Dreams festival in 2027","p":"2026-12-08T19:30Z","fs":"2026-12-08T19:47Z","t":"2026-12-08T19:30Z","s":6,"g":{"fit":["city:Chicago","topic:festival"],"novelty":["is back","published<24h"],"actionable":[]}},
     {"k":"9e0e8eed03d8","c":"San Diego","o":"timesofsandiego.com","n":"Times of San Diego (Arts)","u":"https://timesofsandiego.com/arts/2026/12/08/ocean-beach-jefferson-jay-sequel-hunt-holiday-spirit-book/","h":"OB's Jefferson Jay salutes season with sequel to 'Hunt for Holiday Spirit' children's book","p":"2026-12-08T19:15Z","fs":"2026-12-08T19:47Z","t":"2026-12-08T19:15Z","s":7,"g":{"fit":["city:San Diego (local outlet)","family:children's","topic:holiday"],"novelty":["new","published<24h"],"actionable":[]},"f":"t-93cd21b408","pr":"normal"},
     {"k":"739a562797eb","c":"San Diego","o":"kpbs.org","n":"KPBS (Arts & Culture)","u":"https://www.kpbs.org/news/arts-culture/2026/12/08/how-a-san-diego-candle-maker-is-using-fragrance-to-share-his-filipino-heritage","h":"How a San Diego candle maker is using fragrance to share his Filipino heritage","p":"2026-12-08T18:57Z","fs":"2026-12-08T19:47Z","t":"2026-12-08T18:57Z","s":4,"g":{"fit":["city:San Diego","family:family"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"a8253404034e","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/the-essence-festival-needs-a-home-newarks-ready-to-party","h":"The Essence Festival needs a home. Newark's ready to party.","p":"2026-12-08T18:51Z","fs":"2026-12-08T19:04Z","t":"2026-12-08T18:51Z","s":7,"g":{"fit":["city:New York City (local outlet)","topic:festival"],"novelty":["2026","published<24h"],"actionable":["date:july 5","place:essence festival"]},"e":["essence festival"],"f":"t-2728d338c4","pr":"normal"},
-    {"k":"a60d9b5397d0","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/waymo-expands-orlando-driverless-ride-service-area/74641652","h":"Waymo expands driverless ride service into more parts of Orlando","p":"2026-12-08T18:26Z","fs":"2026-12-08T19:04Z","t":"2026-12-08T18:26Z","s":4,"g":{"fit":["city:Orlando","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"b44b646eee67","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/plaque-commemorating-knicks-nba-title-unveiled-in-lower-manhattan/","h":"Plaque commemorating Knicks' NBA title unveiled in Lower Manhattan","p":"2026-12-08T18:05Z","fs":"2026-12-08T19:04Z","t":"2026-12-08T18:05Z","s":7,"g":{"fit":["city:New York City","topic:parade"],"novelty":["unveiled","published<24h"],"actionable":["date:tuesday"]},"f":"t-0b54fa1bb1","pr":"normal"},
-    {"k":"1e290371e5b3","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/crime/soh-dental-medicaid-kickbacks-settlement-3-million/287-712a87c1-3393-478a-a8ec-59a33ad412da","h":"Former Texas dental operator agrees to pay $3.9 million over alleged Medicaid kickbacks","p":"2026-12-08T17:05Z","fs":"2026-12-08T19:04Z","t":"2026-12-08T17:05Z","s":4,"g":{"fit":["city:San Antonio (local outlet)","family:families"],"novelty":["published<24h"],"actionable":["price:$3"]}}
+    {"k":"a8253404034e","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/the-essence-festival-needs-a-home-newarks-ready-to-party","h":"The Essence Festival needs a home. Newark's ready to party.","p":"2026-12-08T18:51Z","fs":"2026-12-08T19:04Z","t":"2026-12-08T18:51Z","s":7,"g":{"fit":["city:New York City (local outlet)","topic:festival"],"novelty":["2026","published<24h"],"actionable":["date:july 5","place:essence festival"]},"e":["essence festival"],"f":"t-2728d338c4","pr":"normal"}
   ]
 }
