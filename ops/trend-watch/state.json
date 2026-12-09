@@ -6,8 +6,8 @@
     "nyc-gothamist": {"url":"https://gothamist.com/feed","source_sig":"c2a76773004ec35d","status":"ok","ok_since":"2026-11-03T16:52Z"},
     "nyc-cbs-new-york": {"url":"https://www.cbsnews.com/newyork/latest/rss/main","source_sig":"d29952f5881fd79d","status":"ok","ok_since":"2026-11-03T16:52Z"},
     "nyc-mommy-poppins": {"url":"https://mommypoppins.com/rss.xml","source_sig":"ab5e9777cc31b436","status":"ok","ok_since":"2026-11-03T16:52Z"},
-    "chi-choose-chicago": {"url":"https://www.choosechicago.com/feed/","source_sig":"115001ca25db23d6","status":"ok","ok_since":"2026-11-03T16:52Z"},
-    "chi-choose-chicago-events": {"url":"https://www.choosechicago.com/events/feed/","source_sig":"0137b37f261a95ea","status":"ok","ok_since":"2026-11-03T16:52Z"},
+    "chi-choose-chicago": {"url":"https://www.choosechicago.com/feed/","source_sig":"115001ca25db23d6","status":"error","reason":"robots.txt unreachable (TimeoutError)","since":"2026-12-09T10:04Z","ok_since":"2026-11-03T16:52Z","errors":1},
+    "chi-choose-chicago-events": {"url":"https://www.choosechicago.com/events/feed/","source_sig":"0137b37f261a95ea","status":"error","reason":"robots.txt unreachable (TimeoutError)","since":"2026-12-09T10:04Z","ok_since":"2026-11-03T16:52Z","errors":1},
     "chi-secret-chicago": {"url":"https://secretchicago.com/feed/","source_sig":"a1155f7df909f14c","status":"ok","ok_since":"2026-11-03T16:52Z"},
     "chi-block-club": {"url":"https://blockclubchicago.org/feed/","source_sig":"fe2644feb4386dc5","status":"ok","ok_since":"2026-11-03T16:52Z"},
     "chi-sun-times": {"url":"https://chicago.suntimes.com/rss/index.xml","source_sig":"34daffb1ba4fc5d8","status":"ok","ok_since":"2026-11-03T16:52Z"},
@@ -41,8 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l8e7176577226": "2026-12-09T04:00Z",
-    "t4c9c4f523154": "2026-12-09T04:00Z",
     "l5b4095e24262": "2026-12-09T11:00Z",
     "tb760f00ff9d2": "2026-12-09T11:00Z",
     "l9373388bafa6": "2026-12-09T11:00Z",
@@ -428,9 +426,15 @@
     "l872c5acbb189": "2026-12-14T02:00Z",
     "ta540b5623290": "2026-12-14T02:00Z",
     "la0c39edb0258": "2026-12-14T02:00Z",
-    "td714bc030130": "2026-12-14T02:00Z"
+    "td714bc030130": "2026-12-14T02:00Z",
+    "lcebc80bb203a": "2026-12-14T10:00Z",
+    "td792f6ee9ac4": "2026-12-14T10:00Z",
+    "la9dd9c03d607": "2026-12-14T10:00Z",
+    "t0ddd5d3bf3b6": "2026-12-14T10:00Z"
   },
   "recent": [
+    {"k":"a9dd9c03d607","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/dc/2026/12/aquatic-murals-bring-color-comfort-to-dc-hospitals-newly-renovated-pediatric-wing/","h":"Aquatic murals bring color, comfort to DC hospital's newly renovated pediatric wing","p":"2026-12-09T09:36Z","fs":"2026-12-09T10:04Z","t":"2026-12-09T09:36Z","s":4,"g":{"fit":["city:Washington DC (local outlet)","family:children's"],"novelty":["published<24h"],"actionable":["place:national center"]},"e":["national center"]},
+    {"k":"cebc80bb203a","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/coastal/mission-beach-venomous-snake/","h":"Rare venomous sea snake washes ashore, prompts warning for San Diego beachgoers","p":"2026-12-09T07:03Z","fs":"2026-12-09T10:04Z","t":"2026-12-09T07:03Z","s":5,"g":{"fit":["city:San Diego","topic:museum"],"novelty":["published<24h"],"actionable":["place:mission beach"]},"e":["mission beach","san diego natural history museum"]},
     {"k":"a0c39edb0258","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/dreamhack-orlando-2027-orange-county-convention-center/74644723","h":"Globetrotting gaming festival DreamHack to make Orlando debut","p":"2026-12-09T01:36Z","fs":"2026-12-09T02:04Z","t":"2026-12-09T01:36Z","s":7,"g":{"fit":["city:Orlando","topic:festival"],"novelty":["debut","first ever","published<24h"],"actionable":["place:orange county convention center"]},"e":["orange county convention center"],"f":"t-8d98206340","pr":"normal"},
     {"k":"1d97755deea5","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/mamdani-rallies-supporters-behind-8b-plan-to-tax-nycs-wealthiest","h":"Mamdani rallies supporters behind $8B plan to tax NYC's wealthiest","p":"2026-12-09T01:27Z","fs":"2026-12-09T02:04Z","t":"2026-12-09T01:27Z","s":6,"g":{"fit":["city:New York City","topic:universal"],"novelty":["published<24h"],"actionable":["place:kings theatre","price:$8"]},"e":["kings theatre"]},
     {"k":"6327df752195","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/inside-nycs-only-hanukkah-pop-up-bar-in-tribeca/","h":"Inside NYC's only Hanukkah pop-up bar in Tribeca","p":"2026-12-09T01:00Z","fs":"2026-12-09T02:04Z","t":"2026-12-09T01:00Z","s":6,"g":{"fit":["city:New York City","topic:hanukkah,pop up"],"novelty":["first","published<24h"],"actionable":[]}},
@@ -460,8 +464,6 @@
     {"k":"b52096a671a0","c":"Washington DC","o":"washingtoncitypaper.com","n":"Washington City Paper","u":"https://washingtoncitypaper.com/article/798238/dc-gets-to-keep-childrens-hospital-but-east-of-the-river-distance-matters/","h":"D.C. Gets to Keep Children's Hospital, But East of the River \"Distance Matters\"","p":"2026-12-08T15:58Z","fs":"2026-12-08T16:04Z","t":"2026-12-08T15:58Z","s":5,"g":{"fit":["city:Washington DC","family:children's"],"novelty":["published<24h"],"actionable":["place:medstar washington hospital center"]},"e":["medstar washington hospital center"]},
     {"k":"95b7b560c83e","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/arts/things-to-do/san-antonios-free-new-years-eve-celebration-returns-with-fireworks-live-music-and-carnival-rides/","h":"San Antonio's free New Year's Eve celebration returns with fireworks, live music and carnival rides","p":"2026-12-08T15:53Z","fs":"2026-12-08T16:04Z","t":"2026-12-08T15:53Z","s":8,"g":{"fit":["city:San Antonio","topic:new year's eve,fireworks"],"novelty":["new","returns","first","published<24h"],"actionable":["date:new year's eve","price:free"]},"f":"t-1e90e6071f","pr":"normal"},
     {"k":"f30ae7bfaec6","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/08/where-to-find-santa-in-san-antonio-for-holiday-photos/","h":"Where to find Santa in San Antonio for holiday photos","p":"2026-12-08T13:41Z","fs":"2026-12-08T16:04Z","t":"2026-12-08T13:41Z","s":4,"g":{"fit":["city:San Antonio","topic:santa,holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"c0abd8c7f713","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/08/lab-grown-vs-natural-diamonds-what-to-know-before-buying-jewelry-this-holiday-season/","h":"Lab-grown vs. natural diamonds: What to know before buying jewelry this holiday season","p":"2026-12-08T13:38Z","fs":"2026-12-08T16:04Z","t":"2026-12-08T13:38Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"10949995099b","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/08/5-must-see-art-exhibits-to-check-out-in-december/","h":"5 Must-See Art Exhibits To Check Out In December","p":"2026-12-08T13:35Z","fs":"2026-12-08T16:04Z","t":"2026-12-08T13:35Z","s":5,"g":{"fit":["city:Chicago (local outlet)","topic:museum"],"novelty":["opening","published<24h"],"actionable":[]}},
-    {"k":"fad9998b459e","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/new-resident-finds-9-foot-alligator-his-central-florida-doorstep/CYESHTPH3JG3XE3DKO2ZRYIRIM/","h":"New resident finds 9-foot alligator on his Central Florida doorstep","p":"2026-12-08T13:25Z","fs":"2026-12-08T16:04Z","t":"2026-12-08T13:25Z","s":6,"g":{"fit":["city:Orlando","family:family"],"novelty":["new","published<24h"],"actionable":[]}}
+    {"k":"c0abd8c7f713","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/08/lab-grown-vs-natural-diamonds-what-to-know-before-buying-jewelry-this-holiday-season/","h":"Lab-grown vs. natural diamonds: What to know before buying jewelry this holiday season","p":"2026-12-08T13:38Z","fs":"2026-12-08T16:04Z","t":"2026-12-08T13:38Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}}
   ]
 }
