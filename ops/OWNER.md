@@ -49,7 +49,7 @@ Approved.
 - D68 (12-07): Approved: picks 12-07 row 4 (ski title "Is <Resort> Open Today?", all pages).
 
 ## Owner tasks
-- T4: Qwoted live 12-07; Source of Sources site down.
+- T4: Qwoted live 12-07. T5: cron token renewed 12-09 (to Mar 9, 2027).
 - T3 (open): Zernio connections, ZERNIO_API_KEY (D14); PINTEREST_BOARD_ID.
 
 ## Open
