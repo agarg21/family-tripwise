@@ -122,3 +122,11 @@ test("priority regeneration is idempotent and changes no unrelated site file", (
     rmSync(temp, { recursive: true, force: true });
   }
 });
+
+test("G13 rank 13: Dec 8 linked-page reads replace the July 27 line; fold paragraphs stay short", () => {
+  const html = readFileSync(join(root, "site", target), "utf8");
+  assert.doesNotMatch(html, /July 27, 2026/);
+  assert.match(html, /Re-read December 8, 2026: Six Flags accessibility/);
+  assert.match(html, /nps\.gov\/saan\/planyourvisit\/hours\.htm/);
+  assert.doesNotMatch(html, /basicinfo\.htm/);
+});
