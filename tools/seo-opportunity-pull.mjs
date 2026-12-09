@@ -6,6 +6,7 @@ const ROOT = fileURLToPath(new URL("../", import.meta.url));
 // Spend recorded in receipts before the GitHub workflow existed; the ledger never reports less.
 export const RECORDED_SPEND_FLOOR_USD = 0.3626;
 // Owner-approved cumulative DataForSEO budget across all receipts (ops/OWNER.md D8, raised from USD 5 on 2026-10-27).
+export const DOMAIN_RESERVE_USD = 0.07; // domain_rank_overview (~0.0101) + ranked_keywords (limit 25), conservative
 export const APPROVED_CUMULATIVE_CEILING_USD = 20; // historical manifests carry the earlier USD 5 ceiling, still valid (stricter)
 
 function ownData(object, key) {
@@ -40,11 +41,14 @@ function preflight(input) {
     batch_ceiling_usd: ownData(input, "batch_ceiling_usd"),
     keywords: taskStrings(ownData(input, "keywords"), 200, true),
     serp_keywords: taskStrings(ownData(input, "serp_keywords"), 12, false),
+    // Optional competitor domains (Conditions Now Q20, owner 2026-12-09): Labs domain overview + top ranked keywords each.
+    domains: Object.hasOwn(input, "domains") ? taskStrings(ownData(input, "domains"), 6, false) : Object.freeze([]),
   });
+  if (batch.domains.some((d) => !/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(d))) throw new Error("Invalid research domain");
   if (!Number.isFinite(batch.prior_spend_usd) || batch.prior_spend_usd < 0 || ![5, APPROVED_CUMULATIVE_CEILING_USD].includes(batch.cumulative_ceiling_usd)) throw new Error("Invalid authorized research budget");
   if (batch.serp_keywords.some((k) => !batch.keywords.includes(k))) throw new Error("Invalid SERP subset");
   // Conservative guard above the documented September17 observed prices; no clickstream/deeper SERPs.
-  const reserved = 0.1 + batch.keywords.length * 0.0002 + batch.serp_keywords.length * 0.01;
+  const reserved = 0.1 + batch.keywords.length * 0.0002 + batch.serp_keywords.length * 0.01 + batch.domains.length * DOMAIN_RESERVE_USD;
   if (batch.batch_ceiling_usd !== 0.5 || batch.prior_spend_usd + reserved > batch.cumulative_ceiling_usd || reserved > batch.batch_ceiling_usd) throw new Error("Budget preflight failed");
   return { batch, reserved };
 }
@@ -88,7 +92,8 @@ export async function runBatch(batch, output, { auth, fetcher = fetch } = {}) {
   await save();
   async function call(endpoint, payload, label) {
     const spent = report.calls.reduce((sum, c) => sum + (c.cost_usd || 0), 0);
-    const reserve = endpoint.startsWith("dataforseo_labs/") ? 0.1 + payload.keywords.length * 0.0002 : 0.01;
+    const reserve = endpoint.includes("keyword_overview") ? 0.1 + payload.keywords.length * 0.0002
+      : endpoint.includes("domain_rank_overview") ? 0.02 : endpoint.includes("ranked_keywords") ? 0.05 : 0.01;
     if (spent + reserve > batch.batch_ceiling_usd || batch.prior_spend_usd + spent + reserve > batch.cumulative_ceiling_usd) {
       report.stop_reason = "remaining-budget-headroom"; await save(); throw new Error("Remaining batch or cumulative budget cannot cover the next request");
     }
@@ -112,6 +117,18 @@ export async function runBatch(batch, output, { auth, fetcher = fetch } = {}) {
   const base = { location_code: 2840, language_code: "en" };
   report.keywords = keywordRows(await call("dataforseo_labs/google/keyword_overview/live", { ...base, keywords: batch.keywords, include_clickstream_data: false }, "keyword-overview"), batch.keywords); await save();
   for (const keyword of batch.serp_keywords) { report.serps.push(serpRows(await call("serp/google/organic/live/advanced", { ...base, keyword, depth: 10, device: "desktop", os: "windows" }, keyword), keyword)); await save(); }
+  report.domains = [];
+  for (const domain of batch.domains) {
+    const ov = (await call("dataforseo_labs/google/domain_rank_overview/live", { ...base, target: domain }, `overview ${domain}`)).tasks?.[0]?.result?.[0]?.items?.[0]?.metrics || {};
+    const rk = (await call("dataforseo_labs/google/ranked_keywords/live", { ...base, target: domain, limit: 25, order_by: ["ranked_serp_element.serp_item.etv,desc"] }, `ranked ${domain}`)).tasks?.[0]?.result?.[0] || {};
+    const o = ov.organic || {};
+    report.domains.push({ domain, organic_etv: o.etv ?? null, organic_keywords: o.count ?? null, pos_1: o.pos_1 ?? null, pos_2_3: o.pos_2_3 ?? null,
+      pos_4_10: o.pos_4_10 ?? null, paid_etv: ov.paid?.etv ?? null, ranked_total: rk.total_count ?? null,
+      top_keywords: (rk.items || []).map((it) => ({ keyword: it.keyword_data?.keyword ?? null, search_volume: it.keyword_data?.keyword_info?.search_volume ?? null,
+        rank: it.ranked_serp_element?.serp_item?.rank_group ?? null, etv: it.ranked_serp_element?.serp_item?.etv ?? null,
+        path: (() => { try { return new URL(it.ranked_serp_element?.serp_item?.url).pathname; } catch { return null; } })() })) });
+    await save();
+  }
   report.total_cost_usd = report.calls.reduce((sum, c) => sum + c.cost_usd, 0);
   report.completed_at = new Date().toISOString(); await save();
   return report;
@@ -137,9 +154,9 @@ export async function cumulativeSpend(dir) {
 // keywords; budget fields come from code and the receipt ledger, never from the request.
 export async function requestBatch(request, researchDir) {
   if (!request || typeof request !== "object" || Array.isArray(request)) throw new Error("Invalid research request");
-  for (const key of Object.keys(request)) if (!["action", "keywords", "serp_keywords", "purpose"].includes(key)) throw new Error(`Unexpected request field ${key}`);
+  for (const key of Object.keys(request)) if (!["action", "keywords", "serp_keywords", "domains", "purpose"].includes(key)) throw new Error(`Unexpected request field ${key}`);
   if (request.purpose !== undefined && (typeof request.purpose !== "string" || request.purpose.length > 300)) throw new Error("Request purpose must be a short string");
-  return { action: request.action, keywords: request.keywords, serp_keywords: request.serp_keywords ?? [],
+  return { action: request.action, keywords: request.keywords, serp_keywords: request.serp_keywords ?? [], domains: request.domains ?? [],
     prior_spend_usd: Math.max(await cumulativeSpend(researchDir), RECORDED_SPEND_FLOOR_USD), cumulative_ceiling_usd: APPROVED_CUMULATIVE_CEILING_USD, batch_ceiling_usd: 0.5 };
 }
 function envAuth() {
