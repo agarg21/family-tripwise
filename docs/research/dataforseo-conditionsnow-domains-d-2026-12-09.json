@@ -1,0 +1,2027 @@
+{
+  "schema_version": 1,
+  "action": "Q20",
+  "action_source": "manifest",
+  "collected_at": "2026-12-09T10:48:38.209Z",
+  "market": "US",
+  "location_code": 2840,
+  "language_code": "en",
+  "budget": {
+    "batch_ceiling_usd": 0.5,
+    "cumulative_ceiling_usd": 20,
+    "prior_spend_usd": 9.671040000000005
+  },
+  "calls": [
+    {
+      "endpoint": "dataforseo_labs/google/keyword_overview/live",
+      "label": "keyword-overview",
+      "status": "success",
+      "cost_usd": 0.01224,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "dataforseo_labs/google/domain_rank_overview/live",
+      "label": "overview windy.com",
+      "status": "success",
+      "cost_usd": 0.01212,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "dataforseo_labs/google/ranked_keywords/live",
+      "label": "ranked windy.com",
+      "status": "success",
+      "cost_usd": 0.015,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "dataforseo_labs/google/domain_rank_overview/live",
+      "label": "overview opensnow.com",
+      "status": "success",
+      "cost_usd": 0.01212,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "dataforseo_labs/google/ranked_keywords/live",
+      "label": "ranked opensnow.com",
+      "status": "success",
+      "cost_usd": 0.015,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "dataforseo_labs/google/domain_rank_overview/live",
+      "label": "overview onthesnow.com",
+      "status": "success",
+      "cost_usd": 0.01212,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "dataforseo_labs/google/ranked_keywords/live",
+      "label": "ranked onthesnow.com",
+      "status": "success",
+      "cost_usd": 0.015,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "dataforseo_labs/google/domain_rank_overview/live",
+      "label": "overview sigalert.com",
+      "status": "success",
+      "cost_usd": 0.01212,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "dataforseo_labs/google/ranked_keywords/live",
+      "label": "ranked sigalert.com",
+      "status": "success",
+      "cost_usd": 0.015,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "dataforseo_labs/google/domain_rank_overview/live",
+      "label": "overview weatherbug.com",
+      "status": "success",
+      "cost_usd": 0.01212,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "dataforseo_labs/google/ranked_keywords/live",
+      "label": "ranked weatherbug.com",
+      "status": "success",
+      "cost_usd": 0.015,
+      "status_code": 20000
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "snoqualmie pass webcam",
+      "search_volume": 33100,
+      "keyword_difficulty": 9,
+      "cpc": null,
+      "metrics_updated_at": "2026-11-21 06:07:10 +00:00",
+      "monthly_searches": [
+        {
+          "year": 2026,
+          "month": 10,
+          "search_volume": 14800
+        },
+        {
+          "year": 2026,
+          "month": 9,
+          "search_volume": 1900
+        },
+        {
+          "year": 2026,
+          "month": 8,
+          "search_volume": 2400
+        },
+        {
+          "year": 2026,
+          "month": 7,
+          "search_volume": 1300
+        },
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 1600
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 4400
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 22200
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 90500
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 33100
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 60500
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 110000
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 49500
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 27100
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 1900
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 1300
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 1300
+        },
+        {
+          "year": 2025,
+          "month": 6,
+          "search_volume": 1600
+        },
+        {
+          "year": 2025,
+          "month": 5,
+          "search_volume": 2900
+        },
+        {
+          "year": 2025,
+          "month": 4,
+          "search_volume": 6600
+        },
+        {
+          "year": 2025,
+          "month": 3,
+          "search_volume": 40500
+        },
+        {
+          "year": 2025,
+          "month": 2,
+          "search_volume": 60500
+        },
+        {
+          "year": 2025,
+          "month": 1,
+          "search_volume": 49500
+        },
+        {
+          "year": 2024,
+          "month": 12,
+          "search_volume": 90500
+        },
+        {
+          "year": 2024,
+          "month": 11,
+          "search_volume": 90500
+        },
+        {
+          "year": 2024,
+          "month": 10,
+          "search_volume": 8100
+        },
+        {
+          "year": 2024,
+          "month": 9,
+          "search_volume": 1600
+        },
+        {
+          "year": 2024,
+          "month": 8,
+          "search_volume": 1300
+        },
+        {
+          "year": 2024,
+          "month": 7,
+          "search_volume": 1000
+        },
+        {
+          "year": 2024,
+          "month": 6,
+          "search_volume": 1900
+        },
+        {
+          "year": 2024,
+          "month": 5,
+          "search_volume": 3600
+        },
+        {
+          "year": 2024,
+          "month": 4,
+          "search_volume": 6600
+        },
+        {
+          "year": 2024,
+          "month": 3,
+          "search_volume": 22200
+        },
+        {
+          "year": 2024,
+          "month": 2,
+          "search_volume": 33100
+        },
+        {
+          "year": 2024,
+          "month": 1,
+          "search_volume": 60500
+        },
+        {
+          "year": 2023,
+          "month": 12,
+          "search_volume": 60500
+        },
+        {
+          "year": 2023,
+          "month": 11,
+          "search_volume": 22200
+        },
+        {
+          "year": 2023,
+          "month": 10,
+          "search_volume": 9900
+        },
+        {
+          "year": 2023,
+          "month": 9,
+          "search_volume": 1300
+        },
+        {
+          "year": 2023,
+          "month": 8,
+          "search_volume": 1000
+        },
+        {
+          "year": 2023,
+          "month": 7,
+          "search_volume": 590
+        },
+        {
+          "year": 2023,
+          "month": 6,
+          "search_volume": 1300
+        },
+        {
+          "year": 2023,
+          "month": 5,
+          "search_volume": 1900
+        },
+        {
+          "year": 2023,
+          "month": 4,
+          "search_volume": 9900
+        },
+        {
+          "year": 2023,
+          "month": 3,
+          "search_volume": 18100
+        },
+        {
+          "year": 2023,
+          "month": 2,
+          "search_volume": 22200
+        },
+        {
+          "year": 2023,
+          "month": 1,
+          "search_volume": 12100
+        },
+        {
+          "year": 2022,
+          "month": 12,
+          "search_volume": 40500
+        },
+        {
+          "year": 2022,
+          "month": 11,
+          "search_volume": 49500
+        },
+        {
+          "year": 2022,
+          "month": 10,
+          "search_volume": 6600
+        },
+        {
+          "year": 2022,
+          "month": 9,
+          "search_volume": 1000
+        },
+        {
+          "year": 2022,
+          "month": 8,
+          "search_volume": 720
+        },
+        {
+          "year": 2022,
+          "month": 7,
+          "search_volume": 720
+        },
+        {
+          "year": 2022,
+          "month": 6,
+          "search_volume": 1300
+        },
+        {
+          "year": 2022,
+          "month": 5,
+          "search_volume": 4400
+        },
+        {
+          "year": 2022,
+          "month": 4,
+          "search_volume": 22200
+        },
+        {
+          "year": 2022,
+          "month": 3,
+          "search_volume": 9900
+        },
+        {
+          "year": 2022,
+          "month": 2,
+          "search_volume": 18100
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "search_volume": 33100
+        },
+        {
+          "year": 2021,
+          "month": 12,
+          "search_volume": 60500
+        },
+        {
+          "year": 2021,
+          "month": 11,
+          "search_volume": 33100
+        },
+        {
+          "year": 2021,
+          "month": 10,
+          "search_volume": 5400
+        },
+        {
+          "year": 2021,
+          "month": 9,
+          "search_volume": 720
+        },
+        {
+          "year": 2021,
+          "month": 8,
+          "search_volume": 720
+        },
+        {
+          "year": 2021,
+          "month": 7,
+          "search_volume": 590
+        },
+        {
+          "year": 2021,
+          "month": 6,
+          "search_volume": 590
+        },
+        {
+          "year": 2021,
+          "month": 5,
+          "search_volume": 1300
+        },
+        {
+          "year": 2021,
+          "month": 4,
+          "search_volume": 3600
+        },
+        {
+          "year": 2021,
+          "month": 3,
+          "search_volume": 5400
+        },
+        {
+          "year": 2021,
+          "month": 2,
+          "search_volume": 22200
+        },
+        {
+          "year": 2021,
+          "month": 1,
+          "search_volume": 14800
+        },
+        {
+          "year": 2020,
+          "month": 12,
+          "search_volume": 14800
+        },
+        {
+          "year": 2020,
+          "month": 11,
+          "search_volume": 12100
+        },
+        {
+          "year": 2020,
+          "month": 10,
+          "search_volume": 3600
+        },
+        {
+          "year": 2020,
+          "month": 9,
+          "search_volume": 1000
+        },
+        {
+          "year": 2020,
+          "month": 8,
+          "search_volume": 260
+        },
+        {
+          "year": 2020,
+          "month": 7,
+          "search_volume": 390
+        },
+        {
+          "year": 2020,
+          "month": 6,
+          "search_volume": 390
+        },
+        {
+          "year": 2020,
+          "month": 5,
+          "search_volume": 720
+        },
+        {
+          "year": 2020,
+          "month": 4,
+          "search_volume": 1000
+        },
+        {
+          "year": 2020,
+          "month": 3,
+          "search_volume": 2900
+        },
+        {
+          "year": 2020,
+          "month": 2,
+          "search_volume": 6600
+        },
+        {
+          "year": 2020,
+          "month": 1,
+          "search_volume": 14800
+        },
+        {
+          "year": 2019,
+          "month": 12,
+          "search_volume": 12100
+        },
+        {
+          "year": 2019,
+          "month": 11,
+          "search_volume": 5400
+        },
+        {
+          "year": 2019,
+          "month": 10,
+          "search_volume": 4400
+        },
+        {
+          "year": 2019,
+          "month": 9,
+          "search_volume": 1300
+        },
+        {
+          "year": 2019,
+          "month": 8,
+          "search_volume": 260
+        },
+        {
+          "year": 2019,
+          "month": 7,
+          "search_volume": 320
+        },
+        {
+          "year": 2019,
+          "month": 6,
+          "search_volume": 320
+        },
+        {
+          "year": 2019,
+          "month": 5,
+          "search_volume": 390
+        },
+        {
+          "year": 2019,
+          "month": 4,
+          "search_volume": 720
+        },
+        {
+          "year": 2019,
+          "month": 3,
+          "search_volume": 1000
+        },
+        {
+          "year": 2019,
+          "month": 2,
+          "search_volume": 4400
+        },
+        {
+          "year": 2019,
+          "month": 1,
+          "search_volume": 3600
+        },
+        {
+          "year": 2018,
+          "month": 12,
+          "search_volume": 8100
+        },
+        {
+          "year": 2018,
+          "month": 11,
+          "search_volume": 4400
+        },
+        {
+          "year": 2018,
+          "month": 10,
+          "search_volume": 880
+        }
+      ],
+      "data_state": "provider-estimate"
+    },
+    {
+      "keyword": "caltrans cameras",
+      "search_volume": 60500,
+      "keyword_difficulty": 18,
+      "cpc": null,
+      "metrics_updated_at": "2026-11-20 21:42:41 +00:00",
+      "monthly_searches": [
+        {
+          "year": 2026,
+          "month": 10,
+          "search_volume": 18100
+        },
+        {
+          "year": 2026,
+          "month": 9,
+          "search_volume": 18100
+        },
+        {
+          "year": 2026,
+          "month": 8,
+          "search_volume": 18100
+        },
+        {
+          "year": 2026,
+          "month": 7,
+          "search_volume": 18100
+        },
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 14800
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 22200
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 74000
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 22200
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 201000
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 110000
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 165000
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 74000
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 49500
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 14800
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 14800
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 18100
+        },
+        {
+          "year": 2025,
+          "month": 6,
+          "search_volume": 14800
+        },
+        {
+          "year": 2025,
+          "month": 5,
+          "search_volume": 18100
+        },
+        {
+          "year": 2025,
+          "month": 4,
+          "search_volume": 40500
+        },
+        {
+          "year": 2025,
+          "month": 3,
+          "search_volume": 135000
+        },
+        {
+          "year": 2025,
+          "month": 2,
+          "search_volume": 135000
+        },
+        {
+          "year": 2025,
+          "month": 1,
+          "search_volume": 74000
+        },
+        {
+          "year": 2024,
+          "month": 12,
+          "search_volume": 135000
+        },
+        {
+          "year": 2024,
+          "month": 11,
+          "search_volume": 135000
+        },
+        {
+          "year": 2024,
+          "month": 10,
+          "search_volume": 18100
+        },
+        {
+          "year": 2024,
+          "month": 9,
+          "search_volume": 14800
+        },
+        {
+          "year": 2024,
+          "month": 8,
+          "search_volume": 18100
+        },
+        {
+          "year": 2024,
+          "month": 7,
+          "search_volume": 22200
+        },
+        {
+          "year": 2024,
+          "month": 6,
+          "search_volume": 14800
+        },
+        {
+          "year": 2024,
+          "month": 5,
+          "search_volume": 33100
+        },
+        {
+          "year": 2024,
+          "month": 4,
+          "search_volume": 49500
+        },
+        {
+          "year": 2024,
+          "month": 3,
+          "search_volume": 201000
+        },
+        {
+          "year": 2024,
+          "month": 2,
+          "search_volume": 165000
+        },
+        {
+          "year": 2024,
+          "month": 1,
+          "search_volume": 165000
+        },
+        {
+          "year": 2023,
+          "month": 12,
+          "search_volume": 74000
+        },
+        {
+          "year": 2023,
+          "month": 11,
+          "search_volume": 33100
+        },
+        {
+          "year": 2023,
+          "month": 10,
+          "search_volume": 14800
+        },
+        {
+          "year": 2023,
+          "month": 9,
+          "search_volume": 12100
+        },
+        {
+          "year": 2023,
+          "month": 8,
+          "search_volume": 18100
+        },
+        {
+          "year": 2023,
+          "month": 7,
+          "search_volume": 12100
+        },
+        {
+          "year": 2023,
+          "month": 6,
+          "search_volume": 14800
+        },
+        {
+          "year": 2023,
+          "month": 5,
+          "search_volume": 27100
+        },
+        {
+          "year": 2023,
+          "month": 4,
+          "search_volume": 49500
+        },
+        {
+          "year": 2023,
+          "month": 3,
+          "search_volume": 246000
+        },
+        {
+          "year": 2023,
+          "month": 2,
+          "search_volume": 201000
+        },
+        {
+          "year": 2023,
+          "month": 1,
+          "search_volume": 201000
+        },
+        {
+          "year": 2022,
+          "month": 12,
+          "search_volume": 201000
+        },
+        {
+          "year": 2022,
+          "month": 11,
+          "search_volume": 90500
+        },
+        {
+          "year": 2022,
+          "month": 10,
+          "search_volume": 8100
+        },
+        {
+          "year": 2022,
+          "month": 9,
+          "search_volume": 14800
+        },
+        {
+          "year": 2022,
+          "month": 8,
+          "search_volume": 9900
+        },
+        {
+          "year": 2022,
+          "month": 7,
+          "search_volume": 9900
+        },
+        {
+          "year": 2022,
+          "month": 6,
+          "search_volume": 8100
+        },
+        {
+          "year": 2022,
+          "month": 5,
+          "search_volume": 22200
+        },
+        {
+          "year": 2022,
+          "month": 4,
+          "search_volume": 49500
+        },
+        {
+          "year": 2022,
+          "month": 3,
+          "search_volume": 27100
+        },
+        {
+          "year": 2022,
+          "month": 2,
+          "search_volume": 33100
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "search_volume": 33100
+        },
+        {
+          "year": 2021,
+          "month": 12,
+          "search_volume": 301000
+        },
+        {
+          "year": 2021,
+          "month": 11,
+          "search_volume": 18100
+        },
+        {
+          "year": 2021,
+          "month": 10,
+          "search_volume": 49500
+        },
+        {
+          "year": 2021,
+          "month": 9,
+          "search_volume": 14800
+        },
+        {
+          "year": 2021,
+          "month": 8,
+          "search_volume": 40500
+        },
+        {
+          "year": 2021,
+          "month": 7,
+          "search_volume": 14800
+        },
+        {
+          "year": 2021,
+          "month": 6,
+          "search_volume": 8100
+        },
+        {
+          "year": 2021,
+          "month": 5,
+          "search_volume": 12100
+        },
+        {
+          "year": 2021,
+          "month": 4,
+          "search_volume": 12100
+        },
+        {
+          "year": 2021,
+          "month": 3,
+          "search_volume": 40500
+        },
+        {
+          "year": 2021,
+          "month": 2,
+          "search_volume": 40500
+        },
+        {
+          "year": 2021,
+          "month": 1,
+          "search_volume": 110000
+        },
+        {
+          "year": 2020,
+          "month": 12,
+          "search_volume": 40500
+        },
+        {
+          "year": 2020,
+          "month": 11,
+          "search_volume": 33100
+        },
+        {
+          "year": 2020,
+          "month": 10,
+          "search_volume": 5400
+        },
+        {
+          "year": 2020,
+          "month": 9,
+          "search_volume": 9900
+        },
+        {
+          "year": 2020,
+          "month": 8,
+          "search_volume": 9900
+        },
+        {
+          "year": 2020,
+          "month": 7,
+          "search_volume": 6600
+        },
+        {
+          "year": 2020,
+          "month": 6,
+          "search_volume": 8100
+        },
+        {
+          "year": 2020,
+          "month": 5,
+          "search_volume": 9900
+        },
+        {
+          "year": 2020,
+          "month": 4,
+          "search_volume": 18100
+        },
+        {
+          "year": 2020,
+          "month": 3,
+          "search_volume": 60500
+        },
+        {
+          "year": 2020,
+          "month": 2,
+          "search_volume": 8100
+        },
+        {
+          "year": 2020,
+          "month": 1,
+          "search_volume": 49500
+        },
+        {
+          "year": 2019,
+          "month": 12,
+          "search_volume": 74000
+        },
+        {
+          "year": 2019,
+          "month": 11,
+          "search_volume": 74000
+        },
+        {
+          "year": 2019,
+          "month": 10,
+          "search_volume": 6600
+        },
+        {
+          "year": 2019,
+          "month": 9,
+          "search_volume": 12100
+        },
+        {
+          "year": 2019,
+          "month": 8,
+          "search_volume": 4400
+        },
+        {
+          "year": 2019,
+          "month": 7,
+          "search_volume": 4400
+        },
+        {
+          "year": 2019,
+          "month": 6,
+          "search_volume": 4400
+        },
+        {
+          "year": 2019,
+          "month": 5,
+          "search_volume": 14800
+        },
+        {
+          "year": 2019,
+          "month": 4,
+          "search_volume": 6600
+        },
+        {
+          "year": 2019,
+          "month": 3,
+          "search_volume": 22200
+        },
+        {
+          "year": 2019,
+          "month": 2,
+          "search_volume": 90500
+        },
+        {
+          "year": 2019,
+          "month": 1,
+          "search_volume": 49500
+        },
+        {
+          "year": 2018,
+          "month": 12,
+          "search_volume": 33100
+        },
+        {
+          "year": 2018,
+          "month": 11,
+          "search_volume": 27100
+        }
+      ],
+      "data_state": "provider-estimate"
+    }
+  ],
+  "serps": [],
+  "limitations": [
+    "Provider estimates, not people or traffic forecasts",
+    "Null metrics are unknown, not zero",
+    "KD zero is not proof of easy ranking",
+    "Monthly history can lag launches; seasonality is not trend proof",
+    "No paid automatic retries; unknown outcomes require reconciliation"
+  ],
+  "domains": [
+    {
+      "domain": "windy.com",
+      "organic_etv": 198234.37582019757,
+      "organic_keywords": 56910,
+      "pos_1": 798,
+      "pos_2_3": 1639,
+      "pos_4_10": 9021,
+      "paid_etv": 0,
+      "ranked_total": 56910,
+      "top_keywords": [
+        {
+          "keyword": "windy",
+          "search_volume": 201000,
+          "rank": 1,
+          "etv": 40235.90234375,
+          "path": "/-Waves-waves"
+        },
+        {
+          "keyword": "windy com",
+          "search_volume": 40500,
+          "rank": 1,
+          "etv": 19711.244140625,
+          "path": "/"
+        },
+        {
+          "keyword": "tiempo",
+          "search_volume": 5000000,
+          "rank": 33,
+          "etv": 18602.537109375,
+          "path": "/es/-Radar-del-tiempo-radar"
+        },
+        {
+          "keyword": "windy app",
+          "search_volume": 14800,
+          "rank": 1,
+          "etv": 8395.67578125,
+          "path": "/-Waves-waves"
+        },
+        {
+          "keyword": "wind",
+          "search_volume": 110000,
+          "rank": 1,
+          "etv": 6700.435546875,
+          "path": "/-Waves-waves"
+        },
+        {
+          "keyword": "weather radar",
+          "search_volume": 2240000,
+          "rank": 31,
+          "etv": 6286.92724609375,
+          "path": "/-Weather-radar-radar"
+        },
+        {
+          "keyword": "windy weather",
+          "search_volume": 14800,
+          "rank": 1,
+          "etv": 5136.31884765625,
+          "path": "/-Waves-waves"
+        },
+        {
+          "keyword": "windyty",
+          "search_volume": 4400,
+          "rank": 1,
+          "etv": 1375.999755859375,
+          "path": "/-Waves-waves"
+        },
+        {
+          "keyword": "radar wind",
+          "search_volume": 2900,
+          "rank": 1,
+          "etv": 929.0096435546875,
+          "path": "/-Weather-radar-radar"
+        },
+        {
+          "keyword": "cloudy weather",
+          "search_volume": 2900,
+          "rank": 1,
+          "etv": 928.048583984375,
+          "path": "/-Waves-waves"
+        },
+        {
+          "keyword": "webcams for weather",
+          "search_volume": 1600,
+          "rank": 1,
+          "etv": 844.7340698242188,
+          "path": "/webcams"
+        },
+        {
+          "keyword": "windy weather radar",
+          "search_volume": 1600,
+          "rank": 1,
+          "etv": 844.7340698242188,
+          "path": "/-Weather-radar-radar"
+        },
+        {
+          "keyword": "webcam",
+          "search_volume": 135000,
+          "rank": 6,
+          "etv": 764.0699462890625,
+          "path": "/webcams"
+        },
+        {
+          "keyword": "radar",
+          "search_volume": 673000,
+          "rank": 29,
+          "etv": 694.062255859375,
+          "path": "/-Weather-radar-radar"
+        },
+        {
+          "keyword": "lightning strike map",
+          "search_volume": 60500,
+          "rank": 16,
+          "etv": 643.4174194335938,
+          "path": "/articles/28646"
+        },
+        {
+          "keyword": "local radar",
+          "search_volume": 165000,
+          "rank": 29,
+          "etv": 580.1541748046875,
+          "path": "/-Weather-radar-radar"
+        },
+        {
+          "keyword": "weather.com radar",
+          "search_volume": 18100,
+          "rank": 5,
+          "etv": 563.9921875,
+          "path": "/-Weather-radar-radar"
+        },
+        {
+          "keyword": "radar weather",
+          "search_volume": 135000,
+          "rank": 25,
+          "etv": 537.9776611328125,
+          "path": "/-Weather-radar-radar"
+        },
+        {
+          "keyword": "windytv",
+          "search_volume": 880,
+          "rank": 1,
+          "etv": 525.7005004882812,
+          "path": "/-Waves-waves"
+        },
+        {
+          "keyword": "doppler radar live",
+          "search_volume": 90500,
+          "rank": 20,
+          "etv": 521.396484375,
+          "path": "/-Weather-radar-radar"
+        },
+        {
+          "keyword": "windy radar",
+          "search_volume": 1600,
+          "rank": 1,
+          "etv": 512.5570678710938,
+          "path": "/-Weather-radar-radar"
+        },
+        {
+          "keyword": "weather app forecast",
+          "search_volume": 74000,
+          "rank": 14,
+          "etv": 507.7904357910156,
+          "path": "/-Waves-waves"
+        },
+        {
+          "keyword": "doppler radar",
+          "search_volume": 246000,
+          "rank": 40,
+          "etv": 504.7925720214844,
+          "path": "/-Weather-radar-radar"
+        },
+        {
+          "keyword": "windy weather forecast",
+          "search_volume": 1600,
+          "rank": 1,
+          "etv": 498.3930969238281,
+          "path": "/-Waves-waves"
+        },
+        {
+          "keyword": "radar del tiempo",
+          "search_volume": 14800,
+          "rank": 3,
+          "etv": 494.4183654785156,
+          "path": "/es/-Radar-del-tiempo-radar"
+        }
+      ]
+    },
+    {
+      "domain": "opensnow.com",
+      "organic_etv": 264928.3026356393,
+      "organic_keywords": 108869,
+      "pos_1": 1856,
+      "pos_2_3": 4745,
+      "pos_4_10": 19639,
+      "paid_etv": 0,
+      "ranked_total": 108869,
+      "top_keywords": [
+        {
+          "keyword": "kirkwood mountain cam",
+          "search_volume": 6600,
+          "rank": 1,
+          "etv": 3114.1259765625,
+          "path": "/location/kirkwood/cams"
+        },
+        {
+          "keyword": "opensnow",
+          "search_volume": 22200,
+          "rank": 1,
+          "etv": 2647.290771484375,
+          "path": "/"
+        },
+        {
+          "keyword": "mt rose camera",
+          "search_volume": 12100,
+          "rank": 2,
+          "etv": 1888.6800537109375,
+          "path": "/location/mtrose/cams"
+        },
+        {
+          "keyword": "webcams mt rose",
+          "search_volume": 12100,
+          "rank": 2,
+          "etv": 1888.6800537109375,
+          "path": "/location/mtrose/cams"
+        },
+        {
+          "keyword": "snow forecast",
+          "search_volume": 60500,
+          "rank": 3,
+          "etv": 1337.374267578125,
+          "path": "/"
+        },
+        {
+          "keyword": "webcam china peak",
+          "search_volume": 6600,
+          "rank": 2,
+          "etv": 1077.0887451171875,
+          "path": "/location/chinapeak/cams"
+        },
+        {
+          "keyword": "opensnow colorado",
+          "search_volume": 2400,
+          "rank": 1,
+          "etv": 1056.445556640625,
+          "path": "/dailysnow/colorado"
+        },
+        {
+          "keyword": "weather manitou springs",
+          "search_volume": 9900,
+          "rank": 1,
+          "etv": 1006.4222412109375,
+          "path": "/location/manitou-incline/weather"
+        },
+        {
+          "keyword": "china peak camera",
+          "search_volume": 6600,
+          "rank": 2,
+          "etv": 860.0825805664062,
+          "path": "/location/chinapeak/cams"
+        },
+        {
+          "keyword": "weather fort gordon",
+          "search_volume": 1600,
+          "rank": 1,
+          "etv": 805.6651000976562,
+          "path": "/location/fort-gordon-ga-us/weather"
+        },
+        {
+          "keyword": "china peak webcam",
+          "search_volume": 6600,
+          "rank": 2,
+          "etv": 779.5619506835938,
+          "path": "/location/chinapeak/cams"
+        },
+        {
+          "keyword": "mount charleston camera",
+          "search_volume": 2400,
+          "rank": 1,
+          "etv": 768.8355712890625,
+          "path": "/location/mount-charleston-nv-us/cams"
+        },
+        {
+          "keyword": "mt rose cams",
+          "search_volume": 12100,
+          "rank": 2,
+          "etv": 743.2877807617188,
+          "path": "/location/mtrose/cams"
+        },
+        {
+          "keyword": "arizona snowbowl webcam",
+          "search_volume": 5400,
+          "rank": 2,
+          "etv": 696.6495971679688,
+          "path": "/location/arizonasnowbowl/cams"
+        },
+        {
+          "keyword": "weather carrabassett valley",
+          "search_volume": 1900,
+          "rank": 1,
+          "etv": 682.5939331054688,
+          "path": "/location/carrabassett-valley-me-us/weather"
+        },
+        {
+          "keyword": "mt rose webcam",
+          "search_volume": 12100,
+          "rank": 3,
+          "etv": 664.2107543945312,
+          "path": "/location/mtrose/cams"
+        },
+        {
+          "keyword": "mt charleston live cam",
+          "search_volume": 2400,
+          "rank": 1,
+          "etv": 656.7974853515625,
+          "path": "/location/mount-charleston-nv-us/cams"
+        },
+        {
+          "keyword": "mt hood webcams",
+          "search_volume": 8100,
+          "rank": 3,
+          "etv": 647.3477172851562,
+          "path": "/location/mount-hood/cams"
+        },
+        {
+          "keyword": "sayner wi weather",
+          "search_volume": 1300,
+          "rank": 1,
+          "etv": 641.3067016601562,
+          "path": "/location/sayner-wi-us/weather"
+        },
+        {
+          "keyword": "sugar mountain webcam",
+          "search_volume": 8100,
+          "rank": 3,
+          "etv": 628.7265014648438,
+          "path": "/location/sugarmountain/cams"
+        },
+        {
+          "keyword": "china peak live camera",
+          "search_volume": 6600,
+          "rank": 3,
+          "etv": 622.5835571289062,
+          "path": "/location/chinapeak/cams"
+        },
+        {
+          "keyword": "china peak ski cam",
+          "search_volume": 6600,
+          "rank": 3,
+          "etv": 622.5835571289062,
+          "path": "/location/chinapeak/cams"
+        },
+        {
+          "keyword": "custer webcam",
+          "search_volume": 1300,
+          "rank": 1,
+          "etv": 613.388427734375,
+          "path": "/location/custer-state-park-visitor-center/cams"
+        },
+        {
+          "keyword": "kirkwood mountain resort webcam",
+          "search_volume": 1000,
+          "rank": 1,
+          "etv": 597.386962890625,
+          "path": "/location/kirkwood/cams"
+        },
+        {
+          "keyword": "weather el paso",
+          "search_volume": 135000,
+          "rank": 20,
+          "etv": 553.4191284179688,
+          "path": "/location/el-paso-tx-us-8r69y1/weather"
+        }
+      ]
+    },
+    {
+      "domain": "onthesnow.com",
+      "organic_etv": 1073567.848231127,
+      "organic_keywords": 100995,
+      "pos_1": 4713,
+      "pos_2_3": 22914,
+      "pos_4_10": 37290,
+      "paid_etv": 0,
+      "ranked_total": 100995,
+      "top_keywords": [
+        {
+          "keyword": "alyeska resort",
+          "search_volume": 33100,
+          "rank": 1,
+          "etv": 6786.64111328125,
+          "path": "/alaska/alyeska-resort/ski-resort"
+        },
+        {
+          "keyword": "ikon pass",
+          "search_volume": 165000,
+          "rank": 2,
+          "etv": 6599.80322265625,
+          "path": "/news/ikon-pass-buyers-guide/"
+        },
+        {
+          "keyword": "durango purgatory ski resort",
+          "search_volume": 49500,
+          "rank": 2,
+          "etv": 6520.23681640625,
+          "path": "/colorado/durango-mountain-resort/ski-resort"
+        },
+        {
+          "keyword": "copper mountain colorado ski resorts",
+          "search_volume": 135000,
+          "rank": 2,
+          "etv": 6451.5947265625,
+          "path": "/colorado/copper-mountain-resort/ski-resort"
+        },
+        {
+          "keyword": "copper mountain ski resort in colorado",
+          "search_volume": 135000,
+          "rank": 2,
+          "etv": 6451.5947265625,
+          "path": "/colorado/copper-mountain-resort/ski-resort"
+        },
+        {
+          "keyword": "loveland ski area",
+          "search_volume": 49500,
+          "rank": 2,
+          "etv": 6281.58544921875,
+          "path": "/colorado/loveland/ski-resort"
+        },
+        {
+          "keyword": "california northstar resort",
+          "search_volume": 74000,
+          "rank": 3,
+          "etv": 5466.1787109375,
+          "path": "/california/northstar-california/ski-resort"
+        },
+        {
+          "keyword": "deer valley ski resort utah",
+          "search_volume": 40500,
+          "rank": 2,
+          "etv": 5334.7392578125,
+          "path": "/utah/deer-valley-resort/skireport"
+        },
+        {
+          "keyword": "bittersweet ski resort",
+          "search_volume": 12100,
+          "rank": 1,
+          "etv": 5244.30078125,
+          "path": "/michigan/bittersweet-ski-area/skireport"
+        },
+        {
+          "keyword": "bridger bowl ski area montana",
+          "search_volume": 33100,
+          "rank": 2,
+          "etv": 4518.09912109375,
+          "path": "/montana/bridger-bowl/ski-resort"
+        },
+        {
+          "keyword": "whitefish mountain resort",
+          "search_volume": 60500,
+          "rank": 2,
+          "etv": 4403.83544921875,
+          "path": "/montana/whitefish-mountain-resort/ski-resort"
+        },
+        {
+          "keyword": "weather big bear",
+          "search_volume": 18100,
+          "rank": 1,
+          "etv": 4151.6787109375,
+          "path": "/california/bear-mountain/weather"
+        },
+        {
+          "keyword": "keystone ski resort",
+          "search_volume": 74000,
+          "rank": 2,
+          "etv": 4121.10986328125,
+          "path": "/colorado/keystone/ski-resort"
+        },
+        {
+          "keyword": "copper mountain ski area",
+          "search_volume": 135000,
+          "rank": 3,
+          "etv": 4083.4609375,
+          "path": "/colorado/copper-mountain-resort/ski-resort"
+        },
+        {
+          "keyword": "ski resorts",
+          "search_volume": 246000,
+          "rank": 3,
+          "etv": 3947.78564453125,
+          "path": "/ski-resort"
+        },
+        {
+          "keyword": "bridger bowl montana ski resort",
+          "search_volume": 33100,
+          "rank": 2,
+          "etv": 3925.43115234375,
+          "path": "/montana/bridger-bowl/ski-resort"
+        },
+        {
+          "keyword": "bridger bowl ski area bozeman",
+          "search_volume": 33100,
+          "rank": 2,
+          "etv": 3925.43115234375,
+          "path": "/montana/bridger-bowl/ski-resort"
+        },
+        {
+          "keyword": "cooper mt",
+          "search_volume": 135000,
+          "rank": 4,
+          "etv": 3758.316650390625,
+          "path": "/colorado/ski-cooper/ski-resort"
+        },
+        {
+          "keyword": "jay peak",
+          "search_volume": 74000,
+          "rank": 2,
+          "etv": 3697.45751953125,
+          "path": "/vermont/jay-peak/ski-resort"
+        },
+        {
+          "keyword": "epic pass",
+          "search_volume": 165000,
+          "rank": 7,
+          "etv": 3613.122314453125,
+          "path": "/news/epic-pass-buyers-guide/"
+        },
+        {
+          "keyword": "bridger ski area",
+          "search_volume": 33100,
+          "rank": 2,
+          "etv": 3541.611083984375,
+          "path": "/montana/bridger-bowl/ski-resort"
+        },
+        {
+          "keyword": "california mammoth ski resort",
+          "search_volume": 33100,
+          "rank": 2,
+          "etv": 3541.611083984375,
+          "path": "/california/mammoth-mountain-ski-area/ski-resort"
+        },
+        {
+          "keyword": "boone live cam",
+          "search_volume": 22200,
+          "rank": 2,
+          "etv": 3465.181396484375,
+          "path": "/boone/webcams"
+        },
+        {
+          "keyword": "jay peak resort",
+          "search_volume": 27100,
+          "rank": 2,
+          "etv": 3462.3115234375,
+          "path": "/vermont/jay-peak/ski-resort"
+        },
+        {
+          "keyword": "mammoth mountain ski resort",
+          "search_volume": 22200,
+          "rank": 2,
+          "etv": 3437.215576171875,
+          "path": "/california/mammoth-mountain-ski-area/ski-resort"
+        }
+      ]
+    },
+    {
+      "domain": "sigalert.com",
+      "organic_etv": 128686.82422232433,
+      "organic_keywords": 20665,
+      "pos_1": 905,
+      "pos_2_3": 1424,
+      "pos_4_10": 3709,
+      "paid_etv": 0,
+      "ranked_total": 20665,
+      "top_keywords": [
+        {
+          "keyword": "sigalert",
+          "search_volume": 90500,
+          "rank": 1,
+          "etv": 40283.78515625,
+          "path": "/"
+        },
+        {
+          "keyword": "sigalert san diego",
+          "search_volume": 14800,
+          "rank": 1,
+          "etv": 6167.38525390625,
+          "path": "/map.asp"
+        },
+        {
+          "keyword": "sigalert los angeles",
+          "search_volume": 22200,
+          "rank": 1,
+          "etv": 5798.23779296875,
+          "path": "/"
+        },
+        {
+          "keyword": "sigalert la",
+          "search_volume": 22200,
+          "rank": 1,
+          "etv": 5395.45947265625,
+          "path": "/"
+        },
+        {
+          "keyword": "los angeles sigalert",
+          "search_volume": 22200,
+          "rank": 1,
+          "etv": 3315.49755859375,
+          "path": "/"
+        },
+        {
+          "keyword": "sigalert bay area",
+          "search_volume": 5400,
+          "rank": 1,
+          "etv": 2361.470458984375,
+          "path": "/map.asp"
+        },
+        {
+          "keyword": "sigalert inland empire",
+          "search_volume": 3600,
+          "rank": 1,
+          "etv": 1795.0599365234375,
+          "path": "/Map.asp"
+        },
+        {
+          "keyword": "sigalert oc",
+          "search_volume": 8100,
+          "rank": 1,
+          "etv": 1726.676513671875,
+          "path": "/map.asp"
+        },
+        {
+          "keyword": "sigalert orange county",
+          "search_volume": 8100,
+          "rank": 1,
+          "etv": 1448.06591796875,
+          "path": "/map.asp"
+        },
+        {
+          "keyword": "sigalert boston",
+          "search_volume": 2400,
+          "rank": 1,
+          "etv": 1126.7474365234375,
+          "path": "/Map.asp"
+        },
+        {
+          "keyword": "sigalert sacramento",
+          "search_volume": 2400,
+          "rank": 1,
+          "etv": 1125.3319091796875,
+          "path": "/map.asp"
+        },
+        {
+          "keyword": "accidents 405",
+          "search_volume": 1600,
+          "rank": 1,
+          "etv": 1022.810791015625,
+          "path": "/"
+        },
+        {
+          "keyword": "traffic san diego",
+          "search_volume": 14800,
+          "rank": 1,
+          "etv": 909.3102416992188,
+          "path": "/map.asp"
+        },
+        {
+          "keyword": "traffic",
+          "search_volume": 165000,
+          "rank": 23,
+          "etv": 756.6340942382812,
+          "path": "/Map.asp"
+        },
+        {
+          "keyword": "210 west accident today",
+          "search_volume": 4400,
+          "rank": 2,
+          "etv": 704.1875610351562,
+          "path": "/"
+        },
+        {
+          "keyword": "san diego traffic",
+          "search_volume": 14800,
+          "rank": 1,
+          "etv": 666.42041015625,
+          "path": "/map.asp"
+        },
+        {
+          "keyword": "traffic near me",
+          "search_volume": 90500,
+          "rank": 17,
+          "etv": 598.32666015625,
+          "path": "/"
+        },
+        {
+          "keyword": "sigalert san francisco",
+          "search_volume": 2400,
+          "rank": 1,
+          "etv": 562.4300537109375,
+          "path": "/map.asp"
+        },
+        {
+          "keyword": "san diego sigalert",
+          "search_volume": 14800,
+          "rank": 1,
+          "etv": 550.0904541015625,
+          "path": "/Map.asp"
+        },
+        {
+          "keyword": "sigalert los angeles map",
+          "search_volume": 1000,
+          "rank": 1,
+          "etv": 471.8372802734375,
+          "path": "/"
+        },
+        {
+          "keyword": "abc7 traffic los angeles",
+          "search_volume": 2900,
+          "rank": 1,
+          "etv": 456.2666320800781,
+          "path": "/mobile/"
+        },
+        {
+          "keyword": "405 freeway traffic right now",
+          "search_volume": 880,
+          "rank": 1,
+          "etv": 447.18109130859375,
+          "path": "/"
+        },
+        {
+          "keyword": "60 freeway traffic",
+          "search_volume": 880,
+          "rank": 1,
+          "etv": 438.7337646484375,
+          "path": "/"
+        },
+        {
+          "keyword": "sigalert dallas",
+          "search_volume": 720,
+          "rank": 1,
+          "etv": 430.11859130859375,
+          "path": "/Map.asp"
+        },
+        {
+          "keyword": "sigalert sf",
+          "search_volume": 2400,
+          "rank": 1,
+          "etv": 381.8550109863281,
+          "path": "/DataFeedback.asp"
+        }
+      ]
+    },
+    {
+      "domain": "weatherbug.com",
+      "organic_etv": 12374615.727236114,
+      "organic_keywords": 705097,
+      "pos_1": 10610,
+      "pos_2_3": 42749,
+      "pos_4_10": 332475,
+      "paid_etv": 0,
+      "ranked_total": 705097,
+      "top_keywords": [
+        {
+          "keyword": "weather tomorrow",
+          "search_volume": 37200000,
+          "rank": 2,
+          "etv": 4857114.5,
+          "path": "/weather-forecast/10-day-weather"
+        },
+        {
+          "keyword": "weather 10 days",
+          "search_volume": 1220000,
+          "rank": 1,
+          "etv": 635860.375,
+          "path": "/weather-forecast/10-day-weather"
+        },
+        {
+          "keyword": "weather",
+          "search_volume": 124000000,
+          "rank": 7,
+          "etv": 590902.75,
+          "path": "/"
+        },
+        {
+          "keyword": "weather forecast weatherbug",
+          "search_volume": 823000,
+          "rank": 1,
+          "etv": 217255.046875,
+          "path": "/weather-forecast/now/san-antonio-tx-78212"
+        },
+        {
+          "keyword": "weather for today",
+          "search_volume": 368000,
+          "rank": 1,
+          "etv": 187178.28125,
+          "path": "/weather-forecast/10-day-weather"
+        },
+        {
+          "keyword": "10 day weather forecast forecast",
+          "search_volume": 550000,
+          "rank": 1,
+          "etv": 176191.484375,
+          "path": "/weather-forecast/10-day-weather"
+        },
+        {
+          "keyword": "weather 10 day",
+          "search_volume": 368000,
+          "rank": 1,
+          "etv": 143910.484375,
+          "path": "/weather-forecast/10-day-weather"
+        },
+        {
+          "keyword": "weatherbug",
+          "search_volume": 368000,
+          "rank": 1,
+          "etv": 87157.4453125,
+          "path": "/"
+        },
+        {
+          "keyword": "weatherbug forecast",
+          "search_volume": 823000,
+          "rank": 2,
+          "etv": 67154.8515625,
+          "path": "/"
+        },
+        {
+          "keyword": "10 day weather",
+          "search_volume": 135000,
+          "rank": 1,
+          "etv": 60277.0546875,
+          "path": "/weather-forecast/10-day-weather"
+        },
+        {
+          "keyword": "10 day weather weather",
+          "search_volume": 368000,
+          "rank": 2,
+          "etv": 60055.859375,
+          "path": "/weather-forecast/10-day-weather"
+        },
+        {
+          "keyword": "weather today",
+          "search_volume": 2740000,
+          "rank": 6,
+          "etv": 57658.65625,
+          "path": "/weather-forecast/10-day-weather"
+        },
+        {
+          "keyword": "tacoma weather",
+          "search_volume": 165000,
+          "rank": 1,
+          "etv": 50713.515625,
+          "path": "/weather-forecast/now/tacoma-wa-98408"
+        },
+        {
+          "keyword": "10 day forecast",
+          "search_volume": 550000,
+          "rank": 2,
+          "etv": 42560.734375,
+          "path": "/weather-forecast/10-day-weather"
+        },
+        {
+          "keyword": "10 day weather forecast",
+          "search_volume": 201000,
+          "rank": 2,
+          "etv": 30824.484375,
+          "path": "/weather-forecast/10-day-weather"
+        },
+        {
+          "keyword": "weatherbug 10-day forecast",
+          "search_volume": 110000,
+          "rank": 1,
+          "etv": 28967.515625,
+          "path": "/weather-forecast/10-day-weather"
+        },
+        {
+          "keyword": "wausau weather",
+          "search_volume": 74000,
+          "rank": 1,
+          "etv": 28924.451171875,
+          "path": "/weather-forecast/now/wausau-wi-54401"
+        },
+        {
+          "keyword": "weather tuscaloosa",
+          "search_volume": 110000,
+          "rank": 1,
+          "etv": 23546.087890625,
+          "path": "/weather-forecast/hourly/tuscaloosa-al-35401"
+        },
+        {
+          "keyword": "what the weather for today",
+          "search_volume": 165000,
+          "rank": 1,
+          "etv": 22217.033203125,
+          "path": "/weather-forecast/10-day-weather"
+        },
+        {
+          "keyword": "folsom weather",
+          "search_volume": 60500,
+          "rank": 1,
+          "etv": 19832.244140625,
+          "path": "/weather-forecast/10-day-weather/folsom-ca-95630"
+        },
+        {
+          "keyword": "buena park weather",
+          "search_volume": 49500,
+          "rank": 1,
+          "etv": 19363.7265625,
+          "path": "/weather-forecast/10-day-weather/buena-park-ca-90620"
+        },
+        {
+          "keyword": "how is the weather today",
+          "search_volume": 40500,
+          "rank": 1,
+          "etv": 19001.765625,
+          "path": "/weather-forecast/10-day-weather"
+        },
+        {
+          "keyword": "10-day forecast for kansas city",
+          "search_volume": 33100,
+          "rank": 1,
+          "etv": 17475.435546875,
+          "path": "/weather-forecast/10-day-weather/kansas-city-kc-intl-arpt-mo-64153"
+        },
+        {
+          "keyword": "kansas city weather forecast 10 day",
+          "search_volume": 33100,
+          "rank": 1,
+          "etv": 17475.435546875,
+          "path": "/weather-forecast/10-day-weather/kansas-city-kc-intl-arpt-mo-64153"
+        },
+        {
+          "keyword": "10days weather forecast",
+          "search_volume": 550000,
+          "rank": 5,
+          "etv": 17185.357421875,
+          "path": "/weather-forecast/10-day-weather"
+        }
+      ]
+    }
+  ],
+  "total_cost_usd": 0.14784000000000003,
+  "completed_at": "2026-12-09T10:48:42.803Z"
+}
