@@ -9,7 +9,7 @@ Commit one JSON file here per paid research batch, named `<topic>-YYYY-MM-DD.jso
 ```
 
 - Up to 200 `keywords` (keyword overview: volume, difficulty, CPC) and up to 12 `serp_keywords` (top-10 Google US organic results; must also be in `keywords`).
-- Optional `domains` (up to 6 bare domains, e.g. "jamjumper.com"): DataForSEO Labs domain overview (estimated organic traffic, keyword counts) plus the top 25 ranked keywords by estimated traffic for each; reserved at USD 0.07 per domain (added 2026-12-09 for Conditions Now competitor research).
+- Optional `domains` (up to 5 bare domains, e.g. "jamjumper.com"): DataForSEO Labs domain overview (estimated organic traffic, keyword counts) plus the top 25 ranked keywords by estimated traffic for each; reserved at USD 0.07 per domain (added 2026-12-09 for Conditions Now competitor research).
 - On push to `main`, the "DataForSEO research" workflow runs the batch with the `DATAFORSEO_AUTH_B64` repository secret and commits the receipt to `docs/research/dataforseo-<same file name>`. A request whose receipt already exists is never re-run.
 - Budget comes from code and the receipt ledger, not the request: at most USD 0.50 per batch and USD 20 cumulative across all receipts in `docs/research/` (runs only while `ops/OWNER.md` has an Approved D8 row). Raising either needs a new owner decision.
 - Results are provider estimates for the US market, not traffic or rankings for this site. Receipts keep metrics, result types and URLs, never raw third-party text.
