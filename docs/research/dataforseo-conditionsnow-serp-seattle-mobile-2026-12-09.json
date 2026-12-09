@@ -1,0 +1,3458 @@
+{
+  "schema_version": 1,
+  "action": "Q20",
+  "action_source": "manifest",
+  "collected_at": "2026-12-09T10:41:10.451Z",
+  "market": "US",
+  "location_code": 2840,
+  "language_code": "en",
+  "budget": {
+    "batch_ceiling_usd": 0.5,
+    "cumulative_ceiling_usd": 20,
+    "prior_spend_usd": 9.646320000000005
+  },
+  "calls": [
+    {
+      "endpoint": "dataforseo_labs/google/keyword_overview/live",
+      "label": "keyword-overview",
+      "status": "success",
+      "cost_usd": 0.01272,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "serp/google/organic/live/advanced",
+      "label": "snoqualmie pass",
+      "status": "success",
+      "cost_usd": 0.002,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "serp/google/organic/live/advanced",
+      "label": "snoqualmie pass weather",
+      "status": "success",
+      "cost_usd": 0.002,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "serp/google/organic/live/advanced",
+      "label": "snoqualmie pass webcam",
+      "status": "success",
+      "cost_usd": 0.002,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "serp/google/organic/live/advanced",
+      "label": "stevens pass webcam",
+      "status": "success",
+      "cost_usd": 0.002,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "serp/google/organic/live/advanced",
+      "label": "north dakota road conditions",
+      "status": "success",
+      "cost_usd": 0.002,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "serp/google/organic/live/advanced",
+      "label": "caltrans cameras",
+      "status": "success",
+      "cost_usd": 0.002,
+      "status_code": 20000
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "snoqualmie pass",
+      "search_volume": 90500,
+      "keyword_difficulty": 38,
+      "cpc": 4.26,
+      "metrics_updated_at": "2026-11-16 09:15:38 +00:00",
+      "monthly_searches": [
+        {
+          "year": 2026,
+          "month": 10,
+          "search_volume": 33100
+        },
+        {
+          "year": 2026,
+          "month": 9,
+          "search_volume": 18100
+        },
+        {
+          "year": 2026,
+          "month": 8,
+          "search_volume": 18100
+        },
+        {
+          "year": 2026,
+          "month": 7,
+          "search_volume": 18100
+        },
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 18100
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 22200
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 49500
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 201000
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 90500
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 165000
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 246000
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 110000
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 60500
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 18100
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 22200
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 22200
+        },
+        {
+          "year": 2025,
+          "month": 6,
+          "search_volume": 22200
+        },
+        {
+          "year": 2025,
+          "month": 5,
+          "search_volume": 18100
+        },
+        {
+          "year": 2025,
+          "month": 4,
+          "search_volume": 27100
+        },
+        {
+          "year": 2025,
+          "month": 3,
+          "search_volume": 110000
+        },
+        {
+          "year": 2025,
+          "month": 2,
+          "search_volume": 165000
+        },
+        {
+          "year": 2025,
+          "month": 1,
+          "search_volume": 165000
+        },
+        {
+          "year": 2024,
+          "month": 12,
+          "search_volume": 246000
+        },
+        {
+          "year": 2024,
+          "month": 11,
+          "search_volume": 165000
+        },
+        {
+          "year": 2024,
+          "month": 10,
+          "search_volume": 33100
+        },
+        {
+          "year": 2024,
+          "month": 9,
+          "search_volume": 22200
+        },
+        {
+          "year": 2024,
+          "month": 8,
+          "search_volume": 22200
+        },
+        {
+          "year": 2024,
+          "month": 7,
+          "search_volume": 22200
+        },
+        {
+          "year": 2024,
+          "month": 6,
+          "search_volume": 22200
+        },
+        {
+          "year": 2024,
+          "month": 5,
+          "search_volume": 27100
+        },
+        {
+          "year": 2024,
+          "month": 4,
+          "search_volume": 33100
+        },
+        {
+          "year": 2024,
+          "month": 3,
+          "search_volume": 90500
+        },
+        {
+          "year": 2024,
+          "month": 2,
+          "search_volume": 135000
+        },
+        {
+          "year": 2024,
+          "month": 1,
+          "search_volume": 301000
+        },
+        {
+          "year": 2023,
+          "month": 12,
+          "search_volume": 301000
+        },
+        {
+          "year": 2023,
+          "month": 11,
+          "search_volume": 90500
+        },
+        {
+          "year": 2023,
+          "month": 10,
+          "search_volume": 49500
+        },
+        {
+          "year": 2023,
+          "month": 9,
+          "search_volume": 18100
+        },
+        {
+          "year": 2023,
+          "month": 8,
+          "search_volume": 18100
+        },
+        {
+          "year": 2023,
+          "month": 7,
+          "search_volume": 14800
+        },
+        {
+          "year": 2023,
+          "month": 6,
+          "search_volume": 18100
+        },
+        {
+          "year": 2023,
+          "month": 5,
+          "search_volume": 18100
+        },
+        {
+          "year": 2023,
+          "month": 4,
+          "search_volume": 60500
+        },
+        {
+          "year": 2023,
+          "month": 3,
+          "search_volume": 135000
+        },
+        {
+          "year": 2023,
+          "month": 2,
+          "search_volume": 165000
+        },
+        {
+          "year": 2023,
+          "month": 1,
+          "search_volume": 135000
+        },
+        {
+          "year": 2022,
+          "month": 12,
+          "search_volume": 368000
+        },
+        {
+          "year": 2022,
+          "month": 11,
+          "search_volume": 246000
+        },
+        {
+          "year": 2022,
+          "month": 10,
+          "search_volume": 40500
+        },
+        {
+          "year": 2022,
+          "month": 9,
+          "search_volume": 22200
+        },
+        {
+          "year": 2022,
+          "month": 8,
+          "search_volume": 14800
+        },
+        {
+          "year": 2022,
+          "month": 7,
+          "search_volume": 18100
+        },
+        {
+          "year": 2022,
+          "month": 6,
+          "search_volume": 18100
+        },
+        {
+          "year": 2022,
+          "month": 5,
+          "search_volume": 33100
+        },
+        {
+          "year": 2022,
+          "month": 4,
+          "search_volume": 135000
+        },
+        {
+          "year": 2022,
+          "month": 3,
+          "search_volume": 90500
+        },
+        {
+          "year": 2022,
+          "month": 2,
+          "search_volume": 135000
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "search_volume": 368000
+        },
+        {
+          "year": 2021,
+          "month": 12,
+          "search_volume": 368000
+        },
+        {
+          "year": 2021,
+          "month": 11,
+          "search_volume": 135000
+        },
+        {
+          "year": 2021,
+          "month": 10,
+          "search_volume": 33100
+        },
+        {
+          "year": 2021,
+          "month": 9,
+          "search_volume": 18100
+        },
+        {
+          "year": 2021,
+          "month": 8,
+          "search_volume": 18100
+        },
+        {
+          "year": 2021,
+          "month": 7,
+          "search_volume": 18100
+        },
+        {
+          "year": 2021,
+          "month": 6,
+          "search_volume": 22200
+        },
+        {
+          "year": 2021,
+          "month": 5,
+          "search_volume": 27100
+        },
+        {
+          "year": 2021,
+          "month": 4,
+          "search_volume": 74000
+        },
+        {
+          "year": 2021,
+          "month": 3,
+          "search_volume": 135000
+        },
+        {
+          "year": 2021,
+          "month": 2,
+          "search_volume": 368000
+        },
+        {
+          "year": 2021,
+          "month": 1,
+          "search_volume": 301000
+        },
+        {
+          "year": 2020,
+          "month": 12,
+          "search_volume": 301000
+        },
+        {
+          "year": 2020,
+          "month": 11,
+          "search_volume": 135000
+        },
+        {
+          "year": 2020,
+          "month": 10,
+          "search_volume": 49500
+        },
+        {
+          "year": 2020,
+          "month": 9,
+          "search_volume": 22200
+        },
+        {
+          "year": 2020,
+          "month": 8,
+          "search_volume": 14800
+        },
+        {
+          "year": 2020,
+          "month": 7,
+          "search_volume": 14800
+        },
+        {
+          "year": 2020,
+          "month": 6,
+          "search_volume": 14800
+        },
+        {
+          "year": 2020,
+          "month": 5,
+          "search_volume": 18100
+        },
+        {
+          "year": 2020,
+          "month": 4,
+          "search_volume": 22200
+        },
+        {
+          "year": 2020,
+          "month": 3,
+          "search_volume": 110000
+        },
+        {
+          "year": 2020,
+          "month": 2,
+          "search_volume": 201000
+        },
+        {
+          "year": 2020,
+          "month": 1,
+          "search_volume": 450000
+        },
+        {
+          "year": 2019,
+          "month": 12,
+          "search_volume": 368000
+        },
+        {
+          "year": 2019,
+          "month": 11,
+          "search_volume": 165000
+        },
+        {
+          "year": 2019,
+          "month": 10,
+          "search_volume": 90500
+        },
+        {
+          "year": 2019,
+          "month": 9,
+          "search_volume": 40500
+        },
+        {
+          "year": 2019,
+          "month": 8,
+          "search_volume": 14800
+        },
+        {
+          "year": 2019,
+          "month": 7,
+          "search_volume": 18100
+        },
+        {
+          "year": 2019,
+          "month": 6,
+          "search_volume": 14800
+        },
+        {
+          "year": 2019,
+          "month": 5,
+          "search_volume": 14800
+        },
+        {
+          "year": 2019,
+          "month": 4,
+          "search_volume": 40500
+        },
+        {
+          "year": 2019,
+          "month": 3,
+          "search_volume": 110000
+        },
+        {
+          "year": 2019,
+          "month": 2,
+          "search_volume": 450000
+        },
+        {
+          "year": 2019,
+          "month": 1,
+          "search_volume": 246000
+        },
+        {
+          "year": 2018,
+          "month": 12,
+          "search_volume": 450000
+        },
+        {
+          "year": 2018,
+          "month": 11,
+          "search_volume": 135000
+        }
+      ],
+      "data_state": "provider-estimate"
+    },
+    {
+      "keyword": "snoqualmie pass weather",
+      "search_volume": 135000,
+      "keyword_difficulty": 7,
+      "cpc": null,
+      "metrics_updated_at": "2026-11-21 09:10:25 +00:00",
+      "monthly_searches": [
+        {
+          "year": 2026,
+          "month": 10,
+          "search_volume": 74000
+        },
+        {
+          "year": 2026,
+          "month": 9,
+          "search_volume": 18100
+        },
+        {
+          "year": 2026,
+          "month": 8,
+          "search_volume": 14800
+        },
+        {
+          "year": 2026,
+          "month": 7,
+          "search_volume": 12100
+        },
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 18100
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 27100
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 90500
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 301000
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 201000
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 246000
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 368000
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 246000
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 135000
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 12100
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 9900
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 9900
+        },
+        {
+          "year": 2025,
+          "month": 6,
+          "search_volume": 12100
+        },
+        {
+          "year": 2025,
+          "month": 5,
+          "search_volume": 14800
+        },
+        {
+          "year": 2025,
+          "month": 4,
+          "search_volume": 33100
+        },
+        {
+          "year": 2025,
+          "month": 3,
+          "search_volume": 201000
+        },
+        {
+          "year": 2025,
+          "month": 2,
+          "search_volume": 246000
+        },
+        {
+          "year": 2025,
+          "month": 1,
+          "search_volume": 201000
+        },
+        {
+          "year": 2024,
+          "month": 12,
+          "search_volume": 368000
+        },
+        {
+          "year": 2024,
+          "month": 11,
+          "search_volume": 301000
+        },
+        {
+          "year": 2024,
+          "month": 10,
+          "search_volume": 60500
+        },
+        {
+          "year": 2024,
+          "month": 9,
+          "search_volume": 14800
+        },
+        {
+          "year": 2024,
+          "month": 8,
+          "search_volume": 14800
+        },
+        {
+          "year": 2024,
+          "month": 7,
+          "search_volume": 9900
+        },
+        {
+          "year": 2024,
+          "month": 6,
+          "search_volume": 14800
+        },
+        {
+          "year": 2024,
+          "month": 5,
+          "search_volume": 22200
+        },
+        {
+          "year": 2024,
+          "month": 4,
+          "search_volume": 49500
+        },
+        {
+          "year": 2024,
+          "month": 3,
+          "search_volume": 135000
+        },
+        {
+          "year": 2024,
+          "month": 2,
+          "search_volume": 201000
+        },
+        {
+          "year": 2024,
+          "month": 1,
+          "search_volume": 368000
+        },
+        {
+          "year": 2023,
+          "month": 12,
+          "search_volume": 368000
+        },
+        {
+          "year": 2023,
+          "month": 11,
+          "search_volume": 165000
+        },
+        {
+          "year": 2023,
+          "month": 10,
+          "search_volume": 90500
+        },
+        {
+          "year": 2023,
+          "month": 9,
+          "search_volume": 18100
+        },
+        {
+          "year": 2023,
+          "month": 8,
+          "search_volume": 12100
+        },
+        {
+          "year": 2023,
+          "month": 7,
+          "search_volume": 8100
+        },
+        {
+          "year": 2023,
+          "month": 6,
+          "search_volume": 14800
+        },
+        {
+          "year": 2023,
+          "month": 5,
+          "search_volume": 14800
+        },
+        {
+          "year": 2023,
+          "month": 4,
+          "search_volume": 110000
+        },
+        {
+          "year": 2023,
+          "month": 3,
+          "search_volume": 246000
+        },
+        {
+          "year": 2023,
+          "month": 2,
+          "search_volume": 301000
+        },
+        {
+          "year": 2023,
+          "month": 1,
+          "search_volume": 201000
+        },
+        {
+          "year": 2022,
+          "month": 12,
+          "search_volume": 550000
+        },
+        {
+          "year": 2022,
+          "month": 11,
+          "search_volume": 450000
+        },
+        {
+          "year": 2022,
+          "month": 10,
+          "search_volume": 74000
+        },
+        {
+          "year": 2022,
+          "month": 9,
+          "search_volume": 12100
+        },
+        {
+          "year": 2022,
+          "month": 8,
+          "search_volume": 9900
+        },
+        {
+          "year": 2022,
+          "month": 7,
+          "search_volume": 12100
+        },
+        {
+          "year": 2022,
+          "month": 6,
+          "search_volume": 22200
+        },
+        {
+          "year": 2022,
+          "month": 5,
+          "search_volume": 60500
+        },
+        {
+          "year": 2022,
+          "month": 4,
+          "search_volume": 301000
+        },
+        {
+          "year": 2022,
+          "month": 3,
+          "search_volume": 165000
+        },
+        {
+          "year": 2022,
+          "month": 2,
+          "search_volume": 246000
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "search_volume": 301000
+        },
+        {
+          "year": 2021,
+          "month": 12,
+          "search_volume": 550000
+        },
+        {
+          "year": 2021,
+          "month": 11,
+          "search_volume": 301000
+        },
+        {
+          "year": 2021,
+          "month": 10,
+          "search_volume": 74000
+        },
+        {
+          "year": 2021,
+          "month": 9,
+          "search_volume": 14800
+        },
+        {
+          "year": 2021,
+          "month": 8,
+          "search_volume": 12100
+        },
+        {
+          "year": 2021,
+          "month": 7,
+          "search_volume": 6600
+        },
+        {
+          "year": 2021,
+          "month": 6,
+          "search_volume": 12100
+        },
+        {
+          "year": 2021,
+          "month": 5,
+          "search_volume": 14800
+        },
+        {
+          "year": 2021,
+          "month": 4,
+          "search_volume": 60500
+        },
+        {
+          "year": 2021,
+          "month": 3,
+          "search_volume": 110000
+        },
+        {
+          "year": 2021,
+          "month": 2,
+          "search_volume": 246000
+        },
+        {
+          "year": 2021,
+          "month": 1,
+          "search_volume": 165000
+        },
+        {
+          "year": 2020,
+          "month": 12,
+          "search_volume": 201000
+        },
+        {
+          "year": 2020,
+          "month": 11,
+          "search_volume": 246000
+        },
+        {
+          "year": 2020,
+          "month": 10,
+          "search_volume": 74000
+        },
+        {
+          "year": 2020,
+          "month": 9,
+          "search_volume": 9900
+        },
+        {
+          "year": 2020,
+          "month": 8,
+          "search_volume": 9900
+        },
+        {
+          "year": 2020,
+          "month": 7,
+          "search_volume": 9900
+        },
+        {
+          "year": 2020,
+          "month": 6,
+          "search_volume": 12100
+        },
+        {
+          "year": 2020,
+          "month": 5,
+          "search_volume": 9900
+        },
+        {
+          "year": 2020,
+          "month": 4,
+          "search_volume": 12100
+        },
+        {
+          "year": 2020,
+          "month": 3,
+          "search_volume": 60500
+        },
+        {
+          "year": 2020,
+          "month": 2,
+          "search_volume": 201000
+        },
+        {
+          "year": 2020,
+          "month": 1,
+          "search_volume": 201000
+        },
+        {
+          "year": 2019,
+          "month": 12,
+          "search_volume": 135000
+        },
+        {
+          "year": 2019,
+          "month": 11,
+          "search_volume": 74000
+        },
+        {
+          "year": 2019,
+          "month": 10,
+          "search_volume": 110000
+        },
+        {
+          "year": 2019,
+          "month": 9,
+          "search_volume": 33100
+        },
+        {
+          "year": 2019,
+          "month": 8,
+          "search_volume": 9900
+        },
+        {
+          "year": 2019,
+          "month": 7,
+          "search_volume": 9900
+        },
+        {
+          "year": 2019,
+          "month": 6,
+          "search_volume": 9900
+        },
+        {
+          "year": 2019,
+          "month": 5,
+          "search_volume": 8100
+        },
+        {
+          "year": 2019,
+          "month": 4,
+          "search_volume": 22200
+        },
+        {
+          "year": 2019,
+          "month": 3,
+          "search_volume": 60500
+        },
+        {
+          "year": 2019,
+          "month": 2,
+          "search_volume": 135000
+        },
+        {
+          "year": 2019,
+          "month": 1,
+          "search_volume": 110000
+        },
+        {
+          "year": 2018,
+          "month": 12,
+          "search_volume": 165000
+        },
+        {
+          "year": 2018,
+          "month": 11,
+          "search_volume": 201000
+        },
+        {
+          "year": 2018,
+          "month": 10,
+          "search_volume": 22200
+        },
+        {
+          "year": 2018,
+          "month": 9,
+          "search_volume": 12100
+        },
+        {
+          "year": 2018,
+          "month": 8,
+          "search_volume": 6600
+        },
+        {
+          "year": 2018,
+          "month": 7,
+          "search_volume": 5400
+        },
+        {
+          "year": 2018,
+          "month": 6,
+          "search_volume": 12100
+        },
+        {
+          "year": 2018,
+          "month": 5,
+          "search_volume": 14800
+        },
+        {
+          "year": 2018,
+          "month": 4,
+          "search_volume": 60500
+        }
+      ],
+      "data_state": "provider-estimate"
+    },
+    {
+      "keyword": "snoqualmie pass webcam",
+      "search_volume": 33100,
+      "keyword_difficulty": 9,
+      "cpc": null,
+      "metrics_updated_at": "2026-11-21 06:07:10 +00:00",
+      "monthly_searches": [
+        {
+          "year": 2026,
+          "month": 10,
+          "search_volume": 14800
+        },
+        {
+          "year": 2026,
+          "month": 9,
+          "search_volume": 1900
+        },
+        {
+          "year": 2026,
+          "month": 8,
+          "search_volume": 2400
+        },
+        {
+          "year": 2026,
+          "month": 7,
+          "search_volume": 1300
+        },
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 1600
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 4400
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 22200
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 90500
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 33100
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 60500
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 110000
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 49500
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 27100
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 1900
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 1300
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 1300
+        },
+        {
+          "year": 2025,
+          "month": 6,
+          "search_volume": 1600
+        },
+        {
+          "year": 2025,
+          "month": 5,
+          "search_volume": 2900
+        },
+        {
+          "year": 2025,
+          "month": 4,
+          "search_volume": 6600
+        },
+        {
+          "year": 2025,
+          "month": 3,
+          "search_volume": 40500
+        },
+        {
+          "year": 2025,
+          "month": 2,
+          "search_volume": 60500
+        },
+        {
+          "year": 2025,
+          "month": 1,
+          "search_volume": 49500
+        },
+        {
+          "year": 2024,
+          "month": 12,
+          "search_volume": 90500
+        },
+        {
+          "year": 2024,
+          "month": 11,
+          "search_volume": 90500
+        },
+        {
+          "year": 2024,
+          "month": 10,
+          "search_volume": 8100
+        },
+        {
+          "year": 2024,
+          "month": 9,
+          "search_volume": 1600
+        },
+        {
+          "year": 2024,
+          "month": 8,
+          "search_volume": 1300
+        },
+        {
+          "year": 2024,
+          "month": 7,
+          "search_volume": 1000
+        },
+        {
+          "year": 2024,
+          "month": 6,
+          "search_volume": 1900
+        },
+        {
+          "year": 2024,
+          "month": 5,
+          "search_volume": 3600
+        },
+        {
+          "year": 2024,
+          "month": 4,
+          "search_volume": 6600
+        },
+        {
+          "year": 2024,
+          "month": 3,
+          "search_volume": 22200
+        },
+        {
+          "year": 2024,
+          "month": 2,
+          "search_volume": 33100
+        },
+        {
+          "year": 2024,
+          "month": 1,
+          "search_volume": 60500
+        },
+        {
+          "year": 2023,
+          "month": 12,
+          "search_volume": 60500
+        },
+        {
+          "year": 2023,
+          "month": 11,
+          "search_volume": 22200
+        },
+        {
+          "year": 2023,
+          "month": 10,
+          "search_volume": 9900
+        },
+        {
+          "year": 2023,
+          "month": 9,
+          "search_volume": 1300
+        },
+        {
+          "year": 2023,
+          "month": 8,
+          "search_volume": 1000
+        },
+        {
+          "year": 2023,
+          "month": 7,
+          "search_volume": 590
+        },
+        {
+          "year": 2023,
+          "month": 6,
+          "search_volume": 1300
+        },
+        {
+          "year": 2023,
+          "month": 5,
+          "search_volume": 1900
+        },
+        {
+          "year": 2023,
+          "month": 4,
+          "search_volume": 9900
+        },
+        {
+          "year": 2023,
+          "month": 3,
+          "search_volume": 18100
+        },
+        {
+          "year": 2023,
+          "month": 2,
+          "search_volume": 22200
+        },
+        {
+          "year": 2023,
+          "month": 1,
+          "search_volume": 12100
+        },
+        {
+          "year": 2022,
+          "month": 12,
+          "search_volume": 40500
+        },
+        {
+          "year": 2022,
+          "month": 11,
+          "search_volume": 49500
+        },
+        {
+          "year": 2022,
+          "month": 10,
+          "search_volume": 6600
+        },
+        {
+          "year": 2022,
+          "month": 9,
+          "search_volume": 1000
+        },
+        {
+          "year": 2022,
+          "month": 8,
+          "search_volume": 720
+        },
+        {
+          "year": 2022,
+          "month": 7,
+          "search_volume": 720
+        },
+        {
+          "year": 2022,
+          "month": 6,
+          "search_volume": 1300
+        },
+        {
+          "year": 2022,
+          "month": 5,
+          "search_volume": 4400
+        },
+        {
+          "year": 2022,
+          "month": 4,
+          "search_volume": 22200
+        },
+        {
+          "year": 2022,
+          "month": 3,
+          "search_volume": 9900
+        },
+        {
+          "year": 2022,
+          "month": 2,
+          "search_volume": 18100
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "search_volume": 33100
+        },
+        {
+          "year": 2021,
+          "month": 12,
+          "search_volume": 60500
+        },
+        {
+          "year": 2021,
+          "month": 11,
+          "search_volume": 33100
+        },
+        {
+          "year": 2021,
+          "month": 10,
+          "search_volume": 5400
+        },
+        {
+          "year": 2021,
+          "month": 9,
+          "search_volume": 720
+        },
+        {
+          "year": 2021,
+          "month": 8,
+          "search_volume": 720
+        },
+        {
+          "year": 2021,
+          "month": 7,
+          "search_volume": 590
+        },
+        {
+          "year": 2021,
+          "month": 6,
+          "search_volume": 590
+        },
+        {
+          "year": 2021,
+          "month": 5,
+          "search_volume": 1300
+        },
+        {
+          "year": 2021,
+          "month": 4,
+          "search_volume": 3600
+        },
+        {
+          "year": 2021,
+          "month": 3,
+          "search_volume": 5400
+        },
+        {
+          "year": 2021,
+          "month": 2,
+          "search_volume": 22200
+        },
+        {
+          "year": 2021,
+          "month": 1,
+          "search_volume": 14800
+        },
+        {
+          "year": 2020,
+          "month": 12,
+          "search_volume": 14800
+        },
+        {
+          "year": 2020,
+          "month": 11,
+          "search_volume": 12100
+        },
+        {
+          "year": 2020,
+          "month": 10,
+          "search_volume": 3600
+        },
+        {
+          "year": 2020,
+          "month": 9,
+          "search_volume": 1000
+        },
+        {
+          "year": 2020,
+          "month": 8,
+          "search_volume": 260
+        },
+        {
+          "year": 2020,
+          "month": 7,
+          "search_volume": 390
+        },
+        {
+          "year": 2020,
+          "month": 6,
+          "search_volume": 390
+        },
+        {
+          "year": 2020,
+          "month": 5,
+          "search_volume": 720
+        },
+        {
+          "year": 2020,
+          "month": 4,
+          "search_volume": 1000
+        },
+        {
+          "year": 2020,
+          "month": 3,
+          "search_volume": 2900
+        },
+        {
+          "year": 2020,
+          "month": 2,
+          "search_volume": 6600
+        },
+        {
+          "year": 2020,
+          "month": 1,
+          "search_volume": 14800
+        },
+        {
+          "year": 2019,
+          "month": 12,
+          "search_volume": 12100
+        },
+        {
+          "year": 2019,
+          "month": 11,
+          "search_volume": 5400
+        },
+        {
+          "year": 2019,
+          "month": 10,
+          "search_volume": 4400
+        },
+        {
+          "year": 2019,
+          "month": 9,
+          "search_volume": 1300
+        },
+        {
+          "year": 2019,
+          "month": 8,
+          "search_volume": 260
+        },
+        {
+          "year": 2019,
+          "month": 7,
+          "search_volume": 320
+        },
+        {
+          "year": 2019,
+          "month": 6,
+          "search_volume": 320
+        },
+        {
+          "year": 2019,
+          "month": 5,
+          "search_volume": 390
+        },
+        {
+          "year": 2019,
+          "month": 4,
+          "search_volume": 720
+        },
+        {
+          "year": 2019,
+          "month": 3,
+          "search_volume": 1000
+        },
+        {
+          "year": 2019,
+          "month": 2,
+          "search_volume": 4400
+        },
+        {
+          "year": 2019,
+          "month": 1,
+          "search_volume": 3600
+        },
+        {
+          "year": 2018,
+          "month": 12,
+          "search_volume": 8100
+        },
+        {
+          "year": 2018,
+          "month": 11,
+          "search_volume": 4400
+        },
+        {
+          "year": 2018,
+          "month": 10,
+          "search_volume": 880
+        }
+      ],
+      "data_state": "provider-estimate"
+    },
+    {
+      "keyword": "stevens pass webcam",
+      "search_volume": 22200,
+      "keyword_difficulty": 29,
+      "cpc": null,
+      "metrics_updated_at": "2026-11-12 09:41:07 +00:00",
+      "monthly_searches": [
+        {
+          "year": 2026,
+          "month": 10,
+          "search_volume": 12100
+        },
+        {
+          "year": 2026,
+          "month": 9,
+          "search_volume": 2400
+        },
+        {
+          "year": 2026,
+          "month": 8,
+          "search_volume": 2400
+        },
+        {
+          "year": 2026,
+          "month": 7,
+          "search_volume": 880
+        },
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 1300
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 3600
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 12100
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 49500
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 27100
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 33100
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 60500
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 40500
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 27100
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 1600
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 880
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 720
+        },
+        {
+          "year": 2025,
+          "month": 6,
+          "search_volume": 1300
+        },
+        {
+          "year": 2025,
+          "month": 5,
+          "search_volume": 2400
+        },
+        {
+          "year": 2025,
+          "month": 4,
+          "search_volume": 5400
+        },
+        {
+          "year": 2025,
+          "month": 3,
+          "search_volume": 18100
+        },
+        {
+          "year": 2025,
+          "month": 2,
+          "search_volume": 27100
+        },
+        {
+          "year": 2025,
+          "month": 1,
+          "search_volume": 27100
+        },
+        {
+          "year": 2024,
+          "month": 12,
+          "search_volume": 49500
+        },
+        {
+          "year": 2024,
+          "month": 11,
+          "search_volume": 60500
+        },
+        {
+          "year": 2024,
+          "month": 10,
+          "search_volume": 12100
+        },
+        {
+          "year": 2024,
+          "month": 9,
+          "search_volume": 1000
+        },
+        {
+          "year": 2024,
+          "month": 8,
+          "search_volume": 1000
+        },
+        {
+          "year": 2024,
+          "month": 7,
+          "search_volume": 880
+        },
+        {
+          "year": 2024,
+          "month": 6,
+          "search_volume": 1900
+        },
+        {
+          "year": 2024,
+          "month": 5,
+          "search_volume": 3600
+        },
+        {
+          "year": 2024,
+          "month": 4,
+          "search_volume": 6600
+        },
+        {
+          "year": 2024,
+          "month": 3,
+          "search_volume": 14800
+        },
+        {
+          "year": 2024,
+          "month": 2,
+          "search_volume": 27100
+        },
+        {
+          "year": 2024,
+          "month": 1,
+          "search_volume": 49500
+        },
+        {
+          "year": 2023,
+          "month": 12,
+          "search_volume": 49500
+        },
+        {
+          "year": 2023,
+          "month": 11,
+          "search_volume": 22200
+        },
+        {
+          "year": 2023,
+          "month": 10,
+          "search_volume": 12100
+        },
+        {
+          "year": 2023,
+          "month": 9,
+          "search_volume": 1600
+        },
+        {
+          "year": 2023,
+          "month": 8,
+          "search_volume": 1000
+        },
+        {
+          "year": 2023,
+          "month": 7,
+          "search_volume": 480
+        },
+        {
+          "year": 2023,
+          "month": 6,
+          "search_volume": 1300
+        },
+        {
+          "year": 2023,
+          "month": 5,
+          "search_volume": 1900
+        },
+        {
+          "year": 2023,
+          "month": 4,
+          "search_volume": 8100
+        },
+        {
+          "year": 2023,
+          "month": 3,
+          "search_volume": 12100
+        },
+        {
+          "year": 2023,
+          "month": 2,
+          "search_volume": 14800
+        },
+        {
+          "year": 2023,
+          "month": 1,
+          "search_volume": 12100
+        },
+        {
+          "year": 2022,
+          "month": 12,
+          "search_volume": 27100
+        },
+        {
+          "year": 2022,
+          "month": 11,
+          "search_volume": 27100
+        },
+        {
+          "year": 2022,
+          "month": 10,
+          "search_volume": 9900
+        },
+        {
+          "year": 2022,
+          "month": 9,
+          "search_volume": 2900
+        },
+        {
+          "year": 2022,
+          "month": 8,
+          "search_volume": 720
+        },
+        {
+          "year": 2022,
+          "month": 7,
+          "search_volume": 880
+        },
+        {
+          "year": 2022,
+          "month": 6,
+          "search_volume": 1900
+        },
+        {
+          "year": 2022,
+          "month": 5,
+          "search_volume": 4400
+        },
+        {
+          "year": 2022,
+          "month": 4,
+          "search_volume": 14800
+        },
+        {
+          "year": 2022,
+          "month": 3,
+          "search_volume": 9900
+        },
+        {
+          "year": 2022,
+          "month": 2,
+          "search_volume": 14800
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "search_volume": 22200
+        },
+        {
+          "year": 2021,
+          "month": 12,
+          "search_volume": 49500
+        },
+        {
+          "year": 2021,
+          "month": 11,
+          "search_volume": 33100
+        },
+        {
+          "year": 2021,
+          "month": 10,
+          "search_volume": 9900
+        },
+        {
+          "year": 2021,
+          "month": 9,
+          "search_volume": 1000
+        },
+        {
+          "year": 2021,
+          "month": 8,
+          "search_volume": 720
+        },
+        {
+          "year": 2021,
+          "month": 7,
+          "search_volume": 480
+        },
+        {
+          "year": 2021,
+          "month": 6,
+          "search_volume": 1000
+        },
+        {
+          "year": 2021,
+          "month": 5,
+          "search_volume": 1600
+        },
+        {
+          "year": 2021,
+          "month": 4,
+          "search_volume": 4400
+        },
+        {
+          "year": 2021,
+          "month": 3,
+          "search_volume": 8100
+        },
+        {
+          "year": 2021,
+          "month": 2,
+          "search_volume": 22200
+        },
+        {
+          "year": 2021,
+          "month": 1,
+          "search_volume": 18100
+        },
+        {
+          "year": 2020,
+          "month": 12,
+          "search_volume": 27100
+        },
+        {
+          "year": 2020,
+          "month": 11,
+          "search_volume": 27100
+        },
+        {
+          "year": 2020,
+          "month": 10,
+          "search_volume": 18100
+        },
+        {
+          "year": 2020,
+          "month": 9,
+          "search_volume": 1900
+        },
+        {
+          "year": 2020,
+          "month": 8,
+          "search_volume": 390
+        },
+        {
+          "year": 2020,
+          "month": 7,
+          "search_volume": 480
+        },
+        {
+          "year": 2020,
+          "month": 6,
+          "search_volume": 1000
+        },
+        {
+          "year": 2020,
+          "month": 5,
+          "search_volume": 1900
+        },
+        {
+          "year": 2020,
+          "month": 4,
+          "search_volume": 1600
+        },
+        {
+          "year": 2020,
+          "month": 3,
+          "search_volume": 5400
+        },
+        {
+          "year": 2020,
+          "month": 2,
+          "search_volume": 12100
+        },
+        {
+          "year": 2020,
+          "month": 1,
+          "search_volume": 33100
+        },
+        {
+          "year": 2019,
+          "month": 12,
+          "search_volume": 33100
+        },
+        {
+          "year": 2019,
+          "month": 11,
+          "search_volume": 14800
+        },
+        {
+          "year": 2019,
+          "month": 10,
+          "search_volume": 14800
+        },
+        {
+          "year": 2019,
+          "month": 9,
+          "search_volume": 8100
+        },
+        {
+          "year": 2019,
+          "month": 8,
+          "search_volume": 320
+        },
+        {
+          "year": 2019,
+          "month": 7,
+          "search_volume": 390
+        },
+        {
+          "year": 2019,
+          "month": 6,
+          "search_volume": 480
+        },
+        {
+          "year": 2019,
+          "month": 5,
+          "search_volume": 390
+        },
+        {
+          "year": 2019,
+          "month": 4,
+          "search_volume": 1000
+        },
+        {
+          "year": 2019,
+          "month": 3,
+          "search_volume": 1000
+        }
+      ],
+      "data_state": "provider-estimate"
+    },
+    {
+      "keyword": "north dakota road conditions",
+      "search_volume": 74000,
+      "keyword_difficulty": 21,
+      "cpc": null,
+      "metrics_updated_at": "2026-11-22 12:20:29 +00:00",
+      "monthly_searches": [
+        {
+          "year": 2026,
+          "month": 10,
+          "search_volume": 2400
+        },
+        {
+          "year": 2026,
+          "month": 9,
+          "search_volume": 1300
+        },
+        {
+          "year": 2026,
+          "month": 8,
+          "search_volume": 1300
+        },
+        {
+          "year": 2026,
+          "month": 7,
+          "search_volume": 1900
+        },
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 1900
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 2900
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 60500
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 90500
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 110000
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 165000
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 301000
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 110000
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 1900
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 880
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 260
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 320
+        },
+        {
+          "year": 2025,
+          "month": 6,
+          "search_volume": 390
+        },
+        {
+          "year": 2025,
+          "month": 5,
+          "search_volume": 480
+        },
+        {
+          "year": 2025,
+          "month": 4,
+          "search_volume": 40500
+        },
+        {
+          "year": 2025,
+          "month": 3,
+          "search_volume": 33100
+        },
+        {
+          "year": 2025,
+          "month": 2,
+          "search_volume": 49500
+        },
+        {
+          "year": 2025,
+          "month": 1,
+          "search_volume": 110000
+        },
+        {
+          "year": 2024,
+          "month": 12,
+          "search_volume": 201000
+        },
+        {
+          "year": 2024,
+          "month": 11,
+          "search_volume": 90500
+        },
+        {
+          "year": 2024,
+          "month": 10,
+          "search_volume": 1900
+        },
+        {
+          "year": 2024,
+          "month": 9,
+          "search_volume": 1000
+        },
+        {
+          "year": 2024,
+          "month": 8,
+          "search_volume": 1600
+        },
+        {
+          "year": 2024,
+          "month": 7,
+          "search_volume": 1600
+        },
+        {
+          "year": 2024,
+          "month": 6,
+          "search_volume": 2900
+        },
+        {
+          "year": 2024,
+          "month": 5,
+          "search_volume": 2900
+        },
+        {
+          "year": 2024,
+          "month": 4,
+          "search_volume": 5400
+        },
+        {
+          "year": 2024,
+          "month": 3,
+          "search_volume": 135000
+        },
+        {
+          "year": 2024,
+          "month": 2,
+          "search_volume": 74000
+        },
+        {
+          "year": 2024,
+          "month": 1,
+          "search_volume": 110000
+        },
+        {
+          "year": 2023,
+          "month": 12,
+          "search_volume": 201000
+        },
+        {
+          "year": 2023,
+          "month": 11,
+          "search_volume": 22200
+        },
+        {
+          "year": 2023,
+          "month": 10,
+          "search_volume": 12100
+        },
+        {
+          "year": 2023,
+          "month": 9,
+          "search_volume": 210
+        },
+        {
+          "year": 2023,
+          "month": 8,
+          "search_volume": 1900
+        },
+        {
+          "year": 2023,
+          "month": 7,
+          "search_volume": 1900
+        },
+        {
+          "year": 2023,
+          "month": 6,
+          "search_volume": 2900
+        },
+        {
+          "year": 2023,
+          "month": 5,
+          "search_volume": 4400
+        },
+        {
+          "year": 2023,
+          "month": 4,
+          "search_volume": 201000
+        },
+        {
+          "year": 2023,
+          "month": 3,
+          "search_volume": 450000
+        },
+        {
+          "year": 2023,
+          "month": 2,
+          "search_volume": 165000
+        },
+        {
+          "year": 2023,
+          "month": 1,
+          "search_volume": 90500
+        },
+        {
+          "year": 2022,
+          "month": 12,
+          "search_volume": 450000
+        },
+        {
+          "year": 2022,
+          "month": 11,
+          "search_volume": 135000
+        },
+        {
+          "year": 2022,
+          "month": 10,
+          "search_volume": 6600
+        },
+        {
+          "year": 2022,
+          "month": 9,
+          "search_volume": 880
+        },
+        {
+          "year": 2022,
+          "month": 8,
+          "search_volume": 1300
+        },
+        {
+          "year": 2022,
+          "month": 7,
+          "search_volume": 1600
+        },
+        {
+          "year": 2022,
+          "month": 6,
+          "search_volume": 1900
+        },
+        {
+          "year": 2022,
+          "month": 5,
+          "search_volume": 6600
+        },
+        {
+          "year": 2022,
+          "month": 4,
+          "search_volume": 201000
+        },
+        {
+          "year": 2022,
+          "month": 3,
+          "search_volume": 49500
+        },
+        {
+          "year": 2022,
+          "month": 2,
+          "search_volume": 165000
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "search_volume": 135000
+        },
+        {
+          "year": 2021,
+          "month": 12,
+          "search_volume": 165000
+        },
+        {
+          "year": 2021,
+          "month": 11,
+          "search_volume": 40500
+        },
+        {
+          "year": 2021,
+          "month": 10,
+          "search_volume": 2900
+        },
+        {
+          "year": 2021,
+          "month": 9,
+          "search_volume": 480
+        },
+        {
+          "year": 2021,
+          "month": 8,
+          "search_volume": 880
+        },
+        {
+          "year": 2021,
+          "month": 7,
+          "search_volume": 880
+        },
+        {
+          "year": 2021,
+          "month": 6,
+          "search_volume": 1000
+        },
+        {
+          "year": 2021,
+          "month": 5,
+          "search_volume": 1600
+        },
+        {
+          "year": 2021,
+          "month": 4,
+          "search_volume": 14800
+        },
+        {
+          "year": 2021,
+          "month": 3,
+          "search_volume": 8100
+        },
+        {
+          "year": 2021,
+          "month": 2,
+          "search_volume": 18100
+        },
+        {
+          "year": 2021,
+          "month": 1,
+          "search_volume": 40500
+        },
+        {
+          "year": 2020,
+          "month": 12,
+          "search_volume": 33100
+        },
+        {
+          "year": 2020,
+          "month": 11,
+          "search_volume": 14800
+        },
+        {
+          "year": 2020,
+          "month": 10,
+          "search_volume": 27100
+        },
+        {
+          "year": 2020,
+          "month": 9,
+          "search_volume": 590
+        },
+        {
+          "year": 2020,
+          "month": 8,
+          "search_volume": 880
+        },
+        {
+          "year": 2020,
+          "month": 7,
+          "search_volume": 1300
+        },
+        {
+          "year": 2020,
+          "month": 6,
+          "search_volume": 1300
+        },
+        {
+          "year": 2020,
+          "month": 5,
+          "search_volume": 1900
+        },
+        {
+          "year": 2020,
+          "month": 4,
+          "search_volume": 18100
+        },
+        {
+          "year": 2020,
+          "month": 3,
+          "search_volume": 22200
+        },
+        {
+          "year": 2020,
+          "month": 2,
+          "search_volume": 49500
+        },
+        {
+          "year": 2020,
+          "month": 1,
+          "search_volume": 135000
+        },
+        {
+          "year": 2019,
+          "month": 12,
+          "search_volume": 135000
+        },
+        {
+          "year": 2019,
+          "month": 11,
+          "search_volume": 74000
+        },
+        {
+          "year": 2019,
+          "month": 10,
+          "search_volume": 110000
+        },
+        {
+          "year": 2019,
+          "month": 9,
+          "search_volume": 3600
+        },
+        {
+          "year": 2019,
+          "month": 8,
+          "search_volume": 210
+        },
+        {
+          "year": 2019,
+          "month": 7,
+          "search_volume": 320
+        },
+        {
+          "year": 2019,
+          "month": 6,
+          "search_volume": 320
+        },
+        {
+          "year": 2019,
+          "month": 5,
+          "search_volume": 720
+        },
+        {
+          "year": 2019,
+          "month": 4,
+          "search_volume": 9900
+        },
+        {
+          "year": 2019,
+          "month": 3,
+          "search_volume": 22200
+        },
+        {
+          "year": 2019,
+          "month": 2,
+          "search_volume": 27100
+        },
+        {
+          "year": 2019,
+          "month": 1,
+          "search_volume": 14800
+        },
+        {
+          "year": 2018,
+          "month": 12,
+          "search_volume": 22200
+        },
+        {
+          "year": 2018,
+          "month": 11,
+          "search_volume": 12100
+        }
+      ],
+      "data_state": "provider-estimate"
+    },
+    {
+      "keyword": "caltrans cameras",
+      "search_volume": 60500,
+      "keyword_difficulty": 18,
+      "cpc": null,
+      "metrics_updated_at": "2026-11-20 21:42:41 +00:00",
+      "monthly_searches": [
+        {
+          "year": 2026,
+          "month": 10,
+          "search_volume": 18100
+        },
+        {
+          "year": 2026,
+          "month": 9,
+          "search_volume": 18100
+        },
+        {
+          "year": 2026,
+          "month": 8,
+          "search_volume": 18100
+        },
+        {
+          "year": 2026,
+          "month": 7,
+          "search_volume": 18100
+        },
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 14800
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 22200
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 74000
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 22200
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 201000
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 110000
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 165000
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 74000
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 49500
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 14800
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 14800
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 18100
+        },
+        {
+          "year": 2025,
+          "month": 6,
+          "search_volume": 14800
+        },
+        {
+          "year": 2025,
+          "month": 5,
+          "search_volume": 18100
+        },
+        {
+          "year": 2025,
+          "month": 4,
+          "search_volume": 40500
+        },
+        {
+          "year": 2025,
+          "month": 3,
+          "search_volume": 135000
+        },
+        {
+          "year": 2025,
+          "month": 2,
+          "search_volume": 135000
+        },
+        {
+          "year": 2025,
+          "month": 1,
+          "search_volume": 74000
+        },
+        {
+          "year": 2024,
+          "month": 12,
+          "search_volume": 135000
+        },
+        {
+          "year": 2024,
+          "month": 11,
+          "search_volume": 135000
+        },
+        {
+          "year": 2024,
+          "month": 10,
+          "search_volume": 18100
+        },
+        {
+          "year": 2024,
+          "month": 9,
+          "search_volume": 14800
+        },
+        {
+          "year": 2024,
+          "month": 8,
+          "search_volume": 18100
+        },
+        {
+          "year": 2024,
+          "month": 7,
+          "search_volume": 22200
+        },
+        {
+          "year": 2024,
+          "month": 6,
+          "search_volume": 14800
+        },
+        {
+          "year": 2024,
+          "month": 5,
+          "search_volume": 33100
+        },
+        {
+          "year": 2024,
+          "month": 4,
+          "search_volume": 49500
+        },
+        {
+          "year": 2024,
+          "month": 3,
+          "search_volume": 201000
+        },
+        {
+          "year": 2024,
+          "month": 2,
+          "search_volume": 165000
+        },
+        {
+          "year": 2024,
+          "month": 1,
+          "search_volume": 165000
+        },
+        {
+          "year": 2023,
+          "month": 12,
+          "search_volume": 74000
+        },
+        {
+          "year": 2023,
+          "month": 11,
+          "search_volume": 33100
+        },
+        {
+          "year": 2023,
+          "month": 10,
+          "search_volume": 14800
+        },
+        {
+          "year": 2023,
+          "month": 9,
+          "search_volume": 12100
+        },
+        {
+          "year": 2023,
+          "month": 8,
+          "search_volume": 18100
+        },
+        {
+          "year": 2023,
+          "month": 7,
+          "search_volume": 12100
+        },
+        {
+          "year": 2023,
+          "month": 6,
+          "search_volume": 14800
+        },
+        {
+          "year": 2023,
+          "month": 5,
+          "search_volume": 27100
+        },
+        {
+          "year": 2023,
+          "month": 4,
+          "search_volume": 49500
+        },
+        {
+          "year": 2023,
+          "month": 3,
+          "search_volume": 246000
+        },
+        {
+          "year": 2023,
+          "month": 2,
+          "search_volume": 201000
+        },
+        {
+          "year": 2023,
+          "month": 1,
+          "search_volume": 201000
+        },
+        {
+          "year": 2022,
+          "month": 12,
+          "search_volume": 201000
+        },
+        {
+          "year": 2022,
+          "month": 11,
+          "search_volume": 90500
+        },
+        {
+          "year": 2022,
+          "month": 10,
+          "search_volume": 8100
+        },
+        {
+          "year": 2022,
+          "month": 9,
+          "search_volume": 14800
+        },
+        {
+          "year": 2022,
+          "month": 8,
+          "search_volume": 9900
+        },
+        {
+          "year": 2022,
+          "month": 7,
+          "search_volume": 9900
+        },
+        {
+          "year": 2022,
+          "month": 6,
+          "search_volume": 8100
+        },
+        {
+          "year": 2022,
+          "month": 5,
+          "search_volume": 22200
+        },
+        {
+          "year": 2022,
+          "month": 4,
+          "search_volume": 49500
+        },
+        {
+          "year": 2022,
+          "month": 3,
+          "search_volume": 27100
+        },
+        {
+          "year": 2022,
+          "month": 2,
+          "search_volume": 33100
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "search_volume": 33100
+        },
+        {
+          "year": 2021,
+          "month": 12,
+          "search_volume": 301000
+        },
+        {
+          "year": 2021,
+          "month": 11,
+          "search_volume": 18100
+        },
+        {
+          "year": 2021,
+          "month": 10,
+          "search_volume": 49500
+        },
+        {
+          "year": 2021,
+          "month": 9,
+          "search_volume": 14800
+        },
+        {
+          "year": 2021,
+          "month": 8,
+          "search_volume": 40500
+        },
+        {
+          "year": 2021,
+          "month": 7,
+          "search_volume": 14800
+        },
+        {
+          "year": 2021,
+          "month": 6,
+          "search_volume": 8100
+        },
+        {
+          "year": 2021,
+          "month": 5,
+          "search_volume": 12100
+        },
+        {
+          "year": 2021,
+          "month": 4,
+          "search_volume": 12100
+        },
+        {
+          "year": 2021,
+          "month": 3,
+          "search_volume": 40500
+        },
+        {
+          "year": 2021,
+          "month": 2,
+          "search_volume": 40500
+        },
+        {
+          "year": 2021,
+          "month": 1,
+          "search_volume": 110000
+        },
+        {
+          "year": 2020,
+          "month": 12,
+          "search_volume": 40500
+        },
+        {
+          "year": 2020,
+          "month": 11,
+          "search_volume": 33100
+        },
+        {
+          "year": 2020,
+          "month": 10,
+          "search_volume": 5400
+        },
+        {
+          "year": 2020,
+          "month": 9,
+          "search_volume": 9900
+        },
+        {
+          "year": 2020,
+          "month": 8,
+          "search_volume": 9900
+        },
+        {
+          "year": 2020,
+          "month": 7,
+          "search_volume": 6600
+        },
+        {
+          "year": 2020,
+          "month": 6,
+          "search_volume": 8100
+        },
+        {
+          "year": 2020,
+          "month": 5,
+          "search_volume": 9900
+        },
+        {
+          "year": 2020,
+          "month": 4,
+          "search_volume": 18100
+        },
+        {
+          "year": 2020,
+          "month": 3,
+          "search_volume": 60500
+        },
+        {
+          "year": 2020,
+          "month": 2,
+          "search_volume": 8100
+        },
+        {
+          "year": 2020,
+          "month": 1,
+          "search_volume": 49500
+        },
+        {
+          "year": 2019,
+          "month": 12,
+          "search_volume": 74000
+        },
+        {
+          "year": 2019,
+          "month": 11,
+          "search_volume": 74000
+        },
+        {
+          "year": 2019,
+          "month": 10,
+          "search_volume": 6600
+        },
+        {
+          "year": 2019,
+          "month": 9,
+          "search_volume": 12100
+        },
+        {
+          "year": 2019,
+          "month": 8,
+          "search_volume": 4400
+        },
+        {
+          "year": 2019,
+          "month": 7,
+          "search_volume": 4400
+        },
+        {
+          "year": 2019,
+          "month": 6,
+          "search_volume": 4400
+        },
+        {
+          "year": 2019,
+          "month": 5,
+          "search_volume": 14800
+        },
+        {
+          "year": 2019,
+          "month": 4,
+          "search_volume": 6600
+        },
+        {
+          "year": 2019,
+          "month": 3,
+          "search_volume": 22200
+        },
+        {
+          "year": 2019,
+          "month": 2,
+          "search_volume": 90500
+        },
+        {
+          "year": 2019,
+          "month": 1,
+          "search_volume": 49500
+        },
+        {
+          "year": 2018,
+          "month": 12,
+          "search_volume": 33100
+        },
+        {
+          "year": 2018,
+          "month": 11,
+          "search_volume": 27100
+        }
+      ],
+      "data_state": "provider-estimate"
+    }
+  ],
+  "serps": [
+    {
+      "keyword": "snoqualmie pass",
+      "checked_at": "2026-12-09 10:41:22 +00:00",
+      "result_types": [
+        "organic",
+        "people_also_ask",
+        "knowledge_graph_expanded_item",
+        "ai_overview",
+        "perspectives",
+        "people_also_search"
+      ],
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "instagram.com",
+          "site_name": "Instagram",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 2,
+          "domain": "dosearch.com",
+          "site_name": "dosearch.com",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 3,
+          "domain": "facebook.com",
+          "site_name": "Facebook",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 4,
+          "domain": "m.facebook.com",
+          "site_name": "Facebook",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 5,
+          "domain": "visitortips.com",
+          "site_name": "VisitorTips",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 6,
+          "domain": "snoqualmie.org",
+          "site_name": "snoqualmie.org",
+          "url": null,
+          "url_redirected": true
+        }
+      ]
+    },
+    {
+      "keyword": "snoqualmie pass weather",
+      "checked_at": "2026-12-09 10:41:39 +00:00",
+      "result_types": [
+        "knowledge_graph",
+        "ai_overview",
+        "organic",
+        "people_also_ask",
+        "perspectives",
+        "people_also_search"
+      ],
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "wsdot.com",
+          "site_name": "Washington State Department of Transportation (.gov)",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 2,
+          "domain": "forecast.weather.gov",
+          "site_name": "National Weather Service (.gov)",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 3,
+          "domain": "weather.com",
+          "site_name": "The Weather Channel",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 4,
+          "domain": "wunderground.com",
+          "site_name": "Weather Underground",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 5,
+          "domain": "wsdot.com",
+          "site_name": "Washington State Department of Transportation (.gov)",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 6,
+          "domain": "forecast.weather.gov",
+          "site_name": "National Weather Service (.gov)",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 7,
+          "domain": "accuweather.com",
+          "site_name": "AccuWeather",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 8,
+          "domain": "onthesnow.com",
+          "site_name": "OnTheSnow.com",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 9,
+          "domain": "theweathernetwork.com",
+          "site_name": "The Weather Network",
+          "url": null,
+          "url_redirected": true
+        }
+      ]
+    },
+    {
+      "keyword": "snoqualmie pass webcam",
+      "checked_at": "2026-12-09 10:41:51 +00:00",
+      "result_types": [
+        "organic",
+        "ai_overview"
+      ],
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "traffic-cams.com",
+          "site_name": "traffic-cams.com",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 2,
+          "domain": "see.cam",
+          "site_name": "See Cam",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 3,
+          "domain": "m.facebook.com",
+          "site_name": "Facebook",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 4,
+          "domain": "weatherbug.com",
+          "site_name": "WeatherBug",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 5,
+          "domain": "skykomishvalley.com",
+          "site_name": "skykomishvalley.com",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 6,
+          "domain": "instagram.com",
+          "site_name": "Instagram",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 7,
+          "domain": "swisswebcams.ch",
+          "site_name": "SwissWebcams",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 8,
+          "domain": "see.cam",
+          "site_name": "See Cam",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 9,
+          "domain": "youtube.com",
+          "site_name": "YouTube · KOMO News",
+          "url": null,
+          "url_redirected": true
+        }
+      ]
+    },
+    {
+      "keyword": "stevens pass webcam",
+      "checked_at": "2026-12-09 10:41:52 +00:00",
+      "result_types": [
+        "organic",
+        "knowledge_graph_expanded_item",
+        "ai_overview",
+        "people_also_search"
+      ],
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "windy.com",
+          "site_name": "Windy.com",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 2,
+          "domain": "worldcam.eu",
+          "site_name": "Worldcam.eu",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 3,
+          "domain": "snowmancabin.com",
+          "site_name": "snowmancabin.com",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 4,
+          "domain": "mthigh.com",
+          "site_name": "Mountain High",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 5,
+          "domain": "opensnow.com",
+          "site_name": "OpenSnow",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 6,
+          "domain": "worldcam.pl",
+          "site_name": "Kamery internetowe w Polsce i na świecie",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 7,
+          "domain": "skiinfo.pl",
+          "site_name": "Skiinfo",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 8,
+          "domain": "onthesnow.cz",
+          "site_name": "OnTheSnow.cz",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 9,
+          "domain": "reddit.com",
+          "site_name": "Reddit",
+          "url": null,
+          "url_redirected": true
+        }
+      ]
+    },
+    {
+      "keyword": "north dakota road conditions",
+      "checked_at": "2026-12-09 10:41:58 +00:00",
+      "result_types": [
+        "organic",
+        "ai_overview",
+        "perspectives",
+        "images"
+      ],
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "travel.dot.nd.gov",
+          "site_name": "ND Roads (.gov)",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 2,
+          "domain": null,
+          "site_name": "X · NorthDakotaDOT",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 3,
+          "domain": "inforum.com",
+          "site_name": "InForum",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 4,
+          "domain": "ezbordercrossing.com",
+          "site_name": "ezbordercrossing",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 5,
+          "domain": "travel.dot.nd.gov",
+          "site_name": "North Dakota State Government (.gov)",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 6,
+          "domain": null,
+          "site_name": "Facebook · North Dakota Department of Transportation",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 7,
+          "domain": null,
+          "site_name": "Facebook · North Dakota Weather Hunters",
+          "url": null,
+          "url_redirected": true
+        }
+      ]
+    },
+    {
+      "keyword": "caltrans cameras",
+      "checked_at": "2026-12-09 10:42:00 +00:00",
+      "result_types": [
+        "organic",
+        "ai_overview"
+      ],
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "arcgis.com",
+          "site_name": "ArcGIS Online",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 2,
+          "domain": "facebook.com",
+          "site_name": "Facebook",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 3,
+          "domain": "caltraffic.com",
+          "site_name": "caltraffic.com",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 4,
+          "domain": "cms.webexinteract.com",
+          "site_name": "Webex Interact",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 5,
+          "domain": "weatherusa.net",
+          "site_name": "weatherUSA",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 6,
+          "domain": "facebook.com",
+          "site_name": "Facebook",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 7,
+          "domain": "stevetrefethen.com",
+          "site_name": "stevetrefethen.com",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 8,
+          "domain": "caltrans-gis.dot.ca.gov",
+          "site_name": "California State Portal | CA.gov",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 9,
+          "domain": "facebook.com",
+          "site_name": "Facebook",
+          "url": null,
+          "url_redirected": true
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Provider estimates, not people or traffic forecasts",
+    "Null metrics are unknown, not zero",
+    "KD zero is not proof of easy ranking",
+    "Monthly history can lag launches; seasonality is not trend proof",
+    "No paid automatic retries; unknown outcomes require reconciliation"
+  ],
+  "serp_settings": {
+    "location": "Seattle,Washington,United States",
+    "device": "mobile"
+  },
+  "domains": [],
+  "total_cost_usd": 0.024720000000000006,
+  "completed_at": "2026-12-09T10:42:00.988Z"
+}
