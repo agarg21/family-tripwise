@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-09 transactions=15
-run: {id: 2026-12-09T20:04Z, started_at: 2026-12-09T20:04Z}
-last_public_release: ac2e59ed 12-09 19:4xZ: G16 trend Noel Noel SD card (live)
+today: 2026-12-09 transactions=16
+run: none
+last_public_release: 8a52d5da 12-09 20:4xZ: G16 SD March of the Toys card (live)
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 52 in 12-08 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-09 20:04Z G16 SD March of the Toys (live 8a52d5da): symphony page + release read Dec 9: Sat Dec 12 10/11:30 a.m., ages 0-5, sensory-friendly; no $ (check live); drops Dec 13. Flag t-cc1e54bd22 (TSO SA, no $/kid policy) closed. Integrity PASS_WITH_P3, persona 4.17 (5/4/4), design 4.14. NEXT: flags t-60970adf0f (Chicago Mommy Poppins list; check venues officially), t-bb0fff1dde (WWE Orlando, likely close); G13 rank 21.
 - 12-09 19:04Z G16 trend flag t-527fa65dde (live ac2e59ed): Noel Noel SD Symphony at the Rady Shell Dec 18-20 card + news line (symphony + Shell pages, Shell FAQ read Dec 9; no $ posted, under 2 lap free; Sun 4:30 show then Parade of Lights ~6:10). t-aa9b2162b0 Goop Kitchen closed (no family event). Integrity PASS_WITH_P3, persona 4.0 (clarity 4/4/4), design 4.14. NEXT: flag t-cc1e54bd22 (SA TSO); lead: SD Symphony March of the Toys Sat Dec 13 ages 0-5; G13 rank 21 SD teens.
 - 12-09 18:04Z G13 rank 20 LV with teens (live 63107beb): AREA15 visit + Level 1 pass pages and BLM Red Rock overview read Dec 9 (hours noon-8/Fri-Sat 10; 17 mi west, no public transit; Nov-Feb 6-5, Christmas Day 6-noon); 3 source labels off July 22; MGM still July 22 (unreadable). Trend flag t-09d38b840d (SA Zoo anteater, hospital-patient event, no official page) closed. Integrity PASS_WITH_P3, persona 4.0 (clarity 4/5/4), design 4.0. resort-status: no Dec 9 read at 18:33Z; cron-job.org fires 18:41Z, next run dispatches if still missing. NEXT: trend flags t-aa9b2162b0 (NYC Goop Kitchen), t-527fa65dde (SD Symphony Mraz); G13 rank 21.
-- 12-09 17:04Z G13 rank 19 SD with toddlers (live a9567740): header dates from Dec 4 ticket extracts (zoo Dec 7) and Dec 8 Mission Bay/Balboa copies (weekly limit, no refetch); Coronado beach + Central Beach pages client_error (no retry), July 13 kept and labelled; lede and 3-day cost line ≤30 words (lede items wrap whole); Balboa FAQs source (net -1 URL). No $ changed. Integrity PASS_WITH_P3, persona 4.08 (clarity 4/4/4), design 4.0. NEXT: trend flag t-09d38b840d (SA Zoo anteater birthday); G13 rank 20 LV teens.
