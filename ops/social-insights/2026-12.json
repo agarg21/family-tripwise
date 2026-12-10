@@ -2,7 +2,7 @@
   "note": "Our own posts' numbers from Zernio analytics (QUEUE G17). Public-safe summary: counts and watch metrics only. avg_watch_s is Reels only; skip_rate_pct is Instagram Reels only, Meta's estimate of views that left in the first 3 seconds; still_watching_3s is Facebook's share of plays still watching at 3 s. See README.md.",
   "month": "2026-12",
   "analytics_access": true,
-  "checked_on": "2026-12-09",
+  "checked_on": "2026-12-10",
   "posts": [
     {
       "entry_id": "2026-12-03-chicago-zoolights-2026",
@@ -24,9 +24,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-09T05:31:28Z",
+      "metrics_as_of": "2026-12-10T04:46:00Z",
       "sync": "synced",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-10"
     },
     {
       "entry_id": "2026-12-03-nyc-jetblue-holiday-bag-fees-2026",
@@ -47,9 +47,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-09T05:31:26Z",
+      "metrics_as_of": "2026-12-10T04:46:08Z",
       "sync": "synced",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-10"
     },
     {
       "entry_id": "2026-12-03-nyc-jetblue-holiday-bag-fees-2026",
@@ -71,9 +71,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-09T05:31:28Z",
+      "metrics_as_of": "2026-12-10T04:46:00Z",
       "sync": "synced",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-10"
     },
     {
       "entry_id": "2026-12-03-san-diego-mingei-skate-craft-2026",
@@ -94,9 +94,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-09T05:31:26Z",
+      "metrics_as_of": "2026-12-10T04:46:08Z",
       "sync": "synced",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-10"
     },
     {
       "entry_id": "2026-12-03-san-diego-mingei-skate-craft-2026",
@@ -119,9 +119,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-09T05:31:26Z",
+      "metrics_as_of": "2026-12-10T04:46:07Z",
       "sync": "synced",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-10"
     },
     {
       "entry_id": "2026-12-03-san-diego-mingei-skate-craft-2026",
@@ -143,9 +143,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 10
       },
-      "metrics_as_of": "2026-12-09T05:31:28Z",
+      "metrics_as_of": "2026-12-10T04:46:00Z",
       "sync": "synced",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-10"
     },
     {
       "entry_id": "2026-12-08-chicago-obama-center-ticket-release-2026-12",
@@ -156,8 +156,8 @@
       "url": "https://www.facebook.com/1340141542524854_122115809145528950",
       "metrics": {
         "views": 0,
-        "reach": 2,
-        "impressions": 2,
+        "reach": 3,
+        "impressions": 3,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -166,9 +166,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-09T05:31:26Z",
+      "metrics_as_of": "2026-12-10T04:46:08Z",
       "sync": "synced",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-10"
     },
     {
       "entry_id": "2026-12-08-chicago-obama-center-ticket-release-2026-12",
@@ -191,9 +191,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-09T05:31:26Z",
+      "metrics_as_of": "2026-12-10T04:46:07Z",
       "sync": "synced",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-10"
     },
     {
       "entry_id": "2026-12-08-chicago-obama-center-ticket-release-2026-12",
@@ -203,9 +203,9 @@
       "posted_on": "2026-12-08",
       "url": "https://www.threads.com/@familytripwise/post/DgsEbAFjrIC",
       "metrics": {
-        "views": 134,
+        "views": 173,
         "reach": 0,
-        "impressions": 134,
+        "impressions": 173,
         "likes": 1,
         "comments": 1,
         "shares": 0,
@@ -213,11 +213,11 @@
         "follows": 0,
         "profile_views": 0,
         "link_clicks": 0,
-        "engagement_rate_pct": 1.49
+        "engagement_rate_pct": 1.16
       },
-      "metrics_as_of": "2026-12-09T05:31:28Z",
+      "metrics_as_of": "2026-12-10T04:46:00Z",
       "sync": "synced",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-10"
     },
     {
       "entry_id": "2026-12-08-nyc-winter-waterway-holiday-market-2026",
@@ -227,9 +227,9 @@
       "posted_on": "2026-12-08",
       "url": "https://www.threads.com/@familytripwise/post/DgtW0ptCIdD",
       "metrics": {
-        "views": 29,
+        "views": 43,
         "reach": 0,
-        "impressions": 29,
+        "impressions": 43,
         "likes": 0,
         "comments": 1,
         "shares": 0,
@@ -237,11 +237,11 @@
         "follows": 0,
         "profile_views": 0,
         "link_clicks": 0,
-        "engagement_rate_pct": 3.45
+        "engagement_rate_pct": 2.33
       },
-      "metrics_as_of": "2026-12-09T05:31:28Z",
+      "metrics_as_of": "2026-12-10T04:46:00Z",
       "sync": "synced",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-10"
     },
     {
       "entry_id": "2026-12-08-six-flags-great-america-gold-pass-silver-price",
@@ -252,8 +252,8 @@
       "url": "https://www.facebook.com/1340141542524854_122115859089528950",
       "metrics": {
         "views": 0,
-        "reach": 0,
-        "impressions": 0,
+        "reach": 1,
+        "impressions": 2,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -262,9 +262,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-09T05:31:26Z",
+      "metrics_as_of": "2026-12-10T04:46:08Z",
       "sync": "synced",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-10"
     },
     {
       "entry_id": "2026-12-08-six-flags-great-america-gold-pass-silver-price",
@@ -286,9 +286,152 @@
         "link_clicks": 0,
         "engagement_rate_pct": 50
       },
-      "metrics_as_of": "2026-12-09T05:31:28Z",
+      "metrics_as_of": "2026-12-10T04:46:00Z",
       "sync": "synced",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-10"
+    },
+    {
+      "entry_id": "2026-12-09-nyc-jetblue-holiday-bag-fees-2026",
+      "item_id": "nyc-jetblue-holiday-bag-fees-2026",
+      "platform": "threads",
+      "media": "image",
+      "posted_on": "2026-12-09",
+      "url": "https://www.threads.com/@familytripwise/post/Dgv7oHbiH8G",
+      "metrics": {
+        "views": 17,
+        "reach": 0,
+        "impressions": 17,
+        "likes": 0,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "profile_views": 0,
+        "link_clicks": 0,
+        "engagement_rate_pct": 5.88
+      },
+      "metrics_as_of": "2026-12-10T04:46:00Z",
+      "sync": "synced",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "entry_id": "2026-12-09-orlando-southern-hill-christmas-festival-2026",
+      "item_id": "orlando-southern-hill-christmas-festival-2026",
+      "platform": "facebook",
+      "media": "image",
+      "posted_on": "2026-12-09",
+      "url": "https://www.facebook.com/1340141542524854_122116055715528950",
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "impressions": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "profile_views": 0,
+        "link_clicks": 0,
+        "engagement_rate_pct": 0
+      },
+      "metrics_as_of": "2026-12-10T04:46:08Z",
+      "sync": "synced",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "entry_id": "2026-12-09-orlando-southern-hill-christmas-festival-2026",
+      "item_id": "orlando-southern-hill-christmas-festival-2026",
+      "platform": "threads",
+      "media": "image",
+      "posted_on": "2026-12-09",
+      "url": "https://www.threads.com/@familytripwise/post/DgvLkeLiADB",
+      "metrics": {
+        "views": 1,
+        "reach": 0,
+        "impressions": 1,
+        "likes": 0,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "profile_views": 0,
+        "link_clicks": 0,
+        "engagement_rate_pct": 100
+      },
+      "metrics_as_of": "2026-12-10T04:46:00Z",
+      "sync": "synced",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "entry_id": "2026-12-09-six-flags-fiesta-texas-gold-pass-silver-price",
+      "item_id": "six-flags-fiesta-texas-gold-pass-silver-price",
+      "platform": "facebook",
+      "media": "image",
+      "posted_on": "2026-12-09",
+      "url": "https://www.facebook.com/1340141542524854_122116011141528950",
+      "metrics": {
+        "views": 0,
+        "reach": 1,
+        "impressions": 2,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "profile_views": 0,
+        "link_clicks": 0,
+        "engagement_rate_pct": 0
+      },
+      "metrics_as_of": "2026-12-10T04:46:08Z",
+      "sync": "synced",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "entry_id": "2026-12-09-six-flags-fiesta-texas-gold-pass-silver-price",
+      "item_id": "six-flags-fiesta-texas-gold-pass-silver-price",
+      "platform": "instagram",
+      "media": "image",
+      "posted_on": "2026-12-09",
+      "url": "https://www.instagram.com/p/DgupUYKlXRE/",
+      "ig_type": "FEED",
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "impressions": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "profile_views": 0,
+        "link_clicks": 0,
+        "engagement_rate_pct": 0
+      },
+      "metrics_as_of": "2026-12-10T04:46:07Z",
+      "sync": "synced",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "entry_id": "2026-12-09-six-flags-fiesta-texas-gold-pass-silver-price",
+      "item_id": "six-flags-fiesta-texas-gold-pass-silver-price",
+      "platform": "threads",
+      "media": "image",
+      "posted_on": "2026-12-09",
+      "url": "https://www.threads.com/@familytripwise/post/DgupPaPDYWj",
+      "metrics": {
+        "views": 7,
+        "reach": 0,
+        "impressions": 7,
+        "likes": 0,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "profile_views": 0,
+        "link_clicks": 0,
+        "engagement_rate_pct": 14.29
+      },
+      "metrics_as_of": "2026-12-10T04:46:00Z",
+      "sync": "synced",
+      "checked_on": "2026-12-10"
     }
   ]
 }
