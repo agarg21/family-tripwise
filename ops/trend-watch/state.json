@@ -41,12 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l7b1795e850bf": "2026-12-10T03:00Z",
-    "t2d5772c6ba4e": "2026-12-10T03:00Z",
-    "l29095b13395b": "2026-12-10T03:00Z",
-    "t470c353f2aeb": "2026-12-10T03:00Z",
-    "lce79e023fdb7": "2026-12-10T03:00Z",
-    "te31d9bb1ac10": "2026-12-10T03:00Z",
     "lc92d3057fbdc": "2026-12-10T05:00Z",
     "t89a27fe3a305": "2026-12-10T05:00Z",
     "lac1c9a05e19a": "2026-12-10T05:00Z",
@@ -420,9 +414,18 @@
     "ledf74205fa4d": "2026-12-15T01:00Z",
     "tc11a67c8ee47": "2026-12-15T01:00Z",
     "l69c3574ce3da": "2026-12-15T01:00Z",
-    "t0f13a6b84801": "2026-12-15T01:00Z"
+    "t0f13a6b84801": "2026-12-15T01:00Z",
+    "l4636fa4866d5": "2026-12-15T03:00Z",
+    "t545d8a5554bb": "2026-12-15T03:00Z",
+    "l863384279c9d": "2026-12-15T03:00Z",
+    "tf80b9709cc7b": "2026-12-15T03:00Z",
+    "l77138af68ae9": "2026-12-15T03:00Z",
+    "tb87d1f5c111d": "2026-12-15T03:00Z"
   },
   "recent": [
+    {"k":"77138af68ae9","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/animal-crossing-aquarium-tour-returns-sea-life-orlando-january-2027/RWUMIU3VLBFMRIMYUNK6SWFZJU/","h":"Animal Crossing Aquarium Tour returns to SEA LIFE Orlando in January 2027","p":"2026-12-10T02:46Z","fs":"2026-12-10T03:04Z","t":"2026-12-10T02:46Z","s":8,"g":{"fit":["city:Orlando","topic:aquarium"],"novelty":["returns","published<24h"],"actionable":["date:jan. 8","place:animal crossing aquarium"]},"e":["animal crossing aquarium"],"f":"t-727a554e87","pr":"normal"},
+    {"k":"4636fa4866d5","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/pat-macs-pack-donates-500k-to-lurie-childrens/","h":"Pat Mac's Pack donates $500K to Lurie Children's for pediatric brain cancer research","p":"2026-12-10T01:39Z","fs":"2026-12-10T03:04Z","t":"2026-12-10T01:39Z","s":4,"g":{"fit":["city:Chicago (local outlet)","family:children's"],"novelty":["published<24h"],"actionable":["price:$5"]}},
+    {"k":"863384279c9d","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/north-county-news/poway-holiday-tradition-finds-new-home-on-boulder-mountain-road-after-city-steps-in-to-save-it","h":"Poway holiday tradition finds new home on Boulder Mountain Road after city steps in to save it","p":"2026-12-10T01:18Z","fs":"2026-12-10T03:04Z","t":"2026-12-10T01:18Z","s":5,"g":{"fit":["city:San Diego (local outlet)","topic:holiday"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"69c3574ce3da","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/wesh-2s-share-your-christmas-how-to-help/74657637","h":"WESH 2's Share Your Christmas food drive | How to help:","p":"2026-12-10T00:45Z","fs":"2026-12-10T01:04Z","t":"2026-12-10T00:45Z","s":4,"g":{"fit":["city:Orlando (local outlet)","topic:christmas,holiday"],"novelty":["published<24h"],"actionable":["date:friday"]}},
     {"k":"7cff12bd2ddd","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/politics-3/political-views-are-shaping-who-chicago-singles-date/","h":"Red or blue? Political views are shaping who Chicago singles date","p":"2026-12-10T00:42Z","fs":"2026-12-10T01:04Z","t":"2026-12-10T00:42Z","s":6,"g":{"fit":["city:Chicago","topic:holidays"],"novelty":["first","published<24h"],"actionable":[]}},
     {"k":"edf74205fa4d","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/10/resign-or-die-melbourne-mayor-calls-on-fbi-over-feud-with-family-and-content-creator/","h":"'Resign or Die:' Melbourne mayor calls on FBI over feud with family and content creator","p":"2026-12-10T00:33Z","fs":"2026-12-10T01:04Z","t":"2026-12-10T00:33Z","s":3,"g":{"fit":["city:Orlando (local outlet)","family:family"],"novelty":["published<24h"],"actionable":[]}},
@@ -451,9 +454,6 @@
     {"k":"c4c973ec19be","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/arts/david-mcelroys-one-man-christmas-carol-is-immortalized-on-film/","h":"David McElroy's 'One Man Christmas Carol' is immortalized on film","p":"2026-12-09T16:05Z","fs":"2026-12-09T17:04Z","t":"2026-12-09T16:05Z","s":6,"g":{"fit":["city:Orlando","topic:christmas,holiday"],"novelty":["first","published<24h"],"actionable":[]}},
     {"k":"da2046126779","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/more-obama-presidential-center-tickets-on-sale-today/","h":"More Obama Presidential Center tickets on sale today","p":"2026-12-09T15:59Z","fs":"2026-12-09T17:04Z","t":"2026-12-09T15:59Z","s":6,"g":{"fit":["city:Chicago (local outlet)","topic:museum"],"novelty":["published<24h"],"actionable":["date:today","place:more obama presidential center","price:tickets"]},"e":["more obama presidential center","obama presidential center museum"]},
     {"k":"6fa4ed381c49","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/2-cannibus-buses-stopped-osceola-county-selling-marijuana-infused-treats/ZAJ5FCBUVRD7XFIU3QGDYHYC5Y/","h":"2 'Cannibus' buses stopped in Osceola County for selling marijuana-infused treats","p":"2026-12-09T15:42Z","fs":"2026-12-09T17:04Z","t":"2026-12-09T15:42Z","s":3,"g":{"fit":["city:Orlando (local outlet)","family:families"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"56b0d6ecc32d","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/florida-ranks-second-least-festive-2026-holiday-study/UKDYEGUM3NAY5JIS7WHCP3GH2E/","h":"Florida ranks second least festive in 2026 holiday study","p":"2026-12-09T15:24Z","fs":"2026-12-09T17:04Z","t":"2026-12-09T15:24Z","s":5,"g":{"fit":["city:Orlando (local outlet)","topic:holiday"],"novelty":["new","2026","published<24h"],"actionable":[]}},
-    {"k":"e5b83b28eff4","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/amc-theatres-movie-deals-nyc/","h":"AMC Theatres® is bringing beloved holiday classics like 'Elf,' 'Love Actually,' and 'The Polar Express' back to the big…","p":"2026-12-09T14:57Z","fs":"2026-12-09T15:04Z","t":"2026-12-09T14:57Z","s":6,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["first","published<24h"],"actionable":[]}},
-    {"k":"78a01cdb2fd8","c":"Washington DC","o":"secretdc.com","n":"Secret DC","u":"https://secretdc.com/howard-theater-history-candlelight-christmas-concert/","h":"In 1910, long before the Apollo existed, DC's own Howard Theatre opened its doors to Black audiences—116 years later, i…","p":"2026-12-09T14:51Z","fs":"2026-12-09T15:04Z","t":"2026-12-09T14:51Z","s":4,"g":{"fit":["city:Washington DC (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["place:howard theatre"]},"e":["howard theatre","dc the howard theatre"]},
-    {"k":"87b4eef6a98a","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/amc-theatres-movie-deals-chicago/","h":"From 'Bad Santa' to 'Love Actually,' AMC Theatres® is bringing 6 beloved seasonal favorites to the big screen at reduce…","p":"2026-12-09T14:49Z","fs":"2026-12-09T15:04Z","t":"2026-12-09T14:49Z","s":6,"g":{"fit":["city:Chicago","topic:santa"],"novelty":["first","published<24h"],"actionable":[]}}
+    {"k":"56b0d6ecc32d","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/florida-ranks-second-least-festive-2026-holiday-study/UKDYEGUM3NAY5JIS7WHCP3GH2E/","h":"Florida ranks second least festive in 2026 holiday study","p":"2026-12-09T15:24Z","fs":"2026-12-09T17:04Z","t":"2026-12-09T15:24Z","s":5,"g":{"fit":["city:Orlando (local outlet)","topic:holiday"],"novelty":["new","2026","published<24h"],"actionable":[]}}
   ]
 }
