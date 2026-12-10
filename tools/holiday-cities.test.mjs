@@ -127,16 +127,21 @@ test("Washington, DC: family ranges follow their published prices and stale read
   assert.equal(o.zoolights.cost_low, 4 * 10);
   assert.equal(o["mount-vernon"].cost_low, 2 * 58 + 36);
   assert.equal(o.meadowlark.cost_low, 4 * 19);
-  assert.equal(o.meadowlark.cost_high, 4 * 23);
+  assert.equal(o.meadowlark.cost_high, 4 * 24); // two NOVA Parks pages, read Dec 9: $23 (ticket page) vs $24 (event page) Dec 4-31; the range keeps the higher
   assert.equal(o.enchant.cost_low, 4 * 28);
   const html = holidayCityPage("washington-dc", data, "2026-11-04");
   assert.match(html, /≈ \$30 to \$152/);
   assert.match(html, /family-itinerary\/washington-dc-with-kids\.html/);
   assert.match(html, /Select nights only/);
-  assert.match(html, /≈ \$38 for 4 \(\$46 on Dec 14\)/);
-  // Bull Run, ZooLights, Meadowlark and Mount Vernon prices re-read Dec 3: still shown Dec 20, hidden once that read passes 30 days.
+  assert.match(html, /≈ \$38 for 4 on Jan 2 \(\$46 to \$48 on Dec 14\)/);
+  assert.match(html, /Two NOVA Parks pages differ for Dec 4 to 31: \$23 each on the ticket page, \$24 on the event page/);
+  // Bull Run prices re-read Dec 3, ZooLights/Meadowlark Dec 9, Mount Vernon Dec 10: still shown Dec 20, hidden once that read passes 30 days.
   assert.match(holidayCityPage("washington-dc", data, "2026-12-20"), /≈ \$40<small>tickets for 4, estimate; \$10 each/);
-  assert.doesNotMatch(holidayCityPage("washington-dc", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
+  // Dec 9 reads still fresh on the last night (Jan 3); Bull Run's Dec 3 read has passed 30 days by then.
+  const jan3 = holidayCityPage("washington-dc", data, "2027-01-03");
+  assert.match(jan3, /≈ \$40<small>tickets for 4/);
+  assert.equal(priceIsFresh(o["bull-run"], "2027-01-03"), false);
+  for (const id of ["zoolights", "meadowlark"]) assert.equal(priceIsFresh(o[id], "2027-01-09"), false);
 });
 
 test("NYC: published prices, what's free, and passed sessions leave", () => {

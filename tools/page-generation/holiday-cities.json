@@ -4479,7 +4479,7 @@
           "cost_low": 40,
           "cost_high": 40,
           "cost_basis": "$10 each, ages 3 and up; 2 and under free",
-          "cost_read": "price checked Dec 3",
+          "cost_read": "price checked Dec 9",
           "kids": [
             "Animal lanterns across ocean, desert, grassland, rainforest and polar areas",
             "Winter maze, mini-train and carousel at extra cost",
@@ -4517,33 +4517,33 @@
               "url": "https://nationalzoo.si.edu/news/zoolights-returns-nov-20-smithsonians-national-zoo-and-conservation-biology-institute"
             }
           ],
-          "observed_on": "2026-11-04",
-          "price_observed_on": "2026-12-03",
-          "extra_observed_on": "2026-12-03"
+          "observed_on": "2026-12-09",
+          "price_observed_on": "2026-12-09",
+          "extra_observed_on": "2026-12-09"
         },
         {
           "id": "meadowlark",
           "name": "Winter Walk of Lights",
           "place": "Meadowlark Botanical Gardens, Vienna, VA",
-          "dates": "Nov 11, 2026 to Jan 3, 2027; from 5:30 p.m. to Dec 3, from 5 p.m. after; last entry 9:30 p.m.",
+          "dates": "Nov 11, 2026 to Jan 3, 2027; 5 to 10 p.m. from Dec 4; last entry 9:30 p.m.",
           "start_on": "2026-11-11",
           "end_on": "2027-01-03",
           "table_when": "Nov 11 to Jan 3",
           "cost_low": 76,
-          "cost_high": 92,
-          "cost_basis": "$19 each online to Dec 3 and Jan 1 to 3, $23 Dec 4 to 31; no child price shown",
-          "cost_read": "price checked Dec 3",
+          "cost_high": 96,
+          "cost_basis": "$19 to $24 each by date; no child price shown",
+          "cost_read": "price checked Dec 9",
           "kids": [
-            "Paved trail, half a mile to about 0.6 mile one-way by NOVA Parks' own pages, stroller and wheelchair accessible",
+            "Half-mile paved trail, stroller and wheelchair accessible",
             {
-              "text": "Kids Nights Dec 14 and Jan 2: one free child 2 to 12 per paying guest, so ≈ $38 for 4 ($46 on Dec 14). The page gives no year; read Dec 3",
-              "stale": "Kids Nights Dec 14 and Jan 2: one free child 2 to 12 per paying guest. The page gives no year; read Dec 3",
+              "text": "Kids Nights Dec 14 and Jan 2: one free child 2 to 12 per paying guest, so ≈ $38 for 4 on Jan 2 ($46 to $48 on Dec 14). The page gives no year",
+              "stale": "Kids Nights Dec 14 and Jan 2: one free child 2 to 12 per paying guest. The page gives no year",
               "until": "2027-01-02",
-              "observed_on": "2026-12-03"
+              "observed_on": "2026-12-09"
             },
-            "Hot drinks, pretzels and make-your-own s'mores for sale"
+            "Hot drinks and marshmallow roasting for s'mores"
           ],
-          "extra": "Tax and transaction fees; door price $24 when sold at the door.",
+          "extra": "Tax and transaction fees; $24 at the door Jan 1 to 3.",
           "extra_stale": "Tax and transaction fees.",
           "cost_note": "Dec 4 to 31 is online only, no door tickets.",
           "watch": "The page doesn't say if babies or toddlers need a ticket. This one is outside DC, so check how you'd get there. Tickets can't be refunded.",
@@ -4553,21 +4553,18 @@
               "url": "https://www.novaparks.com/events/winter-walk-of-lights/ticket-information"
             },
             {
-              "label": "NOVA Parks: Winter Walk of Lights (special nights, read Dec 3)",
+              "label": "NOVA Parks: event page",
+              "url": "https://www.novaparks.com/events/winter-walk-of-lights"
+            },
+            {
+              "label": "NOVA Parks: Winter Walk of Lights (special nights)",
               "url": "https://www.novaparks.com/facility/winter-walk-of-lights"
-            },
-            {
-              "label": "Rules and FAQs (read Nov 3)",
-              "url": "https://www.novaparks.com/events/winter-walk-of-lights/rules-faqs"
-            },
-            {
-              "label": "Promotions (read Nov 3)",
-              "url": "https://www.novaparks.com/events/winter-walk-of-lights/promotions"
             }
           ],
-          "observed_on": "2026-11-04",
-          "price_observed_on": "2026-12-03",
-          "extra_observed_on": "2026-12-03"
+          "observed_on": "2026-12-09",
+          "price_observed_on": "2026-12-09",
+          "extra_observed_on": "2026-12-09",
+          "cost_priced": "Two NOVA Parks pages differ for Dec 4 to 31: $23 each on the ticket page, $24 on the event page."
         },
         {
           "id": "enchant",
@@ -4634,23 +4631,23 @@
           "cost_low": 152,
           "cost_high": 152,
           "cost_basis": "$58 ages 12+, $36 ages 6 to 11, 5 and under free; your 4-year-old is free",
-          "cost_read": "price checked Dec 3",
+          "cost_read": "price checked Dec 10",
           "kids": [
             "Straw-bale kids' maze filled with Christmas lights",
-            "Aladdin the Camel and carols in the field",
-            "Fireworks over the Potomac"
+            "Aladdin the Camel (no rides) and carols in the field",
+            "Fireworks to close the evening"
           ],
           "extra": "Parking is free, first come. Mansion tour add-on $5; s'mores kit $16 for 4.",
           "extra_stale": "Parking is free, first come. Mansion tour and s'mores kits cost extra.",
           "cost_note": "Separate from daytime estate tickets: the estate closes between the two.",
-          "watch": "Read Dec 3: the page gives no stroller rule, and there are no seats on the east lawn for the fireworks, so bring a blanket or lawn chair. Fireworks are loud and late for small kids.",
+          "watch": "Read Dec 10: the page gives no stroller rule, and there are no seats on the east lawn for the fireworks, so bring a blanket or lawn chair. Fireworks are loud and late for small kids.",
           "sources": [
             {
               "label": "Mount Vernon event page",
               "url": "https://www.mountvernon.org/plan-your-visit/calendar/events/christmas-illuminations-at-mount-vernon"
             }
           ],
-          "observed_on": "2026-11-04",
+          "observed_on": "2026-12-10",
           "event_markup": {
             "locality": "Mount Vernon",
             "region": "VA",
@@ -4659,8 +4656,8 @@
               "url": "https://www.mountvernon.org/plan-your-visit/calendar/events/christmas-illuminations-at-mount-vernon"
             }
           },
-          "price_observed_on": "2026-12-03",
-          "extra_observed_on": "2026-12-03"
+          "price_observed_on": "2026-12-10",
+          "extra_observed_on": "2026-12-10"
         },
         {
           "id": "gaylord-ice",
