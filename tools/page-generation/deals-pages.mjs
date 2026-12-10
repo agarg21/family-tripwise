@@ -843,7 +843,7 @@ export const PASS_BRANDS = [
     compact: true,
     // Persona P2 (11-14): the parks compare over different windows, so each row names its pass price and window.
     row_detail: true,
-    lead: "Each park sells its own pass: New York's runs to January 2, 2028; California's and Florida's last 12 months. Here is when four passes beat day tickets for 2 adults and 2 kids.",
+    lead: "Each park sells its own pass: New York's runs to January 2, 2028; California's and Florida's last 12 months. When do passes beat day tickets for 2 adults and 2 kids?",
     // Built from each check's own pays_off_from or computed visit, so a re-price cannot leave the tip stale.
     visit_tip: (mine, today) => {
       const parks = mine.map((c) => ({ c, f: brandFigures(c, today) })).filter((x) => x.f?.k);
