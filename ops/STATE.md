@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-09 transactions=20
-run: {id: 2026-12-10T01:04Z, started_at: 2026-12-10T01:04Z}
-last_public_release: dfd1b084 12-10 00:5xZ: G13 rank 22 LV kids fact dates + glance (live)
+today: 2026-12-09 transactions=21
+run: none
+last_public_release: a8954eba 12-10 01:4xZ: G13 rank 23 NYC Christmas first screen concise (live)
 active: none
 
 ## Holds (what, unblock)
@@ -17,7 +17,7 @@ active: none
 - /this-week/: first run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: Six Flags GA P2s; LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 5 artifact processed 12-06 (7abd1e4c); next cron Sat Dec 12 (dispatch from Dec 13 17:31Z if missing).
-- G13 audit: Mondays `node tools/page-audit.mjs --write` (12-07 done), work the ranked list top-down (ranks 1-12 done 12-08; ranks 16-22 done 12-08..12-10 (SHAs, P3s: ops/runs/2026-12*.md); next rank 23 NYC Christmas (12-07 list); open re-reads from those runs: Coronado beach pages from Dec 16; SeaWorld SD special-offers from Dec 16; Springs Preserve tickets from Dec 16; Chicago CAF river cruise from Dec 21; NYC teens broadway.org/NYC Parks retry from Dec 15). Rank 4 P3s: July 23 "other sources" on Chicago kids (re-read Choose Chicago, CTA, Lakefront, fieldmuseum /visit, artic families, griffinmsi home, CAF cruise); cruise/beach items in December; starter Day 3 Shedd unpriced; glance "has family-of-4 estimates" (Shedd check live). Rhea picks (ops/seo-lead/picks-2026-12-07.md) rank right after G16: row 1 done 161323a5; row 2 done 610087e6; row 3 done d0964841; row 4 done 2b01cf57 (P2 disputed: ~46 pages lack a recent lift count, title promise; follow-up in G19). Row 3 P3s: pass guides could lead with a family-of-4 $; Beaches/Atlantis metas lost the company line; Six Flags "Listed until" wording. P3 (row 1): lone 5th card at 1280 on Chicago/NYC grids (auto-fit grid later); LV links could give drive time if the ski page records it.
+- G13 audit: Mondays `node tools/page-audit.mjs --write` (12-07 done), work the ranked list top-down (ranks 1-12 done 12-08; ranks 16-22 done 12-08..12-10 (SHAs, P3s: ops/runs/2026-12*.md); rank 23 NYC Christmas done a8954eba (P3s ops/runs); next rank 24 NYC where-to-stay (12-07 list); open re-reads from those runs: Coronado beach pages from Dec 16; SeaWorld SD special-offers from Dec 16; Springs Preserve tickets from Dec 16; Chicago CAF river cruise from Dec 21; NYC teens broadway.org/NYC Parks retry from Dec 15). Rank 4 P3s: July 23 "other sources" on Chicago kids (re-read Choose Chicago, CTA, Lakefront, fieldmuseum /visit, artic families, griffinmsi home, CAF cruise); cruise/beach items in December; starter Day 3 Shedd unpriced; glance "has family-of-4 estimates" (Shedd check live). Rhea picks (ops/seo-lead/picks-2026-12-07.md) rank right after G16: row 1 done 161323a5; row 2 done 610087e6; row 3 done d0964841; row 4 done 2b01cf57 (P2 disputed: ~46 pages lack a recent lift count, title promise; follow-up in G19). Row 3 P3s: pass guides could lead with a family-of-4 $; Beaches/Atlantis metas lost the company line; Six Flags "Listed until" wording. P3 (row 1): lone 5th card at 1280 on Chicago/NYC grids (auto-fit grid later); LV links could give drive time if the ski page records it.
 - GSC: newest snapshot 12-08 (data to Dec 6); scoreboard refreshed 12-09. Pointer follows each new snapshot.
 
 ## Scoreboard (Mondays: newest ops/gsc-snapshots/*.md + live checks)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 52 in 12-08 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-10 01:04Z G13 rank 23 NYC Christmas (live a8954eba): glance cost note 39 -> 25 words (all exclusions kept), Lidl/Elf news lines ≤30 words; audit 88 -> 92 (5 "Not stated" fees/ages stay: checkout-only or Polar Express read Dec 6). Closed trend flag t-24a85c497b (e-bike safety story). Columbus Circle market: still no official 2026 page. Integrity PASS_WITH_P3, persona 4.0 (4/4/4 clarity), design 4.0. NEXT: trend flag t-e3a3d963ac (SD TSA shutdown story), then G13 rank 24.
 - 12-10 00:04Z G13 rank 22 LV with kids (live dfd1b084): DISCOVERY/Adventuredome/Pinball/Neon read Dec 9 (DISCOVERY closed Dec 24/25/Jan 1; Neon daytime 3-5 daily, June-Aug exclusion gone), High Roller FAQ Dec 8, Red Rock $20 (unobserved $2 fee dropped); MGM + Springs rows labelled Aug 3; new family-of-4 glance ($80/$20/≈$180+). Integrity PASS_WITH_P3, persona 3.92 (4/4/4 clarity), design 4.0. NEXT: trend flag t-24a85c497b, then G13 rank 23.
 - 12-09 23:04Z G13 rank 21 SD with teens (live 7b2b797a): header now prices Dec 4 (zoo Dec 7, SeaWorld Dec 9 live read, $59.99 Holiday Sale unchanged) + Cove/Mission Bay/zoo bus-tour facts Dec 8-9 (was July 20); Cove lifeguard/seal rule + 35-min included bus tour added; glance cost line ≤30 words. Integrity PASS_WITH_P3, persona 4.17 (5/4/4 clarity), design 4.0. NEXT: G13 rank 22 LV kids.
-- 12-09 22:04Z G16 trend flag (live c2b2244a): Orlando Renaissance Festival card + news line (official home/FAQ read Dec 9: weekends to Dec 20, 10-5:30, Southport Community Park; ≈$106 for 4 before fees; free parking). Closed KSAT Home Alone flag + 4 deal-watch flags (RC loyalty, Atlantis heading, Great Wolf 65+; no change). Integrity PASS_WITH_P3 (cycle 2), persona 4.0, design 4.0. NEXT: no pending flags; top open picks row / G13 rank 21 SD teens.
