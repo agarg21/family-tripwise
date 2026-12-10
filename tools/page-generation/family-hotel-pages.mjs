@@ -2048,8 +2048,8 @@ ${rooms ? `${unpriced.length || none.length ? `            <p class="q18-basis">
 const sanAntonioStayAreaGlance = (today = q18Today) => stayAreaGlance({ key: "san-antonio", hotels: sanAntonioFamilyHotels, city: sanAntonioCity, seenLong: sanAntonioSeenLong, areas: sanAntonioStayAreas, rooms: true }, today);
 const sanDiegoStayAreaGlance = (today = sanDiegoToday) => stayAreaGlance({ key: "san-diego", hotels: sanDiegoFamilyHotels, city: sanDiegoCity, seenLong: sanDiegoSeenLong, areas: sanDiegoStayAreas, rooms: true }, today);
 const newYorkCityStayAreaGlance = (today = nycToday) => stayAreaGlance({ key: "new-york-city", hotels: newYorkCityFamilyHotels, city: nycCity, seenLong: nycSeenLong, areas: newYorkCityStayAreas, rooms: true }, today);
-// Chicago: destination charges at Embassy Suites and Sable are in the record (chicagoExtras), so the lead line names them.
-const chicagoStayAreaGlance = (today = q18Today) => stayAreaGlance({ key: "chicago", hotels: chicagoFamilyHotels, city: chicagoCity, seenLong: chicagoSeenLong, areas: chicagoStayAreas, extraNote: "taxes, parking and some destination charges may be extra", rooms: true }, today);
+// Chicago: destination charges at Embassy Suites and Sable are in the record (chicagoExtras); the lead line says "fees" to stay ≤30 words (G13 12-10).
+const chicagoStayAreaGlance = (today = q18Today) => stayAreaGlance({ key: "chicago", hotels: chicagoFamilyHotels, city: chicagoCity, seenLong: chicagoSeenLong, areas: chicagoStayAreas, extraNote: "taxes, parking, fees may be extra", rooms: true }, today);
 const lasVegasStayAreaGlance = (today = q18Today) => stayAreaGlance({ key: "las-vegas", hotels: lasVegasFamilyHotels, city: lasVegasCity, seenLong: lasVegasSeenLong, areas: lasVegasStayAreas, extraNote: "taxes, resort fees and parking may be extra", rooms: true }, today);
 
 function sanAntonioFamilyHotelPage(today = q18Today) {
