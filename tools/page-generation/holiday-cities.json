@@ -4834,7 +4834,7 @@
       "seo_title": "NYC Christmas With Kids: Free & Paid Fun, Family of 4 Cost",
       "card": "holidays-new-york-city",
       "party": "2 adults + 2 kids, ages 3 to 11",
-      "answer_note": "estimate from published prices for the {n} priced outings; starting prices can rise. Radio City (no price found) and skate rentals aren't included; tax, fees or parking can add more.",
+      "answer_note": "estimate for the {n} priced outings; starting prices can rise. Excludes Radio City (unpriced), skate rental, tax, fees, parking.",
       "check_note": "The Rockefeller tree's Jan 9 end comes from a news report, labelled on that card. The train show price is the garden's general pass, not a show ticket. We found no organizer for Dyker Heights, so its dates and free entry come from local reports, labelled on that card.",
       "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card.",
       "things_href": "../things-to-do/new-york-city-with-kids.html",
@@ -4884,7 +4884,7 @@
         {
           "until": "2026-12-13",
           "name": "Lidl holiday market",
-          "text": "free entry at the Lidl store in Deer Park, Long Island, Sat-Sun Dec 12-13, noon-6 p.m.: Santa photos, kids' activities, $1 cocoa and waffles (Lidl, read Dec 9). Next: Livingston, NJ, Dec 19-20.",
+          "text": "free entry, Lidl in Deer Park, Long Island, Sat-Sun Dec 12-13, noon-6 p.m.: Santa photos, kids' activities, $1 cocoa and waffles (Lidl, read Dec 9). Then Livingston, NJ, Dec 19-20.",
           "href": "#lidl-holiday-markets-ny-nj"
         },
         {
@@ -4903,7 +4903,7 @@
         {
           "until": "2026-12-15",
           "name": "Elf Experience",
-          "text": "a 40-minute walk-through of Elf movie rooms (Candy Cane Forest, Santa's Workshop) at Rockefeller Center, daily 10 a.m.-10 p.m. to Jan 18. No ticket prices posted; under-3s free, no strollers inside (official site, Dec 7 copy).",
+          "text": "40-minute walk-through of Elf movie rooms at Rockefeller Center, daily 10 a.m.-10 p.m. to Jan 18. No prices posted; under-3s free, no strollers inside (official site, Dec 7 copy).",
           "href": "#elf-experience"
         },
         {
