@@ -6030,10 +6030,10 @@
         },
         {
           "id": "winter-lantern-festival",
-          "name": "Winter Lantern Festival",
+          "name": "Winter Lantern Festival, Staten Island",
           "place": "Snug Harbor Cultural Center, Staten Island (enter at Cottage Row and Chapel Road)",
-          "dates": "Thu, Nov 19, 2026 (6:30 to 10 p.m.) to Jan 10, 2027; Thursdays to Sundays, 5 to 10 p.m., last entry 9 p.m.",
-          "table_when": "Nov 19 to Jan 10, Thu to Sun",
+          "dates": "Arrive by 8:30 p.m., the festival's last entry (closes 9:30); Snug Harbor says 9 (closes 10). Thursdays to Sundays from 5 p.m. per the festival; Nov 19, 2026 to Jan 10, 2027 per Snug Harbor.",
+          "table_when": "Thu–Sun; Jan 10 end per Snug Harbor, unconfirmed",
           "start_on": "2026-11-19",
           "end_on": "2027-01-10",
           "free": false,
@@ -6049,8 +6049,8 @@
             "Food and drinks on sale on site; rain or shine, per Snug Harbor"
           ],
           "extra": "Travel and food; booking fees are not stated.",
-          "watch": "The festival page gives one starting price, not prices by age or night, so check the price for your date. Snug Harbor lists Nov 20 to Jan 10 hours without naming days; the festival site says Thursdays to Sundays.",
-          "observed_on": "2026-11-15",
+          "watch": "End date: the festival page gives none, and a Dec 10 Secret NYC story says Jan 3, so check before a January trip. One starting price only: check your date's price.",
+          "observed_on": "2026-12-10",
           "sources": [
             {
               "label": "Winter Lantern Festival: Staten Island",
@@ -6066,7 +6066,7 @@
           "id": "winter-lantern-festival-queens",
           "name": "Winter Lantern Festival, Queens",
           "place": "Queens County Farm Museum, 73-50 Little Neck Pkwy, Floral Park, Queens",
-          "dates": "From Thu, Nov 19, 2026; Thursdays to Sundays, 5 to 10 p.m., last entry 9 p.m. No end date posted.",
+          "dates": "From Thu, Nov 19, 2026; Thursdays to Sundays from 5 p.m., last entry 8:30 p.m. (closes 9:30) per the festival. No end date posted.",
           "table_when": "From Nov 19, Thu to Sun",
           "answer_when": "from Nov 19",
           "start_on": "2026-11-19",
@@ -6084,8 +6084,8 @@
             "Food on sale from local vendors; rain or shine, per the festival"
           ],
           "extra": "Food and travel; booking fees are not stated.",
-          "watch": "No end date or prices by age are posted, and no transit directions. Same festival as the Staten Island one, so pick the closer site.",
-          "observed_on": "2026-11-19",
+          "watch": "No end date or prices by age are posted; a Dec 10 Secret NYC story says until Jan 3, not confirmed by the festival. The farm still lists 5 to 10 p.m.; the festival's last entry is 8:30, so arrive by then. Same festival as Staten Island: pick the closer site.",
+          "observed_on": "2026-12-10",
           "sources": [
             {
               "label": "Winter Lantern Festival: Queens",
@@ -6093,7 +6093,7 @@
             },
             {
               "label": "Queens County Farm Museum: Illuminate the Farm",
-              "url": "https://www.queensfarm.org/event/illuminate-the-farm/"
+              "url": "https://www.queensfarm.org/event/illuminate-the-farm-18/"
             }
           ]
         },

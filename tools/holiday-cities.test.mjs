@@ -187,7 +187,7 @@ test("NYC: published prices, what's free, and passed sessions leave", () => {
   assert.equal(n["hp-forbidden-forest"].cost_low, Math.round(4 * 42.9));
   assert.equal(n["hp-forbidden-forest"].cost_high, Math.round(2 * 49.9 + 2 * 39.9));
   assert.match(holidayCityPage("new-york-city", data, "2027-01-03").match(/<article id="hp-forbidden-forest"[\s\S]*?<\/article>/)[0], /≈ \$172 to \$180/);
-  const stale = holidayCityPage("new-york-city", data, "2027-01-07").match(/<main[\s\S]*<\/main>/)[0]; // after the newest NYC price reads (Dec 7: Elf Experience coat check; Dec 4: Harry Potter forest, ends Jan 3; Dec 3: Met tree; Dec 1: AMNH tree; Nov 30: Lightscape, Bryant Park rink) go stale
+  const stale = holidayCityPage("new-york-city", data, "2027-01-10").match(/<main[\s\S]*<\/main>/)[0]; // after the newest NYC price reads (Dec 10: Winter Lantern Festival, both sites; Dec 7: Elf Experience coat check; Dec 4: Harry Potter forest, ends Jan 3; Dec 3: Met tree; Dec 1: AMNH tree; Nov 30: Lightscape, Bryant Park rink) go stale
   assert.doesNotMatch(stale, /\$\d/);
   assert.match(stale, /Free with your own skates/);
   assert.equal(openEvents(nyc, "2027-03-01").length, 0);
