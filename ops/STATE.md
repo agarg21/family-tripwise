@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-09 transactions=23
-run: {id: 2026-12-10T04:03:58Z, started_at: 2026-12-10T04:03:58Z}
-last_public_release: dc2fefaf 12-10 03:4xZ: G13 rank 25 LEGOLAND passes lede ≤30 words (live)
+today: 2026-12-09 transactions=24
+run: none
+last_public_release: 1c1150d1 12-10 04:4xZ: G16 trend SEA LIFE Orlando Animal Crossing tour on /this-week/ (live)
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 52 in 12-08 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-10 04:04Z G16 trend flag t-727a554e87 (live 1c1150d1): SEA LIFE Orlando Animal Crossing tour Jan 8-24, 2027, verified on the official event page (included with admission; listed from $29/adult, no child $); card on /this-week/, flag closed. Integrity PASS (cycle 2: P2 unobserved "online" basis fixed), persona 3.83 (4/4/4 clarity), design 4.14. Not fast-laned (normal flag, January). NEXT: G13 rank 26 family-itinerary/washington-dc.
 - 12-10 03:04Z G13 rank 25 LEGOLAND passes (live dc2fefaf): lede 33 -> 29 words (audit 96 -> 100). Pass-page re-read: FL + NY returned stale stored copies (FL 2025 sale, NY Oct 22), no price change (docs/research/legoland-passes-reread-2026-12-09.md). Integrity PASS_WITH_P3, persona 4.25 (4/5/4 clarity), design 4.0. New trend flag t-727a554e87 (SEA LIFE Orlando Animal Crossing tour, Jan 2027) pending. NEXT: that flag, then G13 rank 26.
 - 12-10 02:04Z G13 rank 24 NYC where-to-stay (live 7f30490d): intro + trust caveat cut to ≤30 words (Queens now 'a price check', not 'for value' per integrity P2); audit 85 -> ~93 (1 long para left: shared q18-basis line). Closed trend flag t-e3a3d963ac (TSA shutdown deadline Dec 11: national news, no event; no public change). Integrity PASS_WITH_P3, persona 4.08 (4/5/4 clarity), design 4.0. NEXT: G13 rank 25 LEGOLAND passes.
-- 12-10 01:04Z G13 rank 23 NYC Christmas (live a8954eba): glance cost note 39 -> 25 words (all exclusions kept), Lidl/Elf news lines ≤30 words; audit 88 -> 92 (5 "Not stated" fees/ages stay: checkout-only or Polar Express read Dec 6). Closed trend flag t-24a85c497b (e-bike safety story). Columbus Circle market: still no official 2026 page. Integrity PASS_WITH_P3, persona 4.0 (4/4/4 clarity), design 4.0. NEXT: trend flag t-e3a3d963ac (SD TSA shutdown story), then G13 rank 24.
