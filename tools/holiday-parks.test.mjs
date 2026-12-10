@@ -116,3 +116,18 @@ test("a stated sale end shows on the visible price line", () => {
   const card = holidayParksPage(data, "2026-11-30").match(/<article id="legoland-california"[\s\S]*?<\/article>/)[0];
   assert.match(card, /one day, sale price to Dec 6, estimate/);
 });
+
+test("an ended pass check links its brand's pass guide instead (G13 rank 36)", () => {
+  const data = holidayParksData();
+  const checks = [
+    { id: "busch-gardens-tampa-2027-fun-card", expires_on: "2026-12-06", category: "Theme park pass", operator: "Busch Gardens Tampa Bay" },
+    { id: "seaworld-orlando-2027-fun-card", expires_on: "2026-12-13", category: "Theme park pass", operator: "SeaWorld Orlando" }
+  ];
+  const section = holidayParksPage(data, "2026-12-10", checks).split('id="holiday-pass-title"')[1].split("</section>")[0];
+  assert.match(section, /href="\.\.\/deals\/busch-gardens-passes\.html">Busch Gardens passes for a family of 4</);
+  assert.match(section, /the last prices we saw for each park&#39;s pass, and when it beat day tickets/);
+  assert.doesNotMatch(section, /busch-gardens-tampa-2027-fun-card/);
+  const withOpen = holidayParksPage(data, "2026-12-10", [...checks, { id: "busch-gardens-williamsburg-2027-fun-card", expires_on: "2026-12-31", category: "Theme park pass", operator: "Busch Gardens Williamsburg" }]);
+  assert.match(withOpen, /what each park&#39;s pass costs, and when it beats day tickets/);
+  assert.match(section, /href="\.\.\/deals\/seaworld-orlando-2027-fun-card\.html">/);
+});

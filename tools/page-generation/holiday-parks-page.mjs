@@ -7,6 +7,7 @@ import { siteHeader, siteFooter } from "./site-chrome.mjs";
 import { easternDate } from "./sitemap.mjs";
 import { withLinkPreview } from "./link-previews.mjs";
 import { placeSitePageHero } from "./hero-photos.mjs";
+import { readDealChecks, isEnded, brandFor, brandPagePath } from "./deals-pages.mjs";
 
 export const holidayParksPath = "holidays/theme-park-christmas-events-with-kids.html";
 export const holidayParksUrl = `https://familytripwise.com/${holidayParksPath}`;
@@ -63,7 +64,7 @@ ${goodToKnow(p, today) ? `            <p><strong>Good to know:</strong> ${goodTo
           </article>`;
 }
 
-export function holidayParksPage(data = holidayParksData(), today = easternDate()) {
+export function holidayParksPage(data = holidayParksData(), today = easternDate(), checks = readDealChecks()) {
   const errors = validateHolidayParks(data, today);
   if (errors.length) throw new Error(`holiday-parks.json: ${errors.join("; ")}`);
   const parks = openParks(data, today);
@@ -86,7 +87,21 @@ export function holidayParksPage(data = holidayParksData(), today = easternDate(
     const names = ids.map(byId).filter(Boolean);
     return names.length ? `<li><strong>${e(label)}:</strong> ${names.map((p) => `<a href="#${e(p.id)}">${e(p.name)}</a>`).join(" or ")}. ${e(why)}</li>` : "";
   }).join("");
-  const passes = parks.filter((p) => p.pass_check).map((p) => `<li><a href="../deals/${e(p.pass_check)}.html">${e(p.name)} Fun Card check</a>: when a pass beats day tickets, and its blockout dates.</li>`).join("");
+  // G13 rank 36 (12-10): a pass check that has ended leaves the sitemap and says the offer ended, so the
+  // park links its brand's pass guide instead (always in the sitemap, park by park); one link per brand.
+  const passLinks = new Map();
+  for (const p of parks.filter((park) => park.pass_check)) {
+    const check = checks.find((c) => c.id === p.pass_check);
+    const brand = check && brandFor(check);
+    if (check && !isEnded(check, today)) passLinks.set(check.id, `<li><a href="../deals/${e(check.id)}.html">${e(p.name)} Fun Card check</a>: when a pass beats day tickets, and its blockout dates.</li>`);
+    else if (brand) {
+      // The guide shows current offers or, when none is open, the last prices seen: the label says which.
+      const open = checks.some((c) => brandFor(c) === brand && !isEnded(c, today));
+      const what = open ? "what each park's pass costs, and when it beats day tickets." : "the last prices we saw for each park's pass, and when it beat day tickets.";
+      passLinks.set(brand.slug, `<li><a href="../${e(brandPagePath(brand))}">${e(brand.name)} passes for a family of 4</a>: ${e(what)}</li>`);
+    }
+  }
+  const passes = [...passLinks.values()].join("");
   const h1 = priced.length ? `Christmas at ${parks.length} US Theme Parks: Ticket Costs for a Family of 4` : "Theme Park Christmas Events With Kids";
   const img = imageLock[HERO.slug];
   const body = `    <main id="main" class="holiday-page">
