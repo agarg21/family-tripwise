@@ -37,6 +37,39 @@
       ],
       "score": 9,
       "priority": "normal"
+    },
+    {
+      "id": "t-e3a3d963ac",
+      "city": "San Diego",
+      "title": "Government shutdown looms as TSA agents face third unpaid stretch in 13 months at San Diego airport",
+      "links": [
+        {
+          "outlet": "10News San Diego (local news)",
+          "url": "https://www.10news.com/news/local-news/government-shutdown-looms-as-tsa-agents-face-third-unpaid-stretch-in-13-months-at-san-diego-airport",
+          "published": "2026-12-10T00:07Z"
+        }
+      ],
+      "first_seen": "2026-12-10T01:04Z",
+      "signals": {
+        "fit": [
+          "city:San Diego",
+          "topic:holidays"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:friday"
+        ]
+      },
+      "matched_terms": [
+        "holidays",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [

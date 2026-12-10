@@ -41,18 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "leba799f2e599": "2026-12-10T01:00Z",
-    "t58ee88dc1c28": "2026-12-10T01:00Z",
-    "l465ffcbc6850": "2026-12-10T01:00Z",
-    "tf1cb95b6ab5b": "2026-12-10T01:00Z",
-    "lc09e6dbf3452": "2026-12-10T01:00Z",
-    "tcfab898d6e3e": "2026-12-10T01:00Z",
-    "l6e96d77fa50e": "2026-12-10T01:00Z",
-    "t6c1f067d6ac2": "2026-12-10T01:00Z",
-    "l3723ca01647e": "2026-12-10T01:00Z",
-    "t6095f8b11f26": "2026-12-10T01:00Z",
-    "lc3ce9635e73b": "2026-12-10T01:00Z",
-    "tb99c3a679dcc": "2026-12-10T01:00Z",
     "l7b1795e850bf": "2026-12-10T03:00Z",
     "t2d5772c6ba4e": "2026-12-10T03:00Z",
     "l29095b13395b": "2026-12-10T03:00Z",
@@ -422,9 +410,24 @@
     "l178df8b6826b": "2026-12-15T00:00Z",
     "t5cdaa2bab2e4": "2026-12-15T00:00Z",
     "l1aa2f774cd95": "2026-12-15T00:00Z",
-    "t1205880724c0": "2026-12-15T00:00Z"
+    "t1205880724c0": "2026-12-15T00:00Z",
+    "l7cff12bd2ddd": "2026-12-15T01:00Z",
+    "tc36ff24d3408": "2026-12-15T01:00Z",
+    "lef11e9bac0c5": "2026-12-15T01:00Z",
+    "tbbd4a9cbeb02": "2026-12-15T01:00Z",
+    "l011f18e44488": "2026-12-15T01:00Z",
+    "t75cfcbb2f63e": "2026-12-15T01:00Z",
+    "ledf74205fa4d": "2026-12-15T01:00Z",
+    "tc11a67c8ee47": "2026-12-15T01:00Z",
+    "l69c3574ce3da": "2026-12-15T01:00Z",
+    "t0f13a6b84801": "2026-12-15T01:00Z"
   },
   "recent": [
+    {"k":"69c3574ce3da","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/wesh-2s-share-your-christmas-how-to-help/74657637","h":"WESH 2's Share Your Christmas food drive | How to help:","p":"2026-12-10T00:45Z","fs":"2026-12-10T01:04Z","t":"2026-12-10T00:45Z","s":4,"g":{"fit":["city:Orlando (local outlet)","topic:christmas,holiday"],"novelty":["published<24h"],"actionable":["date:friday"]}},
+    {"k":"7cff12bd2ddd","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/politics-3/political-views-are-shaping-who-chicago-singles-date/","h":"Red or blue? Political views are shaping who Chicago singles date","p":"2026-12-10T00:42Z","fs":"2026-12-10T01:04Z","t":"2026-12-10T00:42Z","s":6,"g":{"fit":["city:Chicago","topic:holidays"],"novelty":["first","published<24h"],"actionable":[]}},
+    {"k":"edf74205fa4d","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/10/resign-or-die-melbourne-mayor-calls-on-fbi-over-feud-with-family-and-content-creator/","h":"'Resign or Die:' Melbourne mayor calls on FBI over feud with family and content creator","p":"2026-12-10T00:33Z","fs":"2026-12-10T01:04Z","t":"2026-12-10T00:33Z","s":3,"g":{"fit":["city:Orlando (local outlet)","family:family"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"ef11e9bac0c5","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/sports/the-onion-holiday-bowl-promises-a-one-of-a-kind-twist-on-college-football-when-duke-meets-arizona","h":"The Onion Holiday Bowl promises a one-of-a-kind twist on college football when Duke meets Arizona","p":"2026-12-10T00:14Z","fs":"2026-12-10T01:04Z","t":"2026-12-10T00:14Z","s":4,"g":{"fit":["city:San Diego (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":["place:snapdragon stadium"]},"e":["snapdragon stadium"]},
+    {"k":"011f18e44488","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/government-shutdown-looms-as-tsa-agents-face-third-unpaid-stretch-in-13-months-at-san-diego-airport","h":"Government shutdown looms as TSA agents face third unpaid stretch in 13 months at San Diego airport","p":"2026-12-10T00:07Z","fs":"2026-12-10T01:04Z","t":"2026-12-10T00:07Z","s":7,"g":{"fit":["city:San Diego","topic:holidays"],"novelty":["new","published<24h"],"actionable":["date:friday"]},"f":"t-e3a3d963ac","pr":"normal"},
     {"k":"a430bb2da50f","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/l-i-family-joins-officials-in-warning-against-e-bikes-after-sons-near-fatal-accident/","h":"L.I. family joins officials in warning against e-bikes after son's near fatal accident","p":"2026-12-09T23:29Z","fs":"2026-12-10T00:04Z","t":"2026-12-09T23:29Z","s":9,"g":{"fit":["city:New York City","family:family","topic:holidays"],"novelty":["new","published<24h"],"actionable":["place:long island"]},"e":["long island"],"f":"t-24a85c497b","pr":"normal"},
     {"k":"178df8b6826b","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/osceola-county-sheriff-warns-mobile-thc-dispensaries/74656798","h":"Florida sheriff says 'cannibus' mobile dispensaries put children at risk","p":"2026-12-09T22:43Z","fs":"2026-12-10T00:04Z","t":"2026-12-09T22:43Z","s":4,"g":{"fit":["city:Orlando","family:children"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"b0fb16d6bd33","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/2026/12/09/chicago-daily-news-100-years-ago-holiday-provisions-in-chicago","h":"Chicago Daily News 100 years ago: Holiday provisions in Chicago","p":"2026-12-09T22:26Z","fs":"2026-12-10T00:04Z","t":"2026-12-09T22:26Z","s":4,"g":{"fit":["city:Chicago","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
@@ -451,10 +454,6 @@
     {"k":"56b0d6ecc32d","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/florida-ranks-second-least-festive-2026-holiday-study/UKDYEGUM3NAY5JIS7WHCP3GH2E/","h":"Florida ranks second least festive in 2026 holiday study","p":"2026-12-09T15:24Z","fs":"2026-12-09T17:04Z","t":"2026-12-09T15:24Z","s":5,"g":{"fit":["city:Orlando (local outlet)","topic:holiday"],"novelty":["new","2026","published<24h"],"actionable":[]}},
     {"k":"e5b83b28eff4","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/amc-theatres-movie-deals-nyc/","h":"AMC Theatres® is bringing beloved holiday classics like 'Elf,' 'Love Actually,' and 'The Polar Express' back to the big…","p":"2026-12-09T14:57Z","fs":"2026-12-09T15:04Z","t":"2026-12-09T14:57Z","s":6,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["first","published<24h"],"actionable":[]}},
     {"k":"78a01cdb2fd8","c":"Washington DC","o":"secretdc.com","n":"Secret DC","u":"https://secretdc.com/howard-theater-history-candlelight-christmas-concert/","h":"In 1910, long before the Apollo existed, DC's own Howard Theatre opened its doors to Black audiences—116 years later, i…","p":"2026-12-09T14:51Z","fs":"2026-12-09T15:04Z","t":"2026-12-09T14:51Z","s":4,"g":{"fit":["city:Washington DC (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["place:howard theatre"]},"e":["howard theatre","dc the howard theatre"]},
-    {"k":"87b4eef6a98a","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/amc-theatres-movie-deals-chicago/","h":"From 'Bad Santa' to 'Love Actually,' AMC Theatres® is bringing 6 beloved seasonal favorites to the big screen at reduce…","p":"2026-12-09T14:49Z","fs":"2026-12-09T15:04Z","t":"2026-12-09T14:49Z","s":6,"g":{"fit":["city:Chicago","topic:santa"],"novelty":["first","published<24h"],"actionable":[]}},
-    {"k":"237d0442cb39","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/orlando-science-center-hosts-fossil-fest-with-dinosaurs-lights-dec-12-13/E2FEWWWYAZF35BWQ6TWAUYZHNU/","h":"Orlando Science Center hosts Fossil Fest with dinosaurs and lights Dec. 12-13","p":"2026-12-09T14:45Z","fs":"2026-12-09T15:04Z","t":"2026-12-09T14:45Z","s":6,"g":{"fit":["city:Orlando","topic:lights"],"novelty":["published<24h"],"actionable":["date:dec. 12","place:orlando science center"]},"e":["orlando science center"]},
-    {"k":"9ce1b71f6cd9","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/09/undercover-books-closed-for-now-after-car-smashes-into-washington-heights-storefront/","h":"Undercover Books Closed For Now After Car Smashes Into Washington Heights Storefront","p":"2026-12-09T14:00Z","fs":"2026-12-09T15:04Z","t":"2026-12-09T14:00Z","s":4,"g":{"fit":["city:Chicago (local outlet)","topic:pop up"],"novelty":["published<24h"],"actionable":["date:saturday"]}},
-    {"k":"61b262e63f65","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/09/rashid-johnson-comes-home-with-new-mca-show-25-years-after-his-1st-exhibit-there/","h":"Rashid Johnson Comes Home With New MCA Show, 25 Years After His 1st Exhibit There","p":"2026-12-09T13:44Z","fs":"2026-12-09T14:04Z","t":"2026-12-09T13:44Z","s":6,"g":{"fit":["city:Chicago","topic:museum"],"novelty":["new","returns","published<24h"],"actionable":[]}},
-    {"k":"a8adc37700b0","c":"Washington DC","o":"secretdc.com","n":"Secret DC","u":"https://secretdc.com/bright-nights-at-cameron-run-regional-park-alexandria-2026/","h":"Lighted mini golf, a giant maze and a scavenger hunt join Alexandria's Bright Nights at Cameron Run this season — Light…","p":"2026-12-09T13:44Z","fs":"2026-12-09T14:04Z","t":"2026-12-09T13:44Z","s":6,"g":{"fit":["city:Washington DC (local outlet)","topic:santa"],"novelty":["this season","new","first","published<24h"],"actionable":["price:tickets"]}}
+    {"k":"87b4eef6a98a","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/amc-theatres-movie-deals-chicago/","h":"From 'Bad Santa' to 'Love Actually,' AMC Theatres® is bringing 6 beloved seasonal favorites to the big screen at reduce…","p":"2026-12-09T14:49Z","fs":"2026-12-09T15:04Z","t":"2026-12-09T14:49Z","s":6,"g":{"fit":["city:Chicago","topic:santa"],"novelty":["first","published<24h"],"actionable":[]}}
   ]
 }
