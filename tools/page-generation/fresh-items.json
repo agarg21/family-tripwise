@@ -1712,6 +1712,39 @@
           }
         }
       ]
+    },
+    {
+      "id": "orlando-sea-life-animal-crossing-2027",
+      "type": "event",
+      "city": "Orlando",
+      "title": "Animal Crossing aquarium tour at SEA LIFE Orlando",
+      "when": "January 8 to 24, 2027, during aquarium hours, at SEA LIFE Orlando in ICON Park. Character meet-and-greets (Fri-Sun) 11 a.m. to 2:30 p.m. and 3:30 to 6 p.m.: K.K. Slider Jan 8-10, Tom Nook Jan 15-17, Isabelle Jan 22-24.",
+      "cost": "Included with SEA LIFE admission, says the event page. Admission is listed from $29 per adult (walk-up from $41); no child price, tax or fees shown.",
+      "booking": "No separate ticket. Meet-and-greets are subject to availability and capacity may be limited, says SEA LIFE.",
+      "family": "Game-themed stamp rally, a photo backdrop and critter panels. Under 2 free; children 2-12 need a child ticket (SEA LIFE FAQ, read Dec 4).",
+      "official_url": "https://www.visitsealife.com/orlando/whats-inside/events-experiences/animal-crossing/",
+      "source_label": "SEA LIFE Orlando event page",
+      "observed_on": "2026-12-09",
+      "starts_on": "2027-01-08",
+      "sort_on": "2027-01-08",
+      "expires_on": "2027-01-24",
+      "third_party": false,
+      "post": {
+        "when": "Jan 8-24, 2027, SEA LIFE Orlando at ICON Park.",
+        "cost": "Included with admission; listed from $29 per adult, child price not shown.",
+        "catch": "Characters Fri-Sun: K.K. Slider Jan 8-10, Tom Nook Jan 15-17, Isabelle Jan 22-24, if space allows."
+      },
+      "credit": {
+        "label": "WFTV 9 (Dec 9)",
+        "url": "https://www.wftv.com/news/local/animal-crossing-aquarium-tour-returns-sea-life-orlando-january-2027/RWUMIU3VLBFMRIMYUNK6SWFZJU/"
+      },
+      "more_sources": [
+        {
+          "label": "SEA LIFE Orlando FAQ",
+          "url": "https://www.visitsealife.com/orlando/plan-your-day/information/faqs/",
+          "checked_on": "2026-12-04"
+        }
+      ]
     }
   ]
 }
