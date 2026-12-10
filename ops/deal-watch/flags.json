@@ -1,4 +1,59 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": []
+  "flags": [
+    {
+      "source_id": "royal-caribbean-promotion-terms",
+      "operator": "Royal Caribbean",
+      "url": "https://www.royalcaribbean.com/terms-and-conditions/promotions?country=USA",
+      "check_id": "royal-caribbean-kids-sail-free",
+      "kind": "changed",
+      "detected_at": "2026-12-10T09:47:35.184Z",
+      "previous_headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
+      "headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
+      "added": [],
+      "removed": [],
+      "added_count": 0,
+      "removed_count": 1
+    },
+    {
+      "source_id": "club-med-deals",
+      "operator": "Club Med",
+      "url": "https://www.clubmed.us/o/best-all-inclusive-vacation-deals",
+      "check_id": "club-med-all-inclusive-kids-under-4",
+      "kind": "changed",
+      "detected_at": "2026-12-10T09:47:38.257Z",
+      "previous_headline": "Choose Your Kind of Free Time",
+      "headline": "Choose Your Kind of Free Time",
+      "added": [
+        "Choose Your Kind of Free Time",
+        "*Up to 40% off",
+        "40% discount applies to the standard rate based on double occupancy and available on select dates at the following resorts: Club Med Miches Playa Esmeralda, Do…",
+        "20% discount applies to the standard rate based on double occupancy and available on select dates at Club Med Quebec Charlevoix, Canada.",
+        "**Up to $300 Instant Savings pp/week : Get additional instant savings of up to $300 for specific dates with a check-in from November 21, 2026 and with a check-…"
+      ],
+      "removed": [],
+      "added_count": 5,
+      "removed_count": 0
+    },
+    {
+      "source_id": "ncl-promotion-terms",
+      "operator": "Norwegian Cruise Line",
+      "url": "https://www.ncl.com/cruise-deals/promotion-terms",
+      "check_id": "norwegian-free-2nd-guest-3rd-4th-free",
+      "kind": "changed",
+      "detected_at": "2026-12-10T09:47:42.324Z",
+      "previous_headline": "Terms & Conditions",
+      "headline": "Terms & Conditions",
+      "added": [
+        "The first guest may apply the $50 credit per port to one or multiple eligible excursions within the same port.",
+        "If the cost of an eligible excursion is less than $50, the unused value is forfeited. No cash value or substitute"
+      ],
+      "removed": [
+        "Up to $750 USD Onboard Credit Per Stateroom",
+        "50% off Deposits"
+      ],
+      "added_count": 2,
+      "removed_count": 2
+    }
+  ]
 }

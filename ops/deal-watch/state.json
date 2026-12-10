@@ -6,8 +6,8 @@
       "source_sig": "d3df1a793506eadd",
       "status": "ok",
       "headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
-      "signal_hash": "0d8ce47a6b4ba8b6b95f31b83adf22d8",
-      "set_hash": "3bcdf9b818b036cf76228a2cf2d5c8bb",
+      "signal_hash": "28747a7bbdbcc3dc93ebd12d0b3e0377",
+      "set_hash": "f4a7a2c5f9e71ef2dcfbf42634e9e064",
       "signal": [
         "Enjoy special perks and savings made just for Crown & Anchor Society members. Offers ends Jan 4, 2027.",
         "Redeem cruise credit",
@@ -23,9 +23,9 @@
         "BOGO60, and Free 3rd & 4th,",
         "BOGO60, Free 3rd & 4th, and"
       ],
-      "line_hashes": "3e6590f8 93cf0bbb 2c8978ef 1a4e31ee 80488761 b8e6d519 3ca2678a 13b0391a 831c72e8 ac6086ef d8da8387 4d357ce6 fcbc4b40 53261a84 3232e6c7 3394a2d9 74ac894b 9fb3fdf5 50018a15 a29697e4 d9833c08 bd6f2774 c258f2e8 1a30c8f7 88c1465e b3216e06 c8acd7ce e5aa3f9a 07674471 e184415f 66eba39e ad03c09d 945902bc b558db64 29fc4b43 88a7ee38 5a5c4160 20111022 812f0bd2 d5b151d1",
+      "line_hashes": "3e6590f8 93cf0bbb 2c8978ef 1a4e31ee 80488761 b8e6d519 3ca2678a 13b0391a 831c72e8 ac6086ef d8da8387 4d357ce6 fcbc4b40 53261a84 3232e6c7 3394a2d9 74ac894b 9fb3fdf5 50018a15 a29697e4 d9833c08 bd6f2774 c258f2e8 1a30c8f7 88c1465e b3216e06 c8acd7ce e5aa3f9a 07674471 e184415f 66eba39e ad03c09d b558db64 29fc4b43 88a7ee38 5a5c4160 20111022 812f0bd2 d5b151d1",
       "first_seen_at": "2026-10-29T18:59:45.734Z",
-      "changed_at": "2026-12-09T21:20:41.220Z"
+      "changed_at": "2026-12-10T09:47:35.184Z"
     },
     "great-wolf-deals": {
       "url": "https://www.greatwolf.com/deals",
@@ -93,8 +93,8 @@
       "source_sig": "8f5f02519786d221",
       "status": "ok",
       "headline": "Choose Your Kind of Free Time",
-      "signal_hash": "1be94de5f68550facf7f356050a4b811",
-      "set_hash": "327f520e6f29e923b6cdb1d6b4d5af88",
+      "signal_hash": "aec43a94a7836bac139aabf79c203272",
+      "set_hash": "69e1612ba3b27276a5afc336347abdbb",
       "signal": [
         "The Art of Free Time",
         "Toll Free Number",
@@ -102,20 +102,20 @@
         "Up to $300 Instant Savings pp/week** | Kids under 4 stay FREE** | No Single Supplement**",
         "Up to $300 Instant Air Credit when booking flight with us**",
         "Book by January 5 , 2027 | Travel by July 2, 2027.",
+        "Choose Your Kind of Free Time",
+        "*Up to 40% off",
+        "40% discount applies to the standard rate based on double occupancy and available on select dates at the following resorts: Club Med Miches Playa Esmeralda, Do…",
+        "20% discount applies to the standard rate based on double occupancy and available on select dates at Club Med Quebec Charlevoix, Canada.",
+        "**Up to $300 Instant Savings pp/week : Get additional instant savings of up to $300 for specific dates with a check-in from November 21, 2026 and with a check-…",
         "Up to 40% OFF*",
         "Up to $810 Savings",
         "Up to 50% OFF*",
         "Book Summer 2027 and save more",
-        "Cancel/modify free 61+ days prior",
-        "Experience Luxury the Club Med way when booking our exclusive collection where you have all the resort activities within easy reach, plus a space that is exclu…",
-        "Some resorts offer skiing, trapeze lessons, or scuba diving (additional cost).",
-        "Kids’ Clubs: Supervised activities for ages 4 months to 17 years.",
-        "A Credit Card (VISA, MasterCard, American Express and Discover card)",
-        "You may cancel your booking free of charge within a specified grace period after reservation. This ensures you have the flexibility to adjust your plans shortl…"
+        "Cancel/modify free 61+ days prior"
       ],
-      "line_hashes": "ec53ad30 00c8d063 40ab5747 3fc99a7f ba3a339b 456e8de2 2f4979b0 ba18b224 cd5cf8fe 662f52a1 a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
+      "line_hashes": "ec53ad30 00c8d063 40ab5747 3fc99a7f ba3a339b 456e8de2 f996e2c5 9e3014ad e6bc7e0b 0e035fd0 7f3651ff 2f4979b0 ba18b224 cd5cf8fe 662f52a1 a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
       "first_seen_at": "2026-10-29T18:59:50.517Z",
-      "changed_at": "2026-12-04T19:14:17.532Z"
+      "changed_at": "2026-12-10T09:47:38.257Z"
     },
     "seaworld-orlando-tickets": {
       "url": "https://seaworld.com/orlando/tickets/",
@@ -242,17 +242,15 @@
       "source_sig": "77e2e1036f4cfd00",
       "status": "ok",
       "headline": "Terms & Conditions",
-      "signal_hash": "d7a683cc3c90a36db084c294ce3690c7",
-      "set_hash": "826131d9d2ac181fb12dc6ff138eb775",
+      "signal_hash": "465df8556837df3ea53e3b76125ce6fb",
+      "set_hash": "578f2d0a0f45f65804a47b2a0cb5f15a",
       "signal": [
         "Free at Sea",
         "Free at Sea Plus",
         "50% Off All Cruises",
-        "Up to $750 USD Onboard Credit Per Stateroom",
         "Buy Airfare for First Guest, Second Guest Flies Free",
-        "50% off Deposits",
-        "CruiseNext Credit",
         "One Extra Latitudes Point Per Night",
+        "CruiseNext Credit",
         "Norwegian’s Free at Sea™ - Get Up To 5 Offers",
         "Unlimited Open Bar Package • Specialty Dining • Free Shore Excursions • Free Wi-Fi • Free 3rd & 4th Guest (select sailings)",
         "Package value amount varies per sailing. The $2,000 value is based on a 7-Day cruise.",
@@ -263,9 +261,9 @@
         "Guest cannot substitute or customize this offer. All guests in stateroom must choose same offer.",
         "Offer is for new individual FIT reservations."
       ],
-      "line_hashes": "120ff0bc ea73afdb 09dffffc f0d22f7b 669dea5a 812b1617 8d2cb7bf 5b2c065a b5a7a9d3 eff116c5 33b287db c84575a1 097552fe 2798c09e 75d7dd8f bd883fa2 9975f25b 1ac5b16d cf68b688 243033e8 d8112d11 5cc43fbf d7d0d258 5016e184 42544891 2595715f bd289221 b4f9b9ff 6c35acff 6a82aba4 9f83859d 760fb21b 332ed0d2 855aa89c 5aee165d d8c97310 a4f43618 384c758a 75cf5582 7d5f875d 0e99f873 0f6b1e56 8d16b67a fc230b58 93cd9605 540e0a79 86cbd52b c6814d66 84dd7816 5d41270c 2276d9cc 9fc46036 cf3dc06f db67d718 03f909d2 b84273d9 3dd0b88b 7fad488d 59f787f6 e07542ce",
+      "line_hashes": "120ff0bc ea73afdb 09dffffc 669dea5a 5b2c065a 8d2cb7bf b5a7a9d3 eff116c5 33b287db c84575a1 097552fe 2798c09e 75d7dd8f bd883fa2 9975f25b 1ac5b16d cf68b688 243033e8 d8112d11 5cc43fbf d7d0d258 5016e184 42544891 2595715f bd289221 b4f9b9ff 6c35acff 6a82aba4 9f83859d 760fb21b 332ed0d2 855aa89c 5aee165d d8c97310 a4f43618 384c758a 75cf5582 7d5f875d 0e99f873 0f6b1e56 8d16b67a fc230b58 93cd9605 540e0a79 86cbd52b c6814d66 84dd7816 5d41270c 2276d9cc 9fc46036 cf3dc06f db67d718 03f909d2 b84273d9 3dd0b88b 7fad488d 59f787f6 e07542ce 6f908a39 df1e016a",
       "first_seen_at": "2026-10-29T18:59:56.060Z",
-      "changed_at": "2026-12-02T17:34:07.829Z"
+      "changed_at": "2026-12-10T09:47:42.324Z"
     },
     "msc-deals": {
       "url": "https://www.msccruisesusa.com/deals",
