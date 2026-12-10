@@ -48,9 +48,9 @@ test("table precedes six visible persona defaults and independent review signals
   const m=orlandoActivityMaintenance('2026-11-09');assert.deepEqual(m.reviews,[]);assert.equal(m.retired_reviews.retired_on,'2026-11-09');assert.equal(m.retired_reviews.retrieved_on,'2026-10-13');
 });
 test("maintenance is dated and fails closed on missing calendar input",()=>{
-  const r=orlandoActivityMaintenance('2026-12-04');assert.equal(r.automatic_fact_renewal,false);assert.equal(r.official.length,14);assert.equal(r.unknowns.length,2);
+  const r=orlandoActivityMaintenance('2026-12-04');assert.equal(r.automatic_fact_renewal,false);assert.equal(r.official.length,15);assert.equal(r.unknowns.length,2);
   const rateIds=['oscRates','crayola','mennello','leu','gator'],general=r.official.filter(s=>!rateIds.includes(s.id));
-  assert.equal(general.length,9);assert.ok(general.filter(s=>s.id!=='springs').every(s=>s.checked_on===checkedOn&&s.freshness.state==='within-review-interval'));
+  assert.equal(general.length,10);assert.ok(general.filter(s=>s.id!=='springs').every(s=>s.checked_on===checkedOn&&s.freshness.state==='within-review-interval'));
   assert.equal(checkedOn,'2026-12-04');assert.deepEqual(sourceCheckedOn,{springs:'2026-11-06'});
   const springs=r.official.find(s=>s.id==='springs');assert.equal(springs.checked_on,'2026-11-06');assert.equal(orlandoActivityMaintenance('2026-11-21').official.find(s=>s.id==='springs').freshness.state,'review-due');
   assert.ok(r.official.filter(s=>rateIds.includes(s.id)).every(s=>s.checked_on==='2026-12-04'));
@@ -77,7 +77,7 @@ test("Eye notices retain named product conflict and separate promotion freshness
   assert.match(html,/separate Ultimate Florida Ticket/);assert.match(html,/maintenance notice/);assert.doesNotMatch(html,/October 12\/13/);
   assert.match(html,/inspected on October 13, 2026/);assert.match(html,/does not confirm operation on your chosen date/);assert.match(html,/not a selected-date quote/);
   assert.equal(r.ticket_promotion.freshness.state,'review-due');
-  assert.equal(r.official.length,14);assert.ok(r.official.filter(s=>s.checked_on==='2026-12-04').every(s=>s.freshness.state==='within-review-interval'));
+  assert.equal(r.official.length,15);assert.ok(r.official.filter(s=>s.checked_on==='2026-12-04').every(s=>s.freshness.state==='within-review-interval'));
   assert.equal(r.unknowns.find(a=>a.id==='sea-life').exact_family_cost,null);
 });
 

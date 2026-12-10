@@ -36,7 +36,7 @@ const row = {
 const byCost = [...activities].sort((a,b)=>(a.budget??Infinity)-(b.budget??Infinity));
 const otherFactsOn = r => { const ids = r.sourceIds.filter(id => !rateSourceIds.has(id)); return ids.length ? ids.map(id => sourceCheckedOn[id] ?? checkedOn).sort()[0] : ratesCheckedOn; };
 const md = d => new Date(d+"T12:00:00Z").toLocaleDateString("en-US",{month:"long",day:"numeric",timeZone:"UTC"});
-const labels = {oscRates:"Science Center admission rates (official Spanish-language visit page)",osc:"Science Center visit information",kids:"KidsTown age guidance",crayola:"Crayola visit FAQ",crayolaHours:"Crayola hours",sea:"SEA LIFE visit planning",seaFaq:"SEA LIFE FAQ",seaHours:"SEA LIFE dated hours",mennello:"Mennello visitor information",leu:"Leu admission / hours",gator:"Gatorland hours / prices",gatorRules:"Gatorland visit rules",lake:"City park information"};
+const labels = {oscRates:"Science Center admission rates (official Spanish-language visit page)",osc:"Science Center visit information",kids:"KidsTown age guidance",crayola:"Crayola visit FAQ",crayolaHours:"Crayola hours",sea:"SEA LIFE visit planning",seaFaq:"SEA LIFE FAQ",seaHours:"SEA LIFE dated hours",mennello:"Mennello visitor information",leu:"Leu admission / hours",gatorTickets:"Gatorland tickets (plus-tax note)",gator:"Gatorland hours / prices",gatorRules:"Gatorland visit rules",lake:"City park information"};
 const sourceLinks = record => record.sourceIds.map(id=>`<a href="${sources[id]}">${labels[id]}</a>`).join("; ");
 export function orlandoAdmissionSection() {
   const basis=JSON.stringify(admissionTariffs).replaceAll("<","\\u003c");
