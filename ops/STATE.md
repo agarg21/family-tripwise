@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-10 transactions=12
-run: {id: 2026-12-10T17:04Z, started_at: 2026-12-10T17:04Z}
-last_public_release: 5415df76 12-10 16:3xZ: G13 rank 31 SD things-to-do hero line ≤30 words (live)
+today: 2026-12-10 transactions=13
+run: none
+last_public_release: ba135dac 12-10 17:4xZ: G16 trend SA Pullman Market Tamale Festival on /this-week/ (live)
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 in 12-10 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-10 17:04Z G16 trend t-ba56e5f57e: Pullman Market Tamale Festival (SA, Sat Dec 12 1-5 p.m., free; official page read Dec 10; year inferred from weekday, 2025 page said Dec 13) on /this-week/, live ba135dac. Integrity PASS_WITH_P3, persona 4.17 (clarity 5/4/4), design 4.14. Not queued for social. NEXT: 2 trend flags left (American Dream NJ, NYC Santa bus tour), NYC Parks wreaths + Club Med (from Dec 11), G13 rank 32.
 - 12-10 16:04Z G13 rank 31 SD things-to-do: hero cost line 35→29 words (dropped "Plan one big outing a day."; next h2 says it), live 5415df76. Integrity PASS, persona 4.0 guide (clarity 4/5/4), design 4.0. P3s: "$272-292" splits at hyphen at 1280; H1 "San / Diego" at 390; checked card ~35% of phone screen. 3 new trend flags landed (785b9f8d): next run. NEXT: trend flags, NYC Parks wreaths + Club Med (from Dec 11), G13 rank 32.
 - 12-10 15:04Z G13 rank 30 SD stay (+ Chicago, NYC, LV, SA: shared q18-basis line, D4 lodging readability batch): "Google does not show room size or how many rooms" -> "Room size and count not shown" (≤30 words), live 07c345ca. Integrity PASS_WITH_P3, persona 4.0 guide (clarity 4/4/4), design 4.0. P3s: "count" slightly ambiguous (no ≤30-word fix found); LV intro still 32 words. NEXT: NYC Parks wreaths + Club Med (from Dec 11), then G13 rank 31 SD things-to-do.
-- 12-10 14:04Z G13 rank 29 Chicago stay: glance intro 33→30 words ("taxes, parking, fees may be extra"), live 8580438f. Integrity PASS_WITH_P3, persona 3.92 guide (clarity 4/4/4), design 4.0. Shared q18-basis line still 33 words (5-city template; needs an owner batch ask). NEXT: NYC Parks wreaths + Club Med (from Dec 11), then G13 rank 30.
