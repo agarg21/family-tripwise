@@ -1,6 +1,116 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-cef59da927",
+      "city": "New York City",
+      "title": "30 minutes from NYC: The second-largest mall in the U.S. has transformed into a holiday wonderland with a 300-foot Ferris wheel, Grinch skates and a 'Sound of…",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/american-dream-mall-holiday-wonderland-christmas-2026/",
+          "published": "2026-12-10T15:38Z"
+        }
+      ],
+      "first_seen": "2026-12-10T16:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:holiday,christmas,water park"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:december 25",
+          "place:dreamworks water park"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "christmas",
+        "water park",
+        "theme park",
+        "new"
+      ],
+      "score": 8,
+      "priority": "normal"
+    },
+    {
+      "id": "t-a85c06c392",
+      "city": "New York City",
+      "title": "Santa, Holiday Lights, and Hot Chocolate on This Epic Double-Decker NYC Bus Tour",
+      "links": [
+        {
+          "outlet": "Mommy Poppins",
+          "url": "https://mommypoppins.com/new-york-city-kids/christmashanukkah/midtown-manhattan-holiday-lights-double-decker-bus-tour-santa-hot-chocolate",
+          "published": "2026-12-10T00:00Z"
+        }
+      ],
+      "first_seen": "2026-12-10T16:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:santa,holiday lights,christmas lights"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:tickets"
+        ]
+      },
+      "matched_terms": [
+        "santa",
+        "holiday lights",
+        "christmas lights",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-ba56e5f57e",
+      "city": "San Antonio",
+      "title": "Who makes the best tamales? Tamaleros to compete in annual festival at Pullman Market.",
+      "links": [
+        {
+          "outlet": "San Antonio Report",
+          "url": "https://sanantonioreport.org/tamaleros-pearl-tamale-festival-pullman-market-san-antonio/",
+          "published": "2026-12-10T16:00Z"
+        }
+      ],
+      "first_seen": "2026-12-10T16:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:festival"
+        ],
+        "novelty": [
+          "first",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:saturday",
+          "place:pullman market",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "festival",
+        "first",
+        "2026"
+      ],
+      "score": 9,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
