@@ -30,7 +30,7 @@ const row = {
   "sea-life":{price:"Check live",note:"Only a package price from $29 an adult is published",ages:"Under 2 free; child ticket 2-12",rain:"Yes, indoors",time:"2-3 hrs, per operator",check:"Use the dated hours calendar"},
   mennello:{price:fam("mennello"),note:`${sum("mennello")}; under 6 free; free museum lot`,ages:"Child 6-17, adult 18+",rain:"Mostly; garden is outdoors",time:"About 1 hr, our estimate",check:"Closed Mondays; confirm holidays"},
   leu:{price:fam("leu"),note:`${sum("leu")}; under 4 free`,ages:"Child 4-17, adult 18+",rain:"No, outdoors",time:"1-2 hrs, our estimate",check:"Closes 4 pm Nov 18-Jan 3; free day Dec 7"},
-  gatorland:{price:`${fam("gatorland")} day pass`,note:sum("gatorland"),ages:"Child 3-12, adult ticket 13+; under 3 free",rain:"No, mostly outdoors",time:"Half a day, our estimate",check:"Zipline and add-ons cost extra"},
+  gatorland:{price:`${fam("gatorland")} day pass plus tax`,note:sum("gatorland"),ages:"Child 3-12, adult ticket 13+; under 3 free",rain:"No, mostly outdoors",time:"Half a day, our estimate",check:"Zipline and add-ons cost extra"},
   "lake-eola":{price:"No entry price listed",note:"Check parking and boat rental",ages:"Playgrounds for 2-5 and 5-12",rain:"No, outdoors",time:"Under 1 hr, our estimate",check:"Swan boats closed Mondays"}
 };
 const byCost = [...activities].sort((a,b)=>(a.budget??Infinity)-(b.budget??Infinity));
@@ -133,7 +133,7 @@ ${contributorCredit()}<p class="ds-lead">Seven outings for a break from the them
 <p><strong>Our picks</strong> (tickets for 2 adults, kids 3 and 10, estimate; same with an older child 6 to 12):</p>
 <ul>
 <li><span class="og-fig"><strong>${fam("science-center")}</strong> online</span> <strong>Rainy day: Science Center</strong>. Indoors, with a KidsTown area for 7 and under. Closed most Wednesdays.</li>
-<li><span class="og-fig"><strong>${fam("gatorland")}</strong></span> <strong>Dry day: Gatorland</strong>. Animals and shows, mostly outdoors.</li>
+<li><span class="og-fig"><strong>${fam("gatorland")}</strong> plus tax</span> <strong>Dry day: Gatorland</strong>. Animals and shows, mostly outdoors.</li>
 <li><span class="og-fig"><strong>${fam("crayola")}</strong> plus tax</span> <strong>Midday break: Crayola</strong>. The only one we found publishing same-day return (hand stamp).</li>
 <li><span class="og-fig"><strong>${fam("mennello")}</strong></span> <strong>Lowest ticket price: Mennello Museum</strong>, a short art visit. Or <strong>Leu Gardens ${fam("leu")}</strong>, an outdoor garden visit.</li>
 </ul>
