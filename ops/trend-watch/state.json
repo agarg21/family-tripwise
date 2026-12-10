@@ -41,20 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "lf6c94a95977b": "2026-12-09T23:00Z",
-    "t0c575a86cc7b": "2026-12-09T23:00Z",
-    "l56c2bd6e3242": "2026-12-09T23:00Z",
-    "t09aba3df30c6": "2026-12-09T23:00Z",
-    "l025dc9b5fd17": "2026-12-09T23:00Z",
-    "t9383fb0296f3": "2026-12-09T23:00Z",
-    "l5277b799c6ee": "2026-12-09T23:00Z",
-    "tb289f3f47cdc": "2026-12-09T23:00Z",
-    "l8ac728d41a2d": "2026-12-09T23:00Z",
-    "tb18499990670": "2026-12-09T23:00Z",
-    "la880849c6bb5": "2026-12-09T23:00Z",
-    "t69fc91ce691c": "2026-12-09T23:00Z",
-    "lc623e3365092": "2026-12-10T00:00Z",
-    "t5c89af3ba790": "2026-12-10T00:00Z",
     "leba799f2e599": "2026-12-10T01:00Z",
     "t58ee88dc1c28": "2026-12-10T01:00Z",
     "l465ffcbc6850": "2026-12-10T01:00Z",
@@ -426,9 +412,24 @@
     "l07611ecb955c": "2026-12-14T21:00Z",
     "tdaf1b36208cd": "2026-12-14T21:00Z",
     "l00483dd177ad": "2026-12-14T21:00Z",
-    "t1403ab21d443": "2026-12-14T21:00Z"
+    "t1403ab21d443": "2026-12-14T21:00Z",
+    "la430bb2da50f": "2026-12-15T00:00Z",
+    "tb021ef53d51b": "2026-12-15T00:00Z",
+    "lb0fb16d6bd33": "2026-12-15T00:00Z",
+    "t2ea3e5056116": "2026-12-15T00:00Z",
+    "l7662cd1931ee": "2026-12-15T00:00Z",
+    "t817069097c8c": "2026-12-15T00:00Z",
+    "l178df8b6826b": "2026-12-15T00:00Z",
+    "t5cdaa2bab2e4": "2026-12-15T00:00Z",
+    "l1aa2f774cd95": "2026-12-15T00:00Z",
+    "t1205880724c0": "2026-12-15T00:00Z"
   },
   "recent": [
+    {"k":"a430bb2da50f","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/l-i-family-joins-officials-in-warning-against-e-bikes-after-sons-near-fatal-accident/","h":"L.I. family joins officials in warning against e-bikes after son's near fatal accident","p":"2026-12-09T23:29Z","fs":"2026-12-10T00:04Z","t":"2026-12-09T23:29Z","s":9,"g":{"fit":["city:New York City","family:family","topic:holidays"],"novelty":["new","published<24h"],"actionable":["place:long island"]},"e":["long island"],"f":"t-24a85c497b","pr":"normal"},
+    {"k":"178df8b6826b","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/osceola-county-sheriff-warns-mobile-thc-dispensaries/74656798","h":"Florida sheriff says 'cannibus' mobile dispensaries put children at risk","p":"2026-12-09T22:43Z","fs":"2026-12-10T00:04Z","t":"2026-12-09T22:43Z","s":4,"g":{"fit":["city:Orlando","family:children"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"b0fb16d6bd33","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/2026/12/09/chicago-daily-news-100-years-ago-holiday-provisions-in-chicago","h":"Chicago Daily News 100 years ago: Holiday provisions in Chicago","p":"2026-12-09T22:26Z","fs":"2026-12-10T00:04Z","t":"2026-12-09T22:26Z","s":4,"g":{"fit":["city:Chicago","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"1aa2f774cd95","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/volusia-county-toys-tots-warns-funding-gap-20000-children-await-gifts/RWSLHOSPCJAEPNK4CKVU7SMED4/","h":"Volusia County Toys for Tots warns of funding gap as 20,000 children await gifts","p":"2026-12-09T22:03Z","fs":"2026-12-10T00:04Z","t":"2026-12-09T22:03Z","s":3,"g":{"fit":["city:Orlando (local outlet)","family:children"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"7662cd1931ee","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/business/2026/12/09/no-snow-business-impact-warmer-weather-landscaping-plowing","h":"'It's always better when there's snow': Chicago businesses navigate warmer weather","p":"2026-12-09T21:49Z","fs":"2026-12-10T00:04Z","t":"2026-12-09T21:49Z","s":4,"g":{"fit":["city:Chicago","topic:snow"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"00483dd177ad","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/09/how-much-would-kevin-mccallisters-grocery-run-in-home-alone-cost-in-san-antonio-in-2026/","h":"How much would Kevin McCallister's grocery run in 'Home Alone' cost in San Antonio in 2026?","p":"2026-12-09T20:05Z","fs":"2026-12-09T21:04Z","t":"2026-12-09T20:05Z","s":7,"g":{"fit":["city:San Antonio","topic:holiday"],"novelty":["2026","published<24h"],"actionable":["price:$1"]},"f":"t-a276beaadf","pr":"normal"},
     {"k":"186eedf0d95c","c":"Washington DC","o":"washingtoncitypaper.com","n":"Washington City Paper","u":"https://washingtoncitypaper.com/article/798567/from-pop-punk-to-early-music-city-papers-picks-for-this-week-in-d-c/","h":"From Pop Punk to Early Music, City Paper's Picks for This Week in D.C.","p":"2026-12-09T20:03Z","fs":"2026-12-09T20:04Z","t":"2026-12-09T20:03Z","s":5,"g":{"fit":["city:Washington DC","topic:christmas"],"novelty":["published<24h"],"actionable":["place:angelika's union market"]},"e":["angelika's union market","green spring gardens"]},
     {"k":"307c6fa2b514","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/ronald-mcdonald-house-central-florida-celebrate-30-years-helping-families/B3EVTMA2RVBGBFO2XFJARRW3UY/","h":"Ronald McDonald House Central Florida to celebrate 30 years of helping families","p":"2026-12-09T19:49Z","fs":"2026-12-09T20:04Z","t":"2026-12-09T19:49Z","s":5,"g":{"fit":["city:Orlando","family:families"],"novelty":["published<24h"],"actionable":["date:dec. 13"]}},
@@ -454,10 +455,6 @@
     {"k":"237d0442cb39","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/orlando-science-center-hosts-fossil-fest-with-dinosaurs-lights-dec-12-13/E2FEWWWYAZF35BWQ6TWAUYZHNU/","h":"Orlando Science Center hosts Fossil Fest with dinosaurs and lights Dec. 12-13","p":"2026-12-09T14:45Z","fs":"2026-12-09T15:04Z","t":"2026-12-09T14:45Z","s":6,"g":{"fit":["city:Orlando","topic:lights"],"novelty":["published<24h"],"actionable":["date:dec. 12","place:orlando science center"]},"e":["orlando science center"]},
     {"k":"9ce1b71f6cd9","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/09/undercover-books-closed-for-now-after-car-smashes-into-washington-heights-storefront/","h":"Undercover Books Closed For Now After Car Smashes Into Washington Heights Storefront","p":"2026-12-09T14:00Z","fs":"2026-12-09T15:04Z","t":"2026-12-09T14:00Z","s":4,"g":{"fit":["city:Chicago (local outlet)","topic:pop up"],"novelty":["published<24h"],"actionable":["date:saturday"]}},
     {"k":"61b262e63f65","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/09/rashid-johnson-comes-home-with-new-mca-show-25-years-after-his-1st-exhibit-there/","h":"Rashid Johnson Comes Home With New MCA Show, 25 Years After His 1st Exhibit There","p":"2026-12-09T13:44Z","fs":"2026-12-09T14:04Z","t":"2026-12-09T13:44Z","s":6,"g":{"fit":["city:Chicago","topic:museum"],"novelty":["new","returns","published<24h"],"actionable":[]}},
-    {"k":"a8adc37700b0","c":"Washington DC","o":"secretdc.com","n":"Secret DC","u":"https://secretdc.com/bright-nights-at-cameron-run-regional-park-alexandria-2026/","h":"Lighted mini golf, a giant maze and a scavenger hunt join Alexandria's Bright Nights at Cameron Run this season — Light…","p":"2026-12-09T13:44Z","fs":"2026-12-09T14:04Z","t":"2026-12-09T13:44Z","s":6,"g":{"fit":["city:Washington DC (local outlet)","topic:santa"],"novelty":["this season","new","first","published<24h"],"actionable":["price:tickets"]}},
-    {"k":"1c6a630f4376","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/european-lidl-deer-park-christmas-market/","h":"Free 'European-style' Lidl holiday market in Deer Park on Dec. 12-13: $1 waffles, German bratwurst, hot cocoa, plus liv…","p":"2026-12-09T13:40Z","fs":"2026-12-09T14:04Z","t":"2026-12-09T13:40Z","s":7,"g":{"fit":["city:New York City","topic:holiday market,santa,holiday"],"novelty":["published<24h"],"actionable":["date:dec. 12","place:deer park","price:free"]},"b":["instagram"],"e":["deer park"],"f":"t-ad8d92dcff","pr":"normal"},
-    {"k":"0275064743ce","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/09/parents-furious-as-brevard-public-schools-grapples-with-60m-deficit-i-dont-trust-any-board-member/","h":"Parents furious as Brevard Public Schools grapples with $60M deficit: 'I don't trust any board member'","p":"2026-12-09T12:56Z","fs":"2026-12-09T13:04Z","t":"2026-12-09T12:56Z","s":4,"g":{"fit":["city:Orlando (local outlet)","family:parents"],"novelty":["published<24h"],"actionable":["price:$6"]},"b":["packed"]},
-    {"k":"16c69f1b923e","c":"Washington DC","o":"secretdc.com","n":"Secret DC","u":"https://secretdc.com/amc-theatres-movie-deals-dc/","h":"6 beloved holiday classics are returning to D.C.-area AMC Theatres® at discounted prices this December","p":"2026-12-09T12:51Z","fs":"2026-12-09T13:04Z","t":"2026-12-09T12:51Z","s":6,"g":{"fit":["city:Washington DC","topic:holiday"],"novelty":["returning","first","published<24h"],"actionable":[]}},
-    {"k":"ab96efc3bb5b","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/life/animals/unwrap-some-puppy-love-san-antonio-shelter-hosts-first-tail-waggin-tamalada-enrichment-donations-kennels-fostering-adoption-treats/273-51b8860f-61f6-4f15-bc87-3a485dcaabeb","h":"Unwrap some puppy love: San Antonio shelter hosts first Tail Waggin' Tamalada","p":"2026-12-09T12:49Z","fs":"2026-12-09T13:04Z","t":"2026-12-09T12:49Z","s":8,"g":{"fit":["city:San Antonio","topic:holiday"],"novelty":["first","published<24h"],"actionable":["date:dec. 12","price:free"]},"f":"t-d55cba4081","pr":"normal"}
+    {"k":"a8adc37700b0","c":"Washington DC","o":"secretdc.com","n":"Secret DC","u":"https://secretdc.com/bright-nights-at-cameron-run-regional-park-alexandria-2026/","h":"Lighted mini golf, a giant maze and a scavenger hunt join Alexandria's Bright Nights at Cameron Run this season — Light…","p":"2026-12-09T13:44Z","fs":"2026-12-09T14:04Z","t":"2026-12-09T13:44Z","s":6,"g":{"fit":["city:Washington DC (local outlet)","topic:santa"],"novelty":["this season","new","first","published<24h"],"actionable":["price:tickets"]}}
   ]
 }

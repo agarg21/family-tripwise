@@ -1,6 +1,44 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-24a85c497b",
+      "city": "New York City",
+      "title": "L.I. family joins officials in warning against e-bikes after son's near fatal accident",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/l-i-family-joins-officials-in-warning-against-e-bikes-after-sons-near-fatal-accident/",
+          "published": "2026-12-09T23:29Z"
+        }
+      ],
+      "first_seen": "2026-12-10T00:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:family",
+          "topic:holidays"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:long island"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "parents",
+        "children",
+        "holidays",
+        "new"
+      ],
+      "score": 9,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
