@@ -1,6 +1,41 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-1bad74b0e1",
+      "city": "New York City",
+      "title": "There's still time to catch the Winter Lantern Festival at two NYC locations, featuring hundreds of luminous lights",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/winter-lantern-festival-queens-staten-island/",
+          "published": "2026-12-10T18:10Z"
+        }
+      ],
+      "first_seen": "2026-12-10T19:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:festival,lights"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:lantern festival"
+        ]
+      },
+      "matched_terms": [
+        "festival",
+        "lights",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
