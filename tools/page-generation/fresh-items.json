@@ -1745,6 +1745,32 @@
           "checked_on": "2026-12-04"
         }
       ]
+    },
+    {
+      "id": "san-antonio-pullman-tamale-festival-2026",
+      "type": "event",
+      "city": "San Antonio",
+      "title": "Free tamale festival at Pullman Market (Pearl), with kids' activities",
+      "when": "Saturday, December 12, 2026, 1 to 5 p.m., on Karnes Street at Pullman Market (Pearl area, 221 Newell Avenue).",
+      "cost": "Free to get in: \"Free and open to all,\" says Pullman Market. Tamales are sold by local vendors; prices not posted.",
+      "booking": "Pullman Market asks you to RSVP on Eventbrite (link on its festival page). No parking notes for the festival.",
+      "family": "Family-friendly activities for kids, a Best Tamale competition and music from DJ Caliente, says the festival page. No stroller notes posted.",
+      "official_url": "https://www.pullmanmarket.com/news/pullman-market-tamale-festival",
+      "source_label": "Pullman Market festival page",
+      "observed_on": "2026-12-10",
+      "starts_on": "2026-12-12",
+      "sort_on": "2026-12-12",
+      "expires_on": "2026-12-12",
+      "third_party": false,
+      "post": {
+        "when": "Sat Dec 12, 1-5 p.m., Pullman Market at Pearl.",
+        "cost": "Free entry; tamales sold by vendors (prices not posted).",
+        "catch": "RSVP asked on Eventbrite; no festival parking notes."
+      },
+      "credit": {
+        "label": "San Antonio Report (Dec 10)",
+        "url": "https://sanantonioreport.org/tamaleros-pearl-tamale-festival-pullman-market-san-antonio/"
+      }
     }
   ]
 }

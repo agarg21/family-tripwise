@@ -72,43 +72,6 @@
       ],
       "score": 7,
       "priority": "normal"
-    },
-    {
-      "id": "t-ba56e5f57e",
-      "city": "San Antonio",
-      "title": "Who makes the best tamales? Tamaleros to compete in annual festival at Pullman Market.",
-      "links": [
-        {
-          "outlet": "San Antonio Report",
-          "url": "https://sanantonioreport.org/tamaleros-pearl-tamale-festival-pullman-market-san-antonio/",
-          "published": "2026-12-10T16:00Z"
-        }
-      ],
-      "first_seen": "2026-12-10T16:04Z",
-      "signals": {
-        "fit": [
-          "city:San Antonio",
-          "topic:festival"
-        ],
-        "novelty": [
-          "first",
-          "2026",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:saturday",
-          "place:pullman market",
-          "price:free"
-        ]
-      },
-      "matched_terms": [
-        "festival",
-        "first",
-        "2026"
-      ],
-      "score": 9,
-      "priority": "normal"
     }
   ],
   "source_alerts": [
