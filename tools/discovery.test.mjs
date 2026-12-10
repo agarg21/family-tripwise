@@ -30,8 +30,8 @@ test("homepage primary directory distinguishes eleven destinations and links all
   }
   assert.ok(directory.includes("where-to-stay/cancun-family-resorts.html"));
   assert.ok(directory.includes("where-to-stay/puerto-vallarta-family-resorts.html"));
-  assert.match(home, /Orlando has activity and lodging comparisons/);
-  assert.match(home, /Washington DC and Boston have family hotel comparisons and itineraries\. Cancun and Puerto Vallarta focus on family resort comparisons/);
+  assert.match(home, /Orlando: hotels and activities\./);
+  assert.match(home, /Hotels and day plans: Washington DC, Boston\. .*Stays: Cancun, Puerto Vallarta, London\./);
   assert.ok(directory.includes("things-to-do/orlando-with-kids.html"));
   assert.doesNotMatch(home, /Five active destination clusters/);
 });
