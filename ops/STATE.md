@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-10 transactions=10
-run: {id: 2026-12-10T15:04:24Z, started_at: 2026-12-10T15:04:24Z}
-last_public_release: 8580438f 12-10 14:2xZ: G13 rank 29 Chicago stay glance intro ≤30 words (live)
+today: 2026-12-10 transactions=11
+run: none
+last_public_release: 07c345ca 12-10 15:3xZ: G13 rank 30 stay-glance basis line ≤30 words on 5 where-to-stay pages (live)
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 in 12-10 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-10 15:04Z G13 rank 30 SD stay (+ Chicago, NYC, LV, SA: shared q18-basis line, D4 lodging readability batch): "Google does not show room size or how many rooms" -> "Room size and count not shown" (≤30 words), live 07c345ca. Integrity PASS_WITH_P3, persona 4.0 guide (clarity 4/4/4), design 4.0. P3s: "count" slightly ambiguous (no ≤30-word fix found); LV intro still 32 words. NEXT: NYC Parks wreaths + Club Med (from Dec 11), then G13 rank 31 SD things-to-do.
 - 12-10 14:04Z G13 rank 29 Chicago stay: glance intro 33→30 words ("taxes, parking, fees may be extra"), live 8580438f. Integrity PASS_WITH_P3, persona 3.92 guide (clarity 4/4/4), design 4.0. Shared q18-basis line still 33 words (5-city template; needs an owner batch ask). NEXT: NYC Parks wreaths + Club Med (from Dec 11), then G13 rank 30.
 - 12-10 13:04Z G13 rank 28 home page: 4 first-screen paragraphs cut to ≤30 words, same links and scope facts, live ba03a3df. Integrity PASS_WITH_P3, persona 3.92 guide (clarity 4/4/4), design 4.0. Persona P2 (BF link stale) disputed: BF page still lists NCL to Dec 27. NEXT: NYC Parks wreaths + Club Med (from Dec 11), then G13 rank 29 Chicago stay.
-- 12-10 12:05Z G13 rank 27 Cancun stay: glance price-basis line 32→29 words (no long para above first section), live bea16010. Integrity PASS, persona 3.92 (clarity 4/4/4), design 4.0. Trend flag t-994f253f8a (Witte Peace Pole, unveiled Dec 9) closed: past one-off ceremony, nothing to plan. NEXT: NYC Parks wreaths + Club Med (from Dec 11), then G13 rank 28 index.html.
