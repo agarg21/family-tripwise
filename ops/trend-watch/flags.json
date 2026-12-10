@@ -1,43 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-994f253f8a",
-      "city": "San Antonio",
-      "title": "San Antonio joins 'Peace Pole' movement with art installation at the Witte Museum",
-      "links": [
-        {
-          "outlet": "San Antonio Report",
-          "url": "https://sanantonioreport.org/san-antonio-peace-pole-movement-art-installation-witte-museum/",
-          "published": "2026-12-10T11:00Z"
-        }
-      ],
-      "first_seen": "2026-12-10T11:04Z",
-      "signals": {
-        "fit": [
-          "city:San Antonio",
-          "topic:museum"
-        ],
-        "novelty": [
-          "first",
-          "2026",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:december 10",
-          "place:witte museum"
-        ]
-      },
-      "matched_terms": [
-        "museum",
-        "first",
-        "2026"
-      ],
-      "score": 8,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",

@@ -110,7 +110,7 @@ export function cancunPriceAnswer(today = cancunToday()) {
 <ul class="pick-list price-rows">
 ${listed.slice(0, 4).map(row).join("\n")}
 </ul>
-<p class="price-basis">Estimates from Google Hotels for this family, one search per night, seen ${esc(seenLong)}. Resort stay only, no flights. Room type, number of rooms, taxes and fees not shown. Not quotes.</p>
+<p class="price-basis">Google Hotels estimates for this family, one search per night, seen ${esc(seenLong)}. Resort stay only, no flights. Room type, room count, taxes and fees not shown. Not quotes.</p>
 <details class="price-more"><summary>More on these prices</summary>
 ${fits.length && fits.length < listed.length ? `<p><strong>Traveling with a 3-year-old?</strong> ${fits.length === 1 ? `${hotel(fits[0])} is the only resort` : `${fits.slice(0, -1).map(hotel).join(", ")} and ${hotel(fits.at(-1))} are the only resorts`} priced here whose published kids club includes age 3${listed.some(l => clubMin(l.record) === null) ? "; ages at resorts marked not confirmed could differ" : ""}.</p>` : ""}
 ${listed.length > 4 ? `<ul class="pick-list price-rows">\n${listed.slice(4).map(row).join("\n")}\n</ul>\n` : ""}<p>A longer stay can cost more or less a night.${none.length ? ` ${none.map(hotel).join(", ")} showed no price for this weekend.` : ""}</p>
