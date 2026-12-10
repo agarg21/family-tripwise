@@ -1,6 +1,41 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-727a554e87",
+      "city": "Orlando",
+      "title": "Animal Crossing Aquarium Tour returns to SEA LIFE Orlando in January 2027",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/animal-crossing-aquarium-tour-returns-sea-life-orlando-january-2027/RWUMIU3VLBFMRIMYUNK6SWFZJU/",
+          "published": "2026-12-10T02:46Z"
+        }
+      ],
+      "first_seen": "2026-12-10T03:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:aquarium"
+        ],
+        "novelty": [
+          "returns",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:jan. 8",
+          "place:animal crossing aquarium"
+        ]
+      },
+      "matched_terms": [
+        "aquarium",
+        "returns"
+      ],
+      "score": 8,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
