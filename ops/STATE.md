@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-10 transactions=14
-run: none
+run: {id: 2026-12-10T19:05Z, started_at: 2026-12-10T19:05Z}
 last_public_release: 30a7e389 12-10 18:5xZ: G13 rank 32 Orlando things-to-do Gatorland plus tax (live)
 active: none
 
