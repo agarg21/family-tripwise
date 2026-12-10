@@ -1282,7 +1282,7 @@ ${page.comparisonCostNote ? `        <p class="ds-cost-note"><strong>${esc(page.
     const banner = /(      <section class="container media-section hero-photo-section">[\s\S]*?<\/section>)/;
     if (!banner.test(html)) throw new Error(`Expected a top banner before the glance on ${path}`);
     html = html.replace(banner, (match) => {
-      const box = renderActivityGlance(activityGlances[path], page.rows);
+      const box = renderActivityGlance(activityGlances[path], page.rows || page.costFrictionIndex?.map((r) => [r.name, r.familyAdmissionEstimate, r.costBasis]));
       return activityGlances[path].beforePhoto ? `${box}\n${match}` : `${match}\n${box}`;
     });
   }

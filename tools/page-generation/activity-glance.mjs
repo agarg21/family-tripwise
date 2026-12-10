@@ -18,6 +18,17 @@ export const activityGlances = {
     free: [["a Lakefront Trail segment (bike rental extra)", "Lakefront Trail, one bounded segment"]],
     checkNote: "the table says what to check for each pick"
   },
+  "things-to-do/las-vegas-with-kids.html": {
+    beforePhoto: true,
+    lead: "12 picks compared by age, time, cost, area and heat or rain fit.",
+    free: [["the Bellagio Conservatory and fountains", "Bellagio Conservatory and fountains"], ["Pinball Hall of Fame entry (games are pay per play)", "Pinball Hall of Fame"]],
+    figures: {
+      title: "Family of 4 (2 adults, kids 6 and 10), estimate",
+      items: [["$80", "DISCOVERY museum, $20 each (ages 1+)"], ["$20", "a car at Red Rock Canyon, plus any booking fee"], ["≈ $180+", "Omega Mart, 4 at its starting price, plus fees"]],
+      basis: "Official prices read Nov 1-Dec 9, 2026. Tickets only. Five table rows are older (Aug 3)."
+    },
+    checkNote: "the table says what to check for each pick"
+  },
   "things-to-do/las-vegas-with-teens.html": {
     beforePhoto: true,
     lead: "8 picks compared by teen fit, time, cost, area and walking.",

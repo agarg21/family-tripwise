@@ -58,3 +58,7 @@ Use `VARIABLE / VERIFY` when an official page or current public checkout does no
 Acceptance requires exactly 12 visible records and ItemList entries, three quick starts, four cluster links including the named-hotel comparison, no old wide decision table, no duplicate detail/route/check layers, current source dates, green native and focused QA, responsive inspection, and independent review with no P0-P2 findings.
 
 After release, preserve the URL while Google recrawls. Measure indexed status, crawl date, protected query composition, impressions, clicks, page-average position, and CTR only when fresh finalized evidence exists after the production crawl. Do not manufacture an evaluation merely because a calendar interval elapsed.
+
+## Re-read 2026-12-09 (G13 rank 22)
+
+Dated table: docs/research/las-vegas-kids-rereads-2026-12-09.md. DISCOVERY, Adventuredome, Pinball Hall of Fame and Neon Museum read Dec 9; [High Roller ticket FAQ](https://www.caesars.com/linq/high-roller/how-much-are-high-roller-tickets) Dec 8 (replaces the attractions page as the row source); Red Rock fee from the Nov 3 BLM/Recreation.gov read (no reservation fee stated, so the row reads "$20 per vehicle, plus any booking fee"); Neon Museum page no longer excludes June-August. MGM pages and Springs Preserve prices keep their Aug 3 check (no dated read since).

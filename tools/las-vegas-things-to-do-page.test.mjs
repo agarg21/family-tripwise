@@ -43,7 +43,7 @@ test("publishes one canonical 12-choice Las Vegas activity decision page", () =>
 
   assert.match(html, /<title>Things to Do in Las Vegas With Kids: 12 Picks by Trip Style<\/title>/);
   assert.match(html, /<h1>Things to Do in Las Vegas With Kids: 12 Picks by Trip Style<\/h1>/);
-  assert.match(html, /Attraction prices and official sources checked:<\/strong> August 3, 2026/);
+  assert.match(html, /Attraction prices checked:<\/strong> December 9, 2026/);
   assert.match(html, /<link rel="canonical" href="https:\/\/familytripwise\.com\/things-to-do\/las-vegas-with-kids\.html">/);
   assert.doesNotMatch(html, /<meta[^>]+name="robots"[^>]+noindex/i);
   assert.equal((sitemap.match(/https:\/\/familytripwise\.com\/things-to-do\/las-vegas-with-kids\.html/g) || []).length, 1);

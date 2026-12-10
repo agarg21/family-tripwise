@@ -39,7 +39,7 @@ for (const [path, slug] of Object.entries(pages)) {
 
 test("nine activity pages answer 'how many picks and what is free' right under the banner", async () => {
   const { activityGlances } = await import("./page-generation/activity-glance.mjs");
-  assert.equal(Object.keys(activityGlances).length, 9);
+  assert.equal(Object.keys(activityGlances).length, 10);
   for (const path of Object.keys(activityGlances)) {
     const html = readFileSync(new URL(`../site/${path}`, import.meta.url), "utf8");
     // A page whose cost must reach the first phone screen puts the box directly above the photo instead.

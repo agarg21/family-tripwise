@@ -899,8 +899,8 @@ export const activityPages = {
     hideDetails: true,
     hidePlans: true,
     baseReplacements: [
-      ["<p><strong>Last updated:</strong> July 22, 2026</p>", "<p><strong>Attraction prices and official sources checked:</strong> August 3, 2026</p>"],
-      ["<p><strong>Source note:</strong> Official venue links are below. Age fit, duration, cost, stroller, weather, nap, booking, and value labels are Family Tripwise editorial estimates; recheck current attraction rules, hours, prices, and conditions before going.</p>", "<p><strong>Source note:</strong> Admission figures use current official pages and the named reference family where a stable total is available. Time and family-fit fields are planning estimates. Recheck the exact date, ticket tier, rules, and conditions before paying.</p>"]
+      ["<p><strong>Last updated:</strong> July 22, 2026</p>", "<p><strong>Attraction prices checked:</strong> December 9, 2026 (High Roller Dec 8, Red Rock Nov 3, Omega Mart Nov 1) <span aria-hidden=\"true\">·</span> <strong>Older:</strong> MGM venues and Springs Preserve, August 3, 2026</p>"],
+      ["<p><strong>Source note:</strong> Official venue links are below. Age fit, duration, cost, stroller, weather, nap, booking, and value labels are Family Tripwise editorial estimates; recheck current attraction rules, hours, prices, and conditions before going.</p>", "<p><strong>Source note:</strong> Family-of-4 figures use 2 adults and kids 6 and 10, admission only, from official pages. Time and fit are our planning estimates.</p>"]
     ],
     comparisonNote: "Approximate family admission uses one reference group: two adults and two children ages 6 and 10, admission only. It excludes transport, parking, meals, optional add-ons, hotel cost, and tax unless a row says otherwise. VARIABLE / VERIFY means the official source did not support one stable current total for that family. Time and fit are Family Tripwise planning estimates, not venue guarantees.",
     quickEyebrow: "Choose a trip shape",
@@ -916,7 +916,7 @@ export const activityPages = {
       eyebrow: "Compare the real planning friction",
       title: "12 Las Vegas family choices: cost, time, and what to verify",
       ariaLabel: "Las Vegas family attraction cost and planning comparison",
-      downloadFilename: "las-vegas-family-attraction-cost-friction-2026-08-03.csv"
+      downloadFilename: "las-vegas-family-attraction-cost-friction-2026-12-09.csv"
     },
     costFrictionIndex: [
       {
@@ -960,11 +960,11 @@ export const activityPages = {
         costBasis: "$20 general admission for each non-local visitor age 1 and older.",
         inclusions: "Four general-admission tickets.",
         exclusions: "Parking, transport, food, special programs, and local discounts.",
-        currentCheck: "Check the operating calendar and any exhibit or program changes for the visit date.",
+        currentCheck: "Open Tue-Sat 10 a.m.-5 p.m., Sun noon-5; also Mondays on holidays and school breaks. Closed Dec 24, Dec 25 and Jan 1.",
         evidenceClass: "Official ticket page",
         confidence: "High",
         unknowns: "Crowding, current exhibit fit, and time needed for this family's pace.",
-        checked: "2026-08-03",
+        checked: "2026-12-09",
         officialUrl: "https://discoverykidslv.org/visit/buy-tickets/"
       },
       {
@@ -989,14 +989,14 @@ export const activityPages = {
         setting: "Indoor amusement park",
         timeEstimate: "2-4 hrs",
         familyAdmissionEstimate: "VARIABLE / VERIFY",
-        costBasis: "The official attraction page exposes ride and height rules but did not expose one stable current family pass total in this check.",
+        costBasis: "The official attraction page lists ride heights and hours but no pass or ride prices (December 9 read).",
         inclusions: "Only the exact pass or ride product selected at checkout.",
         exclusions: "Arcade, midway games, food, parking, and separately priced experiences unless the pass says otherwise.",
-        currentCheck: "Measure each child, compare the eligible ride set, then check current passes and ride closures before paying.",
+        currentCheck: "Open Mon-Thu noon-7 p.m., Fri-Sat noon-10, Sun noon-9. Bigger rides need 42 or 48 inches; Frog Hopper and Thunderbirds take kids 36-58 inches. Price passes at checkout.",
         evidenceClass: "Official operational page; checkout price unresolved",
         confidence: "Medium",
-        unknowns: "Current pass total, eligible rides by height, closures, and sensory fit.",
-        checked: "2026-08-03",
+        unknowns: "Current pass total, holiday hours, ride closures, and sensory fit.",
+        checked: "2026-12-09",
         officialUrl: "https://www.circuscircus.com/attractions/adventuredome/"
       },
       {
@@ -1021,15 +1021,15 @@ export const activityPages = {
         setting: "Enclosed observation-wheel cabin",
         timeEstimate: "45-60 min",
         familyAdmissionEstimate: "VARIABLE / VERIFY",
-        costBasis: "Caesars ticket products and day or evening tiers are date-sensitive; no stable current four-person total was exposed in the official page check.",
+        costBasis: "The official ticket FAQ gives a 30-minute ride, 550 feet up, but no prices (December 8 read).",
         inclusions: "Only the exact observation-wheel ticket selected.",
         exclusions: "Parking, transport, food, photos, upgrades, and 21+ packages.",
         currentCheck: "Price the exact date and time, then confirm child, stroller, and arrival rules before crossing the resort corridor.",
         evidenceClass: "Official operator page; checkout price unresolved",
         confidence: "Medium",
         unknowns: "Current ticket tier, child price, fees, and stroller handling.",
-        checked: "2026-08-03",
-        officialUrl: "https://www.caesars.com/linq/things-to-do/attractions/high-roller"
+        checked: "2026-12-08",
+        officialUrl: "https://www.caesars.com/linq/high-roller/how-much-are-high-roller-tickets"
       },
       {
         name: "AREA15 / selected exhibit",
@@ -1052,15 +1052,15 @@ export const activityPages = {
         zone: "West of Strip",
         setting: "Outdoor 13-mile scenic drive with optional stops",
         timeEstimate: "3-5 hrs from a Strip base",
-        familyAdmissionEstimate: "$20-$22 per vehicle",
-        costBasis: "$20 private-vehicle entry; add the $2 timed-entry reservation fee when required October 1-May 31, 8 a.m.-5 p.m.",
-        inclusions: "One private vehicle and the seasonal reservation fee when applicable.",
+        familyAdmissionEstimate: "$20 per vehicle, plus any booking fee",
+        costBasis: "$20 private-vehicle daily pass (BLM, November 3). Neither BLM nor Recreation.gov stated a reservation fee that day.",
+        inclusions: "One private vehicle.",
         exclusions: "Rental car, fuel, tours, food, gear, and any annual pass.",
-        currentCheck: "Reserve the Scenic Drive in season and check heat, weather, closures, water, and the exact stop plan.",
+        currentCheck: "Oct 1-May 31: reserve a timed entry for 8 a.m.-5 p.m. Nov-Feb hours 6 a.m.-5 p.m.; Christmas Day 6 a.m.-noon. 17 miles west, no public transit (BLM, Dec 9).",
         evidenceClass: "Official BLM and Recreation.gov pages",
         confidence: "High",
-        unknowns: "Weather, parking at desired stops, trail fit, and car cost.",
-        checked: "2026-08-03",
+        unknowns: "Any booking fee at checkout, weather, parking at desired stops, trail fit, and car cost.",
+        checked: "2026-11-03",
         officialUrl: "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon-national-conservation-area/planning-your-visit"
       },
       {
@@ -1069,14 +1069,14 @@ export const activityPages = {
         setting: "Indoor pay-per-play arcade museum",
         timeEstimate: "60-120 min",
         familyAdmissionEstimate: "$0 admission; choose a play budget",
-        costBasis: "The official site says entrance is free; machine spend is optional and family-controlled.",
+        costBasis: "The official site says entrance is free; open 10 a.m.-9 p.m., Fri-Sat to 10 p.m. Game spend is up to you.",
         inclusions: "Entry for four.",
         exclusions: "Game play, transport, parking, food, and any machine-specific cost.",
         currentCheck: "Set a game budget before arrival and expect individual machines to vary or be unavailable.",
         evidenceClass: "Official venue page plus editorial budget prompt",
         confidence: "High for admission; medium for spend planning",
-        unknowns: "Chosen play budget, machine availability, and how long the family wants to stay.",
-        checked: "2026-08-03",
+        unknowns: "Chosen play budget, game prices, holiday hours, and machine availability.",
+        checked: "2026-12-09",
         officialUrl: "https://pinballmuseum.org/direct.php"
       },
       {
@@ -1101,14 +1101,14 @@ export const activityPages = {
         setting: "Outdoor museum with timed admission",
         timeEstimate: "60-90 min",
         familyAdmissionEstimate: "VARIABLE / VERIFY",
-        costBasis: "The known September-May daytime subtotal is $62.50 for two adults and the age-10 child; the official age bands omit age 6 and a processing fee applies.",
+        costBasis: "$62.50 for two adults ($25 each) and the age-10 child ($12.50). The posted bands (under 6 free, 7-17 $12.50) leave age 6 out; a processing fee applies.",
         inclusions: "Published base admission for two adults and the age-10 child; add the confirmed age-6 ticket.",
         exclusions: "Processing fee, the unresolved age-6 ticket, evening admission, parking, transport, food, tours, and photo products.",
-        currentCheck: "Daytime admission is unavailable June-August. For September-May, confirm the age-6 ticket and final processing fee before choosing a timed slot.",
+        currentCheck: "Daytime admission runs daily, 3-5 p.m., last entry 4:30. Confirm the age-6 ticket and the processing fee before choosing a slot.",
         evidenceClass: "Official daytime admission page",
         confidence: "High for season and published tiers; unresolved for the age-6 total",
         unknowns: "Age-6 ticket price, processing fee, selected date, weather, and final availability.",
-        checked: "2026-08-03",
+        checked: "2026-12-09",
         officialUrl: "https://neonmuseum.org/whats-on/365-daytime-admission/"
       }
     ],
@@ -1126,7 +1126,7 @@ export const activityPages = {
       ["What can families do for free in Las Vegas?", "The Bellagio Conservatory and fountains are the clearest short free choice in this set. A low-ticket day can add Pinball Hall of Fame, but transport, parking, meals, and game spend still matter."],
       ["What is a useful indoor or heat backup in Las Vegas?", "For younger kids, compare DISCOVERY Children's Museum, Shark Reef, and height-appropriate Adventuredome rides. For older kids, compare an exact AREA15 exhibit or a show after checking sensory fit and current rules."]
     ],
-    sourcesIntro: "Official attraction and ticket sources checked August 3, 2026. Prices use the named reference family and are not booking quotes. Recheck the exact date, ticket tier, taxes, fees, height rules, closures, weather, effects, and hotel access before paying.",
+    sourcesIntro: "Official sources read December 9, 2026 (High Roller December 8, Red Rock fee November 3, Omega Mart November 1). MGM venue pages and the Springs Preserve price were last read August 3, 2026. Prices use the reference family, not booking quotes.",
     sources: [
       ["Mandalay Bay Beach", "https://mandalaybay.mgmresorts.com/en/amenities/beach.html"],
       ["Bellagio Conservatory", "https://bellagio.mgmresorts.com/en/entertainment/conservatory-botanical-garden.html"],
@@ -1135,9 +1135,10 @@ export const activityPages = {
       ["Shark Reef Aquarium", "https://mandalaybay.mgmresorts.com/en/entertainment/shark-reef-aquarium.html"],
       ["Adventuredome", "https://www.circuscircus.com/attractions/adventuredome/"],
       ["Springs Preserve tickets", "https://www.springspreserve.org/visitor-information/tickets.html"],
-      ["High Roller", "https://www.caesars.com/linq/things-to-do/attractions/high-roller"],
+      ["High Roller ticket FAQ", "https://www.caesars.com/linq/high-roller/how-much-are-high-roller-tickets"],
       ["Omega Mart tickets", "https://meowwolf.com/visit/las-vegas/tickets"],
       ["Red Rock Canyon visit planning", "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon-national-conservation-area/planning-your-visit"],
+      ["Red Rock Canyon overview (hours, distance)", "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon"],
       ["Red Rock Canyon timed entry", "https://www.recreation.gov/timed-entry/10075177/ticket/10075178"],
       ["Pinball Hall of Fame", "https://pinballmuseum.org/direct.php"],
       ["Tournament of Kings", "https://excalibur.mgmresorts.com/en/entertainment/tournament-of-kings.html"],

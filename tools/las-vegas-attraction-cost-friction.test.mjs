@@ -47,7 +47,16 @@ test("keeps one complete, source-dated record for each existing Las Vegas choice
 
   for (const record of records) {
     for (const field of requiredFields) assert.ok(record[field], `${record.name} is missing ${field}`);
-    assert.equal(record.checked, record.name.startsWith("AREA15") ? "2026-11-01" : "2026-08-03");
+    const expectedChecked = {
+      "AREA15 / selected exhibit": "2026-11-01",
+      "Red Rock Canyon Scenic Drive": "2026-11-03",
+      "High Roller observation wheel": "2026-12-08",
+      "DISCOVERY Children's Museum": "2026-12-09",
+      "Adventuredome": "2026-12-09",
+      "Pinball Hall of Fame": "2026-12-09",
+      "Neon Museum": "2026-12-09"
+    }[record.name] ?? "2026-08-03"; // MGM pages and Springs Preserve price: last dated read Aug 3 (re-reads 2026-12-09)
+    assert.equal(record.checked, expectedChecked);
     assert.match(record.officialUrl, /^https:\/\//);
     assert.match(record.evidenceClass, /Official/i);
     assert.match(evidence, new RegExp(record.officialUrl.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
@@ -63,7 +72,7 @@ test("uses the same records for visible rows, ItemList, and client-side CSV", ()
   assert.equal((section.match(/>Official source<\/a>/g) || []).length, 12);
   assert.match(section, /id="download-las-vegas-attraction-cost-friction"/);
   assert.match(section, /new Blob\(\[csv\]/);
-  assert.match(section, /las-vegas-family-attraction-cost-friction-2026-08-03\.csv/);
+  assert.match(section, /las-vegas-family-attraction-cost-friction-2026-12-09\.csv/);
   assert.doesNotMatch(section, /href="[^"]+\.csv/);
 
   const itemList = schemas().find((schema) => schema["@type"] === "ItemList");
@@ -82,11 +91,11 @@ test("keeps the reference-scenario arithmetic and unresolved prices explicit", (
   assert.equal(byName["Shark Reef Aquarium"].familyAdmissionEstimate, "$106-$134");
   assert.equal(byName["Springs Preserve"].familyAdmissionEstimate, "$59.80");
   assert.equal(byName["AREA15 / selected exhibit"].familyAdmissionEstimate, "From $180");
-  assert.equal(byName["Red Rock Canyon Scenic Drive"].familyAdmissionEstimate, "$20-$22 per vehicle");
+  assert.equal(byName["Red Rock Canyon Scenic Drive"].familyAdmissionEstimate, "$20 per vehicle, plus any booking fee");
   assert.equal(byName["Tournament of Kings"].familyAdmissionEstimate, "From $297.60 plus tax");
   assert.equal(byName["Neon Museum"].familyAdmissionEstimate, "VARIABLE / VERIFY");
   assert.match(byName["Neon Museum"].currentCheck, /age-6 ticket/i);
-  assert.match(byName["Neon Museum"].currentCheck, /unavailable June-August/i);
+  assert.match(byName["Neon Museum"].currentCheck, /3-5 p\.m\./);
   assert.match(byName["Neon Museum"].exclusions, /processing fee/i);
   assert.equal(byName["Neon Museum"].officialUrl, "https://neonmuseum.org/whats-on/365-daytime-admission/");
 
