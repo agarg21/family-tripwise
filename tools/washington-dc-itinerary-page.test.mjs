@@ -79,7 +79,8 @@ test("Monument closure days and the Air and Space gallery release are dated, not
   const text = stripSiteChrome(html).replace(/<[^>]+>/g, " ");
   assert.doesNotMatch(text, /November 11|November 26|Thanksgiving/);
   // Dec 8 (the only date the two NPS pages disagreed on, read Dec 4) has passed: no expired conflict, no undated "updated July 1".
-  assert.doesNotMatch(text, /updated July 1|lists December 8/);
-  assert.match(text, /Neither NPS page lists another closure day for the rest of 2026, and no 2027 days are posted yet/);
+  assert.doesNotMatch(text, /updated July 1|December 8/);
+  assert.match(text, /NPS lists no other closure day for the rest of 2026 and no 2027 days yet/);
+  assert.match(text, /closes about one maintenance day a month, and no 2027 days are posted yet/);
   assert.match(text, /visit page says the renovation is complete/);
 });

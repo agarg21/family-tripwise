@@ -82,7 +82,7 @@ export const dcVenues = [
     name: "Washington Monument",
     source: "https://www.nps.gov/wamo/planyourvisit/fees.htm",
     extraSources: [["https://www.nps.gov/wamo/planyourvisit/hours.htm", "NPS hours page"]],
-    hours: "Open daily 9 a.m.–5 p.m. Closed December 25 and about one day a month for maintenance. Neither NPS page lists another closure day for the rest of 2026, and no 2027 days are posted yet, so check before a January trip.",
+    hours: "Open daily 9 a.m.–5 p.m. Closed December 25 and about one day a month for maintenance. NPS lists no other closure day for the rest of 2026 and no 2027 days yet, so check before a January trip.",
     entry: "Every guest age 2 and up needs a timed ticket. Free same-day tickets from 8:45 a.m. at the Washington Monument Lodge, first come, first served (up to six per person aged 16+). Advance tickets on recreation.gov open 30 days ahead at 10 a.m., with a non-refundable $1.00 service charge per ticket.",
     rules: [
       "The monument may close for high wind or thunderstorms, and tickets for those entry times are voided.",
@@ -132,7 +132,7 @@ const days = [
 
 const swaps = [
   ["Rain or high wind", "Swap the Monument and the Zoo for any of the three museums. All three are indoors and open 10 a.m.–5:30 p.m. (American History's from its undated fact sheet); the Monument can close in bad weather."],
-  ["Holidays", "Every stop on this plan is closed December 25. The Monument also closes one maintenance day a month (December 8 on its hours page, not on its fees page); check it before you book."],
+  ["Holidays", "Every stop on this plan is closed December 25. The Monument also closes about one maintenance day a month, and no 2027 days are posted yet; check before you book."],
   ["Monday or Tuesday with a child 6 or under", "Wonderplace is closed. Put American History on another day, or use Natural History that day instead."],
   ["Only two days", "Keep Day 1 and Day 3. Drop the Zoo, which needs the most planning: passes for everyone, parking or transit, and a hill."],
   ["Babies and toddlers", "Every person needs a pass at Air and Space and the Zoo; the Monument needs a ticket from age 2. Children 4 and under ride Metro free (two per paying adult)."],
