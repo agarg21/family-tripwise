@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-10 transactions=15
-run: {id: 2026-12-10T20:04Z, started_at: 2026-12-10T20:04Z}
-last_public_release: d3738764 12-10 19:4xZ: G13 ranks 33-34 DC + Boston hotels basis line (live)
+today: 2026-12-10 transactions=16
+run: none
+last_public_release: 5f8722ac 12-10 20:4xZ: G16 NYC Winter Lantern Festival cards (live)
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 in 12-10 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-10 20:04Z G16 trend t-1bad74b0e1 (live 5f8722ac): NYC Winter Lantern Festival cards re-read Dec 10: festival pages now 5-9:30, last entry 8:30 (Snug Harbor + farm still 5-10, last entry 9) -> "Arrive by 8:30" both cards; Secret NYC "until Jan 3" shown unconfirmed; SI card named Staten Island, table end "per Snug Harbor, unconfirmed". Integrity PASS_WITH_P3, persona 4.08 (c2), design 4.14. NEXT: NYC Parks wreaths + Club Med (from Dec 11), G13 rank 35 Orlando Christmas.
 - 12-10 19:05Z G13 ranks 33-34 DC + Boston hotels (live d3738764): glance price-basis line 37-42 -> 30 words, same facts ('Family of 4 (kids 5, 8), Fri–Sun Jan 22–24, 2027. Google Hotels estimate seen Nov 22, not a quote. Room unnamed: suites may cost more, plus any taxes and fees.'). Integrity PASS_WITH_P3, persona 4.1 guide (clarity 4/5/4), design 4.0. P3s: 'Room unnamed' jargony vs 'Three DC suites'; 'estimate from Google Hotels' more exact; 'may be extra' vs 'plus any'; seen date no year; note text ~13px. NEXT: trend flag t-1bad74b0e1 (NYC Winter Lantern Festival), G13 rank 35 Orlando Christmas.
 - 12-10 18:04Z G13 rank 32 Orlando things-to-do (live 30a7e389): Gatorland $127.96 now 'plus tax' in detail, picks list and table (gatorland.com/tickets read Dec 4; online fees still not stated). Integrity PASS_WITH_P3, persona 4.25 guide (clarity 4/5/4), design 4.14. Trend flags closed, no card: American Dream (official site JS-only), TopView Santa bus (only 2023/2024 pages), SA politics. NEXT: NYC Parks wreaths + Club Med + Mennello/Leu tax re-read (from Dec 11), G13 rank 33 DC hotels; resort-status dispatch window 18:30-20:29Z.
-- 12-10 17:04Z G16 trend t-ba56e5f57e: Pullman Market Tamale Festival (SA, Sat Dec 12 1-5 p.m., free; official page read Dec 10; year inferred from weekday, 2025 page said Dec 13) on /this-week/, live ba135dac. Integrity PASS_WITH_P3, persona 4.17 (clarity 5/4/4), design 4.14. Not queued for social. NEXT: 2 trend flags left (American Dream NJ, NYC Santa bus tour), NYC Parks wreaths + Club Med (from Dec 11), G13 rank 32.
