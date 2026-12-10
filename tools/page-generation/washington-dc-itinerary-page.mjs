@@ -82,7 +82,7 @@ export const dcVenues = [
     name: "Washington Monument",
     source: "https://www.nps.gov/wamo/planyourvisit/fees.htm",
     extraSources: [["https://www.nps.gov/wamo/planyourvisit/hours.htm", "NPS hours page"]],
-    hours: "Open daily 9 a.m.–5 p.m. Closed December 25 and one day a month for maintenance. The two NPS pages disagree on that day: the hours page (updated July 1) lists December 8, the fees page (updated November 10) does not, so check both. No 2027 closure days listed yet.",
+    hours: "Open daily 9 a.m.–5 p.m. Closed December 25 and about one day a month for maintenance. Neither NPS page lists another closure day for the rest of 2026, and no 2027 days are posted yet, so check before a January trip.",
     entry: "Every guest age 2 and up needs a timed ticket. Free same-day tickets from 8:45 a.m. at the Washington Monument Lodge, first come, first served (up to six per person aged 16+). Advance tickets on recreation.gov open 30 days ahead at 10 a.m., with a non-refundable $1.00 service charge per ticket.",
     rules: [
       "The monument may close for high wind or thunderstorms, and tickets for those entry times are voided.",

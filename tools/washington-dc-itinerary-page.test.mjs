@@ -78,6 +78,8 @@ test("facts not re-read keep their older date; American History hours are labell
 test("Monument closure days and the Air and Space gallery release are dated, not forward claims", () => {
   const text = stripSiteChrome(html).replace(/<[^>]+>/g, " ");
   assert.doesNotMatch(text, /November 11|November 26|Thanksgiving/);
-  assert.match(text, /hours page \(updated July 1\) lists December 8, the fees page \(updated November 10\) does not/);
+  // Dec 8 (the only date the two NPS pages disagreed on, read Dec 4) has passed: no expired conflict, no undated "updated July 1".
+  assert.doesNotMatch(text, /updated July 1|lists December 8/);
+  assert.match(text, /Neither NPS page lists another closure day for the rest of 2026, and no 2027 days are posted yet/);
   assert.match(text, /visit page says the renovation is complete/);
 });
