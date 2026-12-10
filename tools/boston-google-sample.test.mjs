@@ -30,8 +30,8 @@ test("receipt figures: both nights give an average and sum; one night is never m
 test("the first screen names the party, the dates and the listing limit; one-night prices say so", () => {
   const html = bostonFamilyHotelPage(at), top = html.slice(html.indexOf('class="answer-box'), html.indexOf('class="dc-links"'));
   assert.match(top, /About \$239–\$635 a night/);
-  assert.match(top, /Family of 4 \(kids 5, 8\) · Fri–Sun, Jan 22–24, 2027/);
-  assert.match(top, /Hotel listing, no room named; suites may cost more/);
+  assert.match(top, /Family of 4 \(kids 5, 8\), Fri–Sun Jan 22–24, 2027\. Google Hotels estimate seen Nov 22, not a quote\./);
+  assert.match(top, /Room unnamed: suites may cost more, plus any taxes and fees\./);
   assert.match(top, /Residence Inn, Back Bay\/Fenway: ≈ \$299 a night, \$598 for 2 nights\./);
   assert.match(top, /Hilton Boston Park Plaza: ≈ \$239 a night, \$478 for 2 nights\./);
   assert.match(top, /No price shown<\/strong> for either night:<\/p><ul class="dc-quick"><li><strong>Four Seasons Hotel Boston\.<\/strong>/);

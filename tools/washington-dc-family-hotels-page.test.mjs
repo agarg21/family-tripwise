@@ -71,12 +71,12 @@ test("G18: family-of-4 weekend, holiday and family-of-5 prices match the receipt
   assert.equal(dcWeekend(pendry, "weekend", "2026-11-22", true).any, false);
   const page = dcFamilyHotelPage("2026-11-22");
   assert.equal(dcGlanceBand("2026-11-22"), "$179-$626");
-  assert.match(page, /<p class="dc-price-figure">About \$179–\$626 a night<\/p><p class="dc-price-basis">Family of 4 \(2 adults, kids 5 and 8\) · Fri–Sun, Jan 22–24, 2027/);
+  assert.match(page, /<p class="dc-price-figure">About \$179–\$626 a night<\/p><p class="dc-price-basis">Family of 4 \(kids 5, 8\), Fri–Sun Jan 22–24, 2027\. Google Hotels estimate seen Nov 22, not a quote\. Room unnamed: suites may cost more, plus any taxes and fees\.<\/p>/);
   assert.match(page, /Homewood Suites, Downtown: ≈ \$179 a night, \$358 for 2 nights/);
   assert.match(page, /Embassy Suites \$222 Saturday night only \(Friday not priced\); Pendry no price shown/);
   assert.match(page, /Christmas weekend cost less than Jan 22–24 at Embassy and Homewood, and more at Pendry; New Year's cost more than Jan 22–24 at all three\./);
   assert.match(page, /≈ \$785 a night<\/strong><p>\$1,570 for 2 nights<\/p><p>Seen Nov 22/);
-  assert.match(page, /Google names no room, so these suites may cost more/);
+  assert.match(page, /Room unnamed: suites may cost more/);
   assert.match(page, /The two nights are far apart \(Fri \$516, Sat \$1,054\); we can't explain it: check live\./);
   assert.equal((page.match(/far apart/g) || []).length, 1);
   assert.match(page, /Room type not shown; taxes and fees may be extra\. Not a quote\./);

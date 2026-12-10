@@ -272,7 +272,7 @@ function priceGlance(today) {
 <ul class="dc-quick">${rooms.map(id => `<li><strong>${e(bostonGoogle[id].short)}.</strong> ${e(glanceWhy[id])}</li>`).join("")}</ul>`;
   const both = rooms.filter(id => bostonWeekend(id, "weekend", today).both), one = rooms.filter(id => { const w = bostonWeekend(id, "weekend", today); return w.any && !w.both; }), none = rooms.filter(id => !bostonWeekend(id, "weekend", today).any);
   const priced = rooms.filter(id => bostonWeekend(id, "weekend", today, true)?.any);
-  return `<p class="dc-price-figure">About ${band.replace("-", "–")} a night</p><p class="dc-price-basis">Family of 4 (kids 5, 8) · ${e(bostonSets.weekend.label)} · estimate from Google Hotels, seen ${bostonSeenShort}, not a quote. Hotel listing, no room named; suites may cost more. Taxes and fees may be extra.</p>
+  return `<p class="dc-price-figure">About ${band.replace("-", "–")} a night</p><p class="dc-price-basis">Family of 4 (kids 5, 8), Fri–Sun ${e(bostonSets.weekend.label.replace(/^Fri–Sun,\s*/, ""))}. Google Hotels estimate seen ${bostonSeenShort}, not a quote. Room unnamed: suites may cost more, plus any taxes and fees.</p>
 <p><strong>Both nights priced:</strong></p><ul class="dc-quick">${both.map(id => glanceItem(id, today)).join("")}</ul>
 <p class="dc-price-basis">Park Plaza's ${parkPlazaFee()}.</p>
 ${one.length ? `<p><strong>One night priced</strong> (none shown for the other):</p><ul class="dc-quick">${one.map(id => glanceItem(id, today)).join("")}</ul>` : ""}
