@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-10 transactions=4
-run: {id: 2026-12-10T09:04:22Z, started_at: 2026-12-10T09:04:22Z}
+today: 2026-12-10 transactions=5
+run: none
 last_public_release: 469ca0c3 12-10 08:3xZ: G16 Orlando AK Tree of Life holiday projections line (live)
 active: none
 
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 52 in 12-08 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-10 09:04Z G16 calendar row 11 (winter-break deals, due Dec 10) decided: no priceable deal. Beaches "Gift the Caribbean Sale" (beaches.com/sale Dec 10: up to $1,200 credit, $49 pp deposit, no book-by/travel window/family rate) not buildable; Great Wolf winter pages not re-tried; row closed (docs/research/winter-break-deals-2026-12-10.md), Beaches hold Dec 17. No site change. NEXT: NYC Parks wreaths (from Dec 11), then G13 rank 27 Cancun.
 - 12-10 08:04Z G16 holds (live 469ca0c3): Orlando AK hold closed: Disney Tree of Life show page (Dec 9 copy) lists holiday projections Nov 13-Jan 3, after dusk ~every 10 min; added to Orlando "More to look up" (self-drops Jan 4). NCL terms re-read: card holds (OBC ended Dec 9; next Dec 17). Union Sq: hours in metadata only, no free wording (from Dec 14). Integrity PASS_WITH_P3, persona 4.08 (4/4/4 clarity), design 4.14. NEXT: NYC Parks wreaths (from Dec 11), then G13 rank 27 Cancun.
 - 12-10 07:04Z G16 DC holds (live f717c256): ZooLights + Meadowlark details re-read Dec 9, Mount Vernon Dec 10 (all Nov 4 detail lines renewed or dropped). NOVA Parks ticket page $23 vs event page $24 for Dec 4-31: both shown, range $76-$96, Kids Night Dec 14 $46-$48. /this-week/ Meadowlark item re-based on Dec 9 reads (title: Dec 14 and Jan 2 left). Integrity PASS_WITH_P3 (c2), persona 4.2 (5/4/4 clarity), design 4.0. NEXT: other due G16 holds (NCL terms, Union Sq hours, AK holiday, NYC Parks wreaths from Dec 11), then G13 rank 27 Cancun.
-- 12-10 06:04Z G16 hold SWO (live edcd8d07): Tickets page re-read Dec 10 shows the same Holiday Sale ($104.99 card, $69.99 day), file name now endsdic13: Fun Card check re-listed to Dec 13 (2 visits save ≈ $140, 25%), catch adds the $104 two-park ticket. Integrity PASS_WITH_P3 (c2), persona 4.27 (5/5/4 clarity, c2 P2 fixed), design 4.0. NYBG 2026 price still unreadable (Dec 17). Lightscape hold verified live. NEXT: other due G16 holds (DC ZooLights/Meadowlark/Mt Vernon details, NCL terms, Union Sq hours, AK holiday), then G13 rank 27 Cancun.

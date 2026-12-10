@@ -1,0 +1,11 @@
+# Winter break deals (Dec 26, 2026 – Jan 18, 2027): due-date scan, 2026-12-10
+
+Holiday calendar row 11 (due Dec 10). Follows docs/research/winter-break-deals-2026-12-02.md (LEGOLAND CA closed 12-09: no dated Dec 26–Jan 3 price). Official pages read once each on 2026-12-10 (~09:10Z) after a WebSearch on the operator's domain. Facts only, no page bodies.
+
+| Operator / offer | Source (read 2026-12-10) | Observed | Change vs previous | Decision |
+|---|---|---|---|---|
+| Beaches "Gift the Caribbean Sale" | beaches.com/sale/ (search result title still "Winter Splash Sale"; page title "Gift the Caribbean Sale \| Up to $1,200 Credit", headline "Unwrap the Final Sale of the Year") | "up to $1,200 credit plus up to $750 air credit" (resorts/dates not stated); Turks and Caicos up to $750 air credit, Negril up to $500; "Book Online Today & Get $100 Off" (no basis); "Reserve your room for just $49 per person!" (no resort, dates or stay length); extra 7% off 7 rooms/suites for "7 days"; no book-by date, no travel window ("Travel dates vary by offer and by resort"), no blackout dates; children 2–15 | Replaces Black Friday Unlocked (ended Dec 1; Nov 3 read: $750/$500 air credit, $100 web bonus, $98 deposit) | Not buildable: no book-by date, no travel window and no observed family-of-4 rate with or without the credit, so no spend-vs-save card (D21/D22) and no page-only card (no expiry to show). Lead only; re-read from Dec 17 for posted terms. |
+| Great Wolf Lodge winter sales | Search 12-10 lists lodge pages /new-england/deals/winter-sale, /colorado-springs/deals/winter-web-sale, /niagara/deals/winter-savings | Not read: the winter-sale pages returned client_error on Dec 2 (no retry of an unchanged denial); Great Wolf stays gated (no observed family-of-4 price, R1 #11/G12) | — | No card. |
+| Six Flags / SeaWorld winter offers | deal-checks.json | Gold-at-Silver pass checks live to Dec 11/14; SeaWorld Orlando Fun Card Holiday Sale to Dec 13 | Covered by existing checks | Nothing new for winter-break travel. |
+
+Decision (row 11): no winter-break deal can be priced for a family of 4 from observed figures on its due date. Row 11 closes without a new card; Beaches re-read from Dec 17 is a lead for G09w/G05, not a row-11 deliverable.
