@@ -73,6 +73,43 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-4d64c92add",
+      "city": "Orlando",
+      "title": "Free Frontyard Holiday Festival at Dr. Phillips Center returns for 2nd year",
+      "links": [
+        {
+          "outlet": "WESH 2 (local news)",
+          "url": "https://www.wesh.com/article/free-frontyard-holiday-festival-at-dr-phillips-center-returns-for-2nd-year/74552541",
+          "published": "2026-12-10T22:11Z"
+        }
+      ],
+      "first_seen": "2026-12-10T23:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "family:family friendly",
+          "topic:holiday,festival"
+        ],
+        "novelty": [
+          "returns",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:frontyard holiday festival",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "family friendly",
+        "holiday",
+        "festival",
+        "returns"
+      ],
+      "score": 10,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
