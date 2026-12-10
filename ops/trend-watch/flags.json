@@ -36,6 +36,79 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-5670376509",
+      "city": "New York City",
+      "title": "Just 2 hours from NYC, this Victorian mountain town runs a vintage Santa train through a snowy gorge — with panoramic glass dome cars & $9 kids' tickets",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/lehigh-gorge-scenic-railway-santa-claus-special-train-ride-jim-thorpe-pennsylvania/",
+          "published": "2026-12-10T21:25Z"
+        }
+      ],
+      "first_seen": "2026-12-10T22:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:kids'",
+          "topic:santa,holiday"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:$9"
+        ]
+      },
+      "matched_terms": [
+        "kids'",
+        "family",
+        "families",
+        "little ones",
+        "children",
+        "santa",
+        "holiday",
+        "first"
+      ],
+      "score": 9,
+      "priority": "normal"
+    },
+    {
+      "id": "t-501d1cba48",
+      "city": "Chicago",
+      "title": "After Record-Long Wait, Chicago Could See 1st First Snow Of The Season Next Week",
+      "links": [
+        {
+          "outlet": "Block Club Chicago",
+          "url": "https://blockclubchicago.org/2026/12/10/after-record-long-wait-chicago-could-see-1st-first-snow-of-the-season-next-week/",
+          "published": "2026-12-10T21:16Z"
+        }
+      ],
+      "first_seen": "2026-12-10T22:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "topic:snow"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:monday"
+        ]
+      },
+      "matched_terms": [
+        "snow",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
