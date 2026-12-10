@@ -589,7 +589,7 @@ function kidTileBase(r, hand, rec, today) {
   const amt = (f) => String(f.value ?? f.text).match(/\$\d[\d,]*/)?.[0];
   if (tp.c && amt(tp.c)) {
     const ages = agesIn(`${tp.c.text} ${tp.c.price_basis}`) || agesIn(tp.c.quote);
-    return { big: `${from(tp.c)}${amt(tp.c)}`, sub: `Kid${ages ? ` ${ages}` : ""}${tp.a && amt(tp.a) ? `; adult ${from(tp.a)}${amt(tp.a)}` : ""}. Read ${short(tp.c.observed_on)}.`, href: rec.links?.tickets ?? hand?.sources?.tickets?.url };
+    return { big: `${from(tp.c)}${amt(tp.c)}`, sub: `Kid${ages ? ` ${ages}` : ""}${tp.a && amt(tp.a) ? `; adult ${from(tp.a)}${amt(tp.a)}` : ""}${tp.c.card_note ? `. ${tp.c.card_note.replace(/\.$/, "")}` : ""}. Read ${short(tp.c.observed_on)}.`, href: rec.links?.tickets ?? hand?.sources?.tickets?.url };
   }
   const ages = facts.find((f) => f.field === "child_ticket_ages" && agesIn(f.text));
   // A hand line marked `replaces: "kids_ski_free"` (with its own caveat) speaks for the offer, so the tile doesn't

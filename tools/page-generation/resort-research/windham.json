@@ -22,18 +22,19 @@
   },
   "facts": [
     {
-      "field": "kids_ski_free",
-      "text": "Tickets for ages 6 and under are bought in person with a qualifying adult ticket or pass, at $45 plus a $5 RFID card fee if needed.",
-      "quote": "6 & under tickets are not available for online purchase, however they can be purchased in person any day of the season with a qualifying adult ticket or pass. 6 & Under tickets are available at a rate of $45, plus a $5 RFID media fee if you do not already have a card.",
+      "field": "child_day_ticket",
+      "text": "Kids 6 and under: $45 per day ticket.",
+      "quote": "6 & Under tickets are available at a rate of $45, plus a $5 RFID media fee if you do not already have a card.",
       "url": "https://www.windhammountainclub.com/lift-tickets/",
       "observed_on": "2026-12-05",
       "value": "$45",
-      "price_basis": "Per child age 6 and under, day ticket, in person only with a qualifying adult ticket or pass, plus $5 RFID card fee if no card"
+      "price_basis": "Per child age 6 and under, day ticket, in person only with a qualifying adult ticket or pass, plus $5 RFID card fee if no card",
+      "card_note": "In person only, with a qualifying adult ticket or pass; $5 RFID card if you have none."
     },
     {
       "field": "child_ticket_ages",
-      "text": "Windham sells a separate 6 & Under day ticket.",
-      "quote": "How do I purchase tickets for a child who is 6 or under?",
+      "text": "The 6 & Under ticket is sold in person only (not online), with a qualifying adult ticket or pass.",
+      "quote": "6 & under tickets are not available for online purchase, however they can be purchased in person any day of the season with a qualifying adult ticket or pass.",
       "url": "https://www.windhammountainclub.com/lift-tickets/",
       "observed_on": "2026-12-05"
     },
@@ -111,5 +112,5 @@
     }
   ],
   "publish": true,
-  "notes": "Existing resort. Adult and child day ticket prices are not on the printed page text (live calendar), so none. Walk-up tickets are charged the highest daily price."
+  "notes": "Existing resort. Adult day ticket prices are not on the printed page text (live calendar), so none; the 6 & Under ticket is a flat $45 (child_day_ticket, was mis-filed as kids_ski_free until Dec 10). Walk-up tickets are charged the highest daily price."
 }
