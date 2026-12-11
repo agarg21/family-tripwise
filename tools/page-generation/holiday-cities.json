@@ -5931,13 +5931,31 @@
               "text": "Tree lit on Christmas Eve and for 24 hours on Christmas Day; New Year's Eve 5 a.m. to 9 p.m.",
               "until": "2026-12-31"
             },
+            {
+              "text": "Rink rule (read Dec 11): kids under 6 must skate with an adult",
+              "until": "2027-01-09"
+            },
+            {
+              "text": "The rink turns 90 on Christmas Day: it opened as a temporary skating pond on Dec 25, 1936",
+              "until": "2026-12-25"
+            },
             "In Midtown, like Radio City and Bryant Park"
           ],
-          "extra": "Check the rink price on Rockefeller Center's site; its holiday guide lists no rink price.",
+          "extra": "Rink: General Skate from $22 a person for 60 minutes, so 4 skaters from about $88 (estimate; starting price read Dec 11, no kid price listed, fees not stated). Rental and chaperone tickets: not priced.",
+          "extra_stale": "Rink tickets and skate rental; check Rockefeller Center's site.",
+          "extra_observed_on": "2026-12-11",
           "watch": "Our tip for small kids: skip lighting night and visit on a later evening. The Rockefeller Center pages we read list no daily tree hours or stroller rules; check its site before you go.",
           "observed_on": "2026-11-28",
           "table_note": "end date per NY1 (Rockefeller Center: mid-January 2027)",
           "sources": [
+            {
+              "label": "The Rink at Rockefeller Center page, read Dec 11",
+              "url": "https://www.rockefellercenter.com/attractions/the-rink-at-rockefeller-center/"
+            },
+            {
+              "label": "Rockefeller Center rink 90th anniversary article (Oct 2), read Dec 11",
+              "url": "https://www.rockefellercenter.com/magazine/best-of-nyc/celebrate-the-rink-at-rockefeller-center-90th-anniversary"
+            },
             {
               "label": "Rockefeller Center Christmas guide, read Nov 28",
               "url": "https://www.rockefellercenter.com/magazine/events/christmas-at-rockefeller-center-magical-experiences/"
