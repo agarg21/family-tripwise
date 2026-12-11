@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-11 transactions=7
-run: {id: 2026-12-11T14:04:15Z, started_at: 2026-12-11T14:04:15Z}
-last_public_release: 371fb897 12-11 13:4xZ: G16 trend DC Washington Ballet Nutcracker America 250 line (live)
+today: 2026-12-11 transactions=8
+run: none
+last_public_release: b613018d 12-11 14:3xZ: G16 row 10 Boston Discovery Museum Noon Year's Eve card (live)
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 in 12-10 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-11 14:04Z G16 row 10 (live b613018d): Discovery Museum (Acton) Bessie's Rockin' Noon Year's Eve read Dec 11: Thu Dec 31 10-noon, free with admission ($19 a person, under 1 free; ≈ $76 for 4 estimate). Boston card + news line; generator paid_mode_min (Boston 2): one priced card shows as a 'Priced:' answer bullet, not a cost-mode title. Integrity PASS_WITH_P3 (cycle 3), persona 3.83 guide, design 4.0. NEXT: trend flag t-3137f0ca15 (Chicago outdoor rinks open Fri, normal); Muse 12-11 when posted.
 - 12-11 13:04Z G16 trend t-cadeb42894 (live 371fb897): Washington Ballet /events/the-nutcracker read Dec 11: 2026 tribute to America's 250th (George Washington, Bald Eagle, Lady Liberty; run to Dec 27 unchanged). DC Christmas page 'New this season' line (to Dec 27) + card source link; Secret DC '50th anniversary' not on official page, not published. Integrity PASS_WITH_P3, persona 3.92 guide, design 3.86 (D34). NEXT: Muse 12-11 when posted; TWB /the-nutcracker-2026/ re-read from Dec 12 only if needed.
 - 12-11 12:04Z G16 row 10 (live f31d20bd): LEGOLAND CA Kids' NYE 2026 guide read Dec 11: Thu Dec 31, included with eligible tickets/select passes, time still not posted; SD Christmas + theme-park pages drop the stale 'perks come with the Holiday Sleepover' claim (Sleepover not listed Dec 9) and the past Dec 5 fireworks date. Trend flag t-7b66d38ed6 (NYC tree retail prices) closed: not a family-trip event. Integrity PASS_WITH_P3, persona 4.08 guide, design 4.0. NEXT: trend flag t-cadeb42894 (DC TWB Nutcracker 50th, normal); Muse 12-11 when posted.
-- 12-11 11:04Z G16 trend t-bead4aed89 (live 1ada0452): Rockefeller rink 90 (Secret NYC lead) verified on official rink page + Oct 2 anniversary article (read Dec 11): NYC Christmas tree card now prices the rink (General Skate from $22/person 60 min, 4 skaters ≈ $88 estimate; rental/chaperone not priced), under-6 rule, 90th line to Dec 25. this-week.mjs: no change today. Integrity PASS (cycle 3), persona 4.1 guide, design 4.0. NEXT: trend flag t-7b66d38ed6 (NYC tree prices, normal); Muse 12-11 when posted.
