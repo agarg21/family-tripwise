@@ -37,7 +37,7 @@ test("split-day suggestions never become completion or return guarantees",()=>{
 });
 test("closures and source conflicts remain visible without importing stale holiday or parking facts",()=>{
   const html=orlandoActivityPage();assert.match(html,/temporarily closed/);assert.match(html,/November 18 through January 3 the gardens close at 4 pm/);
-  assert.match(html,/look out of date/);assert.match(html,/hours differ/);
+  assert.match(html,/holiday list still shows 2021-22 dates/);assert.doesNotMatch(html,/Dec(ember)? 7(, 2026)?\b(?! *[-–])/);assert.match(html,/hours differ/);
   assert.doesNotMatch(html,/November 25|January 1, 2022|garage for a \$5/);
 });
 test("table precedes six visible persona defaults and independent review signals stay limited",()=>{
@@ -51,11 +51,12 @@ test("maintenance is dated and fails closed on missing calendar input",()=>{
   const r=orlandoActivityMaintenance('2026-12-04');assert.equal(r.automatic_fact_renewal,false);assert.equal(r.official.length,15);assert.equal(r.unknowns.length,2);
   const rateIds=['oscRates','crayola','mennello','leu','gator'],general=r.official.filter(s=>!rateIds.includes(s.id));
   assert.equal(general.length,10);assert.ok(general.filter(s=>s.id!=='springs').every(s=>s.checked_on===checkedOn&&s.freshness.state==='within-review-interval'));
-  assert.equal(checkedOn,'2026-12-04');assert.deepEqual(sourceCheckedOn,{springs:'2026-11-06'});
+  assert.equal(checkedOn,'2026-12-04');assert.deepEqual(sourceCheckedOn,{springs:'2026-11-06',mennello:'2026-12-11',leu:'2026-12-11'});
   const springs=r.official.find(s=>s.id==='springs');assert.equal(springs.checked_on,'2026-11-06');assert.equal(orlandoActivityMaintenance('2026-11-21').official.find(s=>s.id==='springs').freshness.state,'review-due');
-  assert.ok(r.official.filter(s=>rateIds.includes(s.id)).every(s=>s.checked_on==='2026-12-04'));
+  assert.ok(r.official.filter(s=>rateIds.includes(s.id)).every(s=>s.checked_on===(['mennello','leu'].includes(s.id)?'2026-12-11':'2026-12-04')));
   assert.ok(orlandoActivityMaintenance('2026-12-17').official.filter(s=>s.id!=='springs').every(s=>s.freshness.state==='within-review-interval'));
-  assert.ok(orlandoActivityMaintenance('2026-12-19').official.every(s=>s.freshness.state==='review-due'));
+  assert.ok(orlandoActivityMaintenance('2026-12-19').official.filter(s=>!['mennello','leu'].includes(s.id)).every(s=>s.freshness.state==='review-due'));
+  assert.ok(orlandoActivityMaintenance('2026-12-26').official.every(s=>s.freshness.state==='review-due'));
   assert.ok(orlandoActivityMaintenance('2026-10-01').official.every(s=>s.freshness.state==='future-date-review'));
   assert.throws(()=>orlandoActivityMaintenance('bad'));
 });
@@ -87,9 +88,12 @@ test("Q02b: per-fact dates, Spanish rate source and no-JS pointer",()=>{
   assert.match(html,/standard rates observed December 4, 2026\./);assert.doesNotMatch(html,/October 13 published rates|Rules and published rates checked/);
   assert.match(html,/<a href="https:\/\/www\.osc\.org\/es\/visita\/">Science Center admission rates \(official Spanish-language visit page\)<\/a>/);
   // Other facts take the oldest non-rate source date (all re-read 2026-12-04); Mennello/Leu are one page each.
-  for(const [id,other] of [["science-center","2026-12-04"],["crayola","2026-12-04"],["mennello","2026-12-04"],["gatorland","2026-12-04"]])
+  for(const [id,other] of [["science-center","2026-12-04"],["crayola","2026-12-04"],["gatorland","2026-12-04"]])
     assert.match(html,new RegExp(`<article id="${id}">[\\s\\S]*?Admission rates observed 2026-12-04; other published facts inspected ${other}`),id);
-  assert.match(html,/<article id="leu">[\s\S]*?Admission rates, seasonal hours and Leu House Museum status observed 2026-12-04; other published facts inspected 2026-12-04/);
+  const section=id=>html.split(`<article id="${id}">`)[1].split("</article>")[0];
+  assert.match(section("mennello"),/Admission rates observed 2026-12-11; other published facts inspected 2026-12-11/);
+  assert.match(section("leu"),/Admission rates, seasonal hours and Leu House Museum status observed 2026-12-11; other published facts inspected 2026-12-11/);
+  assert.match(html,/next free day Jan 4/);assert.doesNotMatch(html,/free day Dec(ember)? 7\b/);
   for(const id of ["sea-life","lake-eola"])
     assert.doesNotMatch(html.split(`<article id="${id}">`)[1].split("</article>")[0],/Admission rates observed/,id);
   assert.match(html,/<noscript><p>This calculator needs JavaScript\. Without it, use the <a href="#compare">comparison table above<\/a>/);
