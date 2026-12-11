@@ -8337,7 +8337,7 @@
       ],
       "hero_position": "50% 52%",
       "hero_narrow": true,
-      "answer_note": "estimate for the {n} priced outings; some are starting prices, so you may pay more. Skate rental and Museum of Science and Industry admission aren't included.",
+      "answer_note": "estimate for the {n} priced outings; some are starting prices. Excludes skate rental, Museum of Science and Industry entry.",
       "table_note": "Estimates, not quotes; we don't know whether tax or fees are added.",
       "answer_free_limit": 4,
       "snow_links": [
