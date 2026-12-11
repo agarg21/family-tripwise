@@ -1,44 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-cadeb42894",
-      "city": "Washington DC",
-      "title": "In 2004, The Washington Ballet set The Nutcracker in 1882 Georgetown; for its 50th anniversary, George Washington battles King George III through December 27",
-      "links": [
-        {
-          "outlet": "Secret DC",
-          "url": "https://secretdc.com/washington-ballet-candlelight-the-nutcracker-dc/",
-          "published": "2026-12-11T11:55Z"
-        }
-      ],
-      "first_seen": "2026-12-11T12:04Z",
-      "signals": {
-        "fit": [
-          "city:Washington DC",
-          "topic:nutcracker,holiday,tree lighting"
-        ],
-        "novelty": [
-          "returning",
-          "this year",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:december 27"
-        ]
-      },
-      "matched_terms": [
-        "nutcracker",
-        "holiday",
-        "tree lighting",
-        "returning",
-        "this year"
-      ],
-      "score": 7,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",

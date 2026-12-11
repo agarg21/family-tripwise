@@ -4024,6 +4024,12 @@
           "name": "Lidl holiday market",
           "href": "#lidl-holiday-market-springfield",
           "text": "free entry at the Lidl store in Springfield, VA, Sat-Sun Dec 12-13, noon-6 p.m.: Santa photos, kids' activities, $1 cocoa and waffles (Lidl, read Dec 9)."
+        },
+        {
+          "until": "2026-12-27",
+          "name": "Washington Ballet Nutcracker",
+          "text": "a 2026 tribute to America's 250th, with George Washington, a Bald Eagle and Lady Liberty on stage; about 2 hours. Warner Theatre, to Dec 27 (ballet's page, read Dec 11).",
+          "href": "#twb-nutcracker"
         }
       ],
       "highlights": [
@@ -4753,6 +4759,10 @@
             {
               "label": "Washington Ballet Nutcracker page (read Dec 5)",
               "url": "https://www.washingtonballet.org/events/the-nutcracker-2026/"
+            },
+            {
+              "label": "Washington Ballet 2026 Nutcracker story page (read Dec 11)",
+              "url": "https://www.washingtonballet.org/events/the-nutcracker"
             },
             {
               "label": "Nutcracker Tea Party page (read Nov 20)",
