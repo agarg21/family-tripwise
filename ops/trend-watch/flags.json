@@ -38,6 +38,44 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-6a7f95e79d",
+      "city": "San Antonio",
+      "title": "Shepherds, dance and holiday mischief: La Pastorela Folklorica returns to San Antonio",
+      "links": [
+        {
+          "outlet": "KENS 5 (local news)",
+          "url": "https://www.kens5.com/article/news/local/shepherds-dance-holiday-mischief-la-pastorela-folklorica-returns-san-antonio-guadalupe-carver-theater-folklorico-flamenco-christmas-family-tickets/273-2fac84b2-d997-4a0b-b86c-f05d08d3fa62",
+          "published": "2026-12-11T16:13Z"
+        }
+      ],
+      "first_seen": "2026-12-11T17:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "family:family friendly",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "returns",
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:dec. 15",
+          "price:ticket"
+        ]
+      },
+      "matched_terms": [
+        "family friendly",
+        "holiday",
+        "returns",
+        "new"
+      ],
+      "score": 10,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
