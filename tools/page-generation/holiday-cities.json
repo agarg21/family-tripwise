@@ -4030,6 +4030,12 @@
           "name": "Washington Ballet Nutcracker",
           "text": "a 2026 tribute to America's 250th, with George Washington, a Bald Eagle and Lady Liberty on stage; about 2 hours. Warner Theatre, to Dec 27 (ballet's page, read Dec 11).",
           "href": "#twb-nutcracker"
+        },
+        {
+          "until": "2026-12-31",
+          "name": "First Night Alexandria",
+          "href": "#first-night-alexandria",
+          "text": "New Year's Eve in Old Town Alexandria, VA: a ticketed family Day Party (noon to 5 p.m.; price: check live) and city fireworks over the Potomac at 8 p.m. and midnight (Visit Alexandria and The Zebra, read Dec 11)."
         }
       ],
       "highlights": [
@@ -4840,6 +4846,40 @@
           ],
           "cost_priced": "A cocoa and a waffle each for 2 adults + 2 kids ≈ $8 (our estimate from Lidl’s $1 price).",
           "extra_stale": "Treats (check prices on the day)."
+        },
+        {
+          "id": "first-night-alexandria",
+          "name": "First Night Alexandria (New Year's Eve)",
+          "place": "Old Town Alexandria, VA (outside DC)",
+          "dates": "Thu Dec 31, 2026: Day Party noon to 5 p.m. at the George Washington Masonic National Memorial (times per The Zebra, the ticket seller); city fireworks over the Potomac at 8 p.m. and midnight",
+          "table_when": "New Year's Eve, Dec 31",
+          "answer_when": "New Year's Eve",
+          "start_on": "2026-12-31",
+          "end_on": "2026-12-31",
+          "free": false,
+          "cost_note": "Tickets are on sale, but the pages we read (Dec 11) list no 2026 price; check the ticket page before you go.",
+          "kids": [
+            "Family-friendly Day Party: six stages, one ticket for all of them; kids' performers and hands-on activities (per The Zebra)",
+            "Magician Mike Rose at the Little Theatre of Alexandria, shows 3 to 7:30 p.m., ticketed by showtime (per The Zebra)",
+            "Our tip: the 8 p.m. fireworks suit small kids better than midnight"
+          ],
+          "extra": "Evening music and magic shows (The Lyceum, American Legion, Little Theatre) are ticketed separately by venue and showtime, per The Zebra.",
+          "watch": "The 2026 pages we read give no stroller, parking or transit notes, and don't say whether watching the fireworks needs a ticket.",
+          "observed_on": "2026-12-11",
+          "sources": [
+            {
+              "label": "First Night Alexandria (stored copy Dec 11)",
+              "url": "https://firstnightalexandria.org"
+            },
+            {
+              "label": "Visit Alexandria: First Night 2026 (read Dec 11)",
+              "url": "https://visitalexandria.com/events/first-night-alexandria/"
+            },
+            {
+              "label": "The Zebra: tickets on sale, Dec 5 (schedule)",
+              "url": "https://thezebra.org/2026/12/05/first-night-alexandria-2026-tickets-new-years-eve/"
+            }
+          ]
         }
       ],
       "snow_links": [
