@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-10 transactions=19
-run: none
+run: {id: 2026-12-11T00:03Z, started_at: 2026-12-11T00:03Z}
 last_public_release: b5d6ff6a 12-10 23:4xZ: G13 rank 37 Windham $45 kid ticket no longer labelled "Kids ski free" (live)
 active: none
 
