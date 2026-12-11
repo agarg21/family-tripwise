@@ -6,8 +6,8 @@
       "source_sig": "d3df1a793506eadd",
       "status": "ok",
       "headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
-      "signal_hash": "28747a7bbdbcc3dc93ebd12d0b3e0377",
-      "set_hash": "f4a7a2c5f9e71ef2dcfbf42634e9e064",
+      "signal_hash": "3222e51b70f7f7f819e5b4934b2a8111",
+      "set_hash": "ba0a1bb202a226a62addf089b4d8276d",
       "signal": [
         "Enjoy special perks and savings made just for Crown & Anchor Society members. Offers ends Jan 4, 2027.",
         "Redeem cruise credit",
@@ -16,16 +16,15 @@
         ", and provides 60% off the cruise fare of the second guest booked in the same stateroom as the first, full fare paying guest.",
         "Free 3rd & 4th",
         "and provides $0 cruise fare on third and fourth guests. Taxes, fees, and port expenses are additional and apply to all guests.",
-        "$800 Savings",
+        "$100 Short Getaway Kicker",
+        "and provides instant savings, varying by stateroom category booked, sailing length as follows: 5 nights or less, savings of as follows: $25 USD for Interior, O…",
         ", and provides an instant savings per stateroom, varying by stateroom category booked, sailing length as follows: 5 nights or less, savings of $125 USD for Ins…",
-        "BOGO60, Free 3rd & 4th, and $800 Savings",
-        "are combinable with each other as well as promotional OBCs, Next Cruise offers, instant savings, restricted discounts (for example, Seniors, Residents, Militar…",
-        "BOGO60, and Free 3rd & 4th,",
-        "BOGO60, Free 3rd & 4th, and"
+        "BOGO60, Free 3rd & 4th, $100 Short Getaway Kicker",
+        "are combinable with each other, as well as promotional OBCs, Next Cruise offers instant savings, restricted discounts (for example, Seniors, Residents, Militar…"
       ],
-      "line_hashes": "3e6590f8 93cf0bbb 2c8978ef 1a4e31ee 80488761 b8e6d519 3ca2678a 13b0391a 831c72e8 ac6086ef d8da8387 4d357ce6 fcbc4b40 53261a84 3232e6c7 3394a2d9 74ac894b 9fb3fdf5 50018a15 a29697e4 d9833c08 bd6f2774 c258f2e8 1a30c8f7 88c1465e b3216e06 c8acd7ce e5aa3f9a 07674471 e184415f 66eba39e ad03c09d b558db64 29fc4b43 88a7ee38 5a5c4160 20111022 812f0bd2 d5b151d1",
+      "line_hashes": "3e6590f8 93cf0bbb 2c8978ef 1a4e31ee 80488761 b8e6d519 3ca2678a 81b37ee3 043f49b6 831c72e8 4f969abd 35e9c012 75ed8dd9 c906c2bf 50018a15 a29697e4 d9833c08 bd6f2774 3232e6c7 3394a2d9 74ac894b 9fb3fdf5 c258f2e8 1a30c8f7 76254cad 88c1465e b3216e06 c8acd7ce e5aa3f9a e184415f 66eba39e ad03c09d b558db64 29fc4b43 88a7ee38 5a5c4160 20111022 812f0bd2 d5b151d1",
       "first_seen_at": "2026-10-29T18:59:45.734Z",
-      "changed_at": "2026-12-10T09:47:35.184Z"
+      "changed_at": "2026-12-11T21:01:53.313Z"
     },
     "great-wolf-deals": {
       "url": "https://www.greatwolf.com/deals",
@@ -378,8 +377,8 @@
       "source_sig": "2aa6730b6f942847",
       "status": "ok",
       "headline": "Atlantis Bahamas Special Offers",
-      "signal_hash": "df42da4ee34753c666f86012bff88693",
-      "set_hash": "56caa659c10d57b33554ed4a9b09739a",
+      "signal_hash": "e8504db800bc8bf610bc4e9e566cb296",
+      "set_hash": "00527b43b9308eb09e721c83f997ae9d",
       "signal": [
         "Unwrap Holiday Savings:",
         "Save up to 30% + Enjoy up to $500 in Resort Credits.",
@@ -390,12 +389,11 @@
         "Save Up to 30% at The Cove and a $300 resort credit",
         "Flight + Hotel: Save Up to 40% + Complimentary Daily Breakfast for Two",
         "Book your flight and hotel together through Atlantis and enjoy up to 40% savings, plus complimentary daily breakfast for two, so every morning in paradise star…",
-        "Worry Free Hurricane Guarantee",
-        "Holiday Savings"
+        "Worry Free Hurricane Guarantee"
       ],
-      "line_hashes": "2af81e38 c95daace 1016c81a cd95b1bb d1c7f69c 35fde5e9 1e90f156 e0705f92 4ed9c925 31baef5c 1f5e28bc",
+      "line_hashes": "2af81e38 c95daace 1016c81a cd95b1bb d1c7f69c 35fde5e9 1e90f156 e0705f92 4ed9c925 31baef5c",
       "first_seen_at": "2026-10-29T18:59:59.192Z",
-      "changed_at": "2026-12-09T05:55:04.456Z"
+      "changed_at": "2026-12-11T21:02:07.875Z"
     },
     "atlantis-cyber-sale": {
       "url": "https://www.atlantisbahamas.com/offers/cyber-sale",
