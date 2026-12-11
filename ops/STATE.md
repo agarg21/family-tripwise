@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-11 transactions=2
-run: {id: 2026-12-11T07:04Z, started_at: 2026-12-11T07:04Z}
+run: none
 last_public_release: 67db566b 12-11 06:4xZ: G13 Orlando things-to-do Mennello + Leu re-read (live)
 active: none
 
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 in 12-10 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-11 07:04Z holds only (no site change): Club Med re-read Dec 11, footnotes now give kids 4-11 50% off / 12-15 20% off + 8 resorts; still unpriced, rebuild waits O56 (HOLDS Dec 18). Stratton opening page: no slip, no change. NEXT: G13 live audit (hotel July facts re-reads from Dec 15-16), Muse 12-11 when posted.
 - 12-11 06:04Z G13 hold Orlando things-to-do (live 67db566b): Mennello + Leu re-read Dec 11: prices unchanged, no tax/fee wording (labels kept); past Leu free day Dec 7 dropped from table + detail (next Jan 4, hold before then); Mennello holiday list flagged 2021-22. Integrity PASS_WITH_P3 (cycle 2), persona 4.08, design 4.0. NEXT: Six Flags FT/GAm Daily Tickets from Dec 12; G16 calendar/holds; Club Med only if O56 yes.
 - 12-11 05:04Z G09w holds Six Flags FT + Great America Gold-at-Silver (live 49dd4c17): passes pages re-read (FT stored copy Dec 10, GAm Dec 11): $90/$89 unchanged, no end date; Gold now lists free parking (chips "Free parking listed"), listed to Dec 17/18. NYC Parks wreaths: event pages client_error again, Arsenal page 2017 copy: hold closed, no card. Integrity PASS (cycle 2), persona FT 4.00 / GAm 4.27, design 4.14. NEXT: Club Med re-read only if O56 yes; Daily Tickets FT/GAm from Dec 12; G16 calendar/holds.
-- 12-11 04:05Z G13 step 2 NYC things-to-do with kids (live 60768eb7): lede 31->30 words ('One big outing daily'), same facts. Trend flag t-befe674c14 (Sanford housing party) closed, no public change. Integrity PASS_WITH_P3, persona 3.92 guide (clarity 4/4/4), design 4.0. NEXT: NYC Parks wreaths + Club Med re-reads (from Dec 11 ET); Busch Gardens passes inlinks once a Fun Card re-read shows a live offer.
