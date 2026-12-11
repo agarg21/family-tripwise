@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-11 transactions=10
-run: {id: 2026-12-11T17:04Z, started_at: 2026-12-11T17:04Z}
-last_public_release: 252cfcf3 12-11 16:3xZ: G16 DC First Night Alexandria NYE card (live)
+today: 2026-12-11 transactions=11
+run: none
+last_public_release: 27d1efd75 12-11 17:4xZ: G16 NYC Christmas Spectacular re-read + news line (live)
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 in 12-10 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-11 17:04Z G16 trend t-6efed72318 (live 27d1efd75): NYC Christmas Spectacular card re-read Dec 11 (rockettes.com show/calendar/FAQ: new tap number "Ring", box office no service charges Mon-Sat noon-6, all sales final, drones; no price) + news line to Dec 18. Rockefeller tree 5 a.m.-midnight is a lead for the Dec 12 re-read. Integrity PASS_WITH_P3, persona 4.0, design 4.0. NEXT: trend flag t-6a7f95e79d (SA La Pastorela Folklorica); Muse 12-11 when posted.
 - 12-11 16:05Z G16 trend t-b0147a4657 (live 252cfcf3): DC Christmas page First Night Alexandria card + news line to Dec 31 (Visit Alexandria Dec 11: Thu Dec 31, six-stage Day Party one ticket, city fireworks 8 p.m. + midnight; Day Party noon-5 and magician per The Zebra; 2026 price not readable: check live). Flags closed: rocking horse (on NYC page, Dec 6), Congo Falls (no trip fact). Integrity PASS_WITH_P3 (cycle 2), persona 4.08, design 4.0. NEXT: flag t-6efed72318 (Mommy Poppins NYC itinerary: likely lead-only); Muse 12-11 when posted.
 - 12-11 15:04Z G16 trend t-3137f0ca15 (live 3e0184d7): Chicago Maggie Daley Skating Ribbon card (park page read Dec 11: Nov 13-Mar 7, 2-hour sessions, $17/$21 each online with skates ≈ $68-$84 for 4, no strollers, fewer Christmas Eve/Day sessions) + news line to Dec 20; McCormick card re-read (Choose Chicago Dec 11: reservations required). Lead's 'rinks open Friday' delay not on either official page (chicago.gov client_error): not used. Integrity PASS_WITH_P3 (cycle 2), persona 4.0 guide, design 4.0. NEXT: 3 new trend flags (NYC rocking horse, NYC-area town, SA Congo Falls); Muse 12-11 when posted.
-- 12-11 14:04Z G16 row 10 (live b613018d): Discovery Museum (Acton) Bessie's Rockin' Noon Year's Eve read Dec 11: Thu Dec 31 10-noon, free with admission ($19 a person, under 1 free; ≈ $76 for 4 estimate). Boston card + news line; generator paid_mode_min (Boston 2): one priced card shows as a 'Priced:' answer bullet, not a cost-mode title. Integrity PASS_WITH_P3 (cycle 3), persona 3.83 guide, design 4.0. NEXT: trend flag t-3137f0ca15 (Chicago outdoor rinks open Fri, normal); Muse 12-11 when posted.
