@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-10 transactions=20
-run: none
+run: {id: 2026-12-11T01:04Z, started_at: 2026-12-11T01:04Z}
 last_public_release: 7c148834 12-11 00:3xZ: G16 trend Orlando Frontyard card (movie times, Santa all day, Dec 31 family DJ party) (live)
 active: none
 
