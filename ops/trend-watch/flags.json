@@ -1,6 +1,41 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-7b66d38ed6",
+      "city": "New York City",
+      "title": "NYC Christmas trees have shoppers pining for cheaper times",
+      "links": [
+        {
+          "outlet": "Gothamist",
+          "url": "https://gothamist.com/news/nyc-christmas-trees-have-shoppers-pining-for-cheaper-times",
+          "published": "2026-12-11T11:00Z"
+        }
+      ],
+      "first_seen": "2026-12-11T11:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:christmas,black friday"
+        ],
+        "novelty": [
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:black friday"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "black friday",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
