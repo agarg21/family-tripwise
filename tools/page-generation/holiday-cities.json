@@ -8381,7 +8381,7 @@
         {
           "id": "first-night",
           "label": "New Year's Eve",
-          "note": "free, with family activities",
+          "note": "free; early fireworks at 7 p.m.",
           "until": "2026-12-31"
         }
       ],
@@ -8752,33 +8752,55 @@
         {
           "id": "first-night",
           "name": "First Night Boston",
-          "place": "Copley Square to Boston Common",
-          "dates": "New Year's Eve, Dec 31 (the organizer's page counts down to 2027 but hasn't posted the schedule or fireworks times)",
+          "place": "Copley Square, Boston Common and the Inner Harbor",
+          "dates": "New Year's Eve, Thu Dec 31: fireworks over Boston Common at 7 p.m., harbor fireworks at midnight",
           "table_when": "New Year's Eve, Dec 31",
           "start_on": "2026-12-31",
           "end_on": "2026-12-31",
           "free": true,
           "cost_note": "Free: the organizer says no purchase is required for any First Night event.",
           "kids": [
-            "Family activities, performances and art installations, the organizer says",
-            "A procession from Copley Square to Boston Common and two fireworks shows (times not posted yet)"
+            "The 7 p.m. show is the Mugar Family Fireworks, right after the procession",
+            "Free performances; indoor shows may fill up, first come, first served",
+            "Procession at 6 p.m. from City Hall Plaza to Boston Common (the parade page shows no year)"
           ],
           "extra": "Getting there and food.",
-          "watch": "Check the full schedule closer to the date; it wasn't posted on Nov 10.",
+          "watch": "Midnight fireworks are over the Inner Harbor, late for small kids. The full schedule is linked from the organizer's schedule page.",
           "sources": [
             {
-              "label": "First Night Boston",
+              "label": "First Night Boston (stored copy Dec 10)",
               "url": "https://www.firstnightboston.org"
+            },
+            {
+              "label": "First Night fireworks",
+              "url": "https://www.firstnightboston.org/fireworks/"
+            },
+            {
+              "label": "First Night schedule",
+              "url": "https://www.firstnightboston.org/schedule/"
+            },
+            {
+              "label": "First Night parade (stored copy, date not known)",
+              "url": "https://www.firstnightboston.org/parade/"
             }
           ],
-          "observed_on": "2026-11-10",
+          "observed_on": "2026-12-11",
           "answer_when": "New Year's Eve"
         }
       ],
       "answer_free_figure": {
         "label": "Free outings for a family of 4",
         "note": "check live prices for the rest"
-      }
+      },
+      "news": [
+        {
+          "from": "2026-12-11",
+          "until": "2026-12-31",
+          "name": "First Night times posted",
+          "text": "Free on New Year's Eve. The Mugar Family Fireworks are at 7 p.m. over Boston Common; harbor fireworks at midnight.",
+          "href": "#first-night"
+        }
+      ]
     },
     "las-vegas": {
       "place": "Las Vegas",
