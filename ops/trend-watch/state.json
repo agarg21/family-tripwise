@@ -41,12 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "lca60a02cf25e": "2026-12-11T16:00Z",
-    "tf68dc7dab47d": "2026-12-11T16:00Z",
-    "l785765781d3b": "2026-12-11T16:00Z",
-    "td97805198a9b": "2026-12-11T16:00Z",
-    "l6707ba7c47b2": "2026-12-11T16:00Z",
-    "tccd1b53c8605": "2026-12-11T16:00Z",
     "l599ccc37962a": "2026-12-11T19:00Z",
     "tba8878e920b3": "2026-12-11T19:00Z",
     "l9287ceb6cddc": "2026-12-11T22:00Z",
@@ -506,10 +500,21 @@
     "ledb2c9f78d04": "2026-12-16T15:00Z",
     "t452ad6410fa9": "2026-12-16T15:00Z",
     "l76049f334090": "2026-12-16T15:00Z",
-    "t513a4505fa71": "2026-12-16T15:00Z"
+    "t513a4505fa71": "2026-12-16T15:00Z",
+    "la2dedc18f600": "2026-12-16T16:00Z",
+    "t9cab8458c69c": "2026-12-16T16:00Z",
+    "la3e97e707f4c": "2026-12-16T16:00Z",
+    "t4bd6d8000677": "2026-12-16T16:00Z",
+    "l4aaa520a7535": "2026-12-16T16:00Z",
+    "t7f85c3f7507e": "2026-12-16T16:00Z",
+    "l79dba818644b": "2026-12-16T16:00Z",
+    "teb6034132a3e": "2026-12-16T16:00Z"
   },
   "recent": [
+    {"k":"79dba818644b","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/chicago-sky/2026/12/11/sky-announce-grand-opening-of-new-performance-center-in-bedford-park","h":"Sky announce grand opening of new Performance Center in Bedford Park","p":"2026-12-11T15:38Z","fs":"2026-12-11T16:04Z","t":"2026-12-11T15:38Z","s":6,"g":{"fit":["city:Chicago (local outlet)","topic:grand opening"],"novelty":["grand opening","new","published<24h"],"actionable":["place:performance center"]},"e":["performance center","bedford park"]},
+    {"k":"a2dedc18f600","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/ellicottville-ny-aspen-of-the-east-ski-town/","h":"America's 'Aspen of the East' is a 90-minute flight from NYC, with Victorian streets, night skiing and a cave spa made…","p":"2026-12-11T15:23Z","fs":"2026-12-11T16:04Z","t":"2026-12-11T15:23Z","s":6,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"6b49feeedf19","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/world-biggest-rocking-horse-herald-square/","h":"The 'world's biggest rocking horse' is in Herald Square: climb aboard for $30 per group, with a souvenir photo or GIF","p":"2026-12-11T15:02Z","fs":"2026-12-11T15:04Z","t":"2026-12-11T15:02Z","s":6,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["published<24h"],"actionable":["place:herald square","price:$3"]},"b":["instagram"],"e":["herald square","herald holiday fair"],"f":"t-9edbd11d1a","pr":"normal"},
+    {"k":"a3e97e707f4c","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/early-addition-birkenstock-stock-rocked","h":"Early Addition: Birkenstock stock rocked","p":"2026-12-11T15:00Z","fs":"2026-12-11T16:04Z","t":"2026-12-11T15:00Z","s":3,"g":{"fit":["city:New York City (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"e6c9d988bc17","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/orlando-health-lake-mary-hospital-begins-construction-new-nicu/XGP6CUWPY5CZTFYIGVVTNBKIGA/","h":"Orlando Health Lake Mary Hospital begins construction on new NICU","p":"2026-12-11T14:58Z","fs":"2026-12-11T15:04Z","t":"2026-12-11T14:58Z","s":6,"g":{"fit":["city:Orlando","family:families"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"31608b111faf","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/11/jazz-got-me-here-brings-tiny-desk-vibes-to-drip-collective/","h":"Jazz Got Me Here Brings 'Tiny Desk' Vibes To Drip Collective","p":"2026-12-11T14:46Z","fs":"2026-12-11T15:04Z","t":"2026-12-11T14:46Z","s":4,"g":{"fit":["city:Chicago (local outlet)","topic:pop up"],"novelty":["published<24h"],"actionable":["date:sunday"]}},
     {"k":"ffbb75c8f26a","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/old-town-alexandria-christmas-market-nyc-getaway/","h":"This quaint waterfront town 4 hours from NYC is ranked among America's best winter holiday destinations; with cobblesto…","p":"2026-12-11T14:40Z","fs":"2026-12-11T15:04Z","t":"2026-12-11T14:40Z","s":8,"g":{"fit":["city:New York City","topic:holiday,christmas market,holidays"],"novelty":["returns","2026","published<24h"],"actionable":["date:saturday","price:free"]},"f":"t-b0147a4657","pr":"normal"},
@@ -530,9 +535,6 @@
     {"k":"72e546472f98","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/queens-school-workers-worried-after-going-2-months-without-pay/","h":"Queens school workers worried after going 2 months without pay","p":"2026-12-11T04:21Z","fs":"2026-12-11T10:04Z","t":"2026-12-11T04:21Z","s":6,"g":{"fit":["city:New York City","topic:holidays"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"36242cbfbb6c","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/11/san-antonio-family-seeks-answers-after-deadly-hit-and-run/","h":"San Antonio family seeks answers after deadly hit-and-run","p":"2026-12-11T03:21Z","fs":"2026-12-11T10:04Z","t":"2026-12-11T03:21Z","s":4,"g":{"fit":["city:San Antonio","family:family"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"1880c71060fe","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/sanford-supportive-housing-holiday-party-warley-park/74670115","h":"Holiday party warms hearts at Sanford community made for those coming out of homelessness","p":"2026-12-11T02:55Z","fs":"2026-12-11T03:04Z","t":"2026-12-11T02:55Z","s":9,"g":{"fit":["city:Orlando","family:families","topic:holiday"],"novelty":["first","published<24h"],"actionable":["place:warley park"]},"e":["warley park"],"f":"t-befe674c14","pr":"normal"},
-    {"k":"cbf05a717892","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/11/deputies-respond-to-walt-disney-world-after-security-officer-gets-shoved/","h":"Deputies respond to Walt Disney World after security officer gets shoved","p":"2026-12-11T02:38Z","fs":"2026-12-11T03:04Z","t":"2026-12-11T02:38Z","s":6,"g":{"fit":["city:Orlando","topic:disney"],"novelty":["published<24h"],"actionable":["place:walt disney world","price:ticket"]},"d":1,"e":["walt disney world","ticket center"]},
-    {"k":"80966fe421e1","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/11/too-good-to-be-true-experts-warn-of-ai-driven-scams-as-holiday-online-shopping-ramps-up/","h":"'Too good to be true': Experts warn of AI-driven scams as holiday online shopping ramps up","p":"2026-12-11T02:09Z","fs":"2026-12-11T03:04Z","t":"2026-12-11T02:09Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"36a4ed3d6876","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/11/why-our-lady-of-guadalupe-holds-such-deep-meaning-for-generations-of-san-antonians/","h":"Why Our Lady of Guadalupe holds such deep meaning for generations of San Antonians","p":"2026-12-11T01:49Z","fs":"2026-12-11T03:04Z","t":"2026-12-11T01:49Z","s":4,"g":{"fit":["city:San Antonio","family:family"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"fabcaf254bc2","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/bbb-holiday-scams-warning/74669641","h":"The '12 scams of the holidays' and how to avoid them","p":"2026-12-11T00:23Z","fs":"2026-12-11T03:04Z","t":"2026-12-11T00:23Z","s":3,"g":{"fit":["city:Orlando (local outlet)","topic:holidays"],"novelty":["published<24h"],"actionable":[]}}
+    {"k":"cbf05a717892","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/11/deputies-respond-to-walt-disney-world-after-security-officer-gets-shoved/","h":"Deputies respond to Walt Disney World after security officer gets shoved","p":"2026-12-11T02:38Z","fs":"2026-12-11T03:04Z","t":"2026-12-11T02:38Z","s":6,"g":{"fit":["city:Orlando","topic:disney"],"novelty":["published<24h"],"actionable":["place:walt disney world","price:ticket"]},"d":1,"e":["walt disney world","ticket center"]}
   ]
 }
