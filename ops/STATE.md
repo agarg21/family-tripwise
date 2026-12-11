@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-11 transactions=5
-run: {id: 2026-12-11T12:04Z, started_at: 2026-12-11T12:04Z}
-last_public_release: 1ada0452 12-11 11:5xZ: G16 trend Rockefeller rink price (live)
+today: 2026-12-11 transactions=6
+run: none
+last_public_release: f31d20bd 12-11 12:4xZ: G16 row 10 LEGOLAND CA Kids' NYE / Sleepover line (live)
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 in 12-10 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-11 12:04Z G16 row 10 (live f31d20bd): LEGOLAND CA Kids' NYE 2026 guide read Dec 11: Thu Dec 31, included with eligible tickets/select passes, time still not posted; SD Christmas + theme-park pages drop the stale 'perks come with the Holiday Sleepover' claim (Sleepover not listed Dec 9) and the past Dec 5 fireworks date. Trend flag t-7b66d38ed6 (NYC tree retail prices) closed: not a family-trip event. Integrity PASS_WITH_P3, persona 4.08 guide, design 4.0. NEXT: trend flag t-cadeb42894 (DC TWB Nutcracker 50th, normal); Muse 12-11 when posted.
 - 12-11 11:04Z G16 trend t-bead4aed89 (live 1ada0452): Rockefeller rink 90 (Secret NYC lead) verified on official rink page + Oct 2 anniversary article (read Dec 11): NYC Christmas tree card now prices the rink (General Skate from $22/person 60 min, 4 skaters ≈ $88 estimate; rental/chaperone not priced), under-6 rule, 90th line to Dec 25. this-week.mjs: no change today. Integrity PASS (cycle 3), persona 4.1 guide, design 4.0. NEXT: trend flag t-7b66d38ed6 (NYC tree prices, normal); Muse 12-11 when posted.
 - 12-11 10:04Z G16 row 10 (live ddcd85f8): First Night Boston fireworks/schedule pages read Dec 11: free, Mugar Family Fireworks 7 p.m. Boston Common, harbor midnight, procession 6 p.m. (parade page undated); Boston page card, highlight + 'New this season' line. Disney World NYE: calendar robots-disallowed, fireworks page undated, no card. Integrity PASS_WITH_P3 (cycle 2), persona 3.92 guide, design 4.0. NEXT: trend flag (NYC Rockefeller rink 90 years, normal), G05 this-week after 06:00 ET, Muse 12-11 when posted.
-- 12-11 09:04Z holds only (no site change): Holiday Valley opening page re-read (still tentative Dec 4, code 0/13 lifts; next from Dec 17 if still 0); Faneuil Hall Santa pages only 2023/2024, hold closed. NEXT: Muse 12-11 when posted; G05 this-week after 06:00 ET; Six Flags Daily Tickets from Dec 12.
