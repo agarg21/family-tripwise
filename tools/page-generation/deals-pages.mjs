@@ -511,7 +511,7 @@ function dealCheckPageV2(checks, check, today, ended) {
             <p class="eyebrow deal-context">${e(v.context)}</p>
             <h1>${ended ? (check.deadline_stated === false ? "No longer listed: " : "Ended: ") : ""}${e(v.headline)}</h1>${!ended && (v.spend_save || v.spend_missing) ? `
             ${v3 && bigBox ? `<div class="ss-with-big">${spendSaveCard(check, today)}${bigBox}</div>` : spendSaveCard(check, today)}` : ""}
-            ${ended ? "" : `<ul class="deal-chips" aria-label="Key terms"><li class="deal-chip-verdict deal-verdict-${e(s.verdict)}">${e(v.verdict_pill ?? VERDICT_TEXT[s.verdict])}</li><li>${check.deadline_stated === false && v.saver_flag ? `${e(v.saver_flag)} · no end date posted` : `${e(deadlineLabel(check))} ${e(longDate(check.expires_on))}`}${check.deadline_stated === false ? "" : (v.date_note_short ? ` (${e(v.date_note_short)})` : dateNote(check))}</li>${v.chips.slice(0, HERO_CHIPS).map((x) => `<li>${e(x)}</li>`).join("")}</ul>`}
+            ${ended ? "" : `<ul class="deal-chips" aria-label="Key terms"><li class="deal-chip-verdict deal-verdict-${e(s.verdict)}">${e(v.verdict_pill ?? VERDICT_TEXT[s.verdict])}</li><li>${check.deadline_stated === false && v.saver_flag ? `${e(v.saver_flag)} (not confirmed)` : `${e(deadlineLabel(check))} ${e(longDate(check.expires_on))}`}${check.deadline_stated === false ? "" : (v.date_note_short ? ` (${e(v.date_note_short)})` : dateNote(check))}</li>${v.chips.slice(0, HERO_CHIPS).map((x) => `<li>${e(x)}</li>`).join("")}</ul>`}
             ${ended ? status : ""}
             ${contributorCredit()}
           </div>
