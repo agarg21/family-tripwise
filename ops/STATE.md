@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-11 transactions=14
-run: {id: 2026-12-11T21:04Z, started_at: 2026-12-11T21:04Z}
+today: 2026-12-11 transactions=15
+run: none
 last_public_release: 3a7876c1 12-11 19:5xZ: G16 LV Bellagio Conservatory card + Oasis/Ethel M re-reads (live)
 active: none
 
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 in 12-10 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-11 21:04Z G09w flags closed (no page change): RC terms (last read Dec 5) and Atlantis specials (Dec 9) inside the weekly re-read limit; leads ($100 Short Getaway Kicker replaces $800 Savings; Holiday Savings gone from Atlantis index) logged in docs/research/deal-checks-2026-12-11-rc-atlantis-flags.md and HOLDS (RC from Dec 12, Atlantis from Dec 16). Nothing live named either offer. NEXT: RC terms re-read Dec 12; Muse 12-11 when posted; G16 calendar / G13 step 2.
 - 12-11 20:03Z G16 trend t-ed849ea57f closed (no page change): Amtrak Ethan Allen route page read Dec 11 (daily NYC-Rutland-Burlington, 7 h 34 min, no fares shown); Secret NYC $66 unobservable; route already on Killington/Okemo/Stowe pages. NEXT: no trend/deal flags pending; Muse 12-11 when posted; G16 calendar row 10 NYE re-searches from Dec 14 / G13 step 2.
 - 12-11 19:05Z G16 row 7 LV (live 3a7876c1): Bellagio Conservatory 'Postcards from Christmas' card (LVCVA Nov 20 release read Dec 11: free, 24/7 to Jan 2; mgmresorts unsearchable) + 'Free, any hour' highlight + Dec 24/25 open lines (Bellagio, Oasis); Oasis $30 + Ethel M $3 re-read Dec 11 (prices had hidden Dec 10; LVCVA's Oasis Jan 17/$15 is wrong/locals-only, not used). Integrity PASS_WITH_P3, persona 4.08, design 3.86 (D34). NEXT: trend flag t-ed849ea57f (NYC-Vermont train $66; normal); Muse 12-11 when posted.
-- 12-11 18:04Z G16 trend t-6a7f95e79d (live 5eadded04): SA La Pastorela Folklórica card + news line to Dec 20 (The Carver calendar read Dec 11: Tue Dec 15 6:30, Sun Dec 20 6 p.m., Jo Long Theatre, no price; Observer $17 not used). Integrity PASS (cycle 2), persona 4.17, design 4.14. NEXT: no trend/deal flags pending; Muse 12-11 when posted; G16 calendar rows / G13 step 2.
