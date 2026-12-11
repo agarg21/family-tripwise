@@ -41,12 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l9287ceb6cddc": "2026-12-11T22:00Z",
-    "tc7f878b85e59": "2026-12-11T22:00Z",
-    "lc4447200a566": "2026-12-11T22:00Z",
-    "t7d6feec127ce": "2026-12-11T22:00Z",
-    "ld304b630de94": "2026-12-11T22:00Z",
-    "t093693d88c00": "2026-12-11T22:00Z",
     "lbd5de281b07c": "2026-12-12T00:00Z",
     "t88df78d816f8": "2026-12-12T00:00Z",
     "l9ef248685367": "2026-12-12T00:00Z",
@@ -532,9 +526,25 @@
     "lc52ac788f28f": "2026-12-16T21:00Z",
     "t37573f8f1e02": "2026-12-16T21:00Z",
     "l71d3158972cd": "2026-12-16T21:00Z",
-    "t262eeac83868": "2026-12-16T21:00Z"
+    "t262eeac83868": "2026-12-16T21:00Z",
+    "lc3ce75173562": "2026-12-16T23:00Z",
+    "tf6a7452ef931": "2026-12-16T23:00Z",
+    "l30d5f18ccbce": "2026-12-16T23:00Z",
+    "t8543699e76f4": "2026-12-16T23:00Z",
+    "l46d53a7b02d5": "2026-12-16T23:00Z",
+    "teb719c54ec1a": "2026-12-16T23:00Z",
+    "lbeab426f9406": "2026-12-16T23:00Z",
+    "t65e81b5a4538": "2026-12-16T23:00Z",
+    "ldd1f8a177db5": "2026-12-16T23:00Z",
+    "tf41351f43087": "2026-12-16T23:00Z",
+    "l5c4710a922ea": "2026-12-16T23:00Z",
+    "t2c359af21171": "2026-12-16T23:00Z"
   },
   "recent": [
+    {"k":"dd1f8a177db5","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/arts/the-20-best-places-to-see-christmas-lights-in-orlando-in-2026/","h":"The 20 best places to see Christmas lights in Orlando in 2026","p":"2026-12-11T22:58Z","fs":"2026-12-11T23:04Z","t":"2026-12-11T22:58Z","s":6,"g":{"fit":["city:Orlando","topic:christmas lights,holiday,lights"],"novelty":["2026","published<24h"],"actionable":[]}},
+    {"k":"c3ce75173562","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/rockefeller-center-vs-london-christmas-tree-lightings/","h":"Rockefeller Center vs London Christmas tree lightings","p":"2026-12-11T22:47Z","fs":"2026-12-11T23:04Z","t":"2026-12-11T22:47Z","s":7,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["first","published<24h"],"actionable":["place:rockefeller center"]},"e":["rockefeller center"],"f":"t-b810c67754","pr":"normal"},
+    {"k":"beab426f9406","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/thrift-store-holiday-gifts-on-a-budget/74681081","h":"Free and thrifty gifts to not break the bank | Consumer Reports:","p":"2026-12-11T21:55Z","fs":"2026-12-11T23:04Z","t":"2026-12-11T21:55Z","s":4,"g":{"fit":["city:Orlando (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":["price:free"]}},
+    {"k":"5c4710a922ea","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/food-drink/flavor/san-antonios-best-places-to-get-tamales-for-the-2026-holiday-season/","h":"San Antonio's best places to get tamales for the 2026 holiday season","p":"2026-12-11T21:08Z","fs":"2026-12-11T23:04Z","t":"2026-12-11T21:08Z","s":6,"g":{"fit":["city:San Antonio","topic:holiday,christmas"],"novelty":["new","first","2026","published<24h"],"actionable":[]}},
     {"k":"5d26d5f95caf","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/astor-family-feud-behind-the-empire-state-building/","h":"Astor family feud behind the Empire State Building","p":"2026-12-11T21:00Z","fs":"2026-12-11T21:04Z","t":"2026-12-11T21:00Z","s":6,"g":{"fit":["city:New York City","family:family"],"novelty":["first","published<24h"],"actionable":[]}},
     {"k":"e957583400c6","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/chicago-first-snow-next-week-december-14-2026/","h":"Could Chicago see its first snow of the season next week? Here's what the forecast says","p":"2026-12-11T21:00Z","fs":"2026-12-11T21:04Z","t":"2026-12-11T21:00Z","s":6,"g":{"fit":["city:Chicago","topic:snow"],"novelty":["first","published<24h"],"actionable":[]}},
     {"k":"71d3158972cd","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/stranger-things-candlelight-concerts-coming-orlando-museum-art/JZVUERV2NVBXHMEAHIQMJD5JMQ/","h":"'Stranger Things' Candlelight concerts coming to Orlando Museum of Art","p":"2026-12-11T20:42Z","fs":"2026-12-11T21:04Z","t":"2026-12-11T20:42Z","s":5,"g":{"fit":["city:Orlando","topic:museum"],"novelty":["published<24h"],"actionable":["place:orlando museum"]},"e":["orlando museum"]},
@@ -553,10 +563,6 @@
     {"k":"e6c9d988bc17","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/orlando-health-lake-mary-hospital-begins-construction-new-nicu/XGP6CUWPY5CZTFYIGVVTNBKIGA/","h":"Orlando Health Lake Mary Hospital begins construction on new NICU","p":"2026-12-11T14:58Z","fs":"2026-12-11T15:04Z","t":"2026-12-11T14:58Z","s":6,"g":{"fit":["city:Orlando","family:families"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"31608b111faf","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/11/jazz-got-me-here-brings-tiny-desk-vibes-to-drip-collective/","h":"Jazz Got Me Here Brings 'Tiny Desk' Vibes To Drip Collective","p":"2026-12-11T14:46Z","fs":"2026-12-11T15:04Z","t":"2026-12-11T14:46Z","s":4,"g":{"fit":["city:Chicago (local outlet)","topic:pop up"],"novelty":["published<24h"],"actionable":["date:sunday"]}},
     {"k":"ffbb75c8f26a","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/old-town-alexandria-christmas-market-nyc-getaway/","h":"This quaint waterfront town 4 hours from NYC is ranked among America's best winter holiday destinations; with cobblesto…","p":"2026-12-11T14:40Z","fs":"2026-12-11T15:04Z","t":"2026-12-11T14:40Z","s":8,"g":{"fit":["city:New York City","topic:holiday,christmas market,holidays"],"novelty":["returns","2026","published<24h"],"actionable":["date:saturday","price:free"]},"f":"t-b0147a4657","pr":"normal"},
-    {"k":"edb2c9f78d04","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/florida-ranks-second-nation-businesses-without-paid-employees/DMKYDL4ZNZANXFB4U6CHZQ47BQ/","h":"Florida ranks second in nation for businesses without paid employees","p":"2026-12-11T14:40Z","fs":"2026-12-11T15:04Z","t":"2026-12-11T14:40Z","s":3,"g":{"fit":["city:Orlando (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"76049f334090","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/zoo-year-gorillas-new-memories-national-recognition-san-antonio-congo-falls-gorilla-habitat-anniversary-enrichment-training-holiday-family-wildlife/273-cb339264-d20d-427a-890c-ea74d2be6ee4","h":"San Antonio Zoo celebrates one year of Congo Falls with holiday decor and a national award","p":"2026-12-11T14:32Z","fs":"2026-12-11T15:04Z","t":"2026-12-11T14:32Z","s":7,"g":{"fit":["city:San Antonio","topic:zoo,holiday"],"novelty":["first","published<24h"],"actionable":["place:san antonio zoo"]},"e":["san antonio zoo"],"f":"t-9221e548d4","pr":"normal"},
-    {"k":"5cd8c0041440","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/11/warm-weather-slowed-the-start-of-chicagos-ice-skating-season-but-outdoor-rinks-open-friday/","h":"Warm Weather Slowed The Start Of Chicago's Ice Skating Season, But Outdoor Rinks Open Friday","p":"2026-12-11T13:44Z","fs":"2026-12-11T14:04Z","t":"2026-12-11T13:44Z","s":7,"g":{"fit":["city:Chicago","topic:ice skating"],"novelty":["this year","this season","published<24h"],"actionable":["date:friday"]},"f":"t-3137f0ca15","pr":"normal"},
-    {"k":"f833835024af","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/deputies-searching-for-mom-toddler-last-seen-in-october/85-d4e887f0-0957-4c71-aff4-53d9703b269e","h":"Deputies searching for mom, toddler last seen in October","p":"2026-12-11T13:43Z","fs":"2026-12-11T14:04Z","t":"2026-12-11T13:43Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","family:toddler"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"76c7112f257f","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/letters-to-the-editor/2026/12/11/christmas-holidays-polystyrene-styrofoam-home-based-businesses-shooting-bears-nicor-gas-flock","h":"Chicago can't be beat during winter holidays","p":"2026-12-11T12:00Z","fs":"2026-12-11T12:04Z","t":"2026-12-11T12:00Z","s":4,"g":{"fit":["city:Chicago","topic:holidays"],"novelty":["published<24h"],"actionable":[]}}
+    {"k":"edb2c9f78d04","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/florida-ranks-second-nation-businesses-without-paid-employees/DMKYDL4ZNZANXFB4U6CHZQ47BQ/","h":"Florida ranks second in nation for businesses without paid employees","p":"2026-12-11T14:40Z","fs":"2026-12-11T15:04Z","t":"2026-12-11T14:40Z","s":3,"g":{"fit":["city:Orlando (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}}
   ]
 }
