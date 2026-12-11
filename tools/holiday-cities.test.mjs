@@ -275,7 +275,9 @@ test("Las Vegas: family figures follow published prices; the unpriced forest say
   const main = holidayCityPage("las-vegas", data, "2026-11-10").match(/<main[\s\S]*<\/main>/)[0];
   assert.match(main, /≈ \$12 to \$120/);
   assert.match(main, /id="magical-forest"[\s\S]*?Check live/);
-  assert.doesNotMatch(holidayCityPage("las-vegas", data, "2026-12-22").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
+  // Garden and rink prices re-read Dec 11 (fresh to Jan 10); both outings end by Jan 4, Glittering Lights' Nov 21 price hid Dec 21.
+  assert.match(holidayCityPage("las-vegas", data, "2026-12-22"), /≈ \$12 to \$120/);
+  assert.doesNotMatch(holidayCityPage("las-vegas", data, "2027-01-05").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
 });
 
 test("seo_title overrides stay at 60 characters or fewer and keep the city's Christmas-with-kids query", () => {
@@ -739,13 +741,21 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   const lvSection = holidayCityPage("las-vegas", data, "2026-12-01").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
   assert.match(lvSection, /Closed Fri Dec 25:<\/strong> <a href="#ethel-m-cactus-garden">[^\n]*#magical-forest">[^<]*<\/a> \(not on its date list\)\./);
   assert.match(lvSection, /#ethel-m-cactus-garden">Ethel M Cactus Garden<\/a>: open to 8 p\.m\./);
-  assert.match(lvSection, /as we read them, Nov 10 to Nov 11;/);
+  assert.match(lvSection, /as we read them, Nov 10 to Dec 11;/);
+  // Bellagio Conservatory (LVCVA release, 24/7 to Jan 2) and Oasis rink (Dec 11 read) are confirmed open Dec 25.
+  assert.match(lvSection, /Open Fri Dec 25:<\/strong><ul><li><a href="#bellagio-conservatory">Bellagio Conservatory<\/a>: open 24 hours[^<]*<\/li><li><a href="#oasis-ice-rink">Oasis Ice Rink<\/a>: 2 p\.m\. to 2 a\.m\./);
   assert.doesNotMatch(lvSection, /#summerlin-parade|\$\d/);
-  // unknown_inline: no outing is confirmed open Dec 25, so the unknowns are a visible line, not a collapsed list.
-  assert.match(lvSection, /Might be open Thu Dec 24 and Fri Dec 25, check first:<\/strong> <a href="#summerlin-holidays">Rock Rink and holiday train \(Downtown Summerlin\)<\/a>[^\n]*#glittering-lights[^\n]*#enchant-las-vegas[^\n]*\(no Christmas Eve or Day hours posted\)\.<\/li>/);
-  assert.match(holidayCityPage("las-vegas", data, "2026-12-25"), /Might be open Fri Dec 25, check first:[^\n]*\(no Christmas hours posted\)/);
+  // unknown_inline: with no outing confirmed open Dec 25, the unknowns are a visible line, not a collapsed list.
+  const lvNoOpenData = structuredClone(data);
+  const lvCd = lvNoOpenData.cities["las-vegas"].christmas_days;
+  lvCd.items = lvCd.items.filter((i) => i.dec25 !== "open");
+  const lvNoOpen = holidayCityPage("las-vegas", lvNoOpenData, "2026-12-01").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
+  assert.match(lvNoOpen, /Might be open Thu Dec 24 and Fri Dec 25, check first:<\/strong>[^\n]*<a href="#summerlin-holidays">Rock Rink and holiday train \(Downtown Summerlin\)<\/a>[^\n]*#glittering-lights[^\n]*#enchant-las-vegas[^\n]*\(no Christmas Eve or Day hours posted\)\.<\/li>/);
+  assert.match(holidayCityPage("las-vegas", lvNoOpenData, "2026-12-25"), /Might be open Fri Dec 25, check first:[^\n]*\(no Christmas hours posted\)/);
   assert.match(validateChristmasDays({ ...data.cities["las-vegas"], christmas_days: { ...data.cities["las-vegas"].christmas_days, unknown_inline: "yes", unknown_short: { nope: "x" } } }).join(), /unknown_inline is true or false.*unknown unknown_short nope/);
-  assert.doesNotMatch(lvSection, /<details/);
+  assert.doesNotMatch(lvNoOpen, /<details/);
+  // With confirmed-open outings, the unknowns fold into the collapsed list.
+  assert.match(lvSection, /<details[\s\S]*#glittering-lights/);
   assert.equal(holidayCityPage("las-vegas", data, "2026-12-26").includes("holiday-xmas-title"), false);
   assert.doesNotMatch(holidayCityPage("las-vegas", data, "2026-12-25"), /Christmas Eve, Thu|Closed Thu Dec 24/);
   // San Antonio: zoo (Locals Day) and The Rock (daily, no Christmas closure listed) open Dec 25; 4 Eve facts; unknown_short in the collapsed list.

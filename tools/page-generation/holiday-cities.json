@@ -9102,7 +9102,7 @@
           "cost_low": 12,
           "cost_high": 12,
           "cost_basis": "4 people at $3 each (kids 2 and up pay)",
-          "cost_read": "price checked Nov 10",
+          "cost_read": "price checked Dec 11",
           "cost_note": "Pay at the gate, cash or card; no reservations. Under 2 and 65 and over get in free. Proceeds go to Help of Southern Nevada and Three Square Food Bank.",
           "kids": [
             {
@@ -9115,11 +9115,38 @@
           "extra": "Santa photos: $35 for one print, $50 for two. A $40 Santa Express Pass (up to 6 people) books a set time.",
           "extra_stale": "Santa photos and an optional Santa Express Pass; check prices on the Ethel M page.",
           "watch": "Park in an Ethel M lot or the Smith's lot across the street; the page says cars left in the nearby business park or Roseman University lots are towed. No pets. We saw no stroller notes.",
-          "observed_on": "2026-11-10",
+          "observed_on": "2026-12-11",
           "sources": [
             {
-              "label": "Ethel M Holiday Cactus Garden",
+              "label": "Ethel M Holiday Cactus Garden (read Dec 11)",
               "url": "https://www.ethelm.com/en-us/locations/henderson-flagship/cactus-garden/holiday-cactus-garden"
+            }
+          ]
+        },
+        {
+          "id": "bellagio-conservatory",
+          "name": "Bellagio Conservatory holiday display",
+          "place": "Bellagio Conservatory & Botanical Gardens, inside Bellagio on the Strip",
+          "dates": "Open now through Sat Jan 2, 2027, 24 hours a day",
+          "start_on": "2026-11-20",
+          "end_on": "2027-01-02",
+          "table_when": "Now to Jan 2, open 24/7",
+          "answer_when": "to Jan 2",
+          "free": true,
+          "cost_note": "Free: no ticket to walk through, per the Las Vegas tourism board's holiday release.",
+          "kids": [
+            "This year's theme is \"Postcards from Christmas\": four whimsical holiday scenes",
+            "Open around the clock, so you can fit it around naps and an early dinner",
+            "Open on Christmas Eve and Christmas Day too: the release says 24/7 through Jan 2"
+          ],
+          "extra_label": "Parking",
+          "extra": "The release has no parking notes; check Bellagio's own page before you drive.",
+          "watch": "It sits inside a casino resort, so plan to walk through with kids rather than linger. The release gives no stroller, crowd or photo rules; we saw no Bellagio page we could read.",
+          "observed_on": "2026-12-11",
+          "sources": [
+            {
+              "label": "Las Vegas Convention and Visitors Authority holiday release, Nov 20, 2026 (read Dec 11)",
+              "url": "https://press.lvcva.com/news-releases/las-vegas-brings-holiday-magic-to-life-with-dazzling-displays-and-festive-experiences-all-season-lon/s/4e456f81-e3a5-4b9a-9f51-a2568b211633"
             }
           ]
         },
@@ -9164,7 +9191,7 @@
           "id": "oasis-ice-rink",
           "name": "Oasis Ice Rink at Fontainebleau",
           "place": "Fontainebleau Las Vegas, north end of the Strip",
-          "dates": "Nov 18, 2026 to Jan 4, 2027, nightly; hours vary (from 2 p.m. or 5 p.m.; check the night)",
+          "dates": "Nov 18, 2026 to Jan 4, 2027, nightly; hours vary by night (Dec 19 to 30 and Jan 1 to 2: 2 p.m. to 2 a.m.; Dec 31: 7 p.m. to 1 a.m.)",
           "start_on": "2026-11-18",
           "end_on": "2027-01-04",
           "table_when": "Nov 18 to Jan 4",
@@ -9172,23 +9199,27 @@
           "cost_high": 120,
           "cost_from": true,
           "cost_basis": "4 skaters at the $30 starting fee, skates included; plus taxes and fees",
-          "cost_read": "price checked Nov 10",
+          "cost_read": "price checked Dec 11",
           "cost_note": "Skate fees are per person; the page lists no separate child price. Bringing your own skates doesn't lower the fee.",
           "kids": [
             "Skaters must be 3 or older",
             "Under-18s skate with an adult 21 or older; every skater signs a waiver",
             {
+              "text": "Santa (Dec 24) and the Grinch (Dec 25) by the tree for photos, 6:30 to 8:30 p.m.",
+              "until": "2026-12-25"
+            },
+            {
               "text": "Tree lighting on opening night, Wed Nov 18, 5 to 7 p.m.",
               "until": "2026-11-18"
             }
           ],
-          "extra": "Taxes and fees on top of the $30 fee; fire-pit rentals from $200.",
+          "extra": "Taxes and fees on top of the $30 fee; fire-pit rentals from $200. New Year's Eve party: $50 a person with skates, plus taxes and fees.",
           "extra_stale": "Taxes and fees on top of the skate fee; fire pits rent separately.",
-          "watch": "Late sessions run to 2 a.m. on some dates, so check the night's hours. Nevada residents with ID get a cheaper late-night rate on select dates, paid at the door. Skating ends at 11:30 p.m. on New Year's Eve.",
-          "observed_on": "2026-11-10",
+          "watch": "Late sessions run to 2 a.m. on many dates, so check the night's hours. A cheaper late-night rate is for Nevada residents with ID only, paid at the door. New Year's Eve is a ticketed party night (7 p.m. to 1 a.m.); skating ends at 11:30 p.m.",
+          "observed_on": "2026-12-11",
           "sources": [
             {
-              "label": "Fontainebleau Las Vegas",
+              "label": "Fontainebleau Las Vegas rink page (read Dec 11)",
               "url": "https://www.fontainebleaulasvegas.com/experiences/oasis-ice-rink/"
             }
           ]
@@ -9455,10 +9486,24 @@
         },
         "items": [
           {
+            "id": "bellagio-conservatory",
+            "short": "Bellagio Conservatory",
+            "dec24": "open 24 hours",
+            "dec25": "open",
+            "dec25_note": "open 24 hours; the display runs 24/7 through Jan 2"
+          },
+          {
             "id": "ethel-m-cactus-garden",
             "short": "Ethel M Cactus Garden",
             "dec24": "open to 8 p.m. (shorter hours; Santa ends Dec 23)",
             "dec25": "closed"
+          },
+          {
+            "id": "oasis-ice-rink",
+            "short": "Oasis Ice Rink",
+            "dec24": "2 p.m. to 2 a.m.; Santa photos 6:30 to 8:30 p.m.",
+            "dec25": "open",
+            "dec25_note": "2 p.m. to 2 a.m.; Grinch photos 6:30 to 8:30 p.m."
           },
           {
             "id": "magical-forest",
@@ -9487,6 +9532,12 @@
           "until": "2027-01-03"
         },
         {
+          "id": "bellagio-conservatory",
+          "label": "Free, any hour",
+          "note": "open 24/7 on the Strip to Jan 2",
+          "until": "2027-01-02"
+        },
+        {
           "id": "summerlin-parade",
           "label": "No ticket listed",
           "note": "a street parade, Fri and Sat to Dec 19, 6 p.m.",
@@ -9499,7 +9550,8 @@
           "Skiing near Las Vegas with kids",
           "a snow day out, with kids' lesson ages and lift ticket prices"
         ]
-      ]
+      ],
+      "answer_free_skip_highlights": true
     }
   }
 }
