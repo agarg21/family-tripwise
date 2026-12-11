@@ -33,7 +33,9 @@ const swoNov28 = (c) => {
   return s;
 };
 const checksBeforeDec3 = checks.map((c) => (c.id === "seaworld-orlando-2027-fun-card" ? swoNov28(c) : c));
-const asOf = (day) => (day < "2026-12-03" ? checksBeforeDec3 : checks).filter((c) => lastRead(c) <= day);
+// A check is shown from its last read or score date, whichever is later.
+const shownFrom = (c) => [lastRead(c), c.score?.scored_on ?? ""].sort().at(-1);
+const asOf = (day) => (day < "2026-12-03" ? checksBeforeDec3 : checks).filter((c) => shownFrom(c) <= day);
 
 const base = {
   id: "x-deal", operator: "Operator", category: "Cruise", title: "A deal", headline: "Kids free on select dates.",
@@ -104,7 +106,8 @@ test("committed deal pages match today's render (refreshed daily by tools/this-w
 
 test("no deal page shows an unobserved family total, a build date or a firsthand claim", () => {
   for (const c of checks) {
-    const day = lastRead(c) > "2026-10-30" ? lastRead(c) : "2026-10-30";
+    const read = shownFrom(c);
+    const day = read > "2026-10-30" ? read : "2026-10-30";
     const html = dealCheckPage(asOf(day), c, day);
     if (c.v2) {
       // v2 (G11): no "Not observed" section; the unknown trip cost is one line saying what to check.

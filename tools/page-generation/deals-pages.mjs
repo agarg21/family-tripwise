@@ -809,7 +809,7 @@ export const PASS_BRANDS = [
     lead: "Each park sells its own season pass, priced per person. Here is when four passes beat day tickets for 2 adults and 2 kids.",
     visit_tip: "Count the visits you will really make before the pass ends: for one visit, a day ticket costs less or the same.",
     age_tip: "Price a pass for every family member: the pass pages show no child price or age rule. Great America's 2026 terms list a free Pre-K Pass for ages 3 to 5; check whether it applies in 2027.",
-    check_tip: "Check the processing fee (up to $9.99) and tax, the blackout dates and parking at checkout: in November, Silver listed free general parking at all three parks.",
+    check_tip: "Check the processing fee (up to $9.99) and tax, the blackout dates and parking at checkout; in December reads, the Gold cards listed free parking at all three parks.",
     description: "Six Flags pass prices at Great Adventure, Fiesta Texas and Great America: what four passes cost a family of 4 vs day tickets, and when a pass pays off."
   },
   {
