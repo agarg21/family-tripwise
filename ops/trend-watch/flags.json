@@ -1,42 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-befe674c14",
-      "city": "Orlando",
-      "title": "Holiday party warms hearts at Sanford community made for those coming out of homelessness",
-      "links": [
-        {
-          "outlet": "WESH 2 (local news)",
-          "url": "https://www.wesh.com/article/sanford-supportive-housing-holiday-party-warley-park/74670115",
-          "published": "2026-12-11T02:55Z"
-        }
-      ],
-      "first_seen": "2026-12-11T03:04Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "family:families",
-          "topic:holiday"
-        ],
-        "novelty": [
-          "first",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "place:warley park"
-        ]
-      },
-      "matched_terms": [
-        "families",
-        "holiday",
-        "first"
-      ],
-      "score": 9,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
