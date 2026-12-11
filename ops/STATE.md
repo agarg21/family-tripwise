@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-10 transactions=19
-run: {id: 2026-12-11T00:03Z, started_at: 2026-12-11T00:03Z}
-last_public_release: b5d6ff6a 12-10 23:4xZ: G13 rank 37 Windham $45 kid ticket no longer labelled "Kids ski free" (live)
+today: 2026-12-10 transactions=20
+run: none
+last_public_release: 7c148834 12-11 00:3xZ: G16 trend Orlando Frontyard card (movie times, Santa all day, Dec 31 family DJ party) (live)
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 in 12-10 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-11 00:03Z G16 trend t-4d64c92add Orlando Frontyard (live 7c148834): already carded; official pages re-read Dec 10: Sunday movies 6:30/7:45 p.m. through Dec 27, Santa all day, nightly snow, Dec 31 family NYE DJ party; flag closed. Integrity PASS_WITH_P3, persona 4.08 guide (clarity 5/4/4), design 4.14. NEXT: G13 rank 38; NYC Parks wreaths + Club Med (from Dec 11); Frontyard Dec 31 party could join Orlando NYE page.
 - 12-10 23:04Z G13 rank 37 Windham (live b5d6ff6a): $45 6 & Under ticket was filed kids_ski_free (page said "Kids ski free"/"Kids' season pass", tile "Price not listed"; hub "Kids ski free"); refiled child_day_ticket + new card_note (in person only, adult ticket/pass, $5 RFID) on card and tile; duplicate Nov 15 hand line removed. Integrity PASS_WITH_P3 c2, persona 3.83 guide (clarity 4/4/4; c1 P2 caveat hidden, fixed), design 4.0. Trend flags closed: Lehigh Gorge Santa train (Jim Thorpe PA, outside NYC scope), Chicago first-snow forecast (no event). NEXT: trend t-4d64c92add (Dr. Phillips Frontyard Holiday Festival, Orlando); G13 rank 38.
 - 12-10 22:04Z G13 rank 36 Busch Gardens passes (live e1d01a74): theme-park Christmas page "Going more than once?" linked the ended Tampa Fun Card check (expired Dec 6); generator now links the brand passes guide when a park's check has ended, past-tense label while no brand offer is open ("the last prices we saw..."), present tense if one reopens; SeaWorld check link stays to Dec 13, then seaworld-passes. Integrity PASS_WITH_P3 (c2), persona 3.67 guide (4/4/4 clarity), design 4.0. Flag t-19ef3d4f36 (nail pop-up) closed, not family. NEXT: trend flags t-5670376509 (NY Santa train, $9 kids), t-501d1cba48 (Chicago snow, likely close); NYC Parks wreaths + Club Med (from Dec 11); G13 rank 37.
-- 12-10 21:05Z G13 rank 35 Orlando Christmas (live e8e0d870): answer-box price note 35 -> 30 words ('estimate; most are starting prices; tax or parking can add more. Mickey's party (sold out) isn't in this range.'); audit long-para 1 -> 0. Integrity PASS_WITH_P3, persona 4.0 guide (clarity 5/4/4), design 4.0. P3s: Free bullet ~43 words with 5 links (chips/sub-bullets), Lake Eola in both bullets, empty left column at 1280. Trend flag t-19ef3d4f36 (Dashing Diva nail pop-up) pending: likely close, not family. NEXT: that flag; NYC Parks wreaths + Club Med (from Dec 11); G13 rank 36 Busch Gardens passes (1 inbound sitemap link).
