@@ -1573,7 +1573,7 @@ ${chicagoCity.glance(hotels, [
           <li><span class="pick-chip">Indoor pool</span> <span>Embassy Suites, Homewood, Hilton Chicago, Four Seasons, Langham; InterContinental: pool access unconfirmed, so check</span></li>
           <li><span class="pick-chip">Navy Pier or Cubs</span> <span>${esc(pick(["Sable"]))} at Navy Pier; ${esc(pick(["Hotel Zachary"]))} by Wrigley Field</span></li>
         </ul>
-        <p class="price-basis"><strong>Main catch:</strong> Google does not show the room type, so suites can cost more; parking ($60-$88 a day where listed) and destination charges at Embassy Suites and Sable can be extra; Four Seasons and Langham standard rooms may not sleep four.</p>
+        <p class="price-basis"><strong>Main catch:</strong> Google names no room; suites may cost more. Extras: parking $60-$88/day where listed; Embassy Suites and Sable destination charges. Four Seasons, Langham standard rooms may not sleep 4.</p>
       </section>
       <section class="band" id="hotel-comparison" data-glance-first>
         <div class="container">
