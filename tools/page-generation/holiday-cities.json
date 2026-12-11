@@ -1348,17 +1348,53 @@
           "id": "winter-garden-holidays",
           "name": "Winter Garden light show and Main Street stroll",
           "place": "Downtown Winter Garden, west of Orlando: City Hall, 300 W. Plant St., and South Main Street",
-          "dates": "Light show 6 to 9 p.m. on Dec 11, 12, 13, 18, 19, 20, 26 and 27, 2026; Main Street Holiday Stroll daily to Jan 3, 2027",
-          "table_when": "Light show select nights to Dec 27; stroll to Jan 3",
-          "answer_when": "to Dec 27 (light show)",
+          "dates": [
+            {
+              "text": "Light show 6 to 9 p.m. Fri to Sun through Dec 20, plus Sat Dec 26 and Sun Dec 27, 2026; Main Street Holiday Stroll all day, Dec 3 to Jan 3, 2027",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "Main Street Holiday Stroll all day, Dec 3, 2026 to Jan 3, 2027 (the light show ended Dec 27)",
+              "from": "2026-12-28",
+              "until": "2027-01-03"
+            }
+          ],
+          "table_when": [
+            {
+              "text": "Light show select nights to Dec 27; stroll to Jan 3",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "Main Street stroll to Jan 3",
+              "from": "2026-12-28",
+              "until": "2027-01-03"
+            }
+          ],
+          "answer_when": [
+            {
+              "text": "light show to Dec 27",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "Main Street stroll to Jan 3",
+              "from": "2026-12-28",
+              "until": "2027-01-03"
+            }
+          ],
           "start_on": "2026-12-03",
           "end_on": "2027-01-03",
           "free": true,
           "cost_note": "Free: the city lists the light show, the stroll and the street performers as free to attend.",
           "kids": [
-            "A light show of about 25 minutes plays on a loop at City Hall, 6 to 9 p.m., so you can arrive any time and leave early",
+            {
+              "text": "A light show of about 25 minutes plays on a loop at City Hall, 6 to 9 p.m., so you can arrive any time and leave early",
+              "until": "2026-12-27"
+            },
             "Main Street Holiday Stroll: decorated trees, photo stations and overhead lights on South Main Street, all day",
-            "Street performers on light-show nights, 6 to 9 p.m.",
+            {
+              "text": "Street performers on light-show nights, 6 to 9 p.m.",
+              "until": "2026-12-27"
+            },
             {
               "text": "Live music at the Centennial Plaza gazebo, Fri and Sat 7 to 9 p.m. through Dec 19 (city schedule)",
               "until": "2026-12-19"
@@ -1369,10 +1405,10 @@
             }
           ],
           "extra_label": "Good to know",
-          "extra": "Downtown Winter Garden says the town is one of 25 finalists in Hallmark Channel’s 2026 Merriest Christmas Towns contest. We saw no parking or stroller notes on the city pages.",
+          "extra": "We saw no parking or stroller notes on the city pages. Downtown Winter Garden says the town is a finalist in Hallmark Channel’s 2026 Merriest Christmas Towns contest.",
           "watch": [
             {
-              "text": "Santa visits the Saturday farmers market, 9 a.m. to noon, but the city schedule lists both Dec 12 and 19 and Dec 13 and 20, so check before you go.",
+              "text": "The city lists the “Jolly Fellow” (Santa) at the farmers market, 9 a.m. to noon, on both Dec 12 and 19 and Dec 13 and 20, so check before you go.",
               "until": "2026-12-20"
             },
             {
@@ -2798,7 +2834,7 @@
           "from": "2026-12-11",
           "until": "2026-12-27",
           "name": "Winter Garden light show",
-          "text": "free 25-minute show on a loop at City Hall, 6 to 9 p.m. on Fri to Sun to Dec 20, plus Dec 26 and 27; the free Main Street stroll runs to Jan 3 (per the city).",
+          "text": "free 25-minute show on a loop at City Hall, 6 to 9 p.m., Fridays to Sundays through Dec 20, plus Dec 26 and 27; the free Main Street stroll runs to Jan 3 (per the city).",
           "href": "#winter-garden-holidays"
         },
         {
