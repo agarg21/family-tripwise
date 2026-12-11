@@ -8385,6 +8385,7 @@
       "short": "Boston",
       "card": "holidays-boston",
       "party": "2 adults + 2 kids, ages 4 and 8",
+      "paid_mode_min": 2,
       "answer_note": "",
       "check_note": "City tree events come from the City of Boston's listings; the Faneuil Hall lighting comes from the marketplace's event page.",
       "table_note": "",
@@ -8818,6 +8819,40 @@
           ],
           "observed_on": "2026-12-11",
           "answer_when": "New Year's Eve"
+        },
+        {
+          "id": "discovery-noon-year",
+          "name": "Bessie's Rockin' Noon Year's Eve at Discovery Museum",
+          "place": "Discovery Museum, 177 Main St (Route 27), Acton, MA",
+          "dates": "New Year's Eve, Thu Dec 31, 2026, 10 a.m. to noon (museum open 9 a.m. to 4:30 p.m.)",
+          "table_when": "Dec 31, 10 a.m. to noon",
+          "answer_when": "New Year's Eve morning",
+          "start_on": "2026-12-31",
+          "end_on": "2026-12-31",
+          "cost_low": 76,
+          "cost_high": 76,
+          "cost_basis": "$19 a person for adults and kids, under 1 free",
+          "cost_priced": "$19 a person, adults and children alike; under 1 free; seniors 60+ $18.",
+          "cost_note": "The Noon Year's Eve program is free with admission. A 50-cent carbon offset fee per group is added unless you opt out. No reservations: the museum no longer takes them.",
+          "kids": [
+            "Make party hats and noise makers; pajamas welcome",
+            "Ends with a countdown and a ball drop at noon, so no late night",
+            "Umbrella strollers only inside; large strollers and wagons stay in outdoor stroller parking"
+          ],
+          "extra_label": "Costs extra",
+          "extra": "A 50-cent carbon offset fee per group (you can opt out). Parking is free.",
+          "watch": "The museum says bad weather may change or cancel the program.",
+          "observed_on": "2026-12-11",
+          "sources": [
+            {
+              "label": "Discovery Museum: Bessie's Rockin' Noon Year's Eve",
+              "url": "https://www.discoveryacton.org/events-programs/bessies-rockin-noon-years-eve-3"
+            },
+            {
+              "label": "Discovery Museum: Plan your visit (stored copy Dec 11)",
+              "url": "https://www.discoveryacton.org/visit/plan-your-visit"
+            }
+          ]
         }
       ],
       "answer_free_figure": {
@@ -8831,6 +8866,13 @@
           "name": "First Night times posted",
           "text": "Free on New Year's Eve. The Mugar Family Fireworks are at 7 p.m. over Boston Common; harbor fireworks at midnight.",
           "href": "#first-night"
+        },
+        {
+          "from": "2026-12-11",
+          "until": "2026-12-31",
+          "name": "Noon Year's Eve for young kids",
+          "text": "Discovery Museum in Acton, outside Boston, counts down to noon on Dec 31 (10 a.m. to noon), included with museum admission (about $76 for a family of 4).",
+          "href": "#discovery-noon-year"
         }
       ]
     },

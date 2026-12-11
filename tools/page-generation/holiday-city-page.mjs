@@ -284,12 +284,15 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const count = events.length === 1 ? "1 Outing" : `${events.length}&nbsp;Outings`;
   const place = nb(city.place);
   const anyCost = paid.length > 0;
+  // paidMode (persona P1 Boston 12-11): one priced card can't stand for the city's outings, so the title, h1, lead and answer
+  // figure switch to costs only from paid_mode_min priced outings (default 1, Boston 2); a lone card shows in a Priced line.
+  const paidMode = paid.length >= (city.paid_mode_min ?? 1);
   const sensoryOpen = events.some((ev) => ev.sensory_until && today <= ev.sensory_until);
   // end_unconfirmed: end_on is only our listing window, so never say the event is over.
   const november = events.filter((ev) => !ev.end_unconfirmed && ["10", "11"].includes(ev.end_on.slice(5, 7)));
-  const h1 = events.length ? `Christmas in ${place} With Kids: ${count}${anyCost ? " and What They Cost a Family of 4" : ""}` : `Christmas in ${place} With Kids`;
+  const h1 = events.length ? `Christmas in ${place} With Kids: ${count}${paidMode ? " and What They Cost a Family of 4" : ""}` : `Christmas in ${place} With Kids`;
   const lead = !events.length ? "This season's events have ended. We update this page when organizers publish their next dates."
-    : (paid.length ? "Dates, what's free and ticket costs for 2 adults and 2 kids." : "Dates and what's free. Check each organizer's page for current ticket prices.");
+    : (paidMode ? "Dates, what's free and ticket costs for 2 adults and 2 kids." : "Dates and what's free. Check each organizer's page for current ticket prices.");
   const shownHighlights = new Set(city.answer_free_skip_highlights ? (city.highlights ?? []).filter((h) => today <= h.until).map((h) => h.id) : []);
   const freeParts = [...free.filter((ev) => !shownHighlights.has(ev.id)).map((ev) => `${link(ev)}, ${e(dated(ev.answer_when ?? ev.table_when, today)) || nb(short(ev.start_on))}`), ...freeEntry.map((ev) => `${link(ev)} entry`)];
   const freeShown = city.answer_free_limit ? freeParts.slice(0, city.answer_free_limit) : freeParts;
@@ -319,12 +322,12 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
         </div>
       </section>
 ${events.length ? `      <section id="holiday-answer" class="container answer-box" aria-label="The short answer">
-        ${paid.length ? `<p class="holiday-answer-figure"><span>Paid outings: tickets for 4, per outing</span><strong>≈ $${low}${high > low ? ` to $${high}` : ""}</strong><small>${e(answerNote(dated(city.answer_note, today), paid.length))}</small></p>` : city.answer_free_figure && free.length ? `<p class="holiday-answer-figure"><span>${e(city.answer_free_figure.label)}</span><strong>${free.length} of ${events.length} free</strong><small>${e(city.answer_free_figure.note)}</small></p>` : ""}
+        ${paidMode ? `<p class="holiday-answer-figure"><span>Paid outings: tickets for 4, per outing</span><strong>≈ $${low}${high > low ? ` to $${high}` : ""}</strong><small>${e(answerNote(dated(city.answer_note, today), paid.length))}</small></p>` : city.answer_free_figure && free.length ? `<p class="holiday-answer-figure"><span>${e(city.answer_free_figure.label)}</span><strong>${free.length} of ${events.length} free</strong><small>${e(city.answer_free_figure.note)}</small></p>` : ""}
         <ul>
           ${(city.highlights ?? []).filter((h) => byId(h.id) && today <= h.until).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${h.note ? `, ${e(h.note)}` : ""}</li>`).join("")}
           ${freeParts.length ? `<li><strong>Free:</strong> ${freeSummary}</li>` : ""}
           ${freeWith.map((ev) => `<li><strong>${e(ev.free_with)}:</strong> ${link(ev)}</li>`).join("")}
-          ${!paid.length && unpriced.length ? `<li><strong>Check live for prices:</strong> ${unpriced.map(link).join(", ")}</li>` : ""}
+          ${!paidMode && paid.length === 1 ? `<li><strong>Priced:</strong> ${link(paid[0])}${dated(paid[0].answer_when ?? paid[0].table_when, today) ? `, ${e(dated(paid[0].answer_when ?? paid[0].table_when, today))}` : ""}: ${range(paid[0]).replace("≈ ", "≈&nbsp;")} for 4 (estimate)</li>` : ""}${!paidMode && unpriced.length ? `<li><strong>Check live for prices:</strong> ${unpriced.map(link).join(", ")}</li>` : ""}
         </ul>
       </section>
 ${news.length ? `      <section class="container holiday-news" aria-label="New this season">
@@ -377,8 +380,8 @@ ${[...(city.snow_links ?? []), ...(city.related_links ?? [])].map(([href, label,
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>${anyCost && city.seo_title ? e(city.seo_title) : anyCost ? `${e(city.short)} Christmas With Kids: Events and Family of 4 Cost` : events.length ? `${e(city.short)} Christmas With Kids: Dates and What's Free` : `${e(city.short)} Christmas With Kids | Family Tripwise`}</title>
-    <meta name="description" content="${events.length ? `Christmas events in ${e(city.place)} with kids: dates, what's free${anyCost ? ", ticket cost for a family of 4" : ""}, ages${sensoryOpen ? " and sensory sessions" : ""}, from pages we read and date.` : `Christmas in ${e(city.place)} with kids. This season has ended; we update this page when organizers publish their next dates.`}">
+    <title>${paidMode && city.seo_title ? e(city.seo_title) : paidMode ? `${e(city.short)} Christmas With Kids: Events and Family of 4 Cost` : events.length ? `${e(city.short)} Christmas With Kids: Dates and What's Free` : `${e(city.short)} Christmas With Kids | Family Tripwise`}</title>
+    <meta name="description" content="${events.length ? `Christmas events in ${e(city.place)} with kids: dates, what's free${paidMode ? ", ticket cost for a family of 4" : ""}, ages${sensoryOpen ? " and sensory sessions" : ""}, from pages we read and date.` : `Christmas in ${e(city.place)} with kids. This season has ended; we update this page when organizers publish their next dates.`}">
     <link rel="canonical" href="${url}">
     <link rel="stylesheet" href="../styles.css">
 ${markupEvents(city, today).map((ev) => `    ${jsonLdScript(eventJsonLd(ev, url))}\n`).join("")}  </head>

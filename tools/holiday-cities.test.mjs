@@ -413,7 +413,7 @@ test("Boston Faneuil Hall lighting (read Nov 18): unpriced Nov 21 card, not coun
   assert.match(card, /No ticket listed/);
   assert.match(card, /tree is lit at 6 p\.m\./);
   assert.doesNotMatch(card, /\$\d|Free:/);
-  assert.match(before, /4 of 9 free/);
+  assert.match(before, /4 of 10 free/);
   assert.match(before.match(/id="holiday-answer"[\s\S]*?<\/section>/)[0], /Sat Nov 21:<\/strong> <a href="#faneuil-lighting">/);
   const after = holidayCityPage("boston", undefined, "2026-11-22");
   assert.ok(!after.includes('id="faneuil-lighting"') && !after.includes('href="#faneuil-lighting"'));
@@ -973,4 +973,32 @@ test("Orlando movie nights (city list read Dec 8): Lake Eola titles and Luminary
   assert.ok(!/family movie night Wed Dec 16/.test(dec17));
   const dec20 = holidayCityPage("orlando", undefined, "2026-12-20");
   assert.ok(!/A Christmas Story/.test(dec20));
+});
+
+test("Boston Discovery Museum Noon Year's Eve (read Dec 11): $19 a person, ≈ $76 for 4, news line to Dec 31, drops after Dec 31", () => {
+  const page = holidayCityPage("boston", undefined, "2026-12-11");
+  const card = page.match(/id="discovery-noon-year"[\s\S]*?<\/article>/)[0];
+  assert.match(card, /≈ \$76/);
+  assert.match(card, /10 a\.m\. to noon/);
+  assert.match(card, /free with admission/);
+  assert.match(page, /Noon Year&#39;s Eve for young kids/);
+  // One priced card (persona P1 12-11): no paid-mode headline or 'per outing' figure; the answer lists it as Priced.
+  const answer = page.match(/id="holiday-answer"[\s\S]*?<\/section>/)[0];
+  assert.match(answer, /<strong>Priced:<\/strong> <a href="#discovery-noon-year">[^<]+<\/a>, New Year&#39;s Eve morning: ≈&nbsp;\$76 for 4 \(estimate\)/);
+  assert.match(answer, /of 10 free|of \d+ free/);
+  assert.doesNotMatch(answer, /per outing/);
+  assert.match(page, /<title>Boston Christmas With Kids: Dates and What's Free<\/title>/);
+  const after = holidayCityPage("boston", undefined, "2027-01-01");
+  assert.ok(!after.includes('id="discovery-noon-year"') && !after.includes("Noon Year&#39;s Eve for young kids"));
+});
+
+test("paid_mode_min: only Boston needs 2 priced outings; other cities keep paid mode, and a Priced line never prints an empty when", () => {
+  for (const [slug, day] of [["las-vegas", "2026-12-12"], ["chicago", "2027-01-02"]]) {
+    const page = holidayCityPage(slug, undefined, day);
+    assert.doesNotMatch(page, /Priced:<\/strong>/, `${slug} ${day}`);
+  }
+  for (let d = new Date("2026-12-11"); d <= new Date("2027-01-10"); d.setDate(d.getDate() + 1)) {
+    const day = d.toISOString().slice(0, 10);
+    for (const slug of ["boston", "chicago", "las-vegas", "new-york-city", "orlando", "san-antonio", "san-diego", "washington-dc"]) assert.doesNotMatch(holidayCityPage(slug, undefined, day), /, : ≈/, `${slug} ${day}`);
+  }
 });
