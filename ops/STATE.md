@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-10 transactions=23
-run: {id: 2026-12-11T04:05Z, started_at: 2026-12-11T04:05Z}
-last_public_release: b7a2461a 12-11 03:2xZ: G13 Chicago hotels answer-box Main catch 41->30 words (live)
+today: 2026-12-10 transactions=24
+run: none
+last_public_release: 60768eb7 12-11 04:1xZ: G13 NYC things-to-do lede 31->30 words (live)
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 in 12-10 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-11 04:05Z G13 step 2 NYC things-to-do with kids (live 60768eb7): lede 31->30 words ('One big outing daily'), same facts. Trend flag t-befe674c14 (Sanford housing party) closed, no public change. Integrity PASS_WITH_P3, persona 3.92 guide (clarity 4/4/4), design 4.0. NEXT: NYC Parks wreaths + Club Med re-reads (from Dec 11 ET); Busch Gardens passes inlinks once a Fun Card re-read shows a live offer.
 - 12-11 03:04Z G13 step 2 Chicago family hotels (live b7a2461a): answer-box Main catch 41->30 words, same facts (Google names no room; parking $60-$88/day where listed; Embassy Suites + Sable destination charges; Four Seasons, Langham standard rooms may not sleep 4). July facts not re-readable before Dec 15 (weekly limit). Integrity PASS_WITH_P3, persona 4.08 guide (clarity 4/5/4), design 4.0. NEXT: trend flag t-befe674c14 (Sanford homelessness party, likely close); NYC Parks wreaths + Club Med (from Dec 11).
 - 12-11 02:04Z G13 rank 40 NYC ski (live 2e865be9): answer-box Mount Peter price line 32->30 words, same facts ($348 = 2x$89 + 2x$85, juniors 5-11, weekend all-day 2026-27, tax not stated, rentals+lessons extra, estimate, read Nov 10). Integrity PASS_WITH_P3, persona 4.17 guide (clarity 4/5/4), design 4.0. Dec 7 audit list done. NEXT: NYC Parks wreaths + Club Med re-reads (from Dec 11); G13 step 2.
-- 12-11 01:04Z G13 rank 39 Chicago Christmas (live 8684754c): answer-box price note 37->30 words, same facts (7 priced outings, starting prices, excludes skate rental + MSI). Rank 38 PV skipped: its long paragraph sits in a closed details (12-08 audit rule). Integrity PASS_WITH_P3, persona 4.08 guide (clarity 4/5/4), design 4.0. NEXT: G13 rank 40; NYC Parks wreaths + Club Med (from Dec 11).
