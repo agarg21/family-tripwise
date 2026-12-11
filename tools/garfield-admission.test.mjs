@@ -87,8 +87,8 @@ test("scoped scroll and sticky identity styles keep the new table independent of
 
 test("page role, global source dates and source-access limitations are preserved", () => {
   const h = html();
-  assert.match(h, /Garfield Park admission and hours checked:<\/strong> November 25, 2026 <span aria-hidden="true">·<\/span> <strong>Other attraction sources checked:<\/strong> July 23, 2026 <span aria-hidden="true">·<\/span> <strong>Ticket prices checked:<\/strong> November 2, 2026/);
-  assert.match(h, /other official attraction and city sources checked July 23, 2026/);
+  assert.match(h, /Garfield Park admission and hours checked:<\/strong> November 25, 2026 <span aria-hidden="true">·<\/span> <strong>Other attraction sources checked:<\/strong> December 8-11, 2026 <span aria-hidden="true">·<\/span> <strong>Ticket prices checked:<\/strong> November 2, 2026/);
+  assert.match(h, /other official attraction and city sources checked December 8-11, 2026/);
   assert.equal((h.match(/<article class="activity-card" data-tags=/g) ?? []).length, 12);
   assert.match(h, /rel="canonical" href="https:\/\/familytripwise.com\/things-to-do\/chicago-with-kids.html"/);
   assert.ok(garfieldEvidence.source_limits.some(s => s.includes("no admission or reservation controls")));
