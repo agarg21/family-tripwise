@@ -1,42 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-3137f0ca15",
-      "city": "Chicago",
-      "title": "Warm Weather Slowed The Start Of Chicago's Ice Skating Season, But Outdoor Rinks Open Friday",
-      "links": [
-        {
-          "outlet": "Block Club Chicago",
-          "url": "https://blockclubchicago.org/2026/12/11/warm-weather-slowed-the-start-of-chicagos-ice-skating-season-but-outdoor-rinks-open-friday/",
-          "published": "2026-12-11T13:44Z"
-        }
-      ],
-      "first_seen": "2026-12-11T14:04Z",
-      "signals": {
-        "fit": [
-          "city:Chicago",
-          "topic:ice skating"
-        ],
-        "novelty": [
-          "this year",
-          "this season",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:friday"
-        ]
-      },
-      "matched_terms": [
-        "ice skating",
-        "this year",
-        "this season"
-      ],
-      "score": 7,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",

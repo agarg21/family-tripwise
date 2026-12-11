@@ -7170,6 +7170,13 @@
             "dec25": "open",
             "dec25_note": "free by day; members only before 9 a.m., closing time not posted; buildings and Children's Garden closed; Illumination not confirmed",
             "dec24": "closes 3 p.m. (last entry 2 p.m.); not a listed free day; Illumination not confirmed"
+          },
+          {
+            "id": "maggie-daley-ribbon",
+            "short": "Maggie Daley Skating Ribbon",
+            "dec25": "open",
+            "dec25_note": "fewer sessions than usual, times not listed",
+            "dec24": "fewer sessions than usual, times not listed"
           }
         ]
       },
@@ -7404,24 +7411,58 @@
           "id": "mccormick-rink",
           "name": "McCormick Tribune Ice Rink",
           "place": "Millennium Park, the Loop",
-          "dates": "Nov 20, 2026 through February 2027",
+          "dates": "Nov 20, 2026 to February 2027 (end day not posted)",
           "start_on": "2026-11-20",
           "end_on": "2027-02-28",
           "free_with": "Free with your own skates",
           "cost_note": "Admission is free and rentals cost extra, per the city's tourism board, which lists no rental price.",
           "kids": [
-            "Skating at Millennium Park"
+            "Skating at Millennium Park, timed sessions",
+            "Free, but reserve a session online first, per the tourism board"
           ],
           "extra": "Skate rental, price not listed.",
           "watch": "Check hours and the rental price on the city's rink page.",
-          "observed_on": "2026-11-04",
+          "observed_on": "2026-12-11",
           "sources": [
             {
-              "label": "Choose Chicago holiday guide",
+              "label": "Choose Chicago, Millennium Park ice skating (read Dec 11)",
+              "url": "https://www.choosechicago.com/articles/parks-outdoors/millennium-park-ice-skating/"
+            },
+            {
+              "label": "Choose Chicago holiday guide (read Nov 4)",
               "url": "https://www.choosechicago.com/articles/holidays/top-chicago-winter-holiday-traditions/"
             }
           ],
           "table_when": "Nov 20 to Feb 2027"
+        },
+        {
+          "id": "maggie-daley-ribbon",
+          "name": "Maggie Daley Skating Ribbon",
+          "place": "Maggie Daley Park, the Loop (next to Millennium Park)",
+          "dates": "Nov 13, 2026 to Mar 7, 2027, 2‑hour sessions",
+          "start_on": "2026-11-13",
+          "end_on": "2027-03-07",
+          "cost_low": 68,
+          "cost_high": 84,
+          "cost_basis": "$17 each online Mon to Thu outside holidays and the holiday season, $21 otherwise; skates included; holiday-season dates not listed",
+          "cost_note": "Everyone on the ice needs a ticket. The park's page lists no booking fee, but transfers cost extra.",
+          "cost_priced": "With rental skates: $17 online ($19 walk-up) Mon to Thu outside holidays; $21 online ($23 walk-up) Fri to Sun, holidays and the holiday season, dates not listed. Own skates: $5, or free at the 11 a.m. weekday or 8 a.m. weekend session.",
+          "kids": [
+            "Strollers aren't allowed on the ribbon, and you can't carry a child on the ice",
+            "Rental skates start at child size 8; skate aids cost extra, first come, first served",
+            "Book ahead: tickets release on a rolling basis at noon CT, no walk-ups when a session sells out"
+          ],
+          "extra": "Skate aid $11; lockers $3 to $5 for 3 hours.",
+          "extra_stale": "Skate aids and lockers cost extra; check live.",
+          "watch": "Weekday sessions start 11 a.m., 2, 5 and 8 p.m.; weekends add 8 a.m. Christmas Eve and Christmas Day have fewer sessions. No refunds unless the ribbon closes.",
+          "observed_on": "2026-12-11",
+          "sources": [
+            {
+              "label": "Maggie Daley Park, Ice Skating Ribbon",
+              "url": "https://www.maggiedaleypark.com/things-to-do-see/ice-skating-ribbon"
+            }
+          ],
+          "table_when": "Nov 13 to Mar 7"
         },
         {
           "id": "zoolights",
@@ -8283,6 +8324,12 @@
       ],
       "news": [
         {
+          "until": "2026-12-20",
+          "name": "Skating downtown",
+          "text": "Maggie Daley Ribbon ≈ $68 to $84 for 4 with rental skates ($84 Fri to Sun, holidays and the holiday season), book online; no strollers on the ice (checked Dec 11). Millennium Park's McCormick rink: free with your own skates, reserve online.",
+          "href": "#maggie-daley-ribbon"
+        },
+        {
           "until": "2026-12-13",
           "name": "St. Lucia in Andersonville",
           "text": "Sun Dec 13, 4 p.m.: Lucia crowned at the Swedish American Museum, then a candlelit choir procession up Clark Street. No price posted.",
@@ -8369,7 +8416,7 @@
       ],
       "hero_position": "50% 52%",
       "hero_narrow": true,
-      "answer_note": "estimate for the {n} priced outings; some are starting prices. Excludes skate rental, Museum of Science and Industry entry.",
+      "answer_note": "estimate for the {n} priced outings; some are starting prices. Excludes McCormick rink skate rental, Museum of Science and Industry entry.",
       "table_note": "Estimates, not quotes; we don't know whether tax or fees are added.",
       "answer_free_limit": 4,
       "snow_links": [

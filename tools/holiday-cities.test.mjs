@@ -229,15 +229,19 @@ test("Chicago: records, top range and dated lines", () => {
   assert.match(holidayCityPage("chicago", data, "2026-12-05"), /id="morton-illumination"[\s\S]*?≈ \$88[\s\S]*?read Dec 3/);
   const jan2Rest = holidayCityPage("chicago", data, "2027-01-02").match(/<main[\s\S]*<\/main>/)[0]
     .replace(/<article id="morton-illumination"[\s\S]*?<\/article>/, "").replace(/\$88\b/g, "")
-    .replace(/<article id="chicago-lightscape"[\s\S]*?<\/article>/, "");
+    .replace(/<article id="chicago-lightscape"[\s\S]*?<\/article>/, "")
+    .replace(/<article id="maggie-daley-ribbon"[\s\S]*?<\/article>/, "").replace(/≈ \$68 to (\$84)?/g, "");
   assert.doesNotMatch(jan2Rest, /\$\d/);
   // Lightscape costs re-read Dec 6: shown to the Jan 3 close (30-day clock runs to Jan 5).
   const stalePage = holidayCityPage("chicago", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0];
   assert.match(stalePage.match(/<article id="chicago-lightscape"[\s\S]*?<\/article>/)[0], /Under \$30 a ticket/);
-  const stale = stalePage.replace(/<article id="chicago-lightscape"[\s\S]*?<\/article>/, "");
+  // Maggie Daley ribbon read Dec 11: its rental prices show through Jan 10, then hide.
+  assert.match(stalePage.match(/<article id="maggie-daley-ribbon"[\s\S]*?<\/article>/)[0], /≈ \$68 to \$84/);
+  assert.doesNotMatch(holidayCityPage("chicago", data, "2027-01-11").match(/<article id="maggie-daley-ribbon"[\s\S]*?<\/article>/)[0], /\$\d/);
+  const stale = stalePage.replace(/<article id="chicago-lightscape"[\s\S]*?<\/article>/, "").replace(/<article id="maggie-daley-ribbon"[\s\S]*?<\/article>/, "").replace(/≈ \$68 to (\$84)?/g, "");
   assert.doesNotMatch(stale, /\$\d/);
   assert.match(stale, /Free with your own skates/);
-  assert.match(holidayCityPage("chicago", data, "2027-03-01"), /season's events have ended/);
+  assert.match(holidayCityPage("chicago", data, "2027-03-08"), /season's events have ended/);
 });
 
 test("an event with an unconfirmed end is never listed as over by December", () => {
@@ -725,9 +729,9 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.doesNotMatch(chiSection.split("Closed Thu")[0], /#zoolights|#holiday-magic/);
   assert.match(chiSection, /Christmas Eve and Day hours not posted: 5 outings/);
   // Morton Arboretum grounds: free by day Dec 25 (hours page read Dec 2); Illumination itself not confirmed, so it leaves the unknown list.
-  assert.match(chiSection, /Open Fri Dec 25:<\/strong> <a href="#morton-illumination">Morton Arboretum grounds \(Lisle\)<\/a> \(free by day;[^)]*Illumination not confirmed\)\./);
+  assert.match(chiSection, /Open Fri Dec 25:<\/strong><ul><li><a href="#morton-illumination">Morton Arboretum grounds \(Lisle\)<\/a>: free by day;[^<]*Illumination not confirmed<\/li><li><a href="#maggie-daley-ribbon">Maggie Daley Skating Ribbon<\/a>: fewer sessions than usual, times not listed<\/li><\/ul>/);
   assert.doesNotMatch(holidayCityPage("chicago", data, "2026-12-25"), /Closed Thu Dec 24|Christmas Eve and Day hours/);
-  assert.match(chiSection, /as we read them, Nov 9 to Dec 6;/);
+  assert.match(chiSection, /as we read them, Nov 9 to Dec 11;/);
   assert.doesNotMatch(chiSection, /#cta-holiday-train|#metra-holiday-train|#navy-pier-nye-fireworks|\$\d/);
   assert.match(chiSection.match(/<details[\s\S]*?<\/details>/)[0], /hours not posted: 5 outings[\s\S]*#garfield-winter-show[\s\S]*#ccm-winter-weeks/);
   // Las Vegas: Ethel M and Magical Forest closed Dec 25 (Magical Forest: not on its date list); two Santa last days on the Eve.
