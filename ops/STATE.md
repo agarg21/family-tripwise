@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-11 transactions=4
-run: {id: 2026-12-11T11:04Z, started_at: 2026-12-11T11:04Z}
-last_public_release: ddcd85f8 12-11 10:5xZ: G16 row 10 First Night Boston times (live)
+today: 2026-12-11 transactions=5
+run: none
+last_public_release: 1ada0452 12-11 11:5xZ: G16 trend Rockefeller rink price (live)
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 in 12-10 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-11 11:04Z G16 trend t-bead4aed89 (live 1ada0452): Rockefeller rink 90 (Secret NYC lead) verified on official rink page + Oct 2 anniversary article (read Dec 11): NYC Christmas tree card now prices the rink (General Skate from $22/person 60 min, 4 skaters ≈ $88 estimate; rental/chaperone not priced), under-6 rule, 90th line to Dec 25. this-week.mjs: no change today. Integrity PASS (cycle 3), persona 4.1 guide, design 4.0. NEXT: trend flag t-7b66d38ed6 (NYC tree prices, normal); Muse 12-11 when posted.
 - 12-11 10:04Z G16 row 10 (live ddcd85f8): First Night Boston fireworks/schedule pages read Dec 11: free, Mugar Family Fireworks 7 p.m. Boston Common, harbor midnight, procession 6 p.m. (parade page undated); Boston page card, highlight + 'New this season' line. Disney World NYE: calendar robots-disallowed, fireworks page undated, no card. Integrity PASS_WITH_P3 (cycle 2), persona 3.92 guide, design 4.0. NEXT: trend flag (NYC Rockefeller rink 90 years, normal), G05 this-week after 06:00 ET, Muse 12-11 when posted.
 - 12-11 09:04Z holds only (no site change): Holiday Valley opening page re-read (still tentative Dec 4, code 0/13 lifts; next from Dec 17 if still 0); Faneuil Hall Santa pages only 2023/2024, hold closed. NEXT: Muse 12-11 when posted; G05 this-week after 06:00 ET; Six Flags Daily Tickets from Dec 12.
-- 12-11 08:04Z G13 Busch Gardens Tampa Fun Card re-read (live 967a98ad): $104.99 unchanged, file names now Dec 13; day ticket $71.99 -> $79.99, new $104 Two-Day / $129 Three-Day multi-park tickets, so card pays off from day 3 (save ≈ $96/19% vs Three-Day); relisted to Dec 13 (HOLDS Dec 18). File-name chip now 'May end <date> (not confirmed)' (also SeaWorld Orlando). Integrity PASS_WITH_P3, persona 4.0 (cycle 2), design 4.0. NEXT: Muse 12-11 when posted; G13 live audit (hotel re-reads from Dec 15); Six Flags Daily Tickets from Dec 12.
