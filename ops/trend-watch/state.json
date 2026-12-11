@@ -41,14 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "lf104960525e4": "2026-12-11T13:00Z",
-    "tbbb36e5b7264": "2026-12-11T13:00Z",
-    "l052b2a630dc4": "2026-12-11T13:00Z",
-    "t5334557d03e7": "2026-12-11T13:00Z",
-    "le6d6bd7757d7": "2026-12-11T13:00Z",
-    "t281d7d9850da": "2026-12-11T13:00Z",
-    "lf00384448a26": "2026-12-11T13:00Z",
-    "t28dc001d3a74": "2026-12-11T13:00Z",
     "l3c36b32247a0": "2026-12-11T15:00Z",
     "t81bbee21587d": "2026-12-11T15:00Z",
     "l4c16471095c9": "2026-12-11T15:00Z",
@@ -504,9 +496,15 @@
     "lfc10926055f6": "2026-12-16T12:00Z",
     "t0400315b226f": "2026-12-16T12:00Z",
     "lb7dde80a99d3": "2026-12-16T12:00Z",
-    "t4b9744c1cb2e": "2026-12-16T12:00Z"
+    "t4b9744c1cb2e": "2026-12-16T12:00Z",
+    "l5cd8c0041440": "2026-12-16T14:00Z",
+    "t8995fb2fef18": "2026-12-16T14:00Z",
+    "lf833835024af": "2026-12-16T14:00Z",
+    "tea5b4ca6721f": "2026-12-16T14:00Z"
   },
   "recent": [
+    {"k":"5cd8c0041440","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/11/warm-weather-slowed-the-start-of-chicagos-ice-skating-season-but-outdoor-rinks-open-friday/","h":"Warm Weather Slowed The Start Of Chicago's Ice Skating Season, But Outdoor Rinks Open Friday","p":"2026-12-11T13:44Z","fs":"2026-12-11T14:04Z","t":"2026-12-11T13:44Z","s":7,"g":{"fit":["city:Chicago","topic:ice skating"],"novelty":["this year","this season","published<24h"],"actionable":["date:friday"]},"f":"t-3137f0ca15","pr":"normal"},
+    {"k":"f833835024af","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/deputies-searching-for-mom-toddler-last-seen-in-october/85-d4e887f0-0957-4c71-aff4-53d9703b269e","h":"Deputies searching for mom, toddler last seen in October","p":"2026-12-11T13:43Z","fs":"2026-12-11T14:04Z","t":"2026-12-11T13:43Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","family:toddler"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"76c7112f257f","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/letters-to-the-editor/2026/12/11/christmas-holidays-polystyrene-styrofoam-home-based-businesses-shooting-bears-nicor-gas-flock","h":"Chicago can't be beat during winter holidays","p":"2026-12-11T12:00Z","fs":"2026-12-11T12:04Z","t":"2026-12-11T12:00Z","s":4,"g":{"fit":["city:Chicago","topic:holidays"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"b7dde80a99d3","c":"Washington DC","o":"secretdc.com","n":"Secret DC","u":"https://secretdc.com/washington-ballet-candlelight-the-nutcracker-dc/","h":"In 2004, The Washington Ballet set The Nutcracker in 1882 Georgetown; for its 50th anniversary, George Washington battl…","p":"2026-12-11T11:55Z","fs":"2026-12-11T12:04Z","t":"2026-12-11T11:55Z","s":7,"g":{"fit":["city:Washington DC","topic:nutcracker,holiday,tree lighting"],"novelty":["returning","this year","published<24h"],"actionable":["date:december 27"]},"f":"t-cadeb42894","pr":"normal"},
     {"k":"fc10926055f6","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/brevard-county-nonprofit-holiday-meals-drive/74665970","h":"Brevard County nonprofit seeks donations to feed 500 families this holiday season","p":"2026-12-11T11:47Z","fs":"2026-12-11T12:04Z","t":"2026-12-11T11:47Z","s":5,"g":{"fit":["city:Orlando (local outlet)","family:families","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
@@ -530,8 +528,6 @@
     {"k":"b519f66ea93f","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/10/30-pop-ups-and-bars-in-chicago-to-get-you-in-the-holiday-spirit/","h":"30+ Pop-Ups And Bars In Chicago To Get You In The Holiday Spirit","p":"2026-12-10T22:44Z","fs":"2026-12-10T23:04Z","t":"2026-12-10T22:44Z","s":4,"g":{"fit":["city:Chicago","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"a3e0b1c64010","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/10/priced-out-of-playing-rising-youth-sports-fees-raise-affordability-concerns-for-central-florida-families/","h":"Priced out of playing? Rising youth sports fees raise affordability concerns for Central Florida families","p":"2026-12-10T22:37Z","fs":"2026-12-10T23:04Z","t":"2026-12-10T22:37Z","s":4,"g":{"fit":["city:Orlando","family:families"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"19c2a222b833","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/10/performers-with-disabilities-to-bring-millions-of-cats-childrens-book-to-life/","h":"Performers with disabilities to bring 'Millions of Cats' children's book to life","p":"2026-12-10T22:32Z","fs":"2026-12-10T23:04Z","t":"2026-12-10T22:32Z","s":6,"g":{"fit":["city:Orlando","family:children's"],"novelty":["published<24h"],"actionable":["date:dec. 11","place:oca's running man theatre"]},"e":["oca's running man theatre"]},
-    {"k":"c0db4161b0c0","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/jacky-liang-subway-attack-teen-suspects-court/","h":"Protest unfolds as teen accused in deadly subway attack on Jacky Liang appears in court","p":"2026-12-10T22:12Z","fs":"2026-12-10T23:04Z","t":"2026-12-10T22:12Z","s":5,"g":{"fit":["city:New York City","family:family"],"novelty":["published<24h"],"actionable":["date:thursday"]}},
-    {"k":"20e8aa6029fb","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/free-frontyard-holiday-festival-at-dr-phillips-center-returns-for-2nd-year/74552541","h":"Free Frontyard Holiday Festival at Dr. Phillips Center returns for 2nd year","p":"2026-12-10T22:11Z","fs":"2026-12-10T23:04Z","t":"2026-12-10T22:11Z","s":10,"g":{"fit":["city:Orlando","family:family friendly","topic:holiday,festival"],"novelty":["returns","published<24h"],"actionable":["place:frontyard holiday festival","price:free"]},"e":["frontyard holiday festival","dr phillips center"],"f":"t-4d64c92add","pr":"normal"},
-    {"k":"a8e9631b7c87","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/chefs-kiss-gifts-consumer-reports/74668139","h":"Chef's kiss gifts | Consumer Reports","p":"2026-12-10T22:00Z","fs":"2026-12-10T23:04Z","t":"2026-12-10T22:00Z","s":3,"g":{"fit":["city:Orlando (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}}
+    {"k":"c0db4161b0c0","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/jacky-liang-subway-attack-teen-suspects-court/","h":"Protest unfolds as teen accused in deadly subway attack on Jacky Liang appears in court","p":"2026-12-10T22:12Z","fs":"2026-12-10T23:04Z","t":"2026-12-10T22:12Z","s":5,"g":{"fit":["city:New York City","family:family"],"novelty":["published<24h"],"actionable":["date:thursday"]}}
   ]
 }
