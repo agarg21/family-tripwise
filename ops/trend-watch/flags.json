@@ -1,44 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-4d64c92add",
-      "city": "Orlando",
-      "title": "Free Frontyard Holiday Festival at Dr. Phillips Center returns for 2nd year",
-      "links": [
-        {
-          "outlet": "WESH 2 (local news)",
-          "url": "https://www.wesh.com/article/free-frontyard-holiday-festival-at-dr-phillips-center-returns-for-2nd-year/74552541",
-          "published": "2026-12-10T22:11Z"
-        }
-      ],
-      "first_seen": "2026-12-10T23:04Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "family:family friendly",
-          "topic:holiday,festival"
-        ],
-        "novelty": [
-          "returns",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "place:frontyard holiday festival",
-          "price:free"
-        ]
-      },
-      "matched_terms": [
-        "family friendly",
-        "holiday",
-        "festival",
-        "returns"
-      ],
-      "score": 10,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
