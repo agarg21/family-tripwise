@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-11 transactions=2
-run: {id: 2026-12-11T08:04Z, started_at: 2026-12-11T08:04Z}
-last_public_release: 67db566b 12-11 06:4xZ: G13 Orlando things-to-do Mennello + Leu re-read (live)
+today: 2026-12-11 transactions=3
+run: none
+last_public_release: 967a98ad 12-11 08:4xZ: G13 Busch Gardens Tampa Fun Card re-read Dec 11 (live)
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 in 12-10 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-11 08:04Z G13 Busch Gardens Tampa Fun Card re-read (live 967a98ad): $104.99 unchanged, file names now Dec 13; day ticket $71.99 -> $79.99, new $104 Two-Day / $129 Three-Day multi-park tickets, so card pays off from day 3 (save ≈ $96/19% vs Three-Day); relisted to Dec 13 (HOLDS Dec 18). File-name chip now 'May end <date> (not confirmed)' (also SeaWorld Orlando). Integrity PASS_WITH_P3, persona 4.0 (cycle 2), design 4.0. NEXT: Muse 12-11 when posted; G13 live audit (hotel re-reads from Dec 15); Six Flags Daily Tickets from Dec 12.
 - 12-11 07:04Z holds only (no site change): Club Med re-read Dec 11, footnotes now give kids 4-11 50% off / 12-15 20% off + 8 resorts; still unpriced, rebuild waits O56 (HOLDS Dec 18). Stratton opening page: no slip, no change. NEXT: G13 live audit (hotel July facts re-reads from Dec 15-16), Muse 12-11 when posted.
 - 12-11 06:04Z G13 hold Orlando things-to-do (live 67db566b): Mennello + Leu re-read Dec 11: prices unchanged, no tax/fee wording (labels kept); past Leu free day Dec 7 dropped from table + detail (next Jan 4, hold before then); Mennello holiday list flagged 2021-22. Integrity PASS_WITH_P3 (cycle 2), persona 4.08, design 4.0. NEXT: Six Flags FT/GAm Daily Tickets from Dec 12; G16 calendar/holds; Club Med only if O56 yes.
-- 12-11 05:04Z G09w holds Six Flags FT + Great America Gold-at-Silver (live 49dd4c17): passes pages re-read (FT stored copy Dec 10, GAm Dec 11): $90/$89 unchanged, no end date; Gold now lists free parking (chips "Free parking listed"), listed to Dec 17/18. NYC Parks wreaths: event pages client_error again, Arsenal page 2017 copy: hold closed, no card. Integrity PASS (cycle 2), persona FT 4.00 / GAm 4.27, design 4.14. NEXT: Club Med re-read only if O56 yes; Daily Tickets FT/GAm from Dec 12; G16 calendar/holds.
