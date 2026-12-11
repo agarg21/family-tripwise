@@ -2888,6 +2888,13 @@
       ],
       "news": [
         {
+          "from": "2026-12-11",
+          "until": "2026-12-20",
+          "name": "Christmas shepherds’ dance show",
+          "text": "La Pastorela Folklórica is back at The Carver, east of downtown: Tue Dec 15, 6:30 p.m. or Sun Dec 20, 6 p.m. No price posted yet (venue calendar, read Dec 11).",
+          "href": "#pastorela-folklorica"
+        },
+        {
           "from": "2026-12-05",
           "until": "2026-12-31",
           "name": "New Year's Eve",
@@ -3952,6 +3959,41 @@
           "cost_priced": "Single seats $30 adults, $25 kids 2 to 17, or a Family 4-Pack at $92, all plus fees and tax, per the theater's 2026-27 ticket options page.",
           "sensory_until": "2026-12-05",
           "table_cost_note": "plus fees and tax"
+        },
+        {
+          "id": "pastorela-folklorica",
+          "name": "La Pastorela Folklórica",
+          "place": "Jo Long Theatre at The Carver, 226 N. Hackberry St., east of downtown",
+          "dates": "Two shows: Tue Dec 15, 2026, 6:30 p.m. and Sun Dec 20, 6 p.m. (2-hour slots on the venue calendar)",
+          "table_when": "Dec 15 and 20, evenings",
+          "answer_when": "Dec 15 and 20",
+          "start_on": "2026-12-15",
+          "end_on": "2026-12-20",
+          "free": false,
+          "kids": [
+            "A Christmas shepherds’ play told in folklórico and flamenco dance by Guadalupe Cultural Arts Center students of all ages, per the San Antonio Observer",
+            "Best for kids who can sit through an evening stage show: no run time or minimum age is posted",
+            "Two dates: a Tuesday or a Sunday evening"
+          ],
+          "extra_label": "How to book",
+          "extra": "Tickets go through Ticketmaster, linked from the Carver calendar; check fees at checkout.",
+          "cost_note": "The Carver calendar shows no 2026 price for either show, so check the ticket page before you plan on it.",
+          "watch": "Evening shows only. The venue calendar blocks 2 hours per show but lists no run time, intermission or minimum age, so plan an early exit for little ones.",
+          "observed_on": "2026-12-11",
+          "sources": [
+            {
+              "label": "The Carver events calendar (read Dec 11)",
+              "url": "https://thecarver.org/events/"
+            },
+            {
+              "label": "The Carver, last year’s show page, Dec 14, 2025 (read Dec 11)",
+              "url": "https://thecarver.org/event/guadalupe-cultural-arts-center-la-pastorela-folklorica/"
+            },
+            {
+              "label": "San Antonio Observer preview, third-party (read Dec 11)",
+              "url": "https://saobserver.com/a-pastorela-folklorica-san-antonio-2026/"
+            }
+          ]
         }
       ],
       "answer_free_limit": 3
