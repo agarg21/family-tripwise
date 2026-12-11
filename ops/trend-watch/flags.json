@@ -34,6 +34,43 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-cadeb42894",
+      "city": "Washington DC",
+      "title": "In 2004, The Washington Ballet set The Nutcracker in 1882 Georgetown; for its 50th anniversary, George Washington battles King George III through December 27",
+      "links": [
+        {
+          "outlet": "Secret DC",
+          "url": "https://secretdc.com/washington-ballet-candlelight-the-nutcracker-dc/",
+          "published": "2026-12-11T11:55Z"
+        }
+      ],
+      "first_seen": "2026-12-11T12:04Z",
+      "signals": {
+        "fit": [
+          "city:Washington DC",
+          "topic:nutcracker,holiday,tree lighting"
+        ],
+        "novelty": [
+          "returning",
+          "this year",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:december 27"
+        ]
+      },
+      "matched_terms": [
+        "nutcracker",
+        "holiday",
+        "tree lighting",
+        "returning",
+        "this year"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
