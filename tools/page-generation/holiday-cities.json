@@ -1345,6 +1345,59 @@
           "answer_when": "Dec 4 to 20"
         },
         {
+          "id": "winter-garden-holidays",
+          "name": "Winter Garden light show and Main Street stroll",
+          "place": "Downtown Winter Garden, west of Orlando: City Hall, 300 W. Plant St., and South Main Street",
+          "dates": "Light show 6 to 9 p.m. on Dec 11, 12, 13, 18, 19, 20, 26 and 27, 2026; Main Street Holiday Stroll daily to Jan 3, 2027",
+          "table_when": "Light show select nights to Dec 27; stroll to Jan 3",
+          "answer_when": "to Dec 27 (light show)",
+          "start_on": "2026-12-03",
+          "end_on": "2027-01-03",
+          "free": true,
+          "cost_note": "Free: the city lists the light show, the stroll and the street performers as free to attend.",
+          "kids": [
+            "A light show of about 25 minutes plays on a loop at City Hall, 6 to 9 p.m., so you can arrive any time and leave early",
+            "Main Street Holiday Stroll: decorated trees, photo stations and overhead lights on South Main Street, all day",
+            "Street performers on light-show nights, 6 to 9 p.m.",
+            {
+              "text": "Live music at the Centennial Plaza gazebo, Fri and Sat 7 to 9 p.m. through Dec 19 (city schedule)",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "$5 holiday movies at the Garden Theatre: Elf Tue Dec 22, The Grinch Tue Dec 29 at 10 a.m. (city schedule)",
+              "until": "2026-12-29"
+            }
+          ],
+          "extra_label": "Good to know",
+          "extra": "Downtown Winter Garden says the town is one of 25 finalists in Hallmark Channel’s 2026 Merriest Christmas Towns contest. We saw no parking or stroller notes on the city pages.",
+          "watch": [
+            {
+              "text": "Santa visits the Saturday farmers market, 9 a.m. to noon, but the city schedule lists both Dec 12 and 19 and Dec 13 and 20, so check before you go.",
+              "until": "2026-12-20"
+            },
+            {
+              "text": "The city schedule gives two different times for the Elf movie on Dec 22; check the theater listing.",
+              "until": "2026-12-22"
+            },
+            "No light show Dec 21 to 25 or after Dec 27."
+          ],
+          "observed_on": "2026-12-11",
+          "sources": [
+            {
+              "label": "City of Winter Garden: light show (read Dec 11)",
+              "url": "https://wgfl.gov/915/A-Merry-Winter-Garden-Light-Show-2026"
+            },
+            {
+              "label": "City of Winter Garden: ’Tis the Season schedule (read Dec 11)",
+              "url": "https://www.wgfl.gov/925/Tis-the-Season-2026-Event-Schedule"
+            },
+            {
+              "label": "Downtown Winter Garden, Dec 1 post (read Dec 11)",
+              "url": "https://downtownwg.com/experience-the-holidays-in-an-official-hallmark-christmas-town/"
+            }
+          ]
+        },
+        {
           "id": "now-snowing",
           "name": "Now Snowing",
           "place": "Celebration Town Center, near Kissimmee",
@@ -2741,6 +2794,13 @@
         }
       ],
       "news": [
+        {
+          "from": "2026-12-11",
+          "until": "2026-12-27",
+          "name": "Winter Garden light show",
+          "text": "free 25-minute show on a loop at City Hall, 6 to 9 p.m. on Fri to Sun to Dec 20, plus Dec 26 and 27; the free Main Street stroll runs to Jan 3 (per the city).",
+          "href": "#winter-garden-holidays"
+        },
         {
           "from": "2026-12-09",
           "until": "2026-12-20",

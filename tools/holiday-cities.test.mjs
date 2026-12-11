@@ -710,7 +710,7 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(orlSection, /#universal-holidays/);
   // Eve-only facts for outings that run past Dec 24 (Now Snowing to Dec 31, the ballet to Dec 27) still get the Christmas Day unknown line.
   const unknownList = orlSection.match(/<details[\s\S]*?<\/details>/)[0];
-  assert.match(unknownList, /Christmas Day hours not posted \(Eve too, unless listed above\): 9 outings in season then/);
+  assert.match(unknownList, /Christmas Day hours not posted \(Eve too, unless listed above\): 10 outings in season then/);
   assert.match(unknownList, /#now-snowing[\s\S]*#orlando-ballet-nutcracker|#orlando-ballet-nutcracker[\s\S]*#now-snowing/);
   assert.doesNotMatch(unknownList, /#bass-pro-santa|#crayola-christmas/);
   // DC: "Dec 22 to 24" (Frost Fair storytimes) counts as the record speaking to Dec 24; ZooLights has no nights Dec 24-25 (skip).

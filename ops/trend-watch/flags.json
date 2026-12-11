@@ -1,45 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-89002556bb",
-      "city": "Orlando",
-      "title": "My Perfect 3-Day Christmas Itinerary in Orlando with Kids",
-      "links": [
-        {
-          "outlet": "Mommy Poppins",
-          "url": "https://mommypoppins.com/orlando-kids/christmashanukkah/my-perfect-3-day-christmas-itinerary-in-orlando-with-kids",
-          "published": "2026-12-11T00:00Z"
-        }
-      ],
-      "first_seen": "2026-12-11T21:04Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "family:kids",
-          "topic:christmas,holiday,holidays"
-        ],
-        "novelty": [
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "place:leu gardens",
-          "price:free"
-        ]
-      },
-      "matched_terms": [
-        "kids",
-        "christmas",
-        "holiday",
-        "holidays",
-        "universal",
-        "winter wonderland"
-      ],
-      "score": 8,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
