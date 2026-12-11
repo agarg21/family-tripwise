@@ -1,6 +1,40 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-ed849ea57f",
+      "city": "New York City",
+      "title": "For just $66, this 263-mile winter train takes you from NYC to Vermont's snowy lakeside capital — passing frozen Hudson cliffs, ski towns, & Lake Champlain",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/amtrak-ethan-allen-express-nyc-burlington-winter-train/",
+          "published": "2026-12-11T18:27Z"
+        }
+      ],
+      "first_seen": "2026-12-11T19:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:snow"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:$6"
+        ]
+      },
+      "matched_terms": [
+        "snow",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
