@@ -34,6 +34,40 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-7b66d38ed6",
+      "city": "New York City",
+      "title": "NYC Christmas trees have shoppers pining for cheaper times",
+      "links": [
+        {
+          "outlet": "Gothamist",
+          "url": "https://gothamist.com/news/nyc-christmas-trees-have-shoppers-pining-for-cheaper-times",
+          "published": "2026-12-11T11:00Z"
+        }
+      ],
+      "first_seen": "2026-12-11T11:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:christmas,black friday"
+        ],
+        "novelty": [
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:black friday"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "black friday",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
