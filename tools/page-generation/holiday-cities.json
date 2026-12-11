@@ -4969,6 +4969,12 @@
           "href": "#elf-experience"
         },
         {
+          "until": "2026-12-18",
+          "name": "Christmas Spectacular",
+          "text": "Radio City's Rockettes show adds a new tap number, \"Ring\", runs to Jan 4. No prices posted; the box office (Mon-Sat, noon-6 p.m.) skips online service charges (Rockettes site, read Dec 11).",
+          "href": "#radio-city"
+        },
+        {
           "until": "2026-12-12",
           "name": "Free Santa at the ferry terminal",
           "text": "free Santa Sat Dec 12, 3 to 5 p.m., and Dec 19-20, 4 to 6 p.m., at NY Waterway's Midtown ferry terminal (W 39th St and 12th Ave), plus kids' crafts (ferry company page, read Dec 7).",
@@ -6586,13 +6592,14 @@
           "free": false,
           "cost_note": "The official pages we read show no prices; they send you to the ticket calendar.",
           "kids": [
+            "New this year: a contemporary tap number, \"Ring\"",
             "90 minutes with no intermission",
             "Under 2 sits on a lap with no ticket",
             "Free stroller check; free sensory bags with headphones, ID needed"
           ],
-          "extra": "Ticket prices weren't on the pages we read; check fees at checkout.",
-          "watch": "It has sudden loud noises, flashing lights, smoke, confetti and pyrotechnics, so think about that for little ones. No minimum age is listed.",
-          "observed_on": "2026-11-03",
+          "extra": "Online orders add service charges; the Radio City box office (Mon-Sat, noon to 6 p.m.) charges none. All sales are final.",
+          "watch": "It has sudden loud noises, flashing lights, smoke, confetti, pyrotechnics and drones, so think about that for little ones. No minimum age is listed.",
+          "observed_on": "2026-12-11",
           "sources": [
             {
               "label": "Christmas Spectacular FAQ",
@@ -6603,7 +6610,15 @@
               "url": "https://www.rockettes.com/christmas/"
             },
             {
-              "label": "NYC Tourism holiday release",
+              "label": "Rockettes ticket calendar (fees, box office)",
+              "url": "https://www.rockettes.com/christmas/calendar/"
+            },
+            {
+              "label": "Rockettes post, Jul 27 (dates, 230 shows)",
+              "url": "https://www.rockettes.com/blog/the-christmas-spectacular-just-got-even-more-spectacular/"
+            },
+            {
+              "label": "NYC Tourism holiday release (read Nov 3)",
               "url": "https://business.nyctourism.com/press-media/press-releases/holidays-in-nyc-press-release-2026"
             }
           ]
