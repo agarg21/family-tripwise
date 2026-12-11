@@ -9133,7 +9133,7 @@
           "table_when": "Now to Jan 2, open 24/7",
           "answer_when": "to Jan 2",
           "free": true,
-          "cost_note": "Free: no ticket to walk through, per the Las Vegas tourism board's holiday release.",
+          "cost_note": "Free, per the Las Vegas tourism board's holiday release.",
           "kids": [
             "This year's theme is \"Postcards from Christmas\": four whimsical holiday scenes",
             "Open around the clock, so you can fit it around naps and an early dinner",
@@ -9141,7 +9141,7 @@
           ],
           "extra_label": "Parking",
           "extra": "The release has no parking notes; check Bellagio's own page before you drive.",
-          "watch": "It sits inside a casino resort, so plan to walk through with kids rather than linger. The release gives no stroller, crowd or photo rules; we saw no Bellagio page we could read.",
+          "watch": "It is inside the Bellagio resort. The release gives no stroller, crowd or photo rules, and we could not read Bellagio's own page.",
           "observed_on": "2026-12-11",
           "sources": [
             {
@@ -9490,7 +9490,7 @@
             "short": "Bellagio Conservatory",
             "dec24": "open 24 hours",
             "dec25": "open",
-            "dec25_note": "open 24 hours; the display runs 24/7 through Jan 2"
+            "dec25_note": "open 24 hours (the tourism board release says 24/7 through Jan 2)"
           },
           {
             "id": "ethel-m-cactus-garden",
