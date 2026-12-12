@@ -101,6 +101,23 @@
     "credit": "Own work",
     "observed_on": "2026-11-10"
   },
+  "boston-long-wharf-harbor": {
+    "file": "2010_LongWharf_Boston.jpg",
+    "path": "images/boston-long-wharf-harbor.webp",
+    "width": 1280,
+    "height": 960,
+    "bytes": 169760,
+    "webp_quality": 56,
+    "source_page": "https://commons.wikimedia.org/wiki/File:2010_LongWharf_Boston.jpg",
+    "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/2010_LongWharf_Boston.jpg/1280px-2010_LongWharf_Boston.jpg",
+    "original_width": 2272,
+    "original_height": 1704,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Jeremy Keith from Brighton & Hove, United Kingdom",
+    "credit": "Boston waterfront",
+    "observed_on": "2026-12-12"
+  },
   "boston-museum-of-science-t-rex-2022": {
     "file": "Tyrannosaurus_model,_Museum_of_Science,_Boston,_Massachusetts,_US_(PPL1-Corrected)_julesvernex2.jpg",
     "path": "images/boston-museum-of-science-t-rex-2022.webp",

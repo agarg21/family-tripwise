@@ -32,7 +32,7 @@ test("page: one section per setup, one card per hotel, plain labels and no stale
   assert.ok(title.length <= 60, title);
   for (const key of Object.keys(data.setups)) assert.match(html, new RegExp(`<section id="${key}">`));
   for (const h of data.hotels) assert.match(html, new RegExp(`<section id="${h.id}" class="london-room">`));
-  assert.match(html, /Cheapest room Google Hotels showed for 4/);
+  assert.match(html, /Cheapest room Google showed for 4/);
   assert.match(html, /A family reported:/);
   assert.match(html, /<section id="booked">/);
   const later = roomSetupsPage(data, "2027-01-15");

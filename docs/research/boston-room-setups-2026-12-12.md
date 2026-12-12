@@ -30,6 +30,8 @@ Fri Jan 22 and Sat Jan 23, 2027, 1 night each, 2 adults + kids 5 and 8; coordina
 | Hyatt Regency Boston Harbor (East Boston, airport) | hyatt.com bosha /rooms (Oct 11) | "2 Double Beds" rooms: "two double beds" (incl. harbor view, high floor); Junior Suite: "a king bed", "754-square-foot suite", "Minifridge". Address "101 Harborside Drive, Boston, 02128" | two doubles, junior suite | occupancy, sofa bed |
 | Omni Boston Hotel at the Seaport (Seaport) | omnihotels.com /boston-seaport/accommodations/suites (Dec 12) | Patron Tower Suite: "one king bed", "accommodates up to four guests", "800 square feet of space" | 1-bedroom suite for 4 | sofa bed, kitchen |
 
+Build run (12-12 ~17:30Z, no re-fetch): the page cites the Mandarin suite's English URL (mandarinoriental.com/en/boston/back-bay/stay/two-bedroom-family-suite, surfaced by WebSearch titled "Two-Bedroom Family Suite"), the same page as the Thai-locale copy read. Omni dropped (one king for 4, no family setup). Element and RI Cambridge Dec 12 searches: `match` missed Google's titles ("Element by Marriott ...", "Residence Inn by Marriott ..."), so Element shows no price and Cambridge uses the Nov 22 Back Bay/Fenway search; fix the match strings on the next price pull. Re-read Tudor Wharf rooms (Sep 29 copy) from Dec 19.
+
 Not read (left for a later run if needed): Four Seasons One Dalton suites, Hilton Park Plaza connecting rooms (G18 set), Hyatt
 Regency Cambridge, Royal Sonesta, Fairmont Copley, Revere Hotel.
 

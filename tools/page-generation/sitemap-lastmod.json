@@ -510,8 +510,8 @@
       "lastmod": "2026-12-10"
     },
     "where-to-stay/boston-family-hotels.html": {
-      "sha256": "22b0be1fc28cb82a730579927dcfb982ebc724b221946430b626e1d8d85ec3ad",
-      "lastmod": "2026-12-10"
+      "sha256": "29b146cf2d1c55d36a1c7e33df681d2a5a977f1bec6d8501b4e7a3996995773b",
+      "lastmod": "2026-12-12"
     },
     "family-itinerary/boston-with-kids.html": {
       "sha256": "8c3753b9359f0f63188f7cac1331dbe793b442a4c8657b45c26ab66372754cff",
@@ -542,24 +542,28 @@
       "lastmod": "2026-12-08"
     },
     "where-to-stay/new-york-city-family-hotel-rooms.html": {
-      "sha256": "09de9ff6232ee529c9c86ad903e200cafac2c27748e43a373e83a9f0d58ca62d",
-      "lastmod": "2026-11-29"
+      "sha256": "b352369bcbe405923fa90fa5c7d317e70c7f7e4d18e960e360b29c920f724cec",
+      "lastmod": "2026-12-12"
     },
     "where-to-stay/chicago-family-hotel-rooms.html": {
-      "sha256": "0eba38546e56a73f9786ba5655392453577dd312194d5b3ce9efdb29ed97f032",
-      "lastmod": "2026-11-29"
+      "sha256": "d45109d81c30ae71bae9ca610dcfbeeedddf5d46dd0aee7ee79d8527f64639f2",
+      "lastmod": "2026-12-12"
     },
     "where-to-stay/orlando-family-hotel-rooms.html": {
-      "sha256": "505ec0b316d3300b4e87f5fb1bec9598f9e63f247377b900df4e92dbc03968e1",
-      "lastmod": "2026-11-29"
+      "sha256": "340f775d76c874e8595f31e3d5936ed6a5b59c365eec439912a8f82de5e2cf50",
+      "lastmod": "2026-12-12"
     },
     "where-to-stay/las-vegas-family-hotel-rooms.html": {
-      "sha256": "9853d128371b739293a63e385efa3b8a1abc14afabfe485bdee9474542d650cc",
-      "lastmod": "2026-11-29"
+      "sha256": "ea1e61810e88ab3cd0616262c6067f3b60cf7e167ea102e4a7236355c1fddb7e",
+      "lastmod": "2026-12-12"
     },
     "where-to-stay/san-diego-family-hotel-rooms.html": {
-      "sha256": "906664334a3da1713251c59307956d9a650327c276d18e13e8dfc898b948520d",
-      "lastmod": "2026-11-29"
+      "sha256": "36a217df99829c48b7b87b2c72df0a93deac04975f0c565ecd15c89e41ceaac6",
+      "lastmod": "2026-12-12"
+    },
+    "where-to-stay/boston-family-hotel-rooms.html": {
+      "sha256": "db9fc85d74b0cce7da81def42009cc598e4d1f0963a181430a1021900288e7b6",
+      "lastmod": "2026-12-12"
     },
     "where-to-stay/san-antonio-family-hotels.html": {
       "sha256": "b26e7ee6771447e450b720c745f6e0485e98333dc955d9b13e06841dc1db05a0",

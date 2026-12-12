@@ -1,0 +1,602 @@
+{
+ "path": "where-to-stay/boston-family-hotel-rooms.html",
+ "page": {
+  "city": "Boston",
+  "short": "Boston",
+  "title": "Boston Family Hotel Rooms: 2 Bedrooms & Kitchens",
+  "description": "{n} Boston hotels by room type for families: 2-bedroom suites, kitchens, separate bedrooms, connecting rooms, two beds and free breakfast.",
+  "schema_name": "Boston family hotel rooms by setup",
+  "eyebrow": "Boston · family hotel rooms",
+  "h1": "Boston hotel rooms that fit a family",
+  "lead": "{n} hotels from Back Bay to the Seaport sorted by the room you need: 2 bedrooms, a kitchen, a separate room, connecting rooms, two beds or free breakfast.",
+  "catch": "the luxury hotels with 2-bedroom suites (Langham, Mandarin) are the priciest on Google's list. Parking at the city hotels we read is $45–$72 a day or night. Ask for the full total.",
+  "hero": {
+   "src": "../images/boston-long-wharf-harbor.webp",
+   "width": 1280,
+   "height": 960,
+   "alt": "Long Wharf and Boston Harbor from above: the Marriott Long Wharf's red-brick building at left and boats at the docks.",
+   "caption": "Long Wharf and Boston Harbor in 2010; the stepped brick building at left is the Boston Marriott Long Wharf. Photo:",
+   "artist": "Jeremy Keith",
+   "artist_url": "https://www.flickr.com/people/74105777@N00",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2010_LongWharf_Boston.jpg",
+   "source_label": "Wikimedia Commons",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "license_label": "CC BY 2.0",
+   "note": "Resized; not a photo of a room."
+  },
+  "related": [
+   [
+    "./boston-family-hotels.html",
+    "Boston family hotels compared"
+   ],
+   [
+    "../family-itinerary/boston-with-kids.html",
+    "Boston itinerary with kids"
+   ],
+   [
+    "../holidays/boston-christmas-with-kids.html",
+    "Boston at Christmas with kids"
+   ]
+  ],
+  "price_receipts": [
+   "dataforseo-g18-bos-a-2026-11-22.json",
+   "dataforseo-g18-bos-b-2026-11-22.json",
+   "dataforseo-g18-bos-c-2026-11-22.json",
+   "dataforseo-g18-bos-d-2026-11-22.json",
+   "dataforseo-g18-bos-retry-2026-11-22.json",
+   "dataforseo-boston-room-setups-prices-a-2026-12-12.json",
+   "dataforseo-boston-room-setups-prices-b-2026-12-12.json",
+   "dataforseo-boston-room-setups-prices-c-2026-12-12.json",
+   "dataforseo-boston-room-setups-prices-d-2026-12-12.json"
+  ]
+ },
+ "read_on": "2026-12-12",
+ "party": {
+  "adults": 2,
+  "child_ages": [
+   5,
+   8
+  ]
+ },
+ "weekend": {
+  "fri": "2027-01-22",
+  "sat": "2027-01-23",
+  "label": "Fri–Sun, Jan 22–24, 2027"
+ },
+ "setups": {
+  "two-bedroom": {
+   "title": "2-bedroom suites",
+   "short": "2 bedrooms"
+  },
+  "kitchen": {
+   "title": "Kitchen or kitchenette",
+   "short": "Kitchen"
+  },
+  "suite": {
+   "title": "Suites with a separate room",
+   "short": "Separate room"
+  },
+  "connecting": {
+   "title": "Connecting rooms",
+   "short": "Connecting"
+  },
+  "sleeps5": {
+   "title": "Rooms for 5 or more",
+   "short": "Sleeps 5+"
+  },
+  "two-beds": {
+   "title": "Two beds in one room",
+   "short": "2 beds"
+  },
+  "breakfast": {
+   "title": "Free breakfast",
+   "short": "Free breakfast"
+  }
+ },
+ "hotels": [
+  {
+   "id": "residence-inn-back-bay-fenway",
+   "name": "Residence Inn Boston Back Bay/Fenway",
+   "area": "Fenway, Brookline Avenue",
+   "price_title": "Residence Inn by Marriott Boston Back Bay/Fenway",
+   "setups": [
+    "two-bedroom",
+    "kitchen",
+    "breakfast"
+   ],
+   "room": "Two-bedroom suite",
+   "beds": "Not stated",
+   "sleeps": "Up to 8 a room (hotel's limit, not by suite type)",
+   "size": "Not stated",
+   "door": "\"studio, one-, or two-bedroom hotel suites\" (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "\"Fully equipped with refrigerator, microwave & stovetop\" (hotel)",
+   "breakfast": "Free hot breakfast, weekdays 6:30–9:30 a.m., weekends 7–10 a.m. (hotel)",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "Beds in each suite type are not stated: ask for two bedrooms by name. Valet parking is $72 a day (hotel).",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.marriott.com/en-us/hotels/bosfn-residence-inn-boston-back-bay-fenway/rooms/",
+    "read_on": "2026-10-17"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's overview page",
+    "url": "https://www.marriott.com/en-us/hotels/bosfn-residence-inn-boston-back-bay-fenway/overview/",
+    "read_on": "2026-10-23"
+   },
+   "notes": {
+    "two-bedroom": "Studio, 1- and 2-bedroom suites",
+    "kitchen": "Fridge, microwave and stovetop",
+    "breakfast": "Free hot breakfast daily"
+   }
+  },
+  {
+   "id": "residence-inn-tudor-wharf",
+   "name": "Residence Inn Boston Harbor on Tudor Wharf",
+   "area": "Charlestown, on the harbor",
+   "price_title": "Residence Inn by Marriott Boston Harbor on Tudor Wharf",
+   "setups": [
+    "two-bedroom",
+    "kitchen"
+   ],
+   "room": "Two-bedroom suite",
+   "beds": "Not stated",
+   "sleeps": "Not stated",
+   "size": "Not stated",
+   "door": "\"studio, one- and two-bedroom suites\" (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "\"fully equipped kitchens\" (hotel)",
+   "breakfast": "Served weekdays 6:30–9:30 a.m., weekends 7–10 a.m.; whether it is free was not on the pages we read (hotel)",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "Beds in each suite type are not stated. Valet parking is $60 a night (hotel). The hotel lists an indoor pool.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.marriott.com/en-us/hotels/bostw-residence-inn-boston-harbor-on-tudor-wharf/rooms/",
+    "read_on": "2026-09-29"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's overview page",
+    "url": "https://www.marriott.com/en-us/hotels/bostw-residence-inn-boston-harbor-on-tudor-wharf/overview/",
+    "read_on": "2026-10-17"
+   },
+   "notes": {
+    "two-bedroom": "\"two-bedroom hotel suites\" the hotel calls \"ideal for family getaways\"",
+    "kitchen": "Full kitchens"
+   }
+  },
+  {
+   "id": "residence-inn-cambridge",
+   "name": "Residence Inn Boston Cambridge",
+   "area": "Cambridge, Kendall Square (Broadway)",
+   "price_title": "Residence Inn by Marriott Boston Cambridge",
+   "setups": [
+    "two-bedroom",
+    "kitchen"
+   ],
+   "room": "Two-bedroom suite",
+   "beds": "Not stated",
+   "sleeps": "Up to 8 a room (hotel's limit, not by suite type)",
+   "size": "Not stated",
+   "door": "\"studio, one-bedroom and two-bedroom suites\" (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "\"fully equipped kitchens\" (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "Across the river in Cambridge. Beds, breakfast and parking were not on the pages we read.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.marriott.com/en-us/hotels/boscm-residence-inn-boston-cambridge/rooms/"
+   },
+   "notes": {
+    "two-bedroom": "Studio, 1- and 2-bedroom suites",
+    "kitchen": "Full kitchens"
+   }
+  },
+  {
+   "id": "langham-boston",
+   "name": "The Langham, Boston",
+   "area": "Downtown",
+   "price_title": "The Langham, Boston",
+   "setups": [
+    "two-bedroom",
+    "suite",
+    "sleeps5"
+   ],
+   "room": "Two Bedroom Suite or Bi-Level Family Suite",
+   "beds": "Two Bedroom Suite: \"KING BED\" + \"queen-size sofa bed\" in the parlor. Family Suite: \"KING BED AND QUEEN-SIZE SOFA BED\" (hotel)",
+   "sleeps": "6 (Two Bedroom Suite); 4 (Family Suite) (hotel)",
+   "size": "1,100 sq ft (Two Bedroom Suite); 550 sq ft (Family Suite) (hotel)",
+   "door": "Two bedrooms plus a \"Separate parlor area\" (hotel)",
+   "bathrooms": "Family Suite adds a powder room on the first floor (hotel)",
+   "kitchen": "Not stated",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "Google's price is the cheapest room for 4, which may not be these suites. The second bedroom's bed is not stated.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's Two Bedroom Suite page",
+    "url": "https://www.langhamhotels.com/en/the-langham/boston/stay/suites/two-bedroom-suite/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's Family Suite page",
+    "url": "https://www.langhamhotels.com/en/the-langham/boston/stay/family-rooms/bi-level-family-suite/"
+   },
+   "notes": {
+    "two-bedroom": "Two Bedroom Suite: 1,100 sq ft, sleeps 6",
+    "suite": "Bi-Level Family Suite: king + queen sofa bed, 550 sq ft, kids' tent on request",
+    "sleeps5": "Two Bedroom Suite sleeps 6"
+   }
+  },
+  {
+   "id": "mandarin-oriental-boston",
+   "name": "Mandarin Oriental, Boston",
+   "area": "Back Bay",
+   "price_title": "Mandarin Oriental, Boston",
+   "setups": [
+    "two-bedroom",
+    "kitchen",
+    "connecting"
+   ],
+   "room": "Two-Bedroom Family Suite",
+   "beds": "Not stated",
+   "sleeps": "Not stated",
+   "size": "1,590 sq ft (hotel)",
+   "door": "Second bedroom is a connecting room: \"transforms the suite into a two-bedroom layout\" (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "\"a custom kitchenette\" (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Yes, that is how the suite gets its second bedroom (hotel)",
+   "crib": "Not stated",
+   "catch": "The second bedroom is a connecting room: ask what it adds to the price. Google showed a Friday price only.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's Two-Bedroom Family Suite page",
+    "url": "https://www.mandarinoriental.com/en/boston/back-bay/stay/two-bedroom-family-suite"
+   },
+   "notes": {
+    "two-bedroom": "Suite + connecting room, 1,590 sq ft",
+    "kitchen": "Kitchenette in the family suite",
+    "connecting": "Connecting room makes the suite 2 bedrooms"
+   }
+  },
+  {
+   "id": "marriott-long-wharf",
+   "name": "Boston Marriott Long Wharf",
+   "area": "Waterfront, Long Wharf",
+   "price_title": "Boston Marriott Long Wharf",
+   "setups": [
+    "two-bedroom",
+    "two-beds",
+    "sleeps5"
+   ],
+   "room": "Family Waterfront Suite",
+   "beds": "\"a plush king bed\", \"two queen beds\" and \"a sleeper sofa\" across the two rooms (hotel)",
+   "sleeps": "Up to 8 (hotel)",
+   "size": "Not stated",
+   "door": "\"A private entry area leads to two rooms\" (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "Not stated",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "The family suite is a suite plus a separate guest room; size and kitchen are not stated. Google's price may not be this suite.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's suites page",
+    "url": "https://www.marriott.com/en-us/hotels/boslw-boston-marriott-long-wharf/rooms/suites/"
+   },
+   "notes": {
+    "two-bedroom": "Family Waterfront Suite: two rooms, king + two queens + sleeper sofa",
+    "two-beds": "Family suite lists two queen beds",
+    "sleeps5": "Family Waterfront Suite sleeps up to 8"
+   }
+  },
+  {
+   "id": "residence-inn-seaport",
+   "name": "Residence Inn Boston Downtown/Seaport",
+   "area": "Fort Point, Congress Street",
+   "price_title": "Residence Inn by Marriott Boston Downtown/Seaport",
+   "setups": [
+    "kitchen",
+    "suite",
+    "breakfast"
+   ],
+   "room": "One-bedroom suite",
+   "beds": "\"King bed with pull-out sofa bed in each room\" (hotel)",
+   "sleeps": "Not stated",
+   "size": "Not stated",
+   "door": "\"Studio & One bedroom Suites\" (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "\"Fully equipped kitchen\" (hotel)",
+   "breakfast": "Free hot breakfast, weekdays 6–9 a.m., weekends 7–10 a.m. (hotel)",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "No 2-bedroom suite stated. Self-parking is $45 a day (hotel).",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.marriott.com/en-us/hotels/bosfp-residence-inn-boston-downtown-seaport/rooms/",
+    "read_on": "2026-10-17"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's overview page",
+    "url": "https://www.marriott.com/en-us/hotels/bosfp-residence-inn-boston-downtown-seaport/overview/",
+    "read_on": "2026-10-25"
+   },
+   "notes": {
+    "kitchen": "Full kitchen",
+    "suite": "1-bedroom suite: king + pull-out sofa bed",
+    "breakfast": "Free hot breakfast daily"
+   }
+  },
+  {
+   "id": "residence-inn-south-end",
+   "name": "Residence Inn Boston Downtown/South End",
+   "area": "Roxbury, Washington Street",
+   "price_title": "Residence Inn by Marriott Boston Downtown/South End",
+   "setups": [
+    "kitchen",
+    "suite",
+    "breakfast"
+   ],
+   "room": "One-bedroom suite",
+   "beds": "Not stated",
+   "sleeps": "Not stated",
+   "size": "Not stated",
+   "door": "\"separate living and sleeping areas\" (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "\"fully equipped kitchen\" (hotel)",
+   "breakfast": "\"complimentary hot breakfast\", weekdays 6:30–9 a.m., weekends 7–9:30 a.m. (hotel)",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "No 2-bedroom suite stated. Valet only, $55 a night (hotel).",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's overview page",
+    "url": "https://www.marriott.com/en-us/hotels/bosro-residence-inn-boston-downtown-south-end/overview/",
+    "read_on": "2026-10-16"
+   },
+   "notes": {
+    "kitchen": "Full kitchen",
+    "suite": "1-bedroom suite with separate living and sleeping areas",
+    "breakfast": "Free hot breakfast daily"
+   }
+  },
+  {
+   "id": "element-seaport",
+   "name": "Element Boston Seaport District",
+   "area": "Seaport, D Street",
+   "price_title": "Element Boston Seaport District",
+   "setups": [
+    "kitchen",
+    "suite"
+   ],
+   "room": "Suite",
+   "beds": "Suite \"includes a pullout sofa\" (hotel)",
+   "sleeps": "Up to 8 a room (hotel's limit, not by room type)",
+   "size": "Not stated",
+   "door": "\"a separate living room\" (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "The hotel says both \"a full kitchen\" and \"kitchenettes\" (fridge, microwave); ask which your room has (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "Suite size and beds are not stated. Check the live rate.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.marriott.com/en-us/hotels/bosel-element-boston-seaport-district/rooms/",
+    "read_on": "2026-10-16"
+   },
+   "notes": {
+    "kitchen": "Full kitchen or kitchenette",
+    "suite": "Suite: separate living room + pullout sofa"
+   }
+  },
+  {
+   "id": "homewood-seaport",
+   "name": "Homewood Suites Boston Seaport District",
+   "area": "Seaport, Summer Street",
+   "price_title": "Homewood Suites by Hilton Boston Seaport District",
+   "setups": [
+    "kitchen",
+    "connecting",
+    "breakfast"
+   ],
+   "room": "Suite",
+   "beds": "Not stated",
+   "sleeps": "Not stated",
+   "size": "Not stated",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "\"full in-suite kitchens\" (hotel)",
+   "breakfast": "\"Free hot breakfast\" (hotel)",
+   "connecting": "\"Confirmed Connecting rooms: Available\" (hotel)",
+   "crib": "\"Cribs: Available\" (hotel)",
+   "catch": "Room types and beds were not on the pages we read. No self-parking; valet is $62 (hotel).",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.hilton.com/en/hotels/bossyhw-homewood-suites-boston-seaport-district/rooms/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's info page",
+    "url": "https://www.hilton.com/en/hotels/bossyhw-homewood-suites-boston-seaport-district/hotel-info/",
+    "read_on": "2026-10-25"
+   },
+   "notes": {
+    "kitchen": "Full in-suite kitchens",
+    "connecting": "Confirmed connecting rooms",
+    "breakfast": "Free hot breakfast"
+   }
+  },
+  {
+   "id": "homewood-arlington",
+   "name": "Homewood Suites Boston Cambridge-Arlington",
+   "area": "Arlington, outside the city",
+   "price_title": "Homewood Suites by Hilton Boston/Cambridge-Arlington, MA",
+   "setups": [
+    "kitchen",
+    "breakfast"
+   ],
+   "room": "Suite",
+   "beds": "Not stated",
+   "sleeps": "Not stated",
+   "size": "Not stated",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "\"In-Room Kitchen\" (hotel)",
+   "breakfast": "\"Free hot breakfast\" (hotel)",
+   "connecting": "Not stated",
+   "crib": "\"Cribs\" listed (hotel)",
+   "catch": "Outside Boston; we did not check the ride into town. Parking is $20 a day (hotel).",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's home page",
+    "url": "https://www.hilton.com/en/hotels/bosarhw-homewood-suites-boston-cambridge-arlington-ma/",
+    "read_on": "2026-11-25"
+   },
+   "notes": {
+    "kitchen": "Kitchen in every suite",
+    "breakfast": "Free hot breakfast"
+   }
+  },
+  {
+   "id": "embassy-suites-logan",
+   "name": "Embassy Suites Boston at Logan Airport",
+   "area": "East Boston, at the airport",
+   "price_title": "Embassy Suites by Hilton Boston at Logan Airport",
+   "setups": [
+    "suite",
+    "connecting",
+    "breakfast"
+   ],
+   "room": "Two-room suite",
+   "beds": "Not stated",
+   "sleeps": "Not stated",
+   "size": "Not stated",
+   "door": "\"two-room hotel suites\" with \"a separate living space\" (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "\"a wet bar area\", not a kitchen (hotel)",
+   "breakfast": "\"Free made-to-order breakfast\" and an evening reception (hotel)",
+   "connecting": "\"Confirmed Connecting rooms: Available\" (hotel)",
+   "crib": "\"Cribs: Available\" (hotel)",
+   "catch": "At the airport, across the harbor from downtown; free airport shuttle (hotel). Sofa bed not stated.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.hilton.com/en/hotels/bosapes-embassy-suites-boston-at-logan-airport/rooms/",
+    "read_on": "2026-11-21"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's info page",
+    "url": "https://www.hilton.com/en/hotels/bosapes-embassy-suites-boston-at-logan-airport/hotel-info/"
+   },
+   "notes": {
+    "suite": "Two-room suites with a separate living space",
+    "connecting": "Confirmed connecting rooms",
+    "breakfast": "Free made-to-order breakfast; indoor pool"
+   }
+  },
+  {
+   "id": "seaport-hotel",
+   "name": "Seaport Hotel Boston",
+   "area": "Seaport, Seaport Lane",
+   "price_title": "Seaport Hotel Boston",
+   "setups": [
+    "two-beds"
+   ],
+   "room": "Premier Room, Two Double Beds",
+   "beds": "\"two pillowtop double beds\" (hotel)",
+   "sleeps": "4 (hotel)",
+   "size": "Not stated",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "\"mini-fridge\" only (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "Doubles, not queens, and only a mini-fridge.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's room page",
+    "url": "https://www.seaportboston.com/rooms-suites/premier-room-two-double-beds"
+   },
+   "notes": {
+    "two-beds": "Two double beds, \"great for families with kids\""
+   }
+  },
+  {
+   "id": "hyatt-regency-harbor",
+   "name": "Hyatt Regency Boston Harbor",
+   "area": "East Boston, by the airport",
+   "price_title": "Hyatt Regency Boston Harbor",
+   "setups": [
+    "two-beds"
+   ],
+   "room": "2 Double Beds room",
+   "beds": "\"two double beds\" (hotel)",
+   "sleeps": "Not stated",
+   "size": "Not stated",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "Junior Suite lists a \"Minifridge\" (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "Doubles, not queens; occupancy not stated. Across the harbor by the airport.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.hyatt.com/hyatt-regency/en-US/bosha-hyatt-regency-boston-harbor/rooms",
+    "read_on": "2026-10-11"
+   },
+   "notes": {
+    "two-beds": "Two double beds, some with harbor views"
+   }
+  }
+ ],
+ "sections": {
+  "two-bedroom": {
+   "intro": "Two bedrooms let kids sleep early while parents stay up. In Boston they are Residence Inn suites, or luxury suites downtown and in Back Bay.",
+   "check": "Count the beds, not just the bedrooms: most pages here don't say what is in the second bedroom. Ask how many bathrooms."
+  },
+  "kitchen": {
+   "intro": "A kitchen saves on breakfasts and snacks for a family of 4 and helps with early dinners after a museum day.",
+   "check": "\"Kitchenette\" can mean just a fridge and microwave. Look for a stovetop if you plan to cook."
+  },
+  "suite": {
+   "intro": "A separate living room or bedroom lets kids nap or sleep while parents stay up. Some \"suites\" are one big room.",
+   "check": "Ask whether there is a real door. A partition or curtain blocks less light and noise."
+  },
+  "connecting": {
+   "intro": "Two connecting rooms give each pair its own bathroom and a door between them.",
+   "check": "Ask for \"confirmed connecting\" and get it in writing; you pay for both rooms."
+  },
+  "sleeps5": {
+   "intro": "These list 5 or more guests, usually counting a sofa bed.",
+   "check": "Book for everyone, kids included, and ask whether the sofa bed is counted."
+  },
+  "two-beds": {
+   "intro": "Two beds fit two parents and two kids in one room.",
+   "check": "A double is narrower than a queen. Check the bed size on the booking page."
+  },
+  "breakfast": {
+   "intro": "Free breakfast can save a family of 4 a real amount each morning.",
+   "check": "Check it is included in your rate and what time it opens."
+  }
+ }
+}
