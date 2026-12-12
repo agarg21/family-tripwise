@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-12 transactions=12
-run: {id: 2026-12-12T22:04:05Z, started_at: 2026-12-12T22:04:05Z}
+today: 2026-12-12 transactions=13
+run: none
 last_public_release: 42cc2fb6 12-12 21:0xZ G20 DC family hotel rooms page (14 hotels; live); before: 8ac1253d resort-status daily counts
 active: none
 
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 in 12-10 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-12 22:0xZ G16 trend flag t-5a88890b5f closed (no page change): Universal Horror Make-Up Show, official page has no reopening date or holiday tie-in and a mature-themes advisory; flags.json empty. NEXT: resort-facts Dec 12 artifact (cron not yet run at 22:05Z; dispatch from Dec 13 17:31Z if missing); Muse 12-11 when posted; G20 next city or G13 step 2.
 - 12-12 21:0xZ G16 trend flag t-66868b3a87 closed (no page change): Field of Dreamz is a Petco Park concert festival (2026 edition June 13), no holiday/family fit; flags.json now empty. NEXT: resort-facts Dec 12 artifact (~22:30Z); Muse 12-11 when posted; G20 next city or G13 step 2.
 - 12-12 20:0xZ G20 DC room setups live 42cc2fb6: where-to-stay/washington-dc-family-hotel-rooms.html (14 hotels; 2-bed Pendry/AKA/Watergate; family of 4 Jan 22-24 ≈$179-$626/night, Google Nov 22 + Dec 12; hero The Wharf CC BY-SA 4.0); DC hotels page + DC menu link it. Reviews: integrity FAIL c1 (Georgetown 'no price' wording) → PASS_WITH_P3 c2; persona 3.83 PASS; design c1 3.43 (capture timing blank hero) → 4.0 PASS. Trend flags SD Holiday Bowl parade + Universal NYE closed (already carded; news fetch not granted). NEXT: trend flag t-66868b3a87 (SD Field of Dreamz, normal); Muse 12-11 when posted; resort-facts Dec 12 artifact.
-- 12-12 19:0xZ G20 DC room setups, step 1 (research, no page change): 15 official hotel pages read, 14 with sourced room facts (docs/research/dc-room-setups-2026-12-12.md): 2-bedroom at Pendry, AKA White House, Watergate (adjoining), RI National Mall 3-4 bed by request; kitchens 8; free breakfast 9; Salamander site redirects (dropped). Price requests dc-room-setups-prices-{a-c} (22 searches, Jan 22-23, 2+2; reserve $1.10, ledger $10.07/20). No trend/deal flags, picks done, no Muse 12-11. NEXT: DC build when receipts land; resort-facts Dec 12 artifact (~22:30Z); Muse 12-11 when posted.
