@@ -1,0 +1,110 @@
+{
+  "action": "G18",
+  "purpose": "Washington DC room-setups page (G20, owner D60): family-of-4 Fri/Sat Jan 22-23, 2027 for hotels not in the G18 DC set",
+  "hotel_searches": [
+    {
+      "label": "dcr-hh-wharf-jan22-1n",
+      "keyword": "Hyatt House Washington DC/The Wharf",
+      "location_coordinate": "38.8784,-77.0238",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Hyatt House"
+    },
+    {
+      "label": "dcr-hh-wharf-jan23-1n",
+      "keyword": "Hyatt House Washington DC/The Wharf",
+      "location_coordinate": "38.8784,-77.0238",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Hyatt House"
+    },
+    {
+      "label": "dcr-hw-navy-jan22-1n",
+      "keyword": "Homewood Suites Washington DC Capitol-Navy Yard",
+      "location_coordinate": "38.8767,-77.0067",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Capitol-Navy Yard"
+    },
+    {
+      "label": "dcr-hw-navy-jan23-1n",
+      "keyword": "Homewood Suites Washington DC Capitol-Navy Yard",
+      "location_coordinate": "38.8767,-77.0067",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Capitol-Navy Yard"
+    },
+    {
+      "label": "dcr-es-georgetown-jan22-1n",
+      "keyword": "Embassy Suites Washington DC Georgetown",
+      "location_coordinate": "38.9064,-77.0485",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Embassy Suites"
+    },
+    {
+      "label": "dcr-es-georgetown-jan23-1n",
+      "keyword": "Embassy Suites Washington DC Georgetown",
+      "location_coordinate": "38.9064,-77.0485",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Embassy Suites"
+    },
+    {
+      "label": "dcr-aka-wh-jan22-1n",
+      "keyword": "AKA White House Washington DC",
+      "location_coordinate": "38.8996,-77.0397",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "AKA White House"
+    },
+    {
+      "label": "dcr-aka-wh-jan23-1n",
+      "keyword": "AKA White House Washington DC",
+      "location_coordinate": "38.8996,-77.0397",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "AKA White House"
+    }
+  ]
+}

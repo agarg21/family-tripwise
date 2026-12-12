@@ -3,9 +3,9 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-12 transactions=10
-run: {id: 2026-12-12T19:04:09Z, started_at: 2026-12-12T19:04:09Z}
+run: none
 last_public_release: 8ac1253d 12-12 18:44Z resort-status daily counts (code); before: 2e699fbe 12-12 18:3xZ: G20 Boston family hotel rooms page (14 hotels) + room-template readability/date-range fix (live)
-active: none (G20 next city: DC)
+active: none (G20 DC: build when receipts dataforseo-dc-room-setups-prices-{a-c} land)
 
 ## Holds (what, unblock)
 - D67 study past results (7afb9483): if the study receipts are re-priced before Dec 18 (Christmas) / Dec 25 (New Year), run `node tools/holiday-hotel-study-snapshot.mjs` in the same commit (test fails otherwise). P3s: answer box could add seen dates; past label ~33 words; box Christmas bullet repeats headline; range cells wrap at 390.
@@ -30,6 +30,6 @@ active: none (G20 next city: DC)
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 in 12-10 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-12 19:0xZ G20 DC room setups, step 1 (research, no page change): 15 official hotel pages read, 14 with sourced room facts (docs/research/dc-room-setups-2026-12-12.md): 2-bedroom at Pendry, AKA White House, Watergate (adjoining), RI National Mall 3-4 bed by request; kitchens 8; free breakfast 9; Salamander site redirects (dropped). Price requests dc-room-setups-prices-{a-c} (22 searches, Jan 22-23, 2+2; reserve $1.10, ledger $10.07/20). No trend/deal flags, picks done, no Muse 12-11. NEXT: DC build when receipts land; resort-facts Dec 12 artifact (~22:30Z); Muse 12-11 when posted.
 - 12-12 18:0xZ G16 trend flags closed, no page change: t-192bd37f0b (Secret NYC viral rainbow stoop, E 78th St) is a private home, a fast-lane blocker (trend-fast-lane.md: never a private address); t-2e7d316e5b (ClickOrlando: LEGO owners buying Merlin) is ownership news with no visitor-facing date, price or pass change; article fetch not granted, no retry; no LEGOLAND page states ownership. NEXT: resort-status dispatch check after 18:30Z; Muse 12-11 when posted; resort-facts Dec 12 artifact (~22:30Z); G20 DC.
 - 12-12 17:0xZ G20 Boston room setups live 2e699fbe: where-to-stay/boston-family-hotel-rooms.html (14 hotels, Omni dropped; family of 4 Jan 22-24 ≈$138-$635/night, Google receipts Nov 22 + Dec 12; hero Long Wharf CC BY 2.0). Template (6 room pages): one-line price basis, shorter compare intro, fact dates shown as a range when sources are older. Reviews: integrity PASS_WITH_P3 (c2), persona 3.92 PASS, design 4.0 PASS. NEXT: 2 new trend flags (12-12); Muse 12-11 when posted; resort-facts Dec 12 artifact.
-- 12-12 16:0xZ G20 Boston room setups, step 1 (research, no page change): 15 hotels' official room pages read (docs/research/boston-room-setups-2026-12-12.md): 2-bedroom units at 3 Residence Inns, Langham, Long Wharf, Mandarin; kitchens 6; breakfast 7. Price requests boston-room-setups-prices-{a-d} (26 searches, Jan 22-23, 2+2; reserve $1.30, ledger $9.97/20). NEXT: build when receipts land; Muse 12-11 when posted; resort-facts Dec 12 artifact.

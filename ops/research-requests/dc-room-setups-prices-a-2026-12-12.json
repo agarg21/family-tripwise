@@ -1,0 +1,110 @@
+{
+  "action": "G18",
+  "purpose": "Washington DC room-setups page (G20, owner D60): family-of-4 Fri/Sat Jan 22-23, 2027 for hotels not in the G18 DC set",
+  "hotel_searches": [
+    {
+      "label": "dcr-ri-navy-jan22-1n",
+      "keyword": "Residence Inn Washington Capitol Hill/Navy Yard",
+      "location_coordinate": "38.8762,-77.0074",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Capitol Hill/Navy Yard"
+    },
+    {
+      "label": "dcr-ri-navy-jan23-1n",
+      "keyword": "Residence Inn Washington Capitol Hill/Navy Yard",
+      "location_coordinate": "38.8762,-77.0074",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Capitol Hill/Navy Yard"
+    },
+    {
+      "label": "dcr-ri-downtown-jan22-1n",
+      "keyword": "Residence Inn Washington DC Downtown",
+      "location_coordinate": "38.9053,-77.0300",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Residence Inn"
+    },
+    {
+      "label": "dcr-ri-downtown-jan23-1n",
+      "keyword": "Residence Inn Washington DC Downtown",
+      "location_coordinate": "38.9053,-77.0300",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Residence Inn"
+    },
+    {
+      "label": "dcr-ri-foggy-jan22-1n",
+      "keyword": "Residence Inn Washington DC/Foggy Bottom",
+      "location_coordinate": "38.9002,-77.0546",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Foggy Bottom"
+    },
+    {
+      "label": "dcr-ri-foggy-jan23-1n",
+      "keyword": "Residence Inn Washington DC/Foggy Bottom",
+      "location_coordinate": "38.9002,-77.0546",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Foggy Bottom"
+    },
+    {
+      "label": "dcr-ri-mall-jan22-1n",
+      "keyword": "Residence Inn Washington DC National Mall",
+      "location_coordinate": "38.8836,-77.0163",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Residence Inn"
+    },
+    {
+      "label": "dcr-ri-mall-jan23-1n",
+      "keyword": "Residence Inn Washington DC National Mall",
+      "location_coordinate": "38.8836,-77.0163",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Residence Inn"
+    }
+  ]
+}
