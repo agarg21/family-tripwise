@@ -1,0 +1,110 @@
+{
+  "action": "G18",
+  "purpose": "Boston room-setups page (G20, owner D60): family-of-4 Fri/Sat Jan 22-23, 2027 for hotels not in the G18 Boston set",
+  "hotel_searches": [
+    {
+      "label": "bor-ri-seaport-jan22-1n",
+      "keyword": "Residence Inn Boston Downtown/Seaport",
+      "location_coordinate": "42.3505,-71.0480",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Downtown/Seaport"
+    },
+    {
+      "label": "bor-ri-seaport-jan23-1n",
+      "keyword": "Residence Inn Boston Downtown/Seaport",
+      "location_coordinate": "42.3505,-71.0480",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Downtown/Seaport"
+    },
+    {
+      "label": "bor-ri-tudor-jan22-1n",
+      "keyword": "Residence Inn Boston Harbor on Tudor Wharf",
+      "location_coordinate": "42.3700,-71.0610",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Tudor Wharf"
+    },
+    {
+      "label": "bor-ri-tudor-jan23-1n",
+      "keyword": "Residence Inn Boston Harbor on Tudor Wharf",
+      "location_coordinate": "42.3700,-71.0610",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Tudor Wharf"
+    },
+    {
+      "label": "bor-ri-southend-jan22-1n",
+      "keyword": "Residence Inn Boston Downtown/South End",
+      "location_coordinate": "42.3330,-71.0800",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "South End"
+    },
+    {
+      "label": "bor-ri-southend-jan23-1n",
+      "keyword": "Residence Inn Boston Downtown/South End",
+      "location_coordinate": "42.3330,-71.0800",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "South End"
+    },
+    {
+      "label": "bor-ri-cambridge-jan22-1n",
+      "keyword": "Residence Inn Boston Cambridge",
+      "location_coordinate": "42.3632,-71.0855",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Residence Inn Boston Cambridge"
+    },
+    {
+      "label": "bor-ri-cambridge-jan23-1n",
+      "keyword": "Residence Inn Boston Cambridge",
+      "location_coordinate": "42.3632,-71.0855",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Residence Inn Boston Cambridge"
+    }
+  ]
+}

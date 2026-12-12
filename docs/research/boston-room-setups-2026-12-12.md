@@ -1,0 +1,46 @@
+# Boston family hotel rooms by setup: source read (G20, 2026-12-12)
+
+Owner D60 (room-setup pages; Boston after San Diego). Demand (room-setups-cities-demand-2026-11-28.md): Boston 1,510/mo,
+"suites" 1,000 and "2 bedroom suites" 390, so lead with 2-bedroom units, suites and kitchens. Official pages read once on
+2026-12-12 (~16:10Z) through WebSearch on the operator's domain, then WebFetch (a model-extracted reading of page text; spot-check
+quotes on the build run's screenshots, not by re-fetching). Several Marriott/Hilton/Hyatt reads came back as the fetch tool's
+stored copies; the copy date is given and is the observation date for those facts. Quotes are the extract's exact words.
+"Not stated" = not in the text we could read. Nothing here is a booking quote.
+
+Prices: G18 Boston receipts (Nov 22; Jan 22-23, 2027) cover Residence Inn Back Bay/Fenway, Hilton Park Plaza, Four Seasons,
+The Langham. New requests for the rest: ops/research-requests/boston-room-setups-prices-{a,b,c,d}-2026-12-12.json (26 searches,
+Fri Jan 22 and Sat Jan 23, 2027, 1 night each, 2 adults + kids 5 and 8; coordinates approximate from the addresses below;
+`match` picks the hotel by title; reserve USD 1.30, prior ledger USD 9.97 of 20).
+
+| Hotel (area) | Source read (copy date) | Room facts (exact words) | Setups it supports | Gaps |
+|---|---|---|---|---|
+| Residence Inn Back Bay/Fenway (Fenway) | marriott.com bosfn /rooms/ (Oct 17) + /overview/ (Oct 23) | "Guests can choose studio, one-, or two-bedroom hotel suites in Boston"; "Fully equipped with refrigerator, microwave & stovetop"; "Maximum 8 guests per room"; "Free Full American and Hot Breakfast;Monday-Friday 6:30 AM-9:30 AM,Saturday-Sunday 7:00 AM-10:00 AM"; valet "Daily: $72.00". Address "125 Brookline Avenue, Boston, 02215" | 2-bedroom, kitchen, breakfast | beds per type, sofa bed; pool listed as both "Indoor Pool" and "Rooftop Pool" |
+| Residence Inn Downtown/Seaport (Fort Point) | marriott.com bosfp /rooms/ (Oct 17) + /overview/ (Oct 25) | "Studio & One bedroom Suites feature 12 ft ceilings"; "King bed with pull-out sofa bed in each room"; "Fully equipped kitchen with state-of-the-art stainless steel appliances"; "Free Full American and Hot Breakfast;Monday-Friday 6:00 AM-9:00 AM,Saturday-Sunday 7:00 AM-10:00 AM"; self parking "$45.00 per day". Address "370 Congress Street, Boston, 02210" | kitchen, sofa bed, 1-bedroom, breakfast | no 2-bedroom stated |
+| Residence Inn Boston Harbor on Tudor Wharf (Charlestown) | marriott.com bostw /rooms/ (Sep 29) + /overview/ (Oct 17) | "Our spacious two-bedroom hotel suites in Boston are ideal for family getaways"; "studio, one- and two-bedroom suites"; "fully equipped kitchens"; "Indoor Pool"; breakfast "Monday-Friday 6:30 AM-9:30 AM,Saturday-Sunday 7:00 AM-10:00 AM"; valet "USD 60/night (in/out privileges)". Address "34-44 Charles River Avenue, Boston, 02129" | 2-bedroom, kitchen, breakfast, pool | beds per type; rooms copy Sep 29 (>60 days: re-read before build if a fact is shown dated) |
+| Residence Inn Downtown/South End (South End/Roxbury) | marriott.com bosro /overview/ (Oct 16) | "spacious studio and one-bedroom suites featuring separate living and sleeping areas"; "fully equipped kitchen"; "complimentary hot breakfast", "Monday-Friday 6:30 AM-9:00 AM,Saturday-Sunday 7:00 AM-9:30 AM"; "Valet Parking only at $55 per vehicle per night". Address "2001 Washington Street, Roxbury, 02119" | 1-bedroom, kitchen, breakfast | beds, sofa bed |
+| Residence Inn Boston Cambridge (Kendall Sq.) | marriott.com boscm /rooms (Dec 12) + /hotel-rooms/ (Dec 12) | "studio, one-bedroom and two-bedroom suites"; "fully equipped kitchens"; "Maximum 8 guests per room"; fragment "separate bedroom 2 queens living room" (not tied to a type: do not show as a bed fact). Address "120 Broadway, Cambridge, 02142" | 2-bedroom, kitchen | beds, breakfast, parking |
+| Element Boston Seaport District (Seaport) | marriott.com bosel /rooms/ (Oct 16) | "kitchenettes featuring a fridge, pantry, microwave and more"; "Our extended stay hotel rooms in South Boston feature a full kitchen"; suite "includes a pullout sofa and a separate living room"; "Maximum 8 guests per room". Address "391-395 D Street, Boston, 02210" | kitchen(ette), suite with sofa | beds, breakfast, parking (overview unread) |
+| Homewood Suites Boston Seaport District (Seaport) | hilton.com bossyhw /rooms/ (Dec 12) + /hotel-info/ (Oct 25) | "Free hot breakfast" (buffet); "full in-suite kitchens" (meta); "Confirmed Connecting rooms: Available"; "Cribs: Available"; "Self-parking: Not available", "Valet parking: $62.00" (unit not stated). Address "670 Summer Street, Boston, 02210" | kitchen, breakfast, connecting | room types, beds |
+| Homewood Suites Boston Cambridge-Arlington (Arlington) | hilton.com bosarhw / (Nov 25) | "all-suites hotel"; "In-Room Kitchen"; "Free hot breakfast"; "Cribs"; self-parking "On-site, $20.00 per day"; "Bedroom with Queen Size Bed" (alt text only). Address "1 Massachusetts Avenue, Arlington, 02474" | kitchen, breakfast, cheap parking | room types; outside the city (Red Line from Alewife not read) |
+| Embassy Suites Boston at Logan Airport (East Boston) | hilton.com bosapes /rooms/ (Nov 21) + /hotel-info/ (Dec 12) | "two-room hotel suites"; "a separate living space, a wet bar area" (meta); "Free made-to-order breakfast"; "Complimentary evening reception"; "Indoor pool"; airport shuttle "Available, Complimentary"; "Confirmed Connecting rooms: Available"; "Cribs: Available"; "Valet parking: $60.00" (unit not stated). Address "207 Porter Street, Boston, 02128" | separate living room, breakfast, pool, connecting | beds, sofa bed (not stated) |
+| The Langham, Boston (Downtown) | langhamhotels.com /family-rooms/bi-level-family-suite + /suites/two-bedroom-suite (Dec 12) | Bi-Level Family Suite: "KING BED AND QUEEN-SIZE SOFA BED", "FOUR GUESTS", "51㎡ / 550ft²", "Additional powder room on first floor", "Children's tent and robes (available upon request)". Two Bedroom Suite: "KING BED", "Separate parlor area with queen-size sofa bed", "SIX GUESTS", "102㎡ / 1100ft²" | 2-bedroom, separate bedroom, sofa bed | 2nd bedroom's bed not stated |
+| Mandarin Oriental, Boston (Back Bay) | mandarinoriental.com /th/boston/back-bay/stay/two-bedroom-family-suite (Dec 12; Thai locale, English quotes) | "A connecting room option transforms the suite into a two-bedroom layout, ideal for families or groups"; "1,590 sq ft (147 sq m)"; "Enjoy a separate living area, dining space, and a custom kitchenette" | 2-bedroom via connecting room, kitchenette | beds, occupancy |
+| Boston Marriott Long Wharf (Waterfront) | marriott.com boslw /rooms/suites (Dec 12) | Family Waterfront Suite: "a plush king bed", "two queen beds", "separate water view guest room", "a sleeper sofa", "up to eight guests", "A private entry area leads to two rooms". One Bedroom King Suite: "a pull-out sofa bed" | 2-bedroom (suite + joined room), two queens, sofa bed | size, kitchen |
+| Seaport Hotel (Seaport) | seaportboston.com /rooms-suites/premier-room-two-double-beds (Dec 12) | "two pillowtop double beds"; "accommodate four people and great for families with kids"; "mini-fridge". Address "1 Seaport Lane, Boston, 02210" | two doubles (sleeps 4) | size, connecting, cribs |
+| Hyatt Regency Boston Harbor (East Boston, airport) | hyatt.com bosha /rooms (Oct 11) | "2 Double Beds" rooms: "two double beds" (incl. harbor view, high floor); Junior Suite: "a king bed", "754-square-foot suite", "Minifridge". Address "101 Harborside Drive, Boston, 02128" | two doubles, junior suite | occupancy, sofa bed |
+| Omni Boston Hotel at the Seaport (Seaport) | omnihotels.com /boston-seaport/accommodations/suites (Dec 12) | Patron Tower Suite: "one king bed", "accommodates up to four guests", "800 square feet of space" | 1-bedroom suite for 4 | sofa bed, kitchen |
+
+Not read (left for a later run if needed): Four Seasons One Dalton suites, Hilton Park Plaza connecting rooms (G18 set), Hyatt
+Regency Cambridge, Royal Sonesta, Fairmont Copley, Revere Hotel.
+
+Read: 15 hotels with at least one sourced room fact (D60 bar 10+). Strong for the page's lead (2 bedrooms / suites, the Boston
+demand): Residence Inn Back Bay/Fenway, Tudor Wharf, Cambridge (studio/1/2-bedroom + kitchens), Langham Two Bedroom Suite and
+Bi-Level Family Suite, Long Wharf Family Waterfront Suite, Mandarin two-bedroom family suite. Kitchens: 6 Residence Inn/Element/
+Homewood. Breakfast: 4 Residence Inns, 2 Homewoods, Embassy Suites. Two doubles: Seaport Hotel, Hyatt Regency Harbor. Areas: Back
+Bay/Fenway, Downtown/Waterfront, Seaport, Charlestown, South End, Cambridge, East Boston (airport), Arlington.
+
+Next (branch q/G20-boston): 1) read receipts dataforseo-boston-room-setups-prices-{a,b,c,d}-2026-12-12.json once the workflow
+commits them, plus the Nov 22 g18-bos receipts for Back Bay/Fenway and The Langham; 2) build tools/page-generation/
+boston-room-setups.json (lead with 2-bedroom units and suites, then kitchens, breakfast, two doubles; no bunk section; party fixed
+2+2; per-hotel area), a licence-safe hero not used by another Boston page, add to ROOM_SETUP_FILES, link from the Boston hotels
+page, build, 3 reviews. Do not re-fetch these pages before Dec 19 (weekly limit).

@@ -1,0 +1,110 @@
+{
+  "action": "G18",
+  "purpose": "Boston room-setups page (G20, owner D60): family-of-4 Fri/Sat Jan 22-23, 2027 for hotels not in the G18 Boston set",
+  "hotel_searches": [
+    {
+      "label": "bor-element-jan22-1n",
+      "keyword": "Element Boston Seaport District",
+      "location_coordinate": "42.3446,-71.0432",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Element Boston"
+    },
+    {
+      "label": "bor-element-jan23-1n",
+      "keyword": "Element Boston Seaport District",
+      "location_coordinate": "42.3446,-71.0432",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Element Boston"
+    },
+    {
+      "label": "bor-hw-seaport-jan22-1n",
+      "keyword": "Homewood Suites Boston Seaport District",
+      "location_coordinate": "42.3420,-71.0350",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Homewood"
+    },
+    {
+      "label": "bor-hw-seaport-jan23-1n",
+      "keyword": "Homewood Suites Boston Seaport District",
+      "location_coordinate": "42.3420,-71.0350",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Homewood"
+    },
+    {
+      "label": "bor-hw-arlington-jan22-1n",
+      "keyword": "Homewood Suites Boston Cambridge-Arlington",
+      "location_coordinate": "42.3990,-71.1360",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Arlington"
+    },
+    {
+      "label": "bor-hw-arlington-jan23-1n",
+      "keyword": "Homewood Suites Boston Cambridge-Arlington",
+      "location_coordinate": "42.3990,-71.1360",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Arlington"
+    },
+    {
+      "label": "bor-es-logan-jan22-1n",
+      "keyword": "Embassy Suites Boston at Logan Airport",
+      "location_coordinate": "42.3720,-71.0320",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Embassy Suites"
+    },
+    {
+      "label": "bor-es-logan-jan23-1n",
+      "keyword": "Embassy Suites Boston at Logan Airport",
+      "location_coordinate": "42.3720,-71.0320",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Embassy Suites"
+    }
+  ]
+}
