@@ -35,6 +35,7 @@
   });
 };
   const ageDays = (from, to) => (Date.parse(`${to}T00:00:00Z`) - Date.parse(`${from}T00:00:00Z`)) / 86400000;
+  const tileWords = (h) => h.replace(/<[^>]+>/g, " ").replace(/&[#\w]+;/g, "x").split(/\s+/).filter(Boolean).length;
   function camRead(feedResort, now = new Date()) {
   if (!feedResort) return { state: "none", reason: "Cam reads show here only when a recent one has passed a separate automated accuracy check." };
   if (feedResort.publish !== true) return { state: "none", reason: "Cam reads show here only when a recent one has passed a separate automated accuracy check." };
@@ -162,12 +163,15 @@
   if (r.status_chip && typeof n !== "number" && !r.status_not_open) return { chip, variant: "neutral", text: `${e(r.status_note)} (read\u00a0${nb(read)}).` };
   return { chip, variant: n === 0 || (typeof n !== "number" && r.status_not_open) ? "skip" : "neutral", text: chip ? `${e(r.status_note)}.` : `${e(r.status_note)} (checked\u00a0${nb(read)}).` };
 }
-  function seasonLine(r, today) {
+  function seasonLine(r, today, brief = false) {
   const s = r.season_open;
   if (!s || (s.date && s.date >= today) || (s.until && today > s.until)) return "";
-  const src = s.href ? `<a href="${e(s.href)}">${e(s.src)}</a>` : e(s.src);
-  return s.quote ? ` ${src} said \u201c${e(s.quote)}\u201d (read\u00a0${short(s.read).replace(" ", "\u00a0")}).`
-    : ` Season opening was set for ${e(s.when)} per ${src} (read\u00a0${short(s.read).replace(" ", "\u00a0")}).`;
+  // Brief form names the source as "its site" (still linked) so the tile stays at 30 words or fewer (G13 audit 12-12).
+  const name = brief ? "its site" : s.src;
+  const src = s.href ? `<a href="${e(s.href)}">${e(name)}</a>` : e(name);
+  const read = `read\u00a0${short(s.read).replace(" ", "\u00a0")}`;
+  return s.quote ? ` ${src} said \u201c${e(s.quote)}\u201d (${read}).`
+    : ` Posted opening: ${e(s.when.replace(" (a target date)", ""))} (${s.when.includes("(a target date)") ? "target; " : ""}${src}, ${read}).`;
 }
   function readCard(r, read, today, fc = "") {
   // Answer tiles (owner 11-30): Is it open? · New snow coming? · On the cams · Kid ticket, each a short answer
@@ -195,7 +199,12 @@
     // One label for every "no count today" case (persona P2 12-07: the "Is <Resort> Open Today?" title met three
     // different labels). The reader takes counts from the page's text only, so the line says what we could read,
     // not what the page shows in a browser; a dated, sourced season-opening line follows where we have one.
-    : tile("Is it open today?", "No lift count today", `${r.status_label ? `Check <a href="${e(r.status_page)}">${e(r.status_label)}</a> for open lifts.` : `Check its <a href="${e(r.status_page)}">snow report</a> for open lifts.`} ${recentNoCount ? `Its page gave no count we could read (${ageDays(r.live.read_et.date, today) === 1 ? "yesterday, " : ""}${e(localTime(r.live.read_at, r))} ${zoneLabel(r)} ${short(r.live.read_et.date)}).` : r.live?.read_at ? `We've had no count from its site in 7 days.` : `We haven't read a count from its site yet.`}${seasonLine(r, today)}`);
+    : (() => {
+      const lead = r.status_label ? `Open lifts: see <a href="${e(r.status_page)}">${e(r.status_label)}</a>.` : `Open lifts: see its <a href="${e(r.status_page)}">snow report</a>.`;
+      const reader = recentNoCount ? `No count we could read (${ageDays(r.live.read_et.date, today) === 1 ? "yesterday, " : ""}${e(localTime(r.live.read_at, r))} ${zoneLabel(r)} ${short(r.live.read_et.date)}).` : r.live?.read_at ? `No count from its site in 7 days.` : `No count read from its site yet.`;
+      const full = `${lead} ${reader}${seasonLine(r, today)}`;
+      return tile("Is it open today?", "No lift count today", tileWords(full) <= 30 ? full : `${lead} ${reader}${seasonLine(r, today, true)}`);
+    })()
   const kt = r.kid_tile;
   const kidTile = kt ? tile("Kid ticket", e(kt.big), `${e(kt.sub)}${kt.href ? ` <a href="${e(kt.href)}">${e(kt.link ?? "Ticket page")}</a>.` : ""}`) : "";
   const howTo = (camNote) => `<details class="review-more ski-how"><summary>How we read this</summary>

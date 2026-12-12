@@ -109,7 +109,7 @@ test("status_read dates the resort's own status apart from the other facts (Moun
   const f = { resorts: { "mount-snow": { publish: true, status: "Thin cover", line: "", read_at: "2026-11-30T15:10:00Z", cams_used: 2, cams_total: 5, fields: {}, cams: [] } } };
   assert.match(visible(drawnRead("mount-snow", data, "2026-11-30", f, new Date("2026-11-30T15:30:00Z"), NO_CODE_READS).card), /when we checked Nov\s23[^]*0 of 19 lifts open/, "leads within 7 days of its own read");
   const old = { ...f, resorts: { "mount-snow": { ...f.resorts["mount-snow"], read_at: "2026-12-01T15:10:00Z" } } };
-  assert.match(visible(drawnRead("mount-snow", data, "2026-12-01", old, new Date("2026-12-01T15:30:00Z"), NO_CODE_READS).card), /No lift count today[\s\S]*Check its\s+snow report/, "drops after 7 days");
+  assert.match(visible(drawnRead("mount-snow", data, "2026-12-01", old, new Date("2026-12-01T15:30:00Z"), NO_CODE_READS).card), /No lift count today[\s\S]*Open lifts: see its\s+snow report/, "drops after 7 days");
   assert.deepEqual(validateResort({ ...data.resorts["mount-snow"], status_read: "Nov 16" }).filter((x) => x.startsWith("status_read")).length, 1);
 });
 
@@ -186,7 +186,7 @@ test("feed wiring: feed keys and cam names map to our resorts (hunter-mountain r
   const noOpen = { ...data, resorts: { ...data.resorts, windham: { ...data.resorts.windham, opening: undefined, status_read: "2026-11-25" } } };
   assert.match(visible(drawnRead("windham", noOpen, "2026-11-25", { resorts: {} }, new Date("2026-11-25T15:30:00Z")).card), /No lifts open when we checked Nov\s25[^]*0 of 12 lifts and 0 of 60 trails open/);
   assert.match(visible(drawnRead("hunter-mountain", data, "2026-11-16", { resorts: { hunter: { ...f.resorts.hunter, read_at: "2026-11-16T15:10:00Z" } } }, new Date("2026-11-16T15:30:00Z")).card), /Fair on cams/);
-  assert.match(visible(dh.card), /No lift count today[\s\S]*Check its\s+snow report/, "a status read over 7 days old does not lead");
+  assert.match(visible(dh.card), /No lift count today[\s\S]*Open lifts: see its\s+snow report/, "a status read over 7 days old does not lead");
 });
 
 test("page script: committed copy matches the generator, requests only the feed, and re-ages the deploy-time read", async () => {
@@ -959,14 +959,16 @@ test("no lift count today: one label, honest reader line, dated season-opening l
   const card = (html) => visible(html.match(/<section id="ski-answer"[\s\S]*?<\/section>/)[0]);
   const today = card(resortPage("okemo", data, "2026-12-07", null, new Date("2026-12-07T19:00:00Z"), st("2026-12-07", "2026-12-07T18:41:00Z")));
   assert.match(today, /Is it open today\?\s+No lift count today/);
-  assert.match(today, /gave no count we could read \(1:41pm ET Dec 7\)/);
+  assert.match(today, /No count we could read \(1:41pm ET Dec 7\)/);
   assert.doesNotMatch(today, /showed no lift count|No recent lift count|Lift count not read yet/);
-  assert.match(today, /Season opening was set for Sat, Nov\s21 per\s+Okemo&#39;s site\s+\(read\s+Nov\s14\)/);
+  assert.match(today, /Posted opening: Sat, Nov\s21 \(Okemo&#39;s site, read\s+Nov\s14\)\./);
+  // The tile stays under the 30-word first-screen paragraph limit (G13 audit 12-12).
+  assert.ok(today.match(/No lift count today\s+([\s\S]*?)(?:New snow coming|$)/)[1].trim().split(/\s+/).length <= 30);
   const next = card(resortPage("okemo", data, "2026-12-08", null, new Date("2026-12-08T14:00:00Z"), st("2026-12-07", "2026-12-07T18:41:00Z")));
   assert.match(next, /\(yesterday, 1:41pm ET Dec 7\)/, "a read from yesterday says so");
   const never = card(resortPage("okemo", data, "2026-12-07", null, new Date("2026-12-07T19:00:00Z"), { resorts: {} }));
-  assert.match(never, /No lift count today[\s\S]*haven't read a count/);
+  assert.match(never, /No lift count today[\s\S]*No count read from its site yet/);
   // Before the posted date the page leads with "Not open yet", never a season line.
   const before = card(resortPage("okemo", data, "2026-11-20", null, new Date("2026-11-20T19:00:00Z"), { resorts: {} }));
-  assert.doesNotMatch(before, /Season opening was set/);
+  assert.doesNotMatch(before, /Posted opening/);
 });
