@@ -132,6 +132,25 @@
       "list_until": "2026-11-28"
     },
     {
+      "operator": "Royal Caribbean, cruises",
+      "deadline": "book by Jan 4, 2027",
+      "kind": "Cruise sale",
+      "text": "Book Dec 8, 2026 to Jan 4, 2027, for cruises leaving Dec 9 or later: 3rd and 4th guests in your cabin pay $0 cruise fare on select 3+ night sailings, and the 2nd guest gets 60% off; the terms say the two combine. Taxes, fees and port costs are charged for all 4. The free 3rd and 4th fares skip Dec 17, 2026 to Jan 4, 2027, Mar 5 to Apr 4, 2027 (spring break), May 28 to Aug 20, 2027 (summer), Feb 4-8, 2027 on Navigator of the Seas, and later holiday, spring and summer dates (May 26 to Aug 18, 2028). Eligible ports and ships not listed. No fares shown, so we can't total it.",
+      "lines": [
+        "3rd and 4th guests in your cabin pay $0 cruise fare on select 3+ night sailings; the 2nd guest gets 60% off. The terms say the two combine.",
+        "No fares shown, so we can't total it. Ask for a quote for 2 adults + 2 kids in one cabin, with taxes, fees and port costs for all 4.",
+        "Book Dec 8, 2026 to Jan 4, 2027, for cruises leaving Dec 9 or later.",
+        "The catch: the free 3rd and 4th fares skip holidays, spring break and summer, so they fit a January, late-spring or fall trip.",
+        "Not free: Dec 17, 2026 to Jan 4, 2027; Mar 5 to Apr 4, 2027 (spring break); May 28 to Aug 20, 2027 (summer); Feb 4-8, 2027 on Navigator.",
+        "Later: Thanksgiving and Christmas to New Year in 2027 and 2028, May 26 to Aug 18, 2028, some spring 2028-29 weeks and Alaska cruise tours each summer.",
+        "Eligible ports and ships not listed; check your sailing."
+      ],
+      "source_label": "Royal Caribbean promotion terms",
+      "url": "https://www.royalcaribbean.com/terms-and-conditions/promotions",
+      "observed_on": "2026-12-11",
+      "list_until": "2027-01-04"
+    },
+    {
       "operator": "Royal Caribbean Last Chance sale, cruises",
       "deadline": "book Dec 4 to 7, 2026",
       "kind": "Cruise sale",
