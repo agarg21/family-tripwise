@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-12 transactions=7
-run: {id: 2026-12-12T13:04Z, started_at: 2026-12-12T13:04Z}
-last_public_release: 51d22adc 12-12 12:4xZ: G05 P2s Southern Hill dated weekends + Meadowlark cost line; Dec 12-13 queues/cards (live)
+today: 2026-12-12 transactions=8
+run: none
+last_public_release: e7329bfe 12-12 13:3xZ: G13 rank 19 theme-park Christmas page links Busch Gardens + SeaWorld pass guides (live)
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 in 12-10 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-12 13:0xZ G13 audit rank 19 (live e7329bfe): theme-park Christmas page 'Going more than once?' now links busch-gardens-passes + seaworld-passes (Williamsburg/SD/SA pass_check -> ended checks map to brand guides; Tampa/Orlando check links drop Dec 14, wording flips to 'last prices we saw'). Integrity PASS_WITH_P3, persona 4.08, design 4.0. P3s: brand vs check link tails identical; brand order differs; 'Busch Gardens passes' vs page 'Fun Card'. Sesame Place passes still 3 inbound (no non-deal page mentions it). NEXT: 2 normal trend flags (NYC ski, SA cold front); Muse 12-11 when posted; resort-facts Dec 12 artifact.
 - 12-12 12:0xZ G05 P2 fixes (live 51d22adc): Southern Hill title "weekends through Dec 20", dated changes Dec 13/14 drop past weekends and u-pick days (Dec 13 post: "Sun Dec 13, then Sat-Sun Dec 19-20"); Meadowlark post cost "Kids free: ... $46-$48 Dec 14 (usually $92-$96), $38 Jan 2 (usually $76)". Queues 12-12/12-13 + 2 cards refreshed. Integrity c1 FAIL (P2 static post.when) -> c2 PASS; persona 4.17; design 4.0. P3s: Meadowlark split cost per date/"Mon Dec 14"; Dec 19-20 hyphen wrap at 390; card "Tip" vs page "Good to know". NEXT: Muse 12-11 when posted; resort-facts Dec 12 artifact; G13 step 2.
 - 12-12 11:0xZ G05 sweep: Dec 12 queue (Waterway Santa, SeaWorld Fun Card, Meadowlark) + Dec 13 (Southern Hill, JetBlue bags, Bronx Zoo lights; Six Flags GA skipped per skip list); /this-week/ unchanged; no new items fetched (live 3cd933fa). Integrity PASS_WITH_P3, persona 4.13, design 4.0. Persona P2s fixed 51d22adc. NEXT: Muse 12-11 when posted; resort-facts Dec 12 artifact; G13 step 2.
-- 12-12 10:0xZ G16 calendar row 10 (NYE, capture by Dec 12): Orlando 'New this season' line: Magic Kingdom/EPCOT special NYE fireworks (Disney, read Nov 25) + Universal parks/CityWalk celebration (read Dec 11), no times or costs posted (live 13df10a8; Dec 12-31). Integrity PASS_WITH_P3 (link goes to Universal only; 'extra costs' may read as free), persona 4.08, design 4.14. NEXT: G05 after 06:00 ET; Muse 12-11 when posted; resort-facts Dec 12 artifact; G13 step 2.
