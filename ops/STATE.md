@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-12 transactions=4
-run: none
+run: {id: 2026-12-12T10:04Z, started_at: 2026-12-12T10:04Z}
 last_public_release: bd911e0c 12-12 09:4xZ: Busch Gardens + Six Flags pass guides: open-now answer line 33 -> 30 words, exclusions explicit (live)
 active: none
 
