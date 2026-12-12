@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-12 transactions=0
-run: {id: 2026-12-12T05:04:12Z, started_at: 2026-12-12T05:04:12Z}
-last_public_release: 5e32b24c 12-12 01:4xZ: G16 NYC Rockefeller card rink rental/kid rules/Top of the Rock Santa (live)
+today: 2026-12-12 transactions=1
+run: none
+last_public_release: 573d70ef 12-12 05:4xZ: G09w RC BOGO60 + free 3rd/4th can't-price card to Jan 4 (live)
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 in 12-10 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-12 05:0xZ G09w RC terms re-read (HOLDS Dec 12): BOGO60 + Free 3rd & 4th book Dec 8-Jan 4, 2027; card on BF page "can't price yet" (live 573d70ef), blackouts + "the catch" line + quote ask. Integrity PASS_WITH_P3; persona 3.75 c1 (P2 no quote line, catch unclear) -> 4.08 c2; design 4.29. NEXT: Muse 12-11 when posted; NYCB/TWB Nutcracker re-reads; G13 step 2.
 - 12-12 03:0xZ G16 calendar row 6: Orlando Ballet Nutcracker weekly re-read (ballet + Dr. Phillips pages, stored copies): unchanged, still unpriced, Dec 22-24 time conflict kept; no page change. docs/research/orlando-ballet-nutcracker-2026-12-11.md. NEXT: RC terms re-read Dec 12; Muse 12-11 when posted; NYCB/TWB Nutcracker re-reads from Dec 12; G13 step 2.
 - 12-12 02:0xZ G16 trend flags t-8ca6664388 (Misfit Island lights, Long Island private-home display, no official dates/access; outside NYC page scope) and t-b6c1e9573f (USAA car gifts, no trip) closed, no page change. docs/research/trend-misfit-island-usaa-2026-12-11.md. NEXT: RC terms re-read Dec 12; Muse 12-11 when posted; G16 calendar / G13 step 2.
-- 12-12 01:04Z G16 hold re-read Rockefeller (live 5e32b24c): official Dec-day guide (Nov 23) read Dec 11: rink rental $12 + tax (4 skaters with rentals ≈ $136 plus tax), under-6/7-13 rink rules, penguin aids to rent, Top of the Rock Santa to Dec 25; no daily tree hours (MP 5 a.m.-midnight stays unpublished). Integrity PASS_WITH_P3, persona 4.08 (c2, P2 age-6 gap labelled), design 4.0. NEXT: 2 new trend flags (70992b39); RC terms re-read Dec 12; Muse 12-11 when posted.
