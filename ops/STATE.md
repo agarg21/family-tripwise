@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-11 transactions=20
-run: none
+run: {id: 2026-12-12T03:04:33Z, started_at: 2026-12-12T03:04:33Z}
 last_public_release: 5e32b24c 12-12 01:4xZ: G16 NYC Rockefeller card rink rental/kid rules/Top of the Rock Santa (live)
 active: none
 
