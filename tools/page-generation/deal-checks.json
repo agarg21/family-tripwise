@@ -4604,7 +4604,7 @@
         ["Parks covered", "The Gold card reads \"Free Parking & Access to parks in TX & OK, including Schlitterbahn\" (December 10); Silver listed Fiesta Texas and Hurricane Harbor San Antonio (pass page read November 6)."],
         ["Child ages", "Not stated on the pass or ticket pages."],
         ["Parking", "The Gold card lists free parking (December 10 read). The Silver card reads \"Includes Free Parking.\""],
-        ["Prices on the daily tickets page, for comparison", "Read December 5, 2026: Park Ticket \"As low as $35\", \"A day of thrills, plus Holiday in the Park on select dates\"; which dates are $35 is not listed. Plus a processing fee of up to $9.99 and taxes; online only. No Good Any Day or 2027 ticket price is shown. Same $35 on December 3."]
+        ["Prices on the daily tickets page, for comparison", "Read December 11, 2026 (unchanged from December 5): Park Ticket \"As low as $35\", \"A day of thrills, plus Holiday in the Park on select dates\"; which dates are $35 is not listed. Plus a processing fee of up to $9.99 and taxes; online only. No Good Any Day or 2027 ticket price is shown. Same $35 on December 3 and 5."]
       ],
       "unclear": [
         "The pages show no child price and no age rule, so we count every family member as paying.",
@@ -4639,7 +4639,7 @@
         },
         "verdict": "only_for",
         "who": "Families within a drive of San Antonio who will go three times or more by the end of 2027.",
-        "why": "At the lowest $35 ticket shown December 5, two visits cost less than a $90 pass and three cost more, so it pays off from the 3rd visit."
+        "why": "At the lowest $35 ticket shown December 11, two visits cost less than a $90 pass and three cost more, so it pays off from the 3rd visit."
       },
       "v2": {
         "page_title": "Six Flags Fiesta Texas Gold Pass: $90 a Person, Valid All 2026 and 2027",
@@ -4664,12 +4664,12 @@
         "cost": "Trip cost: the estimate counts passes or day tickets only; add the fee, tax, food and your drive.",
         "spend_save": {
           "party": "2 adults and 2 kids aged 5 and 8",
-          "unit": "3 visits at today's lowest $35 ticket",
+          "unit": "3 visits at the lowest $35 ticket shown Dec 11",
           "unit_short": "3 visits at $35 tickets",
           "pays_off_from": 3,
           "verdict_line": "Worth it only for 3+ visits at $35 tickets. For 1 or 2 visits, day tickets cost less.",
           "basis": "Fees, tax and day-ticket parking not counted; Gold lists free parking.",
-          "note": "Rough estimate, not a quote: $35 is the lowest Park Ticket price shown December 5, on select Holiday in the Park dates that are not listed. No 2027 ticket price is shown, so your saving depends on your dates. We count all four; no child price or age rule is shown.",
+          "note": "Rough estimate, not a quote: $35 is the lowest Park Ticket price shown December 11 (also December 5), on select Holiday in the Park dates that are not listed. No 2027 ticket price is shown, so your saving depends on your dates. We count all four; no child price or age rule is shown.",
           "without": {
             "includes": "Four $35 tickets for each of 3 visits, if your dates are priced at $35; no parking.",
             "parts": [
@@ -4681,7 +4681,7 @@
                 "source": {
                   "label": "Six Flags Fiesta Texas Daily Tickets page",
                   "url": "https://www.sixflags.com/fiestatexas/daily-tickets",
-                  "observed_on": "2026-12-05"
+                  "observed_on": "2026-12-11"
                 }
               }
             ]
@@ -4729,7 +4729,7 @@
           {
             "label": "Six Flags Fiesta Texas Daily Tickets page",
             "url": "https://www.sixflags.com/fiestatexas/daily-tickets",
-            "observed_on": "2026-12-05",
+            "observed_on": "2026-12-11",
             "covers": "the $35 lowest Park Ticket used for the comparison"
           },
           {
@@ -4799,11 +4799,12 @@
         ["Parks covered", "Gold lists \"Admission (All Midwest Parks)\" and \"Free Parking & Access to Cedar Point\" (December 11 read); the November 13 pass chart listed Great America and Hurricane Harbor Chicago for Silver."],
         ["Child ages", "No child price shown. Six Flags terms dated July 27, 2026 (read November 6) list a free Pre-K Pass here for ages 3 to 5 with a valid pass; they do not name 2027."],
         ["Parking", "Gold lists \"Free General Parking\" (December 11 read), as does Silver. Without a pass, daily parking was from $39 plus fee and tax (Parking page, November 6)."],
-        ["Prices on the daily tickets page, for comparison", "Read December 5, 2026: Good Any Day Ticket \"Only $69/ea*\", \"A full day of thrills, plus events on select dates.\" Plus processing fees of up to $9.99 and taxes. No cheaper or dated ticket and no child price shown. Same $69 on November 28."]
+        ["Prices on the daily tickets page, for comparison", "Read December 12, 2026: the Good Any Day Ticket now shows \"On Sale Soon\" with no price. The last price shown was \"Only $69/ea*\" on December 5, \"A full day of thrills, plus events on select dates.\" Plus processing fees of up to $9.99 and taxes. No child price shown. Same $69 on November 28."]
       ],
       "unclear": [
         "The pages show no child price; the free Pre-K Pass terms are dated July 2026 and do not name 2027, so we count all four people.",
-        "No end date is posted for the Silver-price Gold Pass, and blackout dates are not stated."
+        "No end date is posted for the Silver-price Gold Pass, and blackout dates are not stated.",
+        "On December 12 the daily ticket showed \"On Sale Soon\" with no price; the $69 comparison is the December 5 price."
       ],
       "before_booking": [
         "Check at checkout whether a child aged 3 to 5 gets the free Pre-K Pass, and what the fee and tax come to.",
@@ -4858,12 +4859,12 @@
         "cost": "Trip cost: the estimate counts passes or day tickets only; add the fee, tax, food and your drive. Day visits without a pass also pay parking.",
         "spend_save": {
           "party": "2 adults and 2 kids aged 5 and 8",
-          "unit": "2 visits at the $69 Good Any Day Ticket",
-          "unit_short": "2 visits at $69 tickets",
+          "unit": "2 visits at the $69 ticket (Dec 5; now no price)",
+          "unit_short": "2 visits at $69 (Dec 5)",
           "pays_off_from": 2,
-          "verdict_line": "Worth it only for 2+ visits at $69 tickets. For 1 visit, a day ticket costs less.",
+          "verdict_line": "Worth it only for 2+ visits at the Dec 5 $69 ticket price; tickets now show no price. For 1 visit, a day ticket costs less.",
           "basis": "Fees, tax and day-ticket parking not counted; Gold lists free parking.",
-          "note": "Rough estimate, not a quote: $69 is the Good Any Day Ticket price shown December 5, the only ticket on the page. We count all four; no child price is shown, though older terms list a free Pre-K Pass for ages 3 to 5.",
+          "note": "Rough estimate, not a quote: $69 is the last Good Any Day Ticket price shown (December 5); on December 12 the page said \"On Sale Soon\" with no price, so 2027 day prices may differ. We count all four; no child price is shown, though older terms list a free Pre-K Pass for ages 3 to 5.",
           "without": {
             "includes": "Four $69 Good Any Day Tickets for each of 2 visits; no parking.",
             "parts": [
