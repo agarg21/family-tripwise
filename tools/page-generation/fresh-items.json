@@ -537,7 +537,7 @@
       "third_party": false,
       "post": {
         "when": "Dec 14 and Jan 2, in Vienna, VA. Only Jan 2 is a weekend.",
-        "cost": "Dec 14: $46-$48 for 2 adults + 2 kids, not $92-$96. Jan 2: $38, not $76 (est., before tax and fees).",
+        "cost": "Kids free: 2 adults + 2 kids pay $46-$48 Dec 14 (usually $92-$96), $38 Jan 2 (usually $76). Est., +tax/fees.",
         "catch": "One free kid per paying guest, added online. No refunds.",
         "top_cost": "Kids Nights: $46-$48 for 2 adults + 2 kids 2 to 12 on Dec 14, $38 on Jan 2 (est., before tax and fees)."
       }
@@ -1631,11 +1631,11 @@
       "id": "orlando-southern-hill-christmas-festival-2026",
       "type": "event",
       "city": "Orlando",
-      "title": "Christmas Festival at Southern Hill Farms, Clermont: weekends Dec 5 to 20",
-      "when": "Saturdays and Sundays Dec 5, 6, 12, 13, 19 and 20, 2026, 1 to 8 p.m., at Southern Hill Farms in Clermont, west of Orlando.",
+      "title": "Christmas Festival at Southern Hill Farms, Clermont: weekends through Dec 20",
+      "when": "Saturdays and Sundays, December 12 and 13 and December 19 and 20, 2026, 1 to 8 p.m., at Southern Hill Farms in Clermont, west of Orlando.",
       "cost": "$27.94 a ticket, one ticket for every age (no child price listed): about $112 for 2 adults + 2 kids, estimate, plus card processing fees. Food, drinks and u-pick flowers cost extra; cashless.",
       "booking": "Tickets are required online in advance; no refunds. The order form asks for names of children 2 and under but does not say they are free. Parking is on grass; no parking price listed.",
-      "family": "Fun Zone farm rides and bounce houses, Santa 1:30 to 5:30 p.m., snow showers, a petting zoo and a holiday movie at 6:30 p.m. No pets. Winter u-pick (no entry fee) runs 9 a.m. to noon Dec 5, 6, 12 and 13.",
+      "family": "Fun Zone farm rides and bounce houses, Santa 1:30 to 5:30 p.m., snow showers, a petting zoo and a holiday movie at 6:30 p.m. No pets. Winter u-pick (no entry fee) runs 9 a.m. to noon Saturday and Sunday, December 12 and 13.",
       "official_url": "https://southernhillfarms.com/event/christmas-festival-at-southern-hill-farms/",
       "source_label": "Southern Hill Farms event page",
       "observed_on": "2026-12-03",
@@ -1644,10 +1644,28 @@
       "expires_on": "2026-12-20",
       "third_party": false,
       "post": {
-        "when": "Weekends Dec 5 to 20, 1 to 8 p.m., Southern Hill Farms, Clermont (west of Orlando).",
+        "when": "Sat-Sun Dec 12-13 and 19-20, 1 to 8 p.m., Southern Hill Farms, Clermont (west of Orlando).",
         "cost": "$27.94 a ticket, about $112 for 2 adults + 2 kids (estimate).",
         "catch": "Buy online ahead, no refunds; no child price; cashless."
       },
+      "changes": [
+        {
+          "from_on": "2026-12-13",
+          "when": "Sunday, December 13, then Saturday and Sunday, December 19 and 20, 2026, 1 to 8 p.m., at Southern Hill Farms in Clermont, west of Orlando.",
+          "family": "Fun Zone farm rides and bounce houses, Santa 1:30 to 5:30 p.m., snow showers, a petting zoo and a holiday movie at 6:30 p.m. No pets. Winter u-pick (no entry fee) runs 9 a.m. to noon Sunday, December 13.",
+          "post": {
+            "when": "Sun Dec 13, then Sat-Sun Dec 19-20, 1 to 8 p.m., Southern Hill Farms, Clermont (west of Orlando)."
+          }
+        },
+        {
+          "from_on": "2026-12-14",
+          "when": "Saturday and Sunday, December 19 and 20, 2026, 1 to 8 p.m., at Southern Hill Farms in Clermont, west of Orlando.",
+          "family": "Fun Zone farm rides and bounce houses, Santa 1:30 to 5:30 p.m., snow showers, a petting zoo and a holiday movie at 6:30 p.m. No pets.",
+          "post": {
+            "when": "Sat-Sun Dec 19-20, 1 to 8 p.m., Southern Hill Farms, Clermont (west of Orlando)."
+          }
+        }
+      ],
       "more_sources": [
         {
           "label": "Southern Hill Farms tickets (read Dec 3)",
