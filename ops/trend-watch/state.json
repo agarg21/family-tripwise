@@ -5,7 +5,7 @@
     "nyc-amny-lifestyle": {"url":"https://www.amny.com/lifestyle/feed/","source_sig":"d8ab4c2946dff56b","status":"denied","reason":"HTTP 403","since":"2026-11-28T13:05Z","ok_since":"2026-11-03T16:52Z"},
     "nyc-gothamist": {"url":"https://gothamist.com/feed","source_sig":"c2a76773004ec35d","status":"ok","ok_since":"2026-11-03T16:52Z"},
     "nyc-cbs-new-york": {"url":"https://www.cbsnews.com/newyork/latest/rss/main","source_sig":"d29952f5881fd79d","status":"ok","ok_since":"2026-11-03T16:52Z"},
-    "nyc-mommy-poppins": {"url":"https://mommypoppins.com/rss.xml","source_sig":"ab5e9777cc31b436","status":"ok","ok_since":"2026-11-03T16:52Z"},
+    "nyc-mommy-poppins": {"url":"https://mommypoppins.com/rss.xml","source_sig":"ab5e9777cc31b436","status":"error","reason":"fetch failed (TypeError)","since":"2026-12-12T07:04Z","ok_since":"2026-11-03T16:52Z","errors":1},
     "chi-choose-chicago": {"url":"https://www.choosechicago.com/feed/","source_sig":"115001ca25db23d6","status":"ok","ok_since":"2026-11-03T16:52Z"},
     "chi-choose-chicago-events": {"url":"https://www.choosechicago.com/events/feed/","source_sig":"0137b37f261a95ea","status":"ok","ok_since":"2026-11-03T16:52Z"},
     "chi-secret-chicago": {"url":"https://secretchicago.com/feed/","source_sig":"a1155f7df909f14c","status":"ok","ok_since":"2026-11-03T16:52Z"},
@@ -41,14 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l178dbed476b5": "2026-12-12T07:00Z",
-    "t323b536d012c": "2026-12-12T07:00Z",
-    "l66ac5554a6a7": "2026-12-12T07:00Z",
-    "t3c8f7ad03272": "2026-12-12T07:00Z",
-    "l2eadc9488f7c": "2026-12-12T07:00Z",
-    "tb10bb165c8eb": "2026-12-12T07:00Z",
-    "l11aee4ad80f0": "2026-12-12T07:00Z",
-    "t98f086de23e7": "2026-12-12T07:00Z",
     "lfd564ed558bd": "2026-12-12T13:00Z",
     "t4d40d100361f": "2026-12-12T13:00Z",
     "lc8e77d65f025": "2026-12-12T13:00Z",
@@ -550,9 +542,14 @@
     "lf1f2c68a67cc": "2026-12-17T01:00Z",
     "td96fd9f65483": "2026-12-17T01:00Z",
     "l22b357710dfe": "2026-12-17T01:00Z",
-    "tc837fadafe4f": "2026-12-17T01:00Z"
+    "tc837fadafe4f": "2026-12-17T01:00Z",
+    "l765ee2ac72e4": "2026-12-17T07:00Z",
+    "t281d7d9850da": "2026-12-17T07:00Z",
+    "lc1cf94782275": "2026-12-17T07:00Z",
+    "ta22350e08fec": "2026-12-17T07:00Z"
   },
   "recent": [
+    {"k":"c1cf94782275","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/12/cibolo-church-hosts-annual-bethlehem-village/","h":"Cibolo church hosts annual Bethlehem Village","p":"2026-12-12T02:12Z","fs":"2026-12-12T07:04Z","t":"2026-12-12T02:12Z","s":5,"g":{"fit":["city:San Antonio (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:this weekend","place:bethlehem village"]},"e":["bethlehem village"]},
     {"k":"9e8f2da08fc8","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/misfit-island-christmas-lights-spectacular-on-long-island-raises-money-for-charity/","h":"\"Misfit Island Christmas Lights Spectacular\" on Long Island raises money for charity","p":"2026-12-12T00:37Z","fs":"2026-12-12T01:04Z","t":"2026-12-12T00:37Z","s":7,"g":{"fit":["city:New York City","topic:christmas lights,holiday,light display"],"novelty":["new","published<24h"],"actionable":["place:misfit island christmas lights spectacular"]},"b":["crowds"],"e":["misfit island christmas lights spectacular","long island"],"f":"t-8ca6664388","pr":"normal"},
     {"k":"090e593f679a","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/chicago-officer-crespo-returns-home/","h":"Paralyzed Chicago officer heads home for the holidays after 8 months of rehab","p":"2026-12-12T00:29Z","fs":"2026-12-12T01:04Z","t":"2026-12-12T00:29Z","s":4,"g":{"fit":["city:Chicago","topic:holidays"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"ff3c993046f3","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/legoland-florida-operator-merlin-acquisition/74681144","h":"LEGO brand to acquire operator for LEGOLAND, several Orlando attractions","p":"2026-12-12T00:17Z","fs":"2026-12-12T01:04Z","t":"2026-12-12T00:17Z","s":5,"g":{"fit":["city:Orlando","topic:legoland"],"novelty":["published<24h"],"actionable":["place:icon park"]},"e":["icon park"]},
@@ -572,9 +569,8 @@
     {"k":"f0b87e08fc8d","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/orlando-international-airport-adds-new-eateries-ahead-holiday-travel/HOJ574UU5NAQ3EDKU7ZQTDEJBM/","h":"Orlando International Airport adds new eateries ahead of holiday travel","p":"2026-12-11T18:37Z","fs":"2026-12-11T19:04Z","t":"2026-12-11T18:37Z","s":6,"g":{"fit":["city:Orlando","topic:holiday"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"366a54b12ddc","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/amtrak-ethan-allen-express-nyc-burlington-winter-train/","h":"For just $66, this 263-mile winter train takes you from NYC to Vermont's snowy lakeside capital — passing frozen Hudson…","p":"2026-12-11T18:27Z","fs":"2026-12-11T19:04Z","t":"2026-12-11T18:27Z","s":7,"g":{"fit":["city:New York City","topic:snow"],"novelty":["new","published<24h"],"actionable":["price:$6"]},"f":"t-ed849ea57f","pr":"normal"},
     {"k":"bae2866ff3f4","c":"San Diego","o":"kpbs.org","n":"KPBS (Arts & Culture)","u":"https://www.kpbs.org/news/arts-culture/2026/12/11/guggenheim-abu-dhabi-opens-casting-a-light-on-global-pop-art","h":"Guggenheim Abu Dhabi opens, casting a light on global pop art","p":"2026-12-11T18:26Z","fs":"2026-12-11T21:04Z","t":"2026-12-11T18:26Z","s":5,"g":{"fit":["city:San Diego (local outlet)","topic:museum"],"novelty":["opens","published<24h"],"actionable":[]}},
+    {"k":"765ee2ac72e4","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/art-and-faith-of-the-creche-holiday-exhibition/2026-12-11/","h":"Art and Faith of the Crèche Holiday Exhibition","p":"2026-12-11T17:00Z","fs":"2026-12-12T07:04Z","t":"2026-12-11T17:00Z","s":4,"g":{"fit":["city:Chicago (local outlet)","topic:holiday,museum"],"novelty":["published<24h"],"actionable":["place:loyola university museum"]},"e":["loyola university museum"]},
     {"k":"a4e903b6d51b","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/brevard-families-can-now-compare-school-consolidation-scenarios-online/L5MRS5QZ6RGMXHN6SDRENYQBS4/","h":"Brevard families can now compare school consolidation scenarios online","p":"2026-12-11T16:48Z","fs":"2026-12-11T17:04Z","t":"2026-12-11T16:48Z","s":4,"g":{"fit":["city:Orlando (local outlet)","family:families"],"novelty":["published<24h"],"actionable":["price:$6"]}},
-    {"k":"8c84fa676d78","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/holiday-deliveries/","h":"Holiday Deliveries","p":"2026-12-11T16:48Z","fs":"2026-12-11T19:04Z","t":"2026-12-11T16:48Z","s":3,"g":{"fit":["city:New York City (local outlet)","topic:holiday,christmas"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"b2cde83e54ca","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/music/this-little-underground/southeast-hardcore-band-arson-give-you-a-chance-to-rage-before-the-holidays/","h":"Southeast hardcore band Arson give you a chance to rage before the holidays","p":"2026-12-11T16:16Z","fs":"2026-12-11T17:04Z","t":"2026-12-11T16:16Z","s":6,"g":{"fit":["city:Orlando","topic:holidays"],"novelty":["first","published<24h"],"actionable":[]}},
-    {"k":"48f0ac623df8","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/shepherds-dance-holiday-mischief-la-pastorela-folklorica-returns-san-antonio-guadalupe-carver-theater-folklorico-flamenco-christmas-family-tickets/273-2fac84b2-d997-4a0b-b86c-f05d08d3fa62","h":"Shepherds, dance and holiday mischief: La Pastorela Folklorica returns to San Antonio","p":"2026-12-11T16:13Z","fs":"2026-12-11T17:04Z","t":"2026-12-11T16:13Z","s":10,"g":{"fit":["city:San Antonio","family:family friendly","topic:holiday"],"novelty":["returns","new","published<24h"],"actionable":["date:dec. 15","price:ticket"]},"f":"t-6a7f95e79d","pr":"normal"}
+    {"k":"8c84fa676d78","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/holiday-deliveries/","h":"Holiday Deliveries","p":"2026-12-11T16:48Z","fs":"2026-12-11T19:04Z","t":"2026-12-11T16:48Z","s":3,"g":{"fit":["city:New York City (local outlet)","topic:holiday,christmas"],"novelty":["published<24h"],"actionable":[]}}
   ]
 }
