@@ -84,7 +84,7 @@ test("Eye notices retain named product conflict and separate promotion freshness
 
 test("Q02b: per-fact dates, Spanish rate source and no-JS pointer",()=>{
   const html=orlandoActivityPage();
-  assert.match(html,/Standard admission rates for the five priced outings observed December 4, 2026 on official pages\. Other rules, hours and visit details checked December 4, 2026/);
+  assert.match(html,/Ticket prices for the five priced outings: official pages, December 4, 2026\. Hours, rules and visit details: December 4, 2026 unless noted\./);
   assert.match(html,/standard rates observed December 4, 2026\./);assert.doesNotMatch(html,/October 13 published rates|Rules and published rates checked/);
   assert.match(html,/<a href="https:\/\/www\.osc\.org\/es\/visita\/">Science Center admission rates \(official Spanish-language visit page\)<\/a>/);
   // Other facts take the oldest non-rate source date (all re-read 2026-12-04); Mennello/Leu are one page each.
