@@ -3,8 +3,8 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-12 transactions=10
-run: none
-last_public_release: 2e699fbe 12-12 18:3xZ: G20 Boston family hotel rooms page (14 hotels) + room-template readability/date-range fix (live)
+run: {id: 2026-12-12T19:04:09Z, started_at: 2026-12-12T19:04:09Z}
+last_public_release: 8ac1253d 12-12 18:44Z resort-status daily counts (code); before: 2e699fbe 12-12 18:3xZ: G20 Boston family hotel rooms page (14 hotels) + room-template readability/date-range fix (live)
 active: none (G20 next city: DC)
 
 ## Holds (what, unblock)
