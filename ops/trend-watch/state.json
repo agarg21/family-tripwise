@@ -41,14 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "lc665232c254b": "2026-12-12T20:00Z",
-    "t664704ddf135": "2026-12-12T20:00Z",
-    "lbcef34d808bc": "2026-12-12T20:00Z",
-    "t2e006f21a5d7": "2026-12-12T20:00Z",
-    "l98ee5e3ab78c": "2026-12-12T20:00Z",
-    "t2cd5ebe6d945": "2026-12-12T20:00Z",
-    "l973c0d97a72a": "2026-12-12T20:00Z",
-    "t28cc75316cbb": "2026-12-12T20:00Z",
     "l0b61c9e9a336": "2026-12-12T21:00Z",
     "tca49ae698d53": "2026-12-12T21:00Z",
     "l5f890b3b6186": "2026-12-12T21:00Z",
@@ -528,9 +520,12 @@
     "l3781a5047897": "2026-12-17T19:00Z",
     "t96d08d28fa71": "2026-12-17T19:00Z",
     "ldd097b3d968e": "2026-12-17T19:00Z",
-    "t5ab3b5bd6972": "2026-12-17T19:00Z"
+    "t5ab3b5bd6972": "2026-12-17T19:00Z",
+    "l0d1517026b85": "2026-12-17T20:00Z",
+    "te3bdadc1cca6": "2026-12-17T20:00Z"
   },
   "recent": [
+    {"k":"0d1517026b85","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/san-diego-guide/slightly-stoopid-field-dreamz-petco-park-2027/","h":"Slightly Stoopid's Field of Dreamz festival returns to San Diego","p":"2026-12-12T19:44Z","fs":"2026-12-12T20:04Z","t":"2026-12-12T19:44Z","s":8,"g":{"fit":["city:San Diego","topic:festival"],"novelty":["returns","published<24h"],"actionable":["date:saturday","place:petco park"]},"e":["petco park"],"f":"t-66868b3a87","pr":"normal"},
     {"k":"dd097b3d968e","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/universal-orlando-resort-will-host-2027-new-years-eve-celebrations/FYW4TGMFYVBSPHWUF6XZVMIA3E/","h":"Universal Orlando Resort will host 2027 New Year's Eve celebrations","p":"2026-12-12T18:55Z","fs":"2026-12-12T19:04Z","t":"2026-12-12T18:55Z","s":7,"g":{"fit":["city:Orlando","topic:universal,new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]},"f":"t-10cb6cfd2b","pr":"normal"},
     {"k":"3781a5047897","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego-holiday-bowl-balloon-parade/","h":"Large balloon parade returns to San Diego for Holiday Bowl","p":"2026-12-12T18:51Z","fs":"2026-12-12T19:04Z","t":"2026-12-12T18:51Z","s":7,"g":{"fit":["city:San Diego","topic:parade,holiday"],"novelty":["returns","published<24h"],"actionable":["date:december 28"]},"f":"t-36e04978d8","pr":"normal"},
     {"k":"3319d7403c65","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/viral-nyc-rainbow-holiday-stoop-at-241-e-78th-st/","h":"Viral NYC rainbow holiday stoop at 241 E 78th St","p":"2026-12-12T17:00Z","fs":"2026-12-12T17:04Z","t":"2026-12-12T17:00Z","s":6,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["first","published<24h"],"actionable":[]},"b":["viral"],"f":"t-192bd37f0b","pr":"normal"},
@@ -553,7 +548,6 @@
     {"k":"29829a2fc189","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/usaa-national-auto-body-council-partner-to-gift-cars-to-military-families/","h":"USAA, National Auto Body Council partner to gift cars to military families","p":"2026-12-12T00:05Z","fs":"2026-12-12T01:04Z","t":"2026-12-12T00:05Z","s":8,"g":{"fit":["city:New York City","family:families"],"novelty":["new","published<24h"],"actionable":["date:saturday","place:metlife stadium"]},"e":["metlife stadium"],"f":"t-b6c1e9573f","pr":"normal"},
     {"k":"4ab04f344448","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/holiday-gift-card-deals-consumer-reports/74681692","h":"How to find gift card deals for the holidays | Consumer Reports:","p":"2026-12-11T23:36Z","fs":"2026-12-12T01:04Z","t":"2026-12-11T23:36Z","s":3,"g":{"fit":["city:Orlando (local outlet)","topic:holidays"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"f1f2c68a67cc","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/clermont-christmas-jeep-citations-lake-county/74681365","h":"Lake County Sheriff's Office seeks to dismiss citations on car wrapped in Christmas lights","p":"2026-12-11T23:34Z","fs":"2026-12-12T01:04Z","t":"2026-12-11T23:34Z","s":5,"g":{"fit":["city:Orlando (local outlet)","topic:christmas lights,christmas,thanksgiving"],"novelty":["first","published<24h"],"actionable":[]}},
-    {"k":"b8b0bbdd47bd","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/squishy-toys-hard-to-find-ahead-of-holidays/","h":"Squishy toys hard to find ahead of holidays","p":"2026-12-11T23:12Z","fs":"2026-12-12T01:04Z","t":"2026-12-11T23:12Z","s":5,"g":{"fit":["city:New York City (local outlet)","family:kids","topic:holidays"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"22b357710dfe","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/arts/where-to-see-snow-go-ice-skating-pick-a-tree-and-find-more-holiday-activities-in-orlando/","h":"Where to see snow, go ice skating, pick a tree and find more holiday activities in Orlando","p":"2026-12-11T23:06Z","fs":"2026-12-12T01:04Z","t":"2026-12-11T23:06Z","s":6,"g":{"fit":["city:Orlando","topic:snow,ice skating,holiday"],"novelty":["first","published<24h"],"actionable":[]}}
+    {"k":"b8b0bbdd47bd","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/squishy-toys-hard-to-find-ahead-of-holidays/","h":"Squishy toys hard to find ahead of holidays","p":"2026-12-11T23:12Z","fs":"2026-12-12T01:04Z","t":"2026-12-11T23:12Z","s":5,"g":{"fit":["city:New York City (local outlet)","family:kids","topic:holidays"],"novelty":["published<24h"],"actionable":[]}}
   ]
 }
