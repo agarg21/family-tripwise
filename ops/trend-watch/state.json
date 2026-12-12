@@ -41,18 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l45fe66cab10f": "2026-12-12T18:00Z",
-    "tc959fa1d1878": "2026-12-12T18:00Z",
-    "l89044ca846fd": "2026-12-12T18:00Z",
-    "t95c5360efdc7": "2026-12-12T18:00Z",
-    "l9283574c768c": "2026-12-12T18:00Z",
-    "te6202500e5a9": "2026-12-12T18:00Z",
-    "l8bb487a7adf1": "2026-12-12T18:00Z",
-    "tfc7910672a80": "2026-12-12T18:00Z",
-    "laf01d3a0ad53": "2026-12-12T18:00Z",
-    "t597da7d82252": "2026-12-12T18:00Z",
-    "l6b79a054bc45": "2026-12-12T18:00Z",
-    "t09d76393604e": "2026-12-12T18:00Z",
     "lc665232c254b": "2026-12-12T20:00Z",
     "t664704ddf135": "2026-12-12T20:00Z",
     "lbcef34d808bc": "2026-12-12T20:00Z",
@@ -536,9 +524,15 @@
     "l01fc155b1f82": "2026-12-17T17:00Z",
     "tb790983e05de": "2026-12-17T17:00Z",
     "l0cee5158aca8": "2026-12-17T17:00Z",
-    "t5af803580f78": "2026-12-17T17:00Z"
+    "t5af803580f78": "2026-12-17T17:00Z",
+    "l3781a5047897": "2026-12-17T19:00Z",
+    "t96d08d28fa71": "2026-12-17T19:00Z",
+    "ldd097b3d968e": "2026-12-17T19:00Z",
+    "t5ab3b5bd6972": "2026-12-17T19:00Z"
   },
   "recent": [
+    {"k":"dd097b3d968e","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/universal-orlando-resort-will-host-2027-new-years-eve-celebrations/FYW4TGMFYVBSPHWUF6XZVMIA3E/","h":"Universal Orlando Resort will host 2027 New Year's Eve celebrations","p":"2026-12-12T18:55Z","fs":"2026-12-12T19:04Z","t":"2026-12-12T18:55Z","s":7,"g":{"fit":["city:Orlando","topic:universal,new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]},"f":"t-10cb6cfd2b","pr":"normal"},
+    {"k":"3781a5047897","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego-holiday-bowl-balloon-parade/","h":"Large balloon parade returns to San Diego for Holiday Bowl","p":"2026-12-12T18:51Z","fs":"2026-12-12T19:04Z","t":"2026-12-12T18:51Z","s":7,"g":{"fit":["city:San Diego","topic:parade,holiday"],"novelty":["returns","published<24h"],"actionable":["date:december 28"]},"f":"t-36e04978d8","pr":"normal"},
     {"k":"3319d7403c65","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/viral-nyc-rainbow-holiday-stoop-at-241-e-78th-st/","h":"Viral NYC rainbow holiday stoop at 241 E 78th St","p":"2026-12-12T17:00Z","fs":"2026-12-12T17:04Z","t":"2026-12-12T17:00Z","s":6,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["first","published<24h"],"actionable":[]},"b":["viral"],"f":"t-192bd37f0b","pr":"normal"},
     {"k":"df84849e5942","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/chicago-vintage-festival-holiday-grinch-pop-up-2026/","h":"A holiday vintage market with a 7-foot-tall Grinch is popping up in Chicago this month","p":"2026-12-12T17:00Z","fs":"2026-12-12T17:04Z","t":"2026-12-12T17:00Z","s":5,"g":{"fit":["city:Chicago","topic:holiday,festival,pop up"],"novelty":["published<24h"],"actionable":["place:chicago vintage festival"]},"e":["chicago vintage festival"]},
     {"k":"01fc155b1f82","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/orlando-pauses-sunday-holiday-events-lake-eola-park-severe-weather-threat/74684174","h":"Orlando pauses Lake Eola holiday events for severe weather","p":"2026-12-12T16:11Z","fs":"2026-12-12T17:04Z","t":"2026-12-12T16:11Z","s":6,"g":{"fit":["city:Orlando","topic:holiday"],"novelty":["published<24h"],"actionable":["date:sunday","place:lake eola park"]},"e":["lake eola park"]},
@@ -560,7 +554,6 @@
     {"k":"4ab04f344448","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/holiday-gift-card-deals-consumer-reports/74681692","h":"How to find gift card deals for the holidays | Consumer Reports:","p":"2026-12-11T23:36Z","fs":"2026-12-12T01:04Z","t":"2026-12-11T23:36Z","s":3,"g":{"fit":["city:Orlando (local outlet)","topic:holidays"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"f1f2c68a67cc","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/clermont-christmas-jeep-citations-lake-county/74681365","h":"Lake County Sheriff's Office seeks to dismiss citations on car wrapped in Christmas lights","p":"2026-12-11T23:34Z","fs":"2026-12-12T01:04Z","t":"2026-12-11T23:34Z","s":5,"g":{"fit":["city:Orlando (local outlet)","topic:christmas lights,christmas,thanksgiving"],"novelty":["first","published<24h"],"actionable":[]}},
     {"k":"b8b0bbdd47bd","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/squishy-toys-hard-to-find-ahead-of-holidays/","h":"Squishy toys hard to find ahead of holidays","p":"2026-12-11T23:12Z","fs":"2026-12-12T01:04Z","t":"2026-12-11T23:12Z","s":5,"g":{"fit":["city:New York City (local outlet)","family:kids","topic:holidays"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"22b357710dfe","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/arts/where-to-see-snow-go-ice-skating-pick-a-tree-and-find-more-holiday-activities-in-orlando/","h":"Where to see snow, go ice skating, pick a tree and find more holiday activities in Orlando","p":"2026-12-11T23:06Z","fs":"2026-12-12T01:04Z","t":"2026-12-11T23:06Z","s":6,"g":{"fit":["city:Orlando","topic:snow,ice skating,holiday"],"novelty":["first","published<24h"],"actionable":[]}},
-    {"k":"dd1f8a177db5","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/arts/the-20-best-places-to-see-christmas-lights-in-orlando-in-2026/","h":"The 20 best places to see Christmas lights in Orlando in 2026","p":"2026-12-11T22:58Z","fs":"2026-12-11T23:04Z","t":"2026-12-11T22:58Z","s":6,"g":{"fit":["city:Orlando","topic:christmas lights,holiday,lights"],"novelty":["2026","published<24h"],"actionable":[]}}
+    {"k":"22b357710dfe","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/arts/where-to-see-snow-go-ice-skating-pick-a-tree-and-find-more-holiday-activities-in-orlando/","h":"Where to see snow, go ice skating, pick a tree and find more holiday activities in Orlando","p":"2026-12-11T23:06Z","fs":"2026-12-12T01:04Z","t":"2026-12-11T23:06Z","s":6,"g":{"fit":["city:Orlando","topic:snow,ice skating,holiday"],"novelty":["first","published<24h"],"actionable":[]}}
   ]
 }
