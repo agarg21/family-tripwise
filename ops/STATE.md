@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-12 transactions=6
-run: none
+run: {id: 2026-12-12T12:04:19Z, started_at: 2026-12-12T12:04:19Z}
 last_public_release: 3cd933fa 12-12 11:3xZ: Dec 12-13 social queues + 3 cards (live)
 active: none
 
