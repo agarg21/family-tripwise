@@ -7,6 +7,8 @@ Outlet and article only; no names or email addresses (public repo). Reply: none 
 | 2026-12-07 | Weekend Wild | San Diego guide, family hotels list | Room details (sleeps, bedrooms, kitchen, connecting) for their 8 hotels | where-to-stay/san-diego-family-hotel-rooms.html | none | | | |
 | 2026-12-07 | El Diario NY (newsroom, for the Nov 9 hotel-rates byline) | Nov 9 story on record NYC hotel rates | Christmas vs January family-of-4 rows, CSV, chart, Spanish summary | holidays/holiday-hotel-prices-family-of-4.html | none | | | |
 
-Owner approved sending both on 2026-12-07 ("go for it"); sent from the owner's Gmail via the owner session.
+Tracker owner: Rhea (AGENTS.md "Writers and lanes" -> Outreach, from Dec 9). Rhea drafts every pitch and follow-up into the owner's Gmail Drafts; the owner session supplies findings, numbers and URLs. Only the owner sends, or names one draft for a session to send; whoever sends logs the date here. One pitch per outlet per finding; one follow-up after 7 days with no reply.
+Owner approved sending both wave-1 pitches on 2026-12-07 ("go for it"); sent from the owner's Gmail via the owner session.
 Weekend Wild: sent without the "thanks for citing" line (Chicago link not confirmed on the live page Dec 2).
-Next: Orlando Parenting, Little Brits Abroad, San Diego Family Magazine (each after owner OK). Follow up once, after 7 days, only if there is no reply.
+Follow-ups: both wave-1 pitches due one follow-up on 2026-12-14 if still no reply; Rhea drafts them from the originals in docs/plan/link-building-30-day-2026-12.md, owner sends.
+Next: Orlando Parenting, Little Brits Abroad, San Diego Family Magazine (each after owner OK).

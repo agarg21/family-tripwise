@@ -14,5 +14,6 @@ Deadline column feeds APO-43 (does a Tue/Fri scan miss requests?).
 
 Scan notes
 - 2026-12-08: only 1 digest so far (Qwoted). Source of Sources joined Dec 8 (first digest due within 24h); Featured alerts not set up yet (APO-42).
-- Pitch drafting for R3 findings stays with the owner session (QUEUE R3); finding 1 needs an in-week price re-read before any pitch.
-- 2026-12-11: 6 SOS digests (Dec 8-10, about 50 queries) and no new Qwoted digest since Dec 7. 4 travel or family-adjacent requests, 0 fits; most parenting asks want licensed experts (pediatricians, psychologists). Featured 'Journalist Requests' alert is configured (daily, family travel context) and waits for owner OK to switch on.
+- Outbound drafts (request answers and R3 pitches): rule in AGENTS.md "Writers and lanes" -> Outreach (Dec 9).
+- 2026-12-11: 6 SOS digests (Dec 8-10, about 50 queries) and no new Qwoted digest since Dec 7. 4 travel or family-adjacent requests, 0 fits; most parenting asks want licensed experts (pediatricians, psychologists).
+- 2026-12-12: Featured 'Journalist Requests' alert switched on (daily, family-travel context) after owner OK.
