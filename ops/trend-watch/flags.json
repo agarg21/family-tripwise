@@ -68,6 +68,40 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-66868b3a87",
+      "city": "San Diego",
+      "title": "Slightly Stoopid's Field of Dreamz festival returns to San Diego",
+      "links": [
+        {
+          "outlet": "FOX 5 San Diego (local news)",
+          "url": "https://fox5sandiego.com/san-diego-guide/slightly-stoopid-field-dreamz-petco-park-2027/",
+          "published": "2026-12-12T19:44Z"
+        }
+      ],
+      "first_seen": "2026-12-12T20:04Z",
+      "signals": {
+        "fit": [
+          "city:San Diego",
+          "topic:festival"
+        ],
+        "novelty": [
+          "returns",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:saturday",
+          "place:petco park"
+        ]
+      },
+      "matched_terms": [
+        "festival",
+        "returns"
+      ],
+      "score": 8,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
