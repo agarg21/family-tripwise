@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-11 transactions=18
-run: {id: 2026-12-12T01:04:40Z, started_at: 2026-12-12T01:04:40Z}
-last_public_release: 4ede36eb 12-11 23:5xZ: G13 rank 11 Chicago kids July 23 sources re-read Dec 8-11 (live)
+today: 2026-12-11 transactions=19
+run: none
+last_public_release: 5e32b24c 12-12 01:4xZ: G16 NYC Rockefeller card rink rental/kid rules/Top of the Rock Santa (live)
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 in 12-10 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-12 01:04Z G16 hold re-read Rockefeller (live 5e32b24c): official Dec-day guide (Nov 23) read Dec 11: rink rental $12 + tax (4 skaters with rentals ≈ $136 plus tax), under-6/7-13 rink rules, penguin aids to rent, Top of the Rock Santa to Dec 25; no daily tree hours (MP 5 a.m.-midnight stays unpublished). Integrity PASS_WITH_P3, persona 4.08 (c2, P2 age-6 gap labelled), design 4.0. NEXT: 2 new trend flags (70992b39); RC terms re-read Dec 12; Muse 12-11 when posted.
 - 12-12 00:04Z G16 trend t-b810c67754 closed (no page change): Secret NYC 'Rockefeller vs London tree lightings' is a comparison of a past ceremony; article fetch not granted (no retry); no family-actionable fact; tree hours stay on the HOLDS re-read from Dec 12. docs/research/trend-rockefeller-vs-london-2026-12-11.md. NEXT: RC terms re-read Dec 12; Muse 12-11 when posted; G16 calendar / G13 step 2.
 - 12-11 23:04Z G13 step 2 rank 11 Chicago things-to-do with kids (live 4ede36eb): July 23 'other sources' retired: CCM FAQ, Field, Shedd policies, Maggie Daley, Park District beaches read Dec 11 + Dec 8-9 extracts; cruise season to Sun Dec 20 (was 'to Nov 22'), beaches 'no swimming until next season', CCM hours. Integrity PASS_WITH_P3 (c2), persona 4.08, design 4.0. NEXT: trend flag t-b810c67754 (Rockefeller vs London tree); RC terms Dec 12; Muse 12-11 when posted.
-- 12-11 22:04Z G16 trend t-89002556bb (live 40086dc4): Mommy Poppins Orlando 3-day itinerary lead; new stop = Downtown Winter Garden. wgfl.gov light show + 'Tis the Season schedule read Dec 11 (free, 25-min loop 6-9 p.m. Fri-Sun to Dec 20 + Dec 26-27; Main Street stroll to Jan 3; Santa/Elf date conflicts shown) -> card + news line. Integrity PASS (cycle 2), persona 4.0, design 4.0. NEXT: RC terms re-read Dec 12; Muse 12-11 when posted; G16 calendar / G13 step 2.
