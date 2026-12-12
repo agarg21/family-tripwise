@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-12 transactions=2
-run: {id: 2026-12-12T08:04:32Z, started_at: 2026-12-12T08:04:32Z}
-last_public_release: d5fb3384 12-12 07:3xZ: G13 Orlando non-park trust line ≤30 words (live)
+today: 2026-12-12 transactions=3
+run: none
+last_public_release: 09a50d82 12-12 08:3xZ: Six Flags daily tickets re-read; GAm $69 dated Dec 5, now no price (live)
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 in 12-10 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-12 08:0xZ G09w hold (Six Flags daily tickets, due Dec 12): FT $35 unchanged (Dec 11 copy); GAm ticket "On Sale Soon", no price: $69 kept as Dec 5 price, dated on card, /deals/, BF, passes pages (live 09a50d82; 5 pages, D4 staleness/D15). Integrity c1 FAIL (P2 undated $69) -> c2 PASS_WITH_P3; persona GAm 3.87 -> 4.0, FT 4.0; design 4.14. NEXT: Muse 12-11 when posted; resort-facts Dec 12 artifact; G13 step 2.
 - 12-12 07:0xZ G13 step 2 (live audit, Orlando non-park 625 impr.): 38-word first-screen trust line -> 29 words, same dates (live d5fb3384). Integrity PASS_WITH_P3, persona 4.08, design 4.14. Frog Pond: only bostonfrogpond.com in search (robots denial, no retry); hold Dec 19. NEXT: Muse 12-11 when posted; resort-facts Dec 12 artifact; G13 step 2.
 - 12-12 06:0xZ G16 calendar row 6: NYCB + TWB Nutcracker weekly re-read (Dec 11 stored copies): unchanged, still no single-ticket prices; no page change; weekly re-reads stop unless a lead. docs/research/nutcracker-rereads-2026-12-12.md. NEXT: Muse 12-11 when posted; resort-facts Dec 12 artifact (from Dec 13 17:31Z if missing); G13 step 2 from Dec 14/15.
-- 12-12 05:0xZ G09w RC terms re-read (HOLDS Dec 12): BOGO60 + Free 3rd & 4th book Dec 8-Jan 4, 2027; card on BF page "can't price yet" (live 573d70ef), blackouts + "the catch" line + quote ask. Integrity PASS_WITH_P3; persona 3.75 c1 (P2 no quote line, catch unclear) -> 4.08 c2; design 4.29. NEXT: Muse 12-11 when posted; NYCB/TWB Nutcracker re-reads; G13 step 2.
