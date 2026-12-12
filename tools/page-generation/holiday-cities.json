@@ -6130,8 +6130,12 @@
               "until": "2026-12-31"
             },
             {
-              "text": "Rink rule (read Dec 11): kids under 6 must skate with an adult",
+              "text": "Rink rules (read Dec 11): kids under 6 skate with an adult, ages 7-13 need an adult watching (age 6 not stated); penguin skate aids to rent for kids under 4 feet, price not listed",
               "until": "2027-01-09"
+            },
+            {
+              "text": "Kids can meet Santa at Top of the Rock to Dec 25, per Rockefeller Center (price not listed)",
+              "until": "2026-12-25"
             },
             {
               "text": "The rink turns 90 on Christmas Day: it opened as a temporary skating pond on Dec 25, 1936",
@@ -6139,7 +6143,7 @@
             },
             "In Midtown, like Radio City and Bryant Park"
           ],
-          "extra": "Rink: General Skate from $22 a person for 60 minutes, so 4 skaters from about $88 (estimate; starting price read Dec 11, no kid price listed, fees not stated). Rental and chaperone tickets: not priced.",
+          "extra": "Rink: General Skate from $22 a person for 60 minutes, skate rental $12 more: 4 skaters with rentals from about $136 plus tax (estimate; prices read Dec 11, no kid price, other fees not stated). Chaperone tickets: not priced.",
           "extra_stale": "Rink tickets and skate rental; check Rockefeller Center's site.",
           "extra_observed_on": "2026-12-11",
           "watch": "Our tip for small kids: skip lighting night and visit on a later evening. The Rockefeller Center pages we read list no daily tree hours or stroller rules; check its site before you go.",
@@ -6149,6 +6153,10 @@
             {
               "label": "The Rink at Rockefeller Center page, read Dec 11",
               "url": "https://www.rockefellercenter.com/attractions/the-rink-at-rockefeller-center/"
+            },
+            {
+              "label": "Rockefeller Center December day guide (Nov 23), read Dec 11",
+              "url": "https://www.rockefellercenter.com/magazine/arts-culture/perfect-itinerary-for-a-december-day-at-rockefeller-center/"
             },
             {
               "label": "Rockefeller Center rink 90th anniversary article (Oct 2), read Dec 11",
