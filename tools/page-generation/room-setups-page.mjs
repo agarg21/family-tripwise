@@ -16,7 +16,7 @@ import { readReceipt, dollars } from "./google-hotel-samples.mjs";
 import { easternDate } from "./sitemap.mjs";
 
 // One file per city, in the order the cities were built.
-export const ROOM_SETUP_FILES = ["nyc-room-setups.json", "chicago-room-setups.json", "orlando-room-setups.json", "las-vegas-room-setups.json", "san-diego-room-setups.json", "boston-room-setups.json"];
+export const ROOM_SETUP_FILES = ["nyc-room-setups.json", "chicago-room-setups.json", "orlando-room-setups.json", "las-vegas-room-setups.json", "san-diego-room-setups.json", "boston-room-setups.json", "washington-dc-room-setups.json"];
 export const loadRoomSetups = (file) => JSON.parse(readFileSync(new URL(`./${file}`, import.meta.url), "utf8"));
 export const allRoomSetups = () => ROOM_SETUP_FILES.map(loadRoomSetups);
 export const roomSetupsUrlOf = (data) => `https://familytripwise.com/${data.path}`;

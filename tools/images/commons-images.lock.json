@@ -2006,6 +2006,23 @@
     "credit": "Flickr: Rotunda (flickr.com/photos/55386431@N05/12164431265), uploaded by Flickr upload bot, licence reviewed 2014-01-27",
     "observed_on": "2026-11-08"
   },
+  "washington-dc-wharf-sunset": {
+    "file": "The_Wharf_12.jpg",
+    "path": "images/washington-dc-wharf-sunset.webp",
+    "width": 1280,
+    "height": 740,
+    "bytes": 103552,
+    "webp_quality": 78,
+    "source_page": "https://commons.wikimedia.org/wiki/File:The_Wharf_12.jpg",
+    "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/The_Wharf_12.jpg/1280px-The_Wharf_12.jpg",
+    "original_width": 3514,
+    "original_height": 2032,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "AgnosticPreachersKid",
+    "credit": "The Wharf, Southwest Waterfront, Washington, DC (taken 2019-03-28, 18:18, per Commons)",
+    "observed_on": "2026-12-12"
+  },
   "whitetail-base-area-2026": {
     "file": "Whitetail_base_area_PA_2026-01-21_12-53-54_1.jpg",
     "path": "images/whitetail-base-area-2026.webp",

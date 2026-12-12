@@ -10,6 +10,8 @@ import { readableText } from "./readable-text.mjs";
 import { withLinkPreview } from "./link-previews.mjs";
 import { easternDate } from "./sitemap.mjs";
 import { weekendPrice, weekendLive } from "./weekend-hotel-samples.mjs";
+import { loadRoomSetups } from "./room-setups-page.mjs";
+const dcRoomHotels = loadRoomSetups("washington-dc-room-setups.json").hotels.length;
 
 export const dcPath = "where-to-stay/washington-dc-family-hotels.html";
 export const dcScreenedOn = "2026-10-09";
@@ -196,7 +198,7 @@ ${contributorCredit()}
 <div class="answer-box dc-answer">${priceGlance(today)}
 </div>
 <p>Three suites that each list a maximum of 5, not a best-hotel ranking. Room facts checked September 30, 2026.</p>
-<div class="dc-links"><a href="#comparison">Compare rooms</a>${holidaySection(today) ? `<a href="#holiday-prices">Holiday prices</a>` : ""}<a href="#prices">What to price</a><a href="#rail-budget">Family rail budget</a><a href="#rest">Museum-day rest</a><a href="../downloads/washington-dc-family-hotels.csv" download>Download full comparison CSV</a><a href="../family-itinerary/washington-dc-with-kids.html">3-day family itinerary</a></div><figure class="licensed-photo hero-photo"><img src="../images/washington-dc-national-mall.webp" width="1600" height="1038" loading="eager" fetchpriority="high" decoding="async" alt="Historic aerial view of the National Mall, with the Lincoln Memorial, Washington Monument and US Capitol."><figcaption>National Mall, 2005. US Navy photo by Chief Photographer's Mate Johnny Bivera; <a href="https://commons.wikimedia.org/wiki/File:WashingtonDCMallAerialNavyPhoto.jpg">source and public domain record</a>. Resized and cropped.</figcaption></figure></section>
+<div class="dc-links"><a href="#comparison">Compare rooms</a>${holidaySection(today) ? `<a href="#holiday-prices">Holiday prices</a>` : ""}<a href="#prices">What to price</a><a href="#rail-budget">Family rail budget</a><a href="#rest">Museum-day rest</a><a href="./washington-dc-family-hotel-rooms.html">2-bedroom suites and kitchens: ${dcRoomHotels} hotels</a><a href="../downloads/washington-dc-family-hotels.csv" download>Download full comparison CSV</a><a href="../family-itinerary/washington-dc-with-kids.html">3-day family itinerary</a></div><figure class="licensed-photo hero-photo"><img src="../images/washington-dc-national-mall.webp" width="1600" height="1038" loading="eager" fetchpriority="high" decoding="async" alt="Historic aerial view of the National Mall, with the Lincoln Memorial, Washington Monument and US Capitol."><figcaption>National Mall, 2005. US Navy photo by Chief Photographer's Mate Johnny Bivera; <a href="https://commons.wikimedia.org/wiki/File:WashingtonDCMallAerialNavyPhoto.jpg">source and public domain record</a>. Resized and cropped.</figcaption></figure></section>
 <section id="comparison"><h2>Compare the three suites</h2>
 <p><strong>Room check:</strong> each suite lists a maximum of 5, read for 2 adults and kids 4, 8 and 12. Prices are for the family of 4 first.</p>
 <div class="dc-toolbar" hidden><label><input id="kitchen-only" type="checkbox"> Published cooking kitchen only</label><p id="comparison-status" role="status" aria-live="polite">3 room categories</p></div>

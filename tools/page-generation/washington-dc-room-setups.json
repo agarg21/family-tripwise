@@ -1,0 +1,655 @@
+{
+ "path": "where-to-stay/washington-dc-family-hotel-rooms.html",
+ "page": {
+  "city": "Washington, DC",
+  "short": "DC",
+  "title": "Washington DC Family Hotel Rooms: 2 Bedrooms & Kitchens",
+  "description": "{n} Washington, DC hotels by room type for families: 2-bedroom suites, kitchens, separate bedrooms, connecting rooms, two beds and free breakfast.",
+  "schema_name": "Washington, DC family hotel rooms by setup",
+  "eyebrow": "Washington, DC · family hotel rooms",
+  "h1": "Washington, DC hotel rooms that fit a family",
+  "lead": "{n} hotels from the Wharf to Foggy Bottom sorted by the room you need: 2 bedrooms, a kitchen, a separate room, connecting rooms, two beds or free breakfast.",
+  "catch": "the 2-bedroom suites are at Pendry (priciest on Google's list), AKA and the Watergate (no Google price for 4). Parking at the hotels we read is $54–$75 a day, some plus tax. Ask for the full total.",
+  "hero": {
+   "src": "../images/washington-dc-wharf-sunset.webp",
+   "width": 1280,
+   "height": 740,
+   "alt": "Sunset over the Washington Channel from the docks at The Wharf on DC's Southwest Waterfront.",
+   "caption": "The Wharf's docks at sunset, March 2019; Pendry and Hyatt House on this page are on this waterfront. Photo:",
+   "artist": "AgnosticPreachersKid",
+   "artist_url": "https://commons.wikimedia.org/wiki/User:AgnosticPreachersKid",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Wharf_12.jpg",
+   "source_label": "Wikimedia Commons",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "license_label": "CC BY-SA 4.0",
+   "note": "Resized; not a photo of a room."
+  },
+  "related": [
+   [
+    "./washington-dc-family-hotels.html",
+    "Washington, DC family hotels compared"
+   ],
+   [
+    "../family-itinerary/washington-dc-with-kids.html",
+    "Washington, DC itinerary with kids"
+   ],
+   [
+    "../holidays/washington-dc-christmas-with-kids.html",
+    "Washington, DC at Christmas with kids"
+   ]
+  ],
+  "price_receipts": [
+   "dataforseo-g18-dc-a-2026-11-22.json",
+   "dataforseo-g18-dc-b-2026-11-22.json",
+   "dataforseo-g18-dc-c-2026-11-22.json",
+   "dataforseo-dc-room-setups-prices-a-2026-12-12.json",
+   "dataforseo-dc-room-setups-prices-b-2026-12-12.json",
+   "dataforseo-dc-room-setups-prices-c-2026-12-12.json"
+  ]
+ },
+ "read_on": "2026-12-12",
+ "party": {
+  "adults": 2,
+  "child_ages": [
+   5,
+   8
+  ]
+ },
+ "weekend": {
+  "fri": "2027-01-22",
+  "sat": "2027-01-23",
+  "label": "Fri–Sun, Jan 22–24, 2027"
+ },
+ "setups": {
+  "two-bedroom": {
+   "title": "2-bedroom suites",
+   "short": "2 bedrooms"
+  },
+  "kitchen": {
+   "title": "Kitchen or kitchenette",
+   "short": "Kitchen"
+  },
+  "suite": {
+   "title": "Suites with a separate room",
+   "short": "Separate room"
+  },
+  "connecting": {
+   "title": "Connecting rooms",
+   "short": "Connecting"
+  },
+  "sleeps5": {
+   "title": "Rooms for 5 or more",
+   "short": "Sleeps 5+"
+  },
+  "two-beds": {
+   "title": "Two beds in one room",
+   "short": "2 beds"
+  },
+  "breakfast": {
+   "title": "Free breakfast",
+   "short": "Free breakfast"
+  }
+ },
+ "hotels": [
+  {
+   "id": "pendry-wharf",
+   "name": "Pendry Washington DC The Wharf",
+   "area": "The Wharf (Southwest Waterfront)",
+   "price_title": "Pendry Washington DC - The Wharf",
+   "setups": [
+    "two-bedroom",
+    "suite",
+    "connecting",
+    "sleeps5",
+    "two-beds"
+   ],
+   "room": "Two Bedroom Suite",
+   "beds": "\"two king-size beds plus a sofa bed\" (hotel)",
+   "sleeps": "\"Maximum occupancy is 5 persons with no more than 4 adults\" (Two Bedroom Suite, hotel)",
+   "size": "Not stated",
+   "door": "Two bedrooms (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "Not stated",
+   "breakfast": "Not stated",
+   "connecting": "Some king rooms, Studio Suites and 1-bedroom suites connect (hotel)",
+   "crib": "Not stated",
+   "catch": "The priciest hotel Google priced here. Kitchen, breakfast and parking cost were not on the pages we read. The outdoor pool's season was not stated.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's suites page",
+    "url": "https://www.pendry.com/washington-dc/accommodations/suites/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.pendry.com/washington-dc/accommodations/rooms/"
+   },
+   "notes": {
+    "two-bedroom": "Two kings plus a sofa bed; up to 5 guests",
+    "suite": "Studio Suite: \"Maximum 3 adults or 2 adults and 2 children using the sofa sleeper\"",
+    "connecting": "Some king rooms and suites connect",
+    "sleeps5": "Two Bedroom Suite: up to 5, no more than 4 adults",
+    "two-beds": "Queen Queen room: \"Two queen-size beds\", \"Maximum 4 persons\""
+   }
+  },
+  {
+   "id": "aka-white-house",
+   "name": "AKA White House",
+   "area": "Downtown, near the White House (H Street NW)",
+   "price_title": "AKA White House",
+   "setups": [
+    "two-bedroom",
+    "kitchen",
+    "suite"
+   ],
+   "room": "Two-Bedroom Suite",
+   "beds": "\"one king bedroom, one queen bedroom\" (hotel)",
+   "sleeps": "Not stated",
+   "size": "1,000–1,100 sq ft (hotel)",
+   "door": "Two bedrooms (hotel)",
+   "bathrooms": "\"two sleek bathrooms\" (hotel)",
+   "kitchen": "\"fully equipped kitchen complete with stainless-steel appliances and limestone countertops\" (hotel)",
+   "breakfast": "Coffee and tea only, \"served daily from 7:00 AM to 9:00 AM\" (hotel)",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "No Google price for 4 on our dates. Parking is $70 a night plus tax ($75 in 2027), plus a $50 + tax destination fee per stay in 2027. Stays under 7 nights get no housekeeping (hotel).",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's two-bedroom suites page",
+    "url": "https://www.stayaka.com/aka-white-house/apartments/two-bedroom-suites"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's FAQ page",
+    "url": "https://www.stayaka.com/aka-white-house/faq"
+   },
+   "notes": {
+    "two-bedroom": "King bedroom + queen bedroom, two bathrooms",
+    "kitchen": "Full kitchen, stainless-steel appliances",
+    "suite": "One-bedroom suites with a kitchen too"
+   }
+  },
+  {
+   "id": "watergate",
+   "name": "The Watergate Hotel",
+   "area": "Foggy Bottom, on the Potomac",
+   "price_title": "The Watergate Hotel",
+   "setups": [
+    "two-bedroom",
+    "connecting",
+    "two-beds"
+   ],
+   "room": "Two-Bedroom Suite (adjoining rooms)",
+   "beds": "Beds not stated; the living room has a \"sleeper sofa\" (hotel)",
+   "sleeps": "\"Up to 4 guests\" (hotel)",
+   "size": "Not stated",
+   "door": "Adjoining rooms with connecting doors (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "Not stated",
+   "breakfast": "Not stated",
+   "connecting": "\"Family Connecting Rooms\": \"1 King & 2 Full/Queen\", up to 4 guests (hotel)",
+   "crib": "Not stated",
+   "catch": "Google's search for this hotel returned no result: check the live rate. The suite's bed types were not stated. Valet parking costs extra; the price was not stated. Heated indoor pool (hotel).",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's Two Bedroom Suite page",
+    "url": "https://www.thewatergatehotel.com/stay/two-bedroom-suite"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.thewatergatehotel.com/stay"
+   },
+   "notes": {
+    "two-bedroom": "Two adjoining rooms with a living room and sleeper sofa; up to 4",
+    "connecting": "Family Connecting Rooms: a king room + a 2-bed room",
+    "two-beds": "Superior: \"1 King or 2 Doubles or 2 Queens\""
+   }
+  },
+  {
+   "id": "residence-inn-national-mall",
+   "name": "Residence Inn Washington, DC National Mall",
+   "area": "Southwest, near the Mall (E St SW)",
+   "price_title": "Residence Inn by Marriott Washington, DC National Mall",
+   "setups": [
+    "kitchen",
+    "suite",
+    "breakfast"
+   ],
+   "room": "One-bedroom suite with two queens",
+   "beds": "\"One-bedroom suites with two queens available\" (hotel)",
+   "sleeps": "Not stated",
+   "size": "Not stated",
+   "door": "One bedroom (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "\"Each kitchen is equipped with a full-sized refrigerator, stovetop, microwave and coffee maker.\" (hotel)",
+   "breakfast": "Free hot breakfast, weekdays 6:30–9:30 a.m., weekends 7–10 a.m. (hotel)",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "Its \"3 and 4-bedroom suites\" are booked by contacting the hotel; we saw no price. Parking is $59 a day, limited, first come first served. Indoor pool listed open (hotel).",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.marriott.com/en-us/hotels/wascp-residence-inn-washington-dc-national-mall/rooms/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's overview page",
+    "url": "https://www.marriott.com/en-us/hotels/wascp-residence-inn-washington-dc-national-mall/overview/",
+    "read_on": "2026-10-19"
+   },
+   "notes": {
+    "kitchen": "Full-size fridge, stovetop, microwave",
+    "suite": "1-bedroom suite with two queens; 3- and 4-bedroom suites by request",
+    "breakfast": "Free hot breakfast daily"
+   }
+  },
+  {
+   "id": "hyatt-house-wharf",
+   "name": "Hyatt House Washington DC/The Wharf",
+   "area": "The Wharf (Southwest Waterfront)",
+   "price_title": "Hyatt House Washington DC / The Wharf",
+   "setups": [
+    "kitchen",
+    "suite",
+    "connecting",
+    "two-beds",
+    "breakfast"
+   ],
+   "room": "One Bedroom Suite, King Bed (Plus Sofa Bed)",
+   "beds": "King + sofa bed; the Riverview One Bedroom Suite has \"Two Queen Beds\" (hotel)",
+   "sleeps": "Not stated",
+   "size": "468 sq ft; Riverview suite 520 sq ft (hotel)",
+   "door": "One bedroom (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "\"full kitchen with a range of appliances\" (One Bedroom Suite); the Riverview suite has a \"kitchenette\" (hotel)",
+   "breakfast": "\"Free Breakfast\" (hotel); hours not stated",
+   "connecting": "\"Connecting Suite\": \"two king Hyatt Grand Beds\" + \"sofa sleeper\", 753 sq ft (hotel)",
+   "crib": "Not stated",
+   "catch": "The outdoor pool is seasonal (late May to early September), so it is closed in winter. Parking price not stated.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.hyatt.com/hyatt-house/en-US/wasxs-hyatt-house-washington-dc-the-wharf/rooms"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's One Bedroom Suite page",
+    "url": "https://www.hyatt.com/hyatt-house/en-US/wasxs-hyatt-house-washington-dc-the-wharf/rooms/1BVQ"
+   },
+   "notes": {
+    "kitchen": "Full kitchen in the One Bedroom Suite",
+    "suite": "1-bedroom suites: king + sofa bed, or two queens (Riverview)",
+    "connecting": "Connecting Suite: two kings + sofa sleeper, 753 sq ft",
+    "two-beds": "Den rooms and Riverview suite: two queens",
+    "breakfast": "Free breakfast"
+   }
+  },
+  {
+   "id": "residence-inn-navy-yard",
+   "name": "Residence Inn Washington Capitol Hill/Navy Yard",
+   "area": "Navy Yard (First St SE)",
+   "price_title": "Residence Inn by Marriott Washington Capitol Hill/Navy Yard",
+   "setups": [
+    "kitchen",
+    "suite",
+    "breakfast"
+   ],
+   "room": "King Room with a separate room",
+   "beds": "Room named \"King Room\"; sofa bed (hotel)",
+   "sleeps": "Not stated",
+   "size": "Not stated",
+   "door": "\"a separate room\" (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "\"hotel rooms in the Navy Yard with kitchens\" (hotel)",
+   "breakfast": "Free hot breakfast, weekdays 6:30–9 a.m., weekends 7–10 a.m. (hotel)",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "The only room type named is a King Room; no two-bed room was listed. Valet parking only, $65 a day, limited (hotel).",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.marriott.com/en-us/hotels/wasxr-residence-inn-washington-capitol-hill-navy-yard/rooms/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's overview page",
+    "url": "https://www.marriott.com/en-us/hotels/wasxr-residence-inn-washington-capitol-hill-navy-yard/overview/",
+    "read_on": "2026-10-22"
+   },
+   "notes": {
+    "kitchen": "Kitchen in the room",
+    "suite": "King Room with a separate room and sofa bed",
+    "breakfast": "Free hot breakfast daily"
+   }
+  },
+  {
+   "id": "residence-inn-downtown",
+   "name": "Residence Inn Washington, DC Downtown",
+   "area": "Thomas Circle (Vermont Ave NW)",
+   "price_title": "Residence Inn by Marriott Washington, DC Downtown",
+   "setups": [
+    "kitchen",
+    "suite",
+    "breakfast"
+   ],
+   "room": "One-bedroom suite",
+   "beds": "Not stated; a photo is labelled \"Studio 2 Queen\" (hotel)",
+   "sleeps": "Not stated",
+   "size": "Not stated",
+   "door": "\"spacious one-bedroom suites\" (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "\"fully equipped kitchens\" (hotel)",
+   "breakfast": "Free breakfast, weekdays 6–9 a.m., weekends 7–10 a.m. (hotel)",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "Beds in each suite type are not stated: ask for two beds by name. Self-parking is $54 a day (hotel).",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.marriott.com/en-us/hotels/wasdc-residence-inn-washington-dc-downtown/rooms/",
+    "read_on": "2026-09-22"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's overview page",
+    "url": "https://www.marriott.com/en-us/hotels/wasdc-residence-inn-washington-dc-downtown/overview/",
+    "read_on": "2026-10-24"
+   },
+   "notes": {
+    "kitchen": "Full kitchens",
+    "suite": "One-bedroom suites",
+    "breakfast": "Free breakfast daily"
+   }
+  },
+  {
+   "id": "residence-inn-foggy-bottom",
+   "name": "Residence Inn Washington, DC/Foggy Bottom",
+   "area": "Foggy Bottom (New Hampshire Ave NW)",
+   "price_title": "Residence Inn by Marriott Washington, DC/Foggy Bottom",
+   "setups": [
+    "kitchen",
+    "breakfast"
+   ],
+   "room": "Suite with a full kitchen",
+   "beds": "Not stated",
+   "sleeps": "Not stated",
+   "size": "Not stated",
+   "door": "\"separate living and working areas\" (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "\"Fully equipped kitchen for quick snacks or your favorite meals.\" (hotel)",
+   "breakfast": "Free hot breakfast, weekdays 6:30–9 a.m., weekends 7–9:30 a.m. (hotel)",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "Suite types and beds were not on the pages we read. Parking is $60 a day plus 18% tax, 5'11\" clearance (hotel).",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.marriott.com/en-us/hotels/wasfg-residence-inn-washington-dc-foggy-bottom/rooms/",
+    "read_on": "2026-09-16"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's overview page",
+    "url": "https://www.marriott.com/en-us/hotels/wasfg-residence-inn-washington-dc-foggy-bottom/overview/",
+    "read_on": "2026-10-14"
+   },
+   "notes": {
+    "kitchen": "Full kitchens",
+    "breakfast": "Free hot breakfast daily"
+   }
+  },
+  {
+   "id": "homewood-navy-yard",
+   "name": "Homewood Suites Washington DC Capitol-Navy Yard",
+   "area": "Navy Yard (M St SE)",
+   "price_title": "Homewood Suites by Hilton Washington DC Capitol-Navy Yard",
+   "setups": [
+    "kitchen",
+    "breakfast"
+   ],
+   "room": "Suite with a full kitchen",
+   "beds": "Not stated",
+   "sleeps": "Not stated",
+   "size": "Not stated",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "\"full in-suite kitchens\" (hotel)",
+   "breakfast": "\"Free hot breakfast\" (hotel)",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "Room types and beds were not readable on the hotel's rooms page. No self-parking; valet is $71. Indoor pool (hotel).",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.hilton.com/en/hotels/wascahw-homewood-suites-washington-dc-capitol-navy-yard/rooms/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's amenities page",
+    "url": "https://www.hilton.com/en/hotels/wascahw-homewood-suites-washington-dc-capitol-navy-yard/hotel-info/"
+   },
+   "notes": {
+    "kitchen": "Full in-suite kitchens",
+    "breakfast": "Free hot breakfast"
+   }
+  },
+  {
+   "id": "homewood-downtown",
+   "name": "Homewood Suites Washington DC Downtown",
+   "area": "Logan/Thomas Circle (Massachusetts Ave NW)",
+   "price_title": "Homewood Suites by Hilton Washington, D.C. Downtown",
+   "setups": [
+    "kitchen",
+    "suite",
+    "sleeps5",
+    "two-beds",
+    "breakfast"
+   ],
+   "room": "2 Queen Beds 1 Bedroom Suite",
+   "beds": "Two queens in the bedroom, sofa bed in the living area (hotel)",
+   "sleeps": "5 (hotel)",
+   "size": "Not stated",
+   "door": "Separate bedroom and living area (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "\"In-Room Kitchen\" (hotel)",
+   "breakfast": "\"Free hot breakfast\" (hotel)",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "Room facts are from a September read: confirm the room type when you book. No self-parking; valet is $59 (hotel).",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.hilton.com/en/hotels/washwhw-homewood-suites-washington-dc-downtown/rooms/",
+    "read_on": "2026-09-30"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's overview page",
+    "url": "https://www.hilton.com/en/hotels/washwhw-homewood-suites-washington-dc-downtown/",
+    "read_on": "2026-12-06"
+   },
+   "notes": {
+    "kitchen": "In-room kitchen",
+    "suite": "1-bedroom suite, two queens",
+    "sleeps5": "2 Queen Beds 1 Bedroom Suite sleeps 5",
+    "two-beds": "Two queens in the bedroom",
+    "breakfast": "Free hot breakfast"
+   }
+  },
+  {
+   "id": "embassy-convention-center",
+   "name": "Embassy Suites Washington DC Convention Center",
+   "area": "Downtown (10th St NW)",
+   "price_title": "Embassy Suites by Hilton Washington DC Convention Center",
+   "setups": [
+    "suite",
+    "sleeps5",
+    "two-beds",
+    "breakfast"
+   ],
+   "room": "Deluxe Two Room Suite with 2 Double Beds",
+   "beds": "Two doubles in the bedroom, sofa bed in the living room (hotel)",
+   "sleeps": "5 (hotel)",
+   "size": "547 sq ft (hotel)",
+   "door": "Separate bedroom and living room (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "Microwave and mini fridge; no stovetop stated (hotel)",
+   "breakfast": "\"Free made-to-order breakfast\" and a \"Complimentary evening reception\" (hotel)",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "Doubles are narrower than queens. Room facts are from a September read. No self-parking; valet is $75 plus tax, 7 ft clearance (hotel).",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.hilton.com/en/hotels/wascces-embassy-suites-washington-dc-convention-center/rooms/",
+    "read_on": "2026-09-30"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's overview page",
+    "url": "https://www.hilton.com/en/hotels/wascces-embassy-suites-washington-dc-convention-center/",
+    "read_on": "2026-12-08"
+   },
+   "notes": {
+    "suite": "Two-room suites",
+    "sleeps5": "Deluxe Two Room Suite sleeps 5",
+    "two-beds": "Two doubles in the bedroom",
+    "breakfast": "Free made-to-order breakfast"
+   }
+  },
+  {
+   "id": "embassy-georgetown",
+   "name": "Embassy Suites Washington DC Georgetown",
+   "area": "West End (22nd St NW)",
+   "price_title": "Embassy Suites by Hilton Washington DC Georgetown",
+   "setups": [
+    "suite",
+    "breakfast"
+   ],
+   "room": "Two-room suite",
+   "beds": "Not stated",
+   "sleeps": "Not stated",
+   "size": "Not stated",
+   "door": "\"separate bedrooms and living rooms\" (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "\"wet bar, refrigerator, microwave\"; no stovetop stated (hotel)",
+   "breakfast": "\"Free made-to-order breakfast\" (hotel)",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "Google's search for this hotel returned no result: check the live rate. Beds and how many each suite sleeps were not stated. Self-parking is $70.80 a day. Indoor pool (hotel).",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.hilton.com/en/hotels/wasdnes-embassy-suites-washington-dc-georgetown/rooms/"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's amenities page",
+    "url": "https://www.hilton.com/en/hotels/wasdnes-embassy-suites-washington-dc-georgetown/hotel-info/"
+   },
+   "notes": {
+    "suite": "Separate bedroom and living room with a sofa bed",
+    "breakfast": "Free made-to-order breakfast"
+   }
+  },
+  {
+   "id": "conrad",
+   "name": "Conrad Washington, DC",
+   "area": "CityCenter (New York Ave NW)",
+   "price_title": "Conrad Washington, DC",
+   "setups": [
+    "connecting",
+    "two-beds"
+   ],
+   "room": "Deluxe Room - Two Queen Beds",
+   "beds": "Two queens (hotel)",
+   "sleeps": "4 (hotel)",
+   "size": "Not stated",
+   "door": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "Not stated",
+   "breakfast": "Not stated",
+   "connecting": "\"Connecting Rooms\" listed as an amenity (hotel)",
+   "crib": "Not stated",
+   "catch": "Its studio and 1-bedroom suites sleep 2, so a family of 4 needs the two-queen room or two connecting rooms. Breakfast, pool and parking were not on the pages we read.",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.hilton.com/en/hotels/wascici-conrad-washington-dc/rooms/",
+    "read_on": "2026-11-29"
+   },
+   "notes": {
+    "connecting": "Connecting rooms listed",
+    "two-beds": "Deluxe Room, two queens, sleeps 4"
+   }
+  },
+  {
+   "id": "hyatt-place-national-mall",
+   "name": "Hyatt Place Washington DC/National Mall",
+   "area": "Southwest, near the Mall (E St SW)",
+   "price_title": "Hyatt Place Washington DC/National Mall",
+   "setups": [
+    "suite",
+    "two-beds"
+   ],
+   "room": "Two Queen Beds (with sofa bed)",
+   "beds": "Two queens plus a sofa bed (hotel)",
+   "sleeps": "Not stated",
+   "size": "Not stated",
+   "door": "The King Bed One Bedroom Suite has a separate bedroom (hotel)",
+   "bathrooms": "Not stated",
+   "kitchen": "\"Kitchenette with microwave\" in the one-bedroom suite only; other rooms have a \"Minifridge\" (hotel)",
+   "breakfast": "Not stated",
+   "connecting": "Not stated",
+   "crib": "Not stated",
+   "catch": "How many each room sleeps and breakfast were not on the pages we read. Valet parking is listed; price not stated. Rooftop pool (hotel).",
+   "source": {
+    "kind": "official",
+    "label": "Hotel's rooms page",
+    "url": "https://www.hyatt.com/hyatt-place/en-US/waszc-hyatt-place-washington-dc-national-mall/rooms",
+    "read_on": "2026-09-24"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Hotel's amenities page",
+    "url": "https://www.hyatt.com/hyatt-place/en-US/waszc-hyatt-place-washington-dc-national-mall/hotel-info",
+    "read_on": "2026-10-02"
+   },
+   "notes": {
+    "suite": "King Bed One Bedroom Suite with sofa bed",
+    "two-beds": "Two queens plus a sofa bed"
+   }
+  }
+ ],
+ "sections": {
+  "two-bedroom": {
+   "intro": "Two bedrooms let kids sleep early while parents stay up. In DC they are luxury suites at the Wharf, downtown and in Foggy Bottom.",
+   "check": "Count the beds, not just the bedrooms: some pages here don't say what is in each room. Ask how many bathrooms."
+  },
+  "kitchen": {
+   "intro": "A kitchen saves on breakfasts and snacks for a family of 4 and helps with early dinners after a museum day.",
+   "check": "\"Kitchenette\" can mean just a fridge and microwave. Look for a stovetop if you plan to cook."
+  },
+  "suite": {
+   "intro": "A separate living room or bedroom lets kids nap or sleep while parents stay up. Some \"suites\" are one big room.",
+   "check": "Ask whether there is a real door. A partition or curtain blocks less light and noise."
+  },
+  "connecting": {
+   "intro": "Two connecting rooms give each pair its own bathroom and a door between them.",
+   "check": "Ask for \"confirmed connecting\" and get it in writing; you pay for both rooms."
+  },
+  "sleeps5": {
+   "intro": "These list 5 or more guests, usually counting a sofa bed.",
+   "check": "Book for everyone, kids included, and ask whether the sofa bed is counted."
+  },
+  "two-beds": {
+   "intro": "Two beds fit two parents and two kids in one room.",
+   "check": "A double is narrower than a queen. Check the bed size on the booking page."
+  },
+  "breakfast": {
+   "intro": "Free breakfast can save a family of 4 a real amount each morning.",
+   "check": "Check it is included in your rate and what time it opens."
+  }
+ }
+}
