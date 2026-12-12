@@ -2,10 +2,10 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-12 transactions=8
-run: {id: 2026-12-12T17:04:09Z, started_at: 2026-12-12T17:04:09Z}
-last_public_release: e7329bfe 12-12 13:3xZ: G13 rank 19 theme-park Christmas page links Busch Gardens + SeaWorld pass guides (live)
-active: {id: G20-boston, branch: q/G20-boston (build), next: read receipts docs/research/dataforseo-boston-room-setups-prices-{a,b,c,d}-2026-12-12.json + Nov 22 g18-bos; build boston-room-setups.json per docs/research/boston-room-setups-2026-12-12.md 'Next'; 3 reviews}
+today: 2026-12-12 transactions=9
+run: none
+last_public_release: 2e699fbe 12-12 18:3xZ: G20 Boston family hotel rooms page (14 hotels) + room-template readability/date-range fix (live)
+active: none (G20 next city: DC)
 
 ## Holds (what, unblock)
 - D67 study past results (7afb9483): if the study receipts are re-priced before Dec 18 (Christmas) / Dec 25 (New Year), run `node tools/holiday-hotel-study-snapshot.mjs` in the same commit (test fails otherwise). P3s: answer box could add seen dates; past label ~33 words; box Christmas bullet repeats headline; range cells wrap at 390.
@@ -30,6 +30,6 @@ active: {id: G20-boston, branch: q/G20-boston (build), next: read receipts docs/
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 in 12-10 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-12 17:0xZ G20 Boston room setups live 2e699fbe: where-to-stay/boston-family-hotel-rooms.html (14 hotels, Omni dropped; family of 4 Jan 22-24 ≈$138-$635/night, Google receipts Nov 22 + Dec 12; hero Long Wharf CC BY 2.0). Template (6 room pages): one-line price basis, shorter compare intro, fact dates shown as a range when sources are older. Reviews: integrity PASS_WITH_P3 (c2), persona 3.92 PASS, design 4.0 PASS. NEXT: 2 new trend flags (12-12); Muse 12-11 when posted; resort-facts Dec 12 artifact.
 - 12-12 16:0xZ G20 Boston room setups, step 1 (research, no page change): 15 hotels' official room pages read (docs/research/boston-room-setups-2026-12-12.md): 2-bedroom units at 3 Residence Inns, Langham, Long Wharf, Mandarin; kitchens 6; breakfast 7. Price requests boston-room-setups-prices-{a-d} (26 searches, Jan 22-23, 2+2; reserve $1.30, ledger $9.97/20). NEXT: build when receipts land; Muse 12-11 when posted; resort-facts Dec 12 artifact.
 - 12-12 15:0xZ G16 step 2 trend flag t-58cdecf77e closed, no page change: Secret Chicago 'Galena ranked 9th coziest Christmas town, $157 December hotel nights' is a ranking listicle about a town ~3 h from the Loop (outside the Chicago holiday page's city scope; hotel $ is a third-party aggregate, not a family-of-4 observation). Article fetch not granted; no retry. NEXT: Muse 12-11 when posted; resort-facts Dec 12 artifact (~22:30Z); G13 step 2 re-reads from Dec 15.
-- 12-12 14:0xZ G16 step 2 trend flags closed, no page change: t-1e4596efd9 Mountain Creek 'opens Christmas Eve' (Secret NYC) unconfirmed on mountaincreek.com (overview/calendar/news/hours: 'Opening Day Coming Soon'; HOLDS re-read from Dec 18); t-d87931d40d SA cold front (weather, no family event). NEXT: Muse 12-11 when posted; resort-facts Dec 12 artifact (~22:30Z); G13 step 2 re-reads from Dec 15.
