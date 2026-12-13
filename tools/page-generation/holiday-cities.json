@@ -2010,8 +2010,9 @@
               "until": "2026-12-31"
             }
           ],
-          "extra": "Parking, tax and fees; Dinner with Santa on select nights.",
+          "extra": "Parking, tax and fees. Dinner with Santa (select nights; park ticket needed): $44 per adult, $19.99 per kid age 3 to 9, under 3 free; about $128 for 2 adults + 2 kids before tax (estimate).",
           "extra_stale": "Parking, tax and fees; Dinner with Santa on select nights.",
+          "extra_observed_on": "2026-12-13",
           "cost_note": "Included with park admission, no reservation needed. Your date can cost more.",
           "watch": [
             "Fireworks at park close, nightly until Jan 1. The FAQ gives the ice show as Nov 7 to Jan 5.",
@@ -2037,6 +2038,10 @@
             {
               "label": "SeaWorld New Year's Eve (read Dec 5)",
               "url": "https://seaworld.com/orlando/events/new-years-eve/"
+            },
+            {
+              "label": "SeaWorld Christmas tickets and upgrades (read Dec 13)",
+              "url": "https://seaworld.com/orlando/events/christmas-celebration/buy-tickets-and-upgrades/"
             }
           ]
         },
