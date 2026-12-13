@@ -914,22 +914,28 @@ test("before opening, the cam card says snow may be from snow guns (owner 11-29)
   assert.doesNotMatch(resortPage("vail", data, "2026-11-29"), /early or man-made snow/);
 });
 
-test("a hand plan line with `until` leaves the page the day after (Winter Park 'book by November 30', 12-01)", () => {
+test("a hand plan line with `until` leaves the page the day after (Winter Park Kids Ski Free 'book by Feb 28, 2027', read 12-13)", () => {
   const data = resortData();
   const wp = data.resorts["winter-park"];
   const line = wp.plan.find((p) => p.until);
   assert.ok(line, "Winter Park keeps a dated plan line");
-  const on = visible(resortPage("winter-park", data, line.until, null, now));
-  const after = visible(resortPage("winter-park", data, "2026-12-01", null, now));
-  assert.ok(on.includes("The lessons page says book by November 30"));
-  assert.ok(!after.includes("The lessons page says book by November 30"));
-  // The current fact keeps its caveat and is not repeated bare in the first-screen kid tile (integrity P2 12-01).
-  // Dec 5 weekly read: the lessons page still lists a free lift ticket with Multi-Week Lessons; the lapsed Nov 30
-  // book-by caveat is gone (persona P2 12-06: an expired offer stays off the page, even as a caveat).
-  assert.ok(after.includes("Multi-Week Lessons") && after.includes("Free ticket with lessons"));
-  assert.ok(!after.includes("Nov 30 book-by"));
-  assert.ok(!after.includes("the lessons page no longer ties"));
-  const bad = { ...wp, plan: [{ ...line, until: "Nov 30" }] };
+  assert.equal(line.until, "2027-02-28");
+  const on = visible(resortPage("winter-park", data, "2026-12-13", null, now));
+  const last = visible(resortPage("winter-park", data, line.until, null, now));
+  const after = visible(resortPage("winter-park", data, "2027-03-01", null, now));
+  // Dec 13 deals-page read: free kids lift ticket with all group kids lessons, book by Feb 28, 2027 (the Nov 30
+  // deadline and the Dec 6 multi-week-only reading are both superseded; neither may show).
+  for (const page of [on, last]) assert.ok(page.includes("book by Feb 28, 2027"));
+  assert.ok(!after.includes("book by Feb 28, 2027"));
+  // Every copy of the offer leaves with its deadline (integrity P1 12-13: an undated fact stayed for good).
+  for (const gone of ["free lift ticket with any kids group lesson", "Younger kids:", "5-Pack", "Free with a kids lesson"]) assert.ok(!after.includes(gone), gone);
+  // While it runs, the free offer leads the kid tile and the kids table (persona P1 12-13), not "Not listed".
+  const html = resortPage("winter-park", data, "2026-12-13", null, now);
+  assert.match(html, /<td>Free with a kids lesson<\/td>/);
+  const built = readFileSync(new URL("../site/ski/winter-park-conditions.html", import.meta.url), "utf8");
+  assert.match(built, /kid_tile&quot;:\{&quot;big&quot;:&quot;Free with a kids lesson&quot;/);
+  for (const stale of ["November 30", "Nov 30 book-by", "the lessons page no longer ties", "Multi-Week Lessons (four full days"]) assert.ok(!on.includes(stale), stale);
+  const bad = { ...wp, plan: [{ ...line, until: "Feb 28" }] };
   assert.ok(validateResort(bad).some((x) => /until must be an ISO date/.test(x)));
 });
 

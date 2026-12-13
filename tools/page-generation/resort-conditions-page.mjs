@@ -620,6 +620,9 @@ function kidTileBase(r, hand, rec, today) {
   const subOf = (b) => `${b.map((f) => f.text.replace(/\.$/, "")).join(". ")}. Read ${short(b[0].observed_on)}.`;
   if (bits.length > 1 && tileWords(subOf(bits)) + 3 > 30) bits = [free];
   // Always a tile (persona P1 11-30): with no price, what the resort's own pages say about kids' tickets.
+  // A free offer with its own short label leads the tile and links its own page (persona P1 12-13, Winter Park:
+  // "Price not listed" buried a free-with-lesson ticket).
+  if (free?.short && bits.includes(free)) return { big: free.short, sub: subOf(bits), href: free.url, link: "Offer\u00a0page" };
   return { big: "Price not listed", sub: bits.length ? subOf(bits) : `Kid prices weren't posted as text on ${poss(r.name)} pages we read.`, href: rec.links?.tickets ?? hand?.sources?.tickets?.url };
 }
 
@@ -678,7 +681,7 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
   // Hand prices route by their own label; ticket lines stay in the ticket card (integrity review 11-30).
   const priceTopic = (l) => (/child ?care|daycare|nursery|infant care|pre-?k care|toddler care/i.test(l) ? "Childcare" : /lesson|school|rippers|cubs|adventures|camp|kids club|pups/i.test(l) ? "Lessons" : /tub/i.test(l) ? "Tubing" : null);
   const priceItems = fresh ? (r.prices ?? []).filter((p) => priceTopic(p.label) && !/^Family of 4|^Same family/.test(p.label)).map((p) => ({ label: priceTopic(p.label), text: `${p.label}: ${p.value}` })) : [];
-  const kidTable = kidsTable([...(r.plan ?? []).filter((p) => /lesson|child ?care|kids'? tickets?|tubing|ski free/i.test(p.label)).map((p) => ({ label: /lesson/i.test(p.label) ? "Lessons" : /care/i.test(p.label) ? "Childcare" : /tubing/i.test(p.label) ? "Tubing" : "Kids' tickets", text: p.text, price: false })), ...priceItems, ...kidItems(facts)]);
+  const kidTable = kidsTable([...(r.plan ?? []).filter((p) => /lesson|child ?care|kids'? tickets?|tubing|ski free/i.test(p.label)).map((p) => ({ label: /lesson/i.test(p.label) ? "Lessons" : /care/i.test(p.label) ? "Childcare" : /tubing/i.test(p.label) ? "Tubing" : "Kids' tickets", text: p.text, price: false, ...(p.short ? { short: p.short } : {}) })), ...priceItems, ...kidItems(facts)]);
   // When the cost card already lists the hand prices (no ticket total, no cost cue), they aren't repeated below.
   const pricesInCard = rec && !r.cost_cue && !r.tickets && !ticketPrices(allFacts).any && (r.prices ?? []).length <= 2;
   const prices = !(r.prices ?? []).length || pricesInCard ? "" : fresh

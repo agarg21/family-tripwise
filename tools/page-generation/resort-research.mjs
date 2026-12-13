@@ -189,7 +189,7 @@ export function kidItems(facts) {
   // One row per product (persona P2 11-30): lesson prices join Lessons, kid day prices join Kids' tickets.
   const JOIN = { "Lesson price": "Lessons", "Kids ski free": "Kids' tickets" };
   const PRICED = new Set(["lesson_price", "childcare", "child_day_ticket", "tubing"]);
-  return [...KIDS_ROWS, ["child_day_ticket", "Kids' tickets"]].flatMap(([field, label]) => pick(facts, field).slice(0, 3).map((f) => ({ label: JOIN[label] ?? label, text: f.text, src: srcLink(f), price: PRICED.has(field) ? undefined : false })));
+  return [...KIDS_ROWS, ["child_day_ticket", "Kids' tickets"]].flatMap(([field, label]) => pick(facts, field).slice(0, 3).map((f) => ({ label: JOIN[label] ?? label, text: f.text, src: srcLink(f), price: PRICED.has(field) ? undefined : false, ...(f.short ? { short: f.short } : {}) })));
 }
 // Ages and prices pulled verbatim out of each fact's text, so the table never states more than the fact
 // (integrity review 11-30): only age-labelled numbers ("ages 3-6", "6 and under", "18 to 36 months"), never dates,
@@ -231,16 +231,19 @@ export function kidsTable(items) {
   const byTopic = new Map();
   for (const it of items) {
     const a = agesIn(it.text), p = it.price === false ? "" : pricesIn(kidPriceText(it.text));
-    if (!a && !p) continue;
-    const row = byTopic.get(it.label) ?? { ages: [], prices: [] };
+    if (!a && !p && !it.short) continue;
+    const row = byTopic.get(it.label) ?? { ages: [], prices: [], short: [] };
     if (a) row.ages.push(a);
     if (p) row.prices.push(kidPriceText(it.text));
+    // A no-price offer's own short label ("Free with a kids lesson"), so the cell doesn't read "Not listed" beside
+    // a free offer (persona P1 12-13, Winter Park).
+    if (it.short) row.short.push(it.short);
     byTopic.set(it.label, row);
   }
   if (!byTopic.size) return "";
   const cell = (xs, none) => e([...new Set(xs)].slice(0, 2).join("; ") || none);
   return `<div class="holiday-table-wrap"><table class="holiday-table ski-kids-table"><thead><tr><th scope="col">What</th><th scope="col">Ages</th><th scope="col">Prices listed</th></tr></thead><tbody>
-${[...byTopic].map(([label, r]) => `            <tr><th scope="row">${e(label)}</th><td>${e([...new Set(r.ages.join(", ").split(", "))].slice(0, 3).join(", ") || "–")}</td><td>${e(pricesIn(r.prices.join(" ")) || "Not listed")}</td></tr>`).join("\n")}
+${[...byTopic].map(([label, r]) => `            <tr><th scope="row">${e(label)}</th><td>${e([...new Set(r.ages.join(", ").split(", "))].slice(0, 3).join(", ") || "–")}</td><td>${e(pricesIn(r.prices.join(" ")) || r.short[0] || "Not listed")}</td></tr>`).join("\n")}
           </tbody></table></div>`;
 }
 export function dealFacts(facts) { return rows(facts, DEAL_ROWS); }
