@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-13 transactions=11
-run: {id: 2026-12-13T18:05:33Z, started_at: 2026-12-13T18:05:33Z}
-last_public_release: a2e321c2 12-13 17:4xZ Lake Eola Dec 13 weather cancellation (live); before: 287b1b82 G19 past planned-opening QA
+today: 2026-12-13 transactions=12
+run: none
+last_public_release: 146df34e 12-13 18:3xZ G13 audit LV stay glance + SA evidence line ≤30 words (live); before: a2e321c2 Lake Eola Dec 13 cancellation
 active: {id: G13-legoland-lead, branch: q/G13-legoland-lead (287ef715), next: release only after a persona PASS or an owner ruling; see hold}
 
 ## Holds (what, unblock)
@@ -31,6 +31,6 @@ active: {id: G13-legoland-lead, branch: q/G13-legoland-lead (287ef715), next: re
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 of 116 in 12-13 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-13 18:0xZ G13 audit step 2 (live 146df34e): LV where-to-stay glance lead ('taxes, resort fees, parking not shown') and SA family-hotels evidence line ('read Oct 23–Dec 8') now ≤30 words; LV long-paragraph signal cleared; SA still has the shared q18-basis line (batch needs approval). Integrity PASS_WITH_P3, persona LV 3.92/SA 4.0 (guide bar, clarity 4 each), design 4.0/4.0 PASS_WITH_P3. NEXT: NYE re-search Dec 14; Mon audit.
 - 12-13 17:0xZ G16 trend flag t-c5d41e3b38 (live a2e321c2): city canceled all Lake Eola holiday events Sun Dec 13 (orlando.gov/Events notice); Orlando Christmas page says so on Dec 13 only (news lead, card, table, under-6 picks); drops Dec 14. Integrity PASS_WITH_P3 c2, persona 4.08 c2, design 4.0 c2. NEXT: NYE re-search Dec 14; Mon audit.
 - 12-13 16:0xZ G19 past planned-opening QA (live 287b1b82): seo-qa now errors on a planned/scheduled/tentative opening date that has passed (+7-day WARN); it caught Mt Bachelor 'scheduled for Fri, Dec 4' (now a dated Nov 17 observation pointing to the conditions report). Integrity PASS_WITH_P3 c2, persona 4.0 c2, design 4.0. New trend flag landed mid-run (next run). NEXT: trend flag; Chicago/Windham opening re-reads before Dec 19/20 (HOLDS).
-- 12-13 15:0xZ G16 trend flags: t-753f9ccfac (Orlando Christmas Day restaurants listicle) -> SeaWorld upgrades page read Dec 13: no Christmas Day meal confirmed; Dinner with Santa priced on the Orlando Christmas card ($44/$19.99 3-9, ~$128 for 4, hides when stale), live d3535329. t-0b55b94fa4 (Lake George ranking) closed: out-of-city listicle. Integrity PASS_WITH_P3, persona 4.0 PASS, design 4.0 PASS_WITH_P3. NEXT: NYE re-search Dec 14; Mon audit.
