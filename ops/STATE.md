@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-13 transactions=3
-run: none
+run: {id: 2026-12-13T08:04:23Z, started_at: 2026-12-13T08:04:23Z}
 last_public_release: df44ab89 12-13 06:4xZ G19 ski openings re-read Dec 13 (Windham Dec 19, Mount Snow lift hours, Grand Geneva Dec 18) (live); before: f9f283ba Boston/LV ski figures + Busch
 active: none
 
