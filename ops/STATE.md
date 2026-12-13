@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-13 transactions=1
-run: {id: 2026-12-13T06:04:19Z, started_at: 2026-12-13T06:04:19Z}
-last_public_release: f9f283ba 12-13 05:4xZ G13 Boston + LV ski answer figures ≤30 words; G16 Busch Williamsburg $33.99 re-read Dec 13 (live); before: 81496476 Chicago/DC/NYC tubing figures
+today: 2026-12-13 transactions=2
+run: none
+last_public_release: df44ab89 12-13 06:4xZ G19 ski openings re-read Dec 13 (Windham Dec 19, Mount Snow lift hours, Grand Geneva Dec 18) (live); before: f9f283ba Boston/LV ski figures + Busch
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 of 116 in 12-13 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-13 06:0xZ G19 ski openings (Dec 13 holds): Windham tentative opening moved Dec 12 → Dec 19 (home page; 0/9 lifts); Mount Snow stale 'no opening date yet' line → dated Winter 2026-27 lift hours (code shows 4/18 open); Chicago page Grand Geneva opening Dec 12 → Fri Dec 18. Live df44ab89. Reviews: integrity PASS_WITH_P3, persona 4.25/3.92/4.17 (clarity ≥4) PASS, design 4.0 PASS_WITH_P3. Lightscape tickets client_error again (no retry); SeaWorld SA only a convention offer. NEXT: 2 new trend flags; Muse 12-13; other Dec 13 re-reads (Saks, AIC, Orlando Shakes, SD Jingle Jets, Winter Park).
 - 12-13 05:0xZ G13 step 2 + G16 re-read: Boston (40→27 words) and LV (54→29) ski answer figures; test now covers all 5 city ski figures. Busch Williamsburg Christmas Town re-read Dec 13 (official tickets page): $33.99 Holiday Sale, no end, feast $45/$22 unchanged → ≈ $136 for 4 shown Dec 13 only (research busch-williamsburg-christmas-town-2026-12-13.md). Live f9f283ba. Reviews: integrity PASS_WITH_P3, persona 4.17/3.83/4.17 PASS (clarity ≥4), design 4.0 PASS_WITH_P3. NEXT: other Dec 13 ET re-reads (Saks, Lightscape, AIC, Orlando Shakes, Mt Snow/Windham chips, SD Jingle Jets, SA SeaWorld price page, Winter Park deals); resort-facts Dec 12 artifact (dispatch from 17:31Z if missing); Muse 12-13.
 - 12-13 04:0xZ G13 step 2: ski/tubing answer figures over 30 words (Chicago 50, DC 45, NYC tubing 41) → ≤30; Grand Geneva basis now says the $306 is 'with 5.5% tax' (old 'plus' misread); test pins ≤30. Live 81496476. Boston (40) and LV (54) figures left (3-page cap): next run. Reviews: persona c1 P2 ('ages unstated') → c2 4.08/4.08/4.17 PASS; integrity + design PASS_WITH_P3 (4.0). NEXT: Boston + LV ski figures; Dec 13 ET re-reads; resort-facts Dec 12 artifact (dispatch from 17:31Z if missing); Muse 12-13.
-- 12-13 03:0xZ G13 step 2 (live audit; hotel pages wait on Dec 15 re-reads/batch approval): holiday answer figure over 30 words on Chicago (32) and LV (34) → notes shortened (Chicago 'Not counted: McCormick skate rental, Griffin Museum entry'; LV 'Ethel M's garden ($3 a person) to the Oasis rink (from $30 a person)'); test pins ≤30 on every city page. Live acb5e953. Reviews: integrity c1 FAIL (P2 unnamed skate rental read as Maggie Daley) → c2 PASS_WITH_P3; persona 4.08/4.25 PASS; design 4.3 PASS_WITH_P3. NEXT: Dec 13 ET re-reads (Saks, Busch Williamsburg, Lightscape, AIC, Orlando Shakes, Mt Snow/Windham chips, SD Jingle Jets); resort-facts Dec 12 artifact (dispatch from 17:31Z if missing); Muse 12-13 when posted.
