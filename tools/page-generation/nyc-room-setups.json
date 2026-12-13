@@ -50,7 +50,7 @@
       "dataforseo-nyc-room-setups-prices-e-2026-11-28.json"
     ]
   },
-  "read_on": "2026-11-27",
+  "read_on": "2026-12-13",
   "party": {
     "adults": 2,
     "child_ages": [
@@ -116,13 +116,20 @@
       "source": {
         "kind": "booking",
         "label": "Expedia listing",
-        "url": "https://www.expedia.co.uk/New-York-Hotels-Paramount-Times-Square.h24245.Hotel-Information"
+        "url": "https://www.expedia.co.uk/New-York-Hotels-Paramount-Times-Square.h24245.Hotel-Information",
+        "read_on": "2026-11-27"
       },
       "notes": {
         "bunk": "Classic Quadruple, 4 twin bunks",
         "sleeps5": "Private 6 Bed Room, 6 twin bunks"
       },
-      "crib": "Not stated"
+      "crib": "Baby cot on request, subject to availability; under-4s stay free in private rooms (Generator FAQ for all its hotels)",
+      "source2": {
+        "kind": "official",
+        "label": "Generator baby FAQ (all hotels)",
+        "url": "https://staygenerator.com/faq/services-at-generator/facilities/are-there-facilities-for-babies-at-generator",
+        "read_on": "2026-12-13"
+      }
     },
     {
       "id": "motto-chelsea",
@@ -146,7 +153,8 @@
       "source": {
         "kind": "booking",
         "label": "Hotels.com listing",
-        "url": "https://kr.hotels.com/es/ho2180292448/motto-by-hilton-new-york-city-chelsea-nueva-york-estados-unidos"
+        "url": "https://kr.hotels.com/es/ho2180292448/motto-by-hilton-new-york-city-chelsea-nueva-york-estados-unidos",
+        "read_on": "2026-11-27"
       },
       "notes": {
         "bunk": "4 twin bunk beds, sleeps 4",
@@ -169,18 +177,25 @@
       "door": "Not stated",
       "bathrooms": "Not stated",
       "kitchen": "No (café table)",
-      "breakfast": "Not stated",
+      "breakfast": "Continental breakfast included (hotel FAQ: \"Guest Amenities program\")",
       "connecting": "Not stated",
       "catch": "A Brooklyn base: Midtown sights take a subway ride.",
       "source": {
         "kind": "official",
         "label": "NU Hotel room page",
-        "url": "https://nuhotelbrooklyn.com/rooms/bunkbed-suite"
+        "url": "https://nuhotelbrooklyn.com/rooms/bunkbed-suite",
+        "read_on": "2026-11-27"
       },
       "notes": {
         "bunk": "Queen + twin bunks"
       },
-      "crib": "Not stated"
+      "crib": "Not stated",
+      "source2": {
+        "kind": "official",
+        "label": "NU Hotel FAQ",
+        "url": "https://www.nuhotelbrooklyn.com/hotels-in-brooklyn-ny/faq",
+        "read_on": "2026-12-13"
+      }
     },
     {
       "id": "tryp",
@@ -206,7 +221,8 @@
       "source": {
         "kind": "booking",
         "label": "Expedia listing",
-        "url": "https://www.expedia.com/New-York-Hotels-TRYP-By-Wyndham-New-York-City-Times-Square-South.h4621019.Hotel-Information"
+        "url": "https://www.expedia.com/New-York-Hotels-TRYP-By-Wyndham-New-York-City-Times-Square-South.h4621019.Hotel-Information",
+        "read_on": "2026-11-27"
       },
       "notes": {
         "bunk": "Family Room: 2 queens, bunk and sofa bed",
@@ -237,12 +253,14 @@
       "source": {
         "kind": "official",
         "label": "Riu room page",
-        "url": "https://www.riu.com/en/hotel/united-states/new-york/hotel-riu-plaza-manhattan-times-square/rooms"
+        "url": "https://www.riu.com/en/hotel/united-states/new-york/hotel-riu-plaza-manhattan-times-square/rooms",
+        "read_on": "2026-11-27"
       },
       "source2": {
         "kind": "booking",
         "label": "WestJet Vacations listing",
-        "url": "https://westjetvacations.com/en/hotels/united-states/new-york/riu-plaza-manhattan-times-square"
+        "url": "https://westjetvacations.com/en/hotels/united-states/new-york/riu-plaza-manhattan-times-square",
+        "read_on": "2026-11-27"
       },
       "notes": {
         "two-queens": "Deluxe two Queen beds"
@@ -272,7 +290,8 @@
       "source": {
         "kind": "booking",
         "label": "Travelocity listing",
-        "url": "https://travelocity.ca/fr/New-York-Hotels-Hyatt-Place-Long-Island-CityNew-York-City.h19176542.Description-Hotel"
+        "url": "https://travelocity.ca/fr/New-York-Hotels-Hyatt-Place-Long-Island-CityNew-York-City.h19176542.Description-Hotel",
+        "read_on": "2026-11-27"
       },
       "notes": {
         "two-queens": "2 queens + sofa bed",
@@ -283,7 +302,8 @@
       "source2": {
         "kind": "booking",
         "label": "Expedia listing",
-        "url": "https://www.expedia.com/es/New-York-Hoteles-Hyatt-Place-Long-Island-CityNew-York-City.h19176542.Informacion-Hotel"
+        "url": "https://www.expedia.com/es/New-York-Hoteles-Hyatt-Place-Long-Island-CityNew-York-City.h19176542.Informacion-Hotel",
+        "read_on": "2026-11-27"
       }
     },
     {
@@ -310,12 +330,14 @@
       "source": {
         "kind": "official",
         "label": "Hilton hotel page",
-        "url": "https://www.hilton.com/en/hotels/nycmmhw-homewood-suites-new-york-midtown-manhattan-times-square-south-ny/"
+        "url": "https://www.hilton.com/en/hotels/nycmmhw-homewood-suites-new-york-midtown-manhattan-times-square-south-ny/",
+        "read_on": "2026-11-27"
       },
       "source2": {
         "kind": "booking",
         "label": "Hotels.com listing",
-        "url": "https://ca.hotels.com/ho446818/homewood-suites-new-york-midtown-manhattan-times-square-new-york-united-states-of-america"
+        "url": "https://ca.hotels.com/ho446818/homewood-suites-new-york-midtown-manhattan-times-square-new-york-united-states-of-america",
+        "read_on": "2026-11-27"
       },
       "notes": {
         "two-queens": "Two Queen Studio",
@@ -348,12 +370,14 @@
       "source": {
         "kind": "booking",
         "label": "Suiteness listing",
-        "url": "https://www.suiteness.com/suites/united-states/new-york/new-york/hotel-beacon/deluxe-suite-two-double-beds/amp"
+        "url": "https://www.suiteness.com/suites/united-states/new-york/new-york/hotel-beacon/deluxe-suite-two-double-beds/amp",
+        "read_on": "2026-11-27"
       },
       "source2": {
         "kind": "booking",
         "label": "Suiteness two-bedroom listing",
-        "url": "https://www.suiteness.com/suites/united-states/new-york/new-york/hotel-beacon/two-bedroom-suite"
+        "url": "https://www.suiteness.com/suites/united-states/new-york/new-york/hotel-beacon/two-bedroom-suite",
+        "read_on": "2026-11-27"
       },
       "notes": {
         "suite": "Bedroom with 2 doubles; sofa bed in living room",
@@ -384,13 +408,20 @@
       "source": {
         "kind": "official",
         "label": "Sonesta family-suite guide",
-        "url": "https://nyc.sonesta.com/the-fifty/1-bedroom-suite-guide/"
+        "url": "https://nyc.sonesta.com/the-fifty/1-bedroom-suite-guide/",
+        "read_on": "2026-11-27"
       },
       "notes": {
         "suite": "One-Bedroom Apartment, 790 sq ft",
         "kitchen": "Full kitchen with stovetop"
       },
-      "crib": "Not stated"
+      "crib": "Pack-n-Play at no charge; arrange it with the front desk (hotel FAQ)",
+      "source2": {
+        "kind": "official",
+        "label": "The Fifty hotel FAQ",
+        "url": "https://nyc.sonesta.com/the-fifty/faqs/",
+        "read_on": "2026-12-13"
+      }
     },
     {
       "id": "kimberly",
@@ -414,13 +445,20 @@
       "source": {
         "kind": "official",
         "label": "Kimberly accommodations page",
-        "url": "https://www.kimberlyhotel.com/accommodations"
+        "url": "https://www.kimberlyhotel.com/accommodations",
+        "read_on": "2026-11-27"
       },
       "notes": {
         "suite": "One-bedroom suite with two full bathrooms",
         "kitchen": "Kitchenette, no stove listed"
       },
-      "crib": "Not stated"
+      "crib": "Free, subject to availability (hotel FAQ)",
+      "source2": {
+        "kind": "official",
+        "label": "Kimberly hotel FAQ",
+        "url": "https://www.kimberlyhotel.com/faq",
+        "read_on": "2026-12-13"
+      }
     },
     {
       "id": "radio-city-apartments",
@@ -439,13 +477,14 @@
       "door": "Not stated (2 bedrooms)",
       "bathrooms": "1",
       "kitchen": "Kitchenette",
-      "breakfast": "Not stated",
-      "connecting": "Not stated",
+      "breakfast": "None: \"We do not serve breakfast\" (hotel FAQ)",
+      "connecting": "None: \"the hotel does not have connecting rooms\" (hotel FAQ)",
       "catch": "One bathroom for the whole apartment.",
       "source": {
         "kind": "booking",
         "label": "Travelocity listing",
-        "url": "https://www.travelocity.com/es/New-York-Hoteles-Radio-City-Apartments.h6842904.Informacion-Hotel"
+        "url": "https://www.travelocity.com/es/New-York-Hoteles-Radio-City-Apartments.h6842904.Informacion-Hotel",
+        "read_on": "2026-11-27"
       },
       "reported": {
         "text": "Parents of two teens who each needed their own bed were weighing a Radio City two-bedroom on the forum in 2026.",
@@ -455,14 +494,21 @@
       "source2": {
         "kind": "booking",
         "label": "Suiteness listing",
-        "url": "https://assets-www.suiteness.com/suites/united-states/new-york/new-york/radio-city-apartments/two-bedroom-apartment"
+        "url": "https://assets-www.suiteness.com/suites/united-states/new-york/new-york/radio-city-apartments/two-bedroom-apartment",
+        "read_on": "2026-11-27"
       },
       "notes": {
         "suite": "Two-bedroom apartment",
         "kitchen": "Kitchenette",
         "sleeps5": "Two-bedroom apartment, sleeps 5-6 (listings differ)"
       },
-      "crib": "Not stated"
+      "crib": "Not stated",
+      "source3": {
+        "kind": "official",
+        "label": "Radio City Apartments FAQ",
+        "url": "https://www.radiocityapartments.com/en/about-the-hotel/faqs/",
+        "read_on": "2026-12-13"
+      }
     },
     {
       "id": "new-yorker",
@@ -480,19 +526,26 @@
       "door": "Not stated (separate bedroom entrance)",
       "bathrooms": "Not stated",
       "kitchen": "No (fridge on request)",
-      "breakfast": "Not stated",
+      "breakfast": "Not with every rate: the City Breakfast Package covers up to 2 guests (hotel FAQ)",
       "connecting": "Not stated",
-      "catch": "The beds are doubles, not queens.",
+      "catch": "The beds are doubles, not queens, and every stay pays a $40 nightly facility fee plus tax (hotel FAQ).",
       "source": {
         "kind": "official",
         "label": "New Yorker family-suite page",
-        "url": "https://www.newyorkerhotel.com/rooms/family-suite"
+        "url": "https://www.newyorkerhotel.com/rooms/family-suite",
+        "read_on": "2026-11-27"
       },
       "notes": {
         "suite": "Family Suite with a separate bedroom",
         "sleeps5": "Family Suite, sleeps 4-6"
       },
-      "crib": "Not stated"
+      "crib": "\"Of course!\" to \"Does the hotel have cribs available?\" (hotel FAQ; no charge stated)",
+      "source2": {
+        "kind": "official",
+        "label": "New Yorker hotel FAQ",
+        "url": "https://newyorkerhotel.com/faq/",
+        "read_on": "2026-12-13"
+      }
     },
     {
       "id": "lotte-palace",
@@ -516,7 +569,8 @@
       "source": {
         "kind": "booking",
         "label": "Suiteness listing",
-        "url": "https://assets-www.suiteness.com/suites/united-states/new-york/new-york/lotte-new-york-palace/palace-family-suite-king-king"
+        "url": "https://assets-www.suiteness.com/suites/united-states/new-york/new-york/lotte-new-york-palace/palace-family-suite-king-king",
+        "read_on": "2026-11-27"
       },
       "notes": {
         "suite": "Two-bedroom Family Suite, 2 bathrooms",
@@ -545,12 +599,14 @@
       "source": {
         "kind": "official",
         "label": "Marriott premium-rooms page",
-        "url": "https://www.marriott.com/en-us/hotels/nycmq-new-york-marriott-marquis/rooms/premium-accommodations"
+        "url": "https://www.marriott.com/en-us/hotels/nycmq-new-york-marriott-marquis/rooms/premium-accommodations",
+        "read_on": "2026-11-27"
       },
       "source2": {
         "kind": "booking",
         "label": "Suiteness listing",
-        "url": "https://www.suiteness.com/suites/united-states/new-york/new-york/new-york-marriott-marquis/renovated-deluxe-guest-room-2-double/amp"
+        "url": "https://www.suiteness.com/suites/united-states/new-york/new-york/new-york-marriott-marquis/renovated-deluxe-guest-room-2-double/amp",
+        "read_on": "2026-11-27"
       },
       "notes": {
         "connecting": "Family Connector: 2 rooms, 2 bathrooms, booked as one room type"
@@ -576,12 +632,14 @@
       "source": {
         "kind": "official",
         "label": "Riu room page",
-        "url": "https://www.riu.com/en/hotel/united-states/new-york/hotel-riu-plaza-new-york-times-square/rooms"
+        "url": "https://www.riu.com/en/hotel/united-states/new-york/hotel-riu-plaza-new-york-times-square/rooms",
+        "read_on": "2026-11-27"
       },
       "source2": {
         "kind": "booking",
         "label": "Blue Bay Travel listing",
-        "url": "https://bluebaytravel.co.uk/holidays/united-states-of-america/new-york/riu-plaza-new-york-times-square"
+        "url": "https://bluebaytravel.co.uk/holidays/united-states-of-america/new-york/riu-plaza-new-york-times-square",
+        "read_on": "2026-11-27"
       },
       "crib": "Not stated"
     },
@@ -599,14 +657,21 @@
       "bathrooms": "1 described (shower and separate tub)",
       "kitchen": "No (mini fridge)",
       "breakfast": "Not stated",
-      "connecting": "Not stated",
-      "catch": "The beds are doubles, not queens.",
+      "connecting": "\"Yes, we have connecting rooms available\"; Superior and Premium Suites are connecting rooms (hotel FAQ)",
+      "catch": "The beds are doubles, not queens, and there are no rollaways; a $19.95 nightly residence fee plus tax applies (hotel FAQ).",
       "source": {
         "kind": "official",
         "label": "Empire Hotel room page",
-        "url": "https://www.empirehotelnyc.com/rooms/empire-junior-suite-two-double-beds"
+        "url": "https://www.empirehotelnyc.com/rooms/empire-junior-suite-two-double-beds",
+        "read_on": "2026-11-27"
       },
-      "crib": "Not stated"
+      "crib": "Not stated",
+      "source2": {
+        "kind": "official",
+        "label": "Empire Hotel FAQ",
+        "url": "https://www.empirehotelnyc.com/faq",
+        "read_on": "2026-12-13"
+      }
     },
     {
       "id": "seville",
@@ -637,12 +702,14 @@
       "source": {
         "kind": "official",
         "label": "Hyatt room page",
-        "url": "https://www.hyatt.com/unbound-collection/en-US/nycud-hotel-seville-nomad/rooms"
+        "url": "https://www.hyatt.com/unbound-collection/en-US/nycud-hotel-seville-nomad/rooms",
+        "read_on": "2026-11-27"
       },
       "source2": {
         "kind": "booking",
         "label": "Expedia listing",
-        "url": "https://www.expedia.co.uk/New-York-Hotels-The-James-New-York-NoMad.h17939186.Hotel-Information"
+        "url": "https://www.expedia.co.uk/New-York-Hotels-The-James-New-York-NoMad.h17939186.Hotel-Information",
+        "read_on": "2026-11-27"
       }
     },
     {
@@ -674,7 +741,8 @@
       "source": {
         "kind": "booking",
         "label": "Suiteness listing",
-        "url": "https://www.suiteness.com/suites/united-states/new-york/new-york/lyric-at-70-pine/2-bedroom-plus-2-bath/amp"
+        "url": "https://www.suiteness.com/suites/united-states/new-york/new-york/lyric-at-70-pine/2-bedroom-plus-2-bath/amp",
+        "read_on": "2026-11-27"
       }
     },
     {
@@ -708,7 +776,8 @@
       "source": {
         "kind": "booking",
         "label": "Orbitz listing",
-        "url": "https://www.orbitz.com/New-York-Hotels-The-Bayard.h888641.Hotel-Information"
+        "url": "https://www.orbitz.com/New-York-Hotels-The-Bayard.h888641.Hotel-Information",
+        "read_on": "2026-11-27"
       }
     },
     {
@@ -736,12 +805,14 @@
       "source": {
         "kind": "booking",
         "label": "Expedia listing",
-        "url": "https://www.expedia.com/New-York-Hotels-SpringHill-Suites-By-Marriott-New-York-Midtown-ManhattanPark-Avenue.h36968921.Hotel-Information"
+        "url": "https://www.expedia.com/New-York-Hotels-SpringHill-Suites-By-Marriott-New-York-Midtown-ManhattanPark-Avenue.h36968921.Hotel-Information",
+        "read_on": "2026-11-27"
       },
       "source2": {
         "kind": "booking",
         "label": "Travelocity listing",
-        "url": "https://www.travelocity.com/New-York-Hotels-SpringHill-Suites-By-Marriott-New-York-Midtown-ManhattanPark-Avenue.h36968921.Hotel-Information"
+        "url": "https://www.travelocity.com/New-York-Hotels-SpringHill-Suites-By-Marriott-New-York-Midtown-ManhattanPark-Avenue.h36968921.Hotel-Information",
+        "read_on": "2026-11-27"
       }
     },
     {
@@ -769,12 +840,14 @@
       "source": {
         "kind": "booking",
         "label": "Wotif listing",
-        "url": "https://www.wotif.com/New-York-Hotels-AC-Hotel-By-Marriott-New-York-Downtown.h22514703.Hotel-Information"
+        "url": "https://www.wotif.com/New-York-Hotels-AC-Hotel-By-Marriott-New-York-Downtown.h22514703.Hotel-Information",
+        "read_on": "2026-11-27"
       },
       "source2": {
         "kind": "booking",
         "label": "HotelPlanner listing",
-        "url": "https://hotelplanner.com/Hotels/274172/Reservations-AC-Hotel-by-Marriott-New-York-Downtown-New-York-151-Maiden-Ln-10038?gencall=1"
+        "url": "https://hotelplanner.com/Hotels/274172/Reservations-AC-Hotel-by-Marriott-New-York-Downtown-New-York-151-Maiden-Ln-10038?gencall=1",
+        "read_on": "2026-11-27"
       }
     }
   ],
