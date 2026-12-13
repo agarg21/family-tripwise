@@ -21,7 +21,7 @@ test("NYC tubing page uses tubing words, height rules and a dated family estimat
   assert.match(html, /<h1>Snow Tubing Near New York City With Kids: 5&nbsp;Parks, Height Rules and Prices<\/h1>/);
   assert.match(html, /Height rule for kids/);
   assert.doesNotMatch(visible(html), /lift ticket|Hill by hill|3rd to 5th graders|We haven't skied/i);
-  for (const x of ["$196", "4 tickets × $49", "48 inches or taller", "33 to 43 inches", "Little Tikes", "prices read Nov 24"]) assert.ok(html.includes(x), x);
+  for (const x of ["$196", "$49 each, 90-minute weekend or holiday session", "48 inches or taller", "33 to 43 inches", "Little Tikes", "Estimate, read Nov 24"]) assert.ok(html.includes(x), x);
   assert.match(html, /href="\.\/skiing-near-new-york-city-with-kids\.html"/);
 });
 

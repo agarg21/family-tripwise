@@ -39,3 +39,21 @@ test("validation rejects a price outside the fields that hide", () => {
 });
 
 test("ski path", () => assert.equal(skiPath("new-york-city"), "ski/skiing-near-new-york-city-with-kids.html"));
+
+test("G13 (12-13): the top answer figure stays at 30 words or fewer (DC 45, Chicago 50, NYC tubing 41 before)", async () => {
+  const { tubingData } = await import("./page-generation/ski-page.mjs");
+  const words = (html) => {
+    const fig = html.match(/<p class="holiday-answer-figure">[\s\S]*?<\/p>/);
+    return fig ? fig[0].replace(/<[^>]+>/g, " ").replace(/&[a-z#0-9]+;/g, "x").trim().split(/\s+/).length : 0;
+  };
+  const day = "2026-12-13";
+  // Boston (40) and Las Vegas (54) follow in the next run (at most 3 public pages per release).
+  for (const slug of ["chicago", "washington-dc"]) {
+    const n = words(skiPage(slug, skiData(), day));
+    assert.ok(n > 0 && n <= 30, `${slug}: ${n} words`);
+  }
+  const t = words(skiPage("new-york-city", tubingData(), day));
+  assert.ok(t > 0 && t <= 30, `NYC tubing: ${t} words`);
+  // Grand Geneva's $306 includes the 5.5% tax: (2 × $100 + $75 + $15) × 1.055 = $305.95.
+  assert.match(visible(skiPage("chicago", skiData(), day)), /\$306[\s\S]*with 5\.5% tax/);
+});
