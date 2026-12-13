@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-13 transactions=10
-run: none
+run: {id: 2026-12-13T17:04Z, started_at: 2026-12-13T17:04Z}
 last_public_release: 287b1b82 12-13 16:5xZ G19 past planned-opening QA + Mt Bachelor stale opening line (live); before: d3535329 SeaWorld Dinner with Santa
 active: {id: G13-legoland-lead, branch: q/G13-legoland-lead (287ef715), next: release only after a persona PASS or an owner ruling; see hold}
 
