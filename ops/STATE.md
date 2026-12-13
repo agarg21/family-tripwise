@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-13 transactions=3
-run: {id: 2026-12-13T08:04:23Z, started_at: 2026-12-13T08:04:23Z}
-last_public_release: df44ab89 12-13 06:4xZ G19 ski openings re-read Dec 13 (Windham Dec 19, Mount Snow lift hours, Grand Geneva Dec 18) (live); before: f9f283ba Boston/LV ski figures + Busch
+today: 2026-12-13 transactions=4
+run: none
+last_public_release: 43ce49d4 12-13 08:4xZ G19 Winter Park Kids Ski Free re-read (book by Feb 28, 2027) (live); before: df44ab89 ski openings
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 of 116 in 12-13 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-13 08:0xZ G19 Winter Park Kids Ski Free (Dec 13 hold): deals page now free kids lift ticket (4-14) with all kids group lessons, book by Feb 28, 2027 (was Nov 30 / multi-week only); kid tile + kids table lead "Free with a kids lesson" (new optional `short` key, Winter Park only). Live 43ce49d4. Reviews: integrity PASS_WITH_P3 (cycle 2), persona 3.75 x3 clarity 4 PASS (guide), design 4.0 PASS_WITH_P3. NEXT: G05 /this-week/ after 06:00 ET; Muse 12-13; other Dec 13 re-reads (Saks, AIC, Orlando Shakes, SD Jingle Jets, Domino).
 - 12-13 07:0xZ G16 trend flags closed (vigil: no fit; Volusia boat parade: past, outside Orlando area). No page change. NEXT: Muse 12-13 when posted; G05 /this-week/ after 06:00 ET; other Dec 13 re-reads (Saks, AIC, Orlando Shakes, SD Jingle Jets, Winter Park).
 - 12-13 06:0xZ G19 ski openings (Dec 13 holds): Windham tentative opening moved Dec 12 → Dec 19 (home page; 0/9 lifts); Mount Snow stale 'no opening date yet' line → dated Winter 2026-27 lift hours (code shows 4/18 open); Chicago page Grand Geneva opening Dec 12 → Fri Dec 18. Live df44ab89. Reviews: integrity PASS_WITH_P3, persona 4.25/3.92/4.17 (clarity ≥4) PASS, design 4.0 PASS_WITH_P3. Lightscape tickets client_error again (no retry); SeaWorld SA only a convention offer. NEXT: 2 new trend flags; Muse 12-13; other Dec 13 re-reads (Saks, AIC, Orlando Shakes, SD Jingle Jets, Winter Park).
-- 12-13 05:0xZ G13 step 2 + G16 re-read: Boston (40→27 words) and LV (54→29) ski answer figures; test now covers all 5 city ski figures. Busch Williamsburg Christmas Town re-read Dec 13 (official tickets page): $33.99 Holiday Sale, no end, feast $45/$22 unchanged → ≈ $136 for 4 shown Dec 13 only (research busch-williamsburg-christmas-town-2026-12-13.md). Live f9f283ba. Reviews: integrity PASS_WITH_P3, persona 4.17/3.83/4.17 PASS (clarity ≥4), design 4.0 PASS_WITH_P3. NEXT: other Dec 13 ET re-reads (Saks, Lightscape, AIC, Orlando Shakes, Mt Snow/Windham chips, SD Jingle Jets, SA SeaWorld price page, Winter Park deals); resort-facts Dec 12 artifact (dispatch from 17:31Z if missing); Muse 12-13.
