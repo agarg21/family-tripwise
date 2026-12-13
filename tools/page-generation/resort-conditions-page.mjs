@@ -314,7 +314,7 @@ function resortStatus(r, today) {
   return { chip, variant: n === 0 || (typeof n !== "number" && r.status_not_open) ? "skip" : "neutral", text: chip ? `${e(r.status_note)}.` : `${e(r.status_note)} (checked\u00a0${nb(read)}).` };
 }
 
-/** The resort's own posted season opening, once that date has passed (G19 row 4 P2, 12-07): a dated statement of
+/** The resort's own posted season opening, for 7 days once that date has passed (G19 row 4 P2, 12-07): a dated statement of
  * what the resort posted, never a claim that it opened or is open today. Built in resortPage as r.season_open. */
 function seasonLine(r, today, brief = false) {
   const s = r.season_open;
@@ -324,7 +324,7 @@ function seasonLine(r, today, brief = false) {
   const src = s.href ? `<a href="${e(s.href)}">${e(name)}</a>` : e(name);
   const read = `read\u00a0${short(s.read).replace(" ", "\u00a0")}`;
   return s.quote ? ` ${src} said \u201c${e(s.quote)}\u201d (${read}).`
-    : ` Posted opening: ${e(s.when.replace(" (a target date)", ""))} (${s.when.includes("(a target date)") ? "target; " : ""}${src}, ${read}).`;
+    : ` Was set to open ${e(s.when.replace(" (a target date)", ""))} (${s.when.includes("(a target date)") ? "target; " : ""}${src}, ${read}).`;
 }
 
 /** Words a reader sees in a tile line (tags and entities stripped). */
@@ -538,8 +538,12 @@ function seasonOpenFor(r, rec) {
   // opening (integrity P2 12-08, Spirit Mountain / Crystal).
   const res = o && iso(o.date) && /opening day|for the season|target|tentativ/i.test(o.quote) ? { date: o.date, when: `${openWhen(o.date)}${target(o.quote) ? " (a target date)" : ""}`, src, href: o.url, read: rec.observed_on } : null;
   // Two dated sources that disagree: the later read wins (integrity P2 12-08, Telluride Nov 26 read Nov 17 vs Dec 5 read Nov 29).
-  if (hand && res && hand.date !== res.date) return res.read > hand.read ? res : hand;
-  if (hand || res) return hand ?? res;
+  // A passed opening date shows for 7 days after it, then drops (persona P2 12-13: "Posted opening: Wed, Nov 25
+  // (target ...)" still led the tile weeks later; 7 days, like seo-qa's 7-day planned-opening look-ahead). The line
+  // runs only after the date, so it reads in the past tense: "Was set to open Sat, Dec 12" (persona P3 12-13).
+  const week = (s) => s && { ...s, until: new Date(Date.parse(`${s.date}T00:00:00Z`) + 7 * 864e5).toISOString().slice(0, 10) };
+  if (hand && res && hand.date !== res.date) return week(res.read > hand.read ? res : hand);
+  if (hand || res) return week(hand ?? res);
   // The site's own "open for the season" words, shown for 14 days after the read, never all season (integrity P3).
   if (o && /open for the season/i.test(o.quote) && o.quote.length <= 80) return { quote: o.quote, src, href: o.url, read: rec.observed_on, until: new Date(Date.parse(`${rec.observed_on}T00:00:00Z`) + 14 * 864e5).toISOString().slice(0, 10) };
   return null;
