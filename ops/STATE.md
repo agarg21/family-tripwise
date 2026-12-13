@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-12 transactions=14
-run: {id: 2026-12-13T00:04:20Z, started_at: 2026-12-13T00:04:20Z}
-last_public_release: dfa8d867 12-12 23:4xZ G13 ski "No lift count today" tile ≤30 words (46 ski pages; live); before: 42cc2fb6 G20 DC rooms
+today: 2026-12-12 transactions=15
+run: none
+last_public_release: 4e292c40 12-13 00:5xZ G13 ski forecast/kid-ticket tiles ≤30 words (86 ski pages; live); before: dfa8d867 ski lift tile
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 in 12-10 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-13 00:0xZ G13 step 2: ski no-JS forecast tile (Jay Peak/Killington 34 words) + no-price kid tile (Buck Hill/Wisp/Spirit/Boreal 32-37) now ≤30 on all conditions pages (tiered fallback; kid tile keeps the free-skiing sentence; snow line '(read <time>)'); tests pin it. Live 4e292c40 (86 pages). Reviews: integrity PASS_WITH_P3, persona 3.92 PASS (D28, clarity 4/4/4), design 4.0 PASS_WITH_P3. NEXT: 3 new trend flags (55a78280); resort-facts Dec 12 artifact (dispatch from Dec 13 17:31Z if missing); city ski pages' answer figures 40-54 words (next G13).
 - 12-12 23:0xZ G13 step 2 live audit: ski "No lift count today" tile was 31-37 words on top ski pages (Stratton 244 impr.); now "Open lifts: see … No count we could read (time). Posted opening: <date> (target; <source>, read <date>)." with a linked "its site" fallback keeping it ≤30 (test). 46 pages live dfa8d867. Reviews: integrity PASS_WITH_P3; persona c1 3.92 (P2 "None" read as 0 lifts) -> c2 4.08 PASS; design 4.0 PASS_WITH_P3. NEXT: resort-facts Dec 12 artifact (dispatch from Dec 13 17:31Z if missing); Muse 12-11 when posted; G13 next: ski forecast/kid-ticket tiles >30 words, or G20 next city.
 - 12-12 22:0xZ G16 trend flag t-5a88890b5f closed (no page change): Universal Horror Make-Up Show, official page has no reopening date or holiday tie-in and a mature-themes advisory; flags.json empty. NEXT: resort-facts Dec 12 artifact (cron not yet run at 22:05Z; dispatch from Dec 13 17:31Z if missing); Muse 12-11 when posted; G20 next city or G13 step 2.
-- 12-12 21:0xZ G16 trend flag t-66868b3a87 closed (no page change): Field of Dreamz is a Petco Park concert festival (2026 edition June 13), no holiday/family fit; flags.json now empty. NEXT: resort-facts Dec 12 artifact (~22:30Z); Muse 12-11 when posted; G20 next city or G13 step 2.
