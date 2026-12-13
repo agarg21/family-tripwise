@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { mkdtempSync, writeFileSync, readdirSync, statSync, readFileSync as rf } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { parseHolds, due, easternDate } from "./holds-due.mjs";
+import { parseHolds, due, easternDate, headroom } from "./holds-due.mjs";
 import { rollover, nextPart, ROLL_AT } from "./runs-rollover.mjs";
 
 test("due() returns lines on or before the date and owner lines only on request", () => {
@@ -24,4 +24,10 @@ test("runs rollover moves a large live file to the next part and leaves small on
   assert.match(rf(join(dir, "2026-12-part2.md"), "utf8"), /^# Run notes 2026-12, part 2 \(moved from 2026-12.md on 2026-12-20 ET\)\n\n## big/);
   assert.ok(statSync(join(dir, "2026-12.md")).size < 200);
   assert.equal(nextPart(readdirSync(dir), "2026-12"), 3);
+});
+
+test("headroom() flags a lean ops file with under 10% of its limit left", () => {
+  const rows = headroom({ "ops/STATE.md": 7500, "ops/QUEUE.md": 11000, "ops/OWNER.md": 6134, "ops/HOLDS.md": 11000 });
+  assert.deepEqual(rows.filter((r) => r.low).map((r) => r.file), ["ops/STATE.md", "ops/OWNER.md"]);
+  assert.equal(rows.find((r) => r.file === "ops/OWNER.md").left, 10);
 });

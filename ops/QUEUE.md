@@ -14,19 +14,19 @@ Plan docs/plan/authority-2026-12.md; 30-day: docs/plan/link-building-30-day-2026
 
 ## R1 Review backlog (D44, docs/plan/review-backlog-2026-11.md)
 open · M/step · owner: D44/D46 · gate: none
-Steps 1-6, 8, #12 done (ops/runs) · 7 venue family-of-4 costs: most JS-only/blocked (docs/research/holiday-venue-costs-2026-11-13.md); Stone Zoo, Jingle Jets, Boston Pops still unpriced (Pops 11-25; Dec 2) · #11 brand pages: 5 done; Great Wolf gated (no observed family-of-4 price); deck: 5 cards/weekday. D53 (after G16): A) one 'what's on now' line on each ended deal page (brand page, else /deals/); B) recurring-deal pages Royal Caribbean, Norwegian, MSC, Great Wolf, ended one-offs fold in (canonical, sitemap); C) re-read July dates on the 8 #12 pages, LV first.
+Steps 1-6, 8, #12 done (ops/runs) · 7 venue costs: most JS-only (docs/research/holiday-venue-costs-2026-11-13.md) · #11 brand pages: 5 done; Great Wolf gated (no family-of-4 price). D53 (after G16): A) one 'what's on now' line on each ended deal page (brand page, else /deals/); B) recurring-deal pages Royal Caribbean, Norwegian, MSC, Great Wolf, ended one-offs fold in (canonical, sitemap); C) re-read July dates on the 8 #12 pages, LV first.
 
 ## G19 Resort conditions pages (D47/D48; D64 sprint 11-29: 99 pages + /ski/ hub)
 open · M · owner: D47/D48/D64 · gate: none
-Status: code reads each status_page daily (resort-status.json; never by hand); first run each ET day updates status_* for not-yet-open resorts. D64: facts live in tools/page-generation/resort-research/<slug>.json (quote+url+date; spec docs/plan/ski-sprint-2026-11-29.md). Weekly (Sat) resort-facts.yml reads each resort's pages to an artifact; the next run downloads it (`gh run download -n resort-fact-pages`), re-quotes changed or new facts (ticket 'label | $' pairs first: family-of-4 totals), drops expired deals, runs tools/resort-research-check.mjs, then the normal QA/review/release. Facts hide 30 days after read for prices. New feed resorts get a research file, then a page. Open: P3 free-week tile: client-side expiry (until), Stratton 'Lift ticket prices' card silent on the free week; Jackson Hole family cost (needs youth $); Vail 'Can't tell' is DR1. Row 4 P2 done 56827781 (one 'No lift count today' label, action first, dated season-opening line; P3s ops/runs 12-08). Dec 5 read processed 12-06 (7abd1e4c); next Sat Dec 12. P3s 12-06: ops/runs/2026-12.md (G19 weekly).
+Status: code reads status pages daily (resort-status.json; never by hand); first run each ET day updates status_* for not-yet-open resorts (e.g. Timberline, read Nov 25). D64: facts live in tools/page-generation/resort-research/<slug>.json (quote+url+date; spec docs/plan/ski-sprint-2026-11-29.md). Weekly (Sat) resort-facts.yml reads each resort's pages to an artifact; the next run downloads it (`gh run download -n resort-fact-pages`), re-quotes changed or new facts (ticket 'label | $' pairs first: family-of-4 totals), drops expired deals, runs tools/resort-research-check.mjs, then the normal QA/review/release. Facts hide 30 days after read for prices. New feed resorts get a research file, then a page. Open: Jackson Hole family cost (needs youth $); P3s in ops/runs. Dec 5 read processed 12-06; next Sat Dec 12 artifact.
 
 ## G20 Room-setup pages by city (owner D60, 11-28)
 open · L (M per city) · owner: D60 Approved · gate: D8 budget
-Model: tools/page-generation/room-setups-page.mjs (generic since 11-29: a city = a new <city>-room-setups.json with a `page` block, added to ROOM_SETUP_FILES; party fixed at 2 adults + 2 kids) + <city>-room-setups.json. Live (SHAs, P3s, unread lists: ops/runs): NYC, Chicago (Suiteness fills Hilton/Marriott bed gaps), Orlando (Staybridge = mcoub Universal Blvd: re-search price by that name; Art of Animation unread), LV, SD, Boston (2e699fbe, 14 hotels; next price pull: fix `match` for "Element by Marriott"/"Residence Inn by Marriott" titles; re-read Tudor Wharf rooms from Dec 19). DC live 42cc2fb6 (P3s, price gaps: ops/runs 12-12). Next city: from room-setups-cities-demand-2026-11-28.md. Lead with suites, kitchens, 2-bedroom units. Store the source's exact words per room fact (NYC lesson). Build a city only with 10+ hotels with sourced facts. NYC follow-ups: add AC Downtown, Seville NoMad, Mint House 70 Pine, SpringHill Park Ave, Bayard (+ Broadway Plaza, Kixby); move NYC hotels page room facts (July) onto these records. Template P3s: ops/runs/2026-12.md.
+Model: tools/page-generation/room-setups-page.mjs (generic since 11-29: a city = a new <city>-room-setups.json with a `page` block, added to ROOM_SETUP_FILES; party fixed at 2 adults + 2 kids) + <city>-room-setups.json. Live (SHAs, P3s, unread lists: ops/runs): NYC, Chicago, Orlando (Staybridge = mcoub Universal Blvd), LV, SD, Boston (next price pull: fix `match` for "... by Marriott" titles; Tudor Wharf rooms from Dec 19), DC 42cc2fb6. Next city: from room-setups-cities-demand-2026-11-28.md. Lead with suites, kitchens, 2-bedroom units. Store the source's exact words per room fact (NYC lesson). Build a city only with 10+ hotels with sourced facts. NYC follow-ups: add AC Downtown, Seville NoMad, Mint House 70 Pine, SpringHill Park Ave, Bayard (+ Broadway Plaza, Kixby); move NYC hotels page room facts (July) onto these records.
 
 ## G18 Hotel prices: weekend + holiday samples (owner D39, 11-05)
 open · M · owner: D39 Approved (all hotel pages) · gate: D8 budget
-Protocol docs/plan/hotel-price-samples.md; sweep docs/plan/retros/2026-11-05-hotel-price-scenario.md. Weekly refresh (SHAs: ops/runs): NYC, Chicago, SD, SA Nov 21; DC, Boston, Orlando, Cancun (re-check hand-typed study skips), PV Nov 22; NYC + LV Dec 2 (owner session, R3); next NYC/Chicago/SD/SA from Nov 28; next SA re-price: re-read July 26 review themes/linked pages; LV MGM (4) + Hilton rooms facts still July 22 (labelled older, O50): re-read when reachable.
+Protocol docs/plan/hotel-price-samples.md; sweep docs/plan/retros/2026-11-05-hotel-price-scenario.md. Weekly refresh (SHAs and dates: ops/runs; regen deadlines: HOLDS G18 line). Next SA re-price: re-read July 26 review themes; LV MGM + Hilton room facts July 22 (labelled older, O50).
 
 ## G17 Reach: internal links + social formats (owner D37, 11-04)
 open · M · owner: D37 Approved · gate: none; after G16 Black Friday follow-ups
@@ -34,7 +34,7 @@ open · M · owner: D37 Approved · gate: none; after G16 Black Friday follow-up
 
 ## Q21 Review system v2: fix repeat design issues once (owner 11-04)
 open · M · owner: D23/D35 · gate: none; after Black Friday, before more G16 pages
-Steps 1, 2, 4 live. Persona P2s: NYC/LV glance boxes, itinerary plan box at 1280. Step 3 left: per-city photo sets (D17) so heroes are relevant, never repeated; recheck LV stay file page; done pages in ops/runs. Left: home/SD kids (this-week c54b2093); hubs show top deal photo by design. All 3 reviews.
+Steps 1, 2, 4 live. Step 3 left: per-city photo sets (D17) so heroes are relevant, never repeated (home/SD kids left). Disputed persona P2s: ops/runs 2026-11-part5. All 3 reviews.
 
 ## D23 Design system restyle (owner 2026-10-30, D23 Approved)
 open · L · owner: D23 Approved (batches, all pages) · gate: all 3 reviews per batch (docs/plan/design-review.md)
@@ -42,7 +42,7 @@ Released batches: ops/runs. PV table withheld until a suite has an observed fami
 
 ## G13 Quality program (owner D62, 11-29; docs/plan/quality-program-2026-12.md)
 open · L · owner: D62 Approved · gate: none
-1) Done 11-30 (0b10e37b): `node tools/page-audit.mjs --write` Mondays → ops/page-quality/<date>-audit.md. Unscored: price samples, 60-day merge flag, phone height; P3s: links_in counts nav, short price notes count as long paras. 2) Upgrade top-down (NYC hotels, Chicago hotels, SD stay, LV teens, NYC teens, rest of hotels/things-to-do, itineraries) to the London layout and current reviews; source words per fact; one record per hotel. NYC July facts: research 12-08 (next NYC release). 3) Experiments in ops/experiments.md (titles only at 100+ impressions/28d). See plan.
+1) Mondays `node tools/page-audit.mjs --write` → ops/page-quality/<date>-audit.md. 2) Upgrade top-down (NYC hotels, Chicago hotels, SD stay, LV teens, NYC teens, rest of hotels/things-to-do, itineraries) to the London layout and current reviews; source words per fact; one record per hotel. NYC July facts: research 12-08 (next NYC release). 3) Experiments in ops/experiments.md (titles only at 100+ impressions/28d). See plan.
 
 ## G09w Deal-watch flags (recurring; keep this item open)
 open · S · owner: D15 Approved · gate: ops/deal-watch/flags.json has a pending flag (none → skip this item)
@@ -63,7 +63,7 @@ Left: drop Meta/Pinterest paths.
 
 ## G09 Deal fast lane: first, verified, worth sharing
 open · S · owner: D15/D16 Approved · gate: use only when a deal is verified on its official page today
-Fast lane: `node tools/social-queue.mjs <today> --fast <check-id>` puts a deal observed today into today's queue at the next slot (≥20 min out). Run on a fresh main just before release. Caps hold, one deal a day (a pending deal gives way only to an equal or better one), and posted entries are locked. In the same commit, regenerate every later queue it reports and render the cards (`node tools/social-cards.mjs <date>`). Left: a real same-day use. Late fast deals: Threads/Pinterest only (O20).
+`node tools/social-queue.mjs <today> --fast <check-id>` on a fresh main before release (caps hold, one deal a day, posted entries locked); same commit regenerates later queues + cards (`node tools/social-cards.mjs <date>`). Left: a real same-day use.
 
 ## G05 Daily fresh sweep (recurring; keep this item open)
 open · S per day · owner: D10/D11/D12 Approved · gate: none (G01 done)
