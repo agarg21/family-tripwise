@@ -35,6 +35,7 @@ export function validateHolidayCity(city) {
     if (priced(ev) && !(ev.cost_high >= ev.cost_low)) errors.push(`${ev.id}: cost range`);
     if (!ev.sources?.length) errors.push(`${ev.id}: sources`);
     for (const src of ev.sources ?? []) if (!/^https:\/\//.test(src.url ?? "") || !src.label) errors.push(`${ev.id}: source`);
+    for (const src of ev.sources ?? []) if ((src.from && !ISO.test(src.from)) || (src.until && !ISO.test(src.until)) || (src.from && src.until && src.from > src.until)) errors.push(`${ev.id}: source from/until must be ISO dates in order`);
     // Dollar text must be able to hide when the read goes stale.
     for (const key of ["cost_note", "watch", "dates", "figure_note_priced", "place", "table_when", "answer_when"]) if (/\$\d/.test(Array.isArray(ev[key]) ? ev[key].map((x) => (typeof x === "string" ? x : x.text)).join(" ") : ev[key] ?? "")) errors.push(`${ev.id}: ${key} holds a price`);
     for (const key of ["watch", "extra", "cost_note", "cost_priced", "dates", "table_when", "answer_when"]) for (const x of Array.isArray(ev[key]) ? ev[key] : []) if (typeof x !== "string" && (!x.text || !ISO.test(x.until ?? "") || (x.from && !(ISO.test(x.from) && x.from <= x.until)))) errors.push(`${ev.id}: ${key} part needs text and an ISO until`);
@@ -326,7 +327,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
 ${events.length ? `      <section id="holiday-answer" class="container answer-box" aria-label="The short answer">
         ${paidMode ? `<p class="holiday-answer-figure"><span>Paid outings: tickets for 4, per outing</span><strong>≈ $${low}${high > low ? ` to $${high}` : ""}</strong><small>${e(answerNote(dated(city.answer_note, today), paid.length))}</small></p>` : city.answer_free_figure && free.length ? `<p class="holiday-answer-figure"><span>${e(city.answer_free_figure.label)}</span><strong>${free.length} of ${events.length} free</strong><small>${e(city.answer_free_figure.note)}</small></p>` : ""}
         <ul>
-          ${(city.highlights ?? []).filter((h) => byId(h.id) && today <= h.until).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${h.note ? `, ${e(h.note)}` : ""}</li>`).join("")}
+          ${(city.highlights ?? []).filter((h) => byId(h.id) && today <= h.until).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${dated(h.note, today) ? `, ${e(dated(h.note, today))}` : ""}</li>`).join("")}
           ${freeParts.length ? `<li><strong>Free:</strong> ${freeSummary}</li>` : ""}
           ${freeWith.map((ev) => `<li><strong>${e(ev.free_with)}:</strong> ${link(ev)}</li>`).join("")}
           ${!paidMode && paid.length === 1 ? `<li><strong>Priced:</strong> ${link(paid[0])}${dated(paid[0].answer_when ?? paid[0].table_when, today) ? `, ${e(dated(paid[0].answer_when ?? paid[0].table_when, today))}` : ""}: ${range(paid[0]).replace("≈ ", "≈&nbsp;")} for 4 (estimate)</li>` : ""}${!paidMode && unpriced.length ? `<li><strong>Check live for prices:</strong> ${unpriced.map(link).join(", ")}</li>` : ""}

@@ -1099,7 +1099,22 @@
         {
           "id": "lake-eola",
           "label": "Our pick for under 6",
-          "note": "from published details: free train, snow and Santa at Lake Eola",
+          "note": [
+            {
+              "text": "from published details: free train, snow and Santa at Lake Eola",
+              "until": "2026-12-12"
+            },
+            {
+              "text": "canceled Sun Dec 13 for weather risk (city notice); otherwise free train, snow and Santa",
+              "from": "2026-12-13",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "from published details: free train, snow and Santa at Lake Eola",
+              "from": "2026-12-14",
+              "until": "2026-12-20"
+            }
+          ],
           "until": "2026-12-20"
         }
       ],
@@ -1145,7 +1160,22 @@
           "ids": [
             "lake-eola"
           ],
-          "why": "Free train, snow every half hour and Santa at Lake Eola, starting at 5:30 p.m."
+          "why": [
+            {
+              "text": "Free train, snow every half hour and Santa at Lake Eola, starting at 5:30 p.m.",
+              "until": "2026-12-12"
+            },
+            {
+              "text": "Canceled Sun Dec 13 for weather risk (city notice). Other nights: free train, snow every half hour and Santa, starting at 5:30 p.m.",
+              "from": "2026-12-13",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Free train, snow every half hour and Santa at Lake Eola, starting at 5:30 p.m.",
+              "from": "2026-12-14",
+              "until": "2026-12-20"
+            }
+          ]
         },
         {
           "label": "Ages 4 and 8 together",
@@ -1272,7 +1302,7 @@
           "place": "Lake Eola Park, downtown Orlando",
           "dates": [
             {
-              "text": "Canceled Sun Dec 13 for storm risk (city notice).",
+              "text": "Canceled Sun Dec 13 for weather risk (city notice).",
               "from": "2026-12-13",
               "until": "2026-12-13"
             },
@@ -1286,7 +1316,7 @@
               "until": "2026-12-12"
             },
             {
-              "text": "Fri to Sun, Dec 4 to 20; canceled Sun Dec 13 (storm risk)",
+              "text": "Fri to Sun, Dec 4 to 20; canceled Sun Dec 13 (weather risk)",
               "from": "2026-12-13",
               "until": "2026-12-13"
             },
@@ -1376,7 +1406,7 @@
               "until": "2026-12-12"
             },
             {
-              "text": "Dec 4 to 20 (canceled Sun Dec 13 for storm risk)",
+              "text": "Dec 4 to 20 (canceled Sun Dec 13 for weather risk)",
               "from": "2026-12-13",
               "until": "2026-12-13"
             },
@@ -2881,8 +2911,8 @@
         {
           "from": "2026-12-13",
           "until": "2026-12-13",
-          "name": "Lake Eola canceled today",
-          "text": "the city canceled all Lake Eola holiday events on Sun Dec 13 for storm risk: no train, snow or Santa tonight (city notice, Dec 12). Only Sunday was canceled.",
+          "name": "Lake Eola canceled Sun Dec 13",
+          "text": "the city canceled all holiday events at Lake Eola Park that day for weather risk (city notice, Dec 12).",
           "href": "#lake-eola"
         },
         {

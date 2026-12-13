@@ -1038,10 +1038,14 @@ test("G13 (12-13): the answer figure stays at 30 words or fewer on every city pa
 test("Orlando Lake Eola Sun Dec 13 weather cancellation (city notice) shows only on Dec 13", () => {
   const page = (d) => holidayCityPage("orlando", undefined, d);
   const card = (d) => page(d).match(/id="lake-eola"[\s\S]*?<\/article>/)[0];
-  assert.match(card("2026-12-13"), /<strong>When:<\/strong> Canceled Sun Dec 13 for storm risk \(city notice\)\. Fri to Sun/);
+  assert.match(card("2026-12-13"), /<strong>When:<\/strong> Canceled Sun Dec 13 for weather risk \(city notice\)\. Fri to Sun/);
   assert.match(card("2026-12-13"), /City: Dec 13 cancellation notice \(read Dec 13\)/);
-  assert.match(page("2026-12-13"), /Lake Eola canceled today<\/a>: the city canceled all Lake Eola holiday events on Sun Dec 13/);
+  assert.match(page("2026-12-13"), /Lake Eola canceled Sun Dec 13<\/a>: the city canceled all holiday events at Lake Eola Park that day for weather risk/);
+  assert.match(page("2026-12-13"), /Our pick for under 6:<\/strong> <a href="#lake-eola">Lake Eola holiday nights<\/a>, canceled Sun Dec 13 for weather risk/);
+  assert.match(page("2026-12-13"), /Kids under 6:<\/strong> <a href="#lake-eola">Lake Eola holiday nights<\/a>\. Canceled Sun Dec 13/);
+  assert.doesNotMatch(page("2026-12-13"), /storm|Only Sunday/);
   for (const d of ["2026-12-12", "2026-12-14"]) {
-    assert.doesNotMatch(page(d), /Canceled Sun Dec 13|Lake Eola canceled today|Dec 13 cancellation notice/);
+    assert.doesNotMatch(page(d), /Canceled Sun Dec 13|canceled Sun Dec 13|Dec 13 cancellation notice/);
+    assert.match(page(d), /Our pick for under 6:<\/strong> <a href="#lake-eola">Lake Eola holiday nights<\/a>, from published details: free train/);
   }
 });
