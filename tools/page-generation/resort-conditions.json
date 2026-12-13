@@ -1258,7 +1258,8 @@
         {
           "label": "Kids Ski Free Week",
           "text": "Dec 5 to 11: lift tickets are free for skiers and riders 17 and under (reserve a date online); kids' lessons are 60% off and rental packages 30% off that week.",
-          "source": "ksf"
+          "source": "ksf",
+          "until": "2026-12-11"
         },
         {
           "label": "Lift hours",

@@ -78,6 +78,9 @@ test("persona P2 12-03 (Stratton): a kids-ski-free week on now or within 14 days
   assert.match(tile("2027-03-20"), /^Free Mar 22–28\s+Kids 17 and under ski free Mar 22–28, per Stratton&#39;s own page\. Other days: price not listed\. Read Dec 13\.\s+Offer\u00a0page/);
   assert.match(tile("2027-03-22"), /\(on now\)/);
   assert.match(tile("2027-03-29"), /^Price not listed/);
+  // Integrity P1 12-13: the hand plan line for the passed Dec 5-11 week leaves the page after Dec 11.
+  assert.doesNotMatch(visible(resortPage("stratton", undefined, "2026-12-13")), /Dec 5 to 11/);
+  assert.match(visible(resortPage("stratton", undefined, "2026-12-11")), /Dec 5 to 11/);
 });
 
 // G19 P2: consecutive facts from the same page and read date carry one source link, after the last of them.
