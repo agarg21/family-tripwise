@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-12 transactions=19
-run: none
+today: 2026-12-13 transactions=0
+run: {id: 2026-12-13T05:04Z, started_at: 2026-12-13T05:04Z}
 last_public_release: 81496476 12-13 04:3xZ G13 ski/tubing answer figures ≤30 words (Chicago, DC, NYC tubing; live); before: acb5e953 G13 holiday answer figure
 active: none
 
