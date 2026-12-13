@@ -41,16 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l25039a014989": "2026-12-13T03:00Z",
-    "t1944738a7fc4": "2026-12-13T03:00Z",
-    "l1484e79be565": "2026-12-13T03:00Z",
-    "tcade054bfe23": "2026-12-13T03:00Z",
-    "lc87ccca074bc": "2026-12-13T03:00Z",
-    "ta12029a57626": "2026-12-13T03:00Z",
-    "l705c9c26bf6b": "2026-12-13T03:00Z",
-    "t2946bdd30f50": "2026-12-13T03:00Z",
-    "ldcf313532667": "2026-12-13T03:00Z",
-    "tcd9b5bb1f67a": "2026-12-13T03:00Z",
     "lde7d71dee093": "2026-12-13T10:00Z",
     "te614675d3b35": "2026-12-13T10:00Z",
     "l3c4f49e23570": "2026-12-13T10:00Z",
@@ -510,9 +500,24 @@
     "lfa840f0cb8e0": "2026-12-18T00:00Z",
     "tb2ad19088b7e": "2026-12-18T00:00Z",
     "l022c88dbf070": "2026-12-18T01:00Z",
-    "t04e509aca682": "2026-12-18T01:00Z"
+    "t04e509aca682": "2026-12-18T01:00Z",
+    "l7bab20993c3b": "2026-12-18T06:00Z",
+    "t025c563eca57": "2026-12-18T06:00Z",
+    "l048f92b6c759": "2026-12-18T06:00Z",
+    "t8bf21e693cac": "2026-12-18T06:00Z",
+    "le4c1c4917bdf": "2026-12-18T06:00Z",
+    "t2a882ed1b3b9": "2026-12-18T06:00Z",
+    "l951e3f49371a": "2026-12-18T06:00Z",
+    "ta6a366be615b": "2026-12-18T06:00Z",
+    "l376800331afc": "2026-12-18T06:00Z",
+    "t0b63d6d4f35f": "2026-12-18T06:00Z"
   },
   "recent": [
+    {"k":"e4c1c4917bdf","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/13/southeast-volusia-holiday-boat-parade/","h":"Southeast Volusia Holiday Boat Parade","p":"2026-12-13T05:40Z","fs":"2026-12-13T06:04Z","t":"2026-12-13T05:40Z","s":7,"g":{"fit":["city:Orlando (local outlet)","topic:holiday,parade,holidays"],"novelty":["new","published<24h"],"actionable":["date:saturday","place:southeast volusia holiday boat parade"]},"e":["southeast volusia holiday boat parade","menard may park"],"f":"t-a0a652ea71","pr":"normal"},
+    {"k":"7bab20993c3b","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/candlelight-vigil-held-in-brooklyn-for-jacky-liang/","h":"Candlelight vigil held in Brooklyn for Jacky Liang","p":"2026-12-13T05:36Z","fs":"2026-12-13T06:04Z","t":"2026-12-13T05:36Z","s":7,"g":{"fit":["city:New York City","family:family","topic:thanksgiving"],"novelty":["published<24h"],"actionable":["date:friday"]},"f":"t-1a82cc1930","pr":"normal"},
+    {"k":"951e3f49371a","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/13/second-harvest-food-bank-ocps-distribute-meals-to-over-3k-families/","h":"Second Harvest Food Bank & OCPS Distribute meals to over 3k families","p":"2026-12-13T02:40Z","fs":"2026-12-13T06:04Z","t":"2026-12-13T02:40Z","s":4,"g":{"fit":["city:Orlando","family:families"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"376800331afc","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/13/san-antonio-spurs-players-swap-jerseys-for-santa-suit-elf-costume-to-deliver-holiday-cheer/","h":"San Antonio Spurs players swap jerseys for Santa suit, elf costume to deliver holiday cheer","p":"2026-12-13T02:27Z","fs":"2026-12-13T06:04Z","t":"2026-12-13T02:27Z","s":6,"g":{"fit":["city:San Antonio","family:families","topic:santa,holiday"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"048f92b6c759","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/weather/chicago-weather-sunday-12132026/","h":"Sunday forecast: Cooler and breezy with light rain, snow showers possible","p":"2026-12-13T01:40Z","fs":"2026-12-13T06:04Z","t":"2026-12-13T01:40Z","s":5,"g":{"fit":["city:Chicago","topic:snow"],"novelty":["published<24h"],"actionable":["date:sunday"]}},
     {"k":"022c88dbf070","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/thousands-of-asian-new-yorkers-attend-rallies-and-vigils-for-slain-chef-jie-cai-liang","h":"Thousands of Asian New Yorkers attend rallies and vigils for slain chef Jie Cai Liang","p":"2026-12-13T01:15Z","fs":"2026-12-13T01:33Z","t":"2026-12-13T01:15Z","s":7,"g":{"fit":["city:New York City","family:family"],"novelty":["new","2026","published<24h"],"actionable":["date:dec. 12"]},"f":"t-24e1f25dab","pr":"normal"},
     {"k":"a22a9dd2c9bb","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/12/orlando-holiday-events-canceled-sunday-due-to-weather-concerns/","h":"Orlando holiday events canceled Sunday due to weather concerns","p":"2026-12-12T23:59Z","fs":"2026-12-13T00:04Z","t":"2026-12-12T23:59Z","s":5,"g":{"fit":["city:Orlando","topic:holiday"],"novelty":["published<24h"],"actionable":["date:sunday"]}},
     {"k":"c384ed9e9ff0","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/christmas-wards-toy-drive/","h":"Chicago families receive gifts through Christmas in the Wards event","p":"2026-12-12T23:39Z","fs":"2026-12-13T00:04Z","t":"2026-12-12T23:39Z","s":7,"g":{"fit":["city:Chicago","family:families","topic:christmas"],"novelty":["published<24h"],"actionable":["date:friday"]},"f":"t-949dc0e3fb","pr":"normal"},
@@ -532,11 +537,6 @@
     {"k":"d3a7c052f552","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/lotte-new-york-palace-christmas/","h":"Steps from Rockefeller Center, Lotte New York Palace has over 30,000 lights, a 1,000-macaron gingerbread mansion, and f…","p":"2026-12-12T14:40Z","fs":"2026-12-12T17:04Z","t":"2026-12-12T14:40Z","s":8,"g":{"fit":["city:New York City","topic:lights,gingerbread,holiday"],"novelty":["new","published<24h"],"actionable":["date:january 10","place:rockefeller center"]},"e":["rockefeller center"]},
     {"k":"4e13fbec767d","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/galena-illinois-ranked-9th-christmas-town-2026/","h":"Ranked America's 9th coziest Christmas town, this Illinois getaway has $157 December hotel nights","p":"2026-12-12T14:00Z","fs":"2026-12-12T14:04Z","t":"2026-12-12T14:00Z","s":7,"g":{"fit":["city:Chicago","topic:christmas"],"novelty":["first","published<24h"],"actionable":["price:$1"]},"f":"t-58cdecf77e","pr":"normal"},
     {"k":"668f721e5c65","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/nightly-i-4-ramp-closures-scheduled-near-disney-world-championsgate/B4NEMXPNS5AQJJMDFJ4DMQTFS4/","h":"Nightly I-4 ramp closures scheduled near Disney World and ChampionsGate","p":"2026-12-12T13:46Z","fs":"2026-12-12T14:04Z","t":"2026-12-12T13:46Z","s":6,"g":{"fit":["city:Orlando","topic:disney"],"novelty":["published<24h"],"actionable":["date:sunday","place:disney world"]},"d":1,"e":["disney world"],"f":"t-02dff5c66b","pr":"normal"},
-    {"k":"3e863c95f3af","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/mountain-creek-nj-ski-resort-night-skiing-bus-from-nyc/","h":"America's 'most underrated' big-city ski resort opens its winter season on Christmas Eve just an hour from NYC, with ni…","p":"2026-12-12T13:00Z","fs":"2026-12-12T13:04Z","t":"2026-12-12T13:00Z","s":7,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["opens","new","first","published<24h"],"actionable":["date:christmas eve"]},"f":"t-1e4596efd9","pr":"normal"},
-    {"k":"690d35660322","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/scenic-winter-train-nyc-to-pittsburgh-amtrak-pennsylvanian/","h":"For just $78, this newly doubled 444-mile winter train from NYC winds past snowy Amish country, the Allegheny Mountains…","p":"2026-12-12T12:03Z","fs":"2026-12-12T13:04Z","t":"2026-12-12T12:03Z","s":6,"g":{"fit":["city:New York City","topic:snow"],"novelty":["published<24h"],"actionable":["place:moynihan train hall","price:$7"]},"e":["moynihan train hall"]},
-    {"k":"f885b4a3371b","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/weather/2026/12/12/cold-front-to-bring-gusty-winds-and-sharp-temperature-drop/","h":"Cold Front to Bring Gusty Winds and Sharp Temperature Drop","p":"2026-12-12T12:03Z","fs":"2026-12-12T13:04Z","t":"2026-12-12T12:03Z","s":7,"g":{"fit":["city:San Antonio","topic:holiday"],"novelty":["first","published<24h"],"actionable":["date:saturday"]},"f":"t-d87931d40d","pr":"normal"},
-    {"k":"4a4437f972ce","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/scandinave-spa-mont-tremblant-nordic-spa-nyc/","h":"North America's very first Nordic spa sits beside a frozen Laurentian river just 3 hours from NYC— with silent pine-for…","p":"2026-12-12T10:00Z","fs":"2026-12-12T13:04Z","t":"2026-12-12T10:00Z","s":6,"g":{"fit":["city:New York City","topic:snow"],"novelty":["first","published<24h"],"actionable":[]}},
-    {"k":"db486426b25e","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/conway-scenic-railroad-winter-mountaineer-dome-train/","h":"This vintage 1950s glass dome train winds through a frozen New England mountain notch near NYC — with panoramic glass-r…","p":"2026-12-12T10:00Z","fs":"2026-12-12T13:04Z","t":"2026-12-12T10:00Z","s":6,"g":{"fit":["city:New York City","topic:snow"],"novelty":["new","published<24h"],"actionable":[]}},
-    {"k":"c1cf94782275","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/12/cibolo-church-hosts-annual-bethlehem-village/","h":"Cibolo church hosts annual Bethlehem Village","p":"2026-12-12T02:12Z","fs":"2026-12-12T07:04Z","t":"2026-12-12T02:12Z","s":5,"g":{"fit":["city:San Antonio (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:this weekend","place:bethlehem village"]},"e":["bethlehem village"]}
+    {"k":"3e863c95f3af","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/mountain-creek-nj-ski-resort-night-skiing-bus-from-nyc/","h":"America's 'most underrated' big-city ski resort opens its winter season on Christmas Eve just an hour from NYC, with ni…","p":"2026-12-12T13:00Z","fs":"2026-12-12T13:04Z","t":"2026-12-12T13:00Z","s":7,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["opens","new","first","published<24h"],"actionable":["date:christmas eve"]},"f":"t-1e4596efd9","pr":"normal"}
   ]
 }
