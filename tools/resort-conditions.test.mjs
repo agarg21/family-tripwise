@@ -972,3 +972,29 @@ test("no lift count today: one label, honest reader line, dated season-opening l
   const before = card(resortPage("okemo", data, "2026-11-20", null, new Date("2026-11-20T19:00:00Z"), { resorts: {} }));
   assert.doesNotMatch(before, /Posted opening/);
 });
+
+test("no-JS forecast tile stays ≤30 words on every built conditions page (G13 audit 12-13)", () => {
+  const dir = new URL("../site/ski/", import.meta.url);
+  let seen = 0;
+  for (const f of readdirSync(dir).filter((n) => n.endsWith("-conditions.html"))) {
+    const html = readFileSync(new URL(f, dir), "utf8");
+    const m = html.match(/Forecast not loaded[\s\S]*?<p class="ski-tile-meta">([\s\S]*?)<\/p>/);
+    if (!m) continue;
+    seen++;
+    const words = m[1].replace(/<[^>]+>/g, " ").replace(/&[#\w]+;/g, "x").split(/\s+/).filter(Boolean).length;
+    assert.ok(words <= 30, `${f}: forecast tile ${words} words`);
+    assert.match(m[1], /JavaScript; see |See its /, f);
+  }
+  assert.ok(seen > 0);
+});
+
+test("kid ticket tile stays ≤30 words on every built conditions page (G13 audit 12-13)", () => {
+  const dir = new URL("../site/ski/", import.meta.url);
+  for (const f of readdirSync(dir).filter((n) => n.endsWith("-conditions.html"))) {
+    const html = readFileSync(new URL(f, dir), "utf8");
+    const m = html.match(/<p class="cam-read-label">Kid ticket<\/p>[\s\S]*?<p class="ski-tile-meta">([\s\S]*?)<\/p>/);
+    if (!m) continue;
+    const words = m[1].replace(/<[^>]+>/g, " ").replace(/&[#\w]+;/g, "x").split(/\s+/).filter(Boolean).length;
+    assert.ok(words <= 30, `${f}: kid tile ${words} words`);
+  }
+});

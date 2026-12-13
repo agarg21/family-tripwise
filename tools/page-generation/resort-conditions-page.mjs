@@ -278,10 +278,10 @@ function siteSnow(r, today) {
   if (!live?.read_et || ageDays(live.read_et.date, today) > 1 || ageDays(live.read_et.date, today) < 0) return "";
   const inch = (x) => `${x} in.`;
   // One compact line, plainly past amounts with our read time (design + integrity reviews 11-30):
-  // "0 in. past 24 h · 2 in. past 48 h · base 12–36 in. (we read it 1:41pm ET Nov 30)".
+  // "0 in. past 24 h · 2 in. past 48 h · base 12–36 in. (read 1:41pm ET Nov 30)".
   const parts = [typeof live.new_24 === "number" ? `${inch(live.new_24)} past 24 h` : "", typeof live.new_48 === "number" ? `${inch(live.new_48)} past 48 h` : "", Array.isArray(live.base) ? `base ${live.base.join("–")} in.` : ""].filter(Boolean);
   if (!parts.length) return "";
-  return `${parts.join(" · ")} (we read it ${localTime(live.read_at, r)} ${zoneLabel(r)} ${short(live.read_et.date)})`;
+  return `${parts.join(" · ")} (read ${localTime(live.read_at, r)} ${zoneLabel(r)} ${short(live.read_et.date)})`;
 }
 
 function resortStatus(r, today) {
@@ -362,13 +362,20 @@ function readCard(r, read, today, fc = "") {
       const full = `${lead} ${reader}${seasonLine(r, today)}`;
       return tile("Is it open today?", "No lift count today", tileWords(full) <= 30 ? full : `${lead} ${reader}${seasonLine(r, today, true)}`);
     })()
+  // No-JS forecast fallback, ≤30 words (G13 12-13 audit: Jay Peak/Killington tiles ran 34 words above the fold).
+  const noForecastTile = (() => {
+    const own = snowNow ? `<strong>${e(poss(r.name))} own report:</strong> ${e(snowNow)}.<br>` : "";
+    const link = (who) => r.status_label ? `<a href="${e(r.status_page)}">${e(r.status_label)}</a>` : `${who} <a href="${e(r.status_page)}">snow report</a>`;
+    const tries = [`${own}The NWS forecast loads with JavaScript; see ${link(poss(r.name))}.`, `${own}Forecast loads with JavaScript; see ${link("its")}.`, `${own}See ${link("its")}.`];
+    return tile("New snow coming?", "Forecast not loaded", tries.find((t) => tileWords(t) <= 30) ?? tries[2]);
+  })();
   const kt = r.kid_tile;
   const kidTile = kt ? tile("Kid ticket", e(kt.big), `${e(kt.sub)}${kt.href ? ` <a href="${e(kt.href)}">${e(kt.link ?? "Ticket page")}</a>.` : ""}`) : "";
   const howTo = (camNote) => `<details class="review-more ski-how"><summary>How we read this</summary>
           <ul>${camNote ? `<li>${camNote}</li>` : ""}<li>The snow forecast is the National Weather Service's for the resort's map point: new snow, not snow already on the ground; the base and summit can differ.</li><li>"Is it open?" comes from ${poss(r.name)} own site, with the time we checked; our cam read never says whether terrain is open.</li></ul></details>`;
   const wrap = (camTile, camNote, extra = "") => `<section id="ski-answer" class="container answer-box cam-read" aria-label="${e(r.name)} today">
         <div class="ski-tiles">${openTile}${fc ? (snowNow ? fc.replace(/<\/div>\s*$/, `<p class="ski-tile-meta"><strong>${e(poss(r.name))} own report:</strong> ${e(snowNow)}</p></div>
-        `) : fc) : tile("New snow coming?", "Forecast not loaded", `${snowNow ? `<strong>${e(poss(r.name))} own report:</strong> ${e(snowNow)}.<br>` : ""}The NWS forecast shows here with JavaScript on${r.status_label ? `; see <a href="${e(r.status_page)}">${e(r.status_label)}</a>` : `; see ${poss(r.name)} <a href="${e(r.status_page)}">snow report</a>`}.`)}${camTile}${kidTile}</div>
+        `) : fc) : noForecastTile}${camTile}${kidTile}</div>
         ${preOpen ? `<p class="holiday-note">${e(r.name)} isn't open yet, so white on its cams may be early or man-made snow rather than fresh snowfall; early cover is often thin and on only some trails.</p>
         ` : ""}${extra}${howTo(camNote)}
         <p>${camLink}</p>
@@ -607,9 +614,13 @@ function kidTileBase(r, hand, rec, today) {
   // repeat the sprint fact bare (integrity P2 12-01, Winter Park: deals page said book by Nov 30).
   const free = !(hand?.plan ?? []).some((p) => p.replaces === "kids_ski_free") && facts.find((f) => f.field === "kids_ski_free");
   // One sentence about free skiing, not two (persona P2 11-30, Grand Targhee).
-  const bits = (ages && free && /\bfree\b/i.test(ages.text) ? [free] : [ages, free]).filter(Boolean);
+  let bits = (ages && free && /\bfree\b/i.test(ages.text) ? [free] : [ages, free]).filter(Boolean);
+  // The tile stays ≤30 words with its "Ticket page" link (G13 audit 12-13: Buck Hill/Wisp ran 36-37); when both
+  // sentences don't fit, the free-skiing one stays (the ages are in the tickets section below).
+  const subOf = (b) => `${b.map((f) => f.text.replace(/\.$/, "")).join(". ")}. Read ${short(b[0].observed_on)}.`;
+  if (bits.length > 1 && tileWords(subOf(bits)) + 3 > 30) bits = [free];
   // Always a tile (persona P1 11-30): with no price, what the resort's own pages say about kids' tickets.
-  return { big: "Price not listed", sub: bits.length ? `${bits.map((f) => f.text.replace(/\.$/, "")).join(". ")}. Read ${short(bits[0].observed_on)}.` : `Kid prices weren't posted as text on ${poss(r.name)} pages we read.`, href: rec.links?.tickets ?? hand?.sources?.tickets?.url };
+  return { big: "Price not listed", sub: bits.length ? subOf(bits) : `Kid prices weren't posted as text on ${poss(r.name)} pages we read.`, href: rec.links?.tickets ?? hand?.sources?.tickets?.url };
 }
 
 /** Hand-kept per-person ticket card (owner D65): adult, kid and youngest-kid tiles from the resort's posted prices. */
