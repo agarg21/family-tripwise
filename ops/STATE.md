@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-13 transactions=5
-run: none
+run: {id: 2026-12-13T10:04Z, started_at: 2026-12-13T10:04Z}
 last_public_release: 58129b49 12-13 10:5xZ G19 weekly resort facts Dec 13 (82 ski pages + hub) (live); before: 43ce49d4 Winter Park
 active: none
 
