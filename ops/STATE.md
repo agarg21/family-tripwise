@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-13 transactions=10
-run: {id: 2026-12-13T17:04Z, started_at: 2026-12-13T17:04Z}
-last_public_release: 287b1b82 12-13 16:5xZ G19 past planned-opening QA + Mt Bachelor stale opening line (live); before: d3535329 SeaWorld Dinner with Santa
+today: 2026-12-13 transactions=11
+run: none
+last_public_release: a2e321c2 12-13 17:4xZ Lake Eola Dec 13 weather cancellation (live); before: 287b1b82 G19 past planned-opening QA
 active: {id: G13-legoland-lead, branch: q/G13-legoland-lead (287ef715), next: release only after a persona PASS or an owner ruling; see hold}
 
 ## Holds (what, unblock)
@@ -31,6 +31,6 @@ active: {id: G13-legoland-lead, branch: q/G13-legoland-lead (287ef715), next: re
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 of 116 in 12-13 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-13 17:0xZ G16 trend flag t-c5d41e3b38 (live a2e321c2): city canceled all Lake Eola holiday events Sun Dec 13 (orlando.gov/Events notice); Orlando Christmas page says so on Dec 13 only (news lead, card, table, under-6 picks); drops Dec 14. Integrity PASS_WITH_P3 c2, persona 4.08 c2, design 4.0 c2. NEXT: NYE re-search Dec 14; Mon audit.
 - 12-13 16:0xZ G19 past planned-opening QA (live 287b1b82): seo-qa now errors on a planned/scheduled/tentative opening date that has passed (+7-day WARN); it caught Mt Bachelor 'scheduled for Fri, Dec 4' (now a dated Nov 17 observation pointing to the conditions report). Integrity PASS_WITH_P3 c2, persona 4.0 c2, design 4.0. New trend flag landed mid-run (next run). NEXT: trend flag; Chicago/Windham opening re-reads before Dec 19/20 (HOLDS).
 - 12-13 15:0xZ G16 trend flags: t-753f9ccfac (Orlando Christmas Day restaurants listicle) -> SeaWorld upgrades page read Dec 13: no Christmas Day meal confirmed; Dinner with Santa priced on the Orlando Christmas card ($44/$19.99 3-9, ~$128 for 4, hides when stale), live d3535329. t-0b55b94fa4 (Lake George ranking) closed: out-of-city listicle. Integrity PASS_WITH_P3, persona 4.0 PASS, design 4.0 PASS_WITH_P3. NEXT: NYE re-search Dec 14; Mon audit.
-- 12-13 14:0xZ Muse 12-13 answered (no P0-P2 fix open): sitemap complete (164 URLs incl. Boston/DC rooms; 25 priority URLs are ended deals off-sitemap by D46 #5), Google last read it Dec 7 -> ask A2 resubmit; /deals/ unpriced card is a collapsed <details>; Chicago opening line fixed in 2ae85bc2b. NEXT: NYE re-search Dec 14; Mon audit.
