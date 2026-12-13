@@ -1,6 +1,124 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-02dff5c66b",
+      "city": "Orlando",
+      "title": "'It gives us hope and joy': Snowball Express takes families of fallen first responders to Disney World",
+      "links": [
+        {
+          "outlet": "WTOP (DC)",
+          "url": "https://wtop.com/local/2026/12/it-gives-us-hope-and-joy-snowball-express-takes-families-of-fallen-first-responders-to-disney-world/",
+          "published": "2026-12-12T23:10Z"
+        },
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/nightly-i-4-ramp-closures-scheduled-near-disney-world-championsgate/B4NEMXPNS5AQJJMDFJ4DMQTFS4/",
+          "published": "2026-12-12T13:46Z"
+        }
+      ],
+      "first_seen": "2026-12-12T14:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "family:families",
+          "topic:disney"
+        ],
+        "novelty": [
+          "first",
+          "new",
+          "published<24h"
+        ],
+        "momentum": [
+          "outlets:2"
+        ],
+        "actionable": [
+          "place:disney world"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "disney",
+        "first",
+        "new"
+      ],
+      "score": 11,
+      "priority": "normal",
+      "disney_specific": true
+    },
+    {
+      "id": "t-949dc0e3fb",
+      "city": "Chicago",
+      "title": "Chicago families receive gifts through Christmas in the Wards event",
+      "links": [
+        {
+          "outlet": "WGN-TV (Chicago news)",
+          "url": "https://wgntv.com/news/chicago-news/christmas-wards-toy-drive/",
+          "published": "2026-12-12T23:39Z"
+        }
+      ],
+      "first_seen": "2026-12-13T00:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "family:families",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:friday"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "christmas"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-50da1ed371",
+      "city": "San Antonio",
+      "title": "Ready to get the 2026 holidays started? Here's a list of events in San Antonio.",
+      "links": [
+        {
+          "outlet": "San Antonio Report",
+          "url": "https://sanantonioreport.org/2026-holiday-season-events-san-antonio/",
+          "published": "2026-12-11T17:53Z"
+        }
+      ],
+      "first_seen": "2026-12-13T00:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:holidays,holiday,zoo"
+        ],
+        "novelty": [
+          "first",
+          "2026"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:december 11",
+          "place:zoo lights"
+        ]
+      },
+      "matched_terms": [
+        "holidays",
+        "holiday",
+        "zoo",
+        "lights",
+        "santa",
+        "first",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
