@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-12 transactions=18
-run: {id: 2026-12-13T04:04Z, started_at: 2026-12-13T04:04Z}
-last_public_release: acb5e953 12-13 03:3xZ G13 holiday answer figure ≤30 words (Chicago, LV; live); before: 49a9b332 G16 SA Hemisfair Snow Day
+today: 2026-12-12 transactions=19
+run: none
+last_public_release: 81496476 12-13 04:3xZ G13 ski/tubing answer figures ≤30 words (Chicago, DC, NYC tubing; live); before: acb5e953 G13 holiday answer figure
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 of 116 in 12-13 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-13 04:0xZ G13 step 2: ski/tubing answer figures over 30 words (Chicago 50, DC 45, NYC tubing 41) → ≤30; Grand Geneva basis now says the $306 is 'with 5.5% tax' (old 'plus' misread); test pins ≤30. Live 81496476. Boston (40) and LV (54) figures left (3-page cap): next run. Reviews: persona c1 P2 ('ages unstated') → c2 4.08/4.08/4.17 PASS; integrity + design PASS_WITH_P3 (4.0). NEXT: Boston + LV ski figures; Dec 13 ET re-reads; resort-facts Dec 12 artifact (dispatch from 17:31Z if missing); Muse 12-13.
 - 12-13 03:0xZ G13 step 2 (live audit; hotel pages wait on Dec 15 re-reads/batch approval): holiday answer figure over 30 words on Chicago (32) and LV (34) → notes shortened (Chicago 'Not counted: McCormick skate rental, Griffin Museum entry'; LV 'Ethel M's garden ($3 a person) to the Oasis rink (from $30 a person)'); test pins ≤30 on every city page. Live acb5e953. Reviews: integrity c1 FAIL (P2 unnamed skate rental read as Maggie Daley) → c2 PASS_WITH_P3; persona 4.08/4.25 PASS; design 4.3 PASS_WITH_P3. NEXT: Dec 13 ET re-reads (Saks, Busch Williamsburg, Lightscape, AIC, Orlando Shakes, Mt Snow/Windham chips, SD Jingle Jets); resort-facts Dec 12 artifact (dispatch from 17:31Z if missing); Muse 12-13 when posted.
 - 12-13 02:0xZ G16 trend flags: SA Report holiday list (t-50da1ed371) → only new family item Hemisfair Snow Day of Play (Sun Dec 20 4-6 p.m., sports-themed, no price, no snow promised; hemisfair.org read Dec 12) added as news + Hemisfair card line (observed_on → Dec 12). Live 49a9b332. Other 3 flags closed (charity trip, past giveaway, vigil). Reviews: integrity PASS_WITH_P3, persona 4.08 PASS (clarity 4/4/4), design 4.0 PASS_WITH_P3. NEXT: resort-facts Dec 12 artifact (dispatch from Dec 13 17:31Z if missing); G13 city ski answer figures; Muse 12-13 when posted.
-- 12-13 01:0xZ Muse 12-11 + 12-12 answered (responses committed); P1 ops hygiene fixed: HOLDS 16,364→11,296, QUEUE 12,255→10,945, STATE 7,277→~5.7 KB; holds-due.mjs prints headroom and warns <10% (tested); scoreboard → 12-12 snapshot (42/9,772; 51/29). Integrity c1 FAIL (2 P2 dropped instructions: Timberline status_*, home BF hero swap) → c2 PASS_WITH_P3. No public page change. NEXT: 3 trend flags (55a78280); resort-facts Dec 12 artifact (dispatch from Dec 13 17:31Z if missing); G13 city ski answer figures.
