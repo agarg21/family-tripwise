@@ -39,49 +39,42 @@
       "price_basis": "per person, 55-minute beginner group lesson",
       "quote": "55 minute group lesson is only $20",
       "url": "https://caberfaepeaks.com/home/lesson-info/",
-      "observed_on": "2026-12-05"
+      "observed_on": "2026-12-13"
     },
     {
       "field": "lesson_ages",
       "text": "Beginner group lessons are for ages 8 and up and last 55 minutes.",
       "quote": "Beginner group lessons are for ages 8 years and up and are 55 minutes long.",
       "url": "https://caberfaepeaks.com/home/lesson-rates-2/",
-      "observed_on": "2026-12-05"
+      "observed_on": "2026-12-13"
     },
     {
       "field": "beginner_area",
       "text": "Beginner group lessons stay on the Magic Carpet.",
       "quote": "Beginner group lessons will stay on the Magic Carpet",
       "url": "https://caberfaepeaks.com/home/lesson-info/",
-      "observed_on": "2026-12-05"
+      "observed_on": "2026-12-13"
     },
     {
       "field": "season_pass",
       "text": "Caberfae is not an Indy Pass partner for 2026-27.",
       "quote": "Caberfae Peaks is not an Indy Pass partner for the 2026-27 season.",
       "url": "https://caberfaepeaks.com/home/season-passes/",
-      "observed_on": "2026-12-05"
+      "observed_on": "2026-12-13"
     },
     {
       "field": "season_pass",
       "text": "New for 2026/2027: 50% off an Ikon Session Pass 3-Day with the purchase of a Peak Pass.",
       "quote": "New for the 2026/2027 season, you can get 50% off an IKON Session Pass 3-Day with the purchase of a Peak Pass.",
       "url": "https://caberfaepeaks.com/home/season-passes/",
-      "observed_on": "2026-12-05"
-    },
-    {
-      "field": "snowmaking",
-      "text": "The snowmaking team is standing by to open the ski area as soon as it can.",
-      "quote": "Our snowmaking team remains at the ready and will continue to do everything they can to get the ski area open as soon as possible.",
-      "url": "https://caberfaepeaks.com/snow-report/",
-      "observed_on": "2026-12-05"
+      "observed_on": "2026-12-13"
     },
     {
       "field": "drive_estimate",
       "text": "The resort's directions page lists Grand Rapids as 106 miles away.",
       "quote": "Grand Rapids : 106 Miles",
       "url": "https://caberfaepeaks.com/home/directions/",
-      "observed_on": "2026-12-05"
+      "observed_on": "2026-12-13"
     }
   ],
   "blocked": [],

@@ -45,77 +45,77 @@
       "price_basis": "Per adult (19-64), single-day lift ticket, 'starting at' (lowest listed price; varies by date)",
       "quote": "Single-day adult lift tickets starting at $85.",
       "url": "https://www.jacksonhole.com/lift-tickets",
-      "observed_on": "2026-12-05"
+      "observed_on": "2026-12-13"
     },
     {
       "field": "child_ticket_ages",
       "text": "Youth tickets are ages 5-12; teens are 13-18.",
       "quote": "Youth: 5-12",
       "url": "https://www.jacksonhole.com/lift-tickets",
-      "observed_on": "2026-12-05"
+      "observed_on": "2026-12-13"
     },
     {
       "field": "kids_ski_free",
       "text": "Children 4 and under ski free.",
       "quote": "Children 4 and under ski free.",
       "url": "https://www.jacksonhole.com/lift-tickets",
-      "observed_on": "2026-12-05"
+      "observed_on": "2026-12-13"
     },
     {
       "field": "kids_ski_free",
       "text": "The Kids on Snow event page says 12 and under ski free; the event runs December 11-13, 2026.",
       "quote": "12 and under ski free",
       "url": "https://www.jacksonhole.com/kids-on-snow",
-      "observed_on": "2026-12-05"
+      "observed_on": "2026-12-13"
     },
     {
       "field": "deal",
       "text": "Teton Village hosts a Kids on Snow event on December 11-13, 2026.",
       "quote": "Discover the magic of winter at Teton Village’s Kids on Snow event! December 11-13, 2026.",
       "url": "https://www.jacksonhole.com/kids-on-snow",
-      "observed_on": "2026-12-05"
+      "observed_on": "2026-12-13"
     },
     {
       "field": "lesson_ages",
       "text": "Pioneer lessons are for ages 3-4, Rough Riders 5-7 and Explorers 8-14.",
       "quote": "Pioneer Lessons (Ages 3-4)",
       "url": "https://www.jacksonhole.com/mountain-sports-school/children-lessons",
-      "observed_on": "2026-12-05"
+      "observed_on": "2026-12-13"
     },
     {
       "field": "childcare",
       "text": "One-on-one nanny care is offered for children ages 5 months to 36 months.",
       "quote": "Jackson Hole’s Mountain Sports School offers one-on-one nanny care for children ages 5 months to 36 months.",
       "url": "https://www.jacksonhole.com/mountain-sports-school/children-lessons",
-      "observed_on": "2026-12-05"
+      "observed_on": "2026-12-13"
     },
     {
       "field": "season_pass",
       "text": "Ikon Pass and Mountain Collective holders need lift reservations for 2026-27.",
       "quote": "To help manage capacity and offer the best guest experience, we will require lift reservations for all Ikon Pass and Mountain Collective passholders for the 2026-27 season.",
       "url": "https://www.jacksonhole.com/lift-tickets",
-      "observed_on": "2026-12-05"
+      "observed_on": "2026-12-13"
     },
     {
       "field": "nearest_airport",
       "text": "The deals page says it is about 30 minutes from the airport at Grand Teton National Park to Teton Village.",
       "quote": "From there, it’s only 30 minutes to Teton Village.",
       "url": "https://www.jacksonhole.com/deals",
-      "observed_on": "2026-11-29"
+      "observed_on": "2026-12-13"
     },
     {
       "field": "parking",
       "text": "Cars with 4 or more people can park free in the Ranch Lot.",
       "quote": "TVA invites any car with 4 or more occupants to park for free in the Ranch Lot.",
       "url": "https://www.jacksonhole.com/by-car",
-      "observed_on": "2026-12-05"
+      "observed_on": "2026-12-13"
     },
     {
       "field": "beginner_area",
       "text": "The Teewinot lift, reached directly from the base, is a mellow beginner slope.",
       "quote": "The Teewinot lift, which is accessed directly from the base, is as mellow and flat as any beginner slope in the country.",
       "url": "https://www.jacksonhole.com/family-ski-vacations",
-      "observed_on": "2026-12-05"
+      "observed_on": "2026-12-13"
     }
   ],
   "blocked": [

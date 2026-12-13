@@ -29,7 +29,7 @@
    "text": "Child tickets are for ages 6 to 12.",
    "quote": "Child (6-12)",
    "url": "https://www.skisantafe.com/tickets-passes/day-tickets",
-   "observed_on": "2026-12-05"
+   "observed_on": "2026-12-13"
   },
   {
    "field": "child_day_ticket",
@@ -38,7 +38,7 @@
    "price_basis": "Per person, child full-day ticket, starting at the lower of two listed full-day prices ($68 and $76); the page does not say which dates each price applies to",
    "quote": "Child (6-12) | $68",
    "url": "https://www.skisantafe.com/tickets-passes/day-tickets",
-   "observed_on": "2026-12-05"
+   "observed_on": "2026-12-13"
   },
   {
    "field": "child_day_ticket",
@@ -47,28 +47,28 @@
    "price_basis": "Per child age 0-5, ticket as listed in the ticket table (not free)",
    "quote": "Young Children (0-5) | $22",
    "url": "https://www.skisantafe.com/tickets-passes/day-tickets",
-   "observed_on": "2026-12-05"
+   "observed_on": "2026-12-13"
   },
   {
    "field": "lesson_ages",
    "text": "Adult lessons are for ages 12 and up.",
    "quote": "AGES 12 AND UP",
    "url": "https://www.skisantafe.com/lessons-rentals/adult-lessons",
-   "observed_on": "2026-12-05"
+   "observed_on": "2026-12-13"
   },
   {
    "field": "drive_estimate",
    "text": "The resort is 16 miles from the Santa Fe Plaza.",
    "quote": "Just 16 miles from the Santa Fe Plaza",
    "url": "https://www.skisantafe.com/",
-   "observed_on": "2026-12-05"
+   "observed_on": "2026-12-13"
   },
   {
    "field": "shuttle",
    "text": "The RTD Mountain Trail Bus runs daily from the City of Santa Fe to Ski Santa Fe, with gear racks.",
    "quote": "The RTD Mountain Trail Bus Route is a daily public transportation service available from the City of Santa Fe to Ski Santa Fe. This convenient and affordable option eliminates the need to drive, allowing you to relax and enjoy the scenic ride up the mountain.",
    "url": "https://www.skisantafe.com/getting-here/shuttle",
-   "observed_on": "2026-12-05"
+   "observed_on": "2026-12-13"
   },
   {
    "field": "adult_day_ticket",
@@ -77,7 +77,7 @@
    "price_basis": "Per person, adult full-day ticket, starting at the lower of two listed full-day prices ($110 and $132); the page does not say which dates each price applies to",
    "quote": "Adult (24-61) | $110",
    "url": "https://www.skisantafe.com/tickets-passes/day-tickets",
-   "observed_on": "2026-12-05"
+   "observed_on": "2026-12-13"
   }
  ],
  "publish": true,
