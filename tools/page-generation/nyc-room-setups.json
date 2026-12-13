@@ -523,7 +523,7 @@
       "beds": "2 double beds in the bedroom plus a sofa bed in the living area.",
       "sleeps": "4-6",
       "size": "465-505 sq ft",
-      "door": "Not stated (separate bedroom entrance)",
+      "door": "Bedroom plus a \"separate living room\" (hotel page); a bedroom door is not stated",
       "bathrooms": "Not stated",
       "kitchen": "No (fridge on request)",
       "breakfast": "Not with every rate: the City Breakfast Package covers up to 2 guests (hotel FAQ)",
@@ -532,8 +532,8 @@
       "source": {
         "kind": "official",
         "label": "New Yorker family-suite page",
-        "url": "https://www.newyorkerhotel.com/rooms/family-suite",
-        "read_on": "2026-11-27"
+        "url": "https://newyorkerhotel.com/rooms/family-suite/",
+        "read_on": "2026-12-13"
       },
       "notes": {
         "suite": "Family Suite with a separate bedroom",
