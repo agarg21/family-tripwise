@@ -41,16 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l8fab7049c620": "2026-12-13T22:00Z",
-    "t78e37521e29f": "2026-12-13T22:00Z",
-    "l35c3430f910e": "2026-12-13T22:00Z",
-    "t4dcfa66c0f5b": "2026-12-13T22:00Z",
-    "l7bebe7305ad6": "2026-12-13T22:00Z",
-    "t2a7b7c737a44": "2026-12-13T22:00Z",
-    "l8b490a5864f2": "2026-12-13T22:00Z",
-    "t6536ccbce2d2": "2026-12-13T22:00Z",
-    "l943acd772539": "2026-12-13T22:00Z",
-    "t68a3082d48a9": "2026-12-13T22:00Z",
     "l422fec8bd9cc": "2026-12-14T00:00Z",
     "tb8da78ab700d": "2026-12-14T00:00Z",
     "l31b6a760905c": "2026-12-14T00:00Z",
@@ -488,7 +478,9 @@
     "lbe5cc61c8a68": "2026-12-18T19:00Z",
     "tee7e36a21339": "2026-12-18T19:00Z",
     "l30fa6f29981b": "2026-12-18T19:00Z",
-    "t3a9b0092642b": "2026-12-18T19:00Z"
+    "t3a9b0092642b": "2026-12-18T19:00Z",
+    "l0ee25e3fdb06": "2026-12-18T22:00Z",
+    "t463fe19a3dc4": "2026-12-18T22:00Z"
   },
   "recent": [
     {"k":"1b557aea7c3c","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/weather/finally-snow-chicagos-first-snow-of-the-season-looks-to-arrive-monday/","h":"Finally, snow?! Chicago's first snow of the season looks to arrive Monday","p":"2026-12-13T18:53Z","fs":"2026-12-13T19:04Z","t":"2026-12-13T18:53Z","s":7,"g":{"fit":["city:Chicago","topic:snow"],"novelty":["first","published<24h"],"actionable":["date:monday"]},"f":"t-cd522702d0","pr":"normal"},
@@ -499,6 +491,7 @@
     {"k":"c32953ac9ba4","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/holiday-food-drive-rosecrans/","h":"Hundreds of San Diego families receive holiday aid","p":"2026-12-13T17:56Z","fs":"2026-12-13T19:04Z","t":"2026-12-13T17:56Z","s":6,"g":{"fit":["city:San Diego","family:families","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"a8acab40ccc4","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/lake-eola-park-cancels-all-sunday-holiday-events-due-severe-weather/PQ4FWKVXABGNXIP2WQQWW4S4EE/","h":"Lake Eola Park cancels all Sunday holiday events due to severe weather","p":"2026-12-13T15:18Z","fs":"2026-12-13T16:06Z","t":"2026-12-13T15:18Z","s":6,"g":{"fit":["city:Orlando","topic:holiday"],"novelty":["published<24h"],"actionable":["date:sunday","place:lake eola park"]},"e":["lake eola park"],"f":"t-c5d41e3b38","pr":"normal"},
     {"k":"dd8edf8724f7","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/lake-george-family-christmas-small-town/","h":"Not Lake Placid, not Ithaca: Lake George is New York's best small town for a family Christmas, ranked 21st in the US ou…","p":"2026-12-13T14:40Z","fs":"2026-12-13T15:00Z","t":"2026-12-13T14:40Z","s":8,"g":{"fit":["city:New York City","family:family","topic:christmas,lights,holiday"],"novelty":["new","published<24h"],"actionable":[]},"b":["instagram"],"f":"t-0b55b94fa4","pr":"normal"},
+    {"k":"0ee25e3fdb06","c":"San Diego","o":"kpbs.org","n":"KPBS (Arts & Culture)","u":"https://www.kpbs.org/news/arts-culture/2026/12/13/video-games-can-bring-the-whole-family-together-this-holiday-season","h":"Video games can bring the whole family together this holiday season","p":"2026-12-13T12:15Z","fs":"2026-12-13T22:04Z","t":"2026-12-13T12:15Z","s":7,"g":{"fit":["city:San Diego (local outlet)","family:family","topic:holiday"],"novelty":["this year","published<24h"],"actionable":[]},"f":"t-e370a11194","pr":"normal"},
     {"k":"706cb42b478d","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/holiday-spirit-fills-downtown-la-mesa-for-11th-annual-holiday-in-the-village","h":"Holiday spirit fills downtown La Mesa for 11th annual Holiday in the Village","p":"2026-12-13T06:01Z","fs":"2026-12-13T14:04Z","t":"2026-12-13T06:01Z","s":3,"g":{"fit":["city:San Diego (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]},"b":["packed"]},
     {"k":"1f0c1f80ac3b","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/wintrust-winter-wonderfest-at-navy-pier/2026-12-13/","h":"Wintrust Winter WonderFest at Navy Pier","p":"2026-12-13T06:00Z","fs":"2026-12-13T16:06Z","t":"2026-12-13T06:00Z","s":5,"g":{"fit":["city:Chicago","family:family"],"novelty":["published<24h"],"actionable":["place:navy pier"]},"e":["navy pier"]},
     {"k":"e4c1c4917bdf","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/13/southeast-volusia-holiday-boat-parade/","h":"Southeast Volusia Holiday Boat Parade","p":"2026-12-13T05:40Z","fs":"2026-12-13T06:04Z","t":"2026-12-13T05:40Z","s":7,"g":{"fit":["city:Orlando (local outlet)","topic:holiday,parade,holidays"],"novelty":["new","published<24h"],"actionable":["date:saturday","place:southeast volusia holiday boat parade"]},"e":["southeast volusia holiday boat parade","menard may park"],"f":"t-a0a652ea71","pr":"normal"},
