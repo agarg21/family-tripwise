@@ -47,8 +47,8 @@ test("G13 (12-13): the top answer figure stays at 30 words or fewer (DC 45, Chic
     return fig ? fig[0].replace(/<[^>]+>/g, " ").replace(/&[a-z#0-9]+;/g, "x").trim().split(/\s+/).length : 0;
   };
   const day = "2026-12-13";
-  // Boston (40) and Las Vegas (54) follow in the next run (at most 3 public pages per release).
-  for (const slug of ["chicago", "washington-dc"]) {
+  // Boston (40 before) and Las Vegas (54 before) joined on 12-13 (second release).
+  for (const slug of ["chicago", "washington-dc", "boston", "las-vegas"]) {
     const n = words(skiPage(slug, skiData(), day));
     assert.ok(n > 0 && n <= 30, `${slug}: ${n} words`);
   }
