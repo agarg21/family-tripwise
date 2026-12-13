@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-12 transactions=17
-run: none
+run: {id: 2026-12-13T03:04Z, started_at: 2026-12-13T03:04Z}
 last_public_release: 49a9b332 12-13 02:4xZ G16 SA Hemisfair Snow Day of Play (trend flag; live); before: 4e292c40 G13 ski tiles
 active: none
 
