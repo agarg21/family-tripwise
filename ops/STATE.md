@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-13 transactions=12
-run: none
+run: {id: 2026-12-13T19:04Z, started_at: 2026-12-13T19:04Z}
 last_public_release: 146df34e 12-13 18:3xZ G13 audit LV stay glance + SA evidence line ≤30 words (live); before: a2e321c2 Lake Eola Dec 13 cancellation
 active: {id: G13-legoland-lead, branch: q/G13-legoland-lead (287ef715), next: release only after a persona PASS or an owner ruling; see hold}
 
