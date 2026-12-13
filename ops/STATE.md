@@ -3,11 +3,12 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-13 transactions=7
-run: {id: 2026-12-13T12:04:12Z, started_at: 2026-12-13T12:04:12Z}
+run: none
 last_public_release: 43302dd9 12-13 11:2xZ G05 Dec 14 queue (Grand Central, SEA LIFE Animal Crossing) + Orlando cost basis on /this-week/ (live); before: 6cad098d G13 fold paragraphs
-active: none
+active: {id: G13-legoland-lead, branch: q/G13-legoland-lead (287ef715), next: release only after a persona PASS or an owner ruling; see hold}
 
 ## Holds (what, unblock)
+- G13 LEGOLAND passes lead (q/G13-legoland-lead 287ef715: lead 31->29 words, box adds 'Passes pay off from the Nth visit'): integrity + design PASS_WITH_P3; persona 3.93 FAIL only on shareability (A 2, B/C 3; no live offer, D22 bars promotion); without it 4.25, all clarity 4. Dec 10 release of this page scored it without shareability; the release push was stopped this run. Unblock: owner says whether ended-offer pass pages score shareability, or a re-review passes.
 - D67 study past results (7afb9483): if the study receipts are re-priced before Dec 18 (Christmas) / Dec 25 (New Year), run `node tools/holiday-hotel-study-snapshot.mjs` in the same commit (test fails otherwise). P3s: answer box could add seen dates; past label ~33 words; box Christmas bullet repeats headline; range cells wrap at 390.
 - Dated holds and re-reads: ops/HOLDS.md. Elf Experience NYC: ticket $ not on official site (Dec 7 copy); re-read elftheexperience.com from Dec 15. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
 - Each run, at claim (step 3): if https://familytripwise.com/release.json sha is newer than last_public_release (owner-session releases skip STATE), record it in the claim commit.
@@ -30,6 +31,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 of 116 in 12-13 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-13 12:0xZ G13 audit rank 22 LEGOLAND passes lead: built + reviewed on q/G13-legoland-lead (287ef715); not released (persona 3.93 on shareability; see hold). Integrity PASS_WITH_P3 c2, design 4.0 PASS_WITH_P3 c2, tests exit 0, seo-qa 0, browser-check 0. NEXT: Muse 12-13 when posted; owner ruling on the hold; NYE re-search Dec 14.
 - 12-13 11:0xZ G05 sweep: /this-week/ unchanged at 06 ET; Dec 14 queue 2 entries (Grand Central train show, SEA LIFE Orlando Animal Crossing; no 3rd verified item, SA River Walk lights already on SA holiday page, not filler). Orlando post cost now adults $29 ($41 walk-up), kids 2-12 need a child ticket (price not listed). Live 43302dd9. Integrity PASS_WITH_P3; persona c1 Orlando 3.87 (P2 cost) -> c2 4.13 overall PASS; design 4.0 PASS_WITH_P3. NEXT: Muse 12-13 when posted; G13 audit step 2.
 - 12-13 10:0xZ G13 audit ranks 14-16: Busch Fun Card best-for (32→29 words), SD itinerary dates line (33→30), London catch (31→25), meaning kept. Live 6cad098d. Integrity PASS_WITH_P3; persona Busch 4.07, SD 4.08, London 3.75 (clarity ≥4) PASS; design 4.0 PASS_WITH_P3. NEXT: G05 /this-week/ after 06:00 ET; Muse 12-13.
-- 12-13 09:0xZ G19 weekly resort facts (Dec 12 artifact, read Dec 13): 772 facts re-dated; Wisp 4-pack $319 to Dec 17, Jay Peak early-season $99/$79, Stratton free week now Mar 22-28 (Dec 5-11 hand line dated), Killington/Taos/Tamarack/Copper/Greek Peak re-quoted; lapsed Epic/Cyber sales removed. Live 58129b49. Integrity FAIL c1 (P1 Stratton hand line, P2 Wisp value) -> PASS_WITH_P3 c2; persona 3.7/3.9 clarity 4 PASS (guide); design 4.14 PASS_WITH_P3. Saks/Domino/Orlando Shakes/AIC Dec 13 re-reads: nothing new. NEXT: G05 /this-week/ after 06:00 ET; Muse 12-13.
