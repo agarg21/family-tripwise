@@ -123,7 +123,7 @@
         "bunk": "Classic Quadruple, 4 twin bunks",
         "sleeps5": "Private 6 Bed Room, 6 twin bunks"
       },
-      "crib": "Baby cot on request, subject to availability; under-4s stay free in private rooms (Generator FAQ for all its hotels)",
+      "crib": "Baby cot on request, subject to availability; under-4s stay free in private rooms (FAQ for all Generator hotels; Paramount is one)",
       "source2": {
         "kind": "official",
         "label": "Generator baby FAQ (all hotels)",
@@ -404,7 +404,7 @@
       "kitchen": "Full kitchen with fridge, stovetop and microwave",
       "breakfast": "A continental breakfast is served in the Club Room; the hotel does not say it is free with every rate",
       "connecting": "Not stated",
-      "catch": "The hotel does not publish bed sizes or how many the suite sleeps.",
+      "catch": "The hotel does not publish bed sizes or how many the suite sleeps; a $39 nightly facility fee plus tax applies (hotel FAQ).",
       "source": {
         "kind": "official",
         "label": "Sonesta family-suite guide",
@@ -539,7 +539,7 @@
         "suite": "Family Suite with a separate bedroom",
         "sleeps5": "Family Suite, sleeps 4-6"
       },
-      "crib": "\"Of course!\" to \"Does the hotel have cribs available?\" (hotel FAQ; no charge stated)",
+      "crib": "Yes (\"Of course!\", hotel FAQ); no charge stated",
       "source2": {
         "kind": "official",
         "label": "New Yorker hotel FAQ",
