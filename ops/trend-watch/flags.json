@@ -1,6 +1,114 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-cd522702d0",
+      "city": "Chicago",
+      "title": "Finally, snow?! Chicago's first snow of the season looks to arrive Monday",
+      "links": [
+        {
+          "outlet": "WGN-TV (Chicago news)",
+          "url": "https://wgntv.com/weather/finally-snow-chicagos-first-snow-of-the-season-looks-to-arrive-monday/",
+          "published": "2026-12-13T18:53Z"
+        }
+      ],
+      "first_seen": "2026-12-13T19:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "topic:snow"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:monday"
+        ]
+      },
+      "matched_terms": [
+        "snow",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-962e466968",
+      "city": "Orlando",
+      "title": "Walt Disney World volunteers and Marines sort 43,000 toys for Central Florida kids",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/walt-disney-world-volunteers-marines-sort-43000-toys-central-florida-kids/CH3DH72ASVGKTIQOY7SKIFUNZ4/",
+          "published": "2026-12-13T18:43Z"
+        },
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/snowball-express-honors-hundreds-military-families-walt-disney-world/HXDG2G4RRNA5JEL42WK7M7IDQU/",
+          "published": "2026-12-13T18:44Z"
+        }
+      ],
+      "first_seen": "2026-12-13T19:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "family:kids",
+          "topic:disney,holiday"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:walt disney world"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "disney",
+        "kids",
+        "children",
+        "holiday"
+      ],
+      "score": 7,
+      "priority": "normal",
+      "disney_specific": true
+    },
+    {
+      "id": "t-e934264c3c",
+      "city": "Orlando",
+      "title": "Goodwill Industries of Central Florida to open larger Holly Hill store next month",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/goodwill-industries-central-florida-open-larger-holly-hill-store-next-month/TX4HK7LWDNCL5DLMGWZK3TINWQ/",
+          "published": "2026-12-13T18:44Z"
+        }
+      ],
+      "first_seen": "2026-12-13T19:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:grand opening"
+        ],
+        "novelty": [
+          "grand opening",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:jan. 11"
+        ]
+      },
+      "matched_terms": [
+        "grand opening"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
