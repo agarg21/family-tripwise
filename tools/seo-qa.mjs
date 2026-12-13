@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { basename, dirname, join, normalize, relative, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
-import { findExpiredOperationalNotices, findPastStaySamples, findReviewDueDates, findYearlessOperationalNotices } from "./content-freshness.mjs";
+import { findExpiredOperationalNotices, findPastPlannedOpenings, findPastStaySamples, findReviewDueDates, findYearlessOperationalNotices } from "./content-freshness.mjs";
 
 const rootDir = process.env.SEO_QA_ROOT ? resolve(process.env.SEO_QA_ROOT) : fileURLToPath(new URL("../", import.meta.url)); // SEO_QA_ROOT: test fixtures only
 const siteDir = join(rootDir, "site");
@@ -156,6 +156,13 @@ for (const filePath of htmlFiles) {
   const nowSamples = new Set(findPastStaySamples(html));
   for (const sample of findPastStaySamples(html, { now: soon })) {
     if (!nowSamples.has(sample)) warnings.push(`${rel} will fail QA within ${LOOKAHEAD_DAYS} days (price sample stay dates pass): ${sample}`);
+  }
+  for (const opening of findPastPlannedOpenings(html)) {
+    errors.push(`${rel} shows a planned opening date that has passed (${opening.date}); re-read the source and say what happened: ${opening.excerpt}`);
+  }
+  const nowOpenings = new Set(findPastPlannedOpenings(html).map((opening) => opening.excerpt));
+  for (const opening of findPastPlannedOpenings(html, { now: soon })) {
+    if (!nowOpenings.has(opening.excerpt)) warnings.push(`${rel} will fail QA within ${LOOKAHEAD_DAYS} days (planned opening ${opening.date} passes): ${opening.excerpt}`);
   }
   for (const notice of findYearlessOperationalNotices(html)) {
     warnings.push(`${rel} needs operational date review (year missing; expiry UNKNOWN) for ${notice.dateText}: ${notice.excerpt}`);

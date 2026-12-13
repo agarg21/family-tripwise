@@ -189,6 +189,65 @@ export function findPastStaySamples(html, { now = new Date() } = {}) {
   return found;
 }
 
+// A planned opening date that has passed ("Opening day is planned for Saturday, Dec 12") is a stale
+// forecast: the resort either opened or moved the date (Muse 2026-12-13 Q5, Chicago ski page).
+// Only sentences about opening count; ranges ("scheduled Dec 18 to Mar 21"), past tense ("were
+// scheduled to open") and lines that already say what happened (opened, postponed) are not flagged.
+// A yearless date takes the year that puts it within six months of today.
+const PLANNED_OPENING = new RegExp(
+  String.raw`\b(?:planned|scheduled|targeted|targeting|tentatively|tentative|expected|set)\b(?:\s+(?:now|still|to|open|opening|begin|start|for|on|day|is|of|skiing))*\s+(?:(?:Mon|Tue|Tues|Wed|Wednes|Thu|Thur|Thurs|Fri|Sat|Satur|Sun)(?:day)?\.?,?\s+)?(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s+(\d{1,2})(?:st|nd|rd|th)?\b(?:,?\s*(\d{4})\b)?`,
+  "gi"
+);
+const OPENING_WORD = /\b(?:re)?open(?:s|ing)?\b/i;
+const RANGE_AFTER = /^\s*(?:(?:to|through|thru|until)\b|[-–])/i;
+const PAST_TENSE_BEFORE = /\b(?:was|were|had\s+been)\s+(?:\w+\s+)?$/i;
+// Hedges ("could be delayed", "unless it is postponed") are not outcomes.
+const OUTCOME_AFTER = /\b(?<!(?:could|may|might|unless|if)\s+(?:\w+\s+){0,2})(?:opened|postponed|delayed|cancell?ed)\b/i;
+
+export function findPastPlannedOpenings(html, { now = new Date() } = {}) {
+  const today = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+  const found = [];
+  const seen = new Set();
+  for (const block of dateReviewTexts(html.replace(/<\/(?:p|li|td|th|h[1-6]|div)>/gi, "$&\u0000"))) {
+    for (const raw of block.split("\u0000")) {
+      // Entities such as &#39; carry a ';' that would otherwise end the sentence early.
+      const part = raw.replace(/&(?:#39|#x27|rsquo|lsquo|apos);/gi, "'").replace(/&(?:#\d+|#x[0-9a-f]+|[a-z]+);/gi, " ");
+      for (const match of part.matchAll(PLANNED_OPENING)) {
+        const start = Math.max(...[".", "!", "?", ";"].map((mark) => part.lastIndexOf(mark, match.index - 1))) + 1;
+        const ends = [".", "!", "?", ";"]
+          .map((mark) => part.indexOf(mark, match.index + match[0].length))
+          .filter((index) => index >= 0);
+        const finish = ends.length ? Math.min(...ends) + 1 : part.length;
+        const sentence = part.slice(start, finish).trim();
+        const afterDate = part.slice(match.index + match[0].length, finish);
+        // An outcome may follow after a semicolon ("planned for Dec 12; it opened Dec 12").
+        const fullStops = [".", "!", "?"].map((mark) => part.indexOf(mark, match.index + match[0].length)).filter((index) => index >= 0);
+        const restOfSentence = part.slice(match.index + match[0].length, fullStops.length ? Math.min(...fullStops) : part.length);
+        if (!OPENING_WORD.test(sentence) || RANGE_AFTER.test(afterDate) || OUTCOME_AFTER.test(restOfSentence)) continue;
+        const beforeDate = part.slice(start, match.index);
+        // "Opened early: set for Mon, Nov 23" already says what happened.
+        if (PAST_TENSE_BEFORE.test(beforeDate) || /\bopened\b/i.test(beforeDate)) continue;
+        const month = MONTH_INDEX(match[1]);
+        const day = Number(match[2]);
+        let date;
+        if (match[3]) date = Date.UTC(Number(match[3]), month, day);
+        else {
+          const year = now.getUTCFullYear();
+          date = [year - 1, year, year + 1]
+            .map((y) => Date.UTC(y, month, day))
+            .reduce((best, d) => (Math.abs(d - today) < Math.abs(best - today) ? d : best));
+        }
+        if (date >= today) continue;
+        const key = `${match[0]}|${sentence}`;
+        if (seen.has(key)) continue;
+        seen.add(key);
+        found.push({ date: new Date(date).toISOString().slice(0, 10), excerpt: sentence });
+      }
+    }
+  }
+  return found;
+}
+
 function walkHtml(dir) {
   return readdirSync(dir)
     .flatMap((entry) => {

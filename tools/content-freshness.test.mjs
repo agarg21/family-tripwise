@@ -272,3 +272,58 @@ test("an observation date ('seen October 31, 2026') is not an operational end da
   const closed = "<p>The pool is closed for renovation through October 31, 2026.</p>";
   assert.equal(findExpiredOperationalNotices(closed, { now: new Date("2026-11-02T12:00:00Z") }).length, 1, "a real notice still fails");
 });
+
+test("G19 (Muse 12-13 Q5): a planned opening date that has passed is flagged", async () => {
+  const { findPastPlannedOpenings } = await import("./content-freshness.mjs");
+  const now = new Date("2026-12-13T16:00:00Z");
+  const chicago = "<ul><li>Opening day is planned for Saturday, Dec 12, weather permitting</li></ul>";
+  assert.deepEqual(findPastPlannedOpenings(chicago, { now }).map((o) => o.date), ["2026-12-12"]);
+  const windham = "<p>Windham's tubing park is set to open Dec 19, tentatively.</p>";
+  assert.equal(findPastPlannedOpenings(windham, { now }).length, 0);
+  assert.equal(findPastPlannedOpenings(windham, { now: new Date("2026-12-20T16:00:00Z") }).length, 1);
+  assert.equal(findPastPlannedOpenings("<p>The Tubing Park is tentatively scheduled to open December 19th.</p>", { now: new Date("2026-12-20T16:00:00Z") }).length, 1);
+  // Moved lines flag only the new date, once it passes.
+  const moved = "<li>Opening day is now planned for Friday, Dec 18, weather permitting (moved from Dec 12; read Dec 13)</li>";
+  assert.equal(findPastPlannedOpenings(moved, { now }).length, 0);
+  assert.equal(findPastPlannedOpenings(moved, { now: new Date("2026-12-19T16:00:00Z") })[0].date, "2026-12-18");
+  // Yearless dates take the nearest year: Jan 2 read in December is next year.
+  assert.equal(findPastPlannedOpenings("<p>Opening day is planned for Jan 2.</p>", { now }).length, 0);
+  assert.equal(findPastPlannedOpenings("<p>Opening day is planned for Jan 2, 2026.</p>", { now }).length, 1);
+});
+
+test("G19: ranges, past tense, outcomes and non-opening schedules are not planned openings", async () => {
+  const { findPastPlannedOpenings } = await import("./content-freshness.mjs");
+  const now = new Date("2026-12-20T16:00:00Z");
+  for (const html of [
+    "<p>Snow tubing: scheduled Dec 18 to Mar 21 at the Clubhouse.</p>",
+    "<p>Tubing is scheduled to open Dec 18–Jan 3 on weekends.</p>",
+    "<p>Tubing is scheduled to open Dec 18-21 for the holidays.</p>",
+    "<p>Winter lifts were scheduled to open Saturday, November 28.</p>",
+    "<p>Opening day was planned for Dec 12, then postponed by rain.</p>",
+    "<p>Opening day is planned for Dec 12; it opened Dec 12.</p>",
+    "<p>The parade is scheduled for Nov 26 at 8:30 a.m.</p>"
+  ]) assert.equal(findPastPlannedOpenings(html, { now }).length, 0, html);
+});
+
+test("G19: an entity apostrophe does not cut the planned-opening sentence", async () => {
+  const { findPastPlannedOpenings } = await import("./content-freshness.mjs");
+  const [hit] = findPastPlannedOpenings("<p>Windham&#39;s tubing park is set to open Dec 19, tentatively.</p>", { now: new Date("2026-12-20T16:00:00Z") });
+  assert.match(hit.excerpt, /^Windham's tubing park is set to open Dec 19/);
+});
+
+test("G19 review c1: hedges still flag; reopening and short weekdays count", async () => {
+  const { findPastPlannedOpenings } = await import("./content-freshness.mjs");
+  const now = new Date("2026-12-20T16:00:00Z");
+  for (const html of [
+    "<p>Opening is scheduled for Dec 12 but could be delayed by warm weather.</p>",
+    "<p>Opening day is planned for Dec 12 unless it is postponed.</p>",
+    "<p>Reopening is planned for Dec 12.</p>",
+    "<p>Opening day is planned for Sat, Dec 12.</p>"
+  ]) assert.equal(findPastPlannedOpenings(html, { now }).length, 1, html);
+});
+
+test("G19 review c1: 'Opened early: set for Mon, Nov 23' already says what happened", async () => {
+  const { findPastPlannedOpenings } = await import("./content-freshness.mjs");
+  assert.equal(findPastPlannedOpenings("<p>Opened early: set for Mon, Nov 23, nearly two weeks ahead of target.</p>", { now: new Date("2026-12-13T16:00:00Z") }).length, 0);
+  assert.equal(findPastPlannedOpenings("<p>Opening day is scheduled for Fri, Dec 4, 2026, conditions permitting.</p>", { now: new Date("2026-12-13T16:00:00Z") }).length, 1);
+});
