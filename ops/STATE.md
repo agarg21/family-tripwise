@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-13 transactions=14
-run: {id: 2026-12-13T23:04:19Z, started_at: 2026-12-13T23:04:19Z}
+today: 2026-12-13 transactions=15
+run: none
 last_public_release: 86afb39d 12-13 22:3xZ G13 New Yorker separate-bedroom row (live); before: 7a1bd7a9 G19 tile
 active: {id: G13-legoland-lead, branch: q/G13-legoland-lead (287ef715), next: release only after a persona PASS or an owner ruling; see hold}
 
@@ -31,6 +31,6 @@ active: {id: G13-legoland-lead, branch: q/G13-legoland-lead (287ef715), next: re
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 of 116 in 12-13 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-13 23:0xZ G16 trend flag t-e370a11194 closed (no page change): KPBS video-games-for-families piece is a lifestyle feature, no visitor event. flags.json empty, no deal flags. NEXT: NYE re-search Dec 14; Mon audit; LEGOLAND lead waits on owner.
 - 12-13 20:0xZ G16 trend flags closed (no page change): Chicago first-snow forecast (weather), Disney toy sort/Snowball Express (charity), Goodwill Holly Hill store (retail). flags.json empty. NEXT: NYE re-search Dec 14; Mon audit; LEGOLAND lead waits on owner.
 - 12-13 19:0xZ G19 persona P2 (live 7a1bd7a9): resort 'No lift count today' tile showed 'Posted opening: <past date> (target ...)' for weeks (16 pages); now only 7 days after the date, reading 'Was set to open ...' (Caberfae only today). Integrity PASS_WITH_P3, persona 3.83 (D28, clarity 4 each), design c2 4.0 PASS_WITH_P3. 3 new trend flags landed mid-run (next run). NEXT: trend flags; NYE re-search Dec 14; Mon audit.
-- 12-13 18:0xZ G13 audit step 2 (live 146df34e): LV where-to-stay glance lead ('taxes, resort fees, parking not shown') and SA family-hotels evidence line ('read Oct 23–Dec 8') now ≤30 words; LV long-paragraph signal cleared; SA still has the shared q18-basis line (batch needs approval). Integrity PASS_WITH_P3, persona LV 3.92/SA 4.0 (guide bar, clarity 4 each), design 4.0/4.0 PASS_WITH_P3. NEXT: NYE re-search Dec 14; Mon audit.
