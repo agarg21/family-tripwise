@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-13 transactions=13
-run: {id: 2026-12-13T22:04Z, started_at: 2026-12-13T22:04Z}
-last_public_release: 7a1bd7a9 12-13 19:5xZ G19 posted-opening tile line 7-day window + past tense (live); before: 146df34e G13 LV/SA lines
+today: 2026-12-13 transactions=14
+run: none
+last_public_release: 86afb39d 12-13 22:3xZ G13 New Yorker separate-bedroom row (live); before: 7a1bd7a9 G19 tile
 active: {id: G13-legoland-lead, branch: q/G13-legoland-lead (287ef715), next: release only after a persona PASS or an owner ruling; see hold}
 
 ## Holds (what, unblock)
