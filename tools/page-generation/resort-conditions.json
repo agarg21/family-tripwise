@@ -228,8 +228,8 @@
       ],
       "plan": [
         {
-          "label": "Opening day",
-          "text": "Mount Snow's pages we read don't give a winter opening date yet; check its lift and terrain status before you drive.",
+          "label": "Lift hours",
+          "text": "Mount Snow's Winter 2026-27 hours page gives lift hours but no opening date (read Dec 13). Nitro Express runs 9 a.m. to 4 p.m. weekdays, from 8 a.m. weekends and holidays. For lifts open today, check its lift and terrain status.",
           "source": "hours"
         },
         {
@@ -284,7 +284,8 @@
       "sources": {
         "hours": {
           "label": "Mount Snow hours of operation",
-          "url": "https://www.mountsnow.com/explore-the-resort/about-the-resort/hours-of-operation.aspx"
+          "url": "https://www.mountsnow.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "read": "2026-12-13"
         },
         "first-timers": {
           "label": "Mount Snow first-timer lessons",
@@ -468,9 +469,9 @@
       "plan": [
         {
           "label": "Opening day",
-          "text": "Windham's home page says its tentative opening day is Sat, Dec 12 (read Dec 6, when it showed 0 of 12 lifts and 0 of 60 trails open). Tentative means the date can move with weather; check before you drive.",
+          "text": "Windham's home page now says its tentative opening day is Sat, Dec 19 (read Dec 13; it had said Dec 12). Tentative means the date can move with weather; check before you drive.",
           "source": "home",
-          "until": "2026-12-12"
+          "until": "2026-12-19"
         },
         {
           "label": "Tickets",
@@ -551,7 +552,7 @@
         "home": {
           "label": "Windham home page",
           "url": "https://www.windhammountainclub.com/",
-          "read": "2026-12-06"
+          "read": "2026-12-13"
         },
         "first-timers": {
           "label": "Windham kids' lessons",
@@ -578,15 +579,15 @@
           "url": "https://www.windhammountainclub.com/tubing-park/"
         }
       },
-      "status_note": "Windham's home page showed 0 of 12 lifts and 0 of 60 trails open, with a tentative Dec 12 opening day",
+      "status_note": "Windham's home page showed 0 of 9 lifts and 0 of 54 trails open, with a tentative Dec 19 opening day",
       "status_lifts_open": 0,
-      "status_read": "2026-12-06",
+      "status_read": "2026-12-13",
       "opening": {
-        "date": "2026-12-12",
+        "date": "2026-12-19",
         "source": "home page",
-        "read": "2026-12-06",
-        "text": "Windham's home page says \"Winter 26/27 Tentative Opening Day is December 12th!\" A tentative date can move with weather; lifts and trails for the day are not posted.",
-        "when": "Sat, Dec 12 (tentative, can move with weather)",
+        "read": "2026-12-13",
+        "text": "Windham's home page says \"Winter 26/27 Tentative Opening Day: December 19th.\" A tentative date can move with weather; lifts and trails for the day are not posted.",
+        "when": "Sat, Dec 19 (tentative, can move with weather)",
         "target": true
       }
     },

@@ -155,8 +155,8 @@ test("source footers never stack two read dates; undated lists keep the plain re
 test("Windham: public tickets, under-7 and tubing prices dated, tentative opening date, no adult price, two cams named", () => {
   const html = visible(resortPage("windham", resortData(), "2026-11-15"));
   assert.doesNotMatch(html, /too old to show/);
-  // Home page read Dec 6: "Tentative Opening Day is December 12th" stays a target, never a firm date.
-  assert.match(html, /Not open yet\s+Opens Sat, Dec 12 \(tentative, can move with weather\)/);
+  // Home page read Dec 13: "Tentative Opening Day: December 19th" (moved from Dec 12) stays a target, never a firm date.
+  assert.match(html, /Not open yet\s+Opens Sat, Dec 19 \(tentative, can move with weather\)/);
   assert.match(html, /Kids&#39; ticket and tubing prices on Windham Mountain's pages, read Nov 15/);
   assert.match(html, /\$45 a ticket/);
   assert.match(html, /\$55 a ticket \(one rider\) for a 2-hour session/);
@@ -184,7 +184,7 @@ test("feed wiring: feed keys and cam names map to our resorts (hunter-mountain r
   assert.doesNotMatch(visible(drawnRead("hunter-mountain", data, "2026-11-22", f, now).card), /lifts? open on/, "no lift-count chip without a status-page count");
   // With no opening date and no code read yet, the dated status note leads (synthetic Nov 25 record: no live read then).
   const noOpen = { ...data, resorts: { ...data.resorts, windham: { ...data.resorts.windham, opening: undefined, status_read: "2026-11-25" } } };
-  assert.match(visible(drawnRead("windham", noOpen, "2026-11-25", { resorts: {} }, new Date("2026-11-25T15:30:00Z")).card), /No lifts open when we checked Nov\s25[^]*0 of 12 lifts and 0 of 60 trails open/);
+  assert.match(visible(drawnRead("windham", noOpen, "2026-11-25", { resorts: {} }, new Date("2026-11-25T15:30:00Z")).card), /No lifts open when we checked Nov\s25[^]*0 of 9 lifts and 0 of 54 trails open/);
   assert.match(visible(drawnRead("hunter-mountain", data, "2026-11-16", { resorts: { hunter: { ...f.resorts.hunter, read_at: "2026-11-16T15:10:00Z" } } }, new Date("2026-11-16T15:30:00Z")).card), /Fair on cams/);
   assert.match(visible(dh.card), /No lift count today[\s\S]*Open lifts: see its\s+snow report/, "a status read over 7 days old does not lead");
 });
