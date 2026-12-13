@@ -8635,7 +8635,7 @@
       ],
       "hero_position": "50% 52%",
       "hero_narrow": true,
-      "answer_note": "estimate for the {n} priced outings; some are starting prices. Excludes McCormick rink skate rental, Museum of Science and Industry entry.",
+      "answer_note": "estimate for the {n} priced outings, some starting prices. Not counted: McCormick skate rental, Griffin Museum entry.",
       "table_note": "Estimates, not quotes; we don't know whether tax or fees are added.",
       "answer_free_limit": 4,
       "snow_links": [
@@ -9147,7 +9147,7 @@
       "short": "Las Vegas",
       "card": "holidays-las-vegas",
       "party": "2 adults + 2 kids, ages 4 and 8",
-      "answer_note": "estimate; $12 is the garden's $3 entry for 4, and $120 is the rink's $30 starting fee for 4, before taxes and fees.",
+      "answer_note": "estimate before taxes and fees: Ethel M's garden ($3 a person) to the Oasis rink (from $30 a person).",
       "check_note": "The Bass Pro Shops dates come from the chain's 2026 announcement (read Nov 9) and the Las Vegas store page (read Nov 10). The Magical Forest's single-ticket price wasn't on a page we could read.",
       "table_note": "Estimates, not quotes; taxes, fees or parking may be added, see each card.",
       "also": {

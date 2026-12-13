@@ -1016,3 +1016,18 @@ test("paid_mode_min: only Boston needs 2 priced outings; other cities keep paid 
     for (const slug of ["boston", "chicago", "las-vegas", "new-york-city", "orlando", "san-antonio", "san-diego", "washington-dc"]) assert.doesNotMatch(holidayCityPage(slug, undefined, day), /, : ≈/, `${slug} ${day}`);
   }
 });
+
+test("G13 (12-13): the answer figure stays at 30 words or fewer on every city page (Chicago and Las Vegas notes were 32 and 34)", () => {
+  let checked = 0;
+  for (const slug of Object.keys(data.cities)) {
+    for (const day of ["2026-12-13", "2026-12-20"]) {
+      const fig = holidayCityPage(slug, data, day).match(/<p class="holiday-answer-figure">[\s\S]*?<\/p>/);
+      if (!fig) continue;
+      checked++;
+      const words = fig[0].replace(/<[^>]+>/g, " ").replace(/&[a-z#0-9]+;/g, "x").trim().split(/\s+/).length;
+      assert.ok(words <= 30, `${slug} ${day}: ${words} words`);
+    }
+  }
+  assert.ok(checked >= 6, `only ${checked} answer figures found`);
+  assert.match(holidayCityPage("chicago", data, "2026-12-13"), /Not counted: McCormick skate rental, Griffin Museum entry\./);
+});
