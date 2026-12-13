@@ -41,10 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "lafd358a5db11": "2026-12-13T01:00Z",
-    "tf2eb6d808314": "2026-12-13T01:00Z",
-    "l438b70d2ed42": "2026-12-13T01:00Z",
-    "t5b53113ae6e7": "2026-12-13T01:00Z",
     "l25039a014989": "2026-12-13T03:00Z",
     "t1944738a7fc4": "2026-12-13T03:00Z",
     "l1484e79be565": "2026-12-13T03:00Z",
@@ -512,9 +508,12 @@
     "l68e68275499c": "2026-12-18T00:00Z",
     "t625162939d06": "2026-12-18T00:00Z",
     "lfa840f0cb8e0": "2026-12-18T00:00Z",
-    "tb2ad19088b7e": "2026-12-18T00:00Z"
+    "tb2ad19088b7e": "2026-12-18T00:00Z",
+    "l022c88dbf070": "2026-12-18T01:00Z",
+    "t04e509aca682": "2026-12-18T01:00Z"
   },
   "recent": [
+    {"k":"022c88dbf070","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/thousands-of-asian-new-yorkers-attend-rallies-and-vigils-for-slain-chef-jie-cai-liang","h":"Thousands of Asian New Yorkers attend rallies and vigils for slain chef Jie Cai Liang","p":"2026-12-13T01:15Z","fs":"2026-12-13T01:33Z","t":"2026-12-13T01:15Z","s":7,"g":{"fit":["city:New York City","family:family"],"novelty":["new","2026","published<24h"],"actionable":["date:dec. 12"]},"f":"t-24e1f25dab","pr":"normal"},
     {"k":"a22a9dd2c9bb","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/12/orlando-holiday-events-canceled-sunday-due-to-weather-concerns/","h":"Orlando holiday events canceled Sunday due to weather concerns","p":"2026-12-12T23:59Z","fs":"2026-12-13T00:04Z","t":"2026-12-12T23:59Z","s":5,"g":{"fit":["city:Orlando","topic:holiday"],"novelty":["published<24h"],"actionable":["date:sunday"]}},
     {"k":"c384ed9e9ff0","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/christmas-wards-toy-drive/","h":"Chicago families receive gifts through Christmas in the Wards event","p":"2026-12-12T23:39Z","fs":"2026-12-13T00:04Z","t":"2026-12-12T23:39Z","s":7,"g":{"fit":["city:Chicago","family:families","topic:christmas"],"novelty":["published<24h"],"actionable":["date:friday"]},"f":"t-949dc0e3fb","pr":"normal"},
     {"k":"37cedd2b71f8","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/harmony-high-school-band-london-new-years-day-parade/74684364","h":"Harmony High School marching band preparing to perform in London's New Year's Day Parade","p":"2026-12-12T23:22Z","fs":"2026-12-13T00:04Z","t":"2026-12-12T23:22Z","s":6,"g":{"fit":["city:Orlando (local outlet)","topic:parade"],"novelty":["new","published<24h"],"actionable":["place:london's new year's day parade"]},"e":["london's new year's day parade"]},
@@ -538,7 +537,6 @@
     {"k":"f885b4a3371b","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/weather/2026/12/12/cold-front-to-bring-gusty-winds-and-sharp-temperature-drop/","h":"Cold Front to Bring Gusty Winds and Sharp Temperature Drop","p":"2026-12-12T12:03Z","fs":"2026-12-12T13:04Z","t":"2026-12-12T12:03Z","s":7,"g":{"fit":["city:San Antonio","topic:holiday"],"novelty":["first","published<24h"],"actionable":["date:saturday"]},"f":"t-d87931d40d","pr":"normal"},
     {"k":"4a4437f972ce","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/scandinave-spa-mont-tremblant-nordic-spa-nyc/","h":"North America's very first Nordic spa sits beside a frozen Laurentian river just 3 hours from NYC— with silent pine-for…","p":"2026-12-12T10:00Z","fs":"2026-12-12T13:04Z","t":"2026-12-12T10:00Z","s":6,"g":{"fit":["city:New York City","topic:snow"],"novelty":["first","published<24h"],"actionable":[]}},
     {"k":"db486426b25e","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/conway-scenic-railroad-winter-mountaineer-dome-train/","h":"This vintage 1950s glass dome train winds through a frozen New England mountain notch near NYC — with panoramic glass-r…","p":"2026-12-12T10:00Z","fs":"2026-12-12T13:04Z","t":"2026-12-12T10:00Z","s":6,"g":{"fit":["city:New York City","topic:snow"],"novelty":["new","published<24h"],"actionable":[]}},
-    {"k":"c1cf94782275","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/12/cibolo-church-hosts-annual-bethlehem-village/","h":"Cibolo church hosts annual Bethlehem Village","p":"2026-12-12T02:12Z","fs":"2026-12-12T07:04Z","t":"2026-12-12T02:12Z","s":5,"g":{"fit":["city:San Antonio (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:this weekend","place:bethlehem village"]},"e":["bethlehem village"]},
-    {"k":"9e8f2da08fc8","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/misfit-island-christmas-lights-spectacular-on-long-island-raises-money-for-charity/","h":"\"Misfit Island Christmas Lights Spectacular\" on Long Island raises money for charity","p":"2026-12-12T00:37Z","fs":"2026-12-12T01:04Z","t":"2026-12-12T00:37Z","s":7,"g":{"fit":["city:New York City","topic:christmas lights,holiday,light display"],"novelty":["new","published<24h"],"actionable":["place:misfit island christmas lights spectacular"]},"b":["crowds"],"e":["misfit island christmas lights spectacular","long island"],"f":"t-8ca6664388","pr":"normal"}
+    {"k":"c1cf94782275","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/12/cibolo-church-hosts-annual-bethlehem-village/","h":"Cibolo church hosts annual Bethlehem Village","p":"2026-12-12T02:12Z","fs":"2026-12-12T07:04Z","t":"2026-12-12T02:12Z","s":5,"g":{"fit":["city:San Antonio (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:this weekend","place:bethlehem village"]},"e":["bethlehem village"]}
   ]
 }

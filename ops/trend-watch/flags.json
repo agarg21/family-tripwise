@@ -117,6 +117,41 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-24e1f25dab",
+      "city": "New York City",
+      "title": "Thousands of Asian New Yorkers attend rallies and vigils for slain chef Jie Cai Liang",
+      "links": [
+        {
+          "outlet": "Gothamist",
+          "url": "https://gothamist.com/news/thousands-of-asian-new-yorkers-attend-rallies-and-vigils-for-slain-chef-jie-cai-liang",
+          "published": "2026-12-13T01:15Z"
+        }
+      ],
+      "first_seen": "2026-12-13T01:33Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:family"
+        ],
+        "novelty": [
+          "new",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:dec. 12"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "new",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
