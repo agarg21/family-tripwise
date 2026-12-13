@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-13 transactions=9
-run: {id: 2026-12-13T16:06:36Z, started_at: 2026-12-13T16:06:36Z}
-last_public_release: d3535329 12-13 15:3xZ G16 Orlando Christmas: SeaWorld Dinner with Santa $ (live); before: ef71598d G13 NYC rooms FAQ facts
+today: 2026-12-13 transactions=10
+run: none
+last_public_release: 287b1b82 12-13 16:5xZ G19 past planned-opening QA + Mt Bachelor stale opening line (live); before: d3535329 SeaWorld Dinner with Santa
 active: {id: G13-legoland-lead, branch: q/G13-legoland-lead (287ef715), next: release only after a persona PASS or an owner ruling; see hold}
 
 ## Holds (what, unblock)
@@ -31,6 +31,6 @@ active: {id: G13-legoland-lead, branch: q/G13-legoland-lead (287ef715), next: re
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 of 116 in 12-13 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-13 16:0xZ G19 past planned-opening QA (live 287b1b82): seo-qa now errors on a planned/scheduled/tentative opening date that has passed (+7-day WARN); it caught Mt Bachelor 'scheduled for Fri, Dec 4' (now a dated Nov 17 observation pointing to the conditions report). Integrity PASS_WITH_P3 c2, persona 4.0 c2, design 4.0. New trend flag landed mid-run (next run). NEXT: trend flag; Chicago/Windham opening re-reads before Dec 19/20 (HOLDS).
 - 12-13 15:0xZ G16 trend flags: t-753f9ccfac (Orlando Christmas Day restaurants listicle) -> SeaWorld upgrades page read Dec 13: no Christmas Day meal confirmed; Dinner with Santa priced on the Orlando Christmas card ($44/$19.99 3-9, ~$128 for 4, hides when stale), live d3535329. t-0b55b94fa4 (Lake George ranking) closed: out-of-city listicle. Integrity PASS_WITH_P3, persona 4.0 PASS, design 4.0 PASS_WITH_P3. NEXT: NYE re-search Dec 14; Mon audit.
 - 12-13 14:0xZ Muse 12-13 answered (no P0-P2 fix open): sitemap complete (164 URLs incl. Boston/DC rooms; 25 priority URLs are ended deals off-sitemap by D46 #5), Google last read it Dec 7 -> ask A2 resubmit; /deals/ unpriced card is a collapsed <details>; Chicago opening line fixed in 2ae85bc2b. NEXT: NYE re-search Dec 14; Mon audit.
-- 12-13 13:0xZ G13 audit rank 8 NYC family hotel rooms (live ef71598d): 7 hotel FAQs read Dec 13 (docs/research/nyc-room-setups-faq-2026-12-13.md) fill crib/breakfast/connecting on New Yorker, Empire, Kimberly, NU, Fifty, Paramount (Generator chain FAQ), Radio City; nightly fees in 3 catches; generator takes source3. Integrity PASS c2, persona 4.08 PASS, design 4.0 PASS_WITH_P3. NEXT: answer Muse 12-13 (posted); NYE re-search Dec 14.
