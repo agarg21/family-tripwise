@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-13 transactions=8
-run: {id: 2026-12-13T14:04:21Z, started_at: 2026-12-13T14:04:21Z}
+run: none
 last_public_release: ef71598d 12-13 13:5xZ G13 NYC family hotel rooms: 7 hotel FAQ facts (crib/breakfast/connecting, fees) (live); before: 43302dd9 G05 Dec 14 queue
 active: {id: G13-legoland-lead, branch: q/G13-legoland-lead (287ef715), next: release only after a persona PASS or an owner ruling; see hold}
 
@@ -13,7 +13,7 @@ active: {id: G13-legoland-lead, branch: q/G13-legoland-lead (287ef715), next: re
 - Dated holds and re-reads: ops/HOLDS.md. Elf Experience NYC: ticket $ not on official site (Dec 7 copy); re-read elftheexperience.com from Dec 15. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
 - Each run, at claim (step 3): if https://familytripwise.com/release.json sha is newer than last_public_release (owner-session releases skip STATE), record it in the claim commit.
 - Each run, before any ops commit: `node --test tools/ops-state.test.mjs` (QUEUE ≤12 KB; trim finished history, don't append).
-- Muse 12-11 + 12-12 answered (reviews/responses/2026-12-1[12]-response.md; asks A1/O55/O56 open). Size rule: holds-due prints headroom; a file under 10% left is trimmed in that run's ops commit (OWNER exempt until O55). Until O55: no new OWNER lines; owner asks go in that day's response "Asks".
+- Muse 12-11..12-13 answered (reviews/responses/; asks A1/A2 sitemap resubmit/O55/O56 open; if Dec 21 snapshot still 121 indexed, re-raise A2). Size rule: holds-due prints headroom; a file under 10% left is trimmed in that run's ops commit (OWNER exempt until O55). Until O55: no new OWNER lines; owner asks go in that day's response "Asks".
 - P3 fixes (one per run): Christmas single dates done (30ea48e8); Crayola Thanksgiving already self-drops (until Nov 27); Six Flags GA Good to know merged (c299b84d; P3s: no test for the no-watch branch, 'so check Santa photos' wording); SD jungle-bells/wild-holidays observed_on Nov 1 older than any source (separate item: shifts clocks); BF soonest label "Earliest posted deadline" vs earlier unpriced line (persona P3: "Earliest priced deadline"). Ended deal pages: <title>/og:title ended marker; 4 v1 cruise ended pages onto the O54 template; one h1 label.
 - /this-week/: first run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: Six Flags GA P2s; LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
@@ -31,6 +31,6 @@ active: {id: G13-legoland-lead, branch: q/G13-legoland-lead (287ef715), next: re
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 of 116 in 12-13 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-13 14:0xZ Muse 12-13 answered (no P0-P2 fix open): sitemap complete (164 URLs incl. Boston/DC rooms; 25 priority URLs are ended deals off-sitemap by D46 #5), Google last read it Dec 7 -> ask A2 resubmit; /deals/ unpriced card is a collapsed <details>; Chicago opening line fixed in 2ae85bc2b. NEXT: NYE re-search Dec 14; Mon audit.
 - 12-13 13:0xZ G13 audit rank 8 NYC family hotel rooms (live ef71598d): 7 hotel FAQs read Dec 13 (docs/research/nyc-room-setups-faq-2026-12-13.md) fill crib/breakfast/connecting on New Yorker, Empire, Kimberly, NU, Fifty, Paramount (Generator chain FAQ), Radio City; nightly fees in 3 catches; generator takes source3. Integrity PASS c2, persona 4.08 PASS, design 4.0 PASS_WITH_P3. NEXT: answer Muse 12-13 (posted); NYE re-search Dec 14.
 - 12-13 12:0xZ G13 audit rank 22 LEGOLAND passes lead: built + reviewed on q/G13-legoland-lead (287ef715); not released (persona 3.93 on shareability; see hold). Integrity PASS_WITH_P3 c2, design 4.0 PASS_WITH_P3 c2, tests exit 0, seo-qa 0, browser-check 0. NEXT: Muse 12-13 when posted; owner ruling on the hold; NYE re-search Dec 14.
-- 12-13 11:0xZ G05 sweep: /this-week/ unchanged at 06 ET; Dec 14 queue 2 entries (Grand Central train show, SEA LIFE Orlando Animal Crossing; no 3rd verified item, SA River Walk lights already on SA holiday page, not filler). Orlando post cost now adults $29 ($41 walk-up), kids 2-12 need a child ticket (price not listed). Live 43302dd9. Integrity PASS_WITH_P3; persona c1 Orlando 3.87 (P2 cost) -> c2 4.13 overall PASS; design 4.0 PASS_WITH_P3. NEXT: Muse 12-13 when posted; G13 audit step 2.
