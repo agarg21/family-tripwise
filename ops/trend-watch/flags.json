@@ -1,51 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-c5d41e3b38",
-      "city": "Orlando",
-      "title": "Orlando pauses Lake Eola holiday events for severe weather",
-      "links": [
-        {
-          "outlet": "WESH 2 (local news)",
-          "url": "https://www.wesh.com/article/orlando-pauses-sunday-holiday-events-lake-eola-park-severe-weather-threat/74684174",
-          "published": "2026-12-12T16:11Z"
-        },
-        {
-          "outlet": "News 6 ClickOrlando (local news)",
-          "url": "https://www.clickorlando.com/news/local/2026/12/12/orlando-holiday-events-canceled-sunday-due-to-weather-concerns/",
-          "published": "2026-12-12T23:59Z"
-        },
-        {
-          "outlet": "WFTV 9 (local news)",
-          "url": "https://www.wftv.com/news/local/lake-eola-park-cancels-all-sunday-holiday-events-due-severe-weather/PQ4FWKVXABGNXIP2WQQWW4S4EE/",
-          "published": "2026-12-13T15:18Z"
-        }
-      ],
-      "first_seen": "2026-12-12T17:04Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "topic:holiday"
-        ],
-        "novelty": [
-          "published<24h"
-        ],
-        "momentum": [
-          "outlets:3"
-        ],
-        "actionable": [
-          "date:sunday",
-          "place:lake eola park"
-        ]
-      },
-      "matched_terms": [
-        "holiday"
-      ],
-      "score": 8,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
