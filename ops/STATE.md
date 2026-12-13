@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-13 transactions=5
-run: {id: 2026-12-13T10:04Z, started_at: 2026-12-13T10:04Z}
-last_public_release: 58129b49 12-13 10:5xZ G19 weekly resort facts Dec 13 (82 ski pages + hub) (live); before: 43ce49d4 Winter Park
+today: 2026-12-13 transactions=6
+run: none
+last_public_release: 6cad098d 12-13 10:3xZ G13 3 above-fold paragraphs ≤30 words (Busch Fun Card, SD itinerary, London) (live); before: 58129b49 G19 weekly resort facts
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 of 116 in 12-13 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-13 10:0xZ G13 audit ranks 14-16: Busch Fun Card best-for (32→29 words), SD itinerary dates line (33→30), London catch (31→25), meaning kept. Live 6cad098d. Integrity PASS_WITH_P3; persona Busch 4.07, SD 4.08, London 3.75 (clarity ≥4) PASS; design 4.0 PASS_WITH_P3. NEXT: G05 /this-week/ after 06:00 ET; Muse 12-13.
 - 12-13 09:0xZ G19 weekly resort facts (Dec 12 artifact, read Dec 13): 772 facts re-dated; Wisp 4-pack $319 to Dec 17, Jay Peak early-season $99/$79, Stratton free week now Mar 22-28 (Dec 5-11 hand line dated), Killington/Taos/Tamarack/Copper/Greek Peak re-quoted; lapsed Epic/Cyber sales removed. Live 58129b49. Integrity FAIL c1 (P1 Stratton hand line, P2 Wisp value) -> PASS_WITH_P3 c2; persona 3.7/3.9 clarity 4 PASS (guide); design 4.14 PASS_WITH_P3. Saks/Domino/Orlando Shakes/AIC Dec 13 re-reads: nothing new. NEXT: G05 /this-week/ after 06:00 ET; Muse 12-13.
 - 12-13 08:0xZ G19 Winter Park Kids Ski Free (Dec 13 hold): deals page now free kids lift ticket (4-14) with all kids group lessons, book by Feb 28, 2027 (was Nov 30 / multi-week only); kid tile + kids table lead "Free with a kids lesson" (new optional `short` key, Winter Park only). Live 43ce49d4. Reviews: integrity PASS_WITH_P3 (cycle 2), persona 3.75 x3 clarity 4 PASS (guide), design 4.0 PASS_WITH_P3. NEXT: G05 /this-week/ after 06:00 ET; Muse 12-13; other Dec 13 re-reads (Saks, AIC, Orlando Shakes, SD Jingle Jets, Domino).
-- 12-13 07:0xZ G16 trend flags closed (vigil: no fit; Volusia boat parade: past, outside Orlando area). No page change. NEXT: Muse 12-13 when posted; G05 /this-week/ after 06:00 ET; other Dec 13 re-reads (Saks, AIC, Orlando Shakes, SD Jingle Jets, Winter Park).
