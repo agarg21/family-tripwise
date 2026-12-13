@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-13 transactions=7
-run: {id: 2026-12-13T13:07Z, started_at: 2026-12-13T13:07Z}
-last_public_release: 43302dd9 12-13 11:2xZ G05 Dec 14 queue (Grand Central, SEA LIFE Animal Crossing) + Orlando cost basis on /this-week/ (live); before: 6cad098d G13 fold paragraphs
+today: 2026-12-13 transactions=8
+run: none
+last_public_release: ef71598d 12-13 13:5xZ G13 NYC family hotel rooms: 7 hotel FAQ facts (crib/breakfast/connecting, fees) (live); before: 43302dd9 G05 Dec 14 queue
 active: {id: G13-legoland-lead, branch: q/G13-legoland-lead (287ef715), next: release only after a persona PASS or an owner ruling; see hold}
 
 ## Holds (what, unblock)
@@ -31,6 +31,6 @@ active: {id: G13-legoland-lead, branch: q/G13-legoland-lead (287ef715), next: re
 | Pages avg pos ≤20, ≥20 impr. | 5; 51 of 116 in 12-13 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-13 13:0xZ G13 audit rank 8 NYC family hotel rooms (live ef71598d): 7 hotel FAQs read Dec 13 (docs/research/nyc-room-setups-faq-2026-12-13.md) fill crib/breakfast/connecting on New Yorker, Empire, Kimberly, NU, Fifty, Paramount (Generator chain FAQ), Radio City; nightly fees in 3 catches; generator takes source3. Integrity PASS c2, persona 4.08 PASS, design 4.0 PASS_WITH_P3. NEXT: answer Muse 12-13 (posted); NYE re-search Dec 14.
 - 12-13 12:0xZ G13 audit rank 22 LEGOLAND passes lead: built + reviewed on q/G13-legoland-lead (287ef715); not released (persona 3.93 on shareability; see hold). Integrity PASS_WITH_P3 c2, design 4.0 PASS_WITH_P3 c2, tests exit 0, seo-qa 0, browser-check 0. NEXT: Muse 12-13 when posted; owner ruling on the hold; NYE re-search Dec 14.
 - 12-13 11:0xZ G05 sweep: /this-week/ unchanged at 06 ET; Dec 14 queue 2 entries (Grand Central train show, SEA LIFE Orlando Animal Crossing; no 3rd verified item, SA River Walk lights already on SA holiday page, not filler). Orlando post cost now adults $29 ($41 walk-up), kids 2-12 need a child ticket (price not listed). Live 43302dd9. Integrity PASS_WITH_P3; persona c1 Orlando 3.87 (P2 cost) -> c2 4.13 overall PASS; design 4.0 PASS_WITH_P3. NEXT: Muse 12-13 when posted; G13 audit step 2.
-- 12-13 10:0xZ G13 audit ranks 14-16: Busch Fun Card best-for (32→29 words), SD itinerary dates line (33→30), London catch (31→25), meaning kept. Live 6cad098d. Integrity PASS_WITH_P3; persona Busch 4.07, SD 4.08, London 3.75 (clarity ≥4) PASS; design 4.0 PASS_WITH_P3. NEXT: G05 /this-week/ after 06:00 ET; Muse 12-13.
