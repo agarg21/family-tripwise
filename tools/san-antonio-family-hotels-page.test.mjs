@@ -61,7 +61,7 @@ test("publishes one canonical 12-hotel San Antonio comparison", () => {
   }
   assert.doesNotMatch(html, /planning band|planning ceiling|planning range/);
   assert.doesNotMatch(html, /approximate total nightly price|rough total nightly price/);
-  assert.match(html, /Official hotel pages:<\/strong> 9 of 12 read October 23 to December 8, 2026; each card dates its own\./);
+  assert.match(html, /Official hotel pages:<\/strong> 9 of 12 read Oct 23–Dec 8; each card dates its own\./);
   assert.match(html, /Online-review sample:<\/strong> July 26, 2026 \(older, not re-read\)/);
   assert.equal((html.match(/class="hotel-facts-date"/g) || []).length, 12);
   assert.match(html, /Official facts last read September 5, 2026 \(Hyatt pages block automated reading\)/);

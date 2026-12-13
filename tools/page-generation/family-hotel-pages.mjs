@@ -2050,7 +2050,7 @@ const sanDiegoStayAreaGlance = (today = sanDiegoToday) => stayAreaGlance({ key: 
 const newYorkCityStayAreaGlance = (today = nycToday) => stayAreaGlance({ key: "new-york-city", hotels: newYorkCityFamilyHotels, city: nycCity, seenLong: nycSeenLong, areas: newYorkCityStayAreas, rooms: true }, today);
 // Chicago: destination charges at Embassy Suites and Sable are in the record (chicagoExtras); the lead line says "fees" to stay ≤30 words (G13 12-10).
 const chicagoStayAreaGlance = (today = q18Today) => stayAreaGlance({ key: "chicago", hotels: chicagoFamilyHotels, city: chicagoCity, seenLong: chicagoSeenLong, areas: chicagoStayAreas, extraNote: "taxes, parking, fees may be extra", rooms: true }, today);
-const lasVegasStayAreaGlance = (today = q18Today) => stayAreaGlance({ key: "las-vegas", hotels: lasVegasFamilyHotels, city: lasVegasCity, seenLong: lasVegasSeenLong, areas: lasVegasStayAreas, extraNote: "taxes, resort fees and parking may be extra", rooms: true }, today);
+const lasVegasStayAreaGlance = (today = q18Today) => stayAreaGlance({ key: "las-vegas", hotels: lasVegasFamilyHotels, city: lasVegasCity, seenLong: lasVegasSeenLong, areas: lasVegasStayAreas, extraNote: "taxes, resort fees, parking not shown", rooms: true }, today);
 
 function sanAntonioFamilyHotelPage(today = q18Today) {
   const hotels = sanAntonioFamilyHotels;
@@ -2167,7 +2167,7 @@ ${city.glance(hotels, [
         <p><a class="text-link" href="./san-antonio-with-kids.html">Compare San Antonio stay areas before choosing a property</a></p>
       </section>
       <section class="container trust-panel" aria-label="Information freshness">
-        <p><strong>Official hotel pages:</strong> 9 of 12 read October 23 to December 8, 2026; each card dates its own. <strong>Online-review sample:</strong> July 26, 2026 (older, not re-read). ${liveFour ? `<strong>Google family prices seen:</strong> ${sanAntonioSeenLong}.` : "No current family price shown."}</p>
+        <p><strong>Official hotel pages:</strong> 9 of 12 read Oct 23–Dec 8; each card dates its own. <strong>Online-review sample:</strong> July 26, 2026 (older, not re-read). ${liveFour ? `<strong>Google family prices seen:</strong> ${sanAntonioSeenLong}.` : "No current family price shown."}</p>
       </section>
       <section id="hotel-comparison" class="band" data-glance-first>
         <div class="container">

@@ -32,7 +32,7 @@ test("every unique room, water, rest and historical-price limit remains", () => 
   assert.match(html, /Room-rest notice checked September 22, 2026/);
   assert.match(html, /five entry wristbands per room/);
   assert.match(html, /Older samples are no longer shown because their stays have passed/);
-  assert.match(html, /Official hotel pages:<\/strong> 9 of 12 read October 23 to December 8, 2026/);
+  assert.match(html, /Official hotel pages:<\/strong> 9 of 12 read Oct 23–Dec 8/);
 });
 
 test("existing native card links and keyboard region keep their stable targets", () => {

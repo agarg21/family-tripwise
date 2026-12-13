@@ -97,7 +97,7 @@ test("the Las Vegas stay cost glance sits under the page top and repeats the are
       const head = section.match(new RegExp(`<span>${area.replace(/[/]/g, "\\/")}</span>\\s*<strong class="area-hotel-from">([^<]+)</strong>`))?.[1];
       assert.equal(figure.replace("From", "from"), head, area);
     }
-    assert.match(glance, /Family of 4 \(2 adults \+ kids 5 and 8\), Fri–Sun, Jan 22–24, 2027 \(estimate for all 4 guests; taxes, resort fees and parking may be extra\)/);
+    assert.match(glance, /Family of 4 \(2 adults \+ kids 5 and 8\), Fri–Sun, Jan 22–24, 2027 \(estimate for all 4 guests; taxes, resort fees, parking not shown\)/);
     assert.match(glance, /<p class="q18-basis">Google Hotels, seen December 2, 2026; ≈ is the Fri–Sat average\. Room size and count not shown: confirm it sleeps 4\. <a/);
     assert.doesNotMatch(glance, /room type not shown|price for 4 guests/);
     assert.match(glance, />All\u00a0\d+\u00a0hotels</);
