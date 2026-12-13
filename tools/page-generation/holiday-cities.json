@@ -2998,6 +2998,13 @@
           "href": "#pastorela-folklorica"
         },
         {
+          "from": "2026-12-12",
+          "until": "2026-12-20",
+          "name": "Snow Day of Play",
+          "text": "Hemisfair, downtown: Sun Dec 20, 4 to 6 p.m., sports-themed holiday games across the park. No price posted; it doesn't promise snow (Hemisfair, read Dec 12).",
+          "href": "#holidays-at-hemisfair"
+        },
+        {
           "from": "2026-12-05",
           "until": "2026-12-31",
           "name": "New Year's Eve",
@@ -3400,6 +3407,10 @@
               "text": "Holiday in the Garden, Yanaguana Garden, Sat Dec 19, 11 a.m. to 3 p.m.: real reindeer, carolers, crafts and treats, per Hemisfair",
               "until": "2026-12-19"
             },
+            {
+              "text": "Snow Day of Play, across Hemisfair, Sun Dec 20, 4 to 6 p.m.: sports-themed holiday activities (moved from October); doesn't promise snow, per Hemisfair",
+              "until": "2026-12-20"
+            },
             "Kids Countdown, Yanaguana Garden, Thu Dec 31, 6 to 8 p.m., counting down at 8 p.m.",
             {
               "text": "Free CelebrateSA party, Thu Dec 31, 6 p.m. to midnight (Parks Foundation, read Dec 8; Hemisfair lists 'Celebrate in Civic' at 8 p.m.); midnight fireworks are loud for small kids",
@@ -3447,7 +3458,7 @@
             }
           ],
           "watch": "No movie times, market hours, ride prices, parking prices or stroller notes posted. Dec 31: Hemisfair lists 'Celebrate in Civic' 8 p.m. to midnight (first come, first served, no outside food); the Parks Foundation lists the party from 6 p.m. Midnight fireworks are loud for small kids.",
-          "observed_on": "2026-11-24",
+          "observed_on": "2026-12-12",
           "sources": [
             {
               "label": "Holidays at Hemisfair page",
