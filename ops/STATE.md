@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-13 transactions=17
-run: {id: 2026-12-14T03:04Z, started_at: 2026-12-14T03:04Z}
-last_public_release: 534a7733 12-14 01:3xZ G13 Miles Rowan first-screen paragraph split (live); before: 86afb39d G13 New Yorker row
+today: 2026-12-13 transactions=18
+run: none
+last_public_release: b7af4c03 12-14 03:3xZ G13 Chicago teens 360 CHICAGO gate + TILT prices (live); before: 534a7733 G13 Miles Rowan
 active: {id: G13-legoland-lead, branch: q/G13-legoland-lead (287ef715), next: release only after a persona PASS or an owner ruling; see hold}
 
 ## Holds (what, unblock)
@@ -31,6 +31,6 @@ active: {id: G13-legoland-lead, branch: q/G13-legoland-lead (287ef715), next: re
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-14 03:0xZ G13 step 2 rank 23 (live b7af4c03): chicago-with-teens 360 CHICAGO cell re-read (tickets page, Dec 13 ET): gate from $35 an adult, online TILT & View from $45 (12+)/$35 child; GA $27/$19 unchanged. Integrity c2 PASS (c1 P2 UTC date), persona 3.92, design 4.0. NEXT: NYE/LEGOLAND CA re-reads after 12:04Z/06:10Z Dec 14 (weekly limit); Mon audit (ET Mon).
 - 12-14 02:0xZ G16 trend flag t-75435e2427 closed (no page change): SD Woodward Animal Center military adoption-fee waiver is a pet-adoption story, no visitor event. flags.json empty, no deal flags. GSC 12-14: 149/189 indexed (from 121). NEXT: NYE re-search Dec 14; Mon audit; LEGOLAND lead waits on owner.
 - 12-14 01:0xZ G13 step 2 rank 17 (live 534a7733): contributors/miles-rowan 36-word first-screen paragraph split in two (same words; test pins <=30). Integrity PASS_WITH_P3, persona 3.67 PASS (D28; A 4/3/4/4, B 4/3/4/4, C 4/3/3/4), design 4.0 PASS_WITH_P3. New trend flag t-75435e2427 (SD military pet adoption) landed mid-run: next run. NEXT: flag; NYE re-search Dec 14; Mon audit.
-- 12-13 23:0xZ G16 trend flag t-e370a11194 closed (no page change): KPBS video-games-for-families piece is a lifestyle feature, no visitor event. flags.json empty, no deal flags. NEXT: NYE re-search Dec 14; Mon audit; LEGOLAND lead waits on owner.
