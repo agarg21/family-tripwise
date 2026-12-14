@@ -843,7 +843,8 @@ export const PASS_BRANDS = [
     compact: true,
     // Persona P2 (11-14): the parks compare over different windows, so each row names its pass price and window.
     row_detail: true,
-    lead: "Each park sells its own pass: New York's runs to January 2, 2028; California's and Florida's last 12 months. When do passes beat day tickets for 2 adults and 2 kids?",
+    payoff_in_box: true,
+    lead: "Passes are per park: New York's runs to Jan 2, 2028; California's and Florida's last 12 months. When do they beat day tickets for 2 adults and 2 kids?",
     // Built from each check's own pays_off_from or computed visit, so a re-price cannot leave the tip stale.
     visit_tip: (mine, today) => {
       const parks = mine.map((c) => ({ c, f: brandFigures(c, today) })).filter((x) => x.f?.k);
@@ -996,7 +997,9 @@ export function brandPage(checks, brand, today = easternDate()) {
     if (!f) return `<li><strong>${place}:</strong> no family-of-4 price from observed figures. ${check}.</li>`;
     const saved = f.without - f.withPass;
     const save = saved > 0 ? `, saving <strong>≈&nbsp;${e(usd(saved))} (${Math.round((saved / f.without) * 100)}%)</strong>` : "";
-    return `<li><strong>${place}, ${e(c.v2.spend_save.unit_short)}:</strong> ≈&nbsp;${e(usd(f.without))} in day tickets vs <strong>≈&nbsp;${e(usd(f.withPass))}</strong> in 4 passes${save}. Seen ${e(longDate(c.observed_on))}. ${check}.</li>`;
+    // payoff_in_box (LEGOLAND, persona P2 12-13): the lead asks when passes beat day tickets, so the box answers it.
+    const payoff = brand.payoff_in_box && f.k ? ` Passes pay off from the ${ordinal(f.k)} visit.` : "";
+    return `<li><strong>${place}, ${e(c.v2.spend_save.unit_short)}:</strong> ≈&nbsp;${e(usd(f.without))} in day tickets vs <strong>≈&nbsp;${e(usd(f.withPass))}</strong> in 4 passes${save}.${payoff} Seen ${e(longDate(c.observed_on))}. ${check}.</li>`;
   };
   const rows = !open.length && ended.length ? ended.map(endedLine).join("") : open.map(noteLine).join("") + (ended.length ? `<li><strong>${ended.some((c) => open.some((o) => parkName(o, brand) === parkName(c, brand))) ? "Earlier offers no longer listed" : "No longer listed"}:</strong> ${ended.map((c) => `<a href="#${e(c.id)}">${e(parkName(c, brand))}</a>`).join(", ")} (last prices we saw, with dates, below).</li>` : "");
 
