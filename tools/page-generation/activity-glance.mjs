@@ -62,7 +62,7 @@ export const activityGlances = {
     checkNote: "the table says what to check for each pick"
   },
   "things-to-do/san-diego-with-teens.html": {
-    lead: "8 San Diego picks for teens, compared by cost, age fit, time, area and rain fit.",
+    lead: "10 San Diego picks for teens, compared by cost, age fit, time, area and rain fit.",
     free: [["the La Jolla coast", "La Jolla Cove / coast"], ["Mission Bay beach time", "Mission Bay beach time"]],
     cost: ["Family of 4 (2 adults, 2 teens 13-16), estimate:", "zoo day ≈ $312, then a free La Jolla coast day; Birch Aquarium instead ≈ $140 online. Tax, fees, parking extra."],
     checkNote: "the table says what to check for each pick"

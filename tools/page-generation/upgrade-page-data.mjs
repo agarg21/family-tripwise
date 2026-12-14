@@ -2980,15 +2980,17 @@ export const teenPages = {
       ["<h1>Things to do in San Diego with teens</h1>", "<h1>Things to Do in San Diego With Teens: Coast, Zoo, Museums and Rainy-Day Plans</h1>"],
       ["<p>Compare coast, zoo, museum, ferry, and weather-backup options by teen interest, route friction, time, and mixed-age fit.</p>", "<p>Family of 4 (2 adults, 2 teens 13-16), tickets-only estimate: La Jolla coast free · SeaWorld from ≈ $240 · San Diego Zoo ≈ $312.</p>"],
       ["<strong>Source note:</strong> Official venue links are below. Age, duration, access, nap, and route labels are Family Tripwise planning estimates; confirm current conditions before going.", "<strong>Source note:</strong> Official links are below. Route and access notes are our planning estimates."],
-      ["<p><strong>Last updated:</strong> July 20, 2026</p>", "<p><strong>Ticket prices checked:</strong> December 4, 2026 (zoo December 7, SeaWorld December 9) <span aria-hidden=\"true\">·</span> <strong>La Jolla Cove, Mission Bay and zoo bus-tour facts checked:</strong> December 8-9, 2026</p>"]
+      ["<p><strong>Last updated:</strong> July 20, 2026</p>", "<p><strong>Ticket prices checked:</strong> December 4, 2026 (zoo December 7, SeaWorld December 9, kayak tour December 13, USS Midway December 14) <span aria-hidden=\"true\">·</span> <strong>La Jolla Cove, Mission Bay and zoo bus-tour facts checked:</strong> December 8-9, 2026</p>"]
     ],
     title: "Things to Do in San Diego With Teens: Coast, Zoo, Museums and Rainy-Day Plans",
-    seoTitle: "Things to Do in San Diego With Teens: 8 Picks by Trip Style", // R1 step 2: <title> ≤60 chars; H1 keeps title
+    seoTitle: "Things to Do in San Diego With Teens: 10 Picks by Trip Style", // R1 step 2: <title> ≤60 chars; H1 keeps title
     description:
-      "Compare San Diego coast, zoo, museum, ferry, and weather-backup options for teens, with route tradeoffs and realistic one- and two-day plans.",
+      "Compare 10 San Diego picks for teens, from sea cave kayaking and the USS Midway to the zoo, with costs and realistic one- and two-day plans.",
     city: "San Diego",
     sources: [
       ["San Diego Zoo tickets", "https://zoo.sandiegozoo.org/tickets"],
+      ["USS Midway Museum tickets", "https://www.midway.org/visit/buy-tickets"],
+      ["Everyday California La Jolla sea cave kayak tour (operator)", "https://www.everydaycalifornia.com/products/kayaking-tours"],
       ["San Diego Zoo plan your visit", "https://zoo.sandiegozoo.org/plan-your-visit"],
       ["San Diego Zoo Guided Bus Tour", "https://zoo.sandiegozoo.org/activities/guided-bus-tour"],
       ["City of San Diego: La Jolla Cove", "https://www.sandiego.gov/lifeguards/beaches/cove"],
@@ -3002,7 +3004,7 @@ export const teenPages = {
       ["La Jolla Cove photo source and license (CC0)", "https://commons.wikimedia.org/wiki/File:La_Jolla_Cove_2020.jpg"]
     ],
     compactDetails: true,
-    comparisonNote: "Family-of-4 figures are estimates (tickets only) from official prices read December 4, 2026 (zoo December 7, SeaWorld December 9). Age, time, rain and booking fields are Family Tripwise editorial estimates, not venue guarantees.",
+    comparisonNote: "Family-of-4 figures are estimates (tickets only) from official prices read December 4, 2026 (zoo December 7, SeaWorld December 9, kayak tour December 13, USS Midway December 14). Age, time, rain and booking fields are Family Tripwise editorial estimates, not venue guarantees.",
     comparisonClass: "teen-comparison ds-table sd-teen-ds",
     comparisonHeaders: ["Activity", "Best ages", "Time", "Family of 4 cost", "Area", "OK in rain?", "Book ahead?"],
     links: {
@@ -3017,7 +3019,9 @@ export const teenPages = {
     ],
     rows: [
       ["La Jolla Cove / coast", "12-17", "2-4 hrs", "Free, no ticket; check parking", "La Jolla", "No", "No"],
+      ["La Jolla sea cave kayak tour", "13-17", "90 min tour", "From ≈ $218: 2 double kayaks at $109 (teen with an adult); singles $89, ages 15+; tax not stated", "La Jolla Shores", "No", "Book a tour time; sea conditions decide"],
       ["San Diego Zoo highlights", "10-17", "3-5 hrs", "≈ $312 ($78 ages 12+, any day); from ≈ $292 on select online Value Days", "Balboa Park", "No", "Check dated tickets"],
+      ["USS Midway Museum", "12-17", "2-4 hrs", "≈ $156 online ($39 ages 13+; $41 at the door)", "Downtown waterfront", "Partial", "Online saves $2 each"],
       ["Birch Aquarium", "10-15", "90 min-2 hrs", "≈ $140 online ($34.95 ages 13+); walk-up ≈ $160; 3 hours free parking", "La Jolla", "Partial", "Check tickets"],
       ["Balboa Park museums", "10-17", "2-4 hrs", "Varies by museum; Fleet Science Center ≈ $120 ($29.95 ages 13+)", "Balboa Park", "Yes", "Check exhibits"],
       ["Coronado ferry and waterfront", "10-17", "2-3 hrs", "From ≈ $72 round trip ($9 one way; no age split shown)", "Downtown / Coronado", "No", "Check ferry times"],
@@ -3027,7 +3031,9 @@ export const teenPages = {
     ],
     itemDescriptions: [
       "Scenery and a more independent-feeling stop",
+      "A guided paddle to the sea caves, the teen-led coast option",
       "Major all-age anchor if teens choose priorities",
+      "Walk an aircraft carrier: flight deck, jets and hangar exhibits",
       "Compact weather backup near the coast",
       "Best flexible culture or rain option",
       "Scenic low-effort outing",
@@ -3037,6 +3043,7 @@ export const teenPages = {
     ],
     details: [
       ["La Jolla Cove / coast", "Teens get scenery, wildlife viewing, photos, and a more independent-feeling stop.", "Best for tweens and teens who can handle crowds, stairs, and uneven coastal paths.", "Parking, crowds, stairs, slippery/uneven paths, and gear for younger siblings.", "Go early or off-peak and avoid pairing it with too many cross-town stops.", "Plan bathrooms and food before arrival so the day does not collapse after parking.", "No booking for a coast walk. The Cove has a permanent lifeguard station, restrooms and showers; do not approach or touch the seals (City of San Diego, Dec 8). Check weather, surf, closures and parking.", "Pair with Birch Aquarium or one La Jolla meal."],
+      ["La Jolla sea cave kayak tour", "A guided 90-minute paddle to the sea caves.", "Teens at ease on open water; under 15 ride a double with an adult (Everyday California, Dec 13).", "Late arrival means no tour, no refund.", "Book a morning slot; park on residential streets, not the shop-side lot.", "Guide, life jackets and paddles included; wetsuits extra.", "Runs year-round if weather and sea allow.", "Pair with La Jolla Cove and a Shores meal."],
       ["San Diego Zoo highlights", "The zoo still works for teens when the family chooses priority zones and skips trying to see everything.", "Best for animal-interested teens and mixed-age groups.", "Trying to see the whole zoo, heat, hills, and late starts.", "Use the 35-minute Guided Bus Tour (included with admission, no strollers on board; Zoo, Dec 9) or the map to cut walking, then focus on a few zones.", "Food/restrooms are inside, but plan a reset before everyone is done.", "Buy/check dated tickets and current hours.", "Pair with Balboa Park, not a full La Jolla plan the same day."],
       ["Birch Aquarium", "It is compact enough for a weather backup and close enough to pair with coast time.", "Best for younger teens or mixed-age groups.", "Older teens may find it too short unless the coast is part of the plan.", "Treat it as a 90-minute anchor, not a full-day promise.", "Use La Jolla food options as the reset after the visit.", "Check ticket windows, parking, and hours.", "Pair with La Jolla Shores or Cove depending on walking tolerance."],
       ["Balboa Park museums", "The park gives options when weather, mood, or sibling ages change.", "Best for teens when they choose the museum or exhibit.", "Museum fatigue and buying too many tickets.", "Pick one paid museum and one outdoor garden or food reset.", "Verify food/restroom options near the chosen museum.", "Check current exhibits and hours.", "Pair with the zoo only if both are shortened."],
