@@ -71,6 +71,78 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-e32f1ed993",
+      "city": "New York City",
+      "title": "The best NYC New Year's Eve parties of 2027, from rooftop open bars to free fireworks in Prospect Park",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/best-nyc-new-years-eve-parties-2027/",
+          "published": "2026-12-14T21:43Z"
+        }
+      ],
+      "first_seen": "2026-12-14T22:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:new year's eve,fireworks"
+        ],
+        "novelty": [
+          "new",
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve",
+          "place:prospect park",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "fireworks",
+        "new",
+        "first"
+      ],
+      "score": 9,
+      "priority": "normal"
+    },
+    {
+      "id": "t-f9d39f7b4d",
+      "city": "New York City",
+      "title": "For $33, a scenic winter train from NYC takes you to the Hudson Valley's 'most highly attended' holiday market — inside an 1871 factory with free entry for one…",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/scenic-winter-train-nyc-to-cannonball-factory-holiday-market-amtrak/",
+          "published": "2026-12-14T21:21Z"
+        }
+      ],
+      "first_seen": "2026-12-14T22:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:holiday market,free entry"
+        ],
+        "novelty": [
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:$3"
+        ]
+      },
+      "matched_terms": [
+        "holiday market",
+        "free entry",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
