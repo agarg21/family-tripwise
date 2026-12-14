@@ -18,4 +18,6 @@ Result: 4 of 4 readable top results list USS Midway, 3 of 4 La Jolla sea-cave ka
 | midway.org/visit/buy-tickets | Adults 13+ "$39" online, "$41 at the door"; Youth 4-12 "$29" online, "$31 at the door"; "children 3 years old and younger" free; "Buy tickets online and save $2 off the door prices"; no hours or parking price on the page | Dec 14 (live read) | New source. Family of 4 (2 adults, 2 teens 13-16) ≈ $156 online, $164 at the door |
 | everydaycalifornia.com/products/kayaking-tours (operator) | "Price: Starting at $89 per single, and $109 per double"; "Ages: 5+ for a tandem kayak (with an adult), 15+ for a single kayak"; "Duration: 90 Minutes"; guide, life jackets, paddles provided; wetsuits rent; late arrival: no tour, no refund; free residential-street parking, not the adjacent lot; runs year-round depending on weather and sea conditions; no tax wording | Dec 13 ET (stored copy 2026-12-13 20:00Z) | New source. Family of 4 from ≈ $218 (2 doubles, a teen with each adult) |
 
+Wetsuit rental: no price on the operator page (shown as "price not listed").
+
 Page effect: 2 table rows (kayak tour, USS Midway), 1 kayak detail card, 2 sources, title "10 Picks", glance count 10, header and table notes carry the two read dates. Existing prices unchanged.
