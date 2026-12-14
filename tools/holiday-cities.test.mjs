@@ -233,15 +233,21 @@ test("Chicago: records, top range and dated lines", () => {
   const jan2Rest = holidayCityPage("chicago", data, "2027-01-02").match(/<main[\s\S]*<\/main>/)[0]
     .replace(/<article id="morton-illumination"[\s\S]*?<\/article>/, "").replace(/\$88\b/g, "")
     .replace(/<article id="chicago-lightscape"[\s\S]*?<\/article>/, "")
+    .replace(/<article id="light-of-christmas-drive-thru"[\s\S]*?<\/article>/, "")
     .replace(/<article id="maggie-daley-ribbon"[\s\S]*?<\/article>/, "").replace(/≈ \$68 to (\$84)?/g, "");
   assert.doesNotMatch(jan2Rest, /\$\d/);
   // Lightscape costs re-read Dec 6: shown to the Jan 3 close (30-day clock runs to Jan 5).
   const stalePage = holidayCityPage("chicago", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0];
+  // Light of Christmas drive-thru (organiser page read Dec 14): admission range stays to the Jan 3 last night (30-day clock to Jan 13); basis left open.
+  const loc = stalePage.match(/<article id="light-of-christmas-drive-thru"[\s\S]*?<\/article>/)[0];
+  assert.match(loc, /Admission \$29\.99 to \$39\.99 a ticket, taxes and fees included; the page doesn&#39;t say per car or per person/);
+  assert.match(loc, /per car or per person not stated; see Prices/);
+  assert.doesNotMatch(holidayCityPage("chicago", data, "2027-01-04"), /id="light-of-christmas-drive-thru"/);
   assert.match(stalePage.match(/<article id="chicago-lightscape"[\s\S]*?<\/article>/)[0], /Under \$30 a ticket/);
   // Maggie Daley ribbon read Dec 11: its rental prices show through Jan 10, then hide.
   assert.match(stalePage.match(/<article id="maggie-daley-ribbon"[\s\S]*?<\/article>/)[0], /≈ \$68 to \$84/);
   assert.doesNotMatch(holidayCityPage("chicago", data, "2027-01-11").match(/<article id="maggie-daley-ribbon"[\s\S]*?<\/article>/)[0], /\$\d/);
-  const stale = stalePage.replace(/<article id="chicago-lightscape"[\s\S]*?<\/article>/, "").replace(/<article id="maggie-daley-ribbon"[\s\S]*?<\/article>/, "").replace(/≈ \$68 to (\$84)?/g, "");
+  const stale = stalePage.replace(/<article id="chicago-lightscape"[\s\S]*?<\/article>/, "").replace(/<article id="light-of-christmas-drive-thru"[\s\S]*?<\/article>/, "").replace(/<article id="maggie-daley-ribbon"[\s\S]*?<\/article>/, "").replace(/≈ \$68 to (\$84)?/g, "");
   assert.doesNotMatch(stale, /\$\d/);
   assert.match(stale, /Free with your own skates/);
   assert.match(holidayCityPage("chicago", data, "2027-03-08"), /season's events have ended/);
@@ -732,13 +738,13 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   // Closed on Dec 24 gets its own line, outside the Eve list (persona P2); the unknown list covers both days.
   assert.match(chiSection, /Closed Thu Dec 24:<\/strong> <a href="#zoolights">ZooLights \(Lincoln Park Zoo\)<\/a>; <a href="#holiday-magic">Holiday Magic \(Brookfield Zoo\)<\/a> \(not on its event dates\)\.<\/li>/);
   assert.doesNotMatch(chiSection.split("Closed Thu")[0], /#zoolights|#holiday-magic/);
-  assert.match(chiSection, /Christmas Eve and Day hours not posted: 5 outings/);
+  assert.match(chiSection, /Christmas Eve and Day hours not posted: 6 outings/);
   // Morton Arboretum grounds: free by day Dec 25 (hours page read Dec 2); Illumination itself not confirmed, so it leaves the unknown list.
   assert.match(chiSection, /Open Fri Dec 25:<\/strong><ul><li><a href="#morton-illumination">Morton Arboretum grounds \(Lisle\)<\/a>: free by day;[^<]*Illumination not confirmed<\/li><li><a href="#maggie-daley-ribbon">Maggie Daley Skating Ribbon<\/a>: fewer sessions than usual, times not listed<\/li><\/ul>/);
   assert.doesNotMatch(holidayCityPage("chicago", data, "2026-12-25"), /Closed Thu Dec 24|Christmas Eve and Day hours/);
   assert.match(chiSection, /as we read them, Nov 9 to Dec 11;/);
   assert.doesNotMatch(chiSection, /#cta-holiday-train|#metra-holiday-train|#navy-pier-nye-fireworks|\$\d/);
-  assert.match(chiSection.match(/<details[\s\S]*?<\/details>/)[0], /hours not posted: 5 outings[\s\S]*#garfield-winter-show[\s\S]*#ccm-winter-weeks/);
+  assert.match(chiSection.match(/<details[\s\S]*?<\/details>/)[0], /hours not posted: 6 outings[\s\S]*#garfield-winter-show[\s\S]*#ccm-winter-weeks[\s\S]*#light-of-christmas-drive-thru/);
   // Las Vegas: Ethel M and Magical Forest closed Dec 25 (Magical Forest: not on its date list); two Santa last days on the Eve.
   assert.deepEqual(validateChristmasDays(data.cities["las-vegas"]), []);
   const lvSection = holidayCityPage("las-vegas", data, "2026-12-01").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";

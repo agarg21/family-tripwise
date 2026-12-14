@@ -8045,6 +8045,37 @@
           ]
         },
         {
+          "id": "light-of-christmas-drive-thru",
+          "name": "Light of Christmas Drive Thru at Rate Field",
+          "place": "Rate Field, the White Sox ballpark: Parking Lot A, 3326 S Wentworth Ave",
+          "dates": "Nov 22, 2026 to Jan 3, 2027, 5 to 9 p.m.; gates close at 9",
+          "start_on": "2026-11-22",
+          "end_on": "2027-01-03",
+          "free": false,
+          "kids": [
+            "A drive-thru light show you watch from your own car",
+            "Every car needs a ticket bought online before the gate; none sold at the entrance"
+          ],
+          "extra_label": "Prices",
+          "extra": "Admission $29.99 to $39.99 a ticket, taxes and fees included; the page doesn't say per car or per person. Extras: Holiday Trolley Tour $99.99 a person; Fast Plus 2X Pass $49.99 to $59.99 (basis not stated).",
+          "extra_stale": "Admission, trolley tour and Fast Plus prices vary by night; check live.",
+          "cost_priced": "Tickets cost less early in the week.",
+          "figure_note_priced": "per car or per person not stated; see Prices",
+          "cost_note": "Online only; buy before you reach the gate. The organizer lists no discounts.",
+          "watch": "No closed dates are listed, including Christmas Eve and Day, so check before those nights. Park before you buy: tickets can't be bought at the entrance.",
+          "observed_on": "2026-12-14",
+          "sources": [
+            {
+              "label": "Light of Christmas: Chicago (read Dec 14)",
+              "url": "https://lightofchristmas.com/locations/chicago/"
+            },
+            {
+              "label": "Choose Chicago listing (read Nov 30)",
+              "url": "https://www.choosechicago.com/event/series/light-of-christmas-drive-thru/"
+            }
+          ]
+        },
+        {
           "id": "metra-holiday-train",
           "name": "Metra Holiday Train",
           "place": "Six Metra lines; Santa at Millennium Station on Metra Electric",
@@ -8627,6 +8658,12 @@
         }
       ],
       "news": [
+        {
+          "until": "2026-12-21",
+          "name": "Drive-thru lights",
+          "text": "Light of Christmas at Rate Field, 5 to 9 p.m. through Jan 3: $29.99 to $39.99 a ticket (per car or per person not stated), fees included, online only (checked Dec 14).",
+          "href": "#light-of-christmas-drive-thru"
+        },
         {
           "until": "2026-12-20",
           "name": "Skating downtown",
