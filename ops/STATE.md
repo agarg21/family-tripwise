@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-14 transactions=10
-run: {id: 2026-12-14T20:04:01Z, started_at: 2026-12-14T20:04:01Z}
+run: none
 last_public_release: d9384ea0 12-14 17:4xZ G13 BGW Fun Card re-listed (live; release.json 99083c58 = resort-status data 18:44Z); before: 3fb0cbcc NYC Noon Year's Eve card
 active: none
 
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-14 20:0xZ trend flags t-b08622a785 (sponsored Hard Rock NYC Fever vouchers; official offers page shows none) and t-02f00eeec0 (Patti LaBelle concert) closed, no page change. NEXT: Dec 15 re-reads, Dec 14 audit list, picks row 1 from Dec 17.
 - 12-14 19:0xZ P3 brand pass photo 'twice' (Muse 12-14 #3) closed, no change: Playwright at 320/390/1023/1024/1280 shows 1 visible figure on all 5 brand pass pages (beside-h1 from 1024, banner below); the 2nd copy shows only in CSS-less text reads. NEXT: Dec 15 re-reads (hotel July facts, NYC teens, Bloomingdale's), Dec 14 audit list, picks row 1 from Dec 17.
 - 12-14 18:0xZ trend flag t-0c1995da82 (SA high-school musical story) closed: no public family event; no page change. NEXT: Dec 15 re-reads, Dec 14 audit list, picks row 1 from Dec 17.
-- 12-14 17:0xZ G13 BGW Fun Card cycle 3 released d9384ea0 (live): card re-modelled on one Fri-Sun weekend (D39): 2+2 four $114 Three-Day tickets ≈ $456 vs four $104.99 cards ≈ $420, save ≈ $36 (8%); 4th-day ≈ $196 in the note only. Persona 4.07 (A 4/4/4/4/3, B 5/4/5/4/4, C 4/4/5/4/3), design 4.0 PASS_WITH_P3, integrity PASS_WITH_P3. NEXT: new trend flag (e172b7db), Dec 15 re-reads.
