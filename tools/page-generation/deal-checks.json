@@ -914,7 +914,7 @@
           "covers": "what Busch Gardens Williamsburg is, where it is and what families can do there"
         },
         "big_number": "$104.99",
-        "big_label": "a person for the Busch Gardens card: unlimited visits Feb 12 to Sept 6, 2027 ($124.99 adds Water Country USA); a family of 4 needs 4 cards",
+        "big_label": "a person (ages 3+): unlimited Busch Gardens visits Feb 12 to Sept 6, 2027",
         "headline": "Busch Gardens Williamsburg: unlimited Feb–Sept 2027 visits for $104.99 a person",
         "chips": [
           "Pays off on a 3-day weekend",
@@ -930,7 +930,7 @@
           "unit": "3 days on one Fri–Sun weekend, Feb to Sept 2027",
           "unit_short": "3 park days",
           "pays_off_from": 3,
-          "verdict_line": "One Friday-to-Sunday weekend: the cards save ≈ $36. Each later day is free, so a 4th day saves ≈ $196. Only 1–2 days: day tickets cost less.",
+          "verdict_line": "One Friday-to-Sunday weekend (or any 3 open days within a week): the cards save ≈ $36. Only 1–2 days: day tickets cost less.",
           "basis": "Park tickets only; tax, parking and travel not counted.",
           "note": "Rough estimate, not a quote: check the park calendar for open days; the Three-Day ticket's later visits must fall within 7 days of the first, and its first visit within 6 months of purchase; the ticket prices are Holiday Sale prices too. A 4th day on Single-Day tickets (from $39.99, dates not shown; regular $121.99) makes the cards save ≈ $196. The 2-Park card with Water Country USA ($124.99) costs more than the tickets for one weekend. Tax and parking are not counted on either side.",
           "without": {
