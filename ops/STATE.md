@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-14 transactions=2
-run: {id: 2026-12-14T08:04:29Z, started_at: 2026-12-14T08:04:29Z}
+today: 2026-12-14 transactions=3
+run: none
 last_public_release: 9b2a8497 12-14 07:3xZ G13 LEGOLAND passes lead + payoff visit in box (live, D50); before: a28c2e4a G16 Chicago Light of Christmas
 active: none
 
@@ -31,6 +31,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-14 08:0xZ G09w Great Wolf Howlin' Holidays flags (no release): Poconos page read Dec 14: "starting at $119 per night", book by Dec 20, stays Dec 14-Apr 1, no room/party basis -> no D22 card, Great Wolf stays gated; flags closed (docs/research/great-wolf-howlin-holidays-2026-12-14.md). NEXT: SFGA release under D34 (Dec 14 deadline), trend flag, Mon audit, picks 12-14 row 1.
 - 12-14 07:0xZ G13 LEGOLAND passes lead released 9b2a8497 (live): hold was answered already by D50 (O54 yes, 11-16: no-offer brand pages use the guide bar); persona 3.93, every clarity 4, integrity/design PASS_WITH_P3 stand (page unchanged since review). New trend flag t-a5e40d6220 (Wicker Park indoor farmers market, normal). NEXT: SFGA release under D34 (Dec 14 deadline), then trend flag, Mon audit, picks 12-14 row 1.
 - 12-14 06:0xZ G16 holds (live a28c2e4a): NYE re-reads gave nothing publishable (LEGOLAND CA tickets = Oct 26 stored copy, KNYE FAQ no year; NCM still 2025; CMOM no date; First Night already carded). SFGA Gold-at-Silver re-read: ends 12/27 -> branch c91945c4, held: persona 3.87 after 3 cycles (shareability 3). NEXT: Mon audit `node tools/page-audit.mjs --write`, picks 12-14 row 1 (LEGOLAND passes; same owner question).
-- 12-14 05:0xZ G16 HOLDS re-read (live a28c2e4a): Chicago Light of Christmas drive-thru organiser 2026 page (Nov 22-Jan 3, 5-9 p.m., $29.99-$39.99 fees incl., unit not stated) -> card + news line; also the Dec 14 daily regen (narrow commit fails render-equality tests after an ET date change: commit the full regen). Integrity c2 PASS, persona c2 3.92 PASS (D28), design c2 4.0 PASS_WITH_P3. NEXT: LEGOLAND CA NYE re-read after 06:10Z, NYE (First Night/CMOM/NCM) after 12:04Z; Mon audit.
