@@ -8667,32 +8667,43 @@
         },
         {
           "id": "navy-pier-nye-fireworks",
-          "name": "Navy Pier New Year's Eve fireworks",
-          "place": "Navy Pier, 600 E. Grand Ave, Streeterville",
-          "dates": "Thu Dec 31, 2026, at 11:59 p.m.",
-          "table_when": "Dec 31, 11:59 p.m.",
-          "answer_when": "Dec 31, midnight",
+          "name": "New Year's Eve fireworks: Navy Pier and the Riverwalk",
+          "place": "Navy Pier (600 E. Grand Ave) and the Chicago Riverwalk, Franklin to Columbus St",
+          "dates": "Thu Dec 31, 2026: Navy Pier drone show, then fireworks (listing starts 11:53 p.m.); fireworks along the river at midnight.",
+          "table_when": "Dec 31, 11:53 p.m.",
+          "answer_when": "Dec 31, near midnight",
           "start_on": "2026-12-31",
           "end_on": "2026-12-31",
           "free": true,
-          "cost_note": "Free, per Navy Pier's event page; no ticket or reservation listed.",
+          "cost_note": "Free outdoors, no tickets, per Navy Pier and Choose Chicago. Only the indoor TV-broadcast party at Navy Pier needs a (free, limited) ticket, and those releases have passed.",
           "kids": [
-            "A 10-minute show set to music, per Navy Pier",
-            "Expect it late and loud for little kids: Navy Pier's event page lists only the midnight show"
+            "Navy Pier: a free drone show, then its fireworks, per Navy Pier (listing starts 11:53 p.m.)",
+            "A second free fireworks show along the Riverwalk at midnight, per Choose Chicago",
+            "Expect it late and loud for little kids: neither page lists an earlier family show"
           ],
           "extra": "Travel and food.",
-          "watch": "Navy Pier says arrive early for a spot and posts no viewing, stroller or security notes. Winter WonderFest has holiday hours that day; Navy Pier shows no times (Nov 27 read), so check live.",
-          "observed_on": "2026-11-24",
+          "watch": "Navy Pier says arrive early for a spot; neither page posts viewing, stroller, street-closure or security notes. Winter WonderFest has holiday hours that day; Navy Pier shows no times (Nov 27 read), so check live.",
+          "observed_on": "2026-12-14",
           "sources": [
             {
               "label": "Navy Pier New Year's Eve Fireworks page",
               "url": "https://navypier.org/pier-events/new-years-eve-fireworks/"
+            },
+            {
+              "label": "Choose Chicago New Year's Eve page",
+              "url": "https://www.choosechicago.com/nye2027"
             }
           ],
           "rank_after_free": true
         }
       ],
       "news": [
+        {
+          "until": "2026-12-31",
+          "name": "New Year's Eve",
+          "text": "free drone show, then fireworks, at Navy Pier (listing starts 11:53 p.m.); more fireworks along the river at midnight (checked Dec 14). Earlier: Children's Museum dance party, 11:15 a.m. (paid entry).",
+          "href": "#navy-pier-nye-fireworks"
+        },
         {
           "until": "2026-12-21",
           "name": "Drive-thru lights",
