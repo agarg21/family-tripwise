@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-14 transactions=10
-run: {id: 2026-12-14T19:05Z, started_at: 2026-12-14T19:05Z}
+run: none
 last_public_release: d9384ea0 12-14 17:4xZ G13 BGW Fun Card re-listed (live; release.json 99083c58 = resort-status data 18:44Z); before: 3fb0cbcc NYC Noon Year's Eve card
 active: none
 
@@ -13,7 +13,7 @@ active: none
 - Each run, at claim (step 3): if https://familytripwise.com/release.json sha is newer than last_public_release (owner-session releases skip STATE), record it in the claim commit.
 - Each run, before any ops commit: `node --test tools/ops-state.test.mjs` (QUEUE ≤12 KB; trim finished history, don't append).
 - Muse 12-11..12-14 answered (reviews/responses/; A2 closed as superseded 12-14; O55/O56/A1 open). Unindexed 40 = 35 ski, 3 SF Gold-at-Silver, Atlantis, SD rooms. Size rule: holds-due prints headroom; a file under 10% left is trimmed in that run's ops commit (OWNER exempt until O55). Until O55: no new OWNER lines; owner asks go in that day's response "Asks".
-- P3 fixes (one per run): LEGOLAND passes renders the CA entrance figure twice (brand-hero-photo + hero-photo; check all 5 brand pass pages, generator); Christmas single dates done (30ea48e8); Crayola Thanksgiving already self-drops (until Nov 27); Six Flags GA Good to know merged (c299b84d; P3s: no test for the no-watch branch, 'so check Santa photos' wording); SD jungle-bells/wild-holidays observed_on Nov 1 older than any source (separate item: shifts clocks); BF soonest label "Earliest posted deadline" vs earlier unpriced line (persona P3: "Earliest priced deadline"). Ended deal pages: <title>/og:title ended marker; 4 v1 cruise ended pages onto the O54 template; one h1 label.
+- P3 fixes (one per run): Christmas single dates done (30ea48e8); Crayola Thanksgiving already self-drops (until Nov 27); Six Flags GA Good to know merged (c299b84d; P3s: no test for the no-watch branch, 'so check Santa photos' wording); SD jungle-bells/wild-holidays observed_on Nov 1 older than any source (separate item: shifts clocks); BF soonest label "Earliest posted deadline" vs earlier unpriced line (persona P3: "Earliest priced deadline"). Ended deal pages: <title>/og:title ended marker; 4 v1 cruise ended pages onto the O54 template; one h1 label.
 - /this-week/: first run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: Six Flags GA P2s; LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 12 artifact (ran Dec 13 06:00Z) processed 12-13 (58129b49); next cron Sat Dec 19 (dispatch from Dec 20 17:31Z if missing).
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-14 19:0xZ P3 brand pass photo 'twice' (Muse 12-14 #3) closed, no change: Playwright at 320/390/1023/1024/1280 shows 1 visible figure on all 5 brand pass pages (beside-h1 from 1024, banner below); the 2nd copy shows only in CSS-less text reads. NEXT: Dec 15 re-reads (hotel July facts, NYC teens, Bloomingdale's), Dec 14 audit list, picks row 1 from Dec 17.
 - 12-14 18:0xZ trend flag t-0c1995da82 (SA high-school musical story) closed: no public family event; no page change. NEXT: Dec 15 re-reads, Dec 14 audit list, picks row 1 from Dec 17.
 - 12-14 17:0xZ G13 BGW Fun Card cycle 3 released d9384ea0 (live): card re-modelled on one Fri-Sun weekend (D39): 2+2 four $114 Three-Day tickets ≈ $456 vs four $104.99 cards ≈ $420, save ≈ $36 (8%); 4th-day ≈ $196 in the note only. Persona 4.07 (A 4/4/4/4/3, B 5/4/5/4/4, C 4/4/5/4/3), design 4.0 PASS_WITH_P3, integrity PASS_WITH_P3. NEXT: new trend flag (e172b7db), Dec 15 re-reads.
-- 12-14 16:0xZ G13 Dec 14 audit rank 14 (Busch Gardens passes 'no offer'): BGW Fun Cards + tickets read Dec 14: BG card $104.99, 2-Park $124.99, Three-Day $114, single $39.99; 4 days for 2+2 ≈ $616 vs $420 (save ≈ $196, 32%), pays off from day 3. HELD on q/G13-bgw-funcard: persona 3.67 x2 (clarity all 4+; A usefulness capped, trip fit), integrity PASS_WITH_P3, design 4.0 PASS_WITH_P3. NEXT: cycle 3 with a photo, or Dec 15 re-reads.
