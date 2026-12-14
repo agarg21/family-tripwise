@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-14 transactions=9
-run: none
+run: {id: 2026-12-14T17:04Z, started_at: 2026-12-14T17:04Z}
 last_public_release: 3fb0cbcc 12-14 15:3xZ G16 NYC Noon Year's Eve (SI Children's Museum) card (live); before: 65a5f33f SeaWorld SD Fun Card
 active: {id: G13-bgw-funcard, branch: q/G13-bgw-funcard (d35298c4), next: persona 3.67 FAIL x2 (A trip-fit cap 3; generated 'Listed until' chip reads firm = G09w P2, all-pages wording needs owner yes; no Williamsburg photo, Commons 429 Dec 14). Integrity PASS_WITH_P3, design 4.0 PASS_WITH_P3. Cycle 3: add credited Williamsburg Commons photo (D17) when reachable + hub row '(1-2 days: tickets cheaper)', re-shoot, re-review; moot after Dec 25 (file names dec25)}
 
