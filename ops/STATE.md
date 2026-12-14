@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-14 transactions=4
-run: {id: 2026-12-14T10:04Z, started_at: 2026-12-14T10:04Z}
+today: 2026-12-14 transactions=5
+run: none
 last_public_release: e40fdaec 12-14 09:3xZ G16 SFGA Gold-at-Silver book by Dec 27 (live, D34); before: 9b2a8497 G13 LEGOLAND passes lead
 active: none
 
@@ -17,7 +17,7 @@ active: none
 - /this-week/: first run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: Six Flags GA P2s; LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 12 artifact (ran Dec 13 06:00Z) processed 12-13 (58129b49); next cron Sat Dec 19 (dispatch from Dec 20 17:31Z if missing).
-- G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 7 list (ranks 1-40) done (SHAs + P3s: ops/runs). Until the Mon Dec 14 audit, take step 2 (live `node tools/page-audit.mjs` top). Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16; Chicago CAF cruise Dec 21; NYC teens Dec 15. Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
+- G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 7 list (ranks 1-40) done (SHAs + P3s: ops/runs). Dec 14 audit written (ops/page-quality/2026-12-14-audit.md); take its list top-down after picks 12-14. Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16; Chicago CAF cruise Dec 21; NYC teens Dec 15. Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
 - GSC: newest snapshot 12-14 (data to Dec 12); scoreboard refreshed 12-14 02Z. Every run whose claim sees a newer ops/gsc-snapshots/*.md updates this pointer AND the scoreboard numbers in its ops commit.
 
 ## Scoreboard (Mondays: newest ops/gsc-snapshots/*.md + live checks)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-14 10:0xZ G16 trend flag t-a5e40d6220 closed (no page change): Wicker Park indoor farmers market is a recurring weekly produce market (Choose Chicago series, Dec 6 instance), not a new family/holiday event. Mon audit written (2026-12-14-audit). flags.json empty, no deal flags. NEXT: picks 12-14 row 1 (LEGOLAND standard pass $ re-read), then audit list.
 - 12-14 09:0xZ G16 SFGA Gold-at-Silver released e40fdaec (live): D34 applies (G16; persona 3.87 all clarity 4, design 4.0, integrity PASS_WITH_P3); merged main, regen, tests 0 fail, seo-qa 0 errors, browser-check 0; live page + /deals/ show book by Dec 27. Muse 12-14 answered. seo-qa 7-day warnings: Chicago ski Dec 18, Windham Dec 19 planned openings. NEXT: Mon audit, picks 12-14 row 1 (re-read standard LEGOLAND pass $), trend flag t-a5e40d6220.
 - 12-14 08:0xZ G09w Great Wolf Howlin' Holidays flags (no release): Poconos page read Dec 14: "starting at $119 per night", book by Dec 20, stays Dec 14-Apr 1, no room/party basis -> no D22 card, Great Wolf stays gated; flags closed (docs/research/great-wolf-howlin-holidays-2026-12-14.md). NEXT: SFGA release under D34 (Dec 14 deadline), trend flag, Mon audit, picks 12-14 row 1.
-- 12-14 07:0xZ G13 LEGOLAND passes lead released 9b2a8497 (live): hold was answered already by D50 (O54 yes, 11-16: no-offer brand pages use the guide bar); persona 3.93, every clarity 4, integrity/design PASS_WITH_P3 stand (page unchanged since review). New trend flag t-a5e40d6220 (Wicker Park indoor farmers market, normal). NEXT: SFGA release under D34 (Dec 14 deadline), then trend flag, Mon audit, picks 12-14 row 1.
