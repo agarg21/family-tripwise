@@ -1,6 +1,6 @@
 {
   "note": "Known page-quality gaps (tools/site-quality.mjs). Tests fail on any check a page passed before and on a new page not listed here. node tools/site-quality.mjs --write-baseline adds new pages and drops closed gaps; it refuses while an existing page has a regression.",
-  "recorded_on": "2026-12-05",
+  "recorded_on": "2026-12-14",
   "pages": {
     "index.html": [],
     "about.html": [],
@@ -19,9 +19,13 @@
     "deals/legoland-passes.html": [],
     "deals/busch-gardens-passes.html": [],
     "deals/club-med-all-inclusive-kids-under-4.html": [],
-    "deals/seaworld-orlando-2027-fun-card.html": [],
-    "deals/busch-gardens-tampa-2027-fun-card.html": [],
-    "deals/deer-valley-kids-ski-free-week.html": [],
+    "deals/busch-gardens-williamsburg-2027-fun-card.html": [
+      "hero"
+    ],
+    "deals/seaworld-san-diego-2027-fun-card.html": [],
+    "deals/six-flags-great-adventure-gold-pass-silver-price.html": [],
+    "deals/six-flags-fiesta-texas-gold-pass-silver-price.html": [],
+    "deals/six-flags-great-america-gold-pass-silver-price.html": [],
     "holidays/theme-park-christmas-events-with-kids.html": [],
     "holidays/san-diego-christmas-with-kids.html": [],
     "holidays/orlando-christmas-with-kids.html": [],
@@ -255,9 +259,7 @@
     "where-to-stay/boston-family-hotel-rooms.html": [],
     "where-to-stay/washington-dc-family-hotel-rooms.html": [],
     "where-to-stay/san-antonio-family-hotels.html": [],
-    "things-to-do/chicago-with-kids.html": [
-      "dated_sources"
-    ],
+    "things-to-do/chicago-with-kids.html": [],
     "where-to-stay/chicago-with-kids.html": [],
     "family-itinerary/chicago-with-kids.html": [],
     "things-to-do/san-antonio-with-kids.html": [],
