@@ -48,3 +48,11 @@ test("supporting profile inventory is complete without attributing non-guide pag
     assert.ok(!readFileSync(`site/${path}`, "utf8").includes(contributorCredit()), path);
   }
 });
+
+test("Miles profile keeps every first-screen paragraph at 30 words or fewer (G13 audit)", () => {
+  const html = readFileSync(`site/${milesContributor.path}`, "utf8");
+  const lead = html.slice(html.indexOf("<main"), html.indexOf("<h2"));
+  const counts = [...lead.matchAll(/<p\b[\s\S]*?<\/p>/g)].map(m => m[0].replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length);
+  assert.ok(counts.length >= 3);
+  for (const n of counts) assert.ok(n <= 30, `paragraph of ${n} words`);
+});
