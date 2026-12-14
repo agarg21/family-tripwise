@@ -1,6 +1,41 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-75435e2427",
+      "city": "San Diego",
+      "title": "Adoption Fees for Military Waived Due to Donation at Woodward Animal Center",
+      "links": [
+        {
+          "outlet": "10News San Diego (local news)",
+          "url": "https://www.10news.com/news/local-news/adoption-fees-for-military-waived-due-to-donation-at-woodward-animal-center",
+          "published": "2026-12-13T23:54Z"
+        }
+      ],
+      "first_seen": "2026-12-14T01:05Z",
+      "signals": {
+        "fit": [
+          "city:San Diego (local outlet)",
+          "family:families"
+        ],
+        "novelty": [
+          "announced",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:friday",
+          "place:woodward animal center"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "announced"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
