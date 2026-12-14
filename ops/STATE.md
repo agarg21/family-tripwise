@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-14 transactions=6
-run: none
+run: {id: 2026-12-14T12:04Z, started_at: 2026-12-14T12:04Z}
 last_public_release: af83c8e3 12-14 11:4xZ picks 12-14 row 2 NYC ski kids' lessons table (live); before: e40fdaec G16 SFGA Gold-at-Silver
 active: none
 
