@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-14 transactions=8
-run: none
+run: {id: 2026-12-14T15:03:58Z, started_at: 2026-12-14T15:03:58Z}
 last_public_release: 65a5f33f 12-14 14:4xZ G13 SeaWorld SD Fun Card re-listed (live); before: 4f6e6117 SD teens kayak + USS Midway
 active: none
 
