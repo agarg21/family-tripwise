@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-14 transactions=7
-run: none
+run: {id: 2026-12-14T14:04Z, started_at: 2026-12-14T14:04Z}
 last_public_release: 4f6e6117 12-14 12:4xZ picks 12-14 row 3 SD teens kayak + USS Midway rows (live); before: af83c8e3 NYC ski kids' lessons
 active: none
 
