@@ -31,10 +31,11 @@
       "source_sig": "760b3cb707bfd131",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack",
-      "signal_hash": "80415351d245f58c206b2607564a4a24",
-      "set_hash": "44b4ef832c18c20570fcba79065c6809",
+      "signal_hash": "28a5f0f52a5ca5a6eef23eeb1a8489d2",
+      "set_hash": "de498e05812106fbfc441567a52f9a08",
       "signal": [
-        "Jingle All the Waves Sale",
+        "Howlin' Holidays Sale",
+        "per night",
         "Book your next getaway and save on your stay.",
         "View Deal",
         "Find The Best Deal For Your Pack",
@@ -49,9 +50,9 @@
         "Flexible installments as low as 0% APR",
         "Always Free. Always Fun."
       ],
-      "line_hashes": "e375cabe 3c7d8c60 e65c0479 6196e3c2 42420030 d2e4bd0b a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 4050982d bc5b2d76",
+      "line_hashes": "9d19259d 85e5ec16 3c7d8c60 e65c0479 6196e3c2 42420030 d2e4bd0b a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 4050982d bc5b2d76",
       "first_seen_at": "2026-10-29T18:59:48.008Z",
-      "changed_at": "2026-12-07T08:38:39.752Z"
+      "changed_at": "2026-12-14T08:01:56.259Z"
     },
     "great-wolf-fall-flash-sale": {
       "headline": "UP TO 40% OFF",
@@ -489,22 +490,22 @@
       "source_sig": "58646f3b678dfa87",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack in Sandusky, OH",
-      "signal_hash": "82361e3e2d5ac5272818e44b49849862",
-      "set_hash": "f03c14cdb048b656daad7ed5b7e819fc",
+      "signal_hash": "127005061230788ac72906831841310c",
+      "set_hash": "fccc1730bc8342e851b92ac7f1095a10",
       "signal": [
         "Book Now",
         "Promo Code",
-        "Jingle All the Waves Sale .",
-        "Book now before Dec. 13 and save up to 40%!",
+        "Howlin' Holidays Sale .",
+        "Book by Dec 20 with rates starting at $89 per night!",
         "Apply Promo",
-        "Jingle All the Waves Sale",
-        "Book now and save on your next getaway",
+        "Howlin' Holidays Sale",
+        "per night",
+        "Book your next getaway and save on your stay.",
         "View Deal",
         "Find The Best Deal For Your Pack",
         "We’ve got great vacation deals and resort packages for an unforgettable family getaway at Great Wolf Lodge Sandusky. These deals provide exceptional value—book…",
-        "to get this deal.",
-        "Apply Offer",
         "Save on a 2+ night stay when booking within 60 days of arrival.",
+        "Apply Offer",
         "Save on a 3+ night stay when booking within 60 days of arrival.",
         "Early Saver Deal",
         "Howling Heroes Offer",
@@ -517,31 +518,31 @@
         "Always Free. Always Fun.",
         "How can I get the best resort deal on my Great Wolf vacation?"
       ],
-      "line_hashes": "1016c81a 1a77f051 e4423512 b3bd7e13 0d55d4f0 e375cabe 7599fa1a e65c0479 6196e3c2 c8359403 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
+      "line_hashes": "1016c81a 1a77f051 92ecd90e 9cef487c 0d55d4f0 9d19259d 85e5ec16 3c7d8c60 e65c0479 6196e3c2 c8359403 a912d000 78362bde 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
       "first_seen_at": "2026-11-02T21:47:09.968Z",
-      "changed_at": "2026-12-09T21:21:05.414Z"
+      "changed_at": "2026-12-14T08:02:16.862Z"
     },
     "great-wolf-early-black-friday-sale": {
       "url": "https://www.greatwolf.com/poconos/deals/early-black-friday-sale",
       "source_sig": "b171d69fe0ef419b",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack in Poconos, PA",
-      "signal_hash": "a6d279a0e82fb5b438234c63586c09d4",
-      "set_hash": "7658214c44f94371297c843df6dd840b",
+      "signal_hash": "1cb754eef3cfffbfa700d095f9feb908",
+      "set_hash": "4a90b194b0a36db076aacb3a1734bcc2",
       "signal": [
         "Book Now",
         "Promo Code",
-        "Jingle All the Waves Sale .",
-        "Book now before Dec. 13 and save up to 40%!",
+        "Howlin' Holidays Sale .",
+        "Book by Dec 20 with rates starting at $119 per night!",
         "Apply Promo",
-        "Jingle All the Waves Sale",
-        "Book now and save on your next getaway",
+        "Howlin' Holidays Sale",
+        "per night",
+        "Book your next getaway and save on your stay.",
         "View Deal",
         "Find The Best Deal For Your Pack",
         "We’ve got great vacation deals and resort packages for an unforgettable family getaway at Great Wolf Lodge Poconos. These deals provide exceptional value—book …",
-        "to get this deal.",
-        "Apply Offer",
         "Save on a 2+ night stay when booking within 60 days of arrival.",
+        "Apply Offer",
         "Save on a 3+ night stay when booking within 60 days of arrival.",
         "Early Saver Deal",
         "Howling Heroes Offer",
@@ -554,9 +555,9 @@
         "Always Free. Always Fun.",
         "How can I get the best resort deal on my Great Wolf vacation?"
       ],
-      "line_hashes": "1016c81a 1a77f051 e4423512 b3bd7e13 0d55d4f0 e375cabe 7599fa1a e65c0479 6196e3c2 51c24da7 d2e4bd0b 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
+      "line_hashes": "1016c81a 1a77f051 92ecd90e 74e03c3e 0d55d4f0 9d19259d 85e5ec16 3c7d8c60 e65c0479 6196e3c2 51c24da7 a912d000 78362bde 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
       "first_seen_at": "2026-11-10T01:38:45.972Z",
-      "changed_at": "2026-12-09T21:21:07.846Z"
+      "changed_at": "2026-12-14T08:02:19.033Z"
     },
     "beaches-turks-caicos-specials": {
       "url": "https://www.beaches.com/resorts/turks-caicos/specials/",
@@ -566,6 +567,9 @@
       "since": "2026-11-03T12:02:24.329Z"
     },
     "nps-fee-free-days": {
+      "url": "https://www.nps.gov/planyourvisit/fee-free-parks.htm",
+      "source_sig": "5d30391f4649f7f1",
+      "status": "ok",
       "headline": "Entrance Passes",
       "signal_hash": "dacac71726002000625e483f6ad4d066",
       "set_hash": "6240b24ffe5f556cee4a6b02fa5cb6f9",
@@ -587,13 +591,7 @@
       ],
       "line_hashes": "67c5a138 153b6bb9 73495751 f44e6caa 35e17eca ffdd08f5 e946cca4 41b78748 a230ab86 185b0e9a f3c9e166 0274f07e a34d4d44 64757956 a809c04f f18ea185",
       "first_seen_at": "2026-10-29T19:00:07.608Z",
-      "changed_at": "2026-12-08T20:34:19.866Z",
-      "url": "https://www.nps.gov/planyourvisit/fee-free-parks.htm",
-      "source_sig": "5d30391f4649f7f1",
-      "status": "error",
-      "reason": "HTTP 500",
-      "since": "2026-12-13T18:00:09.372Z",
-      "errors": 1
+      "changed_at": "2026-12-08T20:34:19.866Z"
     }
   }
 }

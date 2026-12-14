@@ -1,4 +1,76 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": []
+  "flags": [
+    {
+      "source_id": "great-wolf-deals",
+      "operator": "Great Wolf Lodge",
+      "url": "https://www.greatwolf.com/deals",
+      "check_id": null,
+      "kind": "changed",
+      "detected_at": "2026-12-14T08:01:56.259Z",
+      "previous_headline": "Find The Best Deals For Your Pack",
+      "headline": "Find The Best Deals For Your Pack",
+      "added": [
+        "Howlin' Holidays Sale",
+        "per night"
+      ],
+      "removed": [
+        "Jingle All the Waves Sale"
+      ],
+      "added_count": 2,
+      "removed_count": 1
+    },
+    {
+      "source_id": "great-wolf-november-web-sale",
+      "operator": "Great Wolf Lodge",
+      "url": "https://greatwolf.com/sandusky/deals/november-web-sale",
+      "check_id": "great-wolf-lodge-november-web-sale",
+      "kind": "changed",
+      "detected_at": "2026-12-14T08:02:16.862Z",
+      "previous_headline": "Find The Best Deals For Your Pack in Sandusky, OH",
+      "headline": "Find The Best Deals For Your Pack in Sandusky, OH",
+      "added": [
+        "Howlin' Holidays Sale .",
+        "Book by Dec 20 with rates starting at $89 per night!",
+        "Howlin' Holidays Sale",
+        "per night",
+        "Book your next getaway and save on your stay."
+      ],
+      "removed": [
+        "Jingle All the Waves Sale .",
+        "Book now before Dec. 13 and save up to 40%!",
+        "Jingle All the Waves Sale",
+        "Book now and save on your next getaway",
+        "to get this deal."
+      ],
+      "added_count": 5,
+      "removed_count": 5
+    },
+    {
+      "source_id": "great-wolf-early-black-friday-sale",
+      "operator": "Great Wolf Lodge",
+      "url": "https://www.greatwolf.com/poconos/deals/early-black-friday-sale",
+      "check_id": "great-wolf-lodge-early-black-friday-sale",
+      "kind": "changed",
+      "detected_at": "2026-12-14T08:02:19.033Z",
+      "previous_headline": "Find The Best Deals For Your Pack in Poconos, PA",
+      "headline": "Find The Best Deals For Your Pack in Poconos, PA",
+      "added": [
+        "Howlin' Holidays Sale .",
+        "Book by Dec 20 with rates starting at $119 per night!",
+        "Howlin' Holidays Sale",
+        "per night",
+        "Book your next getaway and save on your stay."
+      ],
+      "removed": [
+        "Jingle All the Waves Sale .",
+        "Book now before Dec. 13 and save up to 40%!",
+        "Jingle All the Waves Sale",
+        "Book now and save on your next getaway",
+        "to get this deal."
+      ],
+      "added_count": 5,
+      "removed_count": 5
+    }
+  ]
 }
