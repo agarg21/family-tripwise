@@ -735,9 +735,9 @@
       "reel_photo": "washington-dc-national-mall",
       "reel_music": "mixkit-862",
       "metrics": {
-        "views": 49,
-        "reach": 41,
-        "impressions": 49,
+        "views": 51,
+        "reach": 42,
+        "impressions": 51,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -745,11 +745,11 @@
         "follows": 1,
         "profile_views": 0,
         "link_clicks": 0,
-        "avg_watch_s": 2.9,
+        "avg_watch_s": 3.1,
         "still_watching_3s": 1,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-13T05:40:25Z",
+      "metrics_as_of": "2026-12-14T07:02:25Z",
       "sync": "synced",
       "checked_on": "2026-12-14"
     },
@@ -1095,7 +1095,7 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-11T04:05:57Z",
+      "metrics_as_of": "2026-12-14T06:51:06Z",
       "sync": "synced",
       "checked_on": "2026-12-14"
     },
@@ -1404,7 +1404,7 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-13T05:40:25Z",
+      "metrics_as_of": "2026-12-14T07:02:25Z",
       "sync": "synced",
       "checked_on": "2026-12-14"
     },
@@ -1429,7 +1429,7 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-13T05:40:25Z",
+      "metrics_as_of": "2026-12-14T06:33:02Z",
       "sync": "synced",
       "checked_on": "2026-12-14"
     },
@@ -1500,7 +1500,7 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-13T05:40:25Z",
+      "metrics_as_of": "2026-12-14T07:02:25Z",
       "sync": "synced",
       "checked_on": "2026-12-14"
     },
@@ -1690,7 +1690,7 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-13T05:40:25Z",
+      "metrics_as_of": "2026-12-14T07:02:25Z",
       "sync": "synced",
       "checked_on": "2026-12-14"
     },
@@ -1761,7 +1761,7 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-13T05:40:25Z",
+      "metrics_as_of": "2026-12-14T07:02:25Z",
       "sync": "synced",
       "checked_on": "2026-12-14"
     },
@@ -1832,7 +1832,7 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-13T05:40:25Z",
+      "metrics_as_of": "2026-12-14T07:02:25Z",
       "sync": "synced",
       "checked_on": "2026-12-14"
     },
@@ -1857,7 +1857,7 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-13T01:10:58Z",
+      "metrics_as_of": "2026-12-14T06:33:02Z",
       "sync": "synced",
       "checked_on": "2026-12-14"
     },
@@ -1881,7 +1881,7 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-13T05:36:09Z",
+      "metrics_as_of": "2026-12-14T06:51:06Z",
       "sync": "synced",
       "checked_on": "2026-12-14"
     },
@@ -1904,7 +1904,7 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-13T05:40:25Z",
+      "metrics_as_of": "2026-12-14T07:02:25Z",
       "sync": "synced",
       "checked_on": "2026-12-14"
     },
@@ -1928,7 +1928,7 @@
         "link_clicks": 0,
         "engagement_rate_pct": 50
       },
-      "metrics_as_of": "2026-12-13T05:36:09Z",
+      "metrics_as_of": "2026-12-14T06:51:06Z",
       "sync": "synced",
       "checked_on": "2026-12-14"
     },
@@ -1951,7 +1951,7 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-13T05:40:25Z",
+      "metrics_as_of": "2026-12-14T07:02:25Z",
       "sync": "synced",
       "checked_on": "2026-12-14"
     },
@@ -2022,7 +2022,7 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-13T00:55:57Z",
+      "metrics_as_of": "2026-12-14T07:02:25Z",
       "sync": "synced",
       "checked_on": "2026-12-14"
     },
@@ -2047,7 +2047,7 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-13T01:10:58Z",
+      "metrics_as_of": "2026-12-14T06:33:02Z",
       "sync": "synced",
       "checked_on": "2026-12-14"
     },
@@ -2095,7 +2095,7 @@
         "link_clicks": 0,
         "engagement_rate_pct": 33.33
       },
-      "metrics_as_of": "2026-12-13T05:36:09Z",
+      "metrics_as_of": "2026-12-14T06:51:06Z",
       "sync": "synced",
       "checked_on": "2026-12-14"
     },
@@ -2263,7 +2263,7 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-13T00:51:35Z",
+      "metrics_as_of": "2026-12-14T06:51:06Z",
       "sync": "synced",
       "checked_on": "2026-12-14"
     },
@@ -2525,7 +2525,7 @@
         "link_clicks": 0,
         "engagement_rate_pct": 100
       },
-      "metrics_as_of": "2026-12-13T00:51:35Z",
+      "metrics_as_of": "2026-12-14T06:51:06Z",
       "sync": "synced",
       "checked_on": "2026-12-14"
     },
@@ -2882,7 +2882,7 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-13T05:40:25Z",
+      "metrics_as_of": "2026-12-14T06:33:02Z",
       "sync": "synced",
       "checked_on": "2026-12-14"
     },
@@ -2906,7 +2906,7 @@
         "link_clicks": 0,
         "engagement_rate_pct": 100
       },
-      "metrics_as_of": "2026-12-13T05:36:09Z",
+      "metrics_as_of": "2026-12-14T06:51:06Z",
       "sync": "synced",
       "checked_on": "2026-12-14"
     }
