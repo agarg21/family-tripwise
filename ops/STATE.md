@@ -3,9 +3,9 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-14 transactions=9
-run: {id: 2026-12-14T16:03:58Z, started_at: 2026-12-14T16:03:58Z}
+run: none
 last_public_release: 3fb0cbcc 12-14 15:3xZ G16 NYC Noon Year's Eve (SI Children's Museum) card (live); before: 65a5f33f SeaWorld SD Fun Card
-active: none
+active: {id: G13-bgw-funcard, branch: q/G13-bgw-funcard (d35298c4), next: persona 3.67 FAIL x2 (A trip-fit cap 3; generated 'Listed until' chip reads firm = G09w P2, all-pages wording needs owner yes; no Williamsburg photo, Commons 429 Dec 14). Integrity PASS_WITH_P3, design 4.0 PASS_WITH_P3. Cycle 3: add credited Williamsburg Commons photo (D17) when reachable + hub row '(1-2 days: tickets cheaper)', re-shoot, re-review; moot after Dec 25 (file names dec25)}
 
 ## Holds (what, unblock)
 - D67 study past results (7afb9483): if the study receipts are re-priced before Dec 18 (Christmas) / Dec 25 (New Year), run `node tools/holiday-hotel-study-snapshot.mjs` in the same commit (test fails otherwise). P3s: answer box could add seen dates; past label ~33 words; box Christmas bullet repeats headline; range cells wrap at 390.
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-14 16:0xZ G13 Dec 14 audit rank 14 (Busch Gardens passes 'no offer'): BGW Fun Cards + tickets read Dec 14: BG card $104.99, 2-Park $124.99, Three-Day $114, single $39.99; 4 days for 2+2 ≈ $616 vs $420 (save ≈ $196, 32%), pays off from day 3. HELD on q/G13-bgw-funcard: persona 3.67 x2 (clarity all 4+; A usefulness capped, trip fit), integrity PASS_WITH_P3, design 4.0 PASS_WITH_P3. NEXT: cycle 3 with a photo, or Dec 15 re-reads.
 - 12-14 15:0xZ G16 row 10 NYE re-search released 3fb0cbcc (live): SI Children's Museum NYE page (2026, read Dec 14): Dec 31 11:30-2:30, noon + 2 p.m. countdowns, $10 pp → ≈ $40 for 4; card + news line on the NYC Christmas page. CMOM ball drop still undated; NCM still 2025. Persona 4.17 (A 5/5/4/4, B 4/4/4/4, C 4/4/4/4), design 4.0 PASS_WITH_P3, integrity PASS_WITH_P3. NEXT: Dec 14 audit list; Union Square market one more look.
 - 12-14 14:0xZ G13 (Dec 14 audit; SeaWorld passes rank 16 'no offer today') released 65a5f33f (live): SeaWorld SD Fun Card re-read Dec 14: Holiday Sale $104.99 (was $77.99 presale), Two-Day $105.00, file name endsdic25. Re-listed: 2+2, 3 visits ≈ $660 vs $420, save ≈ $240 (36%), only for 3+ visits; og image regenerated. Persona c2 4.20 (A 5/4/4/4, B 5/4/5/4, C 4/4/5/4), design 4.1 PASS_WITH_P3, integrity PASS_WITH_P3. NEXT: audit list (ranks 1-7 wait Dec 15 re-reads; rank 8 template line = 7 pages, needs approval); SeaWorld SA / BGW passes re-list.
-- 12-14 13:0xZ G16 trend flag t-a071f8a433 closed (no page change): 10News "Coronado boat parade" = the San Diego Bay Parade of Lights (passes Coronado; sandiego.org/Port listings), already on the SD holiday page with Dec 13 and 20. flags.json empty; no deal flags. NEXT: Dec 14 audit list top-down (ops/page-quality/2026-12-14-audit.md); picks row 1 from Dec 17.
