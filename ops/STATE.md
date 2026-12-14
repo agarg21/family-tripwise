@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-14 transactions=10
-run: none
+run: {id: 2026-12-14T20:04:01Z, started_at: 2026-12-14T20:04:01Z}
 last_public_release: d9384ea0 12-14 17:4xZ G13 BGW Fun Card re-listed (live; release.json 99083c58 = resort-status data 18:44Z); before: 3fb0cbcc NYC Noon Year's Eve card
 active: none
 
