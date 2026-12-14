@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-14 transactions=11
-run: {id: 2026-12-14T22:04Z, started_at: 2026-12-14T22:04Z}
-last_public_release: cf88a794 12-14 21:3xZ G13 SD teens trust line 30 words (live); before: d9384ea0 BGW Fun Card re-listed
+today: 2026-12-14 transactions=12
+run: none
+last_public_release: e34db071 12-14 22:3xZ Chicago NYE card: Navy Pier drone show + river fireworks (live); before: cf88a794 SD teens trust line
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-14 22:0xZ trend t-89e5850e18 (live e34db071): Chicago NYE card now Navy Pier free drone show then fireworks (listing 11:53 p.m., page modified Dec 8; "10-minute" dropped) + free fireworks along the river at midnight (Choose Chicago), news line to Dec 31. t-a36ecd65fa (Palm Coast FL) closed. 3 reviews pass (persona 4.08, design 4.14). 2 new NYC flags pending. NEXT: those flags, Dec 15 re-reads.
 - 12-14 21:0xZ G13 Dec 14 audit rank 14 (live cf88a794): SD teens top trust line 33 -> 30 words (Prices checked, Dec abbreviations; all dates kept), clearing the long-paragraph signal from picks row 3. 2 new trend flags landed mid-run (next run). NEXT: trend flags, Dec 15 re-reads, picks row 1 from Dec 17.
 - 12-14 20:0xZ trend flags t-b08622a785 (sponsored Hard Rock NYC Fever vouchers; official offers page shows none) and t-02f00eeec0 (Patti LaBelle concert) closed, no page change. NEXT: Dec 15 re-reads, Dec 14 audit list, picks row 1 from Dec 17.
-- 12-14 19:0xZ P3 brand pass photo 'twice' (Muse 12-14 #3) closed, no change: Playwright at 320/390/1023/1024/1280 shows 1 visible figure on all 5 brand pass pages (beside-h1 from 1024, banner below); the 2nd copy shows only in CSS-less text reads. NEXT: Dec 15 re-reads (hotel July facts, NYC teens, Bloomingdale's), Dec 14 audit list, picks row 1 from Dec 17.
