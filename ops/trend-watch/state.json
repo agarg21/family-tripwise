@@ -41,20 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l5584063a6be5": "2026-12-14T18:00Z",
-    "tdcdae5475450": "2026-12-14T18:00Z",
-    "lac91e00dd50f": "2026-12-14T18:00Z",
-    "taee9606642f4": "2026-12-14T18:00Z",
-    "ld18099be3251": "2026-12-14T18:00Z",
-    "tfbde7926c8f3": "2026-12-14T18:00Z",
-    "lbbd76fe0d531": "2026-12-14T18:00Z",
-    "tdab7ca446fb0": "2026-12-14T18:00Z",
-    "l42cc7afc2f85": "2026-12-14T18:00Z",
-    "tf5bcffdc8836": "2026-12-14T18:00Z",
-    "le2dc9ad28498": "2026-12-14T18:00Z",
-    "tbc7ccb13edcf": "2026-12-14T18:00Z",
-    "l636fc531b07a": "2026-12-14T18:00Z",
-    "tebad6d32b0c2": "2026-12-14T18:00Z",
     "l4f33bc6a6ac6": "2026-12-14T20:00Z",
     "t82fb9dcbdb3d": "2026-12-14T20:00Z",
     "l307c6fa2b514": "2026-12-14T20:00Z",
@@ -446,9 +432,27 @@
     "l746d879db17c": "2026-12-19T17:00Z",
     "tf18b0c0058b6": "2026-12-19T17:00Z",
     "lccdf185a09d5": "2026-12-19T17:00Z",
-    "t0d6c5e6e6ba8": "2026-12-19T17:00Z"
+    "t0d6c5e6e6ba8": "2026-12-19T17:00Z",
+    "l83c47570468b": "2026-12-19T19:00Z",
+    "t03a0a7efe95f": "2026-12-19T19:00Z",
+    "l5a54fffb60c3": "2026-12-19T19:00Z",
+    "t490f0ec93918": "2026-12-19T19:00Z",
+    "lb2ff01fcb406": "2026-12-19T19:00Z",
+    "t052cd03730de": "2026-12-19T19:00Z",
+    "l0c2194000827": "2026-12-19T19:00Z",
+    "t5e0cbe9d0b77": "2026-12-19T19:00Z",
+    "l300ce407f3c8": "2026-12-19T19:00Z",
+    "tc885047861b2": "2026-12-19T19:00Z",
+    "lb45ca78e9449": "2026-12-19T19:00Z",
+    "t1917453fe07a": "2026-12-19T19:00Z"
   },
   "recent": [
+    {"k":"300ce407f3c8","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/music/live-music-picks-previews/rb-queen-patti-labelle-holds-court-in-orlando/","h":"R&B queen Patti LaBelle holds court in Orlando","p":"2026-12-14T18:36Z","fs":"2026-12-14T19:05Z","t":"2026-12-14T18:36Z","s":7,"g":{"fit":["city:Orlando","topic:disney"],"novelty":["first","published<24h"],"actionable":["place:walt disney theater"]},"d":1,"e":["walt disney theater","dr phillips center"],"f":"t-02f00eeec0","pr":"normal"},
+    {"k":"83c47570468b","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/hotel-nyc-free-experiences-stay-booked-free/","h":"This Iconic hotel in NYC is giving away free experiences with every stay booked & you could see a Ballet of Lights for…","p":"2026-12-14T18:34Z","fs":"2026-12-14T19:05Z","t":"2026-12-14T18:34Z","s":7,"g":{"fit":["city:New York City","topic:lights"],"novelty":["new","published<24h"],"actionable":["price:free"]},"f":"t-b08622a785","pr":"normal"},
+    {"k":"b45ca78e9449","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/14/ksat-community-town-hall-finding-balance-for-your-body-mind/","h":"KSAT Community Town Hall: Finding Balance For Your Body & Mind","p":"2026-12-14T18:22Z","fs":"2026-12-14T19:05Z","t":"2026-12-14T18:22Z","s":4,"g":{"fit":["city:San Antonio (local outlet)","topic:holidays"],"novelty":["published<24h"],"actionable":["place:ksat community town hall"]},"e":["ksat community town hall"]},
+    {"k":"b2ff01fcb406","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/14/tour-the-world-with-holiday-treats-from-these-6-chicago-bakeries/","h":"Tour The World With Holiday Treats From These 6 Chicago Bakeries","p":"2026-12-14T18:07Z","fs":"2026-12-14T19:05Z","t":"2026-12-14T18:07Z","s":5,"g":{"fit":["city:Chicago","topic:holiday,christmas"],"novelty":["published<24h"],"actionable":["place:tour the world"]},"e":["tour the world"]},
+    {"k":"5a54fffb60c3","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/russia-declares-ceasefire-for-christmas-new-years-as-leaders-meet-during-g20-summit/","h":"Russia declares ceasefire for Christmas, New Year's as leaders meet during G20 Summit","p":"2026-12-14T17:51Z","fs":"2026-12-14T19:05Z","t":"2026-12-14T17:51Z","s":5,"g":{"fit":["city:New York City (local outlet)","topic:christmas,holidays"],"novelty":["new","published<24h"],"actionable":[]}},
+    {"k":"0c2194000827","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/four-flagler-county-students-receive-sheriffs-great-kid-award/VJYGPYSNABGRRN6UQ3X2NFGCKE/","h":"Four Flagler County students receive Sheriff's Great Kid Award","p":"2026-12-14T17:24Z","fs":"2026-12-14T19:05Z","t":"2026-12-14T17:24Z","s":4,"g":{"fit":["city:Orlando (local outlet)","family:kid"],"novelty":["published<24h"],"actionable":["date:dec. 10"]}},
     {"k":"746d879db17c","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/news/crime/st-marys-county-scam-investigations/65-4174f470-dfe1-4b6a-ae4d-ba00ff561c66","h":"Scam surge: Authorities say 3 fraud schemes cost residents $200K in St. Mary's Co.","p":"2026-12-14T16:52Z","fs":"2026-12-14T17:05Z","t":"2026-12-14T16:52Z","s":4,"g":{"fit":["city:Washington DC (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":["price:$2"]}},
     {"k":"41c852012bb6","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/sam-houston-high-school-theater-teacher-wrote-musical-after-budget-cuts/","h":"Sam Houston High School's theater program couldn't afford musical scripts. The director wrote his own.","p":"2026-12-14T16:37Z","fs":"2026-12-14T17:05Z","t":"2026-12-14T16:37Z","s":7,"g":{"fit":["city:San Antonio","family:family"],"novelty":["first","2026","published<24h"],"actionable":["date:december 14"]},"f":"t-0c1995da82","pr":"normal"},
     {"k":"71b7f8cf1795","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/weather/2026/12/14/first-snow-record","h":"First snow of season hits Chicago, setting record for latest observed snowfall","p":"2026-12-14T16:26Z","fs":"2026-12-14T17:05Z","t":"2026-12-14T16:26Z","s":6,"g":{"fit":["city:Chicago","topic:snow"],"novelty":["first","published<24h"],"actionable":[]}},
@@ -473,12 +477,6 @@
     {"k":"1b557aea7c3c","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/weather/finally-snow-chicagos-first-snow-of-the-season-looks-to-arrive-monday/","h":"Finally, snow?! Chicago's first snow of the season looks to arrive Monday","p":"2026-12-13T18:53Z","fs":"2026-12-13T19:04Z","t":"2026-12-13T18:53Z","s":7,"g":{"fit":["city:Chicago","topic:snow"],"novelty":["first","published<24h"],"actionable":["date:monday"]},"f":"t-cd522702d0","pr":"normal"},
     {"k":"67d47d1b6db5","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/disneys-port-orleans-resort-riverside-unveils-new-princess-frog-rooms/WLNIZDZ5WZHERJAB7PFWFOFLNI/","h":"Disney's Port Orleans Resort - Riverside unveils new Princess and the Frog rooms","p":"2026-12-13T18:44Z","fs":"2026-12-13T19:04Z","t":"2026-12-13T18:44Z","s":5,"g":{"fit":["city:Orlando (local outlet)","topic:disney"],"novelty":["unveils","new","published<24h"],"actionable":[]},"d":1},
     {"k":"0f80abdfdc5d","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/snowball-express-honors-hundreds-military-families-walt-disney-world/HXDG2G4RRNA5JEL42WK7M7IDQU/","h":"Snowball Express honors hundreds of military families at Walt Disney World","p":"2026-12-13T18:44Z","fs":"2026-12-13T19:04Z","t":"2026-12-13T18:44Z","s":7,"g":{"fit":["city:Orlando","family:families","topic:disney"],"novelty":["published<24h"],"actionable":["place:walt disney world"]},"d":1,"e":["walt disney world"],"f":"t-962e466968","pr":"normal"},
-    {"k":"be5cc61c8a68","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/goodwill-industries-central-florida-open-larger-holly-hill-store-next-month/TX4HK7LWDNCL5DLMGWZK3TINWQ/","h":"Goodwill Industries of Central Florida to open larger Holly Hill store next month","p":"2026-12-13T18:44Z","fs":"2026-12-13T19:04Z","t":"2026-12-13T18:44Z","s":7,"g":{"fit":["city:Orlando","topic:grand opening"],"novelty":["grand opening","published<24h"],"actionable":["date:jan. 11"]},"f":"t-e934264c3c","pr":"normal"},
-    {"k":"30fa6f29981b","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/walt-disney-world-volunteers-marines-sort-43000-toys-central-florida-kids/CH3DH72ASVGKTIQOY7SKIFUNZ4/","h":"Walt Disney World volunteers and Marines sort 43,000 toys for Central Florida kids","p":"2026-12-13T18:43Z","fs":"2026-12-13T19:04Z","t":"2026-12-13T18:43Z","s":7,"g":{"fit":["city:Orlando","family:kids","topic:disney,holiday"],"novelty":["published<24h"],"actionable":["place:walt disney world"]},"d":1,"e":["walt disney world"],"f":"t-962e466968","pr":"normal"},
-    {"k":"c32953ac9ba4","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/holiday-food-drive-rosecrans/","h":"Hundreds of San Diego families receive holiday aid","p":"2026-12-13T17:56Z","fs":"2026-12-13T19:04Z","t":"2026-12-13T17:56Z","s":6,"g":{"fit":["city:San Diego","family:families","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"7887e75c3183","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/wicker-parks-indoor-farmers-market/2026-12-13/","h":"Wicker Park's Indoor Farmer's Market","p":"2026-12-13T16:00Z","fs":"2026-12-14T07:04Z","t":"2026-12-13T16:00Z","s":7,"g":{"fit":["city:Chicago (local outlet)","family:family friendly"],"novelty":["returns","published<24h"],"actionable":["place:wicker park's indoor farmer's market","price:free"]},"e":["wicker park's indoor farmer's market","wicker park"],"f":"t-a5e40d6220","pr":"normal"},
-    {"k":"a8acab40ccc4","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/lake-eola-park-cancels-all-sunday-holiday-events-due-severe-weather/PQ4FWKVXABGNXIP2WQQWW4S4EE/","h":"Lake Eola Park cancels all Sunday holiday events due to severe weather","p":"2026-12-13T15:18Z","fs":"2026-12-13T16:06Z","t":"2026-12-13T15:18Z","s":6,"g":{"fit":["city:Orlando","topic:holiday"],"novelty":["published<24h"],"actionable":["date:sunday","place:lake eola park"]},"e":["lake eola park"],"f":"t-c5d41e3b38","pr":"normal"},
-    {"k":"dd8edf8724f7","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/lake-george-family-christmas-small-town/","h":"Not Lake Placid, not Ithaca: Lake George is New York's best small town for a family Christmas, ranked 21st in the US ou…","p":"2026-12-13T14:40Z","fs":"2026-12-13T15:00Z","t":"2026-12-13T14:40Z","s":8,"g":{"fit":["city:New York City","family:family","topic:christmas,lights,holiday"],"novelty":["new","published<24h"],"actionable":[]},"b":["instagram"],"f":"t-0b55b94fa4","pr":"normal"},
-    {"k":"0ee25e3fdb06","c":"San Diego","o":"kpbs.org","n":"KPBS (Arts & Culture)","u":"https://www.kpbs.org/news/arts-culture/2026/12/13/video-games-can-bring-the-whole-family-together-this-holiday-season","h":"Video games can bring the whole family together this holiday season","p":"2026-12-13T12:15Z","fs":"2026-12-13T22:04Z","t":"2026-12-13T12:15Z","s":7,"g":{"fit":["city:San Diego (local outlet)","family:family","topic:holiday"],"novelty":["this year","published<24h"],"actionable":[]},"f":"t-e370a11194","pr":"normal"}
+    {"k":"be5cc61c8a68","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/goodwill-industries-central-florida-open-larger-holly-hill-store-next-month/TX4HK7LWDNCL5DLMGWZK3TINWQ/","h":"Goodwill Industries of Central Florida to open larger Holly Hill store next month","p":"2026-12-13T18:44Z","fs":"2026-12-13T19:04Z","t":"2026-12-13T18:44Z","s":7,"g":{"fit":["city:Orlando","topic:grand opening"],"novelty":["grand opening","published<24h"],"actionable":["date:jan. 11"]},"f":"t-e934264c3c","pr":"normal"}
   ]
 }
