@@ -1,6 +1,78 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-89e5850e18",
+      "city": "Chicago",
+      "title": "A massive drone and fireworks show is coming to Chicago's lakefront this New Year's Eve — and there's a second display downtown",
+      "links": [
+        {
+          "outlet": "Secret Chicago",
+          "url": "https://secretchicago.com/new-years-eve-fireworks-show-chicago-2026/",
+          "published": "2026-12-14T20:51Z"
+        }
+      ],
+      "first_seen": "2026-12-14T21:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "topic:fireworks,new year's eve"
+        ],
+        "novelty": [
+          "new",
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve"
+        ]
+      },
+      "matched_terms": [
+        "fireworks",
+        "new year's eve",
+        "new",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-a36ecd65fa",
+      "city": "New York City",
+      "title": "Palm Coast returns with successful Starlight Parade after last year's cancellation",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/palm-coast-returns-with-successful-starlight-parade-after-last-years-cancellation/3I3WAD22GBC2JDPKFTWLVBJDSE/",
+          "published": "2026-12-14T20:42Z"
+        }
+      ],
+      "first_seen": "2026-12-14T21:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:parade,holiday lights"
+        ],
+        "novelty": [
+          "returns",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:saturday",
+          "place:starlight parade"
+        ]
+      },
+      "matched_terms": [
+        "parade",
+        "holiday lights",
+        "returns"
+      ],
+      "score": 8,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
