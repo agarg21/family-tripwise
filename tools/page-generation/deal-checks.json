@@ -917,39 +917,28 @@
         "big_label": "a person for the Busch Gardens card: unlimited visits Feb 12 to Sept 6, 2027 ($124.99 adds Water Country USA); a family of 4 needs 4 cards",
         "headline": "Busch Gardens Williamsburg: unlimited Feb–Sept 2027 visits for $104.99 a person",
         "chips": [
-          "Best for locals and repeat visits",
+          "Pays off on a 3-day weekend",
           "Ages 3+ need a card",
           "Feb to Sept 2027",
-          "Pays off from day 3"
+          "Best for repeat visits"
         ],
         "best_for": "Families within a drive of Williamsburg, Virginia who will spend three or more days at Busch Gardens between February and September 2027.",
         "not_for": "A one-off weekend of one or two days, such as a trip from New York City: day tickets from $39.99 or the $104 Two-Day ticket cost less. No Christmas Town.",
         "cost": "Trip cost: the estimate counts park tickets only; add tax, parking and your trip to Williamsburg (for example a drive or flights and a hotel from New York City, which we have not priced).",
         "spend_save": {
           "party": "2 adults and 2 kids aged 4 and 8",
-          "unit": "4 park days at Busch Gardens, Feb to Sept 2027",
-          "unit_short": "4 park days",
+          "unit": "3 days on one Fri–Sun weekend, Feb to Sept 2027",
+          "unit_short": "3 park days",
           "pays_off_from": 3,
-          "verdict_line": "A 1–2 day weekend trip: day tickets cost less. 3 days within a week: the cards save ≈ $36. A 4th day later in the season: ≈ $196 saved.",
+          "verdict_line": "One Friday-to-Sunday weekend: the cards save ≈ $36. Each later day is free, so a 4th day saves ≈ $196. Only 1–2 days: day tickets cost less.",
           "basis": "Park tickets only; tax, parking and travel not counted.",
-          "note": "Rough estimate, not a quote: $39.99 is the lowest date-specific single-day price and its dates are not shown (the regular single-day price is $121.99, which would make the cards save more); the Three-Day ticket's later visits must fall within 7 days of the first, and its first visit within 6 months of purchase; the ticket prices are Holiday Sale prices too. With Water Country USA (2-Park card, $124.99) four days save ≈ $116. Tax and parking are not counted on either side.",
+          "note": "Rough estimate, not a quote: check the park calendar for open days; the Three-Day ticket's later visits must fall within 7 days of the first, and its first visit within 6 months of purchase; the ticket prices are Holiday Sale prices too. A 4th day on Single-Day tickets (from $39.99, dates not shown; regular $121.99) makes the cards save ≈ $196. The 2-Park card with Water Country USA ($124.99) costs more than the tickets for one weekend. Tax and parking are not counted on either side.",
           "without": {
-            "includes": "For each person, a Three-Day ticket ($114) plus one Single-Day ticket (from $39.99), the cheapest mix we saw for 4 days; no parking.",
+            "includes": "For each person, a Three-Day ticket ($114), the cheapest ticket we saw for 3 days; no parking.",
             "parts": [
               {
                 "what": "Three-Day ticket, Busch Gardens and Water Country USA, $114 a person (4 people)",
                 "unit_amount": 114,
-                "qty": 4,
-                "from": "terms",
-                "source": {
-                  "label": "Busch Gardens Williamsburg tickets page",
-                  "url": "https://buschgardens.com/williamsburg/tickets/theme-park-tickets/",
-                  "observed_on": "2026-12-14"
-                }
-              },
-              {
-                "what": "Single-Day ticket for the 4th day, from $39.99 a person (4 people)",
-                "unit_amount": 39.99,
                 "qty": 4,
                 "from": "terms",
                 "source": {
