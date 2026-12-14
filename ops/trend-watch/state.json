@@ -41,22 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l422fec8bd9cc": "2026-12-14T00:00Z",
-    "tb8da78ab700d": "2026-12-14T00:00Z",
-    "l31b6a760905c": "2026-12-14T00:00Z",
-    "td21193424312": "2026-12-14T00:00Z",
-    "l7c2b54dece84": "2026-12-14T00:00Z",
-    "tc9e5b10b3c6d": "2026-12-14T00:00Z",
-    "l2d4ebaed5e20": "2026-12-14T00:00Z",
-    "tc0c91b808ff9": "2026-12-14T00:00Z",
-    "l0652af30e905": "2026-12-14T00:00Z",
-    "tab5cad0e2bcb": "2026-12-14T00:00Z",
-    "l3190b73460a7": "2026-12-14T00:00Z",
-    "t77629cb89eba": "2026-12-14T00:00Z",
-    "l34bcce497d45": "2026-12-14T00:00Z",
-    "t074f3596ba4b": "2026-12-14T00:00Z",
-    "l773d22f2bd18": "2026-12-14T00:00Z",
-    "tdbf01f1709c7": "2026-12-14T00:00Z",
     "l6327df752195": "2026-12-14T02:00Z",
     "t72ac3c40c2c3": "2026-12-14T02:00Z",
     "l1d97755deea5": "2026-12-14T02:00Z",
@@ -480,9 +464,21 @@
     "l30fa6f29981b": "2026-12-18T19:00Z",
     "t3a9b0092642b": "2026-12-18T19:00Z",
     "l0ee25e3fdb06": "2026-12-18T22:00Z",
-    "t463fe19a3dc4": "2026-12-18T22:00Z"
+    "t463fe19a3dc4": "2026-12-18T22:00Z",
+    "lb6ac91baf676": "2026-12-19T01:00Z",
+    "t71546562fc02": "2026-12-19T01:00Z",
+    "la6dcf0f7e434": "2026-12-19T01:00Z",
+    "t611ad4fe0d18": "2026-12-19T01:00Z",
+    "ldf17f2895cba": "2026-12-19T01:00Z",
+    "t835da0ef26bb": "2026-12-19T01:00Z",
+    "l8d837b7239f3": "2026-12-19T01:00Z",
+    "t6138c3208a05": "2026-12-19T01:00Z"
   },
   "recent": [
+    {"k":"b6ac91baf676","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/weather/chicago-weather-monday-12142026/","h":"Monday forecast: Cloudy skies and snow chances to start the week","p":"2026-12-14T00:59Z","fs":"2026-12-14T01:05Z","t":"2026-12-14T00:59Z","s":5,"g":{"fit":["city:Chicago","topic:snow"],"novelty":["published<24h"],"actionable":["date:monday"]}},
+    {"k":"a6dcf0f7e434","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/adoption-fees-for-military-waived-due-to-donation-at-woodward-animal-center","h":"Adoption Fees for Military Waived Due to Donation at Woodward Animal Center","p":"2026-12-13T23:54Z","fs":"2026-12-14T01:05Z","t":"2026-12-13T23:54Z","s":7,"g":{"fit":["city:San Diego (local outlet)","family:families"],"novelty":["announced","published<24h"],"actionable":["date:friday","place:woodward animal center"]},"e":["woodward animal center","helen woodward animal center"],"f":"t-75435e2427","pr":"normal"},
+    {"k":"df17f2895cba","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/life/holidays/converse-light-show-christmas-display-december-2026/273-0a2bfb96-532a-4c32-8f37-d56143800bb4","h":"Converse family's Christmas light display shines on for another year. Here's when you can stop by.","p":"2026-12-13T23:14Z","fs":"2026-12-14T01:05Z","t":"2026-12-13T23:14Z","s":5,"g":{"fit":["city:San Antonio (local outlet)","family:family","topic:christmas,light display"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"8d837b7239f3","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/crime/bryan-man-sentenced-28-years-prison-child-pornography/500-81cab6ef-3632-4072-a368-e5aa58d82e85","h":"Bryan man sentenced to 28 years in prison for child pornography possession","p":"2026-12-13T22:39Z","fs":"2026-12-14T01:05Z","t":"2026-12-13T22:39Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","family:child"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"1b557aea7c3c","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/weather/finally-snow-chicagos-first-snow-of-the-season-looks-to-arrive-monday/","h":"Finally, snow?! Chicago's first snow of the season looks to arrive Monday","p":"2026-12-13T18:53Z","fs":"2026-12-13T19:04Z","t":"2026-12-13T18:53Z","s":7,"g":{"fit":["city:Chicago","topic:snow"],"novelty":["first","published<24h"],"actionable":["date:monday"]},"f":"t-cd522702d0","pr":"normal"},
     {"k":"67d47d1b6db5","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/disneys-port-orleans-resort-riverside-unveils-new-princess-frog-rooms/WLNIZDZ5WZHERJAB7PFWFOFLNI/","h":"Disney's Port Orleans Resort - Riverside unveils new Princess and the Frog rooms","p":"2026-12-13T18:44Z","fs":"2026-12-13T19:04Z","t":"2026-12-13T18:44Z","s":5,"g":{"fit":["city:Orlando (local outlet)","topic:disney"],"novelty":["unveils","new","published<24h"],"actionable":[]},"d":1},
     {"k":"0f80abdfdc5d","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/snowball-express-honors-hundreds-military-families-walt-disney-world/HXDG2G4RRNA5JEL42WK7M7IDQU/","h":"Snowball Express honors hundreds of military families at Walt Disney World","p":"2026-12-13T18:44Z","fs":"2026-12-13T19:04Z","t":"2026-12-13T18:44Z","s":7,"g":{"fit":["city:Orlando","family:families","topic:disney"],"novelty":["published<24h"],"actionable":["place:walt disney world"]},"d":1,"e":["walt disney world"],"f":"t-962e466968","pr":"normal"},
@@ -506,10 +502,6 @@
     {"k":"a22a9dd2c9bb","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/12/orlando-holiday-events-canceled-sunday-due-to-weather-concerns/","h":"Orlando holiday events canceled Sunday due to weather concerns","p":"2026-12-12T23:59Z","fs":"2026-12-13T00:04Z","t":"2026-12-12T23:59Z","s":5,"g":{"fit":["city:Orlando","topic:holiday"],"novelty":["published<24h"],"actionable":["date:sunday"]},"f":"t-c5d41e3b38","pr":"normal"},
     {"k":"c384ed9e9ff0","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/christmas-wards-toy-drive/","h":"Chicago families receive gifts through Christmas in the Wards event","p":"2026-12-12T23:39Z","fs":"2026-12-13T00:04Z","t":"2026-12-12T23:39Z","s":7,"g":{"fit":["city:Chicago","family:families","topic:christmas"],"novelty":["published<24h"],"actionable":["date:friday"]},"f":"t-949dc0e3fb","pr":"normal"},
     {"k":"37cedd2b71f8","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/harmony-high-school-band-london-new-years-day-parade/74684364","h":"Harmony High School marching band preparing to perform in London's New Year's Day Parade","p":"2026-12-12T23:22Z","fs":"2026-12-13T00:04Z","t":"2026-12-12T23:22Z","s":6,"g":{"fit":["city:Orlando (local outlet)","topic:parade"],"novelty":["new","published<24h"],"actionable":["place:london's new year's day parade"]},"e":["london's new year's day parade"]},
-    {"k":"fa840f0cb8e0","c":"Orlando","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/local/2026/12/it-gives-us-hope-and-joy-snowball-express-takes-families-of-fallen-first-responders-to-disney-world/","h":"'It gives us hope and joy': Snowball Express takes families of fallen first responders to Disney World","p":"2026-12-12T23:10Z","fs":"2026-12-13T00:04Z","t":"2026-12-12T23:10Z","s":9,"g":{"fit":["city:Orlando","family:families","topic:disney"],"novelty":["first","new","published<24h"],"actionable":["place:disney world"]},"d":1,"e":["disney world"],"f":"t-02dff5c66b","pr":"normal"},
-    {"k":"1abf3002a8a3","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/chicago-christmas-tree-history-the-shipwreck-origins/","h":"Chicago Christmas tree history: the shipwreck origins","p":"2026-12-12T21:52Z","fs":"2026-12-13T00:04Z","t":"2026-12-12T21:52Z","s":6,"g":{"fit":["city:Chicago","topic:christmas"],"novelty":["first","published<24h"],"actionable":[]}},
-    {"k":"94f99502efd5","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/universal-horror-make-up-show-reopens-with-new-scares-blumhouse-films/3RQEVUVCPJEPZB4W2AKQ7BRUTU/","h":"Universal Horror Make-Up Show reopens with new scares and Blumhouse films","p":"2026-12-12T20:44Z","fs":"2026-12-12T21:04Z","t":"2026-12-12T20:44Z","s":7,"g":{"fit":["city:Orlando","topic:universal"],"novelty":["new","published<24h"],"actionable":["date:december 11"]},"f":"t-5a88890b5f","pr":"normal"},
-    {"k":"ddcf5932b162","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/christmas-concert-morse-high-school/","h":"Free Christmas concert at Morse High School","p":"2026-12-12T20:32Z","fs":"2026-12-12T21:04Z","t":"2026-12-12T20:32Z","s":4,"g":{"fit":["city:San Diego (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["price:free"]}},
-    {"k":"0d1517026b85","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/san-diego-guide/slightly-stoopid-field-dreamz-petco-park-2027/","h":"Slightly Stoopid's Field of Dreamz festival returns to San Diego","p":"2026-12-12T19:44Z","fs":"2026-12-12T20:04Z","t":"2026-12-12T19:44Z","s":8,"g":{"fit":["city:San Diego","topic:festival"],"novelty":["returns","published<24h"],"actionable":["date:saturday","place:petco park"]},"e":["petco park"],"f":"t-66868b3a87","pr":"normal"}
+    {"k":"fa840f0cb8e0","c":"Orlando","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/local/2026/12/it-gives-us-hope-and-joy-snowball-express-takes-families-of-fallen-first-responders-to-disney-world/","h":"'It gives us hope and joy': Snowball Express takes families of fallen first responders to Disney World","p":"2026-12-12T23:10Z","fs":"2026-12-13T00:04Z","t":"2026-12-12T23:10Z","s":9,"g":{"fit":["city:Orlando","family:families","topic:disney"],"novelty":["first","new","published<24h"],"actionable":["place:disney world"]},"d":1,"e":["disney world"],"f":"t-02dff5c66b","pr":"normal"}
   ]
 }
