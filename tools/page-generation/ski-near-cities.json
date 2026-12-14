@@ -316,7 +316,7 @@
           "getting_there": "Drive.",
           "kids": [
             "Takes the SKI NY Kids Passport any day, holidays included",
-            "Kids group lessons for ages 4–12 were listed last season; 2026–27 not posted"
+            "Kidscamp group lessons for ages 4–12 on weekends and holiday periods from Dec 19 (lesson page, read Dec 14)"
           ],
           "price_rows": [],
           "price_note": "2026–27 day prices weren't on its pages on Nov 10.",
@@ -329,6 +329,10 @@
             {
               "label": "SKI NY Kids Passport",
               "url": "https://www.iskiny.com/ski-ride/kids-passport"
+            },
+            {
+              "label": "Belleayre kids group lessons",
+              "url": "https://www.belleayre.com/lesson/youth-group-lesson-packages/"
             }
           ],
           "card_figure": {
@@ -363,7 +367,89 @@
           }
         }
       ],
-      "subhead": "North Jersey, the Hudson Valley, the Catskills and the Poconos: kids' lesson ages, free-kid rules and grade-school passes, from each hill's own page."
+      "subhead": "North Jersey, the Hudson Valley, the Catskills and the Poconos: kids' lesson ages, free-kid rules and grade-school passes, from each hill's own page.",
+      "lessons": {
+        "note": "One child in a group lesson, from each hill's lesson page on the date shown. Lift ticket and rental are extra unless the row says so.",
+        "rows": [
+          {
+            "hill": "belleayre",
+            "youngest": "Ages 4–6, beginner ski Kidscamp, 2 hours",
+            "price": "$139 online",
+            "detail": "Day-of $155; ages 7–12 $119 online. Lower-mountain ticket included; rental extra. The hill says buy ahead; weekends and holiday periods from Dec 19.",
+            "read": "2026-12-14",
+            "source": {
+              "label": "Belleayre kids group lessons",
+              "url": "https://www.belleayre.com/lesson/youth-group-lesson-packages/"
+            }
+          },
+          {
+            "hill": "big-snow",
+            "youngest": "Ages 5–12, Camp BIG for beginners, 3 hours",
+            "price": "$149.99 + tax",
+            "detail": "Rentals, helmet, jacket and pants included. Reservations highly recommended.",
+            "read": "2026-12-13",
+            "source": {
+              "label": "Camp BIG children's program",
+              "url": "https://www.bigsnowamericandream.com/childrens-programs/"
+            }
+          },
+          {
+            "hill": "thunder-ridge",
+            "youngest": "Ages 4–7, Thunderbolts group lesson",
+            "price": "$75 weekends, $55 midweek",
+            "detail": "75 minutes on weekends and holidays, 60 midweek. Lift ticket and rental extra. Online only, once it posts an opening date.",
+            "read": "2026-12-13",
+            "source": {
+              "label": "Thunder Ridge daily group lessons",
+              "url": "https://thunderridgeski.com/lessons-and-racing/snowsports-school/daily-group-lessons/"
+            }
+          },
+          {
+            "hill": "mount-peter",
+            "youngest": "Ages 3–5, KinderLand, 1.5 hours (potty trained)",
+            "price": "Not on its page",
+            "detail": "Free 50-minute beginner lessons from age 5 with a paid all-day ticket. Arrive 90 minutes early, 2 hours if renting.",
+            "read": "2026-12-14",
+            "source": {
+              "label": "Mount Peter lessons",
+              "url": "https://mtpeter.com/ski-snowboard-lessons/"
+            }
+          },
+          {
+            "hill": "mountain-creek",
+            "youngest": "Ages 4–12, Kids Camp, 2-hour lesson",
+            "price": "Not on its page",
+            "detail": "Full-day ticket and rental included. Sold online only.",
+            "read": "2026-12-13",
+            "source": {
+              "label": "Mountain Creek kids programs",
+              "url": "https://mountaincreek.com/skiing-riding/lessons-camps/kids-programs/"
+            }
+          },
+          {
+            "hill": "camelback",
+            "youngest": "Ages 4–14, 90 minutes or 3 hours",
+            "price": "Not on its page",
+            "detail": "Beginner lift ticket included; the 3-hour lesson adds a full-day rental. Buy online only; prices vary on weekends and holidays.",
+            "read": "2026-12-13",
+            "source": {
+              "label": "Camelback kids lessons",
+              "url": "https://www.camelbackresort.com/ski-ride-academy/children-lessons"
+            }
+          },
+          {
+            "hill": "hunter",
+            "youngest": "Ages 7–14 in child group lessons; younger kids in smaller groups",
+            "price": "Not readable",
+            "detail": "Its lesson pages could not be read Dec 14; ages read Nov 10 on its first-timer page.",
+            "read": "2026-11-10",
+            "source": {
+              "label": "Hunter first-timer lessons",
+              "url": "https://www.huntermtn.com/plan-your-trip/ski-and-ride-lessons/first-timers"
+            }
+          }
+        ]
+      }
     },
     "boston": {
       "place": "Boston",

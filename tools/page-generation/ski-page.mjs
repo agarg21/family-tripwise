@@ -69,6 +69,16 @@ export function validateSkiCity(city) {
   if (city.answer && hasPrice(city.answer.label)) errors.push("answer label holds a price");
   for (const b of city.bullets) if (hasPrice(b.label)) errors.push(`bullet label ${b.label} holds a price`);
   for (const p of city.picks) if (hasPrice(p.label)) errors.push(`pick label ${p.label} holds a price`);
+  // Kids' lessons table (Rhea picks 2026-12-14 row 2): one row per hill, each with its own read date;
+  // price and detail hide 30 days after that read, like every other price here.
+  for (const r of city.lessons?.rows ?? []) {
+    if (!ids.has(r.hill)) errors.push(`lesson: unknown ${r.hill}`);
+    if (!ISO.test(r.read ?? "")) errors.push(`lesson ${r.hill}: bad read`);
+    for (const key of ["youngest", "price", "detail"]) if (!r[key]) errors.push(`lesson ${r.hill}: missing ${key}`);
+    if (hasPrice(r.youngest)) errors.push(`lesson ${r.hill}: youngest holds a price`);
+    if (!/^https:\/\//.test(r.source?.url ?? "") || !r.source?.label) errors.push(`lesson ${r.hill}: source`);
+  }
+  if (city.lessons && hasPrice(city.lessons.note)) errors.push("lessons note holds a price");
   for (const ps of city.passes ?? []) {
     for (const key of ["name", "who", "gives", "how", "limits"]) if (!ps[key]) errors.push(`${ps.name}: missing ${key}`);
     for (const key of ["name", "who", "gives", "how", "limits"]) if (hasPrice(ps[key])) errors.push(`${ps.name}: ${key} holds a price`);
@@ -133,6 +143,28 @@ export function skiPage(slug, data = skiData(), today = easternDate()) {
             <ul><li>${e(ps.gives)}</li>${fresh && ps.fee_priced ? `<li><strong>Cost:</strong> ${e(ps.fee_priced)}</li>` : ""}<li><strong>How:</strong> ${e(ps.how)}</li><li><strong>Where:</strong> ${e(ps.limits)}</li></ul>
             <p class="holiday-source"><a href="${e(ps.source.url)}">${e(ps.source.label)}</a> (read ${short(obs)})</p>
           </article>`).join("\n");
+  // A lesson price shows only from its read date to 30 days after it.
+  const lessonFresh = (r) => { const a = ageDays(r.read, today); return a >= 0 && a <= MAX_PRICE_AGE_DAYS; };
+  const lessonRows = (city.lessons?.rows ?? []).map((r) => {
+    const h = byId(r.hill);
+    const ok = lessonFresh(r) || !hasPrice(r.price);
+    const price = ok ? r.price : "Check live";
+    const detail = lessonFresh(r) || !hasPrice(r.detail) ? r.detail : "";
+    return `              <tr><th scope="row"><a href="#${e(h.id)}">${e(h.name)}</a><small><a href="${e(r.source.url)}">Lesson page</a>, read ${short(r.read)}</small><small class="holiday-when-inline">${e(r.youngest)}</small></th><td class="holiday-when">${e(r.youngest)}</td><td class="holiday-cost">${e(price)}${detail ? `<small>${e(detail)}</small>` : ""}</td></tr>`;
+  }).join("\n");
+  const lessons = lessonRows ? `      <section id="lessons" class="container page-section" aria-labelledby="ski-lessons-title">
+        <h2 id="ski-lessons-title">Kids' ski lessons by hill</h2>
+        <div class="holiday-table-wrap">
+          <table class="holiday-table holiday-table-city">
+            <caption><span>${e(city.lessons.note)}</span></caption>
+            <thead><tr><th scope="col">Hill</th><th scope="col">Youngest group lesson</th><th scope="col">1 child, 1 lesson</th></tr></thead>
+            <tbody>
+${lessonRows}
+            </tbody>
+          </table>
+        </div>
+      </section>
+` : "";
   const img = imageLock[city.hero_slug];
   const body = `    <main id="main" class="holiday-page">
       <section class="page-hero">
@@ -159,7 +191,7 @@ ${rows}
           </table>
         </div>
       </section>
-      <section class="container page-section" aria-labelledby="ski-pick-title">
+${lessons}      <section class="container page-section" aria-labelledby="ski-pick-title">
         <h2 id="ski-pick-title">Which one fits your kids</h2>
         <ul class="holiday-picks">${picks}</ul>
         <p class="holiday-note">${w.picksNote}${kind === "ski" && slug === "new-york-city" ? ` Conditions and webcams: <a href="./hunter-mountain-conditions.html">Hunter Mountain</a> and <a href="./windham-conditions.html">Windham</a>, and farther away in Vermont, <a href="./killington-conditions.html">Killington</a>, <a href="./okemo-conditions.html">Okemo</a>, <a href="./mount-snow-conditions.html">Mount Snow</a>, <a href="./stowe-conditions.html">Stowe</a>, <a href="./sugarbush-conditions.html">Sugarbush</a>, <a href="./stratton-conditions.html">Stratton</a> and, near Canada, <a href="./jay-peak-conditions.html">Jay Peak</a>; in western Pennsylvania, <a href="./seven-springs-conditions.html">Seven Springs</a>.` : city.conditions_links ? ` ${e(city.conditions_links.intro)} ${city.conditions_links.pages.map(([f, l]) => `<a href="./${e(f)}">${e(l)}</a>`).join(", ")}.` : ""}</p>

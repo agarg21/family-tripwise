@@ -1,0 +1,13 @@
+# NYC ski page: kids' group lessons by hill (2026-12-14 ET)
+
+Rhea picks 2026-12-14 row 2 (/ski/skiing-near-new-york-city-with-kids.html). Each official lesson page fetched once this run; extracted facts only. "Stored copy" = the fetch tool served a copy retrieved on the date shown (UTC), used as the read date in ET.
+
+| Hill | Source | Observed | Change vs previous (Nov 10 card lines) |
+|---|---|---|---|
+| Belleayre | belleayre.com/lesson/youth-group-lesson-packages/ (live, Dec 14) | 2026-27 Kidscamp from Sat Dec 19; weekends and holiday periods (Dec 26-Jan 1, Jan 16-18, Feb 13-21); none Dec 25. Beginner Ski Kidscamp ages 4-6, 2-hour lesson + lower-mountain ticket: $139 online, $155 day-of, rental +$20. Ages 7-12 2-hour: $119 online / $139 day-of, rental +$35; 4-hour $179/$185; intermediate 4-hour $199/$229. "Advance purchase is required." | New: card said 2026-27 not posted; now posted. |
+| Big SNOW | bigsnowamericandream.com/childrens-programs/ (stored copy Dec 13 19:53Z) | Camp BIG ages 5-12, 3 hours, $149.99 + tax; rental, helmet, outerwear (no gloves), instruction; beginners only; "Reservations are highly recommended". | Same $149.99 as Nov 10. |
+| Thunder Ridge | thunderridgeski.com/.../daily-group-lessons/ (stored copy Dec 13 21:34Z; page modified Dec 7) | "2026-27 Season"; ages 4+ (Thunderbolts 4-7); weekends/holidays 75 min $75; MidWeek non-holiday 60 min $55; lift ticket and rental separate; online only; lessons go on sale once an opening date is announced. | New prices (card had no lesson $). |
+| Mount Peter | mtpeter.com/ski-snowboard-lessons/ (live, Dec 14; no season year on page) | KinderLand ages 3-5, potty trained, 1.5 hours; Kids Camp 6+, 2 hours; group prices not shown; free beginner lessons ages 5+ with a paid all-day ticket (weekends/holidays half-hourly 10-2:30, midweek 11 and 1), 50 minutes; arrive 90 min early (2 h if renting); private $149. | Adds details to "free beginner lessons every day". |
+| Mountain Creek | mountaincreek.com/.../kids-programs/ (stored copy Dec 13 11:47Z) | Kids Camp ages 4-12, 2-hour lesson + full-day ticket + rental; price not shown; online only. | Same as Nov 10. |
+| Camelback | camelbackresort.com/ski-ride-academy/children-lessons (stored copy Dec 13 12:48Z) | Ages 4-14; 90-minute and 3-hour (half-day) lessons; beginner lift ticket included; half day adds full-day rental; price not shown ("Lesson prices vary on the weekends and holiday periods"); "All lessons MUST be purchased online." | New page for the table. |
+| Hunter | huntermtn.com/.../category/child.aspx | robots_disallowed; not read, no retry. Table keeps ages 7-14 from the Nov 10 first-timer page read. | Unknown price. |

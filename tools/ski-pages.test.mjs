@@ -57,3 +57,21 @@ test("G13 (12-13): the top answer figure stays at 30 words or fewer (DC 45, Chic
   // Grand Geneva's $306 includes the 5.5% tax: (2 × $100 + $75 + $15) × 1.055 = $305.95.
   assert.match(visible(skiPage("chicago", skiData(), day)), /\$306[\s\S]*with 5\.5% tax/);
 });
+
+test("Rhea picks 12-14 row 2: NYC kids' lessons table shows dated lesson prices for 30 days, then none", () => {
+  const data = skiData();
+  const city = data.cities["new-york-city"];
+  assert.equal(city.lessons.rows.length, city.hills.length, "one lesson row per hill");
+  const on = visible(skiPage("new-york-city", data, "2026-12-14"));
+  assert.match(on, /Kids' ski lessons by hill/);
+  assert.match(on, /Belleayre[\s\S]*Lesson page\s*, read Dec 14[\s\S]*Ages 4–6[\s\S]*\$139 online/);
+  assert.match(on, /Thunder Ridge[\s\S]*\$75 weekends, \$55 midweek/);
+  assert.doesNotMatch(on, /2026–27 not posted/, "Belleayre's lesson line is current");
+  const lessons = (html) => html.match(/<section id="lessons"[\s\S]*?<\/section>/)[0];
+  const late = lessons(skiPage("new-york-city", data, "2027-01-14"));
+  assert.doesNotMatch(visible(late), /\$\d/, "no lesson price 31 days after the read");
+  assert.match(late, /Ages 4–6/, "ages stay");
+  const bad = structuredClone(city);
+  bad.lessons.rows[0].youngest = "Ages 4, $10";
+  assert.ok(validateSkiCity(bad).some((x) => /youngest holds a price/.test(x)));
+});
