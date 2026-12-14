@@ -1,6 +1,48 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-7a1792623b",
+      "city": "San Diego",
+      "title": "Holiday attraction featuring 'Christmas on the coast' opens in Del Mar",
+      "links": [
+        {
+          "outlet": "FOX 5 San Diego (local news)",
+          "url": "https://fox5sandiego.com/news/local-news/san-diego/coastal-christmas-del-mar-fairgrounds/",
+          "published": "2026-12-14T22:05Z"
+        }
+      ],
+      "first_seen": "2026-12-14T23:04Z",
+      "signals": {
+        "fit": [
+          "city:San Diego",
+          "family:kids'",
+          "topic:holiday,christmas,lights"
+        ],
+        "novelty": [
+          "opens",
+          "returning",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:spectacular"
+        ]
+      },
+      "matched_terms": [
+        "kids'",
+        "holiday",
+        "christmas",
+        "lights",
+        "santa",
+        "gingerbread",
+        "opens",
+        "returning"
+      ],
+      "score": 9,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
