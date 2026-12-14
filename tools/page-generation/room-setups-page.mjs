@@ -46,9 +46,9 @@ export function validateRoomSetups(data) {
     if (ids.has(h.id)) throw new Error(`duplicate ${h.id}`);
     ids.add(h.id);
     for (const s of h.setups) { if (!data.setups[s]) throw new Error(`${h.id}: unknown setup ${s}`); if (!h.notes?.[s]) throw new Error(`${h.id}: no ${s} note`); }
-    for (const src of [h.source, h.source2, h.reported].filter(Boolean)) if (!/^https:\/\//.test(src.url) || !src.label) throw new Error(`${h.id}: bad source`);
-    for (const src of [h.source, h.source2].filter(Boolean)) if (!KINDS[src.kind]) throw new Error(`${h.id}: unknown source kind`);
-    for (const src of [h.source, h.source2].filter(Boolean)) if (src.read_on !== undefined && (!iso.test(src.read_on) || src.read_on > data.read_on)) throw new Error(`${h.id}: source read_on must be YYYY-MM-DD, not after the page's read_on`);
+    for (const src of [h.source, h.source2, h.source3, h.reported].filter(Boolean)) if (!/^https:\/\//.test(src.url) || !src.label) throw new Error(`${h.id}: bad source`);
+    for (const src of [h.source, h.source2, h.source3].filter(Boolean)) if (!KINDS[src.kind]) throw new Error(`${h.id}: unknown source kind`);
+    for (const src of [h.source, h.source2, h.source3].filter(Boolean)) if (src.read_on !== undefined && (!iso.test(src.read_on) || src.read_on > data.read_on)) throw new Error(`${h.id}: source read_on must be YYYY-MM-DD, not after the page's read_on`);
   }
   for (const s of Object.keys(data.setups)) if (!data.sections[s]) throw new Error(`missing section ${s}`);
   for (const b of data.booked ?? []) {
@@ -103,7 +103,7 @@ function card(data, h, p) {
   const stated = more.filter(([, v]) => v !== "Not stated"), missing = [...more, ["Sleeps", h.sleeps]].filter(([, v]) => v === "Not stated").map(([k]) => k.toLowerCase());
   const li = ([k, v]) => `<li><strong>${e(k)}:</strong> ${v === null ? price : e(v)}</li>`;
   // A source read earlier than the page's read_on carries its own `read_on`; the footer then dates each source.
-  const list = [h.source, h.source2].filter(Boolean), dates = [...new Set(list.map((s) => s.read_on ?? data.read_on))];
+  const list = [h.source, h.source2, h.source3].filter(Boolean), dates = [...new Set(list.map((s) => s.read_on ?? data.read_on))];
   const srcs = list.map((s) => `${link(s.url, s.label)} (${e(KINDS[s.kind].toLowerCase())}${dates.length > 1 ? `, read ${e(longDate(s.read_on ?? data.read_on))}` : ""})`).join(" · ");
   const readLine = dates.length > 1 ? `Sources: ${srcs}.` : `Read ${e(longDate(dates[0]))}: ${srcs}.`;
   return `<section id="${e(h.id)}" class="london-room"><h2>${e(h.name)}</h2><ul class="room-facts">${shown.map(li).join("")}<li><strong>The catch:</strong> ${e(h.catch)}</li></ul>${h.reported ? reportedLine(h.reported) : ""}<details class="how-checked"><summary>More room facts and sources</summary><ul class="room-facts">${stated.map(li).join("")}${missing.length ? `<li><strong>Not stated:</strong> ${e(missing.join(", "))}. Ask the hotel.</li>` : ""}</ul><p>${readLine}</p></details></section>`;
@@ -128,12 +128,12 @@ function bookedSection(data) {
 
 // Earliest source read on the page: when older than read_on, the page dates its facts as a range, not one day.
 const readRange = (data) => {
-  const first = data.hotels.flatMap((h) => [h.source, h.source2]).filter(Boolean).map((s) => s.read_on ?? data.read_on).sort()[0];
+  const first = data.hotels.flatMap((h) => [h.source, h.source2, h.source3]).filter(Boolean).map((s) => s.read_on ?? data.read_on).sort()[0];
   return first && first < data.read_on ? first : null;
 };
 export function roomSetupsPage(data, today = process.env.FT_BUILD_DATE || easternDate()) {
   validateRoomSetups(data);
-  const early = readRange(data), booking = data.hotels.some((h) => [h.source, h.source2].some((s) => s?.kind === "booking"));
+  const early = readRange(data), booking = data.hotels.some((h) => [h.source, h.source2, h.source3].some((s) => s?.kind === "booking"));
   const where = booking ? "on each hotel's page or a named booking site" : "on each hotel's own page";
   const pg = data.page, url = roomSetupsUrlOf(data), path = data.path, hero = pg.hero;
   const all = roomSetupSearches(data);
@@ -164,7 +164,7 @@ ${bookedSection(data)}
 <section id="hotels"><h2>Hotel by hotel</h2><p>Each card says where its facts come from. "Listing" means a booking site, not the hotel itself. Each price is the cheapest room Google showed for a family of 4, maybe not the family room.</p></section>
 ${sorted.map((h) => card(data, h, prices[h.id])).join("\n")}
 <section id="before-booking"><h2>Before you book any of them</h2><ul><li>Search for everyone who will stay, with each child's age.</li><li>Book the named room type, not "run of house" or "room assigned at check-in".</li><li>Ask the hotel to confirm beds, sofa bed, crib and any connection in writing.</li><li>Get the full price with taxes and any nightly fee.</li></ul><p>Comparing areas and prices instead? ${pg.related.map(([u, t]) => link(u, t)).join(" · ")}</p></section>
-<section id="methodology"><h2>How we checked this page</h2><p>Desk research, not firsthand stays or a ranking.</p><details class="how-checked"><summary>Sources, prices and limits</summary><p>Room facts were read ${early ? `between ${e(longDate(early).replace(/, \d{4}$/, early.slice(0, 4) === data.read_on.slice(0, 4) ? "" : ", " + early.slice(0, 4)))} and ${e(longDate(data.read_on))}, as each card says,` : `on ${e(longDate(data.read_on))}${data.hotels.some((h) => [h.source, h.source2].some((x) => x?.read_on)) ? " (a few pages earlier, as each card says)" : ""}`} from each hotel's own room page where it publishes them, and otherwise from a named booking-site listing. Each card says which. Booking sites sometimes disagree with each other; where they did, the card says so. "Not stated" means our source did not say.</p><p>${priced.length ? `Prices are Google Hotels listing prices pulled through DataForSEO on ${e(seen.map(longDate).filter((d, i, a) => a.indexOf(d) === i).join(" and "))}: one 1-night search per night for ${e(partyLong(data))}. Each night uses the hotel's own search, newest first; if that search showed no price, the night is left blank rather than filled from an older one. The headline is the average of Friday and Saturday; the weekend figure is their sum, both estimates. Google does not show which room it priced, or which taxes and fees it includes. Prices leave the page a week before the first night.` : "Google Hotels prices leave this page a week before the first sampled night, so none is shown now."}</p><p>"A family reported" notes are forum posts we read; we did not check them. No safety, stroller or stay experience is claimed. ${link("../about.html", "Our research and uncertainty policy")}</p></details></section></main>${siteEnd("../", path)}</body></html>\n`);
+<section id="methodology"><h2>How we checked this page</h2><p>Desk research, not firsthand stays or a ranking.</p><details class="how-checked"><summary>Sources, prices and limits</summary><p>Room facts were read ${early ? `between ${e(longDate(early).replace(/, \d{4}$/, early.slice(0, 4) === data.read_on.slice(0, 4) ? "" : ", " + early.slice(0, 4)))} and ${e(longDate(data.read_on))}, as each card says,` : `on ${e(longDate(data.read_on))}${data.hotels.some((h) => [h.source, h.source2, h.source3].some((x) => x?.read_on)) ? " (a few pages earlier, as each card says)" : ""}`} from each hotel's own room page where it publishes them, and otherwise from a named booking-site listing. Each card says which. Booking sites sometimes disagree with each other; where they did, the card says so. "Not stated" means our source did not say.</p><p>${priced.length ? `Prices are Google Hotels listing prices pulled through DataForSEO on ${e(seen.map(longDate).filter((d, i, a) => a.indexOf(d) === i).join(" and "))}: one 1-night search per night for ${e(partyLong(data))}. Each night uses the hotel's own search, newest first; if that search showed no price, the night is left blank rather than filled from an older one. The headline is the average of Friday and Saturday; the weekend figure is their sum, both estimates. Google does not show which room it priced, or which taxes and fees it includes. Prices leave the page a week before the first night.` : "Google Hotels prices leave this page a week before the first sampled night, so none is shown now."}</p><p>"A family reported" notes are forum posts we read; we did not check them. No safety, stroller or stay experience is claimed. ${link("../about.html", "Our research and uncertainty policy")}</p></details></section></main>${siteEnd("../", path)}</body></html>\n`);
 }
 export function writeRoomSetupsPages(writeSite, today = process.env.FT_BUILD_DATE || easternDate()) {
   for (const data of allRoomSetups()) writeSite(data.path, addHolidayLink(roomSetupsPage(data, today), data.path));

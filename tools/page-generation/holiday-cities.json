@@ -1099,7 +1099,22 @@
         {
           "id": "lake-eola",
           "label": "Our pick for under 6",
-          "note": "from published details: free train, snow and Santa at Lake Eola",
+          "note": [
+            {
+              "text": "from published details: free train, snow and Santa at Lake Eola",
+              "until": "2026-12-12"
+            },
+            {
+              "text": "canceled Sun Dec 13 for weather risk (city notice); otherwise free train, snow and Santa",
+              "from": "2026-12-13",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "from published details: free train, snow and Santa at Lake Eola",
+              "from": "2026-12-14",
+              "until": "2026-12-20"
+            }
+          ],
           "until": "2026-12-20"
         }
       ],
@@ -1145,7 +1160,22 @@
           "ids": [
             "lake-eola"
           ],
-          "why": "Free train, snow every half hour and Santa at Lake Eola, starting at 5:30 p.m."
+          "why": [
+            {
+              "text": "Free train, snow every half hour and Santa at Lake Eola, starting at 5:30 p.m.",
+              "until": "2026-12-12"
+            },
+            {
+              "text": "Canceled Sun Dec 13 for weather risk (city notice). Other nights: free train, snow every half hour and Santa, starting at 5:30 p.m.",
+              "from": "2026-12-13",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Free train, snow every half hour and Santa at Lake Eola, starting at 5:30 p.m.",
+              "from": "2026-12-14",
+              "until": "2026-12-20"
+            }
+          ]
         },
         {
           "label": "Ages 4 and 8 together",
@@ -1270,10 +1300,32 @@
           "id": "lake-eola",
           "name": "Lake Eola holiday nights",
           "place": "Lake Eola Park, downtown Orlando",
-          "dates": "Fri to Sun, Dec 4 to 20, 2026; train 5:30 to 9 p.m.; snow from Dec 5, 6 to 9 p.m.; Santa also Dec 17, 21 and 22",
+          "dates": [
+            {
+              "text": "Canceled Sun Dec 13 for weather risk (city notice).",
+              "from": "2026-12-13",
+              "until": "2026-12-13"
+            },
+            "Fri to Sun, Dec 4 to 20, 2026; train 5:30 to 9 p.m.; snow from Dec 5, 6 to 9 p.m.; Santa also Dec 17, 21 and 22"
+          ],
           "start_on": "2026-12-04",
           "end_on": "2026-12-20",
-          "table_when": "Fri to Sun, Dec 4 to 20",
+          "table_when": [
+            {
+              "text": "Fri to Sun, Dec 4 to 20",
+              "until": "2026-12-12"
+            },
+            {
+              "text": "Fri to Sun, Dec 4 to 20; canceled Sun Dec 13 (weather risk)",
+              "from": "2026-12-13",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Fri to Sun, Dec 4 to 20",
+              "from": "2026-12-14",
+              "until": "2026-12-20"
+            }
+          ],
           "free": true,
           "cost_note": "Free: the city lists the train, the snowfall and Santa as free.",
           "kids": [
@@ -1338,11 +1390,32 @@
               "url": "https://www.orlando.gov/Events/2026-City-of-Orlando-Holiday-Happenings"
             },
             {
+              "label": "City: Dec 13 cancellation notice (read Dec 13)",
+              "url": "https://www.orlando.gov/Events",
+              "from": "2026-12-13",
+              "until": "2026-12-13"
+            },
+            {
               "label": "Downtown Orlando (read Nov 4)",
               "url": "https://www.downtownorlando.com/Fun/Things-to-Do/Downtown-for-the-Holidays"
             }
           ],
-          "answer_when": "Dec 4 to 20"
+          "answer_when": [
+            {
+              "text": "Dec 4 to 20",
+              "until": "2026-12-12"
+            },
+            {
+              "text": "Dec 4 to 20 (canceled Sun Dec 13 for weather risk)",
+              "from": "2026-12-13",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Dec 4 to 20",
+              "from": "2026-12-14",
+              "until": "2026-12-20"
+            }
+          ]
         },
         {
           "id": "winter-garden-holidays",
@@ -2010,8 +2083,9 @@
               "until": "2026-12-31"
             }
           ],
-          "extra": "Parking, tax and fees; Dinner with Santa on select nights.",
+          "extra": "Parking, tax and fees. Dinner with Santa (select nights; park ticket needed): $44 per adult, $19.99 per kid age 3 to 9, under 3 free; about $128 for 2 adults + 2 kids before tax (estimate).",
           "extra_stale": "Parking, tax and fees; Dinner with Santa on select nights.",
+          "extra_observed_on": "2026-12-13",
           "cost_note": "Included with park admission, no reservation needed. Your date can cost more.",
           "watch": [
             "Fireworks at park close, nightly until Jan 1. The FAQ gives the ice show as Nov 7 to Jan 5.",
@@ -2037,6 +2111,10 @@
             {
               "label": "SeaWorld New Year's Eve (read Dec 5)",
               "url": "https://seaworld.com/orlando/events/new-years-eve/"
+            },
+            {
+              "label": "SeaWorld Christmas tickets and upgrades (read Dec 13)",
+              "url": "https://seaworld.com/orlando/events/christmas-celebration/buy-tickets-and-upgrades/"
             }
           ]
         },
@@ -2830,6 +2908,13 @@
         }
       ],
       "news": [
+        {
+          "from": "2026-12-13",
+          "until": "2026-12-13",
+          "name": "Lake Eola canceled Sun Dec 13",
+          "text": "the city canceled all holiday events at Lake Eola Park that day for weather risk (city notice, Dec 12).",
+          "href": "#lake-eola"
+        },
         {
           "from": "2026-12-11",
           "until": "2026-12-27",
@@ -7960,6 +8045,37 @@
           ]
         },
         {
+          "id": "light-of-christmas-drive-thru",
+          "name": "Light of Christmas Drive Thru at Rate Field",
+          "place": "Rate Field, the White Sox ballpark: Parking Lot A, 3326 S Wentworth Ave",
+          "dates": "Nov 22, 2026 to Jan 3, 2027, 5 to 9 p.m.; gates close at 9",
+          "start_on": "2026-11-22",
+          "end_on": "2027-01-03",
+          "free": false,
+          "kids": [
+            "A drive-thru light show you watch from your own car",
+            "Every car needs a ticket bought online before the gate; none sold at the entrance"
+          ],
+          "extra_label": "Prices",
+          "extra": "Admission $29.99 to $39.99 a ticket, taxes and fees included; the page doesn't say per car or per person. Extras: Holiday Trolley Tour $99.99 a person; Fast Plus 2X Pass $49.99 to $59.99 (basis not stated).",
+          "extra_stale": "Admission, trolley tour and Fast Plus prices vary by night; check live.",
+          "cost_priced": "Tickets cost less early in the week.",
+          "figure_note_priced": "per car or per person not stated; see Prices",
+          "cost_note": "Online only; buy before you reach the gate. The organizer lists no discounts.",
+          "watch": "No closed dates are listed, including Christmas Eve and Day, so check before those nights. Park before you buy: tickets can't be bought at the entrance.",
+          "observed_on": "2026-12-14",
+          "sources": [
+            {
+              "label": "Light of Christmas: Chicago (read Dec 14)",
+              "url": "https://lightofchristmas.com/locations/chicago/"
+            },
+            {
+              "label": "Choose Chicago listing (read Nov 30)",
+              "url": "https://www.choosechicago.com/event/series/light-of-christmas-drive-thru/"
+            }
+          ]
+        },
+        {
           "id": "metra-holiday-train",
           "name": "Metra Holiday Train",
           "place": "Six Metra lines; Santa at Millennium Station on Metra Electric",
@@ -8542,6 +8658,12 @@
         }
       ],
       "news": [
+        {
+          "until": "2026-12-21",
+          "name": "Drive-thru lights",
+          "text": "Light of Christmas at Rate Field, 5 to 9 p.m. through Jan 3: $29.99 to $39.99 a ticket (per car or per person not stated), fees included, online only (checked Dec 14).",
+          "href": "#light-of-christmas-drive-thru"
+        },
         {
           "until": "2026-12-20",
           "name": "Skating downtown",

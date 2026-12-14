@@ -959,7 +959,7 @@ test("conditions titles ask 'Is <Resort> Open Today?' within 60 characters (pick
   }
 });
 
-test("no lift count today: one label, honest reader line, dated season-opening line only after the date (G19 P2 12-07)", () => {
+test("no lift count today: one label, honest reader line, dated season-opening line for 7 days after the date (G19 P2 12-07, 12-13)", () => {
   const data = resortData();
   const st = (date, at) => ({ resorts: { okemo: { url: "https://www.okemo.com/", read_at: at, read_et: { date, time: "13:41" } } } });
   const card = (html) => visible(html.match(/<section id="ski-answer"[\s\S]*?<\/section>/)[0]);
@@ -967,7 +967,8 @@ test("no lift count today: one label, honest reader line, dated season-opening l
   assert.match(today, /Is it open today\?\s+No lift count today/);
   assert.match(today, /No count we could read \(1:41pm ET Dec 7\)/);
   assert.doesNotMatch(today, /showed no lift count|No recent lift count|Lift count not read yet/);
-  assert.match(today, /Posted opening: Sat, Nov\s21 \(Okemo&#39;s site, read\s+Nov\s14\)\./);
+  // Dec 7 is 16 days past Okemo's posted Nov 21: no season line (7-day window, persona P2 12-13).
+  assert.doesNotMatch(today, /Posted opening|Was set to open/);
   // The tile stays under the 30-word first-screen paragraph limit (G13 audit 12-12).
   assert.ok(today.match(/No lift count today\s+([\s\S]*?)(?:New snow coming|$)/)[1].trim().split(/\s+/).length <= 30);
   const next = card(resortPage("okemo", data, "2026-12-08", null, new Date("2026-12-08T14:00:00Z"), st("2026-12-07", "2026-12-07T18:41:00Z")));
@@ -976,7 +977,13 @@ test("no lift count today: one label, honest reader line, dated season-opening l
   assert.match(never, /No lift count today[\s\S]*No count read from its site yet/);
   // Before the posted date the page leads with "Not open yet", never a season line.
   const before = card(resortPage("okemo", data, "2026-11-20", null, new Date("2026-11-20T19:00:00Z"), { resorts: {} }));
-  assert.doesNotMatch(before, /Posted opening/);
+  assert.doesNotMatch(before, /Posted opening|Was set to open/);
+  // The passed date shows for 7 days after it (Nov 21 -> through Nov 28), then drops (persona P2 12-13).
+  const week = card(resortPage("okemo", data, "2026-11-28", null, new Date("2026-11-28T19:00:00Z"), st("2026-11-28", "2026-11-28T18:41:00Z")));
+  assert.match(week, /Was set to open Sat, Nov\s21 \(Okemo&#39;s site, read\s+Nov\s14\)\./);
+  const later = card(resortPage("okemo", data, "2026-11-29", null, new Date("2026-11-29T19:00:00Z"), st("2026-11-29", "2026-11-29T18:41:00Z")));
+  assert.doesNotMatch(later, /Posted opening|Was set to open/);
+  assert.match(later, /No lift count today[\s\S]*No count we could read/);
 });
 
 test("no-JS forecast tile stays ≤30 words on every built conditions page (G13 audit 12-13)", () => {

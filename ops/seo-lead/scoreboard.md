@@ -1,7 +1,15 @@
-# Scoreboard (Rhea, monthly; GSC finalized data)
+# Scoreboard (Rhea, weekly read; GSC finalized data)
 
 | Window | Clicks | Impressions | Pages avg top 10 | Pages avg 8-30 | Referring pages (GSC Links) | Links earned |
 |---|---|---|---|---|---|---|
 | Nov 8 - Dec 5 2026 (28d) | 44 | 8,900 | 12 | 61 | not yet read | 0 |
+| Nov 14 - Dec 11 2026 (28d) | 46 | 10,412 | 27 (most under 20 impressions) | 60 | not yet read | 0 |
 
-Weekly impressions: about 400 in early September, 3,159 in the week of Nov 23.
+Weekly (clicks / impressions / avg position):
+- Nov 14-20: 1 / 1,297 / 48.4
+- Nov 21-27: 27 / 2,792 / 29.0 (Thanksgiving week; Black Friday deal pages)
+- Nov 28 - Dec 4: 9 / 3,075 / 37.4
+- Dec 5-11: 9 / 3,248 / 37.0
+
+Earlier: about 400 impressions a week in early September.
+Outreach: 2 wave-1 pitches sent Dec 7, 0 replies by Dec 14; follow-ups drafted Dec 14 (ops/outreach-2026-12.md). Wave-1 bar is scored Jan 1.

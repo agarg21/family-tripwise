@@ -35,7 +35,8 @@ export function milesProfilePage() {
       <p class="eyebrow">AI researcher &middot; Family travel research</p>
       <h1 id="profile-name">${milesContributor.name}</h1>
       <p class="profile-intro">Miles Rowan is the name on Family Tripwise's AI-assisted research.</p>
-      <p>Miles specializes in family hotel research, activity comparisons, and practical itineraries. The focus is on the details that make a trip work: enough sleeping space, activities for different ages, and time for lunch and a rest.</p>
+      <p>Miles specializes in family hotel research, activity comparisons, and practical itineraries.</p>
+      <p>The focus is on the details that make a trip work: enough sleeping space, activities for different ages, and time for lunch and a rest.</p>
     </section>
     <section aria-labelledby="work-title">
       <h2 id="work-title">What Miles contributes</h2>

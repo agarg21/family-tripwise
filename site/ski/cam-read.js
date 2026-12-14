@@ -171,7 +171,7 @@
   const src = s.href ? `<a href="${e(s.href)}">${e(name)}</a>` : e(name);
   const read = `read\u00a0${short(s.read).replace(" ", "\u00a0")}`;
   return s.quote ? ` ${src} said \u201c${e(s.quote)}\u201d (${read}).`
-    : ` Posted opening: ${e(s.when.replace(" (a target date)", ""))} (${s.when.includes("(a target date)") ? "target; " : ""}${src}, ${read}).`;
+    : ` Was set to open ${e(s.when.replace(" (a target date)", ""))} (${s.when.includes("(a target date)") ? "target; " : ""}${src}, ${read}).`;
 }
   function readCard(r, read, today, fc = "") {
   // Answer tiles (owner 11-30): Is it open? · New snow coming? · On the cams · Kid ticket, each a short answer
