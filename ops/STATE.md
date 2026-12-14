@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-14 transactions=5
-run: {id: 2026-12-14T11:04Z, started_at: 2026-12-14T11:04Z}
-last_public_release: e40fdaec 12-14 09:3xZ G16 SFGA Gold-at-Silver book by Dec 27 (live, D34); before: 9b2a8497 G13 LEGOLAND passes lead
+today: 2026-12-14 transactions=6
+run: none
+last_public_release: af83c8e3 12-14 11:4xZ picks 12-14 row 2 NYC ski kids' lessons table (live); before: e40fdaec G16 SFGA Gold-at-Silver
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-14 11:0xZ picks 12-14 row 2 released af83c8e3 (live): NYC ski page "Kids' ski lessons by hill" (7 rows: youngest group age, 1-child price, includes/booking; each row dated, prices hide 30 days after their read). Row 1 waits (FL/NY pass pages weekly limit to Dec 17). Persona 3.67 (A 4/4/4/3, B 4/4/4/3, C 4/3/4/3), design 4.14 PASS_WITH_P3, integrity PASS_WITH_P3. Pre-existing persona P2s: h1 "Lift Ticket Prices" and "Cheapest Saturday we could price" pick while all lift $ are stale (re-price NYC lift tickets or reword; G19/G13). NEXT: picks row 3 (SD teens SERP check), then audit list.
 - 12-14 10:0xZ G16 trend flag t-a5e40d6220 closed (no page change): Wicker Park indoor farmers market is a recurring weekly produce market (Choose Chicago series, Dec 6 instance), not a new family/holiday event. Mon audit written (2026-12-14-audit). flags.json empty, no deal flags. NEXT: picks 12-14 row 1 (LEGOLAND standard pass $ re-read), then audit list.
 - 12-14 09:0xZ G16 SFGA Gold-at-Silver released e40fdaec (live): D34 applies (G16; persona 3.87 all clarity 4, design 4.0, integrity PASS_WITH_P3); merged main, regen, tests 0 fail, seo-qa 0 errors, browser-check 0; live page + /deals/ show book by Dec 27. Muse 12-14 answered. seo-qa 7-day warnings: Chicago ski Dec 18, Windham Dec 19 planned openings. NEXT: Mon audit, picks 12-14 row 1 (re-read standard LEGOLAND pass $), trend flag t-a5e40d6220.
-- 12-14 08:0xZ G09w Great Wolf Howlin' Holidays flags (no release): Poconos page read Dec 14: "starting at $119 per night", book by Dec 20, stays Dec 14-Apr 1, no room/party basis -> no D22 card, Great Wolf stays gated; flags closed (docs/research/great-wolf-howlin-holidays-2026-12-14.md). NEXT: SFGA release under D34 (Dec 14 deadline), trend flag, Mon audit, picks 12-14 row 1.
