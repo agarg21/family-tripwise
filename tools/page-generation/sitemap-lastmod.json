@@ -30,15 +30,15 @@
       "lastmod": "2026-12-14"
     },
     "deals/index.html": {
-      "sha256": "570bc888d3e1eaa8a50f97b7a808605aed243cc85f74b37e966fcac4e66c5849",
+      "sha256": "60a4bbfb11a55989d325c0b5d03ba8e2a50bf045d4ef5ec8af66bf2e03a58554",
       "lastmod": "2026-12-14"
     },
     "deals/black-friday-family-travel-deals.html": {
-      "sha256": "eab9a87af1dcc6e66e876ecb1afc7b26a744427f4dd28a123addf483dd20d1dd",
+      "sha256": "7fe5a94d24277b29fd95b55970ade7182bfd379cde6fce422f64441a666e29b7",
       "lastmod": "2026-12-14"
     },
     "deals/seaworld-passes.html": {
-      "sha256": "20438b9104e13132ae0f566f2fa5ce9eecbe10676eb121c63c28ee08ad2cded2",
+      "sha256": "e16d915181d14d5506a9e2b4f799b304a1fb40ca76c7d59f5ad75bd73c4048cc",
       "lastmod": "2026-12-14"
     },
     "deals/six-flags-passes.html": {
@@ -58,23 +58,27 @@
       "lastmod": "2026-12-14"
     },
     "deals/club-med-all-inclusive-kids-under-4.html": {
-      "sha256": "05e8ce9979e8f8d9fc19ad71318d31bdfc6f79acc4e8c9c03a1b639e1ebdca35",
+      "sha256": "d8ed154061c4b2893b239246de3c908e057cc566b8f2621da1209db418a61a68",
+      "lastmod": "2026-12-14"
+    },
+    "deals/seaworld-san-diego-2027-fun-card.html": {
+      "sha256": "12df1003a73f9d97fa7cf9b6ec27b1ed2972eb7ea542d9b2a0a49f510ab622a8",
       "lastmod": "2026-12-14"
     },
     "deals/six-flags-great-adventure-gold-pass-silver-price.html": {
-      "sha256": "eb035f352370a09b2ab6d93d2e9fee03fcc86a69412e17736c521aa47365b06f",
+      "sha256": "a2b2302d89aa3e7ef3d4341822afe2c0572f302694fc36153924d7520284d860",
       "lastmod": "2026-12-14"
     },
     "deals/six-flags-fiesta-texas-gold-pass-silver-price.html": {
-      "sha256": "5b292296c6fd53e016029e2e696e3215db229c4608300262012e0db31fd297c7",
+      "sha256": "d769246e2e96e3d75b7deb62d07a6aa73f60e5e9030c3dd0265fc2a36d92ba3b",
       "lastmod": "2026-12-14"
     },
     "deals/six-flags-great-america-gold-pass-silver-price.html": {
-      "sha256": "e368326cf323c2e2d7c3d6427a12a7c8d93915eac939943a9806425492c8b101",
+      "sha256": "046a49f10c635d353560aca8b07310782e9af4c0ee329149330663811062e87e",
       "lastmod": "2026-12-14"
     },
     "holidays/theme-park-christmas-events-with-kids.html": {
-      "sha256": "741d6f57937ef9bc7fbc30eee9393f488020e035ac5559eaf3d2ea75a9328f68",
+      "sha256": "130d696ef30b933ff0c358786078fb980d8867930ba539ed4a10c0b737d7a063",
       "lastmod": "2026-12-14"
     },
     "holidays/san-diego-christmas-with-kids.html": {

@@ -1282,53 +1282,55 @@
     },
     {
       "id": "seaworld-san-diego-2027-fun-card",
-      "og_card": "Black Friday Presale: $77.99 a person for unlimited SeaWorld San Diego visits now through 2027; parking extra",
+      "og_card": "Holiday Sale: $104.99 a person for unlimited SeaWorld San Diego visits now through 2027; parking extra",
       "operator": "SeaWorld San Diego",
       "category": "Theme park pass",
-      "title": "SeaWorld San Diego 2027 Fun Card: Black Friday Presale $77.99, unlimited visits now through 2027",
-      "headline": "In the Black Friday Presale, one per-person price of USD 77.99 (the page says \"Save 40%\" beside USD 130.99) covers unlimited SeaWorld San Diego visits now through December 31, 2027; children under 3 enter free, but parking, tax and fees are extra and the card renews automatically.",
-      "family_of_four": "The Fun Card is priced per person at USD 77.99 each in the Black Friday Presale, and children under 3 enter free, so a family with two kids aged 3 or older needs four cards. Each card is tied to the photo taken at the first visit. Parking is not included. Eight dates are blocked out.",
+      "title": "SeaWorld San Diego 2027 Fun Card: Holiday Sale $104.99, unlimited visits now through 2027",
+      "headline": "In SeaWorld San Diego's Holiday Sale, one per-person price of USD 104.99 (shown beside USD 130.99) covers unlimited SeaWorld San Diego visits now through December 31, 2027; children under 3 enter free, but parking is extra. The Two-Day Ticket is USD 105.00, so the card pays off from a 3rd visit.",
+      "family_of_four": "The Fun Card is priced per person at USD 104.99 each in the Holiday Sale (read December 14, 2026; USD 77.99 in the Black Friday Presale on November 15), and children under 3 enter free, so a family with two kids aged 3 or older needs four cards. Parking is not included. Eight dates are blocked out.",
       "terms": [
-        ["Headline", "\"Black Friday Presale: Unlimited visits only $77.99 & Save 40%\"; banner: \"Unlimited Visits for ALL of 2027 + Rest of 2026 FREE! Only $77.99 and Save 40%\" (November 15, 2026)."],
-        ["Price shown", "USD 77.99 each, with USD 130.99 shown beside it (read November 15, 2026; also November 8); \"Save 40%\" new on November 15. On November 1, 2026 it was USD 99.99. No tax statement for the Fun Card."],
+        ["Headline", "\"Holiday Sale: Unlimited visits only $104.99\" and \"Enjoy unlimited free visits to SeaWorld San Diego NOW thru 2027!\" (Fun Card and Limited-Time Offers pages, December 14, 2026). Earlier: \"Black Friday Presale: Unlimited visits only $77.99 & Save 40%\" (November 15, 2026)."],
+        ["Price shown", "USD 104.99 each, with USD 130.99 shown beside it (Fun Card and Limited-Time Offers pages, December 14, 2026). It was USD 77.99 on November 8 and 15 and USD 99.99 on November 1. No tax statement for the Fun Card."],
         ["Parks", "SeaWorld San Diego only."],
-        ["Travel window", "\"Unlimited visits NOW through 2027\"; \"Valid until December 31, 2027\"."],
-        ["Book by", "No end date is in the page text, and the countdown shows no numbers. Banner image file names on the Fun Card and tickets pages say \"endsnov15\", so this price may end Sunday, November 15 (on November 8 a file name said Nov 8, and the price was still on sale November 15)."],
-        ["Blockout dates", "5/30, 7/3, 7/4, 7/10, 7/17, 7/24, 7/31 and 9/5 (no year shown; our reading: 2027; unchanged November 15). 5/30 was new on November 8."],
-        ["Child ages", "Children under 3 enter free on the Fun Card; no separate child price is shown (read November 15, 2026)."],
-        ["Not included", "Parking, and discounts on food, merchandise or guest admission tickets."],
-        ["Card rules", "Non-transferable and non-refundable; tied to a photo taken at first entry (read November 8, 2026). Renews automatically on the one-year anniversary unless cancelled, at the recurring price in the payment agreement shown at checkout (read November 15, 2026)."],
-        ["Day tickets on SeaWorld San Diego's tickets page, for comparison", "Read November 15, 2026 (same prices as November 8): Single-Day Ticket (ages 3+) from USD 59.99 for the date printed on the ticket; Two-Day Ticket USD 104.99 total (two visits within 6 months of purchase, the second within 14 days of the first); Any Day Ticket listed twice, at USD 64.99 (expires 3/31/2027) and at USD 109.99 (expires six months from purchase). Parking, taxes and service fees not included."]
+        ["Travel window", "\"NOW thru 2027\"; \"Valid until December 31, 2027\" (December 14, 2026)."],
+        ["Book by", "No end date is in the page text (December 14, 2026). Banner image file names on both pages contain \"endsdic25\" (a file name, not a stated date), so this price may end December 25. On November 15 the file names said \"endsnov15\"."],
+        ["Blockout dates", "5/30, 7/3, 7/4, 7/10, 7/17, 7/24, 7/31 and 9/5 (no year shown; our reading: 2027; unchanged December 14, 2026)."],
+        ["Child ages", "Children under 3 enter free on the Fun Card; no separate child price is shown (read December 14, 2026). Day tickets: children under 2 enter free."],
+        ["Not included", "Parking, and discounts on food, merchandise or guest admission tickets (December 14, 2026)."],
+        ["Card rules", "Non-transferable and non-refundable (December 14, 2026); tied to a photo taken at first entry (read November 8, 2026). On November 15 the Fun Card text said it renews automatically; on December 14 the Fun Card section did not mention renewal (only the annual pass sections did)."],
+        ["Day tickets, for comparison", "SeaWorld San Diego's Limited-Time Offers page (read December 14, 2026): \"Holiday Sale: Tickets as low as $59.99\", Single-Day Ticket Only (ages 3+) USD 59.99 each for a selected date, shown beside USD 130.99; Two-Day Ticket USD 105.00 total a person (USD 52.50 a day), two visits within 6 months of purchase, the second within 14 days of the first. Parking, taxes and service fees not included. On November 15 the Two-Day Ticket was USD 104.99 and single days were from USD 59.99."],
+        ["Our estimate by number of visits, family of 4", "On USD 105.00 Two-Day Tickets, USD 59.99 single days and USD 104.99 cards (December 14): 1 visit USD 240 vs USD 420, so a day ticket is cheaper; 2 visits within 14 days USD 420 vs USD 420, the same; 3 visits USD 660 vs USD 420, about USD 240 saved."]
       ],
       "unclear": [
-        "The Presale price has no end date in the page text; banner image file names say Nov 15, so it may end then.",
-        "The page says \"Save 40%\" beside USD 130.99 but does not say USD 130.99 is the regular Fun Card price.",
+        "The Holiday Sale price has no end date in the page text; banner image file names say Dec 25, so it may end then.",
+        "The page shows USD 130.99 beside USD 104.99 but does not say USD 130.99 is the regular Fun Card price.",
         "The blockout dates show no year.",
-        "The tickets page says children under 2 enter free on day tickets, while the Fun Card says under 3.",
-        "The renewal price is shown only in the checkout payment agreement."
+        "The day tickets let children under 2 in free, while the Fun Card says under 3.",
+        "Whether the card renews automatically is not stated in the Fun Card section on December 14; check the payment agreement at checkout.",
+        "Single-day prices are for a selected date; USD 59.99 is the lowest shown, and other dates may cost more."
       ],
       "before_booking": [
-        "Count your likely visits before the end of 2027: from two visits, the card costs less than the Two-Day Ticket.",
-        "Check the price in the cart: the Presale may end Nov 15.",
-        "Price a card for each family member aged 3 or older, add parking if you will drive, and check the automatic-renewal setting."
+        "Count your likely visits before the end of 2027: two visits within 14 days cost the same with the $105.00 Two-Day Ticket; from a 3rd visit the card costs less.",
+        "Check the price in the cart: the Holiday Sale may end Dec 25.",
+        "Price a card for each family member aged 3 or older, add parking if you will drive, and check any automatic-renewal setting."
       ],
       "family_total": null,
       "official_url": "https://seaworld.com/san-diego/tickets/fun-card/",
       "source_label": "SeaWorld San Diego Fun Card page",
-      "observed_on": "2026-11-15",
-      "expires_on": "2026-11-15",
-      "expires_note": "no end date in the page text; banner image file names on the Fun Card and tickets pages say Nov 15",
+      "observed_on": "2026-12-14",
+      "expires_on": "2026-12-25",
+      "expires_note": "no end date in the page text; Holiday Sale on Dec 14; banner image file names on the Fun Card and Limited-Time Offers pages say Dec 25",
       "deadline_stated": false,
-      "hub_deadline": "none in the official page text (checked November 15, 2026); banner file names say Nov 15, so it may end then.",
+      "hub_deadline": "none in the official page text (checked December 14, 2026); labelled Holiday Sale; banner file names say Dec 25, so it may end then.",
       "score": {
-        "scored_on": "2026-11-15",
+        "scored_on": "2026-12-14",
         "family_value": {
           "level": "unknown",
           "basis": "No family total for a named party and dates was observed on the official site; the spend-vs-save card adds published per-person prices instead."
         },
         "appeal": {
           "level": "medium",
-          "fits": "San Diego–area families or families who will visit SeaWorld San Diego twice or more before the end of 2027."
+          "fits": "San Diego–area families or families who will visit SeaWorld San Diego three or more times before the end of 2027."
         },
         "novelty": {
           "level": "agency_listed",
@@ -1341,11 +1343,11 @@
           ]
         },
         "verdict": "only_for",
-        "who": "Families who will visit SeaWorld San Diego two or more times before the end of 2027, such as San Diego–area families or a two-day trip.",
-        "why": "At $77.99 the card costs less than the $104.99 Two-Day Ticket, so it pays off from a 2nd visit."
+        "who": "Families who will visit SeaWorld San Diego three or more times before the end of 2027, such as San Diego–area families.",
+        "why": "At $104.99 the card costs the same as the $105.00 Two-Day Ticket, so it pays off only from a 3rd visit."
       },
       "v2": {
-        "page_title": "SeaWorld San Diego Fun Card: $77.99 a Person in the Black Friday Presale",
+        "page_title": "SeaWorld San Diego Fun Card: $104.99 a Person in the Holiday Sale",
         "context": "SeaWorld San Diego, California: a theme park and marine zoo with dolphins, sharks, penguins, shows and kid rides",
         "context_source": {
           "label": "SeaWorld San Diego home page",
@@ -1353,38 +1355,49 @@
           "observed_on": "2026-11-01",
           "covers": "what SeaWorld San Diego is, where it is and what kids can do there"
         },
-        "big_number": "$77.99",
-        "big_label": "a person (the page says \"Save 40%\" beside $130.99): unlimited SeaWorld San Diego visits now through 2027; kids under 3 free",
-        "headline": "SeaWorld San Diego: unlimited visits through 2027 for $77.99 a person",
+        "big_number": "$104.99",
+        "big_label": "a person: unlimited SeaWorld San Diego visits now through 2027; kids under 3 free",
+        "headline": "SeaWorld San Diego: unlimited visits through 2027 for $104.99 a person",
         "chips": [
-          "May end Nov 15",
-          "Rest of 2026 included",
+          "Best for San Diego-area families",
+          "Pays off from visit 3",
           "Parking extra",
           "Kids under 3 free"
         ],
-        "best_for": "Families who will go to SeaWorld San Diego twice or more before the end of 2027, including a two-day trip.",
-        "not_for": "One visit: a single-day ticket is as low as $59.99 for a chosen date.",
+        "best_for": "Families who will go to SeaWorld San Diego three or more times before the end of 2027, such as San Diego–area families.",
+        "not_for": "One or two visits: a $59.99 day ticket or the $105.00 Two-Day Ticket costs the same or less.",
         "cost": "Trip cost: the estimate counts park tickets only; add tax and fees (not included), parking and your trip to San Diego (for example flights from New York City, which we have not priced).",
         "spend_save": {
           "party": "2 adults and 2 kids aged 4 and 8",
-          "unit": "2 park visits (a two-day trip) before the end of 2027",
-          "unit_short": "2 park visits",
-          "pays_off_from": 2,
-          "verdict_line": "From a 2nd visit the Fun Card is cheaper than the $104.99 Two-Day Ticket; for one visit, a $59.99 day ticket costs less.",
+          "unit": "3 park visits by the end of 2027, two within 14 days",
+          "unit_short": "3 park visits",
+          "pays_off_from": 3,
+          "verdict_line": "One visit? A $59.99 day ticket is cheaper. Two? The $105.00 Two-Day Ticket costs the same. From a 3rd visit the card saves ≈ $240 for four.",
           "basis": "Park tickets only; tax, fees, parking and travel not counted.",
-          "note": "Rough estimate, not a quote: the Two-Day Ticket's second visit must be within 14 days of the first, the Presale may end Nov 15, and tax, fees and parking are not counted on either side.",
+          "note": "Rough estimate, not a quote: $59.99 is the lowest single-day price for a selected date (Dec 14); the Two-Day Ticket's second visit must be within 14 days of the first; tax, fees and parking are not counted on either side.",
           "without": {
-            "includes": "For each of you: one Two-Day Ticket (two visits, the second within 14 days of the first); no parking.",
+            "includes": "For each of you: one Two-Day Ticket (two visits, the second within 14 days of the first) and one single-day ticket for a later visit; no parking.",
             "parts": [
               {
-                "what": "Two-Day Ticket, $104.99 a person (4 people)",
-                "unit_amount": 104.99,
+                "what": "Two-Day Ticket, $105.00 a person (4 people)",
+                "unit_amount": 105,
                 "qty": 4,
                 "from": "terms",
                 "source": {
-                  "label": "SeaWorld San Diego tickets page",
-                  "url": "https://seaworld.com/san-diego/tickets/special-offers/",
-                  "observed_on": "2026-11-15"
+                  "label": "SeaWorld San Diego Limited-Time Offers page",
+                  "url": "https://seaworld.com/san-diego/tickets/limited-time-offers/",
+                  "observed_on": "2026-12-14"
+                }
+              },
+              {
+                "what": "Single-Day Ticket for a 3rd visit, from $59.99 a person (4 people)",
+                "unit_amount": 59.99,
+                "qty": 4,
+                "from": "terms",
+                "source": {
+                  "label": "SeaWorld San Diego Limited-Time Offers page",
+                  "url": "https://seaworld.com/san-diego/tickets/limited-time-offers/",
+                  "observed_on": "2026-12-14"
                 }
               }
             ]
@@ -1393,44 +1406,48 @@
             "includes": "Four SeaWorld San Diego Fun Cards: unlimited visits through December 31, 2027, except blockout dates; no parking.",
             "parts": [
               {
-                "what": "SeaWorld Fun Card, Black Friday Presale $77.99 a person (4 people)",
-                "unit_amount": 77.99,
+                "what": "SeaWorld Fun Card, Holiday Sale $104.99 a person (4 people)",
+                "unit_amount": 104.99,
                 "qty": 4,
                 "from": "terms",
                 "source": {
                   "label": "SeaWorld San Diego Fun Card page",
                   "url": "https://seaworld.com/san-diego/tickets/fun-card/",
-                  "observed_on": "2026-11-15"
+                  "observed_on": "2026-12-14"
                 }
               }
             ]
           }
         },
-        "saves": "Saves: from visit 2. Two visits cost $104.99 a person with the Two-Day Ticket; the card is $77.99 and covers every visit.",
+        "saves": "Saves: from visit 3. Two visits cost $105.00 a person with the Two-Day Ticket; the card is $104.99 and covers every visit.",
         "family": "Example family of 4: 2 adults and 2 kids aged 4 and 8. Children under 3 enter free and need no card.",
         "get": [
           "Unlimited SeaWorld San Diego visits for each person with a card, from the day you buy through December 31, 2027.",
-          "Four cards at $77.99 each, one per person aged 3 or older.",
+          "Four cards at $104.99 each, one per person aged 3 or older.",
           "Blocked days: May 30, July 3, 4, 10, 17, 24 and 31, and September 5 (no year shown; our reading: 2027).",
           "Each card is for the named person only and cannot be refunded or passed on."
         ],
-        "compare": ["Buy it if you will go at least twice before the end of 2027: the Two-Day Ticket is $104.99 a person.", "SeaWorld San Diego's tickets page (read November 15, 2026) lists single-day tickets from $59.99 for a chosen date."],
+        "compare": [
+          "Buy it if you will go at least three times before the end of 2027: the Two-Day Ticket is $105.00 a person for two visits.",
+          "SeaWorld San Diego's Limited-Time Offers page (read December 14, 2026) lists single-day tickets from $59.99 for a selected date.",
+          "The card was $77.99 in the Black Friday Presale (Nov 15) and $99.99 on Nov 1."
+        ],
         "catch": [
-          "The $77.99 Presale price may end Nov 15; check the price in the cart.",
-          "Each family member aged 3 or older needs a card; parking, tax and fees are extra.",
-          "Eight dates are blocked out, and the card renews automatically: check that setting before you pay."
+          "For two visits it costs the same as the $105.00 Two-Day Ticket; it saves only from a 3rd visit.",
+          "Each family member aged 3 or older needs a card; parking is extra, and tax or fees are not stated.",
+          "Eight dates are blocked out, and the card can't be refunded."
         ],
         "how": [
-          "Buy on SeaWorld San Diego's Fun Card page; no end date is stated, but the banner image file names say Nov 15.",
+          "Buy on SeaWorld San Diego's Fun Card page; no end date is stated, but the banner image file names say Dec 25.",
           "Price a card for each family member aged 3 or older at checkout.",
-          "Check your visit dates against the blockout dates, add parking if you will drive, and check the automatic-renewal setting."
+          "Check your visit dates against the blockout dates, add parking if you will drive, and check any automatic-renewal setting at checkout."
         ],
         "extra_sources": [
           {
-            "label": "SeaWorld San Diego tickets page",
-            "url": "https://seaworld.com/san-diego/tickets/special-offers/",
-            "observed_on": "2026-11-15",
-            "covers": "single-day, Two-Day and Any Day ticket prices used for the comparison"
+            "label": "SeaWorld San Diego Limited-Time Offers page",
+            "url": "https://seaworld.com/san-diego/tickets/limited-time-offers/",
+            "observed_on": "2026-12-14",
+            "covers": "single-day and Two-Day ticket prices used for the comparison"
           }
         ],
         "things_to_do": {
@@ -1449,27 +1466,27 @@
         },
         "pros": [
           "One per-person price covers unlimited visits until the end of 2027.",
-          "$77.99 is less than the $104.99 Two-Day Ticket, and children under 3 are free.",
+          "From a 3rd visit it costs less than day tickets, and children under 3 are free.",
           "Visits for the rest of 2026 are included."
         ],
         "cons": [
-          "A family of 4 with kids aged 3 or older buys four cards.",
-          "Parking, tax and fees are extra, and the card is non-refundable and renews automatically.",
-          "Eight blockout dates, mostly summer weekends."
+          "For one or two visits, day tickets cost the same or less.",
+          "A family of 4 with kids aged 3 or older buys four cards; parking is extra.",
+          "Eight blockout dates, mostly summer weekends; no refunds."
         ],
         "post": {
-          "title": "SeaWorld San Diego: unlimited visits through 2027 for $77.99 a person",
-          "hook": "SeaWorld San Diego: $77.99 a person, unlimited visits now through 2027.",
-          "verdict": "Only for 2+ visits; less than the $104.99 Two-Day Ticket.",
-          "catch": "The catch: parking, tax and fees extra; auto-renews; may end Nov 15."
+          "title": "SeaWorld San Diego: unlimited visits through 2027 for $104.99 a person",
+          "hook": "SeaWorld San Diego: $104.99 a person, unlimited visits now through 2027.",
+          "verdict": "Only for 3+ visits; 2 visits cost the same with the $105.00 Two-Day Ticket.",
+          "catch": "The catch: only pays off from a 3rd visit; parking extra; may end Dec 25."
         },
         "hero_image": {
           "slug": "seaworld-sd-manta-2023",
           "alt": "Flamingos wading in a shallow pond at SeaWorld San Diego, with the blue track of the Manta roller coaster and palm trees behind them",
           "caption": "Flamingos and the Manta coaster at SeaWorld San Diego, November 2023 (an older visitor photo, not taken by Family Tripwise)."
         },
-        "verdict_pill": "Only for 2+ visits",
-        "saver_flag": "May end Nov 15",
+        "verdict_pill": "Only for 3+ visits",
+        "saver_flag": "May end Dec 25",
         "og_image": "images/og/deals/seaworld-san-diego-2027-fun-card.png"
       }
     },
