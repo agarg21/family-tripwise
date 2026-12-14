@@ -119,3 +119,11 @@ test("priority regeneration is idempotent and changes no unrelated site file", (
     rmSync(temp, { recursive: true, force: true });
   }
 });
+
+test("first-screen paragraphs stay at 30 words or fewer (G13 audit, 12-14)", async () => {
+  const { aboveFold, stripTags } = await import("./site-quality.mjs");
+  const html = readFileSync(join(root, "site", target), "utf8");
+  const fold = aboveFold(html).replace(/<details\b(?![^>]*\bopen\b)[^>]*>[\s\S]*?<\/details>/gi, "");
+  const long = (fold.match(/<p\b[\s\S]*?<\/p>/gi) || []).map(p => stripTags(p).trim()).filter(t => t.split(/\s+/).filter(Boolean).length > 30);
+  assert.deepEqual(long, []);
+});
