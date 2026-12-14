@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-14 transactions=9
-run: none
+run: {id: 2026-12-14T16:03:58Z, started_at: 2026-12-14T16:03:58Z}
 last_public_release: 3fb0cbcc 12-14 15:3xZ G16 NYC Noon Year's Eve (SI Children's Museum) card (live); before: 65a5f33f SeaWorld SD Fun Card
 active: none
 
