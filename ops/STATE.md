@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-14 transactions=7
-run: {id: 2026-12-14T13:04:17Z, started_at: 2026-12-14T13:04:17Z}
+run: none
 last_public_release: 4f6e6117 12-14 12:4xZ picks 12-14 row 3 SD teens kayak + USS Midway rows (live); before: af83c8e3 NYC ski kids' lessons
 active: none
 
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-14 13:0xZ G16 trend flag t-a071f8a433 closed (no page change): 10News "Coronado boat parade" = the San Diego Bay Parade of Lights (passes Coronado; sandiego.org/Port listings), already on the SD holiday page with Dec 13 and 20. flags.json empty; no deal flags. NEXT: Dec 14 audit list top-down (ops/page-quality/2026-12-14-audit.md); picks row 1 from Dec 17.
 - 12-14 12:0xZ picks 12-14 row 3 released 4f6e6117 (live): SERP check confirmed the gap (USS Midway in 4/4 readable top results, La Jolla kayak 3/4); SD teens page adds La Jolla sea cave kayak tour (from ≈ $218, 2 doubles, Everyday California Dec 13 stored copy) and USS Midway (≈ $156 online, Dec 14), kayak card, '10 Picks'. Persona c2 3.83 (A 4/3/4/4, B 4/4/4/3, C 4/4/5/3), design 4.0 PASS_WITH_P3, integrity PASS_WITH_P3. NEXT: trend flag t-a071f8a433 (Coronado boat parade, G16), then audit list.
 - 12-14 11:0xZ picks 12-14 row 2 released af83c8e3 (live): NYC ski page "Kids' ski lessons by hill" (7 rows: youngest group age, 1-child price, includes/booking; each row dated, prices hide 30 days after their read). Row 1 waits (FL/NY pass pages weekly limit to Dec 17). Persona 3.67 (A 4/4/4/3, B 4/4/4/3, C 4/3/4/3), design 4.14 PASS_WITH_P3, integrity PASS_WITH_P3. Pre-existing persona P2s: h1 "Lift Ticket Prices" and "Cheapest Saturday we could price" pick while all lift $ are stale (re-price NYC lift tickets or reword; G19/G13). NEXT: picks row 3 (SD teens SERP check), then audit list.
-- 12-14 10:0xZ G16 trend flag t-a5e40d6220 closed (no page change): Wicker Park indoor farmers market is a recurring weekly produce market (Choose Chicago series, Dec 6 instance), not a new family/holiday event. Mon audit written (2026-12-14-audit). flags.json empty, no deal flags. NEXT: picks 12-14 row 1 (LEGOLAND standard pass $ re-read), then audit list.
