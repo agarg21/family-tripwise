@@ -1092,7 +1092,7 @@ export function blackFridayPast(checks, today, season) {
       const brand = PASS_BRANDS.find((b) => b.match(c));
       // A later read of the same pass tells parents whether waiting cost them anything.
       const part = c.v2?.spend_save?.with.parts[0];
-      const later = c.observed_on > o.read && o.each && part?.qty === 4 ? { each: part.unit_amount, read: c.observed_on } : null;
+      const later = c.observed_on > o.read && o.each && part?.qty === 4 ? { each: part.unit_amount, read: c.observed_on, save: spendSave(c, c.expires_on).save, over: c.v2.spend_save.unit_short } : null;
       return { ...o, c, later, save, pct: Math.round((save / o.without) * 100), href: c.observed_on === o.read ? `./${o.id}.html` : brand ? `./${brand.slug}.html` : "./" };
     })
     .filter(Boolean)
@@ -1118,8 +1118,9 @@ export function blackFridayPage(checks, today = easternDate(), season = blackFri
   const beforeSale = today <= season.black_friday;
   const ended = blackFridayPast(checks, today, season);
   const saleYear = season.past_season?.year;
-  // Nothing priced is open after the sale: the page becomes the season's record.
-  const recap = !beforeSale && !real.length && ended.length > 0;
+  // Nothing priced is open after the sale: the page becomes the season's record, once that version has passed its
+  // reviews (`recap_approved`; persona 3.40 on 12-15, below the 3.5 bar). Until then the older no-offer text stands.
+  const recap = !beforeSale && !real.length && ended.length > 0 && season.past_season.recap_approved === true;
   // Counted over the offers on this page only, and stated only while they bear it out.
   const noEndDate = real.filter((c) => c.deadline_stated === false && !c.v2.saver_flag).length;
   const mayEndEarly = real.filter((c) => c.v2.saver_flag).map((c) => `${c.operator} ${c.v2.saver_flag.replace(/^May/, "may")}.`).join(" ");
@@ -1144,7 +1145,7 @@ export function blackFridayPage(checks, today = easternDate(), season = blackFri
   const lead = beforeSale
     ? (real.length ? `Biggest saving: ≈\u00a0${usd(saving(real[0]))} for a family of 4 on a ${real[0].operator} ${topIsPass ? "pass" : "offer"} (${usd(topSides.without)} without, ${usd(topSides.with)} with${topIsPass ? `, ${real[0].v2.spend_save.unit_short.replace(/^(\d+) park /, "$1 ")}` : ""}; estimate). No offer we read promises deeper Black Friday cuts.` : `Black Friday is ${shortDate(season.black_friday)}. No open offer we checked can be priced as a real saving today.`)
     : real.length ? stillOpenLead()
-    : ended.length ? `No priced offer is open today. Black Friday ${saleYear} park passes cost ${passRange} each and saved a family of 4 about ${usd(ended.at(-1).save)} to ${usd(ended[0].save)} (estimates).`
+    : recap ? `We can't confirm any offer is open today. Black Friday ${saleYear} park passes cost ${passRange} each and saved a family of 4 about ${usd(ended.at(-1).save)} to ${usd(ended[0].save)} (estimates).`
     : "Black Friday has passed.";
   const soonest = real.filter((c) => c.deadline_stated !== false).sort((a, b) => a.expires_on.localeCompare(b.expires_on))[0];
   const mayEndFirst = soonest ? real.filter((c) => c.v2.saver_flag && c.expires_on < soonest.expires_on) : [];
@@ -1213,7 +1214,7 @@ export function blackFridayPage(checks, today = easternDate(), season = blackFri
   // Passes that cost no more when re-read after the sale: the one useful lead for a parent looking now. Only while that read is recent.
   const recentFrom = new Date(Date.parse(`${today}T00:00:00Z`) - 30 * 864e5).toISOString().slice(0, 10);
   const worth = ended.filter((o) => o.later && o.later.each <= o.each && o.later.read >= recentFrom);
-  const worthLine = worth.length ? `<p class="bf-soonest bf-next"><strong>Worth checking now:</strong> ${worth.map((o) => `<a href="${e(o.href)}">${e(o.c.operator)}</a>, ${e(money(o.later.each))} on ${e(laterOn(o))}`).join("; ")}. No dearer than on Black Friday.</p>` : "";
+  const worthLine = worth.length ? `<p class="bf-soonest bf-next"><strong>May still be on sale:</strong> ${worth.map((o) => `<a href="${e(o.href)}">${e(o.c.operator)}</a>, ${e(money(o.later.each))} on ${e(laterOn(o))} (saved ≈\u00a0${e(usd(o.later.save))} over ${e(nb(o.later.over))})`).join("; ")}. Check the park's page first.</p>` : "";
   const endedSavers = ended.slice(0, 3).map((o) => `<li class="saver"><a class="saver-name" href="${e(o.href)}">${e(o.c.operator)}</a> <span class="saver-meta">${e([place(o), o.c.category].filter(Boolean).join(" · "))}</span> <span class="saver-save">Saved ≈ ${e(usd(o.save))} <small>(${o.pct}%)</small> <small class="saver-over">over ${e(o.over)}, ${e(kids(o))}</small></span> <span class="saver-sides">Without the pass ≈\u00a0${e(usd(o.without))}, with\u00a0it\u00a0≈\u00a0${e(usd(o.with))}</span>${o.each ? ` <span class="saver-sides">The pass was ${e(money(o.each))} a person</span>` : ""} <span class="saver-call saver-past">${e(o.end_posted === false ? "Past price" : endedOn(o))}</span> <span class="saver-checked">Prices read ${e(nb(mon(o.read)))}${o.later ? `; ${e(laterPrice(o))}` : ""}.${o.end_posted === false ? ` ${e(endedOn(o))}.` : ""}</span></li>`).join("");
   const endedRowList = ended.map((o) => `<tr><th scope="row"><a href="${e(o.href)}">${e(o.c.operator)}</a><small>${[place(o), o.over, kids(o)].filter(Boolean).map((x) => e(x)).join(" · ")}</small>${o.each ? `<small>Pass ${e(money(o.each))} a person, read ${e(nb(mon(o.read)))}${o.later ? `; ${e(laterPrice(o))}` : ""}</small>` : `<small>Prices read ${e(nb(mon(o.read)))}</small>`}<small>${e(endedOn(o))}</small></th><td>${e(usd(o.without))}</td><td>${e(usd(o.with))}</td><td class="bf-save">${e(usd(o.save))} <small>(${o.pct}%)</small></td></tr>`);
   const endedTable = (rows, note = "Estimates for 2 adults and 2 kids, biggest saving first. Tax, fees, parking and travel not counted.") => `<div class="table-wrap">
@@ -1271,9 +1272,9 @@ ${waitRisk ? `          <li><strong>Waiting can cost you.</strong> ${e(waitRisk)
           </table>
         </div>
       </section>
-` : ""}${endedRowList.length ? `      <section class="container page-section" aria-labelledby="bf-ended-title">
+` : ""}${endedRowList.length && (real.length || recap) ? `      <section class="container page-section" aria-labelledby="bf-ended-title">
         <h2 id="bf-ended-title">Black Friday ${saleYear} pass prices and savings</h2>
-        <p>Past prices, not open offers. Each saved this only if the family used every visit shown. Aim for these pass prices next year.</p>
+        <p>Past prices, not open offers. Each saved this only if the family used every visit shown. Aim for these pass prices next year, unless a row says cheaper later.</p>
         ${real.length ? `<details class="deals-other">
           <summary>Show ${ended.length} past sales</summary>
           ${endedTable(endedRowList)}

@@ -28,6 +28,7 @@
   "past_season": {
     "note": "Black Friday week results, frozen: family-of-4 figures as read Nov 20-30. 'ended' is the posted end date, or (end_posted false) the last day we listed it. Not updated when a check is re-read. Not included: SeaWorld San Diego (not read that week). Replace after the next Black Friday. When black_friday moves to the next season, check the page before the sale: with nothing priced it has no photo or $ answer.",
     "year": 2026,
+    "recap_approved": false,
     "photo": "six-flags-great-america-2027-silver-pass",
     "offers": [
       {"id":"seaworld-orlando-2027-fun-card","read":"2026-11-28","ended":"2026-11-30","end_posted":false,"over":"3 park visits","kids":"4 and 8","each":104.99,"without":744,"with":420,"source":"docs/research/deal-checks-2026-11-28-seaworld-orlando.md"},
