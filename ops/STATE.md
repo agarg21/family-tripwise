@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-15 transactions=14
-run: none
+run: {id: 2026-12-15T20:04:00Z, started_at: 2026-12-15T20:04:00Z}
 last_public_release: 07f388fb 12-15 San Antonio zoo cost for 4 corrected on things-to-do + itinerary (live); before: 6e602343 San Antonio Christmas page
 active: none
 
