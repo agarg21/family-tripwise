@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-15 transactions=16
-run: {id: 2026-12-15T17:04:12-05:00, started_at: 2026-12-15T17:04:12-05:00}
-last_public_release: 62a3d563 12-15 Boston Christmas: 14 outings, costs, Dec 24-25 hours (live); before: 9cfe093a Orlando zoo flood
+today: 2026-12-15 transactions=17
+run: none
+last_public_release: 73cea426 12-15 Orlando Christmas: outings fold to one row, two holiday photos (live); before: 62a3d563 Boston Christmas
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-15 (21:03Z run) G16 step 4 (live 62a3d563): Boston Christmas page 6 -> 14 outings, 5 priced for a family of 4 (≈ $20-$153), Christmas Eve/Day cards (La Salette lights free on Dec 25). Integrity PASS_WITH_P3 (c3), persona 4.2, design 3.86. Milk Mart flag closed (2025 page only). NEXT: flag t-c46ebb78e2 (NYC stores open Dec 25); Orlando design P2s by Dec 17 (HOLDS); the Dec 18-19 ski openings above; A5 answer; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
+- 12-15 (22:03Z run) G16 (live 73cea426): Orlando Christmas design P2s closed: 24 outings fold to one row each (as NYC, Boston), dated night-lights hero + Lake Eola tree photo, unpriced headliners named beside the cost range. Integrity PASS_WITH_P3, persona 3.67, design 3.86. Two trend flags closed. NEXT: the Dec 18-19 ski openings above (deploy blocker); A5 answer; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
+- 12-15 (21:03Z run) G16 step 4 (live 62a3d563): Boston Christmas page 6 -> 14 outings, 5 priced for a family of 4 (≈ $20-$153), Christmas Eve/Day cards (La Salette lights free on Dec 25). Integrity PASS_WITH_P3 (c3), persona 4.2, design 3.86. Milk Mart flag closed (2025 page only).
 - 12-15 (20:03Z run) Live defect (live 9cfe093a): Orlando Christmas page listed the Asian Lantern Festival as on every night, but the zoo has been shut by flooding since Nov 23 with no reopening date. Outing removed (new `paused` field), dated notice on top, range now ≈ $106-$360; Dazzling Nights late-entry price and Wekiva Santa wording fixed. Integrity PASS_WITH_P3, persona 3.75, design 3.57 -> 3.71. SA restaurants + Mommy Poppins flags closed. NEXT: flag t-fd629ffaeb (Milk Mart, normal); the Orlando design P2s by Dec 17 (HOLDS); A5 answer; Boston Christmas re-read; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
-- 12-15 (19:03Z run) Live defect (live 07f388fb): San Antonio zoo for 4 is ≈ $108-$142, was "from ≈ $32" ($8 is only select locals days), on things-to-do + itinerary (3 days with the zoo ≈ $232-$266, was from ≈ $156). Integrity PASS_WITH_P3, persona 3.75 (D28), design c1 3.71 FAIL -> c2 4.0. NEXT: trend flags (Orlando lanterns to Feb 14: fix the page end date; SA restaurants; newer ones); A5 answer; Boston Christmas re-read; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
