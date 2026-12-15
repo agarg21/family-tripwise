@@ -262,11 +262,18 @@ function christmasDaysSection(city, events, today, link) {
           <div class="holiday-card"><h3>${name}, ${e(day(iso))}</h3>
             <ul>${on.map((it) => `<li>${shortLink(it)}: ${e(end(text(it) ?? "open"))}.${costOn(it, iso)}</li>`).join("")}</ul>${off.length ? `
             <p><strong>Not on:</strong> ${off.map(offText).join("; ")}.</p>` : ""}</div>`;
+    // An outing with a Christmas Eve line above lacks only its Christmas Day hours (DC 12-15: the ballet, Enchant).
+    // Then the two gaps are list lines, not one long grey note (design P2).
+    const noHours = running.filter((ev) => !eveListed.has(ev.id));
+    const dayOnly = running.filter((ev) => eveListed.has(ev.id));
     return `      <section class="container page-section" aria-labelledby="holiday-xmas-title">
         <h2 id="holiday-xmas-title">${today <= eve ? `What's open Christmas Eve and Christmas Day ${xmas.slice(0, 4)}` : `What's open Christmas Day ${xmas.slice(0, 4)}`}</h2>
         <div class="holiday-cards">${today <= eve ? dayCard("Christmas Eve", eve, eveItems, eveClosed, (it) => it.dec24, namedEve) : ""}${dayCard("Christmas Day", xmas, openDay, closedDay, (it) => it.dec25_note, named)}
         </div>
-        <p class="holiday-note">${block.by_day_note ? `${e(block.by_day_note)} ` : ""}${running.length ? `No holiday hours posted: ${running.map(unknownLink).join(", ")}. ` : ""}From the organizers' pages, read ${readSpan}; costs are estimates from each card. Holiday hours change, so check the day before.</p>
+${dayOnly.length ? `        <ul class="holiday-picks">
+          ${block.by_day_note ? `<li>${e(block.by_day_note)}</li>` : ""}${noHours.length ? `<li><strong>No holiday hours posted:</strong> ${noHours.map(unknownLink).join(", ")}</li>` : ""}<li><strong>No Christmas Day hours posted:</strong> ${dayOnly.map(unknownLink).join(", ")}</li>
+        </ul>
+` : ""}        <p class="holiday-note">${!dayOnly.length && block.by_day_note ? `${e(block.by_day_note)} ` : ""}${!dayOnly.length && noHours.length ? `No holiday hours posted: ${noHours.map(unknownLink).join(", ")}. ` : ""}From the organizers' pages, read ${readSpan}; costs are estimates from each card. Holiday hours change, so check the day before.</p>
       </section>
 `;
   }

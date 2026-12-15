@@ -4466,8 +4466,8 @@
       "seo_title": "DC Christmas With Kids: Free & Paid Events, Family of 4 Cost",
       "card": "holidays-washington-dc",
       "party": "2 adults + 2 kids, ages 4 and 8",
-      "answer_note": "estimate; these are starting or listed prices, and tax, fees or parking can add more.",
-      "check_note": "Market and Frost Fair entry notes come from the tourism board where the organizer's page doesn't say.",
+      "answer_note": "estimate; tax, fees, parking extra. Leaves out places with no price we could read, such as ice!",
+      "check_note": "Where a detail comes from the tourism board or an older read, the card says so.",
       "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card. Bull Run is priced per vehicle.",
       "hero_slug": "dc-national-christmas-tree",
       "hero_alt": "The National Christmas Tree lit up at night on the Ellipse, with the White House behind it",
@@ -4476,7 +4476,7 @@
       "things_label": "A Washington, DC day plan with kids",
       "stay_href": "../where-to-stay/washington-dc-family-hotels.html",
       "stay_label": "Family hotels in Washington, DC",
-      "answer_free_limit": 4,
+      "answer_free_limit": 3,
       "news": [
         {
           "until": "2026-12-03",
@@ -4546,11 +4546,38 @@
         {
           "id": "seasons-greenings",
           "label": "Our pick for under 6",
-          "note": "free, no tickets, strollers welcome",
+          "note": "free outdoor model trains; may stop in bad weather",
           "until": "2027-01-03"
+        },
+        {
+          "id": "washington-harbour-rink",
+          "label": "Open Christmas Day",
+          "note": "≈ $76 for 4 with skates; also the National Christmas Tree, free",
+          "from": "2026-12-15",
+          "until": "2026-12-25"
         }
       ],
       "picks": [
+        {
+          "label": "Christmas Eve, Thu Dec 24",
+          "ids": [
+            "frost-fair",
+            "seasons-greenings"
+          ],
+          "why": "Free storytime at 10:30 a.m., then the outdoor trains before 5 p.m.",
+          "from": "2026-12-15",
+          "until": "2026-12-24"
+        },
+        {
+          "label": "Christmas Day, Fri Dec 25",
+          "ids": [
+            "washington-harbour-rink",
+            "national-tree"
+          ],
+          "why": "Skate from 1 p.m., then see the tree lit after dark, free.",
+          "from": "2026-12-15",
+          "until": "2026-12-25"
+        },
         {
           "label": "Kids under 6",
           "ids": [
@@ -4563,12 +4590,13 @@
           "ids": [
             "zoolights"
           ],
-          "why": "Animal lanterns from 5 p.m., before bedtime, with a maze and mini-train for the older one."
+          "why": "Animal lanterns from 5 p.m., before bedtime; the maze and mini-train cost extra."
         },
         {
           "label": "Keeping tickets at zero",
           "ids": [
             "seasons-greenings",
+            "national-tree",
             "holiday-market",
             "wharf-boat-parade",
             "bass-pro-santa"
@@ -4610,50 +4638,87 @@
       ],
       "christmas_days": {
         "until": "2026-12-25",
-        "skip": [
-          "zoolights"
-        ],
+        "by_day": true,
+        "by_day_note": "Most Smithsonian museums are free and open every day except Dec 25 (si.edu, read Dec 14).",
         "items": [
+          {
+            "id": "washington-harbour-rink",
+            "dec24": "sessions 11 a.m. to 6:30 p.m.",
+            "dec25": "open",
+            "dec25_note": "sessions 1 to 10:30 p.m."
+          },
+          {
+            "id": "national-tree",
+            "short": "National Christmas Tree",
+            "dec24": "usual hours 10 a.m. to 10 p.m.; confirm",
+            "dec25": "open",
+            "dec25_note": "usual hours 10 a.m. to 11 p.m.; confirm"
+          },
+          {
+            "id": "bull-run",
+            "short": "Bull Run Festival of Lights (Centreville, VA)",
+            "dec24": "usual hours from 5:30 p.m.; confirm",
+            "dec25": "open",
+            "dec25_note": "holiday hours 5:30 to 10 p.m.; confirm"
+          },
           {
             "id": "seasons-greenings",
             "short": "Season's Greenings (Botanic Garden)",
+            "dec24": "10 a.m. to 5 p.m.",
+            "dec25": "closed"
+          },
+          {
+            "id": "frost-fair",
+            "short": "Folger Frost Fair",
+            "dec24": "storytime 10:30 a.m.; closes at 3 p.m.",
+            "dec25": "closed"
+          },
+          {
+            "id": "sculpture-garden-rink",
+            "dec24": "usual hours 11 a.m. to 9 p.m.; confirm",
             "dec25": "closed"
           },
           {
             "id": "twb-nutcracker",
             "short": "Washington Ballet Nutcracker",
-            "dec24": "shows at 11 a.m. and 4 p.m.",
+            "dec24": "shows at 11 a.m. and 4 p.m.",
             "read": "2026-12-05"
           },
           {
-            "id": "frost-fair",
-            "short": "Folger Frost Fair",
-            "dec24": "free family storytime at 10:30 a.m."
+            "id": "enchant",
+            "dec24": "open, hours not posted"
           },
           {
             "id": "bass-pro-santa",
             "short": "Bass Pro Santa (Hanover, MD)",
-            "dec24": "last day; check the store's booking page for Santa slots"
+            "dec24": "last day; book a slot"
+          },
+          {
+            "id": "zoolights",
+            "dec24": "closed",
+            "dec25": "closed"
+          },
+          {
+            "id": "holiday-market",
+            "short": "DowntownDC Holiday Market",
+            "dec24": "closed",
+            "dec24_note": "ends Dec 23"
           }
         ]
       },
       "also": {
-        "observed_on": "2026-11-04",
-        "source_label": "Destination DC December guide",
-        "source_url": "https://washington.org/things-to-do-this-december-in-washington-dc",
+        "observed_on": "2026-12-15",
+        "source_label": "Destination DC skating guide",
+        "source_url": "https://washington.org/DC-focus-on/places-ice-skate",
         "source_note": "the tourism board",
         "items": [
           {
-            "text": "Jingle Block Rock, free, with Santa photos and donut decorating: Dec 2, 5 to 7 p.m., Southwest Duck Pond",
-            "until": "2026-12-02"
+            "text": "Canal Park rink: Dec 7 to Mar 1",
+            "until": "2027-03-01"
           },
           {
-            "text": "Georgetown Jingle, free music along M Street: Dec 6",
-            "until": "2026-12-06"
-          },
-          {
-            "text": "Skating at Canal Park, The Wharf and Washington Harbour: this winter's dates aren't on the tourism guide, so check each rink",
-            "until": "2026-12-31"
+            "text": "The Wharf rink: mid-December through February",
+            "until": "2027-02-28"
           }
         ]
       },
@@ -4662,32 +4727,61 @@
           "id": "seasons-greenings",
           "name": "Season's Greenings",
           "place": "U.S. Botanic Garden, on the National Mall",
-          "dates": "Nov 26, 2026 to Jan 3, 2027; 10 a.m. to 5 p.m., closed Dec 25; to 8 p.m. on Dec 8, 10, 15, 17, 22 and 29",
+          "dates": [
+            "Nov 26, 2026 to Jan 3, 2027; 10 a.m. to 5 p.m.",
+            {
+              "text": "Closed Dec 25.",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Open until 8 p.m. on Dec 15, 17, 22 and 29.",
+              "until": "2026-12-15"
+            },
+            {
+              "text": "Open until 8 p.m. on Dec 17, 22 and 29.",
+              "from": "2026-12-16",
+              "until": "2026-12-17"
+            },
+            {
+              "text": "Open until 8 p.m. on Dec 22 and 29.",
+              "from": "2026-12-18",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "Open until 8 p.m. on Dec 29.",
+              "from": "2026-12-23",
+              "until": "2026-12-29"
+            }
+          ],
           "start_on": "2026-11-26",
           "end_on": "2027-01-03",
-          "table_when": "Nov 26 to Jan 3, not Dec 25",
-          "answer_when": "from Nov 26",
+          "table_when": "Nov 26 to Jan 3",
+          "answer_when": "to Jan 3",
           "free": true,
           "sensory_until": "2027-01-02",
           "cost_note": "Free: the garden says no admission fee and no tickets for any area.",
           "kids": [
-            "Model trains running through national parks and landmarks made from plant parts",
+            "Outdoor model trains running through national parks and landmarks made from plant parts",
             "Strollers welcome",
             {
-              "text": "Sensory-friendly openings Dec 5 (morning) and Jan 2 (evening); sign up first",
+              "text": "Live music 5 to 8 p.m. on the late nights",
+              "until": "2026-12-29"
+            },
+            {
+              "text": "Sensory-friendly evening Jan 2; sign up first",
               "until": "2027-01-02"
             }
           ],
           "extra": "Getting there and food on evening music nights; we saw no prices.",
           "extra_stale": "Getting there and food on evening music nights; we saw no prices.",
-          "watch": "The trains may stop in bad weather, and the train display is outdoors, so check the sky first.",
+          "watch": "The garden says holidays and the weekends around them are busiest, so try a weekday. The trains are outdoors and may stop in bad weather.",
           "sources": [
             {
               "label": "U.S. Botanic Garden holiday page",
               "url": "https://www.usbg.gov/holiday"
             }
           ],
-          "observed_on": "2026-11-04"
+          "observed_on": "2026-12-14"
         },
         {
           "id": "holiday-market",
@@ -4697,27 +4791,27 @@
           "start_on": "2026-11-13",
           "end_on": "2026-12-23",
           "table_when": "Nov 13 to Dec 23",
-          "answer_when": "from Nov 13",
+          "answer_when": "to Dec 23",
           "free": true,
-          "cost_note": "Free to walk in, says the tourism board.",
+          "cost_note": "Free to walk in, says the market's FAQ.",
           "kids": [
-            "A zone just for kids, says the tourism board",
-            "Live concerts Thursday to Sunday and festive lights, says the tourism board"
+            "A children's play area, Rudolph Reindeer Games, next to the stage",
+            "Live concerts Thursday to Sunday and festive lights, says the tourism board (read Nov 4)"
           ],
           "extra": "Shopping and food; prices vary by vendor.",
           "extra_stale": "Shopping and food; prices vary by vendor.",
-          "watch": "We saw no stroller notes for this street market. Weekend evenings: check before you bring a stroller. Metro: Gallery Place-Chinatown.",
+          "watch": "Last day is Wed Dec 23, so it's closed on Christmas Eve. Restrooms are on 8th Street NW, behind the Winter Chalet. No stroller notes. Metro: Gallery Place-Chinatown.",
           "sources": [
             {
-              "label": "DowntownDC Holiday Market",
-              "url": "https://www.downtowndc.org/holiday-market/"
+              "label": "DowntownDC Holiday Market FAQ",
+              "url": "https://www.downtowndc.org/holiday-market/faq/"
             },
             {
-              "label": "Tourism board guide",
+              "label": "Tourism board guide (read Nov 4)",
               "url": "https://washington.org/dc-guide-to/downtown-holiday-market"
             }
           ],
-          "observed_on": "2026-11-04"
+          "observed_on": "2026-12-15"
         },
         {
           "id": "great-american-christmas-market",
@@ -4827,9 +4921,9 @@
           "start_on": "2026-12-05",
           "end_on": "2027-01-01",
           "table_when": "Visits Dec 5 to Jan 1",
-          "answer_when": "free visits Dec 5 to Jan 1",
+          "answer_when": "to Jan 1",
           "free": true,
-          "cost_note": "Free: the park service says there is no fee to visit the tree site. Lighting tickets were free too, up to 5 per lottery winner.",
+          "cost_note": "Free: the park service says there is no fee to visit the tree site.",
           "kids": [
             "A light and music show runs every 30 minutes each evening across the big tree and the state trees",
             "Smaller trees for every state, territory and DC are part of the display",
@@ -4839,22 +4933,20 @@
             }
           ],
           "extra": "Nothing to visit.",
-          "watch": "Secret Service activity can close parts of the park without notice. The park service page doesn't say whether the site is open before visits start Dec 5, and lists no stroller, restroom or Metro details; we haven't checked those.",
+          "watch": [
+            {
+              "text": "Its daily hours run through Christmas Eve and Christmas Day, though the page names neither.",
+              "until": "2026-12-25"
+            },
+            "Secret Service activity can close parts of the park without notice. The page lists no stroller, restroom or Metro details."
+          ],
           "sources": [
             {
               "label": "National Park Service tree page",
               "url": "https://www.nps.gov/whho/planyourvisit/national-christmas-tree.htm"
-            },
-            {
-              "label": "Lottery notice (read Nov 4)",
-              "url": "https://www.nps.gov/whho/learn/news/2026-national-christmas-tree-lighting-ticket-lottery-opens-oct-28.htm"
-            },
-            {
-              "label": "DC police traffic advisory, Dec 2 (read Dec 2)",
-              "url": "https://mpdc.dc.gov/release/TRAFFIC-ADVISORY-2026-NATIONAL-CHRISTMAS-TREE-LIGHTING"
             }
           ],
-          "observed_on": "2026-11-25"
+          "observed_on": "2026-12-14"
         },
         {
           "id": "bass-pro-santa",
@@ -4898,38 +4990,54 @@
           "id": "frost-fair",
           "name": "Folger Frost Fair",
           "place": "Folger Shakespeare Library, Capitol Hill",
-          "dates": "Nov 27, 2026 to Jan 3, 2027; hours not on the festival page",
+          "dates": [
+            "Nov 27, 2026 to Jan 3, 2027; Tue to Thu, Sat and Sun 11 a.m. to 6 p.m., Fri to 9 p.m., closed Mondays and Jan 1.",
+            {
+              "text": "Closes at 3 p.m. on Dec 24 and 31; closed Dec 25.",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Closes at 3 p.m. on Dec 31.",
+              "from": "2026-12-26",
+              "until": "2026-12-31"
+            }
+          ],
           "start_on": "2026-11-27",
           "end_on": "2027-01-03",
           "table_when": "Nov 27 to Jan 3",
-          "cost_label": "Free entry, timed pass",
-          "cost_note": "The tourism board says free admission with pay-what-you-will timed passes; the Folger's page gives no price for the whole fair.",
+          "cost_note": "Free: walk-ins are welcome if there's room; a pay-what-you-will timed pass guarantees your entry time.",
           "kids": [
-            "Free admission with pay-what-you-will timed passes, says the tourism board",
-            "Printing press demonstrations, with a printed souvenir to take home",
+            "Printing press demonstrations, with a printed souvenir to take home (read Nov 4)",
             {
-              "text": "Free family acting workshop, Dec 5 at 11:30 a.m. and 1 p.m.",
-              "until": "2026-12-05"
+              "text": "Free storytimes Dec 22, 23 and 24 at 10:30 a.m. in the Reading Room",
+              "until": "2026-12-24"
             },
             {
-              "text": "Free family storytimes, Dec 22 to 24 at 10:30 a.m.",
-              "until": "2026-12-24"
+              "text": "Drop-in family games and puzzles Dec 20 to 27",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "Free family acting workshop Dec 29 and 31, 11:30 a.m. and 1 p.m.",
+              "until": "2026-12-31"
             }
           ],
           "extra": "Other programs may charge; check each one.",
           "extra_stale": "Other programs may charge; check each one.",
-          "watch": "No age range, hours or stroller notes on the festival page. Check your pass and time first.",
+          "watch": "No age range or stroller notes. Some evenings the galleries close early for an event, so check your day.",
           "sources": [
             {
               "label": "Folger Frost Fair",
               "url": "https://www.folger.edu/whats-on/programs/folger-frost-fair/"
             },
             {
-              "label": "Tourism board December guide",
-              "url": "https://washington.org/things-to-do-this-december-in-washington-dc"
+              "label": "Folger: plan your visit (hours, holiday closures)",
+              "url": "https://www.folger.edu/visit/plan-your-visit/"
             }
           ],
-          "observed_on": "2026-11-04"
+          "observed_on": "2026-12-15",
+          "cost_priced": "The suggested donation for a timed pass starts at $15.",
+          "free": true,
+          "answer_when": "to Jan 3"
         },
         {
           "id": "bull-run",
@@ -4942,7 +5050,7 @@
           "cost_low": 30,
           "cost_high": 45,
           "cost_basis": "$30 to $45 a vehicle online, by date",
-          "cost_read": "price checked Dec 3",
+          "cost_read": "price checked Dec 15",
           "kids": [
             "A light drive you do from your own car",
             "Holiday Village, Stable and carnival with a petting zoo at the end, included",
@@ -4951,14 +5059,24 @@
           "extra": "Tax, transaction fees, and rides, which aren't priced on the page.",
           "extra_stale": "Tax, transaction fees, and rides, which aren't priced on the page.",
           "cost_note": "Price is per vehicle, not per person; buying early saves the most.",
-          "watch": "This one is outside DC and is a drive-through, so you need a car.",
+          "watch": [
+            {
+              "text": "The page says open daily, holidays to 10 p.m., but doesn't name Christmas Eve or Christmas Day.",
+              "until": "2026-12-25"
+            },
+            "It's outside DC and a drive-through, so you need a car. It usually stays open in rain or snow."
+          ],
           "sources": [
             {
               "label": "NOVA Parks: Bull Run",
               "url": "https://www.novaparks.com/events/bull-run-festival-of-lights"
+            },
+            {
+              "label": "NOVA Parks: Bull Run FAQ",
+              "url": "https://www.novaparks.com/events/bull-run-festival-of-lights/faq"
             }
           ],
-          "observed_on": "2026-12-03"
+          "observed_on": "2026-12-15"
         },
         {
           "id": "zoolights",
@@ -4998,6 +5116,10 @@
               "text": "Dec 9 is a Member Night;",
               "until": "2026-12-09",
               "from": "2026-12-09"
+            },
+            {
+              "text": "Not on Dec 24 or 25.",
+              "until": "2026-12-25"
             },
             {
               "text": "Dec 16 is 21+ only.",
@@ -5069,6 +5191,13 @@
             {
               "text": "Kids Nights Dec 14 and Jan 2: one free child 2 to 12 per paying guest, so ≈ $38 for 4 on Jan 2 ($46 to $48 on Dec 14). The page gives no year",
               "stale": "Kids Nights Dec 14 and Jan 2: one free child 2 to 12 per paying guest. The page gives no year",
+              "until": "2026-12-14",
+              "observed_on": "2026-12-09"
+            },
+            {
+              "text": "Kids Night Jan 2: one free child 2 to 12 per paying guest, so ≈ $38 for 4 (2 tickets at $19 online). The page gives no year",
+              "stale": "Kids Night Jan 2: one free child 2 to 12 per paying guest. The page gives no year",
+              "from": "2026-12-15",
               "until": "2027-01-02",
               "observed_on": "2026-12-09"
             },
@@ -5095,7 +5224,21 @@
           "observed_on": "2026-12-09",
           "price_observed_on": "2026-12-09",
           "extra_observed_on": "2026-12-09",
-          "cost_priced": "Two NOVA Parks pages differ for Dec 4 to 31: $23 each on the ticket page, $24 on the event page."
+          "cost_priced": "Two NOVA Parks pages differ for Dec 4 to 31: $23 each on the ticket page, $24 on the event page.",
+          "cost_steps": [
+            {
+              "from": "2026-12-04",
+              "cost_low": 92,
+              "cost_high": 96,
+              "cost_basis": "$23 to $24 each, Dec 4 to 31; no child price shown"
+            },
+            {
+              "from": "2027-01-01",
+              "cost_low": 76,
+              "cost_high": 96,
+              "cost_basis": "$19 each online, $24 at the door, Jan 1 to 3; no child price shown"
+            }
+          ]
         },
         {
           "id": "enchant",
@@ -5138,7 +5281,13 @@
           "extra": "Parking, skating and the snow slide are add-ons; we saw no prices.",
           "extra_stale": "Parking, skating and the snow slide are add-ons; we saw no prices.",
           "cost_note": "A family offer for 2 adults and 2 juniors is listed; we saw no price for it, or the junior and infant ages.",
-          "watch": "No refunds; date changes (fee) up to 24 hours before. Weather cancellation: a new date this season. Infant tickets can't add activities. Not posted: hours, stroller rules, snow-slide height/age limits.",
+          "watch": [
+            {
+              "text": "Its page invites families for Christmas Eve but posts no hours, and doesn't mention Christmas Day.",
+              "until": "2026-12-25"
+            },
+            "No refunds; date changes (fee) up to 24 hours before (read Nov 11). No stroller rules posted."
+          ],
           "sources": [
             {
               "label": "Enchant Christmas DC",
@@ -5149,7 +5298,9 @@
               "url": "https://www.enchantchristmas.com/washington-dc/kids-light-up-the-night/"
             }
           ],
-          "observed_on": "2026-11-11"
+          "observed_on": "2026-12-15",
+          "price_observed_on": "2026-11-11",
+          "extra_observed_on": "2026-12-15"
         },
         {
           "id": "mount-vernon",
@@ -5292,7 +5443,18 @@
           "id": "step-afrika",
           "name": "Step Afrika!’s Magical Musical Holiday Step Show",
           "place": "Arena Stage, Washington, DC",
-          "dates": "Fri Dec 4 to Wed Dec 23, 2026; no shows Dec 7-8, 14-15 or 21",
+          "dates": [
+            "Fri Dec 4 to Wed Dec 23, 2026;",
+            {
+              "text": "no shows Dec 15 or 21",
+              "until": "2026-12-15"
+            },
+            {
+              "text": "no show Dec 21",
+              "from": "2026-12-16",
+              "until": "2026-12-21"
+            }
+          ],
           "table_when": "Dec 4 to 23",
           "answer_when": "Dec 4 to 23",
           "start_on": "2026-12-04",
@@ -5301,7 +5463,20 @@
           "cost_note": "Step Afrika!’s event page lists no regular ticket prices; tickets sell on Arena Stage’s ticket site, so compare dates, seats and fees there.",
           "kids": [
             "Billed as family-friendly, with DJ Nutcracker and his Arctic friends",
-            "Earliest shows: 1 p.m. on Sat-Sun Dec 5-6, 12-13 and 19-20; noon on Wed Dec 9, 16 and 23 and Tue Dec 22. Other shows start at 5, 6 or 7 p.m.",
+            {
+              "text": "Earliest shows: noon on Wed Dec 16 and 23 and Tue Dec 22; 1 p.m. on Sat-Sun Dec 19-20. Other shows start at 5, 6 or 7 p.m.",
+              "until": "2026-12-16"
+            },
+            {
+              "text": "Earliest shows: 1 p.m. on Sat-Sun Dec 19-20; noon on Tue Dec 22 and Wed Dec 23. Other shows start at 5, 6 or 7 p.m.",
+              "from": "2026-12-17",
+              "until": "2026-12-20"
+            },
+            {
+              "text": "Earliest shows: noon on Tue Dec 22 and Wed Dec 23. Other shows start at 5, 6 or 7 p.m.",
+              "from": "2026-12-21",
+              "until": "2026-12-23"
+            },
             {
               "text": "Santa at Arena Stage on Sat Dec 12, between the 1 p.m. and 6 p.m. shows",
               "until": "2026-12-12"
@@ -5384,6 +5559,99 @@
               "url": "https://thezebra.org/2026/12/05/first-night-alexandria-2026-tickets-new-years-eve/"
             }
           ]
+        },
+        {
+          "id": "washington-harbour-rink",
+          "name": "Washington Harbour Ice Rink",
+          "place": "Georgetown waterfront",
+          "dates": [
+            "Nov 23, 2026 to Feb 28, 2027, weather permitting.",
+            {
+              "text": "In December, Sun to Thu sessions start at 11, 1, 3, 5 and 7; check the rink's page for Fri and Sat.",
+              "until": "2026-12-31"
+            },
+            {
+              "text": "Dec 24: 11 a.m. to 6:30 p.m. Dec 25: 1 to 10:30 p.m.",
+              "until": "2026-12-25"
+            }
+          ],
+          "start_on": "2026-11-23",
+          "end_on": "2027-01-03",
+          "table_when": "To Feb 28",
+          "cost_low": 76,
+          "cost_high": 76,
+          "cost_basis": "$12 adults, $10 kids 12 and under, plus $8 skates each",
+          "cost_priced": "Admission alone is ≈ $44 for 4; skates are $8 each.",
+          "kids": [
+            "90-minute sessions",
+            "Skate aids to rent, for beginners",
+            "Skating classes from age 3, says the tourism board"
+          ],
+          "extra": "Skate aid $10. We saw no tax, fee or parking details.",
+          "extra_stale": "Skate aids; we saw no tax, fee or parking details.",
+          "cost_note": "No minimum age or toddler price is posted.",
+          "watch": "It's outdoors, and weather closures go on the rink's Instagram and Facebook pages. Check there before you leave.",
+          "observed_on": "2026-12-14",
+          "sources": [
+            {
+              "label": "Washington Harbour ice skating",
+              "url": "https://thewashingtonharbour.com/ice-skating/"
+            },
+            {
+              "label": "Tourism board skating guide (opening date, classes)",
+              "url": "https://washington.org/DC-focus-on/places-ice-skate"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-garden-rink",
+          "name": "Sculpture Garden Ice Rink",
+          "place": "National Gallery of Art, on the National Mall",
+          "dates": [
+            "Nov 23, 2026 to Mar 7, 2027, weather permitting; 11 a.m. to 9 p.m., Fri and Sat to 11 p.m.",
+            {
+              "text": "Closed Dec 25 and Jan 1.",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Closed Jan 1.",
+              "from": "2026-12-26",
+              "until": "2027-01-01"
+            }
+          ],
+          "start_on": "2026-11-23",
+          "end_on": "2027-01-03",
+          "table_when": "To Mar 7",
+          "cost_low": 82,
+          "cost_high": 82,
+          "cost_basis": "$15 ages 13+, $12 ages 12 and under, plus $7 skates each",
+          "cost_priced": "Admission alone is ≈ $54 for 4; skates are $7 each.",
+          "kids": [
+            "One fee covers two 45-minute sessions in a row",
+            "An adult must be on the ice with kids under 12",
+            "No skate aids allowed, so it's harder for first-timers"
+          ],
+          "extra": "We saw no tax or parking details. Lockers are free.",
+          "extra_stale": "We saw no tax or parking details. Lockers are free.",
+          "cost_note": "Buy skating passes in person; only season passes and lessons sell online.",
+          "watch": [
+            "It closes for rain and extreme temperatures; call (202) 216-9397 to check.",
+            {
+              "text": "The page lists no separate Christmas Eve hours.",
+              "until": "2026-12-25"
+            }
+          ],
+          "observed_on": "2026-12-15",
+          "sources": [
+            {
+              "label": "National Gallery: ice rink",
+              "url": "https://www.nga.gov/sculpture-garden-ice-rink"
+            },
+            {
+              "label": "National Gallery rink release (holiday closures)",
+              "url": "https://www.nga.gov/press/ice-rink-2026"
+            }
+          ]
         }
       ],
       "snow_links": [
@@ -5392,7 +5660,8 @@
           "Skiing near Washington, DC with kids",
           "a winter day out, with kids' lesson ages and lift ticket prices"
         ]
-      ]
+      ],
+      "answer_free_skip_highlights": true
     },
     "new-york-city": {
       "place": "New York City",

@@ -138,13 +138,23 @@ test("Washington, DC: family ranges follow their published prices and stale read
   assert.match(html, /family-itinerary\/washington-dc-with-kids\.html/);
   assert.match(html, /[Ss]elect nights/);
   assert.match(html, /≈ \$38 for 4 on Jan 2 \(\$46 to \$48 on Dec 14\)/);
+  const dec15 = holidayCityPage("washington-dc", data, "2026-12-15");
+  assert.match(dec15, /≈ \$92 to \$96<small>tickets for 4, estimate; \$23 to \$24 each, Dec 4 to 31/);
+  assert.match(holidayCityPage("washington-dc", data, "2027-01-02"), /≈ \$76 to \$96<small>tickets for 4, estimate; \$19 each online/);
+  assert.match(dec15, /Kids Night Jan 2: one free child 2 to 12 per paying guest, so ≈ \$38 for 4/);
+  assert.match(dec15, /10 a\.m\. to 5 p\.m\. Closed Dec 25\. Open until 8 p\.m\. on Dec 15, 17, 22 and 29\./);
+  assert.doesNotMatch(dec15, /Kids Nights Dec 14|Dec 8, 10|Dec 5 \(morning\)/);
   assert.match(html, /Two NOVA Parks pages differ for Dec 4 to 31: \$23 each on the ticket page, \$24 on the event page/);
-  // Bull Run prices re-read Dec 3, ZooLights/Meadowlark Dec 9, Mount Vernon Dec 10: still shown Dec 20, hidden once that read passes 30 days.
+  // Bull Run prices re-read Dec 15, ZooLights/Meadowlark Dec 9, Mount Vernon Dec 10: still shown Dec 20, hidden once that read passes 30 days.
   assert.match(holidayCityPage("washington-dc", data, "2026-12-20"), /≈ \$40<small>tickets for 4, estimate; \$10 each/);
-  // Dec 9 reads still fresh on the last night (Jan 3); Bull Run's Dec 3 read has passed 30 days by then.
+  // Dec 9 reads, and Bull Run's Dec 15 one, are still fresh on the last night (Jan 3); Enchant's Nov 11 price stays hidden.
   const jan3 = holidayCityPage("washington-dc", data, "2027-01-03");
   assert.match(jan3, /≈ \$40<small>tickets for 4/);
-  assert.equal(priceIsFresh(o["bull-run"], "2027-01-03"), false);
+  assert.equal(priceIsFresh(o["bull-run"], "2027-01-03"), true);
+  assert.equal(priceIsFresh(o["bull-run"], "2027-01-15"), false);
+  assert.equal(priceIsFresh(o.enchant, "2026-12-15"), false);
+  assert.equal(o["washington-harbour-rink"].cost_low, 2 * 12 + 2 * 10 + 4 * 8);
+  assert.equal(o["sculpture-garden-rink"].cost_low, 2 * 15 + 2 * 12 + 4 * 7);
   for (const id of ["zoolights", "meadowlark"]) assert.equal(priceIsFresh(o[id], "2027-01-09"), false);
 });
 
@@ -776,12 +786,25 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.doesNotMatch(unknownList, /#bass-pro-santa|#crayola-christmas/);
   // DC: "Dec 22 to 24" (Frost Fair storytimes) counts as the record speaking to Dec 24; ZooLights has no nights Dec 24-25 (skip).
   assert.deepEqual(validateChristmasDays(data.cities["washington-dc"]), []);
-  const dcSection = holidayCityPage("washington-dc", data, "2026-12-01").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
-  assert.match(dcSection, /Closed Fri Dec 25:<\/strong> <a href="#seasons-greenings">/);
-  assert.match(dcSection, /#twb-nutcracker">Washington Ballet Nutcracker<\/a>: shows at 11 a\.m\. and 4 p\.m\./);
-  assert.match(dcSection, /as we read them, Nov 4 to Dec 5;/);
-  assert.doesNotMatch(dcSection, /#zoolights|#holiday-market|#mount-vernon|\$\d/);
-  assert.match(dcSection.match(/<details[\s\S]*?<\/details>/)[0], /#national-tree[\s\S]*#frost-fair/);
+  const dcDays = (d) => holidayCityPage("washington-dc", data, d).replaceAll("\u00a0", " ").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
+  const [dcEve, dcDay] = dcDays("2026-12-15").split("<h3>").slice(1);
+  assert.match(dcEve, /#washington-harbour-rink">[^<]*<\/a>: sessions 11 a\.m\. to 6:30 p\.m\. <span class="holiday-nowrap">≈ \$76 for/);
+  assert.match(dcEve, /#twb-nutcracker">Washington Ballet Nutcracker<\/a>: shows at 11 a\.m\. and 4 p\.m\./);
+  assert.match(dcEve, /#frost-fair">[^<]*<\/a>: storytime 10:30 a\.m\.; closes at 3 p\.m\. Free\./);
+  assert.match(dcDay, /#washington-harbour-rink[\s\S]*1 to 10:30 p\.m\.[\s\S]*#national-tree[\s\S]*#bull-run[\s\S]*Not on:<\/strong> <a href="#seasons-greenings">[^\n]*#frost-fair[^\n]*#sculpture-garden-rink/);
+  assert.match(dcDay, /No holiday hours posted:<\/strong> <a href="#meadowlark">[^\n]*#gaylord-ice/);
+  assert.match(dcDay, /No Christmas Day hours posted:<\/strong> [^\n]*#enchant/);
+  assert.match(dcEve, /Not on:<\/strong> [^\n]*#zoolights[^\n]*#holiday-market[^\n]*\(ends Dec 23\)/);
+  assert.match(dcDay, /Not on:<\/strong> [^\n]*#zoolights/);
+  assert.match(dcEve, /#national-tree[^\n]*usual hours 10 a\.m\. to 10 p\.m\.; confirm/);
+  assert.doesNotMatch(dcDays("2026-12-15"), /#mount-vernon/);
+  // The Folger closes early on Dec 31 too; that line outlives Christmas, and no Dec 24-25 text does.
+  assert.match(holidayCityPage("washington-dc", data, "2026-12-15"), /Closes at 3 p\.m\. on Dec 24 and 31; closed Dec 25\./);
+  const dcAfter = holidayCityPage("washington-dc", data, "2026-12-26");
+  assert.match(dcAfter, /Closes at 3 p\.m\. on Dec 31\./);
+  assert.doesNotMatch(dcAfter, /naming Christmas Eve|names? (neither|Christmas Eve)|(Closed|Dec 24 and 31|not|Not on) Dec 2[45]\b|Dec 24: 11|#washington-harbour-rink">Open/);
+  assert.doesNotMatch(dcDays("2026-12-25"), /Christmas Eve, Thu/);
+  assert.equal(dcDays("2026-12-26"), "");
   // Chicago: ZooLights closed both days (its own read date), Christkindlmarket's last downtown day, 4 closed Dec 25.
   assert.deepEqual(validateChristmasDays(data.cities.chicago), []);
   assert.match(validateChristmasDays({ ...data.cities.chicago, christmas_days: { until: "2026-12-25", items: [{ id: "zoolights", dec24: "open", dec24_note: "x" }] } }).join(), /dec24_note needs dec24 "closed"/);
