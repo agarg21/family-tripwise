@@ -352,6 +352,11 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const rows = events.map((ev) => `              <tr><th scope="row"><a href="#${e(ev.id)}">${e(ev.name)}</a><small>${e(ev.place)}</small><small class="holiday-when-inline">${whenText(ev, today)}</small></th><td class="holiday-when">${whenText(ev, today)}</td><td class="holiday-cost">${costCell(ev, today)}</td></tr>`).join("\n");
   const plural = events.length === 1 ? "outing" : `${events.length} outings`;
   const img = imageLock[city.hero_slug];
+  const photoCredit = (p) => `Photo: ${e(p.artist.split(" from ")[0])} via <a href="${e(p.source_page)}">Wikimedia Commons</a>, ${p.license_url ? `<a href="${e(p.license_url)}">${e(p.license)}</a>` : e(p.license)}. Resized and cropped.`;
+  // cards_photo: a second credited photo above the outing cards, so a long page is not one photo and rows of text.
+  const cp = city.cards_photo && events.length ? imageLock[city.cards_photo.slug] : null;
+  const cardsPhoto = cp ? `        <figure class="hero-photo holiday-cards-photo"><img src="../${e(cp.path)}" style="object-position:${e(city.cards_photo.position)}" alt="${e(city.cards_photo.alt)}" width="${cp.width}" height="${cp.height}" loading="lazy" decoding="async">
+          <figcaption>${e(city.cards_photo.caption)} ${photoCredit(cp)}</figcaption></figure>\n` : "";
   const body = `    <main id="main" class="holiday-page">
       <section class="page-hero">
         <div class="container">
@@ -394,7 +399,7 @@ ${christmasDaysSection(city, events, today, link)}${picks ? `      <section clas
       </section>` : ""}
       <section class="container page-section" aria-labelledby="holiday-cards-title">
         <h2 id="holiday-cards-title">Outing by outing</h2>
-        ${city.compact_cards ? `<p class="holiday-note">Tap an outing for ages, tips, ticket details and sources.</p>
+${cardsPhoto}        ${city.compact_cards ? `<p class="holiday-note">Tap an outing for ages, tips, ticket details and sources.</p>
         ` : ""}<div class="holiday-cards${city.compact_cards ? " holiday-cards-compact" : ""}">
 ${events.map((ev) => card(ev, today, city.compact_cards)).join("\n")}
         </div>
@@ -433,7 +438,7 @@ ${city.compact_cards ? `    <script src="../holiday-cards.js" defer></script>\n`
 </html>
 `;
   const heroHtml = withLinkPreview(placeSitePageHero(html, path, `<img src="../${e(img.path)}"${city.hero_position ? ` style="object-position:${e(city.hero_position)}"` : ""} alt="${e(city.hero_alt)}" width="${img.width}" height="${img.height}" loading="eager" fetchpriority="high" decoding="async">
-          <figcaption>${e(city.hero_place)} Photo: ${e(img.artist.split(" from ")[0])} via <a href="${e(img.source_page)}">Wikimedia Commons</a>, ${img.license_url ? `<a href="${e(img.license_url)}">${e(img.license)}</a>` : e(img.license)}. Resized and cropped.</figcaption>`));
+          <figcaption>${e(city.hero_place)} ${photoCredit(img)}</figcaption>`));
   return city.hero_narrow ? heroHtml.replace('<main id="main" class="holiday-page">', '<main id="main" class="holiday-page holiday-hero-narrow">') : heroHtml;
 }
 

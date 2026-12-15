@@ -1342,10 +1342,17 @@
       "answer_note": "estimate; most are starting prices; tax, parking extra. Leaves out places with no price we could read.",
       "check_note": "LEGOLAND's price was read Dec 7, the magic show's Dec 6; each card dates its own.",
       "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card.",
-      "hero_slug": "lake-eola-fountain-night-2016",
-      "hero_position": "50% 28%",
-      "hero_alt": "The Lake Eola fountain lit in color at night, with downtown Orlando towers reflected in the lake",
-      "hero_place": "Lake Eola at night, home of the free December train, snow and Santa; an everyday photo, not the event.",
+      "compact_cards": true,
+      "hero_slug": "seneff-arts-plaza-christmas",
+      "hero_position": "50% 72%",
+      "hero_alt": "A large white light sculpture and light-wrapped palm trees on the plaza lawn at dusk, downtown Orlando",
+      "hero_place": "Holiday lights at the Dr. Phillips Center, home of the free-entry Frontyard Holiday Festival, January 2025, an older photo.",
+      "cards_photo": {
+        "slug": "lake-eola-christmas-tree",
+        "position": "50% 4%",
+        "alt": "The Lake Eola Christmas tree between palm trees under a blue sky",
+        "caption": "The Lake Eola tree by day, December 2017, an older photo. This season it has a free light show every night to Jan 6."
+      },
       "stay_href": "../where-to-stay/orlando-family-hotels.html",
       "stay_label": "Family hotels in Orlando",
       "highlights": [

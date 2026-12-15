@@ -686,7 +686,7 @@ test("DC Nutcracker Tea Party line drops after Dec 6; group price text re-read D
   assert.doesNotMatch(card("2026-12-23"), /Tue Dec 22: the show page/);
 });
 
-test("R1 #12: NYC compact cards open from a name, cost and date row; nothing dropped; other cities unchanged", () => {
+test("R1 #12: NYC compact cards open from a name, cost and date row; nothing dropped; Chicago unchanged", () => {
   const nyc = holidayCityPage("new-york-city", undefined, "2026-11-20");
   const gc = nyc.match(/id="grand-central-train-show"[\s\S]*?<\/article>/)[0];
   assert.match(gc, /class="holiday-card holiday-card-compact">\s*<details><summary><h3>Holiday Train Show at Grand Central<\/h3><span class="holiday-card-glance"><strong>Free<\/strong> · /);
@@ -702,10 +702,25 @@ test("R1 #12: NYC compact cards open from a name, cost and date row; nothing dro
   assert.match(nyc, /<details class="holiday-news-more"><summary>\d+ more new this season<\/summary>/);
   assert.equal((nyc.split('<section class="container holiday-news"')[1].split("<details")[0].match(/<li>/g) ?? []).length, 4);
   const chi = holidayCityPage("chicago", undefined, "2026-11-20");
-  // The compact-card layout stays NYC-only; Chicago's news list folds after 3 lines (news_limit, Dec 15).
+  // Compact cards are set per city (NYC, Boston, Orlando); Chicago keeps full cards and its news list folds after 3 lines (news_limit, Dec 15).
   assert.doesNotMatch(chi, /holiday-card-compact/);
   assert.equal((holidayCityPage("chicago", undefined, "2026-12-15").split('<section class="container holiday-news"')[1].split("<details")[0].match(/<li>/g) ?? []).length, 3);
   assert.match(chi, /<details class="ds-card-more"><summary>Ticket details, tips and sources<\/summary>/);
+});
+
+test("Orlando: cards fold to one row each; two dated, credited holiday photos (design P2s, Dec 15)", () => {
+  const html = holidayCityPage("orlando", undefined, "2026-12-15");
+  const articles = html.match(/<article id="[\s\S]*?<\/article>/g);
+  assert.ok(articles.length >= 20);
+  for (const a of articles) {
+    assert.match(a, /holiday-card-compact">\s*<details><summary>/);
+    for (const part of [/holiday-place/, /holiday-figure/, /<strong>When:<\/strong>/, /<strong>Ticket:<\/strong>/, /holiday-source/]) assert.match(a, part);
+  }
+  const figures = html.match(/<figure[\s\S]*?<\/figure>/g);
+  assert.equal(figures.length, 2);
+  assert.match(figures[1], /lake-eola-christmas-tree\.webp[\s\S]*December 2017, an older photo[\s\S]*Michael Rivera[\s\S]*CC BY-SA 4\.0/);
+  assert.match(figures[0], /seneff-arts-plaza-christmas\.webp[\s\S]*January 2025[\s\S]*Farragutful[\s\S]*CC BY-SA 4\.0/);
+  assert.equal((holidayCityPage("orlando", undefined, "2027-01-07").match(/<figure/g) ?? []).length, 1, "no outing-section photo once the season is over");
 });
 
 test("San Antonio SeaWorld sale price (read Nov 29, Cyber Monday, no end stated) shows to Nov 30 and hides after", () => {
