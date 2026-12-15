@@ -530,6 +530,22 @@
         4,
         3
       ]
+    },
+    {
+      "slug": "lake-eola-christmas-tree",
+      "file": "Christmas_tree_in_Lake_Eola_park.jpg",
+      "crop": [
+        4,
+        3
+      ]
+    },
+    {
+      "slug": "seneff-arts-plaza-christmas",
+      "file": "Seneff_Arts_Plaza_at_Christmas.jpg",
+      "crop": [
+        4,
+        3
+      ]
     }
   ]
 }
