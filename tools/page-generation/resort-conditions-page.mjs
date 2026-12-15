@@ -130,6 +130,8 @@ export function validateResort(r) {
   if (r.status_not_open !== undefined && (r.status_not_open !== true || !r.status_note)) errors.push("status_not_open must be true and needs status_note");
   // A short neutral chip of our own words for a dated note with no count (Snowbird moved up, design review 11-27); never "open".
   if (r.status_chip !== undefined && (typeof r.status_chip !== "string" || !r.status_note || !r.status_read || r.status_lifts_open !== undefined || r.status_not_open || !/^Opening (moved|delayed|postponed)\b/.test(r.status_chip) || /\bopen(s|ed)?\b|\b(today|now)\b/i.test(r.status_chip))) errors.push("status_chip needs status_note and status_read, no count, and must start 'Opening moved/delayed/postponed' without saying open, today or now");
+  for (const b of r.backup ?? []) if (typeof b !== "string" && !(b?.text && b.after && /^\d{4}-\d{2}-\d{2}$/.test(b.until ?? ""))) errors.push("a backup line is text or { text, until, after }");
+  if (r.prices_read !== undefined && (!/^\d{4}-\d{2}-\d{2}$/.test(r.prices_read) || r.prices_read < r.observed_on)) errors.push("prices_read must be an ISO date on or after observed_on");
   if (r.status_read && (!r.status_note || !/^\d{4}-\d{2}-\d{2}$/.test(r.status_read))) errors.push("status_read needs status_note and an ISO date");
   for (const k of ["name", "town", "observed_on", "drive", "subhead", "cam_page", "status_page", "unpriced", "hero_alt", "hero_place"]) if (!r[k]) errors.push(`missing ${k}`);
   if ((r.prices ?? []).length && !r.price_basis) errors.push("missing price_basis");
@@ -227,7 +229,11 @@ export function forecastHtml(f, r, now = new Date()) {
 
 // A hand plan line with a dated deadline ("book by November 30") carries `until` and leaves every page and
 // the /ski/ hub tags the day after (Winter Park Kids Ski Free showed "book by November 30" on Dec 1).
-export const currentHand = (h, today) => (h?.plan ? { ...h, plan: h.plan.filter((p) => !p.until || p.until >= today) } : h);
+// A backup line may be { text, until, after }: from the day after `until` the `after` text replaces it, so a planned
+// opening never stands once its date has passed (rollover rehearsal 12-15, Windham tubing).
+export const currentHand = (h, today) => (h?.plan ? { ...h, plan: h.plan.filter((p) => !p.until || p.until >= today), ...(h.backup ? { backup: h.backup.map((b) => (typeof b === "string" ? b : b.until >= today ? b.text : b.after)) } : {}) } : h);
+/** The day a record's prices were read: `prices_read` when they were re-read after the rest of its facts. */
+export const pricesRead = (r) => r.prices_read ?? r.observed_on;
 const nextTubing = (t, today) => t.blocks.find(([, end]) => end >= today);
 
 /** The resort's own dated status as a short chip plus its line, or null (persona review 11-16: a one-word
@@ -602,7 +608,7 @@ function kidTileFor(r, hand, rec, today) {
 }
 function kidTileBase(r, hand, rec, today) {
   const t = hand?.tickets;
-  if (t && ageDays(r.observed_on, today) <= MAX_PRICE_AGE_DAYS) return { big: t.kid, sub: `${t.kid_label ?? `Kid ${t.kid_ages}`}; adult ${t.adult}. ${t.short ?? ""}, read ${short(r.observed_on)}.`.replace(/\. ,/, ","), href: hand.sources?.tickets?.url };
+  if (t && ageDays(pricesRead(r), today) <= MAX_PRICE_AGE_DAYS) return { big: t.kid, sub: `${t.kid_label ?? `Kid ${t.kid_ages}`}; adult ${t.adult}. ${t.short ?? ""}, read ${short(pricesRead(r))}.`.replace(/\. ,/, ","), href: hand.sources?.tickets?.url };
   if (!rec) return { big: "Price not listed", sub: `Kid prices: see ${poss(r.name)} ticket page.`, href: hand?.sources?.tickets?.url ?? r.status_page };
   const facts = shownFacts(rec, today);
   const tp = ticketPrices(facts);
@@ -661,8 +667,9 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
   // script draws the deploy-time read only while it is 6 hours old or less, then the feed's latest (O53).
   // Without JavaScript the card never says "no read yet" when a read exists (Muse review 2026-11-26 #6).
   const shown = read.state === "none" ? read : { state: "none", js: true, reason: "Our latest cam read shows here with JavaScript on." };
-  const fresh = ageDays(r.observed_on, today) <= MAX_PRICE_AGE_DAYS;
+  const fresh = ageDays(pricesRead(r), today) <= MAX_PRICE_AGE_DAYS;
   const obs = short(r.observed_on);
+  const priceObs = short(pricesRead(r));
   const src = (k) => `<a href="${e(r.sources[k].url)}">${e(r.sources[k].label)}</a>`;
   const srcd = (k) => `${src(k)}${r.sources[k].read && r.sources[k].read !== r.observed_on ? ` (read ${short(r.sources[k].read)})` : ""}`;
   const allFacts = rec ? shownFacts(rec, today) : [];
@@ -689,13 +696,13 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
   // When the cost card already lists the hand prices (no ticket total, no cost cue), they aren't repeated below.
   const pricesInCard = rec && !r.cost_cue && !r.tickets && !ticketPrices(allFacts).any && (r.prices ?? []).length <= 2;
   const prices = !(r.prices ?? []).length || pricesInCard ? "" : fresh
-    ? `<details class="review-more"><summary>${e(r.price_heading ?? "Childcare prices")} on ${poss(r.name)} ${r.price_heading ? "pages" : "page"}, read ${obs}</summary><ul>${r.prices.map((p) => `<li>${e(p.label)}: <strong>${e(p.value)}</strong></li>`).join("")}</ul><p class="holiday-note">${e(r.price_basis)}</p></details>`
+    ? `<details class="review-more"><summary>${e(r.price_heading ?? "Childcare prices")} on ${poss(r.name)} ${r.price_heading ? "pages" : "page"}, read ${priceObs}</summary><ul>${r.prices.map((p) => `<li>${e(p.label)}: <strong>${e(p.value)}</strong></li>`).join("")}</ul><p class="holiday-note">${e(r.price_basis)}</p></details>`
     : "";
   const deals = rec ? dealFacts(facts) : "";
   // One drive line: a hand "Car:" line carries more (routes, other cities), so the short drive summary steps aside.
   const travel = [r.drive && !(/\d[\d¼½¾.]*\s*hours?|[¼½¾]\s*hours?/i.test(r.drive) && (r.getting_there ?? []).some((l) => /^Car\b/i.test(l))) ? `<div><dt>Drive</dt><dd>${e(r.drive)}.${shortSrc("getting-here")}</dd></div>` : "", rec ? travelFacts(facts) : "", ...(r.getting_there ?? []).map((l) => `<div><dt>${/^Car\b/i.test(l) ? "Drive" : /^(Train|Amtrak)\b|Amtrak/i.test(l) ? "Train" : /^(Fly|Air)/i.test(l) ? "Fly" : /^Bus\b|shuttle/i.test(l) ? "Bus" : /^Parking/i.test(l) ? "Parking" : "Getting there"}</dt><dd>${e(l)}${shortSrc("getting-here")}</dd></div>`)].filter(Boolean).join("\n          ");
   const place = r.town.startsWith(`${r.name},`) ? e(r.town) : `${e(r.name)}, ${e(r.town)}`;
-  const handKnown = fresh ? (r.prices ?? []).slice(0, 2).map((p) => `<li><strong>${e(p.label)}:</strong> ${e(p.value)} <small>${r.sources[p.source] ? `<a href="${e(r.sources[p.source].url)}">${e(r.sources[p.source].label)}</a>, ` : ""}read&nbsp;${obs}</small></li>`) : [];
+  const handKnown = fresh ? (r.prices ?? []).slice(0, 2).map((p) => `<li><strong>${e(p.label)}:</strong> ${e(p.value)} <small>${r.sources[p.source] ? `<a href="${e(r.sources[p.source].url)}">${e(r.sources[p.source].label)}</a>, ` : ""}read&nbsp;${priceObs}</small></li>`) : [];
   const recLinks = { name: r.name, town: r.town, region: rec?.region, blocked: rec?.blocked, extra_known: handKnown, links: { ...(rec?.links ?? {}), ...(!rec?.links?.tickets && r.sources?.tickets ? { tickets: r.sources.tickets.url } : {}) } };
   const usedKeys = ["cams", "hours", "first-timers", "childcare", "getting-here", "mountain-info", "home", ...(r.extra_sources ?? [])].filter((k) => r.sources[k]);
   const usedSources = usedKeys.map(srcd).join(" · ");
@@ -713,11 +720,11 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
       ${readCard(r, shown, today)}
 ${history}      <section class="container page-section" aria-labelledby="cost-title">
         <h2 id="cost-title">Lift ticket prices</h2>
-        ${r.tickets && fresh ? `${handTicketCard(r, src("tickets"), obs)}${r.unpriced ? `
+        ${r.tickets && fresh ? `${handTicketCard(r, src("tickets"), priceObs)}${r.unpriced ? `
         <p class="holiday-note">${e(r.unpriced)}</p>` : ""}` : rec && !(hand && r.cost_cue) && ticketPrices(allFacts).any ? costCard(recLinks, allFacts) : `${r.cost_cue && fresh ? (r.cost_cue_basis
     ? `<p class="cost-cue"><strong>${e(r.cost_cue)}</strong></p>
-        <p class="cost-cue-basis">${e(r.cost_cue_basis)} Read ${obs}.</p>`
-    : `<p><strong>${e(r.cost_cue)}</strong> (read ${obs}).</p>`) : ""}
+        <p class="cost-cue-basis">${e(r.cost_cue_basis)} Read ${priceObs}.</p>`
+    : `<p><strong>${e(r.cost_cue)}</strong> (read ${priceObs}).</p>`) : ""}
         ${hand && !rec ? `<p><strong>Lift tickets and lessons:</strong> ${e(r.unpriced)} See ${src("tickets")} (read ${short(r.sources.tickets.read ?? r.observed_on)}).</p>` : r.cost_cue && fresh ? "" : costCard(recLinks, facts)}`}
       </section>
       <section class="container page-section" aria-labelledby="kids-title">

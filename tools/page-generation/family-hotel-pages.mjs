@@ -748,7 +748,9 @@ function hotelComparisonCsv(headings, rows) {
     const safe = /^\s*[=+\-@]/.test(plain) ? `'${plain}` : plain;
     return `"${safe.replaceAll('"', '""')}"`;
   };
-  return [headings, ...rows].map((row) => row.map(cell).join(",")).join("\n") + "\n";
+  // A holiday column leaves the download with its prices, a week before arrival, so no past-stay heading stays behind.
+  const keep = headings.map((heading, i) => !/^(?:Christmas|New Year's) weekend\b/.test(heading) || rows.some((row) => row[i]));
+  return [headings, ...rows].map((row) => row.filter((_, i) => keep[i])).map((row) => row.map(cell).join(",")).join("\n") + "\n";
 }
 
 function sanDiegoHotelComparisonCsv(today = sanDiegoToday) {

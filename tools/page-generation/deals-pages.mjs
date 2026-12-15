@@ -23,6 +23,9 @@ export function dealMeta(context, headline, tail) {
   if ([...full].length <= META_MAX) return full;
   const short = `${strip(headline)}. ${tail}`;
   if ([...short].length <= META_MAX) return short;
+  // A trailing aside goes before the headline is cut mid-thought (ended deals carry a longer tail).
+  const plain = `${strip(strip(headline).replace(/\s*\([^()]*\)$/, ""))}. ${tail}`;
+  if ([...plain].length <= META_MAX) return plain;
   return `${capMeta(`${strip(headline)}.`, META_MAX - [...tail].length - 1)} ${tail}`;
 }
 

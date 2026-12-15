@@ -513,7 +513,7 @@
           "source": "tickets"
         },
         {
-          "label": "Snow tubing (from the Dec 19 tentative opening)",
+          "label": "Snow tubing",
           "value": "$55 a ticket (one rider) for a 2-hour session",
           "source": "tubing"
         },
@@ -531,7 +531,11 @@
         "Train: Amtrak from Penn Station to Hudson, then about 40 minutes by car; Windham suggests an Enterprise rental car that meets you at the station."
       ],
       "backup": [
-        "Snow tubing: Windham's tubing park is set to open Dec 19, tentatively, with 2-hour sessions between 10 a.m. and 4 p.m. There's no age or height limit, but each rider must sit up alone in their own tube. Book ahead; it depends on the weather.",
+        {
+          "text": "Snow tubing: Windham's tubing park is set to open Dec 19, tentatively, with 2-hour sessions between 10 a.m. and 4 p.m. There's no age or height limit, but each rider must sit up alone in their own tube. Book ahead; it depends on the weather.",
+          "until": "2026-12-19",
+          "after": "Snow tubing: Windham's tubing park was set to open Dec 19, tentatively (read Dec 13), so check that it's running. Sessions are 2 hours, between 10 a.m. and 4 p.m. There's no age or height limit, but each rider must sit up alone in their own tube. Book ahead; it depends on the weather."
+        },
         "Snowmaking: the Windham pages we read don't give a snowmaking figure."
       ],
       "backup_sources": [
@@ -579,7 +583,7 @@
           "url": "https://www.windhammountainclub.com/tubing-park/"
         }
       },
-      "status_note": "Windham's home page showed 0 of 9 lifts and 0 of 54 trails open, with a tentative Dec 19 opening day",
+      "status_note": "Windham's home page showed 0 of 9 lifts and 0 of 54 trails open",
       "status_lifts_open": 0,
       "status_read": "2026-12-13",
       "opening": {
@@ -831,12 +835,22 @@
       "prices": [
         {
           "label": "Day ticket bought online ahead: adult 19-64 / junior 6-18",
-          "value": "$125 / $102 weekends; $105 / $83 midweek; $129 / $105 holidays",
+          "value": "$125 / $102 weekends; $105 / $83 midweek; $129 adult on holidays",
           "source": "tickets"
         },
         {
           "label": "Day ticket, age 5 and under",
-          "value": "$50 midweek, $67 weekends, $69 holidays",
+          "value": "$50 midweek (weekend and holiday prices weren't in our Dec 13 read)",
+          "source": "tickets"
+        },
+        {
+          "label": "Day ticket at the resort that day: adult / junior",
+          "value": "$145 / $122 weekends; $125 / $103 midweek",
+          "source": "tickets"
+        },
+        {
+          "label": "Early-season day ticket, until more terrain opens: adult / junior / 5 and under",
+          "value": "$99 / $79 / $50",
           "source": "tickets"
         },
         {
@@ -856,7 +870,7 @@
         },
         {
           "label": "Pump House indoor waterpark, bought ahead",
-          "value": "$44 ages 15+, $34 ages 4-14, 3 and under free; 2 adults and 2 kids 4-14 about $165 with tax (our sum)",
+          "value": "$45 ages 15+, $32 ages 4-14, 3 and under free; 2 adults and 2 kids 4-14 about $163 with tax (our sum)",
           "source": "waterpark"
         }
       ],
@@ -918,14 +932,15 @@
         "adult": "$125",
         "kid": "$102",
         "kid_ages": "6–18",
-        "young": "$67",
+        "young": "from $50",
         "young_ages": "5 and under",
-        "when": "Weekend day ticket bought online ahead (Fri–Sun), before 6% tax",
-        "other": "Midweek $105 adult, $83 kid, $50 age 5 and under; holidays $129 / $105 / $69.",
-        "note": "Regular-season prices; early-season tickets may be lower now.",
+        "when": "Weekend day ticket bought online ahead (Fri–Sun), before 6% tax; age 5 and under is the midweek price",
+        "other": "Midweek $105 adult, $83 kid, $50 age 5 and under; holidays $129 adult. The window costs more: $145 adult, $122 kid on a weekend.",
+        "note": "Regular-season prices. Until more terrain opens, Jay Peak's ticket page lists early-season tickets at $99 adult, $79 junior and $50 age 5 and under.",
         "short": "Weekend, bought online ahead, before 6% tax",
         "young_label": "5 and under"
-      }
+      },
+      "prices_read": "2026-12-13"
     },
     "stowe": {
       "name": "Stowe",
@@ -3075,7 +3090,7 @@
       ],
       "price_heading": "Ticket, lesson and parking prices",
       "price_meta": "lift ticket and lesson prices",
-      "price_basis": "From Snowbird's winter lift ticket, youth lesson and parking pages. Ticket prices are starting-at prices for buying online 2 or more weeks ahead (up to 15% less than the window, whose prices aren't listed) and rise with demand. Peak dates include every Fri-Sun from Dec 11 to Apr 4, plus Dec 21-23 and Feb 16-17; holidays are Dec 24-Jan 1, Jan 16-17 and Feb 13-15. So a weekend day likely costs more than these starting-at prices. No tax line on the page. Lesson peak dates: Dec 21-Jan 4, Feb 11-21, Mar 11-28; per child not stated; later pick-up to 4:30pm adds $65. Tickets are non-refundable.",
+      "price_basis": "From Snowbird's winter lift ticket, youth lesson and parking pages. Ticket prices are starting-at prices for buying online 2 or more weeks ahead (up to 15% less than the window, whose prices aren't listed) and rise with demand. Peak and holiday dates were last read Nov 17: peak dates include every Fri-Sun from Dec 11 to Apr 4, plus Dec 21-23 and Feb 16-17; holidays are Dec 24-Jan 1, Jan 16-17 and Feb 13-15. So a weekend day likely costs more than these starting-at prices. No tax line on the page. Lesson peak dates: Dec 21-Jan 4, Feb 11-21, Mar 11-28; per child not stated; later pick-up to 4:30pm adds $65. Tickets are non-refundable.",
       "prices": [
         {
           "label": "Full-day ticket, starting at: adult 13-64 / youth 7-12",
@@ -3179,7 +3194,8 @@
         "other": "Half day from $166 adult, $99 kid; weekend, peak and holiday dates likely cost more.",
         "short": "Starting-at online price, 2+ weeks ahead",
         "young_label": "6 and under"
-      }
+      },
+      "prices_read": "2026-12-13"
     },
     "alta": {
       "name": "Alta",
@@ -3628,7 +3644,7 @@
         },
         {
           "label": "Childcare, 6 weeks to 10 years",
-          "text": "State-licensed Childcare Center, lower level of West Village Lodge, 8am to 5pm (half days 8am-12pm or 1-5pm), daily from Dec 4. Book 48-72 hours ahead, 3-4 weeks for holidays. No session rates posted.",
+          "text": "State-licensed Childcare Center, lower level of West Village Lodge, 8am to 5pm (half days 8am-12pm or 1-5pm), daily from Dec 4. Book 48-72 hours ahead, 3-4 weeks for holidays. Prices vary by date.",
           "source": "childcare"
         },
         {
@@ -3659,7 +3675,7 @@
       ],
       "price_heading": "Ticket, lesson and childcare prices",
       "price_meta": "lift ticket and lesson prices",
-      "price_basis": "From Mt Bachelor's ticket table, read on its Kids Ski Free page, valid Dec 4, 2026 to Apr 18, 2027. Tier 1 is early season and most Monday-Thursday dates, Tier 2 most Fridays, Tier 3 most Saturdays and Sundays; holiday Tier 4 is Dec 26-31, Jan 17-18 and Feb 14-15. The page says single-day tickets bought online on the day cost $25 less than the window. No tax line. Mountain Rippers prices are \"starting at\" and don't say per child. The Kids Ski Free add-on price isn't shown.",
+      "price_basis": "From Mt Bachelor's window-rate table, read on its Kids Ski Free page, valid Dec 4, 2026 to Apr 18, 2027. Tier dates were last read Nov 17: Tier 1 is early season and most Monday-Thursday dates, Tier 2 most Fridays, Tier 3 most Saturdays and Sundays; holiday Tier 4 is Dec 26-31, Jan 17-18 and Feb 14-15. The page says single-day tickets bought online on the day cost $25 less than the window. No tax line. Mountain Rippers and childcare prices are \"starting at\"; the pages don't say per child. A boxed lunch on a half day of childcare is $12; full days include it. The Kids Ski Free add-on price isn't shown.",
       "prices": [
         {
           "label": "Full-day ticket, adult 19-64 / youth 6-12",
@@ -3672,12 +3688,12 @@
           "source": "first-timers"
         },
         {
-          "label": "Childcare box lunch (required for half days)",
-          "value": "$12 (session rates not posted)",
+          "label": "Childcare, ages 6 weeks to 10 years",
+          "value": "from $124 half day, from $134 full day",
           "source": "childcare"
         }
       ],
-      "unpriced": "Mt Bachelor posts no childcare session rate and no Kids Ski Free add-on price; check live.",
+      "unpriced": "Childcare prices vary by date, and the page we read doesn't show the Kids Ski Free add-on price; check live.",
       "getting_heading": "Getting there from Bend",
       "getting_there": [
         "Car: Mt Bachelor says Bend and Sunriver are both about 30 minutes away; leave early, as road conditions can vary. Its pages we read give no chain or traction rule.",
@@ -3753,7 +3769,8 @@
         "other": "Teens 13–18: $124–$174.",
         "short": "Posted table price; varies by date",
         "young_label": "5 and under"
-      }
+      },
+      "prices_read": "2026-12-13"
     },
     "timberline": {
       "name": "Timberline",
@@ -3849,11 +3866,11 @@
       ],
       "price_heading": "Ticket and Kids Club prices",
       "price_meta": "lift ticket and Kids Club prices",
-      "price_basis": "From Timberline's lift tickets page, read Nov 17. Peak is Saturdays, Sundays, opening day and Nov 23-27, Dec 21-Jan 1, Jan 18 and Feb 15; off-peak is other weekdays. The page says winter tickets go on sale when the 2026/27 season starts and doesn't label the table with a season. Full-day tickets run 9am to close. No tax line. Kids Club prices don't say per child.",
+      "price_basis": "From Timberline's lift tickets page. Peak is Saturdays, Sundays, opening day and Nov 23-27, Dec 21-Jan 1, Jan 18 and Feb 15; off-peak is other weekdays. The page says online tickets go on sale once all lifts are open, with discounted tickets on arrival when fewer than four lifts run. It doesn't label the table with a season. Full-day tickets run 9am to close. No tax line. Kids Club prices don't say per child.",
       "prices": [
         {
           "label": "Full-day ticket, adult / junior 7-12 / teen 13-18",
-          "value": "$161 / $101 / $149 peak; $129 / $83 / $112 off-peak",
+          "value": "$161 / $101 / $149 peak; $129 adult and $112 teen off-peak",
           "source": "tickets"
         },
         {
@@ -3863,7 +3880,7 @@
         },
         {
           "label": "Summit Pass beginner area at Government Camp, 9am-4pm",
-          "value": "$60 adult, $43 ages 7-18 or 65+, free 6 and under (buy on arrival)",
+          "value": "$60 adult, $43 ages 7-18 or 65+ (buy on arrival)",
           "source": "tickets"
         },
         {
@@ -3929,12 +3946,13 @@
         "kid": "$101",
         "kid_ages": "7–12",
         "young": "Free",
-        "young_ages": "6 and under",
+        "young_ages": "6 and under with an adult ticket",
         "when": "Peak day (weekends, opening day, holidays), posted table price",
-        "other": "Off-peak $129 adult, $83 kid; teens 13–18 $149 peak, $112 off-peak.",
+        "other": "Off-peak $129 adult; teens 13–18 $149 peak, $112 off-peak. Kids 6 and under are free with the purchase of an adult ticket.",
         "short": "Peak day: weekends and holidays",
         "young_label": "6 and under"
-      }
+      },
+      "prices_read": "2026-12-13"
     },
     "heavenly": {
       "name": "Heavenly",
@@ -4652,7 +4670,7 @@
       "prices": [
         {
           "label": "All-day ticket, adult / child 6-12 / tot 5 and under",
-          "value": "$96 / $47 / $6 regular; $110 / $57 / $6 peak",
+          "value": "$96 / $47 / $6 regular; $110 / $57 peak (adult / child)",
           "source": "tickets"
         },
         {
@@ -4671,7 +4689,7 @@
           "source": "first-timers"
         }
       ],
-      "price_basis": "From Wolf Creek's 2026-2027 tickets page and lessons page, read Nov 17. Peak dates: Dec 20-23 and 26-31, Jan 1-2 and 16-17, Feb 12-14, Mar 14-18. No tax line. Tickets are non-refundable; no compensation for weather.",
+      "price_basis": "From Wolf Creek's 2026-2027 tickets, deals and lessons pages. Peak dates, last read Nov 17: Dec 20-23 and 26-31, Jan 1-2 and 16-17, Feb 12-14, Mar 14-18. No tax line. Tickets are non-refundable; no compensation for weather.",
       "unpriced": "It posts no childcare, and day-parking rules sit on a page that didn't load for us; check live.",
       "getting_heading": "Getting there from Pagosa Springs and Durango",
       "getting_there": [
@@ -4731,10 +4749,11 @@
         "young": "$6",
         "young_ages": "5 and under",
         "when": "All-day ticket on a regular day, posted price",
-        "other": "Peak dates $110 adult, $57 kid, $6 age 5 and under.",
+        "other": "Peak dates $110 adult, $57 kid.",
         "short": "Regular day, posted price",
         "young_label": "5 and under"
-      }
+      },
+      "prices_read": "2026-12-13"
     },
     "deer-valley": {
       "name": "Deer Valley",
@@ -4989,7 +5008,7 @@
         },
         {
           "label": "Cubs lesson, ages 4-5 (2 hours, with ticket and rental)",
-          "value": "$136",
+          "value": "$141",
           "source": "first-timers"
         },
         {
@@ -4999,7 +5018,7 @@
         },
         {
           "label": "Junior rentals, ages 11 and under (8 hours)",
-          "value": "$40 ($46 adult); helmet $15",
+          "value": "$42 ($48 adult); helmet $15",
           "source": "rentals"
         },
         {
@@ -5008,12 +5027,12 @@
           "source": "childcare"
         },
         {
-          "label": "Snow tubing big hill, 42 in. and up, online, per time block (read Nov 23)",
-          "value": "$25 Thu, $40 Fri, $35 Sat to 5:30 p.m., $40 Sat evening (light show), $35 Sun",
+          "label": "Snow tubing big hill, 42 in. and up, online, per time block",
+          "value": "$25 Thu, $42 Fri, $37 Sat to 5:30 p.m., $42 Sat evening (light show), $37 Sun",
           "source": "tubing"
         },
         {
-          "label": "Li'l Tubers, under 42 in., at the park (read Nov 23)",
+          "label": "Li'l Tubers, under 42 in., at the park",
           "value": "$15 for 2 hours",
           "source": "tubing"
         }
@@ -5089,7 +5108,8 @@
         "other": "Weekdays $100 adult, $81 junior. Holiday Valley doesn't post junior ages or a free age for small kids; ask before you buy.",
         "short": "Weekends and holidays; junior ages not posted, so ask",
         "kid_label": "Junior"
-      }
+      },
+      "prices_read": "2026-12-13"
     }
   }
 }

@@ -36,6 +36,8 @@ test("deal meta always keeps the deadline or ended line", () => {
   assert.ok(len(m) <= META_MAX);
   assert.match(m, /This offer ended October 31, 2026\.$/);
   assert.equal(dealMeta("Co", "Up to 30% off", "Book by May 1, 2027."), "Co. Up to 30% off. Book by May 1, 2027.");
+  // An ended deal's longer tail drops the headline's trailing aside instead of cutting mid-thought (12-26 rehearsal).
+  assert.equal(dealMeta("Park", "Busch Gardens Williamsburg: Feb–Sept 2027 visits for $104.99 a person ($124.99 with Water Country USA)", "We stopped listing this check after December 25, 2026."), "Busch Gardens Williamsburg: Feb–Sept 2027 visits for $104.99 a person. We stopped listing this check after December 25, 2026.");
 });
 
 function htmlFiles(dir) {

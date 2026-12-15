@@ -14,7 +14,7 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { readFreshItems, citySlug, resolveFreshItem } from "./page-generation/this-week-page.mjs";
-import { readDealChecks, longDate, spendSave, isRealDeal } from "./page-generation/deals-pages.mjs";
+import { readDealChecks, longDate, spendSave, isRealDeal, isEnded } from "./page-generation/deals-pages.mjs";
 
 export const root = fileURLToPath(new URL("../", import.meta.url));
 // G15 (OWNER D30): hashtags, Threads topics and brand handles confirmed on the brand's own site.
@@ -205,7 +205,7 @@ export function sourceRecords({ items = readFreshItems(), checks = readDealCheck
         // Social v3 (owner 2026-10-31 "make sure the content on social media looks good"): a real deal
         // leads with the saving, then the deal, then without/with; the card makes the saving the hero.
         ...ssFields(check),
-        lines: [check.v2.post.hook, check.v2.post.verdict, check.v2.post.catch, check.v2.date_note_short ? `${label} ${longDate(check.expires_on)} (${check.v2.date_note_short}).` : bookBy],
+        lines: [check.v2.post.hook, check.v2.post.verdict, check.v2.post.catch, check.v2.date_note_short ? `${label} ${longDate(check.expires_on)} (${check.v2.date_note_short}).` : isEnded(check) ? `${label} ${longDate(check.expires_on)}.` : bookBy],
         checked: `Checked on ${new URL(check.official_url).hostname.replace(/^www\./, "")} on ${shortDate(check.observed_on)}.`,
         hero_image: check.v2.hero_image?.slug ?? null,
         hero_alt: check.v2.hero_image?.alt ?? null,

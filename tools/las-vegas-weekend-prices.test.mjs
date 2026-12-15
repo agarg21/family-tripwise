@@ -85,3 +85,15 @@ test("every holiday cell, and every also figure, comes from its own night in the
   });
   assert.ok(cells >= 14, `${cells} cells`);
 });
+
+test("hotel downloads drop a holiday column, heading included, the day its prices leave (12-15 rehearsal)", () => {
+  for (const csv of ["lasVegasHotelComparisonCsv", "sanDiegoHotelComparisonCsv", "chicagoHotelComparisonCsv", "newYorkCityHotelComparisonCsv"]) {
+    const head = (day) => pages[csv](day).split("\n")[0];
+    const width = (day) => pages[csv](day).trimEnd().split("\n").map((line) => [...line.matchAll(/"(?:[^"]|"")*"(?:,|$)/g)].length);
+    assert.match(head("2026-12-17"), /Christmas weekend[^]*New Year's weekend/, csv);
+    assert.doesNotMatch(head("2026-12-18"), /Christmas weekend/, csv);
+    assert.match(head("2026-12-18"), /New Year's weekend/, csv);
+    assert.doesNotMatch(head("2026-12-25"), /Christmas weekend|New Year's weekend/, csv);
+    for (const day of ["2026-12-17", "2026-12-18", "2026-12-25"]) assert.equal(new Set(width(day)).size, 1, `${csv} ${day}: every row keeps the same columns`);
+  }
+});
