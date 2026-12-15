@@ -73,12 +73,13 @@ test("withdrawn October 11 samples and old January samples are gone from the dat
   for (const suite of suites) for (const key of ["priceSample", "alternatePriceSample", "priceTerms", "bookingRates"]) assert.equal(suite[key], undefined, `${suite.id}.${key}`);
   for (const text of [page, ...csvs]) assert.doesNotMatch(text, withdrawn);
   assert.doesNotMatch(page, /data-rate-plans|data-booking-rates|How we checked Universal|stay-totals|\$177|\$527/);
-  assert.match(page, /rooms, taxes and fees not shown[^]*rooms, taxes and fees not shown/);
   // Each holiday leaves the page 7 days before arrival (Christmas on Dec 18, New Year's on Dec 25), and its odd-price note with it.
   const today = process.env.FT_BUILD_DATE || easternDate();
   const odd = [today < "2026-12-18" ? "Christmas $937 Sat only" : "", today < "2026-12-25" ? "New Year&#39;s $332 Sat only" : ""].filter(Boolean);
   if (odd.length) assert.ok(page.includes(`Art of Animation had one night priced: ${odd.join("; ")}.`), "odd-price note names each live holiday");
   else assert.doesNotMatch(page, /Art of Animation had one night priced/);
+  // The basis line sits on every price block shown: the holiday block while it lives, and the family-of-5 block to Jan 15.
+  assert.equal(page.split("rooms, taxes and fees not shown").length - 1, today < "2026-12-25" ? 2 : today < orlandoListingsDropDate ? 1 : 0);
   assert.doesNotMatch(page, /\$910/);
 });
 

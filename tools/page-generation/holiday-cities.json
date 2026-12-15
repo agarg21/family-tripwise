@@ -4762,26 +4762,26 @@
           "place": "Smithsonian's National Zoo",
           "dates": [
             {
-              "text": "Select nights only: Dec 4-6, 11-13, 18-23, 26-30; Jan 2-3, 2027.",
+              "text": "Select nights to Jan 3, 2027: Dec 4-6, 11-13, 18-23, 26-30 and Jan 2-3.",
               "until": "2026-12-06"
             },
             {
-              "text": "Select nights only: Dec 11-13, 18-23, 26-30; Jan 2-3, 2027.",
+              "text": "Select nights to Jan 3, 2027: Dec 11-13, 18-23, 26-30 and Jan 2-3.",
               "until": "2026-12-13",
               "from": "2026-12-07"
             },
             {
-              "text": "Select nights only: Dec 18-23, 26-30; Jan 2-3, 2027.",
+              "text": "Select nights to Jan 3, 2027: Dec 18-23, 26-30 and Jan 2-3.",
               "until": "2026-12-23",
               "from": "2026-12-14"
             },
             {
-              "text": "Select nights only: Dec 26-30; Jan 2-3, 2027.",
+              "text": "Select nights to Jan 3, 2027: Dec 26-30 and Jan 2-3.",
               "until": "2026-12-30",
               "from": "2026-12-24"
             },
             {
-              "text": "Select nights only: Jan 2-3, 2027.",
+              "text": "Last select nights: Jan 2-3.",
               "until": "2027-01-03",
               "from": "2026-12-31"
             },

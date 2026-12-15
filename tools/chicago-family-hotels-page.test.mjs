@@ -7,6 +7,11 @@ import test from "node:test";
 import { fileURLToPath } from "node:url";
 import { createFamilyHotelPages } from "./page-generation/family-hotel-pages.mjs";
 import { stripSiteChrome } from "./page-generation/site-chrome.mjs";
+import { easternDate } from "./page-generation/sitemap.mjs";
+
+// Holiday price columns in the download: Christmas leaves on Dec 18, New Year's on Dec 25 (7 days before arrival).
+const buildDay = process.env.FT_BUILD_DATE || easternDate();
+const holidayColumns = (buildDay < "2026-12-18") + (buildDay < "2026-12-25");
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const pagePath = join(root, "site", "where-to-stay", "chicago-family-hotels.html");
@@ -29,7 +34,7 @@ test("portable Chicago comparison retains the same records, dated samples and ca
   const rows = csv.trimEnd().split("\n").map((line) => [...line.matchAll(/"((?:[^"]|"")*)"(?:,|$)/g)].map((match) => match[1].replaceAll('""', '"')));
   assert.equal(csv, pages.chicagoHotelComparisonCsv());
   assert.equal(rows.length, 11);
-  assert.ok(rows.every((row) => row.length === 19));
+  assert.ok(rows.every((row) => row.length === 17 + holidayColumns));
   assert.deepEqual(rows.slice(1).map((row) => row[0]), expected.map((hotel) => hotel.name));
   // G18 (D39): weekend price, party, weekend, seen date; Christmas, New Year and facts-read columns follow.
   for (const [index, row] of rows.slice(1).entries()) {
@@ -44,7 +49,7 @@ test("portable Chicago comparison retains the same records, dated samples and ca
     assert.equal(row[13], `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(hotel.mapQuery)}`);
     assert.equal(row[14], "https://familytripwise.com/where-to-stay/chicago-family-hotels.html#sources-checked");
     assert.equal(row[15], "https://familytripwise.com/where-to-stay/chicago-family-hotels.html#hotel-comparison");
-    assert.match(row[18], /November|Nov 5, 2026/); // official facts date, not the price date
+    assert.match(row.at(-1), /November|Nov 5, 2026/); // official facts date, not the price date
     assert.ok(row.every((cell) => !/^\s*[=+\-@]/.test(cell)));
   }
   assert.match(rows[1][3], /^≈ \$283 per night \(Fri \$249, Sat \$317/);

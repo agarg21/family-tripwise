@@ -5,6 +5,11 @@ import test from "node:test";
 import { fileURLToPath } from "node:url";
 import { createFamilyHotelPages } from "./page-generation/family-hotel-pages.mjs";
 import { stripSiteChrome } from "./page-generation/site-chrome.mjs";
+import { easternDate } from "./page-generation/sitemap.mjs";
+
+// Holiday price columns in the download: Christmas leaves on Dec 18, New Year's on Dec 25 (7 days before arrival).
+const buildDay = process.env.FT_BUILD_DATE || easternDate();
+const holidayColumns = (buildDay < "2026-12-18") + (buildDay < "2026-12-25");
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const pagePath = join(root, "site", "where-to-stay", "las-vegas-family-hotels.html");
@@ -150,15 +155,15 @@ test("exports the same ten hotels with dated price and capacity limits", () => {
 
   assert.equal(csv, pages.lasVegasHotelComparisonCsv());
   assert.equal(rows.length, 11);
-  assert.equal(rows[0].length, 17);
-  assert.ok(rows.every((row) => row.length === 17));
-  assert.equal(rows.slice(1).filter((row) => row[10] === "September 16, 2026").length, 4);
+  assert.equal(rows[0].length, 15 + holidayColumns);
+  assert.ok(rows.every((row) => row.length === 15 + holidayColumns));
+  assert.equal(rows.slice(1).filter((row) => row[8 + holidayColumns] === "September 16, 2026").length, 4);
   for (const row of rows.slice(1)) {
     if (weekendLive) assert.match(row[3], /^((≈ )?\$[\d,]+ per night|No price shown on Dec 2)/);
-    assert.equal(row[6], "2 adults + kids 5 and 8");
-    assert.equal(row[7], "December 2, 2026");
-    if (weekendLive) assert.match(row[8], /these are estimates, not quotes or family-suite prices/);
-    assert.equal(row[16], "https://familytripwise.com/where-to-stay/las-vegas-family-hotels.html#hotel-comparison");
+    assert.equal(row[4 + holidayColumns], "2 adults + kids 5 and 8");
+    assert.equal(row[5 + holidayColumns], "December 2, 2026");
+    if (weekendLive) assert.match(row[6 + holidayColumns], /these are estimates, not quotes or family-suite prices/);
+    assert.equal(row.at(-1), "https://familytripwise.com/where-to-stay/las-vegas-family-hotels.html#hotel-comparison");
     assert.ok(html.includes(esc(row[0])));
   }
   assert.match(html, /<section id="hotel-comparison" class="band" data-glance-first>/);

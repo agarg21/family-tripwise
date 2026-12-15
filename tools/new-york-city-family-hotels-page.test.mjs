@@ -9,6 +9,10 @@ import { createFamilyHotelPages } from "./page-generation/family-hotel-pages.mjs
 import { stripSiteChrome } from "./page-generation/site-chrome.mjs";
 import { easternDate } from "./page-generation/sitemap.mjs";
 
+// Holiday price columns in the download: Christmas leaves on Dec 18, New Year's on Dec 25 (7 days before arrival).
+const buildDay = process.env.FT_BUILD_DATE || easternDate();
+const holidayColumns = (buildDay < "2026-12-18") + (buildDay < "2026-12-25");
+
 // Q17b: the Google Hotels family listings leave the committed page on 2027-01-08 (tools/nyc-google-sample.test.mjs).
 const listingsLive = (process.env.FT_BUILD_DATE || easternDate()) < "2027-01-15";
 
@@ -163,7 +167,7 @@ test("portable comparison preserves same records, current prices and source rout
   const rows = csv.trimEnd().split("\n").map((line) => [...line.matchAll(/"((?:[^"]|"")*)"(?:,|$)/g)].map((match) => match[1].replaceAll('""', '"')));
   assert.equal(csv, pages.newYorkCityHotelComparisonCsv());
   assert.equal(rows.length, 13);
-  assert.ok(rows.every((row) => row.length === 20));
+  assert.ok(rows.every((row) => row.length === 18 + holidayColumns));
   assert.doesNotMatch(csv, /\r/);
   assert.doesNotMatch(csv, /two-adult|Expedia, checked|2026-07-25 to|\$(?:331|226|227|190|221|205|352|375|593|664|904|654)\b/);
   for (const [index, row] of rows.slice(1).entries()) {
