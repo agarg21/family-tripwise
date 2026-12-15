@@ -4684,8 +4684,18 @@
             },
             {
               "text": "Nov 20, 2026 to Jan 10, 2027; timed entry 5:30 to 9 p.m.; closed Christmas Day and New Year's Day",
-              "until": "2027-01-10",
+              "until": "2026-12-25",
               "from": "2026-12-12"
+            },
+            {
+              "text": "Nov 20, 2026 to Jan 10, 2027; timed entry 5:30 to 9 p.m.; closed New Year's Day",
+              "from": "2026-12-26",
+              "until": "2027-01-01"
+            },
+            {
+              "text": "Nov 20, 2026 to Jan 10, 2027; timed entry 5:30 to 9 p.m.",
+              "from": "2027-01-02",
+              "until": "2027-01-10"
             }
           ],
           "start_on": "2026-11-20",
