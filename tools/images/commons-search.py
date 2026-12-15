@@ -39,7 +39,7 @@ def search(q, limit):
             continue
         out.append({"file": p["title"][5:].replace(" ", "_"), "width": ii.get("width"), "height": ii.get("height"),
             "license": lic, "artist": text(m.get("Artist", {}).get("value"))[:80],
-            "date": text(m.get("DateTimeOriginal", {}).get("value"))[:10],
+            "date": text(m.get("DateTimeOriginal", {}).get("value"))[:40],
             "description": text(m.get("ImageDescription", {}).get("value"))[:160],
             "thumb": ii.get("thumburl"), "page": ii.get("descriptionurl")})
     return out
