@@ -2022,7 +2022,7 @@
         "label": "First ski day for 4 at Lee Canyon: from about",
         "figure": "$160",
         "hill": "lee-canyon",
-        "basis": "Adult tickets, gear, kids' lessons; busy days cost more. Kids' tickets are free. Estimate, read Dec 14."
+        "basis": "Includes gear, kids' lessons. Tax, lift card extra; busy days cost more. Estimate, read Dec 14."
       },
       "bullets": [
         {
@@ -2032,19 +2032,19 @@
         },
         {
           "label": "Both open",
-          "text": "on Dec 14, Lee Canyon had 22 of 34 trails open and Brian Head 72 of 73. Lee Canyon plans normal hours, 9 a.m. to 4 p.m., on Christmas Day",
+          "text": "on Dec 14, Lee Canyon had 22 of 34 trails open and Brian Head 72 of 73; check again before you go. Lee Canyon plans normal hours, 9 a.m. to 4 p.m., on Christmas Day",
           "until": "2026-12-25"
         },
         {
           "label": "Snow tubing",
           "hill": "brian-head",
-          "text": "ages 4 and up, 1.5 hours; Lee Canyon doesn't allow tubing. Planned to open Dec 18, conditions permitting",
+          "text": "ages 4 and up; planned to open Dec 18, conditions permitting (read Dec 13). Lee Canyon doesn't allow tubing",
           "until": "2026-12-18"
         },
         {
           "label": "Snow tubing",
           "hill": "brian-head",
-          "text": "ages 4 and up, 1.5 hours; Lee Canyon doesn't allow tubing. Check that it has opened",
+          "text": "ages 4 and up. Check that it has opened. Lee Canyon doesn't allow tubing",
           "from": "2026-12-19"
         },
         {
@@ -2062,7 +2062,7 @@
           "ids": [
             "lee-canyon"
           ],
-          "why": "Estimate: from about $160 for 4. Adult tickets $18, gear $40, kids' helmets $24, kids' lessons $78, all at the lowest posted prices. At the top lesson price it's about $280. Tax, adult helmets ($12 each) and the reusable lift card, whose price we couldn't find, are extra."
+          "why": "Estimate: from about $160 for 4. Adult tickets $18, gear $40, kids' helmets $24, kids' lessons $78, all at the lowest posted prices. With lessons at the top price ($99 each) it's about $280, and tickets and gear can cost more on busy days too. Tax, adult helmets ($12 each) and the reusable lift card, whose price we couldn't find, are extra."
         },
         {
           "label": "First lessons, ages 4 to 6",

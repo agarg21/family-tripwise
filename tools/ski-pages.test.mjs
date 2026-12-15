@@ -157,7 +157,7 @@ test("G16 row 12: Las Vegas starting totals match the posted prices, hide after 
   assert.equal(data.cities["las-vegas"].lessons.rows.length, data.cities["las-vegas"].hills.length);
   assert.match(on, /Eagle Point[^.]*won't open for 2026–27|Eagle Point[^.]*won&#39;t open for 2026–27/);
   assert.doesNotMatch(visible(skiPage("las-vegas", data, "2026-12-26")), /22 of 34|Christmas Day/);
-  assert.match(visible(skiPage("las-vegas", data, "2026-12-18")), /Planned to open Dec 18/);
+  assert.match(visible(skiPage("las-vegas", data, "2026-12-18")), /planned to open Dec 18/);
   assert.doesNotMatch(visible(skiPage("las-vegas", data, "2026-12-19")), /Dec 18/);
   assert.match(visible(skiPage("las-vegas", data, "2026-12-19")), /Check that it has opened/);
   assert.doesNotMatch(visible(skiPage("las-vegas", data, "2027-01-14")), /\$\d/);
