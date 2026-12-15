@@ -345,10 +345,12 @@ function readCard(r, read, today, fc = "") {
   // Before opening day, cams often show snow-gun snow while our grade says thin and the forecast says none (owner 11-29).
   const preOpen = (r.status_not_open === true || (r.opening?.date && today < r.opening.date)) && !/^[1-9]\d*( of \d+)? lifts? open/.test(st?.chip ?? "");
   const named = /(lift and terrain status page|terrain and lift status page|status page|mountain report|trail report|conditions page|snow report)/i;
+  // The resort's posted lift hours follow a count read today (persona P2 12-15: they sat only in a closed section).
+  const hours = r.lift_hours && st?.today && st.open ? ` Posted lift hours: ${e(r.lift_hours)}.` : "";
   const statusText = !st ? "" : r.status_label
     ? `${st.text} Updates: <a href="${e(r.status_page)}">${e(r.status_label)}</a>.`
     : named.test(st.text)
-      ? st.text.replace(named, (m) => `<a href="${e(r.status_page)}">${m}</a>`)
+      ? `${st.text.replace(named, (m) => `<a href="${e(r.status_page)}">${m}</a>`)}${hours}`
       : `${st.text} Live lifts: ${poss(r.name)} <a href="${e(r.status_page)}">snow report</a>.`;
   const tile = (q, big, meta) => `<div class="ski-tile"><p class="cam-read-label">${q}</p>
           <p class="ski-tile-big">${big}</p>
@@ -368,7 +370,7 @@ function readCard(r, read, today, fc = "") {
       const at = () => `${ageDays(r.live.read_et.date, today) === 1 ? "yesterday, " : ""}${e(localTime(r.live.read_at, r))} ${zoneLabel(r)} ${short(r.live.read_et.date)}`;
       const age = r.live?.read_et && r.live.read_at ? ageDays(r.live.read_et.date, today) : null;
       // A count that was read but fails the checks in liveStatus (partial list, after hours) is not "no count" (Stevens Pass, 12-15).
-      const reader = recentNoCount ? `No count we could read (${at()}).` : age === 0 || age === 1 ? `No count we could confirm (${at()}).` : age > 1 && age <= 7 ? `Last read ${short(r.live.read_et.date)}.` : r.live?.read_at ? `No count from its site in 7 days.` : `No count read from its site yet.`;
+      const reader = recentNoCount ? `No count we could read (${at()}).` : age === 0 || age === 1 ? `No count we could confirm (${at()}).` : age > 1 && age <= 7 ? `${r.live.lifts || r.live.trails ? "Last count read" : "No count we could read"} (${short(r.live.read_et.date)}).` : r.live?.read_at ? `No count from its site in 7 days.` : `No count read from its site yet.`;
       const full = `${lead} ${reader}${seasonLine(r, today)}`;
       return tile("Is it open today?", "No lift count today", tileWords(full) <= 30 ? full : `${lead} ${reader}${seasonLine(r, today, true)}`);
     })()
@@ -800,7 +802,7 @@ ${body}
 // `entry` is the deploy-time feed read, only when it was publishable then.
 const ENTRY_KEYS = ["publish", "status", "line", "read_at", "cams_used", "cams_total", "fields", "stake_inches", "stake_conf", "cams"];
 function clientConfig(slug, r, entry, read, now = new Date()) {
-  const keep = ["kid_tile", "name", "observed_on", "cam_page", "status_page", "status_note", "status_read", "status_lifts_open", "status_not_open", "status_chip", "opening", "cams_note", "tz", "tz_label", "status_label", "history_below", "live", "lifts_total", "trails_total", "season_open"];
+  const keep = ["kid_tile", "name", "observed_on", "cam_page", "status_page", "status_note", "status_read", "status_lifts_open", "status_not_open", "status_chip", "opening", "cams_note", "tz", "tz_label", "status_label", "history_below", "live", "lifts_total", "trails_total", "lift_hours", "season_open"];
   return { ...Object.fromEntries(keep.filter((k) => r[k] !== undefined).map((k) => [k, r[k]])), feed_key: r.feed_key ?? slug,
     ...(entry?.forecast && forecastHtml(entry.forecast, r, now) ? { forecast: entry.forecast } : {}),
     ...(read.state === "none" && read.had ? { had: true } : {}),

@@ -1041,7 +1041,7 @@ test("a count the resort's page prints shows once its known total is on file; a 
   const data = resortData();
   const at = (slug, live, d = data, today = "2026-12-15") => visible(resortPage(slug, d, today, null, new Date(`${today}T22:00:00Z`), { resorts: { [slug]: live } }));
   const read = { read_at: "2026-12-15T18:35:03Z", read_et: { date: "2026-12-15", time: "13:35" } };
-  assert.match(at("stevens-pass", { ...read, lifts: [3, 14], trails: [4, 49] }), /3 of 14 lifts open/);
+  assert.match(at("stevens-pass", { ...read, lifts: [3, 14], trails: [4, 49] }), /3 of 14 lifts open[\s\S]*Posted lift hours: 9am to 4pm/);
   assert.match(at("killington", { ...read, lifts: [6, 19], trails: [20, 155] }), /6 of 19 lifts open/);
   // Windham's own pages now print 9 lifts and 54 trails (read Dec 15), so opening-day counts are not dropped.
   assert.match(at("windham", { read_at: "2026-12-20T18:35:03Z", read_et: { date: "2026-12-20", time: "13:35" }, lifts: [4, 9], trails: [12, 54] }, data, "2026-12-20"), /4 of 9 lifts open/);
@@ -1050,6 +1050,12 @@ test("a count the resort's page prints shows once its known total is on file; a 
   assert.match(partial, /No count we could confirm \(10:35am PT Dec 15\)/);
   assert.doesNotMatch(partial, /3 of 5|in 7 days/);
   const older = at("stevens-pass", { ...read, lifts: [3, 14] }, data, "2026-12-18");
-  assert.match(older, /Last read Dec 15\./);
+  assert.match(older, /Last count read \(Dec 15\)\./);
+  // A page that printed no count, or turned the reader away, never reads as a count we had (integrity P2 12-15).
+  for (const live of [read, { ...read, kind: "denied" }]) {
+    const none = at("stevens-pass", live, data, "2026-12-18");
+    assert.match(none, /No count we could read \(Dec 15\)\./);
+    assert.doesNotMatch(none, /Last count read|Posted lift hours/);
+  }
   assert.doesNotMatch(older, /lifts open|in 7 days/);
 });
