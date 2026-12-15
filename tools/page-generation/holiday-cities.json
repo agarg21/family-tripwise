@@ -1339,18 +1339,8 @@
       "seo_title": "Orlando Christmas With Kids: Free & Paid, Family of 4 Cost",
       "card": "holidays-orlando",
       "party": "2 adults + 2 kids, ages 4 and 8",
-      "answer_note": [
-        {
-          "text": "estimate; most are starting prices, and tax or parking can add more. Mickey's party is the top figure.",
-          "until": "2026-12-02"
-        },
-        {
-          "text": "estimate; most are starting prices; tax or parking can add more. Mickey's party (sold out) isn't in this range.",
-          "from": "2026-12-03",
-          "until": "2027-01-31"
-        }
-      ],
-      "check_note": "SeaWorld and LEGOLAND prices come from our last price reads; Gatorland and Crayola from Dec 4, dated on each card.",
+      "answer_note": "estimate; most are starting prices; tax, parking extra. Leaves out places with no price we could read.",
+      "check_note": "LEGOLAND's price was read Dec 7, the magic show's Dec 6; each card dates its own.",
       "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card.",
       "hero_slug": "lake-eola-fountain-night-2016",
       "hero_position": "50% 28%",
@@ -1379,9 +1369,36 @@
             }
           ],
           "until": "2026-12-20"
+        },
+        {
+          "id": "eola-tree-show",
+          "label": "Open Christmas Day",
+          "note": "free tree show from 5:45 p.m.; by day, Gatorland is ≈ $128 for 4",
+          "from": "2026-12-15",
+          "until": "2026-12-25"
         }
       ],
       "picks": [
+        {
+          "label": "Christmas Eve, Thu Dec 24",
+          "ids": [
+            "crayola-christmas",
+            "eola-tree-show"
+          ],
+          "why": "Indoor crafts 10 a.m. to 4 p.m., then the free tree show from 5:45 p.m.",
+          "from": "2026-12-15",
+          "until": "2026-12-24"
+        },
+        {
+          "label": "Christmas Day, Fri Dec 25",
+          "ids": [
+            "gatorland-ho-down",
+            "eola-tree-show"
+          ],
+          "why": "Gator park 10 a.m. to 5 p.m., then the free tree show from 5:45 p.m.",
+          "from": "2026-12-15",
+          "until": "2026-12-25"
+        },
         {
           "label": "Before Thanksgiving, Nov 14 to 22",
           "ids": [
@@ -1484,31 +1501,67 @@
       ],
       "christmas_days": {
         "until": "2026-12-25",
-        "eve_unknown": true,
-        "skip": [
-          "holiday-magic-show"
-        ],
+        "by_day": true,
         "items": [
           {
-            "id": "crayola-christmas",
-            "short": "Crayola Colorful Christmas",
-            "dec25": "closed",
-            "dec24": "10 a.m. to 4 p.m."
+            "id": "eola-tree-show",
+            "short": "Lake Eola tree show",
+            "dec24": "nightly show from 5:45 p.m.",
+            "dec25": "open",
+            "dec25_note": "nightly show from 5:45 p.m."
           },
           {
-            "id": "frontyard",
-            "short": "Frontyard Holiday Festival",
+            "id": "gatorland-ho-down",
+            "short": "Gatorland",
+            "dec24": "10 a.m. to 5 p.m.",
+            "dec25": "open",
+            "dec25_note": "10 a.m. to 5 p.m.",
+            "read": "2026-12-14"
+          },
+          {
+            "id": "icon-park",
+            "short": "SEA LIFE and The Orlando Eye",
+            "dec24": "from 11 a.m. (wheel from noon)",
+            "dec25": "open",
+            "dec25_note": "from 11 a.m. (wheel from noon)"
+          },
+          {
+            "id": "legoland-bricktacular",
+            "short": "LEGOLAND Florida",
+            "dec24": "10 a.m. to 7 p.m. (event-day hours)",
+            "dec25": "open",
+            "dec25_note": "10 a.m. to 7 p.m.",
+            "read": "2026-12-15"
+          },
+          {
+            "id": "now-snowing",
+            "short": "Now Snowing, Celebration",
+            "dec24": "from 5:30 p.m.; last Santa photo night",
+            "dec25": "open",
+            "dec25_note": "listed nightly from 5:30 p.m., no Santa; confirm"
+          },
+          {
+            "id": "crayola-christmas",
+            "short": "Crayola Experience",
+            "dec24": "10 a.m. to 4 p.m.",
             "dec25": "closed",
-            "dec24": "closed"
+            "read": "2026-12-15"
           },
           {
             "id": "orlando-ballet-nutcracker",
             "short": "Orlando Ballet Nutcracker",
-            "dec24": "family show at 1 p.m. (one theater note says 2 p.m.; confirm before you buy)"
+            "dec24": "family show at 1 p.m. (confirm the time)"
+          },
+          {
+            "id": "holiday-magic-show",
+            "short": "The Magic Show",
+            "dec24": "show at 5 p.m.",
+            "dec25": "closed",
+            "dec25_note": "no show listed"
           },
           {
             "id": "orlando-shakes-christmas-carol",
-            "short": "Orlando Shakes Christmas Carol",
+            "short": "A Christmas Carol (ages 5+)",
             "dec24": "last date, show time not listed"
           },
           {
@@ -1522,9 +1575,22 @@
             "dec24": "last day, hours not listed"
           },
           {
-            "id": "now-snowing",
-            "short": "Now Snowing",
-            "dec24": "final night for Santa photos"
+            "id": "frontyard",
+            "short": "Frontyard Holiday Festival",
+            "dec24": "closed",
+            "dec25": "closed"
+          },
+          {
+            "id": "asian-lantern",
+            "short": "Asian Lantern Festival",
+            "dec24": "closed",
+            "dec25": "closed"
+          },
+          {
+            "id": "winter-garden-holidays",
+            "short": "Winter Garden light show",
+            "dec24": "closed",
+            "dec25": "closed"
           }
         ]
       },
@@ -1598,7 +1664,11 @@
               "text": "Tree lighting Fri Dec 4, 5:30 to 9:30 p.m.: music from 5:30, main stage show at 7 p.m., then the lighting (no exact time); the city lists snowfall and Santa photos that night",
               "until": "2026-12-04"
             },
-            "Light-and-music tree show nightly Dec 4 to Jan 6 at 5:45, 6:45, 7:45, 8:45 and 9:45 p.m., by Washington St and Rosalind Ave"
+            {
+              "text": "Sensory Night Thu Dec 17 on the East Lawn, a low-stimulation evening (the city's list gives no time)",
+              "from": "2026-12-15",
+              "until": "2026-12-17"
+            }
           ],
           "extra": "Parking in downtown lots and garages; we saw no price. The city suggests SunRail, rideshare or the free LYMMO.",
           "extra_stale": "Parking in downtown lots and garages; we saw no price. The city suggests SunRail, rideshare or the free LYMMO.",
@@ -1626,14 +1696,14 @@
             },
             "We found no stroller rules."
           ],
-          "observed_on": "2026-12-04",
+          "observed_on": "2026-12-15",
           "sources": [
             {
               "label": "City: Santa",
               "url": "https://www.orlando.gov/Events/Santa-at-the-Eola-House-2026"
             },
             {
-              "label": "City: train",
+              "label": "City: train (read Dec 4)",
               "url": "https://www.orlando.gov/Events/Holiday-Train-2026"
             },
             {
@@ -1641,12 +1711,8 @@
               "url": "https://www.orlando.gov/Events/Snowfall-2026"
             },
             {
-              "label": "City: tree lighting",
+              "label": "City: tree lighting (read Dec 4)",
               "url": "https://www.orlando.gov/Events/2026-Tree-Lighting-Celebration"
-            },
-            {
-              "label": "City: tree show",
-              "url": "https://www.orlando.gov/Events/Eola-Wonderland-Christmas-Tree-Show-2026"
             },
             {
               "label": "City: holiday list",
@@ -1677,6 +1743,38 @@
               "text": "Dec 4 to 20",
               "from": "2026-12-14",
               "until": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "eola-tree-show",
+          "name": "Lake Eola Christmas Tree Show",
+          "place": "Lake Eola Park, E. Washington St. and N. Rosalind Ave., downtown Orlando",
+          "dates": [
+            "Every night, Dec 4, 2026 to Jan 6, 2027: 5:45, 6:45, 7:45, 8:45 and 9:45 p.m.",
+            {
+              "text": "Christmas Eve and Christmas Day are both on the city's list.",
+              "until": "2026-12-25"
+            }
+          ],
+          "start_on": "2026-12-04",
+          "end_on": "2027-01-06",
+          "table_when": "Nightly, Dec 4 to Jan 6",
+          "answer_when": "nightly to Jan 6",
+          "free": true,
+          "cost_note": "Free, the city says.",
+          "kids": [
+            "Light-and-music show on the big tree, five times a night",
+            "The 5:45 p.m. show suits early bedtimes"
+          ],
+          "extra_label": "Getting there",
+          "extra": "Parking in downtown lots and garages; we saw no price.",
+          "watch": "The city's page doesn't say how long each show lasts or what happens in rain. We found no stroller rules.",
+          "observed_on": "2026-12-15",
+          "sources": [
+            {
+              "label": "City of Orlando: tree show (read Dec 15)",
+              "url": "https://www.orlando.gov/Events/Eola-Wonderland-Christmas-Tree-Show-2026"
             }
           ]
         },
@@ -1785,11 +1883,18 @@
           ],
           "extra": "Skating $15 for 30 minutes; train $10 and wagon $7 a person; private carriage $85 for up to 4.",
           "extra_stale": "Skating, train, wagon and carriage rides; check live.",
-          "watch": "The town's page doesn't list snow times; those are from the tourism board. One line on its page runs the event to Jan 1, 2027; we use Dec 31. Santa photos run through Dec 24 at a package price. We found no stroller rules.",
-          "observed_on": "2026-12-03",
+          "watch": [
+            "The town's page doesn't list snow times; those are from the tourism board. One line on its page runs the event to Jan 1, 2027; we use Dec 31.",
+            {
+              "text": "Santa photos run through Dec 24 at a package price, with none on Christmas Day. The page lists no other change for Dec 24 or 25.",
+              "until": "2026-12-25"
+            },
+            "We found no stroller rules."
+          ],
+          "observed_on": "2026-12-15",
           "sources": [
             {
-              "label": "Celebration Town Center (read Dec 3)",
+              "label": "Celebration Town Center (read Dec 15)",
               "url": "https://celebrationtowncenter.com/events/now-snowing-nightly-2026"
             },
             {
@@ -1842,19 +1947,23 @@
           "cost_label": "Museum free 5 to 8 p.m.; square: no price posted",
           "cost_note": "The History Center is free to enter 5 to 8 p.m. on these nights. The page posts no price for the square's activities.",
           "kids": [
-            "Holiday Projection Show lighting up the old courthouse",
+            "Holiday Projection Show lighting up the old courthouse, free, every 15 minutes (city list)",
             "Face painters, glitter tattoos and character visits",
             "Mini market, plus seasonal activities inside the museum"
           ],
           "extra": "Park in the Library Parking Garage, 112 E. Central Blvd. (no rate shown).",
           "extra_stale": "Park in the Library Parking Garage, 112 E. Central Blvd. (no rate shown).",
           "extra_label": "Getting there",
-          "watch": "Part of the Downtown for the Holidays celebration. No projection show times or length, character names, age or stroller rules posted.",
+          "watch": "Part of the Downtown for the Holidays celebration. No projection show start times, character names, age or stroller rules posted.",
           "observed_on": "2026-12-05",
           "sources": [
             {
-              "label": "Orange County Regional History Center: Holidays in Heritage Square",
+              "label": "Orange County Regional History Center: Holidays in Heritage Square (read Dec 5)",
               "url": "https://www.thehistorycenter.org/event/holidays-in-heritage-square/"
+            },
+            {
+              "label": "City of Orlando holiday list (read Dec 14)",
+              "url": "https://www.orlando.gov/Events/2026-City-of-Orlando-Holiday-Happenings"
             }
           ]
         },
@@ -1910,15 +2019,11 @@
             {
               "text": "Christmas Tales story time with Santa and Mrs. Claus, Tuesdays at 5 p.m. to Dec 22 (book it separately)",
               "until": "2026-12-22"
-            },
-            {
-              "text": "Merry Morning Breakfast, Sat Dec 5 at 9 a.m., up to 4 per family; booking from Nov 28",
-              "until": "2026-12-05"
             }
           ],
           "extra": "Photo packages, if you want more than the free print. We saw no parking notes.",
           "extra_stale": "Photo packages, if you want more than the free print. We saw no parking notes.",
-          "watch": "The chain lists no daily Santa hours, age rules or sensory-friendly times; check the booking page for times. The breakfast price isn't stated.",
+          "watch": "The chain lists no daily Santa hours, age rules or sensory-friendly times; check the booking page for times.",
           "observed_on": "2026-11-09",
           "sources": [
             {
@@ -2167,72 +2272,145 @@
         },
         {
           "id": "gatorland-ho-down",
-          "name": "Holiday Ho, Ho, Ho-Down",
+          "name": "Gatorland: Holiday Ho-Down and Christmas Day",
           "place": "Gatorland, south Orlando",
           "dates": [
             {
-              "text": "Sat and Sun Dec 5, 6, 12, 13, 19 and 20, 2026",
-              "until": "2026-12-05"
-            },
-            {
-              "text": "Sat and Sun Dec 6, 12, 13, 19 and 20, 2026",
-              "from": "2026-12-06",
-              "until": "2026-12-06"
-            },
-            {
-              "text": "Sat and Sun Dec 12, 13, 19 and 20, 2026",
-              "from": "2026-12-07",
-              "until": "2026-12-12"
-            },
-            {
-              "text": "Sat and Sun Dec 13, 19 and 20, 2026",
-              "from": "2026-12-13",
-              "until": "2026-12-13"
-            },
-            {
-              "text": "Sat and Sun Dec 19 and 20, 2026",
-              "from": "2026-12-14",
+              "text": "Ho-Down Sat and Sun Dec 19 and 20, 2026.",
               "until": "2026-12-19"
             },
             {
-              "text": "Sun Dec 20, 2026",
+              "text": "Ho-Down Sun Dec 20, 2026.",
               "from": "2026-12-20",
               "until": "2026-12-20"
-            }
+            },
+            "Regular park 10 a.m. to 5 p.m. every day; Gatorland says it opens on all holidays, so Christmas Day too."
           ],
           "start_on": "2026-12-05",
-          "end_on": "2026-12-20",
-          "table_when": "Weekends, Dec 5 to 20",
+          "end_on": "2026-12-25",
+          "table_when": [
+            {
+              "text": "Ho-Down Dec 19 and 20; park open daily, Dec 25 too",
+              "until": "2026-12-20"
+            },
+            {
+              "text": "Open daily, Christmas Day too",
+              "from": "2026-12-21",
+              "until": "2026-12-25"
+            }
+          ],
           "cost_low": 128,
           "cost_high": 128,
           "cost_basis": "$36.99 adults, $26.99 ages 3 to 12, before $3 off each online; 2 and under free",
-          "cost_read": "price checked Dec 4",
+          "cost_read": "price checked Dec 14",
           "kids": [
-            "Holiday characters, music and treats",
-            "Gator park open 10 a.m. to 5 p.m., so it's a daytime outing",
             {
-              "text": "The gator park (not the Ho-Down) is open Thanksgiving Day, Nov 26: Gatorland says it opens every day, all holidays included",
-              "until": "2026-11-26"
-            }
+              "text": "Ho-Down: photo with Gator Claus, plus Krampus Croc and a Skunk Ape singing carols",
+              "until": "2026-12-20"
+            },
+            {
+              "text": "Ho-Down: holiday music, craft vendors and seasonal treats to buy",
+              "until": "2026-12-20"
+            },
+            "Gator park, mostly outdoors, open 10 a.m. to 5 p.m. rain or shine"
           ],
-          "extra": "Tax (amount not listed). Stroller rental $11 single, $16 double. Parking is free, Gatorland says (read Nov 15).",
-          "extra_stale": "Tax (amount not listed). Parking is free, Gatorland says (read Nov 15).",
-          "cost_note": "Included with regular admission, per Kissimmee's tourism board.",
-          "watch": "Dates come from Kissimmee's tourism board and Visit Orlando; Gatorland's events page still showed Halloween when we looked in early November. Mostly outdoors.",
-          "observed_on": "2026-11-20",
-          "price_observed_on": "2026-12-04",
+          "extra": "Tax (amount not listed). Stroller rental $11 single, $16 double. Parking is free.",
+          "extra_stale": "Tax (amount not listed). Parking is free.",
+          "cost_note": [
+            {
+              "text": "The Ho-Down is included with regular admission, Gatorland says.",
+              "until": "2026-12-20"
+            },
+            "Any regular park ticket works."
+          ],
+          "watch": [
+            {
+              "text": "The Ho-Down page lists no event times, and the Santa is an alligator.",
+              "until": "2026-12-20"
+            },
+            "Gatorland doesn't name Christmas Day; its hours page says it is \"open on ALL holidays.\" Call (407) 855-5496 to confirm."
+          ],
+          "observed_on": "2026-12-15",
+          "price_observed_on": "2026-12-14",
           "sources": [
             {
-              "label": "Gatorland hours and prices (read Dec 4)",
+              "label": "Gatorland Ho-Down page (read Dec 15)",
+              "url": "https://www.gatorland.com/holiday-hohoho-down-2026/"
+            },
+            {
+              "label": "Gatorland hours and prices (read Dec 14)",
               "url": "https://www.gatorland.com/plan-your-visit/hours-and-prices/"
+            }
+          ],
+          "extra_observed_on": "2026-12-14"
+        },
+        {
+          "id": "icon-park",
+          "name": "SEA LIFE and The Orlando Eye",
+          "place": "ICON Park, International Drive",
+          "dates": [
+            "Daily; hours vary by day.",
+            {
+              "text": "Christmas Eve: aquarium 11 a.m. to 9 p.m., wheel noon to 10 p.m.",
+              "until": "2026-12-24"
             },
             {
-              "label": "Experience Kissimmee (read Nov 4)",
-              "url": "https://www.experiencekissimmee.com/list/celebrate-holidays-kissimmee"
+              "text": "Christmas Day: aquarium 11 a.m. to 9 p.m., wheel noon to 9 p.m.",
+              "until": "2026-12-25"
+            }
+          ],
+          "start_on": "2026-11-20",
+          "end_on": "2027-01-03",
+          "table_when": [
+            {
+              "text": "Daily to Jan 3; open Christmas Day",
+              "until": "2026-12-25"
             },
             {
-              "label": "Visit Orlando (read Nov 4)",
-              "url": "https://www.visitorlando.com/blog/post/christmas-holiday-events-orlando/"
+              "text": "Daily to Jan 3",
+              "from": "2026-12-26",
+              "until": "2027-01-03"
+            }
+          ],
+          "cost_low": 140,
+          "cost_high": 140,
+          "cost_from": true,
+          "cost_basis": "from $35 each online for both; no child price listed, so kids are counted at the adult price",
+          "cost_read": "price checked Dec 15",
+          "cost_note": "Children over 1 need an aquarium ticket. Prices go up on the day you visit, SEA LIFE says.",
+          "kids": [
+            "Indoor aquarium, plus a 20-minute ride on a giant observation wheel",
+            "The Sea Star Search, an Elf on the Shelf hunt, to Jan 3, included with aquarium admission"
+          ],
+          "extra": "Anything else at ICON Park. The park lists free garage parking on floors 4 to 7.",
+          "watch": [
+            {
+              "text": "Not a Christmas show, but both list Christmas Day hours.",
+              "until": "2026-12-25"
+            },
+            "The ticket page doesn't mention taxes or fees."
+          ],
+          "observed_on": "2026-12-15",
+          "sources": [
+            {
+              "label": "ICON Park holiday hours (updated Nov 25; read Dec 15)",
+              "url": "https://iconparkorlando.com/holiday-hours/"
+            },
+            {
+              "label": "SEA LIFE tickets (read Dec 15)",
+              "url": "https://www.visitsealife.com/orlando/tickets-passes/"
+            },
+            {
+              "label": "SEA LIFE Christmas guide (read Dec 15)",
+              "url": "https://www.visitsealife.com/orlando/information/blog/ultimate-orlando-christmas-guide/"
+            },
+            {
+              "label": "ICON Park: wheel ride (read Dec 15)",
+              "url": "https://iconparkorlando.com/deals/the-orlando-eye-general-admission/"
+            },
+            {
+              "label": "ICON Park: Santa Workshop page, parking (read Dec 15)",
+              "url": "https://iconparkorlando.com/events/the-santa-workshop-experience/"
             }
           ]
         },
@@ -2246,15 +2424,11 @@
           "table_when": "Nov 21 to Jan 3",
           "cost_low": 124,
           "cost_high": 124,
-          "cost_basis": "$30.99 each plus tax; 2 and under free",
-          "cost_read": "price checked Dec 4",
+          "cost_basis": "$30.99 each plus tax; $3 off each online in advance; 2 and under free",
+          "cost_read": "price checked Dec 15",
           "kids": [
             "Holiday crafts, a scavenger hunt and a crayon character in holiday dress",
             "Mail a letter to Santa; a singing Christmas tree and a 10-minute singing light show",
-            {
-              "text": "Closed Thanksgiving Day, Nov 26; Black Friday 10 a.m. to 8 p.m.",
-              "until": "2026-11-27"
-            },
             {
               "text": "Christmas Eve 10 a.m. to 4 p.m.; closed Christmas Day",
               "until": "2026-12-25"
@@ -2262,6 +2436,10 @@
             {
               "text": "Open to 8 p.m. Dec 21 to 23 and Dec 26 to 30",
               "until": "2026-12-30"
+            },
+            {
+              "text": "Dec 31 and Jan 1: 10 a.m. to 6 p.m.",
+              "until": "2027-01-01"
             }
           ],
           "extra": "Tax, plus Wax Hands (add-on; event page, Nov 4).",
@@ -2269,23 +2447,27 @@
           "cost_note": "Orlando's tourism board says it's included with admission; Crayola's page doesn't say so outright. Children under 15 need an adult with them (FAQ, Oct 27).",
           "watch": "Indoors. Crayola's page doesn't mention Santa himself.",
           "observed_on": "2026-11-20",
-          "price_observed_on": "2026-12-04",
+          "price_observed_on": "2026-12-15",
           "sources": [
             {
               "label": "Crayola event page (read Nov 20)",
               "url": "https://www.crayolaexperience.com/orlando/things-to-do/colorful-christmas"
             },
             {
-              "label": "Crayola prices (read Dec 4)",
-              "url": "https://www.crayolaexperience.com/orlando/plan-your-visit/faqs"
+              "label": "Crayola price (read Dec 15)",
+              "url": "https://www.crayolaexperience.com/orlando/plan-your-visit/faqs/how-much-is-admission-fl"
             },
             {
-              "label": "Crayola hours (read Dec 4)",
+              "label": "Crayola hours (read Dec 15)",
               "url": "https://www.crayolaexperience.com/orlando/plan-your-visit/hours"
             },
             {
               "label": "Visit Orlando (read Nov 4)",
               "url": "https://www.visitorlando.com/blog/post/christmas-holiday-events-orlando/"
+            },
+            {
+              "label": "Crayola FAQ: 2 and under free (read Dec 4)",
+              "url": "https://www.crayolaexperience.com/orlando/plan-your-visit/faqs"
             }
           ]
         },
@@ -2303,25 +2485,37 @@
           "cost_basis": "from $35 adults, $33 ages 4 to 12, fees included; 3 and under free",
           "kids": [
             "Walk-through light trail, about 3/4 mile",
-            "Age 3 and under free"
+            "Age 3 and under free",
+            "Most of the trail works for strollers, the organizer says; bring your own"
           ],
-          "extra": "Parking isn't included; valet must be prepaid, or a free shuttle runs from an off-site garage.",
-          "extra_stale": "Parking isn't included; valet must be prepaid, or a free shuttle runs from an off-site garage.",
+          "extra": "Valet parking $49 plus tax, bought online ahead. Off-site parking with a shuttle is free.",
+          "extra_stale": "Valet parking must be prepaid online. Off-site parking with a shuttle is free.",
           "cost_note": "Prices vary by night and entry time. Entry closes 5 minutes after your time slot.",
           "cost_priced": "Adults from $35, children 4 to 12 from $33; a Family 4-Pack from $266.",
-          "watch": "No closing time or stroller rule on the page.",
-          "observed_on": "2026-11-04",
-          "sources": [
+          "watch": [
+            "Everyone must leave by 11 p.m. It runs in rain unless the weather is extreme.",
             {
-              "label": "Dazzling Nights (read Nov 4; under-3 rule and parking re-read Dec 3)",
-              "url": "https://www.dazzlingorlando.com/"
-            },
-            {
-              "label": "Dazzling Nights tickets (read Dec 3: prices)",
-              "url": "https://www.dazzlingorlando.com/tickets"
+              "text": "The pages don't say if it runs Dec 24 or 25, so check the ticket calendar.",
+              "until": "2026-12-25"
             }
           ],
-          "price_observed_on": "2026-12-03"
+          "observed_on": "2026-12-15",
+          "sources": [
+            {
+              "label": "Dazzling Nights tickets (read Dec 15)",
+              "url": "https://www.dazzlingorlando.com/tickets"
+            },
+            {
+              "label": "Dazzling Nights FAQ (read Dec 15)",
+              "url": "https://www.dazzlingorlando.com/faq"
+            },
+            {
+              "label": "Dazzling Nights: trail length (read Dec 3)",
+              "url": "https://www.dazzlingorlando.com/"
+            }
+          ],
+          "price_observed_on": "2026-12-15",
+          "cost_read": "price checked Dec 15"
         },
         {
           "id": "seaworld-christmas",
@@ -2331,11 +2525,11 @@
           "start_on": "2026-11-06",
           "end_on": "2027-01-04",
           "table_when": "Select dates, Nov 6 to Jan 4",
-          "cost_low": 240,
-          "cost_high": 240,
+          "cost_low": 280,
+          "cost_high": 280,
           "cost_from": true,
-          "cost_basis": "from $59.99 each, lowest day price we saw; tax and fees extra",
-          "cost_read": "price checked Nov 2",
+          "cost_basis": "from $69.99 each online, lowest day price listed; parking, tax and fees extra",
+          "cost_read": "price checked Dec 15",
           "kids": [
             "New: Miracles, a nighttime orca show, back for the first time since 2019; times on the park's show schedule",
             "Meet Santa, Rudolph and Bumble",
@@ -2349,18 +2543,22 @@
           "extra": "Parking, tax and fees. Dinner with Santa (select nights; park ticket needed): $44 per adult, $19.99 per kid age 3 to 9, under 3 free; about $128 for 2 adults + 2 kids before tax (estimate).",
           "extra_stale": "Parking, tax and fees; Dinner with Santa on select nights.",
           "extra_observed_on": "2026-12-13",
-          "cost_note": "Included with park admission, no reservation needed. Your date can cost more.",
+          "cost_note": "Included with park admission. Your date can cost more. Ages 2 and under are free.",
           "watch": [
             "Fireworks at park close, nightly until Jan 1. The FAQ gives the ice show as Nov 7 to Jan 5.",
+            {
+              "text": "SeaWorld's pages don't say if it opens Dec 24 or 25; check its hours calendar.",
+              "until": "2026-12-25"
+            },
             {
               "text": "Dec 31: the midnight fireworks are included with admission; DJs play 8:30 p.m. to 12:30 a.m. (Sesame Street Land to 11 p.m.). Reserved seats for the 11:30 p.m. ice show and the fireworks cost extra per guest age 3 and up (non-refundable).",
               "until": "2026-12-31"
             }
           ],
-          "observed_on": "2026-11-02",
+          "observed_on": "2026-12-15",
           "sources": [
             {
-              "label": "SeaWorld event page (read Nov 3)",
+              "label": "SeaWorld event page (read Dec 15)",
               "url": "https://seaworld.com/orlando/events/christmas-celebration/"
             },
             {
@@ -2368,7 +2566,7 @@
               "url": "https://seaworld.com/orlando/events/christmas-celebration/shows/"
             },
             {
-              "label": "Tickets",
+              "label": "SeaWorld ticket offers (read Dec 15)",
               "url": "https://seaworld.com/orlando/limited-time-offers/"
             },
             {
@@ -2378,8 +2576,13 @@
             {
               "label": "SeaWorld Christmas tickets and upgrades (read Dec 13)",
               "url": "https://seaworld.com/orlando/events/christmas-celebration/buy-tickets-and-upgrades/"
+            },
+            {
+              "label": "SeaWorld FAQ (read Dec 15)",
+              "url": "https://seaworld.com/orlando/faq/"
             }
-          ]
+          ],
+          "price_observed_on": "2026-12-15"
         },
         {
           "id": "legoland-bricktacular",
@@ -2453,6 +2656,10 @@
           "cost_note": "Included with park admission.",
           "watch": [
             {
+              "text": "LEGOLAND says it is scheduled to open Christmas Day, with 10 a.m. to 7 p.m. hours on Bricktacular dates.",
+              "until": "2026-12-25"
+            },
+            {
               "text": "The drone show runs Dec 5 to 6, 12 to 13 and 19 to 30 only.",
               "until": "2026-12-06"
             },
@@ -2493,6 +2700,11 @@
             {
               "label": "LEGOLAND Kids' New Year's Eve (read Dec 5)",
               "url": "https://www.legoland.com/florida/things-to-do/seasonal-events/kids-new-year-s-eve/"
+            },
+            {
+              "label": "LEGOLAND Christmas Day guide (read Dec 15)",
+              "url": "https://www.legoland.com/florida/blog/legoland-florida-christmas-day/",
+              "until": "2026-12-25"
             }
           ]
         },
@@ -2657,7 +2869,7 @@
           "observed_on": "2026-11-04",
           "sources": [
             {
-              "label": "Gaylord Palms ice! (read Nov 4)",
+              "label": "Gaylord Palms ice! (read Nov 4; price looked for again Dec 15)",
               "url": "https://www.christmasatgaylordpalms.com/ice"
             },
             {
@@ -2665,40 +2877,75 @@
               "url": "https://tickets.gaylordpalms.com/eventperformances.asp?evt=162"
             },
             {
-              "label": "FAQ (read Dec 3)",
+              "label": "FAQ (read Dec 15)",
               "url": "https://www.christmasatgaylordpalms.com/faqs"
             }
           ],
-          "extra_observed_on": "2026-12-03"
+          "extra_observed_on": "2026-12-15",
+          "price_read_on": "2026-12-15"
         },
         {
           "id": "asian-lantern",
           "name": "Asian Lantern Festival: Into the Wild",
           "place": "Central Florida Zoo, Sanford",
-          "dates": "Select nights, Nov 13, 2026 to Jan 17, 2027; 6 to 10 p.m., entry at 6, 7 or 8",
+          "dates": [
+            "Select nights, Nov 13, 2026 to Jan 17, 2027; 6 to 10 p.m., entry at 6, 7 or 8",
+            {
+              "text": "Every night through Dec 23, then closed Dec 24 and 25.",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Closed Dec 24 and 25; back Dec 26.",
+              "from": "2026-12-24",
+              "until": "2026-12-25"
+            }
+          ],
           "start_on": "2026-11-13",
           "end_on": "2027-01-17",
           "table_when": "Select nights, Nov 13 to Jan 17",
           "sensory_until": "2027-01-12",
           "kids": [
             {
-              "text": "Sensory-friendly night Tue Jan 12",
+              "text": "Santa photo nights Dec 20 to 23",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Dec 31: family dance party with early countdowns",
+              "until": "2026-12-31"
+            },
+            {
+              "text": "Sensory-friendly night Tue Jan 12, 5:30 to 8:30 p.m.",
               "until": "2027-01-12"
             },
-            "Santa visits Dec 20 to 23",
-            "3/4-mile path, about 1 to 1½ hours"
+            "3/4-mile path, about 1 to 1½ hours (read Nov 4)"
           ],
-          "extra": "We didn't see a parking price.",
-          "extra_stale": "We didn't see a parking price.",
-          "cost_note": "Tickets are online only and the store page wouldn't open for us. Family 4-packs are mentioned, without a price.",
-          "watch": "Rain or shine, no refunds. Animals aren't visible at night. Dec 10 and Jan 5 are adults-only. We found no stroller rules.",
-          "observed_on": "2026-11-04",
+          "extra": "Parking is free, the zoo says.",
+          "extra_stale": "Parking is free, the zoo says.",
+          "cost_note": "Tickets are online only, ahead of time, with no refunds or date changes.",
+          "watch": "Last entry is 9:15 p.m. Animals aren't visible at night. Jan 5 is adults-only. The ticket store lists dates to Feb 14; the zoo's calendar stops Jan 17. No stroller rules found.",
+          "observed_on": "2026-12-15",
           "sources": [
             {
-              "label": "Central Florida Zoo",
+              "label": "Central Florida Zoo festival page (read Dec 15)",
               "url": "https://www.centralfloridazoo.org/lanterns/"
+            },
+            {
+              "label": "Zoo ticket store (read Dec 15)",
+              "url": "https://shop.centralfloridazoo.org/webstore/shop/viewItems.aspx?cg=events&c=asianlanternfestival"
+            },
+            {
+              "label": "Festival calendar PDF (read Dec 15)",
+              "url": "https://www.centralfloridazoo.org/wp-content/uploads/2026/09/Official-2026-2027-ALF-Schedule-1.pdf"
+            },
+            {
+              "label": "Zoo opening notice: free parking (read Dec 4)",
+              "url": "https://www.centralfloridazoo.org/asian-lantern-festival-2026-now-open-at-central-florida-zoo/"
             }
-          ]
+          ],
+          "cost_low": 90,
+          "cost_high": 90,
+          "cost_basis": "$89.96 Family 4-Pack, all for one date and time, or $27.99 each; 2 and under free",
+          "cost_read": "price checked Dec 15"
         },
         {
           "id": "charlie-brown",
@@ -2753,7 +3000,13 @@
           "id": "orlando-ballet-nutcracker",
           "name": "Orlando Ballet’s The Nutcracker",
           "place": "Steinmetz Hall, Dr. Phillips Center, 445 S Magnolia Ave",
-          "dates": "Fri Dec 4 to Sun Dec 27, 2026; 1 p.m. show on Christmas Eve",
+          "dates": [
+            "Fri Dec 4 to Sun Dec 27, 2026.",
+            {
+              "text": "1 p.m. show on Christmas Eve.",
+              "until": "2026-12-24"
+            }
+          ],
           "table_when": "Dec 4 to 27",
           "answer_when": "Dec 4 to 27",
           "start_on": "2026-12-04",
@@ -2761,12 +3014,37 @@
           "free": false,
           "cost_note": "Neither the ballet’s nor the theater’s page lists single-ticket prices; check live on the ticket page.",
           "kids": [
-            "Family-friendly shows (2 p.m. matinees from Dec 12, and Christmas Eve at 1 p.m.) add pre-show activities, and you can step out and back in",
+            {
+              "text": "Family-friendly shows (2 p.m. matinees from Dec 12, and Christmas Eve at 1 p.m.) add pre-show activities, and you can step out and back in",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "2 p.m. family-friendly matinees add pre-show activities, and you can step out and back in",
+              "from": "2026-12-25",
+              "until": "2026-12-27"
+            },
             "1 hour 57 minutes plus a 20‑minute intermission"
           ],
           "extra_label": "Before you buy",
-          "extra": "Kids must be 2 or older (ballet’s page). Dec 22–24 times differ on the ballet’s and theater’s pages; confirm yours. Parking is sold per show; we saw no rate.",
-          "watch": "For Dec 22 and 23, the theater’s showtime list has only the 7 p.m. shows, though both pages list 2 p.m. family shows those days. For Christmas Eve, the theater’s family note says 2 p.m., while its showtime list and the ballet say 1 p.m. Confirm the time before you buy.",
+          "extra": [
+            "Kids must be 2 or older (ballet’s page).",
+            {
+              "text": "Dec 22–24 times differ on the ballet’s and theater’s pages; confirm yours.",
+              "until": "2026-12-24"
+            },
+            "Parking is sold per show; we saw no rate."
+          ],
+          "watch": [
+            {
+              "text": "For Dec 22 and 23, the theater’s showtime list has only the 7 p.m. shows, though both pages list 2 p.m. family shows those days. For Christmas Eve, the theater’s family note says 2 p.m., while its showtime list and the ballet say 1 p.m. Confirm the time before you buy.",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "The run ends Sun Dec 27; check the show time on the ticket page.",
+              "from": "2026-12-25",
+              "until": "2026-12-27"
+            }
+          ],
           "observed_on": "2026-12-02",
           "sources": [
             {
@@ -3314,7 +3592,8 @@
           "LEGOLAND pass prices for a family of 4",
           "going to LEGOLAND Florida more than once, compared with day tickets"
         ]
-      ]
+      ],
+      "answer_free_limit": 3
     },
     "san-antonio": {
       "place": "San Antonio",

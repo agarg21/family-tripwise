@@ -68,40 +68,39 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   assert.equal(o["mickeys-party"].cost_low, 2 * 189 + 2 * 179);
   assert.equal(o["mickeys-party"].cost_high, 2 * 229 + 2 * 219);
   assert.equal(o["dazzling-nights"].cost_low, 2 * 35 + 2 * 33);
-  assert.equal(o["seaworld-christmas"].cost_low, Math.round(4 * 59.99));
+  assert.equal(o["seaworld-christmas"].cost_low, Math.round(4 * 69.99)); // offers page read Dec 15
+  assert.equal(o["asian-lantern"].cost_low, Math.round(89.96)); // 4-pack, below 4 x $27.99
+  assert.equal(o["icon-park"].cost_low, 4 * 35);
   assert.equal(o["legoland-bricktacular"].cost_low, 4 * 69); // $69 online offer read Dec 7, to Jan 3
   assert.equal(o["crayola-christmas"].cost_low, Math.round(4 * 30.99));
   assert.equal(o["gatorland-ho-down"].cost_low, Math.round(2 * 36.99 + 2 * 26.99));
   assert.equal(o["festival-of-trees"].cost_low, 2 * 23 + 2 * 15);
   const html = holidayCityPage("orlando", data, "2026-11-04");
   assert.match(html, /≈ \$76 to \$896/);
-  // Festival of Trees (Nov 14-22) leaves after its end; the range falls back to the Orlando Renaissance Festival
+  // Festival of Trees (Nov 14-22) leaves after its end; the range falls back to the Asian Lantern 4-pack ($89.96), below the Orlando Renaissance Festival
   // ($30 adults + $23 kids before fees, FAQ read Dec 9; Dec 12-20), below Southern Hill Farms ($27.94 x 4, read Dec 3).
   assert.equal(o["southern-hill-christmas-festival"].cost_low, Math.round(4 * 27.94));
   assert.equal(o["orlando-renaissance-festival"].cost_low, 2 * 30 + 2 * 23);
-  assert.match(holidayCityPage("orlando", data, "2026-11-23"), /≈ \$106 to \$896/);
+  assert.match(holidayCityPage("orlando", data, "2026-11-23"), /≈ \$90 to \$896/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-11-23"), /festival-of-trees/);
   assert.match(html, /where-to-stay\/orlando-family-hotels\.html/);
   // Magic Show price re-read Dec 6 stays fresh to its last show (Jan 2).
-  // On Dec 21 the only dollars left are on the Magic Show card, Wekiva Island's last listed day (read Nov 26;
-  // its card leaves after Dec 21; Dec 21 drops the past donut line: "$15 and stories ... $10;"), Dazzling Nights (re-read Dec 3, fresh to Jan 2: $35/$33 each, $136 for 4, $266 4-pack)
-  // and the Dec 3 re-read Costs extra lines (Now Snowing rides $15/$10/$7/$85, Gaylord parking $38/$55),
-  // and Crayola (price re-read Dec 4, fresh to Jan 3: $30.99 each, $124 for 4; Gatorland's card ends Dec 20),
-  // plus LEGOLAND Florida (tickets page read Dec 7: $69 online to Jan 3, $276 for 4, gate $129 = $516)
-  // and SeaWorld's Dinner with Santa (upgrades page read Dec 13: $44 adult, $19.99 kid 3-9, about $128 for 4).
+  // Dec 15 re-reads (Crayola, Dazzling Nights, SeaWorld, Now Snowing rides, Gaylord parking, lanterns, SEA LIFE + Eye) and Gatorland's
+  // Dec 14 read stay fresh to their last day; Wekiva's Nov 26 lines leave with its card after Dec 21; the Magic Show (Dec 6) ends Jan 2;
+  // LEGOLAND Florida's $69 offer (read Dec 7) hides after Jan 3.
   const dec21 = holidayCityPage("orlando", data, "2026-12-21").match(/<main[\s\S]*<\/main>/)[0];
-  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$10", "$124", "$128", "$129", "$136", "$15", "$19.99", "$200", "$266.", "$276", "$30.99", "$33", "$35", "$35,", "$360", "$38", "$44", "$49.99", "$5", "$516", "$55", "$69", "$7", "$85", "$89.99"]);
+  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$10", "$11", "$124", "$128", "$129", "$136", "$140", "$15", "$16", "$19.99", "$200", "$26.99", "$266.", "$27.99", "$276", "$280", "$3", "$30.99", "$33", "$35", "$35,", "$36.99", "$360", "$38", "$44", "$49", "$49.99", "$5", "$516", "$55", "$69", "$69.99", "$7", "$85", "$89.96", "$89.99", "$90"]);
   // Wekiva Island: the admission fee has no stated unit, so it stays in Ticket details and the figure says Check live.
   const wek = holidayCityPage("orlando", data, "2026-11-26");
   assert.match(wek, /\$5 admission fee but doesn&#39;t say if it is per person or per car/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-12-22"), /wekiva/);
-  // Dec 30: only Dec 3 reads (Dazzling Nights, Now Snowing rides, Gaylord parking), Crayola's Dec 4 read and the Magic Show's Dec 6 read show dollars;
-  // Jan 3 (Crayola's last day, read 30 days earlier) Crayola and LEGOLAND Florida (offer to Jan 3); Jan 4 none.
-  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$10", "$124", "$128", "$129", "$136", "$15", "$19.99", "$200", "$266.", "$276", "$30.99", "$33", "$35", "$35,", "$360", "$38", "$44", "$49.99", "$516", "$55", "$69", "$7", "$85", "$89.99"]);
-  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$124", "$128", "$129", "$19.99", "$276", "$30.99", "$44", "$516", "$69"]);
-  // Jan 4 (SeaWorld's last event day): only the Dec 13 Dinner with Santa line; Jan 5 none.
-  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-04").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$128", "$19.99", "$44"]);
-  assert.doesNotMatch(holidayCityPage("orlando", data, "2027-01-05").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$10", "$124", "$128", "$129", "$136", "$140", "$15", "$19.99", "$200", "$266.", "$27.99", "$276", "$280", "$3", "$30.99", "$33", "$35", "$35,", "$360", "$38", "$44", "$49", "$49.99", "$516", "$55", "$69", "$69.99", "$7", "$85", "$89.96", "$89.99", "$90"]);
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$124", "$128", "$129", "$136", "$140", "$19.99", "$266.", "$27.99", "$276", "$280", "$3", "$30.99", "$33", "$35", "$35,", "$38", "$44", "$49", "$516", "$55", "$69", "$69.99", "$89.96", "$90"]);
+  // Jan 4 (SeaWorld's last event day): SeaWorld (tickets Dec 15, Dinner with Santa Dec 13) and the lanterns.
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-04").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$128", "$19.99", "$27.99", "$280", "$44", "$69.99", "$89.96", "$90"]);
+  // Jan 5 to 14: only the Asian Lantern Festival (store page read Dec 15, runs to Jan 17); Jan 15 that read passes 30 days.
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-05").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$27.99", "$89.96", "$90"]);
+  assert.doesNotMatch(holidayCityPage("orlando", data, "2027-01-15").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-11-10"), /id="[^"]*san-diego/);
 });
 
@@ -488,7 +487,7 @@ test("NYC Brookfield Place (read Nov 19; Santa hours Dec 3): free sold-out Nutcr
   assert.doesNotMatch(santa, /hours vary/);
   // Brookfield's hours belong to Brookfield only: other cities' Santa Eve lines keep their own wording.
   for (const city of ["orlando", "chicago"]) {
-    const eve = holidayCityPage(city, undefined, "2026-12-03").match(/Christmas Eve, Thu Dec 24:[\s\S]*?<\/ul>/)?.[0] ?? "";
+    const eve = holidayCityPage(city, undefined, "2026-12-03").match(/Christmas Eve, Thu Dec 24(?::|<\/h3>)[\s\S]*?<\/ul>/)?.[0] ?? "";
     assert.match(eve, /Bass Pro Santa/);
     assert.doesNotMatch(eve, /4 to 7\u00a0?p\.m\.|4 to 7 p\.m\./);
   }
@@ -770,20 +769,25 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(dec25, /Open on Christmas Day 2026\?/);
   assert.doesNotMatch(dec25, /Christmas Eve|Dec 24/);
   assert.equal(section("2026-12-26"), "");
-  // Orlando: a closed-days list ("closed Dec 14, 15, 24, 25") counts as the record speaking to Dec 24-25.
+  // Orlando (by_day since the Dec 15 re-read): one card per day, each open outing with its cost for 4.
   const orl = data.cities.orlando;
   assert.deepEqual(validateChristmasDays(orl), []);
-  const orlSection = holidayCityPage("orlando", data, "2026-12-01").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
-  assert.match(orlSection, /Closed Fri Dec 25:[^\n]*#crayola-christmas[^\n]*#frontyard/);
-  assert.match(orlSection, /Christmas Eve, Thu Dec 24:<\/strong><ul><li><a href="#crayola-christmas">Crayola Colorful Christmas<\/a>: 10.a\.m\. to 4.p\.m\.<\/li>/);
-  // The magic show lists no dates Dec 13 to Jan 1 (skip), and outings over by Dec 23 are not "on then".
-  assert.doesNotMatch(orlSection, /#holiday-magic-show|#mickeys-party|#lake-eola|\$\d/);
-  assert.match(orlSection, /#universal-holidays/);
-  // Eve-only facts for outings that run past Dec 24 (Now Snowing to Dec 31, the ballet to Dec 27) still get the Christmas Day unknown line.
-  const unknownList = orlSection.match(/<details[\s\S]*?<\/details>/)[0];
-  assert.match(unknownList, /Christmas Day hours not posted \(Eve too, unless listed above\): 10 outings in season then/);
-  assert.match(unknownList, /#now-snowing[\s\S]*#orlando-ballet-nutcracker|#orlando-ballet-nutcracker[\s\S]*#now-snowing/);
-  assert.doesNotMatch(unknownList, /#bass-pro-santa|#crayola-christmas/);
+  const orlDays = (d) => holidayCityPage("orlando", data, d).replaceAll(" ", " ").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
+  const [orlEve, orlDay] = orlDays("2026-12-15").split("<h3>").slice(1);
+  assert.match(orlEve, /#eola-tree-show">[^<]*<\/a>: nightly show from 5:45 p\.m\. Free\./);
+  assert.match(orlEve, /#crayola-christmas">Crayola Experience<\/a>: 10 a\.m\. to 4 p\.m\. <span class="holiday-nowrap">≈ \$124 for/);
+  assert.match(orlEve, /Not on:<\/strong> [^\n]*#frontyard[^\n]*#asian-lantern/);
+  assert.match(orlDay, /#eola-tree-show[\s\S]*#gatorland-ho-down">Gatorland<\/a>: 10 a\.m\. to 5 p\.m\. <span class="holiday-nowrap">≈ \$128 for[\s\S]*#icon-park[\s\S]*#legoland-bricktacular[^\n]*10 a\.m\. to 7 p\.m\./);
+  assert.match(orlDay, /Not on:<\/strong> <a href="#crayola-christmas">[^\n]*#holiday-magic-show[^\n]*\(no show listed\)[^\n]*#frontyard/);
+  // Outings over by Dec 23 are not listed; SeaWorld and Universal post no Dec 24-25 hours, the ballet no Christmas Day answer.
+  assert.doesNotMatch(orlDays("2026-12-15"), /#mickeys-party|#lake-eola"/);
+  assert.match(orlDay, /No holiday hours posted:<\/strong> [^\n]*#universal-holidays[^\n]*#seaworld-christmas/);
+  assert.match(orlDay, /No Christmas Day hours posted:<\/strong> <a href="#orlando-ballet-nutcracker">/);
+  assert.equal(orlDays("2026-12-26"), "");
+  const orlAfter = holidayCityPage("orlando", data, "2026-12-26");
+  assert.doesNotMatch(orlAfter, /Christmas Day|Christmas Eve|gatorland/);
+  // The Ho-Down ends Dec 20; Gatorland stays listed as an open park through Christmas Day.
+  assert.match(holidayCityPage("orlando", data, "2026-12-21"), /id="gatorland-ho-down"[\s\S]*?When:<\/strong> Regular park 10 a\.m\. to 5 p\.m\. every day/);
   // DC: "Dec 22 to 24" (Frost Fair storytimes) counts as the record speaking to Dec 24; ZooLights has no nights Dec 24-25 (skip).
   assert.deepEqual(validateChristmasDays(data.cities["washington-dc"]), []);
   const dcDays = (d) => holidayCityPage("washington-dc", data, d).replaceAll("\u00a0", " ").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
@@ -991,16 +995,14 @@ test("cost_steps change the skating card as value sessions end (Hotel del read D
   assert.ok(validateHolidayCity(bad).some((x) => /cost_steps\[0\] cost range/.test(x)));
 });
 
-test("Orlando Now Snowing rides and Gaylord parking keep their Dec 3 re-read prices to Jan 2", () => {
+test("Orlando Now Snowing rides and Gaylord parking keep their Dec 15 re-read prices to the season's end", () => {
   const card = (html, id) => html.match(new RegExp(`<article id="${id}"[\\s\\S]*?</article>`))[0];
-  for (const d of ["2026-12-06", "2027-01-02"]) {
+  for (const d of ["2026-12-06", "2027-01-03"]) {
     const html = holidayCityPage("orlando", undefined, d);
     if (d <= "2026-12-31") assert.match(card(html, "now-snowing"), /Skating \$15 for 30 minutes; train \$10 and wagon \$7 a person; private carriage \$85 for up to 4\./);
     assert.match(card(html, "ice-gaylord"), /Day-guest parking \$38 self, \$55 valet, plus tax, per entry\./);
-    assert.match(card(html, "ice-gaylord"), /FAQ \(read Dec 3\)/);
+    assert.match(card(html, "ice-gaylord"), /FAQ \(read Dec 15\)/);
   }
-  const late = holidayCityPage("orlando", undefined, "2027-01-03");
-  if (late.includes('id="ice-gaylord"')) assert.doesNotMatch(card(late, "ice-gaylord"), /\$38/);
 });
 
 test("Single past dates step down (Dec 4 sweep): Macy's booking date, Lincoln Park non-free Mondays, WonderFest holiday hours", () => {
