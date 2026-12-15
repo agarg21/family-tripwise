@@ -2,14 +2,14 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-15 transactions=7
-run: {id: 2026-12-15T13:04Z, started_at: 2026-12-15T13:04Z}
-last_public_release: 308c3c5e 12-15 Black Friday page: clearer open offers + past pass prices (live); before: 0e1a97ca ski prices
+today: 2026-12-15 transactions=8
+run: none
+last_public_release: 0dc0ad52 12-15 NYC Christmas page: Dec 24/25 hours, lantern + Harry Potter prices (live); before: 308c3c5e Black Friday page
 active: none
 
 ## Holds (what, unblock)
 - D67 study past results (7afb9483): if the study receipts are re-priced before Dec 18 (Christmas) / Dec 25 (New Year), run `node tools/holiday-hotel-study-snapshot.mjs` in the same commit (test fails otherwise). P3s: answer box could add seen dates; past label ~33 words; box Christmas bullet repeats headline; range cells wrap at 390.
-- Dated holds and re-reads: ops/HOLDS.md. Elf Experience NYC: ticket $ not on official site (Dec 7 copy); re-read elftheexperience.com from Dec 15. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
+- Dated holds and re-reads: ops/HOLDS.md. Elf Experience NYC: still no ticket $ on the official site (Dec 14 copy); no further re-read. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
 - Each run, at claim (step 3): if https://familytripwise.com/release.json sha is newer than last_public_release (owner-session releases skip STATE), record it in the claim commit.
 - Each run, before any ops commit: `node --test tools/ops-state.test.mjs` (QUEUE ≤12 KB; trim finished history, don't append).
 - ROLLOVER: deploys still go red from Dec 28 (Black Friday page: no photo, no $ once no deal is live). The fix is built but OFF: `past_season.recap_approved` in tools/page-generation/black-friday.json (persona 3.40 after 4 cycles, bar 3.5; integrity + design pass). Unblock: owner ask A5 (reviews/responses/2026-12-15) = yes -> set true, fix the 'saved' tense, release; or a pass re-read by Dec 27 keeps a priced deal open. Mount Snow Jan 1 fixed (308c3c5e). Jan 4: SD things-to-do SeaWorld 'through Jan 3' line. Mondays: `node tools/rollover-rehearsal.mjs 3 7 14` (commit first; about 1.5 min a day).
@@ -31,6 +31,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-15 (13:04Z run) G16 step 4 (live 0dc0ad52): NYC Christmas page now lists 10 outings open Dec 24 and 5 on Dec 25; lanterns ≈ $84 for 4 (bundle), Harry Potter trail from ≈ $128 on sale (hides Dec 23); last cheap zoo night Dec 17 on top; past advice removed. Integrity PASS_WITH_P3, persona 3.92, design 3.86 (D34). Trend flag t-7474d8ab71 (toy donation) closed. NEXT: A5 answer; LEGOLAND passes duplicate photo; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
 - 12-15 (12:03Z run) G16 rollover (live 308c3c5e): Black Friday page now says who the 5 open passes suit ($36-$240 saved, 2 or 3 visits), names every park's place, and keeps 12 dated Black Friday pass prices in a closed section. Off-season version built, OFF (persona 3.40). Integrity PASS_WITH_P3, persona 3.67 (D34), design 4.0. NEXT: A5 answer; Muse P3 LEGOLAND duplicate photo; Dec 15 re-reads (HOLDS); Chicago hotels (audit 1); picks row 1 from Dec 17.
 - 12-15 11:27Z G18/G19 (live 0e1a97ca): rehearsing the build on later dates showed every deploy failing from Dec 18; fixed, clean to Dec 27. Same release: 6 ski pages keep prices to Jan 12 (Dec 13 reads; Holiday Valley and Jay Peak prices corrected), kids tables show lesson and ticket prices. Integrity + design PASS_WITH_P3, persona 3.67 (D28). Windham wording held (3.42, no adult price). NEXT: Muse P3 LEGOLAND duplicate photo; Dec 15 re-reads (HOLDS); Chicago hotels (audit 1); picks row 1 from Dec 17.
-- 12-15 09:5xZ G16 step 4 (live 4030e0ed): Las Vegas Christmas page: Glittering Lights open Christmas Eve and Day 4:30-10 p.m., $39-$44 a car (price would have hidden Dec 22), tram nights, 9 p.m. NYE fireworks; Summerlin rink ≈ $72-$88 for 4; Enchant's old $27 price removed. Integrity PASS_WITH_P3, persona 4.08, design 3.86 (D34). NEXT: Dec 15 re-reads (HOLDS: Elf NYC, NYC teens, hotel July facts), hotel Christmas samples regen by Dec 18, Dec 14 audit list, picks row 1 from Dec 17, SeaWorld SD post rewrite.
