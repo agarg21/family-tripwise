@@ -3204,7 +3204,7 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
 .bf-page .page-hero p:not(.eyebrow) { text-wrap: pretty; }
 .bf-page .page-hero p.contributor-credit { max-width: none; }
 .bf-page .page-hero p, .bf-page .page-section > p, .bf-page .page-section > ul, .bf-page .page-section > ol, .bf-page .deals-other > ul, .bf-page .trust-panel p, .bf-soonest { max-width: var(--w-read); }
-.bf-page .savers { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--s-4); }
+.bf-page .savers { grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: var(--s-4); }
 .bf-page .savers .saver { background: var(--c-surface); border-color: var(--c-line); box-shadow: var(--shadow-card); padding: var(--s-4); }
 .bf-page .savers .saver-name { font-size: var(--t-lg); }
 .bf-page .savers .saver-save { background: var(--c-save-100); border-radius: var(--r-sm); padding: var(--s-2) var(--s-3); margin-block: var(--s-1); }

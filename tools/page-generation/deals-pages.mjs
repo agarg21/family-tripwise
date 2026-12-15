@@ -1139,7 +1139,7 @@ export function blackFridayPage(checks, today = easternDate(), season = blackFri
   const lead = beforeSale
     ? (real.length ? `Biggest saving: ≈\u00a0${usd(saving(real[0]))} for a family of 4 on a ${real[0].operator} ${topIsPass ? "pass" : "offer"} (${usd(topSides.without)} without, ${usd(topSides.with)} with${topIsPass ? `, ${real[0].v2.spend_save.unit_short.replace(/^(\d+) park /, "$1 ")}` : ""}; estimate). No offer we read promises deeper Black Friday cuts.` : `Black Friday is ${shortDate(season.black_friday)}. No open offer we checked can be priced as a real saving today.`)
     : real.length ? stillOpenLead()
-    : ended.length ? `Black Friday has passed, and we have no priced offer on our list today. Theme park passes that season saved a family of 4 about ${usd(ended.at(-1).save)} to ${usd(ended[0].save)} (estimates).`
+    : ended.length ? `Black Friday has passed and nothing we priced is listed now. Theme park passes then saved a family of 4 about ${usd(ended.at(-1).save)} to ${usd(ended[0].save)} (estimates).`
     : "Black Friday has passed.";
   const soonest = real.filter((c) => c.deadline_stated !== false).sort((a, b) => a.expires_on.localeCompare(b.expires_on))[0];
   const mayEndFirst = soonest ? real.filter((c) => c.v2.saver_flag && c.expires_on < soonest.expires_on) : [];
@@ -1186,7 +1186,7 @@ export function blackFridayPage(checks, today = easternDate(), season = blackFri
     const was = season.price_notes?.[c.id]?.for_price === each ? season.price_notes[c.id].text : "";
     const day = isPass ? dayTickets(c) : null;
     const meta = [season.places?.[c.id], c.category].filter(Boolean).join(" · ");
-    return `<li class="saver"><a class="saver-name" href="./${e(c.id)}.html">${e(c.operator)}</a> <span class="saver-meta">${e(meta)}</span> <span class="saver-save">Save ≈ ${e(usd(r.save))} <small>(${r.save_pct}%)</small> <small class="saver-over">over ${e(c.v2.spend_save.unit_short)}, ${e(ages(r).replace("aged ", ""))}</small></span> <span class="saver-sides">${isPass ? "Without the pass" : "Without"} ≈\u00a0${e(usd(r.without))} · with ${isPass ? "it " : ""}≈\u00a0${e(usd(r.with))}</span>${verdict(c, r) ? ` <span class="saver-call">${e(verdict(c, r))}</span>` : ""}${c.v2.saver_flag ? ` <span class="saver-sides"><strong>${e(c.v2.saver_flag)}</strong></span>` : ""}${each ? ` <span class="saver-sides">The pass: ${e(money(each))} a person${was ? ` (${e(was)})` : ""}</span>` : ""}${day ? ` <span class="saver-sides">One visit: day tickets from ≈ ${e(usd(Math.round(day * 4)))} for 4 on the cheapest dates</span>` : ""}${isPass && withoutMix(c) ? ` <span class="saver-sides">${e(withoutMix(c))}</span>` : ""}${isPass && earlySave(c, r) ? ` <span class="saver-sides">${e(earlySave(c, r))}</span>` : ""} <span class="saver-checked">${topPasses ? "" : `${e(c.v2.spend_save.basis)} `}Checked ${e(mon(c.observed_on))}.</span></li>`;
+    return `<li class="saver"><a class="saver-name" href="./${e(c.id)}.html">${e(c.operator)}</a> <span class="saver-meta">${e(meta)}</span> <span class="saver-save">Save ≈ ${e(usd(r.save))} <small>(${r.save_pct}%)</small> <small class="saver-over">over ${e(c.v2.spend_save.unit_short)}, ${e(ages(r).replace("aged ", "").replace(/ /g, "\u00a0"))}</small></span> <span class="saver-sides">${isPass ? "Without the pass" : "Without"} ≈\u00a0${e(usd(r.without))} · with\u00a0${isPass ? "it\u00a0" : ""}≈\u00a0${e(usd(r.with))}</span>${verdict(c, r) ? ` <span class="saver-call">${e(verdict(c, r))}</span>` : ""}${c.v2.saver_flag ? ` <span class="saver-sides"><strong>${e(c.v2.saver_flag)}</strong></span>` : ""}${each ? ` <span class="saver-sides">The pass: ${e(money(each))} a person${was ? ` (${e(was)})` : ""}</span>` : ""}${day ? ` <span class="saver-sides">One visit: day tickets from ≈ ${e(usd(Math.round(day * 4)))} for 4 on the cheapest dates</span>` : ""}${isPass && withoutMix(c) ? ` <span class="saver-sides">${e(withoutMix(c))}</span>` : ""}${isPass && earlySave(c, r) ? ` <span class="saver-sides">${e(earlySave(c, r))}</span>` : ""} <span class="saver-checked">${topPasses ? "" : `${e(c.v2.spend_save.basis)} `}Checked ${e(mon(c.observed_on))}.</span></li>`;
   }).join("");
   const littleKids = [real.find((c) => /^LEGOLAND/.test(c.operator)), real.find((c) => /^Sesame/.test(c.operator))].filter(Boolean);
   const rows = real.map((c) => {
@@ -1233,7 +1233,7 @@ ${savers ? `      <section id="deals-answer" class="container answer-box deals-s
 ` : recap ? `      <section id="deals-answer" class="container answer-box deals-savers" aria-label="Biggest Black Friday ${saleYear} savings we priced, past prices">
         <p class="bf-soonest bf-next"><strong>Going to a park anyway?</strong> Compare pass prices: ${passLinks}.</p>
         <p class="savers-title"><strong>Biggest Black Friday ${saleYear} savings we priced (past prices)</strong></p>
-        <p class="savers-note">For 2 adults and 2 kids, against the cheapest tickets we saw for the same visits. Use them as target prices for next year's sales.</p>
+        <p class="savers-note">2 adults and 2 kids, against the cheapest tickets we saw for the same visits.</p>
         <ul class="savers" role="list">${endedSavers}</ul>
       </section>
 ` : `      <section id="deals-answer" class="container answer-box" aria-label="Biggest savings">
@@ -1260,7 +1260,7 @@ ${waitRisk ? `          <li><strong>Waiting can cost you.</strong> ${e(waitRisk)
       </section>
 ` : ""}${endedRows ? `      <section class="container page-section" aria-labelledby="bf-ended-title">
         <h2 id="bf-ended-title">Black Friday ${saleYear} pass prices and savings</h2>
-        <p>Past prices, not open offers. Each saved this only if the family used every visit shown.${real.length ? " Compare them with next year's sales." : ""}</p>
+        <p>Past prices, not open offers. Each saved this only if the family used every visit shown. Use them as target prices for next year's sales.</p>
         ${real.length ? `<details class="deals-other">
           <summary>Show ${ended.length} past sales</summary>
           ${endedTable}
