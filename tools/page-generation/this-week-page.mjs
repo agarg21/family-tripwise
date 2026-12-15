@@ -234,7 +234,7 @@ export function thisWeekPage(items, today = easternDate()) {
         <p class="fresh-jump"><strong>By city:</strong> ${jump || "none right now"}</p>
         <p><strong>Coming up first:</strong></p>
         <ul class="fresh-upcoming">${upcoming || "<li>No verified dated items right now.</li>"}</ul>
-        <p class="fresh-jump"><strong>Shopping the sales?</strong> ${blackFridayOpen(today) ? `<a href="../deals/black-friday-family-travel-deals.html">Black Friday family travel deals, priced for a family of 4</a>` : `<a href="../deals/">Open family travel deals, checked for a family of 4</a>`}</p>
+        <p class="fresh-jump">${blackFridayOpen(today) ? `<strong>Shopping the sales?</strong> <a href="../deals/black-friday-family-travel-deals.html">Black Friday family travel deals, priced for a family of 4</a>` : `<strong>Theme park passes:</strong> <a href="../deals/">deals and pass prices we check, park by park</a>`}</p>
         <p class="fresh-jump"><strong>Christmas guides:</strong> ${[["theme-park-christmas-events-with-kids", "Theme parks"], ["new-york-city-christmas-with-kids", "NYC"], ["chicago-christmas-with-kids", "Chicago"], ["las-vegas-christmas-with-kids", "Las Vegas"], ["orlando-christmas-with-kids", "Orlando"], ["san-antonio-christmas-with-kids", "San Antonio"], ["san-diego-christmas-with-kids", "San Diego"], ["washington-dc-christmas-with-kids", "Washington DC"]].map(([slug, label]) => `<a href="../holidays/${slug}.html">${label}</a>`).join(" ")} · <a href="../holidays/holiday-hotel-prices-family-of-4.html">Holiday hotel prices</a></p>
       </section>
 ${withItems.map((d) => citySection(d, byCity(d.name))).join("\n")}

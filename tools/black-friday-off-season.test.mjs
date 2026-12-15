@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { blackFridayEnded, blackFridayOpen, blackFridayPage, blackFridaySeason, readDealChecks, spendSave } from "./page-generation/deals-pages.mjs";
+import { blackFridayPast, blackFridayOpen, blackFridayPage, blackFridaySeason, readDealChecks, spendSave } from "./page-generation/deals-pages.mjs";
 import { currentHand } from "./page-generation/resort-conditions-page.mjs";
 
 const checks = readDealChecks();
@@ -9,29 +9,50 @@ const season = blackFridaySeason();
 // A day when nothing is listed any more: the deploy was blocked from Dec 28 because this page had no figure and no photo.
 const off = "2027-01-20";
 
-test("Black Friday page off season: past savings, a photo and no open-offer wording", () => {
-  const ended = blackFridayEnded(checks, off, season);
-  assert.ok(ended.length >= 3, "the week's priced offers stay on record");
-  const html = blackFridayPage(checks.filter((c) => c.expires_on < off), off, season);
-  const lead = /<h1>[^<]*<\/h1>\s*<p>([^<]*)<\/p>/.exec(html)[1];
-  assert.ok(lead.split(/\s+/).length <= 30, lead);
-  assert.ok(lead.includes(`$${ended.at(-1).r.save} to $${ended[0].r.save}`), lead);
-  assert.match(html, /<figcaption>[^<]+\. Photo: /);
-  assert.doesNotMatch(html, /still open|open now \(|today<\/strong>|>Save ≈|all ended|Not observed|\bUSD\b/);
-  assert.equal((html.match(/<td class="bf-save">/g) ?? []).length, ended.length);
-  for (const { c, r } of ended) {
-    assert.ok(c.observed_on >= "2026-11-20" && c.observed_on <= season.cyber_monday, c.id);
-    assert.deepEqual([r.without, r.with], [spendSave(c, c.expires_on).without, spendSave(c, c.expires_on).with]);
-    // "Ended <date>" only when the offer posted its own end date.
-    const row = html.split('id="bf-ended-title"')[1].split(`href="./${c.id}.html"`)[1].split("</tr>")[0];
-    assert.match(row, c.deadline_stated === false ? /No end date posted; off our list after / : /Ended /, c.id);
+test("Black Friday page off season: past savings, a photo and no open-offer wording, this season and next", () => {
+  // The second case is next autumn with new sale dates and nothing priced yet after the sale: the last season still answers.
+  for (const [day, s] of [[off, season], ["2027-12-20", { ...season, black_friday: "2027-11-26", cyber_monday: "2027-11-29" }]]) {
+    const past = blackFridayPast(checks, day, s);
+    assert.equal(past.length, season.past_season.offers.length);
+    const html = blackFridayPage(checks.filter((c) => c.expires_on < day), day, s);
+    const lead = /<h1>[^<]*<\/h1>\s*<p>([^<]*)<\/p>/.exec(html)[1];
+    assert.ok(lead.split(/\s+/).length <= 30, lead);
+    assert.ok(lead.includes(`$${past.at(-1).save} to $${past[0].save}`), lead);
+    assert.match(html, /<figcaption>[^<]+\. Photo: /);
+    assert.doesNotMatch(html, /still open|open now \(|>Save ≈|all ended|Not observed|\bUSD\b/);
+    assert.equal((html.match(/<td class="bf-save">/g) ?? []).length, past.length);
+    const body = html.split('id="bf-ended-title"')[1];
+    for (const o of past) {
+      const row = body.split("<tr>").find((x) => x.includes(`$${o.without}</td><td>$${o.with}</td>`) && x.includes(o.c.operator));
+      assert.ok(row, o.id);
+      assert.match(row, o.end_posted === false ? /No end date posted; listed here to / : /Ended /, o.id);
+    }
   }
 });
 
-test("Ended Black Friday sales appear only after they end, never before the sale", () => {
-  assert.deepEqual(blackFridayEnded(checks, season.black_friday, season), []);
-  const day = "2026-11-30";
-  for (const { c } of blackFridayEnded(checks, day, season)) assert.ok(c.expires_on < day, c.id);
+test("Past season rows equal the deal record they came from while it still holds that week's read", () => {
+  assert.equal(season.past_season.offers[0].id, "seaworld-orlando-2027-fun-card", "the season's biggest saving stays first after its December re-read");
+  for (const o of season.past_season.offers) {
+    const c = checks.find((x) => x.id === o.id);
+    assert.ok(c, o.id);
+    assert.ok(o.read >= "2026-11-20" && o.read <= "2026-11-30" && o.ended >= o.read, o.id);
+    assert.ok((o.without - o.with) / o.without >= 0.05, o.id);
+    if (o.each) assert.ok(Math.abs(o.each * 4 - o.with) <= 1, `${o.id}: per-person price`);
+    if (c.observed_on === o.read) {
+      const r = spendSave(c, c.expires_on);
+      assert.deepEqual([o.without, o.with, o.over], [r.without, r.with, c.v2.spend_save.unit_short], o.id);
+      assert.equal(o.end_posted === false, c.deadline_stated === false, o.id);
+    }
+  }
+});
+
+test("Past rows wait until the day after they ended; with real deals open they stay in a closed section", () => {
+  for (const o of blackFridayPast(checks, "2026-11-30", season)) assert.ok(o.ended < "2026-11-30", o.id);
+  const day = "2026-12-15";
+  const html = blackFridayPage(checks, day, season);
+  assert.match(html, /open now \(/);
+  assert.match(html, /<details class="deals-other">\s*<summary>Show \d+ past sales<\/summary>/);
+  assert.equal(blackFridayOpen(day, checks), true);
   assert.equal(blackFridayOpen(off, checks.filter((c) => c.expires_on < off)), false);
 });
 

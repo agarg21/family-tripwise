@@ -11,7 +11,7 @@
     "sesame-place-san-diego-2027-silver-pass": "Chula Vista, CA",
     "sesame-place-philadelphia-2027-season-pass": "Langhorne, PA",
     "seaworld-san-antonio-2027-season-pass": "San Antonio, TX",
-    "legoland-florida-hotel-kids-tickets-39": "Winter Haven, FL", "legoland-california-annual-pass": "Carlsbad, CA", "legoland-florida-annual-pass": "Winter Haven, FL", "six-flags-great-adventure-2027-silver-pass": "Jackson, NJ", "six-flags-fiesta-texas-2027-silver-pass": "San Antonio, TX", "six-flags-great-america-2027-silver-pass": "Gurnee, IL", "great-wolf-lodge-early-black-friday-sale": "Poconos, PA and other lodges"
+    "legoland-florida-hotel-kids-tickets-39": "Winter Haven, FL", "legoland-california-annual-pass": "Carlsbad, CA", "legoland-florida-annual-pass": "Winter Haven, FL", "six-flags-great-america-gold-pass-silver-price": "Gurnee, IL (near Chicago)", "six-flags-great-adventure-gold-pass-silver-price": "Jackson, NJ", "six-flags-fiesta-texas-gold-pass-silver-price": "San Antonio, TX", "busch-gardens-williamsburg-2027-fun-card": "Williamsburg, VA", "six-flags-great-adventure-2027-silver-pass": "Jackson, NJ", "six-flags-fiesta-texas-2027-silver-pass": "San Antonio, TX", "six-flags-great-america-2027-silver-pass": "Gurnee, IL", "great-wolf-lodge-early-black-friday-sale": "Poconos, PA and other lodges"
   },
   "verdict_plain": {
     "legoland-florida-hotel-kids-tickets-39": { "for_pill": "Only for firm dates", "text": "Only if your dates are set: non-refundable" }
@@ -24,6 +24,24 @@
     "save": 324,
     "image": "images/og/black-friday.png",
     "alt": "Black Friday family travel: save about $324 for a family of 4 on a SeaWorld Orlando pass over 3 visits, tickets only, our estimate"
+  },
+  "past_season": {
+    "note": "Black Friday week results, frozen: family-of-4 figures as read Nov 20-30. 'ended' is the posted end date, or (end_posted false) the last day we listed it. Not updated when a check is re-read. Not included: SeaWorld San Diego (not read that week). Replace after the next Black Friday.",
+    "year": 2026,
+    "offers": [
+      {"id":"seaworld-orlando-2027-fun-card","read":"2026-11-28","ended":"2026-11-30","end_posted":false,"over":"3 park visits","kids":"4 and 8","each":104.99,"without":744,"with":420,"source":"docs/research/deal-checks-2026-11-28-seaworld-orlando.md"},
+      {"id":"six-flags-great-america-2027-silver-pass","read":"2026-11-28","ended":"2026-11-30","over":"2 visits at $69 tickets","kids":"6 and 8","each":69,"without":552,"with":276,"source":"deal-checks.json"},
+      {"id":"legoland-new-york-2027-season-pass","read":"2026-11-20","ended":"2026-12-02","over":"3 park visits","kids":"4 and 7","each":79,"without":548,"with":316,"source":"deal-checks.json"},
+      {"id":"legoland-california-annual-pass","read":"2026-11-27","ended":"2026-11-29","over":"3 park visits","kids":"4 and 7","each":139,"without":768,"with":556,"source":"deal-checks.json"},
+      {"id":"busch-gardens-tampa-2027-fun-card","read":"2026-11-27","ended":"2026-11-27","end_posted":false,"over":"2 park days","kids":"4 and 8","each":94.99,"without":576,"with":380,"source":"docs/research/deal-checks-2026-11-27-busch-gardens.md"},
+      {"id":"legoland-florida-annual-pass","read":"2026-11-27","ended":"2026-11-29","over":"3 park visits","kids":"4 and 7","each":99,"without":588,"with":396,"source":"deal-checks.json"},
+      {"id":"sesame-place-philadelphia-2027-season-pass","read":"2026-11-20","ended":"2026-11-27","end_posted":false,"over":"7 park visits","kids":"3 and 6","each":119.25,"without":624,"with":477,"source":"deal-checks.json"},
+      {"id":"busch-gardens-williamsburg-2027-fun-card","read":"2026-11-20","ended":"2026-11-26","end_posted":false,"over":"4 park days","kids":"4 and 8","each":113.99,"without":600,"with":456,"source":"docs/research/deal-checks-2026-11-20-busch-gardens-williamsburg.md"},
+      {"id":"sesame-place-san-diego-2027-silver-pass","read":"2026-11-29","ended":"2026-11-30","end_posted":false,"over":"3 park visits","kids":"3 and 5","each":121.5,"without":600,"with":486,"source":"deal-checks.json"},
+      {"id":"seaworld-san-antonio-2027-season-pass","read":"2026-11-29","ended":"2026-11-30","end_posted":false,"over":"3 park visits","kids":"6 and 9","each":91.99,"without":472,"with":368,"source":"deal-checks.json"},
+      {"id":"six-flags-fiesta-texas-2027-silver-pass","read":"2026-11-28","ended":"2026-11-30","over":"2 visits at $45 tickets","kids":"5 and 8","each":69,"without":360,"with":276,"source":"deal-checks.json"},
+      {"id":"six-flags-great-adventure-2027-silver-pass","read":"2026-11-28","ended":"2026-11-30","over":"2 visits at $49 tickets","kids":"5 and 8","each":79,"without":392,"with":316,"source":"deal-checks.json"}
+    ]
   },
   "unconfirmed": [
     {
