@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-15 transactions=11
-run: none
+run: {id: 2026-12-15T17:04Z, started_at: 2026-12-15T17:04Z}
 last_public_release: c4d34376 12-15 Washington DC Christmas page: two ice rinks, Dec 24/25 cards with costs, Folger hours (live); before: 1a573ec6 San Diego Christmas page
 active: none
 
