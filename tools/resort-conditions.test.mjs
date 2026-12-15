@@ -1035,7 +1035,9 @@ test("the kids table never says Not listed beside a ticket or lesson price the s
   for (const [slug, label, price] of [["jay-peak", "Lessons", "from $219"], ["jay-peak", "Kids&#39; tickets", "$102"], ["mt-bachelor", "Lessons", "from $199"], ["timberline", "Kids&#39; tickets", "6 and under free"], ["snowbird", "Kids&#39; tickets", "from $117"], ["wolf-creek", "Lessons", "from $119"]]) {
     assert.ok(row(slug, label).includes(price), `${slug} ${label}: ${row(slug, label)}`);
   }
-  const windham = visible(resortPage("windham", data, "2026-12-15"));
+  delete process.env.NO_RESORT_RESEARCH; // Windham's ticket facts live in its research file
+  let windham;
+  try { windham = visible(resortPage("windham", data, "2026-12-15")); } finally { process.env.NO_RESORT_RESEARCH = "1"; }
   assert.match(windham, /Adult\s*Varies by date/);
   assert.match(windham, /Kid 6 and under; ages 7\+ vary by date/);
 });
