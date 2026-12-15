@@ -41,18 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "lc0db4161b0c0": "2026-12-15T23:00Z",
-    "t21fd075146c0": "2026-12-15T23:00Z",
-    "lb519f66ea93f": "2026-12-15T23:00Z",
-    "t0069377666f2": "2026-12-15T23:00Z",
-    "la3e0b1c64010": "2026-12-15T23:00Z",
-    "te6a306e95776": "2026-12-15T23:00Z",
-    "l19c2a222b833": "2026-12-15T23:00Z",
-    "t1f5b6467bbe7": "2026-12-15T23:00Z",
-    "l20e8aa6029fb": "2026-12-15T23:00Z",
-    "t59a18c582ab1": "2026-12-15T23:00Z",
-    "la8e9631b7c87": "2026-12-15T23:00Z",
-    "te72cca9df294": "2026-12-15T23:00Z",
     "l12a85ea64134": "2026-12-16T03:00Z",
     "tf9bdc8704fa0": "2026-12-16T03:00Z",
     "l2b16ca34cfce": "2026-12-16T03:00Z",
@@ -426,9 +414,12 @@
     "l28a2da8817c0": "2026-12-20T22:00Z",
     "t969feeaef40b": "2026-12-20T22:00Z",
     "l1a5f7be9c8bc": "2026-12-20T22:00Z",
-    "t536577f4efe1": "2026-12-20T22:00Z"
+    "t536577f4efe1": "2026-12-20T22:00Z",
+    "lf715d30cc1e3": "2026-12-20T23:00Z",
+    "t61a74875fdb8": "2026-12-20T23:00Z"
   },
   "recent": [
+    {"k":"f715d30cc1e3","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/things-to-do-in-january-chicago-2027/","h":"Hello 2027: here are the best things to do in Chicago this January","p":"2026-12-15T23:03Z","fs":"2026-12-15T23:05Z","t":"2026-12-15T23:03Z","s":7,"g":{"fit":["city:Chicago","topic:fireworks,new year's eve"],"novelty":["new","first","published<24h"],"actionable":["date:new year's eve"]},"f":"t-a0d18486fc","pr":"normal"},
     {"k":"8e62f4e503aa","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/visit-holland-michigan-from-chicago-winter-trip/","h":"This $28 winter train from Chicago takes you to a storybook Dutch town on Lake Michigan—with a 250-year-old windmill wi…","p":"2026-12-15T21:57Z","fs":"2026-12-15T22:04Z","t":"2026-12-15T21:57Z","s":5,"g":{"fit":["city:Chicago","topic:snow,christmas market"],"novelty":["published<24h"],"actionable":["price:$2"]}},
     {"k":"28a2da8817c0","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/chance-the-rapper-hosts-bike-giveaway-for-englewood-students/","h":"Chance the Rapper hosts bike giveaway for Englewood students","p":"2026-12-15T21:52Z","fs":"2026-12-15T22:04Z","t":"2026-12-15T21:52Z","s":4,"g":{"fit":["city:Chicago","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"1a5f7be9c8bc","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/15/more-than-2100-central-florida-angels-begin-receiving-holiday-gifts/","h":"More than 2,100 Central Florida 'Angels' begin receiving holiday gifts","p":"2026-12-15T21:29Z","fs":"2026-12-15T22:04Z","t":"2026-12-15T21:29Z","s":8,"g":{"fit":["city:Orlando","family:families","topic:holiday"],"novelty":["this year","published<24h"],"actionable":[]},"f":"t-6867fb6327","pr":"normal"},
