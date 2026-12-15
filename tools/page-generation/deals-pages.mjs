@@ -1079,6 +1079,21 @@ export const blackFridayUrl = "https://familytripwise.com/deals/black-friday-fam
 export const blackFridaySeason = () => JSON.parse(readFileSync(new URL("./black-friday.json", import.meta.url), "utf8"));
 const shortDate = (iso) => longDate(iso).replace(/, \d{4}$/, "");
 
+/** Priced offers read in Black Friday week (the 7 days before it, to Cyber Monday) that have since ended, biggest saving
+ * first. Their records keep the prices of that week, so the page can still say what the sales were worth once none is
+ * open. A check re-read later carries newer prices and leaves this list. */
+export function blackFridayEnded(checks, today, season) {
+  if (today <= season.black_friday) return [];
+  const from = new Date(Date.parse(`${season.black_friday}T00:00:00Z`) - 7 * 864e5).toISOString().slice(0, 10);
+  return checks
+    .filter((c) => isEnded(c, today) && c.observed_on >= from && c.observed_on <= season.cyber_monday && isRealDeal(c, c.expires_on))
+    .map((c) => ({ c, r: spendSave(c, c.expires_on) }))
+    .sort((a, b) => b.r.save - a.r.save || a.c.id.localeCompare(b.c.id));
+}
+
+/** True while a priced real deal is open, so links elsewhere do not send parents to a finished sale. */
+export const blackFridayOpen = (today = easternDate(), checks = readDealChecks()) => currentChecks(checks, today).some((c) => isRealDeal(c, today));
+
 export function blackFridayPage(checks, today = easternDate(), season = blackFridaySeason()) {
   const problems = validateDealChecks(checks, { today });
   if (problems.length) throw new Error(`deal-checks.json is not publishable:\n${problems.join("\n")}`);
@@ -1093,6 +1108,8 @@ export function blackFridayPage(checks, today = easternDate(), season = blackFri
   const real = current.filter((c) => isRealDeal(c, today)).sort((a, b) => saving(b) - saving(a) || a.id.localeCompare(b.id));
   const unpricedSales = current.filter((c) => c.black_friday_offer && !isRealDeal(c, today));
   const beforeSale = today <= season.black_friday;
+  const ended = blackFridayEnded(checks, today, season);
+  const saleYear = season.black_friday.slice(0, 4);
   // Counted over the offers on this page only, and stated only while they bear it out.
   const noEndDate = real.filter((c) => c.deadline_stated === false && !c.v2.saver_flag).length;
   const mayEndEarly = real.filter((c) => c.v2.saver_flag).map((c) => `${c.operator} ${c.v2.saver_flag.replace(/^May/, "may")}.`).join(" ");
@@ -1108,7 +1125,9 @@ export function blackFridayPage(checks, today = easternDate(), season = blackFri
   // One lead: the top saving with both sides, then the buy-or-wait answer. It says only what the offer pages show.
   const lead = beforeSale
     ? (real.length ? `Biggest saving: ≈\u00a0${usd(saving(real[0]))} for a family of 4 on a ${real[0].operator} ${topIsPass ? "pass" : "offer"} (${usd(topSides.without)} without, ${usd(topSides.with)} with${topIsPass ? `, ${real[0].v2.spend_save.unit_short.replace(/^(\d+) park /, "$1 ")}` : ""}; estimate). No offer we read promises deeper Black Friday cuts.` : `Black Friday is ${shortDate(season.black_friday)}. No open offer we checked can be priced as a real saving today.`)
-    : `Black Friday has passed.${real.length ? " These offers are still open, each priced in dollars for a family of 4." : ""}`;
+    : real.length ? "Black Friday has passed. These offers are still open, each priced in dollars for a family of 4."
+    : ended.length ? `Black Friday has passed, and no offer we can price is open today. ${ended.every(({ c }) => c.category === "Theme park pass") ? "Theme park pass sales" : "Sales"} that week saved a family of 4 about ${usd(ended.at(-1).r.save)} to ${usd(ended[0].r.save)} (estimates).`
+    : "Black Friday has passed.";
   const soonest = real.filter((c) => c.deadline_stated !== false).sort((a, b) => a.expires_on.localeCompare(b.expires_on))[0];
   // The soonest line names a priced offer; unpriced sales with an earlier posted deadline are counted, not hidden
   // (Dec 1: three had Dec 1 deadlines). Unconfirmed rows count only with a posted deadline: list_until alone is our listing horizon.
@@ -1165,6 +1184,17 @@ export function blackFridayPage(checks, today = easternDate(), season = blackFri
     return `<tr id="${e(c.id)}"><th scope="row"><a href="./${e(c.id)}.html">${e(c.operator)}</a><small>${facts}</small><small class="bf-verdict">${line([verdict(c, r), perVisit(c, r)])}</small><small>${fine}</small></th><td>${e(usd(r.without))}</td><td>${e(usd(r.with))}</td><td class="bf-save">${e(usd(r.save))} <small>(${r.save_pct}%)</small></td></tr>`;
   }).join("");
   const unpricedCount = unpricedSales.length + unconfirmed.length;
+  // Ended offers: dated past prices, never worded as open. `expires_on` is the offer's own end only when it posted one.
+  const endedOn = (c) => `${c.deadline_stated === false ? "Last listed" : "Ended"} ${mon(c.expires_on)}`;
+  const endedSavers = ended.slice(0, 3).map(({ c, r }) => `<li class="saver"><a class="saver-name" href="./${e(c.id)}.html">${e(c.operator)}</a> <span class="saver-meta">${e([season.places?.[c.id], c.category].filter(Boolean).join(" · "))}</span> <span class="saver-save">Saved ≈ ${e(usd(r.save))} <small>(${r.save_pct}%)</small> <small class="saver-over">over ${e(c.v2.spend_save.unit_short)}, ${e(ages(r).replace("aged ", ""))}</small></span> <span class="saver-sides">Without the offer ≈\u00a0${e(usd(r.without))} · with it ≈\u00a0${e(usd(r.with))}</span> <span class="saver-call">${e(endedOn(c))}</span> <span class="saver-checked">Prices read ${e(mon(c.observed_on))}.</span></li>`).join("");
+  const endedRows = ended.map(({ c, r }) => `<tr><th scope="row"><a href="./${e(c.id)}.html">${e(c.operator)}</a><small>${[season.places?.[c.id], c.v2.spend_save.unit_short, ages(r).replace("aged ", "")].filter(Boolean).map((x) => e(x)).join(" · ")}</small><small>${e(endedOn(c))} · prices read ${e(mon(c.observed_on))}</small></th><td>${e(usd(r.without))}</td><td>${e(usd(r.with))}</td><td class="bf-save">${e(usd(r.save))} <small>(${r.save_pct}%)</small></td></tr>`).join("");
+  const endedTable = `<div class="table-wrap">
+          <table class="bf-table">
+            <caption>Estimates for 2 adults and 2 kids, biggest saving first, at the prices we read that week. Tax, fees, parking and travel not counted.</caption>
+            <thead><tr><th scope="col">Ended offer</th><th scope="col">Without</th><th scope="col">With</th><th scope="col">Saved</th></tr></thead>
+            <tbody>${endedRows}</tbody>
+          </table>
+        </div>`;
   const body = `    <main id="main" class="bf-page">
       <section class="page-hero">
         <div class="container">
@@ -1180,6 +1210,12 @@ ${savers ? `      <section id="deals-answer" class="container answer-box deals-s
         <ul class="savers" role="list">${savers}</ul>${littleKids.length === 2 ? `
         <p class="bf-soonest"><strong>Kids under 6?</strong> <a href="#${e(littleKids[0].id)}">${e(littleKids[0].operator.replace(/ Resort$/, ""))}</a>, aimed at ages 2 to 12, saves ≈\u00a0${e(usd(saving(littleKids[0])))} over ${e(littleKids[0].v2.spend_save.unit_short.replace(/^(\d+) park /, "$1 "))}. <a href="#${e(littleKids[1].id)}">${e(littleKids[1].operator)}</a>, built around Sesame Street, saves ≈\u00a0${e(usd(saving(littleKids[1])))} over ${e(littleKids[1].v2.spend_save.unit_short.replace(/^(\d+) park /, "$1 "))}.</p>` : ""}${soonest ? `
         <p class="bf-soonest"><strong>Earliest posted deadline:</strong> <a href="./${e(soonest.id)}.html">${e(soonest.operator)}</a>, book by ${e(shortDate(soonest.expires_on))}.${soonerLine}</p>` : ""}
+      </section>
+` : endedSavers ? `      <section id="deals-answer" class="container answer-box deals-savers" aria-label="Biggest savings last Black Friday">
+        <p class="savers-title"><strong>Biggest savings of Black Friday ${saleYear}, now ended</strong></p>
+        <p class="savers-note">Estimates for 2 adults and 2 kids, against the cheapest tickets we saw for the same visits. A pass saved this only if you used every visit.</p>
+        <ul class="savers" role="list">${endedSavers}</ul>
+        <p class="bf-soonest"><strong>Want something open now?</strong> See <a href="./">all open family deals</a>.</p>
       </section>
 ` : `      <section id="deals-answer" class="container answer-box" aria-label="Biggest savings">
         <p>No open offer we checked saves a family of 4 at least ${REAL_DEAL_MIN_PCT}% today. Offers appear here once we can price them.</p>
@@ -1202,6 +1238,14 @@ ${waitRisk ? `          <li><strong>Waiting can cost you.</strong> ${e(waitRisk)
             <tbody>${rows}</tbody>
           </table>
         </div>
+      </section>
+` : ""}${endedRows ? `      <section class="container page-section" aria-labelledby="bf-ended-title">
+        <h2 id="bf-ended-title">What Black Friday ${saleYear} sales saved (${ended.length}, all ended)</h2>
+        <p>You can't buy these now. Use them to judge next year's sales: each saved only if the family used every visit shown.</p>
+        ${real.length ? `<details class="deals-other">
+          <summary>Show the ${ended.length} ended sales</summary>
+          ${endedTable}
+        </details>` : endedTable}
       </section>
 ` : ""}      <section class="container page-section" aria-labelledby="bf-check-title">
         <h2 id="bf-check-title">How to check any Black Friday travel deal</h2>
@@ -1243,7 +1287,8 @@ ${u.deadline ? `            <p class="deal-deadline"><strong>Deadline:</strong> 
   });
   // The banner shows the biggest priced saving on this page; with no photo available the page simply has none.
   const banner = (season.banner_checks ?? []).map((id) => real.find((c) => c.id === id));
-  const pick = [...banner, ...real].find((c) => c?.v2?.hero_image && imageLock[c.v2.hero_image.slug]);
+  // Off season the photo comes from the biggest ended saving.
+  const pick = [...banner, ...real, ...ended.map(({ c }) => c)].find((c) => c?.v2?.hero_image && imageLock[c.v2.hero_image.slug]);
   if (!pick) return html;
   const img = imageLock[pick.v2.hero_image.slug];
   return placeSitePageHero(html, blackFridayPath, `<img src="../${e(img.path)}" alt="${e(pick.v2.hero_image.alt)}" width="${img.width}" height="${img.height}" loading="eager" fetchpriority="high" decoding="async">

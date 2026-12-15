@@ -250,6 +250,8 @@
         {
           "label": "Childcare",
           "text": "Mount Snow Child Care takes 18 months to 4 years, Friday to Sunday plus Dec 26-31, 2026 and Feb 15-18, 2027 (the page omits the years; closed Christmas Day); reserve ahead. Drop-off 8:30 to 10 a.m., pick-up by 4:30 p.m.",
+          "until": "2026-12-31",
+          "after": "Mount Snow Child Care takes 18 months to 4 years, Friday to Sunday plus Feb 15-18, 2027 (the page omits the year); reserve ahead. Drop-off 8:30 to 10 a.m., pick-up by 4:30 p.m.",
           "source": "childcare"
         },
         {

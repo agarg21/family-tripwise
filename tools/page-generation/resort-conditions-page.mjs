@@ -137,7 +137,7 @@ export function validateResort(r) {
   if ((r.prices ?? []).length && !r.price_basis) errors.push("missing price_basis");
   if (!r.cams?.length) errors.push("cams");
   for (const k of ["name", "town", "drive", "subhead", "unpriced", "status_note", "price_heading", "price_meta"]) if (hasPrice(r[k])) errors.push(`${k} holds a price`);
-  for (const p of r.plan ?? []) { if (p.until !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(p.until)) errors.push(`plan ${p.label}: until must be an ISO date`); if (p.replaces !== undefined && p.replaces !== "kids_ski_free") errors.push(`plan ${p.label}: replaces`); if (hasPrice(p.text)) errors.push(`plan ${p.label} holds a price`); if (!r.sources[p.source]) errors.push(`plan ${p.label}: source`); }
+  for (const p of r.plan ?? []) { if (p.until !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(p.until)) errors.push(`plan ${p.label}: until must be an ISO date`); if (p.after !== undefined && (!p.after || !p.until || hasPrice(p.after))) errors.push(`plan ${p.label}: after needs until and holds no price`); if (p.replaces !== undefined && p.replaces !== "kids_ski_free") errors.push(`plan ${p.label}: replaces`); if (hasPrice(p.text)) errors.push(`plan ${p.label} holds a price`); if (!r.sources[p.source]) errors.push(`plan ${p.label}: source`); }
   for (const p of r.prices ?? []) if (!hasPrice(p.value) || !r.sources[p.source]) errors.push(`price ${p.label}`);
   // Optional first-screen cost cue (persona P2, repeat): a sum already in prices, labelled estimate and dated.
   // Owner D65 (11-30): per-adult and per-kid prices, not family sums; a sum would still need the word estimate.
@@ -229,9 +229,10 @@ export function forecastHtml(f, r, now = new Date()) {
 
 // A hand plan line with a dated deadline ("book by November 30") carries `until` and leaves every page and
 // the /ski/ hub tags the day after (Winter Park Kids Ski Free showed "book by November 30" on Dec 1).
+// With `after`, the line stays and changes to that text the day after `until` (Mount Snow childcare holiday dates).
 // A backup line may be { text, until, after }: from the day after `until` the `after` text replaces it, so a planned
 // opening never stands once its date has passed (rollover rehearsal 12-15, Windham tubing).
-export const currentHand = (h, today) => (h?.plan ? { ...h, plan: h.plan.filter((p) => !p.until || p.until >= today), ...(h.backup ? { backup: h.backup.map((b) => (typeof b === "string" ? b : b.until >= today ? b.text : b.after)) } : {}) } : h);
+export const currentHand = (h, today) => (h?.plan ? { ...h, plan: h.plan.filter((p) => !p.until || p.until >= today || p.after).map((p) => (p.after && p.until < today ? { ...p, text: p.after } : p)), ...(h.backup ? { backup: h.backup.map((b) => (typeof b === "string" ? b : b.until >= today ? b.text : b.after)) } : {}) } : h);
 /** The day a record's prices were read: `prices_read` when they were re-read after the rest of its facts. */
 export const pricesRead = (r) => r.prices_read ?? r.observed_on;
 const nextTubing = (t, today) => t.blocks.find(([, end]) => end >= today);
