@@ -41,16 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "ld742445e1e38": "2026-12-15T19:00Z",
-    "tdfe1578da238": "2026-12-15T19:00Z",
-    "lc95559daef89": "2026-12-15T19:00Z",
-    "t170830481232": "2026-12-15T19:00Z",
-    "l869aaf1e9044": "2026-12-15T19:00Z",
-    "t5f7bc26e440f": "2026-12-15T19:00Z",
-    "l997b1864540b": "2026-12-15T19:00Z",
-    "t9637c780a657": "2026-12-15T19:00Z",
-    "lff5cf388879a": "2026-12-15T19:00Z",
-    "t00aab8e6e3ef": "2026-12-15T19:00Z",
     "lb381d8e0c4f7": "2026-12-15T21:00Z",
     "t45683d08dcec": "2026-12-15T21:00Z",
     "le66b728bda44": "2026-12-15T21:00Z",
@@ -428,9 +418,14 @@
     "l4f133bc247be": "2026-12-20T18:00Z",
     "t5447d40c9ef6": "2026-12-20T18:00Z",
     "lc4fa1c5d755d": "2026-12-20T18:00Z",
-    "tef099c7747f5": "2026-12-20T18:00Z"
+    "tef099c7747f5": "2026-12-20T18:00Z",
+    "l91425f822724": "2026-12-20T19:00Z",
+    "t04d9f50fcb57": "2026-12-20T19:00Z",
+    "lff60a03077af": "2026-12-20T19:00Z",
+    "t155a37b1fcee": "2026-12-20T19:00Z"
   },
   "recent": [
+    {"k":"ff60a03077af","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/bus-carrying-21-windcrest-elementary-students-collides-car-villa-road-montgomery-northeast-isd-school-collision-neisd/273-14b10a76-05b5-4cae-9a4b-b0a732c67125","h":"Bus carrying 21 Windcrest Elementary students collides with car; no EMS transports reported","p":"2026-12-15T18:30Z","fs":"2026-12-15T19:04Z","t":"2026-12-15T18:30Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","family:parents"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"d4e7778a5bc8","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/central-florida-zoo-botanical-gardens-extends-asian-lantern-festival-through-feb-14/3FFPEWKMVRASVJJDCPKK4YTR3E/","h":"Central Florida Zoo & Botanical Gardens extends Asian Lantern Festival through Feb. 14","p":"2026-12-15T17:21Z","fs":"2026-12-15T18:04Z","t":"2026-12-15T17:21Z","s":8,"g":{"fit":["city:Orlando","topic:zoo,festival"],"novelty":["new","published<24h"],"actionable":["date:feb. 14","place:central florida zoo"]},"e":["central florida zoo","botanical gardens"],"f":"t-f9038e2dce","pr":"normal"},
     {"k":"c4fa1c5d755d","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/food-drink/flavor/these-eight-san-antonio-restaurants-are-serving-up-christmas-feasts/","h":"These eight San Antonio restaurants are serving up Christmas feasts","p":"2026-12-15T17:14Z","fs":"2026-12-15T18:04Z","t":"2026-12-15T17:14Z","s":7,"g":{"fit":["city:San Antonio","topic:christmas,holiday"],"novelty":["first","published<24h"],"actionable":["date:christmas eve"]},"f":"t-7a354f732d","pr":"normal"},
     {"k":"d13931bff15f","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/15/parents-plan-rally-outside-northside-isd-office-before-board-meeting/","h":"Parents plan rally outside Northside ISD office before board meeting","p":"2026-12-15T16:55Z","fs":"2026-12-15T18:04Z","t":"2026-12-15T16:55Z","s":4,"g":{"fit":["city:San Antonio (local outlet)","family:parents"],"novelty":["published<24h"],"actionable":["date:tonight"]}},
@@ -458,10 +453,9 @@
     {"k":"c1da9c8affdd","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/seuss-enterprises-donates-salvation-army-toys/","h":"Grinch saves Christmas for Salvation Army in San Diego","p":"2026-12-15T01:23Z","fs":"2026-12-15T05:04Z","t":"2026-12-15T01:23Z","s":6,"g":{"fit":["city:San Diego","family:children","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"60eb9dd19441","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/how-to-save-health-beauty-products-holiday-season/74702053","h":"How to save on health and beauty products this holiday season","p":"2026-12-15T00:31Z","fs":"2026-12-15T05:04Z","t":"2026-12-15T00:31Z","s":3,"g":{"fit":["city:Orlando (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"05e0b9afb859","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/sports/bears-report/chicago-bears-fans-can-now-rock-cheese-grater-hats-with-their-dogs/","h":"Chicago Bears fans can now rock cheese grater hats with their dogs","p":"2026-12-15T00:08Z","fs":"2026-12-15T05:04Z","t":"2026-12-15T00:08Z","s":4,"g":{"fit":["city:Chicago","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"91425f822724","c":"New York City","o":"mommypoppins.com","n":"Mommy Poppins","u":"https://mommypoppins.com/new-york-city-kids/christmashanukkah/christmas-attractions-in-nyc-rated-whats-actually-worth-it","h":"Christmas Attractions in NYC, Rated: What's Actually Worth It with Kids","p":"2026-12-15T00:00Z","fs":"2026-12-15T19:04Z","t":"2026-12-15T00:00Z","s":8,"g":{"fit":["city:New York City","family:kids","topic:christmas"],"novelty":["new","published<24h"],"actionable":[]},"f":"t-2eb461e2dc","pr":"normal"},
     {"k":"2bc90bc48a66","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego/ronald-mcdonald-house-toy-drive/","h":"Ronald McDonald House San Diego aims for 10,000 toys","p":"2026-12-14T23:54Z","fs":"2026-12-15T00:04Z","t":"2026-12-14T23:54Z","s":4,"g":{"fit":["city:San Diego","family:families"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"582df0af12a6","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/free-things-to-do-at-macys-herald-square/","h":"All the free festive things to do, workshops & events at Macy's Herald Square this holiday season, with dates for your…","p":"2026-12-14T23:14Z","fs":"2026-12-15T00:04Z","t":"2026-12-14T23:14Z","s":5,"g":{"fit":["city:New York City (local outlet)","topic:holiday,santa"],"novelty":["published<24h"],"actionable":["place:macy's herald square","price:free"]},"b":["packed"],"e":["macy's herald square"],"f":"t-dfbf319ec8","pr":"normal"},
-    {"k":"41837e0506f1","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/download-the-kens-5-app-for-free-live-tv-podcasts-and-more-on-your-smart-tv-this-holiday-season/273-7b2eac5e-9171-44da-a65d-d44d776b15c3","h":"Download the KENS 5 app for free live TV, podcasts, and more on your smart TV this holiday season","p":"2026-12-14T22:25Z","fs":"2026-12-14T23:04Z","t":"2026-12-14T22:25Z","s":4,"g":{"fit":["city:San Antonio (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":["price:free"]}},
-    {"k":"7b235994855d","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/child-like-sex-doll-possession-medina-county-texas-arizona-james-william-clark/273-d293bff1-3ce9-41af-944c-baef4b6988cd","h":"Almost a dozen child-like sex dolls found in possession of registered sex offender living in Medina County, officials s…","p":"2026-12-14T22:13Z","fs":"2026-12-14T23:04Z","t":"2026-12-14T22:13Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","family:child"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"246a5de79025","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego/coastal-christmas-del-mar-fairgrounds/","h":"Holiday attraction featuring 'Christmas on the coast' opens in Del Mar","p":"2026-12-14T22:05Z","fs":"2026-12-14T23:04Z","t":"2026-12-14T22:05Z","s":9,"g":{"fit":["city:San Diego","family:kids'","topic:holiday,christmas,lights"],"novelty":["opens","returning","published<24h"],"actionable":["place:spectacular"]},"e":["spectacular"],"f":"t-7a1792623b","pr":"normal"}
+    {"k":"41837e0506f1","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/download-the-kens-5-app-for-free-live-tv-podcasts-and-more-on-your-smart-tv-this-holiday-season/273-7b2eac5e-9171-44da-a65d-d44d776b15c3","h":"Download the KENS 5 app for free live TV, podcasts, and more on your smart TV this holiday season","p":"2026-12-14T22:25Z","fs":"2026-12-14T23:04Z","t":"2026-12-14T22:25Z","s":4,"g":{"fit":["city:San Antonio (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":["price:free"]}}
   ]
 }
