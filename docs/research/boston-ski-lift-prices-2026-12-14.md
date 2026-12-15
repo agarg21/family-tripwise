@@ -16,3 +16,11 @@ QUEUE G16, holiday calendar row 12 (/ski/skiing-near-boston-with-kids.html). The
 | Ski NH Passport | skinh.com/passport-rules-regulations | $59 per child; same blackouts; not valid for Pats Peak's Saturday-night Pay-One-Price | Same |
 
 Not read: skinashoba.com/shop/ (permission not granted, no retry). Opening status of each hill not checked.
+
+Further details from the same Dec 14 reads, used on the page:
+- Wachusett rates page: sessions morning 8-11:30 (weekday 9-12), day to 3:30, afternoon 12-3:30, evening 4-7, twilight 7-9:30; holiday periods Dec 24-Jan 3, Jan 18, Feb 13-21. Saturday twilight for 4: 2x58+52+25 = $193. The "Dec. 25-Mar. 6" footnote sits on the weekday table; what it limits is unclear, so the page repeats it. Surface lifts $18 per session, all ages, no day limit stated.
+- Wachusett tickets page: "orders are not refundable"; snow guarantee: bring the ticket "within the first hour of purchase" for credit "for a future visit". Polar Kids: "Must be able to use the bathroom independently"; online booking required, no walk-ins.
+- Wachusett rentals page: adults $51, 6-12 $41, 5 and under $20, helmet $14, but headed "26/27 Rates & Information Coming Soon": not used (may be last season's).
+- Pats Peak: weekend and holiday tickets "MUST BE PURCHASED in Advance Online". Teddy Bears: online only; weekends, Christmas vacation, MLK Monday, MA and NH vacation weeks. Cub's Club: must be potty trained. Rentals page: $52/day ages 6+, $42/day 5 and under, helmet $14; for 4: 3x52+42 = $198.
+- Blue Hills tubing: "90-minute sessions". No rental price page found by search.
+- Nashoba rentals page: $48 ($38 for 5 and under), but it describes spring hours: not used (undated).

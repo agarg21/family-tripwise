@@ -101,7 +101,7 @@ test("Rhea picks 12-14 row 2: NYC kids' lessons table shows dated lesson prices 
 test("G16 row 12: Boston family-of-4 totals match the posted ticket prices and hide after 30 days", () => {
   const data = skiData();
   const on = visible(skiPage("boston", data, "2026-12-14"));
-  const totals = { "Blue Hills": 3 * 62 + 30, Nashoba: 3 * 80 + 39, Wachusett: 2 * 75 + 70 + 25, "Pats Peak": 2 * 105 + 95 + 24, "Pats Peak Mon–Thu": 2 * 76 + 66 };
+  const totals = { "Blue Hills": 3 * 62 + 30, Nashoba: 3 * 80 + 39, Wachusett: 2 * 75 + 70 + 25, "Wachusett twilight": 2 * 58 + 52 + 25, "Pats Peak": 2 * 105 + 95 + 24, "Pats Peak Mon–Thu": 2 * 76 + 66 };
   for (const [hill, sum] of Object.entries(totals)) assert.ok(on.includes(`$${sum}`), `${hill}: $${sum}`);
   assert.doesNotMatch(on, /not posted yet/);
   const late = visible(skiPage("boston", data, "2027-01-14"));

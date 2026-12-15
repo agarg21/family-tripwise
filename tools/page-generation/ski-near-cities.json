@@ -558,11 +558,11 @@
       "hero_slug": "wachusett-mountain-center",
       "hero_alt": "Skiers on the beginner slope in front of the base lodge at Wachusett Mountain on a sunny winter day, a chairlift on the left",
       "hero_place": "The base lodge at Wachusett Mountain, Princeton, Massachusetts, February 2007.",
-      "subhead": "Family-of-4 ticket costs, kids' lesson ages and prices, and free-kid rules for Blue Hills, Nashoba Valley, Wachusett and Pats Peak, from each hill's own page.",
+      "subhead": "Family-of-4 ticket costs, kids' lesson ages and prices, and free-kid rules for Blue Hills, Nashoba Valley, Wachusett and Pats Peak.",
       "answer": {
-        "label": "Cheapest Saturday we could price for 4: Blue Hills",
+        "label": "Cheapest daytime Saturday for 4, full-mountain tickets: Blue Hills",
         "figure": "$216",
-        "basis": "Half-day lift tickets: $62 per adult, $62 age 8, $30 age 5. Estimate, rentals extra, read Dec 14.",
+        "basis": "Half day: $62 per adult, $62 age 8, $30 age 5. Estimate, rentals extra, read Dec 14.",
         "hill": "blue-hills"
       },
       "bullets": [
@@ -572,9 +572,9 @@
           "text": "Monday to Thursday outside holidays; $24 on Fridays, weekends and holidays"
         },
         {
-          "label": "Near the city",
-          "hill": "blue-hills",
-          "text": "Canton, \"the closest ski area in Metro Boston,\" the hill says"
+          "label": "Just starting",
+          "hill": "wachusett",
+          "text": "surface-lift tickets are $18 each per session, any age, sold at the mountain only"
         },
         {
           "label": "4th and 5th graders",
@@ -584,10 +584,17 @@
         {
           "label": "First lesson, ages 4 to 8",
           "hill": "wachusett",
-          "text": "90 minutes with a 4-hour lift ticket: $139 weekends, $129 weekdays"
+          "text": "90 minutes with a 4-hour lift ticket, $139 on weekends; booking wasn't open when we read it Dec 14"
         }
       ],
       "picks": [
+        {
+          "label": "Kids 5 and 8, first lesson",
+          "ids": [
+            "wachusett"
+          ],
+          "why": "Polar Kids takes ages 4 to 8: 90 minutes with a 4-hour lift ticket. Book online only; its page said reservations were coming soon."
+        },
         {
           "label": "5 and under, on a weekday",
           "ids": [
@@ -603,18 +610,11 @@
           "why": "Tiny Tracks: a 30-minute private lesson with lift pass and ski rental included (price not shown)."
         },
         {
-          "label": "First lesson, ages 4 to 8",
-          "ids": [
-            "wachusett"
-          ],
-          "why": "Polar Kids: 90 minutes with a 4-hour lift ticket. Book online only; its page said reservations were coming soon."
-        },
-        {
-          "label": "Cheapest Saturday we could price",
+          "label": "Cheapest daytime Saturday, full mountain",
           "ids": [
             "blue-hills"
           ],
-          "why": "$216 for a half day for the four of you, against $245 for a morning at Wachusett and $329 for a full day at Pats Peak.",
+          "why": "$216 for a 4-hour half day for the four of you, against $245 for a 3.5-hour morning at Wachusett. Later and cheaper: Wachusett's 7 to 9:30 p.m. twilight session is $193 from Dec 25. Nashoba's page doesn't say which days its $279 covers.",
           "price_pick": true
         },
         {
@@ -640,9 +640,9 @@
           "where": "Canton, MA · about 10 miles in a straight line from Boston",
           "getting_there": "Drive; the pages we read give no transit option.",
           "kids": [
+            "Group lessons from age 4; ages 4–6 stay on surface lifts",
             "Tiny Tracks, ages 2–4: a 30-minute private lesson with lift pass and ski rental included",
-            "Group lessons for ages 4–6 run on surface lifts only; ages 7 and up have their own groups",
-            "Every lesson also needs an RFID pass bought separately, the lessons page says",
+            "The lessons page says every lesson also needs a reloadable (RFID) lift pass, bought separately; ask about Tiny Tracks, which lists a lift pass as included",
             "Tubing is due back for 2026–27 in 90-minute sessions; riders must be over 42 inches (prices coming soon)"
           ],
           "price_rows": [
@@ -785,7 +785,7 @@
             "Twilight sessions, 7 to 9:30 p.m., run Dec 25, 2026 to Mar 13, 2027",
             "If you don't like the snow, bring your ticket to Customer Service within an hour of buying it for a credit toward a future visit"
           ],
-          "price_note": "Saturday morning for 4: 2 × $75 + $70 + $25 = $245. Buying online by the day before gets a discount, its ticket page says, without showing how much. Holiday prices run Dec 24–Jan 3, Jan 18 and Feb 13–21. Online orders can't be refunded.",
+          "price_note": "Saturday morning for 4: 2 × $75 + $70 + $25 = $245. Twilight: $193. Buying online by the day before gets a discount, its ticket page says, without showing how much. Holiday prices run Dec 24–Jan 3, Jan 18 and Feb 13–21. Online orders can't be refunded.",
           "table_price": "Saturday morning for 4: $245",
           "sources": [
             {
@@ -832,11 +832,15 @@
               "$72 / $67 / $25"
             ],
             [
+              "Weekend or holiday twilight (7–9:30 p.m., Dec 25–Mar 13)",
+              "$58 / $52 / $25"
+            ],
+            [
               "Weekend or holiday day (8–3:30), ages 13+ / 6–12",
               "$104 / $92"
             ],
             [
-              "Weekday morning (9–12), ages 13+ / 6–12 / 5 and under",
+              "Weekday morning (9–12), marked Dec 25–Mar 6, ages 13+ / 6–12 / 5 and under",
               "$70 / $65 / $20"
             ],
             [
@@ -881,12 +885,16 @@
               "$70 / $60"
             ],
             [
+              "Ski or snowboard rental, per day, ages 6+ / 5 and under",
+              "$52 / $42"
+            ],
+            [
               "Reloadable ticket card, first time",
               "$5"
             ]
           ],
-          "price_note": "2026–27 rates. Saturday all day for 4: 2 × $105 + $95 + $24 = $329; Monday to Thursday online: 2 × $76 + $66 = $218, 5 and under free. Ticket cards are extra. Weekend and holiday tickets must be bought online ahead. Holidays: Dec 26–Jan 1, Jan 16–18, Feb 15–19.",
-          "table_price": "Saturday all day for 4: $329; Mon–Thu $218",
+          "price_note": "2026–27 rates. Saturday all day for 4: 2 × $105 + $95 + $24 = $329; Monday to Thursday online: 2 × $76 + $66 = $218, 5 and under free. Rentals for 4 add $198 a day. Ticket cards are extra. Weekend and holiday tickets must be bought online ahead. Holidays: Dec 26–Jan 1, Jan 16–18, Feb 15–19.",
+          "table_price": "Saturday all day for 4: $329; Mon–Thu $218 online",
           "sources": [
             {
               "label": "Pats Peak lift ticket rates",
@@ -896,6 +904,11 @@
             {
               "label": "Pats Peak kids programs",
               "url": "https://www.patspeak.com/plan-your-visit/lessons-rentals/kids-programs/",
+              "read": "2026-12-14"
+            },
+            {
+              "label": "Pats Peak rentals",
+              "url": "https://www.patspeak.com/plan-your-visit/lessons-rentals/rental-equipment/",
               "read": "2026-12-14"
             },
             {
@@ -951,7 +964,7 @@
           ]
         ]
       },
-      "table_note": "Lift tickets only, rentals extra.",
+      "table_note": "Lift tickets only, rentals extra. Sessions differ in length. Check the hill is open before you buy; we don't track openings here.",
       "lessons": {
         "note": "One child, from each hill's lesson page on the date shown. Lift ticket and rental are extra unless the row says so.",
         "rows": [
@@ -980,8 +993,8 @@
           {
             "hill": "blue-hills",
             "youngest": "Ages 4–6, surface lifts only",
-            "price": "Not on its page",
-            "detail": "RFID pass extra. Ages 2–4: private Tiny Tracks lesson, 30 minutes, lift pass and rental included.",
+            "price": "Price not listed",
+            "detail": "Reloadable lift pass extra. Ages 2–4: private Tiny Tracks lesson, 30 minutes, lift pass and rental included.",
             "read": "2026-12-14",
             "source": {
               "label": "Blue Hills daily lessons",
