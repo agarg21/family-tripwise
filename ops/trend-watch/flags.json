@@ -33,6 +33,40 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-c46ebb78e2",
+      "city": "New York City",
+      "title": "What stores are open on Christmas Day 2026 in NYC? Here's where to shop on December 25",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/stores-open-christmas-day-2026-nyc-shop-december-25/",
+          "published": "2026-12-15T21:01Z"
+        }
+      ],
+      "first_seen": "2026-12-15T21:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:christmas,holiday"
+        ],
+        "novelty": [
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:december 25"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "holiday",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
