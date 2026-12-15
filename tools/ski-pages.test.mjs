@@ -107,3 +107,23 @@ test("G16 row 12: Boston family-of-4 totals match the posted ticket prices and h
   const late = visible(skiPage("boston", data, "2027-01-14"));
   for (const sum of Object.values(totals)) assert.ok(!late.includes(`$${sum}`), `$${sum} hidden 31 days after the read`);
 });
+
+test("G16 row 12: Chicago family-of-4 totals match the posted prices, hide after 30 days, and dated lines drop", () => {
+  const data = skiData();
+  const on = visible(skiPage("chicago", data, "2026-12-14"));
+  const totals = {
+    "Alpine Valley all area": 3 * 82 + 82 / 2, "Alpine Valley beginner area": 3 * 56 + 56 / 2, "Alpine Valley with rentals": 3 * 82 + 41 + 3 * 53 + 27,
+    "Grand Geneva": Math.round((2 * 100 + 75 + 15) * 1.055), "Grand Geneva 3-9 p.m.": Math.round((2 * 75 + 55 + 15) * 1.055), "Grand Geneva with rentals": Math.round((2 * 100 + 75 + 60 + 3 * 70) * 1.055),
+    Chestnut: 3 * 89, "Chestnut Sunday p.m.": 3 * 53, "Villa Olivia, both kids": 2 * 200
+  };
+  for (const [hill, sum] of Object.entries(totals)) assert.ok(on.includes(`$${sum}`), `${hill}: $${sum}`);
+  assert.match(on, /Friday nights: \$45 online/);
+  const late = visible(skiPage("chicago", data, "2027-01-14"));
+  assert.doesNotMatch(late, /\$\d/);
+  // Wilmot's prices were read a day earlier, so they hide a day earlier.
+  const edge = visible(skiPage("chicago", data, "2027-01-13"));
+  assert.ok(edge.includes("$287") && !edge.includes("$45 online"));
+  // A planned opening day shows through that day only.
+  assert.match(visible(skiPage("chicago", data, "2026-12-18")), /Grand Geneva plans Friday, Dec 18/);
+  assert.doesNotMatch(visible(skiPage("chicago", data, "2026-12-19")), /Dec 18, weather/);
+});
