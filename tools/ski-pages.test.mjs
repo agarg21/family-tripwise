@@ -133,8 +133,8 @@ test("G16 row 12: DC family-of-4 totals match the posted prices, hide after 30 d
   const on = visible(skiPage("washington-dc", data, "2026-12-14"));
   const totals = {
     Bryce: 2 * 102 + 87, "Bryce with rentals": 2 * 102 + 87 + 4 * 70,
-    Massanutten: 2 * 99 + 90, "Massanutten, 5-year-old pays": 2 * 99 + 2 * 90, "Massanutten with rentals": 2 * 99 + 90 + 2 * 57 + 2 * 55,
-    "Wisp with card": 2 * 119 + 89 + 5, "Wintergreen full Saturday with ticket and gear": 234 + 29 + 29
+    Massanutten: 2 * 99 + 90, "Massanutten, 5-year-old pays": 2 * 99 + 2 * 90, "Massanutten holidays": 2 * 112 + 102, "Bryce, kids in lessons": 2 * 102 + 2 * 70 + 260 + 275, "Massanutten with rentals": 2 * 99 + 90 + 2 * 57 + 2 * 55,
+    "Wisp with card": 2 * 119 + 89 + 5, "Massanutten holidays, 5-year-old pays": 2 * 112 + 2 * 102, "Wintergreen full Saturday with ticket and gear": 234 + 29 + 29
   };
   for (const [hill, sum] of Object.entries(totals)) assert.ok(on.includes(`$${sum}`), `${hill}: $${sum}`);
   assert.equal(data.cities["washington-dc"].lessons.rows.length, data.cities["washington-dc"].hills.length);
@@ -144,4 +144,7 @@ test("G16 row 12: DC family-of-4 totals match the posted prices, hide after 30 d
   assert.match(visible(skiPage("washington-dc", data, "2026-12-17")), /\$319/);
   assert.doesNotMatch(visible(skiPage("washington-dc", data, "2026-12-18")), /\$319/);
   assert.doesNotMatch(visible(skiPage("washington-dc", data, "2026-12-19")), /Not open yet/);
+  // Each figure hides 30 days after its own read: Wisp's day prices Nov 24, Whitetail's and the picks' Dec 13.
+  assert.doesNotMatch(visible(skiPage("washington-dc", data, "2026-12-25")), /\$332/);
+  assert.doesNotMatch(visible(skiPage("washington-dc", data, "2027-01-13")), /\$49|\$19\b|\$14\b|\$879/);
 });

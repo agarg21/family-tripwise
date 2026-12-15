@@ -21,4 +21,10 @@ QUEUE G16, holiday calendar row 12 (/ski/skiing-near-washington-dc-with-kids.htm
 
 Status: Liberty 0 of 7 lifts, Wisp 0 of 33 runs, Wintergreen 0 of 28 runs (resort-status, Dec 14); Bryce not open (Dec 13); Massanutten and Whitetail counts unread.
 Straight-line distances from the White House (computed): Liberty about 63 miles, Wintergreen about 124; others unchanged.
+Corrections after review:
+- Wisp: the Dec 13 artifact shows the same amounts without weekday/weekend/holiday labels (and without the youth $89), so the page keeps the Nov 24 read date for its day prices; they hide Dec 25 unless the page is read with labels again (weekly rule: from Dec 20). Holiday periods were re-read Dec 14 on /winterlessons/.
+- Massanutten: the Nov 24 read recorded a free season pass for ages 6 and under with a paid adult pass ($19 fee) and "everyone on the snow needs a ticket". This conflicts with the home page's "Kids under 6 ski free!", so the page says to confirm. Holidays for 4: 2 x 112 + 102 = $326, or $428 if the 5-year-old pays.
+- Bryce with both kids in lessons: 2 x 102 + 2 x 70 + 260 + 275 = $879 (each kids' package includes ticket, gear, helmet). Private lesson from age 3 is $185; a stray "Advanced skiers only" line sits near it.
+- Wintergreen: Ridgely's Rippers Mon-Thu full day $189 (same WebFetch read); tax not mentioned.
+- January Saturdays outside Bryce, Massanutten and Wisp holiday dates: Jan 9, 23, 30.
 Wintergreen gives no drive time from DC on the pages read.

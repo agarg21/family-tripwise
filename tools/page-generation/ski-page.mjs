@@ -64,6 +64,7 @@ export function validateSkiCity(city) {
     if (!(f.figure ? hasPrice(f.figure) && f.small && !hasPrice(f.small) : f.text && f.small && !hasPrice(f.text) && !hasPrice(f.small))) errors.push(`${h.id}: card_figure`);
   }
   for (const h of city.hills) if (h.read && (!ISO.test(h.read) || h.read > city.observed_on)) errors.push(`${h.id}: read`);
+  for (const x of [city.answer, ...city.picks]) if (x?.read && (!ISO.test(x.read) || x.read > city.observed_on)) errors.push(`${x.label}: read`);
   for (const b of city.bullets) if (b.until && !ISO.test(b.until)) errors.push(`bullet ${b.label}: until`);
   for (const p of city.picks) for (const id of p.ids) if (!ids.has(id)) errors.push(`pick ${p.label}: unknown ${id}`);
   for (const b of city.bullets) if (b.hill && !ids.has(b.hill)) errors.push(`bullet ${b.label}: unknown ${b.hill}`);
@@ -132,11 +133,13 @@ export function skiPage(slug, data = skiData(), today = easternDate()) {
   const obs = city.observed_on;
   // A hill whose prices were read on an earlier day than the rest carries its own date (hill.read).
   const hillFresh = (h) => fresh && (!h.read || ageDays(h.read, today) <= MAX_PRICE_AGE_DAYS);
+  // Answers and picks may carry an earlier `read` of their own; their prices hide 30 days after it.
+  const readFresh = (x) => fresh && (!x.read || ageDays(x.read, today) <= MAX_PRICE_AGE_DAYS);
   const byId = (id) => city.hills.find((h) => h.id === id);
   const link = (h) => `<a href="#${e(h.id)}">${e(h.name)}</a>`;
   const n = city.hills.length;
   const place = e(city.place);
-  const answer = city.answer && fresh
+  const answer = city.answer && readFresh(city.answer)
     ? `<p class="holiday-answer-figure"><span>${e(city.answer.label)}</span><strong>${e(city.answer.figure)}</strong><small>${e(city.answer.basis)}</small></p>`
     : "";
   const bullets = city.bullets
@@ -144,7 +147,7 @@ export function skiPage(slug, data = skiData(), today = easternDate()) {
     .filter((b) => (fresh || !hasPrice(b.text)) && (!b.until || today <= b.until))
     .map((b) => `<li><strong>${e(b.label)}:</strong> ${b.hill ? `${link(byId(b.hill))}, ` : ""}${e(b.text)}${b.anchor ? ` (<a href="#${e(b.anchor)}">details</a>)` : ""}</li>`).join("");
   // A price_pick ("cheapest ...") means nothing without its figure, so it drops when prices go stale.
-  const picks = city.picks.filter((p) => fresh || !p.price_pick).map((p) => `<li><strong>${e(p.label)}:</strong> ${p.ids.map((id) => link(byId(id))).join(" or ")}.${fresh || !hasPrice(p.why) ? ` ${e(p.why)}` : ""}</li>`).join("");
+  const picks = city.picks.filter((p) => fresh || !p.price_pick).map((p) => `<li><strong>${e(p.label)}:</strong> ${p.ids.map((id) => link(byId(id))).join(" or ")}.${readFresh(p) || !hasPrice(p.why) ? ` ${e(p.why)}` : ""}</li>`).join("");
   const rows = city.hills.map((h) => `              <tr><th scope="row"><a href="#${e(h.id)}">${e(h.name)}</a><small>${e(h.where)}</small><small class="holiday-when-inline">${e(h.kids[0])}</small></th><td class="holiday-when">${e(h.kids[0])}</td><td class="holiday-cost">${e(hillFresh(h) ? h.table_price : hasPrice(h.table_price) ? "Check live" : h.table_price)}${h.table_detail && (hillFresh(h) || !hasPrice(`${h.table_price} ${h.table_detail}`)) ? `<small>${e(h.table_detail)}</small>` : ""}</td></tr>`).join("\n");
   const passes = (city.passes ?? []).map((ps) => `          <article class="holiday-card">
             <h3>${e(ps.name)}</h3>

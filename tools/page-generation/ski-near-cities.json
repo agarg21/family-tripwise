@@ -1481,70 +1481,69 @@
       "hero_slug": "whitetail-base-area-2026",
       "hero_alt": "Skiers and snowboarders at the base of Whitetail Resort, with chairlifts and runs behind, on a partly cloudy day",
       "hero_place": "The base area at Whitetail Resort, Mercersburg, Pennsylvania, January 2026.",
-      "subhead": "Liberty, Whitetail, Bryce, Massanutten, Wintergreen and Wisp: kids' lesson ages, free tickets for little kids, and Saturday prices.",
+      "subhead": "Liberty, Whitetail, Bryce, Massanutten, Wintergreen and Wisp: kids' lesson ages, and where little kids ski free.",
       "answer": {
-        "label": "Saturday lift tickets for 4: Bryce",
+        "label": "Saturday lift tickets for 4: Bryce, VA",
         "figure": "$291",
-        "basis": "The 5-year-old skis free. About $571 with rentals and helmets. Online prices, estimate, read Dec 14.",
-        "hill": "bryce"
+        "basis": "The 5-year-old skis free. $571 with rentals; $879 with kids' lessons too. Estimate, read Dec 13–14.",
+        "hill": "bryce",
+        "read": "2026-12-13"
       },
       "bullets": [
         {
-          "label": "Closest to DC",
+          "label": "Closest of these 6",
           "hill": "liberty",
-          "text": "one hour from the Beltway, by its own estimate; we couldn't get its ticket price"
+          "text": "one hour from the Beltway, by its own estimate; we couldn't read its ticket price"
         },
         {
           "label": "Buy by Dec 17",
           "hill": "wisp",
-          "text": "four one-day tickets for $319, good any day this season. Wintergreen sells a $319 four-pack too",
+          "text": "four any-day tickets from $319; Wintergreen's four-pack is $319, same deadline. You need only three if your youngest is 5 or under",
           "until": "2026-12-17"
         },
         {
           "label": "Not open yet",
-          "text": "Liberty, Wisp, Wintergreen and Bryce had nothing running Dec 13–14. Bryce is taking bookings from Dec 19",
+          "text": "Bryce, Liberty, Wisp and Wintergreen, as of Dec 13–14. Bryce is already taking bookings for Dec 19 onward",
           "until": "2026-12-18"
         },
         {
           "label": "Age 5 and under",
           "text": "free with a ticketed adult at Bryce, Wisp and Wintergreen"
-        },
-        {
-          "label": "About the same price",
-          "hill": "massanutten",
-          "text": "from $288 for 4, if your 5-year-old skis free as its home page says; confirm first"
         }
       ],
       "picks": [
+        {
+          "label": "First Saturday, both kids in lessons",
+          "ids": [
+            "bryce"
+          ],
+          "why": "About $879 for 4: two adult tickets and rentals $344, one-on-one lessons with ticket and gear $260 (age 5) and $275 (age 8). Parents' lessons extra.",
+          "read": "2026-12-13"
+        },
         {
           "label": "Drop the kids off for a full Saturday",
           "ids": [
             "wisp",
             "wintergreen"
           ],
-          "why": "Ages 5–12, with lesson, lift ticket, gear and lunch: $299 per child at Wisp (tax extra), $292 at Wintergreen with its $29 ticket and $29 gear add-ons."
+          "why": "Ages 5–12, lunch included. Wisp: $299 per child with ticket and gear, tax extra. Wintergreen: $292 with ticket and gear added; tax isn't mentioned."
         },
         {
           "label": "First lesson at age 3",
           "ids": [
-            "wintergreen"
-          ],
-          "why": "Little Rippers takes ages 3–4 for two hours: $219 on a Saturday with lift ticket, plus $29 for gear. Liberty and Whitetail list age-3 group lessons too, without a price we could read."
-        },
-        {
-          "label": "One Saturday together, with rentals",
-          "ids": [
-            "bryce",
+            "wintergreen",
             "massanutten"
           ],
-          "why": "About $571 for 4 at Bryce, helmets included. From about $512 at Massanutten if the 5-year-old's ticket is free; its rates rise as tickets sell."
+          "why": "Wintergreen: two hours with lift ticket, $219 on a Saturday. Massanutten: one hour one-on-one, $140, ticket and gear extra.",
+          "read": "2026-12-13"
         },
         {
           "label": "Free first lessons, ages 8 and up",
           "ids": [
             "wisp"
           ],
-          "why": "Three lessons with lift ticket and rentals for first-timers, parents included. First lesson Jan 4 to Feb 28, never on Saturdays; $29 refundable deposit each time."
+          "why": "Three lessons with ticket and rentals; parents can join. Start Jan 4 to Feb 28; not Saturdays, Jan 17 or Feb 14. Refundable $29 deposit each time.",
+          "read": "2026-12-13"
         },
         {
           "label": "Shortest drive",
@@ -1552,28 +1551,30 @@
             "liberty",
             "whitetail"
           ],
-          "why": "One hour and 90 minutes from the Beltway, by their own estimates."
+          "why": "From the Beltway, by their own estimates: Liberty one hour, Whitetail 90 minutes."
         },
         {
           "label": "Cheap night on the slopes",
           "ids": [
             "wisp",
+            "wintergreen",
             "whitetail"
           ],
-          "why": "Wisp: Wednesdays from January, $19 adults and $14 ages 6–12, not holidays. Whitetail: Sundays from 3 p.m., $49 plus $12 rentals. Buy both online."
+          "why": "Wisp: Wednesdays from January, $19 adults, $14 ages 6–12. Wintergreen: Thursdays, $29 and $19. Whitetail: Sundays from 3 p.m., $49. Ask about holidays.",
+          "read": "2026-12-13"
         }
       ],
       "hills": [
         {
           "id": "bryce",
           "name": "Bryce Resort",
-          "where": "Basye, VA · about 93 miles from the White House in a straight line",
+          "where": "Basye, VA · about 93 miles from DC in a straight line; longer by road",
           "getting_there": "Drive, by Route 263 west to Resort Drive; parking is in front of the lodge.",
           "kids": [
             "Ages 5 and under ski free with a ticketed adult (rentals extra)",
-            "One-on-one lessons for skiers from age 4½, with gear and a full-day ticket",
-            "Beginners 8 and up have their own first-time package",
-            "Book lessons online at least 24 hours ahead, and rentals 14 hours ahead"
+            "One-on-one lessons with gear and a full-day ticket for skiers 4½–7 and beginners 8 and up",
+            "Private lessons from age 3, without ticket or gear",
+            "Book lessons online by 2 p.m. the day before and at least 24 hours ahead; book rentals 14 hours ahead"
           ],
           "price_rows": [
             [
@@ -1633,7 +1634,7 @@
           "where": "Massanutten, VA · about 2 hours from DC, its site says",
           "getting_there": "Drive, by I-66 West and US-33 West. Put \"Massanutten Resort\" in your GPS, not \"Massanutten, Virginia\".",
           "kids": [
-            "Its home page says kids under 6 ski free; its rates page doesn't, so confirm",
+            "Its home page says kids under 6 ski free; confirm it covers day tickets, since its rates page mentions only a free season pass",
             "Group lessons for ages 7–12; ages 3–6 need their own instructor",
             "A separate learning area with carpet lifts",
             "Snow tubing, plus an indoor water park if the weather turns"
@@ -1660,7 +1661,7 @@
               "$57 / $55"
             ]
           ],
-          "price_note": "Starting rates; they rise as tickets sell. Junior ages, tax and helmets aren't mentioned. If your 5-year-old needs a junior ticket, it's $378 for 4. Holidays: Dec 19–Jan 4, Jan 15–18, Feb 12–15.",
+          "price_note": "Starting rates; they rise as tickets sell. Holidays (Dec 19–Jan 4, Jan 15–18, Feb 12–15): from $326 for 4. If your 5-year-old needs a junior ticket: $378, or $428 on holidays. Junior ages, tax and helmets aren't mentioned.",
           "table_price": "From $288 for 4, Saturday",
           "sources": [
             {
@@ -1686,17 +1687,17 @@
           ],
           "card_figure": {
             "figure": "From $288",
-            "small": "Saturday 8-hour tickets for 4 if your 5-year-old skis free, estimate; rentals extra"
+            "small": "Saturday tickets for 4 outside holiday dates, if your 5-year-old skis free, estimate; rentals extra"
           },
-          "table_detail": "If your 5-year-old skis free; from $512 with rentals"
+          "table_detail": "If your 5-year-old skis free; from $512 with rentals. Dec 19–Jan 4: from $326"
         },
         {
           "id": "wisp",
           "name": "Wisp Resort",
-          "where": "McHenry, MD · about 134 miles from the White House in a straight line",
+          "where": "McHenry, MD · about 134 miles from DC in a straight line; longer by road",
           "getting_there": "Drive; lift and tubing tickets must be bought online in advance.",
           "kids": [
-            "Ages 5 and under ski free, one child per ticketed adult",
+            "Ages 5 and under ski free with a reloadable card, one child per ticketed adult",
             "Wisp Kids: a full day for ages 5–12 with gear, lesson and lunch",
             "Group lessons from age 8",
             "Free three-lesson program for first-timers ages 8 and up, from January"
@@ -1727,13 +1728,13 @@
               "$5"
             ]
           ],
-          "price_note": "Higher holiday rates: Dec 26–Jan 3, Jan 15–18, Feb 12–15. Night skiing is expected from January. Same-day tickets aren't guaranteed.",
+          "price_note": "On Dec 13 its page showed matching amounts, but we last confirmed which days they cover on Nov 24. Holidays: Dec 26–Jan 3, Jan 15–18, Feb 12–15. Tax isn't mentioned; the child's card may cost another $5.",
           "table_price": "$332 for 4, Saturday",
           "sources": [
             {
               "label": "Wisp lift tickets",
               "url": "https://www.wispresort.com/lift-tickets/",
-              "read": "2026-12-13"
+              "read": "2026-11-24"
             },
             {
               "label": "Wisp lessons",
@@ -1760,18 +1761,18 @@
             "figure": "$332",
             "small": "for 4 on a Saturday outside holiday dates, online, with one card fee, estimate; rentals extra"
           },
-          "read": "2026-12-13",
+          "read": "2026-11-24",
           "table_detail": "5 and under free; includes a $5 card. Rentals extra"
         },
         {
           "id": "wintergreen",
           "name": "Wintergreen Resort",
-          "where": "Wintergreen, VA · about 124 miles from the White House in a straight line",
+          "where": "Wintergreen, VA · about 124 miles from DC in a straight line; longer by road",
           "getting_there": "Drive. Once there, the resort shuttle is free.",
           "kids": [
             "Ages 5 and under ski free, one child per ticketed adult",
-            "Little Rippers lessons for ages 3–4; they must be potty trained",
             "Ridgely's Rippers for ages 5–12: a full Saturday with lunch",
+            "Little Rippers lessons for ages 3–4; they must be potty trained",
             "Reserve kids' programs by phone at least a day ahead: 434-325-8179"
           ],
           "price_rows": [
@@ -1823,9 +1824,10 @@
             }
           ],
           "card_figure": {
-            "figure": "$219",
-            "small": "one child aged 3–4, two-hour Saturday lesson with lift ticket; gear extra"
-          }
+            "figure": "$234",
+            "small": "per child aged 5–12, full Saturday program with lunch; lift ticket and gear extra"
+          },
+          "read": "2026-12-13"
         },
         {
           "id": "liberty",
@@ -1836,8 +1838,7 @@
             "Child group lessons at age 3, ages 4–6 and ages 7–12",
             "Children in lessons must be potty trained",
             "Lift tickets and rentals are extra; adding them to a group lesson costs less",
-            "Child lift tickets cover ages 5–12",
-            "Epic Pass holders save 20% on group lessons"
+            "Child lift tickets cover ages 5–12, so a 5-year-old likely needs one"
           ],
           "price_rows": [],
           "price_note": "We couldn't read its ticket page. Its site says lift tickets are limited, so buy ahead.",
@@ -1879,7 +1880,7 @@
             "Child group lessons at age 3, ages 4–6 and ages 7–12",
             "Children in lessons must be potty trained",
             "Lift tickets and rentals are extra; adding them to a group lesson costs less",
-            "Epic Pass holders save 20% on group lessons"
+            "Child lift tickets cover ages 5–12, so a 5-year-old likely needs one"
           ],
           "price_rows": [
             [
@@ -1918,16 +1919,38 @@
           "table_detail": "Sunday nights from 3 p.m.: $49 online, rental $12"
         }
       ],
-      "table_note": "Saturday prices are outside holiday dates; Wisp and Whitetail were read Dec 13.",
+      "table_note": "Saturday prices are outside holiday dates: in January, the 9th, 23rd and 30th. Wisp's are from Nov 24 and Whitetail's from Dec 13.",
       "lessons": {
-        "age_heading": "Youngest lesson",
-        "note": "One child, from each hill's lesson page on the date shown. Lift ticket and rental are extra unless the row says so.",
+        "age_heading": "Ages and lesson",
+        "note": "One child, from each hill's lesson page on the date shown. Ticket and gear are extra unless the row says so.",
         "rows": [
           {
+            "hill": "bryce",
+            "youngest": "Ages 4½–7, one-on-one, 90 minutes",
+            "price": "$260",
+            "detail": "Ticket, gear and helmet included. First-timers 8 and up: $275. Lesson only, from age 3: $185.",
+            "read": "2026-12-13",
+            "source": {
+              "label": "Lessons",
+              "url": "https://bryceresort.com/winter/ski-and-snowboard/ski-and-snowboard-lessons"
+            }
+          },
+          {
+            "hill": "wisp",
+            "youngest": "Ages 5–12, Wisp Kids, full day",
+            "price": "$299",
+            "detail": "Ticket, gear, helmet and lunch included; tax extra. Friday to Sunday; holidays $339.",
+            "read": "2026-12-14",
+            "source": {
+              "label": "Lessons",
+              "url": "https://www.wispresort.com/winterlessons/"
+            }
+          },
+          {
             "hill": "wintergreen",
-            "youngest": "Ages 3–4, Little Rippers, 2 hours",
-            "price": "$219 Saturday",
-            "detail": "Lift ticket included; gear $29. Mon–Thu $154. Ages 5–12: full Saturday with lunch, $234, plus $29 for ticket and $29 for gear.",
+            "youngest": "Ages 5–12, full Saturday with lunch",
+            "price": "$234",
+            "detail": "Ticket and gear $29 each. Ages 3–4: two hours with lift ticket, $219.",
             "read": "2026-12-14",
             "source": {
               "label": "Kids' programs",
@@ -1946,32 +1969,10 @@
             }
           },
           {
-            "hill": "bryce",
-            "youngest": "Skiers from 4½ to 7, one-on-one, 90 minutes",
-            "price": "$260",
-            "detail": "Full-day ticket, rental and helmet included. Ages 8 and up, first time: $275.",
-            "read": "2026-12-13",
-            "source": {
-              "label": "Lessons",
-              "url": "https://bryceresort.com/winter/ski-and-snowboard/ski-and-snowboard-lessons"
-            }
-          },
-          {
-            "hill": "wisp",
-            "youngest": "Ages 5–12, Wisp Kids, full day",
-            "price": "$299",
-            "detail": "Lift ticket, gear, helmet and lunch included; tax extra. Fridays to Sundays; holidays $339.",
-            "read": "2026-12-14",
-            "source": {
-              "label": "Lessons",
-              "url": "https://www.wispresort.com/winterlessons/"
-            }
-          },
-          {
             "hill": "liberty",
             "youngest": "Age 3, child group lessons",
-            "price": "Price not listed",
-            "detail": "Ages 4–6 and 7–12 have their own groups.",
+            "price": "Check its site",
+            "detail": "Separate groups for ages 4–6 and 7–12.",
             "read": "2026-12-13",
             "source": {
               "label": "Lessons",
@@ -1981,8 +1982,8 @@
           {
             "hill": "whitetail",
             "youngest": "Age 3, child group lessons",
-            "price": "Price not listed",
-            "detail": "Ages 4–6 and 7–12 have their own groups.",
+            "price": "Check its site",
+            "detail": "Separate groups for ages 4–6 and 7–12.",
             "read": "2026-12-13",
             "source": {
               "label": "Lessons",
