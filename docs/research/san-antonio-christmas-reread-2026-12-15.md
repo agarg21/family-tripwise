@@ -23,7 +23,7 @@ Official pages unless noted. "Copy" is the fetch tool's stored-copy date (ET); n
 | thealamo.org/visit/visiting-tips (copy Dec 15) | 9-5:30 daily, free, "Closed Christmas Day"; Christmas Eve not mentioned | new |
 | sa.gov holiday release (copy Dec 14) | Craft Thursday, La Villita, Dec 17 6-8 p.m., free with registration; Bethany Church concert Dec 18 6-8 p.m. and TubaMeisters Dec 19 noon, Arneson River Theatre, free; lights until dawn; City Tower Garage free Sundays | 3 free dates added |
 | jwhillcountrychristmas.com (copy Dec 14), /ice, ticket page | Nov 23-Jan 3; no hours or prices load | unread |
-| jwhillcountrychristmas.com/faq/ice, /faqs (copy Dec 14) | 9°F, free parkas infant to 4XL, small strollers allowed, 20-40 minutes, single entry; parking $29 self, $45 valet a day; refunds and double strollers not stated on these pages | same as Nov 9 |
+| jwhillcountrychristmas.com/faq/ice, /faqs (copy Dec 14) | 9°F, free parkas infant to 4XL, small strollers allowed, 20-40 minutes, single entry; parking $29 self, $45 valet a day; refunds and double strollers not stated on these pages; slides, box office and entry-time rules not re-read; the ticket page (Dec 15) says "Children ages 3 and under enjoy free entry" | same as Nov 9 |
 | about.basspro.com Santa's Wonderland (copy Dec 15) | Nov 8 "through Christmas Eve"; free 4x6 photo and video; free booking up to 7 days ahead; walk-ins welcome; Christmas Tales Tuesdays 5 p.m. to Dec 22; mailbox reply by email | same as Nov 9 |
 | tpr.org event list, Nov 26 (news) | ice! from $18 | labelled news price |
 | seaworld.com/san-antonio Christmas page (copy Oct 26), park-info | select dates; Dec 24/25 not stated; no price | unread |

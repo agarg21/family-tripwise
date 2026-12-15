@@ -3691,8 +3691,15 @@
           "label": "Open Christmas Day",
           "note": "11 a.m. to 9 p.m., ≈ $32 for 4; billed as a locals day, no residency rule listed",
           "from": "2026-12-15",
-          "until": "2026-12-25",
+          "until": "2026-12-24",
           "days_link": true
+        },
+        {
+          "id": "zoo-lights",
+          "label": "Open Christmas Day",
+          "note": "11 a.m. to 9 p.m., ≈ $32 for 4; billed as a locals day, no residency rule listed",
+          "from": "2026-12-25",
+          "until": "2026-12-25"
         }
       ],
       "news": [
@@ -3859,7 +3866,7 @@
             "read": "2026-11-09",
             "dec24": "Santa photos until 5 p.m.; evening hours not posted",
             "dec25": "open",
-            "dec25_note": "11 a.m. to 9 p.m., lights from sundown"
+            "dec25_note": "11 a.m. to 9 p.m., lights from sundown; billed as a locals day, buy online"
           },
           {
             "id": "pearl-ice-rink",
@@ -3879,9 +3886,9 @@
           {
             "id": "light-park",
             "short": "The Light Park (by car)",
-            "dec24": "5:30 to 11 p.m.; price varies",
+            "dec24": "5:30 to 11 p.m.; check price",
             "dec25": "open",
-            "dec25_note": "5:30 to 11 p.m.; price varies"
+            "dec25_note": "5:30 to 11 p.m.; check price"
           },
           {
             "id": "rock-holidays",
@@ -4355,7 +4362,13 @@
           ],
           "extra": "Photo packages, if you want more than the free print. We saw no parking notes.",
           "extra_stale": "Photo packages, if you want more than the free print. We saw no parking notes.",
-          "watch": "The chain lists no daily Santa hours, age rules or sensory-friendly times; check the booking page for times. The breakfast price isn't stated.",
+          "watch": [
+            "The chain lists no daily Santa hours, age rules or sensory-friendly times; check the booking page for times.",
+            {
+              "text": "The breakfast price isn't stated.",
+              "until": "2026-12-05"
+            }
+          ],
           "observed_on": "2026-12-15",
           "sources": [
             {
@@ -4476,7 +4489,12 @@
           "place": "Pearl, 118 E. Grayson, north of downtown",
           "dates": [
             {
+              "text": "Daily to Jan 31; weekdays from 4 p.m. to Dec 20. Dec 24: 11 a.m. to 7 p.m. Dec 25: 11 a.m. to 4 p.m.",
+              "until": "2026-12-20"
+            },
+            {
               "text": "Daily to Jan 31. Dec 24: 11 a.m. to 7 p.m. Dec 25: 11 a.m. to 4 p.m.",
+              "from": "2026-12-21",
               "until": "2026-12-24"
             },
             {
@@ -4520,7 +4538,7 @@
               "until": "2026-12-20"
             },
             {
-              "text": "Hours Dec 21 to Jan 4: Mon to Sat 10 a.m. to 10 p.m., Sun 11 a.m. to 9 p.m.; holidays differ.",
+              "text": "Hours Dec 21 to Jan 4: Mon to Sat 10 a.m. to 10 p.m., Sun 11 a.m. to 9 p.m.; Dec 31 and Jan 1, 11 a.m. to 7 p.m.",
               "until": "2027-01-03"
             }
           ],
@@ -4826,7 +4844,7 @@
           "extra_stale": "Tickets and day parking; check both on the official ticket calendar and FAQ.",
           "cost_note": "Buy ahead for a date and entry time; no box office on site. Bundles add tubing and other activities; no bundle prices were shown on Nov 9.",
           "watch": "Dress kids warm under the parkas. Day tickets can’t be refunded, and there’s no re-entry. Resort address: 23808 Resort Pkwy.",
-          "observed_on": "2026-12-15",
+          "observed_on": "2026-12-14",
           "sources": [
             {
               "label": "Resort Christmas page",
@@ -4845,7 +4863,7 @@
               "url": "https://www.jwhillcountrychristmas.com/faqs"
             },
             {
-              "label": "Tickets (refund and double-stroller rules read Nov 9)",
+              "label": "Tickets (free under-3s, entry times, box office, slides, refund and double-stroller rules read Nov 9)",
               "url": "https://tickets.jwhillcountry.com/eventperformances.asp?evt=29"
             },
             {
