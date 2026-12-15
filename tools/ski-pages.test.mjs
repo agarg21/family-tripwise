@@ -127,3 +127,21 @@ test("G16 row 12: Chicago family-of-4 totals match the posted prices, hide after
   assert.match(visible(skiPage("chicago", data, "2026-12-18")), /Grand Geneva plans Friday, Dec 18/);
   assert.doesNotMatch(visible(skiPage("chicago", data, "2026-12-19")), /Dec 18, weather/);
 });
+
+test("G16 row 12: DC family-of-4 totals match the posted prices, hide after 30 days, and dated lines drop", () => {
+  const data = skiData();
+  const on = visible(skiPage("washington-dc", data, "2026-12-14"));
+  const totals = {
+    Bryce: 2 * 102 + 87, "Bryce with rentals": 2 * 102 + 87 + 4 * 70,
+    Massanutten: 2 * 99 + 90, "Massanutten, 5-year-old pays": 2 * 99 + 2 * 90, "Massanutten with rentals": 2 * 99 + 90 + 2 * 57 + 2 * 55,
+    "Wisp with card": 2 * 119 + 89 + 5, "Wintergreen full Saturday with ticket and gear": 234 + 29 + 29
+  };
+  for (const [hill, sum] of Object.entries(totals)) assert.ok(on.includes(`$${sum}`), `${hill}: $${sum}`);
+  assert.equal(data.cities["washington-dc"].lessons.rows.length, data.cities["washington-dc"].hills.length);
+  const late = visible(skiPage("washington-dc", data, "2027-01-14"));
+  assert.doesNotMatch(late, /\$\d/);
+  // The four-pack sale ends Dec 17 and the not-open line drops after Dec 18.
+  assert.match(visible(skiPage("washington-dc", data, "2026-12-17")), /\$319/);
+  assert.doesNotMatch(visible(skiPage("washington-dc", data, "2026-12-18")), /\$319/);
+  assert.doesNotMatch(visible(skiPage("washington-dc", data, "2026-12-19")), /Not open yet/);
+});

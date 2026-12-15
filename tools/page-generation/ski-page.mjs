@@ -166,7 +166,7 @@ export function skiPage(slug, data = skiData(), today = easternDate()) {
         <div class="holiday-table-wrap">
           <table class="holiday-table holiday-table-city">
             <caption><span>${e(city.lessons.note)}</span></caption>
-            <thead><tr><th scope="col">Hill</th><th scope="col">Youngest group lesson</th><th scope="col">1 child, 1 lesson</th></tr></thead>
+            <thead><tr><th scope="col">Hill</th><th scope="col">${e(city.lessons.age_heading ?? "Youngest group lesson")}</th><th scope="col">1 child, 1 lesson</th></tr></thead>
             <tbody>
 ${lessonRows}
             </tbody>

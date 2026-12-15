@@ -1477,113 +1477,103 @@
       "place": "Washington, DC",
       "short": "DC",
       "party": "2 adults + 2 kids, ages 5 and 8",
-      "observed_on": "2026-11-24",
+      "observed_on": "2026-12-14",
       "hero_slug": "whitetail-base-area-2026",
       "hero_alt": "Skiers and snowboarders at the base of Whitetail Resort, with chairlifts and runs behind, on a partly cloudy day",
       "hero_place": "The base area at Whitetail Resort, Mercersburg, Pennsylvania, January 2026.",
-      "subhead": "Whitetail, Bryce, Massanutten and Wisp: kids' lesson ages, free tickets for little kids, and weekend prices.",
+      "subhead": "Liberty, Whitetail, Bryce, Massanutten, Wintergreen and Wisp: kids' lesson ages, free tickets for little kids, and Saturday prices.",
       "answer": {
-        "label": "Saturday lift tickets for 4, Bryce (rentals extra)",
+        "label": "Saturday lift tickets for 4: Bryce",
         "figure": "$291",
-        "basis": "2 adults $102 each, 8-year-old $87, 5-year-old free with a ticketed adult. Online prices; tax may apply. Estimate, read Nov 24.",
+        "basis": "The 5-year-old skis free. About $571 with rentals and helmets. Online prices, estimate, read Dec 14.",
         "hill": "bryce"
       },
       "bullets": [
         {
-          "label": "5 and under",
-          "hill": "bryce",
-          "text": "ski free with a ticketed adult; juniors 12 and under pay $87 on weekends online"
-        },
-        {
           "label": "Closest to DC",
-          "hill": "whitetail",
-          "text": "about 76 miles in a straight line (not driving); day price not read"
+          "hill": "liberty",
+          "text": "one hour from the Beltway, by its own estimate; we couldn't get its ticket price"
         },
         {
-          "label": "Wednesday nights",
+          "label": "Buy by Dec 17",
           "hill": "wisp",
-          "text": "$19 adults and $14 kids 6–12, bought online"
+          "text": "four one-day tickets for $319, good any day this season. Wintergreen sells a $319 four-pack too",
+          "until": "2026-12-17"
         },
         {
-          "label": "Under 7 in ski school",
-          "hill": "whitetail",
-          "text": "placed in smaller groups by ability"
+          "label": "Not open yet",
+          "text": "Liberty, Wisp, Wintergreen and Bryce had nothing running Dec 13–14. Bryce is taking bookings from Dec 19",
+          "until": "2026-12-18"
+        },
+        {
+          "label": "Age 5 and under",
+          "text": "free with a ticketed adult at Bryce, Wisp and Wintergreen"
+        },
+        {
+          "label": "About the same price",
+          "hill": "massanutten",
+          "text": "from $288 for 4, if your 5-year-old skis free as its home page says; confirm first"
         }
       ],
       "picks": [
         {
-          "label": "Kids 5 and under",
+          "label": "Drop the kids off for a full Saturday",
+          "ids": [
+            "wisp",
+            "wintergreen"
+          ],
+          "why": "Ages 5–12, with lesson, lift ticket, gear and lunch: $299 per child at Wisp (tax extra), $292 at Wintergreen with its $29 ticket and $29 gear add-ons."
+        },
+        {
+          "label": "First lesson at age 3",
+          "ids": [
+            "wintergreen"
+          ],
+          "why": "Little Rippers takes ages 3–4 for two hours: $219 on a Saturday with lift ticket, plus $29 for gear. Liberty and Whitetail list age-3 group lessons too, without a price we could read."
+        },
+        {
+          "label": "One Saturday together, with rentals",
           "ids": [
             "bryce",
+            "massanutten"
+          ],
+          "why": "About $571 for 4 at Bryce, helmets included. From about $512 at Massanutten if the 5-year-old's ticket is free; its rates rise as tickets sell."
+        },
+        {
+          "label": "Free first lessons, ages 8 and up",
+          "ids": [
             "wisp"
           ],
-          "why": "Free with a ticketed adult at both (Wisp: one child per adult, plus a $5 card)."
+          "why": "Three lessons with lift ticket and rentals for first-timers, parents included. First lesson Jan 4 to Feb 28, never on Saturdays; $29 refundable deposit each time."
         },
         {
-          "label": "First lessons, ages 4½ to 7",
+          "label": "Shortest drive",
           "ids": [
-            "bryce"
-          ],
-          "why": "Kinder private lessons include a 90-minute lesson, rentals and a full-day ticket."
-        },
-        {
-          "label": "Closest to DC",
-          "ids": [
+            "liberty",
             "whitetail"
           ],
-          "why": "About 76 miles in a straight line; ski school groups kids under 7 by ability."
+          "why": "One hour and 90 minutes from the Beltway, by their own estimates."
         },
         {
-          "label": "Cheapest early-season day",
+          "label": "Cheap night on the slopes",
           "ids": [
-            "bryce"
+            "wisp",
+            "whitetail"
           ],
-          "why": "Weekdays through Dec 10, if it opens before Dec 11: $42 adults, $38 juniors online."
-        },
-        {
-          "label": "Night skiing on a school night",
-          "ids": [
-            "wisp"
-          ],
-          "why": "Wednesday nights from $19 adults and $14 kids, online."
+          "why": "Wisp: Wednesdays from January, $19 adults and $14 ages 6–12, not holidays. Whitetail: Sundays from 3 p.m., $49 plus $12 rentals. Buy both online."
         }
       ],
       "hills": [
         {
-          "id": "whitetail",
-          "name": "Whitetail Resort",
-          "where": "Mercersburg, PA · about 76 miles from the White House in a straight line",
-          "getting_there": "Drive; it's the closest of the four.",
-          "kids": [
-            "Kids' group lessons for ages 7–12; children under 7 go in smaller groups by ability",
-            "All children in lessons must be potty trained",
-            "Lessons don't include lift tickets or rentals; group lessons can add them at a discount",
-            "Pass holders save 20% on group lessons through Epic Mountain Rewards"
-          ],
-          "price_rows": [],
-          "price_note": "We didn't read a 2026–27 day ticket price; its lessons page points pass holders to Epic Mountain Rewards.",
-          "table_price": "2026–27 price not read",
-          "sources": [
-            {
-              "label": "Whitetail first-timer lessons",
-              "url": "https://www.skiwhitetail.com/plan-your-trip/ski-and-ride-lessons/first-timer"
-            }
-          ],
-          "card_figure": {
-            "text": "Day price not read",
-            "small": "for 2026–27, as of our read"
-          }
-        },
-        {
           "id": "bryce",
           "name": "Bryce Resort",
           "where": "Basye, VA · about 93 miles from the White House in a straight line",
-          "getting_there": "Drive; rentals must be booked 14 hours ahead.",
+          "getting_there": "Drive, by Route 263 west to Resort Drive; parking is in front of the lodge.",
           "kids": [
-            "Kids 5 and under ski free with a ticketed adult (rentals extra)",
-            "Kinder private lessons: skiers 4½–7, snowboarders 6–7, with rentals and a full-day ticket",
-            "First Time Package for beginners 8 and up; private lessons from age 3",
-            "Book kinder and first-time lessons online at least 24 hours ahead"
+            "Ages 5 and under ski free with a ticketed adult (rentals extra)",
+            "One-on-one lessons for skiers from age 4½, with gear and a full-day ticket",
+            "Beginners 8 and up have their own first-time package",
+            "Book lessons online at least 24 hours ahead, and rentals 14 hours ahead"
           ],
           "price_rows": [
             [
@@ -1591,83 +1581,114 @@
               "$102 / $117"
             ],
             [
-              "Weekend or holiday day, junior 12 and under",
+              "Weekend or holiday day, ages 12 and under (online / window)",
               "$87 / $102"
             ],
             [
-              "Weekday day, adult / junior (online)",
+              "Weekday day, adult / ages 12 and under (online)",
               "$60 / $55"
             ],
             [
-              "Night from 4:30 p.m., adult / junior (online)",
+              "Weekend or holiday night from 4:30 p.m., adult / ages 12 and under (online)",
               "$40 / $30"
-            ],
-            [
-              "Early season weekday, through Dec 10, adult / junior (online)",
-              "$42 / $38"
             ],
             [
               "Full-day rental with helmet (online)",
               "$70"
             ]
           ],
-          "price_note": "2026–27 rates; regular season from Dec 11. Online rates are $15 under the window. Holidays: Dec 21–Jan 3, Jan 16–18, Feb 13–15. Opening day not set yet.",
-          "table_price": "Weekend $102 adult, $87 junior, 5 and under free",
+          "price_note": "2026–27 rates; tax isn't mentioned. Holidays: Dec 21–Jan 3, Jan 16–18, Feb 13–15. Night skiing starts Dec 25. Opening day not set when we read it.",
+          "table_price": "$291 for 4, Saturday",
           "sources": [
             {
               "label": "Bryce ski rates",
-              "url": "https://bryceresort.com/ski-snowboard-resort/"
+              "url": "https://bryceresort.com/winter/ski-and-snowboard",
+              "read": "2026-12-14"
             },
             {
               "label": "Bryce lessons",
-              "url": "https://bryceresort.com/winter/ski-and-snowboard/ski-and-snowboard-lessons"
+              "url": "https://bryceresort.com/winter/ski-and-snowboard/ski-and-snowboard-lessons",
+              "read": "2026-12-13"
+            },
+            {
+              "label": "Conditions",
+              "url": "https://bryceresort.com/mountain-info/conditions",
+              "read": "2026-12-13"
+            },
+            {
+              "label": "Directions",
+              "url": "https://bryceresort.com/information/directions",
+              "read": "2026-12-13"
             }
           ],
           "card_figure": {
             "figure": "$291",
-            "small": "Saturday lift tickets for 4 online, estimate; rentals extra"
-          }
+            "small": "Saturday lift tickets for 4 online (the 5-year-old free), estimate; rentals extra"
+          },
+          "table_detail": "$571 with rentals and helmets; 5 and under free"
         },
         {
           "id": "massanutten",
           "name": "Massanutten Resort",
-          "where": "McGaheysville, VA · about 98 miles from the White House in a straight line",
-          "getting_there": "Drive; buy online early, since prices rise as tickets sell.",
+          "where": "Massanutten, VA · about 2 hours from DC, its site says",
+          "getting_there": "Drive, by I-66 West and US-33 West. Put \"Massanutten Resort\" in your GPS, not \"Massanutten, Virginia\".",
           "kids": [
-            "Kids 6 and under get a free season pass with a paid adult season pass (bought in person)",
-            "Everyone on the snow needs a ticket, even on the beginner Meadow",
-            "Some lesson packages include a lift ticket"
+            "Its home page says kids under 6 ski free; its rates page doesn't, so confirm",
+            "Group lessons for ages 7–12; ages 3–6 need their own instructor",
+            "A separate learning area with carpet lifts",
+            "Snow tubing, plus an indoor water park if the weather turns"
           ],
           "price_rows": [
             [
-              "Weekend 8-hour, adult / junior & senior, starting at",
+              "Weekend 8-hour, adult / junior, starting at",
               "$99 / $90"
             ],
             [
-              "Weekday 8-hour, adult / junior & senior, starting at",
-              "$67 / $63"
-            ],
-            [
-              "Weekend 4-hour, adult / junior & senior, starting at",
+              "Weekend 4-hour, adult / junior, starting at",
               "$90 / $82"
             ],
             [
-              "Free 6-and-under season pass, fee per pass",
-              "$19"
+              "Weekday 8-hour, adult / junior, starting at",
+              "$67 / $63"
+            ],
+            [
+              "Holiday 8-hour, adult / junior, starting at",
+              "$112 / $102"
+            ],
+            [
+              "Rental, adult / junior",
+              "$57 / $55"
             ]
           ],
-          "price_note": "Starting rates on its hours and rates page; prices rise with demand. The page names no season and doesn't give the junior age range.",
-          "table_price": "Weekend from $99 adult, $90 junior",
+          "price_note": "Starting rates; they rise as tickets sell. Junior ages, tax and helmets aren't mentioned. If your 5-year-old needs a junior ticket, it's $378 for 4. Holidays: Dec 19–Jan 4, Jan 15–18, Feb 12–15.",
+          "table_price": "From $288 for 4, Saturday",
           "sources": [
             {
               "label": "Massanutten hours and rates",
-              "url": "https://www.massresort.com/play/snow-sports/hours-rates/"
+              "url": "https://www.massresort.com/snow-sports/hours-rates/",
+              "read": "2026-12-14"
+            },
+            {
+              "label": "Massanutten home page",
+              "url": "https://www.massresort.com/",
+              "read": "2026-12-13"
+            },
+            {
+              "label": "Lessons",
+              "url": "https://www.massresort.com/snow-sports/ski-lessons/",
+              "read": "2026-12-13"
+            },
+            {
+              "label": "Directions",
+              "url": "https://www.massresort.com/plan-your-visit/directions/",
+              "read": "2026-12-13"
             }
           ],
           "card_figure": {
-            "figure": "$99",
-            "small": "one adult, weekend starting rate; rises with demand"
-          }
+            "figure": "From $288",
+            "small": "Saturday 8-hour tickets for 4 if your 5-year-old skis free, estimate; rentals extra"
+          },
+          "table_detail": "If your 5-year-old skis free; from $512 with rentals"
         },
         {
           "id": "wisp",
@@ -1675,9 +1696,10 @@
           "where": "McHenry, MD · about 134 miles from the White House in a straight line",
           "getting_there": "Drive; lift and tubing tickets must be bought online in advance.",
           "kids": [
-            "Kids 5 and under ski free with a ticketed adult and a reloadable card; one child per adult",
-            "Youth tickets cover ages 6–12",
-            "Night skiing Wednesday and Thursday 4:30–8:30 p.m., Friday and Saturday 5–9 p.m."
+            "Ages 5 and under ski free, one child per ticketed adult",
+            "Wisp Kids: a full day for ages 5–12 with gear, lesson and lunch",
+            "Group lessons from age 8",
+            "Free three-lesson program for first-timers ages 8 and up, from January"
           ],
           "price_rows": [
             [
@@ -1685,44 +1707,311 @@
               "$119 / $139"
             ],
             [
-              "Fri–Sun day (not holidays), youth 6–12",
+              "Fri–Sun day (not holidays), youth 6–12 (online / window)",
               "$89 / $109"
             ],
             [
-              "Holiday day, adult (online / window)",
-              "$129 / $149"
-            ],
-            [
-              "Holiday day, youth (online / window)",
-              "$99 / $119"
+              "Holiday day, adult / youth (online)",
+              "$129 / $99"
             ],
             [
               "Mon–Thu day, adult / youth (online)",
               "$89 / $69"
             ],
             [
-              "Wednesday night, adult / youth (online)",
+              "Wednesday night from January, not holidays, adult / youth (online)",
               "$19 / $14"
             ],
             [
-              "RFID card, if you don't have one (per purchase)",
+              "Reloadable card, if you don't have one (per purchase)",
               "$5"
             ]
           ],
-          "price_note": "Winter 2026–27 holiday dates (higher rates): Dec 26–Jan 3, Jan 15–18, Feb 12–15. Day-of sales aren't guaranteed.",
-          "table_price": "Weekend $119 adult, $89 youth, 5 and under free",
+          "price_note": "Higher holiday rates: Dec 26–Jan 3, Jan 15–18, Feb 12–15. Night skiing is expected from January. Same-day tickets aren't guaranteed.",
+          "table_price": "$332 for 4, Saturday",
           "sources": [
             {
               "label": "Wisp lift tickets",
-              "url": "https://www.wispresort.com/?p=758"
+              "url": "https://www.wispresort.com/lift-tickets/",
+              "read": "2026-12-13"
+            },
+            {
+              "label": "Wisp lessons",
+              "url": "https://www.wispresort.com/winterlessons/",
+              "read": "2026-12-14"
+            },
+            {
+              "label": "Downhill Deals",
+              "url": "https://www.wispresort.com/downhill-deals/",
+              "read": "2026-12-13"
+            },
+            {
+              "label": "Free learn-to-ski program",
+              "url": "https://www.wispresort.com/aces-free-learn-to-ski-snowboard-program/",
+              "read": "2026-12-13"
+            },
+            {
+              "label": "Four-pack notice",
+              "url": "https://www.wispresort.com/mountain-report-cams/",
+              "read": "2026-12-13"
             }
           ],
           "card_figure": {
             "figure": "$332",
-            "small": "for 4 on a Saturday outside holiday dates, online, with one card fee · estimate; rentals extra"
+            "small": "for 4 on a Saturday outside holiday dates, online, with one card fee, estimate; rentals extra"
+          },
+          "read": "2026-12-13",
+          "table_detail": "5 and under free; includes a $5 card. Rentals extra"
+        },
+        {
+          "id": "wintergreen",
+          "name": "Wintergreen Resort",
+          "where": "Wintergreen, VA · about 124 miles from the White House in a straight line",
+          "getting_there": "Drive. Once there, the resort shuttle is free.",
+          "kids": [
+            "Ages 5 and under ski free, one child per ticketed adult",
+            "Little Rippers lessons for ages 3–4; they must be potty trained",
+            "Ridgely's Rippers for ages 5–12: a full Saturday with lunch",
+            "Reserve kids' programs by phone at least a day ahead: 434-325-8179"
+          ],
+          "price_rows": [
+            [
+              "Little Rippers, ages 3–4, two hours with lift ticket, Saturday / Mon–Thu",
+              "$219 / $154"
+            ],
+            [
+              "Ridgely's Rippers, ages 5–12, full day, Saturday / Mon–Thu",
+              "$234 / $189"
+            ],
+            [
+              "Add to a kids' program: gear / lift ticket",
+              "$29 / $29"
+            ],
+            [
+              "Thursday Locals Night lift ticket, adult / youth",
+              "$29 / $19"
+            ]
+          ],
+          "price_note": "We couldn't confirm which of its full-day ticket prices apply on a Saturday; check its ticket page. Holidays cost the Saturday rate for kids' programs.",
+          "table_price": "Saturday tickets: check its site",
+          "table_detail": "5 and under free; kids' Saturday program $234 plus $58 for ticket and gear",
+          "sources": [
+            {
+              "label": "Wintergreen kids' programs",
+              "url": "https://www.wintergreenresort.com/Kids-Ski-Programs/",
+              "read": "2026-12-14"
+            },
+            {
+              "label": "Four-pack",
+              "url": "https://www.wintergreenresort.com/mission-affordable-4-pack/",
+              "read": "2026-12-14"
+            },
+            {
+              "label": "Lift tickets",
+              "url": "https://www.wintergreenresort.com/lift-tickets/",
+              "read": "2026-12-13"
+            },
+            {
+              "label": "Special offers",
+              "url": "https://www.wintergreenresort.com/activity/special-offers/",
+              "read": "2026-12-13"
+            },
+            {
+              "label": "Shuttle",
+              "url": "https://www.wintergreenresort.com/shuttle/",
+              "read": "2026-12-13"
+            }
+          ],
+          "card_figure": {
+            "figure": "$219",
+            "small": "one child aged 3–4, two-hour Saturday lesson with lift ticket; gear extra"
           }
+        },
+        {
+          "id": "liberty",
+          "name": "Liberty Mountain Resort",
+          "where": "Fairfield, PA · an hour from the Beltway, its site says",
+          "getting_there": "Drive. Parking is free next to the main lodge; its site says the lots fill early on weekends and holidays.",
+          "kids": [
+            "Child group lessons at age 3, ages 4–6 and ages 7–12",
+            "Children in lessons must be potty trained",
+            "Lift tickets and rentals are extra; adding them to a group lesson costs less",
+            "Child lift tickets cover ages 5–12",
+            "Epic Pass holders save 20% on group lessons"
+          ],
+          "price_rows": [],
+          "price_note": "We couldn't read its ticket page. Its site says lift tickets are limited, so buy ahead.",
+          "table_price": "Check its site",
+          "table_detail": "We couldn't read its ticket page",
+          "sources": [
+            {
+              "label": "Liberty lessons",
+              "url": "https://www.libertymountainresort.com/plan-your-trip/ski-and-ride-lessons.aspx",
+              "read": "2026-12-13"
+            },
+            {
+              "label": "Getting to Liberty",
+              "url": "https://www.libertymountainresort.com/explore-the-resort/about-the-resort/getting-here.aspx",
+              "read": "2026-12-13"
+            },
+            {
+              "label": "Know before you go",
+              "url": "https://www.libertymountainresort.com/plan-your-trip/ski-and-ride-lessons/know-before-you-go.aspx",
+              "read": "2026-12-13"
+            },
+            {
+              "label": "Liberty home page",
+              "url": "https://www.libertymountainresort.com/",
+              "read": "2026-12-13"
+            }
+          ],
+          "card_figure": {
+            "text": "Check its site",
+            "small": "for ticket prices; we couldn't read its ticket page"
+          }
+        },
+        {
+          "id": "whitetail",
+          "name": "Whitetail Resort",
+          "where": "Mercersburg, PA · 90 minutes from the Beltway, its site says",
+          "getting_there": "Drive. Parking is free next to the main lodge.",
+          "kids": [
+            "Child group lessons at age 3, ages 4–6 and ages 7–12",
+            "Children in lessons must be potty trained",
+            "Lift tickets and rentals are extra; adding them to a group lesson costs less",
+            "Epic Pass holders save 20% on group lessons"
+          ],
+          "price_rows": [
+            [
+              "Sunday night, 3 p.m. to close, lift ticket bought online",
+              "$49"
+            ],
+            [
+              "Sunday night rental bought online",
+              "$12"
+            ]
+          ],
+          "price_note": "Sunday nights only; its page gives no start date or holiday rule. We couldn't read its Saturday price.",
+          "table_price": "Saturday: check its site",
+          "sources": [
+            {
+              "label": "Whitetail lessons",
+              "url": "https://www.skiwhitetail.com/plan-your-trip/ski-and-ride-lessons.aspx",
+              "read": "2026-12-13"
+            },
+            {
+              "label": "Whitetail snow report (Sunday night offer)",
+              "url": "https://www.skiwhitetail.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+              "read": "2026-12-13"
+            },
+            {
+              "label": "Getting to Whitetail",
+              "url": "https://www.skiwhitetail.com/explore-the-resort/about-the-resort/getting-here.aspx",
+              "read": "2026-12-13"
+            }
+          ],
+          "card_figure": {
+            "figure": "$49",
+            "small": "per person, Sunday night lift ticket bought online; check Saturday prices"
+          },
+          "read": "2026-12-13",
+          "table_detail": "Sunday nights from 3 p.m.: $49 online, rental $12"
         }
-      ]
+      ],
+      "table_note": "Saturday prices are outside holiday dates; Wisp and Whitetail were read Dec 13.",
+      "lessons": {
+        "age_heading": "Youngest lesson",
+        "note": "One child, from each hill's lesson page on the date shown. Lift ticket and rental are extra unless the row says so.",
+        "rows": [
+          {
+            "hill": "wintergreen",
+            "youngest": "Ages 3–4, Little Rippers, 2 hours",
+            "price": "$219 Saturday",
+            "detail": "Lift ticket included; gear $29. Mon–Thu $154. Ages 5–12: full Saturday with lunch, $234, plus $29 for ticket and $29 for gear.",
+            "read": "2026-12-14",
+            "source": {
+              "label": "Kids' programs",
+              "url": "https://www.wintergreenresort.com/Kids-Ski-Programs/"
+            }
+          },
+          {
+            "hill": "massanutten",
+            "youngest": "Ages 3–6, one-on-one only, 1 hour",
+            "price": "$140",
+            "detail": "Group lessons start at age 7.",
+            "read": "2026-12-13",
+            "source": {
+              "label": "Lessons",
+              "url": "https://www.massresort.com/snow-sports/ski-lessons/"
+            }
+          },
+          {
+            "hill": "bryce",
+            "youngest": "Skiers from 4½ to 7, one-on-one, 90 minutes",
+            "price": "$260",
+            "detail": "Full-day ticket, rental and helmet included. Ages 8 and up, first time: $275.",
+            "read": "2026-12-13",
+            "source": {
+              "label": "Lessons",
+              "url": "https://bryceresort.com/winter/ski-and-snowboard/ski-and-snowboard-lessons"
+            }
+          },
+          {
+            "hill": "wisp",
+            "youngest": "Ages 5–12, Wisp Kids, full day",
+            "price": "$299",
+            "detail": "Lift ticket, gear, helmet and lunch included; tax extra. Fridays to Sundays; holidays $339.",
+            "read": "2026-12-14",
+            "source": {
+              "label": "Lessons",
+              "url": "https://www.wispresort.com/winterlessons/"
+            }
+          },
+          {
+            "hill": "liberty",
+            "youngest": "Age 3, child group lessons",
+            "price": "Price not listed",
+            "detail": "Ages 4–6 and 7–12 have their own groups.",
+            "read": "2026-12-13",
+            "source": {
+              "label": "Lessons",
+              "url": "https://www.libertymountainresort.com/plan-your-trip/ski-and-ride-lessons.aspx"
+            }
+          },
+          {
+            "hill": "whitetail",
+            "youngest": "Age 3, child group lessons",
+            "price": "Price not listed",
+            "detail": "Ages 4–6 and 7–12 have their own groups.",
+            "read": "2026-12-13",
+            "source": {
+              "label": "Lessons",
+              "url": "https://www.skiwhitetail.com/plan-your-trip/ski-and-ride-lessons.aspx"
+            }
+          }
+        ]
+      },
+      "conditions_links": {
+        "intro": "Check the hill is open before you buy. Lift counts and webcams:",
+        "pages": [
+          [
+            "liberty-conditions.html",
+            "Liberty"
+          ],
+          [
+            "massanutten-conditions.html",
+            "Massanutten"
+          ],
+          [
+            "wintergreen-conditions.html",
+            "Wintergreen"
+          ],
+          [
+            "wisp-conditions.html",
+            "Wisp"
+          ]
+        ]
+      }
     },
     "las-vegas": {
       "place": "Las Vegas",
