@@ -2017,32 +2017,35 @@
       "hero_slug": "lee-canyon-base-2012",
       "hero_alt": "Skiers and snowboarders at the snowy base area of Lee Canyon, with lifts and a tree-lined slope behind, during a snowfall",
       "hero_place": "The base area at Lee Canyon (then Las Vegas Ski and Snowboard Resort), Mount Charleston, Nevada, December 2012; an older photo, not today's conditions.",
-      "subhead": "Lee Canyon, under an hour from the Strip, and Brian Head in southern Utah: free tickets for kids 12 and under, lesson ages, gear prices and snow tubing.",
+      "subhead": "Lee Canyon, 45 to 60 minutes from Las Vegas, and Brian Head in southern Utah. Kids 12 and under ski free at both with a free Power Kids pass.",
       "answer": {
-        "label": "Kids 12 and under ski free at both hills",
-        "figure": "$0",
+        "label": "First ski day for 4 at Lee Canyon: from about",
+        "figure": "$160",
         "hill": "lee-canyon",
-        "basis": "Free Power Kids pass. Lee Canyon day for 4 with gear, kids' lessons: from about $160 (estimate, Dec 14)."
+        "basis": "Adult tickets, gear, kids' lessons; busy days cost more. Kids' tickets are free. Estimate, read Dec 14."
       },
       "bullets": [
         {
-          "label": "Closest",
+          "label": "First time, ages 5 and 8",
           "hill": "lee-canyon",
-          "text": "a 45- to 60-minute drive from Vegas, it says; parking is free"
+          "text": "both can take the same 2-hour lesson (ages 4–12). At Brian Head, a beginner age 5 needs a one-on-one lesson"
         },
         {
           "label": "Both open",
-          "text": "on Dec 14, Lee Canyon listed 22 of 34 trails open and Brian Head 72 of 73",
-          "until": "2026-12-21"
-        },
-        {
-          "label": "Free kids pass",
-          "text": "one Power Kids pass covers both hills, with no blackout dates; sign kids up online before you go"
+          "text": "on Dec 14, Lee Canyon had 22 of 34 trails open and Brian Head 72 of 73. Lee Canyon plans normal hours, 9 a.m. to 4 p.m., on Christmas Day",
+          "until": "2026-12-25"
         },
         {
           "label": "Snow tubing",
           "hill": "brian-head",
-          "text": "from $25 per person for 1.5 hours, ages 4 and up; check that it has opened. Lee Canyon doesn't allow tubing"
+          "text": "ages 4 and up, 1.5 hours; Lee Canyon doesn't allow tubing. Planned to open Dec 18, conditions permitting",
+          "until": "2026-12-18"
+        },
+        {
+          "label": "Snow tubing",
+          "hill": "brian-head",
+          "text": "ages 4 and up, 1.5 hours; Lee Canyon doesn't allow tubing. Check that it has opened",
+          "from": "2026-12-19"
         },
         {
           "label": "Closed this winter",
@@ -2059,7 +2062,7 @@
           "ids": [
             "lee-canyon"
           ],
-          "why": "From about $160 for 4: two adult tickets $18, gear $40, two kids' helmets $24, two kids' lessons $78. These are the lowest posted prices and they rise with demand; we couldn't read a price for a set Saturday."
+          "why": "Estimate: from about $160 for 4. Adult tickets $18, gear $40, kids' helmets $24, kids' lessons $78, all at the lowest posted prices. At the top lesson price it's about $280. Tax, adult helmets ($12 each) and the reusable lift card, whose price we couldn't find, are extra."
         },
         {
           "label": "First lessons, ages 4 to 6",
@@ -2087,27 +2090,26 @@
           "ids": [
             "lee-canyon"
           ],
-          "why": "Mountaineers (ages 4–6) and Freeriders (ages 7–12), 9 a.m. to noon; first dates are Jan 9–10 and Feb 20–21."
+          "why": "Mountaineers (ages 4–6) and Freeriders (ages 7–12), 9 a.m. to noon; sessions start Jan 9 or 10, and Feb 20 or 21. Power Kids pass required."
         },
         {
           "label": "Weekend away, or tubing",
           "ids": [
             "brian-head"
           ],
-          "why": "About 2.5 to 3 hours from Las Vegas, by its own pages."
+          "why": "About 2.5 to 3 hours from Las Vegas. Check that tubing has opened; we haven't priced lodging."
         }
       ],
       "hills": [
         {
           "id": "lee-canyon",
           "name": "Lee Canyon",
-          "where": "Mount Charleston, NV · 45 to 60 minutes' drive from Las Vegas, it says",
-          "getting_there": "Drive: 45 to 60 minutes depending on traffic, its FAQ says. Parking is free. Chains are usually needed only during or right after a snowstorm. It plans normal hours, 9 a.m. to 4 p.m., on Christmas Day.",
+          "where": "Mount Charleston, NV · 45 to 60 minutes' drive from Las Vegas",
+          "getting_there": "Drive: 45 to 60 minutes depending on traffic, its FAQ says. Parking is free. Chains are usually needed only during or right after a snowstorm.",
           "kids": [
             "Group lessons from age 4; ages 12 and under ski free",
-            "Free tickets need a free Power Kids pass; sign kids up online first",
-            "Snow Kids: 2-hour lessons at 10 a.m. or 1 p.m., ages 4–12 (snowboard from 6)",
-            "Kids under 13 in Snow Kids must wear a helmet, and you provide it; rental helmets are limited",
+            "Sign kids up for the free Power Kids pass online first; no blackout dates",
+            "Kids under 13 must wear a helmet in Snow Kids lessons, and you provide it; rental helmets are limited",
             "Mountaineers (ages 4–6, ski only) and Freeriders (ages 7–12): four weekend mornings per session"
           ],
           "price_rows": [
@@ -2136,7 +2138,7 @@
               "$279–$399"
             ]
           ],
-          "price_note": "Tickets are sold online only. Ticket and rental prices go up with demand, so your date may cost more than the starting price. Each ticket comes with $10 Lee Cash for food, drinks and clothing. Tax isn't mentioned.",
+          "price_note": "Tickets are sold online only and go on a reusable card; we couldn't find the card's price. Ticket and gear prices go up with demand. Each ticket comes with $10 Lee Cash for food, drinks and clothing. Tax isn't mentioned.",
           "table_price": "Adults from $9 online; kids free",
           "sources": [
             {
@@ -2186,23 +2188,22 @@
             }
           ],
           "card_figure": {
-            "figure": "$0",
-            "small": "kids 12 and under with the free Power Kids pass"
+            "figure": "From $9",
+            "small": "adult day ticket online; kids 12 and under free with the Power Kids pass"
           },
-          "table_detail": "Gear from $10 each on select days, helmet $12"
+          "table_detail": "Gear from $10 each on the cheapest days, helmet $12"
         },
         {
           "id": "brian-head",
           "name": "Brian Head Resort",
-          "where": "Brian Head, UT · about 2.5 to 3 hours from Las Vegas, its pages say",
+          "where": "Brian Head, UT · about 2.5 to 3 hours' drive from Las Vegas",
           "getting_there": "Drive. Its directions page gives both 2.5 and 3 hours from Las Vegas. Parking is free, first come, first served, and a free town shuttle links the two lodges.",
           "kids": [
             "One-on-one lessons from age 3, tubing from age 4; ages 12 and under ski free",
-            "Free tickets come with the Power Kids pass; for lessons, the ticket window also has a free kids' day pass",
-            "Ages 3–6: one-on-one lessons for 1, 2 or 4 hours, any level",
+            "For lessons, the ticket window also has a free kids' day pass",
             "Ages 7–12: Mountain Explorers groups take beginners; the ages 5–8 group is for kids who can already stop and turn",
-            "Book ages 3–6 at least 5 days ahead: its page adds 20% after that, and 40% in the last 24 hours",
-            "Tubing from age 4; kids under 50 pounds ride alone in their own tube, with a ticketed adult in another lane"
+            "Book ages 3–6 at least 5 days ahead: late booking adds 15% to 40%, and its pages disagree on how much",
+            "Tubing: kids under 50 pounds ride alone in their own tube, with a ticketed adult in another lane. Check that it has opened"
           ],
           "price_rows": [
             [
@@ -2230,7 +2231,7 @@
               "$25+"
             ]
           ],
-          "price_note": "Walk-up gear for 4 with two kids' helmets is $184; booking online costs less, it says. Lift tickets cost less the earlier you buy and come with $10 resort credit. Tax isn't mentioned.",
+          "price_note": "Walk-up gear for 4 with two kids' helmets adds up to $184; booking online costs less, it says. Lift tickets cost less the earlier you buy and come with $10 resort credit. Tax isn't mentioned.",
           "table_price": "Adults from $9 on many days; kids free",
           "sources": [
             {
@@ -2275,11 +2276,11 @@
             }
           ],
           "card_figure": {
-            "figure": "$0",
-            "small": "kids 12 and under with the free Power Kids pass"
+            "figure": "From $9",
+            "small": "adult day ticket on many days; kids 12 and under free with the Power Kids pass"
           },
           "read": "2026-12-13",
-          "table_detail": "Walk-up gear for 4 with two kids' helmets: $184"
+          "table_detail": "Gear for 4 at the walk-up price, with two kids' helmets: $184 (our sum); less online"
         }
       ],
       "description": "Skiing near Las Vegas with kids: Lee Canyon and Brian Head, where kids 12 and under ski free, with lesson ages, gear and tubing, read and dated.",
@@ -2291,7 +2292,7 @@
             "hill": "lee-canyon",
             "youngest": "Ages 4–12, Snow Kids, 2 hours (snowboard from 6)",
             "price": "$39–$99",
-            "detail": "At 10 a.m. or 1 p.m. Private, 3 hours, from age 4: $199–$399 for up to 4 people per instructor; ask if that's per person.",
+            "detail": "At 10 a.m. or 1 p.m. Private, 3 hours, from age 4 (snowboard from 6): $199–$399; its page doesn't say if that's per person or per group, and it conflicts on holiday dates, so ask first.",
             "read": "2026-12-14",
             "source": {
               "label": "Snow Kids",
@@ -2300,9 +2301,9 @@
           },
           {
             "hill": "brian-head",
-            "youngest": "Ages 3–6, one-on-one, 1, 2 or 4 hours",
+            "youngest": "Ages 3–6, one-on-one, 1, 2 or 4 hours. Ages 7–12: groups that take beginners, 2, 4 or 6 hours",
             "price": "Price not listed",
-            "detail": "It shows when you pick a date. Ages 7–12: 2-, 4- or 6-hour groups that take beginners.",
+            "detail": "You see it when you pick a date.",
             "read": "2026-12-14",
             "source": {
               "label": "Ages 3–6 private lessons",
@@ -2311,7 +2312,7 @@
           }
         ]
       },
-      "table_note": "We couldn't read a price for a set Saturday.",
+      "table_note": "Brian Head's lift prices were read Dec 13. To see a Saturday price, pick the date on the hill's ticket page.",
       "conditions_links": {
         "intro": "Lift counts and webcams:",
         "pages": [

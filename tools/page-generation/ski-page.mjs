@@ -66,7 +66,8 @@ export function validateSkiCity(city) {
   for (const h of city.hills) if (h.read && (!ISO.test(h.read) || h.read > city.observed_on)) errors.push(`${h.id}: read`);
   for (const x of [city.answer, ...city.picks]) if (x?.read && (!ISO.test(x.read) || x.read > city.observed_on)) errors.push(`${x.label}: read`);
   for (const b of city.bullets) if (b.until && !ISO.test(b.until)) errors.push(`bullet ${b.label}: until`);
-  for (const b of city.bullets) if (b.source && (!/^https:\/\//.test(b.source.url ?? "") || !b.source.label)) errors.push(`bullet ${b.label}: source`);
+  for (const b of city.bullets) if (b.from && !ISO.test(b.from)) errors.push(`bullet ${b.label}: from`);
+  for (const b of city.bullets) if (b.source && (!/^https:\/\//.test(b.source.url ?? "") || !b.source.label || (b.source.read && (!ISO.test(b.source.read) || b.source.read > city.observed_on)))) errors.push(`bullet ${b.label}: source`);
   for (const p of city.picks) for (const id of p.ids) if (!ids.has(id)) errors.push(`pick ${p.label}: unknown ${id}`);
   for (const b of city.bullets) if (b.hill && !ids.has(b.hill)) errors.push(`bullet ${b.label}: unknown ${b.hill}`);
   if (city.answer && !ids.has(city.answer.hill)) errors.push("answer hill");
@@ -144,8 +145,8 @@ export function skiPage(slug, data = skiData(), today = easternDate()) {
     ? `<p class="holiday-answer-figure"><span>${e(city.answer.label)}</span><strong>${e(city.answer.figure)}</strong><small>${e(city.answer.basis)}</small></p>`
     : "";
   const bullets = city.bullets
-    // `until`: last day a dated line (such as a planned opening) shows.
-    .filter((b) => (fresh || !hasPrice(b.text)) && (!b.until || today <= b.until))
+    // `until`: last day a dated line (such as a planned opening) shows; `from`: first day its follow-up shows.
+    .filter((b) => (fresh || !hasPrice(b.text)) && (!b.until || today <= b.until) && (!b.from || today >= b.from))
     .map((b) => `<li><strong>${e(b.label)}:</strong> ${b.hill ? `${link(byId(b.hill))}, ` : ""}${e(b.text)}${b.anchor ? ` (<a href="#${e(b.anchor)}">details</a>)` : ""}${b.source ? ` (<a href="${e(b.source.url)}">${e(b.source.label)}</a>, read ${short(b.source.read ?? obs)})` : ""}</li>`).join("");
   // A price_pick ("cheapest ...") means nothing without its figure, so it drops when prices go stale.
   const picks = city.picks.filter((p) => fresh || !p.price_pick).map((p) => `<li><strong>${e(p.label)}:</strong> ${p.ids.map((id) => link(byId(id))).join(" or ")}.${readFresh(p) || !hasPrice(p.why) ? ` ${e(p.why)}` : ""}</li>`).join("");

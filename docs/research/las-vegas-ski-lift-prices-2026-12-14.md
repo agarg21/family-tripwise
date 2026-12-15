@@ -23,3 +23,5 @@ QUEUE G16, holiday calendar row 12 (/ski/skiing-near-las-vegas-with-kids.html). 
 
 Not readable: both date-priced stores (store.leecanyonlv.com, shop.brianhead.com) return no text, so no Saturday total; no retry.
 Sums (estimates): Lee Canyon lowest first day 2 x 9 + 4 x 10 + 2 x 12 + 2 x 39 = $160. Brian Head walk-up gear 2 x 46 + 2 x 35 + 2 x 11 = $184.
+At the top lesson price: 18 + 40 + 24 + 2 x 99 = $280.
+More observed wording used on the page: Lee Canyon rentals "Supplies & sizes are limited" (helmets); Mountaineers "ski only"; Freeriders and Mountaineers require the "Free Power Kids season pass". Brian Head First Tracks (ages 3-6) "Any Ability Level"; "review variable pricing at the time of booking" and "Availability and pricing appear when you check dates and book"; kids 12 and under "can pick up a free kids' day pass at the ticket window" for lessons.
