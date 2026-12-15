@@ -68,7 +68,7 @@ test("G13 (12-13): the top answer figure stays at 30 words or fewer (DC 45, Chic
     const fig = html.match(/<p class="holiday-answer-figure">[\s\S]*?<\/p>/);
     return fig ? fig[0].replace(/<[^>]+>/g, " ").replace(/&[a-z#0-9]+;/g, "x").trim().split(/\s+/).length : 0;
   };
-  const day = "2026-12-13";
+  const day = "2026-12-14";
   // Boston (40 before) and Las Vegas (54 before) joined on 12-13 (second release).
   for (const slug of ["chicago", "washington-dc", "boston", "las-vegas"]) {
     const n = words(skiPage(slug, skiData(), day));
@@ -96,4 +96,14 @@ test("Rhea picks 12-14 row 2: NYC kids' lessons table shows dated lesson prices 
   const bad = structuredClone(city);
   bad.lessons.rows[0].youngest = "Ages 4, $10";
   assert.ok(validateSkiCity(bad).some((x) => /youngest holds a price/.test(x)));
+});
+
+test("G16 row 12: Boston family-of-4 totals match the posted ticket prices and hide after 30 days", () => {
+  const data = skiData();
+  const on = visible(skiPage("boston", data, "2026-12-14"));
+  const totals = { "Blue Hills": 3 * 62 + 30, Nashoba: 3 * 80 + 39, Wachusett: 2 * 75 + 70 + 25, "Pats Peak": 2 * 105 + 95 + 24, "Pats Peak Mon–Thu": 2 * 76 + 66 };
+  for (const [hill, sum] of Object.entries(totals)) assert.ok(on.includes(`$${sum}`), `${hill}: $${sum}`);
+  assert.doesNotMatch(on, /not posted yet/);
+  const late = visible(skiPage("boston", data, "2027-01-14"));
+  for (const sum of Object.values(totals)) assert.ok(!late.includes(`$${sum}`), `$${sum} hidden 31 days after the read`);
 });
