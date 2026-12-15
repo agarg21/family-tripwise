@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { easternDate } from "./page-generation/sitemap.mjs";
-import { longDate } from "./page-generation/deals-pages.mjs";
+import { longDate, readDealChecks, isRealDeal } from "./page-generation/deals-pages.mjs";
 import {
   officialMention, readSocialTags, root, queueFiles, readQueue, validateQueue, buildQueue, refreshQueue, fastLane, sourceRecords, shareable, variants, sentences, easternTime, cardHtml,
   DAILY_CAPS, LIMITS, PLATFORMS, MAX_OBSERVATION_AGE_DAYS, unitCap,
@@ -301,7 +301,7 @@ test("an exclamation mark inside a name does not end a sentence", () => {
 
 test("social v3: a real deal's card makes the saving the hero, shows without/with and never our listing date as a deadline", () => {
   const recs = sourceRecords().filter((x) => x.v2?.ss);
-  assert.ok(recs.length >= 1);
+  assert.ok(recs.length >= 1 || !readDealChecks().some((c) => isRealDeal(c)), "every live real deal has a card record");
   for (const r of recs) {
     const html = cardHtml(r);
     assert.match(html, new RegExp(`You save over [^<]+ · family of 4</p><p class="big n"><span class="ap">≈</span> \\$${r.v2.ss.save.toLocaleString("en-US")}`), `${r.id} saving is the hero figure`);

@@ -15,7 +15,6 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const pagePath = join(root, "site", "where-to-stay", "las-vegas-family-hotels.html");
 
 // The Jan 22 weekend leaves the page Jan 15, 2027 (a week before arrival); holiday tables leave Dec 18 and Dec 25.
-const buildDay = process.env.FT_BUILD_DATE || new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
 const weekendLive = buildDay < "2027-01-15";
 
 function schemas(html) {

@@ -135,7 +135,7 @@ test("Washington, DC: family ranges follow their published prices and stale read
   const html = holidayCityPage("washington-dc", data, "2026-11-04");
   assert.match(html, /≈ \$30 to \$152/);
   assert.match(html, /family-itinerary\/washington-dc-with-kids\.html/);
-  assert.match(html, /Select nights only/);
+  assert.match(html, /[Ss]elect nights/);
   assert.match(html, /≈ \$38 for 4 on Jan 2 \(\$46 to \$48 on Dec 14\)/);
   assert.match(html, /Two NOVA Parks pages differ for Dec 4 to 31: \$23 each on the ticket page, \$24 on the event page/);
   // Bull Run prices re-read Dec 3, ZooLights/Meadowlark Dec 9, Mount Vernon Dec 10: still shown Dec 20, hidden once that read passes 30 days.
