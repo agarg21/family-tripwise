@@ -7554,7 +7554,7 @@
       "seo_title": "Chicago Christmas With Kids: Free Events, Family of 4 Cost",
       "card": "holidays-chicago",
       "party": "2 adults + 2 kids, ages 4 and 8",
-      "check_note": "The City of Chicago's pages and the market's dates page didn't open for us, so those dates come from Choose Chicago, the city's tourism board.",
+      "check_note": "The City of Chicago's pages didn't open for us, so the Millennium Park rink's dates come from Choose Chicago, the city's tourism board.",
       "picks": [
         {
           "label": "Thanksgiving Day, Thu Nov 26",
@@ -7563,6 +7563,25 @@
           ],
           "why": "Free parade from 7:45 a.m. (the organizer's site says 8 to 11). Also free: Morton Arboretum grounds in Lisle (a drive west; last entry 3 p.m.) and Lincoln Park Zoo (no Thanksgiving hours posted). Closed: ZooLights, Holiday Magic, Lightscape.",
           "until": "2026-11-26"
+        },
+        {
+          "label": "Christmas Eve, Thu Dec 24",
+          "ids": [
+            "griffin-msi",
+            "christkindlmarket"
+          ],
+          "why": "Museum from 9:30 a.m. (Hyde Park, so allow travel time), then the downtown market before it closes at 4 p.m.",
+          "from": "2026-12-15",
+          "until": "2026-12-24"
+        },
+        {
+          "label": "Christmas Day, Fri Dec 25",
+          "ids": [
+            "skydeck-holidays"
+          ],
+          "why": "Check its hours first. Backup: a walk on the Morton Arboretum grounds in Lisle, free by day.",
+          "from": "2026-12-15",
+          "until": "2026-12-25"
         },
         {
           "label": "Kids under 6",
@@ -7578,7 +7597,11 @@
               "text": "Free on reserved Mondays through Dec 14.",
               "until": "2026-12-14"
             },
-            "Strollers and wagons allowed."
+            "Strollers and wagons allowed.",
+            {
+              "text": "Closed Dec 24 and 25.",
+              "until": "2026-12-25"
+            }
           ]
         },
         {
@@ -7603,7 +7626,8 @@
           "ids": [
             "winter-wonderfest",
             "griffin-msi",
-            "garfield-winter-show"
+            "garfield-winter-show",
+            "skydeck-holidays"
           ],
           "why": "Indoor options, from the organizers' pages."
         },
@@ -7626,12 +7650,33 @@
           {
             "id": "christkindlmarket",
             "short": "Christkindlmarket downtown",
-            "dec24": "last day, hours not listed (Wrigleyville runs to Dec 31; its Dec 25 hours not posted)"
+            "dec24": "11 a.m. to 4 p.m., its last day",
+            "read": "2026-12-14"
+          },
+          {
+            "id": "griffin-msi",
+            "short": "Griffin Museum of Science and Industry",
+            "dec24": "9:30 a.m. to 4 p.m.",
+            "dec25": "closed"
+          },
+          {
+            "id": "skydeck-holidays",
+            "short": "Skydeck (Willis Tower)",
+            "dec24": "Santa photos 10 a.m. to 5 p.m.",
+            "dec25": "open",
+            "dec25_note": "says it opens 365 days a year; Christmas Day hours not posted"
+          },
+          {
+            "id": "morton-illumination",
+            "short": "Morton Arboretum grounds (Lisle)",
+            "read": "2026-12-14",
+            "dec25": "open",
+            "dec25_note": "free by day; members only before 9 a.m., closing time not posted; buildings and Children's Garden closed; Illumination not confirmed",
+            "dec24": "last entry 2 p.m., closes 3 p.m.; Illumination nights not confirmed"
           },
           {
             "id": "zoolights",
             "short": "ZooLights (Lincoln Park Zoo)",
-            "read": "2026-11-30",
             "dec25": "closed",
             "dec24": "closed"
           },
@@ -7646,38 +7691,39 @@
             "id": "winter-wonderfest",
             "short": "Winter WonderFest (Navy Pier)",
             "dec25": "closed",
-            "dec24": "holiday hours, times not posted"
+            "dec24": "open, times not posted; Navy Pier itself 11 a.m. to 5 p.m."
           },
           {
             "id": "chicago-lightscape",
             "short": "Lightscape (Botanic Garden)",
             "dec25": "closed",
-            "dec24": "hours not posted"
+            "dec24": "open, hours not posted",
+            "read": "2026-12-14"
           },
           {
             "id": "long-grove-vintage-holidays",
             "short": "Long Grove Vintage Holidays",
-            "dec24": "last day, no schedule posted for it"
+            "dec24": "last day, hours not posted",
+            "read": "2026-12-15"
           },
           {
             "id": "bass-pro-santa",
             "short": "Bass Pro Santa (Bolingbrook)",
-            "dec24": "last day, hours not listed"
-          },
-          {
-            "id": "morton-illumination",
-            "short": "Morton Arboretum grounds (Lisle)",
-            "read": "2026-12-02",
-            "dec25": "open",
-            "dec25_note": "free by day; members only before 9 a.m., closing time not posted; buildings and Children's Garden closed; Illumination not confirmed",
-            "dec24": "closes 3 p.m. (last entry 2 p.m.); not a listed free day; Illumination not confirmed"
+            "dec24": "last day, hours not posted"
           },
           {
             "id": "maggie-daley-ribbon",
             "short": "Maggie Daley Skating Ribbon",
             "dec25": "open",
-            "dec25_note": "fewer sessions than usual, times not listed",
-            "dec24": "fewer sessions than usual, times not listed"
+            "dec25_note": "fewer sessions, times not posted",
+            "dec24": "open, fewer sessions, times not posted"
+          },
+          {
+            "id": "ccm-winter-weeks",
+            "short": "Chicago Children's Museum (Navy Pier)",
+            "dec24": "museum hours not posted; Navy Pier itself 11 a.m. to 5 p.m.",
+            "dec25": "closed",
+            "dec25_note": "Navy Pier is closed"
           }
         ]
       },
@@ -7687,10 +7733,6 @@
         "source_url": "https://www.choosechicago.com/press-media/whats-new-in-chicago/whats-new-and-happening-in-chicago-fall-2026-winter-2027/",
         "source_note": "dated Sep 10, 2026",
         "items": [
-          {
-            "until": "2027-01-04",
-            "text": "Holidays @ Skydeck, the Loop: Nov 13 to Jan 4, with Santa appearances"
-          },
           {
             "until": "2026-12-27",
             "text": "The Joffrey Ballet's The Nutcracker: Dec 4 to 27"
@@ -7838,7 +7880,9 @@
           "id": "christkindlmarket",
           "name": "Christkindlmarket",
           "place": "Daley Plaza, the Loop",
-          "dates": "Nov 20 to Dec 24, 2026 (the Wrigleyville market runs to Dec 31)",
+          "dates": [
+            "Nov 20 to Dec 24, 2026 (the Wrigleyville market runs to Dec 31). Sun to Thu 11 a.m. to 8 p.m., Fri and Sat to 9; Christmas Eve to 4 p.m."
+          ],
           "start_on": "2026-11-20",
           "end_on": "2026-12-24",
           "cost_label": "Free to enter",
@@ -7848,11 +7892,15 @@
             "Long entry lines reported Sat, Nov 21 (Sun-Times)"
           ],
           "extra": "Food, drinks and gifts.",
-          "watch": "The Chicago Sun-Times reported long lines wrapped around the entrance on Saturday, Nov 21. Check hours and stroller rules on the market's site.",
+          "watch": "The Chicago Sun-Times reported long lines wrapped around the entrance on Saturday, Nov 21. The Daley Plaza page doesn't mention strollers or quiet times.",
           "observed_on": "2026-11-21",
           "sources": [
             {
-              "label": "Christkindlmarket: plan your visit",
+              "label": "Christkindlmarket Daley Plaza: dates and hours (read Dec 14)",
+              "url": "https://www.christkindlmarket.com/daleyplaza/"
+            },
+            {
+              "label": "Christkindlmarket: plan your visit (read Nov 21)",
               "url": "https://www.christkindlmarket.com/plan/"
             },
             {
@@ -7860,48 +7908,71 @@
               "url": "https://www.choosechicago.com/press-media/whats-new-in-chicago/whats-new-and-happening-in-chicago-fall-2026-winter-2027/"
             },
             {
-              "label": "Chicago Sun-Times, Nov 21 (third party)",
+              "label": "Chicago Sun-Times, Nov 21 (third party; read Nov 21)",
               "url": "https://chicago.suntimes.com/chicago/2026/11/21/long-lines-crowds-christkindlmarket"
             }
-          ]
+          ],
+          "table_when": "Nov 20 to Dec 24"
         },
         {
           "id": "griffin-msi",
-          "name": "Christmas Around the World",
+          "name": "Christmas Around the World at Griffin Museum",
           "place": "Griffin Museum of Science and Industry, Hyde Park",
-          "dates": "Nov 7, 2026 to Jan 3, 2027",
+          "dates": [
+            "Nov 7, 2026 to Jan 3, 2027; 9:30 a.m. to 5:30 p.m. most days.",
+            {
+              "text": "Closed Christmas Day.",
+              "until": "2026-12-25"
+            }
+          ],
           "start_on": "2026-11-07",
           "end_on": "2027-01-03",
           "cost_label": "Museum admission, check price",
-          "cost_note": "Included in General Admission, the museum's exhibit page says. Its price table still didn't read clearly on Nov 13, so check the price on its pricing page. Kids are 3 to 11. No Illinois free days remain in 2026.",
+          "cost_note": "Included in General Admission, the museum's exhibit page says. We couldn't read its prices on Dec 15, so check its pricing page. Kids' tickets are ages 3 to 11; Chicago residents get money off. No Illinois free days remain in 2026.",
           "kids": [
             "Indoors: a four-story Grand Tree and light displays",
             "You can bring a stroller, except in posted exhibits",
             {
-              "text": "All-ages evening event Dec 19 (the Dec 10 one is 21+)",
+              "text": "All-ages evening event Sat Dec 19",
               "until": "2026-12-19"
             }
           ],
           "extra": "Food; check parking on the museum's page.",
           "watch": [
             {
-              "text": "Naughty or Nice: All Ages Edition is an evening event on Dec 19. The Dec 10 one is 21+.",
+              "text": "Christmas Eve 9:30 a.m. to 4 p.m.",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "New Year's Eve 9:30 a.m. to 4 p.m.",
+              "until": "2026-12-31"
+            },
+            {
+              "text": "New Year's Day 11 a.m. to 5:30 p.m.",
+              "until": "2027-01-01"
+            },
+            {
+              "text": "Naughty or Nice: All Ages Edition is an evening event on Dec 19.",
               "until": "2026-12-19"
             },
-            "Check hours on the museum's page."
+            "From Jan 4 the museum closes at 4 p.m."
           ],
-          "observed_on": "2026-11-13",
+          "observed_on": "2026-12-15",
           "sources": [
             {
-              "label": "Griffin MSI exhibit",
+              "label": "Griffin MSI exhibit (read Nov 13)",
               "url": "https://www.griffinmsi.org/exhibits/christmas-around-the-world"
+            },
+            {
+              "label": "Museum hours (read Dec 15)",
+              "url": "https://www.griffinmsi.org/hours"
             },
             {
               "label": "FAQ (read Nov 4)",
               "url": "https://www.griffinmsi.org/faq"
             },
             {
-              "label": "Pricing",
+              "label": "Pricing (read Dec 15)",
               "url": "https://www.griffinmsi.org/pricing"
             }
           ],
@@ -7984,6 +8055,10 @@
               "text": "Closed Dec 24 and 25.",
               "until": "2026-12-25",
               "from": "2026-12-16"
+            },
+            {
+              "text": "Open New Year's Eve and New Year's Day.",
+              "until": "2027-01-01"
             }
           ],
           "start_on": "2026-11-20",
@@ -8012,7 +8087,7 @@
               "text": "Santa nightly through Dec 23; photos cost extra",
               "until": "2026-12-23"
             },
-            "Last entry 8 p.m. Strollers and wagons allowed; crowded nights can be hard",
+            "Plan to enter by 8 p.m. Strollers and wagons allowed; crowded nights can be hard",
             {
               "text": "Sensory-friendly night: Tue Nov 24, lights static or slowed, music softer",
               "until": "2026-11-24"
@@ -8036,16 +8111,17 @@
               "from": "2026-12-22",
               "until": "2026-12-28"
             },
+            "The zoo's page gave last entry as 8:30 p.m. on Dec 15 and 8 p.m. on Nov 20.",
             "Security screening at entry: walk through scanners at the East and West Gates; bags and strollers may be inspected. Leave outside food and drinks at home."
           ],
-          "observed_on": "2026-11-20",
+          "observed_on": "2026-12-15",
           "sources": [
             {
-              "label": "Lincoln Park Zoo event page",
+              "label": "Lincoln Park Zoo event page (read Dec 15)",
               "url": "https://www.lpzoo.org/event/zoolights/"
             },
             {
-              "label": "Lincoln Park Zoo guest guidelines",
+              "label": "Lincoln Park Zoo guest guidelines (read Nov 20)",
               "url": "https://www.lpzoo.org/guest-guidelines-and-code-of-conduct/"
             }
           ]
@@ -8085,24 +8161,41 @@
               "from": "2026-12-07"
             }
           ],
-          "extra": "Horse-drawn carriage rides, weekends Nov 21 to Dec 20: $15 a seat, 5 and under free on a lap. About $45 for 2 adults and kids 4 and 8 (estimate).",
+          "extra": [
+            {
+              "text": "Horse-drawn carriage rides, weekends to Dec 20: $15 a seat, 5 and under free on a lap. About $45 for 2 adults and kids 4 and 8 (estimate).",
+              "until": "2026-12-20"
+            },
+            {
+              "text": "None listed after the carriage rides end Dec 20.",
+              "until": "2026-12-24",
+              "from": "2026-12-21"
+            }
+          ],
           "extra_stale": "Horse-drawn carriage rides on weekends to Dec 20 cost extra; check live.",
-          "watch": "A suburban outing: the organizer lists no transit, parking or stroller notes, so plan on driving. Carriages need a waiver, no refunds; sign-up said coming soon when we read it.",
+          "watch": [
+            "A suburban outing: the organizer lists no transit, parking or stroller notes, so plan on driving.",
+            {
+              "text": "Carriages need a reservation, no refunds, and may be canceled for weather.",
+              "until": "2026-12-20"
+            }
+          ],
           "observed_on": "2026-11-09",
           "sources": [
             {
-              "label": "Historic Downtown Long Grove",
+              "label": "Historic Downtown Long Grove (read Dec 15)",
               "url": "https://www.longgrove.org/festival/holiday-season/"
             },
             {
-              "label": "Visit Lake County listing",
+              "label": "Visit Lake County listing (read Nov 9)",
               "url": "https://www.visitlakecounty.org/Vintage-Holidays-in-Long-Grove-2026-11-20"
             },
             {
-              "label": "Secret Chicago, Nov 9 (news lead, third party; not used for facts)",
+              "label": "Secret Chicago (news lead, third party; not used for facts; read Nov 9)",
               "url": "https://secretchicago.com/vintage-holidays-returning-long-grove-illinois-2026/"
             }
-          ]
+          ],
+          "extra_observed_on": "2026-12-15"
         },
         {
           "id": "bass-pro-santa",
@@ -8152,7 +8245,7 @@
           "cost_low": 88,
           "cost_high": 88,
           "cost_basis": "4 at the $22 adult starting price; no child price is listed, and prices vary by date and time",
-          "table_cost_note": "from, if kids pay the adult price",
+          "table_cost_note": "if kids pay the adult price",
           "kids": [
             "A one-mile paved trail the arboretum says strollers can roll on",
             "Kids from age 4 count as a ticket on the AnyDay ticket",
@@ -8170,11 +8263,11 @@
           "observed_on": "2026-11-04",
           "sources": [
             {
-              "label": "Hours, incl. Dec 24-25 (read Dec 2)",
+              "label": "Hours, incl. Dec 24-25 (read Dec 14)",
               "url": "https://mortonarb.org/visit-the-arboretum/hours/"
             },
             {
-              "label": "Illumination (read Dec 3; no prices listed)",
+              "label": "Illumination (read Dec 14; no prices listed)",
               "url": "https://mortonarb.org/explore/activities/exhibitions/illumination/"
             },
             {
@@ -8184,7 +8277,8 @@
           ],
           "cost_read": "price from Oct 1 release, read Dec 3",
           "price_observed_on": "2026-12-03",
-          "extra_observed_on": "2026-12-03"
+          "extra_observed_on": "2026-12-03",
+          "cost_from": true
         },
         {
           "id": "chicago-lightscape",
@@ -8202,7 +8296,7 @@
           "free": false,
           "sensory_until": "2026-12-02",
           "kids": [
-            "1.3-mile trail, paved and crushed gravel; strollers welcome except on 21+ nights (Dec 10, Jan 1)",
+            "1.3-mile trail, paved and crushed gravel; strollers welcome except on 21+ nights (Jan 1)",
             "Kids under 3 free; most visitors spend 45 to 75 minutes",
             {
               "text": "Jingle Jam family nights with Santa: Wed Dec 9 and 16",
@@ -8224,7 +8318,13 @@
           "cost_priced": "The garden doesn't say whether that under-$30 price is for adults, kids 3 and up, or both.",
           "figure_note_priced": "price depends on the date; see Costs",
           "cost_note": "Prices change by date, time and demand, and non-members pay a service fee on each paid ticket. We couldn't open the ticket page to read adult and child prices.",
-          "watch": "Timed entry; don't come more than 15 minutes early. Rain or shine. Thu Dec 10 and Fri Jan 1 are 21+ only, with no strollers. Some nights close at 9:30 (last entry 7:45).",
+          "watch": [
+            "Timed entry; don't come more than 15 minutes early. Rain or shine. Fri Jan 1 is 21+ only, with no strollers. Some nights close at 9:30 (last entry 7:45).",
+            {
+              "text": "Christmas Eve: the garden says tickets are available but lists no hours for it.",
+              "until": "2026-12-24"
+            }
+          ],
           "observed_on": "2026-12-06",
           "sources": [
             {
@@ -8232,7 +8332,7 @@
               "url": "https://www.chicagobotanic.org/lightscape"
             },
             {
-              "label": "Lightscape FAQs",
+              "label": "Lightscape FAQs (read Dec 14)",
               "url": "https://www.chicagobotanic.org/lightscape/faq"
             },
             {
@@ -8389,8 +8489,36 @@
           "rank_after_free": true,
           "cost_note": "It runs as regular service, so normal CTA fares apply and there is no separate ticket, per CTA.",
           "kids": [
-            "Check CTA's schedule for today's line, then find the train in CTA Train Tracker (a candy cane) or the bus in CTA's holiday bus tracker (live only while it runs)",
-            "Santa waves from a sleigh on the train and from the bus roof hatch, per CTA",
+            {
+              "text": "Train days left, by line: Red Dec 15, 17, 19; Purple Dec 16, 18, 19; Yellow Dec 22",
+              "until": "2026-12-15",
+              "from": "2026-12-15"
+            },
+            {
+              "text": "Train days left, by line: Purple Dec 16, 18, 19; Red Dec 17, 19; Yellow Dec 22",
+              "until": "2026-12-16",
+              "from": "2026-12-16"
+            },
+            {
+              "text": "Train days left, by line: Red Dec 17, 19; Purple Dec 18, 19; Yellow Dec 22",
+              "until": "2026-12-17",
+              "from": "2026-12-17"
+            },
+            {
+              "text": "Train days left, by line: Purple Dec 18, 19; Red Dec 19; Yellow Dec 22",
+              "until": "2026-12-18",
+              "from": "2026-12-18"
+            },
+            {
+              "text": "Train days left, by line: Purple Dec 19; Red Dec 19; Yellow Dec 22",
+              "until": "2026-12-19",
+              "from": "2026-12-19"
+            },
+            {
+              "text": "Train days left, by line: Yellow Dec 22",
+              "until": "2026-12-22",
+              "from": "2026-12-20"
+            },
             {
               "text": "Photos with Santa on the train Sat Dec 5, 12 and 19, on your own device; first come, one set-up per family",
               "until": "2026-12-05"
@@ -8404,28 +8532,88 @@
               "text": "Photos with Santa on the train Sat Dec 19, on your own device; first come, one set-up per family",
               "until": "2026-12-19",
               "from": "2026-12-13"
-            }
+            },
+            {
+              "text": "Santa photo stops by the bus: Navy Pier Sat Dec 19; 95th Red Line station Mon Dec 21",
+              "until": "2026-12-19",
+              "from": "2026-12-15"
+            },
+            {
+              "text": "Santa photo stop by the bus: 95th Red Line station Mon Dec 21",
+              "until": "2026-12-21",
+              "from": "2026-12-20"
+            },
+            "Check the day's times on CTA's schedule before you go"
           ],
           "extra_label": "Fare",
           "extra": "About $6.25 for 4 on one 'L' ride, estimate: $2.50 per adult, $1.25 at age 8, under 7 free, per CTA. A ride back within 2 hours is free.",
           "cost_priced": "'L' $2.50, bus $2.25 an adult; $1.25/$1.10 reduced for ages 7 to 11; under 7 free with a paying adult. Pay by Ventra card, app or contactless tap; up to 2 more rides within 2 hours are free.",
           "extra_stale": "Your CTA fare for each rider; check CTA for current and child fares.",
-          "watch": "It's regular service, so boarding isn't guaranteed, and Santa photo stops have a firm cut-off. CTA encourages small folding strollers; fold when it's crowded, and no strollers on escalators. Bus times are approximate.",
-          "observed_on": "2026-11-18",
+          "watch": [
+            {
+              "text": "Bus routes left: Tue Dec 15 #28, Wed Dec 16 J14, Thu Dec 17 #6, Fri Dec 18 #29, Sat Dec 19 #29, Mon Dec 21 #34.",
+              "until": "2026-12-15",
+              "from": "2026-12-15"
+            },
+            {
+              "text": "Bus routes left: Wed Dec 16 J14, Thu Dec 17 #6, Fri Dec 18 #29, Sat Dec 19 #29, Mon Dec 21 #34.",
+              "until": "2026-12-16",
+              "from": "2026-12-16"
+            },
+            {
+              "text": "Bus routes left: Thu Dec 17 #6, Fri Dec 18 #29, Sat Dec 19 #29, Mon Dec 21 #34.",
+              "until": "2026-12-17",
+              "from": "2026-12-17"
+            },
+            {
+              "text": "Bus routes left: Fri Dec 18 #29, Sat Dec 19 #29, Mon Dec 21 #34.",
+              "until": "2026-12-18",
+              "from": "2026-12-18"
+            },
+            {
+              "text": "Bus routes left: Sat Dec 19 #29, Mon Dec 21 #34.",
+              "until": "2026-12-19",
+              "from": "2026-12-19"
+            },
+            {
+              "text": "Bus routes left: Mon Dec 21 #34.",
+              "until": "2026-12-21",
+              "from": "2026-12-20"
+            },
+            {
+              "text": "Bus photo stops, approximate: Navy Pier Dec 19, 1:50 to 2:50 p.m.; 95th Red Line station Dec 21, 2:05 to 3:05 p.m.",
+              "until": "2026-12-19",
+              "from": "2026-12-15"
+            },
+            {
+              "text": "Bus photo stop, approximate: 95th Red Line station Dec 21, 2:05 to 3:05 p.m.",
+              "until": "2026-12-21",
+              "from": "2026-12-20"
+            },
+            "Santa waves from a sleigh on the train, per CTA. Find the train live in CTA Train Tracker (a candy cane).",
+            {
+              "text": "On the bus he waves from the roof hatch; follow it in the holiday bus tracker. Bus times are approximate.",
+              "until": "2026-12-21"
+            },
+            "It's regular service, so boarding isn't guaranteed, and Santa photo stops have a firm cut-off. CTA encourages small folding strollers; fold when it's crowded, and no strollers on escalators."
+          ],
+          "observed_on": "2026-12-14",
           "sources": [
             {
-              "label": "CTA: Holiday Train and Bus 2026 schedule",
+              "label": "CTA: Holiday Train and Bus 2026 schedule (read Dec 14)",
               "url": "https://www.transitchicago.com/holidayfleet/"
             },
             {
-              "label": "CTA: fares",
+              "label": "CTA: fares (read Dec 14)",
               "url": "https://www.transitchicago.com/fares/"
             },
             {
-              "label": "CTA: traveling with children",
+              "label": "CTA: traveling with children (read Nov 18)",
               "url": "https://www.transitchicago.com/for-parents-with-children/"
             }
-          ]
+          ],
+          "extra_observed_on": "2026-12-14",
+          "price_observed_on": "2026-12-14"
         },
         {
           "id": "winter-wonderfest",
@@ -8445,7 +8633,16 @@
           "cost_basis": "$27 online 48+ hours ahead, $32 later or at the door, age 3 and up",
           "kids": [
             "In Festival Hall; its photos show an indoor rink. Skating is in every ticket",
-            "Age 2 and under free"
+            "Age 2 and under free",
+            {
+              "text": "Also at the Pier: free Winter Fireworks Sat Dec 19 and 26, 8 p.m. (event listing read Nov 27)",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "Also at the Pier: free Winter Fireworks Sat Dec 26, 8 p.m. (event listing read Nov 27)",
+              "until": "2026-12-26",
+              "from": "2026-12-20"
+            }
           ],
           "extra": "Centennial Wheel $10 each, same day.",
           "extra_stale": "The Centennial Wheel costs extra; check live.",
@@ -8453,16 +8650,16 @@
           "cost_priced": "$27 online at least 48 hours ahead; $32 within 48 hours or at the door.",
           "watch": [
             {
-              "text": "Some dates close at 5 p.m.; Dec 24 and 31 have holiday hours, times not shown.",
+              "text": "Last entry is an hour before closing, and some dates close at 5 p.m. Dec 24 and 31 have holiday hours, times not shown; Navy Pier itself lists 11 a.m. to 5 p.m. on Dec 24.",
               "until": "2026-12-24"
             },
             {
-              "text": "Some dates close at 5 p.m.; Dec 31 has holiday hours, times not shown.",
-              "from": "2026-12-25",
-              "until": "2026-12-31"
+              "text": "Last entry is an hour before closing, and some dates close at 5 p.m. Dec 31 has holiday hours, times not shown; Navy Pier itself lists 11 a.m. to midnight that day.",
+              "until": "2026-12-31",
+              "from": "2026-12-25"
             },
             {
-              "text": "Some dates close at 5 p.m.",
+              "text": "Last entry is an hour before closing, and some dates close at 5 p.m.",
               "from": "2027-01-01",
               "until": "2027-01-03"
             },
@@ -8470,17 +8667,17 @@
             {
               "text": "Santa photos are a separate Navy Pier event (to Dec 24).",
               "until": "2026-12-24"
-            },
-            {
-              "text": "Free Winter Fireworks Saturdays to Dec 26, 8 p.m. (Navy Pier event listing).",
-              "until": "2026-12-26"
             }
           ],
-          "observed_on": "2026-11-27",
+          "observed_on": "2026-12-14",
           "sources": [
             {
-              "label": "Navy Pier",
+              "label": "Navy Pier: Winter WonderFest (read Dec 14)",
               "url": "https://navypier.org/pier-events/wintrust-winter-wonderfest/"
+            },
+            {
+              "label": "Navy Pier holiday hours (read Dec 15)",
+              "url": "https://navypier.org/plan-your-visit/hours-and-admission/"
             }
           ]
         },
@@ -8535,7 +8732,7 @@
           "cost_low": 120,
           "cost_high": 120,
           "cost_basis": "4 at the $29.95 starting price; the event page shows no child price",
-          "table_cost_note": "from, no child price shown",
+          "table_cost_note": "no child price shown",
           "kids": [
             {
               "text": "Santa, free with admission, 4 to 8:30 p.m. (Fridays 5:30 to 8:30): Dec 4 to 6, 11 to 13, 18 to 23",
@@ -8570,10 +8767,10 @@
             },
             "The zoo says dress for the weather; Tropic World closes at 7 p.m., two hours before the event (animals may be off exhibit). The South Gate needs advance tickets and a parking reservation. Zoo rules (read Dec 5): no strollers in Tropic World, Australia House, The Fragile Kingdom or Dolphin Bay."
           ],
-          "observed_on": "2026-11-29",
+          "observed_on": "2026-12-15",
           "sources": [
             {
-              "label": "Brookfield Zoo Chicago",
+              "label": "Brookfield Zoo Chicago (read Dec 15)",
               "url": "https://www.brookfieldzoo.org/events/holiday-magic"
             },
             {
@@ -8584,7 +8781,8 @@
               "label": "Brookfield Zoo Chicago visit page (prices, rules; read Dec 5)",
               "url": "https://www.brookfieldzoo.org/visit"
             }
-          ]
+          ],
+          "cost_from": true
         },
         {
           "id": "hip-hop-nutcracker",
@@ -8619,23 +8817,21 @@
           "name": "A Christmas Carol at Goodman Theatre",
           "place": "Goodman Theatre (Albert Theatre), 170 N Dearborn St, the Loop",
           "dates": "Nov 13 to Dec 31, 2026; daytime and evening shows",
-          "table_when": "Nov 13 to Dec 31; ages 5 and up",
+          "table_when": "Nov 13 to Dec 31; ages 5 and up; call for tickets",
           "start_on": "2026-11-13",
           "end_on": "2026-12-31",
-          "cost_label": "Check live",
           "sensory_until": "2026-12-27",
           "cost_note": "The show page lists no general ticket prices; it says prices include all fees, though its sensory-show link adds a handling fee.",
           "kids": [
-            "No regular tickets showed on the show page Nov 23, Nov 30 or Dec 7: call (312) 443-3800 before you plan",
+            "No regular tickets showed on the show page on four reads from Nov 23 to Dec 15: call (312) 443-3800 before you plan",
             "Children under 5 are not allowed in the theater",
-            "Sensory bags are available at every show",
             {
               "text": "Sensory-friendly (relaxed) show Sun Dec 27, 2 p.m.: softer sound, low house lights, free to talk and leave your seat. Online, use code SENSORY",
               "until": "2026-12-27"
             },
             {
-              "text": "Sensory show tickets: $30 to $50 each plus a $9 handling fee, so 4 seats ≈ $120 to $200 before that fee (show page, Dec 7)",
-              "observed_on": "2026-12-07",
+              "text": "Sensory show tickets: $30 to $50 each plus a $9 handling fee, so 4 seats ≈ $120 to $200 before that fee (show page, Dec 15)",
+              "observed_on": "2026-12-15",
               "stale": "Sensory show tickets: the show page listed a price range; check it live",
               "until": "2026-12-27"
             },
@@ -8647,10 +8843,10 @@
             }
           ],
           "extra": "Tickets; the show page posts prices only for its sensory and accessible shows.",
-          "watch": "The show page's ticket box said no tickets are available on all three reads; the box office can confirm. Running time wasn't posted on Nov 23 or Dec 7.",
+          "watch": "The show page's ticket box said no tickets are available on all four reads; the box office can confirm. The show runs 2 hours 10 minutes with a 15-minute break, and sensory bags are available at every show.",
           "sources": [
             {
-              "label": "Goodman Theatre A Christmas Carol page (read Dec 7)",
+              "label": "Goodman Theatre A Christmas Carol page (read Dec 15)",
               "url": "https://www.goodmantheatre.org/show/a-christmas-carol-2026/"
             },
             {
@@ -8658,7 +8854,9 @@
               "url": "https://www.goodmantheatre.org/tickets/accessibility/sensory-friendly-performances/"
             }
           ],
-          "observed_on": "2026-12-07"
+          "observed_on": "2026-12-15",
+          "cost_priced": "Only the sensory and accessible shows have posted prices.",
+          "figure_note_priced": "no general ticket price posted"
         },
         {
           "id": "garfield-winter-show",
@@ -8675,6 +8873,20 @@
           "table_cost_note": "outside Chicago; Chicago residents free",
           "kids": [
             "Indoor, in the Show House; strollers and small wagons allowed",
+            {
+              "text": "Drop-in nature play 11 a.m. to 2 p.m. on Dec 23, Dec 26 and Dec 30 to Jan 2, included with entry",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Drop-in nature play 11 a.m. to 2 p.m. on Dec 26 and Dec 30 to Jan 2, included with entry",
+              "until": "2026-12-26",
+              "from": "2026-12-24"
+            },
+            {
+              "text": "Drop-in nature play 11 a.m. to 2 p.m., Dec 30 to Jan 2, included with entry",
+              "until": "2027-01-02",
+              "from": "2026-12-27"
+            },
             "Book a ticket ahead; walk-ins only if there's room",
             "Free for Chicago residents with proof of address"
           ],
@@ -8682,19 +8894,27 @@
           "extra": "Free in the lot south of the entrance during open hours.",
           "cost_note": "The flower show is part of general admission. Book a ticket ahead; walk-ins get in only if there's room. No price is listed for kids under 7.",
           "cost_priced": "Outside Chicago: adults $10, kids 7 to 17 $5. Chicago residents free; donations welcome.",
-          "watch": "Mondays are now listed as open (closed on our Nov 18 read). Holiday hours aren't posted and may change, so check before Christmas and New Year's. Last entry is 4:15 on the visit page but 4:30 in the FAQ (read Nov 18): arrive by 4:15. The Children's Garden needs its own 30-minute reservation.",
-          "observed_on": "2026-11-25",
+          "watch": "Holiday hours aren't posted and may change; call 773-638-1766 before Christmas or New Year's. One conservatory page ends the show Jan 3, another Jan 10; we list the earlier date. The FAQ gives two last-entry times, 4:15 and 4:30: arrive by 4:15. The Children's Garden needs its own 30-minute reservation.",
+          "observed_on": "2026-12-15",
           "sources": [
             {
-              "label": "Flower shows (read Nov 18)",
+              "label": "Flower shows (read Dec 14)",
               "url": "https://garfieldconservatory.org/gardens/flower-shows/"
             },
             {
-              "label": "Visit",
+              "label": "Show listing (read Dec 15)",
+              "url": "https://garfieldconservatory.org/event/winter-flower-show-oh-deer/"
+            },
+            {
+              "label": "Winter break play (read Dec 15)",
+              "url": "https://garfieldconservatory.org/event/winter-break-programming/"
+            },
+            {
+              "label": "Visit (read Dec 15)",
               "url": "https://garfieldconservatory.org/visit/"
             },
             {
-              "label": "FAQ (read Nov 18)",
+              "label": "FAQ (read Dec 15)",
               "url": "https://garfieldconservatory.org/faq/"
             }
           ],
@@ -8767,7 +8987,7 @@
             "Dec 21, 2026 to Jan 3, 2027, with longer hours over the break (times on the museum's page).",
             "New Year's Eve, Thu Dec 31: open 10 a.m. to 2 p.m. New Year's Day: noon to 5 p.m."
           ],
-          "table_when": "Dec 21 to Jan 3; Dec 31, 10 to 2",
+          "table_when": "Dec 21 to Jan 3",
           "answer_when": "Dec 21 to Jan 3",
           "start_on": "2026-12-21",
           "end_on": "2027-01-03",
@@ -8782,16 +9002,26 @@
           "cost_priced": "$21 a person with proof of Illinois residency, $25 a person otherwise.",
           "extra_label": "Costs extra",
           "extra": "None listed. Free workshop passes go out at each workshop 1 hour before it starts; space is limited.",
-          "watch": "Tickets are for entry periods, and the museum encourages buying ahead. Re-entry may be limited on busy days.",
-          "observed_on": "2026-12-02",
+          "watch": [
+            "Tickets are for entry periods, and the museum encourages buying ahead. Re-entry may be limited on busy days.",
+            {
+              "text": "Dec 24 and 25: the museum posts no hours for either day. Navy Pier, the building it's in, lists 11 a.m. to 5 p.m. on Dec 24 and is closed Dec 25.",
+              "until": "2026-12-25"
+            }
+          ],
+          "observed_on": "2026-12-15",
           "sources": [
             {
-              "label": "Chicago Children's Museum: Winter Weeks of Play",
+              "label": "Chicago Children's Museum: Winter Weeks of Play (read Dec 2)",
               "url": "https://www.chicagochildrensmuseum.org/winter-weeks-of-play"
             },
             {
-              "label": "Hours, Tickets, and FAQ",
+              "label": "Hours, Tickets, and FAQ (read Dec 15)",
               "url": "https://www.chicagochildrensmuseum.org/hours-tickets-and-faq"
+            },
+            {
+              "label": "Navy Pier holiday hours (read Dec 15)",
+              "url": "https://navypier.org/plan-your-visit/hours-and-admission/"
             }
           ]
         },
@@ -8844,7 +9074,7 @@
             "Expect it late and loud for little kids: neither page lists an earlier family show"
           ],
           "extra": "Travel and food.",
-          "watch": "Navy Pier says arrive early for a spot; neither page posts viewing, stroller, street-closure or security notes. Winter WonderFest has holiday hours that day; Navy Pier shows no times (Nov 27 read), so check live.",
+          "watch": "Navy Pier says arrive early for a spot; neither page posts viewing, stroller, street-closure or security notes. Winter WonderFest's hours that day aren't posted (Dec 14 read); Navy Pier itself lists 11 a.m. to midnight.",
           "observed_on": "2026-12-14",
           "sources": [
             {
@@ -8857,13 +9087,121 @@
             }
           ],
           "rank_after_free": true
+        },
+        {
+          "id": "skydeck-holidays",
+          "name": "Holidays @ Skydeck",
+          "place": "Willis Tower, 233 S. Wacker Dr., the Loop (enter on Jackson Blvd)",
+          "dates": [
+            "Nov 13, 2026 to Jan 4, 2027. Open 9 a.m. to 8 p.m., Saturdays to 9 p.m.; Dec 26 to Jan 2, 9 a.m. to 10 p.m."
+          ],
+          "table_when": "Nov 13 to Jan 4",
+          "start_on": "2026-11-13",
+          "end_on": "2027-01-04",
+          "cost_low": 112,
+          "cost_high": 112,
+          "cost_from": true,
+          "cost_basis": "2 adults at $32 + 2 kids (ages 3 to 11) at $24, the lowest posted prices",
+          "table_cost_note": "lowest posted prices",
+          "kids": [
+            "Indoor observation deck, so it works on a cold day",
+            {
+              "text": "Santa photos to Dec 24: weekdays 2 to 7 p.m., weekends 11 a.m. to 7 p.m., Christmas Eve 10 a.m. to 5 p.m.",
+              "until": "2026-12-24"
+            },
+            "Under 3 free; elevators and ramps work for strollers"
+          ],
+          "extra": [
+            {
+              "text": "The holiday page shows no price for Santa photos.",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "None listed on the pages we read.",
+              "until": "2027-01-04",
+              "from": "2026-12-25"
+            }
+          ],
+          "cost_note": "Prices may vary by date. The price page doesn't mention taxes or fees.",
+          "cost_priced": "Adults (12 and up) from $32, kids 3 to 11 from $24, under 3 free.",
+          "watch": [
+            {
+              "text": "Skydeck says it is open 365 days a year, holidays included, but lists no separate hours for Christmas Day: check before you go.",
+              "until": "2026-12-25"
+            },
+            "Last entry is 30 minutes before closing.",
+            "Most visits take 45 to 60 minutes, per Skydeck."
+          ],
+          "observed_on": "2026-12-14",
+          "sources": [
+            {
+              "label": "Holidays @ Skydeck (read Dec 14)",
+              "url": "https://theskydeck.com/holidays-at-skydeck/"
+            },
+            {
+              "label": "Skydeck prices (read Dec 14)",
+              "url": "https://theskydeck.com/tickets-shop/general-pricing/"
+            },
+            {
+              "label": "Plan a visit (read Dec 15)",
+              "url": "https://theskydeck.com/plan-a-visit/"
+            }
+          ]
         }
       ],
       "news": [
         {
+          "text": "Christkindlmarket downtown 11 a.m. to 4 p.m.; Griffin Museum 9:30 a.m. to 4 p.m.; Santa photos at Skydeck 10 a.m. to 5 p.m. (checked Dec 14 and 15).",
+          "until": "2026-12-24",
+          "name": "Christmas Eve hours",
+          "href": "#holiday-xmas-title"
+        },
+        {
+          "name": "Last CTA Holiday Train days",
+          "text": "Red Dec 15, 17, 19; Purple Dec 16, 18, 19; Yellow Dec 22. Santa photos Sat Dec 19. Just the CTA fare (checked Dec 14).",
+          "from": "2026-12-15",
+          "until": "2026-12-15",
+          "href": "#cta-holiday-train"
+        },
+        {
+          "name": "Last CTA Holiday Train days",
+          "text": "Purple Dec 16, 18, 19; Red Dec 17, 19; Yellow Dec 22. Santa photos Sat Dec 19. Just the CTA fare (checked Dec 14).",
+          "from": "2026-12-16",
+          "until": "2026-12-16",
+          "href": "#cta-holiday-train"
+        },
+        {
+          "name": "Last CTA Holiday Train days",
+          "text": "Red Dec 17, 19; Purple Dec 18, 19; Yellow Dec 22. Santa photos Sat Dec 19. Just the CTA fare (checked Dec 14).",
+          "from": "2026-12-17",
+          "until": "2026-12-17",
+          "href": "#cta-holiday-train"
+        },
+        {
+          "name": "Last CTA Holiday Train days",
+          "text": "Purple Dec 18, 19; Red Dec 19; Yellow Dec 22. Santa photos Sat Dec 19. Just the CTA fare (checked Dec 14).",
+          "from": "2026-12-18",
+          "until": "2026-12-18",
+          "href": "#cta-holiday-train"
+        },
+        {
+          "name": "Last CTA Holiday Train days",
+          "text": "Purple Dec 19; Red Dec 19; Yellow Dec 22. Santa photos Sat Dec 19. Just the CTA fare (checked Dec 14).",
+          "from": "2026-12-19",
+          "until": "2026-12-19",
+          "href": "#cta-holiday-train"
+        },
+        {
+          "name": "Last CTA Holiday Train days",
+          "text": "Yellow Dec 22. Just the CTA fare (checked Dec 14).",
+          "from": "2026-12-20",
+          "until": "2026-12-22",
+          "href": "#cta-holiday-train"
+        },
+        {
           "until": "2026-12-31",
           "name": "New Year's Eve",
-          "text": "free drone show, then fireworks, at Navy Pier (listing starts 11:53 p.m.); more fireworks along the river at midnight (checked Dec 14). Earlier: Children's Museum dance party, 11:15 a.m. (paid entry).",
+          "text": "free drone show, then fireworks, at Navy Pier (listing starts 11:53 p.m.); more along the river at midnight (checked Dec 14).",
           "href": "#navy-pier-nye-fireworks"
         },
         {
@@ -8961,6 +9299,13 @@
           "label": "Free Mondays through Dec 14",
           "note": "reserve a week ahead",
           "until": "2026-12-14"
+        },
+        {
+          "id": "skydeck-holidays",
+          "label": "Open on Christmas Day",
+          "note": "from ≈ $112 for 4 (check hours); Maggie Daley skating; Morton Arboretum grounds",
+          "from": "2026-12-15",
+          "until": "2026-12-25"
         }
       ],
       "hero_position": "50% 52%",
@@ -8974,7 +9319,8 @@
           "Skiing near Chicago with kids",
           "a winter day out, with kids' lesson ages and lift ticket prices"
         ]
-      ]
+      ],
+      "news_limit": 3
     },
     "boston": {
       "place": "Boston",
