@@ -1,6 +1,113 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-8cd308231a",
+      "city": "New York City",
+      "title": "MTA helps CBS News New York photographer retrieve wedding ring from subway grate",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/mta-helps-cbs-news-new-york-photographer-retrieve-wedding-ring-from-subway-grate/",
+          "published": "2026-12-15T04:33Z"
+        }
+      ],
+      "first_seen": "2026-12-15T05:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:family"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:monday"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-f033c2edf5",
+      "city": "New York City",
+      "title": "Holiday celebration, toy giveaway held for families impacted by Brooklyn building collapse",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/holiday-celebration-toy-giveaway-held-for-families-impacted-by-brooklyn-building-collapse/",
+          "published": "2026-12-15T04:21Z"
+        }
+      ],
+      "first_seen": "2026-12-15T05:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:families",
+          "topic:holiday,christmas"
+        ],
+        "novelty": [
+          "first",
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:monday"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "children's",
+        "children",
+        "holiday",
+        "christmas",
+        "first",
+        "new"
+      ],
+      "score": 9,
+      "priority": "normal"
+    },
+    {
+      "id": "t-a1f09f2cc8",
+      "city": "New York City",
+      "title": "Video shows Jacky Liang's final moments on NYC subway before deadly attack",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/video-shows-jacky-liangs-final-moments-on-nyc-subway-before-deadly-attack/",
+          "published": "2026-12-15T04:09Z"
+        }
+      ],
+      "first_seen": "2026-12-15T05:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:family"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:monday"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
