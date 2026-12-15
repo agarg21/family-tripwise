@@ -1,6 +1,41 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-7474d8ab71",
+      "city": "San Antonio",
+      "title": "One step at a time: Service members carry toys to celebrate 50 years of SAPD Blue Santa",
+      "links": [
+        {
+          "outlet": "KENS 5 (local news)",
+          "url": "https://www.kens5.com/article/news/local/service-members-carry-toys-celebrate-50-years-sapd-blue-santa-military-donations-christmas-children-east-houston-holiday-giving/273-446ff2a6-1de1-431d-a675-1b934e8568c9",
+          "published": "2026-12-15T12:58Z"
+        }
+      ],
+      "first_seen": "2026-12-15T13:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "family:families",
+          "topic:santa,holiday"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:tuesday"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "santa",
+        "holiday"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
