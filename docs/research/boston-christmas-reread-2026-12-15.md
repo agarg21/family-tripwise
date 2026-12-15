@@ -19,6 +19,15 @@ Official pages unless noted. "Copy" is the fetch tool's stored-copy date (ET); n
 | bso.org/events/kids-matinee-2026 (copy Dec 15) | Dec 19, 20 limited availability, Dec 23 best, Dec 24 no label; no prices | dates left |
 | bostonballet.org Nutcracker (copy Dec 14) | to Dec 31; calendar is an image; no price | same |
 
+More detail from the same reads, used on the cards:
+- La Salette: "FEATURING MORE THAN ONE MILLION LIGHTS!"; the Santa photo line gives no end date, so the card drops it after Dec 20.
+- Edaville: First-Class Pajama Express $68.15, fees included; general admission covers Holiday Express rides, skating with skate rental, carriage and pony rides, petting zoo, Santa photos, Ferris wheel and carousel; food and ticketed special events extra; strollers and wagons welcome; parking free; under 2 free on a lap.
+- Night Lights: the page lists $26/$29 and $16/$19 beside "advance purchase includes a $10 per ticket discount" and says door tickets "are more expensive", so the figures are read as advance prices; theme Fantastical Forest; 30-minute arrival slots; s'mores kit $4.75 with tax; small strollers with large wheels work best; free lot; all weather, with an email by 2 p.m. and a refund if the garden cancels.
+- Festival of Trees: nontransferable, nonrefundable tickets; lots within 150 yards; HO and O trains through villages with Fenway Park and the North Pole; raffle sheet $15; s'mores kit.
+- SoWa: "over 100" makers and food vendors; indoor; service animals only; paid parking lots named, no rate.
+- Snowport: more than 130 businesses; make-and-take crafts; curling lanes by reservation; the Dec 24 opening hour is not stated (usual Thursday opening 11 a.m.).
+- ZooLights: last entry 8:30 p.m.; day visitors leave at 3 p.m.; online at least 24 hours ahead is cheapest; rain or shine, refund if cancelled; free parking.
+
 Family of 4 (2 adults, kids 4 and 8): SoWa 2 x $10 = $20. Festival of Trees $64 off-peak, $78 peak. Night Lights $84 standard, $96 peak. Edaville 4 x $38.15 = $152.60. ZooLights 4 x $19.95 = $79.80 (news price).
 
 Read, not used: mos.org (Dec 24 closes 2 p.m., closed Dec 25, undated), neaq.org tickets (no holiday hours), bostonchildrensmuseum.org/visit (holiday hours still 2024's). Not re-read: First Night, Discovery Museum (Dec 11).

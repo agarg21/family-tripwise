@@ -10617,7 +10617,22 @@
       "card": "holidays-boston",
       "party": "2 adults + 2 kids, ages 4 and 8",
       "paid_mode_min": 2,
-      "answer_note": "estimate; parking, food and some fees extra. Leaves out places with no official price, such as ZooLights.",
+      "answer_note": [
+        {
+          "text": "estimate; parking, food, some fees extra. No official price found for The Nutcracker, Holiday Pops or ZooLights.",
+          "until": "2026-12-24"
+        },
+        {
+          "text": "estimate; parking, food, some fees extra. No official price found for The Nutcracker or ZooLights.",
+          "from": "2026-12-25",
+          "until": "2026-12-31"
+        },
+        {
+          "text": "estimate; parking, food, some fees extra. No official price found for ZooLights.",
+          "from": "2027-01-01",
+          "until": "2027-01-03"
+        }
+      ],
       "check_note": [
         {
           "text": "We couldn't read Snowport's own page or a ZooLights price on the zoo's, so those cards name the news reports we used.",
@@ -10632,7 +10647,7 @@
       "table_note": "Estimates, not quotes; some fees or parking may be added, see each card.",
       "hero_slug": "boston-common-tree-arrival-2016",
       "hero_alt": "Santa Claus and a town crier in colonial dress welcome Boston's Christmas tree on Boston Common, with a Nova Scotia flag behind them",
-      "hero_place": "Santa and a town crier welcome the tree from Nova Scotia on Boston Common, November 2016; an older photo, not this year's arrival.",
+      "hero_place": "Santa and a town crier welcome the tree from Nova Scotia on Boston Common in November 2016.",
       "things_href": "../family-itinerary/boston-with-kids.html",
       "things_label": "A Boston day plan with kids",
       "stay_href": "../where-to-stay/boston-family-hotels.html",
@@ -10649,7 +10664,7 @@
         {
           "id": "la-salette",
           "label": "Open Christmas Day",
-          "note": "free, lights 5 to 9 p.m. in Attleboro",
+          "note": "free, lights 5 to 9 p.m. in Attleboro, outside Boston",
           "from": "2026-12-15",
           "until": "2026-12-24",
           "days_link": true
@@ -10657,7 +10672,7 @@
         {
           "id": "la-salette",
           "label": "Open Christmas Day",
-          "note": "free, lights 5 to 9 p.m. in Attleboro",
+          "note": "free, lights 5 to 9 p.m. in Attleboro, outside Boston",
           "from": "2026-12-25",
           "until": "2026-12-25"
         },
@@ -10703,7 +10718,17 @@
             "edaville"
           ],
           "from": "2026-12-01",
-          "why": "Trains, skating, rides and Santa photos on one ticket. The priciest outing here, so make it the big one."
+          "why": [
+            {
+              "text": "Trains, skating, rides and Santa photos on one ticket, the highest family price we could confirm here. Dec 18 and 19 are sold out, so look at Dec 20.",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "Trains, skating and rides on one ticket, the highest family price we could confirm here.",
+              "from": "2026-12-20",
+              "until": "2026-12-27"
+            }
+          ]
         },
         {
           "label": "Keeping tickets at zero",
@@ -10724,6 +10749,7 @@
           "ids": [
             "enchanted-village",
             "sowa-market",
+            "holiday-pops-kids",
             "pru-santa"
           ],
           "why": "All indoors.",
@@ -10735,11 +10761,24 @@
             "comm-ave-lights",
             "snowport",
             "sowa-market",
-            "pru-santa"
+            "pru-santa",
+            "holiday-pops-kids",
+            "first-night"
           ],
           "from": "2026-12-01",
           "partial": true,
-          "why": "These are in Boston itself. The Enchanted Village, La Salette, Edaville and the garden shows are in other towns."
+          "why": [
+            {
+              "text": "These are in Boston itself. The Enchanted Village, La Salette, Edaville and the garden shows are in other towns.",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "In Boston itself. The other outings here are in other towns.",
+              "from": "2026-12-28",
+              "until": "2027-01-03"
+            }
+          ],
+          "until": "2026-12-31"
         },
         {
           "label": "Sensory-friendly",
@@ -10764,7 +10803,7 @@
         "until": "2026-12-25",
         "by_day": true,
         "eve_unknown": true,
-        "by_day_note": "The Commonwealth Avenue lights run to late March, with no nightly hours posted. Snowport’s hours come from news reports.",
+        "by_day_note": "Snowport’s hours come from news reports.",
         "unread_label": "We found no holiday hours, so check first",
         "unknown_short": {
           "nutcracker": "Boston Ballet’s Nutcracker",
@@ -10791,7 +10830,7 @@
           {
             "id": "snowport",
             "short": "Snowport market",
-            "dec24": "11 a.m. to 6 p.m.; free entry",
+            "dec24": "closes 6 p.m. (usual opening 11 a.m.); free entry",
             "dec25": "closed"
           },
           {
@@ -10806,6 +10845,13 @@
             "dec24": "5 to 9 p.m.",
             "dec25": "open",
             "dec25_note": "5 to 9 p.m., lights only; the shrine itself is closed"
+          },
+          {
+            "id": "comm-ave-lights",
+            "short": "Commonwealth Avenue lights",
+            "dec24": "a public walk in Back Bay; nightly hours not posted",
+            "dec25": "open",
+            "dec25_note": "a public walk in Back Bay; nightly hours not posted"
           },
           {
             "id": "zoolights",
@@ -11019,7 +11065,7 @@
           "table_when": "Nightly, Nov 20 to Jan 3",
           "start_on": "2026-11-20",
           "end_on": "2027-01-03",
-          "cost_note": "The zoo sets its online price by date and shows it when you pick one; the gate costs more. Buy at least 24 hours ahead. Under 2 free.",
+          "cost_note": "The zoo sets its online price by date and shows it when you pick one; the gate costs more. Under 2 free.",
           "kids": [
             "Timed tickets; buy online at least a day ahead",
             {
@@ -11072,8 +11118,8 @@
           ],
           "observed_on": "2026-12-14",
           "year_note": "Zoo page gives no year; 2026-27 fits its © 2026 footer and its weekday pattern, and a third-party listing gives Nov 20, 2026 to Jan 3, 2027 (integrity review 11-10). Dec 14-15 2026 reads: page says 'Through January 3'; Santa dates match 2026 weekdays.",
-          "outside_price": "≈ $80 for 4 at the $19.95 WBUR reported Nov 20",
-          "cost_priced": "WBUR, Boston's public radio station, reported $19.95 general admission. EBT and WIC cardholders pay $10 each for up to 4 tickets."
+          "outside_price": "≈ $80 for 4, per WBUR (Nov 20)",
+          "cost_priced": "WBUR, Boston's public radio station, reported $19.95 general admission on Nov 20. EBT and WIC cardholders pay $10 each for up to 4 tickets."
         },
         {
           "id": "nutcracker",
@@ -11083,7 +11129,6 @@
           "table_when": "Nov 27 to Dec 31",
           "start_on": "2026-11-27",
           "end_on": "2026-12-31",
-          "cost_label": "Check live",
           "sensory_until": "2026-12-04",
           "cost_note": "The ballet's page shows no prices in its text; they appear when you pick a performance. Its calendar is an image, so we can't list showtimes.",
           "kids": [
@@ -11161,7 +11206,6 @@
           ],
           "start_on": "2026-12-06",
           "end_on": "2026-12-24",
-          "cost_label": "Check live",
           "sensory_until": "2026-12-05",
           "cost_note": "The Boston Pops page lists no prices. Under-2s get a free ticket: call 617-266-1200 when you buy adult tickets.",
           "kids": [
@@ -11176,6 +11220,11 @@
           "watch": [
             {
               "text": "On Dec 15 the weekend shows (Dec 19 and 20) were marked limited availability; Wed Dec 23 had the most seats.",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "On Dec 15 the Dec 20 show was marked limited availability; Wed Dec 23 had the most seats.",
+              "from": "2026-12-20",
               "until": "2026-12-20"
             }
           ],
@@ -11210,7 +11259,7 @@
           "table_when": "Early Dec to late Mar",
           "answer_when": "to late March",
           "start_on": "2026-12-03",
-          "end_on": "2027-01-31",
+          "end_on": "2027-01-03",
           "end_unconfirmed": true,
           "free": true,
           "cost_note": "Free: it's a public walk, with no ticket.",
@@ -11248,15 +11297,18 @@
           "start_on": "2026-11-21",
           "end_on": "2027-01-03",
           "free": true,
-          "free_note": "rides and Santa photos extra",
-          "cost_note": "Entry is free and donations are optional. The page lists no prices for rides or Santa photos.",
+          "free_note": "rides and photos extra",
+          "cost_note": "Entry is free and donations are optional. The page lists no prices for rides or photos.",
           "kids": [
             "More than a million outdoor lights at a Catholic shrine",
             "Carousel and hayride Friday to Sunday, 5 to 9 p.m.",
-            "Photos with Santa Friday to Sunday, 5 to 9 p.m.",
+            {
+              "text": "Photos with Santa Friday to Sunday, 5 to 9 p.m.",
+              "until": "2026-12-20"
+            },
             "About 2,000 nativity scenes indoors, free"
           ],
-          "extra": "Carousel, hayride, Santa photos and food; prices aren't posted.",
+          "extra": "Carousel, hayride, photos and food; prices aren't posted.",
           "watch": "Cars can back up a quarter-mile each way on busy nights. It may close in bad weather, so check its site or call 508-222-5410.",
           "sources": [
             {
@@ -11271,13 +11323,21 @@
           "name": "The Enchanted Village at Jordan's Furniture",
           "place": "Jordan's Furniture, 100 Stockwell Drive, Avon, MA, south of Boston",
           "dates": [
-            "Daily to Jan 1: Mon to Thu 11 a.m. to 7 p.m., Fri to 8, Sat 10 a.m. to 8 p.m., Sun 11 a.m. to 6 p.m.",
+            {
+              "text": "Daily to Jan 1: Mon to Thu 11 a.m. to 7 p.m., Fri to 8, Sat 10 a.m. to 8 p.m., Sun 11 a.m. to 6 p.m.",
+              "until": "2026-12-31"
+            },
             {
               "text": "Dec 24, 11 a.m. to 3 p.m.; closed Christmas Day.",
               "until": "2026-12-25"
             },
             {
               "text": "Dec 31 to 4 p.m.; Jan 1, noon to 5 p.m.",
+              "until": "2026-12-31"
+            },
+            {
+              "text": "Last day: Jan 1, noon to 5 p.m.",
+              "from": "2027-01-01",
               "until": "2027-01-01"
             }
           ],
@@ -11329,10 +11389,18 @@
           "cost_priced": "Optional weekend fast passes hold an arrival time: $15 adults, $7 ages 6 to 17, 5 and under free ($37 for this family).",
           "kids": [
             "More than 130 small businesses and food stalls",
-            "Make-and-take crafts, with free LEGO crafts on Tuesdays"
+            {
+              "text": "Make-and-take crafts, with free LEGO crafts on Tuesdays",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "Make-and-take crafts",
+              "from": "2026-12-23",
+              "until": "2026-12-27"
+            }
           ],
           "extra": "Food, shopping and curling lanes.",
-          "watch": "Weekends are crowded enough that the market sells fast passes; a weekday avoids that.",
+          "watch": "The fast passes are only for Saturdays and Sundays; weekday entry needs none.",
           "sources": [
             {
               "label": "Boston.com, news report",
@@ -11393,7 +11461,7 @@
               "until": "2026-12-25"
             }
           ],
-          "table_when": "Wed to Sun, Nov 25 to Dec 28",
+          "table_when": "Wed to Sun to Dec 28, plus some extra days",
           "start_on": "2026-11-25",
           "end_on": "2026-12-28",
           "cost_low": 64,
@@ -11458,22 +11526,17 @@
           "place": "5 Pine St, Carver, MA, south of Boston",
           "dates": [
             {
-              "text": "Last weekends: Fri Dec 18 4 to 9 p.m., Sat Dec 19 2 to 9 p.m., Sun Dec 20 3 to 7:30 p.m., then Sat Dec 26 and Sun Dec 27.",
-              "until": "2026-12-18"
-            },
-            {
-              "text": "Sat Dec 19 2 to 9 p.m., Sun Dec 20 3 to 7:30 p.m., then Sat Dec 26 and Sun Dec 27.",
-              "from": "2026-12-19",
-              "until": "2026-12-19"
-            },
-            {
-              "text": "Sun Dec 20 3 to 7:30 p.m., then Sat Dec 26 and Sun Dec 27.",
-              "from": "2026-12-20",
+              "text": "Not sold out when we read it: Sun Dec 20 (3 to 7:30 p.m.), Sat Dec 26 (2 to 9 p.m.) and Sun Dec 27 (3 to 7:30 p.m.).",
               "until": "2026-12-20"
             },
             {
-              "text": "Last days: Sat Dec 26 2 to 9 p.m. and Sun Dec 27 3 to 7:30 p.m.",
+              "text": "Last days: Sat Dec 26 (2 to 9 p.m.) and Sun Dec 27 (3 to 7:30 p.m.).",
               "from": "2026-12-21",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "Last day: Sun Dec 27, 3 to 7:30 p.m.",
+              "from": "2026-12-27",
               "until": "2026-12-27"
             },
             {
@@ -11510,15 +11573,33 @@
           "table_cost_note": [
             {
               "text": "Dec 18 and 19 sold out",
+              "until": "2026-12-18"
+            },
+            {
+              "text": "Dec 19 sold out",
+              "from": "2026-12-19",
               "until": "2026-12-19"
             }
           ],
           "cost_priced": "General admission $38.15 each, adults and kids; First-Class Pajama Express $68.15.",
           "cost_note": "Under 2 free on a lap. No refunds, even for weather.",
           "kids": [
-            "One ticket covers train rides, skating with rental skates, pony rides, the Ferris wheel and Santa photos",
+            {
+              "text": "One ticket covers train rides, skating with rental skates, pony rides, the Ferris wheel and Santa photos",
+              "until": "2026-12-20"
+            },
+            {
+              "text": "One ticket covers train rides, skating with rental skates, pony rides and the Ferris wheel",
+              "from": "2026-12-21",
+              "until": "2026-12-27"
+            },
             {
               "text": "General admission is sold out Fri Dec 18 and Sat Dec 19",
+              "until": "2026-12-18"
+            },
+            {
+              "text": "General admission is sold out today, Sat Dec 19",
+              "from": "2026-12-19",
               "until": "2026-12-19"
             },
             "Strollers and wagons welcome; free parking"
@@ -11578,7 +11659,7 @@
         {
           "id": "discovery-noon-year",
           "name": "Bessie's Rockin' Noon Year's Eve at Discovery Museum",
-          "place": "Discovery Museum, 177 Main St (Route 27), Acton, MA",
+          "place": "Discovery Museum, 177 Main St (Route 27), Acton, MA, northwest of Boston",
           "dates": "New Year's Eve, Thu Dec 31, 2026, 10 a.m. to noon (museum open 9 a.m. to 4:30 p.m.)",
           "table_when": "Dec 31, 10 a.m. to noon",
           "answer_when": "New Year's Eve morning",
@@ -11617,9 +11698,16 @@
       "news": [
         {
           "from": "2026-12-15",
+          "until": "2026-12-18",
+          "name": "Edaville is selling out",
+          "text": "general admission is gone for Fri Dec 18 and Sat Dec 19. Left when we checked: Sun Dec 20, Sat Dec 26 and Sun Dec 27 (Edaville, read Dec 15).",
+          "href": "#edaville"
+        },
+        {
+          "from": "2026-12-19",
           "until": "2026-12-19",
           "name": "Edaville is selling out",
-          "text": "general admission is gone for Fri Dec 18 and Sat Dec 19. Left: Sun Dec 20, Sat Dec 26 and Sun Dec 27 (Edaville, read Dec 15).",
+          "text": "general admission is gone for Sat Dec 19. Left when we checked: Sun Dec 20, Sat Dec 26 and Sun Dec 27 (Edaville, read Dec 15).",
           "href": "#edaville"
         },
         {
@@ -11638,7 +11726,9 @@
         }
       ],
       "seo_title": "Boston Christmas With Kids: Free Events, Family of 4 Cost",
-      "compact_cards": true
+      "compact_cards": true,
+      "hero_position": "50% 15%",
+      "news_title": "Know before you go"
     },
     "las-vegas": {
       "place": "Las Vegas",

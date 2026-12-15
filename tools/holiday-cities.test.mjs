@@ -1220,13 +1220,17 @@ test("Boston Dec 14-15 reads: free and priced outings, Christmas days by day, pa
   assert.match(answer, /≈ \$20 to \$153/);
   assert.match(answer, /Open Christmas Day:<\/strong> <a href="#la-salette">/);
   // A news report's ZooLights price is labelled and stays out of the family range.
-  assert.match(card("zoolights", "2026-12-16"), /Check live<small>[^<]*WBUR reported/);
+  assert.match(card("zoolights", "2026-12-16"), /Check live<small>[^<]*per WBUR);
   assert.equal(by.zoolights.cost_low, undefined);
   const section = page("2026-12-16").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)[0];
   const [eve, day] = section.split("<h3>Christmas Day, Fri Dec 25</h3>");
   for (const id of ["holiday-pops-kids", "enchanted-village", "sowa-market", "snowport", "festival-of-trees", "la-salette", "zoolights"]) assert.match(eve.split("Not on:")[0], new RegExp(`<li><a href="#${id}"`), id);
-  assert.deepEqual([...day.split("Not on:")[0].matchAll(/<li><a href="#([^"]+)"/g)].map((m) => m[1]), ["la-salette"]);
-  assert.match(card("edaville", "2026-12-19"), /sold out Fri Dec 18 and Sat Dec 19/);
+  assert.deepEqual([...day.split("Not on:")[0].matchAll(/<li><a href="#([^"]+)"/g)].map((m) => m[1]), ["la-salette", "comm-ave-lights"]);
+  assert.match(card("edaville", "2026-12-18"), /sold out Fri Dec 18 and Sat Dec 19/);
+  assert.doesNotMatch(page("2026-12-19"), /Fri Dec 18|Dec 18 and 19/);
+  // Free-text lines never name an outing after its card has gone.
+  for (const d of ["2026-12-28", "2027-01-04", "2027-01-15"]) assert.doesNotMatch(page(d), /Edaville|Snowport/, d);
+  for (const d of ["2027-01-04", "2027-01-15"]) assert.doesNotMatch(page(d), /Enchanted Village|La Salette/, d);
   assert.doesNotMatch(page("2026-12-20"), /sold out|Dec 18 4|selling out/);
   for (const d of ["2026-12-26", "2026-12-27"]) assert.doesNotMatch(page(d), /Christmas Eve|Christmas Day|Dec 2[0-5]\b/, d);
   assert.doesNotMatch(card("holiday-pops-kids", "2026-12-21"), /Dec 19|Dec 20/);
