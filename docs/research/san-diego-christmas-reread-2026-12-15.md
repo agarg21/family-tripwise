@@ -32,3 +32,5 @@ Official pages. "Copy" is the fetch tool's stored-copy date; no copy date means 
 Family of 4 (2 adults, kids 4 and 8): rink to Dec 20 2x$20 + 2x$15 = $70, or $80 at the foundation's $25 top; from Dec 21 2x$30 + 2x$20 = $100. Jingle Jets 2x$30 + 2x$20 = $100. LEGOLAND 4x$69 = $276. SeaWorld 4x$59.99 ≈ $240.
 
 Not on the page: Birch Aquarium (closed Christmas Day), Maritime Museum (no holiday hours posted).
+
+Also on those pages: rink: waiver for 17 and under needs an adult's signature, no refund for small children who decide not to skate, Legacy Plaza near 2875 Dewey Road, skate aids not mentioned. Family Bash: Nautilus Pavilion, food included. Holiday Wonderland: no re-entry, stay as long as you like, Padres Parkade at 10th Ave and J St (checkout-fee wording is from the Nov 28 read).

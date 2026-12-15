@@ -45,7 +45,9 @@ export function validateHolidayParks(data, today = easternDate()) {
 export const openParks = (data, today = easternDate()) => data.parks.filter((p) => today <= p.end_on).sort((a, b) => a.ticket_each - b.ticket_each || a.name.localeCompare(b.name));
 
 // A card shows "Good to know" only when it has a note or a live tip (Dec 4 P3: a lone "no parking price" belongs under Costs extra).
-const goodToKnow = (p, today) => [p.watch ? e(p.watch) : "", p.tip && today <= p.tip_until ? `${e(p.tip)}${priceIsFresh(p, today) ? ` ${e(p.tip_price)}` : ""}` : ""].filter(Boolean).join(" ");
+// watch: a string or dated parts [{ text, until }, "always"], as on the city pages: a part leaves after its date.
+const watchText = (p, today) => (Array.isArray(p.watch) ? p.watch.filter((w) => typeof w === "string" || today <= w.until).map((w) => (typeof w === "string" ? w : w.text)).join(" ") : p.watch ?? "");
+const goodToKnow = (p, today) => [e(watchText(p, today)), p.tip && today <= p.tip_until ? `${e(p.tip)}${priceIsFresh(p, today) ? ` ${e(p.tip_price)}` : ""}` : ""].filter(Boolean).join(" ");
 
 function card(p, today) {
   const priceSource = p.price_source_url ? `<a href="${e(p.price_source_url)}">${e(p.price_source_label)}</a> (price, read ${short(p.price_observed_on)})` : "";

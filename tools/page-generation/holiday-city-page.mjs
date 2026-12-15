@@ -252,6 +252,24 @@ function christmasDaysSection(city, events, today, link) {
   const reads = items.map((it) => it.read ?? open.get(it.id).observed_on).sort();
   const readSpan = reads[0] === reads.at(-1) ? short(reads[0]) : `${short(reads[0])} to ${short(reads.at(-1))}`;
   const day = (iso) => `${weekday(iso)} ${short(iso)}`;
+  // by_day (design P2, San Diego 12-15): opt-in; one card per day, each open outing with its cost for 4 on that day.
+  if (block.by_day) {
+    const costOn = (it, iso) => {
+      const ev = stepped(city.events.find((x) => x.id === it.id), iso);
+      return ev.free ? " Free." : paidCard(ev, today) && paidCard(ev, iso) ? ` <span class="holiday-nowrap">${range(ev)}</span> for 4.` : "";
+    };
+    const dayCard = (name, iso, on, off, text, offText) => `
+          <div class="holiday-card"><h3>${name}, ${e(day(iso))}</h3>
+            <ul>${on.map((it) => `<li>${shortLink(it)}: ${e(end(text(it) ?? "open"))}.${costOn(it, iso)}</li>`).join("")}</ul>${off.length ? `
+            <p><strong>Not on:</strong> ${off.map(offText).join("; ")}.</p>` : ""}</div>`;
+    return `      <section class="container page-section" aria-labelledby="holiday-xmas-title">
+        <h2 id="holiday-xmas-title">${today <= eve ? `What's open Christmas Eve and Christmas Day ${xmas.slice(0, 4)}` : `What's open Christmas Day ${xmas.slice(0, 4)}`}</h2>
+        <div class="holiday-cards">${today <= eve ? dayCard("Christmas Eve", eve, eveItems, eveClosed, (it) => it.dec24, namedEve) : ""}${dayCard("Christmas Day", xmas, openDay, closedDay, (it) => it.dec25_note, named)}
+        </div>
+        <p class="holiday-note">${block.by_day_note ? `${e(block.by_day_note)} ` : ""}${running.length ? `No holiday hours posted: ${running.map(unknownLink).join(", ")}. ` : ""}From the organizers' pages, read ${readSpan}; costs are estimates from each card. Holiday hours change, so check the day before.</p>
+      </section>
+`;
+  }
   return `      <section class="container page-section" aria-labelledby="holiday-xmas-title">
         <h2 id="holiday-xmas-title">${today <= eve ? `Open on Christmas Eve and Christmas Day ${xmas.slice(0, 4)}?` : `Open on Christmas Day ${xmas.slice(0, 4)}?`}</h2>
         <ul class="holiday-picks">
@@ -335,10 +353,10 @@ ${events.length ? `      <section id="holiday-answer" class="container answer-bo
           ${!paidMode && paid.length === 1 ? `<li><strong>Priced:</strong> ${link(paid[0])}${dated(paid[0].answer_when ?? paid[0].table_when, today) ? `, ${e(dated(paid[0].answer_when ?? paid[0].table_when, today))}` : ""}: ${range(paid[0]).replace("≈ ", "≈&nbsp;")} for 4 (estimate)</li>` : ""}${!paidMode && unpriced.length ? `<li><strong>Check live for prices:</strong> ${unpriced.map(link).join(", ")}</li>` : ""}
         </ul>
       </section>
-${news.length ? `      <section class="container holiday-news" aria-label="New this season">
-        <h2 class="holiday-news-title">New this season</h2>
+${news.length ? `      <section class="container holiday-news" aria-label="${e(city.news_title ?? "New this season")}">
+        <h2 class="holiday-news-title">${e(city.news_title ?? "New this season")}</h2>
         <ul>${newsShown.map(newsItem).join("")}</ul>${newsMore.length ? `
-        <details class="holiday-news-more"><summary>${newsMore.length} more new this season</summary><ul>${newsMore.map(newsItem).join("")}</ul></details>` : ""}
+        <details class="holiday-news-more"><summary>${newsMore.length} more ${city.news_title ? "updates" : "new this season"}</summary><ul>${newsMore.map(newsItem).join("")}</ul></details>` : ""}
       </section>\n` : ""}      <section class="container page-section" aria-labelledby="holiday-table-title">
         <h2 id="holiday-table-title">Compare ${events.length === 1 ? "the outing" : `the ${plural}`}, free first</h2>
         <div class="holiday-table-wrap">

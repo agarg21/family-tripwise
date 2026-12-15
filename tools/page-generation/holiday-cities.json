@@ -7,7 +7,7 @@
       "seo_title": "San Diego Christmas With Kids: Free Events, Family of 4 Cost",
       "card": "holidays-san-diego",
       "party": "2 adults + 2 kids, ages 4 and 8",
-      "answer_note": "estimate; most are starting prices, so you may pay more. Parking isn't in this.",
+      "answer_note": "estimate; some are starting prices and some rise at Christmas, so you may pay more. Parking isn't in this.",
       "check_note": "Zoo, Safari Park, SeaWorld and LEGOLAND prices come from our last price reads, dated on each card.",
       "hero_slug": "san-diego-parade-of-lights-pedicabs",
       "hero_alt": "A pedicab driver in a Santa suit and other pedicabs glowing with colored lights on the San Diego waterfront at night, during the Bay Parade of Lights",
@@ -62,7 +62,7 @@
         "items": [
           {
             "id": "rady-ice-rink",
-            "short": "Rady Children's Ice Rink (Liberty Station)",
+            "short": "Rady Children's Ice Rink",
             "dec24": "10 a.m. to 5 p.m. and 5:30 to 7:30 p.m.",
             "dec25": "open",
             "dec25_note": "noon to 5 p.m. and 5:30 to 7:30 p.m."
@@ -73,54 +73,55 @@
             "read": "2026-12-14",
             "dec24": "Santa's Factory noon to 4 p.m.; no Jungle Bells that night",
             "dec25": "open",
-            "dec25_note": "Jungle Bells lights to 8 p.m.; Santa's Factory noon to 8 p.m.; daytime zoo hours not posted"
+            "dec25_note": "Jungle Bells lights to 8 p.m.; Santa's Factory noon to 8 p.m.; opening time not posted"
           },
           {
             "id": "legoland-bricktacular",
             "short": "LEGOLAND Christmas Bricktacular",
-            "dec24": "10 a.m. to 7 p.m. (listed for every day Dec 19 to 31)",
+            "dec24": "10 a.m. to 7 p.m.",
             "dec25": "open",
-            "dec25_note": "10 a.m. to 7 p.m. (listed for every day Dec 19 to 31)"
+            "dec25_note": "10 a.m. to 7 p.m."
           },
           {
             "id": "skating-by-the-sea",
             "short": "Skating by the Sea (Hotel del)",
-            "dec24": "10 a.m. to 10 p.m. (listed daily)",
+            "dec24": "10 a.m. to 10 p.m.",
             "dec25": "open",
-            "dec25_note": "10 a.m. to 10 p.m. (listed daily)"
+            "dec25_note": "10 a.m. to 10 p.m."
           },
           {
             "id": "del-lightshow",
             "short": "Hotel del Coronado light show",
-            "dec24": "listed nightly, 5 to 9 p.m.; last day for Santa photos (book a slot)",
+            "dec24": "5 to 9 p.m.; last day for Santa photos (book a slot)",
             "dec25": "open",
-            "dec25_note": "listed nightly, 5 to 9 p.m."
+            "dec25_note": "5 to 9 p.m."
           },
           {
             "id": "seaworld-christmas",
             "short": "SeaWorld Christmas Celebration",
-            "dec24": "listed daily; park hours not posted",
+            "dec24": "park hours not posted",
             "dec25": "open",
-            "dec25_note": "listed daily; park hours not posted"
+            "dec25_note": "park hours not posted"
           },
           {
             "id": "wild-holidays",
             "short": "Wild Holidays evenings (Safari Park)",
             "read": "2026-12-15",
             "dec24": "closed",
-            "dec24_note": "not on its event dates; Santa is at Safari Base Camp 10 a.m. to 3 p.m.",
+            "dec24_note": "daytime Santa 10 a.m. to 3 p.m.",
             "dec25": "closed",
-            "dec25_note": "not on its event dates; daytime park hours not posted"
+            "dec25_note": "daytime hours not posted"
           },
           {
             "id": "jingle-jets",
             "short": "Jingle Jets evenings (USS Midway)",
             "dec24": "closed",
-            "dec24_note": "not on its list of nights",
             "dec25": "closed",
-            "dec25_note": "no event; the museum is closed too"
+            "dec25_note": "museum closed"
           }
-        ]
+        ],
+        "by_day": true,
+        "by_day_note": "LEGOLAND, SeaWorld and the Hotel del list these days in their daily schedules without naming the holiday, so confirm."
       },
       "events": [
         {
@@ -561,14 +562,14 @@
         {
           "id": "rady-ice-rink",
           "name": "Rady Children's Ice Rink",
-          "place": "Liberty Station (Legacy Plaza, near 2875 Dewey Road)",
+          "place": "Liberty Station",
           "dates": "Daily Nov 19, 2026 to Jan 3, 2027; sessions 10 a.m. to 5 p.m., 5:30 to 7:30 and 8 to 10 p.m.",
           "start_on": "2026-11-19",
           "end_on": "2027-01-03",
           "table_when": "Daily to Jan 3, 10 a.m. to 10 p.m.",
           "cost_low": 70,
-          "cost_high": 80,
-          "cost_basis": "$20 to $25 adults, $15 kids, to Dec 20; skates and helmets included",
+          "cost_high": 100,
+          "cost_basis": "≈ $70 to $80 to Dec 20, ≈ $100 from Dec 21; skates and helmets included",
           "cost_priced": "To Dec 20: adults $20 on the rink's site (its foundation's page says up to $25), kids $15. Dec 21 to Jan 3: adults $30, kids $20.",
           "cost_note": "Skate rental and helmets are included. No refund if a small child decides not to skate.",
           "cost_steps": [
@@ -583,7 +584,7 @@
           "kids": [
             "Kids must walk on their own and fit the skates; under 8 needs a skating adult",
             {
-              "text": "Open both holidays: Christmas Eve 10 a.m. to 7:30 p.m., Christmas Day noon to 7:30 p.m. (break 5 to 5:30)",
+              "text": "Open Christmas Eve and Christmas Day; holiday hours are in the list above",
               "until": "2026-12-25"
             },
             {
@@ -593,7 +594,7 @@
           ],
           "extra": "We didn't see a parking price.",
           "extra_stale": "We didn't see a parking price.",
-          "watch": "The page doesn't mention skate aids for beginners. Anyone 17 or under needs an adult's signature on the waiver.",
+          "watch": "It's at Legacy Plaza, near 2875 Dewey Road. The page doesn't mention skate aids for beginners. Anyone 17 or under needs an adult's signature on the waiver.",
           "observed_on": "2026-12-15",
           "sources": [
             {
@@ -670,7 +671,7 @@
             {
               "from": "2026-12-15",
               "cost_low": 160,
-              "cost_basis": "$40 to $45 each by date and time, skates included",
+              "cost_basis": "$40 to $45 each to Dec 17, $45 from Dec 18; skates included",
               "cost_priced": "$40 to $45 by date and time through Dec 17; $45 Dec 18 to Jan 3."
             },
             {
@@ -689,7 +690,7 @@
           "start_on": "2026-11-20",
           "end_on": "2027-01-03",
           "table_when": "Nightly Nov 20 to Jan 3, 5-9 p.m.",
-          "answer_when": "10-minute show every half hour, 5-9 p.m., Nov 20 to Jan 3",
+          "answer_when": "nightly 5-9 p.m. to Jan 3",
           "free": true,
           "cost_note": "Free: the Del lists the light show as complimentary. Parking is not included.",
           "kids": [
@@ -763,11 +764,15 @@
           "extra_stale": "Parking; scavenger-hunt map.",
           "cost_note": "Included with park admission. Your date can cost more.",
           "watch": [
-            "The page lists the event daily to Jan 3 but gives no Christmas Eve or Christmas Day hours: check the park calendar.",
+            {
+              "text": "The page lists the event daily to Jan 3 but gives no Christmas Eve or Christmas Day hours.",
+              "until": "2026-12-25"
+            },
             {
               "text": "Dec 31: fireworks at 9 p.m. The DJ party (5 p.m. to park close) is included with admission; the page doesn't say whether the fireworks are, so check. The Family Bash is at Nautilus Pavilion with food and 9 p.m. fireworks viewing.",
               "until": "2026-12-31"
-            }
+            },
+            "Park hours vary by day: check the park calendar."
           ],
           "observed_on": "2026-12-15",
           "sources": [
@@ -785,7 +790,8 @@
             },
             {
               "label": "SeaWorld New Year's Eve (read Dec 5)",
-              "url": "https://seaworld.com/san-diego/events/new-years-eve/"
+              "url": "https://seaworld.com/san-diego/events/new-years-eve/",
+              "until": "2026-12-31"
             }
           ],
           "price_observed_on": "2026-12-14"
@@ -1053,7 +1059,11 @@
               "from": "2026-12-13",
               "until": "2026-12-31"
             },
-            "Thu Dec 31 is Kids' New Year's Eve: an early fireworks countdown with live music, included with eligible tickets and select passes (time not posted Dec 11)."
+            {
+              "text": "Thu Dec 31 is Kids' New Year's Eve: an early fireworks countdown with live music, included with eligible tickets and select passes (time not posted Dec 11).",
+              "until": "2026-12-31"
+            },
+            "Hours and schedules may change."
           ],
           "observed_on": "2026-12-15",
           "price_observed_on": "2026-12-15",
@@ -1072,7 +1082,8 @@
             },
             {
               "label": "LEGOLAND Kids' New Year's Eve 2026 guide (read Dec 11)",
-              "url": "https://www.legoland.com/california/our-company/blog/kids-new-year-s-eve-guide/"
+              "url": "https://www.legoland.com/california/our-company/blog/kids-new-year-s-eve-guide/",
+              "until": "2026-12-31"
             }
           ],
           "table_cost_note": "$556 at the gate",
@@ -1131,7 +1142,7 @@
             "Holiday lights across the aircraft carrier",
             "Age 3 and under free; youth tickets are ages 4 to 12"
           ],
-          "extra": "Navy Pier lot: $20 up to 6 hours, $30 for special events; the page doesn't say which applies. Light-up wand $20 plus tax.",
+          "extra": "Navy Pier lot: $20 up to 6 hours, $25 over, $30 for special events; the page doesn't say which applies. Light-up wand $20 plus tax.",
           "cost_note": "Sold online only, not on site; Midway members get 20% off. The ticket page lists no booking fee.",
           "watch": [
             {
@@ -1257,8 +1268,14 @@
         {
           "id": "holiday-wonderland",
           "label": "Our pick for under 6",
-          "note": "from published details: real snow, train and Santa in one ticket",
+          "note": "select dates to Dec 23; real snow, train and Santa in one ticket, from published details",
           "until": "2026-12-23"
+        },
+        {
+          "id": "rady-ice-rink",
+          "label": "Open Christmas Day",
+          "note": "plus zoo lights, LEGOLAND and 3 more, listed below",
+          "until": "2026-12-25"
         }
       ],
       "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card.",
@@ -1267,7 +1284,7 @@
           "from": "2026-12-15",
           "until": "2026-12-25",
           "name": "Open on Christmas Day",
-          "text": "Rady Children's Ice Rink at Liberty Station opens noon to 7:30 p.m. (break 5 to 5:30). Skates and helmets are in the ticket.",
+          "text": "Rady Children's Ice Rink at Liberty Station opens noon to 7:30 p.m. (break 5 to 5:30). Skates and helmets are in the ticket. Prices rise from Dec 21.",
           "href": "#rady-ice-rink"
         },
         {
@@ -1312,7 +1329,8 @@
           "href": "#seaworld-christmas"
         }
       ],
-      "news_limit": 3
+      "news_limit": 3,
+      "news_title": "This season's updates"
     },
     "orlando": {
       "place": "Orlando",

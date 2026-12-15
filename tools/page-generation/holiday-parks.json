@@ -51,7 +51,12 @@
         "New Christmas parade and Dolphin Island Christmas"
       ],
       "extra": "The snowflake scavenger-hunt map costs extra.",
-      "watch": "One fireworks night left: Thu Dec 31.",
+      "watch": [
+        {
+          "text": "One fireworks night left: Thu Dec 31; the page doesn't say whether admission covers it.",
+          "until": "2026-12-31"
+        }
+      ],
       "source_label": "SeaWorld San Diego Christmas Celebration page",
       "source_url": "https://seaworld.com/san-diego/events/christmas/",
       "price_source_label": "SeaWorld San Diego limited-time offers page",
@@ -178,7 +183,7 @@
       "event": "Christmas Bricktacular",
       "start_on": "2026-11-21",
       "end_on": "2027-01-03",
-      "dates": "Dec 19-31, Jan 1-3 (earlier dates have passed)",
+      "dates": "Daily, Dec 19 to Jan 3",
       "admission": "included",
       "ticket_each": 69,
       "price_note": "From $69 each online, offer listed to Jan 3: one dated day by Jan 10 plus a free return day Jan 11 to Feb 28. The gate price is $139 each.",
@@ -188,7 +193,17 @@
         "Photos with LEGO characters"
       ],
       "extra": "Parking and tax.",
-      "watch": "Park hours Dec 19 to Jan 2: 10 a.m. to 7 p.m.; Jan 3 to 6 p.m. Fireworks Dec 19-31 only. Thu Dec 31 is Kids' New Year's Eve, an early fireworks countdown included with eligible tickets and select passes (time not posted yet; LEGOLAND guide read Dec 11).",
+      "watch": [
+        "Park hours Dec 19 to Jan 2: 10 a.m. to 7 p.m.; Jan 3 to 6 p.m.",
+        {
+          "text": "That table covers Dec 24 and 25 without naming them, so confirm.",
+          "until": "2026-12-25"
+        },
+        {
+          "text": "Fireworks Dec 19-31 only. Thu Dec 31 is Kids' New Year's Eve, an early fireworks countdown included with eligible tickets and select passes (time not posted yet; LEGOLAND guide read Dec 11).",
+          "until": "2026-12-31"
+        }
+      ],
       "source_label": "LEGOLAND California Christmas Bricktacular guide 2026",
       "source_url": "https://www.legoland.com/california/our-company/blog/legoland-christmas-bricktacular-guide/",
       "observed_on": "2026-12-15",

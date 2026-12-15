@@ -135,3 +135,11 @@ test("an ended pass check links its brand's pass guide instead (G13 rank 36)", (
   assert.match(withOpen, /what each park&#39;s pass costs, and when it beats day tickets/);
   assert.match(section, /href="\.\.\/deals\/seaworld-orlando-2027-fun-card\.html">/);
 });
+
+test("Dec 31 tips leave the San Diego area park cards on Jan 1", () => {
+  const card = (id, day) => holidayParksPage(data, day).match(new RegExp(`<article id="${id}"[\\s\\S]*?</article>`))[0];
+  for (const id of ["seaworld-san-diego", "legoland-california"]) {
+    assert.match(card(id, "2026-12-31"), /Thu Dec 31/, id);
+    assert.doesNotMatch(card(id, "2027-01-01"), /Dec 31|fireworks night left/, id);
+  }
+});

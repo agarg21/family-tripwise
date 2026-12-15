@@ -847,16 +847,21 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   // San Diego (12-02): zoo open Dec 25 (Jungle Bells + Santa's Factory, read Dec 2); Midway and Safari Park evenings not on either day.
   assert.deepEqual(validateChristmasDays(data.cities["san-diego"]), []);
   const sdSection = holidayCityPage("san-diego", data, "2026-12-02").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
-  assert.match(sdSection, /Open Fri Dec 25:<\/strong><ul><li><a href="#rady-ice-rink">[^<]*<\/a>: noon to 5 p\.m\. and 5:30 to 7:30 p\.m\.<\/li><li><a href="#jungle-bells">San Diego Zoo<\/a>: Jungle Bells lights to 8 p\.m\.[\s\S]*#legoland-bricktacular[\s\S]*#skating-by-the-sea[\s\S]*#del-lightshow[\s\S]*#seaworld-christmas/);
-  assert.match(sdSection, /Closed Fri Dec 25:<\/strong>[^\n]*#wild-holidays[^\n]*#jingle-jets/);
-  assert.match(sdSection, /#jungle-bells">San Diego Zoo<\/a>: Santa&#39;s Factory noon to 4 p\.m\./);
-  const sdUnknown = sdSection.match(/<details[\s\S]*?<\/details>/)[0];
-  assert.match(sdUnknown, /2 outings[\s\S]*#lightscape[\s\S]*#coastal-christmas/);
-  assert.doesNotMatch(sdUnknown, /#jungle-bells|#wild-holidays|#jingle-jets|#holiday-wonderland|#north-pole-limited|#rady-ice-rink|#legoland-bricktacular|#seaworld-christmas/);
-  assert.match(sdSection, /as we read them, Dec 14 to Dec 15;/);
-  // Dec 8 re-read: Safari Park evenings closed Dec 24, but Santa is at Safari Base Camp by day.
-  assert.match(sdSection, /Closed Thu Dec 24:<\/strong> <a href="#wild-holidays">[^<]*<\/a> \(not on its event dates; Santa is at Safari Base Camp 10 a\.m\. to 3 p\.m\.\)/);
-  assert.doesNotMatch(sdSection, /\$\d/);
+  // by_day layout (12-15): one card per day, with each outing's cost for 4 on that day.
+  const [sdEve, sdDay] = sdSection.split("<h3>Christmas Day, Fri Dec 25</h3>");
+  for (const id of ["rady-ice-rink", "jungle-bells", "legoland-bricktacular", "skating-by-the-sea", "del-lightshow", "seaworld-christmas"]) for (const part of [sdEve, sdDay]) assert.match(part.split("Not on:")[0], new RegExp(`<li><a href="#${id}"`), id);
+  assert.match(sdEve, /#jungle-bells">San Diego Zoo<\/a>: Santa&#39;s Factory noon to 4 p\.m\./);
+  assert.match(sdDay, /#jungle-bells">San Diego Zoo<\/a>: Jungle Bells lights to 8 p\.m\./);
+  assert.match(sdEve, /Not on:<\/strong> <a href="#wild-holidays">[^<]*<\/a> \(daytime Santa 10 a\.m\. to 3 p\.m\.\); <a href="#jingle-jets">/);
+  assert.match(sdDay, /Not on:<\/strong>[^\n]*#wild-holidays[^\n]*#jingle-jets/);
+  assert.match(sdDay, /No holiday hours posted: <a href="#lightscape">[^\n]*#coastal-christmas/);
+  assert.match(sdDay, /read Dec 14 to Dec 15;/);
+  const sdNow = holidayCityPage("san-diego", data, "2026-12-15");
+  assert.match(sdNow, /Rady Children&#39;s Ice Rink<\/a>: noon to 5 p\.m\. and 5:30 to 7:30 p\.m\. <span class="holiday-nowrap">≈ \$100<\/span> for 4\./); // the Dec 25 price, not today's
+  // A price too old to show on the day leaves the line.
+  const oldRink = structuredClone(data);
+  oldRink.cities["san-diego"].events.find((ev) => ev.id === "rady-ice-rink").observed_on = "2026-11-20";
+  assert.doesNotMatch(holidayCityPage("san-diego", oldRink, "2026-12-15"), /Ice Rink<\/a>: noon[^\n]{0,90}\$100/);
   assert.equal(holidayCityPage("san-diego", data, "2026-12-25").includes("Christmas Eve, Thu"), false);
   assert.equal(holidayCityPage("san-diego", data, "2026-12-26").includes("holiday-xmas-title"), false);
   const bad = { ...nyc, christmas_days: { until: "2026-12-24", skip: ["nope"], items: [{ id: "rockefeller-tree", dec25: "maybe" }, { id: "met-christmas-tree", dec24: "$5 entry" }, { id: "dyker-heights-lights", dec25: "open" }, { id: "lightscape", dec24: "x", dec25_note: "y" }] } };
@@ -1115,7 +1120,7 @@ test("Orlando Lake Eola Sun Dec 13 weather cancellation (city notice) shows only
 test("San Diego Dec 14-15 reads: Rady rink price steps up Dec 21, Jingle Jets is priced, past dates leave", () => {
   const data = holidayCitiesData();
   const card = (id, day) => holidayCityPage("san-diego", data, day).match(new RegExp(`<article id="${id}"[\\s\\S]*?</article>`))?.[0] ?? "";
-  assert.match(card("rady-ice-rink", "2026-12-20"), /≈ \$70 to \$80/);
+  assert.match(card("rady-ice-rink", "2026-12-20"), /≈ \$70 to \$100<small>[^<]*≈ \$100 from Dec 21/);
   assert.match(card("rady-ice-rink", "2026-12-21"), /≈ \$100<small>/);
   assert.doesNotMatch(card("rady-ice-rink", "2026-12-21"), /Dec 20|up to \$25/);
   assert.doesNotMatch(card("rady-ice-rink", "2026-12-26"), /Christmas (Eve|Day)/);
@@ -1125,4 +1130,5 @@ test("San Diego Dec 14-15 reads: Rady rink price steps up Dec 21, Jingle Jets is
   assert.match(card("north-pole-limited", "2026-12-15"), /Last trains: Fri Dec 18 and Sat Dec 19/);
   assert.doesNotMatch(card("seaworld-christmas", "2026-12-25"), /Orcas/);
   assert.doesNotMatch(card("skating-by-the-sea", "2026-12-26"), /Christmas/);
+  for (const id of ["legoland-bricktacular", "seaworld-christmas"]) assert.doesNotMatch(card(id, "2027-01-01"), /Dec 31|New Year/, id);
 });
