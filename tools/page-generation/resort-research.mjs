@@ -144,7 +144,7 @@ export function costCard(rec, facts) {
     const from = (f) => (/\bfrom\b|starting/i.test(`${f.price_basis} ${f.text}`) ? (/\bweekdays?\b/i.test(f.text) ? "weekdays from " : "from ") : "");
     const n = (f) => `$${dollars(f.value ?? f.text).toLocaleString("en-US")}`;
     const ages = tp.c && (String(`${tp.c.text} ${tp.c.price_basis}`).match(/\(?(?:ages?\s*)?(\d{1,2}\s*[-–]\s*\d{1,2})\)?/i)?.[1]?.replace(/\s*[-–]\s*/, "–") ?? String(`${tp.c.text} ${tp.c.price_basis}`).match(/\b(\d{1,2} and (?:under|younger))\b/i)?.[1]);
-    const tile = (label, f) => `<div><p>${label}</p><p><strong>${f ? `${from(f)}${n(f)}` : "Not listed"}</strong></p></div>`;
+    const tile = (label, f) => `<div><p>${label}</p><p><strong>${f ? `${from(f)}${n(f)}` : e((label === "Adult" && rec.adult_price_note) || "Not listed")}</strong></p></div>`;
     const read = (tp.a ?? tp.c).observed_on;
     return `<div class="spend-save ski-cost" role="group" aria-label="Lift ticket prices"><p class="ss-title">One-day lift ticket, per person</p>
           <div class="ss-row ski-cost-row">${tile("Adult", tp.a)}${tile(`Kid${ages ? ` ${e(ages)}` : ""}`, tp.c)}</div>

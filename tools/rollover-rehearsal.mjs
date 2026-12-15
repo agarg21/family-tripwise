@@ -1,7 +1,7 @@
 // Rehearses the deploy on a future day: shifts the clock, runs the full build, the daily refresh, seo-qa and the
 // tests in a scratch clone, and prints what would block that day's deploy. Found five such breaks on 2026-12-15
 // (Christmas price drop, Windham tubing, ended-deal text). Commit first: the clone holds committed files only.
-// Usage: node tools/rollover-rehearsal.mjs 3 [11 ...]   (days ahead; about a minute each)
+// Usage: node tools/rollover-rehearsal.mjs 3 [11 ...]   (days ahead; about a minute each; ops-state.test.mjs is skipped, as in the deploy)
 import { execFileSync, spawnSync } from "node:child_process";
 import { mkdtempSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -28,7 +28,7 @@ try {
     const problems = [];
     for (const script of ["tools/generate-pages.mjs", "tools/this-week.mjs"]) {
       const r = run(script);
-      if (r.status !== 0) problems.push(`${script}: ${r.stderr.trim().split("\n").slice(0, 3).join(" ")}`);
+      if (r.status !== 0) problems.push(`${script}: ${String(r.stderr ?? r.error ?? "").trim().split("\n").slice(0, 3).join(" ")}`);
     }
     const qa = run("tools/seo-qa.mjs");
     if (qa.status !== 0) problems.push(...`${qa.stdout}${qa.stderr}`.split("\n").filter((line) => line.includes("ERROR")));
@@ -36,7 +36,7 @@ try {
     const t = run("--test", "--test-concurrency=2", "--test-reporter=dot", ...tests);
     if (t.status !== 0) problems.push(...t.stdout.split("\n").filter((line) => line.startsWith("✖")), "tests failed");
     failed ||= problems.length > 0;
-    console.log(`+${n} days (${new Date(Date.now() + n * 864e5).toISOString().slice(0, 10)}): ${problems.length ? `BLOCKED\n  ${problems.map((p) => p.trim()).join("\n  ")}` : "clean"}`);
+    console.log(`+${n} days (${new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date(Date.now() + n * 864e5))}): ${problems.length ? `BLOCKED\n  ${problems.map((p) => p.trim()).join("\n  ")}` : "clean"}`);
     rmSync(dir, { recursive: true, force: true });
   }
 } finally {

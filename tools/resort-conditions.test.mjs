@@ -1028,3 +1028,14 @@ test("a planned opening retires itself the day after: Windham tubing switches to
   assert.ok(validateResort({ ...data.resorts.windham, prices_read: "2026-01-01" }).some((x) => /prices_read/.test(x)));
   assert.ok(validateResort({ ...data.resorts.windham, backup: [{ text: "x" }] }).some((x) => /backup/.test(x)));
 });
+
+test("the kids table never says Not listed beside a ticket or lesson price the same page shows (design and persona P2 12-15)", () => {
+  const data = resortData();
+  const row = (slug, label) => visible(resortPage(slug, data, "2026-12-15").match(/ski-kids-table[\s\S]*?<\/table>/)[0].split("<tr>").find((r) => r.includes(`scope="row">${label}`)));
+  for (const [slug, label, price] of [["jay-peak", "Lessons", "from $219"], ["jay-peak", "Kids&#39; tickets", "$102"], ["mt-bachelor", "Lessons", "from $199"], ["timberline", "Kids&#39; tickets", "6 and under free"], ["snowbird", "Kids&#39; tickets", "from $117"], ["wolf-creek", "Lessons", "from $119"]]) {
+    assert.ok(row(slug, label).includes(price), `${slug} ${label}: ${row(slug, label)}`);
+  }
+  const windham = visible(resortPage("windham", data, "2026-12-15"));
+  assert.match(windham, /Adult\s*Varies by date/);
+  assert.match(windham, /Kid 6 and under; ages 7\+ vary by date/);
+});
