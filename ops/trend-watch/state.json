@@ -41,14 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l91777d69518c": "2026-12-15T22:00Z",
-    "ta95faca22fee": "2026-12-15T22:00Z",
-    "l22ea183fd50c": "2026-12-15T22:00Z",
-    "t9a3c2701f830": "2026-12-15T22:00Z",
-    "l0442c868e914": "2026-12-15T22:00Z",
-    "t51caf41016b2": "2026-12-15T22:00Z",
-    "l3ecb051b567b": "2026-12-15T22:00Z",
-    "t5ef18cdb5b82": "2026-12-15T22:00Z",
     "lc0db4161b0c0": "2026-12-15T23:00Z",
     "t21fd075146c0": "2026-12-15T23:00Z",
     "lb519f66ea93f": "2026-12-15T23:00Z",
@@ -428,9 +420,18 @@
     "lb4484b7053c1": "2026-12-20T21:00Z",
     "tc8fd375fc558": "2026-12-20T21:00Z",
     "l2c259cb3d4c8": "2026-12-20T21:00Z",
-    "tf079c63ef7ea": "2026-12-20T21:00Z"
+    "tf079c63ef7ea": "2026-12-20T21:00Z",
+    "l8e62f4e503aa": "2026-12-20T22:00Z",
+    "t5a9b0108b1c5": "2026-12-20T22:00Z",
+    "l28a2da8817c0": "2026-12-20T22:00Z",
+    "t969feeaef40b": "2026-12-20T22:00Z",
+    "l1a5f7be9c8bc": "2026-12-20T22:00Z",
+    "t536577f4efe1": "2026-12-20T22:00Z"
   },
   "recent": [
+    {"k":"8e62f4e503aa","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/visit-holland-michigan-from-chicago-winter-trip/","h":"This $28 winter train from Chicago takes you to a storybook Dutch town on Lake Michigan—with a 250-year-old windmill wi…","p":"2026-12-15T21:57Z","fs":"2026-12-15T22:04Z","t":"2026-12-15T21:57Z","s":5,"g":{"fit":["city:Chicago","topic:snow,christmas market"],"novelty":["published<24h"],"actionable":["price:$2"]}},
+    {"k":"28a2da8817c0","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/chance-the-rapper-hosts-bike-giveaway-for-englewood-students/","h":"Chance the Rapper hosts bike giveaway for Englewood students","p":"2026-12-15T21:52Z","fs":"2026-12-15T22:04Z","t":"2026-12-15T21:52Z","s":4,"g":{"fit":["city:Chicago","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"1a5f7be9c8bc","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/15/more-than-2100-central-florida-angels-begin-receiving-holiday-gifts/","h":"More than 2,100 Central Florida 'Angels' begin receiving holiday gifts","p":"2026-12-15T21:29Z","fs":"2026-12-15T22:04Z","t":"2026-12-15T21:29Z","s":8,"g":{"fit":["city:Orlando","family:families","topic:holiday"],"novelty":["this year","published<24h"],"actionable":[]},"f":"t-6867fb6327","pr":"normal"},
     {"k":"1cf8a1091930","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/stores-open-christmas-day-2026-nyc-shop-december-25/","h":"What stores are open on Christmas Day 2026 in NYC? Here's where to shop on December 25","p":"2026-12-15T21:01Z","fs":"2026-12-15T21:04Z","t":"2026-12-15T21:01Z","s":7,"g":{"fit":["city:New York City","topic:christmas,holiday"],"novelty":["2026","published<24h"],"actionable":["date:december 25"]},"f":"t-c46ebb78e2","pr":"normal"},
     {"k":"2c259cb3d4c8","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/travel/dallas-southwest-ranks-last-for-on-time-arrivals-as-fort-worth-american-airlines-tops-october-complaint-list-in-october-dot-report-airlines-dfw-dal/287-065ad3e6-1c5a-49b2-9e5f-23c87954e24e","h":"Southwest ranks last for on-time arrivals, American Airlines tops October complaint list in DOT report","p":"2026-12-15T20:53Z","fs":"2026-12-15T21:04Z","t":"2026-12-15T20:53Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"5e908f542813","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/bear-mountain-ice-rink-hudson-valley-largest-open-air-ice-rink/","h":"Hudson Valley's largest open-air ice rink is just over an hour from NYC — with $5 admission, a carousel, & snow-dusted…","p":"2026-12-15T20:07Z","fs":"2026-12-15T21:04Z","t":"2026-12-15T20:07Z","s":5,"g":{"fit":["city:New York City","topic:ice rink,snow"],"novelty":["published<24h"],"actionable":["price:$5"]}},
@@ -459,8 +460,6 @@
     {"k":"bfe5e4b8eda2","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/15/affordable-winter-break-activities-available-for-san-antonio-families/","h":"Affordable winter break activities available for San Antonio families","p":"2026-12-15T11:18Z","fs":"2026-12-15T13:04Z","t":"2026-12-15T11:18Z","s":5,"g":{"fit":["city:San Antonio","family:families"],"novelty":["published<24h"],"actionable":["price:free"]}},
     {"k":"d8e83586f4fe","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/north-county-news/more-than-115-new-pedestrian-lights-illuminate-carlsbads-historic-barrio-neighborhood","h":"More than 115 new pedestrian lights illuminate Carlsbad's historic Barrio neighborhood","p":"2026-12-15T04:40Z","fs":"2026-12-15T05:04Z","t":"2026-12-15T04:40Z","s":6,"g":{"fit":["city:San Diego","topic:lights"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"042ce35f5231","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/mta-helps-cbs-news-new-york-photographer-retrieve-wedding-ring-from-subway-grate/","h":"MTA helps CBS News New York photographer retrieve wedding ring from subway grate","p":"2026-12-15T04:33Z","fs":"2026-12-15T05:04Z","t":"2026-12-15T04:33Z","s":7,"g":{"fit":["city:New York City","family:family"],"novelty":["new","published<24h"],"actionable":["date:monday"]},"f":"t-8cd308231a","pr":"normal"},
-    {"k":"b6575b727286","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/holiday-celebration-toy-giveaway-held-for-families-impacted-by-brooklyn-building-collapse/","h":"Holiday celebration, toy giveaway held for families impacted by Brooklyn building collapse","p":"2026-12-15T04:21Z","fs":"2026-12-15T05:04Z","t":"2026-12-15T04:21Z","s":9,"g":{"fit":["city:New York City","family:families","topic:holiday,christmas"],"novelty":["first","new","published<24h"],"actionable":["date:monday"]},"f":"t-f033c2edf5","pr":"normal"},
-    {"k":"3bb80d7e16e0","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/video-shows-jacky-liangs-final-moments-on-nyc-subway-before-deadly-attack/","h":"Video shows Jacky Liang's final moments on NYC subway before deadly attack","p":"2026-12-15T04:09Z","fs":"2026-12-15T05:04Z","t":"2026-12-15T04:09Z","s":7,"g":{"fit":["city:New York City","family:family"],"novelty":["new","published<24h"],"actionable":["date:monday"]},"f":"t-a1f09f2cc8","pr":"normal"},
-    {"k":"e59acf082877","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/weather/chicago-weather-tuesday-12152026/","h":"Tuesday forecast: Mostly cloudy and seasonably chilly, next chance for snow in Chicagoland arrives later this week","p":"2026-12-15T02:01Z","fs":"2026-12-15T14:05Z","t":"2026-12-15T02:01Z","s":7,"g":{"fit":["city:Chicago","topic:snow"],"novelty":["first","published<24h"],"actionable":["date:tuesday"]},"f":"t-70b1cbe8d1","pr":"normal"}
+    {"k":"b6575b727286","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/holiday-celebration-toy-giveaway-held-for-families-impacted-by-brooklyn-building-collapse/","h":"Holiday celebration, toy giveaway held for families impacted by Brooklyn building collapse","p":"2026-12-15T04:21Z","fs":"2026-12-15T05:04Z","t":"2026-12-15T04:21Z","s":9,"g":{"fit":["city:New York City","family:families","topic:holiday,christmas"],"novelty":["first","new","published<24h"],"actionable":["date:monday"]},"f":"t-f033c2edf5","pr":"normal"}
   ]
 }
