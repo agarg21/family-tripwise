@@ -42,6 +42,7 @@ export function validateHolidayCity(city) {
     if (/\$\d/.test(Array.isArray(ev.extra) ? ev.extra.map((x) => (typeof x === "string" ? x : x.text)).join(" ") : ev.extra) && !ev.extra_stale) errors.push(`${ev.id}: extra needs extra_stale`);
     // A dated-part list must not run dry before the event ends (an empty When line or Ticket line).
     for (const key of ["dates", "cost_note", "extra", "watch", "table_when", "answer_when"]) if (Array.isArray(ev[key]) && (!ev[key].length || (ev[key].every((x) => typeof x !== "string") && ev[key].reduce((m, x) => (x.until > m ? x.until : m), "") < ev.end_on && ["dates", "cost_note", "extra", "table_when"].includes(key)))) errors.push(`${ev.id}: ${key} parts end before end_on`);
+    if (ev.paused && (!ISO.test(ev.paused.from ?? "") || !ev.paused.reason)) errors.push(`${ev.id}: paused needs an ISO from and a reason`);
     if (ev.extra_observed_on && !ISO.test(ev.extra_observed_on)) errors.push(`${ev.id}: bad extra_observed_on`);
     if (ev.price_until && !ISO.test(ev.price_until)) errors.push(`${ev.id}: bad price_until`);
     // cost_steps: later price steps from the same read (value days ending, peak pricing starting); each needs an ISO from inside the run, in order.
@@ -103,9 +104,12 @@ const jsonLdScript = (obj) => `<script type="application/ld+json">${JSON.stringi
 export const stepped = (ev, today) => (ev.cost_steps ?? []).filter((st) => today >= st.from).reduce((acc, { from, ...rest }) => ({ ...acc, ...rest }), ev);
 const soldOut = (ev, today) => Boolean(ev.sold_out && today >= ev.sold_out.from);
 const paidCard = (ev, today) => priced(ev) && fresh(ev, today) && !soldOut(ev, today);
+// paused: { from, reason }: the venue is shut with no reopening date (Central Florida Zoo flood, Dec 2026). The outing leaves the
+// page from that day until an operator re-reads the venue's notice and removes the field; a dated news line says why.
+const isPaused = (ev, today) => Boolean(ev.paused && today >= ev.paused.from);
 export const openEvents = (city, today = easternDate()) => {
   const rank = (ev) => (soldOut(ev, today) ? 5 : ev.free ? 0 : ev.free_with ? 1 : ev.rank_after_free ? 2.5 : ev.cost_label ? 2 : paidCard(ev, today) ? 3 : 4);
-  return city.events.filter((ev) => today <= ev.end_on).map((ev) => stepped(ev, today)).sort((a, b) => rank(a) - rank(b) || (rank(a) === 3 ? a.cost_low - b.cost_low : 0) || a.start_on.localeCompare(b.start_on));
+  return city.events.filter((ev) => today <= ev.end_on && !isPaused(ev, today)).map((ev) => stepped(ev, today)).sort((a, b) => rank(a) - rank(b) || (rank(a) === 3 ? a.cost_low - b.cost_low : 0) || a.start_on.localeCompare(b.start_on));
 };
 
 const whenText = (ev, today = easternDate()) => ev.table_when ? e(dated(ev.table_when, today)) : `${ev.start_on === ev.end_on ? nb(short(ev.start_on)) : `${nb(short(ev.start_on))} to ${nb(short(ev.end_on))}`}${ev.table_note ? `, ${e(ev.table_note)}` : ""}`;

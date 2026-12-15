@@ -1489,22 +1489,11 @@
         {
           "label": "Sensory-friendly",
           "ids": [
-            "asian-lantern",
-            "charlie-brown"
+            "lake-eola"
           ],
-          "why": [
-            {
-              "text": "Lantern night Tue Jan 12; Lake Eola also lists a Sensory Night Dec 17 (no time).",
-              "until": "2026-12-17"
-            },
-            {
-              "text": "Lantern night Tue Jan 12.",
-              "from": "2026-12-18",
-              "until": "2027-01-12"
-            }
-          ],
+          "why": "Sensory Night on the East Lawn, Thu Dec 17, a low-stimulation evening (the city's list gives no time).",
           "sensory": true,
-          "partial": true
+          "until": "2026-12-17"
         },
         {
           "label": "Disney's big night",
@@ -1595,12 +1584,6 @@
           {
             "id": "frontyard",
             "short": "Frontyard Holiday Festival",
-            "dec24": "closed",
-            "dec25": "closed"
-          },
-          {
-            "id": "asian-lantern",
-            "short": "Asian Lantern Festival",
             "dec24": "closed",
             "dec25": "closed"
           },
@@ -1763,7 +1746,8 @@
               "from": "2026-12-14",
               "until": "2026-12-20"
             }
-          ]
+          ],
+          "sensory_until": "2026-12-17"
         },
         {
           "id": "eola-tree-show",
@@ -2938,40 +2922,20 @@
           "name": "Asian Lantern Festival: Into the Wild",
           "place": "Central Florida Zoo, Sanford",
           "dates": [
-            "Select nights, Nov 13, 2026 to Jan 17, 2027; 6 to 10 p.m., with tickets for 6, 7 or 8 p.m.",
-            {
-              "text": "Every night through Dec 23, then closed Dec 24 and 25.",
-              "until": "2026-12-23"
-            },
-            {
-              "text": "Closed Dec 24 and 25; back Dec 26.",
-              "from": "2026-12-24",
-              "until": "2026-12-25"
-            }
+            "Select nights to Feb 14, 2027 once the zoo reopens; 6 to 10 p.m., with tickets for 6, 7 or 8 p.m."
           ],
           "start_on": "2026-11-13",
-          "end_on": "2027-01-17",
-          "table_when": "Select nights, Nov 13 to Jan 17",
-          "sensory_until": "2027-01-12",
+          "end_on": "2027-02-14",
+          "table_when": "Select nights to Feb 14",
+          "sensory_until": "2027-02-03",
           "kids": [
-            {
-              "text": "Santa photo nights Dec 20 to 23",
-              "until": "2026-12-23"
-            },
-            {
-              "text": "Dec 31: family dance party with early countdowns",
-              "until": "2026-12-31"
-            },
-            {
-              "text": "Sensory-friendly night Tue Jan 12, 5:30 to 8:30 p.m.",
-              "until": "2027-01-12"
-            },
+            "Sensory-friendly nights Tue Jan 12, 5:30 to 8:30 p.m., and Wed Feb 3 (no time read)",
             "3/4-mile path, about 1 to 1½ hours (read Nov 4)"
           ],
           "extra": "Parking is free, the zoo says.",
           "extra_stale": "Parking is free, the zoo says.",
           "cost_note": "Tickets are online only, ahead of time, with no refunds or date changes.",
-          "watch": "The gate stops admitting at 9:15 p.m. Animals aren't visible at night. Jan 5 is adults-only. The ticket store lists dates to Feb 14; the zoo's calendar stops Jan 17. No stroller rules found.",
+          "watch": "The gate stops admitting at 9:15 p.m. Animals aren't visible at night. Jan 5, 21, 28 and Feb 11 are adults-only. Tickets for a canceled date: the zoo emails buyers about a new date or a refund. No stroller rules found.",
           "observed_on": "2026-12-15",
           "sources": [
             {
@@ -2989,13 +2953,25 @@
             {
               "label": "Zoo opening notice: free parking (read Dec 4)",
               "url": "https://www.centralfloridazoo.org/asian-lantern-festival-2026-now-open-at-central-florida-zoo/"
+            },
+            {
+              "label": "Zoo flood closure FAQ (read Dec 15)",
+              "url": "https://www.centralfloridazoo.org/zoo-closure-flooding-faq/"
+            },
+            {
+              "label": "WFTV: added nights to Feb 14 (news report, Dec 15)",
+              "url": "https://www.wftv.com/news/local/central-florida-zoo-botanical-gardens-extends-asian-lantern-festival-through-feb-14/3FFPEWKMVRASVJJDCPKK4YTR3E/"
             }
           ],
           "cost_low": 90,
           "cost_high": 90,
           "cost_basis": "$89.96 Family 4-Pack, all for one date and time, or $27.99 each; 2 and under free",
           "cost_read": "price checked Dec 15",
-          "extra_label": "Getting there"
+          "extra_label": "Getting there",
+          "paused": {
+            "from": "2026-12-15",
+            "reason": "Zoo closed by flooding since Nov 23, no reopening date (zoo home page modified Dec 14, flood FAQ and Dec 9 release, read Dec 15). Re-read the zoo's notice, dates and ticket page before removing."
+          }
         },
         {
           "id": "charlie-brown",
@@ -3499,6 +3475,13 @@
         }
       ],
       "news": [
+        {
+          "from": "2026-12-15",
+          "until": "2026-12-28",
+          "name": "Asian Lantern Festival: closed for now",
+          "text": "flooding has shut the Central Florida Zoo in Sanford, with no reopening date (zoo notices read Dec 15). Nights run to Feb 14 once it reopens, so check the zoo before you buy or drive.",
+          "href": "https://www.centralfloridazoo.org/zoo-closure-flooding-faq/"
+        },
         {
           "from": "2026-12-13",
           "until": "2026-12-13",
