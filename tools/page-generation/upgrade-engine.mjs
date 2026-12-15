@@ -946,7 +946,8 @@ function renderItineraryPlanBox(answer) {
   const dollars = (n) => `\u2248 $${Math.round(n)}`;
   const costs = plan.days.map(([, , keys]) => total(keys));
   const low = Math.min(...costs);
-  const high = Math.max(...costs);
+  // highWith: the dearest swap named in the box (e.g. the zoo at its top price), so the headline range covers it.
+  const high = Math.max(...costs, ...(plan.highWith ? [total(plan.highWith)] : []));
   return `      <section id="${esc(answer.id)}" class="container answer-box" data-plan aria-label="Short answer">
         <p class="plan-label">${esc(plan.label)}</p>
         <p class="plan-figure">${dollars(low)} to $${Math.round(high)}</p>

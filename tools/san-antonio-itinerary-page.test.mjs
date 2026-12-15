@@ -96,7 +96,7 @@ test("aligns schema, visible FAQ, sources, image, and all four cluster routes", 
     "creativecommons.org/licenses/by-sa/4.0/"
   ]) assert.match(html, new RegExp(required));
 
-  assert.equal((html.match(/<ul class="source-list">[\s\S]*?<\/ul>/)?.[0].match(/<li>/g) || []).length, 26);
+  assert.equal((html.match(/<ul class="source-list">[\s\S]*?<\/ul>/)?.[0].match(/<li>/g) || []).length, 27);
   assert.match(html, /thealamo\.org\/visit\/tours-and-experiences\/alamo-collections-center/);
   assert.match(html, /class="comparison-scroll itinerary-pivot-comparison" tabindex="0" role="region" aria-label="San Antonio itinerary constraint comparison\. Scroll horizontally for all columns\."/);
   assert.equal((html.match(/<td role="rowheader">/g) || []).length, 5);
@@ -142,7 +142,8 @@ test("leads with a family-of-4 ticket plan computed from dated official prices",
   assert.match(box, /closed Tuesdays/i);
   assert.match(box, /Reserve the free Alamo church ticket/);
   // Zoo FAQ (Dec 15): 2 x $30-40 + 2 x $24-31 = $108-$142, so 52 + 72 + zoo = $232-$266; $8 is only a select locals-day price.
-  assert.match(box, /≈ \$232 to \$266/);
+  assert.match(box, /≈\u00a0\$232 to \$266/);
+  assert.match(box, /plan-figure">≈ \$52 to \$266</);
   assert.doesNotMatch(html, /≈ \$32\b/);
   const facts = html.match(/<section id="san-antonio-itinerary-answer-facts"[\s\S]*?<\/section>/)?.[0] || "";
   assert.equal((facts.match(/<li>/g) || []).length, 13);

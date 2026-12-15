@@ -3050,6 +3050,7 @@ main:has(.answer-box[data-plan]) h2 {
   margin-top: var(--s-4);
 }
 
+#san-antonio-itinerary-answer-facts .review-label { margin-top: var(--s-3); font-weight: 400; }
 .itinerary-checked-facts[data-collapsed] summary {
   color: var(--c-teal-700);
   font-weight: 700;
