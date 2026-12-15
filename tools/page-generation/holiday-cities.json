@@ -415,6 +415,51 @@
           ]
         },
         {
+          "id": "coastal-christmas",
+          "name": "Coastal Christmas at the Del Mar Fairgrounds",
+          "place": "Del Mar Fairgrounds, Del Mar (North County coast)",
+          "dates": "Dec 11 to 26, 2026 (end date per the ticket seller), 4 to 9 p.m.; the light trail turns on at dusk, about 5:30 p.m.",
+          "table_when": "Dec 11 to 26, 4-9 p.m.",
+          "answer_when": "to Dec 26, 4-9 p.m.; lights from about 5:30",
+          "start_on": "2026-12-11",
+          "end_on": "2026-12-26",
+          "free": false,
+          "cost_note": "Admission prices are not on the official site or the add-ons page we read on Dec 14; check live. Kids 3 and under get in free, per the ticket seller (Fever).",
+          "kids": [
+            "Admission covers the Holiday Light Trail, photos with Santa and friends, and live music; kids 3 and under get in free (ticket seller)",
+            {
+              "text": "Thu Dec 17: buy-one-get-one-free general admission",
+              "until": "2026-12-17"
+            },
+            {
+              "text": "Mon Dec 21: kids under 12 free before 7 p.m. with a paying adult",
+              "until": "2026-12-21"
+            }
+          ],
+          "extra": "Parking $20 a car ($36 VIP), skating $15 and Frosty's Fun Zone rides $20, each plus a booking fee.",
+          "extra_stale": "Parking, skating and ride tickets cost extra; check live.",
+          "watch": "Rain or shine; no refunds within 48 hours unless you buy purchase protection. No outside food (sealed water only). No stroller rules or closed nights posted; the official site gives no closing date, so Dec 26 is the ticket seller's.",
+          "observed_on": "2026-12-14",
+          "sources": [
+            {
+              "label": "Coastal Christmas Del Mar (read Dec 14)",
+              "url": "https://www.coastalchristmasdelmar.com/"
+            },
+            {
+              "label": "Coastal Christmas FAQ (read Dec 14)",
+              "url": "https://www.coastalchristmasdelmar.com/faq"
+            },
+            {
+              "label": "Del Mar Fairgrounds event page (read Dec 14)",
+              "url": "https://www.delmarfairgrounds.com/events/2026/coastal-christmas"
+            },
+            {
+              "label": "Fever add-ons and parking (ticket seller, read Dec 14)",
+              "url": "https://feverup.com/m/858112"
+            }
+          ]
+        },
+        {
           "id": "holiday-wonderland",
           "name": "Holiday Wonderland",
           "place": "Gallagher Square, Petco Park, downtown",
@@ -1036,6 +1081,20 @@
       ],
       "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card.",
       "news": [
+        {
+          "from": "2026-12-14",
+          "until": "2026-12-21",
+          "name": "New: Coastal Christmas in Del Mar",
+          "text": "Light trail and Santa photos at the Del Mar Fairgrounds, 4 to 9 p.m. Kids under 12 free before 7 p.m. on Mon Dec 21. Admission price not on the official site; check live.",
+          "href": "#coastal-christmas"
+        },
+        {
+          "from": "2026-12-22",
+          "until": "2026-12-26",
+          "name": "Coastal Christmas in Del Mar",
+          "text": "Light trail and Santa photos at the Del Mar Fairgrounds, 4 to 9 p.m., to Dec 26 per the ticket seller. Admission price not on the official site; check live.",
+          "href": "#coastal-christmas"
+        },
         {
           "until": "2026-12-12",
           "name": "March of the Toys for ages 0-5",

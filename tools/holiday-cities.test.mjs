@@ -795,7 +795,7 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(sdSection, /Closed Fri Dec 25:<\/strong>[^\n]*#wild-holidays[^\n]*#jingle-jets/);
   assert.match(sdSection, /#jungle-bells">San Diego Zoo<\/a>: Santa&#39;s Factory noon to 4 p\.m\./);
   const sdUnknown = sdSection.match(/<details[\s\S]*?<\/details>/)[0];
-  assert.match(sdUnknown, /5 outings[\s\S]*LEGOLAND Christmas Bricktacular/);
+  assert.match(sdUnknown, /6 outings[\s\S]*LEGOLAND Christmas Bricktacular[\s\S]*#coastal-christmas/);
   assert.doesNotMatch(sdUnknown, /#jungle-bells|#wild-holidays|#jingle-jets|#holiday-wonderland|#north-pole-limited/);
   assert.match(sdSection, /as we read them, Nov 10 to Dec 8;/);
   // Dec 8 re-read: Safari Park evenings closed Dec 24, but Santa is at Safari Base Camp by day.
