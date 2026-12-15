@@ -1,6 +1,78 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-e3495f7907",
+      "city": "New York City",
+      "title": "New York's Workers' Compensation Board confirms Paid Family Leave will pay up to $1,287.91 a week from January 1, 2027, with a higher paycheck deduction too",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/compensation-paid-family-leave-ny/",
+          "published": "2026-12-15T14:41Z"
+        }
+      ],
+      "first_seen": "2026-12-15T15:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:family"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:instagram"
+        ],
+        "actionable": [
+          "date:january 1",
+          "price:$1"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "new",
+        "instagram"
+      ],
+      "score": 10,
+      "priority": "normal"
+    },
+    {
+      "id": "t-75eab840b5",
+      "city": "Orlando",
+      "title": "Greg Warmoth Reindeer Run at SeaWorld to bring holiday joy and help for children",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/greg-warmoth-reindeer-run-seaworld-bring-holiday-joy-help-children/TB7ZH7GY2NHZJPQBZRKB6UIRTA/",
+          "published": "2026-12-15T14:58Z"
+        }
+      ],
+      "first_seen": "2026-12-15T15:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "family:children",
+          "topic:seaworld,holiday"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:saturday"
+        ]
+      },
+      "matched_terms": [
+        "children",
+        "seaworld",
+        "holiday"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
