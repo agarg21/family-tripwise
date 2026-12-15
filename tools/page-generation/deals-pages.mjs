@@ -1335,7 +1335,7 @@ ${u.deadline ? `            <p class="deal-deadline"><strong>Deadline:</strong> 
     .replace('<main id="main" class="bf-page">', '<main id="main" class="bf-page brand-hero-beside">')
     .replace("<!--bf-grid-->", '<div class="brand-hero-grid"><div>')
     .replace("<!--bf-photo-->", () => `</div>
-          <figure class="licensed-photo brand-hero-photo"><img src="../${e(img.path)}" alt="${alt}" width="${img.width}" height="${img.height}" loading="eager" decoding="async">
+          <figure class="licensed-photo brand-hero-photo"><img src="../${e(img.path)}" alt="${alt}" width="${img.width}" height="${img.height}" loading="eager" fetchpriority="high" decoding="async">
           ${credit}</figure></div>`);
   return placeSitePageHero(beside, blackFridayPath, `<img src="../${e(img.path)}" alt="${alt}" width="${img.width}" height="${img.height}" loading="lazy" decoding="async">
           ${credit}`);

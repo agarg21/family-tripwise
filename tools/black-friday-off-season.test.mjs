@@ -11,7 +11,13 @@ const season = { ...committedSeason, past_season: { ...committedSeason.past_seas
 const addDays = (iso, n) => new Date(Date.parse(`${iso}T00:00:00Z`) + n * 864e5).toISOString().slice(0, 10);
 const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
 // Every check kept, none still listed on `day`, so a routine re-read or relisting cannot break these tests.
-const closedBy = (day) => checks.map((c) => (c.expires_on < day ? c : { ...c, expires_on: addDays(day, -1) }));
+const closedBy = (day) => checks.map((c) => {
+  if (c.expires_on < day) return c;
+  // The "May end <date>" flag and deadline text must match expires_on, so a moved copy drops both.
+  const { hub_deadline, v2, ...rest } = c;
+  const { saver_flag, ...v2Rest } = v2 ?? {};
+  return { ...rest, ...(v2 ? { v2: v2Rest } : {}), expires_on: addDays(day, -1) };
+});
 const later = (a, b) => (a > b ? a : b);
 // A day when nothing is listed any more: the deploy was blocked from Dec 28 because this page had no figure and no photo.
 const off = later("2027-01-20", addDays(today, 14));
