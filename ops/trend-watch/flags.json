@@ -1,6 +1,76 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-f9038e2dce",
+      "city": "Orlando",
+      "title": "Central Florida Zoo & Botanical Gardens extends Asian Lantern Festival through Feb. 14",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/central-florida-zoo-botanical-gardens-extends-asian-lantern-festival-through-feb-14/3FFPEWKMVRASVJJDCPKK4YTR3E/",
+          "published": "2026-12-15T17:21Z"
+        }
+      ],
+      "first_seen": "2026-12-15T18:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:zoo,festival"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:feb. 14",
+          "place:central florida zoo"
+        ]
+      },
+      "matched_terms": [
+        "zoo",
+        "festival",
+        "new"
+      ],
+      "score": 8,
+      "priority": "normal"
+    },
+    {
+      "id": "t-7a354f732d",
+      "city": "San Antonio",
+      "title": "These eight San Antonio restaurants are serving up Christmas feasts",
+      "links": [
+        {
+          "outlet": "San Antonio Current",
+          "url": "https://www.sacurrent.com/food-drink/flavor/these-eight-san-antonio-restaurants-are-serving-up-christmas-feasts/",
+          "published": "2026-12-15T17:14Z"
+        }
+      ],
+      "first_seen": "2026-12-15T18:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:christmas,holiday"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:christmas eve"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "holiday",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
