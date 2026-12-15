@@ -266,14 +266,16 @@ function christmasDaysSection(city, events, today, link) {
     // Then the two gaps are list lines, not one long grey note (design P2).
     const noHours = running.filter((ev) => !eveListed.has(ev.id));
     const dayOnly = running.filter((ev) => eveListed.has(ev.id));
+    // unread_label (integrity P2, Orlando 12-15): when our reads failed (calendars that didn't load), say so instead of "No holiday hours posted".
+    const gapList = dayOnly.length > 0 || Boolean(block.unread_label && noHours.length);
     return `      <section class="container page-section" aria-labelledby="holiday-xmas-title">
         <h2 id="holiday-xmas-title">${today <= eve ? `What's open Christmas Eve and Christmas Day ${xmas.slice(0, 4)}` : `What's open Christmas Day ${xmas.slice(0, 4)}`}</h2>
         <div class="holiday-cards">${today <= eve ? dayCard("Christmas Eve", eve, eveItems, eveClosed, (it) => it.dec24, namedEve) : ""}${dayCard("Christmas Day", xmas, openDay, closedDay, (it) => it.dec25_note, named)}
         </div>
-${dayOnly.length ? `        <ul class="holiday-picks">
-          ${block.by_day_note ? `<li>${e(block.by_day_note)}</li>` : ""}${noHours.length ? `<li><strong>No holiday hours posted:</strong> ${noHours.map(unknownLink).join(", ")}</li>` : ""}<li><strong>No Christmas Day hours posted:</strong> ${dayOnly.map(unknownLink).join(", ")}</li>
+${gapList ? `        <ul class="holiday-picks">
+          ${block.by_day_note ? `<li>${e(block.by_day_note)}</li>` : ""}${noHours.length ? `<li><strong>${e(block.unread_label ?? "No holiday hours posted")}:</strong> ${noHours.map(unknownLink).join(", ")}</li>` : ""}${dayOnly.length ? `<li><strong>No Christmas Day hours posted:</strong> ${dayOnly.map(unknownLink).join(", ")}</li>` : ""}
         </ul>
-` : ""}        <p class="holiday-note">${!dayOnly.length && block.by_day_note ? `${e(block.by_day_note)} ` : ""}${!dayOnly.length && noHours.length ? `No holiday hours posted: ${noHours.map(unknownLink).join(", ")}. ` : ""}From the organizers' pages, read ${readSpan}; costs are estimates from each card. Holiday hours change, so check the day before.</p>
+` : ""}        <p class="holiday-note">${!gapList && block.by_day_note ? `${e(block.by_day_note)} ` : ""}${!gapList && noHours.length ? `No holiday hours posted: ${noHours.map(unknownLink).join(", ")}. ` : ""}From the organizers' pages, read ${readSpan}; costs are estimates from each card. Holiday hours change, so check the day before.</p>
       </section>
 `;
   }
@@ -354,7 +356,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
 ${events.length ? `      <section id="holiday-answer" class="container answer-box" aria-label="The short answer">
         ${paidMode ? `<p class="holiday-answer-figure"><span>Paid outings: tickets for 4, per outing</span><strong>≈ $${low}${high > low ? ` to $${high}` : ""}</strong><small>${e(answerNote(dated(city.answer_note, today), paid.length))}</small></p>` : city.answer_free_figure && free.length ? `<p class="holiday-answer-figure"><span>${e(city.answer_free_figure.label)}</span><strong>${free.length} of ${events.length} free</strong><small>${e(city.answer_free_figure.note)}</small></p>` : ""}
         <ul>
-          ${(city.highlights ?? []).filter((h) => byId(h.id) && highlightOn(h, today)).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${dated(h.note, today) ? `, ${e(dated(h.note, today))}` : ""}</li>`).join("")}
+          ${(city.highlights ?? []).filter((h) => byId(h.id) && highlightOn(h, today)).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${dated(h.note, today) ? `, ${e(dated(h.note, today))}` : ""}${h.days_link && city.christmas_days && today <= city.christmas_days.until ? ` (<a href="#holiday-xmas-title">see both days</a>)` : ""}</li>`).join("")}
           ${freeParts.length ? `<li><strong>Free:</strong> ${freeSummary}</li>` : ""}
           ${freeWith.map((ev) => `<li><strong>${e(ev.free_with)}:</strong> ${link(ev)}</li>`).join("")}
           ${!paidMode && paid.length === 1 ? `<li><strong>Priced:</strong> ${link(paid[0])}${dated(paid[0].answer_when ?? paid[0].table_when, today) ? `, ${e(dated(paid[0].answer_when ?? paid[0].table_when, today))}` : ""}: ${range(paid[0]).replace("≈ ", "≈&nbsp;")} for 4 (estimate)</li>` : ""}${!paidMode && unpriced.length ? `<li><strong>Check live for prices:</strong> ${unpriced.map(link).join(", ")}</li>` : ""}
