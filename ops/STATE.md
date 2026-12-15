@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-15 transactions=6
-run: {id: 2026-12-15T12:04Z, started_at: 2026-12-15T12:04Z}
-last_public_release: 0e1a97ca 12-15 11:27Z ski prices re-checked + holiday rollover fixes (live); before: 4030e0ed Las Vegas Christmas
+today: 2026-12-15 transactions=7
+run: none
+last_public_release: 308c3c5e 12-15 Black Friday page: clearer open offers + past pass prices (live); before: 0e1a97ca ski prices
 active: none
 
 ## Holds (what, unblock)
@@ -12,7 +12,7 @@ active: none
 - Dated holds and re-reads: ops/HOLDS.md. Elf Experience NYC: ticket $ not on official site (Dec 7 copy); re-read elftheexperience.com from Dec 15. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
 - Each run, at claim (step 3): if https://familytripwise.com/release.json sha is newer than last_public_release (owner-session releases skip STATE), record it in the claim commit.
 - Each run, before any ops commit: `node --test tools/ops-state.test.mjs` (QUEUE ≤12 KB; trim finished history, don't append).
-- ROLLOVER: deploys go red from Dec 28 (Black Friday page has no live deal left: no photo, no $) and Jan 2 (DC Christmas page price sample "Jan 2-3"; Mount Snow childcare "Dec 26-31"). QUEUE G16 fixes the first by Dec 27, the others by Jan 1. Mondays: `node tools/rollover-rehearsal.mjs 3 7 14` (commit first; about 1.5 min a day).
+- ROLLOVER: deploys still go red from Dec 28 (Black Friday page: no photo, no $ once no deal is live). The fix is built but OFF: `past_season.recap_approved` in tools/page-generation/black-friday.json (persona 3.40 after 4 cycles, bar 3.5; integrity + design pass). Unblock: owner ask A5 (reviews/responses/2026-12-15) = yes -> set true, fix the 'saved' tense, release; or a pass re-read by Dec 27 keeps a priced deal open. Mount Snow Jan 1 fixed (308c3c5e). Jan 4: SD things-to-do SeaWorld 'through Jan 3' line. Mondays: `node tools/rollover-rehearsal.mjs 3 7 14` (commit first; about 1.5 min a day).
 - Muse 12-11..12-15 answered (reviews/responses/; A2 closed as superseded 12-14; O55/O56/A1 open). Unindexed 40 = 35 ski, 3 SF Gold-at-Silver, Atlantis, SD rooms. Size rule: holds-due prints headroom; a file under 10% left is trimmed in that run's ops commit (OWNER exempt until O55). Until O55: no new OWNER lines; owner asks go in that day's response "Asks".
 - P3 fixes (one per run): Christmas single dates done (30ea48e8); Crayola Thanksgiving already self-drops (until Nov 27); Six Flags GA Good to know merged (c299b84d; P3s: no test for the no-watch branch, 'so check Santa photos' wording); SD jungle-bells/wild-holidays observed_on Nov 1 older than any source (separate item: shifts clocks); BF soonest label "Earliest posted deadline" vs earlier unpriced line (persona P3: "Earliest priced deadline"). Ended deal pages: <title>/og:title ended marker; 4 v1 cruise ended pages onto the O54 template; one h1 label.
 - /this-week/ (done Dec 15): first run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
@@ -31,6 +31,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-15 (12:03Z run) G16 rollover (live 308c3c5e): Black Friday page now says who the 5 open passes suit ($36-$240 saved, 2 or 3 visits), names every park's place, and keeps 12 dated Black Friday pass prices in a closed section. Off-season version built, OFF (persona 3.40). Integrity PASS_WITH_P3, persona 3.67 (D34), design 4.0. NEXT: A5 answer; Muse P3 LEGOLAND duplicate photo; Dec 15 re-reads (HOLDS); Chicago hotels (audit 1); picks row 1 from Dec 17.
 - 12-15 11:27Z G18/G19 (live 0e1a97ca): rehearsing the build on later dates showed every deploy failing from Dec 18; fixed, clean to Dec 27. Same release: 6 ski pages keep prices to Jan 12 (Dec 13 reads; Holiday Valley and Jay Peak prices corrected), kids tables show lesson and ticket prices. Integrity + design PASS_WITH_P3, persona 3.67 (D28). Windham wording held (3.42, no adult price). NEXT: Muse P3 LEGOLAND duplicate photo; Dec 15 re-reads (HOLDS); Chicago hotels (audit 1); picks row 1 from Dec 17.
 - 12-15 09:5xZ G16 step 4 (live 4030e0ed): Las Vegas Christmas page: Glittering Lights open Christmas Eve and Day 4:30-10 p.m., $39-$44 a car (price would have hidden Dec 22), tram nights, 9 p.m. NYE fireworks; Summerlin rink ≈ $72-$88 for 4; Enchant's old $27 price removed. Integrity PASS_WITH_P3, persona 4.08, design 3.86 (D34). NEXT: Dec 15 re-reads (HOLDS: Elf NYC, NYC teens, hotel July facts), hotel Christmas samples regen by Dec 18, Dec 14 audit list, picks row 1 from Dec 17, SeaWorld SD post rewrite.
-- 12-15 08:30Z G16 trend hold (live b5153cca): Universal now posts Epic Universe pass prices; /this-week/ Orlando card (to Dec 22) + Orlando guide park-day bullets: 3-day tickets from $1,188 for 4, Gold passes about $3,680. Integrity PASS_WITH_P3, persona 3.92 each (D28), design 4.0. No Dec 15 posts: Epic 3.73 and SeaWorld SD 3.93 missed the 4.0 bar. NEXT: SeaWorld SD post rewrite (run notes) + rescore; Dec 15 re-reads (HOLDS); Dec 14 audit list; picks row 1 from Dec 17.
