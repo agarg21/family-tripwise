@@ -37,6 +37,7 @@ export function validateHolidayParks(data, today = easternDate()) {
     if (!/^https:\/\//.test(p.source_url ?? "")) errors.push(`${p.id}: source_url`);
     if (p.price_observed_on && !p.price_source_url) errors.push(`${p.id}: a separate price date needs a price source`);
     if (p.sale_ends && (!ISO.test(p.sale_ends) || !p.price_until || p.price_until > p.sale_ends)) errors.push(`${p.id}: sale_ends needs an ISO date and a price_until no later than it`);
+    for (const w of Array.isArray(p.watch) ? p.watch : []) if (typeof w !== "string" && (!w.text || !ISO.test(w.until ?? ""))) errors.push(`${p.id}: watch part needs text and an ISO until`);
     if (p.kids?.length !== 3) errors.push(`${p.id}: three kid lines`);
   }
   return errors;

@@ -545,7 +545,7 @@
           "extra": "Food. Parking is sold ahead for the Padres Parkade (10th Ave and J St); no price on the page.",
           "extra_stale": "Food. Parking is sold ahead for the Padres Parkade (10th Ave and J St); no price on the page.",
           "cost_note": "Children and adults pay the same; the price varies by date and time. All attractions are included. The Padres' page gives no year; San Diego's tourism board lists 2026.",
-          "cost_priced": "Starts at $24 a person; the page says service fees are in the price shown at checkout.",
+          "cost_priced": "Starts at $24 a person; service fees are in the price shown at checkout (page read Nov 28).",
           "watch": "You enter during the hour on your ticket and can stay as long as you like; no re-entry. Children 2 and under get in free with a ticketed adult. The page gives no sledding age or height limits, no closing time and no stroller rules.",
           "observed_on": "2026-12-14",
           "sources": [
@@ -569,7 +569,7 @@
           "table_when": "Daily to Jan 3, 10 a.m. to 10 p.m.",
           "cost_low": 70,
           "cost_high": 100,
-          "cost_basis": "≈ $70 to $80 to Dec 20, ≈ $100 from Dec 21; skates and helmets included",
+          "cost_basis": "≈ $70 to $80 to Dec 20, ≈ $100 from Dec 21; skates and helmets included",
           "cost_priced": "To Dec 20: adults $20 on the rink's site (its foundation's page says up to $25), kids $15. Dec 21 to Jan 3: adults $30, kids $20.",
           "cost_note": "Skate rental and helmets are included. No refund if a small child decides not to skate.",
           "cost_steps": [
@@ -772,7 +772,7 @@
               "text": "Dec 31: fireworks at 9 p.m. The DJ party (5 p.m. to park close) is included with admission; the page doesn't say whether the fireworks are, so check. The Family Bash is at Nautilus Pavilion with food and 9 p.m. fireworks viewing.",
               "until": "2026-12-31"
             },
-            "Park hours vary by day: check the park calendar."
+            "We couldn't read daily park hours: check the park calendar."
           ],
           "observed_on": "2026-12-15",
           "sources": [
@@ -1284,7 +1284,7 @@
           "from": "2026-12-15",
           "until": "2026-12-25",
           "name": "Open on Christmas Day",
-          "text": "Rady Children's Ice Rink at Liberty Station opens noon to 7:30 p.m. (break 5 to 5:30). Skates and helmets are in the ticket. Prices rise from Dec 21.",
+          "text": "Rady Children's Ice Rink at Liberty Station opens noon to 7:30 p.m. (break 5 to 5:30). Skates and helmets are in the ticket. Holiday prices apply from Dec 21 to Jan 3.",
           "href": "#rady-ice-rink"
         },
         {
@@ -1330,7 +1330,8 @@
         }
       ],
       "news_limit": 3,
-      "news_title": "This season's updates"
+      "news_title": "This season's updates",
+      "answer_free_limit": 2
     },
     "orlando": {
       "place": "Orlando",

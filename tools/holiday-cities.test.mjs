@@ -857,7 +857,7 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(sdDay, /No holiday hours posted: <a href="#lightscape">[^\n]*#coastal-christmas/);
   assert.match(sdDay, /read Dec 14 to Dec 15;/);
   const sdNow = holidayCityPage("san-diego", data, "2026-12-15");
-  assert.match(sdNow, /Rady Children&#39;s Ice Rink<\/a>: noon to 5 p\.m\. and 5:30 to 7:30 p\.m\. <span class="holiday-nowrap">≈ \$100<\/span> for 4\./); // the Dec 25 price, not today's
+  assert.match(sdNow, /Rady Children&#39;s Ice Rink<\/a>: noon to 5 p\.m\. and 5:30 to 7:30 p\.m\. <span class="holiday-nowrap">≈ \$100 for&nbsp;4\.<\/span>/); // the Dec 25 price, not today's
   // A price too old to show on the day leaves the line.
   const oldRink = structuredClone(data);
   oldRink.cities["san-diego"].events.find((ev) => ev.id === "rady-ice-rink").observed_on = "2026-11-20";
@@ -1120,7 +1120,7 @@ test("Orlando Lake Eola Sun Dec 13 weather cancellation (city notice) shows only
 test("San Diego Dec 14-15 reads: Rady rink price steps up Dec 21, Jingle Jets is priced, past dates leave", () => {
   const data = holidayCitiesData();
   const card = (id, day) => holidayCityPage("san-diego", data, day).match(new RegExp(`<article id="${id}"[\\s\\S]*?</article>`))?.[0] ?? "";
-  assert.match(card("rady-ice-rink", "2026-12-20"), /≈ \$70 to \$100<small>[^<]*≈ \$100 from Dec 21/);
+  assert.match(card("rady-ice-rink", "2026-12-20"), /≈ \$70 to \$100<small>[^<]*≈\s\$100 from Dec 21/);
   assert.match(card("rady-ice-rink", "2026-12-21"), /≈ \$100<small>/);
   assert.doesNotMatch(card("rady-ice-rink", "2026-12-21"), /Dec 20|up to \$25/);
   assert.doesNotMatch(card("rady-ice-rink", "2026-12-26"), /Christmas (Eve|Day)/);

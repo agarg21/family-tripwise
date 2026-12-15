@@ -256,7 +256,7 @@ function christmasDaysSection(city, events, today, link) {
   if (block.by_day) {
     const costOn = (it, iso) => {
       const ev = stepped(city.events.find((x) => x.id === it.id), iso);
-      return ev.free ? " Free." : paidCard(ev, today) && paidCard(ev, iso) ? ` <span class="holiday-nowrap">${range(ev)}</span> for 4.` : "";
+      return ev.free ? " Free." : paidCard(ev, today) && paidCard(ev, iso) ? ` <span class="holiday-nowrap">${range(ev)} for&nbsp;4.</span>` : "";
     };
     const dayCard = (name, iso, on, off, text, offText) => `
           <div class="holiday-card"><h3>${name}, ${e(day(iso))}</h3>
@@ -356,7 +356,7 @@ ${events.length ? `      <section id="holiday-answer" class="container answer-bo
 ${news.length ? `      <section class="container holiday-news" aria-label="${e(city.news_title ?? "New this season")}">
         <h2 class="holiday-news-title">${e(city.news_title ?? "New this season")}</h2>
         <ul>${newsShown.map(newsItem).join("")}</ul>${newsMore.length ? `
-        <details class="holiday-news-more"><summary>${newsMore.length} more ${city.news_title ? "updates" : "new this season"}</summary><ul>${newsMore.map(newsItem).join("")}</ul></details>` : ""}
+        <details class="holiday-news-more"><summary>${newsMore.length} more ${city.news_title ? (newsMore.length === 1 ? "update" : "updates") : "new this season"}</summary><ul>${newsMore.map(newsItem).join("")}</ul></details>` : ""}
       </section>\n` : ""}      <section class="container page-section" aria-labelledby="holiday-table-title">
         <h2 id="holiday-table-title">Compare ${events.length === 1 ? "the outing" : `the ${plural}`}, free first</h2>
         <div class="holiday-table-wrap">
