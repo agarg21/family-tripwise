@@ -560,7 +560,7 @@
       "hero_place": "The base lodge at Wachusett Mountain, Princeton, Massachusetts, February 2007.",
       "subhead": "Family-of-4 ticket costs, kids' lesson ages and prices, and free-kid rules for Blue Hills, Nashoba Valley, Wachusett and Pats Peak.",
       "answer": {
-        "label": "Cheapest daytime Saturday for 4, full-mountain tickets: Blue Hills",
+        "label": "Cheapest daytime Saturday for 4, full‑mountain tickets: Blue Hills",
         "figure": "$216",
         "basis": "Half day: $62 per adult, $62 age 8, $30 age 5. Estimate, rentals extra, read Dec 14.",
         "hill": "blue-hills"
@@ -593,7 +593,7 @@
           "ids": [
             "wachusett"
           ],
-          "why": "Polar Kids takes ages 4 to 8: 90 minutes with a 4-hour lift ticket. Book online only; its page said reservations were coming soon."
+          "why": "Polar Kids takes ages 4 to 8: $139 each on weekends with a 4-hour lift ticket, rentals extra. Online only; booking wasn't open when we read it Dec 14."
         },
         {
           "label": "5 and under, on a weekday",
@@ -614,7 +614,7 @@
           "ids": [
             "blue-hills"
           ],
-          "why": "$216 for a 4-hour half day for the four of you, against $245 for a 3.5-hour morning at Wachusett. Later and cheaper: Wachusett's 7 to 9:30 p.m. twilight session is $193 from Dec 25. Nashoba's page doesn't say which days its $279 covers.",
+          "why": "$216 for a 4-hour half day for the four of you, against $245 for a 3.5-hour morning at Wachusett.",
           "price_pick": true
         },
         {
@@ -630,7 +630,7 @@
             "wachusett",
             "blue-hills"
           ],
-          "why": "Wachusett until 9:30 p.m. from Dec 25 to Mar 13; Blue Hills until 9 p.m. on weeknights."
+          "why": "Wachusett's twilight session, 7 to 9:30 p.m., is $193 for four on Saturdays, Dec 25 to Mar 13. Blue Hills runs until 9 p.m. on weeknights."
         }
       ],
       "hills": [
@@ -642,7 +642,7 @@
           "kids": [
             "Group lessons from age 4; ages 4–6 stay on surface lifts",
             "Tiny Tracks, ages 2–4: a 30-minute private lesson with lift pass and ski rental included",
-            "The lessons page says every lesson also needs a reloadable (RFID) lift pass, bought separately; ask about Tiny Tracks, which lists a lift pass as included",
+            "Lessons also need a reloadable (RFID) lift pass, bought separately; ask if Tiny Tracks includes it",
             "Tubing is due back for 2026–27 in 90-minute sessions; riders must be over 42 inches (prices coming soon)"
           ],
           "price_rows": [
@@ -893,7 +893,7 @@
               "$5"
             ]
           ],
-          "price_note": "2026–27 rates. Saturday all day for 4: 2 × $105 + $95 + $24 = $329; Monday to Thursday online: 2 × $76 + $66 = $218, 5 and under free. Rentals for 4 add $198 a day. Ticket cards are extra. Weekend and holiday tickets must be bought online ahead. Holidays: Dec 26–Jan 1, Jan 16–18, Feb 15–19.",
+          "price_note": "2026–27 ticket rates. Saturday all day for 4: 2 × $105 + $95 + $24 = $329; Monday to Thursday online: 2 × $76 + $66 = $218, 5 and under free. Rentals for 4 add $198 a day; helmets are $14 each. Ticket cards are extra. Weekend and holiday tickets must be bought online ahead. Holidays: Dec 26–Jan 1, Jan 16–18, Feb 15–19.",
           "table_price": "Saturday all day for 4: $329; Mon–Thu $218 online",
           "sources": [
             {
@@ -944,7 +944,7 @@
       ],
       "passes_heading": "Free tickets for 4th and 5th graders",
       "conditions_links": {
-        "intro": "Bigger mountains a longer drive away, with conditions and webcams, in Vermont:",
+        "intro": "Check the hill is open before you buy. Bigger mountains a longer drive away, with conditions and webcams, in Vermont:",
         "pages": [
           [
             "mount-snow-conditions.html",
@@ -964,7 +964,7 @@
           ]
         ]
       },
-      "table_note": "Lift tickets only, rentals extra. Sessions differ in length. Check the hill is open before you buy; we don't track openings here.",
+      "table_note": "Rentals extra; sessions differ in length.",
       "lessons": {
         "note": "One child, from each hill's lesson page on the date shown. Lift ticket and rental are extra unless the row says so.",
         "rows": [
