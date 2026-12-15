@@ -1025,47 +1025,47 @@
       "hero_place": "Wilmot Mountain, Wilmot, Wisconsin, on a ski race day: an older photo, not today's conditions.",
       "subhead": "Alpine Valley, Grand Geneva, Chestnut Mountain, Villa Olivia and Wilmot: kids' lesson ages, tickets for little kids, and Saturday prices.",
       "answer": {
-        "label": "Saturday lift tickets for 4: Alpine Valley",
-        "figure": "$287",
-        "basis": "$82 each, age 5 half price. Beginner area only (moving carpets): $196. Estimate; rentals and card fee extra, read Dec 14.",
+        "label": "First ski Saturday for 4: Alpine Valley beginner area",
+        "figure": "$196",
+        "basis": "Lift tickets only, moving carpets. Whole hill: $287. Estimate; rentals, lessons and card fee extra, read Dec 14.",
         "hill": "alpine-valley"
       },
       "bullets": [
         {
           "label": "Not open yet",
-          "text": "none of the five was running when we checked Dec 14. Grand Geneva plans Friday, Dec 18, weather permitting; Villa Olivia says its opening is delayed",
+          "text": "none of the five was running Dec 14. Grand Geneva plans Friday, Dec 18, weather permitting; Villa Olivia is delayed; we found no date for the others",
           "until": "2026-12-18"
         },
         {
-          "label": "Cheapest daytime Saturday, whole hill",
-          "hill": "chestnut",
-          "text": "$267 for 4, because ages 6 and under ski free; also the farthest drive"
-        },
-        {
-          "label": "First lessons, ages 4 to 11",
+          "label": "Closest to the city",
           "hill": "villa-olivia",
-          "text": "$200 per child for three 90-minute classes, with slope ticket, skis and helmet"
+          "text": "about 30 miles; three beginner classes with gear are $200 per child, ages 4 to 11"
         },
         {
-          "label": "Closest with a posted drive time",
+          "label": "Lowest whole-hill Saturday we could price",
+          "hill": "chestnut",
+          "text": "$267 for 4 (tax not stated), because ages 6 and under ski free; the farthest drive"
+        },
+        {
+          "label": "An hour from Chicago",
           "hill": "wilmot",
-          "text": "an hour from Chicago, its site says; we couldn't read its Saturday price"
+          "text": "by its own estimate; we couldn't get its Saturday price"
         }
       ],
       "picks": [
         {
-          "label": "Two kids learning, ages 5 and 8",
-          "ids": [
-            "villa-olivia"
-          ],
-          "why": "The 5-year-old fits the ages 4–6 class and the 8-year-old the ages 6–11 class: $400 for both, for three classes each with gear."
-        },
-        {
-          "label": "One beginner day together",
+          "label": "One beginner Saturday, all in",
           "ids": [
             "alpine-valley"
           ],
-          "why": "The beginner area (moving carpets only) is $196 for the four of you on a Saturday, before rentals."
+          "why": "About $627 for 4: beginner-area tickets $196, rentals $186, three helmets $45, two kids' lessons $200. Estimate; card fee extra. Confirm the lesson price: its page shows no season."
+        },
+        {
+          "label": "Ready for three classes, ages 5 and 8",
+          "ids": [
+            "villa-olivia"
+          ],
+          "why": "$400 for both kids, gear included, over three days. Its opening was delayed when we read it Dec 14, so confirm first."
         },
         {
           "label": "First lesson at age 3",
@@ -1075,7 +1075,7 @@
           "why": "Snow Cubs takes ages 3–6 for 90 minutes: $150 with lift ticket, rental and lesson."
         },
         {
-          "label": "Cheapest daytime Saturday, whole hill",
+          "label": "Lowest whole-hill Saturday, of the 3 hills we could price",
           "ids": [
             "chestnut"
           ],
@@ -1088,7 +1088,7 @@
             "grand-geneva",
             "alpine-valley"
           ],
-          "why": "Grand Geneva from 3 to 9 p.m. on a Saturday is $232 for four with tax. Alpine Valley's 2 to 10 p.m. ticket costs the same as its day one."
+          "why": "Grand Geneva from 3 to 9 p.m. on a Saturday is $232 for four with tax. Alpine Valley's 2–10 p.m. ticket is the same price as its daytime one."
         },
         {
           "label": "Epic Pass families",
@@ -1102,8 +1102,8 @@
         {
           "id": "alpine-valley",
           "name": "Alpine Valley Resort",
-          "where": "Elkhorn, WI · about 70 miles from the Loop in a straight line",
-          "getting_there": "Drive: I-94 toward Milwaukee, then Highway 20 west to County Road D. Its site says the resort is about 26 miles from the Highway 20 exit.",
+          "where": "Elkhorn, WI · about 70 miles away in a straight line",
+          "getting_there": "Drive: I-94 toward Milwaukee, then Highway 20 west to County Road D.",
           "kids": [
             "First-timer group lessons for ages 5–7 and 8–12, weekends and holidays",
             "Ages 5 and under pay half price; bring the child to the ticket window",
@@ -1135,9 +1135,9 @@
               "$15"
             ]
           ],
-          "price_note": "Tickets are sold only at the resort, no reservations. Holidays: Dec 23–Jan 4, Jan 15–18, Feb 12–15. A card fee is extra; tax isn't mentioned. The rental page names no season.",
-          "table_price": "$287 for 4, Saturday, all area",
-          "table_detail": "$196 beginner area only; $473 all area with rentals",
+          "price_note": "Sold only at the resort, no reservations. Card fee extra; tax isn't mentioned. Holidays: Dec 23–Jan 4, Jan 15–18, Feb 12–15.",
+          "table_price": "$196 for 4, Saturday, beginner area",
+          "table_detail": "$287 whole hill; $473 with rentals (helmets extra)",
           "sources": [
             {
               "label": "Alpine Valley lift tickets",
@@ -1158,6 +1158,11 @@
               "label": "FAQs",
               "url": "https://www.alpinevalleyresort.com/faqs/",
               "read": "2026-12-01"
+            },
+            {
+              "label": "Directions",
+              "url": "https://www.alpinevalleyresort.com/directions/",
+              "read": "2026-10-14"
             }
           ],
           "card_figure": {
@@ -1202,7 +1207,7 @@
               "$70"
             ]
           ],
-          "price_note": "2026–27 rates, plus 5.5% sales tax. No child age range is given, so we priced the 8-year-old as a child. Tickets are refunded only if the hill is closed. Holidays: Dec 18–Jan 3, Jan 15–18, Feb 12–15.",
+          "price_note": "2026–27 rates, plus 5.5% sales tax. No child ages given; we priced the 8-year-old as a child. Holidays: Dec 18–Jan 3, Jan 15–18, Feb 12–15.",
           "table_price": "$306 for 4, all day Saturday, with tax",
           "sources": [
             {
@@ -1222,17 +1227,17 @@
             "figure": "$306",
             "small": "Saturday lift tickets for 4 with 5.5% tax, estimate; rentals extra"
           },
-          "table_detail": "$575 with rentals"
+          "table_detail": "$575 with rentals (helmets not listed)"
         },
         {
           "id": "chestnut",
           "name": "Chestnut Mountain Resort",
-          "where": "Galena, IL · about 145 miles from the Loop in a straight line",
+          "where": "Galena, IL · about 145 miles away in a straight line",
           "getting_there": "Drive, by US-20; it's the farthest of the five, near historic Galena.",
           "kids": [
-            "Ages 6 and under get a free lift ticket",
-            "Powder Pups lessons for ages 4–10 on weekends; lift ticket included",
-            "Private lessons from age 4"
+            "Ages 6 and under ski free; Powder Pups lessons for ages 4–10",
+            "Powder Pups runs on weekends, with lift ticket included",
+            "Private lessons from age 4 (its lesson page still shows last season's dates)"
           ],
           "price_rows": [
             [
@@ -1260,7 +1265,7 @@
               "$53"
             ]
           ],
-          "price_note": "2026–27 window prices; buying online costs less, its page says. No tax wording, and no rental price for a 6-and-under ticket. Holidays: Dec 26–Jan 3, Jan 18 and Feb 15.",
+          "price_note": "2026–27 window prices; its page says online costs less. Tax isn't mentioned. Holidays: Dec 26–Jan 3, Jan 18 and Feb 15.",
           "table_price": "$267 for 4, all day Saturday",
           "sources": [
             {
@@ -1285,13 +1290,13 @@
         {
           "id": "villa-olivia",
           "name": "Villa Olivia",
-          "where": "Bartlett, IL · about 30 miles from the Loop in a straight line",
+          "where": "Bartlett, IL · about 30 miles away in a straight line",
           "getting_there": "Drive to 1401 W Lake Street, Bartlett. It's a park district hill: seven runs, one chairlift, six rope tows and tubing.",
           "kids": [
             "Intro to Skiing classes for ages 4–6; group ski classes for ages 6–11",
             "Snowboard classes from age 6",
             "Snow tubing for anyone at least 42 inches tall",
-            "Open Thursday to Sunday, plus Dec 21–23 and 28–30, weather permitting; closed Christmas Day"
+            "Planned hours: Thursday to Sunday, Dec 18, 2026 to Feb 28, 2027, plus winter break weekdays. On Dec 14 its site said the opening was delayed by weather, so check first"
           ],
           "price_rows": [
             [
@@ -1315,8 +1320,8 @@
               "$36"
             ]
           ],
-          "price_note": "We couldn't find a one-day slope ticket price for this season on its site. Class dates: Dec 26–28, then three Saturdays or Sundays from January.",
-          "table_price": "One-day ticket price not found",
+          "price_note": "We couldn't find this season's one-day slope ticket price on its site. Classes run in sets of three days between Dec 26 and Feb 14.",
+          "table_price": "One-day ticket: check its site",
           "table_detail": "Three kids' classes with gear: $200 per child",
           "sources": [
             {
@@ -1365,8 +1370,8 @@
               "$12"
             ]
           ],
-          "price_note": "Friday nights only. Its ticket page blocks our reader, so we have no Saturday price; check it online.",
-          "table_price": "Saturday price not read",
+          "price_note": "Friday nights only. We couldn't get its Saturday price; check its ticket page.",
+          "table_price": "Saturday: check its site",
           "sources": [
             {
               "label": "Wilmot lessons",
@@ -1382,14 +1387,19 @@
               "label": "Getting to Wilmot",
               "url": "https://www.wilmotmountain.com/explore-the-resort/about-the-resort/getting-here.aspx",
               "read": "2026-12-13"
+            },
+            {
+              "label": "Wilmot home page",
+              "url": "https://www.wilmotmountain.com/",
+              "read": "2026-12-13"
             }
           ],
           "card_figure": {
-            "text": "Epic Pass hill",
-            "small": "Saturday prices not read; buy online"
+            "figure": "$45",
+            "small": "per person, Friday night lift ticket bought online, not holidays; check Saturday prices"
           },
           "read": "2026-12-13",
-          "table_detail": "Friday nights: $45 online, rental $12"
+          "table_detail": "Friday nights: $45 online, rental $12 (read Dec 13)"
         }
       ],
       "lessons": {
@@ -1421,7 +1431,7 @@
             "hill": "chestnut",
             "youngest": "Ages 4–10, Powder Pups, 3-hour session",
             "price": "From $160",
-            "detail": "Lift ticket included; rental extra. Price varies by date. The page names no season.",
+            "detail": "Lift ticket included; rental extra. Varies by date; no season shown, so confirm.",
             "read": "2026-12-14",
             "source": {
               "label": "Powder Pups",
@@ -1432,7 +1442,7 @@
             "hill": "alpine-valley",
             "youngest": "Ages 5–7, first-timers, 2 hours",
             "price": "$100",
-            "detail": "Lift ticket and rental extra. Ages 8–12: same price. Weekends and holidays. The page names no season.",
+            "detail": "Lift ticket and rental extra. Ages 8–12: same price. Weekends and holidays. No season shown, and its ticket prices differ from the ticket page: confirm.",
             "read": "2026-12-14",
             "source": {
               "label": "Children's programs",

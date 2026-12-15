@@ -15,3 +15,10 @@ QUEUE G16, holiday calendar row 12 (/ski/skiing-near-chicago-with-kids.html). Pr
 | Wilmot | /plan-your-trip/ski-and-ride-lessons.aspx; resort-research/wilmot.json (read Dec 13) | Lesson ages 3-4 and 5-12, no prices; Friday-night $45 ticket and $12 rental online, non-holiday Fridays; "an hour north of Chicago"; 0 of 12 lifts Dec 14 (resort-status) | Friday offer new to this page; ticket page robots-blocked |
 
 Straight-line distances from the Loop (computed): Villa Olivia about 31 miles, Alpine Valley about 72, Chestnut 145.
+
+Further details from the same reads, used on the page:
+- Alpine Valley: weekday sessions start 10 a.m.; FAQ "No pre sales or reservations are needed". The first-timer lesson lists the beginner-area half-day ticket as a valid ticket. Beginner Saturday all in: tickets 196 + rentals 3 x 53 + 27 + helmets 3 x 15 + lessons 2 x 100 = $627, before the card fee (lesson price from the page with no season label).
+- Grand Geneva: beginner group lessons Fri-Sun and holidays hourly 10-3, Mon-Thu 1, 2 and 3 p.m.
+- Chestnut: Powder Pups "Saturdays & Sundays" plus holiday dates; "Private lessons are for anyone 4 & older" (lessons page, last season's dates); button "Buy Lift Tickets & Rentals Online And Save!".
+- Villa Olivia: rentals adult 12-64, junior 7-11, child 6 and under / 65+; Christmas Day closed; tubing $36 is the Sat/Sun/holiday 9-5 rate. Last class set ends Sun Feb 14.
+- Wilmot lessons page (Dec 15 ET read): lift access and equipment required and not included. Home page (Dec 13): 20% off group lessons for Epic Pass holders. Its opening date was not found.

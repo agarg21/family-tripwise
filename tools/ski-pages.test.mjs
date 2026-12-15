@@ -112,7 +112,7 @@ test("G16 row 12: Chicago family-of-4 totals match the posted prices, hide after
   const data = skiData();
   const on = visible(skiPage("chicago", data, "2026-12-14"));
   const totals = {
-    "Alpine Valley all area": 3 * 82 + 82 / 2, "Alpine Valley beginner area": 3 * 56 + 56 / 2, "Alpine Valley with rentals": 3 * 82 + 41 + 3 * 53 + 27,
+    "Alpine Valley all area": 3 * 82 + 82 / 2, "Alpine Valley beginner area": 3 * 56 + 56 / 2, "Alpine Valley with rentals": 3 * 82 + 41 + 3 * 53 + 27, "Alpine Valley beginner day, all in": 3 * 56 + 28 + 3 * 53 + 27 + 3 * 15 + 2 * 100,
     "Grand Geneva": Math.round((2 * 100 + 75 + 15) * 1.055), "Grand Geneva 3-9 p.m.": Math.round((2 * 75 + 55 + 15) * 1.055), "Grand Geneva with rentals": Math.round((2 * 100 + 75 + 60 + 3 * 70) * 1.055),
     Chestnut: 3 * 89, "Chestnut Sunday p.m.": 3 * 53, "Villa Olivia, both kids": 2 * 200
   };
