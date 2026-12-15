@@ -117,8 +117,11 @@ function costCell(ev, today) {
   if (ev.free) return `Free${ev.free_note ? `<small>${e(ev.free_note)}</small>` : ""}`;
   if (ev.free_with) return `${e(ev.free_with)}${paidCard(ev, today) ? `<small>rentals ${range(ev)}</small>` : ""}`;
   if (ev.cost_label) return e(ev.cost_label);
-  return paidCard(ev, today) ? `<span class="holiday-nowrap">${range(ev)}</span>${ev.table_cost_note ? `<small>${e(dated(ev.table_cost_note, today))}</small>` : ""}` : "Check live";
+  return paidCard(ev, today) ? `<span class="holiday-nowrap">${range(ev)}</span>${ev.table_cost_note ? `<small>${e(dated(ev.table_cost_note, today))}</small>` : ""}` : `Check live${outsidePrice(ev, today) ? `<small>${e(outsidePrice(ev, today))}</small>` : ""}`;
 }
+// outside_price: a price only a third party lists (named in the text itself), shown beside "Check live" while that read is fresh.
+// It never enters the family-of-4 range.
+function outsidePrice(ev, today) { return !priced(ev) && ev.outside_price && fresh(ev, today) ? ev.outside_price : ""; }
 function figure(ev, today) {
   const checked = ev.cost_read ?? `price checked ${short(priceReadOn(ev))}`;
   if (soldOut(ev, today)) return `<p class="holiday-figure holiday-figure-text">Sold out<small>${e(ev.sold_out.note)}</small></p>`;
@@ -126,6 +129,7 @@ function figure(ev, today) {
   if (ev.free_with) return `<p class="holiday-figure holiday-figure-text">${e(ev.free_with)}<small>${paidCard(ev, today) ? `4 rentals ${range(ev)}, estimate, ${checked}` : "check live for rental prices"}</small></p>`;
   if (ev.cost_label) return `<p class="holiday-figure holiday-figure-text">${e(ev.cost_label)}<small>checked ${short(ev.observed_on)}</small></p>`;
   if (paidCard(ev, today)) return `<p class="holiday-figure">${range(ev)}<small>tickets for 4, estimate${ev.cost_basis ? `; ${e(ev.cost_basis)}` : " from published prices"}, ${checked}</small></p>`;
+  if (outsidePrice(ev, today)) return `<p class="holiday-figure holiday-figure-text">Check live<small>${e(outsidePrice(ev, today))}; the official pages we read showed no price</small></p>`;
   // figure_note_priced: a short pointer to dated price text in the card details (cost_priced), shown only while that text shows.
   if (!priced(ev) && ev.figure_note_priced && dated(ev.cost_priced, today) && fresh(ev, today)) return `<p class="holiday-figure holiday-figure-text">Check live<small>${e(ev.figure_note_priced)}</small></p>`;
   return `<p class="holiday-figure holiday-figure-text">Check live<small>${priced(ev) ? (ev.price_until && today > ev.price_until ? `the sale price we read on ${short(priceReadOn(ev))} showed only to ${short(ev.price_until)}; it may have ended` : `our last price check, ${short(priceReadOn(ev))}, is too old to show`) : `we couldn't read a price on ${short(ev.price_read_on ?? ev.observed_on)}`}</small></p>`;
@@ -155,7 +159,7 @@ function card(ev, today, compact = false) {
   const srcs = ev.sources.filter((s) => !(s.until && today > s.until) && !(s.from && today < s.from));
   const sources = srcs.map((s) => `<a href="${e(s.url)}">${e(s.label)}</a>`).join(" · ");
   const details = `<p><strong>Ticket:</strong> ${isFresh && dated(ev.cost_priced, today) ? `${e(dated(ev.cost_priced, today))} ` : ""}${e(dated(ev.cost_note, today))}</p>
-            <p><strong>Good to know:</strong> ${e(dated(ev.watch, today))}${isFresh && ev.watch_priced ? ` ${e(ev.watch_priced)}` : ""}</p>
+            ${dated(ev.watch, today) || (isFresh && ev.watch_priced) ? `<p><strong>Good to know:</strong> ${e(dated(ev.watch, today))}${isFresh && ev.watch_priced ? ` ${e(ev.watch_priced)}` : ""}</p>` : ""}
             <p class="holiday-source">${sources}${srcs.every((s) => /\(read /.test(s.label)) ? "" : ` (read ${short(ev.observed_on)} unless noted)`}</p>`;
   const body = `<p class="holiday-place">${e(ev.place)}</p>
             ${figure(ev, today)}
@@ -404,7 +408,7 @@ ${also.length ? `      <section class="container page-section" aria-labelledby="
 ${[...(city.snow_links ?? []), ...(city.related_links ?? [])].map(([href, label, note]) => `          <li><a href="${e(href)}">${e(label)}</a>${note ? `: ${e(note)}` : ""}</li>\n`).join("")}        </ul>
       </section>
       <section class="container trust-panel" aria-label="How we check">
-        <p><strong>How we check:</strong> we read organizer or official tourism pages on the date shown, and say so when a fact comes only from a news report. ${e(city.check_note)} We have not been to these events.${anyCost ? " Family figures add the published prices for 2 adults and 2 kids." : ""}</p>
+        <p><strong>How we check:</strong> we read organizer or official tourism pages on the date shown, and say so when a fact comes only from a news report. ${e(dated(city.check_note, today))} We have not been to these events.${anyCost ? " Family figures add the published prices for 2 adults and 2 kids." : ""}</p>
       </section>
     </main>`;
   const html = `<!doctype html>

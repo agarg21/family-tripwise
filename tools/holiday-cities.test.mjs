@@ -130,6 +130,14 @@ test("San Antonio: family ranges follow their published prices and stale reads h
   assert.match(zoo("2026-12-26"), /≈ \$108 to \$142/);
   assert.doesNotMatch(zoo("2026-12-26"), /\$8 a person/);
   assert.match(holidayCityPage("san-antonio", data, "2027-01-02"), /From ≈ \$140<small>[^<]*price checked Dec 15/);
+  // Third-party prices sit beside "Check live" only while fresh; older reads hide on their own clocks; no holiday wording lingers.
+  const on = (d) => holidayCityPage("san-antonio", data, d);
+  assert.match(on("2026-12-26"), /Check live<small>from \$18 a ticket, per a news report/);
+  assert.doesNotMatch(on("2026-12-27"), /\$18\b/);
+  assert.match(on("2026-12-19"), /\$42 lowest seat/);
+  assert.doesNotMatch(on("2026-12-20"), /\$42 lowest seat|\$168/);
+  assert.doesNotMatch(on("2026-12-26"), /Christmas Day|Christmas Eve/);
+  assert.doesNotMatch(on("2027-01-02"), /Good to know:<\/strong>\s*<\/p>/);
   assert.doesNotMatch(holidayCityPage("san-antonio", data, "2027-01-15").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
 });
 
