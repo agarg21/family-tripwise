@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-15 transactions=1
-run: none
+run: {id: 2026-12-15T06:04Z, started_at: 2026-12-15T06:04Z}
 last_public_release: 3aa60f75 12-15 05:2xZ Chicago ski page re-priced, 5 hills (live); before: d99aced2 Boston ski page
 active: none
 
