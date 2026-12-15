@@ -17,14 +17,14 @@ test("Black Friday page off season: past savings, a photo and no open-offer word
   assert.ok(lead.split(/\s+/).length <= 30, lead);
   assert.ok(lead.includes(`$${ended.at(-1).r.save} to $${ended[0].r.save}`), lead);
   assert.match(html, /<figcaption>[^<]+\. Photo: /);
-  assert.doesNotMatch(html, /still open|open now \(|today<\/strong>|>Save ≈|Not observed|\bUSD\b/);
+  assert.doesNotMatch(html, /still open|open now \(|today<\/strong>|>Save ≈|all ended|Not observed|\bUSD\b/);
   assert.equal((html.match(/<td class="bf-save">/g) ?? []).length, ended.length);
   for (const { c, r } of ended) {
     assert.ok(c.observed_on >= "2026-11-20" && c.observed_on <= season.cyber_monday, c.id);
     assert.deepEqual([r.without, r.with], [spendSave(c, c.expires_on).without, spendSave(c, c.expires_on).with]);
     // "Ended <date>" only when the offer posted its own end date.
     const row = html.split('id="bf-ended-title"')[1].split(`href="./${c.id}.html"`)[1].split("</tr>")[0];
-    assert.match(row, c.deadline_stated === false ? /Last listed / : /Ended /, c.id);
+    assert.match(row, c.deadline_stated === false ? /No end date posted; off our list after / : /Ended /, c.id);
   }
 });
 

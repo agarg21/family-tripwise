@@ -1185,13 +1185,15 @@ export function blackFridayPage(checks, today = easternDate(), season = blackFri
   }).join("");
   const unpricedCount = unpricedSales.length + unconfirmed.length;
   // Ended offers: dated past prices, never worded as open. `expires_on` is the offer's own end only when it posted one.
-  const endedOn = (c) => `${c.deadline_stated === false ? "Last listed" : "Ended"} ${mon(c.expires_on)}`;
+  const endedOn = (c) => (c.deadline_stated === false ? `No end date posted; off our list after ${mon(c.expires_on)}` : `Ended ${mon(c.expires_on)}`);
+  const openEnded = ended.filter(({ c }) => c.deadline_stated === false).length;
+  const endedNote = `Past prices, not open offers.${openEnded ? ` ${ended.length - openEnded} ended on a posted date; ${openEnded} posted no end date, so check the park's own page.` : ""} Each saved this only if the family used every visit shown.`;
   const endedSavers = ended.slice(0, 3).map(({ c, r }) => `<li class="saver"><a class="saver-name" href="./${e(c.id)}.html">${e(c.operator)}</a> <span class="saver-meta">${e([season.places?.[c.id], c.category].filter(Boolean).join(" · "))}</span> <span class="saver-save">Saved ≈ ${e(usd(r.save))} <small>(${r.save_pct}%)</small> <small class="saver-over">over ${e(c.v2.spend_save.unit_short)}, ${e(ages(r).replace("aged ", ""))}</small></span> <span class="saver-sides">Without the offer ≈\u00a0${e(usd(r.without))} · with it ≈\u00a0${e(usd(r.with))}</span> <span class="saver-call">${e(endedOn(c))}</span> <span class="saver-checked">Prices read ${e(mon(c.observed_on))}.</span></li>`).join("");
   const endedRows = ended.map(({ c, r }) => `<tr><th scope="row"><a href="./${e(c.id)}.html">${e(c.operator)}</a><small>${[season.places?.[c.id], c.v2.spend_save.unit_short, ages(r).replace("aged ", "")].filter(Boolean).map((x) => e(x)).join(" · ")}</small><small>${e(endedOn(c))} · prices read ${e(mon(c.observed_on))}</small></th><td>${e(usd(r.without))}</td><td>${e(usd(r.with))}</td><td class="bf-save">${e(usd(r.save))} <small>(${r.save_pct}%)</small></td></tr>`).join("");
   const endedTable = `<div class="table-wrap">
           <table class="bf-table">
             <caption>Estimates for 2 adults and 2 kids, biggest saving first, at the prices we read that week. Tax, fees, parking and travel not counted.</caption>
-            <thead><tr><th scope="col">Ended offer</th><th scope="col">Without</th><th scope="col">With</th><th scope="col">Saved</th></tr></thead>
+            <thead><tr><th scope="col">Past offer</th><th scope="col">Without</th><th scope="col">With</th><th scope="col">Saved</th></tr></thead>
             <tbody>${endedRows}</tbody>
           </table>
         </div>`;
@@ -1212,7 +1214,7 @@ ${savers ? `      <section id="deals-answer" class="container answer-box deals-s
         <p class="bf-soonest"><strong>Earliest posted deadline:</strong> <a href="./${e(soonest.id)}.html">${e(soonest.operator)}</a>, book by ${e(shortDate(soonest.expires_on))}.${soonerLine}</p>` : ""}
       </section>
 ` : endedSavers ? `      <section id="deals-answer" class="container answer-box deals-savers" aria-label="Biggest savings last Black Friday">
-        <p class="savers-title"><strong>Biggest savings of Black Friday ${saleYear}, now ended</strong></p>
+        <p class="savers-title"><strong>Biggest savings of Black Friday ${saleYear} (past prices)</strong></p>
         <p class="savers-note">Estimates for 2 adults and 2 kids, against the cheapest tickets we saw for the same visits. A pass saved this only if you used every visit.</p>
         <ul class="savers" role="list">${endedSavers}</ul>
         <p class="bf-soonest"><strong>Want something open now?</strong> See <a href="./">all open family deals</a>.</p>
@@ -1240,10 +1242,10 @@ ${waitRisk ? `          <li><strong>Waiting can cost you.</strong> ${e(waitRisk)
         </div>
       </section>
 ` : ""}${endedRows ? `      <section class="container page-section" aria-labelledby="bf-ended-title">
-        <h2 id="bf-ended-title">What Black Friday ${saleYear} sales saved (${ended.length}, all ended)</h2>
-        <p>You can't buy these now. Use them to judge next year's sales: each saved only if the family used every visit shown.</p>
+        <h2 id="bf-ended-title">What Black Friday ${saleYear} sales saved a family of 4</h2>
+        <p>${e(endedNote)}</p>
         ${real.length ? `<details class="deals-other">
-          <summary>Show the ${ended.length} ended sales</summary>
+          <summary>Show ${ended.length} past sales</summary>
           ${endedTable}
         </details>` : endedTable}
       </section>
