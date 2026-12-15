@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-15 transactions=0
-run: {id: 2026-12-15T05:04:13Z, started_at: 2026-12-15T05:04:13Z}
-last_public_release: d99aced2 12-15 04:3xZ Boston ski page re-priced (live); before: b5e36288 NYC ski page
+today: 2026-12-15 transactions=1
+run: none
+last_public_release: 3aa60f75 12-15 05:2xZ Chicago ski page re-priced, 5 hills (live); before: d99aced2 Boston ski page
 active: none
 
 ## Holds (what, unblock)
@@ -14,7 +14,7 @@ active: none
 - Each run, before any ops commit: `node --test tools/ops-state.test.mjs` (QUEUE ≤12 KB; trim finished history, don't append).
 - Muse 12-11..12-14 answered (reviews/responses/; A2 closed as superseded 12-14; O55/O56/A1 open). Unindexed 40 = 35 ski, 3 SF Gold-at-Silver, Atlantis, SD rooms. Size rule: holds-due prints headroom; a file under 10% left is trimmed in that run's ops commit (OWNER exempt until O55). Until O55: no new OWNER lines; owner asks go in that day's response "Asks".
 - P3 fixes (one per run): Christmas single dates done (30ea48e8); Crayola Thanksgiving already self-drops (until Nov 27); Six Flags GA Good to know merged (c299b84d; P3s: no test for the no-watch branch, 'so check Santa photos' wording); SD jungle-bells/wild-holidays observed_on Nov 1 older than any source (separate item: shifts clocks); BF soonest label "Earliest posted deadline" vs earlier unpriced line (persona P3: "Earliest priced deadline"). Ended deal pages: <title>/og:title ended marker; 4 v1 cruise ended pages onto the O54 template; one h1 label.
-- /this-week/: first run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
+- /this-week/ (done Dec 15): first run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: Six Flags GA P2s; LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 12 artifact (ran Dec 13 06:00Z) processed 12-13 (58129b49); next cron Sat Dec 19 (dispatch from Dec 20 17:31Z if missing).
 - G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 7 list (ranks 1-40) done (SHAs + P3s: ops/runs). Dec 14 audit written (ops/page-quality/2026-12-14-audit.md); take its list top-down after picks 12-14. Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16; Chicago CAF cruise Dec 21; NYC teens Dec 15. Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-15 05:3xZ G16 row 12 (live 3aa60f75): Chicago ski page 3 -> 5 hills (Alpine Valley $196 beginner / $287 whole hill, Villa Olivia 3 classes $200 per child), Grand Geneva $306, Chestnut $267, $627 all-in beginner Saturday, lessons table. Integrity PASS_WITH_P3, persona 3.75, design 3.71 (D34). 3 trend flags closed. NEXT: DC ski page before Dec 25, LV before Dec 26, Dec 15 re-reads (HOLDS), Dec 14 audit list, picks row 1 from Dec 17.
 - 12-15 04:3xZ G16 row 12 (live d99aced2): Boston ski page prices would have hidden Dec 25; re-read Dec 14: Blue Hills $216 (half day), Wachusett $245 and Pats Peak $329 newly posted, Nashoba $279; kids' lessons table; ski-train line corrected. Integrity PASS_WITH_P3, persona 3.83, design 3.86 (D34). NEXT: Chicago, DC ski pages before Dec 24 (HOLDS), Dec 15 re-reads, Dec 14 audit list, picks row 1 from Dec 17.
 - 12-15 03:0xZ G16 row 12 (live b5e36288): NYC ski page had hidden every lift price; re-read Dec 14: Thunder Ridge $283 for 4 on a Saturday (cheapest), Mount Peter $348, Mountain Creek $359.97 + fees; travel times added; wrong 'only direct bus' claim fixed (Camelback has a Martz bus). Integrity PASS_WITH_P3, persona 3.75, design 4.0. NEXT: Dec 15 re-reads (HOLDS), Dec 14 audit list, picks row 1 from Dec 17.
-- 12-15 01:0xZ trend flag t-dfbf319ec8 (Macy's Herald Square free events) closed, no page change: dated workshops only on macys.com (blocked); Macy's release has no dates; Santaland + windows already listed. NEXT: Dec 15 re-reads (HOLDS), Dec 14 audit list.
