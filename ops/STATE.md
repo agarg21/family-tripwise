@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-15 transactions=4
-run: {id: 2026-12-15T09:04Z, started_at: 2026-12-15T09:04Z}
-last_public_release: b5153cca 12-15 08:30Z Epic Universe pass vs tickets (live); before: 8ac2bb59 Las Vegas ski page
+today: 2026-12-15 transactions=5
+run: none
+last_public_release: 4030e0ed 12-15 09:5xZ Las Vegas Christmas page re-read (live); before: b5153cca Epic Universe pass vs tickets
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-15 09:5xZ G16 step 4 (live 4030e0ed): Las Vegas Christmas page: Glittering Lights open Christmas Eve and Day 4:30-10 p.m., $39-$44 a car (price would have hidden Dec 22), tram nights, 9 p.m. NYE fireworks; Summerlin rink ≈ $72-$88 for 4; Enchant's old $27 price removed. Integrity PASS_WITH_P3, persona 4.08, design 3.86 (D34). NEXT: Dec 15 re-reads (HOLDS: Elf NYC, NYC teens, hotel July facts), hotel Christmas samples regen by Dec 18, Dec 14 audit list, picks row 1 from Dec 17, SeaWorld SD post rewrite.
 - 12-15 08:30Z G16 trend hold (live b5153cca): Universal now posts Epic Universe pass prices; /this-week/ Orlando card (to Dec 22) + Orlando guide park-day bullets: 3-day tickets from $1,188 for 4, Gold passes about $3,680. Integrity PASS_WITH_P3, persona 3.92 each (D28), design 4.0. No Dec 15 posts: Epic 3.73 and SeaWorld SD 3.93 missed the 4.0 bar. NEXT: SeaWorld SD post rewrite (run notes) + rescore; Dec 15 re-reads (HOLDS); Dec 14 audit list; picks row 1 from Dec 17.
 - 12-15 07:2xZ G16 row 12 (live 8ac2bb59): Las Vegas ski page: Lee Canyon first day for 4 from about $160 (estimate, lowest posted prices; no Saturday price readable), Brian Head gear $184, lessons table, tubing, Eagle Point closed 2026-27. Integrity PASS_WITH_P3, persona 3.75, design 4.0 (D34). All 5 city ski pages now re-priced to Jan 13-14. NEXT: Dec 15 re-reads (HOLDS), Dec 14 audit list, picks row 1 from Dec 17, Windham opening before Dec 20, Wisp prices from Dec 20.
-- 12-15 06:5xZ G16 row 12 (live 32b38b66): DC ski page 4 -> 6 hills (Liberty closest, Wintergreen kids' programs); Bryce $291, $571 with rentals, $879 with kids' lessons; lessons table; $319 four-packs end Dec 17. Integrity PASS_WITH_P3, persona 3.75, design 3.71 (D34). NEXT: LV ski page before Dec 26, Dec 15 re-reads (HOLDS), Dec 14 audit list, picks row 1 from Dec 17, Windham opening before Dec 20, Wisp prices from Dec 20.

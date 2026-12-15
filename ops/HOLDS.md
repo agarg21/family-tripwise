@@ -30,7 +30,7 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-12-19 | Boston itin. facts Dec 5 (due Dec 19); Aquarium $/holiday hours, MBTA fares unknown.
 - 2026-12-23 | JetBlue bag card: legal/fees re-read Dec 9 (cdef60cd: within-24h peak $70/$85 now stated), expires Dec 30; re-read from Dec 23 to extend through Jan 18. Stroller/lap-infant pages still Nov 5.
 - 2026-12-14 | G18/Q19 hotels (+Cancun, PV): regen by Dec 18 (Xmas drops), Dec 25 (NY), Jan 12 (LV/Chi/SA Jan 19 $), Jan 15; Jan 8: PV example-stay, SD/NYC/Orlando/London listings; guard tests.
-- 2026-12-15 | LV Glittering Lights: $ hides Dec 22 (re-read before); Santa Tram nights undated (conflict).
+- 2026-12-22 | LV Christmas page (4030e0ed, read Dec 14-15): no ticket $ on readable Magical Forest or Enchant pages; Summerlin posts no Dec 24-25 rink hours (one more look Dec 22). Bass Pro Santa still Nov 10 (store page shows no hours). Prices hide Jan 11-15.
 - owner | Disney On Ice Cyber Week (to Dec 6, 3rd party): robots fetch refused twice (owner session).
 - 2026-12-13 | Carnival: Cyber sale card dropped after Dec 7; re-read terms only if a new sale is flagged.
 - 2026-12-18 | NYE: LEGOLAND CA post-sale $ + countdown time: Dec 14 tickets page = Oct 26 stored copy, support FAQ no year/time (docs/research/deal-checks-2026-12-14-six-flags-great-adventure-gold.md); KNYE page fetched Dec 11, re-read it + tickets from Dec 18. First Night Boston carded Dec 11 (closed).
