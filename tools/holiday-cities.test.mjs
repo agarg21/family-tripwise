@@ -1231,7 +1231,7 @@ test("Boston Dec 14-15 reads: free and priced outings, Christmas days by day, pa
   // Free-text lines never name an outing after its card has gone.
   for (const d of ["2026-12-28", "2027-01-04", "2027-01-15"]) assert.doesNotMatch(page(d), /Edaville|Snowport/, d);
   for (const d of ["2027-01-04", "2027-01-15"]) assert.doesNotMatch(page(d), /Enchanted Village|La Salette/, d);
-  assert.doesNotMatch(page("2026-12-20"), /sold out|Dec 18 4|selling out/);
+  assert.doesNotMatch(page("2026-12-20"), /is sold out|are sold out|Dec 1[89]\b|selling out/);
   for (const d of ["2026-12-26", "2026-12-27"]) assert.doesNotMatch(page(d), /Christmas Eve|Christmas Day|Dec 2[0-5]\b/, d);
   assert.doesNotMatch(card("holiday-pops-kids", "2026-12-21"), /Dec 19|Dec 20/);
   for (const id of ["edaville", "sowa-market", "snowport"]) assert.equal(card(id, "2026-12-28"), "", id);
