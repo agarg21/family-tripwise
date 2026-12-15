@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-15 transactions=1
-run: {id: 2026-12-15T06:04Z, started_at: 2026-12-15T06:04Z}
-last_public_release: 3aa60f75 12-15 05:2xZ Chicago ski page re-priced, 5 hills (live); before: d99aced2 Boston ski page
+today: 2026-12-15 transactions=2
+run: none
+last_public_release: 32b38b66 12-15 06:5xZ DC ski page re-priced, 6 hills (live); before: 3aa60f75 Chicago ski page
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-15 06:5xZ G16 row 12 (live 32b38b66): DC ski page 4 -> 6 hills (Liberty closest, Wintergreen kids' programs); Bryce $291, $571 with rentals, $879 with kids' lessons; lessons table; $319 four-packs end Dec 17. Integrity PASS_WITH_P3, persona 3.75, design 3.71 (D34). NEXT: LV ski page before Dec 26, Dec 15 re-reads (HOLDS), Dec 14 audit list, picks row 1 from Dec 17, Windham opening before Dec 20, Wisp prices from Dec 20.
 - 12-15 05:3xZ G16 row 12 (live 3aa60f75): Chicago ski page 3 -> 5 hills (Alpine Valley $196 beginner / $287 whole hill, Villa Olivia 3 classes $200 per child), Grand Geneva $306, Chestnut $267, $627 all-in beginner Saturday, lessons table. Integrity PASS_WITH_P3, persona 3.75, design 3.71 (D34). 3 trend flags closed. NEXT: DC ski page before Dec 25, LV before Dec 26, Dec 15 re-reads (HOLDS), Dec 14 audit list, picks row 1 from Dec 17.
 - 12-15 04:3xZ G16 row 12 (live d99aced2): Boston ski page prices would have hidden Dec 25; re-read Dec 14: Blue Hills $216 (half day), Wachusett $245 and Pats Peak $329 newly posted, Nashoba $279; kids' lessons table; ski-train line corrected. Integrity PASS_WITH_P3, persona 3.83, design 3.86 (D34). NEXT: Chicago, DC ski pages before Dec 24 (HOLDS), Dec 15 re-reads, Dec 14 audit list, picks row 1 from Dec 17.
-- 12-15 03:0xZ G16 row 12 (live b5e36288): NYC ski page had hidden every lift price; re-read Dec 14: Thunder Ridge $283 for 4 on a Saturday (cheapest), Mount Peter $348, Mountain Creek $359.97 + fees; travel times added; wrong 'only direct bus' claim fixed (Camelback has a Martz bus). Integrity PASS_WITH_P3, persona 3.75, design 4.0. NEXT: Dec 15 re-reads (HOLDS), Dec 14 audit list, picks row 1 from Dec 17.
