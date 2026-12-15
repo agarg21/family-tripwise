@@ -513,7 +513,7 @@
           "source": "tickets"
         },
         {
-          "label": "Snow tubing",
+          "label": "Snow tubing (from the Dec 19 tentative opening)",
           "value": "$55 a ticket (one rider) for a 2-hour session",
           "source": "tubing"
         },
@@ -935,7 +935,8 @@
         "note": "The holiday price for ages 6–18 and the weekend and holiday prices for age 5 and under weren't in our Dec 13 read; check Jay Peak's ticket page.",
         "short": "Adult and kid: weekend, bought online ahead, before 6% tax",
         "young_label": "5 and under, midweek",
-        "now": "Early-season tickets, until more terrain opens: $99 adult, $79 ages 6–18, $50 age 5 and under."
+        "now": "Early-season tickets, until more terrain opens: $99 adult, $79 ages 6–18, $50 age 5 and under.",
+        "basis": "weekend"
       },
       "prices_read": "2026-12-13"
     },
@@ -3864,7 +3865,7 @@
       ],
       "price_heading": "Ticket and Kids Club prices",
       "price_meta": "lift ticket and Kids Club prices",
-      "price_basis": "From Timberline's lift tickets page. Peak is Saturdays and Sundays from opening day to Mar 29, plus Nov 23-27, Dec 21-Jan 1, Jan 18 and Feb 15; off-peak is other weekdays. The page says online tickets go on sale once all lifts are open, with discounted tickets on arrival when fewer than four lifts run. It doesn't label the table with a season. Full-day tickets run 9am to close. No tax line. Kids Club prices don't say per child.",
+      "price_basis": "From Timberline's lift tickets page. Peak is Saturdays and Sundays from opening day to Mar 29, plus Nov 23-27, Dec 21-Jan 1, Jan 18 and Feb 15; off-peak is all other days. The page says online tickets go on sale once all lifts are open, with discounted tickets on arrival when fewer than four lifts run. It doesn't label the table with a season. Full-day tickets run 9am to close. No tax line. Kids Club prices don't say per child.",
       "prices": [
         {
           "label": "Full-day ticket, adult / junior 7-12 / teen 13-18",
@@ -3949,7 +3950,9 @@
         "when": "Peak day (weekends from opening day to Mar 29, and holiday periods), posted table price",
         "other": "Off-peak $129 adult; teens 13–18 $149 peak, $112 off-peak. Kids 6 and under are free with the purchase of an adult ticket. The off-peak price for ages 7–12 wasn't in our Dec 13 read.",
         "short": "Peak day: weekends and holidays",
-        "young_label": "6 and under"
+        "young_label": "6 and under",
+        "basis": "peak day",
+        "free_note": "with an adult ticket"
       },
       "prices_read": "2026-12-13"
     },
@@ -4709,7 +4712,8 @@
       ],
       "extra_sources": [
         "snow-report",
-        "the-mountain"
+        "the-mountain",
+        "deals"
       ],
       "sources": {
         "hours": {
@@ -4756,7 +4760,8 @@
         "when": "All-day ticket on a regular day, posted price",
         "short": "Regular day, posted price",
         "young_label": "5 and under",
-        "now": "Peak dates $110 adult, $57 kid."
+        "now": "Peak dates (Dec 20-23 and 26-31 among them, read Nov 17): $110 adult, $57 kid.",
+        "basis": "regular day"
       },
       "prices_read": "2026-12-13"
     },
@@ -5116,7 +5121,8 @@
         "when": "All Day ticket, weekends and holidays, plus a one-time $5 RFID card each; tax not posted",
         "other": "Weekdays $100 adult, $81 junior. Holiday Valley doesn't post junior ages or a free age for small kids; ask before you buy.",
         "short": "Weekends and holidays; junior ages not posted, so ask",
-        "kid_label": "Junior"
+        "kid_label": "Junior",
+        "basis": "weekend"
       },
       "prices_read": "2026-12-13"
     }

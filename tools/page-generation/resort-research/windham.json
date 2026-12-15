@@ -29,7 +29,7 @@
       "observed_on": "2026-12-13",
       "value": "$45",
       "price_basis": "Per child age 6 and under, day ticket, in person only with a qualifying adult ticket or pass, plus $5 RFID card fee if no card",
-      "card_note": "In person, with a qualifying adult ticket or pass; $5 card if you have none."
+      "card_note": "In person only, with a qualifying adult ticket or pass; $5 RFID card if you have none."
     },
     {
       "field": "child_ticket_ages",
@@ -111,7 +111,6 @@
       "observed_on": "2026-12-13"
     }
   ],
-  "adult_price_note": "Varies by date",
   "publish": true,
   "notes": "Existing resort. Adult day ticket prices are not on the printed page text (live calendar), so none; the 6 & Under ticket is a flat $45 (child_day_ticket, was mis-filed as kids_ski_free until Dec 10). Walk-up tickets are charged the highest daily price."
 }

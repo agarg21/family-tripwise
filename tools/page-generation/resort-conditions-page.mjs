@@ -617,7 +617,7 @@ function kidTileBase(r, hand, rec, today) {
   const amt = (f) => String(f.value ?? f.text).match(/\$\d[\d,]*/)?.[0];
   if (tp.c && amt(tp.c)) {
     const ages = agesIn(`${tp.c.text} ${tp.c.price_basis}`) || agesIn(tp.c.quote);
-    return { big: `${from(tp.c)}${amt(tp.c)}`, sub: `Kid${ages ? ` ${ages}` : ""}${tp.a && amt(tp.a) ? `; adult ${from(tp.a)}${amt(tp.a)}` : rec.adult_price_note ? "; ages 7+ vary by date" : ""}${tp.c.card_note ? `. ${tp.c.card_note.replace(/\.$/, "")}` : ""}. Read ${short(tp.c.observed_on)}.`, href: rec.links?.tickets ?? hand?.sources?.tickets?.url };
+    return { big: `${from(tp.c)}${amt(tp.c)}`, sub: `Kid${ages ? ` ${ages}` : ""}${tp.a && amt(tp.a) ? `; adult ${from(tp.a)}${amt(tp.a)}` : ""}${tp.c.card_note ? `. ${tp.c.card_note.replace(/\.$/, "")}` : ""}. Read ${short(tp.c.observed_on)}.`, href: rec.links?.tickets ?? hand?.sources?.tickets?.url };
   }
   const ages = facts.find((f) => f.field === "child_ticket_ages" && agesIn(f.text));
   // A hand line marked `replaces: "kids_ski_free"` (with its own caveat) speaks for the offer, so the tile doesn't
@@ -694,7 +694,7 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
   const priceTopic = (l) => (/child ?care|daycare|nursery|infant care|pre-?k care|toddler care/i.test(l) ? "Childcare" : /lesson|school|rippers|cubs|adventures|camp|kids club|pups/i.test(l) ? "Lessons" : /tub/i.test(l) ? "Tubing" : null);
   const priceItems = fresh ? (r.prices ?? []).filter((p) => priceTopic(p.label) && !/^Family of 4|^Same family/.test(p.label)).map((p) => ({ label: priceTopic(p.label), text: p.table ?? `${p.label}: ${p.value}` })) : [];
   // The table repeats the ticket tiles' kid price, never "Not listed" beside a price the page shows (design P2 12-15).
-  if (fresh && r.tickets) priceItems.push({ label: "Kids' tickets", text: `ages ${r.tickets.kid_ages ?? ""}`, price: false, short: `${r.tickets.kid}${r.tickets.young === "Free" ? `; ${r.tickets.young_label} free` : ""}` });
+  if (fresh && r.tickets) priceItems.push({ label: "Kids' tickets", text: `ages ${r.tickets.kid_ages ?? ""}`, price: false, short: `${r.tickets.kid}${r.tickets.basis ? ` ${r.tickets.basis}` : ""}${r.tickets.young === "Free" ? `; ${r.tickets.young_label} free${r.tickets.free_note ? ` ${r.tickets.free_note}` : ""}` : ""}` });
   const kidTable = kidsTable([...(r.plan ?? []).filter((p) => /lesson|child ?care|kids'? tickets?|tubing|ski free/i.test(p.label)).map((p) => ({ label: /lesson/i.test(p.label) ? "Lessons" : /care/i.test(p.label) ? "Childcare" : /tubing/i.test(p.label) ? "Tubing" : "Kids' tickets", text: p.text, price: false, ...(p.short ? { short: p.short } : {}) })), ...priceItems, ...kidItems(facts)]);
   // When the cost card already lists the hand prices (no ticket total, no cost cue), they aren't repeated below.
   const pricesInCard = rec && !r.cost_cue && !r.tickets && !ticketPrices(allFacts).any && (r.prices ?? []).length <= 2;
@@ -706,7 +706,7 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
   const travel = [r.drive && !(/\d[\d¼½¾.]*\s*hours?|[¼½¾]\s*hours?/i.test(r.drive) && (r.getting_there ?? []).some((l) => /^Car\b/i.test(l))) ? `<div><dt>Drive</dt><dd>${e(r.drive)}.${shortSrc("getting-here")}</dd></div>` : "", rec ? travelFacts(facts) : "", ...(r.getting_there ?? []).map((l) => `<div><dt>${/^Car\b/i.test(l) ? "Drive" : /^(Train|Amtrak)\b|Amtrak/i.test(l) ? "Train" : /^(Fly|Air)/i.test(l) ? "Fly" : /^Bus\b|shuttle/i.test(l) ? "Bus" : /^Parking/i.test(l) ? "Parking" : "Getting there"}</dt><dd>${e(l)}${shortSrc("getting-here")}</dd></div>`)].filter(Boolean).join("\n          ");
   const place = r.town.startsWith(`${r.name},`) ? e(r.town) : `${e(r.name)}, ${e(r.town)}`;
   const handKnown = fresh ? (r.prices ?? []).slice(0, 2).map((p) => `<li><strong>${e(p.label)}:</strong> ${e(p.value)} <small>${r.sources[p.source] ? `<a href="${e(r.sources[p.source].url)}">${e(r.sources[p.source].label)}</a>, ` : ""}read&nbsp;${priceObs}</small></li>`) : [];
-  const recLinks = { name: r.name, town: r.town, region: rec?.region, adult_price_note: rec?.adult_price_note, blocked: rec?.blocked, extra_known: handKnown, links: { ...(rec?.links ?? {}), ...(!rec?.links?.tickets && r.sources?.tickets ? { tickets: r.sources.tickets.url } : {}) } };
+  const recLinks = { name: r.name, town: r.town, region: rec?.region, blocked: rec?.blocked, extra_known: handKnown, links: { ...(rec?.links ?? {}), ...(!rec?.links?.tickets && r.sources?.tickets ? { tickets: r.sources.tickets.url } : {}) } };
   const usedKeys = ["cams", "hours", "first-timers", "childcare", "getting-here", "mountain-info", "home", ...(r.extra_sources ?? [])].filter((k) => r.sources[k]);
   const usedSources = usedKeys.map(srcd).join(" · ");
   const readObs = (keys) => (keys.some((k) => r.sources[k]?.read && r.sources[k].read !== r.observed_on) ? `read ${obs} unless dated` : `read ${obs}`);
