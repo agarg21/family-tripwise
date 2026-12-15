@@ -18,8 +18,8 @@ export const skiUrls = () => [
   ...Object.keys(tubingData().cities).map((s) => `https://familytripwise.com/${skiPath(s, "tubing")}`)
 ];
 const WORDS = {
-  ski: { eyebrow: "Skiing with kids", h1: (p, n) => `Skiing Near ${p} With Kids: ${n}&nbsp;Hills, Kids' Ages and Lift Ticket Prices`, compare: "hills", col1: "Hill", col2: "For kids", each: "each hill's", picksNote: "Our picks from the hills' published details, not from a visit. We don't report snow conditions here; check each hill's snow report before you go.", cards: "Hill by hill", trust: "prices and rules come from each hill's and pass's own pages, read on the date shown. We haven't skied these hills; snow, crowds and safety aren't covered." },
-  tubing: { eyebrow: "Snow tubing with kids", h1: (p, n) => `Snow Tubing Near ${p} With Kids: ${n}&nbsp;Parks, Height Rules and Prices`, compare: "parks", col1: "Park", col2: "Height rule for kids", each: "each park's", picksNote: "Our picks from the parks' published rules, not from a visit. Opening days depend on snow; check each park's page before you go.", cards: "Park by park", trust: "prices and rules come from each park's own page, read on the date shown. We haven't tubed at these parks; snow, crowds and safety aren't covered." }
+  ski: { eyebrow: "Skiing with kids", h1: (p, n, fresh) => `Skiing Near ${p} With Kids: ${n}&nbsp;Hills, Kids' Ages${fresh ? " and Lift Ticket Prices" : " and Free-Ticket Rules"}`, compare: "hills", col1: "Hill", col2: "For kids", each: "each hill's", picksNote: "Our picks from the hills' published details, not from a visit. We don't report snow conditions here; check each hill's snow report before you go.", cards: "Hill by hill", trust: "prices and rules come from each hill's and pass's own pages, read on the date shown. We haven't skied these hills; snow, crowds and safety aren't covered." },
+  tubing: { eyebrow: "Snow tubing with kids", h1: (p, n, fresh) => `Snow Tubing Near ${p} With Kids: ${n}&nbsp;Parks${fresh ? ", Height Rules and Prices" : " and Height Rules"}`, compare: "parks", col1: "Park", col2: "Height rule for kids", each: "each park's", picksNote: "Our picks from the parks' published rules, not from a visit. Opening days depend on snow; check each park's page before you go.", cards: "Park by park", trust: "prices and rules come from each park's own page, read on the date shown. We haven't tubed at these parks; snow, crowds and safety aren't covered." }
 };
 const imageLock = JSON.parse(readFileSync(new URL("../images/commons-images.lock.json", import.meta.url), "utf8"));
 const MAX_PRICE_AGE_DAYS = 30;
@@ -54,6 +54,7 @@ export function validateSkiCity(city) {
     if (!h.kids?.length) errors.push(`${h.id}: kid lines`);
     if (!Array.isArray(h.price_rows)) errors.push(`${h.id}: price_rows (use [] when none are posted)`);
     if (!h.sources?.length) errors.push(`${h.id}: sources`);
+    for (const s of h.sources ?? []) if (s.read && (!ISO.test(s.read) || s.read > city.observed_on)) errors.push(`${h.id}: source read`);
     for (const s of h.sources ?? []) if (!/^https:\/\//.test(s.url ?? "") || !s.label) errors.push(`${h.id}: source`);
     // Dollar text may live only in price_rows, table_price and price_note, which all hide when stale.
     for (const key of ["name", "where", "getting_there"]) if (hasPrice(h[key])) errors.push(`${h.id}: ${key} holds a price`);
@@ -95,11 +96,13 @@ function cardFigure(h, fresh, observed) {
 }
 
 function hillCard(h, fresh, observed) {
-  const sources = h.sources.map((s) => `<a href="${e(s.url)}">${e(s.label)}</a>`).join(" · ");
+  // Pages read on different days carry their own date (source.read); otherwise one date covers the line.
+  const dated = h.sources.some((s) => s.read);
+  const sources = h.sources.map((s) => `<a href="${e(s.url)}">${e(s.label)}</a>${dated ? ` (read ${short(s.read ?? observed)})` : ""}`).join(" · ");
   const rows = fresh && h.price_rows.length
     ? `<p><strong>Prices on its page, read ${short(observed)}:</strong></p><ul>${h.price_rows.map(([k, v]) => `<li>${e(k)}: <strong>${e(v)}</strong></li>`).join("")}</ul>`
     : "";
-  const note = fresh ? h.price_note : hasPrice(h.price_note) ? "Our price check is too old to show; check live." : h.price_note;
+  const note = fresh ? h.price_note : hasPrice(h.price_note) || h.price_rows.length ? "Our price check is too old to show; check live." : h.price_note;
   return `          <article id="${e(h.id)}" class="holiday-card">
             <h3>${e(h.name)}</h3>
             <p class="holiday-place">${e(h.where)}</p>
@@ -109,7 +112,7 @@ function hillCard(h, fresh, observed) {
             <p><strong>Prices:</strong> ${e(note)}</p>
             <details class="ds-card-more"><summary>Getting there and sources</summary>
             <p><strong>Getting there:</strong> ${e(h.getting_there)}</p>
-            <p class="holiday-source">${sources} (read ${short(observed)})</p>
+            <p class="holiday-source">${sources}${dated ? "" : ` (read ${short(observed)})`}</p>
             </details>
           </article>`;
 }
@@ -135,8 +138,9 @@ export function skiPage(slug, data = skiData(), today = easternDate()) {
   const bullets = city.bullets
     .filter((b) => fresh || !hasPrice(b.text))
     .map((b) => `<li><strong>${e(b.label)}:</strong> ${b.hill ? `${link(byId(b.hill))}, ` : ""}${e(b.text)}${b.anchor ? ` (<a href="#${e(b.anchor)}">details</a>)` : ""}</li>`).join("");
-  const picks = city.picks.map((p) => `<li><strong>${e(p.label)}:</strong> ${p.ids.map((id) => link(byId(id))).join(" or ")}.${fresh || !hasPrice(p.why) ? ` ${e(p.why)}` : ""}</li>`).join("");
-  const rows = city.hills.map((h) => `              <tr><th scope="row"><a href="#${e(h.id)}">${e(h.name)}</a><small>${e(h.where)}</small><small class="holiday-when-inline">${e(h.kids[0])}</small></th><td class="holiday-when">${e(h.kids[0])}</td><td class="holiday-cost">${e(fresh ? h.table_price : hasPrice(h.table_price) ? "Check live" : h.table_price)}</td></tr>`).join("\n");
+  // A price_pick ("cheapest ...") means nothing without its figure, so it drops when prices go stale.
+  const picks = city.picks.filter((p) => fresh || !p.price_pick).map((p) => `<li><strong>${e(p.label)}:</strong> ${p.ids.map((id) => link(byId(id))).join(" or ")}.${fresh || !hasPrice(p.why) ? ` ${e(p.why)}` : ""}</li>`).join("");
+  const rows = city.hills.map((h) => `              <tr><th scope="row"><a href="#${e(h.id)}">${e(h.name)}</a><small>${e(h.where)}</small><small class="holiday-when-inline">${e(h.kids[0])}</small></th><td class="holiday-when">${e(h.kids[0])}</td><td class="holiday-cost">${e(fresh ? h.table_price : hasPrice(h.table_price) ? "Check live" : h.table_price)}${h.table_detail && (fresh || !hasPrice(`${h.table_price} ${h.table_detail}`)) ? `<small>${e(h.table_detail)}</small>` : ""}</td></tr>`).join("\n");
   const passes = (city.passes ?? []).map((ps) => `          <article class="holiday-card">
             <h3>${e(ps.name)}</h3>
             <p class="holiday-place">${e(ps.who)}</p>
@@ -170,7 +174,7 @@ ${lessonRows}
       <section class="page-hero">
         <div class="container">
           <p class="eyebrow">${place} · ${w.eyebrow}</p>
-          <h1>${w.h1(place, n)}</h1>
+          <h1>${w.h1(place, n, fresh)}</h1>
           <p>${e(city.subhead)}</p>
           ${contributorCredit()}
         </div>
@@ -183,8 +187,8 @@ ${lessonRows}
         <h2 id="ski-table-title">Compare the ${n} ${w.compare}</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table holiday-table-city">
-            <caption><span>Family of 4: ${e(city.party)}. Prices from ${w.each} page, read ${short(obs)}; most change by date.</span></caption>
-            <thead><tr><th scope="col">${w.col1}</th><th scope="col">${w.col2}</th><th scope="col">Prices we could read</th></tr></thead>
+            <caption><span>Family of 4: ${e(city.party)}. ${fresh ? `Prices from ${w.each} page, read ${short(obs)}; most change by date.${city.table_note ? ` ${e(city.table_note)}` : ""}` : `Our price checks are too old to show; check ${w.each} page.`}</span></caption>
+            <thead><tr><th scope="col">${w.col1}</th><th scope="col">${w.col2}</th><th scope="col">${fresh ? "Prices we could read" : "Prices"}</th></tr></thead>
             <tbody>
 ${rows}
             </tbody>

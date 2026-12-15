@@ -1,0 +1,21 @@
+# NYC ski page: lift ticket prices by hill (2026-12-14 ET)
+
+QUEUE G16, holiday calendar row 12 (/ski/skiing-near-new-york-city-with-kids.html). Every lift price on the page had hidden (Nov 10 read, over 30 days old). Official pages fetched once this run; extracted facts only. "Stored copy" = retrieval time reported by the fetch tool (UTC). Family of 4 = 2 adults, ages 8 and 5.
+
+| Hill | Source | Observed | Change vs Nov 10 |
+|---|---|---|---|
+| Thunder Ridge | thunderridgeski.com/plan-your-trip/lift-tickets/ (page modified Dec 7) | "2026-2027 Season". Sat-Sun and holidays full day: adult 13+ $86, junior 6-12 $76, 5 and under $35; half day $80/$70/$35. Mon-Fri non-holiday $55 (5 and under $35). Twilight Fri-Sat $65, Mon-Thu $60, Sun $45. Tax not mentioned. "Not Yet Open for Skiing/Boarding". Saturday for 4: 2x86+76+35 = $283; weekday 3x55+35 = $200 | Newly posted (was last season's) |
+| Mount Peter | mtpeter.com/rates-pricing/ | "Lift Ticket Rates - 2026-2027 Season". Weekend/holiday all day $89 adult, $85 ages 5-11, Tiny Tot (4 and under) $45; midweek $75; Sat twilight $65, Sun twilight $55. Weekend rates Dec 26-Jan 1, Jan 16-18, Feb 13-21. Saturday for 4: $348 | Same prices; holiday dates added |
+| Mountain Creek | .../tickets-passes/day-tickets/ (stored copy Dec 15 00:12Z = Dec 14 ET); .../lessons-camps/get-going/ (Dec 14 21:20Z) | Full day $99.99 + fees weekday, $119.99 + fees weekend/holiday; twilight $59.99/$79.99; 6 and under free with an adult ticket; lots free/$20/$50. No season label, fees not itemized. Go Package 7+ $139.99 + tax. Saturday for 4: 3x119.99 = $359.97 + fees | Day prices newly readable |
+| Big SNOW | .../snow-day-packages/ (stored copy Dec 14 23:39Z) | SNOW Day 7+ $99.99 + tax, Little SNOW Day 6 and under $24.99 + tax; weekend/holiday price differs, not shown; no season label. Weekday for 4: 3x99.99+24.99 = $324.96 + tax | Same |
+| Belleayre | belleayre.com/tickets/lift-tickets/ (stored copy Dec 14 05:03Z) | "2026/27 Lift Tickets On Sale Now!"; no prices on the page; "The earlier you buy your tickets - the better the pricing"; $5 fee unless a SKI3 card is reloaded | Now on sale, price still only in the store |
+| Camelback | camelbackresort.com/lift-tickets-and-passes (stored copy Dec 14 23:21Z) | No day prices; 5 and under free with an adult with a valid ticket; "Stay tuned for our 26/27 Opening Day announcement" | Same |
+| Hunter | ticket pages robots-blocked (weekly artifact, Dec 13); not tried | No price; first-timer page "ages 7+" (Dec 13) | Same |
+| SKI NY Kids Passport | iskiny.com/ski-ny-ski-ride-passport-program/ | Valid 12/1/2026-6/30/2027, 2 uses per area, $45 per application (FAQ: per child); same hill limits | End date June 30 (we showed May 1) |
+| PA Outdoor Adventure Pass | paoutdooradventure.com/ski-pa-snowpass-replacement/ | $69 per child, 4th-5th grade, through August 2027; Camelback, Blue Mountain, Shawnee listed | Same |
+
+Not re-read (over 30 days old): Big SNOW snow play $29.99 (price removed), NJ Transit 355, Vern's Outdoor Park, Camelback tubing heights. Their sources keep the Nov 10 date.
+
+Also seen on the pages above on Dec 14: Thunder Ridge twilight 3-9 p.m. (Adult, Junior 6-12 and Senior $65 Fri-Sat), rentals "available to purchase online once an opening date is announced", half day 1-5 p.m.; Mount Peter twilight 3 p.m.-close, Tiny Tot "1 per adult", free midweek "if an adult lift ticket is purchased", Tiny Tot and Senior tickets not sold online, rental and helmet separate; Mountain Creek twilight "starts at 3PM", "Limited Quantities Available", premium lots "Available Online Only"; Big SNOW glove add-on $12, tickets bought in advance, no on-site sales; Camelback birth-certificate check at Guest Services.
+
+Travel from New York City (official directions pages, read Dec 14): Thunder Ridge "60 min. from N.Y.C."; Mountain Creek "located just 47 miles from New York City"; Camelback "a short 1-2 hour drive from New York, New Jersey and Philadelphia" and a Martz Trailways bus "departs from Port Authority, New York and travels to Camelback Resort"; Belleayre "approximately 2.5 hours North from NYC", Amtrak to Rhinecliff + 1-1/4 hour drive. Hunter "approx. 2.5 hours NW" (Dec 13 artifact). The page's "only hill here with a direct bus from Manhattan" (Big SNOW) was wrong and is corrected.

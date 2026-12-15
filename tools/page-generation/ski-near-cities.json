@@ -5,25 +5,25 @@
       "place": "New York City",
       "short": "NYC",
       "party": "2 adults + 2 kids, ages 5 and 8",
-      "observed_on": "2026-11-10",
+      "observed_on": "2026-12-14",
       "hero_slug": "hunter-kaatskill-flyer-lift",
       "hero_alt": "Skiers at the base of the Kaatskill Flyer chairlift at Hunter Mountain on a winter day",
       "hero_place": "The Kaatskill Flyer chairlift at Hunter Mountain, New York, December 2021.",
       "answer": {
-        "label": "Saturday lift tickets for 4 at Mount Peter (rentals, lessons extra)",
-        "figure": "$348",
-        "basis": "2 adults $89 + 2 juniors (5–11) $85, 2026–27 weekend all-day; tax not stated; estimate, read Nov 10.",
-        "hill": "mount-peter"
+        "label": "Cheapest Saturday we could price for 4: Thunder Ridge",
+        "figure": "$283",
+        "basis": "Lift tickets: $86 per adult, $76 age 8, $35 age 5; weekdays $200. Estimate, rentals extra; not open Dec 14.",
+        "hill": "thunder-ridge"
       },
       "bullets": [
         {
-          "label": "Kids 6 and under",
-          "text": "Mountain Creek free with an adult ticket; Big SNOW $24.99 + tax for 2 hours with rentals (non-holiday weekdays, season not stated); Mount Peter $45 on weekends (4 and under)"
+          "label": "Little kids free",
+          "text": "Mountain Creek to age 6 and Camelback to age 5, each with an adult ticket"
         },
         {
           "label": "No car",
           "hill": "big-snow",
-          "text": "indoor slope in East Rutherford, NJ; NJ Transit bus 355 from Port Authority, under 30 minutes"
+          "text": "indoor slope in New Jersey, under 30 minutes on NJ Transit bus 355; hourly on weekends (price not on its page), two trips on weekdays"
         },
         {
           "label": "3rd–5th graders",
@@ -33,7 +33,7 @@
         {
           "label": "First time",
           "hill": "mount-peter",
-          "text": "free beginner lessons every day, the hill says"
+          "text": "free 50-minute beginner lesson from age 5 with a paid all-day ticket"
         }
       ],
       "picks": [
@@ -42,28 +42,30 @@
           "ids": [
             "big-snow"
           ],
-          "why": "Little SNOW Day: 2 hours with rentals for $24.99 on non-holiday weekdays."
+          "why": "Little SNOW Day: 2 hours with rentals, $24.99 + tax per child on non-holiday weekdays; ages 7+ pay $99.99 + tax."
         },
         {
           "label": "Under 6, outdoors",
           "ids": [
             "mountain-creek"
           ],
-          "why": "6 and under ski free with an adult Access Ticket."
+          "why": "6 and under ski free with an adult Access Ticket. A ticket and rental for ages 7+ is the $139.99 + tax Go Package."
         },
         {
           "label": "No car",
           "ids": [
-            "big-snow"
+            "big-snow",
+            "camelback"
           ],
-          "why": "The only hill here with a direct bus from Manhattan."
+          "why": "Big SNOW: NJ Transit bus 355, hourly on weekends, two trips on weekdays. Camelback: its page lists a Martz bus from Port Authority. It had no opening date as of Dec 14."
         },
         {
           "label": "Cheapest Saturday we could price",
           "ids": [
-            "mount-peter"
+            "thunder-ridge"
           ],
-          "why": "$348 in lift tickets for the four of you, the only 2026–27 weekend prices posted so far."
+          "why": "$283 in lift tickets for the four of you, against $348 at Mount Peter and $359.97 + fees at Mountain Creek.",
+          "price_pick": true
         },
         {
           "label": "3rd, 4th or 5th grader",
@@ -75,57 +77,66 @@
       ],
       "hills": [
         {
-          "id": "big-snow",
-          "name": "Big SNOW American Dream",
-          "where": "East Rutherford, NJ · indoor",
-          "getting_there": "NJ Transit bus 355 from Port Authority Gate 305, under 30 minutes in normal traffic. Weekends and holidays hourly 8 a.m.–9 p.m.; weekdays 10 a.m. and 12:30 p.m. only.",
+          "id": "thunder-ridge",
+          "name": "Thunder Ridge",
+          "where": "Patterson, NY · 60 min from NYC, the hill says",
+          "getting_there": "One mile from Metro-North's Patterson station. The shuttle and the train-plus-ticket package have ended; it lists local taxis.",
           "kids": [
-            "6 and under: Little SNOW Day, 2 hours with rentals",
-            "Ages 5–12: Camp BIG, a 3-hour beginner program with rentals, helmet and jacket and pants",
-            "Snow play and tubing from age 3; 36 inches with an adult, 42 inches alone"
+            "Ski lessons from age 4; snowboard from 6",
+            "Weekend group lessons run 75 minutes: ages 4–7 on the lower mountain, skiing from 8 and snowboarding from 6",
+            "No rental helmets; buy one in its shop or bring your own"
           ],
           "price_rows": [
             [
-              "SNOW Day, ages 7+: 2 hours, rentals, jacket and pants, helmet",
-              "$99.99 + tax"
+              "Weekend or holiday, full day, adult (13+)",
+              "$86"
             ],
             [
-              "Little SNOW Day, 6 and under",
-              "$24.99 + tax"
+              "Weekend or holiday, full day, ages 6–12",
+              "$76"
             ],
             [
-              "Camp BIG, ages 5–12",
-              "$149.99 + tax"
+              "5 and under, any day",
+              "$35"
             ],
             [
-              "Snow play and tubing, 1.5 hours",
-              "$29.99 + tax"
+              "Non-holiday weekday, adult or ages 6–12",
+              "$55"
+            ],
+            [
+              "Friday or Saturday twilight (3–9 p.m.), ages 6+",
+              "$65"
             ]
           ],
-          "price_note": "The page names no season, and says Saturday, Sunday and holiday prices differ from these but doesn't show them. Gloves are $12 extra.",
-          "table_price": "From $24.99 non-holiday weekdays; weekends differ",
+          "price_note": "2026–27 rates; tax isn't mentioned. A non-holiday weekday is $200 for the four of you. Its page said it wasn't open yet on Dec 14, with no opening date. Rental prices aren't on its ticket page.",
+          "table_price": "$283",
           "sources": [
             {
-              "label": "Big SNOW SNOW Day packages",
-              "url": "https://www.bigsnowamericandream.com/snow-day-packages/"
+              "label": "Thunder Ridge and Metro-North",
+              "url": "https://thunderridgeski.com/the-mountain/metro-north/",
+              "read": "2026-11-10"
             },
             {
-              "label": "Children's programs",
-              "url": "https://bigsnowamericandream.com/childrens-program/"
+              "label": "Daily group lessons",
+              "url": "https://thunderridgeski.com/lessons-and-racing/snowsports-school/daily-group-lessons/",
+              "read": "2026-12-13"
             },
             {
-              "label": "Snow play and tubing",
-              "url": "https://www.bigsnowamericandream.com/snowplay/"
+              "label": "Lift tickets",
+              "url": "https://thunderridgeski.com/plan-your-trip/lift-tickets/",
+              "read": "2026-12-14"
             },
             {
-              "label": "NJ Transit to American Dream",
-              "url": "https://www.njtransit.com/american-dream"
+              "label": "Directions",
+              "url": "https://thunderridgeski.com/plan-your-trip/directions/",
+              "read": "2026-12-14"
             }
           ],
           "card_figure": {
-            "figure": "From $24.99",
-            "small": "+ tax per person, 2 hours with rentals, non-holiday weekdays; weekend prices differ"
-          }
+            "figure": "$283",
+            "small": "Saturday lift tickets, family of 4, estimate; rentals extra"
+          },
+          "table_detail": "Saturday: $86 adult, $76 ages 6–12, $35 ages 5 and under. Not open as of Dec 14."
         },
         {
           "id": "mount-peter",
@@ -133,8 +144,8 @@
           "where": "Warwick, NY · about an hour from NYC, the hill says",
           "getting_there": "Drive; no public transit option on its page.",
           "kids": [
-            "Free beginner ski and snowboard lessons every day, the hill says (no details on what they include)",
-            "4 and under (Tiny Tots, one per adult): free midweek with an adult ticket; weekends priced below",
+            "Free 50-minute beginner lessons from age 5 with a paid all-day ticket",
+            "4 and under (Tiny Tots, one per adult): free midweek with an adult ticket; weekends cost extra",
             "Snow tubing; sessions on its tubing calendar"
           ],
           "price_rows": [
@@ -151,7 +162,7 @@
               "$45"
             ],
             [
-              "Midweek all day, adult or junior",
+              "Non-holiday weekday, all day, adult or junior",
               "$75"
             ],
             [
@@ -159,27 +170,35 @@
               "$65"
             ]
           ],
-          "price_note": "2026–27 rates. Rentals and helmets aren't included; Tiny Tot tickets are sold in person only.",
-          "table_price": "Weekend: $89 adult, $85 junior",
+          "price_note": "2026–27 rates. Weekend prices also apply Dec 26–Jan 1, Jan 16–18 and Feb 13–21. Rentals and helmets cost extra, with no price on its ticket page; Tiny Tot tickets are sold in person only.",
+          "table_price": "$348",
           "sources": [
             {
               "label": "Mount Peter rates and pricing",
-              "url": "https://mtpeter.com/rates-pricing/"
+              "url": "https://mtpeter.com/rates-pricing/",
+              "read": "2026-12-14"
+            },
+            {
+              "label": "Mount Peter lessons",
+              "url": "https://mtpeter.com/ski-snowboard-lessons/",
+              "read": "2026-12-14"
             },
             {
               "label": "Mount Peter",
-              "url": "https://mtpeter.com/"
+              "url": "https://mtpeter.com/",
+              "read": "2026-11-10"
             }
           ],
           "card_figure": {
             "figure": "$348",
             "small": "Saturday lift tickets, family of 4, estimate; rentals extra"
-          }
+          },
+          "table_detail": "Saturday: $89 adult, $85 ages 5–11."
         },
         {
           "id": "mountain-creek",
           "name": "Mountain Creek",
-          "where": "Vernon, NJ",
+          "where": "Vernon, NJ · 47 miles from NYC, the hill says",
           "getting_there": "Drive; the general lot is free, closer lots cost extra (online only).",
           "kids": [
             "6 and under ski free with an adult Access Ticket (tickets are limited)",
@@ -188,103 +207,200 @@
           ],
           "price_rows": [
             [
-              "Go Package, ages 7+: full-day ticket, rental, self-guided learning area",
-              "$139.99 + tax"
+              "Weekend or holiday, full day, ages 7+",
+              "$119.99 + fees"
             ],
             [
-              "Go Package after 3 p.m.",
-              "$99.99"
+              "Weekday, full day, ages 7+",
+              "$99.99 + fees"
+            ],
+            [
+              "Twilight from 3 p.m., weekend or holiday",
+              "$79.99 + fees"
+            ],
+            [
+              "Twilight from 3 p.m., weekday",
+              "$59.99 + fees"
+            ],
+            [
+              "Go Package, ages 7+: full-day ticket, rental, self-guided learning area",
+              "$139.99 + tax"
             ]
           ],
-          "price_note": "Lift tickets are sold online only and weren't showing prices on Nov 10. Closer parking lots are $20 and $50. The Go Package page names no season.",
-          "table_price": "Go Package $139.99 (7+); tickets: check live",
+          "price_note": "Its ticket page names no season and doesn't say how much the fees are. Tickets are limited. The general lot is free; closer lots are $20 and $50, online only.",
+          "table_price": "$359.97 + fees",
           "sources": [
             {
+              "label": "Mountain Creek day tickets and parking",
+              "url": "https://mountaincreek.com/skiing-riding/tickets-passes/day-tickets/",
+              "read": "2026-12-14"
+            },
+            {
+              "label": "Go Package",
+              "url": "https://mountaincreek.com/skiing-riding/lessons-camps/get-going/",
+              "read": "2026-12-14"
+            },
+            {
               "label": "Mountain Creek lessons and camps",
-              "url": "https://mountaincreek.com/skiing-riding/lessons-camps/"
+              "url": "https://mountaincreek.com/skiing-riding/lessons-camps/",
+              "read": "2026-11-10"
             },
             {
               "label": "Kids programs",
-              "url": "https://mountaincreek.com/skiing-riding/lessons-camps/kids-programs/"
+              "url": "https://mountaincreek.com/skiing-riding/lessons-camps/kids-programs/",
+              "read": "2026-12-13"
             },
             {
-              "label": "Access tickets and parking",
-              "url": "https://mountaincreek.com/?p=243"
+              "label": "Directions",
+              "url": "https://mountaincreek.com/directions/",
+              "read": "2026-12-14"
             }
           ],
           "card_figure": {
-            "figure": "$139.99",
-            "small": "+ tax, Go Package per person, ages 7+: ticket and rental; no season named"
-          }
+            "figure": "$359.97",
+            "small": "+ fees, Saturday lift tickets, family of 4 (5-year-old free), estimate; rentals extra"
+          },
+          "table_detail": "Saturday: $119.99 each for ages 7+; the 5-year-old skis free."
         },
         {
-          "id": "thunder-ridge",
-          "name": "Thunder Ridge",
-          "where": "Patterson, NY",
-          "getting_there": "One mile from Metro-North's Patterson station. The shuttle and the train-plus-ticket package have ended; it lists local taxis.",
+          "id": "big-snow",
+          "name": "Big SNOW American Dream",
+          "where": "East Rutherford, NJ · indoor · under 30 min by bus",
+          "getting_there": "NJ Transit bus 355 from Port Authority Gate 305, under 30 minutes in normal traffic. Weekends and holidays hourly 8 a.m.–9 p.m.; weekdays 10 a.m. and 12:30 p.m. only.",
           "kids": [
-            "Ski lessons from age 4; snowboard from 6",
-            "Weekend group lessons run 75 minutes: ages 4–7 on the lower mountain, skiing from 8 and snowboarding from 6",
-            "No rental helmets; buy one in its shop or bring your own"
+            "6 and under: Little SNOW Day, 2 hours with rentals",
+            "Ages 5–12: Camp BIG, a 3-hour beginner program with rentals, helmet and jacket and pants",
+            "Snow play and tubing from age 3; 36 inches with an adult, 42 inches alone"
           ],
-          "price_rows": [],
-          "price_note": "2026–27 lift prices weren't posted on Nov 10 (its page still shows last season). Lesson prices on its page have no season label, so we don't show them.",
-          "table_price": "2026–27 prices not posted yet",
+          "price_rows": [
+            [
+              "SNOW Day, ages 7+: 2 hours, rentals, jacket and pants, helmet",
+              "$99.99 + tax"
+            ],
+            [
+              "Little SNOW Day, 6 and under",
+              "$24.99 + tax"
+            ],
+            [
+              "Camp BIG, ages 5–12 (read Dec 13)",
+              "$149.99 + tax"
+            ]
+          ],
+          "price_note": "The page names no season, and says Saturday, Sunday and holiday prices differ from these but doesn't show them. Tickets are sold in advance only. Gloves are $12 extra.",
+          "table_price": "$324.96 + tax",
           "sources": [
             {
-              "label": "Thunder Ridge and Metro-North",
-              "url": "https://thunderridgeski.com/the-mountain/metro-north/"
+              "label": "Big SNOW SNOW Day packages",
+              "url": "https://www.bigsnowamericandream.com/snow-day-packages/",
+              "read": "2026-12-14"
             },
             {
-              "label": "Daily group lessons",
-              "url": "https://thunderridgeski.com/lessons-and-racing/snowsports-school/daily-group-lessons/"
+              "label": "Children's programs",
+              "url": "https://www.bigsnowamericandream.com/childrens-programs/",
+              "read": "2026-12-13"
             },
             {
-              "label": "Lift tickets",
-              "url": "https://thunderridgeski.com/plan-your-trip/lift-tickets/"
+              "label": "Snow play and tubing",
+              "url": "https://www.bigsnowamericandream.com/snowplay/",
+              "read": "2026-11-10"
+            },
+            {
+              "label": "NJ Transit to American Dream",
+              "url": "https://www.njtransit.com/american-dream",
+              "read": "2026-11-10"
             }
           ],
           "card_figure": {
-            "text": "Check live",
-            "small": "2026–27 prices not posted yet"
-          }
+            "figure": "$324.96",
+            "small": "+ tax, family of 4, 2 hours with rentals on a non-holiday weekday, estimate; weekends cost a different price, not on its page"
+          },
+          "table_detail": "Non-holiday weekday, 2 hours with rentals. Weekend price not on its page."
+        },
+        {
+          "id": "belleayre",
+          "name": "Belleayre",
+          "where": "Highmount, NY · Catskills · about 2.5 hours from NYC, the hill says",
+          "getting_there": "Drive. Its page also lists Amtrak to Rhinecliff, then a 1¼-hour drive.",
+          "kids": [
+            "Takes the SKI NY Kids Passport any day, holidays included",
+            "Kidscamp group lessons for ages 4–12 on weekends and holiday periods from Dec 19 (lesson page, read Dec 14)"
+          ],
+          "price_rows": [],
+          "price_note": "2026–27 tickets are on sale, but its page shows no prices, only a link to the store. It says the earlier you buy, the better the price, and adds a card fee unless you reload a SKI3 card.",
+          "table_price": "Not on its page",
+          "sources": [
+            {
+              "label": "Belleayre lift tickets",
+              "url": "https://www.belleayre.com/tickets/lift-tickets/",
+              "read": "2026-12-14"
+            },
+            {
+              "label": "SKI NY Kids Passport",
+              "url": "https://www.iskiny.com/ski-ny-ski-ride-passport-program/",
+              "read": "2026-12-14"
+            },
+            {
+              "label": "Belleayre kids group lessons",
+              "url": "https://www.belleayre.com/lesson/youth-group-lesson-packages/",
+              "read": "2026-12-14"
+            },
+            {
+              "label": "Directions",
+              "url": "https://www.belleayre.com/plan-your-visit/directions/",
+              "read": "2026-12-14"
+            }
+          ],
+          "card_figure": {
+            "text": "Not on its page",
+            "small": "prices show only in its online store"
+          },
+          "table_detail": "It says booking earlier costs less."
         },
         {
           "id": "camelback",
           "name": "Camelback",
-          "where": "Tannersville, PA · Poconos",
-          "getting_there": "Drive.",
+          "where": "Tannersville, PA · Poconos · 1–2 hours by car from NY, NJ or Philadelphia, the resort says",
+          "getting_there": "Drive, or a Martz Trailways bus from Port Authority that the resort's page says runs to Camelback; check Martz for times and fares.",
           "kids": [
-            "5 and under ski free (pick up the ticket at Guest Services with a birth certificate)",
+            "5 and under ski free with an adult ticket (pick theirs up at Guest Services with a birth certificate)",
             "Snow tubing in 2-hour sessions: 33–43 inches in a double tube with an adult, 44 inches alone",
             "Kids Camp listed for ages 4–14 who already ski blue runs (last season's listing)"
           ],
           "price_rows": [],
-          "price_note": "Its ticket pages showed no day prices on Nov 10; check its online store for your date.",
-          "table_price": "Check live",
+          "price_note": "Its ticket page shows no day prices, only a link to book. On Dec 14 it still said to stay tuned for opening day.",
+          "table_price": "Not on its page",
           "sources": [
             {
               "label": "Camelback lift tickets",
-              "url": "https://www.camelbackresort.com/lift-tickets-and-passes"
+              "url": "https://www.camelbackresort.com/lift-tickets-and-passes",
+              "read": "2026-12-14"
             },
             {
               "label": "Snow tubing",
-              "url": "https://www.camelbackresort.com/snow-tubing-tickets"
+              "url": "https://www.camelbackresort.com/snow-tubing-tickets",
+              "read": "2026-11-10"
             },
             {
               "label": "Ski & Ride Academy",
-              "url": "https://www.camelbackresort.com/ski-ride-academy/ski-and-ride"
+              "url": "https://www.camelbackresort.com/ski-ride-academy/ski-and-ride",
+              "read": "2026-11-10"
+            },
+            {
+              "label": "Directions",
+              "url": "https://www.camelbackresort.com/resort-information/direction-parking",
+              "read": "2026-12-14"
             }
           ],
           "card_figure": {
-            "text": "Check live",
-            "small": "prices change by date"
-          }
+            "text": "Not on its page",
+            "small": "prices show only in its online store"
+          },
+          "table_detail": "Prices show only when you book. No opening date as of Dec 14."
         },
         {
           "id": "hunter",
           "name": "Hunter Mountain",
-          "where": "Hunter, NY · Catskills · Epic Pass",
+          "where": "Hunter, NY · Catskills · Epic Pass · about 2.5 hours from NYC, the hill says",
           "getting_there": "Drive.",
           "kids": [
             "Child group lessons for ages 7–14; younger kids go in smaller groups by ability",
@@ -292,66 +408,48 @@
             "Does not take the SKI NY Kids Passport"
           ],
           "price_rows": [],
-          "price_note": "Prices change by date; its lessons page shows none. Epic Pass holders save 20% on group lessons, it says.",
-          "table_price": "Check live",
+          "price_note": "We couldn't read its ticket page, so check its site for your date. Epic Pass holders save 20% on group lessons, it says.",
+          "table_price": "Not readable",
           "sources": [
             {
               "label": "Hunter first-timer lessons",
-              "url": "https://www.huntermtn.com/plan-your-trip/ski-and-ride-lessons/first-timers"
+              "url": "https://www.huntermtn.com/plan-your-trip/ski-and-ride-lessons/first-timers",
+              "read": "2026-11-10"
             },
             {
               "label": "SKI NY Kids Passport",
-              "url": "https://www.iskiny.com/ski-ride/kids-passport"
+              "url": "https://www.iskiny.com/ski-ny-ski-ride-passport-program/",
+              "read": "2026-12-14"
+            },
+            {
+              "label": "Hunter directions",
+              "url": "https://www.huntermtn.com/explore-the-resort/about-the-resort/getting-here.aspx",
+              "read": "2026-12-13"
+            },
+            {
+              "label": "Hunter home page",
+              "url": "https://www.huntermtn.com/",
+              "read": "2026-12-13"
             }
           ],
           "card_figure": {
-            "text": "Check live",
-            "small": "prices change by date"
-          }
-        },
-        {
-          "id": "belleayre",
-          "name": "Belleayre",
-          "where": "Highmount, NY · Catskills",
-          "getting_there": "Drive.",
-          "kids": [
-            "Takes the SKI NY Kids Passport any day, holidays included",
-            "Kidscamp group lessons for ages 4–12 on weekends and holiday periods from Dec 19 (lesson page, read Dec 14)"
-          ],
-          "price_rows": [],
-          "price_note": "2026–27 day prices weren't on its pages on Nov 10.",
-          "table_price": "2026–27 prices not posted yet",
-          "sources": [
-            {
-              "label": "Belleayre",
-              "url": "https://www.belleayre.com/"
-            },
-            {
-              "label": "SKI NY Kids Passport",
-              "url": "https://www.iskiny.com/ski-ride/kids-passport"
-            },
-            {
-              "label": "Belleayre kids group lessons",
-              "url": "https://www.belleayre.com/lesson/youth-group-lesson-packages/"
-            }
-          ],
-          "card_figure": {
-            "text": "Check live",
-            "small": "2026–27 prices not posted yet"
-          }
+            "text": "Not readable",
+            "small": "check its site for your date"
+          },
+          "table_detail": "Check its site."
         }
       ],
       "passes": [
         {
           "name": "SKI NY Kids Passport",
           "who": "3rd, 4th and 5th graders from any state",
-          "gives": "Free lift tickets with a paying adult, up to 2 uses at each participating hill, Dec 1, 2026 to May 1, 2027. No rentals or lessons.",
+          "gives": "Free lift tickets with a paying adult, up to 2 uses at each participating hill, Dec 1, 2026 to June 30, 2027. No rentals or lessons.",
           "fee_priced": "$45 processing fee (its page says per application; its FAQ says per child), no refunds.",
-          "how": "Apply at app.junipass.com with a photo and proof of grade; the passport is emailed by Thanksgiving week.",
-          "limits": "Near NYC: Belleayre any day (parent's ticket from its website, or a season pass); Thunder Ridge, Plattekill not on holidays; Windham, Big SNOW, Mountain Creek non-holiday weekdays only (last two: arrange ahead). Hunter doesn't take it.",
+          "how": "Apply at app.junipass.com with a photo and proof of grade.",
+          "limits": "Near NYC: Belleayre any day (parent's ticket from its website, or a season pass); Thunder Ridge, Plattekill not in holiday periods; Windham, Big SNOW, Mountain Creek non-holiday weekdays only (last two: arrange ahead). Hunter doesn't take it.",
           "source": {
             "label": "SKI NY Kids Passport",
-            "url": "https://www.iskiny.com/ski-ride/kids-passport"
+            "url": "https://www.iskiny.com/ski-ny-ski-ride-passport-program/"
           }
         },
         {
@@ -367,7 +465,7 @@
           }
         }
       ],
-      "subhead": "North Jersey, the Hudson Valley, the Catskills and the Poconos: kids' lesson ages, free-kid rules and grade-school passes, from each hill's own page.",
+      "subhead": "Family-of-4 costs where posted, lesson ages, free-kid rules and how far each hill is, from each hill's own page.",
       "lessons": {
         "note": "One child in a group lesson, from each hill's lesson page on the date shown. Lift ticket and rental are extra unless the row says so.",
         "rows": [
@@ -408,7 +506,7 @@
             "hill": "mount-peter",
             "youngest": "Ages 3–5, KinderLand, 1.5 hours (potty trained)",
             "price": "Not on its page",
-            "detail": "Free 50-minute beginner lessons from age 5 with a paid all-day ticket. Arrive 90 minutes early, 2 hours if renting.",
+            "detail": "That's the KinderLand price. Free 50-minute beginner lessons from age 5 with a paid all-day ticket. Arrive 90 minutes early, 2 hours if renting.",
             "read": "2026-12-14",
             "source": {
               "label": "Mount Peter lessons",
@@ -449,7 +547,8 @@
             }
           }
         ]
-      }
+      },
+      "table_note": "Lift tickets only, rentals extra unless noted; Saturday prices first."
     },
     "boston": {
       "place": "Boston",

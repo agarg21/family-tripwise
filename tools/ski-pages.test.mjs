@@ -15,17 +15,39 @@ test("NYC ski page shows dated prices while fresh and none once the read is over
   const freshDay = city.observed_on;
   const html = skiPage("new-york-city", data, freshDay);
   assert.ok(pricesFresh(city, freshDay));
-  for (const x of ["$348", "$89", "$99.99", "$45 processing fee", "Family of 4: 2 adults + 2 kids, ages 5 and 8"]) assert.ok(html.includes(x), x);
+  for (const x of ["$283", "$348", "$359.97", "$89", "$99.99", "$45 processing fee", "Family of 4: 2 adults + 2 kids, ages 5 and 8"]) assert.ok(html.includes(x), x);
   const stale = new Date(Date.parse(`${freshDay}T00:00:00Z`) + 31 * 864e5).toISOString().slice(0, 10);
   const old = visible(skiPage("new-york-city", data, stale));
   assert.equal(pricesFresh(city, stale), false);
   assert.doesNotMatch(old, /\$\d/, "no dollar figure once stale");
   assert.match(old, /Check live/);
+  // G16 row 12 (12-14): the headline and the "cheapest" pick promise prices only while the page shows them.
+  assert.match(html, /<h1>[^<]*Lift Ticket Prices<\/h1>/);
+  assert.doesNotMatch(skiPage("new-york-city", data, stale), /<h1>[^<]*Prices<\/h1>|Cheapest Saturday|priced below|Prices from each hill|rates\. Weekend prices/);
 });
 
-test("a hill without posted prices never shows last season's", () => {
+test("NYC family-of-4 Saturday totals are the sums of the posted tickets (2 adults, ages 8 and 5)", () => {
+  const city = skiData().cities["new-york-city"];
+  const hill = (id) => city.hills.find((h) => h.id === id);
+  const price = (id, start) => Number(hill(id).price_rows.find(([k]) => k.startsWith(start))[1].match(/\$([\d.]+)/)[1]);
+  const four = (id, adult, eight, five) => `$${(2 * adult + eight + five).toFixed(2).replace(/\.00$/, "")}`;
+  const tr = four("tr", price("thunder-ridge", "Weekend or holiday, full day, adult"), price("thunder-ridge", "Weekend or holiday, full day, ages 6"), price("thunder-ridge", "5 and under"));
+  assert.equal(tr, city.answer.figure);
+  const wk = price("thunder-ridge", "Non-holiday weekday");
+  assert.match(city.answer.basis, new RegExp(`weekdays \\${four("wk", wk, wk, price("thunder-ridge", "5 and under"))}\\.`));
+  assert.equal(tr, hill("thunder-ridge").card_figure.figure);
+  const junior = price("mount-peter", "Weekend all day, junior");
+  assert.equal(four("mp", price("mount-peter", "Weekend all day, adult"), junior, junior), hill("mount-peter").card_figure.figure);
+  const mc = price("mountain-creek", "Weekend or holiday, full day");
+  assert.equal(four("mc", mc, mc, 0), hill("mountain-creek").card_figure.figure);
+  const bs = price("big-snow", "SNOW Day, ages 7+");
+  assert.equal(four("bs", bs, bs, price("big-snow", "Little SNOW Day")), hill("big-snow").card_figure.figure);
+});
+
+test("a hill without readable prices shows none, and last season's stay off", () => {
   const html = visible(skiPage("new-york-city", skiData(), skiData().cities["new-york-city"].observed_on));
-  assert.match(html, /Thunder Ridge[\s\S]*2026–27 prices not posted yet/);
+  assert.match(html, /Belleayre[\s\S]*Not on its page/);
+  for (const id of ["belleayre", "camelback", "hunter"]) assert.deepEqual(skiData().cities["new-york-city"].hills.find((h) => h.id === id).price_rows, [], id);
   assert.doesNotMatch(html, /\$82|\$72\b/, "Thunder Ridge's 2025-26 rates stay off the page");
 });
 
