@@ -110,17 +110,35 @@ test("San Antonio: family ranges follow their published prices and stale reads h
   assert.deepEqual(validateHolidayCity(sa), []);
   assert.equal(o.illuminate.cost_low, Math.round(2 * (29.99 + 3) + 2 * (26.99 + 3)));
   assert.equal(o["six-flags"].cost_low, 4 * 35);
-  assert.equal(o["zoo-lights"].cost_low, 4 * 8);
+  // Zoo FAQ (read Dec 15): $30-$40 ages 12+, $24-$31 ages 3-11; Christmas Day is an $8 Community Locals Day.
+  assert.deepEqual([o["zoo-lights"].cost_low, o["zoo-lights"].cost_high], [2 * 30 + 2 * 24, 2 * 40 + 2 * 31]);
+  assert.equal(o["zoo-lights"].cost_steps[0].cost_low, 4 * 8);
+  assert.equal(o["zoo-lights"].cost_steps[1].cost_high, 142);
+  assert.equal(o["pearl-ice-rink"].cost_low, 4 * 20);
+  assert.equal(o["river-boat"].cost_low, Math.round(2 * 22.19 + 2 * 10.28));
+  assert.equal(o.caverns.cost_low, Math.round(2 * 26.99 + 2 * 18.99));
   assert.equal(o.seaworld.cost_low, Math.round(4 * 49.99));
   const html = holidayCityPage("san-antonio", data, "2026-11-04");
   assert.match(html, /≈ \$32 to \$200/);
   assert.match(html, /No strollers, ice chests or carriers/
   );
-  assert.match(html, /4 more below/);
-  // Illuminate and Six Flags re-read Dec 3: only their dollars show Dec 20 and Jan 2; none Jan 3.
-  assert.deepEqual([...new Set(holidayCityPage("san-antonio", data, "2026-12-20").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$126", "$140", "$20", "$26.99,", "$29.99", "$29.99,", "$3", "$32.99", "$35", "$9.99"]);
-  assert.match(holidayCityPage("san-antonio", data, "2027-01-02"), /From ≈ \$140<small>[^<]*price checked Dec 3/);
-  assert.doesNotMatch(holidayCityPage("san-antonio", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
+  assert.match(html, /3 more below/);
+  // Dec 14-15 reads: the zoo costs ≈ $32 only on Christmas Day; dollars hold to Jan 14 and hide after.
+  const zoo = (d) => holidayCityPage("san-antonio", data, d).match(/id="zoo-lights"[\s\S]*?<\/article>/)[0];
+  assert.match(zoo("2026-12-24"), /≈ \$108 to \$142/);
+  assert.match(zoo("2026-12-25"), /≈ \$32<small>/);
+  assert.match(zoo("2026-12-26"), /≈ \$108 to \$142/);
+  assert.doesNotMatch(zoo("2026-12-26"), /\$8 a person/);
+  assert.match(holidayCityPage("san-antonio", data, "2027-01-02"), /From ≈ \$140<small>[^<]*price checked Dec 15/);
+  // Third-party prices sit beside "Check live" only while fresh; older reads hide on their own clocks; no holiday wording lingers.
+  const on = (d) => holidayCityPage("san-antonio", data, d);
+  assert.match(on("2026-12-26"), /Check live<small>from \$18 a ticket, per a news report/);
+  assert.doesNotMatch(on("2026-12-27"), /\$18\b/);
+  assert.match(on("2026-12-19"), /\$42 lowest seat/);
+  assert.doesNotMatch(on("2026-12-20"), /\$42 lowest seat|\$168/);
+  assert.doesNotMatch(on("2026-12-26"), /Christmas Day|Christmas Eve/);
+  assert.doesNotMatch(on("2027-01-02"), /Good to know:<\/strong>\s*<\/p>/);
+  assert.doesNotMatch(holidayCityPage("san-antonio", data, "2027-01-15").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
 });
 
 test("Washington, DC: family ranges follow their published prices and stale reads hide dollars", () => {
@@ -850,16 +868,16 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.doesNotMatch(lvSection, /<details[\s\S]*#glittering-lights/);
   assert.equal(holidayCityPage("las-vegas", data, "2026-12-26").includes("holiday-xmas-title"), false);
   assert.doesNotMatch(holidayCityPage("las-vegas", data, "2026-12-25"), /Christmas Eve, Thu|Closed Thu Dec 24/);
-  // San Antonio: zoo (Locals Day) and The Rock (daily, no Christmas closure listed) open Dec 25; 4 Eve facts; unknown_short in the collapsed list.
+  // San Antonio (Dec 14-15 reads): one card per day with the day's cost for 4; Illuminate closed Dec 25; unread calendars named.
   assert.deepEqual(validateChristmasDays(data.cities["san-antonio"]), []);
-  const saSection = holidayCityPage("san-antonio", data, "2026-12-01").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
-  assert.match(saSection, /Open Fri Dec 25:<\/strong><ul><li><a href="#zoo-lights">San Antonio Zoo<\/a>: open by day[^\n]*<li><a href="#rock-holidays">Rink at The Rock<\/a>: 11 a\.m\. to 10 p\.m\./);
-  assert.match(saSection, /#rock-holidays">Rink at The Rock<\/a>: closes 7 p\.m\./);
-  assert.match(saSection, /as we read them, Nov 9 to Nov 19;/);
-  const saUnknown = saSection.match(/<details[\s\S]*?<\/details>/)[0];
-  assert.match(saUnknown, /Christmas Eve and Day hours not posted: 5 outings[\s\S]*#seaworld">Christmas Celebration \(SeaWorld\)<\/a>/);
-  assert.doesNotMatch(saUnknown, /#zoo-lights|#rock-holidays|#caverns|#bass-pro-santa|#holidays-at-hemisfair/);
-  assert.doesNotMatch(saSection, /\$\d/);
+  const saSection = holidayCityPage("san-antonio", data, "2026-12-15").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
+  const [saEve, saDay] = saSection.split("<h3>Christmas Day");
+  assert.match(saDay, /#zoo-lights">San Antonio Zoo<\/a>: 11 a\.m\. to 9 p\.m\.[^<]*<span class="holiday-nowrap">≈ \$32 for/);
+  assert.match(saDay, /#pearl-ice-rink">[^<]*<\/a>: 11 a\.m\. to 4 p\.m\.[^<]*<span class="holiday-nowrap">≈ \$80 for/);
+  assert.match(saDay, /Not on:<\/strong> <a href="#illuminate">/);
+  assert.match(saDay, /couldn&#39;t confirm holiday hours[^\n]*#seaworld">Christmas Celebration \(SeaWorld\)<\/a>/);
+  assert.match(saEve, /#rock-holidays">Rink at The Rock<\/a>: 11 a\.m\. to 7 p\.m\./);
+  assert.doesNotMatch(saSection, /#caverns|#holidays-at-hemisfair/);
   // Boston (12-02): Eve Pops matinee + ZooLights; ZooLights closed Dec 25; Nutcracker visible as "might be open".
   assert.deepEqual(validateChristmasDays(data.cities.boston), []);
   const bosSection = holidayCityPage("boston", data, "2026-12-01").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
