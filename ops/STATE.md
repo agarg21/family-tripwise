@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-15 transactions=17
-run: {id: 2026-12-15T23:05Z, started_at: 2026-12-15T23:05Z}
-last_public_release: 73cea426 12-15 Orlando Christmas: outings fold to one row, two holiday photos (live); before: 62a3d563 Boston Christmas
+today: 2026-12-15 transactions=18
+run: none
+last_public_release: 6d49a9ed 12-15 ski pages: lift counts we read now show (Stevens Pass, Killington, Windham) (live); before: 73cea426 Orlando Christmas
 active: none
 
 ## Holds (what, unblock)
@@ -20,7 +20,7 @@ active: none
 - resort-facts.yml: Dec 12 artifact (ran Dec 13 06:00Z) processed 12-13 (58129b49); next cron Sat Dec 19 (dispatch from Dec 20 17:31Z if missing).
 - G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 7 list (ranks 1-40) done (SHAs + P3s: ops/runs). Dec 14 audit written (ops/page-quality/2026-12-14-audit.md); take its list top-down after picks 12-14. Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16; Chicago CAF cruise Dec 21; NYC teens Dec 15. Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
 - GSC: newest snapshot 12-15 (data to Dec 13); scoreboard refreshed 12-15 09Z. Every run whose claim sees a newer ops/gsc-snapshots/*.md updates this pointer AND the scoreboard numbers in its ops commit.
-- DEPLOY BLOCKER from Dec 19: seo-qa fails once "planned opening" lines pass: site/ski/skiing-near-las-vegas-with-kids.html (Dec 18), ski/windham-conditions.html (Dec 19, 2 lines). Re-read those openings Dec 18 and reword before any other release.
+- Ski openings Dec 18-19 (LV Brian Head, Windham) no longer block deploys: rehearsal for Dec 19 and 20 clean at 6d49a9ed (lines retire themselves). Still re-read them per HOLDS.
 
 ## Scoreboard (Mondays: newest ops/gsc-snapshots/*.md + live checks)
 | Metric | Baseline 2026-10-27 | Target 2026-11-13 |
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-15 (22:03Z run) G16 (live 73cea426): Orlando Christmas design P2s closed: 24 outings fold to one row each (as NYC, Boston), dated night-lights hero + Lake Eola tree photo, unpriced headliners named beside the cost range. Integrity PASS_WITH_P3, persona 3.67, design 3.86. Two trend flags closed. NEXT: the Dec 18-19 ski openings above (deploy blocker); A5 answer; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
+- 12-15 (23:05Z run) Live defect (live 6d49a9ed): Stevens Pass said "No count in 7 days" and a Dec 4 target though its page had 3 of 14 lifts; it opened Dec 13. Lift totals now on file for Stevens Pass, Killington, Windham (old 12 would have hidden opening-day counts of 9); old or failed reads get an honest dated line. Integrity PASS_WITH_P3 (c2), persona 3.88, design 4.1. NEXT: trend flag t-a0d18486fc (Secret Chicago January list, normal); A5 answer; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
+- 12-15 (22:03Z run) G16 (live 73cea426): Orlando Christmas design P2s closed: 24 outings fold to one row each (as NYC, Boston), dated night-lights hero + Lake Eola tree photo, unpriced headliners named beside the cost range. Integrity PASS_WITH_P3, persona 3.67, design 3.86. Two trend flags closed. NEXT: A5 answer; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
 - 12-15 (21:03Z run) G16 step 4 (live 62a3d563): Boston Christmas page 6 -> 14 outings, 5 priced for a family of 4 (≈ $20-$153), Christmas Eve/Day cards (La Salette lights free on Dec 25). Integrity PASS_WITH_P3 (c3), persona 4.2, design 3.86. Milk Mart flag closed (2025 page only).
-- 12-15 (20:03Z run) Live defect (live 9cfe093a): Orlando Christmas page listed the Asian Lantern Festival as on every night, but the zoo has been shut by flooding since Nov 23 with no reopening date. Outing removed (new `paused` field), dated notice on top, range now ≈ $106-$360; Dazzling Nights late-entry price and Wekiva Santa wording fixed. Integrity PASS_WITH_P3, persona 3.75, design 3.57 -> 3.71. SA restaurants + Mommy Poppins flags closed. NEXT: flag t-fd629ffaeb (Milk Mart, normal); the Orlando design P2s by Dec 17 (HOLDS); A5 answer; Boston Christmas re-read; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
