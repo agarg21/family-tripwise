@@ -71,6 +71,111 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-f47033a66e",
+      "city": "New York City",
+      "title": "AMC Theatres® is upgrading movie night for New Yorkers with 50% off large popcorn on every single visit and a brand-new $29.99 family snack bundle",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/amc-theatres-food-and-drink-deals-nyc/",
+          "published": "2026-12-15T15:40Z"
+        }
+      ],
+      "first_seen": "2026-12-15T16:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:family"
+        ],
+        "novelty": [
+          "new",
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:$2"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "new",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-3b1ca2976d",
+      "city": "Chicago",
+      "title": "Chicago moviegoers can score 50% off a large popcorn anytime they visit an AMC Theatres®, alongside a new $29.99 family snack bundle",
+      "links": [
+        {
+          "outlet": "Secret Chicago",
+          "url": "https://secretchicago.com/amc-theatres-food-and-drink-deals-chicago/",
+          "published": "2026-12-15T15:09Z"
+        }
+      ],
+      "first_seen": "2026-12-15T16:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "family:family"
+        ],
+        "novelty": [
+          "new",
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:$2"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "new",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-dfb09b9231",
+      "city": "Washington DC",
+      "title": "AMC Theatres® is offering D.C. moviegoers 50% off large popcorn on every single visit, plus a brand-new $29.99 family snack bundle",
+      "links": [
+        {
+          "outlet": "Secret DC",
+          "url": "https://secretdc.com/amc-theatres-food-and-drink-deals-dc/",
+          "published": "2026-12-15T15:10Z"
+        }
+      ],
+      "first_seen": "2026-12-15T16:04Z",
+      "signals": {
+        "fit": [
+          "city:Washington DC",
+          "family:family"
+        ],
+        "novelty": [
+          "new",
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:$2"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "new",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
