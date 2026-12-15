@@ -9581,7 +9581,7 @@
               "text": "Santa Tram (open-air ride, Dec 17 to 23): $25 a person, 2 and under free.",
               "until": "2026-12-23"
             },
-            "Fast Pass carload for a faster lane: $64 instead of $39 to $44."
+            "Fast Pass carload on select nights, for a faster lane: $64 instead of $39 to $44."
           ],
           "extra_stale": "Fast Pass costs extra; check prices on the Glittering Lights site.",
           "watch": [
@@ -9590,7 +9590,7 @@
               "until": "2026-12-16"
             },
             {
-              "text": "Calendar hours: 4:30 to 10 p.m. Dec 17 to Jan 1; 5 to 10 p.m. Jan 2; 4:30 to 9 p.m. Jan 3. Its older fact sheet says 5 to 9 p.m. Sunday to Thursday, so check the day's hours.",
+              "text": "From Dec 17: 4:30 to 10 p.m. to Jan 1; 5 to 10 p.m. Jan 2; 4:30 to 9 p.m. Jan 3. Its older fact sheet says 5 to 9 p.m. Sunday to Thursday (holidays to 10), so check the day's hours.",
               "until": "2027-01-03"
             },
             {
@@ -9784,7 +9784,7 @@
           "cost_high": 28,
           "cost_from": true,
           "cost_basis": "4 rides on the Jupiter Express holiday train at $7 each (adults and kids pay the same)",
-          "cost_note": "Train rides are per person, kids and adults alike. The holidays page lists rink prices by day, with no child price and no word on skates; the Nov 3 announcement has a skate rental price instead. Check what's included before you book.",
+          "cost_note": "Train rides are per person, kids and adults alike. No child price is listed for the rink. Check what's included before you book.",
           "kids": [
             {
               "text": "Skating for 4: ≈ $72 midweek or ≈ $88 Fri to Sun ($18 or $22 each)",
@@ -9802,11 +9802,11 @@
               "until": "2026-12-24"
             },
             {
-              "text": "Maybe skates: check before you book.",
+              "text": "Skate rental may cost extra; check before you book.",
               "until": "2027-01-18"
             }
           ],
-          "extra_stale": "Maybe skates: check before you book.",
+          "extra_stale": "Skate rental may cost extra; check before you book.",
           "watch": [
             "Rink hours: Mon to Thu 4 to 9 p.m., Fri 4 to 10 p.m., Sat 10 a.m. to 10 p.m., Sun 11 a.m. to 8 p.m.; no separate holiday hours posted.",
             {
@@ -9835,7 +9835,8 @@
               "url": "https://summerlin.com/celebrate-the-holidays-at-downtown-summerlin/"
             }
           ],
-          "table_cost_note": "train rides only"
+          "table_cost_note": "train rides only",
+          "cost_priced": "The holidays page lists rink prices by day with no word on skates; the Nov 3 announcement calls $22 the skate rental price."
         },
         {
           "id": "bass-pro-santa",
