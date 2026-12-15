@@ -263,11 +263,13 @@ function christmasDaysSection(city, events, today, link) {
           <li><strong>Might be open ${eveToo ? `${e(day(eve))} and ` : ""}${e(day(xmas))}, check first:</strong> ${running.map((ev) => `<a href="#${e(ev.id)}">${e(block.unknown_short?.[ev.id] ?? ev.name)}</a>`).join("; ")} (no Christmas ${eveToo ? "Eve or Day " : ""}hours posted).</li>` : ""}
         </ul>${running.length && !inline ? `
         <details class="holiday-news-more"><summary>${unknownLabel} hours not posted${unknownTail}: ${running.length === 1 ? "1 outing" : `${running.length} outings`} in season then</summary><p class="holiday-note">Some run on select dates only. Their cards show dates and regular hours where posted; check before you go.</p><ul class="holiday-picks">${running.map((ev) => `<li>${unknownLink(ev)}</li>`).join("")}</ul></details>` : ""}
-        <p class="holiday-note">From the organizers' pages as we read them, ${readSpan}; each card shows its sources. Holiday hours change, so check the day before.</p>
+        <p class="holiday-note">From the organizers' pages as we read them, ${readSpan}; each card shows its sources.${items.some((it) => /regular hours/.test(`${it.dec24 ?? ""} ${it.dec25_note ?? ""}`)) ? " “Regular hours” means the page listed no change for that day when we read it." : ""} Holiday hours change, so check the day before.</p>
       </section>
 `;
 }
 
+// A highlight runs to its until date, and from its optional from date (NYC: the Christmas Day line, Dec 15-25).
+const highlightOn = (h, today) => today <= h.until && !(h.from && today < h.from);
 export function holidayCityPage(slug, data = holidayCitiesData(), today = easternDate()) {
   const city = data.cities[slug];
   const errors = [...validateHolidayCity(city), ...validateChristmasDays(city)];
@@ -296,7 +298,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const h1 = events.length ? `Christmas in ${place} With Kids: ${count}${paidMode ? " and What They Cost a Family of 4" : ""}` : `Christmas in ${place} With Kids`;
   const lead = !events.length ? "This season's events have ended. We update this page when organizers publish their next dates."
     : (paidMode ? "Dates, what's free and ticket costs for 2 adults and 2 kids." : "Dates and what's free. Check each organizer's page for current ticket prices.");
-  const shownHighlights = new Set(city.answer_free_skip_highlights ? (city.highlights ?? []).filter((h) => today <= h.until).map((h) => h.id) : []);
+  const shownHighlights = new Set(city.answer_free_skip_highlights ? (city.highlights ?? []).filter((h) => highlightOn(h, today)).map((h) => h.id) : []);
   const freeParts = [...free.filter((ev) => !shownHighlights.has(ev.id)).map((ev) => `${link(ev)}, ${e(dated(ev.answer_when ?? ev.table_when, today)) || nb(short(ev.start_on))}`), ...freeEntry.map((ev) => `${link(ev)} entry`)];
   const freeShown = city.answer_free_limit ? freeParts.slice(0, city.answer_free_limit) : freeParts;
   const freeSummary = `${freeShown.join("; ")}${freeParts.length > freeShown.length ? `; ${freeParts.length - freeShown.length} more below` : ""}`;
@@ -307,7 +309,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const newsMore = news.slice(newsShown.length);
   const newsItem = (n) => `<li><a href="${e(n.href)}">${e(n.name)}</a>: ${e(n.text)}</li>`;
   // until: a dated pick (for example a holiday weekend) drops itself after that day.
-  const picks = city.picks.filter((p) => !p.until || today <= p.until).map((p) => {
+  const picks = city.picks.filter((p) => (!p.until || today <= p.until) && !(p.from && today < p.from)).map((p) => {
     const list = p.ids.map(byId).filter((ev) => ev && (!p.sensory || today <= ev.sensory_until));
     return list.length === p.ids.length || ((p.sensory || p.partial) && list.length) ? `<li><strong>${e(p.label)}:</strong> ${list.map(link).join(", ")}. ${e(dated(p.why, today))}</li>` : "";
   }).join("");
@@ -327,7 +329,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
 ${events.length ? `      <section id="holiday-answer" class="container answer-box" aria-label="The short answer">
         ${paidMode ? `<p class="holiday-answer-figure"><span>Paid outings: tickets for 4, per outing</span><strong>≈ $${low}${high > low ? ` to $${high}` : ""}</strong><small>${e(answerNote(dated(city.answer_note, today), paid.length))}</small></p>` : city.answer_free_figure && free.length ? `<p class="holiday-answer-figure"><span>${e(city.answer_free_figure.label)}</span><strong>${free.length} of ${events.length} free</strong><small>${e(city.answer_free_figure.note)}</small></p>` : ""}
         <ul>
-          ${(city.highlights ?? []).filter((h) => byId(h.id) && today <= h.until).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${dated(h.note, today) ? `, ${e(dated(h.note, today))}` : ""}</li>`).join("")}
+          ${(city.highlights ?? []).filter((h) => byId(h.id) && highlightOn(h, today)).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${dated(h.note, today) ? `, ${e(dated(h.note, today))}` : ""}</li>`).join("")}
           ${freeParts.length ? `<li><strong>Free:</strong> ${freeSummary}</li>` : ""}
           ${freeWith.map((ev) => `<li><strong>${e(ev.free_with)}:</strong> ${link(ev)}</li>`).join("")}
           ${!paidMode && paid.length === 1 ? `<li><strong>Priced:</strong> ${link(paid[0])}${dated(paid[0].answer_when ?? paid[0].table_when, today) ? `, ${e(dated(paid[0].answer_when ?? paid[0].table_when, today))}` : ""}: ${range(paid[0]).replace("≈ ", "≈&nbsp;")} for 4 (estimate)</li>` : ""}${!paidMode && unpriced.length ? `<li><strong>Check live for prices:</strong> ${unpriced.map(link).join(", ")}</li>` : ""}

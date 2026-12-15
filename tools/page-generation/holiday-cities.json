@@ -5196,7 +5196,7 @@
       "seo_title": "NYC Christmas With Kids: Free & Paid Fun, Family of 4 Cost",
       "card": "holidays-new-york-city",
       "party": "2 adults + 2 kids, ages 3 to 11",
-      "answer_note": "estimate for the {n} priced outings; starting prices can rise. Excludes Radio City (unpriced), skate rental, tax, fees, parking.",
+      "answer_note": "estimate for the {n} priced outings; starting prices can rise. Excludes unpriced shows, skate rental, tax, some fees, parking.",
       "check_note": "The Rockefeller tree's Jan 9 end comes from a news report, labelled on that card. The train show price is the garden's general pass, not a show ticket. We found no organizer for Dyker Heights, so its dates and free entry come from local reports, labelled on that card.",
       "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card.",
       "things_href": "../things-to-do/new-york-city-with-kids.html",
@@ -5233,10 +5233,31 @@
           "id": "rockefeller-tree",
           "label": "In December, no ticket listed",
           "note": "Dec 2 to mid-January; NY1 says Jan 9",
+          "until": "2026-12-14"
+        },
+        {
+          "id": "rockefeller-tree",
+          "label": "Open on Christmas Day",
+          "note": "lit for 24 hours; 4 more list hours or a show that day, see below",
+          "from": "2026-12-15",
+          "until": "2026-12-25"
+        },
+        {
+          "id": "rockefeller-tree",
+          "label": "No ticket listed",
+          "note": "on display to mid-January; NY1 says Jan 9",
+          "from": "2026-12-26",
           "until": "2027-01-09"
         }
       ],
       "news": [
+        {
+          "from": "2026-12-15",
+          "until": "2026-12-17",
+          "name": "Bronx Zoo Deal Day",
+          "text": "Thu Dec 17 is the last cheap night for Holiday Lights: ≈ $90 for 4, against up to ≈ $122 on other dated nights (zoo, Dec 14).",
+          "href": "#bronx-zoo"
+        },
         {
           "from": "2026-12-14",
           "until": "2026-12-31",
@@ -5270,9 +5291,16 @@
           "href": "#lidl-holiday-markets-ny-nj"
         },
         {
+          "from": "2026-12-15",
+          "until": "2026-12-22",
+          "name": "Harry Potter forest trail",
+          "text": "tickets for the Westchester trail are on sale, marked about 20% off: from ≈ $128 for 4, but most nights cost more. Parking $15 (ticket page, Dec 15).",
+          "href": "#hp-forbidden-forest"
+        },
+        {
           "until": "2026-12-15",
           "name": "Elf Experience",
-          "text": "40-minute walk-through of Elf movie rooms at Rockefeller Center, daily 10 a.m.-10 p.m. to Jan 18. No prices posted; under-3s free, no strollers inside (official site, Dec 7 copy).",
+          "text": "40-minute walk-through of Elf movie rooms at Rockefeller Center, daily 10 a.m.-10 p.m. to Jan 18. No prices posted; under-3s free, no strollers inside (official site, Dec 14 copy).",
           "href": "#elf-experience"
         },
         {
@@ -5524,9 +5552,20 @@
         {
           "label": "Kids under 6",
           "ids": [
+            "nybg-train-show",
+            "bfpl-santa",
+            "herald-christmas-carousel"
+          ],
+          "why": "Model trains in a conservatory, by day. Brookfield Place texts you when Santa is ready (to Dec 24). On the carousel, kids under 42 inches ride with someone.",
+          "until": "2026-12-24"
+        },
+        {
+          "label": "Kids under 6",
+          "ids": [
             "nybg-train-show"
           ],
-          "why": "Model trains in a conservatory, with more outdoors, and you can go by day."
+          "why": "Model trains in a conservatory, with more outdoors, and you can go by day.",
+          "from": "2026-12-25"
         },
         {
           "label": "Ages 4 and 8 together",
@@ -5595,24 +5634,51 @@
             "dec24": "11 a.m. to 5 p.m."
           },
           {
+            "id": "bryant-park-rink",
+            "short": "Bryant Park ice rink",
+            "dec25": "open",
+            "dec25_note": "8 a.m. to midnight, weather permitting (regular hours)",
+            "read": "2026-12-14",
+            "dec24": "8 a.m. to midnight, weather permitting (regular hours)"
+          },
+          {
+            "id": "herald-christmas-carousel",
+            "short": "Greeley Square Christmas Carousel",
+            "dec25": "open",
+            "dec25_note": "10 a.m. to 10 p.m., not in bad weather (regular hours)",
+            "read": "2026-12-14",
+            "dec24": "10 a.m. to 10 p.m., not in bad weather (regular hours)"
+          },
+          {
+            "id": "radio-city",
+            "short": "Radio City Christmas Spectacular",
+            "dec25": "open",
+            "dec25_note": "a 10 p.m. show is listed; check for earlier ones",
+            "read": "2026-12-15"
+          },
+          {
             "id": "grand-central-train-show",
             "short": "Grand Central train show",
-            "dec25": "closed"
+            "dec25": "closed",
+            "dec24": "10 a.m. to 7:30 p.m. (regular hours; closed early the day before Thanksgiving, so check)"
           },
           {
             "id": "met-christmas-tree",
             "short": "The Met tree",
-            "dec25": "closed"
+            "dec25": "closed",
+            "dec24": "10 a.m. to 5 p.m. (regular hours)"
           },
           {
             "id": "amnh-origami-tree",
             "short": "Natural History Museum tree",
-            "dec25": "closed"
+            "dec25": "closed",
+            "dec24": "10 a.m. to 5:30 p.m. (regular hours; longer on some holiday days)"
           },
           {
             "id": "times-square-wishing-wall",
             "short": "Times Square wishing wall",
-            "dec25": "closed"
+            "dec25": "closed",
+            "dec24": "11 a.m. to 8 p.m."
           },
           {
             "id": "merchants-house-christmas-carol",
@@ -5625,8 +5691,18 @@
             "id": "bfpl-santa",
             "short": "Brookfield Place Santa",
             "dec24": "last day, 10 a.m. to 2 p.m. and 4 to 7 p.m."
+          },
+          {
+            "id": "bronx-zoo",
+            "short": "Bronx Zoo Holiday Lights",
+            "dec24": "closed",
+            "dec24_note": "not on its list of nights",
+            "dec25": "closed",
+            "dec25_note": "not on its list of nights",
+            "read": "2026-12-14"
           }
-        ]
+        ],
+        "eve_unknown": true
       },
       "also": {
         "observed_on": "2026-11-03",
@@ -5932,7 +6008,7 @@
           ],
           "extra_label": "Also here",
           "extra": "The show is next to the museum store, per the same guide.",
-          "watch": "None left unattended anywhere in the terminal either; the museum suggests leaving strollers at home. It says the Main Concourse is wheelchair accessible from Lexington Avenue and 42nd Street, not Vanderbilt. It doesn't describe the route to the gallery.",
+          "watch": "Strollers can't be left unattended anywhere in the terminal either, so the museum suggests leaving yours at home. It says the Main Concourse is wheelchair accessible from Lexington Avenue and 42nd Street, not Vanderbilt. It doesn't describe the route to the gallery.",
           "observed_on": "2026-11-28",
           "sources": [
             {
@@ -6075,7 +6151,7 @@
               "until": "2026-11-20"
             },
             {
-              "text": "Free slots open 7 days ahead",
+              "text": "Free slots open 7 days ahead; last day not confirmed",
               "from": "2026-11-21",
               "until": "2026-12-24"
             }
@@ -6171,7 +6247,7 @@
               "until": "2026-12-18"
             }
           ],
-          "watch": "New spot this year, behind the carousel; enter from 40th St between 5th and 6th Aves. One park heading still says Dec 15-19 (wrong weekdays); the event calendar and Club Santa page say Dec 14-18, so check the calendar the week before. No sensory-friendly times or stroller notes are posted.",
+          "watch": "New spot this year, behind the carousel; enter from 40th St between 5th and 6th Aves. The park's Santa page still listed Dec 14-18 on Dec 15. No sensory-friendly times or stroller notes are posted.",
           "observed_on": "2026-11-26",
           "sources": [
             {
@@ -6183,7 +6259,7 @@
               "url": "https://bryantpark.org/calendar/event/santas-corner"
             },
             {
-              "label": "Bryant Park Club Santa page",
+              "label": "Bryant Park Club Santa page (read Dec 15)",
               "url": "https://bryantpark.org/activities/club-santa"
             }
           ]
@@ -6192,7 +6268,7 @@
           "id": "herald-christmas-carousel",
           "name": "Christmas Carousel, Herald Holiday Fair",
           "place": "Greeley Square, Broadway at W 33rd St, near Herald Square",
-          "dates": "Nov 12, 2026 to Jan 2, 2027, 10 a.m. to 10 p.m. daily",
+          "dates": "Nov 12, 2026 to Jan 2, 2027, 10 a.m. to 10 p.m. daily. Thanksgiving is the only closure its page names; no Christmas Day exception is posted.",
           "table_when": "Nov 12 to Jan 2",
           "start_on": "2026-11-12",
           "end_on": "2027-01-02",
@@ -6207,29 +6283,31 @@
             "Sensory-friendly carousel hour on weekday mornings, 10 to 11 a.m. (not Dec 24-25 or Dec 31-Jan 1)",
             "Snow slide from age 5 and 42 inches tall; kids 5 to 6 ride with a paying adult, 7+ alone if they can carry the tube up the stairs",
             "VR sleigh ride: recommended minimum age 2; under-7s ride with an adult",
-            "Food market, 11 a.m. to 9 p.m.: listed Dec 4 to Jan 2 on the Partnership's page (read Dec 6)",
+            "Food market, 11 a.m. to 9 p.m., to Jan 2 (read Dec 6)",
             {
-              "text": "Giant rocking horse photo $30 a group of up to 4 adults, or 5 with kids at staff discretion; age 3+; riders climb a ladder on their own (listed Dec 4 to Jan 2)",
-              "stale": "Giant rocking horse photo; age 3+; riders climb a ladder on their own (listed Dec 4 to Jan 2); check the price"
+              "text": "Giant rocking horse photo $20 a group (up to 4 adults, or 5 with kids at staff discretion, read Dec 6), one print and a digital copy included; age 3+; riders climb a ladder on their own (listed to Jan 2)",
+              "stale": "Giant rocking horse photo; age 3+; riders climb a ladder on their own (listed to Jan 2); check the price",
+              "observed_on": "2026-12-14"
             }
           ],
-          "extra": "VR sleigh ride $10 a person; snow slide $7 a ride or $15 for 3 rides (one person); rocking horse photo $30 a group.",
+          "extra": "VR sleigh ride $10 a person; snow slide $7 a ride or $15 for 3 rides (one person); rocking horse photo $20 a group, extra prints $10.",
           "watch": "The carousel and slide close in bad weather; the covered sleigh ride can run in moderate weather. The slide has stairs and you carry your tube. Each ride means rejoining the line. The page says nothing on strollers. Ask on site whether a small child riding with you needs a ticket.",
           "observed_on": "2026-11-29",
-          "price_observed_on": "2026-12-06",
+          "price_observed_on": "2026-12-14",
           "sources": [
             {
-              "label": "34th Street Partnership: Christmas Carousel",
+              "label": "34th Street Partnership: Christmas Carousel (hours and prices re-read Dec 14)",
               "url": "https://34thstreet.org/activities/christmas-carousel"
             }
           ],
-          "extra_stale": "Snow slide, sleigh ride and rocking horse photo; check prices on site."
+          "extra_stale": "Snow slide, sleigh ride and rocking horse photo; check prices on site.",
+          "extra_observed_on": "2026-12-14"
         },
         {
           "id": "bryant-park-rink",
           "name": "Bryant Park ice rink",
           "place": "Winter Village, Midtown Manhattan",
-          "dates": "Now to Feb 28, 2027, weather permitting; 8 a.m. to midnight Nov 19 to Jan 3",
+          "dates": "Now to Feb 28, 2027, weather permitting; 8 a.m. to midnight daily Nov 19 to Jan 3, with no Christmas Day exception posted",
           "start_on": "2026-10-28",
           "end_on": "2027-02-28",
           "free": false,
@@ -6255,28 +6333,29 @@
           "free_with": "Free with your own skates",
           "cost_priced": "Rentals run $18.72 to $64.48 each, fee included, plus tax; cheaper off-peak.",
           "extra_stale": "Skate aids, socks, locks and bag check; check live.",
-          "watch_priced": "A non-skating adult gets in free per two kids under 14; extras cost $11.29.",
+          "watch_priced": "A non-skating adult gets in free per two kids under 14; extras cost $11.29 (read Nov 30).",
           "sources": [
             {
-              "label": "Bryant Park rink page",
+              "label": "Bryant Park rink page (hours and prices re-read Dec 14)",
               "url": "https://bryantpark.org/activities/the-rink"
             },
             {
               "label": "Bryant Park Holiday Shops page, read Nov 19",
               "url": "https://bryantpark.org/activities/holiday-shops"
             }
-          ]
+          ],
+          "price_observed_on": "2026-12-14"
         },
         {
           "id": "rockefeller-tree",
           "name": "Rockefeller Center tree",
           "place": "Midtown Manhattan",
-          "dates": "Lighting ceremony Wed Dec 2, 7 to 10 p.m.; on display through mid-January (NY1 says Jan 9)",
+          "dates": "On display through mid-January (NY1 says Jan 9). The lighting was Dec 2.",
           "start_on": "2026-12-02",
           "end_on": "2027-01-09",
           "free": false,
           "cost_label": "No ticket listed",
-          "cost_note": "No public tickets for the lighting, per Rockefeller Center: the area by the tree is for invited guests and the TV broadcast; others watch from nearby streets. Holiday Top of the Rock tickets include up-close tree access from Dec 3, per Rockefeller Center's Nov 28 guide (no price listed there).",
+          "cost_note": "No ticket is listed for seeing the tree. Holiday Top of the Rock tickets include up-close tree access, per Rockefeller Center's Nov 28 guide (no price listed there).",
           "kids": [
             {
               "text": "Nov 7: free Meet the Tree Day with Care Bears and crafts, 10 a.m. to 1 p.m., first come",
@@ -6315,7 +6394,7 @@
           "extra": "Rink: General Skate from $22 a person for 60 minutes, skate rental $12 more: 4 skaters with rentals from about $136 plus tax (estimate; prices read Dec 11, no kid price, other fees not stated). Chaperone tickets: not priced.",
           "extra_stale": "Rink tickets and skate rental; check Rockefeller Center's site.",
           "extra_observed_on": "2026-12-11",
-          "watch": "Our tip for small kids: skip lighting night and visit on a later evening. The Rockefeller Center pages we read list no daily tree hours or stroller rules; check its site before you go.",
+          "watch": "The Rockefeller Center pages we read list no daily tree hours or stroller rules; check its site before you go.",
           "observed_on": "2026-11-28",
           "table_note": "end date per NY1 (Rockefeller Center: mid-January 2027)",
           "sources": [
@@ -6405,50 +6484,58 @@
             "Strollers allowed (leave scooters and bikes at home); allow 45 to 75 minutes",
             "No strobes, but some flashing lights",
             {
-              "text": "Sensory-friendly session from 4 p.m., Dec 3 and Dec 18",
+              "text": "Sensory-friendly session from 4 p.m., Dec 18",
               "until": "2026-12-18"
             },
             {
-              "text": "Skip Dec 10 and Dec 17: both are 21+ nights",
+              "text": "Skip Thu Dec 17: it is a 21+ night",
               "until": "2026-12-17"
             }
           ],
           "extra": "Travel and food.",
-          "watch": "Entry is by 15-minute window; don't arrive more than 15 minutes early. Earplugs are available at the box office.",
+          "watch": "Entry is by 15-minute window; don't arrive more than 15 minutes early. Earplugs are available at the box office. The garden is closed by day on Christmas Day, and neither page says whether Lightscape runs that night, so check the ticket calendar.",
           "observed_on": "2026-11-30",
           "cost_priced": "Fees included. Adult $29 Value nights, $39 off-peak, $44 peak; child 3-11 $15, $22, $28; age 0-2 free.",
           "sensory_until": "2026-12-18",
           "sources": [
             {
-              "label": "Brooklyn Botanic Garden Lightscape page",
+              "label": "Brooklyn Botanic Garden Lightscape page (prices re-read Dec 14)",
               "url": "https://www.bbg.org/lightscape"
+            },
+            {
+              "label": "Brooklyn Botanic Garden hours (read Dec 15)",
+              "url": "https://www.bbg.org/visit/hours"
             }
-          ]
+          ],
+          "price_observed_on": "2026-12-14"
         },
         {
           "id": "winter-lantern-festival",
           "name": "Winter Lantern Festival, Staten Island",
           "place": "Snug Harbor Cultural Center, Staten Island (enter at Cottage Row and Chapel Road)",
-          "dates": "Arrive by 8:30 p.m., the festival's last entry (closes 9:30); Snug Harbor says 9 (closes 10). Thursdays to Sundays from 5 p.m. per the festival; Nov 19, 2026 to Jan 10, 2027 per Snug Harbor.",
-          "table_when": "Thu–Sun; Jan 10 end per Snug Harbor, unconfirmed",
+          "dates": "Thursdays to Sundays from 5 p.m., to Jan 10, 2027. Arrive by 8:30 p.m., the last entry on the festival's site; its ticket page and Snug Harbor say 9.",
+          "table_when": "Thu–Sun to Jan 10, from 5 p.m.",
           "start_on": "2026-11-19",
           "end_on": "2027-01-10",
           "free": false,
-          "cost_low": 72,
-          "cost_high": 72,
-          "cost_from": true,
-          "cost_basis": "from $18 a ticket; no child price posted, so we count all 4 (under 3 free: ≈ $54 with one toddler)",
-          "cost_priced": "Tickets from $18 each, kids under 3 free, sold for an entry time on the festival's site.",
+          "cost_low": 84,
+          "cost_high": 84,
+          "cost_basis": "4 Family Bundle tickets at $19.99 + $1 booking fee each",
+          "cost_priced": "Family Bundle $19.99 a person (at least 4 tickets), adult 13+ $24.99, child 4-12 $17.99, senior or military $22.99, plus a booking fee of about $1 each; under 3 free. The ticket page doesn't say what a 3-year-old pays.",
           "cost_note": "No refunds; you can change your date up to 5 hours ahead, per the festival. Parking is free, per the festival.",
           "kids": [
             "A walk among lit lanterns that takes about an hour, per the festival",
             "Stroller-friendly and accessible, per the festival's FAQ",
             "Food and drinks on sale on site; rain or shine, per Snug Harbor"
           ],
-          "extra": "Travel and food; booking fees are not stated.",
-          "watch": "End date: the festival page gives none, and a Dec 10 Secret NYC story says Jan 3, so check before a January trip. One starting price only: check your date's price.",
+          "extra": "Travel and food.",
+          "watch": "The ticket page says daily; the festival's own site says Thursday to Sunday, so check that your day is on sale. Neither says whether it opens Dec 24 or 25.",
           "observed_on": "2026-12-10",
           "sources": [
+            {
+              "label": "Ticket page: Winter Lantern Festival, Snug Harbor (read Dec 15)",
+              "url": "https://feverup.com/m/782364"
+            },
             {
               "label": "Winter Lantern Festival: Staten Island",
               "url": "https://winterlanternfestival.com/staten-island/"
@@ -6457,33 +6544,37 @@
               "label": "Snug Harbor: Winter Lantern Festival",
               "url": "https://snug-harbor.org/event/winter-lantern-festival/"
             }
-          ]
+          ],
+          "price_observed_on": "2026-12-15"
         },
         {
           "id": "winter-lantern-festival-queens",
           "name": "Winter Lantern Festival, Queens",
           "place": "Queens County Farm Museum, 73-50 Little Neck Pkwy, Floral Park, Queens",
-          "dates": "From Thu, Nov 19, 2026; Thursdays to Sundays from 5 p.m., last entry 8:30 p.m. (closes 9:30) per the festival. No end date posted.",
-          "table_when": "From Nov 19, Thu to Sun",
-          "answer_when": "from Nov 19",
+          "dates": "Thursdays to Sundays from 5 p.m.; the ticket page sells dates to Jan 3, 2027. Arrive by 8:30 p.m., the last entry on the festival's site.",
+          "table_when": "Thu–Sun to Jan 3, from 5 p.m.",
+          "answer_when": "to Jan 3",
           "start_on": "2026-11-19",
-          "end_on": "2027-01-10",
-          "end_unconfirmed": true,
+          "end_on": "2027-01-03",
           "free": false,
-          "cost_low": 72,
-          "cost_high": 100,
-          "cost_basis": "4 tickets at $18 to $25, the farm's listed range; no child price posted (under 3 free)",
-          "cost_priced": "Tickets $18 to $25, per the farm; from $18 and kids under 3 free, per the festival.",
+          "cost_low": 84,
+          "cost_high": 84,
+          "cost_basis": "4 Family Bundle tickets at $19.99 + $1 booking fee each",
+          "cost_priced": "Family Bundle $19.99 a person (at least 4 tickets), adult 13+ $24.99, child 4-12 $17.99, senior or military $22.99, plus a booking fee of about $1 each; under 3 free. The ticket page doesn't say what a 3-year-old pays.",
           "cost_note": "No refunds; you can change your date up to 5 hours ahead, per the festival. Buy ahead: tickets may be sold out at the on-site box office, per the festival. Parking is free, per the festival.",
           "kids": [
             "Larger-than-life lanterns, per the farm; shows in large tents and a visit of about an hour, per the festival",
             "Strollers can get in, no strobe lights, some seats for breaks, per the festival's FAQ",
             "Food on sale from local vendors; rain or shine, per the festival"
           ],
-          "extra": "Food and travel; booking fees are not stated.",
-          "watch": "No end date or prices by age are posted; a Dec 10 Secret NYC story says until Jan 3, not confirmed by the festival. The farm still lists 5 to 10 p.m.; the festival's last entry is 8:30, so arrive by then. Same festival as Staten Island: pick the closer site.",
+          "extra": "Food and travel.",
+          "watch": "The festival's own site says last entry is 8:30 p.m.; its ticket page says 9 in one place and 9:30 in another. No page we read says whether it opens Dec 24 or 25. Same festival as Staten Island: pick the closer site.",
           "observed_on": "2026-12-10",
           "sources": [
+            {
+              "label": "Ticket page: Winter Lantern Festival, Queens (read Dec 14)",
+              "url": "https://feverup.com/m/782365"
+            },
             {
               "label": "Winter Lantern Festival: Queens",
               "url": "https://winterlanternfestival.com/queens/"
@@ -6492,7 +6583,8 @@
               "label": "Queens County Farm Museum: Illuminate the Farm",
               "url": "https://www.queensfarm.org/event/illuminate-the-farm-18/"
             }
-          ]
+          ],
+          "price_observed_on": "2026-12-14"
         },
         {
           "id": "polar-express-kingston",
@@ -6532,17 +6624,43 @@
           "id": "hp-forbidden-forest",
           "name": "Harry Potter: A Forbidden Forest Experience",
           "place": "Franklin D. Roosevelt State Park, Yorktown Heights, Westchester (north of the city, off Taconic State Parkway exit 16)",
-          "dates": "Open now to Jan 3, 2027, per the ticket page; timed entries start between 5:15 and 8:30 p.m. The page says Christmas dates were added, but showed no prices for Dec 24 or 25 when we looked.",
+          "dates": "Open now to Jan 3, 2027, per the ticket page; timed entries start between 5:15 and 8:30 p.m. Its calendar showed no price for Dec 24 or 25 on Dec 15, so check before planning on Christmas.",
           "table_when": "Now to Jan 3, evenings",
           "answer_when": "now to Jan 3, evenings",
           "start_on": "2026-12-04",
           "end_on": "2027-01-03",
           "free": false,
-          "cost_low": 172,
-          "cost_high": 180,
-          "cost_basis": "2 adults + 2 kids: Family Bundle $42.90 a person (at least 4 tickets, at most 2 adults), or $49.90 an adult and $39.90 a child under 16 as listed Dec 4",
-          "table_cost_note": "plus parking $15 online",
-          "cost_priced": "The ticket page listed adults $49.90, children under 16 $39.90 and a Family Bundle at $42.90 a person (at least 4 tickets, at most 2 adults); under 3 free. Its header also shows \"from $31.90\", so some times may cost less. Booking fees at checkout are not shown.",
+          "cost_low": 128,
+          "cost_high": 128,
+          "cost_basis": "4 Family Bundle tickets at the $31.90 sale price (at most 2 adults); most nights cost more",
+          "table_cost_note": "sale price; most nights cost more; parking $15 online",
+          "cost_priced": [
+            "On Dec 15 the ticket page showed the Family Bundle at $31.90 a person (at least 4 tickets, at most 2 adults), adults $37.90 and children under 16 $29.90, marked about 20% off with no end date; under 3 free. It says no booking fees. A second listing (Dec 13 copy) showed higher prices: adult $45.90, child $36.90, bundle $37.90 a person.",
+            {
+              "text": "Prices change by date and the page doesn't say which ticket its calendar prices are for: $46 on most nights (Dec 18, 21-23, 27-30), $52 on Sat Dec 19 and 26, and only $28 on Dec 17 and $32 on Dec 20 and 31.",
+              "until": "2026-12-17"
+            },
+            {
+              "text": "Prices change by date and the page doesn't say which ticket its calendar prices are for: $46 on most nights (Dec 18, 21-23, 27-30), $52 on Sat Dec 19 and 26, and $32 only on Dec 20 and 31.",
+              "from": "2026-12-18",
+              "until": "2026-12-18"
+            },
+            {
+              "text": "Prices change by date and the page doesn't say which ticket its calendar prices are for: $46 on most nights (Dec 21-23, 27-30), $52 on Sat Dec 19 and 26, and $32 only on Dec 20 and 31.",
+              "from": "2026-12-19",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "Prices change by date and the page doesn't say which ticket its calendar prices are for: $46 on most nights (Dec 21-23, 27-30), $52 on Sat Dec 26, and $32 only on Dec 20 and 31.",
+              "from": "2026-12-20",
+              "until": "2026-12-20"
+            },
+            {
+              "text": "Prices change by date and the page doesn't say which ticket its calendar prices are for: $46 on most nights (Dec 21-23, 27-30), $52 on Sat Dec 26, and $32 only on Dec 31.",
+              "from": "2026-12-21",
+              "until": "2026-12-22"
+            }
+          ],
           "cost_note": "Entry is by timed ticket booked online; the organiser's page urges booking before times sell out.",
           "kids": [
             "A lit woodland trail after dark with creatures from the films and spots to practice spells, per NY State Parks' launch release (2022, the first season)",
@@ -6555,7 +6673,7 @@
           "observed_on": "2026-12-04",
           "sources": [
             {
-              "label": "Fever ticket page: Harry Potter: A Forbidden Forest Experience, New York (read Dec 4)",
+              "label": "Fever ticket page: Harry Potter: A Forbidden Forest Experience, New York (read Dec 15)",
               "url": "https://feverup.com/m/746151"
             },
             {
@@ -6575,7 +6693,10 @@
               "url": "https://secretnyc.co/harry-potter-forbidden-forest-westchester-christmas/"
             }
           ],
-          "extra_stale": "Parking (cheaper booked online ahead), food and drinks."
+          "extra_stale": "Parking (cheaper booked online ahead), food and drinks.",
+          "cost_from": true,
+          "price_observed_on": "2026-12-15",
+          "price_until": "2026-12-22"
         },
         {
           "id": "westchester-winter-wonderland",
@@ -6736,12 +6857,12 @@
               "until": "2026-12-13"
             },
             {
-              "text": "Select nights to Jan 3, 2027: Dec 17-23, 26-31 and Jan 2-3",
+              "text": "Select nights to Jan 3, 2027: Dec 17-23, 26-31 and Jan 2-3. Dec 24, 25 and Jan 1 are not on the zoo's list of nights.",
               "from": "2026-12-14",
               "until": "2026-12-23"
             },
             {
-              "text": "Select nights to Jan 3, 2027: Dec 26-31 and Jan 2-3",
+              "text": "Select nights to Jan 3, 2027: Dec 26-31 and Jan 2-3. Dec 24, 25 and Jan 1 are not on the zoo's list of nights.",
               "from": "2026-12-24",
               "until": "2027-01-03"
             }
@@ -6781,7 +6902,7 @@
               "url": "https://bronxzoo.com/holiday-lights"
             },
             {
-              "label": "Holiday Lights FAQs",
+              "label": "Holiday Lights FAQs (dates and prices re-read Dec 14)",
               "url": "https://bronxzoo.com/holiday-lights/faqs"
             }
           ],
@@ -6797,7 +6918,9 @@
               "cost_basis": "any-night tickets; dated tickets up to ≈ $122",
               "cost_priced": "Deal Days are over. Dated tickets: up to the full price the page shows, $37.95 adult and $22.95 child 3-12 (≈ $122 for 4); it doesn't say which nights cost what, so check your night. Any-night: $42.95 adult, $27.95 child (≈ $142 for 4). 2 and under free."
             }
-          ]
+          ],
+          "price_observed_on": "2026-12-14",
+          "extra_observed_on": "2026-12-06"
         },
         {
           "id": "nybg-train-show",
@@ -6843,7 +6966,7 @@
               "url": "https://www.nybg.org/planttalk/plan-your-perfect-day-at-the-holiday-train-show/"
             }
           ],
-          "table_cost_note": "All-Garden Pass; show price may differ",
+          "table_cost_note": "All-Garden Pass; ≈ $120 to $124 if kids pay last season's show price",
           "price_observed_on": "2026-12-03"
         },
         {
@@ -6910,7 +7033,11 @@
             "New this year: a contemporary tap number, \"Ring\"",
             "90 minutes with no intermission",
             "Under 2 sits on a lap with no ticket",
-            "Free stroller check; free sensory bags with headphones, ID needed"
+            "Free stroller check; free sensory bags with headphones, ID needed",
+            {
+              "text": "Christmas Day: the venue lists a 10 p.m. show on Dec 25; check the calendar for earlier times",
+              "until": "2026-12-25"
+            }
           ],
           "extra": "Online orders add service charges; the Radio City box office (Mon-Sat, noon to 6 p.m.) charges none. All sales are final.",
           "watch": "It has sudden loud noises, flashing lights, smoke, confetti, pyrotechnics and drones, so think about that for little ones. No minimum age is listed.",
@@ -6935,6 +7062,10 @@
             {
               "label": "NYC Tourism holiday release (read Nov 3)",
               "url": "https://business.nyctourism.com/press-media/press-releases/holidays-in-nyc-press-release-2026"
+            },
+            {
+              "label": "Radio City ticket page for the Dec 25, 10 p.m. show (read Dec 15)",
+              "url": "https://www.msg.com/events-tickets/christmas-spectacular-starring-the-radio-city-rockettes-radio-city-music-hall-december-2026/3C006457D1B520DC"
             }
           ]
         },
@@ -6962,14 +7093,14 @@
           ],
           "extra": "Coat check $3; order changes cost $5. The VIP bundle adds an item the site values at up to $30; no bundle price is posted.",
           "watch": "Arrive no more than 5 minutes before your slot; 15 minutes late can mean a later entry. All sales are final. Guests with sensory processing needs, epilepsy or claustrophobia are asked to tell staff. Address: W 49th St (the site lists both 15 and 19).",
-          "observed_on": "2026-12-07",
+          "observed_on": "2026-12-14",
           "sources": [
             {
-              "label": "The Elf Experience official site (Dec 7 copy, fetched Dec 8)",
+              "label": "The Elf Experience official site (Dec 14 copy)",
               "url": "https://www.elftheexperience.com/"
             },
             {
-              "label": "Rockefeller Center family guide lists it (stored copy, date not shown)",
+              "label": "Rockefeller Center family guide lists it (stored copy, read Dec 8)",
               "url": "https://www.rockefellercenter.com/family-and-kids-guide/"
             }
           ],
@@ -7158,42 +7289,14 @@
         },
         {
           "id": "lidl-holiday-markets-ny-nj",
-          "name": "Lidl Holiday Markets (Long Island and New Jersey)",
-          "place": "Outside NYC, at Lidl stores in Deer Park (Long Island) and Livingston, NJ",
+          "name": "Lidl Holiday Market (New Jersey)",
+          "place": "Outside NYC, at the Lidl store in Livingston, NJ",
           "dates": [
-            {
-              "text": "Deer Park: Sat-Sun Dec 12-13. Livingston: Sat-Sun Dec 19-20.",
-              "until": "2026-12-13"
-            },
-            {
-              "text": "Livingston, NJ: Sat-Sun Dec 19-20 (the Deer Park weekend is over).",
-              "from": "2026-12-14",
-              "until": "2026-12-20"
-            },
+            "Livingston, NJ: Sat-Sun Dec 19-20.",
             "Noon to 6 p.m. each day, rain or shine, per Lidl."
           ],
-          "table_when": [
-            {
-              "text": "Deer Park Dec 12-13; Livingston Dec 19-20; noon-6 p.m.",
-              "until": "2026-12-13"
-            },
-            {
-              "text": "Livingston Dec 19-20, noon-6 p.m.",
-              "from": "2026-12-14",
-              "until": "2026-12-20"
-            }
-          ],
-          "answer_when": [
-            {
-              "text": "Dec 12-13 (Deer Park) or Dec 19-20 (Livingston), noon-6 p.m.",
-              "until": "2026-12-13"
-            },
-            {
-              "text": "Dec 19-20 (Livingston, NJ), noon-6 p.m.",
-              "from": "2026-12-14",
-              "until": "2026-12-20"
-            }
-          ],
+          "table_when": "Dec 19-20, noon-6 p.m.",
+          "answer_when": "Dec 19-20 (Livingston, NJ), noon-6 p.m.",
           "start_on": "2026-12-12",
           "end_on": "2026-12-20",
           "free": true,
@@ -7205,7 +7308,7 @@
             "Hot cocoa in a souvenir cup, waffles and German bratwurst, while supplies last"
           ],
           "extra": "Treats are $1 each, which Lidl calls a donation to local food banks.",
-          "watch": "Addresses: 450 Commack Rd., Deer Park; 599 W Mt. Pleasant Ave. (Route 10), Livingston. Lidl posts no Santa hours, parking, transit, restroom or stroller notes.",
+          "watch": "Address: 599 W Mt. Pleasant Ave. (Route 10), Livingston. Lidl posts no Santa hours, parking, transit, restroom or stroller notes.",
           "observed_on": "2026-12-09",
           "sources": [
             {
