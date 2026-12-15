@@ -720,6 +720,7 @@ test("Orlando: cards fold to one row each; two dated, credited holiday photos (d
   assert.equal(figures.length, 2);
   assert.match(figures[1], /lake-eola-christmas-tree\.webp[\s\S]*December 2017, an older photo[\s\S]*Michael Rivera[\s\S]*CC BY-SA 4\.0/);
   assert.match(figures[0], /seneff-arts-plaza-christmas\.webp[\s\S]*January 2025[\s\S]*Farragutful[\s\S]*CC BY-SA 4\.0/);
+  for (const d of ["2026-12-15", "2026-12-28", "2027-01-03", "2027-01-04"]) assert.match(holidayCityPage("orlando", undefined, d), /holiday-answer-figure">[\s\S]*?<small>estimate; /, `${d}: the cost keeps its estimate label`);
   assert.equal((holidayCityPage("orlando", undefined, "2027-01-07").match(/<figure/g) ?? []).length, 1, "no outing-section photo once the season is over");
 });
 

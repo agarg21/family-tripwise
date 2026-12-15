@@ -1339,14 +1339,29 @@
       "seo_title": "Orlando Christmas With Kids: Free & Paid, Family of 4 Cost",
       "card": "holidays-orlando",
       "party": "2 adults + 2 kids, ages 4 and 8",
-      "answer_note": "estimate; most are starting prices; tax, parking extra. Leaves out places with no price we could read.",
+      "answer_note": [
+        {
+          "text": "estimate; most are starting prices; tax, parking extra. No price read for: Universal, ice!, some others.",
+          "until": "2026-12-27"
+        },
+        {
+          "text": "estimate; most are starting prices; tax, parking extra. No price read for Universal or ice!",
+          "from": "2026-12-28",
+          "until": "2027-01-03"
+        },
+        {
+          "text": "estimate; most are starting prices; tax, parking extra. Leaves out places with no price we could read.",
+          "from": "2027-01-04",
+          "until": "2027-01-31"
+        }
+      ],
       "check_note": "LEGOLAND's price was read Dec 7, the magic show's Dec 6; each card dates its own.",
       "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card.",
       "compact_cards": true,
       "hero_slug": "seneff-arts-plaza-christmas",
       "hero_position": "50% 72%",
       "hero_alt": "A large white light sculpture and light-wrapped palm trees on the plaza lawn at dusk, downtown Orlando",
-      "hero_place": "Holiday lights at the Dr. Phillips Center, home of the free-entry Frontyard Holiday Festival, January 2025, an older photo.",
+      "hero_place": "Holiday lights at the Dr. Phillips Center, which hosts the free-entry Frontyard Holiday Festival to Dec 31. January 2025, an older photo.",
       "cards_photo": {
         "slug": "lake-eola-christmas-tree",
         "position": "50% 4%",
