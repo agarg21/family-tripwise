@@ -1027,7 +1027,7 @@
       "answer": {
         "label": "First ski Saturday for 4: Alpine Valley beginner area",
         "figure": "$196",
-        "basis": "Lift tickets only, moving carpets. Whole hill: $287. Estimate; rentals, lessons and card fee extra, read Dec 14.",
+        "basis": "Lift tickets only, ages 5 and 8. About $627 with rentals, helmets, lessons. Whole hill: $287. Estimate, read Dec 14.",
         "hill": "alpine-valley"
       },
       "bullets": [
@@ -1039,7 +1039,7 @@
         {
           "label": "Closest to the city",
           "hill": "villa-olivia",
-          "text": "about 30 miles; three beginner classes with gear are $200 per child, ages 4 to 11"
+          "text": "about 30 miles in a straight line; three beginner classes with gear are $200 per child, ages 4 to 11"
         },
         {
           "label": "Lowest whole-hill Saturday we could price",
@@ -1054,11 +1054,11 @@
       ],
       "picks": [
         {
-          "label": "One beginner Saturday, all in",
+          "label": "One beginner Saturday with gear and lessons",
           "ids": [
             "alpine-valley"
           ],
-          "why": "About $627 for 4: beginner-area tickets $196, rentals $186, three helmets $45, two kids' lessons $200. Estimate; card fee extra. Confirm the lesson price: its page shows no season."
+          "why": "About $627 for 4: beginner-area tickets $196, half-day rentals $186, three helmets $45, two kids' lessons $200. Estimate; card fee extra, tax not mentioned. Confirm the lesson price: its page shows no season."
         },
         {
           "label": "Ready for three classes, ages 5 and 8",
@@ -1136,8 +1136,8 @@
             ]
           ],
           "price_note": "Sold only at the resort, no reservations. Card fee extra; tax isn't mentioned. Holidays: Dec 23–Jan 4, Jan 15–18, Feb 12–15.",
-          "table_price": "$196 for 4, Saturday, beginner area",
-          "table_detail": "$287 whole hill; $473 with rentals (helmets extra)",
+          "table_price": "$287 for 4, Saturday, whole hill",
+          "table_detail": "$473 with rentals (helmets extra); beginner area tickets only: $196",
           "sources": [
             {
               "label": "Alpine Valley lift tickets",
@@ -1167,7 +1167,7 @@
           ],
           "card_figure": {
             "figure": "$287",
-            "small": "Saturday lift tickets for 4 (age 5 half price), estimate; card fee and rentals extra"
+            "small": "Whole-hill Saturday lift tickets for 4 (age 5 half price), estimate; card fee and rentals extra"
           }
         },
         {
