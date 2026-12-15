@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-15 transactions=12
-run: none
+run: {id: 2026-12-15T18:04:19Z, started_at: 2026-12-15T18:04:19Z}
 last_public_release: b027b228 12-15 Orlando Christmas page: Dec 24/25 cards with costs, free nightly tree show, SEA LIFE + Eye (live); before: c4d34376 DC Christmas page
 active: none
 
