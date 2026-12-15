@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-14 transactions=15
-run: {id: 2026-12-15T04:04Z, started_at: 2026-12-15T04:04Z}
-last_public_release: b5e36288 12-15 03:5xZ NYC ski page re-priced (live); before: 0068d6d5 SD Coastal Christmas
+today: 2026-12-14 transactions=16
+run: none
+last_public_release: d99aced2 12-15 04:3xZ Boston ski page re-priced (live); before: b5e36288 NYC ski page
 active: none
 
 ## Holds (what, unblock)
@@ -30,6 +30,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-15 04:3xZ G16 row 12 (live d99aced2): Boston ski page prices would have hidden Dec 25; re-read Dec 14: Blue Hills $216 (half day), Wachusett $245 and Pats Peak $329 newly posted, Nashoba $279; kids' lessons table; ski-train line corrected. Integrity PASS_WITH_P3, persona 3.83, design 3.86 (D34). NEXT: Chicago, DC ski pages before Dec 24 (HOLDS), Dec 15 re-reads, Dec 14 audit list, picks row 1 from Dec 17.
 - 12-15 03:0xZ G16 row 12 (live b5e36288): NYC ski page had hidden every lift price; re-read Dec 14: Thunder Ridge $283 for 4 on a Saturday (cheapest), Mount Peter $348, Mountain Creek $359.97 + fees; travel times added; wrong 'only direct bus' claim fixed (Camelback has a Martz bus). Integrity PASS_WITH_P3, persona 3.75, design 4.0. NEXT: Dec 15 re-reads (HOLDS), Dec 14 audit list, picks row 1 from Dec 17.
 - 12-15 01:0xZ trend flag t-dfbf319ec8 (Macy's Herald Square free events) closed, no page change: dated workshops only on macys.com (blocked); Macy's release has no dates; Santaland + windows already listed. NEXT: Dec 15 re-reads (HOLDS), Dec 14 audit list.
-- 12-15 00:0xZ trend t-7a1792623b (live 0068d6d5): SD holiday page adds Coastal Christmas at the Del Mar Fairgrounds (Dec 11-26 per Fever, 4-9 p.m., Santa photos in GA, kids 3 and under free, Dec 17 BOGO, Dec 21 kids free before 7; admission $ not posted: Check live) + news line split at Dec 21. Integrity c2 PASS_WITH_P3, persona 3.92 (clarity 4 each), design 4.14. GSC 12-14: 149/189 indexed. NEXT: NYC Macy's flag t-dfbf319ec8, Dec 15 re-reads.
