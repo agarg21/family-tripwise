@@ -3,8 +3,8 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-15 transactions=13
-run: none
-last_public_release: 6e602343 12-15 San Antonio Christmas page: Dec 24/25 cards with costs, real zoo prices, Pearl rink, River Walk boat, Light Park (live); before: b027b228 Orlando Christmas page
+run: {id: 2026-12-15T19:04Z, started_at: 2026-12-15T19:04Z}
+last_public_release: 17f7ed00 (resort-status rebuild); before: 6e602343 12-15 San Antonio Christmas page: Dec 24/25 cards with costs, real zoo prices, Pearl rink, River Walk boat, Light Park (live); before: b027b228 Orlando Christmas page
 active: none
 
 ## Holds (what, unblock)
