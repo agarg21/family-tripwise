@@ -3652,8 +3652,9 @@
       "card": "holidays-san-antonio",
       "party": "2 adults + 2 kids, ages 4 and 8",
       "answer_note": "estimate; these are starting or listed prices, and tax, fees or parking can add more.",
-      "check_note": "The SeaWorld price comes from our Nov 29 read, dated on its card.",
+      "check_note": "We couldn't read official prices for the River Walk boat, The Light Park or ice!, so their cards name the reseller, local guide or news report we used.",
       "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card.",
+      "answer_free_skip_highlights": true,
       "hero_slug": "san-antonio-riverwalk-lights-2014",
       "hero_position": "50% 55%",
       "hero_alt": "Strings of green, blue and multicolored Christmas lights on River Walk trees and buildings at night, reflected in the river",
@@ -3664,9 +3665,24 @@
           "label": "Our pick for under 6",
           "note": "free, no ticket needed",
           "until": "2027-01-11"
+        },
+        {
+          "id": "zoo-lights",
+          "label": "Open Christmas Day",
+          "note": "11 a.m. to 9 p.m., $8 a person",
+          "from": "2026-12-15",
+          "until": "2026-12-25",
+          "days_link": true
         }
       ],
       "news": [
+        {
+          "from": "2026-12-15",
+          "until": "2026-12-31",
+          "name": "Pearl Ice Rink",
+          "text": "outdoor skating north of downtown, about $80 for 4 plus tax, skates included. Open Christmas Day 11 a.m. to 4 p.m. (Pearl, read Dec 15).",
+          "href": "#pearl-ice-rink"
+        },
         {
           "from": "2026-12-11",
           "until": "2026-12-20",
@@ -3742,6 +3758,13 @@
           ]
         },
         {
+          "label": "Little ones who fade early",
+          "ids": [
+            "light-park"
+          ],
+          "why": "You stay in the car, from 5:30 p.m. nightly. Pick a weeknight: the park says 30 to 40 minutes, against 60 to 90 in Christmas week."
+        },
+        {
           "label": "Keeping tickets at zero",
           "ids": [
             "river-lights",
@@ -3783,11 +3806,13 @@
       ],
       "christmas_days": {
         "until": "2026-12-25",
+        "by_day": true,
         "eve_unknown": true,
+        "by_day_note": "The Alamo is closed Christmas Day. The Rock and The Light Park list these dates in their daily hours without naming the holiday, so confirm.",
+        "unread_label": "We couldn't confirm holiday hours, so check each calendar",
         "unknown_short": {
           "six-flags": "Holiday in the Park (Six Flags Fiesta Texas)",
           "seaworld": "Christmas Celebration (SeaWorld)",
-          "illuminate": "Illuminate (Botanical Garden)",
           "jw-ice": "ice! (JW Marriott Hill Country)"
         },
         "skip": [
@@ -3798,26 +3823,63 @@
             "id": "zoo-lights",
             "short": "San Antonio Zoo",
             "read": "2026-11-09",
-            "dec24": "Santa photos until 5 p.m.; Zoo Lights evening hours not posted",
+            "dec24": "Santa photos until 5 p.m.; evening hours not posted",
             "dec25": "open",
-            "dec25_note": "open by day (its calendar lists Dec 25 as a Locals Day; see the Zoo Lights card); Zoo Lights evening hours not posted"
+            "dec25_note": "11 a.m. to 9 p.m., lights from sundown"
+          },
+          {
+            "id": "pearl-ice-rink",
+            "short": "Pearl Ice Rink",
+            "dec24": "11 a.m. to 7 p.m.",
+            "dec25": "open",
+            "dec25_note": "11 a.m. to 4 p.m."
+          },
+          {
+            "id": "river-boat",
+            "short": "River Walk boat ride",
+            "dec25": "open",
+            "dec25_note": "noon to 10 p.m.",
+            "dec24": "hours not posted; usually 10 a.m. to 10 p.m."
+          },
+          {
+            "id": "river-lights",
+            "short": "River Walk lights",
+            "dec24": "dusk to dawn",
+            "dec25": "open",
+            "dec25_note": "dusk to dawn",
+            "read": "2026-12-15"
+          },
+          {
+            "id": "light-park",
+            "short": "The Light Park (by car)",
+            "dec24": "5:30 to 11 p.m.",
+            "dec25": "open",
+            "dec25_note": "5:30 to 11 p.m."
           },
           {
             "id": "rock-holidays",
             "short": "Rink at The Rock",
-            "dec24": "closes 7 p.m.",
+            "dec24": "11 a.m. to 7 p.m.; free film at 5 p.m. (skating extra)",
             "dec25": "open",
-            "dec25_note": "11 a.m. to 10 p.m. on its daily schedule; no Christmas Day closure listed"
+            "dec25_note": "11 a.m. to 10 p.m. (skating extra)"
+          },
+          {
+            "id": "illuminate",
+            "short": "Illuminate",
+            "read": "2026-12-15",
+            "dec24": "not listed as closed; check for a timed slot",
+            "dec25": "closed"
           },
           {
             "id": "magik-grinch",
             "short": "Grinch musical (Magik Theatre)",
-            "dec24": "last day, showtimes not listed (check the theater's calendar)"
+            "dec24": "last day, showtimes not listed",
+            "read": "2026-12-15"
           },
           {
             "id": "bass-pro-santa",
             "short": "Bass Pro Santa",
-            "dec24": "last day, hours not listed (times on its booking page)"
+            "dec24": "last day, hours not listed"
           }
         ]
       },
@@ -3855,11 +3917,15 @@
           "cost_note": "Free: the River Walk says viewing the lights takes no ticket.",
           "kids": [
             "About 200,000 lights in the cypress trees over the river",
+            {
+              "text": "On from dusk to dawn every night, so Christmas Eve and Christmas Day too",
+              "until": "2026-12-25"
+            },
             "Boat caroling on select December evenings, weekdays usually 5 to 10 p.m.; free to watch from the banks"
           ],
-          "extra": "Parking, food and any river boat ride; we saw no prices.",
-          "extra_stale": "Parking, food and any river boat ride; we saw no prices.",
-          "watch": "The River Walk is a public park open all day, but no lighting hours are posted. We found no stroller or step-free route notes for ordinary nights, so check your route.",
+          "extra": "Parking and food; a boat ride is its own card below.",
+          "extra_stale": "Parking and food; a boat ride is its own card below.",
+          "watch": "The boat operator says the lights run from dusk to dawn. We found no stroller or step-free route notes for ordinary nights, so check your route.",
           "observed_on": "2026-12-05",
           "sources": [
             {
@@ -3873,6 +3939,60 @@
             {
               "label": "Boat caroling",
               "url": "https://www.thesanantonioriverwalk.com/events/ford-holiday-boat-caroling/"
+            },
+            {
+              "label": "Go Rio FAQ, light hours (read Dec 15)",
+              "url": "https://www.goriocruises.com/faq/"
+            }
+          ]
+        },
+        {
+          "id": "river-boat",
+          "name": "River Walk boat ride (Go Rio)",
+          "place": "River Walk, downtown",
+          "dates": [
+            {
+              "text": "Daily, usually 10 a.m. to 10 p.m. Christmas Day: noon to 10 p.m.",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Daily, usually 10 a.m. to 10 p.m.",
+              "from": "2026-12-26",
+              "until": "2027-01-03"
+            }
+          ],
+          "start_on": "2026-11-27",
+          "end_on": "2027-01-03",
+          "table_when": "Daily, usually 10 a.m. to 10 p.m.",
+          "cost_low": 65,
+          "cost_high": 65,
+          "cost_basis": "a reseller's price with tax and fees: $22.19 adult, $10.28 child",
+          "cost_priced": "Trusted Tours, a ticket reseller, lists $22.19 adult and $10.28 child, taxes and fees included.",
+          "kids": [
+            "A narrated 35-minute boat ride; go after dark to see the holiday lights",
+            {
+              "text": "Open Christmas Day; no Christmas Eve hours are posted",
+              "until": "2026-12-25"
+            }
+          ],
+          "extra": "Parking; we saw no price.",
+          "extra_stale": "Parking; we saw no price.",
+          "cost_note": "Go Rio's own pages list no prices, and the reseller doesn't give the child ages. Compare at checkout.",
+          "watch": "It runs weather permitting. The pages we read don't mention strollers, so ask before you queue: 210-227-4746.",
+          "observed_on": "2026-12-14",
+          "price_observed_on": "2026-12-15",
+          "sources": [
+            {
+              "label": "Go Rio visitor information, Christmas Day hours (read Dec 14)",
+              "url": "https://www.goriocruises.com/visitor-information/"
+            },
+            {
+              "label": "Go Rio narrated tours (read Dec 15)",
+              "url": "https://www.goriocruises.com/narrated-tours/"
+            },
+            {
+              "label": "Trusted Tours reseller price (read Dec 15)",
+              "url": "https://store.trustedtours.com/go-rio-san-antonio-river-cruise"
             }
           ]
         },
@@ -3985,7 +4105,8 @@
               "text": "At Cowboy Santa the Alamo may photograph or film guests for its marketing; to opt out, call 210-225-1391.",
               "until": "2026-12-12"
             },
-            "Scaffolding now covers the church's front (west) facade, so front photos will show it; no end date is posted (Alamo notice Nov 23, read Nov 24)."
+            "Scaffolding now covers the church's front (west) facade, so front photos will show it; no end date is posted (Alamo notice Nov 23, read Nov 24).",
+            "The Alamo itself is free daily, 9 a.m. to 5:30 p.m., and closed Christmas Day."
           ],
           "observed_on": "2026-12-01",
           "sources": [
@@ -4004,6 +4125,10 @@
             {
               "label": "Scaffolding notice (Nov 23)",
               "url": "https://www.thealamo.org/alamo-trust/pressroom/the-alamo-church-remains-open-during-preservation-work"
+            },
+            {
+              "label": "Alamo hours (read Dec 15)",
+              "url": "https://thealamo.org/visit/visiting-tips"
             }
           ]
         },
@@ -4024,7 +4149,20 @@
               "until": "2026-11-27"
             },
             {
+              "text": "Craft Thursday at La Villita, Thu Dec 17, 6 to 8 p.m. (register first)",
+              "until": "2026-12-17"
+            },
+            {
+              "text": "Free Christmas concerts at Arneson River Theatre: Fri Dec 18, 6 to 8 p.m., and the TubaMeisters, Sat Dec 19, noon",
+              "until": "2026-12-19"
+            },
+            {
               "text": "Free photos with Holiday Elves at Market Square: Dec 5, 6 and 13, noon to 2 p.m.; Dec 19, noon to 3 p.m.",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Free photos with Holiday Elves at Market Square, Sat Dec 19, noon to 3 p.m.",
+              "from": "2026-12-14",
               "until": "2026-12-19"
             },
             {
@@ -4037,6 +4175,11 @@
             },
             {
               "text": "Painting in the Plaza at La Villita, Sun Dec 6 and Dec 20, 11 a.m. to 1 p.m.; registration opens a week before each date",
+              "until": "2026-12-06"
+            },
+            {
+              "text": "Painting in the Plaza at La Villita, Sun Dec 20, 11 a.m. to 1 p.m.; registration opens a week before",
+              "from": "2026-12-07",
               "until": "2026-12-20"
             },
             {
@@ -4044,7 +4187,7 @@
               "until": "2026-12-06"
             }
           ],
-          "extra": "Parking and food. City-owned parking is free after 5 p.m. on Thursdays.",
+          "extra": "Parking and food. City-owned parking is free after 5 p.m. on Thursdays, and the City Tower Garage is free on Sundays.",
           "watch": [
             {
               "text": "The tree lighting is the same night as the River Parade (free viewing area, paid seats optional), both around 6 p.m.",
@@ -4056,7 +4199,7 @@
             },
             "The city's release gives no age rules, stroller notes or VIA ride details."
           ],
-          "observed_on": "2026-11-26",
+          "observed_on": "2026-12-14",
           "sources": [
             {
               "label": "City of San Antonio holiday release (Nov 18)",
@@ -4095,6 +4238,11 @@
             },
             {
               "text": "Family-friendly holiday movies Dec 3, 10, 17 and 20 (no times posted)",
+              "until": "2026-12-10"
+            },
+            {
+              "text": "Family-friendly holiday movies Dec 17 and 20 (no times posted)",
+              "from": "2026-12-11",
               "until": "2026-12-20"
             }
           ],
@@ -4231,6 +4379,7 @@
           "cost_note": "Movies are free. Skating needs a ticket; no price is listed.",
           "kids": [
             "Outdoor Glice rink (Glice is a synthetic-ice brand); bring skates or rent on site",
+            "Skaters must be 3 or older",
             "Kids 7 and under need an adult skating with them; 12 and under need an adult on site",
             {
               "text": "Free movies include Elf Dec 20, The Grinch Dec 21, Rudolph Dec 23 and Frozen Dec 26",
@@ -4250,16 +4399,104 @@
               "text": "Free movies include Frozen Dec 26",
               "from": "2026-12-24",
               "until": "2026-12-26"
+            },
+            {
+              "text": "Christmas Eve: the rink closes at 7 p.m.; free film The Santa Clause 2 at 5 p.m.",
+              "until": "2026-12-24"
             }
           ],
           "extra": "Skating; book online to be sure of entry (walk-ups depend on rental skate sizes left); tickets are non-refundable.",
           "extra_stale": "Skating; book online to be sure of entry (walk-ups depend on rental skate sizes left); tickets are non-refundable.",
-          "watch": "Rink days vary: Thu to Sun 4 to 10 p.m. for Dec 1 to 18, then daily 11 a.m. to 10 p.m. to Jan 3. Closed New Year's Eve; closes 7 p.m. Christmas Eve. Some movies are not for little kids, so check the list.",
-          "observed_on": "2026-11-11",
+          "watch": [
+            {
+              "text": "Rink days vary: Thu to Sun 4 to 10 p.m. to Dec 18, then daily 11 a.m. to 10 p.m. to Jan 3.",
+              "until": "2026-12-18"
+            },
+            {
+              "text": "Rink open daily 11 a.m. to 10 p.m. to Jan 3.",
+              "from": "2026-12-19",
+              "until": "2027-01-03"
+            },
+            {
+              "text": "It closes at 7 p.m. Christmas Eve; the page doesn't name Christmas Day, so confirm.",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Closed New Year's Eve.",
+              "until": "2026-12-31"
+            },
+            "Some movies are not for little kids, so check the list."
+          ],
+          "observed_on": "2026-12-14",
           "sources": [
             {
               "label": "The Rock at La Cantera",
               "url": "https://therockatlacantera.com/holidays-at-the-rock/"
+            }
+          ]
+        },
+        {
+          "id": "pearl-ice-rink",
+          "name": "Pearl Ice Rink",
+          "place": "Pearl, 118 E. Grayson, north of downtown",
+          "dates": [
+            {
+              "text": "Nov 27, 2026 to Jan 31, 2027.",
+              "until": "2027-01-03"
+            },
+            {
+              "text": "To Dec 20: Mon to Fri 4 to 10 p.m., Sat from 10 a.m., Sun 11 a.m. to 9 p.m.",
+              "until": "2026-12-20"
+            },
+            {
+              "text": "Dec 21 to Jan 4: Mon to Sat 10 a.m. to 10 p.m., Sun 11 a.m. to 9 p.m.",
+              "until": "2027-01-03"
+            },
+            {
+              "text": "Dec 24: 11 a.m. to 7 p.m.",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "Dec 25: 11 a.m. to 4 p.m.",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Dec 31 and Jan 1: 11 a.m. to 7 p.m.",
+              "until": "2027-01-01"
+            }
+          ],
+          "start_on": "2026-11-27",
+          "end_on": "2027-01-03",
+          "table_when": "Daily, Nov 27 to Jan 31",
+          "cost_low": 80,
+          "cost_high": 80,
+          "cost_basis": "$20 each, skates included, plus tax",
+          "table_cost_note": "plus tax; skates included",
+          "cost_priced": "$20 a person plus tax, with a 75-minute skate rental.",
+          "kids": [
+            "Outdoor skating, with 75 minutes of skate rental in the ticket",
+            {
+              "text": "Open Christmas Eve and Christmas Day",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Santa photos at Pearl, listed as free: Wed Dec 16, 3 to 5 p.m., and Thu Dec 17, 11 a.m. to 1 p.m.",
+              "until": "2026-12-17"
+            }
+          ],
+          "extra": "Tax. Parking: the rink page gives no price.",
+          "extra_stale": "Tax. Parking: the rink page gives no price.",
+          "cost_note": "No child price is listed, so we count 4 full tickets.",
+          "watch": "The page lists no minimum age, smallest skate size or skate aids. With a 4-year-old, ask before you buy.",
+          "observed_on": "2026-12-15",
+          "sources": [
+            {
+              "label": "Pearl Ice Rink (read Dec 15)",
+              "url": "https://atpearl.com/events/pearl-ice-rink-26/"
+            },
+            {
+              "label": "Pearl events, Santa photos (read Dec 15)",
+              "url": "https://atpearl.com/events/"
             }
           ]
         },
@@ -4315,44 +4552,83 @@
           "start_on": "2026-11-14",
           "end_on": "2027-01-03",
           "table_when": "Nov 14 to Jan 3, from sundown",
-          "cost_low": 32,
-          "cost_high": 32,
-          "cost_from": true,
-          "cost_basis": "zoo tickets \"as low as\" $8 each, ages 3 and up; your night may cost more",
-          "cost_read": "price checked Nov 11",
-          "table_cost_note": "zoo admission; lights included",
-          "kids": [
-            "Zoo Lights is included with zoo admission; kids 2 and under get in free",
-            "A 129-foot Christmas tree at Congo Falls and a tunnel of lights in Gumdrop Grove",
+          "cost_low": 108,
+          "cost_high": 142,
+          "cost_basis": "$30 to $40 adults, $24 to $31 kids 3 to 11; price varies by day",
+          "cost_read": "price checked Dec 15",
+          "table_cost_note": [
             {
-              "text": "Santa photos every day Nov 14 to Dec 24, evenings until 8 or 9 p.m. (Dec 24 until 5 p.m.); no photo price listed",
+              "text": "lights included; ≈ $32 on Christmas Day",
               "until": "2026-12-24"
             },
             {
-              "text": "Community Locals Days (Dec 4 and 25) list $8 admission; other days may cost more",
-              "observed_on": "2026-11-09",
-              "stale": "Community Locals Days with special admission (see the zoo's event calendar): Dec 4 and 25",
+              "text": "Christmas Day only",
+              "from": "2026-12-25",
               "until": "2026-12-25"
             },
             {
-              "text": "Daytime, not lights: Tiny Tot Tuesday for ages 0 to 3, Dec 1, 10 a.m. to 2 p.m.",
-              "until": "2026-12-01"
+              "text": "lights included",
+              "from": "2026-12-26",
+              "until": "2027-01-03"
             }
           ],
-          "extra": "Breakfast with Santa needs its own ticket plus admission; no price listed.",
-          "cost_note": "The zoo says Zoo Lights is included in standard admission and always free for members. The price page lists adult, child (3 to 11), senior and military tickets each \"as low as\" one price and does not say which dates cost more or whether fees apply; check your night before you go. Locals Day ticket rules are on the zoo's event calendar.",
-          "watch": "The Zoo Lights page lists no closing time; check the zoo's hours for your night. Park in the zoo garage or the lot by the Train Depot; the zoo's price page lists the garage as free during zoo business hours (read Nov 11) but gives no garage hours for evenings.",
-          "observed_on": "2026-11-11",
-          "sources": [
+          "kids": [
+            "Zoo Lights is included with zoo admission; kids 2 and under get in free",
             {
-              "label": "Zoo Lights page (read Nov 9)",
-              "url": "https://sazoo.org/zoolights-2/"
+              "text": "Christmas Day, 11 a.m. to 9 p.m.: $8 a person, called Community Locals Day. The listing names no residency rule; buy online",
+              "stale": "Christmas Day, 11 a.m. to 9 p.m.: a Community Locals Day with a special price",
+              "until": "2026-12-25"
+            },
+            "A 129-foot Christmas tree at Congo Falls and a tunnel of lights in Gumdrop Grove",
+            {
+              "text": "Santa photos daily to Dec 24, evenings until 8 or 9 p.m. (Dec 24 until 5 p.m.); no photo price listed",
+              "until": "2026-12-24"
             },
             {
-              "label": "Zoo prices and parking",
-              "url": "https://sazoo.org/visit/"
+              "text": "Community Locals Nights are listed to Dec 17, with the same low price on select dates",
+              "until": "2026-12-17"
             }
-          ]
+          ],
+          "extra": "Breakfast with Santa needs its own ticket plus admission; no price listed. Stroller rental $16.25 single, $19.50 double, plus tax; you can bring your own.",
+          "cost_note": "Zoo Lights is included in standard admission and free for members. The zoo doesn't say which dates cost more, so check yours before you go.",
+          "watch": "Lights come on at sundown; outside Christmas Day we saw no Zoo Lights closing time or Christmas Eve evening hours. The zoo garage is free during zoo business hours.",
+          "observed_on": "2026-12-15",
+          "sources": [
+            {
+              "label": "Zoo Lights (read Dec 15)",
+              "url": "https://sazoo.org/zoolights-2-2/"
+            },
+            {
+              "label": "Christmas Day listing (read Dec 15)",
+              "url": "https://sazoo.org/sitewrench-calendar/san-antonio-zoo/?swwpc_calendar_id=839&swwpc_event_id=6531902&swwpc_event_date=2026-12-25"
+            },
+            {
+              "label": "Zoo FAQ, prices and strollers (read Dec 15)",
+              "url": "https://sazoo.org/zoo-faqs/"
+            },
+            {
+              "label": "Santa hours (read Nov 9)",
+              "url": "https://sazoo.org/zoolights-2/"
+            }
+          ],
+          "cost_priced": "Regular days: $30 to $40 ages 12 and up, $24 to $31 ages 3 to 11.",
+          "cost_steps": [
+            {
+              "from": "2026-12-25",
+              "cost_low": 32,
+              "cost_high": 32,
+              "cost_basis": "$8 each on Christmas Day, a Community Locals Day",
+              "cost_priced": "Christmas Day: $8 a person, sold online."
+            },
+            {
+              "from": "2026-12-26",
+              "cost_low": 108,
+              "cost_high": 142,
+              "cost_basis": "$30 to $40 adults, $24 to $31 kids 3 to 11; price varies by day",
+              "cost_priced": "Regular days: $30 to $40 ages 12 and up, $24 to $31 ages 3 to 11."
+            }
+          ],
+          "extra_stale": "Breakfast with Santa needs its own ticket plus admission. Stroller rental is extra; you can bring your own."
         },
         {
           "id": "illuminate",
@@ -4364,7 +4640,7 @@
               "until": "2026-12-11"
             },
             {
-              "text": "Nov 20, 2026 to Jan 10, 2027; timed entry 5:30 to 9 p.m.",
+              "text": "Nov 20, 2026 to Jan 10, 2027; timed entry 5:30 to 9 p.m.; closed Christmas Day and New Year's Day",
               "until": "2027-01-10",
               "from": "2026-12-12"
             }
@@ -4376,14 +4652,20 @@
           "cost_low": 126,
           "cost_high": 126,
           "cost_basis": "$32.99 adult, $29.99 child, with the $3 fee each",
-          "cost_read": "price checked Dec 3",
-          "cost_priced": "Adult $29.99, child 3 to 12 $26.99, plus $3 fee each.",
+          "cost_read": "price checked Dec 15",
+          "cost_priced": "Bought ahead: adult $29.99, child 3 to 13 $26.99, plus $3 fee each. Same-day tickets cost $5 more each.",
           "kids": [
             "Glowing light trail with handcrafted lanterns",
             "Strollers allowed; under 3 need no ticket",
             {
               "text": "Family Night stations: cider sachets and nature ornaments",
               "until": "2026-12-11"
+            },
+            {
+              "text": "Meet Santa on Mon Dec 21 with a $35 family pass",
+              "stale": "Meet Santa on Mon Dec 21 with a family pass",
+              "until": "2026-12-21",
+              "observed_on": "2026-12-15"
             }
           ],
           "extra": "Parking: $20 pass bought ahead, or free on Old Austin Rd. until full.",
@@ -4394,25 +4676,71 @@
               "until": "2026-12-11"
             },
             {
-              "text": "Timed tickets.",
+              "text": "Timed tickets, no refunds.",
               "until": "2027-01-10",
               "from": "2026-12-12"
             }
           ],
-          "watch": "Pick an early slot for small kids.",
+          "watch": "Pick an early slot for small kids, and buy before the day. The ticket page doesn't mention Christmas Eve, so check that night's slots.",
           "observed_on": "2026-11-04",
           "sources": [
             {
-              "label": "Garden: Illuminate (read Dec 3)",
+              "label": "Garden: Illuminate (read Dec 15)",
               "url": "https://sabgtx.org/exhibition/illuminate/"
+            },
+            {
+              "label": "Illuminate tickets and closed days (read Dec 15)",
+              "url": "https://sabg.ticketapp.org/portal/pid/3/product/975"
             },
             {
               "label": "Family Night (read Nov 4)",
               "url": "https://sabgtx.org/event/family-night-at-illuminate/"
             }
           ],
-          "price_observed_on": "2026-12-03",
-          "extra_observed_on": "2026-12-03"
+          "price_observed_on": "2026-12-15",
+          "extra_observed_on": "2026-12-15"
+        },
+        {
+          "id": "light-park",
+          "name": "The Light Park (drive-through lights)",
+          "place": "Wolff Stadium, 5757 US-90, west side",
+          "dates": [
+            {
+              "text": "Nightly to Jan 3, 5:30 to 10 p.m.; to 11 p.m. Dec 18 to 26, which takes in Christmas Eve and Christmas Day",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "Nightly to Jan 3, 5:30 to 10 p.m.",
+              "from": "2026-12-27",
+              "until": "2027-01-03"
+            }
+          ],
+          "start_on": "2026-11-06",
+          "end_on": "2027-01-03",
+          "table_when": "Nightly, Nov 6 to Jan 3",
+          "free": false,
+          "figure_note_priced": "one ticket per car; a local guide's price is in the ticket details",
+          "cost_priced": "San Antonio Things To Do, a local guide, lists $39.99 to $49.99 a car for Dec 18 to Jan 3.",
+          "kids": [
+            "A mile of lights you watch from your own car, about 3 mph",
+            "The park says 30 to 40 minutes on a weeknight with the line, 60 to 90 on weekends and in Christmas week"
+          ],
+          "extra": "Taxes and fees at checkout.",
+          "extra_stale": "Taxes and fees at checkout.",
+          "cost_note": "One ticket covers everyone in the car. Monday to Thursday costs less; the park shows its price only at checkout. No refunds unless it closes on your date.",
+          "watch": "It can close for severe weather; the park emails ticket holders if a night is called off.",
+          "observed_on": "2026-12-14",
+          "price_observed_on": "2026-12-15",
+          "sources": [
+            {
+              "label": "The Light Park San Antonio (read Dec 14)",
+              "url": "https://www.thelightpark.com/locations/san-antonio-texas"
+            },
+            {
+              "label": "San Antonio Things To Do, third-party price (read Dec 15)",
+              "url": "https://www.sanantoniothingstodo.com/top-weekend-events-in-san-antonio-december-18-december-20-2026/"
+            }
+          ]
         },
         {
           "id": "jw-ice",
@@ -4455,9 +4783,16 @@
             {
               "label": "Tickets",
               "url": "https://tickets.jwhillcountry.com/eventperformances.asp?evt=29"
+            },
+            {
+              "label": "Texas Public Radio list, news price (Nov 26)",
+              "url": "https://www.tpr.org/text/arts-culture/2026-11-26/ready-to-get-the-2026-holiday-started-heres-a-list-of-events-in-san-antonio"
             }
           ],
-          "extra_label": "Costs"
+          "extra_label": "Costs",
+          "figure_note_priced": "a news report's starting price is in the ticket details",
+          "cost_priced": "Texas Public Radio's Nov 26 list has ice! tickets from $18; we couldn't read the resort's own price.",
+          "price_observed_on": "2026-11-26"
         },
         {
           "id": "six-flags",
@@ -4471,7 +4806,7 @@
           "cost_high": 140,
           "cost_from": true,
           "cost_basis": "from as low as $35 each online, no child price",
-          "cost_read": "price checked Dec 3",
+          "cost_read": "price checked Dec 15",
           "cost_priced": "As low as $35 each, online only.",
           "kids": [
             "Looney Tunes holiday songs, a tree lighting and The Majesty of Christmas show",
@@ -4479,16 +4814,16 @@
           ],
           "extra": "Processing fee up to $9.99 and tax; parking is sold separately, price not on the ticket page.",
           "extra_stale": "Processing fee, tax and parking; check live.",
-          "cost_note": "Included with a park ticket on select dates; 2027 Silver, Gold and Prestige passes include it.",
-          "watch": "Hours aren't on the event page; check the park calendar. The ticket page shows no child or toddler price, so we count 4 tickets; check the age rule when you buy. Santa photo packages, food and some holiday experiences cost extra.",
-          "observed_on": "2026-12-03",
+          "cost_note": "Included with a park ticket on select dates; 2027 Silver, Gold and Prestige passes include it. Grandparents 65 and over get in free with ID if they first visit by Jan 4, 2027.",
+          "watch": "We couldn't load the park's hours calendar, so check your date, Christmas Eve and Day above all. The ticket page shows no child or toddler price, so we count 4 tickets; check the age rule when you buy. Santa photo packages, food and some holiday experiences cost extra.",
+          "observed_on": "2026-12-15",
           "sources": [
             {
-              "label": "Six Flags Fiesta Texas: event (read Dec 3)",
+              "label": "Six Flags Fiesta Texas: event (read Dec 15)",
               "url": "https://www.sixflags.com/fiestatexas/events/holiday-in-the-park"
             },
             {
-              "label": "Daily tickets (read Dec 3)",
+              "label": "Daily tickets (read Dec 15)",
               "url": "https://www.sixflags.com/fiestatexas/daily-tickets"
             }
           ]
@@ -4550,26 +4885,46 @@
           "id": "caverns",
           "name": "Christmas at the Caverns",
           "place": "Natural Bridge Caverns, outside the city",
-          "dates": "Select nights Dec 5 to 23, 2026; nightly hours not posted yet",
+          "dates": [
+            {
+              "text": "Select nights Dec 5 to 23, 2026",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Nightly Dec 18 to 23, 2026, about 4:30 to 9 p.m.; lights and Santa from 6 p.m.",
+              "from": "2026-12-14",
+              "until": "2026-12-23"
+            }
+          ],
           "start_on": "2026-12-05",
           "end_on": "2026-12-23",
-          "table_when": "Select nights Dec 5 to 23",
+          "table_when": [
+            {
+              "text": "Select nights Dec 5 to 23",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Nightly Dec 18 to 23",
+              "from": "2026-12-14",
+              "until": "2026-12-23"
+            }
+          ],
           "cost_low": 92,
           "cost_high": 92,
           "cost_basis": "general admission, $26.99 adult, $18.99 child 3 to 11",
-          "cost_read": "price checked Nov 11",
-          "table_cost_note": "general admission; kids' skating included",
+          "cost_read": "price checked Dec 14",
+          "table_cost_note": "plus $10 parking; kids' skating included",
           "kids": [
             "Trail of Lights, a reindeer maze and a campfire",
             "Visits with Santa and storytime with Mrs. Claus",
-            "Skating free for ages 3 to 11 with any Christmas ticket"
+            "Synthetic-ice skating comes with the ticket, 5:30 to 9 p.m."
           ],
-          "extra": "Caroling tour or Twisted Trails: buy Admission Plus instead, $39.99 to $42.99 adult, $29.99 child ($13 to $16 more an adult, $11 a child). Parking: no price posted for the event.",
-          "extra_stale": "Caroling tour and Twisted Trails are add-ons, and parking.",
-          "cost_priced": "General admission $26.99 adult, $18.99 child 3 to 11; Jingle All the Way, with both add-ons, $49.99 adult, $37.99 child. Buying online ahead saves $2 a ticket, the caverns say; they don't say if these prices already include it.",
-          "cost_note": "General admission covers skating, the maze, the Trail of Lights, the campfire, Mrs. Claus storytime and Santa. Jingle All the Way adds both the caroling tour and Twisted Trails. No fees or parking price are listed.",
-          "watch": "Caroling tours and other timed experiences often sell out, the caverns say. Check the drive from your hotel; it's outside the city.",
-          "observed_on": "2026-11-11",
+          "extra": "Parking $10, paid on site. Caroling tour or Twisted Trails needs a bigger ticket: $39.99 to $42.99 adult, $29.99 child.",
+          "extra_stale": "Parking, and the caroling tour and Twisted Trails add-ons.",
+          "cost_priced": "General admission $26.99 adult, $18.99 child 3 to 11; Jingle All the Way, with both add-ons, $49.99 adult, $37.99 child.",
+          "cost_note": "General admission covers skating, the maze, the Trail of Lights, the campfire, Mrs. Claus storytime and Santa.",
+          "watch": "It ends Dec 23, so it isn't a Christmas Eve plan. The caroling tour runs only 4:30 to 6:30 p.m. Check the drive from your hotel; it's outside the city.",
+          "observed_on": "2026-12-14",
           "sources": [
             {
               "label": "Natural Bridge Caverns Christmas page",
@@ -4731,7 +5086,7 @@
           "extra_label": "Parking",
           "extra": "The theater suggests the Hemisfair Garage (entrance off Cesar Chavez on Hemisfair Blvd); no price on its page, and rates change on event days. A VIVA bus stops outside.",
           "cost_note": "No refunds; date exchanges cost a fee.",
-          "watch": "The theater doesn't say if the 4-Pack works on every Grinch date. Its calendar page still shows lower prices from an older season; we used the 2026-27 ticket options page.",
+          "watch": "The theater doesn't say if the 4-Pack works on every Grinch date. Its show page gives no daily showtimes, Christmas Eve included.",
           "observed_on": "2026-11-19",
           "sources": [
             {
@@ -4739,7 +5094,7 @@
               "url": "https://www.magiktheatre.org/howthegrinchstolechristmas/"
             },
             {
-              "label": "Magik Theatre ticket options",
+              "label": "Magik Theatre ticket options (read Dec 15)",
               "url": "https://www.magiktheatre.org/ticket-options/"
             },
             {
@@ -4747,9 +5102,11 @@
               "url": "https://www.magiktheatre.org/plan-your-visit/parking-and-directions/"
             }
           ],
-          "cost_priced": "Single seats $30 adults, $25 kids 2 to 17, or a Family 4-Pack at $92, all plus fees and tax, per the theater's 2026-27 ticket options page.",
+          "cost_priced": "Single seats $30 adults, $25 kids 2 to 17, or a Family 4-Pack at $92, all plus fees and tax, per the theater's 2026-27 ticket options page. Shows at Beethoven Hall add a $1.50 city fee per ticket.",
           "sensory_until": "2026-12-05",
-          "table_cost_note": "plus fees and tax"
+          "table_cost_note": "plus fees and tax",
+          "price_observed_on": "2026-12-15",
+          "cost_read": "price checked Dec 15"
         },
         {
           "id": "pastorela-folklorica",
