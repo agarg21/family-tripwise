@@ -932,13 +932,13 @@
         "adult": "$125",
         "kid": "$102",
         "kid_ages": "6–18",
-        "young": "from $50",
+        "young": "$50",
         "young_ages": "5 and under",
-        "when": "Weekend day ticket bought online ahead (Fri–Sun), before 6% tax; age 5 and under is the midweek price",
+        "when": "Weekend day ticket bought online ahead (Fri–Sun), before 6% tax; the 5-and-under price is midweek",
         "other": "Midweek $105 adult, $83 kid, $50 age 5 and under; holidays $129 adult. The window costs more: $145 adult, $122 kid on a weekend.",
         "note": "Regular-season prices. Until more terrain opens, Jay Peak's ticket page lists early-season tickets at $99 adult, $79 junior and $50 age 5 and under.",
         "short": "Weekend, bought online ahead, before 6% tax",
-        "young_label": "5 and under"
+        "young_label": "5 and under, midweek"
       },
       "prices_read": "2026-12-13"
     },
