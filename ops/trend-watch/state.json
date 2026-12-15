@@ -41,24 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "lc4c99b5625e1": "2026-12-15T18:00Z",
-    "t0e89c9eeb9d9": "2026-12-15T18:00Z",
-    "lda6ffa69cefa": "2026-12-15T18:00Z",
-    "t82a39c3c6fea": "2026-12-15T18:00Z",
-    "l4cef7a7e4db0": "2026-12-15T18:00Z",
-    "tf5b1f3dd576d": "2026-12-15T18:00Z",
-    "l34fba05004bc": "2026-12-15T18:00Z",
-    "t8b8bc422ab63": "2026-12-15T18:00Z",
-    "lcd033d639e37": "2026-12-15T18:00Z",
-    "tbf68266f17fd": "2026-12-15T18:00Z",
-    "lfb8644e6733a": "2026-12-15T18:00Z",
-    "tab5b5ecc4386": "2026-12-15T18:00Z",
-    "l167301178a5b": "2026-12-15T18:00Z",
-    "tf6197e4ad4a0": "2026-12-15T18:00Z",
-    "l4f133bc247be": "2026-12-15T18:00Z",
-    "t5447d40c9ef6": "2026-12-15T18:00Z",
-    "l6d04b599abd5": "2026-12-15T18:00Z",
-    "t93b3f5426a6b": "2026-12-15T18:00Z",
     "ld742445e1e38": "2026-12-15T19:00Z",
     "tdfe1578da238": "2026-12-15T19:00Z",
     "lc95559daef89": "2026-12-15T19:00Z",
@@ -436,9 +418,23 @@
     "leab0623448dd": "2026-12-20T16:00Z",
     "t2126c536e261": "2026-12-20T16:00Z",
     "l6e1fa352b5f8": "2026-12-20T16:00Z",
-    "tcc62c546da93": "2026-12-20T16:00Z"
+    "tcc62c546da93": "2026-12-20T16:00Z",
+    "l0ab219b9f502": "2026-12-20T18:00Z",
+    "tabf38145dc03": "2026-12-20T18:00Z",
+    "ld4e7778a5bc8": "2026-12-20T18:00Z",
+    "tcc5efeeeb850": "2026-12-20T18:00Z",
+    "ld13931bff15f": "2026-12-20T18:00Z",
+    "t633471b2b274": "2026-12-20T18:00Z",
+    "l4f133bc247be": "2026-12-20T18:00Z",
+    "t5447d40c9ef6": "2026-12-20T18:00Z",
+    "lc4fa1c5d755d": "2026-12-20T18:00Z",
+    "tef099c7747f5": "2026-12-20T18:00Z"
   },
   "recent": [
+    {"k":"d4e7778a5bc8","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/central-florida-zoo-botanical-gardens-extends-asian-lantern-festival-through-feb-14/3FFPEWKMVRASVJJDCPKK4YTR3E/","h":"Central Florida Zoo & Botanical Gardens extends Asian Lantern Festival through Feb. 14","p":"2026-12-15T17:21Z","fs":"2026-12-15T18:04Z","t":"2026-12-15T17:21Z","s":8,"g":{"fit":["city:Orlando","topic:zoo,festival"],"novelty":["new","published<24h"],"actionable":["date:feb. 14","place:central florida zoo"]},"e":["central florida zoo","botanical gardens"],"f":"t-f9038e2dce","pr":"normal"},
+    {"k":"c4fa1c5d755d","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/food-drink/flavor/these-eight-san-antonio-restaurants-are-serving-up-christmas-feasts/","h":"These eight San Antonio restaurants are serving up Christmas feasts","p":"2026-12-15T17:14Z","fs":"2026-12-15T18:04Z","t":"2026-12-15T17:14Z","s":7,"g":{"fit":["city:San Antonio","topic:christmas,holiday"],"novelty":["first","published<24h"],"actionable":["date:christmas eve"]},"f":"t-7a354f732d","pr":"normal"},
+    {"k":"d13931bff15f","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/15/parents-plan-rally-outside-northside-isd-office-before-board-meeting/","h":"Parents plan rally outside Northside ISD office before board meeting","p":"2026-12-15T16:55Z","fs":"2026-12-15T18:04Z","t":"2026-12-15T16:55Z","s":4,"g":{"fit":["city:San Antonio (local outlet)","family:parents"],"novelty":["published<24h"],"actionable":["date:tonight"]}},
+    {"k":"0ab219b9f502","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/north-americas-largest-saltwater-float-pool-nordic-spa-nyc/","h":"North America's largest saltwater float pool is hidden inside a Nordic spa village 90 minutes from NYC — with the count…","p":"2026-12-15T16:14Z","fs":"2026-12-15T18:04Z","t":"2026-12-15T16:14Z","s":4,"g":{"fit":["city:New York City","topic:holidays"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"7396a0cacd7a","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/amc-theatres-food-and-drink-deals-nyc/","h":"AMC Theatres® is upgrading movie night for New Yorkers with 50% off large popcorn on every single visit and a brand-new…","p":"2026-12-15T15:40Z","fs":"2026-12-15T16:04Z","t":"2026-12-15T15:40Z","s":7,"g":{"fit":["city:New York City","family:family"],"novelty":["new","first","published<24h"],"actionable":["price:$2"]},"f":"t-f47033a66e","pr":"normal"},
     {"k":"eab0623448dd","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/kellys-homemade-ice-cream-orlando-ballets-nutcracker/74708718","h":"Kelly's Homemade Ice Cream creates holiday flavors inspired by Orlando Ballet's 'Nutcracker'","p":"2026-12-15T15:34Z","fs":"2026-12-15T16:04Z","t":"2026-12-15T15:34Z","s":4,"g":{"fit":["city:Orlando","topic:holiday,nutcracker,snow"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"6e1fa352b5f8","c":"Washington DC","o":"secretdc.com","n":"Secret DC","u":"https://secretdc.com/amc-theatres-food-and-drink-deals-dc/","h":"AMC Theatres® is offering D.C. moviegoers 50% off large popcorn on every single visit, plus a brand-new $29.99 family s…","p":"2026-12-15T15:10Z","fs":"2026-12-15T16:04Z","t":"2026-12-15T15:10Z","s":7,"g":{"fit":["city:Washington DC","family:family"],"novelty":["new","first","published<24h"],"actionable":["price:$2"]},"f":"t-dfb09b9231","pr":"normal"},
@@ -466,9 +462,6 @@
     {"k":"582df0af12a6","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/free-things-to-do-at-macys-herald-square/","h":"All the free festive things to do, workshops & events at Macy's Herald Square this holiday season, with dates for your…","p":"2026-12-14T23:14Z","fs":"2026-12-15T00:04Z","t":"2026-12-14T23:14Z","s":5,"g":{"fit":["city:New York City (local outlet)","topic:holiday,santa"],"novelty":["published<24h"],"actionable":["place:macy's herald square","price:free"]},"b":["packed"],"e":["macy's herald square"],"f":"t-dfbf319ec8","pr":"normal"},
     {"k":"41837e0506f1","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/download-the-kens-5-app-for-free-live-tv-podcasts-and-more-on-your-smart-tv-this-holiday-season/273-7b2eac5e-9171-44da-a65d-d44d776b15c3","h":"Download the KENS 5 app for free live TV, podcasts, and more on your smart TV this holiday season","p":"2026-12-14T22:25Z","fs":"2026-12-14T23:04Z","t":"2026-12-14T22:25Z","s":4,"g":{"fit":["city:San Antonio (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":["price:free"]}},
     {"k":"7b235994855d","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/child-like-sex-doll-possession-medina-county-texas-arizona-james-william-clark/273-d293bff1-3ce9-41af-944c-baef4b6988cd","h":"Almost a dozen child-like sex dolls found in possession of registered sex offender living in Medina County, officials s…","p":"2026-12-14T22:13Z","fs":"2026-12-14T23:04Z","t":"2026-12-14T22:13Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","family:child"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"246a5de79025","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego/coastal-christmas-del-mar-fairgrounds/","h":"Holiday attraction featuring 'Christmas on the coast' opens in Del Mar","p":"2026-12-14T22:05Z","fs":"2026-12-14T23:04Z","t":"2026-12-14T22:05Z","s":9,"g":{"fit":["city:San Diego","family:kids'","topic:holiday,christmas,lights"],"novelty":["opens","returning","published<24h"],"actionable":["place:spectacular"]},"e":["spectacular"],"f":"t-7a1792623b","pr":"normal"},
-    {"k":"e78793f8ae3f","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/news/police/howard-university-student-recovering-after-being-hit-by-car-in-northwest-dc/65-1e8cdd17-1f3b-4f19-bdc6-a132a4ea948c","h":"'He's gonna have to have another procedure' | Howard University student recovering after being hit by car in Northwest…","p":"2026-12-14T21:53Z","fs":"2026-12-14T22:04Z","t":"2026-12-14T21:53Z","s":3,"g":{"fit":["city:Washington DC (local outlet)","family:family"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"83464a2c5332","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/best-nyc-new-years-eve-parties-2027/","h":"The best NYC New Year's Eve parties of 2027, from rooftop open bars to free fireworks in Prospect Park","p":"2026-12-14T21:43Z","fs":"2026-12-14T22:04Z","t":"2026-12-14T21:43Z","s":9,"g":{"fit":["city:New York City","topic:new year's eve,fireworks"],"novelty":["new","first","published<24h"],"actionable":["date:new year's eve","place:prospect park","price:free"]},"e":["prospect park"],"f":"t-e32f1ed993","pr":"normal"},
-    {"k":"20062a6bdd2d","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/scenic-winter-train-nyc-to-cannonball-factory-holiday-market-amtrak/","h":"For $33, a scenic winter train from NYC takes you to the Hudson Valley's 'most highly attended' holiday market — inside…","p":"2026-12-14T21:21Z","fs":"2026-12-14T22:04Z","t":"2026-12-14T21:21Z","s":7,"g":{"fit":["city:New York City","topic:holiday market,free entry"],"novelty":["2026","published<24h"],"actionable":["price:$3"]},"f":"t-f9d39f7b4d","pr":"normal"}
+    {"k":"246a5de79025","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego/coastal-christmas-del-mar-fairgrounds/","h":"Holiday attraction featuring 'Christmas on the coast' opens in Del Mar","p":"2026-12-14T22:05Z","fs":"2026-12-14T23:04Z","t":"2026-12-14T22:05Z","s":9,"g":{"fit":["city:San Diego","family:kids'","topic:holiday,christmas,lights"],"novelty":["opens","returning","published<24h"],"actionable":["place:spectacular"]},"e":["spectacular"],"f":"t-7a1792623b","pr":"normal"}
   ]
 }
