@@ -2102,7 +2102,20 @@
               "text": "Tree lighting Sun Nov 29, 6:30 to 9 p.m.; stilt walkers 6 to 8 p.m. and Santa's Workshop from 7:30 p.m.",
               "until": "2026-11-29"
             },
-            "Visit Santa in his Workshop and Mrs. Claus in her bakery; nightly \"snow\" flurries and a 30-foot tree",
+            {
+              "text": "Visit Santa in his Workshop and Mrs. Claus in her bakery; nightly \"snow\" flurries and a 30-foot tree",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Santa's Workshop and Mrs. Claus's bakery (no Workshop date left says \"with Santa\", so ask first); nightly \"snow\" flurries and a 30-foot tree",
+              "from": "2026-12-14",
+              "until": "2026-12-20"
+            },
+            {
+              "text": "Nightly \"snow\" flurries and a 30-foot tree",
+              "from": "2026-12-21",
+              "until": "2026-12-21"
+            },
             {
               "text": "Outdoor movies 7 to 9 p.m. (no price listed): The Polar Express Dec 6, The Grinch Dec 13 (Grinch visit 1 to 5 p.m.), A Christmas Carol Dec 20",
               "until": "2026-12-06"
@@ -2515,7 +2528,7 @@
           "cost_low": 136,
           "cost_high": 136,
           "cost_from": true,
-          "cost_basis": "from $35 adults, $33 ages 4 to 12, fees included; 3 and under free",
+          "cost_basis": "lowest price, for entry from 8:15 p.m. on value nights (read Dec 3): $35 adults, $33 ages 4 to 12, fees included; earlier costs more; 3 and under free",
           "kids": [
             "Walk-through light trail, about 3/4 mile",
             "Age 3 and under free",
@@ -2524,7 +2537,7 @@
           "extra": "Valet parking $49 plus tax, bought online ahead. Off-site parking with a shuttle is free.",
           "extra_stale": "Valet parking must be prepaid online. Off-site parking with a shuttle is free.",
           "cost_note": "Prices vary by night and entry time. Entry closes 5 minutes after your time slot.",
-          "cost_priced": "Adults from $35, children 4 to 12 from $33; a Family 4-Pack from $266.",
+          "cost_priced": "Adults from $35, children 4 to 12 from $33. A Family 4-Pack starts at $266, more than 4 single tickets at the lowest price; check what it adds.",
           "watch": [
             "Everyone must leave by 11 p.m. It runs in rain unless the weather is extreme.",
             {
@@ -2929,7 +2942,14 @@
           "table_when": "Select nights to Feb 14",
           "sensory_until": "2027-02-03",
           "kids": [
-            "Sensory-friendly nights Tue Jan 12, 5:30 to 8:30 p.m., and Wed Feb 3 (no time read)",
+            {
+              "text": "Sensory-friendly night Tue Jan 12, 5:30 to 8:30 p.m.",
+              "until": "2027-01-12"
+            },
+            {
+              "text": "Sensory-friendly night Wed Feb 3 (no time read)",
+              "until": "2027-02-03"
+            },
             "3/4-mile path, about 1 to 1½ hours (read Nov 4)"
           ],
           "extra": "Parking is free, the zoo says.",
@@ -2961,6 +2981,10 @@
             {
               "label": "WFTV: added nights to Feb 14 (news report, Dec 15)",
               "url": "https://www.wftv.com/news/local/central-florida-zoo-botanical-gardens-extends-asian-lantern-festival-through-feb-14/3FFPEWKMVRASVJJDCPKK4YTR3E/"
+            },
+            {
+              "label": "ClickOrlando: adults-only and sensory nights (news report, Dec 15)",
+              "url": "https://www.clickorlando.com/news/local/2026/12/15/central-florida-zoo-extends-asian-lantern-festival-after-historic-flooding/"
             }
           ],
           "cost_low": 90,
@@ -2970,7 +2994,7 @@
           "extra_label": "Getting there",
           "paused": {
             "from": "2026-12-15",
-            "reason": "Zoo closed by flooding since Nov 23, no reopening date (zoo home page modified Dec 14, flood FAQ and Dec 9 release, read Dec 15). Re-read the zoo's notice, dates and ticket page before removing."
+            "reason": "Zoo closed by flooding since Nov 23, no reopening date (zoo home page modified Dec 14, flood FAQ and Dec 9 release, read Dec 15). Re-read the zoo's notice, dates and ticket page before removing. If it reopens before Christmas, restore: closed Dec 24 and 25 (dates and christmas_days), Santa photo nights Dec 20-23, Dec 31 family countdowns (git history, b027b228)."
           }
         },
         {
@@ -3626,7 +3650,8 @@
           "going to LEGOLAND Florida more than once, compared with day tickets"
         ]
       ],
-      "answer_free_limit": 3
+      "answer_free_limit": 3,
+      "news_limit": 3
     },
     "san-antonio": {
       "place": "San Antonio",

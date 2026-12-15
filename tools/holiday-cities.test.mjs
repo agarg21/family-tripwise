@@ -89,13 +89,13 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   // Dec 14 read stay fresh to their last day; Wekiva's Nov 26 lines leave with its card after Dec 21; the Magic Show (Dec 6) ends Jan 2;
   // LEGOLAND Florida's $69 offer (read Dec 7) hides after Jan 3.
   const dec21 = holidayCityPage("orlando", data, "2026-12-21").match(/<main[\s\S]*<\/main>/)[0];
-  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$10", "$11", "$124", "$128", "$129", "$136", "$140", "$15", "$16", "$19.99", "$200", "$26.99", "$266.", "$276", "$280", "$3", "$30.99", "$33", "$35", "$35,", "$36.99", "$360", "$38", "$44", "$49", "$49.99", "$5", "$51", "$516", "$55", "$69", "$69.99", "$7", "$85", "$89.99"]);
+  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$10", "$11", "$124", "$128", "$129", "$136", "$140", "$15", "$16", "$19.99", "$200", "$26.99", "$266,", "$276", "$280", "$3", "$30.99", "$33", "$33.", "$35", "$35,", "$36.99", "$360", "$38", "$44", "$49", "$49.99", "$5", "$51", "$516", "$55", "$69", "$69.99", "$7", "$85", "$89.99"]);
   // Wekiva Island: the admission fee has no stated unit, so it stays in Ticket details and the figure says Check live.
   const wek = holidayCityPage("orlando", data, "2026-11-26");
   assert.match(wek, /\$5 admission fee but doesn&#39;t say if it is per person or per car/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-12-22"), /wekiva/);
-  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$10", "$124", "$128", "$129", "$136", "$140", "$15", "$19.99", "$200", "$266.", "$276", "$280", "$3", "$30.99", "$33", "$35", "$35,", "$360", "$38", "$44", "$49", "$49.99", "$51", "$516", "$55", "$69", "$69.99", "$7", "$85", "$89.99"]);
-  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$124", "$128", "$129", "$136", "$140", "$19.99", "$266.", "$276", "$280", "$3", "$30.99", "$33", "$35", "$35,", "$38", "$44", "$49", "$51", "$516", "$55", "$69", "$69.99"]);
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$10", "$124", "$128", "$129", "$136", "$140", "$15", "$19.99", "$200", "$266,", "$276", "$280", "$3", "$30.99", "$33", "$33.", "$35", "$35,", "$360", "$38", "$44", "$49", "$49.99", "$51", "$516", "$55", "$69", "$69.99", "$7", "$85", "$89.99"]);
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$124", "$128", "$129", "$136", "$140", "$19.99", "$266,", "$276", "$280", "$3", "$30.99", "$33", "$33.", "$35", "$35,", "$38", "$44", "$49", "$51", "$516", "$55", "$69", "$69.99"]);
   // Jan 4 (SeaWorld's last event day): SeaWorld (tickets Dec 15, Dinner with Santa Dec 13).
   assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-04").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$128", "$19.99", "$280", "$44", "$69.99"]);
   // Jan 5 on: no priced outing is open (the lantern festival is paused while the zoo is shut by flooding).
