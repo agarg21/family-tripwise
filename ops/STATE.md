@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-15 transactions=8
-run: none
+run: {id: 2026-12-15T14:04Z, started_at: 2026-12-15T14:04Z}
 last_public_release: 0dc0ad52 12-15 NYC Christmas page: Dec 24/25 hours, lantern + Harry Potter prices (live); before: 308c3c5e Black Friday page
 active: none
 
