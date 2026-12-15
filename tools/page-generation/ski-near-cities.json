@@ -1498,7 +1498,7 @@
         {
           "label": "Buy by Dec 17",
           "hill": "wisp",
-          "text": "four any-day tickets from $319; Wintergreen's four-pack is $319, same deadline. You need only three if your youngest is 5 or under",
+          "text": "four any-day tickets from $319; Wintergreen's four-pack is $319, same deadline. Free for 5 and under, so this family needs three: $332 at Wisp without it",
           "until": "2026-12-17"
         },
         {
@@ -1526,7 +1526,7 @@
             "wisp",
             "wintergreen"
           ],
-          "why": "Ages 5–12, lunch included. Wisp: $299 per child with ticket and gear, tax extra. Wintergreen: $292 with ticket and gear added; tax isn't mentioned."
+          "why": "Ages 5–12, lunch included. With ticket and gear, for two: $598 at Wisp, tax extra; $584 at Wintergreen, tax not mentioned. Parents' tickets extra."
         },
         {
           "label": "First lesson at age 3",
@@ -1542,7 +1542,7 @@
           "ids": [
             "wisp"
           ],
-          "why": "Three lessons with ticket and rentals; parents can join. Start Jan 4 to Feb 28; not Saturdays, Jan 17 or Feb 14. Refundable $29 deposit each time.",
+          "why": "Three lessons with ticket and rentals; first-timer parents can join. Start Jan 4 to Feb 28; not Saturdays, Jan 17 or Feb 14. Refundable $29 deposit each time.",
           "read": "2026-12-13"
         },
         {
@@ -1560,7 +1560,7 @@
             "wintergreen",
             "whitetail"
           ],
-          "why": "Wisp: Wednesdays from January, $19 adults, $14 ages 6–12. Wintergreen: Thursdays, $29 and $19. Whitetail: Sundays from 3 p.m., $49. Ask about holidays.",
+          "why": "Wisp: Wednesdays from January, not holidays, $19 adults, $14 ages 6–12 online. Wintergreen: Thursdays, $29 and $19. Whitetail: Sundays from 3 p.m., $49.",
           "read": "2026-12-13"
         }
       ],
@@ -1573,7 +1573,7 @@
           "kids": [
             "Ages 5 and under ski free with a ticketed adult (rentals extra)",
             "One-on-one lessons with gear and a full-day ticket for skiers 4½–7 and beginners 8 and up",
-            "Private lessons from age 3, without ticket or gear",
+            "Private lessons from age 3, without ticket or gear; ask if they take beginners",
             "Book lessons online by 2 p.m. the day before and at least 24 hours ahead; book rentals 14 hours ahead"
           ],
           "price_rows": [
@@ -1634,7 +1634,7 @@
           "where": "Massanutten, VA · about 2 hours from DC, its site says",
           "getting_there": "Drive, by I-66 West and US-33 West. Put \"Massanutten Resort\" in your GPS, not \"Massanutten, Virginia\".",
           "kids": [
-            "Its home page says kids under 6 ski free; confirm it covers day tickets, since its rates page mentions only a free season pass",
+            "Its home page says kids under 6 ski free; confirm that covers day tickets",
             "Group lessons for ages 7–12; ages 3–6 need their own instructor",
             "A separate learning area with carpet lifts",
             "Snow tubing, plus an indoor water park if the weather turns"
@@ -1728,7 +1728,7 @@
               "$5"
             ]
           ],
-          "price_note": "On Dec 13 its page showed matching amounts, but we last confirmed which days they cover on Nov 24. Holidays: Dec 26–Jan 3, Jan 15–18, Feb 12–15. Tax isn't mentioned; the child's card may cost another $5.",
+          "price_note": "On Dec 13 its page listed the same adult amounts, but we last confirmed which days they cover on Nov 24. Holidays: Dec 26–Jan 3, Jan 15–18, Feb 12–15. Tax isn't mentioned; the child's card may cost another $5.",
           "table_price": "$332 for 4, Saturday",
           "sources": [
             {
@@ -1787,15 +1787,11 @@
             [
               "Add to a kids' program: gear / lift ticket",
               "$29 / $29"
-            ],
-            [
-              "Thursday Locals Night lift ticket, adult / youth",
-              "$29 / $19"
             ]
           ],
           "price_note": "We couldn't confirm which of its full-day ticket prices apply on a Saturday; check its ticket page. Holidays cost the Saturday rate for kids' programs.",
-          "table_price": "Saturday tickets: check its site",
-          "table_detail": "5 and under free; kids' Saturday program $234 plus $58 for ticket and gear",
+          "table_price": "Check its site",
+          "table_detail": "5 and under free. Kids' Saturday program $234, plus $58 for ticket and gear",
           "sources": [
             {
               "label": "Wintergreen kids' programs",
@@ -1826,8 +1822,7 @@
           "card_figure": {
             "figure": "$234",
             "small": "per child aged 5–12, full Saturday program with lunch; lift ticket and gear extra"
-          },
-          "read": "2026-12-13"
+          }
         },
         {
           "id": "liberty",
@@ -1928,7 +1923,7 @@
             "hill": "bryce",
             "youngest": "Ages 4½–7, one-on-one, 90 minutes",
             "price": "$260",
-            "detail": "Ticket, gear and helmet included. First-timers 8 and up: $275. Lesson only, from age 3: $185.",
+            "detail": "Ticket, gear and helmet included. First-timers 8 and up: $275.",
             "read": "2026-12-13",
             "source": {
               "label": "Lessons",
@@ -1970,9 +1965,9 @@
           },
           {
             "hill": "liberty",
-            "youngest": "Age 3, child group lessons",
+            "youngest": "Groups for age 3, ages 4–6 and ages 7–12",
             "price": "Check its site",
-            "detail": "Separate groups for ages 4–6 and 7–12.",
+            "detail": "We couldn't read its lesson prices.",
             "read": "2026-12-13",
             "source": {
               "label": "Lessons",
@@ -1981,9 +1976,9 @@
           },
           {
             "hill": "whitetail",
-            "youngest": "Age 3, child group lessons",
+            "youngest": "Groups for age 3, ages 4–6 and ages 7–12",
             "price": "Check its site",
-            "detail": "Separate groups for ages 4–6 and 7–12.",
+            "detail": "We couldn't read its lesson prices.",
             "read": "2026-12-13",
             "source": {
               "label": "Lessons",

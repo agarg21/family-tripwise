@@ -134,7 +134,7 @@ test("G16 row 12: DC family-of-4 totals match the posted prices, hide after 30 d
   const totals = {
     Bryce: 2 * 102 + 87, "Bryce with rentals": 2 * 102 + 87 + 4 * 70,
     Massanutten: 2 * 99 + 90, "Massanutten, 5-year-old pays": 2 * 99 + 2 * 90, "Massanutten holidays": 2 * 112 + 102, "Bryce, kids in lessons": 2 * 102 + 2 * 70 + 260 + 275, "Massanutten with rentals": 2 * 99 + 90 + 2 * 57 + 2 * 55,
-    "Wisp with card": 2 * 119 + 89 + 5, "Massanutten holidays, 5-year-old pays": 2 * 112 + 2 * 102, "Wintergreen full Saturday with ticket and gear": 234 + 29 + 29
+    "Wisp with card": 2 * 119 + 89 + 5, "Massanutten holidays, 5-year-old pays": 2 * 112 + 2 * 102, "Wisp Kids, two": 2 * 299, "Wintergreen full Saturday, two, with ticket and gear": 2 * (234 + 29 + 29)
   };
   for (const [hill, sum] of Object.entries(totals)) assert.ok(on.includes(`$${sum}`), `${hill}: $${sum}`);
   assert.equal(data.cities["washington-dc"].lessons.rows.length, data.cities["washington-dc"].hills.length);
