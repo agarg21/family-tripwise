@@ -454,8 +454,8 @@
       "hero_alt": "Snow-covered wooded Catskill peaks under a blue winter sky, seen from Blackhead Mountain",
       "hero_place": "A winter view from Blackhead Mountain in the northern Catskills, near Windham: not the ski area, and not today's conditions.",
       "cam_page": "https://www.windhammountainclub.com/mountain-cam/",
-      "lifts_total": 12,
-      "trails_total": 60,
+      "lifts_total": 9,
+      "trails_total": 54,
       "status_page": "https://www.windhammountainclub.com/mountain-report/",
       "cams": [
         {
@@ -607,6 +607,7 @@
       "hero_alt": "Black-and-white winter view of Killington's ski trails cut through snowy forest, seen from across the valley",
       "hero_place": "Killington's trails from a distance, March 2018: an older photo, not today's conditions.",
       "cam_page": "https://killington.com/webcams",
+      "lifts_total": 19,
       "trails_total": 155,
       "status_page": "https://killington.com/mountain-report",
       "opening": {
@@ -4452,19 +4453,21 @@
       "town": "Stevens Pass, Washington",
       "observed_on": "2026-11-17",
       "drive": "Seattle is 78 miles, 2 to 2.5 hours, Stevens Pass says",
-      "subhead": "Stevens Pass' webcams and kid facts: aims to open Dec 4, lessons from age 3, no childcare.",
+      "subhead": "Stevens Pass' webcams and kid facts: season dates from Dec 13, lessons from age 3, no childcare.",
       "hero_slug": "stevens-pass-base",
       "hero_alt": "View from a Stevens Pass chairlift down to the base lodges and parking lots, with snowy forested ridges behind",
       "hero_place": "Stevens Pass base area from the Hogsback lift in January 2025: not today's conditions.",
       "cam_page": "https://www.stevenspass.com/the-mountain/mountain-conditions/mountain-cams.aspx",
       "status_page": "https://www.stevenspass.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
       "opening": {
-        "date": "2026-12-04",
-        "source": "Oct 20 parking update",
-        "when": "Fri, Dec 4, a target date that can move with weather",
-        "text": "Stevens Pass' Oct 20 parking update gives a target opening day of Friday, Dec 4, weather permitting. Its hours page still lists winter dates and times as TBD.",
-        "target": true
+        "date": "2026-12-13",
+        "source": "hours page",
+        "read": "2026-12-15",
+        "when": "Sun, Dec 13",
+        "text": "Stevens Pass' hours page lists Sunday, Dec 13 as opening day."
       },
+      "lifts_total": 13,
+      "trails_total": 52,
       "cams_note": "The 5 Stevens Pass cam views our reader uses, in our own descriptive words",
       "cams": [
         {
@@ -4498,8 +4501,8 @@
       "plan": [
         {
           "label": "Season and hours",
-          "text": "Target opening Fri, Dec 4, 2026, weather permitting. The 2026/27 hours page still lists lift, night skiing and ski school times as TBD; no closing date posted.",
-          "source": "parking-update"
+          "text": "Dec 13 to April 11; lifts and ski school 9am to 4pm, rentals 8am to 4pm. Night skiing (3pm to 10pm) has no start date yet. Dates can change with weather.",
+          "source": "hours"
         },
         {
           "label": "Childcare",
@@ -4523,7 +4526,7 @@
         },
         {
           "label": "Sledding",
-          "text": "No sledding or tubing at the ski area. Sledding is allowed at the Stevens Pass Nordic Center (no hours or prices on the pages we read).",
+          "text": "No sledding or tubing at the ski area. Sledding is allowed at the Stevens Pass Nordic Center (9am to 4pm once it opens, per the hours page; no opening date yet on Dec 15, no prices found).",
           "source": "family-guide"
         },
         {
@@ -4541,7 +4544,7 @@
           "source": "getting-here"
         }
       ],
-      "price_basis": "2026/27 season. Non-peak days are free. Peak days include Dec 5-6, 12-13, 19-20 and Dec 26-Jan 3 (full list on Stevens Pass' page).",
+      "price_basis": "2026/27 season. Non-peak days are free. Peak days include Dec 19-20 and Dec 26-Jan 3 (full list on Stevens Pass' page).",
       "unpriced": "Stevens Pass' pages we could read show a parking price but no lift ticket or lesson prices, so we can't sum a family-of-4 day; check live.",
       "getting_heading": "Getting there from Seattle and Wenatchee",
       "getting_there": [
@@ -4551,7 +4554,7 @@
       ],
       "backup": [
         "Lessons aren't canceled for weather while the resort runs, and there's no refund for weather, wind or snow levels. Cancel more than 48 hours ahead for a full refund; inside 48 hours a one-day lesson costs a 50% fee.",
-        "Off the slopes: sledding at the Stevens Pass Nordic Center (no hours or prices posted for this winter).",
+        "Off the slopes: sledding at the Stevens Pass Nordic Center once it opens (no opening date yet on Dec 15).",
         "We didn't find a weather refund policy for lift tickets on the pages we read; check before you buy."
       ],
       "backup_sources": [
@@ -4561,17 +4564,13 @@
       ],
       "extra_sources": [
         "know-before",
-        "family-guide",
-        "parking-update"
+        "family-guide"
       ],
       "sources": {
         "hours": {
           "label": "Stevens Pass hours of operation",
-          "url": "https://www.stevenspass.com/explore-the-resort/about-the-resort/hours-of-operation.aspx"
-        },
-        "parking-update": {
-          "label": "Stevens Pass winter parking update (posted Oct 20, 2026)",
-          "url": "https://blog.stevenspass.com/winter-parking-updates-oct-20-2026/"
+          "url": "https://www.stevenspass.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "read": "2026-12-15"
         },
         "home": {
           "label": "Stevens Pass home page",
@@ -4602,7 +4601,7 @@
           "url": "https://www.stevenspass.com/plan-your-trip/lift-access/tickets.aspx"
         }
       },
-      "meta_description": "Is Stevens Pass open today? A link to its own webcams, our dated cam reads, target opening day, kids' lesson ages and parking rules, from its own pages."
+      "meta_description": "Is Stevens Pass open today? A link to its own webcams, its lift count, season dates and hours, kids' lesson ages and parking rules, from its own pages."
     },
     "wolf-creek": {
       "name": "Wolf Creek",

@@ -201,7 +201,10 @@
     // not what the page shows in a browser; a dated, sourced season-opening line follows where we have one.
     : (() => {
       const lead = r.status_label ? `Open lifts: see <a href="${e(r.status_page)}">${e(r.status_label)}</a>.` : `Open lifts: see its <a href="${e(r.status_page)}">snow report</a>.`;
-      const reader = recentNoCount ? `No count we could read (${ageDays(r.live.read_et.date, today) === 1 ? "yesterday, " : ""}${e(localTime(r.live.read_at, r))} ${zoneLabel(r)} ${short(r.live.read_et.date)}).` : r.live?.read_at ? `No count from its site in 7 days.` : `No count read from its site yet.`;
+      const at = () => `${ageDays(r.live.read_et.date, today) === 1 ? "yesterday, " : ""}${e(localTime(r.live.read_at, r))} ${zoneLabel(r)} ${short(r.live.read_et.date)}`;
+      const age = r.live?.read_et && r.live.read_at ? ageDays(r.live.read_et.date, today) : null;
+      // A count that was read but fails the checks in liveStatus (partial list, after hours) is not "no count" (Stevens Pass, 12-15).
+      const reader = recentNoCount ? `No count we could read (${at()}).` : age === 0 || age === 1 ? `No count we could confirm (${at()}).` : age > 1 && age <= 7 ? `Last read ${short(r.live.read_et.date)}.` : r.live?.read_at ? `No count from its site in 7 days.` : `No count read from its site yet.`;
       const full = `${lead} ${reader}${seasonLine(r, today)}`;
       return tile("Is it open today?", "No lift count today", tileWords(full) <= 30 ? full : `${lead} ${reader}${seasonLine(r, today, true)}`);
     })()

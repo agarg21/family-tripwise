@@ -633,15 +633,15 @@ test("Northstar: opens Nov 20, lessons from 3, no visitor day childcare, parking
   assert.doesNotMatch(html, /holiday-nudge|related-this-week|More New York City family guides/);
 });
 
-test("Stevens Pass: target opening Dec 4, no childcare, lessons from 3, Daisy meeting area, $20 parking, no ticket sum, no NYC lines", () => {
+test("Stevens Pass: season Dec 13 to April 11 from its hours page (read Dec 15), no childcare, lessons from 3, Daisy meeting area, $20 parking, no ticket sum, no NYC lines", () => {
   const data = resortData();
-  const html = resortPage("stevens-pass", data, "2026-11-18");
+  const html = resortPage("stevens-pass", data, "2026-12-15");
   const page = visible(html);
-  assert.match(page, /Target opening Fri, Dec 4/);
+  assert.match(page, /Dec 13 to April 11; lifts and ski school 9am to 4pm/);
+  assert.doesNotMatch(html, /Dec 4|target opening/i);
   assert.match(page, /does not offer a daycare service/);
   assert.match(page, /Daisy chairlift side/);
-  assert.match(page, /target date that can move with weather/);
-  assert.match(html, /blog\.stevenspass\.com\/winter-parking-updates-oct-20-2026/);
+  assert.match(html, /hours-of-operation\.aspx/);
   assert.match(page, /\$20/);
   assert.match(page, /no lift ticket or lesson prices/);
   assert.doesNotMatch(html.split("<main")[1].split("</main>")[0], /skiing-near-new-york-city-with-kids/);
@@ -650,9 +650,9 @@ test("Stevens Pass: target opening Dec 4, no childcare, lessons from 3, Daisy me
 
 test("A target opening date gets a neutral chip on the day, never 'Opening day'", () => {
   const data = resortData();
-  const html = resortPage("stevens-pass", data, "2026-12-04");
+  const html = resortPage("windham", data, "2026-12-19", null, new Date("2026-12-19T15:00:00Z"), { resorts: {} });
   assert.match(html, /Target opening day/);
-  assert.doesNotMatch(html, />Opening day</);
+  assert.doesNotMatch(html, /cam-read-chip[^>]*>Opening day</);
 });
 
 test("Conditions-permitting openings (Alta, Holiday Valley) get the neutral chip on the day; Alta's read is dated Nov 24", () => {
@@ -1035,4 +1035,21 @@ test("the kids table never says Not listed beside a ticket or lesson price the s
   for (const [slug, label, price] of [["jay-peak", "Lessons", "from $219"], ["jay-peak", "Kids&#39; tickets", "$102"], ["mt-bachelor", "Lessons", "from $199"], ["timberline", "Kids&#39; tickets", "6 and under free"], ["snowbird", "Kids&#39; tickets", "from $117"], ["wolf-creek", "Lessons", "from $119"]]) {
     assert.ok(row(slug, label).includes(price), `${slug} ${label}: ${row(slug, label)}`);
   }
+});
+
+test("a count the resort's page prints shows once its known total is on file; a count that fails the checks is never called 'no count in 7 days' (Stevens Pass, live defect 12-15)", () => {
+  const data = resortData();
+  const at = (slug, live, d = data, today = "2026-12-15") => visible(resortPage(slug, d, today, null, new Date(`${today}T22:00:00Z`), { resorts: { [slug]: live } }));
+  const read = { read_at: "2026-12-15T18:35:03Z", read_et: { date: "2026-12-15", time: "13:35" } };
+  assert.match(at("stevens-pass", { ...read, lifts: [3, 14], trails: [4, 49] }), /3 of 14 lifts open/);
+  assert.match(at("killington", { ...read, lifts: [6, 19], trails: [20, 155] }), /6 of 19 lifts open/);
+  // Windham's own pages now print 9 lifts and 54 trails (read Dec 15), so opening-day counts are not dropped.
+  assert.match(at("windham", { read_at: "2026-12-20T18:35:03Z", read_et: { date: "2026-12-20", time: "13:35" }, lifts: [4, 9], trails: [12, 54] }, data, "2026-12-20"), /4 of 9 lifts open/);
+  // A partial list (3 of 5) is withheld, and the tile says why instead of claiming nothing was read.
+  const partial = at("stevens-pass", { ...read, lifts: [3, 5] });
+  assert.match(partial, /No count we could confirm \(10:35am PT Dec 15\)/);
+  assert.doesNotMatch(partial, /3 of 5|in 7 days/);
+  const older = at("stevens-pass", { ...read, lifts: [3, 14] }, data, "2026-12-18");
+  assert.match(older, /Last read Dec 15\./);
+  assert.doesNotMatch(older, /lifts open|in 7 days/);
 });
