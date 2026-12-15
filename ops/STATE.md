@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-15 transactions=15
-run: {id: 2026-12-15T21:04Z, started_at: 2026-12-15T21:04Z}
-last_public_release: 9cfe093a 12-15 Orlando Christmas: flooded zoo's lantern festival off the page, notice on top (live); before: 07f388fb San Antonio zoo cost
+today: 2026-12-15 transactions=16
+run: none
+last_public_release: 62a3d563 12-15 Boston Christmas: 14 outings, costs, Dec 24-25 hours (live); before: 9cfe093a Orlando zoo flood
 active: none
 
 ## Holds (what, unblock)
@@ -20,6 +20,7 @@ active: none
 - resort-facts.yml: Dec 12 artifact (ran Dec 13 06:00Z) processed 12-13 (58129b49); next cron Sat Dec 19 (dispatch from Dec 20 17:31Z if missing).
 - G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 7 list (ranks 1-40) done (SHAs + P3s: ops/runs). Dec 14 audit written (ops/page-quality/2026-12-14-audit.md); take its list top-down after picks 12-14. Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16; Chicago CAF cruise Dec 21; NYC teens Dec 15. Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
 - GSC: newest snapshot 12-15 (data to Dec 13); scoreboard refreshed 12-15 09Z. Every run whose claim sees a newer ops/gsc-snapshots/*.md updates this pointer AND the scoreboard numbers in its ops commit.
+- DEPLOY BLOCKER from Dec 19: seo-qa fails once "planned opening" lines pass: site/ski/skiing-near-las-vegas-with-kids.html (Dec 18), ski/windham-conditions.html (Dec 19, 2 lines). Re-read those openings Dec 18 and reword before any other release.
 
 ## Scoreboard (Mondays: newest ops/gsc-snapshots/*.md + live checks)
 | Metric | Baseline 2026-10-27 | Target 2026-11-13 |
@@ -31,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-15 (21:03Z run) G16 step 4 (live 62a3d563): Boston Christmas page 6 -> 14 outings, 5 priced for a family of 4 (≈ $20-$153), Christmas Eve/Day cards (La Salette lights free on Dec 25). Integrity PASS_WITH_P3 (c3), persona 4.2, design 3.86. Milk Mart flag closed (2025 page only). NEXT: flag t-c46ebb78e2 (NYC stores open Dec 25); Orlando design P2s by Dec 17 (HOLDS); the Dec 18-19 ski openings above; A5 answer; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
 - 12-15 (20:03Z run) Live defect (live 9cfe093a): Orlando Christmas page listed the Asian Lantern Festival as on every night, but the zoo has been shut by flooding since Nov 23 with no reopening date. Outing removed (new `paused` field), dated notice on top, range now ≈ $106-$360; Dazzling Nights late-entry price and Wekiva Santa wording fixed. Integrity PASS_WITH_P3, persona 3.75, design 3.57 -> 3.71. SA restaurants + Mommy Poppins flags closed. NEXT: flag t-fd629ffaeb (Milk Mart, normal); the Orlando design P2s by Dec 17 (HOLDS); A5 answer; Boston Christmas re-read; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
 - 12-15 (19:03Z run) Live defect (live 07f388fb): San Antonio zoo for 4 is ≈ $108-$142, was "from ≈ $32" ($8 is only select locals days), on things-to-do + itinerary (3 days with the zoo ≈ $232-$266, was from ≈ $156). Integrity PASS_WITH_P3, persona 3.75 (D28), design c1 3.71 FAIL -> c2 4.0. NEXT: trend flags (Orlando lanterns to Feb 14: fix the page end date; SA restaurants; newer ones); A5 answer; Boston Christmas re-read; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
-- 12-15 (18:04Z run) G16 step 4 (live 6e602343): San Antonio Christmas page has a card each for Dec 24/25 with costs (zoo ≈ $32 on Dec 25, ≈ $108-$142 other days; was shown as ≈ $32), plus Pearl rink (≈ $80), River Walk boat (≈ $65, reseller), The Light Park. Integrity PASS_WITH_P3 (c3), persona 3.92, design 3.71. Resort-status dispatched 18:33Z, success. NEXT: 2 normal trend flags (Orlando lanterns to Feb 14: fix the page end date; SA restaurants); zoo "from ≈ $32" on SA itinerary + things-to-do (HOLDS SA); A5 answer; same re-read for Boston Christmas; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.

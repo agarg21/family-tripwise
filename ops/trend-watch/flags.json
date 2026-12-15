@@ -2,39 +2,6 @@
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
   "flags": [
     {
-      "id": "t-fd629ffaeb",
-      "city": "Orlando",
-      "title": "This weekend's Milk Mart offers some local last-minute shopping",
-      "links": [
-        {
-          "outlet": "Orlando Weekly",
-          "url": "https://www.orlandoweekly.com/arts/things-to-do/this-weekends-milk-mart-offers-some-local-last-minute-shopping/",
-          "published": "2026-12-15T20:04Z"
-        }
-      ],
-      "first_seen": "2026-12-15T20:04Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "topic:holiday"
-        ],
-        "novelty": [
-          "first",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:this weekend"
-        ]
-      },
-      "matched_terms": [
-        "holiday",
-        "first"
-      ],
-      "score": 7,
-      "priority": "normal"
-    },
-    {
       "id": "t-c46ebb78e2",
       "city": "New York City",
       "title": "What stores are open on Christmas Day 2026 in NYC? Here's where to shop on December 25",
