@@ -1263,7 +1263,7 @@
           ]
         }
       ],
-      "hero_position": "50% 15%",
+      "hero_position": "50% 36%",
       "highlights": [
         {
           "id": "holiday-wonderland",
@@ -10721,6 +10721,11 @@
           "why": [
             {
               "text": "Trains, skating, rides and Santa photos on one ticket, the highest family price we could confirm here. Dec 18 and 19 are sold out, so look at Dec 20.",
+              "until": "2026-12-18"
+            },
+            {
+              "text": "Trains, skating, rides and Santa photos on one ticket, the highest family price we could confirm here. Dec 19 is sold out, so look at Dec 20.",
+              "from": "2026-12-19",
               "until": "2026-12-19"
             },
             {
@@ -11727,7 +11732,7 @@
       ],
       "seo_title": "Boston Christmas With Kids: Free Events, Family of 4 Cost",
       "compact_cards": true,
-      "hero_position": "50% 15%",
+      "hero_position": "50% 36%",
       "news_title": "Know before you go"
     },
     "las-vegas": {

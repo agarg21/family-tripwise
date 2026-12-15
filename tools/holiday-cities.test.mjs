@@ -1220,7 +1220,7 @@ test("Boston Dec 14-15 reads: free and priced outings, Christmas days by day, pa
   assert.match(answer, /≈ \$20 to \$153/);
   assert.match(answer, /Open Christmas Day:<\/strong> <a href="#la-salette">/);
   // A news report's ZooLights price is labelled and stays out of the family range.
-  assert.match(card("zoolights", "2026-12-16"), /Check live<small>[^<]*per WBUR);
+  assert.match(card("zoolights", "2026-12-16"), /Check live<small>[^<]*per WBUR/);
   assert.equal(by.zoolights.cost_low, undefined);
   const section = page("2026-12-16").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)[0];
   const [eve, day] = section.split("<h3>Christmas Day, Fri Dec 25</h3>");
