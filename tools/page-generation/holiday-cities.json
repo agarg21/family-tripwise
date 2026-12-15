@@ -1263,7 +1263,7 @@
           ]
         }
       ],
-      "hero_position": "50% 36%",
+      "hero_position": "50% 15%",
       "highlights": [
         {
           "id": "holiday-wonderland",
@@ -10679,7 +10679,7 @@
         {
           "id": "enchanted-village",
           "label": "Our pick for under 6",
-          "note": "free, indoors and open by day, to Jan 1",
+          "note": "free, indoors; in Avon, south of Boston",
           "until": "2027-01-01"
         },
         {
@@ -10720,11 +10720,11 @@
           "from": "2026-12-01",
           "why": [
             {
-              "text": "Trains, skating, rides and Santa photos on one ticket, the highest family price we could confirm here. Dec 18 and 19 are sold out, so look at Dec 20.",
+              "text": "Trains, skating, rides and Santa photos on one ticket, the highest family price we could confirm here. General admission is sold out Dec 18 and 19, so look at Dec 20.",
               "until": "2026-12-18"
             },
             {
-              "text": "Trains, skating, rides and Santa photos on one ticket, the highest family price we could confirm here. Dec 19 is sold out, so look at Dec 20.",
+              "text": "Trains, skating, rides and Santa photos on one ticket, the highest family price we could confirm here. General admission is sold out Dec 19, so look at Dec 20.",
               "from": "2026-12-19",
               "until": "2026-12-19"
             },
@@ -10778,7 +10778,7 @@
               "until": "2026-12-27"
             },
             {
-              "text": "In Boston itself. The other outings here are in other towns.",
+              "text": "In Boston itself.",
               "from": "2026-12-28",
               "until": "2027-01-03"
             }
