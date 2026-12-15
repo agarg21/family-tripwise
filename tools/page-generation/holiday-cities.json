@@ -57,30 +57,56 @@
         "until": "2026-12-25",
         "eve_unknown": true,
         "unknown_short": {
-          "del-lightshow": "Hotel del light show",
-          "skating-by-the-sea": "Skating by the Sea (Hotel del)",
-          "lightscape": "Lightscape (Botanic Garden, Encinitas)",
-          "seaworld-christmas": "SeaWorld Christmas Celebration",
-          "legoland-bricktacular": "LEGOLAND Christmas Bricktacular"
+          "lightscape": "Lightscape (Botanic Garden, Encinitas)"
         },
         "items": [
           {
+            "id": "rady-ice-rink",
+            "short": "Rady Children's Ice Rink (Liberty Station)",
+            "dec24": "10 a.m. to 5 p.m. and 5:30 to 7:30 p.m.",
+            "dec25": "open",
+            "dec25_note": "noon to 5 p.m. and 5:30 to 7:30 p.m."
+          },
+          {
             "id": "jungle-bells",
             "short": "San Diego Zoo",
-            "read": "2026-12-02",
+            "read": "2026-12-14",
             "dec24": "Santa's Factory noon to 4 p.m.; no Jungle Bells that night",
             "dec25": "open",
             "dec25_note": "Jungle Bells lights to 8 p.m.; Santa's Factory noon to 8 p.m.; daytime zoo hours not posted"
           },
           {
+            "id": "legoland-bricktacular",
+            "short": "LEGOLAND Christmas Bricktacular",
+            "dec24": "10 a.m. to 7 p.m. (listed for every day Dec 19 to 31)",
+            "dec25": "open",
+            "dec25_note": "10 a.m. to 7 p.m. (listed for every day Dec 19 to 31)"
+          },
+          {
+            "id": "skating-by-the-sea",
+            "short": "Skating by the Sea (Hotel del)",
+            "dec24": "10 a.m. to 10 p.m. (listed daily)",
+            "dec25": "open",
+            "dec25_note": "10 a.m. to 10 p.m. (listed daily)"
+          },
+          {
             "id": "del-lightshow",
-            "short": "Hotel del Coronado Santa photos",
-            "dec24": "last day (book a slot; hours not posted)"
+            "short": "Hotel del Coronado light show",
+            "dec24": "listed nightly, 5 to 9 p.m.; last day for Santa photos (book a slot)",
+            "dec25": "open",
+            "dec25_note": "listed nightly, 5 to 9 p.m."
+          },
+          {
+            "id": "seaworld-christmas",
+            "short": "SeaWorld Christmas Celebration",
+            "dec24": "listed daily; park hours not posted",
+            "dec25": "open",
+            "dec25_note": "listed daily; park hours not posted"
           },
           {
             "id": "wild-holidays",
             "short": "Wild Holidays evenings (Safari Park)",
-            "read": "2026-12-08",
+            "read": "2026-12-15",
             "dec24": "closed",
             "dec24_note": "not on its event dates; Santa is at Safari Base Camp 10 a.m. to 3 p.m.",
             "dec25": "closed",
@@ -92,7 +118,7 @@
             "dec24": "closed",
             "dec24_note": "not on its list of nights",
             "dec25": "closed",
-            "dec25_note": "not on its list of nights"
+            "dec25_note": "no event; the museum is closed too"
           }
         ]
       },
@@ -250,10 +276,30 @@
           "id": "parade-of-lights",
           "name": "San Diego Bay Parade of Lights",
           "place": "Embarcadero and Coronado waterfront",
-          "dates": "Sundays Dec 13 and 20, 2026; starts 5:30 p.m. at Shelter Island",
+          "dates": [
+            {
+              "text": "Sundays Dec 13 and 20, 2026; starts 5:30 p.m. at Shelter Island",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "One night left: Sun Dec 20, 2026; starts 5:30 p.m. at Shelter Island",
+              "from": "2026-12-14",
+              "until": "2026-12-20"
+            }
+          ],
           "start_on": "2026-12-13",
           "end_on": "2026-12-20",
-          "table_when": "Dec 13 and 20",
+          "table_when": [
+            {
+              "text": "Dec 13 and 20",
+              "until": "2026-12-13"
+            },
+            {
+              "text": "Sun Dec 20, 5:30 p.m.",
+              "from": "2026-12-14",
+              "until": "2026-12-20"
+            }
+          ],
           "free": true,
           "cost_note": "Free: \"There is no cost to view the parade.\"",
           "kids": [
@@ -263,10 +309,10 @@
           "extra": "Parking is limited; the organizer suggests the trolley.",
           "extra_stale": "Parking is limited; the organizer suggests the trolley.",
           "watch": "The boats start at Shelter Island at 5:30 p.m., so they reach downtown and Coronado later; the page gives no clock time per spot. Arrive early. It lists free parking on Shelter Island and Harbor Island, limited.",
-          "observed_on": "2026-11-04",
+          "observed_on": "2026-12-15",
           "sources": [
             {
-              "label": "Parade organizer",
+              "label": "Parade organizer (read Nov 4)",
               "url": "https://sdparadeoflights.org/"
             },
             {
@@ -348,10 +394,30 @@
           "id": "north-pole-limited",
           "name": "North Pole Limited train",
           "place": "Campo Depot, east San Diego County",
-          "dates": "Fri and Sat Nov 27 to Dec 19, 2026, 5 and 7 p.m.; Sun Nov 29 to Dec 20, 3 and 5 p.m.",
+          "dates": [
+            {
+              "text": "Fri and Sat Nov 27 to Dec 19, 2026, 5 and 7 p.m.; Sun Nov 29 to Dec 20, 3 and 5 p.m.",
+              "until": "2026-12-14"
+            },
+            {
+              "text": "Last trains: Fri Dec 18 and Sat Dec 19, 5 and 7 p.m.; Sun Dec 20, 3 and 5 p.m.",
+              "from": "2026-12-15",
+              "until": "2026-12-20"
+            }
+          ],
           "start_on": "2026-11-27",
           "end_on": "2026-12-20",
-          "table_when": "Nov 27 to Dec 20, Fri to Sun",
+          "table_when": [
+            {
+              "text": "Nov 27 to Dec 20, Fri to Sun",
+              "until": "2026-12-14"
+            },
+            {
+              "text": "Last trains Dec 18 to 20",
+              "from": "2026-12-15",
+              "until": "2026-12-20"
+            }
+          ],
           "cost_low": 90,
           "cost_high": 90,
           "cost_from": true,
@@ -364,7 +430,7 @@
           "cost_note": "Fares are starting prices and rise closer to Christmas. The best seats sell out quickly.",
           "cost_priced": "Classic Coach from $30 adults, $15 ages 1 to 17; Business from $50 / $35; First from $65 / $50.",
           "watch": "Online sales close 30 minutes before departure. The page doesn't mention strollers.",
-          "observed_on": "2026-11-28",
+          "observed_on": "2026-12-15",
           "sources": [
             {
               "label": "Pacific Southwest Railway Museum",
@@ -393,8 +459,8 @@
           "extra_stale": "Parking costs extra; check live.",
           "cost_note": "Prices vary by visit date. Children 2 and under are free. The page doesn't say what age counts as a child. Sales are final; exchanges up to 48 hours ahead, with fees.",
           "cost_priced": "Adults from $28, children from $18.",
-          "watch": "2026 hours aren't posted; KPBS lists a 5 p.m. daily start. The garden's FAQ, still headed 2024, says strollers are allowed, the trail has slopes (one steep), dirt stretches and short stairs, with routes around the stairs, and it runs rain or shine.",
-          "observed_on": "2026-11-25",
+          "watch": "2026 hours aren't posted; KPBS lists a 5 p.m. daily start. The garden's FAQ, still headed 2024, says strollers are allowed, the trail has slopes (one steep), dirt stretches and short stairs, with routes around the stairs, and it runs rain or shine. That 2024 FAQ also says it closed on Christmas Eve and Christmas Day; nothing is posted for 2026.",
+          "observed_on": "2026-12-15",
           "sources": [
             {
               "label": "San Diego Botanic Garden",
@@ -470,17 +536,17 @@
           "cost_low": 96,
           "cost_high": 96,
           "cost_from": true,
-          "cost_basis": "from $24 each, by date and time; same price for kids; under 36 inches free with a ticketed adult",
+          "cost_basis": "from $24 each, by date and time; same price for kids; 2 and under free with a ticketed adult",
           "kids": [
             "Sledding on real snow, carousel, Christmas train, carnival games",
             "Meeting Santa is in the ticket"
           ],
-          "extra": "Food. We didn't see a parking price.",
-          "extra_stale": "Food. We didn't see a parking price.",
+          "extra": "Food. Parking is sold ahead for the Padres Parkade (10th Ave and J St); no price on the page.",
+          "extra_stale": "Food. Parking is sold ahead for the Padres Parkade (10th Ave and J St); no price on the page.",
           "cost_note": "Children and adults pay the same; the price varies by date and time. All attractions are included. The Padres' page gives no year; San Diego's tourism board lists 2026.",
           "cost_priced": "Starts at $24 a person; the page says service fees are in the price shown at checkout.",
-          "watch": "All ticket holders enter at 4 p.m., whatever time the ticket shows. Children under 36 inches get in free with a ticketed adult. The page gives no sledding age or height limits and no stroller or parking rules. Nightly snowfall is listed.",
-          "observed_on": "2026-11-28",
+          "watch": "You enter during the hour on your ticket and can stay as long as you like; no re-entry. Children 2 and under get in free with a ticketed adult. The page gives no sledding age or height limits, no closing time and no stroller rules.",
+          "observed_on": "2026-12-14",
           "sources": [
             {
               "label": "Padres event page",
@@ -489,6 +555,58 @@
             {
               "label": "San Diego Tourism (read Nov 4)",
               "url": "https://www.sandiego.org/plan-your-trip/plan-by-season/holidays/holiday-attraction-action"
+            }
+          ]
+        },
+        {
+          "id": "rady-ice-rink",
+          "name": "Rady Children's Ice Rink",
+          "place": "Liberty Station (Legacy Plaza, near 2875 Dewey Road)",
+          "dates": "Daily Nov 19, 2026 to Jan 3, 2027; sessions 10 a.m. to 5 p.m., 5:30 to 7:30 and 8 to 10 p.m.",
+          "start_on": "2026-11-19",
+          "end_on": "2027-01-03",
+          "table_when": "Daily to Jan 3, 10 a.m. to 10 p.m.",
+          "cost_low": 70,
+          "cost_high": 80,
+          "cost_basis": "$20 to $25 adults, $15 kids, to Dec 20; skates and helmets included",
+          "cost_priced": "To Dec 20: adults $20 on the rink's site (its foundation's page says up to $25), kids $15. Dec 21 to Jan 3: adults $30, kids $20.",
+          "cost_note": "Skate rental and helmets are included. No refund if a small child decides not to skate.",
+          "cost_steps": [
+            {
+              "from": "2026-12-21",
+              "cost_low": 100,
+              "cost_high": 100,
+              "cost_basis": "$30 adults, $20 kids 12 and under; skates and helmets included",
+              "cost_priced": "Dec 21 to Jan 3: adults $30, kids 12 and under $20."
+            }
+          ],
+          "kids": [
+            "Kids must walk on their own and fit the skates; under 8 needs a skating adult",
+            {
+              "text": "Open both holidays: Christmas Eve 10 a.m. to 7:30 p.m., Christmas Day noon to 7:30 p.m. (break 5 to 5:30)",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "New Year's Eve closes early, at 5 p.m.",
+              "until": "2026-12-31"
+            }
+          ],
+          "extra": "We didn't see a parking price.",
+          "extra_stale": "We didn't see a parking price.",
+          "watch": "The page doesn't mention skate aids for beginners. Anyone 17 or under needs an adult's signature on the waiver.",
+          "observed_on": "2026-12-15",
+          "sources": [
+            {
+              "label": "Rady Children's Ice Rink",
+              "url": "https://rchicerink.org/"
+            },
+            {
+              "label": "Rady Children's Hospital Foundation event page",
+              "url": "https://radyfoundation.org/event/rady-childrens-ice-rink-2026/"
+            },
+            {
+              "label": "Liberty Station listing",
+              "url": "https://libertystation.com/do/rady-childrens-ice-rink-at-liberty-station-1"
             }
           ]
         },
@@ -524,12 +642,16 @@
           "watch": [
             "No skate aids are offered.",
             {
+              "text": "The daily 10 a.m. to 10 p.m. hours from Dec 18 cover Christmas Eve and Christmas Day, though neither is named.",
+              "until": "2026-12-25"
+            },
+            {
               "text": "Dec 1 to 17 opens 4 p.m. Mondays to Thursdays, 2 p.m. Fridays, 10 a.m. weekends.",
               "until": "2026-12-17"
             },
             "Schedule is subject to change."
           ],
-          "observed_on": "2026-12-03",
+          "observed_on": "2026-12-15",
           "sources": [
             {
               "label": "Hotel del Coronado",
@@ -573,21 +695,37 @@
           "kids": [
             "A short 10-minute show; the 5 p.m. show suits an early bedtime",
             {
-              "text": "Photos with Santa on Dec 4 to 6, Dec 11 to 13 and Dec 18 to 24 are booked separately and may cost money: reserve one slot per family; one printed 5x7 photo included",
+              "text": "Photos with Santa Dec 18 to 24 are booked separately and may cost money: reserve one slot per family; one printed 5x7 photo included",
               "until": "2026-12-24"
             }
           ],
-          "extra": "Parking (price not on these pages). Santa photos: the hotel's page shows no price; check it when you book.",
-          "watch": "The release doesn't say where to stand or whether it runs in rain. Santa photo hours aren't posted; check the booking page before you go.",
-          "observed_on": "2026-11-10",
+          "extra": [
+            "Parking (price not on these pages).",
+            {
+              "text": "Santa photos: the hotel's page shows no price; check it when you book.",
+              "until": "2026-12-24"
+            }
+          ],
+          "watch": [
+            "The hotel doesn't say where to stand or whether it runs in rain.",
+            {
+              "text": "Santa photo hours aren't posted; check the booking page before you go.",
+              "until": "2026-12-24"
+            }
+          ],
+          "observed_on": "2026-12-15",
           "sources": [
             {
-              "label": "Hotel del Coronado 2026 holiday release (Aug 27)",
-              "url": "https://www.hoteldel.com/press/hotel-del-coronado-celebrates-the-2026-festive-season-with-a-holiday-through-time/"
+              "label": "Hotel del Coronado light show",
+              "url": "https://www.hoteldel.com/events/lightshow-spectacular/"
             },
             {
               "label": "Hotel del Coronado Photos with Santa",
               "url": "https://www.hoteldel.com/events/photos-with-santa/"
+            },
+            {
+              "label": "Hotel del Coronado 2026 holiday release (Aug 27; read Nov 10)",
+              "url": "https://www.hoteldel.com/press/hotel-del-coronado-celebrates-the-2026-festive-season-with-a-holiday-through-time/"
             }
           ]
         },
@@ -603,7 +741,6 @@
           "cost_high": 240,
           "cost_from": true,
           "cost_basis": "from $59.99 each (ages 3 and up), lowest price shown; tax and fees extra",
-          "cost_read": "price checked Nov 15",
           "kids": [
             "Meet Santa and two reindeer; snowfall every night",
             "New Christmas parade and Dolphin Island Christmas; nightly tree lighting",
@@ -612,31 +749,46 @@
               "until": "2026-12-31"
             }
           ],
-          "extra": "Parking; scavenger-hunt map.",
-          "extra_stale": "Parking; scavenger-hunt map.",
-          "cost_note": "Included with park admission. Your date can cost more.",
-          "watch": [
-            "Fireworks on Dec 12 and Dec 31 only. SeaWorld's page prints the end year as 2026; we read it as Jan 3, 2027.",
+          "extra": [
+            "Parking; scavenger-hunt map.",
             {
-              "text": "Dec 31: the New Year's Eve page lists fireworks at 9 p.m. Its DJ party (5 p.m. to park close) is included with admission, but the page doesn't say whether the fireworks are, or give the park's Dec 31 hours, so check both. An optional Family Bash (characters, party hats, a countdown to 2027) costs extra per adult and child on top of admission, by reservation; its time isn't posted (read Dec 5).",
+              "text": "Dine with Orcas & Santa, to Dec 24: $59.99 ages 10+, $39.99 ages 3 to 9.",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "New Year's Eve Family Bash: $74.99 adults, $39.99 kids, plus admission.",
               "until": "2026-12-31"
             }
           ],
-          "observed_on": "2026-11-15",
+          "extra_stale": "Parking; scavenger-hunt map.",
+          "cost_note": "Included with park admission. Your date can cost more.",
+          "watch": [
+            "The page lists the event daily to Jan 3 but gives no Christmas Eve or Christmas Day hours: check the park calendar.",
+            {
+              "text": "Dec 31: fireworks at 9 p.m. The DJ party (5 p.m. to park close) is included with admission; the page doesn't say whether the fireworks are, so check. The Family Bash is at Nautilus Pavilion with food and 9 p.m. fireworks viewing.",
+              "until": "2026-12-31"
+            }
+          ],
+          "observed_on": "2026-12-15",
           "sources": [
             {
-              "label": "SeaWorld event page (read Nov 23)",
+              "label": "SeaWorld event page",
               "url": "https://seaworld.com/san-diego/events/christmas/"
             },
             {
-              "label": "Tickets",
-              "url": "https://seaworld.com/san-diego/tickets/special-offers/"
+              "label": "Ticket prices (read Dec 14)",
+              "url": "https://seaworld.com/san-diego/tickets/limited-time-offers/"
+            },
+            {
+              "label": "Holiday upgrades",
+              "url": "https://seaworld.com/san-diego/events/christmas/holiday-upgrades/"
             },
             {
               "label": "SeaWorld New Year's Eve (read Dec 5)",
               "url": "https://seaworld.com/san-diego/events/new-years-eve/"
             }
-          ]
+          ],
+          "price_observed_on": "2026-12-14"
         },
         {
           "id": "jungle-bells",
@@ -649,14 +801,14 @@
           "cost_low": 272,
           "cost_high": 292,
           "cost_basis": "$78 ages 12+, $68 ages 3 to 11; online Value Days $73 / $63 where offered",
-          "cost_read": "price checked Dec 7",
-          "price_observed_on": "2026-12-07",
+          "cost_read": "price checked Dec 14",
+          "price_observed_on": "2026-12-14",
           "kids": [
             "Light shows from 5 p.m., kids' stage shows and roaming performers",
             "Santa's Factory photo spot at Treetops Plaza"
           ],
-          "extra": "The page doesn't say if Santa photos cost extra. We didn't see a parking price.",
-          "extra_stale": "The page doesn't say if Santa photos cost extra. We didn't see a parking price.",
+          "extra": "Parking $16 a car. The page doesn't say if Santa photos cost extra.",
+          "extra_stale": "Parking costs extra. The page doesn't say if Santa photos cost extra.",
           "cost_note": "Activities are included with every zoo ticket, except on Dec 24.",
           "watch": [
             {
@@ -682,15 +834,19 @@
             },
             "We didn't confirm which Value Days fall in these dates."
           ],
-          "observed_on": "2026-11-01",
+          "observed_on": "2026-12-14",
           "sources": [
             {
-              "label": "Jungle Bells (read Dec 2)",
+              "label": "Jungle Bells (read Dec 14)",
               "url": "https://zoo.sandiegozoo.org/jungle-bells"
             },
             {
-              "label": "Zoo tickets (read Dec 7)",
+              "label": "Zoo tickets (read Dec 14)",
               "url": "https://zoo.sandiegozoo.org/tickets"
+            },
+            {
+              "label": "Zoo parking (read Dec 14)",
+              "url": "https://zoo.sandiegozoo.org/plan-your-visit"
             }
           ]
         },
@@ -797,12 +953,11 @@
             }
           ],
           "extra": [
-            "Optional safaris.",
+            "Parking $20 a car. Optional safaris.",
             {
               "text": "The page doesn't say if Santa photos cost extra.",
               "until": "2026-12-24"
-            },
-            "We didn't see a parking price."
+            }
           ],
           "cost_note": "Activities are included with admission or membership.",
           "watch": [
@@ -813,17 +968,22 @@
             },
             "We didn't confirm which Value Days fall in these dates."
           ],
-          "observed_on": "2026-12-08",
+          "observed_on": "2026-12-15",
           "sources": [
             {
-              "label": "Wild Holidays (read Dec 8)",
+              "label": "Wild Holidays (read Dec 15)",
               "url": "https://sdzsafaripark.org/wild-holidays"
             },
             {
               "label": "Park tickets (read Dec 8)",
               "url": "https://sdzsafaripark.org/tickets"
+            },
+            {
+              "label": "Park parking (read Dec 15)",
+              "url": "https://sdzsafaripark.org/plan-your-visit"
             }
-          ]
+          ],
+          "extra_stale": "Parking and optional safaris cost extra."
         },
         {
           "id": "legoland-bricktacular",
@@ -840,7 +1000,7 @@
               "until": "2026-12-13"
             },
             {
-              "text": "Dec 19 to Jan 3",
+              "text": "Dec 19 to Jan 3; park open 10 a.m. to 7 p.m. (6 p.m. on Jan 3)",
               "from": "2026-12-14",
               "until": "2027-01-03"
             }
@@ -866,15 +1026,19 @@
           "cost_low": 276,
           "cost_high": 276,
           "cost_from": true,
-          "cost_basis": "2 adults + 2 kids; from $69 each (sale ends Dec 6); gate $139 each",
+          "cost_basis": "from $69 each online, offer to Jan 3, with a free return visit; gate $139 each",
           "kids": [
             "Feed LEGO reindeer; the giant LEGO tree lights up with snow at 5 p.m. on event nights",
             "Photos with LEGO characters"
           ],
           "extra": "Parking and tax.",
           "extra_stale": "Parking and tax.",
-          "cost_note": "Included with park admission. The dates on LEGOLAND's page carry no year; we read them as this season.",
+          "cost_note": "Included with park admission. Ages 2 and up need a ticket.",
           "watch": [
+            {
+              "text": "LEGOLAND's hours table covers every day from Dec 19 to 31, so Christmas Eve and Christmas Day are in it, though neither is named.",
+              "until": "2026-12-25"
+            },
             {
               "text": "Fireworks on Dec 5, Dec 12 and Dec 19 to 31 only.",
               "until": "2026-12-05"
@@ -889,18 +1053,22 @@
               "from": "2026-12-13",
               "until": "2026-12-31"
             },
-            "Thu Dec 31 is Kids' New Year's Eve: an early fireworks countdown with live music, included with eligible tickets and select passes (time not posted yet). The Holiday Sleepover package (early ride access, dance party) was no longer listed on Dec 9."
+            "Thu Dec 31 is Kids' New Year's Eve: an early fireworks countdown with live music, included with eligible tickets and select passes (time not posted Dec 11)."
           ],
-          "observed_on": "2026-11-28",
-          "price_observed_on": "2026-11-30",
+          "observed_on": "2026-12-15",
+          "price_observed_on": "2026-12-15",
           "sources": [
             {
-              "label": "LEGOLAND California",
-              "url": "https://www.legoland.com/california/things-to-do/seasonal-events/holidays/"
+              "label": "LEGOLAND Christmas Bricktacular guide 2026 (dates, hours)",
+              "url": "https://www.legoland.com/california/our-company/blog/legoland-christmas-bricktacular-guide/"
             },
             {
-              "label": "LEGOLAND Kids' New Year's Eve (price and Dec 31 event, read Nov 30)",
-              "url": "https://www.legoland.com/california/things-to-do/seasonal-events/kids-new-years-eve/"
+              "label": "LEGOLAND holiday sale (ticket price)",
+              "url": "https://www.legoland.com/california/deals/holiday-sale/"
+            },
+            {
+              "label": "LEGOLAND tickets",
+              "url": "https://www.legoland.com/california/tickets-passes/tickets/"
             },
             {
               "label": "LEGOLAND Kids' New Year's Eve 2026 guide (read Dec 11)",
@@ -908,7 +1076,8 @@
             }
           ],
           "table_cost_note": "$556 at the gate",
-          "price_until": "2026-12-06"
+          "price_until": "2027-01-03",
+          "cost_priced": "$69 is a starting price for one dated day by Jan 10, plus a free return day Jan 11 to Feb 28. The gate price is $139 each."
         },
         {
           "id": "jingle-jets",
@@ -962,8 +1131,8 @@
             "Holiday lights across the aircraft carrier",
             "Age 3 and under free; youth tickets are ages 4 to 12"
           ],
-          "extra": "We didn't see a parking price.",
-          "cost_note": "Prices show only as images on the museum's page, so we can't quote them. Tickets are sold online only, not on site; Midway members get 20% off.",
+          "extra": "Navy Pier lot: $20 up to 6 hours, $30 for special events; the page doesn't say which applies. Light-up wand $20 plus tax.",
+          "cost_note": "Sold online only, not on site; Midway members get 20% off. The ticket page lists no booking fee.",
           "watch": [
             {
               "text": "Nights: Nov 27 to 29, Dec 4 to 6, 11 to 13, 17 to 23, 26 to 30. Nov 29 and Dec 5 are dog nights.",
@@ -996,16 +1165,29 @@
               "text": "No nights on Christmas Eve or Christmas Day (not on its list).",
               "until": "2026-12-23"
             },
-            "Rain or shine, no refunds or exchanges."
+            "Rain or shine, no refunds or exchanges.",
+            "Strollers are allowed on board."
           ],
-          "observed_on": "2026-11-17",
+          "observed_on": "2026-12-15",
           "sources": [
             {
-              "label": "USS Midway Museum",
+              "label": "Jingle Jets",
               "url": "https://www.midway.org/event/jingle-jets-2026"
+            },
+            {
+              "label": "Midway ticket page",
+              "url": "https://tickets.midway.org/webstore/shop/ViewItems.aspx?CG=HolidayEvent&amp=&C=JingleJets2026"
+            },
+            {
+              "label": "Midway visitor info (parking, strollers; read Dec 14)",
+              "url": "https://www.midway.org/visit/know-before-you-go"
             }
           ],
-          "extra_stale": "We didn't see a parking price."
+          "extra_stale": "Parking and light-up wands cost extra.",
+          "cost_low": 100,
+          "cost_high": 100,
+          "cost_basis": "$30 ages 13+, $20 ages 4 to 12; 3 and under free",
+          "cost_priced": "$30 ages 13 and up, $20 ages 4 to 12, for a dated ticket and entry time."
         },
         {
           "id": "del-menorah",
@@ -1082,6 +1264,20 @@
       "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card.",
       "news": [
         {
+          "from": "2026-12-15",
+          "until": "2026-12-25",
+          "name": "Open on Christmas Day",
+          "text": "Rady Children's Ice Rink at Liberty Station opens noon to 7:30 p.m. (break 5 to 5:30). Skates and helmets are in the ticket.",
+          "href": "#rady-ice-rink"
+        },
+        {
+          "from": "2026-12-15",
+          "until": "2026-12-20",
+          "name": "Last Santa trains and boat parade",
+          "text": "North Pole Limited runs its last trains Dec 18 to 20. The free Bay Parade of Lights has one night left, Sun Dec 20 at 5:30 p.m.",
+          "href": "#north-pole-limited"
+        },
+        {
           "from": "2026-12-14",
           "until": "2026-12-21",
           "name": "New: Coastal Christmas in Del Mar",
@@ -1094,12 +1290,6 @@
           "name": "Coastal Christmas in Del Mar",
           "text": "Light trail and Santa photos at the Del Mar Fairgrounds, 4 to 9 p.m., to Dec 26 per the ticket seller. Admission price not on the official site; check live.",
           "href": "#coastal-christmas"
-        },
-        {
-          "until": "2026-12-12",
-          "name": "March of the Toys for ages 0-5",
-          "text": "Sat Dec 12 at 10 or 11:30 a.m. A 30-minute, sensory-friendly symphony brass concert for little kids, with crafts before. No prices posted Dec 9.",
-          "href": "#march-of-the-toys"
         },
         {
           "until": "2026-12-20",
@@ -1120,14 +1310,9 @@
           "name": "New Year's Eve",
           "text": "Dec 31 picks for kids: SeaWorld fireworks at 9 p.m. (check what admission covers) and LEGOLAND's Kids' New Year's Eve countdown with early fireworks (time not posted).",
           "href": "#seaworld-christmas"
-        },
-        {
-          "until": "2026-12-05",
-          "name": "Ocean Beach Holiday Parade",
-          "text": "Sat Dec 5 on Newport Ave. The crooked tree is lit at 5 p.m. and the parade starts at 5:05; the organizer lists no ticket.",
-          "href": "#ob-holiday-parade"
         }
-      ]
+      ],
+      "news_limit": 3
     },
     "orlando": {
       "place": "Orlando",

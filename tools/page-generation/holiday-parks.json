@@ -51,14 +51,13 @@
         "New Christmas parade and Dolphin Island Christmas"
       ],
       "extra": "The snowflake scavenger-hunt map costs extra.",
-      "watch": "Fireworks on Dec 12 and Dec 31 only.",
+      "watch": "One fireworks night left: Thu Dec 31.",
       "source_label": "SeaWorld San Diego Christmas Celebration page",
       "source_url": "https://seaworld.com/san-diego/events/christmas/",
-      "price_source_label": "SeaWorld San Diego tickets page",
-      "price_source_url": "https://seaworld.com/san-diego/tickets/special-offers/",
-      "price_observed_on": "2026-11-15",
-      "observed_on": "2026-11-23",
-      "date_note": "SeaWorld's page prints the end year as 2026; we read it as Jan 3, 2027."
+      "price_source_label": "SeaWorld San Diego limited-time offers page",
+      "price_source_url": "https://seaworld.com/san-diego/tickets/limited-time-offers/",
+      "price_observed_on": "2026-12-14",
+      "observed_on": "2026-12-15"
     },
     {
       "id": "seaworld-san-antonio",
@@ -179,26 +178,26 @@
       "event": "Christmas Bricktacular",
       "start_on": "2026-11-21",
       "end_on": "2027-01-03",
-      "dates": "Dec 12-13, 19-31, Jan 1-3 (earlier dates have passed)",
+      "dates": "Dec 19-31, Jan 1-3 (earlier dates have passed)",
       "admission": "included",
       "ticket_each": 69,
-      "price_note": "From $69 each, a sale price that ends Dec 6. The gate price is $139 each.",
+      "price_note": "From $69 each online, offer listed to Jan 3: one dated day by Jan 10 plus a free return day Jan 11 to Feb 28. The gate price is $139 each.",
       "kids": [
         "Feed LEGO reindeer at Reindeer Refuel",
         "Giant LEGO tree lights up with snow every event night at 5 p.m.",
         "Photos with LEGO characters"
       ],
       "extra": "Parking and tax.",
-      "watch": "Fireworks on Dec 12 and Dec 19-31 only; Thu Dec 31 is Kids' New Year's Eve, an early fireworks countdown included with eligible tickets and select passes (time not posted yet; LEGOLAND guide read Dec 11). The Holiday Sleepover package (early ride access, dance party) was no longer listed on Dec 9.",
-      "source_label": "LEGOLAND California Christmas Bricktacular page",
-      "source_url": "https://www.legoland.com/california/things-to-do/seasonal-events/holidays/",
-      "observed_on": "2026-11-28",
-      "price_observed_on": "2026-11-30",
-      "price_source_label": "LEGOLAND California Kids' New Year's Eve page (also the Dec 31 event)",
-      "price_source_url": "https://www.legoland.com/california/things-to-do/seasonal-events/kids-new-years-eve/",
-      "price_until": "2026-12-06",
-      "sale_ends": "2026-12-06",
-      "date_note": "The dates carry no year; we read them as this season."
+      "watch": "Park hours Dec 19 to Jan 2: 10 a.m. to 7 p.m.; Jan 3 to 6 p.m. Fireworks Dec 19-31 only. Thu Dec 31 is Kids' New Year's Eve, an early fireworks countdown included with eligible tickets and select passes (time not posted yet; LEGOLAND guide read Dec 11).",
+      "source_label": "LEGOLAND California Christmas Bricktacular guide 2026",
+      "source_url": "https://www.legoland.com/california/our-company/blog/legoland-christmas-bricktacular-guide/",
+      "observed_on": "2026-12-15",
+      "price_observed_on": "2026-12-15",
+      "price_source_label": "LEGOLAND California holiday sale page",
+      "price_source_url": "https://www.legoland.com/california/deals/holiday-sale/",
+      "price_until": "2027-01-03",
+      "sale_ends": "2027-01-03",
+      "figure_label": "gate $139 each (≈ $556 for 4)"
     },
     {
       "id": "legoland-florida",
