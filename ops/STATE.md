@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-15 transactions=9
-run: {id: 2026-12-15T15:04Z, started_at: 2026-12-15T15:04Z}
-last_public_release: 7d3b4cb6 12-15 Chicago Christmas page: Dec 24/25 hours, Skydeck card, last Holiday Train days (live); before: 0dc0ad52 NYC Christmas page
+today: 2026-12-15 transactions=10
+run: none
+last_public_release: 1a573ec6 12-15 San Diego Christmas page: ice rink, Dec 24/25 cards with costs, Jingle Jets + LEGOLAND $ (live); before: 7d3b4cb6 Chicago Christmas page
 active: none
 
 ## Holds (what, unblock)
@@ -31,6 +31,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-15 (15:04Z run) G16 step 4 (live 1a573ec6): San Diego Christmas page adds Rady ice rink (≈ $70-$80, $100 from Dec 21), one card each for Dec 24 and 25 with costs, Jingle Jets $100 for 4, LEGOLAND $69 sale to Jan 3 (also parks page); wrong Holiday Wonderland entry rule removed. Integrity PASS_WITH_P3, persona 3.75, design 4.0. NEXT: 2 normal trend flags (NY paid leave, Orlando run); BEFORE Dec 18: ski dates that will fail QA (Las Vegas city page Dec 18, Windham Dec 19); A5 answer; same re-read for DC/Orlando/SA/Boston Christmas; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
 - 12-15 (14:03Z run) G16 step 4 (live 7d3b4cb6): Chicago Christmas page now posts Dec 24 hours for 4 places and 3 Dec 25 options, adds Skydeck (from ≈ $112 for 4), last Holiday Train days; ZooLights and others keep prices to Jan 3 (ZooLights would have hidden Dec 20). Integrity PASS_WITH_P3, persona 3.83, design 4.0. Trend flag t-70b1cbe8d1 (weather) closed. NEXT: A5 answer; same re-read for SD/DC/Orlando/SA/Boston Christmas; LEGOLAND passes duplicate photo; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
 - 12-15 (13:04Z run) G16 step 4 (live 0dc0ad52): NYC Christmas page now lists 10 outings open Dec 24 and 5 on Dec 25; lanterns ≈ $84 for 4 (bundle), Harry Potter trail from ≈ $128 on sale (hides Dec 23); last cheap zoo night Dec 17 on top; past advice removed. Integrity PASS_WITH_P3, persona 3.92, design 3.86 (D34). Trend flag t-7474d8ab71 (toy donation) closed. NEXT: A5 answer; LEGOLAND passes duplicate photo; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
-- 12-15 (12:03Z run) G16 rollover (live 308c3c5e): Black Friday page now says who the 5 open passes suit ($36-$240 saved, 2 or 3 visits), names every park's place, and keeps 12 dated Black Friday pass prices in a closed section. Off-season version built, OFF (persona 3.40). Integrity PASS_WITH_P3, persona 3.67 (D34), design 4.0. NEXT: A5 answer; Muse P3 LEGOLAND duplicate photo; Dec 15 re-reads (HOLDS); Chicago hotels (audit 1); picks row 1 from Dec 17.
