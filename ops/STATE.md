@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-15 transactions=12
-run: {id: 2026-12-15T18:04:19Z, started_at: 2026-12-15T18:04:19Z}
-last_public_release: b027b228 12-15 Orlando Christmas page: Dec 24/25 cards with costs, free nightly tree show, SEA LIFE + Eye (live); before: c4d34376 DC Christmas page
+today: 2026-12-15 transactions=13
+run: none
+last_public_release: 6e602343 12-15 San Antonio Christmas page: Dec 24/25 cards with costs, real zoo prices, Pearl rink, River Walk boat, Light Park (live); before: b027b228 Orlando Christmas page
 active: none
 
 ## Holds (what, unblock)
@@ -31,6 +31,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-15 (18:04Z run) G16 step 4 (live 6e602343): San Antonio Christmas page has a card each for Dec 24/25 with costs (zoo ≈ $32 on Dec 25, ≈ $108-$142 other days; was shown as ≈ $32), plus Pearl rink (≈ $80), River Walk boat (≈ $65, reseller), The Light Park. Integrity PASS_WITH_P3 (c3), persona 3.92, design 3.71. Resort-status dispatched 18:33Z, success. NEXT: 2 normal trend flags (Orlando lanterns to Feb 14: fix the page end date; SA restaurants); zoo "from ≈ $32" on SA itinerary + things-to-do (HOLDS SA); A5 answer; same re-read for Boston Christmas; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
 - 12-15 (17:03Z run) G16 step 4 (live b027b228): Orlando Christmas page has a card each for Dec 24/25 with costs, the free nightly Lake Eola tree show to Jan 6, SEA LIFE + Orlando Eye (from ≈ $140), first lantern price (≈ $90), SeaWorld corrected $240 -> $280. Integrity PASS_WITH_P3, persona 3.75, design 4.0. 3 AMC popcorn flags closed. NEXT: any new trend flag; resort-status dispatch after 18:30Z if today unread; A5 answer; same re-read for SA/Boston Christmas; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
 - 12-15 (16:04Z run) G16 step 4 (live c4d34376): DC Christmas page adds Washington Harbour rink (≈ $76 for 4, open Dec 24 and 25) and Sculpture Garden rink (≈ $82), a card per day for Dec 24/25 with costs, Folger holiday hours; Winter Walk now ≈ $92-$96 to Dec 31. Integrity PASS_WITH_P3, persona 3.75, design 3.86 (D34). Ski dates for Dec 18/19 need no fix: rehearsal clean Dec 19, 20, 26 (seo-qa still warns). NEXT: 3 AMC popcorn trend flags (national snack offer: first check); A5 answer; same re-read for Orlando/SA/Boston Christmas; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
-- 12-15 (15:04Z run) G16 step 4 (live 1a573ec6): San Diego Christmas page adds Rady ice rink (≈ $70-$80, $100 from Dec 21), one card each for Dec 24 and 25 with costs, Jingle Jets $100 for 4, LEGOLAND $69 sale to Jan 3 (also parks page); wrong Holiday Wonderland entry rule removed. Integrity PASS_WITH_P3, persona 3.75, design 4.0. NEXT: 2 normal trend flags (NY paid leave, Orlando run); BEFORE Dec 18: ski dates that will fail QA (Las Vegas city page Dec 18, Windham Dec 19); A5 answer; same re-read for DC/Orlando/SA/Boston Christmas; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
