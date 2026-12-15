@@ -148,3 +148,14 @@ test("G16 row 12: DC family-of-4 totals match the posted prices, hide after 30 d
   assert.doesNotMatch(visible(skiPage("washington-dc", data, "2026-12-25")), /\$332/);
   assert.doesNotMatch(visible(skiPage("washington-dc", data, "2027-01-13")), /\$49|\$19\b|\$14\b|\$879/);
 });
+
+test("G16 row 12: Las Vegas starting totals match the posted prices, hide after 30 days, and dated lines drop", () => {
+  const data = skiData();
+  const on = visible(skiPage("las-vegas", data, "2026-12-14"));
+  const totals = { "Lee Canyon lowest first day": 2 * 9 + 4 * 10 + 2 * 12 + 2 * 39, "Brian Head walk-up gear": 2 * 46 + 2 * 35 + 2 * 11 };
+  for (const [name, sum] of Object.entries(totals)) assert.ok(on.includes(`$${sum}`), `${name}: $${sum}`);
+  assert.equal(data.cities["las-vegas"].lessons.rows.length, data.cities["las-vegas"].hills.length);
+  assert.match(on, /Eagle Point[^.]*won't open for 2026–27|Eagle Point[^.]*won&#39;t open for 2026–27/);
+  assert.doesNotMatch(visible(skiPage("las-vegas", data, "2026-12-22")), /22 of 34/);
+  assert.doesNotMatch(visible(skiPage("las-vegas", data, "2027-01-14")), /\$\d/);
+});
