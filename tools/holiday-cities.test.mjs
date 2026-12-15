@@ -485,13 +485,28 @@ test("Chicago Lightscape (read Nov 18, re-read Dec 6): unpriced card, news line 
   assert.ok(dec20.includes("Fri Jan 1 is 21+ only") && !dec20.includes("Dec 10")); // no past 21+ night
 });
 
+// The Boston page as it stood before the Dec 14-15 re-read: seven outings, one of them priced, nothing confirmed open on Dec 25.
+function bostonBeforeDec15(all) {
+  const copy = structuredClone(all);
+  const city = copy.cities.boston;
+  const added = new Set(["comm-ave-lights", "la-salette", "enchanted-village", "snowport", "sowa-market", "festival-of-trees", "night-lights", "edaville", "pru-santa"]);
+  city.events = city.events.filter((ev) => !added.has(ev.id));
+  city.picks = [];
+  city.highlights = [];
+  city.christmas_days = { until: "2026-12-25", eve_unknown: true, unknown_inline: true, say_none_open: true, items: [
+    { id: "holiday-pops-kids", short: "Pops Kids’ Matinee", dec24: "11 a.m., the last Kids’ Matinee of the season" },
+    { id: "zoolights", short: "Stone Zoo ZooLights", dec24: "usual hours 4 to 9:30 p.m.", dec25: "closed", dec25_note: "zoo’s page gives no year" },
+  ] };
+  return copy;
+}
+
 test("Boston Faneuil Hall lighting (read Nov 18): unpriced Nov 21 card, not counted free, drops after Nov 21", () => {
   const before = holidayCityPage("boston", undefined, "2026-11-18");
   const card = before.match(/id="faneuil-lighting"[\s\S]*?<\/article>/)[0];
   assert.match(card, /No ticket listed/);
   assert.match(card, /tree is lit at 6 p\.m\./);
   assert.doesNotMatch(card, /\$\d|Free:/);
-  assert.match(before, /4 of 10 free/);
+  assert.doesNotMatch(before.match(/id="holiday-answer"[\s\S]*?<\/section>/)[0].match(/<strong>Free:[\s\S]*?<\/li>/)[0], /faneuil/);
   assert.match(before.match(/id="holiday-answer"[\s\S]*?<\/section>/)[0], /Sat Nov 21:<\/strong> <a href="#faneuil-lighting">/);
   const after = holidayCityPage("boston", undefined, "2026-11-22");
   assert.ok(!after.includes('id="faneuil-lighting"') && !after.includes('href="#faneuil-lighting"'));
@@ -891,14 +906,15 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(saDay, /couldn&#39;t confirm holiday hours[^\n]*#seaworld">Christmas Celebration \(SeaWorld\)<\/a>/);
   assert.match(saEve, /#rock-holidays">Rink at The Rock<\/a>: 11 a\.m\. to 7 p\.m\./);
   assert.doesNotMatch(saSection, /#caverns|#holidays-at-hemisfair/);
-  // Boston (12-02): Eve Pops matinee + ZooLights; ZooLights closed Dec 25; Nutcracker visible as "might be open".
+  // Boston's Dec 1-14 record (one line per day, nothing confirmed open Dec 25) keeps the say_none_open and unknown_inline forms covered.
   assert.deepEqual(validateChristmasDays(data.cities.boston), []);
-  const bosSection = holidayCityPage("boston", data, "2026-12-01").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
+  const bosOld = bostonBeforeDec15(data);
+  const bosSection = holidayCityPage("boston", bosOld, "2026-12-01").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
   assert.match(bosSection, /Christmas Eve, Thu Dec 24:<\/strong> <a href="#holiday-pops-kids">[^<]*<\/a>: 11 a\.m\./);
   assert.match(bosSection, /Christmas Day, Fri Dec 25:<\/strong> nothing on this page is confirmed open\./);
   assert.match(bosSection, /Closed Fri Dec 25:<\/strong> <a href="#zoolights">[^<]*<\/a> \(zoo’s page gives no year\)/);
   assert.doesNotMatch(holidayCityPage("las-vegas", data, "2026-12-01"), /confirmed open\./);
-  assert.match(validateChristmasDays({ ...data.cities.boston, christmas_days: { ...data.cities.boston.christmas_days, say_none_open: true, items: [{ id: "zoolights", dec25: "open" }] } }).join("\n"), /say_none_open with an outing open/);
+  assert.match(validateChristmasDays({ ...bosOld.cities.boston, christmas_days: { ...bosOld.cities.boston.christmas_days, say_none_open: true, items: [{ id: "zoolights", dec25: "open" }] } }).join("\n"), /say_none_open with an outing open/);
   assert.match(bosSection, /Might be open Thu Dec 24 and Fri Dec 25, check first:<\/strong> <a href="#nutcracker">/);
   assert.doesNotMatch(bosSection, /#pru-santa|#first-night|<details/);
   assert.equal(holidayCityPage("boston", data, "2026-12-26").includes("holiday-xmas-title"), false);
@@ -1123,11 +1139,12 @@ test("Boston Discovery Museum Noon Year's Eve (read Dec 11): $19 a person, ≈ $
   assert.match(card, /free with admission/);
   assert.match(page, /Noon Year&#39;s Eve for young kids/);
   // One priced card (persona P1 12-11): no paid-mode headline or 'per outing' figure; the answer lists it as Priced.
-  const answer = page.match(/id="holiday-answer"[\s\S]*?<\/section>/)[0];
+  const onePriced = holidayCityPage("boston", bostonBeforeDec15(holidayCitiesData()), "2026-12-11");
+  const answer = onePriced.match(/id="holiday-answer"[\s\S]*?<\/section>/)[0];
   assert.match(answer, /<strong>Priced:<\/strong> <a href="#discovery-noon-year">[^<]+<\/a>, New Year&#39;s Eve morning: ≈&nbsp;\$76 for 4 \(estimate\)/);
-  assert.match(answer, /of 10 free|of \d+ free/);
+  assert.match(answer, /of \d+ free/);
   assert.doesNotMatch(answer, /per outing/);
-  assert.match(page, /<title>Boston Christmas With Kids: Dates and What's Free<\/title>/);
+  assert.match(onePriced, /<title>Boston Christmas With Kids: Dates and What's Free<\/title>/);
   const after = holidayCityPage("boston", undefined, "2027-01-01");
   assert.ok(!after.includes('id="discovery-noon-year"') && !after.includes("Noon Year&#39;s Eve for young kids"));
 });
@@ -1187,4 +1204,31 @@ test("San Diego Dec 14-15 reads: Rady rink price steps up Dec 21, Jingle Jets is
   assert.doesNotMatch(card("seaworld-christmas", "2026-12-25"), /Orcas/);
   assert.doesNotMatch(card("skating-by-the-sea", "2026-12-26"), /Christmas/);
   for (const id of ["legoland-bricktacular", "seaworld-christmas"]) assert.doesNotMatch(card(id, "2027-01-01"), /Dec 31|New Year/, id);
+});
+
+test("Boston Dec 14-15 reads: free and priced outings, Christmas days by day, past dates and sold-out nights leave", () => {
+  const data = holidayCitiesData();
+  const by = Object.fromEntries(data.cities.boston.events.map((ev) => [ev.id, ev]));
+  const page = (day) => holidayCityPage("boston", data, day);
+  const card = (id, day) => page(day).match(new RegExp(`<article id="${id}"[\\s\\S]*?</article>`))?.[0] ?? "";
+  // Family of 4 (2 adults, kids 4 and 8) from the published prices.
+  assert.equal(by["sowa-market"].cost_low, 2 * 10);
+  assert.deepEqual([by["festival-of-trees"].cost_low, by["festival-of-trees"].cost_high], [2 * 24 + 2 * 8, 2 * 29 + 2 * 10]);
+  assert.deepEqual([by["night-lights"].cost_low, by["night-lights"].cost_high], [2 * 26 + 2 * 16, 2 * 29 + 2 * 19]);
+  assert.equal(by.edaville.cost_low, Math.round(4 * 38.15));
+  const answer = page("2026-12-16").match(/id="holiday-answer"[\s\S]*?<\/section>/)[0];
+  assert.match(answer, /≈ \$20 to \$153/);
+  assert.match(answer, /Open Christmas Day:<\/strong> <a href="#la-salette">/);
+  // A news report's ZooLights price is labelled and stays out of the family range.
+  assert.match(card("zoolights", "2026-12-16"), /Check live<small>[^<]*WBUR reported/);
+  assert.equal(by.zoolights.cost_low, undefined);
+  const section = page("2026-12-16").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)[0];
+  const [eve, day] = section.split("<h3>Christmas Day, Fri Dec 25</h3>");
+  for (const id of ["holiday-pops-kids", "enchanted-village", "sowa-market", "snowport", "festival-of-trees", "la-salette", "zoolights"]) assert.match(eve.split("Not on:")[0], new RegExp(`<li><a href="#${id}"`), id);
+  assert.deepEqual([...day.split("Not on:")[0].matchAll(/<li><a href="#([^"]+)"/g)].map((m) => m[1]), ["la-salette"]);
+  assert.match(card("edaville", "2026-12-19"), /sold out Fri Dec 18 and Sat Dec 19/);
+  assert.doesNotMatch(page("2026-12-20"), /sold out|Dec 18 4|selling out/);
+  for (const d of ["2026-12-26", "2026-12-27"]) assert.doesNotMatch(page(d), /Christmas Eve|Christmas Day|Dec 2[0-5]\b/, d);
+  assert.doesNotMatch(card("holiday-pops-kids", "2026-12-21"), /Dec 19|Dec 20/);
+  for (const id of ["edaville", "sowa-market", "snowport"]) assert.equal(card(id, "2026-12-28"), "", id);
 });
