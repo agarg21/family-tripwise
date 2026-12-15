@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-14 transactions=15
-run: none
+run: {id: 2026-12-15T04:04Z, started_at: 2026-12-15T04:04Z}
 last_public_release: b5e36288 12-15 03:5xZ NYC ski page re-priced (live); before: 0068d6d5 SD Coastal Christmas
 active: none
 
