@@ -9374,7 +9374,31 @@
       "short": "Las Vegas",
       "card": "holidays-las-vegas",
       "party": "2 adults + 2 kids, ages 4 and 8",
-      "answer_note": "estimate before taxes and fees: Ethel M's garden ($3 a person) to the Oasis rink (from $30 a person).",
+      "answer_note": [
+        {
+          "text": "estimate before taxes and fees: Ethel M's garden to the Oasis rink.",
+          "until": "2027-01-03"
+        },
+        {
+          "text": "Enchant, Magical Forest: no price found.",
+          "until": "2026-12-27"
+        },
+        {
+          "text": "Magical Forest: no price found.",
+          "from": "2026-12-28",
+          "until": "2027-01-01"
+        },
+        {
+          "text": "estimate before taxes and fees: Downtown Summerlin's train rides to the Oasis rink.",
+          "from": "2027-01-04",
+          "until": "2027-01-04"
+        },
+        {
+          "text": "estimate: train rides at Downtown Summerlin. Skating there costs more.",
+          "from": "2027-01-05",
+          "until": "2027-01-18"
+        }
+      ],
       "check_note": "The Bass Pro Shops dates come from the chain's 2026 announcement (read Nov 9) and the Las Vegas store page (read Nov 10). The Magical Forest's and Enchant's ticket prices weren't on a page we could read.",
       "table_note": "Estimates, not quotes; taxes, fees or parking may be added, see each card.",
       "also": {
@@ -9406,15 +9430,28 @@
           "ids": [
             "magical-forest"
           ],
-          "why": "Rides, a 50-foot slide and mini golf. Rides need riders 42 inches tall unless a grown-up rides along."
+          "why": [
+            "Rides, a 50-foot slide and mini golf. Rides need riders 42 inches tall unless a grown-up rides along. We found no ticket price.",
+            {
+              "text": "Not open Dec 25: Glittering Lights is (≈ $39 to $44 a car).",
+              "until": "2026-12-25"
+            }
+          ]
         },
         {
           "label": "Keeping tickets at zero",
           "ids": [
-            "summerlin-parade",
-            "bass-pro-santa"
+            "bellagio-conservatory",
+            "bass-pro-santa",
+            "summerlin-parade"
           ],
-          "why": "No ticket listed for either; parking, food or photo packages may cost.",
+          "why": [
+            {
+              "text": "The parade page lists no ticket.",
+              "until": "2026-12-19"
+            },
+            "Parking, food or photo packages may cost extra."
+          ],
           "partial": true
         },
         {
@@ -9425,7 +9462,7 @@
           "why": [
             "Ages 3 and up, with skates included in the fee. Under-18s need an adult 21 or older.",
             {
-              "text": "Cheaper, for all ages: the Rock Rink at Downtown Summerlin, $18 to $22 a skater (its page doesn't say if skates are included).",
+              "text": "Lower listed price, all ages: the Rock Rink at Downtown Summerlin, $18 to $22 a skater; check if skates are included.",
               "until": "2027-01-14"
             }
           ]
@@ -9509,26 +9546,7 @@
           "id": "glittering-lights",
           "name": "Glittering Lights drive-through",
           "place": "Las Vegas Motor Speedway, 7000 Las Vegas Blvd N (north of the city, I-15 exit 54)",
-          "dates": [
-            {
-              "text": "Now to Jan 3, 2027: 5 to 9 p.m. to Dec 16, then",
-              "until": "2026-12-16"
-            },
-            {
-              "text": "Now to Jan 3, 2027:",
-              "until": "2027-01-01",
-              "from": "2026-12-17"
-            },
-            {
-              "text": "4:30 to 10 p.m. nightly Dec 17 to Jan 1,",
-              "until": "2027-01-01"
-            },
-            {
-              "text": "5 to 10 p.m. Jan 2 and",
-              "until": "2027-01-02"
-            },
-            "4:30 to 9 p.m. Jan 3"
-          ],
+          "dates": "Now to Jan 3, 2027, nightly from 4:30 or 5 p.m.",
           "start_on": "2026-11-06",
           "end_on": "2027-01-03",
           "table_when": [
@@ -9546,6 +9564,11 @@
             "Kids stay in the car for six million lights on a three-mile drive; about 30 to 45 minutes",
             {
               "text": "Open Christmas Eve and Christmas Day, 4:30 to 10 p.m. on its calendar",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "Open Christmas Day, 4:30 to 10 p.m. on its calendar",
+              "from": "2026-12-25",
               "until": "2026-12-25"
             },
             {
@@ -9555,18 +9578,30 @@
           ],
           "extra": [
             {
-              "text": "Santa Tram, an open-air ride instead of your car: $25 a person (about $100 for 4; 2 and under free), Dec 17 to 23, 5 to 7:30 p.m.",
+              "text": "Santa Tram (open-air ride, Dec 17 to 23): $25 a person, 2 and under free.",
               "until": "2026-12-23"
             },
-            "Fast Pass, $64 per car, uses a faster lane on busy nights."
+            "Fast Pass carload for a faster lane: $64 instead of $39 to $44."
           ],
           "extra_stale": "Fast Pass costs extra; check prices on the Glittering Lights site.",
           "watch": [
             {
-              "text": "One Christmas Eve calendar entry says 5 p.m., not 4:30.",
-              "until": "2026-12-24"
+              "text": "Calendar hours: 5 to 9 p.m. to Dec 16.",
+              "until": "2026-12-16"
             },
-            "There are no restrooms on the route; a few speedway restrooms are open near the entry. The site says not to follow GPS: use exit 54 (Speedway Blvd). It runs rain or shine."
+            {
+              "text": "Calendar hours: 4:30 to 10 p.m. Dec 17 to Jan 1; 5 to 10 p.m. Jan 2; 4:30 to 9 p.m. Jan 3. Its older fact sheet says 5 to 9 p.m. Sunday to Thursday, so check the day's hours.",
+              "until": "2027-01-03"
+            },
+            {
+              "text": "Second calendar entries for Dec 24 and 31 say 5 p.m., not 4:30.",
+              "until": "2026-12-31"
+            },
+            {
+              "text": "The Santa Tram runs 5 to 7:30 p.m.",
+              "until": "2026-12-23"
+            },
+            "No restrooms on the route; a few speedway restrooms are open near the entry. The site says not to follow GPS: use exit 54 (Speedway Blvd). It runs rain or shine."
           ],
           "observed_on": "2026-12-15",
           "sources": [
@@ -9644,7 +9679,13 @@
           "extra": "Skating, the snow slide and preferred parking; no prices on the pages we read. Free parking is first come, first served.",
           "extra_stale": "Skating, the snow slide and preferred parking; no prices on the pages we read. Free parking is first come, first served.",
           "cost_note": "No ticket price is on the pages we could read; check the booking page. A family offer for 2 adults and 2 juniors is listed without a price.",
-          "watch": "No refunds. Strollers may have to be parked outside the maze. Bags must be soft-sided, 16 x 16 x 8 inches or smaller. We saw no nightly hours or Christmas Day plans.",
+          "watch": [
+            "No refunds. Strollers may have to be parked outside the maze. Bags must be soft-sided, 16 x 16 x 8 inches or smaller. We saw no nightly hours.",
+            {
+              "text": "No Christmas Day plans are posted.",
+              "until": "2026-12-25"
+            }
+          ],
           "sources": [
             {
               "label": "Enchant Christmas Las Vegas",
@@ -9721,10 +9762,10 @@
           "place": "Macy's Promenade and The Lawn, Downtown Summerlin (west Las Vegas)",
           "dates": [
             {
-              "text": "Santa Chalet daily to Dec 24, 11 a.m. to 8 p.m. (Sun to 7 p.m.);",
+              "text": "Santa daily to Dec 24, regular hours 11 a.m. to 8 p.m. (Sun to 7 p.m.);",
               "until": "2026-12-24"
             },
-            "Rock Rink and train to Jan 18, 2027. Rink: Mon to Thu 4 to 9 p.m., Fri 4 to 10 p.m., Sat 10 a.m. to 10 p.m., Sun 11 a.m. to 8 p.m."
+            "Rock Rink and train to Jan 18, 2027"
           ],
           "start_on": "2026-11-13",
           "end_on": "2027-01-18",
@@ -9743,10 +9784,10 @@
           "cost_high": 28,
           "cost_from": true,
           "cost_basis": "4 rides on the Jupiter Express holiday train at $7 each (adults and kids pay the same)",
-          "cost_note": "Train rides are per person, kids and adults alike. Rink prices are listed by day, with no child price.",
+          "cost_note": "Train rides are per person, kids and adults alike. The holidays page lists rink prices by day, with no child price and no word on skates; the Nov 3 announcement has a skate rental price instead. Check what's included before you book.",
           "kids": [
             {
-              "text": "Skating for 4: ≈ $72 midweek ($18 each) or ≈ $88 Fri to Sun ($22 each)",
+              "text": "Skating for 4: ≈ $72 midweek or ≈ $88 Fri to Sun ($18 or $22 each)",
               "stale": "Rock Rink skating: check live for prices"
             },
             "All ages can skate; book ahead, walk-ups only if there's room",
@@ -9757,25 +9798,26 @@
           ],
           "extra": [
             {
-              "text": "Santa photos, $49.99 for visits Dec 11 to 24; more prints cost extra.",
+              "text": "Santa photos, $49.99 for visits Dec 11 to 24.",
               "until": "2026-12-24"
             },
             {
-              "text": "The rink page doesn't say if skates are included.",
+              "text": "Maybe skates: check before you book.",
               "until": "2027-01-18"
             }
           ],
-          "extra_stale": "The rink page doesn't say if skates are included.",
+          "extra_stale": "Maybe skates: check before you book.",
           "watch": [
+            "Rink hours: Mon to Thu 4 to 9 p.m., Fri 4 to 10 p.m., Sat 10 a.m. to 10 p.m., Sun 11 a.m. to 8 p.m.; no separate holiday hours posted.",
             {
-              "text": "Ice Theater Nutcracker show at the rink Sun Dec 20, 10:45 a.m.",
+              "text": "Nutcracker show at the rink Sun Dec 20, 10:45 a.m.",
               "until": "2026-12-20"
             },
             {
-              "text": "The center's shops close at 6 p.m. on Christmas Eve and all day Christmas Day; the page doesn't give rink, train or Santa hours for those days.",
+              "text": "The center's shops close at 6 p.m. on Christmas Eve and stay closed on Christmas Day; the page gives no rink, train or Santa hours for those days.",
               "until": "2026-12-25"
             },
-            "We saw no parking or stroller notes, and no separate holiday-week rink hours."
+            "We saw no parking or stroller notes."
           ],
           "sensory_until": "2026-12-05",
           "observed_on": "2026-12-15",
@@ -9955,7 +9997,17 @@
         {
           "id": "ethel-m-cactus-garden",
           "label": "Our pick for under 6",
-          "note": "lights nightly, no reservations",
+          "note": [
+            {
+              "text": "nightly except Dec 25, no reservations",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "lights nightly, no reservations",
+              "from": "2026-12-26",
+              "until": "2027-01-03"
+            }
+          ],
           "until": "2027-01-03"
         },
         {
@@ -9967,13 +10019,13 @@
         {
           "id": "summerlin-parade",
           "label": "No ticket listed",
-          "note": "a street parade, Fri and Sat to Dec 19, 6 p.m.",
+          "note": "Fri and Sat to Dec 19, 6 p.m.",
           "until": "2026-12-19"
         },
         {
           "id": "glittering-lights",
           "label": "Open Christmas Day",
-          "note": "4:30 to 10 p.m., one ticket per car",
+          "note": "4:30 to 10 p.m., ≈ $39 to $44 a car",
           "until": "2026-12-25"
         }
       ],

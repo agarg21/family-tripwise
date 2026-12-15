@@ -288,12 +288,19 @@ test("Las Vegas: family figures follow published prices; the unpriced forest say
   for (const day of ["2026-12-22", "2027-01-03"]) assert.match(holidayCityPage("las-vegas", data, day).match(/id="glittering-lights"[\s\S]*?<\/article>/)[0], /≈ \$39 to \$44/);
   // Enchant's pages post no ticket price (Dec 15): no figure from the old Nov 10 read.
   assert.equal(l["enchant-las-vegas"].cost_low, undefined);
+  // The answer note never names an outing that has ended (integrity P2 12-15: it named the garden and rink to Jan 14).
+  const note = (d) => holidayCityPage("las-vegas", data, d).match(/<p class="holiday-answer-figure">[\s\S]*?<\/p>/)?.[0] ?? "";
+  for (const [word, last] of [["Ethel M", "2027-01-03"], ["Oasis", "2027-01-04"], ["Enchant", "2026-12-27"], ["Magical Forest", "2027-01-01"]]) {
+    const next = new Date(Date.parse(last) + 86400000).toISOString().slice(0, 10);
+    assert.ok(note(last).includes(word), `${word} on ${last}`);
+    assert.ok(!note(next).includes(word), `${word} on ${next}`);
+  }
   // Summerlin rink prices hide with the card's read date.
   const summerlin = (d) => holidayCityPage("las-vegas", data, d).match(/id="summerlin-holidays"[\s\S]*?<\/article>/)[0];
   assert.match(summerlin("2027-01-14"), /≈ \$72 midweek/);
   assert.doesNotMatch(summerlin("2027-01-15"), /\$\d/);
   assert.match(summerlin("2026-12-24"), /Santa photos, \$49\.99/);
-  assert.doesNotMatch(summerlin("2026-12-25"), /Santa photos|Santa Chalet daily/);
+  assert.doesNotMatch(summerlin("2026-12-25"), /Santa photos|Santa daily/);
   assert.match(holidayCityPage("las-vegas", data, "2026-12-22"), /≈ \$12 to \$120/);
   assert.doesNotMatch(holidayCityPage("las-vegas", data, "2027-01-15").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
 });
