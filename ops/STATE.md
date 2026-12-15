@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-15 transactions=3
-run: {id: 2026-12-15T08:04Z, started_at: 2026-12-15T08:04Z}
-last_public_release: 8ac2bb59 12-15 07:2xZ Las Vegas ski page re-priced (live); before: 32b38b66 DC ski page
+today: 2026-12-15 transactions=4
+run: none
+last_public_release: b5153cca 12-15 08:30Z Epic Universe pass vs tickets (live); before: 8ac2bb59 Las Vegas ski page
 active: none
 
 ## Holds (what, unblock)
@@ -18,18 +18,18 @@ active: none
 - Zernio: FB only. Skips: Six Flags GA P2s; LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 12 artifact (ran Dec 13 06:00Z) processed 12-13 (58129b49); next cron Sat Dec 19 (dispatch from Dec 20 17:31Z if missing).
 - G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 7 list (ranks 1-40) done (SHAs + P3s: ops/runs). Dec 14 audit written (ops/page-quality/2026-12-14-audit.md); take its list top-down after picks 12-14. Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16; Chicago CAF cruise Dec 21; NYC teens Dec 15. Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
-- GSC: newest snapshot 12-14 (data to Dec 12); scoreboard refreshed 12-14 02Z. Every run whose claim sees a newer ops/gsc-snapshots/*.md updates this pointer AND the scoreboard numbers in its ops commit.
+- GSC: newest snapshot 12-15 (data to Dec 13); scoreboard refreshed 12-15 09Z. Every run whose claim sees a newer ops/gsc-snapshots/*.md updates this pointer AND the scoreboard numbers in its ops commit.
 
 ## Scoreboard (Mondays: newest ops/gsc-snapshots/*.md + live checks)
 | Metric | Baseline 2026-10-27 | Target 2026-11-13 |
 |---|---|---|
-| 28-day clicks / impr. | 8 / 3,202 | ≥15; 46 / 10,277 to Dec 12 (12-14 snapshot) |
-| Sitemap URLs indexed | 31/36; 12-14: 149/189 priority (was 121 flat 4 snapshots) | all or a reason |
+| 28-day clicks / impr. | 8 / 3,202 | ≥15; 48 / 10,630 to Dec 13 (12-15 snapshot) |
+| Sitemap URLs indexed | 31/36; 12-15: 149/189 priority (same as 12-14) | all or a reason |
 | Past-due dates/samples | 7; 0 since Oct 27 | 0 |
 | URLs <3 inbound links | 0 since Oct 27 | 0 |
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-15 08:30Z G16 trend hold (live b5153cca): Universal now posts Epic Universe pass prices; /this-week/ Orlando card (to Dec 22) + Orlando guide park-day bullets: 3-day tickets from $1,188 for 4, Gold passes about $3,680. Integrity PASS_WITH_P3, persona 3.92 each (D28), design 4.0. No Dec 15 posts: Epic 3.73 and SeaWorld SD 3.93 missed the 4.0 bar. NEXT: SeaWorld SD post rewrite (run notes) + rescore; Dec 15 re-reads (HOLDS); Dec 14 audit list; picks row 1 from Dec 17.
 - 12-15 07:2xZ G16 row 12 (live 8ac2bb59): Las Vegas ski page: Lee Canyon first day for 4 from about $160 (estimate, lowest posted prices; no Saturday price readable), Brian Head gear $184, lessons table, tubing, Eagle Point closed 2026-27. Integrity PASS_WITH_P3, persona 3.75, design 4.0 (D34). All 5 city ski pages now re-priced to Jan 13-14. NEXT: Dec 15 re-reads (HOLDS), Dec 14 audit list, picks row 1 from Dec 17, Windham opening before Dec 20, Wisp prices from Dec 20.
 - 12-15 06:5xZ G16 row 12 (live 32b38b66): DC ski page 4 -> 6 hills (Liberty closest, Wintergreen kids' programs); Bryce $291, $571 with rentals, $879 with kids' lessons; lessons table; $319 four-packs end Dec 17. Integrity PASS_WITH_P3, persona 3.75, design 3.71 (D34). NEXT: LV ski page before Dec 26, Dec 15 re-reads (HOLDS), Dec 14 audit list, picks row 1 from Dec 17, Windham opening before Dec 20, Wisp prices from Dec 20.
-- 12-15 05:3xZ G16 row 12 (live 3aa60f75): Chicago ski page 3 -> 5 hills (Alpine Valley $196 beginner / $287 whole hill, Villa Olivia 3 classes $200 per child), Grand Geneva $306, Chestnut $267, $627 all-in beginner Saturday, lessons table. Integrity PASS_WITH_P3, persona 3.75, design 3.71 (D34). 3 trend flags closed. NEXT: DC ski page before Dec 25, LV before Dec 26, Dec 15 re-reads (HOLDS), Dec 14 audit list, picks row 1 from Dec 17.
