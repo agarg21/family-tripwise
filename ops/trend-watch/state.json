@@ -41,16 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "la430bb2da50f": "2026-12-15T00:00Z",
-    "tb021ef53d51b": "2026-12-15T00:00Z",
-    "lb0fb16d6bd33": "2026-12-15T00:00Z",
-    "t2ea3e5056116": "2026-12-15T00:00Z",
-    "l7662cd1931ee": "2026-12-15T00:00Z",
-    "t817069097c8c": "2026-12-15T00:00Z",
-    "l178df8b6826b": "2026-12-15T00:00Z",
-    "t5cdaa2bab2e4": "2026-12-15T00:00Z",
-    "l1aa2f774cd95": "2026-12-15T00:00Z",
-    "t1205880724c0": "2026-12-15T00:00Z",
     "l7cff12bd2ddd": "2026-12-15T01:00Z",
     "tc36ff24d3408": "2026-12-15T01:00Z",
     "lef11e9bac0c5": "2026-12-15T01:00Z",
@@ -456,9 +446,15 @@
     "l41837e0506f1": "2026-12-19T23:00Z",
     "t4fb149a4a175": "2026-12-19T23:00Z",
     "l7b235994855d": "2026-12-19T23:00Z",
-    "tf1ce8254c88a": "2026-12-19T23:00Z"
+    "tf1ce8254c88a": "2026-12-19T23:00Z",
+    "l582df0af12a6": "2026-12-20T00:00Z",
+    "tced6284bd1ac": "2026-12-20T00:00Z",
+    "l2bc90bc48a66": "2026-12-20T00:00Z",
+    "te513ddfdda87": "2026-12-20T00:00Z"
   },
   "recent": [
+    {"k":"2bc90bc48a66","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego/ronald-mcdonald-house-toy-drive/","h":"Ronald McDonald House San Diego aims for 10,000 toys","p":"2026-12-14T23:54Z","fs":"2026-12-15T00:04Z","t":"2026-12-14T23:54Z","s":4,"g":{"fit":["city:San Diego","family:families"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"582df0af12a6","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/free-things-to-do-at-macys-herald-square/","h":"All the free festive things to do, workshops & events at Macy's Herald Square this holiday season, with dates for your…","p":"2026-12-14T23:14Z","fs":"2026-12-15T00:04Z","t":"2026-12-14T23:14Z","s":5,"g":{"fit":["city:New York City (local outlet)","topic:holiday,santa"],"novelty":["published<24h"],"actionable":["place:macy's herald square","price:free"]},"b":["packed"],"e":["macy's herald square"],"f":"t-dfbf319ec8","pr":"normal"},
     {"k":"41837e0506f1","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/download-the-kens-5-app-for-free-live-tv-podcasts-and-more-on-your-smart-tv-this-holiday-season/273-7b2eac5e-9171-44da-a65d-d44d776b15c3","h":"Download the KENS 5 app for free live TV, podcasts, and more on your smart TV this holiday season","p":"2026-12-14T22:25Z","fs":"2026-12-14T23:04Z","t":"2026-12-14T22:25Z","s":4,"g":{"fit":["city:San Antonio (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":["price:free"]}},
     {"k":"7b235994855d","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/child-like-sex-doll-possession-medina-county-texas-arizona-james-william-clark/273-d293bff1-3ce9-41af-944c-baef4b6988cd","h":"Almost a dozen child-like sex dolls found in possession of registered sex offender living in Medina County, officials s…","p":"2026-12-14T22:13Z","fs":"2026-12-14T23:04Z","t":"2026-12-14T22:13Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","family:child"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"246a5de79025","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego/coastal-christmas-del-mar-fairgrounds/","h":"Holiday attraction featuring 'Christmas on the coast' opens in Del Mar","p":"2026-12-14T22:05Z","fs":"2026-12-14T23:04Z","t":"2026-12-14T22:05Z","s":9,"g":{"fit":["city:San Diego","family:kids'","topic:holiday,christmas,lights"],"novelty":["opens","returning","published<24h"],"actionable":["place:spectacular"]},"e":["spectacular"],"f":"t-7a1792623b","pr":"normal"},
@@ -486,7 +482,6 @@
     {"k":"63ac4e65ab6f","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/nyc-holiday-dachshund-meetup-features-dogs-in-santa-suits/","h":"NYC holiday dachshund meetup features dogs in Santa suits","p":"2026-12-14T14:31Z","fs":"2026-12-14T17:05Z","t":"2026-12-14T14:31Z","s":6,"g":{"fit":["city:New York City","topic:holiday,santa"],"novelty":["first","published<24h"],"actionable":[]}},
     {"k":"13bb5aba999c","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/seaworld-orlando-closing-early-severe-weather/74695737","h":"SeaWorld Orlando closing early due to weather","p":"2026-12-14T14:07Z","fs":"2026-12-14T17:05Z","t":"2026-12-14T14:07Z","s":5,"g":{"fit":["city:Orlando","topic:seaworld"],"novelty":["published<24h"],"actionable":["date:monday"]}},
     {"k":"8b6de14216cf","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/14/chicagos-1st-snow-of-the-season-expected-monday/","h":"Chicago's 1st Snow Of The Season Expected Monday","p":"2026-12-14T14:06Z","fs":"2026-12-14T17:05Z","t":"2026-12-14T14:06Z","s":7,"g":{"fit":["city:Chicago","topic:snow"],"novelty":["new","first","published<24h"],"actionable":["date:monday"]}},
-    {"k":"ccdf185a09d5","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/news/crime/body-cam-video-officer-impersonator-investigation-fairfax-county/65-920d0217-106a-4078-b841-8b42237bff80","h":"'I thought there was going to be an emergency' | Reston man busted for impersonating officer","p":"2026-12-14T13:06Z","fs":"2026-12-14T17:05Z","t":"2026-12-14T13:06Z","s":3,"g":{"fit":["city:Washington DC (local outlet)","topic:lights"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"c78be482334d","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/dear-abby/2026/12/14/dearabby-today-dear-abby-boyfriend-frets-about-partners-holiday-plans","h":"Dear Abby: He's concerned that she's spending part of holidays with her ex","p":"2026-12-14T12:00Z","fs":"2026-12-14T12:04Z","t":"2026-12-14T12:00Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:holidays"],"novelty":["published<24h"],"actionable":[]}}
+    {"k":"ccdf185a09d5","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/news/crime/body-cam-video-officer-impersonator-investigation-fairfax-county/65-920d0217-106a-4078-b841-8b42237bff80","h":"'I thought there was going to be an emergency' | Reston man busted for impersonating officer","p":"2026-12-14T13:06Z","fs":"2026-12-14T17:05Z","t":"2026-12-14T13:06Z","s":3,"g":{"fit":["city:Washington DC (local outlet)","topic:lights"],"novelty":["published<24h"],"actionable":[]}}
   ]
 }

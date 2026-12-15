@@ -41,6 +41,42 @@
       ],
       "score": 9,
       "priority": "normal"
+    },
+    {
+      "id": "t-dfbf319ec8",
+      "city": "New York City",
+      "title": "All the free festive things to do, workshops & events at Macy's Herald Square this holiday season, with dates for your calendar",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/free-things-to-do-at-macys-herald-square/",
+          "published": "2026-12-14T23:14Z"
+        }
+      ],
+      "first_seen": "2026-12-15T00:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City (local outlet)",
+          "topic:holiday,santa"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:packed"
+        ],
+        "actionable": [
+          "place:macy's herald square",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "santa",
+        "packed"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
