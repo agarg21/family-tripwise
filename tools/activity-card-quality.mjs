@@ -8,7 +8,7 @@ import { validDate } from "./hotel-evidence.mjs";
 const ROOT = fileURLToPath(new URL("../", import.meta.url));
 const MODEL = "tools/page-generation/upgrade-page-data.mjs";
 const PROFILES = Object.freeze({
-  "things-to-do/san-antonio-with-kids.html": ["2026-11-15", "November 15, 2026 (zoo November 11)"],
+  "things-to-do/san-antonio-with-kids.html": ["2026-11-15", "November 15, 2026 (zoo December 15)"],
   "things-to-do/chicago-with-kids.html": ["2026-12-08", "December 8-11, 2026 (river cruise and 360 CHICAGO Dec 8; Lincoln Park Zoo and Griffin MSI Dec 9; Children's Museum, Field Museum, Shedd policies, Maggie Daley Play Garden and Park District beaches Dec 11; Shedd plan-a-visit and cruise FAQ Nov 8)"],
   "things-to-do/new-york-city-with-kids.html": ["2026-12-09", "December 9, 2026 (some December 8)"],
 });

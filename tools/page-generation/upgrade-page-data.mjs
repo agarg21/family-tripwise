@@ -363,7 +363,7 @@ export const activityPages = {
     baseReplacements: [
       ["<h1>Things to do in San Antonio with kids</h1>", "<h1>Things to Do in San Antonio With Kids: 13 Picks by Trip Style</h1>"],
       ["<p>Use the River Walk, Alamo, museums, theme parks, and Pearl District without underestimating heat, walking time, or nap breaks.</p>", "<p>One anchor a day. Family of 4 (2 adults, kids 4 and 8), tickets-only estimate: Hemisfair and the Missions free · DoSeum ≈ $72 · SeaWorld from ≈ $216.</p>"],
-      ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Last updated:</strong> December 9, 2026 <span aria-hidden=\"true\">·</span> <strong>Ticket prices checked:</strong> November 1, 2026 (zoo November 11; DoSeum, Witte and Botanical Garden November 15)</p>"],
+      ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Last updated:</strong> December 15, 2026 <span aria-hidden=\"true\">·</span> <strong>Ticket prices checked:</strong> November 1, 2026 (zoo December 15; DoSeum, Witte and Botanical Garden November 15)</p>"],
       ["Family Tripwise compares official attraction and hotel information, family logistics, search-intent research, and practical planning tradeoffs like age fit, stroller friction, weather backup, nap timing, walking distance, and lodging base.", "Family Tripwise compares official attraction and city pages for age fit, heat or rain backup, cost, time and location."],
       ["<div><dt>Best toddler ideas</dt><dd>The DoSeum, San Antonio Zoo</dd></div>", "<div><dt>Younger-child day</dt><dd>The DoSeum, Hemisfair, or the zoo</dd></div>"],
       ["<div><dt>Best teen ideas</dt><dd>Natural Bridge Caverns, Six Flags Fiesta Texas</dd></div>", "<div><dt>Older-kid day</dt><dd>Caverns, missions, or one theme park</dd></div>"],
@@ -542,7 +542,7 @@ export const activityPages = {
     comparisonClass: "teen-comparison ds-table sa-kids-ds",
     comparisonCostNote: "Family of 4 estimate (2 adults, kids 4 and 8), tickets only: DoSeum ≈ $72, Witte ≈ $56, Six Flags from ≈ $196 or SeaWorld from ≈ $216 (kids at the adult price); parking, taxes and fees extra where charged.",
     compactDetails: true,
-    comparisonNote: "Dollar prices are official prices read November 1, 2026 (zoo November 11; DoSeum, Witte and Botanical Garden re-read November 15). Role, time, weather and friction labels are editorial estimates, not venue guarantees.",
+    comparisonNote: "Dollar prices are official prices read November 1, 2026 (zoo December 15; DoSeum, Witte and Botanical Garden re-read November 15). Role, time, weather and friction labels are editorial estimates, not venue guarantees.",
     quickEyebrow: "Choose a trip shape",
     quickTitle: "Five useful ways to start",
     quickNote: "These are conditional starts, not universal rankings. Pick the route that matches the family's age mix, heat tolerance, budget, and main trip anchor.",
@@ -558,7 +558,7 @@ export const activityPages = {
       ["GO RIO narrated cruise", "Seated city orientation", "35 min plus wait", "Paid; no price on the official pages Nov 1; check live", "Downtown River Walk", "Weather-dependent", "Boarding, wait, fixed time aboard", "Daily 10 a.m.-10 p.m. most of the year, weather permitting; tickets not tied to a date or time"],
       ["The DoSeum", "Younger-child hands-on anchor", "2-4 hrs", "≈ $72 ($18 a person, ages 1+; under 1 free)", "Broadway", "Strong indoor option", "Crowds and age ceiling; closed Tuesdays", "Hours, sensory calendar; parking free"],
       ["Hemisfair and Yanaguana Garden", "Free play and reset", "45 min-2 hrs", "Free public park", "Downtown", "Outdoor", "Heat and current water/play conditions", "Open daily 5 a.m.-midnight; park notices and weather"],
-      ["San Antonio Zoo", "Animal half or full day", "3-5 hrs", "From ≈ $32 (as low as $8 a person, ages 3+; price varies); garage free during zoo hours", "Brackenridge Park", "Mostly outdoor", "Heat, scale, optional add-ons", "Hours, tickets, happenings"],
+      ["San Antonio Zoo", "Animal half or full day", "3-5 hrs", "≈ $108 to $142 ($30-$40 ages 12+, $24-$31 ages 3-11, price varies by day); $8 a person on select locals days; garage free during zoo hours", "Brackenridge Park", "Mostly outdoor", "Heat, scale, optional add-ons", "Hours, tickets, happenings"],
       ["Witte Museum", "Indoor nature, science, culture", "2-4 hrs", "≈ $56 ($17 adult, $11 ages 4-12; 3 and under free); special exhibits extra; parking free", "Brackenridge Park", "Strong indoor option", "Exhibit fit and special surcharges; café closed for renovation", "Hours, exhibitions; closed Thanksgiving, Christmas Eve and Christmas Day"],
       ["Japanese Tea Garden", "Free short garden pairing", "30-75 min", "Free", "Brackenridge Park", "Outdoor", "Heat and route-specific access", "Hours: the city page says both 7 a.m.-5 p.m. and dawn to dusk, so plan for 7 a.m.-5 p.m."],
       ["San Antonio Missions", "History and free Junior Ranger context", "1.5-4 hrs", "Free", "South Side", "Mostly outdoor", "Separate sites and unequal facility hours", "Park open 9 a.m.-5 p.m., grounds sunrise to sunset; closed Thanksgiving, Christmas, New Year's Day"],
@@ -599,7 +599,7 @@ export const activityPages = {
       ["What can families do for free in San Antonio?", "The San Antonio Missions, Hemisfair's public park, the Japanese Tea Garden, and the reserved Alamo Church visit are the clearest durable choices. Parking, meals, paid Alamo experiences, heat, and current facility hours can still change the day."],
       ["What is a useful indoor or heat-day activity in San Antonio with kids?", "The DoSeum is the strongest younger-child indoor anchor, while Witte Museum serves a wider school-age and mixed-age range. Neither is a universal fit, so check current exhibits, hours, tickets, sensory or accessibility needs, and the child's interests."]
     ],
-    sourcesIntro: "Re-read December 9, 2026: San Antonio Missions Junior Ranger (free, any age; activity book at the Mission San José visitor center), Morgan's Wonderland plan your visit (shows the park closed for the season from November 2; guests with special needs admitted free) and the Natural Bridge Caverns home page (tour names; Christmas at the Caverns on select December nights, no dates posted). Re-read December 8: Missions hours. Re-read December 6: Morgan's Wonderland park hours list. The Alamo, GO RIO visitor information and overview (35-minute cruise), DoSeum, Witte, Hemisfair, Japanese Tea Garden, Missions fees (free), Botanical Garden, caverns tours and hours, and SeaWorld park info pages were checked November 15, 2026 (zoo November 11). The Six Flags Fiesta Texas home page is linked for navigation only; no fact here depends on it. Ticket prices read November 1, 2026 (zoo November 11; DoSeum, Witte and Botanical Garden November 15). Recheck tickets, hours, operating calendars, exhibits, weather, park notices, height or tour rules, and accessibility details for the exact visit date.",
+    sourcesIntro: "Re-read December 9, 2026: San Antonio Missions Junior Ranger (free, any age; activity book at the Mission San José visitor center), Morgan's Wonderland plan your visit (shows the park closed for the season from November 2; guests with special needs admitted free) and the Natural Bridge Caverns home page (tour names; Christmas at the Caverns on select December nights, no dates posted). Re-read December 8: Missions hours. Re-read December 6: Morgan's Wonderland park hours list. The Alamo, GO RIO visitor information and overview (35-minute cruise), DoSeum, Witte, Hemisfair, Japanese Tea Garden, Missions fees (free), Botanical Garden, caverns tours and hours, and SeaWorld park info pages were checked November 15, 2026 (zoo December 15). The Six Flags Fiesta Texas home page is linked for navigation only; no fact here depends on it. Ticket prices read November 1, 2026 (zoo December 15; DoSeum, Witte and Botanical Garden November 15). Recheck tickets, hours, operating calendars, exhibits, weather, park notices, height or tour rules, and accessibility details for the exact visit date.",
     sources: [
       ["The Alamo visit", "https://www.thealamo.org/visit"],
       ["GO RIO visitor information", "https://www.goriocruises.com/visitor-information/"],
@@ -607,6 +607,7 @@ export const activityPages = {
       ["The DoSeum plan your visit", "https://www.thedoseum.org/plan-your-visit"],
       ["Hemisfair visit", "https://hemisfair.org/visit/"],
       ["San Antonio Zoo plan your visit", "https://sazoo.org/visit/"],
+      ["San Antonio Zoo FAQ (prices, read Dec 15, 2026)", "https://sazoo.org/zoo-faqs/"],
       ["Witte Museum plan your visit", "https://www.wittemuseum.org/plan-your-visit/"],
       ["City of San Antonio Japanese Tea Garden", "https://www.sa.gov/Directory/Departments/Parks/Parks-Facilities/Buildings-Centers/Japanese-Tea-Garden"],
       ["San Antonio Missions fees (free)", "https://www.nps.gov/saan/planyourvisit/fees.htm"],
@@ -1846,7 +1847,7 @@ export const stayPages = {
       ["Should families stay on the San Antonio River Walk?", "A River Walk stay can work when the family's main Downtown or Museum Reach plans match that exact section. Compare the hotel entrance, river access map, first two days, room setup, parking or transport, and complete price rather than treating every River Walk hotel as the same location."],
       ["Where can families compare specific San Antonio hotels?", "Use the Family Tripwise San Antonio family-hotel comparison for 12 named options with broad total-night ranges, room and amenity facts, bounded recent online-review observations, conflicts, and direct map links."]
     ],
-    sourcesIntro: "Neighborhood guide, La Cantera and Alamo Heights pages, River Walk maps and VIA fares read November 7, 2026 (day passes for 2 adults and 2 kids aged 5-13 come to about $8.20 a day, our sum). Pearl and Northwest area pages read November 8, 2026: Pearl's page suggests walking the River Walk's Museum Reach to Pearl; Northwest's page features SeaWorld and also lists Six Flags Fiesta Texas. Downtown area page read November 9, 2026: it calls the River Walk “our most popular attraction” and also names the Alamo, Main Plaza and the Spanish Governor's Palace, with no distance, transit, parking or stroller facts. DoSeum and zoo visit pages read December 8, 2026: The DoSeum lists free parking, $18 per person aged 1 and up and closed Tuesdays; the zoo says its garage is free during zoo business hours and tickets are “as low as” $8 (ages 2 and under free). Oldest source on this page checked November 7, 2026. Recheck current access maps, VIA service, events, construction, attraction operations, and exact hotel routes near the trip.",
+    sourcesIntro: "Neighborhood guide, La Cantera and Alamo Heights pages, River Walk maps and VIA fares read November 7, 2026 (day passes for 2 adults and 2 kids aged 5-13 come to about $8.20 a day, our sum). Pearl and Northwest area pages read November 8, 2026: Pearl's page suggests walking the River Walk's Museum Reach to Pearl; Northwest's page features SeaWorld and also lists Six Flags Fiesta Texas. Downtown area page read November 9, 2026: it calls the River Walk “our most popular attraction” and also names the Alamo, Main Plaza and the Spanish Governor's Palace, with no distance, transit, parking or stroller facts. DoSeum and zoo visit pages read December 8, 2026: The DoSeum lists free parking, $18 per person aged 1 and up and closed Tuesdays; the zoo says its garage is free during zoo business hours. Zoo FAQ read December 15, 2026: $30 to $40 ages 12 and up, $24 to $31 ages 3 to 11, 2 and under free. Oldest source on this page checked November 7, 2026. Recheck current access maps, VIA service, events, construction, attraction operations, and exact hotel routes near the trip.",
     sources: [
       ["Visit San Antonio neighborhood guide", "https://www.visitsanantonio.com/plan-your-trip/neighborhood-guide/"],
       ["Visit San Antonio Downtown", "https://www.visitsanantonio.com/plan-your-trip/neighborhood-guide/downtown/"],
@@ -1859,6 +1860,7 @@ export const stayPages = {
       ["San Antonio River Walk maps and accessibility guides", "https://www.thesanantonioriverwalk.com/plan-your-trip/maps/"],
       ["The DoSeum plan your visit (read Dec 8, 2026)", "https://www.thedoseum.org/plan-your-visit"],
       ["San Antonio Zoo plan your visit (read Dec 8, 2026)", "https://sazoo.org/visit/"],
+      ["San Antonio Zoo FAQ (prices, read Dec 15, 2026)", "https://sazoo.org/zoo-faqs/"],
       ["San Antonio photo source and attribution", "https://commons.wikimedia.org/wiki/File:The_San_Antonio_River_Walk.jpg"],
       ["CC BY-SA 2.0 license", "https://creativecommons.org/licenses/by-sa/2.0/"]
     ]
@@ -2334,7 +2336,7 @@ export const itineraryPages = {
     baseReplacements: [
       ["<h1>San Antonio itinerary with kids</h1>", "<h1>San Antonio Itinerary With Kids: Realistic 1, 2 and 3 Day Plans</h1>"],
       ["<p>A starter family itinerary for San Antonio with morning, afternoon, and evening pacing, rainy-day swaps, and age adjustments.</p>", "<p>Three realistic plans for kids 4 and 8: one main stop at a time, with a break built in. Swap stops for age, heat and your hotel.</p>"],
-      ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Prices checked:</strong> November 1, 2026. <strong>Hours and venue facts:</strong> October 27 to December 8, 2026</p>"],
+      ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Prices checked:</strong> November 1, 2026 (zoo December 15). <strong>Hours and venue facts:</strong> October 27 to December 8, 2026</p>"],
       ["<p><strong>How this guide was built:</strong> Family Tripwise compares official attraction and hotel information, family logistics, search-intent research, and practical planning tradeoffs like age fit, stroller friction, weather backup, nap timing, walking distance, and lodging base.</p>", "<p>These plans are our suggestions, built from official pages. Check tickets, hours and your route for your dates.</p>"],
       ["<img src=\"https://commons.wikimedia.org/wiki/Special:Redirect/file/The%20San%20Antonio%20River%20Walk.jpg\" alt=\"The San Antonio River Walk with paths and restaurants along the water.\" loading=\"eager\" decoding=\"async\">", "<img src=\"https://commons.wikimedia.org/wiki/Special:Redirect/file/The%20Alamo%20in%20early%20morning%20light.jpg?width=1600\" style=\"object-position:50% 38%\" alt=\"The floodlit stone front of the Alamo church in San Antonio in early morning light.\" width=\"1600\" height=\"1200\" loading=\"eager\" decoding=\"async\" fetchpriority=\"high\">"],
       ["<figcaption>Photo: Matt Harriger, Wikimedia Commons, CC BY-SA 2.0. <a href=\"https://commons.wikimedia.org/wiki/File:The_San_Antonio_River_Walk.jpg\">License and source</a>.</figcaption>", "<figcaption>The Alamo, downtown San Antonio, January 2016 (an older photo). Photo: Cowtownpic via <a href=\"https://commons.wikimedia.org/wiki/File:The_Alamo_in_early_morning_light.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Resized and cropped.</figcaption>"]
@@ -2363,7 +2365,7 @@ export const itineraryPages = {
         days: [
           ["1 day", "The Alamo (church free, exhibit paid), hotel break, short River Walk stroll", ["alamoExhibit"]],
           ["2 days", "Add The DoSeum, a hands-on children's museum", ["alamoExhibit", "doseum"]],
-          ["3 days", "Add the Witte Museum, or the zoo from ≈ $32 instead", ["alamoExhibit", "doseum", "witte"]]
+          ["3 days", "Add the Witte Museum. With the zoo instead, 3 days ≈ $232 to $266", ["alamoExhibit", "doseum", "witte"]]
         ],
         swapsTitle: "Spending less, or kids 13 and up?",
         youngLabel: "Spending less",
@@ -2372,13 +2374,13 @@ export const itineraryPages = {
         older: "The Alamo exhibit is the $15 adult price and Witte is $16. Swap a day for a theme park if that's the trip: Six Flags from ≈ $196 or SeaWorld from ≈ $216 for four, with parking, taxes and fees extra.",
         hotels: ["Compare hotel prices", "../where-to-stay/san-antonio-family-hotels.html"],
         catch: "Reserve the free Alamo church ticket first. The DoSeum is closed Tuesdays and opens at noon Sundays, so on a weekend go Saturday. Check its closure notice.",
-        basis: "Estimate from official prices read Nov 1, 2026, listed below. With the zoo instead of Witte, 3 days from ≈ $156. Hotel, food and transit extra."
+        basis: "Estimate from official prices read Nov 1, 2026 (zoo Dec 15), listed below. Hotel, food and transit extra."
       },
       collapseDayPlans: true,
       clusterEyebrow: "Next steps",
       collapseFacts: true,
       factsTitle: "Official prices and hours we used",
-      factsNote: "As published on each venue's own pages. Prices read November 1, 2026; DoSeum hours and Alamo church entry read October 27, 2026; Alamo hours, Hemisfair, Missions hours and the caverns tour read November 15, 2026; Witte, GO RIO and the Missions fee page read December 8, 2026. Confirm hours and prices for your exact date.",
+      factsNote: "As published on each venue's own pages. Prices read November 1, 2026 (zoo December 15); DoSeum hours and Alamo church entry read October 27, 2026; Alamo hours, Hemisfair, Missions hours and the caverns tour read November 15, 2026; Witte, GO RIO and the Missions fee page read December 8, 2026. Confirm hours and prices for your exact date.",
       facts: [
         { label: "The Alamo church", text: "Touring the church is free, but you need to reserve a free ticket ahead of the visit. The page does not state a walk-up policy or how far ahead tickets open. The listing says daily 9 a.m. to 5 p.m.; the site footer says 9 a.m. to 5:30 p.m. with last entry 30 minutes before closing, so check your ticket time.", checked: "October 27, 2026", source: "https://www.thealamo.org/visit/calendar/alamo-free-timed-entry", sourceLabel: "Alamo timed-entry page" },
         { label: "Alamo exhibit (Ralston Family Collections Center)", text: "Adult $15; child 12 and under $11; military or senior 65+ $13; child military $10. No fees listed. Hours are in the next line.", source: "https://www.thealamo.org/visit/tours-and-experiences/alamo-collections-center", sourceLabel: "Alamo Collections Center" },
@@ -2386,7 +2388,7 @@ export const itineraryPages = {
         { label: "The DoSeum admission", text: "$18 for kids and adults age 1 and up; under 1 free.", source: "https://www.thedoseum.org/admission", sourceLabel: "DoSeum admission" },
         { label: "The DoSeum hours and parking", text: "Monday and Wednesday to Saturday 9 a.m. to 5 p.m.; Sunday noon to 5 p.m. (11 a.m. to noon is members only); closed Tuesday. Free parking for all guests. Its page also shows a closure notice as an image we could not read, so check it before going.", checked: "October 27, 2026", source: "https://www.thedoseum.org/plan-your-visit", sourceLabel: "DoSeum plan-your-visit page" },
         { label: "Witte Museum", text: "Adults 19 to 64 $17; seniors 65+ and teens 13 to 18 $16; children 4 to 12 $11; 3 and under free. Special exhibitions cost extra (amount not listed). Open Monday and Wednesday to Saturday 10 a.m. to 5 p.m., Tuesday to 6 p.m., Sunday noon to 5 p.m. Parking is free; the café is closed for renovation. The page also says it is closed December 22 to 25, with no year given, so check late-December dates.", checked: "December 8, 2026", source: "https://www.wittemuseum.org/plan-your-visit/", sourceLabel: "Witte plan your visit" },
-        { label: "San Antonio Zoo", text: "Adults 12 and up and children 3 to 11 each \"as low as\" $8; 2 and under free. The zoo garage is free during zoo hours. The page does not say what sets the price, so check your date.", source: "https://sazoo.org/visit/", sourceLabel: "Zoo visit page" },
+        { label: "San Antonio Zoo", text: "Ages 12 and up $30 to $40; children 3 to 11 $24 to $31; 2 and under free. The price varies by day. Select Community Locals Days are $8 a person, so check your date. The zoo garage is free during zoo hours.", checked: "December 15, 2026", source: "https://sazoo.org/zoo-faqs/", sourceLabel: "Zoo FAQ" },
         { label: "GO RIO river cruise", text: "The narrated cruise takes about 35 minutes and runs daily, 10 a.m. to 10 p.m. Its overview page lists no ticket prices, so check live.", checked: "December 8, 2026", source: "https://www.goriocruises.com/overview/", sourceLabel: "GO RIO overview" },
         { label: "Hemisfair", text: "Open daily, 5 a.m. to midnight, rain or shine. The page does not list playground hours, restrooms or stroller notes.", checked: "November 15, 2026", source: "https://hemisfair.org/visit/", sourceLabel: "Hemisfair visit page" },
         { label: "San Antonio Missions", text: "Free; no entrance pass needed (fee page read December 8, 2026). Open daily 9 a.m. to 5 p.m.; outside grounds sunrise to sunset. Closed Thanksgiving, Christmas and New Year's Day.", checked: "November 15, 2026", source: "https://www.nps.gov/saan/planyourvisit/hours.htm", sourceLabel: "Missions hours page" },
@@ -2423,7 +2425,7 @@ export const itineraryPages = {
       ["Three-day balanced trip", "Families who want two set days plus one flexible or slower day", [
         ["Day 1: The Alamo", "Follow the one-day plan, with a clear way back to the hotel if it gets hot."],
         ["Day 2: The DoSeum", "One main stop, with the last part of the day optional. Same Tuesday and Sunday rules as above."],
-        ["Day 3: Witte or the zoo", "Witte is indoors and suits a wider age range. The zoo is the outdoor choice, from ≈ $32 for four. A mission, Pearl or a slow hotel day also work; check openings and how you'll get there."]
+        ["Day 3: Witte or the zoo", "Witte is indoors and suits a wider age range. The zoo is the outdoor choice, ≈ $108 to $142 for four. A mission, Pearl or a slow hotel day also work; check openings and how you'll get there."]
       ], "Keep one stop optional each day, and commit to only one far-out big outing."]
     ],
     pivotTitle: "Change the plan for age, heat, budget or your hotel",
@@ -2458,6 +2460,7 @@ export const itineraryPages = {
       ["The DoSeum plan your visit", "https://www.thedoseum.org/plan-your-visit"],
       ["The DoSeum admission", "https://www.thedoseum.org/admission"],
       ["San Antonio Zoo plan your visit", "https://sazoo.org/visit/"],
+      ["San Antonio Zoo FAQ (prices, read Dec 15, 2026)", "https://sazoo.org/zoo-faqs/"],
       ["Witte Museum plan your visit", "https://www.wittemuseum.org/plan-your-visit/"],
       ["Alamo visit page (hours)", "https://www.thealamo.org/visit"],
       ["San Antonio Missions basic information", "https://www.nps.gov/saan/planyourvisit/basicinfo.htm"],
