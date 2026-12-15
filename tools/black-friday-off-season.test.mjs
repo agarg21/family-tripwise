@@ -30,6 +30,24 @@ test("Black Friday page off season: past savings, a photo and no open-offer word
   }
 });
 
+test("Off season the page leads with passes that cost no more after the sale, only while that read is recent", () => {
+  const html = blackFridayPage(checks.filter((c) => c.expires_on < "2026-12-28"), "2026-12-28", season);
+  const shown = /Worth checking now:<\/strong> (.*?)<\/p>/.exec(html)?.[1] ?? "";
+  for (const o of season.past_season.offers) {
+    const c = checks.find((x) => x.id === o.id);
+    const now = c.v2.spend_save.with.parts[0].unit_amount;
+    const listed = c.observed_on > o.read && now <= o.each && c.observed_on >= "2026-11-28";
+    assert.equal(shown.includes(`>${c.operator}</a>`), listed, o.id);
+  }
+  assert.doesNotMatch(blackFridayPage(checks.filter((c) => c.expires_on < "2027-03-01"), "2027-03-01", season), /Worth checking now/);
+  assert.match(html, /Show 6 smaller savings/);
+});
+
+test("Dec 26-27: a single open offer gets a singular lead with its saving and visits", () => {
+  const html = blackFridayPage(checks.filter((c) => c.id === "six-flags-great-adventure-gold-pass-silver-price" || c.expires_on < "2026-12-26"), "2026-12-26", season);
+  assert.match(html, /One offer we priced is still open: Six Flags Great Adventure, about \$88 saved for a family of 4 over 3 visits/);
+});
+
 test("Past season rows equal the deal record they came from while it still holds that week's read", () => {
   assert.equal(season.past_season.offers[0].id, "seaworld-orlando-2027-fun-card", "the season's biggest saving stays first after its December re-read");
   for (const o of season.past_season.offers) {
