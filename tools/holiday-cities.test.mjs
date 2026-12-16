@@ -1170,13 +1170,13 @@ test("Orlando movie nights (city list read Dec 8): Lake Eola titles and Luminary
   assert.ok(!/A Christmas Story/.test(dec20));
 });
 
-test("Boston Discovery Museum Noon Year's Eve (read Dec 11): $19 a person, ≈ $76 for 4, news line to Dec 31, drops after Dec 31", () => {
+test("Boston Discovery Museum Noon Year's Eve (read Dec 11): $19 a person, ≈ $76 for 4, in the New Year's Eve table to Dec 31, drops after", () => {
   const page = holidayCityPage("boston", undefined, "2026-12-11");
   const card = page.match(/id="discovery-noon-year"[\s\S]*?<\/article>/)[0];
   assert.match(card, /≈ \$76/);
   assert.match(card, /10 a\.m\. to noon/);
   assert.match(card, /free with admission/);
-  assert.match(page, /Noon Year&#39;s Eve for young kids/);
+  assert.match(page, /aria-labelledby="new-years-eve"[^]*href="#discovery-noon-year"[^]*≈ \$76/);
   // One priced card (persona P1 12-11): no paid-mode headline or 'per outing' figure; the answer lists it as Priced.
   const onePriced = holidayCityPage("boston", bostonBeforeDec15(holidayCitiesData()), "2026-12-11");
   const answer = onePriced.match(/id="holiday-answer"[\s\S]*?<\/section>/)[0];
@@ -1185,7 +1185,7 @@ test("Boston Discovery Museum Noon Year's Eve (read Dec 11): $19 a person, ≈ $
   assert.doesNotMatch(answer, /per outing/);
   assert.match(onePriced, /<title>Boston Christmas With Kids: Dates and What's Free<\/title>/);
   const after = holidayCityPage("boston", undefined, "2027-01-01");
-  assert.ok(!after.includes('id="discovery-noon-year"') && !after.includes("Noon Year&#39;s Eve for young kids"));
+  assert.ok(!after.includes('id="discovery-noon-year"') && !after.includes("Noon Year&#39;s Eve"));
 });
 
 test("paid_mode_min: only Boston needs 2 priced outings; other cities keep paid mode, and a Priced line never prints an empty when", () => {
@@ -1301,4 +1301,27 @@ test("New Year's Eve tables (read Dec 16): San Antonio and San Diego times and c
   assert.deepEqual(validateNewYears(city), []);
   const b = city.new_years;
   assert.match(validateNewYears({ ...city, new_years: { ...b, until: "2026-12-30", read: "2026-10-01", items: [{ name: "x", id: "nope", when: "noon", cost: "Free" }, { name: "y", url: "https://example.com/", when: "noon" }] } }).join("\n"), /ISO Dec 31[^]*price-age limit[^]*unknown nope[^]*one of the sources[^]*one of cost or card_cost/);
+});
+
+test("New Year's Eve tables (read Dec 16): Boston and Chicago noon countdowns and costs, lead the page from Dec 26, leave after Dec 31", () => {
+  const section = (html) => html.match(/<section class="container page-section" aria-labelledby="new-years-eve">[^]*?<\/section>/)?.[0] ?? "";
+  const bos = (day) => holidayCityPage("boston", data, day);
+  const chi = (day) => holidayCityPage("chicago", data, day);
+  const b = section(bos("2026-12-16"));
+  assert.match(b, /Library noon countdowns[^]*Free[^]*Bessie(&#39;|')s[^]*≈ \$76[^]*High Street Place[^]*≈ \$30[^]*Fireworks 7 p\.m\.[^]*Free[^]*Midnight/);
+  assert.equal(2 * 15, 30); // two adults; the venue says kids are included
+  const c = section(chi("2026-12-16"));
+  assert.match(c, /Glenview[^]*≈ \$144[^]*Oak Park[^]*≈ \$120[^]*11:15 a\.m\.[^]*≈ \$84 to \$100[^]*≈ \$20[^]*ZooLights[^]*≈ \$28 to \$48[^]*Navy Pier[^]*Free/);
+  assert.equal(4 * 36, 144);
+  assert.equal(4 * 30, 120);
+  assert.equal(4 * 5, 20);
+  assert.match(c, /≈&nbsp;\$48 to \$68/); // noon party $20 + ZooLights $28 to $48
+  for (const page of [bos, chi]) {
+    const order = (html) => html.indexOf('id="new-years-eve"') < html.indexOf('id="holiday-table-title"');
+    assert.equal(order(page("2026-12-25")), false);
+    assert.equal(order(page("2026-12-26")), true);
+    assert.notEqual(section(page("2026-12-31")), "");
+    assert.doesNotMatch(page("2027-01-01"), /new-years-eve|New Year&#39;s Eve/);
+    assert.equal((page("2026-12-16").match(/href="#new-years-eve"/g) ?? []).length, 1);
+  }
 });

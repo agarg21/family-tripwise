@@ -9861,6 +9861,11 @@
             },
             {
               "text": "Open New Year's Eve and New Year's Day.",
+              "until": "2026-12-31"
+            },
+            {
+              "text": "Open New Year's Day.",
+              "from": "2027-01-01",
               "until": "2027-01-01"
             }
           ],
@@ -9889,6 +9894,10 @@
             {
               "text": "Santa nightly through Dec 23; photos cost extra",
               "until": "2026-12-23"
+            },
+            {
+              "text": "New Year's Eve: a kids' countdown every hour at the Pepper Family Wildlife Center (read Dec 16)",
+              "until": "2026-12-31"
             },
             "Plan to enter by 8 p.m. Strollers and wagons allowed; crowded nights can be hard",
             {
@@ -9926,6 +9935,10 @@
             {
               "label": "Lincoln Park Zoo guest guidelines (read Nov 20)",
               "url": "https://www.lpzoo.org/guest-guidelines-and-code-of-conduct/"
+            },
+            {
+              "label": "Lincoln Park Zoo theme nights (read Dec 16)",
+              "url": "https://www.lpzoo.org/2026-zoolights-presented-by-invesco-and-comed-theme-nights/"
             }
           ]
         },
@@ -10788,7 +10801,15 @@
           "place": "Navy Pier, 700 E. Grand Ave, Streeterville",
           "dates": [
             "Dec 21, 2026 to Jan 3, 2027, with longer hours over the break (times on the museum's page).",
-            "New Year's Eve, Thu Dec 31: open 10 a.m. to 2 p.m. New Year's Day: noon to 5 p.m."
+            {
+              "text": "New Year's Eve, Thu Dec 31: open 10 a.m. to 2 p.m. New Year's Day: noon to 5 p.m.",
+              "until": "2026-12-31"
+            },
+            {
+              "text": "New Year's Day: noon to 5 p.m.",
+              "from": "2027-01-01",
+              "until": "2027-01-01"
+            }
           ],
           "table_when": "Dec 21 to Jan 3",
           "answer_when": "Dec 21 to Jan 3",
@@ -10798,7 +10819,15 @@
           "cost_high": 100,
           "cost_basis": "$21 a person with proof of Illinois residency, $25 otherwise, age 1 and up",
           "kids": [
-            "Winter Celebration Dance Party: 11:15 a.m. on Dec 31, 1:15 p.m. on Jan 1",
+            {
+              "text": "Winter Celebration Dance Party: 11:15 a.m. on Dec 31, 1:15 p.m. on Jan 1",
+              "until": "2026-12-31"
+            },
+            {
+              "text": "Winter Celebration Dance Party: 1:15 p.m. on Jan 1",
+              "from": "2027-01-01",
+              "until": "2027-01-01"
+            },
             "Under 1 free; strollers allowed, with stroller parking by many exhibits"
           ],
           "cost_note": "Everyone age 1 and up pays admission, adults included; under 1 free. The museum lists no fees on its ticket page.",
@@ -11002,12 +11031,6 @@
           "href": "#cta-holiday-train"
         },
         {
-          "until": "2026-12-31",
-          "name": "New Year's Eve",
-          "text": "free drone show, then fireworks, at Navy Pier (listing starts 11:53 p.m.); more along the river at midnight (checked Dec 14).",
-          "href": "#navy-pier-nye-fireworks"
-        },
-        {
           "until": "2026-12-21",
           "name": "Drive-thru lights",
           "text": "Light of Christmas at Rate Field, 5 to 9 p.m. through Jan 3: $29.99 to $39.99 a ticket (per car or per person not stated), fees included, online only (checked Dec 14).",
@@ -11055,12 +11078,6 @@
           "name": "The Hip Hop Nutcracker",
           "text": "Thanksgiving-week run at the Cadillac Palace, shows left Fri Nov 27 to Sun Nov 29; recommended for all ages, about 2 hours. Check live: on Nov 25 the official page also said tickets weren't on sale.",
           "href": "#hip-hop-nutcracker"
-        },
-        {
-          "until": "2026-12-01",
-          "name": "New Year's Eve",
-          "text": "Navy Pier lists free fireworks at midnight Thu Dec 31, a 10-minute show with no ticket listed. Its event page lists no earlier family show.",
-          "href": "#navy-pier-nye-fireworks"
         },
         {
           "until": "2026-11-25",
@@ -11123,7 +11140,106 @@
           "a winter day out, with kids' lesson ages and lift ticket prices"
         ]
       ],
-      "news_limit": 3
+      "news_limit": 3,
+      "new_years": {
+        "until": "2026-12-31",
+        "answer": "kids' countdowns from 11 a.m., a $5 noon party in Lincoln Park and hourly countdowns at ZooLights",
+        "items": [
+          {
+            "name": "New Year's Eve Bash",
+            "place": "Kohl Children's Museum, Glenview, north suburbs",
+            "url": "https://www.kohlchildrensmuseum.org/special-events/nye/",
+            "when": "8:30 to 11 a.m. or 12:30 to 3 p.m.; confetti drop ends each",
+            "cost": "≈ $144",
+            "note": "$36 each, members $26; under 12 months free; no refunds"
+          },
+          {
+            "name": "Noon Year's Eve",
+            "place": "Wonder Works Children's Museum, Oak Park, west of the city",
+            "url": "https://www.choosechicago.com/event/noon-years-eve/",
+            "when": "Balloon drops at 11 a.m. and 1 p.m.; doors an hour before",
+            "cost": "≈ $120",
+            "note": "$30 each, members $15; adults need tickets too"
+          },
+          {
+            "id": "ccm-winter-weeks",
+            "name": "Winter Celebration Dance Party",
+            "place": "Chicago Children's Museum, Navy Pier",
+            "when": "Dance party 11:15 a.m.; open 10 a.m. to 2 p.m.",
+            "card_cost": true,
+            "note": "museum admission; lower price with Illinois ID"
+          },
+          {
+            "name": "New Year's Eve at Noon party",
+            "place": "Lincoln Park Cultural Center, 2045 N. Lincoln Park West",
+            "url": "https://www.chicagoparkdistrict.com/events/new-years-eve-noon-party-lincoln-0",
+            "when": "10:30 a.m. to noon",
+            "cost": "≈ $20",
+            "note": "$5 each; adults and kids must all register; hot chocolate extra"
+          },
+          {
+            "id": "zoolights",
+            "name": "ZooLights hourly countdowns",
+            "place": "Lincoln Park Zoo",
+            "when": "Countdown on the hour; lights 4:30 to 9 p.m.",
+            "card_cost": true,
+            "note": "bought ahead; $80 on the day"
+          },
+          {
+            "id": "navy-pier-nye-fireworks",
+            "name": "Drone show and fireworks",
+            "place": "Navy Pier and the Chicago Riverwalk",
+            "when": "From 11:53 p.m.; Riverwalk at midnight",
+            "cost": "Free",
+            "note": "late for small kids"
+          }
+        ],
+        "tips": [
+          {
+            "label": "Our pick for under 6",
+            "text": "the Lincoln Park noon party. It's the cheapest ticket here and over by noon, in time for a nap."
+          },
+          {
+            "label": "Our pick for ages 4 and 8 together",
+            "text": "ZooLights, where you can count down early and still see the lights. The zoo says its countdowns get you home by bedtime."
+          },
+          {
+            "label": "Make a day of it",
+            "text": "the noon party and the zoo are both in Lincoln Park, ≈ $48 to $68 for 4 if you buy zoo tickets ahead."
+          },
+          {
+            "label": "Book ahead",
+            "text": "no page we read said sold out, but none showed how many tickets are left."
+          }
+        ],
+        "read": "2026-12-16",
+        "sources": [
+          {
+            "label": "Kohl Children's Museum",
+            "url": "https://www.kohlchildrensmuseum.org/special-events/nye/"
+          },
+          {
+            "label": "Choose Chicago (Wonder Works)",
+            "url": "https://www.choosechicago.com/event/noon-years-eve/"
+          },
+          {
+            "label": "Chicago Park District",
+            "url": "https://www.chicagoparkdistrict.com/events/new-years-eve-noon-party-lincoln-0"
+          },
+          {
+            "label": "Lincoln Park Zoo theme nights",
+            "url": "https://www.lpzoo.org/2026-zoolights-presented-by-invesco-and-comed-theme-nights/"
+          },
+          {
+            "label": "Chicago Children's Museum (read Dec 2)",
+            "url": "https://www.chicagochildrensmuseum.org/winter-weeks-of-play"
+          },
+          {
+            "label": "Navy Pier (read Dec 14)",
+            "url": "https://navypier.org/pier-events/new-years-eve-fireworks/"
+          }
+        ]
+      }
     },
     "boston": {
       "place": "Boston",
@@ -11195,12 +11311,6 @@
           "label": "Our pick for under 6",
           "note": "free, indoors; in Avon, south of Boston",
           "until": "2027-01-01"
-        },
-        {
-          "id": "first-night",
-          "label": "New Year's Eve",
-          "note": "free; early fireworks at 7 p.m.",
-          "until": "2026-12-31"
         }
       ],
       "picks": [
@@ -12228,26 +12338,107 @@
           "name": "Edaville is selling out",
           "text": "general admission is gone for Sat Dec 19. Left when we checked: Sun Dec 20, Sat Dec 26 and Sun Dec 27 (Edaville, read Dec 15).",
           "href": "#edaville"
-        },
-        {
-          "from": "2026-12-11",
-          "until": "2026-12-31",
-          "name": "First Night times posted",
-          "text": "Free on New Year's Eve. The Mugar Family Fireworks are at 7 p.m. over Boston Common; harbor fireworks at midnight.",
-          "href": "#first-night"
-        },
-        {
-          "from": "2026-12-11",
-          "until": "2026-12-31",
-          "name": "Noon Year's Eve for young kids",
-          "text": "Discovery Museum in Acton, outside Boston, counts down to noon on Dec 31 (10 a.m. to noon), included with museum admission (about $76 for a family of 4).",
-          "href": "#discovery-noon-year"
         }
       ],
       "seo_title": "Boston Christmas With Kids: Free Events, Family of 4 Cost",
       "compact_cards": true,
       "hero_position": "50% 36%",
-      "news_title": "Know before you go"
+      "news_title": "Know before you go",
+      "new_years": {
+        "until": "2026-12-31",
+        "answer": "noon countdowns for young kids around the city, then free fireworks over Boston Common at 7 p.m.",
+        "items": [
+          {
+            "name": "Library noon countdowns",
+            "place": "Boston Public Library: North End, South Boston, Egleston Square and Hyde Park",
+            "url": "https://bpl.bibliocommons.com/v2/events?local_start=&q=new+year",
+            "when": "10:45 a.m. to 12:30 p.m., by branch",
+            "cost": "Free",
+            "note": "no charge listed; crafts, stories or music"
+          },
+          {
+            "id": "discovery-noon-year",
+            "name": "Bessie's Rockin' Noon Year's Eve",
+            "place": "Discovery Museum, Acton, northwest of Boston",
+            "when": "10 a.m. to noon; ball drop at noon",
+            "card_cost": true,
+            "note": "museum admission, $19 each; free parking"
+          },
+          {
+            "name": "Kids' Noon Year's Eve",
+            "place": "High Street Place food hall, downtown",
+            "url": "https://www.highstreetplace.com/event/kids-noon-years-eve-3/",
+            "when": "11 a.m. to 1 p.m.; balloon drop at noon",
+            "cost": "≈ $30",
+            "note": "$15 an adult, per Secret Boston; kids included; lunch extra"
+          },
+          {
+            "id": "first-night",
+            "name": "First Night early fireworks",
+            "place": "Boston Common",
+            "when": "Fireworks 7 p.m., after a procession",
+            "cost": "Free",
+            "note": "no ticket needed"
+          },
+          {
+            "id": "first-night",
+            "name": "First Night harbor fireworks",
+            "place": "Boston Inner Harbor",
+            "when": "Midnight",
+            "cost": "Free",
+            "note": "late for small kids"
+          }
+        ],
+        "tips": [
+          {
+            "label": "Our pick for under 6",
+            "text": "a library countdown. It's free, indoors and done by 12:30 p.m. The South Boston party is for ages 3 to 7, North End for about 4 to 10, Egleston Square for about 2 to 7."
+          },
+          {
+            "label": "Our pick for ages 4 and 8 together",
+            "text": "the 7 p.m. fireworks on Boston Common, with no midnight wait."
+          },
+          {
+            "label": "Early evening indoors",
+            "text": "Time Out Market Boston lists a family party from 5 to 8 p.m. with crafts and an early countdown. One pass covers up to 6 people; we couldn't confirm the pass price."
+          },
+          {
+            "label": "Not confirmed",
+            "text": "Boston Children's Museum. Secret Boston lists a noon ball drop there at $24 each (≈ $96 for 4), but the museum's own event page still showed last year's when we looked."
+          }
+        ],
+        "read": "2026-12-16",
+        "sources": [
+          {
+            "label": "Boston Public Library events",
+            "url": "https://bpl.bibliocommons.com/v2/events?local_start=&q=new+year"
+          },
+          {
+            "label": "Explore Boston (library event, free)",
+            "url": "https://exploreboston.com/events/new-years-eve-noon-celebration-at-the-hyde-park-branch/"
+          },
+          {
+            "label": "High Street Place",
+            "url": "https://www.highstreetplace.com/event/kids-noon-years-eve-3/"
+          },
+          {
+            "label": "Secret Boston guide (High Street Place price)",
+            "url": "https://secretboston.co/boston-new-years-eve/"
+          },
+          {
+            "label": "Oazis listing (Time Out Market)",
+            "url": "https://oazis.app/en/event/pop-into-2027-family-nye-celebration-time-out-market-boston"
+          },
+          {
+            "label": "Discovery Museum (read Dec 11)",
+            "url": "https://www.discoveryacton.org/events-programs/bessies-rockin-noon-years-eve-3"
+          },
+          {
+            "label": "First Night (read Dec 11)",
+            "url": "https://www.firstnightboston.org/fireworks/"
+          }
+        ]
+      }
     },
     "las-vegas": {
       "place": "Las Vegas",
