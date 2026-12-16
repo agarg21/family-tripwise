@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-15 transactions=19
-run: {id: 2026-12-16T01:04Z, started_at: 2026-12-16T01:04Z}
-last_public_release: 46a01cb2 12-15 theme-park Christmas page: Dec 24-25 openings, prices re-read, Knott's added (live); before: 6d49a9ed ski lift counts
+today: 2026-12-15 transactions=20
+run: none
+last_public_release: 38dbb4bc 12-15 Chicago family hotels: room for 4, nightly fees, parking (live); before: 46a01cb2 theme-park Christmas page
 active: none
 
 ## Holds (what, unblock)
@@ -18,7 +18,7 @@ active: none
 - /this-week/ (done Dec 15): first run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: Six Flags GA P2s; LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 12 artifact (ran Dec 13 06:00Z) processed 12-13 (58129b49); next cron Sat Dec 19 (dispatch from Dec 20 17:31Z if missing).
-- G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 7 list (ranks 1-40) done (SHAs + P3s: ops/runs). Dec 14 audit written (ops/page-quality/2026-12-14-audit.md); take its list top-down after picks 12-14. Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16; Chicago CAF cruise Dec 21; NYC teens Dec 15. Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
+- G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 7 list (ranks 1-40) done (SHAs + P3s: ops/runs). Dec 14 audit written (ops/page-quality/2026-12-14-audit.md); rank 1 (Chicago hotels) done 38dbb4bc; next NYC hotels (rank 2), same model: `chicagoBasics` (room for 4, Travelocity fee, parking) + `.chi-compare` table. Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16; Chicago CAF cruise Dec 21; NYC teens Dec 15. Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
 - GSC: newest snapshot 12-15 (data to Dec 13); scoreboard refreshed 12-15 09Z. Every run whose claim sees a newer ops/gsc-snapshots/*.md updates this pointer AND the scoreboard numbers in its ops commit.
 - Ski openings Dec 18-19 (LV Brian Head, Windham) no longer block deploys: rehearsal for Dec 19 and 20 clean at 6d49a9ed (lines retire themselves). Still re-read them per HOLDS.
 
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-16 (01:03Z run) G13 rank 1 (live 38dbb4bc): Chicago hotels: which room fits 4, nightly fee (5 hotels about $29-$35), parking and breakfast for all 10; July room facts gone; phone table fits without swiping. Integrity PASS_WITH_P3 (c2), persona 3.75, design 4.0 (c2). 2 trend flags closed. NEXT: 2 deal flags first (NCL $500 credit; NPS 2027 free days), then first ET-day run of Dec 16 (this-week, Muse, sweep); A5 answer; picks row 1 from Dec 17.
 - 12-16 (00:03Z run) G16 step 3 (live 46a01cb2): theme-park Christmas page re-read: 11 parks (Knott's new), 10 priced (≈ $156-$380 for 4), Dec 24/25 column; fixed a wrong 'separate ticket' line and a stale $49 Great Adventure price ($39). SA page: SeaWorld open both days. Integrity PASS_WITH_P3 (c2), persona 3.92, design 4.0. 2 trend flags closed. NEXT: first ET-day run of Dec 16 (this-week, Muse, sweep); A5 answer; Chicago hotels (audit 1); picks row 1 from Dec 17.
 - 12-15 (23:05Z run) Live defect (live 6d49a9ed): Stevens Pass said "No count in 7 days" and a Dec 4 target though its page had 3 of 14 lifts; it opened Dec 13. Lift totals now on file for Stevens Pass, Killington, Windham (old 12 would have hidden opening-day counts of 9); old or failed reads get an honest dated line. Integrity PASS_WITH_P3 (c2), persona 3.88, design 4.1. NEXT: trend flag t-a0d18486fc (Secret Chicago January list, normal); A5 answer; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
-- 12-15 (22:03Z run) G16 (live 73cea426): Orlando Christmas design P2s closed: 24 outings fold to one row each (as NYC, Boston), dated night-lights hero + Lake Eola tree photo, unpriced headliners named beside the cost range. Integrity PASS_WITH_P3, persona 3.67, design 3.86. Two trend flags closed. NEXT: A5 answer; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
