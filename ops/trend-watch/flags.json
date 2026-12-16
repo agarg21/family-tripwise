@@ -1,6 +1,76 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-66b984ed20",
+      "city": "New York City",
+      "title": "Giants players go on shopping spree with kids battling cancer",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/giants-players-go-on-shopping-spree-with-kids-battling-cancer/",
+          "published": "2026-12-16T00:42Z"
+        }
+      ],
+      "first_seen": "2026-12-16T01:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:kids"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:tuesday"
+        ]
+      },
+      "matched_terms": [
+        "kids",
+        "children's",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-91662a030e",
+      "city": "New York City",
+      "title": "Bronx Zoo uses lifelike puppet to feed baby bird abandoned by parents",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/bronx-zoo-uses-lifelike-puppet-to-feed-baby-bird-abandoned-by-parents/",
+          "published": "2026-12-16T00:17Z"
+        }
+      ],
+      "first_seen": "2026-12-16T01:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:parents",
+          "topic:zoo"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:bronx zoo"
+        ]
+      },
+      "matched_terms": [
+        "parents",
+        "zoo",
+        "new"
+      ],
+      "score": 9,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
