@@ -42,7 +42,7 @@ Released batches: ops/runs. PV table withheld until a suite has an observed fami
 
 ## G13 Quality program (owner D62, 11-29; docs/plan/quality-program-2026-12.md)
 open · L · owner: D62 Approved · gate: none
-1) Mondays `node tools/page-audit.mjs --write` → ops/page-quality/<date>-audit.md. 2) Upgrade top-down (SD hotels, SD stay, LV teens, NYC teens, rest of hotels/things-to-do, itineraries) to the London layout and current reviews; source words per fact; one record per hotel. Chicago and NYC hotels done 12-15; NYC P3s: ops/runs. 3) Experiments in ops/experiments.md (titles only at 100+ impressions/28d). See plan.
+1) Mondays `node tools/page-audit.mjs --write` → ops/page-quality/<date>-audit.md. 2) Upgrade top-down (LV hotels, SA hotels, SD stay, LV teens, NYC teens, rest of hotels/things-to-do, itineraries) to the London layout and current reviews; source words per fact; one record per hotel. Chicago, NYC and SD hotels done 12-15; P3s: ops/runs. 3) Experiments in ops/experiments.md (titles only at 100+ impressions/28d). See plan.
 
 ## G09w Deal-watch flags (recurring; keep this item open)
 open · S · owner: D15 Approved · gate: ops/deal-watch/flags.json has a pending flag (none → skip this item)
