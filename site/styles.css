@@ -3139,6 +3139,8 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
 .holiday-card h3, .holiday-table tbody th a { text-wrap: balance; }
 .holiday-figure small { text-wrap: pretty; }
 .holiday-outside { font-size: var(--t-base); font-weight: 700; color: var(--c-ink); }
+/* Closed row: an outside price reads like every other cost. */
+.holiday-card-glance .holiday-outside { font-size: inherit; color: var(--c-teal-900); }
 /* Open card: the cost block below repeats this price. */
 .holiday-card-compact details[open] > summary .holiday-outside-line { display: none; }
 .holiday-hero-narrow .licensed-photo figcaption a { font-weight: 400; }

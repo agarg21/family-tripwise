@@ -38,6 +38,7 @@ export function validateHolidayCity(city) {
     for (const src of ev.sources ?? []) if (!/^https:\/\//.test(src.url ?? "") || !src.label) errors.push(`${ev.id}: source`);
     for (const src of ev.sources ?? []) if ((src.from && !ISO.test(src.from)) || (src.until && !ISO.test(src.until)) || (src.from && src.until && src.from > src.until)) errors.push(`${ev.id}: source from/until must be ISO dates in order`);
     // Dollar text must be able to hide when the read goes stale.
+    if (Boolean(ev.ticket_price) !== Boolean(ev.ticket_price_note) || (ev.ticket_price && priced(ev))) errors.push(`${ev.id}: ticket_price needs ticket_price_note and no family-of-4 cost`);
     for (const key of ["cost_note", "watch", "dates", "figure_note_priced", "place", "table_when", "answer_when"]) if (/\$\d/.test(Array.isArray(ev[key]) ? ev[key].map((x) => (typeof x === "string" ? x : x.text)).join(" ") : ev[key] ?? "")) errors.push(`${ev.id}: ${key} holds a price`);
     for (const key of ["watch", "extra", "cost_note", "cost_priced", "dates", "table_when", "answer_when"]) for (const x of Array.isArray(ev[key]) ? ev[key] : []) if (typeof x !== "string" && (!x.text || !ISO.test(x.until ?? "") || (x.from && !(ISO.test(x.from) && x.from <= x.until)))) errors.push(`${ev.id}: ${key} part needs text and an ISO until`);
     if (/\$\d/.test(Array.isArray(ev.extra) ? ev.extra.map((x) => (typeof x === "string" ? x : x.text)).join(" ") : ev.extra) && !ev.extra_stale) errors.push(`${ev.id}: extra needs extra_stale`);
@@ -125,8 +126,12 @@ function costCell(ev, today) {
   if (ev.cost_label) return e(ev.cost_label);
   const of = outsideFirst(ev, today);
   if (of) return `<span class="holiday-nowrap">${e(of.fig)}</span><small>unofficial price, ${e(of.rest)}; check live</small>`;
+  if (ticketPrice(ev, today)) return `${e(ev.ticket_price)}<small>${e(ev.ticket_price_note)}</small>`;
   return paidCard(ev, today) ? `<span class="holiday-nowrap">${range(ev)}</span>${ev.table_cost_note ? `<small>${e(dated(ev.table_cost_note, today))}</small>` : ""}` : `Check live${outsidePrice(ev, today) ? `<small>${outsideHtml(ev, today)}</small>` : ""}`;
 }
+// ticket_price: the official page's own per-ticket price when it does not say whom a ticket covers (per car or per person), so no
+// family-of-4 figure exists. Shown with that caveat while the read is fresh; it never enters the family-of-4 range.
+function ticketPrice(ev, today) { return !priced(ev) && ev.ticket_price && ev.ticket_price_note && fresh(ev, today); }
 // outside_price: a price only a third party lists (named in the text itself), shown beside "Check live" while that read is fresh.
 // It never enters the family-of-4 range.
 function outsidePrice(ev, today) { return !priced(ev) && ev.outside_price && fresh(ev, today) ? dated(ev.outside_price, today) : ""; }
@@ -147,6 +152,7 @@ function figure(ev, today) {
   const of = outsideFirst(ev, today);
   if (of) return `<p class="holiday-figure">${e(of.fig)}<small>tickets for 4, unofficial price, ${e(of.rest)}; the official pages we read showed no price, so check live</small></p>`;
   if (outsidePrice(ev, today)) return `<p class="holiday-figure holiday-figure-text">Check live<small>${outsideHtml(ev, today)}; the official pages we read showed no price</small></p>`;
+  if (ticketPrice(ev, today)) return `<p class="holiday-figure holiday-figure-text">${e(ev.ticket_price)}<small>${e(ev.ticket_price_note)}, ${checked}</small></p>`;
   // figure_note_priced: a short pointer to dated price text in the card details (cost_priced), shown only while that text shows.
   if (!priced(ev) && ev.figure_note_priced && dated(ev.cost_priced, today) && fresh(ev, today)) return `<p class="holiday-figure holiday-figure-text">Check live<small>${e(ev.figure_note_priced)}</small></p>`;
   return `<p class="holiday-figure holiday-figure-text">Check live<small>${priced(ev) ? (ev.price_until && today > ev.price_until ? `the sale price we read on ${short(priceReadOn(ev))} showed only to ${short(ev.price_until)}; it may have ended` : `our last price check, ${short(priceReadOn(ev))}, is too old to show`) : `we couldn't read a price on ${short(ev.price_read_on ?? ev.observed_on)}`}</small></p>`;
@@ -167,6 +173,7 @@ function glanceCost(ev, today) {
   if (ev.cost_label) return `<strong>${e(ev.cost_label)}</strong>`;
   const of = outsideFirst(ev, today);
   if (of) return `<strong>${e(of.fig)} for 4</strong>, unofficial price`;
+  if (ticketPrice(ev, today)) return `<strong>${e(ev.ticket_price)}</strong>${note(ev.ticket_price_note)}`;
   return paidCard(ev, today) ? `<strong>${range(ev)} for 4, estimate</strong>${note(ev.table_cost_note && dated(ev.table_cost_note, today))}` : `<strong>Check live</strong>${outsidePrice(ev, today) ? `<span class="holiday-outside-line">: ${outsideHtml(ev, today)}</span>` : ""}`;
 }
 function card(ev, today, compact = false) {

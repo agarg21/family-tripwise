@@ -4225,6 +4225,7 @@
           "table_when": "Daily, usually 10 a.m. to 10 p.m.",
           "cost_low": 65,
           "cost_high": 65,
+          "table_cost_note": "a ticket reseller's price",
           "cost_basis": "a reseller's price with tax and fees: $22.19 adult, $10.28 child",
           "cost_priced": "Trusted Tours, a ticket reseller, lists $22.19 adult and $10.28 child, taxes and fees included.",
           "kids": [
@@ -5106,6 +5107,7 @@
           "cost_low": 140,
           "cost_high": 140,
           "cost_from": true,
+          "table_cost_note": "plus fee, tax and parking",
           "cost_basis": "from as low as $35 each online, no child price",
           "cost_read": "price checked Dec 15",
           "cost_priced": "As low as $35 each, online only.",
@@ -6535,7 +6537,7 @@
           "end_on": "2026-12-27",
           "free": false,
           "cost_priced": "The ballet's group form lists seat prices of $61 to $180 for Friday shows and weekend matinees, $51 to $170 for Saturday evenings and Thursdays, and $49 to $159 for Sunday evenings, Tuesdays and Wednesdays, before its discount for groups of 10 or more (read Dec 5).",
-          "figure_note_priced": "no single-ticket price on Dec 5; group seat prices in Ticket details",
+          "figure_note_priced": "no single-ticket price on Dec 5; group seat prices below",
           "cost_note": "The ballet's site shows no single-ticket prices; its Buy Tickets link goes to Ticketmaster, so compare seats, dates and fees there.",
           "kids": [
             "About 2 hours, so best for kids who can sit that long",
@@ -10176,7 +10178,8 @@
           "extra": "Admission $29.99 to $39.99 a ticket, taxes and fees included; the page doesn't say per car or per person. Extras: Holiday Trolley Tour $99.99 a person; Fast Plus 2X Pass $49.99 to $59.99 (basis not stated).",
           "extra_stale": "Admission, trolley tour and Fast Plus prices vary by night; check live.",
           "cost_priced": "Tickets cost less early in the week.",
-          "figure_note_priced": "per car or per person not stated; see Prices",
+          "ticket_price": "$29.99 to $39.99 a ticket",
+          "ticket_price_note": "per car or per person not stated",
           "cost_note": "Online only; buy before you reach the gate. The organizer lists no discounts.",
           "watch": "No closed dates are listed, including Christmas Eve and Day, so check before those nights. Park before you buy: tickets can't be bought at the entrance.",
           "observed_on": "2026-12-14",
@@ -10548,6 +10551,7 @@
           ],
           "start_on": "2026-11-21",
           "end_on": "2027-01-03",
+          "table_when": "Select dates, Nov 21 to Jan 3",
           "cost_low": 120,
           "cost_high": 120,
           "cost_basis": "4 at the $29.95 starting price; the event page shows no child price",
@@ -10820,6 +10824,7 @@
           "end_on": "2027-01-03",
           "cost_low": 84,
           "cost_high": 100,
+          "table_cost_note": "lower price with Illinois ID",
           "cost_basis": "$21 a person with proof of Illinois residency, $25 otherwise, age 1 and up",
           "kids": [
             {

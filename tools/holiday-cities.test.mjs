@@ -299,7 +299,7 @@ test("Chicago: records, top range and dated lines", () => {
   // Light of Christmas drive-thru (organiser page read Dec 14): admission range stays to the Jan 3 last night; basis left open.
   const loc = chiCard("light-of-christmas-drive-thru", "2027-01-03");
   assert.match(loc, /Admission \$29\.99 to \$39\.99 a ticket, taxes and fees included; the page doesn&#39;t say per car or per person/);
-  assert.match(loc, /per car or per person not stated; see Prices/);
+  assert.match(loc, /\$29\.99 to \$39\.99 a ticket<small>per car or per person not stated, price checked Dec 14/);
   assert.equal(chiCard("light-of-christmas-drive-thru", "2027-01-04"), "");
   // Maggie Daley ribbon read Dec 11: its rental prices show through Jan 10, then hide, and no price is left on the page.
   assert.match(chiCard("maggie-daley-ribbon", "2027-01-10"), /≈ \$68 to \$84/);
@@ -690,10 +690,10 @@ test("DC Nutcracker Tea Party line drops after Dec 6; group price text re-read D
   const card = (d) => holidayCityPage("washington-dc", data, d).split('id="twb-nutcracker"')[1].split("</article>")[0];
   assert.match(card("2026-12-06"), /Nutcracker Tea Party \(Sun Dec 6/);
   assert.doesNotMatch(card("2026-12-07"), /Tea Party \(Sun Dec 6/);
-  assert.match(card("2026-11-20"), /group seat prices in Ticket details/);
+  assert.match(card("2026-11-20"), /group seat prices below/);
   assert.match(card("2026-11-20"), /\$61 to \$180/);
   // Re-read Dec 5 (same group prices): the pointer and price text now show through the Dec 27 close.
-  assert.match(card("2026-12-27"), /no single-ticket price on Dec 5; group seat prices in Ticket details/);
+  assert.match(card("2026-12-27"), /no single-ticket price on Dec 5; group seat prices below/);
   assert.match(card("2026-12-10"), /\$51 to \$170 for Saturday evenings and Thursdays[\s\S]*\$49 to \$159 for Sunday evenings[\s\S]*\(read Dec 5\)/);
   assert.match(card("2026-12-22"), /Tue Dec 22: the show page lists 7pm but its group form lists 6pm/);
   assert.doesNotMatch(card("2026-12-23"), /Tue Dec 22: the show page/);
@@ -732,6 +732,19 @@ test("Chicago, San Antonio and DC: every outing card folds to one row and keeps 
     }
     assert.match(html, /<script src="\.\.\/holiday-cards\.js" defer><\/script>/);
   }
+  // Caveats the open card used to show travel with the closed row.
+  const row = (slug, id, day = "2026-12-16") => holidayCityPage(slug, undefined, day).match(new RegExp(`id="${id}"[\\s\\S]*?holiday-card-glance">([\\s\\S]*?)</summary>`))[1];
+  assert.match(row("san-antonio", "river-boat"), /≈ \$65 for 4, estimate<\/strong> \(a ticket reseller(&#39;|'|’)s price\)/);
+  assert.match(row("san-antonio", "six-flags"), /\(plus fee, tax and parking\)/);
+  assert.match(row("chicago", "holiday-magic"), /Select dates, Nov 21 to Jan 3/);
+  assert.match(row("chicago", "ccm-winter-weeks"), /\(lower price with Illinois ID\)/);
+  assert.match(row("chicago", "light-of-christmas-drive-thru"), /\$29\.99 to \$39\.99 a ticket<\/strong> \(per car or per person not stated\)/);
+  // A per-ticket price with no stated basis drops once its read is too old.
+  const old = structuredClone(data);
+  old.cities.chicago.events.find((ev) => ev.id === "light-of-christmas-drive-thru").observed_on = "2026-10-01";
+  const stale = holidayCityPage("chicago", old, "2026-12-16").match(/id="light-of-christmas-drive-thru"[\s\S]*?<\/summary>/)[0];
+  assert.match(stale, /<strong>Check live<\/strong>/);
+  assert.doesNotMatch(stale, /29\.99/);
 });
 
 test("Orlando: cards fold to one row each; two dated, credited holiday photos (design P2s, Dec 15)", () => {
