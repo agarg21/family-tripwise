@@ -1,6 +1,76 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-dd87a25d3f",
+      "city": "New York City",
+      "title": "Timothée Chalamet's favorite NYC spots, from his go-to bagel shop to a beloved overnight spot",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/timothee-chalamet-favorite-nyc-spots/",
+          "published": "2026-12-16T20:12Z"
+        }
+      ],
+      "first_seen": "2026-12-16T21:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:holidays"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:$6"
+        ]
+      },
+      "matched_terms": [
+        "holidays",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-3d72c6ef19",
+      "city": "Chicago",
+      "title": "The Chicago Transit Authority and Molson Coors are teaming up to offer free train and bus rides on New Years Eve",
+      "links": [
+        {
+          "outlet": "Secret Chicago",
+          "url": "https://secretchicago.com/chicago-transit-authority-molson-coors-free-nye-rides-2026/",
+          "published": "2026-12-16T20:30Z"
+        }
+      ],
+      "first_seen": "2026-12-16T21:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "topic:new year's eve"
+        ],
+        "novelty": [
+          "new",
+          "this year",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new years eve",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "new",
+        "this year"
+      ],
+      "score": 8,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
