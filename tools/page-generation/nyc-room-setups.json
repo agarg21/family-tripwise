@@ -8,7 +8,7 @@
     "schema_name": "NYC family hotel rooms by bed setup",
     "eyebrow": "New York City · family hotel rooms",
     "h1": "NYC hotel rooms that fit a family",
-    "lead": "{n} hotels sorted by the room you need: bunk beds, two queens, 1 or 2 bedrooms, connecting rooms, a kitchen, free breakfast or a free crib.",
+    "lead": "{n} hotels sorted by what you need: bunks, two queens, 1 or 2 bedrooms, connecting rooms, a kitchen, free breakfast or a free crib.",
     "catch": "13 of these {n} hotels add a nightly fee ($23 to $52), and Google's price may leave it out. Many \"two-bed\" rooms are two doubles, not queens.",
     "hero": {
       "src": "../images/new-york-city-brooklyn-bridge-park-skyline-2014.webp",
@@ -140,8 +140,7 @@
       "price_title": "Paramount Times Square - A Generator Hotel",
       "setups": [
         "bunk",
-        "sleeps5",
-        "crib"
+        "sleeps5"
       ],
       "room": "Classic Quadruple room",
       "beds": "2 sets of twin bunk beds (4 beds). A Private 6 Bed Room has 3 sets of twin bunks.",
@@ -161,8 +160,7 @@
       },
       "notes": {
         "bunk": "Classic Quadruple, 4 twin bunks",
-        "sleeps5": "Private 6 Bed Room, 6 twin bunks",
-        "crib": "Free cot on request (Generator FAQ)"
+        "sleeps5": "Private 6 Bed Room, 6 twin bunks"
       },
       "crib": "Baby cot on request, subject to availability; under-4s stay free in private rooms (FAQ for all Generator hotels; Paramount is one)",
       "source2": {
@@ -515,6 +513,12 @@
         "label": "Hotel Beacon FAQ",
         "url": "https://www.beaconhotel.com/faq/",
         "read_on": "2026-12-13"
+      },
+      "source5": {
+        "kind": "official",
+        "label": "Hotel Beacon two-bedroom suite page",
+        "url": "https://www.beaconhotel.com/rooms/two-bedroom-suite/",
+        "read_on": "2026-11-05"
       }
     },
     {
@@ -608,7 +612,7 @@
         "url": "https://www.kimberlyhotel.com/faq",
         "read_on": "2026-12-13"
       },
-      "extras": "No fee listed · valet $60 to $70",
+      "extras": "No fee listed · valet $60–$70",
       "fee": "No hotel fee listed, but a $300 a night deposit; valet parking $70 (Travelocity). The hotel gave $60 for cars, $70 for minivans and SUVs in November.",
       "source3": {
         "kind": "booking",
@@ -706,7 +710,7 @@
         "sleeps5": "Family Suite, sleeps up to 6",
         "crib": "Free crib (Travelocity; the hotel says yes to cribs)"
       },
-      "crib": "Free crib; rollaway $50 a night, not in every room",
+      "crib": "Free crib (Travelocity; the hotel FAQ says yes to cribs); rollaway $50 a night, not in every room (hotel FAQ)",
       "source2": {
         "kind": "official",
         "label": "New Yorker hotel FAQ",
@@ -754,13 +758,19 @@
         "crib": "Free on request (listing)"
       },
       "crib": "Free crib on request (listing)",
-      "extras": "Fee $34 · parking $90 to $110",
+      "extras": "Fee $34 · parking $90–$110",
       "fee": "$33.86 a night hotel fee; valet parking $110 (Orbitz). The hotel's FAQ gave $90 for its garage in November.",
       "source2": {
         "kind": "booking",
         "label": "Orbitz listing",
         "url": "https://www.orbitz.com/New-York-Hotels-Lotte-New-York-Palace.h4818.Hotel-Information",
         "read_on": "2026-12-15"
+      },
+      "source3": {
+        "kind": "official",
+        "label": "Lotte New York Palace FAQ",
+        "url": "https://www.lottenypalace.com/faq",
+        "read_on": "2026-11-05"
       }
     },
     {
@@ -801,7 +811,7 @@
         "crib": "Free crib (booking site)"
       },
       "crib": "Free cribs; no rollaways (Travelocity)",
-      "extras": "Fee $52 · valet $90 to $150",
+      "extras": "Fee $52 · valet $90–$150",
       "fee": "$51.64 a night destination fee; valet parking $150 (Travelocity). Marriott's page also listed $90 for cars and $100 for SUVs, so ask.",
       "source3": {
         "kind": "booking",
@@ -1175,7 +1185,7 @@
       "check": "Book for everyone, kids included, and ask whether the sofa bed is counted in the number."
     },
     "crib": {
-      "intro": "These hotels or their listings say a crib is free. Motto, NU Hotel, Radio City Apartments and Mint House have none, and TRYP charges $30 a day.",
+      "intro": "These hotels or their listings say a crib is free. Motto, NU Hotel, Radio City Apartments and Mint House have none. TRYP charges $30 a day. Paramount has cots on request but gives no price, and Hotel Beacon doesn't say.",
       "check": "Cribs run out. Ask the hotel to note yours on the booking, and confirm it a few days before."
     }
   },

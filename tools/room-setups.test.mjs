@@ -123,6 +123,7 @@ test("New York City: newest search wins, every hotel has a fee line and the catc
   assert.doesNotMatch(text("2027-05-01"), /Pools:/);
   assert.doesNotMatch(text("2027-01-15"), /≈[\s\u00a0]\$/);
   for (const h of data.hotels.filter((x) => /^Fee \$/.test(x.extras))) { const shown = Number(h.extras.match(/\$(\d+)/)[1]); assert.ok([...h.fee.matchAll(/\$([\d.]+)/g)].some((m) => Math.round(Number(m[1])) === shown), `${h.id}: table fee matches the card`); }
+  for (const h of data.hotels) assert.equal(h.setups.includes("crib"), /^Free/.test(h.crib), `${h.id}: the free-crib list matches the card`);
   for (const t of data.page.top_picks) { const fee = t.why.match(/\$(\d+) nightly fee/)?.[1]; if (fee) assert.match(data.hotels.find((h) => h.id === t.id).extras, new RegExp(`^Fee \\$${fee} `)); }
   const broken = structuredClone(data);
   broken.page.top_picks[0].id = "nowhere";
