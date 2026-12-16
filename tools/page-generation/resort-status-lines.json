@@ -3,8 +3,8 @@
   "resorts": {
     "okemo": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:38"
       },
       "lines": [
         "script total24hr: null",
@@ -30,26 +30,25 @@
         "script OverallSnowConditions: Snow Groomed",
         "script HideDaytimeAndNighttimeSnow: false",
         "script OpenSnowLocationId: 198",
-        "script WeatherIconStatus: 10",
+        "script WeatherIconStatus: 5",
+        "script WeatherIconStatus: 7",
         "script SnowFallDayStandard: 0",
         "script SnowFallDayMetric: 0",
         "script SnowFallNightStandard: 0",
         "script SnowFallNightMetric: 0",
-        "script WeatherIconStatus: 5",
-        "script WeatherIconStatus: 7",
         "script WeatherIconStatus: 13",
+        "script WeatherIconStatus: 12",
         "script WeatherIconStatus: 3",
-        "script WeatherIconStatus: 4",
-        "script WeatherIconStatus: 2",
-        "script WeatherIconStatus: 0",
         "script WeatherIconStatus: 1",
+        "script WeatherIconStatus: 0",
+        "script WeatherIconStatus: 14",
         "script IsSeasonOpen: true"
       ]
     },
     "mount-snow": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:38"
       },
       "lines": [
         "script total24hr: null",
@@ -80,8 +79,8 @@
     },
     "hunter-mountain": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:38"
       },
       "lines": [
         "script total24hr: null",
@@ -101,8 +100,8 @@
     },
     "windham": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:38"
       },
       "lines": [
         "Base Depth | 0\"",
@@ -111,8 +110,8 @@
     },
     "killington": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:38"
       },
       "lines": [
         "24 Hour",
@@ -149,8 +148,8 @@
     },
     "stowe": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:38"
       },
       "lines": [
         "script total24hr: null",
@@ -178,15 +177,15 @@
     },
     "sugarbush": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:38"
       },
       "lines": []
     },
     "seven-springs": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:38"
       },
       "lines": [
         "script total24hr: null",
@@ -212,26 +211,26 @@
     },
     "winter-park": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:38"
       },
       "lines": []
     },
     "bogus-basin": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:38"
       },
       "lines": [
-        "Conditions Report December 15th | Updated 6 am",
+        "Open today:",
         "Base Depth | 21",
         "Season Total | 55"
       ]
     },
     "breckenridge": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:38"
       },
       "lines": [
         "script total24hr: null",
@@ -262,8 +261,8 @@
     },
     "park-city": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:38"
       },
       "lines": [
         "Detailed insights on open trails and lift status are available on the Park City Mountain Resort’s",
@@ -292,8 +291,8 @@
     },
     "vail": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:38"
       },
       "lines": [
         "script total24hr: null",
@@ -321,8 +320,8 @@
     },
     "keystone": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:38"
       },
       "lines": [
         "script total24hr: null",
@@ -349,8 +348,8 @@
     },
     "copper-mountain": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:39"
       },
       "lines": [
         "Copper is open for skiing & riding for the 26/27 season!",
@@ -359,8 +358,8 @@
     },
     "telluride": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:39"
       },
       "lines": [
         "Target Opening Day December 11th – Closing Day April 4th",
@@ -376,8 +375,8 @@
     },
     "crested-butte": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:39"
       },
       "lines": [
         "script total24hr: null",
@@ -396,23 +395,25 @@
         "script IsTrailWork: null",
         "script Status: 0",
         "script Status: 1",
+        "script Status: 2",
         "script TrailType: Skiing",
         "script Status: Closed",
         "script Status: Open",
+        "script Status: OnHold",
         "script IsSeasonOpen: true"
       ]
     },
     "snowbird": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:39"
       },
       "lines": []
     },
     "alta": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:39"
       },
       "lines": [
         "script show_12hr_snow: true",
@@ -421,17 +422,20 @@
         "script status: Available",
         "script status: Warning",
         "script status: Open",
-        "script last24: 0.0",
-        "script base_depth: 57.0",
-        "script base_temp: 26.0",
+        "script last24: 7.0",
+        "script base_depth: 61.0",
+        "script base_temp: 9.9",
         "script expected_snowfall: null",
         "script annual_snow_average: 543",
         "script open: 5",
-        "script open: 94",
-        "script expected_snowfall: 3",
+        "script open: 107",
         "script expected_snowfall: 0",
         "script snow: 0",
         "script snow_as_cm: 0",
+        "script snow: 1",
+        "script snow_as_cm: 2.54",
+        "script snow: 2",
+        "script snow_as_cm: 5.08",
         "script new_snow: 0",
         "script ytd_snow: 0",
         "script new_snow: 1.5",
@@ -451,16 +455,13 @@
         "script new_snow: 2.5",
         "script ytd_snow: 26",
         "script new_snow: 4",
-        "script ytd_snow: 30",
-        "script new_snow: 19",
-        "script ytd_snow: 49",
-        "script new_snow: 9.5"
+        "script ytd_snow: 30"
       ]
     },
     "jackson-hole": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:39"
       },
       "lines": [
         "Past 24 Hours",
@@ -471,8 +472,8 @@
     },
     "mt-bachelor": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:39"
       },
       "lines": [
         "Mt. Bachelor is open daily, weather and conditions permitting. Check the",
@@ -481,8 +482,8 @@
     },
     "timberline": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:39"
       },
       "lines": [
         "24 Hours",
@@ -490,14 +491,14 @@
         "72 Hours",
         "72 Hours | 31",
         "Base Depth at 6,000'",
-        "Base Depth at 6,000' | 59",
+        "Base Depth at 6,000' | 60",
         "Closed"
       ]
     },
     "heavenly": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:39"
       },
       "lines": [
         "script total24hr: null",
@@ -527,8 +528,8 @@
     },
     "kirkwood": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:34"
+        "date": "2026-12-16",
+        "time": "13:39"
       },
       "lines": [
         "script total24hr: null",
@@ -554,8 +555,8 @@
     },
     "northstar": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:39"
       },
       "lines": [
         "script total24hr: null",
@@ -569,9 +570,9 @@
         "script authenticationStatus: null",
         "script IsOpen: true",
         "script TrailType: 1",
-        "script IsTrailWork: null",
         "script IsTrailWork: true",
         "script IsOpen: false",
+        "script IsTrailWork: null",
         "script Status: 1",
         "script Status: 0",
         "script OpenTime: null",
@@ -583,8 +584,8 @@
     },
     "stevens-pass": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:39"
       },
       "lines": [
         "script total24hr: null",
@@ -596,10 +597,10 @@
         "script acresOpen: null",
         "script percentOpen: null",
         "script authenticationStatus: null",
-        "script IsOpen: false",
+        "script IsOpen: true",
         "script TrailType: 1",
         "script IsTrailWork: false",
-        "script IsOpen: true",
+        "script IsOpen: false",
         "script IsTrailWork: true",
         "script Status: 1",
         "script Status: 0",
@@ -636,8 +637,8 @@
     },
     "deer-valley": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:39"
       },
       "lines": [
         "Closed for the season"
@@ -645,8 +646,8 @@
     },
     "holiday-valley": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:39"
       },
       "lines": [
         "PAST 24 HRS 0\"",
@@ -659,8 +660,8 @@
     },
     "afton-alps": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:39"
       },
       "lines": [
         "script total24hr: null",
@@ -687,8 +688,8 @@
     },
     "arapahoe-basin": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:39"
       },
       "lines": [
         "Our group will review and follow up within 72 hours."
@@ -696,8 +697,8 @@
     },
     "bear-creek": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:39"
       },
       "lines": [
         "closed",
@@ -710,15 +711,15 @@
     },
     "bear-valley": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:39"
       },
       "lines": []
     },
     "beaver-creek": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:39"
       },
       "lines": [
         "script total24hr: null",
@@ -745,15 +746,15 @@
     },
     "boreal": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:39"
       },
       "lines": []
     },
     "boston-mills-brandywine": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:39"
       },
       "lines": [
         "script total24hr: null",
@@ -770,16 +771,14 @@
     },
     "brian-head": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
-        "Snowfall: 7 Day",
-        "7 Day",
-        "7 Day | 74”",
         "24 Hr",
         "48 Hr",
         "48 Hr | 0”",
+        "7 Day",
         "7 Day | 28”",
         "Base Depth | 74”",
         "Closed"
@@ -787,40 +786,40 @@
     },
     "bridger-bowl": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
+        "New Snow 2″",
         "Closed",
         "script historicalSnowReportId: 108",
         "script openInNewTab: 24",
         "script openInNewTab: 50",
         "script openInNewTab: 5",
-        "script new_snow: 145",
-        "script snow_report: 209",
-        "script lift_status: 234",
-        "script seasonal_snow: 214",
-        "script recent_snow: 215",
-        "script settled_snow: 216",
-        "script snow_density: 145",
-        "script weekly_snow: 217",
+        "script new_snow: 208",
+        "script snow_report: 210",
+        "script lift_status: 235",
+        "script seasonal_snow: 215",
+        "script recent_snow: 216",
+        "script settled_snow: 217",
+        "script snow_density: 218",
+        "script weekly_snow: 219",
         "script snow: 169",
-        "script snow: 224",
-        "script snow: 227",
-        "script snow: 215",
-        "script snow: 145",
-        "script status: 238",
-        "script status: 245",
-        "script statusMessage: 861",
-        "script status: 539",
+        "script snow: 218",
+        "script snow: 226",
+        "script snow: 208",
+        "script status: 239",
+        "script status: 246",
+        "script statusMessage: 829",
+        "script status: 507",
         "script status: 5",
-        "script status: 599"
+        "script status: 567"
       ]
     },
     "bromley": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
         "Closed",
@@ -831,8 +830,8 @@
     },
     "caberfae-peaks": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
         "SNOW BASE – 0″",
@@ -840,13 +839,14 @@
         "48 HOUR SNOWFALL: 0″",
         "72 HOUR SNOWFALL: 0″",
         "10 am to 3 pm: Ski Shop open for holiday shopping",
+        "10 am to 3 pm: Tune Shop open for pre-season tune ups",
         "12 pm to 5 pm: Arlo’s Deck and R Dub’s Pub open for food and drink"
       ]
     },
     "crotched-mountain": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
         "script total24hr: null",
@@ -870,11 +870,10 @@
     },
     "diamond-peak": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
-        "We are officially OPEN for the Season! Purchase passes, tickets, all lessons and rental equipment online now.",
         "Overnight | 0\"",
         "24HR",
         "24HR | 0\"",
@@ -893,8 +892,8 @@
     },
     "dodge-ridge": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
         "24 hrs",
@@ -907,8 +906,8 @@
     },
     "donner-ski-ranch": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
         "Lift Status | 0",
@@ -929,8 +928,8 @@
     },
     "granby-ranch": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
         "Base | 19",
@@ -939,47 +938,47 @@
         "48 Hour",
         "48 Hour | 2",
         "72 Hour",
-        "72 Hour | 2",
+        "72 Hour | 3",
         "Closed",
         "Open for the Season"
       ]
     },
     "grand-targhee": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
-        "108\" season total",
+        "24hr",
+        "115\" season total",
         "Overnight | 0\"",
         "24hr snow",
-        "24hr snow | 0\"",
-        "Base depth | 57\"",
+        "24hr snow | 7\"",
+        "Base depth | 54\"",
         "24 HR",
-        "24 HR | 0\"",
+        "24 HR | 7\"",
         "48 HR",
-        "48 HR | 15\"",
-        "Base Depth | 57\"",
+        "48 HR | 7\"",
+        "Base Depth | 54\"",
         "Lifts & Run Status | 6",
         "We are 100% open! Early-season conditions exist. Ski and ride with caution and watch for hidden hazards."
       ]
     },
     "great-divide": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": []
     },
     "greek-peak": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
         "are open today?",
         "Closed",
-        "After 114 great days - we are closed for the season! See you next Season!",
         "New Snow Past 24 Hrs",
         "New Snow (24 Hrs):",
         "View open and closed trails, snow surfaces, and grooming details for today.",
@@ -997,8 +996,8 @@
     },
     "hidden-valley-pa": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
         "script total24hr: null",
@@ -1023,8 +1022,8 @@
     },
     "jack-frost-big-boulder": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
         "script total24hr: null",
@@ -1049,8 +1048,8 @@
     },
     "liberty": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
         "CLOSED",
@@ -1068,8 +1067,8 @@
     },
     "lutsen-mountains": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
         "24 Hours",
@@ -1079,8 +1078,8 @@
     },
     "mad-river-mountain": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:35"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
         "script total24hr: null",
@@ -1097,8 +1096,8 @@
     },
     "massanutten": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
         "Closed",
@@ -1107,15 +1106,15 @@
     },
     "monarch": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": []
     },
     "mount-sunapee": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
         "script total24hr: null",
@@ -1132,8 +1131,8 @@
     },
     "mt-ashland": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
         "The Mt. Ashland Business Office is open for pass purchasing and printing:",
@@ -1156,8 +1155,8 @@
     },
     "mt-brighton": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
         "script total24hr: null",
@@ -1178,20 +1177,20 @@
     },
     "powder-mountain": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
         "Current Conditions | Snow & Terrain Reports | Powder Mountain",
-        "Recent Snowfall | 0 \"",
+        "Recent Snowfall | 2 \"",
         "24h Snowfall",
-        "24h Snowfall | 0 \"",
+        "24h Snowfall | 3 \"",
         "7d Snowfall",
-        "7d Snowfall | 16 \"",
+        "7d Snowfall | 19 \"",
         "Base Depth | 30 \"",
-        "Season Total | 73 \"",
-        "Lift Status | 1",
-        "Trail Status | 22",
+        "Season Total | 76 \"",
+        "Lift Status | 3",
+        "Trail Status | 45",
         "24-Hour Snow Stake",
         "Closed",
         "SR-158 Road Conditions"
@@ -1199,17 +1198,17 @@
     },
     "powderhorn": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
         "24hr snow",
-        "Snowfall | 1",
+        "Snowfall | 6",
         "24 Hours",
-        "24 Hours | 2",
+        "24 Hours | 7",
         "48 Hours",
-        "48 Hours | 11",
-        "Base Depth | 46",
+        "48 Hours | 17",
+        "Base Depth | 52",
         "Closed",
         "script status: draft",
         "script wp_status: draft"
@@ -1217,15 +1216,15 @@
     },
     "schweitzer": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": []
     },
     "sierra-at-tahoe": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:40"
       },
       "lines": [
         "24 Hour Snowfall",
@@ -1239,24 +1238,23 @@
     },
     "sipapu": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:41"
       },
       "lines": [
-        "Snowfall: 72 Hr",
-        "72 Hr",
-        "72 Hr | 24\"",
+        "Snowfall: 5 Day",
         "Season Total | 16\"",
         "24 Hr",
         "48 Hr",
+        "72 Hr",
         "Closed",
         "Altitude: 8.200 feet | View from the base area up the mountain"
       ]
     },
     "ski-santa-fe": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:41"
       },
       "lines": [
         "BASE: 26 \""
@@ -1264,30 +1262,31 @@
     },
     "snow-trails": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:41"
       },
       "lines": [
         "We are looking forward to having you join us for our 66th Season of 2026-'27! Opening Day is still to be determined. Our",
-        "with Band \"Trailer Park Ninjas\" this Saturday, Dec. 19th Doors 7p, will go on even if we are not yet open for skiing.",
+        "with Band \"Trailer Park Ninjas\" this Saturday, Dec. 19th Doors 7p will go on even if we are not yet open for skiing.",
         "CLOSED"
       ]
     },
     "snowbasin": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:41"
       },
       "lines": [
-        "Snowfall | 0”",
-        "Overnight | 0”",
+        "Snowfall | 1”",
+        "Overnight | 2”",
         "24 hours",
-        "24 hours | 16”",
-        "Base | 72”",
+        "24 hours | 18”",
+        "Base | 74”",
         "John Paul Lodge is open for restrooms only. Visit Needles Lodge, Earl's Lodge, or Cinnabar for lunch or après.",
         "Check the lift and trail key below for what's open and closed. All uphill travel is closed until further notice.",
+        "Overnight | 1”",
         "Base | 36”",
-        "24 hours | 0”",
+        "24 hours | 2”",
         "Closed",
         "Lift Closed",
         "Trail Closed",
@@ -1297,8 +1296,8 @@
     },
     "solitude": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:41"
       },
       "lines": [
         "Sunrise chairlift is now open for the season!"
@@ -1306,8 +1305,8 @@
     },
     "spirit-mountain": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:41"
       },
       "lines": [
         "Closed",
@@ -1316,8 +1315,8 @@
     },
     "tamarack": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:41"
       },
       "lines": [
         "24 HRS",
@@ -1327,14 +1326,15 @@
         "24 HRS Summit",
         "24 HRS Summit | 4\"",
         "48 HRS Summit",
-        "48 HRS Summit | 14\"",
-        "Last Storm Total Summit | 29\"",
-        "Summit Base Depth | 1\"",
+        "48 HRS Summit | 16\"",
+        "Last Storm Total Summit | 30\"",
+        "Summit Base Depth | 0\"",
         "24 HRS Mid",
-        "24 HRS Mid | 2\"",
+        "24 HRS Mid | 1\"",
         "48 HRS Mid",
         "48 HRS Mid | 2\"",
-        "Mid Base Depth | 21",
+        "Mid Base Depth | 23",
+        "We recieved 1\" at mid and 2\" of new snow at the summit .",
         "Closed",
         "script open_sound: none",
         "script disable_form_reopen: false"
@@ -1342,23 +1342,23 @@
     },
     "taos-ski-valley": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:41"
       },
       "lines": []
     },
     "terry-peak": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:41"
       },
       "lines": [
         "New Snow (24H)",
-        "New Snow (24H) | 0\"",
+        "New Snow (24H) | 5–6\"",
         "Last 48hr",
-        "Last 48hr | 0\"",
+        "Last 48hr | 5–6\"",
         "Last 72hr",
-        "Last 72hr | 0\"",
+        "Last 72hr | 5–6\"",
         "Base Depth | 12–24\"",
         "Get the latest lift status and trail conditions before you head up so you know exactly what's open.",
         "Nevada Gulch Lodge ~ Closed"
@@ -1366,21 +1366,21 @@
     },
     "white-pass": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:41"
       },
       "lines": []
     },
     "whitefish-mountain": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:41"
       },
       "lines": [
-        "Overnight Fresh | 2\"",
+        "Overnight Fresh | 0\"",
         "Past 24 Hours",
         "Past 24 Hours | 2\"",
-        "Settled Base | 40\"",
+        "Settled Base | 44\"",
         "Season to Date | 69\"",
         "Past 24 Hours | 1\"",
         "Open/Closed/Groomed",
@@ -1390,11 +1390,11 @@
     },
     "wildcat": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:41"
       },
       "lines": [
-        "7:30AM - Wildcat will remain closed today due to current weather/snow conditions |",
+        "Wildcat will remain closed on Wednesday, December 16th due to current weather/snow conditions |",
         "script total24hr: null",
         "script total48hr: null",
         "script overnightTotal: null",
@@ -1416,8 +1416,8 @@
     },
     "wilmot": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:36"
+        "date": "2026-12-16",
+        "time": "13:41"
       },
       "lines": [
         "script total24hr: null",
@@ -1442,8 +1442,8 @@
     },
     "wintergreen": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:37"
+        "date": "2026-12-16",
+        "time": "13:41"
       },
       "lines": [
         "Last 24 hrs.",
@@ -1455,8 +1455,8 @@
     },
     "winterplace": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:37"
+        "date": "2026-12-16",
+        "time": "13:41"
       },
       "lines": [
         "Snow Base: | 0",
@@ -1470,12 +1470,17 @@
     },
     "wisp": {
       "read_et": {
-        "date": "2026-12-15",
-        "time": "13:37"
+        "date": "2026-12-16",
+        "time": "13:41"
       },
       "lines": [
+        "Overnight | 1”",
         "Last 24 hrs.",
+        "Last 24 hrs. | 1”",
         "Last 48 hrs.",
+        "Last 48 hrs. | 1”",
+        "Current Base | 2”",
+        "Season Total | 1”",
         "closed",
         "Closed",
         "script status: true"
