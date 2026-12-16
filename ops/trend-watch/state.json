@@ -41,14 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "la2dedc18f600": "2026-12-16T16:00Z",
-    "t9cab8458c69c": "2026-12-16T16:00Z",
-    "la3e97e707f4c": "2026-12-16T16:00Z",
-    "t4bd6d8000677": "2026-12-16T16:00Z",
-    "l4aaa520a7535": "2026-12-16T16:00Z",
-    "t7f85c3f7507e": "2026-12-16T16:00Z",
-    "l79dba818644b": "2026-12-16T16:00Z",
-    "teb6034132a3e": "2026-12-16T16:00Z",
     "ld501ddcd49a1": "2026-12-16T17:00Z",
     "t5b1e085de478": "2026-12-16T17:00Z",
     "la4e903b6d51b": "2026-12-16T17:00Z",
@@ -410,9 +402,15 @@
     "lefce1f47f167": "2026-12-21T15:00Z",
     "td322387f3a97": "2026-12-21T15:00Z",
     "le543cabb2881": "2026-12-21T15:00Z",
-    "tf09ce720e168": "2026-12-21T15:00Z"
+    "tf09ce720e168": "2026-12-21T15:00Z",
+    "l6dc51e8aab21": "2026-12-21T16:00Z",
+    "tb987761310d4": "2026-12-21T16:00Z",
+    "l1b6f36ba6dfe": "2026-12-21T16:00Z",
+    "td904d467e200": "2026-12-21T16:00Z"
   },
   "recent": [
+    {"k":"6dc51e8aab21","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/washington-dc-philadelphia-day-trip-bus-from-nyc-holiday-season-2026/","h":"For just $104, this winter bus trip takes you from NYC to Washington DC & Philadelphia in one day, passing the 76-foot…","p":"2026-12-16T15:51Z","fs":"2026-12-16T16:04Z","t":"2026-12-16T15:51Z","s":8,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["new","published<24h"],"actionable":["place:times square","price:$1"]},"e":["times square"],"f":"t-9e7c2de59e","pr":"normal"},
+    {"k":"1b6f36ba6dfe","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/carrol-gardens-library-reopen-renovation/","h":"Closed since July 2023, this Brooklyn Carnegie library is back: restored barrel-vaulted ceiling, a new mezzanine for te…","p":"2026-12-16T15:40Z","fs":"2026-12-16T16:04Z","t":"2026-12-16T15:40Z","s":8,"g":{"fit":["city:New York City","family:for teens"],"novelty":["is back","new","published<24h"],"actionable":["place:herald square","price:$3"]},"b":["instagram"],"e":["herald square"],"f":"t-d1b3497bc3","pr":"normal"},
     {"k":"b0ed1b7551cd","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (theme parks)","u":"https://www.clickorlando.com/theme-parks/2026/12/16/sphere-sets-its-sights-on-universal-epic-universe-with-plans-for-orlando-venue/","h":"Sphere sets its sights on Universal Epic Universe with plans for Orlando venue","p":"2026-12-16T15:03Z","fs":"2026-12-16T15:04Z","t":"2026-12-16T15:03Z","s":7,"g":{"fit":["city:Orlando","topic:universal"],"novelty":["announced","published<24h"],"actionable":["place:universal epic universe"]},"e":["universal epic universe","epic universe"],"f":"t-2d53877397","pr":"normal"},
     {"k":"e543cabb2881","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/san-antonio-higher-prices-holiday-shoppers-undeterred/","h":"San Antonio holiday shoppers undeterred by higher prices","p":"2026-12-16T15:00Z","fs":"2026-12-16T15:04Z","t":"2026-12-16T15:00Z","s":7,"g":{"fit":["city:San Antonio","topic:holiday,thanksgiving"],"novelty":["first","2026","published<24h"],"actionable":["date:december 16"]},"f":"t-1c19c80fab","pr":"normal"},
     {"k":"576a464b463a","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/florida-grand-opera-celebrates-85-years-with-new-outdoor-festival/6FR5XVIQS5BE7IK7URDU3OLWSU/","h":"Florida Grand Opera celebrates 85 years with new outdoor festival","p":"2026-12-16T14:58Z","fs":"2026-12-16T15:04Z","t":"2026-12-16T14:58Z","s":6,"g":{"fit":["city:Orlando (local outlet)","topic:festival"],"novelty":["new","published<24h"],"actionable":["place:miami international festival"]},"e":["miami international festival"]},
@@ -444,8 +442,6 @@
     {"k":"1a5f7be9c8bc","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/15/more-than-2100-central-florida-angels-begin-receiving-holiday-gifts/","h":"More than 2,100 Central Florida 'Angels' begin receiving holiday gifts","p":"2026-12-15T21:29Z","fs":"2026-12-15T22:04Z","t":"2026-12-15T21:29Z","s":8,"g":{"fit":["city:Orlando","family:families","topic:holiday"],"novelty":["this year","published<24h"],"actionable":[]},"f":"t-6867fb6327","pr":"normal"},
     {"k":"1cf8a1091930","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/stores-open-christmas-day-2026-nyc-shop-december-25/","h":"What stores are open on Christmas Day 2026 in NYC? Here's where to shop on December 25","p":"2026-12-15T21:01Z","fs":"2026-12-15T21:04Z","t":"2026-12-15T21:01Z","s":7,"g":{"fit":["city:New York City","topic:christmas,holiday"],"novelty":["2026","published<24h"],"actionable":["date:december 25"]},"f":"t-c46ebb78e2","pr":"normal"},
     {"k":"2c259cb3d4c8","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/travel/dallas-southwest-ranks-last-for-on-time-arrivals-as-fort-worth-american-airlines-tops-october-complaint-list-in-october-dot-report-airlines-dfw-dal/287-065ad3e6-1c5a-49b2-9e5f-23c87954e24e","h":"Southwest ranks last for on-time arrivals, American Airlines tops October complaint list in DOT report","p":"2026-12-15T20:53Z","fs":"2026-12-15T21:04Z","t":"2026-12-15T20:53Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"5e908f542813","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/bear-mountain-ice-rink-hudson-valley-largest-open-air-ice-rink/","h":"Hudson Valley's largest open-air ice rink is just over an hour from NYC — with $5 admission, a carousel, & snow-dusted…","p":"2026-12-15T20:07Z","fs":"2026-12-15T21:04Z","t":"2026-12-15T20:07Z","s":5,"g":{"fit":["city:New York City","topic:ice rink,snow"],"novelty":["published<24h"],"actionable":["price:$5"]}},
-    {"k":"808c2a1522ed","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/arts/things-to-do/this-weekends-milk-mart-offers-some-local-last-minute-shopping/","h":"This weekend's Milk Mart offers some local last-minute shopping","p":"2026-12-15T20:04Z","fs":"2026-12-15T20:04Z","t":"2026-12-15T20:04Z","s":7,"g":{"fit":["city:Orlando","topic:holiday"],"novelty":["first","published<24h"],"actionable":["date:this weekend"]},"f":"t-fd629ffaeb","pr":"normal"},
-    {"k":"b4484b7053c1","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/paws-claus-brings-pet-photos-with-santa-hard-rock-hotel-daytona-beach/YJV6NRDKOVGIRMSD7LPP6MBGU4/","h":"Paws & Claus brings pet photos with Santa to Hard Rock Hotel Daytona Beach","p":"2026-12-15T20:03Z","fs":"2026-12-15T21:04Z","t":"2026-12-15T20:03Z","s":5,"g":{"fit":["city:Orlando (local outlet)","topic:santa"],"novelty":["published<24h"],"actionable":["date:dec. 19","place:hard rock hotel daytona beach"]},"e":["hard rock hotel daytona beach"]}
+    {"k":"5e908f542813","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/bear-mountain-ice-rink-hudson-valley-largest-open-air-ice-rink/","h":"Hudson Valley's largest open-air ice rink is just over an hour from NYC — with $5 admission, a carousel, & snow-dusted…","p":"2026-12-15T20:07Z","fs":"2026-12-15T21:04Z","t":"2026-12-15T20:07Z","s":5,"g":{"fit":["city:New York City","topic:ice rink,snow"],"novelty":["published<24h"],"actionable":["price:$5"]}}
   ]
 }
