@@ -228,13 +228,13 @@ ${Object.entries(plans).map(([label, plan]) => `          <article class="plan-c
         </div>`;
 }
 
-function renderDayPlans(plans, collapse = false, openAll = false, openCount = 2) {
+function renderDayPlans(plans, collapse = false, openAll = false, openCount = 2, fitLabel = "Use this for") {
   if (collapse) {
     return `        <div class="detail-card-grid">
 ${plans.map(([title, fit, blocks, stopRule], index) => `          <article class="detail-card itinerary-plan">
             <details${openAll || index < openCount ? " open" : ""}>
             <summary><h3>${esc(title)}</h3></summary>
-            <section><h4>Use this for</h4><p>${esc(fit)}</p></section>
+            <section><h4>${esc(fitLabel)}</h4><p>${esc(fit)}</p></section>
             ${blocks.map(([label, body]) => `<section><h4>${esc(label)}</h4><p>${esc(body)}</p></section>`).join("\n            ")}
             <section class="plan-stop"><h4>When to stop</h4><p>${esc(stopRule)}</p></section>
             </details>
@@ -244,7 +244,7 @@ ${plans.map(([title, fit, blocks, stopRule], index) => `          <article class
   return `        <div class="detail-card-grid">
 ${plans.map(([title, fit, blocks, stopRule]) => `          <article class="detail-card itinerary-plan">
             <h3>${esc(title)}</h3>
-            <section><h4>Use this for</h4><p>${esc(fit)}</p></section>
+            <section><h4>${esc(fitLabel)}</h4><p>${esc(fit)}</p></section>
             ${blocks.map(([label, body]) => `<section><h4>${esc(label)}</h4><p>${esc(body)}</p></section>`).join("\n            ")}
             <section><h4>Stop rule</h4><p>${esc(stopRule)}</p></section>
           </article>`).join("\n")}
@@ -260,11 +260,11 @@ ${inner}
         </details>`;
 }
 
-function renderItineraryBaseHandoff(handoff, collapse) {
+function renderItineraryBaseHandoff(handoff, collapse, eyebrow = "Pool and base decision") {
   if (!handoff?.choices?.length) return "";
   return `      <section class="container page-section rank-ready-section itinerary-base-handoff" aria-labelledby="itinerary-base-handoff-title">
         <div class="section-heading">
-          <p class="eyebrow">Pool and base decision</p>
+          <p class="eyebrow">${esc(eyebrow)}</p>
           <h2 id="itinerary-base-handoff-title">${esc(handoff.title)}</h2>
         </div>
 ${collapsible(collapse, `        <p class="review-label">${esc(handoff.note)}</p>
@@ -886,7 +886,7 @@ function renderItineraryPlanBox(answer) {
     if (!ticket) throw new Error(`Unknown plan ticket ${key}`);
     return sum + 2 * ticket.adult + 2 * ticket.child;
   }, 0);
-  const dollars = (n) => `\u2248 $${Math.round(n)}`;
+  const dollars = (n) => n === 0 ? "$0" : `\u2248 $${Math.round(n)}`;
   const costs = plan.days.map(([, , keys]) => total(keys));
   const low = Math.min(...costs);
   // highWith: the dearest swap named in the box (e.g. the zoo at its top price), so the headline range covers it.
@@ -921,7 +921,7 @@ function renderItineraryUpgrade(page) {
       ];
 
   if (page.dayPlans?.length) {
-    const baseHandoffSection = renderItineraryBaseHandoff(page.baseHandoff, page.collapseBaseHandoff);
+    const baseHandoffSection = renderItineraryBaseHandoff(page.baseHandoff, page.collapseBaseHandoff, page.handoffEyebrow);
     const faqSection = page.visibleFaqs && page.faqs?.length
       ? `
       <section class="band rank-ready-section" aria-labelledby="itinerary-faq-title">
@@ -948,17 +948,17 @@ ${page.existingDraftNote ? `          <p class="existing-draft-note"><strong>Alr
 
 `}      <section class="container page-section rank-ready-section">
         <div class="section-heading">
-          <p class="eyebrow">Day-by-day routes</p>
+          <p class="eyebrow">${esc(page.dayPlansEyebrow || "Day-by-day routes")}</p>
           <h2>${esc(page.dayPlansTitle || "Use one, two, or three days without stacking the Strip")}</h2>
         </div>
 ${page.hideItineraryNote ? "" : `        <p class="review-label">${esc(page.itineraryNote || "Choose the route shape first, then check the exact attractions, hotel entrance, transport, weather, and tickets for your dates.")}</p>
-`}${renderDayPlans(page.dayPlans, page.answerBox?.collapseDayPlans, page.answerBox?.openAllDayPlans, page.answerBox?.openDayPlans ?? 2)}
+`}${renderDayPlans(page.dayPlans, page.answerBox?.collapseDayPlans, page.answerBox?.openAllDayPlans, page.answerBox?.openDayPlans ?? 2, page.dayFitLabel)}
 ${page.conditionalNext ? `        <p class="itinerary-next-step"><strong>Need an anchor?</strong> If the main activity is still open, <a class="text-link" href="${esc(page.links.allAges)}">compare family activities</a>. <strong>Still choosing lodging?</strong> If the base is still open, <a class="text-link" href="${esc(page.links.stay)}">compare stay areas</a>. If either choice is settled, keep it and continue with the day plan.</p>\n` : ""}      </section>
 
       <section class="band intro-band rank-ready-section">
         <div class="container">
           <div class="section-heading">
-            <p class="eyebrow">Change the route</p>
+            <p class="eyebrow">${esc(page.pivotEyebrow || "Change the route")}</p>
             <h2>${esc(page.pivotTitle || "Pivot for age, pool time, heat, nature, or budget")}</h2>
           </div>
 ${collapsible(page.collapsePivots, renderActivityComparison(page.pivots, page.pivotHeaders, page.pivotComparisonClass, {
@@ -969,7 +969,7 @@ ${collapsible(page.collapsePivots, renderActivityComparison(page.pivots, page.pi
       </section>
 ${baseHandoffSection ? `\n${baseHandoffSection}\n` : "\n"}      <section class="container page-section rank-ready-section">
         <div class="section-heading">
-          <p class="eyebrow">Stop rules</p>
+          <p class="eyebrow">${esc(page.plansEyebrow || "Stop rules")}</p>
           <h2>${esc(page.plansTitle)}</h2>
         </div>
 ${collapsible(page.collapsePlans, renderPlans(page.plans))}
@@ -978,7 +978,7 @@ ${collapsible(page.collapsePlans, renderPlans(page.plans))}
       <section class="container page-section rank-ready-section">
         <div class="section-heading">
           <p class="eyebrow">${esc(page.answerBox?.clusterEyebrow || "Cluster links")}</p>
-          <h2>Finish the activity and lodging decisions</h2>
+          <h2>${esc(page.clusterHeading || "Finish the activity and lodging decisions")}</h2>
         </div>
 ${page.shortened ? renderTapLinkList(clusterCards) : page.clusterLinkList ? `        <ul class="pick-list">
 ${clusterCards.map(([title, body, href, linkText]) => `          <li><strong>${esc(title)}</strong><span>${esc(body)} <a class="text-link" href="${esc(href)}">${esc(linkText)}</a></span></li>`).join("\n")}

@@ -30,66 +30,54 @@ test("keeps one canonical, indexable Las Vegas family-itinerary page", () => {
   assert.match(html, /<link rel="canonical" href="https:\/\/familytripwise\.com\/family-itinerary\/las-vegas-with-kids\.html">/);
   assert.doesNotMatch(html, /<meta[^>]+name="robots"[^>]+noindex/i);
   assert.equal((sitemap.match(/https:\/\/familytripwise\.com\/family-itinerary\/las-vegas-with-kids\.html/g) || []).length, 1);
-  assert.match(html, /Official facts read:<\/strong> November 1 to December 8, 2026\. <strong>Older:<\/strong> Bellagio and Shark Reef pages, August 3, 2026/);
+  assert.match(html, /Prices and hours read:<\/strong> December 9 to 16, 2026\. <strong>Older:<\/strong> museum visitor tips, November 7, 2026/);
   // G13 rank 12 (Dec 8): the July 23 route-source date is gone (Visit Las Vegas + High Roller FAQ re-read; Red Rock overview link-only).
   assert.doesNotMatch(html, /July 23, 2026/);
 });
 
-test("renders one compact selection, execution, pivot, and stop-rule flow", () => {
+test("gives three real days, five costed swaps and three rules, all in plain sight or one tap away", () => {
   const html = readFileSync(join(root, "site", target), "utf8");
   assert.doesNotMatch(html, /Quick route decisions/);
   assert.equal((html.match(/<article class="detail-card itinerary-plan">/g) || []).length, 3);
-  assert.equal((html.match(/<article class="plan-card">/g) || []).length, 4);
+  assert.equal((html.match(/<h4>Tickets for 4<\/h4>/g) || []).length, 3);
+  assert.equal((html.match(/<article class="plan-card">/g) || []).length, 3);
   assert.equal((html.match(/<article class="activity-card faq-card">/g) || []).length, 3);
   assert.equal((html.match(/<tbody>[\s\S]*?<\/tbody>/)?.[0].match(/<tr>/g) || []).length, 5);
 
   for (const required of [
-    "One-day first look",
-    "Two-day first trip",
-    "Three-day balanced trip",
-    "Change the plan for age, pool time, heat, nature, or budget",
-    "Four rules that protect the itinerary",
-    "Finish the activity and lodging decisions"
-  ]) assert.match(html, new RegExp(required));
+    "Day 1: the Strip for free",
+    "Day 2: Downtown",
+    "Day 3: sharks on the South Strip",
+    "Swap a day for weather, age or budget",
+    "Three rules for a calmer trip",
+    "Plan the rest of the trip"
+  ]) assert.ok(html.includes(required), required);
 
   for (const blocked of [
     "Nap-friendly structure",
     "Condensed weekend plan",
-    "1-day, 2-day, 3-day, toddler, teen, and rainy-day variants",
+    "toddler, teen, and rainy-day variants",
     "Vdara Hotel &amp; Spa",
     "Hilton Grand Vacations Club Paradise",
     "Best 1-day plan",
+    "pool-led",
     "safest",
     "stroller-friendly"
   ]) assert.doesNotMatch(html, new RegExp(blocked, "i"));
 });
 
-test("places one conditional pool-to-base handoff after the pivot and before stop rules", () => {
+test("pool advice is a dated observation and does not send swimmers to closed pools", () => {
   const html = readFileSync(join(root, "site", target), "utf8");
   const start = html.indexOf('<section class="container page-section rank-ready-section itinerary-base-handoff"');
-  const end = html.indexOf("</section>", start);
-  const section = html.slice(start, end);
-
-  assert.ok(start > html.indexOf("Change the plan for age, pool time, heat, nature, or budget"));
-  assert.ok(start < html.indexOf("Four rules that protect the itinerary"));
+  const section = html.slice(start, html.indexOf("</section>", start));
+  assert.ok(start > html.indexOf("Swap a day for weather, age or budget"));
+  assert.ok(start < html.indexOf("Three rules for a calmer trip"));
   assert.equal((section.match(/<article class="quick-pick">/g) || []).length, 3);
-
-  for (const required of [
-    "Decide whether the pool changes the base",
-    "Keep one central base",
-    "Compare a South Strip pool-led base",
-    "Price the hotel move before choosing it",
-    "Check your hotel's guest access",
-    "../where-to-stay/las-vegas-with-kids.html",
-    "../where-to-stay/las-vegas-family-hotels.html"
-  ]) assert.match(section, new RegExp(required));
-
-  for (const blocked of [
-    "guaranteed pool",
-    "safest",
-    "always move",
-    "usually better"
-  ]) assert.doesNotMatch(section, new RegExp(blocked, "i"));
+  assert.match(section, /On December 15, 2026, Mandalay Bay and Resorts World each had one pool open, 9 a\.m\. to 4 p\.m\. Mandalay Bay's wave pool and lazy river were closed/);
+  assert.match(section, /about \$24 to \$32 for all four for 24 hours/);
+  assert.match(section, /\.\.\/where-to-stay\/las-vegas-with-kids\.html/);
+  assert.match(section, /\.\.\/where-to-stay\/las-vegas-family-hotels\.html/);
+  assert.doesNotMatch(section, /guaranteed pool|always move/i);
 });
 
 test("aligns schema, visible FAQ, sources, image, and all four cluster routes", () => {
@@ -98,11 +86,11 @@ test("aligns schema, visible FAQ, sources, image, and all four cluster routes", 
   const itemList = blocks.find((block) => block["@type"] === "ItemList");
   const faq = blocks.find((block) => block["@type"] === "FAQPage");
 
-  assert.equal(itemList.name, "Las Vegas family itinerary lengths");
+  assert.equal(itemList.name, "Las Vegas family itinerary days");
   assert.deepEqual(itemList.itemListElement.map((item) => item.name), [
-    "One-day first look",
-    "Two-day first trip",
-    "Three-day balanced trip"
+    "Day 1: the Strip for free",
+    "Day 2: Downtown",
+    "Day 3: sharks on the South Strip"
   ]);
   assert.equal(faq.mainEntity.length, 3);
   const visible = html.slice(0, html.indexOf('<script type="application/ld+json">'));
@@ -117,7 +105,7 @@ test("aligns schema, visible FAQ, sources, image, and all four cluster routes", 
     "../where-to-stay/las-vegas-family-hotels.html",
     "bellagio.mgmresorts.com/en/entertainment/fountains-of-bellagio.html",
     "discoverykidslv.org/about/faq/",
-    "www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon",
+    "www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon-national-conservation-area/planning-your-visit",
     "images/las-vegas-bellagio-fountains.webp",
     "Chensiyuan",
     "creativecommons.org/licenses/by-sa/4.0/"
@@ -144,38 +132,33 @@ test("regeneration is idempotent and changes no unrelated site file", () => {
   }
 });
 
-test("leads with a family-of-4 ticket plan and dated official facts", () => {
+test("leads with a family-of-4 ticket plan and dated facts", () => {
   const html = readFileSync(join(root, "site", target), "utf8");
   const box = html.match(/<section id="las-vegas-itinerary-answer" class="container answer-box"[\s\S]*?<\/section>/)?.[0] || "";
   assert.ok(html.indexOf('id="las-vegas-itinerary-answer"') < html.indexOf('class="container media-section"'));
   assert.ok(html.indexOf('class="container media-section"') < html.indexOf('class="container trust-panel"'));
-  assert.match(box, /closes most Mondays and major holidays, and opens at noon Sundays/);
-  assert.match(box, /Springs Preserve closes Tuesdays and Wednesdays/);
-  assert.match(box, /3-day order works if you arrive Tuesday to Saturday/);
-  assert.match(box, /\(Downtown\)/);
-  assert.match(box, /Omega Mart, from \u2248 \$180 for four plus any fees \(\$45 starting price a ticket, no child price shown, read Nov 1\)/);
+  assert.match(box, /closes most Mondays and some holidays, and opens at noon on Sundays/);
+  assert.match(box, /Many hotel pools close for winter/);
   assert.match(box, /2 adults, kids 6 and 10/);
-  assert.match(box, /\u2248 \$80 to \$140/);
-  assert.match(box, /1 day \u2248 \$80/);
-  assert.match(box, /3 days \u2248 \$140/);
+  // Computed from the published prices: museum 4 x $20, Shark Reef 2 x $29.99 + 2 x $24.99.
+  assert.match(box, /<p class="plan-figure">\$0 to \$190<\/p>/);
+  assert.match(box, /1 day \$0</);
+  assert.match(box, /2 days \u2248 \$80</);
+  assert.match(box, /3 days \u2248 \$190</);
+  assert.match(box, /With kids 2 and 4, three days is about \$140/);
   assert.match(box, /estimate/i);
-  assert.match(box, /Prices read: DISCOVERY Nov 7, Springs Nov 2, Bellagio free \(Aug 3; Visit Las Vegas Dec 8\)\. Hotel, food, travel extra; taxes, fees unchecked\./);
+  assert.match(box, /museum Dec 9; Shark Reef Dec 16 on Vegas\.com, a ticket seller, taxes and fees included/);
   assert.doesNotMatch(box, /USD/);
   const facts = html.match(/<section id="las-vegas-itinerary-answer-facts"[\s\S]*?<\/section>/)?.[0] || "";
-  assert.equal((facts.match(/<li>/g) || []).length, 9);
-  assert.equal((facts.match(/\(checked December 8, 2026\)/g) || []).length, 2);
-  assert.match(facts, /High Roller:<\/strong> A 30-minute ride[\s\S]*?lists no prices, hours or age rules/);
-  assert.match(facts, /Bellagio Conservatory and fountains:<\/strong> Free to see on Bellagio's own pages \(read August 3, 2026\)/);
-  assert.equal((facts.match(/\(checked November 7, 2026\)/g) || []).length, 5);
-  assert.equal((facts.match(/\(checked November 3, 2026\)/g) || []).length, 1);
-  assert.doesNotMatch(html, /read Oct 27|checked October 27/);
-  assert.match(facts, /\$20 a private vehicle for the day\. A timed-entry reservation is required October 1 to May 31/);
-  assert.match(facts, /href="https:\/\/discoverykidslv\.org\/about\/faq\/"/);
-  assert.equal((facts.match(/\(checked November 2, 2026\)/g) || []).length, 1);
-  assert.match(facts, /href="https:\/\/discoverykidslv\.org\/hours-directions\/"/);
-  assert.match(facts, /href="https:\/\/discoverykidslv\.org\/visit\/buy-tickets\/"/);
-  assert.match(facts, /href="https:\/\/www\.springspreserve\.org\/visitor-information\/tickets\.html"/);
-  assert.doesNotMatch(html, /stroller-friendly|review due|recheck by/i);
+  assert.equal((facts.match(/<li>/g) || []).length, 13);
+  assert.equal((facts.match(/\(checked December 16, 2026\)/g) || []).length, 8);
+  assert.equal((facts.match(/\(checked December 11, 2026\)/g) || []).length, 1);
+  assert.equal((facts.match(/\(checked December 9, 2026\)/g) || []).length, 3);
+  assert.equal((facts.match(/\(checked November 7, 2026\)/g) || []).length, 1);
+  assert.match(facts, /\$60 for anyone over 48 inches, taxes and fees included, on an October 17 copy of Expedia's page/);
+  assert.match(facts, /through January 2, 2027/);
+  for (const source of ["https://discoverykidslv.org/hours-directions/", "https://discoverykidslv.org/visit/buy-tickets/", "https://discoverykidslv.org/about/faq/", "https://www.springspreserve.org/visitor-information/tickets.html", "https://www.vegas.com/attractions/on-the-strip/mandalay-bay-shark-reef/"]) assert.ok(facts.includes(`href="${source}"`), source);
+  assert.doesNotMatch(html, /August 3|stroller-friendly|review due|recheck by/i);
 });
 
 test("phone label on the swaps cost column keeps party and estimate", () => {
@@ -185,13 +168,10 @@ test("phone label on the swaps cost column keeps party and estimate", () => {
   assert.match(css, /\.pivot-cost-column[^{]*td:nth-child\(4\)::before\s*\{\s*content: "Tickets for 4, estimate: "/);
 });
 
-test("review #12: lower detail sits in closed blocks without dropping content", () => {
+test("review #12: swaps, facts and sources sit in closed blocks; the three days are open", () => {
   const html = readFileSync(join(root, "site", target), "utf8");
-  assert.equal((html.match(/<details open>\s*<summary><h3>/g) || []).length, 1);
-  assert.match(html, /<details class="deal-terms-details">\s*<summary>See the 5 swaps, with ticket costs for 4<\/summary>[\s\S]*?<tbody>/);
-  assert.match(html, /<summary>Central base, pool-led base or a hotel move<\/summary>[\s\S]*?Keep one central base/);
-  assert.match(html, /<summary>See the 4 rules<\/summary>[\s\S]*?One main job per half day/);
-  assert.match(html, /<summary>How we checked: sources, dates and what to confirm<\/summary>[\s\S]*?choose the route shape first[\s\S]*?class="source-list"/);
-  assert.match(html, /AREA15 \(its home page\) and the Neon Museum visit FAQ re-read November 20, 2026/);
-  assert.match(html, /<ul class="pick-list">[\s\S]*?Compare 12 current choices by age[\s\S]*?ten-hotel page for rough nightly totals/);
+  assert.equal((html.match(/<details open>\s*<summary><h3>/g) || []).length, 3);
+  assert.match(html, /<details class="deal-terms-details">\s*<summary>See 5 swaps with costs for 4<\/summary>[\s\S]*?<tbody>/);
+  assert.match(html, /<summary>How we checked: sources and dates<\/summary>[\s\S]*?class="source-list"/);
+  assert.match(html, /<ul class="pick-list">[\s\S]*?Six areas by weekend price/);
 });
