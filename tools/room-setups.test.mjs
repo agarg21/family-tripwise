@@ -32,7 +32,7 @@ test("page: one section per setup, one card per hotel, plain labels and no stale
   assert.ok(title.length <= 60, title);
   for (const key of Object.keys(data.setups)) assert.match(html, new RegExp(`<section id="${key}">`));
   for (const h of data.hotels) assert.match(html, new RegExp(`<section id="${h.id}" class="london-room">`));
-  assert.match(html, /Cheapest room Google showed for 4/);
+  assert.match(html, /Cheapest room for 4 at the \d+ hotels Google priced/);
   assert.match(html, /A family reported:/);
   assert.match(html, /<section id="booked">/);
   const later = roomSetupsPage(data, "2027-01-15");
@@ -106,5 +106,23 @@ test("Las Vegas: newest search wins, fees and parking sit by the price, winter p
   const broken = structuredClone(lv);
   delete broken.hotels[0].extras;
   assert.throws(() => validateRoomSetups(broken), /every hotel/);
-  assert.doesNotMatch(roomSetupsPage(data, "2026-12-16"), /Hotel fee \+ parking/, "cities without the data keep their table");
+  assert.doesNotMatch(roomSetupsPage(loadRoomSetups("chicago-room-setups.json"), "2026-12-16"), /Hotel fee \+ parking/, "cities without the data keep their table");
+});
+
+test("New York City: newest search wins, every hotel has a fee line and the catch counts them", () => {
+  const price = (id) => roomSetupPrice(data, data.hotels.find((h) => h.id === id), "2026-12-16");
+  assert.equal(price("beacon"), null, "the Dec 2 searches showed no price, so the Nov 21 figure is not carried forward");
+  assert.equal(price("lotte-palace").average, 669, "Dec 2 replaces Nov 21");
+  const fees = data.hotels.filter((h) => /^Fee \$/.test(h.extras)).map((h) => Number(h.extras.match(/\$(\d+)/)[1]));
+  assert.equal(`${fees.length} ${Math.min(...fees)} ${Math.max(...fees)}`, "13 23 52");
+  assert.match(data.page.catch, /^13 of these \{n\} hotels add a nightly fee \(\$23 to \$52\)/);
+  const text = (day) => roomSetupsPage(data, day).replace(/<[^>]+>/g, " ");
+  assert.match(text("2026-12-16"), /13 of these 21 hotels/);
+  assert.match(text("2026-12-16"), /Short on time\? Start with these/);
+  assert.doesNotMatch(text("2026-12-16"), /\d extra/, "no fee plus parking total: most families come without a car");
+  assert.doesNotMatch(text("2027-05-01"), /Pools:/);
+  assert.doesNotMatch(text("2027-01-15"), /cheapest room\s+≈/);
+  const broken = structuredClone(data);
+  broken.page.top_picks[0].id = "nowhere";
+  assert.throws(() => validateRoomSetups(broken), /top_picks/);
 });
