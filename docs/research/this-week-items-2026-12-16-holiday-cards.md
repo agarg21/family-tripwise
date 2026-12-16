@@ -13,7 +13,7 @@ Cards last read Oct 28-Nov 10 said "not published yet" about events now running.
 | nybg.org/visit/admission | undated copy, read Dec 16 | All-Garden Pass adult $35, 65+/student $31, 2-12 $15, under 2 free; 10-6 Tue-Sun and Monday federal holidays; no train-show line, no Dec 24/25 line | card had no price |
 | nybg.org show pages | - | fetch failed (client_error), no retry; dates and sensory morning stay from the Oct 29/Nov 10 reads | - |
 | secretnyc.co NYBG guide (Dec 15), third party | Dec 16 | Pass includes the show; weekday $35/$15, weekend $39/$17; same evening dates | weekend estimate, $112 |
-| mommypoppins.com listing, third party | Dec 16 | "Adults $39+; Children (2-12) $27+"; "known to sell out" | same as last season's peak price ($39/$27, Dec 3 file); used only as "some listings" |
+| mommypoppins.com listing, third party | Dec 16 | "Adults $39+; Children (2-12) $27+"; "known to sell out" | same as last season's peak price ($39/$27, Dec 3 file); kids' $27 named on the card as matching last season's peak |
 | lyssyinthecity.com (Dec 9), third party | Dec 15 | $35 adult, $25 child | within the range |
 | christmasatgaylordpalms.com/faqs | Dec 15 | Parking $38/$55 daily; free parka; advance purchase; >5 min late not guaranteed; day tickets non-refundable; tubing 42 in. | same |
 | christmasatgaylordpalms.com, /ice, /offers | Dec 15-16 | Season Nov 13-Jan 3; still no ticket price | same |
