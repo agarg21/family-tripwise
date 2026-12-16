@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-16 transactions=12
-run: {id: 2026-12-16T17:04:30Z, started_at: 2026-12-16T17:04:30Z}
-last_public_release: d8d5db68 12-16 NYC hotel rooms page (fees, cribs, Dec 2 prices); before: 0372eadb Las Vegas rooms
+today: 2026-12-16 transactions=13
+run: none
+last_public_release: 4ab03ff5 12-16 NYC Christmas (show prices, Dec 24-25 cards); before: d8d5db68 NYC hotel rooms
 active: none
 
 ## Holds (what, unblock)
@@ -18,7 +18,7 @@ active: none
 - /this-week/ + G05 sweep (done Dec 16; Dec 17 posts queued): first run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: Epic Universe pass post (3.87; skip daily to Dec 22 or the public pass sale); LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 12 artifact (ran Dec 13 06:00Z) processed 12-13 (58129b49); next cron Sat Dec 19 (dispatch from Dec 20 17:31Z if missing).
-- G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 7 list (ranks 1-40) done (SHAs + P3s: ops/runs). Dec 14 audit written (ops/page-quality/2026-12-14-audit.md); rank 1 (Chicago hotels) done 38dbb4bc; rank 2 (NYC) e303c00a; rank 3 (San Diego) 9e2a8dea; rank 4 (Las Vegas) 4e9e0972; rank 5 (San Antonio) e294e268; LV teens (rank 6) 586d1446; NYC teens (7) ed262801; LV stay (9) 856cf9d7; LV itinerary (10) f7efc1ed; LV kids (12) 422db3e8; NYC rooms (8) d8d5db68; next NYC Christmas (11). Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16; Chicago CAF cruise Dec 21. Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
+- G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 7 list (ranks 1-40) done (SHAs + P3s: ops/runs). Dec 14 audit written (ops/page-quality/2026-12-14-audit.md); rank 1 (Chicago hotels) done 38dbb4bc; rank 2 (NYC) e303c00a; rank 3 (San Diego) 9e2a8dea; rank 4 (Las Vegas) 4e9e0972; rank 5 (San Antonio) e294e268; LV teens (rank 6) 586d1446; NYC teens (7) ed262801; LV stay (9) 856cf9d7; LV itinerary (10) f7efc1ed; LV kids (12) 422db3e8; NYC rooms (8) d8d5db68; NYC Christmas (11) 4ab03ff5; next Orlando kids (13). Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16; Chicago CAF cruise Dec 21. Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
 - GSC: newest snapshot 12-16 (data to Dec 14); scoreboard refreshed 12-16 05Z. Every run whose claim sees a newer ops/gsc-snapshots/*.md updates this pointer AND the scoreboard numbers in its ops commit.
 - Ski openings Dec 18-19 (LV Brian Head, Windham) no longer block deploys: rehearsal for Dec 19 and 20 clean at 6d49a9ed (lines retire themselves). Still re-read them per HOLDS.
 
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 135 in 12-16 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-16 (17:03Z run) G13 rank 11 (live 4ab03ff5): NYC Christmas page had no price for its four big shows; now named unofficial ones (Radio City from ≈ $180 for 4, Elf ≈ $160, Nutcracker ≈ $328, circus ≈ $268-$400, ≈ $904 at Christmas), Dec 24 and 25 cards with costs, Santaland's last day. Integrity PASS_WITH_P3 (c3), persona 3.75, design 4.0. Two trend flags closed. NEXT: trend flag t-2a3575f672 (Dec 23 supermoon); Orlando with kids (audit 13); G18 re-price from Dec 18 (HOLDS); A5 answer; picks row 1 from Dec 17; Dec 18-19 ski openings; daily resort-status check after 18:30Z.
 - 12-16 (16:03Z run) G13 rank 8 (live d8d5db68): NYC hotel rooms page showed Nov 21 prices that our Dec 2 searches had replaced (Beacon $588 is now unpriced); 21 hotels now show nightly fees (13 charge $23-$52), parking, guest limits and cribs, plus 3 picks on top. Integrity PASS (c3), persona 3.75, design 4.0. Two trend flags closed (no event). NEXT: trend flags t-9e7c2de59e (bus day trip, $104), t-d1b3497bc3 (Carroll Gardens library); NYC Christmas (audit 11); G18 re-price from Dec 18 (HOLDS); A5 answer; picks row 1 from Dec 17; Dec 18-19 ski openings.
 - 12-16 (15:03Z run) G13 + G16 (live 0372eadb): Las Vegas rooms page still showed Grand Chateau at $543 although our Dec 2 search found no price; now 12 hotels with guest limits, hotel fee + parking (Westgate ≈ $67 a night extra with a car) and winter pool closures. Chicago Christmas: Bass Pro + Navy Pier fireworks re-read, unchanged. Sphere Orlando flag closed (proposal only). Integrity PASS_WITH_P3, persona 3.92, design 4.1. NEXT: trend flags t-4c90027a2c (Mommy Poppins NYC weekend roundup), t-1c19c80fab (SA shoppers, likely no action); NYC room-setups (audit 8); G18 re-price from Dec 18 (HOLDS); A5 answer; picks row 1 from Dec 17; Dec 18-19 ski openings.
-- 12-16 (14:05Z run) G18 (live 026e5216): from Dec 18 the daily deploy would have failed and 6 city hotel pages kept Dec 25-27 prices; the deploy now runs the full build first. Dec 18 and Dec 25 rehearsals clean; integrity PASS_WITH_P3. NEXT: trend flag t-2d53877397 (Orlando Sphere plan; likely no family action yet); NYC room-setups (audit 8); G18 re-price from Dec 18 (HOLDS); A5 answer; picks row 1 from Dec 17; Dec 18-19 ski openings.
