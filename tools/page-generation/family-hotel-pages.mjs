@@ -2401,7 +2401,7 @@ const lasVegasStayTotal = (today) => {
   if (!totals.length) return null;
   const picks = [totals[0], ...totals.filter(({ name }, index) => index && name === "Vdara")];
   const noPool = lasVegasFamilyHotels.filter((hotel) => lasVegasBasic(hotel).open === false).length;
-  return `<p><strong>2 nights with a car, if the hotel fee is extra:</strong> ${picks.map(({ name, total }) => `<strong>≈\u00a0${dollars(total)}</strong> ${esc(name)}`).join(", ")}. Before any tax not shown.</p>${lasVegasWinter(today) ? `\n            <p><strong>Winter pools:</strong> ${noPool} of our ${lasVegasFamilyHotels.length} hotels list no open pool.</p>` : ""}`;
+  return `<p><strong>2 nights with a car, if the hotel fee is extra:</strong> ${picks.map(({ name, total }) => `<strong>≈\u00a0${dollars(total)}</strong> ${esc(name)}`).join(", ")}. Tax may be extra.</p>${lasVegasWinter(today) ? `\n            <p><strong>Winter pools:</strong> ${noPool} of our ${lasVegasFamilyHotels.length} hotels list no open pool for guests (Four Seasons guests can use Mandalay Bay's).</p>` : ""}`;
 };
 const lasVegasStayAreaGlance = (today = q18Today) => stayAreaGlance({ key: "las-vegas", hotels: lasVegasFamilyHotels, city: lasVegasCity, seenLong: lasVegasSeenLong, areas: lasVegasStayAreas, extraNote: "taxes, hotel fees, parking not shown", rooms: true, totalLine: lasVegasStayTotal, lead: `Family of 4 (${q18Party}), ${g18Sets.weekend.label}. Estimates; taxes, hotel fees and parking not shown:`, noneText: "price not checked" }, today);
 

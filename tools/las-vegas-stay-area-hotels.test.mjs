@@ -129,7 +129,7 @@ test("each Las Vegas hotel row repeats the hotel page's nightly fee and pool sta
   assert.equal(fees.length, 9);
   assert.match(stay, new RegExp(`Nine of our 10 hotels charge one, about \\$${Math.min(...fees)} to \\$${Math.max(...fees)} a night`));
   if (today < "2027-01-15") {
-    const total = stay.match(/2 nights with a car, if the hotel fee is extra:<\/strong> <strong>≈\u00a0(\$[\d,]+)<\/strong> Excalibur, <strong>≈\u00a0\$1,053<\/strong> Vdara\. Before any tax not shown/)?.[1];
+    const total = stay.match(/2 nights with a car, if the hotel fee is extra:<\/strong> <strong>≈\u00a0(\$[\d,]+)<\/strong> Excalibur, <strong>≈\u00a0\$1,053<\/strong> Vdara\. Tax may be extra\./)?.[1];
     assert.ok(total && hotels.includes(`≈\u00a0${total}`), "2-night total is on the hotel page");
   }
   assert.doesNotMatch(pages.lasVegasStayAreaGlance("2027-01-15"), /2 nights with a car|Winter pools/);
