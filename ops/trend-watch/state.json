@@ -41,18 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "lc3ce75173562": "2026-12-16T23:00Z",
-    "tf6a7452ef931": "2026-12-16T23:00Z",
-    "l30d5f18ccbce": "2026-12-16T23:00Z",
-    "t8543699e76f4": "2026-12-16T23:00Z",
-    "l46d53a7b02d5": "2026-12-16T23:00Z",
-    "teb719c54ec1a": "2026-12-16T23:00Z",
-    "lbeab426f9406": "2026-12-16T23:00Z",
-    "t65e81b5a4538": "2026-12-16T23:00Z",
-    "ldd1f8a177db5": "2026-12-16T23:00Z",
-    "tf41351f43087": "2026-12-16T23:00Z",
-    "l5c4710a922ea": "2026-12-16T23:00Z",
-    "t2c359af21171": "2026-12-16T23:00Z",
     "l9e8f2da08fc8": "2026-12-17T01:00Z",
     "t24199c07b66d": "2026-12-17T01:00Z",
     "l29829a2fc189": "2026-12-17T01:00Z",
@@ -430,9 +418,17 @@
     "l231dbf36f5bb": "2026-12-21T22:00Z",
     "t0874ac0fe947": "2026-12-21T22:00Z",
     "l25f345f11f4d": "2026-12-21T22:00Z",
-    "t68a82d42f5e6": "2026-12-21T22:00Z"
+    "t68a82d42f5e6": "2026-12-21T22:00Z",
+    "l92afc953b24c": "2026-12-21T23:00Z",
+    "t73059c842540": "2026-12-21T23:00Z",
+    "l30d5f18ccbce": "2026-12-21T23:00Z",
+    "t8543699e76f4": "2026-12-21T23:00Z",
+    "lf642071968a9": "2026-12-21T23:00Z",
+    "t6e271384f298": "2026-12-21T23:00Z"
   },
   "recent": [
+    {"k":"f642071968a9","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/orange-county-animal-services-launches-10-holiday-adoption-sale-today/Q2MBNB2UUNHP3HEJDS6APU3HNQ/","h":"Orange County Animal Services launches $10 holiday adoption sale today","p":"2026-12-16T22:41Z","fs":"2026-12-16T23:04Z","t":"2026-12-16T22:41Z","s":7,"g":{"fit":["city:Orlando (local outlet)","topic:holiday"],"novelty":["launches","new","published<24h"],"actionable":["date:today","price:$1"]},"f":"t-f7354f5c69","pr":"normal"},
+    {"k":"92afc953b24c","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/how-much-should-you-tip-during-the-holidays/","h":"How much should you tip during the holidays?","p":"2026-12-16T22:23Z","fs":"2026-12-16T23:04Z","t":"2026-12-16T22:23Z","s":6,"g":{"fit":["city:New York City","topic:holidays,holiday"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"25f345f11f4d","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/news/local/dc/rat-concerns-at-georgetown-university-dorm/65-14477d2a-9321-45c1-8188-cdf839197f2e","h":"Students and parents raise concerns over rats in Georgetown University dorm","p":"2026-12-16T22:03Z","fs":"2026-12-16T22:04Z","t":"2026-12-16T22:03Z","s":4,"g":{"fit":["city:Washington DC","family:parents"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"b2e636313202","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/first-strom-nordic-spa-us-washington-2027/","h":"Canada's most famous Nordic spa is opening its first-ever U.S. location inside a 1931 forest seminary — a nonstop trip…","p":"2026-12-16T21:43Z","fs":"2026-12-16T22:04Z","t":"2026-12-16T21:43Z","s":6,"g":{"fit":["city:New York City","topic:snow"],"novelty":["opening","first ever","new","published<24h"],"actionable":[]}},
     {"k":"ac08d0bff4e4","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/cathedral-st-john-the-divine-free-admission-holidays-2026/","h":"The world's largest Gothic cathedral is in New York and starting this Christmas, it's free to visit for the first time…","p":"2026-12-16T21:32Z","fs":"2026-12-16T22:04Z","t":"2026-12-16T21:32Z","s":7,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["new","first","published<24h"],"actionable":["price:free"]},"f":"t-dd1d3fac1c","pr":"normal"},
@@ -462,8 +458,6 @@
     {"k":"e543cabb2881","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/san-antonio-higher-prices-holiday-shoppers-undeterred/","h":"San Antonio holiday shoppers undeterred by higher prices","p":"2026-12-16T15:00Z","fs":"2026-12-16T15:04Z","t":"2026-12-16T15:00Z","s":7,"g":{"fit":["city:San Antonio","topic:holiday,thanksgiving"],"novelty":["first","2026","published<24h"],"actionable":["date:december 16"]},"f":"t-1c19c80fab","pr":"normal"},
     {"k":"576a464b463a","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/florida-grand-opera-celebrates-85-years-with-new-outdoor-festival/6FR5XVIQS5BE7IK7URDU3OLWSU/","h":"Florida Grand Opera celebrates 85 years with new outdoor festival","p":"2026-12-16T14:58Z","fs":"2026-12-16T15:04Z","t":"2026-12-16T14:58Z","s":6,"g":{"fit":["city:Orlando (local outlet)","topic:festival"],"novelty":["new","published<24h"],"actionable":["place:miami international festival"]},"e":["miami international festival"]},
     {"k":"6bc8b91571c0","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/16/photos-faithfuls-hold-vigil-at-downtown-ice-facility-calling-for-an-end-to-child-family-detention/","h":"PHOTOS: Faithfuls Hold Vigil At Downtown ICE Facility, Calling For An End To Child, Family Detention","p":"2026-12-16T14:41Z","fs":"2026-12-16T15:04Z","t":"2026-12-16T14:41Z","s":3,"g":{"fit":["city:Chicago (local outlet)","family:child"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"496dbdb80e23","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/3-hanukkah-gift-ideas-meals-family-keepsakes/X572QAEU3BHD5B76YUENUOKWAY/","h":"3 Hanukkah gift ideas for meals and family keepsakes","p":"2026-12-16T14:41Z","fs":"2026-12-16T15:04Z","t":"2026-12-16T14:41Z","s":5,"g":{"fit":["city:Orlando (local outlet)","family:family","topic:hanukkah"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"948cc61c6c1a","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/army-veteran-with-no-known-family-laid-rest-with-community-support/P2XIUAWRPFDLNBG7ZCPJUGLCFE/","h":"Army veteran with no known family laid to rest with community support","p":"2026-12-16T14:11Z","fs":"2026-12-16T15:04Z","t":"2026-12-16T14:11Z","s":4,"g":{"fit":["city:Orlando (local outlet)","family:family"],"novelty":["published<24h"],"actionable":["date:friday"]}},
-    {"k":"efce1f47f167","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/16/family-continues-search-for-san-antonio-mother-who-disappeared-20-years-ago/","h":"Family continues search for San Antonio mother who disappeared 20 years ago","p":"2026-12-16T14:07Z","fs":"2026-12-16T15:04Z","t":"2026-12-16T14:07Z","s":6,"g":{"fit":["city:San Antonio","family:family","topic:christmas"],"novelty":["published<24h"],"actionable":[]}}
+    {"k":"496dbdb80e23","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/3-hanukkah-gift-ideas-meals-family-keepsakes/X572QAEU3BHD5B76YUENUOKWAY/","h":"3 Hanukkah gift ideas for meals and family keepsakes","p":"2026-12-16T14:41Z","fs":"2026-12-16T15:04Z","t":"2026-12-16T14:41Z","s":5,"g":{"fit":["city:Orlando (local outlet)","family:family","topic:hanukkah"],"novelty":["published<24h"],"actionable":[]}}
   ]
 }

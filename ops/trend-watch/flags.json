@@ -1,6 +1,43 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-f7354f5c69",
+      "city": "Orlando",
+      "title": "Orange County Animal Services launches $10 holiday adoption sale today",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/orange-county-animal-services-launches-10-holiday-adoption-sale-today/Q2MBNB2UUNHP3HEJDS6APU3HNQ/",
+          "published": "2026-12-16T22:41Z"
+        }
+      ],
+      "first_seen": "2026-12-16T23:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando (local outlet)",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "launches",
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:today",
+          "price:$1"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "launches",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
