@@ -835,7 +835,7 @@ const lasVegasBasics = {
   "Four Seasons": { tags: "no casino", room: "2 queens, 500–550 sq ft", fee: 62.36, parking: "Valet $45; no self parking listed", park: 45, valet: true, breakfast: "Extra: about $12–$33 each", open: true, pool: "Own pool closed to March 1, 2027; use Mandalay Bay's open pool", season: "Private pool in season, plus Mandalay Bay's" },
   Vdara: { tags: "kitchenette · no casino", room: "Studio: king + sofa bed, or 2 queens", fee: 62.36, parking: "Valet $40; no self parking listed", park: 40, valet: true, breakfast: "Extra: about $15–$30 each", open: false, pool: "Closed until April; ask about using Aria's", season: "One, April to October" },
   "Grand Chateau": { tags: "kitchens in villas · no hotel fee", room: "King + sofa bed. Or 2-bedroom villa (sleeps 8)", fee: null, parking: "Valet only: $25 (Marriott) or $35 (Travelocity)", park: 25, valet: true, breakfast: "Not free; price not listed", open: null, pool: "2 outdoor pools; we found no winter dates, so ask", season: "2 outdoor" },
-  "Tahiti Village": { tags: "kitchens · free parking", room: "1-bedroom: king + sofa bed. Or 2-bedroom (sleeps 8)", fee: 44.07, parking: "Free", park: 0, breakfast: "Not free; price not listed", open: true, pool: "Heated main pool closed until Jan 1, 2027; lazy river then closes for winter", january: "Heated main pool was due back Jan 1, 2027 (not rechecked); lazy river closed for winter", season: "Main pool, plus a lazy river in season" },
+  "Tahiti Village": { tags: "kitchens · free parking", room: "1-bedroom: king + sofa bed. Or 2-bedroom (sleeps 8)", fee: 44.07, parking: "Free", park: 0, breakfast: "Not free; price not listed", open: true, pool: "Heated main pool closed until Jan 1, 2027; lazy river then closes for winter", january: "Ask if the heated main pool has reopened after winter work; lazy river closed for winter", season: "Main pool, plus a lazy river in season" },
   "Cancun Resort": { tags: "kitchens · free parking", room: "1-bedroom: king + sofa bed. Or 2-bedroom (sleeps 6)", fee: 39.55, parking: "Free self parking", park: 0, breakfast: "Extra: about $15–$45 each", open: false, pool: "Listed closed to March 1, 2027", season: "2 with waterslides, in season" },
   Excalibur: { tags: "castle theme", room: "2 queens, 352 sq ft", fee: 51.02, parking: "Self $20", park: 20, breakfast: "Extra: about $33–$39 an adult, $19–$20 a child", open: false, pool: "Closed until March", season: "One with a waterslide, March to October" },
   "New York-New York": { tags: "roller coaster", room: "2 queens, 350 sq ft", fee: 51.02, parking: "Self $20, valet $40", park: 20, breakfast: "Extra: about $15–$35 an adult, $10–$25 a child", open: false, pool: "Closed until March", season: "One, March to October" },
@@ -1265,7 +1265,7 @@ function lasVegasFamilyHotelPage(today = q18Today) {
 
   const faqs = [
     ["What is the best family hotel in Las Vegas?", `It depends on what you need. ${liveFour ? "Excalibur has the lowest 2-night price we saw." : "Excalibur has a castle theme and an arcade."} Vdara has kitchenettes and no casino. Grand Chateau and Tahiti Village have kitchens and two-bedroom units. Mandalay Bay has the big beach and wave pool, but only in season. Red Rock is off the Strip with bowling, a cinema and free parking.`],
-    ...(winter ? [["Which Las Vegas hotel pools are open in winter?", `Of these 10 hotels, ${closedPools.length} list their pool as closed until March 2027 or later: ${closedPools.join(", ")}. Mandalay Bay keeps one pool open and closes its lazy river and wave pool; Four Seasons guests can use it. Resorts World keeps its Bimini Pool open. Tahiti Village ${today < "2027-01-01" ? "expects its heated main pool back" : "expected its heated main pool back"} on January 1, 2027. Four Seasons closes its own pool to March 1. We found no winter dates for Grand Chateau. Read December 15, 2026; ask the hotel before you book.`]] : []),
+    ...(winter ? [["Which Las Vegas hotel pools are open in winter?", `Of these 10 hotels, ${closedPools.length} list their pool as closed until March 2027 or later: ${closedPools.join(", ")}. Mandalay Bay keeps one pool open and closes its lazy river and wave pool; Four Seasons guests can use it. Resorts World keeps its Bimini Pool open. Tahiti Village ${today < "2027-01-01" ? "expects its heated main pool back on January 1, 2027." : "closed its heated main pool for work before the new year, so ask if it has reopened."} Four Seasons closes its own pool to March 1. We found no winter dates for Grand Chateau. Read December 15, 2026; ask the hotel before you book.`]] : []),
     ["Should a family stay on or off the Las Vegas Strip?", "Stay on the Strip if most of your plans are there, so you can skip some car trips. Expect casinos, crowds and long walks. Stay off it if you want a kitchen, free parking or a day at Red Rock Canyon."],
     ["Do these nightly prices include resort fees and taxes?", `${liveFour ? `Not necessarily. The figures are Google Hotels listing prices per night for 2 adults and kids 5 and 8, ${g18Sets.weekend.label}, seen ${lasVegasSeenLong}. Google does not show the room type or which taxes and fees are included.` : "No current family price is shown on this page."} Nine of the ten hotels charge a nightly fee, about ${lasVegasFeeRange}, on Travelocity. Compare the full total for your dates before you book.`]
   ];
@@ -1314,7 +1314,7 @@ ${glanceShort(city.glance(glanceHotels, [
       <section id="las-vegas-hotel-answer" class="container answer-box price-answer" aria-label="Short answer">
         <p class="pick-heading"><strong>Pick by what you need</strong>${liveFour ? " (family of 4, a night, Jan 22–24)" : ""}</p>
         <ul class="pick-list">
-${startHere}${winter ? `          <li><span class="pick-chip">A pool in January</span> <span>Mandalay Bay${priceOf("Mandalay Bay")} (one pool; lazy river closed), Resorts World Hilton${priceOf("Resorts World Hilton")} (one pool; ask if kids can use it), or Tahiti Village (heated main pool ${today < "2027-01-01" ? "due back January 1" : "was due back January 1, so ask"}${priceOf("Tahiti Village") ? "" : "; no price shown"})</span></li>
+${startHere}${winter ? `          <li><span class="pick-chip">A pool in January</span> <span>Mandalay Bay${priceOf("Mandalay Bay")} (one pool; lazy river closed), Resorts World Hilton${priceOf("Resorts World Hilton")} (one pool; ask if kids can use it), or Tahiti Village (heated main pool ${today < "2027-01-01" ? "due back January 1" : "closed for work before the new year, so ask if it has reopened"}${priceOf("Tahiti Village") ? "" : "; no price shown"})</span></li>
 ` : `          <li><span class="pick-chip">Pools and slides</span> <span>Mandalay Bay${priceOf("Mandalay Bay")}, Tahiti Village, Cancun Resort. All seasonal: ask what is open</span></li>
 `}          <li><span class="pick-chip">A kitchen</span> <span>Vdara${priceOf("Vdara")}: kitchenette, no casino. Or Grand Chateau: villas with kitchens, no hotel fee${priceOf("Grand Chateau") ? "" : " (no price shown)"}</span></li>
           <li><span class="pick-chip">Off the Strip</span> <span>Red Rock${priceOf("Red Rock")}: bowling, cinema, free parking${winter ? "; pool closed for the season" : ""}</span></li>
@@ -2221,7 +2221,7 @@ const sanAntonioStayAreas = [
 const areaCountWords = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight"];
 // oneHotel: a one-hotel area shows that hotel's figure without "from" (persona P2, Chicago 11-12; on every stay-area page since 11-12).
 // areaRule: the footnote under the outside line (LV counts base types, not only places).
-function stayAreaHotels({ key, hotels, city, seenLong, areas, anchor = key, oneHotel = true, fees = "taxes and fees", unitNote = "", areaRule = "Areas follow each hotel's location in our hotel guide." }, today = q18Today) {
+function stayAreaHotels({ key, hotels, city, seenLong, areas, anchor = key, oneHotel = true, fees = "taxes and fees", unitNote = "", areaRule = "Areas follow each hotel's location in our hotel guide.", facts = null, extras = {}, title = `Which of our ${hotels.length} hotels sit in each area` }, today = q18Today) {
   const byShort = (name) => {
     const index = hotels.findIndex((hotel) => hotel.shortName === name);
     if (index < 0) throw new Error(`${key} stay-area hotel not in the record: ${name}`);
@@ -2245,8 +2245,18 @@ function stayAreaHotels({ key, hotels, city, seenLong, areas, anchor = key, oneH
     const both = priced.filter(({ hotel }) => weekendOf(hotel).both);
     return (both.length ? both : priced)[0]?.hotel ?? null;
   };
+  // facts: one line of fee, parking and pool per hotel (LV, 12-16). extras: well-known hotels outside the guide, never priced here.
+  const extraRows = (area) => (extras[area] ?? []).map(({ name, href: url, text }) => `              <li><a href="${esc(url)}">${esc(name)}</a><b><small>price not checked</small></b><small class="area-hotel-facts">${esc(text)}</small></li>`);
   const card = ([area, names, mapQuery]) => {
     const entries = sorted(names);
+    if (!entries.length && extras[area]) return `          <article class="quick-pick area-hotel-card">
+            <span>${esc(area)}</span>
+            <strong class="area-hotel-from area-hotel-none">Price not checked</strong>
+            <p class="area-hotel-unit">None of our ${hotels.length} guide hotels is here. <a href="${googleMapsUrl(mapQuery)}">Hotels on a map</a></p>
+            <ul class="area-hotel-list">
+${extraRows(area).join("\n")}
+            </ul>
+          </article>`;
     if (!entries.length) return `          <article class="quick-pick area-hotel-card area-hotel-empty">
             <span>${esc(area)}</span>
             <p>None in our ${hotels.length}-hotel guide yet. <a href="${googleMapsUrl(mapQuery)}">Hotels on a map</a></p>
@@ -2262,7 +2272,7 @@ function stayAreaHotels({ key, hotels, city, seenLong, areas, anchor = key, oneH
     return `          <article class="quick-pick area-hotel-card">
             <span>${esc(area)}</span>
 ${head}            <ul class="area-hotel-list">
-${entries.map(({ hotel, index }) => `              <li><a href="${href(index)}">${esc(hotel.shortName)}</a>${live && low ? `<b>${priceCell(hotel)}${note(hotel)}</b>` : ""}</li>`).join("\n")}
+${entries.map(({ hotel, index }) => `              <li><a href="${href(index)}">${esc(hotel.shortName)}</a>${live && low ? `<b>${priceCell(hotel)}${note(hotel)}</b>` : ""}${facts ? `<small class="area-hotel-facts">${esc(facts(hotel, today))}</small>` : ""}</li>`).concat(extraRows(area)).join("\n")}
             </ul>
           </article>`;
   };
@@ -2276,11 +2286,11 @@ ${entries.map(({ hotel, index }) => `              <li><a href="${href(index)}">
     : "";
   return `      <section class="container page-section rank-ready-section area-hotels" id="${key}-area-hotels" aria-labelledby="${key}-area-hotels-title">
         <div class="section-heading">
-          <p class="eyebrow">Hotels by area</p>
-          <h2 id="${key}-area-hotels-title">Which of our ${hotels.length} hotels sit in each area</h2>
+          <p class="eyebrow">${facts ? "Compare hotels" : "Hotels by area"}</p>
+          <h2 id="${key}-area-hotels-title">${esc(title)}</h2>
         </div>
         <p class="note">${esc(basis)}</p>
-        <div class="quick-pick-grid area-hotel-grid">
+        <div class="quick-pick-grid area-hotel-grid${facts ? " area-hotel-grid-facts" : ""}">
 ${areas.map(card).join("\n")}
         </div>${after ? `\n        <p class="note">${esc(after.trim())}</p>` : ""}${outsideLine}
       </section>`;
@@ -2319,17 +2329,28 @@ const chicagoStayAreas = [
 ];
 const chicagoStayAreaHotels = (today = q18Today) => stayAreaHotels({ key: "chicago", hotels: chicagoFamilyHotels, city: chicagoCity, seenLong: chicagoSeenLong, areas: chicagoStayAreas, oneHotel: true }, today);
 
-// Las Vegas: the stay page's five base types. Vdara counts as Center Strip; Grand Chateau (Harmon Avenue, off the Strip),
-// Tahiti Village and Cancun Resort (South Las Vegas Boulevard) as near-Strip suite bases by their record's area and category.
-// Resorts World Hilton (North Strip) sits outside; no guide hotel is Downtown. Hotel-page anchors are las-vegas-hotel-N.
+// Las Vegas: the stay page's six areas (12-16: real places, not "base types"). Vdara and Grand Chateau (Harmon Avenue) count as
+// Center Strip, Tahiti Village and Cancun Resort (South Las Vegas Boulevard) as south of the Strip, by their record's area.
+// Circus Circus and Golden Nugget are not guide hotels: facts from their Hotels.com listings (read Dec 16), no price shown.
 const lasVegasStayAreas = [
-  ["Center Strip", ["Vdara"]],
+  ["Center Strip", ["Vdara", "Grand Chateau"]],
   ["South Strip", ["Mandalay Bay", "Four Seasons", "Excalibur", "New York-New York"]],
-  ["Near-Strip suite base", ["Grand Chateau", "Tahiti Village", "Cancun Resort"]],
-  ["West side / Summerlin", ["Red Rock"]],
-  ["Downtown / Fremont", [], "hotels Downtown Las Vegas Fremont Street"]
+  ["North Strip", ["Resorts World Hilton"]],
+  ["Downtown / Fremont", [], "hotels Downtown Las Vegas Fremont Street"],
+  ["South of the Strip", ["Tahiti Village", "Cancun Resort"]],
+  ["Summerlin (west side)", ["Red Rock"]]
 ];
-const lasVegasStayAreaHotels = (today = q18Today) => stayAreaHotels({ key: "las-vegas", hotels: lasVegasFamilyHotels, city: lasVegasCity, seenLong: lasVegasSeenLong, areas: lasVegasStayAreas, oneHotel: true, fees: "taxes and resort fees", unitNote: "resort fees may be extra", areaRule: "Base types follow each hotel's location and room type in our hotel guide. Our guide lists Grand Chateau as Center Strip / Harmon Avenue; we count it as a suite base for its multi-bedroom villas." }, today);
+const lasVegasStayExtras = {
+  "North Strip": [{ name: "Circus Circus", href: "https://www.hotels.com/ho118583", text: "Hotel fee about $51 a night · free self parking · 2 queens for 4, about 350 sq ft · pool open March to October" }],
+  "Downtown / Fremont": [{ name: "Golden Nugget", href: "https://www.hotels.com/ho152625/", text: "Hotel fee about $52 a night, self parking included · 2 double beds for 4, about 370 sq ft · no cribs · pool closed November 5 to March 6" }]
+};
+const lasVegasStayFacts = (hotel, today) => {
+  const { fee, parking } = lasVegasBasic(hotel);
+  // The hotel page's own price warning (Four Seasons) travels with the figure while a price is live.
+  const warn = lasVegasCity.setPrice(hotel, "weekend", today)?.any && hotel.google?.tableNote ? `Price: ${hotel.google.tableNote.toLowerCase()} · ` : "";
+  return `${warn}${fee === null ? "No hotel fee" : `Hotel fee about $${Math.round(fee)} a night`} · Parking: ${parking.replace(/^(Self|Valet|Free)/, (word) => word.toLowerCase())} · Pool: ${lasVegasPool(hotel, today).replace(/^[A-Z](?=[a-z])/, (letter) => letter.toLowerCase())}`;
+};
+const lasVegasStayAreaHotels = (today = q18Today) => stayAreaHotels({ key: "las-vegas", hotels: lasVegasFamilyHotels, city: lasVegasCity, seenLong: lasVegasSeenLong, areas: lasVegasStayAreas, fees: "taxes and resort fees", unitNote: "hotel fee may be extra", title: "Hotels by area: price, fees and pools", facts: lasVegasStayFacts, extras: lasVegasStayExtras }, today);
 
 // Stay-page cost glance (R1 step 1, LV persona P2 11-12: no cost on the first phone screen). It sits under the page top and
 // repeats each area card's head figure (same record, same like-for-like rule), at most four areas, lowest first.
@@ -2340,7 +2361,7 @@ const lasVegasStayAreaHotels = (today = q18Today) => stayAreaHotels({ key: "las-
 // hotel names do not wrap (P3 11-12: "Rock)" alone on a line at 390).
 // San Diego and New York City 11-12: every family-of-4 Nov 5 row (SD 886, NYC 708; party 2 adults + kids 5, 8) shows visitors 4 and
 // no room fields (the visitors-5 rows are the separate family-of-5 searches), so rooms mode is on for all five stay pages.
-function stayAreaGlance({ key, hotels, city, seenLong, areas, extraNote = "taxes and fees may be extra", rooms = false }, today = q18Today) {
+function stayAreaGlance({ key, hotels, city, seenLong, areas, extraNote = "taxes and fees may be extra", rooms = false, totalLine = null }, today = q18Today) {
   const caveat = (hotel) => hotel.areaNote ?? hotel.glanceLowNote;
   const weekendOf = (hotel) => city.setPrice(hotel, "weekend", today);
   const byShort = (name) => { const hotel = hotels.find((entry) => entry.shortName === name); if (!hotel) throw new Error(`${key} stay glance hotel not in the record: ${name}`); return hotel; };
@@ -2364,7 +2385,7 @@ function stayAreaGlance({ key, hotels, city, seenLong, areas, extraNote = "taxes
             <ul>
 ${rows.map(({ area, hotel, w, single }) => `              <li><strong>${single ? "" : "From "}${esc(nb(city.figure(w)))}</strong> ${esc(area)} <small>(${esc(rooms ? (hotel.stayName ?? hotel.shortName).replace(/ /g, "\u00a0") : hotel.shortName)}${w.both ? "" : `, ${city.oneNight(w)}`}${caveat(hotel) ? `, ${esc(caveat(hotel))}` : ""})</small></li>`).join("\n")}
             </ul>
-${rooms ? `${unpriced.length || none.length ? `            <p class="q18-basis">${unpriced.length ? `${esc(unpriced.join(", "))}: no price for this weekend.${none.length ? " " : ""}` : ""}${none.length ? `${esc(none.join(", "))}: none in our guide yet.` : ""}</p>
+${totalLine?.(today) ? `            <p>${totalLine(today)}</p>\n` : ""}${rooms ? `${unpriced.length || none.length ? `            <p class="q18-basis">${unpriced.length ? `${esc(unpriced.join(", "))}: no price for this weekend.${none.length ? " " : ""}` : ""}${none.length ? `${esc(none.join(", "))}: none in our guide yet.` : ""}</p>
 ` : ""}            <p class="q18-basis">Google Hotels, seen ${esc(seenLong)}; ≈ is the Fri–Sat average. Room size and count not shown: confirm it sleeps 4. ${links}.</p>` : `            <p class="q18-basis">${unpriced.length ? `${esc(unpriced.join(", "))}: no price for this weekend. ` : ""}${none.length ? `${esc(none.join(", "))}: none in our guide yet. ` : ""}${esc(`Google Hotels, ${q18Party}, seen ${seenLong}; ≈ is the Fri–Sat average; room type not shown.`)} ${links}.</p>`}
         </section>`;
 }
@@ -2373,7 +2394,12 @@ const sanDiegoStayAreaGlance = (today = sanDiegoToday) => stayAreaGlance({ key: 
 const newYorkCityStayAreaGlance = (today = nycToday) => stayAreaGlance({ key: "new-york-city", hotels: newYorkCityFamilyHotels, city: nycCity, seenLong: nycSeenLong, areas: newYorkCityStayAreas, rooms: true }, today);
 // Chicago: destination charges at Embassy Suites and Sable are in the record (chicagoExtras); the lead line says "fees" to stay ≤30 words (G13 12-10).
 const chicagoStayAreaGlance = (today = q18Today) => stayAreaGlance({ key: "chicago", hotels: chicagoFamilyHotels, city: chicagoCity, seenLong: chicagoSeenLong, areas: chicagoStayAreas, extraNote: "taxes, parking, fees may be extra", rooms: true }, today);
-const lasVegasStayAreaGlance = (today = q18Today) => stayAreaGlance({ key: "las-vegas", hotels: lasVegasFamilyHotels, city: lasVegasCity, seenLong: lasVegasSeenLong, areas: lasVegasStayAreas, extraNote: "taxes, resort fees, parking not shown", rooms: true }, today);
+// The stay page's real-cost line: the lowest both-nights hotel, with its nightly fee and a car (same sum as the hotel page).
+const lasVegasStayTotal = (today) => {
+  const low = lasVegasFamilyHotels.map((hotel) => ({ hotel, total: lasVegasCarTotal(hotel, today) })).filter(({ total }) => total !== null).sort((a, b) => a.total - b.total)[0];
+  return low ? `<strong>2 nights with a car:</strong> about ${dollars(low.total)} at ${esc(low.hotel.shortName)} with its hotel fee and parking.` : null;
+};
+const lasVegasStayAreaGlance = (today = q18Today) => stayAreaGlance({ key: "las-vegas", hotels: lasVegasFamilyHotels, city: lasVegasCity, seenLong: lasVegasSeenLong, areas: lasVegasStayAreas, extraNote: "taxes, hotel fees, parking not shown", rooms: true, totalLine: lasVegasStayTotal }, today);
 
 function sanAntonioFamilyHotelPage(today = q18Today) {
   const hotels = sanAntonioFamilyHotels;

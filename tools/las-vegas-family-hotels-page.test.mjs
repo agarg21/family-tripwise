@@ -126,8 +126,8 @@ test("fees, car totals and winter pools come from one record, and winter wording
   assert.match(built, /Which Las Vegas hotel pools are open in winter\?/);
   assert.match(built, /Heated main pool closed until Jan 1, 2027/);
   const january = pages.lasVegasFamilyHotelPage("2027-01-02");
-  assert.match(january, /was due back Jan 1, 2027 \(not rechecked\)/);
-  assert.doesNotMatch(january, /closed until Jan 1|\(heated main pool due back|expects its heated/);
+  assert.match(january, /Ask if the heated main pool has reopened after winter work/);
+  assert.doesNotMatch(january, /due back|closed until Jan 1|\(heated main pool due back|expects its heated/);
   const unpriced = pages.lasVegasFamilyHotelPage("2027-01-15");
   assert.doesNotMatch(unpriced, /lowest 2-night price|Lowest weekend price|Lowest price|With car \+ fee/i);
   const spring = pages.lasVegasFamilyHotelPage("2027-03-01");

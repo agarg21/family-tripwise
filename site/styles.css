@@ -3366,6 +3366,38 @@ main p.contributor-credit, main:has(.answer-box[data-plan]) .page-hero p.contrib
 .area-hotels .area-hotel-empty p { font-size: var(--t-sm); color: var(--c-ink-muted); }
 .area-hotels .area-hotel-from.area-hotel-none { font-size: var(--t-lg); color: var(--c-ink-muted); }
 .area-hotels > p.note + p.note { margin-top: var(--s-3); }
+/* Las Vegas stay page (2026-12-16): each hotel carries one line of fee, parking and pool; the area table stacks on phones. */
+.area-hotels .area-hotel-grid-facts { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
+.area-hotels .area-hotel-grid-facts .area-hotel-list li { flex-wrap: wrap; padding: var(--s-2) 0; }
+.area-hotels .area-hotel-list li .area-hotel-facts { flex-basis: 100%; font-size: var(--t-sm); line-height: 1.45; }
+.area-hotels .area-hotel-grid-facts .area-hotel-list li > b { max-width: 60%; }
+main:has(#las-vegas-stay-glance) :is(.page-section, .band) { padding-block: var(--s-6); }
+main:has(#las-vegas-stay-glance) :is(.quick-pick, .detail-card, .activity-card) { box-shadow: var(--shadow-card); border-radius: var(--r-md); }
+main:has(#las-vegas-stay-glance) .activity-card { min-height: 0; }
+main:has(#las-vegas-stay-glance) .detail-card { align-content: start; }
+main:has(#las-vegas-stay-glance) .trust-panel { margin-top: var(--s-4); box-shadow: var(--shadow-card); }
+main:has(#las-vegas-stay-glance) .quick-pick strong { font-size: var(--t-lg); }
+main:has(#las-vegas-stay-glance) .area-hotels .area-hotel-from:not(.area-hotel-none) { font-size: var(--t-num); }
+main:has(#las-vegas-stay-glance) .lv-stay-matrix td:first-child { font-weight: 700; }
+@media (min-width: 1025px) {
+  main:has(#las-vegas-stay-glance) .quick-pick-grid:not(.area-hotel-grid),
+  main:has(#las-vegas-stay-glance) .detail-card-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  main:has(#las-vegas-stay-glance) .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  main:has(#las-vegas-stay-glance) .lv-stay-matrix { border: 0; background: none; box-shadow: none; overflow: visible; }
+  main:has(#las-vegas-stay-glance) .lv-stay-matrix .comparison-table { min-width: 0; display: block; background: none; }
+  main:has(#las-vegas-stay-glance) .lv-stay-matrix thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  main:has(#las-vegas-stay-glance) .lv-stay-matrix tbody { display: grid; gap: var(--s-3); }
+  main:has(#las-vegas-stay-glance) .lv-stay-matrix tr { display: block; padding: var(--s-4); border: 1px solid var(--c-line); border-radius: var(--r-md); background: var(--c-surface); box-shadow: var(--shadow-card); }
+  main:has(#las-vegas-stay-glance) .lv-stay-matrix td { display: block; width: auto; min-width: 0; padding: var(--s-1) 0; border: 0; }
+  main:has(#las-vegas-stay-glance) .lv-stay-matrix td:first-child { font-size: var(--t-lg); }
+  main:has(#las-vegas-stay-glance) .lv-stay-matrix td:not(:first-child)::before { font-weight: 700; }
+  main:has(#las-vegas-stay-glance) .lv-stay-matrix td:nth-child(2)::before { content: "Good for: "; }
+  main:has(#las-vegas-stay-glance) .lv-stay-matrix td:nth-child(3)::before { content: "Near it: "; }
+  main:has(#las-vegas-stay-glance) .lv-stay-matrix td:nth-child(4)::before { content: "Getting around: "; }
+  main:has(#las-vegas-stay-glance) .lv-stay-matrix td:nth-child(5)::before { content: "The catch: "; }
+}
 
 /* Pass brand pages (persona P2, 11-13): the answer box compares parks in a small table (component 8). */
 .brand-table { width: 100%; border-collapse: collapse; background: var(--c-surface); margin: var(--s-3) 0; font-size: var(--t-sm); }

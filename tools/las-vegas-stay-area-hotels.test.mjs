@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 import { createFamilyHotelPages } from "./page-generation/family-hotel-pages.mjs";
 import { easternDate } from "./page-generation/sitemap.mjs";
 
-// R1 step 1 (OWNER D44): the Las Vegas stay page lists each base type's hotels with the hotel page's own weekend figure.
+// R1 step 1 (OWNER D44): the Las Vegas stay page lists each area's hotels with the hotel page's own weekend figure.
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const stay = readFileSync(join(root, "site", "where-to-stay", "las-vegas-with-kids.html"), "utf8");
 const hotels = readFileSync(join(root, "site", "where-to-stay", "las-vegas-family-hotels.html"), "utf8");
@@ -19,9 +19,9 @@ const cardOf = (id) => hotels.match(new RegExp(`id="${id}"[\\s\\S]*?</summary>`)
 
 test("Las Vegas area hotel cards sit after the quick picks and before the base matrix", () => {
   assert.ok(section, "area hotel section present");
-  assert.ok(stay.indexOf("Five useful starting points") < stay.indexOf('id="las-vegas-area-hotels"'));
-  assert.ok(stay.indexOf('id="las-vegas-area-hotels"') < stay.indexOf("Compare the base before the hotel"));
-  assert.equal((section.match(/<article class="quick-pick area-hotel-card/g) || []).length, 5);
+  assert.ok(stay.indexOf("Pick your area in one minute") < stay.indexOf('id="las-vegas-area-hotels"'));
+  assert.ok(stay.indexOf('id="las-vegas-area-hotels"') < stay.indexOf("What each area is like with kids"));
+  assert.equal((section.match(/<article class="quick-pick area-hotel-card/g) || []).length, 6);
 });
 
 test("every Las Vegas hotel link resolves to a card on the hotel page and all 10 hotels appear once", () => {
@@ -34,51 +34,55 @@ test("every Las Vegas hotel link resolves to a card on the hotel page and all 10
 test("placed Las Vegas hotels match their record's area; Resorts World Hilton sits outside", () => {
   const catalog = pages.hotelCatalog["las-vegas"];
   const areaWords = {
-    "Center Strip": ["Center Strip / CityCenter"],
+    "Center Strip": ["Center Strip"],
+    "North Strip": ["North Strip"],
     "South Strip": ["South Strip"],
-    "Near-Strip suite base": ["South Las Vegas Boulevard", "Harmon Avenue"],
-    "West side / Summerlin": ["Summerlin"]
+    "South of the Strip": ["South Las Vegas Boulevard"],
+    "Summerlin (west side)": ["Summerlin"]
   };
   for (const [, area, body] of section.matchAll(/<span>([^<]+)<\/span>\s*([\s\S]*?)<\/article>/g)) {
     for (const [, n] of body.matchAll(/#las-vegas-hotel-(\d+)"/g)) {
       assert.ok(areaWords[area]?.some((word) => catalog[n - 1].area.includes(word)), `${catalog[n - 1].name} in ${area}`);
     }
   }
-  assert.match(section, /Outside these five areas: <a href="\.\/las-vegas-family-hotels\.html#las-vegas-hotel-9">Resorts World Hilton<\/a>[^<]*\(North Strip\)/);
-  assert.match(section, /we count it as a suite base for its multi-bedroom villas\./);
-  assert.match(section, /Downtown \/ Fremont<\/span>\s*<p>None in our 10-hotel guide yet/);
+  assert.doesNotMatch(section, /Outside these/);
+  // Hotels outside the guide link to the listing their facts came from and never show a price.
+  for (const [name, url] of [["Circus Circus", "ho118583"], ["Golden Nugget", "ho152625/"]]) {
+    const row = section.match(new RegExp(`<li><a href="https://www\\.hotels\\.com/${url}">${name}</a>.*?</li>`))?.[0] ?? "";
+    assert.match(row, /price not checked/, name);
+    assert.doesNotMatch(row.replace(/Hotel fee about \$\d+/, ""), /\$\d/, name);
+  }
 });
 
 test("Las Vegas prices match the hotel page while live; the expired render shows none and keeps the links", () => {
   if (today < "2027-01-15") {
     const prices = [...section.matchAll(/#(las-vegas-hotel-\d+)">[^<]+<\/a><b>(≈\s\$[\d,]+|\$[\d,]+)/g)];
-    assert.equal(prices.length, 6, "six placed hotels carry a price (Dec 2)");
+    assert.equal(prices.length, 7, "seven hotels carry a price (Dec 2)");
     for (const [, id, price] of prices) assert.ok(cardOf(id).includes(`<strong>${price.replace(/\s/, " ")} a night`), `${id} ${price}`);
-    // Dec 2 receipts (R3): Grand Chateau, Tahiti Village and Cancun Resort show no price, so the whole area says so (not sold out).
-    const nearStrip = section.match(/<span>Near-Strip suite base<\/span>[\s\S]*?<\/article>/)[0];
-    assert.match(nearStrip, /<strong class="area-hotel-from area-hotel-none">No price shown<\/strong>\s*<p class="area-hotel-unit">Google listed no price for our sample weekend \(not sold out\)/);
-    for (const n of [4, 5, 6]) {
-      assert.match(nearStrip, new RegExp(`#las-vegas-hotel-${n}">[^<]+</a></li>`));
+    // Dec 2 receipts (R3): Grand Chateau, Tahiti Village and Cancun Resort show no price, so the area south of the Strip says so (not sold out).
+    const southOfStrip = section.match(/<span>South of the Strip<\/span>[\s\S]*?<\/article>/)[0];
+    assert.match(southOfStrip, /<strong class="area-hotel-from area-hotel-none">No price shown<\/strong>\s*<p class="area-hotel-unit">Google listed no price for our sample weekend \(not sold out\)/);
+    for (const n of [5, 6]) {
+      assert.match(southOfStrip, new RegExp(`#las-vegas-hotel-${n}">[^<]+</a><small`));
       assert.ok(cardOf(`las-vegas-hotel-${n}`).includes("No price shown"), `hotel ${n}`);
     }
-    assert.match(section, /Center Strip<\/span>\s*<strong class="area-hotel-from">≈\s\$[\d,]+<\/strong>\s*<p class="area-hotel-unit">a night, family of 4 · 1 hotel in our guide/);
-    assert.match(section, /West side \/ Summerlin<\/span>\s*<strong class="area-hotel-from">\$[\d,]+<\/strong>\s*<p class="area-hotel-unit">a night, Saturday only, family of 4 · 1 hotel in our guide/);
+    assert.match(section, /Center Strip<\/span>\s*<strong class="area-hotel-from">from ≈\s\$[\d,]+<\/strong>\s*<p class="area-hotel-unit">a night, family of 4 · hotel fee may be extra/);
+    assert.match(section, /Summerlin \(west side\)<\/span>\s*<strong class="area-hotel-from">\$[\d,]+<\/strong>\s*<p class="area-hotel-unit">a night, Saturday only, family of 4 · 1 hotel in our guide/);
     assert.match(section, /which taxes and resort fees are included/);
-    assert.equal((section.match(/resort fees may be extra · room size not checked/g) || []).length, 3);
+    assert.equal((section.match(/hotel fee may be extra · room size not checked/g) || []).length, 4);
     assert.match(section, /Family of 4 \(2 adults \+ kids 5 and 8\), Fri–Sun, Jan 22–24, 2027 · ≈ is the average of the Friday and Saturday nights · Google Hotels, seen December 2, 2026 · estimates, not quotes\./);
   } else {
     // From January 15, 2027 this fails until `node tools/generate-pages.mjs` re-renders the page.
-    assert.doesNotMatch(section, /Jan 22|\$\d/);
+    assert.doesNotMatch(section.replace(/<small class="area-hotel-facts">[^<]*/g, ""), /Jan 22|\$\d/);
   }
   const expired = sectionOf(pages.lasVegasStayAreaHotels("2027-01-15"));
-  assert.doesNotMatch(expired, /Jan 22|\$\d/);
+  assert.doesNotMatch(expired.replace(/<small class="area-hotel-facts">[^<]*/g, ""), /Jan 22|\$\d/);
   assert.equal((expired.match(/#las-vegas-hotel-\d+"/g) || []).length, 10);
 });
 
 test("the Las Vegas stay page dates its re-read sources and no longer promises total-night ranges", () => {
-  assert.match(stay, /Area and transport sources checked:<\/strong> November 12 and December 9, 2026 \(two MGM resort pages: July 22; see sources\)/);
-  assert.match(stay, /Bellagio fountains \(MGM pages\) checked July 22, 2026\. They were not readable November 12 or December 9\. Monorail route, High Roller, Red Rock Canyon and the city curfew guide re-read November 12; RTC fares and the Fremont Street light-show schedule read December 9/);
-  assert.match(stay, /\$8 for 24 hours, kids 5 and under free \(RTC, read Dec 9\)/);
+  assert.match(stay, /read December 15, 2026, listed on our Las Vegas family hotels page; Golden Nugget and Circus Circus listings were read December 16/);
+  assert.match(stay, /bus fares, Fremont Street and Red Rock Canyon December 9; High Roller and the Downtown curfew guide November 12\. Shark Reef and the coaster come from MGM pages checked July 22, 2026/);
   assert.doesNotMatch(stay, /rough total-night ranges|rough nightly total/);
 });
 
@@ -94,18 +98,41 @@ test("the Las Vegas stay cost glance sits under the page top and repeats the are
     const items = [...glance.matchAll(/<li><strong>([^<]+)<\/strong> ([^<]+) <small>/g)];
     assert.ok(items.length >= 1 && items.length <= 4);
     for (const [, figure, area] of items) {
-      const head = section.match(new RegExp(`<span>${area.replace(/[/]/g, "\\/")}</span>\\s*<strong class="area-hotel-from">([^<]+)</strong>`))?.[1];
+      const head = section.match(new RegExp(`<span>${area.replace(/[/()]/g, "\\$&")}</span>\\s*<strong class="area-hotel-from">([^<]+)</strong>`))?.[1];
       assert.equal(figure.replace("From", "from"), head, area);
     }
-    assert.match(glance, /Family of 4 \(2 adults \+ kids 5 and 8\), Fri–Sun, Jan 22–24, 2027 \(estimate for all 4 guests; taxes, resort fees, parking not shown\)/);
+    assert.match(glance, /Family of 4 \(2 adults \+ kids 5 and 8\), Fri–Sun, Jan 22–24, 2027 \(estimate for all 4 guests; taxes, hotel fees, parking not shown\)/);
     assert.match(glance, /<p class="q18-basis">Google Hotels, seen December 2, 2026; ≈ is the Fri–Sat average\. Room size and count not shown: confirm it sleeps 4\. <a/);
     assert.doesNotMatch(glance, /room type not shown|price for 4 guests/);
     assert.match(glance, />All\u00a0\d+\u00a0hotels</);
     assert.match(glance, />Hotels\u00a0by\u00a0area</);
     assert.match(glance, /<small>\(Red\u00a0Rock, Saturday only\)<\/small>/, "hotel names do not wrap in rooms mode");
-    assert.match(glance, /<p class="q18-basis">Near-Strip suite base: no price for this weekend\. Downtown \/ Fremont: none in our guide yet\.<\/p>/); // Dec 2
+    assert.match(glance, /<p class="q18-basis">South of the Strip: no price for this weekend\. Downtown \/ Fremont: none in our guide yet\.<\/p>/); // Dec 2
   }
   const expired = pages.lasVegasStayAreaGlance("2027-01-15");
   assert.doesNotMatch(expired, /Jan 22|\$\d/);
   assert.match(expired, /No current family price is shown/);
+});
+
+// Dec 16 rebuild: fee, parking and pool come from the hotel page's record, so the two pages cannot disagree.
+test("each Las Vegas hotel row repeats the hotel page's nightly fee and pool status, and the cost line its 2-night total", () => {
+  const rows = [...section.matchAll(/#(las-vegas-hotel-\d+)">[^<]+<\/a>.*?<small class="area-hotel-facts">([^<]+)<\/small>/g)];
+  assert.equal(rows.length, 10);
+  const fees = [];
+  for (const [, id, text] of rows) {
+    const full = hotels.slice(hotels.indexOf(`id="${id}"`)).split("</article>")[0].toLowerCase();
+    const fee = text.match(/Hotel fee about \$(\d+) a night/)?.[1];
+    if (fee) { fees.push(Number(fee)); assert.ok(full.includes(`about $${fee} a night`), `${id} fee`); } else assert.match(text, /No hotel fee/);
+    assert.ok(full.includes(text.split("Pool: ")[1].toLowerCase()), `${id} pool`);
+  }
+  // The booking check's static numbers match the record.
+  assert.equal(fees.length, 9);
+  assert.match(stay, new RegExp(`Nine of our 10 hotels charge one, about \\$${Math.min(...fees)} to \\$${Math.max(...fees)} a night`));
+  if (today < "2027-01-15") {
+    const total = stay.match(/2 nights with a car:<\/strong> about (\$[\d,]+) at Excalibur/)?.[1];
+    assert.ok(total && hotels.includes(`≈\u00a0${total}`), "2-night total is on the hotel page");
+  }
+  assert.doesNotMatch(pages.lasVegasStayAreaGlance("2027-01-15"), /2 nights with a car/);
+  const spring = sectionOf(pages.lasVegasStayAreaHotels("2027-03-01"));
+  assert.doesNotMatch(spring, /closed until|2027/i);
 });

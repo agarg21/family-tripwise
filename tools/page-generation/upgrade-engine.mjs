@@ -777,7 +777,7 @@ ${renderVerificationChecks(page.bookingChecks, page.shortened)}
     ? `      <section class="band rank-ready-section">
         <div class="container">
           <div class="section-heading">
-            <p class="eyebrow">Plan the cluster</p>
+            <p class="eyebrow">${esc(page.clusterEyebrow || "Plan the cluster")}</p>
             <h2>${esc(page.clusterHeading || "Use the stay guide with activities, itinerary, and methodology")}</h2>
           </div>
 ${page.shortened ? renderTapLinkList(page.clusterLinks) : renderClusterCards(page.clusterLinks)}
@@ -821,7 +821,7 @@ ${renderVerificationChecks(page.verify || [])}
 ${toolSection}      <section class="band rank-ready-section">
         <div class="container">
           <div class="section-heading">
-            <p class="eyebrow">Quick decision</p>
+            <p class="eyebrow">${esc(page.quickEyebrow || "Quick decision")}</p>
             <h2>${esc(page.quickHeading || (page.stayTool || page.constraintLed ? "Area hypotheses by family need" : "Best areas by family need"))}</h2>
           </div>
 ${renderQuickPicks(page.quick)}${renderQuickRecovery(page.quickRecovery)}
@@ -830,7 +830,7 @@ ${renderQuickPicks(page.quick)}${renderQuickRecovery(page.quickRecovery)}
 ${page.afterQuick ? `\n${page.afterQuick}\n` : ""}
       <section class="container page-section rank-ready-section">
         <div class="section-heading">
-          <p class="eyebrow">Area matrix</p>
+          <p class="eyebrow">${esc(page.matrixEyebrow || "Area matrix")}</p>
           <h2>${esc(page.matrixHeading || "Compare the stay tradeoffs before booking")}</h2>
         </div>
 ${areaNote}${renderStayMatrix(page.rows, page.constraintLed ? "verification" : page.stayTool ? "hypothesis" : "default", page.areaHeaders, page.matrixWrapperClass)}
