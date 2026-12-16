@@ -106,12 +106,12 @@ test("publishes one canonical ten-hotel Chicago comparison", () => {
   assert.match(html, /7am-10pm on the pool page, 5am-10pm on amenities/);
   assert.doesNotMatch(html, /locker rooms are unavailable|Occasional daytime construction may continue/);
   assert.doesNotMatch(html, /August 10-12 closure|scheduled to reopen after August 12|checked August 13/);
-  assert.match(html, /Kids Suite is an 8th-floor play room for hotel guests, listed as open daily 9 a\.m\. to 6 p\.m\. on December 8, 2026/);
+  assert.match(html, /Kids Suite page \(read December 8, 2026\) lists an 8th-floor play room for hotel guests, open daily 9 a\.m\. to 6 p\.m\./);
   assert.match(html, /two-room suites with a separate living room, a king or two double beds/);
   assert.match(html, /amenities list names no pool/);
   assert.match(html, /added fees for children 6 and older in Club rooms and suites/);
   assert.doesNotMatch(html, /In July|last read July|exact bedding last read July 23/);
-  assert.match(html, /older overview page still says it is suspended, so ask/);
+  assert.match(html, /older overview page still says the Kids Suite is suspended, so ask/);
   assert.match(html, /The Google price is not a specialty-layout quote/);
   assert.match(html, /The Google price is not a Kids Suite quote/);
   assert.doesNotMatch(html, /current public example was about \$308|recent standard-room example was about \$235/);

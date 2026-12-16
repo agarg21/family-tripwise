@@ -91,7 +91,7 @@ test("room for 4, nightly fee and parking agree between table, cards, answer box
   for (const name of Object.keys(fees)) assert.ok(answer.match(/Main catch[\s\S]*/)[0].includes(name), name);
   assert.match(page, /Nightly fees are from Travelocity, whose list may be incomplete and leave out tax\. "No fee listed" means we saw none there, so ask/);
   assert.match(page, /Google does not name the room it priced, so the room shown may cost more/);
-  assert.match(answer, /Embassy Suites, 2 nights ≈ \$566 \+ parking \$130 ≈ \$696 \(estimate\), plus tax and about \$59 in hotel fees if Google left them out/);
+  assert.match(answer, /Embassy Suites, 2 nights ≈ \$566 \+ 2 days of self-parking \$130 ≈ \$696 \(estimate\), plus tax and about \$29 a night in hotel fees if Google left them out/);
   const expired = pages.chicagoFamilyHotelPage("2027-01-20").body;
   assert.doesNotMatch(expired, /\$566|\$696|may cost more than this|Google does not name the room it priced/);
 });

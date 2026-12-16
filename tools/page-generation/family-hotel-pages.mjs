@@ -1327,8 +1327,8 @@ const chicagoFamilyHotels = [
     priceRange: "Check live rate",
     olderSample: { amount: "$305", source: "Expedia", recorded: "2026-07-23", stay: "2026-08-09" },
     shortName: "InterContinental",
-    strengths: ["The junior Olympic-size indoor pool is a distinct weather-backup amenity", "IHG lists Dive In Movie nights at the pool, Fridays and Saturdays, 6 to 8pm, for hotel guests"],
-    familySetup: "IHG lists Classic and Premium rooms with two double beds or one king, and connecting rooms, cribs and rollaways on request (a fee can apply). Its pool page shows hours and no closure. A notice about pool seating and locker room work from August 10 to September 16, with no year, was still on its Happenings page on December 15, 2026, so ask whether the locker rooms are open. The notice also moved movie nights away from the pool, so ask where they are held. Pool hours conflict: 7am-10pm on the pool page, 5am-10pm on amenities.",
+    strengths: ["The junior Olympic-size indoor pool is a distinct weather-backup amenity", "IHG lists family movie nights on Fridays and Saturdays, 6 to 8pm, for hotel guests; ask where they are held"],
+    familySetup: "IHG lists Classic and Premium rooms with two double beds or one king, and connecting rooms, cribs and rollaways on request (a fee can apply). Its pool page shows hours and no closure. A notice about pool seating and locker room work from August 10 to September 16, with no year, was still on its Happenings page on December 15, 2026, so ask whether the locker rooms are open. The notice also moved pool movie nights elsewhere in the hotel for that period. Pool hours conflict: 7am-10pm on the pool page, 5am-10pm on amenities.",
     reviewSignal: "The inspected sample included positive mentions of the pool, location, historic character, and staff. It also surfaced pool crowding or depth, variable rooms, maintenance details, and parking cost.",
     priceNote: "Larger rooms and events can price above the Google price.",
     parentCheck: "Ask about locker rooms, pool hours and depth, then confirm the two-double room, any connecting request, parking and final total.",
@@ -1388,7 +1388,7 @@ const chicagoFamilyHotels = [
     olderSample: { amount: "$600", source: "Expedia", recorded: "2026-07-23", stay: "2026-08-09" },
     shortName: "Langham",
     strengths: ["The 67-foot indoor pool can support an indoor reset; an 8th-floor Kids Suite play room is listed for hotel guests (see room details)", "Large rooms and a riverfront location can work when one central luxury base is the priority"],
-    familySetup: "Langham's stay page lists Deluxe and Premier rooms for three guests; four starts at the Club Executive Room and Junior Suite. Travelocity shows the two-double Deluxe and Premier rooms for 4, so ask. Rollaway beds are free, but more than two adults outside Club rooms cost extra; ask if a rollaway can make a fourth bed. The pool is 67 feet, open 6am-8pm. The Kids Suite is an 8th-floor play room for hotel guests, listed as open daily 9 a.m. to 6 p.m. on December 8, 2026; an older overview page still says it is suspended, so ask. Kids 17 and under stay free in existing beds, with added fees for children 6 and older in Club rooms and suites. Connecting rooms are on request.",
+    familySetup: "Langham's stay page lists Deluxe and Premier rooms for three guests; four starts at the Club Executive Room and Junior Suite. Travelocity shows the two-double Deluxe and Premier rooms for 4, so ask. Rollaway beds are free, but more than two adults outside Club rooms cost extra; ask if a rollaway can make a fourth bed. The pool is 67 feet, open 6am-8pm. The Kids Suite page (read December 8, 2026) lists an 8th-floor play room for hotel guests, open daily 9 a.m. to 6 p.m. An older overview page still says the Kids Suite is suspended, so ask. Kids 17 and under stay free in existing beds, with added fees for children 6 and older in Club rooms and suites. Connecting rooms are on request.",
     reviewSignal: "The inspected sample included positive mentions of room size, river location, pool, service, and cleanliness. It also surfaced weekend pool crowding, food and parking cost, and service or climate-control inconsistency.",
     priceNote: "A room for four, connecting rooms, suites, club access, food, and parking can push the total well above the Google price.",
     parentCheck: "Confirm a room that sleeps four, any connection, pool child rules, Kids Suite status, hours, ages and any fee, food plan, parking, and final total.",
@@ -1549,7 +1549,7 @@ function chicagoFamilyHotelPage(today = q18Today) {
   const rows = hotels.map((hotel, index) => ({ hotel, index, w: chicagoCity.setPrice(hotel, "weekend", today) })).sort((a, b) => (a.w?.any ? a.w.average : Infinity) - (b.w?.any ? b.w.average : Infinity)).map(({ hotel, index }) => `              <tr>
                 <td><a href="#chicago-hotel-${index + 1}">${esc(hotel.shortName).replace("InterContinental", "Inter&shy;Continental")}</a><small>${esc(hotel.area)}</small></td>
                 <td>${chicagoCity.compactPriceCell(hotel, today)}<small>${esc(chicagoBasics[hotel.shortName].fee === null ? "No fee listed" : `Hotel fee: ${chicagoFeeText(hotel).replace(" a night", "").toLowerCase()}`)}</small></td>
-                <td>${esc(chicagoBasics[hotel.shortName].room)}<small class="chi-phone-parking">Parking from $${chicagoBasics[hotel.shortName].park} a day</small></td>
+                <td>${esc(chicagoBasics[hotel.shortName].room)}<small class="chi-phone-parking">${/^Valet/.test(chicagoBasics[hotel.shortName].parking) ? "Valet parking" : "Parking from"} $${chicagoBasics[hotel.shortName].park} a day</small></td>
                 <td>${esc(chicagoBasics[hotel.shortName].parking)}</td>
               </tr>`).join("\n");
 
@@ -1611,10 +1611,10 @@ ${chicagoCity.glance(hotels, [
           <li><span class="pick-chip">Indoor pool</span> <span>Embassy Suites, Homewood, Hilton Chicago, Four Seasons, Langham, InterContinental (ask about locker rooms)</span></li>
           <li><span class="pick-chip">Navy Pier or Cubs</span> <span>${esc(pick(["Sable"]))} at Navy Pier; ${esc(pick(["Hotel Zachary"]))} by Wrigley Field</span></li>
         </ul>
-        <p class="price-basis"><strong>Main catch:</strong> Travelocity lists a nightly hotel fee of about ${chicagoFeeRange} at ${esc(chicagoFeeNames)}. Google does not say if its price includes it. Cheapest parking: ${chicagoParkRange} a day.</p>${(() => {
+        <p class="price-basis"><strong>Main catch:</strong> Travelocity lists a nightly hotel fee of about ${chicagoFeeRange} at ${esc(chicagoFeeNames)}. Google does not say if its price includes it. Parking: from ${chicagoParkRange} a day, by hotel.</p>${(() => {
           const hotel = hotels.find((item) => item.shortName === "Embassy Suites"), w = chicagoCity.setPrice(hotel, "weekend", today), { park, fee } = chicagoBasics[hotel.shortName];
           return w?.both ? `
-        <p class="price-basis"><strong>Example:</strong> ${esc(hotel.shortName)}, 2 nights ≈ ${dollars(w.total)} + parking ${dollars(park * 2)} ≈ ${dollars(w.total + park * 2)} (estimate), plus tax and about ${dollars(Math.round(fee * 2))} in hotel fees if Google left them out.</p>` : "";
+        <p class="price-basis"><strong>Example:</strong> ${esc(hotel.shortName)}, 2 nights ≈ ${dollars(w.total)} + 2 days of self-parking ${dollars(park * 2)} ≈ ${dollars(w.total + park * 2)} (estimate), plus tax and about ${dollars(Math.round(fee))} a night in hotel fees if Google left them out.</p>` : "";
         })()}
       </section>
       <section class="band" id="hotel-comparison" data-glance-first>
