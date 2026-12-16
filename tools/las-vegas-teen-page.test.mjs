@@ -128,7 +128,7 @@ test("Las Vegas teen costs are the sums of the prices read Dec 9-16", () => {
   const css = readFileSync(join(root, "site/styles.css"), "utf8");
   const four = (n) => Math.round(4 * n);
   assert.match(html, /class="comparison-scroll ds-table teen-ds" tabindex="0" role="region" aria-label="Las Vegas teen activity comparison"/);
-  assert.match(css, /#lv-activity-comparison \.ds-table\.teen-ds \.comparison-table thead th/);
+  assert.match(css, /#lv-activity-comparison, #nyct-activity-comparison\) \.ds-table\.teen-ds \.comparison-table thead th/);
   const nb = (text) => text.replaceAll("≈ $", "≈\u00a0$");
   for (const [figure, basis] of [
     [`From ≈ $${2 * 21 + 2 * 10.5} for 4 in 2027`, `From $21 adult, $10.50 ages 7-17, plus a ticket fee. Until Dec 31, 2026: ≈ $${2 * 25 + 2 * 12.5} for 4 by day (3-5 p.m., last entry 4:30)`],

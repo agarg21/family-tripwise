@@ -1,15 +1,8 @@
 import { readFileSync } from "node:fs";
-import { summitPolicy } from "../nyc-summit-policy.mjs";
-import { momaComparison } from "../nyc-moma-budget.mjs";
-import { ferryComparison } from "../nyc-ferry-budget.mjs";
-import { omnyComparison } from "../nyc-omny-budget.mjs";
-import { spygamesPolicy } from "../nyc-spygames-policy.mjs";
 import { garfieldView } from "../garfield-admission.mjs";
 
-const summitAccess = summitPolicy().evidence;
-const spygamesAccess = spygamesPolicy().evidence;
 const garfieldAdmission = garfieldView();
-const teenIndependenceFaq = summitAccess.public_copy.faq.replace("Elsewhere,", `${spygamesAccess.public_copy.faq} Elsewhere,`);
+const nycTeenAdultRules = "SUMMIT: under 16 must stay with an adult the whole visit. Tenement Museum: ages 14 and under need an adult. SPYGAMES: under 13 play with an adult, and under 18 need an adult to sign the waiver. Edge: under 12 need an adult with a ticket.";
 
 const teenAccess = JSON.parse(readFileSync(new URL("../../docs/research/las-vegas-teen-access-2026-10-09.json", import.meta.url), "utf8"));
 
@@ -2743,27 +2736,26 @@ export const teenPages = {
     ]
   },
   "things-to-do/new-york-city-with-teens.html": {
-    shortened: true, // D52 (#12): checks, FAQ, sources and budget rules open on tap
+    shortened: true, // D52 (#12): checks, FAQ, sources open on tap
     collapseDetailCards: true,
     heroPhoto: "nyc-grand-central",
-    glanceFirst: true,
-    admissionBudget: momaComparison(),
-    transportBudget: ferryComparison(),
-    paymentBudget: omnyComparison(),
-    title: "Things to Do in New York City With Teens: 10 Picks by Trip Style",
-    seoTitle: "Things to Do in New York City With Teens: 10 Picks and Costs", // R1 step 2: <title> ≤60 chars; H1 keeps title
+    frontComparison: true,
+    frontComparisonPrefix: "nyct",
+    frontComparisonClass: "lv-teen-glance", // shared teen layout (G13)
+    frontComparisonOrder: [0, 1, 2, 3, 4],
+    title: "Things to Do in New York City With Teens: 12 Picks With Costs",
+    seoTitle: "Things to Do in New York City With Teens: 12 Picks and Costs", // R1 step 2: <title> ≤60 chars
     description:
-      "Compare 10 things to do in New York City with teens by interest, time, cost, location, flexibility, mixed-age fit, and current official checks.",
+      "Twelve things to do in New York City with teens, cheapest first: costs for a family of 4, adult rules, hours and a two-day plan from about $224.",
     city: "New York City",
     schemaName: "New York City teen activity options",
     compactDetails: true,
     removeGeneratedAgeSections: true,
     baseReplacements: [
-      ["<section class=\"page-hero\">", "<section id=\"nyc-teen-intro\" class=\"page-hero\">"],
-      ["<h1>Things to do in New York City with teens</h1>", "<h1>New York City With Teens</h1>"],
-      ["<p>A focused activity guide for teens in New York City, with the main kids guide kept as the broader planning hub.</p>", "<p>Family of 4 (2 adults, 2 teens 13-16) estimate: High Line free · MoMA ≈ $60 · NYC Ferry ≈ $40 round trip · Intrepid ≈ $152 (tickets only).</p>"],
-      ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Attraction facts checked:</strong> November 9 and 11, 2026 (16 official pages) <span aria-hidden=\"true\">·</span> <strong>Ticket prices checked:</strong> November 1 and 9, 2026 (MoMA October 26)</p><p><strong>Older checks:</strong> Broadway show list, NYC Parks High Line and photo license pages, July 26, 2026</p>"],
-      ["<p><strong>How this guide was built:</strong> Family Tripwise compares official attraction and hotel information, family logistics, search-intent research, and practical planning tradeoffs like age fit, stroller friction, weather backup, nap timing, walking distance, and lodging base.</p>", "<p>Teen fit, time, cost, walking, flexibility, and mixed-age labels are Family Tripwise editorial estimates. Check the exact ticket, age or minor rule, content, effects, weather, access, and schedule before committing.</p>"],
+      ["<h1>Things to do in New York City with teens</h1>", "<h1>Things to Do in New York City With Teens: 12 Picks With Costs</h1>"],
+      ["<p>A focused activity guide for teens in New York City, with the main kids guide kept as the broader planning hub.</p>", "<p>Twelve teen picks, cheapest first, with the cost for a family of 4.</p>"],
+      ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Prices and rules checked:</strong> December 14-16, 2026</p>"],
+      ["<p><strong>How this guide was built:</strong> Family Tripwise compares official attraction and hotel information, family logistics, search-intent research, and practical planning tradeoffs like age fit, stroller friction, weather backup, nap timing, walking distance, and lodging base.</p>", "<p>Time, area and \"why go\" labels are our estimates. Prices come from the venues, except Yankee Stadium (a ticket seller) and Broadway (theater news sites). Check the exact ticket before you buy.</p>"],
       ["<img src=\"https://commons.wikimedia.org/wiki/Special:Redirect/file/Central%20Park%20New%20York%20City%20New%20York%2023%20cropped.jpg\" alt=\"A bridge and trees in Central Park, New York City.\" loading=\"eager\" decoding=\"async\">", "<img src=\"https://commons.wikimedia.org/wiki/Special:Redirect/file/Central%20Park%20New%20York%20City%20New%20York%2023%20cropped.jpg?width=1200\" alt=\"A bridge and trees in Central Park, New York City.\" width=\"1280\" height=\"894\" loading=\"lazy\" decoding=\"async\">"]
     ],
     links: {
@@ -2771,94 +2763,108 @@ export const teenPages = {
       stay: "../where-to-stay/new-york-city-with-kids.html",
       itinerary: "../family-itinerary/new-york-city-with-kids.html"
     },
-    quickHeading: "Five ways to let the teen choose the anchor",
-    quickNote: "Choose one older-kid payoff first. The best answer depends on interest, trip base, weather, budget, sibling fit, and the exact ticket rather than a universal top-ten order.",
+    quickHeading: "Pick by what your teen likes",
+    quickNote: "Start with one ticket a day. Then check the adult rule, the hours and the subway ride back.",
     quick: [
-      ["Visual city moment", "SUMMIT One Vanderbilt", "Use this for immersive rooms, skyline photos, and a contained Midtown payoff when visibility and the reflective environment fit."],
-      ["Film, games, and media", "Museum of the Moving Image", "Let the teen choose Behind the Screen, Media Game Lab, Jim Henson, or a current screening instead of treating Queens as a generic museum detour."],
-      ["Interactive challenge", "SPYSCAPE or SPYGAMES", "Choose the exact experience first: museum-style spy challenges and team-based physical games have different timing, effects, and rules."],
-      ["Art or city story", "MoMA or Tenement Museum", "Use MoMA for self-directed art and design; use one exact Tenement tour for a fixed story and Lower East Side context."],
-      ["Live or neighborhood-led day", "Broadway, Yankees, High Line, or DUMBO", "Let the teen choose live performance, sports, architecture, food, photos, or a ferry route, then keep the rest of the day nearby."]
+      ["Free or nearly free", "Brooklyn Bridge, then DUMBO", "Walk over for free, take photos in DUMBO, and ride the ferry back for about $20."],
+      ["Big skyline view", "Edge or SUMMIT", "Edge has an outdoor deck 1,100 feet up. SUMMIT adds mirrored rooms. One view is enough for a trip."],
+      ["Games, film and fandom", "Museum of the Moving Image", "A film, TV and game museum in Queens, free Thursday 2-6 p.m. In Midtown, browse Nintendo NEW YORK."],
+      ["Something active", "SPYSCAPE or SPYGAMES", "SPYSCAPE is a spy museum with challenges. SPYGAMES is a physical team game: sneakers on, 2 to 5 players a room."],
+      ["One big night", "A Broadway show", "Seats averaged $143 in the week ending December 13. Same-day rush and lottery seats are mostly $40-$60."]
     ],
-    comparisonNote: "Dollar prices are official prices read November 1, 2026 (MoMA October 26; Moving Image and SPYSCAPE All Access November 9). Time, area, format and flexibility labels are editorial estimates, not venue guarantees.",
-    comparisonCostNote: "Family of 4 estimate (2 adults, 2 teens 13‑16; official prices): MoMA ≈ $60 (16 and under free); Intrepid ≈ $152; NYC Ferry to DUMBO and back ≈ $40; High Line free. Tickets only; fees and taxes extra.",
-    comparisonClass: "teen-comparison ds-table nyc-teen-ds",
-    comparisonHeaders: ["Activity", "Cost", "Teen reason", "Time", "Area / format", "Flexibility", "Check before choosing", "Pair nearby"],
+    comparisonNote: "Cheapest first. Totals are our estimates for 2 adults and 2 teens ages 13 to 16, from prices read Dec 14-16, 2026. Time and why-go labels are our estimates unless marked official.",
+    comparisonClass: "ds-table teen-ds",
+    comparisonHeaders: ["Activity", "Cost", "Why go", "Time and area", "Check first"],
     rows: [
-      ["SUMMIT One Vanderbilt", "From $39 or $44 a person (tier not stated) + $3 online fee per order", "Immersive rooms, skyline views, photos, and a contained visual payoff", "90-150 min", "Midtown East / timed indoor-outdoor experience", "Low", summitAccess.public_copy.comparison_check, "Grand Central or early meal"],
-      ["Museum of the Moving Image", "$20 adult, $10 ages 3-17 + $1.50 online fee per ticket · free Thu 2-6 pm", "Film, television, games, puppetry, and media-making instead of a general museum checklist", "2-4 hrs", "Astoria, Queens / indoor museum", "High", "Open Thu-Sun only (Thu 2-6, Fri 2-8, Sat-Sun 11-6 on Nov 9); galleries, screening ticket and Queens route", "Astoria meal"],
-      ["SPYSCAPE or SPYGAMES", "SPYSCAPE from $39 adult, $34 child (8+) · SPYGAMES from $39 · both from $69 a person (no child price listed, 2 minimum) · peak hours more · buy online to skip $5 fee", "Codes, observation, strategy, movement, and team challenges", "50 min-2.5 hrs", "Midtown West / indoor interactive", "Medium", spygamesAccess.public_copy.comparison_check, "Central Park South meal"],
-      ["Intrepid Museum", "$38 ages 13-64, $28 ages 5-12, 4 and under free; add-ons extra", "Aircraft, carrier, space shuttle, and optional submarine mission", "3-5 hrs", "Hudson River / large mixed indoor-outdoor museum", "Medium", "Tickets, closures, deck weather and Growler 40-inch/hatch rules", "Short Hudson River walk"],
-      ["MoMA", "$30 adult · 16 and under free (ticket needed) · $17 full-time student with ID", "Self-directed modern art, design, photography, film, and a teen-chosen gallery mission", "2-3 hrs", "Midtown / large indoor museum", "High", "Daily 10:30-5:30, Fri to 8:30 (Nov 9); book online; exhibitions and floors", "Rockefeller Center or meal"],
-      ["Tenement Museum, one exact tour", "$30 a person (adults, seniors, students) + $2.50 online fee · child price not listed", "Guided immigrant and neighborhood history with a fixed story rather than a huge collection", "1-2 hrs", "Lower East Side / guided apartment or walking tour", "Low", "Exact tour, recommended age, content, stairs/access and availability", "Teen-chosen Lower East Side food"],
-      ["One selected Broadway show", "Price depends on the show and seats; check live", "A distinctly New York live-performance evening chosen by the teen", "Show-dependent", "Theater District / seated performance", "Low", "Production content, age/theatre rule, runtime, fees, seats and return route", "Early nearby meal"],
-      ["Yankee Stadium classic tour or selected game", "No tour price on the official tours page (Nov 9); check live", "Sports history, stadium access, or a live-game goal", "60 min tour or game length", "Bronx / stadium", "Low", "Tour or game; tours rain or shine, sales final (Nov 9); game weather, bags", "Keep the Bronx block simple"],
-      ["High Line and Chelsea, one bounded segment", "Free", "Architecture, public art, photos, movement, and a teen-chosen food stop", "60-120 min", "Chelsea / exposed linear park", "High", "Entry, exit, elevator status, weather, crowds and walking tolerance", "Chelsea Market or Hudson River"],
-      ["NYC Ferry to DUMBO / Brooklyn Bridge Park", "$5 a person one way · under 44 in. free with an adult · 2-day unlimited $15", "Skyline movement, bridge photos, food, and neighborhood time for a lower ticket cost", "2-4 hrs", "East River and Brooklyn / exposed route", "Medium", "Winter schedule from Nov 2 (weekend times changed); alerts, weather, return", "DUMBO meal or one park pier"]
+      ["High Line", "Free\nNo ticket for general entry", "A park on an old rail line, with art, photos and food nearby", "60-120 min, Chelsea to Hudson Yards", "Dec-Mar hours 7 a.m.-8 p.m. (read Dec 8). All outdoors. Elevators at four entrances"],
+      ["Nintendo NEW YORK and Harry Potter New York stores", "Free to browse\nNeither store page lists an entry ticket; shopping and Harry Potter VR cost extra", "Play demos at Nintendo; three floors of Harry Potter", "1 hr each, Rockefeller Center and Flatiron", "Nintendo closes Christmas and New Year's Day. Harry Potter uses a phone queue when full, often Thanksgiving to New Year's"],
+      ["Brooklyn Bridge walk, DUMBO and the ferry back", "≈ $20 for 4\nThe walk is free; NYC Ferry back to Manhattan is $5 a person one way", "Skyline photos, food and a boat ride", "Half day, Downtown to Brooklyn", "Walkway can narrow during bridge work. Check the ferry's winter times; ferry transfers never cover a return trip"],
+      ["MoMA", "≈ $60 for 4\n$30 an adult; 16 and under free. A 17-year-old pays $30, or $17 as a full-time student with ID", "Famous modern art, design and film at your own pace", "2-3 hrs, Midtown", "10:30 a.m.-5:30 p.m., Fri to 8:30. Free teens still need a ticket. Closed Thanksgiving and Christmas"],
+      ["Museum of the Moving Image", "≈ $66 for 4 online\n$20 adult, $10 ages 3-17, plus $1.50 a ticket online. Free Thu 2-6 p.m.", "Film, TV, video games and puppets, with things to try", "2-4 hrs, Astoria, Queens", "Usually open Thu-Sun only: Thu 2-6, Fri 2-8, Sat-Sun 11-6. Closed Christmas and New Year's Day"],
+      ["Tenement Museum tour", "≈ $132 for 4 online\n$30 a person, any age, plus $3 a ticket online or by phone; no fee in person", "Real immigrant apartments and the stories behind them", "60-90 min (official), Lower East Side", "Guided tours only. Ages 14 and under need an adult. The museum suggests its Moores tour for 12 and up"],
+      ["Edge observation deck", "From ≈ $144 for 4\nFrom $36 a person booked 14+ days ahead, from $44 otherwise; $2 fee and tax extra", "An outdoor sky deck 1,100 feet up", "60-90 min, Hudson Yards", "Under 12 need an adult with a ticket. The deck can close in severe weather; indoors stays open"],
+      ["Intrepid Museum", "≈ $152 for 4\n$38 ages 13-64, $28 ages 5-12; submarine included, simulators and extra tours $11-$18", "Aircraft carrier, space shuttle and a submarine", "3-5 hrs, Hudson River at Midtown", "Oct-Mar 10 a.m.-5 p.m. Submarine: 40 inches tall, no backpacks, and its line can close early"],
+      ["SPYSCAPE or SPYGAMES", "From ≈ $156 for 4\nEither one from $39 a person; both from $69. SPYSCAPE child tickets from $34, child age not stated. $5 more if you buy at the door", "Code-breaking and spy tests, or a physical team game", "50-90 min each (official), Midtown West", "SPYGAMES: under 13 play with an adult; under 18 need an adult to sign the waiver"],
+      ["SUMMIT One Vanderbilt", "From ≈ $159 for 4\nFrom $39 or $44 a person (its page does not say who gets which), plus $3 an order; tax extra", "Mirrored rooms and skyline views, made for photos", "90-150 min, next to Grand Central", "Under 16 must stay with an adult the whole time. No heels that could mark the floor. No refunds"],
+      ["Yankee Stadium Classic Tour", "≈ $176 for 4\n$44 a person with taxes and fees on Travelocity; the team's page shows no price", "Monument Park and baseball history", "60 min (official), the Bronx", "Buy online ahead. The team says future dates are still to be set, so check for your day first"],
+      ["One Broadway show", "≈ $571 for 4\nAt the $142.66 average seat, week ending Dec 13. Rush and lottery seats mostly $40-$60", "The night they will remember", "About 2.5 hrs, Theater District", "Check each show's age advice. Rush and lottery usually sell 2 seats a person"]
     ],
-    detailsEyebrow: "High-friction choices",
-    detailsTitle: "Five choices that need an exact decision",
-    detailsNote: "All 10 choices are compared above. These five get more space because the ticket product, physical rule, content, visibility, or route can materially change the family's answer.",
+    detailsEyebrow: "Check before you buy",
+    detailsTitle: "Check these before you buy",
+    detailsNote: "What can spoil each plan, and how to avoid it.",
     details: [
-      ["SUMMIT One Vanderbilt", "Immersive rooms and skyline views create an obvious visual payoff, especially for a teen who wants photos.", "Best when the family values the experience enough to accept a timed premium ticket and weather-dependent visibility.", "Reflective spaces, effects, crowds, footwear rules, and poor visibility can reduce the value.", summitAccess.public_copy.detail_check, "Keep the next stop close to Grand Central and do not stack another observation deck.", "Recheck the ticket terms, visibility, effects, and current entry guidance near the visit.", "Pair with Grand Central or an early Midtown meal."],
-      ["SPYSCAPE or SPYGAMES", "The museum-style spy experience and team-based physical games support different interests in strategy, movement, and competition.", "Best when the family chooses the product rather than buying an ambiguous bundle.", "Age guidance, team setup, flashing lights, physical demands, duration, and minor policies differ by product.", spygamesAccess.public_copy.detail_check, "Use comfortable clothing and keep a lower-sensory sibling alternative available when needed.", "Recheck product, age, team, effects, clothing, access, and minor guidance near the visit.", "Pair with a simple Midtown meal or Central Park South."],
-      ["Intrepid Museum and Growler", "The carrier, aircraft, space shuttle, and submarine can become one coherent machine-and-history mission.", "Best for teens who actively want aviation, naval history, engineering, or space.", "Growler requires a 40-inch minimum and passing a replica hatch without assistance; no strollers, large bags or backpacks inside, spaces are narrow and the line may close early (read Nov 9).", "Choose the must-see area before arrival and confirm current closures, weather, tickets, and access.", "Treat Intrepid as the day's large museum rather than a short stop before another major anchor.", "Recheck tickets, closures, deck weather, Growler access, and line status near the visit.", "Pair with a short Hudson River walk and easy meal."],
-      ["Tenement Museum", "One guided story can make immigration, work, housing, and neighborhood change concrete.", "Best for a teen interested in history and conversation who accepts a fixed tour format.", "The visit page lists tours only (apartment, walking or food); age guidance, themes, stairs, and availability vary by tour.", "Select the exact tour by story, recommended age, access, duration, and current inventory.", "Use a teen-chosen Lower East Side food stop as the flexible payoff after the fixed tour.", "Recheck the selected tour's story, age guidance, access, duration, and availability.", "Pair with one Lower East Side meal, not another large museum."],
-      ["Broadway or Yankee Stadium", "A chosen live show, game, or stadium tour can be the trip's strongest teen-owned anchor.", "Best when the teen picks the production or sports product and the family accepts the fixed timing.", "Content, age rules, runtime, weather, bags, ticket fees, game duration, and evening return are product-specific.", "For Broadway, check the exact production and theatre. For Yankees, choose classic tour, pregame tour, or game: pregame tours need a game ticket for that date, and on Nov 9 their future dates were \"to be determined\".", "Build the meal and return route around the event rather than adding a second timed attraction.", "Recheck the exact production, tour or game, age rule, schedule, weather, bags, fees, and return timing.", "Pair Broadway with an early Theater District meal; keep a Bronx sports day simple."]
+      ["Edge or SUMMIT", "Both are high-up views in Midtown.", "Edge costs less if you book two weeks ahead and has the open-air deck; SUMMIT is the one for mirror photos.", "Fog or low cloud can hide the view, and SUMMIT gives no refunds.", "Book Edge 14 or more days out for its lowest price (from $36).", "SUMMIT: flat shoes, and skip skirts, since the floors are mirrors.", "SUMMIT's last entry is 10:30 p.m.", "Pair Edge with the High Line, or SUMMIT with Grand Central."],
+      ["SPYSCAPE or SPYGAMES", "Two different tickets in one place.", "SPYSCAPE (ages 8+, about 90 minutes) is a museum with spy tests; SPYGAMES (ages 6+, about 50 minutes) is a physical game.", "Doing both takes about 2.5 hours and costs from $276 for 4.", "Pick one unless your teen asks for both. Weekdays are quieter, its ticket page says.", "SPYGAMES: sneakers or flat shoes; no heels, sandals or open toes.", "Open 10 a.m.-8 p.m., Fri-Sat to 10 p.m.", "Pair with Central Park."],
+      ["Intrepid Museum", "Fighter jets, a space shuttle and a Cold War submarine in one ticket.", "Best for teens who like planes, space or engineering.", "The submarine has a small hatch and a line that can close early.", "Go to the submarine first. Leave backpacks at the hotel.", "Parts are outdoors on the river, so dress for wind.", "Closed Thanksgiving and Christmas Day; last entry one hour before closing.", "Pair with a short walk along the Hudson."],
+      ["One Broadway show", "Ask your teen to pick the show.", "Best for a family that will all enjoy the same show.", "Four average seats cost about $571.", "To pay less: The Outsiders sells $45 same-day rush seats at the box office from 10 a.m. (noon Sundays), 2 a person, so two of you could buy four if they last.", "The TKTS booth takes 20-50% off same-day seats, plus $8 a ticket and small theater fees.", "The Outsiders is recommended for ages 10 and up and has violence, loud noise and flashing lights.", "Pair with an early dinner nearby."],
+      ["Subway and ferry", "A subway ride is $3 a person, about $12 for 4.", "Each person should tap their own card or phone.", "One card can pay for up to four people, but the extra taps do not count toward the $35 weekly cap.", "With separate taps, subway and local bus rides are free after $35 in seven days.", "A new card or phone can only pay for one person on its first ride, until the bank approves it.", "NYC Ferry is $5 one way. Its page still shows an old $4 list lower down.", "Pair the ferry with the Brooklyn Bridge walk."]
     ],
-    plansEyebrow: "Bounded teen routes",
-    plansTitle: "Three route shapes with one real anchor",
+    plansEyebrow: "Sample plans",
+    plansTitle: "Build each day around one stop your teen picks",
     plans: {
-      "Midtown visual and creative route": "Choose SUMMIT, MoMA, SPYSCAPE, or one Broadway show as the anchor. Add one teen-chosen meal and at most one short nearby walk; do not stack multiple premium timed attractions.",
-      "Queens media or Brooklyn skyline route": "Use Museum of the Moving Image plus an Astoria meal, or take one NYC Ferry route to DUMBO and choose a single Brooklyn Bridge Park pier. Check the exact return before leaving Manhattan.",
-      "History, sports, or West Side route": "Choose one Tenement tour, Intrepid visit, Yankee Stadium product, or bounded High Line segment. Keep the second block flexible and in the same area whenever possible."
+      "Two days, from ≈ $224 for 4": "Day 1: MoMA (≈ $60), then Nintendo NEW YORK nearby. Day 2: Brooklyn Bridge, DUMBO and the ferry back (≈ $20), then the High Line up to Edge (from ≈ $144, booked 14 days ahead). Subway, tax, fees and food extra.",
+      "A third day, ≈ $152 more": "Add the Intrepid, or SPYSCAPE (from ≈ $156) if it is cold. Three days: from ≈ $376 for 4.",
+      "Rain or cold": "MoMA, SPYSCAPE, or the Museum of the Moving Image (Thursday to Sunday). Skip the bridge, the High Line and Edge's deck.",
+      "Mixed ages": "Let the teen pick the main stop. One adult can take younger siblings to a pick from our all-ages guide. Check the adult rules below first."
     },
+    clusterEyebrow: "More New York City planning",
+    clusterTitle: "Hotels, areas and day plans",
     clusterLinks: [
-      ["All-ages activity hub", "Use the main 12-choice guide when younger siblings, grandparents, stroller needs, free choices, or a broad first-trip shortlist change the answer.", "./new-york-city-with-kids.html", "Open New York City things to do with kids"],
-      ["Family hotel comparison", "Compare 12 named properties by room setup, approximate nightly range, area, family logistics, and bounded online review themes.", "../where-to-stay/new-york-city-family-hotels.html", "Compare New York City family hotels"],
-      ["Where to stay", "Choose the lodging base before locking teen routes; Midtown, Downtown, Brooklyn, Queens, and the Upper West Side create different return patterns.", "../where-to-stay/new-york-city-with-kids.html", "Compare New York City stay areas"],
-      ["Family itinerary", "Turn one teen anchor, meals, weather, and mixed-age alternatives into a realistic one-, two-, or three-day sequence.", "../family-itinerary/new-york-city-with-kids.html", "Build the New York City family itinerary"]
+      ["All-ages activity hub", "Twelve picks that also work for younger siblings and grandparents.", "./new-york-city-with-kids.html", "Open New York City things to do with kids"],
+      ["Family hotel comparison", "Compare 12 hotels by room for 4, nightly fee, parking, breakfast and pool.", "../where-to-stay/new-york-city-family-hotels.html", "Compare New York City family hotels"],
+      ["Where to stay", "Which part of the city suits your plans.", "../where-to-stay/new-york-city-with-kids.html", "Compare New York City stay areas"],
+      ["Family itinerary", "Day plans with meals, weather swaps and breaks.", "../family-itinerary/new-york-city-with-kids.html", "Build the New York City family itinerary"]
     ],
-    officialChecksEyebrow: "Before locking the plan",
-    officialChecksTitle: "Four current checks that can change the choice",
+    officialChecksEyebrow: "Before buying tickets",
+    officialChecksTitle: "Three checks that change a teen plan",
     officialChecks: [
-      ["Timed, immersive, and interactive products", `${summitAccess.public_copy.official_check} ${spygamesAccess.public_copy.official_check}`, [["https://summitov.com/ticketterms/", "SUMMIT ticket terms"], ["https://summitov.com/codeofconduct/", "SUMMIT code of conduct"], ["https://spyscape.com/all-access", "SPYSCAPE all access"], ["https://spyscape.com/tickets-new-york", "SPYSCAPE and SPYGAMES tickets"]]],
-      ["Museums and exact experiences", "Moving Image screenings, Intrepid's Growler, MoMA galleries, and Tenement tours have different add-ons, physical access, age guidance, or fixed formats.", [["https://movingimage.org/education/game-design-lab/", "Moving Image Media Game Lab"], ["https://intrepidmuseum.org/exhibitions/permanent-exhibitions/submarine-growler", "Intrepid Growler rules"], ["https://www.moma.org/visit/tips", "MoMA visit FAQ"], ["https://www.tenement.org/plan-a-visit/", "Tenement Museum visit planning"]]],
-      ["Shows, tours, and games", "Broadway advisories belong to the exact production and theatre. Yankee Stadium classic tours, pregame products, and games are not interchangeable.", [["https://www.broadway.org/shows", "Current Broadway shows and advisories"], ["https://www.mlb.com/yankees/ballpark/tours/public", "Yankee Stadium public tours"], ["https://www.mlb.com/yankees/ballpark/information/know-before-you-go", "Yankee Stadium 2026 guide"]]],
-      ["Outdoor and cross-borough routes", "High Line elevator status, NYC Ferry schedules, weather, and the chosen Brooklyn Bridge Park pier shape the route. Set your family's supervision boundaries and check the exact outbound and return route.", [["https://www.thehighline.org/visit/", "High Line visit information"], ["https://www.ferry.nyc/ticketing-info/", "NYC Ferry ticketing"], ["https://brooklynbridgepark.org/plan-your-visit/maps-and-directions/", "Brooklyn Bridge Park maps and directions"]]]
+      ["Which places need an adult with your teen", `${nycTeenAdultRules} We found no such rule on the pages we read for SPYSCAPE, MoMA, Intrepid or the Moving Image, so ask before you split up. No page says whether a 17-year-old counts as the adult.`, [["https://summitov.com/ticketterms/", "SUMMIT ticket terms"], ["https://spygames.com/tickets-new-york", "SPYGAMES tickets and rules"], ["https://www.tenement.org/faqs/", "Tenement Museum FAQ"], ["https://www.edgenyc.com/faqs/", "Edge FAQ"]]],
+      ["Holiday closings", "MoMA and the Intrepid close on Thanksgiving and Christmas Day. The Museum of the Moving Image also closes on New Year's Day. Nintendo NEW YORK closes Christmas and New Year's Day. NYC Ferry runs a holiday schedule on those days. Hours are often shorter on December 24 and 31.", [["https://www.moma.org/visit/", "MoMA hours"], ["https://movingimage.org/visit/", "Moving Image hours"], ["https://www.nintendo.com/us/retail-locations/new-york/", "Nintendo NEW YORK hours"], ["https://www.ferry.nyc/blog/winter-2026-2027/", "NYC Ferry winter schedule"]]],
+      ["Weather", "Wind, snow or fog can spoil the bridge walk, the High Line, the ferry and both observation decks. Check the forecast before you buy a timed ticket.", [["https://www.thehighline.org/visit/", "High Line visit information"], ["https://www.ferry.nyc/routes-and-schedules/east-river/", "NYC Ferry East River route"]]]
     ],
     visibleFaqs: true,
     faqTitle: "New York City with teens FAQ",
     faqs: [
-      ["What are the strongest New York City choices for teens?", "Start with the teen's interest: SUMMIT for immersive skyline views, Moving Image for film and games, SPYSCAPE for interactive challenges, Intrepid for machines and space, MoMA for art and design, or a selected tour, show, sports product, or neighborhood route for a more specific payoff."],
-      ["How should a mixed-age family use this page?", "Let the teen choose one anchor, then use the all-ages guide or a split plan for younger siblings when content, effects, physical rules, duration, or evening timing do not fit everyone."],
-      ["Can teenagers explore New York City attractions on their own?", teenIndependenceFaq]
+      ["What are the strongest New York City choices for teens?", "Start with what your teen likes: Edge or SUMMIT for views, SPYSCAPE for spy challenges, the Museum of the Moving Image for film and games, the Intrepid for planes and space, MoMA for art, or a Broadway show. The Brooklyn Bridge walk and the High Line are free."],
+      ["Can teenagers explore New York City attractions on their own?", `It depends on the place. ${nycTeenAdultRules} Elsewhere, check the venue's rule. This is not safety advice.`],
+      ["How much does New York City cost with teens?", "Our two-day plan starts at about $224 in tickets for 2 adults and 2 teens ages 13 to 16: MoMA, the Brooklyn Bridge with a ferry ride back, the High Line and Edge. A 17-year-old adds $17 to $30 at MoMA. Each subway ride adds about $12 for 4. Prices checked December 16, 2026."],
+      ["How should a mixed-age family use this page?", "Let the teen choose one main stop, then split up: one adult with the teen, one with younger siblings at a pick from our all-ages guide."]
     ],
-    sourcesIntro: "Read November 9, 2026: Intrepid Growler and accessibility tools, High Line visit, Moving Image visit, programs and Media Game Lab, Tenement plan-a-visit, Yankee public and pregame tours, MoMA visit FAQ, SPYSCAPE All Access, NYC Ferry winter schedule and Brooklyn Bridge Park directions. Ticket prices read November 1, 2026 (MoMA October 26; Moving Image and SPYSCAPE All Access November 9). Read November 11, 2026: Broadway League family guidance (most theatres admit no children under 4; each theatre sets its own rule, shown on the show's page), MoMA family programs and the Yankee Stadium 2026 gameday guide. December 8, 2026 re-reads of the Broadway show list and NYC Parks High Line pages failed with site errors. Broadway show list, NYC Parks High Line and photo license pages checked July 26, 2026. Other dates are shown beside each fact. Reopen the exact ticket, tour, show, route, and access page near the visit because inventory, prices, policies, effects, weather, and service can change.",
+    sourcesIntro: "Read December 14-16, 2026, some as copies saved a day earlier: SUMMIT tickets, terms and code of conduct, Edge tickets and FAQ, SPYSCAPE and SPYGAMES tickets, Intrepid tickets and submarine page, MoMA, Moving Image, Tenement Museum, NYC Ferry, MTA tap-and-ride, Nintendo, Harry Potter New York, the Brooklyn Bridge pages, Yankees Classic Tours, Travelocity, BroadwayWorld, Playbill, The Outsiders and TDF. High Line hours read December 8. The $3 subway fare was checked October 10, 2026. Prices, hours and rules change, so check the exact ticket page near your visit.",
     sources: [
-      ["SUMMIT ticket terms", "https://summitov.com/ticketterms/"],
-      ["SUMMIT code of conduct", "https://summitov.com/codeofconduct/"],
-      ["Museum of the Moving Image Media Game Lab", "https://movingimage.org/education/game-design-lab/"],
-      ["Museum of the Moving Image tween and teen programs", "https://movingimage.org/education/tween-teen-programs/"],
-      ["Museum of the Moving Image visit information", "https://movingimage.org/visit/"],
-      ["SPYSCAPE all access", "https://spyscape.com/all-access"],
-      ["SPYSCAPE and SPYGAMES tickets", "https://spyscape.com/tickets-new-york"],
-      ["Intrepid Museum Growler", "https://intrepidmuseum.org/exhibitions/permanent-exhibitions/submarine-growler"],
-      ["Intrepid Museum accessibility tools", "https://intrepidmuseum.org/resources/accessibility-tools"],
-      ["MoMA visit FAQ", "https://www.moma.org/visit/tips"],
-      ["MoMA family information", "https://www.moma.org/visit/families/"],
-      ["Tenement Museum plan a visit", "https://www.tenement.org/plan-a-visit/"],
-      ["Broadway League family guidance", "https://www.broadway.org/info/popular-new-york-broadway-shows-for-families"],
-      ["Current Broadway shows and advisories", "https://www.broadway.org/shows"],
-      ["Yankee Stadium public tours", "https://www.mlb.com/yankees/ballpark/tours/public"],
-      ["Yankee Stadium pregame tours", "https://www.mlb.com/yankees/ballpark/tours/public/pregame-tours-tickets"],
-      ["Yankee Stadium 2026 guide", "https://www.mlb.com/yankees/ballpark/information/know-before-you-go"],
-      ["High Line visit information", "https://www.thehighline.org/visit/"],
-      ["NYC Parks High Line", "https://www.nycgovparks.org/parks/the-high-line"],
-      ["NYC Ferry ticketing", "https://www.ferry.nyc/ticketing-info/"],
-      ["NYC Ferry routes and schedules", "https://www.ferry.nyc/routes-and-schedules/"],
+      ["High Line visit information (December 8, 2026)", "https://www.thehighline.org/visit/"],
+      ["Nintendo NEW YORK (December 16)", "https://www.nintendo.com/us/retail-locations/new-york/"],
+      ["Harry Potter New York FAQ (December 16)", "https://www.harrypotterstore.com/faq/"],
+      ["Brooklyn Bridge, NYC DOT (December 15)", "https://www.nyc.gov/html/dot/html/infrastructure/brooklyn-bridge.shtml"],
+      ["Brooklyn Bridge on NYC Tourism (December 16)", "https://www.nyctourism.com/attractions-tours/brooklyn-bridge/"],
+      ["NYC Ferry fares (December 16)", "https://www.ferry.nyc/ticketing-info/"],
+      ["NYC Ferry October 2026 fare change", "https://www.ferry.nyc/blog/fare-change/"],
+      ["NYC Ferry East River route (December 16)", "https://www.ferry.nyc/routes-and-schedules/east-river/"],
       ["NYC Ferry winter 2026-2027 schedule changes", "https://www.ferry.nyc/blog/winter-2026-2027/"],
-      ["Brooklyn Bridge Park maps and directions", "https://brooklynbridgepark.org/plan-your-visit/maps-and-directions/"],
+      ["MoMA hours and admission (December 15)", "https://www.moma.org/visit/"],
+      ["MoMA visit FAQ", "https://www.moma.org/visit/tips"],
+      ["Museum of the Moving Image visit information (December 15)", "https://movingimage.org/visit/"],
+      ["Museum of the Moving Image tickets (December 16)", "https://movingimage.org/visit/museum-admission-tickets/"],
+      ["Tenement Museum plan a visit (December 16)", "https://www.tenement.org/plan-a-visit/"],
+      ["Tenement Museum FAQ (December 15)", "https://www.tenement.org/faqs/"],
+      ["Tenement Museum family tours (December 16)", "https://www.tenement.org/family-experiences/"],
+      ["Edge tickets (December 16)", "https://www.edgenyc.com/get-tickets/"],
+      ["Edge FAQ (December 15)", "https://www.edgenyc.com/faqs/"],
+      ["SPYSCAPE and SPYGAMES tickets (December 16)", "https://spyscape.com/tickets-new-york"],
+      ["SPYGAMES tickets and rules (December 16)", "https://spygames.com/tickets-new-york"],
+      ["Intrepid Museum tickets (December 16)", "https://intrepidmuseum.org/plan-your-visit/visitor-information/tickets"],
+      ["Intrepid submarine Growler (December 16)", "https://intrepidmuseum.org/exhibitions/permanent-exhibitions/submarine-growler"],
+      ["SUMMIT tickets (December 15)", "https://summitov.com/tickets/"],
+      ["SUMMIT ticket terms (December 16)", "https://summitov.com/ticketterms/"],
+      ["SUMMIT code of conduct (December 16)", "https://summitov.com/codeofconduct/"],
+      ["Yankee Stadium Classic Tours (December 16)", "https://www.mlb.com/yankees/ballpark/tours/public/classic-tours-tickets"],
+      ["Yankee Stadium tour on Travelocity (ticket seller, December 16)", "https://www.travelocity.com/things-to-do/yankee-stadium-tour.a50393298.activity-details"],
+      ["Broadway average seat price, BroadwayWorld (week ending December 13)", "https://www.broadwayworld.com/article/Broadway-Grosses-Week-Ending-121326-20261215"],
+      ["Broadway rush and lottery prices, Playbill (December 14)", "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003"],
+      ["The Outsiders FAQ (December 16)", "https://outsidersmusical.com/faqs/"],
+      ["TKTS discounts and fees, TDF (December 15)", "https://www.tdf.org/faq/"],
+      ["MTA tap-and-ride rules (December 16)", "https://www.mta.info/fares-tolls/subway-bus/tap-and-ride"],
+      ["OMNY fares (October 10, 2026)", "https://omny.info/fares"],
       ["Grand Central photo source and license", "https://commons.wikimedia.org/wiki/File:Main_Concourse,_Grand_Central_Terminal,_August_30,_2024_-_001.jpg"]
     ]
   },

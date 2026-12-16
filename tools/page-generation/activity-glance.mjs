@@ -50,10 +50,17 @@ export const activityGlances = {
     checkNote: "the table has family costs"
   },
   "things-to-do/new-york-city-with-teens.html": {
-    lead: "10 New York City picks for teens, compared by cost, teen payoff, time, area and flexibility.",
-    free: [["the High Line and Chelsea", "High Line and Chelsea, one bounded segment"], ["MoMA for 16 and under (adults pay)", "MoMA"]],
-    cost: ["Prices:", "official, read Nov 1, 2026 (MoMA Oct 26; Moving Image, SPYSCAPE All Access Nov 9). Fees and add-ons: the table's Cost column."],
-    checkNote: "the table says what to check for each pick"
+    beforePhoto: true,
+    lead: "12 picks compared by family cost, time, area and adult rules.",
+    free: [["the High Line", "High Line"], ["browsing Nintendo NEW YORK and Harry Potter New York", "Nintendo NEW YORK and Harry Potter New York stores"], ["the Brooklyn Bridge walk", "Brooklyn Bridge walk, DUMBO and the ferry back"]],
+    figures: {
+      title: "Family of 4 (2 adults, 2 teens 13‑16), estimate",
+      items: [["≈ $20", "Brooklyn Bridge walk, ferry back"], ["≈ $60", "MoMA, teens 16 and under free"], ["≈ $152", "Intrepid Museum, submarine included"]],
+      basis: "Prices read Dec 15-16, 2026."
+    },
+    cost: ["Two days, from ≈ $224:", "MoMA, the Brooklyn Bridge and ferry, the High Line, and Edge booked 14 days ahead. Subway, tax, fees, food extra."],
+    under3: ["Adult needed:", "under 16 at SUMMIT, 14 and under at the Tenement Museum, under 13 at SPYGAMES, under 12 at Edge."],
+    checkNote: "costs for 4 are in the table"
   },
   "things-to-do/san-diego-with-toddlers.html": {
     lead: "6 San Diego picks for toddlers, compared by cost, age fit, time, stroller, rain and nap fit.",

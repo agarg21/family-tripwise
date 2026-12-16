@@ -1,5 +1,6 @@
 {
   "schema_version": 1,
+  "superseded_by": "docs/research/nyc-teen-prices-rules-2026-12-16.md: on Dec 16, 2026 the official pages say under 13 with an adult and under 18 need an adult to sign the waiver; the page no longer uses this record",
   "action_id": "FT-IMP-089",
   "observed_on": "2026-10-10",
   "next_review_due": "2026-11-09",

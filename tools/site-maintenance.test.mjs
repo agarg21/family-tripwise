@@ -205,6 +205,11 @@ test("bounded source cycle carries denials and does not publish or renew claims"
   prior.sources = prior.sources.filter(source => source.url !== movedRtcTransit);
   prior.summary.sources = prior.sources.length;
   for (const page of prior.pages) if (page.sources) page.sources = page.sources.filter(url => url !== movedRtcTransit);
+  // Reconciled source removals: the NYC teens page dropped these five carried 403s; the facts it keeps come from pages read 2026-12-15/16 (G13 audit rank 7; docs/research/nyc-teen-prices-rules-2026-12-16.md).
+  const droppedNycTeen = new Set(["https://movingimage.org/education/game-design-lab/", "https://movingimage.org/education/tween-teen-programs/", "https://www.moma.org/visit/families/", "https://www.broadway.org/info/popular-new-york-broadway-shows-for-families", "https://www.nycgovparks.org/parks/the-high-line"]);
+  prior.sources = prior.sources.filter(source => !droppedNycTeen.has(source.url));
+  prior.summary.sources = prior.sources.length;
+  for (const page of prior.pages) if (page.sources) page.sources = page.sources.filter(url => !droppedNycTeen.has(url));
   const denied = new Set(prior.sources.filter(source => [401, 403].includes(source.http_status) || ["access-denied-carried-forward", "challenge-or-empty-review"].includes(source.state)).map(source => source.url));
   let calls = 0;
   const result = await maintenanceCycle({ today: "2026-10-01", collect: true, previous: prior, limit: 1, fetcher: async url => {

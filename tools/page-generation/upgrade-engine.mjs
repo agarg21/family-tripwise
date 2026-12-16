@@ -514,65 +514,9 @@ ${officialCheckSection}${faqSection}${markerEnd}
 `;
 }
 
-function renderTeenUpgrade(page, mediaSection = "") {
+function renderTeenUpgrade(page) {
   const fold = (label) => page.shortened ? `        <details class="detail-card hotel-card"><summary><strong class="hotel-card-title">${esc(label)}</strong></summary>\n` : "";
   const unfold = page.shortened ? "        </details>\n" : "";
-  const payment = page.paymentBudget;
-  const paymentSection = payment ? `      <!-- omny-budget:start -->
-      <section class="container page-section rank-ready-section" aria-labelledby="omny-budget-title">
-        <div class="section-heading">
-          <p class="eyebrow">Family transit budget</p>
-          <h2 id="omny-budget-title" style="scroll-margin-top:128px">${esc(payment.heading)}</h2>
-        </div>
-        <p class="review-label">${esc(payment.note)}</p>
-${renderActivityComparison(payment.rows, payment.headers, "omny-budget-comparison", {accessibleLabel:"OMNY family payment comparison",rowHeaders:true})}
-${fold("Tap rules and sources")}        <p>${esc(payment.rule)}</p>
-        <p>${esc(payment.method_note)}</p>
-        <ul class="source-list">
-          <li><a href="${esc(payment.sources[0])}">MTA tap-and-ride and first-use rules</a></li>
-          <li><a href="${esc(payment.sources[1])}">OMNY group taps and method identity</a></li>
-          <li><a href="${esc(payment.sources[2])}">OMNY ordinary fare and weekly cap</a></li>
-        </ul>
-${unfold}
-      </section>
-      <!-- omny-budget:end -->
-` : "";
-  const transport = page.transportBudget;
-  const transportSection = transport ? `      <!-- ferry-budget:start -->
-      <section class="container page-section rank-ready-section" aria-labelledby="ferry-budget-title">
-        <div class="section-heading">
-          <p class="eyebrow">Ferry fare and return</p>
-          <h2 id="ferry-budget-title" style="scroll-margin-top:128px">${esc(transport.heading)}</h2>
-        </div>
-        <p class="review-label">${esc(transport.note)}</p>
-${renderActivityComparison(transport.rows, transport.headers, "ferry-budget-comparison", {accessibleLabel:"NYC Ferry family fare comparison",rowHeaders:true})}
-${fold("Return rule, fare notes and sources")}        <p>${esc(transport.rule)}</p>
-        <p>${esc(transport.conflict)}</p>
-        <ul class="source-list">
-          <li><a href="${esc(transport.sources[0])}">Current NYC Ferry ticketing</a></li>
-          <li><a href="${esc(transport.sources[1])}">September 28 fare-change notice</a></li>
-          <li><a href="${esc(transport.sources[2])}">NYC311 tickets and transfers</a></li>
-          <li><a href="${esc(transport.sources[3])}">NYCEDC 2024 fare-change history</a></li>
-        </ul>
-${unfold}
-      </section>
-      <!-- ferry-budget:end -->
-` : "";
-  const budget = page.admissionBudget;
-  const admissionSection = budget ? `      <!-- moma-admission:start -->
-      <section class="container page-section rank-ready-section" aria-labelledby="moma-budget-title">
-        <div class="section-heading">
-          <p class="eyebrow">Admission and breaks</p>
-          <h2 id="moma-budget-title" style="scroll-margin-top:128px">${esc(budget.heading)}</h2>
-        </div>
-        <p class="review-label">${esc(budget.note)}</p>
-${renderActivityComparison(budget.rows, budget.headers, "moma-budget-comparison", {accessibleLabel:"MoMA family admission comparison",rowHeaders:true})}
-${fold("Re-entry note and sources")}        <p>${esc(budget.return_note)}</p>
-        <p><a class="text-link" href="${esc(budget.sources[0])}">MoMA admission prices</a> <a class="text-link" href="${esc(budget.sources[1])}">MoMA ticket and return policy</a></p>
-${unfold}
-      </section>
-      <!-- moma-admission:end -->
-` : "";
   const indexDecision = page.indexDecision
     ? `        <p class="review-label">${esc(page.indexDecision)}</p>\n`
     : "";
@@ -616,18 +560,17 @@ ${renderFaqs(page.faqs, "activity-card", page.shortened)}
 ${indexDecision}${page.quickNote ? `          <p class="review-label">${esc(page.quickNote)}</p>\n` : ""}${renderQuickPicks(page.quick)}
         </div>
       </section>`;
-  const budgetLinks = page.glanceFirst ? `        <nav aria-label="Family budget comparisons"><a href="#moma-budget-title">MoMA admission</a> &middot; <a href="#ferry-budget-title">NYC Ferry return</a> &middot; <a href="#omny-budget-title">OMNY fares</a></nav>\n` : "";
-  const comparisonSection = `      <section${page.glanceFirst ? ' id="nyc-teen-comparison"' : ""} class="container page-section rank-ready-section">
+  const comparisonSection = `      <section class="container page-section rank-ready-section">
         <div class="section-heading">
           <p class="eyebrow">Compare teen activities</p>
           <h2>Teen activity decision table</h2>
         </div>
-${budgetLinks}        <p class="review-label">${esc(page.comparisonNote || "Planning guidance only. Verify current hours, ticketing, age or height rules, weather, transit, stroller needs for siblings, and safety advisories before committing to a teen itinerary.")}</p>
-${page.glanceFirst && page.comparisonCostNote ? `        <p class="ds-cost-note"><strong>${esc(page.comparisonCostNote.split(":")[0])}:</strong>${esc(page.comparisonCostNote.slice(page.comparisonCostNote.indexOf(":") + 1))}</p>\n` : ""}${renderActivityComparison(page.rows, page.comparisonHeaders, page.comparisonClass, page.glanceFirst ? {accessibleLabel: "New York City teen activity comparison", rowHeaders: true} : {})}
+        <p class="review-label">${esc(page.comparisonNote || "Planning guidance only. Verify current hours, ticketing, age or height rules, weather, transit, stroller needs for siblings, and safety advisories before committing to a teen itinerary.")}</p>
+${renderActivityComparison(page.rows, page.comparisonHeaders, page.comparisonClass)}
       </section>`;
   return `${markerStart}
-${page.frontComparison ? quickSection : page.glanceFirst ? comparisonSection : `${quickSection}\n\n${comparisonSection}`}
-${admissionSection}${transportSection}${paymentSection}${page.glanceFirst ? `${quickSection}\n\n${mediaSection}\n` : ""}
+${page.frontComparison ? quickSection : `${quickSection}\n\n${comparisonSection}`}
+
       <section class="band intro-band rank-ready-section">
         <div class="container">
           <div class="section-heading">
@@ -1178,25 +1121,10 @@ function upgradeFile(outDir, path, page, type) {
     const navLabel = esc(`${page.city} activity sections`);
     html = html.replace(new RegExp(`\\n        <nav aria-label="${navLabel}">[\\s\\S]*?<\\/nav>`), "");
   }
-  let mediaSection = "";
-  if (page.glanceFirst) {
-    // Preserve the image before stripping a prior upgraded body during regeneration.
-    html = applyBaseReplacements(html, page.baseReplacements, path, Boolean(page.heroPhoto));
-    const media = html.match(/      <section class="container media-section">[\s\S]*?<\/section>/g);
-    if (page.heroPhoto) {
-      // The banner replaces the lower photo; on regeneration that photo is already gone.
-      if ((media?.length ?? 0) > 1) throw new Error("Expected at most one glance-first licensed media section");
-      if (media) html = html.replace(media[0], "");
-    } else {
-      if (media?.length !== 1) throw new Error("Expected one glance-first licensed media section");
-      mediaSection = media[0];
-      html = html.replace(mediaSection, "");
-    }
-  }
   html = stripMarked(html, markerStart, markerEnd);
   html = stripMarked(html, schemaStart, schemaEnd);
   html = updateHead(html, page);
-  if (!page.glanceFirst) html = applyBaseReplacements(html, page.baseReplacements, path, Boolean(page.heroPhoto));
+  html = applyBaseReplacements(html, page.baseReplacements, path, Boolean(page.heroPhoto));
   html = replaceBaseActivitySection(html, page);
   html = removeBaseActivitySiblingBand(html, page);
   if (page.removeGeneratedAgeSections) html = removeGeneratedAgeSections(html);
@@ -1208,7 +1136,7 @@ function upgradeFile(outDir, path, page, type) {
     : type === "itinerary"
       ? renderItineraryUpgrade(page)
       : type === "teen"
-        ? renderTeenUpgrade(page, mediaSection)
+        ? renderTeenUpgrade(page)
       : renderStayUpgrade(page);
   const schema = `${itemListSchema(page)}${faqSchema(page)}`;
   html = page.placement === "after-intro" ? insertAfterIntroBand(html, section) : insertBeforeMainEnd(html, section);
