@@ -1866,6 +1866,7 @@ p.contributor-credit {
 .london-page .london-comparison :is(th, td) { width: auto; padding: var(--s-2); }
 .london-page .london-comparison th:first-child { position: static; }
 .room-facts li + li { margin-top: var(--s-1); }
+#start-here li + li { margin-top: var(--s-3); }
 .room-pick { background: var(--c-mint-100); border-radius: var(--r-sm); padding: var(--s-2) var(--s-3); }
 .london-page main details.review-more { padding: 0; }
 .london-page .review-more > summary { min-height: 44px; padding: 10px 0; }

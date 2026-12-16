@@ -121,7 +121,9 @@ test("New York City: newest search wins, every hotel has a fee line and the catc
   assert.match(text("2026-12-16"), /Short on time\? Start with these/);
   assert.doesNotMatch(text("2026-12-16"), /\d extra/, "no fee plus parking total: most families come without a car");
   assert.doesNotMatch(text("2027-05-01"), /Pools:/);
-  assert.doesNotMatch(text("2027-01-15"), /cheapest room\s+≈/);
+  assert.doesNotMatch(text("2027-01-15"), /≈[\s\u00a0]\$/);
+  for (const h of data.hotels.filter((x) => /^Fee \$/.test(x.extras))) { const shown = Number(h.extras.match(/\$(\d+)/)[1]); assert.ok([...h.fee.matchAll(/\$([\d.]+)/g)].some((m) => Math.round(Number(m[1])) === shown), `${h.id}: table fee matches the card`); }
+  for (const t of data.page.top_picks) { const fee = t.why.match(/\$(\d+) nightly fee/)?.[1]; if (fee) assert.match(data.hotels.find((h) => h.id === t.id).extras, new RegExp(`^Fee \\$${fee} `)); }
   const broken = structuredClone(data);
   broken.page.top_picks[0].id = "nowhere";
   assert.throws(() => validateRoomSetups(broken), /top_picks/);

@@ -19,6 +19,10 @@ Read 2026-12-16 ET through WebFetch (a model-extracted reading), once per URL. "
 | SpringHill Park Avenue | orbitz h36968921 (live); marriott.com rooms page | no resort fee listed; no parking; free buffet breakfast 7-9 a.m.; free cribs, no rollaways; no connecting rooms; 2 doubles sleeps 4. Marriott: "studios featuring mini-fridges microwaves" | fee, parking, crib, kitchen, connecting new |
 | AC Downtown | orbitz h22514703 (live) | no resort fee listed; offsite parking USD 52 a day; breakfast USD 3-26; free cribs, no rollaways; no connecting rooms; 2 doubles sleeps 4, with double sofa sleeps 5. (travelocity copy Feb 23, 2026: parking $65; not used) | new |
 
+Pools (same Dec 16 reads): Travelocity says "does not have a pool" for Paramount (Sep 2025 copy), Motto, NU, both Rius, Hyatt Place, Fifty, New Yorker, Seville (Jan 2026 copy), Mint House, Bayard and AC Downtown (Feb 2026 copy); Orbitz says "there is no indoor pool" for SpringHill, Paramount, Seville and AC Downtown. Empire: seasonal outdoor, May to September. The other seven: no pool (Dec 15 table).
+
+Conflicts shown on the cards: Marquis valet $150 (Travelocity) vs $90 cars, $100 SUVs, $125 oversized (Marriott, Nov 5); Lotte $110 (Orbitz) vs $90 garage (hotel FAQ, Nov 5); Kimberly $70 vs $60 cars, $70 minivans/SUVs (hotel, Nov 5); NU extra bed $30 (Travelocity) vs $25 (hotel FAQ, Dec 13); Beacon two-bedroom 6 (listing) vs up to 8 (hotel, Nov 5); Riu Plaza Manhattan family room 226 sq ft (Travelocity) vs 269 (Riu room page, Nov 27, from the earlier page record). Bayard kitchen line also lists dishware and utensils.
+
 Prices: the page still used the Nov 21 searches for six hotels although the Dec 2 searches (dataforseo-g18-nyc-a..j-2026-12-02.json, same weekend Jan 22-24, 2027) are newer. Adding them: Beacon $588 -> no price (the newest search showed none), Homewood $475 -> $373 Friday only, Radio City $336 -> $398 Saturday only, TRYP $355 -> $381, Lotte $571 -> $669, Marquis unchanged at $412. Other hotels keep Nov 27-28.
 
 Decisions

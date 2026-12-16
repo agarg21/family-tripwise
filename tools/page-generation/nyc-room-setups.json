@@ -8,7 +8,7 @@
     "schema_name": "NYC family hotel rooms by bed setup",
     "eyebrow": "New York City · family hotel rooms",
     "h1": "NYC hotel rooms that fit a family",
-    "lead": "{n} hotels sorted by the room you need: bunk beds, two queens, a separate bedroom, connecting rooms, a kitchen or free breakfast.",
+    "lead": "{n} hotels sorted by the room you need: bunk beds, two queens, a bedroom, connecting rooms, a kitchen, free breakfast or a free crib.",
     "catch": "13 of these {n} hotels add a nightly fee ($23 to $52), and Google's price may leave it out. Many \"two-bed\" rooms are two doubles, not queens.",
     "hero": {
       "src": "../images/new-york-city-brooklyn-bridge-park-skyline-2014.webp",
@@ -59,7 +59,7 @@
       "dataforseo-g18-nyc-i-2026-12-02.json",
       "dataforseo-g18-nyc-j-2026-12-02.json"
     ],
-    "extras_note": "Hotel fee: per room, per night, whether or not you bring a car. Parking: per day. From Travelocity, Orbitz or the hotel; tax may be extra. \"No fee listed\" means the listing shows none, so ask.",
+    "extras_note": "Hotel fee: per room, per night, whether or not you bring a car. Parking: per day; \"nearby\" means a lot or garage off site. From Travelocity, Orbitz or the hotel; tax may be extra. \"No fee listed\" means the listing shows none, so ask.",
     "extras_total": false,
     "season_note": {
       "label": "Pools",
@@ -70,19 +70,20 @@
       {
         "id": "hyatt-place-lic",
         "for": "Lots of beds, free breakfast, no hotel fee listed",
-        "why": "2 queens and a sofa bed sleep 6. The trade: it is in Queens, a subway ride from Midtown."
+        "why": "A room with 2 queens and a sofa bed sleeps 6. The trade: it is in Queens, a subway ride from Midtown."
       },
       {
         "id": "new-yorker",
         "for": "A family suite near Penn Station",
-        "why": "Bedroom with 2 doubles, plus a living room with a sofa bed. The trade: a $46 nightly fee."
+        "why": "The Family Suite has a bedroom with 2 doubles and a living room with a sofa bed. The trade: a $46 nightly fee."
       },
       {
         "id": "bayard",
         "for": "Two bedrooms, kitchen basics, free breakfast",
         "why": "The Family Two-Bedroom Apartment sleeps 6. The trade: a $40 nightly fee and only 35 rooms."
       }
-    ]
+    ],
+    "compare_note": "Add the hotel fee before you compare: it can change the order."
   },
   "read_on": "2026-12-16",
   "party": {
@@ -107,8 +108,8 @@
       "short": "2 queens"
     },
     "suite": {
-      "title": "Suites with a separate bedroom",
-      "short": "Separate bedroom"
+      "title": "Suites and apartments with a bedroom",
+      "short": "1 or 2 bedrooms"
     },
     "connecting": {
       "title": "Connecting rooms",
@@ -121,6 +122,10 @@
     "breakfast": {
       "title": "Free breakfast",
       "short": "Free breakfast"
+    },
+    "crib": {
+      "title": "Free crib",
+      "short": "Free crib"
     },
     "sleeps5": {
       "title": "Rooms for 5 or more",
@@ -135,7 +140,8 @@
       "price_title": "Paramount Times Square - A Generator Hotel",
       "setups": [
         "bunk",
-        "sleeps5"
+        "sleeps5",
+        "crib"
       ],
       "room": "Classic Quadruple room",
       "beds": "2 sets of twin bunk beds (4 beds). A Private 6 Bed Room has 3 sets of twin bunks.",
@@ -146,7 +152,7 @@
       "kitchen": "No kitchen items listed (Orbitz)",
       "breakfast": "Not free: to-go breakfast $20 a person (Orbitz)",
       "connecting": "None (Orbitz)",
-      "catch": "Every bed is a twin bunk, so the adults sleep in bunks too. For a regular bed, a 2-double room (190 sq ft) also sleeps 4 (Orbitz).",
+      "catch": "In the 4- and 6-bed rooms every bed is a twin bunk, so adults sleep in bunks too. A 2-double room (190 sq ft) also sleeps 4 (Orbitz).",
       "source": {
         "kind": "booking",
         "label": "Expedia listing",
@@ -155,7 +161,8 @@
       },
       "notes": {
         "bunk": "Classic Quadruple, 4 twin bunks",
-        "sleeps5": "Private 6 Bed Room, 6 twin bunks"
+        "sleeps5": "Private 6 Bed Room, 6 twin bunks",
+        "crib": "Free cot on request (Generator FAQ)"
       },
       "crib": "Baby cot on request, subject to availability; under-4s stay free in private rooms (FAQ for all Generator hotels; Paramount is one)",
       "source2": {
@@ -164,8 +171,8 @@
         "url": "https://staygenerator.com/faq/services-at-generator/facilities/are-there-facilities-for-babies-at-generator",
         "read_on": "2026-12-13"
       },
-      "extras": "Fee $46 · nearby parking $65",
-      "fee": "$45.90 a night hotel fee; no parking at the hotel, $65 a day nearby (Orbitz)",
+      "extras": "Fee $46 · nearby $65",
+      "fee": "$45.90 a night hotel fee; parking $65 a day nearby (Orbitz)",
       "source3": {
         "kind": "booking",
         "label": "Orbitz listing",
@@ -185,7 +192,7 @@
         "sleeps5"
       ],
       "room": "Room with 4 twin bunk beds",
-      "beds": "4 twin beds as bunks. Other rooms: 2 doubles (sleeps 4), or a 2-bedroom, 1.5-bath suite with twin bunks (Travelocity).",
+      "beds": "4 twin beds as bunks. Also: 2 doubles (sleeps 4), or a 2-bedroom, 1.5-bath suite listed for 5 but showing only 4 twin bunks, so ask about the other bed (Travelocity).",
       "sleeps": "4 (bunk room or 2 doubles); 5 (2-bedroom suite)",
       "size": "Bunk room 200 sq ft; 2-bedroom suite 350 sq ft (Travelocity)",
       "door": "Not stated for the 2-bedroom suite",
@@ -245,7 +252,7 @@
         "bunk": "Queen + twin bunks, sleeps 4; no cribs",
         "breakfast": "Continental breakfast included (hotel FAQ)"
       },
-      "crib": "No cribs; rollaway $30 a day (Travelocity)",
+      "crib": "No cribs; extra bed $25 a night (hotel FAQ) or $30 (Travelocity)",
       "source2": {
         "kind": "official",
         "label": "NU Hotel FAQ",
@@ -311,12 +318,13 @@
       "price_title": "Hotel Riu Plaza Manhattan Times Square",
       "setups": [
         "two-queens",
-        "sleeps5"
+        "sleeps5",
+        "crib"
       ],
       "room": "Deluxe two Queen beds",
-      "beds": "2 queen beds. A room with 2 queens and a twin sofa bed sleeps 5 (Travelocity).",
+      "beds": "2 queen beds. A family room adds a sofa bed and sleeps 5 (Travelocity).",
       "sleeps": "4 (2 queens); 5 (with sofa bed)",
-      "size": "About 226 sq ft",
+      "size": "About 226 sq ft (2 queens); family room 269 (hotel) or 226 (Travelocity)",
       "door": "No",
       "bathrooms": "Not stated",
       "kitchen": "No",
@@ -337,7 +345,8 @@
       },
       "notes": {
         "two-queens": "2 queens, sleeps 4; free cribs",
-        "sleeps5": "2 queens + twin sofa bed, sleeps 5, 226 sq ft"
+        "sleeps5": "2 queens + twin sofa bed, sleeps 5",
+        "crib": "Free crib (booking site)"
       },
       "crib": "Free cribs; no rollaways (Travelocity)",
       "extras": "Fee $34 · no parking",
@@ -358,7 +367,8 @@
         "two-queens",
         "breakfast",
         "sleeps5",
-        "suite"
+        "suite",
+        "crib"
       ],
       "room": "Room with 2 queens and a sofa bed",
       "beds": "2 queen beds plus a double sofa bed. A 1-bedroom suite (400 sq ft) has a king and a double sofa bed and sleeps 4.",
@@ -380,7 +390,8 @@
         "two-queens": "2 queens + sofa bed",
         "breakfast": "Free breakfast buffet",
         "sleeps5": "2 queens + sofa bed, sleeps 6",
-        "suite": "1-bedroom suite: king + sofa bed, 400 sq ft, sleeps 4"
+        "suite": "1-bedroom suite: king + sofa bed, 400 sq ft, sleeps 4",
+        "crib": "Free crib (booking site)"
       },
       "crib": "Free cribs; no rollaways (Travelocity)",
       "source2": {
@@ -409,7 +420,8 @@
         "breakfast",
         "connecting",
         "suite",
-        "sleeps5"
+        "sleeps5",
+        "crib"
       ],
       "room": "Two Queen Studio",
       "beds": "2 queen beds in a studio. A larger room adds a sofa bed (sleeps 5). The 1-bedroom suite has a king and a sofa bed (sleeps 4).",
@@ -439,10 +451,11 @@
         "breakfast": "Free hot breakfast",
         "connecting": "Connecting rooms listed by Hilton",
         "suite": "1-bedroom suite: king + sofa bed, 484 sq ft, sleeps 4",
-        "sleeps5": "2 queens + sofa bed, 410 sq ft, sleeps 5"
+        "sleeps5": "2 queens + sofa bed, 410 sq ft, sleeps 5",
+        "crib": "Free crib (booking site)"
       },
       "crib": "Free cribs listed (Hotels.com)",
-      "extras": "No fee listed · nearby parking $65",
+      "extras": "No fee listed · nearby $65",
       "fee": "No hotel fee listed, but a $50 a night deposit; parking $65 a day, 200 feet away (Travelocity)",
       "source3": {
         "kind": "booking",
@@ -463,7 +476,7 @@
       ],
       "room": "Deluxe Suite, Two Double Beds",
       "beds": "Bedroom with 2 double beds; sofa bed in a separate living room. The Two Bedroom Suite has a king, 2 doubles and a sofa bed.",
-      "sleeps": "4 (one-bedroom suite); 6 (two-bedroom suite)",
+      "sleeps": "4 (one-bedroom suite); 6 (two-bedroom, listing) or up to 8 (hotel)",
       "size": "About 469 sq ft (Suiteness) or 603 (Travelocity); two-bedroom 796",
       "door": "Not stated (separate living room)",
       "bathrooms": "1; 2 in the two-bedroom suite",
@@ -489,13 +502,19 @@
         "sleeps5": "Two Bedroom Suite, sleeps 6, 2 bathrooms"
       },
       "crib": "Not stated; rollaway $30 (Travelocity)",
-      "extras": "No fee · nearby parking $65",
+      "extras": "No fee · nearby $65",
       "fee": "\"No Facility / Resort Fees\" (hotel); parking $65 a day nearby (Travelocity)",
       "source3": {
         "kind": "booking",
         "label": "Travelocity listing, page copy from Oct 24",
         "url": "https://www.travelocity.com/New-York-Hotels-Hotel-Beacon.h7422476.Hotel-Information",
         "read_on": "2026-10-24"
+      },
+      "source4": {
+        "kind": "official",
+        "label": "Hotel Beacon FAQ",
+        "url": "https://www.beaconhotel.com/faq/",
+        "read_on": "2026-12-13"
       }
     },
     {
@@ -507,7 +526,8 @@
         "suite",
         "kitchen",
         "two-queens",
-        "sleeps5"
+        "sleeps5",
+        "crib"
       ],
       "room": "One-Bedroom Apartment",
       "beds": "Bedroom with a closed door; sleeper sofa in a living room that also has a door. Other rooms have 2 queens.",
@@ -529,9 +549,10 @@
         "suite": "One-Bedroom Apartment, 790 sq ft",
         "kitchen": "Full kitchen with stovetop",
         "two-queens": "2 queens, 325 sq ft, sleeps 4",
-        "sleeps5": "Junior apartment: 2 queens, 484 sq ft, sleeps 5"
+        "sleeps5": "Junior apartment: 2 queens, 484 sq ft, sleeps 5",
+        "crib": "Free Pack-n-Play (hotel FAQ)"
       },
-      "crib": "Free crib; rollaway $30 a night (Travelocity)",
+      "crib": "Free Pack-n-Play, arrange with the front desk (hotel FAQ); rollaway $30 a night (Travelocity)",
       "source2": {
         "kind": "official",
         "label": "The Fifty hotel FAQ",
@@ -555,7 +576,8 @@
       "setups": [
         "suite",
         "kitchen",
-        "sleeps5"
+        "sleeps5",
+        "crib"
       ],
       "room": "Luxury One-Bedroom Suite with Two Full Bathrooms",
       "beds": "King bed in the bedroom; queen sofa sleeper in the living room. Deluxe rooms have 2 double beds.",
@@ -576,7 +598,8 @@
       "notes": {
         "suite": "One-bedroom suite with two full bathrooms",
         "kitchen": "Kitchenette, no stove listed",
-        "sleeps5": "2-bedroom suite, sleeps 5"
+        "sleeps5": "2-bedroom suite, sleeps 5",
+        "crib": "Free, subject to availability (hotel FAQ)"
       },
       "crib": "Free, subject to availability (hotel FAQ)",
       "source2": {
@@ -585,8 +608,8 @@
         "url": "https://www.kimberlyhotel.com/faq",
         "read_on": "2026-12-13"
       },
-      "extras": "No fee listed · valet $70",
-      "fee": "No hotel fee listed, but a $300 a night deposit; valet parking $70 (Travelocity)",
+      "extras": "No fee listed · valet $60 to $70",
+      "fee": "No hotel fee listed, but a $300 a night deposit; valet parking $70 (Travelocity). The hotel gave $60 for cars, $70 for minivans and SUVs in November.",
       "source3": {
         "kind": "booking",
         "label": "Travelocity listing, page copy from Oct 7",
@@ -659,7 +682,8 @@
       "price_title": "The New Yorker Hotel",
       "setups": [
         "suite",
-        "sleeps5"
+        "sleeps5",
+        "crib"
       ],
       "room": "Family Suite",
       "beds": "2 double beds in the bedroom plus a sofa bed in the living area.",
@@ -668,7 +692,7 @@
       "door": "Bedroom plus a \"separate living room\" (hotel page); a bedroom door is not stated",
       "bathrooms": "Not stated",
       "kitchen": "No (fridge on request, $50 a stay, Travelocity)",
-      "breakfast": "Not free: $15 to $23 a person (Travelocity)",
+      "breakfast": "Not free: $15 to $23 a person (Travelocity). The City Breakfast Package covers up to 2 guests (hotel FAQ).",
       "connecting": "Not stated",
       "catch": "The beds are doubles, not queens. You may know it as the Wyndham New Yorker. A fridge is $50 a stay.",
       "source": {
@@ -679,16 +703,17 @@
       },
       "notes": {
         "suite": "Family Suite: 2 doubles + sofa bed",
-        "sleeps5": "Family Suite, sleeps up to 6"
+        "sleeps5": "Family Suite, sleeps up to 6",
+        "crib": "Free crib (Travelocity; the hotel says yes to cribs)"
       },
-      "crib": "Free crib; rollaway $50 a night (Travelocity)",
+      "crib": "Free crib; rollaway $50 a night, not in every room",
       "source2": {
         "kind": "official",
         "label": "New Yorker hotel FAQ",
         "url": "https://newyorkerhotel.com/faq/",
         "read_on": "2026-12-13"
       },
-      "extras": "Fee $46 · nearby parking $60",
+      "extras": "Fee $46 · nearby $60",
       "fee": "$40 plus tax a night (hotel FAQ), listed as $45.90, plus a $50 a day deposit; parking $60 a day nearby (Travelocity)",
       "source3": {
         "kind": "booking",
@@ -704,7 +729,8 @@
       "price_title": "Lotte New York Palace",
       "setups": [
         "suite",
-        "sleeps5"
+        "sleeps5",
+        "crib"
       ],
       "room": "Palace Family Suite",
       "beds": "2 bedrooms with 2 kings and a sofa bed (sleeps 6), or a king, 2 doubles and a sofa bed (sleeps 8). A standard room with 2 doubles sleeps 4 (Orbitz).",
@@ -724,11 +750,12 @@
       },
       "notes": {
         "suite": "Two-bedroom Family Suite, 2 bathrooms",
-        "sleeps5": "Family Suite, sleeps 6 or 8"
+        "sleeps5": "Family Suite, sleeps 6 or 8",
+        "crib": "Free on request (listing)"
       },
       "crib": "Free crib on request (listing)",
-      "extras": "Fee $34 · valet $110",
-      "fee": "$33.86 a night hotel fee; valet parking $110 (Orbitz)",
+      "extras": "Fee $34 · parking $90 to $110",
+      "fee": "$33.86 a night hotel fee; valet parking $110 (Orbitz). The hotel's FAQ gave $90 for its garage in November.",
       "source2": {
         "kind": "booking",
         "label": "Orbitz listing",
@@ -743,7 +770,8 @@
       "price_title": "New York Marriott Marquis",
       "setups": [
         "connecting",
-        "sleeps5"
+        "sleeps5",
+        "crib"
       ],
       "room": "Family Connector",
       "beds": "2 bedrooms: a king in one, 2 doubles in the other, plus a sofa bed. Standard rooms have 2 doubles.",
@@ -754,7 +782,7 @@
       "kitchen": "No (mini fridge)",
       "breakfast": "Not free: about $51 an adult, $26 a child (Travelocity)",
       "connecting": "Booked as one room type, the Family Connector",
-      "catch": "It has the highest parking price here, and the hotel says the connector layout may vary.",
+      "catch": "Parking can cost up to $150 a day, and the hotel says the connector layout may vary.",
       "source": {
         "kind": "official",
         "label": "Marriott premium-rooms page",
@@ -769,11 +797,12 @@
       },
       "notes": {
         "connecting": "Family Connector: 2 rooms, 2 bathrooms, booked as one room type",
-        "sleeps5": "Family Connector, sleeps 7"
+        "sleeps5": "Family Connector, sleeps 7",
+        "crib": "Free crib (booking site)"
       },
       "crib": "Free cribs; no rollaways (Travelocity)",
-      "extras": "Fee $52 · valet $150",
-      "fee": "$51.64 a night destination fee; valet parking $150 (Travelocity)",
+      "extras": "Fee $52 · valet $90 to $150",
+      "fee": "$51.64 a night destination fee; valet parking $150 (Travelocity). Marriott's page also listed $90 for cars and $100 for SUVs, so ask.",
       "source3": {
         "kind": "booking",
         "label": "Travelocity listing, page copy from Oct 10",
@@ -789,7 +818,8 @@
       "setups": [
         "suite",
         "breakfast",
-        "sleeps5"
+        "sleeps5",
+        "crib"
       ],
       "room": "Family Suite or double beds + sofa bed",
       "beds": "Family Suite: 2 bedrooms, a king and 2 doubles. The Deluxe family room has 2 doubles and a double sofa bed (Travelocity).",
@@ -814,7 +844,7 @@
         "read_on": "2026-11-27"
       },
       "crib": "Free cribs (Travelocity)",
-      "extras": "Fee $33 · nearby parking $45",
+      "extras": "Fee $33 · nearby $45",
       "fee": "$33.30 a night hotel fee plus a $50 a night deposit; parking $45 a day nearby (Travelocity)",
       "source3": {
         "kind": "booking",
@@ -825,7 +855,8 @@
       "notes": {
         "suite": "Family Suite: 2 bedrooms, king + 2 doubles, 463 sq ft",
         "breakfast": "Free buffet breakfast (Travelocity)",
-        "sleeps5": "Family Suite sleeps 6; 2 doubles + sofa bed sleeps 5"
+        "sleeps5": "Family Suite sleeps 6; 2 doubles + sofa bed sleeps 5",
+        "crib": "Free crib (booking site)"
       }
     },
     {
@@ -835,7 +866,8 @@
       "price_title": "The Empire Hotel",
       "setups": [
         "two-queens",
-        "connecting"
+        "connecting",
+        "crib"
       ],
       "room": "Junior Suite, Two Double Beds",
       "beds": "2 double beds plus a pull-out sofa. A Superior Room with 2 queens (260 sq ft) also sleeps 4 (Travelocity).",
@@ -871,7 +903,8 @@
       },
       "notes": {
         "two-queens": "Superior Room: 2 queens, 260 sq ft, sleeps 4",
-        "connecting": "Superior and Premium Suites connect (hotel FAQ)"
+        "connecting": "Superior and Premium Suites connect (hotel FAQ)",
+        "crib": "Free crib (booking site)"
       }
     },
     {
@@ -882,11 +915,12 @@
       "setups": [
         "two-queens",
         "connecting",
-        "sleeps5"
+        "sleeps5",
+        "crib"
       ],
       "room": "Deluxe Suite 2 Queens",
       "beds": "2 queen beds plus a sleeper sofa in the living space. Deluxe rooms have 2 queens (300 sq ft).",
-      "sleeps": "4 (2 queens, 300 sq ft); 6 (640 sq ft suite)",
+      "sleeps": "4 (2 queens, 300 sq ft); 6 (640 sq ft suite); not stated for the 475 sq ft suite",
       "size": "475 sq ft",
       "door": "Not stated (living space)",
       "bathrooms": "2 (suite)",
@@ -898,7 +932,8 @@
       "notes": {
         "two-queens": "Deluxe room: 2 queens, 300 sq ft, sleeps 4",
         "connecting": "Connecting rooms on request",
-        "sleeps5": "640 sq ft suite: 2 queens + sofa bed, sleeps 6"
+        "sleeps5": "640 sq ft suite: 2 queens + sofa bed, sleeps 6",
+        "crib": "Free crib (booking site)"
       },
       "source": {
         "kind": "official",
@@ -953,7 +988,7 @@
         "url": "https://www.suiteness.com/suites/united-states/new-york/new-york/lyric-at-70-pine/2-bedroom-plus-2-bath/amp",
         "read_on": "2026-11-27"
       },
-      "extras": "No fee listed · nearby parking $60",
+      "extras": "No fee listed · nearby $60",
       "fee": "No hotel fee listed, but a $250 deposit per stay; parking $60 a day nearby (Travelocity)",
       "source2": {
         "kind": "booking",
@@ -971,7 +1006,8 @@
         "suite",
         "kitchen",
         "breakfast",
-        "sleeps5"
+        "sleeps5",
+        "crib"
       ],
       "room": "Family Two-Bedroom Apartment",
       "beds": "A king, 2 twins and a queen sofa bed across 2 bedrooms. The One-Bedroom King Apartment has a king and a queen sofa bed.",
@@ -979,7 +1015,7 @@
       "size": "1,103 sq ft; one-bedroom 783",
       "door": "Not stated (2 bedrooms)",
       "bathrooms": "Not stated",
-      "kitchen": "Fridge, freezer, microwave, cookware and dishes (Travelocity)",
+      "kitchen": "Fridge, freezer, microwave, cookware and dishware (Travelocity)",
       "breakfast": "Free buffet breakfast (listing)",
       "connecting": "Not stated",
       "crib": "Free cribs; rollaway about $57 a night (Travelocity)",
@@ -988,7 +1024,8 @@
         "suite": "One- or two-bedroom apartments",
         "kitchen": "Kitchen items listed (Orbitz)",
         "breakfast": "Free buffet breakfast (listing)",
-        "sleeps5": "Family Two-Bedroom Apartment, sleeps 6"
+        "sleeps5": "Family Two-Bedroom Apartment, sleeps 6",
+        "crib": "Free crib (booking site)"
       },
       "source": {
         "kind": "booking",
@@ -996,7 +1033,7 @@
         "url": "https://www.orbitz.com/New-York-Hotels-The-Bayard.h888641.Hotel-Information",
         "read_on": "2026-11-27"
       },
-      "extras": "Fee $40 · nearby parking $40",
+      "extras": "Fee $40 · nearby $40",
       "fee": "$40.16 a night hotel fee; parking $40 a day nearby (Travelocity)",
       "source2": {
         "kind": "booking",
@@ -1011,7 +1048,8 @@
       "area": "Midtown (Murray Hill)",
       "price_title": "SpringHill Suites by Marriott New York Midtown Manhattan/Park Avenue",
       "setups": [
-        "breakfast"
+        "breakfast",
+        "crib"
       ],
       "room": "Suite, 2 Double Beds",
       "beds": "2 double beds in a studio; listed as an all-studio hotel.",
@@ -1025,7 +1063,8 @@
       "crib": "Free cribs; no rollaways (Orbitz)",
       "catch": "The beds are doubles, not queens, and everyone shares one studio.",
       "notes": {
-        "breakfast": "Free buffet breakfast, 7-9 a.m.; 2 doubles, sleeps 4"
+        "breakfast": "Free buffet breakfast, 7-9 a.m.; 2 doubles, sleeps 4",
+        "crib": "Free crib (booking site)"
       },
       "source": {
         "kind": "booking",
@@ -1060,7 +1099,8 @@
       "area": "Financial District",
       "price_title": "AC Hotel New York Downtown",
       "setups": [
-        "sleeps5"
+        "sleeps5",
+        "crib"
       ],
       "room": "Room, Multiple Beds",
       "beds": "2 double beds; the Multiple Beds room adds a double sofa bed. No suites.",
@@ -1074,7 +1114,8 @@
       "crib": "Free cribs; no rollaways (Orbitz)",
       "catch": "A regular hotel with no suites, so the family shares one room.",
       "notes": {
-        "sleeps5": "Room, Multiple Beds: 2 doubles + sofa bed, sleeps 5"
+        "sleeps5": "Room, Multiple Beds: 2 doubles + sofa bed, sleeps 5",
+        "crib": "Free crib (booking site)"
       },
       "source": {
         "kind": "booking",
@@ -1088,7 +1129,7 @@
         "url": "https://hotelplanner.com/Hotels/274172/Reservations-AC-Hotel-by-Marriott-New-York-Downtown-New-York-151-Maiden-Ln-10038?gencall=1",
         "read_on": "2026-11-27"
       },
-      "extras": "No fee listed · nearby parking $52",
+      "extras": "No fee listed · nearby $52",
       "fee": "No hotel fee listed; parking $52 a day nearby (Orbitz)",
       "source3": {
         "kind": "booking",
@@ -1108,7 +1149,7 @@
       "check": "On the booking page, look for the word \"queen\". \"Two beds\" often means two doubles."
     },
     "suite": {
-      "intro": "A separate bedroom lets kids sleep while parents stay up. Many \"suites\" are one big room.",
+      "intro": "A bedroom away from the sofa bed lets kids sleep while parents stay up. Only The Fifty states a closed door; ask the others.",
       "check": "Look at the floor plan or photos for a real door, and ask who sleeps on the sofa bed."
     },
     "connecting": {
@@ -1132,6 +1173,10 @@
     "sleeps5": {
       "intro": "These hotels sell at least one room for 5 or more people, often counting a sofa bed.",
       "check": "Book for everyone, kids included, and ask whether the sofa bed is counted in the number."
+    },
+    "crib": {
+      "intro": "These hotels or their listings say a crib is free. Motto, NU Hotel, Radio City Apartments and Mint House have none, and TRYP charges $30 a day.",
+      "check": "Cribs run out. Ask the hotel to note yours on the booking, and confirm it a few days before."
     }
   },
   "booked": [
