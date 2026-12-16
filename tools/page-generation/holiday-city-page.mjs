@@ -322,11 +322,56 @@ ${gapList ? `        <ul class="holiday-picks">
 `;
 }
 
+// new_years (G16 calendar row 10, 12-16): one dated New Year's Eve table per city, earliest countdown or fireworks first. A row either
+// links its card (id) or the organizer's page (url); card_cost takes the card's own figure for Dec 31 while that price is fresh.
+// Leaves after Dec 31. Until Christmas Day it follows the Christmas Eve/Day section; from Dec 26 it leads the page.
+export function validateNewYears(city) {
+  const b = city.new_years;
+  if (!b) return [];
+  const errors = [];
+  if (!ISO.test(b.until ?? "") || b.until.slice(5) !== "12-31") errors.push("new_years: until must be an ISO Dec 31");
+  if (!ISO.test(b.read ?? "") || ageDays(b.read, b.until) > MAX_PRICE_AGE_DAYS) errors.push("new_years: read must be a date within the price-age limit of Dec 31");
+  if (!b.answer || !b.items?.length || !b.sources?.length) errors.push("new_years: needs answer, items and sources");
+  for (const it of b.items ?? []) {
+    if (Boolean(it.id) === Boolean(it.url)) errors.push(`new_years ${it.name}: needs a card id or an organizer url`);
+    if (it.id && !city.events.some((ev) => ev.id === it.id)) errors.push(`new_years: unknown ${it.id}`);
+    if (it.url && !b.sources.some((src) => src.url === it.url)) errors.push(`new_years ${it.name}: url must be one of the sources`);
+    if (!it.when || Boolean(it.cost) === Boolean(it.card_cost) || (it.card_cost && !it.id)) errors.push(`new_years ${it.name}: needs when and one of cost or card_cost (with a card id)`);
+  }
+  return errors;
+}
+const newYearsOn = (city, today) => Boolean(city.new_years && today <= city.new_years.until);
+function newYearsSection(city, events, today) {
+  if (!newYearsOn(city, today)) return "";
+  const b = city.new_years;
+  const items = b.items.filter((it) => !it.id || events.some((ev) => ev.id === it.id));
+  const cost = (it) => {
+    if (it.cost) return e(it.cost);
+    const ev = stepped(city.events.find((x) => x.id === it.id), b.until);
+    return paidCard(ev, today) && paidCard(ev, b.until) ? range(ev) : "Check live";
+  };
+  return `      <section class="container page-section" aria-labelledby="new-years-eve">
+        <h2 id="new-years-eve">New Year&#39;s Eve with kids in ${e(city.place)}, ${weekday(b.until)} ${short(b.until)}</h2>
+        <div class="holiday-table-wrap">
+          <table class="holiday-table holiday-table-city">
+            <caption><span>Earliest celebration first. Cost for 4 (${e(city.party)}) is an estimate.</span></caption>
+            <thead><tr><th scope="col">Where</th><th scope="col">Time</th><th scope="col">Cost for 4</th></tr></thead>
+            <tbody>
+${items.map((it) => `              <tr><th scope="row"><a href="${e(it.id ? `#${it.id}` : it.url)}">${e(it.name)}</a><small>${e(it.place)}</small><small class="holiday-when-inline">${e(it.when)}</small></th><td class="holiday-when">${e(it.when)}</td><td class="holiday-cost"><span class="holiday-nowrap">${cost(it)}</span>${it.note ? `<small>${e(it.note).replaceAll("≈ $", "≈&nbsp;$")}</small>` : ""}</td></tr>`).join("\n")}
+            </tbody>
+          </table>
+        </div>
+        <ul class="holiday-picks">${b.tips.map((t) => `<li><strong>${e(t.label)}:</strong> ${e(t.text).replaceAll("≈ $", "≈&nbsp;$")}</li>`).join("")}</ul>
+        <p class="holiday-note">Read ${short(b.read)}: ${b.sources.map((src) => `<a href="${e(src.url)}">${e(src.label)}</a>`).join(", ")}. Times can change, so check the day before.</p>
+      </section>
+`;
+}
+
 // A highlight runs to its until date, and from its optional from date (NYC: the Christmas Day line, Dec 15-25).
 const highlightOn = (h, today) => today <= h.until && !(h.from && today < h.from);
 export function holidayCityPage(slug, data = holidayCitiesData(), today = easternDate()) {
   const city = data.cities[slug];
-  const errors = [...validateHolidayCity(city), ...validateChristmasDays(city)];
+  const errors = [...validateHolidayCity(city), ...validateChristmasDays(city), ...validateNewYears(city)];
   if (errors.length) throw new Error(`holiday-cities.json ${slug}: ${errors.join("; ")}`);
   const path = holidayCityPath(slug);
   const url = `https://familytripwise.com/${path}`;
@@ -367,6 +412,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
     const list = p.ids.map(byId).filter((ev) => ev && (!p.sensory || today <= ev.sensory_until));
     return list.length === p.ids.length || ((p.sensory || p.partial) && list.length) ? `<li><strong>${e(p.label)}:</strong> ${list.map(link).join(", ")}. ${e(dated(p.why, today))}</li>` : "";
   }).join("");
+  const nyeFirst = newYearsOn(city, today) && today > dayBefore(`${city.new_years.until.slice(0, 4)}-12-26`);
   const also = city.also.items.filter((i) => today <= i.until);
   const rows = events.map((ev) => `              <tr><th scope="row"><a href="#${e(ev.id)}">${e(ev.name)}</a><small>${e(ev.place)}</small><small class="holiday-when-inline">${whenText(ev, today)}</small></th><td class="holiday-when">${whenText(ev, today)}</td><td class="holiday-cost">${costCell(ev, today)}</td></tr>`).join("\n");
   const plural = events.length === 1 ? "outing" : `${events.length} outings`;
@@ -389,7 +435,8 @@ ${events.length ? `      <section id="holiday-answer" class="container answer-bo
         ${paidMode ? `<p class="holiday-answer-figure"><span>Paid outings: tickets for 4, per outing</span><strong>≈ $${low}${high > low ? ` to $${high}` : ""}</strong><small>${e(answerNote(dated(city.answer_note, today), paid.length))}</small></p>` : city.answer_free_figure && free.length ? `<p class="holiday-answer-figure"><span>${e(city.answer_free_figure.label)}</span><strong>${free.length} of ${events.length} free</strong><small>${e(city.answer_free_figure.note)}</small></p>` : ""}
         <ul>
           ${(city.highlights ?? []).filter((h) => byId(h.id) && highlightOn(h, today)).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${dated(h.note, today) ? `, ${e(dated(h.note, today))}` : ""}${h.days_link && city.christmas_days && today <= city.christmas_days.until ? ` (<a href="#holiday-xmas-title">${today < city.christmas_days.until ? "see both days" : "see the list"}</a>)` : ""}</li>`).join("")}
-          ${freeParts.length ? `<li><strong>Free:</strong> ${freeSummary}</li>` : ""}
+          ${newYearsOn(city, today) ? `<li><strong>New Year&#39;s Eve:</strong> ${e(city.new_years.answer)} (<a href="#new-years-eve">see the list</a>)</li>
+          ` : ""}${freeParts.length ? `<li><strong>Free:</strong> ${freeSummary}</li>` : ""}
           ${freeWith.map((ev) => `<li><strong>${e(ev.free_with)}:</strong> ${link(ev)}</li>`).join("")}
           ${!paidMode && paid.length === 1 ? `<li><strong>Priced:</strong> ${link(paid[0])}${dated(paid[0].answer_when ?? paid[0].table_when, today) ? `, ${e(dated(paid[0].answer_when ?? paid[0].table_when, today))}` : ""}: ${range(paid[0]).replace("≈ ", "≈&nbsp;")} for 4 (estimate)</li>` : ""}${!paidMode && unpriced.length ? `<li><strong>Check live for prices:</strong> ${unpriced.map(link).join(", ")}</li>` : ""}
         </ul>
@@ -398,7 +445,7 @@ ${news.length ? `      <section class="container holiday-news" aria-label="${e(c
         <h2 class="holiday-news-title">${e(city.news_title ?? "New this season")}</h2>
         <ul>${newsShown.map(newsItem).join("")}</ul>${newsMore.length ? `
         <details class="holiday-news-more"><summary>${newsMore.length} more ${city.news_title ? (newsMore.length === 1 ? "update" : "updates") : "new this season"}</summary><ul>${newsMore.map(newsItem).join("")}</ul></details>` : ""}
-      </section>\n` : ""}      <section class="container page-section" aria-labelledby="holiday-table-title">
+      </section>\n` : ""}${nyeFirst ? newYearsSection(city, events, today) : ""}      <section class="container page-section" aria-labelledby="holiday-table-title">
         <h2 id="holiday-table-title">Compare ${events.length === 1 ? "the outing" : `the ${plural}`}, free first</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table holiday-table-city">
@@ -411,7 +458,7 @@ ${rows}
         </div>
         ${november.length ? `<p class="holiday-note"><strong>Coming in December?</strong> ${november.length > 1 ? `${november.slice(0, -1).map((ev) => e(ev.name)).join(", ")} and ${e(november.at(-1).name)}` : e(november[0].name)} ${november.length === 1 ? "is" : "are"} over by then.</p>` : ""}
       </section>
-${christmasDaysSection(city, events, today, link)}${picks ? `      <section class="container page-section" aria-labelledby="holiday-pick-title">
+${christmasDaysSection(city, events, today, link)}${nyeFirst ? "" : newYearsSection(city, events, today)}${picks ? `      <section class="container page-section" aria-labelledby="holiday-pick-title">
         <h2 id="holiday-pick-title">Which one fits your kids</h2>
         <ul class="holiday-picks">${picks}</ul>
         <p class="holiday-note">Our picks from the published details, not from a visit. We have no crowd data of our own, so we don't name quiet nights.</p>

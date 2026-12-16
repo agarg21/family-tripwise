@@ -1060,7 +1060,7 @@
               "until": "2026-12-31"
             },
             {
-              "text": "Thu Dec 31 is Kids' New Year's Eve: an early fireworks countdown with live music, included with eligible tickets and select passes (time not posted Dec 11).",
+              "text": "Thu Dec 31 is Kids' New Year's Eve: an early fireworks countdown with live music, included with eligible tickets and select passes (LEGOLAND posts no time; San Diego Moms, a local guide, says 6:45 p.m.).",
               "until": "2026-12-31"
             },
             "Hours and schedules may change."
@@ -1083,6 +1083,11 @@
             {
               "label": "LEGOLAND Kids' New Year's Eve 2026 guide (read Dec 11)",
               "url": "https://www.legoland.com/california/our-company/blog/kids-new-year-s-eve-guide/",
+              "until": "2026-12-31"
+            },
+            {
+              "label": "LEGOLAND Kids' New Year's Eve page (read Dec 16)",
+              "url": "https://www.legoland.com/california/things-to-do/seasonal-events/kids-new-years-eve/",
               "until": "2026-12-31"
             }
           ],
@@ -1320,18 +1325,94 @@
           "name": "Holiday Bowl Parade",
           "text": "Mon Dec 28 at 8 a.m. on the downtown bayfront: giant balloons, floats and bands. Watching from the street is free.",
           "href": "#holiday-bowl-parade"
-        },
-        {
-          "from": "2026-12-05",
-          "until": "2026-12-31",
-          "name": "New Year's Eve",
-          "text": "Dec 31 picks for kids: SeaWorld fireworks at 9 p.m. (check what admission covers) and LEGOLAND's Kids' New Year's Eve countdown with early fireworks (time not posted).",
-          "href": "#seaworld-christmas"
         }
       ],
       "news_limit": 3,
       "news_title": "This season's updates",
-      "answer_free_limit": 2
+      "answer_free_limit": 2,
+      "new_years": {
+        "until": "2026-12-31",
+        "answer": "a noon countdown for ≈ $68, early fireworks at LEGOLAND, 9 p.m. fireworks at SeaWorld, and free buses and trolleys after 6 p.m.",
+        "items": [
+          {
+            "name": "Noon Year's Eve",
+            "place": "Children's Museum of Discovery, Escondido",
+            "url": "https://visitcmod.org/events/noonyearseve/",
+            "when": "9:30 a.m. to 1:30 p.m.; countdowns 10:30, noon and 1:30",
+            "cost": "≈ $68",
+            "note": "$17 each, free under 12 months; free parking"
+          },
+          {
+            "id": "legoland-bricktacular",
+            "name": "Kids' New Year's Eve at LEGOLAND",
+            "place": "Carlsbad",
+            "when": "Countdown 6:45 p.m. per San Diego Moms; LEGOLAND posts no time",
+            "card_cost": true,
+            "note": "included with park tickets and select passes"
+          },
+          {
+            "name": "Fun-tastic Family Bash",
+            "place": "Town and Country Resort, Mission Valley",
+            "url": "https://www.towncountry.com/holidays/",
+            "when": "6:30 to 9:30 p.m.; ball drop at 9 p.m.",
+            "cost": "≈ $60 to $120",
+            "note": "$30 each ahead, $35 at the door; ask if your kids get in free"
+          },
+          {
+            "id": "seaworld-christmas",
+            "name": "SeaWorld fireworks and DJ party",
+            "place": "Mission Bay",
+            "when": "DJ party from 5 p.m.; fireworks 9 p.m.",
+            "card_cost": true,
+            "note": "park tickets; check that they cover the fireworks"
+          }
+        ],
+        "tips": [
+          {
+            "label": "Our pick for under 6",
+            "text": "the museum's noon countdown: bubbles, crafts and home by nap time. Its page also says \"additional fee\" in one spot, so confirm."
+          },
+          {
+            "label": "Free rides",
+            "text": "no fare on MTS buses and trolleys from 6 p.m. until service ends, with trolleys running past 2 a.m."
+          },
+          {
+            "label": "Skating instead",
+            "text": "Rady Children's Ice Rink closes early, at 5 p.m., ≈ $100 for 4 with skates."
+          },
+          {
+            "label": "Family Bash prices",
+            "text": "the resort's page reads as free for under-12s; a local guide says $30 applies from age 3. Overnight guests get in free."
+          }
+        ],
+        "read": "2026-12-16",
+        "sources": [
+          {
+            "label": "Children's Museum of Discovery",
+            "url": "https://visitcmod.org/events/noonyearseve/"
+          },
+          {
+            "label": "LEGOLAND",
+            "url": "https://www.legoland.com/california/things-to-do/seasonal-events/kids-new-years-eve/"
+          },
+          {
+            "label": "San Diego Moms guide (LEGOLAND time)",
+            "url": "https://sandiegomoms.com/2026/12/new-years-eve-events-san-diego/"
+          },
+          {
+            "label": "Town and Country",
+            "url": "https://www.towncountry.com/holidays/"
+          },
+          {
+            "label": "MTS free rides",
+            "url": "https://www.sdmts.com/rider-info/events/new-years-eve"
+          },
+          {
+            "label": "SeaWorld (read Dec 5)",
+            "url": "https://seaworld.com/san-diego/events/new-years-eve/"
+          }
+        ]
+      }
     },
     "orlando": {
       "place": "Orlando",
@@ -3874,13 +3955,6 @@
           "href": "#holidays-at-hemisfair"
         },
         {
-          "from": "2026-12-05",
-          "until": "2026-12-31",
-          "name": "New Year's Eve",
-          "text": "free CelebrateSA party at Hemisfair, Thu Dec 31, 6 p.m. to midnight, Kids Countdown at 8 p.m. and midnight fireworks; rides extra. SeaWorld fireworks 9:15 p.m.",
-          "href": "#holidays-at-hemisfair"
-        },
-        {
           "until": "2026-11-27",
           "name": "Travis Park tree lighting",
           "text": "free, Fri Nov 27, 4 to 7 p.m.; the tree is lit at 6 p.m. (City of San Antonio, Nov 18).",
@@ -4417,7 +4491,7 @@
             },
             "Kids Countdown, Yanaguana Garden, Thu Dec 31, 6 to 8 p.m., counting down at 8 p.m.",
             {
-              "text": "Free CelebrateSA party, Thu Dec 31, 6 p.m. to midnight (Parks Foundation, read Dec 8; Hemisfair lists 'Celebrate in Civic' at 8 p.m.); midnight fireworks are loud for small kids",
+              "text": "Free CelebrateSA party, Thu Dec 31, 6 p.m. to midnight (Parks Foundation, read Dec 16; Hemisfair lists 'Celebrate in Civic' at 8 p.m.); midnight fireworks are loud for small kids",
               "until": "2026-12-31"
             },
             {
@@ -4432,41 +4506,41 @@
           ],
           "extra": [
             {
-              "text": "Shopping at the holiday market stalls (Dec 5, 6, 12, 13, 19 and 20; no hours posted). New Year's Eve carnival rides and games, Thu Dec 31 (no prices posted).",
+              "text": "Shopping at the holiday market stalls (Dec 5, 6, 12, 13, 19 and 20; no hours posted). New Year's Eve carnival rides, Thu Dec 31: $30 unlimited wristband, or $1 tickets with rides taking 3 to 10.",
               "until": "2026-12-05"
             },
             {
-              "text": "Shopping at the holiday market stalls (Dec 6, 12, 13, 19 and 20; no hours posted). New Year's Eve carnival rides and games, Thu Dec 31 (no prices posted).",
+              "text": "Shopping at the holiday market stalls (Dec 6, 12, 13, 19 and 20; no hours posted). New Year's Eve carnival rides, Thu Dec 31: $30 unlimited wristband, or $1 tickets with rides taking 3 to 10.",
               "until": "2026-12-06",
               "from": "2026-12-06"
             },
             {
-              "text": "Shopping at the holiday market stalls (Dec 12, 13, 19 and 20; no hours posted). New Year's Eve carnival rides and games, Thu Dec 31 (no prices posted).",
+              "text": "Shopping at the holiday market stalls (Dec 12, 13, 19 and 20; no hours posted). New Year's Eve carnival rides, Thu Dec 31: $30 unlimited wristband, or $1 tickets with rides taking 3 to 10.",
               "until": "2026-12-12",
               "from": "2026-12-07"
             },
             {
-              "text": "Shopping at the holiday market stalls (Dec 13, 19 and 20; no hours posted). New Year's Eve carnival rides and games, Thu Dec 31 (no prices posted).",
+              "text": "Shopping at the holiday market stalls (Dec 13, 19 and 20; no hours posted). New Year's Eve carnival rides, Thu Dec 31: $30 unlimited wristband, or $1 tickets with rides taking 3 to 10.",
               "until": "2026-12-13",
               "from": "2026-12-13"
             },
             {
-              "text": "Shopping at the holiday market stalls (Dec 19 and 20; no hours posted). New Year's Eve carnival rides and games, Thu Dec 31 (no prices posted).",
+              "text": "Shopping at the holiday market stalls (Dec 19 and 20; no hours posted). New Year's Eve carnival rides, Thu Dec 31: $30 unlimited wristband, or $1 tickets with rides taking 3 to 10.",
               "until": "2026-12-19",
               "from": "2026-12-14"
             },
             {
-              "text": "Shopping at the holiday market stalls (Sun Dec 20; no hours posted). New Year's Eve carnival rides and games, Thu Dec 31 (no prices posted).",
+              "text": "Shopping at the holiday market stalls (Sun Dec 20; no hours posted). New Year's Eve carnival rides, Thu Dec 31: $30 unlimited wristband, or $1 tickets with rides taking 3 to 10.",
               "until": "2026-12-20",
               "from": "2026-12-20"
             },
             {
-              "text": "New Year's Eve carnival rides and games, Thu Dec 31 (no prices posted).",
+              "text": "New Year's Eve carnival rides, Thu Dec 31: $30 unlimited wristband, or $1 tickets with rides taking 3 to 10.",
               "until": "2026-12-31",
               "from": "2026-12-21"
             }
           ],
-          "watch": "No movie times, market hours, ride prices, parking prices or stroller notes posted. Dec 31: Hemisfair lists 'Celebrate in Civic' 8 p.m. to midnight (first come, first served, no outside food); the Parks Foundation lists the party from 6 p.m. Midnight fireworks are loud for small kids.",
+          "watch": "No movie times, market hours, parking prices or stroller notes posted. Dec 31: Hemisfair lists 'Celebrate in Civic' 8 p.m. to midnight (first come, first served, no outside food); the Parks Foundation lists the party from 6 p.m. Midnight fireworks are loud for small kids.",
           "observed_on": "2026-12-12",
           "sources": [
             {
@@ -4474,10 +4548,12 @@
               "url": "https://hemisfair.org/holidays-at-hemisfair/"
             },
             {
-              "label": "San Antonio Parks Foundation CelebrateSA page (read Dec 8)",
+              "label": "San Antonio Parks Foundation CelebrateSA page (read Dec 16)",
               "url": "https://saparks.org/events/celebrate-sa-nye-party-and-countdown-4/"
             }
-          ]
+          ],
+          "extra_observed_on": "2026-12-16",
+          "extra_stale": "New Year's Eve carnival rides and games."
         },
         {
           "id": "bass-pro-santa",
@@ -5034,7 +5110,11 @@
           "cost_priced": "As low as $35 each, online only.",
           "kids": [
             "Looney Tunes holiday songs, a tree lighting and The Majesty of Christmas show",
-            "Santa's Cottage, Looney Tunes and DC characters, and a holiday fountain"
+            "Santa's Cottage, Looney Tunes and DC characters, and a holiday fountain",
+            {
+              "text": "Dec 31: fireworks at 10 p.m.; the park stays open to 11 p.m.",
+              "until": "2026-12-31"
+            }
           ],
           "extra": "Processing fee up to $9.99 and tax; parking is sold separately, price not on the ticket page.",
           "extra_stale": "Processing fee, tax and parking; check live.",
@@ -5055,6 +5135,11 @@
             {
               "label": "Daily tickets (read Dec 15)",
               "url": "https://www.sixflags.com/fiestatexas/daily-tickets"
+            },
+            {
+              "label": "New Year's Eve fireworks (read Dec 16)",
+              "url": "https://www.sixflags.com/fiestatexas/events/new-years-fireworks-celebration",
+              "until": "2026-12-31"
             }
           ]
         },
@@ -5094,7 +5179,7 @@
               "until": "2026-12-31"
             },
             {
-              "text": "Dec 31: fireworks at 9:15 p.m., weather permitting, seen from viewing areas around the park. The New Year's Eve page shows no separate fireworks ticket but doesn't say what admission covers or the park's hours that day, so check both. A New Year's Eve buffet is sold (price not posted).",
+              "text": "Dec 31: fireworks at 9:15 p.m., weather permitting, seen from viewing areas around the park. A reserved seat with a buffet costs extra and needs a park ticket too. The park's hours that day aren't on the page, so check.",
               "until": "2026-12-31"
             },
             "The page lists select dates only, so check the park calendar for yours."
@@ -5115,8 +5200,9 @@
               "url": "https://seaworld.com/san-antonio/tickets/"
             },
             {
-              "label": "SeaWorld New Year's Eve (read Dec 5)",
-              "url": "https://seaworld.com/san-antonio/events/new-years-eve/"
+              "label": "SeaWorld New Year's Eve (read Dec 16)",
+              "url": "https://seaworld.com/san-antonio/events/new-years-eve/",
+              "until": "2026-12-31"
             }
           ],
           "extra_observed_on": "2026-12-15"
@@ -5417,7 +5503,102 @@
           ]
         }
       ],
-      "answer_free_limit": 3
+      "answer_free_limit": 3,
+      "new_years": {
+        "until": "2026-12-31",
+        "answer": "a free Kids Countdown downtown at 8 p.m., and fireworks at 9:15 p.m., 10 p.m. and midnight",
+        "items": [
+          {
+            "id": "holidays-at-hemisfair",
+            "name": "Kids Countdown at Hemisfair",
+            "place": "Yanaguana Garden, downtown",
+            "when": "6 to 8 p.m.; countdown at 8 p.m.",
+            "cost": "Free",
+            "note": "rides extra: $30 wristband each, or pay per ride"
+          },
+          {
+            "id": "seaworld",
+            "name": "SeaWorld fireworks",
+            "place": "SeaWorld San Antonio, west side",
+            "when": "Fireworks 9:15 p.m., weather permitting",
+            "cost": "Check live",
+            "note": "park tickets; reserved seats with a buffet add ≈ $320"
+          },
+          {
+            "id": "six-flags",
+            "name": "Six Flags fireworks",
+            "place": "Six Flags Fiesta Texas, northwest side",
+            "when": "Fireworks 10 p.m.; park open to 11 p.m.",
+            "card_cost": true,
+            "note": "park tickets, lowest online price; check your date"
+          },
+          {
+            "id": "holidays-at-hemisfair",
+            "name": "CelebrateSA city party",
+            "place": "Hemisfair, downtown",
+            "when": "6 p.m. to midnight; fireworks at midnight",
+            "cost": "Free",
+            "note": "food, rides and parking extra"
+          },
+          {
+            "name": "Rock the Clock party",
+            "place": "The Rock at La Cantera, northwest side",
+            "url": "https://therockatlacantera.com/rock-the-clock/",
+            "when": "8 p.m. to 1 a.m.; fireworks at midnight",
+            "cost": "≈ $120",
+            "note": "$29.99 each from age 3, per KSAT news; free parking"
+          }
+        ],
+        "tips": [
+          {
+            "label": "Our pick for under 6",
+            "text": "the Hemisfair countdown. It's free and done by 8 p.m., hours before the loud midnight fireworks."
+          },
+          {
+            "label": "Getting downtown",
+            "text": "the organizer suggests VIA buses, rideshare or a public garage, and says to check street closures first."
+          },
+          {
+            "label": "Skating instead",
+            "text": "Pearl Ice Rink is open 11 a.m. to 7 p.m. on Dec 31 and Jan 1, ≈ $80 for 4 plus tax."
+          },
+          {
+            "label": "Not confirmed",
+            "text": "The DoSeum lists a Kids Countdown on Dec 31 but shows no 2026 time or tickets. Last year's cost $25 each and sold out."
+          }
+        ],
+        "read": "2026-12-16",
+        "sources": [
+          {
+            "label": "San Antonio Parks Foundation",
+            "url": "https://saparks.org/events/celebrate-sa-nye-party-and-countdown-4/"
+          },
+          {
+            "label": "SeaWorld",
+            "url": "https://seaworld.com/san-antonio/events/new-years-eve/"
+          },
+          {
+            "label": "Six Flags",
+            "url": "https://www.sixflags.com/fiestatexas/events/new-years-fireworks-celebration"
+          },
+          {
+            "label": "The Rock",
+            "url": "https://therockatlacantera.com/rock-the-clock/"
+          },
+          {
+            "label": "Visit San Antonio (8 p.m. countdown)",
+            "url": "https://www.visitsanantonio.com/blog/post/where-to-celebrate-new-years-eve-in-san-antonio/"
+          },
+          {
+            "label": "KSAT news (The Rock price)",
+            "url": "https://www.ksat.com/news/local/2026/12/16/where-to-see-firework-shows-on-new-years-eve-in-san-antonio/"
+          },
+          {
+            "label": "The DoSeum",
+            "url": "https://www.thedoseum.org/hours-directions"
+          }
+        ]
+      }
     },
     "washington-dc": {
       "place": "Washington, DC",

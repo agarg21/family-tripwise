@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { holidayCitiesData, holidayCityPage, holidayCityPath, validateHolidayCity, openEvents, priceIsFresh, answerNote } from "./page-generation/holiday-city-page.mjs";
+import { holidayCitiesData, holidayCityPage, holidayCityPath, validateHolidayCity, validateNewYears, openEvents, priceIsFresh, answerNote } from "./page-generation/holiday-city-page.mjs";
 import { easternDate } from "./page-generation/sitemap.mjs";
 
 const data = holidayCitiesData();
@@ -1274,4 +1274,29 @@ test("Boston Dec 14-15 reads: free and priced outings, Christmas days by day, pa
   for (const d of ["2026-12-26", "2026-12-27"]) assert.doesNotMatch(page(d), /Christmas Eve|Christmas Day|Dec 2[0-5]\b/, d);
   assert.doesNotMatch(card("holiday-pops-kids", "2026-12-21"), /Dec 19|Dec 20/);
   for (const id of ["edaville", "sowa-market", "snowport"]) assert.equal(card(id, "2026-12-28"), "", id);
+});
+
+test("New Year's Eve tables (read Dec 16): San Antonio and San Diego times and costs, lead the page from Dec 26, leave after Dec 31", () => {
+  const section = (html) => html.match(/<section class="container page-section" aria-labelledby="new-years-eve">[^]*?<\/section>/)?.[0] ?? "";
+  const sa = (day) => holidayCityPage("san-antonio", data, day);
+  const sdPage = (day) => holidayCityPage("san-diego", data, day);
+  const t = section(sa("2026-12-16"));
+  assert.match(t, /Kids Countdown at Hemisfair[^]*countdown at 8 p\.m\.[^]*Free[^]*Fireworks 9:15 p\.m\.[^]*Fireworks 10 p\.m\.; park open to 11 p\.m\.[^]*From ≈ \$140[^]*Rock the Clock[^]*≈ \$120/);
+  assert.equal(Math.round(4 * 29.99), 120);
+  assert.equal(Math.round(2 * 109.99 + 2 * 49.99), 320);
+  const d = section(sdPage("2026-12-16"));
+  assert.match(d, /≈ \$68[^]*From ≈ \$276[^]*≈ \$60 to \$120[^]*From ≈ \$240/);
+  assert.equal(4 * 17, 68);
+  for (const page of [sa, sdPage]) {
+    const order = (html) => html.indexOf('id="new-years-eve"') < html.indexOf('id="holiday-table-title"');
+    assert.equal(order(page("2026-12-25")), false);
+    assert.equal(order(page("2026-12-26")), true);
+    assert.notEqual(section(page("2026-12-31")), "");
+    assert.doesNotMatch(page("2027-01-01"), /new-years-eve|New Year&#39;s Eve/);
+    assert.equal((page("2026-12-16").match(/href="#new-years-eve"/g) ?? []).length, 1);
+  }
+  const city = data.cities["san-diego"];
+  assert.deepEqual(validateNewYears(city), []);
+  const b = city.new_years;
+  assert.match(validateNewYears({ ...city, new_years: { ...b, until: "2026-12-30", read: "2026-10-01", items: [{ name: "x", id: "nope", when: "noon", cost: "Free" }, { name: "y", url: "https://example.com/", when: "noon" }] } }).join("\n"), /ISO Dec 31[^]*price-age limit[^]*unknown nope[^]*one of the sources[^]*one of cost or card_cost/);
 });
