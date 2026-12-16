@@ -36,6 +36,40 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-31ca99516e",
+      "city": "San Diego",
+      "title": "Santee hosts grand opening for new animal shelter",
+      "links": [
+        {
+          "outlet": "FOX 5 San Diego (local news)",
+          "url": "https://fox5sandiego.com/news/local-news/santee-animal-shelter-grand-opening/",
+          "published": "2026-12-15T23:33Z"
+        }
+      ],
+      "first_seen": "2026-12-16T00:04Z",
+      "signals": {
+        "fit": [
+          "city:San Diego",
+          "topic:grand opening"
+        ],
+        "novelty": [
+          "grand opening",
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:tuesday"
+        ]
+      },
+      "matched_terms": [
+        "grand opening",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
