@@ -47,7 +47,7 @@ test("a price past the age limit is replaced by check live, never shown as curre
   assert.equal(priceIsFresh(williamsburg, "2026-12-25"), true); // Any Day Ticket read Dec 15, sale with no end shown: shown to Dec 25 only
   assert.equal(priceIsFresh(williamsburg, "2026-12-26"), false);
   const bgwCard = (day) => holidayParksPage(data, day).split('id="busch-gardens-williamsburg"')[1].split("</article>")[0];
-  assert.match(bgwCard("2026-12-16"), /from ≈ \$280<small>tickets for 4, one day, sale price, estimate/);
+  assert.match(bgwCard("2026-12-16"), /holiday-figure">≈ \$280<small>tickets for 4, one day, sale price, estimate/);
   assert.match(bgwCard("2026-12-16"), /sale end not posted/);
   assert.match(bgwCard("2026-12-16"), /≈ \$134 for our family of 4/); // Santa's Fireside Feast: 2 x $45 + 2 x $22, read Dec 13
   assert.doesNotMatch(bgwCard("2026-12-26"), /\$69\.99|≈ \$280|\$33\.99/);
@@ -62,7 +62,7 @@ test("a price past the age limit is replaced by check live, never shown as curre
   const sdc = data.parks.find((p) => p.id === "silver-dollar-city"); // tickets page read Dec 15
   assert.equal(priceIsFresh(sdc, "2027-01-02"), true);
   const sdcCard = holidayParksPage(data, "2026-12-01").split('id="silver-dollar-city"')[1].split("</article>")[0];
-  assert.match(sdcCard, /any-day price; \$79 each on Jan 1 and 2/);
+  assert.match(sdcCard, /holiday-figure">≈ \$380<small>[^<]*any-day price, read/);
   const sdcOn = (day) => holidayParksPage(data, day).split('id="silver-dollar-city"')[1].split("</article>")[0];
   assert.match(sdcOn("2026-12-15"), /for Dec 17, Jan 1 or Jan 2/); // 24 hours ahead
   assert.match(sdcOn("2026-12-17"), /for Jan 1 or Jan 2/);
@@ -74,7 +74,7 @@ test("a price past the age limit is replaced by check live, never shown as curre
   const old = structuredClone(data);
   for (const p of old.parks) p.price_observed_on = "2026-12-01";
   const html = holidayParksPage(old, "2027-01-04"); // every price read is past 30 days or its sale end
-  assert.doesNotMatch(html, /from ≈ \$|holiday-cost">≈/);
+  assert.doesNotMatch(html, /holiday-figure">(from )?≈|holiday-cost">≈/);
   assert.match(html, /Check live/);
   assert.doesNotMatch(html, /Ticket Costs for a Family of 4|lowest price first|lowest published price/);
 });
