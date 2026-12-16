@@ -3780,3 +3780,19 @@ details.detail-card.hotel-card:not([open]) { row-gap: 0; }
   .ski-tile { display: block; }
 }
 .ski-kids-details + .review-more { margin-top: var(--s-2); }
+
+/* G13 (2026-12-15) Chicago hotels: price with nightly fee, room for 4 and parking. Phones show three columns without sideways scrolling; parking stays in each hotel card. */
+#hotel-comparison[data-glance-first] .hotel-comparison.chi-compare { min-width: 0; width: 100%; table-layout: fixed; }
+#hotel-comparison[data-glance-first] .hotel-comparison.chi-compare :is(th, td):first-child { width: 24%; min-width: 0; max-width: none; }
+#hotel-comparison[data-glance-first] .hotel-comparison.chi-compare :is(th, td):nth-child(2) { width: 24%; min-width: 0; max-width: none; }
+#hotel-comparison[data-glance-first] .hotel-comparison.chi-compare :is(th, td):nth-child(3) { width: 34%; }
+#hotel-comparison[data-glance-first] .hotel-comparison.chi-compare td:first-child small { font-weight: 400; }
+#hotel-comparison .chi-table-note { margin-top: var(--s-4); }
+[id^="chicago-hotel-"].hotel-card .hotel-facts { margin-bottom: var(--s-4); }
+@media (max-width: 600px) {
+  #hotel-comparison[data-glance-first] .hotel-comparison.chi-compare :is(th, td) { padding: var(--s-3) var(--s-2); }
+  #hotel-comparison[data-glance-first] .hotel-comparison.chi-compare :is(th, td):first-child { width: 34%; font-size: var(--t-sm); }
+  #hotel-comparison[data-glance-first] .hotel-comparison.chi-compare :is(th, td):nth-child(2) { width: 30%; }
+  #hotel-comparison[data-glance-first] .hotel-comparison.chi-compare :is(th, td):nth-child(3) { width: 36%; font-size: var(--t-sm); }
+  #hotel-comparison[data-glance-first] .hotel-comparison.chi-compare :is(th, td):nth-child(n+4) { display: none; }
+}

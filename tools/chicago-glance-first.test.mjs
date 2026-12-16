@@ -30,8 +30,7 @@ test("every unique hotel field remains and prices show Google family prices with
   assert.ok(html.indexOf('id="chicago-hotel-answer"') < html.indexOf('id="hotel-comparison"'));
   assert.match(html, /estimates, not quotes or prices for a family suite or the Kids Suite/);
   assert.doesNotMatch(html, /Planning USD\/room\/night|planning ranges?(?!s| are gone)|editorial room\/date widening|historical nightly budget|\$382/);
-  assert.match(html, /Notice rechecked November 5, 2026/);
-  assert.match(html, /published window has passed, but completion and current access are unconfirmed/);
+  assert.match(html, /locker room work from August 10 to September 16, with no year, was still on its Happenings page on December 15, 2026/);
 });
 
 test("ten native card links and price-basis links support a no-script scan", () => {

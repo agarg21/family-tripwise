@@ -1253,10 +1253,10 @@ const chicagoFamilyHotels = [
     olderSample: { amount: "$282", source: "Expedia", recorded: "2026-07-23", stay: "2026-08-11" },
     shortName: "Embassy Suites",
     strengths: ["Two-room suites can separate sleep from adult downtime", "Made-to-order breakfast and an indoor pool keep two recurring family costs or needs in one place"],
-    familySetup: "Hilton lists suites, made-to-order breakfast, an evening reception, indoor pool, cribs, and a daily destination charge that includes a $25 food and drink credit and a $16 dry cleaning credit; the amount is not stated. Children 17 and under stay free in the same suite with a parent. Its rooms page, read December 8, 2026, lists two-room suites with a separate living room, a king or two double beds, a mini fridge, microwave and coffeemaker; occupancy is not stated. Hilton lists connecting rooms as not available and self-parking at $65 a day.",
+    familySetup: "Hilton describes two-room suites with a separate living room, a king or two double beds, a mini fridge, microwave and coffeemaker. It lists cribs, an evening reception and kids 17 and under free in the same suite, and no confirmed connecting rooms. The daily destination charge includes a $25 food and drink credit.",
     reviewSignal: "The inspected sample included positive mentions of suite space, breakfast, pool, and location. It also surfaced elevator disruption, crowding, room condition, towels, and housekeeping.",
     priceNote: "Larger suites and event dates can price well above the Google price.",
-    parentCheck: "Confirm exact suite bedding and occupancy, current elevator and pool status, destination charge, parking, and final total.",
+    parentCheck: "Confirm beds and the sofa bed, whether the door closes between rooms, elevator and pool status, and the final total with the destination charge.",
     mapQuery: "Embassy Suites Chicago Downtown Magnificent Mile"
   },
   {
@@ -1268,9 +1268,9 @@ const chicagoFamilyHotels = [
     olderSample: { amount: "$209", source: "Expedia", recorded: "2026-07-23", stay: "2026-08-16" },
     shortName: "Homewood",
     strengths: ["Full kitchens and hot breakfast reduce meal setup", "An indoor pool and published connecting rooms add flexibility for longer stays"],
-    familySetup: "Hilton lists a full kitchen, free hot breakfast, indoor pool, connecting rooms, and a location steps from Michigan Avenue. It lists cribs as not available, so bring a travel crib if you need one. Parking is valet only, $76 (per-day unit not stated). Its rooms page, read December 8, 2026, describes two-room suites with private bedrooms; it lists no bed types or occupancy.",
+    familySetup: "Hilton describes two-room suites with private bedrooms and full kitchens, and lists confirmed connecting rooms. It lists cribs as not available, so bring a travel crib if you need one. Some suites on Travelocity are studios, so check for the word bedroom.",
     reviewSignal: "The inspected sample included positive mentions of suite space, kitchen, breakfast, location, and the pool. It also surfaced dated condition, city noise, pool availability or crowding, breakfast variation, and valet waits or billing.",
-    priceNote: "One-bedroom categories and peak dates can price above the Google price.",
+    priceNote: "One-bedroom and two-queen suites and peak dates can price above the Google price.",
     parentCheck: "Confirm the exact suite layout, pool status, breakfast setup, recent room condition, valet total, and final price.",
     mapQuery: "Homewood Suites by Hilton Chicago Downtown 40 East Grand"
   },
@@ -1283,10 +1283,10 @@ const chicagoFamilyHotels = [
     olderSample: { amount: "$268", source: "Expedia", recorded: "2026-07-23", stay: "2026-08-16" },
     shortName: "Residence Inn",
     strengths: ["Every suite has a full-size kitchen and breakfast is listed as complimentary", "On-site laundry and grocery-shopping service can help on a longer trip"],
-    familySetup: "Marriott lists all suites, full-size kitchens, complimentary hot breakfast (one dining FAQ says \"for a fee\", so confirm), on-site laundry, grocery-shopping service, and parking at $60 self or $74 valet a day. Bedding, sofa-bed setup, and whether the sleeping area has a door vary by category.",
+    familySetup: "Marriott lists all suites with full-size kitchens, on-site laundry and grocery-shopping service. Travelocity shows most studios and one-bedroom suites with a king and a double sofa bed, and a two-bedroom suite (844 sq ft) with two doubles. One Marriott dining answer says breakfast is for a fee; its overview page says free.",
     reviewSignal: "The inspected sample included positive mentions of kitchens, breakfast, location, staff, and suite usefulness. It also surfaced room-specific city noise, kitchen supplies, the small gym, and summer value.",
     priceNote: "Exact suite, events, and summer weekends can price above the Google price.",
-    parentCheck: "Confirm bedding, bedroom separation, sofa-bed setup, kitchen equipment, parking, and the final total for the same suite.",
+    parentCheck: "Confirm studio or one-bedroom, who sleeps on the sofa bed, whether the bedroom has a door, parking, and the final total for that suite.",
     mapQuery: "Residence Inn Chicago Downtown River North"
   },
   {
@@ -1297,8 +1297,8 @@ const chicagoFamilyHotels = [
     priceRange: "Check live rate",
     olderSample: { amount: "$311", source: "Expedia", recorded: "2026-07-23", stay: "2026-08-17" },
     shortName: "Sable",
-    strengths: ["The hotel can put Chicago Children's Museum and pier activities at the day's starting point", "Hilton says suites sleep four and shows two-queen rooms, with lake or skyline views; confirm a two-queen room for your party"],
-    familySetup: "Hilton lists suites sleeping four, two-queen rooms, mini fridges, cribs, confirmed connecting rooms and paid breakfast. A daily mandatory destination charge (amount not stated) includes a $10 food and drink credit and Navy Pier Ferris Wheel and Chicago Children's Museum tickets. Parking: $65 self a day, $76 valet (unit not stated). Hilton's amenities list, read December 8, 2026, names no pool.",
+    strengths: ["The hotel can put Chicago Children's Museum and pier activities at the day's starting point", "Two-queen rooms sleep four on Travelocity; Hilton lists lake and skyline views, mini fridges and cribs"],
+    familySetup: "Hilton lists two-queen rooms, mini fridges, cribs and confirmed connecting rooms. The daily destination charge includes a $10 food and drink credit and Navy Pier Ferris Wheel and Chicago Children's Museum tickets; ask how many of your party get tickets. Hilton's amenities list names no pool.",
     reviewSignal: "The inspected sample included positive mentions of views, room condition, and Navy Pier access. It also surfaced the long pier approach, wayfinding, parking cost, service inconsistency, and elevator disruption.",
     priceNote: "Pier events, views and suites can price above the Google price.",
     parentCheck: "Decide whether a pier base helps more than it complicates other days, then verify bedding, event calendar, destination charge, and final total.",
@@ -1313,10 +1313,10 @@ const chicagoFamilyHotels = [
     olderSample: { amount: "$235", source: "Expedia", recorded: null, stay: null },
     shortName: "Swissotel",
     strengths: ["The current Kids Suite offer creates separate adult and child spaces", "The offer includes toys, games, movie night, and breakfast under stated terms"],
-    familySetup: "The Kids Suite offer lists a king bed connecting to a room with double beds, a dedicated children's space and breakfast for two adults and up to two children, subject to availability; you give the kids' ages when booking. Standard double rooms have two double beds. Parking: $70 self, $87 valet a day.",
+    familySetup: "The Kids Suite is a king room connected to a room with double beds. Hotel pages read November 5, 2026 listed toys, games, a movie and breakfast for two adults and up to two children, subject to availability, with kids' ages given when booking. Accor's page, read December 15, 2026, shows standard two-double rooms for up to 4 people.",
     reviewSignal: "The inspected sample included positive mentions of views, river or lake location, room size, and staff. It also surfaced dated finishes, the experience fee, parking access, room assignment or service inconsistency, and offer availability.",
-    priceNote: "The Google price is not a Kids Suite quote; the Kids Suite can price higher. An experience fee seen in July 2026 was not on the pages we read November 5, 2026, so ask.",
-    parentCheck: "Confirm the actual Kids Suite, breakfast terms, fee, parking, bedding, and final total rather than assuming a standard room includes the family setup.",
+    priceNote: "The Google price is not a Kids Suite quote; the Kids Suite can price higher.",
+    parentCheck: "Confirm the actual Kids Suite, breakfast terms, the resort fee, parking and final total rather than assuming a standard room includes the family setup.",
     mapQuery: "Swissotel Chicago"
   },
   {
@@ -1327,11 +1327,11 @@ const chicagoFamilyHotels = [
     priceRange: "Check live rate",
     olderSample: { amount: "$305", source: "Expedia", recorded: "2026-07-23", stay: "2026-08-09" },
     shortName: "InterContinental",
-    strengths: ["The junior Olympic-size indoor pool is a distinct weather-backup amenity", "Official room inventory includes two-double rooms and requestable connecting rooms or cribs"],
-    familySetup: "IHG lists classic and premium rooms with two double beds or one king, connecting rooms and cribs by request, and a junior Olympic-size indoor pool. Notice rechecked November 5, 2026: IHG still publishes an August 10-September 16 project schedule, with August 11 and September 10 closures; the notice omits the year. The published window has passed, but completion and current access are unconfirmed. The notice describes project-period daytime construction, unavailable locker rooms and relocated pool movies, not verified conditions today. Published hours also conflict: 7am-10pm on the pool page versus 5am-10pm on amenities. IHG also lists cribs with a fee, and valet parking at $88 a day. Confirm current hours, changing facilities and guest or day-pass access for your visit.",
+    strengths: ["The junior Olympic-size indoor pool is a distinct weather-backup amenity", "IHG lists Dive In Movie nights at the pool, Fridays and Saturdays, 6 to 8pm, for hotel guests"],
+    familySetup: "IHG lists Classic and Premium rooms with two double beds or one king, and connecting rooms, cribs and rollaways on request (a fee can apply). Its pool page shows hours and no closure. A notice about pool seating and locker room work from August 10 to September 16, with no year, was still on its Happenings page on December 15, 2026, so ask whether the locker rooms are open. Pool hours conflict: 7am-10pm on the pool page, 5am-10pm on amenities.",
     reviewSignal: "The inspected sample included positive mentions of the pool, location, historic character, and staff. It also surfaced pool crowding or depth, variable rooms, maintenance details, and parking cost.",
     priceNote: "Larger rooms and events can price above the Google price.",
-    parentCheck: "Recheck current pool access and project conditions, depth fit, exact two-double room, connecting request, parking, and final total.",
+    parentCheck: "Ask about locker rooms, pool hours and depth, then confirm the two-double room, any connecting request, parking and final total.",
     mapQuery: "InterContinental Chicago Magnificent Mile"
   },
   {
@@ -1342,8 +1342,8 @@ const chicagoFamilyHotels = [
     priceRange: "Check live rate",
     olderSample: { amount: "$308", source: "Expedia", recorded: null, stay: null },
     shortName: "Hilton Chicago",
-    strengths: ["Grant Park and Museum Campus can shape the first half of the trip", "Hilton lists an indoor pool and connecting rooms; in July it also listed two-double rooms, a game room and larger family-connection layouts"],
-    familySetup: "Hilton lists a heated indoor lap pool, connecting rooms and cribs. In July it also listed two-double rooms sleeping four, a game room, and larger family-connection or specialty layouts. Standard and specialty options differ sharply in space and total price.",
+    strengths: ["Grant Park and Museum Campus can shape the first half of the trip", "Hilton lists two-queen and two-double rooms for four, including versions with two bathrooms, plus an indoor pool"],
+    familySetup: "Hilton's rooms page lists two queens or two doubles for four people, the same rooms with two bathrooms, a two-bedroom suite with parlor for six, and a Family Connection set (one suite plus four bedrooms) for 16. It lists a heated indoor lap pool and connecting rooms. Hilton lists cribs but Travelocity says none are available, so ask.",
     reviewSignal: "The inspected sample included positive mentions of Grant Park location, historic public spaces, pool, staff, and larger layouts. It also surfaced housekeeping consistency, dated-room variation, event-scale crowds, and parking cost.",
     priceNote: "The Google price is not a specialty-layout quote; specialty layouts and convention dates can price far higher.",
     parentCheck: "Compare the standard room with the exact larger layout needed, then verify pool, event calendar, parking, and final total.",
@@ -1358,7 +1358,7 @@ const chicagoFamilyHotels = [
     olderSample: { amount: "$363", source: "Expedia", recorded: "2026-07-23", stay: "2026-08-10" },
     shortName: "Hotel Zachary",
     strengths: ["Direct Wrigley Field positioning makes a Cubs game or concert the trip anchor", "Official inventory includes double-queen and ballpark-view categories"],
-    familySetup: "Official pages list king and double-queen rooms directly across from Wrigley Field, with neighborhood dining and ballpark-view categories. Its FAQ says standard rooms have no refrigerator (suites do) and the hotel has no pool or spa. Marriott lists parking at $65 self (not guaranteed) or $80 valet a day.",
+    familySetup: "Hotel pages list king and double-queen rooms across the street from Wrigley Field. The FAQ says standard rooms have no refrigerator (suites do), there is no pool or spa, and self-parking is not guaranteed.",
     reviewSignal: "The inspected sample included positive mentions of Wrigley views, room condition, staff, and event convenience. It also surfaced event pricing, noise, blocked streets or rideshare friction, parking, breakfast cost, and limited cold storage.",
     priceNote: "Cubs games and concerts can price far above the Google price.",
     parentCheck: "Check the Wrigley event calendar first, then bedding, refrigerator status, post-event transport, parking, and final total.",
@@ -1372,8 +1372,8 @@ const chicagoFamilyHotels = [
     priceRange: "Check live rate",
     olderSample: { amount: "$630", source: "Expedia", recorded: "2026-07-23", stay: "2026-08-09" },
     shortName: "Four Seasons",
-    strengths: ["The current family program combines an indoor pool, child amenities, and a play space", "The hotel's room page lists two double beds for 2 adults + 2 kids on the Lake-View Executive Suite and Accessible Room, so a family of 4 may need a suite"],
-    familySetup: "Current Four Seasons materials list a 44-foot indoor pool, family programming and child amenities, and dining for children under five \"with our compliments\" on a press page with no stated conditions. The room page lists the Lake-View Room for 2 adults, or 2 adults and 1 child.",
+    strengths: ["The current family program combines an indoor pool, child amenities, and a play space", "The hotel's own page puts a family of 4 in an Executive Suite (575 sq ft, sofa bed), not the standard Lake-View Room"],
+    familySetup: "Four Seasons lists a 44-foot indoor pool, a kids' room, child-sized robes and cribs, and says children 18 and under can share a parent's room at no extra charge, space permitting. A press page says children under five dine free but gives no conditions. Travelocity shows the two-double Lake View Room for 4; the hotel's own page says 2 adults and 1 child, so ask.",
     reviewSignal: "The inspected sample included positive mentions of service, pool, child amenities, views, room space, and location. It also surfaced the high total, occasional service mismatch, pool crowding, and room-layout questions.",
     priceNote: "Two-double rooms, suites, dining, and parking can push the total well above the Google price.",
     parentCheck: "Price the exact room or suite and confirm bedding, pool timing, child-dining terms, parking, and the value of the family amenities.",
@@ -1388,7 +1388,7 @@ const chicagoFamilyHotels = [
     olderSample: { amount: "$600", source: "Expedia", recorded: "2026-07-23", stay: "2026-08-09" },
     shortName: "Langham",
     strengths: ["The 67-foot indoor pool can support an indoor reset; an 8th-floor Kids Suite play room is listed for hotel guests (see room details)", "Large rooms and a riverfront location can work when one central luxury base is the priority"],
-    familySetup: "Langham lists a 67-foot indoor pool, open 6am-8pm, and free rollaway beds. Its stay page lists Deluxe and Premier rooms for three guests; four starts at Club Executive and Junior Suite. Its Kids Suite page, re-read December 8, 2026, lists an 8th-floor play room for hotel guests, made with the Chicago Children's Museum, open daily 9 a.m. to 6 p.m.; it states no ages, fee or booking rules. The hotel's older overview page still says the Kids Suite is suspended, so ask. The Cinema Suite is separate and subject to availability. Its policy page, read December 8, 2026, says children 17 and under stay free in existing bedding, with added fees for children 6 and older in Club rooms and suites. Valet parking is $88 a day.",
+    familySetup: "Langham's stay page lists Deluxe and Premier rooms for three guests; four starts at the Club Executive Room and Junior Suite. Travelocity shows the two-double Deluxe and Premier rooms for 4, so ask. The pool is 67 feet, open 6am-8pm. The Kids Suite is an 8th-floor play room for hotel guests, listed as open daily 9 a.m. to 6 p.m. on December 8, 2026; an older overview page still says it is suspended, so ask. Kids 17 and under stay free in existing beds, with added fees for children 6 and older in Club rooms and suites. Connecting rooms are on request.",
     reviewSignal: "The inspected sample included positive mentions of room size, river location, pool, service, and cleanliness. It also surfaced weekend pool crowding, food and parking cost, and service or climate-control inconsistency.",
     priceNote: "A room for four, connecting rooms, suites, club access, food, and parking can push the total well above the Google price.",
     parentCheck: "Confirm a room that sleeps four, any connection, pool child rules, Kids Suite status, hours, ages and any fee, food plan, parking, and final total.",
@@ -1412,7 +1412,7 @@ const chicagoHotelSources = [
   ["InterContinental amenities and pool", "https://www.ihg.com/intercontinental/hotels/us/en/chicago/ordha/hoteldetail/amenities"],
   ["InterContinental pool page", "https://www.ihg.com/intercontinental/hotels/us/en/chicago/ordha/hoteldetail/amenities/pool"],
   ["InterContinental project notice", "https://www.ihg.com/intercontinental/hotels/us/en/chicago/ordha/hoteldetail/amenities/special-activations"],
-  ["Hilton Chicago rooms (last read July 2026)", "https://www.hilton.com/en/hotels/chichhh-hilton-chicago/rooms/"],
+  ["Hilton Chicago rooms (copy dated Dec 4, 2026)", "https://www.hilton.com/en/hotels/chichhh-hilton-chicago/rooms"],
   ["Hilton Chicago amenities", "https://www.hilton.com/en/hotels/chichhh-hilton-chicago/amenities/"],
   ["Hotel Zachary rooms", "https://www.hotelzachary.com/accommodations/"],
   ["Four Seasons family guide", "https://press.fourseasons.com/chicago/trending-now/reasons-to-stay-in-chicago-with-kids/"],
@@ -1430,7 +1430,18 @@ const chicagoHotelSources = [
   ["Hotel Zachary FAQ", "https://www.hotelzachary.com/faq"],
   ["Hotel Zachary parking (Marriott)", "https://www.marriott.com/en-us/hotels/chitx-hotel-zachary-chicago-a-tribute-portfolio-hotel/overview/"],
   ["Four Seasons accommodations", "https://www.fourseasons.com/chicago/accommodations/"],
-  ["The Langham rooms", "https://www.langhamhotels.com/en/the-langham/chicago/stay/"]
+  ["The Langham rooms", "https://www.langhamhotels.com/en/the-langham/chicago/stay/"],
+  ["Swissotel rooms on Accor (read Dec 15, 2026)", "https://all.accor.com/hotel/A5A7/index.en.shtml"],
+  ["Embassy Suites on Travelocity: fee, parking, beds", "https://www.travelocity.com/Chicago-Hotels-Embassy-Suites-Chicago-Downtown-Magnificent-Mile.h570329.Hotel-Information"],
+  ["Homewood on Travelocity (copy dated Oct 23, 2026)", "https://www.travelocity.com/Chicago-Hotels-Homewood-Suites-By-Hilton-Chicago-Downtown.h281523.Hotel-Information"],
+  ["Residence Inn on Travelocity", "https://www.travelocity.com/Chicago-Hotels-Residence-Inn-By-Marriott-Chicago-Downtown-River-North.h1763534.Hotel-Information"],
+  ["Hilton Chicago on Travelocity", "https://www.travelocity.com/Chicago-Hotels-Hilton-Chicago-Michigan-Ave-Cultural-Mile.h12570.Hotel-Information"],
+  ["InterContinental on Travelocity", "https://www.travelocity.com/Chicago-Hotels-InterContinental-Chicago-Magnificent-Mile.h20205.Hotel-Information"],
+  ["Swissotel on Travelocity", "https://www.travelocity.com/Chicago-Hotels-Swissotel-Chicago.h17288.Hotel-Information"],
+  ["Sable on Travelocity", "https://www.travelocity.com/Chicago-Hotels-Sable-At-Navy-Pier-Chicago.h57651125.Hotel-Information"],
+  ["Hotel Zachary on Travelocity (copy dated Oct 13, 2026)", "https://www.travelocity.com/Chicago-Hotels-Hotel-Zachary-Chicago.h23055991.Hotel-Information"],
+  ["Four Seasons on Travelocity (copy dated Oct 21, 2026)", "https://www.travelocity.com/Chicago-Hotels-Four-Seasons-Hotel-Chicago.h25748.Hotel-Information"],
+  ["The Langham on Travelocity (copy dated Oct 17, 2026)", "https://www.travelocity.com/Chicago-Hotels-The-Langham.h6309326.Hotel-Information"]
 ];
 
 // Q18 (OWNER D25, 2026-11-01): the July 23 samples (August 2026 stays, passed) are no longer shown.
@@ -1446,7 +1457,7 @@ const chicagoFaqGaps = (hotels, today) => {
   const parts = [...one, ...(none.length ? [`${none.join(" and ")} no price`] : [])];
   return parts.length ? `; ${parts.join("; ")}` : "";
 };
-const chicagoExtras = "Parking, destination charges (Embassy Suites, Sable), food and a second room may be extra.";
+const chicagoExtras = "Parking, nightly hotel fees, food and a second room may be extra.";
 const chicagoPriceBasisFor = (today = q18Today) => {
   const live = chicagoFamilyHotels.some((hotel) => chicagoCity.setPrice(hotel, "weekend", today)?.any);
   const four = live
@@ -1455,28 +1466,48 @@ const chicagoPriceBasisFor = (today = q18Today) => {
   return `${four} "No price shown" means Google listed no price on the day we looked; it does not mean sold out. ${chicagoExtras} Older samples are no longer shown because their stays have passed or they did not match a normal family weekend.`;
 };
 const chicagoFactsRead = {
-  "Embassy Suites by Hilton Chicago Downtown Magnificent Mile": "Official pages re-read Nov 5, 2026; rooms page read Dec 8, 2026; occupancy not stated.",
-  "Homewood Suites by Hilton Chicago-Downtown": "Official pages re-read Nov 5, 2026; rooms page read Dec 8, 2026; bed types and occupancy not stated.",
-  "Residence Inn Chicago Downtown/River North": "Official pages re-read Nov 5, 2026; bedding and door details by category last read July 23, 2026.",
-  "Sable at Navy Pier Chicago, Curio Collection by Hilton": "Official pages re-read Nov 5, 2026; home page re-read Dec 8, 2026; two-queen occupancy last read July 23, 2026.",
-  "Swissotel Chicago": "Official pages re-read Nov 5, 2026; experience fee and standard-room occupancy last read July 23, 2026.",
-  "InterContinental Chicago Magnificent Mile": "Official pages re-read Nov 5, 2026; current pool access unconfirmed.",
-  "Hilton Chicago": "Home and amenities pages re-read Nov 5, 2026; rooms page not read, so room types and game room last read July 23, 2026.",
-  "Hotel Zachary Chicago, a Tribute Portfolio Hotel": "Official pages re-read Nov 5, 2026; occupancy by room type not stated.",
-  "Four Seasons Hotel Chicago": "Official pages re-read Nov 5, 2026; press page on kids' dining is undated.",
-  "The Langham, Chicago": "Official pages re-read Nov 5, 2026; Kids Suite and policy pages read Dec 8, 2026; connecting rooms last read July 23, 2026."
+  "Embassy Suites by Hilton Chicago Downtown Magnificent Mile": "Hilton pages read Nov 5 and Dec 8, 2026; fee, beds and headcount from Travelocity, read Dec 15, 2026.",
+  "Homewood Suites by Hilton Chicago-Downtown": "Hilton pages read Nov 5 to Dec 9, 2026; beds and headcount from a Travelocity copy dated Oct 23, 2026.",
+  "Residence Inn Chicago Downtown/River North": "Marriott pages read Nov 5, 2026; beds, headcount and fees from Travelocity, read Dec 15, 2026.",
+  "Sable at Navy Pier Chicago, Curio Collection by Hilton": "Hilton pages read Nov 5 to Dec 8, 2026; fee and headcount from Travelocity, read Dec 15, 2026.",
+  "Swissotel Chicago": "Kids Suite and self-parking from hotel pages read Nov 5, 2026; rooms from Accor and the fee from Travelocity, read Dec 15, 2026.",
+  "InterContinental Chicago Magnificent Mile": "IHG pages read Dec 15, 2026; fee, breakfast and headcount from Travelocity, read Dec 15, 2026.",
+  "Hilton Chicago": "Hilton pages read Dec 15, 2026 (rooms page copy dated Dec 4); fee, parking and breakfast from Travelocity, read Dec 15, 2026.",
+  "Hotel Zachary Chicago, a Tribute Portfolio Hotel": "Hotel pages read Nov 5 and Dec 15, 2026; beds, headcount and breakfast from a Travelocity copy dated Oct 13, 2026.",
+  "Four Seasons Hotel Chicago": "Rooms page read Dec 15, 2026, family and pool pages Nov 5; parking and breakfast from a Travelocity copy dated Oct 21, 2026. The kids' dining press page is undated.",
+  "The Langham, Chicago": "Rooms page read Dec 15, 2026, Kids Suite and policy pages Dec 8, pool page Nov 5; breakfast and connecting rooms from a Travelocity copy dated Oct 17, 2026."
 };
+// G13 (2026-12-15): what a family of 4 compares after the price. Sources and quotes: docs/research/chicago-hotel-rooms-fees-2026-12-15.md.
+// fee: null = no mandatory fee on the Travelocity listing (the listing says it may not be complete), never "no fee".
+const chicagoBasics = {
+  "Embassy Suites": { tags: "pool · free breakfast", room: "2-room suite, 2 doubles + sofa bed: sleeps 6. King + sofa bed: 4", fee: 29.35, parking: "Self $65; no valet", park: 65, breakfast: "Free, made to order", pool: "Indoor" },
+  Homewood: { tags: "kitchen · pool · free breakfast", room: "Suite, 2 queens + sofa bed: sleeps 6. King suites: 4", fee: null, parking: "Valet only, $76", park: 76, breakfast: "Free, hot", pool: "Indoor" },
+  "Residence Inn": { tags: "kitchen · free breakfast", room: "Studio or 1-bedroom, king + sofa bed: sleeps 4. 2-bedroom: 6", fee: null, parking: "Self $60, valet $74", park: 60, breakfast: "Free", pool: "None listed" },
+  "Hilton Chicago": { tags: "pool", room: "2 queens or 2 doubles: sleeps 4, some with 2 bathrooms", fee: 29.35, parking: "Self $72, valet $88", park: 72, breakfast: "Extra: about $35 an adult, $17 a child", pool: "Indoor" },
+  "Hotel Zachary": { tags: "by Wrigley Field", room: "2 queens: sleeps 4", fee: null, parking: "Self $65, valet $80", park: 65, breakfast: "Extra: about $26 each", pool: "None (hotel FAQ)" },
+  InterContinental: { tags: "pool", room: "Classic room, 2 doubles: sleeps 4", fee: 35, parking: "Valet $88", park: 88, breakfast: "Extra: $45–$65 an adult, $20–$35 a child", pool: "Indoor; ask about locker rooms" },
+  Swissotel: { tags: "Kids Suite", room: "Classic room, 2 doubles: up to 4. Kids Suite: 2 connected rooms", fee: 35.22, parking: "Self $70 (Nov 5), valet $87", park: 70, breakfast: "Extra: about $5–$35 each; included in the Kids Suite offer", pool: "None (Travelocity)" },
+  Sable: { tags: "on Navy Pier", room: "2 queens: sleeps 4. King suite: 4", fee: 34.48, parking: "Self $65, valet $76", park: 65, breakfast: "Extra", pool: "None listed" },
+  "Four Seasons": { tags: "pool", room: "Executive Suite, 575 sq ft: 2 adults + 2 kids. Standard Lake-View Room: 2 adults + 1 child", fee: null, parking: "Self $58, valet $89", park: 58, breakfast: "Extra: about $5–$35 each", pool: "Indoor, 44 feet" },
+  Langham: { tags: "pool", room: "Club Executive Room or Junior Suite: 4 guests. Deluxe and Premier: 3", fee: null, parking: "Valet $88", park: 88, breakfast: "Extra: about $20–$80 an adult, $10–$40 a child", pool: "Indoor, 67 feet" }
+};
+const chicagoFeeText = (hotel) => { const { fee } = chicagoBasics[hotel.shortName]; return fee === null ? "None listed" : `About $${Math.round(fee)} a night`; };
+const chicagoFeeHotels = chicagoFamilyHotels.filter((hotel) => chicagoBasics[hotel.shortName].fee !== null);
+const chicagoFeeRange = (() => { const all = chicagoFeeHotels.map((hotel) => Math.round(chicagoBasics[hotel.shortName].fee)); return `$${Math.min(...all)}–$${Math.max(...all)}`; })();
+const chicagoParkRange = (() => { const all = Object.values(chicagoBasics).map((item) => item.park); return `$${Math.min(...all)}–$${Math.max(...all)}`; })();
+const chicagoFeeNames = chicagoFeeHotels.map((hotel) => hotel.shortName).join(", ").replace(/, ([^,]*)$/, " and $1");
 
 function chicagoHotelComparisonCsv(today = q18Today) {
   const page = "https://familytripwise.com/where-to-stay/chicago-family-hotels.html";
   const liveWeekend = chicagoFamilyHotels.some((hotel) => chicagoCity.setPrice(hotel, "weekend", today));
-  const headings = ["Hotel", "Trip style", "Area", liveWeekend ? "Weekend price, Jan 22-24, 2027 (USD, Google Hotels listing)" : "Weekend price (USD, Google Hotels listing)", "Party", "Weekend priced", "Price seen", "Price basis and fee limits", "Price context", "Room and family setup", "Review sources checked", "Sampled guest themes", "Most important check", "Map", "Source page", "Live comparison", "Christmas weekend price, Dec 25-27, 2026 (Google Hotels; family of 4)", "New Year's weekend price, Jan 1-3, 2027 (Google Hotels; family of 4)", "Official facts read"];
+  const headings = ["Hotel", "Trip style", "Area", liveWeekend ? "Weekend price, Jan 22-24, 2027 (USD, Google Hotels listing)" : "Weekend price (USD, Google Hotels listing)", "Party", "Weekend priced", "Price seen", "Price basis and fee limits", "Price context", "Room and family setup", "Review sources checked", "Sampled guest themes", "Most important check", "Map", "Source page", "Live comparison", "Room for 4", "Nightly hotel fee (Travelocity)", "Parking a day", "Christmas weekend price, Dec 25-27, 2026 (Google Hotels; family of 4)", "New Year's weekend price, Jan 1-3, 2027 (Google Hotels; family of 4)", "Official facts read"];
   const rows = chicagoFamilyHotels.map((hotel) => { const w = chicagoCity.setPrice(hotel, "weekend", today); return [
     hotel.name, hotel.category, hotel.area,
     chicagoCity.csvCell(hotel, "weekend", today) || "Check live rate", q18Party, w ? g18Sets.weekend.label : "", w?.any ? "2026-11-21" : "", chicagoPriceBasisFor(today),
     hotel.priceNote, hotel.familySetup, "2026-07-23", hotel.reviewSignal, hotel.parentCheck,
     `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(hotel.mapQuery)}`,
     `${page}#sources-checked`, `${page}#hotel-comparison`,
+    chicagoBasics[hotel.shortName].room, chicagoFeeText(hotel), chicagoBasics[hotel.shortName].parking,
     chicagoCity.csvCell(hotel, "christmas", today), chicagoCity.csvCell(hotel, "newYear", today), chicagoFactsRead[hotel.name]
   ]; });
   return hotelComparisonCsv(headings, rows);
@@ -1497,12 +1528,16 @@ function chicagoFamilyHotelPage(today = q18Today) {
             <summary style="cursor: pointer;">
               <span class="eyebrow" style="display: block;">${esc(hotel.category)}</span>
               <h3 class="hotel-card-title">${esc(hotel.name)}</h3>
-              <span style="display: block; margin-top: 6px;">${esc(hotel.area)}</span>
+              <span style="display: block; margin-top: 6px;">${esc(`${hotel.area} · ${chicagoBasics[hotel.shortName].tags}`)}</span>
               <span class="hotel-card-price">${summaryPrice(hotel)}</span>
             </summary>
             <dl class="hotel-facts">
-              <div><dt>Area</dt><dd>${esc(hotel.area)}</dd></div>
+              <div><dt>Room for 4</dt><dd>${esc(chicagoBasics[hotel.shortName].room)}</dd></div>
               <div><dt>${liveFour ? `Weekend price (family of 4, ${esc(g18Sets.weekend.label)})` : "Family price"}</dt><dd>${chicagoPriceCell(hotel)} · <a href="#chicago-price-basis">Price basis</a></dd></div>
+              <div><dt>Nightly hotel fee</dt><dd>${esc(chicagoFeeText(hotel))}</dd></div>
+              <div><dt>Parking a day</dt><dd>${esc(chicagoBasics[hotel.shortName].parking)}</dd></div>
+              <div><dt>Breakfast</dt><dd>${esc(chicagoBasics[hotel.shortName].breakfast)}</dd></div>
+              <div><dt>Pool</dt><dd>${esc(chicagoBasics[hotel.shortName].pool)}</dd></div>
               <div><dt>Map</dt><dd><a href="${googleMapsUrl(hotel.mapQuery)}">Open in Google Maps</a></dd></div>
             </dl>
             <section><h4>Why compare it</h4><ul>${hotel.strengths.map((item) => `<li>${esc(item)}</li>`).join("")}</ul></section>
@@ -1512,15 +1547,16 @@ function chicagoFamilyHotelPage(today = q18Today) {
           </details>`).join("\n");
 
   const rows = hotels.map((hotel, index) => ({ hotel, index, w: chicagoCity.setPrice(hotel, "weekend", today) })).sort((a, b) => (a.w?.any ? a.w.average : Infinity) - (b.w?.any ? b.w.average : Infinity)).map(({ hotel, index }) => `              <tr>
-                <td><a href="#chicago-hotel-${index + 1}">${esc(hotel.name).replaceAll("/", "/<wbr>")}</a></td>
-                <td>${chicagoCity.compactPriceCell(hotel, today)}</td>
-                <td>${esc(hotel.area)}</td>
+                <td><a href="#chicago-hotel-${index + 1}">${esc(hotel.shortName).replace("InterContinental", "Inter&shy;Continental")}</a><small>${esc(hotel.area)}</small></td>
+                <td>${chicagoCity.compactPriceCell(hotel, today)}<small>${esc(chicagoBasics[hotel.shortName].fee === null ? "No nightly fee listed" : `Nightly fee: ${chicagoFeeText(hotel).replace(" a night", "").toLowerCase()}`)}</small></td>
+                <td>${esc(chicagoBasics[hotel.shortName].room)}</td>
+                <td>${esc(chicagoBasics[hotel.shortName].parking)}</td>
               </tr>`).join("\n");
 
   const faqs = [
     ["What is the best family hotel in Chicago?", "There is no single best hotel for every family. Embassy Suites and Homewood solve different suite needs, Sable puts Navy Pier at the door, Swissotel has a purpose-built Kids Suite, InterContinental and Hilton Chicago answer different pool and location jobs, Hotel Zachary fits a Wrigley trip, and Four Seasons or Langham serve different luxury priorities."],
-    ["Which Chicago family hotels have an indoor pool?", "Embassy Suites Magnificent Mile, Homewood Suites Chicago-Downtown, InterContinental Magnificent Mile, Hilton Chicago, Four Seasons, and The Langham list indoor pools. Pool hours, closures, depth, crowding, and child rules can change. InterContinental's notice, rechecked November 5, 2026, still shows an elapsed August 10-September 16 project schedule without a year. Its completion, changing facilities, current hours and pass availability remain unconfirmed. Check directly before relying on it as a pool day."],
-    ["Do these Chicago hotel prices include taxes and fees?", liveFour ? `Not necessarily. For a family of 4 (${q18Party}), a normal weekend, ${g18Sets.weekend.label}, showed about ${dollars(priced[0].w.average)} a night (${priced[0].hotel.shortName}) to ${dollars(priced.at(-1).w.average)} a night (${priced.at(-1).hotel.shortName}) on Google Hotels for hotels priced both nights, seen ${chicagoSeenLong}${chicagoFaqGaps(hotels, today)}. Google does not show the room type or which taxes and fees are included, so treat them as estimates, not prices for a family suite or Kids Suite. Parking, destination charges, food and a second room may be extra. Price your exact dates, ages, room and full stay total before deciding.` : "No current family price is shown on this page. Parking, destination charges, food and a second room may be extra. Price your exact dates, ages, room and full stay total before deciding."]
+    ["Which Chicago family hotels have an indoor pool?", "Embassy Suites Magnificent Mile, Homewood Suites Chicago-Downtown, InterContinental Magnificent Mile, Hilton Chicago, Four Seasons, and The Langham list indoor pools. Pool hours, closures, depth, crowding, and child rules can change. InterContinental's pool page, read December 15, 2026, shows hours and no closure, but a notice about locker room work from August 10 to September 16, with no year, was still posted, so ask before you plan a pool day. Hotel Zachary says it has no pool, and Travelocity says Swissotel has none."],
+    ["Do these Chicago hotel prices include taxes and fees?", liveFour ? `Not necessarily. For a family of 4 (${q18Party}), a normal weekend, ${g18Sets.weekend.label}, showed about ${dollars(priced[0].w.average)} a night (${priced[0].hotel.shortName}) to ${dollars(priced.at(-1).w.average)} a night (${priced.at(-1).hotel.shortName}) on Google Hotels for hotels priced both nights, seen ${chicagoSeenLong}${chicagoFaqGaps(hotels, today)}. Google does not show the room type or which taxes and fees are included, so treat them as estimates, not prices for a family suite or Kids Suite. On Travelocity, ${chicagoFeeNames} list a nightly fee of about ${chicagoFeeRange}. Parking, food and a second room may be extra. Price your exact dates, ages, room and full stay total before deciding.` : "No current family price is shown on this page. Parking, nightly hotel fees, food and a second room may be extra. Price your exact dates, ages, room and full stay total before deciding."]
   ];
   const faqJson = {
     "@context": "https://schema.org",
@@ -1572,23 +1608,24 @@ ${chicagoCity.glance(hotels, [
           <li><span class="pick-chip">Kitchen</span> <span>${esc(pick(["Homewood", "Residence Inn"]))}</span></li>
           <li><span class="pick-chip">Suite and breakfast</span> <span>${esc(pick(["Embassy Suites"]))}: two-room suites</span></li>
           <li><span class="pick-chip">Kids' own room</span> <span>${esc(pick(["Swissotel"]))}: Kids Suite (may cost more than this)</span></li>
-          <li><span class="pick-chip">Indoor pool</span> <span>Embassy Suites, Homewood, Hilton Chicago, Four Seasons, Langham; InterContinental: pool access unconfirmed, so check</span></li>
+          <li><span class="pick-chip">Indoor pool</span> <span>Embassy Suites, Homewood, Hilton Chicago, Four Seasons, Langham, InterContinental (ask about locker rooms)</span></li>
           <li><span class="pick-chip">Navy Pier or Cubs</span> <span>${esc(pick(["Sable"]))} at Navy Pier; ${esc(pick(["Hotel Zachary"]))} by Wrigley Field</span></li>
         </ul>
-        <p class="price-basis"><strong>Main catch:</strong> Google names no room; suites may cost more. Extras: parking $60-$88/day where listed; Embassy Suites and Sable destination charges. Four Seasons, Langham standard rooms may not sleep 4.</p>
+        <p class="price-basis"><strong>Main catch:</strong> five hotels list a nightly fee of about ${chicagoFeeRange}: ${esc(chicagoFeeNames)}. Google does not say if its price includes it. Parking starts at ${chicagoParkRange} a day.</p>
       </section>
       <section class="band" id="hotel-comparison" data-glance-first>
         <div class="container">
           <div class="section-heading"><p class="eyebrow">Comparison</p><h2>Quick hotel comparison</h2></div>
-          <p class="review-label">${liveFour ? `Per night, family of 4 (${esc(q18Party)}), ${esc(g18Sets.weekend.label)}. Google Hotels, seen ${chicagoSeen}: estimates, not quotes; parking is separate.` : "No current family price shown: check live rates."} <a href="#chicago-price-basis">Price basis</a> · <a href="#chicago-hotel-cards">Live rates in each hotel card</a> · <a href="./chicago-with-kids.html">Compare stay areas</a>.</p>
+          <p class="review-label">${liveFour ? `Per night, family of 4 (${esc(q18Party)}), ${esc(g18Sets.weekend.label)}. Google Hotels, seen ${chicagoSeen}: estimates, not quotes.` : "No current family price shown: check live rates."} <a href="#chicago-price-basis">Price basis</a> · <a href="#chicago-hotel-cards">Live rates in each hotel card</a> · <a href="./chicago-with-kids.html">Compare stay areas</a>.</p>
           <div class="comparison-scroll" role="region" aria-label="Chicago hotel comparison" tabindex="0">
-            <table class="comparison-table hotel-comparison hotel-compare-compact">
-              <thead><tr><th>Hotel</th><th>Weekend price (family of 4)</th><th>Area</th></tr></thead>
+            <table class="comparison-table hotel-comparison chi-compare">
+              <thead><tr><th>Hotel</th><th>Weekend price (family of 4)</th><th>Room for 4</th><th>Parking a day</th></tr></thead>
               <tbody>
 ${rows}
               </tbody>
             </table>
           </div>
+          <p class="review-label chi-table-note">Google does not say if its price includes the nightly fee. "No nightly fee listed" means we saw none, so ask. Parking, breakfast, sources and dates are in each hotel card.</p>
           <details id="chicago-price-basis" class="review-label" style="scroll-margin-top: 80px"><summary>Full price basis</summary><p><strong>Price basis:</strong> ${esc(chicagoPriceBasis)}</p></details>
           <details><summary>Spreadsheet copy</summary><p><a href="../downloads/chicago-family-hotels.csv" download>Download the ten-hotel comparison (.csv)</a>. Same Google prices, dates, party and price limits as this page.</p></details>
         </div>
@@ -1608,14 +1645,14 @@ ${faqs.map(([question, answer]) => `          <details class="detail-card hotel-
       </section>
       <section class="container page-section source-section" id="sources-checked">
         <div class="section-heading"><p class="eyebrow">Sources checked</p><h2>How the hotel information was checked</h2></div>
-        <p>Hotel facts: official pages re-read November 5, 2026, four hotels again December 8, 2026 (each card says what is older). Review themes sampled July 23, 2026. ${liveFour ? `Prices: Google Hotels listing prices for a family of 4, seen ${chicagoSeenLong}, not quotes.` : "No current family price shown."}</p>
+        <p>Hotel facts: hotel pages and booking-site listings read November 5 to December 15, 2026; a few are stored copies from October (each card gives its dates). Review themes sampled July 23, 2026. ${liveFour ? `Prices: Google Hotels listing prices for a family of 4, seen ${chicagoSeenLong}, not quotes.` : "No current family price shown."}</p>
         <details class="detail-card hotel-card"><summary><strong class="hotel-card-title">Method and all sources</strong></summary>
-        <p>Room and amenity facts come from official property pages. Online-review notes paraphrase a small directional sample from public booking and review sites; they are not representative ratings or firsthand stays. ${liveFour ? "Nightly prices are Google Hotels listing prices for a family of 4 on dated nights, not booking quotes; each one comes off this page a week before its date." : `No current family price is shown: the Google Hotels prices seen ${chicagoSeenLong} were for dates now less than a week away or past.`}</p>
+        <p>Amenity facts come from official hotel pages. Headcount per room comes from the hotel page where it says so, otherwise from Travelocity; nightly fees, and some breakfast and parking prices, come from Travelocity and may or may not include tax. Online-review notes paraphrase a small directional sample from public booking and review sites; they are not representative ratings or firsthand stays. ${liveFour ? "Nightly prices are Google Hotels listing prices for a family of 4 on dated nights, not booking quotes; each one comes off this page a week before its date." : `No current family price is shown: the Google Hotels prices seen ${chicagoSeenLong} were for dates now less than a week away or past.`}</p>
         <ul class="source-list">
 ${chicagoHotelSources.map(([label, href]) => `          <li><a href="${esc(href)}">${esc(label)}</a></li>`).join("\n")}
           <li><a href="https://commons.wikimedia.org/wiki/File:Millennium_park,chicago.JPG">Chicago photo source and attribution</a> by Behnazkhazai; <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0 license</a></li>
           <li>Public Expedia, Booking.com, Tripadvisor, Hotels.com, KAYAK, Hilton, Marriott, IHG, Swissotel, Four Seasons, and Langham review pages checked July 23, 2026; exact URLs and evidence limits are recorded in the evidence pack.</li>
-          <li>Official hotel facts re-read November 5, 2026 (docs/research/chicago-hotel-facts-2026-11-05.md in github.com/agarg21/family-tripwise).</li>
+          <li>Official hotel facts re-read November 5, 2026 and December 15, 2026 (docs/research/chicago-hotel-facts-2026-11-05.md and chicago-hotel-rooms-fees-2026-12-15.md in github.com/agarg21/family-tripwise).</li>
           <li>Google Hotels listing prices for 2 adults and kids 5 and 8, two 1-night searches per weekend, seen ${chicagoSeenLong} via DataForSEO (receipts docs/research/dataforseo-g18-chicago-a to i-2026-11-21.json in github.com/agarg21/family-tripwise).</li>
         </ul>
         </details>

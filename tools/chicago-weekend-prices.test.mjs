@@ -64,8 +64,30 @@ test("holiday tables leave a week before arrival", () => {
 });
 
 test("re-read corrections stay on the page", () => {
-  assert.match(page, /Lake-View Room for 2 adults, or 2 adults and 1 child/);
+  assert.match(page, /Standard Lake-View Room: 2 adults \+ 1 child/);
   assert.match(page, /Deluxe and Premier rooms for three guests/);
-  assert.match(page, /daily mandatory destination charge \(amount not stated\) includes a \$10 food and drink credit/);
+  assert.match(page, /daily destination charge includes a \$10 food and drink credit/);
   assert.match(page, /cribs as not available/);
+});
+
+// G13 (2026-12-15): fees are a booking site's, so "none listed" never reads as "no fee", and the answer box names every hotel with one.
+test("room for 4, nightly fee and parking agree between table, cards, answer box and download", () => {
+  const fees = { "Embassy Suites": 29, "Hilton Chicago": 29, InterContinental: 35, Swissotel: 35, Sable: 34 };
+  const table = page.match(/<table class="comparison-table hotel-comparison chi-compare">[\s\S]*?<\/table>/)[0].replaceAll("&shy;", "");
+  const csv = pages.chicagoHotelComparisonCsv();
+  for (const hotel of pages.hotelCatalog.chicago) {
+    const row = table.split("<tr>").find((part) => part.includes(`>${hotel.shortName}</a>`));
+    const card = page.split('<details class="detail-card hotel-card" id="chicago-hotel-').find((part) => part.includes(`<h3 class="hotel-card-title">${hotel.name}</h3>`));
+    const line = csv.split("\n").find((part) => part.startsWith(`"${hotel.name}"`));
+    const fee = fees[hotel.shortName];
+    assert.ok(row.includes(fee ? `Nightly fee: about $${fee}<` : "No nightly fee listed"), hotel.shortName);
+    assert.ok(card.includes(fee ? `<dd>About $${fee} a night</dd>` : "<dd>None listed</dd>"), hotel.shortName);
+    assert.ok(line.includes(fee ? `"About $${fee} a night"` : `"None listed"`), hotel.shortName);
+    const room = card.match(/<dt>Room for 4<\/dt><dd>([^<]+)/)[1], parking = card.match(/<dt>Parking a day<\/dt><dd>([^<]+)/)[1];
+    for (const part of [row, line]) assert.ok(part.includes(room) && part.includes(parking), hotel.shortName);
+  }
+  const answer = page.match(/<section id="chicago-hotel-answer"[\s\S]*?<\/section>/)[0];
+  assert.match(answer, /five hotels list a nightly fee of about \$29–\$35/);
+  for (const name of Object.keys(fees)) assert.ok(answer.match(/Main catch[\s\S]*/)[0].includes(name), name);
+  assert.match(page, /"No nightly fee listed" means we saw none, so ask/);
 });

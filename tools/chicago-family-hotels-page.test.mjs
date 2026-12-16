@@ -34,7 +34,7 @@ test("portable Chicago comparison retains the same records, dated samples and ca
   const rows = csv.trimEnd().split("\n").map((line) => [...line.matchAll(/"((?:[^"]|"")*)"(?:,|$)/g)].map((match) => match[1].replaceAll('""', '"')));
   assert.equal(csv, pages.chicagoHotelComparisonCsv());
   assert.equal(rows.length, 11);
-  assert.ok(rows.every((row) => row.length === 17 + holidayColumns));
+  assert.ok(rows.every((row) => row.length === 20 + holidayColumns));
   assert.deepEqual(rows.slice(1).map((row) => row[0]), expected.map((hotel) => hotel.name));
   // G18 (D39): weekend price, party, weekend, seen date; Christmas, New Year and facts-read columns follow.
   for (const [index, row] of rows.slice(1).entries()) {
@@ -49,15 +49,14 @@ test("portable Chicago comparison retains the same records, dated samples and ca
     assert.equal(row[13], `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(hotel.mapQuery)}`);
     assert.equal(row[14], "https://familytripwise.com/where-to-stay/chicago-family-hotels.html#sources-checked");
     assert.equal(row[15], "https://familytripwise.com/where-to-stay/chicago-family-hotels.html#hotel-comparison");
-    assert.match(row.at(-1), /November|Nov 5, 2026/); // official facts date, not the price date
+    assert.match(row.at(-1), /(?:Nov|Dec) \d+(?:, 2026)?/); // official facts date, not the price date
     assert.ok(row.every((cell) => !/^\s*[=+\-@]/.test(cell)));
   }
   assert.match(rows[1][3], /^≈ \$283 per night \(Fri \$249, Sat \$317/);
   assert.match(rows[10][3], /^No price shown on Nov 21/); // Langham: no family-of-4 listing either night on Nov 21
   assert.equal(rows[10][6], "");
   assert.equal(rows[1][6], "2026-11-21");
-  assert.match(rows[6][9], /Notice rechecked November 5, 2026/);
-  assert.match(rows[6][9], /completion and current access are unconfirmed/);
+  assert.match(rows[6][9], /locker room work from August 10 to September 16, with no year, was still on its Happenings page on December 15, 2026/);
   assert.match(rows[6][9], /7am-10pm.*5am-10pm/);
   assert.match(rows[5][8], /not a Kids Suite quote/);
   const html = readFileSync(pagePath, "utf8");
@@ -101,21 +100,18 @@ test("publishes one canonical ten-hotel Chicago comparison", () => {
     assert.ok(!html.includes(range), `retired price band still shown ${range}`);
   }
   assert.match(html, /<section id="chicago-budget-glance"[\s\S]*?From ≈ \$229<\/strong> Kitchens and breakfast suites <small>\(Homewood, 2 nights ≈ \$457; group up to \$283 a night\)/);
-  assert.match(html, /InterContinental: pool access unconfirmed, so check/);
-  assert.match(html, /Hotel facts: official pages re-read November 5, 2026/);
-  assert.match(html, /Notice rechecked November 5, 2026/);
-  assert.match(html, /notice omits the year/);
-  assert.match(html, /published window has passed, but completion and current access are unconfirmed/);
-  assert.match(html, /relocated pool movies, not verified conditions today/);
-  assert.match(html, /7am-10pm on the pool page versus 5am-10pm on amenities/);
+  assert.match(html, /InterContinental \(ask about locker rooms\)/);
+  assert.match(html, /Hotel facts: hotel pages and booking-site listings read November 5 to December 15, 2026/);
+  assert.match(html, /locker room work from August 10 to September 16, with no year, was still on its Happenings page on December 15, 2026/);
+  assert.match(html, /7am-10pm on the pool page, 5am-10pm on amenities/);
   assert.doesNotMatch(html, /locker rooms are unavailable|Occasional daytime construction may continue/);
   assert.doesNotMatch(html, /August 10-12 closure|scheduled to reopen after August 12|checked August 13/);
-  assert.match(html, /Kids Suite page, re-read December 8, 2026, lists an 8th-floor play room for hotel guests/);
-  assert.match(html, /rooms page, read December 8, 2026, lists two-room suites with a separate living room, a king or two double beds/);
-  assert.match(html, /amenities list, read December 8, 2026, names no pool/);
+  assert.match(html, /Kids Suite is an 8th-floor play room for hotel guests, listed as open daily 9 a\.m\. to 6 p\.m\. on December 8, 2026/);
+  assert.match(html, /two-room suites with a separate living room, a king or two double beds/);
+  assert.match(html, /amenities list names no pool/);
   assert.match(html, /added fees for children 6 and older in Club rooms and suites/);
-  assert.doesNotMatch(html, /In July the hotel had no pool|exact bedding last read July 23/);
-  assert.match(html, /still says the Kids Suite is suspended, so ask/);
+  assert.doesNotMatch(html, /In July|last read July|exact bedding last read July 23/);
+  assert.match(html, /older overview page still says it is suspended, so ask/);
   assert.match(html, /The Google price is not a specialty-layout quote/);
   assert.match(html, /The Google price is not a Kids Suite quote/);
   assert.doesNotMatch(html, /current public example was about \$308|recent standard-room example was about \$235/);
@@ -145,7 +141,7 @@ test("keeps visible FAQ and schema aligned", () => {
     assert.ok(visible.includes(`<h3 class="hotel-card-title">${question}</h3>`), `FAQ is not visible: ${question}`);
   }
   const poolAnswer = faq.mainEntity.find((item) => item.name.includes("indoor pool")).acceptedAnswer.text;
-  assert.match(poolAnswer, /completion, changing facilities, current hours and pass availability remain unconfirmed/);
+  assert.match(poolAnswer, /with no year, was still posted, so ask before you plan a pool day/);
   assert.ok(visible.includes(poolAnswer), "pool FAQ text matches schema");
   const priceAnswer = faq.mainEntity.find((item) => item.name.includes("taxes and fees")).acceptedAnswer.text;
   assert.match(priceAnswer, /treat them as estimates, not prices for a family suite or Kids Suite/);
