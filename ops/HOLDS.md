@@ -3,6 +3,7 @@ Format: `- <act-from date ET or "owner"> | <what; unblock>`. One line per subjec
 Each run: `node tools/holds-due.mjs` prints only the lines due today (read those, not the whole file). When a hold is done, delete its line; when it moves, change its date. Owner lines belong to an owner session.
 
 - 2026-11-28 | Colorado/Utah manual re-reads (Vail childcare, Keystone + Heavenly hours, Copper tubing/tickets, Crested Butte basecamp, Snowbird tickets) ride the weekly resort-facts artifact (G19). Alta tickets unread; Alta opening chip neutral.
+- 2026-12-31 | LV teens (586d1446): after Dec 31 drop "Until Dec 31, 2026" Neon $75 and "Before January 1" $198; Bellagio holiday display ends Jan 2; X-Scream closure re-read. LV hotels: Tahiti Village pool line (blocks deploys from Jan 2).
 - 2026-11-28 | Jackson Hole: parking $ is last winter's; Kids on Snow drops Dec 13.
 - 2026-11-28 | G19 West (Nov 24 list: Timberline, Mt Bachelor, Telluride, Bogus Basin, Winter Park, Kirkwood, Northstar, Stevens Pass): hours/tickets/tubing/parking $ re-quote from the weekly resort-facts artifact; Stevens Pass night skiing + Nordic Center dates still TBD (hours page read Dec 15, 6d49a9ed): re-read from Dec 22.
 - 2026-12-09 | Atlantis Holiday Savings (read Dec 9: book by Dec 17, up to 30% off 4+ nights, $250-$500 credit, blackout Dec 28-Jan 2; no price; Dec 11 flag: offer gone from the specials index, unverified). If O56 yes before Dec 17: re-read /offers/holiday-savings from Dec 16, rebuild; moot after Dec 17.
