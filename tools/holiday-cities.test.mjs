@@ -89,13 +89,14 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   // Dec 14 read stay fresh to their last day; Wekiva's Nov 26 lines leave with its card after Dec 21; the Magic Show (Dec 6) ends Jan 2;
   // LEGOLAND Florida's $69 offer (read Dec 7) hides after Jan 3.
   const dec21 = holidayCityPage("orlando", data, "2026-12-21").match(/<main[\s\S]*<\/main>/)[0];
-  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$10", "$11", "$124", "$128", "$129", "$136", "$140", "$15", "$16", "$19.99", "$200", "$26.99", "$266,", "$276", "$280", "$3", "$30.99", "$33", "$33.", "$35", "$35,", "$36.99", "$360", "$38", "$44", "$49", "$49.99", "$5", "$51", "$516", "$55", "$69", "$69.99", "$7", "$85", "$89.99"]);
+  // Dec 16: EPCOT ($816, $204, $11.99), ice! ($107 to $165 and its ticket prices) and Universal's 3-day ticket ($297, $1,188) joined.
+  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$107", "$11", "$11.99", "$124", "$128", "$129", "$136", "$140", "$15", "$16", "$165", "$19.99", "$200", "$204", "$22.22", "$26.99", "$266,", "$276", "$280", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$35", "$35,", "$36.22", "$36.99", "$360", "$38", "$396", "$44", "$46.22", "$49", "$49.99", "$5", "$51", "$516", "$55", "$69", "$69.99", "$7", "$816", "$85", "$89.99"]);
   // Wekiva Island: the admission fee has no stated unit, so it stays in Ticket details and the figure says Check live.
   const wek = holidayCityPage("orlando", data, "2026-11-26");
   assert.match(wek, /\$5 admission fee but doesn&#39;t say if it is per person or per car/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-12-22"), /wekiva/);
-  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$10", "$124", "$128", "$129", "$136", "$140", "$15", "$19.99", "$200", "$266,", "$276", "$280", "$3", "$30.99", "$33", "$33.", "$35", "$35,", "$360", "$38", "$44", "$49", "$49.99", "$51", "$516", "$55", "$69", "$69.99", "$7", "$85", "$89.99"]);
-  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$124", "$128", "$129", "$136", "$140", "$19.99", "$266,", "$276", "$280", "$3", "$30.99", "$33", "$33.", "$35", "$35,", "$38", "$44", "$49", "$51", "$516", "$55", "$69", "$69.99"]);
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$107", "$11.99", "$124", "$128", "$129", "$136", "$140", "$15", "$165", "$19.99", "$200", "$204", "$22.22", "$266,", "$276", "$280", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$35", "$35,", "$36.22", "$360", "$38", "$396", "$44", "$46.22", "$49", "$49.99", "$51", "$516", "$55", "$69", "$69.99", "$7", "$816", "$85", "$89.99"]);
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$1,188", "$107", "$124", "$128", "$129", "$136", "$140", "$165", "$19.99", "$22.22", "$266,", "$276", "$280", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$35", "$35,", "$36.22", "$38", "$396", "$44", "$46.22", "$49", "$51", "$516", "$55", "$69", "$69.99"]);
   // Jan 4 (SeaWorld's last event day): SeaWorld (tickets Dec 15, Dinner with Santa Dec 13).
   assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-04").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$128", "$19.99", "$280", "$44", "$69.99"]);
   // Jan 5 on: no priced outing is open (the lantern festival is paused while the zoo is shut by flooding).
@@ -145,7 +146,7 @@ test("San Antonio: family ranges follow their published prices and stale reads h
   assert.match(holidayCityPage("san-antonio", data, "2027-01-02"), /From ≈ \$140<small>[^<]*price checked Dec 15/);
   // Third-party prices sit beside "Check live" only while fresh; older reads hide on their own clocks; no holiday wording lingers.
   const on = (d) => holidayCityPage("san-antonio", data, d);
-  assert.match(on("2026-12-26"), /Check live<small>from \$18 a ticket, per a news report/);
+  assert.match(on("2026-12-26"), /Check live<small><b class="holiday-outside">from \$18<\/b> a ticket, per a news report/);
   assert.doesNotMatch(on("2026-12-27"), /\$18\b/);
   assert.match(on("2026-12-19"), /\$42 lowest seat/);
   assert.doesNotMatch(on("2026-12-20"), /\$42 lowest seat|\$168/);
@@ -842,7 +843,7 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(orlDay, /Not on:<\/strong> <a href="#crayola-christmas">[^\n]*#holiday-magic-show[^\n]*\(no show listed\)[^\n]*#frontyard/);
   // Outings over by Dec 23 are not listed; SeaWorld and Universal post no Dec 24-25 hours, the ballet no Christmas Day answer.
   assert.doesNotMatch(orlDays("2026-12-15"), /#mickeys-party|#lake-eola"/);
-  assert.match(orlDay, /We couldn&#39;t confirm holiday hours, so check each calendar:<\/strong> [^\n]*#universal-holidays[^\n]*#seaworld-christmas/);
+  assert.match(orlDay, /We couldn&#39;t confirm holiday hours, so check each calendar:<\/strong> [^\n]*#seaworld-christmas[^\n]*#universal-holidays/);
   assert.doesNotMatch(orlDay, /No Christmas Day hours posted/);
   assert.equal(orlDays("2026-12-26"), "");
   const orlAfter = holidayCityPage("orlando", data, "2026-12-26");
@@ -1058,6 +1059,23 @@ test("cost_steps change the skating card as value sessions end (Hotel del read D
   assert.ok(validateHolidayCity(bad).some((x) => /cost_steps\[0\] cost range/.test(x)));
 });
 
+test("Orlando Dec 16: EPCOT card, news-site prices for EPCOT and ice! stay out of the range, Universal shows its 3-day ticket", () => {
+  const page = (d) => holidayCityPage("orlando", undefined, d).replaceAll("&nbsp;", " ");
+  const card = (d, id) => page(d).match(new RegExp(`<article id="${id}"[\\s\\S]*?</article>`))?.[0] ?? "";
+  const o = Object.fromEntries(data.cities.orlando.events.map((ev) => [ev.id, ev]));
+  assert.ok(o["epcot-festival"].outside_price.includes(`$${4 * 204}`));
+  assert.ok(o["ice-gaylord"].outside_price.includes(`$${Math.round(2 * 31.22 + 2 * 22.22)} to $${Math.round(2 * 46.22 + 2 * 36.22)}`));
+  assert.ok(o["universal-holidays"].cost_label.includes((4 * 297).toLocaleString("en-US")));
+  assert.match(page("2026-12-16"), /≈ \$106 to \$360/);
+  assert.match(card("2026-12-16", "epcot-festival"), /Check live<\/strong><span class="holiday-outside-line">: <b class="holiday-outside">up to ≈ \$816 for 4<\/b> before tax[\s\S]*Meet Santa at CommuniCore Hall/);
+  assert.doesNotMatch(card("2026-12-25", "epcot-festival"), /Meet Santa/);
+  assert.equal(card("2026-12-31", "epcot-festival"), "");
+  assert.doesNotMatch(page("2026-12-31").match(/<main[\s\S]*<\/main>/)[0], /EPCOT Festival|Not counted: [^<]*EPCOT/);
+  // The big multi-day Universal price lists with the unpriced outings, not above the $106 one.
+  const order = [...page("2026-12-16").matchAll(/<article id="([^"]+)"/g)].map((m) => m[1]);
+  assert.ok(order.indexOf("universal-holidays") > order.indexOf("seaworld-christmas"));
+});
+
 test("Orlando Now Snowing rides and Gaylord parking keep their Dec 15 re-read prices to the season's end", () => {
   const card = (html, id) => html.match(new RegExp(`<article id="${id}"[\\s\\S]*?</article>`))[0];
   for (const d of ["2026-12-06", "2027-01-03"]) {
@@ -1236,7 +1254,7 @@ test("Boston Dec 14-15 reads: free and priced outings, Christmas days by day, pa
   assert.match(answer, /≈ \$20 to \$153/);
   assert.match(answer, /Open Christmas Day:<\/strong> <a href="#la-salette">/);
   // A news report's ZooLights price is labelled and stays out of the family range.
-  assert.match(card("zoolights", "2026-12-16"), /Check live<small>[^<]*per WBUR/);
+  assert.match(card("zoolights", "2026-12-16"), /Check live<small><b class="holiday-outside">≈ \$80 for 4<\/b>, per WBUR/);
   assert.equal(by.zoolights.cost_low, undefined);
   const section = page("2026-12-16").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)[0];
   const [eve, day] = section.split("<h3>Christmas Day, Fri Dec 25</h3>");

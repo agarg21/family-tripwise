@@ -31,6 +31,7 @@ export function validateHolidayCity(city) {
   for (const ev of city.events) {
     for (const key of ["id", "name", "place", "dates", "cost_note", "extra", "watch"]) if (!ev[key]) errors.push(`${ev.id}: missing ${key}`);
     for (const key of ["start_on", "end_on", "observed_on"]) if (!ISO.test(ev[key] ?? "")) errors.push(`${ev.id}: bad ${key}`);
+    if (/\$\d/.test(ev.cost_label ?? "") && ageDays(priceReadOn(ev), ev.end_on) > MAX_PRICE_AGE_DAYS) errors.push(`${ev.id}: cost_label holds a price that goes stale before end_on`);
     if (!ev.kids?.length) errors.push(`${ev.id}: kid lines`);
     if (priced(ev) && !(ev.cost_high >= ev.cost_low)) errors.push(`${ev.id}: cost range`);
     if (!ev.sources?.length) errors.push(`${ev.id}: sources`);
@@ -108,7 +109,8 @@ const paidCard = (ev, today) => priced(ev) && fresh(ev, today) && !soldOut(ev, t
 // page from that day until an operator re-reads the venue's notice and removes the field; a dated news line says why.
 const isPaused = (ev, today) => Boolean(ev.paused && today >= ev.paused.from);
 export const openEvents = (city, today = easternDate()) => {
-  const rank = (ev) => (soldOut(ev, today) ? 5 : ev.free ? 0 : ev.free_with ? 1 : ev.rank_after_free ? 2.5 : ev.cost_label ? 2 : paidCard(ev, today) ? 3 : 4);
+  // rank: an event-level override (4 = with the "Check live" outings), for a label that holds a big multi-day price.
+  const rank = (ev) => (soldOut(ev, today) ? 5 : ev.rank ?? (ev.free ? 0 : ev.free_with ? 1 : ev.rank_after_free ? 2.5 : ev.cost_label ? 2 : paidCard(ev, today) ? 3 : 4));
   return city.events.filter((ev) => today <= ev.end_on && !isPaused(ev, today)).map((ev) => stepped(ev, today)).sort((a, b) => rank(a) - rank(b) || (rank(a) === 3 ? a.cost_low - b.cost_low : 0) || a.start_on.localeCompare(b.start_on));
 };
 
@@ -121,19 +123,21 @@ function costCell(ev, today) {
   if (ev.free) return `Free${ev.free_note ? `<small>${e(ev.free_note)}</small>` : ""}`;
   if (ev.free_with) return `${e(ev.free_with)}${paidCard(ev, today) ? `<small>rentals ${range(ev)}</small>` : ""}`;
   if (ev.cost_label) return e(ev.cost_label);
-  return paidCard(ev, today) ? `<span class="holiday-nowrap">${range(ev)}</span>${ev.table_cost_note ? `<small>${e(dated(ev.table_cost_note, today))}</small>` : ""}` : `Check live${outsidePrice(ev, today) ? `<small>${e(outsidePrice(ev, today))}</small>` : ""}`;
+  return paidCard(ev, today) ? `<span class="holiday-nowrap">${range(ev)}</span>${ev.table_cost_note ? `<small>${e(dated(ev.table_cost_note, today))}</small>` : ""}` : `Check live${outsidePrice(ev, today) ? `<small>${outsideHtml(ev, today)}</small>` : ""}`;
 }
 // outside_price: a price only a third party lists (named in the text itself), shown beside "Check live" while that read is fresh.
 // It never enters the family-of-4 range.
 function outsidePrice(ev, today) { return !priced(ev) && ev.outside_price && fresh(ev, today) ? ev.outside_price : ""; }
+// The dollar amount is the readable part of an outside price; its source and date stay small.
+const outsideHtml = (ev, today) => e(outsidePrice(ev, today)).replace(/^[^$]*\$[\d,]+(?: to \$[\d,]+)?(?: for 4)?/, (m) => `<b class="holiday-outside">${m}</b>`);
 function figure(ev, today) {
   const checked = ev.cost_read ?? `price checked ${short(priceReadOn(ev))}`;
   if (soldOut(ev, today)) return `<p class="holiday-figure holiday-figure-text">Sold out<small>${e(ev.sold_out.note)}</small></p>`;
   if (ev.free) return `<p class="holiday-figure">Free<small>${ev.free_note ? `${e(ev.free_note)}; ` : ""}checked ${short(ev.observed_on)}</small></p>`;
   if (ev.free_with) return `<p class="holiday-figure holiday-figure-text">${e(ev.free_with)}<small>${paidCard(ev, today) ? `4 rentals ${range(ev)}, estimate, ${checked}` : "check live for rental prices"}</small></p>`;
-  if (ev.cost_label) return `<p class="holiday-figure holiday-figure-text">${e(ev.cost_label)}<small>checked ${short(ev.observed_on)}</small></p>`;
+  if (ev.cost_label) return `<p class="holiday-figure holiday-figure-text">${e(ev.cost_label)}<small>checked ${short(priceReadOn(ev))}</small></p>`;
   if (paidCard(ev, today)) return `<p class="holiday-figure">${range(ev)}<small>tickets for 4, estimate${ev.cost_basis ? `; ${e(ev.cost_basis)}` : " from published prices"}, ${checked}</small></p>`;
-  if (outsidePrice(ev, today)) return `<p class="holiday-figure holiday-figure-text">Check live<small>${e(outsidePrice(ev, today))}; the official pages we read showed no price</small></p>`;
+  if (outsidePrice(ev, today)) return `<p class="holiday-figure holiday-figure-text">Check live<small>${outsideHtml(ev, today)}; the official pages we read showed no price</small></p>`;
   // figure_note_priced: a short pointer to dated price text in the card details (cost_priced), shown only while that text shows.
   if (!priced(ev) && ev.figure_note_priced && dated(ev.cost_priced, today) && fresh(ev, today)) return `<p class="holiday-figure holiday-figure-text">Check live<small>${e(ev.figure_note_priced)}</small></p>`;
   return `<p class="holiday-figure holiday-figure-text">Check live<small>${priced(ev) ? (ev.price_until && today > ev.price_until ? `the sale price we read on ${short(priceReadOn(ev))} showed only to ${short(ev.price_until)}; it may have ended` : `our last price check, ${short(priceReadOn(ev))}, is too old to show`) : `we couldn't read a price on ${short(ev.price_read_on ?? ev.observed_on)}`}</small></p>`;
@@ -152,7 +156,7 @@ function glanceCost(ev, today) {
   if (ev.free) return `<strong>Free</strong>${note(ev.free_note)}`;
   if (ev.free_with) return `<strong>${e(ev.free_with)}</strong>`;
   if (ev.cost_label) return `<strong>${e(ev.cost_label)}</strong>`;
-  return paidCard(ev, today) ? `<strong>${range(ev)} for 4, estimate</strong>${note(ev.table_cost_note && dated(ev.table_cost_note, today))}` : "<strong>Check live</strong>";
+  return paidCard(ev, today) ? `<strong>${range(ev)} for 4, estimate</strong>${note(ev.table_cost_note && dated(ev.table_cost_note, today))}` : `<strong>Check live</strong>${outsidePrice(ev, today) ? `<span class="holiday-outside-line">: ${outsideHtml(ev, today)}</span>` : ""}`;
 }
 function card(ev, today, compact = false) {
   const isFresh = fresh(ev, today);
@@ -172,7 +176,7 @@ function card(ev, today, compact = false) {
             <p><strong>${e(ev.extra_label ?? "Costs extra")}:</strong> ${e(fresh({ observed_on: ev.extra_observed_on ?? ev.observed_on }, today) ? dated(ev.extra, today) : ev.extra_stale ?? dated(ev.extra, today))}</p>`;
   // compact (city.compact_cards, R1 #12): the card opens from a one-line row (name, cost, dates); nothing is dropped.
   if (compact) return `          <article id="${e(ev.id)}" class="holiday-card holiday-card-compact">
-            <details><summary><h3>${e(ev.name)}</h3><span class="holiday-card-glance">${glanceCost(ev, today)} · ${whenText(ev, today)}</span></summary>
+            <details><summary><h3>${e(ev.name)}</h3><span class="holiday-card-glance">${glanceCost(ev, today)}${!soldOut(ev, today) && !ev.free && !ev.free_with && !ev.cost_label && outsidePrice(ev, today) ? "<br>" : " · "}${whenText(ev, today)}</span></summary>
             ${body}
             ${details}
             </details>
@@ -264,7 +268,7 @@ function christmasDaysSection(city, events, today, link) {
   if (block.by_day) {
     const costOn = (it, iso) => {
       const ev = stepped(city.events.find((x) => x.id === it.id), iso);
-      return ev.free ? " Free." : paidCard(ev, today) && paidCard(ev, iso) ? ` <span class="holiday-nowrap">${range(ev)} for&nbsp;4.</span>` : "";
+      return ev.free ? " Free." : paidCard(ev, today) && paidCard(ev, iso) ? ` <span class="holiday-nowrap">${range(ev)} for&nbsp;4.</span>` : !soldOut(ev, iso) && outsidePrice(ev, today) && outsidePrice(ev, iso) ? ` ${e(outsidePrice(ev, today)).replace(/^[a-z]/, (c) => c.toUpperCase()).replace("≈ $", "≈&nbsp;$")}.` : "";
     };
     const dayCard = (name, iso, on, off, text, offText) => `
           <div class="holiday-card"><h3>${name}, ${e(day(iso))}</h3>
@@ -283,7 +287,7 @@ function christmasDaysSection(city, events, today, link) {
 ${gapList ? `        <ul class="holiday-picks">
           ${block.by_day_note ? `<li>${e(block.by_day_note)}</li>` : ""}${noHours.length ? `<li><strong>${e(block.unread_label ?? "No holiday hours posted")}:</strong> ${noHours.map(unknownLink).join(", ")}</li>` : ""}${dayOnly.length ? `<li><strong>No Christmas Day hours posted:</strong> ${dayOnly.map(unknownLink).join(", ")}</li>` : ""}
         </ul>
-` : ""}        <p class="holiday-note">${!gapList && block.by_day_note ? `${e(block.by_day_note)} ` : ""}${!gapList && noHours.length ? `No holiday hours posted: ${noHours.map(unknownLink).join(", ")}. ` : ""}From the organizers' pages, read ${readSpan}; costs are estimates from each card. Holiday hours change, so check the day before.</p>
+` : ""}        <p class="holiday-note">${!gapList && block.by_day_note ? `${e(block.by_day_note)} ` : ""}${!gapList && noHours.length ? `No holiday hours posted: ${noHours.map(unknownLink).join(", ")}. ` : ""}From the organizers' pages, read ${readSpan}; costs are estimates from each card${[...eveItems, ...openDay].some((it) => outsidePrice(open.get(it.id), today)) ? ", some from news sites or guides, as named" : ""}. Holiday hours change, so check the day before.</p>
       </section>
 `;
   }

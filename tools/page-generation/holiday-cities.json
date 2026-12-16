@@ -1341,12 +1341,17 @@
       "party": "2 adults + 2 kids, ages 4 and 8",
       "answer_note": [
         {
-          "text": "estimate; most are starting prices; tax, parking extra. No price read for: Universal, ice!, some others.",
+          "text": "estimate; most are starting prices; tax, parking extra. Not counted: Universal, EPCOT, ice! and a few more.",
           "until": "2026-12-27"
         },
         {
-          "text": "estimate; most are starting prices; tax, parking extra. No price read for Universal or ice!",
+          "text": "estimate; most are starting prices; tax, parking extra. Not counted: Universal, EPCOT and ice!",
           "from": "2026-12-28",
+          "until": "2026-12-30"
+        },
+        {
+          "text": "estimate; most are starting prices; tax, parking extra. Not counted: Universal and ice!",
+          "from": "2026-12-31",
           "until": "2027-01-03"
         },
         {
@@ -1497,6 +1502,35 @@
           "why": "Indoor crafts and a scavenger hunt, no late night, and handy if it rains."
         },
         {
+          "label": "Disney, with Mickey's party sold out",
+          "ids": [
+            "epcot-festival"
+          ],
+          "why": "A 4:45 p.m. Christmas show and Santa through Dec 24. EPCOT day tickets: up to ≈ $816 for 4 before tax, Dec 24 to 30, per independent news sites.",
+          "from": "2026-12-03",
+          "until": "2026-12-22"
+        },
+        {
+          "label": "Disney at Christmas",
+          "ids": [
+            "epcot-festival"
+          ],
+          "why": [
+            {
+              "text": "A 4:45 p.m. Christmas show and Santa through Dec 24.",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "A 4:45 p.m. Christmas show.",
+              "from": "2026-12-25",
+              "until": "2026-12-30"
+            },
+            "EPCOT day tickets: up to ≈ $816 for 4 before tax, Dec 24 to 30, per independent news sites."
+          ],
+          "from": "2026-12-23",
+          "until": "2026-12-30"
+        },
+        {
           "label": "Keeping tickets at zero",
           "ids": [
             "lake-eola",
@@ -1559,6 +1593,13 @@
             "dec25": "open",
             "dec25_note": "10 a.m. to 7 p.m.",
             "read": "2026-12-15"
+          },
+          {
+            "id": "epcot-festival",
+            "short": "EPCOT festival",
+            "dec24": "Candlelight show at 4:45, 6:30 and 8 p.m.; last day for Santa; park ticket needed",
+            "dec25": "open",
+            "dec25_note": "Candlelight show listed nightly at 4:45, 6:30 and 8 p.m.; park ticket needed"
           },
           {
             "id": "now-snowing",
@@ -1624,10 +1665,6 @@
         "source_url": "https://www.visitorlando.com/blog/post/christmas-holiday-events-orlando/",
         "source_note": "the tourism board",
         "items": [
-          {
-            "text": "EPCOT Festival of the Holidays: Nov 27 to Dec 30",
-            "until": "2026-12-30"
-          },
           {
             "text": "Holidays on Park, Winter Park, with a carousel: Nov 27 to Jan 3",
             "until": "2027-01-03"
@@ -2890,6 +2927,57 @@
           }
         },
         {
+          "id": "epcot-festival",
+          "name": "EPCOT Festival of the Holidays",
+          "place": "EPCOT, Walt Disney World",
+          "dates": "Nov 27 to Dec 30, 2026; Candlelight Processional nightly at 4:45, 6:30 and 8 p.m.",
+          "start_on": "2026-11-27",
+          "end_on": "2026-12-30",
+          "table_when": "Daily to Dec 30",
+          "outside_price": "up to ≈ $816 for 4 before tax, Dec 24 to 30, per independent news sites",
+          "cost_priced": "Two independent Disney news sites list adult one-day EPCOT tickets at $204 for each day from Dec 24 to 30, before tax (posted Nov 20 and 21). Four at that price is about $816; tickets for ages 3 to 9 cost a little less. We have no current price for earlier dates.",
+          "cost_note": "The festival and the Candlelight show come with a park ticket. Some ticket types also need a park reservation, Disney says.",
+          "kids": [
+            "Candlelight Processional, a Christmas show with a celebrity narrator; the 4:45 p.m. show suits early bedtimes",
+            {
+              "text": "Meet Santa at CommuniCore Hall, daily through Dec 24",
+              "until": "2026-12-24"
+            },
+            "Goofy dressed as Santa at The Odyssey through Dec 30"
+          ],
+          "extra": "Olaf's scavenger hunt, $11.99 plus tax for a map and stickers, with a keepsake at the end. Parking and festival food.",
+          "extra_stale": "Olaf's scavenger hunt, parking and festival food.",
+          "watch": "Candlelight seats are first come, first served and often fill fast; a dining package holds seats (no price posted). Meeting times are in the My Disney Experience app.",
+          "observed_on": "2026-12-16",
+          "price_observed_on": "2026-12-16",
+          "sources": [
+            {
+              "label": "Disney festival page (read Dec 16)",
+              "url": "https://disneyworld.disney.go.com/events-tours/epcot/holiday-festival/"
+            },
+            {
+              "label": "Show times and Santa (read Dec 15)",
+              "url": "https://disneyworld.disney.go.com/events-tours/epcot/holiday-festival-entertainment/"
+            },
+            {
+              "label": "Scavenger hunt (read Dec 16)",
+              "url": "https://disneyworld.disney.go.com/events-tours/epcot/holiday-scavenger-hunt/"
+            },
+            {
+              "label": "Candlelight seating, Disney Parks Blog (read Dec 16)",
+              "url": "https://disneyparksblog.com/wdw/epcot-holiday-traditions-and-candlelight-processional-narrators-announced/"
+            },
+            {
+              "label": "Ticket prices: Disney Dining (read Dec 16)",
+              "url": "https://www.disneydining.com/disney-world-christmas-2026-ticket-price-increase-emd1/"
+            },
+            {
+              "label": "The WDW Expert (read Dec 16)",
+              "url": "https://thewdwexpert.com/news_article/disney-world-raises-christmas-week-2026-ticket-prices-at-all-four-theme-parks/"
+            }
+          ]
+        },
+        {
           "id": "universal-holidays",
           "name": "Holidays at Universal Orlando",
           "place": "Universal Studios Florida, Islands of Adventure and Epic Universe",
@@ -2897,25 +2985,35 @@
           "start_on": "2026-11-14",
           "end_on": "2027-01-03",
           "table_when": "Nov 14 to Jan 3",
-          "cost_label": "Park ticket, check price",
-          "cost_note": "Included with park tickets at Universal Studios Florida and Islands of Adventure, Universal's FAQ says; it doesn't say so for Epic Universe. We could not read a day-ticket price.",
+          "cost_label": "3-day ticket from ≈ $1,188 for 4",
+          "cost_note": "The holiday shows come with a park ticket. The parade and the Grinch show are in different parks, so seeing both takes tickets to both. We could not read a one-day price for those two parks.",
           "kids": [
-            "Included with a Universal Studios Florida or Islands of Adventure ticket; not stated for Epic Universe",
-            "New this year: holiday decor at Epic Universe (Super Nintendo World, Isle of Berk, Celestial Park)",
-            "Holiday Parade featuring Macy's at Universal Studios Florida; no reservation, come 25-30 min early",
-            "Grinchmas show in Seuss Landing; Hogwarts Castle light show from dusk to close"
+            "Holiday Parade featuring Macy's at Universal Studios Florida; no reservation, come 25 to 30 minutes early",
+            "Grinchmas show in Seuss Landing at Islands of Adventure",
+            "Hogwarts Castle light show, from dusk to close",
+            "New this year: holiday decor at Epic Universe (Super Nintendo World, Isle of Berk, Celestial Park)"
           ],
           "extra_label": "Costs extra",
-          "extra": "Grinch & Friends Character Breakfast (reserve; select days) and the Holiday Tour with Santa (about 2.5 hours), both with no price posted.",
-          "watch": "Parade start times are in the Universal Orlando app. Universal's guide gives the dates without a year; we read them as this season. It says nothing about ages or strollers.",
-          "observed_on": "2026-11-14",
+          "extra": "Grinch character breakfast (reserve; select days) and the Holiday Tour with Santa (about 2.5 hours), both with no price posted.",
+          "watch": "Parade start times are only in the Universal Orlando app. Universal's FAQ does not say if Epic Universe's holiday extras are included. It says nothing about ages or strollers.",
+          "observed_on": "2026-12-15",
           "sources": [
             {
-              "label": "Universal: guide to the holidays (posted Nov 4)",
+              "label": "Universal: guide to the holidays (read Dec 15)",
               "url": "https://blog.discoveruniversal.com/events/guide-to-the-holidays-at-universal-orlando-resort/"
+            },
+            {
+              "label": "Holiday parade (read Dec 16)",
+              "url": "https://www.universalorlando.com/web/en/us/things-to-do/events/universals-holiday-parade"
+            },
+            {
+              "label": "Park tickets (read Dec 14)",
+              "url": "https://www.universalorlando.com/web/en/us/tickets-packages/park-tickets"
             }
           ],
-          "rank_after_free": true
+          "cost_priced": "Universal's 3-day ticket starts at $297 each before tax, so from about $1,188 for 4, or about $396 a day (estimate). It covers one day each at Epic Universe, Universal Studios Florida and Islands of Adventure; prices vary by day.",
+          "price_observed_on": "2026-12-14",
+          "rank": 4
         },
         {
           "id": "ice-gaylord",
@@ -2932,8 +3030,8 @@
           ],
           "extra": "Day-guest parking $38 self, $55 valet, plus tax, per entry.",
           "extra_stale": "Day-guest parking; check live.",
-          "cost_note": "Prices show only after you pick a date and time, so we couldn't read one. Tickets are non-refundable; late arrivals aren't admitted.",
-          "watch": "Under 18 needs a paying adult. Ice tubing has a 42-inch height minimum. We found no stroller rules.",
+          "cost_note": "The resort shows its price only after you pick a date and time. Tickets can't be refunded, so pick carefully and buy ahead.",
+          "watch": "Entry is not guaranteed if you are more than 5 minutes late. Under 18 needs a paying adult. Ice tubing has a 42-inch height minimum. We found no stroller rules.",
           "observed_on": "2026-11-04",
           "sources": [
             {
@@ -2947,10 +3045,17 @@
             {
               "label": "FAQ (read Dec 15)",
               "url": "https://www.christmasatgaylordpalms.com/faqs"
+            },
+            {
+              "label": "Haunted Attraction Network, prices seen Nov 11 (read Dec 15)",
+              "url": "https://hauntedattractionnetwork.com/gaylord-palms-ice-polar-express/"
             }
           ],
           "extra_observed_on": "2026-12-15",
-          "price_read_on": "2026-12-15"
+          "price_read_on": "2026-12-15",
+          "outside_price": "≈ $107 to $165 for 4, per a trade news site (Nov 11 sale prices)",
+          "cost_priced": "Haunted Attraction Network saw $31.22 to $46.22 for ages 12 and up and $22.22 to $36.22 for ages 4 to 11, fees included, on the ticket page Nov 11, during a sale. Your date may cost more.",
+          "price_observed_on": "2026-12-15"
         },
         {
           "id": "asian-lantern",

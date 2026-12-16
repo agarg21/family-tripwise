@@ -3137,6 +3137,9 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
 @media (max-width: 360px) { .holiday-table-days tbody th a, .holiday-table-days .holiday-cost { font-size: var(--t-sm); } .holiday-table-days th, .holiday-table-days td { padding: var(--s-2) 0; } .holiday-table-days th:nth-child(n + 3), .holiday-table-days td:nth-child(n + 3) { padding-left: var(--s-2); } }
 .holiday-card h3, .holiday-table tbody th a { text-wrap: balance; }
 .holiday-figure small { text-wrap: pretty; }
+.holiday-outside { font-size: var(--t-base); font-weight: 700; color: var(--c-ink); }
+/* Open card: the cost block below repeats this price. */
+.holiday-card-compact details[open] > summary .holiday-outside-line { display: none; }
 .holiday-hero-narrow .licensed-photo figcaption a { font-weight: 400; }
 @media (min-width: 900px) {
   #holiday-answer { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: var(--s-6); align-items: start; }
