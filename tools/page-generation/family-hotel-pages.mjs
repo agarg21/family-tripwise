@@ -599,7 +599,7 @@ const lasVegasFamilyHotels = [
   },
   {
     name: "Four Seasons Hotel Las Vegas",
-    google: { prefix: "lv-four-seasons", title: "Four Seasons Hotel Las Vegas", tableNote: "Unusually high, and Google names no room: check live" },
+    google: { prefix: "lv-four-seasons", title: "Four Seasons Hotel Las Vegas", tableNote: "Unusually high: check live" },
     category: "Non-gaming luxury with Mandalay access",
     area: "South Strip",
     priceRange: "Check live rate",
@@ -1304,7 +1304,7 @@ ${glanceShort(city.glance(glanceHotels, [
     { label: "themed lower-price Strip hotels", names: ["Excalibur Hotel & Casino", "New York-New York Hotel & Casino"] },
     { label: "Strip resorts and suites", names: ["Mandalay Bay Resort and Casino", "Vdara Hotel & Spa", "Marriott's Grand Chateau", "Las Vegas Hilton at Resorts World", "Four Seasons Hotel Las Vegas"] },
     { label: "off-Strip resorts", names: ["Red Rock Casino Resort & Spa", "Tahiti Village Resort", "Hilton Vacation Club Cancun Resort Las Vegas"] }
-  ], today, winter ? `Want to swim? ${closedPools.length} of the 10 have no pool open this winter. See who does, below.` : "Pools here are seasonal, so check they are open."))}
+  ], today, winter ? `Want to swim? ${closedPools.length} of the 10 list no open pool this winter. See who does, below.` : "Pools here are seasonal, so check they are open."))}
       <section class="container media-section hero-photo-section">
         <figure class="licensed-photo hero-photo">
           <img src="../images/las-vegas-excalibur-2022.webp" style="object-position:55% 40%" alt="The Excalibur hotel's castle front at night: white towers with lit orange, blue and gold pointed roofs, and a hotel tower behind." width="1600" height="1068" loading="eager" fetchpriority="high" decoding="async">

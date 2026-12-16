@@ -55,7 +55,7 @@ test("the table ranks both-night averages, then one-night figures, then unpriced
   assert.match(glance, /\(Excalibur, 2 nights ≈ \$399, or ≈\u00a0\$541 with hotel fee and parking\)/);
   assert.match(glance, /One night priced: New York-New York \$254, Friday only\./);
   assert.match(glance, /taxes, resort fees and parking not shown/);
-  assert.match(glance, /5 of the 10 have no pool open this winter/);
+  assert.match(glance, /5 of the 10 list no open pool this winter/);
 });
 
 test("holiday tables and the weekend leave a week before arrival", () => {
