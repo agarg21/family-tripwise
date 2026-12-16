@@ -2062,8 +2062,11 @@ p.contributor-credit {
   font-weight: 700;
   box-shadow: inset -1px 0 0 var(--c-line);
 }
-#lv-activity-comparison .ds-table.teen-ds .comparison-table :is(th, td):nth-child(2) { color: var(--c-ink); font-weight: 600; }
+#lv-activity-comparison .ds-table.teen-ds .comparison-table td:nth-child(2) { color: var(--c-ink); font-weight: 600; }
 .lv-teen-glance #lv-activity-comparison > .review-label { font-weight: 400; }
+.lv-teen-glance :is(.activity-glance p, .comparison-table td, .plan-card p) { text-wrap: pretty; }
+#lv-activity-comparison .ds-table.teen-ds .ds-fig { font-size: var(--t-lg); font-weight: 800; }
+#lv-activity-comparison .ds-table.teen-ds small { color: var(--c-ink-muted); font-size: var(--t-sm); font-weight: 400; }
 #lv-activity-comparison .ds-table.teen-ds:focus-visible { outline: 3px solid var(--c-teal-700); outline-offset: 3px; }
 @media (max-width: 600px) {
   /* G13: phone cards instead of a sideways-scrolling table. */

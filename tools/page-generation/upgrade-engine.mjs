@@ -649,8 +649,8 @@ ${renderPlans(page.plans)}
       <section class="band rank-ready-section">
         <div class="container">
           <div class="section-heading">
-            <p class="eyebrow">Plan the cluster</p>
-            <h2>Use the teen page with the broader family guide</h2>
+            <p class="eyebrow">${esc(page.clusterEyebrow || "Plan the cluster")}</p>
+            <h2>${esc(page.clusterTitle || "Use the teen page with the broader family guide")}</h2>
           </div>
 ${clusterCards}
         </div>

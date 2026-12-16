@@ -22,11 +22,13 @@ function filesUnder(directory, base = directory) {
   });
 }
 
-test("keeps one canonical, indexable eight-choice teen page", () => {
+test("keeps one canonical, indexable ten-choice teen page", () => {
   const html = readFileSync(join(root, "site", target), "utf8");
   const sitemap = readFileSync(join(root, "site", "sitemap.xml"), "utf8");
   const names = [
-    "AREA15 / one exact experience",
+    "Omega Mart at AREA15",
+    "STRAT tower and Big Shot ride",
+    "SlotZilla zip line, Fremont Street",
     "Red Rock Canyon Scenic Drive",
     "Big Apple Coaster and Arcade",
     "High Roller observation wheel",
@@ -36,14 +38,14 @@ test("keeps one canonical, indexable eight-choice teen page", () => {
     "Sphere: The Wizard of Oz"
   ];
 
-  assert.match(html, /<title>Things to Do in Las Vegas With Teens: 8 Picks by Trip Style<\/title>/);
-  assert.match(html, /<h1>Things to Do in Las Vegas With Teens: 8 Picks by Trip Style<\/h1>/);
+  assert.match(html, /<title>Things to Do in Las Vegas With Teens: 10 Picks With Costs<\/title>/);
+  assert.match(html, /<h1>Things to Do in Las Vegas With Teens: 10 Picks With Costs<\/h1>/);
   assert.match(html, /<link rel="canonical" href="https:\/\/familytripwise\.com\/things-to-do\/las-vegas-with-teens\.html">/);
   assert.doesNotMatch(html, /<meta[^>]+name="robots"[^>]+noindex/i);
   assert.equal((sitemap.match(/https:\/\/familytripwise\.com\/things-to-do\/las-vegas-with-teens\.html/g) || []).length, 1);
-  assert.match(html, /Prices checked:<\/strong> November 1-6, 2026 <span aria-hidden="true">·<\/span> <strong>AREA15 and Red Rock visit rules checked:<\/strong> December 9, 2026/);
+  assert.match(html, /Prices checked:<\/strong> December 9-16, 2026 <span aria-hidden="true">·<\/span> <strong>Pinball and Sphere effects last read:<\/strong> November 6, 2026/);
   for (const name of names) assert.ok(html.includes(name), `missing ${name}`);
-  assert.equal((html.match(/<tbody>[\s\S]*?<\/tbody>/)?.[0].match(/<tr>/g) || []).length, 8);
+  assert.equal((html.match(/<tbody>[\s\S]*?<\/tbody>/)?.[0].match(/<tr>/g) || []).length, 10);
 });
 
 test("uses one compact teen-specific decision flow without the old duplicate shortlist", () => {
@@ -64,9 +66,9 @@ test("aligns visible FAQ, schema, official checks, sources, and cluster routes",
   const itemList = blocks.find((block) => block["@type"] === "ItemList");
   const faq = blocks.find((block) => block["@type"] === "FAQPage");
 
-  assert.equal(itemList.itemListElement.length, 8);
-  assert.equal(faq.mainEntity.length, 3);
-  assert.equal((html.match(/<details class="detail-card hotel-card faq-card">/g) || []).length, 3); // D52 (#12): answers open on tap
+  assert.equal(itemList.itemListElement.length, 10);
+  assert.equal(faq.mainEntity.length, 4);
+  assert.equal((html.match(/<details class="detail-card hotel-card faq-card">/g) || []).length, 4); // D52 (#12): answers open on tap
   const visible = html.slice(0, html.indexOf('<script type="application/ld+json">'));
   for (const question of faq.mainEntity.map((item) => item.name)) {
     assert.ok(visible.includes(`<h3 class="hotel-card-title">${question}</h3>`), `FAQ is not visible: ${question}`);
@@ -116,22 +118,36 @@ test("visible comparison, access check and FAQ schema use the same maintained po
   for (const source of access.sources) assert.ok(html.includes(`href="${source.url}"`));
   const faq = schemas(html).find(block => block["@type"] === "FAQPage");
   assert.equal(faq.mainEntity.find(item => item.name === "Can teenagers explore Las Vegas on their own?").acceptedAnswer.text, access.public_copy.faq);
-  assert.match(html, /city curfew checked November 6, 2026/);
-  assert.match(html, /AREA15 under-18 policy read October 9/);
+  assert.match(html, /the city curfew post read November 6/);
+  assert.match(html, /AREA15 FAQ checked October 9, 2026/);
   assert.doesNotMatch(html, /21\+ after|21 or older after|after 9\s*(?:pm|p\.m\.)|all attraction.*checked October 9/i);
 });
 
-test("Las Vegas teen table shows observed Nov 1 prices and the design-system table", async () => {
-  const { readFile } = await import("node:fs/promises");
-  const html = await readFile(new URL("../site/things-to-do/las-vegas-with-teens.html", import.meta.url), "utf8");
-  const css = await readFile(new URL("../site/styles.css", import.meta.url), "utf8");
-  const assert = (await import("node:assert/strict")).default;
+test("Las Vegas teen costs are the sums of the prices read Dec 9-16", () => {
+  const html = readFileSync(join(root, "site", target), "utf8");
+  const css = readFileSync(join(root, "site/styles.css"), "utf8");
+  const four = (n) => Math.round(4 * n);
   assert.match(html, /class="comparison-scroll ds-table teen-ds" tabindex="0" role="region" aria-label="Las Vegas teen activity comparison"/);
-  assert.match(html, /<td>By day: \$25 adult, \$12\.50 ages 7-17, plus a ticket fee<\/td>/);
-  assert.match(html, /<td>Entry free with online reservation; Omega Mart from \$45 a ticket; others vary<\/td>/);
-  assert.match(html, /Omega Mart and Neon prices read November 1/);
   assert.match(css, /#lv-activity-comparison \.ds-table\.teen-ds \.comparison-table thead th/);
-  assert.doesNotMatch(html, /class="ds-cost-note"/);
-  assert.match(html, /<thead><tr><th scope="col">Activity<\/th><th scope="col">Cost<\/th>/);
-  assert.match(html, /<strong>Family of 4 \(2 adults, 2 teens 13-17\), estimate<\/strong>[\s\S]*?<b>\$20<\/b> <span>a car at Red Rock Canyon, plus any booking fee<\/span>[\s\S]*?<b>≈ \$75<\/b> <span>Neon Museum by day, plus a ticket fee<\/span>[\s\S]*?<b>≈ \$180\+<\/b> <span>Omega Mart \(walk-through art\) starting price, plus any fees<\/span>[\s\S]*?Official prices read Nov 1 and 3, 2026\./);
+  const nb = (text) => text.replaceAll("≈ $", "≈\u00a0$");
+  for (const [figure, basis] of [
+    [`From ≈ $${2 * 21 + 2 * 10.5} for 4 in 2027`, `From $21 adult, $10.50 ages 7-17, plus a ticket fee. Until Dec 31, 2026: ≈ $${2 * 25 + 2 * 12.5} for 4 by day (3-5 p.m., last entry 4:30)`],
+    [`≈ $${four(23.5)}-$${four(34.75)} for 4`, "$23.50 a person by day or $34.75 anytime, on Fremont Street Experience's undated price list"],
+    [`≈ $${four(25.64)} for 4`, "One ride each, $25.64 a person with tax and fees on Travelocity"],
+    [`From ≈ $${four(33.95)} for 4`, "Tower plus one ride, from $33.95 a person; tax not stated"],
+    [`From ≈ $${four(45)} for 4`, "From $45 a ticket; fees not stated"],
+    [`From ≈ $${four(49)} for 4`, "Zip Line from $49 a person plus fees"]
+  ]) assert.ok(html.includes(nb(`<strong class="ds-fig">${figure}</strong><br><small>${basis}`)), figure);
+  const twoDays = Math.round(four(25.64) + 20 + 63);
+  assert.ok(html.includes(nb(`Two easy days, from ≈ $${twoDays}`)));
+  assert.ok(html.includes(nb(`Before January 1: ≈ $${Math.round(4 * 25.64 + 20 + 75)}`)));
+  assert.ok(html.includes(nb(`Three days: from ≈ $${twoDays + four(33.95)} for 4`)));
+});
+
+test("Las Vegas teen page states the Strip curfew in the box, the check and the FAQ", () => {
+  const html = readFileSync(join(root, "site", target), "utf8");
+  const box = html.match(/<section class="container answer-box activity-glance"[\s\S]*?<\/section>/)[0];
+  assert.match(box, /from 10 p\.m\., from 9 p\.m\. Fri, Sat and legal holidays, and from 6 p\.m\. New Year's Eve/);
+  assert.match(html, /What is the teen curfew on the Las Vegas Strip\?/);
+  assert.match(html, /href="https:\/\/www\.clarkcountynv\.gov\/[^"]*common-laws-pertaining-to-juveniles"/);
 });

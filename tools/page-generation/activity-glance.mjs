@@ -31,14 +31,16 @@ export const activityGlances = {
   },
   "things-to-do/las-vegas-with-teens.html": {
     beforePhoto: true,
-    lead: "8 picks compared by teen fit, time, cost, area and walking.",
+    lead: "10 picks compared by family cost, time, area and height or age rules.",
     free: [["the Bellagio Conservatory and fountains", "Bellagio Conservatory and fountains"], ["Pinball Hall of Fame entry (games are pay per play)", "Pinball Hall of Fame"]],
     figures: {
-      title: "Family of 4 (2 adults, 2 teens 13-17), estimate",
-      items: [["$20", "a car at Red Rock Canyon, plus any booking fee"], ["≈ $75", "Neon Museum by day, plus a ticket fee"], ["≈ $180+", "Omega Mart (walk-through art) starting price, plus any fees"]],
-      basis: "Official prices read Nov 1 and 3, 2026."
+      title: "Family of 4 (2 adults, 2 teens), estimate",
+      items: [["$20", "a car at Red Rock Canyon, plus any booking fee"], ["≈ $103", "Big Apple Coaster, one ride each"], ["≈ $180+", "Omega Mart (walk-through art), plus any fees"]],
+      basis: "Prices read Dec 9-16, 2026; the coaster price is from Travelocity."
     },
-    checkNote: "the table says what to check for each pick"
+    cost: ["Two easy days, from ≈ $186:", "Bellagio, Pinball, the coaster, Red Rock and the Neon Museum (2027 price). Games, fees, food, car extra."],
+    under3: ["Teen curfew:", "on the Strip, under-18s need a parent or guardian with them from 10 p.m., from 9 p.m. Fri, Sat and legal holidays, and from 6 p.m. New Year's Eve."],
+    checkNote: "costs for 4 are in the table"
   },
   "things-to-do/new-york-city-with-kids.html": {
     bullets: true,
