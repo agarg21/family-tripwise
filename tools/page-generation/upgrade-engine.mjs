@@ -1185,7 +1185,7 @@ ${page.comparisonCostNote ? `        <p class="ds-cost-note"><strong>${esc(page.
     const intro = esc(page.title);
     const creditAndCopy = new RegExp(`(<h1>${intro}</h1>[\\s\\S]*?<p>[^<]*</p>)`);
     if (!creditAndCopy.test(html)) throw new Error("Expected activity hero copy");
-    const middleLink = type === "teen" ? `<a href="#${activitySectionId(page, "quick-picks")}">Quick picks</a>` : page.activityFilters ? `<a href="#${activitySectionId(page, "filters")}">Filter choices</a>` : "";
+    const middleLink = type === "teen" ? `<a href="#${activitySectionId(page, "quick-picks")}">Quick picks</a>` : page.quickLinkText ? `<a href="#${esc(page.quickId)}">${esc(page.quickLinkText)}</a>` : page.activityFilters ? `<a href="#${activitySectionId(page, "filters")}">Filter choices</a>` : "";
     const extraLink = page.frontComparisonExtraLink ? `<a href="${esc(page.frontComparisonExtraLink[0])}">${esc(page.frontComparisonExtraLink[1])}</a>` : "";
     html = html.replace(creditAndCopy, `$1\n        <nav aria-label="${esc(page.city)} activity sections"><a href="#${activitySectionId(page, "comparison")}">Compare activities</a>${middleLink}<a href="#${activitySectionId(page, "notes")}">Detailed checks</a>${extraLink}</nav>`);
   }

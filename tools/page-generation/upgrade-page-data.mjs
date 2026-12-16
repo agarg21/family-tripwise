@@ -895,7 +895,7 @@ export const activityPages = {
     frontComparisonPrefix: "lv",
     frontComparisonClass: "lv-teen-glance",
     quickId: "lv-activity-quick-picks",
-    frontComparisonExtraLink: ["#lv-activity-quick-picks", "Pick by age"],
+    quickLinkText: "Pick by age",
     removeGeneratedBodySections: true,
     title: "Things to Do in Las Vegas With Kids: 12 Picks With Costs",
     description:
@@ -904,7 +904,7 @@ export const activityPages = {
     schemaName: "Las Vegas family activity options",
     baseReplacements: [
       ["<p><strong>Last updated:</strong> July 22, 2026</p>", "<p><strong>Prices checked:</strong> December 9-16, 2026 <span aria-hidden=\"true\">·</span> <strong>Pinball game prices last read:</strong> November 6, 2026</p>"],
-      ["<p><strong>Source note:</strong> Official venue links are below. Age fit, duration, cost, stroller, weather, nap, booking, and value labels are Family Tripwise editorial estimates; recheck current attraction rules, hours, prices, and conditions before going.</p>", "<p>Time, age and \"why go\" labels are our estimates. Shark Reef, High Roller, Adventuredome and Tournament of Kings prices come from ticket sellers or travel sites; the rest are the venues' own.</p>"]
+      ["<p><strong>Source note:</strong> Official venue links are below. Age fit, duration, cost, stroller, weather, nap, booking, and value labels are Family Tripwise editorial estimates; recheck current attraction rules, hours, prices, and conditions before going.</p>", "<p>Time, age and \"why go\" labels are our estimates. Shark Reef, High Roller, Adventuredome and Tournament of Kings prices come from ticket sellers or travel sites. Pinball game prices come from Travel Nevada. The other paid prices are the venues' own.</p>"]
     ],
     comparisonNote: "Cheapest first. Totals are our estimates for 2 adults and kids 6 and 10, tickets only. Parking, food and extras are not included.",
     comparisonClass: "ds-table teen-ds",
@@ -1020,7 +1020,7 @@ export const activityPages = {
         setting: "Enclosed observation wheel",
         timeEstimate: "30-minute ride (official)",
         familyAdmissionEstimate: "≈ $75-$105 for 4",
-        costBasis: "Vegas.com showed ≈ $75 before 5 p.m. and ≈ $97 anytime for a late-December visit, as a limited-time offer. An undated Fremont Street Experience list comes to ≈ $105 anytime",
+        costBasis: "Vegas.com showed ≈ $75 before 5 p.m. and ≈ $97 anytime for a late-December visit, as a limited-time offer. An undated Fremont Street Experience list comes to ≈ $105 anytime, fees not stated",
         inclusions: "Four tickets: daytime at the low end, anytime at the high end.",
         exclusions: "Any fees not stated on the list, parking and food.",
         currentCheck: "Price changes by date. 3 and under ride free. Go after 2 p.m. to be safe: Vegas.com says it opens at noon, Visit Las Vegas says 2",
@@ -1161,7 +1161,7 @@ export const activityPages = {
       ["How much do three days of activities cost for a family of 4?", "About $190 in tickets for 2 adults and kids 6 and 10: one free day, DISCOVERY at $80 and Shark Reef at about $110. Parking, food, rides between stops and hotel are extra."]
     ],
     sourcesTitle: "Sources and photo credit",
-    sourcesIntro: "Each source below shows when we read it. Pinball game prices and Travel Nevada's Pinball hours were read November 6, 2026; everything else December 8-16. We could not read the Bellagio, Mandalay Bay or Excalibur pages, so check those hotels' sites for their own prices and hours. Some other pages were saved copies a day or so old.",
+    sourcesIntro: "Each source below shows when we read it. Pinball game prices and Travel Nevada's Pinball hours were read November 6, 2026, the Red Rock booking page November 3, and the rest December 8-16. We could not read the Bellagio, Mandalay Bay or Excalibur pages, so check those hotels' sites for their own prices and hours. Some other pages were saved copies.",
     sources: [
       ["Bellagio fountain times on Travel Nevada (December 15)", "https://travelnevada.com/shows/fountains-of-bellagio/"],
       ["Bellagio holiday display, Las Vegas tourism board (December 11)", "https://press.lvcva.com/news-releases/las-vegas-brings-holiday-magic-to-life-with-dazzling-displays-and-festive-experiences-all-season-lon/s/4e456f81-e3a5-4b9a-9f51-a2568b211633"],
@@ -1171,7 +1171,7 @@ export const activityPages = {
       ["Pinball Hall of Fame on Travel Nevada (game prices and hours, November 6)", "https://travelnevada.com/museums/pinball-hall-of-fame/"],
       ["Red Rock Canyon fees and planning (December 16)", "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon-national-conservation-area/planning-your-visit"],
       ["Red Rock Canyon hours and distance (December 9)", "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon"],
-      ["Red Rock Canyon timed entry", "https://www.recreation.gov/timed-entry/10075177/ticket/10075178"],
+      ["Red Rock Canyon timed entry (November 3)", "https://www.recreation.gov/timed-entry/10075177/ticket/10075178"],
       ["Neon Museum 2027 admission (December 14)", "https://neonmuseum.org/whats-on/all-day-admission/"],
       ["Neon Museum daytime admission (price, under 6 free, December 9)", "https://neonmuseum.org/whats-on/365-daytime-admission/"],
       ["Neon Museum cost article (6 and under free, 2024 article read December 16)", "https://neonmuseum.org/news/how-much-does-it-cost-to-visit-the-neon-museum/"],
@@ -1180,15 +1180,15 @@ export const activityPages = {
       ["High Roller prices on Fremont Street Experience (undated page, read December 16)", "https://fremontstreetexperience.com/downtown-insider/things-to-do-in-las-vegas-teens/"],
       ["High Roller on Vegas.com (ticket seller, December 16)", "https://www.vegas.com/attractions/on-the-strip/high-roller-las-vegas/"],
       ["High Roller on Visit Las Vegas (hours, December 16)", "https://www.visitlasvegas.com/listing/high-roller-observation-wheel-at-the-linq-promenade/37399/"],
-      ["High Roller FAQ", "https://www.caesars.com/linq/high-roller/how-much-are-high-roller-tickets"],
+      ["High Roller FAQ (December 8)", "https://www.caesars.com/linq/high-roller/how-much-are-high-roller-tickets"],
       ["Shark Reef on Vegas.com (ticket seller, December 16)", "https://www.vegas.com/attractions/on-the-strip/mandalay-bay-shark-reef/"],
       ["Shark Reef Aquarium, hotel page (we could not read it)", "https://mandalaybay.mgmresorts.com/en/entertainment/shark-reef-aquarium.html"],
       ["Omega Mart tickets (December 16)", "https://meowwolf.com/visit/las-vegas/tickets"],
       ["AREA15 Code of Conduct (December 16)", teenAccess.sources[1].url],
       ["Adventuredome hours and heights (December 9)", "https://www.circuscircus.com/attractions/adventuredome/"],
       ["Circus Circus free circus acts (page of April 2026, read December 16)", "https://www.circuscircus.com/attractions/midway-circus-shows/"],
-      ["Adventuredome pass prices, The Better Vacation (September 30, 2026)", "https://thebettervacation.com/las-vegas/adventuredome/amp/"],
-      ["Adventuredome pass prices, Las Vegas Then and Now (September 10, 2026)", "https://lasvegasthenandnow.com/activities-for-kids-in-las-vegas/"],
+      ["Adventuredome pass prices, The Better Vacation (page of September 30, read December 16)", "https://thebettervacation.com/las-vegas/adventuredome/amp/"],
+      ["Adventuredome pass prices, Las Vegas Then and Now (page of September 10, read December 16)", "https://lasvegasthenandnow.com/activities-for-kids-in-las-vegas/"],
       ["Tournament of Kings on Vegas.com (ticket seller, December 15)", "https://www.vegas.com/shows/production/tournament-of-kings-las-vegas/"],
       ["Tournament of Kings, hotel page (we could not read it)", "https://excalibur.mgmresorts.com/en/entertainment/tournament-of-kings.html"],
       ["Fremont Street light show schedule (December 9)", "https://vegasexperience.com/viva-vision-light-show-schedule/"],
