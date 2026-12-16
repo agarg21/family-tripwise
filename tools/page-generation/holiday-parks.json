@@ -1,7 +1,7 @@
 {
-  "note": "Season data for /holidays/theme-park-christmas-events-with-kids.html (QUEUE G16 step 3). Every fact read on the operator's own page on the date shown; research table docs/research/holiday-parks-2026-11-03.md. Update each season; a park leaves the page after end_on. ticket_each is what one person pays, one day; the family figure is ticket_each x 4.",
+  "note": "Season data for /holidays/theme-park-christmas-events-with-kids.html (QUEUE G16 step 3). Every fact read on the operator's own page on the date shown; research tables docs/research/holiday-parks-2026-11-03.md and holiday-parks-reread-2026-12-15.md. Update each season; a park leaves the page after end_on. ticket_each is what one person pays, one day; the family figure is ticket_each x 4.",
   "party": "2 adults and 2 kids aged 4 and 8",
-  "not_listed": "Disney and Knott's Berry Farm",
+  "not_listed": "Disney",
   "parks": [
     {
       "id": "busch-gardens-williamsburg",
@@ -11,27 +11,42 @@
       "event": "Christmas Town",
       "start_on": "2026-11-13",
       "end_on": "2027-01-03",
-      "dates": "Select dates, Nov 13 to Jan 3",
+      "dates": "Select nights to Jan 3",
       "admission": "separate",
-      "ticket_each": 33.99,
-      "price_note": "As low as $33.99 each, ages 3 and up, for one date you pick; other dates may cost more. Holiday Sale, no end date shown, so we show it only to Dec 13; $91.99 at the gate. Any-day ticket $69.99 plus service fees. Parking and tax extra.",
-      "price_observed_on": "2026-12-13",
-      "price_until": "2026-12-13",
-      "figure_label": "lowest price we saw; sale end not posted, check live",
-      "price_source_label": "Christmas Town tickets page",
-      "price_source_url": "https://buschgardens.com/williamsburg/events/christmas-town/tickets-and-upgrades/",
+      "ticket_each": 69.99,
+      "price_note": "$69.99 each for the Christmas Town Any Day Ticket, ages 3 and up: one visit on any open day through Jan 3. The gate price is $91.99. Tax and fees extra. On Dec 13 the park also sold tickets for one chosen date from $33.99 each (≈ $136 for 4). We have not re-read that price, so look for it before you buy.",
+      "price_observed_on": "2026-12-15",
+      "price_until": "2026-12-25",
+      "figure_label": "any-day ticket, sale end not posted (one-date tickets were ≈ $136 when we looked Dec 13)",
+      "price_source_label": "Busch Gardens Williamsburg limited-time offers page",
+      "price_source_url": "https://buschgardens.com/williamsburg/limited-time-offers/",
       "kids": [
         "Tell Santa a wish at Santa's Workshop",
         "Over ten million lights",
         "Christmas Town Express train ride"
       ],
-      "extra": "Santa's Fireside Feast, ≈ $134 for our family of 4 ($45 ages 10+, $22 ages 3 to 9, read Dec 13), plus fees and tax; reservation needed.",
+      "extra": "Parking from $35. Santa's Fireside Feast, ≈ $134 for our family of 4 ($45 ages 10+, $22 ages 3 to 9, read Dec 13), plus fees and tax; reservation needed.",
       "watch": "A separate event ticket, unlike the other parks here. Members get in with most memberships.",
-      "source_label": "Busch Gardens Williamsburg Christmas Town pages",
-      "source_url": "https://buschgardens.com/williamsburg/events/christmas-town/tickets-and-upgrades/",
-      "observed_on": "2026-11-03",
-      "table_note": "event-only ticket",
-      "date_note": "An old banner on the park's events page shows other dates; we used the 2026 listing."
+      "source_label": "Busch Gardens Williamsburg Christmas Town page",
+      "source_url": "https://buschgardens.com/williamsburg/events/christmas-town/",
+      "observed_on": "2026-12-15",
+      "table_note": "event ticket, any-day price",
+      "date_note": "Feast prices are from the tickets and upgrades page.",
+      "xmas": {
+        "dec24": {
+          "status": "open",
+          "hours": "2 to 10 p.m."
+        },
+        "dec25": {
+          "status": "open",
+          "hours": "3 to 10 p.m."
+        }
+      },
+      "cheaper_note": {
+        "text": "may be lower: one-date tickets were ≈ $136 on Dec 13",
+        "until": "2026-12-25"
+      },
+      "any_day": true
     },
     {
       "id": "seaworld-san-diego",
@@ -50,7 +65,7 @@
         "Snowfall every night",
         "New Christmas parade and Dolphin Island Christmas"
       ],
-      "extra": "The snowflake scavenger-hunt map costs extra.",
+      "extra": "Parking; the snowflake scavenger-hunt map.",
       "watch": [
         {
           "text": "One fireworks night left: Thu Dec 31; the page doesn't say whether admission covers it.",
@@ -62,7 +77,21 @@
       "price_source_label": "SeaWorld San Diego limited-time offers page",
       "price_source_url": "https://seaworld.com/san-diego/tickets/limited-time-offers/",
       "price_observed_on": "2026-12-14",
-      "observed_on": "2026-12-15"
+      "observed_on": "2026-12-15",
+      "xmas": {
+        "dec24": {
+          "status": "open",
+          "hours": "event listed daily; park hours not posted",
+          "cell": "daily event"
+        },
+        "dec25": {
+          "status": "open",
+          "hours": "event listed daily; park hours not posted",
+          "cell": "daily event"
+        },
+        "note": "The page doesn't name the holiday, so confirm.",
+        "confirm": true
+      }
     },
     {
       "id": "seaworld-san-antonio",
@@ -72,7 +101,7 @@
       "event": "Christmas Celebration",
       "start_on": "2026-11-12",
       "end_on": "2027-01-04",
-      "dates": "Select dates, Nov 12 to Jan 4",
+      "dates": "Select dates to Jan 4",
       "admission": "included",
       "ticket_each": 49.99,
       "price_note": "$49.99 each for a chosen date when we read it, during a Cyber Monday ticket sale (no end date posted). Other dates may cost more. Tax, fees and parking extra.",
@@ -81,7 +110,7 @@
         "Walk through the Tunnel of Lights",
         "O Wondrous Night show with puppets and live animals"
       ],
-      "extra": "Dinner with Santa and Mrs. Claus costs extra.",
+      "extra": "Dinner with Santa and Mrs. Claus, ≈ $146 for our family of 4 ($49.99 ages 10+, $22.99 ages 3 to 9), plus park tickets; reservation needed. Parking.",
       "watch": "The event starts at 1 p.m. on select days.",
       "source_label": "SeaWorld San Antonio Christmas Celebration page",
       "source_url": "https://seaworld.com/san-antonio/events/christmas/",
@@ -89,11 +118,21 @@
       "price_source_url": "https://seaworld.com/san-antonio/tickets/",
       "price_observed_on": "2026-11-29",
       "price_until": "2026-11-30",
-      "observed_on": "2026-11-26",
-      "date_note": "Nov 12 to Jan 4 is from our Nov 3 read; the page now says only select days.",
+      "observed_on": "2026-12-15",
       "tip": "Kids 5 and under: SeaWorld's home page (read Dec 6) still offers a free Preschool Card, with free visits through Dec 31, 2026; use the \"Get your Preschool Card\" link there.",
       "tip_price": "It could cut this party to about $150.",
-      "tip_until": "2026-12-31"
+      "tip_until": "2026-12-31",
+      "date_note": "Dinner prices are from the Christmas upgrades page, read Dec 15; its header shows a lower adult price ($45.99).",
+      "xmas": {
+        "dec24": {
+          "status": "open",
+          "hours": "hours not posted"
+        },
+        "dec25": {
+          "status": "open",
+          "hours": "hours not posted"
+        }
+      }
     },
     {
       "id": "hersheypark",
@@ -102,25 +141,53 @@
       "event": "Christmas Candylane",
       "start_on": "2026-11-13",
       "end_on": "2027-01-03",
-      "dates": "Select dates, Nov 13 to Jan 3",
+      "dates": "Select dates to Jan 3",
       "admission": "included",
       "ticket_each": 50,
       "price_note": "Family 4-Pack, $50 a person (4 tickets for one open day through Jan 3), with free parking for one car. Plus a $4.95 fee per pack and tax. Kids 2 and under are free. A single 1-Day ticket is $49.99 plus a $2.99 fee and tax; parking is not listed with it. Each is shown beside an unlabelled price ($99.95 for the pack, $89.95 for the 1-Day); we used the labelled one.",
       "kids": [
-        "Santa and his 9 reindeer at the airfield",
+        {
+          "text": "Santa (photos to Dec 24) and his 9 reindeer at the airfield",
+          "until": "2026-12-24"
+        },
+        {
+          "text": "Santa's 9 reindeer at the airfield, to Jan 3 (Santa's photos ended Dec 24)",
+          "from": "2026-12-25",
+          "until": "2027-01-03"
+        },
         "TREEville candy-themed tree walk with treat stops",
         "ZooAmerica is included"
       ],
-      "extra": "Breakfast with Santa costs extra (select dates, Nov 27 to Dec 24).",
-      "watch": "Cold, wind and snow can close rides. If most major rides close for over 60 minutes, you can ask for a free return voucher.",
-      "source_label": "Hersheypark Christmas Candylane page",
-      "source_url": "https://www.hersheypark.com/plan-your-visit/christmas-candylane",
-      "observed_on": "2026-11-28",
+      "extra": [
+        {
+          "text": "Breakfast with Santa, select dates to Dec 24 (no price on the page).",
+          "until": "2026-12-24"
+        },
+        {
+          "text": "Fast Track from $45 plus a fee.",
+          "until": "2027-01-03"
+        }
+      ],
+      "watch": [
+        "Cold, wind and snow can close rides. If most major rides close for over 60 minutes, you can ask for a free return voucher."
+      ],
+      "source_label": "Hersheypark Christmas Candylane Guide 2026",
+      "source_url": "https://www.hersheypark.com/plan-your-visit/blog/hersheypark-christmas-candylane-guide-2026",
+      "observed_on": "2026-12-15",
       "price_source_label": "Hersheypark Tickets page",
       "price_source_url": "https://www.hersheypark.com/tickets-and-passes/tickets",
-      "price_observed_on": "2026-12-05",
+      "price_observed_on": "2026-12-15",
       "table_note": "parking included",
-      "date_note": "The Nov 13 start is from our Nov 3 read; the page now says through Jan 3."
+      "xmas": {
+        "dec24": {
+          "status": "open",
+          "hours": "shows 12:30 to 3:30 p.m., park hours not posted",
+          "cell": "shows from 12:30 p.m."
+        },
+        "dec25": {
+          "status": "closed"
+        }
+      }
     },
     {
       "id": "seaworld-orlando",
@@ -129,26 +196,36 @@
       "event": "Christmas Celebration",
       "start_on": "2026-11-06",
       "end_on": "2027-01-04",
-      "dates": "Select dates, Nov 6 to Jan 4",
+      "dates": "Select dates to Jan 4",
       "admission": "included",
       "ticket_each": 69.99,
-      "price_note": "$69.99 each (ages 3 and up) in SeaWorld's Holiday Sale when we read it, with no end date in the text (a banner file name says Dec 6). Your date can cost more. Parking, tax and service fees extra.",
+      "price_note": "As low as $69.99 each (ages 3 and up) for one chosen day. Your date can cost more. Parking, tax and service fees extra.",
       "kids": [
         "Meet Santa, Rudolph and Bumble",
         "Sesame Street Christmas Parade",
-        "Fireworks at park close, nightly until Jan 1"
+        {
+          "text": "Fireworks at park close, nightly until Jan 1",
+          "until": "2027-01-01"
+        }
       ],
-      "extra": "Dinner with Santa costs extra (select nights).",
+      "extra": "Parking. Dinner with Santa, ≈ $128 for our family of 4 ($44 per adult, $19.99 ages 3 to 9, read Dec 13), on select nights.",
       "watch": "No reservation needed. Many shows are indoors, rain or shine.",
       "source_label": "SeaWorld Orlando Christmas Celebration page",
       "source_url": "https://seaworld.com/orlando/events/christmas-celebration/",
-      "price_source_label": "SeaWorld Orlando Tickets page",
-      "price_source_url": "https://seaworld.com/orlando/tickets/",
-      "price_observed_on": "2026-12-03",
-      "observed_on": "2026-11-03",
+      "price_source_label": "SeaWorld Orlando limited-time offers page",
+      "price_source_url": "https://seaworld.com/orlando/limited-time-offers/",
+      "price_observed_on": "2026-12-15",
+      "observed_on": "2026-12-15",
       "pass_check": "seaworld-orlando-2027-fun-card",
       "date_note": "The page's FAQ gives the ice show as Nov 7 to Jan 5.",
-      "price_until": "2026-12-06"
+      "xmas": {
+        "dec24": {
+          "status": "unread"
+        },
+        "dec25": {
+          "status": "unread"
+        }
+      }
     },
     {
       "id": "busch-gardens-tampa",
@@ -157,24 +234,48 @@
       "event": "Christmas Town",
       "start_on": "2026-11-13",
       "end_on": "2027-01-04",
-      "dates": "Select dates, Nov 13 to Jan 4",
+      "dates": "Select dates to Jan 4",
       "admission": "included",
-      "ticket_each": 71.99,
-      "price_note": "From $71.99 each online, for chosen dates. Kids 2 and under need no ticket. Tax, fees and parking (from $34) extra.",
+      "ticket_each": 79.99,
+      "price_note": "$79.99 each online for one chosen day, in a Holiday Sale with no end date posted. The gate price is $150.99. Your date can cost more. Kids 2 and under need no ticket. Tax and fees extra.",
       "kids": [
-        "Photos with Santa",
+        {
+          "text": "Santa on select nights to Dec 24",
+          "until": "2026-12-24"
+        },
+        {
+          "text": "Rudolph's Winter Wonderland scenes, to Dec 24",
+          "until": "2026-12-24"
+        },
         "Holly Jolly Express train ride",
-        "Rudolph's Winter Wonderland storybook scenes"
+        "Holiday shows; the event stays open rain or shine"
       ],
-      "extra": "Rudolph meet-and-greets are tied to a paid Priority Access upgrade.",
-      "watch": "New Year's Eve fireworks Dec 31. Registration for the free 2026 preschool card has ended.",
+      "extra": "Parking from $35. Rudolph meet-and-greet priority access is a paid upgrade.",
+      "watch": [
+        "The park says it stays open rain or shine and that times may change.",
+        {
+          "text": "New Year's Eve fireworks Dec 31.",
+          "until": "2026-12-31"
+        }
+      ],
       "source_label": "Busch Gardens Tampa Bay Christmas Town page",
       "source_url": "https://buschgardens.com/tampa/events/christmas-town/",
-      "observed_on": "2026-11-03",
+      "observed_on": "2026-12-15",
       "pass_check": "busch-gardens-tampa-2027-fun-card",
-      "price_observed_on": "2026-11-06",
-      "price_source_url": "https://buschgardens.com/tampa/tickets/theme-park-tickets/",
-      "price_source_label": "Busch Gardens Tampa Bay tickets page"
+      "price_observed_on": "2026-12-15",
+      "price_source_url": "https://buschgardens.com/tampa/limited-time-offers/",
+      "price_source_label": "Busch Gardens Tampa Bay limited-time offers page",
+      "date_note": "One FAQ answer says the event runs through Jan 5.",
+      "xmas": {
+        "dec24": {
+          "status": "open",
+          "hours": "9 a.m. to 8 p.m."
+        },
+        "dec25": {
+          "status": "open",
+          "hours": "9 a.m. to 10 p.m."
+        }
+      }
     },
     {
       "id": "legoland-california",
@@ -196,10 +297,6 @@
       "watch": [
         "Park hours Dec 19 to Jan 2: 10 a.m. to 7 p.m.; Jan 3 to 6 p.m.",
         {
-          "text": "That table covers Dec 24 and 25 without naming them, so confirm.",
-          "until": "2026-12-25"
-        },
-        {
           "text": "Fireworks Dec 19-31 only. Thu Dec 31 is Kids' New Year's Eve, an early fireworks countdown included with eligible tickets and select passes (time not posted yet; LEGOLAND guide read Dec 11).",
           "until": "2026-12-31"
         }
@@ -212,7 +309,26 @@
       "price_source_url": "https://www.legoland.com/california/deals/holiday-sale/",
       "price_until": "2027-01-03",
       "sale_ends": "2027-01-03",
-      "figure_label": "gate $139 each (≈ $556 for 4)"
+      "figure_label": "gate $139 each (≈ $556 for 4)",
+      "xmas": {
+        "dec24": {
+          "status": "open",
+          "hours": "10 a.m. to 7 p.m.",
+          "cell": "10 a.m. to 7 p.m."
+        },
+        "dec25": {
+          "status": "open",
+          "hours": "10 a.m. to 7 p.m.",
+          "cell": "10 a.m. to 7 p.m."
+        },
+        "note": "The hours table doesn't name the holiday, so confirm.",
+        "confirm": true
+      },
+      "season_from": "2026-12-19",
+      "table_note": {
+        "text": "daily from Dec 19",
+        "until": "2026-12-18"
+      }
     },
     {
       "id": "legoland-florida",
@@ -221,26 +337,49 @@
       "event": "Christmas Bricktacular",
       "start_on": "2026-11-21",
       "end_on": "2027-01-03",
-      "dates": "Dec 12-13, 18-31, Jan 1-3 (earlier dates have passed)",
+      "dates": "Daily, Dec 18 to Jan 3",
       "admission": "included",
       "ticket_each": 69,
       "price_note": "From $69 each online (offer listed to Jan 3; tickets valid to Jan 10). The gate price is $129 each. Parking and tax extra.",
       "kids": [
-        "LEGO Santa drone show",
+        {
+          "text": "LEGO Santa drone show, Dec 19 to 30",
+          "until": "2026-12-30"
+        },
         "Light Up LEGOLAND light trail",
         "Feed reindeer, and mail a letter to the North Pole"
       ],
-      "extra": "LEGO Santa's Workshop ornament building is for hotel guests.",
-      "watch": "The drone show runs Dec 5-6, Dec 12-13 and Dec 19-30 only. Before Dec 18 the event is weekends plus Thanksgiving Friday.",
-      "source_label": "LEGOLAND Florida Christmas Bricktacular guide",
-      "source_url": "https://www.legoland.com/florida/blog/legoland-christmas-bricktacular-guide/",
-      "observed_on": "2026-11-03",
+      "extra": "Parking and tax. LEGO Santa's Workshop ornament building is for hotel guests.",
+      "watch": [
+        {
+          "text": "The drone show's last run is Dec 19 to 30 (LEGOLAND guide, read Nov 3).",
+          "until": "2026-12-30"
+        }
+      ],
+      "source_label": "LEGOLAND Florida Christmas Day guide",
+      "source_url": "https://www.legoland.com/florida/blog/legoland-florida-christmas-day",
+      "observed_on": "2026-12-15",
       "price_source_label": "LEGOLAND Florida tickets page",
       "price_source_url": "https://www.legoland.com/florida/tickets-passes/tickets/",
       "price_observed_on": "2026-12-07",
       "figure_label": "gate $129 each (≈ $516 for 4)",
       "price_until": "2027-01-03",
-      "sale_ends": "2027-01-03"
+      "sale_ends": "2027-01-03",
+      "xmas": {
+        "dec24": {
+          "status": "open",
+          "hours": "10 a.m. to 7 p.m."
+        },
+        "dec25": {
+          "status": "open",
+          "hours": "10 a.m. to 7 p.m."
+        }
+      },
+      "season_from": "2026-12-18",
+      "table_note": {
+        "text": "daily from Dec 18",
+        "until": "2026-12-17"
+      }
     },
     {
       "id": "six-flags-great-adventure",
@@ -249,24 +388,50 @@
       "event": "Holiday in the Park",
       "start_on": "2026-11-21",
       "end_on": "2027-01-03",
-      "dates": "Select dates, Nov 21 to Jan 3",
+      "dates": [
+        {
+          "text": "Select dates to Jan 3; Dec 18, 21, 22 and 24 were added",
+          "until": "2026-12-24"
+        },
+        {
+          "text": "Select dates to Jan 3",
+          "from": "2026-12-25",
+          "until": "2027-01-03"
+        }
+      ],
       "admission": "included",
-      "ticket_each": 49,
-      "price_note": "As low as $49 each on select dates (it was $35 on Nov 3), plus a processing fee of up to $9.99 and tax. Your date can cost more.",
+      "ticket_each": 39,
+      "price_note": "From $39 each online, plus a processing fee of up to $9.99 and tax. The event runs on select dates, and your date can cost more.",
       "kids": [
         "Visit Santa at St. Nick's Pics",
         "Write to Santa at the Post Office",
         "Snowflake and Tinsel's snow party"
       ],
-      "extra": "Food, drinks and select holiday experiences. The page does not say which, so check Santa photos. We saw no parking price.",
+      "extra": "Food, drinks, s'mores and cookie decorating. We saw no parking price.",
       "source_label": "Six Flags Great Adventure Holiday in the Park page",
       "source_url": "https://www.sixflags.com/greatadventure/events/holiday-in-the-park",
-      "observed_on": "2026-11-03",
+      "observed_on": "2026-12-15",
       "price_source_label": "Six Flags Great Adventure Daily Tickets page",
       "price_source_url": "https://www.sixflags.com/greatadventure/daily-tickets",
-      "price_observed_on": "2026-11-26",
+      "price_observed_on": "2026-12-14",
       "table_note": "plus processing fee",
-      "date_note": "The event page prints no year for Nov 21; we read it as 2026."
+      "watch": [
+        {
+          "text": "Christmas Eve was added this season. Attractions Magazine reported 1 to 7 p.m. (Nov 30); the park's own post gives no hours, so confirm.",
+          "until": "2026-12-24"
+        }
+      ],
+      "date_note": "Any added dates named are from Six Flags' blog post (copy of Dec 13).",
+      "xmas": {
+        "dec24": {
+          "status": "open",
+          "hours": "hours not posted"
+        },
+        "dec25": {
+          "status": "unread"
+        }
+      },
+      "calendar_url": "https://www.sixflags.com/greatadventure/park-hours"
     },
     {
       "id": "silver-dollar-city",
@@ -275,29 +440,95 @@
       "event": "An Old Time Christmas",
       "start_on": "2026-11-07",
       "end_on": "2027-01-02",
-      "dates": "Select dates, Nov 7 to Jan 2",
+      "dates": "To Jan 2; check its calendar for open days",
       "admission": "included",
       "ticket_each": 95,
-      "price_note": "$95 each is the \"Always\" price for any open day through Jan 2 (tickets page, read Nov 30). That page also shows \"as low as\" $79 on select days bought online 24 hours ahead, but the special offers page (read Nov 29) said those days end Nov 30, so plan on $95.",
+      "price_note": "$95 each for any one open day through Jan 2, plus tax.",
       "kids": [
         "More than 6.5 million lights",
         "Stars, Lights & Christmas Nights Parade",
         "Frisco Sing-Along Steam Train"
       ],
       "extra": "Lunch With Santa is $24.99 (ages 12 and up) or $19.99 (11 and under), plus a park ticket.",
-      "watch": "Kids 3 and under are free. Ages 4 to 11 have their own price, shown only at checkout, so your total may be lower. We saw no parking price.",
+      "watch": [
+        {
+          "text": "Deal days: $79 each (≈ $316 for 4) for Dec 17, Jan 1 or Jan 2, bought online at least 24 hours ahead.",
+          "until": "2026-12-15"
+        },
+        {
+          "text": "Deal days: $79 each (≈ $316 for 4) for Jan 1 or Jan 2, bought online at least 24 hours ahead.",
+          "from": "2026-12-16",
+          "until": "2026-12-31"
+        },
+        "Kids 3 and under are free, and ages 4 to 11 have their own price at checkout (read Nov 30), so your total may be lower. The park says most of its parking is free."
+      ],
       "source_label": "Silver Dollar City An Old Time Christmas page",
       "source_url": "https://www.silverdollarcity.com/theme-park/festivals/an-old-time-christmas/",
       "price_source_label": "Silver Dollar City tickets page",
       "price_source_url": "https://www.silverdollarcity.com/tickets/",
-      "price_observed_on": "2026-11-30",
-      "observed_on": "2026-11-03",
-      "table_note": "any-day price · child price at checkout",
-      "figure_label": "any-day price; $79 select days may have ended"
+      "price_observed_on": "2026-12-15",
+      "observed_on": "2026-12-15",
+      "table_note": [
+        {
+          "text": "any-day price; ≈ $316 on Jan 1, 2",
+          "until": "2026-12-31"
+        },
+        {
+          "text": "any-day price",
+          "from": "2027-01-01",
+          "until": "2027-01-02"
+        }
+      ],
+      "figure_label": "any-day price",
+      "xmas": {
+        "dec24": {
+          "status": "unread"
+        },
+        "dec25": {
+          "status": "unread"
+        }
+      },
+      "calendar_url": "https://www.silverdollarcity.com/calendar/",
+      "any_day": true
+    },
+    {
+      "id": "knotts-berry-farm",
+      "name": "Knott's Berry Farm",
+      "place": "Buena Park, CA",
+      "event": "Knott's Merry Farm",
+      "start_on": "2026-11-20",
+      "end_on": "2027-01-03",
+      "dates": "Nov 20 to Jan 3, select days",
+      "admission": "included",
+      "ticket_each": 69,
+      "price_note": "From $69 each online for the day you pick; $110 is shown beside it. Your date can cost more. The page lists no child price and no sale end. Tax may apply.",
+      "kids": [
+        "Santa's Christmas Cabin, daily when the park is open",
+        "Snoopy's holiday ice show",
+        "Tree lighting and the Snow and Glow show"
+      ],
+      "extra": "Parking from $40. Photos with Santa are sold; Mrs. Claus' Kitchen has a small fee.",
+      "watch": "Shows vary by day; times are in the park's app.",
+      "source_label": "Knott's Merry Farm page",
+      "source_url": "https://www.sixflags.com/knotts/events/merry-farm",
+      "observed_on": "2026-12-15",
+      "price_source_label": "Knott's Berry Farm daily tickets page",
+      "price_source_url": "https://www.sixflags.com/knotts/daily-tickets",
+      "price_observed_on": "2026-12-14",
+      "xmas": {
+        "dec24": {
+          "status": "unread"
+        },
+        "dec25": {
+          "status": "unread"
+        }
+      },
+      "calendar_url": "https://www.sixflags.com/knotts/park-hours"
     }
   ],
   "date_only_note": "Universal Orlando: Nov 14 to Jan 3. Included with tickets at Universal Studios Florida and Islands of Adventure, Universal's FAQ says; it doesn't say so for Epic Universe, which has new holiday decor this year. No year printed; we read it as this season. We could not read a day-ticket price.",
   "date_only_source_label": "Universal's guide to the holidays",
   "date_only_source_url": "https://blog.discoveruniversal.com/events/guide-to-the-holidays-at-universal-orlando-resort/",
-  "date_only_observed_on": "2026-11-14"
+  "date_only_observed_on": "2026-11-14",
+  "xmas_until": "2026-12-25"
 }

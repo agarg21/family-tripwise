@@ -10,27 +10,30 @@ const today = "2026-11-03";
 test("season records validate and family figures are the published price times 4", () => {
   assert.deepEqual(validateHolidayParks(data, today), []);
   const byId = Object.fromEntries(data.parks.map((p) => [p.id, familyCost(p)]));
-  assert.equal(byId["busch-gardens-williamsburg"], 136);
+  assert.equal(byId["busch-gardens-williamsburg"], 280); // Any Day Ticket $69.99, read Dec 15
   assert.equal(byId["hersheypark"], 200);
   assert.equal(byId["legoland-florida"], 276); // $69 online, tickets page read Dec 7
-  assert.equal(byId["six-flags-great-adventure"], 196);
+  assert.equal(byId["six-flags-great-adventure"], 156); // $39, read Dec 14
+  assert.equal(byId["busch-gardens-tampa"], 320);
+  assert.equal(byId["seaworld-orlando"], 280);
+  assert.equal(byId["knotts-berry-farm"], 276);
   assert.equal(byId["silver-dollar-city"], 380);
 });
 
 test("table runs lowest price first and the page states the party and estimate", () => {
   const ids = openParks(data, today).map((p) => p.id);
-  assert.equal(ids[0], "busch-gardens-williamsburg");
+  assert.equal(ids[0], "six-flags-great-adventure");
   const html = holidayParksPage(data, today);
   assert.match(html, /2 adults and 2 kids aged 4 and 8/);
-  assert.match(html, /lowest published price we saw/);
-  assert.match(html, /start at about \$136&nbsp;to&nbsp;\$380/);
+  assert.match(html, /lowest published price we could confirm/);
+  assert.match(html, /holiday-answer-figure">[^\n]*≈ \$156 to \$380/);
 });
 
 test("a date-only park is named without a family price", () => {
   const html = holidayParksPage(data, today);
   assert.match(html, /Universal Orlando: Nov 14 to Jan 3/);
   assert.doesNotMatch(html, /Universal[^<]*≈ \$/);
-  assert.match(html, /Not listed yet: Disney and Knott/);
+  assert.match(html, /Not listed yet: Disney, because/);
 });
 
 test("a park leaves after its season ends", () => {
@@ -41,16 +44,14 @@ test("a park leaves after its season ends", () => {
 
 test("a price past the age limit is replaced by check live, never shown as current", () => {
   const williamsburg = data.parks.find((p) => p.id === "busch-gardens-williamsburg");
-  assert.equal(priceIsFresh(williamsburg, "2026-12-13"), true); // Holiday Sale price, read Dec 13, no end shown: shown to Dec 13 only
-  assert.equal(priceIsFresh(williamsburg, "2026-12-14"), false);
-  const dec6 = holidayParksPage(data, "2026-12-13");
-  assert.match(dec6, /Busch Gardens Williamsburg, ≈ \$136 for 4 \(sale price\)/);
-  assert.match(dec6, /one day, sale price, estimate/);
-  assert.match(dec6, /≈ \$134 for our family of 4/); // Santa's Fireside Feast: 2 x $45 + 2 x $22, read Dec 13
-  assert.match(dec6, /sale end not posted, check live/);
-  const dec7Card = holidayParksPage(data, "2026-12-14").split('id="busch-gardens-williamsburg"')[1].split("</article>")[0];
-  assert.doesNotMatch(dec7Card, /\$33\.99|≈ \$136|Holiday Sale/);
-  assert.match(dec7Card, /showed only to Dec 13/);
+  assert.equal(priceIsFresh(williamsburg, "2026-12-25"), true); // Any Day Ticket read Dec 15, sale with no end shown: shown to Dec 25 only
+  assert.equal(priceIsFresh(williamsburg, "2026-12-26"), false);
+  const bgwCard = (day) => holidayParksPage(data, day).split('id="busch-gardens-williamsburg"')[1].split("</article>")[0];
+  assert.match(bgwCard("2026-12-16"), /from ≈ \$280<small>tickets for 4, one day, sale price, estimate/);
+  assert.match(bgwCard("2026-12-16"), /sale end not posted/);
+  assert.match(bgwCard("2026-12-16"), /≈ \$134 for our family of 4/); // Santa's Fireside Feast: 2 x $45 + 2 x $22, read Dec 13
+  assert.doesNotMatch(bgwCard("2026-12-26"), /\$69\.99|≈ \$280|\$33\.99/);
+  assert.match(bgwCard("2026-12-26"), /showed only to Dec 25/);
   const legolandFl = data.parks.find((p) => p.id === "legoland-florida"); // $69 offer read Dec 7, ends Jan 3
   assert.equal(priceIsFresh(legolandFl, "2027-01-03"), true);
   assert.equal(priceIsFresh(legolandFl, "2027-01-04"), false);
@@ -58,17 +59,22 @@ test("a price past the age limit is replaced by check live, never shown as curre
   assert.match(flCard, /≈ \$276/);
   assert.match(flCard, /sale price to Jan 3/);
   assert.doesNotMatch(flCard, /\$59|\$236/);
-  const sdc = data.parks.find((p) => p.id === "silver-dollar-city"); // tickets page read Nov 30
-  assert.equal(priceIsFresh(sdc, "2026-12-30"), true);
-  assert.equal(priceIsFresh(sdc, "2026-12-31"), false);
+  const sdc = data.parks.find((p) => p.id === "silver-dollar-city"); // tickets page read Dec 15
+  assert.equal(priceIsFresh(sdc, "2027-01-02"), true);
   const sdcCard = holidayParksPage(data, "2026-12-01").split('id="silver-dollar-city"')[1].split("</article>")[0];
-  assert.match(sdcCard, /any-day price; \$79 select days may have ended/);
+  assert.match(sdcCard, /any-day price; \$79 each on Jan 1 and 2/);
+  const sdcOn = (day) => holidayParksPage(data, day).split('id="silver-dollar-city"')[1].split("</article>")[0];
+  assert.match(sdcOn("2026-12-15"), /for Dec 17, Jan 1 or Jan 2/); // 24 hours ahead
+  assert.match(sdcOn("2026-12-17"), /for Jan 1 or Jan 2/);
+  assert.doesNotMatch(sdcOn("2026-12-17"), /Dec 17/);
+  assert.doesNotMatch(sdcOn("2027-01-01"), /Deal days/);
   assert.doesNotMatch(sdcCard, /lowest price we saw/);
-  const hershey = data.parks.find((p) => p.id === "hersheypark"); // tickets page read Dec 5: fresh past the Jan 3 season end (30 days to Jan 4)
+  const hershey = data.parks.find((p) => p.id === "hersheypark"); // tickets page read Dec 15: fresh past the Jan 3 season end
   assert.equal(priceIsFresh(hershey, "2027-01-03"), true);
-  assert.equal(priceIsFresh(hershey, "2027-01-05"), false);
-  const html = holidayParksPage(data, "2027-01-04"); // Hersheypark (Dec 5) has left; every other price read is past 30 days or its sale end
-  assert.doesNotMatch(html, /≈ \$/);
+  const old = structuredClone(data);
+  for (const p of old.parks) p.price_observed_on = "2026-12-01";
+  const html = holidayParksPage(old, "2027-01-04"); // every price read is past 30 days or its sale end
+  assert.doesNotMatch(html, /from ≈ \$|holiday-cost">≈/);
   assert.match(html, /Check live/);
   assert.doesNotMatch(html, /Ticket Costs for a Family of 4|lowest price first|lowest published price/);
 });
@@ -76,7 +82,7 @@ test("a price past the age limit is replaced by check live, never shown as curre
 test("the preschool tip drops its price when stale and the whole tip after 2026", () => {
   assert.match(holidayParksPage(data, today), /about \$150/);
   const stale = holidayParksPage(data, "2026-12-04");
-  assert.doesNotMatch(stale, /\$150/);
+  assert.doesNotMatch(stale, /about \$150/);
   assert.match(stale, /Preschool Card/);
   assert.doesNotMatch(holidayParksPage(data, "2027-01-02"), /Preschool Card/);
 });
@@ -100,7 +106,6 @@ test("SeaWorld San Antonio sale price (read Nov 29, Cyber Monday, no end stated)
   assert.match(holidayParksPage(data, "2026-11-30"), /about \$150/);
   const after = holidayParksPage(data, "2026-12-01");
   assert.doesNotMatch(after, /about \$150|#seaworld-san-antonio[^\n]*≈ \$200/); // Hersheypark is also ≈ $200 (Nov 28)
-  assert.match(after, /Nov 12 to Jan 4 is from our Nov 3 read/);
 });
 
 test("a sale price hides after price_until with its own reason", () => {
@@ -142,4 +147,39 @@ test("Dec 31 tips leave the San Diego area park cards on Jan 1", () => {
     assert.match(card(id, "2026-12-31"), /Thu Dec 31/, id);
     assert.doesNotMatch(card(id, "2027-01-01"), /Dec 31|fireworks night left/, id);
   }
+});
+
+test("Christmas Eve and Day: each park's own answer, gone after the day", () => {
+  const rows = (day) => [...(holidayParksPage(data, day).match(/<tbody>([\s\S]*?)<\/tbody>/)[1]).matchAll(/<tr>.*?<\/tr>/g)].map((m) => m[0]);
+  const row = (id, day) => rows(day).find((x) => x.includes(`#${id}"`));
+  assert.match(row("busch-gardens-tampa", "2026-12-16"), /9 a\.m\. to 8 p\.m\..*9 a\.m\. to 10 p\.m\./);
+  assert.match(row("hersheypark", "2026-12-16"), /<strong>Closed<\/strong>/);
+  assert.match(row("knotts-berry-farm", "2026-12-16"), />Check<.*>Check</);
+  const eve = holidayParksPage(data, "2026-12-24");
+  assert.match(eve, /<th scope="col">Dec 24<\/th><th scope="col">Dec 25<\/th>/);
+  assert.match(eve, /Open Christmas Day:<\/strong> [^\n]*Busch Gardens Williamsburg/);
+  assert.match(eve, /Closed:<\/strong> <a href="#hersheypark">/);
+  assert.match(row("legoland-california", "2026-12-16"), /Likely open<small>/);
+  const day = holidayParksPage(data, "2026-12-25");
+  for (const html of [holidayParksPage(data, "2026-12-16"), eve, day]) assert.doesNotMatch(html, /p\.m\.\./);
+  assert.match(eve, /All about Santa/);
+  assert.doesNotMatch(day, /All about Santa|Santa on select nights|Breakfast with Santa, select/);
+  assert.match(day, /Santa&#39;s photos ended Dec 24/);
+  assert.doesNotMatch(day, /<th scope="col">Dec 24<|<strong>Christmas:<\/strong> Dec 24/);
+  assert.doesNotMatch(eve.split("Open Christmas Day:")[1].split("Likely open")[0], /LEGOLAND California|SeaWorld San Diego/); // their pages do not name the day
+  assert.match(day, /<th scope="col">Dec 25</);
+  const after = holidayParksPage(data, "2026-12-26");
+  assert.doesNotMatch(after, /<th scope="col">Dec 2|Open Christmas Day|<strong>Christmas:/);
+  assert.match(after, /<th scope="col">Season</);
+  const bad = structuredClone(data);
+  delete bad.parks[0].xmas.dec25;
+  bad.parks[1].xmas.dec24 = { status: "unread", hours: "x" };
+  assert.equal(validateHolidayParks(bad).length, 2);
+});
+
+test("the lowest-ticket pick describes the park it names; parks without a price come last", () => {
+  const html = holidayParksPage(data, "2026-12-16");
+  assert.match(html, /Lowest price we confirmed:<\/strong> <a href="#six-flags-great-adventure">[^<]*<\/a>\. The event comes with the park ticket/);
+  assert.doesNotMatch(html, /separate event ticket, so/);
+  assert.equal(openParks(data, "2026-12-16").at(-1).id, "seaworld-san-antonio");
 });

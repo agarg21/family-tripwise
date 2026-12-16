@@ -3883,7 +3883,6 @@
         "unread_label": "We couldn't confirm holiday hours, so check each calendar",
         "unknown_short": {
           "six-flags": "Holiday in the Park (Six Flags Fiesta Texas)",
-          "seaworld": "Christmas Celebration (SeaWorld)",
           "jw-ice": "ice! (JW Marriott Hill Country)"
         },
         "skip": [
@@ -3933,6 +3932,14 @@
             "dec25": "open",
             "dec25_note": "noon to 10 p.m.",
             "dec24": "hours not posted; usually 10 a.m. to 10 p.m."
+          },
+          {
+            "id": "seaworld",
+            "short": "SeaWorld San Antonio",
+            "dec24": "open; hours not posted, check price",
+            "dec25": "open",
+            "dec25_note": "open; hours not posted, check price",
+            "read": "2026-12-15"
           },
           {
             "id": "illuminate",
@@ -4950,7 +4957,7 @@
           "id": "seaworld",
           "name": "Christmas Celebration",
           "place": "SeaWorld San Antonio",
-          "dates": "Select dates, Nov 12, 2026 to Jan 4, 2027 (dates read Nov 3; page now lists select days only); from 1 p.m. on select days",
+          "dates": "Select dates, Nov 12, 2026 to Jan 4, 2027; from 1 p.m. on select days",
           "start_on": "2026-11-12",
           "end_on": "2027-01-04",
           "table_when": "Select dates, Nov 12 to Jan 4",
@@ -4969,10 +4976,14 @@
               "until": "2026-12-31"
             }
           ],
-          "extra": "Tax, fees, parking; dinner with Santa.",
+          "extra": "Tax, fees, parking. Dinner with Santa: $49.99 ages 10+, $22.99 ages 3 to 9 (≈ $146 for 4), plus park tickets.",
           "extra_stale": "Tax, fees, parking; dinner with Santa.",
           "cost_note": "Included with park admission.",
           "watch": [
+            {
+              "text": "SeaWorld says it is open Christmas Eve and Christmas Day; we couldn't read the hours.",
+              "until": "2026-12-25"
+            },
             {
               "text": "Kids 5 and under: SeaWorld's home page (read Dec 6) still offers a free Preschool Card, with free visits through Dec 31, 2026; use the \"Get your Preschool Card\" link there.",
               "until": "2026-12-31"
@@ -4987,8 +4998,12 @@
           "price_until": "2026-11-30",
           "sources": [
             {
-              "label": "SeaWorld Christmas page (read Nov 26)",
+              "label": "SeaWorld Christmas page (read Dec 15)",
               "url": "https://seaworld.com/san-antonio/events/christmas/"
+            },
+            {
+              "label": "SeaWorld Christmas upgrades (read Dec 15)",
+              "url": "https://seaworld.com/san-antonio/events/christmas/christmas-upgrades/"
             },
             {
               "label": "SeaWorld tickets",
@@ -4998,7 +5013,8 @@
               "label": "SeaWorld New Year's Eve (read Dec 5)",
               "url": "https://seaworld.com/san-antonio/events/new-years-eve/"
             }
-          ]
+          ],
+          "extra_observed_on": "2026-12-15"
         },
         {
           "id": "caverns",

@@ -731,7 +731,6 @@ test("San Antonio SeaWorld sale price (read Nov 29, Cyber Monday, no end stated)
   assert.match(holidayCityPage("san-antonio", data, "2026-11-30"), /From ≈ \$200/);
   const after = holidayCityPage("san-antonio", data, "2026-12-01");
   assert.doesNotMatch(after, /≈ \$200|\$49\.99 each/);
-  assert.match(after, /dates read Nov 3/);
 });
 
 test("NYC Thanksgiving storm news line (governor release Nov 25): shows through Nov 27, drops Nov 28", () => {
@@ -919,7 +918,8 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(saDay, /#zoo-lights">San Antonio Zoo<\/a>: 11 a\.m\. to 9 p\.m\.[^<]*<span class="holiday-nowrap">≈ \$32 for/);
   assert.match(saDay, /#pearl-ice-rink">[^<]*<\/a>: 11 a\.m\. to 4 p\.m\.[^<]*<span class="holiday-nowrap">≈ \$80 for/);
   assert.match(saDay, /Not on:<\/strong> <a href="#illuminate">/);
-  assert.match(saDay, /couldn&#39;t confirm holiday hours[^\n]*#seaworld">Christmas Celebration \(SeaWorld\)<\/a>/);
+  assert.match(saDay, /#seaworld">SeaWorld San Antonio<\/a>: open; hours not posted, check price/); // its own FAQ, read Dec 15
+  assert.doesNotMatch(saDay, /couldn&#39;t confirm holiday hours[^\n]*#seaworld"/);
   assert.match(saEve, /#rock-holidays">Rink at The Rock<\/a>: 11 a\.m\. to 7 p\.m\./);
   assert.doesNotMatch(saSection, /#caverns|#holidays-at-hemisfair/);
   // Boston's Dec 1-14 record (one line per day, nothing confirmed open Dec 25) keeps the say_none_open and unknown_inline forms covered.

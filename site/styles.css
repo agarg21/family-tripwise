@@ -3311,6 +3311,11 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
 .holiday-answer-figure strong { display: block; font-family: var(--font-head); font-size: var(--t-num); font-weight: 800; color: var(--c-teal-900); line-height: 1.2; }
 .holiday-answer-figure small { display: block; font-size: var(--t-sm); color: var(--c-ink-muted); max-width: var(--w-read); margin-top: var(--s-1); text-wrap: pretty; }
 .holiday-page #holiday-answer li { text-wrap: pretty; }
+.holiday-table-days thead th:nth-child(2) { text-align: right; }
+.holiday-table-days thead th:last-child { text-align: left; }
+.holiday-table-days thead th:nth-child(n + 3) { width: 24%; }
+@media (max-width: 480px) { .holiday-table-days thead th:nth-child(n + 3) { width: 22%; } .holiday-table-days th, .holiday-table-days td { padding: var(--s-2) var(--s-1); } .holiday-table-days th:nth-child(3), .holiday-table-days td:nth-child(3) { padding-left: var(--s-3); } .holiday-table-days td.holiday-cost { white-space: normal; } }
+@media (max-width: 360px) { .holiday-table-days tbody th a, .holiday-table-days .holiday-cost { font-size: var(--t-sm); } .holiday-table-days th, .holiday-table-days td { padding: var(--s-2) 0; } .holiday-table-days th:nth-child(n + 3), .holiday-table-days td:nth-child(n + 3) { padding-left: var(--s-2); } }
 .holiday-card h3, .holiday-table tbody th a { text-wrap: balance; }
 .holiday-figure small { text-wrap: pretty; }
 .holiday-hero-narrow .licensed-photo figcaption a { font-weight: 400; }
