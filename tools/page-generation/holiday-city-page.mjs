@@ -28,6 +28,8 @@ const dated = (v, today) => (Array.isArray(v) ? v.filter((p) => typeof p === "st
 
 export function validateHolidayCity(city) {
   const errors = [];
+  // A dated line without an until date never shows, so it would blank the answer figure's note in silence.
+  if (Array.isArray(city.answer_note) && city.answer_note.some((p) => typeof p !== "string" && !ISO.test(p.until ?? ""))) errors.push("answer_note: each dated part needs an until date");
   for (const ev of city.events) {
     for (const key of ["id", "name", "place", "dates", "cost_note", "extra", "watch"]) if (!ev[key]) errors.push(`${ev.id}: missing ${key}`);
     for (const key of ["start_on", "end_on", "observed_on"]) if (!ISO.test(ev[key] ?? "")) errors.push(`${ev.id}: bad ${key}`);
@@ -233,8 +235,15 @@ export function validateChristmasDays(city) {
     // The card's own record must speak to Dec 24/25: this block summarises recorded facts, it never adds new ones.
     const ev = city.events.find((x) => x.id === it.id);
     if (ev && !/Dec(ember)?\s(\d{1,2},\s)*2[45]\b|Dec(ember)?\s\d{1,2} to 2[45]\b|Christmas (Eve|Day)|Christmas \(Dec 25\)/.test(JSON.stringify([ev.dates, ev.kids, ev.watch]))) errors.push(`christmas_days ${it.id}: its record says nothing about Dec 24 or 25`);
+    if ((it.dec24_cost || it.dec24_pick) && (!it.dec24 || it.dec24 === "closed")) errors.push(`christmas_days ${it.id}: dec24_cost and dec24_pick need an open dec24`);
+    if (it.dec24_check && (!it.dec24 || it.dec24 === "closed" || it.dec24_pick)) errors.push(`christmas_days ${it.id}: dec24_check needs an open dec24 that is not the pick`);
+    if ((it.dec25_cost || it.dec25_pick) && it.dec25 !== "open") errors.push(`christmas_days ${it.id}: dec25_cost and dec25_pick need dec25 "open"`);
     if (it.read !== undefined && !ISO.test(it.read)) errors.push(`christmas_days ${it.id}: read must be an ISO date`);
-    if (/\$\d/.test(`${it.dec24 ?? ""} ${it.dec24_note ?? ""} ${it.dec25_note ?? ""}`)) errors.push(`christmas_days ${it.id}: holds a price`);
+    if (/\$\d/.test(`${it.dec24 ?? ""} ${it.dec24_note ?? ""} ${it.dec25_note ?? ""} ${it.dec24_cost ?? ""} ${it.dec25_cost ?? ""}`)) errors.push(`christmas_days ${it.id}: holds a price`);
+  }
+  for (const [pick, on] of [["dec24_pick", (it) => it.dec24 && it.dec24 !== "closed"], ["dec25_pick", (it) => it.dec25 === "open"]]) {
+    const picked = (block.items ?? []).filter((it) => it[pick]);
+    if (picked.length > 1 || (picked.length && block.items.find(on) !== picked[0])) errors.push(`christmas_days: ${pick} marks one outing, listed first that day`);
   }
   return errors;
 }
@@ -285,17 +294,33 @@ function christmasDaysSection(city, events, today, link) {
   // by_day (design P2, San Diego 12-15): opt-in; one card per day, each open outing with its cost for 4 on that day.
   if (block.by_day) {
     // day_price: an outside price for these two days (named source), in place of the card's wider outside price; hides with the card's read.
+    // dec24_cost, dec25_cost: what that one day costs in words, when the card's price is for something else (Chicago 12-16: the
+    // arboretum's card prices its night lights, but its grounds are free on Christmas Day) or the card has no price.
     const costOn = (it, iso) => {
+      const own = iso === xmas ? it.dec25_cost : it.dec24_cost;
+      if (own) return ` ${e(own)}.`;
       const ev = stepped(city.events.find((x) => x.id === it.id), iso);
       if (it.day_price) return fresh(ev, today) ? ` ${e(it.day_price).replace(/(?:From )?≈ \$[\d,]+ for 4/, (m) => `<span class="holiday-nowrap">${m}</span>`)}.` : "";
       return ev.free ? " Free." : ev.free_with ? ` ${e(ev.free_with)}${paidCard(ev, today) && paidCard(ev, iso) ? `; 4 rentals <span class="holiday-nowrap">${range(ev)}</span>` : ""}.` : paidCard(ev, today) && paidCard(ev, iso) ? ` <span class="holiday-nowrap">${range(ev)} for&nbsp;4.</span>` : !soldOut(ev, iso) && outsidePrice(ev, today) && outsidePrice(ev, iso) ? ` ${e(outsidePrice(ev, today)).replace(/^[a-z]/, (c) => c.toUpperCase()).replace("≈ $", "≈&nbsp;$")}.` : "";
     };
     // bold_costs (opt-in, design P2, NYC 12-16): the price or "Free" in each line is bold, and lines get list spacing.
     const boldCost = (html) => (block.bold_costs ? html.replace(/<span class="holiday-nowrap">[^]*?<\/span>|^ Free\b/, (m) => (m === " Free" ? " <strong>Free</strong>" : `<strong>${m}</strong>`)) : html);
-    const dayCard = (name, iso, on, off, text, offText) => `
-          <div class="holiday-card"><h3>${name}, ${e(day(iso))}</h3>
-            <ul${block.bold_costs ? ' class="holiday-picks"' : ""}>${on.map((it) => `<li>${shortLink(it)}: ${`${e(end(text(it) ?? "open"))}.`.replace(/\*\.$/, "*")}${boldCost(costOn(it, iso))}</li>`).join("")}</ul>${off.length ? `
+    // dec24_pick, dec25_pick: our under-6 pick for that day, labelled; list it first in the items.
+    const pickLabel = (it, iso) => ((iso === xmas ? it.dec25_pick : it.dec24_pick) ? "<strong>Our pick for under 6:</strong> " : "");
+    const dayLine = (it, iso, text) => `<li>${pickLabel(it, iso)}${shortLink(it)}: ${`${e(end(text(it) ?? "open"))}.`.replace(/\*\.$/, "*")}${boldCost(costOn(it, iso))}</li>`;
+    const dayList = (list, iso, text) => `<ul${block.bold_costs ? ' class="holiday-picks"' : ""}>${list.map((it) => dayLine(it, iso, text)).join("")}</ul>`;
+    // dec24_check (opt-in, persona P2, Chicago 12-16): outings without posted Christmas Eve hours get their own list under the firm ones.
+    // day_lead: one plain line on top of the Christmas Day card.
+    const dayCard = (name, iso, on, off, text, offText) => {
+      const check = iso === eve ? on.filter((it) => it.dec24_check) : [];
+      return `
+          <div class="holiday-card"><h3>${name}, ${e(day(iso))}</h3>${iso === xmas && block.day_lead ? `
+            <p>${e(block.day_lead)}</p>` : ""}
+            ${dayList(on.filter((it) => !check.includes(it)), iso, text)}${check.length ? `
+            <p><strong>No hours posted, so check first:</strong></p>
+            ${dayList(check, iso, text)}` : ""}${off.length ? `
             <p><strong>Not on:</strong> ${off.map(offText).join("; ")}.</p>` : ""}</div>`;
+    };
     // An outing with a Christmas Eve line above lacks only its Christmas Day hours (DC 12-15: the ballet, Enchant).
     // Then the two gaps are list lines, not one long grey note (design P2).
     const noHours = running.filter((ev) => !eveListed.has(ev.id));

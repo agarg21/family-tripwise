@@ -9453,34 +9453,88 @@
       ],
       "christmas_days": {
         "until": "2026-12-25",
+        "by_day": true,
+        "bold_costs": true,
         "eve_unknown": true,
         "items": [
+          {
+            "id": "griffin-msi",
+            "short": "Griffin Museum of Science and Industry",
+            "dec24": "9:30 a.m. to 4 p.m., indoors, strollers fine in most areas",
+            "dec25": "closed",
+            "dec24_pick": true,
+            "dec24_cost": "Museum admission: check price"
+          },
           {
             "id": "christkindlmarket",
             "short": "Christkindlmarket downtown",
             "dec24": "11 a.m. to 4 p.m., its last day",
-            "read": "2026-12-14"
-          },
-          {
-            "id": "griffin-msi",
-            "short": "Griffin Museum of Science and Industry",
-            "dec24": "9:30 a.m. to 4 p.m.",
-            "dec25": "closed"
+            "read": "2026-12-14",
+            "dec24_cost": "Free to enter"
           },
           {
             "id": "skydeck-holidays",
             "short": "Skydeck (Willis Tower)",
-            "dec24": "Santa photos 10 a.m. to 5 p.m.",
+            "dec24": "Santa photos 10 a.m. to 5 p.m., photo price not posted",
             "dec25": "open",
-            "dec25_note": "says it opens 365 days a year; Christmas Day hours not posted"
+            "dec25_note": "indoors, strollers fine; says it opens 365 days a year, but posts no Christmas Day hours",
+            "dec25_pick": true
           },
           {
             "id": "morton-illumination",
             "short": "Morton Arboretum grounds (Lisle)",
             "read": "2026-12-14",
             "dec25": "open",
-            "dec25_note": "free by day; members only before 9 a.m., closing time not posted; buildings and Children's Garden closed; Illumination not confirmed",
-            "dec24": "last entry 2 p.m., closes 3 p.m.; Illumination nights not confirmed"
+            "dec25_note": "daytime walk; members only before 9 a.m., closing time not posted; buildings and Children's Garden closed; light show not confirmed",
+            "dec24": "last entry 2 p.m., closes 3 p.m.; light show not confirmed",
+            "dec24_cost": "Admission: check price",
+            "dec25_cost": "Free"
+          },
+          {
+            "id": "maggie-daley-ribbon",
+            "short": "Maggie Daley Skating Ribbon",
+            "dec25": "open",
+            "dec25_note": "fewer sessions, times not posted; rental skates start at child size 8, and you can't carry a child on the ice",
+            "dec24": "open, fewer sessions; rental skates start at child size 8, and you can't carry a child on the ice",
+            "day_price": "≈ $84 for 4 at holiday prices, skates included",
+            "dec24_check": true
+          },
+          {
+            "id": "winter-wonderfest",
+            "short": "Winter WonderFest (Navy Pier)",
+            "dec25": "closed",
+            "dec24": "open (Navy Pier itself: 11 a.m. to 5 p.m.); lower price only if bought 48+ hours ahead",
+            "dec24_check": true
+          },
+          {
+            "id": "chicago-lightscape",
+            "short": "Lightscape (Botanic Garden)",
+            "dec25": "closed",
+            "dec24": "timed ticket; open, but no hours given",
+            "read": "2026-12-14",
+            "dec24_cost": "Check price",
+            "dec24_check": true
+          },
+          {
+            "id": "long-grove-vintage-holidays",
+            "short": "Long Grove Vintage Holidays",
+            "dec24": "last day",
+            "read": "2026-12-15",
+            "dec24_check": true
+          },
+          {
+            "id": "bass-pro-santa",
+            "short": "Bass Pro Santa (Bolingbrook)",
+            "dec24": "last day",
+            "dec24_check": true
+          },
+          {
+            "id": "ccm-winter-weeks",
+            "short": "Chicago Children's Museum",
+            "dec24": "not confirmed open; Navy Pier itself lists 11 a.m. to 5 p.m.",
+            "dec25": "closed",
+            "dec25_note": "Navy Pier is closed",
+            "dec24_check": true
           },
           {
             "id": "zoolights",
@@ -9490,50 +9544,14 @@
           },
           {
             "id": "holiday-magic",
-            "short": "Holiday Magic (Brookfield Zoo)",
+            "short": "Brookfield Zoo Holiday Magic",
             "dec25": "closed",
             "dec24": "closed",
             "dec24_note": "not on its event dates"
-          },
-          {
-            "id": "winter-wonderfest",
-            "short": "Winter WonderFest (Navy Pier)",
-            "dec25": "closed",
-            "dec24": "open, times not posted; Navy Pier itself 11 a.m. to 5 p.m."
-          },
-          {
-            "id": "chicago-lightscape",
-            "short": "Lightscape (Botanic Garden)",
-            "dec25": "closed",
-            "dec24": "open, hours not posted",
-            "read": "2026-12-14"
-          },
-          {
-            "id": "long-grove-vintage-holidays",
-            "short": "Long Grove Vintage Holidays",
-            "dec24": "last day, hours not posted",
-            "read": "2026-12-15"
-          },
-          {
-            "id": "bass-pro-santa",
-            "short": "Bass Pro Santa (Bolingbrook)",
-            "dec24": "last day, hours not posted"
-          },
-          {
-            "id": "maggie-daley-ribbon",
-            "short": "Maggie Daley Skating Ribbon",
-            "dec25": "open",
-            "dec25_note": "fewer sessions, times not posted",
-            "dec24": "open, fewer sessions, times not posted"
-          },
-          {
-            "id": "ccm-winter-weeks",
-            "short": "Chicago Children's Museum (Navy Pier)",
-            "dec24": "museum hours not posted; Navy Pier itself 11 a.m. to 5 p.m.",
-            "dec25": "closed",
-            "dec25_note": "Navy Pier is closed"
           }
-        ]
+        ],
+        "day_lead": "Few outings on this page are confirmed open, and none posts full Christmas Day hours. Check before you go.",
+        "by_day_note": "Some outings run on select dates only; see each card."
       },
       "also": {
         "observed_on": "2026-11-04",
@@ -11133,12 +11151,23 @@
           "label": "Open on Christmas Day",
           "note": "from ≈ $112 for 4 (check hours); Maggie Daley skating; Morton Arboretum grounds",
           "from": "2026-12-15",
-          "until": "2026-12-25"
+          "until": "2026-12-25",
+          "days_link": true
         }
       ],
       "hero_position": "50% 52%",
       "hero_narrow": true,
-      "answer_note": "estimate for the {n} priced outings, some starting prices. Not counted: McCormick skate rental, Griffin Museum entry.",
+      "answer_note": [
+        {
+          "text": "estimate for the {n} priced outings, some starting prices. Not counted: New Year's Eve parties, outings without clear prices.",
+          "until": "2026-12-31"
+        },
+        {
+          "text": "estimate for the {n} priced outings, some starting prices. Not counted: outings with no clear price for 4.",
+          "from": "2027-01-01",
+          "until": "2027-03-07"
+        }
+      ],
       "table_note": "Estimates, not quotes; we don't know whether tax or fees are added.",
       "answer_free_limit": 4,
       "snow_links": [
@@ -11218,6 +11247,10 @@
           {
             "label": "Book ahead",
             "text": "register all four of you for the noon party and buy zoo tickets before the day. We didn't check how many spots are left."
+          },
+          {
+            "label": "Getting home late",
+            "text": "CTA buses and trains are reported free from 10 p.m. Dec 31 to 4 a.m. Jan 1 (Secret Chicago; Metra and Pace not mentioned). We found no 2026 notice from CTA itself, so check before you go."
           }
         ],
         "read": "2026-12-16",
@@ -11245,6 +11278,10 @@
           {
             "label": "Navy Pier (read Dec 14)",
             "url": "https://navypier.org/pier-events/new-years-eve-fireworks/"
+          },
+          {
+            "label": "Secret Chicago (free CTA rides)",
+            "url": "https://secretchicago.com/chicago-transit-authority-molson-coors-free-nye-rides-2026/"
           }
         ]
       }
