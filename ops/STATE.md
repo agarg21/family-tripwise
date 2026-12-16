@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-16 transactions=10
-run: {id: 2026-12-16T15:04Z, started_at: 2026-12-16T15:04Z}
-last_public_release: 026e5216 12-16 deploy runs the full build (hotel holiday prices drop on time); before: f4fea156 Orlando Christmas page
+today: 2026-12-16 transactions=11
+run: none
+last_public_release: 0372eadb 12-16 Las Vegas hotel rooms page (fees, guest limits, winter pools); before: 026e5216 deploy runs the full build
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 135 in 12-16 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-16 (15:03Z run) G13 + G16 (live 0372eadb): Las Vegas rooms page still showed Grand Chateau at $543 although our Dec 2 search found no price; now 12 hotels with guest limits, hotel fee + parking (Westgate ≈ $67 a night extra with a car) and winter pool closures. Chicago Christmas: Bass Pro + Navy Pier fireworks re-read, unchanged. Sphere Orlando flag closed (proposal only). Integrity PASS_WITH_P3, persona 3.92, design 4.1. NEXT: trend flags t-4c90027a2c (Mommy Poppins NYC weekend roundup), t-1c19c80fab (SA shoppers, likely no action); NYC room-setups (audit 8); G18 re-price from Dec 18 (HOLDS); A5 answer; picks row 1 from Dec 17; Dec 18-19 ski openings.
 - 12-16 (14:05Z run) G18 (live 026e5216): from Dec 18 the daily deploy would have failed and 6 city hotel pages kept Dec 25-27 prices; the deploy now runs the full build first. Dec 18 and Dec 25 rehearsals clean; integrity PASS_WITH_P3. NEXT: trend flag t-2d53877397 (Orlando Sphere plan; likely no family action yet); NYC room-setups (audit 8); G18 re-price from Dec 18 (HOLDS); A5 answer; picks row 1 from Dec 17; Dec 18-19 ski openings.
 - 12-16 (13:04Z run) G09w + G16 (live f4fea156): Great Wolf 48 Hour Sale has no price, 3 flags closed; Orlando Christmas page gets EPCOT (up to ≈ $816 for 4 Dec 24-30, news sites), ice! ≈ $107-$165 and Universal 3-day from ≈ $1,188; Boston + San Antonio show reported prices in bold. Integrity PASS_WITH_P3, persona 3.75, design 3.86. NEXT: Christmas/New Year price regen by Dec 18; A5 answer; NYC room-setups (audit 8); picks row 1 from Dec 17; Dec 18-19 ski openings.
-- 12-16 (12:03Z run) G16 /this-week/ cards (live bb16d296): EPCOT show times, Universal park by park, Gaylord about $107-$165, NYBG $100-$112, Boston Santa $35, Hogwarts about £218, Hyde Park hours; 'not published yet' gone. Integrity PASS_WITH_P3 (c3), persona 3.75, design 4.0. NEXT: Orlando Christmas page (EPCOT card, Gaylord price, Universal year); A5 answer; Christmas/New Year price regen by Dec 18; NYC room-setups (audit 8); picks row 1 from Dec 17.
