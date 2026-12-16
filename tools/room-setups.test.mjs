@@ -94,6 +94,9 @@ test("Las Vegas: newest search wins, fees and parking sit by the price, winter p
   const text = (day) => roomSetupsPage(lv, day).replace(/<[^>]+>/g, " ");
   assert.match(text("2026-12-16"), /Hotel fee \+ parking/);
   assert.match(text("2026-12-16"), /Winter pools:/);
+  assert.match(text("2026-12-16"), /≈\u00a0\$67 extra/, "fee plus parking is added up");
+  assert.match(text("2026-12-16"), /at the 3 hotels Google priced for both nights, seen Nov 29, 2026/);
+  assert.doesNotMatch(text("2026-12-16"), /Bunk beds\s+1 hotel\s*, from/, "no hotel price posing as the bunk suite's price");
   assert.match(text("2026-12-16"), /main pool closed until January 1, 2027/);
   assert.doesNotMatch(text("2027-01-01"), /main pool closed until January 1/);
   assert.doesNotMatch(text("2027-03-01"), /Winter pools:|until March 1|closed for winter/);

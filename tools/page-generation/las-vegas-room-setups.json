@@ -9,7 +9,7 @@
   "eyebrow": "Las Vegas · family hotel rooms",
   "h1": "Las Vegas hotel rooms that fit a family",
   "lead": "{n} hotels on and off the Strip sorted by the room you need: 2 bedrooms, a kitchen, a separate bedroom, bunk beds, two queens or free breakfast.",
-  "catch": "5 of these hotels list a nightly fee of about $40 to $62, and 8 charge for parking. Google's price may leave both out, so ask for the full total.",
+  "catch": "Travelocity lists a nightly fee ($40 to $62) at 5 of these hotels, and 8 charge for parking. With a car, Westgate adds about $67 a night. Google's price may leave this out.",
   "hero": {
    "src": "../images/las-vegas-strip-from-strat-2025.webp",
    "width": 1600,
@@ -48,10 +48,10 @@
   ],
   "season_note": {
    "label": "Winter pools",
-   "text": "Westgate, Four Seasons and Cancun Resort list their own pools as closed until March. Pick a winter stay for the room, not the pool.",
+   "text": "Travelocity lists the pools at Westgate, Four Seasons and Cancun Resort as closed until March. Tahiti Village closes its lazy river for winter.",
    "until": "2027-03-01"
   },
-  "extras_note": "Hotel fee and parking are per night for one car, from Travelocity or the hotel. \"No fee listed\" means the listing shows none, so ask."
+  "extras_note": "Fee and parking: per night for one car, tax may be extra, from Travelocity or the hotel. \"No fee listed\" means the listing shows none, so ask."
  },
  "read_on": "2026-12-16",
  "party": {
@@ -105,7 +105,7 @@
    "breakfast": "Not free (Travelocity)",
    "connecting": "Not stated",
    "crib": "No cribs or rollaways (Travelocity)",
-   "sleeps": "8 (hotel; the same page also says up to ten)",
+   "sleeps": "8 to 10 (hotel gives both)",
    "id": "westgate",
    "name": "Westgate Las Vegas Resort & Casino",
    "area": "Off-Strip, next to the Convention Center",
@@ -117,7 +117,7 @@
    ],
    "room": "Family Suite",
    "beds": "1 king plus \"a fun bunk bed set with three beds\" (hotel)",
-   "catch": "Google's price is the cheapest room for 4, likely not this suite. Travelocity does not list the suite, so ask the hotel for its price.",
+   "catch": "We found no price for the bunk suite itself. Google's price is the hotel's cheapest room for 4, and Travelocity does not list the suite, so ask.",
    "source": {
     "kind": "official",
     "label": "Hotel's Family Suite page",
@@ -158,7 +158,7 @@
    "sleeps": "6 (Travelocity)",
    "id": "homewood-city-center",
    "name": "Homewood Suites by Hilton Las Vegas City Center",
-   "area": "West of the Strip, Dean Martin Drive (\"0.50 miles\" from the Strip, hotel)",
+   "area": "About half a mile west of the Strip, Dean Martin Drive (hotel)",
    "price_title": "Homewood Suites by Hilton Las Vegas City Center",
    "setups": [
     "two-bedroom",
@@ -222,7 +222,7 @@
    ],
    "room": "2-bedroom loft",
    "beds": "2 doubles (Travelocity)",
-   "catch": "\"This property has no elevator access to rooms located on the second floor.\" With a stroller, ask for the ground floor. Only 2 doubles are listed for 6 people.",
+   "catch": "\"This property has no elevator access to rooms located on the second floor.\" Travelocity's loft card shows 2 doubles and also says \"1 bedroom\", so confirm two bedrooms.",
    "source": {
     "kind": "official",
     "label": "Hotel's rooms page",
@@ -230,7 +230,7 @@
     "read_on": "2026-11-29"
    },
    "notes": {
-    "two-bedroom": "2-bedroom loft, 570 sq ft; no elevator to the 2nd floor",
+    "two-bedroom": "2-bedroom loft, 570 sq ft; confirm both bedrooms; no elevator to the 2nd floor",
     "kitchen": "Full kitchens",
     "sleeps5": "2-bedroom loft sleeps 6, but only 2 doubles are listed",
     "breakfast": "Free buffet breakfast; no cribs"
@@ -320,7 +320,7 @@
     "breakfast": "Free breakfast; parking $20 a day"
    },
    "extras": "No fee listed · parking $20",
-   "fee": "No hotel fee listed (Travelocity); self parking $20 a day (hotel)",
+   "fee": "No hotel fee listed (Travelocity). Self parking $20 a day (hotel); Travelocity says $20 a stay.",
    "pool": "Outdoor pool; no winter closing dates listed, so ask (Travelocity)",
    "source2": {
     "kind": "booking",
@@ -348,7 +348,7 @@
     "breakfast"
    ],
    "room": "Two-room suite with 2 doubles",
-   "beds": "2 doubles and a double sofa bed (Travelocity)",
+   "beds": "2 doubles; some suites add a double sofa bed (Travelocity)",
    "catch": "\"Cribs: Not available\" (hotel), so bring a travel crib for a baby. Self parking costs more than at any other hotel here.",
    "source": {
     "kind": "official",
@@ -357,7 +357,7 @@
     "read_on": "2026-11-29"
    },
    "notes": {
-    "suite": "Two-room suite: 2 doubles + sofa bed, 420 sq ft",
+    "suite": "Two-room suite: 2 doubles, 420 sq ft",
     "sleeps5": "Two-room suite sleeps 5",
     "breakfast": "Made-to-order breakfast; no cribs"
    },
@@ -502,7 +502,7 @@
    ],
    "room": "Royal Tahitian 2 Bedroom Suite",
    "beds": "A king in each bedroom, plus sleeper sofas in both living areas (hotel)",
-   "catch": "Google showed no price for 4 on Jan 22–23; check live, then add the hotel fee.",
+   "catch": "No cribs or rollaways, and a $200 deposit (Travelocity). Google showed no price for 4 on Jan 22–23, so check live.",
    "source": {
     "kind": "official",
     "label": "Resort's 2-bedroom suite page",
@@ -572,7 +572,7 @@
    ],
    "room": "2-bedroom suite",
    "beds": "2 doubles (Travelocity)",
-   "catch": "Google showed no price for 4 on Jan 22–23; check live. Only 2 doubles are listed for 6 people in the 2-bedroom suite.",
+   "catch": "Travelocity's 2-bedroom card shows 2 doubles for 6 people and also says \"1 bedroom\", so confirm two bedrooms. Google showed no price for 4.",
    "source": {
     "kind": "official",
     "label": "Hotel's rooms page",
@@ -580,7 +580,7 @@
     "read_on": "2026-11-29"
    },
    "notes": {
-    "two-bedroom": "2-bedroom suite, 625 sq ft, sleeps 6",
+    "two-bedroom": "2-bedroom suite, 625 sq ft, sleeps 6; confirm both bedrooms",
     "kitchen": "Full kitchen",
     "suite": "1-bedroom suite: queen + sofa bed, sleeps 4",
     "sleeps5": "2-bedroom suite sleeps 6, but only 2 doubles are listed",
@@ -662,7 +662,7 @@
    ],
    "room": "2-bedroom suite",
    "beds": "Not stated",
-   "catch": "The pools and waterslides are the draw, and they are listed closed in winter. Google showed no price for 4 on Jan 22–23; check live.",
+   "catch": "Off the Strip, so plan on a car or paid rides. Google showed no price for 4; check live.",
    "source": {
     "kind": "official",
     "label": "Resort's family stay article",
@@ -694,10 +694,10 @@
     "read_on": "2026-12-15"
    },
    "extras": "Fee $40 · free parking",
-   "fee": "$39.55 a night hotel fee; free self parking; $300 deposit per stay (Travelocity)",
+   "fee": "$39.55 a night hotel fee; $300 deposit per stay (Travelocity). Free self parking (Hilton).",
    "pool": [
     {
-     "text": "Listed closed until March 1, 2027, dates can change (Travelocity)",
+     "text": "Listed closed until March 1, 2027 (Travelocity); the resort's own pages show no closing dates, so ask",
      "until": "2027-03-01"
     },
     {
