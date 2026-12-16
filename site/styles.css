@@ -3450,7 +3450,7 @@ main p.contributor-credit, main:has(.answer-box[data-plan]) .page-hero p.contrib
 }
 
 /* G18: Chicago hotel cards: the weekend price is the card's biggest figure; quiet links beside it. */
-:is(#chicago-hotel-1, #chicago-hotel-1 ~ .hotel-card, #san-diego-hotel-1, #san-diego-hotel-1 ~ .hotel-card) .hotel-facts dd > strong {
+:is([id^="chicago-hotel-"].hotel-card, #san-diego-hotel-1, #san-diego-hotel-1 ~ .hotel-card) .hotel-facts dd > strong {
   font-size: var(--t-num);
   line-height: 1.2;
 }
@@ -3540,7 +3540,7 @@ main p.contributor-credit, main:has(.answer-box[data-plan]) .page-hero p.contrib
   max-width: var(--w-read);
   font-weight: 400;
 }
-:is(#chicago-hotel-1, #chicago-hotel-1 ~ .hotel-card) .hotel-facts dd small ~ a {
+:is([id^="chicago-hotel-"].hotel-card) .hotel-facts dd small ~ a {
   font-size: var(--t-sm);
 }
 
@@ -3788,6 +3788,10 @@ details.detail-card.hotel-card:not([open]) { row-gap: 0; }
 #hotel-comparison[data-glance-first] .hotel-comparison.chi-compare :is(th, td):nth-child(3) { width: 34%; }
 #hotel-comparison[data-glance-first] .hotel-comparison.chi-compare td:first-child small { font-weight: 400; }
 #hotel-comparison .chi-table-note { margin-top: var(--s-4); }
+#chicago-hotel-intro ~ #hotel-comparison .review-label { font-weight: 400; }
+#hotel-comparison[data-glance-first] .hotel-comparison.chi-compare small a { white-space: nowrap; }
+#hotel-comparison[data-glance-first] .hotel-comparison.chi-compare .chi-phone-parking { display: none; }
+[id^="chicago-hotel-"].hotel-card .hotel-more { margin-top: var(--s-4); }
 [id^="chicago-hotel-"].hotel-card .hotel-facts { margin-bottom: var(--s-4); }
 @media (max-width: 600px) {
   #hotel-comparison[data-glance-first] .hotel-comparison.chi-compare :is(th, td) { padding: var(--s-3) var(--s-2); }
@@ -3795,4 +3799,9 @@ details.detail-card.hotel-card:not([open]) { row-gap: 0; }
   #hotel-comparison[data-glance-first] .hotel-comparison.chi-compare :is(th, td):nth-child(2) { width: 30%; }
   #hotel-comparison[data-glance-first] .hotel-comparison.chi-compare :is(th, td):nth-child(3) { width: 36%; font-size: var(--t-sm); }
   #hotel-comparison[data-glance-first] .hotel-comparison.chi-compare :is(th, td):nth-child(n+4) { display: none; }
+  #hotel-comparison[data-glance-first] .hotel-comparison.chi-compare .chi-phone-parking { display: block; }
+}
+@media (max-width: 360px) {
+  #hotel-comparison[data-glance-first] .hotel-comparison.chi-compare :is(th, td) { padding-inline: var(--s-1); }
+  #hotel-comparison[data-glance-first] .hotel-comparison.chi-compare :is(th, td):first-child { font-size: var(--t-xs); }
 }

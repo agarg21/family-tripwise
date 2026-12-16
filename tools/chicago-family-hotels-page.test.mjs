@@ -34,7 +34,7 @@ test("portable Chicago comparison retains the same records, dated samples and ca
   const rows = csv.trimEnd().split("\n").map((line) => [...line.matchAll(/"((?:[^"]|"")*)"(?:,|$)/g)].map((match) => match[1].replaceAll('""', '"')));
   assert.equal(csv, pages.chicagoHotelComparisonCsv());
   assert.equal(rows.length, 11);
-  assert.ok(rows.every((row) => row.length === 20 + holidayColumns));
+  assert.ok(rows.every((row) => row.length === 22 + holidayColumns));
   assert.deepEqual(rows.slice(1).map((row) => row[0]), expected.map((hotel) => hotel.name));
   // G18 (D39): weekend price, party, weekend, seen date; Christmas, New Year and facts-read columns follow.
   for (const [index, row] of rows.slice(1).entries()) {
