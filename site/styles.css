@@ -3369,11 +3369,15 @@ main p.contributor-credit, main:has(.answer-box[data-plan]) .page-hero p.contrib
 /* Las Vegas stay page (2026-12-16): each hotel carries one line of fee, parking and pool; the area table stacks on phones. */
 .area-hotels .area-hotel-grid-facts { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
 .area-hotels .area-hotel-grid-facts .area-hotel-list li { flex-wrap: wrap; padding: var(--s-2) 0; }
-.area-hotels .area-hotel-list li .area-hotel-facts { flex-basis: 100%; font-size: var(--t-sm); line-height: 1.45; }
+.area-hotels .area-hotel-grid-facts .area-hotel-list li { font-size: var(--t-base); }
+.area-hotels .area-hotel-grid-facts .area-hotel-list li small { font-size: var(--t-sm); }
+.area-hotels .quick-pick .area-hotel-facts { flex-basis: 100%; font-size: var(--t-base); font-weight: 400; line-height: 1.5; text-transform: none; color: var(--c-ink); }
+.area-hotels .quick-pick .area-hotel-facts > span { display: block; font-size: inherit; font-weight: inherit; text-transform: none; color: inherit; }
 .area-hotels .area-hotel-grid-facts .area-hotel-list li > b { max-width: 60%; }
 main:has(#las-vegas-stay-glance) :is(.page-section, .band) { padding-block: var(--s-6); }
 main:has(#las-vegas-stay-glance) :is(.quick-pick, .detail-card, .activity-card) { box-shadow: var(--shadow-card); border-radius: var(--r-md); }
 main:has(#las-vegas-stay-glance) .activity-card { min-height: 0; }
+main:has(#las-vegas-stay-glance) :is(h2, h3) { text-wrap: balance; }
 main:has(#las-vegas-stay-glance) .detail-card { align-content: start; }
 main:has(#las-vegas-stay-glance) .trust-panel { margin-top: var(--s-4); box-shadow: var(--shadow-card); }
 main:has(#las-vegas-stay-glance) .quick-pick strong { font-size: var(--t-lg); }

@@ -30,7 +30,7 @@ test("keeps one canonical, indexable six-area Las Vegas stay page", () => {
   assert.match(html, /<link rel="canonical" href="https:\/\/familytripwise\.com\/where-to-stay\/las-vegas-with-kids\.html">/);
   assert.doesNotMatch(html, /<meta[^>]+name="robots"[^>]+noindex/i);
   assert.equal((sitemap.match(/https:\/\/familytripwise\.com\/where-to-stay\/las-vegas-with-kids\.html/g) || []).length, 1);
-  assert.match(html, /Hotel fees, pools, trams and bus fares checked:<\/strong> December 9-16, 2026 \(High Roller and Downtown curfew: November 12; MGM hotel attractions: July 22\)/);
+  assert.match(html, /Hotel fees, pools, trams and bus fares checked:<\/strong> December 9-16, 2026 \(New York-New York: a May copy; High Roller, Downtown curfew: November 12; MGM hotel attractions: July 22\)/);
   assert.equal((html.match(/<tbody>[\s\S]*?<\/tbody>/)?.[0].match(/<tr>/g) || []).length, 6);
 
   for (const required of ["Center Strip", "South Strip", "North Strip", "South of the Strip", "Summerlin \\(west side\\)", "Downtown / Fremont"]) {

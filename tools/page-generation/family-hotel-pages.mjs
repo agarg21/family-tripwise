@@ -2235,7 +2235,8 @@ function stayAreaHotels({ key, hotels, city, seenLong, areas, anchor = key, oneH
   const caveat = (hotel) => hotel.areaNote ?? hotel.glanceLowNote;
   const priceText = (hotel) => { const w = weekendOf(hotel); return w?.any ? `${nb(city.figure(w))}${w.both ? "" : ` (${city.oneNight(w)})`}${caveat(hotel) ? `, ${caveat(hotel)}` : ""}` : "no price shown"; };
   const priceCell = (hotel) => { const w = weekendOf(hotel); return w?.any ? `${esc(nb(city.figure(w)))}${w.both ? "" : ` <small>${esc(city.oneNight(w))}</small>`}` : "<small>no price shown</small>"; };
-  const note = (hotel) => (caveat(hotel) ? ` <small>${esc(caveat(hotel))}</small>` : "");
+  const note = (hotel) => { const text = caveat(hotel) ?? (facts && weekendOf(hotel)?.any ? hotel.google?.tableNote : null); return text ? ` <small>${esc(text)}</small>` : ""; };
+  const factList = (pairs) => `<span class="area-hotel-facts">${pairs.map(([label, text]) => `<span><b>${esc(label)}:</b> ${esc(text)}</span>`).join("")}</span>`;
   const href = (index) => `./${key}-family-hotels.html#${anchor}-hotel-${index + 1}`;
   const average = (hotel) => (weekendOf(hotel)?.any ? weekendOf(hotel).average : Infinity);
   const sorted = (names) => names.map(byShort).sort((a, b) => average(a.hotel) - average(b.hotel));
@@ -2246,13 +2247,13 @@ function stayAreaHotels({ key, hotels, city, seenLong, areas, anchor = key, oneH
     return (both.length ? both : priced)[0]?.hotel ?? null;
   };
   // facts: one line of fee, parking and pool per hotel (LV, 12-16). extras: well-known hotels outside the guide, never priced here.
-  const extraRows = (area) => (extras[area] ?? []).map(({ name, href: url, text }) => `              <li><a href="${esc(url)}">${esc(name)}</a><b><small>price not checked</small></b><small class="area-hotel-facts">${esc(text)}</small></li>`);
+  const extraRows = (area) => (extras[area] ?? []).map(({ name, href: url, text }) => `              <li><a href="${esc(url)}">${esc(name)}</a><b><small>price not checked</small></b>${factList(text)}</li>`);
   const card = ([area, names, mapQuery]) => {
     const entries = sorted(names);
     if (!entries.length && extras[area]) return `          <article class="quick-pick area-hotel-card">
             <span>${esc(area)}</span>
             <strong class="area-hotel-from area-hotel-none">Price not checked</strong>
-            <p class="area-hotel-unit">None of our ${hotels.length} guide hotels is here. <a href="${googleMapsUrl(mapQuery)}">Hotels on a map</a></p>
+            <p class="area-hotel-unit">None in our ${hotels.length}-hotel guide yet; one option to check below. <a href="${googleMapsUrl(mapQuery)}">Hotels on a map</a></p>
             <ul class="area-hotel-list">
 ${extraRows(area).join("\n")}
             </ul>
@@ -2266,13 +2267,13 @@ ${extraRows(area).join("\n")}
     // A one-night "from" figure always says which night, as the glance and table do (one hotel or several).
     const head = !live ? "" : low
       ? `            <strong class="area-hotel-from">${single ? "" : "from "}${esc(nb(city.figure(weekendOf(low))))}</strong>
-            <p class="area-hotel-unit">a night${!weekendOf(low).both ? `, ${esc(city.oneNight(weekendOf(low)))}` : ""}, family of 4 · ${single ? "1 hotel in our guide · " : ""}${unitNote ? `${esc(unitNote)} · ` : ""}room size not checked</p>\n`
+            <p class="area-hotel-unit">a night${!weekendOf(low).both ? `, ${esc(city.oneNight(weekendOf(low)))}` : ""}, family of 4 · ${single ? "1 hotel in our guide · " : ""}${unitNote ? `${esc(unitNote)}${facts ? "" : " · "}` : ""}${facts ? "" : "room size not checked"}</p>\n`
       : `            <strong class="area-hotel-from area-hotel-none">No price shown</strong>
             <p class="area-hotel-unit">Google listed no price for our sample weekend (not sold out) · check live rates for your dates</p>\n`;
     return `          <article class="quick-pick area-hotel-card">
             <span>${esc(area)}</span>
 ${head}            <ul class="area-hotel-list">
-${entries.map(({ hotel, index }) => `              <li><a href="${href(index)}">${esc(hotel.shortName)}</a>${live && low ? `<b>${priceCell(hotel)}${note(hotel)}</b>` : ""}${facts ? `<small class="area-hotel-facts">${esc(facts(hotel, today))}</small>` : ""}</li>`).concat(extraRows(area)).join("\n")}
+${entries.map(({ hotel, index }) => `              <li><a href="${href(index)}">${esc(hotel.shortName)}</a>${live && (low || facts) ? `<b>${priceCell(hotel)}${note(hotel)}</b>` : ""}${facts ? factList(facts(hotel, today)) : ""}</li>`).concat(extraRows(area)).join("\n")}
             </ul>
           </article>`;
   };
@@ -2341,14 +2342,13 @@ const lasVegasStayAreas = [
   ["Summerlin (west side)", ["Red Rock"]]
 ];
 const lasVegasStayExtras = {
-  "North Strip": [{ name: "Circus Circus", href: "https://www.hotels.com/ho118583", text: "Hotel fee about $51 a night · free self parking · 2 queens for 4, about 350 sq ft · pool open March to October" }],
-  "Downtown / Fremont": [{ name: "Golden Nugget", href: "https://www.hotels.com/ho152625/", text: "Hotel fee about $52 a night, self parking included · 2 double beds for 4, about 370 sq ft · no cribs · pool closed November 5 to March 6" }]
+  "North Strip": [{ name: "Circus Circus", href: "https://www.hotels.com/ho118583", text: [["Hotel fee", "about $51 a night"], ["Parking", "free self parking"], ["Room for 4", "2 queens, about 350 sq ft"], ["Pool", "open March to October"]] }],
+  "Downtown / Fremont": [{ name: "Golden Nugget", href: "https://www.hotels.com/ho152625/", text: [["Hotel fee", "about $52 a night"], ["Parking", "self parking included in the fee"], ["Room for 4", "2 double beds, about 370 sq ft; no cribs"], ["Pool", "closed November 5 to March 6"]] }]
 };
 const lasVegasStayFacts = (hotel, today) => {
   const { fee, parking } = lasVegasBasic(hotel);
-  // The hotel page's own price warning (Four Seasons) travels with the figure while a price is live.
-  const warn = lasVegasCity.setPrice(hotel, "weekend", today)?.any && hotel.google?.tableNote ? `Price: ${hotel.google.tableNote.toLowerCase()} · ` : "";
-  return `${warn}${fee === null ? "No hotel fee" : `Hotel fee about $${Math.round(fee)} a night`} · Parking: ${parking.replace(/^(Self|Valet|Free)/, (word) => word.toLowerCase())} · Pool: ${lasVegasPool(hotel, today).replace(/^[A-Z](?=[a-z])/, (letter) => letter.toLowerCase())}`;
+  const lower = (text) => (/^(January|February|March|April|May|June|July|August|September|October|November|December)\b/.test(text) ? text : text.replace(/^[A-Z](?=[a-z])/, (letter) => letter.toLowerCase()));
+  return [["Hotel fee", fee === null ? "none" : `about $${Math.round(fee)} a night`], ["Parking", lower(parking)], ["Pool", lower(lasVegasPool(hotel, today))]];
 };
 const lasVegasStayAreaHotels = (today = q18Today) => stayAreaHotels({ key: "las-vegas", hotels: lasVegasFamilyHotels, city: lasVegasCity, seenLong: lasVegasSeenLong, areas: lasVegasStayAreas, fees: "taxes and resort fees", unitNote: "hotel fee may be extra", title: "Hotels by area: price, fees and pools", facts: lasVegasStayFacts, extras: lasVegasStayExtras }, today);
 
@@ -2361,7 +2361,7 @@ const lasVegasStayAreaHotels = (today = q18Today) => stayAreaHotels({ key: "las-
 // hotel names do not wrap (P3 11-12: "Rock)" alone on a line at 390).
 // San Diego and New York City 11-12: every family-of-4 Nov 5 row (SD 886, NYC 708; party 2 adults + kids 5, 8) shows visitors 4 and
 // no room fields (the visitors-5 rows are the separate family-of-5 searches), so rooms mode is on for all five stay pages.
-function stayAreaGlance({ key, hotels, city, seenLong, areas, extraNote = "taxes and fees may be extra", rooms = false, totalLine = null }, today = q18Today) {
+function stayAreaGlance({ key, hotels, city, seenLong, areas, extraNote = "taxes and fees may be extra", rooms = false, totalLine = null, lead = null, noneText = "none in our guide yet" }, today = q18Today) {
   const caveat = (hotel) => hotel.areaNote ?? hotel.glanceLowNote;
   const weekendOf = (hotel) => city.setPrice(hotel, "weekend", today);
   const byShort = (name) => { const hotel = hotels.find((entry) => entry.shortName === name); if (!hotel) throw new Error(`${key} stay glance hotel not in the record: ${name}`); return hotel; };
@@ -2381,11 +2381,11 @@ function stayAreaGlance({ key, hotels, city, seenLong, areas, extraNote = "taxes
             <p><strong>About how much a night?</strong> No current family price is shown. Check live rates for your dates. ${links}.</p>
         </section>`;
   return `      <section id="${key}-stay-glance" class="container answer-box hotel-budget-glance q18-glance" aria-label="Nightly cost at a glance">
-            <p><strong>About how much a night?</strong> Family of 4${rooms ? ` (${esc(q18Party)})` : ""}, ${esc(g18Sets.weekend.label)} (estimate${rooms ? " for all 4 guests" : ""}${extraNote ? `; ${esc(extraNote)}` : ""}):</p>
+            <p><strong>About how much a night?</strong> ${lead ? esc(lead) : `Family of 4${rooms ? ` (${esc(q18Party)})` : ""}, ${esc(g18Sets.weekend.label)} (estimate${rooms ? " for all 4 guests" : ""}${extraNote ? `; ${esc(extraNote)}` : ""}):`}</p>
             <ul>
 ${rows.map(({ area, hotel, w, single }) => `              <li><strong>${single ? "" : "From "}${esc(nb(city.figure(w)))}</strong> ${esc(area)} <small>(${esc(rooms ? (hotel.stayName ?? hotel.shortName).replace(/ /g, "\u00a0") : hotel.shortName)}${w.both ? "" : `, ${city.oneNight(w)}`}${caveat(hotel) ? `, ${esc(caveat(hotel))}` : ""})</small></li>`).join("\n")}
             </ul>
-${totalLine?.(today) ? `            <p>${totalLine(today)}</p>\n` : ""}${rooms ? `${unpriced.length || none.length ? `            <p class="q18-basis">${unpriced.length ? `${esc(unpriced.join(", "))}: no price for this weekend.${none.length ? " " : ""}` : ""}${none.length ? `${esc(none.join(", "))}: none in our guide yet.` : ""}</p>
+${totalLine?.(today) ? `            ${totalLine(today)}\n` : ""}${rooms ? `${unpriced.length || none.length ? `            <p class="q18-basis">${unpriced.length ? `${esc(unpriced.join(", "))}: no price for this weekend.${none.length ? " " : ""}` : ""}${none.length ? `${esc(none.join(", "))}: ${esc(noneText)}.` : ""}</p>
 ` : ""}            <p class="q18-basis">Google Hotels, seen ${esc(seenLong)}; ≈ is the Fri–Sat average. Room size and count not shown: confirm it sleeps 4. ${links}.</p>` : `            <p class="q18-basis">${unpriced.length ? `${esc(unpriced.join(", "))}: no price for this weekend. ` : ""}${none.length ? `${esc(none.join(", "))}: none in our guide yet. ` : ""}${esc(`Google Hotels, ${q18Party}, seen ${seenLong}; ≈ is the Fri–Sat average; room type not shown.`)} ${links}.</p>`}
         </section>`;
 }
@@ -2394,12 +2394,16 @@ const sanDiegoStayAreaGlance = (today = sanDiegoToday) => stayAreaGlance({ key: 
 const newYorkCityStayAreaGlance = (today = nycToday) => stayAreaGlance({ key: "new-york-city", hotels: newYorkCityFamilyHotels, city: nycCity, seenLong: nycSeenLong, areas: newYorkCityStayAreas, rooms: true }, today);
 // Chicago: destination charges at Embassy Suites and Sable are in the record (chicagoExtras); the lead line says "fees" to stay ≤30 words (G13 12-10).
 const chicagoStayAreaGlance = (today = q18Today) => stayAreaGlance({ key: "chicago", hotels: chicagoFamilyHotels, city: chicagoCity, seenLong: chicagoSeenLong, areas: chicagoStayAreas, extraNote: "taxes, parking, fees may be extra", rooms: true }, today);
-// The stay page's real-cost line: the lowest both-nights hotel, with its nightly fee and a car (same sum as the hotel page).
+// The stay page's real-cost line: 2 nights with the nightly fee and a car (same sums as the hotel page) for the lowest
+// both-nights hotel and the first-trip area's Vdara, then the winter pool warning. Both go when the prices go.
 const lasVegasStayTotal = (today) => {
-  const low = lasVegasFamilyHotels.map((hotel) => ({ hotel, total: lasVegasCarTotal(hotel, today) })).filter(({ total }) => total !== null).sort((a, b) => a.total - b.total)[0];
-  return low ? `<strong>2 nights with a car:</strong> about ${dollars(low.total)} at ${esc(low.hotel.shortName)} with its hotel fee and parking.` : null;
+  const totals = lasVegasFamilyHotels.map((hotel) => ({ name: hotel.shortName, total: lasVegasCarTotal(hotel, today) })).filter(({ total }) => total !== null).sort((a, b) => a.total - b.total);
+  if (!totals.length) return null;
+  const picks = [totals[0], ...totals.filter(({ name }, index) => index && name === "Vdara")];
+  const noPool = lasVegasFamilyHotels.filter((hotel) => lasVegasBasic(hotel).open === false).length;
+  return `<p><strong>2 nights with a car, if the hotel fee is extra:</strong> ${picks.map(({ name, total }) => `<strong>≈\u00a0${dollars(total)}</strong> ${esc(name)}`).join(", ")}. Before any tax not shown.</p>${lasVegasWinter(today) ? `\n            <p><strong>Winter pools:</strong> ${noPool} of our ${lasVegasFamilyHotels.length} hotels list no open pool.</p>` : ""}`;
 };
-const lasVegasStayAreaGlance = (today = q18Today) => stayAreaGlance({ key: "las-vegas", hotels: lasVegasFamilyHotels, city: lasVegasCity, seenLong: lasVegasSeenLong, areas: lasVegasStayAreas, extraNote: "taxes, hotel fees, parking not shown", rooms: true, totalLine: lasVegasStayTotal }, today);
+const lasVegasStayAreaGlance = (today = q18Today) => stayAreaGlance({ key: "las-vegas", hotels: lasVegasFamilyHotels, city: lasVegasCity, seenLong: lasVegasSeenLong, areas: lasVegasStayAreas, extraNote: "taxes, hotel fees, parking not shown", rooms: true, totalLine: lasVegasStayTotal, lead: `Family of 4 (${q18Party}), ${g18Sets.weekend.label}. Estimates; taxes, hotel fees and parking not shown:`, noneText: "price not checked" }, today);
 
 function sanAntonioFamilyHotelPage(today = q18Today) {
   const hotels = sanAntonioFamilyHotels;

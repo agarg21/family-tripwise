@@ -1584,8 +1584,8 @@ export const stayPages = {
     visibleFaqs: true,
     baseReplacements: [
       ["<h1>Where to stay in Las Vegas with kids</h1>", "<h1>Where to Stay in Las Vegas With Kids: 6 Areas Compared</h1>"],
-      ["<p>Compare the best family areas in Las Vegas by stroller ease, room size risk, parking, walkability, noise, pool access, and attraction proximity.</p>", "<p>First trip? Center Strip. Lowest price? South Strip. A kitchen and free parking? South of the Strip, with a car.</p>"],
-      ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Hotel fees, pools, trams and bus fares checked:</strong> December 9-16, 2026 (High Roller and Downtown curfew: November 12; MGM hotel attractions: July 22)</p>"],
+      ["<p>Compare the best family areas in Las Vegas by stroller ease, room size risk, parking, walkability, noise, pool access, and attraction proximity.</p>", "<p>First trip? Center Strip. Tight budget? South Strip. A kitchen and free parking? South of the Strip, with a car.</p>"],
+      ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Hotel fees, pools, trams and bus fares checked:</strong> December 9-16, 2026 (New York-New York: a May copy; High Roller, Downtown curfew: November 12; MGM hotel attractions: July 22)</p>"],
       ["<p><strong>How this guide was built:</strong> Family Tripwise compares official attraction and hotel information, family logistics, search-intent research, and practical planning tradeoffs like age fit, stroller friction, weather backup, nap timing, walking distance, and lodging base.</p>", "<p>Which area suits which family is our judgment, from these sources. We have not stayed at these hotels.</p>"],
       ["<img src=\"https://commons.wikimedia.org/wiki/Special:Redirect/file/Bellagio%20fountain%20show%202010%20las%20vegas.JPG\" alt=\"The Bellagio fountains and Las Vegas Strip at night.\" loading=\"eager\" decoding=\"async\">", "<img src=\"https://commons.wikimedia.org/wiki/Special:Redirect/file/Las%20Vegas%20Strip%20Skyline%20Panoramic%20View%20The%20STRAT%20Hotel%20Observation%20Deck.jpg?width=1600\" style=\"object-position:50% 60%\" alt=\"The Las Vegas Strip from high above, looking south: hotel towers in front, then the Sphere, the airport runways and mountains under a clear sky.\" width=\"1600\" height=\"733\" loading=\"eager\" fetchpriority=\"high\" decoding=\"async\">"],
       ["<figcaption>Photo: chensiyuan, Wikimedia Commons, CC BY-SA 4.0. <a href=\"https://commons.wikimedia.org/wiki/File:Bellagio_fountain_show_2010_las_vegas.JPG\">License and source</a>.</figcaption>", "<figcaption>The Las Vegas Strip looking south from The STRAT tower, October 2025. Photo: <a href=\"https://david.aughinbaugh.com\">Robert Conforti for the David Aughinbaugh II Photo Collection</a> via <a href=\"https://commons.wikimedia.org/wiki/File:Las_Vegas_Strip_Skyline_Panoramic_View_The_STRAT_Hotel_Observation_Deck.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Resized and cropped.</figcaption>"]
@@ -1593,20 +1593,20 @@ export const stayPages = {
     quickHeading: "Pick your area in one minute",
     quick: [
       ["First trip", "Center Strip", "The Bellagio fountains and the High Roller are here. Vdara has kitchenettes and no casino."],
-      ["Lowest price", "South Strip", "Excalibur has the lowest weekend price we found. A free tram links it with Luxor and Mandalay Bay."],
+      ["Tight budget", "South Strip", "Excalibur is a lower-price hotel with a castle theme. A free tram links it with Luxor and Mandalay Bay."],
+      ["Free shows, indoor rides", "North Strip", "Circus Circus has free circus acts (Friday to Monday when we checked) and an indoor ride park. Resorts World is newer and costs more."],
+      ["Old Vegas", "Downtown", "Neon Museum, Mob Museum and the Fremont Street light show. Loud and late; better for a visit than a base with little kids."],
       ["Kitchen and free parking", "South of the Strip", "Tahiti Village and Cancun Resort have one- and two-bedroom units. You need a car or a ride."],
-      ["Free shows, indoor rides", "North Strip", "Circus Circus has free circus acts and an indoor ride park. Resorts World is newer and costs more."],
-      ["Hiking and quiet", "Summerlin", "Red Rock resort is the base for Red Rock Canyon days, with bowling and a cinema on site."],
-      ["Old Vegas", "Downtown", "Neon Museum, Mob Museum and the Fremont Street light show. Loud and late; better for a visit than a base with little kids."]
+      ["Hiking and quiet", "Summerlin", "Red Rock resort is the base for Red Rock Canyon days, with bowling and a cinema on site."]
     ],
     matrixHeading: "What each area is like with kids",
     areaHeaders: ["Area", "Good for", "Near it", "Getting around", "The catch"],
     rows: [
-      ["Center Strip", "A first trip", "Bellagio, High Roller, Aria", "Free tram: Bellagio, Vdara, Aria, Park MGM. Monorail stations behind the east-side hotels", "Only 2 of our 10 hotels, and one showed no price. Big hotels mean long indoor walks"],
-      ["South Strip", "A low price, or a big resort", "Shark Reef aquarium, Big Apple Coaster", "Free tram: Excalibur, Luxor, Mandalay Bay. Monorail starts at MGM Grand", "Nightly hotel fees of about $51 to $62. Most pools close for winter"],
+      ["Center Strip", "A first trip", "Bellagio, High Roller, Aria", "Free tram: Bellagio, Vdara, Aria, Park MGM. Monorail stations behind the east-side hotels", "Big hotels mean long indoor walks. Our 2 hotels here list valet parking only"],
+      ["South Strip", "A lower price, or a big resort", "Shark Reef aquarium, Big Apple Coaster", "Free tram: Excalibur, Luxor, Mandalay Bay. Monorail starts at MGM Grand", "Nightly hotel fees of about $51 to $62. Most pools close for winter"],
       ["North Strip", "Indoor rides and free circus acts", "Adventuredome, Circus Circus, the STRAT", "Deuce bus along the Strip; Monorail ends at SAHARA", "Farther from the fountains and the South Strip sights"],
-      ["Downtown / Fremont", "A short stay built around museums", "Neon Museum, Mob Museum, Fremont Street", "Deuce bus to the Strip", "Light shows every hour until 2 a.m. Under-18s need a parent there from 9 p.m. on Fridays, Saturdays and holidays"],
-      ["South of the Strip", "Cooking, laundry and more space", "Las Vegas Boulevard, south of the big resorts", "Drive or ride. Tahiti Village's hotel fee includes a shuttle; ask where it stops", "Plan on a drive or ride to the main sights"],
+      ["Downtown / Fremont", "A short stay built around museums", "Neon Museum, Mob Museum, Fremont Street", "Deuce bus to the Strip", "Light shows every hour until 2 a.m. Under-18s need a parent with them from 9 p.m. on Fridays, Saturdays and holidays; the Strip has the same rule"],
+      ["South of the Strip", "Cooking, free parking and more space", "Las Vegas Boulevard, south of the big resorts", "Drive or ride. Tahiti Village's hotel fee includes a shuttle; ask where it stops", "Plan on a drive or ride to the main sights"],
       ["Summerlin (west side)", "Nature days and resort time", "Red Rock Canyon, Downtown Summerlin", "Drive or ride. The canyon has no public transit", "The Strip is a drive away, so plan one Strip day, not three"]
     ],
     areaNote: "Use the area to make a short list, then pick the exact hotel. Two hotels in one area can differ by hundreds of dollars a night.",
@@ -1618,19 +1618,19 @@ export const stayPages = {
     ],
     clusterHeading: "Plan the rest of the trip",
     clusterLinks: [
-      ["10 family hotels", "Room size, breakfast, reviews and holiday prices for each hotel named here.", "./las-vegas-family-hotels.html", "Compare Las Vegas family hotels"],
+      ["10 family hotels", "Room size, breakfast, review themes and the holiday prices we found for our 10 guide hotels.", "./las-vegas-family-hotels.html", "Compare Las Vegas family hotels"],
       ["Things to do with kids", "Twelve picks by age, cost and weather.", "../things-to-do/las-vegas-with-kids.html", "Open Las Vegas things to do with kids"],
       ["Things to do with teens", "Ten picks, cheapest first, with the cost for a family of 4.", "../things-to-do/las-vegas-with-teens.html", "Open Las Vegas with teens"],
       ["Family itinerary", "Day plans with meals, weather swaps and hotel breaks.", "../family-itinerary/las-vegas-with-kids.html", "Open the Las Vegas family itinerary"]
     ],
     faqTitle: "Las Vegas family stay FAQ",
     faqs: [
-      ["What is the best area to stay in Las Vegas with kids?", "For a first trip, start with Center Strip: the Bellagio fountains and High Roller are there, and a free tram links Bellagio, Vdara, Aria and Park MGM. For the lowest price, look at the South Strip. For a kitchen and free parking, look south of the Strip and plan on a car."],
+      ["What is the best area to stay in Las Vegas with kids?", "For a first trip, start with Center Strip: the Bellagio fountains and High Roller are there, and a free tram links Bellagio, Vdara, Aria and Park MGM. On a tight budget, start with the South Strip. For a kitchen and free parking, look south of the Strip and plan on a car."],
       ["Should families stay on the Strip or off it?", "Stay on the Strip if most of your plans are there and you do not want a car. Stay off it for space, a kitchen, free parking or Red Rock Canyon. Off the Strip, add the cost and time of every drive or ride back."],
       ["Is Downtown Las Vegas good for families?", "It is a good half day: the Neon Museum, the Mob Museum and the free Fremont Street light show. Light shows run every hour from 6 p.m. to 2 a.m., so ask for a room away from Fremont Street if you stay."],
       ["Can you visit Las Vegas with kids without a car?", "Yes, if you stay on the Strip. Two free trams, the Monorail and the Deuce bus cover much of it. Red Rock Canyon has no public transit, so it needs a car or a tour."]
     ],
-    sourcesIntro: "Hotel fees, parking, rooms and pools come from booking sites and hotel pages read December 15, 2026, listed on our Las Vegas family hotels page; Golden Nugget and Circus Circus listings were read December 16. Trams, Monorail and Adventuredome were read December 16; bus fares, Fremont Street and Red Rock Canyon December 9; High Roller and the Downtown curfew guide November 12. Shark Reef and the coaster come from MGM pages checked July 22, 2026. Hours and fares change, so check them before you go.",
+    sourcesIntro: "Hotel fees, parking, rooms and pools come from booking sites and hotel pages read December 15, 2026, listed on our Las Vegas family hotels page (New York-New York from a May 2026 copy; Grand Chateau's no-fee policy and $25 valet, and Red Rock's bowling and cinema, read November 5); Golden Nugget and Circus Circus listings were read December 16. Trams, Monorail and Adventuredome were read December 16; bus fares, Fremont Street and Red Rock Canyon December 9; High Roller and the Downtown curfew guide November 12; the Strip curfew and Bellagio fountains December 15-16. Shark Reef and the coaster come from MGM pages checked July 22, 2026. Hours and fares change, so check them before you go.",
     sources: [
       ["Las Vegas Monorail stations", "https://www.lvmonorail.com/stations/"],
       ["RTC fares and passes (Deuce)", "https://www.rtcsnv.com/ways-to-travel/fares-passes/"],
@@ -1641,6 +1641,8 @@ export const stayPages = {
       ["Golden Nugget on Hotels.com", "https://www.hotels.com/ho152625/"],
       ["Circus Circus on Hotels.com", "https://www.hotels.com/ho118583"],
       ["Adventuredome at Circus Circus", "https://www.circuscircus.com/attractions/adventuredome/"],
+      ["Bellagio fountain times on Travel Nevada (December 15)", "https://travelnevada.com/shows/fountains-of-bellagio/"],
+      ["Neon Museum plan your visit (December 16)", "https://neonmuseum.org/your-visit/"],
       ["Circus Circus free circus acts", "https://www.circuscircus.com/attractions/midway-circus-shows/"],
       ["High Roller", "https://www.caesars.com/linq/things-to-do/attractions/high-roller"],
       ["Red Rock Canyon NCA", "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon"],
@@ -2043,7 +2045,7 @@ export const itineraryPages = {
     clusterCards: [
       ["Choose your main stops", "Compare 12 current choices by age, heat, rain, budget, nap fit, and planning friction before placing one into the day.", "../things-to-do/las-vegas-with-kids.html", "Open Las Vegas things to do with kids"],
       ["Give teens one real choice", "Use the older-kid guide when a thrill, desert, immersive, skyline, history, or game stop should shape the route.", "../things-to-do/las-vegas-with-teens.html", "Open Las Vegas with teens"],
-      ["Choose the area to stay in", "Compare six areas by weekend price, hotel fees, winter pools and how you get around.", "../where-to-stay/las-vegas-with-kids.html", "Compare Las Vegas stay bases"],
+      ["Choose the area to stay in", "Compare six areas by weekend price, hotel fees, winter pools and how you get around.", "../where-to-stay/las-vegas-with-kids.html", "Compare Las Vegas areas"],
       ["Compare named hotels", "Use the ten-hotel page for rough nightly totals, room setup, pool role, official facts, recent online-review themes, and maps.", "../where-to-stay/las-vegas-family-hotels.html", "Compare Las Vegas family hotels"],
       ["Add a snow day", "For a winter trip, compare the ski hills near Las Vegas by kids' lesson ages and lift ticket prices before giving one day to the mountains.", "../ski/skiing-near-las-vegas-with-kids.html", "Open skiing near Las Vegas with kids"]
     ],
