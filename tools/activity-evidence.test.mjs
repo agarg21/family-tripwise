@@ -93,7 +93,7 @@ test("Vegas adapter retains every original cost, fee, age, source, confidence an
   }
   const neon = records.find(r=>r.name==="Neon Museum");
   assert.match(neon.fields.ticket_cost.value.cost_basis, /age 6/);
-  assert.match(neon.fields.ticket_cost.value.planning_label, /^From ≈ \$53-\$63/); // a range while age 6 stays unresolved (12-16)
+  assert.match(neon.fields.ticket_cost.value.planning_label, /^From ≈\s\$53-\$63/); // a range while age 6 stays unresolved (12-16)
   assert.match(records.find(r=>r.name.startsWith("Red Rock")).fields.ticket_cost.value.planning_label, /a car/);
   records[0].fields.ticket_cost.value.exclusions="mutated";
   assert.equal(JSON.stringify(activityPages),before);

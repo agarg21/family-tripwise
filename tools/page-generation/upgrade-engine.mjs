@@ -485,7 +485,7 @@ ${renderPersonaRoutes(page.personaRoutes)}
         <div class="container">
           <div class="section-heading">
             <p class="eyebrow">${esc(page.quickEyebrow || "Quick picks")}</p>
-            <h2>${esc(page.quickTitle || "Best choices by family situation")}</h2>
+            <h2${page.quickId ? ` id="${esc(page.quickId)}" style="scroll-margin-top:80px"` : ""}>${esc(page.quickTitle || "Best choices by family situation")}</h2>
           </div>
 ${page.quickNote ? `          <p class="review-label">${esc(page.quickNote)}</p>\n` : ""}${renderQuickPicks(page.quick)}
         </div>
@@ -631,7 +631,7 @@ function replaceSourceSection(html, page) {
   const section = `      <section class="container page-section source-section">
         <div class="section-heading">
           <p class="eyebrow">Sources checked</p>
-          <h2>Official sources and licensing notes</h2>
+          <h2>${esc(page.sourcesTitle || "Official sources and licensing notes")}</h2>
         </div>
 ${page.shortened ? `        <p>${esc(page.sourcesIntro || "Use these official pages to verify current details before planning around them.")}</p>
         <details class="detail-card hotel-card"><summary><strong class="hotel-card-title">All ${page.sources.length} sources</strong></summary>

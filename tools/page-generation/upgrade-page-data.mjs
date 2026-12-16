@@ -894,6 +894,8 @@ export const activityPages = {
     frontComparison: true,
     frontComparisonPrefix: "lv",
     frontComparisonClass: "lv-teen-glance",
+    quickId: "lv-activity-quick-picks",
+    frontComparisonExtraLink: ["#lv-activity-quick-picks", "Pick by age"],
     removeGeneratedBodySections: true,
     title: "Things to Do in Las Vegas With Kids: 12 Picks With Costs",
     description:
@@ -901,8 +903,8 @@ export const activityPages = {
     city: "Las Vegas",
     schemaName: "Las Vegas family activity options",
     baseReplacements: [
-      ["<p><strong>Last updated:</strong> July 22, 2026</p>", "<p><strong>Prices checked:</strong> December 9-16, 2026</p>"],
-      ["<p><strong>Source note:</strong> Official venue links are below. Age fit, duration, cost, stroller, weather, nap, booking, and value labels are Family Tripwise editorial estimates; recheck current attraction rules, hours, prices, and conditions before going.</p>", "<p>Time, age and \"why go\" labels are our estimates. Most prices come from the venues. Shark Reef, High Roller, Adventuredome and Tournament of Kings prices come from ticket sellers or travel sites. Check the exact ticket before you buy.</p>"]
+      ["<p><strong>Last updated:</strong> July 22, 2026</p>", "<p><strong>Prices checked:</strong> December 9-16, 2026 <span aria-hidden=\"true\">·</span> <strong>Pinball game prices last read:</strong> November 6, 2026</p>"],
+      ["<p><strong>Source note:</strong> Official venue links are below. Age fit, duration, cost, stroller, weather, nap, booking, and value labels are Family Tripwise editorial estimates; recheck current attraction rules, hours, prices, and conditions before going.</p>", "<p>Time, age and \"why go\" labels are our estimates. Shark Reef, High Roller, Adventuredome and Tournament of Kings prices come from ticket sellers or travel sites; the rest are the venues' own.</p>"]
     ],
     comparisonNote: "Cheapest first. Totals are our estimates for 2 adults and kids 6 and 10, tickets only. Parking, food and extras are not included.",
     comparisonClass: "ds-table teen-ds",
@@ -950,10 +952,10 @@ export const activityPages = {
         setting: "Indoor pay-per-play arcade museum",
         timeEstimate: "1-2 hrs",
         familyAdmissionEstimate: "Free entry",
-        costBasis: "Games 25¢ or 50¢ a play",
+        costBasis: "Games 25¢ or 50¢ a play (read Nov 6)",
         inclusions: "Entry for four.",
         exclusions: "Game play, transport, parking and food.",
-        currentCheck: "Its site says open 10 a.m. daily to 9 p.m., 10 p.m. Fri-Sat; Travel Nevada says 11 to 9",
+        currentCheck: "Go between 11 a.m. and 9 p.m. to be safe: its site says it opens at 10, Travel Nevada says 11",
         evidenceClass: "Official venue page",
         confidence: "High for admission; medium for hours",
         unknowns: "Holiday hours and which machines work.",
@@ -967,7 +969,7 @@ export const activityPages = {
         setting: "Outdoor scenic drive",
         timeEstimate: "Half day",
         familyAdmissionEstimate: "$20 a car",
-        costBasis: "BLM daily pass; check any booking fee when you reserve",
+        costBasis: "Daily pass for one car; check any booking fee when you reserve",
         inclusions: "One private vehicle.",
         exclusions: "Car hire, food and any booking fee.",
         currentCheck: "Oct 1-May 31: reserve online for 8 a.m.-5 p.m. entry. Nov-Feb the drive closes at 5 p.m. No public transit",
@@ -983,8 +985,8 @@ export const activityPages = {
         zone: "Downtown",
         setting: "Outdoor museum with timed admission",
         timeEstimate: "60-90 min",
-        familyAdmissionEstimate: "From ≈ $53-$63 for 4 in 2027",
-        costBasis: "From $21 adult, $10.50 ages 7-17, plus a ticket fee; its pages differ on whether age 6 is free. Until Dec 31, 2026: ≈ $63-$75 by day",
+        familyAdmissionEstimate: "From ≈ $53-$63 for 4 in 2027",
+        costBasis: "From $21 adult, $10.50 ages 7-17, plus a ticket fee; its pages differ on whether age 6 is free. Until Dec 31, 2026: ≈ $63-$75 by day",
         inclusions: "Base admission for two adults and the age-10 child; the higher figure also counts a youth ticket at age 6.",
         exclusions: "Ticket fee, tours, parking, transport and food.",
         currentCheck: "Open 3-11 p.m. Sept-May, last entry 10 p.m. Confirm the age-6 ticket. Daytime tickets in 2026: 3-5 p.m., last entry 4:30",
@@ -1000,7 +1002,7 @@ export const activityPages = {
         zone: "west of Downtown",
         setting: "Indoor museums plus outdoor gardens and trails",
         timeEstimate: "2-4 hrs",
-        familyAdmissionEstimate: "≈ $60 for 4",
+        familyAdmissionEstimate: "≈ $60 for 4",
         costBasis: "$18.95 adult, $10.95 ages 3-17, 2 and under free (visitor price)",
         inclusions: "Four general-admission tickets.",
         exclusions: "Special events, classes, transport and food.",
@@ -1010,6 +1012,24 @@ export const activityPages = {
         unknowns: "Special events and outdoor areas open that day.",
         checked: "2026-12-16",
         officialUrl: "https://www.springspreserve.org/visitor-information/tickets.html"
+      },
+      {
+        name: "High Roller observation wheel",
+        why: "Big views from a closed cabin. Ages 5 and up",
+        zone: "at the LINQ",
+        setting: "Enclosed observation wheel",
+        timeEstimate: "30-minute ride (official)",
+        familyAdmissionEstimate: "≈ $75-$105 for 4",
+        costBasis: "Vegas.com showed ≈ $75 before 5 p.m. and ≈ $97 anytime for a late-December visit, as a limited-time offer. An undated Fremont Street Experience list comes to ≈ $105 anytime",
+        inclusions: "Four tickets: daytime at the low end, anytime at the high end.",
+        exclusions: "Any fees not stated on the list, parking and food.",
+        currentCheck: "Price changes by date. 3 and under ride free. Go after 2 p.m. to be safe: Vegas.com says it opens at noon, Visit Las Vegas says 2",
+        evidenceClass: "Tourism price list and ticket seller, not the official page",
+        confidence: "Medium",
+        unknowns: "Price for your date; the hotel's own page posts none.",
+        checked: "2026-12-16",
+        officialUrl: "https://fremontstreetexperience.com/downtown-insider/things-to-do-in-las-vegas-teens/",
+        linkUrl: "https://www.vegas.com/attractions/on-the-strip/high-roller-las-vegas/"
       },
       {
         name: "DISCOVERY Children's Museum",
@@ -1029,33 +1049,16 @@ export const activityPages = {
         officialUrl: "https://discoverykidslv.org/visit/buy-tickets/"
       },
       {
-        name: "High Roller observation wheel",
-        why: "Big views from a closed cabin. Ages 5 and up",
-        zone: "at the LINQ",
-        setting: "Enclosed observation wheel",
-        timeEstimate: "30-minute ride (official)",
-        familyAdmissionEstimate: "≈ $105 for 4",
-        costBasis: "Anytime: $34.75 adult, $17.50 ages 4-12 on Fremont Street Experience's undated price list. Vegas.com showed ≈ $75 before 5 p.m. and ≈ $97 anytime, marked as a limited-time offer (Dec 16)",
-        inclusions: "Four anytime tickets.",
-        exclusions: "Any fees not stated on the list, parking and food.",
-        currentCheck: "Price changes by date. 3 and under ride free. Vegas.com lists noon opening, Visit Las Vegas 2 p.m.",
-        evidenceClass: "Tourism price list and ticket seller, not the official page",
-        confidence: "Medium",
-        unknowns: "Price for your date; the hotel's own page posts none.",
-        checked: "2026-12-16",
-        officialUrl: "https://fremontstreetexperience.com/downtown-insider/things-to-do-in-las-vegas-teens/"
-      },
-      {
         name: "Shark Reef Aquarium",
         why: "Sharks and fish indoors. All ages",
         zone: "Mandalay Bay, south Strip",
         setting: "Indoor aquarium and VR experience",
         timeEstimate: "90 min-2 hrs",
-        familyAdmissionEstimate: "≈ $110 for 4",
-        costBasis: "$29.99 adult, $24.99 ages 5-12, tax and fees in, on Vegas.com; 4 and under free",
+        familyAdmissionEstimate: "≈ $110 for 4",
+        costBasis: "$29.99 adult, $24.99 ages 5-12, tax and fees in, on Vegas.com for a late-December Sunday; other days may differ. 4 and under free",
         inclusions: "Aquarium and VR experience for four.",
         exclusions: "Parking, transport and food.",
-        currentCheck: "Vegas.com lists 10 a.m.-8 p.m. daily. The hotel's own page did not load, so compare before you buy",
+        currentCheck: "Vegas.com lists 10 a.m.-8 p.m. daily. We could not read the hotel's own price, so compare before you buy",
         evidenceClass: "Ticket seller, not the official page",
         confidence: "Medium",
         unknowns: "The hotel's own price and which slots sell out.",
@@ -1068,7 +1071,7 @@ export const activityPages = {
         zone: "off Strip",
         setting: "Indoor walk-through art",
         timeEstimate: "2-3 hrs",
-        familyAdmissionEstimate: "From ≈ $170-$180 for 4",
+        familyAdmissionEstimate: "From ≈ $170-$180 for 4",
         costBasis: "From $45 a ticket, kids' tickets from $40; the page does not give the kids' age or fees",
         inclusions: "Four starting-price tickets.",
         exclusions: "Fees, other AREA15 attractions, transport and food.",
@@ -1085,8 +1088,8 @@ export const activityPages = {
         zone: "Circus Circus, north Strip",
         setting: "Indoor amusement park",
         timeEstimate: "2-4 hrs",
-        familyAdmissionEstimate: "≈ $210 for 4, all riding",
-        costBasis: "All-day passes about $60 at 48 inches and taller, $30 under, in two September 2026 travel guides. One child under 48 inches here. The park's page posts no price",
+        familyAdmissionEstimate: "≈ $210 for 4, all riding",
+        costBasis: "All-day passes about $60 at 48 inches and taller, $30 under, in two September 2026 travel guides. All four at 48 inches or taller: ≈ $240. The park's page posts no price",
         inclusions: "Three full passes and one junior pass.",
         exclusions: "Arcade, midway games and food.",
         currentCheck: "Big rides need 42 or 48 inches. Regular hours from noon: Mon-Thu to 7, Fri-Sat to 10, Sun to 9. Free circus acts Fri-Mon from 12:30 p.m.",
@@ -1102,8 +1105,8 @@ export const activityPages = {
         zone: "Excalibur, south Strip",
         setting: "Indoor dinner show with horses",
         timeEstimate: "90 min (Vegas.com)",
-        familyAdmissionEstimate: "≈ $360-$400 for 4",
-        costBasis: "$90 to $100 each with fees for most December shows on Vegas.com, dinner included, before its bundle discount. 4 and up pay full price; 3 and under free on a lap",
+        familyAdmissionEstimate: "≈ $360-$400 for 4",
+        costBasis: "$90 to $100 each with fees for most December shows on Vegas.com, dinner included, before its bundle discount. 4 and up need a ticket; 3 and under free on a lap",
         inclusions: "Four show tickets with dinner and the seller's fees.",
         exclusions: "Drinks, photos, parking and transport.",
         currentCheck: "Usually 6 and 8:30 p.m. Loud bangs and fireworks: bring ear protection for sensitive kids",
@@ -1126,7 +1129,7 @@ export const activityPages = {
     ],
     detailsEyebrow: "Check before you buy",
     detailsTitle: "Check these before you buy",
-    detailsNote: "What can spoil each plan, and how to avoid it.",
+    detailsNote: "Open a card for what can spoil the plan and how to avoid it.",
     details: [
       ["Adventuredome", "An indoor amusement park at Circus Circus.", "Best when your kids are tall enough for the rides they want.", "Both roller coasters need 48 inches. Under that, kids get the smaller rides.", "Measure your kids first. El Loco, Canyon Blaster, Disk'O, Inverter and Sling Shot need 48 inches; NebulaZ needs 42.", "Frog Hopper and Thunderbirds take kids 36 to 58 inches.", "One guide says single rides cost about $8 to $13, which can beat a pass for two or three rides.", "Pair with the free circus acts, Friday to Monday from 12:30 p.m."],
       ["DISCOVERY Children's Museum", "Hands-on play, all indoors.", "Best for ages 1 to 9.", "It is closed most Mondays, and on Dec 24, Dec 25 and Jan 1.", "Park free in its garage (under 7 feet tall) and validate the ticket.", "Everyone from age 1 pays, parents too.", "Nevada residents pay $15.", "Pair with the Fremont Street light show, free on the hour from 6 p.m."],
@@ -1136,10 +1139,10 @@ export const activityPages = {
     plansEyebrow: "Sample plans",
     plansTitle: "Three easy days, then swaps",
     plans: {
-      "Three days, ≈ $190 for 4": "Day 1: flamingos and the Bellagio, free. Day 2: DISCOVERY ($80) and the Fremont Street light show, free. Day 3: Shark Reef (≈ $110). Parking, food and rides between stops are extra.",
-      "With kids 2 and 4": "Same three days, ≈ $140. The museum charges from age 1; Shark Reef is free at 4 and under.",
-      "Ride day": "Swap Day 3 for Adventuredome: ≈ $210 if all four ride and one child is under 48 inches.",
-      "Show night": "Tournament of Kings adds ≈ $360 to $400 with dinner. Skip it if loud bangs upset your child."
+      "Three days, ≈ $190 for 4": "Day 1: flamingos and the Bellagio, free.\nDay 2, not a Monday: DISCOVERY ($80), then the free Fremont Street light show.\nDay 3: Shark Reef (≈ $110).\nParking, food and rides between stops are extra.",
+      "With kids 2 and 4": "Same three days, ≈ $140. The museum charges from age 1; Shark Reef is free at 4 and under.",
+      "Ride day": "Swap Day 3 for Adventuredome: ≈ $210 if all four ride and one child is under 48 inches. Only two or three rides? Single tickets, about $8 to $13 each, may cost less.",
+      "Show night": "Tournament of Kings adds ≈ $360 to $400 with dinner. Skip it if loud bangs upset your child."
     },
     clusterEyebrow: "More Las Vegas planning",
     clusterTitle: "Hotels, areas and day plans",
@@ -1157,14 +1160,15 @@ export const activityPages = {
       ["What can kids do indoors in Las Vegas when it is hot or raining?", "DISCOVERY Children's Museum for ages 1 to 9, Shark Reef for any age, Adventuredome for rides, or Omega Mart for about 8 and up."],
       ["How much do three days of activities cost for a family of 4?", "About $190 in tickets for 2 adults and kids 6 and 10: one free day, DISCOVERY at $80 and Shark Reef at about $110. Parking, food, rides between stops and hotel are extra."]
     ],
-    sourcesIntro: "Read December 14-16, 2026: Flamingo habitat, Bellagio fountain times, Red Rock fee, Neon Museum 2027 admission, Springs Preserve, High Roller, Shark Reef, Omega Mart, Circus Circus free shows, Tournament of Kings, and both Adventuredome price guides. Read December 8-11: DISCOVERY price and hours, Pinball, Adventuredome hours and heights, Red Rock hours, Neon daytime price, Fremont Street light show and the Bellagio holiday display. Some pages were stored copies. Bellagio's, Mandalay Bay's and Excalibur's own pages did not load. Prices, hours and rules change, so check the exact ticket page near your visit.",
+    sourcesTitle: "Sources and photo credit",
+    sourcesIntro: "Each source below shows when we read it. Pinball game prices and Travel Nevada's Pinball hours were read November 6, 2026; everything else December 8-16. We could not read the Bellagio, Mandalay Bay or Excalibur pages, so check those hotels' sites for their own prices and hours. Some other pages were saved copies a day or so old.",
     sources: [
       ["Bellagio fountain times on Travel Nevada (December 15)", "https://travelnevada.com/shows/fountains-of-bellagio/"],
       ["Bellagio holiday display, Las Vegas tourism board (December 11)", "https://press.lvcva.com/news-releases/las-vegas-brings-holiday-magic-to-life-with-dazzling-displays-and-festive-experiences-all-season-lon/s/4e456f81-e3a5-4b9a-9f51-a2568b211633"],
       ["Flamingo Wildlife Habitat, Flamingo Las Vegas (December 16)", "https://www.caesars.com/flamingo-las-vegas/things-to-do/wildlife-habitat"],
       ["Flamingo Wildlife Habitat hours, Travel Nevada (December 16)", "https://travelnevada.com/animals-aquariums/flamingo-wildlife-habitat-2/"],
       ["Pinball Hall of Fame (December 9)", "https://pinballmuseum.org/direct.php"],
-      ["Pinball Hall of Fame on Travel Nevada", "https://travelnevada.com/museums/pinball-hall-of-fame/"],
+      ["Pinball Hall of Fame on Travel Nevada (game prices and hours, November 6)", "https://travelnevada.com/museums/pinball-hall-of-fame/"],
       ["Red Rock Canyon fees and planning (December 16)", "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon-national-conservation-area/planning-your-visit"],
       ["Red Rock Canyon hours and distance (December 9)", "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon"],
       ["Red Rock Canyon timed entry", "https://www.recreation.gov/timed-entry/10075177/ticket/10075178"],
@@ -1178,7 +1182,7 @@ export const activityPages = {
       ["High Roller on Visit Las Vegas (hours, December 16)", "https://www.visitlasvegas.com/listing/high-roller-observation-wheel-at-the-linq-promenade/37399/"],
       ["High Roller FAQ", "https://www.caesars.com/linq/high-roller/how-much-are-high-roller-tickets"],
       ["Shark Reef on Vegas.com (ticket seller, December 16)", "https://www.vegas.com/attractions/on-the-strip/mandalay-bay-shark-reef/"],
-      ["Shark Reef Aquarium, hotel page (did not load)", "https://mandalaybay.mgmresorts.com/en/entertainment/shark-reef-aquarium.html"],
+      ["Shark Reef Aquarium, hotel page (we could not read it)", "https://mandalaybay.mgmresorts.com/en/entertainment/shark-reef-aquarium.html"],
       ["Omega Mart tickets (December 16)", "https://meowwolf.com/visit/las-vegas/tickets"],
       ["AREA15 Code of Conduct (December 16)", teenAccess.sources[1].url],
       ["Adventuredome hours and heights (December 9)", "https://www.circuscircus.com/attractions/adventuredome/"],
@@ -1186,7 +1190,7 @@ export const activityPages = {
       ["Adventuredome pass prices, The Better Vacation (September 30, 2026)", "https://thebettervacation.com/las-vegas/adventuredome/amp/"],
       ["Adventuredome pass prices, Las Vegas Then and Now (September 10, 2026)", "https://lasvegasthenandnow.com/activities-for-kids-in-las-vegas/"],
       ["Tournament of Kings on Vegas.com (ticket seller, December 15)", "https://www.vegas.com/shows/production/tournament-of-kings-las-vegas/"],
-      ["Tournament of Kings, hotel page (did not load)", "https://excalibur.mgmresorts.com/en/entertainment/tournament-of-kings.html"],
+      ["Tournament of Kings, hotel page (we could not read it)", "https://excalibur.mgmresorts.com/en/entertainment/tournament-of-kings.html"],
       ["Fremont Street light show schedule (December 9)", "https://vegasexperience.com/viva-vision-light-show-schedule/"],
       ["Shark Reef photo source and license", "https://commons.wikimedia.org/wiki/File:Shark_Reef_Aquarium_at_Mandalay_Bay.jpg"]
     ]
@@ -1550,6 +1554,7 @@ export const activityPages = {
 // Las Vegas with kids: the comparison table is built from the same records as the schema and the evidence report.
 activityPages["things-to-do/las-vegas-with-kids.html"].rows = activityPages["things-to-do/las-vegas-with-kids.html"].costFrictionIndex
   .map((r) => [r.name, `${r.familyAdmissionEstimate}\n${r.costBasis}`, r.why, `${r.timeEstimate}, ${r.zone}`, r.currentCheck]);
+activityPages["things-to-do/las-vegas-with-kids.html"].rowLinks = Object.fromEntries(activityPages["things-to-do/las-vegas-with-kids.html"].costFrictionIndex.map((r) => [r.name, r.linkUrl || r.officialUrl]));
 
 export const stayPages = {
   "where-to-stay/san-diego-with-kids.html": {

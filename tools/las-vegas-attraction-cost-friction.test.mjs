@@ -47,6 +47,7 @@ test("family totals match their stated unit prices, and seller prices are named"
   shows("DISCOVERY Children's Museum", 4 * 20);
   shows("Springs Preserve", 2 * 18.95 + 2 * 10.95);
   shows("Shark Reef Aquarium", 2 * 29.99 + 2 * 24.99);
+  shows("High Roller observation wheel", 2 * 24.49 + 2 * 13.14);
   shows("High Roller observation wheel", 2 * 34.75 + 2 * 17.5);
   shows("Omega Mart at AREA15", 2 * 45 + 2 * 40);
   shows("Omega Mart at AREA15", 4 * 45);

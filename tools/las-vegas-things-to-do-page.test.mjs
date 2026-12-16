@@ -17,8 +17,8 @@ const activityNames = [
   "Red Rock Canyon Scenic Drive",
   "Neon Museum",
   "Springs Preserve",
-  "DISCOVERY Children's Museum",
   "High Roller observation wheel",
+  "DISCOVERY Children's Museum",
   "Shark Reef Aquarium",
   "Omega Mart at AREA15",
   "Adventuredome and free circus acts",
@@ -43,13 +43,13 @@ test("publishes one canonical 12-choice Las Vegas activity page, cheapest first"
 
   assert.match(html, /<title>Things to Do in Las Vegas With Kids: 12 Picks With Costs<\/title>/);
   assert.match(html, /<h1>Things to Do in Las Vegas With Kids: 12 Picks With Costs<\/h1>/);
-  assert.match(html, /Prices checked:<\/strong> December 9-16, 2026/);
+  assert.match(html, /Prices checked:<\/strong> December 9-16, 2026 .*Pinball game prices last read:<\/strong> November 6, 2026/);
   assert.match(html, /<link rel="canonical" href="https:\/\/familytripwise\.com\/things-to-do\/las-vegas-with-kids\.html">/);
   assert.doesNotMatch(html, /<meta[^>]+name="robots"[^>]+noindex/i);
   assert.equal((sitemap.match(/https:\/\/familytripwise\.com\/things-to-do\/las-vegas-with-kids\.html/g) || []).length, 1);
 
   const table = html.match(/<!-- activity-front:start -->[\s\S]*?<!-- activity-front:end -->/)[0];
-  assert.deepEqual([...table.matchAll(/role="rowheader">([^<]+)</g)].map((m) => m[1].replaceAll("&#39;", "'")), activityNames);
+  assert.deepEqual([...table.matchAll(/role="rowheader"><a href="https:[^"]+">([^<]+)</g)].map((m) => m[1].replaceAll("&#39;", "'")), activityNames);
   assert.deepEqual(activityPages[target].costFrictionIndex.map(({ name }) => name), activityNames);
   // Cheapest first: the first $ figure of each cost label never falls.
   const lows = activityPages[target].costFrictionIndex.map((r) => Number(r.familyAdmissionEstimate.match(/\$(\d+)/)?.[1] ?? 0));
@@ -62,7 +62,7 @@ test("the top box, plans and FAQ state the same three-day total as the itinerary
   const html = readFileSync(join(root, "site", target), "utf8");
   const main = html.slice(html.indexOf("<main"), html.indexOf("</main>"));
   assert.ok(main.indexOf("activity-glance") < main.indexOf("hero-photo-section"));
-  assert.equal((main.match(/≈ \$190/g) || []).length, 2);
+  assert.equal((main.match(/≈\s\$190/g) || []).length, 2);
   assert.match(main, /About \$190 in tickets/);
   assert.equal(Math.round(80 + 2 * 29.99 + 2 * 24.99), 190);
   assert.equal(Math.round(80 + 2 * 29.99), 140);

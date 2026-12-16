@@ -16,7 +16,7 @@ test("opt-in Vegas quality queue retains cost strings and exposes missing fields
   assert.deepEqual(report.summary,{mapped_pages:2,attractions:24,fields:120,unpriced_exact_visit_budgets:24,unmapped_activity_pages:4,unmapped_fields:24});
   assert.ok(report.unmapped_fields.every(r=>["weather","transport_check"].includes(r.field)));
   const neon=report.tasks.find(t=>t.name==="Neon Museum"&&t.field==="ticket_cost");
-  assert.match(neon.retained_value.planning_label,/^From ≈ \$53-\$63/);
+  assert.match(neon.retained_value.planning_label,/^From ≈\s\$53-\$63/);
   assert.equal(neon.retained_value.amount,null);
   assert.equal(neon.retained_on,"2026-12-16"); // 2027 admission page (G13 rank 12)
   assert.match(neon.retained_value.cost_basis,/age 6/);

@@ -21,14 +21,15 @@ export const activityGlances = {
   "things-to-do/las-vegas-with-kids.html": {
     beforePhoto: true,
     lead: "12 picks compared by family cost, time, area and height or age rules.",
-    free: [["the Flamingo Wildlife Habitat", "Flamingo Wildlife Habitat"], ["the Bellagio garden and fountains", "Bellagio garden and fountains"], ["Pinball Hall of Fame entry (games are pay per play)", "Pinball Hall of Fame"]],
+    free: [["the Flamingo Wildlife Habitat", "Flamingo Wildlife Habitat"], ["the Bellagio garden and fountains", "Bellagio garden and fountains"], ["entry to Pinball Hall of Fame", "Pinball Hall of Fame"]],
     figures: {
       title: "Family of 4 (2 adults, kids 6 and 10), estimate",
-      items: [["$20", "a car at Red Rock Canyon, plus any booking fee"], ["$80", "DISCOVERY Children's Museum"], ["≈ $110", "Shark Reef Aquarium"]],
-      basis: "Prices read Dec 9-16, 2026; Shark Reef's is from Vegas.com, a ticket seller."
+      items: [["$20", "a car at Red Rock Canyon, plus any booking fee"], ["$80", "DISCOVERY Children's Museum"], ["≈ $110", "Shark Reef Aquarium"]],
+      basis: "Prices read Dec 9-16, 2026; Shark Reef's is from Vegas.com."
     },
-    cost: ["Three easy days, ≈ $190 in tickets:", "flamingos and the Bellagio (free), DISCOVERY, then Shark Reef. With kids 2 and 4, ≈ $140. Parking, food, hotel extra."],
-    checkNote: "costs for 4 are in the table"
+    cost: ["Three easy days, ≈ $190 in tickets:", "flamingos and the Bellagio (free), DISCOVERY, then Shark Reef. Parking, food, hotel extra."],
+    under3: ["With kids 2 and 4:", "the same three days are ≈ $140."],
+    freeNote: "Also free: the Fremont Street light show, and circus acts Fri-Mon at Circus Circus."
   },
   "things-to-do/las-vegas-with-teens.html": {
     beforePhoto: true,
