@@ -137,7 +137,7 @@ function topPicks(data, prices) {
   const picks = data.page.top_picks ?? [];
   if (!picks.length) return "";
   const item = (t) => { const h = data.hotels.find((x) => x.id === t.id), p = prices[t.id]; return `<li><strong>${e(t.for)}:</strong> ${link(`#${h.id}`, h.name)}${p ? `, cheapest room <strong>${e(nightText(p))}</strong>` : ""}. ${e(t.why)}</li>`; };
-  return `<section id="start-here"><h2>Short on time? Start with these</h2><ul>${picks.map(item).join("")}</ul><p class="london-source">Our picks for beds, breakfast and fees, from listings. We have not stayed there.</p></section>\n`;
+  return `<section id="start-here"><h2>Short on time? Start with these</h2><ul>${picks.map(item).join("")}</ul><p class="london-source">Our picks for beds, breakfast and fees, from listings, not stays. The suite or apartment named may cost more than the cheapest room.</p></section>\n`;
 }
 
 function bookedSection(data) {
