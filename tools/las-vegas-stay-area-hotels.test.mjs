@@ -82,7 +82,7 @@ test("Las Vegas prices match the hotel page while live; the expired render shows
 
 test("the Las Vegas stay page dates its re-read sources and no longer promises total-night ranges", () => {
   assert.match(stay, /read December 15, 2026, listed on our Las Vegas family hotels page \(New York-New York from a May 2026 copy; .*read November 5\); Golden Nugget and Circus Circus listings were read December 16/);
-  assert.match(stay, /bus fares, Fremont Street and Red Rock Canyon December 9; High Roller and the Downtown curfew guide November 12\. Shark Reef and the coaster come from MGM pages checked July 22, 2026/);
+  assert.match(stay, /bus fares, Fremont Street and Red Rock Canyon December 9; High Roller and the Downtown curfew guide November 12; the Strip curfew and Bellagio fountains December 15-16\. Shark Reef and the coaster come from MGM pages checked July 22, 2026/);
   assert.doesNotMatch(stay, /rough total-night ranges|rough nightly total/);
 });
 
