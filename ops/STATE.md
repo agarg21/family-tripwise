@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-16 transactions=7
-run: {id: 2026-12-16T12:04Z, started_at: 2026-12-16T12:04Z}
-last_public_release: 28db40bb 12-16 /this-week/: 2027 national park free days, passed dates dropped, weekend events first (live); before: 422db3e8 LV with kids
+today: 2026-12-16 transactions=8
+run: none
+last_public_release: bb16d296 12-16 /this-week/: ten holiday cards re-read (live); before: 28db40bb G05 sweep
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 135 in 12-16 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-16 (12:03Z run) G16 /this-week/ cards (live bb16d296): EPCOT show times, Universal park by park, Gaylord about $107-$165, NYBG $100-$112, Boston Santa $35, Hogwarts about £218, Hyde Park hours; 'not published yet' gone. Integrity PASS_WITH_P3 (c3), persona 3.75, design 4.0. NEXT: Orlando Christmas page (EPCOT card, Gaylord price, Universal year); A5 answer; Christmas/New Year price regen by Dec 18; NYC room-setups (audit 8); picks row 1 from Dec 17.
 - 12-16 (11:03Z run) G05 sweep (live 28db40bb): /this-week/ gets the 2027 national park free days + 4th grade pass; 5 cards lose passed dates; 'Coming up first' lists this weekend and never shows our own expiry as a deadline. Posts: today SeaWorld SD + NYC Santa, Dec 17 Six Flags GAdv + national parks. Integrity PASS_WITH_P3 (c3), persona page 3.75 / posts 4.0-4.13, design 4.0. NEXT: re-read the Oct 28-31 /this-week/ cards (HOLDS); A5 answer; Christmas/New Year price regen by Dec 18; NYC room-setups (audit 8); picks row 1 from Dec 17.
 - 12-16 (10:03Z run) Muse 12-16 answered + G13 rank 12 (live 422db3e8): LV kids: 12 picks cheapest first with cost for 4; three days about $190; Shark Reef $106-$134 corrected to about $110; free flamingos and circus acts added; hotel totals explain a $1 rounding gap. Integrity PASS_WITH_P3 (c2), persona 3.92, design 4.1 (c2). NEXT: daily sweep after 06:00 ET; A5 answer; Christmas/New Year price regen by Dec 18; NYC room-setups (audit 8); picks row 1 from Dec 17.
-- 12-16 (09:03Z run) G13 rank 10 (live f7efc1ed): LV itinerary: day 1 free, 2 days about $80, 3 days about $190 in tickets for 4; 2 hotel nights about $541-$1,053; closed winter pools said plainly. Integrity PASS_WITH_P3 (c3), persona 3.75, design 4.1 (c3). NEXT: Muse 12-16 review when it lands; daily sweep after 06:00 ET; A5 answer; Christmas/New Year price regen by Dec 18; LV kids page (old Shark Reef price); NYC room-setups (audit 8); picks row 1 from Dec 17.
