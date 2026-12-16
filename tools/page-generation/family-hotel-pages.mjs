@@ -2060,7 +2060,7 @@ const sanAntonioPage = {
     parentCheck: "Ask if the lazy river and slide will be running on your dates, when food is served, and for the full total with fee and parking."
   },
   "JW Marriott": {
-    strengths: ["The biggest water park here: 9 acres, with an 1,100-foot lazy river and tube slides", "Two-queen rooms are 463 sq ft and sleep 5"],
+    strengths: ["The biggest water park here: 9 acres, with an 1,100-foot lazy river and tall slides", "Two-queen rooms are 463 sq ft and sleep 5"],
     familySetup: "Two-queen rooms are 463 sq ft and sleep 5 (Travelocity). Cribs are free and a rollaway is $25 a night. The resort gives out at most five water-park wristbands per room, and the big slides need a height of 48 inches.",
     priceNote: "Travelocity also lists a 1.24% destination fee.",
     parentCheck: "Ask which slides will be running, where building work is, and for the full total with fee and parking."
@@ -2072,14 +2072,14 @@ const sanAntonioPage = {
     parentCheck: "Ask which pools and slides will be open, shuttle times, crib policy, and for the full total with fee and parking."
   },
   "Wild Oak": {
-    strengths: ["Villas with full kitchens and laundry", "Indoor pool, lazy river and waterslides, with free parking"],
+    strengths: ["One- to three-bedroom villas have full kitchens and laundry; studios have a kitchenette", "Indoor pool, lazy river and waterslides, with free parking"],
     familySetup: "Studios (400 sq ft) and one-bedroom villas (876 sq ft) have a king and a sofa bed and sleep 4. Two-bedroom villas sleep 8, with no more than six adults; three-bedroom villas sleep 12. No cribs and no rollaways, so bring a travel crib. This is a vacation club: some low offers require a 120-minute sales presentation.",
     priceNote: "Larger villas cost more.",
     parentCheck: "Ask whether the rate needs a sales presentation, which villa you get, which pools will be open, and for the full total."
   },
   "Embassy Suites": {
     strengths: ["Two-room suites, so kids can sleep in their own room", "Free made-to-order breakfast, and a free evening reception"],
-    familySetup: "Two-room suites with two queens sleep 6 (Travelocity). Travelocity says cribs are not available. It lists a full renovation finished in October 2025.",
+    familySetup: "Two-room suites with two queens sleep 6 (Travelocity). Travelocity also lists a studio, so check the room name before you book. Travelocity says cribs are not available. It lists a full renovation finished in October 2025.",
     priceNote: "Hilton also lists a daily Texas Recovery Fee with no amount; Travelocity lists a 0.52% destination fee and a $75-a-night deposit.",
     parentCheck: "Ask for the exact beds, whether there is a door between the rooms, the daily fee, whether the pool is heated, and the full total with valet."
   },
@@ -2114,9 +2114,9 @@ const sanAntonioPage = {
     parentCheck: "Ask if the pool is heated, for a room away from event noise, and for the full total with fee and parking."
   },
   "Marriott Rivercenter": {
-    strengths: ["Connects to the Rivercenter mall, where LEGOLAND Discovery Center is", "Has an indoor pool"],
+    strengths: ["Connects to the Shops at Rivercenter mall", "Has an indoor pool"],
     familySetup: "Two-queen rooms are 286 sq ft for 4 (Travelocity). Cribs are free. It is a large convention hotel, so some dates are busy.",
-    priceNote: "Marriott lists the fee as $30 a day and gives back a $15 daily food and drink credit. Valet is $70 on its page.",
+    priceNote: "The $35 fee is Travelocity's figure, used in our total. Marriott lists $30 a day and gives back a $15 daily food and drink credit. Valet is $70 on its page and $60 on Travelocity.",
     parentCheck: "Ask about conventions on your dates, whether the outdoor pool is open, and for the full total with fee and parking."
   },
   Omni: {
@@ -2130,11 +2130,11 @@ const sanAntonioPage = {
 // pool: winter "sure" = the hotel says year-round or winter; "indoor" = an indoor pool is listed; null = no winter dates found.
 const sanAntonioBasics = {
   "Hyatt Hill Country": { tags: "water park · near SeaWorld", room: "2 queens", fee: 70.05, parking: "Self $25, valet $45", park: 25, breakfast: "Extra: about $12–$25 each", winter: null, pool: "Outdoor, listed as heated; ask about the lazy river and slide" },
-  "JW Marriott": { tags: "biggest water park", room: "2 queens, 463 sq ft (sleeps 5)", fee: 65.38, parking: "Self $34, valet $49", park: 34, breakfast: "Extra: about $32–$39 an adult, $15–$19 a child", winter: "sure", pool: "Temperature-controlled water park, promoted for winter" },
+  "JW Marriott": { tags: "biggest water park", room: "2 queens, 463 sq ft (sleeps 5)", fee: 65.38, parking: "Self $34, valet $49", park: 34, breakfast: "Extra: about $32–$39 an adult, $15–$19 a child", winter: "sure", pool: "Temperature-controlled water park, advertised for winter; ask which slides run" },
   "La Cantera": { tags: "near Six Flags", room: "2 queens, 395 sq ft", fee: 57, parking: "Self $25, valet $45", park: 25, breakfast: "Extra: about $40 each", winter: null, pool: "5 outdoor; no winter dates found, so ask" },
-  "Wild Oak": { tags: "kitchens in villas · free parking", room: "Studio or 1-bedroom: king + sofa bed", fee: 41.3, parking: "Free self parking", park: 0, breakfast: "Not free; price not listed", winter: "indoor", pool: "Indoor pool; ask about the lazy river" },
-  "Embassy Suites": { tags: "two rooms · free breakfast", room: "2-room suite, 2 queens (sleeps 6)", fee: null, feeText: "A daily fee applies; amount not listed (Hilton)", feeShort: "Hotel fee: amount not listed", parking: "Valet only, $62", park: 62, valet: true, breakfast: "Free", winter: null, pool: "Outdoor; ask if it is heated" },
-  Homewood: { tags: "kitchen · free breakfast", room: "2 doubles + sofa bed, 400 sq ft (sleeps 5)", fee: null, parking: "Valet only, about $62", park: 61.7, valet: true, breakfast: "Free", winter: null, pool: "Outdoor; ask if it is heated" },
+  "Wild Oak": { tags: "kitchens in villas · free parking", room: "Studio (kitchenette) or 1-bedroom villa (kitchen): king + sofa bed", fee: 41.3, parking: "Free self parking", park: 0, breakfast: "Not free; price not listed", winter: "indoor", pool: "Indoor pool; ask about the lazy river" },
+  "Embassy Suites": { tags: "two rooms · free breakfast", room: "2-room suite, 2 queens (sleeps 6)", fee: null, feeText: "A daily fee applies; amount not listed (Hilton)", feeShort: "Plus a daily fee, amount not listed", unpriced: true, parking: "Valet only, $62", park: 62, valet: true, breakfast: "Free", winter: null, pool: "Outdoor; ask if it is heated" },
+  Homewood: { tags: "kitchen · free breakfast", room: "2 doubles + sofa bed, 400 sq ft (sleeps 5)", fee: null, feeText: "1.25% of the rate (Travelocity)", feeShort: "Hotel fee: 1.25%", parking: "Valet only, about $62", park: 61.7, valet: true, breakfast: "Free", winter: null, pool: "Outdoor; ask if it is heated" },
   Home2: { tags: "kitchenette · free breakfast", room: "Studio: 2 queens + sofa bed, 320 sq ft (sleeps 6)", fee: null, parking: "Valet only, $60", park: 60, valet: true, breakfast: "Free", winter: null, pool: "Outdoor; ask if it is open and heated" },
   Drury: { tags: "free breakfast and evening food", room: "2 queens, 291 sq ft", fee: null, parking: "Valet $43 plus tax", park: 43, valet: true, breakfast: "Free, plus evening food", winter: "indoor", pool: "Indoor, plus a heated rooftop pool" },
   Contessa: { tags: "all suites", room: "Suite: 2 doubles", fee: 26.02, parking: "Valet only, $59 plus tax", park: 59, valet: true, breakfast: "Extra: about $15–$25 each", winter: "sure", pool: "Rooftop, heated year-round (hotel); Travelocity says closed from December, so ask" },
@@ -2407,10 +2407,10 @@ function sanAntonioFamilyHotelPage(today = q18Today) {
               <div><dt>Parking a day</dt><dd>${esc(basic.parking)}</dd></div>
               <div><dt>Breakfast</dt><dd>${esc(basic.breakfast)}</dd></div>
               <div><dt>${poolLabel}</dt><dd>${esc(basic.pool)}</dd></div>${total ? `
-              <div class="hotel-fact-wide"><dt>2 nights with a car</dt><dd>${total} <small>Google price + ${basic.valet ? "valet" : "self parking"}${basic.fee === null ? "" : " + hotel fee if it is extra"}, before any tax${basic.feeText ? " or daily fee" : ""} not shown</small></dd></div>` : ""}
+              <div class="hotel-fact-wide"><dt>2 nights with a car</dt><dd>${total} <small>Google price + ${basic.valet ? "valet" : "self parking"}${basic.fee === null ? "" : " + hotel fee if it is extra"}, before any tax${basic.unpriced ? " or daily fee" : basic.feeText ? " or the 1.25% fee" : ""} not shown</small></dd></div>` : ""}
               <div><dt>Map</dt><dd><a href="${googleMapsUrl(hotel.mapQuery)}">Open in Google Maps</a></dd></div>
             </dl>
-            <section><h4>Why compare it</h4><ul>${text.strengths.map((item) => `<li>${esc(item)}</li>`).join("")}</ul></section>${hotel.operationalNotice ? `
+            <section><h4>Why families pick it</h4><ul>${text.strengths.map((item) => `<li>${esc(item)}</li>`).join("")}</ul></section>${hotel.operationalNotice ? `
             <p class="hotel-room-note"><strong>Building work:</strong> Travelocity lists work on the outside and some guest rooms from July 9, 2026 to March 31, 2027, in business hours. Marriott's notice (read September 22) says there may be daytime noise and limits on balconies. Planning naps? Ask about your exact room. ${hotel.operationalSources.map(([label, url]) => `<a href="${esc(url)}">${esc(label)}</a>`).join("; ")}.</p>` : ""}
             <details class="hotel-more"><summary>Room details and what to ask</summary><p>${esc(text.familySetup)}</p><p>${esc(text.priceNote)} ${esc(text.parentCheck)}</p></details>
             <details class="hotel-more"><summary>Themes in online reviews sampled July 2026</summary><p>${esc(hotel.reviewSignal)}</p></details>
@@ -2430,13 +2430,13 @@ function sanAntonioFamilyHotelPage(today = q18Today) {
   }).join("\n");
   const totals = hotels.map((hotel) => ({ hotel, total: sanAntonioCarTotal(hotel, today) })).filter((entry) => entry.total).sort((a, b) => a.total - b.total);
   const [druryTotal, embassyTotal, jwTotal] = ["Drury", "Embassy Suites", "JW Marriott"].map((name) => carText(named(name)));
-  const glanceHotels = hotels.map((hotel) => carText(hotel) ? { ...hotel, glanceLowNote: `or ${carText(hotel)} with ${sanAntonioBasic(hotel).fee === null ? "valet parking" : "hotel fee and parking"}` } : hotel);
+  const glanceHotels = hotels.map((hotel) => carText(hotel) ? { ...hotel, glanceLowNote: `or ${carText(hotel)} with ${sanAntonioBasic(hotel).fee === null ? "valet" : "hotel fee and parking"}${sanAntonioBasic(hotel).unpriced ? ", plus a daily fee" : ""}` } : hotel);
 
   const faqs = [
-    ["What is the best family hotel in San Antonio?", `It depends on the trip. For a Downtown trip on a budget, look at Drury Plaza first: free breakfast, free evening food and an indoor pool${totals[0]?.hotel.shortName === "Drury" ? ", and the lowest 2-night total with a car of the hotels we could price" : ""}. Embassy Suites gives you two rooms. Homewood and Home2 have kitchens. For a water trip, JW Marriott has the biggest water park.`],
+    ["What is the best family hotel in San Antonio?", `It depends on the trip. For a Downtown trip on a budget, look at Drury Plaza first: free breakfast, free evening food and an indoor pool${totals[0]?.hotel.shortName === "Drury" ? ", and the lowest 2-night total with a car of the hotels we could price" : ""}. Embassy Suites has two-room suites. Homewood and Home2 have kitchens. For a water trip, JW Marriott has the biggest water park.`],
     ["Which San Antonio hotel pools are open in winter?", "JW Marriott promotes its temperature-controlled water park for winter. Omni La Mansion says its heated pool is open year-round. Hotel Contessa says its rooftop pool is heated year-round, though Travelocity lists it as closed from December to March. Drury Plaza, Marriott Rivercenter and Wild Oak Ranch list indoor pools. We found no winter dates for the rest. Read December 8 to 16, 2026 (some from fall copies); ask the hotel before you book."],
-    ["Should a family stay on the River Walk or at a San Antonio resort?", "Stay on the River Walk if the Alamo, the boats and Hemisfair lead the trip; you can walk, but parking costs $43 to $65 a night. Stay at a resort if pools, SeaWorld or Six Flags lead it. You will drive to Downtown, and three of the four resorts cost about $500 a night or more on our sample weekend."],
-    ["Which San Antonio hotels include breakfast or a kitchen?", "Embassy Suites, Homewood, Home2 and Drury include breakfast. Homewood has full kitchens and Home2 has kitchenettes. Drury also serves free evening food. Wild Oak villas have full kitchens but no free breakfast."],
+    ["Should a family stay on the River Walk or at a San Antonio resort?", `Stay on the River Walk if the Alamo, the boats and Hemisfair lead the trip; you can walk, but parking costs $43 to $65 a night. Stay at a resort if pools, SeaWorld or Six Flags lead it. You will drive to Downtown${liveFour ? ", and three of the four resorts cost about $500 a night or more on our sample weekend" : ""}.`],
+    ["Which San Antonio hotels include breakfast or a kitchen?", "Embassy Suites, Homewood, Home2 and Drury include breakfast. Homewood has full kitchens and Home2 has kitchenettes. Drury also serves free evening food. At Wild Oak, one- to three-bedroom villas have full kitchens and studios have a kitchenette, but breakfast is not free."],
     ["Do these nightly prices include hotel fees and taxes?", `${liveFour ? `Not necessarily. The figures are Google Hotels listing prices per night for 2 adults and kids 5 and 8, ${g18Sets.weekend.label}, seen ${sanAntonioSeenLong}. Google does not show the room type or which taxes and fees are included.` : "No current family price is shown on this page."} Seven of the twelve hotels list a nightly fee in dollars, about ${sanAntonioFeeRange}. Compare the full total for your dates before you book.`]
   ];
   const faqJson = {
@@ -2486,17 +2486,18 @@ ${city.glance(glanceHotels, [
         <p class="pick-heading"><strong>Pick by what you need</strong>${liveFour ? " (family of 4, a night, Jan 22–24)" : ""}</p>
         <ul class="pick-list">
           <li><span class="pick-chip">${totals[0]?.hotel.shortName === "Drury" ? "Start here" : "Free food"}</span> <span>Drury Plaza${priceOf("Drury")}: free breakfast and evening food, indoor pool, lowest valet price of our Downtown hotels. The catch: reviews mention slow, crowded elevators</span></li>
-          <li><span class="pick-chip">Two rooms</span> <span>Embassy Suites${priceOf("Embassy Suites")}: every room is a two-room suite, free breakfast</span></li>
+          <li><span class="pick-chip">Two rooms</span> <span>Embassy Suites${priceOf("Embassy Suites")}: two-room suites, free breakfast</span></li>
           <li><span class="pick-chip">A kitchen</span> <span>Homewood${priceOf("Homewood")} or Home2${priceOf("Home2")}: free breakfast too</span></li>
-          <li><span class="pick-chip">Water is the trip</span> <span>JW Marriott${priceOf("JW Marriott")}: biggest water park, promoted for winter. La Cantera${priceOf("La Cantera")}: near Six Flags; ask which pools are open</span></li>
+          <li><span class="pick-chip">Water is the trip</span> <span>JW Marriott${priceOf("JW Marriott")}: biggest water park, advertised for winter. The catch: building work listed to March 31. La Cantera${priceOf("La Cantera")}: near Six Flags; ask which pools are open</span></li>
+          <li><span class="pick-chip">Need a crib</span> <span>Free at Drury, Home2, Omni, Marriott Rivercenter, Hyatt Hill Country and JW Marriott. Others: ask, or bring one; five list none</span></li>
           <li id="san-antonio-room-fit"><span class="pick-chip">5 or more</span> <span>Home2 studios or Embassy two-queen suites (6), or a two-bedroom villa at Wild Oak (8)</span></li>
         </ul>
-        <p class="price-basis"><strong>Main catch:</strong> Downtown, parking is $43–$65 a night. Seven of the 12 also list a nightly hotel fee, about ${sanAntonioFeeRange}; Google may not include it.</p>${druryTotal && embassyTotal && jwTotal ? `
-        <p class="price-basis"><strong>2 nights with a car:</strong> Drury ${druryTotal}, Embassy Suites ${embassyTotal}, JW Marriott ${jwTotal} (if its hotel fee is extra). Estimates, before any tax not shown.</p>` : ""}
+        <p class="price-basis"><strong>Main catch:</strong> Downtown, parking is $43–$65 a night. Seven of the 12 also list a nightly hotel fee in dollars, about ${sanAntonioFeeRange}; Google may not include it.</p>${druryTotal && embassyTotal && jwTotal ? `
+        <p class="price-basis"><strong>2 nights with a car:</strong> Drury ${druryTotal}, Embassy Suites ${embassyTotal} plus a daily fee Hilton does not price, JW Marriott ${jwTotal} (if its hotel fee is extra). Estimates, before any tax not shown.</p>` : ""}
         <p class="price-basis">Not sure where to base? <a href="./san-antonio-with-kids.html">Compare San Antonio areas</a>.</p>
       </section>
       <section class="container trust-panel" aria-label="Information freshness">
-        <p><strong>Rooms, fees and pools checked:</strong> December 16, 2026 (some from fall copies; each card says which). <strong>Online-review themes sampled:</strong> July 2026. ${liveFour ? `<strong>Google family prices seen:</strong> ${sanAntonioSeenLong}.` : "No current family price shown."}</p>
+        <p><strong>Rooms, fees and pools checked:</strong> December 16, 2026 (some from pages saved in September to early December; each card says which). <strong>Online-review themes sampled:</strong> July 2026. ${liveFour ? `<strong>Google family prices seen:</strong> ${sanAntonioSeenLong}.` : "No current family price shown."}</p>
       </section>
       <section id="hotel-comparison" class="band" data-glance-first>
         <div class="container">
@@ -2532,7 +2533,7 @@ ${faqs.map(([question, answer]) => `          <details class="detail-card hotel-
         <p>On December 16, 2026 we read each hotel's Travelocity listing, plus pages from JW Marriott, La Cantera, Wild Oak, Contessa and Omni. Some listings came back as saved copies from fall. Each card gives its dates.</p>
         <details class="detail-card hotel-card"><summary><strong class="hotel-card-title">Method and all sources</strong></summary>
         <ul>
-          <li>Room sizes and how many people a room sleeps come from Travelocity, a booking site, except at Wild Oak (the resort's own page). Its fee lists may be incomplete.</li>
+          <li>Room sizes and how many people a room sleeps come from Travelocity, a booking site. At Wild Oak, how many people each villa sleeps is from the resort's own page. Its fee lists may be incomplete.</li>
           <li>Parking uses the hotel's own price where it posts one: Embassy Suites, Homewood, Home2, Drury, Contessa, Omni and Marriott Rivercenter.</li>
           <li>"None found" for a hotel fee means neither source listed a nightly dollar amount. Travelocity lists small percentage fees at some hotels; they are in the cards and not in our totals.</li>
 ${liveFour ? `          <li>"2 nights with a car" adds two days of the cheapest parking listed and two nights of the hotel fee to Google's price.</li>
@@ -2552,7 +2553,7 @@ ${sanAntonioHotelSources.map(([label, href]) => `          <li><a href="${esc(hr
 
   return pageShell({
     title: "Top Family Hotels in San Antonio: 12 Options by Trip Style",
-    description: "Compare 12 San Antonio family hotels: weekend price for a family of 4, the room that fits 4, hotel fees, parking, free breakfast and winter pools.",
+    description: liveFour ? "Compare 12 San Antonio family hotels: weekend price for a family of 4, the room that fits 4, hotel fees, parking, free breakfast and winter pools." : "Compare 12 San Antonio family hotels: the room that fits a family of 4, hotel fees, parking, free breakfast, kitchens and pools.",
     canonical: "where-to-stay/san-antonio-family-hotels.html",
     nav: [["./san-antonio-with-kids.html", "Where to stay"], ["../things-to-do/san-antonio-with-kids.html", "Things to do"], ["../family-itinerary/san-antonio-with-kids.html", "Itinerary"]],
     body

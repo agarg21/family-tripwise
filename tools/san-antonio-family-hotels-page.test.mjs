@@ -68,7 +68,7 @@ test("publishes one canonical 12-hotel San Antonio comparison", () => {
   }
   assert.doesNotMatch(html, /planning band|planning ceiling|planning range/);
   assert.doesNotMatch(html, /approximate total nightly price|rough total nightly price/);
-  assert.match(html, /Rooms, fees and pools checked:<\/strong> December 16, 2026 \(some from fall copies; each card says which\)/);
+  assert.match(html, /Rooms, fees and pools checked:<\/strong> December 16, 2026 \(some from pages saved in September to early December; each card says which\)/);
   assert.match(html, /Online-review themes sampled:<\/strong> July 2026/);
   assert.equal((html.match(/class="hotel-facts-date"/g) || []).length, 12);
   assert.match(html, /Hyatt's page, last readable September 5, 2026/);
@@ -127,10 +127,14 @@ test("fees, parking and 2-night car totals come from one record", () => {
     assert.ok(built.includes(`<b>≈\u00a0$${total.toLocaleString("en-US")}</b>`), `${name} ${total}`);
   }
   assert.equal((built.match(/class="with-car"/g) || []).length, 11, "Wild Oak has one priced night, so no total");
-  assert.match(built, /Seven of the 12 also list a nightly hotel fee, about \$26–\$70/);
+  assert.match(built, /Seven of the 12 also list a nightly hotel fee in dollars, about \$26–\$70/);
   assert.equal(Object.values(basics).filter((item) => item.fee !== null).length, 7);
   const unpriced = pages.sanAntonioFamilyHotelPage("2027-01-15");
-  assert.doesNotMatch(unpriced, /With car|2 nights with|lowest 2-night|Start here/i);
+  assert.doesNotMatch(unpriced, /With car|2 nights with|lowest 2-night|Start here|sample weekend/i);
+  assert.match(built, /studios have a kitchenette/);
+  assert.match(built, /Embassy Suites ≈\u00a0\$480 plus a daily fee Hilton does not price/);
+  // Crib pick: every hotel named as free says so in its own card; five say none are available.
+  assert.equal((built.match(/cribs are not available|No cribs/g) || []).length, 5);
   assert.doesNotMatch(pages.sanAntonioFamilyHotelPage("2027-03-01"), /<th>Pool in winter/);
 });
 
