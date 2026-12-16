@@ -357,7 +357,7 @@ function newYearsSection(city, events, today) {
             <caption><span>Earliest celebration first. Cost for 4 (${e(city.party)}) is an estimate.</span></caption>
             <thead><tr><th scope="col">Where</th><th scope="col">Time</th><th scope="col">Cost for 4</th></tr></thead>
             <tbody>
-${items.map((it) => `              <tr><th scope="row"><a href="${e(it.id ? `#${it.id}` : it.url)}">${e(it.name)}</a><small>${e(it.place)}</small><small class="holiday-when-inline">${e(it.when)}</small></th><td class="holiday-when">${e(it.when)}</td><td class="holiday-cost"><span class="holiday-nowrap">${cost(it)}</span>${it.note ? `<small>${e(it.note).replaceAll("≈ $", "≈&nbsp;$")}</small>` : ""}</td></tr>`).join("\n")}
+${items.map((it) => `              <tr><th scope="row"><a href="${e(it.id ? `#${it.id}` : it.url)}">${e(it.name)}</a><small>${e(it.place)}</small><small class="holiday-when-inline"><strong>${e(it.when)}</strong></small></th><td class="holiday-when">${e(it.when)}</td><td class="holiday-cost"><span class="holiday-nowrap">${cost(it)}</span>${it.note ? `<small>${e(it.note).replaceAll("≈ $", "≈&nbsp;$")}</small>` : ""}</td></tr>`).join("\n")}
             </tbody>
           </table>
         </div>

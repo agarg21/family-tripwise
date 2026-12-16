@@ -1332,7 +1332,7 @@
       "answer_free_limit": 2,
       "new_years": {
         "until": "2026-12-31",
-        "answer": "a noon countdown for ≈ $68, early fireworks at LEGOLAND, 9 p.m. fireworks at SeaWorld, and free buses and trolleys after 6 p.m.",
+        "answer": "a noon countdown in Escondido, an early fireworks countdown at LEGOLAND and 9 p.m. fireworks at SeaWorld",
         "items": [
           {
             "name": "Noon Year's Eve",
@@ -1346,9 +1346,9 @@
             "id": "legoland-bricktacular",
             "name": "Kids' New Year's Eve at LEGOLAND",
             "place": "Carlsbad",
-            "when": "Countdown 6:45 p.m. per San Diego Moms; LEGOLAND posts no time",
+            "when": "Fireworks countdown 6:45 p.m., per a local guide",
             "card_cost": true,
-            "note": "included with park tickets and select passes"
+            "note": "with park tickets and select passes; LEGOLAND posts no time"
           },
           {
             "name": "Fun-tastic Family Bash",
@@ -1356,7 +1356,7 @@
             "url": "https://www.towncountry.com/holidays/",
             "when": "6:30 to 9:30 p.m.; ball drop at 9 p.m.",
             "cost": "≈ $60 to $120",
-            "note": "$30 each ahead, $35 at the door; ask if your kids get in free"
+            "note": "$30 each ahead; ≈ $60 if both kids get in free"
           },
           {
             "id": "seaworld-christmas",
@@ -1364,25 +1364,25 @@
             "place": "Mission Bay",
             "when": "DJ party from 5 p.m.; fireworks 9 p.m.",
             "card_cost": true,
-            "note": "park tickets; check that they cover the fireworks"
+            "note": "park tickets cover the DJ party; the page doesn't say about fireworks"
           }
         ],
         "tips": [
           {
             "label": "Our pick for under 6",
-            "text": "the museum's noon countdown: bubbles, crafts and home by nap time. Its page also says \"additional fee\" in one spot, so confirm."
+            "text": "the museum's 10:30 a.m. or noon countdown, with bubbles and crafts. It's in Escondido, north of the city. The page also says \"additional fee\" in one spot, so confirm."
           },
           {
             "label": "Free rides",
-            "text": "no fare on MTS buses and trolleys from 6 p.m. until service ends, with trolleys running past 2 a.m."
+            "text": "no fare on MTS buses and trolleys from 6 p.m. until service ends, with trolleys running past 2 a.m. For North County trains and buses, check NCTD."
           },
           {
             "label": "Skating instead",
             "text": "Rady Children's Ice Rink closes early, at 5 p.m., ≈ $100 for 4 with skates."
           },
           {
-            "label": "Family Bash prices",
-            "text": "the resort's page reads as free for under-12s; a local guide says $30 applies from age 3. Overnight guests get in free."
+            "label": "Town and Country prices",
+            "text": "$35 each at the door. The resort's page reads as free for under-12s; a local guide says $30 applies from age 3. Overnight guests get in free."
           }
         ],
         "read": "2026-12-16",
@@ -4688,7 +4688,7 @@
               "until": "2026-12-25"
             },
             {
-              "text": "Closed New Year's Eve.",
+              "text": "The rink is closed New Year's Eve.",
               "until": "2026-12-31"
             },
             "Some movies are not for little kids, so check the list."
@@ -5112,7 +5112,7 @@
             "Looney Tunes holiday songs, a tree lighting and The Majesty of Christmas show",
             "Santa's Cottage, Looney Tunes and DC characters, and a holiday fountain",
             {
-              "text": "Dec 31: fireworks at 10 p.m.; the park stays open to 11 p.m.",
+              "text": "Dec 31: fireworks at 10 p.m.; the park stays open to 11 p.m. (check that your ticket covers them)",
               "until": "2026-12-31"
             }
           ],
@@ -5522,7 +5522,7 @@
             "place": "SeaWorld San Antonio, west side",
             "when": "Fireworks 9:15 p.m., weather permitting",
             "cost": "Check live",
-            "note": "park tickets; reserved seats with a buffet add ≈ $320"
+            "note": "park ticket price not confirmed; reserved seats with a buffet add ≈ $320"
           },
           {
             "id": "six-flags",
@@ -5530,7 +5530,7 @@
             "place": "Six Flags Fiesta Texas, northwest side",
             "when": "Fireworks 10 p.m.; park open to 11 p.m.",
             "card_cost": true,
-            "note": "park tickets, lowest online price; check your date"
+            "note": "park tickets, lowest online price; check that they cover the fireworks"
           },
           {
             "id": "holidays-at-hemisfair",
@@ -5538,7 +5538,7 @@
             "place": "Hemisfair, downtown",
             "when": "6 p.m. to midnight; fireworks at midnight",
             "cost": "Free",
-            "note": "food, rides and parking extra"
+            "note": "same night and park as the countdown; food, rides and parking extra"
           },
           {
             "name": "Rock the Clock party",

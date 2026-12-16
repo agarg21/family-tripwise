@@ -1287,6 +1287,8 @@ test("New Year's Eve tables (read Dec 16): San Antonio and San Diego times and c
   const d = section(sdPage("2026-12-16"));
   assert.match(d, /≈ \$68[^]*From ≈ \$276[^]*≈ \$60 to \$120[^]*From ≈ \$240/);
   assert.equal(4 * 17, 68);
+  assert.match(t, /check that they cover the fireworks/);
+  assert.match(d, /Fireworks countdown 6:45 p\.m\., per a local guide[^]*doesn(&#39;|')t say about fireworks/);
   for (const page of [sa, sdPage]) {
     const order = (html) => html.indexOf('id="new-years-eve"') < html.indexOf('id="holiday-table-title"');
     assert.equal(order(page("2026-12-25")), false);
