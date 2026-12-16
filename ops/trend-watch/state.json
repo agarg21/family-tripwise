@@ -41,22 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l12a85ea64134": "2026-12-16T03:00Z",
-    "tf9bdc8704fa0": "2026-12-16T03:00Z",
-    "l2b16ca34cfce": "2026-12-16T03:00Z",
-    "te2bfa1dda5f9": "2026-12-16T03:00Z",
-    "lf170c87177d4": "2026-12-16T03:00Z",
-    "t15d71e6e12b6": "2026-12-16T03:00Z",
-    "lcbf05a717892": "2026-12-16T03:00Z",
-    "t4ba972e8855c": "2026-12-16T03:00Z",
-    "l1880c71060fe": "2026-12-16T03:00Z",
-    "t15ce2263b252": "2026-12-16T03:00Z",
-    "lfabcaf254bc2": "2026-12-16T03:00Z",
-    "t4953d30248ba": "2026-12-16T03:00Z",
-    "l80966fe421e1": "2026-12-16T03:00Z",
-    "tfed09372f499": "2026-12-16T03:00Z",
-    "l36a4ed3d6876": "2026-12-16T03:00Z",
-    "t754508f1f03e": "2026-12-16T03:00Z",
     "le41a377645c9": "2026-12-16T10:00Z",
     "t0f317094512f": "2026-12-16T10:00Z",
     "l72e546472f98": "2026-12-16T10:00Z",
@@ -428,9 +412,24 @@
     "lcede6b741e4d": "2026-12-21T01:00Z",
     "ted43a6eae8ed": "2026-12-21T01:00Z",
     "l9bdd5beb421c": "2026-12-21T01:00Z",
-    "ta133b7356144": "2026-12-21T01:00Z"
+    "ta133b7356144": "2026-12-21T01:00Z",
+    "l74e3cf0cd001": "2026-12-21T04:00Z",
+    "t7e6c2af38320": "2026-12-21T04:00Z",
+    "lf8378cb04e48": "2026-12-21T04:00Z",
+    "t3b9284157c77": "2026-12-21T04:00Z",
+    "l12d47b12ab50": "2026-12-21T04:00Z",
+    "t4e9021dfd659": "2026-12-21T04:00Z",
+    "ld2910bba3e0b": "2026-12-21T04:00Z",
+    "tcf3d32cacb6e": "2026-12-21T04:00Z",
+    "l3b71e236c771": "2026-12-21T04:00Z",
+    "tad784f88c2ff": "2026-12-21T04:00Z"
   },
   "recent": [
+    {"k":"3b71e236c771","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/father-crashed-truck-nisd-parents-rally-safety-concerns-san-antonio/","h":"Parents claiming NISD mishandled abuse allegations are kicked out of board meeting","p":"2026-12-16T03:55Z","fs":"2026-12-16T04:04Z","t":"2026-12-16T03:55Z","s":7,"g":{"fit":["city:San Antonio","family:parents"],"novelty":["first","2026","published<24h"],"actionable":["date:december 15"]},"f":"t-1a5e3f669f","pr":"normal"},
+    {"k":"74e3cf0cd001","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego/holiday-travel-rush-san-diego/","h":"San Diego International Airport expects 1.5 million holiday travelers","p":"2026-12-16T03:10Z","fs":"2026-12-16T04:04Z","t":"2026-12-16T03:10Z","s":5,"g":{"fit":["city:San Diego","topic:holiday"],"novelty":["published<24h"],"actionable":["date:december 18"]}},
+    {"k":"f8378cb04e48","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego/karen-cooper-foundation-delivers-toys/","h":"Karen Cooper Foundation brings holiday gifts to shelters","p":"2026-12-16T01:37Z","fs":"2026-12-16T04:04Z","t":"2026-12-16T01:37Z","s":4,"g":{"fit":["city:San Diego","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"12d47b12ab50","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego/la-jolla-childrens-pool-seals-closed/","h":"La Jolla children's pool closes for seal pupping season","p":"2026-12-16T01:14Z","fs":"2026-12-16T04:04Z","t":"2026-12-16T01:14Z","s":4,"g":{"fit":["city:San Diego","family:children's"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"d2910bba3e0b","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/16/ouc-backs-away-from-2027-coal-deadline-landing-on-santas-naughty-list/","h":"OUC backs away from 2027 coal deadline, landing on Santa's 'naughty list'","p":"2026-12-16T01:10Z","fs":"2026-12-16T04:04Z","t":"2026-12-16T01:10Z","s":4,"g":{"fit":["city:Orlando","topic:santa"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"83f6c4e4bd33","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/giants-players-go-on-shopping-spree-with-kids-battling-cancer/","h":"Giants players go on shopping spree with kids battling cancer","p":"2026-12-16T00:42Z","fs":"2026-12-16T01:04Z","t":"2026-12-16T00:42Z","s":7,"g":{"fit":["city:New York City","family:kids"],"novelty":["new","published<24h"],"actionable":["date:tuesday"]},"f":"t-66b984ed20","pr":"normal"},
     {"k":"85da81ef50df","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/brooklyn-solar-project-provides-a-discount-on-electric-bills/","h":"Brooklyn solar project provides a discount on electric bills","p":"2026-12-16T00:26Z","fs":"2026-12-16T01:04Z","t":"2026-12-16T00:26Z","s":6,"g":{"fit":["city:New York City","family:families"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"cede6b741e4d","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/bronx-zoo-uses-lifelike-puppet-to-feed-baby-bird-abandoned-by-parents/","h":"Bronx Zoo uses lifelike puppet to feed baby bird abandoned by parents","p":"2026-12-16T00:17Z","fs":"2026-12-16T01:04Z","t":"2026-12-16T00:17Z","s":9,"g":{"fit":["city:New York City","family:parents","topic:zoo"],"novelty":["new","published<24h"],"actionable":["place:bronx zoo"]},"e":["bronx zoo"],"f":"t-91662a030e","pr":"normal"},
@@ -458,10 +457,6 @@
     {"k":"6e1fa352b5f8","c":"Washington DC","o":"secretdc.com","n":"Secret DC","u":"https://secretdc.com/amc-theatres-food-and-drink-deals-dc/","h":"AMC Theatres® is offering D.C. moviegoers 50% off large popcorn on every single visit, plus a brand-new $29.99 family s…","p":"2026-12-15T15:10Z","fs":"2026-12-15T16:04Z","t":"2026-12-15T15:10Z","s":7,"g":{"fit":["city:Washington DC","family:family"],"novelty":["new","first","published<24h"],"actionable":["price:$2"]},"f":"t-dfb09b9231","pr":"normal"},
     {"k":"5dc83aa08c23","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/amc-theatres-food-and-drink-deals-chicago/","h":"Chicago moviegoers can score 50% off a large popcorn anytime they visit an AMC Theatres®, alongside a new $29.99 family…","p":"2026-12-15T15:09Z","fs":"2026-12-15T16:04Z","t":"2026-12-15T15:09Z","s":7,"g":{"fit":["city:Chicago","family:family"],"novelty":["new","first","published<24h"],"actionable":["price:$2"]},"f":"t-3b1ca2976d","pr":"normal"},
     {"k":"19acfafc5464","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/greg-warmoth-reindeer-run-seaworld-bring-holiday-joy-help-children/TB7ZH7GY2NHZJPQBZRKB6UIRTA/","h":"Greg Warmoth Reindeer Run at SeaWorld to bring holiday joy and help for children","p":"2026-12-15T14:58Z","fs":"2026-12-15T15:04Z","t":"2026-12-15T14:58Z","s":7,"g":{"fit":["city:Orlando","family:children","topic:seaworld,holiday"],"novelty":["published<24h"],"actionable":["date:saturday"]},"f":"t-75eab840b5","pr":"normal"},
-    {"k":"22e5f116c52f","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/compensation-paid-family-leave-ny/","h":"New York's Workers' Compensation Board confirms Paid Family Leave will pay up to $1,287.91 a week from January 1, 2027,…","p":"2026-12-15T14:41Z","fs":"2026-12-15T15:04Z","t":"2026-12-15T14:41Z","s":8,"g":{"fit":["city:New York City","family:family"],"novelty":["new","published<24h"],"actionable":["date:january 1","price:$1"]},"b":["instagram"],"f":"t-e3495f7907","pr":"normal"},
-    {"k":"5d029bf44758","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/15/need-holiday-gift-wrap-this-avondale-nonprofit-is-selling-donated-rolls-for-pennies/","h":"Need Holiday Gift Wrap? This Avondale Nonprofit Is Selling Donated Rolls For Pennies","p":"2026-12-15T13:33Z","fs":"2026-12-15T14:05Z","t":"2026-12-15T13:33Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"306ba57de627","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/service-members-carry-toys-celebrate-50-years-sapd-blue-santa-military-donations-christmas-children-east-houston-holiday-giving/273-446ff2a6-1de1-431d-a675-1b934e8568c9","h":"One step at a time: Service members carry toys to celebrate 50 years of SAPD Blue Santa","p":"2026-12-15T12:58Z","fs":"2026-12-15T13:04Z","t":"2026-12-15T12:58Z","s":7,"g":{"fit":["city:San Antonio","family:families","topic:santa,holiday"],"novelty":["published<24h"],"actionable":["date:tuesday"]},"f":"t-7474d8ab71","pr":"normal"},
-    {"k":"19bd75ec1194","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/spa-hard-rock-atlantic-city-music/","h":"Just 2.5 hours from NYC, a newly designed 31-room Atlantic City spa pairs music-infused massages with a co-ed Vitality…","p":"2026-12-15T12:40Z","fs":"2026-12-15T13:04Z","t":"2026-12-15T12:40Z","s":4,"g":{"fit":["city:New York City","topic:lights"],"novelty":["published<24h"],"actionable":[]},"b":["crowds"]},
-    {"k":"35131fbc19a5","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/15/family-stopped-from-going-back-into-burning-home-overnight/","h":"Family stopped from going back into burning home overnight","p":"2026-12-15T12:32Z","fs":"2026-12-15T13:04Z","t":"2026-12-15T12:32Z","s":4,"g":{"fit":["city:San Antonio (local outlet)","family:family"],"novelty":["published<24h"],"actionable":["date:tuesday"]}}
+    {"k":"22e5f116c52f","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/compensation-paid-family-leave-ny/","h":"New York's Workers' Compensation Board confirms Paid Family Leave will pay up to $1,287.91 a week from January 1, 2027,…","p":"2026-12-15T14:41Z","fs":"2026-12-15T15:04Z","t":"2026-12-15T14:41Z","s":8,"g":{"fit":["city:New York City","family:family"],"novelty":["new","published<24h"],"actionable":["date:january 1","price:$1"]},"b":["instagram"],"f":"t-e3495f7907","pr":"normal"}
   ]
 }
