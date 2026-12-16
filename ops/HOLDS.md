@@ -4,7 +4,7 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 
 - 2026-11-28 | Colorado/Utah manual re-reads (Vail childcare, Keystone + Heavenly hours, Copper tubing/tickets, Crested Butte basecamp, Snowbird tickets) ride the weekly resort-facts artifact (G19). Alta tickets unread; Alta opening chip neutral.
 - 2026-12-31 | LV teens (586d1446): after Dec 31 drop "Until Dec 31, 2026" Neon $75 and "Before January 1" $198; Bellagio holiday display ends Jan 2; X-Scream closure re-read.
-- 2026-11-28 | Jackson Hole: parking $ is last winter's; Kids on Snow drops Dec 13.
+- 2026-11-28 | Jackson Hole: parking $ is last winter's.
 - 2026-11-28 | G19 West (Nov 24 list: Timberline, Mt Bachelor, Telluride, Bogus Basin, Winter Park, Kirkwood, Northstar, Stevens Pass): hours/tickets/tubing/parking $ re-quote from the weekly resort-facts artifact; Stevens Pass night skiing + Nordic Center dates still TBD (hours page read Dec 15, 6d49a9ed): re-read from Dec 22.
 - 2026-12-09 | Atlantis Holiday Savings (read Dec 9: book by Dec 17, up to 30% off 4+ nights, $250-$500 credit, blackout Dec 28-Jan 2; no price; Dec 11 flag: offer gone from the specials index, unverified). If O56 yes before Dec 17: re-read /offers/holiday-savings from Dec 16, rebuild; moot after Dec 17.
 - 2026-12-20 | Saks light show/windows: still no times or end (Dec 13). Chanukah on Ice, Bloomingdale's windows: no official 2026 page.
@@ -21,7 +21,6 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-12-20 | Brookfield Holiday Magic: event page re-read 11-29 ($ hides Dec 30); /visit re-read Dec 5 (unchanged; live 1fc689ef): next only if the event page changes.
 - 2026-12-20 | Epic passes: none posted (11-28), check again.
 - 2026-12-18 | Ski openings (read Dec 13, live df44ab89): Grand Geneva planned Fri Dec 18 (Chicago ski bullet, no expiry: re-read grandgeneva.com/ski-snow-sports from Dec 19); Windham tentative Dec 19 (re-read home from Dec 20 if code shows 0 lifts); Mt Snow done (open per code). Mountain Creek: official 'Coming Soon' (Dec 11-12): re-read overview from Dec 18, date only from mountaincreek.com.
-- 2026-12-14 | NYC Union Square Holiday Market (to Dec 24): card only with official hours + free-entry wording (none Dec 14; nycgovparks no retry).
 - 2027-01-14 | NYC teens (ed262801, read Dec 15-16): Broadway average ($142.66, week ending Dec 13) and the 2026 MoMA/Moving Image holiday hours age out; re-read both plus Yankees tour dates.
 - 2026-12-05 | Holiday Valley: opening page still tentative Dec 4 (Dec 11); re-read from Dec 17 if code shows 0 lifts. Deer Valley ticket $ JS-only.
 - 2026-12-17 | SD itin.: zoo hours re-read Dec 3 (9-5 shown Dec 2-17 only); re-read from Dec 17 for later dates; Balboa parking to end 2026; "other sources July 31" >90 days (re-read on next re-price).
@@ -40,7 +39,6 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-12-17 | SWO Fun Card: dropped after Dec 13; re-read Tickets only if a sale is likely.
 - 2026-12-21 | SeaWorld SD Fun Card re-listed 65a5f33f (Dec 14 Fun Card + Limited-Time Offers reads: Holiday Sale $104.99, endsdic25, Two-Day $105.00; drops after Dec 25). Re-read from Dec 21 only if a sale is likely. SA season pass (Nov 29) and BGW Fun Card (Nov 20) readable now: same re-list pattern. P3s: '$105' not '$105.00'; hero $104.99 aside competes with the save card at 1280; passes table 'San Diego' wraps at 390; 4th chip at the phone fold; hyphen vs en dash 'San Diego-area'.
 - 2026-12-23 | DC Step Afrika! card (stepafrika.org read 12-01): no price/runtime/ages; arenastage.org show page redirects to a ticket session (not granted 12-01, no retry). Dec 8: 2026-27 show page same shared-session redirect (no retry); no other Arena Stage page with prices; card keeps 'check Arena Stage', drops Dec 23 (drop this line then).
-- 2026-12-16 | NYC Columbus Circle Holiday Market: no official 2026 page (hfbrandsandmarkets.com no retry); card only from one with dates.
 - 2026-12-18 | Orlando kids: facts re-read Dec 4 (form older from Dec 18); Disney Springs stub Nov 20 + Dec 4 (retry Dec 18); SEA LIFE package Oct 13.
 - 2026-12-18 | Club Med (held q/G09w-clubmed, persona 3.4 unpriced): release if O56 yes, rebuild from docs/research/deal-checks-2026-12-11-club-med-reread.md; book-by Jan 5 (live page says Jan 4: conflict); moot after Jan 5; next re-read from Dec 18.
 - 2026-12-06 | Six Flags Gold-at-Silver: GAd released e40fdaec Dec 14 (book by Dec 27, $95 vs $39); FT/GAm passes ($90/$89, Dec 10-11) from Dec 17/18; GAm daily page from Dec 19 ($69 kept dated Dec 5). P3: name the ended offer in 'Earlier offers'.
@@ -58,3 +56,5 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2027-01-03 | LV itinerary (f7efc1ed): Bellagio garden after its Jan 2 display end; hotel line drops itself by Jan 15; re-read Dec 15 pool line late Feb; Shark Reef price is for a late-Dec date.
 - 2027-01-02 | LV hotels page (4e9e0972): re-read tahitivillage.com pool-lazy-river (main pool due back Jan 1; hotels + stay pages say "ask" from Jan 1). Winter pool wording drops itself Mar 1; re-read Cancun Resort, Excalibur, NYNY, Vdara pool dates late Feb.
 - 2026-12-28 | LV kids page (422db3e8): re-read Vegas.com Shark Reef, High Roller and Tournament of Kings (prices shown for late-December visits); drop 'Until Dec 31, 2026' (Neon) and the garden 'to Jan 2' line after they pass; 'five of the 10 hotels' winter-pool line off by Mar 1. P3s: one 2014 photo, no stroller/nap notes, cards hide the tradeoff.
+- 2026-12-16 | /this-week/ cards last read Oct 28-31 say 'not published yet' about events now running: EPCOT festival, Universal holidays, NYBG trains, Gaylord Palms (persona P2); Boston Pru Santa (Nov 10) before Dec 19. Re-read next.
+- 2027-01-04 | 2027 Preschool Cards (FL residents, age 5 and under): SeaWorld Orlando 'January 2027', Busch Gardens Tampa 'Coming Soon' (read Dec 16).
