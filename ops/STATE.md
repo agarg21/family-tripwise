@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-16 transactions=5
-run: none
+run: {id: 2026-12-16T10:04Z, started_at: 2026-12-16T10:04Z}
 last_public_release: f7efc1ed 12-16 Las Vegas itinerary: three real days with ticket costs, hotel total, winter pools (live); before: 856cf9d7 LV where to stay
 active: none
 
