@@ -84,7 +84,7 @@ function renderActivityComparison(rows, customHeaders, wrapperClass = "", option
           <table class="comparison-table">
             <thead><tr>${headers.map((header) => `<th${options.accessibleLabel ? ' scope="col"' : ""}>${esc(header)}</th>`).join("")}</tr></thead>
             <tbody>
-${rows.map((row) => `              <tr>${row.map((cell, index) => `<td${options.rowHeaders && index === 0 ? ' role="rowheader"' : ""}>${options.leadFigureColumn === index ? leadFigureCell(cell) : String(cell).includes("\n") ? `<strong class="ds-fig">${esc(cell.split("\n")[0])}</strong><br><small>${esc(cell.split("\n").slice(1).join(" "))}</small>` : esc(cell)}</td>`).join("")}</tr>`).join("\n")}
+${rows.map((row) => `              <tr>${row.map((cell, index) => `<td${options.rowHeaders && index === 0 ? ' role="rowheader"' : ""}>${index === 0 && options.rowLinks?.[cell] ? `<a href="${esc(options.rowLinks[cell])}">${esc(cell)}</a>` : options.leadFigureColumn === index ? leadFigureCell(cell) : String(cell).includes("\n") ? `<strong class="ds-fig">${esc(cell.split("\n")[0])}</strong><br><small>${esc(cell.split("\n").slice(1).join(" "))}</small>` : esc(cell)}</td>`).join("")}</tr>`).join("\n")}
             </tbody>
           </table>
         </div>`;
@@ -1174,7 +1174,7 @@ function upgradeFile(outDir, path, page, type) {
       <section class="container page-section" id="${activitySectionId(page, "comparison")}">
         <div class="section-heading"><p class="eyebrow">${type === "teen" ? "Compare teen activities" : "Compare activities"}</p><h2>${type === "teen" ? "Teen activity decision table" : "Activity decision table"}</h2></div>
         <p class="review-label">${esc(page.comparisonNote)}</p>
-${page.comparisonCostNote ? `        <p class="ds-cost-note"><strong>${esc(page.comparisonCostNote.split(":")[0])}:</strong>${esc(page.comparisonCostNote.slice(page.comparisonCostNote.indexOf(":") + 1))}</p>\n` : ""}${linkPrice(renderActivityComparison(rows, headers, page.comparisonClass, {accessibleLabel: `${page.city}${type === "teen" ? " teen" : ""} activity comparison`, rowHeaders: true}))}
+${page.comparisonCostNote ? `        <p class="ds-cost-note"><strong>${esc(page.comparisonCostNote.split(":")[0])}:</strong>${esc(page.comparisonCostNote.slice(page.comparisonCostNote.indexOf(":") + 1))}</p>\n` : ""}${linkPrice(renderActivityComparison(rows, headers, page.comparisonClass, {accessibleLabel: `${page.city}${type === "teen" ? " teen" : ""} activity comparison`, rowHeaders: true, rowLinks: page.rowLinks}))}
       </section>
       <!-- activity-front:end -->
 `;

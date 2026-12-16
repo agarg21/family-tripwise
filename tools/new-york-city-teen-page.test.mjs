@@ -46,7 +46,7 @@ test("keeps one canonical, indexable twelve-choice New York City teen page", () 
   assert.match(html, /<link rel="canonical" href="https:\/\/familytripwise\.com\/things-to-do\/new-york-city-with-teens\.html">/);
   assert.doesNotMatch(html, /<meta[^>]+name="robots"[^>]+noindex/i);
   assert.equal((sitemap.match(/https:\/\/familytripwise\.com\/things-to-do\/new-york-city-with-teens\.html/g) || []).length, 1);
-  assert.match(html, /Prices and rules checked:<\/strong> December 14-16, 2026/);
+  assert.match(html, /Prices and rules checked:<\/strong> December 15-16, 2026/);
   assert.doesNotMatch(html, /July 26, 2026|November 1, 2026/);
   for (const name of names) assert.ok(html.includes(name), `missing ${name}`);
   assert.equal((html.match(/<tbody>[\s\S]*?<\/tbody>/)?.[0].match(/<tr>/g) || []).length, 12);
@@ -112,9 +112,12 @@ test("family-of-4 totals add up from the posted prices", () => {
   assert.equal(total("One Broadway"), Math.round(4 * 142.66));
   const order = rows.slice(2).map((r) => total(r[0]));
   assert.deepEqual(order, [...order].sort((a, b) => a - b), "rows run cheapest first");
+  assert.match(cost("SUMMIT"), new RegExp(`-\\$${4 * 44 + 3} for 4`));
   const plans = JSON.stringify(teenPages[target].plans);
-  assert.ok(plans.includes(`≈ $${total("MoMA") + total("Brooklyn Bridge") + total("Edge")} for 4`));
-  assert.ok(plans.includes(`≈ $${224 + total("Intrepid")} for 4`));
+  assert.ok(plans.includes(`≈\u00a0$${total("MoMA") + total("Brooklyn Bridge") + total("Edge")} for 4`));
+  assert.ok(plans.includes(`≈\u00a0$${224 + total("Intrepid")} for 4`));
+  assert.ok(plans.includes(`≈\u00a0$${total("MoMA") + total("Museum of the Moving") + total("SPYSCAPE")}`));
+  assert.ok(plans.includes(`≈\u00a0$${2 * 38 + 38 + 28} for 2 adults`));
 });
 
 test("no page text widens a minor rule or promises independent entry", () => {
