@@ -38,7 +38,7 @@ jobs:
 
       - name: Rebuild for today (drops expired items, ended deals and past hotel prices on every page)
         # The full build first, then the daily refresh: the order the operator tests. With the daily refresh alone,
-        # the city hotel pages kept prices past their drop date and the tests below failed (found 2026-12-16).
+        # six city hotel pages would keep holiday prices past their drop date and fail the tests below (rehearsed 2026-12-16).
         run: |
           node tools/generate-pages.mjs
           node tools/this-week.mjs
