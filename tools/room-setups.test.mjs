@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
-import { loadRoomSetups, allRoomSetups, roomSetupsPage, roomSetupPrice, validateRoomSetups, roomSetupsUrls, ROOM_SETUP_FILES } from "./page-generation/room-setups-page.mjs";
+import { loadRoomSetups, allRoomSetups, roomSetupsPage, roomSetupPrice, validateRoomSetups, roomSetupsUrls, datedText, ROOM_SETUP_FILES } from "./page-generation/room-setups-page.mjs";
 
 const data = loadRoomSetups("nyc-room-setups.json");
 const roomSetupsPath = data.path;
@@ -84,4 +84,24 @@ test("a second city renders from its own JSON with no NYC wording", () => {
   assert.match(html, /What \d+ Testville families actually booked/);
   assert.match(html, /Check live rates/, "no receipts: no prices");
   assert.doesNotMatch(html, /≈ \$/);
+});
+
+test("Las Vegas: newest search wins, fees and parking sit by the price, winter pool lines retire by date", () => {
+  const lv = loadRoomSetups("las-vegas-room-setups.json"), hotel = (id) => lv.hotels.find((h) => h.id === id);
+  assert.equal(roomSetupPrice(lv, hotel("marriott-grand-chateau"), "2026-12-16"), null, "the Dec 2 search showed no price, so the Nov 22 figure is not carried forward");
+  assert.equal(lv.hotels.filter((h) => /^Fee \$/.test(h.extras)).length, 5, "the catch line says 5 hotels list a fee");
+  assert.equal(lv.hotels.filter((h) => /parking \$|valet \$/.test(h.extras)).length, 8, "the catch line says 8 charge for parking");
+  const text = (day) => roomSetupsPage(lv, day).replace(/<[^>]+>/g, " ");
+  assert.match(text("2026-12-16"), /Hotel fee \+ parking/);
+  assert.match(text("2026-12-16"), /Winter pools:/);
+  assert.match(text("2026-12-16"), /main pool closed until January 1, 2027/);
+  assert.doesNotMatch(text("2027-01-01"), /main pool closed until January 1/);
+  assert.doesNotMatch(text("2027-03-01"), /Winter pools:|until March 1|closed for winter/);
+  assert.match(text("2027-03-01"), /until March 20, 2027/);
+  assert.doesNotMatch(text("2027-03-20"), /until March 20, 2027/);
+  assert.equal(datedText("plain", "2026-12-16"), "plain");
+  const broken = structuredClone(lv);
+  delete broken.hotels[0].extras;
+  assert.throws(() => validateRoomSetups(broken), /every hotel/);
+  assert.doesNotMatch(roomSetupsPage(data, "2026-12-16"), /Hotel fee \+ parking/, "cities without the data keep their table");
 });

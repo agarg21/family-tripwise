@@ -9655,10 +9655,10 @@
           "extra": "Photo packages, if you want more than the free print. We saw no parking or transit notes; it is a suburban store, so check your route.",
           "extra_stale": "Photo packages, if you want more than the free print. We saw no parking or transit notes; it is a suburban store, so check your route.",
           "watch": "A suburban store in Bolingbrook, not in the city. The dates are chain-wide; the chain lists no daily Santa hours, age rules or sensory-friendly times, so check this store's booking page for Santa slots, story time and the breakfast. The breakfast price isn't stated.",
-          "observed_on": "2026-11-10",
+          "observed_on": "2026-12-16",
           "sources": [
             {
-              "label": "Bass Pro Shops 2026 announcement (read Nov 9)",
+              "label": "Bass Pro Shops 2026 announcement (read Dec 16)",
               "url": "https://about.basspro.com/newsroom/stories/santas-wonderland-at-bass-pro-shops-and-cabelas/"
             },
             {
@@ -10067,11 +10067,11 @@
             "In Festival Hall; its photos show an indoor rink. Skating is in every ticket",
             "Age 2 and under free",
             {
-              "text": "Also at the Pier: free Winter Fireworks Sat Dec 19 and 26, 8 p.m. (event listing read Nov 27)",
+              "text": "Also at the Pier: free Winter Fireworks Sat Dec 19 and 26, 8 p.m. (event listing read Dec 16)",
               "until": "2026-12-19"
             },
             {
-              "text": "Also at the Pier: free Winter Fireworks Sat Dec 26, 8 p.m. (event listing read Nov 27)",
+              "text": "Also at the Pier: free Winter Fireworks Sat Dec 26, 8 p.m. (event listing read Dec 16)",
               "until": "2026-12-26",
               "from": "2026-12-20"
             }

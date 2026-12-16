@@ -9,7 +9,7 @@
   "eyebrow": "Las Vegas · family hotel rooms",
   "h1": "Las Vegas hotel rooms that fit a family",
   "lead": "{n} hotels on and off the Strip sorted by the room you need: 2 bedrooms, a kitchen, a separate bedroom, bunk beds, two queens or free breakfast.",
-  "catch": "most family-size units on this page are off the Strip, and some hotels add a daily resort or parking fee that Google's price may leave out. Ask for the full total.",
+  "catch": "5 of these hotels list a nightly fee of about $40 to $62, and 8 charge for parking. Google's price may leave both out, so ask for the full total.",
   "hero": {
    "src": "../images/las-vegas-strip-from-strat-2025.webp",
    "width": 1600,
@@ -39,20 +39,21 @@
    ]
   ],
   "price_receipts": [
-   "dataforseo-g18-lv-a-2026-11-22.json",
-   "dataforseo-g18-lv-b-2026-11-22.json",
-   "dataforseo-g18-lv-c-2026-11-22.json",
-   "dataforseo-g18-lv-d-2026-11-22.json",
-   "dataforseo-g18-lv-e-2026-11-22.json",
-   "dataforseo-g18-lv-f-2026-11-22.json",
-   "dataforseo-g18-lv-g-2026-11-22.json",
-   "dataforseo-g18-lv-h-2026-11-22.json",
-   "dataforseo-g18-lv-retry-2026-11-22.json",
+   "dataforseo-g18-lv-a-2026-12-02.json",
+   "dataforseo-g18-lv-c-2026-12-02.json",
+   "dataforseo-g18-lv-d-2026-12-02.json",
+   "dataforseo-g18-lv-retry-2026-12-02.json",
    "dataforseo-las-vegas-room-setups-prices-a-2026-11-29.json",
    "dataforseo-las-vegas-room-setups-prices-b-2026-11-29.json"
-  ]
+  ],
+  "season_note": {
+   "label": "Winter pools",
+   "text": "Westgate, Four Seasons and Cancun Resort list their own pools as closed until March. Pick a winter stay for the room, not the pool.",
+   "until": "2027-03-01"
+  },
+  "extras_note": "Hotel fee and parking are per night for one car, from Travelocity or the hotel. \"No fee listed\" means the listing shows none, so ask."
  },
- "read_on": "2026-11-29",
+ "read_on": "2026-12-16",
  "party": {
   "adults": 2,
   "child_ages": [
@@ -101,9 +102,9 @@
    "door": "Not stated",
    "bathrooms": "2 (hotel)",
    "kitchen": "Kitchen pantry with microwave, mini fridge and coffee maker; no full kitchen stated (hotel)",
-   "breakfast": "Not stated",
+   "breakfast": "Not free (Travelocity)",
    "connecting": "Not stated",
-   "crib": "Not stated",
+   "crib": "No cribs or rollaways (Travelocity)",
    "sleeps": "8 (hotel; the same page also says up to ten)",
    "id": "westgate",
    "name": "Westgate Las Vegas Resort & Casino",
@@ -111,82 +112,137 @@
    "price_title": "Westgate Las Vegas Resort & Casino",
    "setups": [
     "bunk",
-    "sleeps5"
+    "sleeps5",
+    "two-queens"
    ],
    "room": "Family Suite",
    "beds": "1 king plus \"a fun bunk bed set with three beds\" (hotel)",
-   "catch": "Google's price is the cheapest room for 4, likely not this suite. The suite page does not state a resort fee; ask.",
+   "catch": "Google's price is the cheapest room for 4, likely not this suite. Travelocity does not list the suite, so ask the hotel for its price.",
    "source": {
     "kind": "official",
     "label": "Hotel's Family Suite page",
-    "url": "https://www.westgateresorts.com/hotels/nevada/las-vegas/westgate-las-vegas-resort-casino/accommodations/family-suite/"
+    "url": "https://www.westgateresorts.com/hotels/nevada/las-vegas/westgate-las-vegas-resort-casino/accommodations/family-suite/",
+    "read_on": "2026-11-29"
    },
    "notes": {
     "bunk": "Family Suite: king + a 3-bed bunk set, 700 sq ft, 2 bathrooms",
-    "sleeps5": "Family Suite sleeps 8 (hotel)"
+    "sleeps5": "Family Suite sleeps 8 (hotel)",
+    "two-queens": "Premier room: 2 queens, 400 sq ft, sleeps 4"
+   },
+   "extras": "Fee $57 · parking $10",
+   "fee": "$56.68 a night hotel fee; self parking $10 a day, valet $20; $50 a night deposit (Travelocity). Some rates are sold as \"No Resort Fee\", so compare totals.",
+   "pool": [
+    {
+     "text": "Closed until March 20, 2027; the hot tub is closed too (Travelocity)",
+     "until": "2027-03-20"
+    },
+    {
+     "text": "One outdoor pool, closed each year from October 25 to March 20 (Travelocity)"
+    }
+   ],
+   "source2": {
+    "kind": "booking",
+    "label": "Travelocity listing",
+    "url": "https://www.travelocity.com/Las-Vegas-Hotels-Westgate-Las-Vegas-Resort-Casino.h19558.Hotel-Information",
+    "read_on": "2026-12-16"
    }
   },
   {
    "size": "Not stated",
    "door": "Not stated",
    "bathrooms": "Not stated",
-   "kitchen": "Not stated",
+   "kitchen": "Full-size fridge, stovetop and microwave (Travelocity)",
    "breakfast": "\"Free hot breakfast\" (hotel)",
    "connecting": "Not stated",
-   "crib": "Not stated",
-   "sleeps": "Not stated",
+   "crib": "Free cribs; no rollaways (Travelocity)",
+   "sleeps": "6 (Travelocity)",
    "id": "homewood-city-center",
    "name": "Homewood Suites by Hilton Las Vegas City Center",
    "area": "West of the Strip, Dean Martin Drive (\"0.50 miles\" from the Strip, hotel)",
    "price_title": "Homewood Suites by Hilton Las Vegas City Center",
    "setups": [
+    "two-bedroom",
+    "kitchen",
+    "suite",
+    "sleeps5",
+    "two-queens",
     "breakfast"
    ],
-   "room": "Suite (types not listed in the text we read)",
-   "beds": "Not stated",
-   "catch": "Only breakfast is confirmed in the rooms page text; ask about the kitchen and beds. Saturday cost about twice Friday.",
+   "room": "2-bedroom suite",
+   "beds": "1 king, 2 queens and a double sofa bed (Travelocity)",
+   "catch": "Saturday cost about twice Friday. Travelocity lists no room sizes or bathroom counts.",
    "source": {
     "kind": "official",
     "label": "Hotel's rooms page",
-    "url": "https://www.hilton.com/en/hotels/lasdmhw-homewood-suites-las-vegas-city-center/rooms/"
+    "url": "https://www.hilton.com/en/hotels/lasdmhw-homewood-suites-las-vegas-city-center/rooms/",
+    "read_on": "2026-11-29"
    },
    "source2": {
     "kind": "official",
     "label": "Hotel's location page",
-    "url": "https://www.hilton.com/en/hotels/lasdmhw-homewood-suites-las-vegas-city-center/hotel-location/"
+    "url": "https://www.hilton.com/en/hotels/lasdmhw-homewood-suites-las-vegas-city-center/hotel-location/",
+    "read_on": "2026-11-29"
    },
    "notes": {
+    "two-bedroom": "King, 2 queens and a sofa bed; sleeps 6",
+    "kitchen": "Full-size fridge, stovetop, microwave",
+    "suite": "1-bedroom: king + sofa bed, sleeps 4",
+    "sleeps5": "1- or 2-bedroom suites with 2 queens sleep 6",
+    "two-queens": "1-bedroom suite: 2 queens + sofa bed",
     "breakfast": "\"Free hot breakfast\""
+   },
+   "extras": "No fee listed · parking $20",
+   "fee": "No hotel fee listed; self parking $20 a day (Travelocity)",
+   "pool": "Outdoor pool; no winter closing dates listed, so ask (Travelocity)",
+   "source3": {
+    "kind": "booking",
+    "label": "Travelocity listing",
+    "url": "https://www.travelocity.com/Las-Vegas-Hotels-Homewood-Suites-By-Hilton-Las-Vegas-City-Center.h19771022.Hotel-Information",
+    "read_on": "2026-12-16"
    }
   },
   {
-   "size": "Not stated",
+   "size": "570 sq ft (Travelocity)",
    "door": "Not stated",
    "bathrooms": "Not stated",
    "kitchen": "Full kitchens in studios and two-bedroom suites (hotel)",
-   "breakfast": "Not stated",
+   "breakfast": "Free buffet breakfast (Travelocity)",
    "connecting": "Not stated",
-   "crib": "Not stated",
-   "sleeps": "Not stated",
+   "crib": "No cribs or rollaways (Travelocity)",
+   "sleeps": "6 (Travelocity)",
    "id": "residence-inn-convention",
    "name": "Residence Inn Las Vegas Convention Center",
    "area": "Off-Strip, near the Convention Center",
    "price_title": "Residence Inn by Marriott Las Vegas Convention Center",
    "setups": [
     "two-bedroom",
-    "kitchen"
+    "kitchen",
+    "sleeps5",
+    "breakfast"
    ],
-   "room": "Two-bedroom suite",
-   "beds": "Not stated",
-   "catch": "\"This property has no elevator access to rooms located on the second floor.\" With a stroller, ask for the ground floor.",
+   "room": "2-bedroom loft",
+   "beds": "2 doubles (Travelocity)",
+   "catch": "\"This property has no elevator access to rooms located on the second floor.\" With a stroller, ask for the ground floor. Only 2 doubles are listed for 6 people.",
    "source": {
     "kind": "official",
     "label": "Hotel's rooms page",
-    "url": "https://www.marriott.com/en-us/hotels/lasnv-residence-inn-las-vegas-convention-center/rooms/"
+    "url": "https://www.marriott.com/en-us/hotels/lasnv-residence-inn-las-vegas-convention-center/rooms/",
+    "read_on": "2026-11-29"
    },
    "notes": {
-    "two-bedroom": "Two-bedroom suites; no elevator to the 2nd floor",
-    "kitchen": "Full kitchens"
+    "two-bedroom": "2-bedroom loft, 570 sq ft; no elevator to the 2nd floor",
+    "kitchen": "Full kitchens",
+    "sleeps5": "2-bedroom loft sleeps 6, but only 2 doubles are listed",
+    "breakfast": "Free buffet breakfast; no cribs"
+   },
+   "extras": "No fee listed · parking $24",
+   "fee": "No hotel fee listed; self parking $24 a day (Travelocity)",
+   "pool": "Outdoor pool; no winter closing dates listed, so ask (Travelocity)",
+   "source2": {
+    "kind": "booking",
+    "label": "Travelocity listing",
+    "url": "https://www.travelocity.com/Las-Vegas-Hotels-Residence-Inn-Las-Vegas-Convention-Center-By-Marriott.h19920.Hotel-Information",
+    "read_on": "2026-12-16"
    }
   },
   {
@@ -194,9 +250,9 @@
    "door": "Not stated",
    "bathrooms": "Not stated",
    "kitchen": "\"Equipped kitchen\" and full-size washer and dryer (hotel)",
-   "breakfast": "Not stated",
+   "breakfast": "$10 to $16 a person (Travelocity)",
    "connecting": "Not stated",
-   "crib": "Not stated",
+   "crib": "No cribs or rollaways (Travelocity)",
    "sleeps": "Up to 6 (hotel)",
    "id": "desert-club",
    "name": "Holiday Inn Club Vacations Desert Club Resort",
@@ -208,17 +264,27 @@
     "sleeps5"
    ],
    "room": "2 Bedroom Villa",
-   "beds": "Not stated",
-   "catch": "The villa page lists no beds or bathrooms. Ask for bed types before you book.",
+   "beds": "2 kings; the Signature villa adds a double sofa bed (Travelocity)",
+   "catch": "With 2 king beds, two kids share one. Ask for the Signature villa if you want the sofa bed too.",
    "source": {
     "kind": "official",
     "label": "Resort's 2 Bedroom Villa page",
-    "url": "https://www.holidayinnclub.com/explore-resorts/desert-club/accommodations/two-bedroom-lockoff"
+    "url": "https://www.holidayinnclub.com/explore-resorts/desert-club/accommodations/two-bedroom-lockoff",
+    "read_on": "2026-11-29"
    },
    "notes": {
-    "two-bedroom": "2 Bedroom Villa, 1,030 sq ft, washer and dryer",
+    "two-bedroom": "2 kings, 1,030 sq ft, washer and dryer",
     "kitchen": "\"Equipped kitchen\"",
     "sleeps5": "2 Bedroom Villa sleeps up to 6"
+   },
+   "extras": "Fee $50 · free parking",
+   "fee": "$49.89 a night hotel fee; free self parking (Travelocity)",
+   "pool": "5 outdoor pools; no winter closing dates listed, so ask (Travelocity)",
+   "source2": {
+    "kind": "booking",
+    "label": "Travelocity listing, page copy from Oct 20",
+    "url": "https://www.travelocity.com/Las-Vegas-Hotels-Holiday-Inn-Club-Vacations-At-Desert-Club-Resort.h1140159.Hotel-Information",
+    "read_on": "2026-10-20"
    }
   },
   {
@@ -228,8 +294,8 @@
    "kitchen": "\"Fully equipped kitchen\" (hotel)",
    "breakfast": "\"Breakfast is free with your stay\" (hotel)",
    "connecting": "Not stated",
-   "crib": "Not stated",
-   "sleeps": "Not stated",
+   "crib": "Free cribs and rollaways (Travelocity)",
+   "sleeps": "4 (Travelocity)",
    "id": "staybridge-stadium",
    "name": "Staybridge Suites Las Vegas - Stadium District",
    "area": "Stadium District, west of the Strip",
@@ -241,44 +307,68 @@
    ],
    "room": "Two queen bed guest room",
    "beds": "2 queens (hotel), not guaranteed",
-   "catch": "\"Room type assigned at check in based on availability\", so two queens is not promised. Self-parking is $20 a day (hotel).",
+   "catch": "\"Room type assigned at check in based on availability\", so two queens is not promised. The king rooms sleep only 3 (Travelocity).",
    "source": {
     "kind": "official",
     "label": "Hotel's main page",
-    "url": "https://www.ihg.com/staybridge/hotels/us/en/las-vegas/lasru/hoteldetail"
+    "url": "https://www.ihg.com/staybridge/hotels/us/en/las-vegas/lasru/hoteldetail",
+    "read_on": "2026-11-29"
    },
    "notes": {
     "kitchen": "\"Fully equipped kitchen\"",
-    "two-queens": "Two queens; room type set at check-in",
-    "breakfast": "Free breakfast; parking $20/day"
+    "two-queens": "2 queens, sleeps 4; room type set at check-in",
+    "breakfast": "Free breakfast; parking $20 a day"
+   },
+   "extras": "No fee listed · parking $20",
+   "fee": "No hotel fee listed (Travelocity); self parking $20 a day (hotel)",
+   "pool": "Outdoor pool; no winter closing dates listed, so ask (Travelocity)",
+   "source2": {
+    "kind": "booking",
+    "label": "Travelocity listing",
+    "url": "https://www.travelocity.com/Las-Vegas-Hotels-Staybridge-Suites-Las-Vegas.h2233240.Hotel-Information",
+    "read_on": "2026-12-16"
    }
   },
   {
-   "size": "Not stated",
-   "door": "Not stated",
+   "size": "420 sq ft (Travelocity)",
+   "door": "\"2 Rooms\" (Travelocity); ask if there is a door",
    "bathrooms": "Not stated",
-   "kitchen": "Not stated",
+   "kitchen": "Microwave and fridge only (Travelocity)",
    "breakfast": "\"Free made-to-order breakfast\" (hotel)",
    "connecting": "\"Confirmed Connecting rooms: Available\" (hotel)",
    "crib": "\"Cribs: Not available.\" (hotel)",
-   "sleeps": "Not stated",
+   "sleeps": "5 (Travelocity)",
    "id": "embassy-suites",
    "name": "Embassy Suites by Hilton Las Vegas",
    "area": "East of the Strip",
    "price_title": "Embassy Suites by Hilton Las Vegas",
    "setups": [
+    "suite",
+    "sleeps5",
     "breakfast"
    ],
-   "room": "Suite (layouts not read)",
-   "beds": "Not stated",
-   "catch": "\"Cribs: Not available\", so bring a travel crib for a baby. Self-parking is $34.99 a day (hotel).",
+   "room": "Two-room suite with 2 doubles",
+   "beds": "2 doubles and a double sofa bed (Travelocity)",
+   "catch": "\"Cribs: Not available\" (hotel), so bring a travel crib for a baby. Self parking costs more than at any other hotel here.",
    "source": {
     "kind": "official",
     "label": "Hotel's info page",
-    "url": "https://www.hilton.com/en/hotels/laseses-embassy-suites-las-vegas/hotel-info/"
+    "url": "https://www.hilton.com/en/hotels/laseses-embassy-suites-las-vegas/hotel-info/",
+    "read_on": "2026-11-29"
    },
    "notes": {
+    "suite": "Two-room suite: 2 doubles + sofa bed, 420 sq ft",
+    "sleeps5": "Two-room suite sleeps 5",
     "breakfast": "Made-to-order breakfast; no cribs"
+   },
+   "extras": "No fee listed · parking $35",
+   "fee": "No hotel fee listed; $100 a night deposit (Travelocity). Self parking $34.99 a day (hotel).",
+   "pool": "One outdoor pool and 2 hot tubs; no winter closing dates listed, so ask (Travelocity)",
+   "source2": {
+    "kind": "booking",
+    "label": "Travelocity listing, page copy from Oct 27",
+    "url": "https://www.travelocity.com/Las-Vegas-Hotels-Embassy-Suites-By-Hilton-Las-Vegas.h203615.Hotel-Information",
+    "read_on": "2026-10-27"
    }
   },
   {
@@ -286,29 +376,49 @@
    "door": "Not stated",
    "bathrooms": "Not stated",
    "kitchen": "Full kitchens and washer/dryers in \"select\" villas; smaller rooms have a kitchenette (hotel)",
-   "breakfast": "Not stated",
+   "breakfast": "Not free (Travelocity)",
    "connecting": "Not stated",
-   "crib": "Not stated",
-   "sleeps": "Not stated",
+   "crib": "No cribs or rollaways (Travelocity)",
+   "sleeps": "8 (Travelocity)",
    "id": "marriott-grand-chateau",
    "name": "Marriott's Grand Chateau",
    "area": "Off-Strip, Harmon Avenue east of the Strip",
    "price_title": "Marriott's Grand Chateau",
    "setups": [
     "two-bedroom",
-    "kitchen"
+    "kitchen",
+    "suite",
+    "sleeps5"
    ],
-   "room": "Two- or three-bedroom villa",
+   "room": "2-bedroom villa",
    "beds": "Not stated",
-   "catch": "Only \"select\" villas have a full kitchen, and the page gives no beds or guest limit per villa. It says \"No Resort Fees.\"",
+   "catch": "Only \"select\" villas have a full kitchen. Renovation work is listed from April 24, 2027 to November 17, 2027 (Travelocity).",
    "source": {
     "kind": "official",
     "label": "Resort's rooms page",
-    "url": "https://www.marriott.com/en-us/hotels/lasvg-marriotts-grand-chateau/rooms/"
+    "url": "https://www.marriott.com/en-us/hotels/lasvg-marriotts-grand-chateau/rooms/",
+    "read_on": "2026-11-29"
    },
    "notes": {
-    "two-bedroom": "Two- and three-bedroom villas; no resort fees",
-    "kitchen": "Full kitchen in select villas"
+    "two-bedroom": "2-bedroom villa sleeps 8; no hotel fee",
+    "kitchen": "Full kitchen in select villas",
+    "suite": "1-bedroom villa, 700–818 sq ft, sleeps 4",
+    "sleeps5": "2-bedroom villa sleeps 8"
+   },
+   "extras": "No fee · valet $25–$35",
+   "fee": "\"No Resort Fees\" (hotel). Valet parking only: $35 a day (Travelocity); Marriott said $25 on November 5. $50 a night deposit (Travelocity).",
+   "pool": "2 outdoor pools; no winter closing dates listed, so ask (Travelocity)",
+   "source2": {
+    "kind": "booking",
+    "label": "Travelocity listing",
+    "url": "https://www.travelocity.com/Las-Vegas-Hotels-Marriotts-Grand-Chateau.h1217263.Hotel-Information",
+    "read_on": "2026-12-15"
+   },
+   "source3": {
+    "kind": "official",
+    "label": "Resort's overview page",
+    "url": "https://www.marriott.com/en-us/hotels/lasvg-marriotts-grand-chateau/overview/",
+    "read_on": "2026-11-05"
    }
   },
   {
@@ -316,9 +426,9 @@
    "door": "Not stated",
    "bathrooms": "Not stated",
    "kitchen": "Not stated",
-   "breakfast": "Not stated",
+   "breakfast": "About $12 to $33 a person (Travelocity)",
    "connecting": "Connecting rooms offered (hotel)",
-   "crib": "Cribs and rollaways (hotel); rollaways cost extra",
+   "crib": "Free cribs; rollaway $56.68 (Travelocity)",
    "sleeps": "\"3 adults or 2 adults and 2 children\" (hotel)",
    "id": "four-seasons",
    "name": "Four Seasons Hotel Las Vegas",
@@ -330,20 +440,45 @@
    ],
    "room": "One-Bedroom Suite",
    "beds": "1 king and a sofa bed, or a rollaway and a crib (hotel)",
-   "catch": "By far the priciest here. Sleeps 4 only as 2 adults + 2 children; rollaways cost extra (amount not stated).",
+   "catch": "By far the priciest here. The suite sleeps 4 only as 2 adults + 2 children; rollaways cost extra.",
    "source": {
     "kind": "official",
     "label": "Hotel's accommodations page",
-    "url": "https://www.fourseasons.com/lasvegas/accommodations/"
+    "url": "https://www.fourseasons.com/lasvegas/accommodations/",
+    "read_on": "2026-11-29"
    },
    "source2": {
     "kind": "official",
     "label": "Hotel's family page",
-    "url": "https://www.fourseasons.com/lasvegas/services-and-amenities/family/"
+    "url": "https://www.fourseasons.com/lasvegas/services-and-amenities/family/",
+    "read_on": "2026-11-29"
    },
    "notes": {
     "suite": "One-Bedroom Suite, 1,100 sq ft, king + sofa bed",
-    "two-queens": "Stadium View One-Bedroom: \"One king bed or two queen beds\""
+    "two-queens": "Room with 2 queens, 500–550 sq ft, sleeps 4"
+   },
+   "extras": "Fee $62 · valet $45",
+   "fee": "$62.36 a night hotel fee; valet $45 a day, no self parking listed; $150 a day deposit (Travelocity)",
+   "pool": [
+    {
+     "text": "Its own pool is closed until March 1, 2027 (Travelocity); guests can use Mandalay Bay's one open pool (hotel)",
+     "until": "2027-03-01"
+    },
+    {
+     "text": "Its own pool, closed from November 29 to March 1 each year (Travelocity), plus Mandalay Bay's (hotel)"
+    }
+   ],
+   "source3": {
+    "kind": "booking",
+    "label": "Travelocity listing",
+    "url": "https://www.travelocity.com/Paradise-Hotels-Four-Seasons-Hotel-Las-Vegas.h460435.Hotel-Information",
+    "read_on": "2026-12-15"
+   },
+   "source4": {
+    "kind": "official",
+    "label": "Hotel's pool hours",
+    "url": "https://www.fourseasons.com/lasvegas/services-and-amenities/",
+    "read_on": "2026-12-15"
    }
   },
   {
@@ -351,9 +486,9 @@
    "door": "\"two private bedrooms\" (hotel)",
    "bathrooms": "2 (hotel)",
    "kitchen": "Full-size kitchen and a kitchenette (hotel)",
-   "breakfast": "Not stated",
+   "breakfast": "Not free (Travelocity)",
    "connecting": "Not stated",
-   "crib": "Not stated",
+   "crib": "No cribs or rollaways (Travelocity)",
    "sleeps": "Up to 8 (hotel)",
    "id": "tahiti-village",
    "name": "Tahiti Village Resort",
@@ -367,33 +502,62 @@
    ],
    "room": "Royal Tahitian 2 Bedroom Suite",
    "beds": "A king in each bedroom, plus sleeper sofas in both living areas (hotel)",
-   "catch": "Google showed no price for 4 on Jan 22–23; check live. The room pages do not state a resort fee; ask.",
+   "catch": "Google showed no price for 4 on Jan 22–23; check live, then add the hotel fee.",
    "source": {
     "kind": "official",
     "label": "Resort's 2-bedroom suite page",
-    "url": "https://tahitivillage.com/rooms/royal-tahitian/"
+    "url": "https://tahitivillage.com/rooms/royal-tahitian/",
+    "read_on": "2026-11-29"
    },
    "source2": {
     "kind": "official",
     "label": "Resort's 1-bedroom suite page",
-    "url": "https://tahitivillage.com/rooms/bora-bora/"
+    "url": "https://tahitivillage.com/rooms/bora-bora/",
+    "read_on": "2026-11-29"
    },
    "notes": {
     "two-bedroom": "2 bedrooms, 2 kings, 2 bathrooms, 1,551 sq ft",
     "kitchen": "Full-size kitchen (both suites)",
     "suite": "Bora Bora 1-bedroom: king + sofa bed, up to 4, 971 sq ft",
     "sleeps5": "2-bedroom suite sleeps up to 8"
+   },
+   "extras": "Fee $44 · free parking",
+   "fee": "$44.07 a night hotel fee; free self parking; $200 deposit per stay (Travelocity)",
+   "pool": [
+    {
+     "text": "Heated main pool closed until January 1, 2027; the lazy river then closes for winter (resort)",
+     "until": "2027-01-01"
+    },
+    {
+     "text": "Ask if the heated main pool has reopened after winter work; the lazy river is closed for winter (resort)",
+     "until": "2027-03-01"
+    },
+    {
+     "text": "Heated main pool, plus a lazy river in season (resort)"
+    }
+   ],
+   "source3": {
+    "kind": "booking",
+    "label": "Travelocity listing",
+    "url": "https://www.travelocity.com/Las-Vegas-Hotels-Tahiti-Village-Resort-Spa.h1445791.Hotel-Information",
+    "read_on": "2026-12-15"
+   },
+   "source4": {
+    "kind": "official",
+    "label": "Resort's pool page",
+    "url": "https://tahitivillage.com/resort-experiences-amenities/pool-lazy-river/",
+    "read_on": "2026-12-15"
    }
   },
   {
-   "size": "Not stated",
+   "size": "625 sq ft (Travelocity)",
    "door": "Not stated",
    "bathrooms": "Not stated",
    "kitchen": "Full kitchen (hotel)",
-   "breakfast": "Not stated",
+   "breakfast": "Free continental breakfast (Travelocity)",
    "connecting": "Not stated",
-   "crib": "Not stated",
-   "sleeps": "Not stated",
+   "crib": "Free cribs; no rollaways (Travelocity)",
+   "sleeps": "6 (Travelocity)",
    "id": "residence-inn-hughes",
    "name": "Residence Inn Las Vegas Hughes Center",
    "area": "East of the Strip, Hughes Center",
@@ -402,52 +566,144 @@
     "two-bedroom",
     "kitchen",
     "suite",
-    "two-queens"
+    "sleeps5",
+    "two-queens",
+    "breakfast"
    ],
-   "room": "Two-bedroom suite",
-   "beds": "Not stated per suite; the page names \"a roomy double queen suite\"",
-   "catch": "Google showed no price for 4 on Jan 22–23; check live. The rooms page gives no beds or guest limit for the two-bedroom suite.",
+   "room": "2-bedroom suite",
+   "beds": "2 doubles (Travelocity)",
+   "catch": "Google showed no price for 4 on Jan 22–23; check live. Only 2 doubles are listed for 6 people in the 2-bedroom suite.",
    "source": {
     "kind": "official",
     "label": "Hotel's rooms page",
-    "url": "https://www.marriott.com/en-us/hotels/lashh-residence-inn-las-vegas-hughes-center/rooms/"
+    "url": "https://www.marriott.com/en-us/hotels/lashh-residence-inn-las-vegas-hughes-center/rooms/",
+    "read_on": "2026-11-29"
    },
    "notes": {
-    "two-bedroom": "Two-bedroom suites",
+    "two-bedroom": "2-bedroom suite, 625 sq ft, sleeps 6",
     "kitchen": "Full kitchen",
-    "suite": "One-bedroom suites",
-    "two-queens": "\"a roomy double queen suite\""
+    "suite": "1-bedroom suite: queen + sofa bed, sleeps 4",
+    "sleeps5": "2-bedroom suite sleeps 6, but only 2 doubles are listed",
+    "two-queens": "Studio: 2 queens + sofa bed, 420 sq ft, sleeps 4",
+    "breakfast": "Free continental breakfast; free cribs"
+   },
+   "extras": "No fee listed · parking $24",
+   "fee": "No hotel fee listed; self parking $24 a day (Travelocity)",
+   "pool": "Outdoor pool; no winter closing dates listed, so ask (Travelocity)",
+   "source2": {
+    "kind": "booking",
+    "label": "Travelocity listing",
+    "url": "https://www.travelocity.com/Las-Vegas-Hotels-Residence-Inn-By-Marriott-Las-Vegas-Hughes-Center.h119208.Hotel-Information",
+    "read_on": "2026-12-16"
    }
   },
   {
-   "size": "767–875 sq ft (Deluxe, resort)",
+   "size": "1,060 sq ft (Travelocity)",
    "door": "Not stated",
-   "bathrooms": "1 (1 Bedroom Suite, resort)",
-   "kitchen": "Full in the Deluxe; \"Varies\" in the 1 Bedroom Suite (resort)",
-   "breakfast": "Not stated",
+   "bathrooms": "Not stated",
+   "kitchen": "Kitchen in the 2-bedroom (Travelocity); full kitchen in the 1 Bedroom Deluxe (resort)",
+   "breakfast": "$10 to $25 a person (Travelocity)",
    "connecting": "Not stated",
-   "crib": "Not stated",
-   "sleeps": "4 (resort)",
+   "crib": "No cribs or rollaways (Travelocity)",
+   "sleeps": "8 (Travelocity)",
    "id": "club-wyndham-grand-desert",
    "name": "Club Wyndham Grand Desert",
    "area": "Off-Strip, Harmon Avenue east of the Strip",
    "price_title": "Club Wyndham Grand Desert",
    "setups": [
+    "two-bedroom",
+    "kitchen",
     "suite",
-    "kitchen"
+    "sleeps5"
    ],
-   "room": "1 Bedroom Suite or Deluxe",
-   "beds": "King bed and queen sleeper sofa (1 Bedroom Suite, resort)",
+   "room": "2-bedroom suite",
+   "beds": "1 king, 2 doubles and a double sofa bed (Travelocity)",
    "catch": "A \"$250 security deposit\" is requested at check-in (resort). Google showed no price for 4; check live.",
    "source": {
     "kind": "official",
     "label": "Resort's page",
-    "url": "https://clubwyndham.wyndhamdestinations.com/us/en/resorts/wyndham-hotels-resorts/united-states-of-america/nevada/las-vegas/club-wyndham-grand-desert"
+    "url": "https://clubwyndham.wyndhamdestinations.com/us/en/resorts/wyndham-hotels-resorts/united-states-of-america/nevada/las-vegas/club-wyndham-grand-desert",
+    "read_on": "2026-11-29"
    },
    "notes": {
+    "two-bedroom": "King, 2 doubles and a sofa bed, 1,060 sq ft",
+    "kitchen": "Kitchen in the 2-bedroom and 1 Bedroom Deluxe",
     "suite": "1 Bedroom: king + queen sofa, 4 guests max",
-    "kitchen": "Full kitchen in the 1 Bedroom Deluxe"
+    "sleeps5": "2-bedroom suite sleeps 8"
+   },
+   "extras": "No fee · free parking",
+   "fee": "\"No Resort Fee\"; free self parking (Travelocity)",
+   "pool": "3 outdoor pools; no winter closing dates listed, so ask (Travelocity)",
+   "source2": {
+    "kind": "booking",
+    "label": "Travelocity listing, undated page copy",
+    "url": "https://www.travelocity.com/Las-Vegas-Hotels-Club-Wyndham-Grand-Desert.h894235.Hotel-Information",
+    "read_on": "2026-12-16"
    }
+  },
+  {
+   "size": "Not stated",
+   "door": "\"Separate living areas\" (resort)",
+   "bathrooms": "Not stated",
+   "kitchen": "\"Full kitchen\" in each suite (resort)",
+   "breakfast": "About $15 to $45 a person (Travelocity)",
+   "connecting": "Cannot be confirmed ahead (Hilton)",
+   "crib": "Hilton says none; Travelocity lists free cribs, so ask",
+   "sleeps": "6 (Travelocity)",
+   "id": "cancun-resort",
+   "name": "Hilton Vacation Club Cancun Resort Las Vegas",
+   "area": "South of the Strip, about a 10-minute drive (resort)",
+   "price_title": "Hilton Vacation Club Cancun Resort Las Vegas",
+   "setups": [
+    "two-bedroom",
+    "kitchen",
+    "suite",
+    "sleeps5"
+   ],
+   "room": "2-bedroom suite",
+   "beds": "Not stated",
+   "catch": "The pools and waterslides are the draw, and they are listed closed in winter. Google showed no price for 4 on Jan 22–23; check live.",
+   "source": {
+    "kind": "official",
+    "label": "Resort's family stay article",
+    "url": "https://www.hiltongrandvacations.com/en/getaway-guide/article/2026/05/cancun-resort-las-vegas-a-hilton-vacation-club-offers-a-relaxing-family-friendly-escape",
+    "read_on": "2026-12-16"
+   },
+   "notes": {
+    "two-bedroom": "2-bedroom suite sleeps 6",
+    "kitchen": "Full kitchen in each suite",
+    "suite": "1-bedroom: king + sofa bed, 700 sq ft, sleeps 4",
+    "sleeps5": "2-bedroom suite sleeps 6"
+   },
+   "source2": {
+    "kind": "official",
+    "label": "Resort's suites page",
+    "url": "https://www.hiltongrandvacations.com/en/resorts-and-destinations/las-vegas/cancun-las-vegas-a-hilton-vacation-club",
+    "read_on": "2026-12-15"
+   },
+   "source3": {
+    "kind": "official",
+    "label": "Hilton's info page",
+    "url": "https://www.hilton.com/en/hotels/lascngv-hilton-vacation-club-cancun-resort-las-vegas/hotel-info/",
+    "read_on": "2026-12-15"
+   },
+   "source4": {
+    "kind": "booking",
+    "label": "Travelocity listing",
+    "url": "https://www.travelocity.com/Las-Vegas-Hotels-Cancun-Resort-By-Diamond-Resorts.h1144016.Hotel-Information",
+    "read_on": "2026-12-15"
+   },
+   "extras": "Fee $40 · free parking",
+   "fee": "$39.55 a night hotel fee; free self parking; $300 deposit per stay (Travelocity)",
+   "pool": [
+    {
+     "text": "Listed closed until March 1, 2027, dates can change (Travelocity)",
+     "until": "2027-03-01"
+    },
+    {
+     "text": "2 seasonal outdoor pools with waterslides (resort)"
+    }
+   ]
   }
  ],
  "sections": {

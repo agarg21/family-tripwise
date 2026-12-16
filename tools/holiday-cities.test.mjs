@@ -886,7 +886,7 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   // Morton Arboretum grounds: free by day Dec 25 (hours page read Dec 2); Illumination itself not confirmed, so it leaves the unknown list.
   assert.match(chiSection, /Open Fri Dec 25:<\/strong><ul><li><a href="#skydeck-holidays">[^<]*<\/a>: says it opens 365 days a year; Christmas Day hours not posted<\/li><li><a href="#morton-illumination">Morton Arboretum grounds \(Lisle\)<\/a>: free by day;[^<]*Illumination not confirmed<\/li><li><a href="#maggie-daley-ribbon">Maggie Daley Skating Ribbon<\/a>: fewer sessions, times not posted<\/li><\/ul>/);
   assert.doesNotMatch(holidayCityPage("chicago", data, "2026-12-25"), /Closed Thu Dec 24|Christmas Eve and Day hours/);
-  assert.match(chiSection, /as we read them, Nov 10 to Dec 15;/);
+  assert.match(chiSection, /as we read them, Dec 11 to Dec 16;/);
   assert.doesNotMatch(chiSection, /#cta-holiday-train|#metra-holiday-train|#navy-pier-nye-fireworks|\$\d/);
   assert.match(chiSection.match(/<details[\s\S]*?<\/details>/)[0], /hours not posted: 4 outings[\s\S]*#garfield-winter-show[\s\S]*#light-of-christmas-drive-thru/);
   // Las Vegas: Ethel M and Magical Forest closed Dec 25 (Magical Forest: not on its date list); two Santa last days on the Eve.
