@@ -4,7 +4,7 @@ G16 first (owner 11-24: holidays first), then R1, then G items; Q items only for
 
 ## G16 Holiday + Black Friday durable pages + trend fast lane (owner D32, 11-03: go all in)
 open · L · owner: D32 Approved · gate: none; before G15/D23
-Evidence: docs/research/growth-strategy-2026-11-03.md. No year in slugs; refreshed in place. Order: 2) trend fast lane (docs/plan/trend-fast-lane.md): treat ops/trend-watch/flags.json like deal-watch flags: high flags pre-empt all but live defects; same-day verified trend check + fast-lane post; 3) theme-park holiday events (dates, family-of-4 cost, best nights for small kids); 4) city holiday pages NYC, Chicago, SD, Orlando, SA, DC (lights, zoo lights, trains, Santa, parades; free vs paid, family-of-4 cost, ages, stroller, book-ahead; "New this week" on top); 5) one page per recurring offer (Fun Cards, Great Wolf, LEGOLAND passes). 6) Holiday calendar (owner 11-09): docs/plan/holiday-calendar-2026.md; when no higher step is due, take the earliest open row past its watch-from, one item per run, and mark its status there. Link from /this-week/ and /deals/. All 3 reviews per release. Step 2: normal flags one per run after a first check. Re-reads: ops/HOLDS.md. Step 3 (parks page re-read 12-15) adds: Disney, Universal, Dollywood if readable. Fresh items may carry dated `changes`. BY DEC 27: Black Friday off-season version (STATE ROLLOVER). BY JAN 3: SD things-to-do SeaWorld dates.
+Evidence: docs/research/growth-strategy-2026-11-03.md. No year in slugs; refreshed in place. Order: 2) trend fast lane (docs/plan/trend-fast-lane.md): treat ops/trend-watch/flags.json like deal-watch flags: high flags pre-empt all but live defects; same-day verified trend check + fast-lane post; 3) theme-park holiday events (dates, family-of-4 cost, best nights for small kids); 4) city holiday pages NYC, Chicago, SD, Orlando, SA, DC (lights, zoo lights, trains, Santa, parades; free vs paid, family-of-4 cost, ages, stroller, book-ahead; "New this week" on top); 5) one page per recurring offer (Fun Cards, Great Wolf, LEGOLAND passes). 6) Holiday calendar (owner 11-09): docs/plan/holiday-calendar-2026.md; when no higher step is due, take the earliest open row past its watch-from, one item per run, and mark its status there. Link from /this-week/ and /deals/. All 3 reviews per release. Step 2: normal flags one per run after a first check. Re-reads: ops/HOLDS.md. Step 3 (parks page re-read 12-15) adds: Disney, Universal, Dollywood if readable. BY DEC 27: Black Friday off-season version (STATE ROLLOVER). BY JAN 3: SD things-to-do SeaWorld dates.
 
 ## R2 School breaks (D56; owner session; operator skips)
 Spring-break deals page + CPS breaks (docs/research 11-26): parked until January.
@@ -34,15 +34,15 @@ open · M · owner: D37 Approved · gate: none; after G16 Black Friday follow-up
 
 ## Q21 Review system v2: fix repeat design issues once (owner 11-04)
 open · M · owner: D23/D35 · gate: none; after Black Friday, before more G16 pages
-Steps 1, 2, 4 live. Step 3 left: per-city photo sets (D17) so heroes are relevant, never repeated (home/SD kids left). Disputed persona P2s: ops/runs 2026-11-part5. All 3 reviews.
+Steps 1, 2, 4 live. Step 3 left: per-city photo sets (D17) so heroes are relevant, never repeated (home/SD kids left). All 3 reviews.
 
 ## D23 Design system restyle (owner 2026-10-30, D23 Approved)
 open · L · owner: D23 Approved (batches, all pages) · gate: all 3 reviews per batch (docs/plan/design-review.md)
-Released batches: ops/runs. PV table withheld until a suite has an observed family price (persona 2.9; legalese); then add dc-ds.
+PV table withheld until a suite has an observed family price (persona 2.9; legalese); then add dc-ds.
 
 ## G13 Quality program (owner D62, 11-29; docs/plan/quality-program-2026-12.md)
 open · L · owner: D62 Approved · gate: none
-1) Mondays `node tools/page-audit.mjs --write` → ops/page-quality/<date>-audit.md. 2) Upgrade top-down (NYC teens, SD stay, rest of hotels/things-to-do, itineraries) to the London layout and current reviews; source words per fact; one record per hotel. 5 city hotel pages + LV teens done. LV follow-up: stay, rooms and kids pages vs the winter pool closures (docs/research/las-vegas-hotel-rooms-fees-pools-2026-12-15.md); rooms page shows Grand Chateau ≈ $543 Sat Jan 23, hotels page "No price shown". 3) Experiments in ops/experiments.md (titles only at 100+ impressions/28d). See plan.
+1) Mondays `node tools/page-audit.mjs --write` → ops/page-quality/<date>-audit.md. 2) Upgrade top-down (NYC rooms, LV stay, rest of hotels/things-to-do, itineraries) to the London layout and current reviews; source words per fact; one record per hotel. 5 city hotel pages + LV and NYC teens done. NYC teens left: retire the MoMA/ferry/OMNY/SPYGAMES/SUMMIT policy clocks (page no longer uses them). LV follow-up: stay, rooms and kids pages vs the winter pool closures (docs/research/las-vegas-hotel-rooms-fees-pools-2026-12-15.md); rooms page shows Grand Chateau ≈ $543 Sat Jan 23, hotels page "No price shown". 3) Experiments in ops/experiments.md (titles only at 100+ impressions/28d). See plan.
 
 ## G09w Deal-watch flags (recurring; keep this item open)
 open · S · owner: D15 Approved · gate: ops/deal-watch/flags.json has a pending flag (none → skip this item)
