@@ -6,6 +6,7 @@ import test from "node:test";
 import { fileURLToPath } from "node:url";
 
 import { upgradePriorityPages } from "./upgrade-priority-pages.mjs";
+import { createFamilyHotelPages } from "./page-generation/family-hotel-pages.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const target = "family-itinerary/las-vegas-with-kids.html";
@@ -74,7 +75,7 @@ test("pool advice is a dated observation and does not send swimmers to closed po
   assert.ok(start < html.indexOf("Three rules for a calmer trip"));
   assert.equal((section.match(/<article class="quick-pick">/g) || []).length, 3);
   assert.match(section, /On December 15, 2026, Mandalay Bay and Resorts World each had one pool open, 9 a\.m\. to 4 p\.m\. Mandalay Bay's wave pool and lazy river were closed/);
-  assert.match(section, /about \$24 to \$32 for all four for 24 hours/);
+  assert.match(section, /about \$24 to \$32 for all four for each 24 hours/);
   assert.match(section, /\.\.\/where-to-stay\/las-vegas-with-kids\.html/);
   assert.match(section, /\.\.\/where-to-stay\/las-vegas-family-hotels\.html/);
   assert.doesNotMatch(section, /guaranteed pool|always move/i);
@@ -137,7 +138,7 @@ test("leads with a family-of-4 ticket plan and dated facts", () => {
   const box = html.match(/<section id="las-vegas-itinerary-answer" class="container answer-box"[\s\S]*?<\/section>/)?.[0] || "";
   assert.ok(html.indexOf('id="las-vegas-itinerary-answer"') < html.indexOf('class="container media-section"'));
   assert.ok(html.indexOf('class="container media-section"') < html.indexOf('class="container trust-panel"'));
-  assert.match(box, /closes most Mondays and some holidays, and opens at noon on Sundays/);
+  assert.match(box, /opens at noon on Sundays and closes most Mondays and some holidays/);
   assert.match(box, /Many hotel pools close for winter/);
   assert.match(box, /2 adults, kids 6 and 10/);
   // Computed from the published prices: museum 4 x $20, Shark Reef 2 x $29.99 + 2 x $24.99.
@@ -151,7 +152,7 @@ test("leads with a family-of-4 ticket plan and dated facts", () => {
   assert.doesNotMatch(box, /USD/);
   const facts = html.match(/<section id="las-vegas-itinerary-answer-facts"[\s\S]*?<\/section>/)?.[0] || "";
   assert.equal((facts.match(/<li>/g) || []).length, 13);
-  assert.equal((facts.match(/\(checked December 16, 2026\)/g) || []).length, 8);
+  assert.equal((facts.match(/\(checked December 16, 2026\)/g) || []).length, 7);
   assert.equal((facts.match(/\(checked December 11, 2026\)/g) || []).length, 1);
   assert.equal((facts.match(/\(checked December 9, 2026\)/g) || []).length, 3);
   assert.equal((facts.match(/\(checked November 7, 2026\)/g) || []).length, 1);
@@ -171,7 +172,25 @@ test("phone label on the swaps cost column keeps party and estimate", () => {
 test("review #12: swaps, facts and sources sit in closed blocks; the three days are open", () => {
   const html = readFileSync(join(root, "site", target), "utf8");
   assert.equal((html.match(/<details open>\s*<summary><h3>/g) || []).length, 3);
-  assert.match(html, /<details class="deal-terms-details">\s*<summary>See 5 swaps with costs for 4<\/summary>[\s\S]*?<tbody>/);
+  assert.match(html, /<details class="deal-terms-details">\s*<summary>See 5 swaps with costs<\/summary>[\s\S]*?<tbody>/);
   assert.match(html, /<summary>How we checked: sources and dates<\/summary>[\s\S]*?class="source-list"/);
   assert.match(html, /<ul class="pick-list">[\s\S]*?Six areas by weekend price/);
+});
+
+test("the Bellagio garden is never shown as open after its holiday display without a check, and unread pages say so", () => {
+  const html = readFileSync(join(root, "site", target), "utf8");
+  assert.match(html, /holiday display ends January 2, 2027; after that, check it is open/);
+  assert.doesNotMatch(html, /garden and light show all run in winter/);
+  assert.equal((html.match(/\(hotel page, did not load\)/g) || []).length, 3);
+});
+
+test("the hotel line uses the stay page's record and leaves with its weekend sample", () => {
+  const html = readFileSync(join(root, "site", target), "utf8");
+  const stay = readFileSync(join(root, "site/where-to-stay/las-vegas-with-kids.html"), "utf8");
+  const pages = createFamilyHotelPages({ esc: String, pageShell: () => "" });
+  const live = pages.lasVegasItineraryHotelLine("2026-12-16");
+  const total = live.match(/\$[\d,]+(?= at Vdara)/)?.[0];
+  assert.ok(total);
+  assert.equal(pages.lasVegasItineraryHotelLine("2027-01-20"), "");
+  if (html.includes("Hotel, 2 nights:")) assert.ok(html.includes(`${total} at Vdara`) && stay.includes(`${total}</strong> Vdara`));
 });

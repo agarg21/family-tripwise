@@ -21,3 +21,5 @@ Reused, read in the last 7 days: museum $20 and Deuce fares (Dec 9), Viva Vision
 Math (2 adults, kids 6 and 10): day 1 $0; day 2 4 x $20 = $80; day 3 $109.96; total $189.96. Kids 2 and 4: $80 + 2 x $29.99 = $139.98. Deuce 24 hours: 2 x $8 + 2 x $4 = $24 (reduced fare) to $32. Omega Mart 2 x $45 + 2 x $40 = $170.
 
 Not claimed: walking times, tram hours (sources conflict, Dec 16 stay-area note), a small-kid Adventuredome price, that the Conservatory is open between displays. Springs Preserve event pages (a "free child admission" title appeared in search) not read: robots.
+
+After review: Omega Mart shown as $170 to $180 because the kids' ticket age is not stated; the fountains date is December 15 (page updated April 2025); the Bellagio and Mandalay Bay pages are labelled as not loaded. The hotel line reuses the stay page's December 2 record (2 nights, fee, one car).

@@ -3625,3 +3625,16 @@ details.detail-card.hotel-card:not([open]) { row-gap: 0; }
 :is(#san-diego-holiday-prices, #las-vegas-holiday-prices, #san-antonio-holiday-prices) > .hotel-more { margin-top: var(--s-4); }
 ul.sd-routing { max-width: var(--w-read); }
 ul.sd-routing li + li { margin-top: var(--s-2); }
+
+/* G13 (2026-12-16) Las Vegas itinerary: three day cards side by side on desktop, cost as the key number, roomier link list. */
+main:has(#las-vegas-itinerary-answer) .itinerary-plan details > section:first-of-type p { color: var(--c-ink); font-size: var(--t-lg); font-weight: 700; }
+main:has(#las-vegas-itinerary-answer) .rank-ready-section > .pick-list li + li { margin-top: var(--s-4); }
+main:has(#las-vegas-itinerary-answer) .rank-ready-section > .pick-list .text-link { display: block; }
+main:has(#las-vegas-itinerary-answer) .itinerary-handoff-links { max-width: none; }
+main:has(#las-vegas-itinerary-answer) .deal-terms-details > summary { color: var(--c-teal-700); }
+main:has(#las-vegas-itinerary-answer) :is(.itinerary-plan, .plan-card, .quick-pick, .activity-card, .trust-panel) { border-radius: var(--r-md); box-shadow: var(--shadow-card); }
+@media (min-width: 960px) {
+  main:has(#las-vegas-itinerary-answer) :is(.detail-card-grid, .plan-grid) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  main:has(#las-vegas-itinerary-answer) .media-section img { max-height: none; aspect-ratio: 16 / 7; }
+}
+main:has(#las-vegas-itinerary-answer) :is(.itinerary-plan, .itinerary-plan details) { align-content: start; }

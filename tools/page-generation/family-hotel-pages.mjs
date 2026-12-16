@@ -2403,6 +2403,14 @@ const lasVegasStayTotal = (today) => {
   const noPool = lasVegasFamilyHotels.filter((hotel) => lasVegasBasic(hotel).open === false).length;
   return `<p><strong>2 nights with a car, if the hotel fee is extra:</strong> ${picks.map(({ name, total }) => `<strong>≈\u00a0${dollars(total)}</strong> ${esc(name)}`).join(", ")}. Tax may be extra.</p>${lasVegasWinter(today) ? `\n            <p><strong>Winter pools:</strong> ${noPool} of our ${lasVegasFamilyHotels.length} hotels list no open pool for guests (Four Seasons guests can use Mandalay Bay's).</p>` : ""}`;
 };
+// Hotel cost line for the itinerary box: same record and totals as the stay page; gone when the weekend sample is gone.
+const lasVegasItineraryHotelLine = (today = q18Today) => {
+  const named = (name) => lasVegasFamilyHotels.find((hotel) => hotel.shortName === name);
+  const [south, center] = ["Excalibur", "Vdara"].map((name) => lasVegasCarTotal(named(name), today));
+  if (!south || !center) return "";
+  return `<p><strong>Hotel, 2 nights:</strong> ≈\u00a0${dollars(south)} at Excalibur (South Strip) or ≈\u00a0${dollars(center)} at Vdara (Center Strip), with hotel fee and parking.</p>
+        <p class="plan-basis">Hotel estimate: ${esc(g18Sets.weekend.label)}, ${esc(q18Party)}. Google Hotels, seen ${esc(lasVegasSeenLong)}; if the price already has the fee, you pay less. Tax may be extra.</p>`;
+};
 const lasVegasStayAreaGlance = (today = q18Today) => stayAreaGlance({ key: "las-vegas", hotels: lasVegasFamilyHotels, city: lasVegasCity, seenLong: lasVegasSeenLong, areas: lasVegasStayAreas, extraNote: "taxes, hotel fees, parking not shown", rooms: true, totalLine: lasVegasStayTotal, lead: `Family of 4 (${q18Party}), ${g18Sets.weekend.label}. Estimates; taxes, hotel fees and parking not shown:`, noneText: "price not checked" }, today);
 
 function sanAntonioFamilyHotelPage(today = q18Today) {
@@ -3133,6 +3141,7 @@ ${newYorkCityHotelSources.map(([label, href]) => `          <li><a href="${esc(h
     chicagoStayAreaHotels,
     lasVegasStayAreaHotels,
     lasVegasStayAreaGlance,
+    lasVegasItineraryHotelLine,
     sanAntonioStayAreaGlance,
     sanDiegoStayAreaGlance,
     newYorkCityStayAreaGlance,

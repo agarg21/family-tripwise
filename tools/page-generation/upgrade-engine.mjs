@@ -897,7 +897,7 @@ function renderItineraryPlanBox(answer) {
         <ul class="pick-list">
 ${plan.days.map(([label, stops, keys]) => `          <li><strong>${esc(label)} ${dollars(total(keys))}</strong><span>${esc(stops)}</span></li>`).join("\n")}
         </ul>
-        <p><strong>The catch:</strong> ${esc(plan.catch)}</p>
+${plan.hotelLine ? `        ${plan.hotelLine}\n` : ""}        <p><strong>The catch:</strong> ${esc(plan.catch)}</p>
 ${plan.young || plan.older ? `        <details class="plan-swaps">
           <summary>${esc(plan.swapsTitle || "Kids under 6 or over 9?")}</summary>
 ${plan.young ? `          <p><strong>${esc(plan.youngLabel || "Under 6")}:</strong> ${esc(plan.young)}</p>\n` : ""}${plan.older ? `          <p><strong>${esc(plan.olderLabel || "Older kids")}:</strong> ${esc(plan.older)}</p>\n` : ""}        </details>` : ""}
@@ -1243,7 +1243,12 @@ const stayHeroGlance = () => {
     "where-to-stay/chicago-with-kids.html": hotelPages.chicagoStayAreaGlance()
   };
 };
-export function upgradePriorityPages(outDir, extras = { afterQuick: stayAfterQuick(), heroGlance: stayHeroGlance() }) {
+// hotelLine: 2-night hotel cost inside an itinerary's plan box, from the same hotel record as the stay page.
+const itineraryHotelLine = () => {
+  hotelPages ??= createFamilyHotelPages({ esc, pageShell: () => "" });
+  return { "family-itinerary/las-vegas-with-kids.html": hotelPages.lasVegasItineraryHotelLine() };
+};
+export function upgradePriorityPages(outDir, extras = { afterQuick: stayAfterQuick(), heroGlance: stayHeroGlance(), hotelLine: itineraryHotelLine() }) {
   for (const [path, page] of Object.entries(activityPages)) {
     upgradeFile(outDir, path, page, "activity");
   }
@@ -1251,7 +1256,8 @@ export function upgradePriorityPages(outDir, extras = { afterQuick: stayAfterQui
     upgradeFile(outDir, path, { ...page, ...(extras.afterQuick?.[path] ? { afterQuick: extras.afterQuick[path] } : {}), ...(extras.heroGlance?.[path] ? { heroGlance: extras.heroGlance[path] } : {}) }, "stay");
   }
   for (const [path, page] of Object.entries(itineraryPages)) {
-    upgradeFile(outDir, path, page, "itinerary");
+    const hotelLine = extras.hotelLine?.[path];
+    upgradeFile(outDir, path, hotelLine ? { ...page, answerBox: { ...page.answerBox, plan: { ...page.answerBox.plan, hotelLine } } } : page, "itinerary");
   }
   for (const [path, page] of Object.entries(teenPages)) {
     upgradeFile(outDir, path, page, "teen");
