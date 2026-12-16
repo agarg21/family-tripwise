@@ -123,11 +123,18 @@ function costCell(ev, today) {
   if (ev.free) return `Free${ev.free_note ? `<small>${e(ev.free_note)}</small>` : ""}`;
   if (ev.free_with) return `${e(ev.free_with)}${paidCard(ev, today) ? `<small>rentals ${range(ev)}</small>` : ""}`;
   if (ev.cost_label) return e(ev.cost_label);
+  const of = outsideFirst(ev, today);
+  if (of) return `<span class="holiday-nowrap">${e(of.fig)}</span><small>unofficial price, ${e(of.rest)}; check live</small>`;
   return paidCard(ev, today) ? `<span class="holiday-nowrap">${range(ev)}</span>${ev.table_cost_note ? `<small>${e(dated(ev.table_cost_note, today))}</small>` : ""}` : `Check live${outsidePrice(ev, today) ? `<small>${outsideHtml(ev, today)}</small>` : ""}`;
 }
 // outside_price: a price only a third party lists (named in the text itself), shown beside "Check live" while that read is fresh.
 // It never enters the family-of-4 range.
-function outsidePrice(ev, today) { return !priced(ev) && ev.outside_price && fresh(ev, today) ? ev.outside_price : ""; }
+function outsidePrice(ev, today) { return !priced(ev) && ev.outside_price && fresh(ev, today) ? dated(ev.outside_price, today) : ""; }
+// outside_first (city opt-in, design P2, NYC 12-16): the named outside figure leads and "check live" follows it, small.
+function outsideFirst(ev, today) {
+  const m = outsidePrice(ev, today).match(/^([^$]*\$[\d,]+(?: to \$[\d,]+)?)(?: for 4)?,? ?(.*)$/);
+  return m && ev.outside_first ? { fig: m[1].replace(/^[a-z]/, (c) => c.toUpperCase()), rest: m[2] } : null;
+}
 // The dollar amount is the readable part of an outside price; its source and date stay small.
 const outsideHtml = (ev, today) => e(outsidePrice(ev, today)).replace(/^[^$]*\$[\d,]+(?: to \$[\d,]+)?(?: for 4)?/, (m) => `<b class="holiday-outside">${m}</b>`);
 function figure(ev, today) {
@@ -137,6 +144,8 @@ function figure(ev, today) {
   if (ev.free_with) return `<p class="holiday-figure holiday-figure-text">${e(ev.free_with)}<small>${paidCard(ev, today) ? `4 rentals ${range(ev)}, estimate, ${checked}` : "check live for rental prices"}</small></p>`;
   if (ev.cost_label) return `<p class="holiday-figure holiday-figure-text">${e(ev.cost_label)}<small>checked ${short(priceReadOn(ev))}</small></p>`;
   if (paidCard(ev, today)) return `<p class="holiday-figure">${range(ev)}<small>tickets for 4, estimate${ev.cost_basis ? `; ${e(ev.cost_basis)}` : " from published prices"}, ${checked}</small></p>`;
+  const of = outsideFirst(ev, today);
+  if (of) return `<p class="holiday-figure">${e(of.fig)}<small>tickets for 4, unofficial price, ${e(of.rest)}; the official pages we read showed no price, so check live</small></p>`;
   if (outsidePrice(ev, today)) return `<p class="holiday-figure holiday-figure-text">Check live<small>${outsideHtml(ev, today)}; the official pages we read showed no price</small></p>`;
   // figure_note_priced: a short pointer to dated price text in the card details (cost_priced), shown only while that text shows.
   if (!priced(ev) && ev.figure_note_priced && dated(ev.cost_priced, today) && fresh(ev, today)) return `<p class="holiday-figure holiday-figure-text">Check live<small>${e(ev.figure_note_priced)}</small></p>`;
@@ -156,6 +165,8 @@ function glanceCost(ev, today) {
   if (ev.free) return `<strong>Free</strong>${note(ev.free_note)}`;
   if (ev.free_with) return `<strong>${e(ev.free_with)}</strong>`;
   if (ev.cost_label) return `<strong>${e(ev.cost_label)}</strong>`;
+  const of = outsideFirst(ev, today);
+  if (of) return `<strong>${e(of.fig)} for 4</strong>, unofficial price`;
   return paidCard(ev, today) ? `<strong>${range(ev)} for 4, estimate</strong>${note(ev.table_cost_note && dated(ev.table_cost_note, today))}` : `<strong>Check live</strong>${outsidePrice(ev, today) ? `<span class="holiday-outside-line">: ${outsideHtml(ev, today)}</span>` : ""}`;
 }
 function card(ev, today, compact = false) {
@@ -176,7 +187,7 @@ function card(ev, today, compact = false) {
             <p><strong>${e(ev.extra_label ?? "Costs extra")}:</strong> ${e(fresh({ observed_on: ev.extra_observed_on ?? ev.observed_on }, today) ? dated(ev.extra, today) : ev.extra_stale ?? dated(ev.extra, today))}</p>`;
   // compact (city.compact_cards, R1 #12): the card opens from a one-line row (name, cost, dates); nothing is dropped.
   if (compact) return `          <article id="${e(ev.id)}" class="holiday-card holiday-card-compact">
-            <details><summary><h3>${e(ev.name)}</h3><span class="holiday-card-glance">${glanceCost(ev, today)}${!soldOut(ev, today) && !ev.free && !ev.free_with && !ev.cost_label && outsidePrice(ev, today) ? "<br>" : " · "}${whenText(ev, today)}</span></summary>
+            <details><summary><h3>${e(ev.name)}</h3><span class="holiday-card-glance">${glanceCost(ev, today)}${!soldOut(ev, today) && !ev.free && !ev.free_with && !ev.cost_label && !outsideFirst(ev, today) && outsidePrice(ev, today) ? "<br>" : " · "}${whenText(ev, today)}</span></summary>
             ${body}
             ${details}
             </details>
@@ -266,13 +277,17 @@ function christmasDaysSection(city, events, today, link) {
   const day = (iso) => `${weekday(iso)} ${short(iso)}`;
   // by_day (design P2, San Diego 12-15): opt-in; one card per day, each open outing with its cost for 4 on that day.
   if (block.by_day) {
+    // day_price: an outside price for these two days (named source), in place of the card's wider outside price; hides with the card's read.
     const costOn = (it, iso) => {
       const ev = stepped(city.events.find((x) => x.id === it.id), iso);
-      return ev.free ? " Free." : paidCard(ev, today) && paidCard(ev, iso) ? ` <span class="holiday-nowrap">${range(ev)} for&nbsp;4.</span>` : !soldOut(ev, iso) && outsidePrice(ev, today) && outsidePrice(ev, iso) ? ` ${e(outsidePrice(ev, today)).replace(/^[a-z]/, (c) => c.toUpperCase()).replace("≈ $", "≈&nbsp;$")}.` : "";
+      if (it.day_price) return fresh(ev, today) ? ` ${e(it.day_price).replace(/(?:From )?≈ \$[\d,]+ for 4/, (m) => `<span class="holiday-nowrap">${m}</span>`)}.` : "";
+      return ev.free ? " Free." : ev.free_with ? ` ${e(ev.free_with)}${paidCard(ev, today) && paidCard(ev, iso) ? `; 4 rentals <span class="holiday-nowrap">${range(ev)}</span>` : ""}.` : paidCard(ev, today) && paidCard(ev, iso) ? ` <span class="holiday-nowrap">${range(ev)} for&nbsp;4.</span>` : !soldOut(ev, iso) && outsidePrice(ev, today) && outsidePrice(ev, iso) ? ` ${e(outsidePrice(ev, today)).replace(/^[a-z]/, (c) => c.toUpperCase()).replace("≈ $", "≈&nbsp;$")}.` : "";
     };
+    // bold_costs (opt-in, design P2, NYC 12-16): the price or "Free" in each line is bold, and lines get list spacing.
+    const boldCost = (html) => (block.bold_costs ? html.replace(/<span class="holiday-nowrap">[^]*?<\/span>|^ Free\b/, (m) => (m === " Free" ? " <strong>Free</strong>" : `<strong>${m}</strong>`)) : html);
     const dayCard = (name, iso, on, off, text, offText) => `
           <div class="holiday-card"><h3>${name}, ${e(day(iso))}</h3>
-            <ul>${on.map((it) => `<li>${shortLink(it)}: ${e(end(text(it) ?? "open"))}.${costOn(it, iso)}</li>`).join("")}</ul>${off.length ? `
+            <ul${block.bold_costs ? ' class="holiday-picks"' : ""}>${on.map((it) => `<li>${shortLink(it)}: ${`${e(end(text(it) ?? "open"))}.`.replace(/\*\.$/, "*")}${boldCost(costOn(it, iso))}</li>`).join("")}</ul>${off.length ? `
             <p><strong>Not on:</strong> ${off.map(offText).join("; ")}.</p>` : ""}</div>`;
     // An outing with a Christmas Eve line above lacks only its Christmas Day hours (DC 12-15: the ballet, Enchant).
     // Then the two gaps are list lines, not one long grey note (design P2).
@@ -287,7 +302,7 @@ function christmasDaysSection(city, events, today, link) {
 ${gapList ? `        <ul class="holiday-picks">
           ${block.by_day_note ? `<li>${e(block.by_day_note)}</li>` : ""}${noHours.length ? `<li><strong>${e(block.unread_label ?? "No holiday hours posted")}:</strong> ${noHours.map(unknownLink).join(", ")}</li>` : ""}${dayOnly.length ? `<li><strong>No Christmas Day hours posted:</strong> ${dayOnly.map(unknownLink).join(", ")}</li>` : ""}
         </ul>
-` : ""}        <p class="holiday-note">${!gapList && block.by_day_note ? `${e(block.by_day_note)} ` : ""}${!gapList && noHours.length ? `No holiday hours posted: ${noHours.map(unknownLink).join(", ")}. ` : ""}From the organizers' pages, read ${readSpan}; costs are estimates from each card${[...eveItems, ...openDay].some((it) => outsidePrice(open.get(it.id), today)) ? ", some from news sites or guides, as named" : ""}. Holiday hours change, so check the day before.</p>
+` : ""}        <p class="holiday-note">${!gapList && block.by_day_note ? `${e(block.by_day_note)} ` : ""}${!gapList && noHours.length ? `No holiday hours posted: ${noHours.map(unknownLink).join(", ")}. ` : ""}${block.hours_source ? e(block.hours_source) : "From the organizers' pages"}, read ${readSpan}; costs are estimates from each card${[...eveItems, ...openDay].some((it) => outsidePrice(open.get(it.id), today)) ? ", some from news sites or guides, as named" : ""}.${block.regular_note ? ` ${e(block.regular_note)}` : ""} Holiday hours change, so check the day before.</p>
       </section>
 `;
   }
@@ -373,7 +388,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
 ${events.length ? `      <section id="holiday-answer" class="container answer-box" aria-label="The short answer">
         ${paidMode ? `<p class="holiday-answer-figure"><span>Paid outings: tickets for 4, per outing</span><strong>≈ $${low}${high > low ? ` to $${high}` : ""}</strong><small>${e(answerNote(dated(city.answer_note, today), paid.length))}</small></p>` : city.answer_free_figure && free.length ? `<p class="holiday-answer-figure"><span>${e(city.answer_free_figure.label)}</span><strong>${free.length} of ${events.length} free</strong><small>${e(city.answer_free_figure.note)}</small></p>` : ""}
         <ul>
-          ${(city.highlights ?? []).filter((h) => byId(h.id) && highlightOn(h, today)).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${dated(h.note, today) ? `, ${e(dated(h.note, today))}` : ""}${h.days_link && city.christmas_days && today <= city.christmas_days.until ? ` (<a href="#holiday-xmas-title">see both days</a>)` : ""}</li>`).join("")}
+          ${(city.highlights ?? []).filter((h) => byId(h.id) && highlightOn(h, today)).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${dated(h.note, today) ? `, ${e(dated(h.note, today))}` : ""}${h.days_link && city.christmas_days && today <= city.christmas_days.until ? ` (<a href="#holiday-xmas-title">${today < city.christmas_days.until ? "see both days" : "see the list"}</a>)` : ""}</li>`).join("")}
           ${freeParts.length ? `<li><strong>Free:</strong> ${freeSummary}</li>` : ""}
           ${freeWith.map((ev) => `<li><strong>${e(ev.free_with)}:</strong> ${link(ev)}</li>`).join("")}
           ${!paidMode && paid.length === 1 ? `<li><strong>Priced:</strong> ${link(paid[0])}${dated(paid[0].answer_when ?? paid[0].table_when, today) ? `, ${e(dated(paid[0].answer_when ?? paid[0].table_when, today))}` : ""}: ${range(paid[0]).replace("≈ ", "≈&nbsp;")} for 4 (estimate)</li>` : ""}${!paidMode && unpriced.length ? `<li><strong>Check live for prices:</strong> ${unpriced.map(link).join(", ")}</li>` : ""}

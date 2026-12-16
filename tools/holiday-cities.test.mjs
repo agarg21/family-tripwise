@@ -198,16 +198,27 @@ test("NYC: published prices, what's free, and passed sessions leave", () => {
   assert.equal(n["bronx-zoo"].cost_low, Math.round(2 * 29.95 + 2 * 14.95));
   assert.equal(n["bronx-zoo"].cost_high, Math.round(2 * 37.95 + 2 * 22.95));
   assert.equal(n["nybg-train-show"].cost_low, 2 * 35 + 2 * 15);
-  // Admission page re-read Dec 3: one price ($35 adult, $15 child 2-12), no weekend split; shown to Jan 2, hidden after.
-  assert.equal(n["nybg-train-show"].cost_high, 2 * 35 + 2 * 15);
+  // Dec 16 reads: weekdays $35/$15 (NYBG admission page), weekends $39/$17 (Secret NYC), $39+/$27+ (Mommy Poppins), both named on the card.
+  assert.equal(n["nybg-train-show"].cost_high, 2 * 39 + 2 * 27);
+  assert.match(n["nybg-train-show"].table_cost_note, /\$112 weekends, per Secret NYC/);
   const nybg = (day) => holidayCityPage("new-york-city", data, day).match(/id="nybg-train-show"[\s\S]*?<\/article>/)[0];
-  assert.match(nybg("2026-12-04"), /≈ \$100/);
-  assert.doesNotMatch(nybg("2026-12-04"), /\$112|\$39|\$22/);
+  assert.match(nybg("2026-12-16"), /≈ \$100 to \$132/);
+  assert.doesNotMatch(nybg("2026-12-16"), /\$22/);
   assert.match(nybg("2026-12-04"), /Parking; check live\./);
   assert.match(nybg("2027-01-02"), /≈ \$100/);
-  assert.doesNotMatch(nybg("2027-01-03"), /\$\d/);
-  // Show-price line: $35 adults plus last season's $25-$27 kids' show tickets.
-  assert.ok(n["nybg-train-show"].table_cost_note.includes(`$${2 * 35 + 2 * 25} to $${2 * 35 + 2 * 27}`));
+  // The four big shows post no price: ticket sites' and guides' figures (read Dec 16) are named, and never enter the range.
+  const sum = (a, c) => 2 * a + 2 * c;
+  for (const [id, low] of [["elf-experience", sum(45, 35)], ["nycb-nutcracker", 4 * 82], ["radio-city", 4 * 45]]) assert.ok(JSON.stringify(n[id].outside_price).includes(`from ≈ $${low} for 4`), id);
+  // The circus prices follow the dates they were listed for: Dec 17-20 samples leave on Dec 21, Dec 28-31 ones on Jan 1.
+  const circus = (d) => holidayCityPage("new-york-city", data, d).match(/<article id="big-apple-circus"[\s\S]*?<\/article>/)[0];
+  assert.ok(circus("2026-12-17").includes(`≈ $${4 * 67} to $${4 * 100}`));
+  assert.ok(circus("2026-12-21").includes(`≈ $${4 * 83} to $${4 * 100}`));
+  assert.doesNotMatch(circus("2026-12-21"), /\$(67|78|183|268)\b/);
+  assert.match(circus("2027-01-01"), /Check live/);
+  assert.doesNotMatch(circus("2027-01-01"), /\$(83|100|226|332|904)\b/);
+  assert.doesNotMatch(holidayCityPage("new-york-city", data, "2026-12-16"), /\$(198|314)\b|Dec 1[24]\b[^<]*\$\d/);
+  for (const id of ["elf-experience", "big-apple-circus", "nycb-nutcracker", "radio-city"]) assert.ok(!n[id].cost_low && /per /.test(JSON.stringify(n[id].outside_price)), id);
+  assert.match(circus("2026-12-17"), /Broadway\.com starts far higher/);
   assert.equal(n["bryant-park-rink"].cost_low, Math.round(4 * 18.72));
   assert.equal(n["bryant-park-rink"].cost_high, Math.round(4 * 64.48));
   const now = holidayCityPage("new-york-city", data, "2026-11-04");
@@ -241,7 +252,7 @@ test("NYC: published prices, what's free, and passed sessions leave", () => {
   // A sale with no posted end: its prices leave a week after the read.
   assert.match(hp("2026-12-22"), /From ≈ \$128/);
   assert.doesNotMatch(hp("2026-12-23"), /\$(31|46|52|128)/);
-  const stale = holidayCityPage("new-york-city", data, "2027-01-15").match(/<main[\s\S]*<\/main>/)[0]; // after the newest NYC price reads (Dec 14: Elf Experience coat check, Bryant Park rink; Dec 15: Staten Island lanterns, end Jan 10; Dec 3: Met tree; Dec 1: AMNH tree) go stale
+  const stale = holidayCityPage("new-york-city", data, "2027-01-16").match(/<main[\s\S]*<\/main>/)[0]; // 31 days after the newest NYC price reads (Dec 16: the four big shows, Met tree)
   assert.doesNotMatch(stale, /\$\d/);
   assert.match(stale, /Free with your own skates/);
   assert.equal(openEvents(nyc, "2027-03-01").length, 0);
@@ -649,7 +660,8 @@ test("NYC Ballet Nutcracker (re-read Nov 26, show page Dec 5): audio-described s
   assert.match(card("2026-12-02"), /Audio-described show Wed Dec 2, 7\sp\.m\./);
   assert.doesNotMatch(card("2026-12-02"), /Nov 29/);
   assert.match(card("2026-11-26"), /show no prices/);
-  assert.match(card("2026-12-05"), /couldn.t read a price on Dec 5/);
+  assert.match(card("2026-12-17"), /From ≈ \$328<small>tickets for 4, unofficial price, per ticket nonprofit TDF; the official pages we read showed no price/);
+  assert.match(card("2026-12-17"), /Christmas Eve: a 2 p\.m\. show, per SeatGeek/);
   assert.match(card("2026-12-05"), /NYC Ballet Nutcracker page \(read Dec 5\)/);
   assert.match(card("2026-11-26"), /\$30 rush seats/);
   assert.match(card("2026-11-26"), /exchanged into The Nutcracker/);
@@ -695,7 +707,7 @@ test("R1 #12: NYC compact cards open from a name, cost and date row; nothing dro
   assert.doesNotMatch(gc, /ds-card-more/);
   const glance = (id) => nyc.match(new RegExp(`id="${id}"[\\s\\S]*?<span class="holiday-card-glance">([\\s\\S]*?)</span>`))[1];
   assert.match(glance("bfpl-nutcracker"), /^<strong>Free<\/strong> \(advance tickets sold out\)/);
-  assert.match(glance("nybg-train-show"), /for 4, estimate<\/strong> \(All-Garden Pass; ≈ \$120 to \$124 if kids pay last season&#39;s show price\)/);
+  assert.match(glance("nybg-train-show"), /for 4, estimate<\/strong> \(\$112 weekends, per Secret NYC; \$132 per Mommy Poppins\)/);
   assert.match(glance("amnh-origami-tree"), /for 4, estimate<\/strong> \(outside NY State; NY residents/);
   assert.match(nyc, /<script src="\.\.\/holiday-cards\.js" defer><\/script>/);
   const cards = nyc.match(/<article id="/g).length;
@@ -796,39 +808,35 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.deepEqual(validateChristmasDays(nyc), []);
   const section = (day) => holidayCityPage("new-york-city", data, day).match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
   const dec1 = section("2026-12-01");
-  assert.match(dec1, /Open Fri Dec 25:<\/strong><ul><li><a href="#rockefeller-tree">[^\n]*<li><a href="#elf-experience">Elf Experience<\/a>: 11 a\.m\. to 5 p\.m\.<\/li>/);
-  assert.match(dec1, /Closed Fri Dec 25:[^\n]*#grand-central-train-show">Grand Central train show<\/a>[^\n]*#merchants-house-christmas-carol">[^<]*<\/a> \(no show\)/);
-  assert.match(dec1, /Open on Christmas Eve and Christmas Day 2026\?/);
-  // Date order: Christmas Eve first.
-  assert.ok(dec1.indexOf("Christmas Eve, Thu Dec 24:") < dec1.indexOf("Open Fri Dec 25:"));
-  assert.match(dec1, /Christmas Eve and Day hours not posted:/);
-  assert.doesNotMatch(dec1, /\.\.<\/li>/);
-  // Dec 14-15 reads: four more Christmas Day answers (rink, carousel, a 10 p.m. Rockettes show; no zoo lights either night).
-  assert.match(dec1, /#bryant-park-rink">Bryant Park ice rink<\/a>: 8 a\.m\. to midnight, weather permitting \(regular hours/);
-  assert.match(dec1, /#radio-city">[^<]*<\/a>: a 10 p\.m\. show is listed/);
-  assert.match(dec1, /Closed Thu Dec 24:<\/strong> <a href="#bronx-zoo">/);
+  // by_day since the Dec 16 re-read: one card per day, each open outing with its cost for 4.
+  const days = (d) => section(d).replaceAll("\u00a0", " ").split("<h3>").slice(1);
+  const [eve16, day16] = days("2026-12-16");
+  assert.match(eve16, /^Christmas Eve, Thu Dec 24/);
+  assert.match(eve16, /#radio-city">[^<]*<\/a>: shows at 11 a\.m\., 2, 5 and 8 p\.m\., per NYTIX\. <strong><span class="holiday-nowrap">From ≈ \$180 for 4/);
+  assert.match(eve16, /#bryant-park-rink">[^\n]*?<strong>Free<\/strong> with your own skates; 4 rentals <span class="holiday-nowrap">≈ \$75 to \$258/);
+  assert.match(eve16, /#macys-santaland">[^<]*<\/a>: last day, 10 a\.m\. to 9 p\.m\./);
+  assert.match(eve16, /Not on:<\/strong> <a href="#bronx-zoo">/);
+  assert.match(day16, /<li><a href="#elf-experience">Elf Experience<\/a>: 11 a\.m\. to 5 p\.m\./);
+  assert.match(day16, /#big-apple-circus">[^<]*<\/a>: noon show on AXS; Broadway\.com also lists 4 p\.m\. <strong><span class="holiday-nowrap">From ≈ \$904 for 4/);
+  assert.match(day16, /Not on:[^\n]*#grand-central-train-show">Grand Central train show<\/a>[^\n]*#merchants-house-christmas-carol">[^<]*<\/a> \(no show\)/);
+  assert.match(day16, /No Christmas Day hours posted:<\/strong> <a href="#nycb-nutcracker">/);
   // The top box points to the Christmas Day list Dec 15-25 only, and its count matches the list.
   const top = (day) => holidayCityPage("new-york-city", data, day).split('id="holiday-xmas-title"')[0];
   assert.doesNotMatch(top("2026-12-14"), /Open on Christmas Day:/);
-  const openCount = (section("2026-12-15").split("Open Fri Dec 25:")[1].split("</ul>")[0].match(/<li>/g) ?? []).length;
-  assert.ok(top("2026-12-15").includes(`${openCount - 1} more list hours or a show that day`));
+  const openCount = (days("2026-12-15")[1].split("</ul>")[0].match(/<li>/g) ?? []).length;
+  assert.ok(top("2026-12-15").includes(`${openCount - 1} more list hours or a show that day (<a href="#holiday-xmas-title">see both days</a>)`));
   // Christmas Eve: outings on regular hours carry that label, and the unknown list covers both days.
-  assert.match(section("2026-12-15"), /#met-christmas-tree">[^<]*<\/a>: 10 a\.m\. to 5 p\.m\. \(regular hours\)/);
-  assert.match(section("2026-12-15"), /Greeley Square Christmas Carousel<\/a>: 10 a\.m\. to 10 p\.m\., not in bad weather \(regular hours\)/);
-  assert.match(section("2026-12-15"), /Christmas Eve and Day hours not posted: 10 outings/);
-  assert.match(section("2026-12-15"), /“Regular hours” means the page listed no change for that day/);
+  assert.match(section("2026-12-15"), /#met-christmas-tree">[^<]*<\/a>: 10 a\.m\. to 5 p\.m\.\* /);
+  assert.match(section("2026-12-15"), /Greeley Square Christmas Carousel<\/a>: 10 a\.m\. to 10 p\.m\., not in bad weather\*/);
+  assert.match(days("2026-12-15")[1], /Not on:[^\n]*#nybg-train-show[\s\S]*holiday hours[^\n]*#lightscape/i);
+  assert.match(section("2026-12-15"), /\* Regular hours: no change was listed for that day/);
   assert.match(top("2026-12-26"), /No ticket listed:/);
-  // Four or more Eve items render as a list (Elf Experience added Dec 8), so each item ends without a separator.
-  assert.match(dec1, /6:30\u00a0p\.m\.<\/li>/);
-  // From Dec 25 Brookfield Santa (to Dec 24) has gone, so the Eve line would end "p.m."; on Dec 24 it ends with one period.
-  const eveOnly = section("2026-12-24").match(/Christmas Eve[^\n]*/)[0];
-  assert.doesNotMatch(eveOnly, /\.\.<\/li>/);
-  assert.doesNotMatch(dec1, /#holiday-nostalgia-train|#prospect-park-nye-fireworks|#macys-santaland|\$\d/);
+  assert.doesNotMatch(section("2026-12-24"), /\.\.<\/li>/);
+  assert.doesNotMatch(dec1, /#holiday-nostalgia-train|#prospect-park-nye-fireworks/);
   // AMNH's listing end (Jan 20, year misprinted) stays unconfirmed: the tree is never listed as "no Christmas hours posted".
   assert.match(dec1, /#amnh-origami-tree/);
   const dec25 = section("2026-12-25");
-  assert.match(dec25, /Open Fri Dec 25/);
-  assert.match(dec25, /Open on Christmas Day 2026\?/);
+  assert.match(dec25, /What's open Christmas Day 2026/);
   assert.doesNotMatch(dec25, /Christmas Eve|Dec 24/);
   assert.equal(section("2026-12-26"), "");
   // Orlando (by_day since the Dec 15 re-read): one card per day, each open outing with its cost for 4.
@@ -1086,14 +1094,11 @@ test("Orlando Now Snowing rides and Gaylord parking keep their Dec 15 re-read pr
   }
 });
 
-test("Single past dates step down (Dec 4 sweep): Macy's booking date, Lincoln Park non-free Mondays, WonderFest holiday hours", () => {
+test("Single past dates step down (Dec 4 sweep): Macy's dates (store page Dec 16), Lincoln Park non-free Mondays, WonderFest holiday hours", () => {
   const card = (slug, id, d) => holidayCityPage(slug, undefined, d).match(new RegExp(`id="${id}"[\\s\\S]*?<\\/article>`))[0];
   const macys = card("new-york-city", "macys-santaland", "2026-12-04");
   assert.match(macys, /Free slots open 7 days ahead/);
-  assert.match(macys, /said free bookings open from Nov 20; each slot is released 7 days before the visit\./);
-  assert.match(card("new-york-city", "macys-santaland", "2026-11-21"), /Free slots open 7 days ahead/);
-  assert.doesNotMatch(macys, /book from Nov 20|Book free from Friday/);
-  assert.match(card("new-york-city", "macys-santaland", "2026-11-20"), /book from Nov 20/);
+  assert.match(macys, /Nov 27 to Dec 24, 2026, 10 a\.m\. to 9 p\.m\., per the Herald Square store page/);
   const lpz = (d) => card("chicago", "zoolights", d);
   assert.match(lpz("2026-12-21"), /Dec 21 and 28 are not free Mondays\./);
   assert.match(lpz("2026-12-22"), /Dec 28 is not a free Monday\./);

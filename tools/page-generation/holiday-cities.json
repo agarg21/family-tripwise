@@ -6628,8 +6628,8 @@
       "seo_title": "NYC Christmas With Kids: Free & Paid Fun, Family of 4 Cost",
       "card": "holidays-new-york-city",
       "party": "2 adults + 2 kids, ages 3 to 11",
-      "answer_note": "estimate for the {n} priced outings; starting prices can rise. Excludes unpriced shows, skate rental, tax, some fees, parking.",
-      "check_note": "The Rockefeller tree's Jan 9 end comes from a news report, labelled on that card. The train show price is the garden's general pass, not a show ticket. We found no organizer for Dyker Heights, so its dates and free entry come from local reports, labelled on that card.",
+      "answer_note": "estimate for the {n} priced outings; starting prices can rise. Excludes four big shows, skates, tax, some fees, parking.",
+      "check_note": "The Rockefeller tree's Jan 9 end comes from a news report, labelled on that card. The train show price is the garden's pass, which includes the show. Prices for the four big shows come from ticket sites and guides, named on each card. We found no organizer for Dyker Heights, so its dates and free entry come from local reports, labelled on that card.",
       "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card.",
       "things_href": "../things-to-do/new-york-city-with-kids.html",
       "stay_href": "../where-to-stay/new-york-city-with-kids.html",
@@ -6658,7 +6658,7 @@
         {
           "id": "nybg-train-show",
           "label": "Our pick for under 6",
-          "note": "model trains in a glass conservatory; check the show price for your date",
+          "note": "model trains in a glass conservatory, from ≈ $100 for 4; check your date",
           "until": "2027-01-10"
         },
         {
@@ -6670,9 +6670,10 @@
         {
           "id": "rockefeller-tree",
           "label": "Open on Christmas Day",
-          "note": "lit for 24 hours; 4 more list hours or a show that day, see below",
+          "note": "lit for 24 hours; 5 more list hours or a show that day",
           "from": "2026-12-15",
-          "until": "2026-12-25"
+          "until": "2026-12-25",
+          "days_link": true
         },
         {
           "id": "rockefeller-tree",
@@ -6738,7 +6739,7 @@
         {
           "until": "2026-12-18",
           "name": "Christmas Spectacular",
-          "text": "Radio City's Rockettes show adds a new tap number, \"Ring\", runs to Jan 4. No prices posted; the box office (Mon-Sat, noon-6 p.m.) skips online service charges (Rockettes site, read Dec 11).",
+          "text": "Radio City's Rockettes show adds a new tap number, \"Ring\", runs to Jan 4. The box office (Mon-Sat, noon-6 p.m.) skips online service charges (Rockettes site, read Dec 11).",
           "href": "#radio-city"
         },
         {
@@ -7015,7 +7016,7 @@
             "hudson-yards-santa",
             "macys-santaland"
           ],
-          "why": "Dyker Heights is free to walk. No ticket is listed for the tree. The rink is free only with your own skates. Hudson Yards Santa photos are free, weekdays 5-8 p.m. Santaland reservations are free; the photo price isn't listed. Book a week ahead."
+          "why": "Dyker Heights is free to walk. No ticket is listed for the tree. The rink is free only with your own skates. Hudson Yards Santa photos are free, weekdays 5-8 p.m. Santaland reservations are free; photos cost extra. Book a week ahead."
         },
         {
           "label": "Cold or wet day",
@@ -7063,48 +7064,83 @@
             "short": "Elf Experience",
             "dec25": "open",
             "dec25_note": "11 a.m. to 5 p.m.",
-            "dec24": "11 a.m. to 5 p.m."
+            "dec24": "11 a.m. to 5 p.m.",
+            "day_price": "From ≈ $160 for 4, per Blooloop; Christmas not priced"
           },
           {
             "id": "bryant-park-rink",
             "short": "Bryant Park ice rink",
             "dec25": "open",
-            "dec25_note": "8 a.m. to midnight, weather permitting (regular hours)",
+            "dec25_note": "8 a.m. to midnight, weather permitting*",
             "read": "2026-12-14",
-            "dec24": "8 a.m. to midnight, weather permitting (regular hours)"
+            "dec24": "8 a.m. to midnight, weather permitting*"
           },
           {
             "id": "herald-christmas-carousel",
             "short": "Greeley Square Christmas Carousel",
             "dec25": "open",
-            "dec25_note": "10 a.m. to 10 p.m., not in bad weather (regular hours)",
+            "dec25_note": "10 a.m. to 10 p.m., not in bad weather*",
             "read": "2026-12-14",
-            "dec24": "10 a.m. to 10 p.m., not in bad weather (regular hours)"
+            "dec24": "10 a.m. to 10 p.m., not in bad weather*"
           },
           {
             "id": "radio-city",
             "short": "Radio City Christmas Spectacular",
             "dec25": "open",
-            "dec25_note": "a 10 p.m. show is listed; check for earlier ones",
-            "read": "2026-12-15"
+            "dec25_note": "shows at 10 a.m. and 10 p.m.; NYTIX also lists 1, 4 and 7 p.m.",
+            "read": "2026-12-16",
+            "dec24": "shows at 11 a.m., 2, 5 and 8 p.m., per NYTIX",
+            "day_price": "From ≈ $180 for 4 on Nov 30, per a local guide; Christmas may cost more"
+          },
+          {
+            "id": "big-apple-circus",
+            "short": "Big Apple Circus",
+            "dec25": "open",
+            "dec25_note": "noon show on AXS; Broadway.com also lists 4 p.m.",
+            "dec24": "noon show, per AXS",
+            "read": "2026-12-16",
+            "day_price": "From ≈ $904 for 4 (Broadway.com)"
+          },
+          {
+            "id": "nycb-nutcracker",
+            "short": "Nutcracker at Lincoln Center",
+            "dec24": "2 p.m. show, per SeatGeek",
+            "read": "2026-12-16",
+            "day_price": "From ≈ $328 for 4, per TDF"
+          },
+          {
+            "id": "nybg-train-show",
+            "short": "NYBG Holiday Train Show",
+            "dec24": "from 10 a.m., per Mommy Poppins' date list",
+            "dec25": "closed",
+            "dec25_note": "probably: not on Mommy Poppins' date list",
+            "read": "2026-12-16"
+          },
+          {
+            "id": "macys-santaland",
+            "short": "Macy's Santaland",
+            "dec24": "last day, 10 a.m. to 9 p.m. on the store page; book a free slot",
+            "read": "2026-12-16"
           },
           {
             "id": "grand-central-train-show",
             "short": "Grand Central train show",
             "dec25": "closed",
-            "dec24": "10 a.m. to 7:30 p.m. (regular hours; closed early the day before Thanksgiving, so check)"
+            "dec24": "10 a.m. to 7:30 p.m.* (closed early the day before Thanksgiving, so check)"
           },
           {
             "id": "met-christmas-tree",
             "short": "The Met tree",
             "dec25": "closed",
-            "dec24": "10 a.m. to 5 p.m. (regular hours)"
+            "dec24": "10 a.m. to 5 p.m.*",
+            "read": "2026-12-16"
           },
           {
             "id": "amnh-origami-tree",
             "short": "Natural History Museum tree",
             "dec25": "closed",
-            "dec24": "10 a.m. to 5:30 p.m. (regular hours; longer on some holiday days)"
+            "dec24": "10 a.m. to 5:30 p.m.* (longer on some holiday days)",
+            "read": "2026-12-16"
           },
           {
             "id": "times-square-wishing-wall",
@@ -7117,12 +7153,14 @@
             "short": "Merchant's House Christmas Carol",
             "dec25": "closed",
             "dec25_note": "no show",
-            "dec24": "shows at 4 and 6:30 p.m."
+            "dec24": "shows at 4 and 6:30 p.m.",
+            "read": "2026-12-16"
           },
           {
             "id": "bfpl-santa",
             "short": "Brookfield Place Santa",
-            "dec24": "last day, 10 a.m. to 2 p.m. and 4 to 7 p.m."
+            "dec24": "last day, 10 a.m. to 2 p.m. and 4 to 7 p.m.",
+            "read": "2026-12-16"
           },
           {
             "id": "bronx-zoo",
@@ -7134,7 +7172,11 @@
             "read": "2026-12-14"
           }
         ],
-        "eve_unknown": true
+        "by_day_note": "Also free then: the Vessel light show at Hudson Yards, listed daily to Jan 7, every 30 minutes from 4 p.m.",
+        "by_day": true,
+        "hours_source": "From organizers, ticket sites and one parents' guide",
+        "regular_note": "* Regular hours: no change was listed for that day.",
+        "bold_costs": true
       },
       "also": {
         "observed_on": "2026-11-03",
@@ -7484,7 +7526,7 @@
           "extra": "$3 a ride for each full-fare rider by OMNY tap, per MTA (read Oct 10); up to $12 one way if all 4 pay, estimate. Check MTA for child fares.",
           "extra_stale": "Your subway fare for each rider; check MTA for current and child fares.",
           "watch": "Weather permitting; times, route and cars can change, per the museum. Its page says nothing on strollers, ages, crowds or reservations. Board on the F platform up to Lexington Av–63 St, the Q platform beyond. Accessible stops include Broadway–Lafayette, 34 St–Herald Sq, 47–50 Sts and 96 St–2 Av; check elevators in the MTA app.",
-          "observed_on": "2026-11-14",
+          "observed_on": "2026-12-16",
           "sources": [
             {
               "label": "Transit Museum: 2026 Holiday Nostalgia Rides",
@@ -7543,21 +7585,29 @@
             "A free visit and photo with Santa in his sleigh; first come, first served",
             "Weekdays only, 5 to 8 p.m.: good after school, late for an early bedtime",
             {
+              "text": "Free light show at the Vessel, every 30 minutes from 4 p.m., daily to Jan 7",
+              "until": "2027-01-07"
+            },
+            {
               "text": "Free carousel rides in the Public Square & Gardens, Dec 3 to 30",
               "until": "2026-12-30"
             }
           ],
           "extra": "None listed. The photo is free and no photo packages are posted.",
           "watch": "No weekend Santa hours are listed. The event page also has an RSVP link (Eventbrite) but doesn't say it is required. No age rules or sensory-friendly times are posted.",
-          "observed_on": "2026-11-10",
+          "observed_on": "2026-12-16",
           "sources": [
             {
-              "label": "Hudson Yards Santa event page",
+              "label": "Hudson Yards Santa event page (read Nov 10)",
               "url": "https://www.hudsonyardsnewyork.com/events/here-comes-santa"
             },
             {
-              "label": "Hudson Yards 2026 holiday release (Oct 27)",
+              "label": "Hudson Yards 2026 holiday release, Oct 27 (read Nov 10)",
               "url": "https://www.hudsonyardsnewyork.com/press-media/press-releases/hudson-yards-lights-west-side-spectacular-2026-holiday-programming"
+            },
+            {
+              "label": "Hudson Yards free holiday guide (read Dec 16)",
+              "url": "https://www.hudsonyardsnewyork.com/stories/free-things-to-do-in-nyc-during-the-holidays-lights-events-festive-experiences/"
             }
           ]
         },
@@ -7565,48 +7615,20 @@
           "id": "macys-santaland",
           "name": "Macy's Santaland",
           "place": "Macy's Herald Square, Midtown Manhattan",
-          "dates": [
-            "Macy's release says it opens in November and gives no closing date.",
-            {
-              "text": "Book free from Friday, Nov 20, up to 7 days before your visit.",
-              "until": "2026-11-20"
-            },
-            {
-              "text": "Macy's said free bookings open from Nov 20; each slot is released 7 days before the visit.",
-              "from": "2026-11-21",
-              "until": "2026-12-24"
-            }
-          ],
-          "table_when": [
-            {
-              "text": "Opens in Nov; book from Nov 20",
-              "until": "2026-11-20"
-            },
-            {
-              "text": "Free slots open 7 days ahead; last day not confirmed",
-              "from": "2026-11-21",
-              "until": "2026-12-24"
-            }
-          ],
-          "answer_when": [
-            {
-              "text": "book from Nov 20",
-              "until": "2026-11-20"
-            },
-            {
-              "text": "free slots open 7 days ahead",
-              "from": "2026-11-21",
-              "until": "2026-12-24"
-            }
-          ],
-          "start_on": "2026-11-20",
+          "dates": "Nov 27 to Dec 24, 2026, 10 a.m. to 9 p.m., per the Herald Square store page. Free slots open 7 days ahead.",
+          "table_when": "Nov 27 to Dec 24, 10 a.m.-9 p.m.",
+          "answer_when": "to Dec 24",
+          "start_on": "2026-11-27",
           "end_on": "2026-12-24",
-          "end_unconfirmed": true,
           "cost_label": "Free reservation",
-          "cost_note": "Free reservations, per Macy's. The release lists no price for photos.",
+          "cost_note": "The visit is free with a reservation, per Macy's, which lists no photo price.",
           "kids": [
             "A ride on the North Star Express to the North Pole, ending with a visit to Santa",
-            "The photo price isn't listed, so check it before you go",
+            {
+              "text": "Breakfast with Santa, 8:30 a.m. to noon: weekends to Dec 20, plus Dec 23 and 24 (price not read)",
+              "until": "2026-12-24"
+            },
+            "Photos cost extra; Macy's doesn't list the price",
             "Sensory-friendly hours with the Child Mind Institute; times not in Macy's release",
             {
               "text": "Store holiday windows tell the Blue Hippo story, Nov 19 to Jan 4",
@@ -7614,14 +7636,34 @@
             }
           ],
           "extra": "A premium option for up to 8 guests adds first-choice times, faster entry, more time with Santa, gifts and a photo package. Its price isn't listed.",
-          "watch": "Macy's release gives no opening date, hours or ages. It points to macys.com/santa for details; we used the release only.",
-          "observed_on": "2026-11-10",
+          "watch": [
+            {
+              "until": "2026-12-17",
+              "text": "Christmas Eve slots should open Dec 17."
+            },
+            {
+              "from": "2026-12-18",
+              "until": "2026-12-24",
+              "text": "Christmas Eve slots opened about Dec 17, so check what's left."
+            },
+            "The store page gives no separate Christmas Eve store hours, so check them that week."
+          ],
+          "observed_on": "2026-12-16",
           "sources": [
             {
-              "label": "Macy's holiday release (Oct 22, 2026)",
+              "label": "Macy's holiday release, Oct 22 (read Nov 10)",
               "url": "https://www.macysinc.com/newsroom/news/news-details/2026/Theres-Magic-Inside-Macys-This-Holiday-Season/default.aspx"
+            },
+            {
+              "label": "Macy's Herald Square store page: Santaland dates and hours (read Dec 16)",
+              "url": "https://www.macys.com/stores/ny/newyork/herald-square_3.html"
+            },
+            {
+              "label": "NewYork.christmas guide: photo price (third party, read Dec 16)",
+              "url": "https://newyork.christmas/macys-santaland/"
             }
-          ]
+          ],
+          "cost_priced": "One NYC Christmas guide says standard photo packages start at $44.99; we couldn't confirm that with Macy's."
         },
         {
           "id": "bfpl-santa",
@@ -7641,14 +7683,14 @@
           ],
           "extra": "None listed (no paid photo packages posted).",
           "watch": "First come, first served: the queue can close early when a session fills, so arrive near the start. No age rules or sensory-friendly times are posted.",
-          "observed_on": "2026-12-03",
+          "observed_on": "2026-12-16",
           "sources": [
             {
               "label": "Brookfield Place Selfies with Santa page",
               "url": "https://www.bfplny.com/events/selfies-with-santa/"
             },
             {
-              "label": "Brookfield Place 2026 holiday guide",
+              "label": "Brookfield Place 2026 holiday guide (read Dec 3)",
               "url": "https://www.bfplny.com/visit/guides/holidays-at-brookfield-place-2026/"
             }
           ]
@@ -8255,7 +8297,7 @@
           ],
           "watch": "Pay what you wish online needs a New York State billing address; NJ and CT students pay what you wish in person with ID. No advance tickets needed.",
           "observed_on": "2026-11-26",
-          "price_observed_on": "2026-12-03",
+          "price_observed_on": "2026-12-16",
           "sources": [
             {
               "label": "The Met: Christmas Tree and Neapolitan Baroque Crèche (2026)",
@@ -8266,7 +8308,7 @@
               "url": "https://metmuseum.org/hubs/holidays-at-the-met"
             },
             {
-              "label": "The Met: Plan your visit (hours, prices; read Dec 3)",
+              "label": "The Met: Plan your visit (hours, prices; read Dec 16)",
               "url": "https://www.metmuseum.org/plan-your-visit"
             }
           ],
@@ -8358,15 +8400,23 @@
           "id": "nybg-train-show",
           "name": "NYBG Holiday Train Show",
           "place": "New York Botanical Garden, Bronx",
-          "dates": "Nov 14, 2026 to Jan 10, 2027; open to 8 p.m. on select evenings",
+          "dates": "Nov 14, 2026 to Jan 10, 2027. Regular days are Tuesday to Sunday, 10 a.m. to 6 p.m.",
           "start_on": "2026-11-14",
           "end_on": "2027-01-10",
           "free": false,
           "cost_low": 100,
-          "cost_high": 100,
-          "cost_note": "NYBG's show page says the All-Garden Pass includes the show. The admission page (read Dec 3) states no year and does not say whether tax or fees are added.",
+          "cost_high": 132,
+          "cost_note": "NYBG's show page says the All-Garden Pass includes the show. Neither page says whether tax or fees are added.",
           "kids": [
             "Model trains inside a glass conservatory, more outdoors",
+            {
+              "text": "Open to 8 p.m. Dec 18-20, Dec 26-30 and Jan 2, last entry about 7, per Secret NYC",
+              "until": "2027-01-02"
+            },
+            {
+              "text": "Mommy Poppins' 2026 date list includes Christmas Eve, from 10 a.m., but not Christmas Day or Jan 4; NYBG's page covers neither holiday",
+              "until": "2026-12-25"
+            },
             {
               "text": "Sensory-friendly morning: Sat Jan 9, 9 to 11 a.m., with music off",
               "until": "2027-01-09"
@@ -8376,13 +8426,13 @@
           "extra": "Parking was $22 last season, first come.",
           "watch": "Last season NYBG called weekdays the quietest and Dec 20 to Jan 3 the busiest, with timed entry by day. Check whether that holds this year.",
           "observed_on": "2026-11-03",
-          "cost_basis": "All-Garden Pass, no year stated; the show price may differ",
-          "cost_priced": "Adult $35, child 2-12 $15, under 2 free (NYBG admission page, read Dec 3; one price shown, no weekday or weekend split). Last season's show tickets charged kids $25-$27, so check your date.",
+          "cost_basis": "NYBG's own page gives the low price, a parents' guide the high one",
+          "cost_priced": "NYBG's admission page (undated) lists one price: adult $35, child 2-12 $15, under 2 free. Secret NYC's Dec 15 guide calls that the weekday price and lists $39 and $17 on weekends. Mommy Poppins lists adults from $39 and kids from $27, about $132 for 4, so check your date.",
           "sensory_until": "2027-01-09",
           "extra_stale": "Parking; check live.",
           "sources": [
             {
-              "label": "NYBG admission page (read Dec 3)",
+              "label": "NYBG admission page (read Dec 16)",
               "url": "https://www.nybg.org/visit/admission/"
             },
             {
@@ -8396,10 +8446,18 @@
             {
               "label": "NYBG visit guide (Dec 2025)",
               "url": "https://www.nybg.org/planttalk/plan-your-perfect-day-at-the-holiday-train-show/"
+            },
+            {
+              "label": "Secret NYC guide, Dec 15: weekend prices, evenings (third party, read Dec 16)",
+              "url": "https://secretnyc.co/nybg-holiday-train-show-2026"
+            },
+            {
+              "label": "Mommy Poppins listing: prices (third party, read Dec 16)",
+              "url": "https://mommypoppins.com/event/holiday-train-show"
             }
           ],
-          "table_cost_note": "All-Garden Pass; ≈ $120 to $124 if kids pay last season's show price",
-          "price_observed_on": "2026-12-03"
+          "table_cost_note": "$112 weekends, per Secret NYC; $132 per Mommy Poppins",
+          "price_observed_on": "2026-12-16"
         },
         {
           "id": "merchants-house-christmas-carol",
@@ -8438,7 +8496,7 @@
           "observed_on": "2026-11-20",
           "sources": [
             {
-              "label": "Merchant's House: A Christmas Carol 2026",
+              "label": "Merchant's House: A Christmas Carol 2026 (read Dec 16)",
               "url": "https://merchantshouse.org/christmascarol/"
             },
             {
@@ -8450,7 +8508,8 @@
               "url": "https://merchantshouse.org/visit/directions/"
             }
           ],
-          "extra_stale": "A paid reception with Mr. Dickens is offered at select shows, per the museum. A video rental is the at-home option."
+          "extra_stale": "A paid reception with Mr. Dickens is offered at select shows, per the museum. A video rental is the at-home option.",
+          "price_observed_on": "2026-12-16"
         },
         {
           "id": "radio-city",
@@ -8467,7 +8526,11 @@
             "Under 2 sits on a lap with no ticket",
             "Free stroller check; free sensory bags with headphones, ID needed",
             {
-              "text": "Christmas Day: the venue lists a 10 p.m. show on Dec 25; check the calendar for earlier times",
+              "text": "Christmas Eve: 11 a.m., 2, 5 and 8 p.m., per NYTIX",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "Christmas Day: 10 a.m. and 10 p.m. shows on the venue's own pages; NYTIX also lists 1, 4 and 7 p.m.",
               "until": "2026-12-25"
             }
           ],
@@ -8498,8 +8561,34 @@
             {
               "label": "Radio City ticket page for the Dec 25, 10 p.m. show (read Dec 15)",
               "url": "https://www.msg.com/events-tickets/christmas-spectacular-starring-the-radio-city-rockettes-radio-city-music-hall-december-2026/3C006457D1B520DC"
+            },
+            {
+              "label": "Radio City ticket page for the Dec 25, 10 a.m. show (read Dec 16)",
+              "url": "https://www.msg.com/events-tickets/christmas-spectacular-starring-the-radio-city-rockettes-radio-city-music-hall-december-2026/3C006457D1A120D2"
+            },
+            {
+              "label": "NYTIX: show times and prices (ticket site, read Dec 16)",
+              "url": "https://www.nytix.com/shows/christmas-spectacular-starring-radio-city-rockettes"
+            },
+            {
+              "label": "New York with Neko, Nov 30: prices (third party, read Dec 16)",
+              "url": "https://nycwithneko.com/rockettes-christmas-spectacular-tickets/"
             }
-          ]
+          ],
+          "outside_price": [
+            {
+              "until": "2026-12-27",
+              "text": "from ≈ $180 for 4, per a local guide (Nov 30); Christmas week may cost more"
+            },
+            {
+              "from": "2026-12-28",
+              "until": "2027-01-04",
+              "text": "from ≈ $180 for 4, per a local guide (Nov 30)"
+            }
+          ],
+          "cost_priced": "New York with Neko, a local guide, saw $45 to more than $250 a ticket, fees included, on the Rockettes calendar Nov 30. Ticket site NYTIX lists regular prices of $109 (mezzanine) and $129 (orchestra), about $436 and $516 for 4.",
+          "price_observed_on": "2026-12-16",
+          "outside_first": true
         },
         {
           "id": "elf-experience",
@@ -8517,7 +8606,7 @@
           "start_on": "2026-11-14",
           "end_on": "2027-01-18",
           "free": false,
-          "cost_note": "The official site lists no ticket prices, so check live; a processing fee is added to every ticket. Kids 2 and under are free; senior (65+) and student discounts exist.",
+          "cost_note": "The official site lists no prices in its text and adds a processing fee to every ticket. Kids 2 and under are free; senior (65+) and student discounts exist.",
           "kids": [
             "About 40 minutes, walking through rooms from the Elf movie: Papa Elf's storybook, the Candy Cane Forest, Santa's Workshop, the North Pole, then back to Gimbels",
             "All ages welcome; kids 2 and under free; kids must come with an adult",
@@ -8528,15 +8617,44 @@
           "observed_on": "2026-12-14",
           "sources": [
             {
-              "label": "The Elf Experience official site (Dec 14 copy)",
+              "label": "The Elf Experience official site (read Dec 14)",
               "url": "https://www.elftheexperience.com/"
             },
             {
               "label": "Rockefeller Center family guide lists it (stored copy, read Dec 8)",
               "url": "https://www.rockefellercenter.com/family-and-kids-guide/"
+            },
+            {
+              "label": "Haunted Attraction Network, Dec 8: ticket prices (third party, read Dec 16)",
+              "url": "https://hauntedattractionnetwork.com/elf-experience-nyc/"
+            },
+            {
+              "label": "Blooloop, Dec 7: ticket prices (third party, read Dec 16)",
+              "url": "https://blooloop.com/news/elf-experience-open-nyc"
             }
           ],
-          "extra_stale": "Coat check and order changes cost extra; the VIP bundle adds a gift item. No bundle price is posted."
+          "extra_stale": "Coat check and order changes cost extra; the VIP bundle adds a gift item. No bundle price is posted.",
+          "outside_price": [
+            {
+              "until": "2026-12-25",
+              "text": "from ≈ $160 for 4, per trade site Blooloop (Dec 7); busy days cost more, Christmas not priced"
+            },
+            {
+              "from": "2026-12-26",
+              "until": "2027-01-18",
+              "text": "from ≈ $160 for 4, per trade site Blooloop (Dec 7); busy days cost more"
+            }
+          ],
+          "cost_priced": [
+            "Blooloop lists $45 for adults and $35 for ages 3 to 12.",
+            {
+              "until": "2026-12-29",
+              "text": "Haunted Attraction Network, looking on Dec 7, saw tickets from $35 for Dec 28 and 29."
+            },
+            "One busy Saturday in mid-December cost close to double, per Haunted Attraction Network, so a weekday may save the most."
+          ],
+          "price_observed_on": "2026-12-16",
+          "outside_first": true
         },
         {
           "id": "nycb-nutcracker",
@@ -8548,9 +8666,12 @@
           "start_on": "2026-11-27",
           "end_on": "2027-01-03",
           "free": false,
-          "price_read_on": "2026-12-05",
-          "cost_note": "The ballet's pages we read show no prices; its show page says phone, online and box-office sales carry fees, so check the seat map and total at checkout.",
+          "cost_note": "The ballet's own pages show no prices and say phone, online and box-office sales carry fees.",
           "kids": [
+            {
+              "text": "Christmas Eve: a 2 p.m. show, per SeatGeek; no Christmas Day show found",
+              "until": "2026-12-24"
+            },
             "About 2 hours; recommended for ages 5 and up",
             "Sensory-friendly show: adjusted light and sound levels; break areas and relaxed entry and exit per its own page (read Nov 9)",
             {
@@ -8574,9 +8695,21 @@
             {
               "label": "NYC Ballet policies and FAQs",
               "url": "https://www.nycballet.com/season-and-tickets/ticket-information/policies-and-faqs"
+            },
+            {
+              "label": "TDF: full-price range (third party, read Dec 16)",
+              "url": "https://www.tdf.org/shows/10601/New-York-City-Ballet-George-Balanchines-The-Nutcracker"
+            },
+            {
+              "label": "SeatGeek: Dec 24, 2 p.m. (resale site, read Dec 16)",
+              "url": "https://seatgeek.com/george-balanchine-s-the-nutcracker-tickets/dance/2026-12-24-2-pm/18396025"
             }
           ],
-          "extra_stale": "Everyone needs a ticket, even a child on a lap. No refunds, and the ballet's policy says tickets can't be exchanged into The Nutcracker, so pick your date carefully."
+          "extra_stale": "Everyone needs a ticket, even a child on a lap. No refunds, and the ballet's policy says tickets can't be exchanged into The Nutcracker, so pick your date carefully.",
+          "outside_price": "from ≈ $328 for 4, per ticket nonprofit TDF",
+          "cost_priced": "TDF lists full-price seats at $82 to $412 each for this run, so 4 of the cheapest are about $328; good seats cost much more.",
+          "price_observed_on": "2026-12-16",
+          "outside_first": true
         },
         {
           "id": "big-apple-circus",
@@ -8588,9 +8721,12 @@
           "start_on": "2026-11-27",
           "end_on": "2027-01-18",
           "free": false,
-          "price_read_on": "2026-11-26",
-          "cost_note": "The circus's own page shows no ticket prices; seats, times and prices are on its ticketing page. It says prices and fees are the same at the box office as online.",
+          "cost_note": "The circus's own page shows no prices; it says prices and fees are the same at the box office as online.",
           "kids": [
+            {
+              "text": "Christmas Eve: noon show. Christmas Day: noon show on AXS; Broadway.com also lists 4 p.m.",
+              "until": "2026-12-25"
+            },
             "All ages, per the circus; under-2s on a ticket holder's lap don't need a ticket",
             "2 hours 10 minutes with an intermission; you may arrive up to 45 minutes early",
             "Stroller check just inside the main entrance; no coat check",
@@ -8603,10 +8739,59 @@
           "observed_on": "2026-11-26",
           "sources": [
             {
-              "label": "Big Apple Circus New York page and FAQ",
+              "label": "Big Apple Circus New York page and FAQ (read Nov 26)",
               "url": "https://bigapplecircus.com/"
+            },
+            {
+              "label": "TodayTix: prices (ticket seller, read Dec 16)",
+              "url": "https://www.todaytix.com/nyc/shows/48544-big-apple-circus"
+            },
+            {
+              "label": "New York Theatre Guide: prices (ticket seller, read Dec 16)",
+              "url": "https://www.newyorktheatreguide.com/show/48544-big-apple-circus"
+            },
+            {
+              "label": "AXS: Dec 24, noon (read Dec 16)",
+              "url": "https://www.axs.com/events/1694824/big-apple-circus-tickets"
+            },
+            {
+              "label": "AXS: Dec 25, noon (read Dec 16)",
+              "url": "https://www.axs.com/events/1694783/big-apple-circus-tickets"
+            },
+            {
+              "label": "Broadway.com: schedule and prices (ticket seller, read Dec 16)",
+              "url": "https://www.broadway.com/shows/big-apple-circus-dance/schedule/"
             }
-          ]
+          ],
+          "outside_price": [
+            {
+              "text": "≈ $268 to $400 for 4, per two ticket sites; Christmas from ≈ $904 on Broadway.com",
+              "until": "2026-12-20"
+            },
+            {
+              "from": "2026-12-21",
+              "until": "2026-12-25",
+              "text": "≈ $332 to $400 for 4, for Dec 28-31, per two ticket sites; Christmas from ≈ $904 on Broadway.com"
+            },
+            {
+              "from": "2026-12-26",
+              "until": "2026-12-31",
+              "text": "≈ $332 to $400 for 4, for Dec 28-31, per two ticket sites"
+            }
+          ],
+          "cost_priced": [
+            {
+              "until": "2026-12-20",
+              "text": "TodayTix shows seats from $67 (Dec 17-20) and $83 (Dec 28-31); New York Theatre Guide, $78 and $100 for the same dates. Neither prices Dec 24 or 25. Broadway.com starts far higher: $183 for Dec 18-20 and $226 from Dec 24 to Jan 3, about $904 for 4. Compare with the circus's own ticketing page first."
+            },
+            {
+              "from": "2026-12-21",
+              "until": "2026-12-31",
+              "text": "For Dec 28-31, TodayTix shows seats from $83 and New York Theatre Guide from $100. Broadway.com starts far higher: $226 from Dec 24 to Jan 3, about $904 for 4. Compare with the circus's own ticketing page first."
+            }
+          ],
+          "price_observed_on": "2026-12-16",
+          "outside_first": true
         },
         {
           "id": "ny-aquarium-holiday-tides",
@@ -8634,10 +8819,10 @@
           "extra_label": "Costs extra",
           "extra": "None listed for the event. Travel and food.",
           "watch": "Every guest needs a date-specific ticket, per the aquarium; buy for your day. The event page lists no location inside the aquarium, stroller or sensory notes.",
-          "observed_on": "2026-12-02",
+          "observed_on": "2026-12-16",
           "sources": [
             {
-              "label": "New York Aquarium: Holiday Tides (read Dec 2)",
+              "label": "New York Aquarium: Holiday Tides (read Dec 16)",
               "url": "https://nyaquarium.com/holiday-tides"
             },
             {
@@ -8651,8 +8836,13 @@
             {
               "label": "Secret NYC, Dec 2 headline only, article not read (third party)",
               "url": "https://secretnyc.co/ny-aquarium-holiday-tides-coney-island/"
+            },
+            {
+              "label": "New York Aquarium: hours and rates (read Dec 16)",
+              "url": "https://nyaquarium.com/plan-your-visit/hours-and-rates"
             }
-          ]
+          ],
+          "price_observed_on": "2026-12-16"
         },
         {
           "id": "gansevoort-forest",
