@@ -171,6 +171,11 @@ export function upcomingItems(current, today = easternDate()) {
   return dated.sort((a, b) => next(a).localeCompare(next(b)) || a.id.localeCompare(b.id)).slice(0, 4);
 }
 
+// more_sources entries with outside: true are news or tourism sites, so they never sit under "Official pages".
+const outsideSources = (item) => {
+  const out = (item.more_sources ?? []).filter((m) => m.outside);
+  return out.length ? ` Not the venue: ${out.map((m) => `<a href="${e(m.url)}">${e(m.label)}</a>`).join(", ")}.` : "";
+};
 function itemCard(item) {
   const label = item.third_party ? `Third-party report, read ${longDate(item.observed_on)}` : `Official page${item.more_sources?.length ? "s" : ""}, checked ${longDate(item.observed_on)}`;
   // Card top stays short (Content Standard: no paragraph over about 30 words above the details);
@@ -194,7 +199,7 @@ function itemCard(item) {
                   <div><dt>Family note</dt><dd>${e(item.family)}</dd></div>
                 </dl>
               </details>
-              ${thirdParty}${item.credit ? `<p class="review-label">First reported by <a href="${e(item.credit.url)}">${e(item.credit.label)}</a>.</p>\n              ` : ""}<p class="review-label">${e(label)}: <a href="${e(item.official_url)}">${e(item.source_label)}</a>${(item.more_sources ?? []).map((m) => `, <a href="${e(m.url)}">${e(m.label)}</a>${m.checked_on ? ` (checked ${e(longDate(m.checked_on))})` : ""}`).join("")}.</p>
+              ${thirdParty}${item.credit ? `<p class="review-label">First reported by <a href="${e(item.credit.url)}">${e(item.credit.label)}</a>.</p>\n              ` : ""}<p class="review-label">${e(label)}: <a href="${e(item.official_url)}">${e(item.source_label)}</a>${(item.more_sources ?? []).filter((m) => !m.outside).map((m) => `, <a href="${e(m.url)}">${e(m.label)}</a>${m.checked_on ? ` (checked ${e(longDate(m.checked_on))})` : ""}`).join("")}.${outsideSources(item)}</p>
             </article>`;
 }
 

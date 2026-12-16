@@ -207,3 +207,12 @@ test("Bronx Zoo Holiday Lights (re-read Dec 6): Deal Day wording steps down, no 
   for (const t of [late.title, late.cost, late.family, late.post.cost]) assert.doesNotMatch(t, /\$90|\$29\.95|Deal Day/);
   assert.match(late.title, /up to about \$122/);
 });
+
+test("news and tourism sources (outside: true) are never listed under Official pages", () => {
+  const item = { ...base, more_sources: [{ label: "Venue page", url: "https://example.org/y" }, { label: "City paper", url: "https://example.com/z", outside: true }] };
+  const line = thisWeekPage([item], "2026-11-29").match(/Official pages, checked[\s\S]*?<\/p>/)[0];
+  const [official, outside] = line.split("Not the venue:");
+  assert.match(official, /Venue page/);
+  assert.doesNotMatch(official, /City paper/);
+  assert.match(outside, /City paper/);
+});

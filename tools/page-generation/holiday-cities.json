@@ -6873,7 +6873,7 @@
           "from": "2026-12-16",
           "until": "2026-12-24",
           "name": "Free entry at St. John the Divine",
-          "text": "the giant cathedral uptown dropped its entry fee ($20 a person suggested). Giant puppets join the 4 p.m. carol service on Dec 24, no passes needed (cathedral and I LOVE NY, Dec 16).",
+          "text": "the giant cathedral dropped its entry fee ($20 a person suggested). Giant puppets join the 4 p.m. carol service Dec 24 (cathedral, I LOVE NY, Dec 16).",
           "href": "#st-john-divine"
         },
         {
@@ -7296,7 +7296,7 @@
             "id": "st-john-divine",
             "short": "St. John the Divine cathedral",
             "dec25": "open",
-            "dec25_note": "10:30 a.m. service only; visiting hours not posted",
+            "dec25_note": "one service, at 10:30 a.m.; visiting hours not posted",
             "dec24": "carol service with giant puppets, 4 to 5:30 p.m., no passes needed",
             "read": "2026-12-16"
           },
@@ -9376,6 +9376,11 @@
               "text": "Christmas Eve and Christmas Day visiting hours aren't posted, only services.",
               "until": "2026-12-25"
             },
+            {
+              "text": "New Year's holiday hours aren't posted.",
+              "from": "2026-12-26",
+              "until": "2027-01-01"
+            },
             "No end date is given for free entry."
           ],
           "table_when": "Daily, 9:30 a.m.-5 p.m. (Sun from noon)",
@@ -9386,7 +9391,7 @@
           "free": true,
           "free_note": "$20 a person donation suggested",
           "cost_note": "Pay as you wish since this Christmas season, after about a decade with an entry fee, per I LOVE NY, the state tourism site.",
-          "cost_priced": "The cathedral says entry is free, with a suggested donation of $20 per person (≈ $80 for 4 if you give it all).",
+          "cost_priced": "All four giving the suggested donation comes to ≈ $80.",
           "kids": [
             {
               "text": "Christmas Eve, Thu Dec 24: giant puppets tell the Christmas story at the 4 to 5:30 p.m. carol service; music from 3:40 p.m., no passes needed",
@@ -9399,7 +9404,7 @@
             "Indoors, so it works on a cold or wet day",
             "Wheelchair ramp just north of the main entrance; stroller rules aren't posted"
           ],
-          "extra": "Guided tours and concerts still need tickets.",
+          "extra": "Guided tours, concerts and some programs still need tickets, per Time Out.",
           "watch": "Another page on the cathedral's site still says sightseeing is paid and suggests timed tickets, so check before you go. The grounds are closed Monday to Friday for the school there. Leave large bags behind. Subway 1, B or C to 110th St; no public parking.",
           "observed_on": "2026-12-16",
           "sources": [
