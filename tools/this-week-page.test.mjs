@@ -164,6 +164,29 @@ test("Coming up first never leads with a past date: running items say Through an
   assert.doesNotMatch(answer, /November 1 ·/);
 });
 
+test("an event ending this weekend comes before one that starts next month", () => {
+  const ending = { ...base, id: "a-ending", starts_on: "2026-11-27", sort_on: "2026-11-27", expires_on: "2026-12-20" };
+  const later = { ...base, id: "b-later", starts_on: "2027-01-08", sort_on: "2027-01-08", expires_on: "2027-01-24" };
+  assert.deepEqual(upcomingItems([later, ending], "2026-12-16").map((i) => i.id), ["a-ending", "b-later"]);
+  // Our own refresh date is never shown as a deadline.
+  const news = { ...ending, id: "c-news", type: "news" };
+  const open = { ...ending, id: "d-open", end_not_published: true };
+  assert.deepEqual(upcomingItems([later, news, open, ending], "2026-12-16").map((i) => i.id), ["a-ending", "b-later"]);
+  assert.doesNotMatch(thisWeekPage([news, open], "2026-12-16").match(/id="this-week-answer"[\s\S]*?<\/ul>/)[0], /Through December 20/);
+});
+
+test("'left' and 'last' wording never names a day that has passed", () => {
+  const at = (id, on) => resolveFreshItem(items.find((i) => i.id === id), on);
+  const zoo = (on) => at("dc-smithsonian-zoolights-2026", on).when;
+  assert.match(zoo("2026-12-17"), /December 18-23/);
+  assert.doesNotMatch(zoo("2026-12-24"), /18-23/);
+  assert.doesNotMatch(zoo("2026-12-31"), /26-30/);
+  const walk = at("dc-meadowlark-winter-walk-2026", "2027-01-01");
+  for (const t of [walk.when, walk.cost, walk.booking, walk.post.cost, walk.post.top_cost]) assert.doesNotMatch(t, /Dec/);
+  assert.doesNotMatch(at("nyc-nybg-holiday-train-show-2026", "2026-12-21").when, /18–20/);
+  assert.doesNotMatch(at("nyc-nybg-holiday-train-show-2026", "2027-01-10").family, /morning/);
+});
+
 test("a source read on an earlier day than the item shows its own checked date", () => {
   const more = [{ label: "Older help page", url: "https://example.org/help", checked_on: "2026-10-20" }];
   const check = (m) => validateFreshItems([{ ...base, more_sources: m }], { today: "2026-10-28" });

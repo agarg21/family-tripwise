@@ -1424,8 +1424,8 @@
         "post": {
           "title": "SeaWorld San Diego: unlimited visits through 2027 for $104.99 a person",
           "hook": "SeaWorld San Diego: $104.99 a person, unlimited visits now through 2027.",
-          "verdict": "Only for 3+ visits; 2 visits cost the same with the $105.00 Two-Day Ticket.",
-          "catch": "The catch: only pays off from a 3rd visit; parking extra; may end Dec 25."
+          "verdict": "Only for 3+ visits; 2 within 14 days cost the same on a $105.00 Two-Day Ticket.",
+          "catch": "The catch: 8 blocked dates, mostly July; parking extra; no refunds."
         },
         "hero_image": {
           "slug": "seaworld-sd-manta-2023",
@@ -4540,7 +4540,7 @@
           "title": "Six Flags Great Adventure Gold Pass: $95 a person for the 2027 season",
           "hook": "Near NYC or Philly? Six Flags Great Adventure's Gold Pass is now $95 a person, good for the 2027 season.",
           "verdict": "Only for 3+ visits.",
-          "catch": "The catch: fee and tax are extra, no child price is shown, 2026 visits may not count. Ends Dec 27."
+          "catch": "The catch: fee and tax are extra, no child price is shown, 2026 visits may not count."
         },
         "hero_image": {
           "slug": "six-flags-great-adventure-wonder-wheel",

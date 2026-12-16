@@ -162,11 +162,13 @@ export function currentItems(items, today = easternDate()) {
     .sort((a, b) => a.sort_on.localeCompare(b.sort_on) || a.expires_on.localeCompare(b.expires_on) || a.id.localeCompare(b.id));
 }
 
-/** The next four: items whose date is still ahead, soonest first; running items fill any space, ending soonest first. */
+/** The next four by date: an item still ahead counts from its date, a running one from its last day (soonest first).
+ *  "Through <date>" must be a published end: running news (expires_on is only our refresh date) and items marked
+ *  end_not_published stay out of this short list; their cards still show. */
 export function upcomingItems(current, today = easternDate()) {
-  const ahead = current.filter((item) => item.sort_on >= today);
-  const running = current.filter((item) => item.sort_on < today).sort((a, b) => a.expires_on.localeCompare(b.expires_on) || a.id.localeCompare(b.id));
-  return [...ahead, ...running].slice(0, 4);
+  const next = (item) => (item.sort_on >= today ? item.sort_on : item.expires_on);
+  const dated = current.filter((item) => item.sort_on >= today || (item.type !== "news" && !item.end_not_published));
+  return dated.sort((a, b) => next(a).localeCompare(next(b)) || a.id.localeCompare(b.id)).slice(0, 4);
 }
 
 function itemCard(item) {
