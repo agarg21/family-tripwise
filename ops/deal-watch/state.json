@@ -242,12 +242,13 @@
       "source_sig": "77e2e1036f4cfd00",
       "status": "ok",
       "headline": "Terms & Conditions",
-      "signal_hash": "465df8556837df3ea53e3b76125ce6fb",
-      "set_hash": "578f2d0a0f45f65804a47b2a0cb5f15a",
+      "signal_hash": "308a39559246f95d20acb2980897d92d",
+      "set_hash": "9b7a4ffa95655c3f3e1f0742903f5713",
       "signal": [
         "Free at Sea",
         "Free at Sea Plus",
         "50% Off All Cruises",
+        "Up to $500 USD Onboard Credit Per Stateroom",
         "Buy Airfare for First Guest, Second Guest Flies Free",
         "One Extra Latitudes Point Per Night",
         "CruiseNext Credit",
@@ -261,9 +262,9 @@
         "Guest cannot substitute or customize this offer. All guests in stateroom must choose same offer.",
         "Offer is for new individual FIT reservations."
       ],
-      "line_hashes": "120ff0bc ea73afdb 09dffffc 669dea5a 5b2c065a 8d2cb7bf b5a7a9d3 eff116c5 33b287db c84575a1 097552fe 2798c09e 75d7dd8f bd883fa2 9975f25b 1ac5b16d cf68b688 243033e8 d8112d11 5cc43fbf d7d0d258 5016e184 42544891 2595715f bd289221 b4f9b9ff 6c35acff 6a82aba4 9f83859d 760fb21b 332ed0d2 855aa89c 5aee165d d8c97310 a4f43618 384c758a 75cf5582 7d5f875d 0e99f873 0f6b1e56 8d16b67a fc230b58 93cd9605 540e0a79 86cbd52b c6814d66 84dd7816 5d41270c 2276d9cc 9fc46036 cf3dc06f db67d718 03f909d2 b84273d9 3dd0b88b 7fad488d 59f787f6 e07542ce 6f908a39 df1e016a",
+      "line_hashes": "120ff0bc ea73afdb 09dffffc be31efde 669dea5a 5b2c065a 8d2cb7bf b5a7a9d3 eff116c5 33b287db c84575a1 097552fe 2798c09e 75d7dd8f bd883fa2 9975f25b 1ac5b16d cf68b688 243033e8 d8112d11 5cc43fbf d7d0d258 5016e184 42544891 2595715f bd289221 b4f9b9ff 6c35acff 6a82aba4 9f83859d 760fb21b 332ed0d2 855aa89c 5aee165d d8c97310 a4f43618 384c758a 75cf5582 7d5f875d 0e99f873 0f6b1e56 8d16b67a fc230b58 93cd9605 540e0a79 86cbd52b c6814d66 84dd7816 5d41270c 2276d9cc 9fc46036 cf3dc06f db67d718 03f909d2 b84273d9 3dd0b88b 7fad488d 59f787f6 e07542ce 6f908a39",
       "first_seen_at": "2026-10-29T18:59:56.060Z",
-      "changed_at": "2026-12-10T09:47:42.324Z"
+      "changed_at": "2026-12-16T01:22:07.518Z"
     },
     "msc-deals": {
       "url": "https://www.msccruisesusa.com/deals",
@@ -571,8 +572,8 @@
       "source_sig": "5d30391f4649f7f1",
       "status": "ok",
       "headline": "Entrance Passes",
-      "signal_hash": "dacac71726002000625e483f6ad4d066",
-      "set_hash": "6240b24ffe5f556cee4a6b02fa5cb6f9",
+      "signal_hash": "f6ef0eb4987261598d0c25ae584bdd90",
+      "set_hash": "d26bd4a66cafec7e16810cd8c2368f92",
       "signal": [
         "Most of the sites managed by the National Park Service are free to visit,",
         ", military, and others may save money on entrance",
@@ -585,13 +586,14 @@
         "Free entrance days",
         "$100 nonresident fee",
         "This $100 nonresident fee at these parks also applies to nonresidents in",
-        "2026 Free Entrance Days in the National Parks",
+        "2027 Free Entrance Days in the National Parks",
         "Come experience the national parks! All National Park Service sites that charge an entrance fee will offer free admission to everyone (other fees, including ti…",
-        "Beginning in 2026, free entrance on these days will be for US citizens and residents only. Nonresidents will pay the regular entrance fee and any applicable no…"
+        "Visit Parks Free!",
+        "Fee-Free Days"
       ],
-      "line_hashes": "67c5a138 153b6bb9 73495751 f44e6caa 35e17eca ffdd08f5 e946cca4 41b78748 a230ab86 185b0e9a f3c9e166 0274f07e a34d4d44 64757956 a809c04f f18ea185",
+      "line_hashes": "67c5a138 153b6bb9 73495751 f44e6caa 35e17eca ffdd08f5 e946cca4 41b78748 a230ab86 185b0e9a f3c9e166 2394d155 a34d4d44 a809c04f f18ea185",
       "first_seen_at": "2026-10-29T19:00:07.608Z",
-      "changed_at": "2026-12-08T20:34:19.866Z"
+      "changed_at": "2026-12-16T01:22:27.217Z"
     }
   }
 }

@@ -1,4 +1,40 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": []
+  "flags": [
+    {
+      "source_id": "ncl-promotion-terms",
+      "operator": "Norwegian Cruise Line",
+      "url": "https://www.ncl.com/cruise-deals/promotion-terms",
+      "check_id": "norwegian-free-2nd-guest-3rd-4th-free",
+      "kind": "changed",
+      "detected_at": "2026-12-16T01:22:07.518Z",
+      "previous_headline": "Terms & Conditions",
+      "headline": "Terms & Conditions",
+      "added": [
+        "Up to $500 USD Onboard Credit Per Stateroom"
+      ],
+      "removed": [],
+      "added_count": 1,
+      "removed_count": 1
+    },
+    {
+      "source_id": "nps-fee-free-days",
+      "operator": "National Park Service",
+      "url": "https://www.nps.gov/planyourvisit/fee-free-parks.htm",
+      "check_id": null,
+      "kind": "changed",
+      "detected_at": "2026-12-16T01:22:27.217Z",
+      "previous_headline": "Entrance Passes",
+      "headline": "Entrance Passes",
+      "added": [
+        "2027 Free Entrance Days in the National Parks"
+      ],
+      "removed": [
+        "2026 Free Entrance Days in the National Parks",
+        "Beginning in 2026, free entrance on these days will be for US citizens and residents only. Nonresidents will pay the regular entrance fee and any applicable no…"
+      ],
+      "added_count": 1,
+      "removed_count": 2
+    }
+  ]
 }
