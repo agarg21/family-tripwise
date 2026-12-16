@@ -119,6 +119,9 @@ test("the Pages deploy workflow refreshes the page daily before validating", () 
   assert.match(workflow, /schedule:\s*\n(?:\s*#.*\n)?\s*- cron: "17 5 \* \* \*"/);
   const refresh = workflow.indexOf("node tools/this-week.mjs");
   assert.ok(refresh > 0 && refresh < workflow.indexOf("node tools/seo-qa.mjs"), "refresh runs before the tests");
+  // The city hotel pages' holiday prices only drop in the full build, so the deploy runs it too (2026-12-16).
+  const build = workflow.indexOf("\n          node tools/generate-pages.mjs\n");
+  assert.ok(build > 0 && build < refresh, "the full build runs before the daily refresh");
   // Only the operator-notes checks leave the deploy, and they still run on every ops push.
   const excluded = [...workflow.matchAll(/grep -v '([^']+)'/g)].map((m) => m[1]);
   assert.deepEqual(excluded, ["^tools/ops-state\\.test\\.mjs$"]);

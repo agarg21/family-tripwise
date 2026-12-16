@@ -36,8 +36,12 @@ jobs:
         with:
           node-version: 22
 
-      - name: Refresh dated items (drops expired /this-week/ items and ended /deals/ checks)
-        run: node tools/this-week.mjs
+      - name: Rebuild for today (drops expired items, ended deals and past hotel prices on every page)
+        # The full build first, then the daily refresh: the order the operator tests. With the daily refresh alone,
+        # the city hotel pages kept prices past their drop date and the tests below failed (found 2026-12-16).
+        run: |
+          node tools/generate-pages.mjs
+          node tools/this-week.mjs
 
       - name: Validate site and focused tests
         # Operator-notes size checks (tools/ops-state.test.mjs) run in ops-hygiene.yml instead, so an
