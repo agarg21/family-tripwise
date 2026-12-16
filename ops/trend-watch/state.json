@@ -41,14 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "ld501ddcd49a1": "2026-12-16T17:00Z",
-    "t5b1e085de478": "2026-12-16T17:00Z",
-    "la4e903b6d51b": "2026-12-16T17:00Z",
-    "td300b21a5264": "2026-12-16T17:00Z",
-    "lb2cde83e54ca": "2026-12-16T17:00Z",
-    "t87a1fdb19466": "2026-12-16T17:00Z",
-    "l48f0ac623df8": "2026-12-16T17:00Z",
-    "t1af0f10e8428": "2026-12-16T17:00Z",
     "l366a54b12ddc": "2026-12-16T19:00Z",
     "t7b715da0ec5f": "2026-12-16T19:00Z",
     "l8c84fa676d78": "2026-12-16T19:00Z",
@@ -406,9 +398,21 @@
     "l6dc51e8aab21": "2026-12-21T16:00Z",
     "tb987761310d4": "2026-12-21T16:00Z",
     "l1b6f36ba6dfe": "2026-12-21T16:00Z",
-    "td904d467e200": "2026-12-21T16:00Z"
+    "td904d467e200": "2026-12-21T16:00Z",
+    "l22b2aa821631": "2026-12-21T17:00Z",
+    "tf24ac8550fa8": "2026-12-21T17:00Z",
+    "l99d67987dde1": "2026-12-21T17:00Z",
+    "t36b0f094ff63": "2026-12-21T17:00Z",
+    "led186047558d": "2026-12-21T17:00Z",
+    "t9590f2cd1a54": "2026-12-21T17:00Z",
+    "l9c107c2af84b": "2026-12-21T17:00Z",
+    "t1e8a45b87a5f": "2026-12-21T17:00Z"
   },
   "recent": [
+    {"k":"99d67987dde1","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/chicago-coldest-morning-since-march-snow-2026/","h":"Chicago is experiencing its coldest morning since March—and an inch of snow could be on the way","p":"2026-12-16T17:02Z","fs":"2026-12-16T17:04Z","t":"2026-12-16T17:02Z","s":5,"g":{"fit":["city:Chicago","topic:snow"],"novelty":["published<24h"],"actionable":["date:wednesday"]}},
+    {"k":"22b2aa821631","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/full-cold-moon-2026-biggest-dec-23-8-28-nyc/","h":"NYC's biggest supermoon of 2026 arrives next week to light up Christmas","p":"2026-12-16T16:43Z","fs":"2026-12-16T17:04Z","t":"2026-12-16T16:43Z","s":6,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["opens","first","2026","published<24h"],"actionable":[]},"b":["instagram"],"f":"t-2a3575f672","pr":"normal"},
+    {"k":"ed186047558d","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/chicago-food-depository-publishes-childrens-book/","h":"Chicago Food Depository publishes children's book","p":"2026-12-16T16:26Z","fs":"2026-12-16T17:04Z","t":"2026-12-16T16:26Z","s":6,"g":{"fit":["city:Chicago","family:children's","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"9c107c2af84b","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/central-florida-christmas-forecast-warm-rainy/74721577","h":"Central Florida Christmas forecast: Will it be warm or rainy on Christmas?","p":"2026-12-16T16:02Z","fs":"2026-12-16T17:04Z","t":"2026-12-16T16:02Z","s":4,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"6dc51e8aab21","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/washington-dc-philadelphia-day-trip-bus-from-nyc-holiday-season-2026/","h":"For just $104, this winter bus trip takes you from NYC to Washington DC & Philadelphia in one day, passing the 76-foot…","p":"2026-12-16T15:51Z","fs":"2026-12-16T16:04Z","t":"2026-12-16T15:51Z","s":8,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["new","published<24h"],"actionable":["place:times square","price:$1"]},"e":["times square"],"f":"t-9e7c2de59e","pr":"normal"},
     {"k":"1b6f36ba6dfe","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/carrol-gardens-library-reopen-renovation/","h":"Closed since July 2023, this Brooklyn Carnegie library is back: restored barrel-vaulted ceiling, a new mezzanine for te…","p":"2026-12-16T15:40Z","fs":"2026-12-16T16:04Z","t":"2026-12-16T15:40Z","s":8,"g":{"fit":["city:New York City","family:for teens"],"novelty":["is back","new","published<24h"],"actionable":["place:herald square","price:$3"]},"b":["instagram"],"e":["herald square"],"f":"t-d1b3497bc3","pr":"normal"},
     {"k":"b0ed1b7551cd","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (theme parks)","u":"https://www.clickorlando.com/theme-parks/2026/12/16/sphere-sets-its-sights-on-universal-epic-universe-with-plans-for-orlando-venue/","h":"Sphere sets its sights on Universal Epic Universe with plans for Orlando venue","p":"2026-12-16T15:03Z","fs":"2026-12-16T15:04Z","t":"2026-12-16T15:03Z","s":7,"g":{"fit":["city:Orlando","topic:universal"],"novelty":["announced","published<24h"],"actionable":["place:universal epic universe"]},"e":["universal epic universe","epic universe"],"f":"t-2d53877397","pr":"normal"},
@@ -439,9 +443,6 @@
     {"k":"f715d30cc1e3","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/things-to-do-in-january-chicago-2027/","h":"Hello 2027: here are the best things to do in Chicago this January","p":"2026-12-15T23:03Z","fs":"2026-12-15T23:05Z","t":"2026-12-15T23:03Z","s":7,"g":{"fit":["city:Chicago","topic:fireworks,new year's eve"],"novelty":["new","first","published<24h"],"actionable":["date:new year's eve"]},"f":"t-a0d18486fc","pr":"normal"},
     {"k":"8e62f4e503aa","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/visit-holland-michigan-from-chicago-winter-trip/","h":"This $28 winter train from Chicago takes you to a storybook Dutch town on Lake Michigan—with a 250-year-old windmill wi…","p":"2026-12-15T21:57Z","fs":"2026-12-15T22:04Z","t":"2026-12-15T21:57Z","s":5,"g":{"fit":["city:Chicago","topic:snow,christmas market"],"novelty":["published<24h"],"actionable":["price:$2"]}},
     {"k":"28a2da8817c0","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/chance-the-rapper-hosts-bike-giveaway-for-englewood-students/","h":"Chance the Rapper hosts bike giveaway for Englewood students","p":"2026-12-15T21:52Z","fs":"2026-12-15T22:04Z","t":"2026-12-15T21:52Z","s":4,"g":{"fit":["city:Chicago","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"1a5f7be9c8bc","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/15/more-than-2100-central-florida-angels-begin-receiving-holiday-gifts/","h":"More than 2,100 Central Florida 'Angels' begin receiving holiday gifts","p":"2026-12-15T21:29Z","fs":"2026-12-15T22:04Z","t":"2026-12-15T21:29Z","s":8,"g":{"fit":["city:Orlando","family:families","topic:holiday"],"novelty":["this year","published<24h"],"actionable":[]},"f":"t-6867fb6327","pr":"normal"},
-    {"k":"1cf8a1091930","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/stores-open-christmas-day-2026-nyc-shop-december-25/","h":"What stores are open on Christmas Day 2026 in NYC? Here's where to shop on December 25","p":"2026-12-15T21:01Z","fs":"2026-12-15T21:04Z","t":"2026-12-15T21:01Z","s":7,"g":{"fit":["city:New York City","topic:christmas,holiday"],"novelty":["2026","published<24h"],"actionable":["date:december 25"]},"f":"t-c46ebb78e2","pr":"normal"},
-    {"k":"2c259cb3d4c8","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/travel/dallas-southwest-ranks-last-for-on-time-arrivals-as-fort-worth-american-airlines-tops-october-complaint-list-in-october-dot-report-airlines-dfw-dal/287-065ad3e6-1c5a-49b2-9e5f-23c87954e24e","h":"Southwest ranks last for on-time arrivals, American Airlines tops October complaint list in DOT report","p":"2026-12-15T20:53Z","fs":"2026-12-15T21:04Z","t":"2026-12-15T20:53Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"5e908f542813","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/bear-mountain-ice-rink-hudson-valley-largest-open-air-ice-rink/","h":"Hudson Valley's largest open-air ice rink is just over an hour from NYC — with $5 admission, a carousel, & snow-dusted…","p":"2026-12-15T20:07Z","fs":"2026-12-15T21:04Z","t":"2026-12-15T20:07Z","s":5,"g":{"fit":["city:New York City","topic:ice rink,snow"],"novelty":["published<24h"],"actionable":["price:$5"]}}
+    {"k":"1a5f7be9c8bc","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/15/more-than-2100-central-florida-angels-begin-receiving-holiday-gifts/","h":"More than 2,100 Central Florida 'Angels' begin receiving holiday gifts","p":"2026-12-15T21:29Z","fs":"2026-12-15T22:04Z","t":"2026-12-15T21:29Z","s":8,"g":{"fit":["city:Orlando","family:families","topic:holiday"],"novelty":["this year","published<24h"],"actionable":[]},"f":"t-6867fb6327","pr":"normal"}
   ]
 }
