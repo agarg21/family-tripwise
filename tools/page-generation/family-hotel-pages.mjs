@@ -45,7 +45,7 @@ const sanDiegoFamilyHotels = [
     name: "Bahia Resort Hotel",
     shortName: "Bahia",
     google: { prefix: "sd-bahia", title: "Bahia Resort Hotel", acrossSearches: true },
-    category: "Mission Bay suite/bay stay",
+    category: "Big suite on the bay",
     area: "Mission Bay",
     priceRange: "Check live rate",
     olderSample: { amount: "$339", source: "Expedia/Travelocity", seen: "2026-07-18", party: "2 adults" },
@@ -62,7 +62,7 @@ const sanDiegoFamilyHotels = [
     name: "San Diego Mission Bay Resort",
     shortName: "Mission Bay Resort",
     google: { prefix: "sd-mission-bay", title: "San Diego Mission Bay Resort", acrossSearches: true },
-    category: "Mission Bay pool/wading-pool resort",
+    category: "Bayfront pool and wading pool",
     area: "Mission Bay",
     priceRange: "Check live rate",
     olderSample: { amount: "$374", source: "Expedia", seen: "2026-07-18", party: "2 adults" },
@@ -79,7 +79,7 @@ const sanDiegoFamilyHotels = [
     name: "Hyatt Regency Mission Bay Spa and Marina",
     shortName: "Hyatt Mission Bay",
     google: { prefix: "sd-hyatt-mb", title: "Hyatt Regency Mission Bay Spa and Marina", acrossSearches: true },
-    category: "Pool/waterslide-first stay",
+    category: "Waterslides on the bay",
     area: "Mission Bay",
     priceRange: "Check live rate",
     olderSample: { amount: "$351", source: "Expedia", seen: "2026-07-18", party: null },
@@ -96,7 +96,7 @@ const sanDiegoFamilyHotels = [
     name: "Paradise Point Resort & Spa",
     shortName: "Paradise Point",
     google: { prefix: "sd-paradise", title: "Paradise Point Resort & Spa", acrossSearches: true },
-    category: "Stay-put Mission Bay resort",
+    category: "Five pools, little driving",
     area: "Mission Bay",
     priceRange: "Check live rate",
     olderSample: { amount: "$349", source: "Expedia", seen: "2026-07-18", party: null },
@@ -113,13 +113,13 @@ const sanDiegoFamilyHotels = [
     name: "Catamaran Resort Hotel and Spa",
     shortName: "Catamaran",
     google: { prefix: "sd-catamaran", title: "Catamaran Resort Hotel and Spa", acrossSearches: true },
-    category: "Pacific Beach bay/beach walkability",
+    category: "Bay beach near the ocean side",
     area: "Pacific Beach",
     priceRange: "Check live rate",
     olderSample: { amount: "$396", source: "Expedia/Hotels.com", seen: "2026-07-18", party: null },
     strengths: ["Some studios and suites have a kitchenette", "On the bay, close to Pacific Beach food and the ocean side", "Location positives recur in online review patterns"],
     tradeoffs: ["Cribs: the hotel says on request, not guaranteed; Travelocity says none", "Restaurant kitchen renovation from Nov 9, 2026: modified hours and a limited menu, no end date posted", "Older/musty-room and small-pool conflicts appear in public signals"],
-    familySetup: "Official FAQ lists a $46 resort fee (unit not stated), $47 self-parking and $50 valet per day, and request-only cribs and rollaways, plus kitchenettes with a mini refrigerator, microwave, and more kitchen items on request for some studios/suites. Studios list two queens plus a sofa bed \"based on availability\"; suites one king plus a sofa bed. Travelocity lists two-queen rooms of 334 sq ft for 4, bay-front suites for 6, and says no cribs are available, so get a crib confirmed in writing. From Nov 9, 2026 the resort is renovating its restaurant kitchen, so the restaurant runs modified hours with a limited menu (no end date posted).",
+    familySetup: "Official FAQ lists a $46 resort fee (unit not stated), $47 self-parking and $50 valet per day, and request-only cribs and rollaways, plus kitchenettes with a mini refrigerator, microwave, and more kitchen items on request for some studios/suites. Studios list two queens plus a sofa bed \"based on availability\"; suites one king plus a sofa bed. Travelocity lists two-queen rooms of 334 sq ft for 4, bay-front suites for 6, and says no cribs or rollaways are available, so get either confirmed in writing. From Nov 9, 2026 the resort is renovating its restaurant kitchen, so the restaurant runs modified hours with a limited menu (no end date posted).",
     priceNote: "Room view, renovation status, and weekend dates can move the total substantially.",
     reviewSignal: "Bay/beach location, Pacific Beach convenience, pool/arcade, tropical grounds, and family beach practicality positives; conflicts around older rooms, mustiness, pool size, and resort-value expectations.",
     parentCheck: "Verify exact room/building/renovation status, parking, room layout, sofa-bed availability, crib/rollaway handling, pool/beach operations, noise exposure, and final total.",
@@ -130,7 +130,7 @@ const sanDiegoFamilyHotels = [
     name: "Homewood Suites San Diego Downtown/Bayside",
     shortName: "Homewood",
     google: { prefix: "sd-homewood", title: "Homewood Suites by Hilton San Diego Downtown/Bayside", acrossSearches: true },
-    category: "Suite/kitchen downtown base",
+    category: "Kitchen suite Downtown",
     area: "Downtown / Little Italy",
     priceRange: "Check live rate",
     olderSample: { amount: "$265", source: "Expedia/Hotels.com", seen: "2026-07-18", party: "2 adults" },
@@ -148,7 +148,7 @@ const sanDiegoFamilyHotels = [
     shortName: "LEGOLAND Castle Hotel",
     areaNote: "Castle Hotel room only",
     google: { prefix: "sd-legoland-hotel", title: "LEGOLAND® Castle Hotel", acrossSearches: true, cellNote: "Castle Hotel only. Both LEGOLAND hotels also sell packages, priced differently." },
-    category: "LEGOLAND-heavy North County trip",
+    category: "Beside LEGOLAND",
     area: "Carlsbad / LEGOLAND",
     priceRange: "Check live rate",
     olderSample: null,
@@ -165,7 +165,7 @@ const sanDiegoFamilyHotels = [
     name: "Loews Coronado Bay Resort",
     shortName: "Loews",
     google: { prefix: "sd-loews", title: "Loews Coronado Bay Resort", acrossSearches: true },
-    category: "Coronado bay/splurge option",
+    category: "Quiet bayfront resort",
     area: "Coronado",
     priceRange: "Check live rate",
     olderSample: { amount: "$360", source: "Expedia", seen: "2026-07-18", party: null },
@@ -182,7 +182,7 @@ const sanDiegoFamilyHotels = [
     name: "La Jolla Shores Hotel",
     shortName: "La Jolla Shores",
     google: { prefix: "sd-la-jolla-shores", title: "La Jolla Shores Hotel", acrossSearches: true },
-    category: "La Jolla beachfront stay",
+    category: "Beachfront in La Jolla",
     area: "La Jolla Shores",
     priceRange: "Check live rate",
     olderSample: { amount: "$406", source: "Expedia", seen: "2026-07-21", party: "2 adults" },
@@ -199,7 +199,7 @@ const sanDiegoFamilyHotels = [
     name: "Hotel del Coronado",
     shortName: "Hotel del",
     google: { prefix: "sd-del", title: "Hotel del Coronado", acrossSearches: true },
-    category: "Iconic Coronado beachfront splurge",
+    category: "Landmark beach resort",
     area: "Coronado Beach",
     priceRange: "Check live rate",
     olderSample: { amount: "$619", source: "Expedia", seen: "2026-07-21", party: "2 adults" },
@@ -216,13 +216,13 @@ const sanDiegoFamilyHotels = [
     name: "The Dana on Mission Bay",
     shortName: "The Dana",
     google: { prefix: "sd-dana", title: "The Dana on Mission Bay", acrossSearches: true },
-    category: "Simpler Mission Bay family base",
+    category: "Simple bay base with pools",
     area: "Mission Bay",
     priceRange: "Check live rate",
     olderSample: { amount: "$326", source: "Expedia", seen: "2026-07-21", party: "2 adults" },
     strengths: ["Lowest nightly fee of the resorts here, two heated pools and free cribs", "Many suites take 6; every room type we read lists its limit", "Location, pools, grounds, and family-activity positives recur"],
     tradeoffs: ["There are no full kitchens", "Room condition, parking walks, and fee/value perception vary"],
-    familySetup: "Standard rooms (300 sq ft) list a four-person maximum; many junior suites and suites list up to six with sofa sleepers. Official pages list free cribs, request-only connecting rooms, refrigerators, microwaves and two heated pools, but no kitchens.",
+    familySetup: "Standard rooms (300 sq ft) list a four-person maximum; many junior suites and suites list up to six with sofa sleepers (Travelocity says 5 for the two-queen junior suite). Official pages list free cribs, request-only connecting rooms, refrigerators, microwaves and two heated pools, but no kitchens.",
     priceNote: "Suites and peak weekends can move higher.",
     reviewSignal: "Mission Bay location, pools, grounds, staff, and family activities recur positively; room size or condition, parking distance, and total-value concerns vary.",
     parentCheck: "Verify exact room layout and occupancy, rollaway availability, payable stay total, card authorization and release terms, connecting request, pool/activity schedule, and cancellation.",
@@ -233,7 +233,7 @@ const sanDiegoFamilyHotels = [
     name: "Manchester Grand Hyatt San Diego",
     shortName: "Manchester Grand Hyatt",
     google: { prefix: "sd-manchester", title: "Manchester Grand Hyatt San Diego", acrossSearches: true },
-    category: "Downtown waterfront full-service stay",
+    category: "Big waterfront hotel",
     area: "Downtown / Seaport Village",
     priceRange: "Check live rate",
     olderSample: { amount: "$329", source: "Expedia", seen: "2026-07-21", party: "2 adults" },
@@ -336,7 +336,7 @@ const sanDiegoBasics = {
   Bahia: { label: "Bahia Resort", tags: "free parking · big family suite", room: "2 queens. Or Bay Family Suite: 3 queens + sofa bed (sleeps 8)", fee: 55.08, parking: "Free, one car", park: 0, breakfast: "Extra: about $10–$30 each", pool: "Heated" },
   "Mission Bay Resort": { label: "Mission Bay Resort", tags: "wading pool", room: "2 queens", fee: 52.88, parking: "Self $47", park: 47, breakfast: "Extra: about $8–$25 each", pool: "Bayfront, plus a shallow kids' pool" },
   "Hyatt Mission Bay": { label: "Hyatt Regency Mission Bay", tags: "waterslides", room: "2 queens. Or Marina suite: 2 queens (sleeps 6)", fee: 52.91, parking: "Self or valet $55", park: 55, breakfast: "Extra: price not listed", pool: "3 pools with waterslides" },
-  "Paradise Point": { label: "Paradise Point", tags: "5 pools · mini golf", room: "2 queens. Or bungalow: king + sofa bed", fee: 52.92, parking: "Self $49", park: 49, breakfast: "Extra: about $15–$30 each", pool: "5 heated, one adults-only" },
+  "Paradise Point": { label: "Paradise Point", tags: "5 pools · mini golf", room: "2 queens. Or bungalow: king + sofa bed", fee: 52.92, feeNote: "The hotel says its $46 fee is already in its own rate", parking: "Self $49", park: 49, breakfast: "Extra: about $15–$30 each", pool: "5 heated, one adults-only" },
   Catamaran: { label: "Catamaran Resort", tags: "some kitchenettes", room: "2 queens. Or bay-front suite: 2 doubles + sofa bed (sleeps 6)", fee: 52.79, parking: "Self $47, valet $50", park: 47, breakfast: "Extra: about $10–$50 each", pool: "One outdoor" },
   Homewood: { label: "Homewood Suites Downtown/Bayside", tags: "kitchen · free breakfast", room: "Studio: 2 queens. Or 1-bedroom: 2 queens (sleeps 6)", fee: null, parking: "Valet only, $65", park: 65, breakfast: "Free, hot", pool: "One outdoor" },
   "LEGOLAND Castle Hotel": { label: "LEGOLAND Castle Hotel", tags: "bunk beds · free breakfast", room: "King + kids' bunk bed and trundle (sleeps 5, at most 2 adults)", fee: null, parking: "Self $40, valet $55", park: 40, breakfast: "Free", pool: "Heated at the LEGOLAND Hotel; ask about the Castle's" },
@@ -344,7 +344,7 @@ const sanDiegoBasics = {
   "La Jolla Shores": { label: "La Jolla Shores Hotel", tags: "on the beach", room: "2 queens. Exterior work listed to June 5, 2027", fee: 63.42, parking: "Self $55", park: 55, breakfast: "Extra: about $10–$35 an adult, $12–$25 a child", pool: "Heated" },
   "Hotel del": { label: "Hotel del Coronado", tags: "on the beach · kids' program", room: "2 queens: 270 sq ft in the Victorian, 400 in The Views", fee: 55.9, parking: "Self $59, valet $79", park: 59, breakfast: "Extra: about $52–$60 an adult, $25–$30 a child", pool: "Heated" },
   "The Dana": { label: "The Dana on Mission Bay", tags: "2 pools · lower fee", room: "2 queens. Or suites (many sleep 6)", fee: 28.74, parking: "Self $35", park: 35, breakfast: "Extra: about $15–$25 an adult, $10–$12 a child", pool: "2 heated" },
-  "Manchester Grand Hyatt": { label: "Manchester Grand Hyatt", tags: "Downtown waterfront", room: "2 doubles", fee: 54.49, parking: "Self $45, valet $65", park: 45, breakfast: "Extra: about $33 an adult, $17 a child", pool: "One open; the second is closed" }
+  "Manchester Grand Hyatt": { label: "Manchester Grand Hyatt", tags: "waterfront", room: "2 doubles", fee: 54.49, parking: "Self $45, valet $65", park: 45, breakfast: "Extra: about $33 an adult, $17 a child", pool: "One open; the second is closed" }
 };
 const sanDiegoBasic = (hotel) => sanDiegoBasics[hotel.shortName];
 const sanDiegoFeeText = (hotel) => { const { fee, feeText } = sanDiegoBasic(hotel); return feeText ? `${feeText} a night` : fee === null ? "None listed" : `About $${Math.round(fee)} a night`; };
@@ -383,7 +383,7 @@ function sanDiegoFamilyHotelPage(today = sanDiegoToday) {
     const w = city.setPrice(hotel, "weekend", today);
     return `${name}${w?.any ? ` ${city.figure(w).replace("≈ ", "≈\u00a0")}${w.both ? "" : ` (${city.oneNight(w)})`}` : ""}`;
   };
-  const summaryPrice = (w) => w?.any ? `${city.weekendHead(w)} <small>${w.both ? `2 nights ≈ ${dollars(w.total)} · ` : ""}weekend estimate</small>` : `<strong class="no-price">${w ? "No price shown" : "No current price"}</strong> <small>check live rate</small>`;
+  const summaryPrice = (w) => w?.any ? `<strong>${esc(city.figure(w))} a night</strong> <small>${w.both ? `2 nights ≈ ${dollars(w.total)} · weekend estimate` : `${city.oneNight(w)} · estimate`}</small>` : `<strong class="no-price">${w ? "No price shown" : "No current price"}</strong> <small>check live rate</small>`;
   const byPrice = hotels.map((hotel, index) => ({ hotel, index, w: city.setPrice(hotel, "weekend", today) })).sort((a, b) => (a.w?.any ? a.w.average : Infinity) - (b.w?.any ? b.w.average : Infinity));
   const hotelCards = byPrice.map(({ hotel, index, w }) => {
     const feeNote = sanDiegoCurrentFeeNote(hotel.name);
@@ -399,11 +399,11 @@ function sanDiegoFamilyHotelPage(today = sanDiegoToday) {
             <dl class="hotel-facts">
               <div><dt>Room for 4</dt><dd>${esc(basic.room)}</dd></div>
               <div><dt>Weekend price</dt><dd>${w?.any ? `<small>${esc(`Family of 4, ${g18Sets.weekend.label}. ${city.weekendDetail(w)}. Google Hotels estimate, not a quote${hotel.google.cellNote ? `. ${hotel.google.cellNote}` : ""}`)}</small> ${q18LiveLink(hotel)}` : city.noPrice(hotel, today)} · <a href="#price-basis">Price basis</a>${hotel.name === sanDiegoHomewoodName && homewoodFive ? `<details class="hotel-price-more"><summary>Family of 5 price</summary><small class="hotel-price-sample">${esc(homewoodFive.text)}</small></details>` : ""}</dd></div>
-              <div><dt>Nightly hotel fee</dt><dd>${esc(sanDiegoFeeText(hotel))}</dd></div>
+              <div><dt>Nightly hotel fee</dt><dd>${esc(sanDiegoFeeText(hotel))}${basic.feeNote ? ` <small>${esc(basic.feeNote)}</small>` : ""}</dd></div>
               <div><dt>Parking a day</dt><dd>${esc(basic.parking)}</dd></div>
               <div><dt>Breakfast</dt><dd>${esc(basic.breakfast)}</dd></div>
               <div><dt>Pool</dt><dd>${esc(basic.pool)}</dd></div>${carTotal ? `
-              <div class="hotel-fact-wide"><dt>2 nights with a car</dt><dd>Up to ≈ ${dollars(carTotal)} <small>price + parking${basic.fee === null ? "" : " + hotel fee"}, before any tax Google left out</small></dd></div>` : ""}
+              <div class="hotel-fact-wide"><dt>2 nights with a car</dt><dd>≈ ${dollars(carTotal)}${basic.fee === null ? "" : " if the hotel fee is extra"} <small>Google price + parking${basic.fee === null ? "" : " + hotel fee"}, before any tax Google left out</small></dd></div>` : ""}
               <div><dt>Map</dt><dd><a href="${googleMapsUrl(hotel.mapQuery)}">Open in Google Maps</a></dd></div>
             </dl>
             <section><h4>Why compare it</h4><ul>${hotel.strengths.slice(0, 2).map((item) => `<li>${esc(item)}</li>`).join("")}</ul></section>
@@ -417,7 +417,7 @@ function sanDiegoFamilyHotelPage(today = sanDiegoToday) {
     const basic = sanDiegoBasic(hotel);
     return `              <tr>
                 <td><a href="#san-diego-hotel-${index + 1}">${esc(basic.label).replaceAll("/", "/<wbr>")}</a><small>${esc(hotel.area)}${/^Free/.test(basic.breakfast) ? "<br>Free breakfast" : ""}</small></td>
-                <td>${city.compactPriceCell(hotel, today)}<small>${esc(basic.fee === null ? "No fee listed" : `Hotel fee: ${sanDiegoFeeText(hotel).replace(" a night", "").toLowerCase()}`)}</small></td>
+                <td>${city.compactPriceCell(hotel, today)}<small>${esc(basic.fee === null ? "No fee listed" : `Hotel fee: ${sanDiegoFeeText(hotel).replace(" a night", "").toLowerCase()}`)}</small>${sanDiegoCarTotal(hotel, today) ? `<small class="with-car">2 nights with ${basic.fee === null ? "car" : "car + fee"}: <b>≈ ${dollars(sanDiegoCarTotal(hotel, today))}</b></small>` : ""}</td>
                 <td>${esc(basic.room)}<small class="chi-phone-parking">${basic.park === 0 ? "Free parking" : `${/^Valet/.test(basic.parking) ? "Valet parking" : "Parking"} ${/\$.*\$/.test(basic.parking) ? "from " : ""}$${basic.park} a day`}</small></td>
                 <td>${esc(basic.parking)}</td>
               </tr>`;
@@ -427,9 +427,9 @@ function sanDiegoFamilyHotelPage(today = sanDiegoToday) {
   const named = (name) => hotels.find((hotel) => hotel.shortName === name);
   const startHere = priced[0]?.hotel.shortName === "Bahia" ? `          <li><span class="pick-chip">Start here</span> <span>${esc(pickPrice("Bahia"))}: lowest 2-night price here, free parking, on the bay. The catch: a hotel fee of about $55 a night, and reviews are mixed on room age</span></li>
 ` : "";
-  const homewoodTotal = sanDiegoCarTotal(named("Homewood"), today), bahiaTotal = sanDiegoCarTotal(named("Bahia"), today);
-  const carExample = homewoodTotal && bahiaTotal ? `
-        <p class="price-basis"><strong>2 nights with a car:</strong> Bahia up to ≈ ${dollars(bahiaTotal)} (with its hotel fee). Homewood ≈ ${dollars(homewoodTotal)} (with valet), breakfast included. Estimates, before any tax Google left out.</p>` : "";
+  const [bahiaTotal, castleTotal, homewoodTotal] = ["Bahia", "LEGOLAND Castle Hotel", "Homewood"].map((name) => sanDiegoCarTotal(named(name), today));
+  const carExample = bahiaTotal && castleTotal && homewoodTotal ? `
+        <p class="price-basis"><strong>2 nights with a car:</strong> Bahia ≈ ${dollars(bahiaTotal)} if its hotel fee is extra; LEGOLAND Castle (Carlsbad) ≈ ${dollars(castleTotal)}; Homewood ≈ ${dollars(homewoodTotal)}. The last two include breakfast. Estimates, before any tax Google left out.</p>` : "";
 
   const itemListJson = {
     "@context": "https://schema.org",
@@ -466,7 +466,8 @@ ${city.glance(hotels, [
     { label: "Downtown hotels", names: ["Homewood Suites San Diego Downtown/Bayside", "Manchester Grand Hyatt San Diego"] },
     { label: "Mission Bay and Pacific Beach resorts", names: ["The Dana on Mission Bay", "Bahia Resort Hotel", "Hyatt Regency Mission Bay Spa and Marina", "San Diego Mission Bay Resort", "Paradise Point Resort & Spa", "Catamaran Resort Hotel and Spa"] },
     { label: "At LEGOLAND, Carlsbad", names: ["LEGOLAND Hotel or Castle Hotel"] },
-    { label: "Coronado and La Jolla", names: ["Hotel del Coronado", "Loews Coronado Bay Resort", "La Jolla Shores Hotel"] }
+    { label: "Coronado beachfront", names: ["Hotel del Coronado"] },
+    { label: "Coronado bayfront and La Jolla", names: ["Loews Coronado Bay Resort", "La Jolla Shores Hotel"] }
   ], today)}
       <section class="container media-section hero-photo-section">
         <figure class="licensed-photo hero-photo">
@@ -511,20 +512,13 @@ ${comparisonRows}
       </section>
 ${holiday}      <section class="container page-section rank-ready-section">
         <div class="section-heading">
-          <p class="eyebrow">Category picks</p>
-          <h2>Pick the closest trip style</h2>
+          <p class="eyebrow">One base or two?</p>
+          <h2>One base or split?</h2>
         </div>
-        <div class="quick-pick-grid hotel-pick-grid">
-          <article class="quick-pick"><span>Mission Bay water time</span><strong>Bahia suite or Hyatt slides</strong><p>Start with Bahia when a family suite and bay downtime matter; start with Hyatt when waterslides are the hotel-day priority.</p></article>
-          <article class="quick-pick"><span>Bay plus Pacific Beach</span><strong>Catamaran Resort</strong><p>Compare when bay access and nearby food matter, with careful room-building and nighttime-noise checks.</p></article>
-          <article class="quick-pick"><span>Downtown base</span><strong>Homewood or Manchester Grand Hyatt</strong><p>Choose Homewood for suite, kitchen, and breakfast function; Manchester for a large full-service waterfront hotel, after checking renovation and pool status.</p></article>
-          <article class="quick-pick"><span>LEGOLAND-heavy trip</span><strong>LEGOLAND Hotel/Castle</strong><p>Use when the park is the anchor; compare package, tickets, and parking as one total.</p></article>
-          <article class="quick-pick"><span>Coronado resort trip</span><strong>Hotel del or Loews</strong><p>Choose Hotel del for the iconic beachfront experience or Loews for a more isolated bay resort; price the full stay before deciding.</p></article>
-          <article class="quick-pick"><span>La Jolla beach trip</span><strong>La Jolla Shores Hotel</strong><p>Compare for direct beach access, then ask about the exterior renovation Travelocity lists to June 5, 2027, parking availability and billed days.</p></article>
-        </div>
-        <dl class="snapshot sd-routing">
-          <div><dt>One base or split?</dt><dd>Keep one San Diego base when most days are around the city or coast. Compare a short North County split only when LEGOLAND anchors the trip and park-hotel downtime may justify moving rooms. Mission Bay means bay access; Catamaran adds nearby Pacific Beach; La Jolla Shores is the direct ocean-beach option. Verify date-specific drive and traffic plus the same-date room, parking, and package total.</dd></div>
-        </dl>
+        <ul class="sd-routing">
+          <li><strong>One base</strong> works when most days are in the city or at the coast. Mission Bay is bay beach; La Jolla Shores and Hotel del are on the ocean.</li>
+          <li><strong>A night or two in Carlsbad</strong> makes sense only when LEGOLAND is the main event. Check the drive for your dates before you move rooms.</li>
+        </ul>
         <p><a class="text-link" href="../where-to-stay/san-diego-with-kids.html">Compare San Diego stay areas first</a></p>
       </section>
       <section class="container page-section">
@@ -556,7 +550,7 @@ ${hotelCards}
         <details class="detail-card hotel-card"><summary><strong class="hotel-card-title">Method and all sources</strong></summary>
         <ul>
           <li>Room pages read November 29 (Catamaran) or December 8, 2026 (Dana, Hotel del, La Jolla Shores, LEGOLAND Castle); the Hyatts' room pages block automated reading, so their rooms come from Travelocity.</li>
-          <li>How many people a room takes comes from Travelocity, except LEGOLAND Castle and The Dana (their own pages). Nightly fees come from Travelocity, except Loews (its own $45 plus tax). Hotels' own pages list lower figures before tax: $46 to $50 at most resorts, $25 at The Dana. Paradise Point says its fee is already in its own rate.</li>
+          <li>The "Room for 4" headcounts come from Travelocity, except LEGOLAND Castle and The Dana (their own pages). Nightly fees come from Travelocity, except Loews (its own $45 plus tax). Hotels' own pages list lower figures, $46 to $50 at most resorts and $25 at The Dana; some say "plus tax", others do not say. Paradise Point says its fee is already in its own rate.</li>
           <li>"2 nights with a car" adds two nights of parking and the hotel fee to Google's price. If Google already counted the fee, you pay less.</li>
           <li><span data-room-source-scope>The Homewood card's separate October 11, 2026 exact-suite check covers sleeping spaces and kitchen equipment only; its review sample keeps its July date.</span> </li>
           <li>Fee notes: Loews, La Jolla Shores and Dana fees re-read November 14 (first checked October 6, October 5 and October 8); Dana's card-authorization policy and Loews's $1.99 processing fee keep their October dates. Neither Hyatt posts a parking amount on pages we could read, so theirs comes from Travelocity.</li>
@@ -826,7 +820,7 @@ function hotelComparisonCsv(headings, rows) {
 function sanDiegoHotelComparisonCsv(today = sanDiegoToday) {
   const page = "https://familytripwise.com/where-to-stay/san-diego-family-hotels.html";
   const homewood = sanDiegoHomewoodFive(today);
-  const headings = ["Hotel", "Trip style", "Area", "Weekend price (USD, Google Hotels listing)", "Party", "Weekend priced", "Price seen", "Family-of-5 listing price (Google Hotels; not a quote)", "Price basis and fee limits", "Price context", "Room for 4", "Nightly hotel fee", "Parking a day", "Breakfast", "Pool", "2 nights with a car, up to (USD; price + parking + hotel fee)", "Facts read", "Room and family setup", "Most important check", "Map", "Live comparison", "Christmas weekend, Dec 25-27, 2026 (USD, Google Hotels listing)", "New Year's weekend, Jan 1-3, 2027 (USD, Google Hotels listing)"];
+  const headings = ["Hotel", "Trip style", "Area", "Weekend price (USD, Google Hotels listing)", "Party", "Weekend priced", "Price seen", "Family-of-5 listing price (Google Hotels; not a quote)", "Price basis and fee limits", "Price context", "Room for 4", "Nightly hotel fee", "Parking a day", "Breakfast", "Pool", "2 nights with a car (USD estimate; Google price + parking + hotel fee if it is extra)", "Facts read", "Room and family setup", "Most important check", "Map", "Live comparison", "Christmas weekend, Dec 25-27, 2026 (USD, Google Hotels listing)", "New Year's weekend, Jan 1-3, 2027 (USD, Google Hotels listing)"];
   const rows = sanDiegoFamilyHotels.map((hotel) => {
     const w = sanDiegoCity.setPrice(hotel, "weekend", today);
     return [

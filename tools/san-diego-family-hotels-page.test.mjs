@@ -58,7 +58,7 @@ test("covers 12 named hotel options with dated price samples and map links", () 
   assert.equal((table.match(/No fee listed/g) || []).length, 2);
   // Both nights priced only (10 hotels): 478 + 2 x 55.08 fee, free parking; 543 + 2 x 65 valet, no fee listed.
   assert.equal((html.match(/<dt>2 nights with a car<\/dt>/g) || []).length, 10);
-  assert.match(html, /Bahia up to ≈ \$588 \(with its hotel fee\)\. Homewood ≈ \$673 \(with valet\)/);
+  assert.match(html, /Bahia ≈ \$588 if its hotel fee is extra; LEGOLAND Castle \(Carlsbad\) ≈ \$628; Homewood ≈ \$673/);
   assert.match(html, /exterior renovation runs until June 5, 2027/);
   assert.doesNotMatch(html, /August 17, 2026|Aug 17/);
   assert.doesNotMatch(html, /Older 1-night|Jul 18\)|July 18 or 21/);
@@ -66,7 +66,9 @@ test("covers 12 named hotel options with dated price samples and map links", () 
   const glance = html.match(/<section id="san-diego-budget-glance"[\s\S]*?<\/section>/)[0];
   assert.match(glance, /Family of 4, Fri–Sun, Jan 22–24, 2027 \(estimate\)/);
   assert.match(glance, /From ≈ \$272<\/strong> Downtown hotels <small>\(Homewood, 2 nights ≈ \$543; group\sup\sto\s\$415 a night\)/);
-  assert.match(glance, /From ≈ \$638<\/strong> Coronado and La Jolla <small>\(Hotel del, 2 nights ≈ \$1,276; Loews \$362, Saturday only, no Friday price; no\sprice\sshown: La Jolla Shores\)/);
+  assert.match(glance, /From ≈ \$638<\/strong> Coronado beachfront <small>\(Hotel del, 2 nights ≈ \$1,276\)/);
+  assert.match(glance, /\$362 Saturday only<\/strong> Coronado bayfront and La Jolla <small>\(Loews, no Friday price shown; no price shown: La Jolla Shores\)/);
+  assert.equal((table.match(/class="with-car"/g) || []).length, 10);
   assert.ok(html.indexOf('id="san-diego-budget-glance"') < html.indexOf('id="san-diego-hotel-answer"'));
   assert.equal((answer.match(/<span class="pick-chip">/g) || []).length, 6);
   assert.match(answer, /<strong>Main catch:<\/strong> 10 of the 12 charge a nightly hotel fee, about \$29–\$63\. Google may not include it\./);
@@ -74,20 +76,10 @@ test("covers 12 named hotel options with dated price samples and map links", () 
   assert.match(html, /Google Hotels, family of 5 \(2 adults and [^<]*a night[^<]*seen November 21, 2026/);
   assert.doesNotMatch(html, /November 8-13|1,355\.19|1,647\.58|271\.04|329\.52/);
     assert.match(html, /https:\/\/www\.google\.com\/maps\/search\/\?api=1&amp;query=Bahia%20Resort%20Hotel%20San%20Diego/);
-  assert.match(html, /<dt>One base or split\?<\/dt>/);
-  assert.match(html, /Keep one San Diego base when most days are around the city or coast/);
-  assert.match(html, /Compare a short North County split only when LEGOLAND anchors the trip and park-hotel downtime may justify moving rooms/);
-  assert.match(html, /Mission Bay means bay access; Catamaran adds nearby Pacific Beach; La Jolla Shores is the direct ocean-beach option/);
-  assert.match(html, /Verify date-specific drive and traffic plus the same-date room, parking, and package total/);
-  assert.doesNotMatch(html, /<dt>Hotels covered<\/dt>/);
-  assert.equal((html.match(/<dl class="snapshot sd-routing">[\s\S]*?<\/dl>/g)?.[0].match(/<dt>/g) || []).length, 1);
-  const quickPicks = html.match(/<div class="quick-pick-grid hotel-pick-grid">([\s\S]*?)<\/div>/)?.[1] || "";
-  assert.match(quickPicks, /Bahia suite or Hyatt slides/);
-  assert.match(quickPicks, /Start with Bahia when a family suite and bay downtime matter/);
-  assert.match(quickPicks, /start with Hyatt when waterslides are the hotel-day priority/);
-  assert.match(quickPicks, /<span>Bay plus Pacific Beach<\/span><strong>Catamaran Resort<\/strong>/);
-  assert.doesNotMatch(quickPicks, /Six different stay shapes|Mission Bay Resort for a wading pool|Paradise Point for scale|The Dana for clearer room-capacity details/);
-  assert.equal((html.match(/<article class="quick-pick">/g) || []).length, 6);
+  // G13 2026-12-15: one trip-style picker (the answer box, with prices); the six unpriced repeat cards are gone.
+  assert.match(html, /<h2>One base or split\?<\/h2>/);
+  assert.match(html, /makes sense only when LEGOLAND is the main event/);
+  assert.equal((html.match(/<article class="quick-pick">/g) || []).length, 0);
   assert.equal((html.match(/<details class="detail-card hotel-card" id="san-diego-hotel-\d+"/g) || []).length, 12);
   assert.equal((html.match(/<summary>Themes in sampled online reviews<\/summary>/g) || []).length, 12);
   assert.equal((html.match(/<summary>Room details, fees and what to confirm<\/summary>/g) || []).length, 12);
@@ -118,7 +110,7 @@ test("covers 12 named hotel options with dated price samples and map links", () 
 });
 
 test("starts with the comparison, retaining one trip-style surface before media", () => {
-  const tripStyleIndex = html.indexOf("Pick the closest trip style");
+  const tripStyleIndex = html.indexOf("<h2>One base or split?</h2>");
   const reviewStatusIndex = html.indexOf('aria-label="Review status"');
   const mediaIndex = html.indexOf('class="container media-section hero-photo-section"');
 
@@ -127,15 +119,14 @@ test("starts with the comparison, retaining one trip-style surface before media"
   assert.ok(comparisonIndex < tripStyleIndex);
   // G14 (owner 2026-10-29): the credited photo now sits at the top, before the review status and comparison.
   assert.ok(html.indexOf("</h1>") < mediaIndex && mediaIndex < reviewStatusIndex);
-  assert.equal((html.match(/Pick the closest trip style/g) || []).length, 1);
+  assert.equal((html.match(/Pick by trip style/g) || []).length, 1);
   assert.doesNotMatch(html, /Start with the kind of trip you want/);
   assert.doesNotMatch(html, /For Mission Bay water time, compare the six bay resorts/);
-  assert.equal((html.match(/<article class="quick-pick">/g) || []).length, 6);
   assert.equal((stripSiteChrome(html).match(/href="\.\.\/where-to-stay\/san-diego-with-kids\.html"/g) || []).length, 1);
   assert.match(html, /Compare San Diego stay areas first/);
   assert.ok(html.indexOf("Compare San Diego stay areas first") > comparisonIndex);
-  assert.equal((html.match(/<dl class="snapshot sd-routing">/g) || []).length, 1);
-  assert.ok(html.indexOf('<dl class="snapshot sd-routing">') > comparisonIndex);
+  assert.equal((html.match(/<ul class="sd-routing">/g) || []).length, 1);
+  assert.ok(html.indexOf('<ul class="sd-routing">') > comparisonIndex);
   assert.ok(html.indexOf("One base or split?") > comparisonIndex);
   assert.ok(html.indexOf("One base or split?") < html.indexOf("Compare San Diego stay areas first"));
 });
@@ -167,6 +158,5 @@ test("avoids affiliate, ordinal ranking, generic tradeoff blocks, and unsupporte
   assert.doesNotMatch(html, /<dt>Planning band<\/dt>/i);
   assert.doesNotMatch(html, /<th>Fees\/parking signal<\/th>/i);
   assert.doesNotMatch(html, /book now|reserve now|get deal|check availability/i);
-  assert.match(html, /Pick the closest trip style/);
   assert.doesNotMatch(html, /universal winner|Release boundary|human-review question/i);
 });

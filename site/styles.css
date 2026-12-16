@@ -3811,3 +3811,9 @@ details.detail-card.hotel-card:not([open]) { row-gap: 0; }
   #hotel-comparison[data-glance-first] .hotel-comparison.nyc-compare :is(th, td):nth-child(3) { width: 40%; }
   #hotel-comparison[data-glance-first] .hotel-comparison.nyc-compare td:nth-child(3) { font-size: var(--t-base); }
 }
+
+/* G13 (2026-12-15) San Diego hotels: no rule above the first pick, with-car line in the table, plain base advice. */
+#san-diego-hotel-answer .pick-heading { margin-top: 0; padding-top: 0; border-top: 0; }
+#san-diego-holiday-prices > .hotel-more { margin-top: var(--s-4); }
+ul.sd-routing { max-width: var(--w-read); }
+ul.sd-routing li + li { margin-top: var(--s-2); }
