@@ -5,10 +5,16 @@ import { tmpdir } from "node:os";
 import { dirname, join, relative } from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
+import { createFamilyHotelPages } from "./page-generation/family-hotel-pages.mjs";
+import { easternDate } from "./page-generation/sitemap.mjs";
 import { stripSiteChrome } from "./page-generation/site-chrome.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const pagePath = join(root, "site", "where-to-stay", "san-antonio-family-hotels.html");
+const buildDay = process.env.FT_BUILD_DATE || easternDate();
+// The Jan 22 weekend leaves the page Jan 15, 2027 (a week before arrival); the "Pool in winter" label leaves March 1, 2027.
+const weekendLive = buildDay < "2027-01-15";
+const poolLabel = buildDay < "2027-03-01" ? "Pool in winter" : "Pool";
 
 function schemas(html) {
   return [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((match) => JSON.parse(match[1]));
@@ -47,36 +53,33 @@ test("publishes one canonical 12-hotel San Antonio comparison", () => {
   for (const name of names) assert.ok(html.includes(name), `missing ${name}`);
   assert.equal((html.match(/<details class="detail-card hotel-card" id="san-antonio-hotel-/g) || []).length, 12);
   assert.equal((html.match(/<summary style="cursor: pointer;">/g) || []).length, 12);
-  assert.equal((html.match(/href="#san-antonio-hotel-/g) || []).length, 12);
-  assert.equal((html.match(/<h4>Themes in online reviews sampled July 2026<\/h4>/g) || []).length, 12);
-  assert.equal((html.match(/https:\/\/www\.google\.com\/maps\/search\/\?api=1&amp;query=/g) || []).length, 24);
-  assert.match(html, /<div class="comparison-scroll teen-comparison" role="region" aria-label="San Antonio hotel comparison" tabindex="0">\s*<table class="comparison-table hotel-comparison">/);
+  assert.equal((html.match(/href="#san-antonio-hotel-\d+"/g) || []).length, 12);
+  assert.equal((html.match(/<summary>Themes in online reviews sampled July 2026<\/summary>/g) || []).length, 12);
+  assert.equal((html.match(/https:\/\/www\.google\.com\/maps\/search\/\?api=1&amp;query=/g) || []).length, 12);
+  assert.match(html, /<div class="comparison-scroll" role="region" aria-label="San Antonio hotel comparison" tabindex="0">\s*<table class="comparison-table hotel-comparison nyc-compare chi-compare">/);
   // Q19 (OWNER D26, 2026-11-02): July samples dropped; Google Hotels family-of-4 listing prices with a no-price fallback.
   assert.match(html, /<th>Weekend price \(family of 4\)<\/th>/);
-  assert.match(html, /class="sa-table-basis">Cheapest first\. Google Hotels per night, Fri–Sun, Jan 22–24, 2027, 2 adults \+ kids 5 and 8, seen Nov 21\. Estimates, not quotes\./);
-  assert.equal((html.match(/<td><strong>(?:≈ )?\$[\d,]+ a night<\/strong>/g) || []).length, 12);
+  for (const label of ["Room for 4", "Weekend price", "Nightly hotel fee", "Parking a day", "Breakfast", poolLabel]) assert.equal((html.match(new RegExp(`<dt>${label}</dt>`, "g")) || []).length, 12, label);
+  if (weekendLive) assert.match(html, /class="review-label">Cheapest first where both nights were priced\. Google Hotels per night, Fri–Sun, Jan 22–24, 2027, 2 adults \+ kids 5 and 8, seen Nov 21\. Estimates, not quotes\./);
+  if (weekendLive) assert.equal((html.match(/<td><strong>(?:≈ )?\$[\d,]+ a night<\/strong>/g) || []).length, 12);
   assert.doesNotMatch(html, /Older 1-night sample|July 26 price evidence|\$437|\$505 total/);
   for (const band of ["$360-$700+", "$450-$850+", "$280-$600+", "$260-$500+", "$150-$320+", "$145-$300+", "$135-$280+", "$180-$380+", "$230-$450+"]) {
     assert.ok(!html.includes(band), `retired editorial band still shown: ${band}`);
   }
   assert.doesNotMatch(html, /planning band|planning ceiling|planning range/);
   assert.doesNotMatch(html, /approximate total nightly price|rough total nightly price/);
-  assert.match(html, /Official hotel pages:<\/strong> 9 of 12 read Oct 23–Dec 8; each card dates its own\./);
-  assert.match(html, /Online-review sample:<\/strong> July 26, 2026 \(older, not re-read\)/);
+  assert.match(html, /Rooms, fees and pools checked:<\/strong> December 16, 2026 \(some from fall copies; each card says which\)/);
+  assert.match(html, /Online-review themes sampled:<\/strong> July 2026/);
   assert.equal((html.match(/class="hotel-facts-date"/g) || []).length, 12);
-  assert.match(html, /Official facts last read September 5, 2026 \(Hyatt pages block automated reading\)/);
-  assert.match(html, /Google family prices seen:<\/strong> November 21, 2026/);
-  assert.match(html, /current River Bluff limit is five entry wristbands per room/);
-  assert.match(html, /Hyatt publishes a rooftop pool/);
-  assert.doesNotMatch(html, /Hyatt publishes a rooftop temperature-controlled pool/);
-  assert.match(html, /Marriott lists an indoor pool but also labels the amenity Indoor\/Outdoor Pool/);
-  assert.doesNotMatch(html, /Marriott publishes indoor and outdoor pools/);
+  assert.match(html, /Hyatt's page, last readable September 5, 2026/);
+  if (weekendLive) assert.match(html, /Google family prices seen:<\/strong> November 21, 2026/);
+  assert.match(html, /at most five water-park wristbands per room/);
+  assert.match(html, /Rooftop, outdoor; ask if it is heated/);
+  assert.match(html, /Indoor; ask about the outdoor one/);
   assert.match(html, /hilton\.com\/en\/hotels\/satcnsa-signia-la-cantera-resort-and-spa\/resort\//);
-  assert.doesNotMatch(html, /lacanteraresort\.com/);
-  assert.match(html, /This is the 118 Soledad Street Riverwalk property/);
-  assert.match(html, /This is a vacation-club property/);
+  assert.match(html, /Book the 118 Soledad Street hotel/);
+  assert.match(html, /This is a vacation club: some low offers require a 120-minute sales presentation/);
   assert.match(html, /pool was under construction/);
-  assert.match(html, />SeaWorld San Antonio<\/a>/);
   assert.match(html, /hotel-card-grid" style="grid-template-columns: 1fr;"/);
   assert.match(html, /Older samples are no longer shown because their stays have passed/);
   assert.match(html, /src="\.\.\/images\/san-antonio-hyatt-regency-atrium-2017\.webp"/);
@@ -87,36 +90,48 @@ test("publishes one canonical 12-hotel San Antonio comparison", () => {
   assert.doesNotMatch(html, /Book now|Reserve now|affiliate/i);
 });
 
-test("keeps the dated room-rest notice scoped to JW with direct sources", () => {
+test("keeps the dated building-work notice scoped to JW with direct sources", () => {
   const html = readFileSync(pagePath, "utf8");
-  const card = html.match(/<details[^>]+id="san-antonio-hotel-2">([\s\S]*?)<\/details>/)[1];
-  assert.match(card, /Room-rest notice checked September 22, 2026/);
-  assert.match(card, /summer 2026 through spring 2027/);
-  assert.match(card, /9am-5pm/);
-  assert.match(card, /early-2027 estimate for guestroom completion/);
-  assert.match(card, /not a guaranteed finish date/);
-  assert.match(card, /confirm work near the exact room and dates/);
+  const card = html.match(/<details[^>]+id="san-antonio-hotel-2">([\s\S]*?)<p class="hotel-facts-date">/)[1];
+  assert.match(card, /July 9, 2026 to March 31, 2027, in business hours/);
+  assert.match(card, /Marriott's notice \(read September 22\) says there may be daytime noise and limits on balconies/);
+  assert.match(card, /Ask about your exact room/);
   assert.match(card, /rooms\/">Marriott room notice<\/a>/);
   assert.match(card, /overview\/enhancements\/">Enhancement FAQ<\/a>/);
-  assert.match(card, /five entry wristbands per room\. Confirm exact occupancy/);
-  assert.equal((html.match(/Before planning room rest:/g) || []).length, 1);
+  assert.match(card, /at most five water-park wristbands per room/);
+  assert.equal((html.match(/Building work:/g) || []).length, 1);
 });
 
-test("gives five guests a conditional Wild Oak room start without conflating price or water access", () => {
+test("routes five or more to rooms that sleep them without implying price or availability", () => {
   const html = readFileSync(pagePath, "utf8");
-  const row = html.match(/<tr>\s*<td><a href="#san-antonio-hotel-4">[\s\S]*?<\/tr>/)?.[0];
-  const card = html.match(/<details[^>]+id="san-antonio-hotel-4">([\s\S]*?)<\/details>/)?.[1];
+  const pick = html.match(/<li id="san-antonio-room-fit">([\s\S]*?)<\/li>/)[1];
+  const card = html.match(/<details[^>]+id="san-antonio-hotel-4">([\s\S]*?)<p class="hotel-facts-date">/)[1];
+  assert.match(pick, /Home2 studios or Embassy two-queen suites \(6\), or a two-bedroom villa at Wild Oak \(8\)/);
+  assert.doesNotMatch(pick, /\$|guaranteed|available for your dates|best for every family/i);
+  assert.match(card, /Two-bedroom villas sleep 8, with no more than six adults; three-bedroom villas sleep 12/);
+  assert.match(card, /No cribs and no rollaways/);
+  assert.match(card, /Ask whether the rate needs a sales presentation/);
+  if (weekendLive) assert.match(card, /\$281 a night<\/strong> <small>\(Friday only\)<\/small>/);
+});
 
-  assert.ok(row && card, "Wild Oak comparison and card exist");
-  assert.match(row, /Check the studio or villa, rate, and water access/);
-  assert.match(card, /Official resort page re-read December 8, 2026/);
-  assert.match(card, /studios and one-bedroom villas sleep up to four/);
-  assert.match(card, /two-bedroom villas up to eight \(a September 30 check also listed a six-adult limit\) and three-bedroom villas up to twelve/);
-  assert.match(card, /smallest published category to check, not a guarantee of availability, water access, or price/);
-  assert.match(card, /hyattvacationclub\.com\/resorts\/wild-oak-ranch">Official Wild Oak room categories<\/a>/);
-  assert.match(card, /the Google price is for 2 adults and 2 kids, not a five-person quote/);
-  assert.match(card, /\$281 a night<\/strong> <small>\(Friday only\)<\/small>/);
-  assert.equal((html.match(/Official resort page re-read December 8, 2026/g) || []).length, 1);
+test("fees, parking and 2-night car totals come from one record", () => {
+  const pages = createFamilyHotelPages({ esc: (value) => String(value), pageShell: ({ body }) => body });
+  const { sanAntonioBasics: basics, hotelCatalog } = pages;
+  assert.deepEqual(Object.keys(basics).sort(), hotelCatalog["san-antonio"].map((hotel) => hotel.shortName).sort());
+  assert.deepEqual(Object.fromEntries(Object.entries(basics).map(([name, item]) => [name, [item.fee, item.park]])), { // docs/research/san-antonio-hotel-rooms-fees-pools-2026-12-16.md
+    "Hyatt Hill Country": [70.05, 25], "JW Marriott": [65.38, 34], "La Cantera": [57, 25], "Wild Oak": [41.3, 0], "Embassy Suites": [null, 62], Homewood: [null, 61.7], Home2: [null, 60], Drury: [null, 43], Contessa: [26.02, 59], "Hyatt Regency Riverwalk": [32.69, 55], "Marriott Rivercenter": [35.46, 47], Omni: [null, 65]
+  });
+  const built = pages.sanAntonioFamilyHotelPage("2026-12-16");
+  // 2-night price + 2 nights of the fee + 2 days of the cheapest parking.
+  for (const [name, total] of [["Drury", 445], ["Embassy Suites", 480], ["Homewood", 509], ["Home2", 523], ["Hyatt Riverwalk", 684], ["Omni", 691], ["Rivercenter", 830], ["Contessa", 882], ["La Cantera", 1165], ["Hill Country", 1246], ["JW", 1279]]) {
+    assert.ok(built.includes(`<b>≈\u00a0$${total.toLocaleString("en-US")}</b>`), `${name} ${total}`);
+  }
+  assert.equal((built.match(/class="with-car"/g) || []).length, 11, "Wild Oak has one priced night, so no total");
+  assert.match(built, /Seven of the 12 also list a nightly hotel fee, about \$26–\$70/);
+  assert.equal(Object.values(basics).filter((item) => item.fee !== null).length, 7);
+  const unpriced = pages.sanAntonioFamilyHotelPage("2027-01-15");
+  assert.doesNotMatch(unpriced, /With car|2 nights with|lowest 2-night|Start here/i);
+  assert.doesNotMatch(pages.sanAntonioFamilyHotelPage("2027-03-01"), /<th>Pool in winter/);
 });
 
 test("keeps visible FAQ and schema aligned", () => {
@@ -126,14 +141,14 @@ test("keeps visible FAQ and schema aligned", () => {
   const faq = blocks.find((block) => block["@type"] === "FAQPage");
 
   assert.equal(itemList.itemListElement.length, 12);
-  assert.equal(faq.mainEntity.length, 4);
-  assert.equal((html.match(/<article class="activity-card faq-card">/g) || []).length, 4);
+  assert.equal(faq.mainEntity.length, 5);
+  assert.equal((html.match(/<details class="detail-card hotel-card faq-card">/g) || []).length, 5);
   const visible = html.slice(0, html.indexOf('<script type="application/ld+json">'));
   for (const question of faq.mainEntity.map((item) => item.name)) {
-    assert.ok(visible.includes(`<h3>${question}</h3>`), `FAQ is not visible: ${question}`);
+    assert.ok(visible.includes(`<h3 class="hotel-card-title">${question}</h3>`), `FAQ is not visible: ${question}`);
   }
-  const priceAnswer = faq.mainEntity.find((item) => item.name.includes("family-room quotes")).acceptedAnswer.text;
-  assert.match(priceAnswer, /2 adults and kids 5 and 8, Fri–Sun, Jan 22–24, 2027, seen November 21, 2026/);
+  const priceAnswer = faq.mainEntity.find((item) => item.name.includes("include hotel fees")).acceptedAnswer.text;
+  if (weekendLive) assert.match(priceAnswer, /2 adults and kids 5 and 8, Fri–Sun, Jan 22–24, 2027, seen November 21, 2026/);
   assert.ok(visible.includes(priceAnswer), "price FAQ text matches schema");
   for (const item of itemList.itemListElement) assert.match(item.description, /Google Hotels listing (?:≈ )?\$[\d,]+ per night(?:, Friday only)? for 2 adults \+ kids 5 and 8|no current family-of-4 price shown/);
 });

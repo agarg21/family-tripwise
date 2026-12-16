@@ -13,12 +13,12 @@ test("san-antonio glance restates the family-of-4 weekend only, dated and caveat
   const html = readFileSync(new URL("../site/where-to-stay/san-antonio-family-hotels.html", import.meta.url), "utf8");
   const glance = html.match(/<section id="san-antonio-budget-glance"[\s\S]*?<\/section>/)?.[0]?.replaceAll("\u00a0", " ");
   assert.ok(glance, "glance missing");
-  assert.ok(html.indexOf('id="san-antonio-budget-glance"') < html.indexOf('<table class="comparison-table hotel-comparison">'));
+  assert.ok(html.indexOf('id="san-antonio-budget-glance"') < html.indexOf('<table class="comparison-table hotel-comparison nyc-compare'));
   assert.ok(html.indexOf('id="san-antonio-budget-glance"') < html.indexOf("<h2"), "glance must sit above the first h2");
   assert.match(glance, /Family of 4, Fri–Sun, Jan 22–24, 2027 \(estimate\)/);
   assert.match(glance, /Google Hotels, 2 adults \+ kids 5 and 8, seen Nov 21\./);
   assert.doesNotMatch(glance, /Tuesday|July|Older/);
-  assert.match(glance, /<strong>\$281 Friday only<\/strong> Vacation-club resort outside Downtown <small>\(Wild Oak, no Saturday price shown, sales offers possible\)/);
+  assert.match(glance, /<strong>\$281 Friday only<\/strong> vacation-club resort near SeaWorld <small>\(Wild Oak, no Saturday price shown, sales offers possible\)/);
   const hotels = catalog["san-antonio"];
   const groups = [...glance.matchAll(/<p><strong>([^<]+):<\/strong> ([^<]+?)\.<\/p>/g)].map((m) => decode(m[2]).split(", "));
   assert.deepEqual(groups.flat().sort(), hotels.map((hotel) => hotel.name).sort());

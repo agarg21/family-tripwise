@@ -14,9 +14,8 @@ test("San Antonio comparison leads retained routing, media and hotel disclosures
   assert.ok(html.includes('id="san-antonio-hotel-answer"') && html.indexOf('id="san-antonio-hotel-answer"') < html.indexOf('</table>'));
   // G14 (owner 2026-10-29): the credited photo sits at the top, after the h1 and before the comparison.
   assert.ok(html.indexOf('</h1>') < html.indexOf('<figure class="licensed-photo hero-photo">'));
-  assert.ok(html.indexOf('<figure class="licensed-photo hero-photo">') < html.indexOf("Pick the closest version of your trip"));
+  assert.ok(html.indexOf('<figure class="licensed-photo hero-photo">') < html.indexOf('id="san-antonio-hotel-answer"'));
   assert.ok(html.indexOf('<figure class="licensed-photo hero-photo">') < html.indexOf('id="san-antonio-hotel-1"'));
-  assert.equal((html.match(/<article class="quick-pick">/g) || []).length, 6);
   assert.match(html, /san-antonio-hyatt-regency-atrium-2017\.webp"[^>]+loading="eager"/);
   assert.match(html, /CC BY 2\.0/);
   assert.doesNotMatch(html, /downloads\/.*\.csv|Spreadsheet copy/);
@@ -24,15 +23,11 @@ test("San Antonio comparison leads retained routing, media and hotel disclosures
 
 test("every unique room, water, rest and historical-price limit remains", () => {
   assert.equal(hotels.length, 12);
-  for (const hotel of hotels) for (const value of [hotel.name,hotel.category,hotel.area,hotel.familySetup,hotel.reviewSignal,...hotel.strengths]) assert.ok(html.includes(esc(value)), value);
-  assert.match(html, /Official resort page re-read December 8, 2026/);
-  assert.match(html, /studios and one-bedroom villas sleep up to four/);
-  assert.match(html, /two-bedroom villas up to eight \(a September 30 check also listed a six-adult limit\)/);
-  assert.match(html, /not a five-person quote/);
-  assert.match(html, /Room-rest notice checked September 22, 2026/);
-  assert.match(html, /five entry wristbands per room/);
+  for (const hotel of hotels) for (const value of [hotel.name,hotel.area,hotel.reviewSignal]) assert.ok(html.includes(esc(value)), value);
+  assert.match(html, /Two-bedroom villas sleep 8, with no more than six adults/);
+  assert.match(html, /July 9, 2026 to March 31, 2027/);
+  assert.match(html, /at most five water-park wristbands per room/);
   assert.match(html, /Older samples are no longer shown because their stays have passed/);
-  assert.match(html, /Official hotel pages:<\/strong> 9 of 12 read Oct 23–Dec 8/);
 });
 
 test("existing native card links and keyboard region keep their stable targets", () => {

@@ -1903,7 +1903,7 @@ const sanAntonioFamilyHotels = [
   },
   {
     name: "Hyatt Vacation Club at Wild Oak Ranch",
-    google: { prefix: "sa-wild-oak", title: "Hyatt Vacation Club at Wild Oak Ranch", cellNote: "Room type not shown; sales offers may apply." },
+    google: { prefix: "sa-wild-oak", title: "Hyatt Vacation Club at Wild Oak Ranch", cellNote: "Room type not shown; sales offers may apply.", tableNote: "Sales offers may apply" },
     glanceLowNote: "sales offers possible",
     category: "Vacation-club resort with a lazy river",
     area: "West San Antonio / SeaWorld",
@@ -2050,44 +2050,154 @@ const sanAntonioFamilyHotels = [
   }
 ];
 
+// Page text for the twelve hotels, read Dec 16, 2026 (docs/research/san-antonio-hotel-rooms-fees-pools-2026-12-16.md). The records above
+// keep their July wording as historical evidence (tools/hotel-evidence.mjs); the page shows these.
+const sanAntonioPage = {
+  "Hyatt Hill Country": {
+    strengths: ["Water park with a lazy river and a waterslide, close to SeaWorld", "Cribs are free"],
+    familySetup: "Rooms with two queens sleep 4 (Travelocity). A rollaway is $35 a day. This is a place to stay put: it is not close enough to walk to the River Walk.",
+    priceNote: "Larger rooms and busy dates cost more.",
+    parentCheck: "Ask if the lazy river and slide will be running on your dates, when food is served, and for the full total with fee and parking."
+  },
+  "JW Marriott": {
+    strengths: ["The biggest water park here: 9 acres, with an 1,100-foot lazy river and tube slides", "Two-queen rooms are 463 sq ft and sleep 5"],
+    familySetup: "Two-queen rooms are 463 sq ft and sleep 5 (Travelocity). Cribs are free and a rollaway is $25 a night. The resort gives out at most five water-park wristbands per room, and the big slides need a height of 48 inches.",
+    priceNote: "Travelocity also lists a 1.24% destination fee.",
+    parentCheck: "Ask which slides will be running, where building work is, and for the full total with fee and parking."
+  },
+  "La Cantera": {
+    strengths: ["Five outdoor pools, with a kids' pool that has a splash zone and two slides", "Near Six Flags Fiesta Texas; the resort shuttle drops off there when available"],
+    familySetup: "Two-queen rooms are 395 sq ft for 4 (Travelocity). A rollaway is $35 a night; we saw nothing about cribs. One of the pools is for adults only.",
+    priceNote: "Suites and villas cost more.",
+    parentCheck: "Ask which pools and slides will be open, shuttle times, crib policy, and for the full total with fee and parking."
+  },
+  "Wild Oak": {
+    strengths: ["Villas with full kitchens and laundry", "Indoor pool, lazy river and waterslides, with free parking"],
+    familySetup: "Studios (400 sq ft) and one-bedroom villas (876 sq ft) have a king and a sofa bed and sleep 4. Two-bedroom villas sleep 8, with no more than six adults; three-bedroom villas sleep 12. No cribs and no rollaways, so bring a travel crib. This is a vacation club: some low offers require a 120-minute sales presentation.",
+    priceNote: "Larger villas cost more.",
+    parentCheck: "Ask whether the rate needs a sales presentation, which villa you get, which pools will be open, and for the full total."
+  },
+  "Embassy Suites": {
+    strengths: ["Two-room suites, so kids can sleep in their own room", "Free made-to-order breakfast, and a free evening reception"],
+    familySetup: "Two-room suites with two queens sleep 6 (Travelocity). Travelocity says cribs are not available. It lists a full renovation finished in October 2025.",
+    priceNote: "Hilton also lists a daily Texas Recovery Fee with no amount; Travelocity lists a 0.52% destination fee and a $75-a-night deposit.",
+    parentCheck: "Ask for the exact beds, whether there is a door between the rooms, the daily fee, whether the pool is heated, and the full total with valet."
+  },
+  Homewood: {
+    strengths: ["Full kitchens and free hot breakfast", "Rooms with a sofa bed sleep 5 or more"],
+    familySetup: "Rooms with two doubles and a sofa bed are 400 sq ft and sleep 5; two queens and a sofa bed are 460 sq ft (Travelocity). An 800 sq ft layout sleeps 8. Travelocity says cribs are not available.",
+    priceNote: "Travelocity also lists a 1.25% destination fee. Valet is $61.70 on Hilton's page and $55 on Travelocity.",
+    parentCheck: "Ask if your room has a separate bedroom, whether the pool is open and heated, and for the full total with valet."
+  },
+  Home2: {
+    strengths: ["Studios with a kitchenette that sleep 6", "Free breakfast and free cribs"],
+    familySetup: "Studios with two queens and a sofa bed are 320 sq ft and sleep 6 (Travelocity), so it is a tight fit for a big family. No rollaways. Book the 118 Soledad Street hotel; there is another Home2 Suites Downtown.",
+    priceNote: "We found no nightly hotel fee listed.",
+    parentCheck: "Ask if the pool is open and heated, how private the bathroom is, and for the full total with valet."
+  },
+  Drury: {
+    strengths: ["Free hot breakfast, plus free evening food from 5:30 to 7 p.m.", "Indoor pool and a heated rooftop pool"],
+    familySetup: "Two-queen rooms are 291 sq ft for 4; suites are 398 sq ft and also sleep 4 (Travelocity). Some suites have a door between the bedroom and living area. Cribs are free and a rollaway is $15 a night. Rooms have a microwave and refrigerator.",
+    priceNote: "Valet is $43 plus tax, the lowest Downtown parking price we found. Travelocity also lists a $50 deposit per stay.",
+    parentCheck: "Ask for a two-queen room or a suite with a door, this season's evening food hours, and the full total with valet."
+  },
+  Contessa: {
+    strengths: ["Every room is a suite with a living area", "Heated rooftop pool"],
+    familySetup: "Suites with two doubles sleep 4; king suites sleep only 3 (Travelocity). Travelocity says cribs are not available. Rooms have a refrigerator, but the hotel does not list a microwave. Travelocity says no one under 21 can use the pool from 8 to 10 p.m.",
+    priceNote: "The hotel lists a $20 daily fee plus tax. Travelocity adds a small nightly charge, a 3% service fee, a 2.5% card surcharge and a $75-a-night deposit.",
+    parentCheck: "Ask for two doubles, whether the pool is open (Travelocity says it closes from December to March), and every fee in the total."
+  },
+  "Hyatt Regency Riverwalk": {
+    strengths: ["Sits between the Alamo and the River Walk", "Rooftop pool"],
+    familySetup: "Two-queen rooms are 325 sq ft for 4 (Travelocity). Travelocity says cribs are not available. No kitchen and no free breakfast.",
+    priceNote: "The fee is two charges on Travelocity: $29.50 destination and $3.19 service.",
+    parentCheck: "Ask if the pool is heated, for a room away from event noise, and for the full total with fee and parking."
+  },
+  "Marriott Rivercenter": {
+    strengths: ["Connects to the Rivercenter mall, where LEGOLAND Discovery Center is", "Has an indoor pool"],
+    familySetup: "Two-queen rooms are 286 sq ft for 4 (Travelocity). Cribs are free. It is a large convention hotel, so some dates are busy.",
+    priceNote: "Marriott lists the fee as $30 a day and gives back a $15 daily food and drink credit. Valet is $70 on its page.",
+    parentCheck: "Ask about conventions on your dates, whether the outdoor pool is open, and for the full total with fee and parking."
+  },
+  Omni: {
+    strengths: ["Historic hotel on the River Walk with a heated courtyard pool", "Cribs and rollaways are free"],
+    familySetup: "Rooms with two queens or two doubles are 300 sq ft for 4 (Travelocity). No kitchen and no free breakfast. The pool suits a quick swim, not a water day.",
+    priceNote: "Travelocity also lists a $100-a-night deposit. Valet comes to about $70 a night with tax.",
+    parentCheck: "Ask for two queens, how far the room is from event noise, and the full total with valet."
+  }
+};
+// What a family of 4 compares after the price. fee: null = no dollar amount found. park: cheapest listed price for one car a day; 0 = free.
+// pool: winter "sure" = the hotel says year-round or winter; "indoor" = an indoor pool is listed; null = no winter dates found.
+const sanAntonioBasics = {
+  "Hyatt Hill Country": { tags: "water park · near SeaWorld", room: "2 queens", fee: 70.05, parking: "Self $25, valet $45", park: 25, breakfast: "Extra: about $12–$25 each", winter: null, pool: "Outdoor, listed as heated; ask about the lazy river and slide" },
+  "JW Marriott": { tags: "biggest water park", room: "2 queens, 463 sq ft (sleeps 5)", fee: 65.38, parking: "Self $34, valet $49", park: 34, breakfast: "Extra: about $32–$39 an adult, $15–$19 a child", winter: "sure", pool: "Temperature-controlled water park, promoted for winter" },
+  "La Cantera": { tags: "near Six Flags", room: "2 queens, 395 sq ft", fee: 57, parking: "Self $25, valet $45", park: 25, breakfast: "Extra: about $40 each", winter: null, pool: "5 outdoor; no winter dates found, so ask" },
+  "Wild Oak": { tags: "kitchens in villas · free parking", room: "Studio or 1-bedroom: king + sofa bed", fee: 41.3, parking: "Free self parking", park: 0, breakfast: "Not free; price not listed", winter: "indoor", pool: "Indoor pool; ask about the lazy river" },
+  "Embassy Suites": { tags: "two rooms · free breakfast", room: "2-room suite, 2 queens (sleeps 6)", fee: null, feeText: "A daily fee applies; amount not listed (Hilton)", feeShort: "Hotel fee: amount not listed", parking: "Valet only, $62", park: 62, valet: true, breakfast: "Free", winter: null, pool: "Outdoor; ask if it is heated" },
+  Homewood: { tags: "kitchen · free breakfast", room: "2 doubles + sofa bed, 400 sq ft (sleeps 5)", fee: null, parking: "Valet only, about $62", park: 61.7, valet: true, breakfast: "Free", winter: null, pool: "Outdoor; ask if it is heated" },
+  Home2: { tags: "kitchenette · free breakfast", room: "Studio: 2 queens + sofa bed, 320 sq ft (sleeps 6)", fee: null, parking: "Valet only, $60", park: 60, valet: true, breakfast: "Free", winter: null, pool: "Outdoor; ask if it is open and heated" },
+  Drury: { tags: "free breakfast and evening food", room: "2 queens, 291 sq ft", fee: null, parking: "Valet $43 plus tax", park: 43, valet: true, breakfast: "Free, plus evening food", winter: "indoor", pool: "Indoor, plus a heated rooftop pool" },
+  Contessa: { tags: "all suites", room: "Suite: 2 doubles", fee: 26.02, parking: "Valet only, $59 plus tax", park: 59, valet: true, breakfast: "Extra: about $15–$25 each", winter: "sure", pool: "Rooftop, heated year-round (hotel); Travelocity says closed from December, so ask" },
+  "Hyatt Regency Riverwalk": { tags: "by the Alamo", room: "2 queens, 325 sq ft", fee: 32.69, parking: "Self $55, valet $66", park: 55, breakfast: "Extra: about $15–$25 an adult, $6–$15 a child", winter: null, pool: "Rooftop, outdoor; ask if it is heated" },
+  "Marriott Rivercenter": { tags: "mall next door", room: "2 queens, 286 sq ft", fee: 35.46, parking: "Self $47, valet $70", park: 47, breakfast: "Extra: about $24 each", winter: "indoor", pool: "Indoor; ask about the outdoor one" },
+  Omni: { tags: "historic, on the River Walk", room: "2 queens or 2 doubles, 300 sq ft", fee: null, parking: "Valet only, $65 plus tax", park: 65, valet: true, breakfast: "Extra: about $25–$35 each", winter: "sure", pool: "Heated courtyard pool, open year-round" }
+};
+const sanAntonioFactsRead = {
+  "Hyatt Hill Country": "Travelocity copy dated October 17, 2026; heated pools from ResortPass, read December 16, 2026. Hyatt's own pages block automated reading.",
+  "JW Marriott": "Travelocity listing and the resort's holiday page (winter pools) read December 16, 2026; wristbands and slide heights from an October 23, 2026 copy of Marriott's page.",
+  "La Cantera": "Travelocity listing read December 16, 2026; Hilton's resort page from a December 15, 2026 copy; kids' pool details from an undated copy of the resort's pool page.",
+  "Wild Oak": "Resort page and Travelocity listing read December 16, 2026.",
+  "Embassy Suites": "Travelocity copy dated September 30, 2026; Hilton pages from copies dated November 10 and 24, 2026.",
+  Homewood: "Travelocity copy dated October 25, 2026; Hilton page from a December 1, 2026 copy.",
+  Home2: "Travelocity listing read December 16, 2026; Hilton page read December 8, 2026.",
+  Drury: "Travelocity copy dated October 18, 2026; Drury's page read December 8, 2026.",
+  Contessa: "Hotel FAQ and Travelocity listing read December 16, 2026.",
+  "Hyatt Regency Riverwalk": "Travelocity listing read December 16, 2026; location and rooftop pool from Hyatt's page, last readable September 5, 2026.",
+  "Marriott Rivercenter": "Marriott's pages read December 8, 2026; breakfast, room size and cribs from a Travelocity copy dated September 30, 2026.",
+  Omni: "Hotel pool and details pages and Travelocity listing read December 16, 2026."
+};
+const sanAntonioBasic = (hotel) => sanAntonioBasics[hotel.shortName];
+const sanAntonioText = (hotel) => sanAntonioPage[hotel.shortName];
+const sanAntonioFeeText = (hotel) => { const { fee, feeText } = sanAntonioBasic(hotel); return fee === null ? feeText ?? "None found" : `About $${Math.round(fee)} a night`; };
+const sanAntonioFees = Object.values(sanAntonioBasics).map((item) => item.fee).filter((fee) => fee !== null).map(Math.round);
+const sanAntonioFeeRange = `$${Math.min(...sanAntonioFees)}–$${Math.max(...sanAntonioFees)}`;
+// Two nights with the nightly fee and one car. Google does not say whether its price has the fee already, so the sum is a ceiling for it.
+const sanAntonioCarTotal = (hotel, today) => {
+  const w = sanAntonioCity.setPrice(hotel, "weekend", today), { fee, park } = sanAntonioBasic(hotel);
+  return w?.both ? Math.round(w.total + (fee ?? 0) * 2 + park * 2) : null;
+};
+
 const sanAntonioHotelSources = [
-  ["Hyatt Regency Hill Country overview", "https://www.hyatt.com/hyatt-regency/en-US/sanhc-hyatt-regency-hill-country-resort-and-villas"],
-  ["Hyatt Regency Hill Country rooms", "https://www.hyatt.com/hyatt-regency/en-US/sanhc-hyatt-regency-hill-country-resort-and-villas/rooms"],
-  ["Hyatt Regency Hill Country Big Spring lagoon", "https://www.hyatt.com/hyatt-regency/en-US/sanhc-hyatt-regency-hill-country-resort-and-villas/big-spring-lagoon"],
-  ["JW Marriott San Antonio overview", "https://www.marriott.com/en-us/hotels/satjw-jw-marriott-san-antonio-hill-country-resort-and-spa/overview/"],
+  ["JW Marriott holiday page: pools in winter", "https://www.jwhillcountrychristmas.com/resort-experience"],
   ["JW Marriott San Antonio experiences", "https://www.marriott.com/en-us/hotels/satjw-jw-marriott-san-antonio-hill-country-resort-and-spa/experiences/"],
-  ["Signia by Hilton La Cantera resort amenities", "https://www.hilton.com/en/hotels/satcnsa-signia-la-cantera-resort-and-spa/resort/"],
-  ["Signia by Hilton La Cantera things to do", "https://www.hilton.com/en/hotels/satcnsa-signia-la-cantera-resort-and-spa/things-to-do/"],
+  ["Omni La Mansion del Rio pool", "https://www.omnihotels.com/hotels/san-antonio-la-mansion-del-rio/wellness/pool"],
+  ["Omni La Mansion del Rio details: valet price", "https://www.omnihotels.com/hotels/san-antonio-la-mansion-del-rio/property-details"],
+  ["Hotel Contessa FAQ: pool, fee, valet", "https://www.thehotelcontessa.com/our-story/faq/"],
+  ["Hotel Contessa amenities", "https://www.thehotelcontessa.com/stay/amenities/"],
   ["Hyatt Vacation Club at Wild Oak Ranch", "https://www.hyattvacationclub.com/resorts/wild-oak-ranch"],
-  ["Hyatt Vacation Club at Wild Oak Ranch rooms", "https://www.hyatt.com/en-US/hotel/texas/hyatt-vacation-club-at-wild-oak-ranch/sansh/rooms"],
+  ["Signia by Hilton La Cantera resort amenities", "https://www.hilton.com/en/hotels/satcnsa-signia-la-cantera-resort-and-spa/resort/"],
+  ["La Cantera pools", "https://www.lacanteraresort.com/resort/pools/"],
   ["Embassy Suites San Antonio Riverwalk Downtown", "https://www.hilton.com/en/hotels/sateses-embassy-suites-san-antonio-riverwalk-downtown/"],
   ["Homewood Suites San Antonio-Riverwalk/Downtown", "https://www.hilton.com/en/hotels/satdnhw-homewood-suites-san-antonio-riverwalk-downtown/"],
   ["Home2 Suites San Antonio Riverwalk", "https://www.hilton.com/en/hotels/satrlht-home2-suites-san-antonio-riverwalk/"],
   ["Drury Plaza Hotel San Antonio Riverwalk", "https://www.druryhotels.com/locations/san-antonio-tx/drury-plaza-hotel-san-antonio-riverwalk"],
-  ["Hotel Contessa amenities", "https://www.thehotelcontessa.com/stay/amenities/"],
-  ["Hotel Contessa FAQ", "https://www.thehotelcontessa.com/our-story/faq/"],
-  ["Hyatt Regency San Antonio Riverwalk", "https://www.hyatt.com/hyatt-regency/en-US/satrs-hyatt-regency-san-antonio-riverwalk"],
   ["San Antonio Marriott Rivercenter overview", "https://www.marriott.com/en-us/hotels/satrc-san-antonio-marriott-rivercenter-on-the-river-walk/overview/"],
   ["San Antonio Marriott Rivercenter experiences", "https://www.marriott.com/en-us/hotels/satrc-san-antonio-marriott-rivercenter-on-the-river-walk/experiences/"],
-  ["Omni La Mansion del Rio", "https://www.omnihotels.com/hotels/san-antonio-la-mansion-del-rio"],
-  ["Omni La Mansion del Rio pool", "https://www.omnihotels.com/hotels/san-antonio-la-mansion-del-rio/wellness/pool"]
+  ["Hyatt Regency San Antonio Riverwalk", "https://www.hyatt.com/hyatt-regency/en-US/satrs-hyatt-regency-san-antonio-riverwalk"],
+  ["Hyatt Regency Hill Country day pass on ResortPass", "https://www.resortpass.com/experiences/day-pass-3219696"],
+  ["Hyatt Regency Hill Country on Travelocity", "https://www.travelocity.com/San-Antonio-Hotels-Hyatt-Regency-Hill-Country-Resort-Spa.h21664.Hotel-Information"],
+  ["JW Marriott on Travelocity", "https://www.travelocity.com/San-Antonio-Hotels-JW-Marriott-San-Antonio-Hill-Country-Resort-Spa.h2841775.Hotel-Information"],
+  ["La Cantera on Travelocity", "https://www.travelocity.com/San-Antonio-Hotels-Signia-By-Hilton-La-Cantera-Resort-Spa.h284306.Hotel-Information"],
+  ["Wild Oak Ranch on Travelocity", "https://www.travelocity.com/San-Antonio-Hotels-Hyatt-Residence-Club-San-Antonio.h1113168.Hotel-Information"],
+  ["Embassy Suites on Travelocity", "https://www.travelocity.com/San-Antonio-Hotels-Embassy-Suites-San-Antonio-Riverwalk-Downtown.h3257765.Hotel-Information"],
+  ["Homewood Suites on Travelocity", "https://www.travelocity.com/San-Antonio-Hotels-Homewood-Suites-By-Hilton-San-Antonio-RiverwalkDowntown.h28373.Hotel-Information"],
+  ["Home2 Suites on Travelocity", "https://www.travelocity.com/San-Antonio-Hotels-Home2-Suites-By-Hilton-San-Antonio-Riverwalk.h32150296.Hotel-Information"],
+  ["Drury Plaza on Travelocity", "https://www.travelocity.com/San-Antonio-Hotels-Drury-Plaza-Hotel-San-Antonio-Riverwalk.h1534252.Hotel-Information"],
+  ["Hotel Contessa on Travelocity", "https://www.travelocity.com/San-Antonio-Hotels-Hotel-Contessa-Suites-On-The-Riverwalk.h1234369.Hotel-Information"],
+  ["Hyatt Regency Riverwalk on Travelocity", "https://www.travelocity.com/San-Antonio-Hotels-Hyatt-Regency-San-Antonio-Riverwalk.h10636.Hotel-Information"],
+  ["Marriott Rivercenter on Travelocity", "https://www.travelocity.com/San-Antonio-Hotels-San-Antonio-Marriott-Rivercenter.h8023.Hotel-Information"],
+  ["Omni La Mansion on Travelocity", "https://www.travelocity.com/San-Antonio-Hotels-Omni-La-Mansion-Del-Rio.h17329.Hotel-Information"]
 ];
-
-// G13 12-08: official pages per card. A "copy" date = WebFetch served a stored copy retrieved that day.
-const sanAntonioFactsRead = {
-  "Hyatt Regency Hill Country Resort and Villas": "Official facts last read September 5, 2026 (Hyatt pages block automated reading).",
-  "JW Marriott San Antonio Hill Country Resort and Spa": "Experiences page read from an October 23, 2026 copy; room-work notice September 22, 2026.",
-  "Signia by Hilton La Cantera Resort and Spa": "Resort amenities page read from a November 26, 2026 copy.",
-  "Hyatt Vacation Club at Wild Oak Ranch": "Resort page re-read December 8, 2026.",
-  "Embassy Suites by Hilton San Antonio Riverwalk Downtown": "Hilton pages read November 10 and November 24, 2026 (stored copies).",
-  "Homewood Suites by Hilton San Antonio-Riverwalk/Downtown": "Hilton hotel-info page read from a December 1, 2026 copy.",
-  "Home2 Suites by Hilton San Antonio Riverwalk": "Hilton hotel-info page re-read December 8, 2026; kitchens from the September 5 read.",
-  "Drury Plaza Hotel San Antonio Riverwalk": "Drury hotel page re-read December 8, 2026.",
-  "Hotel Contessa": "Amenities page re-read December 8, 2026.",
-  "Hyatt Regency San Antonio Riverwalk": "Official facts last read September 5, 2026 (Hyatt pages block automated reading).",
-  "San Antonio Marriott Rivercenter on the River Walk": "Overview and experiences pages re-read December 8, 2026; room occupancy from the September 5 read.",
-  "Omni La Mansion del Rio": "Official facts last read September 5, 2026 (December pages came back undated)."
-};
 
 const sanAntonioPriceBasisFor = (today = q18Today) => {
   const live = sanAntonioFamilyHotels.some((hotel) => sanAntonioCity.setPrice(hotel, "weekend", today)?.any);
@@ -2272,49 +2382,62 @@ function sanAntonioFamilyHotelPage(today = q18Today) {
   const holidayList = city.holidayNames(hotels, today);
   const weekendOf = (hotel) => city.setPrice(hotel, "weekend", today);
   const liveFour = hotels.some((hotel) => weekendOf(hotel)?.any);
-  const priceOf = (name) => { const w = weekendOf(hotels.find((hotel) => hotel.shortName === name)); return w?.any ? ` ${city.figure(w).replace("≈ ", "≈\u00a0")}${w.both ? "" : ` (${city.oneNight(w)})`}` : ""; };
-  // The records keep the July wording as historical evidence (tools/hotel-evidence.mjs); pages show it without the sample.
-  const priceHint = (hotel) => hotel.priceNote.replace(/^(?:A public one-night example was|Public one-night examples were) about \$[\d$-]+ [a-z ]+?; (.)/, (_, first) => first.toUpperCase()).replace("Taxes, a villa or busy dates may add to it.", "Taxes, a larger villa or busy dates can cost more.").replace("Family occupancy, weekends, and resort demand", "Family occupancy and busy dates").replace("popular weekends", "busy dates");
-  const parentHint = (hotel) => hotel.parentCheck.replace("the July 26 sample is not a five-person quote", "the Google price is for 2 adults and 2 kids, not a five-person quote");
-  const summaryPrice = (hotel) => { const w = weekendOf(hotel); return w?.any ? `${city.weekendHead(w)} <small>${esc(`family of 4, ${g18Sets.weekend.label}. ${city.weekendDetail(w)}. Google Hotels estimate, not a quote${hotel.google.cellNote ? `. ${hotel.google.cellNote}` : ""}`)}</small>` : `<strong class="no-price">No price shown</strong> <small>${w ? `Google listed no price on ${sanAntonioSeen}, not sold out.` : "Our weekend prices are now too close or past."}</small>`; };
+  const named = (name) => hotels.find((hotel) => hotel.shortName === name);
+  const priceOf = (name) => { const w = weekendOf(named(name)); return w?.any ? ` ${city.figure(w).replace("≈ ", "≈ ")}${w.both ? "" : ` (${city.oneNight(w)})`}` : ""; };
+  const carText = (hotel) => { const total = sanAntonioCarTotal(hotel, today); return total ? `≈ ${dollars(total)}` : ""; };
+  const summaryPrice = (hotel) => { const w = weekendOf(hotel); return w?.any ? `${city.weekendHead(w)} <small>${w.both ? `2 nights ≈ ${dollars(w.total)} · ` : ""}weekend estimate</small>` : `<strong class="no-price">No price shown</strong> <small>${w ? `none listed on ${sanAntonioSeen}, not sold out` : "our weekend dates are too close or past"}</small>`; };
   const hotelId = (index) => `san-antonio-hotel-${index + 1}`;
-  const lowestPrice = (hotel) => { const w = weekendOf(hotel); return w?.any ? w.average : Infinity; };
-  const byPrice = hotels.map((hotel, index) => ({ hotel, index })).sort((a, b) => lowestPrice(a.hotel) - lowestPrice(b.hotel));
-  const cards = byPrice.map(({ hotel, index }) => `          <details class="detail-card hotel-card" id="${hotelId(index)}">
+  // Both nights priced first, cheapest first; then one-night figures; then unpriced. An average and a single night are not ranked together.
+  const priceRank = (hotel) => { const w = weekendOf(hotel); return !w?.any ? [2, 0] : w.both ? [0, w.average] : [1, w.average]; };
+  const byPrice = hotels.map((hotel, index) => ({ hotel, index })).sort((a, b) => { const [x, y] = [priceRank(a.hotel), priceRank(b.hotel)]; return x[0] - y[0] || x[1] - y[1]; });
+  const poolLabel = lasVegasWinter(today) ? "Pool in winter" : "Pool";
+  const cards = byPrice.map(({ hotel, index }) => {
+    const basic = sanAntonioBasic(hotel), text = sanAntonioText(hotel), w = weekendOf(hotel), total = carText(hotel);
+    return `          <details class="detail-card hotel-card" id="${hotelId(index)}">
             <summary style="cursor: pointer;">
-              <span class="eyebrow" style="display: block;">${esc(hotel.category)}</span>
-              <strong class="hotel-card-title">${esc(hotel.name)}</strong>
-              <span style="display: block; margin-top: 6px;">${esc(hotel.area)}</span>
+              <span class="eyebrow" style="display: block;">${esc(hotel.area)}</span>
+              <h3 class="hotel-card-title">${esc(hotel.name)}</h3>
+              <span style="display: block; margin-top: 6px;">${esc(basic.tags)}</span>
               <span class="hotel-card-price">${summaryPrice(hotel)}</span>
             </summary>
             <dl class="hotel-facts">
-              <div><dt>Area</dt><dd>${esc(hotel.area)}</dd></div>
-              <div><dt>Weekend price (family of 4)</dt><dd>${city.priceCell(hotel, today)} <a href="#san-antonio-price-basis">Price basis</a></dd></div>
-              <div><dt>Maps</dt><dd><a href="${googleMapsUrl(hotel.mapQuery)}">Hotel map</a> · <a href="${googleMapsUrl(hotel.anchorQuery)}">${esc(hotel.anchorQuery)}</a></dd></div>
+              <div><dt>Room for 4</dt><dd>${esc(basic.room)}</dd></div>
+              <div><dt>Weekend price</dt><dd>${w?.any ? `<small>${esc(`Family of 4, ${g18Sets.weekend.label}. ${city.weekendDetail(w)}. Google Hotels estimate, not a quote.${hotel.google.tableNote ? ` ${hotel.google.tableNote}.` : ""}`)}</small> ${q18LiveLink(hotel)}` : city.noPrice(hotel, today)} · <a href="#san-antonio-price-basis">Price basis</a></dd></div>
+              <div><dt>Nightly hotel fee</dt><dd>${esc(sanAntonioFeeText(hotel))}</dd></div>
+              <div><dt>Parking a day</dt><dd>${esc(basic.parking)}</dd></div>
+              <div><dt>Breakfast</dt><dd>${esc(basic.breakfast)}</dd></div>
+              <div><dt>${poolLabel}</dt><dd>${esc(basic.pool)}</dd></div>${total ? `
+              <div class="hotel-fact-wide"><dt>2 nights with a car</dt><dd>${total} <small>Google price + ${basic.valet ? "valet" : "self parking"}${basic.fee === null ? "" : " + hotel fee if it is extra"}, before any tax${basic.feeText ? " or daily fee" : ""} not shown</small></dd></div>` : ""}
+              <div><dt>Map</dt><dd><a href="${googleMapsUrl(hotel.mapQuery)}">Open in Google Maps</a></dd></div>
             </dl>
-            <section><h4>Why compare it</h4><ul>${hotel.strengths.map((item) => `<li>${esc(item)}</li>`).join("")}</ul></section>
-            <section><h4>Room and family setup</h4><p>${esc(hotel.familySetup)}${hotel.roomSource ? ` <a href="${esc(hotel.roomSource[1])}">${esc(hotel.roomSource[0])}</a>.` : ""}</p></section>${hotel.operationalNotice ? `
-            <p><strong>Before planning room rest:</strong> ${esc(hotel.operationalNotice)} ${hotel.operationalSources.map(([label, url]) => `<a href="${esc(url)}">${esc(label)}</a>`).join("; ")}.</p>` : ""}
-            <p class="hotel-facts-date">${esc(sanAntonioFactsRead[hotel.name])}</p>
-            <section><h4>Themes in online reviews sampled July 2026</h4><p>${esc(hotel.reviewSignal)}</p></section>
-            <section><h4>Price context and key check</h4><p>${esc(priceHint(hotel))} ${esc(parentHint(hotel))}</p></section>
-          </details>`).join("\n");
+            <section><h4>Why compare it</h4><ul>${text.strengths.map((item) => `<li>${esc(item)}</li>`).join("")}</ul></section>${hotel.operationalNotice ? `
+            <p class="hotel-room-note"><strong>Building work:</strong> Travelocity lists work on the outside and some guest rooms from July 9, 2026 to March 31, 2027, in business hours. Marriott's notice (read September 22) says there may be daytime noise and limits on balconies. Planning naps? Ask about your exact room. ${hotel.operationalSources.map(([label, url]) => `<a href="${esc(url)}">${esc(label)}</a>`).join("; ")}.</p>` : ""}
+            <details class="hotel-more"><summary>Room details and what to ask</summary><p>${esc(text.familySetup)}</p><p>${esc(text.priceNote)} ${esc(text.parentCheck)}</p></details>
+            <details class="hotel-more"><summary>Themes in online reviews sampled July 2026</summary><p>${esc(hotel.reviewSignal)}</p></details>
+            <p class="hotel-facts-date">${esc(sanAntonioFactsRead[hotel.shortName])}</p>
+          </details>`;
+  }).join("\n");
 
-  // Table order: lowest observed family price first, unpriced hotels last; card anchors keep their record order.
-  const rows = byPrice.map(({ hotel, index }) => `              <tr>
-                <td><a href="#${hotelId(index)}">${esc(hotel.name).replaceAll("/", "/<wbr>")}</a></td>
-                <td>${city.priceCell(hotel, today)}</td>
-                <td>${esc(hotel.category)}</td>
-                <td>${esc(hotel.area)}</td>
-                <td>${esc(hotel.anchorQuery)}</td>
-                <td>${esc(hotel.comparisonCheck || hotel.parentCheck.split(",")[0])}.</td>
-              </tr>`).join("\n");
+  const rows = byPrice.map(({ hotel, index }) => {
+    const basic = sanAntonioBasic(hotel), total = carText(hotel);
+    const parking = basic.park === 0 ? "Free parking" : `${basic.valet ? "Valet" : "Parking"} $${Math.round(basic.park)} a day`;
+    return `              <tr>
+                <td><a href="#${hotelId(index)}">${esc(hotel.name.replace("San Antonio Marriott Rivercenter on the River Walk", "Marriott Rivercenter").replace(/ by Hilton San Antonio.*$| San Antonio Riverwalk$| San Antonio Hill Country Resort and Spa$| Resort and Villas$|Signia by Hilton (?=La Cantera)/g, "").replace("Hyatt Regency Hill", "Hyatt Hill"))}</a><small>${esc(hotel.area).replaceAll("/", "/<wbr>")}</small></td>
+                <td>${city.compactPriceCell(hotel, today)}<small>${esc(basic.fee === null ? basic.feeShort ?? "No nightly hotel fee found" : `Hotel fee: about $${Math.round(basic.fee)}`)}</small><small>${esc(parking)}</small>${basic.breakfast.startsWith("Free") ? "<small>Free breakfast</small>" : ""}${total ? `<small class="with-car">2 nights with car${basic.fee === null ? "" : " + fee"}: <b>${total}</b></small>` : ""}</td>
+                <td>${esc(basic.room)}<small class="chi-phone-parking"><b>Pool:</b> ${esc(basic.pool)}</small></td>
+                <td>${esc(basic.pool)}</td>
+              </tr>`;
+  }).join("\n");
+  const totals = hotels.map((hotel) => ({ hotel, total: sanAntonioCarTotal(hotel, today) })).filter((entry) => entry.total).sort((a, b) => a.total - b.total);
+  const [druryTotal, embassyTotal, jwTotal] = ["Drury", "Embassy Suites", "JW Marriott"].map((name) => carText(named(name)));
+  const glanceHotels = hotels.map((hotel) => carText(hotel) ? { ...hotel, glanceLowNote: `or ${carText(hotel)} with ${sanAntonioBasic(hotel).fee === null ? "valet parking" : "hotel fee and parking"}` } : hotel);
 
   const faqs = [
-    ["Which San Antonio family hotels have a lazy river?", "Hyatt Regency Hill Country, JW Marriott San Antonio Hill Country, and Hyatt Vacation Club at Wild Oak Ranch publish lazy-river or substantial water-complex features. Signia by Hilton La Cantera publishes five pools and a family slide instead. Confirm current operating schedules and access rules for the exact dates."],
-    ["Should a family stay on the River Walk or at a San Antonio resort?", "Choose a River Walk hotel when the Alamo, boat ride, Hemisfair, and compact Downtown days lead the trip. Choose a west or north resort when pools, SeaWorld, Six Flags, or a stay-put day matter more than repeated Downtown access. Map the first two days before deciding."],
-    ["Which San Antonio hotels include breakfast or a kitchen?", "Embassy Suites includes made-to-order breakfast and a two-room suite. Homewood and Home2 publish kitchens plus breakfast. Drury includes breakfast and an evening food service. Wild Oak villas publish full kitchens, while its studios differ. Confirm the exact room and current food schedule."],
-    ["Are these San Antonio hotel prices family-room quotes?", liveFour ? `No. The figures are Google Hotels listing prices per night for 2 adults and kids 5 and 8, ${g18Sets.weekend.label}, seen ${sanAntonioSeenLong}. Google does not show the room type or which taxes and fees are included, so treat them as estimates. Parking is usually extra. Compare the exact room, party, dates, fees and full stay total before booking.` : "No. No current family price is shown, so check live rates for your dates, room and kids' ages, and compare the full stay total before booking."]
+    ["What is the best family hotel in San Antonio?", `It depends on the trip. For a Downtown trip on a budget, look at Drury Plaza first: free breakfast, free evening food and an indoor pool${totals[0]?.hotel.shortName === "Drury" ? ", and the lowest 2-night total with a car of the hotels we could price" : ""}. Embassy Suites gives you two rooms. Homewood and Home2 have kitchens. For a water trip, JW Marriott has the biggest water park.`],
+    ["Which San Antonio hotel pools are open in winter?", "JW Marriott promotes its temperature-controlled water park for winter. Omni La Mansion says its heated pool is open year-round. Hotel Contessa says its rooftop pool is heated year-round, though Travelocity lists it as closed from December to March. Drury Plaza, Marriott Rivercenter and Wild Oak Ranch list indoor pools. We found no winter dates for the rest. Read December 8 to 16, 2026 (some from fall copies); ask the hotel before you book."],
+    ["Should a family stay on the River Walk or at a San Antonio resort?", "Stay on the River Walk if the Alamo, the boats and Hemisfair lead the trip; you can walk, but parking costs $43 to $65 a night. Stay at a resort if pools, SeaWorld or Six Flags lead it. You will drive to Downtown, and three of the four resorts cost about $500 a night or more on our sample weekend."],
+    ["Which San Antonio hotels include breakfast or a kitchen?", "Embassy Suites, Homewood, Home2 and Drury include breakfast. Homewood has full kitchens and Home2 has kitchenettes. Drury also serves free evening food. Wild Oak villas have full kitchens but no free breakfast."],
+    ["Do these nightly prices include hotel fees and taxes?", `${liveFour ? `Not necessarily. The figures are Google Hotels listing prices per night for 2 adults and kids 5 and 8, ${g18Sets.weekend.label}, seen ${sanAntonioSeenLong}. Google does not show the room type or which taxes and fees are included.` : "No current family price is shown on this page."} Seven of the twelve hotels list a nightly fee in dollars, about ${sanAntonioFeeRange}. Compare the full total for your dates before you book.`]
   ];
   const faqJson = {
     "@context": "https://schema.org",
@@ -2325,14 +2448,16 @@ function sanAntonioFamilyHotelPage(today = q18Today) {
     "@context": "https://schema.org",
     "@type": "ItemList",
     name: "San Antonio family hotel options",
-    itemListElement: hotels.map((hotel, index) => ({ "@type": "ListItem", position: index + 1, name: hotel.name, description: (() => { const w = weekendOf(hotel); return `${hotel.category}; ${w?.any ? `Google Hotels listing ${city.figure(w)} per night${w.both ? "" : `, ${city.oneNight(w)}`} for ${q18Party} (${g18Sets.weekend.label}), seen ${sanAntonioSeenLong}; estimate, not a quote` : "no current family-of-4 price shown; check live rate"}`; })() }))
+    itemListElement: hotels.map((hotel, index) => ({ "@type": "ListItem", position: index + 1, name: hotel.name, description: (() => { const w = weekendOf(hotel); return `${sanAntonioBasic(hotel).tags.replaceAll(" · ", ", ")}; ${w?.any ? `Google Hotels listing ${city.figure(w)} per night${w.both ? "" : `, ${city.oneNight(w)}`} for ${q18Party} (${g18Sets.weekend.label}), seen ${sanAntonioSeenLong}; estimate, not a quote` : "no current family-of-4 price shown; check live rate"}`; })() }))
   };
 
-  const holidayTables = [city.holidayTable(hotels, "christmas", "Christmas weekend, Dec 25–27, 2026", "Fri Dec 25", "Sat Dec 26", today), city.holidayTable(hotels, "newYear", "New Year's weekend, Jan 1–3, 2027", "Fri Jan 1", "Sat Jan 2", today)].join("");
+  const holidayTables = [city.holidayTable(hotels, "christmas", "Christmas weekend, Dec 25–27, 2026", "Fri Dec 25", "Sat Dec 26", today, true), city.holidayTable(hotels, "newYear", "New Year's weekend, Jan 1–3, 2027", "Fri Jan 1", "Sat Jan 2", today, true)].join("");
   const holiday = holidayTables ? `      <section id="san-antonio-holiday-prices" class="container page-section" style="scroll-margin-top: 80px">
-        <div class="section-heading"><p class="eyebrow">Holiday prices</p><h2>${holidayList.join(" and ")} weekend${holidayList.length > 1 ? "s" : ""}</h2></div>
-        <p class="hotel-holiday-note">One night, family of 4 (${esc(q18Party)}). Google Hotels, seen ${sanAntonioSeen}: estimates, not quotes. Prices and rooms change fast; check live.</p>
-${holidayTables}        <details class="hotel-more"><summary>Reading these tables</summary><p>Two figures in a cell mean two searches differed. &quot;No price&quot; means none was shown on ${sanAntonioSeen}, not sold out.</p></details>
+        <div class="section-heading"><p class="eyebrow">Holiday prices</p><h2>${holidayList.join(" and ").replace("New Year", "New Year")} weekend${holidayList.length > 1 ? "s" : ""}</h2></div>
+        <p class="hotel-holiday-note">One night, family of 4 (${esc(q18Party)}). Google Hotels, seen ${sanAntonioSeen}: estimates, not quotes. Open a weekend for each hotel; prices change fast, so check live.</p>
+        <div class="detail-card-grid hotel-card-grid" style="grid-template-columns: 1fr;">
+${holidayTables}        </div>
+        <details class="hotel-more"><summary>Reading these tables</summary><p>Two figures in a cell mean two searches differed. &quot;No price&quot; means none was shown on ${sanAntonioSeen}, not sold out.</p></details>
       </section>
 ` : "";
 
@@ -2342,14 +2467,14 @@ ${holidayTables}        <details class="hotel-more"><summary>Reading these table
           <p class="eyebrow">San Antonio, Texas · family hotels</p>
           <h1>San Antonio Family Hotels</h1>
           ${contributorCredit()}
-          <p>${esc(liveFour ? `12 hotels for a family of 4, with weekend${holidayList.length ? " and holiday" : ""} prices` : "12 hotels for a family of 4")}: pick by River Walk, kitchen, breakfast or water park.</p>
+          <p>${esc(liveFour ? `12 hotels for a family of 4, with weekend${holidayList.length ? " and holiday" : ""} prices` : "12 hotels for a family of 4")}. <a href="#san-antonio-room-fit">Party of 5 or more? Rooms that fit</a>.</p>
         </div>
       </section>
-${city.glance(hotels, [
+${city.glance(glanceHotels, [
     { label: "Downtown hotels with free breakfast, some with kitchens", names: ["Embassy Suites by Hilton San Antonio Riverwalk Downtown", "Homewood Suites by Hilton San Antonio-Riverwalk/Downtown", "Home2 Suites by Hilton San Antonio Riverwalk", "Drury Plaza Hotel San Antonio Riverwalk"] },
-    { label: "Classic River Walk hotels", names: ["Hyatt Regency San Antonio Riverwalk", "Omni La Mansion del Rio", "Hotel Contessa", "San Antonio Marriott Rivercenter on the River Walk"] },
-    { label: "Vacation-club resort outside Downtown", names: ["Hyatt Vacation Club at Wild Oak Ranch"] },
-    { label: "Resorts outside Downtown with pools, slides or water parks", names: ["Signia by Hilton La Cantera Resort and Spa", "Hyatt Regency Hill Country Resort and Villas", "JW Marriott San Antonio Hill Country Resort and Spa"] }
+    { label: "classic River Walk hotels", names: ["Hyatt Regency San Antonio Riverwalk", "Omni La Mansion del Rio", "Hotel Contessa", "San Antonio Marriott Rivercenter on the River Walk"] },
+    { label: "vacation-club resort near SeaWorld", names: ["Hyatt Vacation Club at Wild Oak Ranch"] },
+    { label: "resorts with pools, slides or water parks", names: ["Signia by Hilton La Cantera Resort and Spa", "Hyatt Regency Hill Country Resort and Villas", "JW Marriott San Antonio Hill Country Resort and Spa"] }
   ], today)}
       <section class="container media-section hero-photo-section">
         <figure class="licensed-photo hero-photo">
@@ -2357,59 +2482,41 @@ ${city.glance(hotels, [
           <figcaption>Inside the Hyatt Regency San Antonio Riverwalk, one of the 12 hotels below, July 2017 (an older photo; not a room). Photo: Phil Roeder via <a href="https://commons.wikimedia.org/wiki/File:Hyatt_Regency_(35877874016).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Resized and cropped.</figcaption>
         </figure>
       </section>
-      <section id="san-antonio-hotel-answer" class="container answer-box" aria-label="Short answer">
-        <div>
-          <p class="pick-heading"><strong>Downtown, start with</strong></p>
-          <ul>
-            <li><strong>Embassy Suites${priceOf("Embassy Suites")}</strong> two rooms, breakfast</li>
-            <li><strong>Homewood${priceOf("Homewood")}</strong> kitchen, breakfast</li>
-            <li><strong>Home2${priceOf("Home2")}</strong> kitchen, breakfast</li>
-            <li><strong>Drury${priceOf("Drury")}</strong> included food</li>
-          </ul>
-        </div>
-        <div>
-          <p class="pick-heading"><strong>Water is the trip</strong></p>
-          <ul>
-            <li><strong>La Cantera${priceOf("La Cantera")}</strong> pools and slide</li>
-            <li><strong>JW Marriott${priceOf("JW Marriott")}</strong> water complex</li>
-            <li><strong>Hyatt Hill Country${priceOf("Hyatt Hill Country")}</strong> water park</li>
-            <li><strong>Wild Oak${priceOf("Wild Oak")}</strong> vacation club; sales offers possible</li>
-          </ul>
-        </div>
-        <p class="sa-answer-note">Winter visit: confirm which pools and slides are open before paying for a water resort.</p>
-        <p><a class="text-link" href="./san-antonio-with-kids.html">Compare San Antonio stay areas before choosing a property</a></p>
+      <section id="san-antonio-hotel-answer" class="container answer-box price-answer" aria-label="Short answer">
+        <p class="pick-heading"><strong>Pick by what you need</strong>${liveFour ? " (family of 4, a night, Jan 22–24)" : ""}</p>
+        <ul class="pick-list">
+          <li><span class="pick-chip">${totals[0]?.hotel.shortName === "Drury" ? "Start here" : "Free food"}</span> <span>Drury Plaza${priceOf("Drury")}: free breakfast and evening food, indoor pool, lowest valet price of our Downtown hotels. The catch: reviews mention slow, crowded elevators</span></li>
+          <li><span class="pick-chip">Two rooms</span> <span>Embassy Suites${priceOf("Embassy Suites")}: every room is a two-room suite, free breakfast</span></li>
+          <li><span class="pick-chip">A kitchen</span> <span>Homewood${priceOf("Homewood")} or Home2${priceOf("Home2")}: free breakfast too</span></li>
+          <li><span class="pick-chip">Water is the trip</span> <span>JW Marriott${priceOf("JW Marriott")}: biggest water park, promoted for winter. La Cantera${priceOf("La Cantera")}: near Six Flags; ask which pools are open</span></li>
+          <li id="san-antonio-room-fit"><span class="pick-chip">5 or more</span> <span>Home2 studios or Embassy two-queen suites (6), or a two-bedroom villa at Wild Oak (8)</span></li>
+        </ul>
+        <p class="price-basis"><strong>Main catch:</strong> Downtown, parking is $43–$65 a night. Seven of the 12 also list a nightly hotel fee, about ${sanAntonioFeeRange}; Google may not include it.</p>${druryTotal && embassyTotal && jwTotal ? `
+        <p class="price-basis"><strong>2 nights with a car:</strong> Drury ${druryTotal}, Embassy Suites ${embassyTotal}, JW Marriott ${jwTotal} (if its hotel fee is extra). Estimates, before any tax not shown.</p>` : ""}
+        <p class="price-basis">Not sure where to base? <a href="./san-antonio-with-kids.html">Compare San Antonio areas</a>.</p>
       </section>
       <section class="container trust-panel" aria-label="Information freshness">
-        <p><strong>Official hotel pages:</strong> 9 of 12 read Oct 23–Dec 8; each card dates its own. <strong>Online-review sample:</strong> July 26, 2026 (older, not re-read). ${liveFour ? `<strong>Google family prices seen:</strong> ${sanAntonioSeenLong}.` : "No current family price shown."}</p>
+        <p><strong>Rooms, fees and pools checked:</strong> December 16, 2026 (some from fall copies; each card says which). <strong>Online-review themes sampled:</strong> July 2026. ${liveFour ? `<strong>Google family prices seen:</strong> ${sanAntonioSeenLong}.` : "No current family price shown."}</p>
       </section>
       <section id="hotel-comparison" class="band" data-glance-first>
         <div class="container">
           <div class="section-heading"><p class="eyebrow">Comparison</p><h2>Quick hotel comparison</h2></div>
-          <p class="sa-table-basis">${liveFour ? `Cheapest first. Google Hotels per night, ${esc(g18Sets.weekend.label)}, 2 adults + kids 5 and 8, seen ${sanAntonioSeen}. Estimates, not quotes.` : "No current family price shown: check live rates."} <a href="#san-antonio-price-basis">Price basis</a>. <span class="sa-swipe">Swipe the table for more.</span></p>
-          <div class="comparison-scroll teen-comparison" role="region" aria-label="San Antonio hotel comparison" tabindex="0">
-            <table class="comparison-table hotel-comparison">
-              <thead><tr><th>Hotel</th><th>Weekend price (family of 4)</th><th>Best starting point for</th><th>Area</th><th>Nearby family anchor</th><th>Most important check</th></tr></thead>
+          <p class="review-label">${liveFour ? `Cheapest first where both nights were priced. Google Hotels per night, ${esc(g18Sets.weekend.label)}, 2 adults + kids 5 and 8, seen ${sanAntonioSeen}. Estimates, not quotes.` : "No current family price shown: check live rates."} <a href="#san-antonio-price-basis">Price basis</a> · <a href="#san-antonio-hotel-cards">Each hotel's details</a>.</p>
+          <div class="comparison-scroll" role="region" aria-label="San Antonio hotel comparison" tabindex="0">
+            <table class="comparison-table hotel-comparison nyc-compare chi-compare">
+              <thead><tr><th>Hotel</th><th>Weekend price (family of 4)</th><th>Room for 4</th><th>${poolLabel}</th></tr></thead>
               <tbody>
 ${rows}
               </tbody>
             </table>
           </div>
+          <p class="review-label chi-table-note">${liveFour ? "Google does not name the room it priced, so the room shown may cost more. " : ""}Fees, parking and room sizes come from hotel pages and Travelocity; tax may be extra. ${liveFour ? `"With car + fee" counts the fee as extra; if Google already included it, you pay less. ` : ""}Sources and dates are in each hotel card.</p>
           <details id="san-antonio-price-basis" style="scroll-margin-top: 80px"><summary>Full price basis</summary><p>${esc(sanAntonioPriceBasis)}</p></details>
         </div>
       </section>
-${holiday}      <section class="container page-section rank-ready-section">
-        <div class="section-heading"><p class="eyebrow">Trip-style starts</p><h2>Pick the closest version of your trip</h2></div>
-        <div class="quick-pick-grid hotel-pick-grid">
-          <article class="quick-pick"><span>Water-resort vacation</span><strong>Hyatt Hill Country, JW Marriott, or La Cantera</strong><p>Compare the current water features, room occupancy, distance from the rest of the itinerary, parking, and full price.</p></article>
-          <article class="quick-pick"><span>Villa, kitchen, and lazy river</span><strong>Wild Oak Ranch</strong><p>Choose the exact studio or villa and understand the vacation-club context before treating it as a normal resort booking.</p></article>
-          <article class="quick-pick"><span>Two rooms plus breakfast</span><strong>Embassy Suites</strong><p>Start here when Downtown access, a door between sleep zones, and made-to-order breakfast solve the main family constraints.</p></article>
-          <article class="quick-pick"><span>Kitchen or larger-family studio</span><strong>Homewood or Home2</strong><p>Choose Homewood for clearer one-bedroom options; compare Home2 when a two-queen studio for up to six is the target setup.</p></article>
-          <article class="quick-pick"><span>Included-food value</span><strong>Drury Plaza</strong><p>Breakfast and evening food can reduce trip friction; count elevator crowds, parking, and the exact room against that value.</p></article>
-          <article class="quick-pick"><span>Classic Downtown trip</span><strong>Contessa, Hyatt Regency, Marriott Rivercenter, or Omni</strong><p>Compare suite space, indoor-pool access, River Walk location, event noise, and parking rather than treating central hotels as interchangeable.</p></article>
-        </div>
-      </section>
-      <section class="container page-section">
-        <div class="section-heading"><p class="eyebrow">Hotel cards</p><h2>12 options: open a hotel for rooms, reviews and checks</h2></div>
+${holiday}      <section id="san-antonio-hotel-cards" class="container page-section" style="scroll-margin-top: 80px">
+        <div class="section-heading"><p class="eyebrow">Hotel cards</p><h2>All 12 hotels: rooms, fees, pools and reviews</h2></div>
+        <p>${liveFour ? `Weekend prices: family of 4 (${esc(q18Party)}), ${esc(g18Sets.weekend.label)}, Google Hotels, seen ${sanAntonioSeen}; estimates, not quotes. Lowest weekend price first.` : "Open a hotel for its room, fees and what to ask."}</p>
         <div class="detail-card-grid hotel-card-grid" style="grid-template-columns: 1fr;">
 ${cards}
         </div>
@@ -2417,18 +2524,27 @@ ${cards}
       <section class="container page-section">
         <div class="section-heading"><p class="eyebrow">Common questions</p><h2>San Antonio family hotel FAQ</h2></div>
         <div class="card-grid">
-${faqs.map(([question, answer]) => `          <article class="activity-card faq-card"><h3>${esc(question)}</h3><p>${esc(answer)}</p></article>`).join("\n")}
+${faqs.map(([question, answer]) => `          <details class="detail-card hotel-card faq-card"><summary><h3 class="hotel-card-title">${esc(question)}</h3></summary><p>${esc(answer)}</p></details>`).join("\n")}
         </div>
       </section>
       <section class="container page-section source-section">
         <div class="section-heading"><p class="eyebrow">Sources checked</p><h2>How the hotel information was checked</h2></div>
-        <p>Room and amenity facts come from official property pages. Online-review notes paraphrase a small directional sample from public booking and review pages. Family labeling was strong for some properties and thin for others, so the notes identify recurring themes and conflicts rather than claiming parent consensus. Prices are Google Hotels listing prices through DataForSEO, not live booking quotes.</p>
+        <p>On December 16, 2026 we read each hotel's Travelocity listing, plus pages from JW Marriott, La Cantera, Wild Oak, Contessa and Omni. Some listings came back as saved copies from fall. Each card gives its dates.</p>
+        <details class="detail-card hotel-card"><summary><strong class="hotel-card-title">Method and all sources</strong></summary>
+        <ul>
+          <li>Room sizes and how many people a room sleeps come from Travelocity, a booking site, except at Wild Oak (the resort's own page). Its fee lists may be incomplete.</li>
+          <li>Parking uses the hotel's own price where it posts one: Embassy Suites, Homewood, Home2, Drury, Contessa, Omni and Marriott Rivercenter.</li>
+          <li>"None found" for a hotel fee means neither source listed a nightly dollar amount. Travelocity lists small percentage fees at some hotels; they are in the cards and not in our totals.</li>
+${liveFour ? `          <li>"2 nights with a car" adds two days of the cheapest parking listed and two nights of the hotel fee to Google's price.</li>
+` : ""}          <li>Hyatt's own pages block automated reading, so facts for the two Hyatt Regency hotels come mostly from Travelocity.</li>
+          <li>Reviews paraphrase a small sample from public Expedia and Booking.com pages checked July 26, 2026. They are not representative ratings or firsthand stays.</li>
+          <li>${liveFour ? "Nightly prices are Google Hotels listing prices for a family of 4 on dated nights, not booking quotes; each one comes off this page a week before its date." : `No current family price is shown: the Google Hotels prices seen ${sanAntonioSeenLong} were for dates now less than a week away or past.`}</li>
+        </ul>
         <ul class="source-list">
 ${sanAntonioHotelSources.map(([label, href]) => `          <li><a href="${esc(href)}">${esc(label)}</a></li>`).join("\n")}
           <li><a href="https://commons.wikimedia.org/wiki/File:Hyatt_Regency_(35877874016).jpg">Hyatt Regency atrium photo source</a> by Phil Roeder; <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0 license</a>.</li>
-          <li>Official pages: Wild Oak, Home2, Drury, Contessa and Marriott Rivercenter re-read December 8, 2026; Embassy Suites, Homewood, La Cantera and JW Marriott read from stored copies dated October 23 to December 1, 2026; both Hyatt Regency hotels and Omni keep their September 5, 2026 read.</li>
-          <li>Public Expedia and Booking.com review pages checked July 26, 2026; exact URLs, candidate decisions, sample freshness, conflicts and limits are kept in our research records.</li>
         </ul>
+        </details>
       </section>
       <script type="application/ld+json">${JSON.stringify(itemListJson)}</script>
       <script type="application/ld+json">${JSON.stringify(faqJson)}</script>
@@ -2436,7 +2552,7 @@ ${sanAntonioHotelSources.map(([label, href]) => `          <li><a href="${esc(hr
 
   return pageShell({
     title: "Top Family Hotels in San Antonio: 12 Options by Trip Style",
-    description: "Compare 12 San Antonio family hotels by nightly price for a family of 4, pools and lazy rivers, room setup, breakfast or kitchens and online-review themes.",
+    description: "Compare 12 San Antonio family hotels: weekend price for a family of 4, the room that fits 4, hotel fees, parking, free breakfast and winter pools.",
     canonical: "where-to-stay/san-antonio-family-hotels.html",
     nav: [["./san-antonio-with-kids.html", "Where to stay"], ["../things-to-do/san-antonio-with-kids.html", "Things to do"], ["../family-itinerary/san-antonio-with-kids.html", "Itinerary"]],
     body
@@ -2973,6 +3089,7 @@ ${newYorkCityHotelSources.map(([label, href]) => `          <li><a href="${esc(h
     lasVegasFamilyHotelPage,
     lasVegasFact: lvFact,
     lasVegasBasics,
+    sanAntonioBasics,
     lasVegasHotelComparisonCsv,
     chicagoFamilyHotelPage,
     chicagoHotelComparisonCsv,

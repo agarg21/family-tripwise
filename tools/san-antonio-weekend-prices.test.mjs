@@ -41,10 +41,12 @@ test("committed page says no Tuesday, leads with the weekend and never says sold
 });
 
 test("the comparison table is cheapest first", () => {
-  const table = html("2026-11-21").match(/<table class="comparison-table hotel-comparison">[\s\S]*?<\/table>/)[0];
+  const table = html("2026-11-21").match(/<table class="comparison-table hotel-comparison[^"]*">[\s\S]*?<\/table>/)[0];
   const averages = [...table.matchAll(/<td><strong>(?:≈ )?\$([\d,]+) a night/g)].map((match) => Number(match[1].replace(",", "")));
   assert.equal(averages.length, 12);
-  assert.deepEqual(averages, [...averages].sort((a, b) => a - b));
+  // Both-night averages rank first; Wild Oak's Friday-only figure comes last.
+  assert.deepEqual(averages.slice(0, -1), averages.slice(0, -1).sort((a, b) => a - b));
+  assert.equal(averages.at(-1), 281);
 });
 
 test("holiday tables and the weekend leave a week before arrival", () => {
@@ -59,7 +61,7 @@ test("every holiday cell, and every also figure, comes from its own night in the
   // A fixed build date, so this keeps working after the tables leave the live page.
   const norm = (text) => text.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   const section = html("2026-11-21").match(/<section id="san-antonio-holiday-prices"[\s\S]*?<\/section>/)[0];
-  const tables = section.split("<h3>").slice(1);
+  const tables = section.split('<h3 class="hotel-card-title">').slice(1);
   assert.equal(tables.length, 2);
   const nights = [["2026-12-25", "2026-12-26"], ["2027-01-01", "2027-01-02"]];
   const money = (cell) => [...cell.matchAll(/\$([\d,]+)/g)].map((match) => Number(match[1].replace(",", ""))).sort((a, b) => a - b);
