@@ -48,10 +48,12 @@ test("existing CSV is secondary, with historical scope explicit and no new expor
   assert.equal(read("site/downloads/new-york-city-family-hotels.csv"), createFamilyHotelPages({}).newYorkCityHotelComparisonCsv());
 });
 
-test("Q17b: the withdrawn October 11 samples for the passed November 8-13 stay are gone, room checks stay", () => {
+test("Q17b: the withdrawn October 11 samples for the passed November 8-13 stay are gone; older room checks are replaced", () => {
   for (const id of ["dated-family-budgets", "beacon-suite-budget-rest", "radio-city-dated-price", "tryp-family-budget"]) assert.doesNotMatch(html, new RegExp(`id="${id}"`));
-  assert.doesNotMatch(html, /November 8|Nov 8|12,718|4,251|3,154|2,543|2,544|\$631|850\.23|630\.87|\$250|\$30\.00/);
-  assert.equal((html.match(/<p class="hotel-room-note">Room check, October 11, 2026 \(older\):<\/p><ul><li>/g) || []).length, 3);
-  assert.match(html, /two-child limit|allows up to two children/);
-  assert.match(html, /Google listings may not, so check current fees/);
+  assert.doesNotMatch(html, /November 8|Nov 8|12,718|4,251|3,154|2,543|2,544|\$631|850\.23|630\.87|\$30\.00/);
+  // $250 may return only as the two deposits read on Travelocity (docs/research/nyc-hotel-rooms-fees-2026-12-15.md).
+  assert.doesNotMatch(html.replaceAll("a $250 deposit per stay", "").replaceAll("a deposit of $250 a night", ""), /\$250/);
+  assert.doesNotMatch(html, /class="hotel-room-note"/);
+  assert.match(html, /up to eight with at most two children/);
+  assert.match(html, /Google may not include it/);
 });

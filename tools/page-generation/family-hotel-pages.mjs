@@ -2283,8 +2283,8 @@ const newYorkCityFamilyHotels = [
     area: "Upper West Side",
     priceRange: "Check live rate",
     twoAdultSample: "$331",
-    strengths: ["Every published studio and suite has a fully equipped kitchenette", "One- and two-bedroom layouts create clearer options for sleep separation and larger families"],
-    familySetup: "Official inventory includes two-double studios, one-bedroom suites, and an 800-square-foot two-bedroom suite. Occupancy differs by category, so choose the named layout rather than assuming every room works for the same family. The hotel says it charges no facility or resort fees.",
+    strengths: ["Every published studio and suite has a fully equipped kitchenette", "One- and two-bedroom suites let kids sleep in a separate room"],
+    familySetup: "Travelocity lists the two-double studios for 3 people, so a family of 4 needs a one-bedroom suite (about 600 to 635 square feet). The two-bedroom suite, about 800 square feet, has a king, two doubles, a queen sofa bed and two bathrooms: Travelocity says it sleeps 6, while the hotel says up to eight with at most two children. The hotel says it charges no facility or resort fees. Travelocity shows weekday lobby work planned until November 23, 2027.",
     reviewSignal: "The inspected sample favored the Upper West Side location, staff, kitchen usefulness, room size, and park or transit access. It also surfaced dated bathrooms or kitchenettes, occasional maintenance issues, and weaker value on expensive dates.",
     priceNote: "A standard-room sample checked July 25, 2026 showed about $331 for one room and one night; one- and two-bedroom suites were not priced on the same basis.",
     parentCheck: "Confirm the exact suite, registered occupancy, sofa-bed use, kitchen equipment, recent condition, and final total.",
@@ -2299,8 +2299,8 @@ const newYorkCityFamilyHotels = [
     area: "Midtown South",
     priceRange: "Check live rate",
     twoAdultSample: "$226",
-    strengths: ["In-suite kitchens and free hot breakfast reduce two recurring family logistics", "Hilton lists connecting rooms and cribs"],
-    familySetup: "Many rooms are studios rather than true one-bedroom suites. Confirm beds, registered occupancy, and whether a door between sleep and living space matters for the trip.",
+    strengths: ["In-suite kitchens and free breakfast cut two daily costs", "Hilton lists connecting rooms and cribs"],
+    familySetup: "The two-queen room is a studio of about 310 square feet, so parents and kids share one room. Only the one-bedroom suite (about 484 square feet) has a separate bedroom, with one king and a sofa bed. A larger two-queen room with a sofa bed is listed for 5. Hilton says breakfast is hot; Travelocity says it is on-the-go. Travelocity also lists a deposit of $50 a night.",
     reviewSignal: "The inspected sample favored breakfast, staff, kitchen supplies, cleanliness, location, and practical room setup. Breakfast quality varied, and exact room size or separation still mattered.",
     priceNote: "A sample checked July 25, 2026 showed about $226 for one room and one night; two-queen and one-bedroom categories were not priced on the same basis.",
     parentCheck: "Confirm studio versus one-bedroom layout, beds, occupancy, breakfast setup, kitchen equipment, and final total.",
@@ -2315,8 +2315,8 @@ const newYorkCityFamilyHotels = [
     area: "Central Park South / Columbus Circle",
     priceRange: "Check live rate",
     twoAdultSample: "$227",
-    strengths: ["Marriott shows two-double studios; it does not state how many each sleeps, so confirm for your party", "Kitchenettes, free hot breakfast, on-site laundry, and skyline views can simplify a short or longer stay"],
-    familySetup: "Marriott lists all suites and kitchenettes with appliances, cookware, and utensils. July reviews conflict with generic kitchenette wording about whether every room has a stovetop, so verify the exact equipment.",
+    strengths: ["Two-double studios are listed for 4 people", "Kitchenettes, free hot breakfast, on-site laundry, and skyline views can simplify a short or longer stay"],
+    familySetup: "Studios with two doubles are listed for 4 people in about 230 square feet, which is tight. Marriott lists kitchenettes with appliances, cookware and utensils; Travelocity lists a refrigerator, microwave and dishwasher but no stovetop, so ask if you plan to cook. Travelocity says cribs are free and rollaways are not available.",
     reviewSignal: "The inspected sample favored views, breakfast, location, staff, and cleanliness. Small rooms and inconsistent kitchen equipment were the main conflicts.",
     priceNote: "A sample checked July 25, 2026 showed about $227 for one room and one night; two-double and view categories were not priced on the same basis.",
     parentCheck: "Confirm exact beds and occupancy, room size, actual kitchenette equipment, breakfast timing, and final total.",
@@ -2336,7 +2336,7 @@ const newYorkCityFamilyHotels = [
     priceRange: "Check live rate",
     twoAdultSample: "$190",
     strengths: ["The published two-bedroom has one queen, two twins, a sofa bed, and a kitchenette", "Official capacity is five guests plus one child age 12 or under"],
-    familySetup: "The two-bedroom is about 470 square feet with a dining area and daily housekeeping. It is an older practical apartment-hotel product, not a full-service resort.",
+    familySetup: "The two-bedroom is about 470 square feet with a dining area and daily housekeeping. The hotel takes five guests plus one child age 12 or under there; Travelocity lists it for 5. On October 11 the booking engine showed other beds (a queen, two doubles and a sofa bed), so confirm. Two-double studios are listed for only 2 people. Travelocity lists no cribs, no rollaways and a $250 deposit per stay; ask if it is refundable. It is an older practical apartment-hotel, not a full-service resort.",
     reviewSignal: "The inspected sample favored location, kitchenette, staff, practicality, and value. Dated condition and room-level cleanliness variation were the main conflicts.",
     priceNote: "A studio sample checked July 25, 2026 showed about $190 for one room and one night; the two-bedroom family layout was not priced on the same basis.",
     parentCheck: "Confirm two-bedroom availability and occupancy, bed setup, kitchen equipment, elevator or room placement, and final total.",
@@ -2346,16 +2346,16 @@ const newYorkCityFamilyHotels = [
     name: "Embassy Suites by Hilton New York Manhattan Times Square",
     shortName: "Embassy Suites",
     google: { prefix: "nyc-embassy", title: "Embassy Suites by Hilton New York Manhattan Times Square", acrossSearches: true },
-    priceAsk: "view, terrace and sofa-bed rooms",
+    priceAsk: "sofa-bed rooms or two connecting rooms",
     category: "Breakfast start for a family of three",
     area: "Bryant Park / Herald Square",
     priceRange: "Check live rate",
     twoAdultSample: "$221",
-    strengths: ["Breakfast and an evening reception are included", "King-plus-sofa-bed studios can work for a compact family-of-three setup"],
-    familySetup: "Do not assume the classic Embassy Suites two-room layout: the July 25 inventory was dominated by king rooms and king-plus-sofa-bed studios around 277-320 square feet. Hilton lists cribs among the amenities, while Expedia's public policy says cribs and rollaways are unavailable; treat the crib as a request that needs direct confirmation.",
+    strengths: ["Breakfast and an evening reception are included", "King rooms with a sofa bed are listed for up to 3 people"],
+    familySetup: "Do not assume the classic Embassy Suites two-room layout. Travelocity lists only king rooms, some with a sofa bed, of about 277 to 331 square feet for 2 or 3 people, and none for 4. Hilton lists connecting rooms, so ask about two linked rooms. Hilton lists cribs among the amenities, but Travelocity says cribs are not available, so ask about that too. Hilton says the nightly fee includes a $30 food and drink credit a day.",
     reviewSignal: "The inspected sample favored breakfast, evening snacks, location, staff, and some quiet-room experiences. Compact rooms, firm beds, the non-suite layout, parking confusion, and a mandatory nightly charge appeared as conflicts.",
     priceNote: "A sample checked July 25, 2026 showed about $221 for one room and one night; view, terrace, and sofa-bed categories were not priced on the same basis.",
-    parentCheck: "Confirm exact room layout and occupancy, sofa bed, the crib-source conflict and rollaway policy, mandatory charge, and final total.",
+    parentCheck: "Confirm how many people the exact room allows, whether two rooms can connect, the crib, the nightly fee, and final total.",
     mapQuery: "Embassy Suites New York Manhattan Times Square"
   },
   {
@@ -2367,11 +2367,11 @@ const newYorkCityFamilyHotels = [
     area: "Penn Station / Midtown West",
     priceRange: "Check live rate",
     twoAdultSample: "$205",
-    strengths: ["Wyndham publishes family rooms with bunk beds", "In July, a premium family room was listed with two large beds, a bunk bed, and a sofa bed (July said doubles, the Oct 11 check said queens; confirm)"],
-    familySetup: "The family room is the reason to compare this property; a standard room is not equivalent. In July, inventory listed capacity up to eight, but the registered occupancy and every sleeping surface still need confirmation.",
+    strengths: ["The Family Room is listed with two queens, a twin bunk bed and a twin sofa bed", "Every room has a mini-refrigerator and microwave"],
+    familySetup: "The Family Room is listed for 8 people in about 301 to 333 square feet, so it is tight; a standard two-queen room is about 258 square feet. Listings have disagreed on its beds, and an October 11 check showed one bathroom, so confirm both. Wyndham lists a mini-refrigerator and microwave in every room, and no stove. Travelocity lists cribs and rollaways at $30 each a day, and says the nightly fee covers the gym, coffee, bottled water and phone calls.",
     reviewSignal: "The inspected sample favored family-room capacity, room size, Penn Station access, and value. It also surfaced inconsistent cleanliness, shower control, sofa-bed comfort, breakfast, rooftop availability, and room condition.",
     priceNote: "A standard-room sample checked July 25, 2026 showed about $205 for one room and one night. A sampled guest review reported about $654 on another date; that anecdote is not a comparable family-room quote.",
-    parentCheck: "Confirm the exact family room and occupancy, every sleeping surface, current rooftop status, bathroom condition, and final total.",
+    parentCheck: "Confirm the exact family room and occupancy, its beds, rooftop status, bathroom condition, and final total.",
     mapQuery: "TRYP by Wyndham New York City Times Square Midtown"
   },
   {
@@ -2384,7 +2384,7 @@ const newYorkCityFamilyHotels = [
     priceRange: "Check live rate",
     twoAdultSample: "$352",
     strengths: ["One-bedroom suites are 550-600 square feet with separate living and dining areas", "Suites have a wet bar with mini-refrigerator, coffee maker and microwave; all but 10 of the 154 suites have a balcony"],
-    familySetup: "Two-bedroom suites add a sofa bed and two bathrooms. Confirm the exact suite because wet bar, balcony, bed count, and privacy differ by category.",
+    familySetup: "One-bedroom suites sleep 4 with two doubles, or a king and a sofa bed; the two-bedroom suite has two bathrooms and is listed for 5. Wet bar, balcony and beds differ by suite. The hotel says cribs are free, subject to availability, and children 17 and under do not pay extra. Travelocity lists a deposit of $300 a night.",
     reviewSignal: "The inspected sample favored suite space, kitchenettes, balconies, staff, cleanliness, and Midtown East location. It contained few negative reports, so exact view, balcony, layout, and price remain more important unknowns than a broad negative theme.",
     priceNote: "A standard-room sample checked July 25, 2026 showed about $352 for one room and one night; one- and two-bedroom suites were not priced on the same basis.",
     parentCheck: "Confirm the exact suite plan, sofa bed, balcony, wet bar equipment, registered occupancy, and final total.",
@@ -2399,8 +2399,8 @@ const newYorkCityFamilyHotels = [
     area: "Times Square",
     priceRange: "Check live rate",
     twoAdultSample: "$375",
-    strengths: ["Two-double rooms put Broadway and Times Square at the door", "Published Family Connector layouts combine a king room, a two-double room, and a sofa bed"],
-    familySetup: "The connector is a different product, priced separately from a standard room. Cribs are requestable; rollaways are not available, and two double beds may feel small for older children.",
+    strengths: ["Two-double rooms put Broadway and Times Square at the door", "The Family Connector links two rooms and sleeps 7"],
+    familySetup: "The standard room has two doubles in about 385 square feet, which may feel small for older children. The Family Connector is a different product, priced separately: two linked rooms with a king, two doubles and a sofa bed. Marriott's page also listed parking at $90 for cars and $100 for SUVs on November 5, so ask which rate applies. Travelocity says cribs are free and rollaways are not available.",
     reviewSignal: "The inspected sample favored location, room cleanliness and space, staff, and theater convenience. Smaller double beds, breakfast cost, the mandatory destination charge, and very high parking cost were conflicts.",
     priceNote: "A standard-room sample checked July 25, 2026 showed about $375 for one room and one night; family connectors and view categories were not priced on the same basis.",
     parentCheck: "Confirm exact two-double or connector layout, occupancy, destination charge, breakfast plan, and final total.",
@@ -2416,7 +2416,7 @@ const newYorkCityFamilyHotels = [
     priceRange: "Check live rate",
     twoAdultSample: "$473",
     strengths: ["The all-suite hotel publishes separate living and sleeping areas starting around 430 square feet", "Two-double suites sleep four, with connecting rooms and cribs also listed"],
-    familySetup: "A Downtown base can simplify Battery Park, Oculus, ferry, and Lower Manhattan days while adding travel to a Midtown-heavy itinerary.",
+    familySetup: "Two-double suites are about 430 square feet; the version with an added sofa bed is still listed for 4. Hilton lists a two-bedroom family suite for 7. Hilton lists cribs, but Orbitz says no cribs are available, so ask. A Downtown base can simplify Battery Park, Oculus, ferry, and Lower Manhattan days while adding travel to a Midtown-heavy itinerary.",
     reviewSignal: "The inspected sample favored room space, separate living areas, service, cleanliness, and the calmer Downtown base. Distance from Midtown-heavy plans and the high total were the main decision conflicts.",
     priceNote: "A sample checked July 25, 2026 showed about $473 for one room and one night; two-double, view, and connecting categories were not priced on the same basis.",
     parentCheck: "Confirm two-double versus king-and-sofa layout, the door between rooms, occupancy, daily route, and final total.",
@@ -2432,7 +2432,7 @@ const newYorkCityFamilyHotels = [
     priceRange: "Check live rate",
     twoAdultSample: "$593",
     strengths: ["The 765-square-foot Palace Family Suite publishes capacity up to six", "A two-double family-suite version adds one king, two doubles, a sleeper sofa, and two bathrooms for up to eight"],
-    familySetup: "The named family suite is a premium category. Standard connecting rooms are request and availability dependent and should not be treated as the same product.",
+    familySetup: "Superior rooms with two doubles are about 360 square feet. The named family suite is a premium category with two bedrooms and two bathrooms. Standard connecting rooms depend on availability. The hotel charges $75 a night for a rollaway and does not put one in rooms that already have two beds.",
     reviewSignal: "The inspected sample favored central location, staff, comfort, views, and public spaces. One busy-period report noted short staffing and long front-desk lines; exact category and price dominate the decision.",
     priceNote: "A standard-room sample checked July 25, 2026 showed about $593 for one room and one night; named family suites and Towers categories were not priced on the same basis.",
     parentCheck: "Confirm named family suite versus request-only connection, bed count, occupancy, two bathrooms, charges, and final total.",
@@ -2447,11 +2447,11 @@ const newYorkCityFamilyHotels = [
     area: "DUMBO / Brooklyn Heights",
     priceRange: "Check live rate",
     twoAdultSample: "$664",
-    strengths: ["The published Dumbo 2 Beds room has two double beds and sleeps four", "Connecting suite options and a seasonal outdoor pool add different premium setups"],
-    familySetup: "This is a Brooklyn-first location, not the easiest base for a Midtown-heavy first trip. Pool season and the exact two-bed or connecting category require a current check.",
+    strengths: ["The published Dumbo 2 Beds room has two double beds and sleeps four", "DUMBO is at the door, and the rooftop pool opens in the warm months"],
+    familySetup: "Travelocity lists two-double rooms at about 301 square feet. A connecting suite and two-bed room takes up to 6. Travelocity says cribs are free and lists a deposit of $250 a night. This is a Brooklyn-first location, not the easiest base for a Midtown-heavy first trip.",
     reviewSignal: "The inspected sample favored DUMBO location, views, design, staff, and room comfort. Thin walls or noise, dark rooms, technology issues, crowded rooftop service, condition variation, and high price were conflicts.",
     priceNote: "A sample checked July 25, 2026 showed about $664 for one room and one night; connecting layouts were not priced on the same basis.",
-    parentCheck: "The hotel lists a $49 amenity fee per room a night, plus tax. The rooftop pool is seasonal and open to all ages. Confirm two-double versus connecting layout, pool season, Manhattan route, room brightness or noise, and final total.",
+    parentCheck: "The hotel lists its fee as $49 per room a night, plus tax. The rooftop pool is open to all ages in season. Confirm two-double versus connecting layout, pool season, Manhattan route, room brightness or noise, and final total.",
     mapQuery: "1 Hotel Brooklyn Bridge"
   },
   {
@@ -2460,13 +2460,13 @@ const newYorkCityFamilyHotels = [
     glanceHighName: "Four Seasons",
     areaNote: "may be a larger room or two rooms",
     google: { prefix: "nyc-four-seasons", title: "Four Seasons Hotel New York Downtown", acrossSearches: true, cellNote: "The published two-double room takes 3 people, so this may be a larger room or two rooms; Google does not say.", tableNote: "May be a larger room or two rooms" },
-    priceAsk: "suites and a second room",
+    priceAsk: "the Liberty Suite or a second room",
     category: "Indoor-pool luxury base",
     area: "Tribeca / World Trade Center",
     priceRange: "Check live rate",
     twoAdultSample: "$904",
-    strengths: ["The hotel publishes an indoor pool and rooms with two double beds plus one crib", "Downtown location can pair the Oculus, One World, Battery Park, and Brooklyn Bridge"],
-    familySetup: "The common two-double configuration is published for two adults and one child or one adult and two children, not a default family of four. Optional rollaways are not available.",
+    strengths: ["A 75-foot indoor pool, the only indoor pool on this list", "Downtown location can pair the Oculus, One World, Battery Park, and Brooklyn Bridge"],
+    familySetup: "Rooms with two double beds are published for two adults and one child or one adult and two children, not a default family of four. The Liberty Suite is 725 square feet with a king, a sofa bed and a crib. Optional rollaways are not available.",
     reviewSignal: "The recent sample favored service, cleanliness, Downtown location, room comfort, and pool. It was mostly positive and too thin for a broad consensus; current qualitative discussion also frames the pool as a lap-pool and spa environment rather than a water-play resort.",
     priceNote: "A sample checked July 25, 2026 showed about $904 for one room and one night; suites and a second room were not priced on the same basis.",
     parentCheck: "Confirm occupancy for the exact room, crib request, no-rollaway rule, child pool hours and fit, and final total.",
@@ -2490,7 +2490,20 @@ const newYorkCityHotelSources = [
   ["Lotte New York Palace FAQ", "https://www.lottenypalace.com/faq"],
   ["1 Hotel Brooklyn Bridge rooms", "https://www.1hotels.com/brooklyn-bridge/sleep"],
   ["1 Hotel Brooklyn Bridge policies", "https://www.1hotels.com/brooklyn-bridge/policies"],
-  ["Four Seasons New York Downtown accommodations", "https://www.fourseasons.com/newyorkdowntown/accommodations/"]
+  ["Four Seasons New York Downtown accommodations", "https://www.fourseasons.com/newyorkdowntown/accommodations/"],
+  ["Four Seasons New York Downtown Liberty Suite", "https://www.fourseasons.com/newyorkdowntown/accommodations/suites/liberty-suite/"],
+  ["Hotel Beacon on Travelocity (booking site)", "https://www.travelocity.com/New-York-Hotels-Hotel-Beacon.h7422476.Hotel-Information"],
+  ["Homewood Suites on Travelocity (booking site)", "https://www.travelocity.com/New-York-Hotels-Homewood-Suites-New-YorkMidtown-Manhattan-Times-Square.h6830159.Hotel-Information"],
+  ["Residence Inn Central Park on Travelocity (booking site)", "https://www.travelocity.com/New-York-Hotels-Residence-Inn-New-York-ManhattanCentral-Park.h6434849.Hotel-Information"],
+  ["Radio City Apartments on Travelocity (booking site)", "https://www.travelocity.com/New-York-Hotels-Radio-City-Apartments.h6842904.Hotel-Information"],
+  ["Embassy Suites on Travelocity (booking site)", "https://www.travelocity.com/New-York-Hotels-Embassy-Suites-By-Hilton-New-York-Manhattan-Times-Square.h17171021.Hotel-Information"],
+  ["TRYP Times Square on Travelocity (booking site)", "https://www.travelocity.com/New-York-Hotels-TRYP-By-Wyndham-New-York-City-Times-Square-South.h4621019.Hotel-Information"],
+  ["The Kimberly on Travelocity (booking site)", "https://www.travelocity.com/New-York-Hotels-The-Kimberly-Hotel.h21300.Hotel-Information"],
+  ["New York Marriott Marquis on Travelocity (booking site)", "https://www.travelocity.com/New-York-Hotels-New-York-Marriott-Marquis.h15838.Hotel-Information"],
+  ["Conrad New York Downtown on Orbitz (booking site)", "https://www.orbitz.com/New-York-Hotels-Conrad-New-York-Downtown.h423480.Hotel-Information"],
+  ["Lotte New York Palace on Orbitz (booking site)", "https://www.orbitz.com/New-York-Hotels-Lotte-New-York-Palace.h4818.Hotel-Information"],
+  ["1 Hotel Brooklyn Bridge on Travelocity (booking site)", "https://www.travelocity.com/New-York-Hotels-1-Hotel-Brooklyn-Bridge.h15399642.Hotel-Information"],
+  ["Four Seasons New York Downtown on Expedia (booking site)", "https://www.expedia.com/New-York-Hotels-Four-Seasons-Hotel-New-York-Downtown.h15438428.Hotel-Information"]
 ];
 
 // Q17b (OWNER D9/O2): the October 11, 2026 five-person samples for November 8-13, 2026 (Hotel Beacon, Radio City
@@ -2525,11 +2538,28 @@ function nycListings(today = nycToday) {
     cell: Object.fromEntries(rows.map((row) => [row.name, `${line(row.weekend)}; seen ${nycSeen}`])) };
 }
 
-const nycRoomChecks = {
-  [nycBeaconName]: ["Beds: the official two-bedroom suite page lists two doubles, a king, a queen sofa bed and two bathrooms; the booking label said four double beds.", "Kids: capacity wording allows up to two children, so confirm a party with three.", "Renovation: weekday work 9 a.m. to 5 p.m. was announced with no end date or floors; ask about your dates."],
-  [nycRadioName]: ["Beds: the official page lists one queen, two twins and a sofa bed; the booking engine listed a queen, two doubles and a sofa bed.", "Capacity: five guests plus one child 12 or under.", "Deposit: a separate deposit is due at check-in; refundability not stated."],
-  [nycTrypName]: ["Room: the TRYP FAMILY room lists two queens, a sofa bed, a bunk bed and one bathroom; published capacity eight.", "Kitchen: on October 11 a mini refrigerator and coffee maker were listed (the December 8 overview adds a microwave in every room; no stove or kitchen is listed).", "Fees: on October 11 the official booking price included the resort fee and City Hotel Fee; Google listings may not, so check current fees."]
+// G13 (2026-12-15): what a family of 4 compares after the price. Sources and quotes: docs/research/nyc-hotel-rooms-fees-2026-12-15.md.
+// fee: null = no mandatory fee on the booking-site listing (the listing says it may not be complete), never "no fee"; feeText when the hotel itself answers.
+const nycBasics = {
+  Beacon: { label: "Hotel Beacon", tags: "kitchenette", room: "1-bedroom suite: 2 doubles, or 1 bed + sofa bed. Studios take 3", fee: null, feeText: "None, the hotel says", parking: "Off-site, about $65", park: 65, breakfast: "Extra: about $35 each", pool: "None" },
+  Homewood: { label: "Homewood Suites Times Square-South", tags: "kitchen · free breakfast", room: "Studio: 2 queens. Or 1-bedroom suite: king + sofa bed", fee: null, parking: "Self $65", park: 65, breakfast: "Free", pool: "None" },
+  "Residence Inn": { label: "Residence Inn Central Park", tags: "kitchenette · free breakfast", room: "Studio: 2 doubles, small at about 230 sq ft", fee: null, parking: "Valet only, $65; oversized $80", park: 65, breakfast: "Free", pool: "None" },
+  "Radio City": { label: "Radio City Apartments", tags: "kitchenette", room: "1-bedroom: 2 doubles or 2 queens + sofa bed. Or 2-bedroom (sleeps 5)", fee: null, parking: "None on site", park: null, breakfast: "None", pool: "None" },
+  "Embassy Suites": { label: "Embassy Suites Times Square", tags: "free breakfast", room: "No room for 4 listed: rooms take 2 or 3", fee: 34.43, parking: "Nearby, $100", park: 100, breakfast: "Free, made to order", pool: "None" },
+  TRYP: { label: "TRYP Times Square", tags: "bunk-bed family room", room: "2 queens. Or Family Room: 2 queens, bunk bed, sofa bed (sleeps 8)", fee: 27.22, parking: "Self $55", park: 55, breakfast: "Extra: about $20 each", pool: "None" },
+  Kimberly: { label: "The Kimberly Hotel", tags: "suites", room: "2 doubles. Or 1-bedroom suite", fee: null, parking: "Valet $60; minivan or SUV $70", park: 60, breakfast: "Extra: $10–$50 an adult, $10–$30 a child", pool: "None" },
+  Marquis: { label: "Marriott Marquis", tags: "Broadway at the door", room: "2 doubles. Or Family Connector: 2 linked rooms (sleeps 7)", fee: 51.64, parking: "$150; another Marriott list says $90 a car", phoneParking: "Parking $90–$150 a day", park: 150, breakfast: "Extra: about $51 an adult, $26 a child", pool: "None" },
+  Conrad: { label: "Conrad Downtown", tags: "all suites", room: "Suite: 2 doubles", fee: null, parking: "Self $65, valet $90", park: 65, breakfast: "Extra: about $25–$38 an adult, $12–$16 a child", pool: "None" },
+  "Lotte Palace": { label: "Lotte New York Palace", tags: "2-bedroom family suite", room: "2 doubles. Or 2-bedroom Family Suite (sleeps 6 or 8)", fee: 33.86, parking: "Garage $90, valet $110", park: 90, breakfast: "Extra: about $24–$100 each", pool: "None" },
+  "1 Hotel": { label: "1 Hotel Brooklyn Bridge", tags: "summer rooftop pool", room: "2 doubles", fee: 56.23, parking: "Valet $80", park: 80, breakfast: "Extra: about $13–$22 each", pool: "Rooftop, closed in winter" },
+  "Four Seasons Downtown": { label: "Four Seasons Downtown", tags: "indoor pool", room: "Liberty Suite: king + sofa bed (2 adults + 2 kids). 2-double rooms take 3", fee: null, parking: "Valet $90", park: 90, breakfast: "Extra: about $25–$60 an adult", pool: "Indoor, 75 feet" }
 };
+const nycBasic = (hotel) => nycBasics[hotel.shortName];
+const nycFeeText = (hotel) => { const { fee, feeText } = nycBasic(hotel); return feeText ?? (fee === null ? "None listed" : `About $${Math.round(fee)} a night`); };
+const nycFeeHotels = newYorkCityFamilyHotels.filter((hotel) => nycBasic(hotel).fee !== null);
+const nycFeeRange = (() => { const all = nycFeeHotels.map((hotel) => Math.round(nycBasic(hotel).fee)); return `$${Math.min(...all)}–$${Math.max(...all)}`; })();
+const nycParkRange = (() => { const all = Object.values(nycBasics).map((item) => item.park).filter((park) => park !== null); return `$${Math.min(...all)}–$${Math.max(...all)}`; })();
+const nycFeeNames = nycFeeHotels.map((hotel) => hotel.shortName).join(", ").replace(/, ([^,]*)$/, " and $1");
 
 // Q19 (OWNER D26, 2026-11-02): the July 25 two-adult samples are gone from the page and CSV; records keep them as history.
 // Each hotel shows Google Hotels prices for a family of 4 on the sampled weekends. The family-of-5 listings stay as a second, separate party.
@@ -2549,18 +2579,27 @@ const nycPickPrice = (name, today) => {
   return `${name}${w?.any ? ` ${nycFigure(w)}${w.both ? "" : ` (${nycOneNight(w)})`}` : ""}`;
 };
 const nycFactsRead = {
-  "Embassy Suites by Hilton New York Manhattan Times Square": "Breakfast, reception, cribs and the mandatory charge re-read Nov 5, 2026; room layouts last read July 25, 2026.",
-  [nycTrypName]: "Hotel overview re-read Dec 8, 2026 (every room lists a mini-refrigerator and microwave); family-room details last read July 25 and October 11, 2026.",
-  "New York Marriott Marquis": "Overview re-read Dec 8, 2026: parking $150 a day (on-site or valet; tax not stated). Connecting and two-double rooms re-read Nov 5, 2026; crib, rollaway and charge details last read July 25, 2026."
+  Beacon: "Hotel pages read Nov 5, 2026; room sizes, headcount, parking, breakfast and lobby work from a Travelocity copy dated Oct 24, 2026.",
+  Homewood: "Hilton pages read Nov 5, 2026 (parking, kitchen); room sizes, headcount, beds, deposit and fee check from a Travelocity copy dated Oct 17, 2026.",
+  "Residence Inn": "Marriott pages read Nov 5, 2026 (parking, kitchenette, breakfast); room size, headcount, cribs and fee check from a Travelocity copy dated Oct 24, 2026. Travelocity lists valet at $70.",
+  "Radio City": "Hotel page read Nov 5, 2026; headcount, parking, cribs, deposit and fee check from a Travelocity copy dated Oct 21, 2026.",
+  "Embassy Suites": "Hilton pages read Nov 5, 2026; rooms, sizes, fee, parking and crib line from a Travelocity copy dated Oct 20, 2026.",
+  TRYP: "Wyndham page read Dec 8, 2026; beds, room sizes, headcount, fee, cribs, parking and breakfast from a Travelocity copy dated Sep 27, 2026.",
+  Kimberly: "Hotel pages read Nov 5, 2026 (suites, parking); headcount, breakfast, deposit and fee check from a Travelocity copy dated Oct 7, 2026.",
+  Marquis: "Marriott pages read Nov 5 and Dec 8, 2026 (parking); room size, headcount, fee, breakfast, cribs and rollaways from a Travelocity copy dated Oct 10, 2026.",
+  Conrad: "Hilton pages read Nov 5, 2026 (suites, headcount); parking, breakfast, crib line and fee check from Orbitz, read Dec 15, 2026.",
+  "Lotte Palace": "Hotel pages read Nov 5, 2026 (family suites, garage price, no pool); fee, valet, breakfast and superior-room size and headcount from Orbitz, read Dec 15, 2026.",
+  "1 Hotel": "Hotel pages read Nov 5, 2026 ($49 fee plus tax, rooms); fee total, room size, cribs, deposit, parking, breakfast and pool dates from Travelocity, read Dec 15, 2026.",
+  "Four Seasons Downtown": "Hotel pages read Dec 15, 2026, pool size Nov 5; parking, breakfast and fee check from an Expedia copy dated Oct 3, 2026."
 };
-const nycFactsLine = (hotel) => nycFactsRead[hotel.name] || "Official hotel pages re-read Nov 5, 2026.";
+const nycFactsLine = (hotel) => nycFactsRead[hotel.shortName];
 const nycPriceContext = (hotel, today) => `${nycSet(hotel, "weekend", today)?.any ? "Google's price does not name a room, so price" : "Price"} ${hotel.priceAsk} for your dates.`;
 
 function newYorkCityHotelComparisonCsv(today = nycToday) {
   const page = "https://familytripwise.com/where-to-stay/new-york-city-family-hotels.html";
   const listing = nycListings(today);
   const listed = [nycBeaconName, nycTrypName, nycRadioName];
-  const headings = ["Hotel", "Trip style", "Area", "Weekend price, Jan 22-24, 2027 (USD, Google Hotels listing)", "Party", "Weekend priced", "Price seen", "Family-of-5 listing price (Google Hotels; not a quote)", "Price basis and fee limits", "Price context", "Room and family setup", "Review sources checked", "Sampled guest themes", "Most important check", "Map", "Source page", "Live comparison", "Christmas weekend price, Dec 25-27, 2026 (Google Hotels; family of 4)", "New Year's weekend price, Jan 1-3, 2027 (Google Hotels; family of 4)", "Official facts read"];
+  const headings = ["Hotel", "Trip style", "Area", "Weekend price, Jan 22-24, 2027 (USD, Google Hotels listing)", "Party", "Weekend priced", "Price seen", "Family-of-5 listing price (Google Hotels; not a quote)", "Price basis and fee limits", "Price context", "Room and family setup", "Review sources checked", "Sampled guest themes", "Most important check", "Map", "Source page", "Live comparison", "Room for 4", "Nightly hotel fee (booking sites)", "Parking a day", "Breakfast", "Pool", "Christmas weekend price, Dec 25-27, 2026 (Google Hotels; family of 4)", "New Year's weekend price, Jan 1-3, 2027 (Google Hotels; family of 4)", "Hotel facts read"];
   const rows = newYorkCityFamilyHotels.map((hotel) => [
     hotel.name, hotel.category, hotel.area,
     nycCsvCell(hotel, "weekend", today) || hotel.google?.csvNote || "Check live rate", q18Party, nycSet(hotel, "weekend", today) ? nycSets.weekend.label : "", nycSet(hotel, "weekend", today)?.any ? "2026-12-02" : "",
@@ -2568,6 +2607,7 @@ function newYorkCityHotelComparisonCsv(today = nycToday) {
     newYorkCityPriceBasisFor(today), nycPriceContext(hotel, today), hotel.familySetup, "2026-07-25", hotel.reviewSignal, hotel.parentCheck,
     `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(hotel.mapQuery)}`,
     `${page}#sources-checked`, `${page}#hotel-comparison`,
+    nycBasic(hotel).room, nycFeeText(hotel), nycBasic(hotel).parking, nycBasic(hotel).breakfast, nycBasic(hotel).pool,
     nycCsvCell(hotel, "christmas", today), nycCsvCell(hotel, "newYear", today), nycFactsLine(hotel)
   ]);
   return hotelComparisonCsv(headings, rows);
@@ -2585,25 +2625,30 @@ function newYorkCityFamilyHotelPage(today = nycToday) {
   const cards = byPrice.map(({ hotel, index }) => `          <details class="detail-card hotel-card" id="nyc-hotel-${index + 1}" style="scroll-margin-top: 80px">
             <summary style="cursor: pointer;">
               <span class="eyebrow" style="display: block;">${esc(hotel.category)}</span>
-              <strong class="hotel-card-title">${esc(hotel.name)}</strong>
-              <span style="display: block; margin-top: 6px;">${esc(hotel.area)}</span>
+              <h3 class="hotel-card-title">${esc(hotel.name)}</h3>
+              <span style="display: block; margin-top: 6px;">${esc(`${hotel.area} · ${nycBasic(hotel).tags}`)}</span>
               <span class="hotel-card-price">${summaryPrice(hotel)}</span>
             </summary>
             <dl class="hotel-facts">
-              <div><dt>Area</dt><dd>${esc(hotel.area)}</dd></div>
-              <div><dt>Weekend price</dt><dd>${(() => { const w = nycSet(hotel, "weekend", today); return w?.any ? `${nycWeekendHead(w)} <small>${esc(`family of 4, ${nycSets.weekend.label}. ${nycWeekendDetail(w)}. Google Hotels estimate, not a quote${hotel.google.cellNote ? `. ${hotel.google.cellNote}` : ""}`)}</small> ${q18LiveLink(hotel)}` : nycNoPrice(hotel, today); })()}${nycFamily5Cell(hotel, listing)}</dd></div>
+              <div><dt>Room for 4</dt><dd>${esc(nycBasic(hotel).room)}</dd></div>
+              <div><dt>Weekend price</dt><dd>${(() => { const w = nycSet(hotel, "weekend", today); return w?.any ? `<small>${esc(`Family of 4, ${nycSets.weekend.label}. ${nycWeekendDetail(w)}. Google Hotels estimate, not a quote${hotel.google.cellNote ? `. ${hotel.google.cellNote}` : ""}`)}</small> ${q18LiveLink(hotel)}` : nycNoPrice(hotel, today); })()}${nycFamily5Cell(hotel, listing)} <a href="#price-basis">Price basis</a></dd></div>
+              <div><dt>Nightly hotel fee</dt><dd>${esc(nycFeeText(hotel))}</dd></div>
+              <div><dt>Parking a day</dt><dd>${esc(nycBasic(hotel).parking)}</dd></div>
+              <div><dt>Breakfast</dt><dd>${esc(nycBasic(hotel).breakfast)}</dd></div>
+              <div><dt>Pool</dt><dd>${esc(nycBasic(hotel).pool)}</dd></div>
               <div><dt>Map</dt><dd><a href="${googleMapsUrl(hotel.mapQuery)}">Open in Google Maps</a></dd></div>
             </dl>
             <section><h4>Why compare it</h4><ul>${hotel.strengths.map((item) => `<li>${esc(item)}</li>`).join("")}</ul></section>
-            <section><h4>Room and family setup</h4><p>${esc(hotel.familySetup)}</p><p class="hotel-facts-date">${esc(nycFactsLine(hotel))}</p>${nycRoomChecks[hotel.name] ? `<p class="hotel-room-note">Room check, October 11, 2026 (older):</p><ul>${nycRoomChecks[hotel.name].map((item) => `<li>${esc(item)}</li>`).join("")}</ul>` : ""}</section>
+            <details class="hotel-more"><summary>Room details and what to confirm</summary><p>${esc(hotel.familySetup)}</p><p>${esc(nycPriceContext(hotel, today))} ${esc(hotel.parentCheck)}</p>${listing?.text[hotel.name] ? `<p class="hotel-price-sample">${esc(listing.text[hotel.name])}</p>` : ""}</details>
             <details class="hotel-more"><summary>Themes in sampled online reviews</summary><p>${esc(hotel.reviewSignal)}</p></details>
-            <section><h4>Price context and key check</h4><p>${esc(nycPriceContext(hotel, today))} ${esc(hotel.parentCheck)}</p>${listing?.text[hotel.name] ? `<p class="hotel-price-sample">${esc(listing.text[hotel.name])}</p>` : ""}<p><a href="#price-basis">Price basis and exclusions</a>.</p></section>
+            <p class="hotel-facts-date">${esc(nycFactsLine(hotel))}</p>
           </details>`).join("\n");
 
   const rows = byPrice.map(({ hotel, index }) => `              <tr>
-                <td><a href="#nyc-hotel-${index + 1}">${esc(hotel.name).replaceAll("/", "/<wbr>")}</a></td>
-                <td>${nycCompactPriceCell(hotel, today)}</td>
-                <td>${esc(hotel.area)}</td>
+                <td><a href="#nyc-hotel-${index + 1}">${esc(nycBasic(hotel).label)}</a><small>${esc(hotel.area)}${/^Free/.test(nycBasic(hotel).breakfast) ? "<br>Free breakfast" : ""}</small></td>
+                <td>${nycCompactPriceCell(hotel, today)}<small>${esc(nycBasic(hotel).fee === null ? (nycBasic(hotel).feeText ? "No hotel fee" : "No fee listed") : `Hotel fee: ${nycFeeText(hotel).replace(" a night", "").toLowerCase()}`)}</small></td>
+                <td>${esc(nycBasic(hotel).room)}<small class="chi-phone-parking">${nycBasic(hotel).phoneParking ? nycBasic(hotel).phoneParking : nycBasic(hotel).park === null ? "No parking on site" : `${/^Valet/.test(nycBasic(hotel).parking) ? "Valet parking" : "Parking"} ${(nycBasic(hotel).parking.match(/\$/g) || []).length > 1 ? "from " : ""}$${nycBasic(hotel).park} a day`}</small></td>
+                <td>${esc(nycBasic(hotel).parking)}</td>
               </tr>`).join("\n");
 
   const holidayNames = nycHolidayNames(hotels, today);
@@ -2612,11 +2657,11 @@ function newYorkCityFamilyHotelPage(today = nycToday) {
   const priced = hotels.map((hotel) => ({ hotel, w: nycSet(hotel, "weekend", today) })).filter((row) => row.w?.both).sort((a, b) => a.w.average - b.w.average);
   const liveFour = priced.length > 0;
   const costAnswer = liveFour
-    ? `For a family of 4 (${q18Party}), a normal weekend, ${nycSets.weekend.label}, showed about ${dollars(priced[0].w.average)} a night (${priced[0].hotel.shortName}) to ${dollars(priced.at(-1).w.average)} a night (${priced.at(-1).hotel.shortName}) on Google Hotels, seen ${nycSeenLong}.${nycOneNightNote(hotels, today)} Room type, taxes and fees were not shown, so these are estimates, not quotes. ${holidayNames.length ? `${holidayNames.join(" and ")} weekend${holidayNames.length > 1 ? "s" : ""} cost${holidayNames.length > 1 ? "" : "s"} more at most of these hotels. ` : ""}Parking, food and a second room may be extra.`
+    ? `For a family of 4 (${q18Party}), a normal weekend, ${nycSets.weekend.label}, showed about ${dollars(priced[0].w.average)} a night (${priced[0].hotel.shortName}) to ${dollars(priced.at(-1).w.average)} a night (${priced.at(-1).hotel.shortName}) on Google Hotels, seen ${nycSeenLong}.${nycOneNightNote(hotels, today)} Room type, taxes and fees were not shown, so these are estimates, not quotes. ${holidayNames.length ? `${holidayNames.join(" and ")} weekend${holidayNames.length > 1 ? "s" : ""} cost${holidayNames.length > 1 ? "" : "s"} more at most of these hotels. ` : ""}Booking sites list a nightly hotel fee of about ${nycFeeRange} at ${nycFeeNames}. Parking, food and a second room may be extra.`
     : "No current family price is shown, so check the live rate for your exact room, party and dates. Parking, food, extras and a second room may be extra.";
   const faqs = [
-    ["What is the best family hotel in New York City?", "There is no single best hotel for every family; Homewood Suites is a good first look for its kitchen and breakfast. Hotel Beacon, Homewood, Residence Inn, and Radio City Apartments solve different kitchen or occupancy needs. Embassy Suites adds breakfast, TRYP has a specific large-family room, Marriott Marquis puts Broadway at the door, Conrad creates separate Downtown living space, and Four Seasons is the indoor-pool luxury comparison."],
-    ["Which New York City hotels on this list work for a family of five?", "Radio City Apartments publishes a two-bedroom layout for five guests plus one child age 12 or under. TRYP publishes a larger family room, while Lotte publishes named family suites for six or eight. Hotel Beacon also has larger suites. Confirm the exact category and registered occupancy before paying."],
+    ["What is the best family hotel in New York City?", "There is no single best hotel for every family. Residence Inn Central Park and Homewood Suites are good first looks: both have a room for 4, a kitchen or kitchenette and free breakfast. Hotel Beacon and Radio City Apartments have bigger layouts with kitchenettes. Embassy Suites adds breakfast but lists no room for 4, TRYP has a specific large-family room, Marriott Marquis puts Broadway at the door, Conrad creates separate Downtown living space, and Four Seasons is the indoor-pool luxury comparison."],
+    ["Which New York City hotels on this list work for a family of five?", "Radio City Apartments publishes a two-bedroom layout for five guests plus one child age 12 or under. The TRYP Family Room is listed for 8, Lotte publishes family suites for six or eight, the Marriott Marquis Family Connector is listed for 7, the Kimberly two-bedroom suite for 5, and the Hotel Beacon two-bedroom suite for 6, though the hotel allows at most two children. Confirm the exact category and registered occupancy before paying."],
     ["How much do these New York City family hotels cost?", costAnswer]
   ];
   const faqJson = {
@@ -2640,6 +2685,12 @@ ${[...listing.rows].sort((x, y) => x.weekend.average - y.weekend.average).map((r
 `
     : "";
 
+  // A first pick a parent can act on: only while the price data still puts Residence Inn lowest for two nights.
+  const startHere = priced[0]?.hotel.shortName === "Residence Inn" ? `          <li><span class="pick-chip">Start here</span> <span>${esc(nycPickPrice("Residence Inn", today))}: lowest 2-night price here, free breakfast, kitchenette, no hotel fee listed. The catch: a studio of about 230&nbsp;sq&nbsp;ft</span></li>
+` : "";
+  const firstPick = hotels.find((hotel) => hotel.shortName === "Residence Inn"), firstWeekend = nycSet(firstPick, "weekend", today);
+  const firstExample = firstWeekend?.both ? `
+        <p class="price-basis"><strong>Example:</strong> Residence Inn, 2 nights ≈ ${dollars(firstWeekend.total)}. With a car, add 2 days of valet parking (${dollars(nycBasic(firstPick).park * 2)}): ≈ ${dollars(firstWeekend.total + nycBasic(firstPick).park * 2)} (estimate), before any tax Google left out.</p>` : "";
   const holidayTables = [nycHolidayTable(hotels, "christmas", "Christmas weekend, Dec 25–27, 2026", "Fri Dec 25", "Sat Dec 26", today, true), nycHolidayTable(hotels, "newYear", "New Year's weekend, Jan 1–3, 2027", "Fri Jan 1", "Sat Jan 2", today, true)].join("");
   const holiday = holidayTables ? `      <section id="nyc-holiday-prices" class="container page-section" style="scroll-margin-top: 80px">
         <div class="section-heading"><p class="eyebrow">Holiday prices</p><h2>${holidayNames.join(" and ")} weekend${holidayNames.length > 1 ? "s" : ""}</h2></div>
@@ -2654,7 +2705,7 @@ ${holidayTables}        </div>
           <p class="eyebrow">New York City · Where to stay</p>
           <h1>New York City Family Hotels</h1>
           ${contributorCredit()}
-          <p>${esc(liveFour ? (holidayNames.length ? "12 hotels for a family of 4, with weekend and holiday prices" : "12 hotels for a family of 4, with weekend prices") : "12 hotels for a family of 4")}: pick by kitchen, breakfast or pool.</p>
+          <p>${esc(liveFour ? (holidayNames.length ? "12 family hotels, with weekend and holiday prices for 4" : "12 family hotels, with weekend prices for 4") : "12 family hotels")}: pick by kitchen, breakfast or pool.</p>
           <p>Need bunk beds, two queens or a suite with a door? <a href="./new-york-city-family-hotel-rooms.html">Compare NYC hotel rooms by bed setup</a>.</p>
         </div>
       </section>
@@ -2673,26 +2724,28 @@ ${nycGlance(hotels, [
       <section id="nyc-hotel-answer" class="container answer-box price-answer" aria-label="Short answer">
         <p class="pick-heading"><strong>Pick by trip style</strong>${liveFour ? " (family of 4, a night, Jan 22–24)" : ""}</p>
         <ul class="pick-list">
-          <li><span class="pick-chip">Kitchen</span> <span>${esc(["Radio City", "Homewood", "Residence Inn", "Beacon"].map((name) => nycPickPrice(name, today)).join(", "))}${nycSet(hotels.find((hotel) => hotel.shortName === "Radio City"), "weekend", today)?.any ? " (Radio City: apartment type not shown)" : ""}</span></li>
-          <li><span class="pick-chip">Breakfast</span> <span>${esc(["Homewood", "Residence Inn"].map((name) => nycPickPrice(name, today)).join(", "))}; Embassy Suites for a family of 3</span></li>
+${startHere}          <li><span class="pick-chip">Kitchen</span> <span>${esc(["Residence Inn", "Homewood", "Radio City", "Beacon"].map((name) => nycPickPrice(name, today)).join(", ").replace("(Saturday only)", "(Saturday only, apartment type not shown)"))}</span></li>
+          <li><span class="pick-chip">Breakfast</span> <span>${esc(["Residence Inn", "Homewood"].map((name) => nycPickPrice(name, today)).join(", "))}; Embassy Suites only for a family of 3</span></li>
           <li><span class="pick-chip">Indoor pool</span> <span>${esc(nycPickPrice("Four Seasons Downtown", today))}${nycSet(hotels.find((hotel) => hotel.shortName === "Four Seasons Downtown"), "weekend", today)?.any ? " (may be a larger room or two rooms)" : ""}</span></li>
-          <li><span class="pick-chip">Baby or toddler</span> <span>Cribs listed: Homewood, Conrad, Four Seasons. Confirm for your room.</span></li>
-          <li><span class="pick-chip">5+ in one unit</span> <span>Radio City, TRYP family room, Beacon or Lotte suites${listing ? ": see Family of 5 below" : ""}</span></li>
+          <li><span class="pick-chip">Baby or toddler</span> <span>Free cribs listed: Homewood, Residence Inn, Kimberly, Marquis, 1 Hotel, Four Seasons. Confirm for your room.</span></li>
+          <li><span class="pick-chip">5+ in one unit</span> <span>Radio City or Kimberly 2-bedroom (5), Beacon 2-bedroom (6; hotel says 2 kids at most), Marquis connector (7, two linked rooms), TRYP Family Room or Lotte Family Suite (8)</span></li>
         </ul>
-        <p class="price-basis"><strong>Main catch:</strong> beds and how many people a room allows differ by exact room; confirm your party in writing before paying.</p>
+        <p class="price-basis"><strong>Main catch:</strong> booking sites list a nightly hotel fee of about ${nycFeeRange} at ${esc(nycFeeNames)}. Google may not include it.</p>
+        <p class="price-basis"><strong>Parking:</strong> ${nycParkRange} a day, by hotel. Room limits differ too, so confirm your party in writing.</p>${firstExample}
 ${family5}      </section>
       <section id="hotel-comparison" class="band" data-glance-first>
         <div class="container">
           <div class="section-heading"><p class="eyebrow">Comparison</p><h2>Quick hotel comparison</h2></div>
           <p class="review-label">${liveFour ? `Per night, 2 adults + kids 5 and 8, Fri–Sun, Jan 22–24, 2027. Google Hotels, seen ${nycSeen}: estimates, not quotes.` : "No current family price shown: check the live rate."} <a href="#price-basis">Price basis</a> · <a href="#nyc-hotel-cards">Live rates in each hotel card</a> · <a href="./new-york-city-with-kids.html">Compare stay areas</a>.</p>
           <div class="comparison-scroll" role="region" aria-label="NYC twelve-hotel comparison" tabindex="0">
-            <table class="comparison-table hotel-comparison nyc-compare hotel-compare-compact">
-              <thead><tr><th>Hotel</th><th>Weekend price (family of 4)</th><th>Area</th></tr></thead>
+            <table class="comparison-table hotel-comparison nyc-compare chi-compare">
+              <thead><tr><th>Hotel</th><th>Weekend price (family of 4)</th><th>Room for 4</th><th>Parking a day</th></tr></thead>
               <tbody>
 ${rows}
               </tbody>
             </table>
           </div>
+          <p class="review-label chi-table-note">${liveFour ? "Google does not name the room it priced, so the room shown may cost more. " : ""}Nightly fees and most "sleeps" numbers come from booking sites, whose fee lists may be incomplete; tax may be extra. "No fee listed" means we saw none there, so ask. Sources and dates are in each hotel card.</p>
           <details id="price-basis" style="scroll-margin-top: 80px"><summary>Full price basis</summary><p>${esc(priceBasis)}</p></details>
           <details><summary>Spreadsheet copy</summary><p><a href="../downloads/new-york-city-family-hotels.csv" download>Download the twelve-hotel comparison (.csv)</a>. Same prices as this page.</p></details>
         </div>
@@ -2712,13 +2765,14 @@ ${faqs.map(([question, answer]) => `          <details class="detail-card hotel-
       </section>
       <section id="sources-checked" class="container page-section source-section">
         <div class="section-heading"><p class="eyebrow">Sources checked</p><h2>How the hotel information was checked</h2></div>
-        <p>Official hotel pages re-read November 5, 2026 (parts of Embassy Suites, TRYP and Marriott Marquis are older; see their cards). Review themes: July 25, 2026. ${liveFour ? `Google family prices seen ${nycSeenLong}.` : "No current family price shown."} No booking quotes, so compare the same room, occupancy, taxes and parking before booking.</p>
+        <p>Hotel pages were read November 5 to December 15, 2026. Booking-site listings were read December 15; several are stored copies from late September and October (each card gives its dates). Review themes: July 25, 2026. ${liveFour ? `Google family prices seen ${nycSeenLong}.` : "No current family price shown."} No booking quotes, so compare the same room, occupancy, taxes and parking before booking.</p>
         <details class="detail-card hotel-card"><summary><strong class="hotel-card-title">Method and all sources</strong></summary>
-        <p>Room and amenity facts come from official property pages, re-read November 5, 2026 except where a card says otherwise; three room checks were made on official booking sources on October 11, 2026. Online-review notes paraphrase a small directional sample from public booking and review pages; most public slices did not expose a reliable family-only count, so treat the themes as general guest signals rather than parent consensus. Prices are Google Hotels family listings, not live quotes.</p>
+        <p>Kitchens and most amenities come from official hotel pages. Most room sizes, "no pool", cribs, rollaways and deposits come from Travelocity, Orbitz or Expedia unless a card names the hotel. How many people a room takes comes from the hotel where it says so, otherwise from Travelocity or Orbitz; nightly fees, and some breakfast and parking prices, come from Travelocity, Orbitz or Expedia and may or may not include tax. Online-review notes paraphrase a small directional sample from public booking and review pages; most public slices did not expose a reliable family-only count, so treat the themes as general guest signals rather than parent consensus. Prices are Google Hotels family listings, not live quotes.</p>
         <ul class="source-list">
 ${newYorkCityHotelSources.map(([label, href]) => `          <li><a href="${esc(href)}">${esc(label)}</a></li>`).join("\n")}
           <li><a href="https://commons.wikimedia.org/wiki/File:Central_Park_New_York_City_New_York_23_cropped.jpg">New York City photo source</a>, Jet Lowe / National Park Service, public domain.</li>
           <li>Public Expedia and Booking.com review pages checked July 25, 2026; exact URLs, sample freshness, conflicts, and evidence limits are recorded in the evidence pack.</li>
+          <li>Quotes and dates for the December 15, 2026 reads: docs/research/nyc-hotel-rooms-fees-2026-12-15.md in github.com/agarg21/family-tripwise.</li>
           <li>Google Hotels listing prices via DataForSEO, seen ${nycSeenLong}, including the family-of-5 searches.</li>
         </ul>
         </details>
@@ -2729,7 +2783,7 @@ ${newYorkCityHotelSources.map(([label, href]) => `          <li><a href="${esc(h
 
   return pageShell({
     title: "Top Family Hotels in New York City: 12 Options by Trip Style",
-    description: "Compare 12 New York City family hotels by trip style, room layout, occupancy, kitchens or breakfast, dated price samples, and sampled review themes.",
+    description: "Compare 12 New York City family hotels: weekend price for a family of 4, the room that fits 4, hotel fees, parking, breakfast and kitchens.",
     canonical: "where-to-stay/new-york-city-family-hotels.html",
     nav: [["./new-york-city-with-kids.html", "Where to stay"], ["../things-to-do/new-york-city-with-kids.html", "Things to do"], ["../family-itinerary/new-york-city-with-kids.html", "Itinerary"]],
     body

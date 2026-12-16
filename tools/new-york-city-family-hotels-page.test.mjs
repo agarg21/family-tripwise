@@ -57,7 +57,8 @@ test("publishes one canonical 12-hotel New York City comparison", () => {
   assert.equal((html.match(/<details class="detail-card hotel-card" id="nyc-hotel-\d+"/g) || []).length, 12);
   assert.equal((html.match(/<summary>Themes in sampled online reviews<\/summary>/g) || []).length, 12);
   assert.equal((html.match(/https:\/\/www\.google\.com\/maps\/search\/\?api=1&amp;query=/g) || []).length, 12);
-  assert.match(html, /Official hotel pages re-read November 5, 2026 \(parts of Embassy Suites, TRYP and Marriott Marquis are older/);
+  assert.match(html, /Hotel pages were read November 5 to December 15, 2026\. Booking-site listings were read December 15; several are stored copies from late September and October/);
+  assert.doesNotMatch(html, /last read July 25|July 25 inventory|In July|Room check, October 11/);
   assert.match(html, /Review themes: July 25, 2026/);
   assert.match(html, /Do not assume the classic Embassy Suites two-room layout/);
   assert.match(html, /Hilton lists cribs among the amenities/);
@@ -141,12 +142,33 @@ test("glance leads with labelled family-of-4 prices; family of 5 stays separate"
   assert.match(box, /<details class="price-more"><summary>Family of 5\? Prices for 1 hotel<\/summary>/);
   assert.match(box, /<span class="pick-chip">≈ \$609\/night<\/span> <span><a href="#nyc-hotel-4">Radio City Apartments<\/a> · Fri \$666, Sat \$551 · 2 nights ≈ \$1,217<\/span>/);
   assert.match(box, /3 kids not confirmed\.<\/p><p class="price-basis">No price shown for 5: Hotel Beacon, TRYP Times Square \(not sold out\)\.<\/p>/);
-  assert.match(box, /Radio City \$398 \(Saturday only\), Homewood \$373 \(Friday only\), Residence Inn ≈ \$311, Beacon \(Radio City: apartment type not shown\)<\/span>/);
+  assert.match(box, /Residence Inn ≈ \$311, Homewood \$373 \(Friday only\), Radio City \$398 \(Saturday only, apartment type not shown\), Beacon<\/span>/);
   assert.match(box, /Four Seasons Downtown ≈ \$2,642 \(may be a larger room or two rooms\)<\/span>/);
-  assert.match(box, /<strong>Main catch:<\/strong> beds and how many people a room allows differ by exact room/);
+  assert.match(box, /<strong>Main catch:<\/strong> booking sites list a nightly hotel fee of about \$27–\$56 at Embassy Suites, TRYP, Marquis, Lotte Palace and 1 Hotel\. Google may not include it/);
+  assert.match(box, /<span class="pick-chip">Start here<\/span> <span>Residence Inn ≈ \$311: lowest 2-night price here/);
+  assert.match(box, /Residence Inn, 2 nights ≈ \$622\. With a car, add 2 days of valet parking \(\$130\): ≈ \$752 \(estimate\), before any tax/);
+  assert.match(box, /Beacon 2-bedroom \(6; hotel says 2 kids at most\)/);
   for (const p of box.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)) assert.ok(p[1].replace(/<[^>]+>|·/g, "").trim().split(/\s+/).length <= 30, p[1]);
   assert.ok(html.indexOf('id="nyc-budget-glance"') < html.indexOf('id="hotel-comparison"'));
   assert.ok(html.indexOf('id="nyc-hotel-answer"') < html.indexOf('id="hotel-comparison"'));
+});
+
+test("G13: every hotel shows the room that fits 4, the nightly fee and parking in the table, card and CSV", () => {
+  const html = readFileSync(pagePath, "utf8");
+  const table = html.match(/<table class="comparison-table hotel-comparison nyc-compare[^"]*">([\s\S]*?)<\/table>/)[1];
+  const row = (index) => table.match(new RegExp(`<tr>\\s*<td><a href="#nyc-hotel-${index}">[\\s\\S]*?</tr>`))[0];
+  const card = (index) => html.match(new RegExp(`id="nyc-hotel-${index}"[\\s\\S]*?</dl>`))[0];
+  for (const label of ["Room for 4", "Nightly hotel fee", "Parking a day", "Breakfast", "Pool"]) assert.equal((html.match(new RegExp(`<dt>${label}</dt>`, "g")) || []).length, 12, label);
+  assert.match(row(1), /No hotel fee[\s\S]*Studios take 3/);
+  assert.match(row(5), /Hotel fee: about \$34[\s\S]*No room for 4 listed/);
+  assert.match(row(8), /Hotel fee: about \$52[\s\S]*sleeps 7/);
+  assert.match(row(4), /No fee listed[\s\S]*No parking on site/);
+  assert.match(card(11), /About \$56 a night[\s\S]*Rooftop, closed in winter/);
+  assert.match(card(12), /Liberty Suite: king \+ sofa bed \(2 adults \+ 2 kids\)\. 2-double rooms take 3/);
+  // A missing fee is never called "no fee" unless the hotel itself says so (Beacon).
+  assert.equal((table.match(/>No hotel fee</g) || []).length, 1);
+  const csv = readFileSync(join(root, "site/downloads/new-york-city-family-hotels.csv"), "utf8");
+  assert.match(csv, /"Room for 4","Nightly hotel fee \(booking sites\)","Parking a day","Breakfast","Pool"/);
 });
 
 test("routes from home and the existing stay guide without changing the activity page", () => {
@@ -167,7 +189,7 @@ test("portable comparison preserves same records, current prices and source rout
   const rows = csv.trimEnd().split("\n").map((line) => [...line.matchAll(/"((?:[^"]|"")*)"(?:,|$)/g)].map((match) => match[1].replaceAll('""', '"')));
   assert.equal(csv, pages.newYorkCityHotelComparisonCsv());
   assert.equal(rows.length, 13);
-  assert.ok(rows.every((row) => row.length === 18 + holidayColumns));
+  assert.ok(rows.every((row) => row.length === 23 + holidayColumns));
   assert.doesNotMatch(csv, /\r/);
   assert.doesNotMatch(csv, /two-adult|Expedia, checked|2026-07-25 to|\$(?:331|226|227|190|221|205|352|375|593|664|904|654)\b/);
   for (const [index, row] of rows.slice(1).entries()) {
