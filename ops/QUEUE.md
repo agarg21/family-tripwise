@@ -14,7 +14,7 @@ Plan docs/plan/authority-2026-12.md; 30-day: docs/plan/link-building-30-day-2026
 
 ## R1 Review backlog (D44, docs/plan/review-backlog-2026-11.md)
 open · M/step · owner: D44/D46 · gate: none
-Steps 1-6, 8, #12 done · 7 venue costs mostly JS-only · #11 brand pages: 5 done; Great Wolf gated (no family-of-4 price). D53 (after G16): A) one 'what's on now' line on each ended deal page (brand page, else /deals/); B) recurring-deal pages Royal Caribbean, Norwegian, MSC, Great Wolf, ended one-offs fold in (canonical, sitemap); C) re-read July dates on the 8 #12 pages, LV first.
+Left: 7 venue costs mostly JS-only; Great Wolf brand page gated (no family-of-4 price). D53 (after G16): A) one 'what's on now' line on each ended deal page (brand page, else /deals/); B) recurring-deal pages Royal Caribbean, Norwegian, MSC, Great Wolf, ended one-offs fold in (canonical, sitemap); C) re-read July dates on the 8 #12 pages, LV first.
 
 ## G19 Resort conditions pages (D47/D48; D64 sprint 11-29: 99 pages + /ski/ hub)
 open · M · owner: D47/D48/D64 · gate: none
@@ -42,7 +42,7 @@ PV table withheld until a suite has an observed family price (persona 2.9; legal
 
 ## G13 Quality program (owner D62, 11-29; docs/plan/quality-program-2026-12.md)
 open · L · owner: D62 Approved · gate: none
-1) Mondays `node tools/page-audit.mjs --write` → ops/page-quality/<date>-audit.md. 2) Upgrade top-down (NYC rooms, LV kids, rest of hotels/things-to-do, itineraries) to the London layout and current reviews; source words per fact; one record per hotel. 5 city hotel pages, LV + NYC teens, LV stay + itinerary done. NYC teens left: retire the MoMA/ferry/OMNY/SPYGAMES/SUMMIT policy clocks (page no longer uses them). LV follow-up: rooms and kids pages vs the winter pool closures; kids page still shows Shark Reef $106-$134 (Aug 3; now ≈ $110) (docs/research/las-vegas-hotel-rooms-fees-pools-2026-12-15.md); rooms page shows Grand Chateau ≈ $543 Sat Jan 23, hotels page "No price shown". 3) Experiments in ops/experiments.md (titles only at 100+ impressions/28d). See plan.
+1) Mondays `node tools/page-audit.mjs --write` → ops/page-quality/<date>-audit.md. 2) Upgrade top-down (NYC rooms, then rest of things-to-do and itineraries) to the London layout and current reviews; source words per fact; one record per hotel. 5 city hotel pages, LV + NYC teens, all LV guide pages but rooms done. NYC teens left: retire the MoMA/ferry/OMNY/SPYGAMES/SUMMIT policy clocks (page no longer uses them). LV follow-up: rooms page vs the winter pool closures; rooms page shows Grand Chateau ≈ $543 Sat Jan 23, hotels page "No price shown". 3) Experiments in ops/experiments.md (titles only at 100+ impressions/28d). See plan.
 
 ## G09w Deal-watch flags (recurring; keep this item open)
 open · S · owner: D15 Approved · gate: ops/deal-watch/flags.json has a pending flag (none → skip this item)
@@ -51,7 +51,7 @@ P2: 'Listed until' chip reads as deadline (all no-end-date deals). Re-reads: ops
 
 ## G11 Deal content v3: spend-vs-save + concise (posting resumed 10-31, D12)
 open · M · owner: D11/D15/D19/D21 Approved · gate: none; do first
-v3 (AGENTS.md Content Standard): spend-vs-save card at the top of every deal page and post, concise top (validator: ≤30 words), stricter persona gate. Delivered: 7 deal cards; D22 (≥5% only posted/promoted). Next: spend_save for the remaining deal pages, ≤3 per release (needs an observed "without" figure per deal); then make the card required for posting. --refresh current queues.
+v3 (AGENTS.md Content Standard): spend-vs-save card at the top of every deal page and post, concise top (validator: ≤30 words), stricter persona gate. Next: spend_save for the remaining deal pages, ≤3 per release (needs an observed "without" figure per deal); then make the card required for posting. --refresh current queues.
 
 ## G12 Trip-cost data for the glance test
 open · M · owner: D20 Approved · gate: none for hotels (DataForSEO); flights need the SERPAPI_API_KEY secret (owner T3)
