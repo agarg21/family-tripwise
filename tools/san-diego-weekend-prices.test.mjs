@@ -44,7 +44,7 @@ test("committed page says no Tuesday, leads with the weekend and never says sold
 });
 
 test("the comparison table is cheapest first and unpriced last", () => {
-  const table = page.match(/<table class="comparison-table hotel-comparison sd-compare">[\s\S]*?<\/table>/)[0];
+  const table = page.match(/<table class="comparison-table hotel-comparison sd-compare nyc-compare chi-compare">[\s\S]*?<\/table>/)[0];
   assert.deepEqual([...table.matchAll(/href="#san-diego-hotel-(\d+)"/g)].map((match) => Number(match[1])), [1, 6, 7, 11, 4, 5, 3, 8, 12, 2, 10, 9]);
 });
 

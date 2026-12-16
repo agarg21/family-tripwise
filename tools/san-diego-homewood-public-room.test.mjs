@@ -34,7 +34,7 @@ test("One additive room note preserves original cards, current fees and dated pr
   assert.equal((html.match(/data-room-policy="homewood-bayside"/g) ?? []).length, 1);
   const note = sanDiegoCurrentRoomNote(evidence.hotel);
   assert.ok(html.includes(note.text));
-  assert.equal((html.match(/class="detail-card hotel-card"/g) ?? []).length, 12);
+  assert.equal((html.match(/class="detail-card hotel-card" id="san-diego-hotel-/g) ?? []).length, 12);
   assert.equal((html.match(/class="hotel-fee-note"/g) ?? []).length, 3);
   assert.equal((html.match(/class="quick-pick"/g) ?? []).length, 6);
   assert.ok(html.includes("Fri $271, Sat $272"));

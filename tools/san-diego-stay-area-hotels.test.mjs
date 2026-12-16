@@ -15,7 +15,7 @@ const section = sectionOf(stay);
 const esc = (value) => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 const pages = createFamilyHotelPages({ esc, pageShell: () => "" });
 const today = process.env.FT_BUILD_DATE || easternDate();
-const cardOf = (id) => hotels.match(new RegExp(`id="${id}"[\\s\\S]*?</article>`))?.[0] ?? "";
+const cardOf = (id) => hotels.match(new RegExp(`id="${id}"[\\s\\S]*?</summary>`))?.[0] ?? "";
 
 test("San Diego area hotel cards sit after the quick picks and before the area matrix", () => {
   assert.ok(section, "area hotel section present");

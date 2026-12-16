@@ -2988,10 +2988,6 @@ main nav a:not([class]) { color: var(--c-teal-700); text-decoration: underline; 
 .hotel-price-more, .hotel-room-more { margin-top: var(--s-2); font-size: var(--t-sm); }
 .hotel-price-more summary, .hotel-room-more summary { color: var(--c-teal-700); font-weight: 700; cursor: pointer; }
 .hotel-room-more .hotel-room-note { margin-top: var(--s-2); }
-@media (max-width: 560px) {
-  #hotel-comparison .sd-compare { min-width: 0; width: 100%; }
-  #hotel-comparison .sd-compare th:nth-child(n+3), #hotel-comparison .sd-compare td:nth-child(n+3) { display: none; }
-}
 
 /* Deal verdict lines: readable measure on desktop (design review 2026-11-02). */
 .deal-glance > p { max-width: var(--w-text); }
@@ -3463,11 +3459,6 @@ main p.contributor-credit, main:has(.answer-box[data-plan]) .page-hero p.contrib
   max-width: var(--w-read);
 }
 
-.sd-row-area {
-  display: block;
-  color: var(--c-ink-muted);
-  font-size: var(--t-sm);
-}
 
 /* G18: San Antonio hotels page (holiday tables share the NYC rules above). */
 #san-antonio-budget-glance small {
@@ -3518,11 +3509,6 @@ main p.contributor-credit, main:has(.answer-box[data-plan]) .page-hero p.contrib
   white-space: nowrap;
 }
 
-@media (min-width: 561px) {
-  .sd-compare .sd-row-area {
-    display: none;
-  }
-}
 
 @media (min-width: 761px) {
   .hotel-pick-grid:has(+ .sd-routing) {
@@ -3539,7 +3525,7 @@ main p.contributor-credit, main:has(.answer-box[data-plan]) .page-hero p.contrib
   max-width: var(--w-read);
   font-weight: 400;
 }
-:is([id^="chicago-hotel-"], [id^="nyc-hotel-"]).hotel-card .hotel-facts dd small ~ a {
+:is([id^="chicago-hotel-"], [id^="nyc-hotel-"], [id^="san-diego-hotel-"]).hotel-card .hotel-facts dd small ~ a {
   font-size: var(--t-sm);
 }
 
@@ -3790,8 +3776,8 @@ details.detail-card.hotel-card:not([open]) { row-gap: 0; }
 #hotel-comparison:has(.chi-compare) .review-label { font-weight: 400; }
 #hotel-comparison[data-glance-first] .hotel-comparison.chi-compare small a { white-space: nowrap; }
 #hotel-comparison[data-glance-first] .hotel-comparison.chi-compare .chi-phone-parking { display: none; }
-:is([id^="chicago-hotel-"], [id^="nyc-hotel-"]).hotel-card .hotel-more { margin-top: var(--s-4); }
-:is([id^="chicago-hotel-"], [id^="nyc-hotel-"]).hotel-card .hotel-facts { margin-bottom: var(--s-4); }
+:is([id^="chicago-hotel-"], [id^="nyc-hotel-"], [id^="san-diego-hotel-"]).hotel-card .hotel-more { margin-top: var(--s-4); }
+:is([id^="chicago-hotel-"], [id^="nyc-hotel-"], [id^="san-diego-hotel-"]).hotel-card .hotel-facts { margin-bottom: var(--s-4); }
 @media (max-width: 600px) {
   #hotel-comparison[data-glance-first] .hotel-comparison.chi-compare :is(th, td) { padding: var(--s-3) var(--s-2); }
   #hotel-comparison[data-glance-first] .hotel-comparison.chi-compare :is(th, td):first-child { width: 34%; font-size: var(--t-sm); }
@@ -3805,19 +3791,19 @@ details.detail-card.hotel-card:not([open]) { row-gap: 0; }
   #hotel-comparison[data-glance-first] .hotel-comparison.chi-compare :is(th, td):first-child { font-size: var(--t-xs); }
 }
 
-/* G13 (2026-12-15) New York City hotels: labels sit with their own text, full-width room tile, readable phone table. */
-#nyc-hotel-answer .pick-list { row-gap: var(--s-4); }
-#nyc-hotel-answer :is(li, p) { text-wrap: pretty; }
-#nyc-hotel-answer .price-basis { max-width: none; }
-[id^="nyc-hotel-"].hotel-card .hotel-facts { align-items: stretch; }
-[id^="nyc-hotel-"].hotel-card .hotel-facts div:is(:first-child, :last-child) { grid-column: 1 / -1; }
-[id^="nyc-hotel-"].hotel-card .hotel-facts-date { margin-top: var(--s-4); }
+/* G13 (2026-12-15) New York City and San Diego hotels: labels sit with their own text, full-width room tile, readable phone table. */
+:is(#nyc-hotel-answer, #san-diego-hotel-answer) .pick-list { row-gap: var(--s-4); }
+:is(#nyc-hotel-answer, #san-diego-hotel-answer) :is(li, p) { text-wrap: pretty; }
+:is(#nyc-hotel-answer, #san-diego-hotel-answer) .price-basis { max-width: none; }
+:is([id^="nyc-hotel-"], [id^="san-diego-hotel-"]).hotel-card .hotel-facts { align-items: stretch; }
+:is([id^="nyc-hotel-"], [id^="san-diego-hotel-"]).hotel-card .hotel-facts div:is(:first-child, :last-child, .hotel-fact-wide) { grid-column: 1 / -1; }
+:is([id^="nyc-hotel-"], [id^="san-diego-hotel-"]).hotel-card .hotel-facts-date { margin-top: var(--s-4); }
 #hotel-comparison .nyc-compare td { text-wrap: pretty; }
 @media (max-width: 719px) {
-  #nyc-hotel-answer .pick-list { display: grid; gap: var(--s-4); }
-  #nyc-hotel-answer .pick-list li { display: block; margin: 0; }
-  #nyc-hotel-answer .pick-list .pick-chip { display: inline-block; margin-bottom: var(--s-1); }
-  #nyc-hotel-answer .pick-list li > span:last-child { display: block; }
+  :is(#nyc-hotel-answer, #san-diego-hotel-answer) .pick-list { display: grid; gap: var(--s-4); }
+  :is(#nyc-hotel-answer, #san-diego-hotel-answer) .pick-list li { display: block; margin: 0; }
+  :is(#nyc-hotel-answer, #san-diego-hotel-answer) .pick-list .pick-chip { display: inline-block; margin-bottom: var(--s-1); }
+  :is(#nyc-hotel-answer, #san-diego-hotel-answer) .pick-list li > span:last-child { display: block; }
 }
 @media (min-width: 361px) and (max-width: 600px) {
   #hotel-comparison[data-glance-first] .hotel-comparison.nyc-compare :is(th, td):first-child { width: 32%; }

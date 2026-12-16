@@ -17,10 +17,8 @@ test("publishes the San Diego family hotel page as an indexable comparison guide
   assert.equal((sitemap.match(/https:\/\/familytripwise\.com\/where-to-stay\/san-diego-family-hotels\.html/g) || []).length, 1);
   assert.match(html, /<title>Top Family Hotels in San Diego: 12 Options by Trip Style<\/title>/);
   assert.match(html, /<h1>San Diego Family Hotels<\/h1>/);
-  assert.match(html, /Hotel facts checked:<\/strong> official pages re-read November 14, 2026 \(each card says what is older\)/);
+  assert.match(html, /Hotel facts checked:<\/strong> November 14 to December 15, 2026; some booking-site pages are October copies \(dates in each card\)/);
   assert.match(html, /Online-review themes sampled:<\/strong> July 18-21, 2026/);
-  assert.match(html, /August checks did not provide consistent family totals/i);
-  assert.match(html, /compare the same room and occupancy plus taxes and parking/i);
   assert.equal((html.match(/type="application\/ld\+json">/g) || []).length, 1); // the page's own schema; the sitewide tag is checked in site-schema.test.mjs
   assert.doesNotMatch(html, /"@type":"FAQPage"/);
 });
@@ -49,11 +47,20 @@ test("covers 12 named hotel options with dated price samples and map links", () 
   for (const range of ["$340-$630+", "$375-$500+", "$270-$350+", "$240-$360+", "$395-$740+", "$265-$350+", "$235-$360+", "$350-$550+", "$600-$900+", "$250-$400+", "$300-$450+"]) {
     assert.ok(!html.includes(range), range);
   }
-  const table = html.match(/<table class="comparison-table hotel-comparison sd-compare">[\s\S]*?<\/table>/)[0];
+  const table = html.match(/<table class="comparison-table hotel-comparison sd-compare nyc-compare chi-compare">[\s\S]*?<\/table>/)[0];
   assert.equal((table.match(/<td><strong>[^<]* a night<\/strong>/g) || []).length, 11);
-  assert.equal((table.match(/<td><strong>No price shown on Nov 21<\/strong>/g) || []).length, 1);
-  assert.ok(table.includes("Fri $222, Sat $256 · 2 nights ≈ $478. Fri also $256 in another search"));
-  assert.ok(table.includes("Castle Hotel only. Both LEGOLAND hotels also sell packages"));
+  assert.equal((table.match(/<td><strong>No price shown<\/strong><br><small>on Nov 21/g) || []).length, 1);
+  assert.ok(html.includes("Fri $222, Sat $256 · 2 nights ≈ $478. Fri also $256 in another search"));
+  assert.ok(html.includes("Castle Hotel only. Both LEGOLAND hotels also sell packages"));
+  // G13 2026-12-15: every hotel compares the room for 4, nightly fee, parking, breakfast and pool.
+  for (const label of ["Room for 4", "Nightly hotel fee", "Parking a day", "Breakfast", "Pool"]) assert.equal((html.match(new RegExp(`<dt>${label}</dt>`, "g")) || []).length, 12, label);
+  assert.equal((table.match(/Hotel fee: /g) || []).length, 10);
+  assert.equal((table.match(/No fee listed/g) || []).length, 2);
+  // Both nights priced only (10 hotels): 478 + 2 x 55.08 fee, free parking; 543 + 2 x 65 valet, no fee listed.
+  assert.equal((html.match(/<dt>2 nights with a car<\/dt>/g) || []).length, 10);
+  assert.match(html, /Bahia up to ≈ \$588 \(with its hotel fee\)\. Homewood ≈ \$673 \(with valet\)/);
+  assert.match(html, /exterior renovation runs until June 5, 2027/);
+  assert.doesNotMatch(html, /August 17, 2026|Aug 17/);
   assert.doesNotMatch(html, /Older 1-night|Jul 18\)|July 18 or 21/);
   const answer = html.match(/<section id="san-diego-hotel-answer"[\s\S]*?<\/section>/)[0];
   const glance = html.match(/<section id="san-diego-budget-glance"[\s\S]*?<\/section>/)[0];
@@ -61,9 +68,10 @@ test("covers 12 named hotel options with dated price samples and map links", () 
   assert.match(glance, /From ≈ \$272<\/strong> Downtown hotels <small>\(Homewood, 2 nights ≈ \$543; group\sup\sto\s\$415 a night\)/);
   assert.match(glance, /From ≈ \$638<\/strong> Coronado and La Jolla <small>\(Hotel del, 2 nights ≈ \$1,276; Loews \$362, Saturday only, no Friday price; no\sprice\sshown: La Jolla Shores\)/);
   assert.ok(html.indexOf('id="san-diego-budget-glance"') < html.indexOf('id="san-diego-hotel-answer"'));
-  assert.equal((answer.match(/<span class="pick-chip">/g) || []).length, 4);
-  assert.match(answer, /<strong>Main catch:<\/strong> Google&#39;s price names no room, so suites can cost more\. Resort fees \(\$25-\$50 a night where published\) and parking \(\$35-\$65 where charged\) can be extra\./);
-  assert.match(table, /Family of 5 \(2 adults \+ 3 kids\): [^<]*a night[^<]*seen Nov 21/);
+  assert.equal((answer.match(/<span class="pick-chip">/g) || []).length, 6);
+  assert.match(answer, /<strong>Main catch:<\/strong> 10 of the 12 charge a nightly hotel fee, about \$29–\$63\. Google may not include it\./);
+  assert.match(answer, /<strong>Parking:<\/strong> free at Bahia, \$35–\$65 a day elsewhere/);
+  assert.match(html, /Google Hotels, family of 5 \(2 adults and [^<]*a night[^<]*seen November 21, 2026/);
   assert.doesNotMatch(html, /November 8-13|1,355\.19|1,647\.58|271\.04|329\.52/);
     assert.match(html, /https:\/\/www\.google\.com\/maps\/search\/\?api=1&amp;query=Bahia%20Resort%20Hotel%20San%20Diego/);
   assert.match(html, /<dt>One base or split\?<\/dt>/);
@@ -80,7 +88,7 @@ test("covers 12 named hotel options with dated price samples and map links", () 
   assert.match(quickPicks, /<span>Bay plus Pacific Beach<\/span><strong>Catamaran Resort<\/strong>/);
   assert.doesNotMatch(quickPicks, /Six different stay shapes|Mission Bay Resort for a wading pool|Paradise Point for scale|The Dana for clearer room-capacity details/);
   assert.equal((html.match(/<article class="quick-pick">/g) || []).length, 6);
-  assert.equal((html.match(/<article class="detail-card hotel-card" id="san-diego-hotel-\d+"/g) || []).length, 12);
+  assert.equal((html.match(/<details class="detail-card hotel-card" id="san-diego-hotel-\d+"/g) || []).length, 12);
   assert.equal((html.match(/<summary>Themes in sampled online reviews<\/summary>/g) || []).length, 12);
   assert.equal((html.match(/<summary>Room details, fees and what to confirm<\/summary>/g) || []).length, 12);
   assert.doesNotMatch(html, /<h2>How to use this page<\/h2>/);
@@ -140,7 +148,7 @@ test("map check lists hotels by area with Google Maps links and embeds no person
   for (const area of ["Mission Bay", "Pacific Beach", "Downtown", "Carlsbad / LEGOLAND", "Coronado", "La Jolla Shores"]) {
     assert.match(html, new RegExp(`<dt>${area}</dt>`));
   }
-  const mapSection = html.slice(html.indexOf("The 12 hotels by area"), html.indexOf("Hotel cards"));
+  const mapSection = html.slice(html.indexOf("The 12 hotels by area"), html.indexOf("<p class=\"eyebrow\">Hotel cards</p>"));
   assert.equal((mapSection.match(/google\.com\/maps\/search\/\?api=1/g) || []).length, 12);
   assert.match(html, /https:\/\/www\.hyatt\.com\/grand-hyatt\/en-US\/sanrs-manchester-grand-hyatt-san-diego\/faqs/);
   assert.match(html, /https:\/\/www\.loewshotels\.com\/coronado-bay-resort\/faqs/);
