@@ -3862,6 +3862,7 @@
       "news_limit": 3
     },
     "san-antonio": {
+      "compact_cards": true,
       "place": "San Antonio",
       "short": "San Antonio",
       "seo_title": "San Antonio Christmas With Kids: Events, Family of 4 Cost",
@@ -5601,6 +5602,7 @@
       }
     },
     "washington-dc": {
+      "compact_cards": true,
       "place": "Washington, DC",
       "short": "DC",
       "seo_title": "DC Christmas With Kids: Free & Paid Events, Family of 4 Cost",
@@ -9352,6 +9354,7 @@
       ]
     },
     "chicago": {
+      "compact_cards": true,
       "place": "Chicago",
       "short": "Chicago",
       "seo_title": "Chicago Christmas With Kids: Free Events, Family of 4 Cost",

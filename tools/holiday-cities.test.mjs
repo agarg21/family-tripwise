@@ -699,7 +699,7 @@ test("DC Nutcracker Tea Party line drops after Dec 6; group price text re-read D
   assert.doesNotMatch(card("2026-12-23"), /Tue Dec 22: the show page/);
 });
 
-test("R1 #12: NYC compact cards open from a name, cost and date row; nothing dropped; Chicago unchanged", () => {
+test("R1 #12: NYC compact cards open from a name, cost and date row; nothing dropped; San Diego keeps full cards", () => {
   const nyc = holidayCityPage("new-york-city", undefined, "2026-11-20");
   const gc = nyc.match(/id="grand-central-train-show"[\s\S]*?<\/article>/)[0];
   assert.match(gc, /class="holiday-card holiday-card-compact">\s*<details><summary><h3>Holiday Train Show at Grand Central<\/h3><span class="holiday-card-glance"><strong>Free<\/strong> · /);
@@ -714,11 +714,24 @@ test("R1 #12: NYC compact cards open from a name, cost and date row; nothing dro
   assert.equal(cards, (nyc.match(/holiday-card-compact"/g) ?? []).length);
   assert.match(nyc, /<details class="holiday-news-more"><summary>\d+ more new this season<\/summary>/);
   assert.equal((nyc.split('<section class="container holiday-news"')[1].split("<details")[0].match(/<li>/g) ?? []).length, 4);
-  const chi = holidayCityPage("chicago", undefined, "2026-11-20");
-  // Compact cards are set per city (NYC, Boston, Orlando); Chicago keeps full cards and its news list folds after 3 lines (news_limit, Dec 15).
-  assert.doesNotMatch(chi, /holiday-card-compact/);
+  // Compact cards are set per city; San Diego and Las Vegas keep full cards. Chicago's news list folds after 3 lines (news_limit, Dec 15).
+  const sd = holidayCityPage("san-diego", undefined, "2026-11-20");
+  assert.doesNotMatch(sd, /holiday-card-compact/);
+  assert.match(sd, /<details class="ds-card-more"><summary>Ticket details, tips and sources<\/summary>/);
   assert.equal((holidayCityPage("chicago", undefined, "2026-12-15").split('<section class="container holiday-news"')[1].split("<details")[0].match(/<li>/g) ?? []).length, 3);
-  assert.match(chi, /<details class="ds-card-more"><summary>Ticket details, tips and sources<\/summary>/);
+});
+
+test("Chicago, San Antonio and DC: every outing card folds to one row and keeps its full record (design P2, Dec 16)", () => {
+  for (const slug of ["chicago", "san-antonio", "washington-dc"]) {
+    const html = holidayCityPage(slug, undefined, "2026-12-16");
+    const cards = html.match(/<article id="[\s\S]*?<\/article>/g);
+    assert.ok(cards.length >= 10, slug);
+    for (const c of cards) {
+      assert.match(c, /holiday-card-compact/);
+      for (const part of [/<span class="holiday-card-glance"><strong>/, /holiday-place/, /holiday-figure/, /<strong>When:<\/strong>/, /<strong>Ticket:<\/strong>/, /holiday-source/]) assert.match(c, part);
+    }
+    assert.match(html, /<script src="\.\.\/holiday-cards\.js" defer><\/script>/);
+  }
 });
 
 test("Orlando: cards fold to one row each; two dated, credited holiday photos (design P2s, Dec 15)", () => {
