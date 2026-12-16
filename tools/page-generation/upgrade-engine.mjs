@@ -234,7 +234,7 @@ function renderDayPlans(plans, collapse = false, openAll = false, openCount = 2,
 ${plans.map(([title, fit, blocks, stopRule], index) => `          <article class="detail-card itinerary-plan">
             <details${openAll || index < openCount ? " open" : ""}>
             <summary><h3>${esc(title)}</h3></summary>
-            <section><h4>${esc(fitLabel)}</h4><p>${esc(fit)}</p></section>
+            <section><h4>${esc(fitLabel)}</h4>${String(fit).includes("\n") ? `<p class="plan-day-cost">${esc(fit.split("\n")[0])}</p><p>${esc(fit.split("\n").slice(1).join(" "))}</p>` : `<p>${esc(fit)}</p>`}</section>
             ${blocks.map(([label, body]) => `<section><h4>${esc(label)}</h4><p>${esc(body)}</p></section>`).join("\n            ")}
             <section class="plan-stop"><h4>When to stop</h4><p>${esc(stopRule)}</p></section>
             </details>

@@ -2034,7 +2034,7 @@ export const itineraryPages = {
     baseReplacements: [
       ["<h1>Las Vegas itinerary with kids</h1>", "<h1>Las Vegas Itinerary With Kids: Realistic 1, 2 and 3 Day Plans</h1>"],
       ["<p>A starter family itinerary for Las Vegas with morning, afternoon, and evening pacing, rainy-day swaps, and age adjustments.</p>", "<p>One area a day, one ticket at most, and a break every day. It fits a Friday-to-Sunday weekend.</p>"],
-      ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Prices and hours read:</strong> December 9 to 16, 2026. <strong>Older:</strong> museum visitor tips, November 7, 2026</p>"],
+      ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Ticket prices and hours read:</strong> December 9 to 16, 2026. <strong>Older:</strong> museum visitor tips, November 7, 2026</p>"],
       ["<p><strong>How this guide was built:</strong> Family Tripwise compares official attraction and hotel information, family logistics, search-intent research, and practical planning tradeoffs like age fit, stroller friction, weather backup, nap timing, walking distance, and lodging base.</p>", "<p>The order of each day is our suggestion from these sources. We have not walked or timed it.</p>"],
       ["<img src=\"https://commons.wikimedia.org/wiki/Special:Redirect/file/Bellagio%20fountain%20show%202010%20las%20vegas.JPG\" alt=\"The Bellagio fountains and Las Vegas Strip at night.\" loading=\"eager\" decoding=\"async\">", "<img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Bellagio_fountain_show_2010_las_vegas.JPG/1280px-Bellagio_fountain_show_2010_las_vegas.JPG\" style=\"object-position:50% 92%\" alt=\"The Bellagio fountains and Las Vegas Strip at night.\" width=\"1280\" height=\"850\" loading=\"eager\" decoding=\"async\">"],
       ["<figcaption>Photo: chensiyuan, Wikimedia Commons, CC BY-SA 4.0. <a href=\"https://commons.wikimedia.org/wiki/File:Bellagio_fountain_show_2010_las_vegas.JPG\">License and source</a>.</figcaption>", "<figcaption>Photo: Chensiyuan via <a href=\"https://commons.wikimedia.org/wiki/File:Bellagio_fountain_show_2010_las_vegas.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. No editorial changes; Family Tripwise serves a resized copy.</figcaption>"]
@@ -2064,7 +2064,7 @@ export const itineraryPages = {
         days: [
           ["1 day", "The Strip for free: flamingos, the Bellagio garden and fountains", ["strip"]],
           ["2 days", "Add Downtown: DISCOVERY Children's Museum, then the Fremont Street light show", ["strip", "discovery"]],
-          ["3 days", "Add the South Strip: Shark Reef Aquarium", ["strip", "discovery", "sharkReef"]]
+          ["3 days", "Add the South Strip: Shark Reef Aquarium (three days ≈ $140 with kids 2 and 4)", ["strip", "discovery", "sharkReef"]]
         ],
         young: "With kids 2 and 4, three days is about $140: Shark Reef is free at 4 and under, but the museum charges from age 1.",
         older: "The museum is built for 12 and under. For older kids, swap in the Big Apple Coaster (about $103 for 4, 54 inches and up) or Omega Mart (from about $170 to $180 plus any fees).",
@@ -2072,7 +2072,7 @@ export const itineraryPages = {
         swapsTitle: "Kids under 6 or over 10?",
         hotels: ["Next: compare hotel prices", "../where-to-stay/las-vegas-family-hotels.html"],
         catch: "Many hotel pools close for winter, so check yours before you book. The museum opens at noon on Sundays and closes most Mondays and some holidays.",
-        basis: "Prices read: museum Dec 9; Shark Reef Dec 16 on Vegas.com, a ticket seller, taxes and fees included. Flights, food and rides are extra."
+        basis: "Prices read: museum Dec 9; Shark Reef Dec 16 on Vegas.com, a ticket seller, taxes and fees included. Tickets only: hotel, parking, flights, food and rides are extra."
       },
       collapseDayPlans: true,
       openAllDayPlans: true,
@@ -2085,7 +2085,7 @@ export const itineraryPages = {
         { label: "Bellagio garden (the Conservatory)", text: "Free. The holiday display is open 24 hours a day through January 2, 2027, says the Las Vegas tourism board. The garden changes with the seasons, so check what is open from January 3.", source: "https://press.lvcva.com/news-releases/las-vegas-brings-holiday-magic-to-life-with-dazzling-displays-and-festive-experiences-all-season-lon/s/4e456f81-e3a5-4b9a-9f51-a2568b211633", sourceLabel: "Las Vegas tourism board news", checked: "December 11, 2026" },
         { label: "Bellagio fountains", text: "Free. Monday to Friday every 30 minutes from 3 to 7:30 p.m., then every 15 minutes from 8 p.m. to midnight. Saturdays, Sundays and holidays start at noon.", source: "https://travelnevada.com/shows/fountains-of-bellagio/", sourceLabel: "Travel Nevada fountains page, updated April 2025", checked: "December 15, 2026" },
         { label: "DISCOVERY hours", text: "Tuesday to Saturday 10 a.m. to 5 p.m.; Sunday noon to 5 p.m. Open Mondays only during summer, spring and winter breaks and on some Mondays when local schools are closed. Closed Easter, Thanksgiving, Christmas Eve, Christmas Day and New Year's Day.", source: "https://discoverykidslv.org/hours-directions/", sourceLabel: "DISCOVERY hours page" },
-        { label: "DISCOVERY tickets", text: "$20 each from age 1; $15 with a Nevada ID. Under-18s need an adult with them. Tickets bought from an outside seller may not be accepted.", source: "https://discoverykidslv.org/visit/buy-tickets/", sourceLabel: "DISCOVERY tickets page", checked: "December 9, 2026" },
+        { label: "DISCOVERY tickets", text: "$20 each from age 1; $15 with a Nevada ID. Under-18s need an adult with them. Its tickets page said on November 7 that tickets from an outside seller may not be accepted.", source: "https://discoverykidslv.org/visit/buy-tickets/", sourceLabel: "DISCOVERY tickets page", checked: "December 9, 2026" },
         { label: "DISCOVERY parking", text: "Free for visitors in the garage at 388 W Robin Leach Lane, for vehicles under 7 feet. Bring your parking ticket inside to validate it.", source: "https://www.discoverykidslv.org/visit/parking/", sourceLabel: "DISCOVERY parking page" },
         { label: "DISCOVERY visit basics", text: "Built for ages 0 to 12. Strollers are allowed, with stroller parking next to Toddler Town. Your own snacks are fine in set areas. No lockers.", source: "https://discoverykidslv.org/about/faq/", sourceLabel: "DISCOVERY FAQ", checked: "November 7, 2026" },
         { label: "Fremont Street light show", text: "Free. Every hour from 6 p.m. to 2 a.m., about 6 to 8 minutes.", source: "https://vegasexperience.com/viva-vision-light-show-schedule/", sourceLabel: "Viva Vision schedule", checked: "December 9, 2026" },
@@ -2116,18 +2116,18 @@ export const itineraryPages = {
       ["Day 3: sharks on the South Strip", "Shark Reef Aquarium and an easy finish"]
     ],
     dayPlans: [
-      ["Day 1: the Strip for free", "$0. Arriving Friday afternoon is fine.", [
+      ["Day 1: the Strip for free", "$0\nArriving Friday afternoon is fine.", [
         ["Afternoon", "See the flamingos, koi and turtles at the Flamingo Wildlife Habitat, open until 8 p.m. Then rest at the hotel."],
         ["Early dinner", "Eat before the last stop. Coming from the East Coast, 6 p.m. feels like 9 p.m. to the kids."],
         ["Evening", "Bellagio garden, then the fountains outside: every 30 minutes from 3 p.m. on weekdays, from noon on weekends. The garden's holiday display ends January 2, 2027; after that, check it is open."]
       ], "After one fountain show. If the garden is closed, the fountains are enough."],
-      ["Day 2: Downtown", "About $80, all for the museum. Not a Monday.", [
+      ["Day 2: Downtown", "About $80\nAll for the museum. Not a Monday.", [
         ["Morning", "Slow start: the hotel pool if it is open, or breakfast and quiet time."],
         ["Afternoon", "DISCOVERY Children's Museum until it closes at 5 p.m. Parking is free. Without a car, plan a ride: it is not on Fremont Street."],
         ["Evening", "Early dinner Downtown, then the free Fremont Street light show at 6 p.m."],
         ["Kids under 6", "Flip it: museum at opening (10 a.m., noon on Sundays), then a nap. Skip the light show."]
       ], "After the 6 p.m. show. Fremont Street gets loud and the shows run until 2 a.m."],
-      ["Day 3: sharks on the South Strip", "About $110 for Shark Reef (a late-December price).", [
+      ["Day 3: sharks on the South Strip", "About $110\nAll for Shark Reef, at a late-December price.", [
         ["Morning", "Shark Reef Aquarium at Mandalay Bay, open from 10 a.m. It is indoors, so heat and rain don't matter."],
         ["Midday", "Lunch nearby. A free tram links Mandalay Bay, Luxor and Excalibur; check its hours that day."],
         ["Afternoon", "Fly home, or rest. Flying out? Book a flight late enough for the aquarium and lunch."]
@@ -2137,7 +2137,7 @@ export const itineraryPages = {
     pivotComparisonClass: "itinerary-pivot-comparison pivot-cost-column",
     pivotHeaders: ["Your trip", "Keep", "Swap", "Tickets for 4, estimate", "Check first"],
     pivots: [
-      ["Day 2 is a Monday", "All three days", "Trade Day 2 with Day 3, or skip the museum", "No change", "The museum does open on some school-break Mondays"],
+      ["Day 2 is a Monday", "All three days", "Trade Day 2 with Day 3", "No change", "The museum does open on some school-break Mondays"],
       ["Rain, wind or high heat", "Days 2 and 3, mostly indoors", "Adventuredome, the indoor ride park, instead of the Strip walk", "Up to about $240 if all four ride and are over 48 inches (Expedia, October)", "Height rules and the smaller-kid price, which was not shown"],
       ["You have a car", "Days 1 and 2", "Red Rock Canyon instead of Shark Reef", "$20 a car", "A timed-entry slot, needed October to May"],
       ["You want gardens and trails", "Days 1 and 2", "Springs Preserve instead of Shark Reef", "About $60", "Closed Tuesdays and Wednesdays; last entry 3 p.m."],
@@ -2148,7 +2148,7 @@ export const itineraryPages = {
       note: "Three things that change this plan.",
       choices: [
         ["Want to swim?", "Ask which pool is open", "Many pools close from about October or November until March. On December 15, 2026, Mandalay Bay and Resorts World each had one pool open, 9 a.m. to 4 p.m. Mandalay Bay's wave pool and lazy river were closed. Ask if kids can use Resorts World's."],
-        ["No car?", "Stay on the Strip", "The Deuce bus covers the Strip and Downtown: about $24 to $32 for all four for each 24 hours. Check the ride to the museum; the bus may not stop near it."],
+        ["No car?", "Stay on the Strip", "The Deuce bus covers the Strip and Downtown: about $24 to $32 for all four for each 24 hours. Plan a taxi or rideshare for the museum; we could not confirm a bus stop near it."],
         ["Which area?", "Center Strip for a first trip", "The flamingos and the Bellagio are both here. The South Strip has our lowest hotel price and Shark Reef, but is farther from Day 1."]
       ],
       links: [
@@ -2167,7 +2167,7 @@ export const itineraryPages = {
       ["What can families do for free in Las Vegas?", "The Flamingo Wildlife Habitat, the Bellagio fountains and the Fremont Street light show are free. So is the Bellagio garden, but check it is open after its holiday display ends January 2, 2027."],
       ["Is Las Vegas worth it with kids in winter?", "Yes, if the pool is not the main reason. Many hotel pools close from about October or November until March, but the museum, aquarium, fountains and light show run in winter. If you want to swim, pick a hotel with an open pool first."]
     ],
-    sourcesIntro: "Prices and hours come from each place's own page, the state and city tourism boards, or a ticket seller. The Bellagio and Mandalay Bay pages did not load for us, so those facts come from the tourism boards and Vegas.com; the links are there for you to check. Dates are beside each fact above. Big Apple Coaster (Travelocity, taxes and fees included), Omega Mart ($45 general, kids' tickets from $40) and Mandalay Bay and Resorts World pools were checked December 15 and 16; the newest reads on this page were checked December 16, 2026. The day order is our suggestion, not a tested route.",
+    sourcesIntro: "Prices and hours come from each place's own page, the state and city tourism boards, or a ticket seller. The Bellagio and Mandalay Bay pages did not load for us, so those facts come from the tourism boards, Vegas.com and, for pools, the Four Seasons page; the links are there for you to check. Dates are beside each fact above. Big Apple Coaster (Travelocity, taxes and fees included), Omega Mart ($45 general, kids' tickets from $40) and Mandalay Bay and Resorts World pools were checked December 15 and 16; the newest reads on this page were checked December 16, 2026. The day order is our suggestion, not a tested route.",
     sources: [
       ["Flamingo Wildlife Habitat, Flamingo Las Vegas", "https://www.caesars.com/flamingo-las-vegas/things-to-do/wildlife-habitat"],
       ["Flamingo Wildlife Habitat hours, Travel Nevada", "https://travelnevada.com/animals-aquariums/flamingo-wildlife-habitat-2/"],

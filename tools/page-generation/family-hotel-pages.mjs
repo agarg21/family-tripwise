@@ -2408,7 +2408,10 @@ const lasVegasItineraryHotelLine = (today = q18Today) => {
   const named = (name) => lasVegasFamilyHotels.find((hotel) => hotel.shortName === name);
   const [south, center] = ["Excalibur", "Vdara"].map((name) => lasVegasCarTotal(named(name), today));
   if (!south || !center) return "";
-  return `<p><strong>Hotel, 2 nights:</strong> ≈\u00a0${dollars(south)} at Excalibur (South Strip) or ≈\u00a0${dollars(center)} at Vdara (Center Strip), with hotel fee and parking.</p>
+  const basics = ["Excalibur", "Vdara"].map((name) => lasVegasBasic(named(name)));
+  const parkOff = basics.map(({ park }) => park * 2);
+  const shut = lasVegasWinter(today) && basics.every(({ open }) => open === false);
+  return `<p><strong>Hotel, 2 nights:</strong> ≈\u00a0${dollars(south)} at Excalibur (South Strip) or ≈\u00a0${dollars(center)} at Vdara (Center Strip), with hotel fee and parking. ${shut ? "Both pools are closed for winter. " : ""}No car? Take off about $${parkOff[0]} or $${parkOff[1]}.</p>
         <p class="plan-basis">Hotel estimate: ${esc(g18Sets.weekend.label)}, ${esc(q18Party)}. Google Hotels, seen ${esc(lasVegasSeenLong)}; if the price already has the fee, you pay less. Tax may be extra.</p>`;
 };
 const lasVegasStayAreaGlance = (today = q18Today) => stayAreaGlance({ key: "las-vegas", hotels: lasVegasFamilyHotels, city: lasVegasCity, seenLong: lasVegasSeenLong, areas: lasVegasStayAreas, extraNote: "taxes, hotel fees, parking not shown", rooms: true, totalLine: lasVegasStayTotal, lead: `Family of 4 (${q18Party}), ${g18Sets.weekend.label}. Estimates; taxes, hotel fees and parking not shown:`, noneText: "price not checked" }, today);

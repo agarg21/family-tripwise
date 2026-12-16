@@ -31,7 +31,7 @@ test("keeps one canonical, indexable Las Vegas family-itinerary page", () => {
   assert.match(html, /<link rel="canonical" href="https:\/\/familytripwise\.com\/family-itinerary\/las-vegas-with-kids\.html">/);
   assert.doesNotMatch(html, /<meta[^>]+name="robots"[^>]+noindex/i);
   assert.equal((sitemap.match(/https:\/\/familytripwise\.com\/family-itinerary\/las-vegas-with-kids\.html/g) || []).length, 1);
-  assert.match(html, /Prices and hours read:<\/strong> December 9 to 16, 2026\. <strong>Older:<\/strong> museum visitor tips, November 7, 2026/);
+  assert.match(html, /Ticket prices and hours read:<\/strong> December 9 to 16, 2026\. <strong>Older:<\/strong> museum visitor tips, November 7, 2026/);
   // G13 rank 12 (Dec 8): the July 23 route-source date is gone (Visit Las Vegas + High Roller FAQ re-read; Red Rock overview link-only).
   assert.doesNotMatch(html, /July 23, 2026/);
 });
@@ -191,6 +191,7 @@ test("the hotel line uses the stay page's record and leaves with its weekend sam
   const live = pages.lasVegasItineraryHotelLine("2026-12-16");
   const total = live.match(/\$[\d,]+(?= at Vdara)/)?.[0];
   assert.ok(total);
+  assert.match(live, /Both pools are closed for winter\. No car\? Take off about \$40 or \$80\./);
   assert.equal(pages.lasVegasItineraryHotelLine("2027-01-20"), "");
   if (html.includes("Hotel, 2 nights:")) assert.ok(html.includes(`${total} at Vdara`) && stay.includes(`${total}</strong> Vdara`));
 });
