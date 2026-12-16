@@ -8,7 +8,7 @@
     "schema_name": "NYC family hotel rooms by bed setup",
     "eyebrow": "New York City · family hotel rooms",
     "h1": "NYC hotel rooms that fit a family",
-    "lead": "{n} hotels sorted by the room you need: bunk beds, two queens, a bedroom, connecting rooms, a kitchen, free breakfast or a free crib.",
+    "lead": "{n} hotels sorted by the room you need: bunk beds, two queens, 1 or 2 bedrooms, connecting rooms, a kitchen, free breakfast or a free crib.",
     "catch": "13 of these {n} hotels add a nightly fee ($23 to $52), and Google's price may leave it out. Many \"two-bed\" rooms are two doubles, not queens.",
     "hero": {
       "src": "../images/new-york-city-brooklyn-bridge-park-skyline-2014.webp",
@@ -83,7 +83,7 @@
         "why": "The Family Two-Bedroom Apartment sleeps 6. The trade: a $40 nightly fee and only 35 rooms."
       }
     ],
-    "compare_note": "Add the hotel fee before you compare: it can change the order."
+    "compare_note": "Google may leave out the hotel fee, so compare with it added: it can change the order."
   },
   "read_on": "2026-12-16",
   "party": {
