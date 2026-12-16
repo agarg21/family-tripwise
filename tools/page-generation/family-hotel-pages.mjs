@@ -96,7 +96,7 @@ const sanDiegoFamilyHotels = [
     name: "Paradise Point Resort & Spa",
     shortName: "Paradise Point",
     google: { prefix: "sd-paradise", title: "Paradise Point Resort & Spa", acrossSearches: true },
-    category: "Five pools, little driving",
+    category: "Five pools and mini golf on the bay",
     area: "Mission Bay",
     priceRange: "Check live rate",
     olderSample: { amount: "$349", source: "Expedia", seen: "2026-07-18", party: null },
@@ -165,7 +165,7 @@ const sanDiegoFamilyHotels = [
     name: "Loews Coronado Bay Resort",
     shortName: "Loews",
     google: { prefix: "sd-loews", title: "Loews Coronado Bay Resort", acrossSearches: true },
-    category: "Quiet bayfront resort",
+    category: "Bayfront resort with 3 pools",
     area: "Coronado",
     priceRange: "Check live rate",
     olderSample: { amount: "$360", source: "Expedia", seen: "2026-07-18", party: null },
@@ -333,14 +333,14 @@ const sanDiegoFactsRead = {
 // What a family of 4 compares after the price. fee: null = none listed or stated where we looked, never "no fee".
 // park: the cheapest listed price for one car; 0 = free.
 const sanDiegoBasics = {
-  Bahia: { label: "Bahia Resort", tags: "free parking · big family suite", room: "2 queens. Or Bay Family Suite: 3 queens + sofa bed (sleeps 8)", fee: 55.08, parking: "Free, one car", park: 0, breakfast: "Extra: about $10–$30 each", pool: "Heated" },
-  "Mission Bay Resort": { label: "Mission Bay Resort", tags: "wading pool", room: "2 queens", fee: 52.88, parking: "Self $47", park: 47, breakfast: "Extra: about $8–$25 each", pool: "Bayfront, plus a shallow kids' pool" },
+  Bahia: { label: "Bahia Resort", tags: "free parking", room: "2 queens. Or Bay Family Suite: 3 queens + sofa bed (sleeps 8)", fee: 55.08, parking: "Free, one car", park: 0, breakfast: "Extra: about $10–$30 each", pool: "Heated" },
+  "Mission Bay Resort": { label: "Mission Bay Resort", tags: "kids' crafts", room: "2 queens", fee: 52.88, parking: "Self $47", park: 47, breakfast: "Extra: about $8–$25 each", pool: "Bayfront, plus a shallow kids' pool" },
   "Hyatt Mission Bay": { label: "Hyatt Regency Mission Bay", tags: "waterslides", room: "2 queens. Or Marina suite: 2 queens (sleeps 6)", fee: 52.91, parking: "Self or valet $55", park: 55, breakfast: "Extra: price not listed", pool: "3 pools with waterslides" },
-  "Paradise Point": { label: "Paradise Point", tags: "5 pools · mini golf", room: "2 queens. Or bungalow: king + sofa bed", fee: 52.92, feeNote: "The hotel says its $46 fee is already in its own rate", parking: "Self $49", park: 49, breakfast: "Extra: about $15–$30 each", pool: "5 heated, one adults-only" },
+  "Paradise Point": { label: "Paradise Point", tags: "larger rooms", room: "2 queens. Or bungalow: king + sofa bed", fee: 52.92, feeNote: "The hotel says its $46 fee is already in its own rate", parking: "Self $49", park: 49, breakfast: "Extra: about $15–$30 each", pool: "5 heated, one adults-only" },
   Catamaran: { label: "Catamaran Resort", tags: "some kitchenettes", room: "2 queens. Or bay-front suite: 2 doubles + sofa bed (sleeps 6)", fee: 52.79, parking: "Self $47, valet $50", park: 47, breakfast: "Extra: about $10–$50 each", pool: "One outdoor" },
   Homewood: { label: "Homewood Suites Downtown/Bayside", tags: "kitchen · free breakfast", room: "Studio: 2 queens. Or 1-bedroom: 2 queens (sleeps 6)", fee: null, parking: "Valet only, $65", park: 65, breakfast: "Free, hot", pool: "One outdoor" },
   "LEGOLAND Castle Hotel": { label: "LEGOLAND Castle Hotel", tags: "bunk beds · free breakfast", room: "King + kids' bunk bed and trundle (sleeps 5, at most 2 adults)", fee: null, parking: "Self $40, valet $55", park: 40, breakfast: "Free", pool: "Heated at the LEGOLAND Hotel; ask about the Castle's" },
-  Loews: { label: "Loews Coronado Bay", tags: "3 pools · beach shuttle", room: "2 doubles", fee: 45, feeText: "$45 plus tax", parking: "Self $50, valet $55, plus tax", park: 50, breakfast: "Extra: price not listed", pool: "3 heated, one adults-only" },
+  Loews: { label: "Loews Coronado Bay", tags: "free beach shuttle", room: "2 doubles", fee: 45, feeText: "$45 plus tax", parking: "Self $50, valet $55, plus tax", park: 50, breakfast: "Extra: price not listed", pool: "3 heated, one adults-only" },
   "La Jolla Shores": { label: "La Jolla Shores Hotel", tags: "on the beach", room: "2 queens. Exterior work listed to June 5, 2027", fee: 63.42, parking: "Self $55", park: 55, breakfast: "Extra: about $10–$35 an adult, $12–$25 a child", pool: "Heated" },
   "Hotel del": { label: "Hotel del Coronado", tags: "on the beach · kids' program", room: "2 queens: 270 sq ft in the Victorian, 400 in The Views", fee: 55.9, parking: "Self $59, valet $79", park: 59, breakfast: "Extra: about $52–$60 an adult, $25–$30 a child", pool: "Heated" },
   "The Dana": { label: "The Dana on Mission Bay", tags: "2 pools · lower fee", room: "2 queens. Or suites (many sleep 6)", fee: 28.74, parking: "Self $35", park: 35, breakfast: "Extra: about $15–$25 an adult, $10–$12 a child", pool: "2 heated" },
@@ -355,6 +355,11 @@ const sanDiegoParkRange = (() => { const all = Object.values(sanDiegoBasics).map
 const sanDiegoCarTotal = (hotel, today) => {
   const w = sanDiegoCity.setPrice(hotel, "weekend", today), { fee, park } = sanDiegoBasic(hotel);
   return w?.both ? w.total + Math.round((fee ?? 0) * 2) + park * 2 : null;
+};
+// feeNote: the hotel says its rate already has the fee, so the total is a range (without the fee to with it).
+const sanDiegoCarText = (hotel, today) => {
+  const total = sanDiegoCarTotal(hotel, today), { fee, feeNote } = sanDiegoBasic(hotel);
+  return total === null ? "" : feeNote ? `≈\u00a0${dollars(total - Math.round(fee * 2))}–${dollars(total)}` : `≈\u00a0${dollars(total)}`;
 };
 
 const sanDiegoMapGroup = (area) => /Downtown/.test(area) ? "Downtown" : /Coronado/.test(area) ? "Coronado" : area;
@@ -403,7 +408,7 @@ function sanDiegoFamilyHotelPage(today = sanDiegoToday) {
               <div><dt>Parking a day</dt><dd>${esc(basic.parking)}</dd></div>
               <div><dt>Breakfast</dt><dd>${esc(basic.breakfast)}</dd></div>
               <div><dt>Pool</dt><dd>${esc(basic.pool)}</dd></div>${carTotal ? `
-              <div class="hotel-fact-wide"><dt>2 nights with a car</dt><dd>≈ ${dollars(carTotal)}${basic.fee === null ? "" : " if the hotel fee is extra"} <small>Google price + parking${basic.fee === null ? "" : " + hotel fee"}, before any tax Google left out</small></dd></div>` : ""}
+              <div class="hotel-fact-wide"><dt>2 nights with a car</dt><dd>${sanDiegoCarText(hotel, today)}${basic.fee === null ? "" : basic.feeNote ? ", more if the hotel fee is extra" : " if the hotel fee is extra"} <small>Google price + parking${basic.fee === null ? "" : " + hotel fee"}, before any tax Google left out</small></dd></div>` : ""}
               <div><dt>Map</dt><dd><a href="${googleMapsUrl(hotel.mapQuery)}">Open in Google Maps</a></dd></div>
             </dl>
             <section><h4>Why compare it</h4><ul>${hotel.strengths.slice(0, 2).map((item) => `<li>${esc(item)}</li>`).join("")}</ul></section>
@@ -417,7 +422,7 @@ function sanDiegoFamilyHotelPage(today = sanDiegoToday) {
     const basic = sanDiegoBasic(hotel);
     return `              <tr>
                 <td><a href="#san-diego-hotel-${index + 1}">${esc(basic.label).replaceAll("/", "/<wbr>")}</a><small>${esc(hotel.area)}${/^Free/.test(basic.breakfast) ? "<br>Free breakfast" : ""}</small></td>
-                <td>${city.compactPriceCell(hotel, today)}<small>${esc(basic.fee === null ? "No fee listed" : `Hotel fee: ${sanDiegoFeeText(hotel).replace(" a night", "").toLowerCase()}`)}</small>${sanDiegoCarTotal(hotel, today) ? `<small class="with-car">2 nights with ${basic.fee === null ? "car" : "car + fee"}: <b>≈ ${dollars(sanDiegoCarTotal(hotel, today))}</b></small>` : ""}</td>
+                <td>${city.compactPriceCell(hotel, today)}<small>${esc(basic.fee === null ? "No fee listed" : `Hotel fee: ${sanDiegoFeeText(hotel).replace(" a night", "").toLowerCase()}`)}</small>${sanDiegoCarTotal(hotel, today) ? `<small class="with-car">2 nights with ${basic.fee === null ? "car" : "car + fee"}: <b>${sanDiegoCarText(hotel, today)}</b></small>` : ""}</td>
                 <td>${esc(basic.room)}<small class="chi-phone-parking">${basic.park === 0 ? "Free parking" : `${/^Valet/.test(basic.parking) ? "Valet parking" : "Parking"} ${/\$.*\$/.test(basic.parking) ? "from " : ""}$${basic.park} a day`}</small></td>
                 <td>${esc(basic.parking)}</td>
               </tr>`;
@@ -429,7 +434,7 @@ function sanDiegoFamilyHotelPage(today = sanDiegoToday) {
 ` : "";
   const [bahiaTotal, castleTotal, homewoodTotal] = ["Bahia", "LEGOLAND Castle Hotel", "Homewood"].map((name) => sanDiegoCarTotal(named(name), today));
   const carExample = bahiaTotal && castleTotal && homewoodTotal ? `
-        <p class="price-basis"><strong>2 nights with a car:</strong> Bahia ≈ ${dollars(bahiaTotal)} if its hotel fee is extra; LEGOLAND Castle (Carlsbad) ≈ ${dollars(castleTotal)}; Homewood ≈ ${dollars(homewoodTotal)}. The last two include breakfast. Estimates, before any tax Google left out.</p>` : "";
+        <p class="price-basis"><strong>2 nights with a car:</strong> Bahia ≈&nbsp;${dollars(bahiaTotal)} if its hotel fee is extra; LEGOLAND Castle (Carlsbad) ≈&nbsp;${dollars(castleTotal)}; Homewood ≈&nbsp;${dollars(homewoodTotal)}. The last two include breakfast. Estimates, before any tax Google left out.</p>` : "";
 
   const itemListJson = {
     "@context": "https://schema.org",
@@ -505,14 +510,14 @@ ${comparisonRows}
               </tbody>
             </table>
           </div>
-          <p class="review-label chi-table-note">${liveFour ? "Google does not name the room it priced, so the room shown may cost more. " : ""}Most nightly fees and "sleeps" numbers come from Travelocity, whose fee lists may be incomplete; tax may be extra. "No fee listed" means we saw none, so ask. Sources and dates are in each hotel card.</p>
+          <p class="review-label chi-table-note">${liveFour ? "Google does not name the room it priced, so the room shown may cost more. " : ""}Most nightly fees and "sleeps" numbers come from Travelocity, whose fee lists may be incomplete; tax may be extra. "No fee listed" means we saw none, so ask. "With car + fee" counts the fee as extra; if Google already included it, you pay less. Sources and dates are in each hotel card.</p>
           <details id="price-basis" style="scroll-margin-top: 80px"><summary>Full price basis</summary><p>${esc(sanDiegoPriceBasisFor(today))}</p></details>
           <details><summary>Spreadsheet copy</summary><p><a href="../downloads/san-diego-family-hotels.csv" download>Download the twelve-hotel comparison (.csv)</a>. Same prices as this page.</p></details>
         </div>
       </section>
 ${holiday}      <section class="container page-section rank-ready-section">
         <div class="section-heading">
-          <p class="eyebrow">One base or two?</p>
+          <p class="eyebrow">Where to base</p>
           <h2>One base or split?</h2>
         </div>
         <ul class="sd-routing">
@@ -551,7 +556,7 @@ ${hotelCards}
         <ul>
           <li>Room pages read November 29 (Catamaran) or December 8, 2026 (Dana, Hotel del, La Jolla Shores, LEGOLAND Castle); the Hyatts' room pages block automated reading, so their rooms come from Travelocity.</li>
           <li>The "Room for 4" headcounts come from Travelocity, except LEGOLAND Castle and The Dana (their own pages). Nightly fees come from Travelocity, except Loews (its own $45 plus tax). Hotels' own pages list lower figures, $46 to $50 at most resorts and $25 at The Dana; some say "plus tax", others do not say. Paradise Point says its fee is already in its own rate.</li>
-          <li>"2 nights with a car" adds two nights of parking and the hotel fee to Google's price. If Google already counted the fee, you pay less.</li>
+          <li>"2 nights with a car" adds two nights of the cheapest parking listed and the hotel fee to Google's price. If Google already counted the fee, you pay less.</li>
           <li><span data-room-source-scope>The Homewood card's separate October 11, 2026 exact-suite check covers sleeping spaces and kitchen equipment only; its review sample keeps its July date.</span> </li>
           <li>Fee notes: Loews, La Jolla Shores and Dana fees re-read November 14 (first checked October 6, October 5 and October 8); Dana's card-authorization policy and Loews's $1.99 processing fee keep their October dates. Neither Hyatt posts a parking amount on pages we could read, so theirs comes from Travelocity.</li>
           <li>Reviews paraphrase a small directional sample, not representative ratings or firsthand stays.</li>
@@ -827,7 +832,7 @@ function sanDiegoHotelComparisonCsv(today = sanDiegoToday) {
       hotel.name, hotel.category, hotel.area,
       sanDiegoCity.csvCell(hotel, "weekend", today) || "Check live rate", q18Party, w ? g18Sets.weekend.label : "", w?.any ? "2026-11-21" : "",
       hotel.name === sanDiegoHomewoodName ? (homewood ? homewood.text : "No current family-of-5 price; check live rate.") : "", sanDiegoPriceBasisFor(today),
-      hotel.priceNote, sanDiegoBasic(hotel).room, sanDiegoFeeText(hotel), sanDiegoBasic(hotel).parking, sanDiegoBasic(hotel).breakfast, sanDiegoBasic(hotel).pool, sanDiegoCarTotal(hotel, today) ? `≈ ${dollars(sanDiegoCarTotal(hotel, today))}` : "", sanDiegoFactsRead[hotel.name], hotel.familySetup, hotel.parentCheck,
+      hotel.priceNote, sanDiegoBasic(hotel).room, sanDiegoFeeText(hotel), sanDiegoBasic(hotel).parking, sanDiegoBasic(hotel).breakfast, sanDiegoBasic(hotel).pool, sanDiegoCarText(hotel, today).replace("\u00a0", " "), sanDiegoFactsRead[hotel.name], hotel.familySetup, hotel.parentCheck,
       `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(hotel.mapQuery)}`, `${page}#hotel-comparison`,
       sanDiegoCity.csvCell(hotel, "christmas", today), sanDiegoCity.csvCell(hotel, "newYear", today)
     ];

@@ -58,7 +58,9 @@ test("covers 12 named hotel options with dated price samples and map links", () 
   assert.equal((table.match(/No fee listed/g) || []).length, 2);
   // Both nights priced only (10 hotels): 478 + 2 x 55.08 fee, free parking; 543 + 2 x 65 valet, no fee listed.
   assert.equal((html.match(/<dt>2 nights with a car<\/dt>/g) || []).length, 10);
-  assert.match(html, /Bahia ≈ \$588 if its hotel fee is extra; LEGOLAND Castle \(Carlsbad\) ≈ \$628; Homewood ≈ \$673/);
+  assert.match(html, /Bahia ≈&nbsp;\$588 if its hotel fee is extra; LEGOLAND Castle \(Carlsbad\) ≈&nbsp;\$628; Homewood ≈&nbsp;\$673/);
+  // Paradise Point says its rate already has the fee: 600 + 2 x 49 parking, and + 2 x 52.92 when the fee is extra.
+  assert.match(html, /≈\u00a0\$698–\$804/);
   assert.match(html, /exterior renovation runs until June 5, 2027/);
   assert.doesNotMatch(html, /August 17, 2026|Aug 17/);
   assert.doesNotMatch(html, /Older 1-night|Jul 18\)|July 18 or 21/);
