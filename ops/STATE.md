@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-16 transactions=14
-run: none
+run: {id: 2026-12-16T19:04:28Z, started_at: 2026-12-16T19:04:28Z}
 last_public_release: dfb0ec12 12-16 Orlando with kids (12 outings, park prices); before: 4ab03ff5 NYC Christmas
 active: none
 
