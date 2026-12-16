@@ -45,17 +45,17 @@ test("the table ranks both-night averages, then one-night figures, then unpriced
   assert.deepEqual(one, [254, 429, 3571]);
   assert.ok(table.indexOf("≈ $587") < table.indexOf("$254 a night") && table.indexOf("$3,571 a night") < table.indexOf("No price shown"));
   const glance = built.match(/<section id="las-vegas-budget-glance"[\s\S]*?<\/section>/)[0];
-  assert.match(glance, /From ≈ \$340<\/strong> Strip resorts and suites <small>\(Mandalay Bay, 2 nights ≈ \$679; both-night prices up to \$587 a night; 1 more with one night priced, listed below\)/);
+  assert.match(glance, /From ≈ \$340<\/strong> Strip resorts and suites <small>\(Mandalay Bay, 2 nights ≈ \$679, ≈ \$832 with hotel fee and parking; both-night prices up to \$587 a night\)/);
   // One-night prices above the lead move to the group's details line (LV persona P2, 11-22), still labelled with their night.
   assert.match(glance, /<details>[\s\S]*One night priced: Four Seasons \$3,571, Friday only\. No price shown: Grand Chateau\./ /* a bracket over ~25 words moves its unpriced names here (design P2 12-04) */);
   // The glance's 2-night sum is the table's Fri + Sat sum for the same hotel (never a nightly figure doubled).
-  for (const [, name, total] of glance.matchAll(/[(;] ?([^,;()]+), 2 nights ≈ \$([\d,]+)/g)) assert.ok(table.includes(`2 nights ≈ $${total}`), `${name} 2-night sum ${total} not in table`);
+  for (const [, name, total] of glance.matchAll(/[(;] ?([^,;()]+), 2 nights ≈ \$([\d,]*\d)/g)) assert.ok(table.includes(`2 nights ≈ $${total}`), `${name} 2-night sum ${total} not in table`);
   assert.equal([...glance.matchAll(/2 nights ≈/g)].length, 2);
   // A one-night figure is never shown beside a "From" without saying it covers one night only.
-  assert.match(glance, /\(Excalibur, 2 nights ≈ \$399; 1 more with one night priced, listed below\)/);
+  assert.match(glance, /\(Excalibur, 2 nights ≈ \$399, ≈ \$541 with hotel fee and parking\)/);
   assert.match(glance, /One night priced: New York-New York \$254, Friday only\./);
   assert.match(glance, /taxes, resort fees and parking not shown/);
-  assert.match(glance, /5 of the 10 list their pool as closed for the winter/);
+  assert.match(glance, /5 of the 10 have no pool open this winter/);
 });
 
 test("holiday tables and the weekend leave a week before arrival", () => {

@@ -599,7 +599,7 @@ const lasVegasFamilyHotels = [
   },
   {
     name: "Four Seasons Hotel Las Vegas",
-    google: { prefix: "lv-four-seasons", title: "Four Seasons Hotel Las Vegas" },
+    google: { prefix: "lv-four-seasons", title: "Four Seasons Hotel Las Vegas", tableNote: "Unusually high, and Google names no room: check live" },
     category: "Non-gaming luxury with Mandalay access",
     area: "South Strip",
     priceRange: "Check live rate",
@@ -799,12 +799,12 @@ const lasVegasReread = {
   },
   "Hilton Vacation Club Cancun Resort Las Vegas": {
     strengths: ["One- and two-bedroom suites with kitchens", "Free self parking, and waterslides when the pools are open"],
-    familySetup: "One-bedroom suites have a king and a double sofa bed for 4; two-bedroom suites sleep 6 (Travelocity). Hilton says cribs are not available, while Travelocity lists free cribs, so ask the resort.",
+    familySetup: "One-bedroom suites have a king and a double sofa bed for 4; two-bedroom suites sleep 6 (Travelocity). Hilton says cribs are not available, while Travelocity lists free cribs, so ask the resort. Hilton also says connecting rooms cannot be confirmed.",
     priceNote: "Travelocity also lists a $300 deposit per stay.",
     parentCheck: "Ask when the pools and slides reopen, whether a crib is available, the exact suite, and the full total."
   },
   "Excalibur Hotel & Casino": {
-    strengths: ["Lowest 2-night price on this page", "Castle theme, arcade, and a waterslide when the pool is open"],
+    strengths: ["Castle theme and an arcade on the south Strip", "A waterslide when the pool is open"],
     familySetup: "Two-queen rooms are 352 sq ft for 4 in both the Royal and Resort towers (Travelocity). Cribs are free and a rollaway is $35 a night.",
     priceNote: "Renovated rooms and event dates can cost much more. Travelocity also lists a $50-a-day deposit.",
     parentCheck: "Ask which tower and whether the room is renovated, read the newest reviews on room condition, and get the full total."
@@ -833,9 +833,9 @@ const lasVegasReread = {
 const lasVegasBasics = {
   "Mandalay Bay": { tags: "Shark Reef", room: "2 queens, 550 sq ft", fee: 56.69, parking: "Self $20, valet $40", park: 20, breakfast: "Extra: about $20–$35 an adult, $13–$25 a child", open: true, pool: "One pool and a hot tub open; lazy river and wave pool closed", season: "Beach with a wave pool and lazy river, in season" },
   "Four Seasons": { tags: "no casino", room: "2 queens, 500–550 sq ft", fee: 62.36, parking: "Valet $45; no self parking listed", park: 45, valet: true, breakfast: "Extra: about $12–$33 each", open: true, pool: "Own pool closed to March 1, 2027; use Mandalay Bay's open pool", season: "Private pool in season, plus Mandalay Bay's" },
-  Vdara: { tags: "kitchenette · no casino", room: "Studio: king + sofa bed, or 2 queens", fee: 62.36, parking: "Valet $40; no self parking listed", park: 40, valet: true, breakfast: "Extra: about $15–$30 each", open: false, pool: "Closed until April", season: "One, April to October" },
-  "Grand Chateau": { tags: "kitchens in villas · no hotel fee", room: "King + sofa bed. Or 2-bedroom villa (sleeps 8)", fee: null, parking: "Valet only: $25 (Marriott) or $35 (Travelocity)", park: 25, valet: true, breakfast: "Not free; price not listed", open: null, pool: "2 outdoor pools; winter dates not posted, so ask", season: "2 outdoor" },
-  "Tahiti Village": { tags: "kitchens · free parking", room: "1-bedroom: king + sofa bed. Or 2-bedroom (sleeps 8)", fee: 44.07, parking: "Free", park: 0, breakfast: "Not free; price not listed", open: true, pool: "Heated main pool due back Jan 1, 2027; lazy river closes that day", season: "Main pool, plus a lazy river in season" },
+  Vdara: { tags: "kitchenette · no casino", room: "Studio: king + sofa bed, or 2 queens", fee: 62.36, parking: "Valet $40; no self parking listed", park: 40, valet: true, breakfast: "Extra: about $15–$30 each", open: false, pool: "Closed until April; ask about using Aria's", season: "One, April to October" },
+  "Grand Chateau": { tags: "kitchens in villas · no hotel fee", room: "King + sofa bed. Or 2-bedroom villa (sleeps 8)", fee: null, parking: "Valet only: $25 (Marriott) or $35 (Travelocity)", park: 25, valet: true, breakfast: "Not free; price not listed", open: null, pool: "2 outdoor pools; we found no winter dates, so ask", season: "2 outdoor" },
+  "Tahiti Village": { tags: "kitchens · free parking", room: "1-bedroom: king + sofa bed. Or 2-bedroom (sleeps 8)", fee: 44.07, parking: "Free", park: 0, breakfast: "Not free; price not listed", open: true, pool: "Heated main pool closed until Jan 1, 2027; lazy river then closes for winter", january: "Heated main pool was due back Jan 1, 2027 (not rechecked); lazy river closed for winter", season: "Main pool, plus a lazy river in season" },
   "Cancun Resort": { tags: "kitchens · free parking", room: "1-bedroom: king + sofa bed. Or 2-bedroom (sleeps 6)", fee: 39.55, parking: "Free self parking", park: 0, breakfast: "Extra: about $15–$45 each", open: false, pool: "Listed closed to March 1, 2027", season: "2 with waterslides, in season" },
   Excalibur: { tags: "castle theme", room: "2 queens, 352 sq ft", fee: 51.02, parking: "Self $20", park: 20, breakfast: "Extra: about $33–$39 an adult, $19–$20 a child", open: false, pool: "Closed until March", season: "One with a waterslide, March to October" },
   "New York-New York": { tags: "roller coaster", room: "2 queens, 350 sq ft", fee: 51.02, parking: "Self $20, valet $40", park: 20, breakfast: "Extra: about $15–$35 an adult, $10–$25 a child", open: false, pool: "Closed until March", season: "One, March to October" },
@@ -856,7 +856,7 @@ const lasVegasFactsRead = {
 };
 const lasVegasBasic = (hotel) => lasVegasBasics[hotel.shortName];
 const lasVegasWinter = (today) => today < "2027-03-01";
-const lasVegasPool = (hotel, today) => lasVegasWinter(today) ? lasVegasBasic(hotel).pool : lasVegasBasic(hotel).season;
+const lasVegasPool = (hotel, today) => { const basic = lasVegasBasic(hotel); return !lasVegasWinter(today) ? basic.season : basic.january && today >= "2027-01-01" ? basic.january : basic.pool; };
 const lasVegasFeeText = (hotel) => { const { fee } = lasVegasBasic(hotel); return fee === null ? "None (Marriott)" : `About $${Math.round(fee)} a night`; };
 const lasVegasFees = Object.values(lasVegasBasics).map((item) => item.fee).filter((fee) => fee !== null).map(Math.round);
 const lasVegasFeeRange = `$${Math.min(...lasVegasFees)}–$${Math.max(...lasVegasFees)}`;
@@ -1226,12 +1226,12 @@ function lasVegasFamilyHotelPage(today = q18Today) {
             </summary>
             <dl class="hotel-facts">
               <div><dt>Room for 4</dt><dd>${esc(basic.room)}</dd></div>
-              <div><dt>Weekend price</dt><dd>${w?.any ? `<small>${esc(`Family of 4, ${g18Sets.weekend.label}. ${city.weekendDetail(w)}. Google Hotels estimate, not a quote.`)}</small> ${q18LiveLink(hotel)}` : city.noPrice(hotel, today)} · <a href="#las-vegas-price-basis">Price basis</a></dd></div>
+              <div><dt>Weekend price</dt><dd>${w?.any ? `<small>${esc(`Family of 4, ${g18Sets.weekend.label}. ${city.weekendDetail(w)}. Google Hotels estimate, not a quote.${hotel.google.tableNote ? ` ${hotel.google.tableNote}.` : ""}`)}</small> ${q18LiveLink(hotel)}` : city.noPrice(hotel, today)} · <a href="#las-vegas-price-basis">Price basis</a></dd></div>
               <div><dt>Nightly hotel fee</dt><dd>${esc(lasVegasFeeText(hotel))}</dd></div>
               <div><dt>Parking a day</dt><dd>${esc(basic.parking)}</dd></div>
               <div><dt>Breakfast</dt><dd>${esc(basic.breakfast)}</dd></div>
               <div><dt>${winter ? "Pool this winter" : "Pool"}</dt><dd>${esc(lasVegasPool(hotel, today))}</dd></div>${total ? `
-              <div class="hotel-fact-wide"><dt>2 nights with a car</dt><dd>${total} if the hotel fee is extra <small>Google price + ${basic.valet ? "valet" : "parking"} + hotel fee, before any tax Google left out</small></dd></div>` : ""}
+              <div class="hotel-fact-wide"><dt>2 nights with a car</dt><dd>${total} if the hotel fee is extra <small>Google price + ${basic.valet ? "valet" : "parking"} + hotel fee, before any tax not shown</small></dd></div>` : ""}
               <div><dt>Map</dt><dd><a href="${googleMapsUrl(hotel.mapQuery)}">Open in Google Maps</a></dd></div>
             </dl>
             <section><h4>Why compare it</h4><ul>${lvFact(hotel, "strengths").map((item) => `<li>${esc(item)}</li>`).join("")}</ul></section>
@@ -1256,12 +1256,16 @@ function lasVegasFamilyHotelPage(today = q18Today) {
   const closedPools = poolNames(false);
   const [excaliburTotal, mandalayTotal] = ["Excalibur", "Mandalay Bay"].map((name) => carText(named(name)));
   // A first pick a parent can act on: only while the price data still puts Excalibur lowest for two nights.
-  const startHere = byPrice[0].hotel.shortName === "Excalibur" && excaliburTotal ? `          <li><span class="pick-chip">Start here</span> <span>Excalibur${priceOf("Excalibur")}: lowest 2-night price here, castle theme, arcade. The catch: a hotel fee of about $51 a night${winter ? ", pool closed until March" : ""}, and reviews are split on room condition</span></li>
+  const startHere = byPrice[0].hotel.shortName === "Excalibur" && excaliburTotal ? `          <li><span class="pick-chip">Lowest price</span> <span>Excalibur${priceOf("Excalibur")}: castle theme, arcade. The catch: a hotel fee of about $51 a night${winter ? ", pool closed until March" : ""}, and some reviews report smoke and worn or unclean rooms</span></li>
 ` : "";
 
+  // The top prices carry the with-car total; hotels with one priced night are named in the box's details.
+  const glanceHotels = hotels.map((hotel) => carText(hotel) ? { ...hotel, glanceLowNote: `or ${carText(hotel)} with hotel fee and parking` } : hotel);
+  const glanceShort = (text) => text.replace(/; \d+ more with one night priced, listed below/g, "");
+
   const faqs = [
-    ["What is the best family hotel in Las Vegas?", "It depends on what you need. Excalibur has the lowest 2-night price we saw. Vdara has kitchenettes and no casino. Grand Chateau and Tahiti Village have kitchens and two-bedroom units. Mandalay Bay has the big beach and wave pool, but only in season. Red Rock is off the Strip with bowling, a cinema and free parking."],
-    ...(winter ? [["Which Las Vegas hotel pools are open in winter?", `Of these 10 hotels, ${closedPools.length} list their pool as closed until at least March 1, 2027: ${closedPools.join(", ")}. Mandalay Bay keeps one pool open and closes its lazy river and wave pool; Four Seasons guests can use it. Resorts World keeps its Bimini Pool open. Tahiti Village expects its heated main pool back on January 1, 2027. Grand Chateau does not post winter dates. Read December 15, 2026; ask the hotel before you book.`]] : []),
+    ["What is the best family hotel in Las Vegas?", `It depends on what you need. ${liveFour ? "Excalibur has the lowest 2-night price we saw." : "Excalibur has a castle theme and an arcade."} Vdara has kitchenettes and no casino. Grand Chateau and Tahiti Village have kitchens and two-bedroom units. Mandalay Bay has the big beach and wave pool, but only in season. Red Rock is off the Strip with bowling, a cinema and free parking.`],
+    ...(winter ? [["Which Las Vegas hotel pools are open in winter?", `Of these 10 hotels, ${closedPools.length} list their pool as closed until March 2027 or later: ${closedPools.join(", ")}. Mandalay Bay keeps one pool open and closes its lazy river and wave pool; Four Seasons guests can use it. Resorts World keeps its Bimini Pool open. Tahiti Village ${today < "2027-01-01" ? "expects its heated main pool back" : "expected its heated main pool back"} on January 1, 2027. Four Seasons closes its own pool to March 1. We found no winter dates for Grand Chateau. Read December 15, 2026; ask the hotel before you book.`]] : []),
     ["Should a family stay on or off the Las Vegas Strip?", "Stay on the Strip if most of your plans are there, so you can skip some car trips. Expect casinos, crowds and long walks. Stay off it if you want a kitchen, free parking or a day at Red Rock Canyon."],
     ["Do these nightly prices include resort fees and taxes?", `${liveFour ? `Not necessarily. The figures are Google Hotels listing prices per night for 2 adults and kids 5 and 8, ${g18Sets.weekend.label}, seen ${lasVegasSeenLong}. Google does not show the room type or which taxes and fees are included.` : "No current family price is shown on this page."} Nine of the ten hotels charge a nightly fee, about ${lasVegasFeeRange}, on Travelocity. Compare the full total for your dates before you book.`]
   ];
@@ -1296,11 +1300,11 @@ ${holidayTables}        </div>
           <p>${esc(liveFour ? `10 hotels for a family of 4, with weekend${holidayList.length ? " and holiday" : ""} prices` : "10 hotels for a family of 4")}. <a href="#las-vegas-room-fit">Party of 5 or more? Units that fit</a>.</p>
         </div>
       </section>
-${city.glance(hotels, [
+${glanceShort(city.glance(glanceHotels, [
     { label: "themed lower-price Strip hotels", names: ["Excalibur Hotel & Casino", "New York-New York Hotel & Casino"] },
     { label: "Strip resorts and suites", names: ["Mandalay Bay Resort and Casino", "Vdara Hotel & Spa", "Marriott's Grand Chateau", "Las Vegas Hilton at Resorts World", "Four Seasons Hotel Las Vegas"] },
     { label: "off-Strip resorts", names: ["Red Rock Casino Resort & Spa", "Tahiti Village Resort", "Hilton Vacation Club Cancun Resort Las Vegas"] }
-  ], today, winter ? `Want to swim? ${closedPools.length} of the 10 list their pool as closed for the winter. See who has one open, below.` : "Pools here are seasonal, so check they are open.")}
+  ], today, winter ? `Want to swim? ${closedPools.length} of the 10 have no pool open this winter. See who does, below.` : "Pools here are seasonal, so check they are open."))}
       <section class="container media-section hero-photo-section">
         <figure class="licensed-photo hero-photo">
           <img src="../images/las-vegas-excalibur-2022.webp" style="object-position:55% 40%" alt="The Excalibur hotel's castle front at night: white towers with lit orange, blue and gold pointed roofs, and a hotel tower behind." width="1600" height="1068" loading="eager" fetchpriority="high" decoding="async">
@@ -1310,15 +1314,15 @@ ${city.glance(hotels, [
       <section id="las-vegas-hotel-answer" class="container answer-box price-answer" aria-label="Short answer">
         <p class="pick-heading"><strong>Pick by what you need</strong>${liveFour ? " (family of 4, a night, Jan 22–24)" : ""}</p>
         <ul class="pick-list">
-${startHere}${winter ? `          <li><span class="pick-chip">A pool in January</span> <span>Mandalay Bay${priceOf("Mandalay Bay")} (one pool; lazy river closed), Resorts World Hilton${priceOf("Resorts World Hilton")} (one pool), or Tahiti Village (heated main pool due back January 1; no price shown)</span></li>
+${startHere}${winter ? `          <li><span class="pick-chip">A pool in January</span> <span>Mandalay Bay${priceOf("Mandalay Bay")} (one pool; lazy river closed), Resorts World Hilton${priceOf("Resorts World Hilton")} (one pool; ask if kids can use it), or Tahiti Village (heated main pool ${today < "2027-01-01" ? "due back January 1" : "was due back January 1, so ask"}${priceOf("Tahiti Village") ? "" : "; no price shown"})</span></li>
 ` : `          <li><span class="pick-chip">Pools and slides</span> <span>Mandalay Bay${priceOf("Mandalay Bay")}, Tahiti Village, Cancun Resort. All seasonal: ask what is open</span></li>
 `}          <li><span class="pick-chip">A kitchen</span> <span>Vdara${priceOf("Vdara")}: kitchenette, no casino. Or Grand Chateau: villas with kitchens, no hotel fee${priceOf("Grand Chateau") ? "" : " (no price shown)"}</span></li>
           <li><span class="pick-chip">Off the Strip</span> <span>Red Rock${priceOf("Red Rock")}: bowling, cinema, free parking${winter ? "; pool closed for the season" : ""}</span></li>
-          <li id="las-vegas-room-fit"><span class="pick-chip">5 or more in one unit</span> <span>Two-bedroom units at Grand Chateau (8), Tahiti Village (8) or Cancun Resort (6). <a href="./las-vegas-family-hotel-rooms.html">Compare rooms by setup</a></span></li>
+          <li id="las-vegas-room-fit"><span class="pick-chip">5 or more</span> <span>Two-bedroom units at Grand Chateau (8), Tahiti Village (8) or Cancun Resort (6). <a href="./las-vegas-family-hotel-rooms.html">Compare rooms by setup</a></span></li>
         </ul>
-        <p class="price-basis"><strong>Main catch:</strong> ${lasVegasFees.length} of the 10 charge a nightly hotel fee, about ${lasVegasFeeRange}. Google may not include it.${winter ? ` ${closedPools.length} list their pool as closed for the winter.` : ""}</p>
+        <p class="price-basis"><strong>Main catch:</strong> ${lasVegasFees.length} of the 10 charge a nightly hotel fee, about ${lasVegasFeeRange}. Google may not include it.${winter ? ` ${closedPools.length} list no open pool this winter.` : ""}</p>
         <p class="price-basis"><strong>Parking:</strong> free at Red Rock, Tahiti Village and Cancun Resort; $20–$45 a day elsewhere.</p>${excaliburTotal && mandalayTotal ? `
-        <p class="price-basis"><strong>2 nights with a car, if the hotel fee is extra:</strong> Excalibur ${excaliburTotal}, Mandalay Bay ${mandalayTotal}. Estimates, before any tax Google left out.</p>` : ""}
+        <p class="price-basis"><strong>2 nights with a car, if the hotel fee is extra:</strong> Excalibur ${excaliburTotal}, Mandalay Bay ${mandalayTotal}. Estimates, before any tax not shown.</p>` : ""}
       </section>
       <section class="container trust-panel" aria-label="Review status">
         <p><strong>Rooms, fees and pools checked:</strong> December 15, 2026 (New York-New York from a May copy). <strong>Online-review themes sampled:</strong> July 2026. ${liveFour ? `<strong>Google family prices seen:</strong> ${lasVegasSeenLong}.` : "No current family price shown."}</p>
@@ -1335,14 +1339,14 @@ ${rows}
               </tbody>
             </table>
           </div>
-          <p class="review-label chi-table-note">${liveFour ? "Google does not name the room it priced, so the room shown may cost more. " : ""}Fees, parking and room sizes come mostly from Travelocity, read December 15 (New York-New York: a May copy); tax may be extra. "With car + fee" counts the fee as extra; if Google already included it, you pay less.${winter ? " Pools can open or close early, so ask the hotel." : ""} Sources and dates are in each hotel card.</p>
+          <p class="review-label chi-table-note">${liveFour ? "Google does not name the room it priced, so the room shown may cost more. " : ""}Fees, parking and room sizes come mostly from Travelocity, read December 15 (New York-New York: a May copy); tax may be extra. ${liveFour ? `"With car + fee" counts the fee as extra; if Google already included it, you pay less. Fees are shown rounded.` : ""}${winter ? " Pools can open or close early, so ask the hotel." : ""} Sources and dates are in each hotel card.</p>
           <details id="las-vegas-price-basis" style="scroll-margin-top: 80px"><summary>Full price basis</summary><p>${esc(lasVegasPriceBasis)}</p></details>
           <details><summary>Spreadsheet copy</summary><p><a href="https://familytripwise.com/where-to-stay/las-vegas-family-hotels.html#hotel-comparison">Direct link to this comparison</a> or <a href="../downloads/las-vegas-family-hotels.csv" download>download the ten-hotel comparison (.csv)</a>. The download keeps each hotel's Google prices, dates, party and price limits.</p></details>
         </div>
       </section>
 ${holiday}      <section id="las-vegas-hotel-cards" class="container page-section" style="scroll-margin-top: 80px">
         <div class="section-heading"><p class="eyebrow">Hotel cards</p><h2>All 10 hotels: rooms, fees, pools and reviews</h2></div>
-        <p>${liveFour ? `Weekend prices: family of 4 (${esc(q18Party)}), ${esc(g18Sets.weekend.label)}, Google Hotels, seen ${lasVegasSeen}; estimates, not quotes. ` : ""}Lowest weekend price first.</p>
+        <p>${liveFour ? `Weekend prices: family of 4 (${esc(q18Party)}), ${esc(g18Sets.weekend.label)}, Google Hotels, seen ${lasVegasSeen}; estimates, not quotes. Lowest weekend price first.` : "Open a hotel for its room, fees and what to ask."}</p>
         <div class="detail-card-grid hotel-card-grid" style="grid-template-columns: 1fr;">
 ${cards}
         </div>
@@ -1358,8 +1362,8 @@ ${faqs.map(([question, answer]) => `          <details class="detail-card hotel-
         <p>On December 15, 2026 we read each hotel's Travelocity listing, plus the official pool pages of Four Seasons, Tahiti Village, Resorts World and Red Rock. Each card gives its dates.</p>
         <details class="detail-card hotel-card"><summary><strong class="hotel-card-title">Method and all sources</strong></summary>
         <ul>
-          <li>Fees, parking, breakfast prices and "sleeps" numbers come from Travelocity, a booking site whose fee lists may be incomplete. The exceptions are Marriott's "No Resort Fees" (read November 5) and Cancun Resort's free self parking (Hilton, read December 15).</li>
-          <li>Winter pools: Four Seasons posts the status of its own pool and of Mandalay Bay's. Tahiti Village, Resorts World and Red Rock post their own. Excalibur, New York-New York, Vdara and Cancun Resort dates come from Travelocity.</li>
+          <li>Fees, parking, breakfast prices and "sleeps" numbers come from Travelocity, a booking site whose fee lists may be incomplete. The exceptions are Marriott's "No Resort Fees" and $25 valet (read November 5) and Cancun Resort's free self parking (Hilton, read December 15).</li>
+          <li>Winter pools: Four Seasons posts the status of its own pool and of Mandalay Bay's. Tahiti Village, Resorts World and Red Rock post their own. Excalibur, New York-New York, Vdara and Cancun Resort dates come from Travelocity, and so does Red Rock's March reopening.</li>
           <li>MGM's own pages (Mandalay Bay, Vdara, Excalibur, New York-New York) could not be read again. Their themes and attractions come from our July 22, 2026 reading.</li>
           <li>"2 nights with a car" adds two days of the cheapest parking listed and two nights of the hotel fee to Google's price.</li>
           <li>Reviews paraphrase a small sample from public booking and review sites. They are not representative ratings or firsthand stays.</li>

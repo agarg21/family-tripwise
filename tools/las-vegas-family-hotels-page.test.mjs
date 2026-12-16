@@ -114,16 +114,24 @@ test("fees, car totals and winter pools come from one record, and winter wording
   const built = pages.lasVegasFamilyHotelPage("2026-12-16");
   assert.match(built, /9 of the 10 charge a nightly hotel fee, about \$40–\$62\./);
   // 2-night price + 2 nights of the fee + 2 days of the cheapest parking.
-  for (const [name, price] of [["Excalibur", 399], ["Mandalay Bay", 679], ["Vdara", 848], ["Resorts World Hilton", 1173]]) {
-    const total = price + Math.round(basics[name].fee * 2) + basics[name].park * 2;
+  assert.deepEqual(Object.fromEntries(Object.entries(basics).map(([name, item]) => [name, [item.fee, item.park]])), { // docs/research/las-vegas-hotel-rooms-fees-pools-2026-12-15.md
+    "Mandalay Bay": [56.69, 20], "Four Seasons": [62.36, 45], Vdara: [62.36, 40], "Grand Chateau": [null, 25], "Tahiti Village": [44.07, 0], "Cancun Resort": [39.55, 0], Excalibur: [51.02, 20], "New York-New York": [51.02, 20], "Resorts World Hilton": [62.36, 25], "Red Rock": [62.15, 0]
+  });
+  for (const [name, total] of [["Excalibur", 541], ["Mandalay Bay", 832], ["Vdara", 1053], ["Resorts World Hilton", 1348]]) {
     assert.ok(built.includes(`<b>≈ $${total.toLocaleString("en-US")}</b>`), `${name} ${total}`);
   }
   assert.equal((built.match(/class="with-car"/g) || []).length, 4, "only hotels with both nights priced get a total");
   for (const item of Object.values(basics)) if (item.park) assert.ok(item.parking.includes(`$${item.park}`), item.parking);
-  assert.match(built, /5 list their pool as closed for the winter/);
+  assert.match(built, /5 list no open pool this winter/);
   assert.match(built, /Which Las Vegas hotel pools are open in winter\?/);
+  assert.match(built, /Heated main pool closed until Jan 1, 2027/);
+  const january = pages.lasVegasFamilyHotelPage("2027-01-02");
+  assert.match(january, /was due back Jan 1, 2027 \(not rechecked\)/);
+  assert.doesNotMatch(january, /closed until Jan 1|\(heated main pool due back|expects its heated/);
+  const unpriced = pages.lasVegasFamilyHotelPage("2027-01-15");
+  assert.doesNotMatch(unpriced, /lowest 2-night price|Lowest weekend price|Lowest price|With car \+ fee/i);
   const spring = pages.lasVegasFamilyHotelPage("2027-03-01");
-  assert.doesNotMatch(spring, /this winter|for the winter|Closed until|in January|due back|closed for the season/);
+  assert.doesNotMatch(spring, /this winter|for the winter|for winter|Closed until|in January|due back|closed for the season/);
   assert.doesNotMatch(pages.lasVegasHotelComparisonCsv("2027-03-01"), /this winter|Closed until|due back/);
 });
 
