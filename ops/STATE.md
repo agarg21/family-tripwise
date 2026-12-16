@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-15 transactions=18
-run: {id: 2026-12-16T00:03Z, started_at: 2026-12-16T00:03Z}
-last_public_release: 6d49a9ed 12-15 ski pages: lift counts we read now show (Stevens Pass, Killington, Windham) (live); before: 73cea426 Orlando Christmas
+today: 2026-12-15 transactions=19
+run: none
+last_public_release: 46a01cb2 12-15 theme-park Christmas page: Dec 24-25 openings, prices re-read, Knott's added (live); before: 6d49a9ed ski lift counts
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 49 of 116 in 12-14 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-16 (00:03Z run) G16 step 3 (live 46a01cb2): theme-park Christmas page re-read: 11 parks (Knott's new), 10 priced (≈ $156-$380 for 4), Dec 24/25 column; fixed a wrong 'separate ticket' line and a stale $49 Great Adventure price ($39). SA page: SeaWorld open both days. Integrity PASS_WITH_P3 (c2), persona 3.92, design 4.0. 2 trend flags closed. NEXT: first ET-day run of Dec 16 (this-week, Muse, sweep); A5 answer; Chicago hotels (audit 1); picks row 1 from Dec 17.
 - 12-15 (23:05Z run) Live defect (live 6d49a9ed): Stevens Pass said "No count in 7 days" and a Dec 4 target though its page had 3 of 14 lifts; it opened Dec 13. Lift totals now on file for Stevens Pass, Killington, Windham (old 12 would have hidden opening-day counts of 9); old or failed reads get an honest dated line. Integrity PASS_WITH_P3 (c2), persona 3.88, design 4.1. NEXT: trend flag t-a0d18486fc (Secret Chicago January list, normal); A5 answer; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
 - 12-15 (22:03Z run) G16 (live 73cea426): Orlando Christmas design P2s closed: 24 outings fold to one row each (as NYC, Boston), dated night-lights hero + Lake Eola tree photo, unpriced headliners named beside the cost range. Integrity PASS_WITH_P3, persona 3.67, design 3.86. Two trend flags closed. NEXT: A5 answer; hotel July facts; Chicago hotels (audit 1); picks row 1 from Dec 17.
-- 12-15 (21:03Z run) G16 step 4 (live 62a3d563): Boston Christmas page 6 -> 14 outings, 5 priced for a family of 4 (≈ $20-$153), Christmas Eve/Day cards (La Salette lights free on Dec 25). Integrity PASS_WITH_P3 (c3), persona 4.2, design 3.86. Milk Mart flag closed (2025 page only).
