@@ -16,6 +16,8 @@ const pagePath = join(root, "site", "where-to-stay", "las-vegas-family-hotels.ht
 
 // The Jan 22 weekend leaves the page Jan 15, 2027 (a week before arrival); holiday tables leave Dec 18 and Dec 25.
 const weekendLive = buildDay < "2027-01-15";
+// Winter pool wording (read Dec 15, 2026) leaves the page March 1, 2027.
+const winterLive = buildDay < "2027-03-01";
 
 function schemas(html) {
   return [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((match) => JSON.parse(match[1]));
@@ -44,23 +46,18 @@ test("publishes one canonical ten-hotel Las Vegas comparison", () => {
   assert.equal((sitemap.match(/https:\/\/familytripwise\.com\/where-to-stay\/las-vegas-family-hotels\.html/g) || []).length, 1);
   for (const name of names) assert.ok(html.includes(name), `missing ${name}`);
   assert.equal((html.match(/<details class="detail-card hotel-card" id="las-vegas-hotel-\d+"/g) || []).length, 10);
-  assert.equal((html.match(/<h4>Themes in online reviews sampled July 2026<\/h4>/g) || []).length, 10);
+  assert.equal((html.match(/<summary>Themes in online reviews sampled July 2026<\/summary>/g) || []).length, 10);
   assert.equal((html.match(/https:\/\/www\.google\.com\/maps\/search\/\?api=1&amp;query=/g) || []).length, 10);
   // G18 (D39): a Fri-Sun weekend for 2 adults + kids 5 and 8; figures tested in tools/las-vegas-weekend-prices.test.mjs.
   assert.match(html, /<th>Weekend price \(family of 4\)<\/th>/);
   if (weekendLive) assert.match(html, /Google Hotels listing prices per night for 2 adults \+ kids 5 and 8/);
   if (weekendLive) assert.ok(html.indexOf("Cheapest first where both nights were priced") < html.indexOf('<table class="comparison-table hotel-comparison'));
-  assert.equal((html.match(/<dt>Weekend price \(family of 4\)<\/dt>/g) || []).length, 10);
-  assert.equal((html.match(/Google prices are listing prices for 2 adults and 2 kids, not a quote or a five-person suite price/g) || []).length, 10);
-  assert.doesNotMatch(html, /\$\d[\d,]*-\$\d[\d,]*\+|planning band|Planning USD|Older sample\b|\(Jul 22\)|\$106\b|\$119\b/);
-  for (const card of html.matchAll(/<details class="detail-card hotel-card" id="las-vegas-hotel-\d+"[^>]*>([\s\S]*?)<\/details>/g)) {
-    const priceContext = card[1].match(/<section><h4>Price context and key check<\/h4>([\s\S]*?)<\/section>/)[1];
-    assert.doesNotMatch(priceContext, /\b(recent|current) public|July 22 public/i);
-  }
+  for (const label of ["Room for 4", "Weekend price", "Nightly hotel fee", "Parking a day", "Breakfast", winterLive ? "Pool this winter" : "Pool"]) assert.equal((html.match(new RegExp(`<dt>${label}</dt>`, "g")) || []).length, 10, label);
+  assert.doesNotMatch(html, /\$\d[\d,]*-\$\d[\d,]*\+|planning band|Planning USD|Older sample\b|\(Jul 22\)|\$106\b|\$119\b|September 16|Room capacity checked/);
   assert.doesNotMatch(html, /rough total nightly price|Rough total\/night/);
-  if (weekendLive) assert.match(html, /Google family prices seen December 2, 2026/);
-  assert.match(html, /Older: Mandalay Bay, Vdara, Excalibur and New York-New York, from July 22, 2026/);
-  assert.match(html, /Hilton says cribs and confirmed connecting rooms are unavailable, while Expedia lists free cribs on request/);
+  if (weekendLive) assert.match(html, /Google family prices seen:<\/strong> December 2, 2026/);
+  assert.match(html, /MGM's own pages \(Mandalay Bay, Vdara, Excalibur, New York-New York\) could not be read again\.[^<]*July 22, 2026/);
+  assert.match(html, /Hilton says cribs are not available, while Travelocity lists free cribs, so ask the resort/);
   assert.match(html, /images\/las-vegas-excalibur-2022\.webp/);
   assert.match(html, /width="1600" height="1068"/);
   assert.match(html, /Alberto-g-rovi/);
@@ -79,8 +76,8 @@ test("keeps visible FAQ and schema aligned", () => {
   const faq = blocks.find((block) => block["@type"] === "FAQPage");
 
   assert.equal(itemList.itemListElement.length, 10);
-  assert.equal(faq.mainEntity.length, 3);
-  assert.equal((html.match(/<details class="detail-card hotel-card faq-card">/g) || []).length, 3);
+  assert.equal(faq.mainEntity.length, winterLive ? 4 : 3);
+  assert.equal((html.match(/<details class="detail-card hotel-card faq-card">/g) || []).length, winterLive ? 4 : 3);
   const visible = html.slice(0, html.indexOf('<script type="application/ld+json">'));
   for (const question of faq.mainEntity.map((item) => item.name)) {
     assert.ok(visible.includes(`<h3 class="hotel-card-title">${question}</h3>`), `FAQ is not visible: ${question}`);
@@ -101,33 +98,33 @@ test("routes from home, the stay guide, and the activity decision flow", () => {
   assert.equal((activity.match(/href="\.\.\/where-to-stay\/las-vegas-family-hotels\.html"/g) || []).length, 1);
 });
 
-test("surfaces three source-backed five-plus starts without implying price or availability", () => {
+test("routes a party of five or more to two-bedroom units without implying price or availability", () => {
   const html = readFileSync(pagePath, "utf8");
-  const snapshot = html.match(/<dl class="snapshot"[^>]*>([\s\S]*?)<\/dl>/)[1];
-  const branch = snapshot.match(/<div><dt>Five or more<\/dt><dd>([\s\S]*?)<\/dd><\/div>/)[1];
-  assert.equal((snapshot.match(/<dt>/g) || []).length, 4);
-  assert.equal((branch.match(/<a /g) || []).length, 3);
-  for (const [label, capacity] of [
-    ["Grand Chateau two-king two-bedroom villa", "up to eight guests"],
-    ["Tahiti Village Royal Tahitian", "up to eight guests"],
-    ["Cancun two-bedroom suite", "four to six guests"]
-  ]) {
-    assert.ok(branch.includes(`${label}</a> (${capacity})`));
-    assert.ok(html.includes(`${label} is listed for ${capacity}.`));
+  const pick = html.match(/<li id="las-vegas-room-fit">([\s\S]*?)<\/li>/)[1];
+  assert.match(pick, /Two-bedroom units at Grand Chateau \(8\), Tahiti Village \(8\) or Cancun Resort \(6\)/);
+  assert.match(pick, /href="\.\/las-vegas-family-hotel-rooms\.html"/);
+  assert.doesNotMatch(pick, /\$|guaranteed|available for your dates|best for every family/i);
+  for (const text of ["two-bedroom villas sleep 8 (Travelocity)", "The two-bedroom suite sleeps 8 (Travelocity)", "two-bedroom suites sleep 6 (Travelocity)", "a family of 5 should price two rooms and ask if they connect"]) assert.ok(html.includes(text), text);
+});
+
+test("fees, car totals and winter pools come from one record, and winter wording expires", () => {
+  const pages = createFamilyHotelPages({ esc: (value) => String(value), pageShell: ({ body }) => body });
+  const { lasVegasBasics: basics, hotelCatalog } = pages;
+  assert.deepEqual(Object.keys(basics).sort(), hotelCatalog["las-vegas"].map((hotel) => hotel.shortName).sort());
+  const built = pages.lasVegasFamilyHotelPage("2026-12-16");
+  assert.match(built, /9 of the 10 charge a nightly hotel fee, about \$40–\$62\./);
+  // 2-night price + 2 nights of the fee + 2 days of the cheapest parking.
+  for (const [name, price] of [["Excalibur", 399], ["Mandalay Bay", 679], ["Vdara", 848], ["Resorts World Hilton", 1173]]) {
+    const total = price + Math.round(basics[name].fee * 2) + basics[name].park * 2;
+    assert.ok(built.includes(`<b>≈ $${total.toLocaleString("en-US")}</b>`), `${name} ${total}`);
   }
-  assert.match(branch, /Vdara: two-bedroom luxury suite or two rooms/);
-  assert.match(branch, /same-date five-guest totals, not older July room samples/);
-  assert.ok(html.indexOf("Five trip-style starts") > 0 && html.indexOf("Five trip-style starts") < html.indexOf(snapshot));
-  assert.equal((html.match(/Room capacity checked September 16, 2026/g) || []).length, 4);
-  assert.equal((html.match(/>Official room record<\/a>/g) || []).length, 4);
-  assert.match(html, /Studios and one-bedroom suites max at four/);
-  assert.match(html, /Vdara two-bedroom luxury suite is listed for up to six guests/);
-  assert.doesNotMatch(html, /luxury suites is listed/);
-  assert.match(html, /two rooms without assuming they connect/);
-  assert.match(html, /two-king, two-sofa-bed category has two bathrooms and does not permit cribs or rollaways/);
-  assert.match(html, /Four room-capacity records spot-checked September 16, 2026/);
-  assert.match(html, /This does not renew prices or other hotel facts/);
-  assert.doesNotMatch(branch, /\$|guaranteed|available for your dates|best for every family/i);
+  assert.equal((built.match(/class="with-car"/g) || []).length, 4, "only hotels with both nights priced get a total");
+  for (const item of Object.values(basics)) if (item.park) assert.ok(item.parking.includes(`$${item.park}`), item.parking);
+  assert.match(built, /5 list their pool as closed for the winter/);
+  assert.match(built, /Which Las Vegas hotel pools are open in winter\?/);
+  const spring = pages.lasVegasFamilyHotelPage("2027-03-01");
+  assert.doesNotMatch(spring, /this winter|for the winter|Closed until|in January|due back|closed for the season/);
+  assert.doesNotMatch(pages.lasVegasHotelComparisonCsv("2027-03-01"), /this winter|Closed until|due back/);
 });
 
 test("renders the page from the same hotel room records used in the branch", () => {
@@ -135,14 +132,8 @@ test("renders the page from the same hotel room records used in the branch", () 
   const pages = createFamilyHotelPages({ esc, pageShell: ({ body }) => body });
   const rendered = pages.lasVegasFamilyHotelPage();
   assert.ok(readFileSync(pagePath, "utf8").replace(/<p class="holiday-nudge">.*?<\/p>/, "").includes(rendered), "generated body differs from the record renderer"); // the G17 holiday nudge is placed after rendering
-  assert.equal((rendered.match(/<section id="las-vegas-trip-picks"[\s\S]*?<\/section>/)[0].match(/<li><strong>/g) || []).length, 5); // the five trip-style starts
-  assert.equal((rendered.match(/<th>/g) || []).length, 3 + 4 * (buildDay < "2026-12-18" ? 2 : buildDay < "2026-12-25" ? 1 : 0)); // comparison + each live holiday table
-  for (const source of [
-    "https://vdara.mgmresorts.com/en/hotel.html",
-    "https://www.marriott.com/en-us/hotels/lasvg-marriotts-grand-chateau/rooms/",
-    "https://tahitivillage.com/booknow/",
-    "https://www.hiltongrandvacations.com/en/resorts-and-destinations/las-vegas/cancun-las-vegas-a-hilton-vacation-club"
-  ]) assert.ok(rendered.includes(`href="${source}">Official room record</a>`));
+  assert.equal((rendered.match(/<th>/g) || []).length, 4 + 4 * (buildDay < "2026-12-18" ? 2 : buildDay < "2026-12-25" ? 1 : 0)); // comparison + each live holiday table
+  for (const source of ["https://tahitivillage.com/resort-experiences-amenities/pool-lazy-river/", "https://www.rwlasvegas.com/pools/", "https://redrockresort.com/see-and-do/pool/", "https://www.fourseasons.com/lasvegas/services-and-amenities/"]) assert.ok(rendered.includes(`href="${source}"`), source);
 });
 
 test("exports the same ten hotels with dated price and capacity limits", () => {
@@ -154,9 +145,9 @@ test("exports the same ten hotels with dated price and capacity limits", () => {
 
   assert.equal(csv, pages.lasVegasHotelComparisonCsv());
   assert.equal(rows.length, 11);
-  assert.equal(rows[0].length, 15 + holidayColumns);
-  assert.ok(rows.every((row) => row.length === 15 + holidayColumns));
-  assert.equal(rows.slice(1).filter((row) => row[8 + holidayColumns] === "September 16, 2026").length, 4);
+  assert.equal(rows[0].length, 19 + holidayColumns);
+  assert.ok(rows.every((row) => row.length === 19 + holidayColumns));
+  for (const [heading, pattern] of [["Nightly hotel fee", /^(About \$\d+ a night|None \(Marriott\))$/], ["Parking a day", /Free|\$\d+/], ["Room for 4", /queens|king/i]]) for (const row of rows.slice(1)) assert.match(row[rows[0].indexOf(heading)], pattern);
   for (const row of rows.slice(1)) {
     if (weekendLive) assert.match(row[3], /^((≈ )?\$[\d,]+ per night|No price shown on Dec 2)/);
     assert.equal(row[4 + holidayColumns], "2 adults + kids 5 and 8");

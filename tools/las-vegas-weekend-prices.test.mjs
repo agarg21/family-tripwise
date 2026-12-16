@@ -45,7 +45,7 @@ test("the table ranks both-night averages, then one-night figures, then unpriced
   assert.deepEqual(one, [254, 429, 3571]);
   assert.ok(table.indexOf("≈ $587") < table.indexOf("$254 a night") && table.indexOf("$3,571 a night") < table.indexOf("No price shown"));
   const glance = built.match(/<section id="las-vegas-budget-glance"[\s\S]*?<\/section>/)[0];
-  assert.match(glance, /From ≈ \$340<\/strong> Strip pools, suites and kitchens <small>\(Mandalay Bay, 2 nights ≈ \$679; both-night prices up to \$587 a night; 1 more with one night priced, listed below\)/);
+  assert.match(glance, /From ≈ \$340<\/strong> Strip resorts and suites <small>\(Mandalay Bay, 2 nights ≈ \$679; both-night prices up to \$587 a night; 1 more with one night priced, listed below\)/);
   // One-night prices above the lead move to the group's details line (LV persona P2, 11-22), still labelled with their night.
   assert.match(glance, /<details>[\s\S]*One night priced: Four Seasons \$3,571, Friday only\. No price shown: Grand Chateau\./ /* a bracket over ~25 words moves its unpriced names here (design P2 12-04) */);
   // The glance's 2-night sum is the table's Fri + Sat sum for the same hotel (never a nightly figure doubled).
@@ -55,7 +55,7 @@ test("the table ranks both-night averages, then one-night figures, then unpriced
   assert.match(glance, /\(Excalibur, 2 nights ≈ \$399; 1 more with one night priced, listed below\)/);
   assert.match(glance, /One night priced: New York-New York \$254, Friday only\./);
   assert.match(glance, /taxes, resort fees and parking not shown/);
-  assert.match(glance, /Some of these pools are seasonal/);
+  assert.match(glance, /5 of the 10 list their pool as closed for the winter/);
 });
 
 test("holiday tables and the weekend leave a week before arrival", () => {

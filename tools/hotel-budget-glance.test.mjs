@@ -39,5 +39,5 @@ test("Q18p: Las Vegas Fits line rests on each hotel's own record", () => {
   assert.match(text("Tahiti Village Resort"), /lazy river/);
   assert.match(text("Hilton Vacation Club Cancun Resort Las Vegas"), /waterslides/);
   assert.match(text("Four Seasons Hotel Las Vegas"), /non-gaming[\s\S]*Mandalay Beach/);
-  assert.match(box, /The catch:<\/strong> taxes, resort fees and parking can sit on top/);
+  assert.match(box, /Main catch:<\/strong> 9 of the 10 charge a nightly hotel fee[^<]*Google may not include it/);
 });
