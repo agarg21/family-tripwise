@@ -6855,7 +6855,7 @@
         {
           "id": "rockefeller-tree",
           "label": "Open on Christmas Day",
-          "note": "lit for 24 hours; 5 more list hours or a show that day",
+          "note": "lit for 24 hours; 6 more list hours, a show or a service that day",
           "from": "2026-12-15",
           "until": "2026-12-25",
           "days_link": true
@@ -6869,6 +6869,20 @@
         }
       ],
       "news": [
+        {
+          "from": "2026-12-16",
+          "until": "2026-12-24",
+          "name": "Free entry at St. John the Divine",
+          "text": "the giant cathedral uptown dropped its entry fee ($20 a person suggested). Giant puppets join the 4 p.m. carol service on Dec 24, no passes needed (cathedral and I LOVE NY, Dec 16).",
+          "href": "#st-john-divine"
+        },
+        {
+          "from": "2026-12-25",
+          "until": "2027-01-10",
+          "name": "Free entry at St. John the Divine",
+          "text": "the giant cathedral uptown dropped its entry fee this season; $20 a person is suggested (cathedral and I LOVE NY, Dec 16).",
+          "href": "#st-john-divine"
+        },
         {
           "from": "2026-12-15",
           "until": "2026-12-17",
@@ -7208,9 +7222,10 @@
           "ids": [
             "nybg-train-show",
             "radio-city",
-            "amnh-origami-tree"
+            "amnh-origami-tree",
+            "st-john-divine"
           ],
-          "why": "The conservatory trains are indoors, with more outdoors. The show and the museum tree are indoors."
+          "why": "The conservatory trains are indoors, with more outdoors. The show, the museum tree and the cathedral are indoors, and cathedral entry is free."
         },
         {
           "label": "Free for under-3s",
@@ -7276,6 +7291,14 @@
             "read": "2026-12-16",
             "dec24": "shows at 11 a.m., 2, 5 and 8 p.m., per NYTIX",
             "day_price": "From ≈ $180 for 4 on Nov 30, per a local guide; Christmas may cost more"
+          },
+          {
+            "id": "st-john-divine",
+            "short": "St. John the Divine cathedral",
+            "dec25": "open",
+            "dec25_note": "10:30 a.m. service only; visiting hours not posted",
+            "dec24": "carol service with giant puppets, 4 to 5:30 p.m., no passes needed",
+            "read": "2026-12-16"
           },
           {
             "id": "big-apple-circus",
@@ -9340,6 +9363,71 @@
             {
               "label": "NY Waterway Kids Ride Free for the Holidays page",
               "url": "https://www.nywaterway.com/KidsFreeHolidays.aspx"
+            }
+          ]
+        },
+        {
+          "id": "st-john-divine",
+          "name": "Cathedral of St. John the Divine",
+          "place": "1047 Amsterdam Ave at 112th St, Morningside Heights, Manhattan",
+          "dates": [
+            "Open Mon to Sat 9:30 a.m. to 5 p.m. and Sun noon to 5 p.m., per the cathedral.",
+            {
+              "text": "Christmas Eve and Christmas Day visiting hours aren't posted, only services.",
+              "until": "2026-12-25"
+            },
+            "No end date is given for free entry."
+          ],
+          "table_when": "Daily, 9:30 a.m.-5 p.m. (Sun from noon)",
+          "answer_when": "daily; no end date posted",
+          "start_on": "2026-12-16",
+          "end_on": "2027-01-15",
+          "end_unconfirmed": true,
+          "free": true,
+          "free_note": "$20 a person donation suggested",
+          "cost_note": "Pay as you wish since this Christmas season, after about a decade with an entry fee, per I LOVE NY, the state tourism site.",
+          "cost_priced": "The cathedral says entry is free, with a suggested donation of $20 per person (≈ $80 for 4 if you give it all).",
+          "kids": [
+            {
+              "text": "Christmas Eve, Thu Dec 24: giant puppets tell the Christmas story at the 4 to 5:30 p.m. carol service; music from 3:40 p.m., no passes needed",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "Christmas Day, Fri Dec 25: one service, at 10:30 a.m., no passes needed",
+              "until": "2026-12-25"
+            },
+            "Indoors, so it works on a cold or wet day",
+            "Wheelchair ramp just north of the main entrance; stroller rules aren't posted"
+          ],
+          "extra": "Guided tours and concerts still need tickets.",
+          "watch": "Another page on the cathedral's site still says sightseeing is paid and suggests timed tickets, so check before you go. The grounds are closed Monday to Friday for the school there. Leave large bags behind. Subway 1, B or C to 110th St; no public parking.",
+          "observed_on": "2026-12-16",
+          "sources": [
+            {
+              "label": "Cathedral: Plan your visit (free entry, hours, access) (read Dec 16)",
+              "url": "https://www.stjohndivine.org/visit"
+            },
+            {
+              "label": "Cathedral: Hours and admission (grounds, older paid wording) (read Dec 16)",
+              "url": "https://www.stjohndivine.org/visit/hours-admission"
+            },
+            {
+              "label": "Cathedral: Christmas Eve carols with puppets (read Dec 16)",
+              "url": "https://stjohndivine.org/calendar/58069/christmas-eve-lessons-and-carols",
+              "until": "2026-12-24"
+            },
+            {
+              "label": "Cathedral: Christmas services (read Dec 16)",
+              "url": "https://www.stjohndivine.org/2026-27-events",
+              "until": "2026-12-25"
+            },
+            {
+              "label": "I LOVE NY: free entry from this Christmas season (read Dec 16)",
+              "url": "https://www.iloveny.com/thebeat/post/new-york-citys-iconic-gothic-cathedral-opens-its-doors-for-free/"
+            },
+            {
+              "label": "Time Out: tours and concerts still ticketed (read Dec 16)",
+              "url": "https://www.timeout.com/newyork/news/north-americas-largest-gothic-cathedral-is-opening-its-doors-in-nyc-for-free-this-christmas-season-121626"
             }
           ]
         }

@@ -2081,6 +2081,46 @@
         "chip": "At parks that charge per person, the 4th grade pass covers kids under 16 and up to 3 adults."
       },
       "news_place": "National parks"
+    },
+    {
+      "id": "nyc-st-john-divine-free-entry-2026",
+      "type": "news",
+      "city": "New York City",
+      "title": "St. John the Divine is now free to enter, with giant puppets on Christmas Eve",
+      "when": "Cathedral hours: Monday to Saturday 9:30 a.m. to 5 p.m., Sunday noon to 5 p.m. The puppet carol service is Thursday, December 24, 4 to 5:30 p.m., with music from 3:40 p.m. Visiting hours for December 24 and 25 aren't posted. No end date is given for free entry.",
+      "cost": "Free, with a suggested donation of $20 per person, per the cathedral. I LOVE NY, the state tourism site, says the front-door charge lasted about a decade. Guided tours and concerts still need tickets, per Time Out.",
+      "booking": "No passes are needed for the Christmas Eve service. Another cathedral page still says sightseeing is paid and suggests timed tickets, so check before you go.",
+      "family": "The cathedral says giant pageant puppets retell the Christmas story and calls it a spectacle for all ages. A wheelchair ramp is just north of the main entrance; stroller rules aren't posted. Large bags are discouraged. Subway 1, B or C to 110th St.",
+      "official_url": "https://www.stjohndivine.org/visit",
+      "source_label": "Cathedral of St. John the Divine, Plan your visit",
+      "more_sources": [
+        {
+          "label": "Christmas Eve service page",
+          "url": "https://stjohndivine.org/calendar/58069/christmas-eve-lessons-and-carols"
+        },
+        {
+          "label": "Cathedral hours and admission page",
+          "url": "https://www.stjohndivine.org/visit/hours-admission"
+        },
+        {
+          "label": "I LOVE NY (Dec 16)",
+          "url": "https://www.iloveny.com/thebeat/post/new-york-citys-iconic-gothic-cathedral-opens-its-doors-for-free/"
+        },
+        {
+          "label": "Time Out (Dec 16)",
+          "url": "https://www.timeout.com/newyork/news/north-americas-largest-gothic-cathedral-is-opening-its-doors-in-nyc-for-free-this-christmas-season-121626"
+        }
+      ],
+      "observed_on": "2026-12-16",
+      "starts_on": "2026-12-16",
+      "sort_on": "2026-12-24",
+      "expires_on": "2026-12-24",
+      "third_party": false,
+      "post": {
+        "when": "Puppet carol service Thu Dec 24, 4-5:30 p.m. Open daily 9:30 a.m.-5 p.m., Sun from noon.",
+        "cost": "Free to enter; the cathedral suggests $20 a person. No passes needed for Christmas Eve.",
+        "catch": "Visiting hours for Dec 24-25 aren't posted. Tours and concerts still need tickets."
+      }
     }
   ]
 }

@@ -850,7 +850,7 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   const top = (day) => holidayCityPage("new-york-city", data, day).split('id="holiday-xmas-title"')[0];
   assert.doesNotMatch(top("2026-12-14"), /Open on Christmas Day:/);
   const openCount = (days("2026-12-15")[1].split("</ul>")[0].match(/<li>/g) ?? []).length;
-  assert.ok(top("2026-12-15").includes(`${openCount - 1} more list hours or a show that day (<a href="#holiday-xmas-title">see both days</a>)`));
+  assert.ok(top("2026-12-15").includes(`${openCount - 1} more list hours, a show or a service that day (<a href="#holiday-xmas-title">see both days</a>)`));
   // Christmas Eve: outings on regular hours carry that label, and the unknown list covers both days.
   assert.match(section("2026-12-15"), /#met-christmas-tree">[^<]*<\/a>: 10 a\.m\. to 5 p\.m\.\* /);
   assert.match(section("2026-12-15"), /Greeley Square Christmas Carousel<\/a>: 10 a\.m\. to 10 p\.m\., not in bad weather\*/);
@@ -1374,4 +1374,14 @@ test("New Year's Eve tables (read Dec 16): Boston and Chicago noon countdowns an
     assert.doesNotMatch(page("2027-01-01"), /new-years-eve|New Year&#39;s Eve/);
     assert.equal((page("2026-12-16").match(/href="#new-years-eve"/g) ?? []).length, 1);
   }
+});
+
+test("St. John the Divine card: free with the donation beside it, Christmas lines leave with their day, $ text hides with its read (trend flag 12-16)", () => {
+  const card = (d) => holidayCityPage("new-york-city", undefined, d).match(/<article id="st-john-divine"[\s\S]*?<\/article>/)[0];
+  assert.match(card("2026-12-17").match(/<summary>[\s\S]*?<\/summary>/)[0], /<strong>Free<\/strong> \(\$20 a person donation suggested\)/);
+  assert.match(card("2026-12-24"), /giant puppets/);
+  assert.doesNotMatch(card("2026-12-25"), /giant puppets|58069/);
+  assert.match(card("2026-12-25"), /one service, at 10:30 a\.m\./);
+  assert.doesNotMatch(card("2026-12-26"), /Dec 25: one service|Christmas Eve, Thu|2026-27-events/);
+  assert.ok(!holidayCityPage("new-york-city", undefined, "2027-01-16").includes('id="st-john-divine"'));
 });
