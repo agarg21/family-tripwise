@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-16 transactions=16
-run: {id: 2026-12-16T21:04Z, started_at: 2026-12-16T21:04Z}
-last_public_release: 47a11e20 12-16 New Year's Eve tables on Boston + Chicago Christmas pages; before: ac09e9fd San Antonio + San Diego
+today: 2026-12-16 transactions=17
+run: none
+last_public_release: e94499fb 12-16 Chicago, San Antonio, DC Christmas cards fold to one row; before: 47a11e20 NYE tables Boston + Chicago
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 135 in 12-16 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-16 (20:03Z run) G16 NYE (live 47a11e20): Boston and Chicago Christmas pages now have the New Year's Eve table (free library noon countdowns and $30 food-hall party in Boston; $20 Lincoln Park noon party and hourly ZooLights countdowns in Chicago). Integrity PASS_WITH_P3, persona 3.83/3.92, design 4.0/3.71 (D34 bar). NEXT: Chicago compact cards (design P2, by Dec 18); NYE tables for NYC + Orlando by Dec 26; Busch Gardens passes (audit 14); G18 re-price from Dec 18 (HOLDS); A5 answer; picks row 1 from Dec 17; Dec 18-19 ski openings.
-- 12-16 (19:03Z run) G16 NYE (live ac09e9fd): San Antonio and San Diego Christmas pages now have a New Year's Eve table (times, cost for 4, under-6 pick, free SD transit); it leads the page from Dec 26, leaves after Dec 31. Integrity PASS_WITH_P3, persona 3.83/3.67, design 4.14/4.0. Four trend flags closed. NEXT: same table (`new_years` block) for Boston + Chicago, then NYC + Orlando, by Dec 26; Busch Gardens passes (audit 14); G18 re-price from Dec 18 (HOLDS); A5 answer; picks row 1 from Dec 17; Dec 18-19 ski openings.
-- 12-16 (18:03Z run) G13 rank 13 (live dfb0ec12): Orlando with kids grew from 7 non-park outings in audit wording to 12 with costs for 4 (Wekiwa $6 a car by reservation, boat tour $60, airboat, Fun Spot, Kennedy ≈ $303), plus a theme park ticket table. Integrity PASS_WITH_P3 (c2), persona 3.92, design 4.3. Supermoon flag closed; resort-status read dispatched. NEXT: Busch Gardens passes (audit 14); G18 re-price from Dec 18 (HOLDS); A5 answer; picks row 1 from Dec 17; Dec 18-19 ski openings.
+- 12-16 (21:03Z run) G16 (live e94499fb): Chicago, San Antonio and DC Christmas outing cards now fold to one tap-to-open row (phone pages 41-44% shorter); closed rows carry reseller, select-date and fee caveats; Chicago drive-thru shows its ticket price. Integrity PASS_WITH_P3 (c2), persona 3.83/4.0/4.0, design 3.86/4.0/4.14 (Chicago on the D34 bar). NEXT: trend flag t-3d72c6ef19 (free CTA rides New Year's Eve: verify on transitchicago.com, add to the Chicago NYE table) together with Chicago Dec 24/25 day cards (`by_day`, design P2, by Dec 18); NYE tables for NYC + Orlando by Dec 26; G18 re-price from Dec 18 (HOLDS); A5 answer; picks row 1 from Dec 17; Dec 18-19 ski openings.
+- 12-16 (20:03Z run) G16 NYE (live 47a11e20): Boston and Chicago Christmas pages now have the New Year's Eve table (free library noon countdowns and $30 food-hall party in Boston; $20 Lincoln Park noon party and hourly ZooLights countdowns in Chicago). Integrity PASS_WITH_P3, persona 3.83/3.92, design 4.0/3.71 (D34 bar).
+- 12-16 (19:03Z run) G16 NYE (live ac09e9fd): San Antonio and San Diego Christmas pages now have a New Year's Eve table (times, cost for 4, under-6 pick, free SD transit); it leads the page from Dec 26, leaves after Dec 31. Integrity PASS_WITH_P3, persona 3.83/3.67, design 4.14/4.0. Four trend flags closed.
