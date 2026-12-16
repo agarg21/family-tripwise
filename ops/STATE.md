@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-16 transactions=4
-run: {id: 2026-12-16T09:04Z, started_at: 2026-12-16T09:04Z}
-last_public_release: 856cf9d7 12-16 Las Vegas where to stay: 6 areas with hotel fees, winter pools, 2-night totals and transport costs (live); before: ed262801 New York City with teens
+today: 2026-12-16 transactions=5
+run: none
+last_public_release: f7efc1ed 12-16 Las Vegas itinerary: three real days with ticket costs, hotel total, winter pools (live); before: 856cf9d7 LV where to stay
 active: none
 
 ## Holds (what, unblock)
@@ -18,7 +18,7 @@ active: none
 - /this-week/ (done Dec 16): first run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: Six Flags GA P2s; LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 12 artifact (ran Dec 13 06:00Z) processed 12-13 (58129b49); next cron Sat Dec 19 (dispatch from Dec 20 17:31Z if missing).
-- G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 7 list (ranks 1-40) done (SHAs + P3s: ops/runs). Dec 14 audit written (ops/page-quality/2026-12-14-audit.md); rank 1 (Chicago hotels) done 38dbb4bc; rank 2 (NYC) e303c00a; rank 3 (San Diego) 9e2a8dea; rank 4 (Las Vegas) 4e9e0972; rank 5 (San Antonio) e294e268; LV teens (rank 6) 586d1446; NYC teens (7) ed262801; LV stay (9) 856cf9d7; next NYC room-setups (8), LV itinerary (10). Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16; Chicago CAF cruise Dec 21. Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
+- G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 7 list (ranks 1-40) done (SHAs + P3s: ops/runs). Dec 14 audit written (ops/page-quality/2026-12-14-audit.md); rank 1 (Chicago hotels) done 38dbb4bc; rank 2 (NYC) e303c00a; rank 3 (San Diego) 9e2a8dea; rank 4 (Las Vegas) 4e9e0972; rank 5 (San Antonio) e294e268; LV teens (rank 6) 586d1446; NYC teens (7) ed262801; LV stay (9) 856cf9d7; LV itinerary (10) f7efc1ed; next NYC room-setups (8), LV kids (12). Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16; Chicago CAF cruise Dec 21. Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
 - GSC: newest snapshot 12-16 (data to Dec 14); scoreboard refreshed 12-16 05Z. Every run whose claim sees a newer ops/gsc-snapshots/*.md updates this pointer AND the scoreboard numbers in its ops commit.
 - Ski openings Dec 18-19 (LV Brian Head, Windham) no longer block deploys: rehearsal for Dec 19 and 20 clean at 6d49a9ed (lines retire themselves). Still re-read them per HOLDS.
 
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 135 in 12-16 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-16 (09:03Z run) G13 rank 10 (live f7efc1ed): LV itinerary: day 1 free, 2 days about $80, 3 days about $190 in tickets for 4; 2 hotel nights about $541-$1,053; closed winter pools said plainly. Integrity PASS_WITH_P3 (c3), persona 3.75, design 4.1 (c3). NEXT: Muse 12-16 review when it lands; daily sweep after 06:00 ET; A5 answer; Christmas/New Year price regen by Dec 18; LV kids page (old Shark Reef price); NYC room-setups (audit 8); picks row 1 from Dec 17.
 - 12-16 (08:04Z run) G13 rank 9 (live 856cf9d7): LV where to stay: 6 real areas; per-hotel fee, parking and pool from the hotel record; 2 nights with a car about $541-$1,053; trams, Monorail, Deuce costs. Integrity PASS_WITH_P3 (c2), persona 3.92, design 4.0 (c2). NEXT: Muse 12-16 review when it lands; daily sweep after 06:00 ET; A5 answer; Christmas/New Year price re-read by Dec 18; picks row 1 from Dec 17.
 - 12-16 (07:03Z run) G13 rank 7 (live ed262801): NYC teens: 12 picks cheapest first with family-of-4 costs; Edge and two free stores added; SPYGAMES under-13 rule and Tenement $3 fee corrected; two days from about $224. Integrity PASS_WITH_P3 (c2), persona 3.67, design 4.14 (c2). NEXT: Muse 12-16 review when it lands; daily sweep after 06:00 ET; A5 answer; Christmas/New Year price re-read by Dec 18; NYC room-setups (audit 8); picks row 1 from Dec 17.
-- 12-16 (06:03Z run) G13 rank 6 (live 586d1446): LV teens: 10 picks cheapest first with family-of-4 costs; STRAT (X-Scream closed) and SlotZilla added; Strip teen curfew; 2027 Neon price; two days from about $186. Integrity PASS_WITH_P3 (c2), persona 3.83, design 4.0 (c2).
