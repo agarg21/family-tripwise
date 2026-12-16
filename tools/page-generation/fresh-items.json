@@ -49,45 +49,68 @@
       "id": "orlando-universal-holidays-2026",
       "type": "event",
       "city": "Orlando",
-      "title": "Holidays at Universal Orlando: included in theme park admission",
-      "when": "November 14 to January 3 at Universal Studios Florida, Universal Islands of Adventure and Universal Epic Universe. Universal gives the dates without a year; we read them as November 14, 2026 to January 3, 2027.",
-      "cost": "Included in theme park admission, per Universal’s events guide; it names no separate holiday ticket. Check the current day-ticket price with Universal.",
-      "booking": "No separate event ticket. The holiday entry in Universal’s events guide lists no extras or prices, so any paid add-ons are not covered here.",
-      "family": "It comes with a day ticket rather than a separate evening party ticket. Show times were not published on the guide; check the park schedule before planning around nap or bed times.",
-      "official_url": "https://blog.discoveruniversal.com/events/complete-guide-to-events-experiences-at-universal-orlando-resort-this-year/",
-      "source_label": "Universal Orlando events guide (Discover Universal, revised September 23, 2026)",
-      "observed_on": "2026-10-29",
+      "title": "Holidays at Universal Orlando: Macy's parade and Grinch show included with park tickets",
+      "when": "To January 3, 2027. The Holiday Parade featuring Macy's is at Universal Studios Florida; Grinchmas is at Islands of Adventure; the Hogwarts Castle light show runs every evening from dusk to close.",
+      "cost": "Holiday shows add nothing to a park ticket. The parade is in Universal Studios Florida and Grinchmas is in Islands of Adventure, so seeing both takes a ticket to both parks. Universal's FAQ does not say whether Epic Universe's holiday extras are included. We could not read a day-ticket price.",
+      "booking": "The parade needs no reservation. The Grinch character breakfast (reservation required) and the 2.5-hour Holiday Tour cost extra; Universal's guide posts no prices for them.",
+      "family": "Parade start times are only in the Universal Orlando Resort app. Universal says to arrive 25 to 30 minutes early, so check the time before you plan naps or dinner.",
+      "official_url": "https://blog.discoveruniversal.com/events/guide-to-the-holidays-at-universal-orlando-resort/",
+      "source_label": "Universal's holiday guide",
+      "observed_on": "2026-12-15",
       "starts_on": "2026-11-14",
       "sort_on": "2026-11-14",
       "expires_on": "2027-01-03",
       "third_party": false,
       "post": {
-        "when": "Nov 14 to Jan 3 at all three Universal Orlando theme parks.",
-        "cost": "Included with theme park admission; Universal names no separate holiday ticket.",
-        "catch": "Show times are not published yet: check the park schedule before planning naps."
-      }
+        "when": "Now to Jan 3 at Universal Orlando.",
+        "cost": "No extra cost: parade with a Universal Studios Florida ticket, Grinchmas with Islands of Adventure.",
+        "catch": "Seeing both takes tickets to both parks. Parade times are only in the app; arrive 25-30 minutes early."
+      },
+      "more_sources": [
+        {
+          "label": "parade page",
+          "url": "https://www.universalorlando.com/web/en/us/things-to-do/events/universals-holiday-parade"
+        }
+      ]
     },
     {
       "id": "london-hyde-park-winter-wonderland-2026",
       "type": "event",
       "city": "London",
-      "title": "Hyde Park Winter Wonderland: every visitor needs a booked entry slot",
-      "when": "Every day from Thursday, November 19, 2026 to Sunday, January 3, 2027, except Christmas Day. Most days 10 a.m. to 10 p.m., some days open at 11 a.m., noon or 2 p.m.; last entry 9:30 p.m.",
-      "cost": "Off-Peak entry slots are free but must still be booked. Standard and Peak slots are paid; check the current price on the official ticket site.",
-      "booking": "Pre-book a date and an hourly arrival slot for everyone, including children (\"whether you're 2 or 92\"). Advance prices apply until 23:59 the day before.",
-      "family": "The final day, January 3, 2027, is billed as a Family Fun Day; details were not yet published.",
+      "title": "Hyde Park Winter Wonderland: free off-peak entry, but everyone needs a booked slot",
+      "when": "Daily to January 3, 2027, except Christmas Day. Opens at 10 a.m. (11 a.m. through December 18 and December 28 to January 1), closes 10 p.m.; last entry 9:30 p.m.",
+      "cost": "Off-Peak entry is free, but you must still book it. The guide shows £5.50 by its Standard slots and £8.25 by its Peak slots, so about £22 to £33 for 4 (estimate). It also shows £1 near the Off-Peak heading without saying why, so check the total at checkout. Rides and shows cost extra.",
+      "booking": "Book a date and arrival slot for everyone, children included. Advance prices end at 23:59 the day before. Spending £25 on rides or food deals in one online order also makes entry free.",
+      "family": "On the booking page, green slots are the free Off-Peak ones. The guide says Peak slots are mostly later in the day and on weekends; check the color for your date, because school-holiday weekdays may not be free.",
       "official_url": "https://hydeparkwinterwonderland.com/tickets-guide/",
       "source_label": "Hyde Park Winter Wonderland tickets guide",
-      "observed_on": "2026-10-28",
+      "observed_on": "2026-12-15",
       "starts_on": "2026-11-19",
       "sort_on": "2026-11-19",
       "expires_on": "2027-01-03",
       "third_party": false,
       "post": {
-        "when": "Daily Nov 19 to Jan 3, except Christmas Day; most days 10 a.m. to 10 p.m.",
-        "cost": "Off-Peak entry is free but must be booked; Standard and Peak slots are paid.",
+        "when": "Daily to Jan 3, except Christmas Day; last entry 9:30 p.m.",
+        "cost": "Off-Peak entry is free but must be booked. Per the guide, Standard looks like £5.50 and Peak £8.25.",
         "catch": "Everyone, children included, needs a booked arrival slot."
-      }
+      },
+      "changes": [
+        {
+          "from_on": "2026-12-19",
+          "when": "Daily to January 3, 2027, except Christmas Day. Opens at 10 a.m. (11 a.m. December 28 to January 1), closes 10 p.m.; last entry 9:30 p.m."
+        },
+        {
+          "from_on": "2026-12-26",
+          "when": "Daily to January 3, 2027. Opens at 10 a.m. (11 a.m. December 28 to January 1), closes 10 p.m.; last entry 9:30 p.m.",
+          "post": {
+            "when": "Daily to Jan 3; last entry 9:30 p.m."
+          }
+        },
+        {
+          "from_on": "2027-01-02",
+          "when": "Last days: to January 3, 2027, 10 a.m. to 10 p.m.; last entry 9:30 p.m."
+        }
+      ]
     },
     {
       "id": "chicago-zoolights-2026",
@@ -300,33 +323,23 @@
       "id": "boston-pru-santa-in-the-city-2026",
       "type": "event",
       "city": "Boston",
-      "title": "Santa in the City at the Prudential Center, four Saturdays",
-      "when": "Saturdays Nov 28, Dec 5, Dec 12 and Dec 19, 2026, 12 to 6 p.m., Hynes Court in the Prudential Center (across from sweetgreen, next to the Hynes Convention Center).",
-      "cost": "Price not posted. The event page promises a souvenir photo but lists no price or photo packages, so check before you go.",
+      "title": "Santa at the Prudential Center: Saturday, December 19",
+      "when": "Last date: Saturday, December 19, 2026, 12 to 6 p.m., Hynes Court in the Prudential Center, across from sweetgreen.",
+      "cost": "Photo packages start at $35 and include a souvenir photo. The page does not say how many people one package covers. It does not say whether you can visit Santa without buying one.",
       "booking": "The event page mentions no reservations or tickets.",
       "family": "Santa sits in a brownstone-style set the center calls the “Pru brownstone”, in Hynes Court inside the Prudential Center shops. No age rules or sensory-friendly times are posted.",
       "official_url": "https://www.prudentialcenter.com/experiences/events/santa-in-the-city-2/",
       "source_label": "Prudential Center page",
-      "observed_on": "2026-11-10",
+      "observed_on": "2026-12-15",
       "starts_on": "2026-11-28",
       "sort_on": "2026-11-28",
       "expires_on": "2026-12-19",
       "third_party": false,
       "post": {
-        "when": "Saturdays only: Nov 28, Dec 5, 12 and 19, 12 to 6 p.m.",
-        "cost": "Price not posted; check the event page before you go.",
-        "catch": "Inside the Prudential Center (Hynes Court), Back Bay. The page mentions a souvenir photo; no reservations."
-      },
-      "changes": [
-        {
-          "from_on": "2026-12-16",
-          "title": "Santa at the Prudential Center: Saturday, December 19",
-          "when": "Last date: Saturday, December 19, 2026, 12 to 6 p.m., Hynes Court in the Prudential Center (across from sweetgreen, next to the Hynes Convention Center).",
-          "post": {
-            "when": "Last date: Saturday, Dec 19, 12 to 6 p.m."
-          }
-        }
-      ]
+        "when": "Last date: Saturday, Dec 19, 12 to 6 p.m.",
+        "cost": "Photo packages start at $35.",
+        "catch": "Inside the Prudential Center (Hynes Court), Back Bay. The page mentions no reservations."
+      }
     },
     {
       "id": "boston-common-tree-lighting-2026",
@@ -401,12 +414,12 @@
       "city": "Washington, DC",
       "title": "Smithsonian ZooLights in Washington, DC: $10 tickets, free for kids 2 and under",
       "when": "Select evenings from November 20, 2026 to January 3, 2027: Nov 20-22, Nov 27-29, Dec 4-6, Dec 11-13, Dec 18-23, Dec 26-30 and Jan 2-3 (December 16 is adults-only). Monday to Saturday 5-9 p.m. (last entry 8:30 p.m.), Sunday 5-8 p.m. (last entry 7:30 p.m.), rain or shine.",
-      "cost": "$10 per person; everyone age 3 and older needs a ticket and children 2 and younger are free. Event parking is $30 per vehicle in advance or $40 on the day, subject to availability.",
-      "booking": "Tickets can be bought online in advance, and the zoo encourages buying early because capacity is limited. December 8 and 9 are Member Nights, with free entry tickets reserved in advance by zoo members.",
+      "cost": "$10 per person; everyone age 3 and older needs a ticket and children 2 and younger are free. The maze, mini-train and carousel are $6 each. Event parking is $30 per vehicle in advance or $40 on the day, subject to availability.",
+      "booking": "Tickets can be bought online in advance, and the zoo encourages buying early because capacity is limited.",
       "family": "Indoor animal exhibits are closed on ZooLights nights, and the zoo closes to everyone at 4 p.m. and reopens at 5 p.m. for ticket holders. Woodley Park-Zoo and Cleveland Park Metro stations are within walking distance.",
-      "official_url": "https://nationalzoo.si.edu/news/zoolights-returns-nov-20-smithsonians-national-zoo-and-conservation-biology-institute",
-      "source_label": "Smithsonian National Zoo ZooLights news release (October 8, 2026)",
-      "observed_on": "2026-11-10",
+      "official_url": "https://nationalzoo.si.edu/visit/events/zoolights",
+      "source_label": "National Zoo ZooLights page",
+      "observed_on": "2026-12-09",
       "starts_on": "2026-11-20",
       "sort_on": "2026-11-20",
       "expires_on": "2027-01-03",
@@ -447,105 +460,166 @@
             "when": "Last evening: Sunday, Jan 3, 5-8 p.m."
           }
         }
+      ],
+      "more_sources": [
+        {
+          "label": "zoo news release, October 8",
+          "url": "https://nationalzoo.si.edu/news/zoolights-returns-nov-20-smithsonians-national-zoo-and-conservation-biology-institute",
+          "checked_on": "2026-11-10"
+        }
       ]
     },
     {
       "id": "london-hogwarts-in-the-snow-2026",
       "type": "event",
       "city": "London",
-      "title": "Hogwarts in the Snow, Warner Bros. Studio Tour: new festive Foley session",
-      "when": "November 14, 2026 to January 17, 2027, at the Warner Bros. Studio Tour London.",
-      "cost": "Ticket prices are not shown on the event page; all Hogwarts in the Snow extras are included in the Studio Tour ticket price.",
-      "booking": "Tickets must be booked in advance.",
-      "family": "Original Harry Potter film sets are dressed for the season, and new for 2026 a Backlot Stage session shows how festive sound effects were made with Foley. Check child ticket rules and transport on the Studio Tour site before booking.",
-      "official_url": "https://www.wbstudiotour.co.uk/the-experience/whats-on/hogwarts-in-the-snow/",
-      "source_label": "Warner Bros. Studio Tour London Hogwarts in the Snow page",
-      "observed_on": "2026-10-28",
+      "title": "Hogwarts in the Snow, Warner Bros. Studio Tour London: about £218 for 4",
+      "when": "To January 17, 2027, at the Warner Bros. Studio Tour London in Leavesden, near Watford, outside central London.",
+      "cost": "£61 for ages 16 and up and £48 for ages 5 to 15, so about £218 (estimate) for 2 adults and 2 kids in that range. A £192 family ticket may be cheaper, but the page does not say how many people it covers. Under 4s are free. The snow extras are included.",
+      "booking": "Tickets must be booked in advance for a date. Trains from London Euston reach Watford Junction in about 20 minutes; the 15-minute shuttle bus from there is included in your ticket. Car parking is free.",
+      "family": "The Great Hall, Forbidden Forest, Diagon Alley and the Hogwarts model are dressed for winter. The page gives no price for age 4, so check before you book.",
+      "official_url": "https://www.wbstudiotour.co.uk/tickets/",
+      "source_label": "Studio Tour ticket page",
+      "observed_on": "2026-12-16",
       "starts_on": "2026-11-14",
       "sort_on": "2026-11-14",
       "expires_on": "2027-01-17",
       "third_party": false,
       "post": {
-        "when": "Nov 14 to Jan 17 at the Warner Bros. Studio Tour London.",
-        "cost": "Included in the Studio Tour ticket; the event page shows no prices.",
+        "when": "Now to Jan 17 near Watford, outside central London.",
+        "cost": "£61 ages 16+, £48 ages 5 to 15, under 4s free. Family ticket £192, size not stated.",
         "catch": "Tickets must be booked in advance."
-      }
+      },
+      "more_sources": [
+        {
+          "label": "Hogwarts in the Snow page",
+          "url": "https://www.wbstudiotour.co.uk/the-experience/whats-on/hogwarts-in-the-snow/",
+          "checked_on": "2026-10-28"
+        },
+        {
+          "label": "getting there",
+          "url": "https://www.wbstudiotour.co.uk/plan-your-visit/getting-here/",
+          "checked_on": "2026-10-27"
+        }
+      ],
+      "changes": [
+        {
+          "from_on": "2027-01-17",
+          "when": "Last day: Sunday, January 17, 2027, at the Warner Bros. Studio Tour London in Leavesden, near Watford, outside central London.",
+          "post": {
+            "when": "Last day: Sunday, Jan 17."
+          }
+        }
+      ]
     },
     {
       "id": "orlando-epcot-festival-of-the-holidays-2026",
       "type": "event",
       "city": "Orlando",
-      "title": "EPCOT International Festival of the Holidays",
-      "when": "November 27 to December 30, 2026 at EPCOT, per Disney's festival page. Disney's holidays page says the Candlelight Processional is performed at America Gardens Theatre during the festival; no show times are given yet.",
-      "cost": "Not stated on Disney's festival pages: they give no prices and do not say what park admission covers. Check Disney's EPCOT ticket and festival pages before you go.",
-      "booking": "Disney's festival pages mention no event ticket or reservation; the festival page says “Check back soon for more information!”",
-      "family": "Disney's “Fun for All Ages” section lists Santa Claus photo visits, Goofy as Santa and Olaf's Holiday Tradition Expedition Scavenger Hunt; no age guidance is given.",
+      "title": "EPCOT Festival of the Holidays: nightly Candlelight Processional",
+      "when": "To December 30, 2026. Candlelight Processional, a Christmas show with a celebrity narrator, plays nightly at 4:45, 6:30 and 8 p.m. at America Gardens Theatre.",
+      "cost": "You need an EPCOT park ticket for the day; we could not read a price. Olaf's scavenger hunt is optional: $11.99 plus tax for a map and stickers, with a keepsake at the end.",
+      "booking": "Some ticket types also need a park reservation, Disney says. Candlelight seats are first come, first served and often fill fast; a dining package holds seats (no price posted).",
+      "family": "The 4:45 p.m. show suits early bedtimes. Meet Santa at CommuniCore Hall daily through December 24; Goofy dressed as Santa is at The Odyssey through December 30. Meeting times are in the My Disney Experience app.",
       "official_url": "https://disneyworld.disney.go.com/events-tours/epcot/holiday-festival/",
-      "source_label": "Walt Disney World festival page",
-      "observed_on": "2026-10-29",
+      "source_label": "Disney World festival page",
+      "observed_on": "2026-12-15",
       "starts_on": "2026-11-27",
       "sort_on": "2026-11-27",
       "expires_on": "2026-12-30",
       "third_party": false,
       "post": {
-        "when": "Nov 27 to Dec 30 at EPCOT.",
-        "cost": "Disney's festival pages give no prices and do not say what admission covers.",
-        "catch": "No show times yet for the Candlelight Processional."
-      }
+        "when": "Now to Dec 30. Candlelight Processional nightly at 4:45, 6:30 and 8 p.m.",
+        "cost": "EPCOT park ticket needed; we could not read a price. Olaf's scavenger hunt: $11.99 plus tax, optional.",
+        "catch": "Candlelight seats are first come, first served and often fill fast.",
+        "chip": "Santa at CommuniCore Hall daily through Dec 24."
+      },
+      "more_sources": [
+        {
+          "label": "show times and Santa",
+          "url": "https://disneyworld.disney.go.com/events-tours/epcot/holiday-festival-entertainment/"
+        },
+        {
+          "label": "scavenger hunt",
+          "url": "https://disneyworld.disney.go.com/events-tours/epcot/holiday-scavenger-hunt/"
+        },
+        {
+          "label": "seating (Disney Parks Blog)",
+          "url": "https://disneyparksblog.com/wdw/epcot-holiday-traditions-and-candlelight-processional-narrators-announced/"
+        }
+      ],
+      "changes": [
+        {
+          "from_on": "2026-12-25",
+          "family": "The 4:45 p.m. show suits early bedtimes. Goofy dressed as Santa is at The Odyssey through December 30. Meeting times are in the My Disney Experience app.",
+          "post": {
+            "chip": "Goofy dressed as Santa at The Odyssey through Dec 30."
+          }
+        }
+      ]
     },
     {
       "id": "nyc-nybg-holiday-train-show-2026",
       "type": "event",
       "city": "New York City",
-      "title": "Holiday Train Show at the New York Botanical Garden: two sensory-friendly mornings",
-      "when": "November 14, 2026 to January 10, 2027 in the Enid A. Haupt Conservatory, with more trains in an outdoor display, per NYBG's event page. On select evenings (Nov 27–29; Dec 5, 11, 12, 18–20, 26–30; Jan 2) the Conservatory stays open until 8 p.m., last entry 7:15 p.m.",
-      "cost": "Prices not shown on the event page; the page says the show is included in the All-Garden Pass. Check NYBG's tickets page for current prices.",
-      "booking": "The event page links to NYBG's tickets page; it does not say whether advance or timed tickets are required for non-members.",
-      "family": "Sensory-friendly mornings on Saturday, November 21, 2026 and Saturday, January 9, 2027, 9 to 11 a.m., with a ticket (the page says the All-Garden Pass is included with it): trains and waterfalls stay on, videos and music are off, with a quiet space and an alternate exit. No age guidance or stroller rules are given.",
-      "official_url": "https://www.nybg.org/event/holiday-train-show-2026/",
-      "source_label": "New York Botanical Garden event page",
-      "observed_on": "2026-10-29",
+      "title": "Holiday Train Show at the New York Botanical Garden: about $100 to $112 for 4",
+      "when": "To January 10, 2027 in the glass Conservatory, with more trains outdoors. Open to 8 p.m. on December 18–20 and 26–30 and January 2; last entry 7:15 p.m.",
+      "cost": "About $100 for 2 adults and 2 kids (estimate) at NYBG's All-Garden Pass price: $35 adult, $15 ages 2 to 12, under 2 free. NYBG's show page says the pass includes the show. Secret NYC lists weekends at $39 and $17, about $112 (estimate). The Mommy Poppins guide lists kids from $27, which matches last season's peak price, so check your date.",
+      "booking": "Book ahead: Mommy Poppins, a parents' guide, says it has been known to sell out. Regular days are Tuesday to Sunday, 10 a.m. to 6 p.m. Monday, December 28 is on the late-evening list, so confirm Monday hours before you go. NYBG's page does not cover December 24 or 25.",
+      "family": "A sensory-friendly morning is set for Saturday, January 9, 2027, 9 to 11 a.m., with a ticket: trains stay on, videos and music are off, and there is a quiet space. We found no stroller rules.",
+      "official_url": "https://www.nybg.org/visit/admission/",
+      "source_label": "NYBG admission page",
+      "observed_on": "2026-12-16",
       "starts_on": "2026-11-14",
       "sort_on": "2026-11-14",
       "expires_on": "2027-01-10",
       "third_party": false,
       "post": {
-        "when": "Nov 14 to Jan 10; sensory-friendly mornings Saturdays Nov 21 and Jan 9, 9 to 11 a.m.",
-        "cost": "Included in the All-Garden Pass; check NYBG's tickets page for prices.",
-        "catch": "Check timed-ticket rules on NYBG's tickets page before you go.",
-        "chip": "Sensory-friendly mornings: trains on, videos and music off, with a quiet space."
+        "when": "Now to Jan 10; sensory-friendly morning Saturday, Jan 9, 9 to 11 a.m.",
+        "cost": "$35 adult, $15 ages 2-12 (family of 4: about $100, est.; Secret NYC: weekends about $112, est.).",
+        "catch": "It has been known to sell out, Mommy Poppins says, so book ahead.",
+        "chip": "Sensory-friendly morning Jan 9: trains on, videos and music off, with a quiet space."
       },
       "changes": [
         {
-          "from_on": "2026-12-16",
-          "title": "Holiday Train Show at the New York Botanical Garden: sensory-friendly morning January 9",
-          "when": "To January 10, 2027 in the Enid A. Haupt Conservatory, with more trains in an outdoor display, per NYBG's event page. On select evenings (Dec 18–20, 26–30; Jan 2) the Conservatory stays open until 8 p.m., last entry 7:15 p.m.",
-          "family": "One sensory-friendly morning is left: Saturday, January 9, 2027, 9 to 11 a.m., with a ticket (the page says the All-Garden Pass is included with it): trains and waterfalls stay on, videos and music are off, with a quiet space and an alternate exit. No age guidance or stroller rules are given.",
-          "post": {
-            "when": "Now to Jan 10; sensory-friendly morning Saturday, Jan 9, 9 to 11 a.m.",
-            "chip": "Sensory-friendly morning Jan 9: trains on, videos and music off, with a quiet space."
-          }
+          "from_on": "2026-12-21",
+          "when": "To January 10, 2027 in the glass Conservatory, with more trains outdoors. Open to 8 p.m. on December 26–30 and January 2; last entry 7:15 p.m."
         },
         {
-          "from_on": "2026-12-21",
-          "when": "To January 10, 2027 in the Enid A. Haupt Conservatory, with more trains in an outdoor display, per NYBG's event page. On select evenings (Dec 26–30; Jan 2) the Conservatory stays open until 8 p.m., last entry 7:15 p.m."
+          "from_on": "2026-12-26",
+          "booking": "Book ahead: Mommy Poppins, a parents' guide, says it has been known to sell out. Regular days are Tuesday to Sunday, 10 a.m. to 6 p.m. Monday, December 28 is on the late-evening list, so confirm Monday hours before you go."
+        },
+        {
+          "from_on": "2026-12-29",
+          "booking": "Book ahead: Mommy Poppins, a parents' guide, says it has been known to sell out. The garden is open 10 a.m. to 6 p.m., Tuesday to Sunday and Monday federal holidays."
         },
         {
           "from_on": "2026-12-31",
-          "when": "To January 10, 2027 in the Enid A. Haupt Conservatory, with more trains in an outdoor display, per NYBG's event page. On select evenings (next: Jan 2) the Conservatory stays open until 8 p.m., last entry 7:15 p.m."
+          "when": "To January 10, 2027 in the glass Conservatory, with more trains outdoors. Open to 8 p.m. on January 2; last entry 7:15 p.m."
         },
         {
           "from_on": "2027-01-03",
-          "when": "To January 10, 2027 in the Enid A. Haupt Conservatory, with more trains in an outdoor display, per NYBG's event page."
+          "when": "To January 10, 2027 in the glass Conservatory, with more trains outdoors."
         },
         {
           "from_on": "2027-01-10",
-          "title": "Holiday Train Show at the New York Botanical Garden: last day January 10",
-          "family": "No age guidance or stroller rules are given on the event page.",
+          "when": "Last day: Sunday, January 10, 2027, in the glass Conservatory, with more trains outdoors.",
+          "family": "Trains run inside the Conservatory and outdoors. We found no stroller rules.",
           "post": {
             "when": "Last day: Sunday, Jan 10.",
             "chip": "Trains run inside the Conservatory, with more in an outdoor display."
           }
+        }
+      ],
+      "cost_link": {
+        "label": "Secret NYC prices, December 15",
+        "url": "https://secretnyc.co/nybg-holiday-train-show-2026/"
+      },
+      "more_sources": [
+        {
+          "label": "train show page",
+          "url": "https://www.nybg.org/event/holiday-train-show-2026/",
+          "checked_on": "2026-10-29"
         }
       ]
     },
@@ -553,23 +627,34 @@
       "id": "orlando-gaylord-palms-ice-2026",
       "type": "event",
       "city": "Orlando",
-      "title": "Gaylord Palms ice! near Orlando: The Polar Express carved in ice at 9°F",
-      "when": "November 13, 2026 to January 3, 2027, indoors at the Gaylord Palms resort in Kissimmee, Orlando area.",
-      "cost": "Parking $38 a day, $55 valet, plus tax. Tickets: regular price not published; check your date and any child prices on GaylordPalmsTickets.com.",
-      "booking": "Tickets must be bought in advance at GaylordPalmsTickets.com, for a set date and entry time; entry is not guaranteed if you arrive more than five minutes late. Hours vary by day. You do not need to stay at the hotel.",
-      "family": "Everyone gets a free hooded, calf-length parka; inside it is 9°F. Extras cost more: Snow Flow Mountain (42-inch height minimum), Santa photos, gingerbread decorating and the holiday show are separate tickets.",
-      "official_url": "https://www.christmasatgaylordpalms.com/",
-      "source_label": "Christmas at Gaylord Palms official site (home page and FAQ)",
-      "observed_on": "2026-10-31",
+      "title": "Gaylord Palms ice! near Orlando: The Polar Express in ice, a reported $107 to $165 for 4",
+      "when": "To January 3, 2027, indoors at the Gaylord Palms resort in Kissimmee. Hours vary by day.",
+      "cost": "About $107 to $165 for 2 adults and 2 kids ages 4 to 11 (our estimate from a news report). An attractions news site saw $31.22 to $46.22 (12 and up) and $22.22 to $36.22 (4 to 11), fees included, on the ticket page November 11, during a sale. 3 and under free. Parking $38 a day, $55 valet, plus tax.",
+      "booking": "Buy ahead for a set date and time at GaylordPalmsTickets.com; that is where to see the price for your day. Entry is not guaranteed if you are more than five minutes late, and day-guest tickets are non-refundable.",
+      "family": "It is 9°F inside; hooded, calf-length parkas are free to borrow. Bring your own hats and mittens. Snow Flow Mountain tubing (42-inch minimum), Santa photos and the stage show are separate tickets.",
+      "official_url": "https://www.christmasatgaylordpalms.com/faqs",
+      "source_label": "Gaylord Palms visitor FAQ",
+      "observed_on": "2026-12-15",
       "starts_on": "2026-11-13",
       "sort_on": "2026-11-13",
       "expires_on": "2027-01-03",
       "third_party": false,
       "post": {
-        "when": "Nov 13 to Jan 3, indoors at Gaylord Palms in Kissimmee.",
-        "cost": "Ticket price not published yet; parking $38 a day plus tax.",
-        "catch": "Timed tickets, bought ahead. Snow Flow Mountain, Santa photos and gingerbread cost extra."
-      }
+        "when": "Now to Jan 3, indoors at Gaylord Palms in Kissimmee.",
+        "cost": "Reported sale prices (family of 4: about $107 to $165, est.). 3 and under free. Parking $38 + tax.",
+        "catch": "Timed tickets, bought ahead, no refunds. Tubing and Santa photos cost extra."
+      },
+      "cost_link": {
+        "label": "Haunted Attraction Network report",
+        "url": "https://hauntedattractionnetwork.com/gaylord-palms-ice-polar-express/"
+      },
+      "more_sources": [
+        {
+          "label": "home page",
+          "url": "https://www.christmasatgaylordpalms.com/",
+          "checked_on": "2026-10-31"
+        }
+      ]
     },
     {
       "id": "dc-gaylord-national-ice-2026",
@@ -699,34 +784,31 @@
       "type": "event",
       "city": "Chicago",
       "title": "Aurora Festival of Lights: free drive-through lights near Chicago",
-      "when": "Friday, November 27 to Sunday, December 27, nightly 5 to 9 p.m., at Phillips Park in Aurora, Illinois. The city's page shows no year. We read it as this year: the tourism listing calls this the 20th year, which fits the city's own count.",
-      "cost": "Free, the city says. The tourism board says free-will donations are taken at the end of the drive and support local nonprofits.",
-      "booking": "The city's page names no ticket or registration. A recent season needed an entry ticket, per the state tourism listing for that year, so check the city's page again before you drive. Enter on Smith Boulevard at Fifth Avenue (1000 Ray Moses Drive).",
-      "family": "The tourism listing describes about a mile of lights with music, seen from your car. It says over 50,000 vehicles came last year; neither page gives a wait time.",
+      "when": "Nightly to December 27, 2026, 5 to 9 p.m., at Phillips Park in Aurora, Illinois, west of Chicago. The city says it runs every night and lists no nights off.",
+      "cost": "Free. Volunteers collect optional donations for the Phillips Park Foundation.",
+      "booking": "The city's pages name no ticket or registration. Enter on Smith Boulevard at Fifth Avenue (1000 Ray Moses Drive).",
+      "family": "You see about a mile of lights with music from your car, so a sleeping baby can stay buckled in. The tourism board counts over 50,000 vehicles last year; no page gives a wait time.",
       "official_url": "https://www.aurora.il.us/Recreation-and-Amenities/Events/Special-Events/Festival-of-Lights",
       "source_label": "City of Aurora Festival of Lights page",
-      "observed_on": "2026-11-04",
+      "observed_on": "2026-12-15",
       "starts_on": "2026-11-27",
       "sort_on": "2026-11-27",
       "expires_on": "2026-12-27",
       "third_party": false,
       "post": {
-        "when": "Nov 27 to Dec 27, nightly 5 to 9 p.m., Phillips Park, Aurora, IL.",
+        "when": "Nightly to Dec 27, 5 to 9 p.m., Phillips Park, Aurora, IL.",
         "cost": "Free, seen from your car; donations welcome at the end.",
-        "catch": "A recent season needed an entry ticket. The city's page names none now, so check before you drive."
+        "catch": "Enter on Smith Blvd. at Fifth Ave. We found no ticket or sign-up on the city's pages."
       },
       "more_sources": [
         {
+          "label": "city news, November 23",
+          "url": "https://www.aurora.il.us/News-articles/Festival-Of-Lights-Returns-To-Auroras-Phillips-Park"
+        },
+        {
           "label": "Aurora tourism listing",
-          "url": "https://www.enjoyaurora.com/event/festival-of-lights-phillips-park/1373/"
-        },
-        {
-          "label": "Aurora holiday guide",
-          "url": "https://www.enjoyaurora.com/plan-your-visit/trip-ideas-and-itineraries/holiday-travel-guide/"
-        },
-        {
-          "label": "state tourism listing, 2024",
-          "url": "https://www.enjoyillinois.com/explore/listing/festival-of-lights-phillips-park-1/"
+          "url": "https://www.enjoyaurora.com/event/festival-of-lights-phillips-park/1373/",
+          "checked_on": "2026-11-04"
         }
       ]
     },
@@ -1513,32 +1595,29 @@
       "id": "lv-magical-forest-2026",
       "type": "event",
       "city": "Las Vegas",
-      "title": "Las Vegas Magical Forest: holiday lights, train, carousel and Santa from Nov 27",
-      "when": "Nov 27-29, Dec 3-24 and Dec 26 to Jan 1 (closed Nov 30-Dec 2 and Christmas Day) at 6300 W. Oakey Blvd., Las Vegas. Sunday to Thursday 5:30 to 9 p.m., Friday and Saturday 5:30 to 9:30 p.m.; the box office closes 30 minutes before the park.",
-      "cost": "Single-ticket price not posted on the official pages we read; groups of 10 or more pay $19 each on non-peak nights and $21 on peak nights (peak nights not listed), so check the ticket site linked there. Kids 3 and under are free. Midway games are $5 each; food is extra.",
-      "booking": "New this year: tickets are for one date. They are non-refundable. Opportunity Village recommends buying online; the box office also sells tickets. Senior and military discounts are at the box office only.",
-      "family": "Opportunity Village's holiday park, with the Forest Express train, a carousel, a 50-foot slide, 8-hole mini golf and Santa visits. Rides need riders 42 inches tall unless a guardian rides along. Free parking in the College of Southern Nevada lot. Diaper bags are fine; backpacks are not; we saw no stroller notes.",
-      "official_url": "https://www.opportunityvillage.org/press-releases/magical-forest-returns",
-      "source_label": "Opportunity Village Magical Forest release (Nov 6)",
-      "observed_on": "2026-11-10",
+      "title": "Las Vegas Magical Forest: lights, train and carousel, with Santa to December 24",
+      "when": "Nightly to December 24 and December 26 to January 1 (closed Christmas Day) at 6300 W. Oakey Blvd., Las Vegas. Sunday to Thursday 5:30 to 9 p.m., Friday and Saturday 5:30 to 9:30 p.m.; the box office closes 30 minutes before the park.",
+      "cost": "Single-ticket price not shown on the pages we could read, so check the ticket link on the event page. Groups of 10 or more pay $19 each, or $21 on peak days. Kids 3 and under are free. Midway games are $5 each; food is extra.",
+      "booking": "Tickets are for one date and non-refundable. Online booking is recommended; the box office also sells them, with in-person discounts of $3 for seniors and $5 for military and first responders.",
+      "family": "Forest Express train, carousel, a 50-foot slide and 8-hole mini golf, plus Santa through December 24. Rides such as the train and carousel need riders 42 inches tall unless a guardian rides along. Free parking in the College of Southern Nevada lot. Diaper bags are fine; backpacks are not.",
+      "official_url": "https://www.opportunityvillage.org/ovevents/magical-forest",
+      "source_label": "Magical Forest event page",
+      "observed_on": "2026-12-15",
       "starts_on": "2026-11-27",
       "sort_on": "2026-11-27",
       "expires_on": "2027-01-01",
       "third_party": false,
       "post": {
-        "when": "Set nights Nov 27 to Jan 1, from 5:30 p.m., west Las Vegas.",
-        "cost": "Single-ticket price not posted; groups of 10+ pay $19-$21 each. Kids 3 and under free.",
-        "catch": "One-date, non-refundable tickets; closed Nov 30-Dec 2 and Dec 25."
+        "when": "Nightly to Jan 1 except Dec 25, from 5:30 p.m., west Las Vegas.",
+        "cost": "Kids 3 and under free. Single-ticket price not posted; tickets are linked from the event page below.",
+        "catch": "One-date, non-refundable tickets; closed Dec 25."
       },
       "changes": [
         {
-          "from_on": "2026-12-16",
-          "title": "Las Vegas Magical Forest: holiday lights, train, carousel and Santa to January 1",
-          "when": "Nightly to December 24 and December 26 to January 1 (closed Christmas Day) at 6300 W. Oakey Blvd., Las Vegas. Sunday to Thursday 5:30 to 9 p.m., Friday and Saturday 5:30 to 9:30 p.m.; the box office closes 30 minutes before the park.",
-          "post": {
-            "when": "Nightly to Jan 1 except Dec 25, from 5:30 p.m., west Las Vegas.",
-            "catch": "One-date, non-refundable tickets; closed Dec 25."
-          }
+          "from_on": "2026-12-25",
+          "title": "Las Vegas Magical Forest: lights, train and carousel to January 1",
+          "when": "December 26 to January 1 (closed Christmas Day) at 6300 W. Oakey Blvd., Las Vegas. Sunday to Thursday 5:30 to 9 p.m., Friday and Saturday 5:30 to 9:30 p.m.; the box office closes 30 minutes before the park.",
+          "family": "Forest Express train, carousel, a 50-foot slide and 8-hole mini golf. Rides such as the train and carousel need riders 42 inches tall unless a guardian rides along. Free parking in the College of Southern Nevada lot. Diaper bags are fine; backpacks are not."
         },
         {
           "from_on": "2026-12-26",
@@ -1547,6 +1626,13 @@
             "when": "Nightly to Jan 1, from 5:30 p.m., west Las Vegas.",
             "catch": "Tickets are for one date and non-refundable."
           }
+        }
+      ],
+      "more_sources": [
+        {
+          "label": "Opportunity Village release",
+          "url": "https://www.opportunityvillage.org/press-releases/magical-forest-returns",
+          "checked_on": "2026-11-10"
         }
       ]
     },
