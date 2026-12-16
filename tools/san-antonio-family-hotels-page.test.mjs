@@ -91,6 +91,7 @@ test("publishes one canonical 12-hotel San Antonio comparison", () => {
 });
 
 test("keeps the dated building-work notice scoped to JW with direct sources", () => {
+  if (buildDay >= "2027-04-01") return; // the listed work ends March 31, 2027
   const html = readFileSync(pagePath, "utf8");
   const card = html.match(/<details[^>]+id="san-antonio-hotel-2">([\s\S]*?)<p class="hotel-facts-date">/)[1];
   assert.match(card, /July 9, 2026 to March 31, 2027, in business hours/);
