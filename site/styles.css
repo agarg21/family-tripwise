@@ -1991,7 +1991,7 @@ p.contributor-credit {
 .lv-teen-glance :is(#lv-activity-comparison, #nyct-activity-comparison) > .review-label { font-weight: 400; }
 .lv-teen-glance :is(.activity-glance p, .comparison-table td, .plan-card p) { text-wrap: pretty; }
 .lv-teen-glance :is(h2, .hotel-card-title) { text-wrap: balance; }
-:is(#lv-activity-comparison, #nyct-activity-comparison) td[role="rowheader"] a { color: var(--c-teal-900); }
+:is(#lv-activity-comparison, #nyct-activity-comparison) td[role="rowheader"] a { color: var(--c-teal-700); }
 :is(#lv-activity-comparison, #nyct-activity-comparison) .ds-table.teen-ds .ds-fig { font-size: var(--t-lg); font-weight: 800; }
 :is(#lv-activity-comparison, #nyct-activity-comparison) .ds-table.teen-ds small { color: var(--c-ink-muted); font-size: var(--t-sm); font-weight: 400; }
 :is(#lv-activity-comparison, #nyct-activity-comparison) .ds-table.teen-ds:focus-visible { outline: 3px solid var(--c-teal-700); outline-offset: 3px; }
