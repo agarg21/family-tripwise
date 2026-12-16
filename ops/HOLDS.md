@@ -57,3 +57,4 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-12-28 | LV kids page (422db3e8): re-read Vegas.com Shark Reef, High Roller and Tournament of Kings (prices shown for late-December visits); drop 'Until Dec 31, 2026' (Neon) and the garden 'to Jan 2' line after they pass; 'five of the 10 hotels' winter-pool line off by Mar 1. P3s: one 2014 photo, no stroller/nap notes, cards hide the tradeoff.
 - 2026-12-17 | /this-week/ EPCOT card still says no price read: add the Orlando page's labelled news-site price (up to ≈ $816 for 4, Dec 24-30).
 - 2027-01-04 | 2027 Preschool Cards (FL residents, age 5 and under): SeaWorld Orlando 'January 2027', Busch Gardens Tampa 'Coming Soon' (read Dec 16).
+- 2026-12-22 | NYC St. John the Divine: re-read /visit and the home page for Dec 24-25, Dec 31 and Jan 1 visiting hours; free entry is listed to Jan 15 only (our limit).
