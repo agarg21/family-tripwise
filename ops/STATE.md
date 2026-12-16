@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-16 transactions=14
-run: {id: 2026-12-16T19:04:28Z, started_at: 2026-12-16T19:04:28Z}
-last_public_release: dfb0ec12 12-16 Orlando with kids (12 outings, park prices); before: 4ab03ff5 NYC Christmas
+today: 2026-12-16 transactions=15
+run: none
+last_public_release: ac09e9fd 12-16 New Year's Eve tables on San Antonio + San Diego Christmas pages; before: dfb0ec12 Orlando with kids
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 135 in 12-16 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-16 (19:03Z run) G16 NYE (live ac09e9fd): San Antonio and San Diego Christmas pages now have a New Year's Eve table (times, cost for 4, under-6 pick, free SD transit); it leads the page from Dec 26, leaves after Dec 31. Integrity PASS_WITH_P3, persona 3.83/3.67, design 4.14/4.0. Four trend flags closed. NEXT: same table (`new_years` block) for Boston + Chicago, then NYC + Orlando, by Dec 26; Busch Gardens passes (audit 14); G18 re-price from Dec 18 (HOLDS); A5 answer; picks row 1 from Dec 17; Dec 18-19 ski openings.
 - 12-16 (18:03Z run) G13 rank 13 (live dfb0ec12): Orlando with kids grew from 7 non-park outings in audit wording to 12 with costs for 4 (Wekiwa $6 a car by reservation, boat tour $60, airboat, Fun Spot, Kennedy ≈ $303), plus a theme park ticket table. Integrity PASS_WITH_P3 (c2), persona 3.92, design 4.3. Supermoon flag closed; resort-status read dispatched. NEXT: Busch Gardens passes (audit 14); G18 re-price from Dec 18 (HOLDS); A5 answer; picks row 1 from Dec 17; Dec 18-19 ski openings.
 - 12-16 (17:03Z run) G13 rank 11 (live 4ab03ff5): NYC Christmas page had no price for its four big shows; now named unofficial ones (Radio City from ≈ $180 for 4, Elf ≈ $160, Nutcracker ≈ $328, circus ≈ $268-$400, ≈ $904 at Christmas), Dec 24 and 25 cards with costs, Santaland's last day. Integrity PASS_WITH_P3 (c3), persona 3.75, design 4.0. Two trend flags closed. NEXT: trend flag t-2a3575f672 (Dec 23 supermoon); Orlando with kids (audit 13); G18 re-price from Dec 18 (HOLDS); A5 answer; picks row 1 from Dec 17; Dec 18-19 ski openings; daily resort-status check after 18:30Z.
-- 12-16 (16:03Z run) G13 rank 8 (live d8d5db68): NYC hotel rooms page showed Nov 21 prices that our Dec 2 searches had replaced (Beacon $588 is now unpriced); 21 hotels now show nightly fees (13 charge $23-$52), parking, guest limits and cribs, plus 3 picks on top. Integrity PASS (c3), persona 3.75, design 4.0. Two trend flags closed (no event). NEXT: trend flags t-9e7c2de59e (bus day trip, $104), t-d1b3497bc3 (Carroll Gardens library); NYC Christmas (audit 11); G18 re-price from Dec 18 (HOLDS); A5 answer; picks row 1 from Dec 17; Dec 18-19 ski openings.
