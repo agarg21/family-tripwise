@@ -11130,16 +11130,7 @@
       ],
       "hero_position": "50% 52%",
       "hero_narrow": true,
-      "answer_note": [
-        {
-          "text": "estimate for the {n} priced outings, some starting prices. Not counted: McCormick skate rental, Griffin Museum, New Year's Eve parties.",
-          "until": "2026-12-31"
-        },
-        {
-          "text": "estimate for the {n} priced outings, some starting prices. Not counted: McCormick skate rental, Griffin Museum entry.",
-          "from": "2027-01-01"
-        }
-      ],
+      "answer_note": "estimate for the {n} priced outings, some starting prices. Not counted: McCormick skate rental, Griffin Museum entry.",
       "table_note": "Estimates, not quotes; we don't know whether tax or fees are added.",
       "answer_free_limit": 4,
       "snow_links": [
