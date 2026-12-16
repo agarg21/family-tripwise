@@ -20,14 +20,15 @@ export const activityGlances = {
   },
   "things-to-do/las-vegas-with-kids.html": {
     beforePhoto: true,
-    lead: "12 picks compared by age, time, cost, area and heat or rain fit.",
-    free: [["the Bellagio Conservatory and fountains", "Bellagio Conservatory and fountains"], ["Pinball Hall of Fame entry (games are pay per play)", "Pinball Hall of Fame"]],
+    lead: "12 picks compared by family cost, time, area and height or age rules.",
+    free: [["the Flamingo Wildlife Habitat", "Flamingo Wildlife Habitat"], ["the Bellagio garden and fountains", "Bellagio garden and fountains"], ["Pinball Hall of Fame entry (games are pay per play)", "Pinball Hall of Fame"]],
     figures: {
       title: "Family of 4 (2 adults, kids 6 and 10), estimate",
-      items: [["$80", "DISCOVERY museum, $20 each (ages 1+)"], ["$20", "a car at Red Rock Canyon, plus any booking fee"], ["≈ $180+", "Omega Mart, 4 at its starting price, plus fees"]],
-      basis: "Official prices read Nov 1-Dec 9, 2026. Tickets only. Five table rows are older (Aug 3)."
+      items: [["$20", "a car at Red Rock Canyon, plus any booking fee"], ["$80", "DISCOVERY Children's Museum"], ["≈ $110", "Shark Reef Aquarium"]],
+      basis: "Prices read Dec 9-16, 2026; Shark Reef's is from Vegas.com, a ticket seller."
     },
-    checkNote: "the table says what to check for each pick"
+    cost: ["Three easy days, ≈ $190 in tickets:", "flamingos and the Bellagio (free), DISCOVERY, then Shark Reef. With kids 2 and 4, ≈ $140. Parking, food, hotel extra."],
+    checkNote: "costs for 4 are in the table"
   },
   "things-to-do/las-vegas-with-teens.html": {
     beforePhoto: true,

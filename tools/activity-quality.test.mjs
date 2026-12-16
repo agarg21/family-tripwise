@@ -16,9 +16,9 @@ test("opt-in Vegas quality queue retains cost strings and exposes missing fields
   assert.deepEqual(report.summary,{mapped_pages:2,attractions:24,fields:120,unpriced_exact_visit_budgets:24,unmapped_activity_pages:4,unmapped_fields:24});
   assert.ok(report.unmapped_fields.every(r=>["weather","transport_check"].includes(r.field)));
   const neon=report.tasks.find(t=>t.name==="Neon Museum"&&t.field==="ticket_cost");
-  assert.equal(neon.retained_value.planning_label,"VARIABLE / VERIFY");
+  assert.match(neon.retained_value.planning_label,/^From ≈ \$53-\$63/);
   assert.equal(neon.retained_value.amount,null);
-  assert.equal(neon.retained_on,"2026-12-09"); // Neon daytime page re-read 2026-12-09 (G13 rank 22)
+  assert.equal(neon.retained_on,"2026-12-16"); // 2027 admission page (G13 rank 12)
   assert.match(neon.retained_value.cost_basis,/age 6/);
   assert.ok(neon.reasons.includes("future-model-date-review")); // read after the 2026-11-15 as-of date
   assert.equal(JSON.stringify(records),before);
@@ -30,7 +30,9 @@ test("opt-in Vegas quality queue retains cost strings and exposes missing fields
   const frozen=JSON.parse(await readFile(new URL("../ops/page-quality/2026-11-15-las-vegas-activities.json",import.meta.url),"utf8"));
   assert.deepEqual(report.summary,frozen.summary);
   assert.equal(report.tasks.length,frozen.tasks.length);
-  assert.deepEqual(report.tasks.map(t=>`${t.name}|${t.field}`),frozen.tasks.map(t=>`${t.name}|${t.field}`));
+  // Picks were renamed and the pool row replaced on 2026-12-16, so fields are compared, not names.
+  const fieldCounts=tasks=>tasks.map(t=>t.field).sort();
+  assert.deepEqual(fieldCounts(report.tasks),fieldCounts(frozen.tasks));
   assert.equal(activityQualityReport(activityEvidence(),{today:"2026-09-30"}).scope,"activity-logistics-pilot-only");
 });
 

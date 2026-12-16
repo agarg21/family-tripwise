@@ -400,7 +400,7 @@ function renderActivityUpgrade(page) {
             <p class="eyebrow">${esc(page.clusterEyebrow || "Plan the cluster")}</p>
             <h2>${esc(page.clusterTitle || "Connect activities to stay area, route, and methodology")}</h2>
           </div>
-${renderClusterCards(page.clusterLinks, page.supportCardClass)}
+${page.shortened ? renderTapLinkList(page.clusterLinks) : renderClusterCards(page.clusterLinks, page.supportCardClass)}
         </div>
       </section>
 `
@@ -424,7 +424,7 @@ ${renderOfficialChecks(page.officialChecks, page.supportCardClass)}
             <p class="eyebrow">Common planning questions</p>
             <h2 id="activity-faq-title">${esc(page.faqTitle || `${page.city} with kids FAQ`)}</h2>
           </div>
-${renderFaqs(page.faqs, page.supportCardClass)}
+${renderFaqs(page.faqs, page.supportCardClass, page.shortened)}
         </div>
       </section>
 `

@@ -1365,7 +1365,7 @@ ${faqs.map(([question, answer]) => `          <details class="detail-card hotel-
           <li>Fees, parking, breakfast prices and "sleeps" numbers come from Travelocity, a booking site whose fee lists may be incomplete. The exceptions are Marriott's "No Resort Fees" and $25 valet (read November 5) and Cancun Resort's free self parking (Hilton, read December 15).</li>
           <li>Winter pools: Four Seasons posts the status of its own pool and of Mandalay Bay's. Tahiti Village, Resorts World and Red Rock post their own. Excalibur, New York-New York, Vdara and Cancun Resort dates come from Travelocity, and so does Red Rock's March reopening.</li>
           <li>MGM's own pages (Mandalay Bay, Vdara, Excalibur, New York-New York) could not be read again. Their themes and attractions come from our July 22, 2026 reading.</li>
-          <li>"2 nights with a car" adds two days of the cheapest parking listed and two nights of the hotel fee to Google's price.</li>
+          <li>"2 nights with a car" adds two days of the cheapest parking listed and two nights of the hotel fee to Google's price. The fee is added to the cent, so a total can be $1 off the rounded figures.</li>
           <li>Reviews paraphrase a small sample from public booking and review sites. They are not representative ratings or firsthand stays.</li>
           <li>${liveFour ? "Nightly prices are Google Hotels listing prices for a family of 4 on dated nights, not booking quotes; each one comes off this page a week before its date." : `No current family price is shown: the Google Hotels prices seen ${lasVegasSeenLong} were for dates now less than a week away or past.`}</li>
         </ul>
@@ -2577,7 +2577,7 @@ ${faqs.map(([question, answer]) => `          <details class="detail-card hotel-
           <li>Room sizes and how many people a room sleeps come from Travelocity, a booking site. At Wild Oak, how many people each villa sleeps is from the resort's own page. Its fee lists may be incomplete.</li>
           <li>Parking uses the hotel's own price where it posts one: Embassy Suites, Homewood, Home2, Drury, Contessa, Omni and Marriott Rivercenter.</li>
           <li>"None found" for a hotel fee means neither source listed a nightly dollar amount. Travelocity lists small percentage fees at some hotels; they are in the cards and not in our totals.</li>
-${liveFour ? `          <li>"2 nights with a car" adds two days of the cheapest parking listed and two nights of the hotel fee to Google's price.</li>
+${liveFour ? `          <li>"2 nights with a car" adds two days of the cheapest parking listed and two nights of the hotel fee to Google's price. The fee is added to the cent, so a total can be $1 off the rounded figures.</li>
 ` : ""}          <li>Hyatt's own pages block automated reading, so facts for the two Hyatt Regency hotels come mostly from Travelocity.</li>
           <li>Reviews paraphrase a small sample from public Expedia and Booking.com pages checked July 26, 2026. They are not representative ratings or firsthand stays.</li>
           <li>${liveFour ? "Nightly prices are Google Hotels listing prices for a family of 4 on dated nights, not booking quotes; each one comes off this page a week before its date." : `No current family price is shown: the Google Hotels prices seen ${sanAntonioSeenLong} were for dates now less than a week away or past.`}</li>
