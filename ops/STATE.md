@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-15 transactions=21
-run: none
+run: {id: 2026-12-16T03:04Z, started_at: 2026-12-16T03:04Z}
 last_public_release: e303c00a 12-15 NYC family hotels: room for 4, nightly fees, parking (live); before: 38dbb4bc Chicago family hotels
 active: none
 
