@@ -26,7 +26,7 @@ Model: tools/page-generation/room-setups-page.mjs (generic since 11-29: a city =
 
 ## G18 Hotel prices: weekend + holiday samples (owner D39, 11-05)
 open · M · owner: D39 Approved (all hotel pages) · gate: D8 budget
-Protocol docs/plan/hotel-price-samples.md; sweep docs/plan/retros/2026-11-05-hotel-price-scenario.md. Weekly refresh (SHAs and dates: ops/runs; regen deadlines: HOLDS G18 line). Next SA re-price: re-read July 26 review themes; LV MGM + Hilton room facts July 22 (labelled older, O50).
+Protocol docs/plan/hotel-price-samples.md; sweep docs/plan/retros/2026-11-05-hotel-price-scenario.md. Weekly refresh (SHAs and dates: ops/runs; regen deadlines: HOLDS G18 line). Next SA re-price: re-read July 26 review themes.
 
 ## G17 Reach: internal links + social formats (owner D37, 11-04)
 open · M · owner: D37 Approved · gate: none; after G16 Black Friday follow-ups
@@ -42,7 +42,7 @@ Released batches: ops/runs. PV table withheld until a suite has an observed fami
 
 ## G13 Quality program (owner D62, 11-29; docs/plan/quality-program-2026-12.md)
 open · L · owner: D62 Approved · gate: none
-1) Mondays `node tools/page-audit.mjs --write` → ops/page-quality/<date>-audit.md. 2) Upgrade top-down (SA hotels, SD stay, LV teens, NYC teens, rest of hotels/things-to-do, itineraries) to the London layout and current reviews; source words per fact; one record per hotel. Chicago, NYC, SD and LV hotels done 12-15; P3s: ops/runs. LV follow-up: stay, rooms and kids pages vs the winter pool closures (docs/research/las-vegas-hotel-rooms-fees-pools-2026-12-15.md); rooms page shows Grand Chateau ≈ $543 Sat Jan 23, hotels page "No price shown". 3) Experiments in ops/experiments.md (titles only at 100+ impressions/28d). See plan.
+1) Mondays `node tools/page-audit.mjs --write` → ops/page-quality/<date>-audit.md. 2) Upgrade top-down (LV teens, NYC teens, SD stay, rest of hotels/things-to-do, itineraries) to the London layout and current reviews; source words per fact; one record per hotel. Chicago, NYC, SD, LV, SA hotels done; P3s: ops/runs. LV follow-up: stay, rooms and kids pages vs the winter pool closures (docs/research/las-vegas-hotel-rooms-fees-pools-2026-12-15.md); rooms page shows Grand Chateau ≈ $543 Sat Jan 23, hotels page "No price shown". 3) Experiments in ops/experiments.md (titles only at 100+ impressions/28d). See plan.
 
 ## G09w Deal-watch flags (recurring; keep this item open)
 open · S · owner: D15 Approved · gate: ops/deal-watch/flags.json has a pending flag (none → skip this item)
