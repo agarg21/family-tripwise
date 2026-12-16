@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-16 transactions=17
-run: {id: 2026-12-16T22:05Z, started_at: 2026-12-16T22:05Z}
-last_public_release: e94499fb 12-16 Chicago, San Antonio, DC Christmas cards fold to one row; before: 47a11e20 NYE tables Boston + Chicago
+today: 2026-12-16 transactions=18
+run: none
+last_public_release: 87d6b1f8 12-16 Chicago Christmas Eve/Day cards + free CTA rides tip; before: e94499fb Christmas cards fold
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 135 in 12-16 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-16 (21:03Z run) G16 (live e94499fb): Chicago, San Antonio and DC Christmas outing cards now fold to one tap-to-open row (phone pages 41-44% shorter); closed rows carry reseller, select-date and fee caveats; Chicago drive-thru shows its ticket price. Integrity PASS_WITH_P3 (c2), persona 3.83/4.0/4.0, design 3.86/4.0/4.14 (Chicago on the D34 bar). NEXT: trend flag t-3d72c6ef19 (free CTA rides New Year's Eve: verify on transitchicago.com, add to the Chicago NYE table) together with Chicago Dec 24/25 day cards (`by_day`, design P2, by Dec 18); NYE tables for NYC + Orlando by Dec 26; G18 re-price from Dec 18 (HOLDS); A5 answer; picks row 1 from Dec 17; Dec 18-19 ski openings.
+- 12-16 (22:03Z run) G16 (live 87d6b1f8): Chicago's Dec 24/25 list is now one card per day with costs for 4, an under-6 pick first and unconfirmed hours kept apart; free CTA rides on New Year's Eve added (Secret Chicago; no CTA 2026 notice found). Integrity PASS on its stated condition (c3), persona 3.83, design 3.86 (D34). SeaWorld Orlando dining flag closed. NEXT: trend flag t-dd1d3fac1c (St. John the Divine free at Christmas: verify on stjohndivine.org, NYC page); NYE tables for NYC + Orlando by Dec 26; G18 re-price from Dec 18 (HOLDS); A5 answer; picks row 1 from Dec 17; Dec 18-19 ski openings.
+- 12-16 (21:03Z run) G16 (live e94499fb): Chicago, San Antonio and DC Christmas outing cards now fold to one tap-to-open row (phone pages 41-44% shorter); closed rows carry reseller, select-date and fee caveats; Chicago drive-thru shows its ticket price. Integrity PASS_WITH_P3 (c2), persona 3.83/4.0/4.0, design 3.86/4.0/4.14 (Chicago on the D34 bar).
 - 12-16 (20:03Z run) G16 NYE (live 47a11e20): Boston and Chicago Christmas pages now have the New Year's Eve table (free library noon countdowns and $30 food-hall party in Boston; $20 Lincoln Park noon party and hourly ZooLights countdowns in Chicago). Integrity PASS_WITH_P3, persona 3.83/3.92, design 4.0/3.71 (D34 bar).
-- 12-16 (19:03Z run) G16 NYE (live ac09e9fd): San Antonio and San Diego Christmas pages now have a New Year's Eve table (times, cost for 4, under-6 pick, free SD transit); it leads the page from Dec 26, leaves after Dec 31. Integrity PASS_WITH_P3, persona 3.83/3.67, design 4.14/4.0. Four trend flags closed.
