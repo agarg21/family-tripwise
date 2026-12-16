@@ -47,7 +47,7 @@ test("Vegas section routes, accessible scroll region and width are scoped", () =
   assert.match(html, /tabindex="0" role="region" aria-label="Las Vegas teen activity comparison"/);
   assert.match(html, /class="lv-teen-glance"/);
   assert.doesNotMatch(html, /sa-activity-(comparison|quick-picks|notes)|chi-activity-(comparison|quick-picks|notes)/);
-  assert.match(read("site/styles.css"), /#lv-activity-comparison, #nyct-activity-comparison\) \.comparison-table \{ min-width: 760px/);
+  assert.match(read("site/styles.css"), /#lv-activity-comparison, #nyct-activity-comparison(?:, #orl-activity-comparison)?\) \.comparison-table \{ min-width: 760px/);
   const engine = read("tools/page-generation/upgrade-engine.mjs");
   assert.match(engine, /type === "teen" && !page.frontComparisonOrder/);
   assert.match(engine, /new Set\(order\)\.size !== order\.length/);

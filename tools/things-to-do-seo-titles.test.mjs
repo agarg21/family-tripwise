@@ -7,8 +7,8 @@ import { readFileSync } from "node:fs";
 const pages = {
   "things-to-do/new-york-city-with-kids.html": ["Things to Do in New York City With Kids", "Things to Do in New York City With Kids"],
   "things-to-do/chicago-with-kids.html": ["Things to Do in Chicago With Kids", "Things to Do in Chicago With Kids"],
-  // Orlando's H1 is "Orlando With Kids: Non-Park Days"; its title must say the page is about breaks from the parks.
-  "things-to-do/orlando-with-kids.html": ["Things to Do in Orlando With Kids", "Orlando With Kids"],
+  // Orlando's title must say the picks are beyond the theme parks.
+  "things-to-do/orlando-with-kids.html": ["Things to Do in Orlando With Kids", "Things to Do in Orlando With Kids"],
   // San Diego kids keeps its plain H1 ("Things to do in San Diego with kids", router test); toddlers and teens keep long H1s.
   "things-to-do/san-diego-with-kids.html": ["Things to Do in San Diego With Kids", null],
   "things-to-do/san-diego-with-toddlers.html": ["Things to Do in San Diego With Toddlers", "Things to Do in San Diego With Toddlers"],

@@ -2,7 +2,8 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import {orlandoActivityPage,writeOrlandoActivityPage,familyAdmission} from "./page-generation/orlando-activity-page.mjs";
-import {activityPath,activities,sources,checkedOn,sourceCheckedOn,orlandoActivityMaintenance,seaLifeTicket,admissionTariffs} from "./page-generation/orlando-activity-data.mjs";
+import {outingRows} from "./page-generation/orlando-activity-page.mjs";
+import {moreOutings,parkDays,activityPath,activities,sources,checkedOn,sourceCheckedOn,orlandoActivityMaintenance,seaLifeTicket,admissionTariffs} from "./page-generation/orlando-activity-data.mjs";
 import { expectedSitemapCount } from "./sitemap-inventory.mjs";
 const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
 test("generated Orlando hub is exact, one new canonical and reachable",()=>{
@@ -14,105 +15,69 @@ test("generated Orlando hub is exact, one new canonical and reachable",()=>{
   assert.ok(read('site/index.html').includes(activityPath));
   const out=new Map();writeOrlandoActivityPage((p,s)=>out.set(p,s));assert.equal(out.size,3);assert.equal(out.get(activityPath),html);
 });
-test("all seven choices retain exact sources and native detail targets",()=>{
-  const html=orlandoActivityPage();assert.equal(activities.length,7);assert.equal(new Set(activities.map(r=>r.id)).size,7);
-  for(const r of activities){assert.ok(html.includes(`id="${r.id}"`));assert.ok(html.includes(`href="#${r.id}"`));assert.ok(r.sourceIds.every(s=>sources[s]));for(const s of r.sourceIds)assert.ok(html.includes(sources[s]));}
-  assert.equal((html.match(/role="region"/g)||[]).length,3);assert.equal((html.match(/tabindex="0"/g)||[]).length,3);
-  assert.doesNotMatch(html,/download|\.csv|<script src=/);
+const text=html=>html.replace(/<(script|style)[\s\S]*?<\/\1>/g,"");
+test("twelve outings: each row opens a detail with dated sources",()=>{
+  const html=orlandoActivityPage();assert.equal(activities.length,7);assert.equal(moreOutings.length,5);assert.equal(outingRows.length,12);
+  assert.deepEqual(outingRows.map(r=>r.id).sort(),[...activities,...moreOutings].map(r=>r.id).sort());
+  for(const r of outingRows){assert.equal(html.split(`id="${r.id}"`).length,2,r.id);assert.ok(html.includes(`href="#${r.id}"`));}
+  for(const r of activities)for(const s of r.sourceIds)assert.ok(sources[s]&&html.includes(sources[s]),s);
+  for(const r of moreOutings){assert.ok(r.sources.length);for(const [label,url,on] of r.sources){assert.match(url,/^https:/);assert.match(on,/^2026-\d\d-\d\d$/);assert.ok(html.includes(`<a href="${url}">${label}</a>`));}}
+  assert.equal((html.match(/role="region"/g)||[]).length,4);assert.equal((html.match(/tabindex="0"/g)||[]).length,4);
   const external=[...html.matchAll(/<script[^>]*\ssrc="([^"]+)"/g)].map(m=>m[1]);assert.deepEqual(external,["../shared/orlando-admission-form.mjs"]);
 });
-test("admission arithmetic retains ages, units, online versus onsite and tax unknowns",()=>{
-  const [osc,c,sea,m,l,g]=activities;
-  assert.equal(osc.budget,2*29+2*22);assert.match(osc.age,/13-17/);
-  assert.equal(c.budget,4*30.99);assert.match(c.price,/plus tax/);
-  assert.equal(m.budget,2*8+3);assert.equal(l.budget,2*15+10);assert.equal(Math.round(g.budget*100),2*3699+2*2699);
-  assert.equal(sea.budget,null);assert.equal(activities[6].budget,null);
-  assert.match(orlandoActivityPage(),/children 3\/10/);assert.match(orlandoActivityPage(),/Not dated availability or complete day costs/);
+test("rows run cheapest first and their sums match the posted unit prices",()=>{
+  const low=c=>{const m=c.match(/\$([\d,.]+)/);return m?Number(m[1].replace(",","")):0;};
+  const costs=outingRows.map(r=>low(r.cost));assert.deepEqual(costs,[...costs].sort((a,b)=>a-b));
+  const cost=id=>outingRows.find(r=>r.id===id).cost.replaceAll(" "," "),ticket=id=>moreOutings.find(r=>r.id===id).tickets;
+  assert.equal(2*20+2*10,60);assert.match(ticket("boat-tour"),/\$20 adult, \$10 ages 2-11, tax included/);assert.equal(cost("boat-tour"),"≈ $60");
+  assert.equal(2*77+2*67+15,303);assert.match(ticket("kennedy"),/\$77 ages 12 and up, \$67 ages 3-11\. Example \$288, plus \$15/);assert.equal(cost("kennedy"),"≈ $303 with parking");
+  assert.deepEqual([4*34,4*41],[136,164]);assert.equal(cost("airboat"),"≈ $136-$164");
+  assert.deepEqual([Math.round(2*59.95+19.95),Math.round(4*59.95)],[140,240]);assert.match(cost("fun-spot"),/\$140-\$240 plus tax/);
+  assert.equal((familyAdmission("leu").cents+familyAdmission("science-center").cents)/100+60,202);assert.match(orlandoActivityPage(),/Three easy days, ≈ \$202 in tickets/);
 });
-test("split-day suggestions never become completion or return guarantees",()=>{
-  const [osc,c,sea]=activities;assert.equal(osc.returnRule,null);assert.equal(sea.returnRule,null);
-  assert.match(c.returnRule,/before exit/);assert.deepEqual(c.duration,[180,240]);assert.deepEqual(sea.duration,[120,180]);
-  const html=orlandoActivityPage();assert.match(html,/Shorter than its 3-4 hour suggestion/);assert.match(html,/At the lower end of its 2-3 hour suggestion/);
-  assert.match(html,/not automatically practical/);assert.match(html,/normally closes except OCPS breaks/);
-});
-test("closures and source conflicts remain visible without importing stale holiday or parking facts",()=>{
-  const html=orlandoActivityPage();assert.match(html,/temporarily closed/);assert.match(html,/November 18 through January 3 the gardens close at 4 pm/);
-  assert.match(html,/holiday list still shows 2021-22 dates/);assert.doesNotMatch(html,/Dec(ember)? 7(, 2026)?\b(?! *[-–])/);assert.match(html,/hours differ/);
-  assert.doesNotMatch(html,/November 25|January 1, 2022|garage for a \$5/);
-});
-test("table precedes six visible persona defaults and independent review signals stay limited",()=>{
-  const html=orlandoActivityPage(),routes=html.split('<div class="routes">')[1].split('</div>')[0];assert.equal((routes.match(/<p>/g)||[]).length,6);
-  assert.ok(html.indexOf('Compare Non-Park Choices')<html.indexOf('Start With Your Day'));
-  for(const id of ['park-day','split-day','science-center','mennello','lake-eola','base-check'])assert.ok(html.includes(`href="#${id}"`));
-  assert.match(html,/never Family Tripwise reviews/);assert.match(html,/We show no review sample/);assert.doesNotMatch(html,/tripadvisor\.com|Positive-selection bias|Review source/);
-  const m=orlandoActivityMaintenance('2026-11-09');assert.deepEqual(m.reviews,[]);assert.equal(m.retired_reviews.retired_on,'2026-11-09');assert.equal(m.retired_reviews.retrieved_on,'2026-10-13');
-});
-test("maintenance is dated and fails closed on missing calendar input",()=>{
-  const r=orlandoActivityMaintenance('2026-12-04');assert.equal(r.automatic_fact_renewal,false);assert.equal(r.official.length,15);assert.equal(r.unknowns.length,2);
-  const rateIds=['oscRates','crayola','mennello','leu','gator'],general=r.official.filter(s=>!rateIds.includes(s.id));
-  assert.equal(general.length,10);assert.ok(general.filter(s=>s.id!=='springs').every(s=>s.checked_on===checkedOn&&s.freshness.state==='within-review-interval'));
-  assert.equal(checkedOn,'2026-12-04');assert.deepEqual(sourceCheckedOn,{springs:'2026-11-06',mennello:'2026-12-11',leu:'2026-12-11'});
-  const springs=r.official.find(s=>s.id==='springs');assert.equal(springs.checked_on,'2026-11-06');assert.equal(orlandoActivityMaintenance('2026-11-21').official.find(s=>s.id==='springs').freshness.state,'review-due');
-  assert.ok(r.official.filter(s=>rateIds.includes(s.id)).every(s=>s.checked_on===(['mennello','leu'].includes(s.id)?'2026-12-11':'2026-12-04')));
-  assert.ok(orlandoActivityMaintenance('2026-12-17').official.filter(s=>s.id!=='springs').every(s=>s.freshness.state==='within-review-interval'));
-  assert.ok(orlandoActivityMaintenance('2026-12-19').official.filter(s=>!['mennello','leu'].includes(s.id)).every(s=>s.freshness.state==='review-due'));
-  assert.ok(orlandoActivityMaintenance('2026-12-26').official.every(s=>s.freshness.state==='review-due'));
-  assert.ok(orlandoActivityMaintenance('2026-10-01').official.every(s=>s.freshness.state==='future-date-review'));
-  assert.throws(()=>orlandoActivityMaintenance('bad'));
-});
-test("rendering is deterministic and does not mutate maintained data",()=>{
-  const before=JSON.stringify({activities,sources});assert.equal(orlandoActivityPage(),orlandoActivityPage());assert.equal(JSON.stringify({activities,sources}),before);
-});
-test("SEA LIFE adult promotion never becomes standalone or dated family admission",()=>{
-  const r=seaLifeTicket,html=orlandoActivityPage();
-  assert.equal(r.currency,'USD');assert.equal(r.adult_from,29);assert.equal(r.checked_on,'2026-10-13');
-  for(const key of ['child_price','selected_visit_date','exact_family_total','tax_fee_inclusion'])assert.equal(r[key],null);
-  assert.equal(activities.find(a=>a.id==='sea-life').budget,null);
-  assert.match(html,/Family total unknown\. Advertised SEA LIFE \+ Orlando Eye FREE from \$29\/adult, not standalone admission/);
-  assert.match(html,/Child\/date\/tax\/fee basis unconfirmed/);assert.match(html,/do not multiply it into a family total/);
-  assert.doesNotMatch(html.replace(/<script[\s\S]*?<\/script>/g,""),/USD|\$116|\$194|Eye is (?:open|closed)|guaranteed free/);
-  assert.ok(html.includes(r.url));assert.ok(html.includes(r.hours_url));
-});
-test("Eye notices retain named product conflict and separate promotion freshness",()=>{
-  const html=orlandoActivityPage(),r=orlandoActivityMaintenance('2026-12-08');
-  assert.match(html,/separate Ultimate Florida Ticket/);assert.match(html,/maintenance notice/);assert.doesNotMatch(html,/October 12\/13/);
-  assert.match(html,/inspected on October 13, 2026/);assert.match(html,/does not confirm operation on your chosen date/);assert.match(html,/not a selected-date quote/);
-  assert.equal(r.ticket_promotion.freshness.state,'review-due');
-  assert.equal(r.official.length,15);assert.ok(r.official.filter(s=>s.checked_on==='2026-12-04').every(s=>s.freshness.state==='within-review-interval'));
-  assert.equal(r.unknowns.find(a=>a.id==='sea-life').exact_family_cost,null);
-});
-
-test("Q02b: per-fact dates, Spanish rate source and no-JS pointer",()=>{
-  const html=orlandoActivityPage();
-  assert.match(html,/Ticket prices for the five priced outings: official pages, December 4, 2026\. Hours, rules and visit details: December 4, 2026 unless noted\./);
-  assert.match(html,/standard rates observed December 4, 2026\./);assert.doesNotMatch(html,/October 13 published rates|Rules and published rates checked/);
-  assert.match(html,/<a href="https:\/\/www\.osc\.org\/es\/visita\/">Science Center admission rates \(official Spanish-language visit page\)<\/a>/);
-  // Other facts take the oldest non-rate source date (all re-read 2026-12-04); Mennello/Leu are one page each.
-  for(const [id,other] of [["science-center","2026-12-04"],["crayola","2026-12-04"],["gatorland","2026-12-04"]])
-    assert.match(html,new RegExp(`<article id="${id}">[\\s\\S]*?Admission rates observed 2026-12-04; other published facts inspected ${other}`),id);
-  const section=id=>html.split(`<article id="${id}">`)[1].split("</article>")[0];
-  assert.match(section("mennello"),/Admission rates observed 2026-12-11; other published facts inspected 2026-12-11/);
-  assert.match(section("leu"),/Admission rates, seasonal hours and Leu House Museum status observed 2026-12-11; other published facts inspected 2026-12-11/);
-  assert.match(html,/next free day Jan 4/);assert.doesNotMatch(html,/free day Dec(ember)? 7\b/);
-  for(const id of ["sea-life","lake-eola"])
-    assert.doesNotMatch(html.split(`<article id="${id}">`)[1].split("</article>")[0],/Admission rates observed/,id);
-  assert.match(html,/<noscript><p>This calculator needs JavaScript\. Without it, use the <a href="#compare">comparison table above<\/a>/);
-  const tariff=admissionTariffs.find(t=>t.id==="science-center");assert.equal(tariff.sourceUrl,"https://www.osc.org/es/visita/");assert.equal(tariff.checkedOn,"2026-12-04");
-  const r=orlandoActivityMaintenance("2026-10-28");
-  assert.equal(r.official.find(s=>s.id==="oscRates").checked_on,"2026-12-04");assert.equal(r.official.find(s=>s.id==="sea").checked_on,"2026-12-04");
-});
-
-test("family figures derive from the tariff record and stay priced for the stated party",()=>{
+test("priced venues come from the tariff record for the stated party",()=>{
   const html=orlandoActivityPage();
   const want={"science-center":[10200,"2 × $29 + 2 × $22"],crayola:[12396,"4 × $30.99"],mennello:[1900,"2 × $8 + $3"],leu:[4000,"2 × $15 + $10"],gatorland:[12796,"2 × $36.99 + 2 × $26.99"]};
-  for(const [id,[cents,sum]] of Object.entries(want)){const f=familyAdmission(id);assert.equal(f.cents,cents,id);assert.equal(f.sum,sum,id);assert.ok(html.includes(f.about),id);assert.ok(html.includes(sum),id);
-    assert.equal(familyAdmission(id,[18,18,3,7]).cents,cents,`${id} older child 7`);assert.equal(familyAdmission(id,[18,18,3,12]).cents,cents,`${id} older child 12`);}
+  for(const [id,[cents,sum]] of Object.entries(want)){const f=familyAdmission(id),r=activities.find(a=>a.id===id);assert.equal(f.cents,cents,id);assert.equal(f.sum,sum,id);assert.equal(Math.round(r.budget*100),cents,id);
+    assert.ok(html.includes(f.about),id);assert.ok(html.includes(sum),id);assert.ok(r.tickets.includes(`Example $${cents%100?(cents/100).toFixed(2):cents/100}`),id);}
+  assert.equal(activities.find(a=>a.id==="sea-life").budget,null);assert.equal(activities.find(a=>a.id==="lake-eola").budget,null);
   assert.doesNotMatch(html,/href="\.\.\/deals\/[a-z]/);
 });
-
-test("details text and sort budget agree with the tariff record",()=>{
-  for(const r of activities.filter(a=>a.budget!==null))assert.equal(Math.round(r.budget*100),familyAdmission(r.id).cents,r.id);
-  const money=c=>"$"+(c%100?(c/100).toFixed(2):c/100),html=orlandoActivityPage();
-  for(const r of activities.filter(a=>a.budget!==null))assert.ok(html.includes(`Example ${money(familyAdmission(r.id).cents)}`),r.id);
-  assert.match(html,/Estimates for two adults and kids 3 and 10, one visit, from standard rates observed December 4, 2026/);
+test("tax and fee unknowns stay on every priced venue",()=>{
+  for(const id of ["science-center","mennello","leu"])assert.match(activities.find(a=>a.id===id).tickets,/[Tt]ax or fees not stated/,id);
+  for(const id of ["crayola","gatorland"])assert.match(activities.find(a=>a.id===id).tickets,/plus tax/,id);
+  for(const id of ["airboat","kennedy"])assert.match(moreOutings.find(a=>a.id===id).tickets,/tax/,id);
+});
+test("theme park floors are dated, sourced and name the third party for Disney",()=>{
+  const html=orlandoActivityPage();
+  assert.deepEqual([4*69,Math.round(4*69.99),3*129+114,3*229+224,4*297,Math.round(4*139.99)],[276,280,501,911,1188,560]);
+  for(const p of parkDays){assert.ok(html.includes(p.url));assert.match(p.read,/^2026-12-/);}
+  assert.match(html,/Reported by GoParkDay on Nov 17, not read from Disney/);assert.match(html,/Epic Universe, one day: 4 × \$139\.99/);assert.match(html,/\$501 at Disney \(GoParkDay, Nov 17\)/);assert.match(html,/Your date may cost more/);
+});
+test("leave-and-return answers never become guarantees",()=>{
+  const [osc,c,sea]=activities;assert.equal(osc.returnRule,null);assert.equal(sea.returnRule,null);assert.match(c.returnRule,/hand stamp before you leave/);
+  const html=orlandoActivityPage();assert.equal(html.split("Not stated on the pages we read. Ask first.").length,3);assert.match(html,/Not really: it suggests 3-4 hours/);
+  assert.match(html,/Its own pages differ on time/);
+});
+test("closures, reservations and safety notes stay visible",()=>{
+  const html=orlandoActivityPage().replaceAll(" "," ");
+  for(const s of ["historic house is temporarily closed","From November 18 through January 3 the gardens close at 4 pm","Closed most Wednesdays, Dec 24 and Dec 25","You must reserve your day online first. No lifeguards","no entry without a reservation","We research online and have not visited"])assert.ok(html.includes(s),s);
+  assert.doesNotMatch(text(html),/USD|tripadvisor|Family Tripwise review/);
+});
+test("SEA LIFE total is labelled as the adult-style price for everyone",()=>{
+  assert.equal(seaLifeTicket.child_price,null);assert.equal(seaLifeTicket.tax_fee_inclusion,null);assert.equal(4*seaLifeTicket.each,140);
+  const html=orlandoActivityPage();assert.match(html,/4 × \$35 sale price; no child price posted/);assert.match(html,/We found no child price and no tax line/);assert.ok(html.includes(seaLifeTicket.url));
+});
+test("maintenance keeps each page's own read date and fails closed",()=>{
+  const r=orlandoActivityMaintenance('2026-12-16');assert.equal(r.automatic_fact_renewal,false);assert.equal(r.official.length,17);assert.deepEqual(r.unknowns.map(u=>u.id),["sea-life","lake-eola"]);
+  for(const s of r.official)assert.equal(s.checked_on,sourceCheckedOn[s.id]??checkedOn,s.id);
+  assert.equal(checkedOn,'2026-12-15');assert.equal(sourceCheckedOn.kids,'2026-12-04');assert.equal(sourceCheckedOn.leu,'2026-12-11');
+  assert.equal(admissionTariffs.find(t=>t.id==="leu").checkedOn,'2026-12-11');assert.equal(admissionTariffs.find(t=>t.id==="leu").olderFrom,'2026-12-25');assert.equal(admissionTariffs.find(t=>t.id==="crayola").olderFrom,'2026-12-29');
+  assert.ok(orlandoActivityMaintenance('2026-12-30').official.every(s=>s.freshness.state==='review-due'));
+  assert.ok(orlandoActivityMaintenance('2026-10-01').official.every(s=>s.freshness.state==='future-date-review'));
+  assert.deepEqual(r.reviews,[]);assert.equal(r.retired_reviews.retired_on,'2026-11-09');assert.throws(()=>orlandoActivityMaintenance('bad'));
+});
+test("rendering is deterministic and the calculator has a no-JS pointer",()=>{
+  const before=JSON.stringify({activities,sources});assert.equal(orlandoActivityPage(),orlandoActivityPage());assert.equal(JSON.stringify({activities,sources}),before);
+  assert.match(orlandoActivityPage(),/<noscript><p>This calculator needs JavaScript\. Without it, use the <a href="#compare">comparison table above<\/a>/);
 });

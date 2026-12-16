@@ -143,7 +143,7 @@ test("five-column comparison turns into phone cards", () => {
   const table = html.match(/id="nyct-activity-comparison"[\s\S]*?<\/table>/)[0];
   assert.equal((table.match(/<th scope="col">/g) || []).length, 5);
   assert.equal((table.match(/role="rowheader"/g) || []).length, 12);
-  assert.match(css, /:is\(#lv-activity-comparison, #nyct-activity-comparison\) \.comparison-table \{ min-width: 0; width: 100%/);
+  assert.match(css, /:is\(#lv-activity-comparison, #nyct-activity-comparison(?:, #orl-activity-comparison)?\) \.comparison-table \{ min-width: 0; width: 100%/);
   assert.doesNotMatch(css, /nyc-teen-/);
 });
 

@@ -1,45 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-2a3575f672",
-      "city": "New York City",
-      "title": "NYC's biggest supermoon of 2026 arrives next week to light up Christmas",
-      "links": [
-        {
-          "outlet": "Secret NYC",
-          "url": "https://secretnyc.co/full-cold-moon-2026-biggest-dec-23-8-28-nyc/",
-          "published": "2026-12-16T16:43Z"
-        }
-      ],
-      "first_seen": "2026-12-16T17:04Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "topic:christmas"
-        ],
-        "novelty": [
-          "opens",
-          "first",
-          "2026",
-          "published<24h"
-        ],
-        "momentum": [
-          "buzz:instagram"
-        ],
-        "actionable": []
-      },
-      "matched_terms": [
-        "christmas",
-        "opens",
-        "first",
-        "2026",
-        "instagram"
-      ],
-      "score": 8,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
