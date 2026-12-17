@@ -4419,7 +4419,7 @@
         },
         "big_number": "$95",
         "big_label": "a person: the 2027 season",
-        "headline": "Six Flags Great Adventure: a $95 Gold Pass for 2027, until Dec 27",
+        "headline": "Six Flags Great Adventure: a $95 Gold Pass for 2027, buy by Dec 27",
         "chips": ["Gold at the Silver price", "Parking included", "No child price shown"],
         "best_for": "Families within a drive of Jackson, NJ, going three times or more by the end of 2027.",
         "not_for": "One or two visits: at $39 tickets, two visits cost less without a pass.",
@@ -4557,13 +4557,13 @@
       "operator": "Six Flags Fiesta Texas",
       "category": "Theme park pass",
       "title": "Six Flags Fiesta Texas Gold Pass at the Silver price: $90 a person, visits all of 2026 and 2027",
-      "headline": "Six Flags Fiesta Texas now sells its Gold Pass, valid all of 2026 and 2027, at the Silver price of $90 a person, with no end date posted; no child price or age rule is shown and the processing fee and tax are extra.",
+      "headline": "Six Flags Fiesta Texas now sells its Gold Pass, valid all of 2026 and 2027, at the Silver price of $90 a person until 12/27 (\"Free Upgrade to Gold Ends 12/27\"); no child price or age rule is shown and the processing fee and tax are extra.",
       "family_of_four": "Passes are priced per person at $90, so a family of 2 adults and 2 kids pays about $360 before a processing fee of up to $9.99 and tax. The pages show no child price or age rule, so we count four people. No family total for named dates was observed.",
       "terms": [
-        ["Headline", "\"Now at Silver Price\" (Season Passes page, read December 10, 2026; same on December 4). The Silver card says \"FREE UPGRADE TO GOLD\"; the Silver and Gold price blocks read the same."],
-        ["Price shown", "Gold Pass \"Valid all 2026 & 2027 $90/ea* $105 Save $15\" (Season Passes page, December 10, 2026; unchanged from December 4). Prestige $199 each, renewals $189. \"*Plus processing fees of up to $9.99 & applicable taxes.\" On November 19 Gold was $99 each."],
-        ["Travel window", "Valid all of 2026 and 2027, so the rest of this year's Holiday in the Park dates (to January 4) are included. No blackout dates are stated on the December 10 read."],
-        ["Book by", "No end date is posted; we list this check through December 17, a week from our read. A separate renewal special (renew 12/1-12/27, free Daily Fast Lane Ultimate) is for current pass holders."],
+        ["Headline", "\"Hurry! Free Upgrade to Gold Ends 12/27\" and \"Gold Pass for the Silver Pass price ends soon!\" (Season Passes page, read December 16, 2026). The Silver card ($90) says \"FREE UPGRADE TO GOLD\"."],
+        ["Price shown", "Gold Pass \"Valid all 2026 & 2027 $90/ea* $105 Save $15\" (Season Passes page, December 16, 2026; unchanged from December 10). Prestige $199 each, renewals $189. \"*Plus processing fees of up to $9.99 & applicable taxes.\" On November 19 Gold was $99 each."],
+        ["Travel window", "Valid all of 2026 and 2027, so the rest of this year's Holiday in the Park dates (to January 4) are included. The page says \"no blockout dates\" (December 16 read)."],
+        ["Book by", "\"Free Upgrade to Gold Ends 12/27\" (Season Passes page, December 16, 2026). The page prints no year; we read it as December 27, 2026. A separate renewal special (renew 12/1-12/27, free Daily Fast Lane Ultimate) is for current pass holders."],
         ["Parks covered", "The Gold card reads \"Free Parking & Access to parks in TX & OK, including Schlitterbahn\" (December 10); Silver listed Fiesta Texas and Hurricane Harbor San Antonio (pass page read November 6)."],
         ["Child ages", "Not stated on the pass or ticket pages."],
         ["Parking", "The Gold card lists free parking (December 10 read). The Silver card reads \"Includes Free Parking.\""],
@@ -4572,21 +4572,20 @@
       "unclear": [
         "The pages show no child price and no age rule, so we count every family member as paying.",
         "Which dates the $35 Park Ticket applies to is not listed, and no 2027 ticket price is shown.",
-        "No end date is posted for the Silver-price Gold Pass."
+        "The 12/27 end date prints no year; we read it as December 27, 2026."
       ],
       "before_booking": [
         "Check at checkout whether young children need a pass, and what the processing fee and tax come to.",
         "Price your own dates: $35 is the lowest ticket shown, not every date's price."
       ],
       "family_total": null,
-      "official_url": "https://www.sixflags.com/fiestatexas/season-passes",
+      "official_url": "https://www.sixflags.com/fiestatexas/memberships-and-season-passes",
       "source_label": "Six Flags Fiesta Texas Season Passes page",
-      "observed_on": "2026-12-10",
-      "expires_on": "2026-12-17",
-      "deadline_stated": false,
-      "expires_note": "no end date stated; listed for a week from our check",
+      "observed_on": "2026-12-16",
+      "expires_on": "2026-12-27",
+      "deadline_stated": true,
       "score": {
-        "scored_on": "2026-12-11",
+        "scored_on": "2026-12-17",
         "family_value": {
           "level": "unknown",
           "basis": "No family total for a named party and dates was observed; passes are priced per person with no child price shown."
@@ -4610,13 +4609,13 @@
         "context": "Six Flags Fiesta Texas, in San Antonio, TX: a theme park with a water park",
         "context_source": {
           "label": "Six Flags Fiesta Texas Season Passes page",
-          "url": "https://www.sixflags.com/fiestatexas/season-passes",
-          "observed_on": "2026-12-10",
-          "covers": "the Gold Pass at the Silver price, parks covered and parking"
+          "url": "https://www.sixflags.com/fiestatexas/memberships-and-season-passes",
+          "observed_on": "2026-12-16",
+          "covers": "the Gold Pass at the Silver price until 12/27, parks covered, parking and no blockout dates"
         },
         "big_number": "$90",
         "big_label": "a person: visits all of 2026 and 2027",
-        "headline": "Six Flags Fiesta Texas: a $90 Gold Pass for visits all of 2026 and 2027",
+        "headline": "Six Flags Fiesta Texas: a $90 Gold Pass for 2026 and 2027, buy by Dec 27",
         "chips": [
           "Gold at the Silver price",
           "No child price shown",
@@ -4659,8 +4658,8 @@
                 "from": "terms",
                 "source": {
                   "label": "Six Flags Fiesta Texas Season Passes page",
-                  "url": "https://www.sixflags.com/fiestatexas/season-passes",
-                  "observed_on": "2026-12-10"
+                  "url": "https://www.sixflags.com/fiestatexas/memberships-and-season-passes",
+                  "observed_on": "2026-12-16"
                 }
               }
             ]
@@ -4669,10 +4668,10 @@
         "saves": "Saves: from your 3rd visit, one $90 pass costs less than three $35 tickets. The page shows a $105 crossed-out price; we saw Gold at $99 on November 19.",
         "family": "Example family of 4: 2 adults and 2 kids aged 5 and 8, so four passes.",
         "get": [
-          "Visits all of 2026 and 2027, so the rest of this year's Holiday in the Park dates count too.",
+          "Visits all of 2026 and 2027 with no blockout dates, so the rest of this year's Holiday in the Park dates count too.",
           "All Six Flags parks in Texas and Oklahoma, including Schlitterbahn.",
           "Free parking listed on the Gold card.",
-          "Gold at the current Silver price (\"Now at Silver Price\"), with no end date posted."
+          "Gold at the Silver price until 12/27 (\"Free Upgrade to Gold Ends 12/27\")."
         ],
         "compare": [
           "Buy it if you can go three times or more by the end of 2027.",
@@ -4681,10 +4680,10 @@
         ],
         "catch": [
           "No child price or age rule is shown, so check at checkout whether young kids need a pass.",
-          "A fee of up to $9.99 and tax are extra; blackout dates are not stated."
+          "A fee of up to $9.99 and tax are extra."
         ],
         "how": [
-          "Buy online on the Six Flags Fiesta Texas Season Passes page; no end date is posted, so the price could change.",
+          "Buy online on the Six Flags Fiesta Texas Season Passes page by Dec 27 (the page says 12/27, no year).",
           "Pick the Gold Pass, the same price as Silver, unless you want Prestige.",
           "Check the fee, tax and any under-age rule at checkout before you pay."
         ],
@@ -4729,7 +4728,7 @@
         "cons": [
           "One or two visits cost less with day tickets.",
           "No child price or age rule is shown.",
-          "Fee and tax are extra; blackout dates are not stated."
+          "Fee and tax are extra."
         ],
         "post": {
           "title": "Six Flags Fiesta Texas Gold Pass: $90 a person for all of 2026 and 2027",
@@ -4752,13 +4751,13 @@
       "operator": "Six Flags Great America",
       "category": "Theme park pass",
       "title": "Six Flags Great America Gold Pass at the Silver price: $89 a person, good through the end of 2027",
-      "headline": "Six Flags Great America in Gurnee, IL now sells its Gold Pass, valid all of 2026 and 2027, at the Silver price of $89 a person, with no end date posted; no child price is shown and the processing fee and tax are extra.",
+      "headline": "Six Flags Great America in Gurnee, IL now sells its Gold Pass, valid all of 2026 and 2027, at the Silver price of $89 a person until 12/27 (\"Free Upgrade to Gold Ends 12/27\"); no child price is shown and the processing fee and tax are extra.",
       "family_of_four": "Passes are priced per person at $89, so a family of 2 adults and 2 kids pays about $356 before a processing fee of up to $9.99 and tax. The pass pages show no child price, so we count four people, though Six Flags terms dated July 2026 list a free Pre-K Pass for ages 3 to 5. No family total for named dates was observed.",
       "terms": [
-        ["Headline", "\"now at silver price\" (Season Passes page, read December 11, 2026; same on December 4). The Silver card says \"FREE UPGRADE TO GOLD\"; the Silver and Gold price blocks read the same."],
-        ["Price shown", "Gold Pass \"Valid all 2026 & 2027 $89/ea* $99 Save $10\" (Season Passes page, December 11, 2026; unchanged from December 4). Silver \"$89/ea* $99 Save $10\", \"Visits Thru Labor Day 2027\". Prestige $209 each, renewals $199. \"*Plus processing fee of up to $9.99 & applicable taxes.\" Our November check listed Gold at $99 each."],
+        ["Headline", "\"Hurry! Free Upgrade to Gold Ends 12/27\" and \"Gold Pass for the Silver Pass price ends soon!\" (Season Passes page, read December 16, 2026). The Silver card ($89) says \"FREE UPGRADE TO GOLD\"."],
+        ["Price shown", "Gold Pass \"Valid all 2026 & 2027 $89/ea* $99 Save $10\" (Season Passes page, December 16, 2026; unchanged from December 11). Silver \"$89/ea* $99 Save $10\", \"Visits Thru Labor Day 2027\". Prestige $209 each, renewals $199. \"*Plus processing fee of up to $9.99 & applicable taxes.\" Our November check listed Gold at $99 each."],
         ["Travel window", "Gold is valid all of 2026 and 2027. The park's operating dates were not on the pages we read; check the park calendar."],
-        ["Book by", "No end date is posted; we list this check through December 18, a week from our read. A separate renewal special (renew 12/1-12/27, free Daily Fast Lane Ultimate) is for current pass holders."],
+        ["Book by", "\"Free Upgrade to Gold Ends 12/27\" (Season Passes page, December 16, 2026). The page prints no year; we read it as December 27, 2026. A separate renewal special (renew 12/1-12/27, free Daily Fast Lane Ultimate) is for current pass holders."],
         ["Parks covered", "Gold lists \"Admission (All Midwest Parks)\" and \"Free Parking & Access to Cedar Point\" (December 11 read); the November 13 pass chart listed Great America and Hurricane Harbor Chicago for Silver."],
         ["Child ages", "No child price shown. Six Flags terms dated July 27, 2026 (read November 6) list a free Pre-K Pass here for ages 3 to 5 with a valid pass; they do not name 2027."],
         ["Parking", "Gold lists \"Free General Parking\" (December 11 read), as does Silver. Without a pass, daily parking was from $39 plus fee and tax (Parking page, November 6)."],
@@ -4766,7 +4765,7 @@
       ],
       "unclear": [
         "The pages show no child price; the free Pre-K Pass terms are dated July 2026 and do not name 2027, so we count all four people.",
-        "No end date is posted for the Silver-price Gold Pass, and blackout dates are not stated.",
+        "The 12/27 end date prints no year; we read it as December 27, 2026. Blackout dates are not stated.",
         "On December 12 the daily ticket showed \"On Sale Soon\" with no price; the $69 comparison is the December 5 price."
       ],
       "before_booking": [
@@ -4776,12 +4775,11 @@
       "family_total": null,
       "official_url": "https://www.sixflags.com/greatamerica/season-passes",
       "source_label": "Six Flags Great America Season Passes page",
-      "observed_on": "2026-12-11",
-      "expires_on": "2026-12-18",
-      "deadline_stated": false,
-      "expires_note": "no end date stated; listed for a week from our check",
+      "observed_on": "2026-12-16",
+      "expires_on": "2026-12-27",
+      "deadline_stated": true,
       "score": {
-        "scored_on": "2026-12-11",
+        "scored_on": "2026-12-17",
         "family_value": {
           "level": "unknown",
           "basis": "No family total for a named party and dates was observed; passes are priced per person with no child price shown."
@@ -4806,12 +4804,12 @@
         "context_source": {
           "label": "Six Flags Great America Season Passes page",
           "url": "https://www.sixflags.com/greatamerica/season-passes",
-          "observed_on": "2026-12-11",
-          "covers": "the Gold Pass at the Silver price, parks covered and parking"
+          "observed_on": "2026-12-16",
+          "covers": "the Gold Pass at the Silver price until 12/27; parks covered and parking are from the December 11 read"
         },
         "big_number": "$89",
         "big_label": "a person: good through the end of 2027",
-        "headline": "Six Flags Great America: an $89 Gold Pass, good through the end of 2027",
+        "headline": "Six Flags Great America: an $89 Gold Pass for 2026 and 2027, buy by Dec 27",
         "chips": [
           "Gold $10 off: was $99",
           "Ages 3-5: check free Pre-K Pass",
@@ -4855,7 +4853,7 @@
                 "source": {
                   "label": "Six Flags Great America Season Passes page",
                   "url": "https://www.sixflags.com/greatamerica/season-passes",
-                  "observed_on": "2026-12-11"
+                  "observed_on": "2026-12-16"
                 }
               }
             ]
@@ -4867,7 +4865,7 @@
           "Gold is good through the end of 2027 (Silver: through Labor Day 2027).",
           "All Six Flags Midwest parks, including Cedar Point.",
           "Free general parking listed on the Gold card.",
-          "Gold at the current Silver price (\"now at silver price\"), with no end date posted."
+          "Gold at the Silver price until 12/27 (\"Free Upgrade to Gold Ends 12/27\")."
         ],
         "compare": [
           "Buy it if you can go twice or more by the end of 2027.",
@@ -4879,7 +4877,7 @@
           "A fee of up to $9.99 and tax are extra; blackout dates are not stated."
         ],
         "how": [
-          "Buy online on the Six Flags Great America Season Passes page; no end date is posted, so the price could change.",
+          "Buy online on the Six Flags Great America Season Passes page by Dec 27 (the page says 12/27, no year).",
           "Pick the Gold Pass, the same price as Silver, unless you want Prestige.",
           "Check the fee, tax and the Pre-K Pass at checkout before you pay."
         ],

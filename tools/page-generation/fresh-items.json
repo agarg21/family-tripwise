@@ -323,7 +323,7 @@
       "id": "boston-pru-santa-in-the-city-2026",
       "type": "event",
       "city": "Boston",
-      "title": "Santa at the Prudential Center: Saturday, December 19",
+      "title": "Santa at the Prudential Center, Boston: Saturday, December 19",
       "when": "Last date: Saturday, December 19, 2026, 12 to 6 p.m., Hynes Court in the Prudential Center, across from sweetgreen.",
       "cost": "Photo packages start at $35 and include a souvenir photo. The page does not say how many people one package covers. It does not say whether you can visit Santa without buying one.",
       "booking": "The event page mentions no reservations or tickets.",
@@ -336,9 +336,9 @@
       "expires_on": "2026-12-19",
       "third_party": false,
       "post": {
-        "when": "Last date: Saturday, Dec 19, 12 to 6 p.m.",
+        "when": "Saturday, Dec 19, 12 to 6 p.m., the last date listed.",
         "cost": "Photo packages start at $35.",
-        "catch": "Inside the Prudential Center (Hynes Court), Back Bay. The page mentions no reservations."
+        "catch": "Inside the Prudential Center (Hynes Court), Back Bay. No reservation details are posted."
       }
     },
     {
@@ -518,7 +518,7 @@
       "city": "Orlando",
       "title": "EPCOT Festival of the Holidays: nightly Candlelight Processional",
       "when": "To December 30, 2026. Candlelight Processional, a Christmas show with a celebrity narrator, plays nightly at 4:45, 6:30 and 8 p.m. at America Gardens Theatre.",
-      "cost": "You need an EPCOT park ticket for the day; we could not read a price. Olaf's scavenger hunt is optional: $11.99 plus tax for a map and stickers, with a keepsake at the end.",
+      "cost": "You need an EPCOT park ticket for the day: up to about $816 for 4 before tax from Dec 24 to 30 ($204 an adult; ages 3 to 9 a little less), per two independent Disney news sites. We have no current price for earlier dates. Olaf's scavenger hunt is optional: $11.99 plus tax for a map and stickers, with a keepsake at the end.",
       "booking": "Some ticket types also need a park reservation, Disney says. Candlelight seats are first come, first served and often fill fast; a dining package holds seats (no price posted).",
       "family": "The 4:45 p.m. show suits early bedtimes. Meet Santa at CommuniCore Hall daily through December 24; Goofy dressed as Santa is at The Odyssey through December 30. Meeting times are in the My Disney Experience app.",
       "official_url": "https://disneyworld.disney.go.com/events-tours/epcot/holiday-festival/",
@@ -530,7 +530,7 @@
       "third_party": false,
       "post": {
         "when": "Now to Dec 30. Candlelight Processional nightly at 4:45, 6:30 and 8 p.m.",
-        "cost": "EPCOT park ticket needed; we could not read a price. Olaf's scavenger hunt: $11.99 plus tax, optional.",
+        "cost": "EPCOT tickets: up to ≈ $816 for 4 before tax, Dec 24-30, per independent news sites.",
         "catch": "Candlelight seats are first come, first served and often fill fast.",
         "chip": "Santa at CommuniCore Hall daily through Dec 24."
       },
@@ -546,6 +546,16 @@
         {
           "label": "seating (Disney Parks Blog)",
           "url": "https://disneyparksblog.com/wdw/epcot-holiday-traditions-and-candlelight-processional-narrators-announced/"
+        },
+        {
+          "label": "Disney Dining, ticket prices (Nov 21)",
+          "outside": true,
+          "url": "https://www.disneydining.com/disney-world-christmas-2026-ticket-price-increase-emd1/"
+        },
+        {
+          "label": "The WDW Expert, ticket prices (Nov 20)",
+          "outside": true,
+          "url": "https://thewdwexpert.com/news_article/disney-world-raises-christmas-week-2026-ticket-prices-at-all-four-theme-parks/"
         }
       ],
       "changes": [
@@ -1703,6 +1713,66 @@
         "label": "Secret Chicago (local news)",
         "url": "https://secretchicago.com/obama-presidential-center-releasing-more-tickets-december-9-2026/"
       }
+    },
+    {
+      "id": "chicago-obama-center-holidays-2026",
+      "type": "event",
+      "city": "Chicago",
+      "title": "Obama Presidential Center, Chicago: free holiday afternoons, plus a Dec 19 family day",
+      "when": "Home for the Holidays: daily from Friday, December 18 to Thursday, December 31, 2026, 1 to 4 p.m.; closed Christmas Day. Family Day of Play: Saturday, December 19, 10:30 a.m. to 1:30 p.m., at Home Court, the center's gym building.",
+      "cost": "Both are free. Garage parking is $22 for up to 4 hours; special-event parking is listed at $50 and up, so check the rate before you drive. Museum tickets are extra; no prices are posted for the drinks and treats.",
+      "booking": "The center's holiday page shows no sign-up for either one. The free Polar Express movie night (December 19, 6 to 8 p.m.) asks you to register.",
+      "family": "Daily: a photo with giant replicas of the Obamas' dogs and a 4-foot gingerbread museum. On December 19: basketball, circus arts, crafts and cooking demos, listed for all ages. Strollers are welcome, but not wagons or double-wide strollers. The playground is free too.",
+      "official_url": "https://www.obama.org/programs/presidential-center/holidays/",
+      "source_label": "Obama Presidential Center holiday page",
+      "more_sources": [
+        {
+          "label": "Parking, strollers and closures",
+          "url": "https://www.obama.org/visit/faq/"
+        },
+        {
+          "label": "Choose Chicago, Home for the Holidays",
+          "outside": true,
+          "url": "https://www.choosechicago.com/event/home-for-the-holidays-experience/2026-12-18/"
+        },
+        {
+          "label": "Choose Chicago, Family Day of Play",
+          "outside": true,
+          "url": "https://www.choosechicago.com/event/home-court-family-day-of-play/"
+        }
+      ],
+      "observed_on": "2026-12-17",
+      "starts_on": "2026-12-18",
+      "sort_on": "2026-12-18",
+      "expires_on": "2026-12-31",
+      "third_party": false,
+      "post": {
+        "when": "Dec 18-31, 1-4 p.m. (closed Dec 25). Family day: Sat Dec 19, 10:30 a.m.-1:30 p.m.",
+        "cost": "Free; museum is extra. Parking $22 for up to 4 hours ($50 and up for special events).",
+        "catch": "Daily: giant Obama dog replicas, gingerbread museum. Dec 19: basketball, circus arts, crafts.",
+        "chip": "Strollers welcome, but no wagons or double-wide strollers."
+      },
+      "changes": [
+        {
+          "from_on": "2026-12-20",
+          "title": "Obama Presidential Center, Chicago: free holiday afternoons to Dec 31",
+          "when": "Home for the Holidays: daily to Thursday, December 31, 2026, 1 to 4 p.m.; closed Christmas Day.",
+          "cost": "Free. Garage parking is $22 for up to 4 hours; special-event parking is listed at $50 and up, so check the rate before you drive. Museum tickets are extra; no prices are posted for the drinks and treats.",
+          "booking": "The center's holiday page shows no sign-up.",
+          "family": "A photo with giant replicas of the Obamas' dogs and a 4-foot gingerbread museum. Strollers are welcome, but not wagons or double-wide strollers. The playground is free too.",
+          "post": {
+            "when": "Daily to Dec 31, 1-4 p.m. (closed Dec 25).",
+            "catch": "See giant replicas of the Obamas' dogs and a 4-foot gingerbread museum."
+          }
+        },
+        {
+          "from_on": "2026-12-26",
+          "when": "Home for the Holidays: daily to Thursday, December 31, 2026, 1 to 4 p.m.",
+          "post": {
+            "when": "Daily to Dec 31, 1-4 p.m."
+          }
+        }
+      ]
     },
     {
       "id": "orlando-festival-of-trees-2026",

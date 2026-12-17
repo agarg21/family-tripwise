@@ -6,7 +6,7 @@ import { easternDate } from "./page-generation/sitemap.mjs";
 import { longDate, readDealChecks, isRealDeal } from "./page-generation/deals-pages.mjs";
 import {
   officialMention, readSocialTags, root, queueFiles, readQueue, validateQueue, buildQueue, refreshQueue, fastLane, sourceRecords, shareable, variants, sentences, easternTime, cardHtml,
-  DAILY_CAPS, LIMITS, PLATFORMS, MAX_OBSERVATION_AGE_DAYS, unitCap,
+  DAILY_CAPS, LIMITS, PLATFORMS, MAX_OBSERVATION_AGE_DAYS, unitCap, checkedLine,
 } from "./social-queue.mjs";
 
 function jpegSize(path) {
@@ -240,7 +240,7 @@ test("v2 deal post: hook, verdict, catch, book-by and dated check, about 350 cha
     assert.match(r.v2.lines[1], /^(Worth it|Only for )/);
     assert.match(r.v2.lines[2], /^The catch: /);
     assert.match(r.v2.lines[3], /^(Book by|Listed until) [A-Z][a-z]+ \d{1,2}, \d{4}/);
-    assert.match(r.v2.checked, /^Checked on [a-z0-9.-]+ on [A-Z][a-z]+ \d{1,2}\.$/);
+    assert.match(r.v2.checked, /^Checked on [a-z0-9.-]+ (?:on [A-Z][a-z]+ \d{1,2}|[A-Z][a-z]+ \d{1,2} to (?:[A-Z][a-z]+ )?\d{1,2})\.$/);
     assert.match(v.instagram.text, /Link in bio: familytripwise\.com\/deals/);
     const html = cardHtml(r);
     const parts = v3 ? [r.v2.big_number, r.v2.lines[0], r.v2.lines[2], r.v2.verdict_label, r.v2.deadline_line.replace(/\.$/, "")] : [r.v2.big_number, ...r.v2.lines.slice(0, 3), r.v2.verdict_label, r.v2.deadline];
@@ -442,4 +442,11 @@ test("G15 social reach (D30): every record tagged; handles only from the brand's
     }
     assert.match(cardHtml(r), /for US families/, `${r.id} card footer`);
   }
+});
+
+test("a deal post's check line starts at the oldest price behind the saving", () => {
+  const check = (observed_on, ticket) => ({ official_url: "https://www.sixflags.com/x", observed_on, v2: { spend_save: { without: { parts: [{ source: { observed_on: ticket } }] }, with: { parts: [{ source: { observed_on } }] } } } });
+  assert.equal(checkedLine(check("2026-12-16", "2026-12-11")), "Checked on sixflags.com December 11 to 16.");
+  assert.equal(checkedLine(check("2026-12-03", "2026-11-28")), "Checked on sixflags.com November 28 to December 3.");
+  assert.equal(checkedLine(check("2026-12-14", "2026-12-14")), "Checked on sixflags.com on December 14.");
 });

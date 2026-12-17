@@ -10,7 +10,7 @@ const by = (day) => Object.fromEntries(passPriceRows("legoland-passes", day).map
 test("LEGOLAND pass page leads with current prices for a family of 4 (picks 2026-12-14 row 1)", () => {
   const r = by("2026-12-16");
   assert.deepEqual(Object.values(r).map((x) => [x.p.name, x.visits, x.without, x.passes, x.save]), [["California", 2, 792, 636, 156], ["Florida", 2, 712, 596, 116], ["New York", 2, 432, 396, 36]]);
-  const html = brandPage(checks, lego, "2026-12-16");
+  const html = brandPage(checks, lego, "2026-12-17");
   const box = html.split('id="brand-answer"')[1].split("</section>")[0];
   assert.match(box, /Going once\? Buy day tickets\. Twice later in 2027\?/);
   assert.match(box, /First visit by Jan 10, second Jan 11 to Feb 28\?<\/strong> In California or Florida, skip the pass: ≈&nbsp;\$276 for four/);

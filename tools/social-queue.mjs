@@ -119,6 +119,18 @@ function fit(required, optional, limit) {
   return text;
 }
 
+// The saving can rest on an older read than the offer itself (Fiesta Texas, Dec 17: pass Dec 16, day ticket Dec 11),
+// so the check line starts at the oldest price in the spend-vs-save card.
+export function checkedLine(check) {
+  const host = new URL(check.official_url).hostname.replace(/^www\./, "");
+  const ss = check.v2?.spend_save;
+  const dates = [...(ss?.without?.parts ?? []), ...(ss?.with?.parts ?? [])].map((p) => p.source?.observed_on).filter((d) => ISO.test(d ?? ""));
+  const first = [check.observed_on, ...dates].sort()[0];
+  const last = shortDate(check.observed_on);
+  if (first === check.observed_on) return `Checked on ${host} on ${last}.`;
+  return `Checked on ${host} ${shortDate(first)} to ${first.slice(0, 7) === check.observed_on.slice(0, 7) ? last.split(" ")[1] : last}.`;
+}
+
 // One normalized record per verified item or deal check.
 // `on` (YYYY-MM-DD, a queue date) applies the items' dated wording changes as of that day.
 export function sourceRecords({ items = readFreshItems(), checks = readDealChecks(), tags = readSocialTags(), on = null } = {}) {
@@ -206,7 +218,7 @@ export function sourceRecords({ items = readFreshItems(), checks = readDealCheck
         // leads with the saving, then the deal, then without/with; the card makes the saving the hero.
         ...ssFields(check),
         lines: [check.v2.post.hook, check.v2.post.verdict, check.v2.post.catch, check.v2.date_note_short ? `${label} ${longDate(check.expires_on)} (${check.v2.date_note_short}).` : isEnded(check) ? `${label} ${longDate(check.expires_on)}.` : bookBy],
-        checked: `Checked on ${new URL(check.official_url).hostname.replace(/^www\./, "")} on ${shortDate(check.observed_on)}.`,
+        checked: checkedLine(check),
         hero_image: check.v2.hero_image?.slug ?? null,
         hero_alt: check.v2.hero_image?.alt ?? null,
       } : null,
