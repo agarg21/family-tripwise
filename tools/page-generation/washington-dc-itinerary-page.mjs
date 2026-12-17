@@ -1,6 +1,6 @@
 // Washington DC itinerary with kids (Q15). Every venue fact below was read on the official page
-// named in `source` on `checkedOn`; see docs/research/washington-dc-itinerary-facts-2026-12-04.md
-// (first read 2026-10-27). Sources not re-read on 2026-11-20 carry their own date (third extraSources
+// named in `source` on `checkedOn`; see docs/research/washington-dc-itinerary-facts-2026-12-17.md
+// (first read 2026-10-27). Sources not re-read on 2026-12-17 carry their own date (third extraSources
 // field) and facts not re-shown keep their older date in `olderFacts` and on the page.
 // Rest blocks and day shapes are Family Tripwise planning estimates, not route or timing claims.
 import { contributorCredit } from "./contributors.mjs";
@@ -9,11 +9,12 @@ import { ageState } from "../evidence-audit.mjs";
 import { withLinkPreview } from "./link-previews.mjs";
 import { heroPhotoSection } from "./hero-photos.mjs";
 import { easternDate } from "./sitemap.mjs";
+import { renderDcHolidayHours } from "./washington-dc-winter-hours.mjs";
 
 export const dcItineraryPath = "family-itinerary/washington-dc-with-kids.html";
-export const dcItineraryCheckedOn = "2026-12-04";
+export const dcItineraryCheckedOn = "2026-12-17";
 export const dcItineraryFirstCheckedOn = "2026-10-27";
-const checkedLabel = "December 4, 2026";
+const checkedLabel = "December 17, 2026";
 const dateLabel = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", timeZone: "UTC" });
 // Facts the official pages did not show on the re-read: kept with their older observation date.
 export const dcOlderFacts = [];
@@ -25,8 +26,7 @@ export const dcVenues = [
     id: "natural-history",
     name: "National Museum of Natural History",
     source: "https://naturalhistory.si.edu/visit",
-    sourceOn: "2026-12-17",
-    extraSources: [["https://naturalhistory.si.edu/visit/visitor-tips", "Visitor tips"], ["https://naturalhistory.si.edu/visit/dining-shopping", "Dining page", "2026-12-17"], ["https://www.si.edu/newsdesk/releases/smithsonian-acquires-exceptionally-complete-skull-iconic-armored-dinosaur-lived", "Ankylosaurus skull release", "2026-12-14", "2027-01-03"]],
+    extraSources: [["https://naturalhistory.si.edu/visit/visitor-tips", "Visitor tips", "2026-12-04"], ["https://naturalhistory.si.edu/visit/dining-shopping", "Dining page"], ["https://www.si.edu/newsdesk/releases/smithsonian-acquires-exceptionally-complete-skull-iconic-armored-dinosaur-lived", "Ankylosaurus skull release", "2026-12-14", "2027-01-03"]],
     hours: "10:00 a.m.–5:30 p.m. daily, including holidays; closed Christmas Day.",
     entry: "Free. No tickets or passes needed.",
     rules: [
@@ -44,7 +44,7 @@ export const dcVenues = [
     id: "air-and-space",
     name: "National Air and Space Museum (National Mall)",
     source: "https://airandspace.si.edu/visit/museum-dc",
-    extraSources: [["https://airandspace.si.edu/visit/museum-dc/guidelines", "Entry and guidelines"], ["https://airandspace.si.edu/newsroom/press-releases/national-air-and-space-museum-completes-seven-year-transformation-opening", "Gallery opening release", "2026-11-20"]],
+    extraSources: [["https://airandspace.si.edu/visit/museum-dc/guidelines", "Entry and guidelines", "2026-12-04"], ["https://airandspace.si.edu/newsroom/press-releases/national-air-and-space-museum-completes-seven-year-transformation-opening", "Gallery opening release", "2026-11-20"]],
     hours: "10:00 a.m.–5:30 p.m. daily; closed Christmas Day.",
     entry: "Free, but a free timed-entry pass is required for every visitor, regardless of age.",
     rules: [
@@ -59,14 +59,15 @@ export const dcVenues = [
     id: "american-history",
     name: "National Museum of American History",
     source: "https://americanhistory.si.edu/visit",
-    extraSources: [["https://americanhistory.si.edu/press/fact-sheets/fact-sheet-national-museum-american-history", "Museum fact sheet (undated)"], ["https://americanhistory.si.edu/explore/exhibitions/wonderplace", "Wegmans Wonderplace page", "2026-11-20"]],
-    hours: "10 a.m.–5:30 p.m. daily, closed December 25, per the museum's undated fact sheet. Its visit page shows no hours, so check before you go.",
-    entry: "Free, per the same fact sheet. No tickets were listed on November 6; the visit page now shows no admission text.",
+    extraSources: [["https://americanhistory.si.edu/explore/exhibitions/wonderplace", "Wegmans Wonderplace page"]],
+    hours: "10:00 a.m.–5:30 p.m. daily; closed Christmas Day.",
+    entry: "Free. No tickets needed.",
     rules: [
       "Strollers allowed (the museum does not lend them); use elevators, not escalators. Lockers are limited, first come, first served; there is no other bag check.",
       "Food only in its cafeterias; brown-bag lunches can be eaten outside on the terrace or the Mall.",
       "Wegmans Wonderplace is designed for children 0 to 6.",
-      "Wonderplace is open Wednesday–Sunday, 10 a.m.–4 p.m., and closed Monday and Tuesday; the museum says hours are subject to change."
+      { text: "Wonderplace is open Wednesday–Sunday, 10 a.m.–4 p.m. It's closed Monday and Tuesday, and also December 24 and 25; the museum says hours are subject to change.", until: "2026-12-25" },
+      { text: "Wonderplace is open Wednesday–Sunday, 10 a.m.–4 p.m., and closed Monday and Tuesday; the museum says hours are subject to change.", from: "2026-12-26" }
     ]
   },
   {
@@ -87,12 +88,12 @@ export const dcVenues = [
     id: "monument",
     name: "Washington Monument",
     source: "https://www.nps.gov/wamo/planyourvisit/fees.htm",
-    extraSources: [["https://www.nps.gov/wamo/planyourvisit/hours.htm", "NPS hours page"]],
-    hours: "Open daily 9 a.m.–5 p.m. Closed December 25 and about one day a month for maintenance. NPS lists no other closure day for the rest of 2026 and no 2027 days yet, so check before a January trip.",
+    extraSources: [["https://www.nps.gov/wamo/planyourvisit/hours.htm", "NPS hours page", "2026-12-04"], ["https://www.recreation.gov/ticket/facility/234635", "Recreation.gov ticket page"]],
+    hours: "Open daily 9 a.m.–5 p.m.; the last ticket time is 4 p.m. Closed December 25 and about one day a month for maintenance. NPS lists no other closure day for the rest of 2026 and no 2027 days yet, so check before a January trip.",
     entry: "Every guest age 2 and up needs a timed ticket. Free same-day tickets from 8:45 a.m. at the Washington Monument Lodge, first come, first served (up to six per person aged 16+). Advance tickets on recreation.gov open 30 days ahead at 10 a.m., with a non-refundable $1.00 service charge per ticket.",
     rules: [
       "The monument may close for high wind or thunderstorms, and tickets for those entry times are voided.",
-      "More advance tickets are released one day before the visit date."
+      "A limited number of advance tickets are released at 3 p.m. the day before."
     ]
   }
 ];
@@ -138,8 +139,9 @@ const days = [
 ];
 
 const swaps = [
-  ["Rain or high wind", "Swap the Monument and the Zoo for any of the three museums. All three are indoors and open 10 a.m.–5:30 p.m. (American History's from its undated fact sheet); the Monument can close in bad weather."],
-  ["Holidays", "Every stop on this plan is closed December 25. The Monument also closes about one maintenance day a month, and no 2027 days are posted yet; check before you book."],
+  ["Rain or high wind", "Swap the Monument and the Zoo for any of the three museums. All three are indoors and open 10 a.m.–5:30 p.m.; the Monument can close in bad weather."],
+  { until: "2026-12-25", swap: ["Holidays", "Every stop on this plan is closed December 25, and Wonderplace is closed December 24 too. The Monument also closes about one maintenance day a month, and no 2027 days are posted yet; check before you book."] },
+  { from: "2026-12-26", swap: ["Holidays", "Every stop on this plan is closed December 25. The Monument also closes about one maintenance day a month, and no 2027 days are posted yet; check before you book."] },
   ["Monday or Tuesday with a child 6 or under", "Wonderplace is closed. Put American History on another day, or use Natural History that day instead."],
   ["Only two days", "Keep Day 1 and Day 3. Drop the Zoo, which needs the most planning: passes for everyone, parking or transit, and a hill."],
   ["Babies and toddlers", "Every person needs a pass at Air and Space and the Zoo; the Monument needs a ticket from age 2. Children 4 and under ride Metro free (two per paying adult)."],
@@ -174,7 +176,7 @@ export function washingtonDcItineraryPage(today = process.env.FT_BUILD_DATE || e
 function washingtonDcItineraryPageBody(today) {
   const title = "Washington DC Itinerary With Kids: 3 Days Around Museum Hours and Rest";
   const seoTitle = "Washington DC Itinerary With Kids: 3 Days, Museums and Rest"; // R1 step 2: <title> ≤60 chars; H1 keeps title
-  const description = "A 3-day Washington DC itinerary with kids: museum, Zoo and Monument hours and pass rules checked December 4, 2026, with rest blocks and rain swaps.";
+  const description = "A 3-day Washington DC itinerary with kids: museum, Zoo and Monument hours and pass rules checked December 17, 2026, with rest blocks and rain swaps.";
   const body = `    <main id="main">
       <section class="page-hero">
         <div class="container">
@@ -190,7 +192,7 @@ function washingtonDcItineraryPageBody(today) {
         <p><strong>Cost:</strong> museum and Zoo entry are free; Zoo parking is $30–40 per vehicle and Monument advance tickets carry a $1.00 fee each.</p>
       </section>
 ${heroPhotoSection("washington-dc-nmnh-rotunda")}
-      <section class="container trust-panel" aria-label="Review status">
+${renderDcHolidayHours(today)}      <section class="container trust-panel" aria-label="Review status">
         <p><strong>Venue facts checked:</strong> ${checkedLabel}, on each venue's official page (linked on every card; a few older facts carry their own date).</p>
         <p>Day shapes and rest blocks are Family Tripwise planning estimates. We have not tested walking times, stroller routes or queues. Check hours and passes for your dates.</p>
       </section>
@@ -211,7 +213,7 @@ ${days.map((day) => dayCard(day, today)).join("\n")}
             <h2>Swaps for weather, weekday and age</h2>
           </div>
           <div class="quick-pick-grid">
-${swaps.map(([label, text]) => `            <article class="quick-pick"><span>${e(label)}</span><p>${e(text)}</p></article>`).join("\n")}
+${live(swaps, today, "swap").map(([label, text]) => `            <article class="quick-pick"><span>${e(label)}</span><p>${e(text)}</p></article>`).join("\n")}
           </div>
         </div>
       </section>
@@ -266,7 +268,7 @@ export function dcItineraryMaintenance(today) {
   return {
     page_url: `https://familytripwise.com/${dcItineraryPath}`,
     model_path: "tools/page-generation/washington-dc-itinerary-page.mjs",
-    record_path: "docs/research/washington-dc-itinerary-facts-2026-12-04.md",
+    record_path: "docs/research/washington-dc-itinerary-facts-2026-12-17.md",
     automatic_fact_renewal: false,
     evidence_state: today < dcItineraryFirstCheckedOn ? "not-yet-observed-at-report-date" : "dated-records-available",
     official: official.map(([url, on = dcItineraryCheckedOn]) => ({ url, checked_on: on, freshness: ageState(on, 14, today) })),
