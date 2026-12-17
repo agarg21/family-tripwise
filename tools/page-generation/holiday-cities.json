@@ -5998,7 +5998,7 @@
         {
           "until": "2027-01-03",
           "name": "Rare dinosaur skull",
-          "text": "an Ankylosaurus, free at the Natural History Museum, Dec 18 to Jan 3 (Smithsonian, read Dec 17).",
+          "text": "an Ankylosaurus, free at the Natural History Museum, Dec 18 to Jan 3 (Smithsonian, read Dec 14).",
           "href": "#ankylosaurus-skull"
         },
         {
@@ -6092,9 +6092,8 @@
           "label": "This weekend, Dec 18 to 20",
           "ids": [],
           "why": [
-            "Every day: free {link:seasons-greenings|outdoor garden trains}, 10 a.m. to 5 p.m.",
-            "Indoors, every day: a free {link:ankylosaurus-skull|rare dinosaur skull}, new Dec 18, 10 a.m. to 5:30 p.m.",
-            "Sat and Sun: {link:mount-vernon|Mount Vernon's lit maze and camel}, 5:30 to 8:30 p.m., {cost:mount-vernon}. The fireworks, about 8 p.m., are loud and late for small kids."
+            "Free every day: {link:seasons-greenings|outdoor garden trains}, or the {link:ankylosaurus-skull|rare dinosaur skull} indoors.",
+            "Sat and Sun evenings: {link:mount-vernon|Mount Vernon's lit maze and camel}, {cost:mount-vernon}; the 8 p.m. fireworks are loud."
           ],
           "from": "2026-12-17",
           "until": "2026-12-19"
@@ -6130,12 +6129,16 @@
           "label": "Dec 26 to 30",
           "ids": [],
           "why": [
-            "Free {link:seasons-greenings|outdoor garden trains} by day, then {link:zoolights|zoo lanterns} from 5 p.m., {cost:zoolights}; buy ahead. They're in different parts of the city.",
+            "Free {link:seasons-greenings|garden trains} by day, then {link:zoolights|zoo lanterns} from 5 p.m., {cost:zoolights}; buy ahead.",
             {
-              "text": "If it rains, Sat to Mon: {link:building-museum-rink|indoor roller skating}, {cost:building-museum-rink}.",
+              "text": "If it rains: the free {link:ankylosaurus-skull|rare dinosaur skull}, or {link:building-museum-rink|roller skating} Sat to Mon, {cost:building-museum-rink}.",
               "until": "2026-12-28"
             },
-            "Any day, indoors: a free {link:ankylosaurus-skull|rare dinosaur skull}, 10 a.m. to 5:30 p.m."
+            {
+              "text": "If it rains: the free {link:ankylosaurus-skull|rare dinosaur skull}.",
+              "from": "2026-12-29",
+              "until": "2026-12-30"
+            }
           ],
           "until": "2026-12-30"
         },
@@ -6159,7 +6162,7 @@
             "ankylosaurus-skull",
             "building-museum-rink"
           ],
-          "why": "The skull is free, daily. The rink's ticket includes the museum's exhibitions; closed Tuesdays and Wednesdays."
+          "why": "The skull is free, daily except Dec 25. The rink's ticket includes the museum's exhibitions; closed Tuesdays and Wednesdays."
         },
         {
           "label": "Keeping tickets at zero",
@@ -6382,14 +6385,14 @@
           "table_when": "Dec 18 to Jan 3",
           "answer_when": "to Jan 3",
           "free": true,
-          "cost_note": "Free: the museum charges no admission and needs no tickets.",
+          "cost_note": "None needed.",
           "kids": [
             "The skull of an Ankylosaurus, an armored dinosaur that lived alongside T. rex 67 million years ago; the Smithsonian says it is only the fourth ever found",
             "In the FossiLab, a working fossil lab in the first-floor fossil hall",
             "Strollers and small pushed wagons are allowed inside"
           ],
-          "extra": "Food and getting there; we saw no prices.",
-          "extra_stale": "Food and getting there; we saw no prices.",
+          "extra": "Food and getting there. No Smithsonian parking on the National Mall.",
+          "extra_stale": "Food and getting there. No Smithsonian parking on the National Mall.",
           "watch": [
             "It's one skull and some armor plates, not a full skeleton. The museum doesn't say where it goes after Jan 3.",
             {
@@ -6404,7 +6407,7 @@
           ],
           "sources": [
             {
-              "label": "Smithsonian news release (Dec 2)",
+              "label": "Smithsonian news release (Dec 2) (read Dec 14)",
               "url": "https://www.si.edu/newsdesk/releases/smithsonian-acquires-exceptionally-complete-skull-iconic-armored-dinosaur-lived"
             },
             {

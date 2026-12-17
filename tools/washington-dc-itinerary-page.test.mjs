@@ -6,7 +6,7 @@ import { stripSiteChrome } from "./page-generation/site-chrome.mjs";
 
 const read = (path) => readFileSync(path, "utf8");
 const html = read(`site/${dcItineraryPath}`);
-const research = read("docs/research/washington-dc-itinerary-facts-2026-12-04.md");
+const research = read("docs/research/washington-dc-itinerary-facts-2026-12-04.md") + read("docs/research/dc-ankylosaurus-skull-2026-12-17.md");
 
 test("DC itinerary is generated, canonical, in the sitemap and linked from the DC hotels page", () => {
   assert.equal(html, washingtonDcItineraryPage());
@@ -92,7 +92,7 @@ test("Natural History cafés and the Ankylosaurus skull (read Dec 17) follow the
   assert.match(now, /Dining page \s*\(read December 17\)/);
   assert.match(on("2027-01-03"), /Ankylosaurus/);
   const after = on("2027-01-04");
-  assert.doesNotMatch(after, /Ankylosaurus skull (is|\()|Dec 26 to Jan 3/);
+  assert.doesNotMatch(after, /Ankylosaurus|Dec 26 to Jan 3/);
   assert.match(after, /Ocean Terrace \(first floor\) is closed until March 1, 2027/);
   assert.doesNotMatch(on("2027-03-01"), /closed until March 1/);
 });

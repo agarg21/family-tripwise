@@ -26,7 +26,7 @@ export const dcVenues = [
     name: "National Museum of Natural History",
     source: "https://naturalhistory.si.edu/visit",
     sourceOn: "2026-12-17",
-    extraSources: [["https://naturalhistory.si.edu/visit/visitor-tips", "Visitor tips"], ["https://naturalhistory.si.edu/visit/dining-shopping", "Dining page", "2026-12-17"], ["https://www.si.edu/newsdesk/releases/smithsonian-acquires-exceptionally-complete-skull-iconic-armored-dinosaur-lived", "Ankylosaurus skull release", "2026-12-17"]],
+    extraSources: [["https://naturalhistory.si.edu/visit/visitor-tips", "Visitor tips"], ["https://naturalhistory.si.edu/visit/dining-shopping", "Dining page", "2026-12-17"], ["https://www.si.edu/newsdesk/releases/smithsonian-acquires-exceptionally-complete-skull-iconic-armored-dinosaur-lived", "Ankylosaurus skull release", "2026-12-14", "2027-01-03"]],
     hours: "10:00 a.m.–5:30 p.m. daily, including holidays; closed Christmas Day.",
     entry: "Free. No tickets or passes needed.",
     rules: [
@@ -35,7 +35,6 @@ export const dcVenues = [
       { text: "Cafés: Atrium (ground floor) 11 a.m.–3 p.m., to 5 p.m. Dec 26 to Jan 3. Ocean Terrace (first floor) opens only Dec 26 to Jan 3, 11 a.m.–3:30 p.m., then again from March 1, 2027.", until: "2027-01-03" },
       { text: "Cafés: Atrium (ground floor) 11 a.m.–3 p.m.; Ocean Terrace (first floor) is closed until March 1, 2027.", from: "2027-01-04", until: "2027-02-28" },
       { text: "Café: Atrium (ground floor) 11 a.m.–3 p.m., read in December; check the dining page for Ocean Terrace.", from: "2027-03-01" },
-      { text: "Dec 18 to Jan 3: a rare Ankylosaurus skull is on show in the FossiLab, in the first-floor fossil hall.", until: "2027-01-03" },
       "Airport-style security screening for everyone (shoes and belts stay on).",
       "Strollers and small pushed wagons are allowed inside.",
       "Its visit page does not mention lockers, coat check or bag storage; pack light."
@@ -112,7 +111,7 @@ const days = [
     title: "Day 1: Natural History and the Monument",
     blocks: [
       ["Morning", "Natural History from its 10 a.m. opening. No pass needed, so this is the easiest first stop. Keep bags light: its visit page mentions no lockers or bag storage."],
-      { until: "2027-01-03", block: ["See first", "Dec 18 to Jan 3 only: a rare Ankylosaurus skull (an armored dinosaur) in the first-floor fossil hall."] },
+      { until: "2027-01-03", block: ["See first", "Dec 18 to Jan 3 only: a rare Ankylosaurus skull (an armored dinosaur) in the FossiLab, in the first-floor fossil hall."] },
       ["Lunch", "The museum's Atrium Café (opens 11 a.m.) or a packed lunch eaten outside on the Mall."],
       ["Rest block", "Plan about two hours of rest: back to the room or a quiet sit. Whether a room return works depends on your hotel; see the museum-rest notes in the DC hotels guide."],
       ["Afternoon", "Washington Monument at an entry time booked ahead on recreation.gov (every person 2 and up needs a ticket), or same-day tickets picked up at the Lodge from 8:45 a.m., before the museum. It is open 9 a.m.–5 p.m.; check your ticket time and the closure days. If there are no tickets or the weather turns, view it from outside."]
@@ -151,7 +150,7 @@ const swaps = [
 const live = (rows, today, key) => rows.filter((row) => !row[key] || ((!row.from || today >= row.from) && (!row.until || today <= row.until))).map((row) => row[key] ?? row);
 
 export function dcVenueCard(venue, today = easternDate()) {
-  const sources = [[venue.source, "Official visitor page", venue.sourceOn], ...(venue.extraSources || [])];
+  const sources = [[venue.source, "Official visitor page", venue.sourceOn], ...(venue.extraSources || []).filter(([, , , until]) => !until || today <= until)];
   return `          <article class="detail-card" id="venue-${e(venue.id)}">
             <h3>${e(venue.name)}</h3>
             <section><h4>Hours</h4><p>${e(venue.hours)}</p></section>

@@ -1637,8 +1637,8 @@ test("DC rare dinosaur skull (read Dec 17): free outing, plan lines and news dro
   const dc = (day) => holidayCityPage("washington-dc", data, day).replaceAll("\u00a0", " ");
   const now = dc("2026-12-18");
   assert.match(now, /id="ankylosaurus-skull"/);
-  assert.match(now, /a free <a href="#ankylosaurus-skull">rare dinosaur skull<\/a>, new Dec 18/);
-  assert.match(dc("2026-12-27"), /Any day, indoors: a free <a href="#ankylosaurus-skull">/);
+  assert.match(now, /or the <a href="#ankylosaurus-skull">rare dinosaur skull<\/a> indoors/);
+  assert.match(dc("2026-12-27"), /If it rains: the free <a href="#ankylosaurus-skull">/);
   assert.doesNotMatch(dc("2026-12-27"), /Café closes at 3 p\.m\./);
   assert.doesNotMatch(dc("2027-01-04"), /ankylosaurus/i);
 });

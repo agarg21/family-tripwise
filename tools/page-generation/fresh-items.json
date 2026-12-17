@@ -2198,7 +2198,7 @@
       "id": "dc-ankylosaurus-skull-2026",
       "type": "event",
       "city": "Washington, DC",
-      "title": "Rare dinosaur skull in Washington, DC: free to see Dec 18 to Jan 3",
+      "title": "Rare dinosaur skull in Washington, DC: free to Jan 3",
       "when": "Friday, December 18, 2026 to Sunday, January 3, 2027, 10 a.m. to 5:30 p.m. daily; closed Christmas Day. It's at the Smithsonian's National Museum of Natural History, on the National Mall.",
       "cost": "Free: no admission charge and no tickets. Food is extra, and there is no Smithsonian parking on the National Mall.",
       "booking": "Nothing to book. The skull is in the FossiLab, a working fossil lab in the first-floor fossil hall.",
@@ -2207,21 +2207,36 @@
       "source_label": "Smithsonian news release (Dec 2)",
       "more_sources": [
         {
-          "label": "Natural History Museum: plan your visit",
+          "label": "Natural History Museum: plan your visit (read Dec 17)",
           "url": "https://naturalhistory.si.edu/visit"
         }
       ],
-      "observed_on": "2026-12-17",
+      "observed_on": "2026-12-14",
       "starts_on": "2026-12-18",
       "sort_on": "2026-12-18",
       "expires_on": "2027-01-03",
       "third_party": false,
       "post": {
-        "when": "Dec 18-Jan 3, 10 a.m.-5:30 p.m. daily; closed Dec 25. Natural History Museum, National Mall.",
+        "when": "Opens Dec 18. 10 a.m.-5:30 p.m. daily; closed Dec 25. Natural History Museum, National Mall.",
         "cost": "Free, no tickets needed.",
-        "catch": "Only the fourth Ankylosaurus skull ever found, says the Smithsonian. Not a full skeleton.",
+        "catch": "Armored dinosaur, Ankylosaurus: the 4th skull ever found, says the Smithsonian. Not a full skeleton.",
         "chip": "In the first-floor fossil hall. Strollers allowed."
-      }
+      },
+      "changes": [
+        {
+          "from_on": "2026-12-19",
+          "post": {
+            "when": "10 a.m.-5:30 p.m. daily; closed Dec 25. Natural History Museum, National Mall."
+          }
+        },
+        {
+          "from_on": "2026-12-26",
+          "when": "To Sunday, January 3, 2027, 10 a.m. to 5:30 p.m. daily. It's at the Smithsonian's National Museum of Natural History, on the National Mall.",
+          "post": {
+            "when": "10 a.m.-5:30 p.m. daily. Natural History Museum, National Mall."
+          }
+        }
+      ]
     }
   ]
 }
