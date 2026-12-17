@@ -1,6 +1,41 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-55e83fa577",
+      "city": "Chicago",
+      "title": "This 160-year-old Wisconsin Mill turns into a Christmas wonderland — and it's hosting one last free event",
+      "links": [
+        {
+          "outlet": "Secret Chicago",
+          "url": "https://secretchicago.com/visit-festive-friday-eve-cedarburg-wisconsin/",
+          "published": "2026-12-16T23:09Z"
+        }
+      ],
+      "first_seen": "2026-12-17T00:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "topic:christmas,free event"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "free event",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
