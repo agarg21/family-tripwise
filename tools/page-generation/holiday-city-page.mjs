@@ -240,6 +240,7 @@ export function validateChristmasDays(city) {
     // The card's own record must speak to Dec 24/25: this block summarises recorded facts, it never adds new ones.
     const ev = city.events.find((x) => x.id === it.id);
     if (ev && !/Dec(ember)?\s(\d{1,2},\s)*2[45]\b|Dec(ember)?\s\d{1,2} to 2[45]\b|Christmas (Eve|Day)|Christmas \(Dec 25\)/.test(JSON.stringify([ev.dates, ev.kids, ev.watch]))) errors.push(`christmas_days ${it.id}: its record says nothing about Dec 24 or 25`);
+    if (it.day_note !== undefined && (it.day_note !== true || !city.events.find((ev) => ev.id === it.id)?.table_cost_note)) errors.push(`christmas_days ${it.id}: day_note is true and needs the card's table_cost_note`);
     if ((it.dec24_cost || it.dec24_pick) && (!it.dec24 || it.dec24 === "closed")) errors.push(`christmas_days ${it.id}: dec24_cost and dec24_pick need an open dec24`);
     if (it.dec24_check && (!it.dec24 || it.dec24 === "closed" || it.dec24_pick)) errors.push(`christmas_days ${it.id}: dec24_check needs an open dec24 that is not the pick`);
     if ((it.dec25_cost || it.dec25_pick) && it.dec25 !== "open") errors.push(`christmas_days ${it.id}: dec25_cost and dec25_pick need dec25 "open"`);
@@ -299,6 +300,7 @@ function christmasDaysSection(city, events, today, link) {
   // by_day (design P2, San Diego 12-15): opt-in; one card per day, each open outing with its cost for 4 on that day.
   if (block.by_day) {
     // day_price: an outside price for these two days (named source), in place of the card's wider outside price; hides with the card's read.
+    // day_note: repeat the card's short price note (a gate price, or whose price it is) after the day's cost.
     // dec24_cost, dec25_cost: what that one day costs in words, when the card's price is for something else (Chicago 12-16: the
     // arboretum's card prices its night lights, but its grounds are free on Christmas Day) or the card has no price.
     const costOn = (it, iso) => {
@@ -306,10 +308,14 @@ function christmasDaysSection(city, events, today, link) {
       if (own) return ` ${e(own)}.`;
       const ev = stepped(city.events.find((x) => x.id === it.id), iso);
       if (it.day_price) return fresh(ev, today) ? ` ${e(it.day_price).replace(/(?:From )?≈ \$[\d,]+ for 4/, (m) => `<span class="holiday-nowrap">${m}</span>`)}.` : "";
-      return ev.free ? " Free." : ev.free_with ? ` ${e(ev.free_with)}${paidCard(ev, today) && paidCard(ev, iso) ? `; 4 rentals <span class="holiday-nowrap">${range(ev)}</span>` : ""}.` : paidCard(ev, today) && paidCard(ev, iso) ? ` <span class="holiday-nowrap">${range(ev)} for&nbsp;4.</span>` : !soldOut(ev, iso) && outsidePrice(ev, today) && outsidePrice(ev, iso) ? ` ${e(outsidePrice(ev, today)).replace(/^[a-z]/, (c) => c.toUpperCase()).replace("≈ $", "≈&nbsp;$")}.` : "";
+      return ev.free ? " Free." : ev.free_with ? ` ${e(ev.free_with)}${paidCard(ev, today) && paidCard(ev, iso) ? `; 4 rentals <span class="holiday-nowrap">${range(ev)}</span>` : ""}.` : paidCard(ev, today) && paidCard(ev, iso) ? (it.day_note && ev.table_cost_note ? ` <span class="holiday-nowrap">${range(ev)} for&nbsp;4</span> (${e(ev.table_cost_note)}).` : ` <span class="holiday-nowrap">${range(ev)} for&nbsp;4.</span>`) : !soldOut(ev, iso) && outsidePrice(ev, today) && outsidePrice(ev, iso) ? ` ${e(outsidePrice(ev, today)).replace(/^[a-z]/, (c) => c.toUpperCase()).replace("≈ $", "≈&nbsp;$")}.` : "";
     };
     // Design P2 (NYC 12-16, all cities 12-17): the price or "Free" in each line is bold, and lines get list spacing.
-    const boldCost = (html) => html.replace(/<span class="holiday-nowrap">[^]*?<\/span>|^ Free\b/, (m) => (m === " Free" ? " <strong>Free</strong>" : `<strong>${m}</strong>`));
+    const boldCost = (html) => {
+      const own = html.replace(/<span class="holiday-nowrap">[^]*?<\/span>|^ Free\b/, (m) => (m === " Free" ? " <strong>Free</strong>" : `<strong>${m}</strong>`));
+      // An outside price is bold too; its source stays named right after it (persona P2, 12-17).
+      return own === html ? html.replace(/(?:(?:From|Up to) )?≈(?: |&nbsp;)\$[\d,]+(?: to \$[\d,]+)? (?:for(?: |&nbsp;)4|a car)/, "<strong>$&</strong>") : own;
+    };
     // dec24_pick, dec25_pick: our under-6 pick for that day, labelled; list it first in the items.
     const pickLabel = (it, iso) => ((iso === xmas ? it.dec25_pick : it.dec24_pick) ? "<strong>Our pick for under 6:</strong> " : "");
     const dayLine = (it, iso, text) => `<li>${pickLabel(it, iso)}${shortLink(it)}: ${`${e(end(text(it) ?? "open"))}.`.replace(/\*\.$/, "*")}${boldCost(costOn(it, iso))}</li>`;

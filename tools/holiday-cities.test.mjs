@@ -1066,6 +1066,14 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.doesNotMatch(holidayCityPage("san-diego", oldRink, "2026-12-15"), /Ice Rink<\/a>: noon[^\n]{0,90}\$100/);
   assert.equal(holidayCityPage("san-diego", data, "2026-12-25").includes("Christmas Eve, Thu"), false);
   assert.equal(holidayCityPage("san-diego", data, "2026-12-26").includes("holiday-xmas-title"), false);
+  // The gate price and the price's source follow the cost; outside prices are bold with their source (persona P2, 12-17).
+  const plain = (slug) => holidayCityPage(slug, data, "2026-12-17").replaceAll("&nbsp;", " ");
+  assert.equal(plain("san-diego").match(/From ≈ \$276 for 4<\/span><\/strong> \(\$556 at the gate\)\./g)?.length, 2);
+  assert.match(plain("las-vegas"), /Santa&#39;s last day\. <strong><span class="holiday-nowrap">≈ \$82 to \$103 for 4<\/span><\/strong> \(a local guide&#39;s prices\)\./);
+  assert.match(plain("las-vegas"), /<strong>≈ \$100 for 4<\/strong>, per two local guides/);
+  assert.match(plain("orlando"), /<strong>Up to ≈ \$816 for 4<\/strong> before tax/);
+  assert.match(plain("san-antonio"), /<strong>≈ \$40 to \$50 a car<\/strong>, per a local guide/);
+  assert.match(validateChristmasDays({ ...data.cities["san-diego"], christmas_days: { ...data.cities["san-diego"].christmas_days, items: [{ id: "rady-ice-rink", dec24: "open", day_note: "x" }] } }).join(), /day_note is true/);
   // Layout (design P2, 12-17): notes sit under the Christmas Day card when Christmas Eve is clearly longer, beside it on Dec 25, else below both; never lost.
   for (const [slug, day, side] of [["las-vegas", "2026-12-17", true], ["san-diego", "2026-12-17", false], ["san-diego", "2026-12-25", true]]) {
     const part = holidayCityPage(slug, data, day).match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)[0];

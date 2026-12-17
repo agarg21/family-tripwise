@@ -82,7 +82,8 @@
             "short": "LEGOLAND Christmas Bricktacular",
             "dec24": "10 a.m. to 7 p.m.",
             "dec25": "open",
-            "dec25_note": "10 a.m. to 7 p.m."
+            "dec25_note": "10 a.m. to 7 p.m.",
+            "day_note": true
           },
           {
             "id": "skating-by-the-sea",
@@ -1733,7 +1734,8 @@
             "dec24": "10 a.m. to 7 p.m.",
             "dec25": "open",
             "dec25_note": "10 a.m. to 7 p.m.",
-            "read": "2026-12-15"
+            "read": "2026-12-15",
+            "day_note": true
           },
           {
             "id": "epcot-festival",
@@ -13823,7 +13825,8 @@
           {
             "id": "shark-reef-santa",
             "short": "Scuba Santa at Shark Reef",
-            "dec24": "dive at 4 p.m., Santa's last day"
+            "dec24": "dive at 4 p.m., Santa's last day",
+            "day_note": true
           },
           {
             "id": "oasis-ice-rink",
