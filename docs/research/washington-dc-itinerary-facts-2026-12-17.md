@@ -21,6 +21,7 @@ Why: the itinerary had no holiday-week hours; it missed that Wonderplace (ages 0
 | https://www.wmata.com/pay.html (read at wmata.com/fares/basic.cfm) | Weekday 5:00-21:30 $2.25-6.75; after 21:30 and weekends $2.25-2.50; up to two children 4 and under free per paying adult; 5+ pay; SmarTrip or contactless. No notice. | Same. |
 | https://www.si.edu/hours | All DC museums on this plan 10-17:30, closed Dec 25; Zoo 8-16; Dec 24, Dec 31 and Jan 1 not named. | New cross-check. |
 | https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on | Executive Order 14444, Dec 11, 2026: executive departments and agencies closed Thu Dec 24, 2026; agency heads may keep some sites open. Does not name museums, the Zoo or the Monument. | New. |
+| https://nationalzoo.si.edu/passes/entry | Link only, not read: "Book Your Passes" in the Dec 17 search results for the zoo's domain. | New link. |
 
 Government funding: a stopgap to March 19, 2027 was signed Dec 11-12 (CBS News, Government Executive headlines, Dec 2026), so no shutdown closure applies to this window.
 

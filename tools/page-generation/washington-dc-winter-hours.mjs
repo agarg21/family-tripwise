@@ -46,7 +46,7 @@ export function renderDcHolidayHours(today = buildDay()) {
     rows: dcHolidayVenues(today),
     after: [["No passes yet?", "The Zoo adds a few the day before and the same day. The Monument adds some at 3 p.m. the day before ($1 each), and gives out free ones at its Lodge from 8:45 a.m.", ["Zoo passes", "https://nationalzoo.si.edu/passes/entry"], ["Monument tickets", "https://www.recreation.gov/ticket/facility/234635"], ["Air and Space passes", "https://airandspace.si.edu/visit/museum-dc"]]],
     notConfirmed: `${eve ? "any early closing on Dec 24, " : ""}when Air and Space releases its passes, and whether any passes are left for your day.`,
-    read: "These are usual hours, read on the official pages Dec 17, 2026. No stop posts separate hours for this holiday week.",
+    read: "These are usual hours, read on the official pages Dec 17, 2026. Apart from Wonderplace's closed days, no stop posts separate hours for this holiday week.",
     sources: eve ? [...sources, ORDER] : sources,
     detail: "Wonderplace also closes every Monday and Tuesday. ZooLights is a separate evening event with its own tickets."
   });
