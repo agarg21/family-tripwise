@@ -3,6 +3,7 @@ import { garfieldView } from "../garfield-admission.mjs";
 import { chicagoHolidayWording } from "./chicago-winter-hours.mjs";
 import { sanDiegoHolidayWording } from "./san-diego-winter-hours.mjs";
 import { sanAntonioHolidayWording } from "./san-antonio-winter-hours.mjs";
+import { lasVegasHolidayWording } from "./las-vegas-winter-hours.mjs";
 import { newYorkHolidayWording } from "./new-york-city-winter-hours.mjs";
 
 const garfieldAdmission = garfieldView();
@@ -10,6 +11,7 @@ const chicagoHoliday = chicagoHolidayWording();
 const sanDiegoHoliday = sanDiegoHolidayWording();
 const sanAntonioHoliday = sanAntonioHolidayWording();
 const newYorkHoliday = newYorkHolidayWording();
+const lasVegasHoliday = lasVegasHolidayWording();
 const nycTeenAdultRules = "SUMMIT: under 16 must stay with an adult the whole visit. Tenement Museum: ages 14 and under need an adult. SPYGAMES: under 13 play with an adult, and under 18 need an adult to sign the waiver. Edge: under 12 need an adult with a ticket.";
 
 const teenAccess = JSON.parse(readFileSync(new URL("../../docs/research/las-vegas-teen-access-2026-10-09.json", import.meta.url), "utf8"));
@@ -1141,14 +1143,14 @@ export const activityPages = {
     detailsNote: "Open a card for what can spoil the plan and how to avoid it.",
     details: [
       ["Adventuredome", "An indoor amusement park at Circus Circus.", "Best when your kids are tall enough for the rides they want.", "Both roller coasters need 48 inches. Under that, kids get the smaller rides.", "Measure your kids first. El Loco, Canyon Blaster, Disk'O, Inverter and Sling Shot need 48 inches; NebulaZ needs 42.", "Frog Hopper and Thunderbirds take kids 36 to 58 inches.", "One guide says single rides cost about $8 to $13, which can beat a pass for two or three rides.", "Pair with the free circus acts, Friday to Monday from 12:30 p.m."],
-      ["DISCOVERY Children's Museum", "Hands-on play, all indoors.", "Best for ages 1 to 9.", "It is closed most Mondays, and on Dec 24, Dec 25 and Jan 1.", "Park free in its garage (under 7 feet tall) and validate the ticket.", "Everyone from age 1 pays, parents too.", "Nevada residents pay $15.", "Pair with the Fremont Street light show, free on the hour from 6 p.m."],
+      ["DISCOVERY Children's Museum", "Hands-on play, all indoors.", "Best for ages 1 to 9.", `It is closed most Mondays, and on Dec 24, Dec 25 and Jan 1.${lasVegasHoliday.party}`, "Park free in its garage (under 7 feet tall) and validate the ticket.", "Everyone from age 1 pays, parents too.", "Nevada residents pay $15.", "Pair with the Fremont Street light show, free on the hour from 6 p.m."],
       ["Shark Reef Aquarium", "Sharks, fish and a VR experience at Mandalay Bay.", "Works for any age, rain or heat.", "It is at the far south end of the Strip.", "Compare the hotel's own price with Vegas.com before you buy.", "Kids 4 and under are free.", "Under-18s need an adult with them.", "Pair with Pinball Hall of Fame, also on the south Strip."],
       ["Hotel pools in winter", "A pool break can save a day.", "Best as half a day between outings.", "Most hotel pools are closed or cut back. On December 15, 2026, five of the 10 family hotels we compare listed none open.", "Check the pool dates before you book, not after.", "Our family hotel guide lists each pool.", "Ask who can use the pool if you are not staying there.", "Pair with one evening stop, such as the fountains."]
     ],
     plansEyebrow: "Sample plans",
     plansTitle: "Three easy days, then swaps",
     plans: {
-      "Three days, ≈ $190 for 4": "Day 1: flamingos and the Bellagio, free.\nDay 2, not a Monday: DISCOVERY ($80), then the free Fremont Street light show.\nDay 3: Shark Reef (≈ $110).\nParking, food and rides between stops are extra.",
+      "Three days, ≈ $190 for 4": `Day 1: flamingos and the Bellagio, free.\nDay 2, ${lasVegasHoliday.dayTwo}: DISCOVERY ($80), then the free Fremont Street light show.\nDay 3: Shark Reef (≈ $110).\nParking, food and rides between stops are extra.`,
       "With kids 2 and 4": "Same three days, ≈ $140. The museum charges from age 1; Shark Reef is free at 4 and under.",
       "Ride day": "Swap Day 3 for Adventuredome: ≈ $210 if all four ride and one child is under 48 inches. Only two or three rides? Single tickets, about $8 to $13 each, may cost less.",
       "Show night": "Tournament of Kings adds ≈ $360 to $400 with dinner. Skip it if loud bangs upset your child."
@@ -2138,7 +2140,7 @@ export const itineraryPages = {
         youngLabel: "Under 6",
         swapsTitle: "Kids under 6 or over 10?",
         hotels: ["Next: compare hotel prices", "../where-to-stay/las-vegas-family-hotels.html"],
-        catch: "Many hotel pools close for winter, so check yours before you book. The museum opens at noon on Sundays and closes most Mondays and some holidays.",
+        catch: "Many hotel pools close for winter, so check yours before you book. The museum opens at noon on Sundays and closes most Mondays and some holidays." + lasVegasHoliday.glance,
         basis: "Prices read: museum Dec 9; Shark Reef Dec 16 on Vegas.com, a ticket seller, taxes and fees included. Tickets only: hotel, parking, flights, food and rides are extra."
       },
       collapseDayPlans: true,
@@ -2188,7 +2190,7 @@ export const itineraryPages = {
         ["Early dinner", "Eat before the last stop. Coming from the East Coast, 6 p.m. feels like 9 p.m. to the kids."],
         ["Evening", "Bellagio garden, then the fountains outside: every 30 minutes from 3 p.m. on weekdays, from noon on weekends. The garden's holiday display ends January 2, 2027; after that, check it is open."]
       ], "After one fountain show. If the garden is closed, the fountains are enough."],
-      ["Day 2: Downtown", "About $80\nAll for the museum. Not a Monday.", [
+      ["Day 2: Downtown", `About $80\nAll for the museum. ${lasVegasHoliday.dayTwoTip}`, [
         ["Morning", "Slow start: the hotel pool if it is open, or breakfast and quiet time."],
         ["Afternoon", "DISCOVERY Children's Museum until it closes at 5 p.m. Parking is free. Without a car, plan a ride: it is not on Fremont Street."],
         ["Evening", "Early dinner Downtown, then the free Fremont Street light show at 6 p.m."],

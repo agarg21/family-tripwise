@@ -1,0 +1,54 @@
+// Holiday-week hours for the Orlando kids guide, from one dated record.
+// Evidence: docs/research/las-vegas-orlando-winter-break-hours-2026-12-17.md. Passed days drop on every build;
+// after Jan 3, 2027 the box goes away and the guide returns to its usual wording.
+import { ahead, buildDay, closedText, renderHoursBox } from "./holiday-hours-box.mjs";
+
+const LAST_DAY = "2027-01-03";
+const EVE = ["2026-12-24", "Dec 24"];
+const XMAS = ["2026-12-25", "Dec 25"];
+const and = (days) => closedText(days).slice(7, -1);
+
+const venues = [
+  { venue: "Orlando Science Center", hours: "10 to 5", closed: [EVE, XMAS], notes: (today) => { const wed = ahead([["2026-12-23", "Dec 23"], ["2026-12-30", "Dec 30"]], today); return wed.length ? `Open Wednesday ${and(wed)}, when it usually closes.` : ""; } },
+  { venue: "Crayola Experience", hours: "From 10", closed: [XMAS], notes: (today) => `${ahead([["2026-12-23", "To 8 on Dec 19 and 21-23, to 6 on Dec 20."], ["2026-12-24", "To 4 on Dec 24."], ["2026-12-30", "To 8 on Dec 26-30."], ["2027-01-01", "To 6 on Dec 31 and Jan 1."]], today).join(" ")}` || "To 8 on Saturday, 6 on Sunday." },
+  { venue: "Kennedy Space Center", hours: "From 9", closed: [XMAS], notes: (today) => `${ahead([["2026-12-19", "To 5 on Dec 19."], ["2026-12-24", "To 7 through Dec 24."], ["2026-12-30", "To 7 on Dec 26-30, when the bus tour needs a virtual queue spot."], [LAST_DAY, "To 6 from Dec 31."]], today).join(" ")} Last entry an hour before closing.` },
+  { venue: "Gatorland", hours: "10 to 5", closed: [], notes: () => "Says it is open on all holidays." },
+  { venue: "SEA LIFE Orlando", hours: "Hours vary", closed: [], notes: (today) => today <= XMAS[0] ? "11 to 9 on Dec 24 and 25." : "Check its calendar for your day." },
+  { venue: "Leu Gardens", hours: "9 to 4", closed: [XMAS], notes: () => "Last entry at 3." },
+  { venue: "Winter Park boat tour", hours: "10 to 4", closed: [XMAS], notes: () => "Leaves hourly. No reservations." },
+  { venue: "Wekiwa Springs", hours: "8 to sunset", closed: [], notes: () => "Open every day. Reserve online first." },
+  { venue: "Lake Eola swan boats", hours: "10 to 7", closed: [["2026-12-21", "Dec 21"], ["2026-12-28", "Dec 28"]], notes: () => "" }
+];
+const sources = [
+  ["Kennedy Space Center hours by date", "https://www.kennedyspacecenter.com/info/plan-your-visit/hours-of-operation/", "Dec 17"],
+  ["Kennedy Space Center holiday tips", "https://www.kennedyspacecenter.com/info/plan-your-visit/holiday-information-and-tips/", "Dec 17"],
+  ["Orlando Science Center calendar", "https://www.osc.org/calendar/month/", "Dec 17"],
+  ["Crayola Experience hours", "https://www.crayolaexperience.com/orlando/plan-your-visit/hours", "Dec 15"],
+  ["Gatorland hours", "https://www.gatorland.com/plan-your-visit/hours-and-prices/", "Dec 15"],
+  ["ICON Park holiday hours (SEA LIFE)", "https://iconparkorlando.com/holiday-hours/", "Dec 15"],
+  ["Leu Gardens hours", "https://www.leugardens.org/Visit/Admission-Hours", "Dec 11"],
+  ["Winter Park boat tour", "https://www.scenicboattours.com/boat-tours", "Dec 16"],
+  ["Wekiwa Springs hours", "https://www.floridastateparks.org/parks-and-trails/wekiwa-springs-state-park/hours-fees", "Dec 15"],
+  ["Lake Eola swan boats", "https://www.orlando.gov/Parks-the-Environment/Directory/Lake-Eola-Park/Rent-a-Swan-Boat-at-Lake-Eola", "Dec 15"]
+];
+
+export function orlandoHolidayVenues(today = buildDay()) {
+  if (today > LAST_DAY) return [];
+  return venues.map(({ venue, hours, closed, notes }) => ({ venue, hours, note: notes(today), closed: closedText(ahead(closed, today)) }));
+}
+
+export function renderOrlandoHolidayHours(today = buildDay()) {
+  return renderHoursBox({
+    title: `Orlando holiday hours, ${today < "2026-12-19" ? "Dec\u00a019 " : ""}to Jan\u00a03`,
+    first: ahead([
+      ["2026-12-24", ["Christmas Eve:", "pick Crayola, but leave by 4. It is \u2248\u00a0$124 plus tax for 4. The Science Center is closed."]],
+      ["2026-12-25", ["Christmas Day:", "pick Gatorland (\u2248\u00a0$128 plus tax for 4) or, if it rains, SEA LIFE with the Orlando Eye (\u2248\u00a0$140). The Science Center, Crayola, Kennedy Space Center, Leu Gardens and the boat tour are all closed.", ["What's open Dec 24 and 25", "../holidays/orlando-christmas-with-kids.html#holiday-xmas-title"]]],
+      ["2026-12-30", ["Kennedy Space Center, Dec 26 to 30:", "go early and join the bus tour's virtual queue. It says it may fill up that week, so buy a dated ticket first."]]
+    ], today),
+    rows: orlandoHolidayVenues(today),
+    notConfirmed: "holiday hours at Fun Spot, the Mennello Museum and Boggy Creek airboats. Call or check their calendars first.",
+    read: "The places' own pages, read Dec 11 to 17, 2026.",
+    sources,
+    detail: "Hours can change, so check the day before. Crayola's hours page lists its dates with no year; they match this year's weekdays."
+  });
+}

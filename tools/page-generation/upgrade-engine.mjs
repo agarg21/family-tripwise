@@ -8,8 +8,11 @@ import { renderChicagoHolidayHours } from "./chicago-winter-hours.mjs";
 import { renderSanDiegoHolidayHours } from "./san-diego-winter-hours.mjs";
 import { renderSanAntonioHolidayHours } from "./san-antonio-winter-hours.mjs";
 import { renderNewYorkHolidayHours } from "./new-york-city-winter-hours.mjs";
+import { renderLasVegasHolidayHours } from "./las-vegas-winter-hours.mjs";
 
 const holidayHours = {
+  "things-to-do/las-vegas-with-kids.html": renderLasVegasHolidayHours,
+  "family-itinerary/las-vegas-with-kids.html": renderLasVegasHolidayHours,
   "things-to-do/new-york-city-with-kids.html": renderNewYorkHolidayHours,
   "family-itinerary/new-york-city-with-kids.html": renderNewYorkHolidayHours,
   "things-to-do/san-antonio-with-kids.html": renderSanAntonioHolidayHours,

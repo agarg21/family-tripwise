@@ -1,4 +1,5 @@
 import { chicagoHolidayWording } from "./chicago-winter-hours.mjs";
+import { lasVegasHolidayWording } from "./las-vegas-winter-hours.mjs";
 import { newYorkHolidayWording } from "./new-york-city-winter-hours.mjs";
 
 // G14 batch 2 (persona review): a two-line answer above the comparison table on six activity pages.
@@ -36,7 +37,7 @@ export const activityGlances = {
       items: [["$20", "a car at Red Rock Canyon, plus any booking fee"], ["$80", "DISCOVERY Children's Museum"], ["≈ $110", "Shark Reef Aquarium"]],
       basis: "Prices read Dec 9-16, 2026; Shark Reef's is from Vegas.com."
     },
-    cost: ["Three easy days, ≈ $190 in tickets:", "flamingos and the Bellagio (free), DISCOVERY, then Shark Reef. Parking, food, hotel extra."],
+    cost: ["Three easy days, ≈ $190 in tickets:", `flamingos and the Bellagio (free), DISCOVERY, then Shark Reef. Parking, food, hotel extra.${lasVegasHolidayWording().glance}`],
     under3: ["With kids 2 and 4:", "the same three days are ≈ $140."],
     freeNote: "Also free: the Fremont Street light show, and circus acts Fri-Mon at Circus Circus."
   },
