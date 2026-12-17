@@ -89,13 +89,14 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   // Dec 14 read stay fresh to their last day; Wekiva's Nov 26 lines leave with its card after Dec 21; the Magic Show (Dec 6) ends Jan 2;
   // LEGOLAND Florida's $69 offer (read Dec 7) hides after Jan 3.
   const dec21 = holidayCityPage("orlando", data, "2026-12-21").match(/<main[\s\S]*<\/main>/)[0];
-  // Dec 16: EPCOT ($816, $204, $11.99), ice! ($107 to $165 and its ticket prices) and Universal's 3-day ticket ($297, $1,188) joined.
-  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$107", "$11", "$11.99", "$124", "$128", "$129", "$136", "$140", "$15", "$16", "$165", "$19.99", "$200", "$204", "$22.22", "$26.99", "$266,", "$276", "$280", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$35", "$35,", "$36.22", "$36.99", "$360", "$38", "$396", "$44", "$46.22", "$49", "$49.99", "$5", "$51", "$516", "$55", "$69", "$69.99", "$7", "$816", "$85", "$89.99"]);
+  // Dec 16: EPCOT ($816, $204, $11.99), ice! ($107 to $165 and its ticket prices) and Universal's 3-day ticket ($297, $1,188) joined, then the
+  // New Year's Eve table: Science Center $102 online / $114 at the door, Boxi Park $45 ($15 ahead, $20 at the door).
+  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$102", "$107", "$11", "$11.99", "$114", "$124", "$128", "$129", "$136", "$140", "$15", "$16", "$165", "$19.99", "$20", "$200", "$204", "$22.22", "$26.99", "$266,", "$276", "$280", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$35", "$35,", "$36.22", "$36.99", "$360", "$38", "$396", "$44", "$45", "$45,", "$46.22", "$49", "$49.99", "$5", "$51", "$516", "$55", "$69", "$69.99", "$7", "$816", "$85", "$89.99"]);
   // Wekiva Island: the admission fee has no stated unit, so it stays in Ticket details and the figure says Check live.
   const wek = holidayCityPage("orlando", data, "2026-11-26");
   assert.match(wek, /\$5 admission fee but doesn&#39;t say if it is per person or per car/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-12-22"), /wekiva/);
-  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$107", "$11.99", "$124", "$128", "$129", "$136", "$140", "$15", "$165", "$19.99", "$200", "$204", "$22.22", "$266,", "$276", "$280", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$35", "$35,", "$36.22", "$360", "$38", "$396", "$44", "$46.22", "$49", "$49.99", "$51", "$516", "$55", "$69", "$69.99", "$7", "$816", "$85", "$89.99"]);
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$102", "$107", "$11.99", "$114", "$124", "$128", "$129", "$136", "$140", "$15", "$165", "$19.99", "$20", "$200", "$204", "$22.22", "$266,", "$276", "$280", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$35", "$35,", "$36.22", "$360", "$38", "$396", "$44", "$45", "$45,", "$46.22", "$49", "$49.99", "$51", "$516", "$55", "$69", "$69.99", "$7", "$816", "$85", "$89.99"]);
   assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$1,188", "$107", "$124", "$128", "$129", "$136", "$140", "$165", "$19.99", "$22.22", "$266,", "$276", "$280", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$35", "$35,", "$36.22", "$38", "$396", "$44", "$46.22", "$49", "$51", "$516", "$55", "$69", "$69.99"]);
   // Jan 4 (SeaWorld's last event day): SeaWorld (tickets Dec 15, Dinner with Santa Dec 13).
   assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-04").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$128", "$19.99", "$280", "$44", "$69.99"]);
@@ -1384,4 +1385,27 @@ test("St. John the Divine card: free with the donation beside it, Christmas line
   assert.match(card("2026-12-25"), /one service, at 10:30 a\.m\./);
   assert.doesNotMatch(card("2026-12-26"), /Dec 25: one service|Christmas Eve, Thu|2026-27-events/);
   assert.ok(!holidayCityPage("new-york-city", undefined, "2027-01-16").includes('id="st-john-divine"'));
+});
+
+test("New Year's Eve tables (read Dec 16): NYC and Orlando countdowns and costs, lead the page from Dec 26, leave after Dec 31", () => {
+  const section = (html) => html.match(/<section class="container page-section" aria-labelledby="new-years-eve">[^]*?<\/section>/)?.[0] ?? "";
+  const nyc = (day) => holidayCityPage("new-york-city", data, day);
+  const orl = (day) => holidayCityPage("orlando", data, day);
+  const n = section(nyc("2026-12-16"));
+  assert.match(n, /noon and 2 p\.m\.[^]*≈ \$40[^]*Museum of Manhattan[^]*≈ \$68[^]*Gowanus[^]*Free[^]*fireworks at midnight[^]*Free/);
+  assert.equal(4 * 17, 68);
+  assert.equal(4 * 18, 72);
+  const o = section(orl("2026-12-16"));
+  assert.match(o, /confetti at noon[^]*Free[^]*1 and 3 p\.m\.[^]*≈ \$124[^]*ends with a countdown[^]*≈ \$102[^]*ball drop at 7 p\.m\.[^]*≈ \$45[^]*fireworks 7 p\.m\.[^]*≈ \$276[^]*Old Town[^]*Free[^]*SeaWorld[^]*≈ \$280/);
+  assert.equal(2 * 29 + 2 * 22, 102);
+  assert.equal(2 * 32 + 2 * 25, 114);
+  assert.equal(3 * 15, 45); // ages 4 and 8: 5 and under free
+  assert.doesNotMatch(orl("2026-12-16"), /kid-friendly hour|time not posted/);
+  for (const page of [nyc, orl]) {
+    const order = (html) => html.indexOf('id="new-years-eve"') < html.indexOf('id="holiday-table-title"');
+    assert.equal(order(page("2026-12-25")), false);
+    assert.equal(order(page("2026-12-26")), true);
+    assert.notEqual(section(page("2026-12-31")), "");
+    assert.doesNotMatch(page("2027-01-01"), /#new-years-eve|id="new-years-eve"/);
+  }
 });

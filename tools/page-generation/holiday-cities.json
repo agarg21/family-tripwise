@@ -2833,7 +2833,7 @@
             },
             "Feed reindeer and mail a letter to the North Pole",
             {
-              "text": "Dec 31: Kids' New Year's Eve, fireworks at a kid-friendly hour and a DJ dance party",
+              "text": "Dec 31: Kids' New Year's Eve, DJ dance party 4 to 6 p.m. and fireworks at 7 p.m.",
               "until": "2026-12-31"
             }
           ],
@@ -2861,7 +2861,7 @@
             },
             "Ornament building is for hotel guests. Winter Haven is outside Orlando, so check the drive.",
             {
-              "text": "Dec 31 is Kids' New Year's Eve: fireworks “at a kid-friendly hour” (time not posted) and a DJ dance party, included with a park ticket. Reserved VIP fireworks seats cost extra (price not posted).",
+              "text": "Dec 31 is Kids' New Year's Eve, included with a park ticket: park open 10 a.m. to 7 p.m., fireworks at 7 p.m. Reserved VIP fireworks seats cost extra (LEGOLAND's page shows no price).",
               "until": "2026-12-31"
             },
             {
@@ -2884,13 +2884,18 @@
               "url": "https://www.legoland.com/florida/tickets-passes/tickets/"
             },
             {
-              "label": "LEGOLAND Kids' New Year's Eve (read Dec 5)",
+              "label": "LEGOLAND Kids' New Year's Eve (read Dec 16)",
               "url": "https://www.legoland.com/florida/things-to-do/seasonal-events/kids-new-year-s-eve/"
             },
             {
               "label": "LEGOLAND Christmas Day guide (read Dec 15)",
               "url": "https://www.legoland.com/florida/blog/legoland-florida-christmas-day/",
               "until": "2026-12-25"
+            },
+            {
+              "label": "LEGOLAND help page: New Year's Eve times (read Dec 16)",
+              "url": "https://florida-support.legoland.com/hc/en-us/articles/23777751138973-What-is-Kids-New-Year-s-Eve-at-LEGOLAND-Florida-Resort",
+              "until": "2026-12-31"
             }
           ]
         },
@@ -3767,15 +3772,15 @@
           "from": "2026-12-05",
           "until": "2026-12-31",
           "name": "New Year's Eve",
-          "text": "LEGOLAND Florida (Winter Haven) holds a Kids' New Year's Eve with fireworks at a kid-friendly hour (time not posted); SeaWorld's fireworks are at midnight. Both come with a park ticket.",
-          "href": "#legoland-bricktacular"
+          "text": "LEGOLAND Florida (Winter Haven) sets off kids' fireworks at 7 p.m.; SeaWorld's are at midnight. Both come with a park ticket. Seven ideas from free are in our list.",
+          "href": "#new-years-eve"
         },
         {
           "from": "2026-12-12",
           "until": "2026-12-31",
           "name": "Disney and Universal New Year's Eve",
-          "text": "Magic Kingdom and EPCOT list special New Year's Eve fireworks (Disney, read Nov 25); Universal's parks and CityWalk list a celebration (read Dec 11). No times or extra costs posted yet.",
-          "href": "https://www.universalorlando.com/web/en/us/things-to-do/events/holidays-at-universal"
+          "text": "Magic Kingdom and EPCOT list special fireworks, no times posted (Disney, read Nov 25). Epic Universe stays open to midnight and Universal's other two parks to 1 a.m. (Visit Orlando, Dec 16).",
+          "href": "https://www.visitorlando.com/blog/post/new-years-orlando/"
         },
         {
           "until": "2026-12-04",
@@ -3859,7 +3864,134 @@
         ]
       ],
       "answer_free_limit": 3,
-      "news_limit": 3
+      "news_limit": 3,
+      "new_years": {
+        "until": "2026-12-31",
+        "answer": "a free noon confetti party in Kissimmee, a 7 p.m. ball drop in Lake Nona (≈ $45 for 4) and 7 p.m. fireworks at LEGOLAND",
+        "items": [
+          {
+            "name": "Happy Noon Year Kids' Party",
+            "place": "Promenade at Sunset Walk, Kissimmee",
+            "url": "https://sunsetwalk.com/events/happy-noon-year-kids-party/",
+            "when": "11:30 a.m. to 1 p.m.; confetti at noon",
+            "cost": "Free",
+            "note": "free parking too"
+          },
+          {
+            "name": "Jazzberry Jammin' New Year's Eve",
+            "id": "crayola-christmas",
+            "place": "Crayola Experience, Florida Mall",
+            "when": "Noon to 4 p.m.; countdowns at 1 and 3 p.m., per a local guide",
+            "card_cost": true,
+            "note": "included with admission; $3 off each online ahead"
+          },
+          {
+            "name": "Noon Year's Eve",
+            "place": "Orlando Science Center, Loch Haven Park",
+            "url": "https://www.osc.org/visit/",
+            "when": "11 a.m. to 4 p.m.; ends with a countdown",
+            "cost": "≈ $102",
+            "note": "admission online, $114 at the door; holiday activities included, per local news"
+          },
+          {
+            "name": "Family New Year's Eve",
+            "place": "Boxi Park, Lake Nona",
+            "url": "https://www.visitorlando.com/event/family-new-years-eve-at-boxi-park/28717/",
+            "when": "4 to 8 p.m.; countdown and ball drop at 7 p.m.",
+            "cost": "≈ $45",
+            "note": "$15 each ahead, $20 at the door; 5 and under free"
+          },
+          {
+            "id": "legoland-bricktacular",
+            "name": "Kids' New Year's Eve at LEGOLAND",
+            "place": "Winter Haven, outside Orlando",
+            "when": "Dance party 4 to 6 p.m.; fireworks 7 p.m.",
+            "card_cost": true,
+            "note": "included with park tickets, but not Bronze, Silver or Standard passes"
+          },
+          {
+            "name": "Old Town fireworks",
+            "place": "Old Town, Kissimmee",
+            "url": "https://www.experiencekissimmee.com/article/best-new-years-eve-fireworks-shows-central-florida",
+            "when": "Fireworks at midnight; music from 6 p.m.",
+            "cost": "Free",
+            "note": "rides extra; late for small kids"
+          },
+          {
+            "id": "seaworld-christmas",
+            "name": "SeaWorld fireworks",
+            "place": "SeaWorld Orlando",
+            "when": "Fireworks at midnight; DJs from 8:30 p.m.",
+            "card_cost": true,
+            "note": "included with park tickets; late for small kids"
+          }
+        ],
+        "tips": [
+          {
+            "label": "Our New Year's Eve pick for under 6",
+            "text": "the Sunset Walk party. It's free, parking is free, and it's over by 1 p.m."
+          },
+          {
+            "label": "Our New Year's Eve pick for ages 4 and 8",
+            "text": "Boxi Park: a real countdown at 7 p.m. for ≈ $45, against ≈ $276 or more at LEGOLAND. Pick LEGOLAND if you want fireworks and a park day."
+          },
+          {
+            "label": "Off this year so far",
+            "text": "the Central Florida Zoo countdowns that some guides still list. Flooding has shut the zoo since Nov 23, with no reopening date when we checked Dec 15."
+          },
+          {
+            "label": "Disney and Universal",
+            "text": "Visit Orlando says Epic Universe is open to midnight and Universal's other two parks to 1 a.m. We found no posted times for Disney's fireworks."
+          }
+        ],
+        "read": "2026-12-16",
+        "sources": [
+          {
+            "label": "Sunset Walk",
+            "url": "https://sunsetwalk.com/events/happy-noon-year-kids-party/"
+          },
+          {
+            "label": "Crayola Experience",
+            "url": "https://www.crayolaexperience.com/orlando/plan-your-visit/events/detail/2026/12/31/orlando/jazzberry-jammin-new-years-eve"
+          },
+          {
+            "label": "Gotta Go Orlando (Crayola countdown times)",
+            "url": "https://www.gottagoorlando.com/post/new-year-s-eve-2027-family-celebrations-in-orlando"
+          },
+          {
+            "label": "Orlando Science Center prices",
+            "url": "https://www.osc.org/visit/"
+          },
+          {
+            "label": "The Community Paper (science center times)",
+            "url": "https://www.yourcommunitypaper.com/articles/tis-the-season-at-orlando-science-center/"
+          },
+          {
+            "label": "Bungalower (activities included)",
+            "url": "https://bungalower.com/2026/12/09/dinosaurs-get-into-the-holiday-spirit-at-orlando-science-center"
+          },
+          {
+            "label": "Visit Orlando (Boxi Park)",
+            "url": "https://www.visitorlando.com/event/family-new-years-eve-at-boxi-park/28717/"
+          },
+          {
+            "label": "LEGOLAND help page",
+            "url": "https://florida-support.legoland.com/hc/en-us/articles/23777751138973-What-is-Kids-New-Year-s-Eve-at-LEGOLAND-Florida-Resort"
+          },
+          {
+            "label": "Experience Kissimmee (Old Town)",
+            "url": "https://www.experiencekissimmee.com/article/best-new-years-eve-fireworks-shows-central-florida"
+          },
+          {
+            "label": "SeaWorld (read Dec 5)",
+            "url": "https://seaworld.com/orlando/events/new-years-eve/"
+          },
+          {
+            "label": "Visit Orlando New Year's guide (Universal hours)",
+            "url": "https://www.visitorlando.com/blog/post/new-years-orlando/"
+          }
+        ]
+      }
     },
     "san-antonio": {
       "compact_cards": true,
@@ -9446,7 +9578,94 @@
           "Snow tubing near New York City with kids",
           "a winter day out, with height rules and prices"
         ]
-      ]
+      ],
+      "new_years": {
+        "until": "2026-12-31",
+        "answer": "countdowns at noon and 2 p.m. on Staten Island (≈ $40 for 4), a free 4 p.m. balloon drop in Brooklyn, and free midnight fireworks at Prospect Park",
+        "items": [
+          {
+            "id": "si-childrens-noon-year",
+            "name": "Noon and 2 p.m. countdown parties",
+            "place": "Staten Island Children's Museum",
+            "when": "11:30 a.m. to 2:30 p.m.; countdowns at noon and 2 p.m.",
+            "card_cost": true,
+            "note": "$10 each with admission; space is limited, so book ahead"
+          },
+          {
+            "name": "Children's Museum ball drops",
+            "place": "Children's Museum of Manhattan, Upper West Side",
+            "url": "https://cmom.org/visit/",
+            "when": "Repeated ball drops, noon or 1 p.m., per a local guide; museum open 10 a.m. to 4 p.m.",
+            "cost": "≈ $68",
+            "note": "admission, $17 each online; $72 at the door; under 12 months free"
+          },
+          {
+            "name": "Balloon drop and cider toast",
+            "place": "Threes Brewing, Gowanus, Brooklyn",
+            "url": "https://www.eventbrite.com/e/family-friendly-nye-balloon-drop-tickets-2004898526463",
+            "when": "Noon to 5 p.m.; countdown and toast at 4 p.m.",
+            "cost": "Free",
+            "note": "all ages, at a brewery; food and drinks extra"
+          },
+          {
+            "id": "prospect-park-nye-fireworks",
+            "name": "Prospect Park fireworks",
+            "place": "Grand Army Plaza, Brooklyn",
+            "when": "Music from 10 p.m.; fireworks at midnight",
+            "cost": "Free",
+            "note": "late for small kids"
+          }
+        ],
+        "tips": [
+          {
+            "label": "Our New Year's Eve pick for under 6",
+            "text": "the Staten Island noon party. The museum itself posts the countdown times, and you can be home for a nap."
+          },
+          {
+            "label": "Our free pick",
+            "text": "the 4 p.m. balloon drop in Gowanus, over well before bedtime."
+          },
+          {
+            "label": "Times Square with kids",
+            "text": "free, but viewing areas open at 3 p.m., there are no portable restrooms, and you can't get your spot back if you leave. We'd watch the Times Square Alliance's free livestream instead."
+          },
+          {
+            "label": "Not confirmed",
+            "text": "free library parties. The New York Public Library lists a Noon Year's Eve program for Dec 31, but we couldn't open the page to see the branch or time."
+          }
+        ],
+        "read": "2026-12-16",
+        "sources": [
+          {
+            "label": "Staten Island Children's Museum (read Dec 14)",
+            "url": "https://sichildrensmuseum.org/event/new-years-eve-dance-party-and-countdown-3/"
+          },
+          {
+            "label": "Children's Museum of Manhattan (hours, prices)",
+            "url": "https://cmom.org/visit/"
+          },
+          {
+            "label": "Mommy Poppins (ball drop times)",
+            "url": "https://mommypoppins.com/new-york-city-kids/event/events/cmoms-annual-new-years-eve-ball-drop"
+          },
+          {
+            "label": "Threes Brewing event page",
+            "url": "https://www.eventbrite.com/e/family-friendly-nye-balloon-drop-tickets-2004898526463"
+          },
+          {
+            "label": "Prospect Park Alliance (read Nov 30)",
+            "url": "https://www.prospectpark.org/event/new-years-eve-fireworks-in-prospect-park-3/"
+          },
+          {
+            "label": "Times Square Alliance FAQ",
+            "url": "https://www.timessquarenyc.org/nye/nye-faq"
+          },
+          {
+            "label": "New York Public Library listing (not opened)",
+            "url": "https://www.nypl.org/events/programs/2026/12/31/noon-years-eve"
+          }
+        ]
+      }
     },
     "chicago": {
       "compact_cards": true,
