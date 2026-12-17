@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-17 transactions=7
-run: {id: 2026-12-17T12:04Z, started_at: 2026-12-17T12:04Z}
-last_public_release: cc4e75fe 12-17 daily sweep (Six Flags, NCL deadlines, Obama Center); before: 35e9c3f7 Christmas under-6 picks
+today: 2026-12-17 transactions=8
+run: none
+last_public_release: 4f721197 12-17 Christmas pages: weekend + Dec 26-30 plans; before: cc4e75fe daily sweep
 active: none
 
 ## Holds (what, unblock)
@@ -20,7 +20,7 @@ active: none
 - resort-facts.yml: Dec 12 artifact (ran Dec 13 06:00Z) processed 12-13 (58129b49); next cron Sat Dec 19 (dispatch from Dec 20 17:31Z if missing).
 - G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 7 list (ranks 1-40) done (SHAs + P3s: ops/runs). Dec 14 audit written (ops/page-quality/2026-12-14-audit.md); rank 1 (Chicago hotels) done 38dbb4bc; rank 2 (NYC) e303c00a; rank 3 (San Diego) 9e2a8dea; rank 4 (Las Vegas) 4e9e0972; rank 5 (San Antonio) e294e268; LV teens (rank 6) 586d1446; NYC teens (7) ed262801; LV stay (9) 856cf9d7; LV itinerary (10) f7efc1ed; LV kids (12) 422db3e8; NYC rooms (8) d8d5db68; NYC Christmas (11) 4ab03ff5; Orlando kids (13) dfb0ec12; next Busch Gardens passes (14). Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16; Chicago CAF cruise Dec 21. Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
 - GSC: newest snapshot 12-16, collected 19:56Z (data to Dec 14); scoreboard refreshed 12-17 06Z. Compare collected_at too: a file can be re-collected under the same name. Every run whose claim sees a newer ops/gsc-snapshots/*.md updates this pointer AND the scoreboard numbers in its ops commit.
-- Dated QA checks use the Eastern day (85451aba). Rehearsed clean: Dec 18-20, 24, 26. Jan 14 rehearsal is red: SD SeaWorld line (from Jan 4), PV January example stay (HOLDS Jan 8), a sitemap URL under 3 inbound links, and a page losing a quality check; find the last two by Jan 8.
+- Dated QA checks use the Eastern day (85451aba). Rehearsed clean: Dec 18, 20, 21, 26 (4f721197). Jan 14 rehearsal is red: SD SeaWorld line (from Jan 4), PV January example stay (HOLDS Jan 8), a sitemap URL under 3 inbound links, and a page losing a quality check; find the last two by Jan 8.
 
 ## Scoreboard (Mondays: newest ops/gsc-snapshots/*.md + live checks)
 | Metric | Baseline 2026-10-27 | Target 2026-11-13 |
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 135 in 12-16 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-17 12Z run (Dec 17 ET) G16 dated plans (live 4f721197): NYC, DC, Boston, San Antonio and Las Vegas Christmas pages now say what to do this weekend and Dec 26-30; all 8 city answer boxes link to the plans. Dec 26 deploy blocker on /this-week/ removed. Integrity PASS_WITH_P3 (c2), persona 3.83, design 3.86 (D34). NEXT: 3 normal trend flags (DC Smithsonian dinosaur first; 2 candlelight concerts); G18 re-price from Dec 18; RC terms Dec 19; Chicago museum hours by Dec 21.
 - 12-17 11Z run (Dec 17 ET) G05 sweep + deal flag (live cc4e75fe): Six Flags Fiesta Texas and Great America passes now show the posted Dec 27 end (were about to drop); Norwegian's sale ends Dec 21, not Dec 27; Obama Center free holidays card; EPCOT price; Dec 18 posts queued. Integrity PASS_WITH_P3 (c2), design 4.0, persona 4.07 deal pages / 3.80 cards / 4.07 posts. NEXT: G16 (Christmas pages' Dec 26-30 lines, HOLDS Dec 19); G18 re-price from Dec 18; RC terms Dec 19; Chicago museum hours by Dec 21.
 - 12-17 10Z run (Dec 17 ET) G16 under-6 picks (live 35e9c3f7): Chicago, Orlando and San Diego now name an open under-6 pick to Jan 3 plus weekend and Dec 26-30 lines; Chicago Children's Museum is open Dec 24, 10 to 2 (page said not confirmed). Answer box fills on desktop in all 8 cities. Integrity PASS_WITH_P3 (c3), persona 3.75, design 3.95 (D34). NEXT: deal flag (Royal Caribbean terms, 10:04Z); Dec 17 sweep + Dec 18 posts (first run after 06:00 ET); Chicago museum hours on 2 other pages by Dec 21 (HOLDS); G18 re-price from Dec 18.
-- 12-17 09Z run (Dec 17 ET) G16 design P2s (live 12f73f2c): on all 8 Christmas city pages the photo sits beside the title on desktop (White House visible on DC), long lists and news run in two columns; San Diego's under-6 pick shows ≈ $96 to $136. Deploy checks now retry a 5xx (logged, capped). Integrity PASS_WITH_P3 (c2), persona 3.75, design 3.71 (D34). NEXT: rest of Dec 17 sweep + Dec 18 posts (first run after 06:00 ET); under-6 picks before Dec 20 (HOLDS); G18 re-price from Dec 18; Dec 17 re-reads (holds-due).
