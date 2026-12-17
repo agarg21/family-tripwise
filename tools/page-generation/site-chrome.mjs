@@ -126,6 +126,9 @@ export const holidayGuides = [
   ["holidays/washington-dc-christmas-with-kids.html", "Washington, DC", "Washington, DC"]
 ];
 
+// The home page and /deals/ stop promoting the Christmas guides after the holiday weekend; the header menu keeps them.
+export const CHRISTMAS_UNTIL = "2027-01-03";
+
 export const allGuidePaths = destinations.flatMap((d) => d.guides.map(([path]) => path));
 
 function escHtml(value) {

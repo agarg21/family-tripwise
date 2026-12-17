@@ -2,9 +2,9 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { homePage, topDeal, CHRISTMAS_UNTIL, citySlug } from "./page-generation/home-page.mjs";
-import { lowestWeekends, studyToday } from "./page-generation/holiday-hotel-study.mjs";
-import { destinations, holidayGuides, stripSiteChrome } from "./page-generation/site-chrome.mjs";
+import { homePage, lowestWeekends, topDeal, citySlug } from "./page-generation/home-page.mjs";
+import { studyToday } from "./page-generation/holiday-hotel-study.mjs";
+import { CHRISTMAS_UNTIL, destinations, holidayGuides, stripSiteChrome } from "./page-generation/site-chrome.mjs";
 import { spendSave } from "./page-generation/deals-pages.mjs";
 
 const text = (html) => html.replace(/<[^>]+>/g, " ").replaceAll("&nbsp;", " ").replace(/\s+/g, " ");
@@ -19,18 +19,27 @@ test("every city card links every non-ski guide of that city", () => {
   }
 });
 
-test("hotel figures match the city's own hotel page and leave 7 days before the stay", () => {
+test("hotel figures: on the page they link, never above a lower both-nights total on any linked page, gone 7 days before the stay", () => {
   // Today's date: the committed hotel pages drop a weekend's figures on the same day.
   const html = homePage(studyToday());
-  const priced = lowestWeekends(studyToday()).filter((c) => c.lowest);
-  for (const c of priced) {
+  for (const c of lowestWeekends(studyToday()).filter((x) => x.lowest)) {
     const total = `$${c.lowest.total.toLocaleString("en-US")}`;
-    const name = destinations.find((d) => d.guides.some(([p]) => p === c.page)).name;
-    assert.ok(text(card(html, name)).includes(`≈ ${total} hotel, 2 nights`), `${c.name}: home`);
-    assert.ok(text(readFileSync(new URL(`../site/${c.page}`, import.meta.url), "utf8")).includes(total), `${c.name}: ${total} is on its hotel page`);
+    assert.ok(text(card(html, c.name)).includes(`≈ ${total} `), `${c.name}: home`);
+    const linked = [...c.pages].filter((p) => /family-hotel|family-resorts/.test(p)).map((p) => [p, text(readFileSync(new URL(`../site/${p}`, import.meta.url), "utf8"))]);
+    assert.ok(linked.find(([p]) => p === c.lowest.page)[1].includes(total), `${c.name}: ${total} is on ${c.lowest.page}`);
+    // "About $138-$635 a night" is each rooms page's own low for the same party and weekend.
+    for (const [p, t] of linked.filter(([path]) => /hotel-rooms/.test(path))) {
+      const low = t.match(/About \$([\d,]+)[–-]/)?.[1];
+      assert.ok(low, `${p}: its own low`);
+      assert.ok(c.lowest.total <= 2 * Number(low.replace(",", "")) + 1, `${p}: shows a lower price than home`);
+    }
   }
-  const late = homePage("2028-01-15");
-  assert.doesNotMatch(late, /home-price"|Prices are the lowest|Not sure where yet/);
+  assert.doesNotMatch(homePage("2028-01-15"), /home-price"|Lowest 2-night total|Not sure where yet/);
+});
+
+test("the lead's counts hold: most cities have things to do and a day plan", () => {
+  const all = destinations.filter((d) => !d.skiHub);
+  for (const kind of ["things-to-do/", "family-itinerary/"]) assert.ok(all.filter((d) => d.guides.some(([p]) => p.startsWith(kind))).length > all.length / 2, kind);
 });
 
 test("the deal line is the biggest open real deal and disappears with it", () => {

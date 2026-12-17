@@ -3664,7 +3664,7 @@ main:has(#las-vegas-itinerary-answer) #las-vegas-itinerary-answer .plan-basis + 
 .home-price strong { font-size: var(--t-num); line-height: 1.2; }
 .home-price span { display: block; font-size: var(--t-sm); color: var(--c-ink-muted); }
 .home-save strong { color: var(--c-save-700); }
-.home-links { display: flex; flex-wrap: wrap; gap: 0 var(--s-4); margin: auto 0 0; padding: var(--s-3) 0 0; list-style: none; }
+.home-links { display: flex; flex-wrap: wrap; gap: 0 var(--s-4); margin: 0; padding: var(--s-2) 0 0; list-style: none; }
 .home-links a { display: inline-block; padding: var(--s-2) 0; font-weight: 700; }
 .home-unsure { background: var(--c-mint-100); box-shadow: none; }
 .home-unsure ul { margin: var(--s-2) 0 0; padding-left: var(--s-5); }
@@ -3673,3 +3673,5 @@ main:has(#las-vegas-itinerary-answer) #las-vegas-itinerary-answer .plan-basis + 
 .home-trust li + li { margin-top: var(--s-2); }
 @media (min-width: 640px) { .home-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 960px) { .home-grid:not(.home-grid-now) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.hub-links-title { margin: var(--s-5) 0 0; font-size: var(--t-lg); }
+@media (min-width: 760px) { .home-page .page-hero .home-chips { max-width: 46rem; } }

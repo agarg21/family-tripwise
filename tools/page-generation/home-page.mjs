@@ -1,15 +1,14 @@
 // The home page (G16, 2026-12-17; before that it was inline in generate-pages.mjs). Rendered by the full build and by the
 // daily refresh, because its deal line, hotel figures and Christmas block change by date.
-// Every figure comes from the record its own page uses: hotels from lowestWeekends(), the deal from spendSave().
-import { destinations, holidayGuides, siteHeader, siteFooter } from "./site-chrome.mjs";
+// Every figure comes from the record its own page uses: hotels from lowestWeekends() (the family-hotels and the
+// rooms-by-setup pages together, so no linked page shows a lower total), the deal from spendSave().
+import { CHRISTMAS_UNTIL, destinations, holidayGuides, siteHeader, siteFooter } from "./site-chrome.mjs";
 import { contributorCredit } from "./contributors.mjs";
 import { withLinkPreview } from "./link-previews.mjs";
 import { placeSitePageHero } from "./hero-photos.mjs";
-import { lowestWeekends, studyToday, STUDY_SETS } from "./holiday-hotel-study.mjs";
+import { weekendTotals, studyToday, STUDY_SETS, STUDY_KIDS } from "./holiday-hotel-study.mjs";
+import { allRoomSetups, roomSetupPrice } from "./room-setups-page.mjs";
 import { currentChecks, isRealDeal, readDealChecks, spendSave } from "./deals-pages.mjs";
-
-// The Christmas block leaves after the holiday weekend; the header menu keeps the guides.
-export const CHRISTMAS_UNTIL = "2027-01-03";
 
 const e = (value) => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 const usd = (n) => `$${Number(n).toLocaleString("en-US")}`;
@@ -31,7 +30,8 @@ const CITY_LINES = {
   "Washington, DC": "Free: the Smithsonian museums and the National Zoo (zoo passes required)."
 };
 const HOTEL_SHORT = {
-  "Residence Inn by Marriott New York Manhattan/Central Park": "Residence Inn, Central Park",
+  "The New Yorker Hotel": "The New Yorker, Penn Station",
+  "Residence Inn by Marriott Boston Downtown/South End": "Residence Inn, Roxbury",
   "Homewood Suites by Hilton Chicago-Downtown": "Homewood Suites, Downtown",
   "Holiday Inn Resort Orlando Suites - Waterpark by IHG": "Holiday Inn Resort Orlando Suites",
   "Bahia Resort Hotel": "Bahia Resort, Mission Bay",
@@ -41,6 +41,29 @@ const HOTEL_SHORT = {
   "Sunscape Cancun Resort & Spa": "Sunscape Cancun",
   "Hilton Vallarta Riviera All-Inclusive Resort": "Hilton Vallarta Riviera"
 };
+
+// Hotels whose own guide says they also list a nightly hotel fee (Google may not include it).
+const LISTS_FEE = new Set(["The New Yorker Hotel", "Excalibur Hotel & Casino", "Holiday Inn Resort Orlando Suites - Waterpark by IHG", "Bahia Resort Hotel", "Embassy Suites by Hilton San Antonio Riverwalk Downtown"]);
+// What the figure is when it is not a plain hotel room, or why a city has none.
+const PRICE_KIND = { "Cancun": "all-inclusive, 2 nights", "Puerto Vallarta": "resort, 2 nights" };
+const PRICE_NOTE = { "Puerto Vallarta": "Ask if meals are included." };
+const NO_PRICE = { "London": "Priced for a family of 6: totals are in the guide." };
+
+// Each city's lowest both-nights total for 2 adults and kids 5 and 8 across every page we link from its card.
+export function lowestWeekends(today = studyToday()) {
+  const rooms = allRoomSetups().filter((data) => data.weekend.label === STUDY_SETS.weekend.label && data.party.adults === 2 && String(data.party.child_ages) === String(STUDY_KIDS));
+  return destinations.filter((d) => !d.skiHub).map((d) => {
+    const pages = new Set(d.guides.map(([path]) => path));
+    const all = [
+      ...weekendTotals(today).filter((c) => pages.has(c.page)).flatMap((c) => c.priced),
+      ...rooms.filter((data) => pages.has(data.path)).flatMap((data) => data.hotels.flatMap((h) => {
+        const p = roomSetupPrice(data, h, today);
+        return p?.both ? [{ title: h.price_title, hotel: h.price_title, total: p.total, seen: p.seen, page: data.path, anchor: h.id }] : [];
+      }))
+    ].sort((a, b) => a.total - b.total);
+    return { name: d.name, pages, priced: new Set(all.map((h) => h.title)).size, lowest: all[0] ?? null };
+  });
+}
 
 function guideLabel(path, label) {
   if (/-with-teens\.html$/.test(path)) return "With teens";
@@ -58,12 +81,15 @@ function guideLabel(path, label) {
 const chip = (href, label) => `<a class="home-chip" href="${href}">${e(label)}</a>`;
 const cities = () => destinations.filter((d) => !d.skiHub).sort((a, b) => a.name.localeCompare(b.name));
 
-function cityCard(d, hotel) {
+const cityLabel = (d) => (d.short === "NYC" ? d.name : d.short || d.name);
+
+function cityCard(d, hotel, anyPrice) {
   const price = hotel?.lowest;
   const guides = d.guides.filter(([path]) => !path.startsWith("ski/"));
   return `          <article class="home-city" id="${citySlug(d.name)}">
-            <h3>${e(d.short === "NYC" ? d.name : d.short || d.name)}</h3>${price ? `
-            <p class="home-price"><strong>≈ ${usd(price.total)}</strong> hotel, 2 nights <span>${e(HOTEL_SHORT[price.hotel] ?? price.hotel)}: ${hotel.priced > 1 ? `lowest of ${hotel.priced} priced` : "the only one priced"}</span></p>` : ""}
+            <h3>${e(cityLabel(d))}</h3>${price ? `
+            <p class="home-price"><strong>≈ ${usd(price.total)}</strong> ${PRICE_KIND[d.name] ?? "hotel, 2 nights"} <span><a href="./${price.page}${price.anchor ? `#${price.anchor}` : ""}">${e(HOTEL_SHORT[price.title] ?? price.hotel)}</a>, ${hotel.priced > 1 ? `lowest of ${hotel.priced} priced` : "the only one priced"}.${LISTS_FEE.has(price.title) ? " Lists a nightly fee too." : ""}${PRICE_NOTE[d.name] ? ` ${PRICE_NOTE[d.name]}` : ""}</span></p>` : anyPrice && NO_PRICE[d.name] ? `
+            <p class="home-price"><span>${e(NO_PRICE[d.name])}</span></p>` : ""}
             <p>${e(CITY_LINES[d.name])}</p>
             <ul class="home-links" role="list">${guides.map(([path, label]) => `<li><a href="./${path}">${e(guideLabel(path, label))}</a></li>`).join("")}</ul>
           </article>`;
@@ -77,7 +103,7 @@ export function topDeal(today, checks = readDealChecks()) {
 
 export function homePage(today = studyToday()) {
   const hotels = lowestWeekends(today);
-  const hotelFor = (d) => hotels.find((h) => d.guides.some(([path]) => path === h.page));
+  const hotelFor = (d) => hotels.find((h) => h.name === d.name);
   const seen = hotels.filter((h) => h.lowest).map((h) => h.lowest.seen).sort();
   // "Not sure where?" names the three lowest totals above; it goes with the prices.
   const cheapest = hotels.filter((h) => h.lowest).sort((a, b) => a.lowest.total - b.lowest.total).slice(0, 3);
@@ -102,21 +128,21 @@ export function homePage(today = studyToday()) {
         <div class="container">
           <p class="eyebrow">Free family travel guides</p>
           <h1>Plan better trips with kids</h1>
-          <p>Hotels, things to do and day plans in 11 cities, priced for a family of 4.</p>
-          <nav class="home-chips" aria-label="Pick a city">${cities().map((d) => chip(`#${citySlug(d.name)}`, d.short === "NYC" ? d.name : d.short || d.name)).join("")}</nav>
+          <p>Family hotels in ${cities().length} cities, plus things to do and day plans in most. Prices are for a family of 4.</p>
+          <nav class="home-chips" aria-label="Pick a city">${cities().map((d) => chip(`#${citySlug(d.name)}`, cityLabel(d))).join("")}</nav>
           <p class="home-now-line"><strong>Right now:</strong> ${christmas ? `<a href="#christmas">Christmas with kids</a> · ` : ""}<a href="./this-week/">This week's events</a> · <a href="./deals/">Deals</a> · <a href="./ski/">Ski reports</a></p>
         </div>
       </section>
       <section class="container page-section" id="destinations" aria-labelledby="home-cities-title">
         <h2 id="home-cities-title">Pick your city</h2>${seen.length ? `
-        <p class="home-basis">Prices are the lowest hotel total we saw for 2 adults and kids 5 and 8, ${e(STUDY_SETS.weekend.label)}. Google Hotels estimates seen ${monthDay(seen[0])}${seen.at(-1) !== seen[0] ? ` to ${monthDay(seen.at(-1))}` : ""}, 2026; taxes, resort fees and parking may be extra.</p>` : ""}
+        <p class="home-basis">Lowest 2-night total we saw for 2 adults and kids 5 and 8, ${e(STUDY_SETS.weekend.label)}. Google Hotels estimates, not quotes, seen ${monthDay(seen[0])}${seen.at(-1) !== seen[0] ? ` to ${monthDay(seen.at(-1))}` : ""}, ${seen.at(-1).slice(0, 4)}; taxes, resort fees and parking may be extra.</p>` : ""}
         <div class="home-grid">
-${cities().map((d) => cityCard(d, hotelFor(d))).join("\n")}${cheapest.length === 3 ? `
+${cities().map((d) => cityCard(d, hotelFor(d), seen.length > 0)).join("\n")}${cheapest.length === 3 ? `
           <aside class="home-city home-unsure" aria-labelledby="home-unsure-title">
             <h3 id="home-unsure-title">Not sure where yet?</h3>
-            <p>Lowest hotel weekends on this page:</p>
-            <ul>${cheapest.map((h) => `<li><a href="#${citySlug(destinations.find((d) => d.guides.some(([path]) => path === h.page)).name)}">${e(h.name)}</a> ≈ ${usd(h.lowest.total)}</li>`).join("")}</ul>
-            <p>Flights and food not included.</p>
+            <p>Lowest hotel prices above, before any hotel fees:</p>
+            <ul>${cheapest.map((h) => `<li><a href="#${citySlug(h.name)}">${e(cityLabel(destinations.find((d) => d.name === h.name)))}</a> ≈ ${usd(h.lowest.total)}</li>`).join("")}</ul>
+            <p>Flights, food and parking not included.</p>
           </aside>` : ""}
         </div>
       </section>
@@ -129,8 +155,8 @@ ${cities().map((d) => cityCard(d, hotelFor(d))).join("\n")}${cheapest.length ===
             <div class="home-chips">${holidayGuides.map(([path, label]) => chip(`./${path}`, label)).join("")}${chip("./holidays/holiday-hotel-prices-family-of-4.html", "Holiday hotel prices")}</div>
           </article>` : ""}
           <article class="home-city">
-            <h3><a href="./deals/">Deals worth it for a family of 4</a></h3>${deal ? `
-            <p class="home-price home-save"><strong>Save ≈ ${usd(saving.save)}</strong> <span>${e(deal.operator)} ${e(deal.category.toLowerCase())}, over ${e(deal.v2.spend_save.unit_short)} (estimate, checked ${monthDay(deal.observed_on)}${deal.v2.saver_flag ? `; ${e(deal.v2.saver_flag.replace(/^May/, "may"))}` : ""}). <a href="./deals/${e(deal.id)}.html">See the math</a></span></p>` : ""}
+            <h3><a href="./deals/">Family travel deals, checked</a></h3>${deal ? `
+            <p class="home-price home-save"><strong>Save ≈ ${usd(saving.save)}</strong> <span>${e(deal.operator)} ${e(deal.category.toLowerCase())}, over ${e(deal.v2.spend_save.unit_short)}. Estimate for ${e(saving.party)} (checked ${monthDay(deal.observed_on)}${deal.v2.saver_flag ? `; ${e(deal.v2.saver_flag.replace(/^May/, "may"))}` : ""}). <a href="./deals/${e(deal.id)}.html">See the math and what it leaves out</a></span></p>` : ""}
             <p>We list an offer only when it saves at least 5% against booking the same trip without it.</p>
           </article>
           <article class="home-city">
@@ -147,8 +173,8 @@ ${cities().map((d) => cityCard(d, hotelFor(d))).join("\n")}${cheapest.length ===
       <section class="container page-section home-trust" aria-labelledby="home-trust-title">
         <h2 id="home-trust-title">Can you trust this?</h2>
         <ul>
-          <li>Prices, hours and rules show the date we read them and link to the source.</li>
-          <li>To be clear, our guides are AI-assisted research from dated official sources, not firsthand visits.</li>
+          <li>Prices, hours and rules in our guides come with a date and a source. Hotel prices are Google Hotels estimates.</li>
+          <li>How they're made: our guides are AI-assisted research from dated official sources, not firsthand visits.</li>
           <li>When we can't confirm something, the page says what to check before you book.</li>
         </ul>
         ${contributorCredit().replaceAll('href="../', 'href="./')}
