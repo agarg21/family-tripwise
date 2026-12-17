@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-17 transactions=1
-run: {id: 2026-12-17T06:05Z, started_at: 2026-12-17T06:05Z}
-last_public_release: 1d76a897 12-17 San Diego Christmas page: one-row cards, KPBS prices (+ Dec 17 date refresh); before: 1de282d3 LEGOLAND passes
+today: 2026-12-17 transactions=2
+run: none
+last_public_release: 36edb2e7 12-17 Las Vegas Christmas page: 15 outings, New Year's Eve table; before: 1d76a897 San Diego Christmas
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 135 in 12-16 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-17 06Z run (Dec 17 ET) G16 Las Vegas Christmas (live 36edb2e7): 9 -> 15 outings, 4 -> 7 priced, labelled guide prices for Enchant (≈ $158) and Magical Forest (≈ $100), Dec 24-25 cards, New Year's Eve table. Integrity PASS_WITH_P3 (c2), persona 3.75, design 3.57 (D34; desktop day-card P2 due Dec 19). Orlando zoo: still no reopening date (Dec 15 news). NEXT: rest of Dec 17 sweep + Dec 18 posts (first run after 06:00 ET); G18 re-price from Dec 18; day-card P2 + SD photo by Dec 19.
 - 12-17 05Z run (Dec 17 ET) G16 San Diego Christmas (live 1d76a897): 16 outings fold to one row in price order; Nutcracker, Noel Noel, Coastal Christmas priced from KPBS (labelled); Wonderland nights and top price. Integrity PASS_WITH_P3 (c2), persona 3.92, design 3.71 (D34; photo P2 due Dec 19). Muse 12-17 answered. Only the date refresh of the sweep is done. NEXT: rest of Dec 17 sweep + Dec 18 posts (first run after 06:00 ET); Orlando lanterns news search; G18 re-price from Dec 18.
 - 12-17 04Z run (Dec 16 ET) picks 12-14 row 1 (live 1de282d3): LEGOLAND passes page leads with today's pass vs day-ticket cost for 4 at 3 parks ($636/$596/$396); from Jan 4 (CA, FL) and Jan 16 (NY) it drops the comparison by itself (HOLDS re-reads). Integrity PASS_WITH_P3 (c3), persona 4.07, design 4.4. All picks rows done. NEXT: Dec 17 sweep + /this-week/ (first run after 06:00 ET); G18 New Year + Jan re-price from Dec 18; A5 answer.
-- 12-17 03Z run (Dec 16 ET) deploy safety (85451aba, tools only, no page changed): see the Dec 18-19 line above. Integrity PASS_WITH_P3 -> PASS; persona/design not needed. NEXT: Dec 17 sweep + /this-week/ (first run after 06:00 ET); picks row 1 (LEGOLAND passes) from Dec 17; G18 New Year + Jan re-price from Dec 18; A5 answer.
