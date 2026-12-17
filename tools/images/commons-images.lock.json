@@ -50,6 +50,23 @@
     "credit": "Beaches_0025",
     "observed_on": "2026-10-29"
   },
+  "bellagio-conservatory-christmas-2012": {
+    "file": "Bellagio_Conservatory_and_Botanical_Gardens_(8242979125).jpg",
+    "path": "images/bellagio-conservatory-christmas-2012.webp",
+    "width": 1600,
+    "height": 1200,
+    "bytes": 189898,
+    "webp_quality": 50,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Bellagio_Conservatory_and_Botanical_Gardens_(8242979125).jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Bellagio_Conservatory_and_Botanical_Gardens_%288242979125%29.jpg/1920px-Bellagio_Conservatory_and_Botanical_Gardens_%288242979125%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 2048,
+    "original_height": 1356,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Tomás Del Coro from Las Vegas, Nevada, USA",
+    "credit": "Bellagio Conservatory and Botanical Gardens",
+    "observed_on": "2026-12-17"
+  },
   "big-snow-american-dream-slope-2020": {
     "file": "Big_Snow_American_Dream_02.jpg",
     "path": "images/big-snow-american-dream-slope-2020.webp",
@@ -645,6 +662,23 @@
     "artist": "Aidanmcl",
     "credit": "Own work",
     "observed_on": "2026-11-18"
+  },
+  "hotel-del-coronado-christmas-2010": {
+    "file": "Christmas_at_the_Hotel_del_Coronado_-_5272734020.jpg",
+    "path": "images/hotel-del-coronado-christmas-2010.webp",
+    "width": 1600,
+    "height": 1200,
+    "bytes": 172950,
+    "webp_quality": 74,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Christmas_at_the_Hotel_del_Coronado_-_5272734020.jpg",
+    "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/5/55/Christmas_at_the_Hotel_del_Coronado_-_5272734020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "original_width": 1920,
+    "original_height": 1275,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Dirk DBQ",
+    "credit": "https://www.flickr.com/photos/41005487@N00/5272734020/",
+    "observed_on": "2026-12-17"
   },
   "hunter-kaatskill-flyer-lift": {
     "file": "Kaatskill_Flyer_Chairlift_at_Windham_Mountain_Resort.jpg",
