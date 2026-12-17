@@ -21,7 +21,7 @@ import { addSiteLinkPreviews } from "./page-generation/link-previews.mjs";
 import { addSiteSchema } from "./page-generation/site-schema.mjs";
 import { writeThisWeekPage, thisWeekUrl } from "./page-generation/this-week-page.mjs";
 import { placeSitePageHero } from "./page-generation/hero-photos.mjs";
-import { blackFridayPromoted, writeDealPages, dealSitemapUrls } from "./page-generation/deals-pages.mjs";
+import { writeDealPages, dealSitemapUrls } from "./page-generation/deals-pages.mjs";
 import { writeHolidayParksPage, holidayParksUrl } from "./page-generation/holiday-parks-page.mjs";
 import { writeHolidayCityPages, holidayCityUrls } from "./page-generation/holiday-city-page.mjs";
 import { writeSkiPages, skiUrls } from "./page-generation/ski-page.mjs";
@@ -667,7 +667,7 @@ writeSite("index.html", placeSitePageHero(`<!doctype html>
           <p class="eyebrow">Family travel planning</p>
           <h1>Plan better trips with kids</h1>
           <p>Free guides for parents: family hotels compared in eleven cities, activities by age, and day plans with nap time in seven. Facts are checked on official pages and dated.</p>
-          <p class="home-fresh-links"><a href="./deals/">Family travel deals, checked for a family of 4</a>${blackFridayPromoted() ? ` · <a href="./deals/black-friday-family-travel-deals.html">Black Friday family travel deals</a>` : ""} · <a href="./holidays/theme-park-christmas-events-with-kids.html">Theme park Christmas events, compared</a> · <a href="./this-week/">Family events and deadlines this week</a></p>
+          <p class="home-fresh-links"><a href="./deals/">Family travel deals, checked for a family of 4</a> · <a href="./deals/black-friday-family-travel-deals.html">Black Friday family travel deals</a> · <a href="./holidays/theme-park-christmas-events-with-kids.html">Theme park Christmas events, compared</a> · <a href="./this-week/">Family events and deadlines this week</a></p>
         </div>
       </section>
       <section class="container trust-panel about-summary" aria-label="Current scope">

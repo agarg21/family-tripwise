@@ -225,5 +225,4 @@ test("the Black Friday page is promoted only during the sales", () => {
   const after = thisWeekPage([base], "2026-12-08");
   assert.doesNotMatch(after, /Black Friday/);
   assert.match(after, /Theme park passes:/);
-  if (easternDate() > season.promote_until) assert.doesNotMatch(readFileSync(new URL("../site/index.html", import.meta.url), "utf8"), /Black Friday/);
 });

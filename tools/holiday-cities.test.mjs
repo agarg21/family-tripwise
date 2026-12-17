@@ -1416,8 +1416,10 @@ test("New York's answer box folds the skating line into Free once it would pass 
   const box = (day) => holidayCityPage("new-york-city", data, day).split('id="holiday-answer"')[1].split("</section>")[0];
   for (const day of ["2026-12-16", "2026-12-18", "2026-12-25", "2026-12-26", "2026-12-31", "2027-01-01", "2027-01-05"]) {
     assert.ok(box(day).match(/<li>/g).length <= 4, day);
-    assert.equal(box(day).match(/Free with your own skates/g).length, 1, day);
+    assert.equal(box(day).match(/with your own skates/g).length, 1, day);
     assert.match(box(day), /#bryant-park-rink/, day);
   }
-  assert.match(box("2026-12-18"), /more below\. Free with your own skates: <a/);
+  assert.match(box("2026-12-18"), /Bryant Park ice rink<\/a> with your own skates; \d+ more below<\/li>/);
+  const words = box("2026-12-18").match(/<strong>Free:<\/strong>[\s\S]*?<\/li>/)[0].replace(/<[^>]+>/g, "").split(/\s+/).length;
+  assert.ok(words <= 32, `${words} words`);
 });
