@@ -486,8 +486,10 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const copy = (v) => withLinks(e(withCosts(dated(v, today), city, today)), byId);
   const picks = city.picks.filter((p) => (!p.until || today <= p.until) && !(p.from && today < p.from)).map((p) => {
     const list = p.ids.map(byId).filter((ev) => ev && (!p.sensory || today <= ev.sensory_until));
-    return list.length === p.ids.length || ((p.sensory || p.partial) && list.length) ? `<li><strong>${e(p.label)}:</strong> ${list.map(link).join(", ")}. ${copy(p.why)}</li>` : "";
+    return list.length === p.ids.length || ((p.sensory || p.partial) && list.length) ? `<li><strong>${e(p.label)}:</strong> ${list.length ? `${list.map(link).join(", ")}. ` : ""}${copy(p.why)}</li>` : "";
   }).join("");
+  // The dated plans sit far down a phone page, so the answer box links to them while one is showing (persona P2, 12-17).
+  const datedPlans = [...new Set(city.picks.filter((p) => today <= p.until && !(p.from && today < p.from)).map((p) => (/^(?:This weekend, Dec 18|Sunday, Dec 20)/.test(p.label) ? "this weekend" : p.label === "Dec 26 to 30" ? p.label : "")).filter(Boolean))];
   const nyeFirst = newYearsOn(city, today) && today > dayBefore(`${city.new_years.until.slice(0, 4)}-12-26`);
   const also = city.also.items.filter((i) => today <= i.until);
   const rows = events.map((ev) => `              <tr><th scope="row"><a href="#${e(ev.id)}">${e(ev.name)}</a><small>${e(ev.place)}</small><small class="holiday-when-inline">${whenText(ev, today)}</small></th><td class="holiday-when">${whenText(ev, today)}</td><td class="holiday-cost">${costCell(ev, today)}</td></tr>`).join("\n");
@@ -525,7 +527,8 @@ ${events.length ? `      <section id="holiday-answer" class="container answer-bo
           ` : ""}${freeParts.length ? `<li><strong>Free:</strong> ${freeSummary}</li>` : ""}
           ${(foldFreeWith ? [] : freeWith).map((ev) => `<li><strong>${e(ev.free_with)}:</strong> ${link(ev)}</li>`).join("")}
           ${!paidMode && paid.length === 1 ? `<li><strong>Priced:</strong> ${link(paid[0])}${dated(paid[0].answer_when ?? paid[0].table_when, today) ? `, ${e(dated(paid[0].answer_when ?? paid[0].table_when, today))}` : ""}: ${range(paid[0]).replace("≈ ", "≈&nbsp;")} for 4 (estimate)</li>` : ""}${!paidMode && unpriced.length ? `<li><strong>Check live for prices:</strong> ${unpriced.map(link).join(", ")}</li>` : ""}
-        </ul>
+        </ul>${datedPlans.length && picks ? `
+        <p class="holiday-note"><a href="#holiday-pick-title">See our plans for ${datedPlans.map(nb).join(" and ")}</a></p>` : ""}
       </section>
 ${news.length ? `      <section class="container holiday-news" aria-label="${e(city.news_title ?? "New this season")}">
         <h2 class="holiday-news-title">${e(city.news_title ?? "New this season")}</h2>

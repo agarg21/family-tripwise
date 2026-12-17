@@ -4316,40 +4316,31 @@
       "picks": [
         {
           "label": "This weekend, Dec 18 to 20",
-          "ids": [
-            "downtown-free-holidays",
-            "alamo-saturdays"
-          ],
+          "ids": [],
           "why": [
             "All free, all downtown.",
             {
-              "text": "Fri: a concert at Arneson River Theatre, 6 to 8 p.m.",
+              "text": "Fri: {link:downtown-free-holidays|a concert at Arneson River Theatre}, 6 to 8 p.m.",
               "until": "2026-12-18"
             },
-            "Sat: photos with Holiday Elves at Market Square, noon to 3 p.m., then a Muppet movie at the Alamo, 6 to 8 p.m.",
-            "Sun: Santa photos at Market Square, noon to 2 p.m."
+            "Sat: {link:downtown-free-holidays|Holiday Elf photos at Market Square}, noon to 3 p.m.; {link:alamo-saturdays|a Muppet movie at the Alamo}, 6 to 8 p.m., bring blankets.",
+            "Sun: Santa photos at Market Square, noon to 2 p.m."
           ],
           "from": "2026-12-17",
           "until": "2026-12-19"
         },
         {
           "label": "Sunday, Dec 20",
-          "ids": [
-            "downtown-free-holidays",
-            "river-lights"
-          ],
-          "why": "Both free, downtown: Santa photos at Market Square, noon to 2 p.m., and the river lights after dark.",
+          "ids": [],
+          "why": "Both free, downtown: {link:downtown-free-holidays|Santa photos at Market Square}, noon to 2 p.m., and {link:river-lights|the River Walk lights} after dark.",
           "from": "2026-12-20",
           "until": "2026-12-20"
         },
         {
           "label": "Dec 26 to 30",
-          "ids": [
-            "zoo-lights",
-            "river-lights"
-          ],
+          "ids": [],
           "why": [
-            "See the animals in the afternoon and stay for the lights at sundown on the same zoo ticket, {cost:zoo-lights}. Or skip tickets: the River Walk lights are free every night."
+            "{link:zoo-lights|The zoo} in the afternoon, staying for the lights at sundown on the same ticket, {cost:zoo-lights}. Free: {link:river-lights|the River Walk lights}, every night."
           ],
           "until": "2026-12-30"
         },
@@ -6093,24 +6084,18 @@
       "picks": [
         {
           "label": "This weekend, Dec 18 to 20",
-          "ids": [
-            "seasons-greenings",
-            "mount-vernon"
-          ],
+          "ids": [],
           "why": [
-            "Free garden trains, 10 a.m. to 5 p.m. each day.",
-            "The big night out is Mount Vernon, Sat and Sun only, 5:30 to 8:30 p.m.: a lit maze, a camel and fireworks, {cost:mount-vernon}."
+            "Every day: free {link:seasons-greenings|outdoor garden trains}, 10 a.m. to 5 p.m.",
+            "Sat and Sun: {link:mount-vernon|Mount Vernon's lit maze and camel}, 5:30 to 8:30 p.m., {cost:mount-vernon}. The 8 p.m. fireworks are loud and late for small kids."
           ],
           "from": "2026-12-17",
           "until": "2026-12-19"
         },
         {
           "label": "Sunday, Dec 20",
-          "ids": [
-            "seasons-greenings",
-            "mount-vernon"
-          ],
-          "why": "Free garden trains, 10 a.m. to 5 p.m. Tonight is Mount Vernon's last, 5:30 to 8:30 p.m.: a lit maze, a camel and fireworks, {cost:mount-vernon}.",
+          "ids": [],
+          "why": "Free {link:seasons-greenings|outdoor garden trains}, 10 a.m. to 5 p.m. Then the last night of {link:mount-vernon|Mount Vernon's lit maze and camel}, 5:30 to 8:30 p.m., {cost:mount-vernon}. The 8 p.m. fireworks are loud and late for small kids.",
           "from": "2026-12-20",
           "until": "2026-12-20"
         },
@@ -6136,14 +6121,11 @@
         },
         {
           "label": "Dec 26 to 30",
-          "ids": [
-            "seasons-greenings",
-            "zoolights"
-          ],
+          "ids": [],
           "why": [
-            "Free outdoor trains by day, then zoo lanterns from 5 p.m., {cost:zoolights}; buy ahead. They're in different parts of the city, so allow travel time.",
+            "Free {link:seasons-greenings|outdoor garden trains} by day, then {link:zoolights|zoo lanterns} from 5 p.m., {cost:zoolights}; buy ahead. They're in different parts of the city.",
             {
-              "text": "If it rains, Sat to Mon: {link:building-museum-rink|indoor roller skating}, {cost:building-museum-rink} with skates.",
+              "text": "If it rains, Sat to Mon: {link:building-museum-rink|indoor roller skating}, {cost:building-museum-rink}.",
               "until": "2026-12-28"
             }
           ],
@@ -7836,28 +7818,22 @@
       "picks": [
         {
           "label": "This weekend, Dec 18 to 20",
-          "ids": [
-            "winter-waterway-market",
-            "holiday-nostalgia-train"
-          ],
+          "ids": [],
           "why": [
             {
-              "text": "Fri: free Santa photos at {link:hudson-yards-santa|Hudson Yards}, 5 to 8 p.m.",
+              "text": "Fri: free {link:bryant-park-santa|Santa photos at Bryant Park}, 10 a.m. to noon, the last day.",
               "until": "2026-12-18"
             },
-            "Sat and Sun: free Santa visits at the Midtown ferry terminal, 4 to 6 p.m.",
-            "Sun only: ride 1930s subway cars for the fare, 10 a.m. to 5 p.m."
+            "Sat and Sun: free {link:winter-waterway-market|Santa visits at the Midtown ferry terminal}, 4 to 6 p.m.",
+            "Sun: {link:holiday-nostalgia-train|1930s subway cars}, one trip an hour from 10 a.m., for the fare."
           ],
           "from": "2026-12-17",
           "until": "2026-12-19"
         },
         {
           "label": "Sunday, Dec 20",
-          "ids": [
-            "winter-waterway-market",
-            "holiday-nostalgia-train"
-          ],
-          "why": "Free Santa visits at the Midtown ferry terminal, 4 to 6 p.m. Earlier, ride 1930s subway cars for the fare, 10 a.m. to 5 p.m.",
+          "ids": [],
+          "why": "{link:holiday-nostalgia-train|1930s subway cars} first, one trip an hour from 10 a.m., for the fare. Then free {link:winter-waterway-market|Santa visits at the Midtown ferry terminal}, 4 to 6 p.m.",
           "from": "2026-12-20",
           "until": "2026-12-20"
         },
@@ -7899,14 +7875,12 @@
         },
         {
           "label": "Dec 26 to 30",
-          "ids": [
-            "grand-central-train-show",
-            "rockefeller-tree"
-          ],
+          "ids": [],
           "why": [
-            "Free model trains by day (no strollers in the gallery), then the big tree, no ticket listed. Both are in Midtown.",
+            "Free: {link:grand-central-train-show|model trains at Grand Central} (no strollers in the gallery), then the {link:rockefeller-tree|Rockefeller tree}, no ticket listed.",
+            "Paid: {link:ny-aquarium-holiday-tides|the aquarium's holiday days}, {cost:ny-aquarium-holiday-tides}.",
             {
-              "text": "Sun Dec 27 is the last day for {link:holiday-nostalgia-train|1930s subway cars}, 10 a.m. to 5 p.m., for the fare.",
+              "text": "Sun Dec 27: the last {link:holiday-nostalgia-train|1930s subway rides}.",
               "until": "2026-12-27"
             }
           ],
@@ -12402,43 +12376,30 @@
       "picks": [
         {
           "label": "This weekend, Dec 18 to 20",
-          "ids": [
-            "enchanted-village",
-            "la-salette"
-          ],
+          "ids": [],
           "why": [
-            "Both free, in two towns south of the city: the indoor village by day, then the lights, 5 to 9 p.m. Photos and rides cost extra.",
-            "In Boston: {link:pru-santa|Santa at the Prudential Center}, Sat noon to 6 p.m., photo packages from $35."
+            "Free: {link:enchanted-village|the indoor Enchanted Village} in Avon by day, then {link:la-salette|the La Salette lights} in Attleboro, 5 to 9 p.m. Both towns are south of the city, and cars can back up at the lights.",
+            "Sat in Boston: {link:pru-santa|Santa at the Prudential Center}, noon to 6 p.m., photos from $35."
           ],
           "from": "2026-12-17",
           "until": "2026-12-19"
         },
         {
           "label": "Sunday, Dec 20",
-          "ids": [
-            "enchanted-village",
-            "la-salette"
-          ],
-          "why": "Both free, in two towns south of the city: the indoor village from 11 a.m. to 6 p.m., then the lights, 5 to 9 p.m. Photos and rides cost extra.",
+          "ids": [],
+          "why": "Free: {link:enchanted-village|the indoor Enchanted Village} in Avon, 11 a.m. to 6 p.m., then {link:la-salette|the La Salette lights} in Attleboro, 5 to 9 p.m. Both towns are south of the city, and cars can back up at the lights.",
           "from": "2026-12-20",
           "until": "2026-12-20"
         },
         {
           "label": "Dec 26 to 30",
-          "ids": [
-            "enchanted-village",
-            "la-salette"
-          ],
+          "ids": [],
           "why": [
-            "Both free, in two towns south of the city: the indoor village by day, then the lights, 5 to 9 p.m.",
             {
-              "text": "In Boston: {link:snowport|the Snowport market}, free to enter, to Sun Dec 27; {link:comm-ave-lights|Commonwealth Avenue's lit trees} after that.",
+              "text": "Sat or Sun: {link:edaville|Edaville's trains, skating and rides}, {cost:edaville}; book first, as earlier dates sold out. In Boston, {link:snowport|the Snowport market} is free to enter to Sun Dec 27.",
               "until": "2026-12-27"
             },
-            {
-              "text": "In Boston: {link:comm-ave-lights|Commonwealth Avenue's lit trees}, a free walk.",
-              "from": "2026-12-28"
-            }
+            "Any day, free: {link:enchanted-village|the indoor Enchanted Village} in Avon, or a walk under {link:comm-ave-lights|Commonwealth Avenue's lit trees} in Boston."
           ],
           "until": "2026-12-30"
         },
@@ -12472,11 +12433,11 @@
           "from": "2026-12-01",
           "why": [
             {
-              "text": "Trains, skating, rides and Santa photos on one ticket, the highest family price we could confirm here. General admission is sold out Dec 18 and 19, so look at Dec 20.",
+              "text": "Trains, skating, rides and Santa photos on one ticket, the highest family price we could confirm here. General admission is sold out Dec 18 and 19, so look at Dec 20, 26 or 27.",
               "until": "2026-12-18"
             },
             {
-              "text": "Trains, skating, rides and Santa photos on one ticket, the highest family price we could confirm here. General admission is sold out Dec 19, so look at Dec 20.",
+              "text": "Trains, skating, rides and Santa photos on one ticket, the highest family price we could confirm here. General admission is sold out Dec 19, so look at Dec 20, 26 or 27.",
               "from": "2026-12-19",
               "until": "2026-12-19"
             },
@@ -13644,42 +13605,35 @@
       "picks": [
         {
           "label": "This weekend, Dec 18 to 20",
-          "ids": [
-            "silverton-santa",
-            "summerlin-parade"
-          ],
+          "ids": [],
           "why": [
-            "Free: Santa swims in the aquarium Sat and Sun, noon to 1 and 2 to 3 p.m.",
             {
-              "text": "The parade is Fri and Sat at 6 p.m., no ticket listed.",
+              "text": "Fri and Sat: {link:summerlin-parade|the Downtown Summerlin parade}, west Las Vegas, 6 p.m., no ticket listed.",
               "until": "2026-12-18"
             },
             {
-              "text": "The last parade is tonight at 6 p.m., no ticket listed.",
+              "text": "Tonight: the last {link:summerlin-parade|Downtown Summerlin parade}, west Las Vegas, 6 p.m., no ticket listed.",
               "from": "2026-12-19",
               "until": "2026-12-19"
-            }
+            },
+            "Sat and Sun: free {link:silverton-santa|underwater Santa at the Silverton}, noon to 1 and 2 to 3 p.m.; the aquarium is inside a casino."
           ],
           "from": "2026-12-17",
           "until": "2026-12-19"
         },
         {
           "label": "Sunday, Dec 20",
-          "ids": [
-            "silverton-santa"
-          ],
-          "why": "Last day: Santa swims in the aquarium noon to 1 and 2 to 3 p.m., free.",
+          "ids": [],
+          "why": "Last day: free {link:silverton-santa|underwater Santa at the Silverton}, noon to 1 and 2 to 3 p.m.; the aquarium is inside a casino.",
           "from": "2026-12-20",
           "until": "2026-12-20"
         },
         {
           "label": "Dec 26 to 30",
-          "ids": [
-            "natural-history-museum",
-            "ethel-m-cactus-garden"
-          ],
+          "ids": [],
           "why": [
-            "Museum by day, 9 a.m. to 4 p.m., then the lit cactus garden in Henderson from 5 p.m. Both: {cost:natural-history-museum+ethel-m-cactus-garden}. Allow time for the drive."
+            "{link:natural-history-museum|Natural History Museum} by day, then {link:ethel-m-cactus-garden|the lit cactus garden} in Henderson from 5 p.m. Both: {cost:natural-history-museum+ethel-m-cactus-garden}. Allow time for the drive.",
+            "Free: {link:bellagio-conservatory|the Bellagio holiday display}, open 24 hours."
           ],
           "until": "2026-12-30"
         },
