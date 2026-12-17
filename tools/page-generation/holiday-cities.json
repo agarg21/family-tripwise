@@ -5812,7 +5812,7 @@
       "seo_title": "DC Christmas With Kids: Free & Paid Events, Family of 4 Cost",
       "card": "holidays-washington-dc",
       "party": "2 adults + 2 kids, ages 4 and 8",
-      "answer_note": "estimate; tax, fees, parking extra. Leaves out places with no price we could read, such as ice!",
+      "answer_note": "estimate; tax, fees, parking extra. Leaves out ice! (no price found) and shows priced only by guides",
       "check_note": "Where a detail comes from the tourism board or an older read, the card says so.",
       "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card. Bull Run is priced per vehicle.",
       "hero_slug": "dc-national-christmas-tree",
@@ -5824,6 +5824,12 @@
       "stay_label": "Family hotels in Washington, DC",
       "answer_free_limit": 3,
       "news": [
+        {
+          "until": "2027-01-03",
+          "name": "Great Hall Roller Rink",
+          "text": "the National Building Museum swaps its winter ice for indoor roller skating, Dec 17 to Jan 10; ≈ $74 for 4 with skates (museum, read Dec 17).",
+          "href": "#building-museum-rink"
+        },
         {
           "until": "2026-12-03",
           "name": "Great American Christmas Market",
@@ -5880,12 +5886,6 @@
           "name": "Washington Ballet Nutcracker",
           "text": "a 2026 tribute to America's 250th, with George Washington, a Bald Eagle and Lady Liberty on stage; about 2 hours. Warner Theatre, to Dec 27 (ballet's page, read Dec 11).",
           "href": "#twb-nutcracker"
-        },
-        {
-          "until": "2026-12-31",
-          "name": "First Night Alexandria",
-          "href": "#first-night-alexandria",
-          "text": "New Year's Eve in Old Town Alexandria, VA: a ticketed family Day Party (noon to 5 p.m.; price: check live) and city fireworks over the Potomac at 8 p.m. and midnight (Visit Alexandria and The Zebra, read Dec 11)."
         }
       ],
       "highlights": [
@@ -5939,6 +5939,13 @@
           "why": "Animal lanterns from 5 p.m., before bedtime; the maze and mini-train cost extra."
         },
         {
+          "label": "Rain or bitter cold",
+          "ids": [
+            "building-museum-rink"
+          ],
+          "why": "Indoor skating plus the museum's exhibitions on one ticket; closed Tuesdays and Wednesdays."
+        },
+        {
           "label": "Keeping tickets at zero",
           "ids": [
             "seasons-greenings",
@@ -5988,6 +5995,13 @@
         "by_day_note": "Most Smithsonian museums are free and open every day except Dec 25 (si.edu, read Dec 14).",
         "items": [
           {
+            "id": "seasons-greenings",
+            "short": "Season's Greenings (Botanic Garden)",
+            "dec24": "10 a.m. to 5 p.m.",
+            "dec25": "closed",
+            "dec24_pick": true
+          },
+          {
             "id": "washington-harbour-rink",
             "dec24": "sessions 11 a.m. to 6:30 p.m.",
             "dec25": "open",
@@ -5996,22 +6010,18 @@
           {
             "id": "national-tree",
             "short": "National Christmas Tree",
-            "dec24": "usual hours 10 a.m. to 10 p.m.; confirm",
+            "dec24": "usual hours 10 a.m. to 10 p.m.",
             "dec25": "open",
-            "dec25_note": "usual hours 10 a.m. to 11 p.m.; confirm"
+            "dec25_note": "usual hours 10 a.m. to 11 p.m.; confirm",
+            "dec24_check": true
           },
           {
             "id": "bull-run",
             "short": "Bull Run Festival of Lights (Centreville, VA)",
-            "dec24": "usual hours from 5:30 p.m.; confirm",
+            "dec24": "usual hours from 5:30 p.m.",
             "dec25": "open",
-            "dec25_note": "holiday hours 5:30 to 10 p.m.; confirm"
-          },
-          {
-            "id": "seasons-greenings",
-            "short": "Season's Greenings (Botanic Garden)",
-            "dec24": "10 a.m. to 5 p.m.",
-            "dec25": "closed"
+            "dec25_note": "holiday hours 5:30 to 10 p.m.; confirm",
+            "dec24_check": true
           },
           {
             "id": "frost-fair",
@@ -6020,19 +6030,29 @@
             "dec25": "closed"
           },
           {
+            "id": "building-museum-rink",
+            "short": "Great Hall Roller Rink (indoors)",
+            "dec24": "usual hours 10 a.m. to 5 p.m.",
+            "dec25": "closed",
+            "dec24_check": true
+          },
+          {
             "id": "sculpture-garden-rink",
-            "dec24": "usual hours 11 a.m. to 9 p.m.; confirm",
-            "dec25": "closed"
+            "dec24": "usual hours 11 a.m. to 9 p.m.",
+            "dec25": "closed",
+            "dec24_check": true
           },
           {
             "id": "twb-nutcracker",
             "short": "Washington Ballet Nutcracker",
             "dec24": "shows at 11 a.m. and 4 p.m.",
-            "read": "2026-12-05"
+            "read": "2026-12-05",
+            "dec24_cost": "Check price; the cheapest seats are on other days"
           },
           {
             "id": "enchant",
-            "dec24": "open, hours not posted"
+            "dec24": "open, hours not posted",
+            "dec24_check": true
           },
           {
             "id": "bass-pro-santa",
@@ -6594,11 +6614,6 @@
           "start_on": "2026-11-20",
           "end_on": "2026-12-27",
           "table_when": "Nov 20 to Dec 27",
-          "cost_low": 112,
-          "cost_high": 112,
-          "cost_from": true,
-          "cost_basis": "from $28 a ticket; price varies by date, time and demand",
-          "cost_read": "price checked Nov 11",
           "kids": [
             "Light maze billed as the world's largest",
             "Santa visit, live entertainment and caroling",
@@ -6624,9 +6639,9 @@
               "until": "2026-12-09"
             }
           ],
-          "extra": "Parking, skating and the snow slide are add-ons; we saw no prices.",
+          "extra": "Skating and the snow slide $11 to $16 each, parking $20 to $30, says Mommy Poppins (Dec 6).",
           "extra_stale": "Parking, skating and the snow slide are add-ons; we saw no prices.",
-          "cost_note": "A family offer for 2 adults and 2 juniors is listed; we saw no price for it, or the junior and infant ages.",
+          "cost_note": "Enchant's own page showed us no price, so check your date before you go.",
           "watch": [
             {
               "text": "Its page invites families for Christmas Eve but posts no hours, and doesn't mention Christmas Day.",
@@ -6642,11 +6657,19 @@
             {
               "label": "Kids Light Up The Night (free kid tickets, read Nov 18)",
               "url": "https://www.enchantchristmas.com/washington-dc/kids-light-up-the-night/"
+            },
+            {
+              "label": "Mommy Poppins DC price guide, Dec 6 (read Dec 17)",
+              "url": "https://mommypoppins.com/washington-dc-kids/christmashanukkah/christmas-attractions-in-dc-rated-whats-actually-worth-it-with"
             }
           ],
           "observed_on": "2026-12-15",
-          "price_observed_on": "2026-11-11",
-          "extra_observed_on": "2026-12-15"
+          "price_observed_on": "2026-12-17",
+          "extra_observed_on": "2026-12-17",
+          "outside_price": "from ≈ $94 for 4, per Mommy Poppins (Dec 6)",
+          "outside_first": true,
+          "outside_glance": "by date",
+          "cost_priced": "Mommy Poppins, a family guide, lists adults from $28, teens 14 to 17 from $24 and kids 3 to 13 from $19, 2 and under free (Dec 6). Busy dates cost more."
         },
         {
           "id": "mount-vernon",
@@ -6738,8 +6761,7 @@
           "start_on": "2026-11-28",
           "end_on": "2026-12-27",
           "free": false,
-          "cost_priced": "The ballet's group form lists seat prices of $61 to $180 for Friday shows and weekend matinees, $51 to $170 for Saturday evenings and Thursdays, and $49 to $159 for Sunday evenings, Tuesdays and Wednesdays, before its discount for groups of 10 or more (read Dec 5).",
-          "figure_note_priced": "no single-ticket price on Dec 5; group seat prices below",
+          "cost_priced": "Mommy Poppins, a family guide, lists $49 to $254 a ticket (Dec 6); we didn't see whether fees are included. The ballet's group form starts at $49 for Sunday evenings, Tuesdays and Wednesdays, but $61 for weekend matinees (≈ $244 for 4), before its discount for groups of 10 or more (read Dec 5).",
           "cost_note": "The ballet's site shows no single-ticket prices; its Buy Tickets link goes to Ticketmaster, so compare seats, dates and fees there.",
           "kids": [
             "About 2 hours, so best for kids who can sit that long",
@@ -6760,8 +6782,7 @@
             }
           ],
           "observed_on": "2026-11-09",
-          "price_read_on": "2026-12-05",
-          "price_observed_on": "2026-12-05",
+          "price_observed_on": "2026-12-17",
           "sources": [
             {
               "label": "Washington Ballet Nutcracker page (read Dec 5)",
@@ -6782,8 +6803,15 @@
             {
               "label": "Warner Theatre visit and policies",
               "url": "https://www.warnertheatredc.com/plan-your-visit"
+            },
+            {
+              "label": "Mommy Poppins DC price guide, Dec 6 (read Dec 17)",
+              "url": "https://mommypoppins.com/washington-dc-kids/christmashanukkah/christmas-attractions-in-dc-rated-whats-actually-worth-it-with"
             }
-          ]
+          ],
+          "outside_price": "from ≈ $196 for 4, per Mommy Poppins (Dec 6)",
+          "outside_first": true,
+          "outside_glance": "on the cheapest days"
         },
         {
           "id": "step-afrika",
@@ -6809,6 +6837,7 @@
           "cost_note": "Step Afrika!’s event page lists no regular ticket prices; tickets sell on Arena Stage’s ticket site, so compare dates, seats and fees there.",
           "kids": [
             "Billed as family-friendly, with DJ Nutcracker and his Arctic friends",
+            "80 minutes with no intermission, per TodayTix",
             {
               "text": "Earliest shows: noon on Wed Dec 16 and 23 and Tue Dec 22; 1 p.m. on Sat-Sun Dec 19-20. Other shows start at 5, 6 or 7 p.m.",
               "until": "2026-12-16"
@@ -6829,15 +6858,24 @@
             }
           ],
           "extra_label": "Before you buy",
-          "extra": "No running time, age guidance or sensory-friendly show is posted on the company’s page.",
+          "extra": "No age guidance or sensory-friendly show is posted on the company’s page.",
           "watch": "We read Step Afrika!’s own event page; Arena Stage’s show page didn’t open for us, so check its page for prices, seating and lap-child rules before you buy.",
           "observed_on": "2026-12-01",
           "sources": [
             {
               "label": "Step Afrika! event page, Arena Stage 2026 (read Dec 1)",
               "url": "https://www.stepafrika.org/events/sammhss2026/"
+            },
+            {
+              "label": "TodayTix listing (read Dec 17)",
+              "url": "https://www.todaytix.com/washington-dc/shows/48254-step-afrika-s-magical-musical-holiday-step-show"
             }
-          ]
+          ],
+          "outside_price": "from ≈ $196 for 4, per TodayTix (Dec 17)",
+          "outside_first": true,
+          "outside_glance": "for the cheapest seats",
+          "cost_priced": "TodayTix, a ticket seller, lists seats from $49 (read Dec 17); we didn't see whether fees are included.",
+          "price_observed_on": "2026-12-17"
         },
         {
           "id": "lidl-holiday-market-springfield",
@@ -6882,14 +6920,14 @@
           "start_on": "2026-12-31",
           "end_on": "2026-12-31",
           "free": false,
-          "cost_note": "Tickets are on sale, but the pages we read (Dec 11) list no 2026 price; check the ticket page before you go.",
+          "cost_note": "The fireworks are free to watch from Waterfront Park, per two local guides. The festival's own pages showed us no price.",
           "kids": [
             "Family-friendly Day Party: six stages, one ticket for all of them; kids' performers and hands-on activities (per The Zebra)",
             "Magician Mike Rose at the Little Theatre of Alexandria, shows 3 to 7:30 p.m., ticketed by showtime (per The Zebra)",
             "Our tip: the 8 p.m. fireworks suit small kids better than midnight"
           ],
           "extra": "Evening music and magic shows (The Lyceum, American Legion, Little Theatre) are ticketed separately by venue and showtime, per The Zebra.",
-          "watch": "The 2026 pages we read give no stroller, parking or transit notes, and don't say whether watching the fireworks needs a ticket.",
+          "watch": "The city lists the early fireworks at 8 p.m.; one Alexandria tourism page still says 7:30, so arrive early. We found no stroller rules. Old Town streets and parking fill up that night.",
           "observed_on": "2026-12-11",
           "sources": [
             {
@@ -6903,8 +6941,33 @@
             {
               "label": "The Zebra: tickets on sale, Dec 5 (schedule)",
               "url": "https://thezebra.org/2026/12/05/first-night-alexandria-2026-tickets-new-years-eve/"
+            },
+            {
+              "label": "City of Alexandria fireworks listing (read Dec 17)",
+              "url": "https://apps.alexandriava.gov/Calendar/Detail.aspx?si=63793"
+            },
+            {
+              "label": "Deep Arrival, Dec 5 (read Dec 17)",
+              "url": "https://deeparrival.com/news/first-night-alexandria-8-pm-midnight-fireworks-december-31-2026/"
+            },
+            {
+              "label": "Mommy Poppins listing (read Dec 17)",
+              "url": "https://mommypoppins.com/washington-dc-kids/event/events/first-night-alexandria-new-years-event"
+            },
+            {
+              "label": "The NOVA Guide, Nov 13 (read Dec 17)",
+              "url": "https://thenovaguide.com/new-years-eve-alexandria/"
+            },
+            {
+              "label": "Visit Alexandria New Year's Eve page (read Dec 17)",
+              "url": "https://visitalexandria.com/the-best-of/new-years-eve/"
             }
-          ]
+          ],
+          "outside_price": "≈ $46 for 4, per Deep Arrival (Dec 5)",
+          "outside_first": true,
+          "outside_glance": "for the Day Party; fireworks free",
+          "cost_priced": "Deep Arrival, a travel news site, gives the Day Party as $11.50 each with fees, free under 2 (Dec 5). Mommy Poppins lists $10, also free at 2 and under. Evening shows are separate tickets.",
+          "price_observed_on": "2026-12-17"
         },
         {
           "id": "washington-harbour-rink",
@@ -6998,6 +7061,56 @@
               "url": "https://www.nga.gov/press/ice-rink-2026"
             }
           ]
+        },
+        {
+          "id": "building-museum-rink",
+          "name": "Great Hall Roller Rink",
+          "place": "National Building Museum, 401 F Street NW (indoors)",
+          "dates": [
+            "Dec 17, 2026 to Jan 10, 2027; the museum opens Thursdays to Mondays, 10 a.m. to 5 p.m.",
+            {
+              "text": "Closed Dec 25.",
+              "until": "2026-12-25"
+            }
+          ],
+          "start_on": "2026-12-17",
+          "end_on": "2027-01-10",
+          "table_when": "Dec 17 to Jan 10, Thu to Mon",
+          "answer_when": "Dec 17 to Jan 10",
+          "cost_low": 74,
+          "cost_high": 74,
+          "cost_basis": "$15 adults, $12 youth, plus $5 skates each",
+          "cost_read": "price checked Dec 17",
+          "kids": [
+            "Indoors, so it works in rain or bitter cold",
+            "45-minute session; your ticket also covers the museum's exhibitions",
+            "Kids 6 and under need a chaperone on the rink; Mommy Poppins lists it for ages 3 and up"
+          ],
+          "cost_priced": "Skating alone is ≈ $54 for 4; skates are $5 each.",
+          "extra": "We saw no tax, fee or parking details.",
+          "cost_note": "The museum doesn't say what ages count as youth.",
+          "watch": [
+            "Everyone skating signs a waiver. Skate sizes vary and may run out.",
+            {
+              "text": "The page names no Christmas Eve hours.",
+              "until": "2026-12-24"
+            }
+          ],
+          "observed_on": "2026-12-17",
+          "sources": [
+            {
+              "label": "National Building Museum: roller rink",
+              "url": "https://nbm.org/great-hall-roller-rink/"
+            },
+            {
+              "label": "DowntownDC listing",
+              "url": "https://www.downtowndc.org/events/great-hall-roller-rink/"
+            },
+            {
+              "label": "Mommy Poppins listing (Dec 4 copy)",
+              "url": "https://mommypoppins.com/washington-dc-kids/event/events/great-hall-roller-rink-at-the-national-building-museum"
+            }
+          ]
         }
       ],
       "snow_links": [
@@ -7007,7 +7120,131 @@
           "a winter day out, with kids' lesson ages and lift ticket prices"
         ]
       ],
-      "answer_free_skip_highlights": true
+      "answer_free_skip_highlights": true,
+      "sort_outside": true,
+      "new_years": {
+        "until": "2026-12-31",
+        "answer": "a free noon balloon drop at The Yards, or free 8 p.m. fireworks in Old Town Alexandria",
+        "items": [
+          {
+            "name": "Noon Yards Eve",
+            "place": "The Yards, 355 Water St SE, Navy Yard",
+            "url": "https://theyardsdc.com/events/2026/11/noon-yards-eve-3/",
+            "when": "10 a.m. to 1 p.m.; balloon drop at noon",
+            "cost": "Free",
+            "note": "per Washington Parent; register online first"
+          },
+          {
+            "name": "Noon Year's Eve Bash",
+            "place": "National Building Museum, downtown (indoors)",
+            "url": "https://nbm.org/holiday-fun-is-on-a-roll-at-the-national-building-museum/",
+            "when": "10 a.m. to 1 p.m.; toast at noon",
+            "cost": "≈ $20 to $60",
+            "note": "$5 to $15 each, per About Town"
+          },
+          {
+            "name": "Noon Year's Eve at the Museum",
+            "place": "Fairfax Museum and Visitor Center, Fairfax, VA",
+            "url": "https://washington.org/event/noon-years-eve-museum",
+            "when": "11 a.m. to noon",
+            "cost": "Free",
+            "note": "registration required"
+          },
+          {
+            "name": "New Year's Eve Around the World",
+            "place": "Children's Science Center Lab, Fairfax, VA",
+            "url": "https://www.childsci.org/events-programs/special-events",
+            "when": "10 a.m., 1 p.m. or 3:30 p.m.; 2 hours each",
+            "cost": "≈ $60",
+            "note": "$15 each, under 2 free, per Washington Parent; no refunds"
+          },
+          {
+            "id": "first-night-alexandria",
+            "name": "First Night Day Party",
+            "place": "Masonic National Memorial, Alexandria, VA",
+            "when": "Noon to 5 p.m.",
+            "cost": "≈ $46",
+            "note": "$11.50 each with fees, per Deep Arrival"
+          },
+          {
+            "name": "Family New Year's party",
+            "place": "metrobar, 640 Rhode Island Ave NE",
+            "url": "https://washingtonparent.com/new-years-eve-events-kids-dmv/",
+            "when": "3 to 7 p.m.",
+            "cost": "$20",
+            "note": "per family, per Washington Parent; reserved seats extra"
+          },
+          {
+            "name": "Alexandria fireworks",
+            "place": "Waterfront Park, 1 Prince St, Old Town",
+            "url": "https://apps.alexandriava.gov/Calendar/Detail.aspx?si=63793",
+            "when": "8 p.m. and midnight",
+            "cost": "Free",
+            "note": "to watch, per two local guides"
+          }
+        ],
+        "tips": [
+          {
+            "label": "Our New Year's Eve pick for under 6",
+            "text": "Noon Yards Eve. It's free, with train rides, bounce houses and crafts, and it ends by 1 p.m. If it's too cold, the Building Museum's party is indoors and, the museum says, best for 8 and under."
+          },
+          {
+            "label": "Our New Year's Eve pick for ages 4 and 8",
+            "text": "the Day Party in Alexandria, dinner, then the 8 p.m. fireworks. About $46 in tickets for 4, and nobody waits for midnight."
+          },
+          {
+            "label": "Free in the evening",
+            "text": "the National Christmas Tree, with a light show every 30 minutes; its usual Thursday hours run to 10 p.m. ZooLights isn't on that night."
+          },
+          {
+            "label": "Book ahead",
+            "text": "sign up or buy before the day. We didn't check how many spots are left."
+          },
+          {
+            "label": "Getting to the fireworks",
+            "text": "Old Town parking fills up, so take Metro to King Street. The free trolley toward the waterfront stops at 11 p.m., per Deep Arrival."
+          }
+        ],
+        "read": "2026-12-17",
+        "sources": [
+          {
+            "label": "The Yards",
+            "url": "https://theyardsdc.com/events/2026/11/noon-yards-eve-3/"
+          },
+          {
+            "label": "National Building Museum, Nov 20",
+            "url": "https://nbm.org/holiday-fun-is-on-a-roll-at-the-national-building-museum/"
+          },
+          {
+            "label": "Destination DC (Fairfax)",
+            "url": "https://washington.org/event/noon-years-eve-museum"
+          },
+          {
+            "label": "Children's Science Center",
+            "url": "https://www.childsci.org/events-programs/special-events"
+          },
+          {
+            "label": "City of Alexandria",
+            "url": "https://apps.alexandriava.gov/Calendar/Detail.aspx?si=63793"
+          },
+          {
+            "label": "Washington Parent, updated Dec 11",
+            "url": "https://washingtonparent.com/new-years-eve-events-kids-dmv/"
+          },
+          {
+            "label": "About Town, Dec 9",
+            "url": "https://abttown.com/articles/new-years-eve-kids-dc-2026/"
+          },
+          {
+            "label": "Deep Arrival, Dec 5",
+            "url": "https://deeparrival.com/news/first-night-alexandria-8-pm-midnight-fireworks-december-31-2026/"
+          },
+          {
+            "label": "The NOVA Guide, Nov 13",
+            "url": "https://thenovaguide.com/new-years-eve-alexandria/"
+          }
+        ]
+      }
     },
     "new-york-city": {
       "place": "New York City",

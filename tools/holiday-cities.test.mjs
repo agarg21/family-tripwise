@@ -164,7 +164,11 @@ test("Washington, DC: family ranges follow their published prices and stale read
   assert.equal(o["mount-vernon"].cost_low, 2 * 58 + 36);
   assert.equal(o.meadowlark.cost_low, 4 * 19);
   assert.equal(o.meadowlark.cost_high, 4 * 24); // two NOVA Parks pages, read Dec 9: $23 (ticket page) vs $24 (event page) Dec 4-31; the range keeps the higher
-  assert.equal(o.enchant.cost_low, 4 * 28);
+  // Enchant and the Nutcracker: only a family guide's prices (Dec 6), labelled, outside the range.
+  assert.equal(o.enchant.cost_low, undefined);
+  assert.match(o.enchant.outside_price, new RegExp(`\\$${2 * 28 + 2 * 19} for 4, per Mommy Poppins`));
+  assert.match(o["twb-nutcracker"].outside_price, new RegExp(`\\$${4 * 49} for 4, per Mommy Poppins`));
+  assert.equal(o["building-museum-rink"].cost_low, 2 * 15 + 2 * 12 + 4 * 5);
   const html = holidayCityPage("washington-dc", data, "2026-11-04");
   assert.match(html, /≈ \$30 to \$152/);
   assert.match(html, /family-itinerary\/washington-dc-with-kids\.html/);
@@ -179,12 +183,11 @@ test("Washington, DC: family ranges follow their published prices and stale read
   assert.match(html, /Two NOVA Parks pages differ for Dec 4 to 31: \$23 each on the ticket page, \$24 on the event page/);
   // Bull Run prices re-read Dec 15, ZooLights/Meadowlark Dec 9, Mount Vernon Dec 10: still shown Dec 20, hidden once that read passes 30 days.
   assert.match(holidayCityPage("washington-dc", data, "2026-12-20"), /≈ \$40<small>tickets for 4, estimate; \$10 each/);
-  // Dec 9 reads, and Bull Run's Dec 15 one, are still fresh on the last night (Jan 3); Enchant's Nov 11 price stays hidden.
+  // Dec 9 reads, and Bull Run's Dec 15 one, are still fresh on the last night (Jan 3).
   const jan3 = holidayCityPage("washington-dc", data, "2027-01-03");
   assert.match(jan3, /≈ \$40<small>tickets for 4/);
   assert.equal(priceIsFresh(o["bull-run"], "2027-01-03"), true);
   assert.equal(priceIsFresh(o["bull-run"], "2027-01-15"), false);
-  assert.equal(priceIsFresh(o.enchant, "2026-12-15"), false);
   assert.equal(o["washington-harbour-rink"].cost_low, 2 * 12 + 2 * 10 + 4 * 8);
   assert.equal(o["sculpture-garden-rink"].cost_low, 2 * 15 + 2 * 12 + 4 * 7);
   for (const id of ["zoolights", "meadowlark"]) assert.equal(priceIsFresh(o[id], "2027-01-09"), false);
@@ -705,16 +708,14 @@ test("NYC Winter Lantern Festival Queens (ticket page Dec 14): $84 bundle for 4,
   assert.ok(holidayCityPage("new-york-city", undefined, "2026-11-23").includes('id="winter-lantern-festival-queens"'));
 });
 
-test("DC Nutcracker Tea Party line drops after Dec 6; group price text re-read Dec 5 shows to the close; Dec 22 time conflict line", () => {
+test("DC Nutcracker Tea Party line drops after Dec 6; labelled guide price shows to the close; Dec 22 time conflict line", () => {
   const data = holidayCitiesData();
   const card = (d) => holidayCityPage("washington-dc", data, d).split('id="twb-nutcracker"')[1].split("</article>")[0];
   assert.match(card("2026-12-06"), /Nutcracker Tea Party \(Sun Dec 6/);
   assert.doesNotMatch(card("2026-12-07"), /Tea Party \(Sun Dec 6/);
-  assert.match(card("2026-11-20"), /group seat prices below/);
-  assert.match(card("2026-11-20"), /\$61 to \$180/);
-  // Re-read Dec 5 (same group prices): the pointer and price text now show through the Dec 27 close.
-  assert.match(card("2026-12-27"), /no single-ticket price on Dec 5; group seat prices below/);
-  assert.match(card("2026-12-10"), /\$51 to \$170 for Saturday evenings and Thursdays[\s\S]*\$49 to \$159 for Sunday evenings[\s\S]*\(read Dec 5\)/);
+  assert.match(card("2026-12-27"), /From ≈ \$196<small>tickets for 4, unofficial price, per Mommy Poppins \(Dec 6\)/);
+  assert.equal(4 * 61, 244);
+  assert.match(card("2026-12-17"), /\$61 for weekend matinees \(≈ \$244 for 4\)/);
   assert.match(card("2026-12-22"), /Tue Dec 22: the show page lists 7pm but its group form lists 6pm/);
   assert.doesNotMatch(card("2026-12-23"), /Tue Dec 22: the show page/);
 });
@@ -952,7 +953,7 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(dcDay, /No Christmas Day hours posted:<\/strong> [^\n]*#enchant/);
   assert.match(dcEve, /Not on:<\/strong> [^\n]*#zoolights[^\n]*#holiday-market[^\n]*\(ends Dec 23\)/);
   assert.match(dcDay, /Not on:<\/strong> [^\n]*#zoolights/);
-  assert.match(dcEve, /#national-tree[^\n]*usual hours 10 a\.m\. to 10 p\.m\.; confirm/);
+  assert.match(dcEve, /No hours posted, so check first:[\s\S]*#national-tree[^\n]*usual hours 10 a\.m\. to 10 p\.m\./);
   assert.doesNotMatch(dcDays("2026-12-15"), /#mount-vernon/);
   // The Folger closes early on Dec 31 too; that line outlives Christmas, and no Dec 24-25 text does.
   assert.match(holidayCityPage("washington-dc", data, "2026-12-15"), /Closes at 3 p\.m\. on Dec 24 and 31; closed Dec 25\./);
@@ -1447,6 +1448,19 @@ test("New Year's Eve tables (read Dec 16): Boston and Chicago noon countdowns an
     assert.doesNotMatch(page("2027-01-01"), /new-years-eve|New Year&#39;s Eve/);
     assert.equal((page("2026-12-16").match(/href="#new-years-eve"/g) ?? []).length, 1);
   }
+});
+
+test("New Year's Eve table (read Dec 17): Washington, DC costs, leads the page from Dec 26, leaves after Dec 31", () => {
+  const section = (html) => html.match(/<section class="container page-section" aria-labelledby="new-years-eve">[^]*?<\/section>/)?.[0] ?? "";
+  const dc = (day) => holidayCityPage("washington-dc", data, day);
+  const s = section(dc("2026-12-17"));
+  assert.match(s, /Noon Yards Eve[^]*Free[^]*National Building Museum[^]*≈ \$20 to \$60[^]*Fairfax Museum[^]*Free[^]*Science Center Lab[^]*≈ \$60[^]*#first-night-alexandria[^]*≈ \$46[^]*metrobar[^]*\$20[^]*Alexandria fireworks[^]*8 p\.m\. and midnight[^]*Free/);
+  assert.deepEqual([4 * 5, 4 * 15, 4 * 11.5], [20, 60, 46]);
+  const order = (html) => html.indexOf('id="new-years-eve"') < html.indexOf('id="holiday-table-title"');
+  assert.equal(order(dc("2026-12-25")), false);
+  assert.equal(order(dc("2026-12-26")), true);
+  assert.notEqual(section(dc("2026-12-31")), "");
+  assert.doesNotMatch(dc("2027-01-01"), /id="new-years-eve"|First Night/);
 });
 
 test("St. John the Divine card: free with the donation beside it, Christmas lines leave with their day, $ text hides with its read (trend flag 12-16)", () => {
