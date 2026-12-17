@@ -1258,6 +1258,7 @@ test("G13 (12-13): the answer figure stays at 30 words or fewer on every city pa
   }
   assert.ok(checked >= 6, `only ${checked} answer figures found`);
   assert.match(holidayCityPage("chicago", data, "2026-12-13"), /estimate for the \d+ priced outings[^<]*Not counted: New Year(&#39;|')s Eve parties, outings without clear prices\./);
+  assert.doesNotMatch(orl("2027-01-01"), /Not counted: New Year/);
   // The note swaps at New Year and never goes blank while a figure shows.
   for (const day of ["2027-01-01", "2027-01-02"]) assert.match(holidayCityPage("chicago", data, day), /estimate for the \d+ priced outings[^<]*Not counted: outings with no clear price for 4\./);
   for (const slug of Object.keys(data.cities)) for (const day of ["2026-12-31", "2027-01-01", "2027-01-02"]) assert.doesNotMatch(holidayCityPage(slug, data, day), /class="holiday-answer-figure">(?:(?!<\/p>)[\s\S])*<small><\/small>/, `${slug} ${day}`);

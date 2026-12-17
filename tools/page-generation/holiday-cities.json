@@ -1433,6 +1433,11 @@
         {
           "text": "estimate; most are starting prices; tax, parking extra. Not counted: New Year's Eve, Universal and ice!",
           "from": "2026-12-31",
+          "until": "2026-12-31"
+        },
+        {
+          "text": "estimate; most are starting prices; tax, parking extra. Not counted: Universal and ice!",
+          "from": "2027-01-01",
           "until": "2027-01-03"
         },
         {
@@ -3867,7 +3872,7 @@
       "news_limit": 3,
       "new_years": {
         "until": "2026-12-31",
-        "answer": "a free noon confetti party in Kissimmee, a 7 p.m. ball drop in Lake Nona (≈ $45 for 4) and 7 p.m. fireworks at LEGOLAND (from ≈ $276)",
+        "answer": "a free noon confetti party in Kissimmee, a 7 p.m. ball drop in Lake Nona (≈ $45 for 4) and 7 p.m. fireworks at LEGOLAND (from ≈ $276)",
         "items": [
           {
             "name": "Happy Noon Year Kids' Party",
@@ -3937,7 +3942,7 @@
           },
           {
             "label": "Also free",
-            "text": "a family DJ party at the Frontyard Holiday Festival downtown. Guides disagree on the Dec 31 hours, so check first."
+            "text": "a family DJ party at the Frontyard Holiday Festival downtown, 6 to 10 p.m. per Visit Orlando's guide or 5 to 9 p.m. per Gotta Go Orlando. Check the hours first."
           },
           {
             "label": "Off this year so far",
@@ -9589,7 +9594,7 @@
       ],
       "new_years": {
         "until": "2026-12-31",
-        "answer": "noon and 2 p.m. countdowns on Staten Island (≈ $40 for 4), or a free 4 p.m. balloon drop in Brooklyn",
+        "answer": "noon and 2 p.m. countdowns on Staten Island (≈ $40 for 4), or a free 4 p.m. balloon drop in Brooklyn",
         "items": [
           {
             "id": "si-childrens-noon-year",
@@ -9603,7 +9608,7 @@
             "name": "Children's Museum ball drops",
             "place": "Children's Museum of Manhattan, Upper West Side",
             "url": "https://cmom.org/visit/",
-            "when": "Ball drops at noon or 1 p.m. (a local guide; not on the museum's page); open 10 a.m. to 4 p.m.",
+            "when": "Ball drops at noon or 1 p.m. (times from a local guide; the museum posts none); open 10 a.m. to 4 p.m.",
             "cost": "≈ $68",
             "note": "admission, $17 each online; $72 at the door; under 12 months free"
           },
@@ -9631,7 +9636,7 @@
           },
           {
             "label": "Our New Year's Eve pick for older kids",
-            "text": "the 4 p.m. balloon drop in Gowanus. It's free and over well before bedtime."
+            "text": "the 4 p.m. balloon drop in Gowanus. It's free and over well before bedtime; ask if you need to reserve."
           },
           {
             "label": "Times Square with kids",
