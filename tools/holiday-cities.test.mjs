@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { holidayCitiesData, holidayCityPage, holidayCityPath, validateHolidayCity, validateNewYears, openEvents, priceIsFresh, answerNote } from "./page-generation/holiday-city-page.mjs";
+import { holidayCitiesData, holidayCityPage, holidayCityPath, validateHolidayCity, validateChristmasDinner, validateNewYears, openEvents, priceIsFresh, answerNote } from "./page-generation/holiday-city-page.mjs";
 import { easternDate } from "./page-generation/sitemap.mjs";
 
 const data = holidayCitiesData();
@@ -91,7 +91,8 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   const dec21 = holidayCityPage("orlando", data, "2026-12-21").match(/<main[\s\S]*<\/main>/)[0];
   // Dec 16: EPCOT ($816, $204, $11.99), ice! ($107 to $165 and its ticket prices) and Universal's 3-day ticket ($297, $1,188) joined, then the
   // New Year's Eve table: Science Center $102 online / $114 at the door, Boxi Park $45 ($15 ahead, $20 at the door).
-  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$102", "$107", "$11", "$11.99", "$114", "$124", "$128", "$129", "$136", "$140", "$15", "$16", "$165", "$19.99", "$20", "$200", "$204", "$22.22", "$26.99", "$266,", "$276", "$280", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$35", "$35,", "$36.22", "$36.99", "$360", "$38", "$396", "$44", "$45", "$45,", "$46.22", "$49", "$49.99", "$5", "$51", "$516", "$55", "$69", "$69.99", "$7", "$816", "$85", "$89.99"]);
+  // Dec 17: the Christmas Day dinner table (6 places, its own test below) joined.
+  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$102", "$107", "$11", "$11.99", "$114", "$124", "$126", "$126.", "$128", "$129", "$136", "$138", "$140", "$15", "$150", "$16", "$165", "$19.99", "$20", "$200", "$202", "$204", "$22.22", "$22.50", "$230", "$240", "$26.99", "$266,", "$269", "$276", "$280", "$297", "$3", "$30", "$30.99", "$31.22", "$31.50", "$31.95", "$33", "$33.", "$35", "$35,", "$36.22", "$36.99", "$360", "$38", "$396", "$40", "$44", "$45", "$45,", "$46.22", "$46.50", "$49", "$49.99", "$5", "$51", "$516", "$55", "$68.95", "$69", "$69.99", "$7", "$80", "$816", "$85", "$89.99"]);
   // Wekiva Island: the admission fee has no stated unit, so it stays in Ticket details and the figure says Check live.
   const wek = holidayCityPage("orlando", data, "2026-11-26");
   assert.match(wek, /\$5 admission fee but doesn&#39;t say if it is per person or per car/);
@@ -1641,4 +1642,18 @@ test("DC rare dinosaur skull (read Dec 17): free outing, plan lines and news dro
   assert.match(dc("2026-12-27"), /If it rains: the free <a href="#ankylosaurus-skull">/);
   assert.doesNotMatch(dc("2026-12-27"), /Café closes at 3 p\.m\./);
   assert.doesNotMatch(dc("2027-01-04"), /ankylosaurus/i);
+});
+
+test("Orlando Christmas Day dinner (read Dec 17): six posted prices add up for 4, lowest first, leaves after Dec 25", () => {
+  const city = data.cities.orlando;
+  const section = (day) => holidayCityPage("orlando", data, day).match(/<section class="container page-section" aria-labelledby="christmas-dinner">[^]*?<\/section>/)?.[0] ?? "";
+  const family = (adult, child) => Math.round(2 * adult + 2 * child);
+  assert.deepEqual(city.christmas_dinner.items.map((it) => it.cost), [family(31.5, 31.5), family(46.5, 22.5), family(55, 20), family(68.95, 31.95), family(85, 30), family(80, 40)]);
+  assert.equal(Math.round((2 * 68.95 + 2 * 31.95) * 1.335), 269); // 6.5% tax + 27% service
+  assert.match(section("2026-12-17"), /Harry&#39;s Poolside brunch[^]*≈ \$126[^]*≈ \$240/);
+  assert.match(holidayCityPage("orlando", data, "2026-12-25"), /href="#christmas-dinner"[^]*id="christmas-dinner"/);
+  assert.doesNotMatch(holidayCityPage("orlando", data, "2026-12-26"), /christmas-dinner|Eat out Christmas Day/);
+  assert.deepEqual(validateChristmasDinner(city), []);
+  const b = city.christmas_dinner;
+  assert.match(validateChristmasDinner({ ...city, christmas_dinner: { ...b, until: "2026-12-26", read: "2026-09-01", items: [{ ...b.items[5], url: "https://example.com/" }, { ...b.items[0], note: "" }] } }).join("\n"), /ISO Dec 25[^]*price-age limit[^]*one of the sources[^]*needs name[^]*lowest cost first/);
 });

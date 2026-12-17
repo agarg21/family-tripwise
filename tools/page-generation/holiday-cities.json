@@ -4191,6 +4191,100 @@
             "url": "https://www.visitorlando.com/blog/post/new-years-orlando/"
           }
         ]
+      },
+      "christmas_dinner": {
+        "until": "2026-12-25",
+        "read": "2026-12-17",
+        "items": [
+          {
+            "name": "Harry's Poolside brunch",
+            "url": "https://www.rosencentre.com/christmas/",
+            "place": "Rosen Centre, International Drive",
+            "when": "11 a.m. to 5 p.m.",
+            "cost": 126,
+            "note": "$31.50 each if all 4 have the brunch. There is a kids' menu, prices not posted"
+          },
+          {
+            "name": "Raglan Road set menu",
+            "url": "https://chipandco.com/raglan-road-holiday-menu-brings-an-irish-christmas-to-disney-springs-665472/",
+            "place": "Irish pub, Disney Springs; no park ticket needed",
+            "when": "From noon",
+            "cost": 138,
+            "note": "$46.50 adult, $22.50 child, per Visit Orlando and Chip and Company; kids' age limit not posted"
+          },
+          {
+            "name": "Latitude & Longitude buffet",
+            "url": "https://www.visitorlando.com/blog/post/christmas-dining-orlando",
+            "place": "Orlando World Center Marriott",
+            "when": "11 a.m. to 2 p.m.",
+            "cost": 150,
+            "note": "$55 adult, $20 ages 4 to 12, per Visit Orlando; the hotel's own page gives no price"
+          },
+          {
+            "name": "Rosen Plaza buffet",
+            "url": "https://www.rosenplaza.com/christmas/",
+            "place": "International Drive",
+            "when": "11:30 a.m. to 3:30 p.m.",
+            "cost": 202,
+            "note": "≈ $269 with the posted 6.5% tax and 27% service. $68.95 adult, $31.95 ages 4 to 11"
+          },
+          {
+            "name": "Caribe Royale buffet",
+            "url": "https://www.cariberoyale.com/holiday-dining",
+            "place": "World Center Drive, near Disney",
+            "when": "1 to 8 p.m.",
+            "cost": 230,
+            "note": "$85 adult, $30 ages 4 to 10; tax and 18% service are added"
+          },
+          {
+            "name": "The Kitchen brunch",
+            "url": "https://www.visitorlando.com/blog/post/christmas-dining-orlando",
+            "place": "Hard Rock Hotel, Universal",
+            "when": "7 a.m. to 2 p.m.",
+            "cost": 240,
+            "note": "$80 adult, $40 ages 3 to 9, per Visit Orlando"
+          }
+        ],
+        "tips": [
+          {
+            "label": "For picky eaters",
+            "text": "Rosen Plaza lists a kids' buffet with chicken tenders, mini corn dogs, and mac and cheese. Ages 3 and under eat free. Self-parking is free too."
+          },
+          {
+            "label": "Lowest cost",
+            "text": "Harry's Poolside, with free self-parking. You must reserve, at 407‑996‑3970. Ask for the kids' menu prices, since they may bring it under $126."
+          },
+          {
+            "label": "No reservation yet?",
+            "text": "News 6 lists P.F. Chang's, Red Lobster and Texas de Brazil among chains with places open that day. Call your location for hours."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Rosen Centre",
+            "url": "https://www.rosencentre.com/christmas/"
+          },
+          {
+            "label": "Rosen Plaza",
+            "url": "https://www.rosenplaza.com/christmas/"
+          },
+          {
+            "label": "Caribe Royale",
+            "url": "https://www.cariberoyale.com/holiday-dining"
+          },
+          {
+            "label": "Visit Orlando, the tourism board (updated Dec 15)",
+            "url": "https://www.visitorlando.com/blog/post/christmas-dining-orlando"
+          },
+          {
+            "label": "Chip and Company (Raglan Road)",
+            "url": "https://chipandco.com/raglan-road-holiday-menu-brings-an-irish-christmas-to-disney-springs-665472/"
+          },
+          {
+            "label": "News 6 (chains)",
+            "url": "https://www.clickorlando.com/news/local/2026/12/17/heres-where-to-eat-on-christmas-day-in-central-florida/"
+          }
+        ]
       }
     },
     "san-antonio": {
