@@ -106,7 +106,7 @@ const days = [
       ["Morning", "Our routing suggestion for younger children: Boston Children's Museum from 9 a.m. (closed Tuesdays; 10 a.m. on the first Saturday of the month). Our routing suggestion for older children: New England Aquarium at your timed entry."],
       ["Lunch", "At the Aquarium, own food is eaten at the outdoor picnic tables. The Children's Museum visit page does not state its lunch rules."],
       ["Rest block", "Long rest. The Children's Museum page does not state a re-entry rule, so finish there before the break; the Aquarium lets you leave and come back in."],
-      ["Late afternoon (optional)", "If you started at the Aquarium, the afternoon can return there before its 5 p.m. weekday closing (6 p.m. weekends)."]
+      ["Late afternoon (optional)", "If you started at the Aquarium, the afternoon can return there before it closes (usually 5 p.m. weekdays, 6 p.m. weekends)."]
     ]
   },
   {
@@ -167,11 +167,11 @@ function bostonItineraryPageBody() {
       <section id="boston-itinerary-answer" class="container answer-box" aria-label="Short answer">
         <p><strong>The plan:</strong> Day 1 Museum of Science, Day 2 Children's Museum (younger children) or the Aquarium, Day 3 USS Constitution.</p>
         <p><strong>Main catch:</strong> the Children's Museum is closed Tuesdays and the ship opens Wednesday–Sunday only; leave strollers behind for the ship and, the Aquarium advises, its exhibits.</p>
-        <p><strong>Cost:</strong> Museum of Science $33 adult / $28 age 3–11; Children's Museum $24 from age 1; the ship is free. Aquarium prices: check its ticket site.</p>
+        <p><strong>Cost, 2 adults and kids 4 and 8:</strong> Museum of Science ≈ $122 ($33 adult / $28 age 3–11), Children's Museum ≈ $96 ($24 each from age 1), the ship free. Aquarium prices: check its ticket site.</p>
       </section>
 ${heroPhotoSection("boston-museum-of-science-t-rex")}
 ${renderBostonHolidayHours()}      <section class="container trust-panel" aria-label="Review status">
-        <p><strong>Venue facts checked:</strong> ${checkedLabel}, on each venue's official page and, for the Museum of Science and Aquarium, their visitor FAQs (linked on every card).</p>
+        <p><strong>Venue facts checked:</strong> ${checkedLabel}, on each venue's official page and, for the Museum of Science and Aquarium, their visitor FAQs (linked on every card). Aquarium hours: December 17.</p>
         <p>Day shapes and rest blocks are Family Tripwise planning estimates. We have not tested walking times, stroller routes or queues. Check hours and tickets for your dates.</p>
       </section>
       <section class="container page-section">

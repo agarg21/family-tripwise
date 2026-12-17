@@ -30,17 +30,19 @@ test("San Antonio closures drop by day and the undated Witte notice is never sta
   assert.equal(antonio("2026-12-26", "The DoSeum").closed, "Closed Tue Dec 29 and Dec 31.");
   assert.match(antonio("2026-12-23", "The DoSeum").note, /Closes at 4 on Dec 23/);
   assert.doesNotMatch(antonio("2026-12-24", "The DoSeum").note, /Dec 23/);
-  assert.equal(antonio("2026-12-17", "Witte Museum").closed, "Closed Dec 24, Dec 25 and Jan 1.");
-  assert.match(antonio("2026-12-17", "Witte Museum").note, /closed Dec 22 to 25, with no year/);
-  assert.doesNotMatch(antonio("2026-12-26", "Witte Museum").note, /Dec 22/);
-  assert.match(renderSanAntonioHolidayHours("2026-12-22"), /Tue Dec 22:/);
+  assert.equal(antonio("2026-12-17", "Witte Museum").closed, "Closed Dec 24, Dec 25 and Jan 1. May also close Dec 22 and 23: its notice shows no year, so call first.");
+  assert.doesNotMatch(antonio("2026-12-24", "Witte Museum").closed, /May also|Dec 2[23]/);
+  assert.match(renderSanAntonioHolidayHours("2026-12-22"), /Tue Dec 22:[\s\S]*Thu Dec 24:/);
+  assert.doesNotMatch(renderSanAntonioHolidayHours("2026-12-25"), /Thu Dec 24:/);
+  assert.match(renderBostonHolidayHours("2026-12-23"), /<strong>Tue Dec 29:/);
+  assert.doesNotMatch(renderBostonHolidayHours("2026-12-30"), /Dec 29/);
   assert.doesNotMatch(renderSanAntonioHolidayHours("2026-12-23"), /Tue Dec 22/);
 });
 
 test("San Antonio page wording follows the closures and returns to normal", () => {
   assert.equal(sanAntonioHolidayWording("2026-12-17").doseumAlso, " It's also closed Dec 24, 25 and 31.");
   assert.equal(sanAntonioHolidayWording("2026-12-26").doseumTable, "closed Tuesdays; also closed Dec 31");
-  assert.match(sanAntonioHolidayWording("2026-12-25").backup, /with no year/);
+  assert.match(sanAntonioHolidayWording("2026-12-25").backup, /may be closed too/);
   assert.equal(sanAntonioHolidayWording("2026-12-26").backup, "If that doesn't work, use the zoo or Witte (check their hours).");
   assert.doesNotMatch(Object.values(sanAntonioHolidayWording("2027-01-04")).join(" "), /Dec /);
 });
