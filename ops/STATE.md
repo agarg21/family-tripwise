@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-16 transactions=19
-run: none
+run: {id: 2026-12-17T00:04Z, started_at: 2026-12-17T00:04Z}
 last_public_release: 5bb23944 12-16 NYC Christmas + This week: St. John the Divine free entry; before: 87d6b1f8 Chicago Christmas Eve/Day cards
 active: none
 
