@@ -1420,6 +1420,7 @@ test("New York's answer box folds the skating line into Free once it would pass 
     assert.match(box(day), /#bryant-park-rink/, day);
   }
   assert.match(box("2026-12-18"), /Bryant Park ice rink<\/a> with your own skates; \d+ more below<\/li>/);
+  assert.match(box("2026-12-18"), /Hudson Yards<\/a> \(weekdays\);/);
   const words = box("2026-12-18").match(/<strong>Free:<\/strong>[\s\S]*?<\/li>/)[0].replace(/<[^>]+>/g, "").split(/\s+/).length;
   assert.ok(words <= 32, `${words} words`);
 });

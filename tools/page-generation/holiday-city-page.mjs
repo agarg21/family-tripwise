@@ -431,10 +431,10 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
     : (paidMode ? "Dates, what's free and ticket costs for 2 adults and 2 kids." : "Dates and what's free. Check each organizer's page for current ticket prices.");
   const shownHighlights = new Set(city.answer_free_skip_highlights ? (city.highlights ?? []).filter((h) => highlightOn(h, today)).map((h) => h.id) : []);
   const freeList = free.filter((ev) => !shownHighlights.has(ev.id));
-  // Past 4 bullets (design system) "free with your own skates" joins the Free line, which then names outings only: the table has their dates.
+  // Past 4 bullets (design system) "free with your own skates" joins the Free line, which then names outings only (answer_tag: a must-know limit, e.g. weekdays): the table has their dates.
   const answerBullets = (city.highlights ?? []).filter((h) => byId(h.id) && highlightOn(h, today)).length + (newYearsOn(city, today) ? 1 : 0) + (freeList.length + freeEntry.length ? 1 : 0) + freeWith.length;
   const foldFreeWith = freeWith.length > 0 && freeList.length + freeEntry.length > 0 && answerBullets > 4;
-  const freeParts = [...freeList.map((ev) => foldFreeWith ? link(ev) : `${link(ev)}, ${e(dated(ev.answer_when ?? ev.table_when, today)) || nb(short(ev.start_on))}`), ...freeEntry.map((ev) => `${link(ev)} entry`)];
+  const freeParts = [...freeList.map((ev) => foldFreeWith ? `${link(ev)}${ev.answer_tag ? ` (${e(ev.answer_tag)})` : ""}` : `${link(ev)}, ${e(dated(ev.answer_when ?? ev.table_when, today)) || nb(short(ev.start_on))}`), ...freeEntry.map((ev) => `${link(ev)} entry`)];
   const freeShown = city.answer_free_limit ? freeParts.slice(0, city.answer_free_limit) : freeParts;
   const freeNamed = [...freeShown, ...(foldFreeWith ? freeWith.map((ev) => `${link(ev)} ${e(ev.free_with.replace(/^Free /, ""))}`) : [])];
   const freeSummary = `${freeNamed.join("; ")}${freeParts.length > freeShown.length ? `; ${freeParts.length - freeShown.length} more below` : ""}`;

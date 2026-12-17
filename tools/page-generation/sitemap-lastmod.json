@@ -3,7 +3,7 @@
   "pages": {
     "index.html": {
       "sha256": "573ef0a33aaa7f22360ce5ffc72257a301754e7360bfc6aaebfd993044dbf31b",
-      "lastmod": "2026-12-16"
+      "lastmod": "2026-12-10"
     },
     "about.html": {
       "sha256": "1abd2b04020353945b351079828a5104c4e11fb9393e11bdf36269ae16f21e18",
@@ -102,7 +102,7 @@
       "lastmod": "2026-12-16"
     },
     "holidays/new-york-city-christmas-with-kids.html": {
-      "sha256": "6d0df265fe23f4fd5566c69cd89be3643e19953735a5d31fa636eafae7f96320",
+      "sha256": "8de05745a10f7663251cb33fb4aefbf97676f58a73efd461e5d5a3e71333ff5e",
       "lastmod": "2026-12-16"
     },
     "holidays/chicago-christmas-with-kids.html": {
