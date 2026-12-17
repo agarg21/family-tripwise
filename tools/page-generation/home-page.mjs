@@ -46,7 +46,7 @@ const HOTEL_SHORT = {
 const LISTS_FEE = new Set(["The New Yorker Hotel", "Excalibur Hotel & Casino", "Holiday Inn Resort Orlando Suites - Waterpark by IHG", "Bahia Resort Hotel", "Embassy Suites by Hilton San Antonio Riverwalk Downtown"]);
 // What the figure is when it is not a plain hotel room, or why a city has none.
 const PRICE_KIND = { "Cancun": "all-inclusive, 2 nights", "Puerto Vallarta": "resort, 2 nights" };
-const PRICE_NOTE = { "Puerto Vallarta": "Ask if meals are included." };
+const PRICE_NOTE = { "Residence Inn by Marriott Boston Downtown/South End": "Ask which suite sleeps 4.", "Puerto Vallarta": "Ask if meals are included." };
 const NO_PRICE = { "London": "Priced for a family of 6: totals are in the guide." };
 
 // Each city's lowest both-nights total for 2 adults and kids 5 and 8 across every page we link from its card.
@@ -88,7 +88,7 @@ function cityCard(d, hotel, anyPrice) {
   const guides = d.guides.filter(([path]) => !path.startsWith("ski/"));
   return `          <article class="home-city" id="${citySlug(d.name)}">
             <h3>${e(cityLabel(d))}</h3>${price ? `
-            <p class="home-price"><strong>≈ ${usd(price.total)}</strong> ${PRICE_KIND[d.name] ?? "hotel, 2 nights"} <span><a href="./${price.page}${price.anchor ? `#${price.anchor}` : ""}">${e(HOTEL_SHORT[price.title] ?? price.hotel)}</a>, ${hotel.priced > 1 ? `lowest of ${hotel.priced} priced` : "the only one priced"}.${LISTS_FEE.has(price.title) ? " Lists a nightly fee too." : ""}${PRICE_NOTE[d.name] ? ` ${PRICE_NOTE[d.name]}` : ""}</span></p>` : anyPrice && NO_PRICE[d.name] ? `
+            <p class="home-price"><strong>≈ ${usd(price.total)}</strong> ${PRICE_KIND[d.name] ?? "hotel, 2 nights"} <span><a href="./${price.page}${price.anchor ? `#${price.anchor}` : ""}">${e(HOTEL_SHORT[price.title] ?? price.hotel)}</a>, ${hotel.priced > 1 ? `lowest of ${hotel.priced}` : "the only one priced"}.${LISTS_FEE.has(price.title) ? " Lists a nightly fee too." : ""}${PRICE_NOTE[price.title] ?? PRICE_NOTE[d.name] ? ` ${PRICE_NOTE[price.title] ?? PRICE_NOTE[d.name]}` : ""}</span></p>` : anyPrice && NO_PRICE[d.name] ? `
             <p class="home-price"><span>${e(NO_PRICE[d.name])}</span></p>` : ""}
             <p>${e(CITY_LINES[d.name])}</p>
             <ul class="home-links" role="list">${guides.map(([path, label]) => `<li><a href="./${path}">${e(guideLabel(path, label))}</a></li>`).join("")}</ul>
@@ -128,19 +128,19 @@ export function homePage(today = studyToday()) {
         <div class="container">
           <p class="eyebrow">Free family travel guides</p>
           <h1>Plan better trips with kids</h1>
-          <p>Family hotels in ${cities().length} cities, plus things to do and day plans in most. Prices are for a family of 4.</p>
+          <p>Family hotels in ${cities().length} cities, plus things to do and day plans in most. Most prices are for a family of 4.</p>
           <nav class="home-chips" aria-label="Pick a city">${cities().map((d) => chip(`#${citySlug(d.name)}`, cityLabel(d))).join("")}</nav>
           <p class="home-now-line"><strong>Right now:</strong> ${christmas ? `<a href="#christmas">Christmas with kids</a> · ` : ""}<a href="./this-week/">This week's events</a> · <a href="./deals/">Deals</a> · <a href="./ski/">Ski reports</a></p>
         </div>
       </section>
       <section class="container page-section" id="destinations" aria-labelledby="home-cities-title">
         <h2 id="home-cities-title">Pick your city</h2>${seen.length ? `
-        <p class="home-basis">Lowest 2-night total we saw for 2 adults and kids 5 and 8, ${e(STUDY_SETS.weekend.label)}. Google Hotels estimates, not quotes, seen ${monthDay(seen[0])}${seen.at(-1) !== seen[0] ? ` to ${monthDay(seen.at(-1))}` : ""}, ${seen.at(-1).slice(0, 4)}; taxes, resort fees and parking may be extra.</p>` : ""}
+        <p class="home-basis">Lowest 2-night total of the hotels we priced for 2 adults and kids 5 and 8, ${e(STUDY_SETS.weekend.label)}. Google Hotels estimates, not quotes, seen ${monthDay(seen[0])}${seen.at(-1) !== seen[0] ? ` to ${monthDay(seen.at(-1))}` : ""}, ${seen.at(-1).slice(0, 4)}; taxes, resort fees and parking may be extra.</p>` : ""}
         <div class="home-grid">
 ${cities().map((d) => cityCard(d, hotelFor(d), seen.length > 0)).join("\n")}${cheapest.length === 3 ? `
           <aside class="home-city home-unsure" aria-labelledby="home-unsure-title">
             <h3 id="home-unsure-title">Not sure where yet?</h3>
-            <p>Lowest hotel prices above, before any hotel fees:</p>
+            <p>Lowest hotel prices above (hotel fees may be extra):</p>
             <ul>${cheapest.map((h) => `<li><a href="#${citySlug(h.name)}">${e(cityLabel(destinations.find((d) => d.name === h.name)))}</a> ≈ ${usd(h.lowest.total)}</li>`).join("")}</ul>
             <p>Flights, food and parking not included.</p>
           </aside>` : ""}
