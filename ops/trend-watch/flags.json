@@ -2,40 +2,6 @@
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
   "flags": [
     {
-      "id": "t-c8a35ce051",
-      "city": "Orlando",
-      "title": "Magic's Star Tree holiday party is set for December 18 at Kia Center",
-      "links": [
-        {
-          "outlet": "WFTV 9 (local news)",
-          "url": "https://www.wftv.com/news/local/magics-star-tree-holiday-party-is-set-december-18-kia-center/OUZKOLAZXJFKRJRWGRL5VW5TNU/",
-          "published": "2026-12-17T19:29Z"
-        }
-      ],
-      "first_seen": "2026-12-17T20:04Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "topic:holiday"
-        ],
-        "novelty": [
-          "announced",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:december 18",
-          "place:kia center"
-        ]
-      },
-      "matched_terms": [
-        "holiday",
-        "announced"
-      ],
-      "score": 8,
-      "priority": "normal"
-    },
-    {
       "id": "t-52008e177a",
       "city": "New York City",
       "title": "Central Park's Wollman Rink is trying to host the world's largest ice skating lesson next month, and joining is free",
