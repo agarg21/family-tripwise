@@ -1594,3 +1594,33 @@ test("Orlando, San Diego and Chicago keep an open under-6 pick to Jan 3, and pic
     assert.match(cards[1], new RegExp(`<li><strong>Our pick for under 6:</strong> <a href="#${day}"`));
   }
 });
+
+test("New York, DC, Boston, San Antonio and Las Vegas name a plan for this weekend and for Dec 26 to 30 (Dec 17)", () => {
+  const data = holidayCitiesData();
+  const line = (slug, d, label) => holidayCityPage(slug, data, d).replaceAll("\u00a0", " ").replaceAll("&nbsp;", " ").match(new RegExp(`<li><strong>${label}:</strong>[^\n]*?</li>`))?.[0] ?? "";
+  for (const slug of ["new-york-city", "washington-dc", "boston", "san-antonio", "las-vegas"]) {
+    const events = Object.fromEntries(data.cities[slug].events.map((ev) => [ev.id, ev]));
+    for (const [label, days, gone] of [["This weekend, Dec 18 to 20", ["2026-12-17", "2026-12-18", "2026-12-19"], "2026-12-20"], ["Sunday, Dec 20", ["2026-12-20"], "2026-12-21"], ["Dec 26 to 30", ["2026-12-17", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30"], "2026-12-31"]]) {
+      for (const d of days) {
+        const li = line(slug, d, label);
+        assert.ok(li, `${slug} ${d}: ${label}`);
+        assert.doesNotMatch(li, /\{(cost|link)|check live for prices/, `${slug} ${d}`);
+        // Every outing the line links to is still on that day.
+        for (const [, id] of li.matchAll(/href="#([^"]+)"/g)) assert.ok(events[id].end_on >= d, `${slug} ${d}: ${id} is over`);
+      }
+      assert.equal(line(slug, gone, label), "", `${slug}: ${label} drops`);
+    }
+    const sat = line(slug, "2026-12-19", "This weekend, Dec 18 to 20"), sun = line(slug, "2026-12-20", "Sunday, Dec 20");
+    assert.doesNotMatch(sat, /\bFri\b/, `${slug}: Friday is over on Saturday`);
+    assert.doesNotMatch(sun, /\b(Fri|Sat)\b/, `${slug}: Saturday is over on Sunday`);
+  }
+  assert.match(line("washington-dc", "2026-12-28", "Dec 26 to 30"), /building-museum-rink/);
+  assert.doesNotMatch(line("washington-dc", "2026-12-29", "Dec 26 to 30"), /building-museum-rink/); // closed Tuesdays and Wednesdays
+  assert.doesNotMatch(line("new-york-city", "2026-12-28", "Dec 26 to 30"), /1930s subway/); // last Sunday ride Dec 27
+  assert.doesNotMatch(line("boston", "2026-12-28", "Dec 26 to 30"), /snowport/);
+  assert.match(line("las-vegas", "2026-12-26", "Dec 26 to 30"), /Both: ≈ \$54 for 4/);
+  // New York keeps a free line after Santaland and the Santa visits end; not on Dec 25, when the cathedral's hours aren't confirmed.
+  assert.match(line("new-york-city", "2026-12-24", "Keeping tickets at zero"), /macys-santaland/);
+  assert.equal(line("new-york-city", "2026-12-25", "Keeping tickets at zero"), "");
+  assert.match(line("new-york-city", "2026-12-26", "Keeping tickets at zero"), /st-john-divine/);
+});

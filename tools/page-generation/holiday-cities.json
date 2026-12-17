@@ -4315,6 +4315,45 @@
       ],
       "picks": [
         {
+          "label": "This weekend, Dec 18 to 20",
+          "ids": [
+            "downtown-free-holidays",
+            "alamo-saturdays"
+          ],
+          "why": [
+            "All free, all downtown.",
+            {
+              "text": "Fri: a concert at Arneson River Theatre, 6 to 8 p.m.",
+              "until": "2026-12-18"
+            },
+            "Sat: photos with Holiday Elves at Market Square, noon to 3 p.m., then a Muppet movie at the Alamo, 6 to 8 p.m.",
+            "Sun: Santa photos at Market Square, noon to 2 p.m."
+          ],
+          "from": "2026-12-17",
+          "until": "2026-12-19"
+        },
+        {
+          "label": "Sunday, Dec 20",
+          "ids": [
+            "downtown-free-holidays",
+            "river-lights"
+          ],
+          "why": "Both free, downtown: Santa photos at Market Square, noon to 2 p.m., and the river lights after dark.",
+          "from": "2026-12-20",
+          "until": "2026-12-20"
+        },
+        {
+          "label": "Dec 26 to 30",
+          "ids": [
+            "zoo-lights",
+            "river-lights"
+          ],
+          "why": [
+            "See the animals in the afternoon and stay for the lights at sundown on the same zoo ticket, {cost:zoo-lights}. Or skip tickets: the River Walk lights are free every night."
+          ],
+          "until": "2026-12-30"
+        },
+        {
           "label": "Kids under 6",
           "ids": [
             "river-lights"
@@ -6053,6 +6092,29 @@
       ],
       "picks": [
         {
+          "label": "This weekend, Dec 18 to 20",
+          "ids": [
+            "seasons-greenings",
+            "mount-vernon"
+          ],
+          "why": [
+            "Free garden trains, 10 a.m. to 5 p.m. each day.",
+            "The big night out is Mount Vernon, Sat and Sun only, 5:30 to 8:30 p.m.: a lit maze, a camel and fireworks, {cost:mount-vernon}."
+          ],
+          "from": "2026-12-17",
+          "until": "2026-12-19"
+        },
+        {
+          "label": "Sunday, Dec 20",
+          "ids": [
+            "seasons-greenings",
+            "mount-vernon"
+          ],
+          "why": "Free garden trains, 10 a.m. to 5 p.m. Tonight is Mount Vernon's last, 5:30 to 8:30 p.m.: a lit maze, a camel and fireworks, {cost:mount-vernon}.",
+          "from": "2026-12-20",
+          "until": "2026-12-20"
+        },
+        {
           "label": "Christmas Eve, Thu Dec 24",
           "ids": [
             "frost-fair",
@@ -6071,6 +6133,21 @@
           "why": "Skate from 1 p.m., then see the tree lit after dark, free.",
           "from": "2026-12-15",
           "until": "2026-12-25"
+        },
+        {
+          "label": "Dec 26 to 30",
+          "ids": [
+            "seasons-greenings",
+            "zoolights"
+          ],
+          "why": [
+            "Free outdoor trains by day, then zoo lanterns from 5 p.m., {cost:zoolights}; buy ahead. They're in different parts of the city, so allow travel time.",
+            {
+              "text": "If it rains, Sat to Mon: {link:building-museum-rink|indoor roller skating}, {cost:building-museum-rink} with skates.",
+              "until": "2026-12-28"
+            }
+          ],
+          "until": "2026-12-30"
         },
         {
           "label": "Kids under 6",
@@ -6128,13 +6205,6 @@
             "bull-run"
           ],
           "why": "A light drive that still works if a child falls asleep."
-        },
-        {
-          "label": "One big night",
-          "ids": [
-            "mount-vernon"
-          ],
-          "why": "Two nights only, with a lit maze, a camel and fireworks."
         }
       ],
       "christmas_days": {
@@ -7765,6 +7835,33 @@
       ],
       "picks": [
         {
+          "label": "This weekend, Dec 18 to 20",
+          "ids": [
+            "winter-waterway-market",
+            "holiday-nostalgia-train"
+          ],
+          "why": [
+            {
+              "text": "Fri: free Santa photos at {link:hudson-yards-santa|Hudson Yards}, 5 to 8 p.m.",
+              "until": "2026-12-18"
+            },
+            "Sat and Sun: free Santa visits at the Midtown ferry terminal, 4 to 6 p.m.",
+            "Sun only: ride 1930s subway cars for the fare, 10 a.m. to 5 p.m."
+          ],
+          "from": "2026-12-17",
+          "until": "2026-12-19"
+        },
+        {
+          "label": "Sunday, Dec 20",
+          "ids": [
+            "winter-waterway-market",
+            "holiday-nostalgia-train"
+          ],
+          "why": "Free Santa visits at the Midtown ferry terminal, 4 to 6 p.m. Earlier, ride 1930s subway cars for the fare, 10 a.m. to 5 p.m.",
+          "from": "2026-12-20",
+          "until": "2026-12-20"
+        },
+        {
           "label": "This weekend, Sat Nov 21 to Sun Nov 22",
           "ids": [
             "bfpl-nutcracker",
@@ -7801,6 +7898,21 @@
           "until": "2026-11-29"
         },
         {
+          "label": "Dec 26 to 30",
+          "ids": [
+            "grand-central-train-show",
+            "rockefeller-tree"
+          ],
+          "why": [
+            "Free model trains by day (no strollers in the gallery), then the big tree, no ticket listed. Both are in Midtown.",
+            {
+              "text": "Sun Dec 27 is the last day for {link:holiday-nostalgia-train|1930s subway cars}, 10 a.m. to 5 p.m., for the fare.",
+              "until": "2026-12-27"
+            }
+          ],
+          "until": "2026-12-30"
+        },
+        {
           "label": "Kids under 6",
           "ids": [
             "nybg-train-show",
@@ -7830,11 +7942,20 @@
           "ids": [
             "dyker-heights-lights",
             "rockefeller-tree",
-            "bryant-park-rink",
-            "hudson-yards-santa",
             "macys-santaland"
           ],
-          "why": "Dyker Heights is free to walk. No ticket is listed for the tree. The rink is free only with your own skates. Hudson Yards Santa photos are free, weekdays 5-8 p.m. Santaland reservations are free; photos cost extra. Book a week ahead."
+          "why": "Walk the lit streets of Dyker Heights, see the tree (no ticket listed), and reserve a free Santaland visit up to 7 days ahead; its photos cost extra.",
+          "until": "2026-12-24"
+        },
+        {
+          "label": "Keeping tickets at zero",
+          "ids": [
+            "dyker-heights-lights",
+            "st-john-divine",
+            "bryant-park-rink"
+          ],
+          "why": "The lit streets and the cathedral are free to enter. Skating is free only with your own skates and a reserved ticket.",
+          "from": "2026-12-26"
         },
         {
           "label": "Cold or wet day",
@@ -12280,6 +12401,48 @@
       ],
       "picks": [
         {
+          "label": "This weekend, Dec 18 to 20",
+          "ids": [
+            "enchanted-village",
+            "la-salette"
+          ],
+          "why": [
+            "Both free, in two towns south of the city: the indoor village by day, then the lights, 5 to 9 p.m. Photos and rides cost extra.",
+            "In Boston: {link:pru-santa|Santa at the Prudential Center}, Sat noon to 6 p.m., photo packages from $35."
+          ],
+          "from": "2026-12-17",
+          "until": "2026-12-19"
+        },
+        {
+          "label": "Sunday, Dec 20",
+          "ids": [
+            "enchanted-village",
+            "la-salette"
+          ],
+          "why": "Both free, in two towns south of the city: the indoor village from 11 a.m. to 6 p.m., then the lights, 5 to 9 p.m. Photos and rides cost extra.",
+          "from": "2026-12-20",
+          "until": "2026-12-20"
+        },
+        {
+          "label": "Dec 26 to 30",
+          "ids": [
+            "enchanted-village",
+            "la-salette"
+          ],
+          "why": [
+            "Both free, in two towns south of the city: the indoor village by day, then the lights, 5 to 9 p.m.",
+            {
+              "text": "In Boston: {link:snowport|the Snowport market}, free to enter, to Sun Dec 27; {link:comm-ave-lights|Commonwealth Avenue's lit trees} after that.",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "In Boston: {link:comm-ave-lights|Commonwealth Avenue's lit trees}, a free walk.",
+              "from": "2026-12-28"
+            }
+          ],
+          "until": "2026-12-30"
+        },
+        {
           "label": "Kids under 6",
           "ids": [
             "tree-arrival"
@@ -13479,6 +13642,47 @@
       "hero_alt": "A tall lit Christmas tree with red and gold ornaments under giant hanging bells in the Bellagio Conservatory, with visitors below",
       "hero_place": "The free Bellagio Conservatory display in December 2012, an older photo. This year's scenes are different.",
       "picks": [
+        {
+          "label": "This weekend, Dec 18 to 20",
+          "ids": [
+            "silverton-santa",
+            "summerlin-parade"
+          ],
+          "why": [
+            "Free: Santa swims in the aquarium Sat and Sun, noon to 1 and 2 to 3 p.m.",
+            {
+              "text": "The parade is Fri and Sat at 6 p.m., no ticket listed.",
+              "until": "2026-12-18"
+            },
+            {
+              "text": "The last parade is tonight at 6 p.m., no ticket listed.",
+              "from": "2026-12-19",
+              "until": "2026-12-19"
+            }
+          ],
+          "from": "2026-12-17",
+          "until": "2026-12-19"
+        },
+        {
+          "label": "Sunday, Dec 20",
+          "ids": [
+            "silverton-santa"
+          ],
+          "why": "Last day: Santa swims in the aquarium noon to 1 and 2 to 3 p.m., free.",
+          "from": "2026-12-20",
+          "until": "2026-12-20"
+        },
+        {
+          "label": "Dec 26 to 30",
+          "ids": [
+            "natural-history-museum",
+            "ethel-m-cactus-garden"
+          ],
+          "why": [
+            "Museum by day, 9 a.m. to 4 p.m., then the lit cactus garden in Henderson from 5 p.m. Both: {cost:natural-history-museum+ethel-m-cactus-garden}. Allow time for the drive."
+          ],
+          "until": "2026-12-30"
+        },
         {
           "label": "Kids under 6",
           "ids": [
