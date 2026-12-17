@@ -13,7 +13,7 @@ export function sanDiegoHolidayWording(today = buildDay()) {
   return {
     museum: `closed Tuesdays${tuesday}${also}`,
     zoo: season
-      ? "The zoo's page lists 9 a.m. to 5 p.m. only through December 17, 2026. Its Jungle Bells lights run to 8 p.m. from December 19 to January 3, except December 24. Check the opening time for your day."
+      ? "When we read it, the zoo's page had no hours posted after December 17, 2026. Its Jungle Bells page lists lights until 8 p.m. from December 19 to January 3, except December 24. Check the opening time for your day."
       : "Hours change by season, so check the hours for your day."
   };
 }
@@ -23,11 +23,10 @@ const ahead = (dates, today) => dates.filter(([day]) => today <= day).map(([, la
 const list = (items) => items.length < 2 ? items.join("") : `${items.slice(0, -1).join(", ")} and ${items.at(-1)}`;
 const XMAS = ["2026-12-25", "Dec 25"];
 const venues = [
-  { venue: "New Children's Museum", hours: "9 to 4", closed: [["2026-12-24", "Dec 24"], XMAS, ["2026-12-29", "Tue Dec 29"]], note: ["2026-12-22", "Open Tue Dec 22."] },
-  { venue: "Fleet Science Center", hours: "10 to 5", closed: [XMAS] },
-  { venue: "Natural History Museum", hours: "10 to 5", closed: [XMAS] },
+  { venue: "New Children's Museum", hours: "9 to 4", closed: [["2026-12-24", "Dec 24"], XMAS, ["2026-12-29", "Tue Dec 29"]], note: ["2026-12-22", "Usually closed Tuesdays, but open Dec 22."] },
+  { venue: "Fleet Science Center and Natural History Museum", hours: "10 to 5", closed: [XMAS] },
   { venue: "Birch Aquarium", hours: "from 9", closed: [XMAS, ["2027-01-01", "Jan 1"]], note: [LAST_DAY, "Closing time varies."] },
-  { venue: "San Diego Zoo", hours: "to 8 p.m.", closed: [], note: ["2026-12-24", "Holiday lights, except Dec 24: Santa noon to 4, closing time not posted."], after: "Holiday lights." },
+  { venue: "San Diego Zoo", hours: "to 8", closed: [], note: ["2026-12-24", "Holiday lights until 8 p.m. On Dec 24: no lights, Santa noon to 4, closing time not posted."], after: "Holiday lights until 8 p.m." },
   { venue: "LEGOLAND", hours: "10 to 7", closed: [], note: [LAST_DAY, "To 6 on Jan 3."] }
 ];
 const sources = [
@@ -52,10 +51,10 @@ export function renderSanDiegoHolidayHours(today = buildDay()) {
   const early = ahead([["2026-12-24", "Dec 24"], ["2026-12-31", "Dec 31"]], today);
   return renderHoursBox({
     title: `San Diego holiday hours, ${today < "2026-12-19" ? "Dec\u00a019 " : ""}to Jan\u00a03`,
-    lead: today <= "2026-12-25" ? ["Open Christmas Day:", "the zoo and LEGOLAND. The museums and the aquarium close."] : undefined,
+    lead: today <= "2026-12-25" ? ["Open Christmas Day:", "the zoo and LEGOLAND (its schedule covers the day without naming it, so confirm). These museums and the aquarium close.", "More that's open Dec 24 and 25", "../holidays/san-diego-christmas-with-kids.html#holiday-xmas-title"] : undefined,
     rows: sanDiegoHolidayVenues(today),
-    notConfirmed: `the zoo's opening time, SeaWorld's daily hours${early.length ? ` and any early closing on ${list(early)}` : ""}. Check their pages first.`,
-    read: "From official pages read December 14 to 17, 2026.",
+    notConfirmed: `the zoo's opening time, ${early.length ? `SeaWorld's daily hours and any early closing on ${list(early)}` : "and SeaWorld's daily hours"}. Check their pages first.`,
+    read: "Official pages read Dec 14 to 17, 2026.",
     sources,
     detail: "Fleet, the Natural History Museum and Birch post their usual daily hours and their closed holidays, with no year. LEGOLAND's table covers Dec 19 to Jan 3 without naming Christmas."
   });

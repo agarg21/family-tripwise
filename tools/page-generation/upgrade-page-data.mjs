@@ -274,7 +274,7 @@ export const activityPages = {
         costEstimate: "Mid paid",
         familyCost: "≈ $90",
         priceDetail: `$25 adults 18+, $20 children 1+, under 1 free; ${sanDiegoHoliday.museum}`,
-        priceChecked: "2026-12-04",
+        priceChecked: "2026-12-17",
         priceUrl: "https://thinkplaycreate.org/visit/",
         currentCheck: "Open 9 a.m. to 4 p.m.; check the calendar for closed days",
         weatherRole: "Strong weather backup",
@@ -330,7 +330,7 @@ export const activityPages = {
       ["Belmont Park", "Families can choose a few rides, food, and beach time without committing to a full theme-park day.", "Best for elementary kids, tweens, and teens after checking ride heights.", "Crowds, noise, ride-by-ride cost, height splits, and Mission Beach parking.", "Set a ride or spending limit before arrival and keep the beach portion optional.", "Food is available in the park; verify restrooms and beach conditions for the exact plan.", "Check current ride hours, ticket options, closures, and height rules.", "Pair with Mission Bay or a short beach walk, not another major paid attraction."]
     ],
     compactDetails: true,
-    comparisonNote: "Dollar prices: official, read December 4, 2026 (zoo and Safari Park December 1; SeaWorld November 15). Venue facts checked November 15, 2026. Setting, time, weather and transport labels are Family Tripwise planning estimates.",
+    comparisonNote: "Dollar prices: official, read December 4, 2026 (Children's Museum December 17; zoo and Safari Park December 1; SeaWorld November 15). Venue facts checked November 15, 2026. Setting, time, weather and transport labels are Family Tripwise planning estimates.",
     logisticsCostNote: "Family of 4 estimate (2 adults, 2 kids aged 4 and 8; official prices): tickets only, so tax, fees, parking and food are extra.",
     detailsEyebrow: "Extra planning",
     detailsTitle: "What changes when you choose a major paid or day-trip option",
@@ -2631,7 +2631,7 @@ export const itineraryPages = {
         { label: "Birch Aquarium", text: "Online $34.95 ages 13 and up, $29.95 ages 3 to 12; at the door $39.95 and $34.95. Some dates are cheaper online. 3 hours of free parking, limited spaces. For kids 4 and 8, ≈ $130 online.", checked: "December 4, 2026", source: "https://aquarium.ucsd.edu/plan-your-visit", sourceLabel: "Birch Aquarium plan your visit" },
         { label: "Mission Bay", text: "No entry fee listed. Eight designated swimming areas, playgrounds, restrooms and showers. Parking, food and rentals aren't priced here. Check beach and bay status for your exact stop.", checked: "December 8, 2026", source: "https://www.sandiego.gov/park-and-recreation/parks/regional/missionbay", sourceLabel: "City of San Diego Mission Bay" },
         { label: "La Jolla Cove", text: "No entry fee listed. Permanent lifeguard station, restrooms and showers; don't approach or touch the seals. Parking and food aren't priced here. Check current beach and water status.", checked: "December 8, 2026", source: "https://www.sandiego.gov/lifeguards/beaches/cove", sourceLabel: "City of San Diego La Jolla Cove" },
-        { label: "The New Children's Museum", text: `$25 adults 18 and up, $20 children 1 and up, under 1 free. 9 a.m. to 4 p.m.; ${sanDiegoHoliday.museum}.`, checked: "December 17, 2026", source: "https://thinkplaycreate.org/visit/", sourceLabel: "The New Children's Museum visit page" },
+        { label: "The New Children's Museum", text: `$25 adults 18 and up, $20 children 1 and up, under 1 free. 9 a.m. to 4 p.m.; ${sanDiegoHoliday.museum}, per its calendar.`, checked: "December 17, 2026", source: "https://thinkplaycreate.org/visit/", sourceLabel: "The New Children's Museum visit page" },
         { label: "Fleet Science Center", text: "$29.95 ages 13 and up, $24.95 ages 3 to 12, 2 and under free; one dome film included. Daily 10 a.m. to 5 p.m. For kids 4 and 8, ≈ $110.", checked: "December 4, 2026", source: "https://www.fleetscience.org/hours-admission", sourceLabel: "Fleet Science Center hours and admission" },
         { label: "SeaWorld San Diego", text: "Single-Day Ticket online from $59.99 a person (ages 3 and up) on the cheapest dates; parking, tax and service fees extra. Four people from ≈ $240.", checked: "November 15, 2026", source: "https://seaworld.com/san-diego/tickets/special-offers/", sourceLabel: "SeaWorld San Diego offers" },
         { label: "LEGOLAND California", text: "1-day ticket from $69 a person online, with no child price listed; parking extra. Four people from ≈ $276. In Carlsbad, so treat it as its own day.", checked: "December 4, 2026", source: "https://california-support.legoland.com/hc/en-us/articles/27043331841693-How-much-is-an-admission-ticket-to-LEGOLAND-California", sourceLabel: "LEGOLAND California admission" },
@@ -2666,7 +2666,7 @@ export const itineraryPages = {
       ["Three-day balanced trip", "Families who want a light first day, one zoo day and one La Jolla day", [
         ["Day 1: Mission Bay or arrival", "If you land today, keep it to the shore or the hotel, and buy snacks. Don't make this a full sightseeing day."],
         ["Day 2: Zoo", "Follow the one-day plan. Zoo parking covers same-day re-entry, so a midday hotel break needs no second parking payment. Check the zoo's rules on coming back in with your ticket."],
-        ["Day 3: La Jolla", "Birch Aquarium for 1.5 to 2 hours (our estimate), then the coast nearby. Its free parking is limited to 3 hours. Or swap in the Coronado ferry, from ≈ $72 round trip for four, in place of Birch's ≈ $130."]
+        ["Day 3: La Jolla", "Birch Aquarium for 1.5 to 2 hours (our estimate; closed Christmas and New Year's Day), then the coast nearby. Its free parking is limited to 3 hours. Or swap in the Coronado ferry, from ≈ $72 round trip for four, in place of Birch's ≈ $130."]
       ], "Keep one stop optional each day, and don't try La Jolla and Coronado on the same day."]
     ],
     pivotTitle: "Change the plan for age, weather, budget or your hotel",

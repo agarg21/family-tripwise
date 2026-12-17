@@ -28,14 +28,14 @@ test("museum wording follows its calendar and returns to normal after Christmas"
 });
 
 test("each venue shows only its closed days still ahead", () => {
-  assert.deepEqual([row("2026-12-17", MUSEUM).closed, row("2026-12-17", MUSEUM).note], ["Closed Dec 24, Dec 25 and Tue Dec 29.", "Open Tue Dec 22."]);
+  assert.deepEqual([row("2026-12-17", MUSEUM).closed, row("2026-12-17", MUSEUM).note], ["Closed Dec 24, Dec 25 and Tue Dec 29.", "Usually closed Tuesdays, but open Dec 22."]);
   assert.deepEqual([row("2026-12-26", MUSEUM).closed, row("2026-12-26", MUSEUM).note], ["Closed Tue Dec 29.", ""]);
   assert.equal(row("2026-12-30", MUSEUM).closed, "");
   assert.equal(row("2026-12-17", "Birch Aquarium").closed, "Closed Dec 25 and Jan 1.");
-  for (const name of ["Fleet Science Center", "Natural History Museum"]) assert.equal(row("2026-12-17", name).closed, "Closed Dec 25.");
+  assert.equal(row("2026-12-17", "Fleet Science Center and Natural History Museum").closed, "Closed Dec 25.");
   for (const name of ["San Diego Zoo", "LEGOLAND"]) assert.equal(row("2026-12-17", name).closed, "");
-  assert.match(row("2026-12-24", "San Diego Zoo").note, /except Dec 24/);
-  assert.equal(row("2026-12-25", "San Diego Zoo").note, "Holiday lights.");
+  assert.match(row("2026-12-24", "San Diego Zoo").note, /On Dec 24: no lights/);
+  assert.equal(row("2026-12-25", "San Diego Zoo").note, "Holiday lights until 8 p.m.");
 });
 
 test("the box and dated lines leave after January 3", () => {

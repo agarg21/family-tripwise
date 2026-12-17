@@ -51,7 +51,7 @@ test("family-of-4 costs are sums of the dated official prices in each record", (
   };
   for (const record of records) {
     assert.ok(record.familyCost && record.priceDetail && record.priceUrl, `${record.name} lacks a cost cell`);
-    assert.match(record.priceChecked, /^2026-(11-15|12-01|12-04)$/);
+    assert.match(record.priceChecked, /^2026-(11-15|12-01|12-04|12-17)$/);
     if (/Zoo/.test(record.name)) assert.match(record.priceDetail, /≈ \$272 on online Value Days/);
     if (expected[record.name] !== undefined) {
       const shown = Number(record.familyCost.match(/\$(\d+)/)[1]);
@@ -84,7 +84,7 @@ test("renders the visible index and download from the same embedded records", ()
   assert.equal((section.match(/>Official source<\/a>/g) || []).length, 12);
   assert.match(section, /Venue facts checked November 15, 2026\./);
   assert.match(section, /Setting, time, weather and transport labels are Family Tripwise planning estimates\./);
-  assert.match(section, /Dollar prices: official, read December 4, 2026 \(zoo and Safari Park December 1; SeaWorld November 15\)\./);
+  assert.match(section, /Dollar prices: official, read December 4, 2026 \(Children's Museum December 17; zoo and Safari Park December 1; SeaWorld November 15\)\./);
   assert.match(section, /class="ds-cost-note"><strong>Family of 4 estimate \(2 adults, 2 kids aged 4 and 8; official prices\):<\/strong>/);
   assert.match(section, /id="download-san-diego-attraction-logistics"/);
   assert.match(section, /new Blob\(\[csv\]/);

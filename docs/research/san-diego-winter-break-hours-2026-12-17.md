@@ -15,4 +15,4 @@ Three San Diego guides (things to do, toddlers, itinerary) said only that The Ne
 
 Birch: the Dec 4 read showed an online and a walk-up price. Today's copy shows one lower pair and says prices vary by date. The pages keep the dated Dec 4 figure and say some dates are cheaper online; re-read before changing the totals on five pages.
 Not confirmed: the zoo's opening time from Dec 18, SeaWorld's daily hours (calendar unreadable), early closings on Dec 24 and 31.
-Also fixed: the things-to-do SeaWorld line "through Jan 3, 2027" now drops on Jan 4 (it would have blocked that day's deploy).
+Also fixed: the things-to-do SeaWorld line "through Jan 3, 2027" is removed (it would have blocked the Jan 4 deploy); the Christmas page still has the dates.

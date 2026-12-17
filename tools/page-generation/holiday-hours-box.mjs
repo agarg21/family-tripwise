@@ -7,19 +7,20 @@ const esc = (value) => String(value).replaceAll("&", "&amp;").replaceAll("<", "&
 
 const venue = ([name, hours, note]) => `<span class="holiday-venue">${esc(name)} <b>${esc(hours)}</b>${note ? ` <small>(${esc(note)})</small>` : ""}</span>`;
 const closedLine = (text) => text ? ` <span class="holiday-closed">${esc(text)}</span>` : "";
+const keepDates = (text = "") => text.replace(/(Tue )?(Dec|Jan) (\d+)/g, (date) => date.replaceAll(" ", "\u00a0"));
 // Two shapes: by day ({ label, open: [[venue, hours, note?]], closed? }) when hours change with the date,
 // by venue ({ venue, hours, note?, closed? }) when each venue keeps its hours and only its closed days differ.
 const item = (row) => row.venue
-  ? `          <li class="holiday-hours-row"><strong>${esc(row.venue)}</strong> <b>${esc(row.hours)}</b>${row.note ? ` <span>${esc(row.note)}</span>` : ""}${closedLine(row.closed?.replace(/(Tue )?(Dec|Jan) (\d+)/g, (date) => date.replaceAll(" ", "\u00a0")))}</li>`
+  ? `          <li class="holiday-hours-row"><strong>${esc(row.venue)}</strong> <b>${esc(row.hours)}</b>${row.note ? ` <span>${esc(keepDates(row.note))}</span>` : ""}${closedLine(keepDates(row.closed))}</li>`
   : `          <li><strong>${esc(row.label)}</strong> ${row.open.map(venue).join(" ")}${closedLine(row.closed)}</li>`;
 
-// sources: [[label, url, read date]]; lead: optional one-line answer above the rows.
+// sources: [[label, url, read date]]; lead: optional [label, answer, link text?, link?] above the rows.
 export function renderHoursBox({ title, lead, rows, notConfirmed, read, sources, detail }) {
   if (!rows.length) return "";
   return `      <!-- winter-hours:start -->
       <section id="holiday-hours" class="container answer-box holiday-hours" aria-labelledby="holiday-hours-title">
         <h2 id="holiday-hours-title">${esc(title)}</h2>
-${lead ? `        <p><strong>${esc(lead[0])}</strong> ${esc(lead[1])}</p>\n` : ""}        <ul>
+${lead ? `        <p><strong>${esc(lead[0])}</strong> ${esc(lead[1])}${lead[2] ? ` <a class="text-link" href="${esc(lead[3])}">${esc(lead[2])}</a>` : ""}</p>\n` : ""}        <ul>
 ${rows.map(item).join("\n")}
         </ul>
         <p><strong>Not confirmed:</strong> ${esc(notConfirmed)}</p>
