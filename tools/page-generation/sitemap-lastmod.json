@@ -2,7 +2,7 @@
   "note": "sitemap <lastmod> ledger: lastmod changes only when the inner HTML of a page's <main> changes (shared chrome and <head> excluded since 2026-10-27; hashes were migrated from the same committed pages, keeping each lastmod) (set to that day, America/New_York). Seeded 2026-10-27: pages changed after the 2026-10-15 repo import use that commit date (observed). Pages unchanged since the import use an estimate, not an observed change date: the page's own Last updated/dateModified date when no later dated content appears on the page, else 2026-10-13 (last public release before the import; an upper bound, since earlier history is not in this repo).",
   "pages": {
     "index.html": {
-      "sha256": "8fc22089b5507dafbb995a845e2a5ab8cf41a38b86a85b02d4746e6915b6c4f6",
+      "sha256": "5c931c6a28828fdc9d6865bbf89289c7fb903aae8888afaf5ab00d933449d81e",
       "lastmod": "2026-12-16"
     },
     "about.html": {

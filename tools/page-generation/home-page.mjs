@@ -63,7 +63,7 @@ function cityCard(d, hotel) {
   const guides = d.guides.filter(([path]) => !path.startsWith("ski/"));
   return `          <article class="home-city" id="${citySlug(d.name)}">
             <h3>${e(d.short === "NYC" ? d.name : d.short || d.name)}</h3>${price ? `
-            <p class="home-price"><strong>≈ ${usd(price.total)}</strong> hotel, 2 nights <span>${e(HOTEL_SHORT[price.hotel] ?? price.hotel)}: ${hotel.priced > 1 ? `lowest of ${hotel.priced} we could price` : "the only one we could price"}</span></p>` : ""}
+            <p class="home-price"><strong>≈ ${usd(price.total)}</strong> hotel, 2 nights <span>${e(HOTEL_SHORT[price.hotel] ?? price.hotel)}: ${hotel.priced > 1 ? `lowest of ${hotel.priced} priced` : "the only one priced"}</span></p>` : ""}
             <p>${e(CITY_LINES[d.name])}</p>
             <ul class="home-links" role="list">${guides.map(([path, label]) => `<li><a href="./${path}">${e(guideLabel(path, label))}</a></li>`).join("")}</ul>
           </article>`;
