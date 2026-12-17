@@ -24,9 +24,17 @@ export const activityGlances = {
     checkNote: "the table gives each one's family-of-4 cost"
   },
   "things-to-do/chicago-with-teens.html": {
-    lead: "8 Chicago picks for teens, compared by cost, teen payoff, time, area and flexibility.",
-    free: [["a Lakefront Trail segment (bike rental extra)", "Lakefront Trail, one bounded segment"]],
-    checkNote: "the table says what to check for each pick"
+    beforePhoto: true,
+    lead: "9 picks compared by family cost, time, area and age rules.",
+    free: [["a walk on the Lakefront Trail", "Lakefront Trail"]],
+    figures: {
+      title: "Family of 4 (2 adults, 2 teens 14‑17), estimate",
+      items: [["≈ $84", "Downtown skating, rental skates"], ["≈ $104", "Griffin science museum"], ["≈ $112", "45‑minute boat tour, heated cabin"]],
+      basis: "Prices read Dec 17, 2026; the museum's is from travel guides."
+    },
+    cost: ["Two winter days, ≈ $304:", "Art Institute and skating, then the Griffin museum and a lakefront walk. Rides, food and fees extra."],
+    under3: ["Teen curfew:", "10 p.m. for ages 12 to 17 out without an adult. In Millennium Park it starts at 6 p.m., Thursday to Sunday."],
+    checkNote: "costs for 4 are in the table"
   },
   "things-to-do/las-vegas-with-kids.html": {
     beforePhoto: true,

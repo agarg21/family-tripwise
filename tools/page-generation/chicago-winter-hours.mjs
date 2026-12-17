@@ -1,7 +1,7 @@
-// Holiday-week hours for the two Chicago guides (things to do, itinerary), from one dated record.
+// Holiday-week hours for the Chicago guides (things to do, itinerary, teens), from one dated record.
 // Evidence: docs/research/chicago-winter-break-hours-2026-12-17.md. Passed days drop on every build;
 // after Jan 3, 2027 the box goes away and the guides return to their usual wording.
-import { buildDay, renderHoursBox } from "./holiday-hours-box.mjs";
+import { ahead, buildDay, closedText, renderHoursBox } from "./holiday-hours-box.mjs";
 
 export { buildDay };
 const LAST_DAY = "2027-01-03";
@@ -72,4 +72,46 @@ export function renderChicagoHolidayHours(today = buildDay()) {
     sources,
     detail: "Shedd's calendar says 9 to 5 but shows no dates. Garfield Park posts no holiday hours."
   });
+}
+
+// Teens guide: its own venues, by venue. Evidence: docs/research/chicago-teens-winter-2026-12-17.md.
+const XMAS = ["2026-12-25", "Dec 25"];
+const NEW_YEAR = ["2027-01-01", "Jan 1"];
+const teenVenues = [
+  { venue: "Griffin science museum", hours: "9:30 to 5:30", closed: [XMAS], notes: (today) => ahead([["2026-12-24", "Dec 24: to 4."], ["2026-12-31", "Dec 31: to 4."], ["2027-01-01", "Jan 1: 11 to 5:30."]], today).join(" ") },
+  { venue: "Skating ribbon", hours: "8 am to 10 pm", closed: [], notes: (today) => ["Five 2-hour sessions, the last at 8 pm.", ...ahead([["2026-12-25", `${today <= "2026-12-24" ? "Dec 24 and 25" : "Dec 25"}: last session 2 pm.`], ["2026-12-31", "Dec 31: last session 5 pm."]], today)].join(" ") },
+  { venue: "Art Institute", hours: "11 to 5", closed: [["2026-12-22", "Dec 22"], XMAS, ["2026-12-29", "Dec 29"], NEW_YEAR], notes: () => "Thursdays to 8." },
+  { venue: "Flyover at Navy Pier", hours: "11 to 8", closed: [XMAS], notes: (today) => `Fridays and Saturdays to 10.${today <= "2026-12-31" ? " Dec 31: last show 10 pm." : ""}` }
+];
+const teenSources = [
+  ["Griffin MSI hours", "https://www.griffinmsi.org/hours", "Dec 15"],
+  ["Skating ribbon sessions", "https://www.maggiedaleypark.com/things-to-do-see/ice-skating-ribbon", "Dec 17"],
+  ["Art Institute closed days", "https://www.artic.edu/faqs", "Nov 8"],
+  ["Flyover at Navy Pier", "https://navypier.org/pier-locations/flyover/", "Dec 17"],
+  ["360 CHICAGO hours", "https://360chicago.com/hours-pricing", "Dec 17"]
+];
+
+export function chicagoTeenHolidayVenues(today = buildDay()) {
+  if (today > LAST_DAY) return [];
+  return teenVenues.map(({ venue, hours, closed, notes }) => ({ venue, hours, note: notes(today), closed: closedText(ahead(closed, today)) }));
+}
+
+export function renderChicagoTeenHolidayHours(today = buildDay()) {
+  const unclear = ahead([["2026-12-24", "Dec 24"], ["2026-12-31", "Dec 31"]], today);
+  const holidays = ahead([["2026-12-24", "Dec 24"], XMAS, ["2026-12-31", "Dec 31"], NEW_YEAR], today);
+  const and = (days) => closedText(days).slice(7, -1);
+  return renderHoursBox({
+    title: `Chicago holiday hours, ${today < "2026-12-19" ? "Dec\u00a019 " : ""}to Jan\u00a03`,
+    first: ahead([
+      ["2026-12-24", ["Christmas Eve:", "pick the Griffin museum (to 4) or skating (last session 2 to 4 pm)."]],
+      ["2026-12-25", ["Christmas Day:", "the museums and Flyover are closed. Pick skating, ≈\u00a0$84 for 4 with rental skates. Sessions start at 8, 11 and 2, so book ahead.", ["What's open Dec 24 and 25", "../holidays/chicago-christmas-with-kids.html#holiday-xmas-title"]]],
+      ["2026-12-31", ["New Year's Eve:", "pick the Griffin museum (to 4), skating (last session 5 to 7 pm) or Flyover (last show 10 pm)."]],
+      ["2027-01-01", ["New Year's Day:", "pick the Griffin museum (11 to 5:30). The Art Institute is closed."]]
+    ], today),
+    rows: chicagoTeenHolidayVenues(today),
+    notConfirmed: `${unclear.length ? `Art Institute hours on ${and(unclear)}, and ` : ""}${holidays.length ? `360 CHICAGO and boat tours on ${and(holidays)}` : "boat tour times"}. Check their pages first.`,
+    read: "From official pages read November 8 to December 17, 2026.",
+    sources: teenSources,
+    detail: `The skating page lists sessions at 8, 11, 2, 5 and 8 for December 11 to January 3 and does not name January 1. The Art Institute's hours come from an undated copy of its visit page; the first hour, 10 to 11, is for members. 360 CHICAGO lists 9 am to 11 pm daily and posts no holiday hours.`
+  }).replace(/(\d) (am|pm)\b/g, "$1\u00a0$2").replace(">What's open Dec 24 and 25<", ">What's open Dec\u00a024\u00a0and\u00a025<");
 }

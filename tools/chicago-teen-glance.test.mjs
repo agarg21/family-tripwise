@@ -1,14 +1,40 @@
-import test from 'node:test';
-import assert from 'node:assert/strict';
-import {readFileSync} from 'node:fs';
-import {teenPages} from './page-generation/upgrade-page-data.mjs';
-const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8'),h=read('site/things-to-do/chicago-with-teens.html'),p=teenPages['things-to-do/chicago-with-teens.html'],esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-test('Chicago teen top photo banner, then comparison before picks while original sources remain dated',()=>{
- const at=h.indexOf('id="chi-activity-comparison"');assert.ok(at>0&&h.indexOf('<h1>')<h.indexOf('<figure class="licensed-photo hero-photo">')&&h.indexOf('<figure class="licensed-photo hero-photo">')<at&&(h.match(/<figure /g)||[]).length===1&&at<h.indexOf('Five ways to let the teen shape the trip'));assert.match(h,/Venue facts read:<\/strong> December 8, 2026 \(cruise, 360 CHICAGO, Second City\) and November 8, 2026 \(others, dated in Sources\) <span aria-hidden="true">·<\/span> <strong>Ticket prices checked:<\/strong> November 1, 2026/);assert.match(h,/images\/chicago-shedd-lakefront-2012\.webp/);assert.match(h,/creativecommons.org\/licenses\/by\/2.0\//);assert.equal((h.match(/Teen activity decision table<\/h2>/g)||[]).length,1);
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import test from "node:test";
+import { buildDay, chicagoTeenHolidayVenues, renderChicagoTeenHolidayHours } from "./page-generation/chicago-winter-hours.mjs";
+
+const html = readFileSync(new URL("../site/things-to-do/chicago-with-teens.html", import.meta.url), "utf8");
+
+test("Chicago teen page: cost box, then photo, then table, then quick picks", () => {
+  const box = html.indexOf('class="container answer-box activity-glance"');
+  const banner = html.indexOf('<figure class="licensed-photo hero-photo">');
+  const table = html.indexOf('id="chit-activity-comparison"');
+  assert.ok(html.indexOf("<h1>") < box && box < banner && banner < table && table < html.indexOf("Pick by what your teen likes"));
+  assert.ok(html.indexOf("Teen curfew:") > box && html.indexOf("Teen curfew:") < banner);
+  assert.equal((html.match(/<figure /g) || []).length, 1);
+  assert.match(html, /images\/chicago-shedd-lakefront-2012\.webp/);
+  assert.match(html, /creativecommons\.org\/licenses\/by\/2\.0\//);
 });
-test('All eight eight-field rows (Cost second) and advice persist with decisive check last',()=>{
- for(const r of p.rows)for(const v of r)assert.ok(h.includes(esc(v)),v);const table=h.match(/id="chi-activity-comparison"[\s\S]*?<\/table>/)[0];assert.equal((table.match(/role="rowheader"/g)||[]).length,8);assert.equal((table.match(/scope="col"/g)||[]).length,8);assert.match(table,/<thead><tr><th scope="col">Activity<\/th><th scope="col">Cost<\/th>/);assert.match(table,/<th scope="col">Pair nearby<\/th><th scope="col">Check before choosing<\/th><\/tr>/);assert.deepEqual(p.comparisonHeaders,['Activity','Teen reason','Time','Area / format','Flexibility','Check before choosing','Pair nearby','Cost']);assert.match(table,/From \$57 a person/);assert.match(table,/\$32 adult, \$26 ages 14-17, under 14 free/);assert.match(table,/Online from \$27 ages 12\+, \$19 ages 3-11, tax included/);assert.match(table,/Gate from \$35 an adult, tax not stated\. Online with TILT: from \$45 ages 12\+, \$35 child \(Dec 13; tax not stated\)/);assert.equal((h.match(/<article class="quick-pick">/g)||[]).length,5);assert.equal((h.match(/<article class="detail-card">/g)||[]).length,4);assert.equal((h.match(/<article class="plan-card">/g)||[]).length,4);assert.doesNotMatch(h,/downloads\/.*\.csv/);
+
+test("Chicago teen section links resolve once and the table is keyboard-accessible", () => {
+  for (const id of ["chit-activity-comparison", "chit-activity-quick-picks", "chit-activity-notes"]) {
+    assert.equal((html.match(new RegExp(`id="${id}"`, "g")) || []).length, 1);
+    assert.equal((html.match(new RegExp(`href="#${id}"`, "g")) || []).length, 1);
+  }
+  assert.match(html, /tabindex="0" role="region" aria-label="Chicago teen activity comparison"/);
 });
-test('Chicago teen native links target its own reachable sections and scoped width',()=>{
- for(const id of ['chi-activity-comparison','chi-activity-quick-picks','chi-activity-notes']){assert.equal((h.match(new RegExp(`id="${id}"`,'g'))||[]).length,1);assert.equal((h.match(new RegExp(`href="#${id}"`,'g'))||[]).length,1);}assert.doesNotMatch(h,/sa-activity-(comparison|quick-picks|notes)/);assert.match(h,/tabindex="0" role="region" aria-label="Chicago teen activity comparison"/);assert.match(h,/class="chi-activity-glance chi-teen-glance"/);assert.match(read('site/styles.css'),/\.chi-teen-glance #chi-activity-comparison \.comparison-table \{ min-width: 1160px/);
+
+test("teen holiday hours: shown today, passed days drop, gone after January 3", () => {
+  const box = renderChicagoTeenHolidayHours(buildDay());
+  assert.equal((html.match(/id="holiday-hours"/g) || []).length, box ? 1 : 0);
+  if (box) assert.ok(html.includes(box));
+  const venue = (day, name) => chicagoTeenHolidayVenues(day).find((v) => v.venue.startsWith(name));
+  assert.equal(venue("2026-12-18", "Art Institute").closed, "Closed Dec 22, Dec 25, Dec 29 and Jan 1.");
+  assert.equal(venue("2026-12-26", "Griffin").closed, "");
+  assert.match(venue("2026-12-18", "Skating").note, /Dec 24 and 25: last session 2 pm\. Dec 31: last session 5 pm/);
+  assert.doesNotMatch(venue("2026-12-26", "Skating").note, /Dec 2/);
+  assert.match(renderChicagoTeenHolidayHours("2026-12-25"), /Christmas Day:/);
+  assert.doesNotMatch(renderChicagoTeenHolidayHours("2026-12-26"), /Dec 24|Christmas/);
+  assert.doesNotMatch(renderChicagoTeenHolidayHours("2027-01-02"), /Dec 31|Jan 1|undefined/);
+  assert.equal(renderChicagoTeenHolidayHours("2027-01-04"), "");
 });

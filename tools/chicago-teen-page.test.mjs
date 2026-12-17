@@ -5,6 +5,7 @@ import { dirname, join, relative } from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
 
+import { teenPages } from "./page-generation/upgrade-page-data.mjs";
 import { upgradePriorityPages } from "./upgrade-priority-pages.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -21,88 +22,68 @@ function filesUnder(directory, base = directory) {
   });
 }
 
-test("keeps one canonical, indexable eight-choice Chicago teen page", () => {
+test("keeps one canonical, indexable nine-choice Chicago teen page", () => {
   const html = readFileSync(join(root, "site", target), "utf8");
   const sitemap = readFileSync(join(root, "site", "sitemap.xml"), "utf8");
-  const names = [
-    "Chicago Architecture Center river cruise",
-    "Griffin Museum of Science and Industry",
-    "Art Institute Teen Audio Guide",
-    "360 CHICAGO and optional TILT",
-    "Wrigley Field tour or selected game",
-    "Lakefront Trail, one bounded segment",
-    "Flyover at Navy Pier",
-    "Second City, one selected show"
-  ];
-
-  assert.match(html, /<title>Things to Do in Chicago With Teens: 8 Picks by Trip Style<\/title>/);
-  assert.match(html, /<h1>Things to Do in Chicago With Teens: 8 Picks by Trip Style<\/h1>/);
+  assert.match(html, /<title>Things to Do in Chicago With Teens: 9 Picks With Costs<\/title>/);
+  assert.match(html, /<h1>Things to Do in Chicago With Teens: 9 Picks With Costs<\/h1>/);
   assert.match(html, /<link rel="canonical" href="https:\/\/familytripwise\.com\/things-to-do\/chicago-with-teens\.html">/);
   assert.doesNotMatch(html, /<meta[^>]+name="robots"[^>]+noindex/i);
   assert.equal((sitemap.match(/https:\/\/familytripwise\.com\/things-to-do\/chicago-with-teens\.html/g) || []).length, 1);
-  assert.match(html, /Venue facts read:<\/strong> December 8, 2026 \(cruise, 360 CHICAGO, Second City\) and November 8, 2026 \(others, dated in Sources\)/);
-  for (const name of names) assert.ok(html.includes(name), `missing ${name}`);
-  assert.equal((html.match(/<tbody>[\s\S]*?<\/tbody>/)?.[0].match(/<tr>/g) || []).length, 8);
+  assert.match(html, /Prices checked:<\/strong> December 13-17, 2026 \(Art Institute: November 1\)/);
+  for (const [name] of teenPages[target].rows) assert.ok(html.includes(name), `missing ${name}`);
+  assert.equal((html.match(/<tbody>[\s\S]*?<\/tbody>/)?.[0].match(/<tr>/g) || []).length, 9);
 });
 
-test("uses one compact teen-specific decision flow without the old duplicate shortlist", () => {
+test("family-of-4 totals add up from the prices shown", () => {
+  const { rows, plans, faqs } = teenPages[target], cost = (name) => rows.find((r) => r[0].startsWith(name))[1];
+  const total = (name) => Number(cost(name).split("\n")[0].match(/\$(\d+)(?! *-)/)[1]);
+  assert.match(cost("Skating"), new RegExp(`\\$${4 * 17}-\\$${4 * 21} for 4`));
+  assert.equal(total("Griffin"), Math.round(4 * 25.95));
+  assert.equal(total("360 CHICAGO"), 4 * 27);
+  assert.equal(total("Architecture boat"), 4 * 28);
+  assert.equal(total("Flyover"), Math.round(4 * 27.95));
+  assert.equal(total("Art Institute"), 2 * 32 + 2 * 26);
+  assert.equal(total("Wrigley"), 4 * 30);
+  assert.equal(total("Second City"), 4 * 45);
+  assert.ok(cost("360 CHICAGO").includes(`$${4 * 45} for 4`) && cost("Architecture boat").includes(`$${4 * 45} for 4`));
+  const order = rows.slice(2).map((r) => total(r[0]));
+  assert.deepEqual(order, [...order].sort((a, b) => a - b), "rows run cheapest first");
+  const text = JSON.stringify(plans), two = total("Art Institute") + 84 + total("Griffin"), third = total("Architecture boat") + total("360 CHICAGO");
+  for (const sum of [two, third, two + third, total("Griffin") + total("Art Institute") + total("Flyover")]) assert.ok(text.includes(`≈\u00a0$${sum}`), String(sum));
+  assert.ok(JSON.stringify(faqs).includes(`$${two} in tickets`) && JSON.stringify(faqs).includes(`$${third}`));
+  assert.ok(readFileSync(join(root, "site", target), "utf8").includes(`Two winter days, ≈\u00a0$${two}:`));
+});
+
+test("the winter page never sends families to the cruise that stops for the season", () => {
   const html = readFileSync(join(root, "site", target), "utf8");
-
-  assert.equal((html.match(/<article class="quick-pick">/g) || []).length, 5);
-  assert.equal((html.match(/<article class="detail-card">/g) || []).length, 4);
-  assert.match(html, /Four choices that need an exact check/);
-  assert.equal((html.match(/<article class="plan-card">/g) || []).length, 4);
-  assert.match(html, /Teen reason/);
-  assert.match(html, /teen-chosen anchor/i);
-  assert.match(html, /class="comparison-scroll teen-comparison ds-table chi-teen-ds" tabindex="0" role="region" aria-label="Chicago teen activity comparison"/);
-  assert.match(html, /Movement, route choice, skyline photos/);
-  assert.doesNotMatch(html, /360 CHICAGO or a bounded Lakefront Trail|Wrigley or one selected Second City/i);
-  assert.doesNotMatch(html, /Best overall|Best-fit activities for teens|More independence, fewer little-kid compromises/i);
-  assert.doesNotMatch(html, /<td>\${1,3}<\/td>|Generic Navy Pier|Navy Pier by specific reason/);
+  assert.match(html, /last 2026 sailing Dec 20/);
+  assert.match(html, /tourism board says Wendella sails year-round/);
+  assert.match(html, /Rated R for language and innuendo/);
+  assert.match(html, /its own page showed us no price/);
+  assert.doesNotMatch(html, /River cruise from ≈|Best overall|personally visited|personally verified|undefined/i);
 });
 
-test("aligns visible FAQ, schema, official checks, sources, and cluster routes", () => {
+test("aligns visible FAQ, schema, sources, and cluster routes", () => {
   const html = readFileSync(join(root, "site", target), "utf8");
   const blocks = schemas(html);
-  const itemList = blocks.find((block) => block["@type"] === "ItemList");
   const faq = blocks.find((block) => block["@type"] === "FAQPage");
-
-  assert.equal(itemList.itemListElement.length, 8);
-  assert.equal(faq.mainEntity.length, 3);
-  assert.equal((html.match(/<article class="activity-card faq-card">/g) || []).length, 3);
+  assert.equal(blocks.find((block) => block["@type"] === "ItemList").itemListElement.length, 9);
+  assert.equal(faq.mainEntity.length, 4);
+  assert.equal((html.match(/<article class="quick-pick">/g) || []).length, 5);
+  assert.equal((html.match(/<article class="plan-card">/g) || []).length, 4);
   const visible = html.slice(0, html.indexOf('<script type="application/ld+json">'));
-  for (const question of faq.mainEntity.map((item) => item.name)) {
-    assert.ok(visible.includes(`<h3>${question}</h3>`), `FAQ is not visible: ${question}`);
-  }
-
-  for (const required of [
-    "official TILT minimum is 42 inches, and TILT is sold only as an add-on",
-    "Second City generally excludes children under 13",
-    "40 in\\+; wind, mist, scents; closed Thanksgiving, Christmas",
-    "Flyover height Nov 3",
-    "About 25-30 min \\(ride 8-10 min\\)",
-    "experienceflyover.com/chicago/plan-your-visit/frequently-asked-questions/",
-    "chicago-family-hotels.html",
-    "images/chicago-shedd-lakefront-2012.webp",
-    "Madeleine_H",
-    "creativecommons.org/licenses/by/2.0/"
-  ]) assert.match(html, new RegExp(required));
-
-  assert.doesNotMatch(html, /plan-your-visit\/faqs\/|About 60-90 min<\/td><td>Navy Pier/);
-  assert.doesNotMatch(html, /Yes, if the plan leans|personally visited|personally verified/i);
+  for (const { name } of faq.mainEntity) assert.ok(visible.includes(`<h3 class="hotel-card-title">${name}</h3>`), `FAQ is not visible: ${name}`);
+  for (const required of ["at least 42 inches", "At least 40 inches", "Ages 13 and up", "chicago-family-hotels.html", "chicago-with-kids.html", "Madeleine_H"]) assert.ok(html.includes(required), required);
 });
 
-test("keeps the eight-column comparison (Cost second) readable in the mobile scroller", () => {
+test("five-column comparison turns into phone cards", () => {
   const html = readFileSync(join(root, "site", target), "utf8");
   const css = readFileSync(join(root, "site", "styles.css"), "utf8");
-  const table = html.match(/<div class="comparison-scroll teen-comparison ds-table chi-teen-ds"[^>]*>([\s\S]*?)<\/table>/)?.[1] || "";
-
-  assert.equal((table.match(/<th scope="col">/g) || []).length, 8);
-  assert.equal((table.match(/<tr>/g) || []).length, 9);
-  assert.match(css, /#chi-activity-comparison \.ds-table\.chi-teen-ds \.comparison-table tbody tr:nth-child\(even\) td \{ background: var\(--c-paper\); \}/);
-  assert.match(css, /\.teen-comparison \.comparison-table \{[\s\S]*?min-width: 820px/);
-  assert.match(css, /\.teen-comparison \.comparison-table th:first-child,[\s\S]*?position: sticky/);
-  assert.match(css, /\.teen-comparison \.comparison-table td:first-child[\s\S]*?background: var\(--surface\)/);
+  const table = html.match(/id="chit-activity-comparison"[\s\S]*?<\/table>/)[0];
+  assert.equal((table.match(/<th scope="col">/g) || []).length, 5);
+  assert.equal((table.match(/role="rowheader"/g) || []).length, 9);
+  assert.match(css, /#chit-activity-comparison[^{]*\) \.comparison-table \{ min-width: 0; width: 100%/);
 });
 
 test("priority regeneration is idempotent and changes no unrelated site file", () => {

@@ -4,7 +4,7 @@ import { selfHostImages } from "./self-hosted-images.mjs";
 import { placeHeroPhoto } from "./hero-photos.mjs";
 import { addHolidayLink } from "./site-chrome.mjs";
 import { activityGlances, renderActivityGlance } from "./activity-glance.mjs";
-import { renderChicagoHolidayHours } from "./chicago-winter-hours.mjs";
+import { renderChicagoHolidayHours, renderChicagoTeenHolidayHours } from "./chicago-winter-hours.mjs";
 import { renderSanDiegoHolidayHours } from "./san-diego-winter-hours.mjs";
 import { renderSanAntonioHolidayHours } from "./san-antonio-winter-hours.mjs";
 import { renderNewYorkHolidayHours } from "./new-york-city-winter-hours.mjs";
@@ -19,6 +19,7 @@ const holidayHours = {
   "family-itinerary/san-antonio-with-kids.html": renderSanAntonioHolidayHours,
   "things-to-do/chicago-with-kids.html": renderChicagoHolidayHours,
   "family-itinerary/chicago-with-kids.html": renderChicagoHolidayHours,
+  "things-to-do/chicago-with-teens.html": renderChicagoTeenHolidayHours,
   "things-to-do/san-diego-with-kids.html": renderSanDiegoHolidayHours,
   "things-to-do/san-diego-with-toddlers.html": renderSanDiegoHolidayHours,
   "family-itinerary/san-diego-with-kids.html": renderSanDiegoHolidayHours
