@@ -6,12 +6,16 @@ import { ahead, buildDay, closedText, renderHoursBox } from "./holiday-hours-box
 const LAST_DAY = "2027-01-03";
 const EVE = ["2026-12-24", "Dec 24"];
 const XMAS = ["2026-12-25", "Dec 25"];
+const EVE_WEEK = ["2026-12-24", "Dec 20-24"];
 const and = (days) => closedText(days).slice(7, -1);
+// Closing times grouped by hour: "To 7 on Dec 20-24 and Dec 26-30. To 6 on Dec 31-Jan 3."
+const until = (groups, today) => groups.map(([dates, label]) => [ahead(dates, today), label]).filter(([left]) => left.length)
+  .map(([left, label]) => `${label} on ${and(left)}.`).join(" ");
 
 const venues = [
   { venue: "Orlando Science Center", hours: "10 to 5", closed: [EVE, XMAS], notes: (today) => { const wed = ahead([["2026-12-23", "Dec 23"], ["2026-12-30", "Dec 30"]], today); return wed.length ? `Open Wednesday ${and(wed)}, when it usually closes.` : ""; } },
-  { venue: "Crayola Experience", hours: "From 10", closed: [XMAS], notes: (today) => `${ahead([["2026-12-23", "To 8 on Dec 19 and 21-23, to 6 on Dec 20."], ["2026-12-24", "To 4 on Dec 24."], ["2026-12-30", "To 8 on Dec 26-30."], ["2027-01-01", "To 6 on Dec 31 and Jan 1."]], today).join(" ")}` || "To 8 on Saturday, 6 on Sunday." },
-  { venue: "Kennedy Space Center", hours: "From 9", closed: [XMAS], notes: (today) => `${ahead([["2026-12-19", "To 5 on Dec 19."], ["2026-12-24", "To 7 through Dec 24."], ["2026-12-30", "To 7 on Dec 26-30, when the bus tour needs a virtual queue spot."], [LAST_DAY, "To 6 from Dec 31."]], today).join(" ")} Last entry an hour before closing.` },
+  { venue: "Crayola Experience", hours: "From 10", closed: [XMAS], notes: (today) => today > "2027-01-01" ? "To 8 on Saturday, 6 on Sunday." : until([[[["2026-12-19", "Dec 19"], ["2026-12-23", "Dec 21-23"], ["2026-12-30", "Dec 26-30"]], "To 8"], [[["2026-12-20", "Dec 20"], ["2026-12-31", "Dec 31"], ["2027-01-01", "Jan 1"]], "To 6"], [[EVE], "To 4"]], today) },
+  { venue: "Kennedy Space Center", hours: "From 9", closed: [XMAS], notes: (today) => `${until([[[EVE_WEEK, ["2026-12-30", "Dec 26-30"]], "To 7"], [[[LAST_DAY, "Dec 31-Jan 3"]], "To 6"], [[["2026-12-19", "Dec 19"]], "To 5"]], today)} Last entry an hour before closing.` },
   { venue: "Gatorland", hours: "10 to 5", closed: [], notes: () => "Says it is open on all holidays." },
   { venue: "SEA LIFE Orlando", hours: "Hours vary", closed: [], notes: (today) => today <= XMAS[0] ? "11 to 9 on Dec 24 and 25." : "Check its calendar for your day." },
   { venue: "Leu Gardens", hours: "9 to 4", closed: [XMAS], notes: () => "Last entry at 3." },

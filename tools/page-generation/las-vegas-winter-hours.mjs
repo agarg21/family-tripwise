@@ -54,10 +54,10 @@ export function renderLasVegasHolidayHours(today = buildDay()) {
   return renderHoursBox({
     title: `Las Vegas holiday hours, ${today < "2026-12-19" ? "Dec\u00a019 " : ""}to Jan\u00a03`,
     first: ahead([
-      ["2026-12-24", ["Christmas Eve:", "the children's museum is closed. Pick the free Strip day: flamingos, then the Bellagio garden and fountains."]],
+      ["2026-12-24", ["Christmas Eve:", "the children's museum is closed. Pick the Bellagio: the garden is open 24 hours and the fountains start at 3. Both are free. Add the flamingos if you confirm their hours."]],
       ["2026-12-25", ["Christmas Day:", "the museum and Springs Preserve are closed. Pick the Bellagio: the garden never closes and the fountains start at noon. Both are free.", ["What's open Dec 24 and 25", "../holidays/las-vegas-christmas-with-kids.html#holiday-xmas-title"]]],
       ["2026-12-31", ["New Year's Eve:", "skip the Downtown day. Fremont Street's party is 21 and over, and the museum is a ticketed noon party (10 to noon, \u2248\u00a0$100 for 4). It posts no regular hours for that afternoon.", ["New Year's Eve with kids", "../holidays/las-vegas-christmas-with-kids.html#new-years-eve"]]],
-      ["2027-01-01", ["New Year's Day:", "the museum is closed. Pick Springs Preserve (\u2248\u00a0$60 for 4) or the free Strip day."]]
+      ["2027-01-01", ["New Year's Day:", "the museum is closed. Pick Springs Preserve (\u2248\u00a0$60 for 4), or the Bellagio garden and fountains for free."]]
     ], today),
     rows: lasVegasHolidayVenues(today),
     notConfirmed: days.length

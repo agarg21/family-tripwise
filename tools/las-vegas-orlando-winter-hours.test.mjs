@@ -42,9 +42,11 @@ test("New Year's Eve never sends families to Fremont Street or a regular museum 
   assert.doesNotMatch(renderLasVegasHolidayHours("2027-01-01"), /21 and over|21-and-over|Dec 3\d|Dec 2\d/);
 });
 
-test("Kennedy Space Center hours follow its dated list", () => {
-  assert.equal(orlando("2026-12-25", "Kennedy").note, "To 7 on Dec 26-30, when the bus tour needs a virtual queue spot. To 6 from Dec 31. Last entry an hour before closing.");
-  assert.equal(orlando("2027-01-02", "Kennedy").note, "To 6 from Dec 31. Last entry an hour before closing.");
+test("Kennedy Space Center and Crayola hours follow their dated lists", () => {
+  assert.equal(orlando("2026-12-17", "Crayola").note, "To 8 on Dec 19, Dec 21-23 and Dec 26-30. To 6 on Dec 20, Dec 31 and Jan 1. To 4 on Dec 24.");
+  assert.equal(orlando("2026-12-17", "Kennedy").note, "To 7 on Dec 20-24 and Dec 26-30. To 6 on Dec 31-Jan 3. To 5 on Dec 19. Last entry an hour before closing.");
+  assert.equal(orlando("2026-12-25", "Kennedy").note, "To 7 on Dec 26-30. To 6 on Dec 31-Jan 3. Last entry an hour before closing.");
+  assert.equal(orlando("2027-01-02", "Kennedy").note, "To 6 on Dec 31-Jan 3. Last entry an hour before closing.");
 });
 
 test("every day's box reads as whole sentences, and all of it leaves after January 3", () => {
