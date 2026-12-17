@@ -49,7 +49,7 @@ test("page makes no route, stroller-practicality, firsthand or forward review-da
 test("maintenance clock is dated and never renews facts", () => {
   const before = dcItineraryMaintenance("2026-10-26");
   assert.equal(before.evidence_state, "not-yet-observed-at-report-date");
-  const after = dcItineraryMaintenance("2026-12-19");
+  const after = dcItineraryMaintenance("2027-01-01");
   assert.equal(after.automatic_fact_renewal, false);
   assert.ok(after.official.every((row) => row.freshness.state === "review-due"));
   const fresh = dcItineraryMaintenance("2026-12-05").official;
@@ -68,7 +68,6 @@ test("facts not re-read keep their older date; American History hours are labell
   const text = stripSiteChrome(html).replace(/<[^>]+>/g, " ");
   assert.doesNotMatch(text, /there is no storage|October 27|Ocean Terrace closes at 3/);
   assert.match(text, /its visit page mentions no lockers or bag storage/);
-  assert.match(text, /Ocean Terrace \(first floor\) 11:30 a\.m\.–2 p\.m\./);
   assert.match(text, /the hours page says 4 p\.m\. \(last entry 3:30 p\.m\.\); the visit page and FAQ say 3:30 p\.m\./);
   const rows = dcItineraryMaintenance("2026-12-05").official;
   assert.equal(rows.find((row) => row.url.includes("wonderplace")).checked_on, "2026-11-20");
@@ -83,4 +82,17 @@ test("Monument closure days and the Air and Space gallery release are dated, not
   assert.match(text, /NPS lists no other closure day for the rest of 2026 and no 2027 days yet/);
   assert.match(text, /closes about one maintenance day a month, and no 2027 days are posted yet/);
   assert.match(text, /visit page says the renovation is complete/);
+});
+
+test("Natural History cafés and the Ankylosaurus skull (read Dec 17) follow the calendar", () => {
+  const on = (day) => stripSiteChrome(washingtonDcItineraryPage(day)).replace(/<[^>]+>/g, " ");
+  const now = on("2026-12-18");
+  assert.match(now, /Ocean Terrace \(first floor\) opens only Dec 26 to Jan 3/);
+  assert.match(now, /rare Ankylosaurus skull/);
+  assert.match(now, /Dining page \s*\(read December 17\)/);
+  assert.match(on("2027-01-03"), /Ankylosaurus/);
+  const after = on("2027-01-04");
+  assert.doesNotMatch(after, /Ankylosaurus skull (is|\()|Dec 26 to Jan 3/);
+  assert.match(after, /Ocean Terrace \(first floor\) is closed until March 1, 2027/);
+  assert.doesNotMatch(on("2027-03-01"), /closed until March 1/);
 });

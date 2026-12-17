@@ -8,6 +8,7 @@ import { siteHeader, siteEnd, addHolidayLink } from "./site-chrome.mjs";
 import { ageState } from "../evidence-audit.mjs";
 import { withLinkPreview } from "./link-previews.mjs";
 import { heroPhotoSection } from "./hero-photos.mjs";
+import { easternDate } from "./sitemap.mjs";
 
 export const dcItineraryPath = "family-itinerary/washington-dc-with-kids.html";
 export const dcItineraryCheckedOn = "2026-12-04";
@@ -24,13 +25,19 @@ export const dcVenues = [
     id: "natural-history",
     name: "National Museum of Natural History",
     source: "https://naturalhistory.si.edu/visit",
-    extraSources: [["https://naturalhistory.si.edu/visit/visitor-tips", "Visitor tips"], ["https://naturalhistory.si.edu/visit/dining-shopping", "Dining page"]],
+    sourceOn: "2026-12-17",
+    extraSources: [["https://naturalhistory.si.edu/visit/visitor-tips", "Visitor tips"], ["https://naturalhistory.si.edu/visit/dining-shopping", "Dining page", "2026-12-17"], ["https://www.si.edu/newsdesk/releases/smithsonian-acquires-exceptionally-complete-skull-iconic-armored-dinosaur-lived", "Ankylosaurus skull release", "2026-12-17"]],
     hours: "10:00 a.m.–5:30 p.m. daily, including holidays; closed Christmas Day.",
     entry: "Free. No tickets or passes needed.",
     rules: [
       "Bagged lunches must stay stowed and be eaten outside; no lunch seating or refrigerated storage.",
-      "Cafés: Ocean Terrace (first floor) 11:30 a.m.–2 p.m.; Atrium (ground floor) 11 a.m.–3 p.m.",
+      // Dining page, read Dec 17: Ocean Terrace opens only for the holiday week, then reopens March 1, 2027.
+      { text: "Cafés: Atrium (ground floor) 11 a.m.–3 p.m., to 5 p.m. Dec 26 to Jan 3. Ocean Terrace (first floor) opens only Dec 26 to Jan 3, 11 a.m.–3:30 p.m., then again from March 1, 2027.", until: "2027-01-03" },
+      { text: "Cafés: Atrium (ground floor) 11 a.m.–3 p.m.; Ocean Terrace (first floor) is closed until March 1, 2027.", from: "2027-01-04", until: "2027-02-28" },
+      { text: "Café: Atrium (ground floor) 11 a.m.–3 p.m., read in December; check the dining page for Ocean Terrace.", from: "2027-03-01" },
+      { text: "Dec 18 to Jan 3: a rare Ankylosaurus skull is on show in the FossiLab, in the first-floor fossil hall.", until: "2027-01-03" },
       "Airport-style security screening for everyone (shoes and belts stay on).",
+      "Strollers and small pushed wagons are allowed inside.",
       "Its visit page does not mention lockers, coat check or bag storage; pack light."
     ]
   },
@@ -105,7 +112,8 @@ const days = [
     title: "Day 1: Natural History and the Monument",
     blocks: [
       ["Morning", "Natural History from its 10 a.m. opening. No pass needed, so this is the easiest first stop. Keep bags light: its visit page mentions no lockers or bag storage."],
-      ["Lunch", "Café (Ocean Terrace 11:30 a.m.–2 p.m., Atrium to 3 p.m.) or a packed lunch eaten outside on the Mall."],
+      { until: "2027-01-03", block: ["See first", "Dec 18 to Jan 3 only: a rare Ankylosaurus skull (an armored dinosaur) in the first-floor fossil hall."] },
+      ["Lunch", "The museum's Atrium Café (opens 11 a.m.) or a packed lunch eaten outside on the Mall."],
       ["Rest block", "Plan about two hours of rest: back to the room or a quiet sit. Whether a room return works depends on your hotel; see the museum-rest notes in the DC hotels guide."],
       ["Afternoon", "Washington Monument at an entry time booked ahead on recreation.gov (every person 2 and up needs a ticket), or same-day tickets picked up at the Lodge from 8:45 a.m., before the museum. It is open 9 a.m.–5 p.m.; check your ticket time and the closure days. If there are no tickets or the weather turns, view it from outside."]
     ]
@@ -139,29 +147,32 @@ const swaps = [
   ["Teens", "Keep the same skeleton. Swap the long rest for a later museum session and give them one gallery choice each day."]
 ];
 
-export function dcVenueCard(venue) {
-  const sources = [[venue.source, "Official visitor page"], ...(venue.extraSources || [])];
+// Dated lines ({ text | block, from, until }) show only inside their window; plain entries always show.
+const live = (rows, today, key) => rows.filter((row) => !row[key] || ((!row.from || today >= row.from) && (!row.until || today <= row.until))).map((row) => row[key] ?? row);
+
+export function dcVenueCard(venue, today = easternDate()) {
+  const sources = [[venue.source, "Official visitor page", venue.sourceOn], ...(venue.extraSources || [])];
   return `          <article class="detail-card" id="venue-${e(venue.id)}">
             <h3>${e(venue.name)}</h3>
             <section><h4>Hours</h4><p>${e(venue.hours)}</p></section>
             <section><h4>Entry</h4><p>${e(venue.entry)}</p></section>
-            <section><h4>Family rules</h4><ul>${venue.rules.map((rule) => `<li>${e(rule)}</li>`).join("")}</ul></section>
+            <section><h4>Family rules</h4><ul>${live(venue.rules, today, "text").map((rule) => `<li>${e(rule)}</li>`).join("")}</ul></section>
             <p class="review-label">Official fact, checked ${checkedLabel} unless dated: ${sources.map(([url, label, on]) => `<a href="${e(url)}">${e(label)}</a>${on ? ` (read ${e(dateLabel(on))})` : ""}`).join(" · ")}</p>
           </article>`;
 }
 
-function dayCard(day) {
+function dayCard(day, today) {
   return `          <article class="detail-card itinerary-plan">
             <h3>${e(day.title)}</h3>
-${day.blocks.map(([label, text]) => `            <section><h4>${e(label)}</h4><p>${e(text)}</p></section>`).join("\n")}
+${live(day.blocks, today, "block").map(([label, text]) => `            <section><h4>${e(label)}</h4><p>${e(text)}</p></section>`).join("\n")}
           </article>`;
 }
 
-export function washingtonDcItineraryPage() {
-  return addHolidayLink(washingtonDcItineraryPageBody(), dcItineraryPath);
+export function washingtonDcItineraryPage(today = process.env.FT_BUILD_DATE || easternDate()) {
+  return addHolidayLink(washingtonDcItineraryPageBody(today), dcItineraryPath);
 }
 
-function washingtonDcItineraryPageBody() {
+function washingtonDcItineraryPageBody(today) {
   const title = "Washington DC Itinerary With Kids: 3 Days Around Museum Hours and Rest";
   const seoTitle = "Washington DC Itinerary With Kids: 3 Days, Museums and Rest"; // R1 step 2: <title> ≤60 chars; H1 keeps title
   const description = "A 3-day Washington DC itinerary with kids: museum, Zoo and Monument hours and pass rules checked December 4, 2026, with rest blocks and rain swaps.";
@@ -191,7 +202,7 @@ ${heroPhotoSection("washington-dc-nmnh-rotunda")}
         </div>
         <p class="review-label">Museums open at 10 a.m.; the Zoo grounds open at 8 a.m. That is why the Zoo gets its own early day.</p>
         <div class="detail-card-grid">
-${days.map(dayCard).join("\n")}
+${days.map((day) => dayCard(day, today)).join("\n")}
         </div>
       </section>
       <section class="band">
@@ -211,7 +222,7 @@ ${swaps.map(([label, text]) => `            <article class="quick-pick"><span>${
           <h2>Hours, passes and family rules by stop</h2>
         </div>
         <div class="detail-card-grid">
-${dcVenues.map(dcVenueCard).join("\n")}
+${dcVenues.map((venue) => dcVenueCard(venue, today)).join("\n")}
         </div>
       </section>
       <section class="container page-section" id="dc-metro">
@@ -252,7 +263,7 @@ ${body}
 
 // Maintenance clock for site-maintenance.mjs: official facts age 14 days; nothing renews automatically.
 export function dcItineraryMaintenance(today) {
-  const official = [...dcVenues.flatMap((venue) => [[venue.source], ...(venue.extraSources || []).map(([url, , on]) => [url, on])]), [dcMetro.source]];
+  const official = [...dcVenues.flatMap((venue) => [[venue.source, venue.sourceOn], ...(venue.extraSources || []).map(([url, , on]) => [url, on])]), [dcMetro.source]];
   return {
     page_url: `https://familytripwise.com/${dcItineraryPath}`,
     model_path: "tools/page-generation/washington-dc-itinerary-page.mjs",

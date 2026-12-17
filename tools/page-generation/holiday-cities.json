@@ -5997,6 +5997,12 @@
       "news": [
         {
           "until": "2027-01-03",
+          "name": "Rare dinosaur skull",
+          "text": "an Ankylosaurus, free at the Natural History Museum, Dec 18 to Jan 3 (Smithsonian, read Dec 17).",
+          "href": "#ankylosaurus-skull"
+        },
+        {
+          "until": "2027-01-03",
           "name": "Great Hall Roller Rink",
           "text": "indoor roller skating at the National Building Museum, Dec 17 to Jan 10; ≈ $74 for 4 with skates (museum, read Dec 17).",
           "href": "#building-museum-rink"
@@ -6087,6 +6093,7 @@
           "ids": [],
           "why": [
             "Every day: free {link:seasons-greenings|outdoor garden trains}, 10 a.m. to 5 p.m.",
+            "Indoors, every day: a free {link:ankylosaurus-skull|rare dinosaur skull}, new Dec 18, 10 a.m. to 5:30 p.m.",
             "Sat and Sun: {link:mount-vernon|Mount Vernon's lit maze and camel}, 5:30 to 8:30 p.m., {cost:mount-vernon}. The fireworks, about 8 p.m., are loud and late for small kids."
           ],
           "from": "2026-12-17",
@@ -6127,7 +6134,8 @@
             {
               "text": "If it rains, Sat to Mon: {link:building-museum-rink|indoor roller skating}, {cost:building-museum-rink}.",
               "until": "2026-12-28"
-            }
+            },
+            "Any day, indoors: a free {link:ankylosaurus-skull|rare dinosaur skull}, 10 a.m. to 5:30 p.m."
           ],
           "until": "2026-12-30"
         },
@@ -6148,14 +6156,16 @@
         {
           "label": "Rain or bitter cold",
           "ids": [
+            "ankylosaurus-skull",
             "building-museum-rink"
           ],
-          "why": "Indoor skating plus the museum's exhibitions on one ticket; closed Tuesdays and Wednesdays."
+          "why": "The skull is free, daily. The rink's ticket includes the museum's exhibitions; closed Tuesdays and Wednesdays."
         },
         {
           "label": "Keeping tickets at zero",
           "ids": [
             "seasons-greenings",
+            "ankylosaurus-skull",
             "national-tree",
             "holiday-market",
             "wharf-boat-parade",
@@ -6200,6 +6210,12 @@
             "dec24": "10 a.m. to 5 p.m.",
             "dec25": "closed",
             "dec24_pick": true
+          },
+          {
+            "id": "ankylosaurus-skull",
+            "short": "Dinosaur skull (Natural History Museum)",
+            "dec24": "10 a.m. to 5:30 p.m.",
+            "dec25": "closed"
           },
           {
             "id": "washington-harbour-rink",
@@ -6349,6 +6365,58 @@
             }
           ],
           "observed_on": "2026-12-14"
+        },
+        {
+          "id": "ankylosaurus-skull",
+          "name": "Rare Dinosaur Skull (Ankylosaurus)",
+          "place": "National Museum of Natural History, on the National Mall (indoors)",
+          "dates": [
+            "Dec 18, 2026 to Jan 3, 2027; 10 a.m. to 5:30 p.m. daily.",
+            {
+              "text": "Closed Dec 25.",
+              "until": "2026-12-25"
+            }
+          ],
+          "start_on": "2026-12-18",
+          "end_on": "2027-01-03",
+          "table_when": "Dec 18 to Jan 3",
+          "answer_when": "to Jan 3",
+          "free": true,
+          "cost_note": "Free: the museum charges no admission and needs no tickets.",
+          "kids": [
+            "The skull of an Ankylosaurus, an armored dinosaur that lived alongside T. rex 67 million years ago; the Smithsonian says it is only the fourth ever found",
+            "In the FossiLab, a working fossil lab in the first-floor fossil hall",
+            "Strollers and small pushed wagons are allowed inside"
+          ],
+          "extra": "Food and getting there; we saw no prices.",
+          "extra_stale": "Food and getting there; we saw no prices.",
+          "watch": [
+            "It's one skull and some armor plates, not a full skeleton. The museum doesn't say where it goes after Jan 3.",
+            {
+              "text": "The Atrium Café closes at 3 p.m., or 5 p.m. from Dec 26 to Jan 3.",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "The Atrium Café is open 11 a.m. to 5 p.m. through Jan 3.",
+              "from": "2026-12-26",
+              "until": "2027-01-03"
+            }
+          ],
+          "sources": [
+            {
+              "label": "Smithsonian news release (Dec 2)",
+              "url": "https://www.si.edu/newsdesk/releases/smithsonian-acquires-exceptionally-complete-skull-iconic-armored-dinosaur-lived"
+            },
+            {
+              "label": "Natural History Museum: plan your visit",
+              "url": "https://naturalhistory.si.edu/visit"
+            },
+            {
+              "label": "Museum dining page",
+              "url": "https://naturalhistory.si.edu/visit/dining-shopping"
+            }
+          ],
+          "observed_on": "2026-12-17"
         },
         {
           "id": "holiday-market",

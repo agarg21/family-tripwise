@@ -2193,6 +2193,35 @@
         "cost": "Free; $20 a person suggested. No passes needed for Christmas Eve.",
         "catch": "One cathedral page still mentions paid tickets. Dec 24-25 visiting hours aren't posted."
       }
+    },
+    {
+      "id": "dc-ankylosaurus-skull-2026",
+      "type": "event",
+      "city": "Washington, DC",
+      "title": "Rare dinosaur skull in Washington, DC: free to see Dec 18 to Jan 3",
+      "when": "Friday, December 18, 2026 to Sunday, January 3, 2027, 10 a.m. to 5:30 p.m. daily; closed Christmas Day. It's at the Smithsonian's National Museum of Natural History, on the National Mall.",
+      "cost": "Free: no admission charge and no tickets. Food is extra, and there is no Smithsonian parking on the National Mall.",
+      "booking": "Nothing to book. The skull is in the FossiLab, a working fossil lab in the first-floor fossil hall.",
+      "family": "Ankylosaurus was an armored dinosaur that lived alongside T. rex 67 million years ago. The Smithsonian says this is only the fourth skull ever found. You'll see the skull and some armor plates, not a full skeleton. Strollers are allowed. Closest Metro: Federal Triangle.",
+      "official_url": "https://www.si.edu/newsdesk/releases/smithsonian-acquires-exceptionally-complete-skull-iconic-armored-dinosaur-lived",
+      "source_label": "Smithsonian news release (Dec 2)",
+      "more_sources": [
+        {
+          "label": "Natural History Museum: plan your visit",
+          "url": "https://naturalhistory.si.edu/visit"
+        }
+      ],
+      "observed_on": "2026-12-17",
+      "starts_on": "2026-12-18",
+      "sort_on": "2026-12-18",
+      "expires_on": "2027-01-03",
+      "third_party": false,
+      "post": {
+        "when": "Dec 18-Jan 3, 10 a.m.-5:30 p.m. daily; closed Dec 25. Natural History Museum, National Mall.",
+        "cost": "Free, no tickets needed.",
+        "catch": "Only the fourth Ankylosaurus skull ever found, says the Smithsonian. Not a full skeleton.",
+        "chip": "In the first-floor fossil hall. Strollers allowed."
+      }
     }
   ]
 }

@@ -1632,3 +1632,13 @@ test("New York, DC, Boston, San Antonio and Las Vegas name a plan for this weeke
   assert.equal(line("new-york-city", "2026-12-25", "Keeping tickets at zero"), "");
   assert.match(line("new-york-city", "2026-12-26", "Keeping tickets at zero"), /st-john-divine/);
 });
+
+test("DC rare dinosaur skull (read Dec 17): free outing, plan lines and news drop after Jan 3", () => {
+  const dc = (day) => holidayCityPage("washington-dc", data, day).replaceAll("\u00a0", " ");
+  const now = dc("2026-12-18");
+  assert.match(now, /id="ankylosaurus-skull"/);
+  assert.match(now, /a free <a href="#ankylosaurus-skull">rare dinosaur skull<\/a>, new Dec 18/);
+  assert.match(dc("2026-12-27"), /Any day, indoors: a free <a href="#ankylosaurus-skull">/);
+  assert.doesNotMatch(dc("2026-12-27"), /Café closes at 3 p\.m\./);
+  assert.doesNotMatch(dc("2027-01-04"), /ankylosaurus/i);
+});
