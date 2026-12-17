@@ -3157,6 +3157,14 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
   #holiday-answer { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: var(--s-6); align-items: start; }
   #holiday-answer .holiday-answer-figure { margin: 0; }
 }
+/* Design P2, 12-17: on the Christmas city pages the price runs across the top and the answers use two columns, so no corner of the box is empty. */
+@media (min-width: 900px) {
+  .holiday-city #holiday-answer { display: block; }
+  .holiday-city #holiday-answer .holiday-answer-figure { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: var(--s-6); align-items: end; max-width: none; margin-bottom: var(--s-4); padding-bottom: var(--s-3); border-bottom: 1px solid var(--c-line); }
+  .holiday-city .holiday-answer-figure small { grid-area: 1 / 2 / 3 / 3; margin: 0 0 var(--s-1); }
+  .holiday-city #holiday-answer ul { max-width: none; columns: 2; column-gap: var(--s-7); }
+  .holiday-city #holiday-answer li { break-inside: avoid; }
+}
 
 /* Q21 (owner 2026-11-04): one readable line width for running text everywhere.
    --w-text and --w-read are about 70 characters. Low specificity on purpose: narrower page rules still win. */

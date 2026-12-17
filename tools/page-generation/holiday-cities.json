@@ -22,6 +22,30 @@
           "why": "Carousel, train, real-snow sledding and Santa all in one ticket, in one square."
         },
         {
+          "label": "Kids under 6, after Dec 23",
+          "ids": [
+            "jungle-bells"
+          ],
+          "why": "Light shows from 5 p.m. and kids' stage shows come with a zoo ticket, {cost:jungle-bells}. Free instead: the Hotel del's 10-minute light show, nightly 5 to 9 p.m.",
+          "until": "2027-01-03"
+        },
+        {
+          "label": "Dec 26 to 30",
+          "ids": [
+            "holiday-bowl-parade",
+            "rady-ice-rink"
+          ],
+          "partial": true,
+          "why": [
+            {
+              "text": "Giant balloons and floats, free, Mon Dec 28 at 8 a.m.",
+              "until": "2026-12-28"
+            },
+            "The rink is open daily, {cost:rady-ice-rink@2026-12-26} with skates."
+          ],
+          "until": "2026-12-30"
+        },
+        {
           "label": "Ages 4 and 8 together",
           "ids": [
             "legoland-bricktacular"
@@ -63,19 +87,21 @@
         },
         "items": [
           {
-            "id": "rady-ice-rink",
-            "short": "Rady Children's Ice Rink",
-            "dec24": "10 a.m. to 5 p.m. and 5:30 to 7:30 p.m.",
-            "dec25": "open",
-            "dec25_note": "noon to 5 p.m. and 5:30 to 7:30 p.m."
-          },
-          {
             "id": "jungle-bells",
             "short": "San Diego Zoo",
             "read": "2026-12-14",
             "dec24": "Santa's Factory noon to 4 p.m.; no Jungle Bells that night",
             "dec25": "open",
-            "dec25_note": "Jungle Bells lights to 8 p.m.; Santa's Factory noon to 8 p.m.; opening time not posted"
+            "dec25_note": "Jungle Bells lights to 8 p.m.; Santa's Factory noon to 8 p.m.; opening time not posted",
+            "dec24_pick": true,
+            "dec25_pick": true
+          },
+          {
+            "id": "rady-ice-rink",
+            "short": "Rady Children's Ice Rink",
+            "dec24": "10 a.m. to 5 p.m. and 5:30 to 7:30 p.m.",
+            "dec25": "open",
+            "dec25_note": "noon to 5 p.m. and 5:30 to 7:30 p.m."
           },
           {
             "id": "legoland-bricktacular",
@@ -1321,8 +1347,30 @@
         {
           "id": "holiday-wonderland",
           "label": "Our pick for under 6",
-          "note": "≈ $96 to $136 for 4; nightly from 4 p.m. to Dec 23, with real snow, a train and Santa in one ticket",
+          "note": "≈ $96 to $136 for 4; nightly from 4 p.m. to Dec 23, with real snow, a train and Santa in one ticket; after that, the zoo's Jungle Bells",
           "until": "2026-12-23"
+        },
+        {
+          "id": "jungle-bells",
+          "label": "Our pick for under 6",
+          "note": [
+            {
+              "text": "at the zoo: Santa noon to 4 p.m. on Christmas Eve, no lights that night; {cost:jungle-bells}",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "at the zoo: Santa noon to 8 p.m. on Christmas Day, light shows from 5 p.m.; {cost:jungle-bells}",
+              "from": "2026-12-25",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "at the zoo to Jan 3: kids' stage shows, then light shows from 5 p.m.; {cost:jungle-bells}",
+              "from": "2026-12-26",
+              "until": "2027-01-03"
+            }
+          ],
+          "from": "2026-12-24",
+          "until": "2027-01-03"
         },
         {
           "id": "rady-ice-rink",
@@ -1532,12 +1580,26 @@
               "until": "2026-12-13"
             },
             {
-              "text": "free train, snow and Santa, Fri to Sun through Dec 20",
+              "text": "free train, snow and Santa, Fri to Sun through Dec 20; after that, Now Snowing in Celebration, free to enter, nightly to Dec 31",
               "from": "2026-12-14",
               "until": "2026-12-20"
             }
           ],
           "until": "2026-12-20"
+        },
+        {
+          "id": "now-snowing",
+          "label": "Our pick for under 6",
+          "note": "in Celebration: free to enter, nightly to Dec 31, with snow from 6 p.m.; rides cost extra",
+          "from": "2026-12-21",
+          "until": "2026-12-31"
+        },
+        {
+          "id": "crayola-christmas",
+          "label": "Our pick for under 6",
+          "note": "indoor crafts at Crayola Experience to Jan 3, {cost:crayola-christmas} plus tax",
+          "from": "2027-01-01",
+          "until": "2027-01-03"
         },
         {
           "id": "eola-tree-show",
@@ -1568,6 +1630,15 @@
           "why": "Gator park 10 a.m. to 5 p.m. (it says it opens on all holidays; call to confirm), then the free tree show from 5:45 p.m.",
           "from": "2026-12-15",
           "until": "2026-12-25"
+        },
+        {
+          "label": "Dec 26 to 30",
+          "ids": [
+            "crayola-christmas",
+            "now-snowing"
+          ],
+          "why": "Indoor crafts by day (open to 8 p.m., {cost:crayola-christmas} plus tax), then free snow in Celebration from 6 p.m.",
+          "until": "2026-12-30"
         },
         {
           "label": "Before Thanksgiving, Nov 14 to 22",
@@ -1707,11 +1778,20 @@
         "by_day": true,
         "items": [
           {
+            "id": "crayola-christmas",
+            "short": "Crayola Experience",
+            "dec24": "10 a.m. to 4 p.m.",
+            "dec25": "closed",
+            "read": "2026-12-15",
+            "dec24_pick": true
+          },
+          {
             "id": "eola-tree-show",
             "short": "Lake Eola tree show",
             "dec24": "nightly show from 5:45 p.m.",
             "dec25": "open",
-            "dec25_note": "nightly show from 5:45 p.m."
+            "dec25_note": "nightly show from 5:45 p.m.",
+            "dec25_pick": true
           },
           {
             "id": "gatorland-ho-down",
@@ -1750,13 +1830,6 @@
             "dec24": "from 5:30 p.m. (last night for paid Santa photos; rides extra)",
             "dec25": "open",
             "dec25_note": "listed nightly from 5:30 p.m. (no Santa; rides extra), confirm"
-          },
-          {
-            "id": "crayola-christmas",
-            "short": "Crayola Experience",
-            "dec24": "10 a.m. to 4 p.m.",
-            "dec25": "closed",
-            "read": "2026-12-15"
           },
           {
             "id": "orlando-ballet-nutcracker",
@@ -10044,10 +10117,10 @@
         {
           "label": "Christmas Eve, Thu Dec 24",
           "ids": [
-            "griffin-msi",
+            "ccm-winter-weeks",
             "christkindlmarket"
           ],
-          "why": "Museum from 9:30 a.m. (Hyde Park, so allow travel time), then the downtown market before it closes at 4 p.m.",
+          "why": "Museum 10 a.m. to 2 p.m. at Navy Pier, then the downtown market before it closes at 4 p.m.",
           "from": "2026-12-15",
           "until": "2026-12-24"
         },
@@ -10059,6 +10132,15 @@
           "why": "Check its hours first. Backup: a walk on the Morton Arboretum grounds in Lisle, free by day.",
           "from": "2026-12-15",
           "until": "2026-12-25"
+        },
+        {
+          "label": "Dec 26 to 30",
+          "ids": [
+            "ccm-winter-weeks",
+            "zoolights"
+          ],
+          "why": "Museum by day, 10 a.m. to 5 p.m., then the zoo lights from 4:30 p.m. Both: {cost:ccm-winter-weeks+zoolights}, bought ahead.",
+          "until": "2026-12-30"
         },
         {
           "label": "Kids under 6",
@@ -10126,11 +10208,18 @@
         "eve_unknown": true,
         "items": [
           {
+            "id": "ccm-winter-weeks",
+            "short": "Chicago Children's Museum",
+            "dec24": "10 a.m. to 2 p.m., indoors, dance party at 11:15 a.m.",
+            "dec25": "closed",
+            "dec24_pick": true,
+            "read": "2026-12-17"
+          },
+          {
             "id": "griffin-msi",
             "short": "Griffin Museum of Science and Industry",
             "dec24": "9:30 a.m. to 4 p.m., indoors, strollers fine in most areas",
             "dec25": "closed",
-            "dec24_pick": true,
             "dec24_cost": "Museum admission: check price"
           },
           {
@@ -10194,14 +10283,6 @@
             "id": "bass-pro-santa",
             "short": "Bass Pro Santa (Bolingbrook)",
             "dec24": "last day",
-            "dec24_check": true
-          },
-          {
-            "id": "ccm-winter-weeks",
-            "short": "Chicago Children's Museum",
-            "dec24": "not confirmed open; Navy Pier itself lists 11 a.m. to 5 p.m.",
-            "dec25": "closed",
-            "dec25_note": "Navy Pier is closed",
             "dec24_check": true
           },
           {
@@ -11493,9 +11574,18 @@
           "name": "Winter Weeks of Play at Chicago Children's Museum",
           "place": "Navy Pier, 700 E. Grand Ave, Streeterville",
           "dates": [
-            "Dec 21, 2026 to Jan 3, 2027, with longer hours over the break (times on the museum's page).",
+            "Dec 21, 2026 to Jan 3, 2027, 10 a.m. to 5 p.m. on most days.",
             {
-              "text": "New Year's Eve, Thu Dec 31: open 10 a.m. to 2 p.m. New Year's Day: noon to 5 p.m.",
+              "text": "Christmas Eve 10 a.m. to 2 p.m.; closed Christmas Day.",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "Closed Christmas Day.",
+              "from": "2026-12-25",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "New Year's Eve, Thu Dec 31: 10 a.m. to 2 p.m. New Year's Day: noon to 5 p.m.",
               "until": "2026-12-31"
             },
             {
@@ -11514,13 +11604,32 @@
           "cost_basis": "$21 a person with proof of Illinois residency, $25 otherwise, age 1 and up",
           "kids": [
             {
-              "text": "Winter Celebration Dance Party: 11:15 a.m. on Dec 31, 1:15 p.m. on Jan 1",
+              "text": "Winter Celebration Dance Party: 11:15 a.m. on Dec 21 to 24, 28 and 31; 1:15 p.m. on Jan 1",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "Winter Celebration Dance Party: 11:15 a.m. on Dec 28 and 31; 1:15 p.m. on Jan 1",
+              "from": "2026-12-25",
+              "until": "2026-12-28"
+            },
+            {
+              "text": "Winter Celebration Dance Party: 11:15 a.m. on Dec 31; 1:15 p.m. on Jan 1",
+              "from": "2026-12-29",
               "until": "2026-12-31"
             },
             {
               "text": "Winter Celebration Dance Party: 1:15 p.m. on Jan 1",
               "from": "2027-01-01",
               "until": "2027-01-01"
+            },
+            {
+              "text": "Craft a Crown table: Dec 26, 27, 29 and 30 and Jan 2, 10 a.m. to noon and 1 to 3 p.m.",
+              "until": "2026-12-30"
+            },
+            {
+              "text": "Craft a Crown table: Jan 2, 10 a.m. to noon and 1 to 3 p.m.",
+              "from": "2026-12-31",
+              "until": "2027-01-02"
             },
             "Under 1 free; strollers allowed, with stroller parking by many exhibits"
           ],
@@ -11531,14 +11640,14 @@
           "watch": [
             "Tickets are for entry periods, and the museum encourages buying ahead. Re-entry may be limited on busy days.",
             {
-              "text": "Dec 24 and 25: the museum posts no hours for either day. Navy Pier, the building it's in, lists 11 a.m. to 5 p.m. on Dec 24 and is closed Dec 25.",
-              "until": "2026-12-25"
+              "text": "Dec 24: the museum lists 10 a.m. to 2 p.m., but Navy Pier, the building it's in, lists 11 a.m. to 5 p.m. Check before coming for 10.",
+              "until": "2026-12-24"
             }
           ],
           "observed_on": "2026-12-15",
           "sources": [
             {
-              "label": "Chicago Children's Museum: Winter Weeks of Play (read Dec 2)",
+              "label": "Chicago Children's Museum: Winter Weeks of Play (hours, read Dec 17)",
               "url": "https://www.chicagochildrensmuseum.org/winter-weeks-of-play"
             },
             {
@@ -11677,7 +11786,7 @@
       ],
       "news": [
         {
-          "text": "Christkindlmarket downtown 11 a.m. to 4 p.m.; Griffin Museum 9:30 a.m. to 4 p.m.; Santa photos at Skydeck 10 a.m. to 5 p.m. (checked Dec 14 and 15).",
+          "text": "Christkindlmarket downtown 11 a.m. to 4 p.m.; Children's Museum 10 a.m. to 2 p.m.; Griffin Museum 9:30 a.m. to 4 p.m.; Santa photos at Skydeck 10 a.m. to 5 p.m. (checked Dec 14 to 17).",
           "until": "2026-12-24",
           "name": "Christmas Eve hours",
           "href": "#holiday-xmas-title"
@@ -11813,6 +11922,47 @@
           "label": "Free Mondays through Dec 14",
           "note": "reserve a week ahead",
           "until": "2026-12-14"
+        },
+        {
+          "id": "zoolights",
+          "label": "Our pick for under 6",
+          "note": "{cost:zoolights} bought ahead, Santa nightly to Dec 23; from Dec 26, the Children's Museum, {cost:ccm-winter-weeks}",
+          "from": "2026-12-17",
+          "until": "2026-12-23"
+        },
+        {
+          "id": "ccm-winter-weeks",
+          "label": "Our pick for under 6",
+          "note": "Christmas Eve 10 a.m. to 2 p.m., {cost:ccm-winter-weeks}",
+          "from": "2026-12-24",
+          "until": "2026-12-24"
+        },
+        {
+          "id": "ccm-winter-weeks",
+          "label": "Our pick for under 6",
+          "note": [
+            {
+              "text": "indoors, 10 a.m. to 5 p.m. to Dec 30, {cost:ccm-winter-weeks}",
+              "until": "2026-12-30"
+            },
+            {
+              "text": "indoors, 10 a.m. to 2 p.m. on Dec 31, {cost:ccm-winter-weeks}",
+              "from": "2026-12-31",
+              "until": "2026-12-31"
+            },
+            {
+              "text": "indoors, noon to 5 p.m. on Jan 1, 10 to 5 on Jan 2 and 3, {cost:ccm-winter-weeks}",
+              "from": "2027-01-01",
+              "until": "2027-01-01"
+            },
+            {
+              "text": "indoors, 10 a.m. to 5 p.m., last day Jan 3, {cost:ccm-winter-weeks}",
+              "from": "2027-01-02",
+              "until": "2027-01-03"
+            }
+          ],
+          "from": "2026-12-26",
+          "until": "2027-01-03"
         },
         {
           "id": "skydeck-holidays",

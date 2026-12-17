@@ -70,6 +70,7 @@ export function validateHolidayCity(city) {
     if (m.organizer && (!m.organizer.name || !(ev.sources ?? []).some((src) => src.url === m.organizer.url))) errors.push(`${ev.id}: event_markup organizer needs a name and one of the event's source URLs`);
     if (m.performer && (!m.performer.name || !["PerformingGroup", "DanceGroup", "MusicGroup", "TheaterGroup"].includes(m.performer.type))) errors.push(`${ev.id}: event_markup performer needs a name and a group type`);
   }
+  for (const [, ids] of JSON.stringify([city.highlights ?? [], city.picks]).matchAll(COST_TOKEN)) for (const id of ids.split("+")) if (!city.events.some((ev) => ev.id === id && ev.cost_low)) errors.push(`cost token: ${id} has no price`);
   for (const p of city.picks) for (const id of p.ids) if (!city.events.some((ev) => ev.id === id)) errors.push(`pick ${p.label}: unknown ${id}`);
   return errors;
 }
@@ -421,6 +422,15 @@ ${items.map((it) => `              <tr><th scope="row"><a href="${e(it.id ? `#${
 }
 
 // A highlight runs to its until date, and from its optional from date (NYC: the Christmas Day line, Dec 15-25).
+// {cost:id}, {cost:a+b} (a sum) or {cost:id@2026-12-26} (the price step on that day) in a highlight note or pick: the card's own
+// price for 4, so a pick never shows a figure its card has already hidden. Every card named must still have a fresh price.
+const COST_TOKEN = /\{cost:([a-z0-9+-]+)(?:@(\d{4}-\d{2}-\d{2}))?\}/g;
+const withCosts = (text, city, today) => String(text ?? "").replace(COST_TOKEN, (_, ids, on) => {
+  const list = ids.split("+").map((id) => stepped(city.events.find((ev) => ev.id === id), on ?? today));
+  if (!list.every((ev) => paidCard(ev, today))) return "check live for prices";
+  return `${range({ cost_low: sumOf(list, "cost_low"), cost_high: sumOf(list, "cost_high"), cost_from: list.some((ev) => ev.cost_from) }).replace("From", "from")} for 4`.replaceAll(" ", "\u00a0");
+});
+const sumOf = (list, key) => list.reduce((n, ev) => n + ev[key], 0);
 const highlightOn = (h, today) => today <= h.until && !(h.from && today < h.from);
 export function holidayCityPage(slug, data = holidayCitiesData(), today = easternDate()) {
   const city = data.cities[slug];
@@ -468,7 +478,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   // until: a dated pick (for example a holiday weekend) drops itself after that day.
   const picks = city.picks.filter((p) => (!p.until || today <= p.until) && !(p.from && today < p.from)).map((p) => {
     const list = p.ids.map(byId).filter((ev) => ev && (!p.sensory || today <= ev.sensory_until));
-    return list.length === p.ids.length || ((p.sensory || p.partial) && list.length) ? `<li><strong>${e(p.label)}:</strong> ${list.map(link).join(", ")}. ${e(dated(p.why, today))}</li>` : "";
+    return list.length === p.ids.length || ((p.sensory || p.partial) && list.length) ? `<li><strong>${e(p.label)}:</strong> ${list.map(link).join(", ")}. ${e(withCosts(dated(p.why, today), city, today))}</li>` : "";
   }).join("");
   const nyeFirst = newYearsOn(city, today) && today > dayBefore(`${city.new_years.until.slice(0, 4)}-12-26`);
   const also = city.also.items.filter((i) => today <= i.until);
@@ -502,7 +512,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
 ${events.length ? `      <section id="holiday-answer" class="container answer-box" aria-label="The short answer">
         ${paidMode ? `<p class="holiday-answer-figure"><span>Paid outings: tickets for 4, per outing</span><strong>≈ $${low}${high > low ? ` to $${high}` : ""}</strong><small>${e(answerNote(dated(city.answer_note, today), paid.length))}</small></p>` : city.answer_free_figure && free.length ? `<p class="holiday-answer-figure"><span>${e(city.answer_free_figure.label)}</span><strong>${free.length} of ${events.length} free</strong><small>${e(city.answer_free_figure.note)}</small></p>` : ""}
         <ul>
-          ${(city.highlights ?? []).filter((h) => byId(h.id) && highlightOn(h, today)).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${dated(h.note, today) ? `, ${e(dated(h.note, today))}` : ""}${h.days_link && city.christmas_days && today <= city.christmas_days.until ? ` (<a href="#holiday-xmas-title">${today < city.christmas_days.until ? "see both days" : "see the list"}</a>)` : ""}</li>`).join("")}
+          ${(city.highlights ?? []).filter((h) => byId(h.id) && highlightOn(h, today)).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${dated(h.note, today) ? `, ${e(withCosts(dated(h.note, today), city, today))}` : ""}${h.days_link && city.christmas_days && today <= city.christmas_days.until ? ` (<a href="#holiday-xmas-title">${today < city.christmas_days.until ? "see both days" : "see the list"}</a>)` : ""}</li>`).join("")}
           ${newYearsOn(city, today) ? `<li><strong>New Year&#39;s Eve:</strong> ${e(city.new_years.answer)} (<a href="#new-years-eve">see the list</a>)</li>
           ` : ""}${freeParts.length ? `<li><strong>Free:</strong> ${freeSummary}</li>` : ""}
           ${(foldFreeWith ? [] : freeWith).map((ev) => `<li><strong>${e(ev.free_with)}:</strong> ${link(ev)}</li>`).join("")}
