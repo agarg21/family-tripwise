@@ -35,7 +35,7 @@ test("closed days match the dated record", () => {
 
 test("New Year's Eve never sends families to Fremont Street or a regular museum visit", () => {
   for (const day of ["2026-12-17", "2026-12-26", "2026-12-31"]) {
-    assert.match(renderLasVegasHolidayHours(day), /Fremont Street's party is 21 and over/);
+    assert.match(renderLasVegasHolidayHours(day), /Skip Fremont Street: its party is 21 and over, two local guides say/);
     assert.match(vegas(day, "DISCOVERY").note, /Dec 31: ticketed party/);
     assert.match(lasVegasHolidayWording(day).dayTwo, /Dec 31/);
   }
@@ -43,7 +43,7 @@ test("New Year's Eve never sends families to Fremont Street or a regular museum 
 });
 
 test("Kennedy Space Center and Crayola hours follow their dated lists", () => {
-  assert.equal(orlando("2026-12-17", "Crayola").note, "To 8 on Dec 19, Dec 21-23 and Dec 26-30. To 6 on Dec 20, Dec 31 and Jan 1. To 4 on Dec 24.");
+  assert.equal(orlando("2026-12-17", "Crayola").note, "To 8 on Dec 19, Dec 21-23, Dec 26-30 and Jan 2. To 6 on Dec 20, Dec 31, Jan 1 and Jan 3. To 4 on Dec 24.");
   assert.equal(orlando("2026-12-17", "Kennedy").note, "To 7 on Dec 20-24 and Dec 26-30. To 6 on Dec 31-Jan 3. To 5 on Dec 19. Last entry an hour before closing.");
   assert.equal(orlando("2026-12-25", "Kennedy").note, "To 7 on Dec 26-30. To 6 on Dec 31-Jan 3. Last entry an hour before closing.");
   assert.equal(orlando("2027-01-02", "Kennedy").note, "To 6 on Dec 31-Jan 3. Last entry an hour before closing.");
@@ -54,8 +54,20 @@ test("every day's box reads as whole sentences, and all of it leaves after Janua
     const day = new Date(time).toISOString().slice(0, 10);
     for (const render of [renderLasVegasHolidayHours, renderOrlandoHolidayHours]) assert.doesNotMatch(render(day), /undefined|NaN|, ,|Closed \.|\(\)/, day);
   }
-  assert.equal(orlando("2027-01-02", "Crayola").note, "To 8 on Saturday, 6 on Sunday.");
+  assert.equal(orlando("2027-01-03", "Crayola").note, "To 6 on Jan 3.");
+  assert.equal(vegas("2027-01-03", "garden").hours, "Check hours");
+  assert.equal(lasVegasHolidayWording("2027-01-01").dayTwo, "not a Monday or Jan 1");
   assert.equal(renderLasVegasHolidayHours("2027-01-04"), "");
   assert.equal(renderOrlandoHolidayHours("2027-01-04"), "");
   assert.deepEqual(lasVegasHolidayWording("2027-01-04"), { glance: "", dayTwo: "not a Monday", dayTwoTip: "Not a Monday.", party: "" });
+});
+
+test("claims the pages cannot confirm stay hedged, and links land", () => {
+  assert.match(vegas("2026-12-25", "Red Rock").note, /closes at noon, another says last entry is noon/);
+  assert.doesNotMatch(vegas("2026-12-26", "Red Rock").note, /Dec 25/);
+  assert.match(orlando("2026-12-17", "swan").note, /doesn't mention holidays/);
+  assert.match(renderOrlandoHolidayHours("2026-12-17"), /call to confirm/);
+  for (const city of ["las-vegas", "orlando"]) for (const id of ["holiday-xmas-title", "new-years-eve"]) {
+    if (buildDay() <= "2026-12-24") assert.ok(read(`holidays/${city}-christmas-with-kids.html`).includes(`id="${id}"`), `${city} ${id}`);
+  }
 });

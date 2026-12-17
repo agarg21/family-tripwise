@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { activityPath, checkedOn, sourceCheckedOn, activities, moreOutings, parkDays, sources, seaLifeTicket, admissionTariffs } from "./orlando-activity-data.mjs";
 const shortDate = iso => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US",{timeZone:"UTC",month:"short",day:"numeric"}).replace(" ","\u00a0");
-import { renderOrlandoHolidayHours } from "./orlando-winter-hours.mjs";
+import { orlandoHolidayGlance, renderOrlandoHolidayHours } from "./orlando-winter-hours.mjs";
 import { contributorCredit } from "./contributors.mjs";
 import { siteHeader, siteEnd, addHolidayLink } from "./site-chrome.mjs";
 import { withLinkPreview } from "./link-previews.mjs";
@@ -150,7 +150,7 @@ ${contributorCredit()}<p>Twelve outings beyond the big theme parks, cheapest fir
 <p><strong>Free or close to it:</strong> Lake Eola Park lists no entry price and Fun Spot is free to walk into. Kids who swim? Wekiwa Springs is $6 a car, by reservation.</p>
 <p><strong>Three easy days, ≈ $202 in tickets:</strong> Leu Gardens, the boat tour, then the Science Center. Parking, food and hotel extra.</p>
 <p><strong>A theme park day instead:</strong> 4 tickets start at about $276 at LEGOLAND (read Dec 7) and $501 at Disney (GoParkDay, Nov 17). <a href="#park-day">Compare park prices</a>.</p>
-</section>
+${orlandoHolidayGlance()}</section>
 <section class="container media-section hero-photo-section"><figure class="licensed-photo hero-photo"><img src="../images/orlando-lake-eola.webp" width="1440" height="1080" loading="eager" fetchpriority="high" decoding="async" alt="Lake Eola fountain and downtown Orlando buildings."><figcaption>Lake Eola, downtown Orlando. Photo by David Akers via <a href="https://commons.wikimedia.org/wiki/File:Lake_eola_in_Orlando_Florida_with_fountain.jpg">Wikimedia Commons</a>, public domain; cropped.</figcaption></figure></section>
 ${renderOrlandoHolidayHours()}<section class="container trust-panel" aria-label="Review status"><p><strong>Outing prices checked:</strong> December 11-16, 2026</p><p>Outing prices are the venues' own. Ages, "why go" and visit times are our estimates unless marked. We research online and have not visited.</p></section>
 <section class="container page-section" id="orl-activity-comparison" aria-labelledby="compare"><div class="section-heading"><p class="eyebrow">Compare outings</p><h2 id="compare">12 Outings, Cheapest First</h2></div>

@@ -2186,7 +2186,7 @@ export const itineraryPages = {
     ],
     dayPlans: [
       ["Day 1: the Strip for free", "$0\nArriving Friday afternoon is fine.", [
-        ["Afternoon", "See the flamingos, koi and turtles at the Flamingo Wildlife Habitat, open until 8 p.m. Then rest at the hotel."],
+        ["Afternoon", "See the flamingos, koi and turtles at the Flamingo Wildlife Habitat, usually open until 8 p.m. Then rest at the hotel."],
         ["Early dinner", "Eat before the last stop. Coming from the East Coast, 6 p.m. feels like 9 p.m. to the kids."],
         ["Evening", "Bellagio garden, then the fountains outside: every 30 minutes from 3 p.m. on weekdays, from noon on weekends. The garden's holiday display ends January 2, 2027; after that, check it is open."]
       ], "After one fountain show. If the garden is closed, the fountains are enough."],
@@ -2197,7 +2197,7 @@ export const itineraryPages = {
         ["Kids under 6", "Flip it: museum at opening (10 a.m., noon on Sundays), then a nap. Skip the light show."]
       ], "After the 6 p.m. show. Fremont Street gets loud and the shows run until 2 a.m."],
       ["Day 3: sharks on the South Strip", "About $110\nAll for Shark Reef, at a late-December price.", [
-        ["Morning", "Shark Reef Aquarium at Mandalay Bay, open from 10 a.m. It is indoors, so heat and rain don't matter."],
+        ["Morning", "Shark Reef Aquarium at Mandalay Bay, usually open from 10 a.m. It is indoors, so heat and rain don't matter."],
         ["Midday", "Lunch nearby. A free tram links Mandalay Bay, Luxor and Excalibur; check its hours that day."],
         ["Afternoon", "Fly home, or rest. Flying out? Book a flight late enough for the aquarium and lunch."]
       ], "After lunch. Got a car? Red Rock Canyon can replace this whole day: book a timed entry first."]

@@ -18,6 +18,8 @@ Why: the Las Vegas kids guide, the Las Vegas itinerary and the Orlando kids guid
 | https://fun-spot.com/orlando/plan-your-visit/ | Hours calendar needs JavaScript | Not confirmed |
 | https://www.visitsealife.com/orlando/plan-your-day/before-you-visit/opening-hours/ | Only Dec 17 (10-7) and Dec 18 (10-8) shown; hours may change on holidays | Other days: check its calendar |
 
+Conflict shown on the pages: BLM's Red Rock overview (read Dec 9, las-vegas-kids-rereads-2026-12-09.md) lists Christmas Day 6 a.m. to noon; the canyon's winter page says last entry is at noon. Shark Reef: two local guides list a 4 p.m. Santa dive Dec 19-24 (las-vegas-christmas-reread-2026-12-17.md). Orlando New Year's Eve: Science Center party 11-4 per local news and Crayola party 12-4 (nye-nyc-orlando-2026-12-16.md). Swan boats: usual hours only, holidays not mentioned.
+
 Reused, not fetched again: Springs Preserve Thu-Mon 9-4, closed Christmas Day (Dec 16; last entry 3 from an undated copy of its visit page); DISCOVERY hours (Dec 16); Bellagio display to Jan 2, 24 hours (Dec 11); fountains (Travel Nevada, Dec 15); Viva Vision schedule (Dec 9); Crayola dated hours (Dec 15, no year shown; weekday hours Sun-Fri 10-6, Sat 10-8); Gatorland 10-5, "open on ALL holidays" (Dec 15); ICON Park: SEA LIFE 11-9 Dec 24 and 25 (Dec 15); Leu Gardens 9-4, last entry 3, closed Christmas Day (Dec 11); boat tour hourly 10-4, closed Christmas Day (Dec 16); Wekiwa 365 days (Dec 15); swan boats Tue-Sun 10-7 (Dec 15).
 
 Trend leads checked in the same run:
