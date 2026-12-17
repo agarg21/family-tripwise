@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-17 transactions=9
-run: {id: 2026-12-17T15:05Z, started_at: 2026-12-17T15:05Z}
-last_public_release: 7476d6f4 12-17 DC rare dinosaur skull + museum cafe hours; before: 4f721197 Christmas weekend plans
+today: 2026-12-17 transactions=10
+run: none
+last_public_release: b6db87c9 12-17 Orlando Christmas Day dining; before: 7476d6f4 DC rare dinosaur skull
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 135 in 12-16 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-17 15Z run (Dec 17 ET) G16 trend flags (live b6db87c9): the Orlando Christmas page lists 6 places to eat on Christmas Day, ≈ $126-$240 for 4 before tax and service, with a pick for ages 4 and 8. Integrity PASS_WITH_P3 (c2), persona 3.92, design 3.86 (D34). NEXT: flag t-7030c78499 (NYC package-building news, not an outing: likely close); resort status dispatch after 18:30Z; Boston Santa post for Dec 19; G18 re-price from Dec 18; RC terms Dec 19; ski openings (Las Vegas hills Dec 18, Windham Dec 19) fail QA the day after; Chicago museum hours by Dec 21.
 - 12-17 14Z run (Dec 17 ET) G16 trend flags (live 7476d6f4): free Ankylosaurus skull at the Natural History Museum, Dec 18 to Jan 3, on the DC Christmas page, /this-week/, the DC itinerary and the Dec 18 posts; itinerary cafe hours corrected (Ocean Terrace is closed except Dec 26-Jan 3). Integrity PASS_WITH_P3 (c2), persona 3.67-4.17, design 4.0. NEXT: flag t-6161650288 (Orlando Christmas Day dining), t-5bdc475817 (Chicago snow); resort status dispatch after 18:30Z; Boston Santa post for Dec 19 (moved out of Dec 18; last day Dec 19); G18 re-price from Dec 18; RC terms Dec 19; Chicago museum hours by Dec 21.
 - 12-17 12Z run (Dec 17 ET) G16 dated plans (live 4f721197): NYC, DC, Boston, San Antonio and Las Vegas Christmas pages now say what to do this weekend and Dec 26-30; all 8 city answer boxes link to the plans. Dec 26 deploy blocker on /this-week/ removed. Integrity PASS_WITH_P3 (c2), persona 3.83, design 3.86 (D34). NEXT: 3 normal trend flags (DC Smithsonian dinosaur first; 2 candlelight concerts); G18 re-price from Dec 18; RC terms Dec 19; Chicago museum hours by Dec 21.
-- 12-17 11Z run (Dec 17 ET) G05 sweep + deal flag (live cc4e75fe): Six Flags Fiesta Texas and Great America passes now show the posted Dec 27 end (were about to drop); Norwegian's sale ends Dec 21, not Dec 27; Obama Center free holidays card; EPCOT price; Dec 18 posts queued. Integrity PASS_WITH_P3 (c2), design 4.0, persona 4.07 deal pages / 3.80 cards / 4.07 posts. NEXT: G16 (Christmas pages' Dec 26-30 lines, HOLDS Dec 19); G18 re-price from Dec 18; RC terms Dec 19; Chicago museum hours by Dec 21.
