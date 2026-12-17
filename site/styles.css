@@ -3157,6 +3157,8 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
   #holiday-answer { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: var(--s-6); align-items: start; }
   #holiday-answer .holiday-answer-figure { margin: 0; }
 }
+.holiday-city #holiday-answer li { margin-bottom: var(--s-2); }
+.holiday-city #holiday-answer li a:is([href="#holiday-xmas-title"], [href="#new-years-eve"]) { white-space: nowrap; }
 /* Design P2, 12-17: on the Christmas city pages the price runs across the top and the answers use two columns, so no corner of the box is empty. */
 @media (min-width: 900px) {
   .holiday-city #holiday-answer { display: block; }

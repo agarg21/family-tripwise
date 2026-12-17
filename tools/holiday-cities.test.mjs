@@ -1542,15 +1542,15 @@ test("Orlando, San Diego and Chicago keep an open under-6 pick to Jan 3, and pic
   const box = (slug, d, src = data) => holidayCityPage(slug, src, d).split('id="holiday-answer"')[1].split("</section>")[0].replaceAll("\u00a0", " ").replaceAll("&nbsp;", " ");
   const pick = (slug, d, src) => [...box(slug, d, src).matchAll(/<strong>Our pick for under 6:<\/strong> <a href="#([^"]+)">[^<]*<\/a>([^<]*)/g)];
   const want = {
-    orlando: { "2026-12-17": "lake-eola", "2026-12-20": "lake-eola", "2026-12-21": "now-snowing", "2026-12-25": "now-snowing", "2026-12-31": "now-snowing", "2027-01-01": "crayola-christmas", "2027-01-03": "crayola-christmas" },
-    "san-diego": { "2026-12-17": "holiday-wonderland", "2026-12-23": "holiday-wonderland", "2026-12-24": "jungle-bells", "2026-12-25": "jungle-bells", "2026-12-26": "jungle-bells", "2027-01-03": "jungle-bells" },
-    // Dec 25: the museum and the zoo lights are closed; the Christmas Day card has that day's pick.
+    orlando: { "2026-12-17": "lake-eola", "2026-12-20": "lake-eola", "2026-12-21": "now-snowing", "2026-12-24": "crayola-christmas", "2026-12-25": null, "2026-12-26": "now-snowing", "2026-12-31": "now-snowing", "2027-01-01": "crayola-christmas", "2027-01-03": "crayola-christmas" },
+    "san-diego": { "2026-12-17": "holiday-wonderland", "2026-12-23": "holiday-wonderland", "2026-12-24": "jungle-bells", "2026-12-25": null, "2026-12-26": "jungle-bells", "2027-01-03": "jungle-bells" },
+    // Dec 25: the Christmas Day line and card carry that day's pick, so the box never names two.
     chicago: { "2026-12-17": "zoolights", "2026-12-23": "zoolights", "2026-12-24": "ccm-winter-weeks", "2026-12-25": null, "2026-12-26": "ccm-winter-weeks", "2027-01-03": "ccm-winter-weeks" },
   };
   for (const [slug, days] of Object.entries(want)) for (const [d, id] of Object.entries(days)) {
     const got = pick(slug, d);
     assert.deepEqual(got.map((m) => m[1]), id ? [id] : [], `${slug} ${d}`);
-    assert.doesNotMatch(holidayCityPage(slug, data, d), /\{cost:/, `${slug} ${d}`);
+    assert.doesNotMatch(holidayCityPage(slug, data, d), /\{(cost|link)/, `${slug} ${d}`);
     if (!id) continue;
     const ev = data.cities[slug].events.find((x) => x.id === id);
     assert.ok(d <= ev.end_on, `${slug} ${d}: the pick is still on`);
@@ -1559,7 +1559,7 @@ test("Orlando, San Diego and Chicago keep an open under-6 pick to Jan 3, and pic
   // Both prices add up from the two cards, and the rink shows its holiday price before the step date.
   const page = (slug, d) => holidayCityPage(slug, data, d).replaceAll("\u00a0", " ").replaceAll("&nbsp;", " ");
   assert.match(page("chicago", "2026-12-17"), /Dec 26 to 30:<\/strong>[^\n]*Both: ≈ \$112 to \$148 for 4, bought ahead/);
-  assert.match(page("san-diego", "2026-12-17"), /Dec 26 to 30:<\/strong>[^\n]*≈ \$100 for 4 with skates/);
+  assert.match(page("san-diego", "2026-12-17"), /Dec 26 to 30:<\/strong>[^\n]*≈ \$100 for 4, skates included/);
   assert.doesNotMatch(page("san-diego", "2026-12-29"), /Mon Dec 28 at 8 a\.m\./);
   for (const slug of Object.keys(want)) assert.doesNotMatch(page(slug, "2026-12-31"), /<strong>Dec 26 to 30:/);
   // A card whose price read is too old takes its figure off the pick too.
@@ -1568,6 +1568,13 @@ test("Orlando, San Diego and Chicago keep an open under-6 pick to Jan 3, and pic
   assert.match(pick("chicago", "2026-12-26", aged)[0][2], /check live for prices/);
   assert.match(validateHolidayCity({ ...data.cities.chicago, picks: [{ label: "x", ids: [], why: "{cost:nope}" }] }).join(), /cost token: nope has no price/);
   // Christmas Eve and Day cards lead with a pick that is open that day.
+  for (const slug of Object.keys(want)) assert.equal(pick(slug, "2026-12-24")[0][1], data.cities[slug].christmas_days.items.find((it) => it.dec24_pick).id, `${slug}: one Christmas Eve pick`);
+  // "Kids under 6" lines: one open pick a day from Dec 24, the museum's hours conflict named, no lights promised on Dec 24.
+  assert.doesNotMatch(page("chicago", "2026-12-24"), /Kids under 6:<\/strong>/);
+  assert.match(page("chicago", "2026-12-24"), /Our pick for under 6:<\/strong>[^\n]*Navy Pier lists 11 a\.m\./);
+  assert.match(page("san-diego", "2026-12-24"), /after Dec 23:<\/strong>[^\n]*Christmas Eve has Santa from noon to 4 p\.m\. but no light show/);
+  for (const bad of ["{cost:Zoo}", "{cost: zoolights}", "{cost:zoolights@bad}", "{link:zoolights}"]) assert.match(validateHolidayCity({ ...data.cities.chicago, picks: [{ label: "x", ids: [], why: bad }] }).join(), /misspelled/, bad);
+  assert.match(page("chicago", "2026-12-17"), /From Dec 26: <a href="#ccm-winter-weeks">the Children(&#39;|')s Museum<\/a>/);
   const days = (slug) => holidayCityPage(slug, data, "2026-12-17").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)[0].split("<h3>").slice(1);
   for (const [slug, eve, day] of [["orlando", "crayola-christmas", "eola-tree-show"], ["san-diego", "jungle-bells", "jungle-bells"], ["chicago", "ccm-winter-weeks", "skydeck-holidays"]]) {
     const cards = days(slug);
