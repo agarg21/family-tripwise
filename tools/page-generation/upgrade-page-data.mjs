@@ -645,7 +645,7 @@ export const activityPages = {
     supportCardClass: "detail-card",
     hidePlans: true,
     baseReplacements: [
-      ["<p>Balance big museums, lakefront time, architecture views, parks, and neighborhood meals without turning every day into a transit marathon.</p>", "<p>Museums, parks, a free zoo and skyline views, sorted by cost, age, time and weather.</p>"],
+      ["<p>Balance big museums, lakefront time, architecture views, parks, and neighborhood meals without turning every day into a transit marathon.</p>", "<p>Museums, parks, a free zoo and skyline views, compared by cost, age, time and weather.</p>"],
       ["<h1>Things to do in Chicago with kids</h1>", "<h1>Things to Do in Chicago With Kids: 12 Picks by Age and Trip Style</h1>"],
       ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Garfield Park admission and hours checked:</strong> November 25, 2026 <span aria-hidden=\"true\">·</span> <strong>Other attraction sources checked:</strong> December 8-11, 2026 <span aria-hidden=\"true\">·</span> <strong>Ticket prices checked:</strong> November 2, 2026</p>"],
       ["Family Tripwise compares official attraction and hotel information, family logistics, search-intent research, and practical planning tradeoffs like age fit, stroller friction, weather backup, nap timing, walking distance, and lodging base.", "Family Tripwise compares official attraction facts, city sources and family tradeoffs: age fit, strollers, weather backup, nap timing and location."],

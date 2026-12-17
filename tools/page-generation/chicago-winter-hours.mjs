@@ -18,7 +18,7 @@ export function chicagoHolidayWording(today = buildDay()) {
     fact: tuesdays ? `Usually closed Tuesdays, but open ${tuesdays}; holiday hours above read December 17, 2026.` : "Closed Tuesdays.",
     firstStop: tuesdays ? `usually closed Tuesdays, but open ${tuesdays}; check entry times). On any other Tuesday,` : "closed Tuesdays; check entry times). On a Tuesday,",
     row: today <= LAST_DAY
-      ? "usually Mon, Wed, Thu 10-2, Fri-Sun 10-5, closed Tuesday (read Dec 11); longer Dec 21 to Jan 3, see holiday hours above"
+      ? "usually Mon, Wed, Thu 10-2, Fri-Sun 10-5, closed Tuesday (read Dec 11); different hours Dec 21 to Jan 3, see holiday hours above"
       : "closed Tuesday; Mon, Wed, Thu 10-2, Fri-Sun 10-5 (read Dec 11)",
     glance: tuesdays ? `usually closed Tuesday, open ${tuesdays}` : "closed Tuesday"
   };
