@@ -1,4 +1,5 @@
 import { chicagoHolidayWording } from "./chicago-winter-hours.mjs";
+import { newYorkHolidayWording } from "./new-york-city-winter-hours.mjs";
 
 // G14 batch 2 (persona review): a two-line answer above the comparison table on six activity pages.
 // Every "free" entry names a row whose cost cell says free (tools/hero-photos-batch2.test.mjs checks this).
@@ -56,7 +57,7 @@ export const activityGlances = {
     bullets: true,
     lead: "12 New York City picks for kids, compared by cost, age, time and rain fit.",
     free: [["Central Park", "Central Park"], ["the Staten Island Ferry", "Staten Island Ferry"], ["Brooklyn Bridge Park", "Brooklyn Bridge Park"], ["the High Line", "High Line"]],
-    cost: ["3 days, family of 4 (kids 4 and 8), estimate:", "≈ $218 in tickets: Children's Museum $68 online, Transit Museum $50, Bronx Zoo $100 (winter rate). Prices read Nov 2, 2026."],
+    cost: ["3 days, family of 4 (kids 4 and 8), estimate:", `≈ $218 in tickets: Children's Museum $68 online, Transit Museum $50, Bronx Zoo $100 (winter rate). Prices read Nov 2, 2026.${newYorkHolidayWording().glance}`],
     checkNote: "the table has family costs"
   },
   "things-to-do/new-york-city-with-teens.html": {

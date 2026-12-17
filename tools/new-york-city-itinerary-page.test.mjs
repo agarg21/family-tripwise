@@ -30,7 +30,7 @@ test("keeps one canonical, indexable New York City family-itinerary page", () =>
   assert.match(html, /<link rel="canonical" href="https:\/\/familytripwise\.com\/family-itinerary\/new-york-city-with-kids\.html">/);
   assert.doesNotMatch(html, /<meta[^>]+name="robots"[^>]+noindex/i);
   assert.equal((sitemap.match(/https:\/\/familytripwise\.com\/family-itinerary\/new-york-city-with-kids\.html/g) || []).length, 1);
-  assert.match(html, /Prices checked:<\/strong> November 2, 2026 \(Intrepid November 1\)\. <strong>Ferry facts, Children's Museum and Intrepid hours:<\/strong> November 3, 2026\. <strong>Parks, ferry schedule and museum stroller rules:<\/strong> December 8, 2026/);
+  assert.match(html, /Prices checked:<\/strong> November 2, 2026 \(Intrepid November 1\)\. <strong>Ferry facts:<\/strong> November 3, 2026\. <strong>Museum and Bronx Zoo hours:<\/strong> December 17, 2026\. <strong>Parks, ferry schedule and museum stroller rules:<\/strong> December 8, 2026/);
   assert.doesNotMatch(html, /July 26, 2026/);
 });
 
@@ -137,7 +137,9 @@ test("leads with a family-of-4 ticket plan computed from dated official prices",
   assert.match(box, /Intrepid for kids 6\+ \(≈\s\$172 total\)/);
   assert.match(box, /through Mar 25, 2027/);
   const facts = html.match(/<section id="new-york-city-itinerary-answer-facts"[\s\S]*?<\/section>/)?.[0] || "";
-  assert.equal((facts.match(/<li>/g) || []).length, 13);
+  assert.equal((facts.match(/<li>/g) || []).length, 15);
+  assert.doesNotMatch(facts, /&lt;a/);
+  assert.match(facts, /Bronx Zoo winter hours:<\/strong>[\s\S]*?ends at noon[\s\S]*?checked December 17, 2026/);
   // Dec 8 reads: park hours, ferry timetable and AMNH stroller rules, each dated.
   assert.match(facts, /Central Park:<\/strong> Open 6 a\.m\. to 1 a\.m\.[\s\S]*?checked December 8, 2026/);
   assert.match(facts, /Natural history museum with a stroller:<\/strong>[\s\S]*?81st Street\/Rose Center[\s\S]*?checked December 8, 2026/);

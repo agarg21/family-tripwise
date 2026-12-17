@@ -7,8 +7,11 @@ import { activityGlances, renderActivityGlance } from "./activity-glance.mjs";
 import { renderChicagoHolidayHours } from "./chicago-winter-hours.mjs";
 import { renderSanDiegoHolidayHours } from "./san-diego-winter-hours.mjs";
 import { renderSanAntonioHolidayHours } from "./san-antonio-winter-hours.mjs";
+import { renderNewYorkHolidayHours } from "./new-york-city-winter-hours.mjs";
 
 const holidayHours = {
+  "things-to-do/new-york-city-with-kids.html": renderNewYorkHolidayHours,
+  "family-itinerary/new-york-city-with-kids.html": renderNewYorkHolidayHours,
   "things-to-do/san-antonio-with-kids.html": renderSanAntonioHolidayHours,
   "family-itinerary/san-antonio-with-kids.html": renderSanAntonioHolidayHours,
   "things-to-do/chicago-with-kids.html": renderChicagoHolidayHours,
