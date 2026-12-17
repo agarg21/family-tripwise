@@ -5,6 +5,7 @@ import { dirname, join, relative } from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
 
+import { chicagoHolidayWording } from "./page-generation/chicago-winter-hours.mjs";
 import { upgradePriorityPages } from "./upgrade-priority-pages.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -76,7 +77,7 @@ test("leads with a dated family-of-4 ticket plan computed from official prices",
   assert.match(box, /1 day \u2248 \$100/);
   assert.match(box, /2 days \u2248 \$100/);
   assert.match(box, /3 days \u2248 \$164/);
-  assert.match(box, /Children's Museum and Art Institute: closed Tuesdays/);
+  assert.ok(box.includes(chicagoHolidayWording().catch.split(".")[0]), "the catch names the Tuesday closures for today");
   assert.doesNotMatch(html, /could not confirm the Art Institute/i);
   assert.match(box, /read Nov 2, 2026/);
   assert.doesNotMatch(html, /On a Tuesday[^<]*Art Institute/, "the Art Institute is closed Tuesdays (artic.edu/faqs, read Nov 8), so it cannot be the Tuesday swap");

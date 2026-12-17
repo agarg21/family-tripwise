@@ -4,6 +4,7 @@ import { selfHostImages } from "./self-hosted-images.mjs";
 import { placeHeroPhoto } from "./hero-photos.mjs";
 import { addHolidayLink } from "./site-chrome.mjs";
 import { activityGlances, renderActivityGlance } from "./activity-glance.mjs";
+import { renderChicagoHolidayHours } from "./chicago-winter-hours.mjs";
 import { join } from "node:path";
 import { createFamilyHotelPages } from "./family-hotel-pages.mjs";
 
@@ -1214,6 +1215,13 @@ ${page.comparisonCostNote ? `        <p class="ds-cost-note"><strong>${esc(page.
       const box = renderActivityGlance(activityGlances[path], page.rows || page.costFrictionIndex?.map((r) => [r.name, r.familyAdmissionEstimate, r.costBasis]));
       return activityGlances[path].beforePhoto ? `${box}\n${match}` : `${match}\n${box}`;
     });
+  }
+  // Chicago holiday-week hours sit above the review note on both guides and leave after Jan 3 (chicago-winter-hours.mjs).
+  html = html.replace(/      <!-- winter-hours:start -->[\s\S]*?<!-- winter-hours:end -->\n/, "");
+  if (["things-to-do/chicago-with-kids.html", "family-itinerary/chicago-with-kids.html"].includes(path)) {
+    const note = /      <section class="container trust-panel" aria-label="Review status">/;
+    if (!note.test(html)) throw new Error(`Expected a review note before the holiday hours on ${path}`);
+    html = html.replace(note, (match) => `${renderChicagoHolidayHours()}${match}`);
   }
   // The sitewide schema tag stays last in <body> after insertSchema() (site-schema.mjs).
   writeFileSync(full, withSiteSchema(selfHostImages(addHolidayLink(html, path), path), path));

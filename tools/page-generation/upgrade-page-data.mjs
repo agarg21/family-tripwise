@@ -1,7 +1,9 @@
 import { readFileSync } from "node:fs";
 import { garfieldView } from "../garfield-admission.mjs";
+import { chicagoHolidayWording } from "./chicago-winter-hours.mjs";
 
 const garfieldAdmission = garfieldView();
+const chicagoHoliday = chicagoHolidayWording();
 const nycTeenAdultRules = "SUMMIT: under 16 must stay with an adult the whole visit. Tenement Museum: ages 14 and under need an adult. SPYGAMES: under 13 play with an adult, and under 18 need an adult to sign the waiver. Edge: under 12 need an adult with a ticket.";
 
 const teenAccess = JSON.parse(readFileSync(new URL("../../docs/research/las-vegas-teen-access-2026-10-09.json", import.meta.url), "utf8"));
@@ -824,7 +826,7 @@ export const activityPages = {
       ["Lincoln Park Zoo", "0-12", "2-3 hrs", "Free\nNo general ticket", "Lincoln Park", "Good", "Partial", "High", "No general ticket", "Flexible animal stop", "Nature Boardwalk"],
       ["Millennium Park and Maggie Daley Park", "2-12", "1-3 hrs", "Free\nPublic parks", "Loop", "Good", "No", "Medium", "Check events", "City context plus movement", "Art Institute"],
       ["Chicago Architecture Center river cruise", "12+ advised by the operator", "90 min", "From ≈ $228\n$57 a person; everyone needs a ticket; kids 4 and 8 are under the advised age; season extended to Sun Dec 20, Fri-Sun departures (read Dec 8); no 2027 dates posted", "River North", "Check operator", "Runs rain or shine", "Low", "Book/check season", "Chicago story from the river", "Riverwalk meal"],
-      ["Chicago Children's Museum", "1-9", "2-3 hrs", "≈ $100\n$25 a person, ages 1+; under 1 free; Illinois residents $21; closed Tuesday; Mon, Wed, Thu 10-2, Fri-Sun 10-5 (read Dec 11)", "Navy Pier", "Good", "Yes", "High", "Check entry window", "Hands-on younger-child anchor", "Short lakefront walk"],
+      ["Chicago Children's Museum", "1-9", "2-3 hrs", `≈ $100\n$25 a person, ages 1+; under 1 free; Illinois residents $21; ${chicagoHoliday.row}; Mon, Wed, Thu 10-2, Fri-Sun 10-5 (read Dec 11)`, "Navy Pier", "Good", "Yes", "High", "Check entry window", "Hands-on younger-child anchor", "Short lakefront walk"],
       ["Art Institute of Chicago", "6+", "90 min-3 hrs", "≈ $64\n$32 adult, under 14 free; some exhibitions extra; residents pay less", "Loop", "Good", "Yes", "Medium", "Check admission", "Short art route with family resources", "Millennium Park"],
       ["360 CHICAGO", "6+", "60-90 min", "From ≈ $92\nFrom $27 ages 12+, $19 ages 3-11, tax included; varies by day and time", "Magnificent Mile", "Check venue", "Yes; views vary", "Medium", "Check visibility/TILT", "Contained skyline choice", "Streeterville meal"],
       ["Garfield Park Conservatory", "All ages", "1-2 hrs", garfieldAdmission.familyCost, "Garfield Park", "Good", garfieldAdmission.rain, "High", garfieldAdmission.booking, "Calmer greenhouse reset", "Keep the route simple"],
@@ -1981,7 +1983,7 @@ export const itineraryPages = {
         young: "Children's Museum: same $25 from age 1. Day 3: swap the Art Institute for Maggie Daley Park, or Shedd (price varies). 3 days \u2248 $100 plus Shedd.",
         older: "Over 9, swap the Children's Museum for the Field Museum: from \u2248 $120 for four ($30 a person, no child price shown).",
         hotels: ["Compare hotel prices", "../where-to-stay/chicago-family-hotels.html"],
-        catch: "Children's Museum and Art Institute: closed Tuesdays. The Art Institute also closes Thanksgiving, Christmas and New Year's Day. Zoo gates close 3:30 p.m. Nov 19 to Jan 3.",
+        catch: chicagoHoliday.catch,
         basis: "Estimate, non-Illinois prices read Nov 2, 2026: Children's Museum $25 each, Art Institute $32 adult, under 14 free, zoo free (parking extra). Hotel, food, transit extra."
       },
       collapseDayPlans: true,
@@ -1990,7 +1992,7 @@ export const itineraryPages = {
       factsTitle: "Official prices and hours we used",
       factsNote: "As published on each venue's own pages: prices and zoo hours read November 2, 2026; other hours November 8; cruise, CTA and lakefront December 8 to 9. Confirm for your exact date.",
       facts: [
-        { label: "Chicago Children's Museum", text: "$25 a person for non-Illinois visitors, $21 for Illinois residents, ages 1 and up; under 1 free. Closed Tuesdays.", source: "https://www.chicagochildrensmuseum.org/hours-tickets-and-faq", sourceLabel: "Children's Museum tickets and hours" },
+        { label: "Chicago Children's Museum", text: `$25 a person for non-Illinois visitors, $21 for Illinois residents, ages 1 and up; under 1 free. ${chicagoHoliday.fact}`, source: "https://www.chicagochildrensmuseum.org/hours-tickets-and-faq", sourceLabel: "Children's Museum tickets and hours" },
         { label: "Lincoln Park Zoo", text: "Entry is always free. Open 365 days a year from 10 a.m.; gates usually close at 5 p.m., and at 3:30 p.m. from November 19 to January 3. Parking is free for the first half hour, then $35 to $45 a day.", source: "https://www.lpzoo.org/visit/hours-location/", sourceLabel: "Zoo hours and location" },
         { label: "Art Institute of Chicago", text: "Adult $32 general admission, $27 Illinois residents, $20 Chicago residents; under 14 free. Some exhibitions cost extra.", source: "https://www.artic.edu/visit", sourceLabel: "Art Institute visit page" },
         { label: "Art Institute open days", text: "Open 11 a.m. to 5 p.m. Monday, Wednesday and Friday to Sunday, to 8 p.m. Thursday (10 to 11 a.m. each open day is members only); closed Tuesdays. Closed Thanksgiving, Christmas and New Year's Day. Under 14 free, but reserve free tickets online. Free strollers to borrow, first come.", source: "https://www.artic.edu/faqs", sourceLabel: "Art Institute FAQs", checked: "November 8, 2026" },
@@ -2021,7 +2023,7 @@ export const itineraryPages = {
     pivotComparisonClass: "itinerary-pivot-comparison",
     dayPlans: [
       ["One-day first look", "Short visits, train stopovers, and families who want one easy Chicago day", [
-        ["First", "Chicago Children's Museum at Navy Pier (2 to 3 hours; closed Tuesdays; check entry times). On a Tuesday, use Lincoln Park Zoo, free and open every day. With kids over 9, use the Field Museum."],
+        ["First", "Chicago Children's Museum at Navy Pier (2 to 3 hours; " + chicagoHoliday.firstStop + " use Lincoln Park Zoo, free and open every day. With kids over 9, use the Field Museum."],
         ["Then", "Lunch, then a hotel break or nap. Keep this even if the morning runs long."],
         ["Last", "A short walk or simple dinner near your hotel. This is the first thing to drop if arrival, weather or the museum runs long."]
       ], "Stop after the main stop and an easy finish. A second museum, a cross-city detour, or a late fixed ticket is the first removal."],
