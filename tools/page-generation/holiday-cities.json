@@ -6087,7 +6087,7 @@
           "ids": [],
           "why": [
             "Every day: free {link:seasons-greenings|outdoor garden trains}, 10 a.m. to 5 p.m.",
-            "Sat and Sun: {link:mount-vernon|Mount Vernon's lit maze and camel}, 5:30 to 8:30 p.m., {cost:mount-vernon}. The 8 p.m. fireworks are loud and late for small kids."
+            "Sat and Sun: {link:mount-vernon|Mount Vernon's lit maze and camel}, 5:30 to 8:30 p.m., {cost:mount-vernon}. The fireworks, about 8 p.m., are loud and late for small kids."
           ],
           "from": "2026-12-17",
           "until": "2026-12-19"
@@ -6095,7 +6095,7 @@
         {
           "label": "Sunday, Dec 20",
           "ids": [],
-          "why": "Free {link:seasons-greenings|outdoor garden trains}, 10 a.m. to 5 p.m. Then the last night of {link:mount-vernon|Mount Vernon's lit maze and camel}, 5:30 to 8:30 p.m., {cost:mount-vernon}. The 8 p.m. fireworks are loud and late for small kids.",
+          "why": "Free {link:seasons-greenings|outdoor garden trains}, 10 a.m. to 5 p.m. Then the last night of {link:mount-vernon|Mount Vernon's lit maze and camel}, 5:30 to 8:30 p.m., {cost:mount-vernon}. The fireworks, about 8 p.m., are loud and late for small kids.",
           "from": "2026-12-20",
           "until": "2026-12-20"
         },
@@ -7825,7 +7825,7 @@
               "until": "2026-12-18"
             },
             "Sat and Sun: free {link:winter-waterway-market|Santa visits at the Midtown ferry terminal}, 4 to 6 p.m.",
-            "Sun: {link:holiday-nostalgia-train|1930s subway cars}, one trip an hour from 10 a.m., for the fare."
+            "Sun: {link:holiday-nostalgia-train|1930s subway cars}, for the fare: trips from 10 a.m., alternating directions, times on the card."
           ],
           "from": "2026-12-17",
           "until": "2026-12-19"
@@ -7833,7 +7833,7 @@
         {
           "label": "Sunday, Dec 20",
           "ids": [],
-          "why": "{link:holiday-nostalgia-train|1930s subway cars} first, one trip an hour from 10 a.m., for the fare. Then free {link:winter-waterway-market|Santa visits at the Midtown ferry terminal}, 4 to 6 p.m.",
+          "why": "{link:holiday-nostalgia-train|1930s subway cars} first, for the fare: trips from 10 a.m., alternating directions, times on the card. Then free {link:winter-waterway-market|Santa visits at the Midtown ferry terminal}, 4 to 6 p.m.",
           "from": "2026-12-20",
           "until": "2026-12-20"
         },
@@ -12397,6 +12397,11 @@
           "why": [
             {
               "text": "Sat or Sun: {link:edaville|Edaville's trains, skating and rides}, {cost:edaville}; book first, as earlier dates sold out. In Boston, {link:snowport|the Snowport market} is free to enter to Sun Dec 27.",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "Today, the last day: {link:edaville|Edaville's trains, skating and rides}, {cost:edaville}; book first, as earlier dates sold out. In Boston, {link:snowport|the Snowport market} is free to enter today too.",
+              "from": "2026-12-27",
               "until": "2026-12-27"
             },
             "Any day, free: {link:enchanted-village|the indoor Enchanted Village} in Avon, or a walk under {link:comm-ave-lights|Commonwealth Avenue's lit trees} in Boston."
