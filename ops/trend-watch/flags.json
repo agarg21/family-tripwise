@@ -67,6 +67,39 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-7030c78499",
+      "city": "New York City",
+      "title": "Early Addition: Inside an NYC building that gets 1,000 packages a day during December",
+      "links": [
+        {
+          "outlet": "Gothamist",
+          "url": "https://gothamist.com/news/early-addition-inside-an-nyc-building-that-gets-1000-packages-a-day-during-december",
+          "published": "2026-12-17T15:00Z"
+        }
+      ],
+      "first_seen": "2026-12-17T15:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:long island"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
