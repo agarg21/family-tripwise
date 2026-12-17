@@ -1,0 +1,142 @@
+{
+  "note": "Pass and day-ticket prices per park for pass-brand pages (picks 2026-12-14 row 1). Read on the official pages on `observed_on` unless a field carries its own date. When a park's sale or day ticket ends, its saving disappears by itself (never computed from a gate price). Evidence: docs/research/legoland-pass-prices-2026-12-16.md.",
+  "legoland-passes": {
+    "observed_on": "2026-12-16",
+    "party": "2 adults and 2 kids aged 4 and 7",
+    "people": 4,
+    "parks": [
+      {
+        "id": "legoland-california",
+        "name": "California",
+        "title": "LEGOLAND California annual pass",
+        "where": "Carlsbad, near San Diego: LEGO theme park, water park, aquarium; kids 2 to 12",
+        "pass": {
+          "label": "cheapest annual pass",
+          "sale": 159,
+          "full": 189,
+          "ends": "2027-01-03",
+          "full_read": "2026-11-27"
+        },
+        "tiers": "Full prices, read November 27: Standard $189, Preferred $289, Premium $349. We could not read today's Preferred or Premium sale price.",
+        "valid": "One year from the date of issue.",
+        "blocked": "Preferred is blocked on 13 dates, Premium on none; both include standard parking (pass table as of October 23).",
+        "day": {
+          "label": "any-day 2027 ticket",
+          "short": "any-day ticket",
+          "price": 99,
+          "until": "2027-01-03",
+          "gate": 139
+        },
+        "second_day": {
+          "price": 69,
+          "buy_by": "2027-01-03",
+          "first_by": "2027-01-10",
+          "from": "2027-01-11",
+          "to": "2027-02-28"
+        },
+        "sources": [
+          {
+            "label": "LEGOLAND California deals page",
+            "url": "https://www.legoland.com/california/deals/"
+          },
+          {
+            "label": "tickets and passes page",
+            "url": "https://www.legoland.com/california/tickets-passes/"
+          },
+          {
+            "label": "annual passes page",
+            "url": "https://www.legoland.com/california/tickets-passes/annual-passes/"
+          }
+        ],
+        "catch": "The Standard pass is blocked on 86 dates and has no free parking (pass table as of October 23). We could not confirm that the cheapest pass covers the water park.",
+        "earlier": "legoland-california-annual-pass"
+      },
+      {
+        "id": "legoland-florida",
+        "name": "Florida",
+        "title": "LEGOLAND Florida annual pass",
+        "where": "Winter Haven, an hour from Orlando: LEGO, Peppa Pig and water parks; kids 2 to 12",
+        "pass": {
+          "label": "Standard annual pass",
+          "sale": 149,
+          "full": 179,
+          "ends": "2027-01-03"
+        },
+        "tiers": "Each: Standard $149 (full price $179), Preferred $199 ($249), Premium $249 ($299).",
+        "valid": "12 months from the day you buy.",
+        "blocked": "Preferred and Premium have no blocked dates and include standard parking. Preferred adds the water park (read November 21).",
+        "day": {
+          "label": "open-dated gift ticket",
+          "price": 89,
+          "until": "2027-01-03",
+          "gate": 129,
+          "note": "LEGOLAND's page does not show when it expires; check before you buy.",
+          "short": "open ticket"
+        },
+        "second_day": {
+          "price": 69,
+          "buy_by": "2027-01-03",
+          "first_by": "2027-01-10",
+          "from": "2027-01-11",
+          "to": "2027-02-28"
+        },
+        "sources": [
+          {
+            "label": "LEGOLAND Florida annual passes page",
+            "url": "https://www.legoland.com/florida/tickets-passes/annual-passes/"
+          },
+          {
+            "label": "deals page",
+            "url": "https://www.legoland.com/florida/deals/"
+          },
+          {
+            "label": "tickets page",
+            "url": "https://www.legoland.com/florida/tickets-passes/tickets/"
+          }
+        ],
+        "catch": "The Standard pass is blocked on 83 dates, has no free parking and leaves out the water park (water park read November 21).",
+        "earlier": "legoland-florida-annual-pass"
+      },
+      {
+        "id": "legoland-new-york",
+        "name": "New York",
+        "title": "LEGOLAND New York season pass",
+        "where": "Goshen, NY, about 60 miles from New York City: LEGO theme park for kids 2 to 12",
+        "pass": {
+          "label": "Standard season pass",
+          "sale": 99,
+          "full": 119,
+          "ends": null
+        },
+        "tiers": "Each: Standard $99 (full price $119), Preferred $129 ($169), Premium $219 ($299).",
+        "valid": "Now through January 2, 2028.",
+        "blocked": "Preferred and Premium have no blocked dates and include standard parking.",
+        "day": {
+          "label": "flex ticket for March 26 to May 28, 2027",
+          "short": "spring ticket",
+          "price": 54,
+          "until": "2027-05-28",
+          "gate": 99,
+          "note": "After May 28 we only have the gate price, $99 each, the same as a pass.",
+          "visit_word": "spring visits"
+        },
+        "last_chance": {
+          "price": 39,
+          "until": "2027-01-02"
+        },
+        "sources": [
+          {
+            "label": "LEGOLAND New York season passes page",
+            "url": "https://www.legoland.com/new-york/tickets-passes/annual-passes/"
+          },
+          {
+            "label": "tickets page",
+            "url": "https://www.legoland.com/new-york/tickets-passes/tickets/"
+          }
+        ],
+        "catch": "The Standard pass is blocked on 52 dates and has no free parking.",
+        "earlier": "legoland-new-york-2027-season-pass"
+      }
+    ]
+  }
+}

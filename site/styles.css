@@ -3427,6 +3427,20 @@ main:has(#las-vegas-stay-glance) .lv-stay-matrix td:first-child { font-weight: 7
 }
 
 /* R1 brand pages (persona P2, 11-14): photo beside the h1 from 1024px; below that, the banner under the answer box. */
+.detail-card .brand-cost { color: var(--c-ink); font-size: var(--t-num); font-weight: 800; line-height: 1.2; margin: var(--s-2) 0 0; }
+.brand-now .brand-park ul { padding-left: var(--s-4); }
+.detail-card .brand-saves { display: inline-block; margin: var(--s-2) 0 0; padding: var(--s-1) var(--s-3); border-radius: var(--r-pill); background: var(--c-save-100); color: var(--c-save-700); font-weight: 700; }
+.brand-now h2 { font-size: var(--t-xl); line-height: 1.3; }
+.brand-now .page-section { padding-block: var(--s-6) 0; margin-block: 0; }
+.brand-now .brand-park { align-content: start; gap: var(--s-2); }
+.brand-now .brand-saves { justify-self: start; }
+.brand-now .answer-box { margin-top: var(--s-4); }
+.brand-now .answer-box .savers-note { font-size: var(--t-sm); }
+.brand-now .brand-parks { padding-left: var(--s-4); }
+.brand-now .brand-park h3 { text-wrap: balance; margin-block: var(--s-2) 0; }
+.brand-now .brand-park .deal-deadline { margin-top: var(--s-1); }
+.brand-now .trust-panel { margin-top: var(--s-6); }
+@media (min-width: 1024px) { .brand-now .detail-card-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .brand-hero-photo { display: none; }
 @media (min-width: 1024px) {
   .brand-hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 380px); gap: var(--s-6); align-items: center; }

@@ -847,19 +847,20 @@ export const PASS_BRANDS = [
     match: (c) => c.category === "Theme park pass" && /^LEGOLAND /.test(c.operator),
     title: "LEGOLAND Passes for a Family of 4, Park by Park",
     seo_title: "LEGOLAND Pass Prices for a Family of 4 | Family Tripwise",
-    context: "LEGOLAND: LEGO theme parks in NY, California and Florida",
+    context: "LEGO theme parks",
     compact: true,
     // Persona P2 (11-14): the parks compare over different windows, so each row names its pass price and window.
     row_detail: true,
     payoff_in_box: true,
-    lead: "Passes are per park: New York's runs to Jan 2, 2028; California's and Florida's last 12 months. When do they beat day tickets for 2 adults and 2 kids?",
+    lead: "What four passes cost in California, Florida and New York, compared with day tickets.",
     // Built from each check's own pays_off_from or computed visit, so a re-price cannot leave the tip stale.
-    visit_tip: (mine, today) => {
+    visit_tip: (mine, today, now) => {
+      if (now) return "Count the days you will really go, then check the blocked dates and parking price on the park's page. We have not listed those here. Want the water park? Check that your ticket covers it: we could not confirm that for the later-2027 tickets in California and Florida.";
       const parks = mine.map((c) => ({ c, f: brandFigures(c, today) })).filter((x) => x.f?.k);
       return `Count the visits you will really make before the pass ends: in our checks, day tickets cost less until the ${parks.map(({ c, f }) => `${ordinal(f.k)} visit in ${parkName(c, { name: "LEGOLAND" }).replace(/ Resort$/, "")}${isEnded(c, today) ? ` (prices seen ${longDate(c.observed_on).replace(/, \d{4}$/, "")})` : ""}`).join(", the ").replace(/, the (?=[^,]*$)/, " and the ")}.`;
     },
     age_tip: "Price a pass for each family member aged 2 and up: day tickets are needed from age 2 at all three parks; New York's pass page says ages 2+ need a pass, and the California and Florida pass pages state no age rule.",
-    check_tip: "Check parking (no Standard pass includes it; Preferred includes free standard parking at all three parks), the Standard blockout calendar (52 dates in New York, 86 in California, 83 in Florida) and any tax at checkout.",
+    check_tip: "Driving? Add the parking price to each visit: no Standard pass includes it, but Preferred includes standard parking at all three parks. Tax may be added at checkout.",
     description: "LEGOLAND pass prices in New York, California and Florida: what four passes cost a family of 4 vs day tickets, and from which visit a pass pays off."
   },
   {
@@ -960,6 +961,84 @@ function brandParkCard(check, today, brand) {
           </article>`;
 }
 
+// Current prices (picks 2026-12-14 row 1), per park. When a park's sale or its day ticket ends, its row stops comparing
+// and shows the full pass price only: a saving is never worked out from a gate price (integrity review, 12-16).
+const PASS_PRICES = JSON.parse(readFileSync(new URL("./pass-prices.json", import.meta.url), "utf8"));
+const addDays = (iso, n) => new Date(Date.parse(`${iso}T00:00:00Z`) + n * 864e5).toISOString().slice(0, 10);
+export function passPriceRows(slug, today, all = PASS_PRICES) {
+  const set = all[slug];
+  if (!set) return null;
+  return set.parks.map((p) => {
+    const over = Boolean(p.pass.ends) && today > p.pass.ends;
+    // A sale with no posted end date is called "last seen" from 30 days after we read it.
+    const lastSeen = !p.pass.ends && today > addDays(set.observed_on, 30);
+    const each = over ? p.pass.full : p.pass.sale;
+    const passes = each * set.people;
+    const second = p.second_day && today <= p.second_day.buy_by ? { ...p.second_day, total: p.second_day.price * set.people } : null;
+    const base = { p, set, over, lastSeen, each, passes, second, compare: !over && !lastSeen && today <= p.day.until,
+      last: p.last_chance && today <= p.last_chance.until ? { ...p.last_chance, total: p.last_chance.price * set.people } : null };
+    if (!base.compare) return base;
+    const oneVisit = p.day.price * set.people;
+    const wins = Math.floor(passes / oneVisit) + 1;
+    const visits = Math.max(2, wins);
+    const without = oneVisit * visits;
+    return { ...base, oneVisit, wins, visits, without, save: without - passes, pct: Math.round(((without - passes) / without) * 100) };
+  });
+}
+const joinAnd = (xs) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`);
+const shortDay = (iso) => longDate(iso).replace(/, \d{4}$/, "").replace(/^(\w{3})\w*/, "$1");
+const nowMeta = (rows) => `LEGOLAND passes for a family of 4: ${joinAnd(rows.map((r) => `≈ ${usd(r.passes)} in ${r.p.name}`))}${rows.every((r) => r.compare) ? ", and how many visits it takes to beat day tickets" : `. Prices last read ${shortDay(rows[0].set.observed_on)}, ${rows[0].set.observed_on.slice(0, 4)}`}.`;
+function nowAnswer(rows) {
+  const { set } = rows[0];
+  const live = rows.filter((r) => r.compare);
+  const sale = rows.filter((r) => !r.over && r.p.pass.ends);
+  const over = rows.filter((r) => r.over);
+  const second = rows.filter((r) => r.second);
+  const lead = over.length
+    ? `<p><strong>LEGOLAND's holiday prices in ${e(joinAnd(over.map((r) => r.p.name)))} have ended.</strong> Compare today's online ticket price, times your visits, with the pass price below.</p>`
+    : `<p><strong>Going once? Buy day tickets. ${second.length ? "Twice later in 2027?" : "Twice?"} Passes cost less.</strong></p>${second.length ? `
+        <p><strong>First visit by ${e(shortDay(second[0].second.first_by))}, second ${e(shortDay(second[0].second.from))} to ${e(shortDay(second[0].second.to))}?</strong> In ${e(second.map((r) => r.p.name).join(" or "))}, skip the pass: ≈&nbsp;${usd(second[0].second.total)} for four, both days.</p>` : ""}`;
+  const row = (r) => `<tr><th scope="row"><a href="#${e(r.p.id)}">${e(r.p.name)}</a>${r.compare ? `<small>${usd(r.each)} pass, ${usd(r.p.day.price)} ${e(r.p.day.short ?? r.p.day.label)}</small></th><td class="brand-num">≈ ${usd(r.without)}</td><td class="brand-num">≈ ${usd(r.passes)}</td><td class="brand-num brand-save"><strong>≈ ${usd(r.save)}</strong><small>${r.pct}%</small></td>` : `</th><td colspan="3">4 passes ≈ ${usd(r.passes)} at ${r.over ? "full" : "the last sale"} price (${usd(r.each)} each)</td>`}</tr>`;
+  return `${lead}
+        <table class="brand-table">
+          <thead><tr><th scope="col">Park</th>${live.length ? `<th scope="col">Tickets, ${live[0].visits} visits</th><th scope="col">4 passes</th><th scope="col">You save</th>` : `<th scope="col" colspan="3">Pass price</th>`}</tr></thead>
+          <tbody>${rows.map(row).join("")}</tbody>
+        </table>
+        <p class="savers-note">Estimates for ${e(set.party)}. LEGOLAND's own prices, last read ${e(longDate(set.observed_on))}${over.filter((r) => r.p.pass.full_read).map((r) => ` (${e(r.p.name)} full price: ${e(longDate(r.p.pass.full_read))})`).join("")}. Tax and parking not included.</p>
+        <ul class="brand-parks">${sale.length ? `<li><strong>Buy by ${e(shortDay(sale[0].p.pass.ends))}</strong> for the ${e(joinAnd(sale.map((r) => r.p.name)))} prices.${rows.some((r) => !r.p.pass.ends) ? " New York posts no end date." : ""}</li>` : ""}<li><strong>The catch:</strong> the Standard pass is blocked on 52 to 86 dates, depending on the park, and has no free parking. Florida's leaves out the water park.</li><li><strong>Under 2?</strong> No day ticket needed, so count one less.</li></ul>`;
+}
+function nowCard(r, checks, today) {
+  const { p, set } = r;
+  const full = `full price ${usd(p.pass.full)}${p.pass.full_read ? ` (read ${shortDay(p.pass.full_read)})` : ""}`;
+  const deadline = r.over ? `The sale price ended ${longDate(p.pass.ends)}` : r.lastSeen ? `Sale price last seen ${longDate(set.observed_on)}; it may have ended` : p.pass.ends ? `Buy by ${longDate(p.pass.ends)}` : "No end date posted";
+  const lines = [];
+  if (r.second) lines.push(`<strong>This winter:</strong> a ${usd(r.second.price)} ticket covers a visit by ${e(shortDay(r.second.first_by))} and a free second day, ${e(shortDay(r.second.from))} to ${e(shortDay(r.second.to))}. Four cost ≈&nbsp;${usd(r.second.total)}.`);
+  if (r.last && r.compare) lines.push(`<strong>One visit by ${e(shortDay(r.last.until))}:</strong> ≈&nbsp;${usd(r.last.total)} (${usd(r.last.price)} tickets). Add one spring visit and it is ≈&nbsp;${usd(r.last.total + r.oneVisit)}, ${r.last.total + r.oneVisit < r.passes ? "still less than" : "more than"} four passes.`);
+  if (r.compare) {
+    lines.push(`<strong>One ${p.day.visit_word ? "spring visit" : r.second ? "later visit" : "visit"}:</strong> ≈&nbsp;${usd(r.oneVisit)} (${usd(p.day.price)} ${e(p.day.label)}).${p.day.note ? ` ${e(p.day.note)}` : ""}`);
+    lines.push(`<strong>${r.visits} ${e(p.day.visit_word ?? (r.second ? "later visits" : "visits"))}:</strong> ≈&nbsp;${usd(r.without)} in day tickets, so passes cost less.${r.second ? ` If you use the free second day, passes win from the ${ordinal(2 + Math.floor((r.passes - r.second.total) / r.oneVisit) + 1)} visit.` : ""}`);
+  } else lines.push(`<strong>Day tickets:</strong> the gate price was ${usd(p.day.gate)} each when we read it. Online can cost less, so check today's price first.`);
+  lines.push(`<strong>The catch:</strong> ${e(p.catch)}`);
+  const old = checks.find((c) => c.id === p.earlier);
+  const was = old && isEnded(old, today) ? brandFigures(old, today) : null;
+  if (was) lines.push(`<strong>Seen lower:</strong> ≈&nbsp;${e(usd(was.withPass))} for four on ${e(longDate(old.observed_on))} (<a href="./${e(old.id)}.html">our check of that ${e(p.name)} sale</a>).`);
+  const more = [...(r.over && !p.pass.full_read ? [] : [p.tiers.replace(/^Each: /, "")]), p.blocked, `Pass good for: ${p.valid.replace(/^./, (x) => x.toLowerCase())}`];
+  return `          <article class="detail-card deal-card brand-park" id="${e(p.id)}">
+            <p class="fresh-type">${e(p.where)}</p>
+            <h3>${e(p.title)}</h3>
+            <p class="brand-cost">≈&nbsp;${usd(r.passes)} for four</p>
+            <p class="deal-deadline">${e(p.pass.label.replace(/^./, (x) => x.toUpperCase()))}: ${r.over ? `full price ${usd(p.pass.full)} each${p.pass.full_read ? ` (read ${shortDay(p.pass.full_read)})` : ""}` : `${usd(r.each)} each, ${full}`}. <strong>${e(deadline)}.</strong></p>
+            ${r.compare ? `<p class="brand-saves">Save ≈&nbsp;${usd(r.save)} (${r.pct}%) on ${r.visits} ${e(p.day.visit_word ?? "visits")}</p>` : ""}
+            <ul>${lines.map((l) => `<li>${l}</li>`).join("")}</ul>
+            <details><summary>Other passes and parking</summary><ul>${more.map((l) => `<li>${e(l)}</li>`).join("")}</ul></details>
+            <p class="deal-source">Read ${e(longDate(set.observed_on))}, except where another date is shown: ${p.sources.map((x) => `<a href="${e(x.url)}">${e(x.label)}</a>`).join(", ")}.</p>
+          </article>`;
+}
+const nowTrust = `      <section class="container trust-panel" aria-label="How we check pass prices">
+        <p><strong>How we check:</strong> we read the prices on LEGOLAND's own pages on the dates shown and multiplied by four. We have not bought these passes.</p>
+        <p>Totals are estimates, not quotes. Prices change, so check the park's page before you buy.</p>
+      </section>`;
+
 export function brandPage(checks, brand, today = easternDate()) {
   const problems = validateDealChecks(checks, { today });
   if (problems.length) throw new Error(`deal-checks.json is not publishable:\n${problems.join("\n")}`);
@@ -1014,6 +1093,7 @@ export function brandPage(checks, brand, today = easternDate()) {
   const photo = [...open, ...ended].find((c) => c.v2?.hero_image && imageLock[c.v2.hero_image.slug]);
   const img = photo && imageLock[photo.v2.hero_image.slug];
   const credit = img && `${e(photo.v2.hero_image.caption)} Photo: ${e(img.artist)} via <a href="${e(img.source_page)}">Wikimedia Commons</a>, ${img.license_url ? `<a href="${e(img.license_url)}">${e(img.license)}</a>` : e(img.license)}. Resized and cropped.`;
+  const now = open.length ? null : passPriceRows(brand.slug, today);
   const heroText = `<p class="eyebrow">Family Deal Checks · ${e(brand.context)}</p>
           <h1>${e(brand.title)}</h1>
           <p>${e(!open.length && brand.lead_closed ? brand.lead_closed : brand.lead)}</p>
@@ -1031,19 +1111,24 @@ export function brandPage(checks, brand, today = easternDate()) {
             <img src="../${e(img.path)}" alt="${e(photo.v2.hero_image.alt)}" width="${img.width}" height="${img.height}" loading="eager" fetchpriority="high" decoding="async">
             <figcaption>${credit}</figcaption>
           </figure>` : "";
-  const body = `    <main id="main"${brand.hero_beside && img ? ' class="brand-hero-beside"' : ""}>
+  const body = `    <main id="main"${brand.hero_beside && img ? ` class="brand-hero-beside${now ? " brand-now" : ""}"` : ""}>
       <section class="page-hero">
         <div class="container">
           ${heroInner}
         </div>
       </section>
       <section id="brand-answer" class="container answer-box" aria-label="${e(brand.name)} passes for a family of 4">
-        ${brand.compact && open.length ? `<p><strong>Pass offers open at ${open.length} park${open.length === 1 ? "" : "s"}.</strong> Estimates for ${e(ageNote)} from ${e(brand.name)}${/s$/.test(brand.name) ? "'" : "'s"} own prices, not quotes. Fees, tax and parking not included.</p>` : !open.length ? `<p><strong>No offer we can confirm today.</strong> ${ended.every((c) => c.deadline_stated === false && /^May end /.test(c.v2?.saver_flag ?? "")) ? `${e(brand.name)} posted no end date, but its promo files pointed to ${e(longDate(ended.map((c) => c.expires_on).sort().at(-1)))}, so we stopped listing them after that day.` : `We stopped listing these offers after ${e(longDate(ended.map((c) => c.expires_on).sort().at(-1)))}.`}</p>
+${now ? `        ${nowAnswer(now)}` : `        ${brand.compact && open.length ? `<p><strong>Pass offers open at ${open.length} park${open.length === 1 ? "" : "s"}.</strong> Estimates for ${e(ageNote)} from ${e(brand.name)}${/s$/.test(brand.name) ? "'" : "'s"} own prices, not quotes. Fees, tax and parking not included.</p>` : !open.length ? `<p><strong>No offer we can confirm today.</strong> ${ended.every((c) => c.deadline_stated === false && /^May end /.test(c.v2?.saver_flag ?? "")) ? `${e(brand.name)} posted no end date, but its promo files pointed to ${e(longDate(ended.map((c) => c.expires_on).sort().at(-1)))}, so we stopped listing them after that day.` : `We stopped listing these offers after ${e(longDate(ended.map((c) => c.expires_on).sort().at(-1)))}.`}</p>
         <p class="savers-note">Last prices we saw, for ${e(ageNote)} (estimates, not quotes; no tax, fees or parking):</p>` : `<p><strong>Open now (${open.length}):</strong> ${open.map((c) => e(c.operator)).join(", ")}.</p>
         <p class="savers-note">Estimates for ${e(ageNote)}, added up from prices on ${e(brand.name)}${/s$/.test(brand.name) ? "'" : "'s"} own pages (not quotes):</p>`}
-        ${table}<ul class="brand-parks">${rows}</ul>
+        ${table}<ul class="brand-parks">${rows}</ul>`}
       </section>
-      ${open.length || !ended.length ? `<section class="container page-section" aria-labelledby="brand-open-title">
+      ${now ? `<section class="container page-section" aria-labelledby="brand-now-title">
+        <h2 id="brand-now-title">Pass prices park by park</h2>
+        <div class="detail-card-grid">
+${now.map((r) => nowCard(r, mine, today)).join("\n")}
+        </div>
+      </section>` : `${open.length || !ended.length ? `<section class="container page-section" aria-labelledby="brand-open-title">
         <h2 id="brand-open-title">${open.length ? "Pass offers open now" : "No pass offer open now"}</h2>
         ${open.length ? `<div class="detail-card-grid">\n${open.map((c) => brandParkCard(c, today, brand)).join("\n")}\n        </div>` : `<p>None of the ${e(brand.name)} pass offers we checked is open. A new one appears here once we read it on the official page.</p>`}
       </section>` : ""}${ended.length ? `
@@ -1053,23 +1138,23 @@ export function brandPage(checks, brand, today = easternDate()) {
         <div class="detail-card-grid">
 ${ended.map((c) => brandParkCard(c, today, brand)).join("\n")}
         </div>
-      </section>` : ""}
+      </section>` : ""}`}
       <section class="container page-section" aria-labelledby="brand-tips-title">
         <h2 id="brand-tips-title">Before you buy a pass</h2>
         <ul>
-          <li>${e((typeof brand.visit_tip === "function" ? brand.visit_tip(mine, today) : brand.visit_tip) ?? "Count the visits you will really make before the pass ends: one visit is cheaper on a day ticket.")}</li>
+          <li>${e((typeof brand.visit_tip === "function" ? brand.visit_tip(mine, today, now) : brand.visit_tip) ?? "Count the visits you will really make before the pass ends: one visit is cheaper on a day ticket.")}</li>
           <li>${e(brand.age_tip)}</li>
           <li>${e(brand.check_tip)}</li>
         </ul>
-        <p class="fresh-guide-link">More offers: <a href="./">all open family deals</a> and <a href="./black-friday-family-travel-deals.html">Black Friday family travel deals</a>.</p>
+        <p class="fresh-guide-link">More offers: <a href="./">all open family deals</a>${now ? "" : ` and <a href="./black-friday-family-travel-deals.html">Black Friday family travel deals</a>`}.</p>
       </section>
-${trustPanel}
+${now ? nowTrust : trustPanel}
     </main>`;
   const banner = img ? `<img src="../${e(img.path)}" alt="${e(photo.v2.hero_image.alt)}" width="${img.width}" height="${img.height}" loading="${brand.hero_beside ? "lazy" : "eager"}"${brand.hero_beside ? "" : ' fetchpriority="high"'} decoding="async">
           <figcaption>${credit}</figcaption>` : undefined;
   return placeSitePageHero(page({
     title: brand.seo_title,
-    description: brand.description,
+    description: now ? nowMeta(now) : brand.description,
     canonical: brandPageUrl(brand),
     path: brandPagePath(brand),
     body
