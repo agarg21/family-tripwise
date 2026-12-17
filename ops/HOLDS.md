@@ -58,4 +58,3 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2027-01-04 | 2027 Preschool Cards (FL residents, age 5 and under): SeaWorld Orlando 'January 2027', Busch Gardens Tampa 'Coming Soon' (read Dec 16).
 - 2026-12-22 | NYC St. John the Divine: re-read /visit and the home page for Dec 24-25, Dec 31 and Jan 1 visiting hours; free entry is listed to Jan 15 only (our limit).
 - 2027-01-02 | LEGOLAND passes page (pass-prices.json, read Dec 16): CA/FL sale and $99/$89 tickets end Jan 3, then the page shows pass price only; re-read the 3 pass, deals and tickets pages Jan 2-4, NY again by Jan 15. Also read: blocked dates, parking $, water park in day tickets and in CA's cheapest pass.
-- 2026-12-18 | SD Christmas hero photo (design P2, D34 48 h: by Dec 19): a brighter, credited San Diego holiday photo via the commons-search workflow; the phone crop is mostly a smiley box.
