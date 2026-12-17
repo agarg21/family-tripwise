@@ -42,7 +42,7 @@ export const dcVenues = [
   },
   {
     id: "air-and-space",
-    more: "Passes, strollers and food",
+    more: "Passes, re-entry, strollers and food",
     name: "National Air and Space Museum (National Mall)",
     source: "https://airandspace.si.edu/visit/museum-dc",
     extraSources: [["https://airandspace.si.edu/visit/museum-dc/guidelines", "Entry and guidelines", "2026-12-04"], ["https://airandspace.si.edu/newsroom/press-releases/national-air-and-space-museum-completes-seven-year-transformation-opening", "Gallery opening release", "2026-11-20"]],
@@ -58,6 +58,7 @@ export const dcVenues = [
   },
   {
     id: "american-history",
+    more: "Wonderplace, food and strollers",
     name: "National Museum of American History",
     source: "https://americanhistory.si.edu/visit",
     extraSources: [["https://americanhistory.si.edu/explore/exhibitions/wonderplace", "Wegmans Wonderplace page"]],
@@ -143,7 +144,7 @@ const days = [
 ];
 
 const swaps = [
-  ["Rain or high wind", "Swap the Monument and the Zoo for any of the three museums. All three are indoors and open 10 a.m.–5:30 p.m.; the Monument can close in bad weather."],
+  ["Rain or high wind", "Rain on Zoo day? Go to American History instead (no pass needed), or trade days with Air and Space if you can get passes. On Day 1, stay in Natural History: the Monument can close for high wind or storms."],
   { until: "2026-12-25", swap: ["Holidays", "Every stop on this plan is closed December 25, and Wonderplace is closed December 24 too. The Monument also closes about one maintenance day a month, and no 2027 days are posted yet; check before you book."] },
   { from: "2026-12-26", swap: ["Holidays", "Every stop on this plan is closed December 25. The Monument also closes about one maintenance day a month, and no 2027 days are posted yet; check before you book."] },
   ["Monday or Tuesday with a child 6 or under", "Wonderplace is closed. Put American History on another day, or use Natural History that day instead."],
@@ -193,14 +194,10 @@ function washingtonDcItineraryPageBody(today) {
       <section id="dc-itinerary-answer" class="container answer-box" aria-label="Short answer">
         <p><strong>The plan:</strong> Day 1 Natural History + Monument, Day 2 the Zoo in the morning, Day 3 Air and Space + American History.</p>
         <p><strong>Main catch:</strong> Air and Space and the Zoo need a free pass for every person, babies included; the Monument needs a ticket from age 2.</p>
-        <p><strong>Cost, 2 adults and kids 4 and 8:</strong> $0 to get into the museums and Zoo. Monument tickets are free the same day, or $4 booked ahead ($1.00 fee each). Zoo parking is $30–40 per vehicle.</p>
+        <p><strong>Cost, 2 adults and kids 4 and 8:</strong> $0 to get into the museums and Zoo. Monument tickets are free the same day, first come, or $4 booked ahead ($1.00 fee each). Zoo parking is $30–40 per vehicle.</p>
       </section>
 ${heroPhotoSection("washington-dc-nmnh-rotunda")}
-${renderDcHolidayHours(today)}      <section class="container trust-panel" aria-label="Review status">
-        <p><strong>Venue facts checked:</strong> ${checkedLabel}, on each venue's official page (linked on every card; a few older facts carry their own date).</p>
-        <p>Day shapes and rest blocks are Family Tripwise planning estimates. We have not tested walking times, stroller routes or queues. Check hours and passes for your dates.</p>
-      </section>
-      <section class="container page-section">
+${renderDcHolidayHours(today)}      <section class="container page-section">
         <div class="section-heading">
           <p class="eyebrow">Day by day</p>
           <h2>Your three days, one main stop each morning</h2>
@@ -229,6 +226,10 @@ ${live(swaps, today, "swap").map(([label, text]) => `            <article class=
         <div class="detail-card-grid venue-grid">
 ${dcVenues.map((venue) => dcVenueCard(venue, today)).join("\n")}
         </div>
+      </section>
+      <section class="container trust-panel" aria-label="Review status">
+        <p><strong>Venue facts checked:</strong> ${checkedLabel}, on each venue's official page (linked on every card; a few older facts carry their own date).</p>
+        <p>Day shapes and rest blocks are Family Tripwise planning estimates. We have not tested walking times, stroller routes or queues. Check hours and passes for your dates.</p>
       </section>
       <section class="container page-section" id="dc-metro">
         <div class="section-heading">

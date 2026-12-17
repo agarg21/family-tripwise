@@ -50,13 +50,13 @@ export const bostonVenues = [
     source: "https://www.neaq.org/visit/",
     checkedOn: "2026-12-17",
     extraSource: ["https://www.neaq.org/visit/frequently-asked-questions/", "Aquarium FAQs", "2026-12-05"],
-    hours: "Weekdays 9 a.m.–5 p.m.; Saturday and Sunday 9 a.m.–6 p.m. Holidays and school breaks can differ, so check hours for your trip.",
+    hours: "Weekdays 9 a.m.–5 p.m.; Saturday and Sunday 9 a.m.–6 p.m. Holidays and school breaks can differ, so check hours for your trip. Last entry is 1 hour 20 minutes before closing.",
     entry: "Timed tickets; buy ahead to guarantee entry, as weekends and holidays often sell out. Prices are not shown on its visit pages; check its ticket site for your date.",
     rules: [
       "You may leave and come back in; you may be asked to show your ticket. The FAQ states no time limit.",
       "Strollers are allowed but the Aquarium strongly recommends leaving them at home or in the car; it has none to borrow or rent and no place to check them. Lockers $5 small, $7 large.",
       "Bring your own food to the blue picnic tables outside; no eating in the exhibit areas.",
-      "Last entry is 1 hour 20 minutes before closing. Tickets are non-refundable."
+      "Tickets are non-refundable."
     ]
   },
   {
@@ -88,8 +88,7 @@ export const bostonVenues = [
 export const bostonTransit = {
   source: "https://mycharlie.mbta.com/reduced/free",
   facts: [
-    "Children age 11 and under ride the MBTA free. The page does not say how many children may ride with each adult.",
-    "Groups of 10 or more children must register travel in advance through the MBTA field-trip form."
+    "Children age 11 and under ride the MBTA free. Its page does not say how many children may ride with each adult."
   ]
 };
 
@@ -106,8 +105,8 @@ const days = [
   {
     title: "Day 2: Children's Museum or the Aquarium",
     blocks: [
-      ["Morning", "Younger kids: Boston Children's Museum from 9 a.m. (closed Tuesdays; 10 a.m. on the first Saturday of the month). Older kids: New England Aquarium at your timed entry."],
-      ["Lunch", "At the Aquarium, own food is eaten at the outdoor picnic tables. The Children's Museum visit page does not state its lunch rules."],
+      ["Morning", "Younger kids: Boston Children's Museum from 9 a.m. (closed Tuesdays; 10 a.m. on the first Saturday of the month). Older kids: New England Aquarium at your timed entry. Our pick for kids 4 and 8: the Children's Museum, or the Aquarium if Day 2 is a Tuesday."],
+      ["Lunch", "At the Aquarium, own food is eaten at the outdoor picnic tables. Ask the Children's Museum about bringing lunch; its visit page doesn't say."],
       ["Rest block", "Long rest. The Children's Museum page does not state a re-entry rule, so finish there before the break; the Aquarium lets you leave and come back in."],
       ["Late afternoon (optional)", "If you started at the Aquarium, the afternoon can return there before it closes (usually 5 p.m. weekdays, 6 p.m. weekends)."]
     ]
@@ -116,7 +115,7 @@ const days = [
     title: "Day 3: USS Constitution",
     blocks: [
       ["Morning", "The USS Constitution Museum and the ship both open at 10 a.m.; the ship is open Wednesday–Sunday only. Adults bring photo ID; leave the stroller on the pier."],
-      ["Lunch", "Eat before or after the ship; the museum page does not list food rules."],
+      ["Lunch", "Eat before or after the ship."],
       ["Rest block", "Afternoon rest. The ship closes at 4 p.m., so it fits best as a morning stop."],
       ["Afternoon (optional)", "If you skipped it on Day 2, the Aquarium is the indoor option for this afternoon."]
     ]
@@ -170,14 +169,10 @@ function bostonItineraryPageBody() {
       <section id="boston-itinerary-answer" class="container answer-box" aria-label="Short answer">
         <p><strong>The plan:</strong> Day 1 Museum of Science, Day 2 Children's Museum (younger children) or the Aquarium, Day 3 USS Constitution.</p>
         <p><strong>Main catch:</strong> the Children's Museum is closed Tuesdays and the ship opens Wednesday–Sunday only; leave strollers behind for the ship and, the Aquarium advises, its exhibits.</p>
-        <p><strong>Cost, 2 adults and kids 4 and 8:</strong> Museum of Science ≈ $122 ($33 adult / $28 age 3–11), Children's Museum ≈ $96 ($24 each from age 1), the ship free. Aquarium prices: check its ticket site.</p>
+        <p><strong>Cost, 2 adults and kids 4 and 8:</strong> ≈ $218 for two museums: Museum of Science $122 ($33 adult / $28 age 3–11) and Children's Museum $96 ($24 each from age 1). The ship is free; its museum suggests $15 a person. Aquarium prices: check its ticket site.</p>
       </section>
 ${heroPhotoSection("boston-museum-of-science-t-rex")}
-${renderBostonHolidayHours()}      <section class="container trust-panel" aria-label="Review status">
-        <p><strong>Venue facts checked:</strong> ${checkedLabel}, on each venue's official page and, for the Museum of Science and Aquarium, their visitor FAQs (linked on every card). Aquarium hours: December 17.</p>
-        <p>Day shapes and rest blocks are Family Tripwise planning estimates. We have not tested walking times, stroller routes or queues. Check hours and tickets for your dates.</p>
-      </section>
-      <section class="container page-section">
+${renderBostonHolidayHours()}      <section class="container page-section">
         <div class="section-heading">
           <p class="eyebrow">Day by day</p>
           <h2>Your three days, one main stop each morning</h2>
@@ -207,13 +202,17 @@ ${swaps.map(([label, text]) => `            <article class="quick-pick"><span>${
 ${bostonVenues.map(bostonVenueCard).join("\n")}
         </div>
       </section>
+      <section class="container trust-panel" aria-label="Review status">
+        <p><strong>Venue facts checked:</strong> ${checkedLabel}, on each venue's official page and, for the Museum of Science and Aquarium, their visitor FAQs (linked on every card). Aquarium hours: December 17.</p>
+        <p>Day shapes and rest blocks are Family Tripwise planning estimates. We have not tested walking times, stroller routes or queues. Check hours and tickets for your dates.</p>
+      </section>
       <section class="container page-section" id="boston-transit">
         <div class="section-heading">
           <p class="eyebrow">Getting around</p>
           <h2>MBTA rules for children</h2>
         </div>
         <ul>${bostonTransit.facts.map((fact) => `<li>${e(fact)}</li>`).join("")}</ul>
-        <p class="review-label">Official fact, checked ${checkedLabel}: <a href="${e(bostonTransit.source)}">MBTA free-ride rules</a>. Adult fares are not shown here: our earlier check found the MBTA fares site asks AI tools not to read it. Check <a href="https://www.mbta.com/fares">MBTA fares</a> and its trip planner yourself.</p>
+        <p class="review-label">Official fact, checked ${checkedLabel}: <a href="${e(bostonTransit.source)}">MBTA free-ride rules</a>. We have not read adult fares: our earlier check found the MBTA fares site asks AI tools not to read it. Check <a href="https://www.mbta.com/fares">MBTA fares</a> and its trip planner yourself.</p>
       </section>
       <section class="container page-section">
         <div class="section-heading">
