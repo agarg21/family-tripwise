@@ -12877,11 +12877,11 @@
       "party": "2 adults + 2 kids, ages 4 and 8",
       "answer_note": [
         {
-          "text": "estimate, before taxes, fees: Ethel M's garden to the Oasis rink. Magical Forest ≈ $100, Enchant ≈ $158: unofficial.",
+          "text": "estimate, fees may apply: Ethel M's garden to the Oasis rink. Magical Forest ≈ $100, Enchant ≈ $158: unofficial.",
           "until": "2026-12-27"
         },
         {
-          "text": "estimate, before taxes, fees: Ethel M's garden to the Oasis rink. Magical Forest ≈ $100: unofficial.",
+          "text": "estimate, fees may apply: Ethel M's garden to the Oasis rink. Magical Forest ≈ $100: unofficial.",
           "from": "2026-12-28",
           "until": "2027-01-01"
         },
@@ -13247,7 +13247,7 @@
           "watch": [
             "No refunds. Strollers may have to be parked outside the maze. Bags must be soft-sided, 16 x 16 x 8 inches or smaller. Entry times vary by night.",
             {
-              "text": "Christmas Day: Vegas4Locals says open, but Enchant doesn't confirm it. Check the booking calendar.",
+              "text": "Vegas4Locals says it's open Christmas Day; Enchant hasn't confirmed that, so check its booking calendar.",
               "until": "2026-12-25"
             }
           ],
@@ -13424,6 +13424,7 @@
           "table_when": "To Dec 24",
           "answer_when": "to Dec 24",
           "free": true,
+          "free_note": "last checked Nov 10; confirm times",
           "cost_note": "Free: a free 4x6 photo with Santa and a free video; extra photo packages cost more (no price posted).",
           "kids": [
             "A free 4x6 photo with Santa and a video; book a free slot up to 7 days ahead at basspro.com/santa, or walk in (first come, first served)",
@@ -13683,7 +13684,7 @@
               "url": "https://vegasdailydrop.com/vegas-family-drop/las-vegas-winter-break-with-kids-2026/"
             }
           ],
-          "table_cost_note": "Dec 31 noon party priced separately"
+          "table_cost_note": "Dec 31 party extra"
         },
         {
           "id": "shark-reef-santa",
@@ -13978,7 +13979,7 @@
             "text": "Glittering Lights. Fireworks at 9 p.m. mean nobody waits for midnight. Tickets are per car; check that yours covers the fireworks."
           },
           {
-            "label": "Free early evening",
+            "label": "Free or cheap early evening",
             "text": "Sam's Town's laser show, listed as daily, hourly 4 to 10 p.m. Or Ethel M's cactus garden, 5 to 8 p.m., ≈ $12 for 4."
           },
           {
