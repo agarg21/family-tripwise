@@ -6,8 +6,8 @@
       "source_sig": "d3df1a793506eadd",
       "status": "ok",
       "headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
-      "signal_hash": "3222e51b70f7f7f819e5b4934b2a8111",
-      "set_hash": "ba0a1bb202a226a62addf089b4d8276d",
+      "signal_hash": "45c6eafc8fcb560ce33542a9c1046ad9",
+      "set_hash": "686c3fd5f7974cfc85aa550664b0c4f0",
       "signal": [
         "Enjoy special perks and savings made just for Crown & Anchor Society members. Offers ends Jan 4, 2027.",
         "Redeem cruise credit",
@@ -16,15 +16,15 @@
         ", and provides 60% off the cruise fare of the second guest booked in the same stateroom as the first, full fare paying guest.",
         "Free 3rd & 4th",
         "and provides $0 cruise fare on third and fourth guests. Taxes, fees, and port expenses are additional and apply to all guests.",
-        "$100 Short Getaway Kicker",
-        "and provides instant savings, varying by stateroom category booked, sailing length as follows: 5 nights or less, savings of as follows: $25 USD for Interior, O…",
+        "and provides instant savings, varying by stateroom category booked, sailing length as follows: 5 nights or less, savings of as follows: $25 USD for Interior & …",
         ", and provides an instant savings per stateroom, varying by stateroom category booked, sailing length as follows: 5 nights or less, savings of $125 USD for Ins…",
-        "BOGO60, Free 3rd & 4th, $100 Short Getaway Kicker",
-        "are combinable with each other, as well as promotional OBCs, Next Cruise offers instant savings, restricted discounts (for example, Seniors, Residents, Militar…"
+        "BOGO60, Free 3rd & 4th, Europe & Alaska Kicker",
+        "are combinable with each other, as well as promotional OBCs, Next Cruise offers instant savings, restricted discounts (for example, Seniors, Residents, Militar…",
+        "BOGO60, Free 3rd & 4th, and Europe & Alaska Kicker"
       ],
-      "line_hashes": "3e6590f8 93cf0bbb 2c8978ef 1a4e31ee 80488761 b8e6d519 3ca2678a 81b37ee3 043f49b6 831c72e8 4f969abd 35e9c012 75ed8dd9 c906c2bf 50018a15 a29697e4 d9833c08 bd6f2774 3232e6c7 3394a2d9 74ac894b 9fb3fdf5 c258f2e8 1a30c8f7 76254cad 88c1465e b3216e06 c8acd7ce e5aa3f9a e184415f 66eba39e ad03c09d b558db64 29fc4b43 88a7ee38 5a5c4160 20111022 812f0bd2 d5b151d1",
+      "line_hashes": "3e6590f8 93cf0bbb 2c8978ef 1a4e31ee 80488761 b8e6d519 3ca2678a b0e6e748 831c72e8 430f3288 35e9c012 8c81f8cd c906c2bf bd6f2774 07674471 3232e6c7 3394a2d9 74ac894b 9fb3fdf5 c258f2e8 1a30c8f7 50018a15 a29697e4 d9833c08 88c1465e b3216e06 c8acd7ce e5aa3f9a e184415f 66eba39e ad03c09d b558db64 29fc4b43 88a7ee38 5a5c4160 20111022 ff1a5c4d 945902bc 812f0bd2 d5b151d1",
       "first_seen_at": "2026-10-29T18:59:45.734Z",
-      "changed_at": "2026-12-11T21:01:53.313Z"
+      "changed_at": "2026-12-17T10:04:43.121Z"
     },
     "great-wolf-deals": {
       "url": "https://www.greatwolf.com/deals",
