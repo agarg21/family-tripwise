@@ -99,17 +99,16 @@ export function chicagoTeenHolidayVenues(today = buildDay()) {
 export function renderChicagoTeenHolidayHours(today = buildDay()) {
   const unclear = ahead([["2026-12-24", "Dec 24"], ["2026-12-31", "Dec 31"]], today);
   const holidays = ahead([["2026-12-24", "Dec 24"], XMAS, ["2026-12-31", "Dec 31"], NEW_YEAR], today);
+  const skating = today <= NEW_YEAR[0] ? "skating sessions on Jan 1, " : "";
   const and = (days) => closedText(days).slice(7, -1);
   return renderHoursBox({
     title: `Chicago holiday hours, ${today < "2026-12-19" ? "Dec\u00a019 " : ""}to Jan\u00a03`,
     first: ahead([
-      ["2026-12-24", ["Christmas Eve:", "pick the Griffin museum (to 4) or skating (last session 2 to 4 pm)."]],
-      ["2026-12-25", ["Christmas Day:", "the museums and Flyover are closed. Pick skating, ≈\u00a0$84 for 4 with rental skates. Sessions start at 8, 11 and 2, so book ahead.", ["What's open Dec 24 and 25", "../holidays/chicago-christmas-with-kids.html#holiday-xmas-title"]]],
-      ["2026-12-31", ["New Year's Eve:", "pick the Griffin museum (to 4), skating (last session 5 to 7 pm) or Flyover (last show 10 pm)."]],
-      ["2027-01-01", ["New Year's Day:", "pick the Griffin museum (11 to 5:30). The Art Institute is closed."]]
+      ["2026-12-25", ["Christmas Day:", "the museums and Flyover are closed. Pick skating, ≈\u00a0$84 for 4 with rental skates. Book ahead: sessions start at 8, 11 and 2.", ["What's open Dec 24 and 25", "../holidays/chicago-christmas-with-kids.html#holiday-xmas-title"]]],
+      ["2026-12-29", ["Tue Dec 29:", "the Art Institute is closed. Pick the Griffin museum, or 360 CHICAGO if the sky is clear."]]
     ], today),
     rows: chicagoTeenHolidayVenues(today),
-    notConfirmed: `${unclear.length ? `Art Institute hours on ${and(unclear)}, and ` : ""}${holidays.length ? `360 CHICAGO and boat tours on ${and(holidays)}` : "boat tour times"}. Check their pages first.`,
+    notConfirmed: `${skating}${unclear.length ? `Art Institute hours on ${and(unclear)}, and ` : ""}${holidays.length ? `360 CHICAGO and boat tours on ${and(holidays)}` : "boat tour times"}. Check their pages first.`,
     read: "From official pages read November 8 to December 17, 2026.",
     sources: teenSources,
     detail: `The skating page lists sessions at 8, 11, 2, 5 and 8 for December 11 to January 3 and does not name January 1. The Art Institute's hours come from an undated copy of its visit page; the first hour, 10 to 11, is for members. 360 CHICAGO lists 9 am to 11 pm daily and posts no holiday hours.`

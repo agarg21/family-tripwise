@@ -36,5 +36,7 @@ test("teen holiday hours: shown today, passed days drop, gone after January 3", 
   assert.match(renderChicagoTeenHolidayHours("2026-12-25"), /Christmas Day:/);
   assert.doesNotMatch(renderChicagoTeenHolidayHours("2026-12-26"), /Dec 24|Christmas/);
   assert.doesNotMatch(renderChicagoTeenHolidayHours("2027-01-02"), /Dec 31|Jan 1|undefined/);
+  assert.match(renderChicagoTeenHolidayHours("2027-01-01"), /Not confirmed:<\/strong> skating sessions on Jan 1/);
+  assert.doesNotMatch(renderChicagoTeenHolidayHours("2026-12-30"), /Dec 29/);
   assert.equal(renderChicagoTeenHolidayHours("2027-01-04"), "");
 });

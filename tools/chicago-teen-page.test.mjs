@@ -30,7 +30,7 @@ test("keeps one canonical, indexable nine-choice Chicago teen page", () => {
   assert.match(html, /<link rel="canonical" href="https:\/\/familytripwise\.com\/things-to-do\/chicago-with-teens\.html">/);
   assert.doesNotMatch(html, /<meta[^>]+name="robots"[^>]+noindex/i);
   assert.equal((sitemap.match(/https:\/\/familytripwise\.com\/things-to-do\/chicago-with-teens\.html/g) || []).length, 1);
-  assert.match(html, /Prices checked:<\/strong> December 13-17, 2026 \(Art Institute: November 1\)/);
+  assert.match(html, /Prices checked:<\/strong> December 13-17, 2026 \(Art Institute: November 1; Second City fee: December 8\)/);
   for (const [name] of teenPages[target].rows) assert.ok(html.includes(name), `missing ${name}`);
   assert.equal((html.match(/<tbody>[\s\S]*?<\/tbody>/)?.[0].match(/<tr>/g) || []).length, 9);
 });
@@ -51,6 +51,7 @@ test("family-of-4 totals add up from the prices shown", () => {
   assert.deepEqual(order, [...order].sort((a, b) => a - b), "rows run cheapest first");
   const text = JSON.stringify(plans), two = total("Art Institute") + 84 + total("Griffin"), third = total("Architecture boat") + total("360 CHICAGO");
   for (const sum of [two, third, two + third, total("Griffin") + total("Art Institute") + total("Flyover")]) assert.ok(text.includes(`≈\u00a0$${sum}`), String(sum));
+  for (const sum of [2 * 32 + 26, Math.round(3 * 25.95 + 14.95), 3 * 27 + 19]) assert.ok(plans["Mixed ages"].includes(`$${sum}`), String(sum));
   assert.ok(JSON.stringify(faqs).includes(`$${two} in tickets`) && JSON.stringify(faqs).includes(`$${third}`));
   assert.ok(readFileSync(join(root, "site", target), "utf8").includes(`Two winter days, ≈\u00a0$${two}:`));
 });
@@ -59,7 +60,7 @@ test("the winter page never sends families to the cruise that stops for the seas
   const html = readFileSync(join(root, "site", target), "utf8");
   assert.match(html, /last 2026 sailing Dec 20/);
   assert.match(html, /tourism board says Wendella sails year-round/);
-  assert.match(html, /Rated R for language and innuendo/);
+  assert.match(html, /Both shows we checked are rated R for language and innuendo/);
   assert.match(html, /its own page showed us no price/);
   assert.doesNotMatch(html, /River cruise from ≈|Best overall|personally visited|personally verified|undefined/i);
 });

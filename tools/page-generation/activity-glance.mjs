@@ -30,11 +30,11 @@ export const activityGlances = {
     figures: {
       title: "Family of 4 (2 adults, 2 teens 14‑17), estimate",
       items: [["≈ $84", "Downtown skating, rental skates"], ["≈ $104", "Griffin science museum"], ["≈ $112", "45‑minute boat tour, heated cabin"]],
-      basis: "Prices read Dec 17, 2026; the museum's is from travel guides."
+      basis: "Prices read Dec 17, 2026 (Art Institute: Nov 1). The Griffin price is from travel guides."
     },
     cost: ["Two winter days, ≈ $304:", "Art Institute and skating, then the Griffin museum and a lakefront walk. Rides, food and fees extra."],
     under3: ["Teen curfew:", "10 p.m. for ages 12 to 17 out without an adult. In Millennium Park it starts at 6 p.m., Thursday to Sunday."],
-    checkNote: "costs for 4 are in the table"
+    checkNote: "costs for 4 are in the list below"
   },
   "things-to-do/las-vegas-with-kids.html": {
     beforePhoto: true,
