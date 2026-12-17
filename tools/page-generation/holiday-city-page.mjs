@@ -407,7 +407,7 @@ function newYearsSection(city, events, today) {
         <h2 id="new-years-eve">New Year&#39;s Eve with kids in ${e(city.place)}, ${weekday(b.until)} ${short(b.until)}</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table holiday-table-city">
-            <caption><span>Earliest celebration first. Cost for 4 (${e(city.party)}) is an estimate.</span></caption>
+            <caption><span>Earliest celebration first. Cost for 4 (${e(city.party)}) is an estimate.${b.caption_note ? ` ${e(b.caption_note)}` : ""}</span></caption>
             <thead><tr><th scope="col">Where</th><th scope="col">Time</th><th scope="col">Cost for 4</th></tr></thead>
             <tbody>
 ${items.map((it) => `              <tr><th scope="row"><a href="${e(it.id ? `#${it.id}` : it.url)}">${e(it.name)}</a><small>${e(it.place)}</small><small class="holiday-when-inline"><strong>${e(it.when)}</strong></small></th><td class="holiday-when">${e(it.when)}</td><td class="holiday-cost"><span class="holiday-nowrap">${cost(it)}</span>${it.note ? `<small>${e(it.note).replaceAll("≈ $", "≈&nbsp;$")}</small>` : ""}</td></tr>`).join("\n")}

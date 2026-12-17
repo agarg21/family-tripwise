@@ -5812,7 +5812,18 @@
       "seo_title": "DC Christmas With Kids: Free & Paid Events, Family of 4 Cost",
       "card": "holidays-washington-dc",
       "party": "2 adults + 2 kids, ages 4 and 8",
-      "answer_note": "estimate; tax, fees, parking extra. Leaves out ice! (no price found) and shows priced only by guides",
+      "answer_note": [
+        "estimate; tax, fees, parking extra. Leaves out ice! (no price)",
+        {
+          "text": "and unofficial prices (two shows from ≈ $196)",
+          "until": "2026-12-23"
+        },
+        {
+          "text": "and unofficial prices",
+          "from": "2026-12-24",
+          "until": "2026-12-31"
+        }
+      ],
       "check_note": "Where a detail comes from the tourism board or an older read, the card says so.",
       "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card. Bull Run is priced per vehicle.",
       "hero_slug": "dc-national-christmas-tree",
@@ -5827,7 +5838,7 @@
         {
           "until": "2027-01-03",
           "name": "Great Hall Roller Rink",
-          "text": "the National Building Museum swaps its winter ice for indoor roller skating, Dec 17 to Jan 10; ≈ $74 for 4 with skates (museum, read Dec 17).",
+          "text": "indoor roller skating at the National Building Museum, Dec 17 to Jan 10; ≈ $74 for 4 with skates (museum, read Dec 17).",
           "href": "#building-museum-rink"
         },
         {
@@ -5889,6 +5900,13 @@
         }
       ],
       "highlights": [
+        {
+          "id": "mount-vernon",
+          "label": "This weekend only",
+          "note": "Dec 19 and 20, evenings, ≈ $152 for 4",
+          "from": "2026-12-17",
+          "until": "2026-12-20"
+        },
         {
           "id": "seasons-greenings",
           "label": "Our pick for under 6",
@@ -6047,7 +6065,8 @@
             "short": "Washington Ballet Nutcracker",
             "dec24": "shows at 11 a.m. and 4 p.m.",
             "read": "2026-12-05",
-            "dec24_cost": "Check price; the cheapest seats are on other days"
+            "dec24_cost": "Check price; the cheapest seats are on other days",
+            "dec25": "closed"
           },
           {
             "id": "enchant",
@@ -6350,7 +6369,8 @@
               "label": "Hanover, MD store page",
               "url": "https://stores.basspro.com/us/md/hanover/7000-arundel-mills-circle.html"
             }
-          ]
+          ],
+          "rank": 0.5
         },
         {
           "id": "frost-fair",
@@ -6494,7 +6514,22 @@
           ],
           "start_on": "2026-11-20",
           "end_on": "2027-01-03",
-          "table_when": "Select nights, Nov 20 to Jan 3",
+          "table_when": [
+            {
+              "text": "Dec 18-23, 26-30, Jan 2-3",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Dec 26-30, Jan 2-3",
+              "from": "2026-12-24",
+              "until": "2026-12-30"
+            },
+            {
+              "text": "Jan 2-3",
+              "from": "2026-12-31",
+              "until": "2027-01-03"
+            }
+          ],
           "cost_low": 40,
           "cost_high": 40,
           "cost_basis": "$10 each, ages 3 and up; 2 and under free",
@@ -6914,8 +6949,8 @@
           "id": "first-night-alexandria",
           "name": "First Night Alexandria (New Year's Eve)",
           "place": "Old Town Alexandria, VA (outside DC)",
-          "dates": "Thu Dec 31, 2026: Day Party noon to 5 p.m. at the George Washington Masonic National Memorial (times per The Zebra, the ticket seller); city fireworks over the Potomac at 8 p.m. and midnight",
-          "table_when": "New Year's Eve, Dec 31",
+          "dates": "Thu Dec 31, 2026: Day Party noon to 5 p.m. at the George Washington Masonic National Memorial (times per The Zebra, the ticket seller); city fireworks over the Potomac at 8 p.m. and midnight",
+          "table_when": "New Year's Eve, Dec 31",
           "answer_when": "New Year's Eve",
           "start_on": "2026-12-31",
           "end_on": "2026-12-31",
@@ -6965,7 +7000,7 @@
           ],
           "outside_price": "≈ $46 for 4, per Deep Arrival (Dec 5)",
           "outside_first": true,
-          "outside_glance": "for the Day Party; fireworks free",
+          "outside_glance": "for the Day Party",
           "cost_priced": "Deep Arrival, a travel news site, gives the Day Party as $11.50 each with fees, free under 2 (Dec 5). Mommy Poppins lists $10, also free at 2 and under. Evening shows are separate tickets.",
           "price_observed_on": "2026-12-17"
         },
@@ -7074,7 +7109,7 @@
             }
           ],
           "start_on": "2026-12-17",
-          "end_on": "2027-01-10",
+          "end_on": "2027-01-03",
           "table_when": "Dec 17 to Jan 10, Thu to Mon",
           "answer_when": "Dec 17 to Jan 10",
           "cost_low": 74,
@@ -7090,10 +7125,15 @@
           "extra": "We saw no tax, fee or parking details.",
           "cost_note": "The museum doesn't say what ages count as youth.",
           "watch": [
-            "Everyone skating signs a waiver. Skate sizes vary and may run out.",
+            "Everyone skating signs a waiver. Skate sizes may vary.",
             {
               "text": "The page names no Christmas Eve hours.",
               "until": "2026-12-24"
+            },
+            {
+              "text": "It names no New Year's Day hours.",
+              "from": "2026-12-25",
+              "until": "2027-01-01"
             }
           ],
           "observed_on": "2026-12-17",
@@ -7140,7 +7180,7 @@
             "url": "https://nbm.org/holiday-fun-is-on-a-roll-at-the-national-building-museum/",
             "when": "10 a.m. to 1 p.m.; toast at noon",
             "cost": "≈ $20 to $60",
-            "note": "$5 to $15 each, per About Town"
+            "note": "price and toast per About Town; $5 to $15 each"
           },
           {
             "name": "Noon Year's Eve at the Museum",
@@ -7186,11 +7226,15 @@
         "tips": [
           {
             "label": "Our New Year's Eve pick for under 6",
-            "text": "Noon Yards Eve. It's free, with train rides, bounce houses and crafts, and it ends by 1 p.m. If it's too cold, the Building Museum's party is indoors and, the museum says, best for 8 and under."
+            "text": "Noon Yards Eve: train rides, bounce houses and crafts, over by 1 p.m. Free, per Washington Parent; register online first."
+          },
+          {
+            "label": "Indoor backup",
+            "text": "the Building Museum's noon party. The museum calls it perfect for kids eight and younger."
           },
           {
             "label": "Our New Year's Eve pick for ages 4 and 8",
-            "text": "the Day Party in Alexandria, dinner, then the 8 p.m. fireworks. About $46 in tickets for 4, and nobody waits for midnight."
+            "text": "the Alexandria Day Party until 5 p.m., dinner, then the 8 p.m. fireworks. About $46 in tickets for 4. The 3 hours between is the hard part with a 4-year-old."
           },
           {
             "label": "Free in the evening",
@@ -7202,7 +7246,7 @@
           },
           {
             "label": "Getting to the fireworks",
-            "text": "Old Town parking fills up, so take Metro to King Street. The free trolley toward the waterfront stops at 11 p.m., per Deep Arrival."
+            "text": "Old Town streets and parking fill up, per The NOVA Guide. A free trolley runs from King Street Metro toward City Hall, normally to 11 p.m., per Deep Arrival, so don't count on it after the midnight show."
           }
         ],
         "read": "2026-12-17",
@@ -7243,8 +7287,10 @@
             "label": "The NOVA Guide, Nov 13",
             "url": "https://thenovaguide.com/new-years-eve-alexandria/"
           }
-        ]
-      }
+        ],
+        "caption_note": "Prices that name a guide or news site are unofficial, so check live."
+      },
+      "hero_position": "50% 12%"
     },
     "new-york-city": {
       "place": "New York City",

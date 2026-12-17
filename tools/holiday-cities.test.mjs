@@ -1456,6 +1456,11 @@ test("New Year's Eve table (read Dec 17): Washington, DC costs, leads the page f
   const s = section(dc("2026-12-17"));
   assert.match(s, /Noon Yards Eve[^]*Free[^]*National Building Museum[^]*≈ \$20 to \$60[^]*Fairfax Museum[^]*Free[^]*Science Center Lab[^]*≈ \$60[^]*#first-night-alexandria[^]*≈ \$46[^]*metrobar[^]*\$20[^]*Alexandria fireworks[^]*8 p\.m\. and midnight[^]*Free/);
   assert.deepEqual([4 * 5, 4 * 15, 4 * 11.5], [20, 60, 46]);
+  assert.match(s, /name a guide or news site are unofficial/);
+  // The rinks leave with the season on Jan 4 though they run longer; the weekend-only line leaves after Dec 20.
+  assert.doesNotMatch(dc("2027-01-04"), /1 Outing|id="building-museum-rink"/);
+  assert.match(dc("2026-12-20"), /This weekend only/);
+  assert.doesNotMatch(dc("2026-12-21"), /This weekend only/);
   const order = (html) => html.indexOf('id="new-years-eve"') < html.indexOf('id="holiday-table-title"');
   assert.equal(order(dc("2026-12-25")), false);
   assert.equal(order(dc("2026-12-26")), true);
