@@ -331,7 +331,7 @@ test("the NYC Thanksgiving highlight in the answer box drops after Nov 29", () =
   assert.ok(!holidayCityPage("new-york-city", holidayCitiesData(), "2026-11-30").includes(text));
 });
 
-test("Las Vegas: family figures follow published prices; the unpriced forest says check live", () => {
+test("Las Vegas: family figures follow published prices; guide-only prices are labelled unofficial and stay out of the range", () => {
   const lv = data.cities["las-vegas"];
   assert.deepEqual(validateHolidayCity(lv), []);
   const l = Object.fromEntries(lv.events.map((ev) => [ev.id, ev]));
@@ -340,7 +340,21 @@ test("Las Vegas: family figures follow published prices; the unpriced forest say
   assert.equal(l["glittering-lights"].cost_low, 39); // one carload ticket covers the car (re-read Dec 15)
   const main = holidayCityPage("las-vegas", data, "2026-11-10").match(/<main[\s\S]*<\/main>/)[0];
   assert.match(main, /≈ \$12 to \$120/);
-  assert.match(main, /id="magical-forest"[\s\S]*?Check live/);
+  // Enchant and the Magical Forest: no official ticket price; a named guide's figure is labelled and never in the family range (Dec 17).
+  const card = (id, d) => holidayCityPage("las-vegas", data, d).match(new RegExp(`<article id="${id}"[\\s\\S]*?</article>`))?.[0] ?? "";
+  assert.match(card("magical-forest", "2026-12-17"), /≈ \$100 for 4<\/strong>, unofficial price/);
+  assert.match(card("enchant-las-vegas", "2026-12-17"), /≈ \$158 for 4<\/strong>, unofficial price/);
+  assert.equal(l["magical-forest"].cost_low, undefined);
+  assert.equal(l["natural-history-museum"].cost_low, 2 * 14 + 2 * 7);
+  assert.equal(l["discovery-holidays"].cost_low, 4 * 20);
+  assert.deepEqual([l["shark-reef-santa"].cost_low, l["shark-reef-santa"].cost_high], [2 * 29 + 24, 2 * 36 + 31]); // age 4 is free
+  // Short runs leave the day after they end; the New Year's Eve list leads from Dec 26 and leaves after Dec 31.
+  for (const [id, last] of [["silverton-santa", "2026-12-20"], ["shark-reef-santa", "2026-12-24"], ["nutcracker", "2026-12-27"], ["mystic-falls", "2027-01-01"]]) {
+    assert.ok(card(id, last), `${id} on ${last}`);
+    assert.equal(card(id, new Date(Date.parse(last) + 86400000).toISOString().slice(0, 10)), "", `${id} after ${last}`);
+  }
+  assert.match(holidayCityPage("las-vegas", data, "2026-12-31"), /id="new-years-eve"[\s\S]*?Noon Year&#39;s Eve[\s\S]*?≈ \$100/);
+  assert.doesNotMatch(holidayCityPage("las-vegas", data, "2027-01-01"), /id="new-years-eve"/);
   // Garden and rink prices re-read Dec 11 (fresh to Jan 10); Glittering Lights and Summerlin re-read Dec 15 (fresh to Jan 14).
   for (const day of ["2026-12-22", "2027-01-03"]) assert.match(holidayCityPage("las-vegas", data, day).match(/id="glittering-lights"[\s\S]*?<\/article>/)[0], /≈ \$39 to \$44/);
   // Enchant's pages post no ticket price (Dec 15): no figure from the old Nov 10 read.
@@ -700,7 +714,7 @@ test("DC Nutcracker Tea Party line drops after Dec 6; group price text re-read D
   assert.doesNotMatch(card("2026-12-23"), /Tue Dec 22: the show page/);
 });
 
-test("R1 #12: NYC compact cards open from a name, cost and date row; nothing dropped; Las Vegas keeps full cards", () => {
+test("R1 #12: NYC compact cards open from a name, cost and date row; nothing dropped", () => {
   const nyc = holidayCityPage("new-york-city", undefined, "2026-11-20");
   const gc = nyc.match(/id="grand-central-train-show"[\s\S]*?<\/article>/)[0];
   assert.match(gc, /class="holiday-card holiday-card-compact">\s*<details><summary><h3>Holiday Train Show at Grand Central<\/h3><span class="holiday-card-glance"><strong>Free<\/strong> · /);
@@ -715,15 +729,18 @@ test("R1 #12: NYC compact cards open from a name, cost and date row; nothing dro
   assert.equal(cards, (nyc.match(/holiday-card-compact"/g) ?? []).length);
   assert.match(nyc, /<details class="holiday-news-more"><summary>\d+ more new this season<\/summary>/);
   assert.equal((nyc.split('<section class="container holiday-news"')[1].split("<details")[0].match(/<li>/g) ?? []).length, 4);
-  // Compact cards are set per city; Las Vegas keeps full cards. Chicago's news list folds after 3 lines (news_limit, Dec 15).
-  const lv = holidayCityPage("las-vegas", undefined, "2026-12-16");
+  // Compact cards are set per city (all eight since Dec 17); the full-card form stays covered by switching the flag off.
+  const full = structuredClone(holidayCitiesData());
+  delete full.cities["las-vegas"].compact_cards;
+  const lv = holidayCityPage("las-vegas", full, "2026-12-16");
   assert.doesNotMatch(lv, /holiday-card-compact/);
   assert.match(lv, /<details class="ds-card-more"><summary>Ticket details, tips and sources<\/summary>/);
+  // Chicago's news list folds after 3 lines (news_limit, Dec 15).
   assert.equal((holidayCityPage("chicago", undefined, "2026-12-15").split('<section class="container holiday-news"')[1].split("<details")[0].match(/<li>/g) ?? []).length, 3);
 });
 
-test("San Diego, Chicago, San Antonio and DC: every outing card folds to one row and keeps its full record (design P2, Dec 16)", () => {
-  for (const slug of ["chicago", "san-antonio", "washington-dc", "san-diego"]) {
+test("San Diego, Chicago, San Antonio, DC and Las Vegas: every outing card folds to one row and keeps its full record (design P2, Dec 16)", () => {
+  for (const slug of ["chicago", "san-antonio", "washington-dc", "san-diego", "las-vegas"]) {
     const html = holidayCityPage(slug, undefined, "2026-12-16");
     const cards = html.match(/<article id="[\s\S]*?<\/article>/g);
     assert.ok(cards.length >= 10, slug);
@@ -976,27 +993,29 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(chiBad({ id: "zoolights", dec24: "closed", dec24_check: true }), /dec24_check needs an open dec24/);
   assert.match(validateChristmasDays({ ...data.cities.chicago, christmas_days: { until: "2026-12-25", items: [{ id: "griffin-msi", dec24: "open" }, { id: "zoolights", dec24: "open", dec24_pick: true }] } }).join(), /dec24_pick marks one outing, listed first/);
   assert.match(chiBad({ id: "zoolights", dec24: "open", dec24_cost: "$5" }), /holds a price/);
-  // Las Vegas: Ethel M and Magical Forest closed Dec 25 (Magical Forest: not on its date list); two Santa last days on the Eve.
+  // Las Vegas (Dec 17): one card per day with the day's cost for 4; unposted hours get their own list; Enchant's Christmas Day stays unknown.
   assert.deepEqual(validateChristmasDays(data.cities["las-vegas"]), []);
-  const lvSection = holidayCityPage("las-vegas", data, "2026-12-01").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
-  assert.match(lvSection, /Closed Fri Dec 25:<\/strong> <a href="#ethel-m-cactus-garden">[^\n]*#magical-forest">[^<]*<\/a> \(not on its date list\)\./);
-  assert.match(lvSection, /#ethel-m-cactus-garden">Ethel M Cactus Garden<\/a>: open to 8 p\.m\./);
-  assert.match(lvSection, /as we read them, Nov 10 to Dec 15;/);
-  // Bellagio Conservatory (LVCVA release, 24/7 to Jan 2), Glittering Lights (its calendar, Dec 15) and Oasis rink (Dec 11 read) are confirmed open Dec 25.
-  assert.match(lvSection, /Open Fri Dec 25:<\/strong><ul><li><a href="#bellagio-conservatory">Bellagio Conservatory<\/a>: open 24 hours[^<]*<\/li><li><a href="#glittering-lights">Glittering Lights drive-through<\/a>: 4:30 to 10 p\.m\.<\/li><li><a href="#oasis-ice-rink">Oasis Ice Rink<\/a>: 2 p\.m\. to 2 a\.m\./);
-  assert.doesNotMatch(lvSection, /#summerlin-parade|\$\d/);
-  // unknown_inline: with no outing confirmed open Dec 25, the unknowns are a visible line, not a collapsed list.
+  const lvSection = holidayCityPage("las-vegas", data, "2026-12-17").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
+  const [lvEve, lvDay] = lvSection.split("<h3>Christmas Day");
+  assert.match(lvEve, /Our pick for under 6:<\/strong> <a href="#ethel-m-cactus-garden">[^<]*<\/a>: 5 to 8 p\.m\.[^\n]*≈ \$12 for/);
+  assert.match(lvEve, /No hours posted, so check first:[\s\S]*#magical-forest[\s\S]*#enchant-las-vegas/);
+  assert.match(lvDay, /Our pick for under 6:<\/strong> <a href="#bellagio-conservatory">[^<]*<\/a>: open 24 hours\. <strong>Free/);
+  assert.match(lvDay, /#glittering-lights">[^<]*<\/a>: 4:30 to 10 p\.m\./);
+  assert.match(lvDay, /#oasis-ice-rink">[^<]*<\/a>: 2 p\.m\. to 2 a\.m\./);
+  assert.match(lvDay, /Not on:<\/strong>[^\n]*#ethel-m-cactus-garden[^\n]*#magical-forest/);
+  assert.match(lvDay, /No Christmas Day hours posted:<\/strong>[^\n]*#enchant-las-vegas/);
+  assert.doesNotMatch(lvSection, /#summerlin-parade/);
+  // unknown_inline (no city uses it now): with no outing confirmed open Dec 25, the unknowns are a visible line, not a collapsed list.
   const lvNoOpenData = structuredClone(data);
   const lvCd = lvNoOpenData.cities["las-vegas"].christmas_days;
-  lvCd.items = lvCd.items.filter((i) => i.dec25 !== "open");
+  lvCd.items = lvCd.items.filter((i) => i.dec25 !== "open" && i.id !== "enchant-las-vegas" && i.id !== "summerlin-holidays");
+  for (const k of ["by_day", "by_day_note", "bold_costs", "hours_source"]) delete lvCd[k];
+  lvCd.unknown_inline = true;
   const lvNoOpen = holidayCityPage("las-vegas", lvNoOpenData, "2026-12-01").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
   assert.match(lvNoOpen, /Might be open Thu Dec 24 and Fri Dec 25, check first:<\/strong>[^\n]*<a href="#summerlin-holidays">Rock Rink and holiday train \(Downtown Summerlin; its shops are closed that day\)<\/a>[^\n]*#enchant-las-vegas[^\n]*\(no Christmas Eve or Day hours posted\)\.<\/li>/);
   assert.match(holidayCityPage("las-vegas", lvNoOpenData, "2026-12-25"), /Might be open Fri Dec 25, check first:[^\n]*\(no Christmas hours posted\)/);
   assert.match(validateChristmasDays({ ...data.cities["las-vegas"], christmas_days: { ...data.cities["las-vegas"].christmas_days, unknown_inline: "yes", unknown_short: { nope: "x" } } }).join(), /unknown_inline is true or false.*unknown unknown_short nope/);
   assert.doesNotMatch(lvNoOpen, /<details/);
-  // With confirmed-open outings, the unknowns fold into the collapsed list.
-  assert.match(lvSection, /<details[\s\S]*#enchant-las-vegas/);
-  assert.doesNotMatch(lvSection, /<details[\s\S]*#glittering-lights/);
   assert.equal(holidayCityPage("las-vegas", data, "2026-12-26").includes("holiday-xmas-title"), false);
   assert.doesNotMatch(holidayCityPage("las-vegas", data, "2026-12-25"), /Christmas Eve, Thu|Closed Thu Dec 24/);
   // San Antonio (Dec 14-15 reads): one card per day with the day's cost for 4; Illuminate closed Dec 25; unread calendars named.

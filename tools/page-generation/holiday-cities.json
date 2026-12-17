@@ -12877,30 +12877,51 @@
       "party": "2 adults + 2 kids, ages 4 and 8",
       "answer_note": [
         {
-          "text": "estimate before taxes and fees: Ethel M's garden to the Oasis rink.",
-          "until": "2027-01-03"
-        },
-        {
-          "text": "Enchant, Magical Forest: no price found.",
+          "text": "estimate, plus taxes and fees: Ethel M's garden to the Oasis rink. Enchant, Magical Forest: no official price.",
           "until": "2026-12-27"
         },
         {
-          "text": "Magical Forest: no price found.",
+          "text": "estimate, plus taxes and fees: Ethel M's garden to the Oasis rink. Magical Forest has no official price.",
           "from": "2026-12-28",
           "until": "2027-01-01"
         },
         {
-          "text": "estimate before taxes and fees: Downtown Summerlin's train rides to the Oasis rink.",
+          "text": "estimate, plus taxes and fees: Ethel M's garden to the Oasis rink.",
+          "from": "2027-01-02",
+          "until": "2027-01-03"
+        },
+        {
+          "text": "estimate, plus taxes and fees: Downtown Summerlin's train rides to the Oasis rink.",
           "from": "2027-01-04",
           "until": "2027-01-04"
         },
         {
-          "text": "estimate: train rides at Downtown Summerlin. Skating there costs more.",
+          "text": "estimate: Downtown Summerlin's train rides to the Natural History Museum. Skating at Summerlin costs more.",
           "from": "2027-01-05",
+          "until": "2027-01-10"
+        },
+        {
+          "text": "estimate: train rides at Downtown Summerlin. Skating there costs more.",
+          "from": "2027-01-11",
           "until": "2027-01-18"
         }
       ],
-      "check_note": "The Bass Pro Shops dates come from the chain's 2026 announcement (read Nov 9) and the Las Vegas store page (read Nov 10). The Magical Forest's and Enchant's ticket prices weren't on a page we could read.",
+      "check_note": [
+        {
+          "text": "Some facts come from news or local guides, because the official page was unreadable or left them out: Shark Reef's Santa visits and prices, Sam's Town's show times, and ticket prices for Enchant and the Magical Forest. Bass Pro Shops was read Nov 9 and 10.",
+          "until": "2026-12-24"
+        },
+        {
+          "text": "Some facts come from news or local guides, because the official page was unreadable or left them out: Sam's Town's show times, and ticket prices for Enchant and the Magical Forest.",
+          "from": "2026-12-25",
+          "until": "2026-12-27"
+        },
+        {
+          "text": "Some facts come from news or local guides, because the official page was unreadable or left them out: Sam's Town's show times, and the Magical Forest's ticket price.",
+          "from": "2026-12-28",
+          "until": "2027-01-01"
+        }
+      ],
       "table_note": "Estimates, not quotes; taxes, fees or parking may be added, see each card.",
       "also": {
         "observed_on": "2026-11-10",
@@ -12932,7 +12953,7 @@
             "magical-forest"
           ],
           "why": [
-            "Rides, a 50-foot slide and mini golf. Rides need riders 42 inches tall unless a grown-up rides along. We found no ticket price.",
+            "Rides, a 50-foot slide and mini golf. Under 42 inches tall, kids ride with a grown-up. ≈ $100 for 4, per two local guides.",
             {
               "text": "Not open Dec 25: Glittering Lights is (≈ $39 to $44 a car).",
               "until": "2026-12-25"
@@ -12943,6 +12964,8 @@
           "label": "Keeping tickets at zero",
           "ids": [
             "bellagio-conservatory",
+            "mystic-falls",
+            "silverton-santa",
             "bass-pro-santa",
             "summerlin-parade"
           ],
@@ -12953,6 +12976,17 @@
             },
             "Parking, food or photo packages may cost extra."
           ],
+          "partial": true
+        },
+        {
+          "label": "Cold, windy or wet day",
+          "ids": [
+            "natural-history-museum",
+            "discovery-holidays",
+            "shark-reef-santa",
+            "mystic-falls"
+          ],
+          "why": "All indoors. The two museums are open in the daytime, so they fit around a nap.",
           "partial": true
         },
         {
@@ -12990,7 +13024,7 @@
           "dates": "Nov 5, 2026 to Jan 3, 2027, 5 to 10 p.m. most nights; Dec 24, Dec 31 and Jan 1 to 8 p.m.; closed Dec 25",
           "start_on": "2026-11-05",
           "end_on": "2027-01-03",
-          "table_when": "Nov 5 to Jan 3, from 5 p.m.",
+          "table_when": "To Jan 3, from 5 p.m.",
           "answer_when": "to Jan 3",
           "cost_low": 12,
           "cost_high": 12,
@@ -13131,7 +13165,7 @@
           "dates": "Nov 18, 2026 to Jan 4, 2027, nightly; hours vary by night (Dec 19 to 30 and Jan 1 to 2: 2 p.m. to 2 a.m.; Dec 31: 7 p.m. to 1 a.m.)",
           "start_on": "2026-11-18",
           "end_on": "2027-01-04",
-          "table_when": "Nov 18 to Jan 4",
+          "table_when": "To Jan 4",
           "cost_low": 120,
           "cost_high": 120,
           "cost_from": true,
@@ -13168,7 +13202,7 @@
           "dates": "Nov 20 to Dec 27, 2026",
           "start_on": "2026-11-20",
           "end_on": "2026-12-27",
-          "table_when": "Nov 20 to Dec 27",
+          "table_when": "To Dec 27",
           "kids": [
             "A light maze, plus Santa, live entertainment and caroling",
             "Snow slide: ages 4 and up, and at least 42 inches tall",
@@ -13179,25 +13213,36 @@
           ],
           "extra": "Skating, the snow slide and preferred parking; no prices on the pages we read. Free parking is first come, first served.",
           "extra_stale": "Skating, the snow slide and preferred parking; no prices on the pages we read. Free parking is first come, first served.",
-          "cost_note": "No ticket price is on the pages we could read; check the booking page. A family offer for 2 adults and 2 juniors is listed without a price.",
+          "cost_note": "Enchant's own pages showed no ticket price, so check the booking page for your night. A family offer for 2 adults and 2 juniors is listed without a price.",
           "watch": [
-            "No refunds. Strollers may have to be parked outside the maze. Bags must be soft-sided, 16 x 16 x 8 inches or smaller. We saw no nightly hours.",
+            "No refunds. Strollers may have to be parked outside the maze. Bags must be soft-sided, 16 x 16 x 8 inches or smaller. Entry times vary by night.",
             {
-              "text": "No Christmas Day plans are posted.",
+              "text": "Enchant posts no Christmas Day plans. Vegas4Locals says it is open every night Dec 16 to 27, so check the booking calendar.",
               "until": "2026-12-25"
             }
           ],
           "sources": [
             {
-              "label": "Enchant Christmas Las Vegas",
+              "label": "Enchant Christmas Las Vegas (read Dec 15)",
               "url": "https://www.enchantchristmas.com/las-vegas/"
             },
             {
-              "label": "Enchant Las Vegas: plan your visit",
+              "label": "Enchant Las Vegas: plan your visit (read Dec 15)",
               "url": "https://www.enchantchristmas.com/las-vegas/plan-your-visit/"
+            },
+            {
+              "label": "Vegas4Locals listing, prices and nights (read Dec 17)",
+              "url": "https://www.vegas4locals.com/event/enchant-las-vegas-2026/2026-12-16/"
+            },
+            {
+              "label": "ThingsVegas guide, starting price (read Dec 17)",
+              "url": "https://www.thingsvegas.com/guides/christmas-in-las-vegas-2026/"
             }
           ],
-          "observed_on": "2026-12-15"
+          "observed_on": "2026-12-15",
+          "outside_price": "≈ $158 for 4, per Vegas4Locals, varies by night",
+          "outside_first": true,
+          "cost_priced": "Vegas4Locals lists $47.49 an adult and $31.49 a child ages 3 to 13, taxes and fees included. Other guides say tickets start at $25 to $27 on some nights."
         },
         {
           "id": "summerlin-parade",
@@ -13206,7 +13251,7 @@
           "dates": "Fridays and Saturdays to Dec 19, 2026, at 6 p.m.",
           "start_on": "2026-11-20",
           "end_on": "2026-12-19",
-          "table_when": "Fri and Sat to Dec 19, 6 p.m.",
+          "table_when": "Fri and Sat to Dec 19, 6 p.m.",
           "answer_when": "Fri and Sat to Dec 19",
           "cost_label": "No ticket listed",
           "cost_note": "The organizer's parade page lists no ticket or price.",
@@ -13346,7 +13391,7 @@
           "dates": "Nov 8 to Dec 24, 2026, in store",
           "start_on": "2026-11-08",
           "end_on": "2026-12-24",
-          "table_when": "Nov 8 to Dec 24",
+          "table_when": "To Dec 24",
           "answer_when": "to Dec 24",
           "free": true,
           "cost_note": "Free: a free 4x6 photo with Santa and a free video; extra photo packages cost more (no price posted).",
@@ -13397,7 +13442,7 @@
           "end_on": "2027-01-01",
           "table_when": [
             {
-              "text": "Dec 3 to Jan 1, select nights",
+              "text": "Nightly to Jan 1, not Dec 25",
               "until": "2026-12-24"
             },
             {
@@ -13406,7 +13451,7 @@
               "from": "2026-12-25"
             }
           ],
-          "cost_note": "Tickets are for one date, can't be refunded and are best booked online; kids 3 and under are free. We couldn't read a single-ticket price.",
+          "cost_note": "The organizer's page shows no single-ticket price. Tickets are for one date, can't be refunded and are best booked online; kids 3 and under are free.",
           "kids": [
             "Forest Express train, a 50-foot Avalanche Slide, a carousel and 8-hole mini golf",
             "Rides need riders 42 inches tall unless a grown-up rides along",
@@ -13423,15 +13468,281 @@
             "We saw no stroller notes."
           ],
           "watch_priced": "Groups of 10 or more pay $19 each ($21 on peak nights).",
-          "observed_on": "2026-12-14",
+          "observed_on": "2026-12-17",
           "sources": [
             {
-              "label": "Event page",
+              "label": "Event page (read Dec 17)",
               "url": "https://opportunityvillage.org/ovevents/magical-forest"
             },
             {
-              "label": "Opportunity Village release (Nov 6; read Nov 10)",
+              "label": "Opportunity Village release, Nov 6 (read Nov 10)",
               "url": "https://www.opportunityvillage.org/press-releases/magical-forest-returns"
+            },
+            {
+              "label": "Family Fun Vegas listing, price (read Dec 17)",
+              "url": "https://familyfun.vegas/event/magical-forest-at-opportunity-village-2-2/2026-11-27/"
+            },
+            {
+              "label": "Local Adventurer guide, price, Nov 23 (read Dec 17)",
+              "url": "https://localadventurer.com/christmas-in-las-vegas/"
+            }
+          ],
+          "outside_price": "≈ $100 for 4, per two local guides",
+          "outside_first": true,
+          "cost_priced": "Family Fun Vegas and Local Adventurer both list $25 a ticket, but other guides say this season's price isn't posted, so it may be last year's. The box office takes $3 off for ages 65 and up and $5 off for military and first responders."
+        },
+        {
+          "id": "silverton-santa",
+          "name": "Underwater Santa at the Silverton",
+          "place": "Silverton Casino aquarium (south of the Strip)",
+          "dates": "Sat Dec 19 and Sun Dec 20, 2026, noon to 1 p.m. and 2 to 3 p.m.",
+          "start_on": "2026-11-27",
+          "end_on": "2026-12-20",
+          "table_when": "Sat and Sun to Dec 20, noon and 2 p.m.",
+          "answer_when": "Sat and Sun to Dec 20",
+          "free": true,
+          "cost_note": "The Silverton calls it a free holiday attraction.",
+          "kids": [
+            "Santa swims in the casino's big aquarium, so it's a quick indoor stop",
+            "Two one-hour visits a day, at noon and 2 p.m.",
+            {
+              "text": "The last weekend is Dec 19 and 20",
+              "until": "2026-12-20"
+            }
+          ],
+          "extra_label": "Photos",
+          "extra": "The page doesn't mention photos with Santa.",
+          "watch": "The schedule can change without notice. The aquarium is inside a casino, so keep kids moving through the gaming areas.",
+          "observed_on": "2026-12-17",
+          "sources": [
+            {
+              "label": "Silverton: Underwater Santa (read Dec 17)",
+              "url": "https://silvertoncasino.com/event/underwater-santa/"
+            }
+          ]
+        },
+        {
+          "id": "mystic-falls",
+          "name": "Winter wonderland and laser show at Sam's Town",
+          "place": "Mystic Falls Park, inside Sam's Town, Boulder Highway (east Las Vegas)",
+          "dates": "Daily Nov 26, 2026 to Jan 1, 2027; shows every hour from 4 to 10 p.m.",
+          "start_on": "2026-11-26",
+          "end_on": "2027-01-01",
+          "table_when": "To Jan 1, hourly 4 to 10 p.m.",
+          "answer_when": "to Jan 1, hourly 4 to 10 p.m.",
+          "free": true,
+          "cost_note": "Free, per FOX5's report.",
+          "kids": [
+            "An indoor park with snow, lights and a laser show set to songs like \"Frosty the Snowman\"",
+            "The 4 and 5 p.m. shows suit an early bedtime",
+            {
+              "text": "Listed as daily, with nothing said about Christmas Eve or Christmas Day",
+              "until": "2026-12-25"
+            }
+          ],
+          "extra_label": "Parking",
+          "extra": "The report doesn't cover parking.",
+          "watch": "It is inside a casino hotel away from the Strip. We saw no stroller or noise notes.",
+          "observed_on": "2026-12-17",
+          "sources": [
+            {
+              "label": "FOX5 Las Vegas, Nov 17, 2026 (read Dec 17)",
+              "url": "https://www.fox5vegas.com/2026/11/17/sams-town-transform-mystic-falls-park-into-winter-wonderland-this-holiday-season/"
+            },
+            {
+              "label": "Las Vegas Parents Club holiday guide (read Dec 17)",
+              "url": "https://www.lasvegasparentsclub.com/play/holidayexperienceslasvegas2026"
+            }
+          ]
+        },
+        {
+          "id": "natural-history-museum",
+          "name": "A December to Remember at the Natural History Museum",
+          "place": "Las Vegas Natural History Museum (north of downtown)",
+          "dates": "Dec 1, 2026 to Jan 10, 2027, daily 9 a.m. to 4 p.m.; closed Dec 25; opens 11 a.m. Jan 1",
+          "start_on": "2026-12-01",
+          "end_on": "2027-01-10",
+          "table_when": "To Jan 10, 9 a.m. to 4 p.m.",
+          "answer_when": "to Jan 10",
+          "cost_low": 42,
+          "cost_high": 42,
+          "cost_basis": "2 adults at $14 and 2 kids at $7; 2 and under free",
+          "cost_read": "price checked Dec 17",
+          "cost_note": "The holiday exhibit is inside the museum. Nevada residents get a dollar off each with ID.",
+          "kids": [
+            "The museum's holiday exhibit, in its 20th year, comes with regular admission to the rest of the museum",
+            {
+              "text": "Open Christmas Eve, 9 a.m. to 4 p.m.; closed Christmas Day",
+              "until": "2026-12-25"
+            },
+            "Daytime and indoors, so it fits around a nap"
+          ],
+          "extra_label": "Parking",
+          "extra": "Free, in the lot behind the museum.",
+          "watch": "FOX5 says hands-on workshops run on weekends and daily toward the end of December. We saw no workshop times or stroller notes.",
+          "observed_on": "2026-12-17",
+          "sources": [
+            {
+              "label": "Museum hours and admission (read Dec 17)",
+              "url": "https://www.lvnhm.org/visit"
+            },
+            {
+              "label": "FOX5 Las Vegas, Dec 8, 2026 (read Dec 17)",
+              "url": "https://www.fox5vegas.com/2026/12/09/las-vegas-museums-december-remember-exhibit-marks-20th-year-with-stem-workshops/"
+            }
+          ]
+        },
+        {
+          "id": "discovery-holidays",
+          "name": "Holiday weeks at DISCOVERY Children's Museum",
+          "place": "DISCOVERY Children's Museum, 360 Promenade Place (downtown)",
+          "dates": [
+            {
+              "text": "Merry Who-lidays, Dec 19 to 23;",
+              "until": "2026-12-23"
+            },
+            "New Year's Celebration, Dec 26 to 31, 2026; closed Dec 24, Dec 25 and Jan 1"
+          ],
+          "start_on": "2026-12-19",
+          "end_on": "2026-12-31",
+          "table_when": [
+            {
+              "text": "Dec 19 to 23 and Dec 26 to 31",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Dec 26 to 31",
+              "from": "2026-12-24",
+              "until": "2026-12-31"
+            }
+          ],
+          "answer_when": "to Dec 31, not Dec 24 or 25",
+          "cost_low": 80,
+          "cost_high": 80,
+          "cost_basis": "4 tickets at $20; everyone age 1 and up pays",
+          "cost_read": "price checked Dec 9",
+          "cost_note": "Both events are included with admission, per a local guide. Nevada residents pay less with ID.",
+          "kids": [
+            "Hands-on indoor play; our easiest rainy-day choice for under 6",
+            "Open 10 a.m. to 5 p.m. Tuesday to Saturday, noon to 5 p.m. Sunday, and Mondays in winter break",
+            {
+              "text": "Closed Christmas Eve and Christmas Day",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Noon Year's Eve on Dec 31 is priced separately: see New Year's Eve with kids",
+              "until": "2026-12-31"
+            }
+          ],
+          "extra_label": "Parking",
+          "extra": "Free for guests at 388 W Robin Leach Lane, for vehicles under 7 feet; validate your ticket inside.",
+          "watch": "The museum's own calendar shows Merry Who-lidays on Dec 19; the Dec 19 to 23 and Dec 26 to 31 runs come from the guide.",
+          "observed_on": "2026-12-17",
+          "price_observed_on": "2026-12-09",
+          "sources": [
+            {
+              "label": "DISCOVERY home page calendar (read Dec 17)",
+              "url": "https://discoverykidslv.org/"
+            },
+            {
+              "label": "Admission (read Dec 9)",
+              "url": "https://discoverykidslv.org/visit/buy-tickets/"
+            },
+            {
+              "label": "Vegas Daily Drop winter break guide, Nov 29 (read Dec 17)",
+              "url": "https://vegasdailydrop.com/vegas-family-drop/las-vegas-winter-break-with-kids-2026/"
+            }
+          ]
+        },
+        {
+          "id": "shark-reef-santa",
+          "name": "Scuba Santa at Shark Reef Aquarium",
+          "place": "Shark Reef Aquarium, Mandalay Bay (south end of the Strip)",
+          "dates": "Dec 19 to 24, 2026; Santa dives at 4 p.m. each day",
+          "start_on": "2026-12-19",
+          "end_on": "2026-12-24",
+          "table_when": "Dec 19 to 24, dive at 4 p.m.",
+          "answer_when": "Dec 19 to 24",
+          "cost_low": 82,
+          "cost_high": 103,
+          "cost_basis": "2 adults at $29 to $36 and one child at $24 to $31; age 4 free; a local guide's prices",
+          "cost_read": "read Dec 17",
+          "table_cost_note": "a local guide's prices",
+          "cost_note": "Regular aquarium admission, by timed ticket. Ages 4 and under are free. Booking ahead is recommended.",
+          "kids": [
+            "Watch Santa dive into the shipwreck tank at 4 p.m.",
+            "Kids 12 and under get a free photo with Santa, per a local guide",
+            {
+              "text": "Christmas Eve is the last day",
+              "until": "2026-12-24"
+            }
+          ],
+          "extra_label": "Parking",
+          "extra": "We saw no parking rate for this event.",
+          "watch": "These facts come from two local guides; we couldn't read Mandalay Bay's own page, so confirm the dive time when you book.",
+          "observed_on": "2026-12-17",
+          "sources": [
+            {
+              "label": "Fabulous Nevada holiday guide (read Dec 17)",
+              "url": "https://fabulousnevada.com/see-do/holiday-events-in-las-vegas-2026/"
+            },
+            {
+              "label": "Las Vegas Parents Club holiday guide (read Dec 17)",
+              "url": "https://www.lasvegasparentsclub.com/play/holidayexperienceslasvegas2026"
+            }
+          ]
+        },
+        {
+          "id": "nutcracker",
+          "name": "Nevada Ballet Theatre's The Nutcracker",
+          "place": "The Smith Center, downtown",
+          "dates": [
+            {
+              "text": "To Dec 27, 2026: Dec 17 and 18 at 7:30 p.m.; Dec 19, 22 and 23 at 2 and 7:30 p.m.; Dec 20, 24, 26 and 27 at 2 p.m.",
+              "until": "2026-12-18"
+            },
+            {
+              "text": "To Dec 27, 2026: Dec 19, 22 and 23 at 2 and 7:30 p.m.; Dec 20, 24, 26 and 27 at 2 p.m.",
+              "from": "2026-12-19",
+              "until": "2026-12-20"
+            },
+            {
+              "text": "To Dec 27, 2026: Dec 22 and 23 at 2 and 7:30 p.m.; Dec 24, 26 and 27 at 2 p.m.",
+              "from": "2026-12-21",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Dec 24, 26 and 27, 2026, at 2 p.m.",
+              "from": "2026-12-24",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "Dec 26 and 27, 2026, at 2 p.m.",
+              "from": "2026-12-25",
+              "until": "2026-12-27"
+            }
+          ],
+          "start_on": "2026-12-12",
+          "end_on": "2026-12-27",
+          "table_when": "To Dec 27, 2 p.m. matinees",
+          "answer_when": "to Dec 27",
+          "cost_note": "The ballet's page shows no price; tickets are sold through The Smith Center.",
+          "kids": [
+            "About 1 hour 50 minutes, with a 20-minute intermission",
+            {
+              "text": "Christmas Eve matinee at 2 p.m.; no show on Christmas Day",
+              "until": "2026-12-25"
+            },
+            "The 2 p.m. shows are the easier fit for young kids"
+          ],
+          "extra_label": "Before you buy",
+          "extra": "Buy from The Smith Center first: resale sites can charge much more than face value.",
+          "watch": "The page gives no minimum age or sensory-friendly show.",
+          "observed_on": "2026-12-17",
+          "sources": [
+            {
+              "label": "Nevada Ballet Theatre: The Nutcracker (read Dec 17)",
+              "url": "https://nevadaballet.org/performances/nutcracker-26-27/"
             }
           ]
         }
@@ -13439,17 +13750,37 @@
       "christmas_days": {
         "until": "2026-12-25",
         "eve_unknown": true,
-        "unknown_inline": true,
         "unknown_short": {
           "summerlin-holidays": "Rock Rink and holiday train (Downtown Summerlin; its shops are closed that day)"
         },
         "items": [
           {
+            "id": "ethel-m-cactus-garden",
+            "short": "Ethel M Cactus Garden",
+            "dec24": "5 to 8 p.m.; Santa's last night is Dec 23",
+            "dec24_pick": true,
+            "dec25": "closed"
+          },
+          {
             "id": "bellagio-conservatory",
             "short": "Bellagio Conservatory",
             "dec24": "open 24 hours",
             "dec25": "open",
-            "dec25_note": "open 24 hours (the tourism board release says 24/7 through Jan 2)"
+            "dec25_note": "open 24 hours",
+            "dec25_pick": true
+          },
+          {
+            "id": "natural-history-museum",
+            "short": "Natural History Museum",
+            "dec24": "9 a.m. to 4 p.m.",
+            "dec25": "closed"
+          },
+          {
+            "id": "mystic-falls",
+            "short": "Sam's Town laser show",
+            "dec24": "listed as daily, hourly 4 to 10 p.m.",
+            "dec25": "open",
+            "dec25_note": "listed as daily, hourly 4 to 10 p.m."
           },
           {
             "id": "glittering-lights",
@@ -13459,10 +13790,9 @@
             "dec25_note": "4:30 to 10 p.m."
           },
           {
-            "id": "ethel-m-cactus-garden",
-            "short": "Ethel M Cactus Garden",
-            "dec24": "open to 8 p.m. (shorter hours; Santa ends Dec 23)",
-            "dec25": "closed"
+            "id": "shark-reef-santa",
+            "short": "Scuba Santa at Shark Reef",
+            "dec24": "dive at 4 p.m., Santa's last day"
           },
           {
             "id": "oasis-ice-rink",
@@ -13472,28 +13802,48 @@
             "dec25_note": "2 p.m. to 2 a.m.; Grinch photos 6:30 to 8:30 p.m."
           },
           {
+            "id": "nutcracker",
+            "short": "The Nutcracker",
+            "dec24": "2 p.m. matinee; check price",
+            "dec25": "closed"
+          },
+          {
             "id": "magical-forest",
-            "short": "Magical Forest (Opportunity Village)",
-            "dec24": "open (Dec 24 is on its schedule); regular Thursday hours 5:30 to 9 p.m., Christmas Eve hours not confirmed",
-            "dec25": "closed",
-            "dec25_note": "not on its date list"
-          },
-          {
-            "id": "summerlin-holidays",
-            "short": "Santa Chalet (Downtown Summerlin)",
-            "dec24": "Santa's last day; the center's shops close at 6 p.m., Santa's hours that day not listed"
-          },
-          {
-            "id": "bass-pro-santa",
-            "short": "Bass Pro Santa",
-            "dec24": "last day, hours not listed (times on its booking page)"
+            "short": "Magical Forest",
+            "dec24": "on its date list; usual Thursday hours are 5:30 to 9 p.m.",
+            "dec24_check": true,
+            "dec25": "closed"
           },
           {
             "id": "enchant-las-vegas",
             "short": "Enchant Christmas",
-            "dec24": "open, hours not posted"
+            "dec24": "open, entry times on its booking page",
+            "dec24_check": true
+          },
+          {
+            "id": "bass-pro-santa",
+            "short": "Bass Pro Santa",
+            "dec24": "last day; times on its booking page",
+            "dec24_check": true
+          },
+          {
+            "id": "summerlin-holidays",
+            "short": "Santa Chalet (Downtown Summerlin)",
+            "dec24": "Santa's last day; the center's shops close at 6 p.m.",
+            "dec24_cost": "Photo packages cost extra",
+            "dec24_check": true
+          },
+          {
+            "id": "discovery-holidays",
+            "short": "DISCOVERY Children's Museum",
+            "dec24": "closed",
+            "dec25": "closed"
           }
-        ]
+        ],
+        "by_day": true,
+        "bold_costs": true,
+        "by_day_note": "Sam's Town's show is listed as daily and Glittering Lights as nightly, so confirm the holiday hours.",
+        "hours_source": "From the organizers' pages, the tourism board, FOX5 news and local guides"
       },
       "highlights": [
         {
@@ -13513,22 +13863,11 @@
           "until": "2027-01-03"
         },
         {
-          "id": "bellagio-conservatory",
-          "label": "Free, any hour",
-          "note": "open 24/7 on the Strip to Jan 2",
-          "until": "2027-01-02"
-        },
-        {
-          "id": "summerlin-parade",
-          "label": "No ticket listed",
-          "note": "Fri and Sat to Dec 19, 6 p.m.",
-          "until": "2026-12-19"
-        },
-        {
           "id": "glittering-lights",
           "label": "Open Christmas Day",
           "note": "4:30 to 10 p.m., ≈ $39 to $44 a car",
-          "until": "2026-12-25"
+          "until": "2026-12-25",
+          "days_link": true
         }
       ],
       "snow_links": [
@@ -13538,7 +13877,103 @@
           "a snow day out, with kids' lesson ages and lift ticket prices"
         ]
       ],
-      "answer_free_skip_highlights": true
+      "answer_free_skip_highlights": true,
+      "compact_cards": true,
+      "sort_outside": true,
+      "answer_free_limit": 3,
+      "news_limit": 3,
+      "news": [
+        {
+          "until": "2026-12-19",
+          "name": "Last parade nights",
+          "text": "Downtown Summerlin's holiday parade runs Fri Dec 18 and Sat Dec 19 at 6 p.m. No ticket is listed.",
+          "href": "#summerlin-parade"
+        },
+        {
+          "until": "2026-12-20",
+          "name": "Underwater Santa's last weekend",
+          "text": "Free at the Silverton aquarium Sat Dec 19 and Sun Dec 20, noon to 1 and 2 to 3 p.m.",
+          "href": "#silverton-santa"
+        },
+        {
+          "until": "2026-12-24",
+          "name": "Scuba Santa at Shark Reef",
+          "text": "Dec 19 to 24, with a dive at 4 p.m. and free Santa photos for kids 12 and under, per a local guide.",
+          "href": "#shark-reef-santa"
+        }
+      ],
+      "news_title": "This week",
+      "new_years": {
+        "until": "2026-12-31",
+        "answer": "a noon party at DISCOVERY Children's Museum (≈ $100 for 4), or 9 p.m. fireworks at Glittering Lights",
+        "items": [
+          {
+            "name": "Noon Year's Eve",
+            "place": "DISCOVERY Children's Museum, downtown",
+            "url": "https://discoverykidslv.org/",
+            "when": "10 a.m. to noon",
+            "cost": "≈ $100",
+            "note": "$25 each, members $15"
+          },
+          {
+            "id": "glittering-lights",
+            "name": "Glittering Lights fireworks and family countdown",
+            "place": "Las Vegas Motor Speedway, north of the city",
+            "when": "Lights from 4:30 or 5 p.m.; fireworks 9 p.m.",
+            "card_cost": true,
+            "note": "one ticket per car; check that it covers the fireworks"
+          },
+          {
+            "name": "Strip fireworks",
+            "place": "Las Vegas Strip",
+            "url": "https://www.vegasunzipped.com/las-vegas-new-years-eve/",
+            "when": "Midnight",
+            "cost": "Free",
+            "note": "late and very crowded for small kids"
+          }
+        ],
+        "tips": [
+          {
+            "label": "Our New Year's Eve pick for under 6",
+            "text": "the museum's noon party. It's indoors and over by lunch. We didn't check how many tickets are left, so book first."
+          },
+          {
+            "label": "Our New Year's Eve pick for ages 4 and 8",
+            "text": "Glittering Lights. Fireworks at 9 p.m. mean nobody waits for midnight, and one ticket covers the whole car."
+          },
+          {
+            "label": "Cheapest early evening",
+            "text": "Ethel M's cactus garden, 5 to 8 p.m., ≈ $12 for 4."
+          },
+          {
+            "label": "The Strip with a stroller",
+            "text": "plan on not bringing one. Clark County's page bans strollers and bags over 12 x 12 x 6 inches from 6 p.m., but it was still last year's version on Dec 16. A local guide says the Strip closes to cars from 6 p.m. and city buses are free from 6 p.m. to 9 a.m."
+          },
+          {
+            "label": "Not for kids",
+            "text": "Fremont Street's party is 21 and over."
+          }
+        ],
+        "read": "2026-12-17",
+        "sources": [
+          {
+            "label": "DISCOVERY Children's Museum",
+            "url": "https://discoverykidslv.org/"
+          },
+          {
+            "label": "Vegas Unzipped guide, updated Dec 15",
+            "url": "https://www.vegasunzipped.com/las-vegas-new-years-eve/"
+          },
+          {
+            "label": "Clark County",
+            "url": "https://www.clarkcountynv.gov/government/departments/public_communications/clark_county_featured_stories/new-years-eve"
+          },
+          {
+            "label": "Glittering Lights calendar (read Dec 15)",
+            "url": "https://glitteringlightslasvegas.com/events/"
+          }
+        ]
+      }
     }
   }
 }
