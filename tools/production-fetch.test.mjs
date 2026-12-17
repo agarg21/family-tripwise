@@ -11,7 +11,7 @@ const run = async (answers) => {
     if (answer instanceof Error) throw answer;
     return { status: answer };
   };
-  const result = await fetchWithRetry("https://example.com/", {}, { fetchImpl, delaysMs: [1, 2, 3], wait: async (ms) => waits.push(ms) }).then((r) => r.status, (error) => error.message);
+  const result = await fetchWithRetry("https://example.com/", {}, { fetchImpl, state: { exhausted: 0 }, log: () => {}, delaysMs: [1, 2, 3], wait: async (ms) => waits.push(ms) }).then((r) => r.status, (error) => error.message);
   return { result, calls, waits };
 };
 
@@ -31,6 +31,16 @@ test("a 404 or a redirect is a real answer and is never retried", async () => {
 
 test("each attempt gets fresh options", async () => {
   let made = 0;
-  await fetchWithRetry("https://example.com/", () => ({ n: (made += 1) }), { fetchImpl: async (_, o) => ({ status: o.n < 3 ? 500 : 200 }), delaysMs: [1, 1, 1], wait: async () => {} });
+  await fetchWithRetry("https://example.com/", () => ({ n: (made += 1) }), { state: { exhausted: 0 }, log: () => {}, fetchImpl: async (_, o) => ({ status: o.n < 3 ? 500 : 200 }), delaysMs: [1, 1, 1], wait: async () => {} });
   assert.equal(made, 3);
+});
+
+test("in a real outage later URLs are asked once, and retries are logged", async () => {
+  const state = { exhausted: 0 };
+  const lines = [];
+  const calls = [];
+  const ask = (url, status) => fetchWithRetry(url, {}, { state, log: (line) => lines.push(line), fetchImpl: async (u) => { calls.push(u); return { status }; }, delaysMs: [1000], wait: async () => {} });
+  for (const url of ["a", "b", "c", "d", "e"]) assert.equal((await ask(url, 503)).status, 503);
+  assert.deepEqual(calls, ["a", "a", "b", "b", "c", "c", "d", "e"]);
+  assert.deepEqual(lines, ["a", "b", "c"].map((url) => `Retrying ${url} in 1 s: HTTP 503`));
 });

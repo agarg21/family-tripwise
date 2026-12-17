@@ -1520,8 +1520,8 @@ test("New York's answer box folds the skating line into Free once it would pass 
 
 test("every city page shows its photo beside the h1 on desktop and once as the phone banner (design P2, 12-17)", () => {
   const data = holidayCitiesData();
-  for (const slug of Object.keys(data.cities)) {
-    const html = holidayCityPage(slug, data, "2026-12-17");
+  for (const [slug, day] of Object.keys(data.cities).flatMap((s) => [[s, "2026-12-17"], [s, "2027-06-01"]])) {
+    const html = holidayCityPage(slug, data, day);
     assert.match(html, /<main id="main" class="holiday-page holiday-city (?:holiday-hero-narrow )?brand-hero-beside">/, slug);
     assert.doesNotMatch(html, /holiday-hero-photo/, `${slug}: the photo slot is filled`);
     const beside = html.match(/<figure class="licensed-photo brand-hero-photo">[\s\S]*?<\/figure>/g) ?? [];
