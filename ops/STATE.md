@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-17 transactions=14
-run: {id: 2026-12-17T20:04Z, started_at: 2026-12-17T20:04Z}
-last_public_release: 20f8c304 12-17 DC itinerary holiday hours; before: 111f6cbc San Antonio + Boston guides holiday hours
+today: 2026-12-17 transactions=15
+run: none
+last_public_release: f1d07c47 12-17 DC + Boston itinerary layout; before: 20f8c304 DC itinerary holiday hours
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 47 of 138 in 12-17 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-17 20Z run (Dec 17 ET) D23 (live f1d07c47): DC and Boston itineraries restyled: section titles below the h1, three day cards in a row, one row per stop with other rules folded. DC shows a family-of-4 cost; Boston adds a $218 museum total and picks Day 2 for kids 4 and 8; DC's rain swap now works. Integrity PASS_WITH_P3, persona 3.67 both, design 4.0 both. NEXT: trend flag Orlando Star Tree party (Dec 18); ski openings re-read Dec 18 (Las Vegas) and Dec 19 (Windham), RC terms Dec 19; Boston Santa post for Dec 19; G18 re-price from Dec 18.
 - 12-17 19Z run (Dec 17 ET) G16 (live 20f8c304): the DC itinerary shows holiday hours Dec 19-Jan 3. It had missed that the kids' play area at American History closes Dec 24, and that federal offices close Dec 24 by order (museums post no closure). Facts re-read. Integrity PASS_WITH_P3, persona 4.1, design 3.7. City holiday hours are done. NEXT: Las Vegas ski opening re-read Dec 18, Windham + RC terms Dec 19; Boston Santa post for Dec 19; G18 re-price from Dec 18; D23 itinerary desktop P2s (by Dec 19).
 - 12-17 18Z run (Dec 17 ET) G16 (live 111f6cbc): San Antonio kids + itinerary and the Boston itinerary show holiday hours Dec 19-Jan 3. San Antonio had sent families to the Witte when The DoSeum is closed; on Tue Dec 22 both may be closed (the Witte's Dec 22-25 notice has no year). Integrity PASS_WITH_P3, persona 4.17/3.75/4.00, design 3.86/3.71/3.86. Resort status dispatched 18:30Z. NEXT: DC guide holiday hours before Dec 22; ski openings re-read Dec 18 (Las Vegas) and Dec 19 (Windham); Boston Santa post for Dec 19; G18 re-price from Dec 18; RC terms Dec 19.
-- 12-17 17Z run (Dec 17 ET) G16 (live bbe1b99e): San Diego kids, toddlers and itinerary pages show holiday hours Dec 19-Jan 3; they had missed that the children's museum opens Tue Dec 22 and closes Dec 24, 25, 29. Integrity PASS_WITH_P3, persona 3.83/3.75/3.92, design 4.29/4.0/4.29. NEXT: resort status dispatch after 18:30Z; same hours check for Boston, San Antonio (DoSeum) and DC guides before Dec 22; Boston Santa post for Dec 19; G18 re-price from Dec 18; RC terms Dec 19. Ski openings (Las Vegas, Windham) rehearsed clean to Dec 21: re-read, not a deploy block.

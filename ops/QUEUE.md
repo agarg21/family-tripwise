@@ -4,10 +4,10 @@ G16 first (owner 11-24: holidays first), then R1, then G items; Q items only for
 
 ## G16 Holiday + Black Friday durable pages + trend fast lane (owner D32, 11-03: go all in)
 open · L · owner: D32 Approved · gate: none; before G15/D23
-No year in slugs; refreshed in place. Order: 2) trend fast lane (docs/plan/trend-fast-lane.md): high flags in ops/trend-watch/flags.json pre-empt all but live defects; 3) theme-park holiday events (dates, family-of-4 cost, best nights for small kids); 4) city holiday pages NYC, Chicago, SD, Orlando, SA, DC; 5) one page per recurring offer (Fun Cards, Great Wolf, LEGOLAND passes). 6) Holiday calendar (owner 11-09): docs/plan/holiday-calendar-2026.md; when no higher step is due, take the earliest open row past its watch-from, one item per run, and mark its status there. Link from /this-week/ and /deals/. All 3 reviews per release. Normal flags: one per run. Re-reads: ops/HOLDS.md. Step 3 (parks page re-read 12-15) adds: Disney, Universal, Dollywood if readable. Day cards and NYE tables live on every city (P3s: ops/runs 12-17 07Z). Home page left: a hero photo no other page uses (with Q21), small city photos, price links to the hotel's own card (only room pages have anchors), footer wording (all pages: batch approval). BY DEC 27: Black Friday off-season version (STATE ROLLOVER). Holiday-week hours box (holiday-hours-box.mjs) live on Chicago, San Diego, San Antonio, Boston + DC guides; DC P3: the Christmas page could also name the Dec 24 federal closure.
+No year in slugs; refreshed in place. Order: 2) trend fast lane (docs/plan/trend-fast-lane.md): high flags in ops/trend-watch/flags.json pre-empt all but live defects; 3) theme-park holiday events (dates, family-of-4 cost, best nights for small kids); 4) city holiday pages NYC, Chicago, SD, Orlando, SA, DC; 5) one page per recurring offer (Fun Cards, Great Wolf, LEGOLAND passes). 6) Holiday calendar (owner 11-09): docs/plan/holiday-calendar-2026.md; when no higher step is due, take the earliest open row past its watch-from, one item per run, and mark its status there. Link from /this-week/ and /deals/. All 3 reviews per release. Normal flags: one per run. Re-reads: ops/HOLDS.md. Step 3 (parks page re-read 12-15) adds: Disney, Universal, Dollywood if readable. Home page left: a hero photo no other page uses (with Q21), small city photos, price links to the hotel's own card (only room pages have anchors), footer wording (all pages: batch approval). BY DEC 27: Black Friday off-season version (STATE ROLLOVER). Holiday-week hours box (holiday-hours-box.mjs) live on Chicago, San Diego, San Antonio, Boston + DC guides; DC P3: Christmas page: name the Dec 24 federal closure.
 
 ## R2 School breaks (D56; owner session; operator skips)
-Spring-break deals page + CPS breaks (docs/research 11-26): parked until January.
+Spring-break deals page + CPS breaks: parked until January.
 
 ## R3 Authority (owner D66, 12-02; owner session; operator: D67 build only)
 Plan docs/plan/authority-2026-12.md; 30-day: docs/plan/link-building-30-day-2026-12.md. Wave 1 sent 12-07 (ops/outreach-2026-12.md); D67 past results live 7afb9483 (snapshot rule: STATE). Order (timeliness): Christmas-weekend hotel jump (re-read, pitch); deal reality check; family ski day cost; Christmas Day open; family-room premium. Pitches/answers need per-message owner OK.
@@ -38,7 +38,7 @@ Steps 1, 2, 4 live. Step 3 left: per-city photo sets (D17) so heroes are relevan
 
 ## D23 Design system restyle (owner 2026-10-30, D23 Approved)
 open · L · owner: D23 Approved (batches, all pages) · gate: all 3 reviews per batch (docs/plan/design-review.md)
-PV table withheld until a suite has an observed family price (persona 2.9; legalese); then add dc-ds. Itinerary template P2s (DC design review 12-17, by Dec 19): desktop section headings (47 px) larger than the h1 (cap 26 px); day and venue cards stretched, last one orphaned.
+PV table withheld until a suite has an observed family price (persona 2.9; legalese); then add dc-ds. DC + Boston itinerary layout done f1d07c47 (`.itinerary-simple`). P3s: one free outdoor stop and a small photo per day; 'book first' list on DC; holiday box pushes Day 1 down on phones (gone Jan 4); long Zoo hours.
 
 ## G13 Quality program (owner D62, 11-29; docs/plan/quality-program-2026-12.md)
 open · L · owner: D62 Approved · gate: none
