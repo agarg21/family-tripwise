@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-16 transactions=20
-run: {id: 2026-12-17T01:04Z, started_at: 2026-12-17T01:04Z}
-last_public_release: 8b45f274 12-16 New Year's Eve tables on the NYC + Orlando Christmas pages; before: 5bb23944 St. John the Divine free entry
+today: 2026-12-16 transactions=21
+run: none
+last_public_release: 680a2b72 12-16 /this-week/ Black Friday line retired + NYC Christmas answer box 4 bullets; before: 8b45f274 New Year's Eve tables NYC + Orlando
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 135 in 12-16 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-17 00Z run (Dec 16 ET) G16 (live 8b45f274): New Year's Eve tables on the NYC (4 ideas) and Orlando (7) Christmas pages, free to ≈ $280 for 4; LEGOLAND Florida's fireworks time (7 p.m.) replaces "time not posted". Integrity PASS_WITH_P3 (c2), persona 4.0/4.1, design 4.0/4.0 (D34). NEXT: normal flag t-55e83fa577 (Cedarburg, WI); NYC answer box 5 bullets -> 4 by Dec 18 (design P2: fold "Free with your own skates" into Free); stale "Black Friday" line in the /this-week/ top card; G18 re-price and Dec 18-19 ski openings from Dec 18; A5 answer; picks row 1 from Dec 17.
+- 12-17 01Z run (Dec 16 ET) G16 (live 680a2b72): /this-week/ no longer promotes Black Friday (promote_until in black-friday.json, Dec 7), links Boston's guide; NYC Christmas answer box 5 -> 4 bullets (design P2 closed). Integrity PASS_WITH_P3 (c3), persona 3.75/4.17, design 4.0/4.0. Both trend flags closed. NEXT: the home page release (QUEUE G16, live-site defect); G18 re-price and Dec 18-19 ski openings from Dec 18; A5 answer; picks row 1 from Dec 17.
+- 12-17 00Z run (Dec 16 ET) G16 (live 8b45f274): New Year's Eve tables on the NYC (4 ideas) and Orlando (7) Christmas pages, free to ≈ $280 for 4; LEGOLAND Florida's fireworks time (7 p.m.) replaces "time not posted". Integrity PASS_WITH_P3 (c2), persona 4.0/4.1, design 4.0/4.0 (D34).
 - 12-16 (23:03Z run) G16 trend flag (live 5bb23944): the Cathedral of St. John the Divine dropped its entry fee; now on the NYC Christmas page (card, Dec 24 puppet carol service, Dec 25 service, cold-day pick) and /this-week/. News/tourism sources there now print apart from "Official pages" (`outside: true`). Integrity PASS_WITH_P3 (c2), persona 4.0/3.8, design 3.86 (D34)/4.0. Orlando pet-adoption flag closed.
-- 12-16 (22:03Z run) G16 (live 87d6b1f8): Chicago's Dec 24/25 list is now one card per day with costs for 4, an under-6 pick first and unconfirmed hours kept apart; free CTA rides on New Year's Eve added (Secret Chicago; no CTA 2026 notice found). Integrity PASS on its stated condition (c3), persona 3.83, design 3.86 (D34). SeaWorld Orlando dining flag closed.
