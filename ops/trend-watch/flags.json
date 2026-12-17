@@ -34,6 +34,75 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-52008e177a",
+      "city": "New York City",
+      "title": "Central Park's Wollman Rink is trying to host the world's largest ice skating lesson next month, and joining is free",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/wollman-rink-world-record-ice-skating-lesson-world-ice-skating-day/",
+          "published": "2026-12-17T20:29Z"
+        }
+      ],
+      "first_seen": "2026-12-17T21:05Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:ice skating"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:saturday",
+          "place:central park",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "ice skating",
+        "new"
+      ],
+      "score": 9,
+      "priority": "normal"
+    },
+    {
+      "id": "t-918f0db614",
+      "city": "Chicago",
+      "title": "You Can Ride The CTA For Free This New Year's Eve",
+      "links": [
+        {
+          "outlet": "Block Club Chicago",
+          "url": "https://blockclubchicago.org/2026/12/17/you-can-ride-the-cta-for-free-this-new-years-eve/",
+          "published": "2026-12-17T20:21Z"
+        }
+      ],
+      "first_seen": "2026-12-17T21:05Z",
+      "signals": {
+        "fit": [
+          "city:Chicago (local outlet)",
+          "topic:new year's eve"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
