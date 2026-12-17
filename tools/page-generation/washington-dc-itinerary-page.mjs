@@ -144,7 +144,7 @@ const days = [
 ];
 
 const swaps = [
-  ["Rain or high wind", "Rain on Zoo day? Go to American History instead (no pass needed), or trade days with Air and Space if you can get passes. On Day 1, stay in Natural History: the Monument can close for high wind or storms."],
+  ["Rain or high wind", "Rain on Zoo day? Go to American History instead (no pass needed), or trade days with Air and Space if you can get passes for both. On Day 1, stay in Natural History: the Monument can close for high wind or thunderstorms."],
   { until: "2026-12-25", swap: ["Holidays", "Every stop on this plan is closed December 25, and Wonderplace is closed December 24 too. The Monument also closes about one maintenance day a month, and no 2027 days are posted yet; check before you book."] },
   { from: "2026-12-26", swap: ["Holidays", "Every stop on this plan is closed December 25. The Monument also closes about one maintenance day a month, and no 2027 days are posted yet; check before you book."] },
   ["Monday or Tuesday with a child 6 or under", "Wonderplace is closed. Put American History on another day, or use Natural History that day instead."],
@@ -202,7 +202,7 @@ ${renderDcHolidayHours(today)}      <section class="container page-section">
           <p class="eyebrow">Day by day</p>
           <h2>Your three days, one main stop each morning</h2>
         </div>
-        <p class="review-label">Museums open at 10 a.m.; the Zoo grounds open at 8 a.m. That is why the Zoo gets its own early day.</p>
+        <p class="review-label">Museums open at 10 a.m.; the Zoo grounds open at 8 a.m. That is why the Zoo gets its own early day. The day order and rests are our planning estimates.</p>
         <div class="detail-card-grid">
 ${days.map((day) => dayCard(day, today)).join("\n")}
         </div>

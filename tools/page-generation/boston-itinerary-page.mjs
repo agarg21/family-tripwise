@@ -167,9 +167,9 @@ function bostonItineraryPageBody() {
         </div>
       </section>
       <section id="boston-itinerary-answer" class="container answer-box" aria-label="Short answer">
-        <p><strong>The plan:</strong> Day 1 Museum of Science, Day 2 Children's Museum (younger children) or the Aquarium, Day 3 USS Constitution.</p>
+        <p><strong>The plan:</strong> Day 1 Museum of Science, Day 2 Children's Museum (or the Aquarium on a Tuesday), Day 3 USS Constitution.</p>
         <p><strong>Main catch:</strong> the Children's Museum is closed Tuesdays and the ship opens Wednesday–Sunday only; leave strollers behind for the ship and, the Aquarium advises, its exhibits.</p>
-        <p><strong>Cost, 2 adults and kids 4 and 8:</strong> ≈ $218 for two museums: Museum of Science $122 ($33 adult / $28 age 3–11) and Children's Museum $96 ($24 each from age 1). The ship is free; its museum suggests $15 a person. Aquarium prices: check its ticket site.</p>
+        <p><strong>Cost estimate, 2 adults and kids 4 and 8:</strong> ≈ $218 for two museums: Museum of Science $122 ($33 adult / $28 age 3–11) and Children's Museum $96 ($24 each from age 1). The ship is free; its museum suggests $15 a person. Aquarium prices: check its ticket site.</p>
       </section>
 ${heroPhotoSection("boston-museum-of-science-t-rex")}
 ${renderBostonHolidayHours()}      <section class="container page-section">
@@ -177,7 +177,7 @@ ${renderBostonHolidayHours()}      <section class="container page-section">
           <p class="eyebrow">Day by day</p>
           <h2>Your three days, one main stop each morning</h2>
         </div>
-        <p class="review-label">The Museum of Science, Children's Museum and Aquarium open at 9 a.m. (Children's Museum 10 a.m. on the first Saturday); the USS Constitution Museum and ship open at 10 a.m.</p>
+        <p class="review-label">The Museum of Science, Children's Museum and Aquarium open at 9 a.m. (Children's Museum 10 a.m. on the first Saturday); the USS Constitution Museum and ship open at 10 a.m. The day order and rests are our planning estimates.</p>
         <div class="detail-card-grid">
 ${days.map(dayCard).join("\n")}
         </div>
