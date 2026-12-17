@@ -1,6 +1,75 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-63f7bed2c7",
+      "city": "San Diego",
+      "title": "Storytime: ABC 10News delivers books to first graders at Vista school",
+      "links": [
+        {
+          "outlet": "10News San Diego (local news)",
+          "url": "https://www.10news.com/community/storytime/storytime-abc-10news-delivers-books-to-first-graders-at-vista-school",
+          "published": "2026-12-17T18:25Z"
+        }
+      ],
+      "first_seen": "2026-12-17T19:04Z",
+      "signals": {
+        "fit": [
+          "city:San Diego (local outlet)",
+          "family:children's",
+          "topic:holiday,christmas"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": []
+      },
+      "matched_terms": [
+        "children's",
+        "holiday",
+        "christmas",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-a5ea1a8a6f",
+      "city": "Orlando",
+      "title": "'Beetlejuice' tickets now on sale for May 2027 run in Orlando",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/beetlejuice-tickets-now-sale-may-2027-run-orlando/W6D6BEBLS5BTNPSEX6SBUJ3KIU/",
+          "published": "2026-12-17T18:26Z"
+        }
+      ],
+      "first_seen": "2026-12-17T19:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:disney"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:may 11",
+          "place:orlando's walt disney theater",
+          "price:tickets"
+        ]
+      },
+      "matched_terms": [
+        "disney"
+      ],
+      "score": 7,
+      "priority": "normal",
+      "disney_specific": true
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
