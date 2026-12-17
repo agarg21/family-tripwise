@@ -41,22 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l9e8f2da08fc8": "2026-12-17T01:00Z",
-    "t24199c07b66d": "2026-12-17T01:00Z",
-    "l29829a2fc189": "2026-12-17T01:00Z",
-    "t72d7e67dbb6f": "2026-12-17T01:00Z",
-    "lb8b0bbdd47bd": "2026-12-17T01:00Z",
-    "t6eb32f053f03": "2026-12-17T01:00Z",
-    "l090e593f679a": "2026-12-17T01:00Z",
-    "t8925a08fd59e": "2026-12-17T01:00Z",
-    "lff3c993046f3": "2026-12-17T01:00Z",
-    "t24c39dea371d": "2026-12-17T01:00Z",
-    "l4ab04f344448": "2026-12-17T01:00Z",
-    "t777573dc951f": "2026-12-17T01:00Z",
-    "lf1f2c68a67cc": "2026-12-17T01:00Z",
-    "td96fd9f65483": "2026-12-17T01:00Z",
-    "l22b357710dfe": "2026-12-17T01:00Z",
-    "tc837fadafe4f": "2026-12-17T01:00Z",
     "l765ee2ac72e4": "2026-12-17T07:00Z",
     "t281d7d9850da": "2026-12-17T07:00Z",
     "lc1cf94782275": "2026-12-17T07:00Z",
@@ -430,9 +414,21 @@
     "l46ab075dfd21": "2026-12-22T00:00Z",
     "t7d34786a5e5c": "2026-12-22T00:00Z",
     "le27b8f4e8ab6": "2026-12-22T00:00Z",
-    "ta6026b49fea2": "2026-12-22T00:00Z"
+    "ta6026b49fea2": "2026-12-22T00:00Z",
+    "l46c5526c42c7": "2026-12-22T03:00Z",
+    "t3dc24a86d295": "2026-12-22T03:00Z",
+    "l9b18edca8fc8": "2026-12-22T03:00Z",
+    "t7e62c49ea349": "2026-12-22T03:00Z",
+    "l397dc9c7a3ee": "2026-12-22T03:00Z",
+    "tb27c87f75a52": "2026-12-22T03:00Z",
+    "l9e1ff82e52b9": "2026-12-22T03:00Z",
+    "t302e096c7088": "2026-12-22T03:00Z"
   },
   "recent": [
+    {"k":"397dc9c7a3ee","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/10-adoption-flash-sale-launches-find-homes-shelter-pets/Q4NUW4YBR5CI7PO4QY6QM4MTFE/","h":"A $10 adoption flash sale launches to find homes for shelter pets","p":"2026-12-17T02:44Z","fs":"2026-12-17T03:04Z","t":"2026-12-17T02:44Z","s":7,"g":{"fit":["city:Orlando (local outlet)","topic:holidays"],"novelty":["launches","published<24h"],"actionable":["date:dec. 16","price:$1"]},"f":"t-28ac8dc555","pr":"normal"},
+    {"k":"9b18edca8fc8","c":"San Diego","o":"kpbs.org","n":"KPBS (Arts & Culture)","u":"https://www.kpbs.org/news/arts-culture/2026/12/16/san-diego-booksellers-share-their-favorite-books-of-2026","h":"San Diego booksellers share their favorite books of 2026","p":"2026-12-17T01:05Z","fs":"2026-12-17T03:04Z","t":"2026-12-17T01:05Z","s":6,"g":{"fit":["city:San Diego","family:children's"],"novelty":["2026","published<24h"],"actionable":[]}},
+    {"k":"46c5526c42c7","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/santa-claus-origins-in-new-york-see-the-historic-1823-poem/","h":"Santa Claus origins in New York: see the historic 1823 poem","p":"2026-12-17T01:00Z","fs":"2026-12-17T03:04Z","t":"2026-12-17T01:00Z","s":6,"g":{"fit":["city:New York City","topic:santa"],"novelty":["new","first","published<24h"],"actionable":[]}},
+    {"k":"9e1ff82e52b9","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/dc/2026/12/ive-never-seen-a-trend-like-this-christmas-squishy-craze-brings-record-sales-to-dc-party-store/","h":"'I've never seen a trend like this': Christmas squishy craze brings record sales to DC party store","p":"2026-12-17T00:52Z","fs":"2026-12-17T03:04Z","t":"2026-12-17T00:52Z","s":3,"g":{"fit":["city:Washington DC (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"e27b8f4e8ab6","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/chicago-food-depository-receives-million-dollar-boost/","h":"Greater Chicago Food Depository receives multimillion dollar boost to help feed families this holiday season","p":"2026-12-17T00:34Z","fs":"2026-12-17T00:54Z","t":"2026-12-17T00:34Z","s":6,"g":{"fit":["city:Chicago","family:families","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"46ab075dfd21","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/yankees-nypd-food-bank-for-nyc-hold-annual-holiday-pop-up/","h":"Yankees, NYPD, Food Bank for NYC hold annual holiday pop-up","p":"2026-12-16T23:59Z","fs":"2026-12-17T00:54Z","t":"2026-12-16T23:59Z","s":8,"g":{"fit":["city:New York City","family:families","topic:holiday,pop up"],"novelty":["new","published<24h"],"actionable":[]},"f":"t-6584390f5c","pr":"normal"},
     {"k":"7dd9f17fd8b2","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/visit-festive-friday-eve-cedarburg-wisconsin/","h":"This 160-year-old Wisconsin Mill turns into a Christmas wonderland — and it's hosting one last free event","p":"2026-12-16T23:09Z","fs":"2026-12-17T00:04Z","t":"2026-12-16T23:09Z","s":7,"g":{"fit":["city:Chicago","topic:christmas,free event"],"novelty":["first","published<24h"],"actionable":["price:free"]},"f":"t-55e83fa577","pr":"normal"},
@@ -461,9 +457,6 @@
     {"k":"22b2aa821631","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/full-cold-moon-2026-biggest-dec-23-8-28-nyc/","h":"NYC's biggest supermoon of 2026 arrives next week to light up Christmas","p":"2026-12-16T16:43Z","fs":"2026-12-16T17:04Z","t":"2026-12-16T16:43Z","s":6,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["opens","first","2026","published<24h"],"actionable":[]},"b":["instagram"],"f":"t-2a3575f672","pr":"normal"},
     {"k":"ed186047558d","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/chicago-food-depository-publishes-childrens-book/","h":"Chicago Food Depository publishes children's book","p":"2026-12-16T16:26Z","fs":"2026-12-16T17:04Z","t":"2026-12-16T16:26Z","s":6,"g":{"fit":["city:Chicago","family:children's","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"9c107c2af84b","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/central-florida-christmas-forecast-warm-rainy/74721577","h":"Central Florida Christmas forecast: Will it be warm or rainy on Christmas?","p":"2026-12-16T16:02Z","fs":"2026-12-16T17:04Z","t":"2026-12-16T16:02Z","s":4,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"6dc51e8aab21","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/washington-dc-philadelphia-day-trip-bus-from-nyc-holiday-season-2026/","h":"For just $104, this winter bus trip takes you from NYC to Washington DC & Philadelphia in one day, passing the 76-foot…","p":"2026-12-16T15:51Z","fs":"2026-12-16T16:04Z","t":"2026-12-16T15:51Z","s":8,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["new","published<24h"],"actionable":["place:times square","price:$1"]},"e":["times square"],"f":"t-9e7c2de59e","pr":"normal"},
-    {"k":"1b6f36ba6dfe","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/carrol-gardens-library-reopen-renovation/","h":"Closed since July 2023, this Brooklyn Carnegie library is back: restored barrel-vaulted ceiling, a new mezzanine for te…","p":"2026-12-16T15:40Z","fs":"2026-12-16T16:04Z","t":"2026-12-16T15:40Z","s":8,"g":{"fit":["city:New York City","family:for teens"],"novelty":["is back","new","published<24h"],"actionable":["place:herald square","price:$3"]},"b":["instagram"],"e":["herald square"],"f":"t-d1b3497bc3","pr":"normal"},
-    {"k":"b0ed1b7551cd","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (theme parks)","u":"https://www.clickorlando.com/theme-parks/2026/12/16/sphere-sets-its-sights-on-universal-epic-universe-with-plans-for-orlando-venue/","h":"Sphere sets its sights on Universal Epic Universe with plans for Orlando venue","p":"2026-12-16T15:03Z","fs":"2026-12-16T15:04Z","t":"2026-12-16T15:03Z","s":7,"g":{"fit":["city:Orlando","topic:universal"],"novelty":["announced","published<24h"],"actionable":["place:universal epic universe"]},"e":["universal epic universe","epic universe"],"f":"t-2d53877397","pr":"normal"},
-    {"k":"e543cabb2881","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/san-antonio-higher-prices-holiday-shoppers-undeterred/","h":"San Antonio holiday shoppers undeterred by higher prices","p":"2026-12-16T15:00Z","fs":"2026-12-16T15:04Z","t":"2026-12-16T15:00Z","s":7,"g":{"fit":["city:San Antonio","topic:holiday,thanksgiving"],"novelty":["first","2026","published<24h"],"actionable":["date:december 16"]},"f":"t-1c19c80fab","pr":"normal"}
+    {"k":"6dc51e8aab21","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/washington-dc-philadelphia-day-trip-bus-from-nyc-holiday-season-2026/","h":"For just $104, this winter bus trip takes you from NYC to Washington DC & Philadelphia in one day, passing the 76-foot…","p":"2026-12-16T15:51Z","fs":"2026-12-16T16:04Z","t":"2026-12-16T15:51Z","s":8,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["new","published<24h"],"actionable":["place:times square","price:$1"]},"e":["times square"],"f":"t-9e7c2de59e","pr":"normal"}
   ]
 }
