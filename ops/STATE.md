@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-17 transactions=5
-run: {id: 2026-12-17T10:04:30Z, started_at: 2026-12-17T10:04:30Z}
-last_public_release: 12f73f2c 12-17 Christmas city pages: photo beside the title, lists in two columns; before: 01a10247 Washington, DC Christmas
+today: 2026-12-17 transactions=6
+run: none
+last_public_release: 35e9c3f7 12-17 Chicago, Orlando, San Diego Christmas: under-6 picks to Jan 3; before: 12f73f2c Christmas city pages photo beside the title
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 135 in 12-16 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-17 10Z run (Dec 17 ET) G16 under-6 picks (live 35e9c3f7): Chicago, Orlando and San Diego now name an open under-6 pick to Jan 3 plus weekend and Dec 26-30 lines; Chicago Children's Museum is open Dec 24, 10 to 2 (page said not confirmed). Answer box fills on desktop in all 8 cities. Integrity PASS_WITH_P3 (c3), persona 3.75, design 3.95 (D34). NEXT: deal flag (Royal Caribbean terms, 10:04Z); Dec 17 sweep + Dec 18 posts (first run after 06:00 ET); Chicago museum hours on 2 other pages by Dec 21 (HOLDS); G18 re-price from Dec 18.
 - 12-17 09Z run (Dec 17 ET) G16 design P2s (live 12f73f2c): on all 8 Christmas city pages the photo sits beside the title on desktop (White House visible on DC), long lists and news run in two columns; San Diego's under-6 pick shows ≈ $96 to $136. Deploy checks now retry a 5xx (logged, capped). Integrity PASS_WITH_P3 (c2), persona 3.75, design 3.71 (D34). NEXT: rest of Dec 17 sweep + Dec 18 posts (first run after 06:00 ET); under-6 picks before Dec 20 (HOLDS); G18 re-price from Dec 18; Dec 17 re-reads (holds-due).
 - 12-17 08Z run (Dec 17 ET) G16 DC Christmas (live 01a10247): New Year's Eve table (7 ideas), indoor roller rink (≈ $74), labelled prices for Enchant, Nutcracker, Step Afrika!, First Night; ice! still unpriced. Integrity PASS_WITH_P3 (c2), persona 3.75, design 3.57 (D34; desktop P2s due Dec 19, HOLDS). Deploy run went red on one Pages 503 (second today; site is fine): make the production check retry a 503 (tools, small). NEXT: rest of Dec 17 sweep + Dec 18 posts (first run after 06:00 ET); G18 re-price from Dec 18; Dec 17 re-reads (holds-due).
-- 12-17 07Z run (Dec 17 ET) G16 day cards + heroes (live 61c8899e): on all 8 Christmas city pages the Dec 24-25 cards fill the desktop width, every price is bold with its source, LEGOLAND lines show the gate price; San Diego and Las Vegas got real holiday photos. Integrity PASS_WITH_P3 (c2), persona 3.9, design 3.9 (D34). Both Dec 19 design P2s closed. NEXT: rest of Dec 17 sweep + Dec 18 posts (first run after 06:00 ET); G18 re-price from Dec 18; Dec 17 re-reads (holds-due).
