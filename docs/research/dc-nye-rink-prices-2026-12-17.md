@@ -24,3 +24,5 @@ QUEUE G16, holiday calendar row 10. Party: 2 adults + 2 kids, 4 and 8. "Copy" = 
 Sums: rink 2x15 + 2x12 + 4x5 = $74 (admission $54). Enchant 2x28 + 2x19 = $94. Nutcracker and Step Afrika! 4x49 = $196; Nutcracker weekend matinee 4x61 = $244 (group form, Dec 5). Day Party 4x11.50 = $46. Bash 4x5 to 4x15 = $20 to $60. Science Center 4x15 = $60.
 
 Not used: ice! (trade site adult range read Nov 11, over 30 days old, no child price; a coupon site labels its prices 2025); reseller Nutcracker prices. Not readable: downtowndc.org bash page, Washington Parent event page (not granted, no retry); orders.nbm.org (empty).
+
+New this season (headlines in search results only, articles not read): The Washington Lobbyist "The National Building Museum Swaps Ice for Roller Skates This Winter"; Washingtonian, Dec 16, "DC's National Building Museum Is Becoming a Roller Skating Destination"; Northern Virginia Magazine, Dec 12, 2025, reported an ice rink there last winter.

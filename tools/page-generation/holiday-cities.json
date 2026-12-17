@@ -5903,7 +5903,7 @@
         {
           "id": "mount-vernon",
           "label": "This weekend only",
-          "note": "Dec 19 and 20, evenings, ≈ $152 for 4",
+          "note": "at Mount Vernon, VA, Dec 19 and 20, evenings; ≈ $152 for 4",
           "from": "2026-12-17",
           "until": "2026-12-20"
         },
@@ -6814,6 +6814,10 @@
             {
               "text": "Tue Dec 22: the show page lists 7pm but its group form lists 6pm (read Dec 5), so check the time on your ticket.",
               "until": "2026-12-22"
+            },
+            {
+              "text": "The schedule we read Dec 5 has no Christmas Day show.",
+              "until": "2026-12-25"
             }
           ],
           "observed_on": "2026-11-09",
@@ -7131,7 +7135,7 @@
               "until": "2026-12-24"
             },
             {
-              "text": "It names no New Year's Day hours.",
+              "text": "The museum's page names no New Year's Day hours.",
               "from": "2026-12-25",
               "until": "2027-01-01"
             }
@@ -7164,7 +7168,7 @@
       "sort_outside": true,
       "new_years": {
         "until": "2026-12-31",
-        "answer": "a free noon balloon drop at The Yards, or free 8 p.m. fireworks in Old Town Alexandria",
+        "answer": "a noon balloon drop at The Yards, or 8 p.m. fireworks in Old Town Alexandria, both free per local guides",
         "items": [
           {
             "name": "Noon Yards Eve",
@@ -7234,7 +7238,7 @@
           },
           {
             "label": "Our New Year's Eve pick for ages 4 and 8",
-            "text": "the Alexandria Day Party until 5 p.m., dinner, then the 8 p.m. fireworks. About $46 in tickets for 4. The 3 hours between is the hard part with a 4-year-old."
+            "text": "the Alexandria Day Party until 5 p.m., dinner, then the 8 p.m. fireworks. About $46 for 4; the 3-hour gap is the hard part."
           },
           {
             "label": "Free in the evening",
@@ -7246,7 +7250,7 @@
           },
           {
             "label": "Getting to the fireworks",
-            "text": "Old Town streets and parking fill up, per The NOVA Guide. A free trolley runs from King Street Metro toward City Hall, normally to 11 p.m., per Deep Arrival, so don't count on it after the midnight show."
+            "text": "Old Town parking fills up (The NOVA Guide). A free trolley runs from King Street Metro toward City Hall, normally to 11 p.m. (Deep Arrival), so not after midnight."
           }
         ],
         "read": "2026-12-17",
