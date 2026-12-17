@@ -4210,7 +4210,7 @@
             "place": "Irish pub, Disney Springs; no park ticket needed",
             "when": "From noon",
             "cost": 138,
-            "note": "$46.50 adult, $22.50 child, per Visit Orlando and Chip and Company; kids' age limit not posted"
+            "note": "$46.50 adult, $22.50 child, noon start: from third-party guides. Kids' age limit not posted"
           },
           {
             "name": "Latitude & Longitude buffet",
@@ -4218,15 +4218,15 @@
             "place": "Orlando World Center Marriott",
             "when": "11 a.m. to 2 p.m.",
             "cost": 150,
-            "note": "$55 adult, $20 ages 4 to 12, per Visit Orlando; the hotel's own page gives no price"
+            "note": "$55 adult, $20 ages 4 to 12, per Visit Orlando. Hotel has no 2026 price posted, so call"
           },
           {
             "name": "Rosen Plaza buffet",
             "url": "https://www.rosenplaza.com/christmas/",
             "place": "International Drive",
-            "when": "11:30 a.m. to 3:30 p.m.",
+            "when": "11:30 a.m. to 3:30 p.m.",
             "cost": 202,
-            "note": "≈ $269 with the posted 6.5% tax and 27% service. $68.95 adult, $31.95 ages 4 to 11"
+            "note": "$68.95 adult, $31.95 ages 4 to 11. At least ≈ $269 with posted tax and 27% service"
           },
           {
             "name": "Caribe Royale buffet",
@@ -4234,7 +4234,7 @@
             "place": "World Center Drive, near Disney",
             "when": "1 to 8 p.m.",
             "cost": 230,
-            "note": "$85 adult, $30 ages 4 to 10; tax and 18% service are added"
+            "note": "$85 adult, $30 ages 4 to 10. Tax and 18% service are extra"
           },
           {
             "name": "The Kitchen brunch",
@@ -4247,15 +4247,19 @@
         ],
         "tips": [
           {
-            "label": "For picky eaters",
-            "text": "Rosen Plaza lists a kids' buffet with chicken tenders, mini corn dogs, and mac and cheese. Ages 3 and under eat free. Self-parking is free too."
+            "label": "Our pick for ages 4 and 8",
+            "text": "Rosen Plaza for lunch. Its kids' buffet lists chicken tenders, mini corn dogs, and mac and cheese. Ages 3 and under eat free, and self-parking is free."
           },
           {
-            "label": "Lowest cost",
-            "text": "Harry's Poolside, with free self-parking. You must reserve, at 407‑996‑3970. Ask for the kids' menu prices, since they may bring it under $126."
+            "label": "After a park day",
+            "text": "Caribe Royale, the only one here that posts hours to 8 p.m. One local guide says it ends at 5, so confirm."
           },
           {
-            "label": "No reservation yet?",
+            "label": "Book now",
+            "text": "we haven't checked for open tables. Harry's requires a reservation: 407‑996‑3970."
+          },
+          {
+            "label": "Other places open",
             "text": "News 6 lists P.F. Chang's, Red Lobster and Texas de Brazil among chains with places open that day. Call your location for hours."
           }
         ],
@@ -4277,7 +4281,7 @@
             "url": "https://www.visitorlando.com/blog/post/christmas-dining-orlando"
           },
           {
-            "label": "Chip and Company (Raglan Road)",
+            "label": "Chip and Company (Raglan Road price and start time)",
             "url": "https://chipandco.com/raglan-road-holiday-menu-brings-an-irish-christmas-to-disney-springs-665472/"
           },
           {

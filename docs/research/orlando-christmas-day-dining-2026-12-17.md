@@ -11,6 +11,8 @@ Lead: trend flag t-6161650288 (News 6 ClickOrlando, Dec 17). Read once each on D
 | Caribe Royale buffet | official: cariberoyale.com/holiday-dining | 1-8 p.m. (Gotta Go Orlando says 1-5); $85 / $30 ages 4-10; plus 18% service and sales tax | $230 |
 | The Kitchen, Hard Rock Hotel | Visit Orlando; Gotta Go Orlando agrees | 7-2; $80 / $40 ages 3-9, under 3 free, plus tax and gratuity | $240 |
 
-Read, not listed (dearer or no price): Trattoria del Porto $85/$37 ($244), Islands and Amatista $90/$45, Flora Taverna $95/$45, Four Seasons Ravello $170/$58, Rosen Shingle Creek $157.95/$65.95. constantcontactsites.com menu pages disallow robots: not read. Chains open per News 6: P.F. Chang's, Texas de Brazil, Red Lobster ("check with your preferred location").
+Also observed: Rosen Plaza kids' buffet lists chicken tenders, mini beef corn dogs, mac and cheese; Harry's and The Kitchen are brunches, Raglan Road a set turkey-dinner menu, Latitude & Longitude a buffet. $269 applies tax to the food only; about $273 if service is taxed. Caribe Royale is at 8101 World Center Drive.
+
+Read, not listed (dearer, farther, breakfast only or no price): Grove Resort breakfast buffet $50/$25 ($150, Gotta Go Orlando), Mission Resort $75/$35 ($220, Howey-in-the-Hills), Aurora $89/$30 ($238), Trattoria del Porto $85/$37 ($244), Islands and Amatista $90/$45, Flora Taverna $95/$45, Four Seasons Ravello $170/$58, Rosen Shingle Creek $157.95/$65.95. constantcontactsites.com menu pages disallow robots: not read. Chains open per News 6: P.F. Chang's, Texas de Brazil, Red Lobster ("check with your preferred location").
 
 Chicago flag t-5bdc475817 (Dec 17 commuter snow forecast): weather news, not an outing; closed on its title, no page change.

@@ -92,7 +92,7 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   // Dec 16: EPCOT ($816, $204, $11.99), ice! ($107 to $165 and its ticket prices) and Universal's 3-day ticket ($297, $1,188) joined, then the
   // New Year's Eve table: Science Center $102 online / $114 at the door, Boxi Park $45 ($15 ahead, $20 at the door).
   // Dec 17: the Christmas Day dinner table (6 places, its own test below) joined.
-  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$102", "$107", "$11", "$11.99", "$114", "$124", "$126", "$126.", "$128", "$129", "$136", "$138", "$140", "$15", "$150", "$16", "$165", "$19.99", "$20", "$200", "$202", "$204", "$22.22", "$22.50", "$230", "$240", "$26.99", "$266,", "$269", "$276", "$280", "$297", "$3", "$30", "$30.99", "$31.22", "$31.50", "$31.95", "$33", "$33.", "$35", "$35,", "$36.22", "$36.99", "$360", "$38", "$396", "$40", "$44", "$45", "$45,", "$46.22", "$46.50", "$49", "$49.99", "$5", "$51", "$516", "$55", "$68.95", "$69", "$69.99", "$7", "$80", "$816", "$85", "$89.99"]);
+  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$102", "$107", "$11", "$11.99", "$114", "$124", "$126", "$128", "$129", "$136", "$138", "$140", "$15", "$150", "$16", "$165", "$19.99", "$20", "$200", "$202", "$204", "$22.22", "$22.50", "$230", "$240", "$26.99", "$266,", "$269", "$276", "$280", "$297", "$3", "$30", "$30.99", "$31.22", "$31.50", "$31.95", "$33", "$33.", "$35", "$35,", "$36.22", "$36.99", "$360", "$38", "$396", "$40", "$44", "$45", "$45,", "$46.22", "$46.50", "$49", "$49.99", "$5", "$51", "$516", "$55", "$68.95", "$69", "$69.99", "$7", "$80", "$816", "$85", "$89.99"]);
   // Wekiva Island: the admission fee has no stated unit, so it stays in Ticket details and the figure says Check live.
   const wek = holidayCityPage("orlando", data, "2026-11-26");
   assert.match(wek, /\$5 admission fee but doesn&#39;t say if it is per person or per car/);
@@ -1652,8 +1652,8 @@ test("Orlando Christmas Day dinner (read Dec 17): six posted prices add up for 4
   assert.equal(Math.round((2 * 68.95 + 2 * 31.95) * 1.335), 269); // 6.5% tax + 27% service
   assert.match(section("2026-12-17"), /Harry&#39;s Poolside brunch[^]*≈ \$126[^]*≈ \$240/);
   assert.match(holidayCityPage("orlando", data, "2026-12-25"), /href="#christmas-dinner"[^]*id="christmas-dinner"/);
-  assert.doesNotMatch(holidayCityPage("orlando", data, "2026-12-26"), /christmas-dinner|Eat out Christmas Day/);
+  assert.doesNotMatch(holidayCityPage("orlando", data, "2026-12-26"), /christmas-dinner|places to eat/);
   assert.deepEqual(validateChristmasDinner(city), []);
   const b = city.christmas_dinner;
-  assert.match(validateChristmasDinner({ ...city, christmas_dinner: { ...b, until: "2026-12-26", read: "2026-09-01", items: [{ ...b.items[5], url: "https://example.com/" }, { ...b.items[0], note: "" }] } }).join("\n"), /ISO Dec 25[^]*price-age limit[^]*one of the sources[^]*needs name[^]*lowest cost first/);
+  assert.match(validateChristmasDinner({ ...city, christmas_dinner: { ...b, until: "2026-12-26", read: "2026-09-01", items: [{ ...b.items[5], url: "https://example.com/" }, { ...b.items[0], note: "" }] } }).join("\n"), /ISO Dec 25[^]*price-age limit[^]*one of the sources[^]*needs name[^]*lowest cost first[^]*add up/);
 });
