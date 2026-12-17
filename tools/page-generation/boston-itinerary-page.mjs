@@ -7,6 +7,7 @@ import { siteHeader, siteEnd, addHolidayLink } from "./site-chrome.mjs";
 import { ageState } from "../evidence-audit.mjs";
 import { withLinkPreview } from "./link-previews.mjs";
 import { heroPhotoSection } from "./hero-photos.mjs";
+import { renderBostonHolidayHours } from "./boston-winter-hours.mjs";
 
 export const bostonItineraryPath = "family-itinerary/boston-with-kids.html";
 export const bostonItineraryCheckedOn = "2026-12-05";
@@ -46,8 +47,9 @@ export const bostonVenues = [
     id: "aquarium",
     name: "New England Aquarium",
     source: "https://www.neaq.org/visit/",
+    checkedOn: "2026-12-17",
     extraSource: ["https://www.neaq.org/visit/frequently-asked-questions/", "Aquarium FAQs", "2026-12-05"],
-    hours: "Fall hours: weekdays 9 a.m.–5 p.m.; Saturday and Sunday 9 a.m.–6 p.m. The page does not give the season dates, so check hours for your trip.",
+    hours: "Weekdays 9 a.m.–5 p.m.; Saturday and Sunday 9 a.m.–6 p.m. Holidays and school breaks can differ, so check hours for your trip.",
     entry: "Timed tickets; buy ahead to guarantee entry, as weekends and holidays often sell out. Prices are not shown on its visit pages; check its ticket site for your date.",
     rules: [
       "You may leave and come back in; you may be asked to show your ticket. The FAQ states no time limit.",
@@ -128,7 +130,7 @@ const swaps = [
 ];
 
 export function bostonVenueCard(venue) {
-  const sources = [[venue.source, "Official visitor page", bostonItineraryCheckedOn], ...(venue.extraSource ? [venue.extraSource] : [])];
+  const sources = [[venue.source, "Official visitor page", venue.checkedOn ?? bostonItineraryCheckedOn], ...(venue.extraSource ? [venue.extraSource] : [])];
   const sameDate = sources.every(([, , on]) => on === bostonItineraryCheckedOn);
   const label = sameDate
     ? `Official fact, checked ${checkedLabel}: ${sources.map(([url, name]) => `<a href="${e(url)}">${e(name)}</a>`).join(" · ")}`
@@ -168,7 +170,7 @@ function bostonItineraryPageBody() {
         <p><strong>Cost:</strong> Museum of Science $33 adult / $28 age 3–11; Children's Museum $24 from age 1; the ship is free. Aquarium prices: check its ticket site.</p>
       </section>
 ${heroPhotoSection("boston-museum-of-science-t-rex")}
-      <section class="container trust-panel" aria-label="Review status">
+${renderBostonHolidayHours()}      <section class="container trust-panel" aria-label="Review status">
         <p><strong>Venue facts checked:</strong> ${checkedLabel}, on each venue's official page and, for the Museum of Science and Aquarium, their visitor FAQs (linked on every card).</p>
         <p>Day shapes and rest blocks are Family Tripwise planning estimates. We have not tested walking times, stroller routes or queues. Check hours and tickets for your dates.</p>
       </section>
@@ -239,7 +241,7 @@ ${body}
 
 // Maintenance clock for site-maintenance.mjs: official facts age 14 days; nothing renews automatically.
 export function bostonItineraryMaintenance(today) {
-  const official = [...bostonVenues.flatMap((venue) => [[venue.source, bostonItineraryCheckedOn], ...(venue.extraSource ? [[venue.extraSource[0], venue.extraSource[2]]] : [])]), [bostonTransit.source, bostonItineraryCheckedOn]];
+  const official = [...bostonVenues.flatMap((venue) => [[venue.source, venue.checkedOn ?? bostonItineraryCheckedOn], ...(venue.extraSource ? [[venue.extraSource[0], venue.extraSource[2]]] : [])]), [bostonTransit.source, bostonItineraryCheckedOn]];
   return {
     page_url: `https://familytripwise.com/${bostonItineraryPath}`,
     model_path: "tools/page-generation/boston-itinerary-page.mjs",

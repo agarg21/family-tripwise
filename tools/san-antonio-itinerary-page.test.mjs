@@ -30,7 +30,7 @@ test("keeps one canonical, indexable San Antonio family-itinerary page", () => {
   assert.match(html, /<link rel="canonical" href="https:\/\/familytripwise\.com\/family-itinerary\/san-antonio-with-kids\.html">/);
   assert.doesNotMatch(html, /<meta[^>]+name="robots"[^>]+noindex/i);
   assert.equal((sitemap.match(/https:\/\/familytripwise\.com\/family-itinerary\/san-antonio-with-kids\.html/g) || []).length, 1);
-  assert.match(html, /Prices checked:<\/strong> November 1, 2026 \(zoo December 15\)\. <strong>Hours and venue facts:<\/strong> October 27 to December 8, 2026/);
+  assert.match(html, /Prices checked:<\/strong> November 1, 2026 \(zoo December 15\)\. <strong>Hours and venue facts:<\/strong> October 27 to December 17, 2026/);
   assert.doesNotMatch(html, /July 27, 2026/);
 });
 
@@ -154,5 +154,5 @@ test("leads with a family-of-4 ticket plan computed from dated official prices",
   assert.match(facts, /href="https:\/\/www\.thealamo\.org\/visit\/calendar\/alamo-free-timed-entry"/);
   assert.match(facts, /read November 1, 2026/i);
   assert.match(facts, /seaworld\.com\/san-antonio\/tickets/);
-  assert.equal((facts.match(/\(checked October 27, 2026\)/g) || []).length, 2);
+  assert.equal((facts.match(/\(checked October 27, 2026\)/g) || []).length, 1);
 });

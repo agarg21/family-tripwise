@@ -1,7 +1,11 @@
-// Holiday-hours box shared by the city guides (chicago-winter-hours.mjs, san-diego-winter-hours.mjs).
+// Holiday-hours box shared by the city guides (<city>-winter-hours.mjs).
 // Each city module keeps its own dated record; the box disappears when no day is left.
 // The markers let the engine replace the box and the weekly source audit skip it (tools/evidence-audit.mjs).
 export const buildDay = () => process.env.FT_BUILD_DATE || new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
+
+// Dated entries still ahead, from [[last day, text], ...]; closedText: "Closed Dec 24 and Dec 25."
+export const ahead = (dates, today) => dates.filter(([day]) => today <= day).map(([, label]) => label);
+export const closedText = (days) => days.length ? `Closed ${days.length < 2 ? days[0] : `${days.slice(0, -1).join(", ")} and ${days.at(-1)}`}.` : "";
 
 const esc = (value) => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 
@@ -14,13 +18,13 @@ const item = (row) => row.venue
   ? `          <li class="holiday-hours-row"><strong>${esc(row.venue)}</strong> <b>${esc(row.hours)}</b>${row.note ? ` <span>${esc(keepDates(row.note))}</span>` : ""}${closedLine(keepDates(row.closed))}</li>`
   : `          <li><strong>${esc(row.label)}</strong> ${row.open.map(venue).join(" ")}${closedLine(row.closed)}</li>`;
 
-// sources: [[label, url, read date]]; lead: optional [label, answer, link text?, link?] above the rows.
-export function renderHoursBox({ title, lead, rows, notConfirmed, read, sources, detail }) {
+// sources: [[label, url, read date]]; tip: optional [label, answer] for one date that trips families up; lead: optional [label, answer, link text?, link?] above the rows.
+export function renderHoursBox({ title, tip, lead, rows, notConfirmed, read, sources, detail }) {
   if (!rows.length) return "";
   return `      <!-- winter-hours:start -->
       <section id="holiday-hours" class="container answer-box holiday-hours" aria-labelledby="holiday-hours-title">
         <h2 id="holiday-hours-title">${esc(title)}</h2>
-${lead ? `        <p><strong>${esc(lead[0])}</strong> ${esc(lead[1])}${lead[2] ? ` <a class="text-link" href="${esc(lead[3])}">${esc(lead[2])}</a>` : ""}</p>\n` : ""}        <ul>
+${tip ? `        <p><strong>${esc(tip[0])}</strong> ${esc(tip[1])}</p>\n` : ""}${lead ? `        <p><strong>${esc(lead[0])}</strong> ${esc(lead[1])}${lead[2] ? ` <a class="text-link" href="${esc(lead[3])}">${esc(lead[2])}</a>` : ""}</p>\n` : ""}        <ul>
 ${rows.map(item).join("\n")}
         </ul>
         <p><strong>Not confirmed:</strong> ${esc(notConfirmed)}</p>
@@ -28,7 +32,7 @@ ${rows.map(item).join("\n")}
         <details>
           <summary>Sources and dates</summary>
           <ul>
-${sources.map(([label, url, date]) => `            <li><a class="text-link" href="${url}">${esc(label)}</a> (read ${date})</li>`).join("\n")}
+${sources.map(([label, url, date]) => `            <li><a class="text-link" href="${esc(url)}">${esc(label)}</a> (read ${date})</li>`).join("\n")}
           </ul>
           <p>${esc(detail)}</p>
         </details>

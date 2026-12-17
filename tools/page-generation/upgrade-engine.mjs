@@ -6,8 +6,11 @@ import { addHolidayLink } from "./site-chrome.mjs";
 import { activityGlances, renderActivityGlance } from "./activity-glance.mjs";
 import { renderChicagoHolidayHours } from "./chicago-winter-hours.mjs";
 import { renderSanDiegoHolidayHours } from "./san-diego-winter-hours.mjs";
+import { renderSanAntonioHolidayHours } from "./san-antonio-winter-hours.mjs";
 
 const holidayHours = {
+  "things-to-do/san-antonio-with-kids.html": renderSanAntonioHolidayHours,
+  "family-itinerary/san-antonio-with-kids.html": renderSanAntonioHolidayHours,
   "things-to-do/chicago-with-kids.html": renderChicagoHolidayHours,
   "family-itinerary/chicago-with-kids.html": renderChicagoHolidayHours,
   "things-to-do/san-diego-with-kids.html": renderSanDiegoHolidayHours,
@@ -1225,7 +1228,7 @@ ${page.comparisonCostNote ? `        <p class="ds-cost-note"><strong>${esc(page.
       return activityGlances[path].beforePhoto ? `${box}\n${match}` : `${match}\n${box}`;
     });
   }
-  // Holiday-week hours sit above the review note and leave after Jan 3 (chicago-winter-hours.mjs, san-diego-winter-hours.mjs).
+  // Holiday-week hours sit above the review note and leave after Jan 3 (<city>-winter-hours.mjs).
   html = html.replace(/      <!-- winter-hours:start -->[\s\S]*?<!-- winter-hours:end -->\n/, "");
   // San Diego things to do: answer, photo, hours, then the review note (design system page top). Works from either order.
   if (path === "things-to-do/san-diego-with-kids.html") {
