@@ -60,3 +60,4 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-12-19 | Christmas city pages (4f721197). Left (P3): SD/Orlando/Chicago dated lines day-first; plans link first in the box; Boston Nutcracker theater; NYC 'Christmas Day' line unclear; no age/indoor cue in tables; DC banner crop 760-1023px.
 - 2026-12-23 | NCL: 50% off and onboard credit book by Dec 21 (read Dec 16; card drops after): re-read the terms for the next sale.
 - 2026-12-24 | Disney Cruise free WDW tickets (2027 Florida sailings, book by Jan 6, news lead): US ticket-offer page gave a server error Dec 17; one more try, card only with an observed fare for 4.
+- 2026-12-24 | NYC Wollman Rink record skating lesson (Secret NYC, Dec 17: Sat Jan 9, free, ages 10+, sign-up): sign-up + rink record pages not granted; last January's was postponed. Search once more for an official 2027 page; card only then; moot after Jan 9.

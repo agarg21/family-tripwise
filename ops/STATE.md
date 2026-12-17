@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-17 transactions=16
-run: {id: 2026-12-17T22:04:29Z, started_at: 2026-12-17T22:04:29Z}
-last_public_release: c8936057 12-17 NYC kids guide + itinerary holiday hours; before: f1d07c47 DC + Boston itinerary layout
+today: 2026-12-17 transactions=17
+run: none
+last_public_release: 0e9fabee 12-17 Las Vegas kids guide + itinerary, Orlando kids guide holiday hours; before: c8936057 NYC guides holiday hours
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 47 of 138 in 12-17 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-17 22Z run (Dec 17 ET) G16 (live 0e9fabee): Las Vegas kids guide + itinerary and Orlando kids guide show holiday hours to Jan 3, with a pick for Dec 24, 25, 31 and Jan 1. The Las Vegas plan had sent families to Fremont Street on Dec 31 (21 and over, per local guides); Kennedy Space Center is closed Dec 25. Integrity PASS_WITH_P3 (c2), persona 4.0 each, design 3.86/4.0/3.86 (D34). All city guides now have the box. NEXT: Dec 18 ski openings (Las Vegas ski page blocks deploys from Dec 19), Windham + RC terms Dec 19; Boston Santa post for Dec 19; G18 re-price from Dec 18.
 - 12-17 21Z run (Dec 17 ET) G16 (live c8936057): the NYC kids guide and itinerary show holiday hours to Jan 3. They had missed that the Children's Museum (Day 1 of the plan) is closed Mon Dec 21 and 28, and that the Bronx Zoo stops daytime entry at noon on lights dates. Integrity PASS_WITH_P3, persona 3.92/4.0, design 3.86/4.0. NEXT: trend flag free CTA rides on New Year's Eve (Chicago), then Wollman Rink lesson (NYC, January); ski openings re-read Dec 18 (Las Vegas) and Dec 19 (Windham), RC terms Dec 19; Boston Santa post for Dec 19; G18 re-price from Dec 18; Las Vegas + Orlando kids guides have no holiday-hours box (check need).
 - 12-17 20Z run (Dec 17 ET) D23 (live f1d07c47): DC and Boston itineraries restyled: section titles below the h1, three day cards in a row, one row per stop with other rules folded. DC shows a family-of-4 cost; Boston adds a $218 museum total and picks Day 2 for kids 4 and 8; DC's rain swap now works. Integrity PASS_WITH_P3, persona 3.67 both, design 4.0 both. NEXT: trend flag Orlando Star Tree party (Dec 18); ski openings re-read Dec 18 (Las Vegas) and Dec 19 (Windham), RC terms Dec 19; Boston Santa post for Dec 19; G18 re-price from Dec 18.
-- 12-17 19Z run (Dec 17 ET) G16 (live 20f8c304): the DC itinerary shows holiday hours Dec 19-Jan 3. It had missed that the kids' play area at American History closes Dec 24, and that federal offices close Dec 24 by order (museums post no closure). Facts re-read. Integrity PASS_WITH_P3, persona 4.1, design 3.7. City holiday hours are done. NEXT: Las Vegas ski opening re-read Dec 18, Windham + RC terms Dec 19; Boston Santa post for Dec 19; G18 re-price from Dec 18; D23 itinerary desktop P2s (by Dec 19).
