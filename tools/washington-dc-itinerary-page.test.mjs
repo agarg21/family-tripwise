@@ -24,6 +24,8 @@ test("short answer leads with the plan, the pass catch and observed costs only",
   assert.match(box, /free pass for every person, babies included/);
   assert.match(box, /\$30–40 per vehicle/);
   assert.match(box, /\$1\.00 fee each/);
+  assert.match(box, /2 adults and kids 4 and 8/);
+  assert.match(box, /\$4 booked ahead/);
 });
 
 test("every venue card carries an official source and the observation date; research record lists every source", () => {

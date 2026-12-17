@@ -42,6 +42,7 @@ export const dcVenues = [
   },
   {
     id: "air-and-space",
+    more: "Passes, strollers and food",
     name: "National Air and Space Museum (National Mall)",
     source: "https://airandspace.si.edu/visit/museum-dc",
     extraSources: [["https://airandspace.si.edu/visit/museum-dc/guidelines", "Entry and guidelines", "2026-12-04"], ["https://airandspace.si.edu/newsroom/press-releases/national-air-and-space-museum-completes-seven-year-transformation-opening", "Gallery opening release", "2026-11-20"]],
@@ -72,6 +73,7 @@ export const dcVenues = [
   },
   {
     id: "zoo",
+    more: "Parking, strollers and food",
     name: "Smithsonian's National Zoo",
     source: "https://nationalzoo.si.edu/visit",
     extraSources: [["https://nationalzoo.si.edu/visit/faqs", "Zoo visitor FAQs"], ["https://nationalzoo.si.edu/visit/hours", "Zoo hours page"]],
@@ -86,6 +88,7 @@ export const dcVenues = [
   },
   {
     id: "monument",
+    more: "Weather closures and day-before tickets",
     name: "Washington Monument",
     source: "https://www.nps.gov/wamo/planyourvisit/fees.htm",
     extraSources: [["https://www.nps.gov/wamo/planyourvisit/hours.htm", "NPS hours page", "2026-12-04"], ["https://www.recreation.gov/ticket/facility/234635", "Recreation.gov ticket page"]],
@@ -115,7 +118,7 @@ const days = [
       { until: "2027-01-03", block: ["See first", "Dec 18 to Jan 3 only: a rare Ankylosaurus skull (an armored dinosaur) in the FossiLab, in the first-floor fossil hall."] },
       ["Lunch", "The museum's Atrium Café (opens 11 a.m.) or a packed lunch eaten outside on the Mall."],
       ["Rest block", "Plan about two hours of rest: back to the room or a quiet sit. Whether a room return works depends on your hotel; see the museum-rest notes in the DC hotels guide."],
-      ["Afternoon", "Washington Monument at an entry time booked ahead on recreation.gov (every person 2 and up needs a ticket), or same-day tickets picked up at the Lodge from 8:45 a.m., before the museum. It is open 9 a.m.–5 p.m.; check your ticket time and the closure days. If there are no tickets or the weather turns, view it from outside."]
+      ["Afternoon", "Washington Monument, with a ticket for everyone 2 and up: book a time on recreation.gov, or pick up free same-day tickets at the Lodge from 8:45 a.m., before the museum. No tickets or bad weather? See it from outside."]
     ]
   },
   {
@@ -146,7 +149,7 @@ const swaps = [
   ["Monday or Tuesday with a child 6 or under", "Wonderplace is closed. Put American History on another day, or use Natural History that day instead."],
   ["Only two days", "Keep Day 1 and Day 3. Drop the Zoo, which needs the most planning: passes for everyone, parking or transit, and a hill."],
   ["Babies and toddlers", "Every person needs a pass at Air and Space and the Zoo; the Monument needs a ticket from age 2. Children 4 and under ride Metro free (two per paying adult)."],
-  ["Teens", "Keep the same skeleton. Swap the long rest for a later museum session and give them one gallery choice each day."]
+  ["Teens", "Keep the same plan. Swap the long rest for a later museum session and give them one gallery choice each day."]
 ];
 
 // Dated lines ({ text | block, from, until }) show only inside their window; plain entries always show.
@@ -158,7 +161,7 @@ export function dcVenueCard(venue, today = easternDate()) {
             <h3>${e(venue.name)}</h3>
             <section><h4>Hours</h4><p>${e(venue.hours)}</p></section>
             <section><h4>Entry</h4><p>${e(venue.entry)}</p></section>
-            <section><h4>Family rules</h4><ul>${live(venue.rules, today, "text").map((rule) => `<li>${e(rule)}</li>`).join("")}</ul></section>
+            <details class="venue-more"><summary>${e(venue.more ?? "Food, strollers and other rules")}</summary><ul>${live(venue.rules, today, "text").map((rule) => `<li>${e(rule)}</li>`).join("")}</ul></details>
             <p class="review-label">Official fact, checked ${checkedLabel} unless dated: ${sources.map(([url, label, on]) => `<a href="${e(url)}">${e(label)}</a>${on ? ` (read ${e(dateLabel(on))})` : ""}`).join(" · ")}</p>
           </article>`;
 }
@@ -166,7 +169,7 @@ export function dcVenueCard(venue, today = easternDate()) {
 function dayCard(day, today) {
   return `          <article class="detail-card itinerary-plan">
             <h3>${e(day.title)}</h3>
-${live(day.blocks, today, "block").map(([label, text]) => `            <section><h4>${e(label)}</h4><p>${e(text)}</p></section>`).join("\n")}
+${live(day.blocks, today, "block").map(([label, text]) => `            <section><h4>${e(label)}</h4><p>${e(text).replace("museum-rest notes in the DC hotels guide", (words) => `<a href="../where-to-stay/washington-dc-family-hotels.html#rest">${words}</a>`)}</p></section>`).join("\n")}
           </article>`;
 }
 
@@ -190,7 +193,7 @@ function washingtonDcItineraryPageBody(today) {
       <section id="dc-itinerary-answer" class="container answer-box" aria-label="Short answer">
         <p><strong>The plan:</strong> Day 1 Natural History + Monument, Day 2 the Zoo in the morning, Day 3 Air and Space + American History.</p>
         <p><strong>Main catch:</strong> Air and Space and the Zoo need a free pass for every person, babies included; the Monument needs a ticket from age 2.</p>
-        <p><strong>Cost:</strong> museum and Zoo entry are free; Zoo parking is $30–40 per vehicle and Monument advance tickets carry a $1.00 fee each.</p>
+        <p><strong>Cost, 2 adults and kids 4 and 8:</strong> $0 to get into the museums and Zoo. Monument tickets are free the same day, or $4 booked ahead ($1.00 fee each). Zoo parking is $30–40 per vehicle.</p>
       </section>
 ${heroPhotoSection("washington-dc-nmnh-rotunda")}
 ${renderDcHolidayHours(today)}      <section class="container trust-panel" aria-label="Review status">
@@ -200,7 +203,7 @@ ${renderDcHolidayHours(today)}      <section class="container trust-panel" aria-
       <section class="container page-section">
         <div class="section-heading">
           <p class="eyebrow">Day by day</p>
-          <h2>Three days, one anchor each morning</h2>
+          <h2>Your three days, one main stop each morning</h2>
         </div>
         <p class="review-label">Museums open at 10 a.m.; the Zoo grounds open at 8 a.m. That is why the Zoo gets its own early day.</p>
         <div class="detail-card-grid">
@@ -223,7 +226,7 @@ ${live(swaps, today, "swap").map(([label, text]) => `            <article class=
           <p class="eyebrow">Official facts</p>
           <h2>Hours, passes and family rules by stop</h2>
         </div>
-        <div class="detail-card-grid">
+        <div class="detail-card-grid venue-grid">
 ${dcVenues.map((venue) => dcVenueCard(venue, today)).join("\n")}
         </div>
       </section>
@@ -238,7 +241,7 @@ ${dcVenues.map((venue) => dcVenueCard(venue, today)).join("\n")}
       <section class="container page-section">
         <div class="section-heading">
           <p class="eyebrow">Next decision</p>
-          <h2>Choose the room before the route</h2>
+          <h2>Pick a hotel close enough for a midday rest</h2>
         </div>
         <p>A midday rest only works if the room is close enough and fits everyone. Compare room setups and kitchens in the <a href="../where-to-stay/washington-dc-family-hotels.html">Washington DC family hotels guide</a>, and read its <a href="../where-to-stay/washington-dc-family-hotels.html#rest">museum-rest notes</a> before planning a room return.</p>
         <p>Winter trip? Compare the <a href="../ski/skiing-near-washington-dc-with-kids.html">family ski hills near Washington, DC</a> by kids' lesson ages and lift ticket prices before giving one day to the slopes.</p>
@@ -254,7 +257,7 @@ ${dcVenues.map((venue) => dcVenueCard(venue, today)).join("\n")}
     <link rel="canonical" href="https://familytripwise.com/${dcItineraryPath}">
     <link rel="stylesheet" href="../styles.css">
   </head>
-  <body class="compact-hero">
+  <body class="compact-hero itinerary-simple">
     ${siteHeader("../", dcItineraryPath)}
 ${body}
     ${siteEnd("../", dcItineraryPath)}

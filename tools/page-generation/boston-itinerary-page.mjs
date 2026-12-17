@@ -33,6 +33,7 @@ export const bostonVenues = [
   },
   {
     id: "childrens-museum",
+    more: "Re-entry, transit and parking",
     name: "Boston Children's Museum",
     source: "https://bostonchildrensmuseum.org/visit/",
     hours: "Wednesday–Monday 9 a.m.–4 p.m.; closed Tuesdays. Opens at 10 a.m. on the first Saturday of each month.",
@@ -60,6 +61,7 @@ export const bostonVenues = [
   },
   {
     id: "uss-constitution",
+    more: "Photo ID and strollers",
     name: "USS Constitution and USS Constitution Museum",
     source: "https://ussconstitutionmuseum.org/hours-admission/",
     hours: "Museum open daily 10 a.m.–5 p.m. (closed Thanksgiving, Christmas and New Year's Day). The ship is open Wednesday–Sunday, 10 a.m.–4 p.m., and is closed Christmas Day and New Year's Day; the Museum closes at 2 p.m. on December 24.",
@@ -71,6 +73,7 @@ export const bostonVenues = [
   },
   {
     id: "swan-boats",
+    more: "Ride length, weather and strollers",
     name: "Swan Boats, Public Garden",
     source: "https://swanboats.com/plan-your-visit/",
     hours: "Closed for the season. The operator says it reopens Saturday, April 17, 2027; from April 18 it lists daily hours of 10 a.m.–4 p.m. to June 20, then 10 a.m.–5 p.m. to September 6.",
@@ -103,7 +106,7 @@ const days = [
   {
     title: "Day 2: Children's Museum or the Aquarium",
     blocks: [
-      ["Morning", "Our routing suggestion for younger children: Boston Children's Museum from 9 a.m. (closed Tuesdays; 10 a.m. on the first Saturday of the month). Our routing suggestion for older children: New England Aquarium at your timed entry."],
+      ["Morning", "Younger kids: Boston Children's Museum from 9 a.m. (closed Tuesdays; 10 a.m. on the first Saturday of the month). Older kids: New England Aquarium at your timed entry."],
       ["Lunch", "At the Aquarium, own food is eaten at the outdoor picnic tables. The Children's Museum visit page does not state its lunch rules."],
       ["Rest block", "Long rest. The Children's Museum page does not state a re-entry rule, so finish there before the break; the Aquarium lets you leave and come back in."],
       ["Late afternoon (optional)", "If you started at the Aquarium, the afternoon can return there before it closes (usually 5 p.m. weekdays, 6 p.m. weekends)."]
@@ -122,11 +125,11 @@ const days = [
 
 const swaps = [
   ["Monday or Tuesday", "The USS Constitution ship is closed both days, and the Children's Museum is closed Tuesdays. Use the Museum of Science or the Aquarium instead."],
-  ["Rain or cold", "The Museum of Science, Children's Museum and Aquarium are indoor anchors; switch the ship day for one of them."],
+  ["Rain or cold", "The Museum of Science, Children's Museum and Aquarium are indoors; switch the ship day for one of them."],
   ["Babies and toddlers", "Under 3 free at the Museum of Science; under 12 months free at the Children's Museum. The Aquarium advises against strollers and the ship does not allow them on board."],
   ["Only two days", "Keep Day 1 and Day 2. Drop the ship, which needs photo ID for adults, no stroller and a Wednesday–Sunday date."],
   ["Spring and summer trips", "The Swan Boats in the Public Garden (10–15 minute rides) are closed now and reopen April 17, 2027, the operator says. Its listed fares show no year, so confirm them before adding one."],
-  ["Teens", "Keep the same skeleton. Swap the long rest for a later Museum of Science show and let them pick the Day 2 stop."]
+  ["Teens", "Keep the same plan. Swap the long rest for a later Museum of Science show and let them pick the Day 2 stop."]
 ];
 
 export function bostonVenueCard(venue) {
@@ -139,7 +142,7 @@ export function bostonVenueCard(venue) {
             <h3>${e(venue.name)}</h3>
             <section><h4>Hours</h4><p>${e(venue.hours)}</p></section>
             <section><h4>Entry</h4><p>${e(venue.entry)}</p></section>
-            <section><h4>Family rules</h4><ul>${venue.rules.map((rule) => `<li>${e(rule)}</li>`).join("")}</ul></section>
+            <details class="venue-more"><summary>${e(venue.more ?? "Food, strollers and other rules")}</summary><ul>${venue.rules.map((rule) => `<li>${e(rule)}</li>`).join("")}</ul></details>
             <p class="review-label">${label}</p>
           </article>`;
 }
@@ -147,7 +150,7 @@ export function bostonVenueCard(venue) {
 function dayCard(day) {
   return `          <article class="detail-card itinerary-plan">
             <h3>${e(day.title)}</h3>
-${day.blocks.map(([label, text]) => `            <section><h4>${e(label)}</h4><p>${e(text)}</p></section>`).join("\n")}
+${day.blocks.map(([label, text]) => `            <section><h4>${e(label)}</h4><p>${e(text).replace("rest notes in the Boston hotels guide", (words) => `<a href="../where-to-stay/boston-family-hotels.html#rest">${words}</a>`)}</p></section>`).join("\n")}
           </article>`;
 }
 
@@ -177,9 +180,9 @@ ${renderBostonHolidayHours()}      <section class="container trust-panel" aria-l
       <section class="container page-section">
         <div class="section-heading">
           <p class="eyebrow">Day by day</p>
-          <h2>Three days, one anchor each morning</h2>
+          <h2>Your three days, one main stop each morning</h2>
         </div>
-        <p class="review-label">The Museum of Science, Children's Museum and Aquarium open at 9 a.m. (Children's Museum 10 a.m. on the first Saturday); the USS Constitution Museum and ship open at 10 a.m. Re-entry is stated by the Museum of Science and the Aquarium only.</p>
+        <p class="review-label">The Museum of Science, Children's Museum and Aquarium open at 9 a.m. (Children's Museum 10 a.m. on the first Saturday); the USS Constitution Museum and ship open at 10 a.m.</p>
         <div class="detail-card-grid">
 ${days.map(dayCard).join("\n")}
         </div>
@@ -200,7 +203,7 @@ ${swaps.map(([label, text]) => `            <article class="quick-pick"><span>${
           <p class="eyebrow">Official facts</p>
           <h2>Hours, tickets and family rules by stop</h2>
         </div>
-        <div class="detail-card-grid">
+        <div class="detail-card-grid venue-grid">
 ${bostonVenues.map(bostonVenueCard).join("\n")}
         </div>
       </section>
@@ -210,12 +213,12 @@ ${bostonVenues.map(bostonVenueCard).join("\n")}
           <h2>MBTA rules for children</h2>
         </div>
         <ul>${bostonTransit.facts.map((fact) => `<li>${e(fact)}</li>`).join("")}</ul>
-        <p class="review-label">Official fact, checked ${checkedLabel}: <a href="${e(bostonTransit.source)}">MBTA free-ride rules</a>. Adult fares are not shown here: our earlier check found the MBTA fares site's robots.txt blocks AI agents, so we do not read it. Check <a href="https://www.mbta.com/fares">MBTA fares</a> and its trip planner yourself.</p>
+        <p class="review-label">Official fact, checked ${checkedLabel}: <a href="${e(bostonTransit.source)}">MBTA free-ride rules</a>. Adult fares are not shown here: our earlier check found the MBTA fares site asks AI tools not to read it. Check <a href="https://www.mbta.com/fares">MBTA fares</a> and its trip planner yourself.</p>
       </section>
       <section class="container page-section">
         <div class="section-heading">
           <p class="eyebrow">Next decision</p>
-          <h2>Choose the room before the route</h2>
+          <h2>Pick a hotel close enough for a midday rest</h2>
         </div>
         <p>A midday rest only works if the room is close enough and fits everyone. Compare room setups, kitchens and older dated prices in the <a href="../where-to-stay/boston-family-hotels.html">Boston family hotels guide</a>, and read its <a href="../where-to-stay/boston-family-hotels.html#rest">rest and transit notes</a> before planning a room return.</p>
       </section>
@@ -230,7 +233,7 @@ ${bostonVenues.map(bostonVenueCard).join("\n")}
     <link rel="canonical" href="https://familytripwise.com/${bostonItineraryPath}">
     <link rel="stylesheet" href="../styles.css">
   </head>
-  <body class="compact-hero">
+  <body class="compact-hero itinerary-simple">
     ${siteHeader("../", bostonItineraryPath)}
 ${body}
     ${siteEnd("../", bostonItineraryPath)}
