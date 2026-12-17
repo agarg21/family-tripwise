@@ -17,3 +17,14 @@
 | kpbs.org 2025 page, sandiegored.com (Dec 2025) | last season's prices | not used |
 
 Family of 4 (2 adults, kids 4 and 8): Nutcracker 4 x $39 = $156; Noel Noel 4 x $45 = $180; Coastal Christmas 2 x $23 + 2 x $17 = $80 plus fees.
+
+Holiday Wonderland (our under-6 pick), same run:
+
+| Source | Observed value | Change vs previous |
+|---|---|---|
+| sandiego.org holiday-wonderland-at-petco-park listing | every date Dec 16 to 23, 2026 listed; "$24-$34"; text says "select dates December 4-23" | nights left and top price new: 4 x $24 to $34 = $96 to $136 |
+| mlb.com release, Sept 14, 2026 (copy Dec 15) | select nights Dec 4 to 23, "beginning at 4:00 p.m. each day"; from $24 | start time new |
+| petcoparkinsider.com (fan site, copy Dec 16) | closed only Dec 7, 14, 15; gates 4 p.m. | agrees; not cited on the page |
+| kpbs.org 2025 listing | last season | not used |
+
+Deliberate choices: the Nov 13 box office figure ($59) is past the 30-day price limit; it is shown only as a dated older figure because it conflicts with KPBS. KPBS's $156 leaves the page after Dec 20, the last show it lists; KPBS fees not recorded. The box office's $83 matinee cap (Nov 13) is no longer shown.

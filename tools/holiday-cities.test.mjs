@@ -752,12 +752,23 @@ test("San Diego: KPBS prices for the three shows with no official price are labe
   const on = (city, id, day) => holidayCityPage("san-diego", city, day).match(new RegExp(`<article id="${id}"[\\s\\S]*?</article>`))[0];
   for (const [id, total, each, read] of [["gsb-nutcracker", "156", 39, "Dec 16"], ["noel-noel-rady-shell", "180", 45, "Dec 17"], ["coastal-christmas", "80", null, "Dec 17"]]) {
     const card = on(undefined, id, "2026-12-17");
-    assert.match(card, new RegExp(`holiday-card-glance"><strong>From ≈ \\$${total} for 4</strong>, unofficial price`));
+    assert.match(card, new RegExp(`holiday-card-glance"><strong>From ≈ \\$${total} for 4</strong>${id === "coastal-christmas" ? " plus fees, select nights" : ""}, unofficial price`));
     assert.match(card, new RegExp(`unofficial price, per KPBS \\(${read}\\)`));
     assert.match(card, /www\.kpbs\.org\/events\/ongoing\//);
     if (each) assert.equal(each * 4, Number(total));
   }
-  assert.equal(2 * 23 + 2 * 17, 80);
+  const [adult, child] = on(undefined, "coastal-christmas", "2026-12-17").match(/\$(\d+) for adults and \$(\d+) for children/).slice(1).map(Number);
+  assert.equal(2 * adult + 2 * child, 80);
+  // KPBS lists only the Dec 17-20 Nutcracker shows, so its figure leaves with them; the older box office figure stays in the details.
+  assert.match(on(undefined, "gsb-nutcracker", "2026-12-20"), /\$156/);
+  const late = on(undefined, "gsb-nutcracker", "2026-12-21");
+  assert.doesNotMatch(late, /\$156|\$39|lists only/);
+  assert.match(late, /holiday-card-glance"><strong>Check live<\/strong>/);
+  assert.match(late, /lowest on Nov 13 \(≈ \$236 for 4\)/);
+  // Third-party figures sit in price order with the rest (table and cards).
+  const order = [...holidayCityPage("san-diego", undefined, "2026-12-17").matchAll(/<article id="([^"]+)"[\s\S]*?holiday-card-glance"><strong>[^<]*?(Free|\$\d+)/g)].map((m) => (m[2] === "Free" ? 0 : Number(m[2].slice(1))));
+  assert.equal(order.length, 16);
+  assert.deepEqual(order, [...order].sort((a, b) => a - b));
   assert.match(on(undefined, "coastal-christmas", "2026-12-17"), /on select nights, plus fees/);
   // The range at the top stays built from official prices only.
   assert.match(holidayCityPage("san-diego", undefined, "2026-12-17"), /holiday-answer-figure">[^\n]*<strong>≈ \$70 to \$292/);
@@ -766,7 +777,8 @@ test("San Diego: KPBS prices for the three shows with no official price are labe
   assert.doesNotMatch(holidayCityPage("san-diego", undefined, "2026-12-18"), /buy one ticket, get one free|buy-one-get-one/i);
   const old = structuredClone(data);
   for (const ev of old.cities["san-diego"].events) ev.observed_on = "2026-10-01";
-  assert.doesNotMatch(on(old, "gsb-nutcracker", "2026-12-17"), /\$\d/);
+  for (const id of ["gsb-nutcracker", "noel-noel-rady-shell"]) assert.doesNotMatch(on(old, id, "2026-12-17"), /\$\d/, id);
+  assert.doesNotMatch(on(old, "coastal-christmas", "2026-12-17"), /\$\d/);
 });
 
 test("Orlando: cards fold to one row each; two dated, credited holiday photos (design P2s, Dec 15)", () => {
@@ -1020,7 +1032,7 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(sdDay, /#jungle-bells">San Diego Zoo<\/a>: Jungle Bells lights to 8 p\.m\./);
   assert.match(sdEve, /Not on:<\/strong> <a href="#wild-holidays">[^<]*<\/a> \(daytime Santa 10 a\.m\. to 3 p\.m\.\); <a href="#jingle-jets">/);
   assert.match(sdDay, /Not on:<\/strong>[^\n]*#wild-holidays[^\n]*#jingle-jets/);
-  assert.match(sdDay, /No holiday hours posted: <a href="#lightscape">[^\n]*#coastal-christmas/);
+  assert.match(sdDay, /No holiday hours posted: <a href="#coastal-christmas">[^\n]*#lightscape/);
   assert.match(sdDay, /read Dec 14 to Dec 15;/);
   const sdNow = holidayCityPage("san-diego", data, "2026-12-15");
   assert.match(sdNow, /Rady Children&#39;s Ice Rink<\/a>: noon to 5 p\.m\. and 5:30 to 7:30 p\.m\. <span class="holiday-nowrap">≈ \$100 for&nbsp;4\.<\/span>/); // the Dec 25 price, not today's

@@ -540,40 +540,45 @@
           ],
           "outside_price": "from ≈ $80 for 4, per KPBS (Dec 17), on select nights, plus fees",
           "outside_first": true,
-          "cost_priced": "KPBS, the local public radio station, says tickets start at $23 for adults and $17 for children on select nights, plus fees (read Dec 17). Other nights may cost more."
+          "cost_priced": "KPBS, the local public radio station, says tickets start at $23 for adults and $17 for children on select nights, plus fees (read Dec 17). Other nights may cost more, and KPBS doesn't say what age counts as a child.",
+          "outside_glance": "plus fees, select nights"
         },
         {
           "id": "holiday-wonderland",
           "name": "Holiday Wonderland",
           "place": "Gallagher Square, Petco Park, downtown",
-          "dates": "Select dates Dec 4 to 23, 2026",
+          "dates": "Every night to Wed Dec 23, 2026, from 4 p.m. (per the tourism board's calendar; the Padres say \"select nights\")",
           "start_on": "2026-12-04",
           "end_on": "2026-12-23",
-          "table_when": "Select dates, Dec 4 to 23",
+          "table_when": "Nightly to Dec 23, from 4 p.m.",
           "cost_low": 96,
-          "cost_high": 96,
-          "cost_from": true,
-          "cost_basis": "from $24 each, by date and time; same price for kids; 2 and under free with a ticketed adult",
+          "cost_high": 136,
+          "cost_basis": "$24 to $34 each, by date and time; same price for kids; 2 and under free with a ticketed adult",
           "kids": [
             "Sledding on real snow, carousel, Christmas train, carnival games",
             "Meeting Santa is in the ticket"
           ],
           "extra": "Food. Parking is sold ahead for the Padres Parkade (10th Ave and J St); no price on the page.",
           "extra_stale": "Food. Parking is sold ahead for the Padres Parkade (10th Ave and J St); no price on the page.",
-          "cost_note": "Children and adults pay the same; the price varies by date and time. All attractions are included. The Padres' page gives no year; San Diego's tourism board lists 2026.",
-          "cost_priced": "Starts at $24 a person; service fees are in the price shown at checkout (page read Nov 28).",
+          "cost_note": "Children and adults pay the same; the price varies by date and time. All attractions are included.",
+          "cost_priced": "$24 to $34 a person, per San Diego's tourism board (read Dec 17); the Padres say from $24. Service fees are in the price shown at checkout (page read Nov 28).",
           "watch": "You enter during the hour on your ticket and can stay as long as you like; no re-entry. Children 2 and under get in free with a ticketed adult. The page gives no sledding age or height limits, no closing time and no stroller rules.",
           "observed_on": "2026-12-14",
           "sources": [
             {
-              "label": "Padres event page",
+              "label": "Padres event page (read Dec 14)",
               "url": "https://www.mlb.com/padres/tickets/events/holiday-wonderland"
             },
             {
-              "label": "San Diego Tourism (read Nov 4)",
-              "url": "https://www.sandiego.org/plan-your-trip/plan-by-season/holidays/holiday-attraction-action"
+              "label": "San Diego Tourism listing (nights, prices; read Dec 17)",
+              "url": "https://www.sandiego.org/events-festivals/holiday-wonderland-at-petco-park/84cad793bdef11f1a7f2"
+            },
+            {
+              "label": "Padres release (4 p.m. start; read Dec 15)",
+              "url": "https://www.mlb.com/news/links-holiday-wonderland-return-to-petco-park"
             }
-          ]
+          ],
+          "price_observed_on": "2026-12-17"
         },
         {
           "id": "rady-ice-rink",
@@ -885,11 +890,24 @@
           "cost_note": "The ballet's own pages post no prices and no separate child price. Its box office adds no extra processing fee (tickets page, Nov 9) but holds only about 10% of seats.",
           "kids": [
             "Buying four together? The ballet's Me+3 offer takes 25% off, on Ticketmaster only",
-            "Three family- and sensory-friendly matinees: Sat Dec 19 at 2 p.m., Tue Dec 22 and Wed Dec 23 at 1 p.m., with recorded music at lower volume and a flexible audience setting",
+            {
+              "text": "Three family- and sensory-friendly matinees: Sat Dec 19 at 2 p.m., Tue Dec 22 and Wed Dec 23 at 1 p.m., with recorded music at lower volume and a flexible audience setting",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "Family- and sensory-friendly matinees left: Tue Dec 22 and Wed Dec 23 at 1 p.m., with recorded music at lower volume and a flexible audience setting",
+              "from": "2026-12-20",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "Last family- and sensory-friendly matinee: Wed Dec 23 at 1 p.m., with recorded music at lower volume and a flexible audience setting",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            },
             "About 2 hours 10 minutes with one intermission; the ballet recommends ages 3 and up"
           ],
           "extra_label": "Before you buy",
-          "extra": "Kids under 3 aren't admitted, even on a lap, and everyone needs a ticket (read Nov 9). No refunds or exchanges. Everyone goes through metal detectors, so arrive early; late seating is limited. Bags up to 12 x 6 x 12 inches; no coat check.",
+          "extra": "Kids under 3 aren't admitted, even on a lap, and everyone needs a ticket (read Nov 9). No refunds or exchanges. Everyone goes through metal detectors, so arrive about an hour early; late seating is limited. Bags up to 12 x 6 x 12 inches; no coat check.",
           "watch": "At the other shows, the San Diego Symphony plays live. Parking is at the Evan V. Jones Parkade; we saw no rate.",
           "observed_on": "2026-12-16",
           "sources": [
@@ -927,9 +945,20 @@
               "type": "DanceGroup"
             }
           },
-          "outside_price": "from ≈ $156 for 4, per KPBS (Dec 16)",
+          "outside_price": [
+            {
+              "text": "from ≈ $156 for 4, per KPBS (Dec 16) for Dec 17 to 20; the box office told us from ≈ $236 in November",
+              "until": "2026-12-20"
+            }
+          ],
           "outside_first": true,
-          "cost_priced": "KPBS, the local public radio station, lists $39 to $143 a ticket (read Dec 16). The ballet's box office gave us $59 as its lowest on Nov 13, before Ticketmaster fees, so the cheapest seats may be gone or differ by show."
+          "cost_priced": [
+            {
+              "text": "KPBS, the local public radio station, lists $39 to $143 a ticket (read Dec 16). It lists only the Dec 17 to 20 shows and we didn't see whether fees are included.",
+              "until": "2026-12-20"
+            },
+            "The ballet's box office gave us $59 as its lowest on Nov 13 (≈ $236 for 4), before Ticketmaster fees. That is an older figure, so check live."
+          ]
         },
         {
           "id": "wild-holidays",
@@ -1291,7 +1320,7 @@
         {
           "id": "holiday-wonderland",
           "label": "Our pick for under 6",
-          "note": "select dates to Dec 23; real snow, train and Santa in one ticket, from published details",
+          "note": "nightly from 4 p.m. to Dec 23; real snow, train and Santa in one ticket, from published details",
           "until": "2026-12-23"
         },
         {
@@ -1321,21 +1350,21 @@
           "from": "2026-12-14",
           "until": "2026-12-17",
           "name": "New: Coastal Christmas in Del Mar",
-          "text": "Light trail and Santa photos at the Del Mar Fairgrounds, 4 to 9 p.m. Thu Dec 17: buy one ticket, get one free. Tickets for 4 from ≈ $80 on select nights, plus fees, per KPBS.",
+          "text": "Light trail and Santa photos at the Del Mar Fairgrounds, 4 to 9 p.m. Thu Dec 17: buy one ticket, get one free. Tickets for 4 from ≈ $80 on select nights, plus fees, per KPBS; other nights may cost more.",
           "href": "#coastal-christmas"
         },
         {
           "from": "2026-12-18",
           "until": "2026-12-21",
           "name": "New: Coastal Christmas in Del Mar",
-          "text": "Light trail and Santa photos at the Del Mar Fairgrounds, 4 to 9 p.m. Kids under 12 free before 7 p.m. on Mon Dec 21. Tickets for 4 from ≈ $80 on select nights, plus fees, per KPBS.",
+          "text": "Light trail and Santa photos at the Del Mar Fairgrounds, 4 to 9 p.m. Kids under 12 free before 7 p.m. on Mon Dec 21. Tickets for 4 from ≈ $80 on select nights, plus fees, per KPBS; other nights may cost more.",
           "href": "#coastal-christmas"
         },
         {
           "from": "2026-12-22",
           "until": "2026-12-26",
           "name": "Coastal Christmas in Del Mar",
-          "text": "Light trail and Santa photos at the Del Mar Fairgrounds, 4 to 9 p.m., to Dec 26 per the ticket seller. Tickets for 4 from ≈ $80 on select nights, plus fees, per KPBS.",
+          "text": "Light trail and Santa photos at the Del Mar Fairgrounds, 4 to 9 p.m., to Dec 26 per the ticket seller. Tickets for 4 from ≈ $80 on select nights, plus fees, per KPBS; other nights may cost more.",
           "href": "#coastal-christmas"
         },
         {
@@ -1437,7 +1466,8 @@
             "url": "https://seaworld.com/san-diego/events/new-years-eve/"
           }
         ]
-      }
+      },
+      "sort_outside": true
     },
     "orlando": {
       "place": "Orlando",

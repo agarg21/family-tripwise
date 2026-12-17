@@ -114,7 +114,11 @@ const isPaused = (ev, today) => Boolean(ev.paused && today >= ev.paused.from);
 export const openEvents = (city, today = easternDate()) => {
   // rank: an event-level override (4 = with the "Check live" outings), for a label that holds a big multi-day price.
   const rank = (ev) => (soldOut(ev, today) ? 5 : ev.rank ?? (ev.free ? 0 : ev.free_with ? 1 : ev.rank_after_free ? 2.5 : ev.cost_label ? 2 : paidCard(ev, today) ? 3 : 4));
-  return city.events.filter((ev) => today <= ev.end_on && !isPaused(ev, today)).map((ev) => stepped(ev, today)).sort((a, b) => rank(a) - rank(b) || (rank(a) === 3 ? a.cost_low - b.cost_low : 0) || a.start_on.localeCompare(b.start_on));
+  // sort_outside (city opt-in): a labelled third-party figure takes its place in price order instead of trailing the list.
+  const outsideFig = (ev) => (city.sort_outside && !soldOut(ev, today) && !ev.free && !ev.cost_label ? Number(outsideFirst(ev, today)?.fig.match(/\$([\d,]+)/)[1].replace(",", "") ?? 0) : 0);
+  const place = (ev) => (outsideFig(ev) ? 3 : rank(ev));
+  const cost = (ev) => outsideFig(ev) || ev.cost_low;
+  return city.events.filter((ev) => today <= ev.end_on && !isPaused(ev, today)).map((ev) => stepped(ev, today)).sort((a, b) => place(a) - place(b) || (place(a) === 3 ? cost(a) - cost(b) : 0) || a.start_on.localeCompare(b.start_on));
 };
 
 const whenText = (ev, today = easternDate()) => ev.table_when ? e(dated(ev.table_when, today)) : `${ev.start_on === ev.end_on ? nb(short(ev.start_on)) : `${nb(short(ev.start_on))} to ${nb(short(ev.end_on))}`}${ev.table_note ? `, ${e(ev.table_note)}` : ""}`;
@@ -174,7 +178,8 @@ function glanceCost(ev, today) {
   if (ev.free_with) return `<strong>${e(ev.free_with)}</strong>`;
   if (ev.cost_label) return `<strong>${e(ev.cost_label)}</strong>`;
   const of = outsideFirst(ev, today);
-  if (of) return `<strong>${e(of.fig)} for 4</strong>, unofficial price`;
+  // outside_glance: a caveat the closed row must keep with a third-party figure (for example fees).
+  if (of) return `<strong>${e(of.fig)} for 4</strong>${ev.outside_glance ? ` ${e(ev.outside_glance)}` : ""}, unofficial price`;
   if (ticketPrice(ev, today)) return `<strong>${e(ev.ticket_price)}</strong>${note(ev.ticket_price_note)}`;
   return paidCard(ev, today) ? `<strong>${range(ev)} for 4, estimate</strong>${note(ev.table_cost_note && dated(ev.table_cost_note, today))}` : `<strong>Check live</strong>${outsidePrice(ev, today) ? `<span class="holiday-outside-line">: ${outsideHtml(ev, today)}</span>` : ""}`;
 }
