@@ -46,11 +46,19 @@ function visibleText(html) {
     .trim();
 }
 
+// Pages are built on the Eastern calendar day (owner's clock), so these checks must use the same day.
+// With the UTC day, every evening from 19:00 ET (20:00 in summer) a line that is still true today
+// ("planned to open Dec 18", on Dec 18) counted as past and blocked the deploy (found 2026-12-16).
+const EASTERN = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" });
+export function easternDay(now = new Date()) {
+  return Date.parse(`${EASTERN.format(now)}T00:00:00Z`);
+}
+
 export function findExpiredOperationalNotices(html, { now = new Date() } = {}) {
   // Paragraphs, list items and table cells end a sentence, so a dated "When:" line cannot borrow
   // "closed" from the next bullet (Orlando Crayola card, 2026-11-20).
   const text = visibleText(html.replace(/<\/(?:p|li|td|th|h[1-6])>|<br\s*\/?>/gi, "$&. "));
-  const today = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+  const today = easternDay(now);
   const notices = [];
 
   for (const match of text.matchAll(DATE_RANGE)) {
@@ -174,7 +182,7 @@ const PAST_STAY_LABEL = /older observation|dates passed|stay dates have passed/i
 
 // A priced stay sample whose arrival date is today or earlier must say so in the same block.
 export function findPastStaySamples(html, { now = new Date() } = {}) {
-  const today = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+  const today = easternDay(now);
   const found = [];
   for (const block of dateReviewTexts(html.replace(/<\/(?:p|li|td|th|h[1-6]|div)>/gi, "$&\u0000"))) {
     for (const part of block.split("\u0000")) {
@@ -205,7 +213,7 @@ const PAST_TENSE_BEFORE = /\b(?:was|were|had\s+been)\s+(?:\w+\s+)?$/i;
 const OUTCOME_AFTER = /\b(?<!(?:could|may|might|unless|if)\s+(?:\w+\s+){0,2})(?:opened|postponed|delayed|cancell?ed)\b/i;
 
 export function findPastPlannedOpenings(html, { now = new Date() } = {}) {
-  const today = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+  const today = easternDay(now);
   const found = [];
   const seen = new Set();
   for (const block of dateReviewTexts(html.replace(/<\/(?:p|li|td|th|h[1-6]|div)>/gi, "$&\u0000"))) {
@@ -232,7 +240,7 @@ export function findPastPlannedOpenings(html, { now = new Date() } = {}) {
         let date;
         if (match[3]) date = Date.UTC(Number(match[3]), month, day);
         else {
-          const year = now.getUTCFullYear();
+          const year = new Date(today).getUTCFullYear();
           date = [year - 1, year, year + 1]
             .map((y) => Date.UTC(y, month, day))
             .reduce((best, d) => (Math.abs(d - today) < Math.abs(best - today) ? d : best));

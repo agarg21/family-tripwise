@@ -327,3 +327,21 @@ test("G19 review c1: 'Opened early: set for Mon, Nov 23' already says what happe
   assert.equal(findPastPlannedOpenings("<p>Opened early: set for Mon, Nov 23, nearly two weeks ahead of target.</p>", { now: new Date("2026-12-13T16:00:00Z") }).length, 0);
   assert.equal(findPastPlannedOpenings("<p>Opening day is scheduled for Fri, Dec 4, 2026, conditions permitting.</p>", { now: new Date("2026-12-13T16:00:00Z") }).length, 1);
 });
+
+test("dated checks use the Eastern day: a Dec 18 line is not past on the evening of Dec 18 ET, and is past on Dec 19 ET", async () => {
+  const { easternDay, findPastPlannedOpenings } = await import("./content-freshness.mjs");
+  const evening = new Date("2026-12-19T02:00:00Z"); // 9 p.m. ET, Dec 18
+  const lastMinute = new Date("2026-12-19T04:59:00Z"); // 11:59 p.m. ET, Dec 18
+  const nextDay = new Date("2026-12-19T05:01:00Z"); // 12:01 a.m. ET, Dec 19
+  assert.equal(easternDay(lastMinute), Date.UTC(2026, 11, 18));
+  assert.equal(easternDay(nextDay), Date.UTC(2026, 11, 19));
+  assert.equal(easternDay(new Date("2026-07-02T04:30:00Z")), Date.UTC(2026, 6, 2)); // summer time: midnight is 04:00 UTC
+  const tubing = "<p>Snow tubing: planned to open Dec 18, conditions permitting.</p>";
+  const closure = "<p>The pool is closed December 1-18, 2026.</p>";
+  for (const now of [evening, lastMinute]) {
+    assert.equal(findPastPlannedOpenings(tubing, { now }).length, 0);
+    assert.equal(findExpiredOperationalNotices(closure, { now }).length, 0);
+  }
+  assert.equal(findPastPlannedOpenings(tubing, { now: nextDay }).length, 1);
+  assert.equal(findExpiredOperationalNotices(closure, { now: nextDay }).length, 1);
+});
