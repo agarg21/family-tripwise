@@ -17,7 +17,7 @@ export function sanAntonioHolidayWording(today = buildDay()) {
     doseumAlso: closed ? ` It's also ${closed}.` : "",
     doseumTable: closed ? `closed Tuesdays; also ${closed}` : "closed Tuesdays",
     backup: witteNotice(today)
-      ? "If that doesn't work, use the zoo or Witte (check their hours). From Dec 22 to 25 the Witte may be closed too, so see the holiday hours near the top."
+      ? "If that doesn't work, use the zoo or Witte (check their hours). The Witte is closed Dec 24 and 25 and may close Dec 22 and 23, so see the holiday hours near the top."
       : "If that doesn't work, use the zoo or Witte (check their hours).",
     witteTable: `closed Thanksgiving, Christmas Eve, Christmas Day and New Year's Day${witteNotice(today) ? "; its site also says closed Dec 22 to 25, with no year, so confirm" : ""}`
   };

@@ -42,7 +42,7 @@ test("San Antonio closures drop by day and the undated Witte notice is never sta
 test("San Antonio page wording follows the closures and returns to normal", () => {
   assert.equal(sanAntonioHolidayWording("2026-12-17").doseumAlso, " It's also closed Dec 24, 25 and 31.");
   assert.equal(sanAntonioHolidayWording("2026-12-26").doseumTable, "closed Tuesdays; also closed Dec 31");
-  assert.match(sanAntonioHolidayWording("2026-12-25").backup, /may be closed too/);
+  assert.match(sanAntonioHolidayWording("2026-12-25").backup, /may close Dec 22 and 23/);
   assert.equal(sanAntonioHolidayWording("2026-12-26").backup, "If that doesn't work, use the zoo or Witte (check their hours).");
   assert.doesNotMatch(Object.values(sanAntonioHolidayWording("2027-01-04")).join(" "), /Dec /);
 });
