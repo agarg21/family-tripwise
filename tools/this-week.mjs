@@ -1,7 +1,7 @@
 // Daily refresh for /this-week/ (QUEUE G01), /deals/ (QUEUE G02), /holidays/ (QUEUE G16) and the DC hotel price sample (Q17b). Re-renders only the this-week, deal and DC hotel pages for today's
 // America/New_York date, so expired items drop even without an operator run, then rewrites the
 // sitemap lastmod ledger for the existing sitemap URLs. Used by the Pages deploy workflow before
-// its tests run; it changes no other page. Ended deal checks leave the hub; their pages say the offer ended.
+// its tests run; it changes no page not named here. Ended deal checks leave the hub; their pages say the offer ended.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -18,6 +18,7 @@ import { writeBostonFamilyHotelsPage } from "./page-generation/boston-family-hot
 import { writeLondonFamilyHotelsPage } from "./page-generation/london-family-hotels-page.mjs";
 import { writeRoomSetupsPages } from "./page-generation/room-setups-page.mjs";
 import { writeWashingtonDcFamilyHotelsPage } from "./page-generation/washington-dc-family-hotels-page.mjs";
+import { writeHomePage } from "./page-generation/home-page.mjs";
 import { easternDate, writeSitemap } from "./page-generation/sitemap.mjs";
 import { addSiteSchema } from "./page-generation/site-schema.mjs";
 
@@ -101,7 +102,9 @@ writePuertoVallartaFamilyResortsPage((path, contents) => {
   mkdirSync(dirname(full), { recursive: true });
   writeFileSync(full, contents);
 }, today);
+// G16: the home page's hotel figures, top deal and Christmas block change by date.
+writeHomePage((path, contents) => writeFileSync(join(siteDir, path), contents), today);
 writeSitemap(siteDir, urls, { today });
 // Same final pass as generate-pages.mjs, so both builds write identical bytes.
 addSiteSchema(siteDir);
-console.log("Refreshed this-week/index.html, the deal pages, the holiday parks page, the DC, Boston, London, Cancun and Puerto Vallarta hotel pages and the sitemap ledger.");
+console.log("Refreshed the home page, this-week/index.html, the deal pages, the holiday parks page, the DC, Boston, London, Cancun and Puerto Vallarta hotel pages and the sitemap ledger.");

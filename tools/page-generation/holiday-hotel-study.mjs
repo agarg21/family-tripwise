@@ -85,6 +85,17 @@ export function studyCity(city, today) {
 export const studyToday = () => process.env.FT_BUILD_DATE || new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 export const holidayHotelStudy = (today = studyToday()) => STUDY_CITIES.map((city) => studyCity(city, today));
 
+// Home page (G16, 2026-12-17): each city's lowest both-nights total for the normal weekend, from the same receipts and
+// skip list as the study and the hotel pages. null once the weekend leaves (weekendLive) or no hotel has both nights.
+export const lowestWeekends = (today = studyToday()) => STUDY_CITIES.map((city) => {
+  const searches = city.files.flatMap((file) => read(file).searches);
+  const priced = city.hotels.filter(([, , meta]) => !meta?.skip?.weekend).flatMap(([prefix, title, meta = {}]) => {
+    const w = weekendPrice(searches, { prefix, title, tags: STUDY_SETS.weekend.tags, childAges: STUDY_KIDS });
+    return weekendLive(w, today) && w.both ? [{ hotel: meta.name ?? title, total: w.total, seen: w.fri.observed_on }] : [];
+  }).sort((a, b) => a.total - b.total);
+  return { name: city.name, page: city.page, priced: priced.length, lowest: priced[0] ?? null };
+});
+
 // OWNER D67 (12-07): once a holiday weekend leaves the live comparison, the page keeps a dated "What we found" section.
 // The figures are frozen in holiday-hotel-study-past.json, written by `node tools/holiday-hotel-study-snapshot.mjs`
 // from the same receipts the live page used on its last live day (tools/holiday-hotel-study.test.mjs checks they match

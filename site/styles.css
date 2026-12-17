@@ -3645,3 +3645,31 @@ main:has(#las-vegas-itinerary-answer) :is(.itinerary-plan, .plan-card, .quick-pi
 }
 main:has(#las-vegas-itinerary-answer) :is(.itinerary-plan, .itinerary-plan details) { align-content: start; }
 main:has(#las-vegas-itinerary-answer) #las-vegas-itinerary-answer .plan-basis + p { margin-top: var(--s-3); }
+
+/* G16 (2026-12-17) Home page: city chips first, one card per city with its hotel price as the key number, short "now" cards. */
+.home-page .page-hero { padding-block: var(--s-5) var(--s-4); }
+.home-page :is(.page-hero p, .home-basis) { max-width: var(--w-read); }
+.home-page .page-section { padding-block: var(--s-5); }
+.home-page h2 { margin: 0 0 var(--s-3); font-size: var(--t-xl); }
+.home-chips { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-top: var(--s-3); }
+.home-chip { display: inline-flex; align-items: center; min-height: 40px; padding: var(--s-1) var(--s-3); border: 1px solid var(--c-teal-700); border-radius: var(--r-pill); background: var(--c-surface); color: var(--c-teal-900); font-size: var(--t-sm); font-weight: 700; text-decoration: none; }
+.home-chip:hover { background: var(--c-mint-100); }
+.home-page .page-hero .home-now-line { max-width: none; font-size: var(--t-base); color: var(--c-ink); }
+.home-now-line a { white-space: nowrap; }
+.home-basis { margin: 0 0 var(--s-4); font-size: var(--t-sm); color: var(--c-ink-muted); }
+.home-grid { display: grid; gap: var(--s-4); }
+.home-city { display: flex; flex-direction: column; min-width: 0; padding: var(--s-4); border-radius: var(--r-md); background: var(--c-surface); box-shadow: var(--shadow-card); scroll-margin-top: 72px; }
+.home-city h3 { margin: 0; font-size: var(--t-lg); }
+.home-city p { margin: var(--s-2) 0 0; }
+.home-price strong { font-size: var(--t-num); line-height: 1.2; }
+.home-price span { display: block; font-size: var(--t-sm); color: var(--c-ink-muted); }
+.home-save strong { color: var(--c-save-700); }
+.home-links { display: flex; flex-wrap: wrap; gap: 0 var(--s-4); margin: auto 0 0; padding: var(--s-3) 0 0; list-style: none; }
+.home-links a { display: inline-block; padding: var(--s-2) 0; font-weight: 700; }
+.home-unsure { background: var(--c-mint-100); box-shadow: none; }
+.home-unsure ul { margin: var(--s-2) 0 0; padding-left: var(--s-5); }
+.home-unsure li { font-weight: 700; }
+.home-unsure li a { display: inline-block; padding: var(--s-1) 0; }
+.home-trust li + li { margin-top: var(--s-2); }
+@media (min-width: 640px) { .home-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 960px) { .home-grid:not(.home-grid-now) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }

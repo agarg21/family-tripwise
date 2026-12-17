@@ -2,8 +2,8 @@
   "note": "sitemap <lastmod> ledger: lastmod changes only when the inner HTML of a page's <main> changes (shared chrome and <head> excluded since 2026-10-27; hashes were migrated from the same committed pages, keeping each lastmod) (set to that day, America/New_York). Seeded 2026-10-27: pages changed after the 2026-10-15 repo import use that commit date (observed). Pages unchanged since the import use an estimate, not an observed change date: the page's own Last updated/dateModified date when no later dated content appears on the page, else 2026-10-13 (last public release before the import; an upper bound, since earlier history is not in this repo).",
   "pages": {
     "index.html": {
-      "sha256": "573ef0a33aaa7f22360ce5ffc72257a301754e7360bfc6aaebfd993044dbf31b",
-      "lastmod": "2026-12-10"
+      "sha256": "8fc22089b5507dafbb995a845e2a5ab8cf41a38b86a85b02d4746e6915b6c4f6",
+      "lastmod": "2026-12-16"
     },
     "about.html": {
       "sha256": "1abd2b04020353945b351079828a5104c4e11fb9393e11bdf36269ae16f21e18",
@@ -30,8 +30,8 @@
       "lastmod": "2026-12-16"
     },
     "deals/index.html": {
-      "sha256": "90df2dbf2c6900aced3a8c7b3e278f397a36063d5079e898bce5efb4df799afe",
-      "lastmod": "2026-12-14"
+      "sha256": "29efd10812bd9db81b6c53a9fdc07ee5f90df0bff17b9981fb11b82136008c9a",
+      "lastmod": "2026-12-16"
     },
     "deals/black-friday-family-travel-deals.html": {
       "sha256": "b74f7672455c6ab28ff1fce8fc6c2f1dad97eeeb42723a5cd415629cc1cc103f",
