@@ -2,8 +2,8 @@
   "note": "sitemap <lastmod> ledger: lastmod changes only when the inner HTML of a page's <main> changes (shared chrome and <head> excluded since 2026-10-27; hashes were migrated from the same committed pages, keeping each lastmod) (set to that day, America/New_York). Seeded 2026-10-27: pages changed after the 2026-10-15 repo import use that commit date (observed). Pages unchanged since the import use an estimate, not an observed change date: the page's own Last updated/dateModified date when no later dated content appears on the page, else 2026-10-13 (last public release before the import; an upper bound, since earlier history is not in this repo).",
   "pages": {
     "index.html": {
-      "sha256": "573ef0a33aaa7f22360ce5ffc72257a301754e7360bfc6aaebfd993044dbf31b",
-      "lastmod": "2026-12-10"
+      "sha256": "52d47401231eeffda95d37cbeaac56b93b383335b578ee8840a123dde4f06a00",
+      "lastmod": "2026-12-16"
     },
     "about.html": {
       "sha256": "1abd2b04020353945b351079828a5104c4e11fb9393e11bdf36269ae16f21e18",
@@ -26,7 +26,7 @@
       "lastmod": "2026-11-08"
     },
     "this-week/index.html": {
-      "sha256": "4ffa1dfcd390a7fa99c1480db0e5afaf3e58b573d04d8a962a21baac452fb340",
+      "sha256": "da7cfc5b3c37eeefe34692c83f10c8e14a550173ba700cef94fd32a68e4d1a51",
       "lastmod": "2026-12-16"
     },
     "deals/index.html": {
@@ -102,7 +102,7 @@
       "lastmod": "2026-12-16"
     },
     "holidays/new-york-city-christmas-with-kids.html": {
-      "sha256": "7faefcbdfa7ec05d4270cecaf09213951bfaaa1c971b184886f3769dd20e5abc",
+      "sha256": "c2acadf1ed90ee0fb5c6fecc43cbfecbb776a51c179b61bb2182f1112459a9f2",
       "lastmod": "2026-12-16"
     },
     "holidays/chicago-christmas-with-kids.html": {

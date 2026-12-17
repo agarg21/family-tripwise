@@ -433,6 +433,10 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const freeParts = [...free.filter((ev) => !shownHighlights.has(ev.id)).map((ev) => `${link(ev)}, ${e(dated(ev.answer_when ?? ev.table_when, today)) || nb(short(ev.start_on))}`), ...freeEntry.map((ev) => `${link(ev)} entry`)];
   const freeShown = city.answer_free_limit ? freeParts.slice(0, city.answer_free_limit) : freeParts;
   const freeSummary = `${freeShown.join("; ")}${freeParts.length > freeShown.length ? `; ${freeParts.length - freeShown.length} more below` : ""}`;
+  // The answer box holds at most 4 bullets (design system): past that, "free with your own skates" joins the Free line.
+  const answerBullets = (city.highlights ?? []).filter((h) => byId(h.id) && highlightOn(h, today)).length + (newYearsOn(city, today) ? 1 : 0) + (freeParts.length ? 1 : 0) + freeWith.length;
+  const foldFreeWith = freeWith.length > 0 && freeParts.length > 0 && answerBullets > 4;
+  const freeWithText = foldFreeWith ? `. ${freeWith.map((ev) => `${e(ev.free_with)}: ${link(ev)}`).join("; ")}` : "";
   // from: a news line may start later (a shrinking date list, persona P2 DC 12-02: no past dates in the line).
   const news = (city.news ?? []).filter((n) => today <= n.until && !(n.from && today < n.from));
   // news_limit (R1 #12): show the first n, the rest open from one line.
@@ -468,8 +472,8 @@ ${events.length ? `      <section id="holiday-answer" class="container answer-bo
         <ul>
           ${(city.highlights ?? []).filter((h) => byId(h.id) && highlightOn(h, today)).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${dated(h.note, today) ? `, ${e(dated(h.note, today))}` : ""}${h.days_link && city.christmas_days && today <= city.christmas_days.until ? ` (<a href="#holiday-xmas-title">${today < city.christmas_days.until ? "see both days" : "see the list"}</a>)` : ""}</li>`).join("")}
           ${newYearsOn(city, today) ? `<li><strong>New Year&#39;s Eve:</strong> ${e(city.new_years.answer)} (<a href="#new-years-eve">see the list</a>)</li>
-          ` : ""}${freeParts.length ? `<li><strong>Free:</strong> ${freeSummary}</li>` : ""}
-          ${freeWith.map((ev) => `<li><strong>${e(ev.free_with)}:</strong> ${link(ev)}</li>`).join("")}
+          ` : ""}${freeParts.length ? `<li><strong>Free:</strong> ${freeSummary}${freeWithText}</li>` : ""}
+          ${(foldFreeWith ? [] : freeWith).map((ev) => `<li><strong>${e(ev.free_with)}:</strong> ${link(ev)}</li>`).join("")}
           ${!paidMode && paid.length === 1 ? `<li><strong>Priced:</strong> ${link(paid[0])}${dated(paid[0].answer_when ?? paid[0].table_when, today) ? `, ${e(dated(paid[0].answer_when ?? paid[0].table_when, today))}` : ""}: ${range(paid[0]).replace("≈ ", "≈&nbsp;")} for 4 (estimate)</li>` : ""}${!paidMode && unpriced.length ? `<li><strong>Check live for prices:</strong> ${unpriced.map(link).join(", ")}</li>` : ""}
         </ul>
       </section>

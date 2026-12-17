@@ -1102,6 +1102,10 @@ export function blackFridayPast(checks, today, season) {
 /** True while a priced real deal is open, so links elsewhere do not send parents to a finished sale. */
 export const blackFridayOpen = (today = easternDate(), checks = readDealChecks()) => currentChecks(checks, today).some((c) => isRealDeal(c, today));
 
+/** Other pages promote the Black Friday page only during the sales: through the season's promote_until (a week after Cyber Monday), while a real deal is open. */
+export const blackFridayPromoted = (today = easternDate(), checks = readDealChecks(), season = blackFridaySeason()) =>
+  today <= season.promote_until && blackFridayOpen(today, checks);
+
 export function blackFridayPage(checks, today = easternDate(), season = blackFridaySeason()) {
   const problems = validateDealChecks(checks, { today });
   if (problems.length) throw new Error(`deal-checks.json is not publishable:\n${problems.join("\n")}`);

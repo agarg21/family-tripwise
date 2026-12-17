@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { upcomingItems, currentItems, readFreshItems, thisWeekPage, validateFreshItems, citySlug, resolveFreshItem } from "./page-generation/this-week-page.mjs";
 import { destinations } from "./page-generation/site-chrome.mjs";
+import { blackFridayPromoted, blackFridaySeason } from "./page-generation/deals-pages.mjs";
 import { easternDate } from "./page-generation/sitemap.mjs";
 
 const site = new URL("../site/", import.meta.url);
@@ -215,4 +216,14 @@ test("news and tourism sources (outside: true) are never listed under Official p
   assert.match(official, /Venue page/);
   assert.doesNotMatch(official, /City paper/);
   assert.match(outside, /City paper/);
+});
+
+test("the Black Friday page is promoted only during the sales", () => {
+  const season = blackFridaySeason();
+  assert.ok(season.promote_until > season.cyber_monday);
+  assert.equal(/Shopping the sales\?/.test(thisWeekPage([base], "2026-11-29")), blackFridayPromoted("2026-11-29"));
+  const after = thisWeekPage([base], "2026-12-08");
+  assert.doesNotMatch(after, /Black Friday/);
+  assert.match(after, /Theme park passes:/);
+  if (easternDate() > season.promote_until) assert.doesNotMatch(readFileSync(new URL("../site/index.html", import.meta.url), "utf8"), /Black Friday/);
 });
