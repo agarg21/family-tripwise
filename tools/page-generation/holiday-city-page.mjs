@@ -332,15 +332,25 @@ function christmasDaysSection(city, events, today, link) {
     const dayOnly = running.filter((ev) => eveListed.has(ev.id));
     // unread_label (integrity P2, Orlando 12-15): when our reads failed (calendars that didn't load), say so instead of "No holiday hours posted".
     const gapList = dayOnly.length > 0 || Boolean(block.unread_label && noHours.length);
-    return `      <section class="container page-section" aria-labelledby="holiday-xmas-title">
-        <h2 id="holiday-xmas-title">${today <= eve ? `What's open Christmas Eve and Christmas Day ${xmas.slice(0, 4)}` : `What's open Christmas Day ${xmas.slice(0, 4)}`}</h2>
-        <div class="holiday-cards">${today <= eve ? dayCard("Christmas Eve", eve, eveItems, eveClosed, (it) => it.dec24, namedEve) : ""}${dayCard("Christmas Day", xmas, openDay, closedDay, (it) => it.dec25_note, named)}
-        </div>
-${gapList ? `        <ul class="holiday-picks">
+    const notes = `${gapList ? `        <ul class="holiday-picks">
           ${block.by_day_note ? `<li>${e(block.by_day_note)}</li>` : ""}${noHours.length ? `<li><strong>${e(block.unread_label ?? "No holiday hours posted")}:</strong> ${noHours.map(unknownLink).join(", ")}</li>` : ""}${dayOnly.length ? `<li><strong>No Christmas Day hours posted:</strong> ${dayOnly.map(unknownLink).join(", ")}</li>` : ""}
         </ul>
 ` : ""}        <p class="holiday-note">${!gapList && block.by_day_note ? `${e(block.by_day_note)} ` : ""}${!gapList && noHours.length ? `No holiday hours posted: ${noHours.map(unknownLink).join(", ")}. ` : ""}${block.hours_source ? e(block.hours_source) : "From the organizers' pages"}, read ${readSpan}; costs are estimates from each card${[...eveItems, ...openDay].some((it) => outsidePrice(open.get(it.id), today)) ? ", some from news sites or guides, as named" : ""}.${block.regular_note ? ` ${e(block.regular_note)}` : ""} Holiday hours change, so check the day before.</p>
-      </section>
+`;
+    // The two day cards fill the width on desktop (design P2, 12-17). The notes sit under the Christmas Day card when the
+    // Christmas Eve list is clearly longer, and beside it once Christmas Eve has passed, so no column is left empty.
+    const eveCard = today <= eve ? dayCard("Christmas Eve", eve, eveItems, eveClosed, (it) => it.dec24, namedEve) : "";
+    const xmasCard = dayCard("Christmas Day", xmas, openDay, closedDay, (it) => it.dec25_note, named);
+    const aside = !eveCard || eveItems.length >= openDay.length + 3;
+    return `      <section class="container page-section" aria-labelledby="holiday-xmas-title">
+        <h2 id="holiday-xmas-title">${today <= eve ? `What's open Christmas Eve and Christmas Day ${xmas.slice(0, 4)}` : `What's open Christmas Day ${xmas.slice(0, 4)}`}</h2>
+        <div class="holiday-cards holiday-days">${eveCard}${aside && eveCard ? `
+          <div class="holiday-days-side">${xmasCard}
+${notes}          </div>` : xmasCard}${aside && !eveCard ? `
+          <div class="holiday-days-side">
+${notes}          </div>` : ""}
+        </div>
+${aside ? "" : notes}      </section>
 `;
   }
   return `      <section class="container page-section" aria-labelledby="holiday-xmas-title">

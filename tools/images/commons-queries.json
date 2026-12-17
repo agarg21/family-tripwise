@@ -1,14 +1,38 @@
 {
-  "note": "Commons searches for reel and page photos. Run by .github/workflows/commons-search.yml; results are an artifact, not committed. 12-15: Orlando Christmas second photo (G16).",
+  "note": "Commons searches for reel and page photos. Run by .github/workflows/commons-search.yml; results are an artifact, not committed. 12-17: San Diego and Las Vegas Christmas heroes (G16).",
   "limit": 24,
   "queries": [
     {
-      "id": "orl-xmas-0",
-      "q": "Orlando Christmas tree Lake Eola"
+      "id": "x0",
+      "q": "San Diego Christmas lights"
     },
     {
-      "id": "orl-xmas-1",
-      "q": "Orlando Christmas lights Florida"
+      "id": "x1",
+      "q": "Balboa Park December Nights"
+    },
+    {
+      "id": "x2",
+      "q": "Hotel del Coronado Christmas"
+    },
+    {
+      "id": "x3",
+      "q": "San Diego Christmas tree"
+    },
+    {
+      "id": "x4",
+      "q": "Old Town San Diego Christmas"
+    },
+    {
+      "id": "x5",
+      "q": "Las Vegas Christmas tree"
+    },
+    {
+      "id": "x6",
+      "q": "Bellagio Conservatory Christmas"
+    },
+    {
+      "id": "x7",
+      "q": "Las Vegas Christmas lights"
     }
   ]
 }
