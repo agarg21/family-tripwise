@@ -12877,11 +12877,11 @@
       "party": "2 adults + 2 kids, ages 4 and 8",
       "answer_note": [
         {
-          "text": "estimate, plus taxes and fees: Ethel M's garden to the Oasis rink. Enchant, Magical Forest: no official price.",
+          "text": "estimate, before taxes, fees: Ethel M's garden to the Oasis rink. Magical Forest ≈ $100, Enchant ≈ $158: unofficial.",
           "until": "2026-12-27"
         },
         {
-          "text": "estimate, plus taxes and fees: Ethel M's garden to the Oasis rink. Magical Forest has no official price.",
+          "text": "estimate, before taxes, fees: Ethel M's garden to the Oasis rink. Magical Forest ≈ $100: unofficial.",
           "from": "2026-12-28",
           "until": "2027-01-01"
         },
@@ -12908,18 +12908,23 @@
       ],
       "check_note": [
         {
-          "text": "Some facts come from news or local guides, because the official page was unreadable or left them out: Shark Reef's Santa visits and prices, Sam's Town's show times, and ticket prices for Enchant and the Magical Forest. Bass Pro Shops was read Nov 9 and 10.",
+          "text": "Some facts come from news or local guides, because the official page was unreadable or left them out: Shark Reef's Santa visits and prices, Sam's Town's show times, the two museums' event dates, and ticket prices for Enchant and the Magical Forest. Bass Pro Shops was read Nov 9 and 10.",
           "until": "2026-12-24"
         },
         {
-          "text": "Some facts come from news or local guides, because the official page was unreadable or left them out: Sam's Town's show times, and ticket prices for Enchant and the Magical Forest.",
+          "text": "Some facts come from news or local guides, because the official page was unreadable or left them out: Sam's Town's show times, the two museums' event dates, and ticket prices for Enchant and the Magical Forest.",
           "from": "2026-12-25",
           "until": "2026-12-27"
         },
         {
-          "text": "Some facts come from news or local guides, because the official page was unreadable or left them out: Sam's Town's show times, and the Magical Forest's ticket price.",
+          "text": "Some facts come from news or local guides, because the official page was unreadable or left them out: Sam's Town's show times, the two museums' event dates, and the Magical Forest's ticket price.",
           "from": "2026-12-28",
           "until": "2027-01-01"
+        },
+        {
+          "text": "The museum exhibit's dates come from FOX5 news.",
+          "from": "2027-01-02",
+          "until": "2027-01-10"
         }
       ],
       "table_note": "Estimates, not quotes; taxes, fees or parking may be added, see each card.",
@@ -12940,7 +12945,7 @@
             "ethel-m-cactus-garden"
           ],
           "why": [
-            "Pay at the gate, no reservations, and kids under 2 free.",
+            "A cactus garden covered in lights. Pay at the gate, no reservations, and kids under 2 free.",
             {
               "text": "Santa is there nightly from 5 p.m. through Dec 23.",
               "until": "2026-12-23"
@@ -12986,7 +12991,32 @@
             "shark-reef-santa",
             "mystic-falls"
           ],
-          "why": "All indoors. The two museums are open in the daytime, so they fit around a nap.",
+          "why": [
+            {
+              "text": "All indoors. The two museums are open in the daytime, so they fit around a nap.",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "All indoors. DISCOVERY is closed Dec 24 and 25; the Natural History Museum is open 9 a.m. to 4 p.m. Dec 24, closed Dec 25.",
+              "from": "2026-12-24",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "Both museums are closed on Christmas Day. Sam's Town's indoor show is listed as daily.",
+              "from": "2026-12-25",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "All indoors. The two museums are open in the daytime, so they fit around a nap.",
+              "from": "2026-12-26",
+              "until": "2026-12-31"
+            },
+            {
+              "text": "Indoors, and the museum is open in the daytime, so it fits around a nap.",
+              "from": "2027-01-01",
+              "until": "2027-01-10"
+            }
+          ],
           "partial": true
         },
         {
@@ -13213,11 +13243,11 @@
           ],
           "extra": "Skating, the snow slide and preferred parking; no prices on the pages we read. Free parking is first come, first served.",
           "extra_stale": "Skating, the snow slide and preferred parking; no prices on the pages we read. Free parking is first come, first served.",
-          "cost_note": "Enchant's own pages showed no ticket price, so check the booking page for your night. A family offer for 2 adults and 2 juniors is listed without a price.",
+          "cost_note": "Enchant's own pages showed no price, so check your night. Its family offer for 2 adults and 2 juniors shows no price either.",
           "watch": [
             "No refunds. Strollers may have to be parked outside the maze. Bags must be soft-sided, 16 x 16 x 8 inches or smaller. Entry times vary by night.",
             {
-              "text": "Enchant posts no Christmas Day plans. Vegas4Locals says it is open every night Dec 16 to 27, so check the booking calendar.",
+              "text": "Christmas Day: Vegas4Locals says open, but Enchant doesn't confirm it. Check the booking calendar.",
               "until": "2026-12-25"
             }
           ],
@@ -13242,7 +13272,7 @@
           "observed_on": "2026-12-15",
           "outside_price": "≈ $158 for 4, per Vegas4Locals, varies by night",
           "outside_first": true,
-          "cost_priced": "Vegas4Locals lists $47.49 an adult and $31.49 a child ages 3 to 13, taxes and fees included. Other guides say tickets start at $25 to $27 on some nights."
+          "cost_priced": "Vegas4Locals lists $47.49 an adult and $31.49 a child ages 3 to 13, taxes and fees included. ThingsVegas listed starting prices of $25 to $27, checked Oct 30."
         },
         {
           "id": "summerlin-parade",
@@ -13523,7 +13553,7 @@
         },
         {
           "id": "mystic-falls",
-          "name": "Winter wonderland and laser show at Sam's Town",
+          "name": "Laser light show at Sam's Town",
           "place": "Mystic Falls Park, inside Sam's Town, Boulder Highway (east Las Vegas)",
           "dates": "Daily Nov 26, 2026 to Jan 1, 2027; shows every hour from 4 to 10 p.m.",
           "start_on": "2026-11-26",
@@ -13557,7 +13587,7 @@
         },
         {
           "id": "natural-history-museum",
-          "name": "A December to Remember at the Natural History Museum",
+          "name": "Natural History Museum holiday exhibit",
           "place": "Las Vegas Natural History Museum (north of downtown)",
           "dates": "Dec 1, 2026 to Jan 10, 2027, daily 9 a.m. to 4 p.m.; closed Dec 25; opens 11 a.m. Jan 1",
           "start_on": "2026-12-01",
@@ -13568,7 +13598,7 @@
           "cost_high": 42,
           "cost_basis": "2 adults at $14 and 2 kids at $7; 2 and under free",
           "cost_read": "price checked Dec 17",
-          "cost_note": "The holiday exhibit is inside the museum. Nevada residents get a dollar off each with ID.",
+          "cost_note": "The exhibit, called A December to Remember, is inside the museum. Nevada residents get a dollar off each with ID.",
           "kids": [
             "The museum's holiday exhibit, in its 20th year, comes with regular admission to the rest of the museum",
             {
@@ -13594,7 +13624,7 @@
         },
         {
           "id": "discovery-holidays",
-          "name": "Holiday weeks at DISCOVERY Children's Museum",
+          "name": "DISCOVERY Children's Museum holidays",
           "place": "DISCOVERY Children's Museum, 360 Promenade Place (downtown)",
           "dates": [
             {
@@ -13621,7 +13651,7 @@
           "cost_high": 80,
           "cost_basis": "4 tickets at $20; everyone age 1 and up pays",
           "cost_read": "price checked Dec 9",
-          "cost_note": "Both events are included with admission, per a local guide. Nevada residents pay less with ID.",
+          "cost_note": "Both events are included with admission, per a local guide; the Dec 31 noon party is priced separately. Nevada residents pay less with ID.",
           "kids": [
             "Hands-on indoor play; our easiest rainy-day choice for under 6",
             "Open 10 a.m. to 5 p.m. Tuesday to Saturday, noon to 5 p.m. Sunday, and Mondays in winter break",
@@ -13652,7 +13682,8 @@
               "label": "Vegas Daily Drop winter break guide, Nov 29 (read Dec 17)",
               "url": "https://vegasdailydrop.com/vegas-family-drop/las-vegas-winter-break-with-kids-2026/"
             }
-          ]
+          ],
+          "table_cost_note": "Dec 31 noon party priced separately"
         },
         {
           "id": "shark-reef-santa",
@@ -13817,7 +13848,7 @@
           {
             "id": "enchant-las-vegas",
             "short": "Enchant Christmas",
-            "dec24": "open, entry times on its booking page",
+            "dec24": "open; hours not posted, so check its booking page",
             "dec24_check": true
           },
           {
@@ -13842,7 +13873,7 @@
         ],
         "by_day": true,
         "bold_costs": true,
-        "by_day_note": "Sam's Town's show is listed as daily and Glittering Lights as nightly, so confirm the holiday hours.",
+        "by_day_note": "Sam's Town's show is only listed as daily, so confirm its holiday hours.",
         "hours_source": "From the organizers' pages, the tourism board, FOX5 news and local guides"
       },
       "highlights": [
@@ -13851,11 +13882,16 @@
           "label": "Our pick for under 6",
           "note": [
             {
-              "text": "nightly except Dec 25, no reservations",
+              "text": "lit cacti from 5 p.m., ≈ $12 for 4; Santa to Dec 23, closed Dec 25",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "lit cacti from 5 p.m., ≈ $12 for 4; closed Dec 25",
+              "from": "2026-12-24",
               "until": "2026-12-25"
             },
             {
-              "text": "lights nightly, no reservations",
+              "text": "lit cacti from 5 p.m., ≈ $12 for 4",
               "from": "2026-12-26",
               "until": "2027-01-03"
             }
@@ -13939,15 +13975,15 @@
           },
           {
             "label": "Our New Year's Eve pick for ages 4 and 8",
-            "text": "Glittering Lights. Fireworks at 9 p.m. mean nobody waits for midnight, and one ticket covers the whole car."
+            "text": "Glittering Lights. Fireworks at 9 p.m. mean nobody waits for midnight. Tickets are per car; check that yours covers the fireworks."
           },
           {
-            "label": "Cheapest early evening",
-            "text": "Ethel M's cactus garden, 5 to 8 p.m., ≈ $12 for 4."
+            "label": "Free early evening",
+            "text": "Sam's Town's laser show, listed as daily, hourly 4 to 10 p.m. Or Ethel M's cactus garden, 5 to 8 p.m., ≈ $12 for 4."
           },
           {
             "label": "The Strip with a stroller",
-            "text": "plan on not bringing one. Clark County's page bans strollers and bags over 12 x 12 x 6 inches from 6 p.m., but it was still last year's version on Dec 16. A local guide says the Strip closes to cars from 6 p.m. and city buses are free from 6 p.m. to 9 a.m."
+            "text": "don't plan on it. Last year's county rules banned strollers and large bags from 6 p.m.; this year's weren't posted on Dec 16. City buses are free from 6 p.m., per a local guide."
           },
           {
             "label": "Not for kids",

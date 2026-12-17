@@ -353,6 +353,11 @@ test("Las Vegas: family figures follow published prices; guide-only prices are l
     assert.ok(card(id, last), `${id} on ${last}`);
     assert.equal(card(id, new Date(Date.parse(last) + 86400000).toISOString().slice(0, 10)), "", `${id} after ${last}`);
   }
+  // The indoor pick never calls closed or ended museums open (integrity P2, Dec 17).
+  const cold = (d) => holidayCityPage("las-vegas", data, d).match(/Cold, windy or wet day:[\s\S]*?<\/li>/)?.[0] ?? "";
+  assert.match(cold("2026-12-23"), /two museums are open/);
+  assert.match(cold("2026-12-25"), /Both museums are closed on Christmas Day/);
+  for (const d of ["2026-12-24", "2026-12-25", "2027-01-02"]) assert.doesNotMatch(cold(d), /two museums are open/, d);
   assert.match(holidayCityPage("las-vegas", data, "2026-12-31"), /id="new-years-eve"[\s\S]*?Noon Year&#39;s Eve[\s\S]*?≈ \$100/);
   assert.doesNotMatch(holidayCityPage("las-vegas", data, "2027-01-01"), /id="new-years-eve"/);
   // Garden and rink prices re-read Dec 11 (fresh to Jan 10); Glittering Lights and Summerlin re-read Dec 15 (fresh to Jan 14).
