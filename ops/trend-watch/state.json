@@ -41,8 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l0d1517026b85": "2026-12-17T20:00Z",
-    "te3bdadc1cca6": "2026-12-17T20:00Z",
     "lddcf5932b162": "2026-12-17T21:00Z",
     "t2764ee35b3b9": "2026-12-17T21:00Z",
     "l94f99502efd5": "2026-12-17T21:00Z",
@@ -454,9 +452,15 @@
     "l1ba6c2533c85": "2026-12-22T19:00Z",
     "t8a52442a4006": "2026-12-22T19:00Z",
     "lf8934b68fed8": "2026-12-22T19:00Z",
-    "t2e0fae2d5d62": "2026-12-22T19:00Z"
+    "t2e0fae2d5d62": "2026-12-22T19:00Z",
+    "l6af0405b2292": "2026-12-22T20:00Z",
+    "t68720743609e": "2026-12-22T20:00Z",
+    "l0596bbbc100e": "2026-12-22T20:00Z",
+    "t8353431852c9": "2026-12-22T20:00Z"
   },
   "recent": [
+    {"k":"6af0405b2292","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/health/san-diego-early-flu-surge/","h":"San Diego sees earliest holiday flu surge in four years","p":"2026-12-17T19:52Z","fs":"2026-12-17T20:04Z","t":"2026-12-17T19:52Z","s":8,"g":{"fit":["city:San Diego","family:children","topic:holiday,holidays"],"novelty":["this season","published<24h"],"actionable":[]},"f":"t-24c0e809fb","pr":"normal"},
+    {"k":"0596bbbc100e","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/magics-star-tree-holiday-party-is-set-december-18-kia-center/OUZKOLAZXJFKRJRWGRL5VW5TNU/","h":"Magic's Star Tree holiday party is set for December 18 at Kia Center","p":"2026-12-17T19:29Z","fs":"2026-12-17T20:04Z","t":"2026-12-17T19:29Z","s":8,"g":{"fit":["city:Orlando","topic:holiday"],"novelty":["announced","published<24h"],"actionable":["date:december 18","place:kia center"]},"e":["kia center"],"f":"t-c8a35ce051","pr":"normal"},
     {"k":"01d322202ac8","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/gov-kathy-hochul-signs-kyras-law-to-protect-children-from-parental-abuse","h":"NY Gov. Hochul signs Kyra's Law, to protect kids from parental abuse in custody cases","p":"2026-12-17T18:53Z","fs":"2026-12-17T19:04Z","t":"2026-12-17T18:53Z","s":3,"g":{"fit":["city:New York City (local outlet)","family:kids"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"3be94795a472","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/applications-for-free-2-k-in-nyc-to-open-four-months-earlier/","h":"Applications for free 2-K in NYC to open four months earlier","p":"2026-12-17T18:43Z","fs":"2026-12-17T19:04Z","t":"2026-12-17T18:43Z","s":6,"g":{"fit":["city:New York City","family:families"],"novelty":["published<24h"],"actionable":["date:feb. 11","price:free"]}},
     {"k":"cf45348027a6","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/furry-friend-finder-meet-percy/","h":"Furry Friend Finder: Meet Percy","p":"2026-12-17T18:40Z","fs":"2026-12-17T19:04Z","t":"2026-12-17T18:40Z","s":3,"g":{"fit":["city:New York City (local outlet)","family:family"],"novelty":["published<24h"],"actionable":[]}},
@@ -484,8 +488,6 @@
     {"k":"71837be346ff","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/things-to-do-in-dc/2026/12/things-to-do-in-the-dc-area-zambomba-great-hall-roller-rink-and-more/","h":"Things to do in the DC area: '¡Zambomba!', Great Hall Roller Rink … and more!","p":"2026-12-17T10:49Z","fs":"2026-12-17T12:04Z","t":"2026-12-17T10:49Z","s":5,"g":{"fit":["city:Washington DC","topic:christmas"],"novelty":["published<24h"],"actionable":["place:great hall"]},"e":["great hall","d c 's atlas performing arts center"]},
     {"k":"1d1e8f5cfa16","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/matt-about-town/2026/12/how-to-see-the-smithsonians-newest-67-million-year-old-dinosaur-fossil/","h":"How to see the Smithsonian's newest 67-million-year-old dinosaur fossil","p":"2026-12-17T10:28Z","fs":"2026-12-17T12:04Z","t":"2026-12-17T10:28Z","s":7,"g":{"fit":["city:Washington DC","topic:museum"],"novelty":["new","published<24h"],"actionable":["place:d c 's smithsonian national museum"]},"e":["d c 's smithsonian national museum"],"f":"t-78efb005ee","pr":"normal"},
     {"k":"427a23dc08fa","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/news/politics/congress-passes-air-safety-bill-rotor-act-dc/65-8f35a2a5-7042-4e0a-8fc4-4a71e5e416e8","h":"'The families of Flight 5342 are a force of nature' | The House passes ROTOR Act, an air safety bill","p":"2026-12-17T04:44Z","fs":"2026-12-17T12:04Z","t":"2026-12-17T04:44Z","s":3,"g":{"fit":["city:Washington DC (local outlet)","family:families"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"a026f0d24a01","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/dyker-heights-homes-decked-out-for-annual-holiday-tradition/","h":"Dyker Heights homes decked out for annual holiday tradition","p":"2026-12-17T04:21Z","fs":"2026-12-17T12:04Z","t":"2026-12-17T04:21Z","s":6,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["new","published<24h"],"actionable":[]}},
-    {"k":"41d4c1b20386","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/airbnb-anti-party-defenses-new-years-eve/74727070","h":"Airbnb activates 'anti-party defenses' ahead of New Year's Eve","p":"2026-12-17T03:32Z","fs":"2026-12-17T12:04Z","t":"2026-12-17T03:32Z","s":6,"g":{"fit":["city:Orlando (local outlet)","topic:new year's eve"],"novelty":["new","announced","published<24h"],"actionable":["date:new year's eve"]}},
-    {"k":"b53a46609092","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/san-diego-military-family-frustrated-after-months-long-cockroach-infestation-at-liberty-military-housing","h":"San Diego military family frustrated after months-long cockroach infestation at Liberty Military Housing","p":"2026-12-17T03:18Z","fs":"2026-12-17T12:04Z","t":"2026-12-17T03:18Z","s":4,"g":{"fit":["city:San Diego","family:family"],"novelty":["published<24h"],"actionable":[]}}
+    {"k":"a026f0d24a01","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/dyker-heights-homes-decked-out-for-annual-holiday-tradition/","h":"Dyker Heights homes decked out for annual holiday tradition","p":"2026-12-17T04:21Z","fs":"2026-12-17T12:04Z","t":"2026-12-17T04:21Z","s":6,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["new","published<24h"],"actionable":[]}}
   ]
 }
