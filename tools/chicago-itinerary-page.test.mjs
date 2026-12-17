@@ -78,6 +78,7 @@ test("leads with a dated family-of-4 ticket plan computed from official prices",
   assert.match(box, /2 days \u2248 \$100/);
   assert.match(box, /3 days \u2248 \$164/);
   assert.ok(box.includes(chicagoHolidayWording().catch.split(".")[0]), "the catch names the Tuesday closures for today");
+  assert.match(box, /Art Institute: closed Tuesdays/);
   assert.doesNotMatch(html, /could not confirm the Art Institute/i);
   assert.match(box, /read Nov 2, 2026/);
   assert.doesNotMatch(html, /On a Tuesday[^<]*Art Institute/, "the Art Institute is closed Tuesdays (artic.edu/faqs, read Nov 8), so it cannot be the Tuesday swap");

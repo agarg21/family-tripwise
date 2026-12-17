@@ -134,7 +134,9 @@ export async function inventory(config, { root = ROOT, today = easternDate() } =
     const html = await readFile(path, "utf8");
     // /this-week/ items, /holidays/ parks and /deals/ checks carry their own observed_on/expires_on and drop daily (tools/this-week.mjs);
     // their official links are not part of this weekly source audit, so expiry cannot change its inventory.
-    const links = parsed.pathname === "/this-week/" || parsed.pathname.startsWith("/deals/") || parsed.pathname.startsWith("/holidays/") ? [] : [...html.matchAll(/\bhref=["'](https:\/\/[^"']+)["']/g)].map((m) => m[1].replace(/&amp;/g, "&"));
+    // The Chicago holiday-hours box also drops after Jan 3 (tools/page-generation/chicago-winter-hours.mjs), so it is left out the same way.
+    const audited = html.replace(/<!-- winter-hours:start -->[\s\S]*?<!-- winter-hours:end -->/, "");
+    const links = parsed.pathname === "/this-week/" || parsed.pathname.startsWith("/deals/") || parsed.pathname.startsWith("/holidays/") ? [] : [...audited.matchAll(/\bhref=["'](https:\/\/[^"']+)["']/g)].map((m) => m[1].replace(/&amp;/g, "&"));
     const approved = new Set();
     const excluded = new Set();
     for (const link of links) {
