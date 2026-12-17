@@ -7,6 +7,7 @@ import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { hotelEvidence, validateHotelEvidence, hotelAuditRecords } from "./hotel-evidence.mjs";
 import { createFamilyHotelPages } from "./page-generation/family-hotel-pages.mjs";
+import { easternDate } from "./page-generation/sitemap.mjs";
 import { cancunEvidence } from "../src/prototypes/cancun-resort-comparison/data.mjs";
 import { suites } from "./page-generation/orlando-suite-data.mjs";
 
@@ -35,7 +36,7 @@ test("seven comparisons share 65 validated records without replacing source valu
   assert.equal(suites.find((r) => r.id === "holiday-inn").priceSample, undefined);
   const ihg = records.find((r) => r.id === "orlando-holiday-inn");
   assert.equal(ihg.fields.fees.state, "disputed");
-  if ((process.env.FT_BUILD_DATE || new Date().toISOString().slice(0, 10)) < "2027-01-15") {
+  if ((process.env.FT_BUILD_DATE || easternDate()) < "2027-01-15") {
     assert.deepEqual([ihg.fields.price.value.amount_from, ihg.fields.price.value.amount_to, ihg.fields.price.observed_on], [179, 202, "2026-11-22"]);
     assert.equal(ihg.fields.price.value.party_basis, "2 adults and children 5, 8");
     assert.equal(records.find((r) => r.id === "orlando-art-of-animation").fields.price.value.amount_from, 540);

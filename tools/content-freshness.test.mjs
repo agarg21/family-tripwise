@@ -55,14 +55,14 @@ test("existing Orlando closure-start passage stays open for review at its future
 
 test("date-leading failed source rechecks are inspection dates, not operating expiries", () => {
   for (const note of ["recheck unavailable", "source recheck failed", "recheck was blocked"]) {
-    for (const date of ["2026-10-11T23:59:59Z", "2026-10-12T00:00:00Z", "2027-01-01T12:00:00Z"]) {
+    for (const date of ["2026-10-11T23:59:59Z", "2026-10-12T12:00:00Z", "2027-01-01T12:00:00Z"]) {
       const html = `<p>October 11, 2026 ${note}; these facts have not been renewed.</p>`;
       assert.deepEqual(findExpiredOperationalNotices(html, { now: new Date(date) }), []);
     }
     assert.deepEqual(findYearlessOperationalNotices(`<p>October 11 ${note}; these facts have not been renewed.</p>`), []);
   }
   const dc = readFileSync(new URL("../site/where-to-stay/washington-dc-family-hotels.html", import.meta.url), "utf8");
-  assert.deepEqual(findExpiredOperationalNotices(dc, { now: new Date("2026-10-12T00:00:00Z") }), []);
+  assert.deepEqual(findExpiredOperationalNotices(dc, { now: new Date("2026-10-12T12:00:00Z") }), []);
   assert.deepEqual(findYearlessOperationalNotices(dc).map(notice => notice.dateText), ["December 25"]);
 });
 
@@ -338,10 +338,13 @@ test("dated checks use the Eastern day: a Dec 18 line is not past on the evening
   assert.equal(easternDay(new Date("2026-07-02T04:30:00Z")), Date.UTC(2026, 6, 2)); // summer time: midnight is 04:00 UTC
   const tubing = "<p>Snow tubing: planned to open Dec 18, conditions permitting.</p>";
   const closure = "<p>The pool is closed December 1-18, 2026.</p>";
+  const stay = "<p>Dec 19-21, 2026: $450 a night for 4.</p>"; // a stay counts as past from its arrival day
   for (const now of [evening, lastMinute]) {
     assert.equal(findPastPlannedOpenings(tubing, { now }).length, 0);
     assert.equal(findExpiredOperationalNotices(closure, { now }).length, 0);
+    assert.equal(findPastStaySamples(stay, { now }).length, 0);
   }
   assert.equal(findPastPlannedOpenings(tubing, { now: nextDay }).length, 1);
   assert.equal(findExpiredOperationalNotices(closure, { now: nextDay }).length, 1);
+  assert.equal(findPastStaySamples(stay, { now: nextDay }).length, 1);
 });

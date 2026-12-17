@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { reviewAudit } from "./weekly-evidence-review.mjs";
 import { modelRecords, requireNewOutput } from "./evidence-audit.mjs";
+import { easternDate } from "./page-generation/sitemap.mjs";
 import { cancunEvidence } from "../src/prototypes/cancun-resort-comparison/data.mjs";
 
 const at = "2026-09-30T12:00:00Z";
@@ -230,7 +231,7 @@ test("saved all-page repeat reproduces its historical model and rejects later wo
     } else if (record.id === "orlando-holiday-inn-price" || record.id === "orlando-cabana-bay-price" || record.id === "orlando-art-of-animation-price") {
       // Q17b (2026-10-31): the October 11 Nov 2026 booking samples were withdrawn; the current record is the page's
       // Google Hotels listing (G18: Fri-Sun Jan 22-24 nights, until it drops 2027-01-15), with its own research file and no source URL.
-      const listed = (process.env.FT_BUILD_DATE || new Date().toISOString().slice(0, 10)) < "2027-01-15";
+      const listed = (process.env.FT_BUILD_DATE || easternDate()) < "2027-01-15";
       assert.equal(record.verified_on, record.id === "orlando-holiday-inn-price" ? "2026-09-27" : null);
       assert.equal(currentRecord.verified_on, listed ? "2026-11-22" : null);
       if (listed) {

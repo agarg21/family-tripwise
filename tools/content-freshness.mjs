@@ -1,6 +1,7 @@
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { easternDate } from "./page-generation/sitemap.mjs";
 
 const MONTHS = new Map(
   [
@@ -49,9 +50,8 @@ function visibleText(html) {
 // Pages are built on the Eastern calendar day (owner's clock), so these checks must use the same day.
 // With the UTC day, every evening from 19:00 ET (20:00 in summer) a line that is still true today
 // ("planned to open Dec 18", on Dec 18) counted as past and blocked the deploy (found 2026-12-16).
-const EASTERN = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" });
 export function easternDay(now = new Date()) {
-  return Date.parse(`${EASTERN.format(now)}T00:00:00Z`);
+  return Date.parse(`${easternDate(now)}T00:00:00Z`);
 }
 
 export function findExpiredOperationalNotices(html, { now = new Date() } = {}) {
