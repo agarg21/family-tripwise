@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-16 transactions=23
-run: {id: 2026-12-17T04:04Z, started_at: 2026-12-17T04:04Z}
-last_public_release: 6923c061 12-16 home page rebuilt (hotel price for 4 per city) + /deals/ link chips; before: 680a2b72 /this-week/ + NYC Christmas tops
+today: 2026-12-16 transactions=24
+run: none
+last_public_release: 1de282d3 12-16 LEGOLAND passes page: current prices (picks row 1); before: 6923c061 home page
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 135 in 12-16 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-17 04Z run (Dec 16 ET) picks 12-14 row 1 (live 1de282d3): LEGOLAND passes page leads with today's pass vs day-ticket cost for 4 at 3 parks ($636/$596/$396); from Jan 4 (CA, FL) and Jan 16 (NY) it drops the comparison by itself (HOLDS re-reads). Integrity PASS_WITH_P3 (c3), persona 4.07, design 4.4. All picks rows done. NEXT: Dec 17 sweep + /this-week/ (first run after 06:00 ET); G18 New Year + Jan re-price from Dec 18; A5 answer.
 - 12-17 03Z run (Dec 16 ET) deploy safety (85451aba, tools only, no page changed): see the Dec 18-19 line above. Integrity PASS_WITH_P3 -> PASS; persona/design not needed. NEXT: Dec 17 sweep + /this-week/ (first run after 06:00 ET); picks row 1 (LEGOLAND passes) from Dec 17; G18 New Year + Jan re-price from Dec 18; A5 answer.
 - 12-17 02Z run (Dec 16 ET) G16 (live 6923c061): home page rebuilt from tools/page-generation/home-page.mjs (also in the daily refresh): city chips, one card per city with the lowest 2-night hotel total for 4 across our hotel and rooms pages ($276 Boston to $2,370 PV), top deal, Christmas block to Jan 3; Black Friday links gone from home and /deals/. Integrity PASS_WITH_P3 (c2), persona 3.75, design 4.0/4.0. NEXT: G18 re-price by Dec 18; A5 answer; picks row 1 from Dec 17.
-- 12-17 01Z run (Dec 16 ET) G16 (live 680a2b72): /this-week/ no longer promotes Black Friday (promote_until in black-friday.json, Dec 7), links Boston's guide; NYC Christmas answer box 5 -> 4 bullets (design P2 closed). Integrity PASS_WITH_P3 (c3), persona 3.75/4.17, design 4.0/4.0. Both trend flags closed. NEXT: the home page release (QUEUE G16, live-site defect); G18 re-price and Dec 18-19 ski openings from Dec 18; A5 answer; picks row 1 from Dec 17.
