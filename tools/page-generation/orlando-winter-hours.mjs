@@ -56,9 +56,9 @@ export function renderOrlandoHolidayHours(today = buildDay()) {
       ["2027-01-01", ["New Year's Day:", "pick the Science Center (10 to 5) or Crayola (10 to 6)."]]
     ], today),
     rows: orlandoHolidayVenues(today),
-    notConfirmed: "holiday hours at Fun Spot, the Mennello Museum, Boggy Creek airboats and the Lake Eola swan boats. Call or check their calendars first.",
-    read: "The places' own pages and ICON Park's, read Dec 11 to 17, 2026.",
-    sources,
+    notConfirmed: "holiday hours at Fun Spot, the Mennello Museum and Boggy Creek airboats. Call or check their calendars first.",
+    read: "Mostly the places' own pages, read Dec 11 to 17, 2026.",
+    sources: today <= "2026-12-31" ? [...sources, ["The Community Paper: Science Center New Year's Eve party", "https://www.yourcommunitypaper.com/articles/tis-the-season-at-orlando-science-center/", "Dec 16"]] : sources,
     detail: "Hours can change, so check the day before. Crayola's hours page lists its dates with no year; they match this year's weekdays. Jan 2 and 3 are its usual weekend hours."
-  });
+  }).replace(/(\d) (am|pm)\b/g, "$1\u00a0$2").replace(">What's open Dec 24 and 25<", ">What's open Dec\u00a024\u00a0and\u00a025<");
 }
