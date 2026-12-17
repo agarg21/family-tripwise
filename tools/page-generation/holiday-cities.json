@@ -20,7 +20,17 @@
             "holiday-wonderland",
             "parade-of-lights"
           ],
-          "why": "Snow and Santa Friday or Saturday ({cost:holiday-wonderland}), then the free boat parade Sun Dec 20 from 5:30 p.m.; it takes about an hour to pass.",
+          "why": [
+            {
+              "text": "Snow and Santa Friday or Saturday ({cost:holiday-wonderland}), then the free boat parade Sun Dec 20: it leaves Shelter Island at 5:30 p.m. and reaches downtown later.",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "Tonight's boat parade is free: it leaves Shelter Island at 5:30 p.m. and reaches downtown later. Snow and Santa run nightly to Dec 23, {cost:holiday-wonderland}.",
+              "from": "2026-12-20",
+              "until": "2026-12-20"
+            }
+          ],
           "from": "2026-12-17",
           "until": "2026-12-20"
         },
@@ -28,18 +38,15 @@
           "label": "Dec 26 to 30",
           "ids": [
             "jungle-bells",
-            "del-lightshow",
-            "holiday-bowl-parade",
-            "rady-ice-rink"
+            "holiday-bowl-parade"
           ],
           "partial": true,
           "why": [
-            "Zoo lights ({cost:jungle-bells}) or the Del's free 10-minute show, both nightly.",
+            "Zoo lights nightly, {cost:jungle-bells}; or {link:del-lightshow|the Del's free 10-minute show}, parking extra.",
             {
-              "text": "Mon Dec 28 at 8 a.m.: free street parade with giant balloons.",
+              "text": "Mon Dec 28 at 8 a.m.: a free street parade with giant balloons.",
               "until": "2026-12-28"
-            },
-            "At the rink ({cost:rady-ice-rink@2026-12-26}, skates included) kids must walk on their own and fit the skates; under 8 needs a skating adult."
+            }
           ],
           "until": "2026-12-30"
         },
@@ -1657,7 +1664,7 @@
             "lake-eola",
             "winter-garden-holidays"
           ],
-          "why": "Free both: train, snow and Santa at Lake Eola from 5:30 p.m., or the Winter Garden light show from 6 to 9 p.m., Friday to Sunday.",
+          "why": "Both free, Friday to Sunday: a train from 5:30 p.m., snow from 6 and Santa at Lake Eola, or the Winter Garden light show from 6 to 9 p.m.",
           "from": "2026-12-17",
           "until": "2026-12-20"
         },
@@ -10162,8 +10169,28 @@
             "cta-holiday-train",
             "zoolights"
           ],
-          "why": "The decorated 'L' train, just the fare: Purple Line Dec 18 and 19, Red Line Dec 19, with Santa photos Sat Dec 19. ZooLights any night, {cost:zoolights} bought ahead.",
+          "why": [
+            {
+              "text": "The decorated 'L' train, just the fare: Purple Line Dec 18 and 19, Red Line Dec 19, with Santa photos Sat Dec 19. Check CTA for times.",
+              "until": "2026-12-18"
+            },
+            {
+              "text": "The decorated 'L' train, just the fare: Purple and Red Lines today, with Santa photos. Check CTA for times.",
+              "from": "2026-12-19",
+              "until": "2026-12-19"
+            },
+            "ZooLights any night, {cost:zoolights} bought ahead."
+          ],
           "from": "2026-12-17",
+          "until": "2026-12-19"
+        },
+        {
+          "label": "Sunday, Dec 20",
+          "ids": [
+            "zoolights"
+          ],
+          "why": "Lights from 4:30 p.m., with Santa; {cost:zoolights} bought ahead.",
+          "from": "2026-12-20",
           "until": "2026-12-20"
         },
         {

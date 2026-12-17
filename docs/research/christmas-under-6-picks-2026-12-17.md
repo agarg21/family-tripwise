@@ -18,6 +18,6 @@ Conflict kept on the card: Navy Pier, the building, listed 11 a.m. to 5 p.m. for
 | Chicago, to Dec 23 | ZooLights, about $28 to $48 for 4 bought ahead | zoo page read Dec 15; closed Dec 24 and 25 |
 | Chicago, Dec 24 and Dec 26 to Jan 3 | Chicago Children's Museum, about $84 to $100 for 4 | admission read Dec 15, hours today |
 
-Estimates for 2 adults and kids 4 and 8. Chicago Dec 26 to 30 sum: $84 + $28 = $112 (Illinois ID, cheapest zoo tickets) to $100 + $48 = $148. San Diego rink from Dec 21: 2 x $30 + 2 x $20 = $100. Picks are editorial choices from published details, not visits.
+Estimates for 2 adults and kids 4 and 8. Chicago Dec 26 to 30 sum: $84 + $28 = $112 (Illinois ID, cheapest zoo tickets) to $100 + $48 = $148. Picks are editorial choices from published details, not visits.
 
 On Christmas Day the answer box leads with the Christmas Day line and the day card carries the pick. Weekend lines (Dec 18 to 20) reuse dated card facts; nothing new was read for them.
