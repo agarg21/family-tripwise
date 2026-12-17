@@ -480,13 +480,23 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const cp = city.cards_photo && events.length ? imageLock[city.cards_photo.slug] : null;
   const cardsPhoto = cp ? `        <figure class="hero-photo holiday-cards-photo"><img src="../${e(cp.path)}" style="object-position:${e(city.cards_photo.position)}" alt="${e(city.cards_photo.alt)}" width="${cp.width}" height="${cp.height}" loading="lazy" decoding="async">
           <figcaption>${e(city.cards_photo.caption)} ${photoCredit(cp)}</figcaption></figure>\n` : "";
-  const body = `    <main id="main" class="holiday-page">
+  // Photo beside the h1 from 1024px (design P2, 12-17; same pattern as the pass-brand pages): the wide strip cropped the photos hard
+  // and left the top's right half empty. Below 1024px CSS shows the banner under the answer box instead, so each width shows it once.
+  const heroImg = (position, loading) => `<img src="../${e(img.path)}"${position ? ` style="object-position:${e(position)}"` : ""} alt="${e(city.hero_alt)}" width="${img.width}" height="${img.height}" loading="${loading}"${loading === "eager" ? ' fetchpriority="high"' : ""} decoding="async">`;
+  const heroCaption = `<figcaption>${e(city.hero_place)} ${photoCredit(img)}</figcaption>`;
+  const besideSlot = "<!--holiday-hero-photo-->";
+  const body = `    <main id="main" class="holiday-page holiday-city brand-hero-beside">
       <section class="page-hero">
         <div class="container">
+          <div class="brand-hero-grid">
+          <div>
           <p class="eyebrow">${e(city.place)} · Christmas with kids</p>
           <h1>${h1}</h1>
           <p>${lead}</p>
           ${contributorCredit()}
+          </div>
+          ${besideSlot}
+          </div>
         </div>
       </section>
 ${events.length ? `      <section id="holiday-answer" class="container answer-box" aria-label="The short answer">
@@ -561,9 +571,13 @@ ${body}
 ${city.compact_cards ? `    <script src="../holiday-cards.js" defer></script>\n` : ""}  </body>
 </html>
 `;
-  const heroHtml = withLinkPreview(placeSitePageHero(html, path, `<img src="../${e(img.path)}"${city.hero_position ? ` style="object-position:${e(city.hero_position)}"` : ""} alt="${e(city.hero_alt)}" width="${img.width}" height="${img.height}" loading="eager" fetchpriority="high" decoding="async">
-          <figcaption>${e(city.hero_place)} ${photoCredit(img)}</figcaption>`));
-  return city.hero_narrow ? heroHtml.replace('<main id="main" class="holiday-page">', '<main id="main" class="holiday-page holiday-hero-narrow">') : heroHtml;
+  // The photo beside the h1 goes in last, so the link preview keeps the page's own card.
+  const heroHtml = withLinkPreview(placeSitePageHero(html, path, `${heroImg(city.hero_position, "lazy")}
+          ${heroCaption}`)).replace(besideSlot, () => `<figure class="licensed-photo brand-hero-photo">
+            ${heroImg(city.hero_beside_position ?? city.hero_position, "eager")}
+            ${heroCaption}
+          </figure>`);
+  return city.hero_narrow ? heroHtml.replace('class="holiday-page holiday-city ', 'class="holiday-page holiday-city holiday-hero-narrow ') : heroHtml;
 }
 
 export function writeHolidayCityPages(writeSite, today = easternDate()) {

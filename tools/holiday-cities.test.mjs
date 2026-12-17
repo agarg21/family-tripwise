@@ -805,7 +805,9 @@ test("San Diego: KPBS prices for the three shows with no official price are labe
 });
 
 test("Orlando: cards fold to one row each; two dated, credited holiday photos (design P2s, Dec 15)", () => {
-  const html = holidayCityPage("orlando", undefined, "2026-12-15");
+  // The desktop copy beside the h1 is the same photo as the banner (its own test below), so it is set aside here.
+  const onePerWidth = (page) => page.replace(/<figure class="licensed-photo brand-hero-photo">[\s\S]*?<\/figure>/, "");
+  const html = onePerWidth(holidayCityPage("orlando", undefined, "2026-12-15"));
   const articles = html.match(/<article id="[\s\S]*?<\/article>/g);
   assert.ok(articles.length >= 20);
   for (const a of articles) {
@@ -817,7 +819,7 @@ test("Orlando: cards fold to one row each; two dated, credited holiday photos (d
   assert.match(figures[1], /lake-eola-christmas-tree\.webp[\s\S]*December 2017, an older photo[\s\S]*Michael Rivera[\s\S]*CC BY-SA 4\.0/);
   assert.match(figures[0], /seneff-arts-plaza-christmas\.webp[\s\S]*January 2025[\s\S]*Farragutful[\s\S]*CC BY-SA 4\.0/);
   for (const d of ["2026-12-15", "2026-12-28", "2027-01-03", "2027-01-04"]) assert.match(holidayCityPage("orlando", undefined, d), /holiday-answer-figure">[\s\S]*?<small>estimate; /, `${d}: the cost keeps its estimate label`);
-  assert.equal((holidayCityPage("orlando", undefined, "2027-01-07").match(/<figure/g) ?? []).length, 1, "no outing-section photo once the season is over");
+  assert.equal((onePerWidth(holidayCityPage("orlando", undefined, "2027-01-07")).match(/<figure/g) ?? []).length, 1, "no outing-section photo once the season is over");
 });
 
 test("San Antonio SeaWorld sale price (read Nov 29, Cyber Monday, no end stated) shows to Nov 30 and hides after", () => {
@@ -1514,4 +1516,22 @@ test("New York's answer box folds the skating line into Free once it would pass 
   assert.match(box("2026-12-18"), /Hudson Yards<\/a> \(weekdays\);/);
   const words = box("2026-12-18").match(/<strong>Free:<\/strong>[\s\S]*?<\/li>/)[0].replace(/<[^>]+>/g, "").split(/\s+/).length;
   assert.ok(words <= 32, `${words} words`);
+});
+
+test("every city page shows its photo beside the h1 on desktop and once as the phone banner (design P2, 12-17)", () => {
+  const data = holidayCitiesData();
+  for (const slug of Object.keys(data.cities)) {
+    const html = holidayCityPage(slug, data, "2026-12-17");
+    assert.match(html, /<main id="main" class="holiday-page holiday-city (?:holiday-hero-narrow )?brand-hero-beside">/, slug);
+    assert.doesNotMatch(html, /holiday-hero-photo/, `${slug}: the photo slot is filled`);
+    const beside = html.match(/<figure class="licensed-photo brand-hero-photo">[\s\S]*?<\/figure>/g) ?? [];
+    const banner = html.match(/<section class="container media-section hero-photo-section">[\s\S]*?<\/section>/g) ?? [];
+    assert.equal(beside.length, 1, slug);
+    assert.equal(banner.length, 1, slug);
+    const part = (block, re) => block.match(re)?.[1];
+    for (const re of [/src="([^"]+)"/, /alt="([^"]+)"/, /<figcaption>([\s\S]*?)<\/figcaption>/]) {
+      assert.ok(part(beside[0], re), slug);
+      assert.equal(part(beside[0], re), part(banner[0], re), `${slug}: same photo, alt text and credit at every width`);
+    }
+  }
 });

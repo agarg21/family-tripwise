@@ -3147,6 +3147,11 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
 /* Open card: the cost block below repeats this price. */
 .holiday-card-compact details[open] > summary .holiday-outside-line { display: none; }
 .holiday-hero-narrow .licensed-photo figcaption a { font-weight: 400; }
+/* Design P2, 12-17: on desktop a list of 4 or more lines runs in two columns, so the right half of the page is not empty. */
+@media (min-width: 760px) {
+  .holiday-city .page-section > .holiday-picks:has(> li:nth-child(4)) { max-width: none; columns: 2; column-gap: var(--s-7); }
+  .holiday-city .page-section > .holiday-picks > li { break-inside: avoid; }
+}
 @media (min-width: 900px) {
   #holiday-answer { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: var(--s-6); align-items: start; }
   #holiday-answer .holiday-answer-figure { margin: 0; }

@@ -6,6 +6,7 @@
 //   node tools/indexability-check.mjs --verify-live   AFTER deploying: production must serve exactly what was built
 // Indexable = HTTP 200, no noindex in a robots/googlebot meta tag, a self-referencing canonical, and not blocked by robots.txt.
 // A URL that only leaves the sitemap (ended deals, OWNER D46 #5) is a warning, not an error: it stays live and indexable.
+import { fetchWithRetry } from "./production-fetch.mjs";
 import { existsSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -188,7 +189,7 @@ export function compareAfterDeploy(local, live) {
 async function fetchLive(path, bust) {
   const url = new URL(path, SITE_ORIGIN);
   if (bust) url.searchParams.set("v", bust); // GitHub Pages caches ~10 minutes; a query string gets a fresh copy
-  const res = await fetch(url, { redirect: "manual", cache: "no-store", headers: { "user-agent": "FamilyTripwiseDeployCheck/1.0" }, signal: AbortSignal.timeout(20_000) });
+  const res = await fetchWithRetry(url, () => ({ redirect: "manual", cache: "no-store", headers: { "user-agent": "FamilyTripwiseDeployCheck/1.0" }, signal: AbortSignal.timeout(20_000) }));
   return { status: res.status, html: res.status === 200 ? await res.text() : "" };
 }
 

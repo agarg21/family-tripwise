@@ -1,3 +1,4 @@
+import { fetchWithRetry } from "./production-fetch.mjs";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { basename, dirname, join, normalize, relative, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -94,7 +95,7 @@ function resolveLocalLink(fromFile, href) {
 async function checkProduction(urls) {
   for (const url of urls) {
     try {
-      const response = await fetch(url, { method: "HEAD", redirect: "manual" });
+      const response = await fetchWithRetry(url, { method: "HEAD", redirect: "manual" });
       if (response.status !== 200) {
         errors.push(`Production URL returned ${response.status}: ${url}`);
       }
