@@ -5,6 +5,15 @@ import { placeHeroPhoto } from "./hero-photos.mjs";
 import { addHolidayLink } from "./site-chrome.mjs";
 import { activityGlances, renderActivityGlance } from "./activity-glance.mjs";
 import { renderChicagoHolidayHours } from "./chicago-winter-hours.mjs";
+import { renderSanDiegoHolidayHours } from "./san-diego-winter-hours.mjs";
+
+const holidayHours = {
+  "things-to-do/chicago-with-kids.html": renderChicagoHolidayHours,
+  "family-itinerary/chicago-with-kids.html": renderChicagoHolidayHours,
+  "things-to-do/san-diego-with-kids.html": renderSanDiegoHolidayHours,
+  "things-to-do/san-diego-with-toddlers.html": renderSanDiegoHolidayHours,
+  "family-itinerary/san-diego-with-kids.html": renderSanDiegoHolidayHours
+};
 import { join } from "node:path";
 import { createFamilyHotelPages } from "./family-hotel-pages.mjs";
 
@@ -1216,12 +1225,19 @@ ${page.comparisonCostNote ? `        <p class="ds-cost-note"><strong>${esc(page.
       return activityGlances[path].beforePhoto ? `${box}\n${match}` : `${match}\n${box}`;
     });
   }
-  // Chicago holiday-week hours sit above the review note on both guides and leave after Jan 3 (chicago-winter-hours.mjs).
+  // Holiday-week hours sit above the review note and leave after Jan 3 (chicago-winter-hours.mjs, san-diego-winter-hours.mjs).
   html = html.replace(/      <!-- winter-hours:start -->[\s\S]*?<!-- winter-hours:end -->\n/, "");
-  if (["things-to-do/chicago-with-kids.html", "family-itinerary/chicago-with-kids.html"].includes(path)) {
+  // San Diego things to do: answer, photo, hours, then the review note (design system page top). Works from either order.
+  if (path === "things-to-do/san-diego-with-kids.html") {
+    const panel = html.match(/      <section class="container trust-panel" aria-label="Review status">[\s\S]*?<\/section>\n/)?.[0];
+    const media = /      <section class="container media-section">[\s\S]*?<\/section>\n/;
+    if (!panel || !media.test(html)) throw new Error(`Expected a review note and photo on ${path}`);
+    html = html.replace(panel, "").replace(media, (match) => `${match}${panel}`);
+  }
+  if (holidayHours[path]) {
     const note = /      <section class="container trust-panel" aria-label="Review status">/;
     if (!note.test(html)) throw new Error(`Expected a review note before the holiday hours on ${path}`);
-    html = html.replace(note, (match) => `${renderChicagoHolidayHours()}${match}`);
+    html = html.replace(note, (match) => `${holidayHours[path]()}${match}`);
   }
   // The sitewide schema tag stays last in <body> after insertSchema() (site-schema.mjs).
   writeFileSync(full, withSiteSchema(selfHostImages(addHolidayLink(html, path), path), path));

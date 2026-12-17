@@ -3718,3 +3718,7 @@ main:has(#las-vegas-itinerary-answer) #las-vegas-itinerary-answer .plan-basis + 
 .holiday-hours .holiday-read { font-size: var(--t-sm); color: var(--c-ink-muted); }
 .holiday-hours summary { padding: var(--s-2) 0; cursor: pointer; color: var(--c-teal-700); font-weight: 700; }
 .holiday-hours details li { margin: 0; padding: var(--s-1) 0; }
+.holiday-hours .holiday-hours-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--s-3); }
+.holiday-hours-row > span { grid-column: 1 / -1; }
+.media-section:has(.intrinsic-photo) + .trust-panel { margin-top: var(--s-4); }
+.page-hero + .media-section:has(.intrinsic-photo) { margin-top: var(--s-4); }

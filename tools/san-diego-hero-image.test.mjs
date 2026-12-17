@@ -13,7 +13,7 @@ const targetPaths = [
   // The San Diego itinerary moved to Mission Bay (D23 4e), then Balboa Park (Q21, 2026-11-08; asserted below).
   // Where to stay moved to Downtown seen from Coronado (Q21, 2026-11-08; asserted below).
 ];
-const expectedImage = /<img src="\.\.\/images\/san-diego-zoo\.webp" alt="A red panda at the San Diego Zoo\." width="1600" height="1066" class="intrinsic-photo" loading="eager" fetchpriority="high" decoding="async">/;
+const expectedImage = /<img src="\.\.\/images\/san-diego-zoo\.webp"(?: style="object-position:50% 35%")? alt="A red panda at the San Diego Zoo\." width="1600" height="1066" class="intrinsic-photo" loading="eager" fetchpriority="high" decoding="async">/;
 
 // Q21 step 3 (2026-11-08): the itinerary shows Balboa Park (its one-day plan ends there), not the shared Mission Bay photo.
 test("the San Diego itinerary shows the credited Balboa Park photo once", () => {

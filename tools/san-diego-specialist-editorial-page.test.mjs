@@ -88,7 +88,8 @@ test("editorial compression preserves useful detail without returning to page bl
   const visibleWordCounts = Object.fromEntries(
     Object.entries(pages).map(([name, html]) => [
       name,
-      html.replace(/<script[\s\S]*?<\/script>/g, " ").replace(/<header class="site-header">[\s\S]*?<\/header>/, " ").replace(/<footer class="site-footer">[\s\S]*?<\/footer>/, " ").replace(/<[^>]+>/g, " ").trim().split(/\s+/).length
+      // The holiday-hours box leaves after Jan 3, 2027, so it doesn't count toward the page's lasting length.
+      html.replace(/<!-- winter-hours:start -->[\s\S]*?<!-- winter-hours:end -->/, " ").replace(/<script[\s\S]*?<\/script>/g, " ").replace(/<header class="site-header">[\s\S]*?<\/header>/, " ").replace(/<footer class="site-footer">[\s\S]*?<\/footer>/, " ").replace(/<[^>]+>/g, " ").trim().split(/\s+/).length
     ])
   );
 

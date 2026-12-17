@@ -1,9 +1,11 @@
 import { readFileSync } from "node:fs";
 import { garfieldView } from "../garfield-admission.mjs";
 import { chicagoHolidayWording } from "./chicago-winter-hours.mjs";
+import { sanDiegoHolidayWording } from "./san-diego-winter-hours.mjs";
 
 const garfieldAdmission = garfieldView();
 const chicagoHoliday = chicagoHolidayWording();
+const sanDiegoHoliday = sanDiegoHolidayWording();
 const nycTeenAdultRules = "SUMMIT: under 16 must stay with an adult the whole visit. Tenement Museum: ages 14 and under need an adult. SPYGAMES: under 13 play with an adult, and under 18 need an adult to sign the waiver. Edge: under 12 need an adult with a ticket.";
 
 const teenAccess = JSON.parse(readFileSync(new URL("../../docs/research/las-vegas-teen-access-2026-10-09.json", import.meta.url), "utf8"));
@@ -16,7 +18,8 @@ export const activityPages = {
       "Plan things to do in San Diego with kids by age, stroller difficulty, rainy-day backup, nap-friendliness, parking, timing, and nearby pairings.",
     city: "San Diego",
     baseReplacements: [
-      ["<p><strong>Last updated:</strong> July 28, 2026</p>", "<p><strong>Ticket prices checked:</strong> December 4, 2026 (zoo and Safari Park December 1; SeaWorld November 15)<br><strong>Venue facts checked:</strong> November 15, 2026</p>"],
+      ["<p><strong>Last updated:</strong> July 28, 2026</p>", "<p><strong>Ticket prices checked:</strong> December 4, 2026 (zoo and Safari Park December 1; SeaWorld November 15)<br><strong>Venue facts checked:</strong> November 15, 2026 (Children's Museum December 17)</p>"],
+      ["<img src=\"../images/san-diego-zoo.webp\" alt=\"A red panda at the San Diego Zoo.\"", "<img src=\"../images/san-diego-zoo.webp\" style=\"object-position:50% 35%\" alt=\"A red panda at the San Diego Zoo.\""],
       ["<p>Build around beach mornings, the zoo, Balboa Park, La Jolla, and realistic driving windows between naps, meals, and pool time.</p>", "<p>Family of 4 (2 adults, kids 4 and 8), tickets only, parking usually extra: beaches free · Birch Aquarium ≈ $130 online · Zoo ≈ $272-292. <a href=\"#san-diego-logistics-index-title\">All 12 costs</a></p>"]
     ],
     quick: [
@@ -219,7 +222,7 @@ export const activityPages = {
         priceDetail: "Single-Day Ticket from $59.99 a person online (ages 3+), cheapest dates; parking, tax and service fees extra",
         priceChecked: "2026-11-15",
         priceUrl: "https://seaworld.com/san-diego/tickets/special-offers/",
-        currentCheck: "Christmas Celebration daily through Jan 3, 2027; check dated hours, ride closures and height rules",
+        currentCheck: "Check dated hours, ride closures and height rules",
         weatherRole: "Mostly outdoor day with limited indoor backup",
         transportPrompt: "Check parking and use the official map or app for the day.",
         evidenceNote: "Official venue facts; Family Tripwise planning estimates",
@@ -270,10 +273,10 @@ export const activityPages = {
         timeEstimate: "2-3 hours",
         costEstimate: "Mid paid",
         familyCost: "≈ $90",
-        priceDetail: "$25 adults 18+, $20 children 1+, under 1 free; closed Tuesdays",
+        priceDetail: `$25 adults 18+, $20 children 1+, under 1 free; ${sanDiegoHoliday.museum}`,
         priceChecked: "2026-12-04",
         priceUrl: "https://thinkplaycreate.org/visit/",
-        currentCheck: "Open 9 a.m. to 4 p.m., closed Tuesdays; check the calendar",
+        currentCheck: "Open 9 a.m. to 4 p.m.; check the calendar for closed days",
         weatherRole: "Strong weather backup",
         transportPrompt: "Museum garage $20 a car, open until 4:15 p.m., or transit.",
         evidenceNote: "Official venue facts; Family Tripwise planning estimates",
@@ -1242,14 +1245,14 @@ export const activityPages = {
     quick: [
       ["Easiest morning", "Mission Bay", "Sand and water at one bayfront spot, then leave before lunch."],
       ["Best animal stop", "San Diego Zoo bus tour", "Use the bus and a few zones, not the whole zoo."],
-      ["Best rainy-day option", "The New Children's Museum or Birch Aquarium", "Hands-on and indoor Downtown (closed Tuesdays), or small and easy to shorten in La Jolla."],
+      ["Best rainy-day option", "The New Children's Museum or Birch Aquarium", `Hands-on and indoor Downtown (${sanDiegoHoliday.museum}), or small and easy to shorten in La Jolla.`],
       ["Best if you only have one day", "Zoo bus tour, then a hotel nap", "The biggest toddler payoff, with the afternoon kept free for rest and the pool."]
     ],
     rows: [
       ["Mission Bay", "Free\nNo ticket; check parking", "0-4", "2-3 hrs", "Mixed", "No", "Yes", "Mission Bay"],
       ["San Diego Zoo bus tour", "≈ $292\n$78 ages 12+, $68 ages 3-11; from ≈ $272 on select online Value Days. Check the bus is included", "2-4", "2-4 hrs", "Moderate: steep grades", "No", "Mostly", "Balboa Park"],
       ["Birch Aquarium", "≈ $130 online\n$34.95 ages 13+, $29.95 ages 3-12; walk-up ≈ $150; limited free 3-hour parking", "1-5", "90 min", "Good", "Partial", "Yes", "La Jolla"],
-      ["The New Children's Museum", "≈ $90\n$25 adults, $20 kids 1+; under 1 free. Closed Tuesdays", "1-5", "2-3 hrs", "Good", "Yes", "Yes, in a morning", "Downtown"],
+      ["The New Children's Museum", `≈ $90\n$25 adults, $20 kids 1+; under 1 free. ${sanDiegoHoliday.museum.replace("closed", "Closed")}`, "1-5", "2-3 hrs", "Good", "Yes", "Yes, in a morning", "Downtown"],
       ["Balboa Park playground / gardens", "Free park\nCheck any garden fee. Fleet Science Center ≈ $110 ($29.95 ages 13+, $24.95 ages 3-12)", "1-5", "60-90 min", "Good", "Partial", "Yes", "Balboa Park"],
       ["Coronado beach walk", "No ticket found\nPublic beach; ferry from ≈ $72 round trip ($9 a person one way)", "2-5", "1-2 hrs", "Mixed", "No", "Mostly", "Coronado"]
     ],
@@ -1265,13 +1268,13 @@ export const activityPages = {
       ["Mission Bay", "Toddlers get open-ended sand and water play without a fixed attraction schedule.", "Best for babies through preschoolers when adults verify the exact bayfront spot.", "Gear load, sun, water conditions, and sandy stroller frustration.", "Arrive early, keep the session short, and leave before lunch pressure builds.", "Use your hotel or beach facilities as the bathroom plan.", "Check beach status, parking and shade.", "A nap and pool rather than another major attraction."],
       ["San Diego Zoo bus tour", "Toddlers get animal payoff without walking every path.", "Best for toddlers who can handle a bus ride and short viewing stops.", "The zoo is too big if adults chase completion.", "Start with the bus tour, then choose one animal zone.", "Food/restrooms are inside, but do not wait until urgent.", "Buy ahead in busy periods.", "A playground or hotel reset."],
       ["Birch Aquarium", "Toddlers like the tanks and manageable size.", "Best for toddlers and preschoolers.", "It may be over quickly, which is fine if planned as a short stop.", "Plan on about 90 minutes.", "Verify food/restroom setup for the day.", "Check ticket windows.", "La Jolla Shores, not a long Cove hike."],
-      ["The New Children's Museum", "Hands-on installations give younger children an indoor stop Downtown.", "Best for toddlers through early elementary kids.", "Weekly hours or event closures can change; closed Tuesdays when read December 4.", "Use it for a morning, then leave for lunch and a nap.", "Plan lunch nearby and check restrooms and stroller rules on arrival.", "Check hours and closures.", "A hotel nap rather than another attraction."],
+      ["The New Children's Museum", "Hands-on installations give younger children an indoor stop Downtown.", "Best for toddlers through early elementary kids.", `The museum is ${sanDiegoHoliday.museum} (read December 17, 2026).`, "Use it for a morning, then leave for lunch and a nap.", "Plan lunch nearby and check restrooms and stroller rules on arrival.", "Check hours and closures.", "A hotel nap rather than another attraction."],
       ["Balboa Park playground / gardens", "Toddlers get movement without a full paid attraction.", "Best for toddlers who need a reset.", "The park can sprawl if you wander without a plan.", "Choose one playground/garden area and stop.", "Check restrooms nearby.", "No booking.", "The zoo bus tour or one short museum."],
       ["Coronado beach walk", "Toddlers like the simpler beach-town pace.", "Best for older toddlers and preschoolers.", "Bridge/ferry logistics can add friction.", "Use it when you want a calmer half day.", "Plan snacks and bathrooms before beach time.", "Check ferry timing (no child fare shown when read) or parking if driving.", "An early dinner or ferry ride."]
     ],
     plans: {
       "1-day plan": "Zoo bus tour early, one animal zone, hotel nap, then the pool.",
-      "3-day plan": "Day 1: Mission Bay morning, nap, pool.\nDay 2: zoo bus tour and one animal zone, nap.\nDay 3: The New Children's Museum (not Tuesdays) or Birch Aquarium, nap.\nTickets ≈ $382 with the museum, ≈ $422 with Birch instead of the museum.",
+      "3-day plan": `Day 1: Mission Bay morning, nap, pool.\nDay 2: zoo bus tour and one animal zone, nap.\nDay 3: The New Children's Museum (${sanDiegoHoliday.museum}) or Birch Aquarium, nap.\nTickets ≈ $382 with the museum, ≈ $422 with Birch instead of the museum.`,
       "Rainy-day plan": "The New Children's Museum or Birch Aquarium, short meal, hotel reset. Add one Balboa Park museum only if your toddler still has capacity."
     },
     faqs: [
@@ -2573,7 +2576,7 @@ export const itineraryPages = {
     baseReplacements: [
       ["<h1>San Diego itinerary with kids</h1>", "<h1>San Diego Itinerary With Kids: Realistic 1, 2 and 3 Day Plans</h1>"],
       ["<p>Choose a realistic one-, two-, or three-day route, then adjust the rest windows and optional stops for toddlers, teens, or rain.</p>", "<p>Three realistic plans for kids 4 and 8: one part of town a day, with a break built in. Swap stops for age, weather and your hotel.</p>"],
-      ["<p><strong>Last updated:</strong> July 20, 2026</p>", "<p><strong>Prices checked:</strong> December 4, 2026 (zoo Dec 1; SeaWorld Nov 15). Zoo hours Dec 3; zoo and Balboa Park parking Nov 3; beach pages and Balboa Park FAQ Dec 8.</p>"],
+      ["<p><strong>Last updated:</strong> July 20, 2026</p>", "<p><strong>Prices checked:</strong> December 4, 2026 (zoo Dec 1; SeaWorld Nov 15; Children's Museum Dec 17). Zoo hours Dec 16; zoo and Balboa Park parking Nov 3; beach pages and Balboa Park FAQ Dec 8.</p>"],
       ["<p><strong>Source note:</strong> Official venue links are below. Age, duration, access, nap, and route labels are Family Tripwise planning estimates; confirm current conditions before the trip.</p>", "<p>These plans are our suggestions. Prices and hours come from official pages; age fit and time are our estimates.</p>"],
       ["<img src=\"../images/san-diego-zoo.webp\" alt=\"A red panda at the San Diego Zoo.\" width=\"1600\" height=\"1066\" class=\"intrinsic-photo\" loading=\"eager\" fetchpriority=\"high\" decoding=\"async\">", "<img src=\"../images/san-diego-balboa-park-botanical-building-2026.webp\" style=\"object-position:50% 62%\" width=\"1440\" height=\"864\" loading=\"eager\" fetchpriority=\"high\" decoding=\"async\" alt=\"The Botanical Building in Balboa Park behind its long lily pond, with palm trees, a partly cloudy sky and the building reflected in the water.\">"],
       ["<figcaption>Photo: Lance Anderson, Wikimedia Commons, CC0. <a href=\"https://commons.wikimedia.org/wiki/File:San_Diego_Zoo,_San_Diego,_United_States_(Unsplash_QZwf5yNopUo).jpg\">License and source</a>.</figcaption>", "<figcaption>Balboa Park's Botanical Building and lily pond, April 2026. A walk in the park can end the one-day plan. Photo: Christian David via <a href=\"https://commons.wikimedia.org/wiki/File:Lily_pond_and_Botanical_Building_among_palms,_Balboa_Park,_San_Diego,_California.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Resized and cropped.</figcaption>"]
@@ -2609,7 +2612,7 @@ export const itineraryPages = {
         youngLabel: "Spending less",
         olderLabel: "Other ages",
         young: "Mission Bay, La Jolla Cove and Balboa Park's outdoor space have no entry ticket, so 2 days can be $0 in tickets. On the zoo's online Value Days, the zoo is ≈ $272 instead of $292.",
-        older: "Younger kids: The New Children's Museum is ≈ $90 for 2 adults and 2 kids ages 1 and up (closed Tuesdays). From age 12, the zoo charges the adult price, so two adults and two kids 12 and up pay ≈ $312.",
+        older: `Younger kids: The New Children's Museum is ≈ $90 for 2 adults and 2 kids ages 1 and up (${sanDiegoHoliday.museum}). From age 12, the zoo charges the adult price, so two adults and two kids 12 and up pay ≈ $312.`,
         hotels: ["Compare hotel prices", "../where-to-stay/san-diego-family-hotels.html"],
         catch: "Zoo parking is $16 a car, and parts of the zoo have steep grades. See the zoo's ticket page for whether the bus tour is included.",
         basis: "Estimate from official prices read Dec 4, 2026 (zoo Dec 1; Birch online). Hotel, food, parking, tax and fees extra."
@@ -2619,16 +2622,16 @@ export const itineraryPages = {
       clusterEyebrow: "Next steps",
       collapseFacts: true,
       factsTitle: "Official prices and hours we used",
-      factsNote: "As published on each venue's own pages. Prices read December 4, 2026 (zoo December 1; SeaWorld November 15); zoo hours read December 3, 2026; zoo and Balboa Park parking read November 3, 2026. Confirm hours and prices for your exact date.",
+      factsNote: "As published on each venue's own pages. Prices read December 4, 2026 (zoo December 1; SeaWorld November 15); zoo hours read December 16, 2026; zoo and Balboa Park parking read November 3, 2026. Confirm hours and prices for your exact date.",
       facts: [
         { label: "San Diego Zoo prices", text: "1-Day Pass any day: $78 ages 12 and up, $68 ages 3 to 11. Online Value Days on select dates: $73 and $63. For kids 4 and 8, ≈ $292 for four, or ≈ $272 on Value Days.", checked: "December 1, 2026", source: "https://zoo.sandiegozoo.org/tickets", sourceLabel: "San Diego Zoo tickets" },
-        { label: "San Diego Zoo hours and access", text: "The zoo's page shows 9 a.m. to 5 p.m. for December 2 to 17, 2026. For other dates, check the hours for your day. Parts of the zoo have steep grades. Rapid 215 and Route 7 stop at the zoo.", checked: "December 3, 2026", source: "https://zoo.sandiegozoo.org/plan-your-visit", sourceLabel: "San Diego Zoo plan your visit" },
+        { label: "San Diego Zoo hours and access", text: `${sanDiegoHoliday.zoo} Parts of the zoo have steep grades. Rapid 215 and Route 7 stop at the zoo.`, checked: "December 16, 2026", source: "https://zoo.sandiegozoo.org/plan-your-visit", sourceLabel: "San Diego Zoo plan your visit" },
         { label: "San Diego Zoo parking", text: "$16 a car per day; same-day re-entry doesn't need a second payment. Add $0.55 if you pay by text or QR. City of San Diego residents pay $8 with advance registration.", checked: "November 3, 2026", source: "https://zoo.sandiegozoo.org/parking", sourceLabel: "San Diego Zoo parking" },
         { label: "Balboa Park parking", text: "Non-resident rates through 2026: Level 1 lots $10 for up to 4 hours or $16 a day; Level 2 lots $10 a day; Lower Inspiration Point first 3 hours free, then $10 for the day; a free tram runs from Inspiration Point, 8 a.m. to 8 p.m. The park's page says paid parking ends January 1, 2027. The zoo lists its own parking price: $16 a car.", checked: "November 3, 2026", source: "https://balboapark.org/plan-your-visit/parking/", sourceLabel: "Balboa Park parking" },
         { label: "Birch Aquarium", text: "Online $34.95 ages 13 and up, $29.95 ages 3 to 12; at the door $39.95 and $34.95. Some dates are cheaper online. 3 hours of free parking, limited spaces. For kids 4 and 8, ≈ $130 online.", checked: "December 4, 2026", source: "https://aquarium.ucsd.edu/plan-your-visit", sourceLabel: "Birch Aquarium plan your visit" },
         { label: "Mission Bay", text: "No entry fee listed. Eight designated swimming areas, playgrounds, restrooms and showers. Parking, food and rentals aren't priced here. Check beach and bay status for your exact stop.", checked: "December 8, 2026", source: "https://www.sandiego.gov/park-and-recreation/parks/regional/missionbay", sourceLabel: "City of San Diego Mission Bay" },
         { label: "La Jolla Cove", text: "No entry fee listed. Permanent lifeguard station, restrooms and showers; don't approach or touch the seals. Parking and food aren't priced here. Check current beach and water status.", checked: "December 8, 2026", source: "https://www.sandiego.gov/lifeguards/beaches/cove", sourceLabel: "City of San Diego La Jolla Cove" },
-        { label: "The New Children's Museum", text: "$25 adults 18 and up, $20 children 1 and up, under 1 free. 9 a.m. to 4 p.m.; closed Tuesdays.", checked: "December 4, 2026", source: "https://thinkplaycreate.org/visit/", sourceLabel: "The New Children's Museum visit page" },
+        { label: "The New Children's Museum", text: `$25 adults 18 and up, $20 children 1 and up, under 1 free. 9 a.m. to 4 p.m.; ${sanDiegoHoliday.museum}.`, checked: "December 17, 2026", source: "https://thinkplaycreate.org/visit/", sourceLabel: "The New Children's Museum visit page" },
         { label: "Fleet Science Center", text: "$29.95 ages 13 and up, $24.95 ages 3 to 12, 2 and under free; one dome film included. Daily 10 a.m. to 5 p.m. For kids 4 and 8, ≈ $110.", checked: "December 4, 2026", source: "https://www.fleetscience.org/hours-admission", sourceLabel: "Fleet Science Center hours and admission" },
         { label: "SeaWorld San Diego", text: "Single-Day Ticket online from $59.99 a person (ages 3 and up) on the cheapest dates; parking, tax and service fees extra. Four people from ≈ $240.", checked: "November 15, 2026", source: "https://seaworld.com/san-diego/tickets/special-offers/", sourceLabel: "SeaWorld San Diego offers" },
         { label: "LEGOLAND California", text: "1-day ticket from $69 a person online, with no child price listed; parking extra. Four people from ≈ $276. In Carlsbad, so treat it as its own day.", checked: "December 4, 2026", source: "https://california-support.legoland.com/hc/en-us/articles/27043331841693-How-much-is-an-admission-ticket-to-LEGOLAND-California", sourceLabel: "LEGOLAND California admission" },
@@ -2672,7 +2675,7 @@ export const itineraryPages = {
     pivots: [
       ["Younger child, nap or stroller", "One short morning stop and the protected nap", "Mission Bay, The New Children's Museum or Birch in place of a full zoo day", "The zoo's steep grades; whether the bus tour is included; La Jolla Cove's stairs (our activity guide flags them)", "Toddler guide, zoo map, meal and bathroom plan"],
       ["Teen or mixed ages", "One stop an older kid picks", "La Jolla scenery, the Coronado ferry or a food stop", "Parking still matters; fewer playground breaks", "Teen guide, ticket, parking"],
-      ["Rain", "One indoor stop and a nearby meal", "Fleet Science Center, The New Children's Museum or Birch", "The zoo and beaches are mostly outdoors; Birch has an outdoor terrace", "Forecast, venue hours, and that the museum isn't on a Tuesday"],
+      ["Rain", "One indoor stop and a nearby meal", "Fleet Science Center, The New Children's Museum or Birch", "The zoo and beaches are mostly outdoors; Birch has an outdoor terrace", `Forecast, venue hours, and the Children's Museum's closed days (${sanDiegoHoliday.museum})`],
       ["Budget trip", "One paid stop plus free time", "Mission Bay, La Jolla Cove or Balboa Park's outdoor space", "Parking, food and rentals still cost money; our activity guide flags stairs and uneven paths at La Jolla Cove", "Parking at your stop, beach and bay status"],
       ["A big theme-park day", "One park in place of the zoo", "SeaWorld (from ≈ $240) or LEGOLAND (from ≈ $276) at their lowest online prices", "A full day each, so don't add one to the zoo", "Ticket price for your date, drive, parking, height rules"],
       ["Arrival, departure or hotel location", "Keep the first and last parts of the trip near your hotel", "Move the farthest stop to the full day with the easiest way back", "Luggage, check-in time and the drive across town", "Exact address, parking and your route"]
@@ -2689,7 +2692,7 @@ export const itineraryPages = {
       ["What should families skip on a short San Diego trip?", "Avoid stacking the zoo, La Jolla, Coronado and Mission Bay into one day. Parking, hills and drive time can take over the day."],
       ["What is the easiest rainy-day San Diego itinerary with kids?", "Use Birch Aquarium or a Balboa Park museum as the main stop, keep meals nearby, and save the beach or zoo for the best weather."]
     ],
-    sourcesIntro: "Ticket prices read December 4, 2026 (zoo December 1; SeaWorld November 15); zoo hours read December 3, 2026; zoo and Balboa Park parking read November 3, 2026; Mission Bay, La Jolla Cove and Balboa Park FAQ pages checked December 8, 2026. Recheck hours, tickets, weather, parking and exact routes for your dates.",
+    sourcesIntro: "Ticket prices read December 4, 2026 (zoo December 1; SeaWorld November 15); zoo hours read December 16, 2026; zoo and Balboa Park parking read November 3, 2026; Mission Bay, La Jolla Cove and Balboa Park FAQ pages checked December 8, 2026. Recheck hours, tickets, weather, parking and exact routes for your dates.",
     sources: [
       ["San Diego Zoo tickets", "https://zoo.sandiegozoo.org/tickets"],
       ["San Diego Zoo plan your visit", "https://zoo.sandiegozoo.org/plan-your-visit"],

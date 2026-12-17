@@ -1121,7 +1121,7 @@
       "source_urls": [
         "https://seaworld.com/san-diego/park-info/"
       ],
-      "retained_value": "Christmas Celebration daily through Jan 3, 2027; check dated hours, ride closures and height rules",
+      "retained_value": "Check dated hours, ride closures and height rules",
       "limitation": "Check required, not confirmation of hours, admission, age/height, closures or accessibility.",
       "next_step": "Reconcile only the named family-task requirement from current sources; retain estimates/prompts and unknowns, no automatic public change."
     },
@@ -1193,7 +1193,7 @@
       "source_urls": [
         "https://thinkplaycreate.org/visit/"
       ],
-      "retained_value": "Open 9 a.m. to 4 p.m., closed Tuesdays; check the calendar",
+      "retained_value": "Open 9 a.m. to 4 p.m.; check the calendar for closed days",
       "limitation": "Check required, not confirmation of hours, admission, age/height, closures or accessibility.",
       "next_step": "Reconcile only the named family-task requirement from current sources; retain estimates/prompts and unknowns, no automatic public change."
     },
