@@ -7583,8 +7583,7 @@
         "by_day_note": "Also free then: the Vessel light show at Hudson Yards, listed daily to Jan 7, every 30 minutes from 4 p.m.",
         "by_day": true,
         "hours_source": "From organizers, ticket sites and one parents' guide",
-        "regular_note": "* Regular hours: no change was listed for that day.",
-        "bold_costs": true
+        "regular_note": "* Regular hours: no change was listed for that day."
       },
       "also": {
         "observed_on": "2026-11-03",
@@ -9835,7 +9834,6 @@
       "christmas_days": {
         "until": "2026-12-25",
         "by_day": true,
-        "bold_costs": true,
         "eve_unknown": true,
         "items": [
           {
@@ -13873,7 +13871,6 @@
           }
         ],
         "by_day": true,
-        "bold_costs": true,
         "by_day_note": "Sam's Town's show is only listed as daily, so confirm its holiday hours.",
         "hours_source": "From the organizers' pages, the tourism board, FOX5 news and local guides"
       },

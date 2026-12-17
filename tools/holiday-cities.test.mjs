@@ -926,10 +926,10 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.deepEqual(validateChristmasDays(orl), []);
   const orlDays = (d) => holidayCityPage("orlando", data, d).replaceAll(" ", " ").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
   const [orlEve, orlDay] = orlDays("2026-12-15").split("<h3>").slice(1);
-  assert.match(orlEve, /#eola-tree-show">[^<]*<\/a>: nightly show from 5:45 p\.m\. Free\./);
-  assert.match(orlEve, /#crayola-christmas">Crayola Experience<\/a>: 10 a\.m\. to 4 p\.m\. <span class="holiday-nowrap">≈ \$124 for/);
+  assert.match(orlEve, /#eola-tree-show">[^<]*<\/a>: nightly show from 5:45 p\.m\. <strong>Free<\/strong>\./);
+  assert.match(orlEve, /#crayola-christmas">Crayola Experience<\/a>: 10 a\.m\. to 4 p\.m\. <strong><span class="holiday-nowrap">≈ \$124 for/);
   assert.match(orlEve, /Not on:<\/strong> [^\n]*#frontyard[^\n]*#winter-garden-holidays/);
-  assert.match(orlDay, /#eola-tree-show[\s\S]*#gatorland-ho-down">Gatorland<\/a>: 10 a\.m\. to 5 p\.m\.; says open all holidays, call to confirm\. <span class="holiday-nowrap">≈ \$128 for[\s\S]*#icon-park[\s\S]*#legoland-bricktacular[^\n]*10 a\.m\. to 7 p\.m\./);
+  assert.match(orlDay, /#eola-tree-show[\s\S]*#gatorland-ho-down">Gatorland<\/a>: 10 a\.m\. to 5 p\.m\.; says open all holidays, call to confirm\. <strong><span class="holiday-nowrap">≈ \$128 for[\s\S]*#icon-park[\s\S]*#legoland-bricktacular[^\n]*10 a\.m\. to 7 p\.m\./);
   assert.match(orlDay, /Not on:<\/strong> <a href="#crayola-christmas">[^\n]*#holiday-magic-show[^\n]*\(no show listed\)[^\n]*#frontyard/);
   // Outings over by Dec 23 are not listed; SeaWorld and Universal post no Dec 24-25 hours, the ballet no Christmas Day answer.
   assert.doesNotMatch(orlDays("2026-12-15"), /#mickeys-party|#lake-eola"/);
@@ -944,9 +944,9 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.deepEqual(validateChristmasDays(data.cities["washington-dc"]), []);
   const dcDays = (d) => holidayCityPage("washington-dc", data, d).replaceAll("\u00a0", " ").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
   const [dcEve, dcDay] = dcDays("2026-12-15").split("<h3>").slice(1);
-  assert.match(dcEve, /#washington-harbour-rink">[^<]*<\/a>: sessions 11 a\.m\. to 6:30 p\.m\. <span class="holiday-nowrap">≈ \$76 for/);
+  assert.match(dcEve, /#washington-harbour-rink">[^<]*<\/a>: sessions 11 a\.m\. to 6:30 p\.m\. <strong><span class="holiday-nowrap">≈ \$76 for/);
   assert.match(dcEve, /#twb-nutcracker">Washington Ballet Nutcracker<\/a>: shows at 11 a\.m\. and 4 p\.m\./);
-  assert.match(dcEve, /#frost-fair">[^<]*<\/a>: storytime 10:30 a\.m\.; closes at 3 p\.m\. Free\./);
+  assert.match(dcEve, /#frost-fair">[^<]*<\/a>: storytime 10:30 a\.m\.; closes at 3 p\.m\. <strong>Free<\/strong>\./);
   assert.match(dcDay, /#washington-harbour-rink[\s\S]*1 to 10:30 p\.m\.[\s\S]*#national-tree[\s\S]*#bull-run[\s\S]*Not on:<\/strong> <a href="#seasons-greenings">[^\n]*#frost-fair[^\n]*#sculpture-garden-rink/);
   assert.match(dcDay, /No holiday hours posted:<\/strong> <a href="#meadowlark">[^\n]*#gaylord-ice/);
   assert.match(dcDay, /No Christmas Day hours posted:<\/strong> [^\n]*#enchant/);
@@ -1014,7 +1014,7 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   const lvNoOpenData = structuredClone(data);
   const lvCd = lvNoOpenData.cities["las-vegas"].christmas_days;
   lvCd.items = lvCd.items.filter((i) => i.dec25 !== "open" && i.id !== "enchant-las-vegas" && i.id !== "summerlin-holidays");
-  for (const k of ["by_day", "by_day_note", "bold_costs", "hours_source"]) delete lvCd[k];
+  for (const k of ["by_day", "by_day_note", "hours_source"]) delete lvCd[k];
   lvCd.unknown_inline = true;
   const lvNoOpen = holidayCityPage("las-vegas", lvNoOpenData, "2026-12-01").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
   assert.match(lvNoOpen, /Might be open Thu Dec 24 and Fri Dec 25, check first:<\/strong>[^\n]*<a href="#summerlin-holidays">Rock Rink and holiday train \(Downtown Summerlin; its shops are closed that day\)<\/a>[^\n]*#enchant-las-vegas[^\n]*\(no Christmas Eve or Day hours posted\)\.<\/li>/);
@@ -1027,8 +1027,8 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.deepEqual(validateChristmasDays(data.cities["san-antonio"]), []);
   const saSection = holidayCityPage("san-antonio", data, "2026-12-15").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)?.[0] ?? "";
   const [saEve, saDay] = saSection.split("<h3>Christmas Day");
-  assert.match(saDay, /#zoo-lights">San Antonio Zoo<\/a>: 11 a\.m\. to 9 p\.m\.[^<]*<span class="holiday-nowrap">≈ \$32 for/);
-  assert.match(saDay, /#pearl-ice-rink">[^<]*<\/a>: 11 a\.m\. to 4 p\.m\.[^<]*<span class="holiday-nowrap">≈ \$80 for/);
+  assert.match(saDay, /#zoo-lights">San Antonio Zoo<\/a>: 11 a\.m\. to 9 p\.m\.[^<]*<strong><span class="holiday-nowrap">≈ \$32 for/);
+  assert.match(saDay, /#pearl-ice-rink">[^<]*<\/a>: 11 a\.m\. to 4 p\.m\.[^<]*<strong><span class="holiday-nowrap">≈ \$80 for/);
   assert.match(saDay, /Not on:<\/strong> <a href="#illuminate">/);
   assert.match(saDay, /#seaworld">SeaWorld San Antonio<\/a>: open; hours not posted, check price/); // its own FAQ, read Dec 15
   assert.doesNotMatch(saDay, /couldn&#39;t confirm holiday hours[^\n]*#seaworld"/);
@@ -1059,13 +1059,20 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(sdDay, /No holiday hours posted: <a href="#coastal-christmas">[^\n]*#lightscape/);
   assert.match(sdDay, /read Dec 14 to Dec 15;/);
   const sdNow = holidayCityPage("san-diego", data, "2026-12-15");
-  assert.match(sdNow, /Rady Children&#39;s Ice Rink<\/a>: noon to 5 p\.m\. and 5:30 to 7:30 p\.m\. <span class="holiday-nowrap">≈ \$100 for&nbsp;4\.<\/span>/); // the Dec 25 price, not today's
+  assert.match(sdNow, /Rady Children&#39;s Ice Rink<\/a>: noon to 5 p\.m\. and 5:30 to 7:30 p\.m\. <strong><span class="holiday-nowrap">≈ \$100 for&nbsp;4\.<\/span>/); // the Dec 25 price, not today's
   // A price too old to show on the day leaves the line.
   const oldRink = structuredClone(data);
   oldRink.cities["san-diego"].events.find((ev) => ev.id === "rady-ice-rink").observed_on = "2026-11-20";
   assert.doesNotMatch(holidayCityPage("san-diego", oldRink, "2026-12-15"), /Ice Rink<\/a>: noon[^\n]{0,90}\$100/);
   assert.equal(holidayCityPage("san-diego", data, "2026-12-25").includes("Christmas Eve, Thu"), false);
   assert.equal(holidayCityPage("san-diego", data, "2026-12-26").includes("holiday-xmas-title"), false);
+  // Layout (design P2, 12-17): notes sit under the Christmas Day card when Christmas Eve is clearly longer, beside it on Dec 25, else below both; never lost.
+  for (const [slug, day, side] of [["las-vegas", "2026-12-17", true], ["san-diego", "2026-12-17", false], ["san-diego", "2026-12-25", true]]) {
+    const part = holidayCityPage(slug, data, day).match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)[0];
+    assert.equal(part.includes("holiday-days-side"), side, `${slug} ${day}`);
+    assert.equal(part.match(/so check the day before\./g).length, 1);
+    assert.equal(part.match(/<div\b/g).length, part.match(/<\/div>/g).length);
+  }
   const bad = { ...nyc, christmas_days: { until: "2026-12-24", skip: ["nope"], items: [{ id: "rockefeller-tree", dec25: "maybe" }, { id: "met-christmas-tree", dec24: "$5 entry" }, { id: "dyker-heights-lights", dec25: "open" }, { id: "lightscape", dec24: "x", dec25_note: "y" }] } };
   const errors = validateChristmasDays(bad).join("\n");
   assert.match(errors, /until must be an ISO Dec 25/);

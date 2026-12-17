@@ -546,6 +546,22 @@
         4,
         3
       ]
+    },
+    {
+      "slug": "hotel-del-coronado-christmas-2010",
+      "file": "Christmas_at_the_Hotel_del_Coronado_-_5272734020.jpg",
+      "crop": [
+        4,
+        3
+      ]
+    },
+    {
+      "slug": "bellagio-conservatory-christmas-2012",
+      "file": "Bellagio_Conservatory_and_Botanical_Gardens_(8242979125).jpg",
+      "crop": [
+        4,
+        3
+      ]
     }
   ]
 }

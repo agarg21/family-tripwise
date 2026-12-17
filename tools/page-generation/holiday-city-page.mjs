@@ -308,12 +308,12 @@ function christmasDaysSection(city, events, today, link) {
       if (it.day_price) return fresh(ev, today) ? ` ${e(it.day_price).replace(/(?:From )?≈ \$[\d,]+ for 4/, (m) => `<span class="holiday-nowrap">${m}</span>`)}.` : "";
       return ev.free ? " Free." : ev.free_with ? ` ${e(ev.free_with)}${paidCard(ev, today) && paidCard(ev, iso) ? `; 4 rentals <span class="holiday-nowrap">${range(ev)}</span>` : ""}.` : paidCard(ev, today) && paidCard(ev, iso) ? ` <span class="holiday-nowrap">${range(ev)} for&nbsp;4.</span>` : !soldOut(ev, iso) && outsidePrice(ev, today) && outsidePrice(ev, iso) ? ` ${e(outsidePrice(ev, today)).replace(/^[a-z]/, (c) => c.toUpperCase()).replace("≈ $", "≈&nbsp;$")}.` : "";
     };
-    // bold_costs (opt-in, design P2, NYC 12-16): the price or "Free" in each line is bold, and lines get list spacing.
-    const boldCost = (html) => (block.bold_costs ? html.replace(/<span class="holiday-nowrap">[^]*?<\/span>|^ Free\b/, (m) => (m === " Free" ? " <strong>Free</strong>" : `<strong>${m}</strong>`)) : html);
+    // Design P2 (NYC 12-16, all cities 12-17): the price or "Free" in each line is bold, and lines get list spacing.
+    const boldCost = (html) => html.replace(/<span class="holiday-nowrap">[^]*?<\/span>|^ Free\b/, (m) => (m === " Free" ? " <strong>Free</strong>" : `<strong>${m}</strong>`));
     // dec24_pick, dec25_pick: our under-6 pick for that day, labelled; list it first in the items.
     const pickLabel = (it, iso) => ((iso === xmas ? it.dec25_pick : it.dec24_pick) ? "<strong>Our pick for under 6:</strong> " : "");
     const dayLine = (it, iso, text) => `<li>${pickLabel(it, iso)}${shortLink(it)}: ${`${e(end(text(it) ?? "open"))}.`.replace(/\*\.$/, "*")}${boldCost(costOn(it, iso))}</li>`;
-    const dayList = (list, iso, text) => `<ul${block.bold_costs ? ' class="holiday-picks"' : ""}>${list.map((it) => dayLine(it, iso, text)).join("")}</ul>`;
+    const dayList = (list, iso, text) => `<ul class="holiday-picks">${list.map((it) => dayLine(it, iso, text)).join("")}</ul>`;
     // dec24_check (opt-in, persona P2, Chicago 12-16): outings without posted Christmas Eve hours get their own list under the firm ones.
     // day_lead: one plain line on top of the Christmas Day card.
     const dayCard = (name, iso, on, off, text, offText) => {
