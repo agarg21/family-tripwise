@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-17 transactions=1
-run: none
+run: {id: 2026-12-17T06:05Z, started_at: 2026-12-17T06:05Z}
 last_public_release: 1d76a897 12-17 San Diego Christmas page: one-row cards, KPBS prices (+ Dec 17 date refresh); before: 1de282d3 LEGOLAND passes
 active: none
 
