@@ -1422,16 +1422,16 @@
       "party": "2 adults + 2 kids, ages 4 and 8",
       "answer_note": [
         {
-          "text": "estimate; most are starting prices; tax, parking extra. Not counted: Universal, EPCOT, ice! and a few more.",
+          "text": "estimate; most are starting prices; tax, parking extra. Not counted: New Year's Eve, Universal, EPCOT, a few more.",
           "until": "2026-12-27"
         },
         {
-          "text": "estimate; most are starting prices; tax, parking extra. Not counted: Universal, EPCOT and ice!",
+          "text": "estimate; most are starting prices; tax, parking extra. Not counted: New Year's Eve, Universal, EPCOT, ice!",
           "from": "2026-12-28",
           "until": "2026-12-30"
         },
         {
-          "text": "estimate; most are starting prices; tax, parking extra. Not counted: Universal and ice!",
+          "text": "estimate; most are starting prices; tax, parking extra. Not counted: New Year's Eve, Universal and ice!",
           "from": "2026-12-31",
           "until": "2027-01-03"
         },
@@ -3867,7 +3867,7 @@
       "news_limit": 3,
       "new_years": {
         "until": "2026-12-31",
-        "answer": "a free noon confetti party in Kissimmee, a 7 p.m. ball drop in Lake Nona (≈ $45 for 4) and 7 p.m. fireworks at LEGOLAND",
+        "answer": "a free noon confetti party in Kissimmee, a 7 p.m. ball drop in Lake Nona (≈ $45 for 4) and 7 p.m. fireworks at LEGOLAND (from ≈ $276)",
         "items": [
           {
             "name": "Happy Noon Year Kids' Party",
@@ -3889,9 +3889,9 @@
             "name": "Noon Year's Eve",
             "place": "Orlando Science Center, Loch Haven Park",
             "url": "https://www.osc.org/visit/",
-            "when": "11 a.m. to 4 p.m.; ends with a countdown",
+            "when": "11 a.m. to 4 p.m.; ends with a countdown, per local news",
             "cost": "≈ $102",
-            "note": "admission online, $114 at the door; holiday activities included, per local news"
+            "note": "admission online, $114 at the door; holiday activities included"
           },
           {
             "name": "Family New Year's Eve",
@@ -3907,7 +3907,7 @@
             "place": "Winter Haven, outside Orlando",
             "when": "Dance party 4 to 6 p.m.; fireworks 7 p.m.",
             "card_cost": true,
-            "note": "included with park tickets, but not Bronze, Silver or Standard passes"
+            "note": "included with day tickets; some annual passes don't count"
           },
           {
             "name": "Old Town fireworks",
@@ -3934,6 +3934,10 @@
           {
             "label": "Our New Year's Eve pick for ages 4 and 8",
             "text": "Boxi Park: a real countdown at 7 p.m. for ≈ $45, against ≈ $276 or more at LEGOLAND. Pick LEGOLAND if you want fireworks and a park day."
+          },
+          {
+            "label": "Also free",
+            "text": "a family DJ party at the Frontyard Holiday Festival downtown. Guides disagree on the Dec 31 hours, so check first."
           },
           {
             "label": "Off this year so far",
@@ -3981,6 +3985,10 @@
           {
             "label": "Experience Kissimmee (Old Town)",
             "url": "https://www.experiencekissimmee.com/article/best-new-years-eve-fireworks-shows-central-florida"
+          },
+          {
+            "label": "Positively Osceola (Old Town, 2026)",
+            "url": "https://www.positivelyosceola.com/ring-in-2027-with-spectacular-fireworks-and-new-years-eve-celebrations-at-central-floridas-theme-parks-and-attractions/"
           },
           {
             "label": "SeaWorld (read Dec 5)",
@@ -9581,7 +9589,7 @@
       ],
       "new_years": {
         "until": "2026-12-31",
-        "answer": "countdowns at noon and 2 p.m. on Staten Island (≈ $40 for 4), a free 4 p.m. balloon drop in Brooklyn, and free midnight fireworks at Prospect Park",
+        "answer": "noon and 2 p.m. countdowns on Staten Island (≈ $40 for 4), or a free 4 p.m. balloon drop in Brooklyn",
         "items": [
           {
             "id": "si-childrens-noon-year",
@@ -9595,7 +9603,7 @@
             "name": "Children's Museum ball drops",
             "place": "Children's Museum of Manhattan, Upper West Side",
             "url": "https://cmom.org/visit/",
-            "when": "Repeated ball drops, noon or 1 p.m., per a local guide; museum open 10 a.m. to 4 p.m.",
+            "when": "Ball drops at noon or 1 p.m. (a local guide; not on the museum's page); open 10 a.m. to 4 p.m.",
             "cost": "≈ $68",
             "note": "admission, $17 each online; $72 at the door; under 12 months free"
           },
@@ -9605,7 +9613,7 @@
             "url": "https://www.eventbrite.com/e/family-friendly-nye-balloon-drop-tickets-2004898526463",
             "when": "Noon to 5 p.m.; countdown and toast at 4 p.m.",
             "cost": "Free",
-            "note": "all ages, at a brewery; food and drinks extra"
+            "note": "all ages, at a brewery; food and drinks extra; the page doesn't say if you need to reserve"
           },
           {
             "id": "prospect-park-nye-fireworks",
@@ -9619,15 +9627,15 @@
         "tips": [
           {
             "label": "Our New Year's Eve pick for under 6",
-            "text": "the Staten Island noon party. The museum itself posts the countdown times, and you can be home for a nap."
+            "text": "the Staten Island noon party. The museum itself posts the countdown times, and it's a midday outing. Allow extra travel time from Manhattan."
           },
           {
-            "label": "Our free pick",
-            "text": "the 4 p.m. balloon drop in Gowanus, over well before bedtime."
+            "label": "Our New Year's Eve pick for older kids",
+            "text": "the 4 p.m. balloon drop in Gowanus. It's free and over well before bedtime."
           },
           {
             "label": "Times Square with kids",
-            "text": "free, but viewing areas open at 3 p.m., there are no portable restrooms, and you can't get your spot back if you leave. We'd watch the Times Square Alliance's free livestream instead."
+            "text": "free, but viewing areas open at 3 p.m., there are no portable restrooms, and you can't get your spot back if you leave. That's from the Times Square Alliance's FAQ, parts of which are from earlier years. We'd watch its free livestream instead."
           },
           {
             "label": "Not confirmed",

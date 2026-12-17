@@ -19,7 +19,7 @@ QUEUE G16, holiday calendar row 10. Parties: NYC 2 adults + 2 kids 3 to 11; Orla
 | visitorlando.com Boxi Park listing (tourism board) | Dec 31, 2026, 4-8 pm, "7 p.m. Countdown + Ball Drop", "$15 advance, $20 at the door", "Children 5 and under are free" | new |
 | florida-support.legoland.com Kids' New Year's Eve (official) | fireworks 7:00 pm, preshow 6:15, DJ party 4-6 pm, Dec 31 hours 10 am-7 pm; included with park admission, not with Bronze, Silver, Standard passes. BSC Kids (Dec 9) and Positively Osceola (Nov 29) also 7 pm | was "time not posted" on the card and news line |
 | legoland.com Kids' New Year's Eve (official) | from $69 online, $129 gate; no time | price unchanged |
-| experiencekissimmee.com (tourism board, no year) + positivelyosceola.com (Nov 29, 2026) | Old Town free, main event from 6 pm, fireworks midnight; rides extra | new |
+| experiencekissimmee.com (tourism board, no year) + positivelyosceola.com (Nov 29, 2026) | Old Town "completely free event", main event starts 6 pm with live music and street performers, fireworks midnight; rides extra | new |
 | visitorlando.com New Year's guide | Epic Universe to midnight; Universal Studios Florida and Islands of Adventure to 1 am; Frontyard 6-10 pm (another guide says 5-9, not used) | Universal hours new |
 
 Central Florida Zoo countdowns are still in several guides; the zoo is shut by flooding (official read Dec 15, 9cfe093a).
