@@ -133,7 +133,8 @@ const days = [
       ["Morning", "Air and Space with timed passes for everyone, babies included; book the earliest entry time available. The renovation is finished; pick two or three galleries rather than trying to see it all."],
       ["Lunch", "Mars Café on the lower level of Air and Space (no outside food inside), or eat before moving on."],
       ["Rest block", "Short rest before the second museum, or end the day here with younger children."],
-      ["Afternoon (optional)", "American History. With children 6 and under, go Wednesday–Sunday so Wonderplace (10 a.m.–4 p.m.) is open."]
+      { until: "2026-12-25", block: ["Afternoon (optional)", "American History. With children 6 and under, go Wednesday–Sunday so Wonderplace (10 a.m.–4 p.m.) is open, but not December 24 or 25."] },
+      { from: "2026-12-26", block: ["Afternoon (optional)", "American History. With children 6 and under, go Wednesday–Sunday so Wonderplace (10 a.m.–4 p.m.) is open."] }
     ]
   }
 ];
@@ -232,7 +233,7 @@ ${dcVenues.map((venue) => dcVenueCard(venue, today)).join("\n")}
           <h2>Metro fares for families</h2>
         </div>
         <ul>${dcMetro.facts.map((fact) => `<li>${e(fact)}</li>`).join("")}</ul>
-        <p class="review-label">Official fact, checked ${checkedLabel}: <a href="${e(dcMetro.source)}">WMATA fares</a>. Natural History names Federal Triangle as its closest station. Use WMATA's trip planner for your exact route.</p>
+        <p class="review-label">Official fact, checked ${checkedLabel}: <a href="${e(dcMetro.source)}">WMATA fares</a>. Natural History names Federal Triangle as its closest station (read December 4). Use WMATA's trip planner for your exact route.</p>
       </section>
       <section class="container page-section">
         <div class="section-heading">

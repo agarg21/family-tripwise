@@ -4,16 +4,16 @@
 import { ahead, buildDay, closedText, renderHoursBox } from "./holiday-hours-box.mjs";
 
 const LAST_DAY = "2027-01-03";
-const XMAS = ["2026-12-25", "Dec 25"];
 // Wonderplace: closed Mondays and Tuesdays all year, plus Dec 24 and 25 (museum visit page and December calendar).
-const WONDERPLACE_CLOSED = [["2026-12-21", "Dec 21"], ["2026-12-22", "Dec 22"], ["2026-12-24", "Dec 24"], XMAS, ["2026-12-28", "Dec 28"], ["2026-12-29", "Dec 29"]];
+const WONDERPLACE_CLOSED = [["2026-12-21", "21"], ["2026-12-22", "22"], ["2026-12-24", "24"], ["2026-12-25", "25"], ["2026-12-28", "28"], ["2026-12-29", "29"]];
+// Every stop closes Dec 25; the box says so once at the top instead of on each row.
 const venues = [
-  { venue: "Natural History Museum", hours: "10 to 5:30", closed: [XMAS], notes: [[LAST_DAY, "No pass needed."]] },
-  { venue: "American History Museum", hours: "10 to 5:30", closed: [XMAS], notes: [[LAST_DAY, "No pass needed."]] },
-  { venue: "Wonderplace play area, ages 0 to 6", hours: "10 to 4", closed: WONDERPLACE_CLOSED, notes: [[LAST_DAY, "Inside American History. Open Wednesday to Sunday."]] },
-  { venue: "Air and Space Museum", hours: "10 to 5:30", closed: [XMAS], notes: [[LAST_DAY, "Free timed pass for everyone, babies too."]] },
-  { venue: "National Zoo", hours: "8 to 4", closed: [XMAS], notes: [[LAST_DAY, "Last entry at 3. Free pass for everyone, babies too."]] },
-  { venue: "Washington Monument", hours: "9 to 5", closed: [XMAS], notes: [[LAST_DAY, "Last ticket time is 4. Tickets from age 2."]] }
+  { venue: "Natural History Museum", hours: "10 to 5:30", note: "No pass needed." },
+  { venue: "American History Museum", hours: "10 to 5:30", note: "No pass needed." },
+  { venue: "Wonderplace play area", hours: "10 to 4", note: "For ages 0 to 6, inside American History. Open Wednesday to Sunday.", closed: WONDERPLACE_CLOSED },
+  { venue: "Air and Space Museum", hours: "10 to 5:30", note: "Free timed pass for all ages." },
+  { venue: "National Zoo", hours: "8 to 4", note: "Last entry at 3. Free pass for all ages." },
+  { venue: "Washington Monument", hours: "9 to 5", note: "Last ticket time is 4. Tickets from age 2." }
 ];
 const sources = [
   ["Natural History visit page", "https://naturalhistory.si.edu/visit", "Dec 17"],
@@ -29,22 +29,25 @@ const ORDER = ["Order closing federal offices on Dec 24, 2026", "https://www.fed
 
 export function dcHolidayVenues(today = buildDay()) {
   if (today > LAST_DAY) return [];
-  return venues.map(({ venue, hours, closed, notes }) => ({ venue, hours, note: ahead(notes, today).join(" "), closed: closedText(ahead(closed, today)) }));
+  return venues.map(({ venue, hours, note, closed = [] }) => {
+    const days = ahead(closed, today);
+    return { venue, hours, note, closed: days.length ? closedText([`Dec ${days[0]}`, ...days.slice(1)]) : "" };
+  });
 }
 
 export function renderDcHolidayHours(today = buildDay()) {
   const eve = today <= "2026-12-24";
   return renderHoursBox({
-    title: `Washington, DC holiday hours, ${today < "2026-12-19" ? "Dec\u00a019 " : ""}to Jan\u00a03`,
-    tips: [
-      ...(eve ? [["Thu Dec 24:", "the museums, Zoo and Monument don't list it as a closed day, but federal offices close by a new order. Check their pages before you go. Wonderplace is closed."]] : []),
-      ["No passes yet?", "The Zoo adds a few the day before and the same day. The Monument adds some at 3 p.m. the day before ($1 each), or line up for free ones at its Lodge from 8:45 a.m."]
+    title: `Washington, DC holiday hours${today < "2026-12-19" ? ", Dec\u00a019" : ""} to Jan\u00a03`,
+    first: [
+      ...(today <= "2026-12-25" ? [["Christmas Day:", "every stop on this plan is closed.", ["What's open instead", "../holidays/washington-dc-christmas-with-kids.html#holiday-xmas-title"]]] : []),
+      ...(eve ? [["Thu Dec 24:", "no closure posted for the museums, Zoo or Monument. Federal offices close that day, so check each page before you go. Wonderplace is closed."]] : [])
     ],
-    lead: today <= "2026-12-25" ? ["Christmas Day:", "every stop on this plan is closed.", "See what's open Dec 24 and 25", "../holidays/washington-dc-christmas-with-kids.html#holiday-xmas-title"] : undefined,
     rows: dcHolidayVenues(today),
+    after: [["No passes yet?", "The Zoo adds a few the day before and the same day. The Monument adds some at 3 p.m. the day before ($1 each), and gives out free ones at its Lodge from 8:45 a.m.", ["Zoo passes", "https://nationalzoo.si.edu/passes/entry"], ["Monument tickets", "https://www.recreation.gov/ticket/facility/234635"], ["Air and Space passes", "https://airandspace.si.edu/visit/museum-dc"]]],
     notConfirmed: `${eve ? "any early closing on Dec 24, " : ""}when Air and Space releases its passes, and whether any passes are left for your day.`,
-    read: "Official pages read Dec 17, 2026.",
+    read: "These are usual hours, read on the official pages Dec 17, 2026. No stop posts separate hours for this holiday week.",
     sources: eve ? [...sources, ORDER] : sources,
-    detail: "These are each place's usual hours and its posted closed days; none posts separate hours for this holiday week. Wonderplace also closes every Monday and Tuesday. ZooLights is a separate evening event with its own tickets."
+    detail: "Wonderplace also closes every Monday and Tuesday. ZooLights is a separate evening event with its own tickets."
   });
 }
