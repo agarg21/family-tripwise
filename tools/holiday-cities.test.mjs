@@ -700,7 +700,7 @@ test("DC Nutcracker Tea Party line drops after Dec 6; group price text re-read D
   assert.doesNotMatch(card("2026-12-23"), /Tue Dec 22: the show page/);
 });
 
-test("R1 #12: NYC compact cards open from a name, cost and date row; nothing dropped; San Diego keeps full cards", () => {
+test("R1 #12: NYC compact cards open from a name, cost and date row; nothing dropped; Las Vegas keeps full cards", () => {
   const nyc = holidayCityPage("new-york-city", undefined, "2026-11-20");
   const gc = nyc.match(/id="grand-central-train-show"[\s\S]*?<\/article>/)[0];
   assert.match(gc, /class="holiday-card holiday-card-compact">\s*<details><summary><h3>Holiday Train Show at Grand Central<\/h3><span class="holiday-card-glance"><strong>Free<\/strong> · /);
@@ -715,15 +715,15 @@ test("R1 #12: NYC compact cards open from a name, cost and date row; nothing dro
   assert.equal(cards, (nyc.match(/holiday-card-compact"/g) ?? []).length);
   assert.match(nyc, /<details class="holiday-news-more"><summary>\d+ more new this season<\/summary>/);
   assert.equal((nyc.split('<section class="container holiday-news"')[1].split("<details")[0].match(/<li>/g) ?? []).length, 4);
-  // Compact cards are set per city; San Diego and Las Vegas keep full cards. Chicago's news list folds after 3 lines (news_limit, Dec 15).
-  const sd = holidayCityPage("san-diego", undefined, "2026-11-20");
-  assert.doesNotMatch(sd, /holiday-card-compact/);
-  assert.match(sd, /<details class="ds-card-more"><summary>Ticket details, tips and sources<\/summary>/);
+  // Compact cards are set per city; Las Vegas keeps full cards. Chicago's news list folds after 3 lines (news_limit, Dec 15).
+  const lv = holidayCityPage("las-vegas", undefined, "2026-12-16");
+  assert.doesNotMatch(lv, /holiday-card-compact/);
+  assert.match(lv, /<details class="ds-card-more"><summary>Ticket details, tips and sources<\/summary>/);
   assert.equal((holidayCityPage("chicago", undefined, "2026-12-15").split('<section class="container holiday-news"')[1].split("<details")[0].match(/<li>/g) ?? []).length, 3);
 });
 
-test("Chicago, San Antonio and DC: every outing card folds to one row and keeps its full record (design P2, Dec 16)", () => {
-  for (const slug of ["chicago", "san-antonio", "washington-dc"]) {
+test("San Diego, Chicago, San Antonio and DC: every outing card folds to one row and keeps its full record (design P2, Dec 16)", () => {
+  for (const slug of ["chicago", "san-antonio", "washington-dc", "san-diego"]) {
     const html = holidayCityPage(slug, undefined, "2026-12-16");
     const cards = html.match(/<article id="[\s\S]*?<\/article>/g);
     assert.ok(cards.length >= 10, slug);
@@ -746,6 +746,27 @@ test("Chicago, San Antonio and DC: every outing card folds to one row and keeps 
   const stale = holidayCityPage("chicago", old, "2026-12-16").match(/id="light-of-christmas-drive-thru"[\s\S]*?<\/summary>/)[0];
   assert.match(stale, /<strong>Check live<\/strong>/);
   assert.doesNotMatch(stale, /29\.99/);
+});
+
+test("San Diego: KPBS prices for the three shows with no official price are labelled, dated and hide when old (Dec 17)", () => {
+  const on = (city, id, day) => holidayCityPage("san-diego", city, day).match(new RegExp(`<article id="${id}"[\\s\\S]*?</article>`))[0];
+  for (const [id, total, each, read] of [["gsb-nutcracker", "156", 39, "Dec 16"], ["noel-noel-rady-shell", "180", 45, "Dec 17"], ["coastal-christmas", "80", null, "Dec 17"]]) {
+    const card = on(undefined, id, "2026-12-17");
+    assert.match(card, new RegExp(`holiday-card-glance"><strong>From ≈ \\$${total} for 4</strong>, unofficial price`));
+    assert.match(card, new RegExp(`unofficial price, per KPBS \\(${read}\\)`));
+    assert.match(card, /www\.kpbs\.org\/events\/ongoing\//);
+    if (each) assert.equal(each * 4, Number(total));
+  }
+  assert.equal(2 * 23 + 2 * 17, 80);
+  assert.match(on(undefined, "coastal-christmas", "2026-12-17"), /on select nights, plus fees/);
+  // The range at the top stays built from official prices only.
+  assert.match(holidayCityPage("san-diego", undefined, "2026-12-17"), /holiday-answer-figure">[^\n]*<strong>≈ \$70 to \$292/);
+  // Buy one, get one free is a one-night offer.
+  assert.match(holidayCityPage("san-diego", undefined, "2026-12-17"), /buy one ticket, get one free/i);
+  assert.doesNotMatch(holidayCityPage("san-diego", undefined, "2026-12-18"), /buy one ticket, get one free|buy-one-get-one/i);
+  const old = structuredClone(data);
+  for (const ev of old.cities["san-diego"].events) ev.observed_on = "2026-10-01";
+  assert.doesNotMatch(on(old, "gsb-nutcracker", "2026-12-17"), /\$\d/);
 });
 
 test("Orlando: cards fold to one row each; two dated, credited holiday photos (design P2s, Dec 15)", () => {
