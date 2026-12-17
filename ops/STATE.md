@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-16 transactions=22
-run: {id: 2026-12-17T03:04Z, started_at: 2026-12-17T03:04Z}
+today: 2026-12-16 transactions=23
+run: none
 last_public_release: 6923c061 12-16 home page rebuilt (hotel price for 4 per city) + /deals/ link chips; before: 680a2b72 /this-week/ + NYC Christmas tops
 active: none
 
@@ -20,7 +20,7 @@ active: none
 - resort-facts.yml: Dec 12 artifact (ran Dec 13 06:00Z) processed 12-13 (58129b49); next cron Sat Dec 19 (dispatch from Dec 20 17:31Z if missing).
 - G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 7 list (ranks 1-40) done (SHAs + P3s: ops/runs). Dec 14 audit written (ops/page-quality/2026-12-14-audit.md); rank 1 (Chicago hotels) done 38dbb4bc; rank 2 (NYC) e303c00a; rank 3 (San Diego) 9e2a8dea; rank 4 (Las Vegas) 4e9e0972; rank 5 (San Antonio) e294e268; LV teens (rank 6) 586d1446; NYC teens (7) ed262801; LV stay (9) 856cf9d7; LV itinerary (10) f7efc1ed; LV kids (12) 422db3e8; NYC rooms (8) d8d5db68; NYC Christmas (11) 4ab03ff5; Orlando kids (13) dfb0ec12; next Busch Gardens passes (14). Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16; Chicago CAF cruise Dec 21. Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
 - GSC: newest snapshot 12-16 (data to Dec 14); scoreboard refreshed 12-16 05Z. Every run whose claim sees a newer ops/gsc-snapshots/*.md updates this pointer AND the scoreboard numbers in its ops commit.
-- DEPLOY BLOCKER Dec 18 only (rehearsed 12-16: Dec 18 red; Dec 19, 20 were clean at 6d49a9ed): Brian Head tubing "planned to open Dec 18" (tools/page-generation/ski-near-cities.json:2041) fails seo-qa from 00:00 ET Dec 18. DO ON DEC 17, before the 05:17Z deploy: re-read if due, or make the line drop on Dec 18 itself. Then the HOLDS ski re-reads.
+- Dec 18-19 deploy blocker FIXED (85451aba, tools only; nothing to do by hand): it hit only 19:00-24:00 ET because the dated QA checks used the UTC day; they now use the Eastern day. Rehearsed clean: Dec 18-20 and Dec 24 (day/evening); Dec 26 evening QA only. Rehearsal for Jan 14 is red: SD SeaWorld line (from Jan 4), PV January example stay (HOLDS Jan 8), plus two not yet explained: a sitemap URL under 3 inbound links, and a page losing a quality check; find both by Jan 8.
 
 ## Scoreboard (Mondays: newest ops/gsc-snapshots/*.md + live checks)
 | Metric | Baseline 2026-10-27 | Target 2026-11-13 |
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 135 in 12-16 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-17 02Z run (Dec 16 ET) G16 (live 6923c061): home page rebuilt from tools/page-generation/home-page.mjs (also in the daily refresh): city chips, one card per city with the lowest 2-night hotel total for 4 across our hotel and rooms pages ($276 Boston to $2,370 PV), top deal, Christmas block to Jan 3; Black Friday links gone from home and /deals/. Integrity PASS_WITH_P3 (c2), persona 3.75, design 4.0/4.0. NEXT: the Dec 18 blocker above (Dec 17); G18 re-price by Dec 18; A5 answer; picks row 1 from Dec 17.
+- 12-17 03Z run (Dec 16 ET) deploy safety (85451aba, tools only, no page changed): see the Dec 18-19 line above. Integrity PASS_WITH_P3 -> PASS; persona/design not needed. NEXT: Dec 17 sweep + /this-week/ (first run after 06:00 ET); picks row 1 (LEGOLAND passes) from Dec 17; G18 New Year + Jan re-price from Dec 18; A5 answer.
+- 12-17 02Z run (Dec 16 ET) G16 (live 6923c061): home page rebuilt from tools/page-generation/home-page.mjs (also in the daily refresh): city chips, one card per city with the lowest 2-night hotel total for 4 across our hotel and rooms pages ($276 Boston to $2,370 PV), top deal, Christmas block to Jan 3; Black Friday links gone from home and /deals/. Integrity PASS_WITH_P3 (c2), persona 3.75, design 4.0/4.0. NEXT: G18 re-price by Dec 18; A5 answer; picks row 1 from Dec 17.
 - 12-17 01Z run (Dec 16 ET) G16 (live 680a2b72): /this-week/ no longer promotes Black Friday (promote_until in black-friday.json, Dec 7), links Boston's guide; NYC Christmas answer box 5 -> 4 bullets (design P2 closed). Integrity PASS_WITH_P3 (c3), persona 3.75/4.17, design 4.0/4.0. Both trend flags closed. NEXT: the home page release (QUEUE G16, live-site defect); G18 re-price and Dec 18-19 ski openings from Dec 18; A5 answer; picks row 1 from Dec 17.
-- 12-17 00Z run (Dec 16 ET) G16 (live 8b45f274): New Year's Eve tables on the NYC (4 ideas) and Orlando (7) Christmas pages, free to ≈ $280 for 4; LEGOLAND Florida's fireworks time (7 p.m.) replaces "time not posted". Integrity PASS_WITH_P3 (c2), persona 4.0/4.1, design 4.0/4.0 (D34).
