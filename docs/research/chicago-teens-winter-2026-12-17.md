@@ -1,6 +1,6 @@
 # Chicago with teens: winter boat tours, prices, curfew (read 2026-12-17)
 
-QUEUE G16 / G13 (audit rank 19) and the HOLDS Dec 21 cruise line. The page led with an Architecture Center cruise that stops Dec 20 and had no price for three of its eight picks. Party: 2 adults + 2 teens 14-17. Extracted facts only.
+QUEUE G16 / G13 (audit rank 19) and the HOLDS Dec 21 cruise line. The page led with an Architecture Center cruise that stops Dec 20 and had no price for four of its eight picks. Party: 2 adults + 2 teens 14-17. Extracted facts only.
 
 | Source | Observed Dec 17 | Change vs previous |
 |---|---|---|
