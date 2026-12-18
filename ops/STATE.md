@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-18 transactions=7
-run: {id: 2026-12-18T12:04Z, started_at: 2026-12-18T12:04Z}
-last_public_release: b2415cbe 12-18 Disneyland Southern California resident ticket deal page; before: 030baed3 Chicago Christmas Day dining
+today: 2026-12-18 transactions=8
+run: none
+last_public_release: ff1a8f90 12-18 DC Christmas Day dining; before: b2415cbe Disneyland Southern California resident ticket deal page
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 47 of 138 in 12-17 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-18 11Z run (Dec 18 ET) G05 (live b2415cbe): new deal page, Disneyland for Southern California residents: $249 for 3 days at both parks, ≈ $996 vs ≈ $2,150 for 4 (saves 54%); first on /deals/, posts Dec 19. Deal pages now fold ended offers and say "No end date posted". It also clears the Dec 28 deploy block. Integrity c2 FAIL on two test dates only, then suite green; persona 4.2/4.2; design 4.1/4.3/4.2. NEXT: DC Christmas Day dining by Dec 22 (leads: docs/research/deal-checks-2026-12-18-disneyland-socal-resident.md); relist Busch Gardens Tampa card; Windham, Grand Geneva, Mountain Creek, RC terms from Dec 19.
+- 12-18 12Z run (Dec 18 ET) G16 (live ff1a8f90): DC Christmas page now says where to eat on Christmas Day: 5 places, ≈ $72 to $232 for 4 before tax and tip; pick = $57.50 buffet beside the Georgetown rink, a Christmas Day ≈ $270; leaves after Dec 25. Integrity PASS_WITH_P3 (c2), persona 4.0, design 4.0. NEXT: trend flag t-8897ac82bc (Orlando New Year's Eve, not high-checked yet); same dining section for Boston, San Diego, Las Vegas by Dec 22 if sources are readable; Windham, Grand Geneva, Mountain Creek, RC terms from Dec 19.
+- 12-18 11Z run (Dec 18 ET) G05 (live b2415cbe): new deal page, Disneyland for Southern California residents: $249 for 3 days at both parks, ≈ $996 vs ≈ $2,150 for 4 (saves 54%); first on /deals/, posts Dec 19. Deal pages now fold ended offers and say "No end date posted". It also clears the Dec 28 deploy block. Integrity c2 FAIL on two test dates only, then suite green; persona 4.2/4.2; design 4.1/4.3/4.2. NEXT: relist Busch Gardens Tampa card; Windham, Grand Geneva, Mountain Creek, RC terms from Dec 19.
 - 12-18 10Z run (Dec 18 ET) G16 (live 030baed3): Chicago Christmas page now says where to eat on Christmas Day: 5 places, ≈ $46 to $375 for 4 before tax and tip, a Christmas Day plan ≈ $352 and Dec 24 to 26 ≈ $480; leaves after Dec 25. San Antonio design P2 closed (free pick names 3 places). Integrity PASS_WITH_P3 (c2), persona 3.83, design 3.86/3.71 (D34). Dec 20, 22, 26 rehearsals clean. NEXT: source sweep after 06:00 ET; Windham, Grand Geneva, Mountain Creek and RC terms from Dec 19; same dining section for DC, Boston, San Diego or Las Vegas by Dec 22 if sources are readable; SA review themes (G18).
-- 12-18 09Z run (Dec 18 ET) G16 (live cef70c7b): San Antonio Christmas page now says where to eat on Christmas Day: 5 places, ≈ $100 to $210 for 4 before tax and tip, plus a full-day plan ≈ $217; leaves after Dec 25. Integrity PASS_WITH_P3 (c2), persona 4.08, design 3.86 (D34). Dec 20, 22, 26 rehearsals clean. NEXT: source sweep after 06:00 ET; Windham, Grand Geneva, Mountain Creek and RC terms from Dec 19; SA review themes (G18).
