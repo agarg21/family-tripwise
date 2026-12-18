@@ -452,6 +452,10 @@ export function validateChristmasDinner(city) {
   }
   if ((b.tax_rate == null) !== (b.tip_rate == null) || b.tax_rate > 0.2 || b.tip_rate > 0.3) errors.push("christmas_dinner: tax_rate and tip_rate go together, as fractions");
   if (b.lead_all_in && b.tax_rate == null) errors.push("christmas_dinner: lead_all_in needs tax_rate and tip_rate");
+  const extra = (b.items ?? []).filter((it) => it.fee_rate != null || it.tax_tip_included);
+  if (extra.length && (!b.lead_all_in || !b.fee_note)) errors.push("christmas_dinner: a row with fee_rate or tax_tip_included needs lead_all_in and a fee_note");
+  if (extra.some((it) => it.fee_rate != null && (it.tax_tip_included || !(it.fee_rate > 0 && it.fee_rate <= 0.3)))) errors.push("christmas_dinner: fee_rate is a fraction, and never on a row that includes tax and tip");
+  if (b.lead_all_in && b.tax_rate != null && (b.items ?? []).some((it, i, a) => i && dinnerAllIn(b, it) < dinnerAllIn(b, a[i - 1]))) errors.push("christmas_dinner: rows run lowest total first");
   if ((b.tips ?? []).some((t) => t.more) !== Boolean(b.more_label)) errors.push("christmas_dinner: more_label names the folded tips");
   return errors;
 }
@@ -460,7 +464,8 @@ const dinnerSum = (it) => {
   const posted = (String(it.note).match(/\$\d+(?:\.\d+)?/g) ?? []).map((x) => Number(x.slice(1)));
   return it.kids ? 2 * posted[0] + it.kids.reduce((n, x) => n + x, 0) : /each if all 4/.test(it.note) ? 4 * posted[0] : 2 * posted[0] + 2 * posted[1];
 };
-const dinnerAllIn = (b, it) => Math.round(dinnerSum(it) * (1 + b.tax_rate + b.tip_rate));
+// fee_rate (DC, Boston, 12-18): the place's own surcharge on the check, itself taxed, never tipped on. tax_tip_included: the posted price is the whole bill.
+const dinnerAllIn = (b, it) => Math.round(dinnerSum(it) * (it.tax_tip_included ? 1 : (1 + (it.fee_rate ?? 0)) * (1 + b.tax_rate) + b.tip_rate));
 const dinnerShown = (b, i) => b.tax_rate == null ? b.items.at(i).cost : dinnerAllIn(b, b.items.at(i));
 const dinnerOn = (city, today) => Boolean(city.christmas_dinner && today <= city.christmas_dinner.until);
 function christmasDinnerSection(city, today) {
@@ -469,7 +474,7 @@ function christmasDinnerSection(city, today) {
   const tip = (t) => `<li><strong>${e(t.label)}:</strong> ${e(t.text).replaceAll("≈ $", "≈&nbsp;$")}</li>`;
   const allIn = (it) => b.tax_rate == null ? "" : `<small class="holiday-nowrap"><strong>≈ $${dinnerAllIn(b, it)} with tax and tip</strong></small>`;
   // lead_all_in: the total a family pays is the big figure, the posted price the small one (design and persona P2, 12-18).
-  const figure = (it) => b.lead_all_in ? `<span class="holiday-nowrap">≈ $${dinnerAllIn(b, it)}</span><small class="holiday-nowrap"><strong>with tax and tip</strong></small><small class="holiday-nowrap">≈ $${it.cost} before</small>` : `<span class="holiday-nowrap">≈ $${it.cost}</span>${allIn(it)}`;
+  const figure = (it) => b.lead_all_in ? `<span class="holiday-nowrap">≈ $${dinnerAllIn(b, it)}</span><small class="holiday-nowrap"><strong>${it.tax_tip_included ? "tax and tip included" : it.fee_rate ? "with tax, tip and fee" : "with tax and tip"}</strong></small>${it.tax_tip_included ? "" : `<small class="holiday-nowrap">≈ $${it.cost} before</small>`}` : `<span class="holiday-nowrap">≈ $${it.cost}</span>${allIn(it)}`;
   const phone = (it) => it.phone ? `<small><a class="holiday-nowrap" href="tel:+1${it.phone.replace(/\D/g, "")}" aria-label="Call ${e(it.name)}, ${e(it.phone)}">${e(it.phone)}</a></small>` : "";
   const sources = b.sources.map((src) => `<a href="${e(src.url)}">${e(src.label)}</a>`).join(", ");
   const more = b.tips.filter((t) => t.more);
@@ -477,7 +482,7 @@ function christmasDinnerSection(city, today) {
         <h2 id="christmas-dinner">Where to eat on Christmas Day with kids, ${weekday(b.until)} ${short(b.until)}</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table holiday-table-city">
-            <caption><span>${b.tax_rate == null ? `A short list we chose by price, hours and area, lowest cost first; others are open too. Cost for 4 (${e(b.party ?? city.party)}) is our estimate from posted prices, before tax, service and drinks${b.caption_except ? `, except ${e(b.caption_except)}` : ""}.` : `Our short list, lowest cost first; others are open too. Estimates for ${e(b.party ?? city.party)}, before drinks: ${b.lead_all_in ? "posted prices" : "posted prices, then"} with ${+(b.tax_rate * 100).toFixed(3)}% sales tax and a ${Math.round(b.tip_rate * 100)}% tip.`}</span></caption>
+            <caption><span>${b.tax_rate == null ? `A short list we chose by price, hours and area, lowest cost first; others are open too. Cost for 4 (${e(b.party ?? city.party)}) is our estimate from posted prices, before tax, service and drinks${b.caption_except ? `, except ${e(b.caption_except)}` : ""}.` : `Our short list, lowest cost first; others are open too. Estimates for ${e(b.party ?? city.party)}, before drinks: ${b.lead_all_in ? "posted prices" : "posted prices, then"} with ${+(b.tax_rate * 100).toFixed(3)}% sales tax and a ${Math.round(b.tip_rate * 100)}% tip.${b.fee_note ? ` ${e(b.fee_note)}.` : ""}`}</span></caption>
             <thead><tr><th scope="col">Where</th><th scope="col">Time</th><th scope="col">Cost for 4</th></tr></thead>
             <tbody>
 ${b.items.map((it) => `              <tr><th scope="row"><a href="${e(it.url)}">${e(it.name)}</a><small>${e(it.place)}</small><small class="holiday-when-inline"><strong>${e(it.when)}</strong></small>${phone(it)}</th><td class="holiday-when">${e(it.when)}</td><td class="holiday-cost">${figure(it)}<small>${e(it.note).replaceAll("≈ $", "≈&nbsp;$")}</small></td></tr>`).join("\n")}
@@ -590,7 +595,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
 ${events.length ? `      <section id="holiday-answer" class="container answer-box" aria-label="The short answer">
         ${paidMode ? `<p class="holiday-answer-figure"><span>Paid outings: tickets for 4, per outing</span><strong>≈ $${low}${high > low ? ` to $${high}` : ""}</strong><small>${e(answerNote(dated(city.answer_note, today), paid.length))}</small></p>` : city.answer_free_figure && free.length ? `<p class="holiday-answer-figure"><span>${e(city.answer_free_figure.label)}</span><strong>${free.length} of ${events.length} free</strong><small>${e(city.answer_free_figure.note)}</small></p>` : ""}
         <ul>
-          ${(city.highlights ?? []).filter((h) => byId(h.id) && highlightOn(h, today)).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${dated(h.note, today) ? `, ${copy(h.note)}` : ""}${h.days_link && city.christmas_days && today <= city.christmas_days.until ? ` (<a href="#holiday-xmas-title">${today < city.christmas_days.until ? "see both days" : "see the list"}</a>)${dinnerOn(city, today) ? `. <strong><a href="#christmas-dinner">${city.christmas_dinner.items.length} places to eat</a>:</strong> ≈&nbsp;$${dinnerShown(city.christmas_dinner, 0)}${city.christmas_dinner.low_note ? ` (${e(city.christmas_dinner.low_note)})` : ""} to $${dinnerShown(city.christmas_dinner, -1)}${city.christmas_dinner.high_note ? ` for 4 (${e(city.christmas_dinner.high_note)}); estimates` : ` for 4, estimate ${city.christmas_dinner.tax_rate == null ? "before tax and service" : "with tax and tip"}`}` : ""}` : ""}</li>`).join("")}
+          ${(city.highlights ?? []).filter((h) => byId(h.id) && highlightOn(h, today)).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${dated(h.note, today) ? `, ${copy(h.note)}` : ""}${h.days_link && city.christmas_days && today <= city.christmas_days.until ? ` (<a href="#holiday-xmas-title">${today < city.christmas_days.until ? "see both days" : "see the list"}</a>)${dinnerOn(city, today) ? `. <strong><a href="#christmas-dinner">${city.christmas_dinner.items.length} places to eat</a>:</strong> ≈&nbsp;$${dinnerShown(city.christmas_dinner, 0)}${city.christmas_dinner.low_note ? ` (${e(city.christmas_dinner.low_note)})` : ""} to $${dinnerShown(city.christmas_dinner, -1)}${city.christmas_dinner.high_note ? ` for 4 (${e(city.christmas_dinner.high_note)}); estimates${city.christmas_dinner.tax_rate == null ? "" : " with tax and tip"}` : ` for 4, estimate ${city.christmas_dinner.tax_rate == null ? "before tax and service" : "with tax and tip"}`}` : ""}` : ""}</li>`).join("")}
           ${newYearsOn(city, today) ? `<li><strong>New Year&#39;s Eve:</strong> ${e(city.new_years.answer)} (<a href="#new-years-eve">see the list</a>)</li>
           ` : ""}${freeParts.length ? `<li><strong>Free:</strong> ${freeSummary}</li>` : ""}
           ${(foldFreeWith ? [] : freeWith).map((ev) => `<li><strong>${e(ev.free_with)}:</strong> ${link(ev)}</li>`).join("")}

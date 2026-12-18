@@ -8162,7 +8162,7 @@
         "until": "2026-12-25",
         "read": "2026-12-18",
         "party": "2 adults + kids 4 and 8",
-        "low_note": "regular menu",
+        "low_note": "burgers, regular menu",
         "items": [
           {
             "name": "Founding Farmers",
@@ -8170,7 +8170,9 @@
             "place": "1924 Pennsylvania Ave. NW, Foggy Bottom",
             "when": "11 a.m. to 8 p.m.",
             "cost": 72,
-            "note": "$17.99 each if all 4 order the cheeseburger with fries. Regular menu; no kids' menu"
+            "note": "$17.99 each if all 4 order the cheeseburger with fries. Regular menu; no kids' menu",
+            "fee_rate": 0.05,
+            "phone": "202‑822‑8783"
           },
           {
             "name": "Fishers & Bakers buffet",
@@ -8182,7 +8184,9 @@
               0,
               28
             ],
-            "note": "$57.50 adult, $28 ages 7 to 12, ages 6 and under free"
+            "note": "$57.50 adult, $28 ages 7 to 12, ages 6 and under free",
+            "fee_rate": 0.05,
+            "phone": "202‑298‑8783"
           },
           {
             "name": "Founding Farmers & Distillers buffet",
@@ -8194,7 +8198,9 @@
               0,
               28
             ],
-            "note": "$57.50 adult, $28 ages 7 to 12, under 6 free"
+            "note": "$57.50 adult, $28 ages 7 to 12, under 6 free",
+            "fee_rate": 0.05,
+            "phone": "202‑464‑3001"
           },
           {
             "name": "Fogo de Chão (Brazilian grill)",
@@ -8206,7 +8212,8 @@
               0,
               40.5
             ],
-            "note": "$81 adult, dinner price all day. Ages 6 and under free; 7 to 12 half price, $40.50"
+            "note": "$81 adult, dinner price all day. Ages 6 and under free; 7 to 12 half price, $40.50",
+            "phone": "202‑347‑4668"
           },
           {
             "name": "Teddy & The Bully Bar",
@@ -8214,37 +8221,36 @@
             "place": "1200 19th St. NW, Dupont Circle",
             "when": "11:30 a.m. to 7:30 p.m.",
             "cost": 232,
-            "note": "$77 adult, $39 ages 11 and under"
+            "note": "$77 adult, $39 ages 11 and under",
+            "phone": "202‑872‑8700"
           }
         ],
         "tips": [
           {
             "label": "Our pick for ages 4 and 8",
-            "text": "the Fishers & Bakers buffet, in the same complex as the Georgetown ice rink. The 4-year-old eats free. Call 202‑298‑8783; we haven't checked for open tables."
-          },
-          {
-            "label": "What you'll really pay",
-            "text": "with 10% tax, a 20% tip and a 5% surcharge, the buffets are ≈ $194 and the burgers ≈ $98. With tax and tip, Fogo is ≈ $263, Teddy ≈ $302. Drinks are extra."
+            "text": "the Fishers & Bakers buffet, ≈ $194 with tax, tip and surcharge. It's in the same complex as the Georgetown ice rink, and the 4-year-old eats free."
           },
           {
             "label": "A full Christmas Day",
-            "text": "skate at 1 p.m. (≈ $76 for 4 with skates), then the buffet: ≈ $270 for 4 with tax, surcharge and tip, our estimate. The free National Christmas Tree is a separate trip downtown; confirm its hours."
+            "text": "skate at 1 p.m. (≈ $76 for 4 with skates), then the buffet: ≈ $270 for 4, with surcharge, tax and tip. The free National Christmas Tree is a separate trip downtown; confirm its hours."
           },
           {
             "label": "With two kids 6 and under",
-            "text": "the Fishers & Bakers buffet is ≈ $115 for 4, and Fogo de Chão ≈ $162, before tax and tip."
+            "text": "the Fishers & Bakers buffet drops to ≈ $156 and Fogo de Chão to ≈ $211, all in."
+          },
+          {
+            "label": "Call ahead",
+            "text": "we haven't checked for open tables. The 5% surcharge isn't a tip; the buffets' FAQ says you can ask to have it taken off. Drinks are extra."
           },
           {
             "label": "Dec 24 to 26 for 4",
-            "text": "free storytime and garden trains, then skating and the buffet, then ZooLights: ≈ $310 with tax and tip on that meal, before hotel, other meals and transport."
+            "text": "free storytime and garden trains Thursday, skating and the buffet Friday, ZooLights Saturday: ≈ $310 with tax and tip on that meal, before hotel, other meals and transport.",
+            "more": true
           },
           {
             "label": "Also open, but check hours",
-            "text": "La Plaza and Café Berlin on Capitol Hill, per a local paper. At National Harbor, Succotash is ≈ $152 for 4, per one guide."
-          },
-          {
-            "label": "Other phones",
-            "text": "Founding Farmers 202‑822‑8783, Distillers 202‑464‑3001, Fogo 202‑347‑4668."
+            "text": "La Plaza and Café Berlin on Capitol Hill, per a local paper. At National Harbor, Succotash is ≈ $152 for 4 before tax and tip, per one guide.",
+            "more": true
           }
         ],
         "sources": [
@@ -8285,6 +8291,10 @@
             "url": "https://teddyandthebullybar.com/events"
           },
           {
+            "label": "Teddy on OpenTable (phone)",
+            "url": "https://www.opentable.com/teddy-and-the-bully-bar"
+          },
+          {
             "label": "Mommy Poppins (Dec 13; Succotash price, Teddy's address)",
             "url": "https://mommypoppins.com/washington-dc-kids/restaurants-open-on-christmas-in-dc-maryland-northern-virginia"
           },
@@ -8296,7 +8306,13 @@
             "label": "DC tax office (10% meal tax)",
             "url": "https://otr.cfo.dc.gov/page/taxable-and-non-taxable-services"
           }
-        ]
+        ],
+        "tax_rate": 0.1,
+        "tip_rate": 0.2,
+        "fee_note": "The three Founding Farmers places add a 5% surcharge, counted here",
+        "more_label": "A three-day plan with costs, and three more places",
+        "sources_note": "from the restaurants' own pages, two local guides and the DC tax office; one phone number comes from OpenTable",
+        "lead_all_in": true
       }
     },
     "new-york-city": {
@@ -14857,9 +14873,8 @@
         "until": "2026-12-25",
         "read": "2026-12-18",
         "party": "2 adults + kids 4 and 8",
-        "low_note": "regular menu, before tax and tip",
-        "high_note": "hotel brunch, tax and tip included",
-        "caption_except": "the Boston Harbor Hotel, which includes tax and tip",
+        "low_note": "burgers, regular menu",
+        "high_note": "hotel brunch",
         "items": [
           {
             "name": "Alcove",
@@ -14871,7 +14886,9 @@
               12,
               14
             ],
-            "note": "$25 burger per adult; kids' mac and cheese $12, chicken fingers with fries $14. From its September menu; ask about a holiday menu"
+            "note": "$25 burger per adult; kids' mac and cheese $12, chicken fingers with fries $14. From its September menu; ask about a holiday menu",
+            "phone": "617‑248‑0050",
+            "fee_rate": 0.04
           },
           {
             "name": "Fogo de Chão (Brazilian grill)",
@@ -14883,7 +14900,8 @@
               0,
               37.5
             ],
-            "note": "$75 adult, dinner price all day. Ages 6 and under free; 7 to 12 half price, $37.50"
+            "note": "$75 adult, dinner price all day. Ages 6 and under free; 7 to 12 half price, $37.50",
+            "phone": "617‑585‑6300"
           },
           {
             "name": "Eastern Standard",
@@ -14895,7 +14913,8 @@
               10,
               13
             ],
-            "note": "$98 three courses per adult; kids' menu: noodles $10, burger and fries $13"
+            "note": "$98 three courses per adult; kids' menu: noodles $10, burger and fries $13",
+            "phone": "617‑530‑1590"
           },
           {
             "name": "Batifol buffet",
@@ -14903,7 +14922,8 @@
             "place": "291 Third St., Kendall Square, Cambridge",
             "when": "10 a.m. to 8 p.m.",
             "cost": 300,
-            "note": "$75 each if all 4 pay full price, per OpenTable. No child price posted, so ask"
+            "note": "$75 each if all 4 pay full price, per OpenTable. No child price posted, so ask",
+            "phone": "617‑945‑0345"
           },
           {
             "name": "Boston Harbor Hotel brunch",
@@ -14915,37 +14935,37 @@
               0,
               80
             ],
-            "note": "$235 adult, $80 ages 5 to 12, under 5 free; tax and tip included. OpenTable lists two sets of times"
+            "note": "$235 adult, $80 ages 5 to 12, under 5 free. OpenTable lists two sets of times",
+            "phone": "617‑856‑7744",
+            "tax_tip_included": true
           }
         ],
         "tips": [
           {
             "label": "Our pick for ages 4 and 8",
-            "text": "Fogo de Chão. The 4-year-old eats free, and it's in Back Bay, like the free Commonwealth Avenue lights. Call 617‑585‑6300; we haven't checked for open tables."
+            "text": "Fogo de Chão, ≈ $238 with tax and tip. The 4-year-old eats free, and it's in Back Bay, like the free Commonwealth Avenue lights."
           },
           {
-            "label": "What you'll really pay",
-            "text": "with 7% tax and a 20% tip, Fogo is ≈ $238, Eastern Standard ≈ $278 and Batifol ≈ $381. Alcove adds a 4% kitchen fee, so ≈ $100. Drinks are extra."
+            "label": "With two kids 6 and under",
+            "text": "both eat free at Fogo, so it drops to ≈ $191 with tax and tip."
           },
           {
             "label": "Don't plan on skating",
             "text": "the Frog Pond rink on Boston Common is closed Christmas Day and closes at 5 p.m. on Dec 24, per Meet Boston. We couldn't open the rink's own page."
           },
           {
-            "label": "Getting there",
-            "text": "the subway and buses run a Sunday schedule on Christmas Day."
+            "label": "Call ahead",
+            "text": "we haven't checked for open tables. Drinks are extra. The subway and buses run a Sunday schedule that day."
           },
           {
             "label": "Dec 24 to 26 for 4",
-            "text": "≈ $391. Thu: the free Enchanted Village in Avon, to 3 p.m. Fri: Fogo, ≈ $238 with tax and tip, then the free Commonwealth Avenue lights. Sat: Edaville in Carver, ≈ $153; book first. Hotel, other meals and transport are extra; Avon and Carver are south of Boston."
+            "text": "≈ $391. Thu: the free Enchanted Village in Avon, to 3 p.m. Fri: Fogo, ≈ $238 with tax and tip, then the free Commonwealth Avenue lights. Sat: Edaville in Carver, ≈ $153; book first. Hotel, other meals and transport are extra; Avon and Carver are south of Boston.",
+            "more": true
           },
           {
             "label": "Also open",
-            "text": "Joe's on Newbury, 11 a.m. to 9 p.m., has a kids' menu, but we couldn't read its prices. Call 617‑536‑4200."
-          },
-          {
-            "label": "Other phones",
-            "text": "Alcove 617‑248‑0050, Eastern Standard 617‑530‑1590, Batifol 617‑945‑0345, Boston Harbor Hotel 617‑856‑7744."
+            "text": "Joe's on Newbury, 11 a.m. to 9 p.m., has a kids' menu, but we couldn't read its prices. Call 617‑536‑4200.",
+            "more": true
           }
         ],
         "sources": [
@@ -15005,7 +15025,13 @@
             "label": "Massachusetts meals tax",
             "url": "https://www.mass.gov/guides/sales-tax-on-meals"
           }
-        ]
+        ],
+        "tax_rate": 0.07,
+        "tip_rate": 0.2,
+        "fee_note": "Alcove adds a 4% kitchen fee, counted here; the hotel's price already includes tax and tip",
+        "more_label": "A three-day plan with costs, and one more restaurant",
+        "sources_note": "from the restaurants' own pages, OpenTable, two local guides and the state tax page",
+        "lead_all_in": true
       }
     },
     "las-vegas": {
@@ -16337,7 +16363,8 @@
         "tax_rate": 0.08375,
         "tip_rate": 0.2,
         "more_label": "A three-day plan with costs, and one more buffet",
-        "sources_note": "from the restaurants' and casinos' own pages, two local guides and the state tax table"
+        "sources_note": "from the restaurants' and casinos' own pages, two local guides and the state tax table",
+        "lead_all_in": true
       }
     }
   }

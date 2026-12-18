@@ -1423,7 +1423,7 @@ test("Boston Dec 14-15 reads: free and priced outings, Christmas days by day, pa
   // Free-text lines never name an outing after its card has gone.
   for (const d of ["2026-12-28", "2027-01-04", "2027-01-15"]) assert.doesNotMatch(page(d), /Edaville|Snowport/, d);
   for (const d of ["2027-01-04", "2027-01-15"]) assert.doesNotMatch(page(d), /Enchanted Village|La Salette/, d);
-  assert.doesNotMatch(page("2026-12-20").replace("Read Dec 18: ", ""), /is sold out|are sold out|Dec 1[89]\b|selling out/); // the dinner section's own check date is not an event date
+  assert.doesNotMatch(page("2026-12-20").replace(/Read Dec 18 from /, ""), /is sold out|are sold out|Dec 1[89]\b|selling out/); // the dinner section's own check date is not an event date
   for (const d of ["2026-12-26", "2026-12-27"]) assert.doesNotMatch(page(d), /Christmas Eve|Christmas Day|Dec 2[0-5]\b/, d);
   assert.doesNotMatch(card("holiday-pops-kids", "2026-12-21"), /Dec 19|Dec 20/);
   for (const id of ["edaville", "sowa-market", "snowport"]) assert.equal(card(id, "2026-12-28"), "", id);
@@ -1685,9 +1685,10 @@ test("Orlando Christmas Day dinner (read Dec 17): six posted prices add up for 4
 });
 
 // Rows with tax_rate + tip_rate: each shows its total from the unrounded prices and a tap-to-call phone; tips stay at 4 in view.
-function dinnerRows(html, sums, rate) {
+// bills: each row's total, when a place adds a fee or its price already includes tax and tip.
+function dinnerRows(html, sums, rate, bills = sums.map((x) => Math.round(x * (1.2 + rate)))) {
   const section = html.match(/aria-labelledby="christmas-dinner">[^]*?<\/section>/)[0];
-  assert.deepEqual([...section.matchAll(/<td class="holiday-cost"><span class="holiday-nowrap">≈ \$(\d+)<\/span><small class="holiday-nowrap"><strong>with tax and tip<\/strong><\/small><small class="holiday-nowrap">≈ \$(\d+) before<\/small>/g)].map((m) => [Number(m[1]), Number(m[2])]), sums.map((x) => [Math.round(x * (1.2 + rate)), Math.round(x)]));
+  assert.deepEqual([...section.matchAll(/<td class="holiday-cost"><span class="holiday-nowrap">≈ \$(\d+)<\/span><small class="holiday-nowrap"><strong>(?:with tax and tip|with tax, tip and fee|tax and tip included)<\/strong><\/small>(?:<small class="holiday-nowrap">≈ \$(\d+) before<\/small>)?/g)].map((m) => [Number(m[1]), Number(m[2] ?? m[1])]), sums.map((x, i) => [bills[i], Math.round(x)]));
   assert.equal([...section.matchAll(/href="tel:\+1\d{10}"/g)].length, sums.length);
   assert.ok(section.includes(`with ${+(rate * 100).toFixed(3)}% sales tax and a 20% tip`));
   assert.equal(section.match(/<ul class="holiday-picks">([^]*?)<\/ul>/)[1].split("<li>").length - 1, 4);
@@ -1739,8 +1740,13 @@ test("DC Christmas Day dinner (read Dec 18): five places add up for 4, tax, surc
   const card = (id) => city.events.find((ev) => ev.id === id);
   const day = Math.round(143 * full + card("washington-harbour-rink").cost_low); // the tips must move when a card is re-priced
   const tips = city.christmas_dinner.tips.map((t) => t.text).join(" ");
-  for (const x of [Math.round(143 * full), Math.round(4 * 17.99 * full), Math.round(202.5 * 1.3), Math.round(232 * 1.3), 2 * 57.5, 2 * 81, 2 * 51 + 2 * 25, card("washington-harbour-rink").cost_low, day, day + card("zoolights").cost_low]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
-  assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$72 \(regular menu\) to \$232 for 4/);
+  const bills = [98, 194, 194, 263, 302];
+  assert.deepEqual(bills, [4 * 17.99 * full, 143 * full, 143 * full, 202.5 * 1.3, 232 * 1.3].map(Math.round));
+  const dc = dinnerRows(page("2026-12-18"), [71.96, 143, 143, 202.5, 232], 0.1, bills);
+  assert.equal([...dc.matchAll(/with tax, tip and fee/g)].length, 3);
+  assert.match(dc, /20% tip\. The three Founding Farmers places add a 5% surcharge, counted here\./);
+  for (const x of [Math.round(143 * full), Math.round(2 * 57.5 * full), Math.round(2 * 81 * 1.3), 2 * 51 + 2 * 25, card("washington-harbour-rink").cost_low, day, day + card("zoolights").cost_low]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
+  assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$98 \(burgers, regular menu\) to \$302 for 4, estimate with tax and tip/);
   assert.match(page("2026-12-25"), /5 places to eat[^]*id="christmas-dinner"/);
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });
@@ -1753,9 +1759,16 @@ test("Boston Christmas Day dinner (read Dec 18): five places add up for 4, tax, 
   const card = (id) => city.events.find((ev) => ev.id === id);
   const fogo = Math.round(187.5 * 1.27); // 7% Massachusetts meals tax + 20% tip
   const tips = city.christmas_dinner.tips.map((t) => t.text).join(" ");
-  for (const x of [fogo, Math.round(219 * 1.27), Math.round(300 * 1.27), Math.round(76 * (1.04 * 1.07 + 0.2)), fogo + card("edaville").cost_low]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
+  const bills = [100, 238, 278, 381, 550];
+  assert.deepEqual(bills, [76 * (1.04 * 1.07 + 0.2), 187.5 * 1.27, 219 * 1.27, 300 * 1.27, 550].map(Math.round)); // Alcove's 4% kitchen fee, taxed; the hotel includes tax and tip
+  const bos = dinnerRows(page("2026-12-18"), [76, 187.5, 219, 300, 550], 0.07, bills);
+  assert.match(bos, /≈ \$550<\/span><small class="holiday-nowrap"><strong>tax and tip included<\/strong><\/small><small>/);
+  const { fee_note, ...noNote } = city.christmas_dinner;
+  assert.match(validateChristmasDinner({ ...city, christmas_dinner: noNote }).join("\n"), /needs lead_all_in and a fee_note/);
+  assert.match(validateChristmasDinner({ ...city, christmas_dinner: { ...noNote, fee_note, items: [{ ...noNote.items[4], fee_rate: 0.04 }] } }).join("\n"), /never on a row that includes/);
+  for (const x of [fogo, Math.round(2 * 75 * 1.27), fogo + card("edaville").cost_low]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
   assert.equal(card("enchanted-village").free, true);
-  assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$76 \(regular menu, before tax and tip\) to \$550 for 4 \(hotel brunch, tax and tip included\); estimates<[^]*except the Boston Harbor Hotel, which includes tax and tip\./);
+  assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$100 \(burgers, regular menu\) to \$550 for 4 \(hotel brunch\); estimates with tax and tip<[^]*Alcove adds a 4% kitchen fee, counted here; the hotel&#39;s price already includes tax and tip\./);
   assert.match(page("2026-12-25"), /5 places to eat[^]*id="christmas-dinner"/);
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });
@@ -1771,14 +1784,8 @@ test("Las Vegas Christmas Day dinner (read Dec 18): five places add up for 4, ta
   const tips = city.christmas_dinner.tips.map((t) => t.text).join(" ");
   for (const x of [all(before[1]), all(before[2]), all(2 * 83), Math.round(4 * 37.95), card("ethel-m-cactus-garden").cost_low + all(before[2]) + card("natural-history-museum").cost_low]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
   assert.match(tips, /Garden Court buffet, ≈ \$169 [^]*Rainforest Cafe, ≈ \$128 [^]*Fogo drops to ≈ \$213 with tax and tip/);
-  const section = page("2026-12-18").match(/aria-labelledby="christmas-dinner">[^]*?<\/section>/)[0];
-  // Every row shows its total with tax and tip (from the unrounded prices) and a tap-to-call number.
-  assert.deepEqual([...section.matchAll(/≈ \$(\d+) with tax and tip<\/strong>/g)].map((m) => Number(m[1])), before.map(all));
+  const section = dinnerRows(page("2026-12-18"), before, 0.08375);
   assert.deepEqual([102, 128, 169, 266, 359], before.map(all));
-  assert.equal([...section.matchAll(/href="tel:\+1\d{10}"/g)].length, 5);
-  assert.match(section, /with 8\.375% sales tax and a 20% tip/);
-  // The phone-width list stays short: 4 tips in view, the rest and the sources folded (design P2, 12-18).
-  assert.equal(section.match(/<ul class="holiday-picks">([^]*?)<\/ul>/)[1].split("<li>").length - 1, 4);
   assert.match(section, /<details[^]*Dec 24 to 26 for 4:[^]*Also open:[^]*<\/details>[^]*Read Dec 18 from[^]*<summary>All \d+ sources<\/summary>/);
   const d = city.christmas_dinner;
   assert.match(validateChristmasDinner({ ...city, christmas_dinner: { ...d, tip_rate: undefined, more_label: "", items: [{ ...d.items[0], phone: "796-7111" }] } }).join("\n"), /phone needs 10 digits[^]*go together[^]*more_label/);
