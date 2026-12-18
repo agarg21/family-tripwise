@@ -490,9 +490,6 @@
       "changed_at": "2026-11-05T03:36:25.266Z"
     },
     "great-wolf-november-web-sale": {
-      "url": "https://greatwolf.com/sandusky/deals/november-web-sale",
-      "source_sig": "58646f3b678dfa87",
-      "status": "ok",
       "headline": "Find The Best Deals For Your Pack in Sandusky, OH",
       "signal_hash": "57cf0ad5370d5276aab29395cca13456",
       "set_hash": "7e0517397f15267a2b81bf07eb70a2d4",
@@ -528,12 +525,15 @@
       ],
       "line_hashes": "1016c81a 1a77f051 dc006538 2513f1d7 0d55d4f0 f7301a02 3a0fc4ac 99f1fb0a e65c0479 6196e3c2 c8359403 9d19259d 3c7d8c60 d2e4bd0b 85e5ec16 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
       "first_seen_at": "2026-11-02T21:47:09.968Z",
-      "changed_at": "2026-12-16T12:34:14.372Z"
+      "changed_at": "2026-12-16T12:34:14.372Z",
+      "url": "https://greatwolf.com/sandusky/deals/november-web-sale",
+      "source_sig": "58646f3b678dfa87",
+      "status": "error",
+      "reason": "HTTP 404",
+      "since": "2026-12-18T00:47:20.108Z",
+      "errors": 1
     },
     "great-wolf-early-black-friday-sale": {
-      "url": "https://www.greatwolf.com/poconos/deals/early-black-friday-sale",
-      "source_sig": "b171d69fe0ef419b",
-      "status": "ok",
       "headline": "Find The Best Deals For Your Pack in Poconos, PA",
       "signal_hash": "e10fcb364ac85e2ec55491126b150ca3",
       "set_hash": "864ee88248f622a2a511ffc17fb08e49",
@@ -569,7 +569,13 @@
       ],
       "line_hashes": "1016c81a 1a77f051 dc006538 2513f1d7 0d55d4f0 f7301a02 3a0fc4ac 99f1fb0a e65c0479 6196e3c2 51c24da7 9d19259d 3c7d8c60 d2e4bd0b 85e5ec16 78362bde a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 4050982d ea242563 9413d033 1623b5af bc5b2d76 f5270417 9ee3045d 2c48f3c6 6db0c279 c9b3e530 2bf53a87 8a8e0edf e74b1c64 a7f9da37 905ca777",
       "first_seen_at": "2026-11-10T01:38:45.972Z",
-      "changed_at": "2026-12-16T12:34:17.240Z"
+      "changed_at": "2026-12-16T12:34:17.240Z",
+      "url": "https://www.greatwolf.com/poconos/deals/early-black-friday-sale",
+      "source_sig": "b171d69fe0ef419b",
+      "status": "error",
+      "reason": "HTTP 404",
+      "since": "2026-12-18T00:47:22.053Z",
+      "errors": 1
     },
     "beaches-turks-caicos-specials": {
       "url": "https://www.beaches.com/resorts/turks-caicos/specials/",
