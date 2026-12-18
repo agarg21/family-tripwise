@@ -93,7 +93,6 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   // New Year's Eve table: Science Center $102 online / $114 at the door, Boxi Park $45 ($15 ahead, $20 at the door).
   // Dec 17: the Christmas Day dinner table (6 places, its own test below) joined.
   // Dec 18: Leu Gardens by day, Snowcat Ridge and Kennedy Space Center (their own test below) joined.
-  // Dec 18: Leu Gardens by day, Snowcat Ridge and Kennedy Space Center (their own test below) joined.
   assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$10,", "$102", "$107", "$11", "$11.25", "$11.99", "$114", "$124", "$126", "$128", "$129", "$136", "$138", "$140", "$15", "$15,", "$150", "$159", "$16", "$164", "$165", "$175", "$176", "$19", "$19,", "$19.99", "$190", "$192", "$20", "$200", "$202", "$204", "$208", "$22.22", "$22.50", "$230", "$24", "$240", "$26.99", "$266,", "$269", "$276", "$280", "$286", "$286,", "$288", "$297", "$3", "$30", "$30.99", "$304", "$31.22", "$31.50", "$31.95", "$33", "$33.", "$35", "$35,", "$36.22", "$36.99", "$360", "$38", "$393", "$393.", "$396", "$40", "$40.95", "$40.95,", "$43.95", "$44", "$45", "$45,", "$46.22", "$46.50", "$462", "$47.95", "$49", "$49.99", "$5", "$50", "$51", "$51.95", "$516", "$55", "$6", "$67", "$67.", "$68.95", "$69", "$69.99", "$7", "$77", "$77,", "$80", "$816", "$85", "$89.99"]);
   // Wekiva Island: the admission fee has no stated unit, so it stays in Ticket details and the figure says Check live.
   const wek = holidayCityPage("orlando", data, "2026-11-26");

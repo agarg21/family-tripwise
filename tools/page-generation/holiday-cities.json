@@ -2017,11 +2017,11 @@
           "lines": [
             {
               "label": "Easy day, under 6",
-              "text": "{link:leu-by-day|yeti hunt at Leu Gardens}, {cost:leu-by-day}; dinner and the drive; then free {link:now-snowing|snow in Celebration} from 6 p.m."
+              "text": "{link:leu-by-day|yeti hunt at Leu Gardens}, {cost:leu-by-day}, then free {link:now-snowing|snow in Celebration} from 6 p.m. (rides extra; dinner and a drive in between)."
             },
             {
               "label": "Big day, ages 4 and 8",
-              "text": "{link:kennedy-drone-show|Kennedy Space Center and its drone show}, {cost:kennedy-drone-show} plus $15 parking."
+              "text": "{link:kennedy-drone-show|Kennedy Space Center and its drone show}, {cost:kennedy-drone-show} plus $15 parking. About 50 miles each way, so a late drive home."
             },
             {
               "label": "Rainy day",
@@ -2029,7 +2029,7 @@
             },
             {
               "label": "Snow day",
-              "text": "{link:snowcat-ridge|tubing at Snowcat Ridge}, from ≈ $164 for 4 at 9 a.m., about 90 minutes away."
+              "text": "{link:snowcat-ridge|tubing at Snowcat Ridge}, from ≈ $164 for 4 at 9 a.m., about 90 minutes away. Under 42 inches: group tube only."
             },
             {
               "label": "The first three together",
@@ -4401,7 +4401,7 @@
           "kids": [
             "Measure first: a child under 42 inches can ride only the big group tube (32 inches and age 2 or older)",
             "Own tube: 42 inches and age 6. Shared with a rider 12 or older: 42 inches and age 4",
-            "2 hours of tubing on a 400-foot hill, plus all day in the Arctic Igloo, which has a bunny slope",
+            "2 hours of tubing on a 400-foot hill, plus all day in the Arctic Igloo, an indoor snow area with a bunny slope",
             {
               "text": "Christmas Eve 9 a.m. to 9 p.m.; Christmas Day 3 to 11 p.m.",
               "until": "2026-12-25"
@@ -4451,7 +4451,7 @@
               "from": "2026-12-25",
               "cost_low": 204,
               "cost_high": 204,
-              "cost_basis": "4 tickets at the $50.95 starting price for 3 p.m. on Dec 25"
+              "cost_basis": "4 tickets at $50.95, the lowest starting price we saw for Dec 25"
             },
             {
               "from": "2026-12-26",
