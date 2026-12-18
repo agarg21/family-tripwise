@@ -1758,8 +1758,9 @@ test("Las Vegas Christmas Day dinner (read Dec 18): five places add up for 4, ta
   const all = (x) => Math.round(x * 1.28375); // 8.375% Clark County sales tax + 20% tip
   const tips = city.christmas_dinner.tips.map((t) => t.text).join(" ");
   for (const x of [...before.map(all), 2 * 83, Math.round(4 * 37.95), card("ethel-m-cactus-garden").cost_low + all(before[1]) + card("natural-history-museum").cost_low]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
+  assert.match(tips, /Rainforest Cafe, ≈ \$128 [^]*Garden Court takes[^]*≈ \$169 [^]*Coronado is ≈ \$102, Fogo ≈ \$266 and the Palms buffet ≈ \$359/);
   assert.equal(card("bellagio-conservatory").free, true);
-  assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$80 \(casino café dinner\) to \$280 for 4/);
+  assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$80 \(casino café, a local guide&#39;s price\) to \$280 for 4/);
   assert.match(page("2026-12-25"), /5 places to eat[^]*id="christmas-dinner"/);
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });

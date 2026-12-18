@@ -14803,12 +14803,17 @@
       ],
       "check_note": [
         {
-          "text": "Some facts come from news or local guides, because the official page was unreadable or left them out: Shark Reef's Santa visits and prices, Sam's Town's show times, the two museums' event dates, and ticket prices for Enchant and the Magical Forest. Bass Pro Shops was read Nov 9 and 10.",
+          "text": "Some facts come from news or local guides, because the official page was unreadable or left them out: Shark Reef's Santa visits and prices, Sam's Town's show times, the two museums' event dates, the Coronado Cafe's dinner price, and ticket prices for Enchant and the Magical Forest. Bass Pro Shops was read Nov 9 and 10.",
           "until": "2026-12-24"
         },
         {
-          "text": "Some facts come from news or local guides, because the official page was unreadable or left them out: Sam's Town's show times, the two museums' event dates, and ticket prices for Enchant and the Magical Forest.",
+          "text": "Some facts come from news or local guides, because the official page was unreadable or left them out: Sam's Town's show times, the two museums' event dates, the Coronado Cafe's dinner price, and ticket prices for Enchant and the Magical Forest.",
           "from": "2026-12-25",
+          "until": "2026-12-25"
+        },
+        {
+          "text": "Some facts come from news or local guides, because the official page was unreadable or left them out: Sam's Town's show times, the two museums' event dates, and ticket prices for Enchant and the Magical Forest.",
+          "from": "2026-12-26",
           "until": "2026-12-27"
         },
         {
@@ -15945,7 +15950,7 @@
         "until": "2026-12-25",
         "read": "2026-12-18",
         "party": "2 adults + kids 4 and 8",
-        "low_note": "casino café dinner",
+        "low_note": "casino café, a local guide's price",
         "items": [
           {
             "name": "Coronado Cafe dinner",
@@ -15994,12 +15999,12 @@
         ],
         "tips": [
           {
-            "label": "Our pick for ages 4 and 8",
-            "text": "Rainforest Cafe, ≈ $128 with tax and tip: a kids' price and a table you can book, on the Strip. Its page shows no year, so confirm the dinner and time at 702‑891‑8580. We haven't checked for open tables."
+            "label": "Our pick for ages 4 and 8, if you can book",
+            "text": "Rainforest Cafe, ≈ $128 with tax and tip. Its page shows no year, Christmas hours or kids' age limit, so call 702‑891‑8580 first."
           },
           {
             "label": "No booking needed",
-            "text": "Garden Court takes walk-ins only, so go outside mealtimes. ≈ $169 with tax and tip."
+            "text": "Garden Court takes walk-ins only, 8 a.m. to 8 p.m., ≈ $169 with tax and tip."
           },
           {
             "label": "What you'll really pay",
@@ -16011,15 +16016,15 @@
           },
           {
             "label": "Dec 24 to 26 for 4",
-            "text": "Ethel M's lit cactus garden Thursday, the free Bellagio display and Rainforest Cafe Friday, the Natural History Museum Saturday: ≈ $182 with tax and tip on that meal, before hotel, other meals and transport."
+            "text": "Ethel M's cactus garden Thursday, the free Bellagio display and Rainforest Cafe Friday, the Natural History Museum Saturday: ≈ $182 with tax and tip on that meal, before hotel and other meals."
           },
           {
             "label": "Also open",
-            "text": "South Point's Garden Buffet, 8 a.m. to 2 p.m. for brunch: $37.95 each, $32.95 with its club card. Its Christmas flyer shows no child price, so count ≈ $152 for 4 before tax and tip."
+            "text": "South Point's Garden Buffet. Brunch to 2 p.m. is $37.95 each, ≈ $152 for 4 before tax and tip; dinner, 3 to 9 p.m., is $57.95. Its Christmas flyers show no child price."
           },
           {
-            "label": "Other phones",
-            "text": "South Point 702‑796‑7111, Garden Court 702‑387‑1896, Fogo 702‑805‑3122, Palms 866‑942‑7777."
+            "label": "Call ahead",
+            "text": "we haven't checked for open tables. South Point 702‑796‑7111, Garden Court 702‑387‑1896, Fogo 702‑805‑3122, Palms 866‑942‑7777."
           }
         ],
         "sources": [
@@ -16038,6 +16043,10 @@
           {
             "label": "Rainforest Cafe FAQ",
             "url": "https://www.rainforestcafe.com/faqs/"
+          },
+          {
+            "label": "Rainforest Cafe Las Vegas (phone)",
+            "url": "https://www.rainforestcafe.com/location/rainforest-cafe-las-vegas-nv/"
           },
           {
             "label": "Boyd Gaming holiday release (Garden Court; no year shown)",
@@ -16060,12 +16069,20 @@
             "url": "https://fogodechao.com/menu-detail/?location=13855&type=menu-togo"
           },
           {
+            "label": "Fogo de Chão holidays",
+            "url": "https://fogodechao.com/holidays-with-fogo/"
+          },
+          {
             "label": "Palms A.Y.C.E. Buffet",
             "url": "https://www.palms.com/dining/ayce-buffet"
           },
           {
             "label": "South Point Christmas brunch flyer",
             "url": "https://southpointcasino.com/wp-content/uploads/sites/1/2023/12/Garden-Buffet-Brunch-Christmas-Eve-Day-2026.pdf"
+          },
+          {
+            "label": "dinner flyer",
+            "url": "https://southpointcasino.com/wp-content/uploads/sites/1/2025/12/Garden-Buffet-Dinner-Chistmas-Eve-and-Day-2026.pdf"
           },
           {
             "label": "Nevada sales tax rates",
