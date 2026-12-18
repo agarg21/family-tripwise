@@ -172,7 +172,9 @@ test("feed wiring: feed keys and cam names map to our resorts (hunter-mountain r
   const f = { resorts: { hunter: { publish: true, status: "Fair", line: "", read_at: "2026-12-19T15:10:00Z", cams_used: 1, cams_total: 4, fields: {},
     cams: [{ name: "Summit", read_at: "2026-12-19T15:10:00Z", no_read: null }, { name: "Midstation", read_at: null, no_read: "feed frozen" }] } } };
   assert.ok(feedEntry("hunter-mountain", data.resorts["hunter-mountain"], f));
-  const dh = drawnRead("hunter-mountain", data, "2026-12-19", f, now);
+  // A fixed old status read (9 days): the live daily file would make this fixture's result depend on the day it runs.
+  const oldRead = { resorts: { "hunter-mountain": { url: "https://www.huntermtn.com/status", read_at: "2026-12-10T18:31:00.000Z", read_et: { date: "2026-12-10", time: "13:31" }, lifts: [0, 12], trails: [0, 7] } } };
+  const dh = drawnRead("hunter-mountain", data, "2026-12-19", f, now, oldRead);
   const html = visible(dh.card + dh.table);
   assert.match(html, /Summit Cam\s+\S[^]*?10:10am/);
   assert.match(html, /No read: feed frozen/);
