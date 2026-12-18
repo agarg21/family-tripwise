@@ -86,14 +86,16 @@ function validateItemList(items, today) {
     for (const field of ["observed_on", "starts_on", "sort_on", "expires_on"]) {
       if (!validDate(item[field] ?? "")) problems.push(`${where}: ${field} must be a real YYYY-MM-DD date`);
     }
+    // page_label names a main source that is not the organizer (a tourism board listing); post.checked names the
+    // sources behind the post lines when "on the official page" would overstate them, or there is nothing to book.
     // G05e: optional short post lines (when, cost, one catch or key family line), written from the
     // same verified record; social posts use them so an event post stays about 350 characters.
     if (item.post !== undefined) {
       const p = item.post;
       if (!p || typeof p !== "object" || Array.isArray(p)) problems.push(`${where}: post must be an object`);
       else {
-        for (const k of Object.keys(p)) if (![...POST_FIELDS, "chip", "top_cost"].includes(k)) problems.push(`${where}: post.${k} is not a known field`);
-        for (const k of [...POST_FIELDS, ...("chip" in p ? ["chip"] : []), ...("top_cost" in p ? ["top_cost"] : [])]) {
+        for (const k of Object.keys(p)) if (![...POST_FIELDS, "chip", "top_cost", "checked"].includes(k)) problems.push(`${where}: post.${k} is not a known field`);
+        for (const k of [...POST_FIELDS, ...("chip" in p ? ["chip"] : []), ...("top_cost" in p ? ["top_cost"] : []), ...("checked" in p ? ["checked"] : [])]) {
           if (typeof p[k] !== "string" || p[k].trim().length < 3 || p[k].length > POST_FIELD_MAX) problems.push(`${where}: post.${k} must be 3-${POST_FIELD_MAX} characters`);
           else if (/\bUSD\b/.test(p[k])) problems.push(`${where}: post.${k} uses "USD"; posts use "$"`);
           // Every dollar amount comes from the verified cost line, except a labelled family estimate
@@ -177,7 +179,7 @@ const outsideSources = (item) => {
   return out.length ? ` Not the venue: ${out.map((m) => `<a href="${e(m.url)}">${e(m.label)}</a>`).join(", ")}.` : "";
 };
 function itemCard(item) {
-  const label = item.third_party ? `Third-party report, read ${longDate(item.observed_on)}` : `Official page${item.more_sources?.length ? "s" : ""}, checked ${longDate(item.observed_on)}`;
+  const label = item.third_party ? `Third-party report, read ${longDate(item.observed_on)}` : `${item.page_label ?? `Official page${item.more_sources?.length ? "s" : ""}`}, checked ${longDate(item.observed_on)}`;
   // Card top stays short (Content Standard: no paragraph over about 30 words above the details);
   // the full verified record sits in a details block below. Short lines come from item.post.
   const short = item.post ?? {};

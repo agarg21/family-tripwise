@@ -369,7 +369,7 @@
               "until": "2026-12-13"
             },
             {
-              "text": "Sun Dec 20, 5:30 p.m.",
+              "text": "Sun Dec 20; leaves Shelter Island 5:30 p.m., downtown later",
               "from": "2026-12-14",
               "until": "2026-12-20"
             }
@@ -446,7 +446,7 @@
           "name": "Las Posadas in Old Town",
           "place": "Plaza de Armas, Old Town San Diego State Historic Park, 4002 Wallace St",
           "table_place": "Old Town San Diego State Historic Park",
-          "dates": "Sat Dec 19, 2026, 5 p.m. in two news reports, to 7 p.m. in one. Visit San Diego says 4 p.m., so check before you go",
+          "dates": "Sat Dec 19, 2026, 5 to 7 p.m. in local news. Visit San Diego says 4 p.m., so come by 4 to be safe, or check before you go",
           "table_when": "Sat Dec 19, 5 to 7 p.m. (one listing says 4)",
           "answer_when": "Sat Dec 19, 5 to 7 p.m. (one listing says 4)",
           "start_on": "2026-12-19",
@@ -1036,7 +1036,7 @@
           "end_on": "2026-12-22",
           "free": false,
           "cost_note": "Neither mentions fees.",
-          "outside_price": "≈ $70 for 4, our sum from its shows in San Ysidro earlier this month (read Dec 17)",
+          "outside_price": "≈ $70 for 4, our sum from its earlier San Ysidro shows (read Dec 17)",
           "outside_first": true,
           "cost_priced": "$25 adults and $10 under 12 at this month's San Ysidro run, per The Front, an arts center there. The Star-News gives $10 to $25 a ticket after listing both runs.",
           "kids": [
@@ -1576,7 +1576,7 @@
           "from": "2026-12-15",
           "until": "2026-12-20",
           "name": "Last Santa trains and boat parade",
-          "text": "North Pole Limited runs its last trains Dec 18 to 20. The free Bay Parade of Lights has one night left, Sun Dec 20 at 5:30 p.m.",
+          "text": "North Pole Limited runs its last trains Dec 18 to 20. The free Bay Parade of Lights has one night left, Sun Dec 20: boats leave Shelter Island at 5:30 p.m. and reach downtown later.",
           "href": "#north-pole-limited"
         },
         {

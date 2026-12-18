@@ -94,7 +94,7 @@ test("every card shows its check date and official link; family notes are labell
   assert.equal(cards.length, items.filter((i) => i.expires_on >= latestObservation).length);
   for (const card of cards) {
     const isThirdParty = items.find((i) => card.includes(`id="${i.id}"`))?.third_party;
-    assert.match(card, isThirdParty ? /Not yet confirmed officially:[\s\S]*Third-party report, read [A-Z][a-z]+ \d{1,2}, 20\d\d: <a href="https:\/\// : /Official pages?, checked [A-Z][a-z]+ \d{1,2}, 20\d\d: <a href="https:\/\//);
+    assert.match(card, isThirdParty ? /Not yet confirmed officially:[\s\S]*Third-party report, read [A-Z][a-z]+ \d{1,2}, 20\d\d: <a href="https:\/\// : /(?:Official pages?|Tourism board listing), checked [A-Z][a-z]+ \d{1,2}, 20\d\d: <a href="https:\/\//);
     assert.match(card, /<dt>Family note<\/dt>/);
     const credit = items.find((i) => card.includes(`id="${i.id}"`))?.credit;
     if (credit) assert.ok(card.includes(`First reported by <a href="${credit.url}">`), "credited outlet is linked outside the official label");
@@ -230,9 +230,14 @@ test("the Black Friday page is promoted only during the sales", () => {
 test("San Diego's free weekend: Las Posadas shows both start times, the boat parade its last night (read Dec 15-17)", () => {
   const card = (id, day) => thisWeekPage(items, day).match(new RegExp(`id="${id}"[\\s\\S]*?</article>`))?.[0] ?? "";
   const walk = card("san-diego-las-posadas-2026", "2026-12-18");
-  assert.match(walk, /News sites say 5 to 7 p\.m\.; the tourism board says 4 p\.m\./);
+  assert.match(walk, /5 to 7 p\.m\. in local news; the tourism board says 4\./);
+  assert.match(walk, /Tourism board listing, checked December 17, 2026/);
   assert.match(walk, /Not the venue:[\s\S]*Times of San Diego/);
   assert.equal(card("san-diego-las-posadas-2026", "2026-12-20"), "");
-  assert.match(card("san-diego-bay-parade-of-lights-2026", "2026-12-20"), /5:30 p\.m\./);
+  const boats = card("san-diego-bay-parade-of-lights-2026", "2026-12-20");
+  assert.match(boats, /leave Shelter Island at 5:30 p\.m\. and reach downtown later/);
+  // The downtown passing time is the Symphony's, never shown without its name.
+  assert.equal((boats.match(/6:10/g) ?? []).length, (boats.match(/Symphony[^<]*6:10/g) ?? []).length);
+  for (const id of ["san-diego-las-posadas-2026", "san-diego-bay-parade-of-lights-2026"]) assert.doesNotMatch(JSON.stringify(items.find((i) => i.id === id).post), /official page|6:10/);
   assert.equal(card("san-diego-bay-parade-of-lights-2026", "2026-12-21"), "");
 });

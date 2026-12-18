@@ -315,7 +315,7 @@ export function reelContent(record) {
     { name: "hook", seconds: 1.6, say: sayLine(record), tag: ["Family event", record.city], word: free ? "Free" : null, price: free ? null : familyPrice(cost), title, sub, date: dateChip(when) },
     { name: "facts", seconds: 2.8, tag: ["Family event", record.city], rows: [["When", when], ["Cost", cost]] },
     { name: "tip", seconds: 2.4, tag: ["Family event", record.city], tip: record.catch, note: sameStart(record.family_chip, record.catch) ? null : record.family_chip },
-    { name: "end", seconds: 1.4, key: [free ? "Free" : null, dateChip(when)], page: ["This week", "family events by city"], checked: `Checked ${checkedShort(shortDate(record.observed_on))} on the official page. Confirm before booking.` },
+    { name: "end", seconds: 1.4, key: [free ? "Free" : null, dateChip(when)], page: ["This week", "family events by city"], checked: record.checked ? `${checkedShort(record.checked)} Confirm before you go.` : `Checked ${checkedShort(shortDate(record.observed_on))} on the official page. Confirm before booking.` },
   ];
 }
 

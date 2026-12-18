@@ -61,29 +61,29 @@
       "expires_at": "2026-12-19T00:00:00-05:00",
       "source": {
         "official_url": "https://www.sandiego.org/events-festivals/las-posadas-in-old-town-san-diego/78ad5e38cc5811f1a7f2",
-        "label": "Visit San Diego listing (the tourism board)",
+        "label": "Visit San Diego listing",
         "observed_on": "2026-12-17"
       },
       "page": "https://familytripwise.com/this-week/",
       "image": {
-        "path": "site/social/cards/san-diego-las-posadas-2026-04c323461b.jpg",
-        "url": "https://familytripwise.com/social/cards/san-diego-las-posadas-2026-04c323461b.jpg",
+        "path": "site/social/cards/san-diego-las-posadas-2026-e9687ac562.jpg",
+        "url": "https://familytripwise.com/social/cards/san-diego-las-posadas-2026-e9687ac562.jpg",
         "width": 1080,
         "height": 1350,
-        "alt": "Family event · San Diego. Las Posadas in Old Town San Diego: free Christmas procession, Sat Dec 19. Checked on the official page December 17, 2026."
+        "alt": "Family event · San Diego. Las Posadas in Old Town San Diego: free Christmas procession, Sat Dec 19. Checked on sandiego.org and local news sites on December 17."
       },
       "platforms": {
         "threads": {
-          "text": "Las Posadas in Old Town San Diego: free Christmas procession, Sat Dec 19\n\nWhen: Sat Dec 19, Old Town. News sites say 5 to 7 p.m.; the tourism board says 4 p.m. start. Check first.\n\nCost: Free, per Visit San Diego.\n\nParking is limited. Arrive early or take transit.\n\nChecked on sandiego.org on December 17.\n\n#SanDiegoWithKids",
+          "text": "Las Posadas in Old Town San Diego: free Christmas procession, Sat Dec 19\n\nWhen: Sat Dec 19, 5 to 7 p.m. in local news; the tourism board says 4. Come by 4 to be safe.\n\nCost: Free.\n\nWalk with Joseph and Mary past six stops, then live music. Parking is limited, so come early.\n\nChecked on sandiego.org and local news sites on December 17.\n\n#SanDiegoWithKids",
           "link": "https://familytripwise.com/this-week/?utm_source=threads&utm_medium=social&utm_campaign=2026-12-18-san-diego-las-posadas-2026#san-diego-las-posadas-2026"
         },
         "facebook": {
-          "text": "Las Posadas in Old Town San Diego: free Christmas procession, Sat Dec 19\n\nWhen: Sat Dec 19, Old Town. News sites say 5 to 7 p.m.; the tourism board says 4 p.m. start. Check first.\n\nCost: Free, per Visit San Diego.\n\nParking is limited. Arrive early or take transit.\n\nChecked on sandiego.org on December 17.",
+          "text": "Las Posadas in Old Town San Diego: free Christmas procession, Sat Dec 19\n\nWhen: Sat Dec 19, 5 to 7 p.m. in local news; the tourism board says 4. Come by 4 to be safe.\n\nCost: Free.\n\nWalk with Joseph and Mary past six stops, then live music. Parking is limited, so come early.\n\nChecked on sandiego.org and local news sites on December 17.",
           "link": "https://familytripwise.com/this-week/?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-18-san-diego-las-posadas-2026#san-diego-las-posadas-2026"
         },
         "pinterest": {
           "title": "Las Posadas in Old Town San Diego: free Christmas procession, Sat Dec 19",
-          "text": "When: Sat Dec 19, Old Town. News sites say 5 to 7 p.m.; the tourism board says 4 p.m. start. Check first.\n\nCost: Free, per Visit San Diego.\n\nParking is limited. Arrive early or take transit.\n\nChecked on sandiego.org on December 17.",
+          "text": "When: Sat Dec 19, 5 to 7 p.m. in local news; the tourism board says 4. Come by 4 to be safe.\n\nCost: Free.\n\nWalk with Joseph and Mary past six stops, then live music. Parking is limited, so come early.\n\nChecked on sandiego.org and local news sites on December 17.",
           "link": "https://familytripwise.com/this-week/?utm_source=pinterest&utm_medium=social&utm_campaign=2026-12-18-san-diego-las-posadas-2026#san-diego"
         }
       }
@@ -139,7 +139,7 @@
     },
     {
       "item_id": "busch-gardens-williamsburg-2027-fun-card",
-      "reason": "today is for this weekend's free events; the deal slot moves to Dec 19"
+      "reason": "this weekend's one-day events first; one deal a day, and Six Flags Fiesta Texas takes the Dec 19 deal slot"
     }
   ]
 }

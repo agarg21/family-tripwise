@@ -147,6 +147,7 @@ export function sourceRecords({ items = readFreshItems(), checks = readDealCheck
     ],
     short: [`When: ${item.post?.when ?? brief(item.when)}`, `Cost: ${item.post?.cost ?? brief(item.cost)}`],
     catch: item.post?.catch ?? null,
+    checked: item.post?.checked ?? null,
     family_chip: item.post?.chip ?? sentences(item.family)[0],
     extra: [sentences(item.family)[0], sentences(item.booking)[0]],
     full: [`When: ${item.when}`, `Cost: ${item.cost}`, `Booking: ${item.booking}`, `Family note: ${item.family}`],
@@ -366,7 +367,7 @@ h1{font-size:64px;line-height:1.12;margin-top:20px;font-weight:800;text-wrap:bal
 </style></head><body>
 <div class="top"><p class="kicker">${esc(record.kicker)}</p><h1>${esc(record.title)}</h1></div>
 <div class="mid">${rows}<p class="fam"><b>Good to know</b>${esc(record.family_chip)}</p></div>
-<div class="foot"><div class="fl">${LOGO_SVG}<div><p class="w n">family<b>tripwise</b></p><p>Events checked for US families · familytripwise.com<br>Checked ${esc(shortDate(record.observed_on).replace(/\b(Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]+/, "$1"))} on the official page. Confirm before booking.</p></div></div></div>
+<div class="foot"><div class="fl">${LOGO_SVG}<div><p class="w n">family<b>tripwise</b></p><p>Events checked for US families · familytripwise.com<br>${record.checked ? `${esc(record.checked.replace(/\b(Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]+/, "$1"))} Confirm before you go.` : `Checked ${esc(shortDate(record.observed_on).replace(/\b(Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]+/, "$1"))} on the official page. Confirm before booking.`}</p></div></div></div>
 <script>
 // Size type up to fill the card, then down until everything fits; the renderer refuses a card that still overflows.
 {const m=document.querySelector('.mid'),fits=()=>m.scrollHeight<=m.clientHeight&&document.body.scrollHeight<=1350;
@@ -457,7 +458,7 @@ function variantsV2(record) {
 // the page.
 export const EVENT_POST_MAX = 400;
 export function eventBody(record) {
-  const checked = `Checked on ${new URL(record.official_url).hostname.replace(/^www\./, "")} on ${shortDate(record.observed_on)}.`;
+  const checked = record.checked ?? `Checked on ${new URL(record.official_url).hostname.replace(/^www\./, "")} on ${shortDate(record.observed_on)}.`;
   return [record.title, ...record.short, record.catch, checked].join("\n\n");
 }
 
@@ -511,7 +512,7 @@ export function readQueue(date, dir = queueDir) {
 
 const cardAlt = (r) => (r.v2
   ? `Family Deal Check card: ${r.v2.lines[0]}${r.v2.spend ? ` ${r.v2.spend}` : ""} ${r.v2.lines[1]} ${r.v2.lines[2]} ${r.v2.ss ? r.v2.deadline_line.replace(/\.$/, "") : r.v2.deadline}.${r.v2.hero_alt ? ` Photo: ${r.v2.hero_alt}.` : ""}`
-  : `${r.kicker}. ${r.title}. Checked on the official page ${longDate(r.observed_on)}.`);
+  : `${r.kicker}. ${r.title}. ${r.checked ?? `Checked on the official page ${longDate(r.observed_on)}.`}`);
 
 // Events are shareable once verified; a deal check only with a worth_it or only_for verdict and, per owner
 // D22, only when it is a real deal (spend-vs-save card built from observed figures, saving at least 5%).

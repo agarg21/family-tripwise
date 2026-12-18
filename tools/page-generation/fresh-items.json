@@ -2189,9 +2189,10 @@
       "expires_on": "2026-12-24",
       "third_party": false,
       "post": {
-        "when": "Puppet carol service Thu Dec 24, 4-5:30 p.m. Most days 9:30 a.m.-5 p.m.",
-        "cost": "Free; $20 a person suggested. No passes needed for Christmas Eve.",
-        "catch": "One cathedral page still mentions paid tickets. Dec 24-25 visiting hours aren't posted."
+        "when": "Puppet carol service Thu Dec 24, 4-5:30 p.m. Visits Mon-Sat 9:30 a.m.-5 p.m., Sun from noon.",
+        "cost": "Free; $20 a person suggested donation. No passes needed for Christmas Eve.",
+        "catch": "One cathedral page still mentions paid tickets. Dec 24-25 visiting hours aren't posted.",
+        "chip": "Giant puppets retell the Christmas story. Music starts at 3:40 p.m. Subway 1, B or C to 110th St."
       }
     },
     {
@@ -2248,7 +2249,7 @@
       "booking": "The listing shows no sign-up. Parking around Old Town is limited; organizers suggest arriving early or taking transit, per GSM News.",
       "family": "You walk from stop to stop, six in all, as Joseph and Mary look for a room. Everyone joins the call-and-response verses, then there's live music and refreshments. We found no stroller notes.",
       "official_url": "https://www.sandiego.org/events-festivals/las-posadas-in-old-town-san-diego/78ad5e38cc5811f1a7f2",
-      "source_label": "Visit San Diego listing (the tourism board)",
+      "source_label": "Visit San Diego listing",
       "more_sources": [
         {
           "label": "Times of San Diego weekend guide: 5 p.m. start (news, Dec 17)",
@@ -2267,21 +2268,23 @@
       "expires_on": "2026-12-19",
       "third_party": false,
       "post": {
-        "when": "Sat Dec 19, Old Town. News sites say 5 to 7 p.m.; the tourism board says 4 p.m. start. Check first.",
-        "cost": "Free, per Visit San Diego.",
-        "catch": "Parking is limited. Arrive early or take transit.",
-        "chip": "Walk with Joseph and Mary through six stops, then live music and refreshments."
-      }
+        "when": "Sat Dec 19, 5 to 7 p.m. in local news; the tourism board says 4. Come by 4 to be safe.",
+        "cost": "Free.",
+        "catch": "Walk with Joseph and Mary past six stops, then live music. Parking is limited, so come early.",
+        "chip": "Expect call-and-response verses along the way and refreshments afterward.",
+        "checked": "Checked on sandiego.org and local news sites on December 17."
+      },
+      "page_label": "Tourism board listing"
     },
     {
       "id": "san-diego-bay-parade-of-lights-2026",
       "type": "event",
       "city": "San Diego",
       "title": "San Diego Bay Parade of Lights: free boat parade, last night Sun Dec 20",
-      "when": "Sunday, December 20, 2026. Boats leave Shelter Island at 5:30 p.m. and reach the downtown Embarcadero later, about 6:10 to 6:40 p.m. per the San Diego Symphony, subject to change.",
+      "when": "Sunday, December 20, 2026. Boats leave Shelter Island at 5:30 p.m. and reach downtown later. The San Diego Symphony, which has a bayside concert that afternoon, says they pass the Embarcadero from about 6:10 to 6:40 p.m., subject to change.",
       "cost": "Free to watch, per the parade organizer.",
       "booking": "Nothing to book to watch from shore. Parking is limited, and the organizer suggests the trolley.",
-      "family": "It takes about an hour to pass any one spot. The organizer says the north and south ends of the Embarcadero are less crowded.",
+      "family": "The organizer says the parade takes about an hour to pass any one spot, longer than the Symphony's window, so arrive early and allow the full hour. It says the north and south ends of the Embarcadero are less crowded.",
       "official_url": "https://sdparadeoflights.org/parade-schedule-route/",
       "source_label": "Parade organizer's schedule and route",
       "more_sources": [
@@ -2297,10 +2300,10 @@
       "expires_on": "2026-12-20",
       "third_party": false,
       "post": {
-        "when": "Sun Dec 20. Leaves Shelter Island at 5:30 p.m., downtown about 6:10 to 6:40 p.m.",
+        "when": "Sun Dec 20. Boats leave Shelter Island at 5:30 p.m. and reach downtown later.",
         "cost": "Free to watch from shore.",
         "catch": "Parking is limited; the organizer suggests the trolley.",
-        "chip": "About an hour to pass any one spot. The Embarcadero's north and south ends are less crowded."
+        "chip": "Allow about an hour once the boats reach you. The Embarcadero's north and south ends are less crowded."
       }
     }
   ]
