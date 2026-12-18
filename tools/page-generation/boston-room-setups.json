@@ -38,12 +38,13 @@
     "Boston at Christmas with kids"
    ]
   ],
+  "price_method_note": "Residence Inn Cambridge had no search of its own: its price comes from the search for the Back Bay/Fenway Residence Inn, which listed both.",
   "price_receipts": [
-   "dataforseo-g18-bos-a-2026-11-22.json",
-   "dataforseo-g18-bos-b-2026-11-22.json",
-   "dataforseo-g18-bos-c-2026-11-22.json",
-   "dataforseo-g18-bos-d-2026-11-22.json",
-   "dataforseo-g18-bos-retry-2026-11-22.json",
+   "dataforseo-g18-bos-a-2026-12-17.json",
+   "dataforseo-g18-bos-b-2026-12-17.json",
+   "dataforseo-g18-bos-c-2026-12-17.json",
+   "dataforseo-g18-bos-d-2026-12-17.json",
+   "dataforseo-g18-bos-retry-2026-12-17.json",
    "dataforseo-boston-room-setups-prices-a-2026-12-12.json",
    "dataforseo-boston-room-setups-prices-b-2026-12-12.json",
    "dataforseo-boston-room-setups-prices-c-2026-12-12.json",

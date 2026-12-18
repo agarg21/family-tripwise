@@ -129,3 +129,16 @@ test("New York City: newest search wins, every hotel has a fee line and the catc
   broken.page.top_picks[0].id = "nowhere";
   assert.throws(() => validateRoomSetups(broken), /top_picks/);
 });
+
+test("a room page uses a hotel's own search before another hotel's search that happens to list it", () => {
+  const boston = allRoomSetups().find((d) => d.page.city === "Boston");
+  const title = "Residence Inn by Marriott Boston Downtown/South End", hotel = { price_title: title };
+  const search = (label, day, price, others = []) => ["2027-01-22", "2027-01-23"].map((check_in) => ({ label, nights: 1, check_in, party: { adults: 2, child_ages: [5, 8] }, checked_at: `${day} 15:00:00 +00:00`, matched: [{ title, price, currency: "USD", is_paid: false }, ...others] }));
+  const own = search("own", "2026-12-12", 146), shared = search("sister", "2026-12-17", 199, [{ title: "Residence Inn by Marriott Boston Back Bay/Fenway", price: 319, currency: "USD", is_paid: false }]);
+  assert.equal(roomSetupPrice(boston, hotel, "2026-12-17", [...shared, ...own]).average, 146);
+  assert.equal(roomSetupPrice(boston, hotel, "2026-12-17", shared).average, 199, "the shared search counts when it is the only one");
+  // Two keywords on one day: the first counts; the second only fills a gap. A newer day without a price stays blank.
+  const second = search("own2", "2026-12-12", 180).map((s) => ({ ...s, checked_at: "2026-12-12 15:05:00 +00:00" }));
+  assert.equal(roomSetupPrice(boston, hotel, "2026-12-17", [...second, ...own]).average, 146);
+  assert.equal(roomSetupPrice(boston, hotel, "2026-12-17", [...own, ...search("own3", "2026-12-16", null)]), null);
+});

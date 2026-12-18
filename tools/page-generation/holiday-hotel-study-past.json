@@ -154,29 +154,29 @@
      "hotels": 2,
      "up": 1,
      "down": 1,
-     "medianChange": -3,
-     "low": -29,
-     "high": 22,
+     "medianChange": -7,
+     "low": -38,
+     "high": 24,
      "seen": [
-      "2026-11-22"
+      "2026-12-17"
      ],
      "pairs": [
       {
        "title": "Universal's Cabana Bay Beach Resort",
-       "normal": 605,
-       "holiday": 428,
-       "change": -29,
+       "normal": 668,
+       "holiday": 414,
+       "change": -38,
        "seen": [
-        "2026-11-22"
+        "2026-12-17"
        ]
       },
       {
        "title": "Holiday Inn Resort Orlando Suites - Waterpark by IHG",
-       "normal": 381,
-       "holiday": 463,
-       "change": 22,
+       "normal": 340,
+       "holiday": 420,
+       "change": 24,
        "seen": [
-        "2026-11-22"
+        "2026-12-17"
        ]
       }
      ]
@@ -377,40 +377,40 @@
      "id": "dc",
      "name": "Washington DC",
      "hotels": 3,
-     "up": 1,
-     "down": 2,
-     "medianChange": -6,
-     "low": -8,
-     "high": 1,
+     "up": 2,
+     "down": 1,
+     "medianChange": 17,
+     "low": -5,
+     "high": 34,
      "seen": [
-      "2026-11-22"
+      "2026-12-17"
      ],
      "pairs": [
       {
        "title": "Embassy Suites by Hilton Washington DC Convention Center",
-       "normal": 416,
-       "holiday": 392,
-       "change": -6,
+       "normal": 317,
+       "holiday": 371,
+       "change": 17,
        "seen": [
-        "2026-11-22"
+        "2026-12-17"
        ]
       },
       {
        "title": "Homewood Suites by Hilton Washington, D.C. Downtown",
-       "normal": 358,
-       "holiday": 330,
-       "change": -8,
+       "normal": 368,
+       "holiday": 348,
+       "change": -5,
        "seen": [
-        "2026-11-22"
+        "2026-12-17"
        ]
       },
       {
        "title": "Pendry Washington DC - The Wharf",
-       "normal": 1252,
-       "holiday": 1260,
-       "change": 1,
+       "normal": 1310,
+       "holiday": 1760,
+       "change": 34,
        "seen": [
-        "2026-11-22"
+        "2026-12-17"
        ]
       }
      ]
@@ -418,32 +418,41 @@
     {
      "id": "boston",
      "name": "Boston",
-     "hotels": 2,
-     "up": 1,
+     "hotels": 3,
+     "up": 2,
      "down": 1,
-     "medianChange": 3,
+     "medianChange": 14,
      "low": -7,
-     "high": 12,
+     "high": 33,
      "seen": [
-      "2026-11-22"
+      "2026-12-17"
      ],
      "pairs": [
       {
-       "title": "Hilton Boston Park Plaza",
-       "normal": 478,
-       "holiday": 535,
-       "change": 12,
+       "title": "Residence Inn by Marriott Boston Back Bay/Fenway",
+       "normal": 598,
+       "holiday": 557,
+       "change": -7,
        "seen": [
-        "2026-11-22"
+        "2026-12-17"
+       ]
+      },
+      {
+       "title": "Hilton Boston Park Plaza",
+       "normal": 461,
+       "holiday": 525,
+       "change": 14,
+       "seen": [
+        "2026-12-17"
        ]
       },
       {
        "title": "The Langham, Boston",
-       "normal": 1270,
-       "holiday": 1187,
-       "change": -7,
+       "normal": 1225,
+       "holiday": 1633,
+       "change": 33,
        "seen": [
-        "2026-11-22"
+        "2026-12-17"
        ]
       }
      ]
@@ -697,31 +706,31 @@
      "id": "orlando",
      "name": "Orlando",
      "hotels": 2,
-     "up": 2,
-     "down": 0,
-     "medianChange": 2,
-     "low": 2,
-     "high": 2,
+     "up": 1,
+     "down": 1,
+     "medianChange": -9,
+     "low": -19,
+     "high": 1,
      "seen": [
-      "2026-11-22"
+      "2026-12-17"
      ],
      "pairs": [
       {
        "title": "Universal's Cabana Bay Beach Resort",
-       "normal": 605,
-       "holiday": 618,
-       "change": 2,
+       "normal": 668,
+       "holiday": 538,
+       "change": -19,
        "seen": [
-        "2026-11-22"
+        "2026-12-17"
        ]
       },
       {
        "title": "Holiday Inn Resort Orlando Suites - Waterpark by IHG",
-       "normal": 381,
-       "holiday": 388,
-       "change": 2,
+       "normal": 340,
+       "holiday": 342,
+       "change": 1,
        "seen": [
-        "2026-11-22"
+        "2026-12-17"
        ]
       }
      ]
@@ -922,31 +931,31 @@
      "id": "dc",
      "name": "Washington DC",
      "hotels": 2,
-     "up": 2,
-     "down": 0,
-     "medianChange": 22,
-     "low": 14,
-     "high": 30,
+     "up": 1,
+     "down": 1,
+     "medianChange": 21,
+     "low": -8,
+     "high": 50,
      "seen": [
-      "2026-11-22"
+      "2026-12-17"
      ],
      "pairs": [
       {
        "title": "Embassy Suites by Hilton Washington DC Convention Center",
-       "normal": 416,
+       "normal": 317,
        "holiday": 474,
-       "change": 14,
+       "change": 50,
        "seen": [
-        "2026-11-22"
+        "2026-12-17"
        ]
       },
       {
        "title": "Homewood Suites by Hilton Washington, D.C. Downtown",
-       "normal": 358,
-       "holiday": 467,
-       "change": 30,
+       "normal": 368,
+       "holiday": 337,
+       "change": -8,
        "seen": [
-        "2026-11-22"
+        "2026-12-17"
        ]
       }
      ]
@@ -955,31 +964,31 @@
      "id": "boston",
      "name": "Boston",
      "hotels": 2,
-     "up": 0,
-     "down": 2,
-     "medianChange": -10,
-     "low": -17,
-     "high": -4,
+     "up": 1,
+     "down": 1,
+     "medianChange": 5,
+     "low": -4,
+     "high": 14,
      "seen": [
-      "2026-11-22"
+      "2026-12-17"
      ],
      "pairs": [
       {
        "title": "Hilton Boston Park Plaza",
-       "normal": 478,
-       "holiday": 460,
+       "normal": 461,
+       "holiday": 442,
        "change": -4,
        "seen": [
-        "2026-11-22"
+        "2026-12-17"
        ]
       },
       {
        "title": "The Langham, Boston",
-       "normal": 1270,
-       "holiday": 1058,
-       "change": -17,
+       "normal": 1225,
+       "holiday": 1398,
+       "change": 14,
        "seen": [
-        "2026-11-22"
+        "2026-12-17"
        ]
       }
      ]

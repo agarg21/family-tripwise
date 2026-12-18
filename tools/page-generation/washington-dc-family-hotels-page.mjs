@@ -34,7 +34,7 @@ export const dcPricesWithdrawnOn = "2026-10-30";
 // G18 (OWNER D39, docs/plan/hotel-price-samples.md): a family of 4 on a normal Fri-Sun weekend plus Christmas and New Year
 // weekends, and a family of 5 on the normal weekend. Each night is a 1-night Google Hotels search, so per night by
 // construction. Google names no room, so a figure is the hotel's listing, not the exact suite. Receipts:
-export const dcGoogleReceiptFiles = ["a", "b", "c"].map(part => `dataforseo-g18-dc-${part}-2026-11-22.json`);
+export const dcGoogleReceiptFiles = ["a", "b", "c"].map(part => `dataforseo-g18-dc-${part}-2026-12-17.json`);
 const dcSearches = dcGoogleReceiptFiles.flatMap(name => read(name).searches);
 const dcGoogle = {
   "dc-embassy-deluxe-double": { prefix: "embassy", title: "Embassy Suites by Hilton Washington DC Convention Center", short: "Embassy Suites, Convention Center" },
@@ -42,7 +42,7 @@ const dcGoogle = {
   "dc-pendry-two-bedroom": { prefix: "pendry", title: "Pendry Washington DC - The Wharf", short: "Pendry, The Wharf" } };
 const dcSets = { weekend: { tags: ["jan22", "jan23"], label: "Fri–Sun, Jan 22–24, 2027" }, christmas: { tags: ["dec25", "dec26"], label: "Christmas weekend, Fri Dec 25 – Sun Dec 27, 2026", dates: "Dec 25–27, 2026" }, newYear: { tags: ["jan01", "jan02"], label: "New Year's weekend, Fri Jan 1 – Sun Jan 3, 2027", dates: "Jan 1–3, 2027" } };
 const dcKids4 = [5, 8], dcKids5 = [4, 8, 12];
-export const dcSeen = "2026-11-22";
+export const dcSeen = "2026-12-17";
 export const dcToday = process.env.FT_BUILD_DATE || easternDate();
 // A sample leaves the page 7 days before its first night (weekendLive), so a passed stay is never a planning price.
 export function dcWeekend(id, set = "weekend", today = dcToday, five = false) {
@@ -58,8 +58,8 @@ const byPrice = (ids, set, today) => [...ids].sort((a, b) => (dcWeekend(a, set, 
 const dcIds = Object.keys(dcGoogle);
 // Glance band across the family-of-4 weekend, e.g. "$176-$582"; null when no sample is live.
 export const dcGlanceBand = (today = dcToday) => { const values = dcIds.map(id => dcWeekend(id, "weekend", today)).filter(weekend => weekend?.both).map(weekend => weekend.average); return values.length ? `${dollars(Math.min(...values))}-${dollars(Math.max(...values))}` : null; };
-const dcSeenText = "November 22, 2026";
-const dcSeenShort = "Nov 22";
+const dcSeenText = "December 17, 2026";
+const dcSeenShort = "Dec 17";
 const dcBasis = `Estimates from Google Hotels listings seen ${dcSeenText}: one 1-night search for each night. Room type not shown; taxes and fees may be extra. Not a quote.`;
 const sampleLine = (room, today) => { const weekend = dcWeekend(room.id, "weekend", today); if (!weekend) return null; const five = dcWeekend(room.id, "weekend", today, true);
   return `<strong>${nightText(weekend)}</strong><p>${weekend.both ? `${dollars(weekend.total)} for ${dcSets.weekend.label}` : dcSets.weekend.label}</p><p>Family of 5: ${five ? nightText(five).replace(" a night", "") : "no price shown"}</p>`; };
@@ -91,7 +91,7 @@ function holidayVsWeekend(today) {
 function holidaySection(today) {
   const christmas = holidayTable("christmas", "Christmas weekend", today), newYear = holidayTable("newYear", "New Year's weekend", today);
   if (!christmas && !newYear) return "";
-  return `<section id="holiday-prices"><h2>Christmas and New Year prices</h2>
+  return `<section id="holiday-prices"><h2>${christmas && newYear ? "Christmas and New Year" : christmas ? "Christmas" : "New Year"} prices</h2>
 <p>Friday to Sunday, 2 nights. Prices and rooms change fast; check live. ${holidayVsWeekend(today)}</p>
 ${christmas}${newYear}<p class="dc-table-basis">${e(dcBasis)}</p></section>`;
 }

@@ -68,15 +68,23 @@ export function validateRoomSetups(data) {
 }
 
 const etDay = (stamp) => new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(stamp.replace(" +00:00", "Z").replace(" ", "T")));
-// One night: the hotel's own keyword search (its exact Google title in `matched`), newest by checked_at. If that newest
-// search shows no price, the night is unpriced: an older figure is never carried forward.
+// One night: the hotel's own keyword search (its exact Google title in `matched`), newest day first. If that day's searches
+// show no price, the night is unpriced: an older figure is never carried forward. Two keywords on one day: the first one
+// counts and the second only fills a missing price, as on the hotel pages (weekend-hotel-samples.mjs).
+const listedPrice = (search, title) => {
+  const rows = search.matched.filter((row) => row.title === title);
+  return rows.length === 1 && !rows[0].is_paid && rows[0].currency === "USD" && Number.isInteger(rows[0].price) && rows[0].price > 0 ? rows[0].price : null;
+};
 function night(all, title, checkIn, kids) {
-  const own = all.filter((s) => s.nights === 1 && s.check_in === checkIn && s.party.adults === 2 && s.party.child_ages.join() === kids.join() && (s.matched ?? []).some((row) => row.title === title))
-    .sort((a, b) => b.checked_at.localeCompare(a.checked_at));
-  if (!own.length) return null;
-  const rows = own[0].matched.filter((row) => row.title === title);
-  const price = rows.length === 1 && !rows[0].is_paid && rows[0].currency === "USD" && Number.isInteger(rows[0].price) && rows[0].price > 0 ? rows[0].price : null;
-  return price === null ? null : { price, seen: etDay(own[0].checked_at) };
+  const found = all.filter((s) => s.nights === 1 && s.check_in === checkIn && s.party.adults === 2 && s.party.child_ages.join() === kids.join() && (s.matched ?? []).some((row) => row.title === title));
+  if (!found.length) return null;
+  // A search made for another hotel can list this one too (a "Residence Inn" search matches 17 Boston titles). When this
+  // hotel has a search that matched it alone, only those count; a shared search is used only when there is nothing else.
+  const alone = found.filter((s) => s.matched.length === 1), own = alone.length ? alone : found;
+  const newest = own.map((s) => etDay(s.checked_at)).sort().at(-1);
+  const sameDay = own.filter((s) => etDay(s.checked_at) === newest).sort((a, b) => a.checked_at.localeCompare(b.checked_at));
+  const hit = sameDay.find((s) => listedPrice(s, title) !== null);
+  return hit ? { price: listedPrice(hit, title), seen: newest } : null;
 }
 export function roomSetupPrice(data, hotel, today, all = roomSetupSearches(data)) {
   const drop = new Date(Date.parse(`${data.weekend.fri}T12:00:00Z`) - 7 * 86400000).toISOString().slice(0, 10);
@@ -190,7 +198,7 @@ ${bookedSection(data)}
 <section id="hotels"><h2>Hotel by hotel</h2><p>Each card says where its facts come from. "Listing" means a booking site, not the hotel itself. Each price is the cheapest room Google showed for a family of 4, maybe not the family room.</p></section>
 ${sorted.map((h) => card(data, h, prices[h.id], today)).join("\n")}
 <section id="before-booking"><h2>Before you book any of them</h2><ul><li>Search for everyone who will stay, with each child's age.</li><li>Book the named room type, not "run of house" or "room assigned at check-in".</li><li>Ask the hotel to confirm beds, sofa bed, crib and any connection in writing.</li><li>Get the full price with taxes and any nightly fee.</li></ul><p>Comparing areas and prices instead? ${pg.related.map(([u, t]) => link(u, t)).join(" · ")}</p></section>
-<section id="methodology"><h2>How we checked this page</h2><p>Desk research, not firsthand stays or a ranking.</p><details class="how-checked"><summary>Sources, prices and limits</summary><p>Room facts were read ${early ? `between ${e(longDate(early).replace(/, \d{4}$/, early.slice(0, 4) === data.read_on.slice(0, 4) ? "" : ", " + early.slice(0, 4)))} and ${e(longDate(data.read_on))}, as each card says,` : `on ${e(longDate(data.read_on))}${data.hotels.some((h) => sourcesOf(h).some((x) => x?.read_on)) ? " (a few pages earlier, as each card says)" : ""}`} from each hotel's own room page where it publishes them, and otherwise from a named booking-site listing. Each card says which. Booking sites sometimes disagree with each other; where they did, the card says so. "Not stated" means our source did not say.</p><p>${priced.length ? `Prices are Google Hotels listing prices pulled through DataForSEO on ${e(seen.map(longDate).filter((d, i, a) => a.indexOf(d) === i).join(" and "))}: one 1-night search per night for ${e(partyLong(data))}. Each night uses the hotel's own search, newest first; if that search showed no price, the night is left blank rather than filled from an older one. The headline is the average of Friday and Saturday; the weekend figure is their sum, both estimates. Google does not show which room it priced, or which taxes and fees it includes. Prices leave the page a week before the first night.` : "Google Hotels prices leave this page a week before the first sampled night, so none is shown now."}</p><p>${hasExtras && !data.hotels.some((h) => h.reported) && !Object.values(data.sections).some((s) => s.reported) ? "" : `"A family reported" notes are forum posts we read; we did not check them. `}No safety, stroller or stay experience is claimed. ${link("../about.html", "Our research and uncertainty policy")}</p></details></section></main>${siteEnd("../", path)}</body></html>\n`);
+<section id="methodology"><h2>How we checked this page</h2><p>Desk research, not firsthand stays or a ranking.</p><details class="how-checked"><summary>Sources, prices and limits</summary><p>Room facts were read ${early ? `between ${e(longDate(early).replace(/, \d{4}$/, early.slice(0, 4) === data.read_on.slice(0, 4) ? "" : ", " + early.slice(0, 4)))} and ${e(longDate(data.read_on))}, as each card says,` : `on ${e(longDate(data.read_on))}${data.hotels.some((h) => sourcesOf(h).some((x) => x?.read_on)) ? " (a few pages earlier, as each card says)" : ""}`} from each hotel's own room page where it publishes them, and otherwise from a named booking-site listing. Each card says which. Booking sites sometimes disagree with each other; where they did, the card says so. "Not stated" means our source did not say.</p><p>${priced.length ? `Prices are Google Hotels listing prices pulled through DataForSEO on ${e(seen.map(longDate).filter((d, i, a) => a.indexOf(d) === i).join(" and "))}: one 1-night search per night for ${e(partyLong(data))}. Each night uses the hotel's own search, newest first; if that search showed no price, the night is left blank rather than filled from an older one.${data.page.price_method_note ? ` ${e(data.page.price_method_note)}` : ""} The headline is the average of Friday and Saturday; the weekend figure is their sum, both estimates. Google does not show which room it priced, or which taxes and fees it includes. Prices leave the page a week before the first night.` : "Google Hotels prices leave this page a week before the first sampled night, so none is shown now."}</p><p>${hasExtras && !data.hotels.some((h) => h.reported) && !Object.values(data.sections).some((s) => s.reported) ? "" : `"A family reported" notes are forum posts we read; we did not check them. `}No safety, stroller or stay experience is claimed. ${link("../about.html", "Our research and uncertainty policy")}</p></details></section></main>${siteEnd("../", path)}</body></html>\n`);
 }
 export function writeRoomSetupsPages(writeSite, today = process.env.FT_BUILD_DATE || easternDate()) {
   for (const data of allRoomSetups()) writeSite(data.path, addHolidayLink(roomSetupsPage(data, today), data.path));

@@ -67,7 +67,7 @@ export const bostonPricesWithdrawnOn = "2026-10-31";
 // G18 (OWNER D39, docs/plan/hotel-price-samples.md): a family of 4 on a normal Fri-Sun weekend plus Christmas and New Year
 // weekends, and a family of 5 on the normal weekend. Each night is a 1-night Google Hotels search, so per night by
 // construction. Google names no room, so a figure is the hotel's listing, not the exact category. Receipts:
-export const bostonGoogleReceiptFiles = ["a", "b", "c", "d", "retry"].map(part => `dataforseo-g18-bos-${part}-2026-11-22.json`);
+export const bostonGoogleReceiptFiles = ["a", "b", "c", "d", "retry"].map(part => `dataforseo-g18-bos-${part}-2026-12-17.json`);
 const bostonSearches = bostonGoogleReceiptFiles.flatMap(name => read(name).searches);
 const bostonGoogle = {
   "boston-fenway-two-bedroom-tobt": { prefix: "residence", title: "Residence Inn by Marriott Boston Back Bay/Fenway", short: "Residence Inn, Back Bay/Fenway", brief: "Residence Inn" },
@@ -76,8 +76,8 @@ const bostonGoogle = {
   "boston-langham-club-two-bedroom": { prefix: "langham", title: "The Langham, Boston", short: "The Langham", brief: "The Langham" } };
 const bostonSets = { weekend: { tags: ["jan22", "jan23"], label: "Fri–Sun, Jan 22–24, 2027" }, christmas: { tags: ["dec25", "dec26"], dates: "Dec 25–27, 2026" }, newYear: { tags: ["jan01", "jan02"], dates: "Jan 1–3, 2027" } };
 const bostonKids4 = [5, 8], bostonKids5 = [4, 8, 12];
-export const bostonSeen = "2026-11-22";
-const bostonSeenShort = "Nov 22";
+export const bostonSeen = "2026-12-17";
+const bostonSeenShort = "Dec 17";
 export const bostonToday = process.env.FT_BUILD_DATE || easternDate();
 // A sample leaves the page 7 days before its first night (weekendLive), so a passed stay is never a planning price.
 export function bostonWeekend(id, set = "weekend", today = bostonToday, five = false) {
@@ -97,7 +97,7 @@ const bostonIds = Object.keys(bostonGoogle);
 // Glance band across hotels priced on both nights of the family-of-4 weekend, e.g. "$248-$625"; null when none is live.
 export const bostonGlanceBand = (today = bostonToday) => { const values = bostonIds.map(id => bostonWeekend(id, "weekend", today)).filter(weekend => weekend?.both).map(weekend => weekend.average); return values.length ? `${dollars(Math.min(...values))}-${dollars(Math.max(...values))}` : null; };
 const parkPlazaFee = () => `published $${parkPlazaFitnessPolicy().evidence.fee.displayed_daily_amount} a day destination charge (read Oct 10) may be extra`;
-const bostonBasis = "Estimates from Google Hotels listings seen November 22, 2026: one 1-night search for each night. Room type not shown; taxes and fees may be extra. Not a quote.";
+const bostonBasis = "Estimates from Google Hotels listings seen December 17, 2026: one 1-night search for each night. Room type not shown; taxes and fees may be extra. Not a quote.";
 const fiveLine = (id, today) => { const five = bostonWeekend(id, "weekend", today, true); return five?.any ? nightText(five) : "no price shown"; };
 export const bostonCsvFor = (today = bostonToday) => bostonBaseCsv.split("\n").map((line, index) => {
   if (!line) return line;

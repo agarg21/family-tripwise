@@ -33,9 +33,9 @@
    ]
   ],
   "price_receipts": [
-   "dataforseo-g18-orlando-a-2026-11-22.json",
-   "dataforseo-g18-orlando-b-2026-11-22.json",
-   "dataforseo-g18-orlando-c-2026-11-22.json",
+   "dataforseo-g18-orlando-a-2026-12-17.json",
+   "dataforseo-g18-orlando-b-2026-12-17.json",
+   "dataforseo-g18-orlando-c-2026-12-17.json",
    "dataforseo-orlando-room-setups-prices-a-2026-11-29.json",
    "dataforseo-orlando-room-setups-prices-b-2026-11-29.json",
    "dataforseo-orlando-room-setups-prices-c-2026-11-29.json"
@@ -105,7 +105,7 @@
    ],
    "room": "Family Suite Interior Entry",
    "beds": "2 queens and a full-size pull-out sofa",
-   "catch": "The living area is split off by a sliding partition; the page mentions no door. Its price was seen Nov 22, a week before the others.",
+   "catch": "The living area is split off by a sliding partition; the page mentions no door. Its price was seen Dec 17; the other prices here, Nov 29.",
    "source": {
     "kind": "official",
     "label": "Hotel's Family Suite page",
@@ -277,7 +277,7 @@
    ],
    "room": "Two Bedroom Suite",
    "beds": "1 queen + 1 bunk bed, 1 king + 1 bunk bed, or 1 queen + 2 single beds (hotel)",
-   "catch": "Three bed layouts share one name; ask which you get. Its price was seen Nov 22, a week before the others.",
+   "catch": "Three bed layouts share one name; ask which you get. Its price was seen Dec 17; the other prices here, Nov 29.",
    "source": {
     "kind": "official",
     "label": "Hotel's rooms page",

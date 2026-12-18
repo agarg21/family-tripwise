@@ -37,7 +37,7 @@ test("seven comparisons share 65 validated records without replacing source valu
   const ihg = records.find((r) => r.id === "orlando-holiday-inn");
   assert.equal(ihg.fields.fees.state, "disputed");
   if ((process.env.FT_BUILD_DATE || easternDate()) < "2027-01-15") {
-    assert.deepEqual([ihg.fields.price.value.amount_from, ihg.fields.price.value.amount_to, ihg.fields.price.observed_on], [179, 202, "2026-11-22"]);
+    assert.deepEqual([ihg.fields.price.value.amount_from, ihg.fields.price.value.amount_to, ihg.fields.price.observed_on], [168, 172, "2026-12-17"]);
     assert.equal(ihg.fields.price.value.party_basis, "2 adults and children 5, 8");
     assert.equal(records.find((r) => r.id === "orlando-art-of-animation").fields.price.value.amount_from, 540);
   }

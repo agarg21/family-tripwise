@@ -2,8 +2,8 @@
   "note": "sitemap <lastmod> ledger: lastmod changes only when the inner HTML of a page's <main> changes (shared chrome and <head> excluded since 2026-10-27; hashes were migrated from the same committed pages, keeping each lastmod) (set to that day, America/New_York). Seeded 2026-10-27: pages changed after the 2026-10-15 repo import use that commit date (observed). Pages unchanged since the import use an estimate, not an observed change date: the page's own Last updated/dateModified date when no later dated content appears on the page, else 2026-10-13 (last public release before the import; an upper bound, since earlier history is not in this repo).",
   "pages": {
     "index.html": {
-      "sha256": "0e87abda3531c9a1251eaea7882e74ed1f259ef96bf5e1891ba9d2723ece8fc1",
-      "lastmod": "2026-12-16"
+      "sha256": "b151128da5d670c9cbfe611a7a243bc05d78d5d55b060e1473080705ec3d38d8",
+      "lastmod": "2026-12-17"
     },
     "about.html": {
       "sha256": "1abd2b04020353945b351079828a5104c4e11fb9393e11bdf36269ae16f21e18",
@@ -486,32 +486,32 @@
       "lastmod": "2026-12-17"
     },
     "holidays/holiday-hotel-prices-family-of-4.html": {
-      "sha256": "c62d17dd68125cda8870819a932c6929b75b4ca3c6cfc0b28dfe3c9dcbd73932",
-      "lastmod": "2026-12-07"
+      "sha256": "ab228091fe31d283b6b77d5b3b60dc672a4ff7783565f11ada5cb86cfd565141",
+      "lastmod": "2026-12-17"
     },
     "where-to-stay/cancun-family-resorts.html": {
       "sha256": "d27567502dfcf6bf88d50d4192233d8417003170a56d210a9e1d761e33f18e66",
       "lastmod": "2026-12-10"
     },
     "where-to-stay/orlando-family-hotels.html": {
-      "sha256": "420fc71beb03f276d3149d395650a223de2b7a769b148b2a687634356d3e1bf3",
-      "lastmod": "2026-11-29"
+      "sha256": "64a6e1c059a652ee52d14b24bb4683a1e877cae4b2d9b816931e3010f913a904",
+      "lastmod": "2026-12-17"
     },
     "things-to-do/orlando-with-kids.html": {
       "sha256": "00b05ca1e24bcedb0990f659a56479bc55c4ae4951a8017c8a3704a83d6f58ed",
       "lastmod": "2026-12-17"
     },
     "where-to-stay/washington-dc-family-hotels.html": {
-      "sha256": "a831d4002e093ab8204e016aef6e3bd7396ca79a5693ef265dc6994dbb370f29",
-      "lastmod": "2026-12-12"
+      "sha256": "5786887756114c19b006ea45af0fc92c54f1505bb651ab4c02e0d94eb9999aff",
+      "lastmod": "2026-12-17"
     },
     "family-itinerary/washington-dc-with-kids.html": {
       "sha256": "ab994ca83b16cbb85b926b51a42396d37db0dfc7eea1f61c850dfb86bdb337a6",
       "lastmod": "2026-12-17"
     },
     "where-to-stay/boston-family-hotels.html": {
-      "sha256": "29b146cf2d1c55d36a1c7e33df681d2a5a977f1bec6d8501b4e7a3996995773b",
-      "lastmod": "2026-12-12"
+      "sha256": "36f19a6b7ad81cb9523692e35d4363bfbdb19066244e6c5bb64dac68d752bba1",
+      "lastmod": "2026-12-17"
     },
     "family-itinerary/boston-with-kids.html": {
       "sha256": "9a286dc8432916df2e115403cc1f413860a364ad0005b69f758eb452ba86e3b9",
@@ -550,8 +550,8 @@
       "lastmod": "2026-12-12"
     },
     "where-to-stay/orlando-family-hotel-rooms.html": {
-      "sha256": "340f775d76c874e8595f31e3d5936ed6a5b59c365eec439912a8f82de5e2cf50",
-      "lastmod": "2026-12-12"
+      "sha256": "66c077e76b29e2af665a1679b431f19658cab0f850fd367de8a6c6e7f62afcd9",
+      "lastmod": "2026-12-17"
     },
     "where-to-stay/las-vegas-family-hotel-rooms.html": {
       "sha256": "ae4c7fe7e043e29221a6ea582d8702bbc609b00fc26bbb1aaeab5078f22f9ce3",
@@ -562,12 +562,12 @@
       "lastmod": "2026-12-12"
     },
     "where-to-stay/boston-family-hotel-rooms.html": {
-      "sha256": "db9fc85d74b0cce7da81def42009cc598e4d1f0963a181430a1021900288e7b6",
-      "lastmod": "2026-12-12"
+      "sha256": "ed7df51d7276ab11ff214017803449091b2cb7195c6fcc5805e58264c3aa5056",
+      "lastmod": "2026-12-17"
     },
     "where-to-stay/washington-dc-family-hotel-rooms.html": {
-      "sha256": "ca368a2aa6c040eea34f4c1fae012d8f26b5eab456e6eb5b9236c105c7d50247",
-      "lastmod": "2026-12-12"
+      "sha256": "ea31a5544f9eafc3d1fcc63c9d9a83cf21b9151928668e0b2fb5c55eeaa5b8a0",
+      "lastmod": "2026-12-17"
     },
     "where-to-stay/san-antonio-family-hotels.html": {
       "sha256": "ad4bd2b1b3a314a980bed764b2b9582fb6eb2cea33a287edd11769303bbacdf8",
