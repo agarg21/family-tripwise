@@ -47,8 +47,9 @@ test("ski title names lift ticket prices only while the page shows them, and cou
 
 test("deal hub titles stay short on any day", () => {
   const checks = readDealChecks();
-  // Days on or after the newest check read (Six Flags passes re-read for Dec 17).
-  for (const day of ["2026-12-17", "2026-12-18", "2027-01-10"]) {
+  // From the newest check read on; Dec 28 is the first day only the later-offer fallback is open on the Black Friday page.
+  const newest = checks.map((c) => c.observed_on).sort().at(-1);
+  for (const day of [newest, ...["2026-12-28", "2027-01-10"].filter((d) => d > newest)]) {
     for (const html of [dealsHubPage(checks, day), blackFridayPage(checks, day)]) {
       const title = titleOf(html);
       assert.ok(title.length <= 60, `${day}: ${title}`);

@@ -2353,6 +2353,7 @@ section.fresh-city { padding-block: var(--s-5); }
   .deal-terms tbody th { width: auto; padding-bottom: 2px; border-top: 1px solid var(--line, #dde3e8); }
   .deal-terms tbody td { padding-top: 2px; border-top: 0; }
 }
+nav.deal-others { display: block; }
 .deal-others ul { padding-left: 20px; }
 .deal-others li { margin: 6px 0; }
 
