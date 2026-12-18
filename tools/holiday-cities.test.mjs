@@ -1700,6 +1700,20 @@ test("New York Christmas Day dinner (read Dec 18): five places add up for 4, a f
   assert.match(validateChristmasDinner({ ...city, christmas_dinner: { ...b, items: [{ ...fogo, kids: [0, 40] }] } }).join("\n"), /both kids[^]*add up/);
 });
 
+test("Chicago Christmas Day dinner (read Dec 18): five places add up for 4, tax and tip sums hold, leaves after Dec 25", () => {
+  const city = data.cities.chicago;
+  const page = (day) => holidayCityPage("chicago", data, day);
+  assert.deepEqual(validateChristmasDinner(city), []);
+  assert.deepEqual(city.christmas_dinner.items.map((it) => it.cost), [Math.round(2 * 15 + 2 * 7.95), Math.round(2 * 73 + 73 / 2), 2 * 75 + 2 * 18, 4 * 58, 2 * 150 + 75]);
+  assert.equal(Math.round(45.9 * 1.3075), 60); // 10.75% restaurant tax outside downtown + 20% tip
+  assert.equal(Math.round(182.5 * 1.3175), 240); // 11.75% downtown + 20% tip
+  assert.equal(Math.round(375 * 1.3525), 507); // 11.75% + Miru's 23.5% service fee
+  assert.equal(Math.round(182.5 * 1.3175 + 112), 352); // + Skydeck's lowest price for 4
+  assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$46 to \$375 for 4/);
+  assert.match(page("2026-12-25"), /id="christmas-dinner"[^]*Giordano&#39;s by Millennium Park is closed on Christmas Day/);
+  assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
+});
+
 test("San Antonio Christmas Day dinner (read Dec 18): five places add up for 4, Hard Rock's adult price from age 3 is named, leaves after Dec 25", () => {
   const city = data.cities["san-antonio"];
   const page = (day) => holidayCityPage("san-antonio", data, day);

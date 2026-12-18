@@ -4648,11 +4648,8 @@
           "label": "Keeping tickets at zero",
           "ids": [
             "river-lights",
-            "alamo-saturdays",
             "downtown-free-holidays",
-            "esperanza",
-            "rock-holidays",
-            "bass-pro-santa"
+            "rock-holidays"
           ],
           "why": "Free to enter; parking, skating or food may cost.",
           "partial": true
@@ -12931,6 +12928,161 @@
           {
             "label": "Secret Chicago (free CTA rides)",
             "url": "https://secretchicago.com/chicago-transit-authority-molson-coors-free-nye-rides-2026/"
+          }
+        ]
+      },
+      "christmas_dinner": {
+        "until": "2026-12-25",
+        "read": "2026-12-18",
+        "party": "2 adults + kids 4 and 8",
+        "items": [
+          {
+            "name": "Fireside Restaurant",
+            "url": "https://www.firesidechicago.com/menu",
+            "place": "5739 N. Ravenswood Ave., Edgewater, North Side",
+            "when": "11 a.m. to 10 p.m., per one guide",
+            "cost": 46,
+            "note": "$15 burger, $7.95 kids' meal, regular menu. Holiday dinner specials have no price posted"
+          },
+          {
+            "name": "Fogo de Chão (Brazilian grill)",
+            "url": "https://fogodechao.com/location/chicago/",
+            "place": "661 N. LaSalle Dr., River North",
+            "when": "11 a.m. to 8:30 p.m.",
+            "cost": 183,
+            "kids": [
+              0,
+              36.5
+            ],
+            "note": "$73 adult, dinner price all day. Ages 6 and under free; 7 to 12 half price, $36.50"
+          },
+          {
+            "name": "State and Lake Chicago Tavern",
+            "url": "https://www.opentable.com/state-and-lake-chicago-tavern?cta_type=reserve",
+            "place": "201 N. State St., the Loop",
+            "when": "From 5 p.m., per one guide",
+            "cost": 186,
+            "note": "$75 adult, $18 under 12, three courses. Child price from a local guide"
+          },
+          {
+            "name": "La Pizza & La Pasta at Eataly",
+            "url": "https://www.eataly.com/restaurants/chicago/chicago-la-pizza-and-la-pasta.html",
+            "place": "Inside Eataly, River North",
+            "when": "11 a.m. to 11 p.m.",
+            "cost": 232,
+            "note": "From $58 each if all 4 take the three-course menu, per a local guide. No child price posted"
+          },
+          {
+            "name": "Miru brunch buffet",
+            "url": "https://www.mirurestaurant.com/events/christmas-day-brunch-at-miru/",
+            "place": "St. Regis hotel, 401 E. Wacker Dr.",
+            "when": "From 9 a.m.; ask when it ends",
+            "cost": 375,
+            "kids": [
+              0,
+              75
+            ],
+            "note": "$150 adult, $75 ages 5 to 9, age 4 and under free. Tax and 23.5% service are extra"
+          }
+        ],
+        "tips": [
+          {
+            "label": "Our pick for ages 4 and 8",
+            "text": "Fogo de Chão. Its own page posts Christmas Day hours, and the 4-year-old eats free. With two kids 6 and under it is ≈ $146."
+          },
+          {
+            "label": "On a budget",
+            "text": "Fireside is ≈ $60 for 4 with tax and tip. It is on the North Side, not downtown. Call for that day's menu."
+          },
+          {
+            "label": "A full Christmas Day",
+            "text": "Skydeck (from ≈ $112 for 4; check its hours), then Fogo. From ≈ $352 for 4, our estimate with tax and tip on the meal, before parking."
+          },
+          {
+            "label": "Also open, but no prices we could read",
+            "text": "Eleven City Diner in the South Loop, 8:30 a.m. to 5 p.m., and Carmine's on Rush Street, 11 a.m. to 9 p.m."
+          },
+          {
+            "label": "Deep dish",
+            "text": "Giordano's by Millennium Park is closed on Christmas Day. Call any other pizza place first."
+          },
+          {
+            "label": "What you'll really pay",
+            "text": "add about 32% downtown for 11.75% restaurant tax and a 20% tip. Fogo becomes ≈ $240. Miru, with its service fee, ≈ $507."
+          },
+          {
+            "label": "Book this week",
+            "text": "we haven't checked for open tables. Fireside: 773‑561‑7433. Fogo: 312‑932‑9330."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Fireside menu",
+            "url": "https://www.firesidechicago.com/menu"
+          },
+          {
+            "label": "Fireside Christmas page",
+            "url": "https://www.firesidechicago.com/calendar"
+          },
+          {
+            "label": "Mommy Poppins (Dec 13; Fireside hours)",
+            "url": "https://mommypoppins.com/chicago-kids/kid-friendly-restaurants-open-on-christmas"
+          },
+          {
+            "label": "Fogo de Chão hours",
+            "url": "https://fogodechao.com/location/chicago/"
+          },
+          {
+            "label": "Fogo de Chão dinner prices",
+            "url": "https://fogodechao.com/menu-detail/?location=118&type=menu-dinner&id=4533"
+          },
+          {
+            "label": "Fogo de Chão holidays",
+            "url": "https://fogodechao.com/holidays-with-fogo/"
+          },
+          {
+            "label": "State and Lake on OpenTable",
+            "url": "https://www.opentable.com/state-and-lake-chicago-tavern?cta_type=reserve"
+          },
+          {
+            "label": "Chili Chili guide (Dec 14; State and Lake child price)",
+            "url": "https://www.chilichili.net/527590/guide-christmas-2026-restaurant-and-bar-specials-in-chicago/"
+          },
+          {
+            "label": "RoamRecs (Dec 7; State and Lake time)",
+            "url": "https://roamrecs.com/guide/best-restaurants-open-christmas-eve-christmas-day-chicago"
+          },
+          {
+            "label": "Eataly hours",
+            "url": "https://www.eataly.com/restaurants/chicago/chicago-la-pizza-and-la-pasta.html"
+          },
+          {
+            "label": "Chicago Food Magazine (Dec 17; Eataly price)",
+            "url": "https://www.chicagofoodmagazine.com/news/holiday-2026"
+          },
+          {
+            "label": "Miru",
+            "url": "https://www.mirurestaurant.com/events/christmas-day-brunch-at-miru/"
+          },
+          {
+            "label": "Skydeck prices (read Dec 14)",
+            "url": "https://theskydeck.com/tickets-shop/general-pricing/"
+          },
+          {
+            "label": "Eleven City Diner",
+            "url": "https://www.elevencitydiner.com/location/eleven-city-diner/"
+          },
+          {
+            "label": "Carmine's",
+            "url": "https://carminesonrush.com/hours/"
+          },
+          {
+            "label": "Giordano's",
+            "url": "https://giordanos.com/locations/prudential-plaza-millennium-park/"
+          },
+          {
+            "label": "Civic Federation (tax)",
+            "url": "https://civicfed.org/sites/default/files/2026-05/ChicagoConsumerTaxReport2026_0.pdf"
           }
         ]
       }
