@@ -54,7 +54,8 @@ export function validateSkiCity(city) {
     if (!h.kids?.length) errors.push(`${h.id}: kid lines`);
     if (!Array.isArray(h.price_rows)) errors.push(`${h.id}: price_rows (use [] when none are posted)`);
     if (!h.sources?.length) errors.push(`${h.id}: sources`);
-    for (const s of h.sources ?? []) if (s.read && (!ISO.test(s.read) || s.read > city.observed_on)) errors.push(`${h.id}: source read`);
+    // A "status" source (open or closed, hours; never a price) may be read after observed_on, which dates the prices.
+    for (const s of h.sources ?? []) if (s.read && (!ISO.test(s.read) || (s.read > city.observed_on && s.status !== true))) errors.push(`${h.id}: source read`);
     for (const s of h.sources ?? []) if (!/^https:\/\//.test(s.url ?? "") || !s.label) errors.push(`${h.id}: source`);
     // Dollar text may live only in price_rows, table_price and price_note, which all hide when stale.
     for (const key of ["name", "where", "getting_there"]) if (hasPrice(h[key])) errors.push(`${h.id}: ${key} holds a price`);
@@ -131,6 +132,7 @@ export function skiPage(slug, data = skiData(), today = easternDate()) {
   const path = skiPath(slug, kind);
   const url = `https://familytripwise.com/${path}`;
   if (ageDays(city.observed_on, today) < 0) throw new Error(`ski-near-cities.json ${slug}: observed_on ${city.observed_on} is after today (${today})`);
+  for (const h of city.hills) for (const x of h.sources) if (x.read && x.read > today) throw new Error(`ski-near-cities.json ${slug}: ${h.id} source read ${x.read} is after today (${today})`);
   const fresh = pricesFresh(city, today);
   const obs = city.observed_on;
   // A hill whose prices were read on an earlier day than the rest carries its own date (hill.read).

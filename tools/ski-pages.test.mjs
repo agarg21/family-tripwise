@@ -71,7 +71,7 @@ test("G13 (12-13): the top answer figure stays at 30 words or fewer (DC 45, Chic
   const day = "2026-12-14";
   // Boston (40 before) and Las Vegas (54 before) joined on 12-13 (second release).
   for (const slug of ["chicago", "washington-dc", "boston", "las-vegas"]) {
-    const n = words(skiPage(slug, skiData(), day));
+    const n = words(skiPage(slug, skiData(), slug === "las-vegas" ? "2026-12-18" : day));
     assert.ok(n > 0 && n <= 30, `${slug}: ${n} words`);
   }
   const t = words(skiPage("new-york-city", tubingData(), day));
@@ -151,14 +151,22 @@ test("G16 row 12: DC family-of-4 totals match the posted prices, hide after 30 d
 
 test("G16 row 12: Las Vegas starting totals match the posted prices, hide after 30 days, and dated lines drop", () => {
   const data = skiData();
-  const on = visible(skiPage("las-vegas", data, "2026-12-14"));
+  const on = visible(skiPage("las-vegas", data, "2026-12-18"));
   const totals = { "Lee Canyon lowest first day": 2 * 9 + 4 * 10 + 2 * 12 + 2 * 39, "Lee Canyon top lesson price": 2 * 9 + 4 * 10 + 2 * 12 + 2 * 99, "Brian Head walk-up gear": 2 * 46 + 2 * 35 + 2 * 11 };
   for (const [name, sum] of Object.entries(totals)) assert.ok(on.includes(`$${sum}`), `${name}: $${sum}`);
   assert.equal(data.cities["las-vegas"].lessons.rows.length, data.cities["las-vegas"].hills.length);
   assert.match(on, /Eagle Point[^.]*won't open for 2026–27|Eagle Point[^.]*won&#39;t open for 2026–27/);
   assert.doesNotMatch(visible(skiPage("las-vegas", data, "2026-12-26")), /22 of 34|Christmas Day/);
-  assert.match(visible(skiPage("las-vegas", data, "2026-12-18")), /planned to open Dec 18/);
-  assert.doesNotMatch(visible(skiPage("las-vegas", data, "2026-12-19")), /Dec 18/);
-  assert.match(visible(skiPage("las-vegas", data, "2026-12-19")), /Check that it has opened/);
+  // Brian Head's snow report (read Dec 18) says tubing is open: no planned-opening wording on any day.
+  for (const day of ["2026-12-18", "2026-12-19", "2027-01-14"]) {
+    assert.match(visible(skiPage("las-vegas", data, day)), /open as of Dec 18, its snow report says/);
+    assert.doesNotMatch(visible(skiPage("las-vegas", data, day)), /planned to open|Check that (it|tubing) has opened/);
+  }
+  // A status read may be newer than the price reads, but only when marked, and never after the build day.
+  const brian = data.cities["las-vegas"].hills.find((h) => h.id === "brian-head");
+  assert.throws(() => skiPage("las-vegas", data, "2026-12-17"), /after today/);
+  delete brian.sources.find((x) => x.status).status;
+  assert.throws(() => skiPage("las-vegas", data, "2026-12-18"), /source read/);
+  brian.sources.find((x) => x.label === "Snow report").status = true;
   assert.doesNotMatch(visible(skiPage("las-vegas", data, "2027-01-14")), /\$\d/);
 });
