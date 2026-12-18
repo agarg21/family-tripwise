@@ -4523,7 +4523,8 @@
             "place": "Rosen Centre, International Drive",
             "when": "11 a.m. to 5 p.m.",
             "cost": 126,
-            "note": "$31.50 each if all 4 have the brunch. There is a kids' menu, prices not posted"
+            "note": "$31.50 each if all 4 have the brunch. There is a kids' menu, prices not posted",
+            "phone": "407‑996‑3970"
           },
           {
             "name": "Raglan Road set menu",
@@ -4531,7 +4532,8 @@
             "place": "Irish pub, Disney Springs; no park ticket needed",
             "when": "From noon",
             "cost": 138,
-            "note": "$46.50 adult, $22.50 child, noon start: from third-party guides. Kids' age limit not posted"
+            "note": "$46.50 adult, $22.50 child, noon start: from third-party guides. Kids' age limit not posted",
+            "phone": "407‑938‑0300"
           },
           {
             "name": "Latitude & Longitude buffet",
@@ -4539,7 +4541,8 @@
             "place": "Orlando World Center Marriott",
             "when": "11 a.m. to 2 p.m.",
             "cost": 150,
-            "note": "$55 adult, $20 ages 4 to 12, per Visit Orlando. Hotel has no 2026 price posted, so call"
+            "note": "$55 adult, $20 ages 4 to 12, per Visit Orlando. Hotel has no 2026 price posted, so call",
+            "phone": "407‑238‑8528"
           },
           {
             "name": "Rosen Plaza buffet",
@@ -4547,7 +4550,9 @@
             "place": "International Drive",
             "when": "11:30 a.m. to 3:30 p.m.",
             "cost": 202,
-            "note": "$68.95 adult, $31.95 ages 4 to 11. At least ≈ $269 with posted tax and 27% service"
+            "note": "$68.95 adult, $31.95 ages 4 to 11. Ages 3 and under free",
+            "phone": "407‑996‑9700",
+            "service_rate": 0.27
           },
           {
             "name": "Caribe Royale buffet",
@@ -4555,7 +4560,9 @@
             "place": "World Center Drive, near Disney",
             "when": "1 to 8 p.m.",
             "cost": 230,
-            "note": "$85 adult, $30 ages 4 to 10. Tax and 18% service are extra"
+            "note": "$85 adult, $30 ages 4 to 10",
+            "phone": "407‑238‑8000",
+            "service_rate": 0.18
           },
           {
             "name": "The Kitchen brunch",
@@ -4563,25 +4570,36 @@
             "place": "Hard Rock Hotel, Universal",
             "when": "7 a.m. to 2 p.m.",
             "cost": 240,
-            "note": "$80 adult, $40 ages 3 to 9, per Visit Orlando"
+            "note": "$80 adult, $40 ages 3 to 9, per Visit Orlando",
+            "phone": "407‑503‑3463"
           }
         ],
         "tips": [
           {
             "label": "Our pick for ages 4 and 8",
-            "text": "Rosen Plaza for lunch, at least ≈ $269 with tax and service. Its kids' buffet lists chicken tenders, mini corn dogs, and mac and cheese. Ages 3 and under eat free, and self-parking is free."
+            "text": "Rosen Plaza for lunch, ≈ $269 with tax and service. Its kids' buffet lists chicken tenders, mini corn dogs, and mac and cheese. Self-parking is free."
           },
           {
             "label": "After a park day",
-            "text": "Caribe Royale, the only one here that posts hours to 8 p.m. Gotta Go Orlando's guide says it ends at 5, so confirm."
+            "text": "Caribe Royale, ≈ $286, the only one here that posts hours to 8 p.m. Gotta Go Orlando's guide says it ends at 5, so confirm."
           },
           {
-            "label": "Book now",
-            "text": "we haven't checked for open tables. Harry's requires a reservation: 407‑996‑3970."
+            "label": "Cheapest",
+            "text": "Harry's, ≈ $159 if all 4 have the brunch. You must reserve. Ask what the kids' menu costs; it could be less."
+          },
+          {
+            "label": "Call ahead",
+            "text": "we haven't checked for open tables. Drinks are extra. If a hotel also taxes its service charge, add a few dollars."
+          },
+          {
+            "label": "Dec 24 to 26 for 4",
+            "text": "≈ $393. Thu: Crayola Experience, 10 a.m. to 4 p.m., ≈ $124 plus tax. Fri: lunch at Rosen Plaza, ≈ $269 with tax and service, then the free Lake Eola tree show from 5:45 p.m. Sat: Now Snowing in Celebration from 5:30 p.m., free to enter, rides extra. Hotel, other meals and transport are extra.",
+            "more": true
           },
           {
             "label": "Other places open",
-            "text": "News 6 lists P.F. Chang's, Red Lobster and Texas de Brazil among chains with places open that day. Call your location for hours."
+            "text": "News 6 lists P.F. Chang's, Red Lobster and Texas de Brazil among chains with places open that day. Call your location for hours.",
+            "more": true
           }
         ],
         "sources": [
@@ -4612,8 +4630,37 @@
           {
             "label": "News 6 (chains)",
             "url": "https://www.clickorlando.com/news/local/2026/12/17/heres-where-to-eat-on-christmas-day-in-central-florida/"
+          },
+          {
+            "label": "Marriott dining page (Latitude & Longitude phone)",
+            "url": "https://marriott.com/en-us/hotels/mcowc-orlando-world-center-marriott/dining"
+          },
+          {
+            "label": "OpenTable (Raglan Road phone)",
+            "url": "https://www.opentable.com/raglan-road-irish-pub-reservations-lake-buena-vista?ref=198"
+          },
+          {
+            "label": "Rosen Plaza phone",
+            "url": "https://www.rosenplaza.com/newyears"
+          },
+          {
+            "label": "Caribe Royale phone",
+            "url": "https://cariberoyale.com/holiday-events-orlando"
+          },
+          {
+            "label": "Hard Rock Hotel dining line",
+            "url": "https://hotel.hardrock.com/orlando/contact.aspx"
           }
-        ]
+        ],
+        "party": "2 adults + kids 4 and 8",
+        "tax_rate": 0.065,
+        "tip_rate": 0.2,
+        "lead_all_in": true,
+        "own_bullet": true,
+        "low_note": "if all 4 have the brunch",
+        "fee_note": "Rosen Plaza (27%) and Caribe Royale (18%) add service instead of a tip, counted here",
+        "more_label": "Dec 24 to 26, outings and one dinner: ≈ $393 for 4. Plus three chains",
+        "sources_note": "from three hotels' own pages, the tourism board, local guides and News 6; phone numbers read Dec 18"
       }
     },
     "san-antonio": {
@@ -13487,7 +13534,9 @@
             "place": "5739 N. Ravenswood Ave., North Side",
             "when": "11 a.m. to 10 p.m., per one guide",
             "cost": 46,
-            "note": "$15 burger, $7.95 kids' meal on the regular menu. Call to check it runs that day"
+            "note": "$15 burger, $7.95 kids' meal on the regular menu. Call to check it runs that day",
+            "phone": "773‑561‑7433",
+            "tax_rate": 0.1075
           },
           {
             "name": "Fogo de Chão (Brazilian grill)",
@@ -13499,7 +13548,8 @@
               0,
               36.5
             ],
-            "note": "$73 adult, dinner price all day. Ages 6 and under free; 7 to 12 half price, $36.50"
+            "note": "$73 adult, dinner price all day. Ages 6 and under free; 7 to 12 half price, $36.50",
+            "phone": "312‑932‑9330"
           },
           {
             "name": "State and Lake Chicago Tavern",
@@ -13507,7 +13557,8 @@
             "place": "201 N. State St., the Loop",
             "when": "From 5 p.m., per one guide",
             "cost": 186,
-            "note": "$75 adult, $18 under 12, three courses. Child price from a local guide"
+            "note": "$75 adult, $18 under 12, three courses. Child price from a local guide",
+            "phone": "312‑239‑9588"
           },
           {
             "name": "La Pizza & La Pasta at Eataly",
@@ -13515,7 +13566,8 @@
             "place": "Inside Eataly, River North",
             "when": "11 a.m. to 11 p.m.",
             "cost": 232,
-            "note": "From $58 each if all 4 take the three-course menu, per a local guide. No child price"
+            "note": "From $58 each if all 4 take the three-course menu, per a local guide. No child price",
+            "phone": "312‑521‑8700"
           },
           {
             "name": "Miru brunch buffet",
@@ -13527,37 +13579,37 @@
               0,
               75
             ],
-            "note": "$150 adult, $75 ages 5 to 9, age 4 and under free. Tax and 23.5% service are extra"
+            "note": "$150 adult, $75 ages 5 to 9, age 4 and under free",
+            "phone": "312‑725‑7811",
+            "service_rate": 0.235
           }
         ],
         "tips": [
           {
             "label": "Our pick for ages 4 and 8",
-            "text": "Fogo de Chão. Its own page posts Christmas Day hours, and the 4-year-old eats free. With two kids 6 and under it is ≈ $146."
+            "text": "Fogo de Chão, ≈ $240 with tax and tip. Its own page posts Christmas Day hours, and the 4-year-old eats free."
           },
           {
-            "label": "What you'll really pay",
-            "text": "add about 32% downtown for 11.75% restaurant tax and a 20% tip. Fogo becomes ≈ $240. Miru, with its service fee, ≈ $507."
+            "label": "With two kids 6 and under",
+            "text": "both eat free at Fogo, so it drops to ≈ $192 with tax and tip."
           },
           {
             "label": "On a budget",
-            "text": "Fireside is ≈ $60 for 4 with tax and tip. It is on the North Side, not downtown. It also has salmon and prime rib specials, with no price posted."
+            "text": "Fireside, ≈ $60, has a kids' menu. It is on the North Side, not downtown. Salmon and prime rib specials have no price posted."
           },
           {
-            "label": "A full Christmas Day",
-            "text": "Skydeck (from ≈ $112 for 4; check its hours), then Fogo. From ≈ $352 for 4, our estimate with tax and tip on the meal, before parking."
+            "label": "Call ahead",
+            "text": "we haven't checked for open tables. Drinks are extra."
           },
           {
             "label": "Dec 24 to 26 for 4",
-            "text": "the Children's Museum on Dec 24, Skydeck and Fogo on Dec 25, ZooLights on Dec 26: from ≈ $480 for tickets and that one meal (museum at its $100 out-of-state price). Hotel, other meals and transport are extra."
+            "text": "from ≈ $480. Thu: the Children's Museum, $100 at the out-of-state price. Fri: Skydeck, from ≈ $112 (check its hours), then Fogo, ≈ $240 with tax and tip. Sat: ZooLights, from ≈ $28. Hotel, other meals and transport are extra.",
+            "more": true
           },
           {
             "label": "Also open, but no prices we could read",
-            "text": "Eleven City Diner in the South Loop, 8:30 a.m. to 5 p.m., and Carmine's on Rush Street, 11 a.m. to 9 p.m. Giordano's deep dish by Millennium Park is closed that day."
-          },
-          {
-            "label": "Book this week",
-            "text": "we haven't checked for open tables. Fireside: 773‑561‑7433. Fogo: 312‑932‑9330."
+            "text": "Eleven City Diner in the South Loop, 8:30 a.m. to 5 p.m., and Carmine's on Rush Street, 11 a.m. to 9 p.m. Giordano's deep dish by Millennium Park is closed that day.",
+            "more": true
           }
         ],
         "sources": [
@@ -13628,9 +13680,29 @@
           {
             "label": "Civic Federation (tax)",
             "url": "https://civicfed.org/sites/default/files/2026-05/ChicagoConsumerTaxReport2026_0.pdf"
+          },
+          {
+            "label": "Choose Chicago (State and Lake phone)",
+            "url": "https://www.choosechicago.com/listing/State-and-Lake-Chicago-Tavern/"
+          },
+          {
+            "label": "Choose Chicago (Eataly phone)",
+            "url": "https://www.choosechicago.com/listing/la-pizza-la-pasta-at-eataly-chicago"
+          },
+          {
+            "label": "Lettuce Entertain You (Miru phone)",
+            "url": "https://www.lettuce.com/restaurants/miru/"
           }
         ],
-        "low_note": "regular menu"
+        "low_note": "burgers, regular menu",
+        "tax_rate": 0.1175,
+        "tip_rate": 0.2,
+        "lead_all_in": true,
+        "own_bullet": true,
+        "high_note": "hotel brunch",
+        "fee_note": "Fireside is outside downtown, where tax is 10.75%. Miru's own 23.5% service charge replaces the tip",
+        "more_label": "Dec 24 to 26, outings and one dinner: ≈ $480 for 4. Plus two more places",
+        "sources_note": "from the restaurants' own pages, OpenTable, local guides and a 2026 city tax report"
       }
     },
     "boston": {

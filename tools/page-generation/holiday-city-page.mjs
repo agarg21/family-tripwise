@@ -453,9 +453,10 @@ export function validateChristmasDinner(city) {
   }
   if ((b.tax_rate == null) !== (b.tip_rate == null) || b.tax_rate > 0.2 || b.tip_rate > 0.3) errors.push("christmas_dinner: tax_rate and tip_rate go together, as fractions");
   if (b.lead_all_in && b.tax_rate == null) errors.push("christmas_dinner: lead_all_in needs tax_rate and tip_rate");
-  const extra = (b.items ?? []).filter((it) => it.fee_rate != null || it.tax_tip_included);
-  if (extra.length && (!b.lead_all_in || !b.fee_note)) errors.push("christmas_dinner: a row with fee_rate or tax_tip_included needs lead_all_in and a fee_note");
+  const extra = (b.items ?? []).filter((it) => ["fee_rate", "tax_rate", "service_rate"].some((k) => it[k] != null) || it.tax_tip_included);
+  if (extra.length && (!b.lead_all_in || !b.fee_note)) errors.push("christmas_dinner: a row with its own fee, tax or service rate, or with tax_tip_included, needs lead_all_in and a fee_note");
   if (extra.some((it) => it.fee_rate != null && (it.tax_tip_included || !(it.fee_rate > 0 && it.fee_rate <= 0.3)))) errors.push("christmas_dinner: fee_rate is a fraction, and never on a row that includes tax and tip");
+  if (extra.some((it) => ["tax_rate", "service_rate"].some((k) => it[k] != null && (it.tax_tip_included || !(it[k] > 0 && it[k] <= 0.3))) || (it.service_rate != null && it.fee_rate != null))) errors.push("christmas_dinner: a row's tax_rate and service_rate are fractions, never on a row that includes tax and tip, and a service charge replaces the tip");
   if (b.lead_all_in && b.tax_rate != null && (b.items ?? []).some((it, i, a) => i && dinnerAllIn(b, it) < dinnerAllIn(b, a[i - 1]))) errors.push("christmas_dinner: rows run lowest total first");
   if ((b.tips ?? []).some((t) => t.more) !== Boolean(b.more_label)) errors.push("christmas_dinner: more_label names the folded tips");
   return errors;
@@ -466,7 +467,8 @@ const dinnerSum = (it) => {
   return it.kids ? 2 * posted[0] + it.kids.reduce((n, x) => n + x, 0) : /each if all 4/.test(it.note) ? 4 * posted[0] : 2 * posted[0] + 2 * posted[1];
 };
 // fee_rate (DC, Boston, 12-18): the place's own surcharge on the check, itself taxed, never tipped on. tax_tip_included: the posted price is the whole bill.
-const dinnerAllIn = (b, it) => Math.round(dinnerSum(it) * (it.tax_tip_included ? 1 : (1 + (it.fee_rate ?? 0)) * (1 + b.tax_rate) + b.tip_rate));
+// tax_rate on a row (Chicago, 12-18): its area's own rate. service_rate (Orlando hotels, Miru): the place's posted service charge, which replaces the tip; counted untaxed.
+const dinnerAllIn = (b, it) => Math.round(dinnerSum(it) * (it.tax_tip_included ? 1 : (1 + (it.fee_rate ?? 0)) * (1 + (it.tax_rate ?? b.tax_rate)) + (it.service_rate ?? b.tip_rate)));
 const dinnerShown = (b, i) => b.tax_rate == null ? b.items.at(i).cost : dinnerAllIn(b, b.items.at(i));
 const dinnerOn = (city, today) => Boolean(city.christmas_dinner && today <= city.christmas_dinner.until);
 function christmasDinnerSection(city, today) {
@@ -475,7 +477,7 @@ function christmasDinnerSection(city, today) {
   const tip = (t) => `<li><strong>${e(t.label)}:</strong> ${e(t.text).replaceAll("≈ $", "≈&nbsp;$")}</li>`;
   const allIn = (it) => b.tax_rate == null ? "" : `<small class="holiday-nowrap"><strong>≈ $${dinnerAllIn(b, it)} with tax and tip</strong></small>`;
   // lead_all_in: the total a family pays is the big figure, the posted price the small one (design and persona P2, 12-18).
-  const figure = (it) => b.lead_all_in ? `<span class="holiday-nowrap">≈ $${dinnerAllIn(b, it)}</span><small class="holiday-nowrap"><strong>${it.tax_tip_included ? "tax and tip included" : it.fee_rate ? "with tax, tip and fee" : "with tax and tip"}</strong></small>${it.tax_tip_included ? "" : `<small class="holiday-nowrap">≈ $${it.cost} before</small>`}` : `<span class="holiday-nowrap">≈ $${it.cost}</span>${allIn(it)}`;
+  const figure = (it) => b.lead_all_in ? `<span class="holiday-nowrap">≈ $${dinnerAllIn(b, it)}</span><small class="holiday-nowrap"><strong>${it.tax_tip_included ? "tax and tip included" : it.service_rate ? "with tax and service" : it.fee_rate ? "with tax, tip and fee" : "with tax and tip"}</strong></small>${it.tax_tip_included ? "" : `<small class="holiday-nowrap">≈ $${it.cost} before</small>`}` : `<span class="holiday-nowrap">≈ $${it.cost}</span>${allIn(it)}`;
   const phone = (it) => it.phone ? `<small><a class="holiday-nowrap" href="tel:+1${it.phone.replace(/\D/g, "")}" aria-label="Call ${e(it.name)}, ${e(it.phone)}">${e(it.phone)}</a></small>` : "";
   const sources = b.sources.map((src) => `<a href="${e(src.url)}">${e(src.label)}</a>`).join(", ");
   const more = b.tips.filter((t) => t.more);
