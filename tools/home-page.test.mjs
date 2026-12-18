@@ -5,7 +5,7 @@ import { readFileSync } from "node:fs";
 import { homePage, lowestWeekends, topDeal, citySlug } from "./page-generation/home-page.mjs";
 import { studyToday } from "./page-generation/holiday-hotel-study.mjs";
 import { CHRISTMAS_UNTIL, destinations, holidayGuides, stripSiteChrome } from "./page-generation/site-chrome.mjs";
-import { spendSave } from "./page-generation/deals-pages.mjs";
+import { isRealDeal, readDealChecks, spendSave } from "./page-generation/deals-pages.mjs";
 
 const text = (html) => html.replace(/<[^>]+>/g, " ").replaceAll("&nbsp;", " ").replace(/\s+/g, " ");
 const card = (html, name) => html.split(`id="${citySlug(name)}"`)[1].split("</article>")[0];
@@ -56,4 +56,15 @@ test("Christmas guides show through the holiday weekend, Black Friday is gone", 
   const after = stripSiteChrome(homePage("2027-01-04"));
   assert.doesNotMatch(after, /hristmas/);
   for (const html of [during, after]) assert.doesNotMatch(html, /Black Friday/);
+});
+
+test("The home page leads with a deal anyone can buy; a residents-only offer is the fallback", () => {
+  const checks = readDealChecks();
+  const base = checks.find((c) => isRealDeal(c, c.observed_on) && !c.v2.price_sample);
+  const day = base.observed_on;
+  const make = (id, extra) => ({ ...base, id, expires_on: day, v2: { ...base.v2, saver_flag: undefined, eligibility: undefined, og_image: `images/og/deals/${id}.png`, ...extra } });
+  const everyone = make("open-offer", {});
+  const locals = make("a-locals-offer", { eligibility: "Local residents only" });
+  assert.equal(topDeal(day, [locals, everyone]).id, "open-offer");
+  assert.equal(topDeal(day, [locals]).id, "a-locals-offer");
 });

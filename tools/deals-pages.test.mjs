@@ -191,6 +191,11 @@ test("a listing date that is not a stated deadline reads 'Listed until' on the h
   assert.ok(validateDealChecks([{ ...base, deadline_stated: "no" }], { today: "2026-10-28" }).some((p) => /deadline_stated must be/.test(p)));
   const sw = checks.find((c) => c.id === "seaworld-orlando-2027-fun-card");
   assert.equal(sw.deadline_stated, false, "SeaWorld states no purchase deadline");
+  // A v2 page's chip and link preview say "No end date posted", unless the check carries a "May end" flag.
+  const open = checks.find((c) => c.id === "disneyland-southern-california-resident-tickets");
+  const live = dealCheckPage([open], { ...open, expires_on: "2026-12-31" }, open.observed_on);
+  assert.match(live, /<li>No end date posted<\/li>/);
+  assert.doesNotMatch(live.slice(0, live.indexOf("<main")), /Listed until/);
 });
 
 test("an ended check whose date was never a stated deadline says we stopped listing it, not that the offer ended", () => {

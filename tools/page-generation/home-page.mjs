@@ -96,10 +96,11 @@ function cityCard(d, hotel, anyPrice) {
           </article>`;
 }
 
-// The biggest priced, real saving (OWNER D22), the same order the /deals/ hub uses.
+// The biggest priced, real saving (OWNER D22). An offer open to everyone goes before one limited to some residents
+// (v2.eligibility), which the /deals/ hub may still list first with that limit beside it.
 export function topDeal(today, checks = readDealChecks()) {
   return currentChecks(checks, today).filter((c) => isRealDeal(c, today))
-    .sort((a, b) => spendSave(b, today).save - spendSave(a, today).save || a.id.localeCompare(b.id))[0] ?? null;
+    .sort((a, b) => Boolean(a.v2.eligibility) - Boolean(b.v2.eligibility) || spendSave(b, today).save - spendSave(a, today).save || a.id.localeCompare(b.id))[0] ?? null;
 }
 
 export function homePage(today = studyToday()) {
@@ -157,7 +158,7 @@ ${cities().map((d) => cityCard(d, hotelFor(d), seen.length > 0)).join("\n")}${ch
           </article>` : ""}
           <article class="home-city">
             <h3><a href="./deals/">Family travel deals, checked</a></h3>${deal ? `
-            <p class="home-price home-save"><strong>Save ≈ ${usd(saving.save)}</strong> <span>${e(deal.operator)} ${e(deal.category.toLowerCase())}, over ${e(deal.v2.spend_save.unit_short)}. Estimate for ${e(saving.party)} (checked ${monthDay(deal.observed_on)}${deal.v2.saver_flag ? `; ${e(deal.v2.saver_flag.replace(/^May/, "may"))}` : ""}). <a href="./deals/${e(deal.id)}.html">See the math and what it leaves out</a></span></p>` : ""}
+            <p class="home-price home-save"><strong>Save ≈ ${usd(saving.save)}</strong> <span>${e(deal.operator)} ${e(deal.category.toLowerCase())}, over ${e(deal.v2.spend_save.unit_short)}${deal.v2.eligibility ? ` (${e(deal.v2.eligibility)})` : ""}. Estimate for ${e(saving.party)} (checked ${monthDay(deal.observed_on)}${deal.v2.saver_flag ? `; ${e(deal.v2.saver_flag.replace(/^May/, "may"))}` : ""}). <a href="./deals/${e(deal.id)}.html">See the math and what it leaves out</a></span></p>` : ""}
             <p>We list an offer only when it saves at least 5% against booking the same trip without it.</p>
           </article>
           <article class="home-city">

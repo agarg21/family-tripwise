@@ -64,6 +64,8 @@ export function readDealChecks(path = dealChecksPath) {
 // deadline_stated: false marks a date that is not a booking deadline the page states (we list the check until then);
 // such a date never reads as "book by". Short lists keep the date note either way.
 export const deadlineLabel = (check) => (check.deadline_stated === false ? "Listed until" : "Book by");
+// Short deadline for chips, link previews and descriptions of a live check: our own listing date is never shown as if it were a deadline.
+export const plainDeadline = (check) => (check.deadline_stated === false && !check.v2?.saver_flag ? "No end date posted" : `${deadlineLabel(check)} ${longDate(check.expires_on)}`);
 const shortDeadline = (check) => {
   const when = e(longDate(check.expires_on));
   if (check.deadline_stated === false) return `listed until ${when}${check.expires_note ? `; ${e(check.expires_note)}` : ""}`;
@@ -268,6 +270,9 @@ export function validateDealV2(check, { today = easternDate() } = {}) {
   // Optional short pill naming who an "Only for" deal suits (replaces the generic "Only for some families").
   if (v.verdict_pill !== undefined && (check.score?.verdict !== "only_for" || typeof v.verdict_pill !== "string" || !/^Only for \S/.test(v.verdict_pill) || v.verdict_pill.length > 30)) problems.push(`${where}: verdict_pill must start "Only for " (at most 30 characters) and needs an only_for verdict`);
   else if (v.verdict_pill !== undefined) texts.push(v.verdict_pill);
+  // Optional: who may buy at all, when an offer is not open to everyone (shown beside it on /deals/ and the home page).
+  if (v.eligibility !== undefined && !(sentence(v.eligibility) && v.eligibility.length <= 45 && / only$/.test(v.eligibility))) problems.push(`${where}: eligibility must be at most 45 characters and end "only"`);
+  else if (v.eligibility !== undefined) texts.push(v.eligibility);
   if (v.og_image !== `images/og/deals/${check.id}.png`) problems.push(`${where}: og_image must be images/og/deals/${check.id}.png`);
   // Social post lines (docs/plan/deal-content-v2.md "Posts"): hook with the key number and the place,
   // verdict and who it is for, the catch; tools/social-queue.mjs adds the book-by line and the dated check.
@@ -514,7 +519,7 @@ function dealCheckPageV2(checks, check, today, ended) {
             <p class="eyebrow deal-context">${e(v.context)}</p>
             <h1>${ended ? (check.deadline_stated === false ? "No longer listed: " : "Ended: ") : ""}${e(v.headline)}</h1>${!ended && (v.spend_save || v.spend_missing) ? `
             ${v3 && bigBox ? `<div class="ss-with-big">${spendSaveCard(check, today)}${bigBox}</div>` : spendSaveCard(check, today)}` : ""}
-            ${ended ? "" : `<ul class="deal-chips" aria-label="Key terms"><li class="deal-chip-verdict deal-verdict-${e(s.verdict)}">${e(v.verdict_pill ?? VERDICT_TEXT[s.verdict])}</li><li>${check.deadline_stated === false && v.saver_flag ? `${e(v.saver_flag)} (not confirmed)` : `${e(deadlineLabel(check))} ${e(longDate(check.expires_on))}`}${check.deadline_stated === false ? "" : (v.date_note_short ? ` (${e(v.date_note_short)})` : dateNote(check))}</li>${v.chips.slice(0, HERO_CHIPS).map((x) => `<li>${e(x)}</li>`).join("")}</ul>`}
+            ${ended ? "" : `<ul class="deal-chips" aria-label="Key terms"><li class="deal-chip-verdict deal-verdict-${e(s.verdict)}">${e(v.verdict_pill ?? VERDICT_TEXT[s.verdict])}</li><li>${check.deadline_stated === false && v.saver_flag ? `${e(v.saver_flag)} (not confirmed)` : e(plainDeadline(check))}${check.deadline_stated === false ? "" : (v.date_note_short ? ` (${e(v.date_note_short)})` : dateNote(check))}</li>${v.chips.slice(0, HERO_CHIPS).map((x) => `<li>${e(x)}</li>`).join("")}</ul>`}
             ${ended ? status : ""}
             ${contributorCredit()}
           </div>
@@ -603,11 +608,11 @@ ${otherChecks(checks, check, today)}
     </main>`;
   return page({
     title: !ended && v.seo_title ? v.seo_title : `${v.page_title} | Family Tripwise`,
-    description: dealMeta(v.context, check.meta_headline ?? v.headline, `${ended ? endedLabel(check) : deadlineLabel(check)} ${longDate(check.expires_on)}.`),
+    description: dealMeta(v.context, check.meta_headline ?? v.headline, ended ? `${endedLabel(check)} ${longDate(check.expires_on)}.` : `${plainDeadline(check)}.`),
     canonical: dealPageUrl(check),
     path: dealPagePath(check),
     body,
-    og: { title: v.page_title, description: `${v.headline}. ${ended ? endedLabel(check) : deadlineLabel(check)} ${longDate(check.expires_on)}.`, image: `https://familytripwise.com/${v.og_image}`, alt: `${v.big_number} ${v.big_label}` }
+    og: { title: v.page_title, description: `${v.headline.replace(/[.?!]$/, "")}. ${ended ? `${endedLabel(check)} ${longDate(check.expires_on)}` : plainDeadline(check)}.`, image: `https://familytripwise.com/${v.og_image}`, alt: `${v.big_number} ${v.big_label}` }
   });
 }
 
@@ -728,7 +733,7 @@ export function dealsHubPage(checks, today = easternDate()) {
     ? grid(real)
     : !current.length ? `<p>No verified family deals are open right now. New checks appear here when an offer is confirmed on its official page.</p>`
     : `<p>No offer we checked saves a family at least ${REAL_DEAL_MIN_PCT}% right now. New deals appear here once we can price them against booking the same trip without the offer.</p>`;
-  const savers = real.slice(0, 3).map((c) => { const r = spendSave(c, today); return `<li class="saver"><a class="saver-name" href="#${e(c.id)}">${e(c.operator)}</a> <span class="saver-meta">${e(c.category)}</span> <span class="saver-save">Save ≈ ${e(usd(r.save))} <small>(${r.save_pct}%)</small> <small class="saver-over">over ${e(c.v2.spend_save.unit_short)}</small></span> <span class="saver-sides">Without ≈ ${e(usd(r.without))} · with ≈ ${e(usd(r.with))}</span>${c.v2.saver_flag ? ` <span class="saver-sides"><strong>${e(c.v2.saver_flag)}</strong></span>` : ""}</li>`; }).join("");
+  const savers = real.slice(0, 3).map((c) => { const r = spendSave(c, today); return `<li class="saver"><a class="saver-name" href="#${e(c.id)}">${e(c.operator)}</a> <span class="saver-meta">${e([c.category, c.v2.eligibility].filter(Boolean).join(" · "))}</span> <span class="saver-save">Save ≈ ${e(usd(r.save))} <small>(${r.save_pct}%)</small> <small class="saver-over">over ${e(c.v2.spend_save.unit_short)}</small></span> <span class="saver-sides">Without ≈ ${e(usd(r.without))} · with ≈ ${e(usd(r.with))}</span>${c.v2.saver_flag ? ` <span class="saver-sides"><strong>${e(c.v2.saver_flag)}</strong></span>` : ""}</li>`; }).join("");
   const others = unpriced.length || notReal.length ? `
       <section class="container page-section" aria-labelledby="deals-other-title">
         <h2 id="deals-other-title">Other offers we checked (${unpriced.length + notReal.length})</h2>
@@ -1204,7 +1209,13 @@ export function blackFridayPage(checks, today = easternDate(), season = blackFri
   // $49 sale tickets beat the pass row built on $69 tickets). Such checks leave this page until the sale ends.
   const superseded = new Set(unconfirmed.flatMap((u) => u.supersedes ?? []));
   for (const id of superseded) if (!checks.some((c) => c.id === id)) throw new Error(`black-friday.json supersedes unknown check ${id}`);
-  const current = currentChecks(checks, today).filter((c) => !superseded.has(c.id));
+  const listed = currentChecks(checks, today).filter((c) => !superseded.has(c.id));
+  // An offer that went on sale after Black Friday (`later_offers`) stays off this page while any other priced deal is open;
+  // after that it is shown with the day it went on sale, never as a Black Friday price.
+  const later = season.later_offers ?? {};
+  for (const id of Object.keys(later)) if (!checks.some((c) => c.id === id)) throw new Error(`black-friday.json later_offers names unknown check ${id}`);
+  const laterOnly = today > season.cyber_monday && !listed.some((c) => isRealDeal(c, today) && !later[c.id]);
+  const current = laterOnly ? listed : listed.filter((c) => !later[c.id]);
   const saving = (c) => spendSave(c, today).save;
   // D22: only real deals are shown as deals. Tagged sales we cannot price (or that do not save) stay collapsed.
   const real = current.filter((c) => isRealDeal(c, today)).sort((a, b) => saving(b) - saving(a) || a.id.localeCompare(b.id));
@@ -1232,7 +1243,7 @@ export function blackFridayPage(checks, today = easternDate(), season = blackFri
   const passRange = ended.length ? `$${Math.round(Math.min(...eachPrices))} to $${Math.round(Math.max(...eachPrices))}` : "";
   function stillOpenLead() {
     const times = real.map((c) => Number(/^(\d+) (?:park )?(?:visits|days)\b/.exec(c.v2.spend_save.unit_short)?.[1]) || 0);
-    if (passes !== real.length || real.length < 2 || times.some((n) => n < 2)) return real.length === 1 ? `Black Friday has passed. One offer we priced is still open: ${real[0].operator}, about ${usd(saving(real[0]))} saved for a family of 4 over ${real[0].v2.spend_save.unit_short} (estimate).` : "Black Friday has passed. These offers are still open, each priced in dollars for a family of 4.";
+    if (passes !== real.length || real.length < 2 || times.some((n) => n < 2)) return real.length === 1 ? `Black Friday has passed. One offer we priced is ${later[real[0].id] ? `open (on sale since ${shortDate(later[real[0].id].on_sale)}${real[0].v2.eligibility ? `, ${real[0].v2.eligibility}` : ""})` : "still open"}: ${real[0].operator}, about ${usd(saving(real[0]))} saved for a family of 4 over ${real[0].v2.spend_save.unit_short} (estimate).` : "Black Friday has passed. These offers are still open, each priced in dollars for a family of 4.";
     const [lo, hi] = [Math.min(...times), Math.max(...times)];
     return `Black Friday has passed. These ${real.length} theme park passes still save a family of 4 about ${usd(saving(real.at(-1)))} to ${usd(saving(real[0]))}, if you go ${lo === hi ? lo : hi === lo + 1 ? `${lo} or ${hi}` : `${lo} to ${hi}`} times.`;
   }

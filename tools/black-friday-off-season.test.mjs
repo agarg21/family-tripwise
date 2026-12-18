@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { blackFridayPast, blackFridayOpen, blackFridayPage, blackFridaySeason, readDealChecks, spendSave } from "./page-generation/deals-pages.mjs";
+import { blackFridayPast, blackFridayOpen, blackFridayPage, blackFridaySeason, isRealDeal, readDealChecks, spendSave } from "./page-generation/deals-pages.mjs";
 import { currentHand } from "./page-generation/resort-conditions-page.mjs";
 
 const checks = readDealChecks();
@@ -104,4 +104,18 @@ test("Mount Snow childcare: the passed holiday dates leave the line, the line st
   assert.match(line("2026-12-31"), /Dec 26-31, 2026/);
   assert.match(line("2027-01-01"), /Friday to Sunday plus Feb 15-18, 2027/);
   assert.doesNotMatch(line("2027-01-01"), /Dec 26/);
+});
+
+test("An offer that went on sale after Black Friday shows only when nothing else is open, with its sale date", () => {
+  const day = later("2026-12-28", today);
+  const { hub_deadline, ...base } = checks.find((c) => isRealDeal(c, c.observed_on) && !c.v2.price_sample);
+  const open = (id) => ({ ...base, id, operator: `Operator ${id}`, expires_on: addDays(day, 5), v2: { ...base.v2, saver_flag: undefined, eligibility: undefined, og_image: `images/og/deals/${id}.png` } });
+  const s = { ...season, unconfirmed: [], later_offers: { "late-offer": { on_sale: "2026-12-01" } } };
+  const rest = closedBy(day);
+  const alone = blackFridayPage([...rest, open("late-offer")], day, s);
+  assert.match(alone, /One offer we priced is open \(on sale since December 1\): Operator late-offer/);
+  const both = blackFridayPage([...rest, open("late-offer"), open("sale-offer")], day, s);
+  assert.match(both, /Operator sale-offer/);
+  assert.doesNotMatch(both, /Operator late-offer/);
+  assert.throws(() => blackFridayPage(rest, day, s), /later_offers names unknown check/);
 });

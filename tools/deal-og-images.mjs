@@ -7,7 +7,7 @@ import { createRequire } from "node:module";
 import { existsSync, mkdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { readDealChecks, validateDealChecks, deadlineLabel, longDate, spendSave } from "./page-generation/deals-pages.mjs";
+import { readDealChecks, validateDealChecks, plainDeadline, longDate, spendSave } from "./page-generation/deals-pages.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const e = (v) => String(v ?? "").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
@@ -51,7 +51,7 @@ export function dealOgHtml(check, today) {
   <div class="main" id="main">
     <p class="ctx">${e(v.context)}</p>
     <h1>${e(v.headline)}</h1>
-    <div class="row"><span class="chip ${e(check.score.verdict)}">${e(check.v2?.verdict_pill ?? VERDICT[check.score.verdict])}</span><span class="when">${check.deadline_stated === false && check.v2?.saver_flag ? `${e(check.v2.saver_flag)} (not confirmed)` : `${e(deadlineLabel(check))} ${e(longDate(check.expires_on))}`}</span></div>
+    <div class="row"><span class="chip ${e(check.score.verdict)}">${e(check.v2?.verdict_pill ?? VERDICT[check.score.verdict])}</span><span class="when">${check.deadline_stated === false && check.v2?.saver_flag ? `${e(check.v2.saver_flag)} (not confirmed)` : e(plainDeadline(check))}</span></div>
     ${ogSpendLine(check, today) ? `<p class="chips spend">${e(ogSpendLine(check, today))}</p>` : `<p class="chips">${check.v2.chips.map((c) => `<span style="white-space:nowrap">${e(c)}</span>`).join(" · ")}</p>`}
     <p class="brand">familytripwise.com · Family Deal Check</p>
   </div>
