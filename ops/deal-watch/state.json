@@ -125,8 +125,8 @@
       "source_sig": "af9196f0572b2541",
       "status": "ok",
       "headline": "SeaWorld Orlando Tickets & Admission",
-      "signal_hash": "b317a345a82f2d3e21ace1befad64ec8",
-      "set_hash": "b9b431f77568b965c8351ac88067eef0",
+      "signal_hash": "97884415ff719b651a78a27bed82b37f",
+      "set_hash": "12a57126e4ae55d1e8e578d41a98ac54",
       "signal": [
         "Holiday Sale",
         "Free Florida Teacher Card",
@@ -135,7 +135,7 @@
         "Total savings of",
         "The following may not be eligible and should be verified at Guest Relations: Promotional/discount tickets (group sales tickets) and promotional multi-day ticke…",
         "Holiday Sale! Tickets as low as $69.99",
-        "Add All-Day Dining for $45 and eat all day during your visit.",
+        "Add All-Day Dining for $40 and eat all day during your visit.",
         "Tickets as low as $69.99",
         "Holiday Sale! Save Up to 40%",
         "Expires on 12/31/2027.",
@@ -163,9 +163,9 @@
         "Holiday Sale! Save Over 30%",
         "$52.25/day"
       ],
-      "line_hashes": "22283310 a5b02ddc 314eb380 af0c8d0f b300b7c5 065d09ad c65d66bd 343d0199 7ed8bd3a 168a2045 11dbf8ea f4ba6ec6 21df3c3f ad0b236c 3b5a4b3a ab21adb8 fba5d8e5 886fda0c 49464cbd 33000bfc 3e7f56bf f38939dd ed5d702c b2aa5369 22c205b5 5bf46ba0 b82e0435 a704b450 fd40c84b b16643a8 abbaaab5 6a6606a8 c64ddf39 b3503dcb 21878ed0 d16936ac 30a1f266 3fc9e308 7ec787ac 771e60ba 275c14e8 3f0c2ca3 2fcdbfb3 7664d055",
+      "line_hashes": "22283310 a5b02ddc 314eb380 af0c8d0f b300b7c5 065d09ad c65d66bd 958b1680 7ed8bd3a 168a2045 11dbf8ea f4ba6ec6 21df3c3f ad0b236c 3b5a4b3a ab21adb8 fba5d8e5 886fda0c 49464cbd 33000bfc 3e7f56bf f38939dd ed5d702c b2aa5369 22c205b5 5bf46ba0 b82e0435 a704b450 fd40c84b b16643a8 abbaaab5 6a6606a8 c64ddf39 b3503dcb 21878ed0 d16936ac 30a1f266 3fc9e308 7ec787ac 771e60ba 275c14e8 3f0c2ca3 2fcdbfb3 7664d055",
       "first_seen_at": "2026-10-29T18:59:51.741Z",
-      "changed_at": "2026-12-16T21:49:46.897Z"
+      "changed_at": "2026-12-18T19:00:10.635Z"
     },
     "seaworld-orlando-fun-card": {
       "url": "https://seaworld.com/orlando/tickets/fun-card/",

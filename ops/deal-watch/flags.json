@@ -1,4 +1,23 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": []
+  "flags": [
+    {
+      "source_id": "seaworld-orlando-tickets",
+      "operator": "SeaWorld Orlando",
+      "url": "https://seaworld.com/orlando/tickets/",
+      "check_id": null,
+      "kind": "changed",
+      "detected_at": "2026-12-18T19:00:10.635Z",
+      "previous_headline": "SeaWorld Orlando Tickets & Admission",
+      "headline": "SeaWorld Orlando Tickets & Admission",
+      "added": [
+        "Add All-Day Dining for $40 and eat all day during your visit."
+      ],
+      "removed": [
+        "Add All-Day Dining for $45 and eat all day during your visit."
+      ],
+      "added_count": 1,
+      "removed_count": 1
+    }
+  ]
 }
