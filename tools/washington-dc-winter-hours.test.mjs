@@ -38,23 +38,23 @@ test("the box and the dated Wonderplace wording leave on time", () => {
 
 test("Metro track work shows to Dec 30, New Year's Eve hours on Dec 31 only, then nothing", () => {
   const on = (day) => renderDcHolidayHours(day);
-  assert.match(on("2026-12-18"), /track work slows trains from Dec\u00a020\. [\s\S]*every 20 minutes/);
-  assert.match(on("2026-12-30"), /track work slows trains\. /);
+  assert.match(on("2026-12-18"), /from the night of Dec\u00a018\. From Dec\u00a020, take Orange or Silver[\s\S]*every 20 minutes/);
+  assert.match(on("2026-12-30"), /track work slows most lines\. Take Orange/);
   assert.doesNotMatch(on("2026-12-31"), /track work|Foggy Bottom/i);
   assert.match(on("2026-12-31"), /New Year&#39;s Eve:|New Year's Eve:/);
   assert.doesNotMatch(on("2027-01-01"), /Metro/);
-  assert.match(washingtonDcItineraryPage("2026-12-28"), /See the changed train times/);
-  assert.doesNotMatch(washingtonDcItineraryPage("2027-01-01"), /changed train times/);
+  assert.match(washingtonDcItineraryPage("2026-12-28"), /Some trains are slower/);
+  assert.doesNotMatch(washingtonDcItineraryPage("2027-01-01"), /Metro holiday note/);
 });
 
 test("DC Christmas page: Metro news lines step down and leave on time", () => {
   const on = (day) => holidayCityPage("washington-dc", undefined, day);
-  assert.match(on("2026-12-18"), /track work starts Fri Dec 18[\s\S]*Metro at Christmas/);
-  assert.doesNotMatch(on("2026-12-20"), /track work starts/);
+  assert.match(on("2026-12-18"), /from Fri night, Dec 18[\s\S]*Metro at Christmas/);
+  assert.doesNotMatch(on("2026-12-20"), /Fri night, Dec 18/);
   assert.match(on("2026-12-25"), /Metro on Christmas Day/);
   assert.doesNotMatch(on("2026-12-25"), /Metro at Christmas</);
   assert.doesNotMatch(on("2026-12-26"), /Metro on Christmas Day/);
-  assert.doesNotMatch(on("2026-12-31"), /Slower Metro trains/);
+  assert.doesNotMatch(on("2026-12-31"), /Slower Metro/);
   assert.match(on("2026-12-31"), /Metro home:[\s\S]*5 a\.m\. to 2 a\.m\./);
   assert.doesNotMatch(on("2027-01-01"), /Metro home|WUSA9/);
 });

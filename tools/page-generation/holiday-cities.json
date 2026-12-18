@@ -6098,32 +6098,6 @@
       "answer_free_limit": 3,
       "news": [
         {
-          "until": "2026-12-19",
-          "name": "Slower Metro trains to Dec 30",
-          "text": "track work starts Fri Dec 18. From Dec 20, Orange, Silver and Blue trains each come about every 20 minutes, and Blue stops short at Foggy Bottom. No Red Line changes listed (Metro, read Dec 17).",
-          "href": "https://www.wmata.com/ride/alerts-and-advisories/winter-2026-major-construction.html"
-        },
-        {
-          "from": "2026-12-20",
-          "until": "2026-12-30",
-          "name": "Slower Metro trains to Dec 30",
-          "text": "Orange, Silver and Blue trains each come about every 20 minutes for track work, and Blue stops short at Foggy Bottom. No Red Line changes listed (Metro, read Dec 17).",
-          "href": "https://www.wmata.com/ride/alerts-and-advisories/winter-2026-major-construction.html"
-        },
-        {
-          "until": "2026-12-24",
-          "name": "Metro at Christmas",
-          "text": "open 5 a.m. to midnight on Dec 24 and 6 a.m. to midnight on Dec 25. Parking at Metro's own lots is free on Dec 25 (Metro, read Dec 17).",
-          "href": "https://www.wmata.com/events/christmas-day-2026.html"
-        },
-        {
-          "from": "2026-12-25",
-          "until": "2026-12-25",
-          "name": "Metro on Christmas Day",
-          "text": "open 6 a.m. to midnight, with trains about 10 to 20 minutes apart. Parking at Metro's own lots is free (Metro, read Dec 17).",
-          "href": "https://www.wmata.com/events/christmas-day-2026.html"
-        },
-        {
           "until": "2027-01-03",
           "name": "Rare dinosaur skull",
           "text": "an Ankylosaurus, free at the Natural History Museum, Dec 18 to Jan 3 (Smithsonian, read Dec 14).",
@@ -6191,6 +6165,32 @@
           "name": "Washington Ballet Nutcracker",
           "text": "a 2026 tribute to America's 250th, with George Washington, a Bald Eagle and Lady Liberty on stage; about 2 hours. Warner Theatre, to Dec 27 (ballet's page, read Dec 11).",
           "href": "#twb-nutcracker"
+        },
+        {
+          "until": "2026-12-19",
+          "name": "Slower Metro (subway) to Dec 30",
+          "text": "from Fri night, Dec 18, Green trains come every 16 minutes and Yellow ends at Mt Vernon Sq. From Dec 20, Orange, Silver and Blue come every 20, and Blue won't reach the Mall museums (Metro, read Dec 17).",
+          "href": "https://www.wmata.com/ride/alerts-and-advisories/winter-2026-major-construction.html"
+        },
+        {
+          "from": "2026-12-20",
+          "until": "2026-12-30",
+          "name": "Slower Metro (subway) to Dec 30",
+          "text": "Orange, Silver and Blue trains come about every 20 minutes and Green every 16. Blue won't reach the Mall museums, and Yellow ends at Mt Vernon Sq (Metro, read Dec 17).",
+          "href": "https://www.wmata.com/ride/alerts-and-advisories/winter-2026-major-construction.html"
+        },
+        {
+          "until": "2026-12-24",
+          "name": "Metro at Christmas",
+          "text": "trains run 5 a.m. to midnight on Dec 24 and 6 a.m. to midnight on Dec 25. Parking at Metro's own lots is free on Dec 25 (Metro, read Dec 17).",
+          "href": "https://www.wmata.com/events/christmas-eve-2026.html"
+        },
+        {
+          "from": "2026-12-25",
+          "until": "2026-12-25",
+          "name": "Metro on Christmas Day",
+          "text": "open 6 a.m. to midnight, with trains about 10 to 20 minutes apart. Parking at Metro's own lots is free (Metro, read Dec 17).",
+          "href": "https://www.wmata.com/events/christmas-day-2026.html"
         }
       ],
       "highlights": [
@@ -7635,7 +7635,7 @@
           },
           {
             "label": "Metro home",
-            "text": "trains run 5 a.m. to 2 a.m. (Metro, read Dec 17). WUSA9 reports free rides that night, but Metro's page doesn't mention them or the hours, so plan on paying."
+            "text": "trains run 5 a.m. to 2 a.m., but the last one differs by station, so check yours (Metro, read Dec 17). A WUSA9 headline says rides are free that night. Metro's page doesn't, so plan on paying."
           }
         ],
         "read": "2026-12-17",
