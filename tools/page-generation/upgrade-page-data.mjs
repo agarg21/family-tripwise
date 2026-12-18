@@ -1907,11 +1907,10 @@ export const stayPages = {
       ["La Cantera / Six Flags", "Six Flags, a La Cantera resort day, or nearby meals and shopping lead the trip", "Six Flags and a resort close together", "Useful for Six Flags/resort days; it does not shorten SeaWorld or Downtown returns", "Visit San Antonio puts it about 25 minutes north of Downtown (it does not say by car or bus). Plan exact car or rideshare routes and price every Downtown visit separately", "This is a car-based base unless the exact trip stays within the district", "Confirm park dates, exact hotel route, room and pool function, complete price, and central-city plan"]
     ],
     areaNote: "The exact hotel matters as much as the area: check its River Walk entrance, room, parking and total price.",
-    bookingHeading: "Four checks before you book",
+    bookingHeading: "Three checks before you book",
     bookingChecks: [
-      ["What the bus costs", "VIA bus: adults $1.30 a ride or $2.75 a day pass; kids 5-13 $0.65 a ride or $1.35 a day pass; 4 and under free (read Nov 7). Day passes for 2 adults and 2 kids 5-13 come to about $8.20, our sum."],
       ["The River Walk is not one interchangeable hotel pin", "Downtown River Walk and Museum Reach create different routes. The River Walk site has accessibility maps for the Downtown River Bend (accessible entrances and routes) and Museum Reach, read Nov 7. Use them, then pin the exact hotel entrance, river access point, attraction entrances, and likely midday return."],
-      ["SeaWorld and Six Flags are different stay bases", "Westover Hills/SeaWorld and La Cantera/Six Flags solve different park and resort days. Map both parks and your Downtown days before you treat them as one area."],
+      ["SeaWorld and Six Flags are different stay bases", "Westover Hills/SeaWorld and La Cantera/Six Flags solve different park and resort days. Map both parks and your Downtown days before you treat them as one area. VIA bus fares: adults $1.30 a ride or $2.75 a day pass; kids 5-13 $0.65 a ride or $1.35 a day pass; 4 and under free (read Nov 7)."],
       ["Choose the area, then compare the named hotel", "Our 12-hotel guide has rooms for 4, weekend prices, hotel fees, parking, pools, breakfast and kitchens."]
     ],
     clusterHeading: "Move from the base to the rest of the trip",
