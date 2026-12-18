@@ -87,7 +87,7 @@ const pastSection = (p, lead, today) => {
         <h2 id="${e(id)}-title">What we found: ${e(p.holiday)} ${p.year}</h2>
         <p class="holiday-past-label"><strong>${stayOver(p, today) ? "Past prices, seen" : "Last prices we saw:"} ${e(seenList([...new Set(p.cities.flatMap((c) => c.seen))]))}, for ${e(p.holiday)} ${p.year}.</strong> ${stayOver(p, today) ? "Not current and not for booking; use them to judge how much the holiday costs vs a normal weekend." : "We stop updating a week before the stay; check live rates before booking."}</p>
         <ul class="holiday-past-points">
-          ${top && top.medianChange > 0 ? `<li><strong>Biggest jump:</strong> ${e(top.name)} ${pct(top.medianChange)} (typical of ${top.hotels} hotels)</li>` : ""}
+          ${top && top.medianChange > 0 && !(lead && !stayOver(p, today)) ? `<li><strong>Biggest jump:</strong> ${e(top.name)} ${pct(top.medianChange)} (typical of ${top.hotels} hotels)</li>` : ""}
           <li><strong>Overall:</strong> ${all.filter((x) => x.change > 0).length} of ${all.length} hotels cost more than on a normal January weekend</li>
           <li><strong>Weekends compared:</strong> ${e(p.holidayLabel)} vs ${e(p.normalLabel)}; family of 4, 2 nights each${stayOver(p, today) ? " (older observation)" : ""}.</li>
         </ul>
@@ -105,6 +105,17 @@ ${rows}
       </section>`;
 };
 
+// The answer box's city lists, live and last-seen: each place links to its hotel page and says how many hotels and when.
+// Within ±9% reads as "about the same". `cities` rows are { name, page, medianChange, hotels, seen }, biggest change first.
+const cityPage = new Map(STUDY_CITIES.map((c) => [c.id, c.page]));
+const cityBuckets = (cities) => {
+  const nb = (v) => e(v).replaceAll(" ", "&nbsp;");
+  const item = (c) => `<a href="../${e(cityPage.get(c.id))}">${nb(c.name)}</a>&nbsp;${pct(c.medianChange)} <small>(${nb(`${c.hotels} hotels, ${seenList(c.seen, false)}`)})</small>`;
+  const group = (name, rows) => (rows.length ? `<li><strong>${name}:</strong> ${rows.map(item).join(", ")}</li>` : "");
+  return [group("Pricier", cities.filter((c) => c.medianChange >= 10)), group("About the same (under 10%)", cities.filter((c) => Math.abs(c.medianChange) < 10)), group("Cheaper", cities.filter((c) => c.medianChange <= -10))].filter(Boolean);
+};
+const EVE_NOTE = `<li><strong>Not included:</strong> New Year's Eve night. We priced the nights of Jan 1 and 2 only.</li>`;
+
 // Lead mode (no live holiday weekend left; design review P2, 12-07): the past results' glance sits above the photo,
 // in the same answer box the live page uses. Christmas leads when present (the bigger, just-past holiday).
 // While a frozen weekend is still ahead or under way, that weekend leads, worded as last-seen prices.
@@ -114,21 +125,14 @@ const pastAnswer = (past, today) => {
   const sets = [...past].sort((a, b) => (b.set === first) - (a.set === first));
   const topOf = (p) => p.cities.filter((c) => c.hotels >= MIN_HOTELS && c.medianChange > 0).sort((a, b) => b.medianChange - a.medianChange)[0];
   const lead = next && topOf(next) ? next : sets.find(topOf);
-  const label = (p) => `${p.holiday} ${p.year}${next && stayOver(p, today) ? " (past)" : ""}`;
-  // Same buckets as the live answer: less than 10% apart reads as "about the same".
   const solid = next ? next.cities.filter((c) => c.hotels >= MIN_HOTELS).sort((a, b) => b.medianChange - a.medianChange) : [];
-  const bucket = (name, group) => (group.length ? `<li><strong>${name}:</strong> ${group.map((c) => `${e(c.name)} ${pct(c.medianChange)}`).join(", ")}</li>` : "");
-  const buckets = [bucket("Pricier", solid.filter((c) => c.medianChange >= 10)), bucket("About the same (less than 10% apart)", solid.filter((c) => Math.abs(c.medianChange) < 10)), bucket("Cheaper", solid.filter((c) => c.medianChange <= -10))].filter(Boolean);
-  const leadSeen = lead ? seenList(topOf(lead).seen) : "";
   const line = (p) => { const all = p.cities.flatMap((c) => c.pairs); const t = topOf(p);
-    if (p === next) return `<li><strong>Overall:</strong> ${all.filter((x) => x.change > 0).length} of ${all.length} hotels cost more than on a January weekend. <a href="#past-${e(p.set)}-${p.year}">See all ${p.cities.length} places</a></li>`;
-    return `<li><strong>${e(label(p))}:</strong> ${t ? `${e(t.name)} ${pct(t.medianChange)} was the biggest jump; ` : ""}${all.filter((x) => x.change > 0).length} of ${all.length} hotels cost more than a January weekend. <a href="#past-${e(p.set)}-${p.year}">Details</a></li>`; };
+    return `<li><strong>${e(p.holiday)} ${p.year}:</strong> ${t ? `${e(t.name)} ${pct(t.medianChange)} was the biggest jump; ` : ""}${all.filter((x) => x.change > 0).length} of ${all.length} hotels cost more than a January weekend. <a href="#past-${e(p.set)}-${p.year}">Details</a></li>`; };
   return `
       <section id="holiday-answer" class="container answer-box" aria-label="What we found">
-        ${lead ? `<p class="holiday-answer-figure"><span>Biggest ${e(lead.holiday)} ${next ? "weekend" : lead.year} jump (places with ${MIN_HOTELS}+ hotels)</span><strong>${e(topOf(lead).name)}: ${pct(topOf(lead).medianChange)}</strong><small>Typical change in the 2-night price for a family of 4, same hotels, vs a January weekend. ${next ? `Last seen ${e(leadSeen)} (other places: dates in the table); check live rates before booking.` : "Past prices, not for booking."}</small></p>` : ""}
+        ${lead ? `<p class="holiday-answer-figure"><span>${next ? "It depends on the city. Biggest jump:" : `Biggest ${e(lead.holiday)} ${lead.year} jump`}</span><strong>${e(topOf(lead).name)}: ${pct(topOf(lead).medianChange)}</strong><small>Typical of ${topOf(lead).hotels} hotels: the change in the 2-night price for a family of 4 vs a January weekend, seen ${e(seenList(topOf(lead).seen))}. ${next ? "Google Hotels estimates, not quotes; check the live total with taxes and fees." : "Past prices, not for booking."}</small></p>` : ""}
         <ul>
-          ${buckets.map((b) => `${b}
-          `).join("")}${sets.map(line).join("\n          ")}
+          ${(next ? [...cityBuckets(solid), ...(next.set === "newYear" ? [EVE_NOTE] : [])] : sets.map(line)).join("\n          ")}
         </ul>
       </section>`;
 };
@@ -154,11 +158,6 @@ export function holidayHotelStudyPage(today = studyToday()) {
   const ranked = live ? solid(lead) : [];
   const leadName = lead === "christmas" ? "Christmas weekend" : "New Year's weekend";
   const top = ranked[0];
-  // Buckets for the short answer: within ±9% reads as "about the same".
-  const pricier = ranked.filter((c) => c[lead].medianChange >= 10);
-  const cheaper = ranked.filter((c) => c[lead].medianChange <= -10);
-  const flat = ranked.filter((c) => Math.abs(c[lead].medianChange) < 10);
-  const list = (group) => group.map((c) => `${e(c.name)} ${pct(c[lead].medianChange)}`).join(", ");
   const pairsTotal = cities.reduce((n, c) => n + (c[lead]?.hotels ?? 0), 0);
   const pairs = cities.flatMap((c) => c[lead]?.pairs ?? []);
   const csvCount = (set) => cities.reduce((n, c) => n + (c[set]?.hotels ?? 0), 0);
@@ -172,14 +171,9 @@ export function holidayHotelStudyPage(today = studyToday()) {
   const h1 = live ? `Do hotels cost more on ${leadName}? Same hotels, family of 4, ${cities.length} places` : next ? `Do hotels cost more on ${next.holiday} weekend? Same hotels, family of 4, ${cities.length} places` : pastLead ? `Did hotels cost more over the holidays? What we found for a family of 4` : "Holiday hotel prices for a family of 4, by city";
   const rows = cities.map((c) => `              <tr><th scope="row">${c.christmas || c.newYear ? `<a href="#${e(c.id)}">${e(c.name)}</a>` : e(c.name)}</th>${hasXmas ? cell(c.christmas) : ""}${hasNy ? cell(c.newYear) : ""}</tr>`).join("\n");
   const answer = live && top ? `      <section id="holiday-answer" class="container answer-box" aria-label="The short answer">
-        <p class="holiday-answer-figure"><span>Biggest ${e(leadName)} jump (places with ${MIN_HOTELS}+ hotels)</span><strong>${e(top.name)}: ${pct(top[lead].medianChange)}</strong><small>Typical of ${top[lead].hotels} hotels. ${top[lead].example ? `Example: ${e(top[lead].example.title)}, ${usd(top[lead].example.normal)} (${STUDY_SETS.weekend.short}) → ${usd(top[lead].example.holiday)} (${e(STUDY_SETS[lead].short)}) for 2 nights, ${pct(top[lead].example.change)}.` : `Hotels ranged from ${pct(top[lead].low)} to ${pct(top[lead].high)}.`} An estimate, not a quote; taxes and fees may be extra.</small></p>
+        <p class="holiday-answer-figure"><span>It depends on the city. Biggest ${e(leadName)} jump:</span><strong>${e(top.name)}: ${pct(top[lead].medianChange)}</strong><small>Typical of ${top[lead].hotels} hotels. ${top[lead].example ? `Example: ${e(top[lead].example.title)}, ${usd(top[lead].example.normal)} (${STUDY_SETS.weekend.short}) → ${usd(top[lead].example.holiday)} (${e(STUDY_SETS[lead].short)}) for 2 nights, ${pct(top[lead].example.change)}.` : `Hotels ranged from ${pct(top[lead].low)} to ${pct(top[lead].high)}.`} An estimate, not a quote; taxes and fees may be extra.</small></p>
         <ul>
-          ${pricier.length ? `<li><strong>Pricier:</strong> ${list(pricier)}</li>` : ""}
-          ${flat.length ? `<li><strong>About the same (less than 10% apart):</strong> ${list(flat)}</li>` : ""}
-          ${cheaper.length ? `<li><strong>Cheaper:</strong> ${list(cheaper)}</li>` : ""}
-          <li><strong>Overall:</strong> ${upCount} of ${pairsTotal} hotels cost more on ${e(leadName)} than on a normal January weekend</li>
-          <li><strong>Sample:</strong> the hotels each city's family-hotel page compares (not a random sample), priced through Google Hotels; <a href="#how-we-check">how we check</a></li>
-          <li><strong>Prices seen</strong> ${e(seenText)}. They change fast; check live.</li>
+          ${[...cityBuckets(ranked.map((c) => ({ id: c.id, name: c.name, ...c[lead] }))), ...(lead === "newYear" ? [EVE_NOTE] : [])].join("\n          ")}
         </ul>
       </section>` : "";
   const body = `    <main id="main" class="holiday-page">
@@ -196,6 +190,7 @@ ${pastLead ? past.map((p, i) => pastSection(p, i === 0, today)).join("\n") : ""}
 ${live ? `      <section class="container page-section" aria-labelledby="study-table-title">
         <h2 id="study-table-title">Holiday weekend vs a January weekend</h2>
         <p>Typical change = the middle hotel's change in its 2-night price; family of 4, same hotels, both nights priced both weekends.</p>
+        <p>${upCount} of ${pairsTotal} hotels cost more on ${e(leadName)} than on a normal January weekend. They are the hotels our family-hotel pages compare, not a random sample. <strong>Prices seen</strong> ${e(seenText)}. They change fast; check live.</p>
         <div class="holiday-table-wrap">
           <table class="holiday-table holiday-study-table">
             <caption>Family of 4, same hotels, 2 nights.</caption>
@@ -217,14 +212,26 @@ ${cities.map(cityCard).filter(Boolean).join("\n")}
 ${live ? past.map((p) => pastSection(p, false, today)).join("\n") : ""}
       <section class="container page-section" aria-labelledby="study-next-title">
         <h2 id="study-next-title">Planning a holiday trip?</h2>
-        <p>Holiday outings and their family-of-4 costs: <a href="../holidays/theme-park-christmas-events-with-kids.html">theme park Christmas events</a> · <a href="../holidays/new-york-city-christmas-with-kids.html">Christmas in New York City</a> · <a href="../holidays/chicago-christmas-with-kids.html">Christmas in Chicago</a> · <a href="../deals/index.html">family travel deals</a>.</p>${pastLead ? `
-        <p>Family hotels by city, with room details: ${STUDY_CITIES.map((c) => `<a href="../${e(c.page)}">${e(c.name)}</a>`).join(" · ")}.</p>` : ""}
+        ${pastLead ? `<p>Family hotels by city, with room details: ${STUDY_CITIES.map((c) => `<a href="../${e(c.page)}">${e(c.name).replaceAll(" ", "&nbsp;")}</a>`).join("&nbsp;· ")}.</p>
+        ` : ""}<p>Holiday outings and their family-of-4 costs: <a href="../holidays/theme-park-christmas-events-with-kids.html">theme park Christmas events</a> · <a href="../holidays/new-york-city-christmas-with-kids.html">Christmas in New York City</a> · <a href="../holidays/chicago-christmas-with-kids.html">Christmas in Chicago</a> · <a href="../deals/index.html">family travel deals</a>.</p>
       </section>
       <section class="container trust-panel" id="how-we-check" aria-label="How we check">
-        <p><strong>How we check:</strong> each night is a separate 1-night Google Hotels search for 2 adults and kids 5 and 8, collected through DataForSEO on ${e(seenText)}, in US dollars. A 2-night figure adds the Friday and Saturday prices; it is an estimate, not a quote. Google does not show the room type or which taxes and fees are included. We compare a hotel only when both nights of both weekends had a price; "no price" never means sold out. Friday and Saturday prices can be far apart, above all in Las Vegas; we still add them, so one expensive night can move a city's result. We leave out a few hotels whose prices looked unexplained: two in Cancun and, for New Year's, Four Seasons Hotel Chicago. We have not stayed at these hotels. Each weekend leaves the live comparison 7 days before it starts; its figures then stay on this page with their dates, frozen as last shown. Each place shows its latest read. Where two searches on one day gave different prices for a hotel, we use the first. <a href="https://github.com/agarg21/family-tripwise/tree/main/docs/research">Receipts</a>: the dataforseo-g18 files.</p>
+        <p><strong>How we check:</strong> Google Hotels prices for 2 adults and kids 5 and 8, seen ${e(seenText)}. Estimates in US dollars, not quotes; we have not stayed at these hotels.</p>
+        <details class="ds-card-more"><summary>Full method and what we left out</summary>
+          <ul>
+            <li>Each night is a separate 1-night search, collected through DataForSEO. A 2-night figure adds the Friday and Saturday prices.</li>
+            <li>Friday and Saturday prices can be far apart, above all in Las Vegas, so one expensive night can move a city's result.</li>
+            <li>Google does not show the room type or which taxes and fees are included.</li>
+            <li>We compare a hotel only when both nights of both weekends had a price; "no price" never means sold out. The hotels are the ones our family-hotel pages compare, not a random sample.</li>
+            <li>We left out a few hotels whose prices looked unexplained: two in Cancun and, for New Year's, Four Seasons Hotel Chicago.</li>
+            <li>Each weekend leaves the live comparison 7 days before it starts; its figures then stay on this page with their dates, frozen as last shown.</li>
+            <li>Each place shows its latest read. Where two searches on one day gave different prices for a hotel, we use the first.</li>
+            <li><a href="https://github.com/agarg21/family-tripwise/tree/main/docs/research">Receipts</a>: the dataforseo-g18 files.</li>
+          </ul>
+        </details>
       </section>
     </main>`;
-  const description = next ? `The same hotels priced for a family of 4 on ${next.holiday} weekend vs a January weekend in ${cities.length} places: which cost more. Last prices we saw, dated.` : !live && pastLead ? `What we found: the same hotels priced for a family of 4 on holiday weekends vs a January weekend in ${cities.length} places. Past, dated Google Hotels prices.` : live ? `The same hotels priced for a family of 4 on a January weekend vs ${hasXmas ? "Christmas and New Year weekends" : "New Year's weekend"} in ${cities.length} places: which cost more. Dated Google Hotels prices.` : "Holiday weekend hotel prices for a family of 4, by city, from dated Google Hotels prices.";
+  const description = next ? `The same hotels priced for a family of 4 on ${next.holiday} weekend vs a January weekend in ${cities.length} places: which cost more. Last Google Hotels prices we saw, dated.` : !live && pastLead ? `What we found: the same hotels priced for a family of 4 on holiday weekends vs a January weekend in ${cities.length} places. Past, dated Google Hotels prices.` : live ? `The same hotels priced for a family of 4 on a January weekend vs ${hasXmas ? "Christmas and New Year weekends" : "New Year's weekend"} in ${cities.length} places: which cost more. Dated Google Hotels prices.` : "Holiday weekend hotel prices for a family of 4, by city, from dated Google Hotels prices.";
   const html = `<!doctype html>
 <html lang="en">
   <head>
