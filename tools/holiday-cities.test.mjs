@@ -1743,7 +1743,7 @@ test("Boston Christmas Day dinner (read Dec 18): five places add up for 4, tax, 
   const tips = city.christmas_dinner.tips.map((t) => t.text).join(" ");
   for (const x of [fogo, Math.round(219 * 1.27), Math.round(300 * 1.27), Math.round(76 * (1.04 * 1.07 + 0.2)), fogo + card("edaville").cost_low]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
   assert.equal(card("enchanted-village").free, true);
-  assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$76 \(regular menu\) to \$550 for 4/);
+  assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$76 \(regular menu, before tax and tip\) to \$550 for 4 \(hotel brunch, tax and tip included\); estimates<[^]*except the Boston Harbor Hotel, which includes tax and tip\./);
   assert.match(page("2026-12-25"), /5 places to eat[^]*id="christmas-dinner"/);
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });

@@ -426,7 +426,7 @@ ${items.map((it) => `              <tr><th scope="row"><a href="${e(it.id ? `#${
 }
 
 // christmas_dinner (G16 trend flag, 12-17): where a family can eat on Christmas Day, lowest posted cost for 4 first. Every row is an
-// observed posted price, never a guess (low_note: a caveat on the lowest price, shown in the answer box); the note or the tips say so when a price comes only from a third party. Leaves after Dec 25.
+// observed posted price, never a guess (low_note, high_note: a caveat on the lowest or highest price, shown in the answer box; caption_except: a row whose price has another basis); the note or the tips say so when a price comes only from a third party. Leaves after Dec 25.
 export function validateChristmasDinner(city) {
   const b = city.christmas_dinner;
   if (!b) return [];
@@ -457,7 +457,7 @@ function christmasDinnerSection(city, today) {
         <h2 id="christmas-dinner">Where to eat on Christmas Day with kids, ${weekday(b.until)} ${short(b.until)}</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table holiday-table-city">
-            <caption><span>A short list we chose by price, hours and area, lowest cost first; others are open too. Cost for 4 (${e(b.party ?? city.party)}) is our estimate from posted prices, before tax, service and drinks.</span></caption>
+            <caption><span>A short list we chose by price, hours and area, lowest cost first; others are open too. Cost for 4 (${e(b.party ?? city.party)}) is our estimate from posted prices, before tax, service and drinks${b.caption_except ? `, except ${e(b.caption_except)}` : ""}.</span></caption>
             <thead><tr><th scope="col">Where</th><th scope="col">Time</th><th scope="col">Cost for 4</th></tr></thead>
             <tbody>
 ${b.items.map((it) => `              <tr><th scope="row"><a href="${e(it.url)}">${e(it.name)}</a><small>${e(it.place)}</small><small class="holiday-when-inline"><strong>${e(it.when)}</strong></small></th><td class="holiday-when">${e(it.when)}</td><td class="holiday-cost"><span class="holiday-nowrap">≈ $${it.cost}</span><small>${e(it.note).replaceAll("≈ $", "≈&nbsp;$")}</small></td></tr>`).join("\n")}
@@ -568,7 +568,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
 ${events.length ? `      <section id="holiday-answer" class="container answer-box" aria-label="The short answer">
         ${paidMode ? `<p class="holiday-answer-figure"><span>Paid outings: tickets for 4, per outing</span><strong>≈ $${low}${high > low ? ` to $${high}` : ""}</strong><small>${e(answerNote(dated(city.answer_note, today), paid.length))}</small></p>` : city.answer_free_figure && free.length ? `<p class="holiday-answer-figure"><span>${e(city.answer_free_figure.label)}</span><strong>${free.length} of ${events.length} free</strong><small>${e(city.answer_free_figure.note)}</small></p>` : ""}
         <ul>
-          ${(city.highlights ?? []).filter((h) => byId(h.id) && highlightOn(h, today)).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${dated(h.note, today) ? `, ${copy(h.note)}` : ""}${h.days_link && city.christmas_days && today <= city.christmas_days.until ? ` (<a href="#holiday-xmas-title">${today < city.christmas_days.until ? "see both days" : "see the list"}</a>)${dinnerOn(city, today) ? `. <strong><a href="#christmas-dinner">${city.christmas_dinner.items.length} places to eat</a>:</strong> ≈&nbsp;$${city.christmas_dinner.items[0].cost}${city.christmas_dinner.low_note ? ` (${e(city.christmas_dinner.low_note)})` : ""} to $${city.christmas_dinner.items.at(-1).cost} for 4, estimate before tax and service` : ""}` : ""}</li>`).join("")}
+          ${(city.highlights ?? []).filter((h) => byId(h.id) && highlightOn(h, today)).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${dated(h.note, today) ? `, ${copy(h.note)}` : ""}${h.days_link && city.christmas_days && today <= city.christmas_days.until ? ` (<a href="#holiday-xmas-title">${today < city.christmas_days.until ? "see both days" : "see the list"}</a>)${dinnerOn(city, today) ? `. <strong><a href="#christmas-dinner">${city.christmas_dinner.items.length} places to eat</a>:</strong> ≈&nbsp;$${city.christmas_dinner.items[0].cost}${city.christmas_dinner.low_note ? ` (${e(city.christmas_dinner.low_note)})` : ""} to $${city.christmas_dinner.items.at(-1).cost}${city.christmas_dinner.high_note ? ` for 4 (${e(city.christmas_dinner.high_note)}); estimates` : " for 4, estimate before tax and service"}` : ""}` : ""}</li>`).join("")}
           ${newYearsOn(city, today) ? `<li><strong>New Year&#39;s Eve:</strong> ${e(city.new_years.answer)} (<a href="#new-years-eve">see the list</a>)</li>
           ` : ""}${freeParts.length ? `<li><strong>Free:</strong> ${freeSummary}</li>` : ""}
           ${(foldFreeWith ? [] : freeWith).map((ev) => `<li><strong>${e(ev.free_with)}:</strong> ${link(ev)}</li>`).join("")}

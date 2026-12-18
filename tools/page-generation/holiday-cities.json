@@ -14470,7 +14470,9 @@
         "until": "2026-12-25",
         "read": "2026-12-18",
         "party": "2 adults + kids 4 and 8",
-        "low_note": "regular menu",
+        "low_note": "regular menu, before tax and tip",
+        "high_note": "hotel brunch, tax and tip included",
+        "caption_except": "the Boston Harbor Hotel, which includes tax and tip",
         "items": [
           {
             "name": "Alcove",
@@ -14514,7 +14516,7 @@
             "place": "291 Third St., Kendall Square, Cambridge",
             "when": "10 a.m. to 8 p.m.",
             "cost": 300,
-            "note": "$75 each if all 4 pay full price. No child price posted, so ask"
+            "note": "$75 each if all 4 pay full price, per OpenTable. No child price posted, so ask"
           },
           {
             "name": "Boston Harbor Hotel brunch",
@@ -14526,7 +14528,7 @@
               0,
               80
             ],
-            "note": "$235 adult, $80 ages 5 to 12, under 5 free; tax and tip included. Its listing shows two sets of times, so call"
+            "note": "$235 adult, $80 ages 5 to 12, under 5 free; tax and tip included. OpenTable lists two sets of times"
           }
         ],
         "tips": [
@@ -14540,7 +14542,7 @@
           },
           {
             "label": "Don't plan on skating",
-            "text": "the Frog Pond rink on Boston Common is closed Christmas Day and closes at 5 p.m. on Dec 24, per Meet Boston. Some guides still suggest it."
+            "text": "the Frog Pond rink on Boston Common is closed Christmas Day and closes at 5 p.m. on Dec 24, per Meet Boston. We couldn't open the rink's own page."
           },
           {
             "label": "Getting there",
@@ -14548,7 +14550,7 @@
           },
           {
             "label": "Dec 24 to 26 for 4",
-            "text": "the free Enchanted Village in Avon (to 3 p.m.), then dinner at Fogo and the lights, then Edaville on Saturday: ≈ $391 with tax and tip on that meal, before hotel, other meals and transport."
+            "text": "≈ $391. Thu: the free Enchanted Village in Avon, to 3 p.m. Fri: Fogo, ≈ $238 with tax and tip, then the free Commonwealth Avenue lights. Sat: Edaville in Carver, ≈ $153; book first. Hotel, other meals and transport are extra; Avon and Carver are south of Boston."
           },
           {
             "label": "Also open",
@@ -14585,7 +14587,7 @@
             "url": "https://www.easternstandardboston.com/menu/kids-menu/"
           },
           {
-            "label": "Boston Chefs (Eastern Standard hours; agrees on its, Batifol's and the Harbor Hotel's prices)",
+            "label": "Boston Chefs (Eastern Standard hours; copy from Dec 17)",
             "url": "https://www.bostonchefs.com/holiday/christmas-day-boston-restaurants/"
           },
           {
