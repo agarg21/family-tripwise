@@ -53,10 +53,6 @@ P2: 'Listed until' chip reads as deadline (all no-end-date deals). Re-reads: ops
 open · M · owner: D11/D15/D19/D21 Approved · gate: none; do first
 v3 (AGENTS.md Content Standard): spend-vs-save card at the top of every deal page and post, concise top (validator: ≤30 words), stricter persona gate. Next: spend_save for the remaining deal pages, ≤3 per release (needs an observed "without" figure per deal); then make the card required for posting. --refresh current queues.
 
-## G12 Trip-cost data for the glance test
-open · M · owner: D20 Approved · gate: none for hotels (DataForSEO); flights need the SERPAPI_API_KEY secret (owner T3)
-Steps 1-4 done.
-
 ## G08 Post through Zernio
 open · S · owner: D14 Approved · gate: none
 Left: drop Meta/Pinterest paths.
@@ -71,6 +67,7 @@ First run after 06:00 ET each day: run `node tools/this-week.mjs` and commit if 
 No reels (D46). Beaches page only. Blocked (no unchanged retry): margaritavilleatsea BF, beaches.com/specials, MSC, Rockefeller tree, macys.com, Disneyland, Kalahari, Aulani, Hyatt Inclusive, Dollywood, Disney Cruise. 
 
 ## NOT NOW (do not select; the site itself is not frozen)
+- G12 flight costs: waits for the SERPAPI_API_KEY secret (owner T3).
 - Newsletter (owner 11-03: too early), analytics (revisit when G16 pages launch), press pitches (after G16 pages), Pinterest (later), YouTube, TikTok.
 - Q09c lodging readability P3s (paused 11-03 for G16; P3 list in git history before 2026-10-31 13:00Z).
 - Offline CLIs/"output isolation" work, source-governance pilot, evidence-batch tooling, NWS forecast pilot.

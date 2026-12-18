@@ -4,7 +4,7 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 
 - 2026-11-28 | Colorado/Utah manual re-reads (Vail childcare, Keystone + Heavenly hours, Copper tubing/tickets, Crested Butte basecamp, Snowbird tickets) ride the weekly resort-facts artifact (G19). Alta tickets unread; Alta opening chip neutral.
 - 2026-12-31 | LV teens (586d1446): after Dec 31 drop "Until Dec 31, 2026" Neon $75 and "Before January 1" $198; Bellagio holiday display ends Jan 2; X-Scream closure re-read.
-- 2026-11-28 | Jackson Hole: parking $ is last winter's.
+- 2026-12-19 | Jackson Hole: parking $ is last winter's (with the next artifact).
 - 2026-11-28 | G19 West (Nov 24 list: Timberline, Mt Bachelor, Telluride, Bogus Basin, Winter Park, Kirkwood, Northstar, Stevens Pass): hours/tickets/tubing/parking $ re-quote from the weekly resort-facts artifact; Stevens Pass night skiing + Nordic Center dates still TBD (hours page read Dec 15, 6d49a9ed): re-read from Dec 22.
 - 2026-12-20 | Saks light show/windows: still no times or end (Dec 13). Chanukah on Ice, Bloomingdale's windows: no official 2026 page.
 - 2026-12-19 | RC terms: re-read from Dec 19 (last Dec 12; Dec 17 flag closed unread): "Europe & Alaska Kicker", "One Week Only! Early Bird Savings", "Book Early, Share the Savings"; BOGO60 + free 3rd/4th card runs to Jan 4.
@@ -60,5 +60,6 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-12-23 | NCL: 50% off and onboard credit book by Dec 21 (read Dec 16; card drops after): re-read the terms for the next sale.
 - 2026-12-24 | Disney Cruise free WDW tickets (2027 Florida sailings, book by Jan 6, news lead): US ticket-offer page gave a server error Dec 17; one more try, card only with an observed fare for 4.
 - 2026-12-24 | NYC Wollman Rink record skating lesson (Secret NYC, Dec 17: Sat Jan 9, free, ages 10+, sign-up): sign-up + rink record pages not granted; last January's was postponed. Search once more for an official 2027 page; card only then; moot after Jan 9.
-- 2026-12-21 | Chicago kids guide + itinerary still list the Architecture Center cruise (ends Dec 20, 2026): swap in Wendella (45 min, $28 ages 13+, $14 ages 4-12, year-round; docs/research/chicago-teens-winter-2026-12-17.md). Teens page: Second City 'Not Today, Santa' has no end date, re-read from Jan 2.
+- 2027-01-02 | Chicago teens: Second City 'Not Today, Santa' has no end date: re-read. Boat tour (8889312e): 2027 Architecture Center dates, Wendella winter times and dock from March 1.
 - 2026-12-22 | DC Metro New Year's Eve free rides (f64343d7): look for an official 2026 wmata.com release (hours of the free rides); then fix the 'Metro home' tip. Jan 1 hours unread.
+- 2026-12-26 | Black Friday page fallback (A5 unanswered): that day's first run re-reads the priced pass offers listed past Dec 27 (LEGOLAND to Jan 3) so one priced deal stays open; else deploys fail from Dec 28.

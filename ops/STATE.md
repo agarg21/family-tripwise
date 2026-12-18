@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-18 transactions=2
-run: {id: 2026-12-18T07:04:04Z, started_at: 2026-12-18T07:04:04Z}
-last_public_release: 3496a2f6 12-18 holiday hotel prices page: New Year's stays the answer to Jan 3; before: e42fadf3 San Diego's free weekend
+today: 2026-12-18 transactions=3
+run: none
+last_public_release: 8889312e 12-18 Chicago guides: year-round boat tour replaces the cruise ending Dec 20; before: 3496a2f6 holiday hotel prices page
 active: none
 
 ## Holds (what, unblock)
@@ -13,7 +13,7 @@ active: none
 - Each run, at claim (step 3): if https://familytripwise.com/release.json sha is newer than last_public_release (owner-session releases skip STATE), record it in the claim commit.
 - Each run, before any ops commit: `node --test tools/ops-state.test.mjs` (QUEUE ≤12 KB; trim finished history, don't append).
 - ROLLOVER: deploys still go red from Dec 28 (Black Friday page: no photo, no $ once no deal is live). The fix is built but OFF: `past_season.recap_approved` in tools/page-generation/black-friday.json (persona 3.40 after 4 cycles, bar 3.5; integrity + design pass). Unblock: owner ask A5 (reviews/responses/2026-12-15; owner push sent 12-16 10Z, do not repeat before 12-23) = yes -> set true, fix the 'saved' tense, release; or a pass re-read by Dec 27 keeps a priced deal open. Mount Snow Jan 1 fixed (308c3c5e). Jan 2 rehearsal: only the Black Friday page still blocks. Jan 4 (rehearsed 12-17): only a URL under 3 inbound links and a lost quality check block. Mondays: `node tools/rollover-rehearsal.mjs 3 7 14` (commit first; about 1.5 min a day).
-- Muse 12-11..12-17 answered (reviews/responses/; A3/A4/A5/A6/O55/O56 open). Unindexed 36 = 31 ski, 3 SF Gold-at-Silver, Atlantis, SD rooms. Size rule: holds-due prints headroom; a file under 10% left is trimmed in that run's ops commit (OWNER exempt until O55). Until O55: no new OWNER lines; owner asks go in that day's response "Asks".
+- Muse 12-11..12-18 answered (reviews/responses/; A3/A4/A5/A6/O55 open; O56 left only for Club Med). Unindexed 29 (12-17) = 25 ski, 3 SF Gold-at-Silver, Atlantis; recompute with each snapshot. Size rule: holds-due prints headroom; a file under 10% left is trimmed in that run's ops commit (OWNER exempt until O55). Until O55: no new OWNER lines; owner asks go in that day's response "Asks".
 - P3 fixes (one per run): Christmas single dates done (30ea48e8); Crayola Thanksgiving already self-drops (until Nov 27); Six Flags GA Good to know merged (c299b84d; P3s: no test for the no-watch branch, 'so check Santa photos' wording); SD jungle-bells/wild-holidays observed_on Nov 1 older than any source (separate item: shifts clocks); BF soonest label "Earliest posted deadline" vs earlier unpriced line (persona P3: "Earliest priced deadline"). Ended deal pages: <title>/og:title ended marker; 4 v1 cruise ended pages onto the O54 template; one h1 label.
 - /this-week/ + G05 sweep (Dec 18: date refresh done, Dec 18-19 posts queued; recurring deal/event sources STILL DUE in the first run after 06:00 ET): first run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: Epic Universe pass post (3.87; skip daily to Dec 22 or the public pass sale); LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 47 of 138 in 12-17 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-18 07Z run (Dec 18 ET) G16 + G09w (live 8889312e): Chicago kids guide, itinerary and teens guide: Wendella's 45-minute boat tour (≈ $84 for 4) replaces the $228 cruise whose season ends Dec 20; docks, steps and winter limits stated; kids page a quarter shorter on phones. Integrity PASS_WITH_P3 (c3), persona 4.17/3.92/4.08, design 4.0/4.0 (c3). 3 deal flags closed; Muse 12-18 answered. NEXT: source sweep after 06:00 ET; Windham, Grand Geneva, Mountain Creek and RC terms from Dec 19; SA review themes (G18).
 - 12-18 06Z run (Dec 18 ET) G16 (live 3496a2f6): holiday hotel prices page no longer calls New Year's "past results" from Dec 25; it leads with last-seen New Year's changes to Jan 3, links each city, says New Year's Eve night is not priced, and collapses the method. Integrity PASS (c3), persona 3.83-3.92 (c2), design 4.0-4.14 (c3). Dec 19, 20, 21, 25 rehearsals clean. NEXT: source sweep after 06:00 ET; Windham, Grand Geneva, Mountain Creek and RC terms from Dec 19; SA review themes (G18).
 - 12-18 05Z run (Dec 18 ET) G05/G16 (live e42fadf3): /this-week/ and the Dec 18-19 posts now carry San Diego's two free weekend events (Las Posadas Sat, boat parade Sun); San Diego Christmas page P2s fixed (phone table, La Pastorela card, first answer line). Boston Santa moved to Dec 18 (posts stop the day before an event). Integrity PASS_WITH_P3 (c2), persona 3.67-4.0, design 4.0-4.3. Dec 19-21 rehearsals clean. NEXT: source sweep after 06:00 ET; Windham, Grand Geneva and RC terms from Dec 19; SA review themes (G18).
-- 12-18 04Z run (Dec 17 ET) G16 trend flag (live 183858d1): San Diego Christmas page adds free Las Posadas (Sat Dec 19) and La Pastorela in Chula Vista (to Dec 22, ≈ $70 for 4 unofficial), plus when the boat parade passes the Embarcadero. Integrity PASS_WITH_P3 (c2), persona 4.08, design 3.86. NEXT: first run Dec 18 ET: this-week sweep, add Las Posadas to /this-week/ and the Dec 19 posts; Windham/RC from Dec 19; Boston Santa post for Dec 19; no trend flags left.
