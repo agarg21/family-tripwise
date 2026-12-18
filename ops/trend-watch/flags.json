@@ -40,6 +40,121 @@
       ],
       "score": 9,
       "priority": "normal"
+    },
+    {
+      "id": "t-e8a794df42",
+      "city": "Orlando",
+      "title": "Best Things to Do Between Christmas and New Year's in Orlando with Kids",
+      "links": [
+        {
+          "outlet": "Mommy Poppins",
+          "url": "https://mommypoppins.com/orlando-kids/fun-things-to-do-over-the-holiday-break-with-kids-in-orlando",
+          "published": "2026-12-18T00:00Z"
+        }
+      ],
+      "first_seen": "2026-12-18T21:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "family:kids",
+          "topic:christmas,holiday lights,holiday"
+        ],
+        "novelty": [
+          "new",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:december 21",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "kids",
+        "christmas",
+        "holiday lights",
+        "holiday",
+        "new",
+        "2026"
+      ],
+      "score": 10,
+      "priority": "normal"
+    },
+    {
+      "id": "t-4db0aee584",
+      "city": "Orlando",
+      "title": "Leesburg unveils $12.1M Susan Street Sports Complex ahead of grand opening",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/leesburg-unveils-121m-susan-street-sports-complex-ahead-grand-opening/4S2JQQ2PJVDJHDG3YC3HK7LAWM/",
+          "published": "2026-12-18T20:53Z"
+        }
+      ],
+      "first_seen": "2026-12-18T21:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando (local outlet)",
+          "topic:grand opening"
+        ],
+        "novelty": [
+          "unveils",
+          "grand opening",
+          "unveil",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:dec. 30",
+          "price:$1"
+        ]
+      },
+      "matched_terms": [
+        "grand opening",
+        "unveils",
+        "unveil",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-4b22a4dea7",
+      "city": "Orlando",
+      "title": "Trans-Siberian Orchestra are back in Orlando with revamped 'Ghosts of Christmas Eve' show",
+      "links": [
+        {
+          "outlet": "Orlando Weekly",
+          "url": "https://www.orlandoweekly.com/music/live-music-picks-previews/trans-siberian-orchestra-are-back-in-orlando-with-revamped-ghosts-of-christmas-eve-show/",
+          "published": "2026-12-18T21:01Z"
+        }
+      ],
+      "first_seen": "2026-12-18T21:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "this year",
+          "new",
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:christmas eve"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "this year",
+        "new",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
