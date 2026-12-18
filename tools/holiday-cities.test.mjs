@@ -791,7 +791,7 @@ test("San Diego: KPBS prices for the three shows with no official price are labe
   assert.match(late, /lowest on Nov 13 \(≈ \$236 for 4\)/);
   // Third-party figures sit in price order with the rest (table and cards).
   const order = [...holidayCityPage("san-diego", undefined, "2026-12-17").matchAll(/<article id="([^"]+)"[\s\S]*?holiday-card-glance"><strong>[^<]*?(Free|\$\d+)/g)].map((m) => (m[2] === "Free" ? 0 : Number(m[2].slice(1))));
-  assert.equal(order.length, 16);
+  assert.equal(order.length, 18);
   assert.deepEqual(order, [...order].sort((a, b) => a - b));
   assert.match(on(undefined, "coastal-christmas", "2026-12-17"), /on select nights, plus fees/);
   // The range at the top stays built from official prices only.
@@ -803,6 +803,25 @@ test("San Diego: KPBS prices for the three shows with no official price are labe
   for (const ev of old.cities["san-diego"].events) ev.observed_on = "2026-10-01";
   for (const id of ["gsb-nutcracker", "noel-noel-rady-shell"]) assert.doesNotMatch(on(old, id, "2026-12-17"), /\$\d/, id);
   assert.doesNotMatch(on(old, "coastal-christmas", "2026-12-17"), /\$\d/);
+});
+
+test("San Diego: Las Posadas and La Pastorela show dated, labelled facts and leave on time (read Dec 17)", () => {
+  const page = (day) => holidayCityPage("san-diego", data, day);
+  const card = (id, day) => page(day).match(new RegExp(`<article id="${id}"[\\s\\S]*?</article>`))?.[0] ?? "";
+  assert.match(card("las-posadas", "2026-12-18"), /Free[\s\S]*Visit San Diego says 4 p\.m\./);
+  assert.ok((page("2026-12-18").match(/5 to 7 p\.m\. \(one listing says 4\)/g) ?? []).length >= 4, "table, glance row and update line carry the disputed start");
+  assert.match(page("2026-12-18"), /This weekend[^\n]*Snow and Santa Friday/);
+  assert.match(page("2026-12-19"), /Free tonight: Las Posadas[\s\S]*Tonight: free Las Posadas/);
+  assert.doesNotMatch(page("2026-12-19"), /Snow and Santa Friday/);
+  assert.match(page("2026-12-20"), /This weekend[^\n]*Tonight&#39;s boat parade/);
+  assert.doesNotMatch(page("2026-12-20"), /Posadas/);
+  const play = card("la-pastorela", "2026-12-18");
+  const [adult, child] = play.match(/\$(\d+) adults and \$(\d+) under 12/).slice(1).map(Number);
+  assert.match(play, new RegExp(`≈ \\$${2 * adult + 2 * child}[\\s\\S]*unofficial price`));
+  assert.match(play, /already sold out by Dec 17, per KPBS/);
+  assert.match(card("la-pastorela", "2026-12-22"), /Last show: Tue Dec 22/);
+  assert.doesNotMatch(card("la-pastorela", "2026-12-21"), /2 p\.m\.|Dec 19|Dec 20/);
+  assert.doesNotMatch(page("2026-12-23"), /Pastorela/);
 });
 
 test("Orlando: cards fold to one row each; two dated, credited holiday photos (design P2s, Dec 15)", () => {

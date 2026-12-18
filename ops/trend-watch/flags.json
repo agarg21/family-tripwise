@@ -1,44 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-9a4f84dd5d",
-      "city": "San Diego",
-      "title": "Traditional Mexican folk art play 'La Pastorela' returns to San Diego ahead of Christmas",
-      "links": [
-        {
-          "outlet": "KPBS (Arts & Culture)",
-          "url": "https://www.kpbs.org/news/arts-culture/2026/12/17/traditional-mexican-folk-art-play-la-pastorela-returns-to-san-diego-ahead-of-christmas",
-          "published": "2026-12-17T21:55Z"
-        },
-        {
-          "outlet": "FOX 5 San Diego (local news)",
-          "url": "https://fox5sandiego.com/news/local-news/san-diego/county-curbside-tree-pickup-december/",
-          "published": "2026-12-18T00:31Z"
-        }
-      ],
-      "first_seen": "2026-12-17T22:05Z",
-      "signals": {
-        "fit": [
-          "city:San Diego",
-          "topic:christmas,holiday"
-        ],
-        "novelty": [
-          "returns",
-          "published<24h"
-        ],
-        "momentum": [
-          "outlets:2"
-        ],
-        "actionable": []
-      },
-      "matched_terms": [
-        "christmas"
-      ],
-      "score": 8,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",

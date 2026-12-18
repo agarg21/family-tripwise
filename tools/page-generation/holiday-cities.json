@@ -8,7 +8,7 @@
       "seo_title": "San Diego Christmas With Kids: Free Events, Family of 4 Cost",
       "card": "holidays-san-diego",
       "party": "2 adults + 2 kids, ages 4 and 8",
-      "answer_note": "estimate; some are starting prices and some rise at Christmas, so you may pay more. Parking isn't in this.",
+      "answer_note": "estimate; some are starting prices or rise at Christmas. Parking and unofficial prices not included.",
       "check_note": "Zoo, Safari Park, SeaWorld and LEGOLAND prices come from our last price reads, dated on each card.",
       "hero_slug": "hotel-del-coronado-christmas-2010",
       "hero_alt": "The Hotel del Coronado at night, its red turrets and rooflines outlined in warm lights",
@@ -18,11 +18,17 @@
           "label": "This weekend, Dec 18 to 20",
           "ids": [
             "holiday-wonderland",
+            "las-posadas",
             "parade-of-lights"
           ],
           "why": [
             {
-              "text": "Snow and Santa Friday or Saturday ({cost:holiday-wonderland}), then the free boat parade Sun Dec 20: it leaves Shelter Island at 5:30 p.m. and reaches downtown later.",
+              "text": "Snow and Santa Friday ({cost:holiday-wonderland}), free Las Posadas in Old Town Sat Dec 19, then the free boat parade Sun Dec 20: it leaves Shelter Island at 5:30 p.m. and reaches downtown later.",
+              "until": "2026-12-18"
+            },
+            {
+              "text": "Tonight: free Las Posadas in Old Town, or snow and Santa ({cost:holiday-wonderland}). Then the free boat parade Sun Dec 20: it leaves Shelter Island at 5:30 p.m. and reaches downtown later.",
+              "from": "2026-12-19",
               "until": "2026-12-19"
             },
             {
@@ -32,7 +38,8 @@
             }
           ],
           "from": "2026-12-17",
-          "until": "2026-12-20"
+          "until": "2026-12-20",
+          "partial": true
         },
         {
           "label": "Dec 26 to 30",
@@ -92,6 +99,7 @@
           "ids": [
             "december-nights",
             "little-italy-tree-lighting",
+            "las-posadas",
             "parade-of-lights",
             "del-lightshow",
             "holiday-bowl-parade"
@@ -373,7 +381,7 @@
           ],
           "extra": "Parking is limited; the organizer suggests the trolley.",
           "extra_stale": "Parking is limited; the organizer suggests the trolley.",
-          "watch": "The boats start at Shelter Island at 5:30 p.m., so they reach downtown and Coronado later; the page gives no clock time per spot. Arrive early. It lists free parking on Shelter Island and Harbor Island, limited.",
+          "watch": "The boats start at Shelter Island at 5:30 p.m., so they reach downtown and Coronado later. The organizer gives no clock time per spot; the San Diego Symphony says about 6:10 to 6:40 p.m. at the Embarcadero (read Dec 9), subject to change. Arrive early. The organizer lists free parking on Shelter Island and Harbor Island, limited.",
           "observed_on": "2026-12-15",
           "sources": [
             {
@@ -383,6 +391,10 @@
             {
               "label": "Schedule and route",
               "url": "https://sdparadeoflights.org/parade-schedule-route/"
+            },
+            {
+              "label": "San Diego Symphony: Noel Noel, passing time (read Dec 9)",
+              "url": "https://www.sandiegosymphony.org/performances/noel-noel-2026-rady-shell/"
             }
           ],
           "extra_label": "Getting there"
@@ -427,6 +439,47 @@
           "outside_price": "from ≈ $180 for 4, per KPBS (Dec 17)",
           "outside_first": true,
           "cost_priced": "KPBS, the local public radio station, lists $45 to $103 a ticket (read Dec 17) and doesn't say if fees are included."
+        },
+        {
+          "id": "las-posadas",
+          "name": "Las Posadas in Old Town",
+          "place": "Plaza de Armas, Old Town San Diego State Historic Park, 4002 Wallace St",
+          "dates": "Sat Dec 19, 2026, 5 p.m. in two news reports, to 7 p.m. in one. Visit San Diego says 4 p.m., so check before you go",
+          "table_when": "Sat Dec 19, 5 to 7 p.m. (one listing says 4)",
+          "answer_when": "Sat Dec 19, 5 to 7 p.m. (one listing says 4)",
+          "start_on": "2026-12-19",
+          "end_on": "2026-12-19",
+          "free": true,
+          "cost_note": "Free, per Visit San Diego.",
+          "kids": [
+            "A Christmas procession acting out Joseph and Mary's search for a room, with six stops and call-and-response verses",
+            "Live music and refreshments afterward",
+            "Listed to end at 7 p.m. You walk from stop to stop"
+          ],
+          "extra_label": "Getting there",
+          "extra": "Parking around Old Town is limited, and organizers suggest arriving early or taking transit, per GSM News.",
+          "extra_stale": "Parking around Old Town is limited, and organizers suggest arriving early or taking transit, per GSM News.",
+          "watch": "The state park page we could read was last year's, so it doesn't settle the start time. We found no stroller notes.",
+          "observed_on": "2026-12-17",
+          "sources": [
+            {
+              "label": "Visit San Diego listing (read Dec 17)",
+              "url": "https://www.sandiego.org/events-festivals/las-posadas-in-old-town-san-diego/78ad5e38cc5811f1a7f2"
+            },
+            {
+              "label": "Times of San Diego weekend guide (news, Dec 17)",
+              "url": "https://timesofsandiego.com/san-diego-events/2026/12/17/san-diego-weekend-guide-dec-18-20-holiday-home-stretch/"
+            },
+            {
+              "label": "GSM News, citing California State Parks (Dec 14)",
+              "url": "https://gsmglobalnews.com/article/d20261214-bfrb23.html"
+            }
+          ],
+          "event_markup": {
+            "street": "4002 Wallace St",
+            "locality": "San Diego",
+            "region": "CA"
+          }
         },
         {
           "id": "holiday-bowl-parade",
@@ -940,6 +993,88 @@
           ]
         },
         {
+          "id": "la-pastorela",
+          "name": "La Pastorela: A Shepherd's Tale",
+          "place": "Southwestern College Performing Arts Center, 900 Otay Lakes Road, Chula Vista",
+          "dates": [
+            {
+              "text": "Nightly to Tue Dec 22, 2026 at 7 p.m.; also Sat Dec 19 and Sun Dec 20 at 2 p.m.",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "Nightly to Tue Dec 22, 2026 at 7 p.m.; last 2 p.m. show Sun Dec 20",
+              "from": "2026-12-20",
+              "until": "2026-12-20"
+            },
+            {
+              "text": "Last shows: Mon Dec 21 and Tue Dec 22, 2026 at 7 p.m.",
+              "from": "2026-12-21",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "Last show: Tue Dec 22, 2026 at 7 p.m.",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            }
+          ],
+          "table_when": [
+            {
+              "text": "Nightly to Dec 22, 7 p.m.; weekend 2 p.m.",
+              "until": "2026-12-20"
+            },
+            {
+              "text": "To Dec 22, 7 p.m.",
+              "from": "2026-12-21",
+              "until": "2026-12-22"
+            }
+          ],
+          "answer_when": "To Dec 22",
+          "start_on": "2026-12-17",
+          "end_on": "2026-12-22",
+          "free": false,
+          "cost_note": "The theater company's page lists dates but no price.",
+          "outside_price": "≈ $70 for 4, our sum from the San Ysidro run's prices (read Dec 17); some shows sold out",
+          "outside_first": true,
+          "cost_priced": "$25 adults and $10 under 12 at this month's San Ysidro run, per The Front, an arts center there. The Star-News gives $10 to $25 a ticket after listing both runs. Neither mentions fees.",
+          "kids": [
+            "A lighthearted Christmas play: shepherds walk to Bethlehem while meeting obstacles and temptations",
+            "The audience joins in, and it ends with a piñata, per KPBS",
+            "Mostly in English, with carols in English and Spanish"
+          ],
+          "extra_label": "How to book",
+          "extra": "Tickets are sold through the theater company's site. Some shows had already sold out by Dec 17, per KPBS.",
+          "watch": [
+            {
+              "text": "No run time or minimum age is posted. With little ones, pick a 2 p.m. weekend show over the 7 p.m. ones. We saw no parking rate.",
+              "until": "2026-12-20"
+            },
+            {
+              "text": "No run time or minimum age is posted, and only 7 p.m. shows are left. We saw no parking rate.",
+              "from": "2026-12-21",
+              "until": "2026-12-22"
+            }
+          ],
+          "observed_on": "2026-12-17",
+          "sources": [
+            {
+              "label": "Teatro Máscara Mágica, the theater company (read Dec 17)",
+              "url": "https://teatromascara.com/"
+            },
+            {
+              "label": "KPBS story (Dec 17)",
+              "url": "https://www.kpbs.org/news/arts-culture/2026/12/17/traditional-mexican-folk-art-play-la-pastorela-returns-to-san-diego-ahead-of-christmas"
+            },
+            {
+              "label": "The Star-News: show times and price range (Dec 4)",
+              "url": "https://www.thestarnews.com/pastorela-returns-to-the-stage/"
+            },
+            {
+              "label": "The Front: ticket prices, San Ysidro run (Nov 20)",
+              "url": "https://thefront.casafamiliar.org/archivos/7635"
+            }
+          ]
+        },
+        {
           "id": "gsb-nutcracker",
           "name": "Golden State Ballet's The Nutcracker",
           "place": "San Diego Civic Theatre, 1100 Third Avenue, downtown",
@@ -1415,6 +1550,19 @@
       "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card.",
       "news": [
         {
+          "until": "2026-12-18",
+          "name": "Free this Saturday: Las Posadas in Old Town",
+          "text": "Sat Dec 19, 5 to 7 p.m. (one listing says 4): follow Joseph and Mary from inn to inn, then music and refreshments.",
+          "href": "#las-posadas"
+        },
+        {
+          "from": "2026-12-19",
+          "until": "2026-12-19",
+          "name": "Free tonight: Las Posadas in Old Town",
+          "text": "Sat Dec 19, 5 to 7 p.m. (one listing says 4): follow Joseph and Mary from inn to inn, then music and refreshments.",
+          "href": "#las-posadas"
+        },
+        {
           "from": "2026-12-15",
           "until": "2026-12-25",
           "name": "Open on Christmas Day",
@@ -1427,6 +1575,19 @@
           "name": "Last Santa trains and boat parade",
           "text": "North Pole Limited runs its last trains Dec 18 to 20. The free Bay Parade of Lights has one night left, Sun Dec 20 at 5:30 p.m.",
           "href": "#north-pole-limited"
+        },
+        {
+          "until": "2026-12-20",
+          "name": "La Pastorela in Chula Vista",
+          "text": "A lighthearted Christmas play about the shepherds, mostly in English, with a piñata finale. 7 p.m. to Dec 22, plus 2 p.m. Sat and Sun; some shows are sold out. ≈ $70 for 4, going by the San Ysidro run's prices.",
+          "href": "#la-pastorela"
+        },
+        {
+          "from": "2026-12-21",
+          "until": "2026-12-22",
+          "name": "La Pastorela in Chula Vista",
+          "text": "A lighthearted Christmas play about the shepherds, mostly in English, with a piñata finale. 7 p.m. to Dec 22; some shows are sold out. ≈ $70 for 4, going by the San Ysidro run's prices.",
+          "href": "#la-pastorela"
         },
         {
           "from": "2026-12-14",
