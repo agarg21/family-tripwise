@@ -439,7 +439,7 @@ export function validateChristmasDinner(city) {
     if (!it.name || !it.place || !it.when || !it.note || !(it.cost > 0)) errors.push(`christmas_dinner ${it.name}: needs name, place, when, note and a cost`);
     if (it.cost < last) errors.push(`christmas_dinner ${it.name}: rows run lowest cost first`);
     last = it.cost;
-    const posted = (String(it.note).match(/\$[\d.]+\d/g) ?? []).map((x) => Number(x.slice(1)));
+    const posted = (String(it.note).match(/\$\d+(?:\.\d+)?/g) ?? []).map((x) => Number(x.slice(1)));
     // kids: one price per child when the two pay differently (Fogo de Chão: 6 and under free, 7 to 12 half price).
     const sum = it.kids ? 2 * posted[0] + it.kids.reduce((n, x) => n + x, 0) : /each if all 4/.test(it.note) ? 4 * posted[0] : 2 * posted[0] + 2 * posted[1];
     if (it.kids && (it.kids.length !== 2 || it.kids.some((x) => x > 0 && !posted.includes(x)))) errors.push(`christmas_dinner ${it.name}: both kids' prices must be in its note`);

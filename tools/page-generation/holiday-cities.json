@@ -1713,7 +1713,151 @@
           }
         ]
       },
-      "sort_outside": true
+      "sort_outside": true,
+      "christmas_dinner": {
+        "until": "2026-12-25",
+        "read": "2026-12-18",
+        "party": "2 adults + kids 4 and 8",
+        "low_note": "burgers, shared pizza",
+        "items": [
+          {
+            "name": "Lapper Sports Bar + Kitchen",
+            "url": "https://www.towncountry.com/holidays/",
+            "place": "Town and Country resort, Mission Valley",
+            "when": "11 a.m. to 10 p.m.; call first, its weekly hours differ",
+            "cost": 52,
+            "kids": [
+              8,
+              8
+            ],
+            "note": "$18 burger per adult; the kids share a $16 pizza ($8 each). There's a kids' menu, but we couldn't read its prices"
+          },
+          {
+            "name": "Rumorosa brunch buffet",
+            "url": "https://www.opentable.com/r/rumorosa-san-diego-1",
+            "place": "Sheraton, 1380 Harbor Island Dr.",
+            "when": "7 a.m. to noon",
+            "cost": 170,
+            "note": "$57 adult, $28 child; child ages not posted. 2 hours' parking included"
+          },
+          {
+            "name": "Fogo de Chão (Brazilian grill)",
+            "url": "https://fogodechao.com/location/san-diego/",
+            "place": "668 Sixth Ave., downtown",
+            "when": "11 a.m. to 8:30 p.m.",
+            "cost": 193,
+            "kids": [
+              0,
+              38.5
+            ],
+            "note": "$77 adult, dinner price all day. Ages 6 and under free; 7 to 12 half price, $38.50"
+          },
+          {
+            "name": "The Prado",
+            "url": "https://www.opentable.com/r/the-prado-at-balboa-park-san-diego",
+            "place": "1549 El Prado, Balboa Park",
+            "when": "Seatings 1 to 7 p.m.",
+            "cost": 220,
+            "note": "$89.95 adult, $19.95 child, three courses; child ages not posted. 2-hour limit"
+          },
+          {
+            "name": "Coasterra buffet (Mexican)",
+            "url": "https://www.coasterra.com/happenings/",
+            "place": "880 Harbor Island Dr., on the bay",
+            "when": "Noon to 7 p.m.",
+            "cost": 250,
+            "note": "$99.95 adult, $24.95 ages 12 and under, plus a fee it doesn't state"
+          }
+        ],
+        "tips": [
+          {
+            "label": "Our pick for ages 4 and 8",
+            "text": "The Prado. It's in Balboa Park, like the zoo, which is open that day with lights to 8 p.m. Call 619‑557‑9441; we haven't checked for open tables."
+          },
+          {
+            "label": "What you'll really pay",
+            "text": "with 7.75% tax and a 20% tip, Lapper is ≈ $66, Rumorosa ≈ $217, Fogo ≈ $246 and The Prado ≈ $281. Coasterra is ≈ $319 plus its fee. Drinks are extra."
+          },
+          {
+            "label": "Free parking that day",
+            "text": "Balboa Park's city lots, usually $10 or more, are free on Christmas Day. The zoo's own lot is separate: $16 a car."
+          },
+          {
+            "label": "Dec 24 to 26 for 4",
+            "text": "the free Hotel del light show Thursday, the Liberty Station ice rink and The Prado Friday (≈ $381), then the zoo lights Saturday: ≈ $653 to $673 with tax and tip on that meal, before hotel, other meals and parking."
+          },
+          {
+            "label": "Getting there",
+            "text": "buses run a Sunday schedule and trolleys about every half hour on Christmas Day. Each paying adult can bring one person free."
+          },
+          {
+            "label": "Also open",
+            "text": "Bronze Bird, downtown, noon to 8 p.m.: three courses, $60 adult and $30 child, ≈ $180 for 4, per Axios San Diego. Call 619‑272‑5840."
+          },
+          {
+            "label": "Other phones",
+            "text": "Lapper 619‑908‑5095, Rumorosa 619‑692‑2331, Fogo 619‑338‑0500, Coasterra 619‑814‑1300."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Town and Country holidays (Lapper hours)",
+            "url": "https://www.towncountry.com/holidays/"
+          },
+          {
+            "label": "Lapper menu on OpenTable",
+            "url": "https://www.opentable.com/r/lapper-sports-bar-and-kitchen-san-diego"
+          },
+          {
+            "label": "Town and Country weekly hours",
+            "url": "https://www.towncountry.com/open-hours/"
+          },
+          {
+            "label": "Rumorosa on OpenTable (copy from Dec 6)",
+            "url": "https://www.opentable.com/r/rumorosa-san-diego-1"
+          },
+          {
+            "label": "Axova Eats (which Rumorosa price is the child's)",
+            "url": "https://axovaeats.com/san-diego/restaurants-open-christmas-day-san-diego"
+          },
+          {
+            "label": "Fogo de Chão hours",
+            "url": "https://fogodechao.com/location/san-diego/"
+          },
+          {
+            "label": "Fogo de Chão prices",
+            "url": "https://fogodechao.com/menu-detail/?location=104&type=menu-togo"
+          },
+          {
+            "label": "The Prado on OpenTable",
+            "url": "https://www.opentable.com/r/the-prado-at-balboa-park-san-diego"
+          },
+          {
+            "label": "Coasterra",
+            "url": "https://www.coasterra.com/happenings/"
+          },
+          {
+            "label": "Axios San Diego (Bronze Bird)",
+            "url": "https://www.axios.com/local/san-diego/2026/12/16/san-diego-christmas-eve-day-restaurants-takeout-2026"
+          },
+          {
+            "label": "City of San Diego (Balboa Park parking)",
+            "url": "https://www.sandiego.gov/parking/balboapark"
+          },
+          {
+            "label": "San Diego Zoo parking (read Dec 14)",
+            "url": "https://zoo.sandiegozoo.org/plan-your-visit"
+          },
+          {
+            "label": "MTS holiday service",
+            "url": "https://www.sdmts.com/getting-around/holiday-services"
+          },
+          {
+            "label": "California sales tax rates",
+            "url": "https://cdtfa.ca.gov/taxes-and-fees/rates.aspx"
+          }
+        ]
+      }
     },
     "orlando": {
       "place": "Orlando",

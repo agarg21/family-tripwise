@@ -1748,6 +1748,23 @@ test("Boston Christmas Day dinner (read Dec 18): five places add up for 4, tax, 
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });
 
+test("San Diego Christmas Day dinner (read Dec 18): five places add up for 4, tax and tip sums hold, leaves after Dec 25", () => {
+  const city = data.cities["san-diego"];
+  const page = (day) => holidayCityPage("san-diego", data, day);
+  assert.deepEqual(validateChristmasDinner(city), []);
+  assert.deepEqual(city.christmas_dinner.items.map((it) => it.cost), [2 * 18 + 16, 2 * 57 + 2 * 28, Math.round(2 * 77 + 77 / 2), Math.round(2 * 89.95 + 2 * 19.95), Math.round(2 * 99.95 + 2 * 24.95)]);
+  const card = (id) => city.events.find((ev) => ev.id === id);
+  const all = (x) => Math.round(x * 1.2775); // 7.75% San Diego sales tax + 20% tip
+  const day = all(219.8) + card("rady-ice-rink").cost_steps[0].cost_low;
+  const tips = city.christmas_dinner.tips.map((t) => t.text).join(" ");
+  for (const x of [all(52), all(170), all(192.5), all(219.8), all(249.8), day, 2 * 60 + 2 * 30]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
+  assert.ok(tips.includes(`≈ $${day + card("jungle-bells").cost_low} to $${day + card("jungle-bells").cost_high}`));
+  assert.equal(card("del-lightshow").free, true);
+  assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$52 \(burgers, shared pizza\) to \$250 for 4/);
+  assert.match(page("2026-12-25"), /5 places to eat[^]*id="christmas-dinner"/);
+  assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
+});
+
 test("San Antonio Christmas Day dinner (read Dec 18): five places add up for 4, Hard Rock's adult price from age 3 is named, leaves after Dec 25", () => {
   const city = data.cities["san-antonio"];
   const page = (day) => holidayCityPage("san-antonio", data, day);
