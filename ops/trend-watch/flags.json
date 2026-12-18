@@ -2,45 +2,6 @@
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
   "flags": [
     {
-      "id": "t-3d9502f507",
-      "city": "Chicago",
-      "title": "Best Things to Do Between Christmas and New Year's in Chicago with Kids",
-      "links": [
-        {
-          "outlet": "Mommy Poppins",
-          "url": "https://mommypoppins.com/chicago-kids/winter-activities/things-to-do-with-chicago-kids-during-the-holiday-school-break",
-          "published": "2026-12-18T00:00Z"
-        }
-      ],
-      "first_seen": "2026-12-18T14:04Z",
-      "signals": {
-        "fit": [
-          "city:Chicago",
-          "family:kids",
-          "topic:christmas,holiday"
-        ],
-        "novelty": [
-          "new",
-          "2026",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:saturday"
-        ]
-      },
-      "matched_terms": [
-        "kids",
-        "kid",
-        "christmas",
-        "holiday",
-        "new",
-        "2026"
-      ],
-      "score": 9,
-      "priority": "normal"
-    },
-    {
       "id": "t-3bcf4f503e",
       "city": "San Antonio",
       "title": "More than making tamales: Passing down a tradition of gathering to the next generation",
