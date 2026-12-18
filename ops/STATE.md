@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-18 transactions=14
-run: {id: 2026-12-18T19:04Z, started_at: 2026-12-18T19:04Z}
-last_public_release: 8f4be64c 12-18 Busch Gardens Tampa Fun Card relisted + red deploy fixed; before: 7663127c NYC Christmas page, Dec 26 to 30 outings
+today: 2026-12-18 transactions=15
+run: none
+last_public_release: b9984011 12-18 Las Vegas Christmas page, dinner totals with tax and tip; before: 8f4be64c Busch Gardens Tampa Fun Card
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 139 in 12-18 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-18 19Z run (Dec 18 ET) G16 (live b9984011): Las Vegas Christmas Day restaurants now show each total with tax and tip ($102 to $359 for 4) and a phone; four tips instead of seven; pick is the Garden Court buffet (≈ $169, walk-ins); Bass Pro Santa checked Dec 16. SeaWorld Orlando dining flag closed (not quoted on our pages). Integrity PASS_WITH_P3, persona 3.83, design 3.86. NEXT, FIRST: Windham from Dec 19, fix before midnight ET or deploys fail from Dec 20; two normal trend flags (NYC New Year's ball, Melbourne FL 'A Christmas Carol' Dec 21); then Grand Geneva, Mountain Creek, RC terms.
 - 12-18 18Z run (Dec 18 ET) G16/G13 (live 8f4be64c): Busch Gardens Tampa Fun Card relisted ($104.99, may end Dec 25; saves ≈ $96 for 4 over 3 days, ≈ $220 on 2 visits over 2 weeks apart). Also fixed a red deploy: a ski test read the live lift counts. Integrity PASS_WITH_P3 (c3), persona 4.0, design 4.3 / passes page 4.0. Ski counts read for today. NEXT, FIRST: Windham from Dec 19 (line below); LV Christmas tips list P2 due Dec 20; then Grand Geneva, Mountain Creek, RC terms.
 - 12-18 17Z run (Dec 18 ET) G16 (live 7663127c): NYC Christmas page adds 3 outings for the week after Christmas: Kwanzaa at Brooklyn Children's Museum Dec 26-30 (≈ $60 for 4), Tilt! circus (from ≈ $120), Columbus Circle light show (no ticket listed); Dec 26 to 30 plan split into free and paid. Integrity PASS_WITH_P3, persona 3.9, design 4.0. NEXT, FIRST: Windham from Dec 19 (line below); then Grand Geneva, Mountain Creek, RC terms.
-- 12-18 16Z run (Dec 18 ET) G16 dated fix (live 0057cfae): the Las Vegas ski page now says Brian Head tubing is open as of Dec 18 (its snow report), not "planned to open". Dec 19 rehearsal clean. Integrity PASS_WITH_P3, persona 3.75, design 4.1. NEXT, FIRST: Windham still says opening + tubing "Dec 19": re-read on Dec 19 and fix before midnight ET or every deploy fails from Dec 20. Then trend flag t-edf4c58a15 (NYC, Christmas to New Year list; normal); Grand Geneva, Mountain Creek, RC terms from Dec 19.
