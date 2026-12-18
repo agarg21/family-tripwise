@@ -40,6 +40,39 @@
       ],
       "score": 10,
       "priority": "normal"
+    },
+    {
+      "id": "t-973e757201",
+      "city": "Orlando",
+      "title": "Orlando Museum of Art expands collection with three new artworks",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/orlando-museum-art-expands-collection-with-three-new-artworks/TJZXIHZB3VD47KGDXQHTAWODXU/",
+          "published": "2026-12-18T22:44Z"
+        }
+      ],
+      "first_seen": "2026-12-18T23:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:museum"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:orlando museum"
+        ]
+      },
+      "matched_terms": [
+        "museum",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
