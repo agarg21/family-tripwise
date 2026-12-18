@@ -29,7 +29,6 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-12-22 | LV Christmas page (4030e0ed, read Dec 14-15): no ticket $ on readable Magical Forest or Enchant pages; Summerlin posts no Dec 24-25 rink hours (one more look Dec 22). Bass Pro Santa still Nov 10 (store page shows no hours). Prices hide Jan 11-15.
 - owner | Disney On Ice Cyber Week (to Dec 6, 3rd party): robots fetch refused twice (owner session).
 - 2026-12-18 | NYE: LEGOLAND CA post-sale $ + countdown time: Dec 14 tickets page = Oct 26 stored copy, FAQ no year/time; KNYE page fetched Dec 11, re-read it + tickets from Dec 18.
-- 2026-12-18 | NYC NYE: Prospect Park card (read 11-30). CMOM page names its NYE Ball Drop with no date/time/$ (Dec 14); SI Children's Museum 2025 only (Dec 7). Re-read both from Dec 18; cards only with dated official pages.
 - 2026-12-19 | NYE DC/Orlando: NCM Countdown to Noon still Dec 31, 2025 (Dec 14); Dr. Phillips 2025 only (Dec 7, re-search from Dec 15 ok).
 - 2026-12-17 | NYC NYBG Train Show: card uses Dec 3 admission page ($35/$15, ≈ $100 for 4, hides Jan 3). 2026 ticket-info unreadable (no retry). Re-search nybg.org from Dec 17.
 - 2026-12-21 | Chicago Light of Christmas card live a28c2e4a (organiser /locations/chicago/ read Dec 14: Nov 22-Jan 3, admission $29.99-$39.99 fees incl., unit car/person not stated; /faqs/ client_error, no retry). Re-read /locations/chicago/ from Dec 21 only for the admission unit.
