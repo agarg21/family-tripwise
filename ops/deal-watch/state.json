@@ -31,12 +31,12 @@
       "source_sig": "760b3cb707bfd131",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack",
-      "signal_hash": "75fa9306195dacfb2d2d156b7f8a9ba5",
-      "set_hash": "3cf3d91e167b6d4ac2960e828e7c04bb",
+      "signal_hash": "c9a086995586af545a4c1d5fcc6454b8",
+      "set_hash": "b64694cdfc11a8d792d0438499d2c524",
       "signal": [
         "48 Hour Sale",
         "Save up to",
-        "For 48 hours only, save up to 48%!",
+        "Sale Extended! One Day Only – Save up to 48%!",
         "View Deal",
         "Find The Best Deal For Your Pack",
         "We’ve got great vacation deals and resort packages for an unforgettable family getaway at Great Wolf Lodge. These deals provide exceptional value—book now to s…",
@@ -53,9 +53,9 @@
         "Flexible installments as low as 0% APR",
         "Always Free. Always Fun."
       ],
-      "line_hashes": "f7301a02 3a0fc4ac 99f1fb0a e65c0479 6196e3c2 42420030 d2e4bd0b 9d19259d 3c7d8c60 85e5ec16 a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 4050982d bc5b2d76",
+      "line_hashes": "f7301a02 3a0fc4ac 04a7113e e65c0479 6196e3c2 42420030 d2e4bd0b 9d19259d 3c7d8c60 85e5ec16 a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 4050982d bc5b2d76",
       "first_seen_at": "2026-10-29T18:59:48.008Z",
-      "changed_at": "2026-12-16T12:33:53.164Z"
+      "changed_at": "2026-12-18T06:44:41.625Z"
     },
     "great-wolf-fall-flash-sale": {
       "headline": "UP TO 40% OFF",
@@ -382,34 +382,30 @@
       "source_sig": "2aa6730b6f942847",
       "status": "ok",
       "headline": "Atlantis Bahamas Special Offers",
-      "signal_hash": "e8504db800bc8bf610bc4e9e566cb296",
-      "set_hash": "00527b43b9308eb09e721c83f997ae9d",
+      "signal_hash": "449853cdd5786b90ce96ce9c145c3eb0",
+      "set_hash": "f10bcd90b9c30396c16b65a0eada3dea",
       "signal": [
-        "Unwrap Holiday Savings:",
-        "Save up to 30% + Enjoy up to $500 in Resort Credits.",
-        "Book Now",
         "Curated stays with exclusive savings",
         "Featured Offer",
         "Save up to 30% + Enjoy up to $500 in Resort Credits",
+        "Book Now",
         "Save Up to 30% at The Cove and a $300 resort credit",
         "Flight + Hotel: Save Up to 40% + Complimentary Daily Breakfast for Two",
         "Book your flight and hotel together through Atlantis and enjoy up to 40% savings, plus complimentary daily breakfast for two, so every morning in paradise star…",
         "Worry Free Hurricane Guarantee"
       ],
-      "line_hashes": "2af81e38 c95daace 1016c81a cd95b1bb d1c7f69c 35fde5e9 1e90f156 e0705f92 4ed9c925 31baef5c",
+      "line_hashes": "cd95b1bb d1c7f69c 35fde5e9 1016c81a 1e90f156 e0705f92 4ed9c925 31baef5c",
       "first_seen_at": "2026-10-29T18:59:59.192Z",
-      "changed_at": "2026-12-11T21:02:07.875Z"
+      "changed_at": "2026-12-18T06:44:52.333Z"
     },
     "atlantis-cyber-sale": {
       "url": "https://www.atlantisbahamas.com/offers/cyber-sale",
       "source_sig": "b0625acd65a49ac9",
       "status": "ok",
       "headline": "Holiday Savings | Atlantis Bahamas",
-      "signal_hash": "647c1ff0aff8220a8afb67322abfb70b",
-      "set_hash": "572dfc555507441c3fedfd79728db5ba",
+      "signal_hash": "be1ba32c3f4a8546e91c1d27be74afae",
+      "set_hash": "6e8d42341005154b46ea1a18f413d361",
       "signal": [
-        "Unwrap Holiday Savings:",
-        "Save up to 30% + Enjoy up to $500 in Resort Credits.",
         "Book Now",
         "Exclusive Holiday Savings",
         "Save up to 30% + Enjoy up to $500 in Resort Credits",
@@ -427,11 +423,12 @@
         "Up to 30% Savings",
         "Offer valid on new reservations only, for travel December 1 - 27, and January 3 though November 15, 2027. Offer will not be honored for reservations canceled a…",
         "Offer is valid at The Coral, The Royal, The Reef, and Harborside.",
-        "No crossover dates: All stay dates must fall entirely within a single promotion’s eligible dates to qualify."
+        "No crossover dates: All stay dates must fall entirely within a single promotion’s eligible dates to qualify.",
+        "Offer is commissionable to travel advisors."
       ],
-      "line_hashes": "2af81e38 c95daace 1016c81a c954e6d6 35fde5e9 be34208a 52c33681 98c78177 eb2c20cf aac45192 ae932ea6 29b7d82e 1f5e28bc d78bb6b3 879bf1a3 81f1b1c0 420d105e e1e2e9f9 a9cb5781 8a85f0cf 12481936 d5c33f4f 04beb6ec 6537a457 ad354133 42904419 dab1cc32 322183ee c9df4116 b6d0ad84 d76c57e9 be85a392 f0e82cd9 1b07a513 d1f15954 032605a2 a8ca5468 a8eb3e22 86821c17 9aa77306 4d5eb302 08ea2b6d 31baef5c",
+      "line_hashes": "1016c81a c954e6d6 35fde5e9 be34208a 52c33681 98c78177 eb2c20cf aac45192 ae932ea6 29b7d82e 1f5e28bc d78bb6b3 879bf1a3 81f1b1c0 420d105e e1e2e9f9 a9cb5781 8a85f0cf 12481936 d5c33f4f 04beb6ec 6537a457 ad354133 42904419 dab1cc32 322183ee c9df4116 b6d0ad84 d76c57e9 be85a392 f0e82cd9 1b07a513 d1f15954 032605a2 a8ca5468 a8eb3e22 86821c17 9aa77306 4d5eb302 08ea2b6d 31baef5c",
       "first_seen_at": "2026-11-24T12:38:52.599Z",
-      "changed_at": "2026-12-09T21:20:58.174Z"
+      "changed_at": "2026-12-18T06:44:54.543Z"
     },
     "walt-disney-world-special-offers": {
       "url": "https://disneyworld.disney.go.com/special-offers/",
@@ -531,7 +528,7 @@
       "status": "error",
       "reason": "HTTP 404",
       "since": "2026-12-18T00:47:20.108Z",
-      "errors": 1
+      "errors": 2
     },
     "great-wolf-early-black-friday-sale": {
       "headline": "Find The Best Deals For Your Pack in Poconos, PA",
@@ -575,7 +572,7 @@
       "status": "error",
       "reason": "HTTP 404",
       "since": "2026-12-18T00:47:22.053Z",
-      "errors": 1
+      "errors": 2
     },
     "beaches-turks-caicos-specials": {
       "url": "https://www.beaches.com/resorts/turks-caicos/specials/",
