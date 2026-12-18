@@ -34,7 +34,7 @@ test("keeps one canonical, indexable Chicago family-itinerary page", () => {
   assert.match(html, /Prices, Children's Museum and zoo hours:<\/strong> November 2, 2026/);
   assert.match(html, /Other venue hours:<\/strong> November 8, 2026/);
   // G13 rank 17 (Dec 9): the July 23 "other listed pages" date is gone (CTA, zoo visit, lakefront, cruise re-read Dec 8-9).
-  assert.match(html, /Transit, lakefront and river cruise pages:<\/strong> December 8 to 9, 2026/);
+  assert.match(html, /Transit and lakefront pages:<\/strong> December 8 to 9, 2026\. <strong>Boat tours:<\/strong> December 17 to 18, 2026/);
   assert.doesNotMatch(html, /July 23, 2026/);
   assert.doesNotMatch(html, /Runs March to November/);
 });

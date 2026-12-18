@@ -656,10 +656,10 @@ export const activityPages = {
     baseReplacements: [
       ["<p>Balance big museums, lakefront time, architecture views, parks, and neighborhood meals without turning every day into a transit marathon.</p>", "<p>Museums, parks, a free zoo and skyline views, compared by cost, age, time and weather.</p>"],
       ["<h1>Things to do in Chicago with kids</h1>", "<h1>Things to Do in Chicago With Kids: 12 Picks by Age and Trip Style</h1>"],
-      ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Garfield Park admission and hours checked:</strong> November 25, 2026 <span aria-hidden=\"true\">·</span> <strong>Other attraction sources checked:</strong> December 8-11, 2026 <span aria-hidden=\"true\">·</span> <strong>Ticket prices checked:</strong> November 2, 2026</p>"],
+      ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Garfield Park admission and hours checked:</strong> November 25, 2026 <span aria-hidden=\"true\">·</span> <strong>Other attraction sources checked:</strong> December 8-18, 2026 <span aria-hidden=\"true\">·</span> <strong>Ticket prices checked:</strong> November 2, 2026</p>"],
       ["Family Tripwise compares official attraction and hotel information, family logistics, search-intent research, and practical planning tradeoffs like age fit, stroller friction, weather backup, nap timing, walking distance, and lodging base.", "Family Tripwise compares official attraction facts, city sources and family tradeoffs: age fit, strollers, weather backup, nap timing and location."],
       ["<div><dt>Best toddler ideas</dt><dd>Lincoln Park Zoo, Maggie Daley Park</dd></div>", "<div><dt>Younger-child day</dt><dd>Chicago Children's Museum or Lincoln Park Zoo</dd></div>"],
-      ["<div><dt>Best teen ideas</dt><dd>architecture boat tour, food halls and neighborhoods</dd></div>", "<div><dt>Older-kid day</dt><dd>Architecture cruise, Art Institute, or 360 CHICAGO</dd></div>"],
+      ["<div><dt>Best teen ideas</dt><dd>architecture boat tour, food halls and neighborhoods</dd></div>", "<div><dt>Older-kid day</dt><dd>Architecture boat tour, Art Institute, or 360 CHICAGO</dd></div>"],
     ],
     activityFilters: [
       ["all", "All"],
@@ -743,16 +743,16 @@ export const activityPages = {
         summary: "Use the parks as a first-day orientation or movement break, with the Play Garden strongest for children under 12.",
       },
       {
-        name: "Chicago Architecture Center river cruise",
-        tags: ["tween", "teen"],
-        age: "12+ advised by the operator",
-        time: "90 min",
-        cost: "From ≈ $228 family of 4",
-        area: "River North",
-        stroller: "Check operator",
-        rain: "Runs rain or shine",
-        nap: "Low",
-        summary: "A signature older-kid choice when the family can sit for 90 minutes and plans around weather and departure time.",
+        name: "Architecture boat tour (Wendella)",
+        tags: ["elementary", "tween", "teen"],
+        age: "School-age through teen",
+        time: "45 min",
+        cost: "≈ $84 family of 4",
+        area: "Michigan Avenue bridge",
+        stroller: "Foldable only; ask about steps",
+        rain: "Runs rain or shine; heated cabin",
+        nap: "Medium",
+        summary: "Chicago's skyline from the river, short enough for school-age kids and sailing in winter too.",
       },
       {
         name: "Chicago Children's Museum",
@@ -816,15 +816,15 @@ export const activityPages = {
       },
     ],
     compactDetails: true,
-    comparisonNote: "Family of 4 estimate: 2 adults, kids 4 and 8, tickets only, visitor prices read Nov 2, 2026 (Garfield Nov 25). Other labels are editorial estimates, not venue guarantees. Swipe sideways for more.",
+    comparisonNote: "Family of 4 estimate: 2 adults, kids 4 and 8, tickets only, visitor prices read Nov 2, 2026 (Garfield Nov 25, boat tour Dec 17). Other labels are editorial estimates, not venue guarantees. Swipe sideways for more.",
     quickEyebrow: "Choose a trip shape",
     quickTitle: "Five useful ways to start",
     quickNote: "These are starting routes, not universal rankings. Choose by child interest, age mix, weather, budget, and how much museum time the family actually enjoys.",
     quick: [
-      ["First-time mixed ages", "Millennium Park plus one major anchor", "Use the parks for city context, then choose Field, Shedd or the Art Institute by interest instead of stacking them (the river cruise is advised for 12+)."],
+      ["First-time mixed ages", "Millennium Park plus one major anchor", "Use the parks for city context, then choose Field, Shedd or the Art Institute by interest instead of stacking them (the 45-minute boat tour is an easy add-on for school-age kids)."],
       ["Younger child or easy exit", "Chicago Children's Museum or Lincoln Park Zoo", "Both support a shorter day; choose indoor hands-on play or a flexible outdoor animal stop."],
       ["Rain or budget", "Shedd or the Children's Museum indoors; Lincoln Park Zoo free", "Pick one by your child's age and keep the backup nearby instead of rebuilding the whole day."],
-      ["Older kids and teens", "Architecture cruise, Art Institute, or 360 CHICAGO", "Let older children choose between city story, art, or skyline rather than defaulting to younger-child pacing."],
+      ["Older kids and teens", "Architecture boat tour, Art Institute, or 360 CHICAGO", "Let older children choose between city story, art, or skyline rather than defaulting to younger-child pacing."],
       ["Lodging-led trip", "Choose the stay base before the final activity order", "The Loop, River North, Lincoln Park, Museum Campus routes, and Hyde Park create different reset and transport patterns."]
     ],
     rows: [
@@ -834,7 +834,7 @@ export const activityPages = {
       ["Adler Planetarium", "6+", "2-4 hrs", "From ≈ $76\nFrom $25 adult, $13 child; child ages not stated; dome show extra", "Museum Campus", "Good", "Yes", "Medium", "Check shows", "Space-led museum choice", "Lakefront view"],
       ["Lincoln Park Zoo", "0-12", "2-3 hrs", "Free\nNo general ticket", "Lincoln Park", "Good", "Partial", "High", "No general ticket", "Flexible animal stop", "Nature Boardwalk"],
       ["Millennium Park and Maggie Daley Park", "2-12", "1-3 hrs", "Free\nPublic parks", "Loop", "Good", "No", "Medium", "Check events", "City context plus movement", "Art Institute"],
-      ["Chicago Architecture Center river cruise", "12+ advised by the operator", "90 min", "From ≈ $228\n$57 a person; everyone needs a ticket; kids 4 and 8 are under the advised age; season extended to Sun Dec 20, Fri-Sun departures (read Dec 8); no 2027 dates posted", "River North", "Check operator", "Runs rain or shine", "Low", "Book/check season", "Chicago story from the river", "Riverwalk meal"],
+      ["Architecture boat tour (Wendella)", "6+; under 4 free", "45 min", "≈ $84\n$28 ages 13+, $14 ages 4-12, under 4 free; any taxes and fees not stated (read Dec 17)", "Michigan Avenue bridge", "Foldable only; ask about steps", "Runs rain or shine; heated cabin", "Medium", "Pick your date on Wendella's site", "The skyline from the river, all year", "Riverwalk meal"],
       ["Chicago Children's Museum", "1-9", "2-3 hrs", `≈ $100\n$25 a person, ages 1+; under 1 free; Illinois residents $21; ${chicagoHoliday.row}`, "Navy Pier", "Good", "Yes", "High", "Check entry window", "Hands-on younger-child anchor", "Short lakefront walk"],
       ["Art Institute of Chicago", "6+", "90 min-3 hrs", "≈ $64\n$32 adult, under 14 free; some exhibitions extra; residents pay less", "Loop", "Good", "Yes", "Medium", "Check admission", "Short art route with family resources", "Millennium Park"],
       ["360 CHICAGO", "6+", "60-90 min", "From ≈ $92\nFrom $27 ages 12+, $19 ages 3-11, tax included; varies by day and time", "Magnificent Mile", "Check venue", "Yes; views vary", "Medium", "Check visibility/TILT", "Contained skyline choice", "Streeterville meal"],
@@ -848,7 +848,7 @@ export const activityPages = {
       ["Field Museum", "The scale and major natural-history exhibits can justify a full family museum block.", "Best for school-age children through teens who have one or two exhibit interests.", "Museum fatigue and the temptation to add Shedd or Adler as another full stop.", "Choose priorities before arrival and stop while the experience is still working.", "Plan the meal and bathroom break inside or immediately after the museum.", "Check current admission, exhibitions, and family resources.", "Pair with outdoor lakefront time, not another full museum."],
       ["Shedd Aquarium", "The animal focus works across a broad age range and provides a substantial indoor anchor.", "Best for younger children through tweens when crowds and timed entry fit the day.", "Busy galleries, ticket timing, and trying to complete every habitat or presentation.", "Buy for the intended window and decide the family's highest-interest zones first.", "Plan food, stroller handling, and the exit before everyone is tired.", "Recheck current tickets, hours, experiences, and accessibility details.", "Pair with one short Museum Campus outdoor reset."],
       ["Griffin Museum of Science and Industry", "Hands-on exhibits can hold children who prefer machines, experiments, and movement to traditional display cases.", "Best for preschoolers through teens, with different exhibit priorities by age.", "The museum is large, Hyde Park changes the route, and add-on experiences can fragment time and budget.", "Treat it as the day's anchor and choose any ticketed add-on before arrival.", "Build in a real meal and sitting break rather than trying to see every hall.", "Check current admission, exhibit availability, add-on tickets, and transport.", "Pair with a nearby meal or quiet evening."],
-      ["Chicago Architecture Center river cruise", "The 90-minute cruise gives older children a clear Chicago story while the city moves around them.", "The operator does not recommend it under age 12; best for older kids who can sit and listen for the full trip.", "Weather exposure, a fixed departure, infant ticket rules, and a child who loses interest on the boat.", "Choose the departure around food and energy, arrive early, and review the operator's current accessibility details.", "Use bathrooms before boarding and keep the next meal near the Riverwalk.", "The operator extended the 2026 season to Sun Dec 20 with Friday-Sunday departures (read Dec 8, 2026); no 2027 dates were posted. Tours depart rain or shine.", "Pair with one Riverwalk meal or short walk."],
+      ["Architecture boat tour (Wendella)", "45 minutes on the river shows kids the skyline without a long sit.", "Wendella suggests this shorter tour for younger kids, and its 90-minute tour for older kids and teens. The Architecture Center's own 90-minute cruise (from $57 each, not advised under 12) stops for winter after December 20.", "Wendella says it has no accessible (ADA) pickups from December 1 to March 1. One of its two docks has 62 steps and no elevator, so ask which dock before you bring a stroller.", "Arrive about 30 minutes early. Foldable strollers can be stored on board.", "There are restrooms on board, with changing tables on the lower deck.", "It sails in winter with a heated cabin, the tourism board and Wendella say. We could not see daily times, or whether it sails on Christmas or New Year's Day.", "Pair with a short Riverwalk walk, or 360 CHICAGO up Michigan Avenue."],
       ["360 CHICAGO", "It is a contained skyline stop that can fit between meals or a Magnificent Mile route.", "Best for school-age children through teens who value the view.", "Low visibility, paying for a short visit, or treating optional TILT as part of every ticket.", "Check conditions and current ticket choices before committing.", "Use it as a short viewpoint, not a reason to add multiple observation decks.", "Verify current hours, visibility, ticket terms, and TILT rules.", "Pair with a nearby meal or hotel reset."],
       ["Chicago lakefront and beach time", "Open space can provide the flexible recovery block that museum-heavy trips need.", "Useful across ages when the exact path or beach fits weather, mobility, and water comfort.", "Assuming every beach is equally suitable, open, staffed, swimmable, or easy with a stroller.", "Choose the exact location only after checking current Chicago Park District conditions and facilities.", "Bring the family's needed shade, water, food, and exit plan rather than relying on an unknown beach setup.", "The 2026 swim season has ended; swimming is not allowed until the season starts Memorial Day weekend (Chicago Park District, read Dec 11, 2026). In season, lifeguards work 11 a.m.-7 p.m.", "Pair with the closest neighborhood meal, not a cross-city attraction."]
     ],
@@ -864,15 +864,15 @@ export const activityPages = {
     officialChecks: [
       ["Tickets and large museums", "Timed entry, special exhibits, shows, and add-ons vary. Pick the exact museum first and check its current admission and calendar before treating Museum Campus or Hyde Park as a complete plan.", [["https://www.fieldmuseum.org/landing/visiting-with-kids", "Field Museum with kids"], ["https://www.sheddaquarium.org/plan-a-visit", "Shedd plan a visit"], ["https://www.griffinmsi.org/", "Griffin Museum of Science and Industry"]]],
       ["Younger-child and lower-cost day", "Lincoln Park Zoo has free general admission and Art Institute admission is free for children under 14 (both read Nov 2, 2026). Garfield Park Conservatory admission differs for Chicago residents and other visitors (read Nov 25, 2026). Recheck before promising a free day.", [["https://www.lpzoo.org/visit/hours-location/", "Lincoln Park Zoo hours and admission"], ["https://www.artic.edu/learn-with-us/families", "Art Institute families"], ["https://garfieldconservatory.org/visit/", "Garfield Park Conservatory visit"]]],
-      ["Season, weather, and water", "River cruises, beach swimming, and skyline views change with season and weather. Check the exact cruise, beach dashboard, and visibility near the visit.", [["https://www.architecture.org/city-tours/river-cruise", "Chicago Architecture Center river cruise"], ["https://www.chicagoparkdistrict.com/facilities/beaches", "Chicago Park District beaches"], ["https://www.chicagoparkdistrict.com/beach-dashboard", "Chicago beach swim-status dashboard"]]]
+      ["Season, weather, and water", "Boat tours, beach swimming and skyline views change with season and weather. Check the sailing, beach dashboard and visibility near your visit.", [["https://wendellaboats.com/products/45-minute-chicago-river-architecture-tour", "Wendella 45-minute boat tour"], ["https://www.chicagoparkdistrict.com/facilities/beaches", "Chicago Park District beaches"], ["https://www.chicagoparkdistrict.com/beach-dashboard", "Chicago beach swim-status dashboard"]]]
     ],
     visibleFaqs: true,
     faqs: [
-      ["What are the best things to do in Chicago with kids?", "For kids under 6, start with Chicago Children's Museum or Lincoln Park Zoo. By interest: Shedd for aquatic animals, Field for natural history, Griffin MSI for hands-on science, and an architecture cruise or Art Institute for many older children."],
+      ["What are the best things to do in Chicago with kids?", "For kids under 6, start with Chicago Children's Museum or Lincoln Park Zoo. By interest: Shedd for aquatic animals, Field for natural history, Griffin MSI for hands-on science, and a 45-minute architecture boat tour or the Art Institute for many older children."],
       ["What can families do for free in Chicago?", "Lincoln Park Zoo and the public parks are the clearest free choices. Children under 14 receive free Art Institute admission, while Garfield Park Conservatory has current resident and nonresident rules to verify. Transport, parking, food, and seasonal conditions still affect the day."],
       ["What is a useful rainy-day activity in Chicago with kids?", "Choose one substantial indoor anchor by interest: Shedd, Field, Griffin MSI, Adler, Art Institute, or Chicago Children's Museum. Indoor does not always mean low-crowd or low-walking, so keep the rest of the route light."]
     ],
-    sourcesIntro: "Ticket prices read November 2, 2026 (Garfield Park November 25); other official attraction and city sources checked December 8-11, 2026 (river cruise and 360 CHICAGO Dec 8; Lincoln Park Zoo and Griffin MSI Dec 9; Children's Museum, Field Museum, Shedd policies, Maggie Daley Play Garden and Park District beaches Dec 11; Shedd plan-a-visit and cruise FAQ Nov 8). Recheck tickets, hours, exhibitions, weather, water conditions, and operating details for the exact visit date.",
+    sourcesIntro: "Ticket prices read November 2, 2026 (Garfield Park November 25, boat tour December 17); other official attraction and city sources checked December 8-18, 2026 (360 CHICAGO Dec 8; Lincoln Park Zoo and Griffin MSI Dec 9; Children's Museum, Field Museum, Shedd policies, Maggie Daley Play Garden and Park District beaches Dec 11; boat tours Dec 17-18; Shedd plan-a-visit and Architecture Center cruise FAQ Nov 8). Recheck tickets, hours, exhibitions, weather, water conditions, and operating details for the exact visit date.",
     sources: [
       ["Field Museum with kids", "https://www.fieldmuseum.org/landing/visiting-with-kids"],
       ["Field Museum tickets and pricing", "https://www.fieldmuseum.org/landing/tickets-and-pricing"],
@@ -880,6 +880,10 @@ export const activityPages = {
       ["Griffin MSI ticket pricing", "https://www.griffinmsi.org/pricing"],
       ["Art Institute admission", "https://www.artic.edu/visit"],
       ["360 CHICAGO hours and pricing", "https://360chicago.com/hours-pricing"],
+      ["Wendella 45-minute architecture tour", "https://wendellaboats.com/products/45-minute-chicago-river-architecture-tour"],
+      ["Wendella guide to its tours with kids", "https://wendellaboats.com/blogs/news/chicago-architecture-tour-with-kids"],
+      ["Wendella FAQ: cabins, weather and refunds", "https://wendellaboats.com/pages/faq"],
+      ["Choose Chicago winter architecture guide", "https://www.choosechicago.com/blog/architecture-history/winter-guide-chicago-architecture/"],
       ["Chicago Architecture Center river cruise FAQ", "https://www.architecture.org/faq/river-cruise"],
       ["Shedd Aquarium plan a visit", "https://www.sheddaquarium.org/plan-a-visit"],
       ["Shedd Aquarium policies", "https://www.sheddaquarium.org/plan-a-visit/policies"],
@@ -1957,7 +1961,7 @@ export const itineraryPages = {
     baseReplacements: [
       ["<h1>Chicago itinerary with kids</h1>", "<h1>Chicago Itinerary With Kids: Realistic 1, 2 and 3 Day Plans</h1>"],
       ["<p>A starter family itinerary for Chicago with morning, afternoon, and evening pacing, rainy-day swaps, and age adjustments.</p>", "<p>Three realistic plans for kids 6 and 9: one part of the city a day, with a break built in. Swap stops for age, weather and your hotel.</p>"],
-      ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Prices, Children's Museum and zoo hours:</strong> November 2, 2026. <strong>Other venue hours:</strong> November 8, 2026. <strong>Transit, lakefront and river cruise pages:</strong> December 8 to 9, 2026</p>"],
+      ["<p><strong>Last updated:</strong> July 5, 2026</p>", "<p><strong>Prices, Children's Museum and zoo hours:</strong> November 2, 2026. <strong>Other venue hours:</strong> November 8, 2026. <strong>Transit and lakefront pages:</strong> December 8 to 9, 2026. <strong>Boat tours:</strong> December 17 to 18, 2026</p>"],
       ["<p><strong>How this guide was built:</strong> Family Tripwise compares official attraction and hotel information, family logistics, search-intent research, and practical planning tradeoffs like age fit, stroller friction, weather backup, nap timing, walking distance, and lodging base.</p>", "<p>These plans are our suggestions, built from official pages. Check tickets, hours and your route for your dates.</p>"],
       ["<img src=\"https://commons.wikimedia.org/wiki/Special:Redirect/file/Millennium%20park%2Cchicago.JPG\" alt=\"Millennium Park in Chicago at dusk.\" loading=\"eager\" decoding=\"async\">", "<img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Nature_Boardwalk_Lincoln_Park.JPG/1280px-Nature_Boardwalk_Lincoln_Park.JPG\" style=\"object-position:50% 56%\" alt=\"People walk across a bridge over the Lincoln Park Zoo Nature Boardwalk pond, with the Chicago skyline behind.\" loading=\"eager\" decoding=\"async\">"],
       ["<figcaption>Photo: Behnazkhazai, Wikimedia Commons, CC BY-SA 3.0. <a href=\"https://commons.wikimedia.org/wiki/File:Millennium_park,chicago.JPG\">License and source</a>.</figcaption>", "<figcaption>Nature Boardwalk at Lincoln Park Zoo, the free zoo in this plan, October 2010 (an older photo). Photo: Alanscottwalker via <a href=\"https://commons.wikimedia.org/wiki/File:Nature_Boardwalk_Lincoln_Park.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Resized.</figcaption>"]
@@ -1999,7 +2003,7 @@ export const itineraryPages = {
       clusterEyebrow: "Next steps",
       collapseFacts: true,
       factsTitle: "Official prices and hours we used",
-      factsNote: "As published on each venue's own pages: prices and zoo hours read November 2, 2026; other hours November 8; cruise, CTA and lakefront December 8 to 9. Confirm for your exact date.",
+      factsNote: "As published on each venue's own pages: prices and zoo hours read November 2, 2026; other hours November 8; CTA and lakefront December 8 to 9; boat tours December 17 to 18. Confirm for your exact date.",
       facts: [
         { label: "Chicago Children's Museum", text: `$25 a person for non-Illinois visitors, $21 for Illinois residents, ages 1 and up; under 1 free. ${chicagoHoliday.fact}`, source: "https://www.chicagochildrensmuseum.org/hours-tickets-and-faq", sourceLabel: "Children's Museum tickets and hours" },
         { label: "Lincoln Park Zoo", text: "Entry is always free. Open 365 days a year from 10 a.m.; gates usually close at 5 p.m., and at 3:30 p.m. from November 19 to January 3. Parking is free for the first half hour, then $35 to $45 a day.", source: "https://www.lpzoo.org/visit/hours-location/", sourceLabel: "Zoo hours and location" },
@@ -2010,8 +2014,9 @@ export const itineraryPages = {
         { label: "Maggie Daley Park Play Garden", text: "Open 6 a.m. to 9 p.m., 7 days a week; for children under 12 (big slides ages 5 to 12 only). No admission price listed. Water features run Memorial Day to Labor Day only.", source: "https://www.maggiedaleypark.com/things-to-do-see/play-garden/", sourceLabel: "Play Garden page", checked: "November 8, 2026" },
         { label: "Shedd Aquarium", text: "No dollar price shown for visitors from outside Chicago. \"Advance tickets highly recommended.\"", source: "https://www.sheddaquarium.org/plan-a-visit", sourceLabel: "Shedd plan a visit", checked: "November 8, 2026" },
         { label: "Griffin Museum of Science and Industry", text: "Usually 9:30 a.m. to 4 p.m. daily; to 5:30 p.m. on many dates from Nov 7 to Jan 3. Closed Thanksgiving and Christmas Day; Dec 24 and Dec 31 to 4 p.m.", source: "https://www.griffinmsi.org/hours", sourceLabel: "Griffin MSI hours", checked: "November 8, 2026" },
-        { label: "Architecture river cruise", text: "Season extended through December 20, with Friday, Saturday and Sunday departures from November 28; from $57 a person; 90 minutes; departs rain or shine; no 2027 dates posted. Every passenger needs a ticket, infants included.", source: "https://www.architecture.org/city-tours/river-cruise", sourceLabel: "River cruise page", checked: "December 8, 2026" },
-        { label: "Architecture river cruise ages", text: "The Chicago Architecture Center says the cruise is not recommended for children under 12.", source: "https://www.architecture.org/faq/river-cruise", sourceLabel: "River cruise FAQ", checked: "November 8, 2026" },
+        { label: "Architecture boat tour", text: "Wendella's 45-minute river tour: $28 ages 13 and up, $14 ages 4 to 12, under 4 free, so ≈ $84 for 2 adults and kids 6 and 9. Any taxes and fees not stated. Heated cabin; Chicago's tourism board says Wendella sails all year. Daily times, Christmas and New Year's Day sailings not confirmed.", source: "https://wendellaboats.com/products/45-minute-chicago-river-architecture-tour", sourceLabel: "Wendella 45-minute tour", checked: "December 17, 2026" },
+        { label: "Boat tour with a stroller", text: "Foldable strollers can be stored on board. One of Wendella's two docks has 62 steps and no elevator, and it has no accessible (ADA) pickups from December 1 to March 1, so ask which dock first.", source: "https://wendellaboats.com/blogs/news/chicago-architecture-tour-with-kids", sourceLabel: "Wendella tours with kids", checked: "December 18, 2026" },
+        { label: "Architecture Center river cruise", text: "From $57 a person, 90 minutes, not advised under age 12. Its 2026 season is March 15 to December 20; no 2027 dates posted.", source: "https://www.architecture.org/city-tours/river-cruise", sourceLabel: "River cruise page", checked: "December 17, 2026" },
         { label: "CTA trains", text: "110 of 146 CTA rail stations are accessible. Check elevator status on the day: an outage changes a stroller route.", source: "https://www.transitchicago.com/accessibility/default.aspx", sourceLabel: "CTA accessible transit", checked: "December 9, 2026" },
         { label: "Lakefront Trail", text: "Separate 18-mile bike and 18.5-mile walking trails, Ardmore Ave. to 71st St. Repairs continue as weather allows; still to finish on Nov 25: Roosevelt to Monroe, Oak St. Beach to North Ave.", source: "https://www.chicagoparkdistrict.com/lakefront-trail", sourceLabel: "Lakefront Trail page", checked: "December 8, 2026" }
       ]
@@ -2058,7 +2063,7 @@ export const itineraryPages = {
     ],
     plansTitle: "Four rules that protect the itinerary",
     plans: {
-      "One main job per half day": "A large museum, architecture cruise, or neighborhood visit already fills a half day. Do not add another big stop just because it is nearby on the map.",
+      "One main job per half day": "A large museum or neighborhood visit already fills a half day. Do not add another big stop just because it is nearby on the map.",
       "Schedule the break": "Choose the hotel return, nap, quiet room time, park break, or slow meal before the day starts. Drop the next activity if the break disappears.",
       "Map the exact entrance": "A neighborhood or attraction pin does not show the actual entrance, elevator, parking garage, rideshare point, or stroller path. Check the selected route for the date.",
       "Set the evening stop rule": "Choose which evening may run late and what gets deleted when the child is done. A prepaid ticket does not make a tired family recover."
@@ -2083,6 +2088,9 @@ export const itineraryPages = {
       ["Art Institute visit page and prices", "https://www.artic.edu/visit"],
       ["Field Museum tickets and pricing", "https://www.fieldmuseum.org/landing/tickets-and-pricing"],
       ["Griffin Museum of Science and Industry", "https://www.griffinmsi.org/"],
+      ["Wendella 45-minute architecture tour", "https://wendellaboats.com/products/45-minute-chicago-river-architecture-tour"],
+      ["Wendella guide to its tours with kids", "https://wendellaboats.com/blogs/news/chicago-architecture-tour-with-kids"],
+      ["Choose Chicago winter architecture guide", "https://www.choosechicago.com/blog/architecture-history/winter-guide-chicago-architecture/"],
       ["Chicago Architecture Center river cruise", "https://www.architecture.org/city-tours/river-cruise"],
       ["Chicago Park District Lakefront Trail", "https://www.chicagoparkdistrict.com/lakefront-trail"],
       ["Chicago Children's Museum visit information", "https://www.chicagochildrensmuseum.org/hours-tickets-and-faq"],

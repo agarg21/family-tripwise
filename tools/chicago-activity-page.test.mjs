@@ -16,7 +16,7 @@ const activityNames = [
   "Adler Planetarium",
   "Lincoln Park Zoo",
   "Millennium Park and Maggie Daley Park",
-  "Chicago Architecture Center river cruise",
+  "Architecture boat tour (Wendella)",
   "Chicago Children's Museum",
   "Art Institute of Chicago",
   "360 CHICAGO",
@@ -42,7 +42,7 @@ test("publishes one canonical 12-choice Chicago activity decision page", () => {
 
   assert.match(html, /<title>Things to Do in Chicago With Kids: 12 Picks by Age<\/title>/);
   assert.match(html, /<h1>Things to Do in Chicago With Kids: 12 Picks by Age and Trip Style<\/h1>/);
-  assert.match(html, /Garfield Park admission and hours checked:<\/strong> November 25, 2026 <span aria-hidden="true">·<\/span> <strong>Other attraction sources checked:<\/strong> December 8-11, 2026 <span aria-hidden="true">·<\/span> <strong>Ticket prices checked:<\/strong> November 2, 2026/);
+  assert.match(html, /Garfield Park admission and hours checked:<\/strong> November 25, 2026 <span aria-hidden="true">·<\/span> <strong>Other attraction sources checked:<\/strong> December 8-18, 2026 <span aria-hidden="true">·<\/span> <strong>Ticket prices checked:<\/strong> November 2, 2026/);
   assert.doesNotMatch(html, /Last updated:<\/strong> July 23, 2026/);
   assert.match(html, /<link rel="canonical" href="https:\/\/familytripwise\.com\/things-to-do\/chicago-with-kids\.html">/);
   assert.doesNotMatch(html, /<meta[^>]+name="robots"[^>]+noindex/i);
@@ -58,6 +58,9 @@ test("publishes one canonical 12-choice Chicago activity decision page", () => {
   assert.equal((baseSection.match(/aria-pressed="false"/g) || []).length, 5);
   assert.match(baseSection, /setAttribute\("aria-pressed"/);
   for (const name of activityNames) assert.ok(html.includes(name), `missing ${name}`);
+  // Dec 18: the Architecture Center cruise ends its season Dec 20; Wendella's year-round tour is the pick (2 x $28 + 2 x $14).
+  assert.match(html, /Architecture boat tour \(Wendella\)<\/td><td><strong class="ds-fig">\u2248 \$84</);
+  assert.doesNotMatch(html, /\u2248 \$228/);
 });
 
 test("keeps the widened page compact, persona-routed, and current-source aware", () => {
