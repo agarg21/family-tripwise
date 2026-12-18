@@ -1681,3 +1681,19 @@ test("Orlando Christmas Day dinner (read Dec 17): six posted prices add up for 4
   const b = city.christmas_dinner;
   assert.match(validateChristmasDinner({ ...city, christmas_dinner: { ...b, until: "2026-12-26", read: "2026-09-01", items: [{ ...b.items[5], url: "https://example.com/" }, { ...b.items[0], note: "" }] } }).join("\n"), /ISO Dec 25[^]*price-age limit[^]*one of the sources[^]*needs name[^]*lowest cost first[^]*add up/);
 });
+
+test("New York Christmas Day dinner (read Dec 18): five places add up for 4, a free 4-year-old counts as free, leaves after Dec 25", () => {
+  const city = data.cities["new-york-city"];
+  const page = (day) => holidayCityPage("new-york-city", data, day);
+  const b = city.christmas_dinner;
+  assert.deepEqual(b.items.map((it) => it.cost), [2 * 25 + 2 * 8.5, 2 * 24 + 2 * 15, Math.round(2 * 83 + 83 / 2), 2 * 70 + 2 * 35, 2 * 145 + 2 * 65]);
+  assert.equal(Math.round(420 * 1.28875), 541); // 8.875% sales tax + 20% service
+  assert.deepEqual(validateChristmasDinner(city), []);
+  assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$67 to \$420 for 4/);
+  assert.match(page("2026-12-25"), /id="christmas-dinner"[^]*2 adults \+ kids 4 and 8/);
+  assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
+  assert.equal(Math.round(67 * 1.28875), 86);
+  const fogo = b.items[2];
+  assert.match(validateChristmasDinner({ ...city, christmas_dinner: { ...b, items: [{ ...fogo, note: "$83 adult, $41.50 child" }] } }).join("\n"), /a free child must be named/);
+  assert.match(validateChristmasDinner({ ...city, christmas_dinner: { ...b, items: [{ ...fogo, kids: [0, 40] }] } }).join("\n"), /both kids[^]*add up/);
+});

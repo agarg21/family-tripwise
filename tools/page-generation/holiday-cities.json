@@ -10622,6 +10622,133 @@
             "url": "https://www.nypl.org/events/programs/2026/12/31/noon-years-eve"
           }
         ]
+      },
+      "christmas_dinner": {
+        "until": "2026-12-25",
+        "read": "2026-12-18",
+        "party": "2 adults + kids 4 and 8",
+        "items": [
+          {
+            "name": "Sinigual (Mexican)",
+            "url": "https://www.sinigualrestaurants.com/holidays/",
+            "place": "640 3rd Avenue, near Grand Central",
+            "when": "11 a.m. to 9 p.m.",
+            "cost": 67,
+            "note": "2 taco plates at $25, 2 kids' tenders at $8.50. Regular menu prices"
+          },
+          {
+            "name": "Friedman's (American)",
+            "url": "https://www.friedmansrestaurant.com/location/72nd-street-friedmans-restaurant/",
+            "place": "West 72nd Street, near Central Park",
+            "when": "9 a.m. to 9 p.m.",
+            "cost": 78,
+            "note": "2 burgers at $24, 2 kids' meals at $15. Regular menu prices"
+          },
+          {
+            "name": "Fogo de Chão (Brazilian grill)",
+            "url": "https://fogodechao.com/location/new-york/",
+            "place": "40 West 53rd St, near the tree",
+            "when": "11 a.m. to 8:30 p.m.",
+            "cost": 208,
+            "kids": [
+              0,
+              41.5
+            ],
+            "note": "$83 adult dinner price. Ages 6 and under free; 7 to 12 half price, $41.50"
+          },
+          {
+            "name": "230 Fifth buffet",
+            "url": "https://230-fifth.com/event/christmas-day-buffet/",
+            "place": "Indoors at a rooftop bar, Flatiron area",
+            "when": "3 to 8 p.m.",
+            "cost": 210,
+            "note": "$70 adult, $35 ages 12 and under. Christmas Day prices"
+          },
+          {
+            "name": "Tavern on the Green",
+            "url": "https://www.tavernonthegreen.com/menu/christmas-eve-christmas-day-2024/",
+            "place": "Central Park, at West 67th Street",
+            "when": "No hours posted; call 212‑877‑8684",
+            "cost": 420,
+            "note": "$145 adult, $65 ages 12 and under, 4 courses. Christmas menu price"
+          }
+        ],
+        "tips": [
+          {
+            "label": "Our pick for ages 4 and 8",
+            "text": "Sinigual. It posts Christmas Day hours and has a reservations button, and its kids' menu has chicken tenders, mac and cheese, and tacos."
+          },
+          {
+            "label": "With two kids 6 and under",
+            "text": "Fogo de Chão is ≈ $166 for 4. They eat free when an adult buys the full meal."
+          },
+          {
+            "label": "What you'll really pay",
+            "text": "add about 29% for 8.875% sales tax and a 20% tip. Sinigual's $67 becomes ≈ $86, Tavern's $420 ≈ $541."
+          },
+          {
+            "label": "Book this week",
+            "text": "we haven't checked for open tables. 230 Fifth takes a $25 deposit per person, not refundable."
+          },
+          {
+            "label": "Call first",
+            "text": "Sinigual's holiday page shows no year, though Mommy Poppins lists the same hours. Friedman's says holidays keep regular hours, but gives two street numbers. Neither posts an age limit for its kids' menu."
+          },
+          {
+            "label": "Dim sum in Chinatown",
+            "text": "Golden Unicorn says it keeps regular hours on Christmas Day, 10 a.m. to 10 p.m. Jing Fong is open 10:30 a.m. to 9 p.m., per Mommy Poppins. We found no posted prices."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Sinigual holiday page",
+            "url": "https://www.sinigualrestaurants.com/holidays/"
+          },
+          {
+            "label": "Sinigual menu",
+            "url": "https://www.sinigualrestaurants.com/menus/"
+          },
+          {
+            "label": "Friedman's hours",
+            "url": "https://www.friedmansrestaurant.com/location/72nd-street-friedmans-restaurant/"
+          },
+          {
+            "label": "Friedman's menu",
+            "url": "https://www.friedmansrestaurant.com/72nd-street-menus/"
+          },
+          {
+            "label": "Friedman's kids' menu",
+            "url": "https://www.friedmansrestaurant.com/menu/west-side-kids/"
+          },
+          {
+            "label": "Fogo de Chão hours",
+            "url": "https://fogodechao.com/location/new-york/"
+          },
+          {
+            "label": "Fogo de Chão dinner prices",
+            "url": "https://fogodechao.com/menu-detail/?location=108&type=menu-dinner"
+          },
+          {
+            "label": "230 Fifth",
+            "url": "https://230-fifth.com/event/christmas-day-buffet/"
+          },
+          {
+            "label": "Tavern on the Green",
+            "url": "https://www.tavernonthegreen.com/menu/christmas-eve-christmas-day-2024/"
+          },
+          {
+            "label": "Golden Unicorn",
+            "url": "https://www.goldenunicornrestaurant.com/"
+          },
+          {
+            "label": "Mommy Poppins (updated Dec 13)",
+            "url": "https://mommypoppins.com/new-york-city-kids/restaurants/restaurants-open-christmas-dinner-takeout-delivery-nyc"
+          },
+          {
+            "label": "Best Eats NYC (tax rate)",
+            "url": "https://besteatsnyc.com/christmas-dinner-nyc-2026/"
+          }
+        ]
       }
     },
     "chicago": {
