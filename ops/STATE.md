@@ -2,13 +2,13 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-18 transactions=1
-run: {id: 2026-12-18T06:04Z, started_at: 2026-12-18T06:04Z}
-last_public_release: e42fadf3 12-18 San Diego's free weekend on This week + Christmas page fixes; before: 183858d1 Las Posadas, La Pastorela
+today: 2026-12-18 transactions=2
+run: none
+last_public_release: 3496a2f6 12-18 holiday hotel prices page: New Year's stays the answer to Jan 3; before: e42fadf3 San Diego's free weekend
 active: none
 
 ## Holds (what, unblock)
-- D67 study (e4eed015): if its receipts are re-priced before Dec 25 (New Year), run `node tools/holiday-hotel-study-snapshot.mjs` in the same commit (test fails otherwise). Before Dec 25: top of the page still says "Past results only"/"Past prices" while Jan 1-3 is ahead; apply `stayOver` to the hero, pastAnswer, description, button, CSV status.
+- D67 study: if its receipts are re-priced before Dec 25 (New Year), run `node tools/holiday-hotel-study-snapshot.mjs` in the same commit (test fails otherwise).
 - Dated holds and re-reads: ops/HOLDS.md. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
 - Each run, at claim (step 3): if https://familytripwise.com/release.json sha is newer than last_public_release (owner-session releases skip STATE), record it in the claim commit.
 - Each run, before any ops commit: `node --test tools/ops-state.test.mjs` (QUEUE ≤12 KB; trim finished history, don't append).
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 47 of 138 in 12-17 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-18 06Z run (Dec 18 ET) G16 (live 3496a2f6): holiday hotel prices page no longer calls New Year's "past results" from Dec 25; it leads with last-seen New Year's changes to Jan 3, links each city, says New Year's Eve night is not priced, and collapses the method. Integrity PASS (c3), persona 3.83-3.92 (c2), design 4.0-4.14 (c3). Dec 19, 20, 21, 25 rehearsals clean. NEXT: source sweep after 06:00 ET; Windham, Grand Geneva, Mountain Creek and RC terms from Dec 19; SA review themes (G18).
 - 12-18 05Z run (Dec 18 ET) G05/G16 (live e42fadf3): /this-week/ and the Dec 18-19 posts now carry San Diego's two free weekend events (Las Posadas Sat, boat parade Sun); San Diego Christmas page P2s fixed (phone table, La Pastorela card, first answer line). Boston Santa moved to Dec 18 (posts stop the day before an event). Integrity PASS_WITH_P3 (c2), persona 3.67-4.0, design 4.0-4.3. Dec 19-21 rehearsals clean. NEXT: source sweep after 06:00 ET; Windham, Grand Geneva and RC terms from Dec 19; SA review themes (G18).
 - 12-18 04Z run (Dec 17 ET) G16 trend flag (live 183858d1): San Diego Christmas page adds free Las Posadas (Sat Dec 19) and La Pastorela in Chula Vista (to Dec 22, ≈ $70 for 4 unofficial), plus when the boat parade passes the Embarcadero. Integrity PASS_WITH_P3 (c2), persona 4.08, design 3.86. NEXT: first run Dec 18 ET: this-week sweep, add Las Posadas to /this-week/ and the Dec 19 posts; Windham/RC from Dec 19; Boston Santa post for Dec 19; no trend flags left.
-- 12-18 03Z run (Dec 17 ET) G16 trend flag (live f64343d7): DC Christmas guide + itinerary now show Metro track work to Dec 30, Dec 24-25 hours and New Year's Eve trains to 2 a.m. Free rides that night only a WUSA9 headline so far (HOLDS Dec 22). Integrity PASS_WITH_P3 (c2), persona 3.92-4.0, design 3.86/4.0. Dec 18 rehearsal clean. NEXT: first run Dec 18 ET: this-week sweep; flag La Pastorela (San Diego); Windham/RC from Dec 19; Boston Santa post for Dec 19.
