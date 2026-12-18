@@ -66,15 +66,17 @@ test("publishes one canonical 12-choice Chicago activity decision page", () => {
 test("keeps the widened page compact, persona-routed, and current-source aware", () => {
   const html = readFileSync(join(root, "site", target), "utf8");
   const upgrade = html.slice(html.indexOf("<!-- priority-upgrade:start -->"), html.indexOf("<!-- priority-upgrade:end -->"));
-  const detailSection = upgrade.slice(upgrade.indexOf("Six choices that need an extra check"), upgrade.indexOf("Move from the shortlist"));
+  const detailSection = upgrade.slice(upgrade.indexOf("Six choices that need an extra check"), upgrade.indexOf("Where to stay, and how to fit it into days"));
 
+  assert.ok(upgrade.includes("Where to stay, and how to fit it into days"), "detail section end marker");
+  assert.doesNotMatch(html, /Planning stance/);
   assert.match(upgrade, /Five useful ways to start/);
   assert.equal((upgrade.match(/<article class="quick-pick">/g) || []).length, 5);
   const comparison = html.match(/id="chi-activity-comparison"[\s\S]*?<\/table>/)[0];
   assert.equal((comparison.match(/<tbody>[\s\S]*?<\/tbody>/)?.[0].match(/<tr>/g) || []).length, 12);
   assert.equal((detailSection.match(/<article class="detail-card">/g) || []).length, 6);
   assert.equal((upgrade.match(/<article class="plan-card">/g) || []).length, 0);
-  assert.equal((upgrade.match(/<h3>(Where to stay in Chicago|Chicago family itinerary|Chicago with teens)<\/h3>/g) || []).length, 3);
+  assert.equal((upgrade.match(/<li><strong>(Where to stay in Chicago|Chicago family itinerary|Chicago with teens):<\/strong> <a class="text-link"/g) || []).length, 3);
   assert.match(upgrade, /starting routes, not universal rankings/i);
   assert.match(comparison, /editorial estimates, not venue guarantees/i);
   assert.match(upgrade, /Chicago with kids FAQ/);
@@ -93,10 +95,10 @@ test("aligns schema, visible FAQs, and official sources with the 12 choices", ()
 
   assert.deepEqual(itemList.itemListElement.map((item) => item.name), activityNames);
   assert.equal(faq.mainEntity.length, 3);
-  assert.equal((html.match(/<article class="detail-card faq-card">/g) || []).length, 3);
+  assert.equal((html.match(/<details class="detail-card hotel-card faq-card">/g) || []).length, 3);
   const visibleHtml = html.slice(0, html.indexOf("<!-- schema:start -->"));
   for (const question of faq.mainEntity.map((item) => item.name)) {
-    assert.ok(visibleHtml.includes(`<h3>${question}</h3>`), `FAQ is not visible: ${question}`);
+    assert.ok(visibleHtml.includes(`<h3 class="hotel-card-title">${question}</h3>`), `FAQ is not visible: ${question}`);
   }
   for (const source of [
     "Field Museum with kids",

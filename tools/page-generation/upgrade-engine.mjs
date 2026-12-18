@@ -432,7 +432,7 @@ ${page.shortened ? renderTapLinkList(page.clusterLinks) : renderClusterCards(pag
           <p class="eyebrow">${esc(page.officialChecksEyebrow || "Rain and budget checks")}</p>
           <h2>${esc(page.officialChecksTitle || "Verify current offers and backup plans before building around them")}</h2>
         </div>
-${renderOfficialChecks(page.officialChecks, page.supportCardClass)}
+${renderOfficialChecks(page.officialChecks, page.supportCardClass, page.collapseChecks)}
       </section>
 `
     : "";
@@ -1145,6 +1145,8 @@ function upgradeFile(outDir, path, page, type) {
   html = stripMarked(html, schemaStart, schemaEnd);
   html = updateHead(html, page);
   html = applyBaseReplacements(html, page.baseReplacements, path, Boolean(page.heroPhoto));
+  // The generic "pick one anchor" band repeats the quick picks and the next-guide links on pages that have both.
+  if (page.dropPlanningBand) html = html.replace(/      <section class="band intro-band">\n[\s\S]*?<\/section>\n/, (band) => band.includes("Planning stance") ? "" : band);
   html = replaceBaseActivitySection(html, page);
   html = removeBaseActivitySiblingBand(html, page);
   if (page.removeGeneratedAgeSections) html = removeGeneratedAgeSections(html);
@@ -1189,7 +1191,7 @@ function upgradeFile(outDir, path, page, type) {
     const view = page.frontComparisonView;
     const rows = page.rows.map(row => { const cells = order.map(index => row[index]); if (!view?.mergeLogistics) return cells; const [name, cost, ages, time, area, stroller, rain, nap, why, pair, booking] = cells; return [name, cost, ages, time, area, `Stroller: ${stroller} · Rain: ${rain} · Nap fit: ${nap}`, `${why}. Pair: ${pair}`, booking]; });
     const headers = view ? view.headers : order.map(index => sourceHeaders[index]);
-    const linkPrice = (htmlText) => (page.comparisonPriceLinks || []).reduce((text, [name, url]) => text.replace(new RegExp(`(role="rowheader">${name}</td><td><strong class="ds-fig">)Paid: check live`), `$1<a href="${esc(url)}">Paid: check live</a>`), htmlText);
+    const linkPrice = (htmlText) => (page.comparisonPriceLinks || []).reduce((text, [name, url]) => text.replace(new RegExp(`(role="rowheader">(?:<a [^>]*>)?${name}(?:</a>)?</td><td><strong class="ds-fig">)Paid: check live`), `$1<a href="${esc(url)}">Paid: check live</a>`), htmlText);
     const comparison = `      <!-- activity-front:start -->
       <section class="container page-section" id="${activitySectionId(page, "comparison")}">
         <div class="section-heading"><p class="eyebrow">${type === "teen" ? "Compare teen activities" : "Compare activities"}</p><h2>${type === "teen" ? "Teen activity decision table" : "Activity decision table"}</h2></div>

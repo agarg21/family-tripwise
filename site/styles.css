@@ -1918,9 +1918,10 @@ p.contributor-credit {
   .chi-activity-glance .activity-grid { gap: var(--s-3); }
   .chi-activity-glance .activity-card { min-height: 0; padding: var(--s-4); }
   .chi-activity-glance .activity-card p { margin-top: var(--s-1); }
-  .chi-activity-glance .activity-card dl { display: flex; flex-wrap: wrap; gap: var(--s-1) var(--s-4); margin-top: var(--s-2); padding-top: 0; }
+  .chi-activity-glance .activity-card dl { display: flex; flex-wrap: wrap; gap: 0 var(--s-1); margin-top: var(--s-2); padding-top: 0; }
   .chi-activity-glance .activity-card dl div { border-top: 0; padding-top: 0; }
   .chi-activity-glance .activity-card dl div:nth-child(3) { order: -1; flex-basis: 100%; }
+  .chi-activity-glance .activity-card dl div:is(:nth-child(1), :nth-child(2)) dd::after { content: "\00b7"; margin-left: var(--s-1); }
   .chi-activity-glance .activity-card dt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .chi-activity-glance .activity-card dd { margin: 0; font-size: var(--t-sm); font-weight: 400; color: var(--c-ink-muted); }
   .chi-activity-glance .activity-card dl div:nth-child(3) dd { font-size: var(--t-base); font-weight: 700; color: var(--c-ink); }
