@@ -21,4 +21,4 @@ the receipt. Study page: Boston Christmas "too few" -> +14% (3 hotels). Room fac
 Room page (boston-family-hotel-rooms.html): the Back Bay/Fenway search matches 17 "Residence Inn" titles. It was newer than the
 South End, Seaport and Tudor Wharf hotels' own Dec 12 searches and would have replaced their prices; the page now uses a hotel's
 own search when it has one (tools/page-generation/room-setups-page.mjs). In that shared Dec 17 search South End showed $146 Fri and
-no price Sat; its own Dec 12 search showed $146 / $130. Cambridge has only the shared search, and the page says so.
+no price Sat; its own Dec 12 search showed $146 / $130. Cambridge's own Dec 12 search found no match, so it uses the shared search; the page says both.

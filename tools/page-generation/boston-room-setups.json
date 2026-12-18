@@ -38,7 +38,7 @@
     "Boston at Christmas with kids"
    ]
   ],
-  "price_method_note": "Residence Inn Cambridge had no search of its own: its price comes from the search for the Back Bay/Fenway Residence Inn, which listed both.",
+  "price_method_note": "A second search the same day can fill a missing night. Our Dec 12 search for Residence Inn Cambridge found no match, so its price comes from the Dec 17 search for the Back Bay/Fenway Residence Inn, which listed both. Residence Inn South End uses its own Dec 12 search; that Dec 17 search showed the same Friday price and no Saturday price.",
   "price_receipts": [
    "dataforseo-g18-bos-a-2026-12-17.json",
    "dataforseo-g18-bos-b-2026-12-17.json",

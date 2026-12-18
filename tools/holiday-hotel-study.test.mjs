@@ -110,7 +110,10 @@ test("D67: past section appears only after a set leaves, below live content, lab
   assert.ok(main.indexOf("What we found: Christmas 2026") > main.indexOf("City by city"), "past results sit below the live comparison");
   const past = main.slice(main.indexOf('id="past-christmas-2026"'), main.indexOf("</section>", main.indexOf('id="past-christmas-2026"')));
   const t = text(`<main>${past}</main>`);
-  assert.match(t, /Past prices, seen Nov 21, Nov 22, Dec 2 and Dec 17, 2026, for Christmas 2026\. Not current and not for booking; use them to judge how much the holiday costs vs a normal weekend\./);
+  assert.match(t, /Last prices we saw: Nov 21, Nov 22, Dec 2 and Dec 17, 2026, for Christmas 2026\. We stop updating a week before the stay; check live rates before booking\./);
+  assert.doesNotMatch(text(dec18), /Past prices|past Christmas/, "Christmas is not called past before Dec 27 is over");
+  assert.match(text(holidayHotelStudyPage("2026-12-27")), /Last prices we saw: Nov 21/);
+  assert.match(text(holidayHotelStudyPage("2026-12-28")), /Past prices, seen Nov 21, Nov 22, Dec 2 and Dec 17, 2026, for Christmas 2026\. Not current and not for booking/);
   assert.match(t, /New York City Seen Dec 2 \+128% all 4 cost more \+55% to \+168%/, "same figures the live page showed");
   assert.match(t, /Christmas weekend, Fri Dec 25 – Sun Dec 27, 2026 vs Fri–Sun, Jan 22–24, 2027/);
   assert.ok(!/<a\s/i.test(past), "no links (booking or live rates) in the past section");

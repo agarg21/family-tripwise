@@ -94,6 +94,13 @@ const nightText = weekend => weekend.both ? `≈ ${dollars(weekend.average)} a n
 // Cheapest first on the family-of-4 weekend; unpriced last; a stable order when the sample has dropped.
 const byPrice = (ids, set, today) => [...ids].sort((a, b) => (bostonWeekend(a, set, today)?.any ? bostonWeekend(a, set, today).average : Infinity) - (bostonWeekend(b, set, today)?.any ? bostonWeekend(b, set, today).average : Infinity));
 const bostonIds = Object.keys(bostonGoogle);
+// A second same-day search with a different figure stays visible ("Sat also $325 in another search"), as on the other city pages.
+const alsoText = weekend => [["Fri", weekend.fri], ["Sat", weekend.sat]].filter(([, night]) => night.also.length).map(([day, night]) => `${day} also ${night.also.map(dollars).join(", ")} in another search`).join("; ");
+// True when a second search's figure would turn "costs more" into "costs less" (or back): no direction is claimed then.
+export const directionUnclear = (weekend, holiday) => {
+  const totals = w => [w.fri.nightly, ...w.fri.also].flatMap(fri => [w.sat.nightly, ...w.sat.also].map(sat => fri + sat));
+  return new Set(totals(weekend).flatMap(normal => totals(holiday).map(other => Math.sign(other - normal)))).size > 1;
+};
 // Glance band across hotels priced on both nights of the family-of-4 weekend, e.g. "$248-$625"; null when none is live.
 export const bostonGlanceBand = (today = bostonToday) => { const values = bostonIds.map(id => bostonWeekend(id, "weekend", today)).filter(weekend => weekend?.both).map(weekend => weekend.average); return values.length ? `${dollars(Math.min(...values))}-${dollars(Math.max(...values))}` : null; };
 const parkPlazaFee = () => `published $${parkPlazaFitnessPolicy().evidence.fee.displayed_daily_amount} a day destination charge (read Oct 10) may be extra`;
@@ -104,8 +111,8 @@ export const bostonCsvFor = (today = bostonToday) => bostonBaseCsv.split("\n").m
   if (index === 0) return `${line},${["Family-of-4 weekend price (USD per night, average or the one night shown)", "Listing stay", "Listing seen", "Listing basis"].map(q).join(",")}`;
   const room = bostonRooms[index - 1], weekend = bostonWeekend(room.id, "weekend", today);
   if (!weekend) return `${line},${["", "", "", "Google Hotels listing sample dropped 7 days before its stay; check live rates for your dates."].map(q).join(",")}`;
-  const extra = [["christmas", "Christmas weekend"], ["newYear", "New Year's weekend"]].map(([set, name]) => { const w = bostonWeekend(room.id, set, today); return w ? `${name} (${bostonSets[set].dates}) ${nightText(w)}.` : ""; }).filter(Boolean).join(" ");
-  return `${line},${[weekend.any ? weekend.average : "", "2027-01-22 to 2027-01-24", bostonSeen, `Estimate from Google Hotels listings, 2 adults and kids 5 and 8, two 1-night searches: ${nightText(weekend)}. ${extra} Family of 5 (kids 4, 8, 12), same weekend: ${fiveLine(room.id, today)}. Room type not shown; taxes and fees may not be included${room.id === "boston-park-plaza-deluxe-double" ? `; ${parkPlazaFee()}` : ""}. Not a quote.`].map(q).join(",")}`;
+  const extra = [["christmas", "Christmas weekend"], ["newYear", "New Year's weekend"]].map(([set, name]) => { const w = bostonWeekend(room.id, set, today); return w ? `${name} (${bostonSets[set].dates}) ${nightText(w)}${alsoText(w) ? ` (${alsoText(w)})` : ""}.` : ""; }).filter(Boolean).join(" ");
+  return `${line},${[weekend.any ? weekend.average : "", "2027-01-22 to 2027-01-24", bostonSeen, `Estimate from Google Hotels listings, 2 adults and kids 5 and 8, two 1-night searches: ${nightText(weekend)}${alsoText(weekend) ? ` (${alsoText(weekend)})` : ""}. ${extra} Family of 5 (kids 4, 8, 12), same weekend: ${fiveLine(room.id, today)}. Room type not shown; taxes and fees may not be included${room.id === "boston-park-plaza-deluxe-double" ? `; ${parkPlazaFee()}` : ""}. Not a quote.`].map(q).join(",")}`;
 }).join("\n");
 export const bostonCsv = bostonCsvFor();
 export const bostonDiningScreenedOn = "2026-10-10";
@@ -282,7 +289,7 @@ ${none.length ? `<p><strong>No price shown</strong> for either night:</p><ul cla
 <p class="dc-price-basis">Family of 5 (kids 4, 8, 12), same weekend: ${priced.map(id => `${e(bostonGoogle[id].brief)} ${fiveLine(id, today)}`).join("; ") || "no price shown"}${priced.length && priced.length < rooms.length ? "; no price shown at the others" : ""}.</p>`;
 }
 const priceCell = (room, today) => { const weekend = bostonWeekend(room.id, "weekend", today); if (!weekend) return `<strong>No current price</strong><p>${e(unpricedNote(room))}</p>`;
-  return `<strong>${weekend.any ? nightText(weekend) : "No price shown"}</strong><p>${weekend.both ? `${dollars(weekend.total)} for ${bostonSets.weekend.label}` : bostonSets.weekend.label}</p><p>Family of 5: ${fiveLine(room.id, today).replace(" a night", "")}</p>${room.id === "boston-park-plaza-deluxe-double" ? `<p>${e(parkPlazaFee()[0].toUpperCase() + parkPlazaFee().slice(1))}.</p>` : ""}`; };
+  return `<strong>${weekend.any ? nightText(weekend) : "No price shown"}</strong><p>${weekend.both ? `${dollars(weekend.total)} for ${bostonSets.weekend.label}` : bostonSets.weekend.label}</p>${alsoText(weekend) ? `<p>${alsoText(weekend)}</p>` : ""}<p>Family of 5: ${fiveLine(room.id, today).replace(" a night", "")}</p>${room.id === "boston-park-plaza-deluxe-double" ? `<p>${e(parkPlazaFee()[0].toUpperCase() + parkPlazaFee().slice(1))}.</p>` : ""}`; };
 const tableBasis = today => bostonGlanceBand(today) ? `<p class="dc-table-basis"><strong>Prices:</strong> family of 4 is 2 adults and kids 5 and 8; family of 5 is 2 adults and kids 4, 8 and 12. ${e(bostonBasis)}</p>` : "";
 const articlePrice = (room, today) => { const weekend = bostonWeekend(room.id, "weekend", today); if (!weekend) return `<p><strong>No current price:</strong> ${e(unpricedNote(room))} Compare the same category and every child's age before deciding cost.</p>`;
   return `<p><strong>Hotel listing, family of 4, ${e(bostonSets.weekend.label)}: ${weekend.any ? nightText(weekend) : "no price shown"}.</strong> Seen ${bostonSeenShort}, not a quote; taxes and fees may be extra. Google names no room, so this category may cost more.</p>`; };
@@ -293,17 +300,18 @@ function holidayVsWeekend(today) {
     const rows = bostonIds.map(id => [id, bostonWeekend(id, "weekend", today), bostonWeekend(id, set, today)]).filter(([, w, h]) => w?.both && h?.both);
     if (!rows.length) return "";
     const brief = id => bostonGoogle[id].brief;
-    const groups = { more: rows.filter(([, w, h]) => h.average > w.average), less: rows.filter(([, w, h]) => h.average < w.average), same: rows.filter(([, w, h]) => h.average === w.average) };
+    const unclear = rows.filter(([, w, h]) => directionUnclear(w, h)), clear = rows.filter(row => !unclear.includes(row));
+    const groups = { more: clear.filter(([, w, h]) => h.average > w.average), less: clear.filter(([, w, h]) => h.average < w.average), same: clear.filter(([, w, h]) => h.average === w.average) };
     // First group carries the full comparison; later groups read "and less at X" (11-22: no repeated "than Jan 22–24").
     const said = Object.entries(groups).filter(([, list]) => list.length).map(([kind, list], index) => `${index ? (kind === "same" ? "the same" : kind) : kind === "same" ? "cost the same as Jan 22–24" : `cost ${kind} than Jan 22–24`} at ${list.map(([id]) => brief(id)).join(" and ")}`);
-    return [name, said.join(" and ")];
+    return [name, `${said.join(" and ")}${unclear.length ? `${said.length ? "; " : ""}about the same at ${unclear.map(([id]) => brief(id)).join(" and ")} (two searches disagree)` : ""}`];
   }).filter(Boolean);
   if (parts.length === 2 && parts[0][1] === parts[1][1]) return `On ${bostonSeenShort}, where both nights of both weekends were priced: Christmas and New Year's weekends each ${parts[0][1]}.`;
   return parts.length ? `On ${bostonSeenShort}, where both nights of both weekends were priced: ${parts.map(part => part.join(" ")).join("; ")}.` : "";
 }
 const holidayTable = (set, name, today) => { if (!bostonIds.every(id => bostonWeekend(id, set, today))) return "";
   return `<h3>${name}: ${e(bostonSets[set].dates)}</h3><div class="dc-table-scroll" tabindex="0" role="region" aria-label="${name} prices"><table class="dc-holiday-table"><thead><tr><th scope="col">Hotel</th><th scope="col">Family of 4, per night</th></tr></thead><tbody>
-${byPrice(bostonIds, set, today).map(id => { const w = bostonWeekend(id, set, today); return `<tr><th scope="row">${e(bostonGoogle[id].short)}</th><td><strong>${nightText(w)}</strong>${w.both ? `<p>${dollars(w.total)} for 2 nights</p>` : w.any ? "<p>Other night: no price shown</p>" : ""}<p>Seen ${bostonSeenShort}</p></td></tr>`; }).join("\n")}
+${byPrice(bostonIds, set, today).map(id => { const w = bostonWeekend(id, set, today); return `<tr><th scope="row">${e(bostonGoogle[id].short)}</th><td><strong>${nightText(w)}</strong>${w.both ? `<p>${dollars(w.total)} for 2 nights</p>` : w.any ? "<p>Other night: no price shown</p>" : ""}${alsoText(w) ? `<p>${alsoText(w)}</p>` : ""}<p>Seen ${bostonSeenShort}</p></td></tr>`; }).join("\n")}
 </tbody></table></div>`; };
 function holidaySection(today) {
   const christmas = holidayTable("christmas", "Christmas weekend", today), newYear = holidayTable("newYear", "New Year's weekend", today);

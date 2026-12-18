@@ -3,7 +3,8 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { bostonWeekend, bostonGlanceBand, bostonFamilyHotelPage, bostonCsvFor } from "./page-generation/boston-family-hotels-page.mjs";
+import { directionUnclear, bostonWeekend, bostonGlanceBand, bostonFamilyHotelPage, bostonCsvFor } from "./page-generation/boston-family-hotels-page.mjs";
+import { loadRoomSetups, roomSetupPrice } from "./page-generation/room-setups-page.mjs";
 import { easternDate } from "./page-generation/sitemap.mjs";
 
 const page = readFileSync(new URL("../site/where-to-stay/boston-family-hotels.html", import.meta.url), "utf8");
@@ -39,7 +40,7 @@ test("the first screen names the party, the dates and the listing limit; one-nig
   assert.match(html, /<strong>\$194 Friday only<\/strong><p>Other night: no price shown<\/p>/); // Residence Inn, New Year's: one night is never doubled
   assert.match(top, /Family of 5 \(kids 4, 8, 12\), same weekend: no price shown\./);
   assert.match(html, /<td><strong>No price shown<\/strong><p>Seen Dec 17<\/p><\/td>/);
-  assert.match(html, /Christmas weekend cost more than Jan 22–24 at Park Plaza and The Langham and less at Residence Inn; New Year's cost more than Jan 22–24 at The Langham and less at Park Plaza\./);
+  assert.match(html, /Christmas weekend cost more than Jan 22–24 at Park Plaza and The Langham; about the same at Residence Inn \(two searches disagree\); New Year's cost more than Jan 22–24 at The Langham and less at Park Plaza\./);
   assert.match(top, /Park Plaza's published \$35 a day destination charge \(read Oct 10\) may be extra/);
   assert.match(bostonCsvFor(at), /published \$35 a day destination charge/);
   assert.doesNotMatch(html, /sold out/i);
@@ -72,4 +73,19 @@ test("committed page and CSV show the sample only before the drop, never the Nov
     assert.doesNotMatch(page, /\$231–/);
     assert.doesNotMatch(csv, /"231"/);
   }
+});
+
+test("a second same-day search stays visible and can stop a more/less claim", () => {
+  const html = bostonFamilyHotelPage(at);
+  assert.match(html, /\$557 for 2 nights<\/p><p>Sat also \$325 in another search<\/p>/); // Residence Inn, Christmas
+  assert.match(html, /\$1,225 for Fri–Sun, Jan 22–24, 2027<\/p><p>Sat also \$659 in another search<\/p>/); // The Langham
+  const night = (nightly, also = []) => ({ nightly, also });
+  assert.equal(directionUnclear({ fri: night(319), sat: night(279) }, { fri: night(278), sat: night(279, [325]) }), true);
+  assert.equal(directionUnclear({ fri: night(659), sat: night(566, [659]) }, { fri: night(868), sat: night(765, [891]) }), false);
+});
+
+test("the rooms page and the hotel page show the same Boston price", () => {
+  const rooms = loadRoomSetups("boston-room-setups.json");
+  for (const [id, title] of [[fenway, "Residence Inn by Marriott Boston Back Bay/Fenway"], [langham, "The Langham, Boston"]])
+    assert.equal(roomSetupPrice(rooms, rooms.hotels.find((h) => h.price_title === title), at).total, bostonWeekend(id, "weekend", at).total, title);
 });
