@@ -1730,7 +1730,8 @@
               8,
               8
             ],
-            "note": "$18 burger per adult; the kids share a $16 pizza ($8 each). Kids' menu prices not posted"
+            "note": "$18 burger per adult; the kids share a $16 pizza ($8 each). Kids' menu prices not posted",
+            "phone": "619‑908‑5095"
           },
           {
             "name": "Rumorosa brunch buffet",
@@ -1738,7 +1739,8 @@
             "place": "Sheraton, 1380 Harbor Island Dr.",
             "when": "7 a.m. to noon",
             "cost": 170,
-            "note": "$57 adult, $28 child, per a local guide; child ages not posted. 2 hours' parking included"
+            "note": "$57 adult, $28 child, per a local guide; child ages not posted. 2 hours' parking included",
+            "phone": "619‑692‑2331"
           },
           {
             "name": "Fogo de Chão (Brazilian grill)",
@@ -1750,7 +1752,8 @@
               0,
               38.5
             ],
-            "note": "$77 adult, dinner price all day. Ages 6 and under free; 7 to 12 half price, $38.50"
+            "note": "$77 adult, dinner price all day. Ages 6 and under free; 7 to 12 half price, $38.50",
+            "phone": "619‑338‑0500"
           },
           {
             "name": "The Prado",
@@ -1758,7 +1761,8 @@
             "place": "1549 El Prado, Balboa Park",
             "when": "Seatings 1 to 7 p.m.",
             "cost": 220,
-            "note": "$89.95 adult, $19.95 child, three courses; child ages not posted. 2-hour limit"
+            "note": "$89.95 adult, $19.95 child, three courses; child ages not posted. 2-hour limit",
+            "phone": "619‑557‑9441"
           },
           {
             "name": "Coasterra buffet (Mexican)",
@@ -1766,37 +1770,41 @@
             "place": "880 Harbor Island Dr., on the bay",
             "when": "Noon to 7 p.m.",
             "cost": 250,
-            "note": "$99.95 adult, $24.95 ages 12 and under, plus a fee; amount not posted"
+            "note": "$99.95 adult, $24.95 ages 12 and under, plus a fee; amount not posted",
+            "phone": "619‑814‑1300"
           }
         ],
         "tips": [
           {
             "label": "Our pick for ages 4 and 8",
-            "text": "The Prado, ≈ $281 with tax and tip. It's in Balboa Park, like the zoo, which is open that day with lights to 8 p.m. Call 619‑557‑9441; we haven't checked for open tables."
+            "text": "The Prado, ≈ $281 with tax and tip. It's in Balboa Park, like the zoo, which is open that day with lights to 8 p.m."
           },
           {
-            "label": "What you'll really pay",
-            "text": "with 7.75% tax and a 20% tip, Lapper is ≈ $66, Rumorosa ≈ $217, Fogo ≈ $246 and The Prado ≈ $281. Coasterra is ≈ $319 plus its fee. Drinks are extra."
+            "label": "Cheapest",
+            "text": "Lapper, ≈ $66 with tax and tip. It takes cards only. Its weekly hours page lists other hours, so call first."
           },
           {
             "label": "Free parking that day",
             "text": "Balboa Park's paid city lots are free on Christmas Day. The zoo's own lot is separate: $16 a car."
           },
           {
+            "label": "Book this week",
+            "text": "we haven't checked for open tables. Coasterra's total leaves out a fee it doesn't post. Drinks are extra."
+          },
+          {
             "label": "Dec 24 to 26 for 4",
-            "text": "the free Hotel del light show Thursday, the zoo and The Prado Friday, the Liberty Station ice rink Saturday: ≈ $653 to $673 with tax and tip on that meal, before hotel, other meals and parking."
+            "text": "the free Hotel del light show Thursday, the zoo and The Prado Friday, the Liberty Station ice rink Saturday: ≈ $653 to $673 with tax and tip on that meal, before hotel, other meals and parking.",
+            "more": true
           },
           {
             "label": "Getting there",
-            "text": "buses run a Sunday schedule and trolleys about every half hour on Christmas Day. Each paying adult can bring one person free."
+            "text": "buses run a Sunday schedule and trolleys about every half hour on Christmas Day. Each paying adult can bring one person free.",
+            "more": true
           },
           {
             "label": "Also open",
-            "text": "Bronze Bird, downtown, noon to 8 p.m.: three courses, $60 adult and $30 child, per Axios San Diego. For 4, ≈ $180 before tax and tip, ≈ $230 with. Call 619‑272‑5840."
-          },
-          {
-            "label": "Other phones",
-            "text": "Lapper 619‑908‑5095 (cards only), Rumorosa 619‑692‑2331, Fogo 619‑338‑0500, Coasterra 619‑814‑1300."
+            "text": "Bronze Bird, downtown, noon to 8 p.m.: three courses, $60 adult and $30 child, per Axios San Diego. For 4, ≈ $230 with tax and tip. Call 619‑272‑5840.",
+            "more": true
           }
         ],
         "sources": [
@@ -1856,7 +1864,11 @@
             "label": "California sales tax rates",
             "url": "https://cdtfa.ca.gov/taxes-and-fees/rates.aspx"
           }
-        ]
+        ],
+        "tax_rate": 0.0775,
+        "tip_rate": 0.2,
+        "more_label": "A three-day plan with costs, transit and one more restaurant",
+        "sources_note": "from the restaurants' own and booking pages, two local guides and city, transit and tax pages"
       }
     },
     "orlando": {
@@ -6381,9 +6393,10 @@
             "name": "Rainforest Cafe dinner",
             "url": "https://www.rainforestcafe.com/event/holiday-dinner/",
             "place": "110 E. Crockett St., downtown",
-            "when": "Hours not posted; call 210‑277‑6300",
+            "when": "Hours not posted; call first",
             "cost": 100,
-            "note": "$29.99 adult, $19.99 kid, set ham dinner. Reservations required; no year shown"
+            "note": "$29.99 adult, $19.99 kid, set ham dinner. Reservations required; no year shown",
+            "phone": "210‑277‑6300"
           },
           {
             "name": "Dean's brunch buffet",
@@ -6391,7 +6404,8 @@
             "place": "Steakhouse at 431 S. Alamo St., downtown",
             "when": "7 a.m. to 3 p.m.",
             "cost": 144,
-            "note": "$55 adult, $17 child. Child age limit not posted"
+            "note": "$55 adult, $17 child. Child age limit not posted",
+            "phone": "210‑759‑7441"
           },
           {
             "name": "Fogo de Chão (Brazilian grill)",
@@ -6403,7 +6417,8 @@
               0,
               33.5
             ],
-            "note": "$67 adult, dinner price all day. Ages 6 and under free; 7 to 12 half price, $33.50"
+            "note": "$67 adult, dinner price all day. Ages 6 and under free; 7 to 12 half price, $33.50",
+            "phone": "210‑227‑1700"
           },
           {
             "name": "Springhouse Cafe buffet",
@@ -6415,7 +6430,8 @@
               0,
               35
             ],
-            "note": "$85 adult, $35 ages 6 to 12, younger kids free, per two local news guides"
+            "note": "$85 adult, $35 ages 6 to 12, younger kids free, per two local news guides",
+            "phone": "210‑520‑4000"
           },
           {
             "name": "Menger Hotel brunch",
@@ -6423,33 +6439,31 @@
             "place": "204 Alamo Plaza, downtown",
             "when": "Seatings 11:30 a.m. and 2 p.m.",
             "cost": 210,
-            "note": "$75 adult, $30 ages 5 to 11. No price posted for under 5, so we count $30"
+            "note": "$75 adult, $30 ages 5 to 11. No price posted for under 5, so we count $30",
+            "phone": "210‑293‑3417"
           }
         ],
         "tips": [
           {
             "label": "Our pick for ages 4 and 8",
-            "text": "Dean's. It takes online bookings and serves turkey, mac and cheese, and pie. Its page shows no year, but two December 2026 guides list the same price. Ask the age limit for $17."
-          },
-          {
-            "label": "A full Christmas Day",
-            "text": "brunch at Dean's, the zoo (11 a.m. to 9 p.m., ≈ $32 for 4), then the free River Walk lights. ≈ $217 for 4, our estimate with tax and tip on the meal, before parking."
+            "text": "Dean's, ≈ $185 with tax and tip. It serves turkey, mac and cheese, and pie, and takes online bookings. Its page shows no year; two December 2026 guides list the same price. Ask the child age limit."
           },
           {
             "label": "With two kids 6 and under",
-            "text": "Fogo de Chão is ≈ $134 for 4. They eat free when an adult buys the full meal."
+            "text": "Fogo de Chão drops to ≈ $172 with tax and tip. Both kids eat free when an adult buys the full meal."
           },
           {
             "label": "Hard Rock Cafe costs more than it looks",
-            "text": "its $25 price is for age 3 and under, so this family pays ≈ $260 before tax and 18% gratuity. That is the early price, to Dec 22; check it after that."
-          },
-          {
-            "label": "What you'll really pay",
-            "text": "add about 28% for 8.25% sales tax and a 20% tip, unless service is already on the bill. Dean's becomes ≈ $185, the Menger ≈ $269."
+            "text": "its $25 price is for age 3 and under, so this family pays ≈ $328 with tax and its 18% gratuity. That is the early price, to Dec 22."
           },
           {
             "label": "Book this week",
-            "text": "we haven't checked for open tables. The Menger's brunch line is 210‑293‑3417. Valet parking at Dean's is $20 plus tax."
+            "text": "we haven't checked for open tables. Valet parking at Dean's is $20 plus tax. Drinks are extra."
+          },
+          {
+            "label": "A full Christmas Day",
+            "text": "brunch at Dean's, the zoo (11 a.m. to 9 p.m., ≈ $32 for 4), then the free River Walk lights. ≈ $217 for 4, our estimate with tax and tip on the meal, before parking.",
+            "more": true
           }
         ],
         "sources": [
@@ -6500,8 +6514,24 @@
           {
             "label": "Express-News via Yahoo (Dec 10)",
             "url": "https://www.yahoo.com/lifestyle/food-drink/articles/san-antonio-restaurants-serving-holiday-154744714.html"
+          },
+          {
+            "label": "Dean's on OpenTable (phone, Christmas Day hours and prices)",
+            "url": "https://opentable.com/restaurant/profile/1366561"
+          },
+          {
+            "label": "Fogo de Chão on OpenTable (phone; copy from Nov 14)",
+            "url": "https://www.opentable.com/restaurant/profile/39382/reserve?rid=39382"
+          },
+          {
+            "label": "Hyatt Regency Hill Country dining (Springhouse phone)",
+            "url": "https://www.hyatt.com/en-US/hotel/texas/hyatt-regency-hill-country-resort-and-spa/sanhc/dining"
           }
-        ]
+        ],
+        "tax_rate": 0.0825,
+        "tip_rate": 0.2,
+        "more_label": "A full Christmas Day plan with costs",
+        "sources_note": "from the restaurants' own and booking pages and three news and parent guides"
       }
     },
     "washington-dc": {
@@ -8329,6 +8359,13 @@
         }
       ],
       "news": [
+        {
+          "from": "2026-12-18",
+          "until": "2026-12-26",
+          "name": "2027 numerals go up in Times Square",
+          "text": "Sat Dec 26, 7-10 a.m., inside One Times Square: $27 each, about $108 for 4 before tax. Past New Year's Eve balls need a separate ticket (venue, Dec 18).",
+          "href": "#one-times-square"
+        },
         {
           "from": "2026-12-18",
           "until": "2026-12-30",
@@ -10728,6 +10765,64 @@
           ]
         },
         {
+          "id": "one-times-square",
+          "name": "Past New Year's Eve balls at One Times Square",
+          "place": "One Times Square, 1475 Broadway, Times Square, Manhattan",
+          "dates": [
+            "Open through Wed Dec 30, 2026, with timed tickets. Closed Thu Dec 31, per the venue. It posts no daily hours, so pick a time on its ticket page.",
+            {
+              "text": "Sat Dec 26, 7 to 10 a.m.: see the 2027 numerals raised, on a separate ticket.",
+              "until": "2026-12-26"
+            }
+          ],
+          "table_when": "To Dec 30; closed Dec 31",
+          "answer_when": "to Dec 30",
+          "start_on": "2026-12-18",
+          "end_on": "2026-12-30",
+          "cost_low": 176,
+          "cost_high": 176,
+          "cost_basis": "4 Skywalk tickets at the $44 regular price, before tax; no child price posted",
+          "table_cost_note": "$44 each before tax, kids too",
+          "cost_priced": [
+            "Skywalk tickets are $44 each plus tax, with a $5 ticket fee included, per the venue. It also lists tickets from $25 \"for the first hour\" without saying which hour. Photos beside this year's ball cost extra: that ticket starts at $99 each.",
+            {
+              "text": "The Dec 26 numeral morning is $27 each, ≈ $108 for 4 before tax, and leaves out the past balls and other exhibits.",
+              "until": "2026-12-26"
+            }
+          ],
+          "cost_note": "No child price is posted.",
+          "kids": [
+            "Five past New Year's Eve balls up close",
+            "A glass elevator ride and a 360-degree view",
+            "Strollers under 36 inches wide are allowed; there is no stroller parking"
+          ],
+          "extra": "Tax, travel and food.",
+          "watch": "Children under 12 need an adult with them. We found no Christmas Eve or Christmas Day hours.",
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "One Times Square: tickets",
+              "url": "https://onetimessquare.com/buy-tickets"
+            },
+            {
+              "label": "One Times Square: holiday events and Dec 31 closure",
+              "url": "https://onetimessquare.com/holiday-happenings"
+            },
+            {
+              "label": "One Times Square: the ball and the past balls",
+              "url": "https://onetimessquare.com/new-years-eve-ball"
+            },
+            {
+              "label": "One Times Square: Skywalk (copy from Dec 17)",
+              "url": "https://onetimessquare.com/times-square-skywalk"
+            },
+            {
+              "label": "One Times Square: FAQ (strollers, ages)",
+              "url": "https://onetimessquare.com/faqs"
+            }
+          ]
+        },
+        {
           "id": "prospect-park-nye-fireworks",
           "name": "Prospect Park New Year's Eve fireworks",
           "place": "Grand Army Plaza, Prospect Park, Brooklyn",
@@ -11125,7 +11220,7 @@
           },
           {
             "label": "Times Square with kids",
-            "text": "free, but viewing areas open at 3 p.m., there are no portable restrooms, and you can't get your spot back if you leave. That's from the Times Square Alliance's FAQ, parts of which are from earlier years. We'd watch its free livestream instead."
+            "text": "free, but viewing areas open at 3 p.m., there are no portable restrooms, and you can't get your spot back if you leave. That's from the Times Square Alliance's FAQ, parts of which are from earlier years. We'd watch its free livestream instead. To see past New Year's Eve balls up close, go by Dec 30: One Times Square is closed Dec 31."
           },
           {
             "label": "Not confirmed",
@@ -11175,7 +11270,8 @@
             "place": "640 3rd Avenue, near Grand Central",
             "when": "11 a.m. to 9 p.m.",
             "cost": 67,
-            "note": "2 taco plates at $25, 2 kids' tenders at $8.50. Regular menu prices"
+            "note": "2 taco plates at $25, 2 kids' tenders at $8.50. Regular menu prices",
+            "phone": "212‑286‑0250"
           },
           {
             "name": "Friedman's (American)",
@@ -11183,7 +11279,8 @@
             "place": "West 72nd Street, near Central Park",
             "when": "9 a.m. to 9 p.m.",
             "cost": 78,
-            "note": "2 burgers at $24, 2 kids' meals at $15. Regular menu prices"
+            "note": "2 burgers at $24, 2 kids' meals at $15. Regular menu prices",
+            "phone": "212‑932‑0600"
           },
           {
             "name": "Fogo de Chão (Brazilian grill)",
@@ -11195,7 +11292,8 @@
               0,
               41.5
             ],
-            "note": "$83 adult dinner price. Ages 6 and under free; 7 to 12 half price, $41.50"
+            "note": "$83 adult dinner price. Ages 6 and under free; 7 to 12 half price, $41.50",
+            "phone": "212‑969‑9980"
           },
           {
             "name": "230 Fifth buffet",
@@ -11203,41 +11301,40 @@
             "place": "Indoors at a rooftop bar, Flatiron area",
             "when": "3 to 8 p.m.",
             "cost": 210,
-            "note": "$70 adult, $35 ages 12 and under. Christmas Day prices"
+            "note": "$70 adult, $35 ages 12 and under. Christmas Day prices",
+            "phone": "212‑725‑4300"
           },
           {
             "name": "Tavern on the Green",
             "url": "https://www.tavernonthegreen.com/menu/christmas-eve-christmas-day-2024/",
             "place": "Central Park, at West 67th Street",
-            "when": "No hours posted; call 212‑877‑8684",
+            "when": "No hours posted; call first",
             "cost": 420,
-            "note": "$145 adult, $65 ages 12 and under, 4 courses. Christmas menu price"
+            "note": "$145 adult, $65 ages 12 and under, 4 courses. Christmas menu price",
+            "phone": "212‑877‑8684"
           }
         ],
         "tips": [
           {
             "label": "Our pick for ages 4 and 8",
-            "text": "Sinigual. It posts Christmas Day hours and has a reservations button, and its kids' menu has chicken tenders, mac and cheese, and tacos."
+            "text": "Sinigual, ≈ $86 with tax and tip. It posts Christmas Day hours, and its kids' menu has chicken tenders, mac and cheese, and tacos. Its page shows no year, so call to confirm."
           },
           {
             "label": "With two kids 6 and under",
-            "text": "Fogo de Chão is ≈ $166 for 4. They eat free when an adult buys the full meal."
+            "text": "Fogo de Chão drops to ≈ $214 with tax and tip. Both kids eat free when an adult buys the full meal."
           },
           {
-            "label": "What you'll really pay",
-            "text": "add about 29% for 8.875% sales tax and a 20% tip. Sinigual's $67 becomes ≈ $86, Tavern's $420 ≈ $541."
+            "label": "Call Friedman's first",
+            "text": "it says holidays keep regular hours, but its page gives two street numbers."
           },
           {
             "label": "Book this week",
-            "text": "we haven't checked for open tables. 230 Fifth takes a $25 deposit per person, not refundable."
+            "text": "we haven't checked for open tables. 230 Fifth takes a $25 deposit per person, not refundable. Drinks are extra."
           },
           {
-            "label": "Call first",
-            "text": "Sinigual's holiday page shows no year, though Mommy Poppins lists the same hours. Friedman's says holidays keep regular hours, but gives two street numbers. Neither posts an age limit for its kids' menu."
-          },
-          {
-            "label": "Dim sum in Chinatown",
-            "text": "Golden Unicorn says it keeps regular hours on Christmas Day, 10 a.m. to 10 p.m. Jing Fong is open 10:30 a.m. to 9 p.m., per Mommy Poppins. We found no posted prices."
+            "label": "Dim sum, no prices posted",
+            "text": "Golden Unicorn says it keeps regular hours on Christmas Day, 10 a.m. to 10 p.m. Jing Fong is open 10:30 a.m. to 9 p.m., per Mommy Poppins.",
+            "more": true
           }
         ],
         "sources": [
@@ -11288,8 +11385,24 @@
           {
             "label": "Best Eats NYC (tax rate)",
             "url": "https://besteatsnyc.com/christmas-dinner-nyc-2026/"
+          },
+          {
+            "label": "Friedman's on OpenTable (phone; copy from Nov 12)",
+            "url": "https://www.opentable.com/r/friedmans-72nd-st-new-york"
+          },
+          {
+            "label": "Fogo de Chão on OpenTable (phone; copy from Dec 17)",
+            "url": "https://www.opentable.com/r/fogo-de-chao-brazilian-steakhouse-new-york?lang=en-US"
+          },
+          {
+            "label": "NYC Tourism (230 Fifth phone)",
+            "url": "https://www.nyctourism.com/places/230-fifth"
           }
-        ]
+        ],
+        "tax_rate": 0.08875,
+        "tip_rate": 0.2,
+        "more_label": "Also open: dim sum in Chinatown",
+        "sources_note": "from the restaurants' own pages and two local guides; three phone numbers come from OpenTable and NYC Tourism"
       }
     },
     "chicago": {
