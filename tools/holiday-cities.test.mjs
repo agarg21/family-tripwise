@@ -1791,8 +1791,8 @@ test("Las Vegas Christmas Day dinner (read Dec 18): five places add up for 4, ta
   const d = city.christmas_dinner;
   assert.match(validateChristmasDinner({ ...city, christmas_dinner: { ...d, tip_rate: undefined, more_label: "", items: [{ ...d.items[0], phone: "796-7111" }] } }).join("\n"), /phone needs 10 digits[^]*go together[^]*more_label/);
   assert.equal(card("bellagio-conservatory").free, true);
-  assert.match(page("2026-12-18"), /4 places to eat, plus 1 to call first<\/a> on Christmas Day:<\/strong> ≈&nbsp;\$102 \(casino café, per a local guide\) to \$359 for 4, estimate with tax and tip/);
-  assert.match(page("2026-12-25"), /4 places to eat, plus 1[^]*id="christmas-dinner"/);
+  assert.match(page("2026-12-18"), /4 places to eat on Christmas Day, plus 1 to call first<\/a>:<\/strong> ≈&nbsp;\$102 \(casino café, price per a local guide\) to \$359 for 4, estimate with tax and tip/);
+  assert.match(page("2026-12-25"), /4 places to eat on Christmas Day, plus 1[^]*id="christmas-dinner"/);
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });
 
@@ -1853,4 +1853,12 @@ test("One Times Square (read Dec 18): regular ticket for 4, gone by Dec 31 when 
   assert.doesNotMatch(page("2026-12-27"), /numerals go up|6:45|\$27 each/);
   assert.match(page("2026-12-30"), /id="one-times-square"/);
   assert.doesNotMatch(page("2026-12-31"), /(?:id="|#)one-times-square/);
+});
+
+test("A dinner section's fold label names the same three-day total as the plan inside it", () => {
+  for (const slug of ["washington-dc", "boston", "las-vegas"]) {
+    const b = data.cities[slug].christmas_dinner;
+    const total = b.more_label.match(/outings and one dinner: ≈ \$(\d+) for 4/)[1];
+    assert.ok(b.tips.find((t) => t.more && t.label === "Dec 24 to 26 for 4").text.includes(`≈ $${total}`), slug);
+  }
 });

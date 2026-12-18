@@ -8310,7 +8310,7 @@
         "tax_rate": 0.1,
         "tip_rate": 0.2,
         "fee_note": "The three Founding Farmers places add a 5% surcharge, counted here",
-        "more_label": "Three-day plan, ≈ $310 for 4, and three more places",
+        "more_label": "Dec 24 to 26, outings and one dinner: ≈ $310 for 4. Plus three more places",
         "sources_note": "from the restaurants' own pages, two local guides and the DC tax office; one phone number comes from OpenTable",
         "lead_all_in": true,
         "own_bullet": true
@@ -14944,11 +14944,11 @@
         "tips": [
           {
             "label": "Our pick for ages 4 and 8",
-            "text": "Fogo de Chão, ≈ $238 with tax and tip. The 4-year-old eats free, and it's in Back Bay, like the free Commonwealth Avenue lights."
+            "text": "Fogo de Chão, ≈ $238 with tax and tip. The 4-year-old eats free, and it's in Back Bay, like the free Commonwealth Avenue lights. Cheaper: Alcove, ≈ $100, has a kids' menu."
           },
           {
             "label": "With two kids 6 and under",
-            "text": "both eat free at Fogo, so it drops to ≈ $191 with tax and tip. On a budget, Alcove has a kids' menu."
+            "text": "both eat free at Fogo, so it drops to ≈ $191 with tax and tip."
           },
           {
             "label": "Don't plan on skating",
@@ -15030,7 +15030,7 @@
         "tax_rate": 0.07,
         "tip_rate": 0.2,
         "fee_note": "Alcove adds a 4% kitchen fee, counted here; the hotel's price already includes tax and tip",
-        "more_label": "Three-day plan, ≈ $391 for 4, and one more place",
+        "more_label": "Dec 24 to 26, outings and one dinner: ≈ $391 for 4. Plus one more place",
         "sources_note": "from the restaurants' own pages, OpenTable, two local guides, the MBTA and the state tax page",
         "lead_all_in": true,
         "own_bullet": true
@@ -16220,7 +16220,7 @@
         "until": "2026-12-25",
         "read": "2026-12-18",
         "party": "2 adults + kids 4 and 8",
-        "low_note": "casino café, per a local guide",
+        "low_note": "casino café, price per a local guide",
         "items": [
           {
             "name": "Coronado Cafe dinner",
@@ -16364,11 +16364,11 @@
         ],
         "tax_rate": 0.08375,
         "tip_rate": 0.2,
-        "more_label": "Three-day plan, ≈ $223 for 4, and one more buffet",
+        "more_label": "Dec 24 to 26, outings and one dinner: ≈ $223 for 4. Plus one more buffet",
         "sources_note": "from the restaurants' and casinos' own pages, two local guides and the state tax table",
         "lead_all_in": true,
         "own_bullet": true,
-        "count_label": "4 places to eat, plus 1 to call first"
+        "count_label": "4 places to eat on Christmas Day, plus 1 to call first"
       }
     }
   }
