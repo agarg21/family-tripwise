@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-18 transactions=5
-run: {id: 2026-12-18T10:04Z, started_at: 2026-12-18T10:04Z}
-last_public_release: cef70c7b 12-18 San Antonio Christmas page: five places to eat on Christmas Day; before: 62577ee6 NYC, same section
+today: 2026-12-18 transactions=6
+run: none
+last_public_release: 030baed3 12-18 Chicago Christmas page: five places to eat on Christmas Day; before: cef70c7b San Antonio, same section
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 47 of 138 in 12-17 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-18 09Z run (Dec 18 ET) G16 (live cef70c7b): San Antonio Christmas page now says where to eat on Christmas Day: 5 places, ≈ $100 to $210 for 4 before tax and tip, plus a full-day plan ≈ $217; leaves after Dec 25. Integrity PASS_WITH_P3 (c2), persona 4.08, design 3.86 (D34). Dec 20, 22, 26 rehearsals clean. NEXT: design P2 on this page by Dec 20 ('Keeping tickets at zero' pick, 40 words); source sweep after 06:00 ET; Windham, Grand Geneva, Mountain Creek and RC terms from Dec 19; Chicago dining section by Dec 22 (leads in docs/research/san-antonio-christmas-day-dining-2026-12-18.md); SA review themes (G18).
+- 12-18 10Z run (Dec 18 ET) G16 (live 030baed3): Chicago Christmas page now says where to eat on Christmas Day: 5 places, ≈ $46 to $375 for 4 before tax and tip, a Christmas Day plan ≈ $352 and Dec 24 to 26 ≈ $480; leaves after Dec 25. San Antonio design P2 closed (free pick names 3 places). Integrity PASS_WITH_P3 (c2), persona 3.83, design 3.86/3.71 (D34). Dec 20, 22, 26 rehearsals clean. NEXT: source sweep after 06:00 ET; Windham, Grand Geneva, Mountain Creek and RC terms from Dec 19; same dining section for DC, Boston, San Diego or Las Vegas by Dec 22 if sources are readable; SA review themes (G18).
+- 12-18 09Z run (Dec 18 ET) G16 (live cef70c7b): San Antonio Christmas page now says where to eat on Christmas Day: 5 places, ≈ $100 to $210 for 4 before tax and tip, plus a full-day plan ≈ $217; leaves after Dec 25. Integrity PASS_WITH_P3 (c2), persona 4.08, design 3.86 (D34). Dec 20, 22, 26 rehearsals clean. NEXT: source sweep after 06:00 ET; Windham, Grand Geneva, Mountain Creek and RC terms from Dec 19; SA review themes (G18).
 - 12-18 08Z run (Dec 18 ET) G16 (live 62577ee6): NYC Christmas page now says where to eat on Christmas Day: 5 places, ≈ $67 to $420 for 4 before tax and tip, read on their own pages; leaves after Dec 25. Integrity PASS_WITH_P3 (c2), persona 4.0, design 4.0 (c1; text edits after). Dec 19, 20, 26 rehearsals clean. NEXT: source sweep after 06:00 ET; Windham, Grand Geneva, Mountain Creek and RC terms from Dec 19; same dining section for San Antonio or Chicago by Dec 22; SA review themes (G18).
-- 12-18 07Z run (Dec 18 ET) G16 + G09w (live 8889312e): Chicago kids guide, itinerary and teens guide: Wendella's 45-minute boat tour (≈ $84 for 4) replaces the $228 cruise whose season ends Dec 20; docks, steps and winter limits stated; kids page a quarter shorter on phones. Integrity PASS_WITH_P3 (c3), persona 4.17/3.92/4.08, design 4.0/4.0 (c3). 3 deal flags closed; Muse 12-18 answered. NEXT: source sweep after 06:00 ET; Windham, Grand Geneva, Mountain Creek and RC terms from Dec 19; SA review themes (G18).
