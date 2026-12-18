@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-18 transactions=12
-run: {id: 2026-12-18T12:04:17-05:00, started_at: 2026-12-18T12:04:17-05:00}
-last_public_release: 0057cfae 12-18 Las Vegas ski page tubing open; before: 15b2321a Las Vegas Christmas Day dining
+today: 2026-12-18 transactions=13
+run: none
+last_public_release: 7663127c 12-18 NYC Christmas page, Dec 26 to 30 outings; before: 0057cfae Las Vegas ski tubing
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 47 of 138 in 12-17 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-18 17Z run (Dec 18 ET) G16 (live 7663127c): NYC Christmas page adds 3 outings for the week after Christmas: Kwanzaa at Brooklyn Children's Museum Dec 26-30 (≈ $60 for 4), Tilt! circus (from ≈ $120), Columbus Circle light show (no ticket listed); Dec 26 to 30 plan split into free and paid. Integrity PASS_WITH_P3, persona 3.9, design 4.0. NEXT, FIRST: Windham from Dec 19 (line below); then Grand Geneva, Mountain Creek, RC terms.
 - 12-18 16Z run (Dec 18 ET) G16 dated fix (live 0057cfae): the Las Vegas ski page now says Brian Head tubing is open as of Dec 18 (its snow report), not "planned to open". Dec 19 rehearsal clean. Integrity PASS_WITH_P3, persona 3.75, design 4.1. NEXT, FIRST: Windham still says opening + tubing "Dec 19": re-read on Dec 19 and fix before midnight ET or every deploy fails from Dec 20. Then trend flag t-edf4c58a15 (NYC, Christmas to New Year list; normal); Grand Geneva, Mountain Creek, RC terms from Dec 19.
 - 12-18 15Z run (Dec 18 ET) G16 (live 15b2321a): Las Vegas Christmas page now says where to eat on Christmas Day: 5 places, ≈ $80 to $280 for 4; pick = Rainforest Cafe if booked, ≈ $128 with tax and tip; Dec 24 to 26 ≈ $182. All 8 cities now have the section. Chicago Dec 26 to 31 flag closed (page already covers it). Integrity PASS_WITH_P3 (c2), persona 3.75, design 3.86.
-- 12-18 14Z run (Dec 18 ET) G16 (live 7422a65b): San Diego Christmas page now says where to eat on Christmas Day: 5 places, ≈ $52 to $250 for 4; pick = The Prado in Balboa Park, ≈ $281 with tax and tip; Dec 24 to 26 ≈ $653 to $673; Balboa Park's paid city lots are free that day. Flags closed: Atlantis Holiday Savings ended, 2 ended Great Wolf pages now 404, Orlando airport crowds. Integrity PASS (c2), persona 4.0, design 3.86. NEXT: trend flag t-3d9502f507 (Chicago, Dec 26 to 31 list); Las Vegas dining section by Dec 22 (leads at the end of the San Diego evidence file); Windham, Grand Geneva, Mountain Creek, RC terms from Dec 19.
