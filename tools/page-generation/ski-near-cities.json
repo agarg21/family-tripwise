@@ -2032,13 +2032,19 @@
         },
         {
           "label": "Both open",
-          "text": "Brian Head had 73 of 73 trails open on Dec 18 and Lee Canyon 22 of 34 on Dec 14; check again before you go. Lee Canyon plans normal hours, 9 a.m. to 4 p.m., on Christmas Day",
+          "text": "Brian Head had 73 of 73 trails open on Dec 18. Lee Canyon, last read Dec 14, had 22 of 34. Check again before you go",
+          "until": "2026-12-25"
+        },
+        {
+          "label": "Christmas Day",
+          "hill": "lee-canyon",
+          "text": "normal hours planned, 9 a.m. to 4 p.m.",
           "until": "2026-12-25"
         },
         {
           "label": "Snow tubing",
           "hill": "brian-head",
-          "text": "ages 4 and up; open as of Dec 18, its snow report says. Posted hours are 10 a.m. to 4 p.m., conditions permitting. Lee Canyon doesn't allow tubing"
+          "text": "ages 4 and up; open as of Dec 18, its snow report says. Check before you drive. Lee Canyon doesn't allow tubing"
         },
         {
           "label": "Closed this winter",
@@ -2090,7 +2096,7 @@
           "ids": [
             "brian-head"
           ],
-          "why": "About 2.5 to 3 hours from Las Vegas. Tubing is open as of Dec 18, conditions permitting; we haven't priced lodging."
+          "why": "About 2.5 to 3 hours from Las Vegas. Its snow report listed tubing open on Dec 18; check before you drive. We haven't priced lodging."
         }
       ],
       "hills": [
@@ -2196,7 +2202,7 @@
             "For lessons, the ticket window also has a free kids' day pass",
             "Ages 7–12: Mountain Explorers groups take beginners; the ages 5–8 group is for kids who can already stop and turn",
             "Book ages 3–6 at least 5 days ahead: late booking adds 15% to 40%, and its pages disagree on how much",
-            "Tubing: kids under 50 pounds ride alone in their own tube, with a ticketed adult in another lane. Its snow report says open as of Dec 18; posted hours are 10 a.m. to 4 p.m."
+            "Tubing: kids under 50 pounds ride alone in their own tube, with a ticketed adult in another lane. Its snow report says open as of Dec 18; posted hours are 10 a.m. to 4 p.m., conditions permitting"
           ],
           "price_rows": [
             [
