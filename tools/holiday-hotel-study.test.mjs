@@ -31,7 +31,7 @@ test("page on Nov 13: Christmas lead, party, dates, estimate label and sources",
   assert.ok(t.includes("Biggest Christmas weekend jump (places with 3+ hotels) New York City: +128%"));
   assert.match(t, /An estimate, not a quote/);
   assert.match(t, /Cheaper: Las Vegas −10%/);
-  assert.match(t, /Prices seen Dec 17, 2026 for Orlando, Washington DC and Boston; Dec 2, 2026 for New York City and Las Vegas; Nov 22, 2026 for Cancun and Puerto Vallarta; Nov 21, 2026 for Chicago, San Diego and San Antonio\. They change fast/);
+  assert.match(t, /Prices seen Dec 2, 2026 for New York City and Las Vegas; Nov 22, 2026 for Cancun and Puerto Vallarta; Dec 17, 2026 for the other places\. They change fast/);
   assert.ok(!/sold out/i.test(t.replace(/never means sold out/, "")), "no price is never 'sold out'");
 });
 
@@ -57,7 +57,9 @@ test("Christmas leaves on Dec 18, New Year on Dec 25, and the page falls back on
   assert.ok(!/Dec 25–27/.test(dec18), "Christmas weekend shown within 7 days");
   assert.match(dec18, /<title>New Year Hotel Prices for a Family of 4/);
   const ny = text(dec18);
-  assert.ok(ny.includes("New York City: +17%"));
+  assert.ok(ny.includes("San Antonio: +19%"), "Dec 17: San Antonio leads the New Year comparison");
+  assert.ok(ny.includes("New York City +17%"));
+  assert.match(ny, /Left out of the New Year comparison: Four Seasons Hotel Chicago, because Google showed more than five times its January price/);
   assert.ok(ny.includes("Hotels ranged from −16% to +34%"), "no example when no hotel sits near the typical change");
   // DC Dec 17: Pendry shows no New Year price at all, so nothing is flagged for it (Nov 22 had a far-apart pair).
   assert.doesNotMatch(ny, /Left out of[^.]*Pendry/);
@@ -110,10 +112,10 @@ test("D67: past section appears only after a set leaves, below live content, lab
   assert.ok(main.indexOf("What we found: Christmas 2026") > main.indexOf("City by city"), "past results sit below the live comparison");
   const past = main.slice(main.indexOf('id="past-christmas-2026"'), main.indexOf("</section>", main.indexOf('id="past-christmas-2026"')));
   const t = text(`<main>${past}</main>`);
-  assert.match(t, /Last prices we saw: Nov 21, Nov 22, Dec 2 and Dec 17, 2026, for Christmas 2026\. We stop updating a week before the stay; check live rates before booking\./);
+  assert.match(t, /Last prices we saw: Nov 22, Dec 2 and Dec 17, 2026, for Christmas 2026\. We stop updating a week before the stay; check live rates before booking\./);
   assert.doesNotMatch(text(dec18), /Past prices|past Christmas/, "Christmas is not called past before Dec 27 is over");
-  assert.match(text(holidayHotelStudyPage("2026-12-27")), /Last prices we saw: Nov 21/);
-  assert.match(text(holidayHotelStudyPage("2026-12-28")), /Past prices, seen Nov 21, Nov 22, Dec 2 and Dec 17, 2026, for Christmas 2026\. Not current and not for booking/);
+  assert.match(text(holidayHotelStudyPage("2026-12-27")), /Last prices we saw: Nov 22/);
+  assert.match(text(holidayHotelStudyPage("2026-12-28")), /Past prices, seen Nov 22, Dec 2 and Dec 17, 2026, for Christmas 2026\. Not current and not for booking/);
   assert.match(t, /New York City Seen Dec 2 \+128% all 4 cost more \+55% to \+168%/, "same figures the live page showed");
   assert.match(t, /Christmas weekend, Fri Dec 25 – Sun Dec 27, 2026 vs Fri–Sun, Jan 22–24, 2027/);
   assert.ok(!/<a\s/i.test(past), "no links (booking or live rates) in the past section");

@@ -36,7 +36,7 @@ test("One additive room note preserves original cards, current fees and dated pr
   assert.ok(html.includes(note.text));
   assert.equal((html.match(/class="detail-card hotel-card" id="san-diego-hotel-/g) ?? []).length, 12);
   assert.equal((html.match(/class="hotel-fee-note"/g) ?? []).length, 3);
-  assert.ok(html.includes("Fri $271, Sat $272"));
+  assert.ok(html.includes("Fri $255, Sat $255"));
   assert.equal((html.match(/class="hotel-price-sample"/g) ?? []).length, 1);
   const sample = hotelEvidence().find(r => r.hotel === evidence.hotel).fields.price.value.official_family_sample;
   assert.equal(sample.checked_on, "2026-10-04");

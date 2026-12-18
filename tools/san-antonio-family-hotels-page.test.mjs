@@ -60,7 +60,7 @@ test("publishes one canonical 12-hotel San Antonio comparison", () => {
   // Q19 (OWNER D26, 2026-11-02): July samples dropped; Google Hotels family-of-4 listing prices with a no-price fallback.
   assert.match(html, /<th>Weekend price \(family of 4\)<\/th>/);
   for (const label of ["Room for 4", "Weekend price", "Nightly hotel fee", "Parking a day", "Breakfast", poolLabel]) assert.equal((html.match(new RegExp(`<dt>${label}</dt>`, "g")) || []).length, 12, label);
-  if (weekendLive) assert.match(html, /class="review-label">Cheapest first where both nights were priced\. Google Hotels per night, Fri–Sun, Jan 22–24, 2027, 2 adults \+ kids 5 and 8, seen Nov 21\. Estimates, not quotes\./);
+  if (weekendLive) assert.match(html, /class="review-label">Cheapest first where both nights were priced\. Google Hotels per night, Fri–Sun, Jan 22–24, 2027, 2 adults \+ kids 5 and 8, seen Dec 17\. Estimates, not quotes\./);
   if (weekendLive) assert.equal((html.match(/<td><strong>(?:≈ )?\$[\d,]+ a night<\/strong>/g) || []).length, 12);
   assert.doesNotMatch(html, /Older 1-night sample|July 26 price evidence|\$437|\$505 total/);
   for (const band of ["$360-$700+", "$450-$850+", "$280-$600+", "$260-$500+", "$150-$320+", "$145-$300+", "$135-$280+", "$180-$380+", "$230-$450+"]) {
@@ -72,7 +72,7 @@ test("publishes one canonical 12-hotel San Antonio comparison", () => {
   assert.match(html, /Online-review themes sampled:<\/strong> July 2026/);
   assert.equal((html.match(/class="hotel-facts-date"/g) || []).length, 12);
   assert.match(html, /Hyatt's page, last readable September 5, 2026/);
-  if (weekendLive) assert.match(html, /Google family prices seen:<\/strong> November 21, 2026/);
+  if (weekendLive) assert.match(html, /Google family prices seen:<\/strong> December 17, 2026/);
   assert.match(html, /at most five water-park wristbands per room/);
   assert.match(html, /Rooftop, outdoor; ask if it is heated/);
   assert.match(html, /Indoor; ask about the outdoor one/);
@@ -112,7 +112,7 @@ test("routes five or more to rooms that sleep them without implying price or ava
   assert.match(card, /Two-bedroom villas sleep 8, with no more than six adults; three-bedroom villas sleep 12/);
   assert.match(card, /No cribs and no rollaways/);
   assert.match(card, /Ask whether the rate needs a sales presentation/);
-  if (weekendLive) assert.match(card, /\$281 a night<\/strong> <small>\(Friday only\)<\/small>/);
+  if (weekendLive) assert.match(card, /≈ \$226 a night<\/strong>/);
 });
 
 test("fees, parking and 2-night car totals come from one record", () => {
@@ -124,16 +124,16 @@ test("fees, parking and 2-night car totals come from one record", () => {
   });
   const built = pages.sanAntonioFamilyHotelPage("2026-12-16");
   // 2-night price + 2 nights of the fee + 2 days of the cheapest parking.
-  for (const [name, total] of [["Drury", 445], ["Embassy Suites", 480], ["Homewood", 509], ["Home2", 523], ["Hyatt Riverwalk", 684], ["Omni", 691], ["Rivercenter", 830], ["Contessa", 882], ["La Cantera", 1165], ["Hill Country", 1246], ["JW", 1279]]) {
+  for (const [name, total] of [["Embassy Suites", 468], ["Drury", 469], ["Homewood", 476], ["Home2", 487], ["Wild Oak", 535], ["Omni", 638], ["Contessa", 761], ["Hyatt Riverwalk", 772], ["Rivercenter", 773], ["Hill Country", 1006], ["La Cantera", 1042], ["JW", 1279]]) {
     assert.ok(built.includes(`<b>≈\u00a0$${total.toLocaleString("en-US")}</b>`), `${name} ${total}`);
   }
-  assert.equal((built.match(/class="with-car"/g) || []).length, 11, "Wild Oak has one priced night, so no total");
+  assert.equal((built.match(/class="with-car"/g) || []).length, 12, "all twelve have both nights priced on Dec 17");
   assert.match(built, /Seven of the 12 also list a nightly hotel fee in dollars, about \$26–\$70/);
   assert.equal(Object.values(basics).filter((item) => item.fee !== null).length, 7);
   const unpriced = pages.sanAntonioFamilyHotelPage("2027-01-15");
   assert.doesNotMatch(unpriced, /With car|2 nights with|lowest 2-night|Start here|sample weekend/i);
   assert.match(built, /studios have a kitchenette/);
-  assert.match(built, /Embassy Suites ≈\u00a0\$480 plus a daily fee Hilton does not price/);
+  assert.match(built, /Embassy Suites ≈\u00a0\$468 plus a daily fee Hilton does not price/);
   // Crib pick: every hotel named as free says so in its own card; five say none are available.
   assert.equal((built.match(/cribs are not available|No cribs/g) || []).length, 5);
   assert.doesNotMatch(pages.sanAntonioFamilyHotelPage("2027-03-01"), /<th>Pool in winter/);
@@ -153,7 +153,7 @@ test("keeps visible FAQ and schema aligned", () => {
     assert.ok(visible.includes(`<h3 class="hotel-card-title">${question}</h3>`), `FAQ is not visible: ${question}`);
   }
   const priceAnswer = faq.mainEntity.find((item) => item.name.includes("include hotel fees")).acceptedAnswer.text;
-  if (weekendLive) assert.match(priceAnswer, /2 adults and kids 5 and 8, Fri–Sun, Jan 22–24, 2027, seen November 21, 2026/);
+  if (weekendLive) assert.match(priceAnswer, /2 adults and kids 5 and 8, Fri–Sun, Jan 22–24, 2027, seen December 17, 2026/);
   assert.ok(visible.includes(priceAnswer), "price FAQ text matches schema");
   for (const item of itemList.itemListElement) assert.match(item.description, /Google Hotels listing (?:≈ )?\$[\d,]+ per night(?:, Friday only)? for 2 adults \+ kids 5 and 8|no current family-of-4 price shown/);
 });

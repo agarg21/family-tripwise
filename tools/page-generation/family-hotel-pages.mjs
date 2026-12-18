@@ -428,13 +428,16 @@ function sanDiegoFamilyHotelPage(today = sanDiegoToday) {
               </tr>`;
   }).join("\n");
 
-  // A first pick a parent can act on: only while the price data still puts Bahia lowest for two nights.
+  // A first pick a parent can act on: only while the price data puts Bahia or Homewood lowest for two nights (Homewood from Dec 17).
   const named = (name) => hotels.find((hotel) => hotel.shortName === name);
+  const homewoodFirst = priced[0]?.hotel.shortName === "Homewood";
   const startHere = priced[0]?.hotel.shortName === "Bahia" ? `          <li><span class="pick-chip">Start here</span> <span>${esc(pickPrice("Bahia"))}: lowest 2-night price here, free parking, on the bay. The catch: a hotel fee of about $55 a night, and reviews are mixed on room age</span></li>
+` : homewoodFirst ? `          <li><span class="pick-chip">Start here</span> <span>${esc(pickPrice("Homewood"))}: lowest 2-night price here, full kitchen, free hot breakfast, no hotel fee listed. The catch: it is downtown, not on a beach, and parking is valet only, ${dollars(sanDiegoBasics.Homewood.park)} a day</span></li>
 ` : "";
-  const [bahiaTotal, castleTotal, homewoodTotal] = ["Bahia", "LEGOLAND Castle Hotel", "Homewood"].map((name) => sanDiegoCarTotal(named(name), today));
+  const [bahiaTotal, castleTotal, homewoodTotal, danaTotal] = ["Bahia", "LEGOLAND Castle Hotel", "Homewood", "The Dana"].map((name) => sanDiegoCarTotal(named(name), today));
   const carExample = bahiaTotal && castleTotal && homewoodTotal ? `
-        <p class="price-basis"><strong>2 nights with a car:</strong> Bahia ≈&nbsp;${dollars(bahiaTotal)} if its hotel fee is extra; LEGOLAND Castle (Carlsbad) ≈&nbsp;${dollars(castleTotal)}; Homewood ≈&nbsp;${dollars(homewoodTotal)}. The last two include breakfast. Estimates, before any tax Google left out.</p>` : "";
+        <p class="price-basis"><strong>2 nights with a car:</strong> Bahia ≈&nbsp;${dollars(bahiaTotal)} if its hotel fee is extra; LEGOLAND Castle (Carlsbad) ≈&nbsp;${dollars(castleTotal)}; Homewood ≈&nbsp;${dollars(homewoodTotal)}. The last two include breakfast. Estimates, before any tax Google left out.</p>` : bahiaTotal && homewoodTotal && danaTotal ? `
+        <p class="price-basis"><strong>2 nights with a car:</strong> Homewood ≈&nbsp;${dollars(homewoodTotal)}, breakfast included; The Dana ≈&nbsp;${dollars(danaTotal)} and Bahia ≈&nbsp;${dollars(bahiaTotal)} if their hotel fees are extra. Estimates, before any tax Google left out.</p>` : "";
 
   const itemListJson = {
     "@context": "https://schema.org",
@@ -483,8 +486,8 @@ ${city.glance(hotels, [
       <section id="san-diego-hotel-answer" class="container answer-box price-answer" aria-label="Short answer">
         <p class="pick-heading"><strong>Pick by trip style</strong>${liveFour ? " (family of 4, a night, Jan 22–24)" : ""}</p>
         <ul class="pick-list">
-${startHere}          <li><span class="pick-chip">Full kitchen</span> <span>${esc(pickPrice("Homewood"))}: full kitchen, free hot breakfast, no hotel fee listed</span></li>
-          <li><span class="pick-chip">Pools or slides</span> <span>${esc(["The Dana", "Paradise Point", "Hyatt Mission Bay", "Mission Bay Resort"].map(pickPrice).join(", "))}</span></li>
+${startHere}${homewoodFirst ? "" : `          <li><span class="pick-chip">Full kitchen</span> <span>${esc(pickPrice("Homewood"))}: full kitchen, free hot breakfast, no hotel fee listed</span></li>
+`}          <li><span class="pick-chip">Pools or slides</span> <span>${esc(["The Dana", "Paradise Point", "Hyatt Mission Bay", "Mission Bay Resort"].map(pickPrice).join(", "))}</span></li>
           <li><span class="pick-chip">On the beach</span> <span>${esc(pickPrice("Hotel del"))}; La Jolla Shores (no price shown; Travelocity lists weekday exterior work to June 5, 2027)</span></li>
           <li><span class="pick-chip">LEGOLAND first</span> <span>${esc(pickPrice("LEGOLAND Castle Hotel"))}: kids' bunk beds, free breakfast; park tickets not included</span></li>
           <li><span class="pick-chip">5 or 6 in one unit</span> <span>LEGOLAND Castle room (5, at most 2 adults), Homewood 1-bedroom, Hyatt Marina suite or a Dana suite (6), Bahia Family Suite (8). <a href="./san-diego-family-hotel-rooms.html">Compare rooms by setup</a></span></li>
@@ -922,7 +925,7 @@ function sanDiegoHotelComparisonCsv(today = sanDiegoToday) {
     const w = sanDiegoCity.setPrice(hotel, "weekend", today);
     return [
       hotel.name, hotel.category, hotel.area,
-      sanDiegoCity.csvCell(hotel, "weekend", today) || "Check live rate", q18Party, w ? g18Sets.weekend.label : "", w?.any ? "2026-11-21" : "",
+      sanDiegoCity.csvCell(hotel, "weekend", today) || "Check live rate", q18Party, w ? g18Sets.weekend.label : "", w?.any ? "2026-12-17" : "",
       hotel.name === sanDiegoHomewoodName ? (homewood ? homewood.text : "No current family-of-5 price; check live rate.") : "", sanDiegoPriceBasisFor(today),
       hotel.priceNote, sanDiegoBasic(hotel).room, sanDiegoFeeText(hotel), sanDiegoBasic(hotel).parking, sanDiegoBasic(hotel).breakfast, sanDiegoBasic(hotel).pool, sanDiegoCarText(hotel, today).replace("\u00a0", " "), sanDiegoFactsRead[hotel.name], hotel.familySetup, hotel.parentCheck,
       `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(hotel.mapQuery)}`, `${page}#hotel-comparison`,
@@ -1392,9 +1395,9 @@ ${lasVegasHotelSources.map(([label, href]) => `          <li><a href="${esc(href
 
 
 // G18 (OWNER D39): San Diego uses the shared renderer. Family of 5 stays a separate party on the same weekend, Homewood only.
-const sanDiegoSeen = "Nov 21";
-const sanDiegoSeenLong = "November 21, 2026";
-const sanDiegoSearches = "abcdefghij".split("").flatMap((part) => readReceipt(`dataforseo-g18-sd-${part}-2026-11-21.json`).searches);
+const sanDiegoSeen = "Dec 17";
+const sanDiegoSeenLong = "December 17, 2026";
+const sanDiegoSearches = [..."abcdefghij".split(""), "retry", "retry2", "retry3"].flatMap((part) => readReceipt(`dataforseo-g18-sd-${part}-2026-12-17.json`).searches);
 const sanDiegoCity = weekendCity({ key: "san-diego", searches: sanDiegoSearches, seen: sanDiegoSeen, seenLong: sanDiegoSeenLong, likeForLike: true });
 const sanDiegoFiveKids = [4, 8, 12];
 function sanDiegoHomewoodFive(today = q18Today) {
@@ -1407,7 +1410,7 @@ function sanDiegoHomewoodFive(today = q18Today) {
 const sanDiegoPriceBasisFor = (today = q18Today) => {
   const live = sanDiegoFamilyHotels.some((hotel) => sanDiegoCity.setPrice(hotel, "weekend", today)?.any);
   const four = live
-    ? `Prices are Google Hotels listing prices per night for ${q18Party}, seen ${sanDiegoSeenLong}. Each weekend is two 1-night searches, Friday and Saturday, so each figure is one night: we show the average a night and the 2-night sum, labelled estimate. Where a search showed only one of the two nights we say so and do not add them up. The same hotel sometimes showed different prices in separate searches moments apart, and we do not know why, so those figures are shown too. Google does not show the room type, the number of rooms, or which taxes and fees are included, so these are estimates, not quotes. LEGOLAND figures are the Castle Hotel room price, not a hotel-and-tickets package.`
+    ? `Prices are Google Hotels listing prices per night for ${q18Party}, seen ${sanDiegoSeenLong}. Each weekend is two 1-night searches, Friday and Saturday, so each figure is one night: we show the average a night and the 2-night sum, labelled estimate. Where a search showed only one of the two nights we say so and do not add them up. The same hotel sometimes showed different prices in separate searches moments apart, and we do not know why, so those figures are shown too. Google does not show the room type, the number of rooms, or which taxes and fees are included, so these are estimates, not quotes. LEGOLAND figures are the Castle Hotel room price, not a hotel-and-tickets package. Searches by name for the Hotel del Coronado and LEGOLAND Castle Hotel came back empty on December 17, so most of their prices come from area searches for the same nights and family.`
     : `No current family price is shown: the Google Hotels prices for ${q18Party} seen ${sanDiegoSeenLong} were for a weekend that is now less than a week away or past. Check live rates for your dates, room and kids' ages.`;
   const five = sanDiegoHomewoodFive(today) ? ` The Homewood family-of-5 price is a separate Google Hotels search (2 adults and ${kidsText(sanDiegoFiveKids)}) for the same weekend.` : "";
   return `${four}${five} "No price shown" means Google listed no price on the day we looked; it does not mean sold out. Resort fees, parking, food and a second room may be extra. Older samples are no longer shown because their stays have passed or they did not match a normal family weekend.`;
@@ -1616,9 +1619,9 @@ const chicagoHotelSources = [
 
 // Q18 (OWNER D25, 2026-11-01): the July 23 samples (August 2026 stays, passed) are no longer shown.
 // G18 (OWNER D39): the Jan 19 samples gave way to a Fri-Sun weekend plus Christmas and New Year weekends.
-const chicagoSeen = "Nov 21";
-const chicagoSeenLong = "November 21, 2026";
-const chicagoSearches = "abcdefghi".split("").flatMap((part) => readReceipt(`dataforseo-g18-chicago-${part}-2026-11-21.json`).searches);
+const chicagoSeen = "Dec 17";
+const chicagoSeenLong = "December 17, 2026";
+const chicagoSearches = "abcdefghi".split("").flatMap((part) => readReceipt(`dataforseo-g18-chicago-${part}-2026-12-17.json`).searches);
 const chicagoCity = weekendCity({ key: "chicago", searches: chicagoSearches, seen: chicagoSeen, seenLong: chicagoSeenLong, likeForLike: true });
 // FAQ note on weekend gaps, built from the same receipts (11-14: hard-coded Nov 5 names went stale on re-observation).
 const chicagoFaqGaps = (hotels, today) => {
@@ -1673,7 +1676,7 @@ function chicagoHotelComparisonCsv(today = q18Today) {
   const headings = ["Hotel", "Trip style", "Area", liveWeekend ? "Weekend price, Jan 22-24, 2027 (USD, Google Hotels listing)" : "Weekend price (USD, Google Hotels listing)", "Party", "Weekend priced", "Price seen", "Price basis and fee limits", "Price context", "Room and family setup", "Review sources checked", "Sampled guest themes", "Most important check", "Map", "Source page", "Live comparison", "Room for 4", "Nightly hotel fee (Travelocity)", "Parking a day", "Breakfast", "Pool", "Christmas weekend price, Dec 25-27, 2026 (Google Hotels; family of 4)", "New Year's weekend price, Jan 1-3, 2027 (Google Hotels; family of 4)", "Hotel facts read"];
   const rows = chicagoFamilyHotels.map((hotel) => { const w = chicagoCity.setPrice(hotel, "weekend", today); return [
     hotel.name, hotel.category, hotel.area,
-    chicagoCity.csvCell(hotel, "weekend", today) || "Check live rate", q18Party, w ? g18Sets.weekend.label : "", w?.any ? "2026-11-21" : "", chicagoPriceBasisFor(today),
+    chicagoCity.csvCell(hotel, "weekend", today) || "Check live rate", q18Party, w ? g18Sets.weekend.label : "", w?.any ? "2026-12-17" : "", chicagoPriceBasisFor(today),
     hotel.priceNote, hotel.familySetup, "2026-07-23", hotel.reviewSignal, hotel.parentCheck,
     `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(hotel.mapQuery)}`,
     `${page}#sources-checked`, `${page}#hotel-comparison`,
@@ -1827,7 +1830,7 @@ ${chicagoHotelSources.map(([label, href]) => `          <li><a href="${esc(href)
           <li><a href="https://commons.wikimedia.org/wiki/File:Millennium_park,chicago.JPG">Chicago photo source and attribution</a> by Behnazkhazai; <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0 license</a></li>
           <li>Public Expedia, Booking.com, Tripadvisor, Hotels.com, KAYAK, Hilton, Marriott, IHG, Swissotel, Four Seasons, and Langham review pages checked July 23, 2026; exact URLs and evidence limits are recorded in the evidence pack.</li>
           <li>Hotel facts read November 5, December 8 and December 15, 2026 (docs/research/chicago-hotel-facts-2026-11-05.md, chicago-hotels-stale-facts-reread-2026-12-08.md and chicago-hotel-rooms-fees-2026-12-15.md in github.com/agarg21/family-tripwise).</li>
-          <li>Google Hotels listing prices for 2 adults and kids 5 and 8, two 1-night searches per weekend, seen ${chicagoSeenLong} via DataForSEO (receipts docs/research/dataforseo-g18-chicago-a to i-2026-11-21.json in github.com/agarg21/family-tripwise).</li>
+          <li>Google Hotels listing prices for 2 adults and kids 5 and 8, two 1-night searches per weekend, seen ${chicagoSeenLong} via DataForSEO (receipts docs/research/dataforseo-g18-chicago-a to i-2026-12-17.json in github.com/agarg21/family-tripwise).</li>
         </ul>
         </details>
       </section>
@@ -1845,9 +1848,9 @@ ${chicagoHotelSources.map(([label, href]) => `          <li><a href="${esc(href)
 }
 
 // G18 (OWNER D39): San Antonio weekend and holiday prices (no family of 5 search; this page's five-person route is a named room check).
-const sanAntonioSeen = "Nov 21";
-const sanAntonioSeenLong = "November 21, 2026";
-const sanAntonioSearches = [..."abcdefghi".split(""), "retry", "retry2"].flatMap((part) => readReceipt(`dataforseo-g18-sa-${part}-2026-11-21.json`).searches);
+const sanAntonioSeen = "Dec 17";
+const sanAntonioSeenLong = "December 17, 2026";
+const sanAntonioSearches = [..."abcdefghi".split(""), "retry", "retry2", "retry3", "retry4"].flatMap((part) => readReceipt(`dataforseo-g18-sa-${part}-2026-12-17.json`).searches);
 const sanAntonioCity = weekendCity({ key: "san-antonio", searches: sanAntonioSearches, seen: sanAntonioSeen, seenLong: sanAntonioSeenLong });
 
 const sanAntonioFamilyHotels = [
@@ -2471,7 +2474,7 @@ function sanAntonioFamilyHotelPage(today = q18Today) {
   }).join("\n");
   const totals = hotels.map((hotel) => ({ hotel, total: sanAntonioCarTotal(hotel, today) })).filter((entry) => entry.total).sort((a, b) => a.total - b.total);
   const [druryTotal, embassyTotal, jwTotal] = ["Drury", "Embassy Suites", "JW Marriott"].map((name) => carText(named(name)));
-  const glanceHotels = hotels.map((hotel) => carText(hotel) ? { ...hotel, glanceLowNote: `or ${carText(hotel)} with ${sanAntonioBasic(hotel).fee === null ? "valet" : "hotel fee and parking"}${sanAntonioBasic(hotel).unpriced ? ", plus a daily fee" : ""}` } : hotel);
+  const glanceHotels = hotels.map((hotel) => carText(hotel) ? { ...hotel, glanceLowNote: `or ${carText(hotel)} with ${sanAntonioBasic(hotel).fee === null ? "valet" : "hotel fee and parking"}${sanAntonioBasic(hotel).unpriced ? ", plus a daily fee" : ""}${hotel.glanceLowNote ? `; ${hotel.glanceLowNote}` : ""}` } : hotel);
 
   const faqs = [
     ["What is the best family hotel in San Antonio?", `It depends on the trip. For a Downtown trip on a budget, look at Drury Plaza first: free breakfast, free evening food and an indoor pool${totals[0]?.hotel.shortName === "Drury" ? ", and the lowest 2-night total with a car of the hotels we could price" : ""}. Embassy Suites has two-room suites. Homewood and Home2 have kitchens. For a water trip, JW Marriott has the biggest water park.`],

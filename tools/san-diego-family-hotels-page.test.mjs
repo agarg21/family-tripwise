@@ -49,33 +49,34 @@ test("covers 12 named hotel options with dated price samples and map links", () 
   }
   const table = html.match(/<table class="comparison-table hotel-comparison sd-compare nyc-compare chi-compare">[\s\S]*?<\/table>/)[0];
   assert.equal((table.match(/<td><strong>[^<]* a night<\/strong>/g) || []).length, 11);
-  assert.equal((table.match(/<td><strong>No price shown<\/strong><br><small>on Nov 21/g) || []).length, 1);
-  assert.ok(html.includes("Fri $222, Sat $256 · 2 nights ≈ $478. Fri also $256 in another search"));
+  assert.equal((table.match(/<td><strong>No price shown<\/strong><br><small>on Dec 17/g) || []).length, 1);
+  assert.ok(html.includes("Fri $316, Sat $316 · 2 nights ≈ $632. Fri also $282 in another search"));
   assert.ok(html.includes("Castle Hotel only. Both LEGOLAND hotels also sell packages"));
   // G13 2026-12-15: every hotel compares the room for 4, nightly fee, parking, breakfast and pool.
   for (const label of ["Room for 4", "Nightly hotel fee", "Parking a day", "Breakfast", "Pool"]) assert.equal((html.match(new RegExp(`<dt>${label}</dt>`, "g")) || []).length, 12, label);
   assert.equal((table.match(/Hotel fee: /g) || []).length, 10);
   assert.equal((table.match(/No fee listed/g) || []).length, 2);
-  // Both nights priced only (10 hotels): 478 + 2 x 55.08 fee, free parking; 543 + 2 x 65 valet, no fee listed.
-  assert.equal((html.match(/<dt>2 nights with a car<\/dt>/g) || []).length, 10);
-  assert.match(html, /Bahia ≈&nbsp;\$588 if its hotel fee is extra; LEGOLAND Castle \(Carlsbad\) ≈&nbsp;\$628; Homewood ≈&nbsp;\$673/);
-  // Paradise Point says its rate already has the fee: 600 + 2 x 49 parking, and + 2 x 52.92 when the fee is extra.
-  assert.match(html, /≈\u00a0\$698–\$804/);
+  // Both nights priced only (9 hotels): 632 + 2 x 55.08 fee, free parking; 510 + 2 x 65 valet, no fee listed; 546 + 2 x 28.74 + 2 x 35.
+  assert.equal((html.match(/<dt>2 nights with a car<\/dt>/g) || []).length, 9);
+  assert.match(html, /Homewood ≈&nbsp;\$640, breakfast included; The Dana ≈&nbsp;\$673 and Bahia ≈&nbsp;\$742 if their hotel fees are extra/);
+  // Paradise Point says its rate already has the fee: 726 + 2 x 49 parking, and + 2 x 52.92 when the fee is extra.
+  assert.match(html, /≈\u00a0\$824–\$930/);
   assert.match(html, /exterior renovation runs until June 5, 2027/);
   assert.doesNotMatch(html, /August 17, 2026|Aug 17/);
   assert.doesNotMatch(html, /Older 1-night|Jul 18\)|July 18 or 21/);
   const answer = html.match(/<section id="san-diego-hotel-answer"[\s\S]*?<\/section>/)[0];
   const glance = html.match(/<section id="san-diego-budget-glance"[\s\S]*?<\/section>/)[0];
   assert.match(glance, /Family of 4, Fri–Sun, Jan 22–24, 2027 \(estimate\)/);
-  assert.match(glance, /From ≈ \$272<\/strong> Downtown hotels <small>\(Homewood, 2 nights ≈ \$543; group\sup\sto\s\$415 a night\)/);
-  assert.match(glance, /From ≈ \$638<\/strong> Coronado beachfront <small>\(Hotel del, 2 nights ≈ \$1,276\)/);
-  assert.match(glance, /\$362 Saturday only<\/strong> Coronado bayfront and La Jolla <small>\(Loews, no Friday price shown; no price shown: La Jolla Shores\)/);
-  assert.equal((table.match(/class="with-car"/g) || []).length, 10);
+  assert.match(glance, /From ≈ \$255<\/strong> Downtown hotels <small>\(Homewood, 2 nights ≈ \$510; group\sup\sto\s\$397 a night\)/);
+  assert.match(glance, /From ≈ \$632<\/strong> Coronado beachfront <small>\(Hotel del, 2 nights ≈ \$1,263\)/);
+  assert.match(glance, /\$378 Friday only<\/strong> At LEGOLAND, Carlsbad <small>\(LEGOLAND Castle Hotel, no Saturday price shown\)/);
+  assert.equal((table.match(/class="with-car"/g) || []).length, 9);
   assert.ok(html.indexOf('id="san-diego-budget-glance"') < html.indexOf('id="san-diego-hotel-answer"'));
-  assert.equal((answer.match(/<span class="pick-chip">/g) || []).length, 6);
+  assert.equal((answer.match(/<span class="pick-chip">/g) || []).length, 5);
+  assert.match(answer, /Start here<\/span> <span>Homewood ≈\u00a0\$255: lowest 2-night price here/); // Dec 17: Homewood is lowest, so it replaces both the Bahia pick and the kitchen line
   assert.match(answer, /<strong>Main catch:<\/strong> 10 of the 12 charge a nightly hotel fee, about \$29–\$63\. Google may not include it\./);
   assert.match(answer, /<strong>Parking:<\/strong> free at Bahia, \$35–\$65 a day elsewhere/);
-  assert.match(html, /Google Hotels, family of 5 \(2 adults and [^<]*a night[^<]*seen November 21, 2026/);
+  assert.match(html, /Google Hotels, family of 5 \(2 adults and [^<]*a night[^<]*seen December 17, 2026/);
   assert.doesNotMatch(html, /November 8-13|1,355\.19|1,647\.58|271\.04|329\.52/);
     assert.match(html, /https:\/\/www\.google\.com\/maps\/search\/\?api=1&amp;query=Bahia%20Resort%20Hotel%20San%20Diego/);
   // G13 2026-12-15: one trip-style picker (the answer box, with prices); the six unpriced repeat cards are gone.
