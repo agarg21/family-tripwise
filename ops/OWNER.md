@@ -55,4 +55,4 @@ Approved.
 ## Open
 - O52 Open (owner): #9 go/no-go, #18 questions.
 - O55: OWNER limit 8 KB? Rec: yes.
-- O56: release unpriced deal fixes at persona<4 (no price; HOLDS Atlantis)? Rec: yes.
+- O56: release unpriced deal fixes at persona<4 (Club Med, to Jan 5)? Rec: yes.
