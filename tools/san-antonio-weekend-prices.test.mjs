@@ -77,3 +77,9 @@ test("every holiday cell, and every also figure, comes from its own night in the
   });
   assert.ok(cells >= 40, `${cells} cells`);
 });
+
+test("the resort price range in the FAQ comes from the prices and leaves with them", () => {
+  const averages = ["sa-hyatt-hill-country", "sa-jw-marriott", "sa-signia", "sa-wild-oak"].map((prefix) => { const hotel = pages.hotelCatalog["san-antonio"].find((entry) => entry.google.prefix === prefix); return weekend(prefix, hotel.google.title); }).filter((w) => w.both).map((w) => w.average);
+  assert.ok(html("2026-12-18").includes(`the resorts we priced ran about $${Math.min(...averages)} to $${Math.max(...averages)} a night on our sample weekend`));
+  assert.doesNotMatch(html("2027-01-15"), /resorts we priced ran|\$500 a night/);
+});

@@ -142,3 +142,21 @@ test("a room page uses a hotel's own search before another hotel's search that h
   assert.equal(roomSetupPrice(boston, hotel, "2026-12-17", [...second, ...own]).average, 146);
   assert.equal(roomSetupPrice(boston, hotel, "2026-12-17", [...own, ...search("own3", "2026-12-16", null)]), null);
 });
+
+test("San Diego: the rooms page and the hotel page show the same price for a hotel on both (persona P1 12-18)", async () => {
+  const { createFamilyHotelPages } = await import("./page-generation/family-hotel-pages.mjs");
+  const { csvRowsOf } = { csvRowsOf: (csv) => csv.trim().split("\n").slice(1).map((l) => [...l.matchAll(/"((?:[^"]|"")*)"(?:,|$)/g)].map((m) => m[1])) };
+  const sd = loadRoomSetups("san-diego-room-setups.json"), pages = createFamilyHotelPages({ esc: String, pageShell: (v) => v });
+  const rows = csvRowsOf(pages.sanDiegoHotelComparisonCsv("2026-12-18"));
+  let shared = 0;
+  for (const hotel of pages.hotelCatalog["san-diego"]) {
+    const room = sd.hotels.find((h) => h.price_title === hotel.google.title);
+    if (!room) continue;
+    const p = roomSetupPrice(sd, room, "2026-12-18"), cell = rows.find((r) => r[0] === hotel.name).find((c) => / per night|No price shown/.test(c));
+    assert.ok(p ? cell.includes(`$${p.average.toLocaleString("en-US")} per night`) : cell.startsWith("No price shown"), `${hotel.name}: ${JSON.stringify(p)} vs ${cell}`);
+    shared += 1;
+  }
+  assert.ok(shared >= 5, `${shared} shared hotels`);
+  const villa = sd.hotels.find((h) => h.id === "hotel-del-beach-village");
+  assert.equal(roomSetupPrice(sd, villa, "2026-12-18"), null, "a property-wide price is never shown for a villa");
+});

@@ -29,7 +29,7 @@ test("gives the area page one scan layer, one detail layer, and one application 
   assert.match(stay, /<title>Where to Stay in San Diego With Kids: 5 Areas Compared<\/title>/);
   assert.match(stay, /<meta name="description" content="Compare five San Diego areas for a family trip/);
   assert.match(stay, /<h1>Where to Stay in San Diego With Kids: 5 Areas Compared<\/h1>/);
-  assert.match(stay, /Choose among Mission Bay, La Jolla, Downtown\/Little Italy, Coronado, and Mission Valley/);
+  assert.match(stay, /Want a pool and the bay\? Mission Bay\. Want a kitchen and free breakfast\? Downtown\. Want the beach itself\? Coronado\./);
   assert.match(stay, /Choose the base that matches the trip/);
   assert.match(stay, /Five areas, matched to different family trips/);
   assert.equal((stay.match(/<article class="quick-pick">/g) || []).length, 5);
@@ -70,8 +70,8 @@ test("uses concise source boundaries without defensive internal language", () =>
   assert.match(stay, /Area guidance uses official destination, transit, attraction, and hotel sources/);
   assert.doesNotMatch(stay, /model-derived|unreviewed scores|UNKNOWN|human-review question/i);
   assert.doesNotMatch(stay, /Driving or rideshare for most city attractions|A car is usually the simplest trip model|limited walkability at many hotels|Often practical for returning between driving-based outings/i);
-  assert.match(stay, /Getting around to test/);
-  assert.match(stay, /Time each return; central location alone does not prove a practical reset/);
+  assert.match(stay, /<th>Getting around</);
+  assert.match(stay, /Time the drive back for naps; central does not always mean quick/);
   assert.doesNotMatch(hotels, /Evidence status|human-review-gated|researched candidates|universal winner|Release boundary/i);
 });
 

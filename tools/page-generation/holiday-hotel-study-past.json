@@ -184,12 +184,12 @@
     {
      "id": "sd",
      "name": "San Diego",
-     "hotels": 8,
-     "up": 6,
+     "hotels": 9,
+     "up": 7,
      "down": 2,
-     "medianChange": 11,
+     "medianChange": 19,
      "low": -29,
-     "high": 27,
+     "high": 41,
      "seen": [
       "2026-12-17"
      ],
@@ -244,6 +244,15 @@
        "normal": 692,
        "holiday": 704,
        "change": 2,
+       "seen": [
+        "2026-12-17"
+       ]
+      },
+      {
+       "title": "Hotel del Coronado",
+       "normal": 1263,
+       "holiday": 1778,
+       "change": 41,
        "seen": [
         "2026-12-17"
        ]

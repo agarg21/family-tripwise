@@ -7,7 +7,7 @@ import { weekendPrice } from "./page-generation/weekend-hotel-samples.mjs";
 import { easternDate } from "./page-generation/sitemap.mjs";
 import { createFamilyHotelPages } from "./page-generation/family-hotel-pages.mjs";
 
-const searches = [..."abcdefghij".split(""), "retry", "retry2", "retry3"].flatMap((part) => readReceipt(`dataforseo-g18-sd-${part}-2026-12-17.json`).searches);
+const searches = [..."abcdefghij".split(""), "retry", "retry2", "retry3", "retry4"].flatMap((part) => readReceipt(`dataforseo-g18-sd-${part}-2026-12-17.json`).searches);
 const kids = [5, 8];
 const page = readFileSync(new URL("../site/where-to-stay/san-diego-family-hotels.html", import.meta.url), "utf8");
 const csv = readFileSync(new URL("../site/downloads/san-diego-family-hotels.csv", import.meta.url), "utf8");
@@ -37,7 +37,7 @@ test("committed page says no Tuesday, leads with the weekend and never says sold
   if (today < "2026-12-18") {
     const section = page.match(/<section id="san-diego-holiday-prices"[\s\S]*?<\/section>/)[0];
     assert.match(section, /<td>Homewood<\/td><td>\$286<\/td><td>\$321<\/td><td>Dec 17<\/td>/);
-    assert.match(section, /either night: La Jolla Shores, Hotel del\. That does not mean sold out/);
+    assert.match(section, /either night: La Jolla Shores\. That does not mean sold out/);
   } else {
     assert.doesNotMatch(page, /Dec 25–27/);
   }

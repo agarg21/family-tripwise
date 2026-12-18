@@ -2,7 +2,7 @@
   "note": "sitemap <lastmod> ledger: lastmod changes only when the inner HTML of a page's <main> changes (shared chrome and <head> excluded since 2026-10-27; hashes were migrated from the same committed pages, keeping each lastmod) (set to that day, America/New_York). Seeded 2026-10-27: pages changed after the 2026-10-15 repo import use that commit date (observed). Pages unchanged since the import use an estimate, not an observed change date: the page's own Last updated/dateModified date when no later dated content appears on the page, else 2026-10-13 (last public release before the import; an upper bound, since earlier history is not in this repo).",
   "pages": {
     "index.html": {
-      "sha256": "2325c9e2a862c5c4b63483e62568bfb489c371636ec819d84a05f778ca8b547d",
+      "sha256": "6e29551be2b447562a62628dd53b67627f3db67e7f8fa384ed0409684e18ee76",
       "lastmod": "2026-12-17"
     },
     "about.html": {
@@ -486,7 +486,7 @@
       "lastmod": "2026-12-17"
     },
     "holidays/holiday-hotel-prices-family-of-4.html": {
-      "sha256": "cf165dcee5c2a9893a00f2d1d4cb382bc7f01461d150cf5de59e446bf31c1bd7",
+      "sha256": "38992a699d6f27966dc9dfea9e0024c2f4e3b1eebe17c6abf3368394162a9087",
       "lastmod": "2026-12-17"
     },
     "where-to-stay/cancun-family-resorts.html": {
@@ -526,7 +526,7 @@
       "lastmod": "2026-12-13"
     },
     "where-to-stay/san-diego-family-hotels.html": {
-      "sha256": "67ffa6c3c34fb79fab6e1bbf7fd2cd60e60c11af7385015a2ed47d681300416f",
+      "sha256": "b2395e6a75c2dc8f592dfd1d9e16b1c8832a68a0c30a00388b819e573ae4bf70",
       "lastmod": "2026-12-17"
     },
     "where-to-stay/las-vegas-family-hotels.html": {
@@ -558,7 +558,7 @@
       "lastmod": "2026-12-16"
     },
     "where-to-stay/san-diego-family-hotel-rooms.html": {
-      "sha256": "df2505bdff0dcda08bfcddb1be98fe4c32a4a033a50bfa250d6981d11446da7a",
+      "sha256": "a8dcf4dd4f18983d953b45e43cedf0d0de0b2c0306267c8be5de0536d1b2c33d",
       "lastmod": "2026-12-17"
     },
     "where-to-stay/boston-family-hotel-rooms.html": {
@@ -570,7 +570,7 @@
       "lastmod": "2026-12-17"
     },
     "where-to-stay/san-antonio-family-hotels.html": {
-      "sha256": "5efe1e224a3baeee2f6a3ce40e5ff99c137db0ae27cdcffbf90721e30de50750",
+      "sha256": "98a60f512863ba1ba4012537e1cf9af580d88efe12faf80ef92e75f0e34ba010",
       "lastmod": "2026-12-17"
     },
     "things-to-do/chicago-with-kids.html": {
@@ -578,7 +578,7 @@
       "lastmod": "2026-12-17"
     },
     "where-to-stay/chicago-with-kids.html": {
-      "sha256": "fa74ab386c4b44ecf243ff41efeae641ba68a48dd4af13bb6ff2ad8de5f16c88",
+      "sha256": "4cae477848e483753d1a137d3422aa75ce1a42637ba9cb84369035c77e866cbf",
       "lastmod": "2026-12-17"
     },
     "family-itinerary/chicago-with-kids.html": {
@@ -590,7 +590,7 @@
       "lastmod": "2026-12-17"
     },
     "where-to-stay/san-antonio-with-kids.html": {
-      "sha256": "7ee979dbebdebd2169f45adef28c3050efa7850ea4f913905e59fd6584902629",
+      "sha256": "abbb9c672e392fe75b3cfa37b6cdfa603e7c676d5482fe5ec606aaea3e698bc5",
       "lastmod": "2026-12-17"
     },
     "family-itinerary/san-antonio-with-kids.html": {
@@ -602,7 +602,7 @@
       "lastmod": "2026-12-17"
     },
     "where-to-stay/san-diego-with-kids.html": {
-      "sha256": "651c53ecdb2885c78684f0e48a8f8c4126aece458691bbae93e4e4f476eaeb0e",
+      "sha256": "3cbd3e0cc7d04a869f0699d00fc39ea23911af929aead2bc8f22dde63501e043",
       "lastmod": "2026-12-17"
     },
     "family-itinerary/san-diego-with-kids.html": {

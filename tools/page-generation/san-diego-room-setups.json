@@ -50,11 +50,14 @@
    "dataforseo-g18-sd-retry-2026-12-17.json",
    "dataforseo-g18-sd-retry2-2026-12-17.json",
    "dataforseo-g18-sd-retry3-2026-12-17.json",
+   "dataforseo-g18-sd-retry4-2026-12-17.json",
    "dataforseo-san-diego-room-setups-prices-a-2026-11-29.json",
    "dataforseo-san-diego-room-setups-prices-b-2026-11-29.json"
-  ]
+  ],
+  "fill_from_shared": true
  },
  "read_on": "2026-11-29",
+ "latest_read_on": "2026-12-15",
  "party": {
   "adults": 2,
   "child_ages": [
@@ -120,7 +123,7 @@
     "two-queens"
    ],
    "room": "Oceanview Villa – 2 Bedroom",
-   "catch": "Google lists Beach Village as one hotel, not by villa type, so no villa price is shown here. Ask for the full villa total.",
+   "catch": "Google lists Beach Village as one hotel, not by villa type, so we show no price here: it would not be a villa quote. Ask for the full villa total.",
    "source": {
     "kind": "official",
     "label": "Hotel's 2-bedroom villa page",
@@ -137,7 +140,8 @@
     "suite": "1-bedroom villas: 700 sq ft, sleep 2-4",
     "sleeps5": "2-bedroom villa sleeps 6-10",
     "two-queens": "Oceanview Villa Room: 2 queens + sofa bed, 535 sq ft"
-   }
+   },
+   "no_price": true
   },
   {
    "size": "1,179 sq ft (hotel)",
@@ -199,7 +203,7 @@
     "sleeps5"
    ],
    "room": "Garden View Two Bedroom Condo Suite",
-   "catch": "\"Room and bedding configurations may vary based on availability at the time of check-in.\" Google showed a Saturday price only.",
+   "catch": "\"Room and bedding configurations may vary based on availability at the time of check-in.\"",
    "source": {
     "kind": "official",
     "label": "Resort's Garden View 2-bedroom page",
@@ -238,7 +242,7 @@
     "sleeps5"
    ],
    "room": "Two-bedroom suite",
-   "catch": "Beds for each suite type are not listed; ask. Parking is free (hotel). Google showed a Friday price only.",
+   "catch": "Beds for each suite type are not listed; ask. Parking is free (hotel).",
    "source": {
     "kind": "official",
     "label": "Hotel's rooms page",
@@ -275,7 +279,7 @@
     "sleeps5"
    ],
    "room": "Coronado Two Bedroom Suite",
-   "catch": "No kitchen stated. Standard rooms have 2 doubles, not queens, for up to 4. Google showed a Saturday price only.",
+   "catch": "No kitchen stated. Standard rooms have 2 doubles, not queens, for up to 4.",
    "source": {
     "kind": "official",
     "label": "Hotel's 2-bedroom suite page",
@@ -348,7 +352,7 @@
     "connecting"
    ],
    "room": "Garden Bungalow",
-   "catch": "The bungalow page lists no size or guest limit. Ask how many it sleeps. Google showed a Friday price only.",
+   "catch": "The bungalow page lists no size or guest limit. Ask how many it sleeps.",
    "source": {
     "kind": "official",
     "label": "Resort's accommodations page",
@@ -419,7 +423,7 @@
     "connecting"
    ],
    "room": "Studio",
-   "catch": "No stovetop stated, and the sofa bed is \"based on availability\": ask for it in writing. Google showed a Friday price only.",
+   "catch": "No stovetop stated, and the sofa bed is \"based on availability\": ask for it in writing.",
    "source": {
     "kind": "official",
     "label": "Hotel's Studio page",
@@ -490,7 +494,7 @@
     "breakfast",
     "connecting"
    ],
-   "room": "Suite (types not listed in the text we read)",
+   "room": "1-bedroom suite with 2 queens, or a studio with 2 queens",
    "catch": "Self-parking is \"$27.00 per day\" (hotel). Beds appear only in photo captions; ask.",
    "source": {
     "kind": "official",
@@ -509,26 +513,29 @@
    }
   },
   {
-   "size": "Not stated",
-   "door": "Not stated",
+   "size": "1-bedroom 570 sq ft; studio 401 sq ft (Travelocity)",
+   "door": "1-bedroom suite; door not stated (Travelocity)",
    "bathrooms": "Not stated",
    "kitchen": "\"full in-suite kitchens\" (hotel, read Nov 14)",
    "breakfast": "\"Free hot breakfast\" (hotel)",
    "connecting": "Connecting rooms (hotel, read Nov 14)",
    "crib": "Cribs (hotel, read Nov 14)",
-   "sleeps": "Not stated",
-   "beds": "Not stated",
+   "sleeps": "1-bedroom 6; studio 4 (Travelocity)",
+   "beds": "2 queens in each (Travelocity)",
    "id": "homewood-bayside",
    "name": "Homewood Suites San Diego Downtown/Bayside",
    "area": "Downtown, Bayside",
    "price_title": "Homewood Suites by Hilton San Diego Downtown/Bayside",
    "setups": [
     "kitchen",
+    "suite",
+    "sleeps5",
+    "two-queens",
     "breakfast",
     "connecting"
    ],
-   "room": "Suite (types not listed in the text we read)",
-   "catch": "Room types and beds are not listed in the text we read; ask.",
+   "room": "1-bedroom suite with 2 queens, or a studio with 2 queens",
+   "catch": "Room types come from a Travelocity copy dated Oct 8, not the hotel's page. Parking is valet only, $65 a day. Ask which suite you get.",
    "source": {
     "kind": "official",
     "label": "Hotel's rooms page",
@@ -543,7 +550,16 @@
    "notes": {
     "kitchen": "Full in-suite kitchens",
     "breakfast": "Free hot breakfast",
-    "connecting": "Connecting rooms"
+    "connecting": "Connecting rooms",
+    "suite": "1-bedroom suite, 570 sq ft (listing)",
+    "sleeps5": "1-bedroom suite sleeps 6 (listing)",
+    "two-queens": "Studio or 1-bedroom with 2 queens (listing)"
+   },
+   "source3": {
+    "kind": "booking",
+    "label": "Travelocity listing (copy dated Oct 8)",
+    "url": "https://www.travelocity.com/San-Diego-Hotels-Homewood-Suites-By-Hilton-San-Diego-DowntownBayside.h13155016.Hotel-Information",
+    "read_on": "2026-12-15"
    }
   },
   {
@@ -626,7 +642,7 @@
    "setups": [
     "kitchen"
    ],
-   "room": "Suite (types not listed in the text we read)",
+   "room": "1-bedroom suite with 2 queens, or a studio with 2 queens",
    "catch": "Breakfast is not stated on the rooms page; ask. No current Google price for 4.",
    "source": {
     "kind": "official",
