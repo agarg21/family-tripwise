@@ -1,0 +1,110 @@
+{
+  "action": "G18",
+  "purpose": "OWNER D39: second search words for two hotels whose first searches on 2026-12-17 returned no listings; same nights, same family of 4 (2 adults + kids 5 and 8)",
+  "hotel_searches": [
+    {
+      "label": "sd-del-retry-jan22-1n",
+      "keyword": "Hotel del Coronado San Diego",
+      "location_coordinate": "32.6810,-117.1780",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Hotel del Coronado"
+    },
+    {
+      "label": "sd-del-retry-jan23-1n",
+      "keyword": "Hotel del Coronado San Diego",
+      "location_coordinate": "32.6810,-117.1780",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Hotel del Coronado"
+    },
+    {
+      "label": "sd-del-retry-dec25-1n",
+      "keyword": "Hotel del Coronado San Diego",
+      "location_coordinate": "32.6810,-117.1780",
+      "check_in": "2026-12-25",
+      "check_out": "2026-12-26",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Hotel del Coronado"
+    },
+    {
+      "label": "sd-del-retry-dec26-1n",
+      "keyword": "Hotel del Coronado San Diego",
+      "location_coordinate": "32.6810,-117.1780",
+      "check_in": "2026-12-26",
+      "check_out": "2026-12-27",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Hotel del Coronado"
+    },
+    {
+      "label": "sd-del-retry-jan01-1n",
+      "keyword": "Hotel del Coronado San Diego",
+      "location_coordinate": "32.6810,-117.1780",
+      "check_in": "2027-01-01",
+      "check_out": "2027-01-02",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Hotel del Coronado"
+    },
+    {
+      "label": "sd-del-retry-jan02-1n",
+      "keyword": "Hotel del Coronado San Diego",
+      "location_coordinate": "32.6810,-117.1780",
+      "check_in": "2027-01-02",
+      "check_out": "2027-01-03",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Hotel del Coronado"
+    },
+    {
+      "label": "sd-legoland-retry-jan22-1n",
+      "keyword": "LEGOLAND Castle Hotel Carlsbad",
+      "location_coordinate": "33.1260,-117.3110",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "LEGOLAND"
+    },
+    {
+      "label": "sd-legoland-retry-jan23-1n",
+      "keyword": "LEGOLAND Castle Hotel Carlsbad",
+      "location_coordinate": "33.1260,-117.3110",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "LEGOLAND"
+    }
+  ]
+}
