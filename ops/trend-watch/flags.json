@@ -35,6 +35,43 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-edf4c58a15",
+      "city": "New York City",
+      "title": "Best Things To Do Between Christmas and New Year's in New York City with Kids",
+      "links": [
+        {
+          "outlet": "Mommy Poppins",
+          "url": "https://mommypoppins.com/kids/things-to-do-over-holiday-break-with-nyc-kids-2012",
+          "published": "2026-12-18T00:00Z"
+        }
+      ],
+      "first_seen": "2026-12-18T15:43Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:kids",
+          "topic:christmas,holiday"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "kids",
+        "families",
+        "christmas",
+        "holiday",
+        "new"
+      ],
+      "score": 9,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
