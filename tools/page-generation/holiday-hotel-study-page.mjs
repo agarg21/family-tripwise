@@ -86,7 +86,7 @@ const pastSection = (p, lead, today) => {
         <ul class="holiday-past-points">
           ${top && top.medianChange > 0 ? `<li><strong>Biggest jump:</strong> ${e(top.name)} ${pct(top.medianChange)} (typical of ${top.hotels} hotels)</li>` : ""}
           <li><strong>Overall:</strong> ${all.filter((x) => x.change > 0).length} of ${all.length} hotels cost more than on a normal January weekend</li>
-          <li><strong>Weekends compared:</strong> ${e(p.holidayLabel)} vs ${e(p.normalLabel)}; family of 4, 2 nights each (older observation).</li>
+          <li><strong>Weekends compared:</strong> ${e(p.holidayLabel)} vs ${e(p.normalLabel)}; family of 4, 2 nights each${stayOver(p, today) ? " (older observation)" : ""}.</li>
         </ul>
         <div class="holiday-table-wrap">
           <table class="holiday-table holiday-study-table holiday-past-table">

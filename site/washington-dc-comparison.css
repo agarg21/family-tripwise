@@ -111,3 +111,8 @@
 @media (max-width: 359px) {
   .dc-ds .bos-compare :is(th, td):first-child { width: 7.5rem; }
 }
+
+/* Same page and answer-card surfaces as the Orlando and room pages (design review 2026-12-17). */
+.dc-page.dc-ds { background: var(--c-paper); }
+.dc-ds .dc-answer { background: var(--c-surface); border-radius: 0 var(--r-md) var(--r-md) 0; box-shadow: var(--shadow-card); padding: var(--s-4) var(--s-5); max-width: calc(var(--w-read) + 2 * var(--s-5)); }
+.dc-ds .hero-photo img[src*="washington-dc-national-mall"] { object-position: 50% 22%; }
