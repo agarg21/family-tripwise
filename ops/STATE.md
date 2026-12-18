@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-17 transactions=21
-run: {id: 2026-12-18T04:06:09Z, started_at: 2026-12-18T04:06:09Z}
-last_public_release: f64343d7 12-17 DC Metro holiday service; before: e4eed015 Chicago, San Diego, San Antonio prices
+today: 2026-12-17 transactions=22
+run: none
+last_public_release: 183858d1 12-17 San Diego Christmas page: Las Posadas, La Pastorela; before: f64343d7 DC Metro holiday service
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 47 of 138 in 12-17 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-18 04Z run (Dec 17 ET) G16 trend flag (live 183858d1): San Diego Christmas page adds free Las Posadas (Sat Dec 19) and La Pastorela in Chula Vista (to Dec 22, ≈ $70 for 4 unofficial), plus when the boat parade passes the Embarcadero. Integrity PASS_WITH_P3 (c2), persona 4.08, design 3.86. NEXT: first run Dec 18 ET: this-week sweep, add Las Posadas to /this-week/ and the Dec 19 posts; Windham/RC from Dec 19; Boston Santa post for Dec 19; no trend flags left.
 - 12-18 03Z run (Dec 17 ET) G16 trend flag (live f64343d7): DC Christmas guide + itinerary now show Metro track work to Dec 30, Dec 24-25 hours and New Year's Eve trains to 2 a.m. Free rides that night only a WUSA9 headline so far (HOLDS Dec 22). Integrity PASS_WITH_P3 (c2), persona 3.92-4.0, design 3.86/4.0. Dec 18 rehearsal clean. NEXT: first run Dec 18 ET: this-week sweep; flag La Pastorela (San Diego); Windham/RC from Dec 19; Boston Santa post for Dec 19.
 - 12-18 01Z run (Dec 17 ET) G18 (live e4eed015): Chicago, San Diego and San Antonio hotel, rooms and area pages, holiday study and home on Dec 17 prices (spend $1.02, ledger about $11.5 of 20). San Diego's first pick is now Homewood Downtown. Area pages name a first area in plain words. Integrity PASS_WITH_P3 (c3), persona 3.50-4.08, design 4.0-4.29. Dec 18 and 24 rehearsals clean. NEXT: first run Dec 18: this-week sweep; trend flag DC Metro free rides on New Year's Eve (and 3 others); Windham/RC from Dec 19; Boston Santa post for Dec 19.
-- 12-18 00Z run (Dec 17 ET) G18 (live e1630d79): Orlando, DC and Boston hotel + rooms pages, holiday hotel study and home cards on Dec 17 prices (spend $0.35, ledger about $10.5 of 20). DC low fell to $159 a night (was $179); Embassy is now cheapest there. Integrity PASS_WITH_P3 (c2), persona 3.58-4.0, design 4.0-4.14 (c3). Dec 18 rehearsal clean. NEXT: first run Dec 18: this-week sweep; G18 for Chicago, SD, SA (New Year before Dec 25); Windham/RC from Dec 19; Boston Santa post for Dec 19.
