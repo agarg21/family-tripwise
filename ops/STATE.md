@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-18 transactions=13
-run: {id: 2026-12-18T18:04Z, started_at: 2026-12-18T18:04Z}
-last_public_release: 7663127c 12-18 NYC Christmas page, Dec 26 to 30 outings; before: 0057cfae Las Vegas ski tubing
+today: 2026-12-18 transactions=14
+run: none
+last_public_release: 8f4be64c 12-18 Busch Gardens Tampa Fun Card relisted + red deploy fixed; before: 7663127c NYC Christmas page, Dec 26 to 30 outings
 active: none
 
 ## Holds (what, unblock)
@@ -18,20 +18,20 @@ active: none
 - /this-week/ + G05 sweep (done Dec 18; Dec 18-19 posts queued): first run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: Epic Universe pass post (3.87; skip daily to Dec 22 or the public pass sale); LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 12 artifact (ran Dec 13 06:00Z) processed 12-13 (58129b49); next cron Sat Dec 19 (dispatch from Dec 20 17:31Z if missing).
-- G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 7 list (ranks 1-40) done (SHAs + P3s: ops/runs). Dec 14 audit written (ops/page-quality/2026-12-14-audit.md); rank 1 (Chicago hotels) done 38dbb4bc; rank 2 (NYC) e303c00a; rank 3 (San Diego) 9e2a8dea; rank 4 (Las Vegas) 4e9e0972; rank 5 (San Antonio) e294e268; LV teens (rank 6) 586d1446; NYC teens (7) ed262801; LV stay (9) 856cf9d7; LV itinerary (10) f7efc1ed; LV kids (12) 422db3e8; NYC rooms (8) d8d5db68; NYC Christmas (11) 4ab03ff5; Orlando kids (13) dfb0ec12; Chicago teens (19) 48892e92; next Busch Gardens passes (14). Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16. SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
-- GSC: newest snapshot 12-17, collected 16:39Z (data to Dec 15); scoreboard refreshed 12-17 17Z. Compare collected_at too: a file can be re-collected under the same name. Every run whose claim sees a newer ops/gsc-snapshots/*.md updates this pointer AND the scoreboard numbers in its ops commit.
+- G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 7 list (ranks 1-40) done (SHAs + P3s: ops/runs). Dec 14 audit written (ops/page-quality/2026-12-14-audit.md); rank 1 (Chicago hotels) done 38dbb4bc; rank 2 (NYC) e303c00a; rank 3 (San Diego) 9e2a8dea; rank 4 (Las Vegas) 4e9e0972; rank 5 (San Antonio) e294e268; LV teens (rank 6) 586d1446; NYC teens (7) ed262801; LV stay (9) 856cf9d7; LV itinerary (10) f7efc1ed; LV kids (12) 422db3e8; NYC rooms (8) d8d5db68; NYC Christmas (11) 4ab03ff5; Orlando kids (13) dfb0ec12; Chicago teens (19) 48892e92; Busch Gardens passes (14) done 8f4be64c. Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16. SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
+- GSC: newest snapshot 12-18, collected 16:18Z (data to Dec 16); scoreboard refreshed 12-18 18Z. Compare collected_at too: a file can be re-collected under the same name. Every run whose claim sees a newer ops/gsc-snapshots/*.md updates this pointer AND the scoreboard numbers in its ops commit.
 - Dated QA checks use the Eastern day (85451aba). Rehearsed clean: Dec 18, 20, 21, 26 (4f721197). Jan 14 rehearsal is red: PV January example stay (HOLDS Jan 8), a sitemap URL under 3 inbound links, and a page losing a quality check; find the last two by Jan 8.
 
 ## Scoreboard (Mondays: newest ops/gsc-snapshots/*.md + live checks)
 | Metric | Baseline 2026-10-27 | Target 2026-11-13 |
 |---|---|---|
-| 28-day clicks / impr. | 8 / 3,202 | ≥15; 51 / 11,490 to Dec 15 (12-17 snapshot) |
-| Sitemap URLs indexed | 31/36; 12-17: 160/189 priority | all or a reason |
+| 28-day clicks / impr. | 8 / 3,202 | ≥15; 52 / 11,688 to Dec 16 (12-18 snapshot) |
+| Sitemap URLs indexed | 31/36; 12-18: 163/190 priority | all or a reason |
 | Past-due dates/samples | 7; 0 since Oct 27 | 0 |
 | URLs <3 inbound links | 0 since Oct 27 | 0 |
-| Pages avg pos ≤20, ≥20 impr. | 5; 47 of 138 in 12-17 snapshot (26 with ≥20 impr.) | ≥7 |
+| Pages avg pos ≤20, ≥20 impr. | 5; 48 of 139 in 12-18 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-18 18Z run (Dec 18 ET) G16/G13 (live 8f4be64c): Busch Gardens Tampa Fun Card relisted ($104.99, may end Dec 25; saves ≈ $96 for 4 over 3 days, ≈ $220 on 2 visits over 2 weeks apart). Also fixed a red deploy: a ski test read the live lift counts. Integrity PASS_WITH_P3 (c3), persona 4.0, design 4.3 / passes page 4.0. Ski counts read for today. NEXT, FIRST: Windham from Dec 19 (line below); LV Christmas tips list P2 due Dec 20; then Grand Geneva, Mountain Creek, RC terms.
 - 12-18 17Z run (Dec 18 ET) G16 (live 7663127c): NYC Christmas page adds 3 outings for the week after Christmas: Kwanzaa at Brooklyn Children's Museum Dec 26-30 (≈ $60 for 4), Tilt! circus (from ≈ $120), Columbus Circle light show (no ticket listed); Dec 26 to 30 plan split into free and paid. Integrity PASS_WITH_P3, persona 3.9, design 4.0. NEXT, FIRST: Windham from Dec 19 (line below); then Grand Geneva, Mountain Creek, RC terms.
 - 12-18 16Z run (Dec 18 ET) G16 dated fix (live 0057cfae): the Las Vegas ski page now says Brian Head tubing is open as of Dec 18 (its snow report), not "planned to open". Dec 19 rehearsal clean. Integrity PASS_WITH_P3, persona 3.75, design 4.1. NEXT, FIRST: Windham still says opening + tubing "Dec 19": re-read on Dec 19 and fix before midnight ET or every deploy fails from Dec 20. Then trend flag t-edf4c58a15 (NYC, Christmas to New Year list; normal); Grand Geneva, Mountain Creek, RC terms from Dec 19.
-- 12-18 15Z run (Dec 18 ET) G16 (live 15b2321a): Las Vegas Christmas page now says where to eat on Christmas Day: 5 places, ≈ $80 to $280 for 4; pick = Rainforest Cafe if booked, ≈ $128 with tax and tip; Dec 24 to 26 ≈ $182. All 8 cities now have the section. Chicago Dec 26 to 31 flag closed (page already covers it). Integrity PASS_WITH_P3 (c2), persona 3.75, design 3.86.

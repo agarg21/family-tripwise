@@ -47,7 +47,7 @@ open · L · owner: D62 Approved · gate: none
 ## G09w Deal-watch flags (recurring; keep this item open)
 open · S · owner: D15 Approved · gate: ops/deal-watch/flags.json has a pending flag (none → skip this item)
 One flag (or one operator's batch of flags) per run, before other items; live-site defects still first. For each flag: `changed` → read the official page once unless read <7 days ago (then use the extract) (WebSearch on the operator's domain, then WebFetch), verify what changed, update or add the deal check (deal-checks.json + docs/research/deal-checks-*.md) and today's queue if worth sharing (G09 scoring once built); `blocked`/`unreachable` → do not retry; note it in G05 carry. Then delete the flag from flags.json in the same commit. A flag is a lead. On a flags.json push conflict, merge (never rebase) and keep the watcher's other flags.
-Deal template P3s (12-18): spend card gaps, $249-style tile repeats the h1, official link should be a button, section gaps over 48px. Re-reads: ops/HOLDS.md.
+Deal template P3s (12-18): official link should be a button, section gaps over 48px, `photo_in_hero` (Tampa) for other deals whose h1 gives the price, share card: saving bigger. Tampa chip 'or 2 trips' omits 'over 2 weeks apart' (chip limit 30 characters; Black Friday page + share card). Re-reads: ops/HOLDS.md.
 
 ## G11 Deal content v3: spend-vs-save + concise (posting resumed 10-31, D12)
 open · M · owner: D11/D15/D19/D21 Approved · gate: none; do first
