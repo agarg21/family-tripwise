@@ -28,7 +28,7 @@ test("page on Nov 13: Christmas lead, party, dates, estimate label and sources",
   const t = text(html);
   assert.match(html, /<title>Christmas Hotel Prices for a Family of 4: 10 Places Compared<\/title>/);
   assert.match(t, /2 adults and kids 5 and 8/);
-  assert.ok(t.includes("It depends on the city. Biggest Christmas weekend jump: New York City: +128%"));
+  assert.ok(t.includes("It depends on the city. Biggest Christmas weekend jump (places with 3+ hotels): New York City: +128%"));
   assert.match(t, /An estimate, not a quote/);
   assert.match(t, /Cheaper: Las Vegas −10%/);
   assert.match(t, /Prices seen Dec 2, 2026 for New York City and Las Vegas; Nov 22, 2026 for Cancun and Puerto Vallarta; Dec 17, 2026 for the other places\. They change fast/);
@@ -128,8 +128,8 @@ test("D67: past section appears only after a set leaves, below live content, lab
   assert.ok(m25.indexOf("What we found: New Year's 2027") < m25.indexOf("What we found: Christmas 2026"), "newest past set first");
   assert.ok(m25.indexOf("What we found: New Year") < m25.indexOf("Planning a holiday trip?"), "past summary leads the page");
   assert.ok(dec25.indexOf('id="holiday-answer"') < dec25.indexOf("hero-photo"), "lead mode: the glance sits above the photo");
-  assert.ok(m25.includes("It depends on the city. Biggest jump: San Antonio: +19%"), "the weekend still ahead leads");
-  assert.ok(text(holidayHotelStudyPage("2027-01-04")).includes("Biggest Christmas 2026 jump New York City: +128%"));
+  assert.ok(m25.includes("It depends on the city. Biggest jump (places with 3+ hotels): San Antonio: +19%"), "the weekend still ahead leads");
+  assert.ok(text(holidayHotelStudyPage("2027-01-04")).includes("Biggest Christmas 2026 jump (places with 3+ hotels) New York City: +128%"));
   assert.match(t, /Puerto Vallarta — no hotel compared/, "a place with no pair stays as a row");
 });
 
@@ -153,7 +153,7 @@ test("D67: until Jan 3 is over the page answers for New Year's with last-seen pr
     assert.match(top, /seen Dec 17, 2026\. Google Hotels estimates, not quotes; check the live total with taxes and fees/);
     assert.match(top, /Pricier: San Antonio \+19% \(9 hotels, Dec 17\) , New York City \+17% \(4 hotels, Dec 2\)/);
     assert.match(top, /Cheaper: Chicago −19%/);
-    assert.match(top, /Not included: New Year's Eve night/);
+    assert.match(top, /Not included: New Year's Eve night; we priced the nights of Jan 1 and 2 only\. 5 of the places had too few hotels to call/);
     assert.equal(/Past prices, seen [^.]* for Christmas 2026/.test(t), day >= "2026-12-28", `${day}: Christmas is past only once Dec 27 is over`);
     assert.match(html, /Last Google Hotels prices we saw, dated\./);
     for (const city of STUDY_CITIES) assert.ok(html.includes(`href="../${city.page}"`), `${day}: no link to ${city.page}`);

@@ -87,9 +87,10 @@ const pastSection = (p, lead, today) => {
         <h2 id="${e(id)}-title">What we found: ${e(p.holiday)} ${p.year}</h2>
         <p class="holiday-past-label"><strong>${stayOver(p, today) ? "Past prices, seen" : "Last prices we saw:"} ${e(seenList([...new Set(p.cities.flatMap((c) => c.seen))]))}, for ${e(p.holiday)} ${p.year}.</strong> ${stayOver(p, today) ? "Not current and not for booking; use them to judge how much the holiday costs vs a normal weekend." : "We stop updating a week before the stay; check live rates before booking."}</p>
         <ul class="holiday-past-points">
-          ${top && top.medianChange > 0 && !(lead && !stayOver(p, today)) ? `<li><strong>Biggest jump:</strong> ${e(top.name)} ${pct(top.medianChange)} (typical of ${top.hotels} hotels)</li>` : ""}
+          ${top && top.medianChange > 0 && !(lead && !stayOver(p, today)) ? `<li><strong>Biggest jump (places with ${MIN_HOTELS}+ hotels):</strong> ${e(top.name)} ${pct(top.medianChange)}, typical of ${top.hotels} hotels</li>` : ""}
           <li><strong>Overall:</strong> ${all.filter((x) => x.change > 0).length} of ${all.length} hotels cost more than on a normal January weekend</li>
           <li><strong>Weekends compared:</strong> ${e(p.holidayLabel)} vs ${e(p.normalLabel)}; family of 4, 2 nights each${stayOver(p, today) ? " (older observation)" : ""}.</li>
+          ${p.set === "newYear" && stayOver(p, today) ? eveNote() : ""}
         </ul>
         <div class="holiday-table-wrap">
           <table class="holiday-table holiday-study-table holiday-past-table">
@@ -114,7 +115,7 @@ const cityBuckets = (cities) => {
   const group = (name, rows) => (rows.length ? `<li><strong>${name}:</strong> ${rows.map(item).join(", ")}</li>` : "");
   return [group("Pricier", cities.filter((c) => c.medianChange >= 10)), group("About the same (under 10%)", cities.filter((c) => Math.abs(c.medianChange) < 10)), group("Cheaper", cities.filter((c) => c.medianChange <= -10))].filter(Boolean);
 };
-const EVE_NOTE = `<li><strong>Not included:</strong> New Year's Eve night. We priced the nights of Jan 1 and 2 only.</li>`;
+const eveNote = (tooFew = 0) => `<li><strong>Not included:</strong> New Year's Eve night; we priced the nights of Jan 1 and 2 only.${tooFew ? ` ${tooFew} of the places had too few hotels to call.` : ""}</li>`;
 
 // Lead mode (no live holiday weekend left; design review P2, 12-07): the past results' glance sits above the photo,
 // in the same answer box the live page uses. Christmas leads when present (the bigger, just-past holiday).
@@ -127,12 +128,12 @@ const pastAnswer = (past, today) => {
   const lead = next && topOf(next) ? next : sets.find(topOf);
   const solid = next ? next.cities.filter((c) => c.hotels >= MIN_HOTELS).sort((a, b) => b.medianChange - a.medianChange) : [];
   const line = (p) => { const all = p.cities.flatMap((c) => c.pairs); const t = topOf(p);
-    return `<li><strong>${e(p.holiday)} ${p.year}:</strong> ${t ? `${e(t.name)} ${pct(t.medianChange)} was the biggest jump; ` : ""}${all.filter((x) => x.change > 0).length} of ${all.length} hotels cost more than a January weekend. <a href="#past-${e(p.set)}-${p.year}">Details</a></li>`; };
+    return `<li><strong>${e(p.holiday)} ${p.year}:</strong> ${t ? `${e(t.name)} ${pct(t.medianChange)} was the biggest jump among places with ${MIN_HOTELS}+ hotels; ` : ""}${all.filter((x) => x.change > 0).length} of ${all.length} hotels cost more than a January weekend. <a href="#past-${e(p.set)}-${p.year}">Details</a></li>`; };
   return `
       <section id="holiday-answer" class="container answer-box" aria-label="What we found">
-        ${lead ? `<p class="holiday-answer-figure"><span>${next ? "It depends on the city. Biggest jump:" : `Biggest ${e(lead.holiday)} ${lead.year} jump`}</span><strong>${e(topOf(lead).name)}: ${pct(topOf(lead).medianChange)}</strong><small>Typical of ${topOf(lead).hotels} hotels: the change in the 2-night price for a family of 4 vs a January weekend, seen ${e(seenList(topOf(lead).seen))}. ${next ? "Google Hotels estimates, not quotes; check the live total with taxes and fees." : "Past prices, not for booking."}</small></p>` : ""}
+        ${lead ? `<p class="holiday-answer-figure"><span>${next ? `It depends on the city. Biggest jump (places with ${MIN_HOTELS}+ hotels):` : `Biggest ${e(lead.holiday)} ${lead.year} jump (places with ${MIN_HOTELS}+ hotels)`}</span><strong>${e(topOf(lead).name)}: ${pct(topOf(lead).medianChange)}</strong><small>Typical of ${topOf(lead).hotels} hotels: the change in the 2-night price for a family of 4 vs a January weekend, seen ${e(seenList(topOf(lead).seen))}. ${next ? "Google Hotels estimates, not quotes; check the live total with taxes and fees." : "Past prices, not for booking."}</small></p>` : ""}
         <ul>
-          ${(next ? [...cityBuckets(solid), ...(next.set === "newYear" ? [EVE_NOTE] : [])] : sets.map(line)).join("\n          ")}
+          ${(next ? [...cityBuckets(solid), ...(next.set === "newYear" ? [eveNote(next.cities.length - solid.length)] : [])] : sets.map(line)).join("\n          ")}
         </ul>
       </section>`;
 };
@@ -171,9 +172,9 @@ export function holidayHotelStudyPage(today = studyToday()) {
   const h1 = live ? `Do hotels cost more on ${leadName}? Same hotels, family of 4, ${cities.length} places` : next ? `Do hotels cost more on ${next.holiday} weekend? Same hotels, family of 4, ${cities.length} places` : pastLead ? `Did hotels cost more over the holidays? What we found for a family of 4` : "Holiday hotel prices for a family of 4, by city";
   const rows = cities.map((c) => `              <tr><th scope="row">${c.christmas || c.newYear ? `<a href="#${e(c.id)}">${e(c.name)}</a>` : e(c.name)}</th>${hasXmas ? cell(c.christmas) : ""}${hasNy ? cell(c.newYear) : ""}</tr>`).join("\n");
   const answer = live && top ? `      <section id="holiday-answer" class="container answer-box" aria-label="The short answer">
-        <p class="holiday-answer-figure"><span>It depends on the city. Biggest ${e(leadName)} jump:</span><strong>${e(top.name)}: ${pct(top[lead].medianChange)}</strong><small>Typical of ${top[lead].hotels} hotels. ${top[lead].example ? `Example: ${e(top[lead].example.title)}, ${usd(top[lead].example.normal)} (${STUDY_SETS.weekend.short}) → ${usd(top[lead].example.holiday)} (${e(STUDY_SETS[lead].short)}) for 2 nights, ${pct(top[lead].example.change)}.` : `Hotels ranged from ${pct(top[lead].low)} to ${pct(top[lead].high)}.`} An estimate, not a quote; taxes and fees may be extra.</small></p>
+        <p class="holiday-answer-figure"><span>It depends on the city. Biggest ${e(leadName)} jump (places with ${MIN_HOTELS}+ hotels):</span><strong>${e(top.name)}: ${pct(top[lead].medianChange)}</strong><small>Typical of ${top[lead].hotels} hotels. ${top[lead].example ? `Example: ${e(top[lead].example.title)}, ${usd(top[lead].example.normal)} (${STUDY_SETS.weekend.short}) → ${usd(top[lead].example.holiday)} (${e(STUDY_SETS[lead].short)}) for 2 nights, ${pct(top[lead].example.change)}.` : `Hotels ranged from ${pct(top[lead].low)} to ${pct(top[lead].high)}.`} An estimate, not a quote; taxes and fees may be extra.</small></p>
         <ul>
-          ${[...cityBuckets(ranked.map((c) => ({ id: c.id, name: c.name, ...c[lead] }))), ...(lead === "newYear" ? [EVE_NOTE] : [])].join("\n          ")}
+          ${[...cityBuckets(ranked.map((c) => ({ id: c.id, name: c.name, ...c[lead] }))), ...(lead === "newYear" ? [eveNote(cities.length - ranked.length)] : [])].join("\n          ")}
         </ul>
       </section>` : "";
   const body = `    <main id="main" class="holiday-page">
@@ -181,7 +182,7 @@ export function holidayHotelStudyPage(today = studyToday()) {
         <div class="container">
           <p class="eyebrow">Family hotel prices · ${cities.length} US and Mexico destinations</p>
           <h1>${e(h1)}</h1>
-          <p>${live ? `Same hotels, 2 adults and kids 5 and 8: a January weekend (${e(STUDY_SETS.weekend.short)}) vs the holiday weekends. 2-night totals.` : next ? `Same hotels, 2 adults and kids 5 and 8: ${e(STUDY_SETS[next.set].short)} vs a January weekend (${e(STUDY_SETS.weekend.short)}). Last prices we saw, not live ones.` : pastLead ? `Past results only: the same hotels, 2 adults and kids 5 and 8, a holiday weekend vs a January weekend. For planning next year, not for booking.` : "Our holiday weekend prices are too close to their dates, or past, so we no longer show them."}</p>
+          <p>${live ? `Same hotels, 2 adults and kids 5 and 8: a January weekend (${e(STUDY_SETS.weekend.short)}) vs ${hasXmas ? "the holiday weekends" : `${e(leadName)} (${e(STUDY_SETS.newYear.short)})`}. 2-night totals.` : next ? `Same hotels, 2 adults and kids 5 and 8: ${e(STUDY_SETS[next.set].short)} vs a January weekend (${e(STUDY_SETS.weekend.short)}). Last prices we saw, not live ones.` : pastLead ? `Past results only: the same hotels, 2 adults and kids 5 and 8, a holiday weekend vs a January weekend. For planning next year, not for booking.` : "Our holiday weekend prices are too close to their dates, or past, so we no longer show them."}</p>
           ${contributorCredit()}
         </div>
       </section>
@@ -190,7 +191,7 @@ ${pastLead ? past.map((p, i) => pastSection(p, i === 0, today)).join("\n") : ""}
 ${live ? `      <section class="container page-section" aria-labelledby="study-table-title">
         <h2 id="study-table-title">Holiday weekend vs a January weekend</h2>
         <p>Typical change = the middle hotel's change in its 2-night price; family of 4, same hotels, both nights priced both weekends.</p>
-        <p>${upCount} of ${pairsTotal} hotels cost more on ${e(leadName)} than on a normal January weekend. They are the hotels our family-hotel pages compare, not a random sample. <strong>Prices seen</strong> ${e(seenText)}. They change fast; check live.</p>
+        <p>${upCount} of ${pairsTotal} hotels cost more on ${e(leadName)} than on a normal January weekend. They are the hotels our family-hotel pages compare, not a random sample.</p>
         <div class="holiday-table-wrap">
           <table class="holiday-table holiday-study-table">
             <caption>Family of 4, same hotels, 2 nights.</caption>
@@ -202,6 +203,7 @@ ${rows}
         </div>
         <p class="holiday-download"><a class="button secondary" href="../${STUDY_CSV}" download>Download the data (CSV: ${csvLabel} comparisons)</a></p>
         <p class="holiday-note">Every hotel compared: both 2-night totals, the change and the date each price was seen. "Too few" means fewer than ${MIN_HOTELS} hotels priced both weekends.</p>
+        <p class="holiday-note"><strong>Prices seen</strong> ${e(seenText)}. They change fast; check live.</p>
       </section>
       <section class="container page-section" aria-labelledby="study-cities-title">
         <h2 id="study-cities-title">City by city</h2>
