@@ -37,6 +37,7 @@ const HOTEL_SHORT = {
   "Bahia Resort Hotel": "Bahia Resort, Mission Bay",
   "Embassy Suites by Hilton San Antonio Riverwalk Downtown": "Embassy Suites, Riverwalk",
   "Homewood Suites by Hilton Washington, D.C. Downtown": "Homewood Suites, Downtown",
+  "Embassy Suites by Hilton Washington DC Convention Center": "Embassy Suites, Convention Center",
   "Excalibur Hotel & Casino": "Excalibur, on the Strip",
   "Sunscape Cancun Resort & Spa": "Sunscape Cancun",
   "Hilton Vallarta Riviera All-Inclusive Resort": "Hilton Vallarta Riviera"
