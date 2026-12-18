@@ -6098,6 +6098,32 @@
       "answer_free_limit": 3,
       "news": [
         {
+          "until": "2026-12-19",
+          "name": "Slower Metro trains to Dec 30",
+          "text": "track work starts Fri Dec 18. From Dec 20, Orange, Silver and Blue trains each come about every 20 minutes, and Blue stops short at Foggy Bottom. No Red Line changes listed (Metro, read Dec 17).",
+          "href": "https://www.wmata.com/ride/alerts-and-advisories/winter-2026-major-construction.html"
+        },
+        {
+          "from": "2026-12-20",
+          "until": "2026-12-30",
+          "name": "Slower Metro trains to Dec 30",
+          "text": "Orange, Silver and Blue trains each come about every 20 minutes for track work, and Blue stops short at Foggy Bottom. No Red Line changes listed (Metro, read Dec 17).",
+          "href": "https://www.wmata.com/ride/alerts-and-advisories/winter-2026-major-construction.html"
+        },
+        {
+          "until": "2026-12-24",
+          "name": "Metro at Christmas",
+          "text": "open 5 a.m. to midnight on Dec 24 and 6 a.m. to midnight on Dec 25. Parking at Metro's own lots is free on Dec 25 (Metro, read Dec 17).",
+          "href": "https://www.wmata.com/events/christmas-day-2026.html"
+        },
+        {
+          "from": "2026-12-25",
+          "until": "2026-12-25",
+          "name": "Metro on Christmas Day",
+          "text": "open 6 a.m. to midnight, with trains about 10 to 20 minutes apart. Parking at Metro's own lots is free (Metro, read Dec 17).",
+          "href": "https://www.wmata.com/events/christmas-day-2026.html"
+        },
+        {
           "until": "2027-01-03",
           "name": "Rare dinosaur skull",
           "text": "an Ankylosaurus, free at the Natural History Museum, Dec 18 to Jan 3 (Smithsonian, read Dec 14).",
@@ -7606,6 +7632,10 @@
           {
             "label": "Getting to the fireworks",
             "text": "Old Town parking fills up (The NOVA Guide). A free trolley runs from King Street Metro toward City Hall, normally to 11 p.m. (Deep Arrival), so not after midnight."
+          },
+          {
+            "label": "Metro home",
+            "text": "trains run 5 a.m. to 2 a.m. (Metro, read Dec 17). WUSA9 reports free rides that night, but Metro's page doesn't mention them or the hours, so plan on paying."
           }
         ],
         "read": "2026-12-17",
@@ -7645,6 +7675,14 @@
           {
             "label": "The NOVA Guide, Nov 13",
             "url": "https://thenovaguide.com/new-years-eve-alexandria/"
+          },
+          {
+            "label": "Metro, New Year's Eve",
+            "url": "https://www.wmata.com/events/new-year-s-eve-2026.html"
+          },
+          {
+            "label": "WUSA9 headline, Dec 17",
+            "url": "https://www.wusa9.com/article/traffic/mission-metro/metro-offering-free-rides-new-years-eve-across-dc-region-wmata-christmas-holidays-when-metro-open-adjusted-hours/65-10f952dc-ce00-4881-b76d-059310afe83f"
           }
         ],
         "caption_note": "Prices that name a guide or news site are unofficial, so check live."

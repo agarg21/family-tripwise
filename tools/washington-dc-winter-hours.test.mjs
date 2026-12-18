@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import test from "node:test";
 import { buildDay } from "./page-generation/holiday-hours-box.mjs";
 import { dcHolidayVenues, renderDcHolidayHours } from "./page-generation/washington-dc-winter-hours.mjs";
+import { holidayCityPage } from "./page-generation/holiday-city-page.mjs";
 import { washingtonDcItineraryPage } from "./page-generation/washington-dc-itinerary-page.mjs";
 
 const venue = (today, name) => dcHolidayVenues(today).find((item) => item.venue.startsWith(name));
@@ -33,4 +34,27 @@ test("the box and the dated Wonderplace wording leave on time", () => {
   assert.equal(renderDcHolidayHours("2027-01-04"), "");
   assert.match(washingtonDcItineraryPage("2026-12-24"), /Wonderplace is closed December 24 too/);
   assert.doesNotMatch(washingtonDcItineraryPage("2026-12-26"), /December 24/);
+});
+
+test("Metro track work shows to Dec 30, New Year's Eve hours on Dec 31 only, then nothing", () => {
+  const on = (day) => renderDcHolidayHours(day);
+  assert.match(on("2026-12-18"), /track work slows trains from Dec\u00a020\. [\s\S]*every 20 minutes/);
+  assert.match(on("2026-12-30"), /track work slows trains\. /);
+  assert.doesNotMatch(on("2026-12-31"), /track work|Foggy Bottom/i);
+  assert.match(on("2026-12-31"), /New Year&#39;s Eve:|New Year's Eve:/);
+  assert.doesNotMatch(on("2027-01-01"), /Metro/);
+  assert.match(washingtonDcItineraryPage("2026-12-28"), /See the changed train times/);
+  assert.doesNotMatch(washingtonDcItineraryPage("2027-01-01"), /changed train times/);
+});
+
+test("DC Christmas page: Metro news lines step down and leave on time", () => {
+  const on = (day) => holidayCityPage("washington-dc", undefined, day);
+  assert.match(on("2026-12-18"), /track work starts Fri Dec 18[\s\S]*Metro at Christmas/);
+  assert.doesNotMatch(on("2026-12-20"), /track work starts/);
+  assert.match(on("2026-12-25"), /Metro on Christmas Day/);
+  assert.doesNotMatch(on("2026-12-25"), /Metro at Christmas</);
+  assert.doesNotMatch(on("2026-12-26"), /Metro on Christmas Day/);
+  assert.doesNotMatch(on("2026-12-31"), /Slower Metro trains/);
+  assert.match(on("2026-12-31"), /Metro home:[\s\S]*5 a\.m\. to 2 a\.m\./);
+  assert.doesNotMatch(on("2027-01-01"), /Metro home|WUSA9/);
 });

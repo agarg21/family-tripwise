@@ -9,7 +9,7 @@ import { ageState } from "../evidence-audit.mjs";
 import { withLinkPreview } from "./link-previews.mjs";
 import { heroPhotoSection } from "./hero-photos.mjs";
 import { easternDate } from "./sitemap.mjs";
-import { renderDcHolidayHours } from "./washington-dc-winter-hours.mjs";
+import { dcMetroHoliday, renderDcHolidayHours } from "./washington-dc-winter-hours.mjs";
 
 export const dcItineraryPath = "family-itinerary/washington-dc-with-kids.html";
 export const dcItineraryCheckedOn = "2026-12-17";
@@ -236,7 +236,8 @@ ${dcVenues.map((venue) => dcVenueCard(venue, today)).join("\n")}
           <p class="eyebrow">Getting around</p>
           <h2>Metro fares for families</h2>
         </div>
-        <ul>${dcMetro.facts.map((fact) => `<li>${e(fact)}</li>`).join("")}</ul>
+${dcMetroHoliday(today).lines.length ? `        <p>Riding Metro this holiday week? <a class="text-link" href="#holiday-hours">See the changed train times</a>.</p>
+` : ""}        <ul>${dcMetro.facts.map((fact) => `<li>${e(fact)}</li>`).join("")}</ul>
         <p class="review-label">Official fact, checked ${checkedLabel}: <a href="${e(dcMetro.source)}">WMATA fares</a>. Natural History names Federal Triangle as its closest station (read December 4). Use WMATA's trip planner for your exact route.</p>
       </section>
       <section class="container page-section">
