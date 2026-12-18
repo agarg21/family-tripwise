@@ -382,21 +382,18 @@
       "source_sig": "2aa6730b6f942847",
       "status": "ok",
       "headline": "Atlantis Bahamas Special Offers",
-      "signal_hash": "449853cdd5786b90ce96ce9c145c3eb0",
-      "set_hash": "f10bcd90b9c30396c16b65a0eada3dea",
+      "signal_hash": "5e8ff815bbd45595c04bf3d2196b6599",
+      "set_hash": "972a161326c6115ee7e87ac0443fd48b",
       "signal": [
         "Curated stays with exclusive savings",
-        "Featured Offer",
-        "Save up to 30% + Enjoy up to $500 in Resort Credits",
-        "Book Now",
-        "Save Up to 30% at The Cove and a $300 resort credit",
         "Flight + Hotel: Save Up to 40% + Complimentary Daily Breakfast for Two",
         "Book your flight and hotel together through Atlantis and enjoy up to 40% savings, plus complimentary daily breakfast for two, so every morning in paradise star…",
+        "Book Now",
         "Worry Free Hurricane Guarantee"
       ],
-      "line_hashes": "cd95b1bb d1c7f69c 35fde5e9 1016c81a 1e90f156 e0705f92 4ed9c925 31baef5c",
+      "line_hashes": "cd95b1bb e0705f92 4ed9c925 1016c81a 31baef5c",
       "first_seen_at": "2026-10-29T18:59:59.192Z",
-      "changed_at": "2026-12-18T06:44:52.333Z"
+      "changed_at": "2026-12-18T14:00:18.181Z"
     },
     "atlantis-cyber-sale": {
       "url": "https://www.atlantisbahamas.com/offers/cyber-sale",
@@ -528,7 +525,7 @@
       "status": "error",
       "reason": "HTTP 404",
       "since": "2026-12-18T00:47:20.108Z",
-      "errors": 2
+      "errors": 3
     },
     "great-wolf-early-black-friday-sale": {
       "headline": "Find The Best Deals For Your Pack in Poconos, PA",
@@ -572,7 +569,7 @@
       "status": "error",
       "reason": "HTTP 404",
       "since": "2026-12-18T00:47:22.053Z",
-      "errors": 2
+      "errors": 3
     },
     "beaches-turks-caicos-specials": {
       "url": "https://www.beaches.com/resorts/turks-caicos/specials/",

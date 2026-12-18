@@ -1,4 +1,41 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": []
+  "flags": [
+    {
+      "source_id": "atlantis-fall-into-paradise",
+      "operator": "Atlantis Paradise Island",
+      "url": "https://www.atlantisbahamas.com/fall-into-paradise-offer",
+      "check_id": "atlantis-bahamas-fall-into-paradise",
+      "kind": "changed",
+      "detected_at": "2026-12-18T14:00:18.181Z",
+      "previous_headline": "Atlantis Bahamas Special Offers",
+      "headline": "Atlantis Bahamas Special Offers",
+      "added": [],
+      "removed": [
+        "Featured Offer",
+        "Save up to 30% + Enjoy up to $500 in Resort Credits",
+        "Save Up to 30% at The Cove and a $300 resort credit"
+      ],
+      "added_count": 0,
+      "removed_count": 3
+    },
+    {
+      "source_id": "great-wolf-november-web-sale",
+      "operator": "Great Wolf Lodge",
+      "url": "https://greatwolf.com/sandusky/deals/november-web-sale",
+      "check_id": "great-wolf-lodge-november-web-sale",
+      "kind": "unreachable",
+      "detected_at": "2026-12-18T14:00:28.144Z",
+      "reason": "HTTP 404"
+    },
+    {
+      "source_id": "great-wolf-early-black-friday-sale",
+      "operator": "Great Wolf Lodge",
+      "url": "https://www.greatwolf.com/poconos/deals/early-black-friday-sale",
+      "check_id": "great-wolf-lodge-early-black-friday-sale",
+      "kind": "unreachable",
+      "detected_at": "2026-12-18T14:00:30.145Z",
+      "reason": "HTTP 404"
+    }
+  ]
 }
