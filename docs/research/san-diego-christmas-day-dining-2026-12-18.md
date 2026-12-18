@@ -14,9 +14,9 @@ Parking at Balboa Park: the city's page (copy Dec 17) says paid parking is enfor
 Transit: MTS holiday page: Dec 25, 2026 bus on a Sunday schedule, trolley "Half-Hour Service (Modified)"; "Friends Ride Free": each fare-paying adult can bring one guest free.
 Tax: City of San Diego 7.750% (CDTFA, effective Oct 1, 2026). With tax and a 20% tip (x 1.2775): Lapper $66, Rumorosa $217, Fogo $246, Prado $281, Coasterra $319 plus its fee.
 
-Day plan: ice rink $100 from Dec 21 (its card, read Dec 15; noon-5 and 5:30-7:30 p.m. on Dec 25) + Prado $281 = about $381. Dec 24 to 26: + the Hotel del light show (free, 5-9 p.m.) + Jungle Bells $272-$292 (card, read Dec 14) = about $653 to $673 before parking.
+Dec 24 to 26 plan: Thursday the Hotel del light show (free, 5-9 p.m.); Friday Jungle Bells at the zoo $272-$292 (card, read Dec 14; open Dec 25, lights to 8 p.m.) + Prado $281; Saturday the ice rink $100 (its card, price step from Dec 21, daily to Jan 3) = about $653 to $673 before parking.
 
-Named in a tip only: Bronze Bird, 910 Broadway Circle (Axios San Diego, Dec 16, 2026: noon-8, three courses, $60 adult, $30 child, plus tax and gratuity, two hours of validated valet = $180; its own OpenTable page lists a Christmas menu without the price; 619-272-5840).
+Named in a tip only: Bronze Bird, 910 Broadway Circle (Axios San Diego, Dec 16, 2026: noon-8, three courses, $60 adult, $30 child, plus tax and gratuity, two hours of validated valet = $180, or $230 with 7.75% tax and a 20% tip; its own OpenTable page lists a Christmas menu without the price; 619-272-5840).
 
 Read, not listed: ARLO $85 (kids' menu on request, no price); The Shores $95 / $45 under 12 (Axios); Catamaran $125 / $54 ages 5-12, 4 and under free; Pendry brunch $95 / $35; Covewood $110 / $44; Hotel del $246 / $130 ages 5-12 (La Jolla Mom); Rancho Bernardo Inn $145 / $60; Westgate $85 / $45 ages 4-12 (guide). Albert's at the zoo needs zoo admission and posts no Christmas menu. Chinese restaurants: only older news lists found, no 2026 hours.
 

@@ -1738,7 +1738,7 @@
             "place": "Sheraton, 1380 Harbor Island Dr.",
             "when": "7 a.m. to noon",
             "cost": 170,
-            "note": "$57 adult, $28 child; child ages not posted. 2 hours' parking included"
+            "note": "$57 adult, $28 child, per a local guide; child ages not posted. 2 hours' parking included"
           },
           {
             "name": "Fogo de Chão (Brazilian grill)",
@@ -1766,7 +1766,7 @@
             "place": "880 Harbor Island Dr., on the bay",
             "when": "Noon to 7 p.m.",
             "cost": 250,
-            "note": "$99.95 adult, $24.95 ages 12 and under, plus a fee it doesn't state"
+            "note": "$99.95 adult, $24.95 ages 12 and under, plus a fee; amount not posted"
           }
         ],
         "tips": [
@@ -1780,11 +1780,11 @@
           },
           {
             "label": "Free parking that day",
-            "text": "Balboa Park's city lots, usually $10 or more, are free on Christmas Day. The zoo's own lot is separate: $16 a car."
+            "text": "Balboa Park's paid city lots are free on Christmas Day. The zoo's own lot is separate: $16 a car."
           },
           {
             "label": "Dec 24 to 26 for 4",
-            "text": "the free Hotel del light show Thursday, the Liberty Station ice rink and The Prado Friday (≈ $381), then the zoo lights Saturday: ≈ $653 to $673 with tax and tip on that meal, before hotel, other meals and parking."
+            "text": "the free Hotel del light show Thursday, the zoo and The Prado Friday, the Liberty Station ice rink Saturday: ≈ $653 to $673 with tax and tip on that meal, before hotel, other meals and parking."
           },
           {
             "label": "Getting there",
@@ -1792,7 +1792,7 @@
           },
           {
             "label": "Also open",
-            "text": "Bronze Bird, downtown, noon to 8 p.m.: three courses, $60 adult and $30 child, ≈ $180 for 4, per Axios San Diego. Call 619‑272‑5840."
+            "text": "Bronze Bird, downtown, noon to 8 p.m.: three courses, $60 adult and $30 child, per Axios San Diego. For 4, ≈ $180 before tax and tip, ≈ $230 with. Call 619‑272‑5840."
           },
           {
             "label": "Other phones",
@@ -1817,11 +1817,11 @@
             "url": "https://www.opentable.com/r/rumorosa-san-diego-1"
           },
           {
-            "label": "Axova Eats (which Rumorosa price is the child's)",
+            "label": "Axova Eats (Rumorosa adult and child prices; copy from Dec 17)",
             "url": "https://axovaeats.com/san-diego/restaurants-open-christmas-day-san-diego"
           },
           {
-            "label": "Fogo de Chão hours",
+            "label": "Fogo de Chão hours (copy from Dec 17)",
             "url": "https://fogodechao.com/location/san-diego/"
           },
           {
@@ -1841,7 +1841,7 @@
             "url": "https://www.axios.com/local/san-diego/2026/12/16/san-diego-christmas-eve-day-restaurants-takeout-2026"
           },
           {
-            "label": "City of San Diego (Balboa Park parking)",
+            "label": "City of San Diego (Balboa Park parking; copy from Dec 17)",
             "url": "https://www.sandiego.gov/parking/balboapark"
           },
           {

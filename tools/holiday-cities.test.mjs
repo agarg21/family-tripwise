@@ -1757,7 +1757,7 @@ test("San Diego Christmas Day dinner (read Dec 18): five places add up for 4, ta
   const all = (x) => Math.round(x * 1.2775); // 7.75% San Diego sales tax + 20% tip
   const day = all(219.8) + card("rady-ice-rink").cost_steps[0].cost_low;
   const tips = city.christmas_dinner.tips.map((t) => t.text).join(" ");
-  for (const x of [all(52), all(170), all(192.5), all(219.8), all(249.8), day, 2 * 60 + 2 * 30]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
+  for (const x of [all(52), all(170), all(192.5), all(219.8), all(249.8), 2 * 60 + 2 * 30, all(180)]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
   assert.ok(tips.includes(`≈ $${day + card("jungle-bells").cost_low} to $${day + card("jungle-bells").cost_high}`));
   assert.equal(card("del-lightshow").free, true);
   assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$52 \(burgers, shared pizza\) to \$250 for 4/);
