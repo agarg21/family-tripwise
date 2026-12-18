@@ -8232,11 +8232,11 @@
           },
           {
             "label": "A full Christmas Day",
-            "text": "skate at 1 p.m. (≈ $76 for 4 with skates), then the buffet: ≈ $270 for 4, with surcharge, tax and tip. The free National Christmas Tree is a separate trip downtown; confirm its hours."
+            "text": "skate at 1 p.m. (≈ $76 for 4 with skates), then the buffet: ≈ $270 for 4 with surcharge, tax and tip, our estimate. The free National Christmas Tree is a separate trip downtown; confirm its hours."
           },
           {
             "label": "With two kids 6 and under",
-            "text": "the Fishers & Bakers buffet drops to ≈ $156 and Fogo de Chão to ≈ $211, all in."
+            "text": "the Fishers & Bakers buffet drops to ≈ $156 and Fogo de Chão to ≈ $211 with tax, tip and any surcharge."
           },
           {
             "label": "Call ahead",
@@ -8263,7 +8263,7 @@
             "url": "https://www.wearefoundingfarmers.com/wp-content/uploads/2020/02/FFDC-LunchDinner_12.10.26_F.pdf"
           },
           {
-            "label": "Fishers & Bakers (its FAQ says the surcharge can be removed on request)",
+            "label": "Fishers & Bakers (its FAQ says the surcharge can be removed on request, and shows another phone number)",
             "url": "https://www.wearefoundingfarmers.com/location/founding-farmers-fishers-bakers/"
           },
           {
@@ -8310,9 +8310,10 @@
         "tax_rate": 0.1,
         "tip_rate": 0.2,
         "fee_note": "The three Founding Farmers places add a 5% surcharge, counted here",
-        "more_label": "A three-day plan with costs, and three more places",
+        "more_label": "Three-day plan, ≈ $310 for 4, and three more places",
         "sources_note": "from the restaurants' own pages, two local guides and the DC tax office; one phone number comes from OpenTable",
-        "lead_all_in": true
+        "lead_all_in": true,
+        "own_bullet": true
       }
     },
     "new-york-city": {
@@ -14873,7 +14874,7 @@
         "until": "2026-12-25",
         "read": "2026-12-18",
         "party": "2 adults + kids 4 and 8",
-        "low_note": "burgers, regular menu",
+        "low_note": "burgers, September menu",
         "high_note": "hotel brunch",
         "items": [
           {
@@ -14947,7 +14948,7 @@
           },
           {
             "label": "With two kids 6 and under",
-            "text": "both eat free at Fogo, so it drops to ≈ $191 with tax and tip."
+            "text": "both eat free at Fogo, so it drops to ≈ $191 with tax and tip. On a budget, Alcove has a kids' menu."
           },
           {
             "label": "Don't plan on skating",
@@ -15029,9 +15030,10 @@
         "tax_rate": 0.07,
         "tip_rate": 0.2,
         "fee_note": "Alcove adds a 4% kitchen fee, counted here; the hotel's price already includes tax and tip",
-        "more_label": "A three-day plan with costs, and one more restaurant",
-        "sources_note": "from the restaurants' own pages, OpenTable, two local guides and the state tax page",
-        "lead_all_in": true
+        "more_label": "Three-day plan, ≈ $391 for 4, and one more place",
+        "sources_note": "from the restaurants' own pages, OpenTable, two local guides, the MBTA and the state tax page",
+        "lead_all_in": true,
+        "own_bullet": true
       }
     },
     "las-vegas": {
@@ -16218,7 +16220,7 @@
         "until": "2026-12-25",
         "read": "2026-12-18",
         "party": "2 adults + kids 4 and 8",
-        "low_note": "casino café, a local guide's menu price",
+        "low_note": "casino café, per a local guide",
         "items": [
           {
             "name": "Coronado Cafe dinner",
@@ -16362,9 +16364,11 @@
         ],
         "tax_rate": 0.08375,
         "tip_rate": 0.2,
-        "more_label": "A three-day plan with costs, and one more buffet",
+        "more_label": "Three-day plan, ≈ $223 for 4, and one more buffet",
         "sources_note": "from the restaurants' and casinos' own pages, two local guides and the state tax table",
-        "lead_all_in": true
+        "lead_all_in": true,
+        "own_bullet": true,
+        "count_label": "4 places to eat, plus 1 to call first"
       }
     }
   }

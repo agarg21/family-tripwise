@@ -1746,7 +1746,7 @@ test("DC Christmas Day dinner (read Dec 18): five places add up for 4, tax, surc
   assert.equal([...dc.matchAll(/with tax, tip and fee/g)].length, 3);
   assert.match(dc, /20% tip\. The three Founding Farmers places add a 5% surcharge, counted here\./);
   for (const x of [Math.round(143 * full), Math.round(2 * 57.5 * full), Math.round(2 * 81 * 1.3), 2 * 51 + 2 * 25, card("washington-harbour-rink").cost_low, day, day + card("zoolights").cost_low]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
-  assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$98 \(burgers, regular menu\) to \$302 for 4, estimate with tax and tip/);
+  assert.match(page("2026-12-18"), /5 places to eat<\/a> on Christmas Day:<\/strong> ≈&nbsp;\$98 \(burgers, regular menu\) to \$302 for 4, estimate with tax and tip/);
   assert.match(page("2026-12-25"), /5 places to eat[^]*id="christmas-dinner"/);
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });
@@ -1763,12 +1763,13 @@ test("Boston Christmas Day dinner (read Dec 18): five places add up for 4, tax, 
   assert.deepEqual(bills, [76 * (1.04 * 1.07 + 0.2), 187.5 * 1.27, 219 * 1.27, 300 * 1.27, 550].map(Math.round)); // Alcove's 4% kitchen fee, taxed; the hotel includes tax and tip
   const bos = dinnerRows(page("2026-12-18"), [76, 187.5, 219, 300, 550], 0.07, bills);
   assert.match(bos, /≈ \$550<\/span><small class="holiday-nowrap"><strong>tax and tip included<\/strong><\/small><small>/);
+  assert.deepEqual([...bos.matchAll(/<strong>(with tax and tip|with tax, tip and fee|tax and tip included)<\/strong>/g)].map((m) => m[1]), ["with tax, tip and fee", "with tax and tip", "with tax and tip", "with tax and tip", "tax and tip included"]);
   const { fee_note, ...noNote } = city.christmas_dinner;
   assert.match(validateChristmasDinner({ ...city, christmas_dinner: noNote }).join("\n"), /needs lead_all_in and a fee_note/);
   assert.match(validateChristmasDinner({ ...city, christmas_dinner: { ...noNote, fee_note, items: [{ ...noNote.items[4], fee_rate: 0.04 }] } }).join("\n"), /never on a row that includes/);
   for (const x of [fogo, Math.round(2 * 75 * 1.27), fogo + card("edaville").cost_low]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
   assert.equal(card("enchanted-village").free, true);
-  assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$100 \(burgers, regular menu\) to \$550 for 4 \(hotel brunch\); estimates with tax and tip<[^]*Alcove adds a 4% kitchen fee, counted here; the hotel&#39;s price already includes tax and tip\./);
+  assert.match(page("2026-12-18"), /<\/li><li><strong><a href="#christmas-dinner">5 places to eat<\/a> on Christmas Day:<\/strong> ≈&nbsp;\$100 \(burgers, September menu\) to \$550 for 4 \(hotel brunch\); estimates with tax and tip<[^]*Alcove adds a 4% kitchen fee, counted here; the hotel&#39;s price already includes tax and tip\./);
   assert.match(page("2026-12-25"), /5 places to eat[^]*id="christmas-dinner"/);
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });
@@ -1790,8 +1791,8 @@ test("Las Vegas Christmas Day dinner (read Dec 18): five places add up for 4, ta
   const d = city.christmas_dinner;
   assert.match(validateChristmasDinner({ ...city, christmas_dinner: { ...d, tip_rate: undefined, more_label: "", items: [{ ...d.items[0], phone: "796-7111" }] } }).join("\n"), /phone needs 10 digits[^]*go together[^]*more_label/);
   assert.equal(card("bellagio-conservatory").free, true);
-  assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$102 \(casino café, a local guide&#39;s menu price\) to \$359 for 4, estimate with tax and tip/);
-  assert.match(page("2026-12-25"), /5 places to eat[^]*id="christmas-dinner"/);
+  assert.match(page("2026-12-18"), /4 places to eat, plus 1 to call first<\/a> on Christmas Day:<\/strong> ≈&nbsp;\$102 \(casino café, per a local guide\) to \$359 for 4, estimate with tax and tip/);
+  assert.match(page("2026-12-25"), /4 places to eat, plus 1[^]*id="christmas-dinner"/);
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });
 
