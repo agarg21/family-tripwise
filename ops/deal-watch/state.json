@@ -382,18 +382,21 @@
       "source_sig": "2aa6730b6f942847",
       "status": "ok",
       "headline": "Atlantis Bahamas Special Offers",
-      "signal_hash": "5e8ff815bbd45595c04bf3d2196b6599",
-      "set_hash": "972a161326c6115ee7e87ac0443fd48b",
+      "signal_hash": "9bdb52d69319d08580e57cef0761f3b8",
+      "set_hash": "e9a9671706459f321a7a578f13cc03a8",
       "signal": [
         "Curated stays with exclusive savings",
         "Flight + Hotel: Save Up to 40% + Complimentary Daily Breakfast for Two",
         "Book your flight and hotel together through Atlantis and enjoy up to 40% savings, plus complimentary daily breakfast for two, so every morning in paradise star…",
         "Book Now",
+        "Save Up to 30% on 2027 Getaways",
+        "Start your vacation countdown now and enjoy exclusive savings of up to 30% off.",
+        "Those on the front lines including military, teachers, and nurses receive special savings when verified with",
         "Worry Free Hurricane Guarantee"
       ],
-      "line_hashes": "cd95b1bb e0705f92 4ed9c925 1016c81a 31baef5c",
+      "line_hashes": "cd95b1bb e0705f92 4ed9c925 1016c81a 09fe2f8f 9ccb4563 0db6cf42 31baef5c",
       "first_seen_at": "2026-10-29T18:59:59.192Z",
-      "changed_at": "2026-12-18T14:00:18.181Z"
+      "changed_at": "2026-12-18T22:53:21.317Z"
     },
     "atlantis-cyber-sale": {
       "url": "https://www.atlantisbahamas.com/offers/cyber-sale",
