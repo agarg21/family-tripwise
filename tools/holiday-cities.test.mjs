@@ -1423,7 +1423,7 @@ test("Boston Dec 14-15 reads: free and priced outings, Christmas days by day, pa
   // Free-text lines never name an outing after its card has gone.
   for (const d of ["2026-12-28", "2027-01-04", "2027-01-15"]) assert.doesNotMatch(page(d), /Edaville|Snowport/, d);
   for (const d of ["2027-01-04", "2027-01-15"]) assert.doesNotMatch(page(d), /Enchanted Village|La Salette/, d);
-  assert.doesNotMatch(page("2026-12-20"), /is sold out|are sold out|Dec 1[89]\b|selling out/);
+  assert.doesNotMatch(page("2026-12-20").replace("Read Dec 18: ", ""), /is sold out|are sold out|Dec 1[89]\b|selling out/); // the dinner section's own check date is not an event date
   for (const d of ["2026-12-26", "2026-12-27"]) assert.doesNotMatch(page(d), /Christmas Eve|Christmas Day|Dec 2[0-5]\b/, d);
   assert.doesNotMatch(card("holiday-pops-kids", "2026-12-21"), /Dec 19|Dec 20/);
   for (const id of ["edaville", "sowa-market", "snowport"]) assert.equal(card(id, "2026-12-28"), "", id);
@@ -1729,6 +1729,21 @@ test("DC Christmas Day dinner (read Dec 18): five places add up for 4, tax, surc
   const tips = city.christmas_dinner.tips.map((t) => t.text).join(" ");
   for (const x of [Math.round(143 * full), Math.round(4 * 17.99 * full), Math.round(202.5 * 1.3), Math.round(232 * 1.3), 2 * 57.5, 2 * 81, 2 * 51 + 2 * 25, card("washington-harbour-rink").cost_low, day, day + card("zoolights").cost_low]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
   assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$72 \(regular menu\) to \$232 for 4/);
+  assert.match(page("2026-12-25"), /5 places to eat[^]*id="christmas-dinner"/);
+  assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
+});
+
+test("Boston Christmas Day dinner (read Dec 18): five places add up for 4, tax, fee and tip sums hold, leaves after Dec 25", () => {
+  const city = data.cities.boston;
+  const page = (day) => holidayCityPage("boston", data, day);
+  assert.deepEqual(validateChristmasDinner(city), []);
+  assert.deepEqual(city.christmas_dinner.items.map((it) => it.cost), [2 * 25 + 12 + 14, Math.round(2 * 75 + 75 / 2), 2 * 98 + 10 + 13, 4 * 75, 2 * 235 + 80]);
+  const card = (id) => city.events.find((ev) => ev.id === id);
+  const fogo = Math.round(187.5 * 1.27); // 7% Massachusetts meals tax + 20% tip
+  const tips = city.christmas_dinner.tips.map((t) => t.text).join(" ");
+  for (const x of [fogo, Math.round(219 * 1.27), Math.round(300 * 1.27), Math.round(76 * (1.04 * 1.07 + 0.2)), fogo + card("edaville").cost_low]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
+  assert.equal(card("enchanted-village").free, true);
+  assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$76 \(regular menu\) to \$550 for 4/);
   assert.match(page("2026-12-25"), /5 places to eat[^]*id="christmas-dinner"/);
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });

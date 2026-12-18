@@ -13292,7 +13292,8 @@
           "label": "Open Christmas Day",
           "note": "free, lights 5 to 9 p.m. in Attleboro, outside Boston",
           "from": "2026-12-25",
-          "until": "2026-12-25"
+          "until": "2026-12-25",
+          "days_link": true
         },
         {
           "id": "enchanted-village",
@@ -14462,6 +14463,158 @@
           {
             "label": "Boston Children's Museum event page (read Dec 11)",
             "url": "https://bostonchildrensmuseum.org/events/happy-noon-year-4/"
+          }
+        ]
+      },
+      "christmas_dinner": {
+        "until": "2026-12-25",
+        "read": "2026-12-18",
+        "party": "2 adults + kids 4 and 8",
+        "low_note": "regular menu",
+        "items": [
+          {
+            "name": "Alcove",
+            "url": "https://alcoveboston.com/menus/",
+            "place": "50 Lovejoy Wharf, by the West End",
+            "when": "Noon to 8 p.m.",
+            "cost": 76,
+            "kids": [
+              12,
+              14
+            ],
+            "note": "$25 burger per adult; kids' mac and cheese $12, chicken fingers with fries $14. From its September menu; ask about a holiday menu"
+          },
+          {
+            "name": "Fogo de Chão (Brazilian grill)",
+            "url": "https://fogodechao.com/location/boston/",
+            "place": "200 Dartmouth St., Back Bay",
+            "when": "11 a.m. to 8:30 p.m.",
+            "cost": 188,
+            "kids": [
+              0,
+              37.5
+            ],
+            "note": "$75 adult, dinner price all day. Ages 6 and under free; 7 to 12 half price, $37.50"
+          },
+          {
+            "name": "Eastern Standard",
+            "url": "https://www.opentable.com/r/eastern-standard-boston-1",
+            "place": "775 Beacon St., Fenway",
+            "when": "Noon to 8 p.m., per a local guide",
+            "cost": 219,
+            "kids": [
+              10,
+              13
+            ],
+            "note": "$98 three courses per adult; kids' menu: noodles $10, burger and fries $13"
+          },
+          {
+            "name": "Batifol buffet",
+            "url": "https://www.batifolcambridge.com/christmas-day",
+            "place": "291 Third St., Kendall Square, Cambridge",
+            "when": "10 a.m. to 8 p.m.",
+            "cost": 300,
+            "note": "$75 each if all 4 pay full price. No child price posted, so ask"
+          },
+          {
+            "name": "Boston Harbor Hotel brunch",
+            "url": "https://www.opentable.com/r/boston-harbor-hotel-holiday-brunches-boston",
+            "place": "70 Rowes Wharf, waterfront",
+            "when": "Seatings 11 a.m., 1 and 3 p.m.; confirm, its page lists two sets of times",
+            "cost": 550,
+            "kids": [
+              0,
+              80
+            ],
+            "note": "$235 adult, $80 ages 5 to 12, under 5 free. Tax and tip are included in this one"
+          }
+        ],
+        "tips": [
+          {
+            "label": "Our pick for ages 4 and 8",
+            "text": "Fogo de Chão. The 4-year-old eats free, and it's in Back Bay, like the free Commonwealth Avenue lights. Call 617‑585‑6300; we haven't checked for open tables."
+          },
+          {
+            "label": "What you'll really pay",
+            "text": "with 7% tax and a 20% tip, Fogo is ≈ $238, Eastern Standard ≈ $278 and Batifol ≈ $381. Alcove adds a 4% kitchen fee, so ≈ $100. Drinks are extra."
+          },
+          {
+            "label": "Don't plan on skating",
+            "text": "the Frog Pond rink on Boston Common is closed Christmas Day and closes at 5 p.m. on Dec 24, per Meet Boston. Some guides still suggest it."
+          },
+          {
+            "label": "Getting there",
+            "text": "the subway and buses run a Sunday schedule on Christmas Day."
+          },
+          {
+            "label": "Dec 24 to 26 for 4",
+            "text": "the free Enchanted Village in Avon (to 3 p.m.), then dinner at Fogo and the lights, then Edaville on Saturday: ≈ $391 with tax and tip on that meal, before hotel, other meals and transport."
+          },
+          {
+            "label": "Also open",
+            "text": "Joe's on Newbury, 11 a.m. to 9 p.m., has a kids' menu, but we couldn't read its prices. Call 617‑536‑4200."
+          },
+          {
+            "label": "Other phones",
+            "text": "Alcove 617‑248‑0050, Eastern Standard 617‑530‑1590, Batifol 617‑945‑0345, Boston Harbor Hotel 617‑856‑7744."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Alcove hours and menus",
+            "url": "https://alcoveboston.com/menus/"
+          },
+          {
+            "label": "Alcove dinner menu (Sept 8)",
+            "url": "https://alcoveboston.com/wp-content/uploads/2026/09/ALC_DINNER_9_8_26_FINAL-dragged.pdf"
+          },
+          {
+            "label": "Fogo de Chão hours",
+            "url": "https://fogodechao.com/location/boston/"
+          },
+          {
+            "label": "Fogo de Chão dinner prices",
+            "url": "https://fogodechao.com/menu-detail/?location=102&type=menu-dinner&id=4581"
+          },
+          {
+            "label": "Eastern Standard on OpenTable (copy from Dec 6)",
+            "url": "https://www.opentable.com/r/eastern-standard-boston-1"
+          },
+          {
+            "label": "Eastern Standard kids' menu",
+            "url": "https://www.easternstandardboston.com/menu/kids-menu/"
+          },
+          {
+            "label": "Boston Chefs (Eastern Standard hours; agrees on its, Batifol's and the Harbor Hotel's prices)",
+            "url": "https://www.bostonchefs.com/holiday/christmas-day-boston-restaurants/"
+          },
+          {
+            "label": "Batifol hours",
+            "url": "https://www.batifolcambridge.com/christmas-day"
+          },
+          {
+            "label": "Batifol price on OpenTable",
+            "url": "https://opentable.com/restaurant/profile/1257181/reserve?amp=&rid=1257181"
+          },
+          {
+            "label": "Boston Harbor Hotel on OpenTable (copy from Nov 22)",
+            "url": "https://www.opentable.com/r/boston-harbor-hotel-holiday-brunches-boston"
+          },
+          {
+            "label": "Joe's on Newbury",
+            "url": "https://www.joesonnewbury.com/"
+          },
+          {
+            "label": "Meet Boston (Frog Pond)",
+            "url": "https://www.meetboston.com/listing/frog-pond-ice-skating-rink/21404/"
+          },
+          {
+            "label": "MBTA holidays",
+            "url": "https://mbta.com/holidays"
+          },
+          {
+            "label": "Massachusetts meals tax",
+            "url": "https://www.mass.gov/guides/sales-tax-on-meals"
           }
         ]
       }
