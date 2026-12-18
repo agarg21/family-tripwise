@@ -1,38 +1,22 @@
 {
-  "note": "Commons searches for reel and page photos. Run by .github/workflows/commons-search.yml; results are an artifact, not committed. 12-17: San Diego and Las Vegas Christmas heroes (G16).",
+  "note": "Commons searches for reel and page photos. Run by .github/workflows/commons-search.yml; results are an artifact, not committed. 12-18: Disneyland California resident ticket page (G05).",
   "limit": 24,
   "queries": [
     {
-      "id": "x0",
-      "q": "San Diego Christmas lights"
+      "id": "d0",
+      "q": "Sleeping Beauty Castle Disneyland 2019"
     },
     {
-      "id": "x1",
-      "q": "Balboa Park December Nights"
+      "id": "d1",
+      "q": "Sleeping Beauty Castle Anaheim"
     },
     {
-      "id": "x2",
-      "q": "Hotel del Coronado Christmas"
+      "id": "d2",
+      "q": "Pixar Pier Incredicoaster"
     },
     {
-      "id": "x3",
-      "q": "San Diego Christmas tree"
-    },
-    {
-      "id": "x4",
-      "q": "Old Town San Diego Christmas"
-    },
-    {
-      "id": "x5",
-      "q": "Las Vegas Christmas tree"
-    },
-    {
-      "id": "x6",
-      "q": "Bellagio Conservatory Christmas"
-    },
-    {
-      "id": "x7",
-      "q": "Las Vegas Christmas lights"
+      "id": "d3",
+      "q": "Disneyland California Main Street castle"
     }
   ]
 }
