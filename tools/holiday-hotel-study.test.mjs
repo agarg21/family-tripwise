@@ -64,8 +64,9 @@ test("Christmas leaves on Dec 18, New Year on Dec 25, and the page falls back on
   // DC Dec 17: Pendry shows no New Year price at all, so nothing is flagged for it (Nov 22 had a far-apart pair).
   assert.doesNotMatch(ny, /Left out of[^.]*Pendry/);
   const dec25 = holidayHotelStudyPage("2026-12-25");
-  assert.ok(!/Jan 1–3|Dec 25–27/.test(text(dec25)), "no live holiday table once both have left");
-  assert.match(dec25, /<title>Holiday Hotel Prices for a Family of 4: What We Found<\/title>/);
+  assert.ok(!/Holiday weekend vs a January weekend|City by city/.test(text(dec25)), "no live holiday table once both have left");
+  assert.match(dec25, /<title>New Year Hotel Prices for a Family of 4: 10 Places Compared<\/title>/, "New Year's is still ahead on Dec 25");
+  assert.match(holidayHotelStudyPage("2027-01-04"), /<title>Holiday Hotel Prices for a Family of 4: What We Found<\/title>/);
   assert.ok(!/\$\d/.test(text(dec25)), "no dollar figure once no holiday weekend is live (past results are percentages)");
 });
 
@@ -75,8 +76,11 @@ test("the CSV lists every compared pair with party, dates and basis, and only a 
   const study = holidayHotelStudy("2026-12-03");
   assert.equal(rows.length - 1, study.reduce((n, c) => n + (c.christmas?.hotels ?? 0) + (c.newYear?.hotels ?? 0), 0));
   assert.ok(rows.some((r) => r.startsWith('"New York City","New York Marriott Marquis","Christmas weekend') && r.includes('"824","1921","+133%","2 adults, kids 5 and 8","2026-12-02"')));
-  const dec25 = holidayHotelStudyCsv("2026-12-25").trim().split("\n");
-  assert.ok(dec25.slice(1).length > 0 && dec25.slice(1).every((r) => /"past \((Christmas 2026|New Year's 2027)\), older observation"$/.test(r)), "after Dec 25 only past rows, marked past");
+  const statuses = (day) => new Set(holidayHotelStudyCsv(day).trim().split("\n").slice(1).map((r) => r.match(/"([^"]*)"$/)[1]));
+  assert.deepEqual(statuses("2026-12-18"), new Set(["live", "last seen (Christmas 2026), no longer updated"]));
+  assert.deepEqual(statuses("2026-12-27"), new Set(["last seen (Christmas 2026), no longer updated", "last seen (New Year's 2027), no longer updated"]));
+  assert.deepEqual(statuses("2027-01-03"), new Set(["past (Christmas 2026), older observation", "last seen (New Year's 2027), no longer updated"]));
+  assert.deepEqual(statuses("2027-01-04"), new Set(["past (Christmas 2026), older observation", "past (New Year's 2027), older observation"]));
   assert.ok(rows.slice(1).every((r) => r.endsWith('"live"')), "live rows marked live");
   assert.match(holidayHotelStudyPage("2026-12-03"), /href="\.\.\/downloads\/holiday-hotel-prices-family-of-4\.csv" download/);
 });
@@ -124,7 +128,8 @@ test("D67: past section appears only after a set leaves, below live content, lab
   assert.ok(m25.indexOf("What we found: New Year's 2027") < m25.indexOf("What we found: Christmas 2026"), "newest past set first");
   assert.ok(m25.indexOf("What we found: New Year") < m25.indexOf("Planning a holiday trip?"), "past summary leads the page");
   assert.ok(dec25.indexOf('id="holiday-answer"') < dec25.indexOf("hero-photo"), "lead mode: the glance sits above the photo");
-  assert.ok(m25.includes("Biggest Christmas 2026 jump (places with 3+ hotels) New York City: +128%"));
+  assert.ok(m25.includes("Biggest New Year&#39;s weekend jump (places with 3+ hotels) San Antonio: +19%"), "the weekend still ahead leads");
+  assert.ok(text(holidayHotelStudyPage("2027-01-04")).includes("Biggest Christmas 2026 jump (places with 3+ hotels) New York City: +128%"));
   assert.match(t, /Puerto Vallarta — no hotel compared/, "a place with no pair stays as a row");
 });
 
@@ -136,4 +141,24 @@ test("D67: past results stay QA-clean long after the stay dates pass", () => {
   assert.deepEqual(findExpiredOperationalNotices(html, { now: later }), []);
   for (const line of holidayHotelStudyCsv("2027-03-01").split("\n")) assert.deepEqual(findPastStaySamples(`<p>${line}</p>`, { now: later }), []);
   assert.deepEqual(pastStudySets("2027-03-01").map((p) => p.set), ["newYear", "christmas"]);
+});
+
+test("D67: until Jan 3 is over the page answers for New Year's with last-seen prices, never as past results", () => {
+  for (const day of ["2026-12-25", "2026-12-28", "2026-12-31", "2027-01-03"]) {
+    const html = holidayHotelStudyPage(day);
+    const t = text(html);
+    const top = t.slice(0, t.indexOf("What we found:"));
+    assert.match(t, /Do hotels cost more on New Year&#39;s weekend\?/, day);
+    assert.ok(!/Past results only|Past prices, not for booking|planning next year/.test(top), `${day}: calls an upcoming stay past`);
+    assert.match(top, /Last seen Dec 17, 2026 \(other places: dates in the table\); check live rates before booking/);
+    assert.match(top, /Pricier: San Antonio \+19%, New York City \+17%/);
+    assert.match(top, /Cheaper: Chicago −19%/);
+    assert.equal(/Christmas 2026 \(past\):/.test(top), day >= "2026-12-28", `${day}: Christmas is past only once Dec 27 is over`);
+    assert.match(html, /Last prices we saw, dated\./);
+    for (const city of STUDY_CITIES) assert.ok(html.includes(`href="../${city.page}"`), `${day}: no link to ${city.page}`);
+    const now = new Date(`${day}T17:00:00Z`);
+    assert.deepEqual(findPastStaySamples(html, { now }), []);
+    for (const line of holidayHotelStudyCsv(day).split("\n")) assert.deepEqual(findPastStaySamples(`<p>${line}</p>`, { now }), []);
+  }
+  assert.match(text(holidayHotelStudyPage("2027-01-04")), /Past results only/);
 });
