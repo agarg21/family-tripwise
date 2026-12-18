@@ -17,3 +17,6 @@ Sales tax 8.25%: Hard Rock page. 28% = 1.0825 + 20% tip = 1.2825.
 Read, not listed: Chama Gaucha downtown ($85 that day, start time typed "11:30 PM", child price that day unstated); Cavalier ($90/$40 ages 4-11, Express-News only); SweetFire Kitchen, La Cantera ($85/$35, 5 and under free, Express-News only); Boudro's $75, Tributary $50 and Esencia $95 (no child price); P.F. Chang's from $30 (no child price); 375 Social Kitchen $23.95 a plate in Selma (CultureMap only; its own page has no Christmas line and lists regular hours).
 
 Day plan total: Dean's $144 x 1.2825 = $184.68 + zoo ≈ $32 for 4 on Christmas Day (existing zoo card, read Dec 14-15) = ≈ $217, before parking. River Walk lights free.
+
+## Chicago leads for the same section (guides only, not read on official pages)
+Fogo de Chão River North 11-8:30 (Mommy Poppins, Dec 13); Carmine's 11-9, carminesonrush.com Christmas page; Eataly 7-11; Fireside 11-10; Tank Kitchen 11-9; Staytion, Renaissance, noon-8. Dear hotel buffets: Torali $175/$85 (12 and under), NoMI $265/$95 (ages 6-12, 5 and under free), Travelle $295/$95, The Lobby at the Peninsula $350/$110.
