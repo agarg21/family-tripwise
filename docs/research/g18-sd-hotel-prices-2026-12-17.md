@@ -1,7 +1,7 @@
 # G18 San Diego family-hotel prices: refresh (2026-12-17)
 
 Owner D39 protocol (docs/plan/hotel-price-samples.md): the same 1-night Google Hotels searches as Nov 21, re-run via DataForSEO on
-2026-12-17 ET (102 searches, USD 0.408; receipts docs/research/dataforseo-g18-sd-{a..j,retry,retry2,retry3,retry4}-2026-12-17.json). Family of 4 = 2 adults +
+2026-12-17 ET (98 searches, USD 0.392; receipts docs/research/dataforseo-g18-sd-{a..j,retry,retry2,retry3,retry4}-2026-12-17.json). Family of 4 = 2 adults +
 kids 5 and 8. USD per night, unpaid listing under the hotel's exact title; Google shows no room type, taxes or fees. Estimates, not
 quotes. Format: Fri , Sat nightly, Nov 21 -> Dec 17; "-" = no price shown (never read as sold out); "also" = another search's
 different figure.
