@@ -1793,3 +1793,18 @@ test("San Antonio Christmas Day dinner (read Dec 18): five places add up for 4, 
   assert.equal(Math.round(144 * 1.2825 + 32), 217); // Dean's with tax and tip + the zoo on Christmas Day
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });
+
+test("New York, Dec 26 to 30 (read Dec 18): Kwanzaa, the New Victory circus and the Columbus Circle show, each leaving on time", () => {
+  const n = Object.fromEntries(data.cities["new-york-city"].events.map((ev) => [ev.id, ev]));
+  const page = (day) => holidayCityPage("new-york-city", data, day).replaceAll("\u00a0", " ").replaceAll("&nbsp;", " ");
+  assert.equal(n["bcm-kwanzaa"].cost_low, 4 * 15);
+  assert.equal(n["new-victory-tilt"].cost_low, 4 * 30);
+  const plan = (day) => page(day).match(/<li><strong>Dec 26 to 30:<\/strong>[^\n]*?<\/li>/)[0];
+  for (const day of ["2026-12-18", "2026-12-26", "2026-12-30"]) assert.match(plan(day), /#bcm-kwanzaa[\s\S]*≈ \$60 for 4[\s\S]*#ny-aquarium-holiday-tides/, day);
+  assert.match(page("2026-12-19"), /Last family storytime/);
+  assert.doesNotMatch(page("2026-12-20"), /Last family storytime/);
+  assert.match(page("2026-12-18"), /<article id="new-victory-tilt"[\s\S]*?From ≈ \$120/);
+  assert.doesNotMatch(page("2026-12-31"), /kwanzaa/i);
+  assert.match(page("2027-01-03"), /id="columbus-circle-stars"/);
+  assert.doesNotMatch(page("2027-01-04"), /columbus-circle-stars|new-victory-tilt/);
+});

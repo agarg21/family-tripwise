@@ -8330,6 +8330,13 @@
       ],
       "news": [
         {
+          "from": "2026-12-18",
+          "until": "2026-12-30",
+          "name": "Kwanzaa in Brooklyn",
+          "text": "drumming, dance and crafts at Brooklyn Children's Museum, Dec 26-30, 10 a.m.-5 p.m. Admission $15 each, about $60 for 4 (museum, Dec 18).",
+          "href": "#bcm-kwanzaa"
+        },
+        {
           "from": "2026-12-16",
           "until": "2026-12-24",
           "name": "Free entry at St. John the Divine",
@@ -8666,8 +8673,8 @@
           "label": "Dec 26 to 30",
           "ids": [],
           "why": [
-            "Free: {link:grand-central-train-show|model trains at Grand Central} (no strollers in the gallery), then the {link:rockefeller-tree|Rockefeller tree}, no ticket listed.",
-            "Paid: {link:ny-aquarium-holiday-tides|the aquarium's holiday days}, {cost:ny-aquarium-holiday-tides}.",
+            "Free: {link:grand-central-train-show|model trains at Grand Central} (no strollers in the gallery), then the {link:rockefeller-tree|Rockefeller tree} or the {link:columbus-circle-stars|indoor star show}, no ticket listed for either.",
+            "Paid: {link:bcm-kwanzaa|Kwanzaa drumming, dance and crafts} at Brooklyn Children's Museum, {cost:bcm-kwanzaa}; or {link:ny-aquarium-holiday-tides|the aquarium's holiday days}, {cost:ny-aquarium-holiday-tides}.",
             {
               "text": "Sun Dec 27: the last {link:holiday-nostalgia-train|1930s subway rides}.",
               "until": "2026-12-27"
@@ -10936,6 +10943,121 @@
             {
               "label": "Time Out: tours and concerts still ticketed (read Dec 16)",
               "url": "https://www.timeout.com/newyork/news/north-americas-largest-gothic-cathedral-is-opening-its-doors-in-nyc-for-free-this-christmas-season-121626"
+            }
+          ]
+        },
+        {
+          "id": "bcm-kwanzaa",
+          "name": "Kwanzaa at Brooklyn Children's Museum",
+          "place": "Brooklyn Children's Museum, 145 Brooklyn Ave, Crown Heights, Brooklyn",
+          "dates": "Sat Dec 26 to Wed Dec 30, 2026, 10 a.m. to 5 p.m. each day, Monday and Tuesday included, per the museum.",
+          "table_when": "Dec 26-30, 10 a.m.-5 p.m.",
+          "answer_when": "Dec 26 to 30",
+          "start_on": "2026-12-26",
+          "end_on": "2026-12-30",
+          "cost_low": 60,
+          "cost_high": 60,
+          "cost_basis": "4 museum tickets at $15; no child price posted",
+          "table_cost_note": "$15 each, kids too",
+          "cost_priced": "Museum admission is $15 a person, per the museum. Its Kwanzaa page shows no price; Mommy Poppins, a local guide, lists the same $15 for ages 1 and up.",
+          "cost_note": "There is a separate ticket for each date, and the museum suggests buying online ahead. Its free Thursday hours don't fall on these days.",
+          "kids": [
+            "Storytelling show, A Kwanzaa Tale, at 10:45 a.m.",
+            "Dance at noon and 3:30 p.m.; drumming at 12:45 and 4 p.m.",
+            "Scavenger hunt all day; jewelry making 10:15 a.m. to 12:15 p.m. and 1:30 to 5 p.m.",
+            "The museum says it serves ages 6 months to 10 years"
+          ],
+          "extra": "Travel and food. An artisan market runs Sat Dec 26 and Sun Dec 27 only.",
+          "watch": "The page doesn't say whether any day is sold out. Stroller parking is limited, there is an elevator, and there's no parking lot. Subway: 3 to Kingston Av, or A or C to Nostrand Av.",
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "Brooklyn Children's Museum: Celebrate Kwanzaa",
+              "url": "https://www.brooklynkids.org/programs/kwanzaa/"
+            },
+            {
+              "label": "Brooklyn Children's Museum: hours and admission",
+              "url": "https://www.brooklynkids.org/visit/"
+            },
+            {
+              "label": "Brooklyn Children's Museum: know before you go",
+              "url": "https://www.brooklynkids.org/faq/"
+            },
+            {
+              "label": "NYC Tourism: 2026 dates",
+              "url": "https://www.nyctourism.com/events/kwanzaa-at-brooklyn-childrens-museum/"
+            },
+            {
+              "label": "Mommy Poppins holiday-break list, updated Dec 16 (third party)",
+              "url": "https://mommypoppins.com/kids/things-to-do-over-holiday-break-with-nyc-kids-2012"
+            }
+          ]
+        },
+        {
+          "id": "new-victory-tilt",
+          "name": "Tilt! An '80s Circus Thrill Ride",
+          "place": "New Victory Theater, 209 W 42nd St, Times Square, Manhattan",
+          "dates": "Now to Sun Jan 3, 2027, per the theater. Its show page lists no day-by-day times, so pick your date on the ticket calendar.",
+          "table_when": "Now to Jan 3, show days vary",
+          "answer_when": "now to Jan 3",
+          "start_on": "2026-12-05",
+          "end_on": "2027-01-03",
+          "cost_low": 120,
+          "cost_high": 120,
+          "cost_from": true,
+          "cost_basis": "4 tickets at the $30 starting price; your date or seats may cost more",
+          "table_cost_note": "starting price, fees included",
+          "cost_priced": "Tickets start at $30 each, service fees included, per the theater. Your date or seats may cost more.",
+          "cost_note": "No child price is posted.",
+          "kids": [
+            "Circus acts with an '80s theme, by Cirque Mechanics; the theater recommends ages 5 and up",
+            "90 minutes with one intermission",
+            "Stroller parking, plus booster seats at orchestra level"
+          ],
+          "extra": "Travel and food.",
+          "watch": "We found no Christmas Eve or Christmas Day times, so check the calendar before planning on either.",
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "New Victory Theater: Tilt!",
+              "url": "https://www.newvictory.org/events/2627-live-performance-tilt-an-80s-circus-thrill-ride"
+            },
+            {
+              "label": "New Victory Theater: plan your visit",
+              "url": "https://www.newvictory.org/visit/plan-your-visit"
+            }
+          ]
+        },
+        {
+          "id": "columbus-circle-stars",
+          "name": "Holiday Under the Stars light show, Columbus Circle",
+          "place": "The Shops at Columbus Circle, 10 Columbus Circle, Manhattan (Great Room, ground floor)",
+          "dates": "Nightly to Jan 3, 2027: light shows every 30 minutes from 5 p.m. to midnight, per the mall. No Christmas hours are posted.",
+          "table_when": "Nightly to Jan 3, every 30 min from 5 p.m.",
+          "answer_when": "nightly to Jan 3",
+          "start_on": "2026-11-09",
+          "end_on": "2027-01-03",
+          "cost_label": "No ticket listed",
+          "cost_note": "The mall's page lists no ticket or booking for the light show.",
+          "kids": [
+            "Indoors, and the first show is at 5 p.m., so it suits a cold evening or an early bedtime",
+            "The mall calls them choreographed light shows; a local events site counts 44 lit stars",
+            {
+              "text": "Last family storytime: Sat Dec 19, 10 to 10:45 a.m., 2nd floor stage (the page gives no price)",
+              "until": "2026-12-19"
+            }
+          ],
+          "extra": "Travel and food.",
+          "watch": "Most shops close at 8 p.m. (7 p.m. Sundays), though the shows run later. No stroller or crowd notes are posted.",
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "The Shops at Columbus Circle: Holiday Under the Stars 2026",
+              "url": "https://www.theshopsatcolumbuscircle.com/stories/holiday-under-the-stars-2026/"
+            },
+            {
+              "label": "NYC for Free listing (third party)",
+              "url": "https://www.nycforfree.co/events/holiday-under-the-stars-columbus-circle-2026"
             }
           ]
         }
