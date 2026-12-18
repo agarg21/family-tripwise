@@ -54,7 +54,8 @@
    "dataforseo-san-diego-room-setups-prices-a-2026-11-29.json",
    "dataforseo-san-diego-room-setups-prices-b-2026-11-29.json"
   ],
-  "fill_from_shared": true
+  "fill_from_shared": true,
+  "price_method_note": "When a hotel's own search showed no price or came back empty, we used its price from another search for the same night and family. That gave us the Loews Friday price, both Paradise Point nights and the missing Carlsbad Seapointe night."
  },
  "read_on": "2026-11-29",
  "latest_read_on": "2026-12-15",
@@ -459,7 +460,7 @@
     "breakfast"
    ],
    "room": "Themed rooms (NINJAGO, LEGO Friends, Adventure, DUPLO, Pirate)",
-   "catch": "Bed types are not listed in the text we read; ask before booking. No current Google price for 4 at the LEGOLAND Hotel.",
+   "catch": "Bed types are not listed in the text we read; ask before booking.",
    "source": {
     "kind": "official",
     "label": "LEGOLAND Hotel room types page",
@@ -473,7 +474,8 @@
    "notes": {
     "sleeps5": "Rooms sleep up to 5, some suites up to 7",
     "breakfast": "Hot breakfast buffet"
-   }
+   },
+   "no_price_note": "Check live rate: no Google price for 4 at the LEGOLAND Hotel. Castle Hotel prices are in our San Diego hotel list."
   },
   {
    "size": "Not stated",
@@ -494,7 +496,7 @@
     "breakfast",
     "connecting"
    ],
-   "room": "1-bedroom suite with 2 queens, or a studio with 2 queens",
+   "room": "Suite (types not listed in the text we read)",
    "catch": "Self-parking is \"$27.00 per day\" (hotel). Beds appear only in photo captions; ask.",
    "source": {
     "kind": "official",
@@ -642,7 +644,7 @@
    "setups": [
     "kitchen"
    ],
-   "room": "1-bedroom suite with 2 queens, or a studio with 2 queens",
+   "room": "Suite (types not listed in the text we read)",
    "catch": "Breakfast is not stated on the rooms page; ask. No current Google price for 4.",
    "source": {
     "kind": "official",

@@ -160,3 +160,12 @@ test("San Diego: the rooms page and the hotel page show the same price for a hot
   const villa = sd.hotels.find((h) => h.id === "hotel-del-beach-village");
   assert.equal(roomSetupPrice(sd, villa, "2026-12-18"), null, "a property-wide price is never shown for a villa");
 });
+
+test("San Diego: Homewood Bayside's room types are not copied to other hotels, and the method says shared searches fill gaps", () => {
+  const sd = loadRoomSetups("san-diego-room-setups.json");
+  assert.deepEqual(sd.hotels.filter((h) => /1-bedroom suite with 2 queens, or a studio/.test(h.room)).map((h) => h.id), ["homewood-bayside"]);
+  const html = roomSetupsPage(sd, "2026-12-18");
+  assert.match(html, /we used its price from another search for the same night and family/);
+  assert.match(html, /no Google price for 4 at the LEGOLAND Hotel\. Castle Hotel prices are in our San Diego hotel list/);
+  assert.doesNotMatch(html, /left blank rather than filled/);
+});
