@@ -6229,6 +6229,137 @@
             "url": "https://www.thedoseum.org/hours-directions"
           }
         ]
+      },
+      "christmas_dinner": {
+        "until": "2026-12-25",
+        "read": "2026-12-18",
+        "party": "2 adults + kids 4 and 8",
+        "items": [
+          {
+            "name": "Rainforest Cafe dinner",
+            "url": "https://www.rainforestcafe.com/event/holiday-dinner/",
+            "place": "110 E. Crockett St., downtown",
+            "when": "Hours not posted; call 210‑277‑6300",
+            "cost": 100,
+            "note": "$29.99 adult, $19.99 kid. Set ham dinner with apple pie; reservations required"
+          },
+          {
+            "name": "Dean's brunch buffet",
+            "url": "https://www.deanssteakandseafood.com/events",
+            "place": "Steakhouse at 431 S. Alamo St., downtown",
+            "when": "7 a.m. to 3 p.m.",
+            "cost": 144,
+            "note": "$55 adult, $17 child. Child age limit not posted"
+          },
+          {
+            "name": "Fogo de Chão (Brazilian grill)",
+            "url": "https://fogodechao.com/location/san-antonio-riverwalk/",
+            "place": "849 E. Commerce St., River Walk",
+            "when": "11 a.m. to 8:30 p.m.",
+            "cost": 168,
+            "kids": [
+              0,
+              33.5
+            ],
+            "note": "$67 adult dinner price. Ages 6 and under free; 7 to 12 half price, $33.50"
+          },
+          {
+            "name": "Springhouse Cafe buffet",
+            "url": "https://sanantonio.culturemap.com/news/restaurants-bars/where-to-eat-christmas-day/",
+            "place": "Hyatt Regency Hill Country Resort, outside downtown",
+            "when": "10 a.m. to 4 p.m.",
+            "cost": 205,
+            "kids": [
+              0,
+              35
+            ],
+            "note": "$85 adult, $35 ages 6 to 12, younger kids free, per two local news guides"
+          },
+          {
+            "name": "Menger Hotel brunch",
+            "url": "https://www.mengerhotel.com/events/christmas-brunch-at-the-colonial-room/",
+            "place": "204 Alamo Plaza, downtown",
+            "when": "Seatings 11:30 a.m. and 2 p.m.",
+            "cost": 210,
+            "note": "$75 adult, $30 ages 5 to 11. No price posted for under 5, so we count $30"
+          }
+        ],
+        "tips": [
+          {
+            "label": "Our pick for ages 4 and 8",
+            "text": "Dean's. It posts its hours, takes online bookings, and its buffet includes turkey, mac and cheese, and pie."
+          },
+          {
+            "label": "Lowest cost",
+            "text": "Rainforest Cafe. Call for the time before you plan around it."
+          },
+          {
+            "label": "With two kids 6 and under",
+            "text": "Fogo de Chão is ≈ $134 for 4. They eat free when an adult buys the full meal."
+          },
+          {
+            "label": "Watch the kids' price at Hard Rock Cafe",
+            "text": "its $25 price stops at age 3, so this family pays $65 each, ≈ $260 for 4. That is the early price, to Dec 22. The buffet runs noon to 8 p.m., with face painting, and tickets are final sale."
+          },
+          {
+            "label": "What you'll really pay",
+            "text": "add about 28% for 8.25% sales tax and a 20% tip. Dean's ≈ $144 becomes ≈ $185, the Menger's ≈ $210 becomes ≈ $269. Dean's valet parking is $20 plus tax."
+          },
+          {
+            "label": "Book this week",
+            "text": "we haven't checked for open tables. Rainforest's and Dean's pages show no year, though December 2026 guides list the same prices (for Rainforest, at its Galveston restaurant). The Menger's brunch line is 210‑293‑3417."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Rainforest Cafe holiday dinner",
+            "url": "https://www.rainforestcafe.com/event/holiday-dinner/"
+          },
+          {
+            "label": "Rainforest Cafe FAQ",
+            "url": "https://www.rainforestcafe.com/faqs"
+          },
+          {
+            "label": "Dean's events",
+            "url": "https://www.deanssteakandseafood.com/events"
+          },
+          {
+            "label": "Dean's parking",
+            "url": "https://www.deanssteakandseafood.com/faq"
+          },
+          {
+            "label": "Fogo de Chão hours",
+            "url": "https://fogodechao.com/location/san-antonio-riverwalk/"
+          },
+          {
+            "label": "Fogo de Chão dinner prices",
+            "url": "https://fogodechao.com/menu-detail/?location=96&type=menu-dinner&id=4539"
+          },
+          {
+            "label": "Fogo de Chão holidays",
+            "url": "https://fogodechao.com/holidays-with-fogo/"
+          },
+          {
+            "label": "Menger Hotel",
+            "url": "https://www.mengerhotel.com/events/christmas-brunch-at-the-colonial-room/"
+          },
+          {
+            "label": "Hard Rock Cafe",
+            "url": "https://cafe.hardrock.com/san-antonio/event-calendar.aspx?date=12%2F25%2F2026&amp=&display=event&amp=&eventid=2603728"
+          },
+          {
+            "label": "Mommy Poppins Houston (Rainforest, Dec 13)",
+            "url": "https://mommypoppins.com/houston-kids/christmashanukkah/restaurants-open-on-christmas-day-in-houston"
+          },
+          {
+            "label": "CultureMap (Dec 17)",
+            "url": "https://sanantonio.culturemap.com/news/restaurants-bars/where-to-eat-christmas-day/"
+          },
+          {
+            "label": "Express-News via Yahoo (Dec 10)",
+            "url": "https://www.yahoo.com/lifestyle/food-drink/articles/san-antonio-restaurants-serving-holiday-154744714.html"
+          }
+        ]
       }
     },
     "washington-dc": {

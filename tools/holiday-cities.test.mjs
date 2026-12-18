@@ -151,7 +151,9 @@ test("San Antonio: family ranges follow their published prices and stale reads h
   assert.match(on("2026-12-26"), /Check live<small><b class="holiday-outside">from \$18<\/b> a ticket, per a news report/);
   assert.doesNotMatch(on("2026-12-27"), /\$18\b/);
   assert.match(on("2026-12-19"), /\$42 lowest seat/);
-  assert.doesNotMatch(on("2026-12-20"), /\$42 lowest seat|\$168/);
+  // The Christmas Day dinner section has its own $168 row (Fogo de Chão); everywhere else the old show price must be gone.
+  const noDinner = (html) => html.replace(/<section class="container page-section" aria-labelledby="christmas-dinner">[^]*?<\/section>/, "");
+  assert.doesNotMatch(noDinner(on("2026-12-20")), /\$42 lowest seat|\$168/);
   assert.doesNotMatch(on("2026-12-26"), /Christmas Day|Christmas Eve/);
   assert.doesNotMatch(on("2027-01-02"), /Good to know:<\/strong>\s*<\/p>/);
   assert.doesNotMatch(holidayCityPage("san-antonio", data, "2027-01-15").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
@@ -1696,4 +1698,15 @@ test("New York Christmas Day dinner (read Dec 18): five places add up for 4, a f
   const fogo = b.items[2];
   assert.match(validateChristmasDinner({ ...city, christmas_dinner: { ...b, items: [{ ...fogo, note: "$83 adult, $41.50 child" }] } }).join("\n"), /a free child must be named/);
   assert.match(validateChristmasDinner({ ...city, christmas_dinner: { ...b, items: [{ ...fogo, kids: [0, 40] }] } }).join("\n"), /both kids[^]*add up/);
+});
+
+test("San Antonio Christmas Day dinner (read Dec 18): five places add up for 4, Hard Rock's adult price from age 3 is named, leaves after Dec 25", () => {
+  const city = data.cities["san-antonio"];
+  const page = (day) => holidayCityPage("san-antonio", data, day);
+  assert.deepEqual(validateChristmasDinner(city), []);
+  assert.deepEqual(city.christmas_dinner.items.map((it) => it.cost), [Math.round(2 * 29.99 + 2 * 19.99), 2 * 55 + 2 * 17, Math.round(2 * 67 + 67 / 2), 2 * 85 + 35, 2 * 75 + 2 * 30]);
+  assert.deepEqual([144, 210].map((x) => Math.round(x * 1.2825)), [185, 269]); // 8.25% sales tax + 20% tip
+  assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$100 to \$210 for 4/);
+  assert.match(page("2026-12-25"), /id="christmas-dinner"[^]*\$65 each, ≈&nbsp;\$260 for 4/);
+  assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });
