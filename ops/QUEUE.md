@@ -26,7 +26,7 @@ Model: tools/page-generation/room-setups-page.mjs (generic since 11-29: a city =
 
 ## G18 Hotel prices: weekend + holiday samples (owner D39, 11-05)
 open · M · owner: D39 Approved (all hotel pages) · gate: D8 budget
-Protocol docs/plan/hotel-price-samples.md; sweep docs/plan/retros/2026-11-05-hotel-price-scenario.md. Weekly refresh (SHAs and dates: ops/runs; regen deadlines: HOLDS G18 line). Next SA re-price: re-read July 26 review themes.
+Protocol docs/plan/hotel-price-samples.md; sweep docs/plan/retros/2026-11-05-hotel-price-scenario.md. Weekly refresh (SHAs and dates: ops/runs; regen deadlines: HOLDS G18 line). Next: SA July 26 review themes (own run). P2s: holiday "From" line leads with a second search's lower price (SD $221, Chicago $155); SD area page: move the five areas above the checklist form, plain words in it; drive times on area pages.
 
 ## G17 Reach: internal links + social formats (owner D37, 11-04)
 open · M · owner: D37 Approved · gate: none; after G16 Black Friday follow-ups

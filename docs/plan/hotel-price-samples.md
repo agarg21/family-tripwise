@@ -47,3 +47,9 @@ construction (Q17b lesson), so the unit is provable. Show the average a night an
   date is honest and recent.
 - Why not weekdays: most US families travel on weekends and school breaks. NYC also has strong weekday business demand,
   so a weeknight is not reliably cheaper. Measure the two date sets rather than assume.
+
+## When a name search comes back empty (2026-12-17)
+
+An empty list is our failed search, not "no price shown". Try one other name, then an area search ("beach resorts in Coronado
+California") and match the hotel's exact title. That priced Hotel del Coronado and LEGOLAND Castle Hotel. The rooms page of a city
+must fill gaps the same way as its hotel page (`page.fill_from_shared`), and prose that counts or ranks prices is built from the data.
