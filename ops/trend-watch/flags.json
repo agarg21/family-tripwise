@@ -37,6 +37,39 @@
       ],
       "score": 9,
       "priority": "normal"
+    },
+    {
+      "id": "t-3ec51a1191",
+      "city": "San Antonio",
+      "title": "San Antonio's Gunter Hotel celebrates Christmas with a black-tie jazz extravaganza",
+      "links": [
+        {
+          "outlet": "San Antonio Current",
+          "url": "https://www.sacurrent.com/arts/things-to-do/san-antonios-gunter-hotel-celebrates-christmas-with-a-black-tie-jazz-extravaganza/",
+          "published": "2026-12-18T16:26Z"
+        }
+      ],
+      "first_seen": "2026-12-18T17:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:tuesday"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
