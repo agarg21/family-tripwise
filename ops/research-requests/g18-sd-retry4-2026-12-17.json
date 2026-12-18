@@ -1,0 +1,58 @@
+{
+  "action": "G18",
+  "purpose": "OWNER D39: Christmas-weekend area searches for Hotel del Coronado and LEGOLAND Castle Hotel, whose name searches on 2026-12-17 returned empty lists; same family of 4",
+  "hotel_searches": [
+    {
+      "label": "sd-del-xmas-area-dec25-1n",
+      "keyword": "beach resorts in Coronado California",
+      "location_coordinate": "32.6859,-117.1831",
+      "check_in": "2026-12-25",
+      "check_out": "2026-12-26",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Hotel del Coronado"
+    },
+    {
+      "label": "sd-del-xmas-area-dec26-1n",
+      "keyword": "beach resorts in Coronado California",
+      "location_coordinate": "32.6859,-117.1831",
+      "check_in": "2026-12-26",
+      "check_out": "2026-12-27",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Hotel del Coronado"
+    },
+    {
+      "label": "sd-legoland-xmas-area-dec25-1n",
+      "keyword": "hotels near LEGOLAND California",
+      "location_coordinate": "33.1270,-117.3110",
+      "check_in": "2026-12-25",
+      "check_out": "2026-12-26",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "LEGOLAND"
+    },
+    {
+      "label": "sd-legoland-xmas-area-dec26-1n",
+      "keyword": "hotels near LEGOLAND California",
+      "location_coordinate": "33.1270,-117.3110",
+      "check_in": "2026-12-26",
+      "check_out": "2026-12-27",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "LEGOLAND"
+    }
+  ]
+}
