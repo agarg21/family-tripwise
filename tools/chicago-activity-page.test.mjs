@@ -59,7 +59,7 @@ test("publishes one canonical 12-choice Chicago activity decision page", () => {
   assert.match(baseSection, /setAttribute\("aria-pressed"/);
   for (const name of activityNames) assert.ok(html.includes(name), `missing ${name}`);
   // Dec 18: the Architecture Center cruise ends its season Dec 20; Wendella's year-round tour is the pick (2 x $28 + 2 x $14).
-  assert.match(html, /Architecture boat tour \(Wendella\)<\/td><td><strong class="ds-fig">\u2248 \$84</);
+  assert.match(html, /Architecture boat tour \(Wendella\)<\/a><\/td><td><strong class="ds-fig">\u2248 \$84</);
   assert.doesNotMatch(html, /\u2248 \$228/);
 });
 
