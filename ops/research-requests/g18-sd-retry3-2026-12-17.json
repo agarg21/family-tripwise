@@ -1,0 +1,110 @@
+{
+  "action": "G18",
+  "purpose": "OWNER D39: area searches for Hotel del Coronado and LEGOLAND Castle Hotel, whose two name searches on 2026-12-17 returned empty lists; same nights, same family of 4",
+  "hotel_searches": [
+    {
+      "label": "sd-del-area-jan22-1n",
+      "keyword": "beach resorts in Coronado California",
+      "location_coordinate": "32.6859,-117.1831",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Hotel del Coronado"
+    },
+    {
+      "label": "sd-del-area-jan23-1n",
+      "keyword": "beach resorts in Coronado California",
+      "location_coordinate": "32.6859,-117.1831",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Hotel del Coronado"
+    },
+    {
+      "label": "sd-del-area-jan01-1n",
+      "keyword": "beach resorts in Coronado California",
+      "location_coordinate": "32.6859,-117.1831",
+      "check_in": "2027-01-01",
+      "check_out": "2027-01-02",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Hotel del Coronado"
+    },
+    {
+      "label": "sd-del-area-jan02-1n",
+      "keyword": "beach resorts in Coronado California",
+      "location_coordinate": "32.6859,-117.1831",
+      "check_in": "2027-01-02",
+      "check_out": "2027-01-03",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "Hotel del Coronado"
+    },
+    {
+      "label": "sd-legoland-area-jan22-1n",
+      "keyword": "hotels near LEGOLAND California",
+      "location_coordinate": "33.1270,-117.3110",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-23",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "LEGOLAND"
+    },
+    {
+      "label": "sd-legoland-area-jan23-1n",
+      "keyword": "hotels near LEGOLAND California",
+      "location_coordinate": "33.1270,-117.3110",
+      "check_in": "2027-01-23",
+      "check_out": "2027-01-24",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "LEGOLAND"
+    },
+    {
+      "label": "sd-legoland-area-jan01-1n",
+      "keyword": "hotels near LEGOLAND California",
+      "location_coordinate": "33.1270,-117.3110",
+      "check_in": "2027-01-01",
+      "check_out": "2027-01-02",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "LEGOLAND"
+    },
+    {
+      "label": "sd-legoland-area-jan02-1n",
+      "keyword": "hotels near LEGOLAND California",
+      "location_coordinate": "33.1270,-117.3110",
+      "check_in": "2027-01-02",
+      "check_out": "2027-01-03",
+      "adults": 2,
+      "children": [
+        5,
+        8
+      ],
+      "match": "LEGOLAND"
+    }
+  ]
+}
