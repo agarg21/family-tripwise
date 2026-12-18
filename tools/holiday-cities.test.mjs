@@ -1738,7 +1738,7 @@ test("Chicago Christmas Day dinner (read Dec 18): five places add up for 4, tax 
   const trip = day + card("ccm-winter-weeks").cost_high + card("zoolights").cost_low; // museum at the out-of-state price
   const tips = city.christmas_dinner.tips.map((t) => t.text).join(" ");
   for (const x of [60, Math.round(146 * 1.3175), 240, card("skydeck-holidays").cost_low, trip]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
-  assert.match(page("2026-12-18"), /5 places to eat<\/a> on Christmas Day:<\/strong> ≈&nbsp;\$60 \(burgers, regular menu\) to \$507 for 4 \(hotel brunch\); estimates with tax and tip/);
+  assert.match(page("2026-12-18"), /5 places to eat<\/a> on Christmas Day:<\/strong> ≈&nbsp;\$60 \(burgers, regular menu; call to confirm\) to \$507 for 4 \(hotel brunch\); estimates with tax and tip/);
   assert.match(page("2026-12-25"), /id="christmas-dinner"[^]*Giordano&#39;s deep dish by Millennium Park is closed that day/);
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });

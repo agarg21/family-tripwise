@@ -3152,6 +3152,7 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
   .holiday-city .holiday-answer-figure small { grid-area: 1 / 2 / 3 / 3; margin: 0 0 var(--s-1); }
   .holiday-city #holiday-answer ul { max-width: none; columns: 2; column-gap: var(--s-7); }
   .holiday-city #holiday-answer li { break-inside: avoid; }
+  .holiday-city #holiday-answer .holiday-note { margin-top: var(--s-4); }
 }
 
 /* Q21 (owner 2026-11-04): one readable line width for running text everywhere.

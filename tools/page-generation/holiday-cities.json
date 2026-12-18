@@ -4577,7 +4577,7 @@
         "tips": [
           {
             "label": "Our pick for ages 4 and 8",
-            "text": "Rosen Plaza for lunch, ≈ $269 with tax and service. Its kids' buffet lists chicken tenders, mini corn dogs, and mac and cheese. Self-parking is free."
+            "text": "Rosen Plaza for lunch, ≈ $269 with tax and service. Three others cost less, but this hotel posts its own hours and child price, and a kids' buffet with chicken tenders and mac and cheese."
           },
           {
             "label": "After a park day",
@@ -4659,7 +4659,7 @@
         "own_bullet": true,
         "low_note": "if all 4 have the brunch",
         "fee_note": "Rosen Plaza (27%) and Caribe Royale (18%) add service instead of a tip, counted here",
-        "more_label": "Dec 24 to 26, outings and one dinner: ≈ $393 for 4. Plus three chains",
+        "more_label": "Dec 24 to 26, outings and one dinner: ≈ $393 for 4, plus tax on one ticket. And three chains",
         "sources_note": "from three hotels' own pages, the tourism board, local guides and News 6; phone numbers read Dec 18"
       }
     },
@@ -13595,15 +13595,15 @@
           },
           {
             "label": "On a budget",
-            "text": "Fireside, ≈ $60, has a kids' menu. It is on the North Side, not downtown. Salmon and prime rib specials have no price posted."
+            "text": "Fireside, ≈ $60, if it runs its regular menu that day, so call first. It is on the North Side, not downtown. Salmon and prime rib specials have no price posted."
           },
           {
             "label": "Call ahead",
-            "text": "we haven't checked for open tables. Drinks are extra."
+            "text": "we haven't checked for open tables. Drinks are extra. If Miru also taxes its service charge, add about $10."
           },
           {
             "label": "Dec 24 to 26 for 4",
-            "text": "from ≈ $480. Thu: the Children's Museum, $100 at the out-of-state price. Fri: Skydeck, from ≈ $112 (check its hours), then Fogo, ≈ $240 with tax and tip. Sat: ZooLights, from ≈ $28. Hotel, other meals and transport are extra.",
+            "text": "from ≈ $480. Thu: the Children's Museum, $100 at the out-of-state price; it closes at 2 p.m. Fri: Skydeck, from ≈ $112 (check its hours), then Fogo, ≈ $240 with tax and tip. Sat: ZooLights, from ≈ $28. Hotel, other meals and transport are extra.",
             "more": true
           },
           {
@@ -13686,7 +13686,7 @@
             "url": "https://www.choosechicago.com/listing/State-and-Lake-Chicago-Tavern/"
           },
           {
-            "label": "Choose Chicago (Eataly phone)",
+            "label": "Choose Chicago (Eataly phone; copy from Oct 23)",
             "url": "https://www.choosechicago.com/listing/la-pizza-la-pasta-at-eataly-chicago"
           },
           {
@@ -13694,7 +13694,7 @@
             "url": "https://www.lettuce.com/restaurants/miru/"
           }
         ],
-        "low_note": "burgers, regular menu",
+        "low_note": "burgers, regular menu; call to confirm",
         "tax_rate": 0.1175,
         "tip_rate": 0.2,
         "lead_all_in": true,
