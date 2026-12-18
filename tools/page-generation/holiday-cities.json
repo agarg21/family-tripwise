@@ -4504,7 +4504,7 @@
         {
           "id": "zoo-lights",
           "label": "Open Christmas Day",
-          "note": "11 a.m. to 9 p.m., ≈ $32 for 4; billed as a locals day, no residency rule listed",
+          "note": "11 a.m. to 9 p.m., ≈ $32 for 4, billed as a locals day",
           "from": "2026-12-15",
           "until": "2026-12-24",
           "days_link": true
@@ -4512,7 +4512,7 @@
         {
           "id": "zoo-lights",
           "label": "Open Christmas Day",
-          "note": "11 a.m. to 9 p.m., ≈ $32 for 4; billed as a locals day, no residency rule listed",
+          "note": "11 a.m. to 9 p.m., ≈ $32 for 4, billed as a locals day",
           "from": "2026-12-25",
           "until": "2026-12-25",
           "days_link": true
@@ -6242,7 +6242,7 @@
             "place": "110 E. Crockett St., downtown",
             "when": "Hours not posted; call 210‑277‑6300",
             "cost": 100,
-            "note": "$29.99 adult, $19.99 kid, set ham dinner. Reservations required; page shows no year"
+            "note": "$29.99 adult, $19.99 kid, set ham dinner. Reservations required; no year shown"
           },
           {
             "name": "Dean's brunch buffet",
@@ -6288,11 +6288,11 @@
         "tips": [
           {
             "label": "Our pick for ages 4 and 8",
-            "text": "Dean's. It takes online bookings and serves turkey, mac and cheese, and pie. Its page shows no year or child age limit, so confirm both when you book."
+            "text": "Dean's. It takes online bookings and serves turkey, mac and cheese, and pie. Its page shows no year, but two December 2026 guides list the same price. Ask the age limit for $17."
           },
           {
             "label": "A full Christmas Day",
-            "text": "brunch at Dean's, the zoo (11 a.m. to 9 p.m., ≈ $32 for 4), then the free River Walk lights. About $217 with tax and tip on the meal, before parking."
+            "text": "brunch at Dean's, the zoo (11 a.m. to 9 p.m., ≈ $32 for 4), then the free River Walk lights. ≈ $217 for 4, our estimate with tax and tip on the meal, before parking."
           },
           {
             "label": "With two kids 6 and under",
@@ -6300,7 +6300,7 @@
           },
           {
             "label": "Hard Rock Cafe costs more than it looks",
-            "text": "its $25 price is for age 3 and under, so this family pays ≈ $260 before tax and 18% gratuity. That is the early price, to Dec 22."
+            "text": "its $25 price is for age 3 and under, so this family pays ≈ $260 before tax and 18% gratuity. That is the early price, to Dec 22; check it after that."
           },
           {
             "label": "What you'll really pay",
@@ -6349,7 +6349,7 @@
             "url": "https://cafe.hardrock.com/san-antonio/event-calendar.aspx?date=12%2F25%2F2026&amp=&display=event&amp=&eventid=2603728"
           },
           {
-            "label": "Mommy Poppins Houston (Rainforest, Dec 13)",
+            "label": "Mommy Poppins Houston (Rainforest's Galveston restaurant, Dec 13)",
             "url": "https://mommypoppins.com/houston-kids/christmashanukkah/restaurants-open-on-christmas-day-in-houston"
           },
           {
