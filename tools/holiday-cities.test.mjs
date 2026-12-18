@@ -1799,7 +1799,7 @@ test("New York, Dec 26 to 30 (read Dec 18): Kwanzaa, the New Victory circus and 
   const page = (day) => holidayCityPage("new-york-city", data, day).replaceAll("\u00a0", " ").replaceAll("&nbsp;", " ");
   assert.equal(n["bcm-kwanzaa"].cost_low, 4 * 15);
   assert.equal(n["new-victory-tilt"].cost_low, 4 * 30);
-  const plan = (day) => page(day).match(/<li><strong>Dec 26 to 30:<\/strong>[^\n]*?<\/li>/)[0];
+  const plan = (day) => page(day).match(/<li><strong>Paid, Dec 26 to 30:<\/strong>[^\n]*?<\/li>/)[0];
   for (const day of ["2026-12-18", "2026-12-26", "2026-12-30"]) assert.match(plan(day), /#bcm-kwanzaa[\s\S]*≈ \$60 for 4[\s\S]*#ny-aquarium-holiday-tides/, day);
   assert.match(page("2026-12-19"), /Last family storytime/);
   assert.doesNotMatch(page("2026-12-20"), /Last family storytime/);
