@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-18 transactions=16
-run: {id: 2026-12-18T21:04Z, started_at: 2026-12-18T21:04Z}
-last_public_release: c07ef239 12-18 NYC, San Diego, San Antonio Christmas pages, dinner totals + One Times Square; before: b9984011 Las Vegas Christmas page
+today: 2026-12-18 transactions=17
+run: none
+last_public_release: bccd9521 12-18 DC, Boston, Las Vegas Christmas pages, dinner totals with tax, tip and fees; before: c07ef239 NYC, San Diego, San Antonio Christmas pages
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 139 in 12-18 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-18 21Z run (Dec 18 ET) G16 (live bccd9521): DC, Boston and Las Vegas Christmas Day restaurants lead with the total with tax, tip and any posted fee ($98 to $550 for 4), with phones and their own answer-box line; Las Vegas says 4 places plus 1 to call first. Integrity PASS_WITH_P3 (c2), persona 3.67/4.08/3.83, design 3.71/3.86/3.86. NEXT, FIRST: Windham from Dec 19 00:00 ET, fix before midnight ET or deploys fail from Dec 20; then Orlando trend flags (week-after-Christmas list, Trans-Siberian Orchestra); Chicago + Orlando dinner totals by Dec 23; Grand Geneva, Mountain Creek, RC terms; resort-facts artifact Dec 19.
 - 12-18 20Z run (Dec 18 ET) G16 (live c07ef239): NYC, San Diego and San Antonio Christmas Day restaurants lead with the total with tax and tip ($66 to $541 for 4), with phones and 4 tips each. NYC adds One Times Square (past New Year's balls, ≈ $176 for 4 before tax, closed Dec 31; numerals go up Dec 26 about 6:45 a.m.). Integrity PASS_WITH_P3 (c2), persona 4.0/3.92/3.92, design 3.86. NEXT, FIRST: Windham from Dec 19, fix before midnight ET or deploys fail from Dec 20; then Las Vegas `lead_all_in` with DC/Boston dinner rows; San Antonio Zoo awards flag (news, likely close); Grand Geneva, Mountain Creek, RC terms.
 - 12-18 19Z run (Dec 18 ET) G16 (live b9984011): Las Vegas Christmas Day restaurants now show each total with tax and tip ($102 to $359 for 4) and a phone; four tips instead of seven; pick is the Garden Court buffet (≈ $169, walk-ins); Bass Pro Santa checked Dec 16. SeaWorld Orlando dining flag closed (not quoted on our pages). Integrity PASS_WITH_P3, persona 3.83, design 3.86. NEXT, FIRST: Windham from Dec 19, fix before midnight ET or deploys fail from Dec 20; two normal trend flags (NYC New Year's ball, Melbourne FL 'A Christmas Carol' Dec 21); then Grand Geneva, Mountain Creek, RC terms.
-- 12-18 18Z run (Dec 18 ET) G16/G13 (live 8f4be64c): Busch Gardens Tampa Fun Card relisted ($104.99, may end Dec 25; saves ≈ $96 for 4 over 3 days, ≈ $220 on 2 visits over 2 weeks apart). Also fixed a red deploy: a ski test read the live lift counts. Integrity PASS_WITH_P3 (c3), persona 4.0, design 4.3 / passes page 4.0. Ski counts read for today. NEXT, FIRST: Windham from Dec 19 (line below); LV Christmas tips list P2 due Dec 20; then Grand Geneva, Mountain Creek, RC terms.
