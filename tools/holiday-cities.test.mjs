@@ -76,12 +76,12 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   assert.equal(o["gatorland-ho-down"].cost_low, Math.round(2 * 36.99 + 2 * 26.99));
   assert.equal(o["festival-of-trees"].cost_low, 2 * 23 + 2 * 15);
   const html = holidayCityPage("orlando", data, "2026-11-04");
-  assert.match(html, /≈ \$76 to \$896/);
+  assert.match(html, /≈ \$50 to \$896/); // Leu Gardens by day, added Dec 18, is the lowest
   // Festival of Trees (Nov 14-22) leaves after its end; the range falls back to the Asian Lantern 4-pack ($89.96), below the Orlando Renaissance Festival
   // ($30 adults + $23 kids before fees, FAQ read Dec 9; Dec 12-20), below Southern Hill Farms ($27.94 x 4, read Dec 3).
   assert.equal(o["southern-hill-christmas-festival"].cost_low, Math.round(4 * 27.94));
   assert.equal(o["orlando-renaissance-festival"].cost_low, 2 * 30 + 2 * 23);
-  assert.match(holidayCityPage("orlando", data, "2026-11-23"), /≈ \$90 to \$896/);
+  assert.match(holidayCityPage("orlando", data, "2026-11-23"), /≈ \$50 to \$896/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-11-23"), /festival-of-trees/);
   assert.match(html, /where-to-stay\/orlando-family-hotels\.html/);
   // Magic Show price re-read Dec 6 stays fresh to its last show (Jan 2).
@@ -92,15 +92,16 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   // Dec 16: EPCOT ($816, $204, $11.99), ice! ($107 to $165 and its ticket prices) and Universal's 3-day ticket ($297, $1,188) joined, then the
   // New Year's Eve table: Science Center $102 online / $114 at the door, Boxi Park $45 ($15 ahead, $20 at the door).
   // Dec 17: the Christmas Day dinner table (6 places, its own test below) joined.
-  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$102", "$107", "$11", "$11.99", "$114", "$124", "$126", "$128", "$129", "$136", "$138", "$140", "$15", "$150", "$159", "$16", "$165", "$175", "$19.99", "$190", "$20", "$200", "$202", "$204", "$22.22", "$22.50", "$230", "$240", "$26.99", "$266,", "$269", "$276", "$280", "$286", "$286,", "$297", "$3", "$30", "$30.99", "$304", "$31.22", "$31.50", "$31.95", "$33", "$33.", "$35", "$35,", "$36.22", "$36.99", "$360", "$38", "$393", "$393.", "$396", "$40", "$44", "$45", "$45,", "$46.22", "$46.50", "$49", "$49.99", "$5", "$51", "$516", "$55", "$68.95", "$69", "$69.99", "$7", "$80", "$816", "$85", "$89.99"]);
+  // Dec 18: Leu Gardens by day, Snowcat Ridge and Kennedy Space Center (their own test below) joined.
+  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$10,", "$102", "$107", "$11", "$11.25", "$11.99", "$114", "$124", "$126", "$128", "$129", "$136", "$138", "$140", "$15", "$15,", "$150", "$159", "$16", "$164", "$165", "$175", "$176", "$19", "$19,", "$19.99", "$190", "$192", "$20", "$200", "$202", "$204", "$208", "$22.22", "$22.50", "$230", "$24", "$240", "$26.99", "$266,", "$269", "$276", "$280", "$286", "$286,", "$288", "$297", "$3", "$30", "$30.99", "$304", "$31.22", "$31.50", "$31.95", "$33", "$33.", "$35", "$35,", "$36.22", "$36.99", "$360", "$38", "$393", "$393.", "$396", "$40", "$40.95", "$40.95,", "$43.95", "$44", "$45", "$45,", "$46.22", "$46.50", "$462", "$47.95", "$49", "$49.99", "$5", "$50", "$51", "$51.95", "$516", "$55", "$6", "$67", "$67.", "$68.95", "$69", "$69.99", "$7", "$77", "$77,", "$80", "$816", "$85", "$89.99"]);
   // Wekiva Island: the admission fee has no stated unit, so it stays in Ticket details and the figure says Check live.
   const wek = holidayCityPage("orlando", data, "2026-11-26");
   assert.match(wek, /\$5 admission fee but doesn&#39;t say if it is per person or per car/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-12-22"), /wekiva/);
-  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$102", "$107", "$11.99", "$114", "$124", "$128", "$129", "$136", "$140", "$15", "$165", "$19.99", "$20", "$200", "$204", "$22.22", "$266,", "$276", "$280", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$35", "$35,", "$36.22", "$360", "$38", "$396", "$44", "$45", "$45,", "$46.22", "$49", "$49.99", "$51", "$516", "$55", "$69", "$69.99", "$7", "$816", "$85", "$89.99"]);
-  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$1,188", "$107", "$124", "$128", "$129", "$136", "$140", "$165", "$19.99", "$22.22", "$266,", "$276", "$280", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$35", "$35,", "$36.22", "$38", "$396", "$44", "$46.22", "$49", "$51", "$516", "$55", "$69", "$69.99"]);
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$10,", "$102", "$107", "$11.25", "$11.99", "$114", "$124", "$128", "$129", "$136", "$140", "$15", "$15,", "$164", "$165", "$19", "$19,", "$19.99", "$192", "$20", "$200", "$204", "$208", "$22.22", "$24", "$266,", "$276", "$280", "$288", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$35", "$35,", "$36.22", "$360", "$38", "$396", "$40.95", "$40.95,", "$43.95", "$44", "$45", "$45,", "$46.22", "$462", "$47.95", "$49", "$49.99", "$50", "$51", "$51.95", "$516", "$55", "$6", "$67", "$67.", "$69", "$69.99", "$7", "$77", "$77,", "$816", "$85", "$89.99"]);
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10,", "$107", "$11.25", "$124", "$128", "$129", "$136", "$140", "$15", "$15,", "$164", "$165", "$19", "$19,", "$19.99", "$22.22", "$24", "$266,", "$276", "$280", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$35", "$35,", "$36.22", "$38", "$396", "$40.95,", "$44", "$46.22", "$49", "$50", "$51", "$516", "$55", "$6", "$69", "$69.99"]);
   // Jan 4 (SeaWorld's last event day): SeaWorld (tickets Dec 15, Dinner with Santa Dec 13).
-  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-04").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$128", "$19.99", "$280", "$44", "$69.99"]);
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-04").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$11.25", "$128", "$164", "$19", "$19,", "$19.99", "$24", "$280", "$40.95,", "$44", "$6", "$69.99"]);
   // Jan 5 on: no priced outing is open (the lantern festival is paused while the zoo is shut by flooding).
   assert.doesNotMatch(holidayCityPage("orlando", data, "2027-01-05").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2027-01-15").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
@@ -1223,7 +1224,7 @@ test("Orlando Dec 16: EPCOT card, news-site prices for EPCOT and ice! stay out o
   assert.ok(o["epcot-festival"].outside_price.includes(`$${4 * 204}`));
   assert.ok(o["ice-gaylord"].outside_price.includes(`$${Math.round(2 * 31.22 + 2 * 22.22)} to $${Math.round(2 * 46.22 + 2 * 36.22)}`));
   assert.ok(o["universal-holidays"].cost_label.includes((4 * 297).toLocaleString("en-US")));
-  assert.match(page("2026-12-16"), /≈ \$106 to \$360/);
+  assert.match(page("2026-12-16"), /≈ \$50 to \$360/); // Leu Gardens by day $50, read Dec 18
   assert.match(card("2026-12-16", "epcot-festival"), /Check live<\/strong><span class="holiday-outside-line">: <b class="holiday-outside">up to ≈ \$816 for 4<\/b> before tax[\s\S]*Meet Santa at CommuniCore Hall/);
   assert.doesNotMatch(card("2026-12-25", "epcot-festival"), /Meet Santa/);
   assert.equal(card("2026-12-31", "epcot-festival"), "");
@@ -1873,4 +1874,23 @@ test("A dinner section's fold label names the same three-day total as the plan i
     const total = b.more_label.match(/outings and one dinner: ≈ \$(\d+) for 4/)[1];
     assert.ok(b.tips.find((t) => t.more && t.label === "Dec 24 to 26 for 4").text.includes(`≈ $${total}`), slug);
   }
+});
+
+test("Orlando, Dec 26 to 30 (read Dec 18): Kennedy drone show, Snowcat Ridge and Leu Gardens by day, each leaving on time", () => {
+  const o = Object.fromEntries(data.cities.orlando.events.map((ev) => [ev.id, ev]));
+  const page = (day) => holidayCityPage("orlando", data, day).replaceAll("\u00a0", " ").replaceAll("&nbsp;", " ");
+  assert.equal(o["leu-by-day"].cost_low, 2 * 15 + 2 * 10);
+  assert.equal(o["kennedy-drone-show"].cost_low, 2 * 77 + 2 * 67);
+  assert.equal(o["snowcat-ridge"].cost_low, Math.round(4 * 40.95));
+  assert.deepEqual([47.95, 51.95, 43.95, 50.95].map((x) => Math.round(4 * x)), [192, 208, 176, 204]);
+  assert.equal(o["leu-by-day"].cost_low + o["kennedy-drone-show"].cost_low + o["crayola-christmas"].cost_low, 462);
+  const plan = (day) => page(day).match(/<li><strong>Dec 26 to 30:<\/strong>[^\n]*?<\/li>/)[0];
+  for (const day of ["2026-12-18", "2026-12-26", "2026-12-30"]) assert.match(plan(day), /#leu-by-day[\s\S]*≈ \$50 for 4[\s\S]*#kennedy-drone-show[\s\S]*≈ \$288 for 4[\s\S]*≈ \$462/, day);
+  // Snowcat Ridge costs more on Dec 24 and 25 than the card's lowest start, so those days show their own price.
+  assert.match(page("2026-12-18"), /Snowcat Ridge snow tubing \(Dade City\)<\/a>: 3 to 11 p\.m\.[^\n]*?From ≈ \$176 for 4[^\n]*?from ≈ \$204 on Dec 25/);
+  assert.doesNotMatch(page("2026-12-31"), /kennedy-drone-show/);
+  assert.match(page("2027-01-03"), /id="leu-by-day"/);
+  assert.doesNotMatch(page("2027-01-04"), /id="leu-by-day"/);
+  assert.match(page("2027-01-04"), /id="snowcat-ridge"/);
+  assert.doesNotMatch(page("2027-01-05"), /id="snowcat-ridge"/);
 });

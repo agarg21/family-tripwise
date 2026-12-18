@@ -2011,11 +2011,13 @@
         },
         {
           "label": "Dec 26 to 30",
-          "ids": [
-            "crayola-christmas",
-            "now-snowing"
+          "ids": [],
+          "why": [
+            "Under 6: {link:leu-by-day|the yeti hunt at Leu Gardens} by day, {cost:leu-by-day}, then free {link:now-snowing|snow in Celebration} from 6 p.m., rides extra.",
+            "Ages 4 and 8: {link:kennedy-drone-show|Kennedy Space Center} with the 6:50 p.m. drone show, {cost:kennedy-drone-show} plus $15 parking. It's a long day.",
+            "Rainy day: {link:crayola-christmas|crafts at Crayola}, open to 8 p.m., {cost:crayola-christmas} plus tax.",
+            "All three days: ≈ $462 for 4 in tickets, before tax, parking and food."
           ],
-          "why": "Crafts indoors by day (open to 8 p.m., {cost:crayola-christmas} plus tax). Snow in Celebration from 6 p.m., free to enter, rides extra. They're in different areas, so check the drive.",
           "until": "2026-12-30"
         },
         {
@@ -2180,6 +2182,29 @@
             "read": "2026-12-14"
           },
           {
+            "id": "snowcat-ridge",
+            "short": "Snowcat Ridge snow tubing (Dade City)",
+            "dec24": "9 a.m. to 9 p.m.",
+            "dec25": "open",
+            "dec25_note": "3 to 11 p.m.",
+            "day_price": "From ≈ $176 for 4 on Dec 24, from ≈ $204 on Dec 25",
+            "read": "2026-12-18"
+          },
+          {
+            "id": "leu-by-day",
+            "short": "Leu Gardens by day",
+            "dec24": "9 a.m. to 4 p.m.",
+            "dec25": "closed",
+            "read": "2026-12-18"
+          },
+          {
+            "id": "kennedy-drone-show",
+            "short": "Kennedy Space Center",
+            "dec24": "9 a.m. to 7 p.m.; drone show at 6:50 p.m.",
+            "dec25": "closed",
+            "read": "2026-12-18"
+          },
+          {
             "id": "icon-park",
             "short": "SEA LIFE and The Orlando Eye",
             "dec24": "from 11 a.m. (wheel from noon)",
@@ -2276,6 +2301,13 @@
             "source_label": "Disney show page",
             "source_url": "https://disneyworld.disney.go.com/entertainment/animal-kingdom/tree-of-life-nighttime-awakenings/",
             "observed_on": "2026-12-09"
+          },
+          {
+            "text": "Pomp, Snow & Cirqueumstance, Gaylord Palms: a 35-minute circus show, Dec 18 to Jan 3; 3 and under free on a lap; prices by date, check live",
+            "until": "2027-01-03",
+            "source_label": "Gaylord Palms tickets",
+            "source_url": "https://tickets.gaylordpalms.com/eventperformances.asp?evt=130",
+            "observed_on": "2026-12-18"
           }
         ]
       },
@@ -4222,9 +4254,241 @@
               "url": "https://fusionfest.org/parking/"
             }
           ]
+        },
+        {
+          "id": "kennedy-drone-show",
+          "name": "Holidays in Space drone show",
+          "place": "Kennedy Space Center Visitor Complex, about 50 miles east of Orlando",
+          "dates": [
+            {
+              "text": "Drone show at 6:50 p.m. every night Dec 20 to 30, 2026, except Christmas Day, per the center.",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Drone show at 6:50 p.m. every night to Dec 30, 2026, per the center.",
+              "from": "2026-12-26",
+              "until": "2026-12-30"
+            },
+            "Open 9 a.m. to 7 p.m. those days."
+          ],
+          "table_when": [
+            {
+              "text": "Dec 20-30, 6:50 p.m.; closed Dec 25",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Nightly to Dec 30, 6:50 p.m.",
+              "from": "2026-12-26",
+              "until": "2026-12-30"
+            }
+          ],
+          "answer_when": "Dec 20 to 30",
+          "start_on": "2026-12-20",
+          "end_on": "2026-12-30",
+          "cost_low": 288,
+          "cost_high": 288,
+          "cost_basis": "2 at $77 (ages 12 and up) and 2 at $67 (ages 3 to 11); the ticket page doesn't say if tax is included",
+          "cost_read": "price checked Dec 16",
+          "table_cost_note": "full day at the center; parking $15",
+          "cost_priced": "Ages 12 and up $77, ages 3 to 11 $67. A rooftop viewing spot is $55 a person extra, and you can skip it.",
+          "cost_note": "The drone show is included with regular admission.",
+          "kids": [
+            "Drones over the Rocket Garden at 6:50 p.m., after a full day of rockets and Space Shuttle Atlantis",
+            "The Gateway, the bus tour and the Planet Play area are included",
+            "One simulator, Spaceport KSC, needs 44 inches"
+          ],
+          "extra": "Parking $15 per car. Food; you can bring a small soft cooler.",
+          "extra_stale": "Parking and food; you can bring a small soft cooler.",
+          "watch": [
+            "Dec 26 to 30 the bus tour needs a spot in a virtual queue, which you can join only once you're there. The center says the whole place can fill up that week, so buy ahead and arrive early.",
+            "The drive back is about 50 miles, after a 6:50 p.m. show. The page lists no rain plan for the drones."
+          ],
+          "observed_on": "2026-12-18",
+          "price_observed_on": "2026-12-16",
+          "sources": [
+            {
+              "label": "Kennedy Space Center: drone show",
+              "url": "https://www.kennedyspacecenter.com/event/holidays-in-space-drone-show-spectacular/"
+            },
+            {
+              "label": "Kennedy Space Center: Holidays in Space",
+              "url": "https://www.kennedyspacecenter.com/launches-and-events/featured-events/holidays-in-space/"
+            },
+            {
+              "label": "Ticket prices (read Dec 16)",
+              "url": "https://tickets.kennedyspacecenter.com/webstore/shop/viewitems.aspx?cg=consumer&c=admission"
+            },
+            {
+              "label": "Hours by date (read Dec 17)",
+              "url": "https://www.kennedyspacecenter.com/info/plan-your-visit/hours-of-operation/"
+            },
+            {
+              "label": "Holiday tips: bus tour queue, capacity (read Dec 17)",
+              "url": "https://www.kennedyspacecenter.com/info/plan-your-visit/holiday-information-and-tips/"
+            },
+            {
+              "label": "Bus tour queue rules",
+              "url": "https://www.kennedyspacecenter.com/ze/blog/taking-the-bus-tour-during-holidays-in-space"
+            }
+          ]
+        },
+        {
+          "id": "snowcat-ridge",
+          "name": "Snowcat Ridge snow tubing",
+          "place": "Snowcat Ridge, 27839 Saint Joe Rd., Dade City, about 90 minutes from Orlando per a local guide",
+          "dates": [
+            "Open every day to Jan 4, 2027.",
+            {
+              "text": "Dec 26: 9 a.m. to 11 p.m. Dec 27 to 30: 9 a.m. to 10 p.m.",
+              "until": "2026-12-30"
+            },
+            {
+              "text": "Dec 31: 10 a.m. to 10 p.m.",
+              "until": "2026-12-31"
+            },
+            "Select days after that, to Feb 28."
+          ],
+          "table_when": [
+            {
+              "text": "Daily to Jan 4; Christmas Day 3-11 p.m.",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Daily to Jan 4",
+              "from": "2026-12-26",
+              "until": "2027-01-04"
+            }
+          ],
+          "answer_when": "daily to Jan 4",
+          "start_on": "2026-11-14",
+          "end_on": "2027-01-04",
+          "cost_low": 164,
+          "cost_high": 164,
+          "cost_from": true,
+          "cost_basis": "4 tickets at $40.95, the lowest starting price we saw for Dec 24 to Jan 2 (for example, 9 a.m. on Dec 28)",
+          "table_cost_note": "9 a.m. is cheapest; parking $19",
+          "cost_priced": [
+            "Online prices change by day and start time.",
+            {
+              "text": "Dec 26 to 30, the 9 a.m. slot starts at $40.95 to $43.95 each, and 10 a.m. to 2 p.m. starts at $47.95 to $51.95 (≈ $192 to $208 for 4).",
+              "until": "2026-12-30"
+            },
+            {
+              "text": "Dec 31 to Jan 2, the day's first slot starts at $40.95 to $41.95 each, and the next ones at $47.95 to $48.95 (≈ $192 to $196 for 4).",
+              "from": "2026-12-31",
+              "until": "2027-01-02"
+            },
+            "Box office tickets cost $6 more each."
+          ],
+          "cost_note": "The calendar doesn't say which ticket the starting price is for; we count it as general admission. Under 2 is free; everyone else needs a ticket, even to watch. The site doesn't say if tax is included.",
+          "kids": [
+            "2 hours of tubing on a 400-foot hill, plus all day in an indoor snow dome with a bunny slope",
+            "The park says the snow is real",
+            {
+              "text": "Christmas Eve 9 a.m. to 9 p.m.; Christmas Day 3 to 11 p.m.",
+              "until": "2026-12-25"
+            },
+            "Own tube: 42 inches and age 6. With a rider 12 or older: 42 inches and age 4. Big group tube: 32 inches and age 2"
+          ],
+          "extra": "Parking $19, or $24 closer in, tax included. Skate rental $11.25 each.",
+          "extra_stale": "Parking and skate rental; check live.",
+          "watch": [
+            "A 4-year-old under 42 inches can ride only the group tube, so measure first.",
+            "Open rain or shine. All sales are final, with refunds only if the park closes for safety. No outside food except water and infant food. Wear closed shoes and bring gloves."
+          ],
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "Snowcat Ridge tickets and prices",
+              "url": "https://snowcatridge.com/buy-tickets/"
+            },
+            {
+              "label": "Snowcat Ridge hours by date",
+              "url": "https://snowcatridge.com/hours/"
+            },
+            {
+              "label": "Snowcat Ridge: tube height and age rules",
+              "url": "https://snowcatridge.com/attractions/snowy-slopes/"
+            },
+            {
+              "label": "Snowcat Ridge FAQ",
+              "url": "https://snowcatridge.com/contact-us/faq/"
+            },
+            {
+              "label": "FOX 13: general admission sold per person (Nov 13)",
+              "url": "https://www.fox13news.com/news/snowcat-ridge"
+            },
+            {
+              "label": "Mommy Poppins: drive time (third party)",
+              "url": "https://mommypoppins.com/orlando-kids/florida-snow-park-to-open-tubing"
+            }
+          ]
+        },
+        {
+          "id": "leu-by-day",
+          "name": "Leu Gardens by day, with a yeti hunt",
+          "place": "Harry P. Leu Gardens, Orlando",
+          "dates": [
+            "Daily 9 a.m. to 4 p.m. to Jan 3, 2027, last entry 3 p.m.",
+            {
+              "text": "Closed Christmas Day.",
+              "until": "2026-12-25"
+            }
+          ],
+          "table_when": [
+            {
+              "text": "Daily to Jan 3, 9 a.m.-4 p.m.; closed Dec 25",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Daily to Jan 3, 9 a.m.-4 p.m.",
+              "from": "2026-12-26",
+              "until": "2027-01-03"
+            }
+          ],
+          "answer_when": "daily to Jan 3",
+          "start_on": "2026-11-20",
+          "end_on": "2027-01-03",
+          "cost_low": 50,
+          "cost_high": 50,
+          "cost_basis": "2 adults at $15 and 2 kids at $10",
+          "table_cost_note": "daytime ticket; night lights cost more",
+          "cost_priced": "Adults $15, ages 4 to 17 $10, under 4 free.",
+          "cost_note": "The page doesn't mention tax. The evening lights, Dazzling Nights, need a separate ticket.",
+          "kids": [
+            "Find 8 hidden yetis around the gardens",
+            "Outdoors and by daylight, so no late night"
+          ],
+          "extra": "Food. We didn't read a parking price.",
+          "watch": "The house museum is closed for now. We found no stroller rules for this event.",
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "Leu Gardens: Holidays at Leu Gardens",
+              "url": "https://www.leugardens.org/Events/Calendar-of-Events/Holidays-at-Leu-Gardens"
+            },
+            {
+              "label": "Leu Gardens admission and hours (read Dec 11)",
+              "url": "https://www.leugardens.org/Visit/Admission-Hours"
+            }
+          ]
         }
       ],
       "news": [
+        {
+          "from": "2026-12-18",
+          "until": "2026-12-25",
+          "name": "Drone show at Kennedy Space Center",
+          "text": "6:50 p.m. nightly Dec 20 to 30, except Christmas Day, included with a day ticket: ≈ $288 for 4 plus $15 parking (center, Dec 16 and 18).",
+          "href": "#kennedy-drone-show"
+        },
+        {
+          "from": "2026-12-26",
+          "until": "2026-12-30",
+          "name": "Drone show at Kennedy Space Center",
+          "text": "6:50 p.m. nightly to Dec 30, included with a day ticket: ≈ $288 for 4 plus $15 parking (center, Dec 16 and 18).",
+          "href": "#kennedy-drone-show"
+        },
         {
           "from": "2026-12-15",
           "until": "2026-12-28",
