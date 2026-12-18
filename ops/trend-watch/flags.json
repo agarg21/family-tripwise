@@ -2,41 +2,6 @@
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
   "flags": [
     {
-      "id": "t-dc7efb981f",
-      "city": "Orlando",
-      "title": "Orlando airport expects 3.3 million travelers for Christmas, New Year's",
-      "links": [
-        {
-          "outlet": "WESH 2 (local news)",
-          "url": "https://www.wesh.com/article/orlando-airport-holiday-travel-3-million-passengers-2026/74741838",
-          "published": "2026-12-18T12:33Z"
-        }
-      ],
-      "first_seen": "2026-12-18T13:04Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "topic:christmas,holiday"
-        ],
-        "novelty": [
-          "new",
-          "published<24h"
-        ],
-        "momentum": [
-          "buzz:crowds"
-        ],
-        "actionable": []
-      },
-      "matched_terms": [
-        "christmas",
-        "holiday",
-        "new",
-        "crowds"
-      ],
-      "score": 8,
-      "priority": "normal"
-    },
-    {
       "id": "t-3d9502f507",
       "city": "Chicago",
       "title": "Best Things to Do Between Christmas and New Year's in Chicago with Kids",

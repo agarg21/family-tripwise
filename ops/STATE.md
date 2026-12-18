@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-18 transactions=9
-run: {id: 2026-12-18T14:04Z, started_at: 2026-12-18T14:04Z}
-last_public_release: 25d55b21 12-18 Boston Christmas Day dining; before: ff1a8f90 DC Christmas Day dining
+today: 2026-12-18 transactions=10
+run: none
+last_public_release: 7422a65b 12-18 San Diego Christmas Day dining; before: 25d55b21 Boston Christmas Day dining
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 47 of 138 in 12-17 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-18 14Z run (Dec 18 ET) G16 (live 7422a65b): San Diego Christmas page now says where to eat on Christmas Day: 5 places, ≈ $52 to $250 for 4; pick = The Prado in Balboa Park, ≈ $281 with tax and tip; Dec 24 to 26 ≈ $653 to $673; Balboa Park's paid city lots are free that day. Flags closed: Atlantis Holiday Savings ended, 2 ended Great Wolf pages now 404, Orlando airport crowds. Integrity PASS (c2), persona 4.0, design 3.86. NEXT: trend flag t-3d9502f507 (Chicago, Dec 26 to 31 list); Las Vegas dining section by Dec 22 (leads at the end of the San Diego evidence file); Windham, Grand Geneva, Mountain Creek, RC terms from Dec 19.
 - 12-18 13Z run (Dec 18 ET) G16 (live 25d55b21): Boston Christmas page now says where to eat on Christmas Day: 5 places, ≈ $76 to $550 for 4; pick = Fogo de Chão, ≈ $238 with tax and tip; Dec 24 to 26 ≈ $391; says the Frog Pond rink is closed that day. Orlando New Year's Eve trend flag checked and cleared (adult parties only). Integrity PASS_WITH_P3 (c2), persona 3.92, design 4.0; Dec 19 and 26 rehearsals clean. NEXT: trend flag t-dc7efb981f (Orlando airport crowds); same dining section for San Diego and Las Vegas by Dec 22; Windham, Grand Geneva, Mountain Creek, RC terms from Dec 19.
 - 12-18 12Z run (Dec 18 ET) G16 (live ff1a8f90): DC Christmas page now says where to eat on Christmas Day: 5 places, ≈ $72 to $232 for 4 before tax and tip; pick = $57.50 buffet beside the Georgetown rink, a Christmas Day ≈ $270; leaves after Dec 25. Integrity PASS_WITH_P3 (c2), persona 4.0, design 4.0. NEXT: trend flag t-8897ac82bc (Orlando New Year's Eve, not high-checked yet); same dining section for Boston, San Diego, Las Vegas by Dec 22 if sources are readable; Windham, Grand Geneva, Mountain Creek, RC terms from Dec 19.
-- 12-18 11Z run (Dec 18 ET) G05 (live b2415cbe): new deal page, Disneyland for Southern California residents: $249 for 3 days at both parks, ≈ $996 vs ≈ $2,150 for 4 (saves 54%); first on /deals/, posts Dec 19. Deal pages now fold ended offers and say "No end date posted". It also clears the Dec 28 deploy block. Integrity c2 FAIL on two test dates only, then suite green; persona 4.2/4.2; design 4.1/4.3/4.2. NEXT: relist Busch Gardens Tampa card; Windham, Grand Geneva, Mountain Creek, RC terms from Dec 19.
