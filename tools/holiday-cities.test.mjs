@@ -93,15 +93,16 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   // New Year's Eve table: Science Center $102 online / $114 at the door, Boxi Park $45 ($15 ahead, $20 at the door).
   // Dec 17: the Christmas Day dinner table (6 places, its own test below) joined.
   // Dec 18: Leu Gardens by day, Snowcat Ridge and Kennedy Space Center (their own test below) joined.
+  // Dec 18: Leu Gardens by day, Snowcat Ridge and Kennedy Space Center (their own test below) joined.
   assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$10,", "$102", "$107", "$11", "$11.25", "$11.99", "$114", "$124", "$126", "$128", "$129", "$136", "$138", "$140", "$15", "$15,", "$150", "$159", "$16", "$164", "$165", "$175", "$176", "$19", "$19,", "$19.99", "$190", "$192", "$20", "$200", "$202", "$204", "$208", "$22.22", "$22.50", "$230", "$24", "$240", "$26.99", "$266,", "$269", "$276", "$280", "$286", "$286,", "$288", "$297", "$3", "$30", "$30.99", "$304", "$31.22", "$31.50", "$31.95", "$33", "$33.", "$35", "$35,", "$36.22", "$36.99", "$360", "$38", "$393", "$393.", "$396", "$40", "$40.95", "$40.95,", "$43.95", "$44", "$45", "$45,", "$46.22", "$46.50", "$462", "$47.95", "$49", "$49.99", "$5", "$50", "$51", "$51.95", "$516", "$55", "$6", "$67", "$67.", "$68.95", "$69", "$69.99", "$7", "$77", "$77,", "$80", "$816", "$85", "$89.99"]);
   // Wekiva Island: the admission fee has no stated unit, so it stays in Ticket details and the figure says Check live.
   const wek = holidayCityPage("orlando", data, "2026-11-26");
   assert.match(wek, /\$5 admission fee but doesn&#39;t say if it is per person or per car/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-12-22"), /wekiva/);
   assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$10,", "$102", "$107", "$11.25", "$11.99", "$114", "$124", "$128", "$129", "$136", "$140", "$15", "$15,", "$164", "$165", "$19", "$19,", "$19.99", "$192", "$20", "$200", "$204", "$208", "$22.22", "$24", "$266,", "$276", "$280", "$288", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$35", "$35,", "$36.22", "$360", "$38", "$396", "$40.95", "$40.95,", "$43.95", "$44", "$45", "$45,", "$46.22", "$462", "$47.95", "$49", "$49.99", "$50", "$51", "$51.95", "$516", "$55", "$6", "$67", "$67.", "$69", "$69.99", "$7", "$77", "$77,", "$816", "$85", "$89.99"]);
-  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10,", "$107", "$11.25", "$124", "$128", "$129", "$136", "$140", "$15", "$15,", "$164", "$165", "$19", "$19,", "$19.99", "$22.22", "$24", "$266,", "$276", "$280", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$35", "$35,", "$36.22", "$38", "$396", "$40.95,", "$44", "$46.22", "$49", "$50", "$51", "$516", "$55", "$6", "$69", "$69.99"]);
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10,", "$107", "$11.25", "$124", "$128", "$129", "$136", "$140", "$15", "$15,", "$165", "$19", "$19,", "$19.99", "$22.22", "$24", "$266,", "$276", "$280", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$34.95", "$35", "$35,", "$36.22", "$38", "$396", "$44", "$46.22", "$49", "$50", "$51", "$516", "$55", "$6", "$69", "$69.99"]);
   // Jan 4 (SeaWorld's last event day): SeaWorld (tickets Dec 15, Dinner with Santa Dec 13).
-  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-04").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$11.25", "$128", "$164", "$19", "$19,", "$19.99", "$24", "$280", "$40.95,", "$44", "$6", "$69.99"]);
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-04").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$128", "$19.99", "$280", "$44", "$69.99"]);
   // Jan 5 on: no priced outing is open (the lantern festival is paused while the zoo is shut by flooding).
   assert.doesNotMatch(holidayCityPage("orlando", data, "2027-01-05").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2027-01-15").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
@@ -1884,13 +1885,14 @@ test("Orlando, Dec 26 to 30 (read Dec 18): Kennedy drone show, Snowcat Ridge and
   assert.equal(o["snowcat-ridge"].cost_low, Math.round(4 * 40.95));
   assert.deepEqual([47.95, 51.95, 43.95, 50.95].map((x) => Math.round(4 * x)), [192, 208, 176, 204]);
   assert.equal(o["leu-by-day"].cost_low + o["kennedy-drone-show"].cost_low + o["crayola-christmas"].cost_low, 462);
-  const plan = (day) => page(day).match(/<li><strong>Dec 26 to 30:<\/strong>[^\n]*?<\/li>/)[0];
+  const plan = (day) => page(day).match(/<ul class="holiday-pick-lines">[^\n]*?<\/ul>/)[0];
   for (const day of ["2026-12-18", "2026-12-26", "2026-12-30"]) assert.match(plan(day), /#leu-by-day[\s\S]*≈ \$50 for 4[\s\S]*#kennedy-drone-show[\s\S]*≈ \$288 for 4[\s\S]*≈ \$462/, day);
-  // Snowcat Ridge costs more on Dec 24 and 25 than the card's lowest start, so those days show their own price.
-  assert.match(page("2026-12-18"), /Snowcat Ridge snow tubing \(Dade City\)<\/a>: 3 to 11 p\.m\.[^\n]*?From ≈ \$176 for 4[^\n]*?from ≈ \$204 on Dec 25/);
+  // Snowcat Ridge costs more on Dec 24 and 25: each day's list shows only that day's price.
+  const day = (h) => [...h.matchAll(/Snowcat Ridge snow tubing \(Dade City\)<\/a>: ([^\n]*?)<\/li>/g)].map((m) => m[1].replace(/<[^>]+>/g, ""));
+  assert.deepEqual(day(page("2026-12-18")), ["9 a.m. to 9 p.m. From ≈ $176 for 4.", "3 to 11 p.m. From ≈ $204 for 4."]);
+  assert.match(page("2027-01-03"), /<article id="snowcat-ridge"[\s\S]*?From ≈ \$140/);
   assert.doesNotMatch(page("2026-12-31"), /kennedy-drone-show/);
   assert.match(page("2027-01-03"), /id="leu-by-day"/);
   assert.doesNotMatch(page("2027-01-04"), /id="leu-by-day"/);
-  assert.match(page("2027-01-04"), /id="snowcat-ridge"/);
-  assert.doesNotMatch(page("2027-01-05"), /id="snowcat-ridge"/);
+  assert.doesNotMatch(page("2027-01-04"), /id="snowcat-ridge"/); // no price read for Jan 4
 });

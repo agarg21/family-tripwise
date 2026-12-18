@@ -3067,6 +3067,7 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
 .holiday-table .holiday-cost { font-weight: 800; white-space: nowrap; }
 .holiday-note { font-size: var(--t-sm); color: var(--c-ink-muted); margin-top: var(--s-2); }
 .holiday-picks li { margin-bottom: var(--s-2); }
+.holiday-pick-lines { margin-top: var(--s-2); }
 .holiday-cards { display: grid; gap: var(--s-4); grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); align-items: start; }
 .holiday-days { gap: var(--s-4) var(--s-5); }
 @media (min-width: 760px) { .holiday-days { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

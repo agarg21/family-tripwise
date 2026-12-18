@@ -2012,13 +2012,30 @@
         {
           "label": "Dec 26 to 30",
           "ids": [],
-          "why": [
-            "Under 6: {link:leu-by-day|the yeti hunt at Leu Gardens} by day, {cost:leu-by-day}, then free {link:now-snowing|snow in Celebration} from 6 p.m., rides extra.",
-            "Ages 4 and 8: {link:kennedy-drone-show|Kennedy Space Center} with the 6:50 p.m. drone show, {cost:kennedy-drone-show} plus $15 parking. It's a long day.",
-            "Rainy day: {link:crayola-christmas|crafts at Crayola}, open to 8 p.m., {cost:crayola-christmas} plus tax.",
-            "All three days: ≈ $462 for 4 in tickets, before tax, parking and food."
-          ],
-          "until": "2026-12-30"
+          "why": "pick a day below, or mix them.",
+          "until": "2026-12-30",
+          "lines": [
+            {
+              "label": "Easy day, under 6",
+              "text": "{link:leu-by-day|yeti hunt at Leu Gardens}, {cost:leu-by-day}; dinner and the drive; then free {link:now-snowing|snow in Celebration} from 6 p.m."
+            },
+            {
+              "label": "Big day, ages 4 and 8",
+              "text": "{link:kennedy-drone-show|Kennedy Space Center and its drone show}, {cost:kennedy-drone-show} plus $15 parking."
+            },
+            {
+              "label": "Rainy day",
+              "text": "{link:crayola-christmas|crafts at Crayola}, open to 8 p.m., {cost:crayola-christmas} plus tax."
+            },
+            {
+              "label": "Snow day",
+              "text": "{link:snowcat-ridge|tubing at Snowcat Ridge}, from ≈ $164 for 4 at 9 a.m., about 90 minutes away."
+            },
+            {
+              "label": "The first three together",
+              "text": "≈ $462 for 4 in tickets, before tax, parking and food."
+            }
+          ]
         },
         {
           "label": "Before Thanksgiving, Nov 14 to 22",
@@ -2187,7 +2204,6 @@
             "dec24": "9 a.m. to 9 p.m.",
             "dec25": "open",
             "dec25_note": "3 to 11 p.m.",
-            "day_price": "From ≈ $176 for 4 on Dec 24, from ≈ $204 on Dec 25",
             "read": "2026-12-18"
           },
           {
@@ -4257,8 +4273,8 @@
         },
         {
           "id": "kennedy-drone-show",
-          "name": "Holidays in Space drone show",
-          "place": "Kennedy Space Center Visitor Complex, about 50 miles east of Orlando",
+          "name": "Kennedy Space Center drone show",
+          "place": "Visitor complex on Merritt Island, about 50 miles east of Orlando",
           "dates": [
             {
               "text": "Drone show at 6:50 p.m. every night Dec 20 to 30, 2026, except Christmas Day, per the center.",
@@ -4269,15 +4285,15 @@
               "from": "2026-12-26",
               "until": "2026-12-30"
             },
-            "Open 9 a.m. to 7 p.m. those days."
+            "Open 9 a.m. to 7 p.m. those days, per the center's hours page."
           ],
           "table_when": [
             {
-              "text": "Dec 20-30, 6:50 p.m.; closed Dec 25",
+              "text": "Dec 20 to 30, 6:50 p.m.; closed Dec 25",
               "until": "2026-12-25"
             },
             {
-              "text": "Nightly to Dec 30, 6:50 p.m.",
+              "text": "Nightly to Dec 30, 6:50 p.m.",
               "from": "2026-12-26",
               "until": "2026-12-30"
             }
@@ -4300,8 +4316,9 @@
           "extra": "Parking $15 per car. Food; you can bring a small soft cooler.",
           "extra_stale": "Parking and food; you can bring a small soft cooler.",
           "watch": [
-            "Dec 26 to 30 the bus tour needs a spot in a virtual queue, which you can join only once you're there. The center says the whole place can fill up that week, so buy ahead and arrive early.",
-            "The drive back is about 50 miles, after a 6:50 p.m. show. The page lists no rain plan for the drones."
+            "Dec 26 to 30 the bus tour needs a spot in a virtual queue, which you can join only once you're there.",
+            "The center says the whole place can fill up that week, so buy ahead and arrive early.",
+            "No rain plan is posted for the drones."
           ],
           "observed_on": "2026-12-18",
           "price_observed_on": "2026-12-16",
@@ -4335,7 +4352,7 @@
         {
           "id": "snowcat-ridge",
           "name": "Snowcat Ridge snow tubing",
-          "place": "Snowcat Ridge, 27839 Saint Joe Rd., Dade City, about 90 minutes from Orlando per a local guide",
+          "place": "Dade City, about 90 minutes from Orlando, per a local guide",
           "dates": [
             "Open every day to Jan 4, 2027.",
             {
@@ -4350,23 +4367,23 @@
           ],
           "table_when": [
             {
-              "text": "Daily to Jan 4; Christmas Day 3-11 p.m.",
+              "text": "Daily to Jan 4; Christmas Day 3 to 11 p.m.",
               "until": "2026-12-25"
             },
             {
               "text": "Daily to Jan 4",
               "from": "2026-12-26",
-              "until": "2027-01-04"
+              "until": "2027-01-03"
             }
           ],
           "answer_when": "daily to Jan 4",
           "start_on": "2026-11-14",
-          "end_on": "2027-01-04",
+          "end_on": "2027-01-03",
           "cost_low": 164,
           "cost_high": 164,
           "cost_from": true,
           "cost_basis": "4 tickets at $40.95, the lowest starting price we saw for Dec 24 to Jan 2 (for example, 9 a.m. on Dec 28)",
-          "table_cost_note": "9 a.m. is cheapest; parking $19",
+          "table_cost_note": "under 42 inches: group tube only; parking $19",
           "cost_priced": [
             "Online prices change by day and start time.",
             {
@@ -4380,21 +4397,21 @@
             },
             "Box office tickets cost $6 more each."
           ],
-          "cost_note": "The calendar doesn't say which ticket the starting price is for; we count it as general admission. Under 2 is free; everyone else needs a ticket, even to watch. The site doesn't say if tax is included.",
+          "cost_note": "Everyone 2 and older needs a ticket, even to watch. The calendar doesn't say which ticket its price is for; we count it as general admission. Tax isn't mentioned.",
           "kids": [
-            "2 hours of tubing on a 400-foot hill, plus all day in an indoor snow dome with a bunny slope",
-            "The park says the snow is real",
+            "Measure first: a child under 42 inches can ride only the big group tube (32 inches and age 2 or older)",
+            "Own tube: 42 inches and age 6. Shared with a rider 12 or older: 42 inches and age 4",
+            "2 hours of tubing on a 400-foot hill, plus all day in the Arctic Igloo, which has a bunny slope",
             {
               "text": "Christmas Eve 9 a.m. to 9 p.m.; Christmas Day 3 to 11 p.m.",
               "until": "2026-12-25"
-            },
-            "Own tube: 42 inches and age 6. With a rider 12 or older: 42 inches and age 4. Big group tube: 32 inches and age 2"
+            }
           ],
           "extra": "Parking $19, or $24 closer in, tax included. Skate rental $11.25 each.",
           "extra_stale": "Parking and skate rental; check live.",
           "watch": [
-            "A 4-year-old under 42 inches can ride only the group tube, so measure first.",
-            "Open rain or shine. All sales are final, with refunds only if the park closes for safety. No outside food except water and infant food. Wear closed shoes and bring gloves."
+            "Open rain or shine. All sales are final, with refunds only if the park closes for safety.",
+            "Closed-toe shoes are required, and you can bring only water and infant food."
           ],
           "observed_on": "2026-12-18",
           "sources": [
@@ -4422,6 +4439,32 @@
               "label": "Mommy Poppins: drive time (third party)",
               "url": "https://mommypoppins.com/orlando-kids/florida-snow-park-to-open-tubing"
             }
+          ],
+          "cost_steps": [
+            {
+              "from": "2026-12-24",
+              "cost_low": 176,
+              "cost_high": 176,
+              "cost_basis": "4 tickets at the $43.95 starting price for 9 a.m. on Dec 24"
+            },
+            {
+              "from": "2026-12-25",
+              "cost_low": 204,
+              "cost_high": 204,
+              "cost_basis": "4 tickets at the $50.95 starting price for 3 p.m. on Dec 25"
+            },
+            {
+              "from": "2026-12-26",
+              "cost_low": 164,
+              "cost_high": 164,
+              "cost_basis": "4 tickets at $40.95, the lowest starting price we saw for Dec 26 to Jan 2"
+            },
+            {
+              "from": "2027-01-03",
+              "cost_low": 140,
+              "cost_high": 140,
+              "cost_basis": "4 tickets at the $34.95 starting price for 9 a.m. on Jan 3"
+            }
           ]
         },
         {
@@ -4437,11 +4480,11 @@
           ],
           "table_when": [
             {
-              "text": "Daily to Jan 3, 9 a.m.-4 p.m.; closed Dec 25",
+              "text": "Daily to Jan 3, 9 a.m. to 4 p.m.; closed Dec 25",
               "until": "2026-12-25"
             },
             {
-              "text": "Daily to Jan 3, 9 a.m.-4 p.m.",
+              "text": "Daily to Jan 3, 9 a.m. to 4 p.m.",
               "from": "2026-12-26",
               "until": "2027-01-03"
             }
@@ -4479,14 +4522,14 @@
           "from": "2026-12-18",
           "until": "2026-12-25",
           "name": "Drone show at Kennedy Space Center",
-          "text": "6:50 p.m. nightly Dec 20 to 30, except Christmas Day, included with a day ticket: ≈ $288 for 4 plus $15 parking (center, Dec 16 and 18).",
+          "text": "6:50 p.m. nightly Dec 20 to 30, except Christmas Day, included with a day ticket: ≈ $288 for 4 plus $15 parking (per the center, read Dec 16 and 18).",
           "href": "#kennedy-drone-show"
         },
         {
           "from": "2026-12-26",
           "until": "2026-12-30",
           "name": "Drone show at Kennedy Space Center",
-          "text": "6:50 p.m. nightly to Dec 30, included with a day ticket: ≈ $288 for 4 plus $15 parking (center, Dec 16 and 18).",
+          "text": "6:50 p.m. nightly to Dec 30, included with a day ticket: ≈ $288 for 4 plus $15 parking (per the center, read Dec 16 and 18).",
           "href": "#kennedy-drone-show"
         },
         {
