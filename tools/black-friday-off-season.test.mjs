@@ -117,5 +117,5 @@ test("An offer that went on sale after Black Friday shows only when nothing else
   const both = blackFridayPage([...rest, open("late-offer"), open("sale-offer")], day, s);
   assert.match(both, /Operator sale-offer/);
   assert.doesNotMatch(both, /Operator late-offer/);
-  assert.throws(() => blackFridayPage(rest, day, s), /later_offers names unknown check/);
+  for (const id of Object.keys(committedSeason.later_offers ?? {})) assert.ok(checks.some((c) => c.id === id), `later_offers names unknown check ${id}`);
 });

@@ -585,7 +585,7 @@ ${ended ? `      <section class="container page-section" aria-labelledby="deal-w
       <section class="container page-section" aria-labelledby="deal-terms-title">
         <h2 id="deal-terms-title">Full terms</h2>
         <details class="deal-terms-details">
-          <summary>Show all ${check.terms.length} terms from the offer page</summary>
+          <summary>Show all ${check.terms.length} terms ${check.terms_caption ? "and prices" : "from the offer page"}</summary>
           <div class="table-wrap deal-terms-wrap">
             <table class="deal-terms" role="table">
               <caption>${e(check.terms_caption ?? `What the ${check.operator} offer page said on ${longDate(check.observed_on)}`)}</caption>
@@ -1213,7 +1213,6 @@ export function blackFridayPage(checks, today = easternDate(), season = blackFri
   // An offer that went on sale after Black Friday (`later_offers`) stays off this page while any other priced deal is open;
   // after that it is shown with the day it went on sale, never as a Black Friday price.
   const later = season.later_offers ?? {};
-  for (const id of Object.keys(later)) if (!checks.some((c) => c.id === id)) throw new Error(`black-friday.json later_offers names unknown check ${id}`);
   const laterOnly = today > season.cyber_monday && !listed.some((c) => isRealDeal(c, today) && !later[c.id]);
   const current = laterOnly ? listed : listed.filter((c) => !later[c.id]);
   const saving = (c) => spendSave(c, today).save;
@@ -1451,10 +1450,18 @@ function otherChecks(checks, current, today) {
   const t = (c) => (current.v2 ? String(c.v2?.headline ?? c.title).replace(/\bUSD (?=\d)/g, "$") : c.title);
   const others = checks.filter((c) => c.id !== current.id).sort((a, b) => Number(isEnded(a, today)) - Number(isEnded(b, today)) || a.expires_on.localeCompare(b.expires_on));
   if (!others.length) return "";
-  const items = others.map((c) => `<li><a href="./${e(c.id)}.html">${e(t(c))}</a> <span class="fresh-upcoming-meta">(${isEnded(c, today) ? `${c.deadline_stated === false ? "no longer listed after" : "ended"} ${e(longDate(c.expires_on))}` : shortDeadline(c)})</span></li>`).join("");
+  // Live offers stay in view; ended ones sit in a closed list, so they do not bury the rest of the page.
+  const note = (c) => (c.v2?.saver_flag ? `${c.v2.saver_flag.replace(/^May/, "may")}; no end date posted` : c.v2 && c.deadline_stated === false ? "no end date posted" : shortDeadline(c));
+  const item = (c) => `<li><a href="./${e(c.id)}.html">${e(t(c))}</a> <span class="fresh-upcoming-meta">(${isEnded(c, today) ? `${c.deadline_stated === false ? "no longer listed after" : "ended"} ${e(longDate(c.expires_on))}` : note(c)})</span></li>`;
+  const open = others.filter((c) => !isEnded(c, today));
+  const ended = others.filter((c) => isEnded(c, today));
   return `      <nav class="container page-section deal-others" aria-labelledby="deal-others-title">
-        <h2 id="deal-others-title">More Family Deal Checks</h2>
-        <ul>${items}</ul>
+        <h2 id="deal-others-title">More Family Deal Checks</h2>${open.length ? `
+        <ul>${open.map(item).join("")}</ul>` : ""}${ended.length ? `
+        <details class="deals-other">
+          <summary>Offers no longer listed (${ended.length})</summary>
+          <ul>${ended.map(item).join("")}</ul>
+        </details>` : ""}
         <p><a href="./">All open family deals</a></p>
       </nav>`;
 }

@@ -2401,6 +2401,9 @@ section.fresh-city { padding-block: var(--s-5); }
 .deal-chips .deal-verdict-worth_it { background: var(--c-save-100); border-color: var(--c-save-700); color: var(--c-save-700); }
 .deal-chips .deal-verdict-skip { background: var(--c-coral-100); border-color: var(--c-coral-700); color: var(--c-coral-700); }
 .deal-v2 .deal-hero h1 { font-size: var(--t-2xl); }
+.deal-v2 .page-section h2 { font-size: var(--t-xl); }
+/* This photo's subject (the castle towers) sits high in the frame, so wide crops keep the top. */
+img[src$="disneyland-sleeping-beauty-castle-2019.webp"] { object-position: center 14%; }
 .deal-v2 .deal-others li, .deal-v2 .deal-others .fresh-upcoming-meta { color: var(--ink); }
 .deal-v2 .deal-others p a { display: inline-block; padding: 8px 14px; border-radius: 999px; background: var(--teal); color: #fff; font-weight: 750; text-decoration: none; }
 @media (max-width: 700px) {

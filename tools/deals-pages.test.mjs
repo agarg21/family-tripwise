@@ -196,6 +196,9 @@ test("a listing date that is not a stated deadline reads 'Listed until' on the h
   const live = dealCheckPage([open], { ...open, expires_on: "2026-12-31" }, open.observed_on);
   assert.match(live, /<li>No end date posted<\/li>/);
   assert.doesNotMatch(live.slice(0, live.indexOf("<main")), /Listed until/);
+  const flagged = { ...open, expires_on: "2026-12-25", hub_deadline: "may end Dec 25", v2: { ...open.v2, saver_flag: "May end Dec 25" } };
+  assert.match(dealCheckPage([flagged], flagged, open.observed_on), /<li>May end Dec 25 \(not confirmed\)<\/li>/);
+  for (const eligibility of ["Local residents", `${"Very ".repeat(10)}local residents only`]) assert.ok(validateDealChecks([{ ...open, v2: { ...open.v2, eligibility } }], { today: open.observed_on }).some((p) => /eligibility must be/.test(p)));
 });
 
 test("an ended check whose date was never a stated deadline says we stopped listing it, not that the offer ended", () => {

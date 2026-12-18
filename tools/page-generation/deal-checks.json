@@ -905,6 +905,7 @@
         "why": "At $104.99 the Busch Gardens-only card costs less than a $114 Three-Day ticket, so it pays off from the 3rd day; the 2-Park card ($124.99) pays off from the 4th."
       },
       "v2": {
+        "saver_flag": "May end Dec 25",
         "page_title": "Busch Gardens Williamsburg 2027 Fun Card: $104.99 a Person in the Holiday Sale",
         "context": "Busch Gardens Williamsburg, Virginia: a European-themed roller coaster park; the 2-Park card adds Water Country USA",
         "context_source": {
@@ -5539,6 +5540,7 @@
       "og_card": "Southern California residents: 3 days at both Disneyland parks for $249 a person, January 4 to May 27, 2027",
       "operator": "Disneyland Resort",
       "category": "Theme park ticket",
+      "terms_caption": "Terms and prices read on Disney's own pages, December 17 and 18, 2026; each row names its page",
       "title": "Disneyland tickets for Southern California residents: 3 days for $249 a person",
       "headline": "Southern California residents can buy a 3-Day Park Hopper ticket to Disneyland Park and Disney California Adventure for $249 a person (ages 3 and up), for visits January 4 to May 27, 2027. Photo ID and a park reservation for each day are required.",
       "family_of_four": "The ticket is $249 for anyone aged 3 and up, so a family of 2 adults and 2 kids aged 5 and 8 needs four. Parking, food and any hotel are extra.",
@@ -5549,7 +5551,7 @@
         ],
         [
           "Price shown",
-          "$249 a person, about $83 a day (offer page, December 18, 2026, and Disney Parks Blog). With Lightning Lane Multi Pass: $354 a person (Disney Parks Blog, updated December 7, 2026)."
+          "$249 a person, about $83 a day (offer page, December 18, 2026, and Disney Parks Blog). With Lightning Lane Multi Pass: $354 a person (Disney Parks Blog, read December 17, 2026)."
         ],
         [
           "Who can buy",
@@ -5561,7 +5563,7 @@
         ],
         [
           "Book by",
-          "No end date is stated. The offer is for a limited time, and Disney says sales may be paused or ended at any time (December 18, 2026). On sale since December 1, 2026."
+          "No end date is stated. The offer is for a limited time, and Disney says sales may be paused or ended at any time (offer page, December 18, 2026). On sale since December 1, 2026 (Disney Parks Blog)."
         ],
         [
           "Child ages",
@@ -5588,10 +5590,6 @@
           "Four regular 3-Day Park Hoppers cost $2,150; four resident tickets cost $996. Against the cheaper one-park-a-day tickets ($1,650), the resident tickets still cost $654 less."
         ],
         [
-          "If you live elsewhere (news report, not Disney)",
-          "WDW Info reported on November 10, 2026 that authorized travel agents sell a 3-Day, one-park-a-day ticket for $340 and a 4-Day for $384, for visits from January 4 to May 27, 2027. The regular adult prices are $425 and $480. No child price is listed."
-        ],
-        [
           "Hotel offer",
           "Up to 20% off select rooms at Disneyland Resort hotels, Sunday to Thursday nights, January 4 to February 25, 2027; book by February 17, 2027 (Disneyland offers page, December 18, 2026)."
         ]
@@ -5599,11 +5597,11 @@
       "unclear": [
         "No end date for sales is stated, and Disney says it can stop selling at any time.",
         "The page mentions blockout dates for reservations but does not list any.",
-        "The page does not say what ID a child needs."
+        "Ask Disneyland which ID kids need, and whether a child under 3 needs any ticket: the offer is priced for ages 3 and up."
       ],
       "before_booking": [
-        "Check the reservation calendar for your dates before you pay: tickets are nonrefundable and a reservation is not guaranteed.",
-        "Check that the ZIP code on your photo ID and credit card is between 90000 and 93599.",
+        "Check that park reservations are open for your dates before you pay: tickets are nonrefundable and a reservation is not guaranteed.",
+        "Check that you live in ZIP codes 90000 to 93599 and can pay with a credit card tied to a Southern California ZIP code.",
         "Add parking for each day; Lightning Lane Multi Pass is sold as a dearer version of this ticket."
       ],
       "family_total": null,
@@ -5640,12 +5638,12 @@
         },
         "verdict": "only_for",
         "who": "Southern California families who can use 3 days at Disneyland between January 4 and May 27, 2027.",
-        "why": "More than half off the same ticket, and the 3 days can be separate trips. You must live in ZIP codes 90000 to 93599."
+        "why": "Worth it if you live in ZIP codes 90000 to 93599: more than half off the same ticket, and $654 less than regular one-park-a-day tickets for four."
       },
       "v2": {
         "page_title": "Disneyland SoCal Resident Tickets 2027: 3 Days for $249 a Person",
         "seo_title": "Disneyland SoCal Resident Tickets 2027: 3 Days for $249",
-        "context": "Disneyland Resort, Anaheim, California: two Disney theme parks",
+        "context": "Disneyland Resort, Anaheim, CA: two theme parks",
         "context_source": {
           "label": "Disney Parks Blog: Disneyland in 2027",
           "url": "https://disneyparksblog.com/dlr/disneyland-2027-calendar-events-and-offers/",
@@ -5656,10 +5654,10 @@
         "big_label": "a person, ages 3 and up: 3 days at both Disneyland parks",
         "headline": "Live in Southern California? 3 days at Disneyland for $249 a person",
         "chips": [
-          "Visit Jan 4 to May 27",
-          "ZIP codes 90000 to 93599",
+          "Visit Jan 4 to May 27, 2027",
           "Days can be separate trips",
-          "Photo ID needed"
+          "Photo ID needed",
+          "Nonrefundable"
         ],
         "best_for": "Southern California families, from San Diego to Los Angeles, who can go 3 times, or for 3 days, by May 27.",
         "not_for": "Families who live elsewhere, or who need a busy holiday date: reservations for this ticket are limited.",
@@ -5675,7 +5673,7 @@
             "includes": "Four regular 3-Day Park Hopper tickets.",
             "parts": [
               {
-                "what": "regular adult 3-day, two-park ticket, $550",
+                "what": "regular adult ticket, $550",
                 "unit_amount": 550,
                 "qty": 2,
                 "from": "terms",
@@ -5686,7 +5684,7 @@
                 }
               },
               {
-                "what": "regular 3-day, two-park ticket for ages 3 to 9, $525",
+                "what": "regular ticket for ages 3 to 9, $525",
                 "unit_amount": 525,
                 "qty": 2,
                 "from": "terms",
@@ -5718,25 +5716,24 @@
         "saves": "Saves: the resident 3-Day Park Hopper is $249 a person; the regular one is $550 for adults and $525 for ages 3 to 9.",
         "family": "Example family of 4: 2 adults and 2 kids aged 5 and 8, so four tickets.",
         "get": [
-          "3 days each at Disneyland Park and Disney California Adventure, and you can visit both parks on the same day.",
-          "Any 3 days from January 4 to May 27, 2027. They do not have to be in a row.",
+          "3 park days for each person. On each day you can visit Disneyland Park, Disney California Adventure or both.",
+          "Use the days between January 4 and May 27, 2027, when park reservations are open. They do not have to be in a row.",
           "One price for adults and kids aged 3 and up."
         ],
         "compare": [
           "Yes, if you live in the area: the regular version of this ticket is $550 for adults and $525 for ages 3 to 9.",
           "Happy with one park a day? Regular 3-Day tickets are $425 and $400, so this still costs $654 less for four.",
-          "Live elsewhere? A travel news site reports travel agents sell a 3-Day, one-park-a-day ticket for $340 (regular adult price $425). Ask for the child price."
+          "Live elsewhere? A travel news site reports that travel agents sell regular 3-Day and 4-Day tickets at 20% off for the same months. Those are reported to expire 13 days after first use."
         ],
         "catch": [
-          "You need a ZIP code from 90000 to 93599 on your photo ID, to buy and to get in.",
-          "A ticket does not hold your date. You also need a park reservation each day, and those for this offer are limited.",
+          "You must live in ZIP codes 90000 to 93599 and show valid government photo ID, to buy and to get in.",
+          "A ticket does not hold your date. You also need a park reservation each day, and those for this offer are limited. Blockout dates are mentioned but not listed.",
           "Tickets are nonrefundable, and days you have not used by May 27, 2027 are lost."
         ],
         "how": [
-          "Pick your 3 dates and check Disneyland's reservation calendar first.",
+          "Pick your 3 dates and check that park reservations are open for them.",
           "Buy on Disneyland's resident offer page with a credit card tied to your Southern California ZIP code (up to 5 tickets a day).",
-          "Reserve a park for each person and each day, then bring your photo ID.",
-          "No end date is posted, and Disney can stop sales at any time."
+          "Reserve a park for each person and each day, then bring your photo ID."
         ],
         "extra_sources": [
           {
@@ -5766,10 +5763,9 @@
         ],
         "things_to_do": {
           "items": [
-            "Lunar New Year at Disney California Adventure, January 22 to February 21, with Mulan's procession.",
             "\"Bluey's Best Day Ever!\" at Disneyland Park on select days. Bluey and Bingo start meeting kids at Disney California Adventure on May 25.",
-            "From February 19: a new run of the \"World of Color\" water show at Disney California Adventure and \"Remember... Dreams Come True\" at Disneyland Park, with fireworks on select evenings.",
-            "Food & Wine Festival at Disney California Adventure, March 5 to April 26."
+            "Lunar New Year at Disney California Adventure, January 22 to February 21, with Mulan's procession.",
+            "From February 19: the \"World of Color\" water show at Disney California Adventure and \"Remember... Dreams Come True\" at Disneyland Park, with fireworks on select evenings."
           ],
           "source": {
             "label": "Disney Parks Blog: Disneyland in 2027",
@@ -5790,9 +5786,9 @@
         ],
         "post": {
           "title": "Disneyland for Southern California residents: 3 days for $249 a person",
-          "hook": "Live in Southern California? Disneyland's 3-day, two-park ticket is $249 a person (ages 3+) for visits January 4 to May 27.",
-          "verdict": "Only for families in ZIP codes 90000 to 93599.",
-          "catch": "The catch: photo ID required, park reservations are limited, and tickets are nonrefundable."
+          "hook": "SoCal families: 3 days at both Disneyland parks for $249 each (ages 3+), January 4 to May 27.",
+          "verdict": "Only for ZIP codes 90000 to 93599.",
+          "catch": "The catch: photo ID, limited park reservations, no refunds, paid parking."
         },
         "hero_image": {
           "slug": "disneyland-sleeping-beauty-castle-2019",
@@ -5800,7 +5796,7 @@
           "caption": "Sleeping Beauty Castle at Disneyland Park in Anaheim, California, in 2019 (not taken by Family Tripwise; the park may have changed)."
         },
         "verdict_pill": "Only for SoCal residents",
-        "eligibility": "Southern California residents only",
+        "eligibility": "SoCal residents only",
         "og_image": "images/og/deals/disneyland-southern-california-resident-tickets.png"
       }
     }
