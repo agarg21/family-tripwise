@@ -12795,7 +12795,7 @@
         {
           "id": "skydeck-holidays",
           "label": "Open on Christmas Day",
-          "note": "from ≈ $112 for 4 (check hours); Maggie Daley skating; Morton Arboretum grounds",
+          "note": "from ≈ $112 for 4 (check hours); Maggie Daley skating",
           "from": "2026-12-15",
           "until": "2026-12-25",
           "days_link": true
@@ -12939,10 +12939,10 @@
           {
             "name": "Fireside Restaurant",
             "url": "https://www.firesidechicago.com/menu",
-            "place": "5739 N. Ravenswood Ave., Edgewater, North Side",
+            "place": "5739 N. Ravenswood Ave., North Side",
             "when": "11 a.m. to 10 p.m., per one guide",
             "cost": 46,
-            "note": "$15 burger, $7.95 kids' meal, regular menu. Holiday dinner specials have no price posted"
+            "note": "$15 burger, $7.95 kids' meal on the regular menu. Call to check it runs that day"
           },
           {
             "name": "Fogo de Chão (Brazilian grill)",
@@ -12970,13 +12970,13 @@
             "place": "Inside Eataly, River North",
             "when": "11 a.m. to 11 p.m.",
             "cost": 232,
-            "note": "From $58 each if all 4 take the three-course menu, per a local guide. No child price posted"
+            "note": "From $58 each if all 4 take the three-course menu, per a local guide. No child price"
           },
           {
             "name": "Miru brunch buffet",
             "url": "https://www.mirurestaurant.com/events/christmas-day-brunch-at-miru/",
             "place": "St. Regis hotel, 401 E. Wacker Dr.",
-            "when": "From 9 a.m.; ask when it ends",
+            "when": "From 9 a.m. to at least 2 p.m.",
             "cost": 375,
             "kids": [
               0,
@@ -12991,24 +12991,24 @@
             "text": "Fogo de Chão. Its own page posts Christmas Day hours, and the 4-year-old eats free. With two kids 6 and under it is ≈ $146."
           },
           {
+            "label": "What you'll really pay",
+            "text": "add about 32% downtown for 11.75% restaurant tax and a 20% tip. Fogo becomes ≈ $240. Miru, with its service fee, ≈ $507."
+          },
+          {
             "label": "On a budget",
-            "text": "Fireside is ≈ $60 for 4 with tax and tip. It is on the North Side, not downtown. Call for that day's menu."
+            "text": "Fireside is ≈ $60 for 4 with tax and tip. It is on the North Side, not downtown. It also has salmon and prime rib specials, with no price posted."
           },
           {
             "label": "A full Christmas Day",
             "text": "Skydeck (from ≈ $112 for 4; check its hours), then Fogo. From ≈ $352 for 4, our estimate with tax and tip on the meal, before parking."
           },
           {
+            "label": "Dec 24 to 26 for 4",
+            "text": "the Children's Museum on Dec 24, Skydeck and Fogo on Dec 25, ZooLights on Dec 26: from ≈ $480, before other meals and transport."
+          },
+          {
             "label": "Also open, but no prices we could read",
-            "text": "Eleven City Diner in the South Loop, 8:30 a.m. to 5 p.m., and Carmine's on Rush Street, 11 a.m. to 9 p.m."
-          },
-          {
-            "label": "Deep dish",
-            "text": "Giordano's by Millennium Park is closed on Christmas Day. Call any other pizza place first."
-          },
-          {
-            "label": "What you'll really pay",
-            "text": "add about 32% downtown for 11.75% restaurant tax and a 20% tip. Fogo becomes ≈ $240. Miru, with its service fee, ≈ $507."
+            "text": "Eleven City Diner in the South Loop, 8:30 a.m. to 5 p.m., and Carmine's on Rush Street, 11 a.m. to 9 p.m. Giordano's deep dish by Millennium Park is closed."
           },
           {
             "label": "Book this week",
@@ -13041,11 +13041,11 @@
             "url": "https://fogodechao.com/holidays-with-fogo/"
           },
           {
-            "label": "State and Lake on OpenTable",
+            "label": "State and Lake on OpenTable (copy from Nov 12)",
             "url": "https://www.opentable.com/state-and-lake-chicago-tavern?cta_type=reserve"
           },
           {
-            "label": "Chili Chili guide (Dec 14; State and Lake child price)",
+            "label": "Chili Chili guide (Dec 14; State and Lake prices)",
             "url": "https://www.chilichili.net/527590/guide-christmas-2026-restaurant-and-bar-specials-in-chicago/"
           },
           {
@@ -13084,7 +13084,8 @@
             "label": "Civic Federation (tax)",
             "url": "https://civicfed.org/sites/default/files/2026-05/ChicagoConsumerTaxReport2026_0.pdf"
           }
-        ]
+        ],
+        "low_note": "regular menu"
       }
     },
     "boston": {
