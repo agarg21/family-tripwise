@@ -41,18 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l1abf3002a8a3": "2026-12-18T00:00Z",
-    "tb09d4e9224f7": "2026-12-18T00:00Z",
-    "lc384ed9e9ff0": "2026-12-18T00:00Z",
-    "tbff54e8417ba": "2026-12-18T00:00Z",
-    "la22a9dd2c9bb": "2026-12-18T00:00Z",
-    "t0f1135db5fc5": "2026-12-18T00:00Z",
-    "l37cedd2b71f8": "2026-12-18T00:00Z",
-    "tb2cb44c437ef": "2026-12-18T00:00Z",
-    "l68e68275499c": "2026-12-18T00:00Z",
-    "t625162939d06": "2026-12-18T00:00Z",
-    "lfa840f0cb8e0": "2026-12-18T00:00Z",
-    "tb2ad19088b7e": "2026-12-18T00:00Z",
     "l022c88dbf070": "2026-12-18T01:00Z",
     "t04e509aca682": "2026-12-18T01:00Z",
     "l7bab20993c3b": "2026-12-18T06:00Z",
@@ -492,9 +480,24 @@
     "l896d0545aba8": "2026-12-22T23:00Z",
     "t74e071dc3b3a": "2026-12-22T23:00Z",
     "l63e208ff9f4a": "2026-12-22T23:00Z",
-    "t9cd35a436574": "2026-12-22T23:00Z"
+    "t9cd35a436574": "2026-12-22T23:00Z",
+    "l0c2166afc2ce": "2026-12-23T00:00Z",
+    "te3c0345faee4": "2026-12-23T00:00Z",
+    "l1f253e3e1504": "2026-12-23T00:00Z",
+    "t5d374417ddf8": "2026-12-23T00:00Z",
+    "le36c1dc09f1f": "2026-12-23T00:00Z",
+    "td923f2bd3353": "2026-12-23T00:00Z",
+    "lfa3bf38ec2f6": "2026-12-23T00:00Z",
+    "tf8b7c1227938": "2026-12-23T00:00Z",
+    "l1e5b21e9d2ad": "2026-12-23T00:00Z",
+    "tea97ead7bf32": "2026-12-23T00:00Z"
   },
   "recent": [
+    {"k":"1f253e3e1504","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/annual-senior-luncheon-holiday-party-benefits-ada-s-mckinley-community-services/","h":"Annual senior luncheon holiday party benefits Ada S. McKinley Community Services","p":"2026-12-18T00:04Z","fs":"2026-12-18T00:04Z","t":"2026-12-18T00:04Z","s":5,"g":{"fit":["city:Chicago","topic:holiday"],"novelty":["published<24h"],"actionable":["date:wednesday"]}},
+    {"k":"1e5b21e9d2ad","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/teen-tiger-bay-state-forest-attack-child-porn-charges/74737332","h":"Teen accused in Tiger Bay State Forest attack now faces 5 new charges","p":"2026-12-17T23:48Z","fs":"2026-12-18T00:04Z","t":"2026-12-17T23:48Z","s":5,"g":{"fit":["city:Orlando (local outlet)","family:child"],"novelty":["new","published<24h"],"actionable":[]}},
+    {"k":"0c2166afc2ce","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/long-island-village-faces-backlash-over-enforcing-parking-meters-during-holidays/","h":"Long Island village faces backlash over enforcing parking meters during holidays","p":"2026-12-17T23:46Z","fs":"2026-12-18T00:04Z","t":"2026-12-17T23:46Z","s":7,"g":{"fit":["city:New York City","topic:holidays,holiday"],"novelty":["new","published<24h"],"actionable":["place:long island"]},"e":["long island"],"f":"t-db25fe5b1d","pr":"normal"},
+    {"k":"e36c1dc09f1f","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego/point-loma-letter-carrier-holidays/","h":"San Diego mail carrier delivers holiday cheer amid busiest shipping week","p":"2026-12-17T23:38Z","fs":"2026-12-18T00:04Z","t":"2026-12-17T23:38Z","s":6,"g":{"fit":["city:San Diego","topic:holiday,christmas"],"novelty":["announces","published<24h"],"actionable":[]}},
+    {"k":"fa3bf38ec2f6","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/lifestyle/exploring-san-diego/community/project-literacy/free-san-diego-tutoring-program-boosts-student-literacy-breaks-cycle-of-poverty","h":"Free San Diego tutoring program boosts student literacy, breaks cycle of poverty","p":"2026-12-17T23:05Z","fs":"2026-12-18T00:04Z","t":"2026-12-17T23:05Z","s":7,"g":{"fit":["city:San Diego","family:all ages"],"novelty":["published<24h"],"actionable":["date:mondays","place:san diego central library","price:free"]},"e":["san diego central library"],"f":"t-f3daa7e10d","pr":"normal"},
     {"k":"648c17674aaf","c":"San Diego","o":"kpbs.org","n":"KPBS (Arts & Culture)","u":"https://www.kpbs.org/news/arts-culture/2026/12/17/mission-san-luis-rey-offers-a-unique-holiday-experience-and-history-lessons-too","h":"Mission San Luis Rey offers a unique holiday experience and history lessons too","p":"2026-12-17T22:31Z","fs":"2026-12-17T23:03Z","t":"2026-12-17T22:31Z","s":4,"g":{"fit":["city:San Diego (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":["date:today"]}},
     {"k":"9da6ebe3fb30","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/weather/2026/12/17/update-on-weekend-rain-chances-next-weeks-cold-front/","h":"Small Sunday rain chance and BIG temperature swings Christmas week","p":"2026-12-17T22:26Z","fs":"2026-12-17T23:03Z","t":"2026-12-17T22:26Z","s":4,"g":{"fit":["city:San Antonio (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:sunday"]}},
     {"k":"896d0545aba8","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/news/texas-news/the-santa-ana-wildlife-refuge-is-a-construction-site-now/","h":"The Santa Ana Wildlife Refuge is a construction site now","p":"2026-12-17T22:21Z","fs":"2026-12-17T23:03Z","t":"2026-12-17T22:21Z","s":6,"g":{"fit":["city:San Antonio","topic:santa"],"novelty":["first","published<24h"],"actionable":[]}},
@@ -516,11 +519,6 @@
     {"k":"41a0a6586e0e","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/suspect-accused-filming-disabled-mans-beating-faces-5-new-child-pornography-charges/O3LDL6GVDFDF3F67FISLVP6FYE/","h":"Suspect accused of filming disabled man's beating faces 5 new child pornography charges","p":"2026-12-17T20:08Z","fs":"2026-12-17T21:05Z","t":"2026-12-17T20:08Z","s":6,"g":{"fit":["city:Orlando (local outlet)","family:child"],"novelty":["new","published<24h"],"actionable":["date:friday"]}},
     {"k":"f6679e1e1f7d","c":"New York City","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/music/this-little-underground/future-bartenderz-and-friends-pay-tribute-to-the-velvet-underground-and-the-factory/","h":"Future Bartenderz and friends pay tribute to the Velvet Underground and the Factory","p":"2026-12-17T20:08Z","fs":"2026-12-17T21:05Z","t":"2026-12-17T20:08Z","s":4,"g":{"fit":["city:New York City","topic:light show"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"6af0405b2292","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/health/san-diego-early-flu-surge/","h":"San Diego sees earliest holiday flu surge in four years","p":"2026-12-17T19:52Z","fs":"2026-12-17T20:04Z","t":"2026-12-17T19:52Z","s":8,"g":{"fit":["city:San Diego","family:children","topic:holiday,holidays"],"novelty":["this season","published<24h"],"actionable":[]},"f":"t-24c0e809fb","pr":"normal"},
-    {"k":"0596bbbc100e","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/magics-star-tree-holiday-party-is-set-december-18-kia-center/OUZKOLAZXJFKRJRWGRL5VW5TNU/","h":"Magic's Star Tree holiday party is set for December 18 at Kia Center","p":"2026-12-17T19:29Z","fs":"2026-12-17T20:04Z","t":"2026-12-17T19:29Z","s":8,"g":{"fit":["city:Orlando","topic:holiday"],"novelty":["announced","published<24h"],"actionable":["date:december 18","place:kia center"]},"e":["kia center"],"f":"t-c8a35ce051","pr":"normal"},
-    {"k":"01d322202ac8","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/gov-kathy-hochul-signs-kyras-law-to-protect-children-from-parental-abuse","h":"NY Gov. Hochul signs Kyra's Law, to protect kids from parental abuse in custody cases","p":"2026-12-17T18:53Z","fs":"2026-12-17T19:04Z","t":"2026-12-17T18:53Z","s":3,"g":{"fit":["city:New York City (local outlet)","family:kids"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"3be94795a472","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/applications-for-free-2-k-in-nyc-to-open-four-months-earlier/","h":"Applications for free 2-K in NYC to open four months earlier","p":"2026-12-17T18:43Z","fs":"2026-12-17T19:04Z","t":"2026-12-17T18:43Z","s":6,"g":{"fit":["city:New York City","family:families"],"novelty":["published<24h"],"actionable":["date:feb. 11","price:free"]}},
-    {"k":"cf45348027a6","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/furry-friend-finder-meet-percy/","h":"Furry Friend Finder: Meet Percy","p":"2026-12-17T18:40Z","fs":"2026-12-17T19:04Z","t":"2026-12-17T18:40Z","s":3,"g":{"fit":["city:New York City (local outlet)","family:family"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"1ba6c2533c85","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/beetlejuice-tickets-now-sale-may-2027-run-orlando/W6D6BEBLS5BTNPSEX6SBUJ3KIU/","h":"'Beetlejuice' tickets now on sale for May 2027 run in Orlando","p":"2026-12-17T18:26Z","fs":"2026-12-17T19:04Z","t":"2026-12-17T18:26Z","s":7,"g":{"fit":["city:Orlando","topic:disney"],"novelty":["published<24h"],"actionable":["date:may 11","place:orlando's walt disney theater","price:tickets"]},"d":1,"e":["orlando's walt disney theater"],"f":"t-a5ea1a8a6f","pr":"normal"},
-    {"k":"8c13b5acf699","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/community/storytime/storytime-abc-10news-delivers-books-to-first-graders-at-vista-school","h":"Storytime: ABC 10News delivers books to first graders at Vista school","p":"2026-12-17T18:25Z","fs":"2026-12-17T19:04Z","t":"2026-12-17T18:25Z","s":7,"g":{"fit":["city:San Diego (local outlet)","family:children's","topic:holiday,christmas"],"novelty":["first","published<24h"],"actionable":[]},"f":"t-63f7bed2c7","pr":"normal"}
+    {"k":"0596bbbc100e","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/magics-star-tree-holiday-party-is-set-december-18-kia-center/OUZKOLAZXJFKRJRWGRL5VW5TNU/","h":"Magic's Star Tree holiday party is set for December 18 at Kia Center","p":"2026-12-17T19:29Z","fs":"2026-12-17T20:04Z","t":"2026-12-17T19:29Z","s":8,"g":{"fit":["city:Orlando","topic:holiday"],"novelty":["announced","published<24h"],"actionable":["date:december 18","place:kia center"]},"e":["kia center"],"f":"t-c8a35ce051","pr":"normal"}
   ]
 }
