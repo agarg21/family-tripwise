@@ -818,7 +818,12 @@ test("San Diego: Las Posadas and La Pastorela show dated, labelled facts and lea
   const play = card("la-pastorela", "2026-12-18");
   const [adult, child] = play.match(/\$(\d+) adults and \$(\d+) under 12/).slice(1).map(Number);
   assert.match(play, new RegExp(`≈ \\$${2 * adult + 2 * child}[\\s\\S]*unofficial price`));
-  assert.match(play, /already sold out by Dec 17, per KPBS/);
+  assert.match(play, /holiday-card-glance">[^\n]*some sold out/);
+  assert.match(play, /KPBS reported the sell-outs on Dec 17/);
+  assert.equal((play.match(/showed no price|lists dates but no price/g) ?? []).length, 1, "the missing official price is said once per card");
+  // Phones give outing names the wider column, San Diego only so far (design P2, Dec 18).
+  assert.match(page("2026-12-18"), /holiday-table-city holiday-table-names/);
+  assert.doesNotMatch(holidayCityPage("orlando", data, "2026-12-18"), /holiday-table-names/);
   assert.match(card("la-pastorela", "2026-12-22"), /Last show: Tue Dec 22/);
   assert.doesNotMatch(card("la-pastorela", "2026-12-21"), /2 p\.m\.|Dec 19|Dec 20/);
   assert.doesNotMatch(page("2026-12-23"), /Pastorela/);

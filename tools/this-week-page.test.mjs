@@ -226,3 +226,13 @@ test("the Black Friday page is promoted only during the sales", () => {
   assert.doesNotMatch(after, /Black Friday/);
   assert.match(after, /Theme park passes:/);
 });
+
+test("San Diego's free weekend: Las Posadas shows both start times, the boat parade its last night (read Dec 15-17)", () => {
+  const card = (id, day) => thisWeekPage(items, day).match(new RegExp(`id="${id}"[\\s\\S]*?</article>`))?.[0] ?? "";
+  const walk = card("san-diego-las-posadas-2026", "2026-12-18");
+  assert.match(walk, /News sites say 5 to 7 p\.m\.; the tourism board says 4 p\.m\./);
+  assert.match(walk, /Not the venue:[\s\S]*Times of San Diego/);
+  assert.equal(card("san-diego-las-posadas-2026", "2026-12-20"), "");
+  assert.match(card("san-diego-bay-parade-of-lights-2026", "2026-12-20"), /5:30 p\.m\./);
+  assert.equal(card("san-diego-bay-parade-of-lights-2026", "2026-12-21"), "");
+});

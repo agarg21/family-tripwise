@@ -2237,6 +2237,71 @@
           }
         }
       ]
+    },
+    {
+      "id": "san-diego-las-posadas-2026",
+      "type": "event",
+      "city": "San Diego",
+      "title": "Las Posadas in Old Town San Diego: free Christmas procession, Sat Dec 19",
+      "when": "Saturday, December 19, 2026, Old Town San Diego State Historic Park. Two news reports say it starts at 5 p.m., one of them to 7 p.m.; Visit San Diego's listing says 4 p.m., so check before you go.",
+      "cost": "Free, per Visit San Diego.",
+      "booking": "The listing shows no sign-up. Parking around Old Town is limited; organizers suggest arriving early or taking transit, per GSM News.",
+      "family": "You walk from stop to stop, six in all, as Joseph and Mary look for a room. Everyone joins the call-and-response verses, then there's live music and refreshments. We found no stroller notes.",
+      "official_url": "https://www.sandiego.org/events-festivals/las-posadas-in-old-town-san-diego/78ad5e38cc5811f1a7f2",
+      "source_label": "Visit San Diego listing (the tourism board)",
+      "more_sources": [
+        {
+          "label": "Times of San Diego weekend guide: 5 p.m. start (news, Dec 17)",
+          "url": "https://timesofsandiego.com/san-diego-events/2026/12/17/san-diego-weekend-guide-dec-18-20-holiday-home-stretch/",
+          "outside": true
+        },
+        {
+          "label": "GSM News: 5 to 7 p.m. and parking (news, Dec 14)",
+          "url": "https://gsmglobalnews.com/article/d20261214-bfrb23.html",
+          "outside": true
+        }
+      ],
+      "observed_on": "2026-12-17",
+      "starts_on": "2026-12-19",
+      "sort_on": "2026-12-19",
+      "expires_on": "2026-12-19",
+      "third_party": false,
+      "post": {
+        "when": "Sat Dec 19, Old Town. News sites say 5 to 7 p.m.; the tourism board says 4 p.m. start. Check first.",
+        "cost": "Free, per Visit San Diego.",
+        "catch": "Parking is limited. Arrive early or take transit.",
+        "chip": "Walk with Joseph and Mary through six stops, then live music and refreshments."
+      }
+    },
+    {
+      "id": "san-diego-bay-parade-of-lights-2026",
+      "type": "event",
+      "city": "San Diego",
+      "title": "San Diego Bay Parade of Lights: free boat parade, last night Sun Dec 20",
+      "when": "Sunday, December 20, 2026. Boats leave Shelter Island at 5:30 p.m. and reach the downtown Embarcadero later, about 6:10 to 6:40 p.m. per the San Diego Symphony, subject to change.",
+      "cost": "Free to watch, per the parade organizer.",
+      "booking": "Nothing to book to watch from shore. Parking is limited, and the organizer suggests the trolley.",
+      "family": "It takes about an hour to pass any one spot. The organizer says the north and south ends of the Embarcadero are less crowded.",
+      "official_url": "https://sdparadeoflights.org/parade-schedule-route/",
+      "source_label": "Parade organizer's schedule and route",
+      "more_sources": [
+        {
+          "label": "San Diego Symphony: passing time at the Embarcadero (read Dec 9)",
+          "url": "https://www.sandiegosymphony.org/performances/noel-noel-2026-rady-shell/",
+          "outside": true
+        }
+      ],
+      "observed_on": "2026-12-15",
+      "starts_on": "2026-12-13",
+      "sort_on": "2026-12-20",
+      "expires_on": "2026-12-20",
+      "third_party": false,
+      "post": {
+        "when": "Sun Dec 20. Leaves Shelter Island at 5:30 p.m., downtown about 6:10 to 6:40 p.m.",
+        "cost": "Free to watch from shore.",
+        "catch": "Parking is limited; the organizer suggests the trolley.",
+        "chip": "About an hour to pass any one spot. The Embarcadero's north and south ends are less crowded."
+      }
     }
   ]
 }

@@ -3,6 +3,7 @@
   "cities": {
     "san-diego": {
       "compact_cards": true,
+      "table_wide_names": true,
       "place": "San Diego",
       "short": "San Diego",
       "seo_title": "San Diego Christmas With Kids: Free Events, Family of 4 Cost",
@@ -444,13 +445,14 @@
           "id": "las-posadas",
           "name": "Las Posadas in Old Town",
           "place": "Plaza de Armas, Old Town San Diego State Historic Park, 4002 Wallace St",
+          "table_place": "Old Town San Diego State Historic Park",
           "dates": "Sat Dec 19, 2026, 5 p.m. in two news reports, to 7 p.m. in one. Visit San Diego says 4 p.m., so check before you go",
           "table_when": "Sat Dec 19, 5 to 7 p.m. (one listing says 4)",
           "answer_when": "Sat Dec 19, 5 to 7 p.m. (one listing says 4)",
           "start_on": "2026-12-19",
           "end_on": "2026-12-19",
           "free": true,
-          "cost_note": "Free, per Visit San Diego.",
+          "cost_note": "No charge, per Visit San Diego.",
           "kids": [
             "A Christmas procession acting out Joseph and Mary's search for a room, with six stops and call-and-response verses",
             "Live music and refreshments afterward",
@@ -996,6 +998,7 @@
           "id": "la-pastorela",
           "name": "La Pastorela: A Shepherd's Tale",
           "place": "Southwestern College Performing Arts Center, 900 Otay Lakes Road, Chula Vista",
+          "table_place": "Southwestern College, Chula Vista",
           "dates": [
             {
               "text": "Nightly to Tue Dec 22, 2026 at 7 p.m.; also Sat Dec 19 and Sun Dec 20 at 2 p.m.",
@@ -1019,11 +1022,11 @@
           ],
           "table_when": [
             {
-              "text": "Nightly to Dec 22, 7 p.m.; weekend 2 p.m.",
+              "text": "Nightly to Dec 22, 7 p.m.; weekend 2 p.m.; some sold out",
               "until": "2026-12-20"
             },
             {
-              "text": "To Dec 22, 7 p.m.",
+              "text": "To Dec 22, 7 p.m.; some sold out",
               "from": "2026-12-21",
               "until": "2026-12-22"
             }
@@ -1032,17 +1035,17 @@
           "start_on": "2026-12-17",
           "end_on": "2026-12-22",
           "free": false,
-          "cost_note": "The theater company's page lists dates but no price.",
-          "outside_price": "≈ $70 for 4, our sum from the San Ysidro run's prices (read Dec 17); some shows sold out",
+          "cost_note": "Neither mentions fees.",
+          "outside_price": "≈ $70 for 4, our sum from its shows in San Ysidro earlier this month (read Dec 17)",
           "outside_first": true,
-          "cost_priced": "$25 adults and $10 under 12 at this month's San Ysidro run, per The Front, an arts center there. The Star-News gives $10 to $25 a ticket after listing both runs. Neither mentions fees.",
+          "cost_priced": "$25 adults and $10 under 12 at this month's San Ysidro run, per The Front, an arts center there. The Star-News gives $10 to $25 a ticket after listing both runs.",
           "kids": [
             "A lighthearted Christmas play: shepherds walk to Bethlehem while meeting obstacles and temptations",
             "The audience joins in, and it ends with a piñata, per KPBS",
             "Mostly in English, with carols in English and Spanish"
           ],
           "extra_label": "How to book",
-          "extra": "Tickets are sold through the theater company's site. Some shows had already sold out by Dec 17, per KPBS.",
+          "extra": "Buy through the theater company's site, and check your night first: KPBS reported the sell-outs on Dec 17.",
           "watch": [
             {
               "text": "No run time or minimum age is posted. With little ones, pick a 2 p.m. weekend show over the 7 p.m. ones. We saw no parking rate.",
@@ -1517,7 +1520,7 @@
         {
           "id": "holiday-wonderland",
           "label": "Our pick for under 6",
-          "note": "{cost:holiday-wonderland}, nightly from 4 p.m. to Dec 23: real snow, a train and Santa in one ticket. From Dec 25: {link:jungle-bells|Jungle Bells} at the zoo, {cost:jungle-bells}",
+          "note": "{cost:holiday-wonderland}, to Dec 23: real snow, a train and Santa in one ticket. From Dec 25: {link:jungle-bells|Jungle Bells}, {cost:jungle-bells}",
           "until": "2026-12-23"
         },
         {

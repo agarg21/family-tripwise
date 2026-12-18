@@ -534,7 +534,8 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const datedPlans = [...new Set(city.picks.filter((p) => today <= p.until && !(p.from && today < p.from)).map((p) => (/^(?:This weekend, Dec 18|Sunday, Dec 20)/.test(p.label) ? "this weekend" : p.label === "Dec 26 to 30" ? p.label : "")).filter(Boolean))];
   const nyeFirst = newYearsOn(city, today) && today > dayBefore(`${city.new_years.until.slice(0, 4)}-12-26`);
   const also = city.also.items.filter((i) => today <= i.until);
-  const rows = events.map((ev) => `              <tr><th scope="row"><a href="#${e(ev.id)}">${e(ev.name)}</a><small>${e(ev.place)}</small><small class="holiday-when-inline">${whenText(ev, today)}</small></th><td class="holiday-when">${whenText(ev, today)}</td><td class="holiday-cost">${costCell(ev, today)}</td></tr>`).join("\n");
+  // table_place (event) and table_wide_names (city): a short place line and a wider name column on phones (design P2, San Diego 12-18).
+  const rows = events.map((ev) => `              <tr><th scope="row"><a href="#${e(ev.id)}">${e(ev.name)}</a><small>${e(ev.table_place ?? ev.place)}</small><small class="holiday-when-inline">${whenText(ev, today)}</small></th><td class="holiday-when">${whenText(ev, today)}</td><td class="holiday-cost">${costCell(ev, today)}</td></tr>`).join("\n");
   const plural = events.length === 1 ? "outing" : `${events.length} outings`;
   const img = imageLock[city.hero_slug];
   const photoCredit = (p) => `Photo: ${e(p.artist.split(" from ")[0])} via <a href="${e(p.source_page)}">Wikimedia Commons</a>, ${p.license_url ? `<a href="${e(p.license_url)}">${e(p.license)}</a>` : e(p.license)}. Resized and cropped.`;
@@ -579,7 +580,7 @@ ${news.length ? `      <section class="container holiday-news" aria-label="${e(c
       </section>\n` : ""}${nyeFirst ? newYearsSection(city, events, today) : ""}      <section class="container page-section" aria-labelledby="holiday-table-title">
         <h2 id="holiday-table-title">Compare ${events.length === 1 ? "the outing" : `the ${plural}`}, free first</h2>
         <div class="holiday-table-wrap">
-          <table class="holiday-table holiday-table-city">
+          <table class="holiday-table holiday-table-city${city.table_wide_names ? " holiday-table-names" : ""}">
             <caption><span>Family of 4: ${e(city.party)}.${anyCost ? ` ${e(city.table_note)}` : ""} Travel and food not counted.</span></caption>
             <thead><tr><th scope="col">Outing</th><th scope="col">Dates</th><th scope="col">Tickets for 4</th></tr></thead>
             <tbody>

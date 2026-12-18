@@ -3086,6 +3086,8 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
 @media (max-width: 480px) {
   .holiday-table-city th:nth-child(2), .holiday-table-city td.holiday-when { display: none; }
   .holiday-table-city tbody th small.holiday-when-inline { display: block; color: var(--c-ink); }
+  .holiday-table-names { table-layout: fixed; }
+  .holiday-table-names th:first-child { width: 60%; }
 }
 .holiday-table .holiday-cost small, .holiday-table .holiday-when small { display: block; font-size: var(--t-sm); font-weight: 400; color: var(--c-ink-muted); }
 .holiday-page .page-hero p.contributor-credit { max-width: none; }

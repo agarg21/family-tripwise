@@ -54,68 +54,68 @@
       }
     },
     {
-      "id": "2026-12-18-dc-ankylosaurus-skull-2026",
-      "item_id": "dc-ankylosaurus-skull-2026",
+      "id": "2026-12-18-san-diego-las-posadas-2026",
+      "item_id": "san-diego-las-posadas-2026",
       "kind": "this-week",
       "scheduled_at": "2026-12-18T12:30:00-05:00",
-      "expires_at": "2027-01-03T00:00:00-05:00",
+      "expires_at": "2026-12-19T00:00:00-05:00",
       "source": {
-        "official_url": "https://www.si.edu/newsdesk/releases/smithsonian-acquires-exceptionally-complete-skull-iconic-armored-dinosaur-lived",
-        "label": "Smithsonian news release (Dec 2)",
-        "observed_on": "2026-12-14"
+        "official_url": "https://www.sandiego.org/events-festivals/las-posadas-in-old-town-san-diego/78ad5e38cc5811f1a7f2",
+        "label": "Visit San Diego listing (the tourism board)",
+        "observed_on": "2026-12-17"
       },
       "page": "https://familytripwise.com/this-week/",
       "image": {
-        "path": "site/social/cards/dc-ankylosaurus-skull-2026-71d5505d01.jpg",
-        "url": "https://familytripwise.com/social/cards/dc-ankylosaurus-skull-2026-71d5505d01.jpg",
+        "path": "site/social/cards/san-diego-las-posadas-2026-04c323461b.jpg",
+        "url": "https://familytripwise.com/social/cards/san-diego-las-posadas-2026-04c323461b.jpg",
         "width": 1080,
         "height": 1350,
-        "alt": "Family event · Washington, DC. Rare dinosaur skull in Washington, DC: free to Jan 3. Checked on the official page December 14, 2026."
+        "alt": "Family event · San Diego. Las Posadas in Old Town San Diego: free Christmas procession, Sat Dec 19. Checked on the official page December 17, 2026."
       },
       "platforms": {
         "threads": {
-          "text": "Rare dinosaur skull in Washington, DC: free to Jan 3\n\nWhen: Opens Dec 18. 10 a.m.-5:30 p.m. daily; closed Dec 25. Natural History Museum, National Mall.\n\nCost: Free, no tickets needed.\n\nArmored dinosaur, Ankylosaurus: the 4th skull ever found, says the Smithsonian. Not a full skeleton.\n\nChecked on si.edu on December 14.\n\n#WashingtonDCWithKids",
-          "link": "https://familytripwise.com/this-week/?utm_source=threads&utm_medium=social&utm_campaign=2026-12-18-dc-ankylosaurus-skull-2026#dc-ankylosaurus-skull-2026"
+          "text": "Las Posadas in Old Town San Diego: free Christmas procession, Sat Dec 19\n\nWhen: Sat Dec 19, Old Town. News sites say 5 to 7 p.m.; the tourism board says 4 p.m. start. Check first.\n\nCost: Free, per Visit San Diego.\n\nParking is limited. Arrive early or take transit.\n\nChecked on sandiego.org on December 17.\n\n#SanDiegoWithKids",
+          "link": "https://familytripwise.com/this-week/?utm_source=threads&utm_medium=social&utm_campaign=2026-12-18-san-diego-las-posadas-2026#san-diego-las-posadas-2026"
         },
         "facebook": {
-          "text": "Rare dinosaur skull in Washington, DC: free to Jan 3\n\nWhen: Opens Dec 18. 10 a.m.-5:30 p.m. daily; closed Dec 25. Natural History Museum, National Mall.\n\nCost: Free, no tickets needed.\n\nArmored dinosaur, Ankylosaurus: the 4th skull ever found, says the Smithsonian. Not a full skeleton.\n\nChecked on si.edu on December 14.",
-          "link": "https://familytripwise.com/this-week/?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-18-dc-ankylosaurus-skull-2026#dc-ankylosaurus-skull-2026"
+          "text": "Las Posadas in Old Town San Diego: free Christmas procession, Sat Dec 19\n\nWhen: Sat Dec 19, Old Town. News sites say 5 to 7 p.m.; the tourism board says 4 p.m. start. Check first.\n\nCost: Free, per Visit San Diego.\n\nParking is limited. Arrive early or take transit.\n\nChecked on sandiego.org on December 17.",
+          "link": "https://familytripwise.com/this-week/?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-18-san-diego-las-posadas-2026#san-diego-las-posadas-2026"
         },
         "pinterest": {
-          "title": "Rare dinosaur skull in Washington, DC: free to Jan 3",
-          "text": "When: Opens Dec 18. 10 a.m.-5:30 p.m. daily; closed Dec 25. Natural History Museum, National Mall.\n\nCost: Free, no tickets needed.\n\nArmored dinosaur, Ankylosaurus: the 4th skull ever found, says the Smithsonian. Not a full skeleton.\n\nChecked on si.edu on December 14.",
-          "link": "https://familytripwise.com/this-week/?utm_source=pinterest&utm_medium=social&utm_campaign=2026-12-18-dc-ankylosaurus-skull-2026#washington-dc"
+          "title": "Las Posadas in Old Town San Diego: free Christmas procession, Sat Dec 19",
+          "text": "When: Sat Dec 19, Old Town. News sites say 5 to 7 p.m.; the tourism board says 4 p.m. start. Check first.\n\nCost: Free, per Visit San Diego.\n\nParking is limited. Arrive early or take transit.\n\nChecked on sandiego.org on December 17.",
+          "link": "https://familytripwise.com/this-week/?utm_source=pinterest&utm_medium=social&utm_campaign=2026-12-18-san-diego-las-posadas-2026#san-diego"
         }
       }
     },
     {
-      "id": "2026-12-18-six-flags-fiesta-texas-gold-pass-silver-price",
-      "item_id": "six-flags-fiesta-texas-gold-pass-silver-price",
-      "kind": "deal",
+      "id": "2026-12-18-boston-pru-santa-in-the-city-2026",
+      "item_id": "boston-pru-santa-in-the-city-2026",
+      "kind": "this-week",
       "scheduled_at": "2026-12-18T19:30:00-05:00",
-      "expires_at": "2026-12-27T00:00:00-05:00",
+      "expires_at": "2026-12-19T00:00:00-05:00",
       "source": {
-        "official_url": "https://www.sixflags.com/fiestatexas/memberships-and-season-passes",
-        "label": "Six Flags Fiesta Texas Season Passes page",
-        "observed_on": "2026-12-16"
+        "official_url": "https://www.prudentialcenter.com/experiences/events/santa-in-the-city-2/",
+        "label": "Prudential Center page",
+        "observed_on": "2026-12-15"
       },
-      "page": "https://familytripwise.com/deals/six-flags-fiesta-texas-gold-pass-silver-price.html",
+      "page": "https://familytripwise.com/this-week/",
       "image": {
-        "path": "site/social/cards/six-flags-fiesta-texas-gold-pass-silver-price-31e467fbec.jpg",
-        "url": "https://familytripwise.com/social/cards/six-flags-fiesta-texas-gold-pass-silver-price-31e467fbec.jpg",
+        "path": "site/social/cards/boston-pru-santa-in-the-city-2026-abe84117f3.jpg",
+        "url": "https://familytripwise.com/social/cards/boston-pru-santa-in-the-city-2026-abe84117f3.jpg",
         "width": 1080,
         "height": 1350,
-        "alt": "Family Deal Check card: Near San Antonio? Six Flags Fiesta Texas's Gold Pass is now $90 a person, good for the rest of 2026 and all of 2027. Family of 4, 3 visits at $35 tickets, estimate: without the deal ≈ $420 · with it ≈ $360 · you save ≈ $60 (14%). Only for 3+ visits. The catch: fee and tax are extra, and no child price is shown. Book by December 27, 2026. Photo: A blue steel roller coaster with a red track and a tall loop rising beside a rocky quarry wall at Six Flags Fiesta Texas, under a blue sky with white clouds."
+        "alt": "Family event · Boston. Santa at the Prudential Center, Boston: Saturday, December 19. Checked on the official page December 15, 2026."
       },
       "platforms": {
         "threads": {
-          "text": "A family of 4 saves ≈ $60 (14%) over 3 visits at $35 tickets.\n\nNear San Antonio? Six Flags Fiesta Texas's Gold Pass is now $90 a person, good for the rest of 2026 and all of 2027.\n\nWithout the deal ≈ $420 · with it ≈ $360 (estimate).\n\nOnly for 3+ visits.\n\nThe catch: fee and tax are extra, and no child price is shown.\n\nBook by December 27, 2026.\n\nChecked on sixflags.com December 11 to 16.\n\n#SanAntonioWithKids",
-          "link": "https://familytripwise.com/deals/six-flags-fiesta-texas-gold-pass-silver-price.html?utm_source=threads&utm_medium=social&utm_campaign=2026-12-18-six-flags-fiesta-texas-gold-pass-silver-price"
+          "text": "Santa at the Prudential Center, Boston: Saturday, December 19\n\nWhen: Saturday, Dec 19, 12 to 6 p.m., the last date listed.\n\nCost: Photo packages start at $35.\n\nInside the Prudential Center (Hynes Court), Back Bay. No reservation details are posted.\n\nChecked on prudentialcenter.com on December 15.\n\n#BostonWithKids",
+          "link": "https://familytripwise.com/this-week/?utm_source=threads&utm_medium=social&utm_campaign=2026-12-18-boston-pru-santa-in-the-city-2026#boston-pru-santa-in-the-city-2026"
         },
         "pinterest": {
-          "title": "Six Flags Fiesta Texas Gold Pass: $90 a person for all of 2026 and 2027",
-          "text": "A family of 4 saves ≈ $60 (14%) over 3 visits at $35 tickets.\n\nNear San Antonio? Six Flags Fiesta Texas's Gold Pass is now $90 a person, good for the rest of 2026 and all of 2027.\n\nWithout the deal ≈ $420 · with it ≈ $360 (estimate).\n\nOnly for 3+ visits.\n\nThe catch: fee and tax are extra, and no child price is shown.\n\nBook by December 27, 2026.\n\nChecked on sixflags.com December 11 to 16.",
-          "link": "https://familytripwise.com/deals/?utm_source=pinterest&utm_medium=social&utm_campaign=2026-12-18-six-flags-fiesta-texas-gold-pass-silver-price"
+          "title": "Santa at the Prudential Center, Boston: Saturday, December 19",
+          "text": "When: Saturday, Dec 19, 12 to 6 p.m., the last date listed.\n\nCost: Photo packages start at $35.\n\nInside the Prudential Center (Hynes Court), Back Bay. No reservation details are posted.\n\nChecked on prudentialcenter.com on December 15.",
+          "link": "https://familytripwise.com/this-week/?utm_source=pinterest&utm_medium=social&utm_campaign=2026-12-18-boston-pru-santa-in-the-city-2026#boston"
         }
       }
     }
@@ -128,6 +128,18 @@
     {
       "item_id": "orlando-epic-universe-annual-pass-2026",
       "reason": "held at persona 3.87 (STATE); wait for the public pass sale"
+    },
+    {
+      "item_id": "dc-ankylosaurus-skull-2026",
+      "reason": "gives its slot to tomorrow's one-night Las Posadas; the skull shows to Jan 3"
+    },
+    {
+      "item_id": "six-flags-fiesta-texas-gold-pass-silver-price",
+      "reason": "open to Dec 27; moved to Dec 19"
+    },
+    {
+      "item_id": "busch-gardens-williamsburg-2027-fun-card",
+      "reason": "today is for this weekend's free events; the deal slot moves to Dec 19"
     }
   ]
 }
