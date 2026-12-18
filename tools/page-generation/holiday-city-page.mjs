@@ -427,6 +427,8 @@ ${items.map((it) => `              <tr><th scope="row"><a href="${e(it.id ? `#${
 
 // christmas_dinner (G16 trend flag, 12-17): where a family can eat on Christmas Day, lowest posted cost for 4 first. Every row is an
 // observed posted price, never a guess (low_note, high_note: a caveat on the lowest or highest price, shown in the answer box; caption_except: a row whose price has another basis); the note or the tips say so when a price comes only from a third party. Leaves after Dec 25.
+// tax_rate + tip_rate (Las Vegas, 12-18): each row also shows the total with tax and tip; phone: a tap-to-call number in the row;
+// a tip with more: true folds under more_label; sources_note: the long source list folds under "Read <date>, <note>".
 export function validateChristmasDinner(city) {
   const b = city.christmas_dinner;
   if (!b) return [];
@@ -441,31 +443,46 @@ export function validateChristmasDinner(city) {
     last = it.cost;
     const posted = (String(it.note).match(/\$\d+(?:\.\d+)?/g) ?? []).map((x) => Number(x.slice(1)));
     // kids: one price per child when the two pay differently (Fogo de Chão: 6 and under free, 7 to 12 half price).
-    const sum = it.kids ? 2 * posted[0] + it.kids.reduce((n, x) => n + x, 0) : /each if all 4/.test(it.note) ? 4 * posted[0] : 2 * posted[0] + 2 * posted[1];
+    const sum = dinnerSum(it);
     if (it.kids && (it.kids.length !== 2 || it.kids.some((x) => x > 0 && !posted.includes(x)))) errors.push(`christmas_dinner ${it.name}: both kids' prices must be in its note`);
     if (Math.round(sum) !== it.cost) errors.push(`christmas_dinner ${it.name}: cost must add up from the prices in its note`);
     if (it.kids?.includes(0) && !/free/i.test(it.note)) errors.push(`christmas_dinner ${it.name}: a free child must be named in its note`);
+    if (it.phone && it.phone.replace(/\D/g, "").length !== 10) errors.push(`christmas_dinner ${it.name}: phone needs 10 digits`);
     if (!(b.sources ?? []).some((src) => src.url === it.url)) errors.push(`christmas_dinner ${it.name}: url must be one of the sources`);
   }
+  if ((b.tax_rate == null) !== (b.tip_rate == null) || b.tax_rate > 0.2 || b.tip_rate > 0.3) errors.push("christmas_dinner: tax_rate and tip_rate go together, as fractions");
+  if ((b.tips ?? []).some((t) => t.more) !== Boolean(b.more_label)) errors.push("christmas_dinner: more_label names the folded tips");
   return errors;
 }
+// The exact sum behind a row's rounded cost, so tax and tip are added before rounding.
+const dinnerSum = (it) => {
+  const posted = (String(it.note).match(/\$\d+(?:\.\d+)?/g) ?? []).map((x) => Number(x.slice(1)));
+  return it.kids ? 2 * posted[0] + it.kids.reduce((n, x) => n + x, 0) : /each if all 4/.test(it.note) ? 4 * posted[0] : 2 * posted[0] + 2 * posted[1];
+};
 const dinnerOn = (city, today) => Boolean(city.christmas_dinner && today <= city.christmas_dinner.until);
 function christmasDinnerSection(city, today) {
   if (!dinnerOn(city, today)) return "";
   const b = city.christmas_dinner;
+  const tip = (t) => `<li><strong>${e(t.label)}:</strong> ${e(t.text).replaceAll("≈ $", "≈&nbsp;$")}</li>`;
+  const allIn = (it) => b.tax_rate == null ? "" : `<small class="holiday-nowrap"><strong>≈ $${Math.round(dinnerSum(it) * (1 + b.tax_rate + b.tip_rate))} with tax and tip</strong></small>`;
+  const phone = (it) => it.phone ? `<small><a class="holiday-nowrap" href="tel:+1${it.phone.replace(/\D/g, "")}">${e(it.phone)}</a></small>` : "";
+  const sources = b.sources.map((src) => `<a href="${e(src.url)}">${e(src.label)}</a>`).join(", ");
+  const more = b.tips.filter((t) => t.more);
   return `      <section class="container page-section" aria-labelledby="christmas-dinner">
         <h2 id="christmas-dinner">Where to eat on Christmas Day with kids, ${weekday(b.until)} ${short(b.until)}</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table holiday-table-city">
-            <caption><span>A short list we chose by price, hours and area, lowest cost first; others are open too. Cost for 4 (${e(b.party ?? city.party)}) is our estimate from posted prices, before tax, service and drinks${b.caption_except ? `, except ${e(b.caption_except)}` : ""}.</span></caption>
+            <caption><span>A short list we chose by price, hours and area, lowest cost first; others are open too. Cost for 4 (${e(b.party ?? city.party)}) is our estimate from posted prices, before tax, service and drinks${b.caption_except ? `, except ${e(b.caption_except)}` : ""}.${b.tax_rate == null ? "" : ` The second figure adds ${+(b.tax_rate * 100).toFixed(3)}% sales tax and a ${Math.round(b.tip_rate * 100)}% tip.`}</span></caption>
             <thead><tr><th scope="col">Where</th><th scope="col">Time</th><th scope="col">Cost for 4</th></tr></thead>
             <tbody>
-${b.items.map((it) => `              <tr><th scope="row"><a href="${e(it.url)}">${e(it.name)}</a><small>${e(it.place)}</small><small class="holiday-when-inline"><strong>${e(it.when)}</strong></small></th><td class="holiday-when">${e(it.when)}</td><td class="holiday-cost"><span class="holiday-nowrap">≈ $${it.cost}</span><small>${e(it.note).replaceAll("≈ $", "≈&nbsp;$")}</small></td></tr>`).join("\n")}
+${b.items.map((it) => `              <tr><th scope="row"><a href="${e(it.url)}">${e(it.name)}</a><small>${e(it.place)}</small><small class="holiday-when-inline"><strong>${e(it.when)}</strong></small>${phone(it)}</th><td class="holiday-when">${e(it.when)}</td><td class="holiday-cost"><span class="holiday-nowrap">≈ $${it.cost}</span>${allIn(it)}<small>${e(it.note).replaceAll("≈ $", "≈&nbsp;$")}</small></td></tr>`).join("\n")}
             </tbody>
           </table>
         </div>
-        <ul class="holiday-picks">${b.tips.map((t) => `<li><strong>${e(t.label)}:</strong> ${e(t.text).replaceAll("≈ $", "≈&nbsp;$")}</li>`).join("")}</ul>
-        <p class="holiday-note">Read ${short(b.read)}: ${b.sources.map((src) => `<a href="${e(src.url)}">${e(src.label)}</a>`).join(", ")}. We haven't eaten at these places.</p>
+        <ul class="holiday-picks">${b.tips.filter((t) => !t.more).map(tip).join("")}</ul>${more.length ? `
+        <details class="holiday-news-more"><summary>${e(b.more_label)}</summary><ul class="holiday-picks">${more.map(tip).join("")}</ul></details>` : ""}
+${b.sources_note ? `        <p class="holiday-note">Read ${short(b.read)} ${e(b.sources_note)}. We haven't eaten at these places.</p>
+        <details class="holiday-news-more"><summary>All ${b.sources.length} sources</summary><p class="holiday-note">${sources}.</p></details>` : `        <p class="holiday-note">Read ${short(b.read)}: ${sources}. We haven't eaten at these places.</p>`}
       </section>
 `;
 }

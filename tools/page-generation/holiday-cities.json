@@ -15486,7 +15486,6 @@
           "table_when": "To Dec 24",
           "answer_when": "to Dec 24",
           "free": true,
-          "free_note": "last checked Nov 10; confirm times",
           "cost_note": "Free: a free 4x6 photo with Santa and a free video; extra photo packages cost more (no price posted).",
           "kids": [
             "A free 4x6 photo with Santa and a video; book a free slot up to 7 days ahead at basspro.com/santa, or walk in (first come, first served)",
@@ -15503,14 +15502,14 @@
           "extra": "Photo packages, if you want more than the free print. We saw no parking notes.",
           "extra_stale": "Photo packages, if you want more than the free print. We saw no parking notes.",
           "watch": "The chain lists no daily Santa hours, age rules or sensory-friendly times; check the booking page for times. The store page says only that Santa's Wonderland runs \"during most of November and December\".",
-          "observed_on": "2026-11-10",
+          "observed_on": "2026-12-16",
           "sources": [
             {
-              "label": "Bass Pro Shops 2026 announcement (read Nov 9)",
+              "label": "Bass Pro Shops 2026 announcement",
               "url": "https://about.basspro.com/newsroom/stories/santas-wonderland-at-bass-pro-shops-and-cabelas/"
             },
             {
-              "label": "Las Vegas store page",
+              "label": "Las Vegas store page (read Dec 15)",
               "url": "https://stores.basspro.com/us/nv/las-vegas/8200-dean-martin-dr.html"
             }
           ]
@@ -16083,75 +16082,78 @@
             "name": "Coronado Cafe dinner",
             "url": "https://southpointcasino.com/dining/coronado-cafe",
             "place": "South Point casino, south of the Strip",
-            "when": "11 a.m. to 10 p.m.",
+            "when": "11 a.m. to 10 p.m.",
             "cost": 80,
-            "note": "$19.95 each if all 4 order the three-course dinner, per a local guide. Child price not posted"
+            "note": "$19.95 each if all 4 order the three-course dinner, per a local guide. Child price not posted",
+            "phone": "702‑796‑7111"
           },
           {
             "name": "Rainforest Cafe dinner",
             "url": "https://www.rainforestcafe.com/event/holiday-dinner/",
             "place": "3717 S. Las Vegas Blvd., on the Strip",
-            "when": "Christmas hours not posted; call 702‑891‑8580",
+            "when": "Christmas hours not posted; call first",
             "cost": 100,
-            "note": "$29.99 adult, $19.99 kid, set ham dinner with apple pie. Reservations required"
+            "note": "$29.99 adult, $19.99 kid, set ham dinner with apple pie. Reservations required",
+            "phone": "702‑891‑8580"
           },
           {
             "name": "Garden Court buffet",
             "url": "https://media.boydgaming.com/BoydChristmasPromos",
             "place": "Main Street Station casino, downtown",
-            "when": "8 a.m. to 8 p.m.",
+            "when": "8 a.m. to 8 p.m.",
             "cost": 132,
-            "note": "$44 adult, $22 ages 4 to 10 (half price); 3 and under free. No reservations"
+            "note": "$44 adult, $22 ages 4 to 10 (half price); 3 and under free. No reservations",
+            "phone": "702‑387‑1896"
           },
           {
             "name": "Fogo de Chão (Brazilian grill)",
             "url": "https://fogodechao.com/location/las-vegas-venetian/",
             "place": "The Venetian, on the Strip",
-            "when": "11 a.m. to 8:30 p.m.",
+            "when": "11 a.m. to 8:30 p.m.",
             "cost": 208,
             "kids": [
               0,
               41.5
             ],
-            "note": "$83 adult, dinner price all day. Ages 6 and under free; 7 to 12 half price, $41.50"
+            "note": "$83 adult, dinner price all day. Ages 6 and under free; 7 to 12 half price, $41.50",
+            "phone": "702‑805‑3122"
           },
           {
             "name": "A.Y.C.E. Buffet",
             "url": "https://www.palms.com/dining/ayce-buffet",
             "place": "Palms casino, west of the Strip",
-            "when": "4 to 10 p.m.",
+            "when": "4 to 10 p.m.",
             "cost": 280,
-            "note": "$79.99 adult, $59.99 ages 3 to 11, prime rib and lobster. 90-minute limit"
+            "note": "$79.99 adult, $59.99 ages 3 to 11, prime rib and lobster. 90-minute limit",
+            "phone": "866‑942‑7777"
           }
         ],
         "tips": [
           {
             "label": "Our pick for ages 4 and 8, if you can book",
-            "text": "Rainforest Cafe, ≈ $128 with tax and tip. Its page shows no year, Christmas hours or kids' age limit, so call 702‑891‑8580 first."
+            "text": "Rainforest Cafe, ≈ $128 with tax and tip. Its page shows no year, Christmas hours or kids' age limit, so call first."
           },
           {
             "label": "No booking needed",
-            "text": "Garden Court takes walk-ins only, 8 a.m. to 8 p.m., ≈ $169 with tax and tip."
-          },
-          {
-            "label": "What you'll really pay",
-            "text": "with 8.375% tax and a 20% tip, Coronado is ≈ $102, Fogo ≈ $266 and the Palms buffet ≈ $359. Drinks are extra."
+            "text": "Garden Court takes walk-ins only, 8 a.m. to 8 p.m., ≈ $169 with tax and tip."
           },
           {
             "label": "With two kids 6 and under",
-            "text": "Fogo drops to ≈ $166 before tax and tip. Both eat free when an adult buys the full meal."
-          },
-          {
-            "label": "Dec 24 to 26 for 4",
-            "text": "Ethel M's cactus garden Thursday, the free Bellagio display and Rainforest Cafe Friday, the Natural History Museum Saturday: ≈ $182 with tax and tip on that meal, before hotel, other meals and transport."
-          },
-          {
-            "label": "Also open",
-            "text": "South Point's Garden Buffet. Brunch to 2 p.m. is $37.95 each, ≈ $152 for 4 before tax and tip; dinner, 3 to 9 p.m., is $57.95 each. Its Christmas flyers show no child price."
+            "text": "Fogo drops to ≈ $166 before tax and tip. Both kids eat free when an adult buys the full meal."
           },
           {
             "label": "Call ahead",
-            "text": "we haven't checked for open tables. South Point 702‑796‑7111, Garden Court 702‑387‑1896, Fogo 702‑805‑3122, Palms 866‑942‑7777."
+            "text": "we haven't checked for open tables. Drinks are extra."
+          },
+          {
+            "label": "Dec 24 to 26 for 4",
+            "text": "Ethel M's cactus garden Thursday, the free Bellagio display and Rainforest Cafe Friday, the Natural History Museum Saturday: ≈ $182 with tax and tip on that meal, before hotel, other meals and transport.",
+            "more": true
+          },
+          {
+            "label": "Also open",
+            "text": "South Point's Garden Buffet. Brunch to 2 p.m. is $37.95 each, ≈ $152 for 4 before tax and tip; dinner, 3 to 9 p.m., is $57.95 each. Its Christmas flyers show no child price.",
+            "more": true
           }
         ],
         "sources": [
@@ -16215,7 +16217,11 @@
             "label": "Nevada sales tax rates",
             "url": "https://tax.nv.gov/tax-types/sales-tax-use-tax/"
           }
-        ]
+        ],
+        "tax_rate": 0.08375,
+        "tip_rate": 0.2,
+        "more_label": "A three-day plan with costs, and one more buffet",
+        "sources_note": "from the restaurants' and casinos' own pages, two local guides and the state tax table"
       }
     }
   }
