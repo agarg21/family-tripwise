@@ -32,7 +32,7 @@ const METRO_WORK = "https://www.wmata.com/ride/alerts-and-advisories/winter-2026
 const METRO_NYE = "https://www.wmata.com/events/new-year-s-eve-2026.html";
 export function dcMetroHoliday(today = buildDay()) {
   if (today <= "2026-12-30") return {
-    lines: [["Metro (subway) to Dec\u00a030:", `${today <= "2026-12-19" ? "track work slows Green and Yellow trains from the night of Dec\u00a018. From Dec\u00a020, take" : "track work slows most lines. Take"} Orange or Silver to the Mall museums (Smithsonian or Federal Triangle station), each about every 20 minutes. Blue won't go that far.`, ["Metro changes", METRO_WORK]]],
+    lines: [["Metro (subway) to Dec\u00a030:", `${today <= "2026-12-19" ? "track work slows Green trains and cuts the Yellow Line short from the night of Dec\u00a018. From Dec\u00a020, take" : "track work slows most lines. Take"} Orange or Silver to the Mall museums (Smithsonian or Federal Triangle station), each about every 20 minutes. Blue won't go that far.`, ["Metro changes", METRO_WORK]]],
     sources: [["Metro winter track work", METRO_WORK, "Dec 17"]]
   };
   if (today === "2026-12-31") return {
