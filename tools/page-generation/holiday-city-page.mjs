@@ -451,6 +451,7 @@ export function validateChristmasDinner(city) {
     if (!(b.sources ?? []).some((src) => src.url === it.url)) errors.push(`christmas_dinner ${it.name}: url must be one of the sources`);
   }
   if ((b.tax_rate == null) !== (b.tip_rate == null) || b.tax_rate > 0.2 || b.tip_rate > 0.3) errors.push("christmas_dinner: tax_rate and tip_rate go together, as fractions");
+  if (b.lead_all_in && b.tax_rate == null) errors.push("christmas_dinner: lead_all_in needs tax_rate and tip_rate");
   if ((b.tips ?? []).some((t) => t.more) !== Boolean(b.more_label)) errors.push("christmas_dinner: more_label names the folded tips");
   return errors;
 }
@@ -467,6 +468,8 @@ function christmasDinnerSection(city, today) {
   const b = city.christmas_dinner;
   const tip = (t) => `<li><strong>${e(t.label)}:</strong> ${e(t.text).replaceAll("≈ $", "≈&nbsp;$")}</li>`;
   const allIn = (it) => b.tax_rate == null ? "" : `<small class="holiday-nowrap"><strong>≈ $${dinnerAllIn(b, it)} with tax and tip</strong></small>`;
+  // lead_all_in: the total a family pays is the big figure, the posted price the small one (design and persona P2, 12-18).
+  const figure = (it) => b.lead_all_in ? `<span class="holiday-nowrap">≈ $${dinnerAllIn(b, it)}</span><small class="holiday-nowrap"><strong>with tax and tip</strong></small><small class="holiday-nowrap">≈ $${it.cost} before</small>` : `<span class="holiday-nowrap">≈ $${it.cost}</span>${allIn(it)}`;
   const phone = (it) => it.phone ? `<small><a class="holiday-nowrap" href="tel:+1${it.phone.replace(/\D/g, "")}" aria-label="Call ${e(it.name)}, ${e(it.phone)}">${e(it.phone)}</a></small>` : "";
   const sources = b.sources.map((src) => `<a href="${e(src.url)}">${e(src.label)}</a>`).join(", ");
   const more = b.tips.filter((t) => t.more);
@@ -474,10 +477,10 @@ function christmasDinnerSection(city, today) {
         <h2 id="christmas-dinner">Where to eat on Christmas Day with kids, ${weekday(b.until)} ${short(b.until)}</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table holiday-table-city">
-            <caption><span>${b.tax_rate == null ? `A short list we chose by price, hours and area, lowest cost first; others are open too. Cost for 4 (${e(b.party ?? city.party)}) is our estimate from posted prices, before tax, service and drinks${b.caption_except ? `, except ${e(b.caption_except)}` : ""}.` : `Our short list, lowest cost first; others are open too. Estimates for ${e(b.party ?? city.party)}, before drinks: posted prices, then with ${+(b.tax_rate * 100).toFixed(3)}% sales tax and a ${Math.round(b.tip_rate * 100)}% tip.`}</span></caption>
+            <caption><span>${b.tax_rate == null ? `A short list we chose by price, hours and area, lowest cost first; others are open too. Cost for 4 (${e(b.party ?? city.party)}) is our estimate from posted prices, before tax, service and drinks${b.caption_except ? `, except ${e(b.caption_except)}` : ""}.` : `Our short list, lowest cost first; others are open too. Estimates for ${e(b.party ?? city.party)}, before drinks: ${b.lead_all_in ? "posted prices" : "posted prices, then"} with ${+(b.tax_rate * 100).toFixed(3)}% sales tax and a ${Math.round(b.tip_rate * 100)}% tip.`}</span></caption>
             <thead><tr><th scope="col">Where</th><th scope="col">Time</th><th scope="col">Cost for 4</th></tr></thead>
             <tbody>
-${b.items.map((it) => `              <tr><th scope="row"><a href="${e(it.url)}">${e(it.name)}</a><small>${e(it.place)}</small><small class="holiday-when-inline"><strong>${e(it.when)}</strong></small>${phone(it)}</th><td class="holiday-when">${e(it.when)}</td><td class="holiday-cost"><span class="holiday-nowrap">≈ $${it.cost}</span>${allIn(it)}<small>${e(it.note).replaceAll("≈ $", "≈&nbsp;$")}</small></td></tr>`).join("\n")}
+${b.items.map((it) => `              <tr><th scope="row"><a href="${e(it.url)}">${e(it.name)}</a><small>${e(it.place)}</small><small class="holiday-when-inline"><strong>${e(it.when)}</strong></small>${phone(it)}</th><td class="holiday-when">${e(it.when)}</td><td class="holiday-cost">${figure(it)}<small>${e(it.note).replaceAll("≈ $", "≈&nbsp;$")}</small></td></tr>`).join("\n")}
             </tbody>
           </table>
         </div>

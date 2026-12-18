@@ -1777,11 +1777,11 @@
         "tips": [
           {
             "label": "Our pick for ages 4 and 8",
-            "text": "The Prado, ≈ $281 with tax and tip. It's in Balboa Park, like the zoo, which is open that day with lights to 8 p.m."
+            "text": "The Prado, ≈ $281 with tax and tip, for its spot: it's in Balboa Park, like the zoo, which is open that day with lights to 8 p.m. Its child menu isn't posted, so ask."
           },
           {
-            "label": "Cheapest",
-            "text": "Lapper, ≈ $66 with tax and tip. It takes cards only. Its weekly hours page lists other hours, so call first."
+            "label": "Cheaper",
+            "text": "Fogo de Chão is ≈ $35 less, and ≈ $197 in all if both kids are 6 or under. Lapper is ≈ $66, cards only; its weekly hours page lists other hours, so call first."
           },
           {
             "label": "Free parking that day",
@@ -1868,7 +1868,8 @@
         "tax_rate": 0.0775,
         "tip_rate": 0.2,
         "more_label": "A three-day plan with costs, transit and one more restaurant",
-        "sources_note": "from the restaurants' own and booking pages, two local guides and city, transit and tax pages"
+        "sources_note": "from the restaurants' own and booking pages, a local guide, a news site and city, transit and tax pages",
+        "lead_all_in": true
       }
     },
     "orlando": {
@@ -6454,7 +6455,7 @@
           },
           {
             "label": "Hard Rock Cafe costs more than it looks",
-            "text": "its $25 price is for age 3 and under, so this family pays ≈ $328 with tax and its 18% gratuity. That is the early price, to Dec 22."
+            "text": "its $25 price is for age 3 and under, so this family pays 4 x $65, ≈ $328 with tax and its 18% gratuity. That is the early price, to Dec 22; check it after that."
           },
           {
             "label": "Book this week",
@@ -6462,7 +6463,7 @@
           },
           {
             "label": "A full Christmas Day",
-            "text": "brunch at Dean's, the zoo (11 a.m. to 9 p.m., ≈ $32 for 4), then the free River Walk lights. ≈ $217 for 4, our estimate with tax and tip on the meal, before parking.",
+            "text": "brunch at Dean's, the zoo (11 a.m. to 9 p.m., ≈ $32 for 4), then the free River Walk lights. ≈ $217 for 4, our estimate with tax and tip on the meal, before parking. The zoo bills its $8 price as a locals day but names no residency rule, so buy online first.",
             "more": true
           }
         ],
@@ -6531,7 +6532,8 @@
         "tax_rate": 0.0825,
         "tip_rate": 0.2,
         "more_label": "A full Christmas Day plan with costs",
-        "sources_note": "from the restaurants' own and booking pages and three news and parent guides"
+        "sources_note": "from the restaurants' own and booking pages and three news and parent guides",
+        "lead_all_in": true
       }
     },
     "washington-dc": {
@@ -8363,7 +8365,7 @@
           "from": "2026-12-18",
           "until": "2026-12-26",
           "name": "2027 numerals go up in Times Square",
-          "text": "Sat Dec 26, 7-10 a.m., inside One Times Square: $27 each, about $108 for 4 before tax. Past New Year's Eve balls need a separate ticket (venue, Dec 18).",
+          "text": "Sat Dec 26, inside One Times Square, expected 6:45-7:15 a.m. Entry is 7-10 a.m., so go at opening. $27 each, about $108 for 4 before tax (venue, Dec 18).",
           "href": "#one-times-square"
         },
         {
@@ -10769,9 +10771,9 @@
           "name": "Past New Year's Eve balls at One Times Square",
           "place": "One Times Square, 1475 Broadway, Times Square, Manhattan",
           "dates": [
-            "Open through Wed Dec 30, 2026, with timed tickets. Closed Thu Dec 31, per the venue. It posts no daily hours, so pick a time on its ticket page.",
+            "Open now with timed tickets. Closed Thu Dec 31, per the venue. It posts no daily hours, so pick a time on its ticket page.",
             {
-              "text": "Sat Dec 26, 7 to 10 a.m.: see the 2027 numerals raised, on a separate ticket.",
+              "text": "Sat Dec 26: the 2027 numerals go up, expected between 6:45 and 7:15 a.m. Entry on a separate ticket is 7 to 10 a.m., so later entries may miss it.",
               "until": "2026-12-26"
             }
           ],
@@ -10784,7 +10786,7 @@
           "cost_basis": "4 Skywalk tickets at the $44 regular price, before tax; no child price posted",
           "table_cost_note": "$44 each before tax, kids too",
           "cost_priced": [
-            "Skywalk tickets are $44 each plus tax, with a $5 ticket fee included, per the venue. It also lists tickets from $25 \"for the first hour\" without saying which hour. Photos beside this year's ball cost extra: that ticket starts at $99 each.",
+            "Skywalk tickets are $44 each plus tax, with a $5 ticket fee included, per the venue. It also lists tickets from $25 plus tax \"for the first hour\" without saying which hour. Seeing this year's ball up close takes a dearer ticket, from $99 each plus tax, Skywalk included.",
             {
               "text": "The Dec 26 numeral morning is $27 each, ≈ $108 for 4 before tax, and leaves out the past balls and other exhibits.",
               "until": "2026-12-26"
@@ -10794,7 +10796,7 @@
           "kids": [
             "Five past New Year's Eve balls up close",
             "A glass elevator ride and a 360-degree view",
-            "Strollers under 36 inches wide are allowed; there is no stroller parking"
+            "Strollers under 36 inches wide are allowed, but you may have to fold yours for the elevator; no stroller parking"
           ],
           "extra": "Tax, travel and food.",
           "watch": "Children under 12 need an adult with them. We found no Christmas Eve or Christmas Day hours.",
@@ -11402,7 +11404,8 @@
         "tax_rate": 0.08875,
         "tip_rate": 0.2,
         "more_label": "Also open: dim sum in Chinatown",
-        "sources_note": "from the restaurants' own pages and two local guides; three phone numbers come from OpenTable and NYC Tourism"
+        "sources_note": "from the restaurants' own pages and two local guides; three phone numbers come from OpenTable and NYC Tourism",
+        "lead_all_in": true
       }
     },
     "chicago": {
