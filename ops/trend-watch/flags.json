@@ -39,6 +39,41 @@
       ],
       "score": 9,
       "priority": "normal"
+    },
+    {
+      "id": "t-3bcf4f503e",
+      "city": "San Antonio",
+      "title": "More than making tamales: Passing down a tradition of gathering to the next generation",
+      "links": [
+        {
+          "outlet": "San Antonio Report",
+          "url": "https://sanantonioreport.org/more-than-making-tamales-passing-down-tradition-gathering/",
+          "published": "2026-12-18T15:00Z"
+        }
+      ],
+      "first_seen": "2026-12-18T15:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "family:family"
+        ],
+        "novelty": [
+          "first",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:december 18"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "first",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
