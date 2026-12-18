@@ -2678,7 +2678,7 @@ main nav a:not([class]) { color: var(--c-teal-700); text-decoration: underline; 
 .savers .saver-meta, .savers .saver-sides { font-size: var(--t-sm); color: var(--c-ink-muted); }
 .savers .saver-save { font-size: var(--t-num); font-weight: 850; line-height: 1.15; color: var(--c-save-700); }
 .savers .saver-save small { font-size: var(--t-sm); font-weight: 700; }
-.deal-card .fresh-type { text-transform: none; font-size: var(--t-sm); font-weight: 700; line-height: 1.4; }
+.deal-card .fresh-type { text-wrap: balance; text-transform: none; font-size: var(--t-sm); font-weight: 700; line-height: 1.4; }
 .deal-glance .deal-also { font-size: var(--t-sm); color: var(--c-ink-muted); }
 .deal-glance .deal-also strong { color: var(--c-ink); }
 .deal-card .hub-ss { row-gap: 0; }

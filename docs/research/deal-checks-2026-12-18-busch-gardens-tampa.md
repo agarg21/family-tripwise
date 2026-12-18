@@ -14,3 +14,5 @@ Decision: relist to Dec 25, "May end Dec 25" (file name only). Estimates unchang
 Also read again on Dec 18 (tickets or offers page): the crossed-out $148.99 and $210.99 beside the cards; "online advance purchase only"; no child price in the Fun Card section; Adventure Island through Oct 24, 2027 and its 7 blockout dates; Any Day within 6 months; Four Parks with general parking. Process slip: the offers page had been read on Dec 15 (holiday parks), so this read broke the once-a-week rule; not again before Dec 25.
 
 Two single days more than 14 days apart: no multi-day ticket covers them, so 8 x $79.99 = $639.92 vs $419.96, ≈ $220 saved.
+
+Also on Dec 18: "Save up to 45%" beside the Single-Day Ticket; the Fun Card section lists 2027 blockout dates only (3/12 to 12/26), none marked 2026.

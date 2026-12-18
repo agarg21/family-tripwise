@@ -666,7 +666,7 @@ ${body}
 }
 
 const trustPanel = `      <section class="container trust-panel" aria-label="How Family Deal Checks work">
-        <p><strong>How we check:</strong> every term on this page was read on the company's own offer page on the date shown, with a link to that page. We have not booked these offers. "For a family of 4" notes are our reading of those terms, not a quote or firsthand experience.</p>
+        <p><strong>How we check:</strong> every term on this page was read on the company's own pages on the date shown, with a link to the offer page. We have not booked these offers. "For a family of 4" notes are our reading of those terms, not a quote or firsthand experience.</p>
         <p>We show a family total only when we observed one on the official site for a named party and named dates. A "Without the deal · With the deal" line is an estimate we added up from dated published prices (and, where shown, a dated Google Hotels reading), not an observed total. Prices and availability change: check live before you book.</p>
       </section>`;
 
@@ -681,7 +681,7 @@ function breakEven(check, r) {
   const perVisit = r.without / Number(m[1]);
   const k = check.v2.spend_save.pays_off_from ?? Math.floor(r.with / perVisit) + 1;
   const ord = k === 1 ? "1st" : k === 2 ? "2nd" : k === 3 ? "3rd" : `${k}th`;
-  return `<p class="hub-ss-break"><strong>Pays off from your ${ord} ${m[2] === "days" ? "park day" : "visit"}</strong> (estimate, at the same ticket prices).</p>\n            `;
+  return `<p class="hub-ss-break"><strong>Pays off from your ${ord} ${m[2] === "days" ? "park day" : "visit"}${check.v2.spend_save.pays_off_also ? ` ${e(check.v2.spend_save.pays_off_also)}` : ""}</strong> (estimate, at the same ticket prices).</p>\n            `;
 }
 
 // Hub deadline line: when the official page states no end date, say so plainly instead of our listing date.
@@ -886,7 +886,7 @@ export const PASS_BRANDS = [
     lead_closed: "The 2027 Fun Cards we checked are no longer listed. Here is what four cards last cost, and when they beat day tickets.",
     visit_tip: (mine, today) => {
       const parks = mine.map((c) => ({ c, f: brandFigures(c, today) })).filter((x) => x.f?.k);
-      return `Count the days you will really go before the card ends: in our checks, ${parks.length > 1 && parks.every(({ c, f }) => f.k === parks[0].f.k && !isEnded(c, today)) ? `tickets cost less, or about the same, until the ${ordinal(parks[0].f.k)} day at ${parks.length === 2 ? "both" : "all"} parks` : `tickets cost less until the ${parks.map(({ c, f }) => `${ordinal(f.k)} day in ${parkName(c, { name: "Busch Gardens" })}${isEnded(c, today) ? ` (prices seen ${longDate(c.observed_on).replace(/, \d{4}$/, "")})` : ""}`).join(", the ").replace(/, the (?=[^,]*$)/, " and the ")}`}.`;
+      return `Count the days you will really go before the card ends: in our checks, ${parks.length > 1 && parks.every(({ c, f }) => f.k === parks[0].f.k && !isEnded(c, today)) ? `tickets cost less, or about the same, until the ${ordinal(parks[0].f.k)} day at ${parks.length === 2 ? "both" : "all"} parks` : `tickets cost less until the ${parks.map(({ c, f }) => `${ordinal(f.k)} day in ${parkName(c, { name: "Busch Gardens" })}${isEnded(c, today) ? ` (prices seen ${longDate(c.observed_on).replace(/, \d{4}$/, "")})` : ""}`).join(", the ").replace(/, the (?=[^,]*$)/, " and the ")}`}.${parks.some(({ c }) => c.id === "busch-gardens-tampa-2027-fun-card" && !isEnded(c, today)) ? " In Tampa Bay two visits are enough if they are more than 14 days apart." : ""}`;
     },
     age_tip: "Price a card for each family member who needs a ticket: Tampa Bay lets kids 2 and under in free; Williamsburg's cards and tickets are for ages 3 and up.",
     check_tip: "Check parking (extra with both Fun Cards; from $34 in Tampa Bay, per its FAQ, no price shown in Williamsburg), tax and fees, the blockout dates (8 days in 2027 at Tampa Bay) and whether each card renews automatically at checkout.",
@@ -953,7 +953,7 @@ function brandParkCard(check, today, brand) {
     : ended
     ? `<p class="brand-old"><strong>Seen ${e(longDate(check.observed_on))}:</strong> ≈ ${e(usd(f.without))} in day tickets vs ≈ ${e(usd(f.withPass))} in 4 passes for ${e(check.v2.spend_save.unit_short)}${f.without > f.withPass ? `, saving ≈ ${e(usd(f.without - f.withPass))} (${Math.round(((f.without - f.withPass) / f.without) * 100)}%)` : ""} (${e(f.r.party.replace(/ and 2 kids aged /, ", kids "))}). <a href="${e(check.official_url)}">See if it is on sale today</a>.</p>`
     : spendSaveCard(check, today);
-  const pays = f?.k ? `<p class="hub-ss-break"><strong>Paid off from the ${ordinal(f.k)} ${f.unit}</strong>${ended ? " at the prices we last saw" : " (estimate, at the same ticket prices)"}.</p>` : "";
+  const pays = f?.k ? `<p class="hub-ss-break"><strong>Paid off from the ${ordinal(f.k)} ${f.unit}${v.spend_save.pays_off_also ? ` ${e(v.spend_save.pays_off_also)}` : ""}</strong>${ended ? " at the prices we last saw" : " (estimate, at the same ticket prices)"}.</p>` : "";
   const status = ended
     ? `<p class="deal-deadline"><strong>Status:</strong> ${e(check.deadline_stated === false ? "we stopped listing this offer after" : "this offer ended")} ${e(longDate(check.expires_on))}.</p>`
     : hubDeadline(check);
