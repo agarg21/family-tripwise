@@ -30,7 +30,9 @@ for (const [page, prefix] of Object.entries(committed)) {
 test("ski title names lift ticket prices only while the page shows them, and counts the hills", () => {
   const data = skiData();
   for (const [slug, city] of Object.entries(data.cities)) {
-    const freshHtml = skiPage(slug, data, city.observed_on);
+    // A status source (open or closed) can be read after the prices, so render on the latest read day.
+    const lastRead = [city.observed_on, ...city.hills.flatMap((h) => h.sources.map((s) => s.read ?? ""))].sort().at(-1);
+    const freshHtml = skiPage(slug, data, lastRead);
     const stale = new Date(Date.parse(`${city.observed_on}T00:00:00Z`) + 31 * 864e5).toISOString().slice(0, 10);
     const staleHtml = skiPage(slug, data, stale);
     for (const [html, prices] of [[freshHtml, true], [staleHtml, false]]) {
