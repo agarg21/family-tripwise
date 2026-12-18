@@ -10,3 +10,7 @@ Each page read once this run, after a WebSearch on buschgardens.com, about 18:05
 | buschgardens.com/tampa/tickets/preschool-free-admission/ | "Florida residents only", age 5 or under; 2026 registration ended; "2027 Preschool Card Coming Soon!"; no date | None (last read Nov 6); now used on the page |
 
 Decision: relist to Dec 25, "May end Dec 25" (file name only). Estimates unchanged: 2 adults + kids 4 and 8, 3 visits within 14 days, four Three-Day tickets $516 vs four cards $419.96, ≈ $96 (19%) saved; 1 day: day tickets cheaper ($320); 2 days: about the same ($416). New catch: Florida kids 5 and under may not need a paid card.
+
+Also read again on Dec 18 (tickets or offers page): the crossed-out $148.99 and $210.99 beside the cards; "online advance purchase only"; no child price in the Fun Card section; Adventure Island through Oct 24, 2027 and its 7 blockout dates; Any Day within 6 months; Four Parks with general parking. Process slip: the offers page had been read on Dec 15 (holiday parks), so this read broke the once-a-week rule; not again before Dec 25.
+
+Two single days more than 14 days apart: no multi-day ticket covers them, so 8 x $79.99 = $639.92 vs $419.96, ≈ $220 saved.

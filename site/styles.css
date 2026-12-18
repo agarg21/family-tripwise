@@ -2376,6 +2376,11 @@ nav.deal-others { display: block; }
 .ss-with-big { display: grid; grid-template-columns: minmax(0, 640px) minmax(180px, 240px); gap: var(--s-4); align-items: start; margin: var(--s-4) 0 var(--s-2); }
 .ss-with-big .spend-save { margin: 0; }
 .ss-with-big .deal-big-quiet { min-width: 0; max-width: none; }
+/* Photo in the price box's place: beside the card on desktop, under the chips on phones. */
+.ss-with-big:has(> .deal-photo-hero) { grid-template-columns: minmax(0, 640px) minmax(240px, 1fr); }
+.ss-with-big .licensed-photo.deal-photo-hero { margin: 0; }
+.deal-photo-hero .intrinsic-photo { margin: 0; }
+.deal-photo-hero img { max-height: 300px; }
 .answer-box.deal-glance { border-left: 0; background: transparent; padding-left: 0; padding-right: 0; }
 .deal-money { font-size: 1.08rem; }
 .deal-catch li { margin: 6px 0; }
@@ -2392,6 +2397,8 @@ nav.deal-others { display: block; }
   .ss-with-big { display: contents; }
   .ss-with-big .spend-save { margin: var(--s-4) 0 var(--s-2); }
   .ss-with-big .deal-big-quiet { order: 1; margin-top: var(--s-2); }
+  .ss-with-big .licensed-photo.deal-photo-hero { order: 1; margin: var(--s-2) 0; }
+  .deal-photo-hero img { max-height: 180px; }
   .deal-hero-grid > div:has(> .ss-with-big) .contributor-credit { order: 2; }
   .deal-proscons { grid-template-columns: 1fr; }
 }
@@ -2570,7 +2577,7 @@ main .hero-photo-section { margin-top: 18px; margin-bottom: 18px; }
 .spend-save-nodeal .ss-save dt, .spend-save-nodeal .ss-save dd { color: var(--c-coral-700); }
 .spend-save .ss-verdict { margin: var(--s-3) 0 0; font-weight: 750; }
 .page-hero .spend-save p { font-size: var(--t-base); }
-.page-hero .spend-save .ss-title { font-size: var(--t-sm); }
+.page-hero .spend-save .ss-title { margin: 0 0 var(--s-2); font-size: var(--t-sm); }
 .spend-save-missing p { margin: 0; }
 .page-hero .spend-save-missing p { margin: 0; max-width: none; color: var(--c-ink); font-size: var(--t-base); line-height: 1.4; }
 .page-hero .spend-save-missing .ss-title { margin: 0 0 var(--s-2); font-size: var(--t-sm); color: var(--c-ink-muted); font-weight: 700; }
@@ -2580,7 +2587,7 @@ main .hero-photo-section { margin-top: 18px; margin-bottom: 18px; }
 .ss-table td a { overflow-wrap: anywhere; }
 @media (max-width: 420px) {
   .spend-save { padding: 12px; }
-  .spend-save .ss-row { gap: 6px; }
+  .spend-save .ss-row { gap: 0 6px; }
   .spend-save .ss-row > div { padding: 6px 7px; }
   .spend-save dt { font-size: var(--t-xs); }
 }
@@ -2682,7 +2689,9 @@ main nav a:not([class]) { color: var(--c-teal-700); text-decoration: underline; 
 .hub-ss > .hub-ss-save { grid-column: 1 / -1; margin-top: var(--s-2); }
 .deal-card .hub-ss dd { font-size: var(--t-lg); }
 /* Hub section titles on the type scale (--t-xl), below the h1. */
-#deals-open-title, #deals-other-title { font-size: var(--t-xl); }
+#deals-open-title, #deals-other-title, #brand-open-title, #brand-ended-title, #brand-tips-title { font-size: var(--t-xl); }
+.brand-park { align-content: start; }
+.brand-park .spend-save { margin-top: 0; }
 .savers .saver-save .saver-over { white-space: nowrap; }
 .deal-card .hub-ss > .hub-ss-save dd { font-size: var(--t-num); }
 .deal-card .hub-ss > .hub-ss-save dd small { display: inline; }
@@ -2693,7 +2702,7 @@ main nav a:not([class]) { color: var(--c-teal-700); text-decoration: underline; 
 .spend-save .ss-row > .ss-save dd small { white-space: normal; }
 /* Without and With side by side, the saving full width underneath as the focal figure (every width). */
 .spend-save .ss-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto auto auto auto; }
-.spend-save .ss-row > .ss-save { grid-column: 1 / -1; }
+.spend-save .ss-row > .ss-save { grid-column: 1 / -1; margin-top: var(--s-2); }
 .spend-save .ss-row > .ss-save dd small { display: inline; }
 
 /* D23 3p: San Diego with teens, comparison up front on the design-system table

@@ -650,7 +650,7 @@
         ],
         [
           "Our estimate by number of days, family of 4",
-          "Busch Gardens-only card USD 104.99 against the cheapest tickets on the tickets page (read December 18, 2026): 1 day, four USD 79.99 date-specific day tickets USD 320 vs USD 420, so a day ticket is cheaper; 2 visits within 14 days, four USD 104 Two-Day Two Park tickets USD 416 vs USD 420, about the same; 3 visits within 14 days, four USD 129 Three-Day tickets USD 516 vs USD 420, about USD 96 saved. The Two-Day and Three-Day tickets cover \"any combination\" of four Florida parks; the page does not say every visit can be at Busch Gardens. If they cannot, day tickets apply (2 days USD 640) and the card saves more. On December 4 the day ticket was USD 71.99 and our estimate was 2 days, about USD 156 saved."
+          "Busch Gardens-only card USD 104.99 against the cheapest tickets on the tickets page (read December 18, 2026): 1 day, four USD 79.99 date-specific day tickets USD 320 vs USD 420, so a day ticket is cheaper; 2 visits within 14 days, four USD 104 Two-Day Two Park tickets USD 416 vs USD 420, about the same; 2 visits more than 14 days apart, eight USD 79.99 day tickets USD 640 vs USD 420, so the cards save about USD 220; 3 visits within 14 days, four USD 129 Three-Day tickets USD 516 vs USD 420, about USD 96 saved. The Two-Day and Three-Day tickets cover \"any combination\" of four Florida parks; the page does not say every visit can be at Busch Gardens. If they cannot, day tickets apply (2 days USD 640) and the card saves more. On December 4 the day ticket was USD 71.99 and our estimate was 2 days, about USD 156 saved."
         ],
         [
           "Prices on Busch Gardens' tickets page, for comparison",
@@ -704,7 +704,7 @@
       },
       "v2": {
         "page_title": "Busch Gardens Tampa Bay Fun Card: Unlimited Visits Through 2027 for $104.99 a Person",
-        "context": "Busch Gardens Tampa Bay, Florida: an animal and roller coaster theme park; Adventure Island water park costs extra",
+        "context": "Busch Gardens Tampa Bay, Florida: animal and roller coaster theme park",
         "context_source": {
           "label": "Busch Gardens Tampa Bay \"10 reasons to get a Fun Card\" page",
           "url": "https://buschgardens.com/tampa/tickets/10-reasons-to-get-a-fun-card/",
@@ -715,22 +715,22 @@
         "big_label": "a person for unlimited Busch Gardens visits through 2027; a family of 4 needs 4 cards",
         "headline": "Busch Gardens Tampa Bay: unlimited visits through 2027 for $104.99 a person",
         "chips": [
-          "Pays off from day 3",
-          "No child price shown",
-          "Parking from $34",
-          "Online advance only"
+          "8 blocked days in 2027",
+          "No child price",
+          "Was $94.99 on Nov 27",
+          "Parking from $34"
         ],
         "best_for": "Families spending three or more days at Busch Gardens before the end of 2027, or making two trips more than 14 days apart, like Tampa Bay–area families.",
-        "not_for": "One short trip of 1 or 2 days: a $79.99 day ticket or the $104 Two-Day ticket costs less or about the same.",
+        "not_for": "One trip of 1 or 2 days. Florida child 5 or under? Hold off on theirs: a free 2027 Preschool Card is \"coming soon\" (no date yet).",
         "cost": "Trip cost: the estimate counts park tickets only; add tax and service fees (not included), parking and your trip to Tampa (for example flights and a hotel from New York City, which we have not priced).",
         "spend_save": {
           "party": "2 adults and 2 kids aged 4 and 8",
           "unit": "3 park days within 14 days",
           "unit_short": "3 park days",
           "pays_off_from": 3,
-          "verdict_line": "3 days within two weeks: the cards save ≈ $96 vs $129 Three-Day tickets. 2 days: about the same as $104 Two-Day tickets. 1 day: $79.99 day tickets cost less.",
+          "verdict_line": "3 days within two weeks: cards save ≈ $96. Two day trips over two weeks apart: save ≈ $220. One trip of 1 or 2 days: skip.",
           "basis": "Park tickets only; tax, fees, parking and travel not counted.",
-          "note": "Rough estimate, not a quote: the $129 Three-Day ticket covers any mix of four Florida parks, and the page does not say all 3 visits can be at Busch Gardens; if not, day tickets ($79.99 and up) cost more and the card saves more. No child price is shown; tax, service fees and parking are not counted on either side.",
+          "note": "Rough estimate, not a quote: the $129 Three-Day ticket covers any mix of four Florida parks, and the page does not say all 3 visits can be at Busch Gardens; if not, day tickets ($79.99 and up) cost more and the card saves more. No child price is shown; tax, service fees and parking are not counted on either side. Two single days more than 14 days apart: 8 day tickets at $79.99 ≈ $640 against ≈ $420 for four cards, ≈ $220 saved (more on dates with dearer tickets). If your child gets the free Florida Preschool Card, you need one card fewer.",
           "without": {
             "includes": "Four Three-Day, Three Park tickets, the cheapest way we saw to make 3 visits within 14 days; no parking.",
             "parts": [
@@ -778,7 +778,7 @@
         ],
         "catch": [
           "The sale may end Dec 25: no end date is posted, only a date in the banner's file name. The same card was $94.99 on Nov 27.",
-          "No child price is shown, so plan on a card for everyone aged 3 and up. Florida kids 5 and under: a free 2027 Preschool Card is \"coming soon\", so wait before paying for theirs.",
+          "No child price is shown, so plan on a card for everyone aged 3 and up. Florida kids 5 and under: a free 2027 Preschool Card is \"coming soon\", no date given. Waiting could mean missing this sale price.",
           "Parking is not included (from $34, per the FAQ), and tax and service fees are extra."
         ],
         "how": [
@@ -827,7 +827,7 @@
         "post": {
           "title": "Busch Gardens Tampa Bay: unlimited visits through 2027 for $104.99 a person",
           "hook": "Busch Gardens Tampa Bay, Florida: $104.99 a person, unlimited visits through 2027.",
-          "verdict": "Only for 3+ park days.",
+          "verdict": "Only for 3+ park days, or 2 trips over 2 weeks apart.",
           "catch": "The catch: may end Dec 25; no kid price shown; parking extra."
         },
         "hero_image": {
@@ -835,8 +835,10 @@
           "alt": "A green steam-style train decorated with holiday garlands passes a lawn at Busch Gardens Tampa Bay while riders go by on a green and yellow roller coaster behind the trees",
           "caption": "A park train and roller coaster at Busch Gardens Tampa Bay (an older photo by Jeremy Thompson, not taken by Family Tripwise; rides and decorations may have changed)."
         },
-        "verdict_pill": "Only for 3+ park days",
+        "verdict_pill": "Only for 3+ days or 2 trips",
         "saver_flag": "May end Dec 25",
+        "photo_in_hero": true,
+        "ages_short": "no child price shown. Kids 2 and under need no ticket. Florida kids 5 and under: the free 2027 Preschool Card is \"coming soon\". Checked December 18, 2026.",
         "og_image": "images/og/deals/busch-gardens-tampa-2027-fun-card.png"
       },
       "black_friday_offer": "Holiday Sale"

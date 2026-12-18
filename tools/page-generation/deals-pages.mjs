@@ -443,7 +443,7 @@ function spendSaveCard(check, today) {
   return `<div class="spend-save${r.save_pct < 5 ? " spend-save-nodeal" : ""}" role="group" aria-label="What it costs a family of 4 with and without the deal">${head}
               <dl class="ss-row"><div><dt>Without the deal</dt><dd>≈ ${e(usd(r.without))}</dd></div><div><dt>With the deal</dt><dd>≈ ${e(usd(r.with))}</dd></div><div class="ss-save"><dt>You save</dt><dd>${r.save > 0 ? `≈ ${e(usd(r.save))} <small>(${r.save_pct}%)</small>` : r.save === 0 ? "≈ $0" : `nothing <small>(≈ ${e(usd(-r.save))} more)</small>`}</dd></div></dl>
               <p class="ss-basis">${e(r.basis)}</p>
-              <p class="ss-verdict">${e(r.verdict_line)}</p>
+              <p class="ss-verdict">${e(String(r.verdict_line).replace(/≈ (?=\$)/g, "≈\u00a0"))}</p>
             </div>`;
 }
 
@@ -480,10 +480,12 @@ export function priceSampleLine(v, today = easternDate()) {
   return `<p class="deal-price-sample"><strong>Hotel price we saw (estimate, not a quote):</strong> about ${e(usd(ps.amount))} a night at the ${e(ps.hotel)} for ${e(ps.party)}, ${nights(ps)} night${nights(ps) === 1 ? "" : "s"}, ${e(shortStay(ps.stay_from, ps.stay_to))}, on <a href="${e(ps.source_url)}">${e(ps.source_label)}</a>, checked ${e(longDate(ps.observed_on))}.${e(range)} ${e(ps.caveat)}</p>`;
 }
 
-function heroFigure(v) {
+// v2.photo_in_hero: the photo takes the price box's place beside the spend-vs-save card (the h1 already gives the price).
+const photoInHero = (v, ended) => Boolean(v.photo_in_hero && v.hero_image && v.spend_save && !ended);
+function heroFigure(v, inHero = false) {
   if (!v.hero_image) return "";
   const img = imageLock[v.hero_image.slug];
-  return `        <figure class="container licensed-photo deal-photo">
+  return `        <figure class="${inHero ? "" : "container "}licensed-photo deal-photo${inHero ? " deal-photo-hero" : ""}">
           <img src="../${e(img.path)}" alt="${e(v.hero_image.alt)}" width="${img.width}" height="${img.height}" class="intrinsic-photo" loading="eager" fetchpriority="high" decoding="async">
           <figcaption>${e(v.hero_image.caption)} Photo: ${e(img.artist)}, Wikimedia Commons, ${img.license_url ? `<a href="${e(img.license_url)}">${e(img.license)}</a>` : e(img.license)}; Family Tripwise serves a resized copy. <a href="${e(img.source_page)}">License and source</a>.</figcaption>
         </figure>`;
@@ -511,7 +513,7 @@ function dealCheckPageV2(checks, check, today, ended) {
     }
   }
   // An ended page keeps no promo badge (design review 2026-11-30: it read as a live sale).
-  const bigBox = v.hide_big || ended ? "" : `<div class="deal-big${v3 ? " deal-big-quiet" : ""}" aria-hidden="true"><span class="deal-big-number${v.big_number.length > 5 ? " deal-big-number-long" : ""}">${e(v.big_number)}</span><span class="deal-big-label">${e(v.big_label)}</span></div>`;
+  const bigBox = photoInHero(v, ended) ? heroFigure(v, true) : v.hide_big || ended ? "" : `<div class="deal-big${v3 ? " deal-big-quiet" : ""}" aria-hidden="true"><span class="deal-big-number${v.big_number.length > 5 ? " deal-big-number-long" : ""}">${e(v.big_number)}</span><span class="deal-big-label">${e(v.big_label)}</span></div>`;
   const body = `    <main id="main" class="deal-v2">
       <section class="page-hero deal-hero">
         <div class="container deal-hero-grid">
@@ -537,7 +539,7 @@ ${v.chips.length > HERO_CHIPS ? `        <p class="deal-also"><strong>Also note:
         <p>${e(v.cost)}</p>${priceSampleLine(v, today) ? `
         ${priceSampleLine(v, today)}` : ""}`}`}
       </section>
-${heroFigure(v)}
+${photoInHero(v, ended) ? "" : heroFigure(v)}
 ${ended ? `      <section class="container page-section" aria-labelledby="deal-was-title">
         <h2 id="deal-was-title">What the offer was</h2>
         <p>${check.deadline_stated === false ? "We stopped listing this offer; check the official page for what is on now." : `This offer ended ${e(longDate(check.expires_on))}.`} Below is what we wrote while it ran, kept for reference.</p>
@@ -664,7 +666,7 @@ ${body}
 }
 
 const trustPanel = `      <section class="container trust-panel" aria-label="How Family Deal Checks work">
-        <p><strong>How we check:</strong> every term below was read on the company's own offer page on the date shown, with a link to that page. We have not booked these offers. "For a family of 4" notes are our reading of those terms, not a quote or firsthand experience.</p>
+        <p><strong>How we check:</strong> every term on this page was read on the company's own offer page on the date shown, with a link to that page. We have not booked these offers. "For a family of 4" notes are our reading of those terms, not a quote or firsthand experience.</p>
         <p>We show a family total only when we observed one on the official site for a named party and named dates. A "Without the deal · With the deal" line is an estimate we added up from dated published prices (and, where shown, a dated Google Hotels reading), not an observed total. Prices and availability change: check live before you book.</p>
       </section>`;
 
@@ -884,7 +886,7 @@ export const PASS_BRANDS = [
     lead_closed: "The 2027 Fun Cards we checked are no longer listed. Here is what four cards last cost, and when they beat day tickets.",
     visit_tip: (mine, today) => {
       const parks = mine.map((c) => ({ c, f: brandFigures(c, today) })).filter((x) => x.f?.k);
-      return `Count the days you will really go before the card ends: in our checks, tickets cost less until the ${parks.map(({ c, f }) => `${ordinal(f.k)} day in ${parkName(c, { name: "Busch Gardens" })}${isEnded(c, today) ? ` (prices seen ${longDate(c.observed_on).replace(/, \d{4}$/, "")})` : ""}`).join(", the ").replace(/, the (?=[^,]*$)/, " and the ")}.`;
+      return `Count the days you will really go before the card ends: in our checks, ${parks.length > 1 && parks.every(({ c, f }) => f.k === parks[0].f.k && !isEnded(c, today)) ? `tickets cost less, or about the same, until the ${ordinal(parks[0].f.k)} day at ${parks.length === 2 ? "both" : "all"} parks` : `tickets cost less until the ${parks.map(({ c, f }) => `${ordinal(f.k)} day in ${parkName(c, { name: "Busch Gardens" })}${isEnded(c, today) ? ` (prices seen ${longDate(c.observed_on).replace(/, \d{4}$/, "")})` : ""}`).join(", the ").replace(/, the (?=[^,]*$)/, " and the ")}`}.`;
     },
     age_tip: "Price a card for each family member who needs a ticket: Tampa Bay lets kids 2 and under in free; Williamsburg's cards and tickets are for ages 3 and up.",
     check_tip: "Check parking (extra with both Fun Cards; from $34 in Tampa Bay, per its FAQ, no price shown in Williamsburg), tax and fees, the blockout dates (8 days in 2027 at Tampa Bay) and whether each card renews automatically at checkout.",
@@ -961,7 +963,7 @@ function brandParkCard(check, today, brand) {
             ${fig}
             ${pays}${brand?.compact && f && !ended ? `<p class="deal-deadline"><strong>Pass:</strong> ${e(check.v2.spend_save.with.parts.map((p) => p.what).join(" + "))}. No child price is shown, so we count all four.</p>
             ${fewLine(brand, check, f)}` : ""}${status}
-            ${ages ? `<p class="deal-deadline"><strong>Child ages:</strong> ${e(String(ages).replace(/\bUSD ?(?=\d)/g, "$"))}</p>` : ""}
+            ${ages ? `<p class="deal-deadline"><strong>Child ages:</strong> ${e(String(!ended && v.ages_short ? v.ages_short : ages).replace(/\bUSD ?(?=\d)/g, "$"))}</p>` : ""}
             <p class="deal-source"><a href="./${e(check.id)}.html">Full dated check: terms, catch and blockout dates</a>. Official page, checked ${e(longDate(check.observed_on))}: <a href="${e(check.official_url)}">${e(check.source_label)}</a></p>
           </article>`;
 }
