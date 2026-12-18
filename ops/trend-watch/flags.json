@@ -1,6 +1,47 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-6fe6de7e86",
+      "city": "San Antonio",
+      "title": "San Antonio Zoo wins two prestigious national awards for exhibit and breeding excellence",
+      "links": [
+        {
+          "outlet": "San Antonio Current",
+          "url": "https://www.sacurrent.com/arts/things-to-do/san-antonio-zoo-wins-two-prestigious-national-awards-for-exhibit-and-breeding-excellence/",
+          "published": "2026-12-18T19:12Z"
+        },
+        {
+          "outlet": "KENS 5 (local news)",
+          "url": "https://www.kens5.com/article/news/local/cocoa-ornaments-gorilla-pins-san-antonio-zoo-unwraps-holiday-perks-members-appreciation-day-fiesta-rooftop-congo-falls-lights-december-giveaways/273-aaa7d012-5a35-4f1e-8325-62507146be98",
+          "published": "2026-12-18T17:19Z"
+        }
+      ],
+      "first_seen": "2026-12-18T18:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:zoo"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [
+          "outlets:2"
+        ],
+        "actionable": [
+          "place:san antonio zoo"
+        ]
+      },
+      "matched_terms": [
+        "zoo",
+        "first"
+      ],
+      "score": 9,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
