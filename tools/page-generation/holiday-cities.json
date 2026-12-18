@@ -14930,7 +14930,7 @@
       ],
       "check_note": [
         {
-          "text": "Some facts come from news or local guides, because the official page was unreadable or left them out: Shark Reef's Santa visits and prices, Sam's Town's show times, the two museums' event dates, the Coronado Cafe's dinner price, and ticket prices for Enchant and the Magical Forest. Bass Pro Shops was read Nov 9 and 10.",
+          "text": "Some facts come from news or local guides, because the official page was unreadable or left them out: Shark Reef's Santa visits and prices, Sam's Town's show times, the two museums' event dates, the Coronado Cafe's dinner price, and ticket prices for Enchant and the Magical Forest. Bass Pro Shops' free Santa photos were last checked Dec 16.",
           "until": "2026-12-24"
         },
         {
@@ -15505,11 +15505,11 @@
           "observed_on": "2026-12-16",
           "sources": [
             {
-              "label": "Bass Pro Shops 2026 announcement",
+              "label": "Bass Pro Shops 2026 announcement (crafts and photo packages read Nov 9)",
               "url": "https://about.basspro.com/newsroom/stories/santas-wonderland-at-bass-pro-shops-and-cabelas/"
             },
             {
-              "label": "Las Vegas store page (read Dec 15)",
+              "label": "Las Vegas store page (read Nov 10; still no Santa hours Dec 15)",
               "url": "https://stores.basspro.com/us/nv/las-vegas/8200-dean-martin-dr.html"
             }
           ]
@@ -16076,7 +16076,7 @@
         "until": "2026-12-25",
         "read": "2026-12-18",
         "party": "2 adults + kids 4 and 8",
-        "low_note": "casino café, a local guide's price",
+        "low_note": "casino café, a local guide's menu price",
         "items": [
           {
             "name": "Coronado Cafe dinner",
@@ -16093,7 +16093,7 @@
             "place": "3717 S. Las Vegas Blvd., on the Strip",
             "when": "Christmas hours not posted; call first",
             "cost": 100,
-            "note": "$29.99 adult, $19.99 kid, set ham dinner with apple pie. Reservations required",
+            "note": "$29.99 adult, $19.99 kid, set ham dinner with apple pie; its page shows no year. Reservations required",
             "phone": "702‑891‑8580"
           },
           {
@@ -16124,22 +16124,22 @@
             "place": "Palms casino, west of the Strip",
             "when": "4 to 10 p.m.",
             "cost": 280,
-            "note": "$79.99 adult, $59.99 ages 3 to 11, prime rib and lobster. 90-minute limit",
+            "note": "$79.99 adult, $59.99 ages 3 to 11, prime rib and lobster. 90‑minute limit",
             "phone": "866‑942‑7777"
           }
         ],
         "tips": [
           {
-            "label": "Our pick for ages 4 and 8, if you can book",
-            "text": "Rainforest Cafe, ≈ $128 with tax and tip. Its page shows no year, Christmas hours or kids' age limit, so call first."
+            "label": "Our pick for ages 4 and 8",
+            "text": "Garden Court buffet, ≈ $169 with tax and tip. Hours are posted and it takes walk-ins only, so there's nothing to book."
           },
           {
-            "label": "No booking needed",
-            "text": "Garden Court takes walk-ins only, 8 a.m. to 8 p.m., ≈ $169 with tax and tip."
+            "label": "Cheaper, and on the Strip",
+            "text": "Rainforest Cafe, ≈ $128 with tax and tip, if you can book. Its page shows no year, Christmas hours or kids' age limit, so call first."
           },
           {
             "label": "With two kids 6 and under",
-            "text": "Fogo drops to ≈ $166 before tax and tip. Both kids eat free when an adult buys the full meal."
+            "text": "Fogo drops to ≈ $213 with tax and tip. Both kids eat free when an adult buys the full meal."
           },
           {
             "label": "Call ahead",
@@ -16147,7 +16147,7 @@
           },
           {
             "label": "Dec 24 to 26 for 4",
-            "text": "Ethel M's cactus garden Thursday, the free Bellagio display and Rainforest Cafe Friday, the Natural History Museum Saturday: ≈ $182 with tax and tip on that meal, before hotel, other meals and transport.",
+            "text": "Ethel M's cactus garden Thursday, the free Bellagio display and the Garden Court buffet Friday, the Natural History Museum Saturday: ≈ $223 with tax and tip on that meal, before hotel, other meals and transport.",
             "more": true
           },
           {

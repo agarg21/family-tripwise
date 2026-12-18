@@ -1757,21 +1757,21 @@ test("Las Vegas Christmas Day dinner (read Dec 18): five places add up for 4, ta
   const card = (id) => city.events.find((ev) => ev.id === id);
   const all = (x) => Math.round(x * 1.28375); // 8.375% Clark County sales tax + 20% tip
   const tips = city.christmas_dinner.tips.map((t) => t.text).join(" ");
-  for (const x of [all(before[1]), all(before[2]), 2 * 83, Math.round(4 * 37.95), card("ethel-m-cactus-garden").cost_low + all(before[1]) + card("natural-history-museum").cost_low]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
-  assert.match(tips, /Rainforest Cafe, ≈ \$128 [^]*Garden Court takes[^]*≈ \$169 /);
+  for (const x of [all(before[1]), all(before[2]), all(2 * 83), Math.round(4 * 37.95), card("ethel-m-cactus-garden").cost_low + all(before[2]) + card("natural-history-museum").cost_low]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
+  assert.match(tips, /Garden Court buffet, ≈ \$169 [^]*Rainforest Cafe, ≈ \$128 [^]*Fogo drops to ≈ \$213 with tax and tip/);
   const section = page("2026-12-18").match(/aria-labelledby="christmas-dinner">[^]*?<\/section>/)[0];
   // Every row shows its total with tax and tip (from the unrounded prices) and a tap-to-call number.
   assert.deepEqual([...section.matchAll(/≈ \$(\d+) with tax and tip<\/strong>/g)].map((m) => Number(m[1])), before.map(all));
   assert.deepEqual([102, 128, 169, 266, 359], before.map(all));
   assert.equal([...section.matchAll(/href="tel:\+1\d{10}"/g)].length, 5);
-  assert.match(section, /adds 8\.375% sales tax and a 20% tip/);
+  assert.match(section, /with 8\.375% sales tax and a 20% tip/);
   // The phone-width list stays short: 4 tips in view, the rest and the sources folded (design P2, 12-18).
   assert.equal(section.match(/<ul class="holiday-picks">([^]*?)<\/ul>/)[1].split("<li>").length - 1, 4);
   assert.match(section, /<details[^]*Dec 24 to 26 for 4:[^]*Also open:[^]*<\/details>[^]*Read Dec 18 from[^]*<summary>All \d+ sources<\/summary>/);
   const d = city.christmas_dinner;
   assert.match(validateChristmasDinner({ ...city, christmas_dinner: { ...d, tip_rate: undefined, more_label: "", items: [{ ...d.items[0], phone: "796-7111" }] } }).join("\n"), /phone needs 10 digits[^]*go together[^]*more_label/);
   assert.equal(card("bellagio-conservatory").free, true);
-  assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$80 \(casino café, a local guide&#39;s price\) to \$280 for 4/);
+  assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$102 \(casino café, a local guide&#39;s menu price\) to \$359 for 4, estimate with tax and tip/);
   assert.match(page("2026-12-25"), /5 places to eat[^]*id="christmas-dinner"/);
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });
