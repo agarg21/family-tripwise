@@ -10,7 +10,7 @@ Why: Friday Dec 25 is a week out; the DC Christmas page lists what is open that 
 | Fogo de Chão, 1101 Pennsylvania Ave NW | official location, dinner-menu and holidays pages | "Christmas 11 AM - 8:30 PM", "Dinner Pricing All Day"; Friday, December 25; Full Churrasco $81; 6 and under free, 7-12 half price. 202-347-4668. The Wharf branch (698 Maine Ave SW) posts the same hours; its prices were not read | $202.50 |
 | Teddy & The Bully Bar, 1200 19th St NW | official events page; address from Mommy Poppins | Friday, December 25, 11:30 AM-7:30 PM; $77 adult, $39 ages 11 and under; no service charge named | $232 |
 
-Surcharge: the three Founding Farmers places add 5% to dine-in checks ("This is not a gratuity"; removable on request, per the FAQ on the Distillers and Fishers & Bakers pages). Tax: DC tax office, 10% on food served for immediate consumption; mandatory charges are taxed too (Sales Tax Institute quoting OTR). Buffet $143 x (1.05 x 1.10 + 0.20) = $194; burgers $71.96 x 1.355 = $98. Both kids 6 and under: buffet $115, Fogo $162.
+Surcharge: the three Founding Farmers places add 5% to dine-in checks ("This is not a gratuity"; removable on request, per the FAQ on the Distillers and Fishers & Bakers pages). Tax: DC tax office, 10% on food served for immediate consumption; mandatory charges are taxed too (Sales Tax Institute quoting OTR). Buffet $143 x (1.05 x 1.10 + 0.20) = $194; burgers $71.96 x 1.355 = $98. No surcharge seen at Fogo or Teddy: $202.50 x 1.30 = $263, $232 x 1.30 = $302. Both kids 6 and under: buffet $115, Fogo $162.
 
 Day plan: rink $76 (its card, read Dec 14; Dec 25 sessions 1-10:30 p.m.) + buffet $194 = about $270. Dec 24 to 26: + free Frost Fair storytime and garden trains + ZooLights $40 (card, read Dec 9) = about $310.
 

@@ -1727,7 +1727,7 @@ test("DC Christmas Day dinner (read Dec 18): five places add up for 4, tax, surc
   const card = (id) => city.events.find((ev) => ev.id === id);
   const day = Math.round(143 * full + card("washington-harbour-rink").cost_low); // the tips must move when a card is re-priced
   const tips = city.christmas_dinner.tips.map((t) => t.text).join(" ");
-  for (const x of [Math.round(143 * full), Math.round(4 * 17.99 * full), 2 * 57.5, 2 * 81, 2 * 51 + 2 * 25, card("washington-harbour-rink").cost_low, day, day + card("zoolights").cost_low]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
+  for (const x of [Math.round(143 * full), Math.round(4 * 17.99 * full), Math.round(202.5 * 1.3), Math.round(232 * 1.3), 2 * 57.5, 2 * 81, 2 * 51 + 2 * 25, card("washington-harbour-rink").cost_low, day, day + card("zoolights").cost_low]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
   assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$72 \(regular menu\) to \$232 for 4/);
   assert.match(page("2026-12-25"), /5 places to eat[^]*id="christmas-dinner"/);
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);

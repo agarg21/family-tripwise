@@ -7992,7 +7992,7 @@
             "name": "Founding Farmers",
             "url": "https://www.wearefoundingfarmers.com/wp-content/uploads/2020/02/FFDC-LunchDinner_12.10.26_F.pdf",
             "place": "1924 Pennsylvania Ave. NW, Foggy Bottom",
-            "when": "11 a.m. to 8 p.m.",
+            "when": "11 a.m. to 8 p.m.",
             "cost": 72,
             "note": "$17.99 each if all 4 order the cheeseburger with fries. Regular menu; no kids' menu"
           },
@@ -8000,7 +8000,7 @@
             "name": "Fishers & Bakers buffet",
             "url": "https://www.wearefoundingfarmers.com/location/founding-farmers-fishers-bakers/",
             "place": "3000 K St. NW, Georgetown waterfront",
-            "when": "9 a.m. to 8 p.m.",
+            "when": "9 a.m. to 8 p.m.",
             "cost": 143,
             "kids": [
               0,
@@ -8012,7 +8012,7 @@
             "name": "Founding Farmers & Distillers buffet",
             "url": "https://www.wearefoundingfarmers.com/location/founding-farmers-distillers/",
             "place": "600 Massachusetts Ave. NW, Chinatown",
-            "when": "9 a.m. to 8 p.m.",
+            "when": "9 a.m. to 8 p.m.",
             "cost": 143,
             "kids": [
               0,
@@ -8024,7 +8024,7 @@
             "name": "Fogo de Chão (Brazilian grill)",
             "url": "https://fogodechao.com/location/washington-dc/",
             "place": "1101 Pennsylvania Ave. NW, downtown",
-            "when": "11 a.m. to 8:30 p.m.",
+            "when": "11 a.m. to 8:30 p.m.",
             "cost": 203,
             "kids": [
               0,
@@ -8036,7 +8036,7 @@
             "name": "Teddy & The Bully Bar",
             "url": "https://teddyandthebullybar.com/events",
             "place": "1200 19th St. NW, Dupont Circle",
-            "when": "11:30 a.m. to 7:30 p.m.",
+            "when": "11:30 a.m. to 7:30 p.m.",
             "cost": 232,
             "note": "$77 adult, $39 ages 11 and under"
           }
@@ -8044,31 +8044,31 @@
         "tips": [
           {
             "label": "Our pick for ages 4 and 8",
-            "text": "the Fishers & Bakers buffet. The 4-year-old eats free, and it is in the same waterfront complex as the Georgetown ice rink."
-          },
-          {
-            "label": "A full Christmas Day",
-            "text": "skate at 1 p.m. (≈ $76 for 4 with skates), eat at the buffet, then see the free National Christmas Tree after dark. ≈ $270 for 4, our estimate with tax, surcharge and tip on the meal, before getting around."
+            "text": "the Fishers & Bakers buffet, in the same complex as the Georgetown ice rink. The 4-year-old eats free. Call 202‑298‑8783; we haven't checked for open tables."
           },
           {
             "label": "What you'll really pay",
-            "text": "add about 36% at the three Founding Farmers places: 10% tax, a 5% surcharge and a 20% tip. The buffet becomes ≈ $194, the burgers ≈ $98. Their FAQ says you can ask to have the surcharge removed."
+            "text": "with 10% tax, a 20% tip and a 5% surcharge, the buffets are ≈ $194 and the burgers ≈ $98. With tax and tip, Fogo is ≈ $263, Teddy ≈ $302. Drinks are extra."
+          },
+          {
+            "label": "A full Christmas Day",
+            "text": "skate at 1 p.m. (≈ $76 for 4 with skates), then the buffet: ≈ $270 for 4, our estimate. The free National Christmas Tree is a separate trip downtown; confirm its hours."
           },
           {
             "label": "With two kids 6 and under",
-            "text": "the Fishers & Bakers buffet is ≈ $115 for 4, and Fogo de Chão ≈ $162."
+            "text": "the Fishers & Bakers buffet is ≈ $115 for 4, and Fogo de Chão ≈ $162, before tax and tip."
           },
           {
             "label": "Dec 24 to 26 for 4",
-            "text": "free storytime and garden trains on Dec 24, skating and the buffet on Dec 25, ZooLights on Dec 26: ≈ $310 for tickets and that one meal. Hotel, other meals and transport are extra."
+            "text": "free storytime and garden trains, then skating and the buffet, then ZooLights: ≈ $310, before hotel, other meals and transport."
           },
           {
-            "label": "Also open, but call for hours",
+            "label": "Also open, but check hours",
             "text": "La Plaza and Café Berlin on Capitol Hill, per a local paper. At National Harbor, Succotash is ≈ $152 for 4, per one guide."
           },
           {
-            "label": "Book this week",
-            "text": "we haven't checked for open tables. Fishers & Bakers: 202‑298‑8783. Distillers: 202‑464‑3001. Fogo: 202‑347‑4668."
+            "label": "Other phones",
+            "text": "Founding Farmers 202‑822‑8783, Distillers 202‑464‑3001, Fogo 202‑347‑4668."
           }
         ],
         "sources": [
@@ -8081,7 +8081,7 @@
             "url": "https://www.wearefoundingfarmers.com/wp-content/uploads/2020/02/FFDC-LunchDinner_12.10.26_F.pdf"
           },
           {
-            "label": "Fishers & Bakers",
+            "label": "Fishers & Bakers (its FAQ says the surcharge can be removed on request)",
             "url": "https://www.wearefoundingfarmers.com/location/founding-farmers-fishers-bakers/"
           },
           {
@@ -8109,7 +8109,7 @@
             "url": "https://teddyandthebullybar.com/events"
           },
           {
-            "label": "Mommy Poppins (Dec 13; Succotash price)",
+            "label": "Mommy Poppins (Dec 13; Succotash price, Teddy's address)",
             "url": "https://mommypoppins.com/washington-dc-kids/restaurants-open-on-christmas-in-dc-maryland-northern-virginia"
           },
           {
