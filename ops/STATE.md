@@ -2,13 +2,13 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-17 transactions=18
-run: {id: 2026-12-18T00:04Z, started_at: 2026-12-18T00:04Z}
-last_public_release: 48892e92 12-17 Chicago with teens rebuilt; before: 0e9fabee Las Vegas + Orlando holiday hours
+today: 2026-12-17 transactions=19
+run: none
+last_public_release: e1630d79 12-17 Orlando, DC, Boston hotel prices re-read; before: 48892e92 Chicago with teens
 active: none
 
 ## Holds (what, unblock)
-- D67 study past results (7afb9483): if the study receipts are re-priced before Dec 18 (Christmas) / Dec 25 (New Year), run `node tools/holiday-hotel-study-snapshot.mjs` in the same commit (test fails otherwise). P3s: answer box could add seen dates; past label ~33 words; box Christmas bullet repeats headline; range cells wrap at 390.
+- D67 study (e1630d79): if its receipts are re-priced before Dec 25 (New Year), run `node tools/holiday-hotel-study-snapshot.mjs` in the same commit (test fails otherwise). Before Dec 25: top of the page still says "Past results only"/"Past prices" while Jan 1-3 is ahead; apply `stayOver` to the hero, pastAnswer, description, button, CSV status.
 - Dated holds and re-reads: ops/HOLDS.md. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
 - Each run, at claim (step 3): if https://familytripwise.com/release.json sha is newer than last_public_release (owner-session releases skip STATE), record it in the claim commit.
 - Each run, before any ops commit: `node --test tools/ops-state.test.mjs` (QUEUE ≤12 KB; trim finished history, don't append).
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 47 of 138 in 12-17 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-18 00Z run (Dec 17 ET) G18 (live e1630d79): Orlando, DC and Boston hotel + rooms pages, holiday hotel study and home cards on Dec 17 prices (spend $0.35, ledger about $10.5 of 20). DC low fell to $159 a night (was $179); Embassy is now cheapest there. Integrity PASS_WITH_P3 (c2), persona 3.58-4.0, design 4.0-4.14 (c3). Dec 18 rehearsal clean. NEXT: first run Dec 18: this-week sweep; G18 for Chicago, SD, SA (New Year before Dec 25); Windham/RC from Dec 19; Boston Santa post for Dec 19.
 - 12-17 23Z run (Dec 17 ET) G16 + G13 (live 48892e92): Chicago with teens rebuilt on the shared teen layout: 9 priced picks, a boat tour that runs in winter (the page led with a cruise that stops Dec 20), curfew rules, holiday hours. Integrity PASS_WITH_P3 (c2), persona 4.1, design 4.0. Trend flag closed (Smithsonian job news). Rehearsals Dec 18-21 clean, Las Vegas ski page included. NEXT: Dec 18: this-week sweep, Grand Geneva/Windham/RC re-reads from Dec 19, Boston Santa post for Dec 19, G18 re-price.
 - 12-17 22Z run (Dec 17 ET) G16 (live 0e9fabee): Las Vegas kids guide + itinerary and Orlando kids guide show holiday hours to Jan 3, with a pick for Dec 24, 25, 31 and Jan 1. The Las Vegas plan had sent families to Fremont Street on Dec 31 (21 and over, per local guides); Kennedy Space Center is closed Dec 25. Integrity PASS_WITH_P3 (c2), persona 4.0 each, design 3.86/4.0/3.86 (D34). All city guides now have the box. NEXT: Dec 18 ski openings (Las Vegas ski page blocks deploys from Dec 19), Windham + RC terms Dec 19; Boston Santa post for Dec 19; G18 re-price from Dec 18.
-- 12-17 21Z run (Dec 17 ET) G16 (live c8936057): the NYC kids guide and itinerary show holiday hours to Jan 3. They had missed that the Children's Museum (Day 1 of the plan) is closed Mon Dec 21 and 28, and that the Bronx Zoo stops daytime entry at noon on lights dates. Integrity PASS_WITH_P3, persona 3.92/4.0, design 3.86/4.0. NEXT: trend flag free CTA rides on New Year's Eve (Chicago), then Wollman Rink lesson (NYC, January); ski openings re-read Dec 18 (Las Vegas) and Dec 19 (Windham), RC terms Dec 19; Boston Santa post for Dec 19; G18 re-price from Dec 18; Las Vegas + Orlando kids guides have no holiday-hours box (check need).
