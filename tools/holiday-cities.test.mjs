@@ -1932,7 +1932,7 @@ test("Orlando, Dec 26 to 30 (read Dec 18): Kennedy drone show, Snowcat Ridge and
     const day = `2026-12-${d}`, text = block(day);
     days.forEach((label, i) => assert.equal(text.includes(label), d <= 26 + i, `${day} ${label}`));
     for (const [, id] of text.matchAll(/href="#([^"]+)"/g)) assert.ok(page(day).includes(`<article id="${id}"`), `${day}: ${id}`);
-    const lead = d <= 26 ? "≈ $338 for 4 in tickets" : d <= 28 ? "≈ $288 for 4 in tickets" : d === 29 ? "Two free days" : "A free day at Lake Eola";
+    const lead = d <= 26 ? "≈ $338 for 4 in tickets" : d <= 28 ? "≈ $288 for 4 in tickets" : d === 29 ? "Two free days that start after lunch" : "A free day at Lake Eola";
     assert.ok(text.includes(lead), `${day}: ${lead}`);
   }
   assert.equal(o["leu-by-day"].cost_low + o["kennedy-drone-show"].cost_low, 338);
@@ -1998,11 +1998,11 @@ test("Boston, Dec 26 to 30 (read Dec 18): six new outings add up, the kids-free 
     for (const [, id] of p.matchAll(/href="#([^"]+)"/g)) assert.ok(html.includes(`<article id="${id}"`), `${day}: ${id}`);
     assert.doesNotMatch(p, /<\/strong> <\/li>|undefined|\{/, day);
     // Dec 19: the wheel is Saturday only, so from the 27th the total is Monday's Winterlights alone; after it, Winterlights is an extra.
-    assert.match(p, new RegExp(`${d <= 28 ? "One plan a day," : "free days?, or"} ≈ \\$${d <= 26 ? ev["greenway-ferris-wheel"].cost_low + w.cost_steps[0].cost_low : w.cost_steps[0].cost_low} for 4 in tickets`, "i"), day);
+    assert.match(p, new RegExp(`${d <= 28 ? "One plan a day," : "(?:Two easy days|A free day), or"} ≈ \\$${d <= 26 ? ev["greenway-ferris-wheel"].cost_low + w.cost_steps[0].cost_low : w.cost_steps[0].cost_low} for 4 in tickets`, "i"), day);
     for (const [label, last] of [["Mon, Dec 28", 28], ["Tue, Dec 29", 29], ["Wed, Dec 30", 30]]) assert.equal(p.includes(`>${label}</strong>`), d <= last, `${day} ${label}`);
     assert.match(p, /#winterlights-bradley/, day);
   }
-  assert.doesNotMatch(plan("2026-12-27"), /\bSat\b/);
+  assert.doesNotMatch(plan("2026-12-27"), /\bSat(urday)?\b/);
   assert.match(card("disney-on-ice", "2026-12-29"), /\$156 to \$236/);
   assert.doesNotMatch(card("disney-on-ice", "2026-12-30"), /\$|Dec 29/); // a price sample leaves with its show date
   assert.match(page("2026-12-18"), /Not on:<\/strong>[^\n]*#winterlights-bradley/);

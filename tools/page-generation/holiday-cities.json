@@ -2586,16 +2586,16 @@
           "ids": [],
           "why": [
             {
-              "text": "one plan a day, {cost:leu-by-day+kennedy-drone-show} in tickets. Saturday and Monday are paid; the other three days are free. Food, parking, rides and any tax are extra.",
+              "text": "one plan a day, {cost:leu-by-day+kennedy-drone-show} in tickets. Saturday and Monday are paid; the other three days are free and start after lunch, so mornings are open for the pool or a nap. Food, parking, rides and any tax are extra.",
               "until": "2026-12-26"
             },
             {
-              "text": "one plan a day, {cost:kennedy-drone-show} in tickets. The other days are free. Food, parking, rides and any tax are extra.",
+              "text": "one plan a day, {cost:kennedy-drone-show} in tickets, all for Monday's Kennedy Space Center. The other days are free and start after lunch. Food, parking, rides and any tax are extra.",
               "from": "2026-12-27",
               "until": "2026-12-28"
             },
             {
-              "text": "two free days. Food, rides and boats are extra.",
+              "text": "two free days that start after lunch. Food, parking, rides and boats are extra.",
               "from": "2026-12-29",
               "until": "2026-12-29"
             },
@@ -2612,8 +2612,8 @@
               "until": "2026-12-26",
               "steps": [
                 {
-                  "at": "About 1 p.m.",
-                  "text": "{link:leu-by-day|yeti hunt at Leu Gardens}, {cost:leu-by-day}: find 8 hidden yetis. Last entry is 3 p.m.; it closes at 4."
+                  "at": "10 a.m.",
+                  "text": "{link:leu-by-day|yeti hunt at Leu Gardens}, {cost:leu-by-day}: find 8 hidden yetis. Last entry is 3 p.m. Rest after it."
                 },
                 {
                   "at": "6 p.m.",
@@ -2641,11 +2641,11 @@
               "steps": [
                 {
                   "at": "Morning",
-                  "text": "{link:kennedy-drone-show|Kennedy Space Center}, {cost:kennedy-drone-show} plus $15 parking, about 50 miles each way. It opens at 9 a.m. and can fill up, so buy ahead and arrive early. Join the bus tour's virtual queue once you're there."
+                  "text": "{link:kennedy-drone-show|Kennedy Space Center}, {cost:kennedy-drone-show} plus $15 parking, about 50 miles each way. It opens at 9 a.m. and can fill up, so buy ahead. Join the bus tour's virtual queue once you're there."
                 },
                 {
                   "at": "6:50 p.m.",
-                  "text": "the drone show, on the same ticket. That's a long day for a 4-year-old, so plan a rest."
+                  "text": "the drone show, on the same ticket. With a 4-year-old, skip it and head back, or come later in the day and stay; just know the center can fill up."
                 }
               ]
             },
@@ -2669,7 +2669,7 @@
               "steps": [
                 {
                   "at": "About 4 p.m.",
-                  "text": "{url:https://www.orlando.gov/Parks-the-Environment/Directory/Lake-Eola-Park|Lake Eola Park} downtown, free, with playgrounds for ages 2 to 5 and 5 to 12. {url:https://www.orlando.gov/Parks-the-Environment/Directory/Lake-Eola-Park/Rent-a-Swan-Boat-at-Lake-Eola|Swan boats} are $15 for 30 minutes, usually to 7 p.m."
+                  "text": "{url:https://www.orlando.gov/Parks-the-Environment/Directory/Lake-Eola-Park|Lake Eola Park} downtown, free, with playgrounds for ages 2 to 5 and 5 to 12. {url:https://www.orlando.gov/Parks-the-Environment/Directory/Lake-Eola-Park/Rent-a-Swan-Boat-at-Lake-Eola|Swan boats} hold up to five people: $15 a boat for 30 minutes, cards only, usually to 7 p.m."
                 },
                 {
                   "at": "5:45 p.m.",
@@ -2692,6 +2692,10 @@
             {
               "label": "Want a theme park?",
               "text": "{link:legoland-bricktacular|LEGOLAND} in Winter Haven (check the drive), {cost:legoland-bricktacular} online, or {link:seaworld-christmas|SeaWorld} (check its dates), {cost:seaworld-christmas} on its lowest-price days; parking and any tax are extra. {link:epcot-festival|EPCOT} runs up to ≈ $816 for 4 before tax, per independent news sites."
+            },
+            {
+              "label": "Getting there",
+              "text": "Plan on a car or rides. These stops are spread across Orlando and nearby towns."
             }
           ]
         },
@@ -14652,11 +14656,11 @@
               "steps": [
                 {
                   "at": "About 1 p.m.",
-                  "text": "{link:lincoln-park-zoo-day|Lincoln Park Zoo}, free. Its indoor animal buildings close at 3 p.m. Parking is $35 to $45 a day."
+                  "text": "{link:lincoln-park-zoo-day|Lincoln Park Zoo}, free. Its indoor animal buildings close at 3 p.m. and the gates at 3:30. Parking is $35 to $45 a day."
                 },
                 {
                   "at": "4:30 p.m.",
-                  "text": "after a warm-up break, {link:zoolights|ZooLights} at the same zoo, {cost:zoolights} bought ahead."
+                  "text": "warm up somewhere nearby, then {link:zoolights|ZooLights} at the same zoo, {cost:zoolights} bought ahead."
                 }
               ]
             },
@@ -14666,7 +14670,7 @@
               "steps": [
                 {
                   "at": "11 a.m.",
-                  "text": "{link:mccormick-rink|outdoor skating at Millennium Park}, ≈ $73 for 4 with rental skates, or ≈ $89 for 4 if holiday prices apply. With your own skates this session is free. Reserve online."
+                  "text": "{link:mccormick-rink|outdoor skating at Millennium Park}, ≈ $73 for 4 with rental skates, or ≈ $89 for 4 if holiday prices apply; the booking page shows which. With your own skates this session is free. Reserve online."
                 },
                 {
                   "at": "Small kids?",
@@ -14698,7 +14702,7 @@
               "steps": [
                 {
                   "at": "10:30 a.m.",
-                  "text": "{link:garfield-winter-show|the indoor flower show at Garfield Park}, {cost:garfield-winter-show}; Chicago residents free. Book ahead."
+                  "text": "{link:garfield-winter-show|the indoor flower show at Garfield Park}, {cost:garfield-winter-show}; Chicago residents free. Book ahead. Holiday hours aren't posted, so call first: 773‑638‑1766."
                 },
                 {
                   "at": "11 a.m. to 2 p.m.",
@@ -14735,6 +14739,20 @@
                   "text": "{link:art-on-the-mart|the Nutcracker on a giant building} by the river, 7:30 to 8 p.m., last night tonight.",
                   "from": "2026-12-27",
                   "until": "2026-12-27"
+                }
+              ]
+            },
+            {
+              "label": "Getting there",
+              "text": [
+                {
+                  "text": "Garfield Park has its own Green Line stop, Conservatory, and a free lot. Tuesday's two stops are on the South Side; we haven't checked transit there.",
+                  "until": "2026-12-29"
+                },
+                {
+                  "text": "Garfield Park has its own Green Line stop, Conservatory, and a free lot.",
+                  "from": "2026-12-30",
+                  "until": "2026-12-30"
                 }
               ]
             }
@@ -17430,26 +17448,26 @@
           "ids": [],
           "why": [
             {
-              "text": "one plan a day, ≈ $66 for 4 in tickets. Saturday's wheel and Monday's lit garden walk are paid; the other days are free. We put the walk on Monday because kids 15 and under go free from Dec 28: ≈ $50 for 4, not ≈ $94 for 4. Our estimate for 2 adults and kids 4 and 8; parking, food, rides and skate rental are extra.",
+              "text": "one plan a day, ≈ $66 for 4 in tickets: Saturday's Ferris wheel and Monday's lit garden walk. Our estimate for 2 adults and kids 4 and 8; parking, food, rides and skate rental are extra.",
               "until": "2026-12-26"
             },
             {
-              "text": "one plan a day, ≈ $50 for 4 in tickets, all for Monday's lit garden walk. Kids 15 and under go free from Dec 28, so don't go tonight: it's ≈ $94 for 4. Our estimate for 2 adults and kids 4 and 8; parking, food, rides and skate rental are extra.",
+              "text": "one plan a day, ≈ $50 for 4 in tickets, all for Monday's lit garden walk. Our estimate for 2 adults and kids 4 and 8; parking, food, rides and skate rental are extra.",
               "from": "2026-12-27",
               "until": "2026-12-27"
             },
             {
-              "text": "one plan a day, ≈ $50 for 4 in tickets, all for tonight's lit garden walk, where kids 15 and under are now free. The other days are free. Our estimate for 2 adults and kids 4 and 8; parking, food and skate rental are extra.",
+              "text": "one plan a day, ≈ $50 for 4 in tickets, all for tonight's lit garden walk. Our estimate for 2 adults and kids 4 and 8; parking, food, rides and skate rental are extra.",
               "from": "2026-12-28",
               "until": "2026-12-28"
             },
             {
-              "text": "free days, or ≈ $50 for 4 in tickets if you add Wednesday's lit garden walk. Our estimate for 2 adults and kids 4 and 8; parking, food and skate rental are extra.",
+              "text": "two easy days, or ≈ $50 for 4 in tickets if you add Wednesday's lit garden walk. Our estimate for 2 adults and kids 4 and 8; parking, food, rides and skate rental are extra.",
               "from": "2026-12-29",
               "until": "2026-12-29"
             },
             {
-              "text": "a free day, or ≈ $50 for 4 in tickets with tonight's lit garden walk. Our estimate for 2 adults and kids 4 and 8; parking, food and skate rental are extra.",
+              "text": "a free day, or ≈ $50 for 4 in tickets with tonight's lit garden walk. Our estimate for 2 adults and kids 4 and 8; parking, food, rides and skate rental are extra.",
               "from": "2026-12-30",
               "until": "2026-12-30"
             }
@@ -17493,12 +17511,16 @@
               "until": "2026-12-28",
               "steps": [
                 {
-                  "at": "By day",
-                  "text": "take it easy. Buy timed Winterlights tickets online first, and check the start time; none are sold at the gate."
+                  "at": "Late morning",
+                  "text": "if you want an indoor stop, {link:museum-of-illusions|the Museum of Illusions} downtown, 10 a.m. to 8 p.m.: ≈ $67 to $109 for 4, by guide, not in our total. Then rest."
                 },
                 {
                   "at": "4:30 p.m.",
-                  "text": "{link:winterlights-bradley|Winterlights} in Canton, ≈ $50 for 4 as we read its price list. It's a lit garden walk of 45 minutes to an hour. No strollers: there are stairs. Wear boots."
+                  "text": "{link:winterlights-bradley|Winterlights} in Canton, a lit garden walk: ≈ $50 for 4 as we read its price list, because kids 15 and under go free from Dec 28. Before that it's ≈ $94 for 4."
+                },
+                {
+                  "at": "Before you go",
+                  "text": "buy timed tickets online and check the start time; none are sold at the gate. No strollers: there are stairs. Wear boots."
                 }
               ]
             },
@@ -17512,7 +17534,7 @@
                 },
                 {
                   "at": "Around lunch",
-                  "text": "{link:quincy-market-tree|Quincy Market's Christmas tree}, free and a short walk away, with food nearby."
+                  "text": "{link:quincy-market-tree|Quincy Market's Christmas tree}, free and a short walk away, with food nearby. It's prettier after dark if you can come back."
                 }
               ]
             },
@@ -17564,6 +17586,11 @@
               "text": [
                 {
                   "text": "Saturday and Tuesday stay in Boston. Canton, Avon, Quincy, Attleboro and Carver are south of the city. We haven't checked transit there, so plan on a car or look it up first.",
+                  "until": "2026-12-26"
+                },
+                {
+                  "text": "Tuesday stays in Boston. Canton, Avon, Quincy, Attleboro and Carver are south of the city. We haven't checked transit there, so plan on a car or look it up first.",
+                  "from": "2026-12-27",
                   "until": "2026-12-27"
                 },
                 {
