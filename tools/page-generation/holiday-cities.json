@@ -14273,29 +14273,14 @@
       "card": "holidays-boston",
       "party": "2 adults + 2 kids, ages 4 and 8",
       "paid_mode_min": 2,
-      "answer_note": [
-        {
-          "text": "estimate; parking, food, some fees extra. No official price found for The Nutcracker, Holiday Pops or ZooLights.",
-          "until": "2026-12-24"
-        },
-        {
-          "text": "estimate; parking, food, some fees extra. No official price found for The Nutcracker or ZooLights.",
-          "from": "2026-12-25",
-          "until": "2026-12-31"
-        },
-        {
-          "text": "estimate; parking, food, some fees extra. No official price found for ZooLights.",
-          "from": "2027-01-01",
-          "until": "2027-01-03"
-        }
-      ],
+      "answer_note": "estimate; parking, food, some fees extra. Outings marked \"Check live\" showed us no official price.",
       "check_note": [
         {
-          "text": "We couldn't read Snowport's own page or a ZooLights price on the zoo's, so those cards name the news reports we used.",
+          "text": "Where an official page showed no price or didn't load (Snowport), the card names the news report, guide or resale site we used.",
           "until": "2026-12-27"
         },
         {
-          "text": "We couldn't read a ZooLights price on the zoo's page, so that card names the news report we used.",
+          "text": "Where an official page showed no price, the card names the news report or resale site we used.",
           "from": "2026-12-28",
           "until": "2027-01-03"
         }
@@ -14363,17 +14348,77 @@
           "ids": [],
           "why": [
             {
-              "text": "Sat or Sun: {link:edaville|Edaville's trains, skating and rides}, {cost:edaville}; book first, as earlier dates sold out. In Boston, {link:snowport|the Snowport market} is free to enter to Sun Dec 27.",
-              "until": "2026-12-26"
-            },
-            {
-              "text": "Today, the last day: {link:edaville|Edaville's trains, skating and rides}, {cost:edaville}; book first, as earlier dates sold out. In Boston, {link:snowport|the Snowport market} is free to enter today too.",
-              "from": "2026-12-27",
+              "text": "book Winterlights first. Kids 15 and under get in free from Mon Dec 28.",
               "until": "2026-12-27"
             },
-            "Any day, free: {link:enchanted-village|the indoor Enchanted Village} in Avon, or a walk under {link:comm-ave-lights|Commonwealth Avenue's lit trees} in Boston."
+            {
+              "text": "pick one, or mix them.",
+              "from": "2026-12-28",
+              "until": "2026-12-30"
+            }
           ],
-          "until": "2026-12-30"
+          "until": "2026-12-30",
+          "lines": [
+            {
+              "label": "Evening lights, ages 4 and 8",
+              "text": [
+                {
+                  "text": "{link:winterlights-bradley|Winterlights in Canton}, 4:30 to 8:30 p.m. Go Mon Dec 28 to Wed Dec 30: ≈ $50 for 4 instead of ≈ $94. Uneven trails, so no strollers.",
+                  "until": "2026-12-27"
+                },
+                {
+                  "text": "{link:winterlights-bradley|Winterlights in Canton}, 4:30 to 8:30 p.m., ≈ $50 for 4 with kids free. Uneven trails, so no strollers.",
+                  "from": "2026-12-28",
+                  "until": "2026-12-30"
+                }
+              ]
+            },
+            {
+              "label": "Easy outing in the city",
+              "text": [
+                {
+                  "text": "{link:greenway-ferris-wheel|the Greenway Ferris wheel}, {cost:greenway-ferris-wheel}, open from noon Sat and Sun; then free entry to {link:snowport|the Snowport market}, which ends Sun Dec 27.",
+                  "until": "2026-12-27"
+                },
+                {
+                  "text": "{link:greenway-ferris-wheel|the Greenway Ferris wheel}, {cost:greenway-ferris-wheel}. It's usually closed Mon to Wed, so check for holiday hours.",
+                  "from": "2026-12-28",
+                  "until": "2026-12-30"
+                }
+              ]
+            },
+            {
+              "label": "Big day, Sat or Sun",
+              "text": [
+                {
+                  "text": "{link:edaville|Edaville's trains, skating and rides} in Carver, {cost:edaville}. Book first, as earlier dates sold out.",
+                  "until": "2026-12-27"
+                }
+              ]
+            },
+            {
+              "label": "Free",
+              "text": "{link:quincy-rink|skating in Quincy}, skate rental extra; or {link:comm-ave-lights|Commonwealth Avenue's lit trees}."
+            },
+            {
+              "label": "Rainy day",
+              "text": "free, {link:enchanted-village|the Enchanted Village} in Avon. In Boston, {link:disney-on-ice|Disney On Ice} or {link:aquarium-break|the Aquarium}, open to 6 p.m.; check both prices live."
+            },
+            {
+              "label": "Our mix",
+              "text": [
+                {
+                  "text": "the Ferris wheel and Snowport on Sat or Sun, then Winterlights Mon to Wed: ≈ $66 for 4 in tickets, before parking and food.",
+                  "until": "2026-12-27"
+                },
+                {
+                  "text": "Winterlights one evening and the Enchanted Village one day: ≈ $50 for 4 in tickets, before parking and food.",
+                  "from": "2026-12-28",
+                  "until": "2026-12-30"
+                }
+              ]
+            }
+          ]
         },
         {
           "label": "Kids under 6",
@@ -14429,9 +14474,10 @@
             "comm-ave-lights",
             "la-salette",
             "enchanted-village",
-            "first-night"
+            "first-night",
+            "quincy-rink"
           ],
-          "why": "Free to enter; getting there, food, rides and photos may cost.",
+          "why": "Free to enter; getting there, food, rides, skate rental and photos may cost.",
           "partial": true
         },
         {
@@ -14440,7 +14486,9 @@
             "enchanted-village",
             "sowa-market",
             "holiday-pops-kids",
-            "pru-santa"
+            "pru-santa",
+            "disney-on-ice",
+            "aquarium-break"
           ],
           "why": "All indoors.",
           "partial": true
@@ -14453,13 +14501,16 @@
             "sowa-market",
             "pru-santa",
             "holiday-pops-kids",
-            "first-night"
+            "first-night",
+            "greenway-ferris-wheel",
+            "disney-on-ice",
+            "aquarium-break"
           ],
           "from": "2026-12-01",
           "partial": true,
           "why": [
             {
-              "text": "These are in Boston itself. The Enchanted Village, La Salette, Edaville and the garden shows are in other towns.",
+              "text": "These are in Boston itself. Most of the others are in towns outside it.",
               "until": "2026-12-27"
             },
             {
@@ -14497,7 +14548,8 @@
         "unread_label": "We found no holiday hours, so check first",
         "unknown_short": {
           "nutcracker": "Boston Ballet’s Nutcracker",
-          "night-lights": "Night Lights (listed as daily)"
+          "night-lights": "Night Lights (listed as daily)",
+          "greenway-ferris-wheel": "the Greenway Ferris wheel"
         },
         "items": [
           {
@@ -14554,6 +14606,26 @@
             "short": "Edaville (Carver)",
             "dec24": "closed",
             "dec24_note": "open weekends only",
+            "dec25": "closed"
+          },
+          {
+            "id": "quincy-rink",
+            "short": "Quincy ice rink",
+            "read": "2026-12-18",
+            "dec24": "8 a.m. to noon; skate rental extra"
+          },
+          {
+            "id": "winterlights-bradley",
+            "short": "Winterlights (Canton)",
+            "read": "2026-12-18",
+            "dec24": "closed",
+            "dec25": "closed"
+          },
+          {
+            "id": "sturbridge-candlelight",
+            "short": "Old Sturbridge Village",
+            "read": "2026-12-18",
+            "dec24": "closed",
             "dec25": "closed"
           }
         ]
@@ -14739,7 +14811,8 @@
             }
           ],
           "observed_on": "2026-12-15",
-          "cost_label": "From $35 a photo package"
+          "cost_label": "From $35 a photo package",
+          "table_place": "Back Bay, Boston"
         },
         {
           "id": "zoolights",
@@ -14809,7 +14882,8 @@
           "observed_on": "2026-12-14",
           "year_note": "Zoo page gives no year; 2026-27 fits its © 2026 footer and its weekday pattern, and a third-party listing gives Nov 20, 2026 to Jan 3, 2027 (integrity review 11-10). Dec 14-15 2026 reads: page says 'Through January 3'; Santa dates match 2026 weekdays.",
           "outside_price": "≈ $80 for 4, per WBUR (Nov 20)",
-          "cost_priced": "WBUR, Boston's public radio station, reported $19.95 general admission on Nov 20. EBT and WIC cardholders pay $10 each for up to 4 tickets."
+          "cost_priced": "WBUR, Boston's public radio station, reported $19.95 general admission on Nov 20. EBT and WIC cardholders pay $10 each for up to 4 tickets.",
+          "table_place": "Stoneham, north of Boston"
         },
         {
           "id": "nutcracker",
@@ -14836,7 +14910,8 @@
               "url": "https://www.bostonballet.org/performances/the-nutcracker/"
             }
           ],
-          "observed_on": "2026-12-14"
+          "observed_on": "2026-12-14",
+          "table_place": "Boston"
         },
         {
           "id": "holiday-pops-kids",
@@ -14933,7 +15008,8 @@
               "url": "https://cdn.bso.org/uploads/Press-Releases/Boston-Pops-and-Keith-Lockhart-Announce-Details-of-2026-Holiday-Pops-Season-December-3%E2%80%9328.pdf"
             }
           ],
-          "observed_on": "2026-12-15"
+          "observed_on": "2026-12-15",
+          "table_place": "Symphony Hall, Boston"
         },
         {
           "id": "comm-ave-lights",
@@ -14969,7 +15045,8 @@
               "url": "https://www.boston.gov/calendar/2026-lighting-commonwealth-avenue-mall"
             }
           ],
-          "observed_on": "2026-12-15"
+          "observed_on": "2026-12-15",
+          "table_place": "Back Bay, Boston"
         },
         {
           "id": "la-salette",
@@ -15006,7 +15083,8 @@
               "url": "https://lasaletteattleboroshrine.org/christmas-festival"
             }
           ],
-          "observed_on": "2026-12-15"
+          "observed_on": "2026-12-15",
+          "table_place": "Attleboro, south of Boston"
         },
         {
           "id": "enchanted-village",
@@ -15057,7 +15135,8 @@
             }
           ],
           "observed_on": "2026-12-15",
-          "year_note": "Page states no year. 2026 confirmed by change from the 2025 report (AOL: opened Nov 14, 2025, skating $9) to Nov 13 and $10."
+          "year_note": "Page states no year. 2026 confirmed by change from the 2025 report (AOL: opened Nov 14, 2025, skating $9) to Nov 13 and $10.",
+          "table_place": "Avon, south of Boston"
         },
         {
           "id": "snowport",
@@ -15105,7 +15184,8 @@
               "url": "https://www.meetboston.com/blog/post/family-fun-in-boston-this-holiday-season/"
             }
           ],
-          "observed_on": "2026-12-15"
+          "observed_on": "2026-12-15",
+          "table_place": "Seaport, Boston"
         },
         {
           "id": "sowa-market",
@@ -15138,7 +15218,8 @@
               "url": "https://www.sowaboston.com/sowa-christmas-market/"
             }
           ],
-          "observed_on": "2026-12-15"
+          "observed_on": "2026-12-15",
+          "table_place": "South End, Boston"
         },
         {
           "id": "festival-of-trees",
@@ -15175,7 +15256,8 @@
               "url": "https://www.masshort.org/the-garden/visit/"
             }
           ],
-          "observed_on": "2026-12-14"
+          "observed_on": "2026-12-14",
+          "table_place": "Wellesley, 18 miles from downtown"
         },
         {
           "id": "night-lights",
@@ -15208,7 +15290,8 @@
               "url": "https://nebg.org/nightlights/faqs/"
             }
           ],
-          "observed_on": "2026-12-14"
+          "observed_on": "2026-12-14",
+          "table_place": "Boylston, west of Boston"
         },
         {
           "id": "edaville",
@@ -15306,7 +15389,8 @@
               "url": "https://www.edaville.com/plan-your-visit"
             }
           ],
-          "observed_on": "2026-12-15"
+          "observed_on": "2026-12-15",
+          "table_place": "Carver, south of Boston"
         },
         {
           "id": "first-night",
@@ -15344,7 +15428,8 @@
             }
           ],
           "observed_on": "2026-12-11",
-          "answer_when": "New Year's Eve"
+          "answer_when": "New Year's Eve",
+          "table_place": "Copley Square, Boston Common and the harbor"
         },
         {
           "id": "discovery-noon-year",
@@ -15378,7 +15463,361 @@
               "label": "Discovery Museum: Plan your visit (stored copy Dec 11)",
               "url": "https://www.discoveryacton.org/visit/plan-your-visit"
             }
-          ]
+          ],
+          "table_place": "Acton, northwest of Boston"
+        },
+        {
+          "id": "greenway-ferris-wheel",
+          "name": "Frostival Ferris Wheel on the Greenway",
+          "place": "Rose Kennedy Greenway, by the Greenway Carousel, downtown Boston",
+          "dates": [
+            "Thu 3 to 8 p.m., Fri and Sat noon to 9 p.m., Sun noon to 8 p.m.",
+            {
+              "text": "Usually closed Mon to Wed, but the Greenway says it will post extra hours for Dec 28 to 30; check its calendar.",
+              "until": "2026-12-30"
+            }
+          ],
+          "table_when": [
+            {
+              "text": "Thu to Sun; Dec 28 to 30, check hours",
+              "until": "2026-12-30"
+            },
+            {
+              "text": "Thu to Sun",
+              "from": "2026-12-31",
+              "until": "2027-01-03"
+            }
+          ],
+          "start_on": "2026-12-03",
+          "end_on": "2027-01-03",
+          "cost_low": 16,
+          "cost_high": 16,
+          "cost_basis": "4 single rides at $4",
+          "cost_priced": "$4 a ride for each person, adults and kids.",
+          "cost_note": "Under 2 rides free. Buy tickets at the carousel booth; they aren't sold online.",
+          "kids": [
+            "A 76-foot wheel with gondola cars and views of the harbor and the North End",
+            "Riders under 56 inches need an adult with them"
+          ],
+          "extra": "The carousel next door has its own tickets.",
+          "watch": "The page warns that the ground can be slippery as you get off.",
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "The Greenway: Ferris wheel (price, hours, rules)",
+              "url": "https://www.rosekennedygreenway.org/ferris-wheel"
+            },
+            {
+              "label": "The Greenway calendar (season, holiday hours note)",
+              "url": "https://www.rosekennedygreenway.org/events/the-frostival-ferris-wheel-5-2027-01-02/"
+            }
+          ],
+          "table_place": "Downtown Boston"
+        },
+        {
+          "id": "quincy-rink",
+          "name": "Quincy's free outdoor ice rink",
+          "place": "1485 Hancock St., Quincy Center, south of Boston",
+          "dates": [
+            "Daily to Feb 21: Mon to Sat noon to 8 p.m., Sun 10 a.m. to 6 p.m.",
+            {
+              "text": "Dec 24, 8 a.m. to noon. No Christmas Day hours are posted.",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Dec 31, 8 a.m. to 4 p.m.",
+              "until": "2026-12-31"
+            }
+          ],
+          "table_when": "Daily to Feb 21",
+          "answer_when": "daily to Feb 21",
+          "start_on": "2026-12-06",
+          "end_on": "2027-01-03",
+          "end_unconfirmed": true,
+          "free": true,
+          "free_note": "skate rental extra",
+          "cost_note": "Skating is free. You can rent skates there, but the city doesn't post the price.",
+          "kids": [
+            "No booking: first come, first served, up to 50 skaters at once",
+            "Ages 13 and under need an adult with them"
+          ],
+          "extra": "Skate rental; bring your own skates and helmets if you have them.",
+          "watch": "Rain or warm weather can close it: check QuincyRec.com first. The city suggests parking at the Kilroy Square garage, 25 Cottage Ave.",
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "Quincy Recreation: rink hours and rules",
+              "url": "https://quincyma.myrec.com/info/activities/program_details.aspx?ProgramID=28657"
+            },
+            {
+              "label": "City of Quincy: opening date",
+              "url": "https://www.quincyma.gov/specialevents/outdoor_skating_rink.php"
+            }
+          ],
+          "table_place": "Quincy, south of Boston"
+        },
+        {
+          "id": "winterlights-bradley",
+          "name": "Winterlights at the Bradley Estate",
+          "place": "2468B Washington St. (Route 138), Canton, MA, south of Boston",
+          "dates": [
+            "4:30 to 8:30 p.m., Wed to Sun to Jan 2.",
+            {
+              "text": "Also open Mon Dec 21, Tue Dec 22, Mon Dec 28 and Tue Dec 29.",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "Also open Mon Dec 28 and Tue Dec 29.",
+              "from": "2026-12-23",
+              "until": "2026-12-29"
+            },
+            {
+              "text": "Closed Christmas Eve and Christmas Day.",
+              "until": "2026-12-25"
+            }
+          ],
+          "table_when": [
+            {
+              "text": "To Jan 2, nightly from Dec 26",
+              "until": "2027-01-02"
+            }
+          ],
+          "start_on": "2026-11-27",
+          "end_on": "2027-01-02",
+          "cost_low": 94,
+          "cost_high": 94,
+          "cost_basis": "2 at $32 and 2 kids at $15",
+          "table_cost_note": [
+            {
+              "text": "≈ $50 Dec 28 to 30: kids free",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "kids 15 and under free",
+              "from": "2026-12-28",
+              "until": "2027-01-02"
+            }
+          ],
+          "cost_priced": [
+            {
+              "text": "To Dec 27: $32 adults, $15 kids.",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "Dec 28 to 30: $25 adults, kids 15 and under free (≈ $50 for 4).",
+              "until": "2026-12-30"
+            },
+            "Dec 31 to Jan 2: $32 adults, kids 15 and under free (≈ $64 for 4)."
+          ],
+          "cost_note": "Ages 2 and under are always free. Buy a timed ticket online first; none are sold at the gate, and they can't be refunded or moved.",
+          "cost_steps": [
+            {
+              "from": "2026-12-28",
+              "cost_low": 50,
+              "cost_high": 50,
+              "cost_basis": "2 adults at $25, kids 15 and under free"
+            },
+            {
+              "from": "2026-12-31",
+              "cost_low": 64,
+              "cost_high": 64,
+              "cost_basis": "2 adults at $32, kids 15 and under free"
+            }
+          ],
+          "kids": [
+            "A lit garden walk that takes 45 minutes to an hour",
+            "Not for strollers: there are stairs and unpaved, uneven trails, so wear boots"
+          ],
+          "extra": "Snacks and hot drinks.",
+          "watch": "It runs rain or shine. If heavy snow or unsafe conditions cancel your night, they email you about a refund or a new date.",
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "The Trustees: Winterlights at the Bradley Estate (prices, rules)",
+              "url": "https://thetrustees.org/event/450118/"
+            },
+            {
+              "label": "The Trustees release (open nights, kids free)",
+              "url": "https://thetrustees.org/press-release/a-sparkly-holiday-tradition-returns-winterlights-opens-nov-27-at-the-bradley-estate-and-naumkeag/"
+            }
+          ],
+          "table_place": "Canton, south of Boston"
+        },
+        {
+          "id": "disney-on-ice",
+          "name": "Disney On Ice: Find Your Hero",
+          "place": "Agganis Arena, 925 Commonwealth Ave., Boston",
+          "dates": [
+            "Dec 26 to Jan 3: noon and 4 p.m. daily.",
+            {
+              "text": "Dec 31: 11 a.m. and 3 p.m.",
+              "until": "2026-12-31"
+            }
+          ],
+          "table_when": "Dec 26 to Jan 3, two shows a day",
+          "start_on": "2026-12-26",
+          "end_on": "2027-01-03",
+          "outside_price": "≈ $156 to $236 for 4, cheapest resale seats for Dec 29, per TickPick and Night Out (Dec 18)",
+          "cost_priced": "The lowest resale seats we saw for Tue Dec 29 were $39 and $59 each.",
+          "cost_note": "Resale can cost more or less than the arena's own tickets. Compare Ticketmaster, the official seller, first; we couldn't read its price.",
+          "kids": [
+            "An indoor skating show with Disney characters",
+            "Everyone 2 and older needs a ticket"
+          ],
+          "extra": "Parking, food and souvenirs.",
+          "watch": "Resale sites can add fees at checkout, so compare the final price.",
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "Agganis Arena calendar (dates, times)",
+              "url": "https://www.agganisarena.com/events-tickets/calendar/"
+            },
+            {
+              "label": "Disney On Ice (ages, tickets)",
+              "url": "https://www.disneyonice.com/en-us/tickets/"
+            },
+            {
+              "label": "TickPick, resale",
+              "url": "https://www.tickpick.com/buy-disney-on-ice-find-your-hero-tickets-agganis-arena-12-29-26-11am/7998185/"
+            },
+            {
+              "label": "Night Out, resale",
+              "url": "https://nightout.com/events/v/disney-on-ice-find-your-hero-agganis-arena-boston-2026-12-29-v-7066239/tickets"
+            }
+          ],
+          "table_place": "Agganis Arena, Boston"
+        },
+        {
+          "id": "sturbridge-candlelight",
+          "name": "Christmas by Candlelight at Old Sturbridge Village",
+          "place": "29 Stallion Hill Road, Sturbridge, MA; about 60 miles from Boston, per a local guide",
+          "dates": [
+            {
+              "text": "Left: Dec 18, 19, 20, 23, 26 and 27, 2 to 8 p.m.",
+              "until": "2026-12-18"
+            },
+            {
+              "text": "Left: Dec 19, 20, 23, 26 and 27, 2 to 8 p.m.",
+              "from": "2026-12-19",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "Left: Dec 20, 23, 26 and 27, 2 to 8 p.m.",
+              "from": "2026-12-20",
+              "until": "2026-12-20"
+            },
+            {
+              "text": "Left: Dec 23, 26 and 27, 2 to 8 p.m.",
+              "from": "2026-12-21",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Left: Dec 26 and 27, 2 to 8 p.m.",
+              "from": "2026-12-24",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "Last day: Sun Dec 27, 2 to 8 p.m.",
+              "from": "2026-12-27",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "Not open Christmas Eve or Christmas Day.",
+              "until": "2026-12-25"
+            }
+          ],
+          "table_when": [
+            {
+              "text": "Dec 18 to 20, 23, 26 and 27",
+              "until": "2026-12-18"
+            },
+            {
+              "text": "Dec 19, 20, 23, 26 and 27",
+              "from": "2026-12-19",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "Dec 20, 23, 26 and 27",
+              "from": "2026-12-20",
+              "until": "2026-12-20"
+            },
+            {
+              "text": "Dec 23, 26 and 27",
+              "from": "2026-12-21",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Dec 26 and 27",
+              "from": "2026-12-24",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "Dec 27, last day",
+              "from": "2026-12-27",
+              "until": "2026-12-27"
+            }
+          ],
+          "start_on": "2026-11-27",
+          "end_on": "2026-12-27",
+          "outside_price": "≈ $120 to $130 for 4 at the door, per Nowhere on Earth, a travel site (Oct 30)",
+          "cost_priced": "The travel site lists $40 to $45 adults and up to $20 ages 4 to 17 at the door. The village says buying online saves $2 to $9 a person.",
+          "cost_note": "Ages 3 and under are free, per the same site. Tickets can't be refunded; moving the date has a small fee.",
+          "kids": [
+            "An 1830s-style village by candlelight, with Santa, horse-drawn rides, model trains and a bonfire",
+            "A lot of walking, about half of it outdoors, per the travel site"
+          ],
+          "extra": "Food and drinks. Parking is free.",
+          "watch": "It runs in light rain or snow.",
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "Old Sturbridge Village: Christmas by Candlelight (dates, activities)",
+              "url": "https://www.osv.org/event/christmas-by-candlelight-2026/"
+            },
+            {
+              "label": "Nowhere on Earth (door prices, third party)",
+              "url": "https://www.nowhereonearth.com/massachusetts-winter-holiday-events/"
+            },
+            {
+              "label": "Idyllic Pursuit (distance, third party)",
+              "url": "https://www.idyllicpursuit.com/old-sturbridge-villages-christmas-by-candlelight-runs-just-14-days-in-2026-heres-how-to-plan-your-visit/"
+            }
+          ],
+          "table_place": "Sturbridge, about 60 miles away"
+        },
+        {
+          "id": "aquarium-break",
+          "name": "Penguin week at the New England Aquarium",
+          "place": "Central Wharf, downtown Boston waterfront",
+          "dates": [
+            "Dec 26 to Jan 3, 9 a.m. to 6 p.m. daily.",
+            {
+              "text": "Tue Dec 29, 10 a.m. to noon: a penguin ice carving outside, weather permitting.",
+              "until": "2026-12-29"
+            }
+          ],
+          "table_when": "Daily, Dec 26 to Jan 3",
+          "start_on": "2026-12-26",
+          "end_on": "2027-01-03",
+          "cost_note": "The Aquarium's ticket site didn't show us a price. New England residents get a discount.",
+          "kids": [
+            "Igloos, an ice sculpture and penguin activities for the holiday break",
+            "Animal encounters at 10:45 a.m. and 3:15 p.m. daily"
+          ],
+          "extra": "Films at the theater next door, food and parking.",
+          "watch": "Book a timed ticket ahead: the Aquarium says it often sells out on weekends and holidays. Its release doesn't say whether the outdoor igloos and carving are free.",
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "New England Aquarium release, December 2026",
+              "url": "https://www.neaq.org/about-us/press-room/press-releases/aquarium-to-host-igloos-ice-sculpture-and-penguin-themed-programming-over-holiday-break/"
+            },
+            {
+              "label": "Aquarium FAQs: timed tickets (read Dec 5)",
+              "url": "https://www.neaq.org/visit/frequently-asked-questions/"
+            }
+          ],
+          "table_place": "Downtown Boston waterfront"
         }
       ],
       "answer_free_figure": {
@@ -15386,6 +15825,13 @@
         "note": "check live prices for the rest"
       },
       "news": [
+        {
+          "from": "2026-12-18",
+          "until": "2026-12-30",
+          "name": "Kids get in free at Winterlights",
+          "text": "ages 15 and under, Dec 28 to Jan 2. Mon Dec 28 to Wed Dec 30 is cheapest: ≈ $50 for 4, instead of ≈ $94 before (The Trustees, read Dec 18).",
+          "href": "#winterlights-bradley"
+        },
         {
           "from": "2026-12-15",
           "until": "2026-12-18",
@@ -15668,7 +16114,8 @@
         "sources_note": "from the restaurants' own pages, OpenTable, two local guides, the MBTA and the state tax page",
         "lead_all_in": true,
         "own_bullet": true
-      }
+      },
+      "table_wide_names": true
     },
     "las-vegas": {
       "place": "Las Vegas",

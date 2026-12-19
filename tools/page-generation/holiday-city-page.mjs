@@ -561,10 +561,10 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const newsItem = (n) => `<li><a href="${e(n.href)}">${e(n.name)}</a>: ${e(n.text)}</li>`;
   // until: a dated pick (for example a holiday weekend) drops itself after that day.
   const copy = (v) => withLinks(e(withCosts(dated(v, today), city, today)), byId);
-  // lines: a pick with several separate day ideas lists them one per line (design + persona P2, Orlando 12-18).
+  // lines: a pick with several separate day ideas lists them one per line (design + persona P2, Orlando 12-18); a line whose dated text is over leaves.
   const picks = city.picks.filter((p) => (!p.until || today <= p.until) && !(p.from && today < p.from)).map((p) => {
     const list = p.ids.map(byId).filter((ev) => ev && (!p.sensory || today <= ev.sensory_until));
-    return list.length === p.ids.length || ((p.sensory || p.partial) && list.length) ? `<li><strong>${e(p.label)}:</strong> ${list.length ? `${list.map(link).join(", ")}. ` : ""}${copy(p.why)}${p.lines ? `<ul class="holiday-pick-lines">${p.lines.map((x) => `<li><strong>${e(x.label)}:</strong> ${copy(x.text)}</li>`).join("")}</ul>` : ""}</li>` : "";
+    return list.length === p.ids.length || ((p.sensory || p.partial) && list.length) ? `<li><strong>${e(p.label)}:</strong> ${list.length ? `${list.map(link).join(", ")}. ` : ""}${copy(p.why)}${p.lines ? `<ul class="holiday-pick-lines">${p.lines.filter((x) => copy(x.text)).map((x) => `<li><strong>${e(x.label)}:</strong> ${copy(x.text)}</li>`).join("")}</ul>` : ""}</li>` : "";
   }).join("");
   // The dated plans sit far down a phone page, so the answer box links to them while one is showing (persona P2, 12-17).
   const datedPlans = [...new Set(city.picks.filter((p) => today <= p.until && !(p.from && today < p.from)).map((p) => (/^(?:This weekend, Dec 18|Sunday, Dec 20)/.test(p.label) ? "this weekend" : p.label === "Dec 26 to 30" ? p.label : "")).filter(Boolean))];
