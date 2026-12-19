@@ -561,13 +561,34 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const newsItem = (n) => `<li><a href="${e(n.href)}">${e(n.name)}</a>: ${e(n.text)}</li>`;
   // until: a dated pick (for example a holiday weekend) drops itself after that day.
   const copy = (v) => withLinks(e(withCosts(dated(v, today), city, today)), byId);
-  // lines: a pick with several separate day ideas lists them one per line (design + persona P2, Orlando 12-18); a line whose dated text is over leaves.
-  const picks = city.picks.filter((p) => (!p.until || today <= p.until) && !(p.from && today < p.from)).map((p) => {
+  // lines: a pick with several separate day ideas is its own full-width block of small cards, not a list nested inside the picks
+  // (design P2, 12-18: nested, it left a gap beside it on desktop and indented deeply on phones). A line whose dated text is over leaves.
+  // The price in each line is bold; a line with no price bolds its first "free".
+  const upper = (html) => html.replace(/^((?:<[^>]+>)*)([a-z])/, (m, tags, c) => tags + c.toUpperCase());
+  const boldPrices = (html) => html.replace(/(?:from\s)?≈(?:\s|&nbsp;)\$[\d,]+(?:\sto\s\$[\d,]+)?\sfor(?:\s|&nbsp;)4/gi, '<strong class="holiday-nowrap">$&</strong>');
+  const planLine = (x) => {
+    const text = upper(copy(x.text)).replace(/(\d) ([ap]\.m\.)/g, "$1&nbsp;$2");
+    const priced = /≈/.test(x.label + text);
+    return `<li><strong class="holiday-plan-label">${e(x.label)}</strong> ${priced || /^free/i.test(x.label) ? boldPrices(text) : text.replace(/\bfree\b/i, "<strong>$&</strong>")}</li>`;
+  };
+  const planId = (p) => p.label.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+  const planBlock = (p) => `        <div class="holiday-plan"><h3 id="${planId(p)}">Plans for ${e(p.label)}</h3><p>${boldPrices(upper(copy(p.why)))}</p><ul class="holiday-pick-lines">${p.lines.filter((x) => copy(x.text)).map(planLine).join("")}</ul></div>\n`;
+  const picksOn = city.picks.filter((p) => (!p.until || today <= p.until) && !(p.from && today < p.from)).map((p) => {
     const list = p.ids.map(byId).filter((ev) => ev && (!p.sensory || today <= ev.sensory_until));
-    return list.length === p.ids.length || ((p.sensory || p.partial) && list.length) ? `<li><strong>${e(p.label)}:</strong> ${list.length ? `${list.map(link).join(", ")}. ` : ""}${copy(p.why)}${p.lines ? `<ul class="holiday-pick-lines">${p.lines.filter((x) => copy(x.text)).map((x) => `<li><strong>${e(x.label)}:</strong> ${copy(x.text)}</li>`).join("")}</ul>` : ""}</li>` : "";
-  }).join("");
+    if (p.lines) return { plan: planBlock(p) };
+    return { item: list.length === p.ids.length || ((p.sensory || p.partial) && list.length) ? `<li><strong>${e(p.label)}:</strong> ${list.length ? `${list.map(link).join(", ")}. ` : ""}${copy(p.why)}</li>` : "" };
+  }).filter((x) => x.plan || x.item);
+  const pickItems = picksOn.map((x) => x.item ?? "").join("");
+  const pickList = pickItems ? `        <ul class="holiday-picks">${pickItems}</ul>\n` : "";
+  const planBlocks = picksOn.map((x) => x.plan ?? "").join("");
+  // Once no dated pick comes before it (from Dec 21 to 26, by city), the day plan goes above the other picks.
+  const picks = picksOn[0]?.plan ? planBlocks + pickList : pickList + planBlocks;
   // The dated plans sit far down a phone page, so the answer box links to them while one is showing (persona P2, 12-17).
   const datedPlans = [...new Set(city.picks.filter((p) => today <= p.until && !(p.from && today < p.from)).map((p) => (/^(?:This weekend, Dec 18|Sunday, Dec 20)/.test(p.label) ? "this weekend" : p.label === "Dec 26 to 30" ? p.label : "")).filter(Boolean))];
+  const planIds = new Set(city.picks.filter((p) => p.lines).map((p) => p.label));
+  const planLinks = datedPlans.some((x) => planIds.has(x))
+    ? `See our plans for ${datedPlans.map((x) => `<a href="#${planIds.has(x) ? planId({ label: x }) : "holiday-pick-title"}">${nb(x)}</a>`).join(" and ")}`
+    : `<a href="#holiday-pick-title">See our plans for ${datedPlans.map(nb).join(" and ")}</a>`;
   const nyeFirst = newYearsOn(city, today) && today > dayBefore(`${city.new_years.until.slice(0, 4)}-12-26`);
   const also = city.also.items.filter((i) => today <= i.until);
   // table_place (event) and table_wide_names (city): a short place line and a wider name column on phones (design P2, San Diego 12-18).
@@ -607,7 +628,7 @@ ${events.length ? `      <section id="holiday-answer" class="container answer-bo
           ${(foldFreeWith ? [] : freeWith).map((ev) => `<li><strong>${e(ev.free_with)}:</strong> ${link(ev)}</li>`).join("")}
           ${!paidMode && paid.length === 1 ? `<li><strong>Priced:</strong> ${link(paid[0])}${dated(paid[0].answer_when ?? paid[0].table_when, today) ? `, ${e(dated(paid[0].answer_when ?? paid[0].table_when, today))}` : ""}: ${range(paid[0]).replace("≈ ", "≈&nbsp;")} for 4 (estimate)</li>` : ""}${!paidMode && unpriced.length ? `<li><strong>Check live for prices:</strong> ${unpriced.map(link).join(", ")}</li>` : ""}
         </ul>${datedPlans.length && picks ? `
-        <p class="holiday-note"><a href="#holiday-pick-title">See our plans for ${datedPlans.map(nb).join(" and ")}</a></p>` : ""}
+        <p class="holiday-note">${planLinks}</p>` : ""}
       </section>
 ${news.length ? `      <section class="container holiday-news" aria-label="${e(city.news_title ?? "New this season")}">
         <h2 class="holiday-news-title">${e(city.news_title ?? "New this season")}</h2>
@@ -628,8 +649,7 @@ ${rows}
       </section>
 ${christmasDaysSection(city, events, today, link)}${christmasDinnerSection(city, today)}${nyeFirst ? "" : newYearsSection(city, events, today)}${picks ? `      <section class="container page-section" aria-labelledby="holiday-pick-title">
         <h2 id="holiday-pick-title">Which one fits your kids</h2>
-        <ul class="holiday-picks">${picks}</ul>
-        <p class="holiday-note">Our picks from the published details, not from a visit. We have no crowd data of our own, so we don't name quiet nights.</p>
+${picks}        <p class="holiday-note">Our picks from the published details, not from a visit. We have no crowd data of our own, so we don't name quiet nights.</p>
       </section>` : ""}
       <section class="container page-section" aria-labelledby="holiday-cards-title">
         <h2 id="holiday-cards-title">Outing by outing</h2>

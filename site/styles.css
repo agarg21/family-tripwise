@@ -3067,7 +3067,18 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
 .holiday-table .holiday-cost { font-weight: 800; white-space: nowrap; }
 .holiday-note { font-size: var(--t-sm); color: var(--c-ink-muted); margin-top: var(--s-2); }
 .holiday-picks li { margin-bottom: var(--s-2); }
-.holiday-pick-lines { margin-top: var(--s-2); }
+/* A day-by-day plan: one divided card on phones, a row of small cards that fills the page width on wider screens. */
+.holiday-plan { margin-block: var(--s-5); }
+.holiday-plan h3 { font-size: var(--t-lg); margin: 0; scroll-margin-top: var(--s-8); }
+.holiday-plan > p { max-width: var(--w-read); margin: var(--s-1) 0 var(--s-3); }
+.holiday-pick-lines { list-style: none; margin: 0; padding: 0 var(--s-4); background: var(--c-surface); border-radius: var(--r-md); box-shadow: var(--shadow-card); }
+.holiday-pick-lines li { max-width: none; padding-block: var(--s-3); text-wrap: pretty; }
+.holiday-pick-lines li + li { border-top: 1px solid var(--c-line); }
+.holiday-plan-label { display: block; font-family: var(--font-head); color: var(--c-teal-900); }
+@media (min-width: 760px) {
+  .holiday-pick-lines { display: flex; flex-wrap: wrap; gap: var(--s-4); padding: 0; background: none; box-shadow: none; }
+  .holiday-pick-lines li, .holiday-pick-lines li + li { flex: 1 1 20rem; padding: var(--s-4); border: 0; background: var(--c-surface); border-radius: var(--r-md); box-shadow: var(--shadow-card); }
+}
 .holiday-cards { display: grid; gap: var(--s-4); grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); align-items: start; }
 .holiday-days { gap: var(--s-4) var(--s-5); }
 @media (min-width: 760px) { .holiday-days { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
