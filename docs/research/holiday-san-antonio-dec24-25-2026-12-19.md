@@ -4,7 +4,7 @@ For the Christmas Eve and Christmas Day plan on site/holidays/san-antonio-christ
 
 | Source | Observed Dec 19 | Change vs the page |
 |---|---|---|
-| toweroftheamericas.com location page (official) | "DECEMBER 24: 12:00 PM - 10:00 PM", "DECEMBER 25: 12:00 PM - 10:00 PM"; $19.50 adult, $16 senior, $15 ages 4 to 12, 3 and under free, before tax; observation deck and 4D theater; 739 E Durango; parking on site, no rate | New card |
+| toweroftheamericas.com location page (official) | "DECEMBER 24: 12:00 PM - 10:00 PM", "DECEMBER 25: 12:00 PM - 10:00 PM"; regular hours "SUN - THURS: 10:00 AM - 10:00 PM", "FRI - SAT: 10:00 AM - 11:00 PM" (so open daily; the FAQ page gives the same); $19.50 adult, $16 senior, $15 ages 4 to 12, 3 and under free, before tax; observation deck and 4D theater; 739 E Durango; parking on site, no rate | New card |
 | toweroftheamericas.com/faq (official) | Same prices; "Children under 3: Free"; no holiday hours | Agrees (3-year-old wording differs) |
 | nbtxnews.com Christmas Eve guide (Dec 17, third party) | Dec 24: Go Rio narrated cruises 10 to 10, $20.50 general, $9.50 "kids 1-5"; The Rock rink 11 to 7; film 5 to 7; SEA LIFE 10 to 4, from $19; Mission San José visitor center 9 to 5; San Fernando Cathedral English Mass 6 p.m.; Six Flags, Witte, DoSeum closed; two downtown city garages typically free from 5 p.m. Thursday | Go Rio Christmas Eve hours and Six Flags closure are new, labelled local guide |
 | bestoftexasguides.com Go Rio (Nov 2, prices checked Oct 25, third party) | Ages 1 to 5 $9.50; 6 and up $20.50; 8.25% tax, $22.19 with tax | **Correction**: our ≈ $65 counted the 8-year-old at the child price. 3 x $22.19 + $10.28 = $76.85, ≈ $77 |

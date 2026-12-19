@@ -5889,7 +5889,7 @@
               "steps": [
                 {
                   "at": "Thursday",
-                  "text": "swap the walk for {url:https://www.visitsealife.com/san-antonio/tickets-passes/|SEA LIFE aquarium} downtown, from ≈ $76 for 4 ($19 each, its lowest price). {url:https://nbtxnews.com/christmas-eve-in-san-antonio-2026-events-fun-more/|One local guide} lists 10 a.m. to 4 p.m. that day. If boats stop, go up {link:tower-christmas|the Tower of the Americas}, open noon to 10 p.m."
+                  "text": "swap the walk for {url:https://www.visitsealife.com/san-antonio/tickets-passes/|SEA LIFE aquarium} downtown, from ≈ $76 for 4 ($19 each, its lowest price). {url:https://nbtxnews.com/christmas-eve-in-san-antonio-2026-events-fun-more/|One local guide} lists 10 a.m. to 4 p.m. that day. If boats stop, go up {link:tower-christmas|the Tower of the Americas}, noon to 10 p.m., {cost:tower-christmas} plus tax."
                 },
                 {
                   "at": "Friday",
@@ -6200,7 +6200,7 @@
         "eve_unknown": true,
         "by_day_note": [
           {
-            "text": "The Alamo is free too: usually 9 a.m. to 5:30 p.m. on Christmas Eve, closed Christmas Day. The Missions are closed Christmas Day.",
+            "text": "The Alamo church is free too (reserve). Usual hours are 9 a.m. to 5:30 p.m., so confirm Christmas Eve. The Alamo and the Missions are closed Christmas Day.",
             "until": "2026-12-24"
           },
           {

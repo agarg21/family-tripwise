@@ -2447,6 +2447,15 @@ test("San Antonio, Dec 24 and 25 (read Dec 19): totals follow the cards and the 
     for (const [, id] of p.matchAll(/href="#([^"]+)"/g)) assert.ok(page(d).includes(`<article id="${id}"`), `${d}: ${id}`);
   }
   for (const x of [boat + zoo, boat + zoo + dean]) assert.ok(plan("2026-12-24").includes(`≈ $${x} for 4`), String(x));
+  assert.ok(plan("2026-12-24").includes(`Without the zoo&#39;s locals-day price, tickets come to <strong class="holiday-nowrap">≈ $${boat + ev["zoo-lights"].cost_low} to $${boat + ev["zoo-lights"].cost_high} for 4`));
+  // Lesser options fold under one line; the days, the rain plan and the free version stay open.
+  const [openPart, folded] = plan("2026-12-24").split("<details");
+  assert.match(folded, /More options[\s\S]*No car\?[\s\S]*Cheaper meal[\s\S]*Rather skate\?[\s\S]*Staying to Dec 30\?[\s\S]*<\/details>/);
+  assert.match(openPart, /Thu, Dec 24[\s\S]*Fri, Dec 25[\s\S]*Cold or wet\?[\s\S]*Want both days free\?/);
+  assert.doesNotMatch(openPart, /No car\?/);
+  assert.ok(validateHolidayCity({ ...city, picks: city.picks.map((p) => ({ ...p, fold_label: undefined })) }).some((x) => /fold_label go together/.test(x)));
+  assert.match(page("2026-12-24"), /The Alamo church is free too \(reserve\)/);
+  assert.match(page("2026-12-25"), /The Alamo and the Missions are closed today\./);
   assert.ok(plan("2026-12-25").includes(`≈ $${zoo + dean} for 4`));
   assert.ok(city.plan_bullet.text.startsWith(`≈ $${boat + zoo} for 4`));
   // Closed on Christmas Day, so not in that day's plan.
