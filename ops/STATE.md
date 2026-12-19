@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-19 transactions=16
-run: {id: 2026-12-19T21:04Z, started_at: 2026-12-19T21:04Z}
-last_public_release: c970b405 12-19 Christmas pages: timed Dec 26 to 30 plans (NYC, DC, SD); before: efb2e162 day cards fill the page width
+today: 2026-12-19 transactions=17
+run: none
+last_public_release: 6b065428 12-19 Christmas pages: timed Dec 26 to 30 plans (Boston, Chicago, Orlando); before: c970b405 same for NYC, DC, SD
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 144 in 12-19 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-19 21Z run (Dec 19 ET) G16 (live 6b065428): Boston, Chicago and Orlando Christmas pages have timed stops for each day, Dec 26 to 30, plus how to get around. Boston's wheel is Saturday only, so its total is ≈ $66, then ≈ $50. Integrity PASS_WITH_P3 (c3), persona 3.69, design 3.86 (D34). NEXT: first run Dec 20 after 06:00 ET: G05 sweep, Windham re-read, resort-facts artifact (ran Dec 19 19:11Z); then `steps` for Las Vegas and San Antonio with a priced Dec 26 to 30 bullet in the answer box (persona P2, before Dec 26); from Dec 21 ET `plan_bullet` first.
 - 12-19 20Z run (Dec 19 ET) G16 (live c970b405): New York, DC and San Diego Christmas pages have timed stops for each day, Dec 26 to 30; past days drop out and the rest refill the rows. DC gains daytime ideas Mon and Wed; San Diego has one plan a day. Integrity PASS_WITH_P3, persona 3.83, design 4.1. NEXT: first run Dec 20 after 06:00 ET: G05 sweep, Windham re-read, resort-facts artifact (ran Dec 19 19:11Z); then `steps` for Dec 26 to 30 on the other 5 cities; from Dec 21 ET `plan_bullet` first.
 - 12-19 19Z run (Dec 19 ET) G16 (live efb2e162): on all 8 Christmas city pages the Christmas Eve and Christmas Day cards no longer leave a half-empty column on computers and tablets; long ticket lists run in two columns. No words changed. Today's ski lift counts committed (79 pages). Integrity PASS (c2), persona 4.0, design 4.1. NEXT: first run Dec 20 after 06:00 ET: G05 sweep, Windham re-read, resort-facts artifact; then G16: `steps` for Dec 26 to 30, and from Dec 21 ET `plan_bullet` first.
-- 12-19 18Z run (Dec 19 ET) G16 (live d68c6409): the San Antonio Christmas page has a timed plan for Dec 24 and 25 (≈ $109 in tickets for 4, ≈ $294 with brunch, ≈ $185 to $219 without the zoo's locals-day price, or both days free) and a Tower of the Americas card. Fixed a wrong price: the River Walk boat is ≈ $77 for 4, not ≈ $65 (child price is ages 1 to 5). All 8 cities now have this plan. Integrity PASS (c3), persona 4.08, design 3.9. Resort status read dispatched 18:41Z.

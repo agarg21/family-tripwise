@@ -55,7 +55,6 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2027-01-04 | 2027 Preschool Cards (FL, age 5 and under): SeaWorld Orlando 'January 2027', Busch Gardens Tampa 'Coming Soon' (read Dec 16).
 - 2026-12-22 | NYC St. John the Divine: re-read /visit and the home page for Dec 24-25, Dec 31 and Jan 1 visiting hours; free entry is listed to Jan 15 only (our limit).
 - 2027-01-02 | LEGOLAND passes page (pass-prices.json, read Dec 16): CA/FL sale and $99/$89 tickets end Jan 3, then the page shows pass price only; re-read the 3 pass, deals and tickets pages Jan 2-4, NY again by Jan 15. Also read: blocked dates, parking $, water park in day tickets and in CA's cheapest pass.
-- 2026-12-19 | Christmas city pages (4f721197). P3: Boston Nutcracker theater; NYC 'Christmas Day' line unclear; no age/indoor cue in tables; DC banner crop 760-1023px.
 - 2026-12-23 | NCL: 50% off and onboard credit book by Dec 21 (read Dec 16; card drops after): re-read the terms for the next sale.
 - 2026-12-24 | Disney Cruise free WDW tickets (2027 Florida sailings, book by Jan 6, news lead): US ticket-offer page gave a server error Dec 17; one more try, card only with an observed fare for 4.
 - 2026-12-24 | NYC Wollman Rink record skating lesson (Secret NYC, Dec 17: Sat Jan 9, free, ages 10+, sign-up): sign-up + rink record pages not granted; last January's was postponed. Search once more for an official 2027 page; card only then; moot after Jan 9.
