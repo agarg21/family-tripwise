@@ -17288,10 +17288,101 @@
           "label": "Dec 26 to 30",
           "ids": [],
           "why": [
-            "{link:natural-history-museum|Natural History Museum} by day, then {link:ethel-m-cactus-garden|the lit cactus garden} in Henderson from 5 p.m. Both: {cost:natural-history-museum+ethel-m-cactus-garden}. Allow time for the drive.",
-            "Free: {link:bellagio-conservatory|the Bellagio holiday display}, open 24 hours."
+            {
+              "text": "one plan a day, {cost:natural-history-museum+springs-preserve-kids-free+discovery-holidays+ethel-m-cactus-garden@2026-12-26} in tickets, our estimate for 2 adults and kids 4 and 8. Monday is free. Food and transport are extra.",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "one plan a day, {cost:springs-preserve-kids-free+discovery-holidays+ethel-m-cactus-garden} in tickets, our estimate for 2 adults and kids 4 and 8. Monday is free. Food and transport are extra.",
+              "from": "2026-12-27",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "one plan a day, {cost:discovery-holidays+ethel-m-cactus-garden} in tickets, our estimate for 2 adults and kids 4 and 8. Today is free. Food and transport are extra.",
+              "from": "2026-12-28",
+              "until": "2026-12-28"
+            },
+            {
+              "text": "two plans, {cost:discovery-holidays+ethel-m-cactus-garden} in tickets, our estimate for 2 adults and kids 4 and 8. Food and transport are extra.",
+              "from": "2026-12-29",
+              "until": "2026-12-29"
+            },
+            {
+              "text": "an easy evening, {cost:ethel-m-cactus-garden} in tickets, our estimate. Food and transport are extra.",
+              "from": "2026-12-30",
+              "until": "2026-12-30"
+            }
           ],
-          "until": "2026-12-30"
+          "until": "2026-12-30",
+          "lines": [
+            {
+              "label": "Sat, Dec 26",
+              "text": [
+                {
+                  "text": "{link:natural-history-museum|the Natural History Museum}, open 9 a.m. to 4 p.m., {cost:natural-history-museum}, with free parking. Then the free {link:kwanzaa-theatre|Kwanzaa celebration} at the West Las Vegas Theatre, 2 to 4 p.m. Seats are first come; the lobby opens at 1 p.m.",
+                  "until": "2026-12-26"
+                }
+              ]
+            },
+            {
+              "label": "Sun, Dec 27",
+              "text": [
+                {
+                  "text": "{link:springs-preserve-kids-free|Springs Preserve}, gardens, museums and playgrounds, 9 a.m. to 4 p.m., {cost:springs-preserve-kids-free}: kids get in free with paying adults if you buy at the window. A wildlife activity for ages 5 to 12 starts at 1 p.m.",
+                  "until": "2026-12-27"
+                }
+              ]
+            },
+            {
+              "label": "Mon, Dec 28",
+              "text": [
+                {
+                  "text": "a free day on the Strip: {url:https://travelnevada.com/animals-aquariums/flamingo-wildlife-habitat-2/|flamingos at the Flamingo hotel} in the morning, then {link:bellagio-conservatory|the Bellagio holiday display}. {url:https://travelnevada.com/shows/fountains-of-bellagio/|Its fountains} start at 3 p.m.",
+                  "until": "2026-12-28"
+                }
+              ]
+            },
+            {
+              "label": "Tue, Dec 29",
+              "text": [
+                {
+                  "text": "{link:discovery-holidays|DISCOVERY Children's Museum}, hands-on and indoors, 10 a.m. to 5 p.m., {cost:discovery-holidays}. Its garage is free for cars under 7 feet.",
+                  "until": "2026-12-29"
+                }
+              ]
+            },
+            {
+              "label": "Wed, Dec 30",
+              "text": [
+                {
+                  "text": "the free {link:mystic-falls|laser show at Sam's Town}, hourly from 4 p.m., indoors. Then {link:ethel-m-cactus-garden|the lit cactus garden} in Henderson, 5 to 10 p.m., {cost:ethel-m-cactus-garden}. Allow time for the drive.",
+                  "until": "2026-12-30"
+                }
+              ]
+            },
+            {
+              "label": "Cold, windy or wet?",
+              "text": [
+                {
+                  "text": "on Sunday, swap in {link:discovery-holidays|DISCOVERY}, open noon to 5 p.m. On Monday, pick {link:natural-history-museum|the Natural History Museum}, 9 a.m. to 4 p.m.",
+                  "until": "2026-12-27"
+                },
+                {
+                  "text": "pick {link:natural-history-museum|the Natural History Museum}, 9 a.m. to 4 p.m., {cost:natural-history-museum}.",
+                  "from": "2026-12-28",
+                  "until": "2026-12-30"
+                }
+              ]
+            },
+            {
+              "label": "One big night",
+              "text": "{link:magical-forest|Magical Forest}: rides, a 50-foot slide and mini golf, from 5:30 p.m., ≈ $100 to $120 for 4, per local guides."
+            },
+            {
+              "label": "Kids who fade early",
+              "text": "{link:glittering-lights|Glittering Lights}: they stay in the car, from 4:30 p.m., ≈ $39 to $44 a car."
+            }
+          ]
         },
         {
           "label": "Kids under 6",
@@ -17312,7 +17403,7 @@
             "magical-forest"
           ],
           "why": [
-            "Rides, a 50-foot slide and mini golf. Under 42 inches tall, kids ride with a grown-up. ≈ $100 for 4, per two local guides.",
+            "Rides, a 50-foot slide and mini golf. Under 42 inches tall, kids ride with a grown-up. ≈ $100 to $120 for 4, per local guides.",
             {
               "text": "Not open Dec 25: Glittering Lights is (≈ $39 to $44 a car).",
               "until": "2026-12-25"
@@ -17869,11 +17960,15 @@
             {
               "label": "Local Adventurer guide, price, Nov 23 (read Dec 17)",
               "url": "https://localadventurer.com/christmas-in-las-vegas/"
+            },
+            {
+              "label": "GetOut guide, price (read Dec 19)",
+              "url": "https://www.getout.com/blog/17-best-holiday-events-for-kids-in-las-vegas"
             }
           ],
-          "outside_price": "≈ $100 for 4, per two local guides",
+          "outside_price": "≈ $100 to $120 for 4, per local guides",
           "outside_first": true,
-          "cost_priced": "Family Fun Vegas and Local Adventurer both list $25 a ticket, but other guides say this season's price isn't posted, so it may be last year's. The box office takes $3 off for ages 65 and up and $5 off for military and first responders."
+          "cost_priced": "Three local guides list $25 a ticket; one of them, GetOut, adds $30 on peak nights. Others say this season's price isn't posted, so check before you go. The box office takes $3 off for ages 65 and up and $5 off for military and first responders."
         },
         {
           "id": "silverton-santa",
@@ -18130,6 +18225,101 @@
               "url": "https://nevadaballet.org/performances/nutcracker-26-27/"
             }
           ]
+        },
+        {
+          "id": "springs-preserve-kids-free",
+          "name": "Springs Preserve, kids free",
+          "place": "Springs Preserve, 333 S. Valley View Blvd. (west of downtown)",
+          "table_place": "Springs Preserve, west of downtown",
+          "dates": [
+            "Thursday to Monday, 9 a.m. to 4 p.m., last entry 3 p.m.; closed Tuesdays and Wednesdays.",
+            {
+              "text": "Closed Christmas Day.",
+              "until": "2026-12-25"
+            },
+            "The kids-free offer runs to Jan 31, 2027."
+          ],
+          "table_when": "Thu to Mon, 9 a.m. to 4 p.m.",
+          "start_on": "2026-12-01",
+          "end_on": "2027-01-03",
+          "cost_low": 38,
+          "cost_high": 38,
+          "table_cost_note": "buy at the window; ≈ $60 online",
+          "cost_basis": "2 adults at $18.95; 2 kids free",
+          "cost_priced": "One child ages 3 to 17 gets in free with each paying adult, only at the ticket window. Online, the same family pays ≈ $60 ($18.95 an adult, $10.95 a child, read Dec 16).",
+          "cost_note": "Kids 2 and under are always free. Nevada residents with ID pay less.",
+          "kids": [
+            "Two playgrounds: one for ages 2 to 5, one for ages 5 to 12",
+            {
+              "text": "Sat and Sun in December, 1 p.m.: Wildlife Warriors activity, best for ages 5 to 12, with limited space",
+              "until": "2026-12-27"
+            },
+            "Gardens and trails outside; animal habitats and a flash-flood exhibit in its museum"
+          ],
+          "extra_label": "Parking",
+          "extra": "Free on site. Stroller rental is $3, or $5 for a double, first come.",
+          "watch": [
+            "Much of it is outdoors, so save it for a dry day. You can bring food that needs no heating or chilling.",
+            {
+              "text": "The Nevada State Museum on the same site is closed New Year's Day.",
+              "until": "2027-01-01"
+            }
+          ],
+          "observed_on": "2026-12-19",
+          "sources": [
+            {
+              "label": "Springs Preserve: free child admission",
+              "url": "https://www.springspreserve.org/events/?id=2467&lang=en"
+            },
+            {
+              "label": "Plan your visit",
+              "url": "https://www.springspreserve.org/visitor-information/plan-your-visit.html"
+            },
+            {
+              "label": "Tickets (read Dec 16)",
+              "url": "https://www.springspreserve.org/visitor-information/tickets.html"
+            },
+            {
+              "label": "Wildlife Warriors",
+              "url": "https://www.springspreserve.org/events/?id=2481",
+              "until": "2026-12-27"
+            }
+          ],
+          "extra_stale": "Free on site. Stroller rental costs extra."
+        },
+        {
+          "id": "kwanzaa-theatre",
+          "name": "Kwanzaa celebration",
+          "place": "West Las Vegas Theatre, 951 W. Lake Mead Blvd.",
+          "dates": "Sat Dec 26, 2026, 2 to 4 p.m.",
+          "table_when": "Sat Dec 26, 2 to 4 p.m.",
+          "answer_when": "Dec 26, 2 p.m.",
+          "start_on": "2026-12-26",
+          "end_on": "2026-12-26",
+          "free": true,
+          "cost_note": "The city says it is free and open to the public.",
+          "kids": [
+            "Performances, plus a ceremony for kids finishing the city's Rites of Passage program",
+            "Indoors, and over by 4 p.m."
+          ],
+          "extra": "We saw no parking notes.",
+          "extra_label": "Parking",
+          "watch": "Seating is first come, first served; the lobby opens an hour early. The city gives no age guide. Questions: 702-229-4800.",
+          "observed_on": "2026-12-19",
+          "sources": [
+            {
+              "label": "City of Las Vegas holiday events",
+              "url": "https://content.govdelivery.com/accounts/NVLASVEGAS/bulletins/432fffe"
+            },
+            {
+              "label": "Discover Las Vegas, December 2026",
+              "url": "https://content.govdelivery.com/accounts/NVLASVEGAS/bulletins/4341cc2"
+            },
+            {
+              "label": "KTNV, Dec 16",
+              "url": "https://www.ktnv.com/morningblend/kwanzaa-celebration-in-las-vegas-12-16-26"
+            }
+          ]
         }
       ],
       "christmas_days": {
@@ -18158,6 +18348,12 @@
             "id": "natural-history-museum",
             "short": "Natural History Museum",
             "dec24": "9 a.m. to 4 p.m.",
+            "dec25": "closed"
+          },
+          {
+            "id": "springs-preserve-kids-free",
+            "short": "Springs Preserve",
+            "dec24": "9 a.m. to 4 p.m., last entry 3 p.m.",
             "dec25": "closed"
           },
           {
@@ -18278,6 +18474,13 @@
           "name": "Last parade nights",
           "text": "Downtown Summerlin's holiday parade runs Fri Dec 18 and Sat Dec 19 at 6 p.m. No ticket is listed.",
           "href": "#summerlin-parade"
+        },
+        {
+          "from": "2026-12-19",
+          "until": "2027-01-03",
+          "name": "Kids free at Springs Preserve",
+          "text": "one child free with each paying adult to Jan 31, only at the ticket window: ≈ $38 for 4 instead of ≈ $60.",
+          "href": "#springs-preserve-kids-free"
         },
         {
           "until": "2026-12-20",

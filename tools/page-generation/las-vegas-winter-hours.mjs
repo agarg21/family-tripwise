@@ -17,7 +17,7 @@ const venues = [
     const mondays = ahead([["2026-12-21", "Dec 21"], ["2026-12-28", "Dec 28"]], today);
     return `Sundays from noon.${mondays.length ? ` Likely open ${mondays.length > 1 ? "Mondays " : "Monday "}${and(mondays)} for winter break, but no Monday hours are posted, so call.` : ""}${today <= NYE[0] ? " Dec 31: ticketed party, 10 am to noon." : ""}`;
   } },
-  { venue: "Springs Preserve", hours: "9 to 4", closed: [["2026-12-22", "Dec 22"], ["2026-12-23", "Dec 23"], XMAS, ["2026-12-29", "Dec 29"], ["2026-12-30", "Dec 30"]], notes: () => "Last entry at 3." },
+  { venue: "Springs Preserve", hours: "9 to 4", closed: [["2026-12-22", "Dec 22"], ["2026-12-23", "Dec 23"], XMAS, ["2026-12-29", "Dec 29"], ["2026-12-30", "Dec 30"]], notes: () => "Last entry at 3. To Jan 31, one child free with each paying adult, only at the ticket window." },
   { venue: "Red Rock Canyon drive", hours: "6 am to 5 pm", closed: [], notes: (today) => `Reserve ahead to enter between 8 and 5.${today <= XMAS[0] ? " Dec 25: one official page says it closes at noon, another says last entry is noon. Go early and confirm." : ""}` },
   { venue: "Fremont Street light show", hours: "Hourly from 6 pm", closed: [], notes: (today) => `Free.${today <= NYE[0] ? " Not with kids on Dec 31." : ""}` }
 ];
@@ -25,7 +25,8 @@ const sources = [
   ["DISCOVERY home page: holiday and Monday notes", "https://discoverykidslv.org/", "Dec 17"],
   ["DISCOVERY hours", "https://discoverykidslv.org/hours-directions/", "Dec 16"],
   ["Springs Preserve tickets and hours", "https://www.springspreserve.org/visitor-information/tickets.html", "Dec 16"],
-  ["Springs Preserve plan your visit (last entry)", "https://www.springspreserve.org/visitor-information/plan-your-visit.html", "Dec 16"],
+  ["Springs Preserve plan your visit (last entry)", "https://www.springspreserve.org/visitor-information/plan-your-visit.html", "Dec 19"],
+  ["Springs Preserve: free child admission", "https://www.springspreserve.org/events/?id=2467&lang=en", "Dec 19"],
   ["Red Rock Canyon, Bureau of Land Management", "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon", "Dec 9"],
   ["Vegas Daily Drop guide: school winter break dates", "https://vegasdailydrop.com/vegas-family-drop/las-vegas-winter-break-with-kids-2026/", "Dec 17"],
   ["Red Rock Canyon winter hours", "https://www.redrockcanyonlv.org/winter-hours-safety-tips/", "Dec 17"],
@@ -57,16 +58,16 @@ export function renderLasVegasHolidayHours(today = buildDay()) {
   return renderHoursBox({
     title: `Las Vegas holiday hours, ${today < "2026-12-19" ? "Dec\u00a019 " : ""}to Jan\u00a03`,
     first: ahead([
-      ["2026-12-24", ["Christmas Eve:", "the children's museum is closed. Pick Springs Preserve by day (9 to 4, \u2248\u00a0$60 for 4), then the free Bellagio garden and fountains from 3 pm."]],
+      ["2026-12-24", ["Christmas Eve:", "the children's museum is closed. Pick Springs Preserve by day (9 to 4, \u2248\u00a0$38 for 4 at the ticket window, kids free), then the free Bellagio garden and fountains from 3 pm."]],
       ["2026-12-25", ["Christmas Day:", "the museum and Springs Preserve are closed. Pick the Bellagio: the garden never closes and the fountains start at noon. Both are free.", ["What's open Dec 24 and 25", "../holidays/las-vegas-christmas-with-kids.html#holiday-xmas-title"]]],
       ["2026-12-31", ["New Year's Eve:", "pick the children's museum party (10 am to noon, ticket needed, \u2248\u00a0$100 for 4) or Springs Preserve. Skip Fremont Street: its party is 21 and over, two local guides say.", ["New Year's Eve with kids", "../holidays/las-vegas-christmas-with-kids.html#new-years-eve"]]],
-      ["2027-01-01", ["New Year's Day:", "the museum is closed. Pick Springs Preserve (\u2248\u00a0$60 for 4) or the free Bellagio garden and fountains."]]
+      ["2027-01-01", ["New Year's Day:", "the museum is closed. Pick Springs Preserve (\u2248\u00a0$38 for 4 at the ticket window, kids free) or the free Bellagio garden and fountains."]]
     ], today),
     rows: lasVegasHolidayVenues(today),
     notConfirmed: days.length
       ? `holiday hours at Shark Reef, the Flamingo habitat and Adventuredome (check ${and(days)}). We found only usual hours${today <= EVE[0] ? ", plus a 4 pm Shark Reef Santa dive through Dec 24 in local guides" : ""}.`
       : "holiday hours at Shark Reef, the Flamingo habitat and Adventuredome. We found only their usual hours.",
-    read: "Pages read Dec 9 to 17, 2026.",
+    read: "Pages read Dec 9 to 19, 2026.",
     sources: today <= NYE[0] ? [...sources, ...nyeSources] : sources,
     detail: `Springs Preserve is closed every Tuesday and Wednesday, and lists only Thanksgiving and Christmas as closed holidays. The children's museum says it opens Mondays in winter break; the break dates come from a local guide.${today <= XMAS[0] ? " Red Rock: the Bureau of Land Management lists 6 am to noon on Christmas Day; the canyon's winter page says last entry is noon, in a list that still shows last year's Thanksgiving date." : ""}${today <= NYE[0] ? " The 21-and-over rule comes from Vegas Unzipped (updated Dec 15) and Vegas Guide Pro (last year's party); Fremont Street's own page did not load for us." : ""}`
   }).replace(/(\d) (am|pm)\b/g, "$1\u00a0$2").replace(">What's open Dec 24 and 25<", ">What's open Dec\u00a024\u00a0and\u00a025<");
