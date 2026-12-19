@@ -89,7 +89,7 @@
             },
             {
               "label": "Cheaper Friday",
-              "text": "skate at {link:rady-ice-rink|Rady Children's Ice Rink} from noon instead, {cost:rady-ice-rink@2026-12-25} with skates, then walk {link:christmas-card-lane|Christmas Card Lane} after dark, free, about 20 miles north. That saves the zoo for Dec 29 or 30."
+              "text": "skate at {link:rady-ice-rink|Rady Children's Ice Rink} from noon instead, {cost:rady-ice-rink@2026-12-25} with skates, then walk {link:christmas-card-lane|Christmas Card Lane} after dark, free, about 20 miles north. That saves the zoo for Tuesday, Dec 29."
             },
             {
               "label": "Rain?",
@@ -141,7 +141,7 @@
             },
             {
               "label": "Cheaper today",
-              "text": "skate at {link:rady-ice-rink|Rady Children's Ice Rink} from noon instead, {cost:rady-ice-rink@2026-12-25} with skates, then walk {link:christmas-card-lane|Christmas Card Lane} after dark, free, about 20 miles north. That saves the zoo for Dec 29 or 30."
+              "text": "skate at {link:rady-ice-rink|Rady Children's Ice Rink} from noon instead, {cost:rady-ice-rink@2026-12-25} with skates, then walk {link:christmas-card-lane|Christmas Card Lane} after dark, free, about 20 miles north. That saves the zoo for Tuesday, Dec 29."
             },
             {
               "label": "Rain?",
@@ -158,77 +158,96 @@
           "ids": [],
           "why": [
             {
-              "text": "our mix is ≈ $332 to $352 for 4 in tickets for the village and the zoo, before parking, rides and food. The parade and Card Lane are free.",
+              "text": "all five days, {cost:swiss-winter-village+jungle-bells@2026-12-26} in tickets. Saturday and Tuesday are paid; the rest are free. Our estimate for 2 adults and kids 4 and 8; parking, rides and food are extra.",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "the days left, {cost:jungle-bells} in tickets, all for the zoo on Tuesday. The rest are free. Our estimate for 2 adults and kids 4 and 8; parking, rides and food are extra.",
+              "from": "2026-12-27",
               "until": "2026-12-28"
             },
             {
-              "text": "our mix is ≈ $332 to $352 for 4 in tickets for the village and the zoo, before parking, rides and food. Card Lane is free.",
+              "text": "two days, {cost:jungle-bells} in tickets, all for the zoo today. Tomorrow is free. Our estimate for 2 adults and kids 4 and 8; parking, rides and food are extra.",
               "from": "2026-12-29",
+              "until": "2026-12-29"
+            },
+            {
+              "text": "a free day in Old Town. Food is extra.",
+              "from": "2026-12-30",
               "until": "2026-12-30"
             }
           ],
           "until": "2026-12-30",
           "lines": [
             {
-              "label": "Sat or Sun, Dec 26 or 27",
-              "text": [
+              "label": "Sat, Dec 26",
+              "until": "2026-12-26",
+              "steps": [
                 {
-                  "text": "{link:swiss-winter-village|the Swiss Winter Village} at Liberty Station, {cost:swiss-winter-village}. Opens 11 a.m.; check if rides are extra.",
-                  "until": "2026-12-26"
+                  "at": "11 a.m. on",
+                  "text": "{link:swiss-winter-village|the Swiss Winter Village} at Liberty Station, {cost:swiss-winter-village}. It's an outdoor Christmas market with a carousel. Check if rides are extra."
+                },
+                {
+                  "at": "Can't make it?",
+                  "text": "it also opens at 11 a.m. Sunday and 3 p.m. Monday to Wednesday."
                 }
               ]
             },
             {
               "label": "Sun, Dec 27",
-              "text": [
+              "until": "2026-12-27",
+              "steps": [
                 {
-                  "text": "{link:swiss-winter-village|the Swiss Winter Village} at Liberty Station, {cost:swiss-winter-village}. Opens 11 a.m.; check if rides are extra.",
-                  "from": "2026-12-27",
-                  "until": "2026-12-27"
+                  "at": "About 2 p.m.",
+                  "text": "{url:https://coronadovisitorcenter.com/listings/coronado-central-beach/|Coronado Central Beach}, free, with restrooms and free street parking."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "{link:del-lightshow|the Hotel del's light show}, beside the beach, free. It lasts 10 minutes and repeats every half hour to 9 p.m."
                 }
               ]
             },
             {
               "label": "Mon, Dec 28",
-              "text": [
+              "until": "2026-12-28",
+              "steps": [
                 {
-                  "text": "free {link:holiday-bowl-parade|balloon parade} downtown at 8 a.m. Roads close at 6:30, and parking is limited.",
-                  "until": "2026-12-28"
+                  "at": "8 a.m.",
+                  "text": "the free {link:holiday-bowl-parade|balloon parade} downtown. Roads close at 6:30 and parking is limited, so take the trolley."
+                },
+                {
+                  "at": "After dark",
+                  "text": "rest first, then {link:christmas-card-lane|Christmas Card Lane}, free: giant painted cards on front lawns, about 20 miles north. Weekends are busiest."
                 }
               ]
             },
             {
-              "label": "Tue or Wed, Dec 29 or 30",
-              "text": [
+              "label": "Tue, Dec 29",
+              "until": "2026-12-29",
+              "steps": [
                 {
-                  "text": "{link:jungle-bells|the zoo, staying for its lights} to 8 p.m. on the same ticket, {cost:jungle-bells}, plus $16 parking.",
-                  "until": "2026-12-29"
+                  "at": "Early afternoon",
+                  "text": "{link:jungle-bells|the San Diego Zoo}, {cost:jungle-bells}, plus $16 parking. It opens at 9 a.m., per KPBS radio, so go earlier if your kids can last to the lights."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "stay for its light shows, on the same ticket, to 8 p.m."
                 }
               ]
             },
             {
               "label": "Wed, Dec 30",
-              "text": [
+              "until": "2026-12-30",
+              "steps": [
                 {
-                  "text": "{link:jungle-bells|the zoo, staying for its lights} to 8 p.m. on the same ticket, {cost:jungle-bells}, plus $16 parking.",
-                  "from": "2026-12-30",
-                  "until": "2026-12-30"
+                  "at": "About 3 p.m.",
+                  "text": "{link:old-town-lights|Old Town historic park}, free. Museums open on weekdays usually close at 5 p.m.; the stagecoach museum opens only on weekends. Call first: 619‑668‑5422."
+                },
+                {
+                  "at": "After sunset, about 5 p.m.",
+                  "text": "oversized holiday displays at 2829 Juan St, to 9 p.m. No ticket price is listed."
                 }
               ]
-            },
-            {
-              "label": "Any weekday evening",
-              "text": [
-                {
-                  "text": "{link:swiss-winter-village|the Swiss Winter Village} at Liberty Station, {cost:swiss-winter-village}. Opens 3 p.m. on weekdays; check if rides are extra.",
-                  "from": "2026-12-28",
-                  "until": "2026-12-30"
-                }
-              ]
-            },
-            {
-              "label": "Free after dark",
-              "text": "{link:christmas-card-lane|Christmas Card Lane}, or {link:del-lightshow|the Del's 10-minute light show} from 5 p.m. (parking extra)."
             },
             {
               "label": "Rainy day",
@@ -2241,7 +2260,7 @@
           },
           {
             "label": "Dec 24 to 26 for 4",
-            "text": "the free Hotel del light show Thursday, the zoo and The Prado Friday, the Liberty Station ice rink Saturday: ≈ $653 to $673 with tax and tip on that meal, before hotel, other meals and parking. Staying to Dec 30? Our day-by-day plan has the zoo on Tuesday or Wednesday, so go once.",
+            "text": "the free Hotel del light show Thursday, the zoo and The Prado Friday, the Liberty Station ice rink Saturday: ≈ $653 to $673 with tax and tip on that meal, before hotel, other meals and parking. Staying to Dec 30? Our day-by-day plan has the zoo on Tuesday, so go once.",
             "more": true
           },
           {
@@ -8475,11 +8494,11 @@
           "ids": [],
           "why": [
             {
-              "text": "one easy plan a day, ≈ $82 for 4 in tickets. Food, parking and getting there are extra, and Metro is slower to Dec 30.",
+              "text": "all five days, ≈ $82 for 4 in tickets, our estimate for 2 adults and kids 4 and 8. Food, parking and getting there are extra, and Metro is slower to Dec 30.",
               "until": "2026-12-28"
             },
             {
-              "text": "one easy plan a day, ≈ $40 for 4 in tickets. Food, parking and getting there are extra, and Metro is slower to Dec 30.",
+              "text": "the days left, ≈ $40 for 4 in tickets, our estimate for 2 adults and kids 4 and 8. Food, parking and getting there are extra, and Metro is slower to Dec 30.",
               "from": "2026-12-29",
               "until": "2026-12-30"
             }
@@ -8488,46 +8507,71 @@
           "lines": [
             {
               "label": "Sat, Dec 26",
-              "text": [
+              "until": "2026-12-26",
+              "steps": [
                 {
-                  "text": "free card making at {link:loc-family-day|the Library of Congress}, 10:30 a.m. to 3:30 p.m., per two local guides. Everyone needs a free entry ticket, so book first. None left? Sunday's art tables are open Saturday too.",
-                  "until": "2026-12-26"
+                  "at": "10:30 a.m.",
+                  "text": "free card making at {link:loc-family-day|the Library of Congress}, until 3:30 p.m., per two local guides. Everyone needs a free entry ticket, so book first. No food is sold inside."
+                },
+                {
+                  "at": "No tickets left?",
+                  "text": "do Sunday's plan instead; both museums are free and open Saturday too. Then see the dinosaur skull on Sunday."
                 }
               ]
             },
             {
               "label": "Sun, Dec 27",
-              "text": [
+              "until": "2026-12-27",
+              "steps": [
                 {
-                  "text": "free art tables at {link:open-studio|the National Gallery}, then the {link:ankylosaurus-skull|rare dinosaur skull}. Both are indoors on the National Mall.",
-                  "until": "2026-12-27"
+                  "at": "10 a.m.",
+                  "text": "free art tables at {link:open-studio|the National Gallery}. No sign-up."
+                },
+                {
+                  "at": "About 1 p.m.",
+                  "text": "{url:https://americanhistory.si.edu/visit|the American History Museum}, free, no tickets, under a mile away. Wonderplace, its play area for ages 6 and under, closes at 4 p.m."
                 }
               ]
             },
             {
               "label": "Mon, Dec 28",
-              "text": [
+              "until": "2026-12-28",
+              "steps": [
                 {
-                  "text": "{link:garden-of-lights|Garden of Lights} in Wheaton, MD, from 5 p.m., ≈ $42 for 4 (ages 4 and under free). Buy online first.",
-                  "until": "2026-12-28"
+                  "at": "10 a.m.",
+                  "text": "{url:https://airandspace.si.edu/visit/museum-dc|the Air and Space Museum}, free. Everyone needs a timed pass, babies too, so book first."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "{link:garden-of-lights|Garden of Lights} in Wheaton, MD, north of DC: a half-mile walk, ≈ $42 for 4 (ages 4 and under free). Timed entry starts at 5, so buy online first."
                 }
               ]
             },
             {
               "label": "Tue, Dec 29",
-              "text": [
+              "until": "2026-12-29",
+              "steps": [
                 {
-                  "text": "free {link:seasons-greenings|garden trains}, open late to 8 p.m. with live music from 5. Outdoors, so they may stop in bad weather.",
-                  "until": "2026-12-29"
+                  "at": "About 3 p.m.",
+                  "text": "the {link:ankylosaurus-skull|rare dinosaur skull} at the Natural History Museum, free. It's open 10 a.m. to 5:30 p.m. if you'd rather go early."
+                },
+                {
+                  "at": "5 to 8 p.m.",
+                  "text": "{link:seasons-greenings|garden trains} with live music, free, about a mile away. Outdoors, so the trains may stop in bad weather."
                 }
               ]
             },
             {
               "label": "Wed, Dec 30",
-              "text": [
+              "until": "2026-12-30",
+              "steps": [
                 {
-                  "text": "{link:zoolights|ZooLights} at the National Zoo from 5 p.m., {cost:zoolights}. Buy ahead. Parking adds $30 if you book it, $40 that day.",
-                  "until": "2026-12-30"
+                  "at": "1 p.m.",
+                  "text": "{url:https://nationalzoo.si.edu/visit|the National Zoo's animals}, free. Everyone needs an entry pass, babies too. Last entry is 3 p.m., and the zoo closes at 4. Parking is $30 ahead or $40 that day; ask if it covers the evening too."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "after a break, {link:zoolights|ZooLights} there, {cost:zoolights}. Buy ahead."
                 }
               ]
             },
@@ -11315,46 +11359,79 @@
           "lines": [
             {
               "label": "Sat, Dec 26",
-              "text": [
+              "until": "2026-12-26",
+              "steps": [
                 {
-                  "text": "{link:bcm-kwanzaa|Kwanzaa at Brooklyn Children's Museum}, 10 a.m. to 5 p.m., {cost:bcm-kwanzaa}: a story show at 10:45 a.m., then dance, drumming and jewelry making. The museum suggests buying online ahead.",
-                  "until": "2026-12-26"
+                  "at": "By 10:30 a.m.",
+                  "text": "{link:bcm-kwanzaa|Kwanzaa at Brooklyn Children's Museum}, {cost:bcm-kwanzaa}. It opens at 10. The museum suggests buying online ahead."
+                },
+                {
+                  "at": "10:45 a.m.",
+                  "text": "the story show, then a dance class at noon and drumming at 12:45."
+                },
+                {
+                  "at": "Before you go home",
+                  "text": "jewelry making restarts at 1:30 p.m., and the scavenger hunt runs all day, to 5 p.m."
                 }
               ]
             },
             {
               "label": "Sun, Dec 27",
-              "text": [
+              "until": "2026-12-27",
+              "steps": [
                 {
-                  "text": "the last {link:holiday-nostalgia-train|1930s subway rides}, for the fare. Catch the uptown F at 2 Av–Houston St at 10 a.m. or noon and get off at 47–50 Sts for {link:rockefeller-tree|the Rockefeller tree}, no ticket listed. The Transit Museum's app has a scavenger hunt for the ride.",
-                  "until": "2026-12-27"
+                  "at": "10 a.m. or noon",
+                  "text": "the last {link:holiday-nostalgia-train|1930s subway rides}, for the fare. Catch the uptown F at 2 Av–Houston St. Weather permitting, so check first."
+                },
+                {
+                  "at": "Then",
+                  "text": "get off at 47–50 Sts for {link:rockefeller-tree|the Rockefeller tree}, no ticket listed."
                 }
               ]
             },
             {
               "label": "Mon, Dec 28",
-              "text": [
+              "until": "2026-12-28",
+              "steps": [
                 {
-                  "text": "{link:amnh-origami-tree|the Natural History Museum} and its origami tree, open late, 9 a.m. to 8 p.m., {cost:amnh-origami-tree}. Then {link:columbus-circle-stars|the indoor light show at Columbus Circle}, from 5 p.m.",
-                  "until": "2026-12-28"
+                  "at": "9 a.m. on",
+                  "text": "{link:amnh-origami-tree|the Natural History Museum} and its origami tree, {cost:amnh-origami-tree}. It stays open to 8 p.m., so a later start works too."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "{link:columbus-circle-stars|the indoor light show at Columbus Circle}, about a mile south. No ticket is listed, and it repeats every 30 minutes."
                 }
               ]
             },
             {
               "label": "Tue, Dec 29",
-              "text": [
+              "until": "2026-12-29",
+              "steps": [
                 {
-                  "text": "free {link:grand-central-train-show|model trains at Grand Central}, from 10 a.m. No strollers in the gallery, so bring a carrier or plan to walk. Then ride the 7 train to {link:hudson-yards-lights|Hudson Yards} for free carousel rides, noon to 7 p.m., and a light show from 4 p.m.",
-                  "until": "2026-12-29"
+                  "at": "10 a.m.",
+                  "text": "free {link:grand-central-train-show|model trains at Grand Central}. No strollers in the gallery, so bring a carrier or plan to walk."
+                },
+                {
+                  "at": "From noon",
+                  "text": "ride the 7 train to {link:hudson-yards-lights|Hudson Yards} for free carousel rides, to 7 p.m."
+                },
+                {
+                  "at": "4 p.m.",
+                  "text": "the first free light show there, then every 30 minutes."
                 }
               ]
             },
             {
               "label": "Wed, Dec 30",
-              "text": [
+              "until": "2026-12-30",
+              "steps": [
                 {
-                  "text": "free for everyone at {link:mcny-gingerbread|the Museum of the City of New York}, 10 a.m. to 9 p.m.: gingerbread New York scenes, then the movie Elf at 6 p.m. Free tickets are at the counter; seat limits for the movie aren't posted, so go early.",
-                  "until": "2026-12-30"
+                  "at": "About 4 p.m.",
+                  "text": "gingerbread New York scenes at {link:mcny-gingerbread|the Museum of the City of New York}, free for everyone on Wednesdays. Pick up free tickets at the counter; it's open from 10 a.m. if you'd rather come early."
+                },
+                {
+                  "at": "6 p.m.",
+                  "text": "the movie Elf there, also free. It's 97 minutes, so it ends after 7:30. Seat limits aren't posted, so go early."
                 }
               ]
             },
