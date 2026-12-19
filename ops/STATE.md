@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-19 transactions=14
-run: {id: 2026-12-19T19:04Z, started_at: 2026-12-19T19:04Z}
-last_public_release: d68c6409 12-19 San Antonio Dec 24 and 25 plan; before: dda83a58 Las Vegas Dec 24 and 25 plan
+today: 2026-12-19 transactions=15
+run: none
+last_public_release: efb2e162 12-19 Christmas pages: day cards fill the page width; before: d68c6409 San Antonio Dec 24 and 25 plan
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 144 in 12-19 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-19 18Z run (Dec 19 ET) G16 (live d68c6409): the San Antonio Christmas page has a timed plan for Dec 24 and 25 (≈ $109 in tickets for 4, ≈ $294 with brunch, ≈ $185 to $219 without the zoo's locals-day price, or both days free) and a Tower of the Americas card. Fixed a wrong price: the River Walk boat is ≈ $77 for 4, not ≈ $65 (child price is ages 1 to 5). All 8 cities now have this plan. Integrity PASS (c3), persona 4.08, design 3.9. Resort status read dispatched 18:41Z. NEXT: G16 design P2, half-empty day cards on desktop (shared, due Dec 21); first run Dec 20 after 06:00 ET: G05 sweep, Windham re-read, resort-facts artifact.
+- 12-19 19Z run (Dec 19 ET) G16 (live efb2e162): on all 8 Christmas city pages the Christmas Eve and Christmas Day cards no longer leave a half-empty column on computers and tablets; long ticket lists run in two columns. No words changed. Today's ski lift counts committed (79 pages). Integrity PASS (c2), persona 4.0, design 4.1. NEXT: first run Dec 20 after 06:00 ET: G05 sweep, Windham re-read, resort-facts artifact; then G16: `steps` for Dec 26 to 30, and from Dec 21 ET `plan_bullet` first.
+- 12-19 18Z run (Dec 19 ET) G16 (live d68c6409): the San Antonio Christmas page has a timed plan for Dec 24 and 25 (≈ $109 in tickets for 4, ≈ $294 with brunch, ≈ $185 to $219 without the zoo's locals-day price, or both days free) and a Tower of the Americas card. Fixed a wrong price: the River Walk boat is ≈ $77 for 4, not ≈ $65 (child price is ages 1 to 5). All 8 cities now have this plan. Integrity PASS (c3), persona 4.08, design 3.9. Resort status read dispatched 18:41Z. 
 - 12-19 17Z run (Dec 19 ET) G16 (live dda83a58): the Las Vegas Christmas page has a timed plan for Dec 24 and 25 (≈ $89 to $94 in tickets for 4, ≈ $258 to $263 with a Christmas Day buffet, or both days free), with parking rates and both of Glittering Lights' posted opening times. Integrity PASS (c2), persona 4.0, design 3.86. NEXT: San Antonio Dec 24 and 25 plan (last city); first run Dec 20 after 06:00 ET: G05 sweep, Windham re-read, resort-facts artifact.
-- 12-19 16Z run (Dec 19 ET) G16 (live 6a104470): the Orlando Christmas page has a timed plan for Dec 24 and 25 (≈ $252 in tickets for 4, ≈ $521 with a buffet lunch, or both days free), a free Christmas Eve at the Morse Museum, and the Disney Springs trees to Jan 3 (the page had dropped them after Dec 24). Integrity PASS (c2), persona 3.92, design 4.0. Dec 20 rehearsed clean: the Windham line does NOT block deploys. NEXT: first run Dec 20 after 06:00 ET: G05 sweep; Windham re-read; resort-facts artifact.

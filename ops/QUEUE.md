@@ -4,7 +4,7 @@ G16 first (owner 11-24: holidays first), then R1, then G items; Q items only for
 
 ## G16 Holiday + Black Friday durable pages + trend fast lane (owner D32, 11-03: go all in)
 open · L · owner: D32 Approved · gate: none; before G15/D23
-No year in slugs; refreshed in place. 2) trend fast lane (docs/plan/trend-fast-lane.md): high flags pre-empt all but live defects; 3) theme-park holiday events (dates, family-of-4 cost, best nights for small kids); 4) city holiday pages NYC, Chicago, SD, Orlando, SA, DC; 5) one page per recurring offer (Fun Cards, Great Wolf, LEGOLAND passes). 6) Holiday calendar (owner 11-09): docs/plan/holiday-calendar-2026.md; when no higher step is due, take the earliest open row past its watch-from, one item per run, and mark its status there. All 3 reviews per release. Normal flags: one per run. Re-reads: ops/HOLDS.md. Step 3 adds: Disney, Universal. Home page left: own hero photo (Q21), small city photos, hotel price links, footer wording (batch approval). Day plans (.holiday-plan) live on all 8 cities (NYC ac8a5296). P2s left: from Dec 21 ET put the plan link first in the answer box (`plan_bullet`; Boston, Chicago, Orlando, LV, SA done); DC daytime ideas Mon and Wed; Orlando Wed thin. P3: set the 5 days apart from the extras (shared). Dec 24 and 25 plans (`in_days`, `steps`, `{meal:}`, `cost_groups` lists): live on all 8 cities (SHAs: ops/runs). NEXT, design P2 (shared, by Dec 21 18Z): half-empty Free column in the day cards on desktop: put 'Not on' and the notes under it. Then `steps` for Dec 26 to 30. NYC P3s: ops/runs. Dinner P3: pick above the table.
+No year in slugs; refreshed in place. 2) trend fast lane (docs/plan/trend-fast-lane.md): high flags pre-empt all but live defects; 3) theme-park holiday events (dates, family-of-4 cost, best nights for small kids); 4) city holiday pages NYC, Chicago, SD, Orlando, SA, DC; 5) one page per recurring offer (Fun Cards, Great Wolf, LEGOLAND passes). 6) Holiday calendar (owner 11-09): docs/plan/holiday-calendar-2026.md; when no higher step is due, take the earliest open row past its watch-from, one item per run, and mark its status there. All 3 reviews per release. Normal flags: one per run. Re-reads: ops/HOLDS.md. Step 3 adds: Disney, Universal. Home page left: own hero photo (Q21), small city photos, hotel price links, footer wording (batch approval). Day plans (.holiday-plan) live on all 8 cities (NYC ac8a5296). P2s left: from Dec 21 ET put the plan link first in the answer box (`plan_bullet`; Boston, Chicago, Orlando, LV, SA done); DC daytime ideas Mon and Wed; Orlando Wed thin. P3: set the 5 days apart from the extras (shared). Dec 24 and 25 plans (`in_days`, `steps`, `{meal:}`, `cost_groups` lists): live on all 8 cities (SHAs: ops/runs). Day cards fill the width (efb2e162). NEXT: `steps` for Dec 26 to 30. P3s: DC Eve rows with no price slot (Nutcracker, ice!); Orlando Dec 25 lists closures twice. NYC P3s: ops/runs. Dinner P3: pick above the table.
 
 ## R2 School breaks (D56; owner session; operator skips)
 Spring-break deals page + CPS breaks: parked until January.
@@ -67,10 +67,10 @@ First run after 06:00 ET each day: run `node tools/this-week.mjs` and commit if 
 No reels (D46). Beaches page only. Blocked (no unchanged retry): margaritavilleatsea BF, beaches.com/specials, MSC, Rockefeller tree, macys.com, Kalahari, Aulani, Hyatt Inclusive, Dollywood, Disney Cruise. 
 
 ## NOT NOW (do not select; the site itself is not frozen)
-- G12 flight costs: waits for the SERPAPI_API_KEY secret (owner T3).
+- G12 flight costs: waits for the SERPAPI_API_KEY (T3).
 - Newsletter (owner 11-03: too early), analytics (revisit when G16 pages launch), press pitches (after G16 pages), Pinterest (later), YouTube, TikTok.
 - Q09c lodging readability P3s (paused 11-03 for G16; P3 list in git history before 2026-10-31 13:00Z).
-- Offline CLIs/"output isolation" work, source-governance pilot, evidence-batch tooling, NWS forecast pilot.
+- Offline CLIs, source-governance pilot, evidence-batch tooling.
 - New micro-calculators that only multiply numbers the parent types in.
 - Community drafts, outreach, analytics, monetization (external actions; need owner approval anyway).
 - Removing the SD meta-refresh stubs; CTR/title tests (≤60-char titles: R1); FAQPage schema additions.
