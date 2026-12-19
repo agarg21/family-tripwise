@@ -65,6 +65,14 @@ Feed: `https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.js
   "Snow forecast: about 2 in next 24 h, 5 in next 3 days (National Weather Service, updated 4:18 pm ET)",
   linked to `source_url`; 0 in reads "No snow in the forecast for the next 3 days". Never call it
   measured snow or a resort report.
+- Observed snow (snowcam 0b87ad5, 2026-12-19): each resort in the lower 48 may carry
+  `"observed_snow": {"snow_24h_in": 6.3, "period_end": "2026-12-19T12:00:00+00:00", "fetched_at": "...",
+  "source": "NOAA National Gridded Snowfall Analysis", "source_url": "https://www.nohrsc.noaa.gov/snowfall/", "basis": "..."}`:
+  snow that fell in the 24 hours up to `period_end` (7 am or 7 pm ET), an estimate from observers' reports and radar for
+  a 2 to 3 mile cell at the resort's map point. Public domain. Left out when the period ended over 15 hours ago, and
+  sent even when `publish` is false, so render it only when present, under the cam read's freshness rule. Show it as an
+  estimate apart from the cams and the resort's own report, e.g. "About 6 in. of snow fell in the 24 h to 7 am ET (NOAA
+  estimate)"; under 0.1 reads "No new snow in the 24 h to 7 am ET (NOAA estimate)". Never call it a resort report.
 - Wired 2026-11-15 (QUEUE G19): the deploy (`tools/resort-feed.mjs`, after the tests) hands the latest
   feed read to the page in a `data-cam-read` attribute; the page script `site/ski/cam-read.js` (generated
   from the same functions as the build) draws it only while it is 6 hours old or less, and marks it older
