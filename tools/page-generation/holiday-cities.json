@@ -10813,7 +10813,7 @@
         {
           "id": "holiday-nostalgia-train",
           "name": "Holiday Nostalgia Train (1930s subway cars)",
-          "table_name": "1930s subway train rides",
+          "table_name": "Holiday Nostalgia Train, 1930s cars",
           "place": "F and Q lines, Manhattan: 2 Av–Houston St to 96 St–2 Av",
           "table_place": "F and Q lines, Manhattan",
           "dates": "Sundays, Nov 29 to Dec 27, 10 a.m. to 5 p.m. The Transit Museum says every Sunday between Thanksgiving and New Year's; the five dates are our reading.",
@@ -11420,7 +11420,7 @@
           "name": "Harry Potter: A Forbidden Forest Experience",
           "table_name": "Harry Potter Forbidden Forest",
           "place": "Franklin D. Roosevelt State Park, Yorktown Heights, Westchester (north of the city, off Taconic State Parkway exit 16)",
-          "table_place": "Yorktown Heights, Westchester",
+          "table_place": "Yorktown Heights, NY, outside the city",
           "dates": "Open now to Jan 3, 2027, per the ticket page; timed entries start between 5:15 and 8:30 p.m. Its calendar showed no price for Dec 24 or 25 on Dec 15, so check before planning on Christmas.",
           "table_when": "Now to Jan 3, evenings",
           "answer_when": "now to Jan 3, evenings",
@@ -11500,7 +11500,7 @@
           "name": "Westchester's Winter Wonderland drive-thru lights",
           "table_name": "Winter Wonderland drive-thru lights",
           "place": "Kensico Dam Plaza, Valhalla, Westchester (by car only)",
-          "table_place": "Valhalla, Westchester",
+          "table_place": "Valhalla, NY, outside the city",
           "dates": "Open now to Thu Dec 31, per the organiser; timed entries every 15 minutes from 5:30 to 9:45 p.m. The ticket page lists dates Dec 4 to 31 (read Dec 5).",
           "table_when": "Now to Dec 31, 5:30 to 9:45 p.m.",
           "answer_when": "now to Dec 31, evenings",
@@ -12363,9 +12363,9 @@
         {
           "id": "one-times-square",
           "name": "Past New Year's Eve balls at One Times Square",
-          "table_name": "New Year's Eve balls, One Times Square",
+          "table_name": "Past New Year's Eve balls",
           "place": "One Times Square, 1475 Broadway, Times Square, Manhattan",
-          "table_place": "Times Square, Manhattan",
+          "table_place": "One Times Square, Manhattan",
           "dates": [
             "Open now with timed tickets. Closed Thu Dec 31, per the venue. It posts no daily hours, so pick a time on its ticket page.",
             {
@@ -12455,9 +12455,9 @@
         {
           "id": "si-childrens-noon-year",
           "name": "Noon Year's Eve countdown at Staten Island Children's Museum",
-          "table_name": "Noon Year's Eve at the Children's Museum",
+          "table_name": "Noon Year's Eve countdown",
           "place": "Staten Island Children's Museum, 1000 Richmond Terrace, Building M, Staten Island",
-          "table_place": "1000 Richmond Terrace, Staten Island",
+          "table_place": "Staten Island Children's Museum",
           "dates": "New Year's Eve, Thu Dec 31, 2026, 11:30 a.m. to 2:30 p.m., with countdown parties for noon and 2 p.m.",
           "table_when": "Dec 31, 11:30 a.m. to 2:30 p.m.",
           "answer_when": "New Year's Eve, midday",
@@ -12485,7 +12485,7 @@
         {
           "id": "winter-waterway-market",
           "name": "Winter Waterway Holiday Market (free Santa)",
-          "table_name": "Ferry terminal market, free Santa",
+          "table_name": "Winter Waterway Market, free Santa",
           "place": "NY Waterway Midtown Ferry Terminal, W 39th St and 12th Ave (Pier 79), Manhattan's West Side",
           "table_place": "W 39th St ferry terminal, Manhattan",
           "dates": [

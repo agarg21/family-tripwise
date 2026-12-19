@@ -332,20 +332,22 @@ function christmasDaysSection(city, events, today, link) {
     // "or no ticket listed" heading, and says so in its own line.
     const upperFirst = (v) => v.replace(/^[a-z]/, (c) => c.toUpperCase());
     const costRow = (it, iso, text) => {
-      const cost = boldCost(costOn(it, iso)).trim();
+      const sold = soldOut(city.events.find((x) => x.id === it.id), today);
+      const cost = sold ? "" : boldCost(costOn(it, iso)).trim();
       const [, figure, rest] = cost.match(/^<strong>(?:<span class="holiday-nowrap">)?([^<]*\$[^<]*?)(?:<\/span>)?<\/strong>[,.]?\s*([^]*)$/) ?? [];
       const ev = stepped(city.events.find((x) => x.id === it.id), iso);
       const isFree = ev.free || ev.free_with || ev.cost_label?.startsWith("Free");
       const when = `${upperFirst(e(end(text(it) ?? "open")))}.`.replace(/(\.?)\*\.$/, ".*").replace(/(\d) ([ap]\.m\.)/g, "$1&nbsp;$2");
-      const note = figure ? (rest ? `Price ${rest}` : "") : ev.free || (isFree && ev.cost_label && /\bfree\b/i.test(when)) ? "" : cost.replace(/<\/?strong>/g, "") || `${e(ev.cost_label ?? "Check the price live")}.`;
-      return { low: figure ? Number(figure.match(/\$([\d,]+)/)[1].replace(",", "")) : 0, paid: Boolean(figure) || !(isFree || ev.cost_label === "No ticket listed"),
-        html: `<li><span>${pickLabel(it, iso)}${shortLink(it)}</span>${figure ? `<strong class="holiday-day-cost">${figure.replace(/(?: |&nbsp;)for(?: |&nbsp;)4\.?$/, "")}</strong>` : ""}<span class="holiday-day-when">${when}${note ? ` ${note}` : ""}</span></li>` };
+      const note = sold ? "" : figure ? (rest ? `Price ${rest}` : "") : ev.free || (isFree && ev.cost_label && /\bfree\b/i.test(when)) ? "" : cost.replace(/<\/?strong>/g, "") || `${e(ev.cost_label ?? "Check the price live")}.`;
+      const right = sold ? "Sold out" : figure ? figure.replace(/(?: |&nbsp;)for(?: |&nbsp;)4\.?$/, "") : ev.free ? "Free" : "";
+      return { low: figure ? Number(figure.match(/\$([\d,]+)/)[1].replace(",", "")) : Infinity, paid: Boolean(figure) || !(isFree || ev.cost_label === "No ticket listed"),
+        html: `<li><span>${pickLabel(it, iso)}${shortLink(it)}</span> ${right ? `<strong class="holiday-day-cost">${right}</strong> ` : ""}<span class="holiday-day-when">${when}${note ? ` ${note}` : ""}</span></li>` };
     };
     const costGroups = (list, iso, text) => {
       const rows = list.map((it) => costRow(it, iso, text));
       const group = (name, part) => (part.length ? `<div><h4>${name}</h4><ul class="holiday-day-rows">${part.map((x) => x.html).join("")}</ul></div>` : "");
       const noTicket = list.some((it) => open.get(it.id).cost_label === "No ticket listed");
-      return `<div class="holiday-day-groups">${group(noTicket ? "Free or no ticket listed" : "Free", rows.filter((x) => !x.paid))}${group("Tickets for 4, lowest first", rows.filter((x) => x.paid).sort((a, b) => a.low - b.low))}</div>`;
+      return `<div class="holiday-day-groups">${group(noTicket ? "Free or no ticket listed" : "Free", rows.filter((x) => !x.paid))}${group("Tickets for 4, lowest first", rows.filter((x) => x.paid).sort((a, b) => (a.low === b.low ? 0 : a.low - b.low)))}</div>`;
     };
     const dayList = (list, iso, text) => (block.cost_groups ? costGroups(list, iso, text) : `<ul class="holiday-picks">${list.map((it) => dayLine(it, iso, text)).join("")}</ul>`);
     // dec24_check (opt-in, persona P2, Chicago 12-16): outings without posted Christmas Eve hours get their own list under the firm ones.
@@ -354,7 +356,8 @@ function christmasDaysSection(city, events, today, link) {
       const check = iso === eve ? on.filter((it) => it.dec24_check) : [];
       return `
           <div class="holiday-card"><h3>${name}, ${e(day(iso))}</h3>${iso === xmas && block.day_lead ? `
-            <p>${e(block.day_lead)}</p>` : ""}
+            <p>${e(block.day_lead)}</p>` : ""}${block.cost_groups && block.regular_note && on.some((it) => /\*/.test(text(it) ?? "")) ? `
+            <p class="holiday-note">${e(block.regular_note)}</p>` : ""}
             ${dayList(on.filter((it) => !check.includes(it)), iso, text)}${check.length ? `
             <p><strong>No hours posted, so check first:</strong></p>
             ${dayList(check, iso, text)}` : ""}${off.length ? `
@@ -365,14 +368,18 @@ function christmasDaysSection(city, events, today, link) {
     const noHours = running.filter((ev) => !eveListed.has(ev.id));
     const dayOnly = running.filter((ev) => eveListed.has(ev.id));
     // unread_label (integrity P2, Orlando 12-15): when our reads failed (calendars that didn't load), say so instead of "No holiday hours posted".
+    // cost_groups: free outings without holiday hours stay visible (persona P2: Dyker Heights), the paid ones fold.
     const foldNoHours = Boolean(block.cost_groups) && noHours.length > 3;
+    const gapFree = foldNoHours ? noHours.filter((ev) => ev.free) : [];
+    const gapRest = noHours.filter((ev) => !gapFree.includes(ev));
     const gapList = !foldNoHours && (dayOnly.length > 0 || Boolean(block.unread_label && noHours.length));
     const notes = `${gapList ? `        <ul class="holiday-picks">
           ${block.by_day_note ? `<li>${e(block.by_day_note)}</li>` : ""}${noHours.length ? `<li><strong>${e(block.unread_label ?? "No holiday hours posted")}:</strong> ${noHours.map(unknownLink).join(", ")}</li>` : ""}${dayOnly.length ? `<li><strong>No Christmas Day hours posted:</strong> ${dayOnly.map(unknownLink).join(", ")}</li>` : ""}
         </ul>
-` : ""}${foldNoHours ? `${dayOnly.length ? `        <p class="holiday-days-gap"><strong>No Christmas Day hours posted:</strong> ${dayOnly.map(unknownLink).join(", ")}.</p>
-` : ""}        <details class="holiday-news-more"><summary>${noHours.length} more outings in season post no holiday hours</summary><ul class="holiday-picks">${noHours.map((ev) => `<li>${unknownLink(ev)}</li>`).join("")}</ul></details>
-` : ""}        <p class="holiday-note">${!gapList && block.by_day_note ? `${e(block.by_day_note)} ` : ""}${!gapList && noHours.length && !foldNoHours ? `No holiday hours posted: ${noHours.map(unknownLink).join(", ")}. ` : ""}${block.hours_source ? e(block.hours_source) : "From the organizers' pages"}, read ${readSpan}; costs are estimates from each card${[...eveItems, ...openDay].some((it) => outsidePrice(open.get(it.id), today)) ? ", some from news sites or guides, as named" : ""}.${block.regular_note ? ` ${e(block.regular_note)}` : ""} Holiday hours change, so check the day before.</p>
+` : ""}${foldNoHours ? `${gapFree.length ? `        <p class="holiday-days-gap"><strong>Free, but no holiday hours posted:</strong> ${gapFree.map(unknownLink).join(", ")}.</p>
+` : ""}${dayOnly.length ? `        <p class="holiday-days-gap"><strong>No Christmas Day hours posted:</strong> ${dayOnly.map(unknownLink).join(", ")}.</p>
+` : ""}        <details class="holiday-news-more"><summary>${gapRest.length} more outings in season post no holiday hours</summary><ul class="holiday-picks">${gapRest.map((ev) => `<li>${unknownLink(ev)}</li>`).join("")}</ul></details>
+` : ""}        <p class="holiday-note">${!gapList && block.by_day_note ? `${e(block.by_day_note)} ` : ""}${!gapList && noHours.length && !foldNoHours ? `No holiday hours posted: ${noHours.map(unknownLink).join(", ")}. ` : ""}${block.hours_source ? e(block.hours_source) : "From the organizers' pages"}, read ${readSpan}; costs are estimates from each card${[...eveItems, ...openDay].some((it) => outsidePrice(open.get(it.id), today)) ? ", some from news sites or guides, as named" : ""}.${block.regular_note && !block.cost_groups ? ` ${e(block.regular_note)}` : ""} Holiday hours change, so check the day before.</p>
 `;
     // The two day cards fill the width on desktop (design P2, 12-17). The notes sit under the Christmas Day card when the
     // Christmas Eve list is clearly longer, and beside it once Christmas Eve has passed, so no column is left empty.
