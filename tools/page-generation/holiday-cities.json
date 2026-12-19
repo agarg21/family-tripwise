@@ -7336,18 +7336,86 @@
           "label": "Dec 26 to 30",
           "ids": [],
           "why": [
-            "Free {link:seasons-greenings|garden trains} by day, then {link:zoolights|zoo lanterns} from 5 p.m., {cost:zoolights}; buy ahead.",
             {
-              "text": "If it rains: the free {link:ankylosaurus-skull|rare dinosaur skull}, or {link:building-museum-rink|roller skating} Sat to Mon, {cost:building-museum-rink}.",
+              "text": "one outing a day, ≈ $82 for 4 in tickets. Food and getting there are extra.",
               "until": "2026-12-28"
             },
             {
-              "text": "If it rains: the free {link:ankylosaurus-skull|rare dinosaur skull}.",
+              "text": "one outing a day, ≈ $40 for 4 in tickets. Food and getting there are extra.",
               "from": "2026-12-29",
               "until": "2026-12-30"
             }
           ],
-          "until": "2026-12-30"
+          "until": "2026-12-30",
+          "lines": [
+            {
+              "label": "Sat",
+              "text": [
+                {
+                  "text": "free card making at {link:loc-family-day|the Library of Congress}, 10:30 a.m. to 3:30 p.m. Book the free entry tickets first.",
+                  "until": "2026-12-26"
+                }
+              ]
+            },
+            {
+              "label": "Sun",
+              "text": [
+                {
+                  "text": "free art tables at {link:open-studio|the National Gallery}, then the {link:ankylosaurus-skull|rare dinosaur skull}. Both are indoors on the National Mall.",
+                  "until": "2026-12-27"
+                }
+              ]
+            },
+            {
+              "label": "Mon",
+              "text": [
+                {
+                  "text": "{link:garden-of-lights|Garden of Lights} in Wheaton, MD, from 5 p.m., ≈ $42 for 4. Buy online first.",
+                  "until": "2026-12-28"
+                }
+              ]
+            },
+            {
+              "label": "Tue",
+              "text": [
+                {
+                  "text": "free {link:seasons-greenings|garden trains}, open late to 8 p.m. with live music from 5.",
+                  "until": "2026-12-29"
+                }
+              ]
+            },
+            {
+              "label": "Wed",
+              "text": [
+                {
+                  "text": "{link:zoolights|ZooLights} at the National Zoo from 5 p.m., {cost:zoolights}. Buy ahead.",
+                  "until": "2026-12-30"
+                }
+              ]
+            },
+            {
+              "label": "Rainy day",
+              "text": [
+                {
+                  "text": "{link:open-studio|the art tables} any day, or {link:building-museum-rink|indoor roller skating} Sat to Mon, {cost:building-museum-rink}.",
+                  "until": "2026-12-28"
+                },
+                {
+                  "text": "{link:open-studio|the art tables} or the {link:ankylosaurus-skull|dinosaur skull}, both free.",
+                  "from": "2026-12-29",
+                  "until": "2026-12-30"
+                }
+              ]
+            },
+            {
+              "label": "A show instead",
+              "text": "{link:puppet-nutcracker|the Nutcracker with puppets}, about an hour, {cost:puppet-nutcracker}, or {link:grinch-imagination|the Grinch musical}, {cost:grinch-imagination}. Both are in the Maryland suburbs."
+            },
+            {
+              "label": "Free after dark",
+              "text": "{link:dc-temple-lights|the Temple lights} in Kensington, MD (book free parking), or {link:light-yards|lit candy canes} at Navy Yard (register first)."
+            }
+          ]
         },
         {
           "label": "Kids under 6",
@@ -7367,19 +7435,30 @@
           "label": "Rain or bitter cold",
           "ids": [
             "ankylosaurus-skull",
+            "open-studio",
             "building-museum-rink"
           ],
-          "why": "The skull is free, daily except Dec 25. The rink's ticket includes the museum's exhibitions; closed Tuesdays and Wednesdays."
+          "why": [
+            {
+              "text": "The first two are free and closed Dec 25. The rink is closed Tuesdays, Wednesdays and Dec 25.",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "The first two are free. The rink is closed Tuesdays and Wednesdays.",
+              "from": "2026-12-26",
+              "until": "2027-01-03"
+            }
+          ]
         },
         {
           "label": "Keeping tickets at zero",
           "ids": [
             "seasons-greenings",
             "ankylosaurus-skull",
+            "open-studio",
             "national-tree",
-            "holiday-market",
-            "wharf-boat-parade",
-            "bass-pro-santa"
+            "dc-temple-lights",
+            "light-yards"
           ],
           "why": "Free to enter; food, parking and shopping may cost.",
           "partial": true
@@ -7412,7 +7491,7 @@
       "christmas_days": {
         "until": "2026-12-25",
         "by_day": true,
-        "by_day_note": "Most Smithsonian museums are free and open every day except Dec 25 (si.edu, read Dec 14).",
+        "by_day_note": "Most Smithsonian museums are free and open every day except Dec 25 (si.edu, read Dec 14). Federal offices close Dec 24 this year by presidential order; the Smithsonian's hours page named no change for that day on Dec 17.",
         "items": [
           {
             "id": "seasons-greenings",
@@ -7496,8 +7575,27 @@
             "short": "DowntownDC Holiday Market",
             "dec24": "closed",
             "dec24_note": "ends Dec 23"
+          },
+          {
+            "id": "open-studio",
+            "short": "Open Studio (National Gallery)",
+            "read": "2026-12-18",
+            "dec24": "10 a.m. to 5 p.m.",
+            "dec25": "closed"
+          },
+          {
+            "id": "garden-of-lights",
+            "short": "Garden of Lights (Wheaton, MD)",
+            "read": "2026-12-18",
+            "dec24": "closed",
+            "dec25": "closed"
           }
-        ]
+        ],
+        "unknown_short": {
+          "puppet-nutcracker": "the Nutcracker puppet show",
+          "grinch-imagination": "the Grinch musical",
+          "dc-temple-lights": "the DC Temple lights"
+        }
       },
       "also": {
         "observed_on": "2026-12-15",
@@ -7627,6 +7725,157 @@
             }
           ],
           "observed_on": "2026-12-17"
+        },
+        {
+          "id": "loc-family-day",
+          "name": "Winter Wishes Family Day",
+          "place": "Library of Congress, Jefferson Building, Capitol Hill (indoors)",
+          "table_place": "Library of Congress, Capitol Hill (indoors)",
+          "dates": "Sat Dec 26, 2026, 10:30 a.m. to 3:30 p.m.",
+          "table_when": "Sat Dec 26",
+          "answer_when": "on Dec 26",
+          "start_on": "2026-12-26",
+          "end_on": "2026-12-26",
+          "free": true,
+          "free_note": "book entry ahead",
+          "cost_note": "Free, but everyone, babies too, needs a free timed ticket to enter the building. Book online up to 30 days ahead; more are released at 9 a.m. each day.",
+          "kids": [
+            "Kids make holiday cards and bookmarks using winter pictures from the library's collection",
+            "For all ages, per The DMV Daily; Mommy Poppins suggests elementary age"
+          ],
+          "extra": "Nothing for the crafts. There is nowhere to buy food inside, so eat first.",
+          "watch": "The library's event page didn't open for us, so the time comes from two local guides. The last entry time to the building is 4:30 p.m. Strollers can be checked for free.",
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "Library of Congress: know before you go (Dec 11 copy)",
+              "url": "https://www.loc.gov/visit/know-before-you-go/"
+            },
+            {
+              "label": "The DMV Daily (time, crafts)",
+              "url": "https://thedmvdaily.com/library-of-congress-monthly-family-days-continue-through-december-2026/"
+            },
+            {
+              "label": "Mommy Poppins' holiday break list (time, ages)",
+              "url": "https://mommypoppins.com/washington-dc-kids/christmashanukkah/things-to-do-in-dc-holiday-break-christmas-break"
+            },
+            {
+              "label": "Library event page (didn't open for us)",
+              "url": "https://www.loc.gov/item/event-423185/family-day-winter-wishes/2026-12-26"
+            }
+          ]
+        },
+        {
+          "id": "open-studio",
+          "name": "Open Studio at the National Gallery",
+          "place": "National Gallery of Art, East Building atrium, on the National Mall (indoors)",
+          "table_place": "National Gallery of Art, on the National Mall (indoors)",
+          "dates": [
+            "Daily to Jan 3, 2027, 10 a.m. to 5 p.m.",
+            {
+              "text": "Closed Dec 25 and Jan 1.",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Closed Jan 1.",
+              "from": "2026-12-26",
+              "until": "2027-01-01"
+            }
+          ],
+          "table_when": "Daily to Jan 3",
+          "answer_when": "to Jan 3",
+          "start_on": "2026-11-14",
+          "end_on": "2027-01-03",
+          "free": true,
+          "cost_note": "Free, and no sign-up needed.",
+          "kids": [
+            "Tables where kids make art to keep or give away",
+            "For all ages; children need an adult with them",
+            {
+              "text": "Free short films on Sat Dec 26: ages 5 and up at 10:15 a.m., ages 8 and up at 11:15 a.m.",
+              "until": "2026-12-26"
+            }
+          ],
+          "extra": "Food and getting there.",
+          "watch": "Projects change through the season, and the page doesn't say what they are.",
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "National Gallery: Open Studio",
+              "url": "https://www.nga.gov/calendar/open-studio"
+            },
+            {
+              "label": "National Gallery holiday advisory, Nov 16 (films, closures)",
+              "url": "https://www.nga.gov/press/media-advisory-holiday-offerings"
+            }
+          ]
+        },
+        {
+          "id": "dc-temple-lights",
+          "name": "Festival of Lights at the Washington D.C. Temple",
+          "place": "Temple Visitors' Center, 9900 Stoneybrook Dr., Kensington, MD, north of DC",
+          "table_place": "Kensington, MD, north of DC",
+          "dates": "Dec 2, 2026 to Jan 1, 2027. Lights on each evening from 4:30 or 4:45 p.m. (the page gives both) to 8:45 p.m.",
+          "table_when": "Evenings to Jan 1",
+          "answer_when": "to Jan 1",
+          "start_on": "2026-12-02",
+          "end_on": "2027-01-01",
+          "free": true,
+          "free_note": "book parking",
+          "cost_note": "Free. After 4:30 p.m. you need a timed parking pass, also free; book it online first.",
+          "kids": [
+            "Outdoor lights, plus an indoor show of more than 100 nativity scenes from around the world",
+            {
+              "text": "Free music at 6:30 p.m. on Sun Dec 27, Tue Dec 29 and Wed Dec 30",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "Free music at 6:30 p.m. on Tue Dec 29 and Wed Dec 30",
+              "from": "2026-12-28",
+              "until": "2026-12-29"
+            },
+            {
+              "text": "Free music tonight, Wed Dec 30, at 6:30 p.m.",
+              "from": "2026-12-30",
+              "until": "2026-12-30"
+            }
+          ],
+          "extra": "Nothing that we saw.",
+          "watch": "It's run by The Church of Jesus Christ of Latter-day Saints, so expect a religious Christmas display. The page has no stroller notes.",
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "Temple Visitors' Center: Festival of Lights",
+              "url": "https://dctemplevisitorscenter.org/festival-of-lights"
+            }
+          ]
+        },
+        {
+          "id": "light-yards",
+          "name": "Light Yards",
+          "place": "The Yards, 355 Water St. SE, Navy Yard",
+          "table_place": "The Yards, Navy Yard",
+          "dates": "Nightly to Jan 1, 2027, 5 to 10 p.m.",
+          "table_when": "Nightly to Jan 1",
+          "answer_when": "to Jan 1",
+          "start_on": "2026-11-23",
+          "end_on": "2027-01-01",
+          "free": true,
+          "free_note": "register first",
+          "cost_note": "Free, but the page asks you to register first.",
+          "kids": [
+            "More than 20 tall, lit candy canes",
+            "Kids can push a button to set off the light patterns"
+          ],
+          "extra": "Food and parking.",
+          "watch": "It's outdoors, and the page has no stroller notes.",
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "The Yards: Light Yards",
+              "url": "https://theyardsdc.com/events/2026/10/light-yards-3/"
+            }
+          ]
         },
         {
           "id": "holiday-market",
@@ -8034,6 +8283,157 @@
           "observed_on": "2026-12-09",
           "price_observed_on": "2026-12-09",
           "extra_observed_on": "2026-12-09"
+        },
+        {
+          "id": "garden-of-lights",
+          "name": "Garden of Lights at Brookside Gardens",
+          "place": "1800 Glenallan Ave., Wheaton, MD, north of DC",
+          "table_place": "Wheaton, MD, north of DC",
+          "dates": [
+            "Nightly to Jan 3, 2027. Timed entry starts at 5 p.m.",
+            {
+              "text": "Closed Dec 24 and 25 and Jan 1.",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Closed Jan 1.",
+              "from": "2026-12-26",
+              "until": "2027-01-01"
+            }
+          ],
+          "table_when": "Nightly to Jan 3",
+          "answer_when": "to Jan 3",
+          "start_on": "2026-11-20",
+          "end_on": "2027-01-03",
+          "cost_low": 42,
+          "cost_high": 51,
+          "cost_basis": "3 tickets at $13.99 Sun to Thu or $16.99 Fri and Sat; the 4-year-old is free",
+          "table_cost_note": "cheaper Sun to Thu",
+          "cost_note": "Ages 4 and under are free and need no ticket. Buy online before you go. No refunds.",
+          "kids": [
+            "A half-mile walk past garden light displays",
+            "Hot chocolate and hot dogs for sale"
+          ],
+          "extra": "Snacks. We saw no parking details.",
+          "watch": "It runs rain or shine. The pages give no closing time or stroller notes.",
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "Montgomery Parks release, Nov 10 (prices, nights)",
+              "url": "https://montgomeryparks.org/garden-of-lights-returns-to-illuminate-brookside-gardens-for-the-holiday-season/"
+            },
+            {
+              "label": "Brookside Gardens: Garden of Lights (rules)",
+              "url": "https://montgomeryparks.org/parks-and-trails/brookside-gardens/special-events/garden-of-lights/"
+            }
+          ]
+        },
+        {
+          "id": "puppet-nutcracker",
+          "name": "The Nutcracker puppet show",
+          "place": "The Puppet Co., Glen Echo Park, Glen Echo, MD, northwest of DC",
+          "table_place": "Glen Echo, MD, northwest of DC",
+          "dates": [
+            "Nov 27 to Dec 31, 2026.",
+            {
+              "text": "Times vary. On Tue Dec 29 one show is at 11:30 a.m.",
+              "until": "2026-12-29"
+            },
+            {
+              "text": "Times vary.",
+              "from": "2026-12-30",
+              "until": "2026-12-31"
+            }
+          ],
+          "table_when": "To Dec 31; check showtimes",
+          "answer_when": "to Dec 31",
+          "start_on": "2026-11-27",
+          "end_on": "2026-12-31",
+          "cost_low": 72,
+          "cost_high": 72,
+          "cost_basis": "4 at $18 by card, fees included",
+          "cost_priced": "Paying cash is $16 each (≈ $64 for 4).",
+          "cost_note": "Under 2 free through the box office, per Mommy Poppins.",
+          "kids": [
+            "The Nutcracker told with puppets in about an hour",
+            "Recommended for ages 4 and up"
+          ],
+          "extra": "Parking is free at 5801 Oxford Rd.",
+          "watch": "We couldn't see which shows are sold out. Pick your time on the theater's ticket page.",
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "Glen Echo Park: The Nutcracker (price, ages)",
+              "url": "https://glenechopark.org/node/9959"
+            },
+            {
+              "label": "The Puppet Co.: 2026 shows (dates, tickets)",
+              "url": "https://thepuppetco.org/mainstage-2026"
+            },
+            {
+              "label": "The Puppet Co.: Dec 29 show",
+              "url": "https://thepuppetco.org/performances/nutcracker-12-29-26-a"
+            },
+            {
+              "label": "Mommy Poppins' holiday break list (under 2)",
+              "url": "https://mommypoppins.com/washington-dc-kids/christmashanukkah/things-to-do-in-dc-holiday-break-christmas-break"
+            }
+          ]
+        },
+        {
+          "id": "grinch-imagination",
+          "name": "How the Grinch Stole Christmas! The Musical",
+          "place": "Imagination Stage, 4908 Auburn Ave., Bethesda, MD, northwest of DC",
+          "table_place": "Bethesda, MD, northwest of DC",
+          "dates": [
+            "Nov 18, 2026 to Jan 3, 2027.",
+            {
+              "text": "Dec 26 to 30: 11 a.m. and 3 p.m., but only 11 a.m. on Tue Dec 29.",
+              "until": "2026-12-29"
+            },
+            {
+              "text": "Wed Dec 30: 11 a.m. and 3 p.m.",
+              "from": "2026-12-30",
+              "until": "2026-12-30"
+            }
+          ],
+          "table_when": "To Jan 3; check showtimes",
+          "answer_when": "to Jan 3",
+          "start_on": "2026-11-18",
+          "end_on": "2027-01-03",
+          "cost_low": 64,
+          "cost_high": 64,
+          "cost_from": true,
+          "cost_basis": "4 at $16, the starting price",
+          "cost_priced": "Tickets start at $16 and can cost more for popular shows.",
+          "cost_note": "Ages 3 and up pay full price. Lap passes for younger kids come from the box office, not online.",
+          "kids": [
+            "Dr. Seuss's story as a live musical: 90 minutes with a 10-minute break",
+            "The theater says it's for the whole family; Mommy Poppins suggests ages 5 and up",
+            {
+              "text": "Sign-language show on Sun Dec 27 at 11 a.m.",
+              "until": "2026-12-27"
+            }
+          ],
+          "extra": "Parking; we saw no price.",
+          "watch": [
+            {
+              "text": "Nearly every show from Dec 26 to 30 was marked limited availability when we looked, so book soon.",
+              "until": "2026-12-30"
+            },
+            "Check seats on the theater's page before you go."
+          ],
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "Imagination Stage: show page",
+              "url": "https://imaginationstage.org/on-our-stages/dr-seuss-how-the-grinch-stole-christmas-the-musical/"
+            },
+            {
+              "label": "Mommy Poppins' holiday break list (ages)",
+              "url": "https://mommypoppins.com/washington-dc-kids/christmashanukkah/things-to-do-in-dc-holiday-break-christmas-break"
+            }
+          ]
         },
         {
           "id": "meadowlark",
