@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-18 transactions=19
-run: {id: 2026-12-19T00:04:19Z, started_at: 2026-12-19T00:04:19Z}
-last_public_release: 2929022f 12-18 Orlando Christmas page, Dec 26 to 30 plans (Kennedy drone show, Snowcat Ridge, Leu Gardens); before: 4676bd91 Chicago, Orlando dinner totals
+today: 2026-12-18 transactions=20
+run: none
+last_public_release: 68c399d6 12-18 San Diego Christmas page, Dec 26 to 30 plan and 4 new outings; before: 2929022f Orlando, Dec 26 to 30 plans
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 139 in 12-18 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-19 00Z run (Dec 18 ET) G16 (live 68c399d6): San Diego Christmas page has a Dec 26 to 30 plan (≈ $332 to $352 for 4) and 4 new outings: Swiss Winter Village (≈ $60), the Grinch musical (from ≈ $156), ice! at Gaylord Pacific (≈ $136 to $176 plus $45 parking, unofficial), Christmas Card Lane (free). Integrity PASS_WITH_P3 (c4), persona 3.75, design 3.86. NEXT, FIRST: Windham from Dec 19 00:00 ET, fix before midnight ET or deploys fail from Dec 20; then Grand Geneva, Mountain Creek, RC terms; resort-facts artifact Dec 19; Boston's Dec 26-30 plan is the thinnest left.
 - 12-18 23Z run (Dec 18 ET) G16 (live 2929022f): the Orlando Christmas page has day plans for Dec 26 to 30 and 3 new outings: Kennedy Space Center drone show (≈ $288 for 4, nightly Dec 20-30 except Dec 25), Snowcat Ridge snow tubing (from ≈ $164, open Christmas Day 3-11 p.m.), Leu Gardens by day (≈ $50). Atlantis 2027 flag closed (no price). Integrity PASS_WITH_P3 (c2), persona 4.0, design 4.0. NEXT, FIRST: Windham from Dec 19 00:00 ET, fix before midnight ET or deploys fail from Dec 20; then Grand Geneva, Mountain Creek, RC terms; resort-facts artifact Dec 19.
 - 12-18 22Z run (Dec 18 ET) G16 (live 4676bd91): Chicago and Orlando Christmas Day restaurants lead with the total with tax and tip or the place's own service charge ($60 to $507; $159 to $304 for 4), with phones. All 8 cities done. Integrity PASS_WITH_P3 (c2), persona 3.83 each, design 3.86 each. NEXT, FIRST: Windham from Dec 19 00:00 ET, fix before midnight ET or deploys fail from Dec 20; then Orlando flag t-e8a794df42 (week-after-Christmas list); Grand Geneva, Mountain Creek, RC terms; resort-facts artifact Dec 19.
-- 12-18 21Z run (Dec 18 ET) G16 (live bccd9521): DC, Boston and Las Vegas Christmas Day restaurants lead with the total with tax, tip and any posted fee ($98 to $550 for 4), with phones and their own answer-box line; Las Vegas says 4 places plus 1 to call first. Integrity PASS_WITH_P3 (c2), persona 3.67/4.08/3.83, design 3.71/3.86/3.86. NEXT, FIRST: Windham from Dec 19 00:00 ET, fix before midnight ET or deploys fail from Dec 20; then Orlando trend flags (week-after-Christmas list, Trans-Siberian Orchestra); Chicago + Orlando dinner totals by Dec 23; Grand Geneva, Mountain Creek, RC terms; resort-facts artifact Dec 19.
