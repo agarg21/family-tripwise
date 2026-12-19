@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-19 transactions=12
-run: {id: 2026-12-19T17:04:13Z, started_at: 2026-12-19T17:04:13Z}
-last_public_release: 6a104470 12-19 Orlando Dec 24 and 25 plan; before: e3d21e4c Chicago Dec 24 and 25 plan
+today: 2026-12-19 transactions=13
+run: none
+last_public_release: dda83a58 12-19 Las Vegas Dec 24 and 25 plan; before: 6a104470 Orlando Dec 24 and 25 plan
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 144 in 12-19 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-19 16Z run (Dec 19 ET) G16 (live 6a104470): the Orlando Christmas page has a timed plan for Dec 24 and 25 (≈ $252 in tickets for 4, ≈ $521 with a buffet lunch, or both days free), a free Christmas Eve at the Morse Museum, and the Disney Springs trees to Jan 3 (the page had dropped them after Dec 24). Integrity PASS (c2), persona 3.92, design 4.0. Dec 20 rehearsed clean: the Windham line does NOT block deploys. NEXT: first run Dec 20 after 06:00 ET: G05 sweep; Windham re-read; resort-facts artifact; then Las Vegas and San Antonio Dec 24 and 25 plans.
+- 12-19 17Z run (Dec 19 ET) G16 (live dda83a58): the Las Vegas Christmas page has a timed plan for Dec 24 and 25 (≈ $89 to $94 in tickets for 4, ≈ $258 to $263 with a Christmas Day buffet, or both days free), with parking rates and both of Glittering Lights' posted opening times. Integrity PASS (c2), persona 4.0, design 3.86. NEXT: San Antonio Dec 24 and 25 plan (last city); first run Dec 20 after 06:00 ET: G05 sweep, Windham re-read, resort-facts artifact.
+- 12-19 16Z run (Dec 19 ET) G16 (live 6a104470): the Orlando Christmas page has a timed plan for Dec 24 and 25 (≈ $252 in tickets for 4, ≈ $521 with a buffet lunch, or both days free), a free Christmas Eve at the Morse Museum, and the Disney Springs trees to Jan 3 (the page had dropped them after Dec 24). Integrity PASS (c2), persona 3.92, design 4.0. Dec 20 rehearsed clean: the Windham line does NOT block deploys. NEXT: first run Dec 20 after 06:00 ET: G05 sweep; Windham re-read; resort-facts artifact.
 - 12-19 15Z run (Dec 19 ET) G16 (live e3d21e4c): the Chicago Christmas page has a no-car plan for Dec 24 and 25 (from ≈ $212 in tickets for 4, from ≈ $452 with lunch), a free Christmas Day outing (Lincoln Park Zoo), the city tree, and the skating ribbon's Christmas sessions, which it had said were not posted. Integrity PASS_WITH_P3 (c2), persona 3.75, design 3.86.
-- 12-19 14Z run (Dec 19 ET) G16 (live d271d9e1): the Boston Christmas page has a no-car plan for Dec 24 and 25 (≈ $70 to $84 in tickets for 4, ≈ $170 to $184 with a burger lunch), linked first in the answer box, and 4 new outings; the Museum of Illusions posts Christmas Day hours. Closed outings now leave every city's answer box on Dec 25. Integrity PASS_WITH_P3 (c2), persona 3.83, design 4.0. NEXT: resort-facts artifact when it lands; G05 sweep Dec 20 after 06:00 ET; plan link to the top for the other 7 cities from Dec 21 (`plan_bullet`).
