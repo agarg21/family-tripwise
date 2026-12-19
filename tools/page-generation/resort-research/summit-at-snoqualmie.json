@@ -28,35 +28,42 @@
       "text": "Summit's ticket pack picker lists a Child category for ages 0-6.",
       "quote": "Child (0-6)",
       "url": "https://www.summitatsnoqualmie.com/tickets/flex-ticket-packs",
-      "observed_on": "2026-12-13"
+      "observed_on": "2026-12-19"
     },
     {
       "field": "beginner_area",
       "text": "Beginner tickets cover carpet lifts or beginner chairlifts at a lower price.",
       "quote": "For newer skiers and riders, these tickets provide access to beginner terrain with your choice of carpet lifts or beginner chairlifts—perfect for building confidence and practicing your skills at a lower price.",
       "url": "https://www.summitatsnoqualmie.com/tickets",
-      "observed_on": "2026-12-13"
+      "observed_on": "2026-12-19"
     },
     {
       "field": "season_pass",
       "text": "Summit season passes include 3 free days at Boyne sister resorts and 50% off after.",
       "quote": "3 free days at Boyne Sister Resorts and 50% off thereafter",
       "url": "https://www.summitatsnoqualmie.com/season-passes",
-      "observed_on": "2026-12-13"
+      "observed_on": "2026-12-19"
+    },
+    {
+      "field": "tubing",
+      "text": "The Summit Tubing Park is open for the 2026-27 season.",
+      "quote": "The Summit Tubing Park is now open for the 2026-27 winter season!",
+      "url": "https://www.summitatsnoqualmie.com/activities/snow-tubing",
+      "observed_on": "2026-12-19"
     },
     {
       "field": "tubing",
       "text": "Season pass includes access to 50% off tubing tickets at The Summit Tubing Center.",
       "quote": "Includes access to 50% off tubing tickets at The Summit Tubing Center",
       "url": "https://www.summitatsnoqualmie.com/season-passes",
-      "observed_on": "2026-12-13"
+      "observed_on": "2026-12-19"
     },
     {
       "field": "tubing",
       "text": "At the tubing park, children 44 inches or shorter must ride with an adult.",
       "quote": "Children 44\" or shorter must ride with an adult and be under adult supervision at all times.",
       "url": "https://www.summitatsnoqualmie.com/activities/snow-tubing",
-      "observed_on": "2026-12-13"
+      "observed_on": "2026-12-19"
     }
   ],
   "blocked": [],

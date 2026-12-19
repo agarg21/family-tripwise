@@ -15,7 +15,7 @@
   "town": "Cadillac, Michigan",
   "state": "MI",
   "region": "Midwest",
-  "observed_on": "2026-11-29",
+  "observed_on": "2026-12-19",
   "links": {
     "report": "https://caberfaepeaks.com/snow-report/",
     "tickets": "https://caberfaepeaks.com/home/cool-deals/",
@@ -26,9 +26,9 @@
     "cams": "https://caberfaepeaks.com/live-cam-caberfae/"
   },
   "opening": {
-    "date": "2026-12-12",
-    "text": "Target opening date moved to Saturday, December 12th.",
-    "quote": "our target opening date has been adjusted to Saturday, December 12th.",
+    "date": "2026-12-26",
+    "text": "Caberfae says it opens December 26 at 10 am.",
+    "quote": "We will open December 26 th at 10 am and we plan to have the majority of North & East Peak open for the holiday week.",
     "url": "https://caberfaepeaks.com/snow-report/"
   },
   "facts": [
@@ -39,42 +39,42 @@
       "price_basis": "per person, 55-minute beginner group lesson",
       "quote": "55 minute group lesson is only $20",
       "url": "https://caberfaepeaks.com/home/lesson-info/",
-      "observed_on": "2026-12-13"
+      "observed_on": "2026-12-19"
     },
     {
       "field": "lesson_ages",
       "text": "Beginner group lessons are for ages 8 and up and last 55 minutes.",
       "quote": "Beginner group lessons are for ages 8 years and up and are 55 minutes long.",
       "url": "https://caberfaepeaks.com/home/lesson-rates-2/",
-      "observed_on": "2026-12-13"
+      "observed_on": "2026-12-19"
     },
     {
       "field": "beginner_area",
       "text": "Beginner group lessons stay on the Magic Carpet.",
       "quote": "Beginner group lessons will stay on the Magic Carpet",
       "url": "https://caberfaepeaks.com/home/lesson-info/",
-      "observed_on": "2026-12-13"
+      "observed_on": "2026-12-19"
     },
     {
       "field": "season_pass",
       "text": "Caberfae is not an Indy Pass partner for 2026-27.",
       "quote": "Caberfae Peaks is not an Indy Pass partner for the 2026-27 season.",
       "url": "https://caberfaepeaks.com/home/season-passes/",
-      "observed_on": "2026-12-13"
+      "observed_on": "2026-12-19"
     },
     {
       "field": "season_pass",
       "text": "New for 2026/2027: 50% off an Ikon Session Pass 3-Day with the purchase of a Peak Pass.",
       "quote": "New for the 2026/2027 season, you can get 50% off an IKON Session Pass 3-Day with the purchase of a Peak Pass.",
       "url": "https://caberfaepeaks.com/home/season-passes/",
-      "observed_on": "2026-12-13"
+      "observed_on": "2026-12-19"
     },
     {
       "field": "drive_estimate",
       "text": "The resort's directions page lists Grand Rapids as 106 miles away.",
       "quote": "Grand Rapids : 106 Miles",
       "url": "https://caberfaepeaks.com/home/directions/",
-      "observed_on": "2026-12-13"
+      "observed_on": "2026-12-19"
     }
   ],
   "blocked": [],

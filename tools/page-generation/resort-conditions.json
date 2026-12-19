@@ -182,7 +182,8 @@
           "label": "Okemo's policies page",
           "url": "https://www.okemo.com/policies?tc_1=5"
         }
-      }
+      },
+      "prices_read": "2026-12-19"
     },
     "mount-snow": {
       "name": "Mount Snow",
@@ -321,7 +322,8 @@
           "label": "Mount Snow's policies page",
           "url": "https://www.mountsnow.com/policies.aspx"
         }
-      }
+      },
+      "prices_read": "2026-12-19"
     },
     "hunter-mountain": {
       "name": "Hunter Mountain",
@@ -355,11 +357,6 @@
         }
       ],
       "plan": [
-        {
-          "label": "Opening day",
-          "text": "Hunter's pages we could read give no winter opening date. On Nov 22 its hours page said lifts are closed until the winter season starts; check its lift status before you drive.",
-          "source": "hours-page"
-        },
         {
           "label": "Lessons",
           "text": "Hunter lists kids' lessons for ages 3-4, 5-6 and 7-14. Child group lessons are for ages 7 to 14; younger kids go in smaller groups by ability. Kids must be potty trained.",
@@ -436,13 +433,10 @@
           "read": "2026-11-22"
         }
       },
-      "status_not_open": true,
-      "status_note": "Hunter's hours page says lifts are closed until it opens for the winter season, with no opening date",
       "feed_key": "hunter",
       "extra_sources": [
         "hours-page"
-      ],
-      "status_read": "2026-11-25"
+      ]
     },
     "windham": {
       "name": "Windham Mountain",
@@ -535,9 +529,9 @@
       ],
       "backup": [
         {
-          "text": "Snow tubing: Windham's tubing park is set to open Dec 19, tentatively (date re-read Dec 13). Sessions are 2 hours, between 10 a.m. and 4 p.m. There's no age or height limit, but each rider must sit up alone in their own tube. Book ahead; it depends on the weather.",
-          "until": "2026-12-19",
-          "after": "Snow tubing: Windham's tubing park was set to open Dec 19, tentatively (date re-read Dec 13), so check that it's running. Sessions are 2 hours, between 10 a.m. and 4 p.m. There's no age or height limit, but each rider must sit up alone in their own tube. Book ahead; it depends on the weather."
+          "text": "Snow tubing: Windham's tubing park is now set to open Dec 26, tentatively, a week later than planned (read Dec 19). It runs Saturdays, Sundays and holiday periods, in 2-hour sessions. There's no age or height limit, but each rider must sit up alone in their own tube. Book ahead; it depends on the weather.",
+          "until": "2026-12-26",
+          "after": "Snow tubing: Windham's tubing park was set to open Dec 26, tentatively (read Dec 19), so check that it's running. It runs Saturdays, Sundays and holiday periods, in 2-hour sessions. There's no age or height limit, but each rider must sit up alone in their own tube. Book ahead; it depends on the weather."
         }
       ],
       "backup_sources": [
@@ -576,7 +570,8 @@
         },
         "tubing": {
           "label": "Windham snow tubing",
-          "url": "https://www.windhammountainclub.com/tubing-park/"
+          "url": "https://www.windhammountainclub.com/tubing-park/",
+          "read": "2026-12-19"
         }
       },
       "status_note": "Windham's snow report showed 0 of 9 lifts and 0 of 54 trails open",
@@ -590,7 +585,8 @@
         "day": "Set to open for the season today, 8 a.m. to 4 p.m.",
         "text": "Windham's snow report says Wooly Bear will be open for beginners and F lift will serve advanced terrain only.",
         "when": "Sat, Dec 19, 8 a.m. to 4 p.m.: Wooly Bear for beginners, F lift for advanced only"
-      }
+      },
+      "prices_read": "2026-12-19"
     },
     "killington": {
       "name": "Killington",
@@ -687,22 +683,17 @@
           "source": "tickets"
         },
         {
-          "label": "Snow tubing, age 17 and under (bought ahead, regular dates)",
-          "value": "$25 (peak dates $29; same day $29 or $34)",
+          "label": "Snow tubing, age 17 and under (1-hour session)",
+          "value": "$25 regular dates, $29 peak dates",
           "source": "tubing"
         },
         {
-          "label": "Snow tubing, adults 18+ (bought ahead, regular dates)",
-          "value": "$30 (peak dates $34; same day $35 or $40)",
-          "source": "tubing"
-        },
-        {
-          "label": "Family of 4 tubing estimate (2 adults, 2 kids, bought ahead, regular date, assuming one price per rider per 1-hour session)",
-          "value": "about $117 with 6% tax (our sum)",
+          "label": "Snow tubing, adults 18+ (1-hour session)",
+          "value": "$30 regular dates, $34 peak dates",
           "source": "tubing"
         }
       ],
-      "price_basis": "From Killington's winter 2026/27 lift ticket and tubing pages. Killington doesn't say whether tubing prices are per rider per session, and another line on its page says from $29 adult and $24 youth, so check at booking. Sessions are 1 hour; riders must be 36 inches tall; 6% Vermont sales tax extra. Its childcare and premium parking prices were last winter's, so we leave them out.",
+      "price_basis": "From Killington's winter 2026/27 lift ticket and tubing pages. The tubing price includes the tube and the lift; the page doesn't say whether tax is added. Riders must be 36 inches tall (read Nov 16). Its childcare and premium parking prices aren't shown here.",
       "unpriced": "We haven't read Killington's day ticket prices for older kids and adults (they change by date), so check live.",
       "getting_there": [
         "Car: Killington lists drive times from airports, not from NYC: about 2¼ hours from Albany and 2 hours 40 minutes from Hartford's Bradley airport.",
@@ -711,7 +702,11 @@
       ],
       "backup": [
         "Snowmaking: Killington started making snow on Oct 17 with 165 snow guns on five trails, two weeks earlier than last year, it said.",
-        "Snow tubing: scheduled Dec 18 to Mar 21 at the Clubhouse on East Mountain Road, Fridays 3 to 6 p.m. and weekends, plus holiday weeks.",
+        {
+          "text": "Snow tubing: the tubing park is now set to open Mon, Dec 28, conditions permitting; a lack of natural snow pushed it back. After that it runs Fridays to Sundays plus some holiday dates. Book ahead: each 1-hour session has limited tickets.",
+          "until": "2026-12-28",
+          "after": "Snow tubing: the tubing park was set to open Mon, Dec 28, conditions permitting (read Dec 19), so check that it's running. It runs Fridays to Sundays plus some holiday dates. Book ahead: each 1-hour session has limited tickets."
+        },
         "Weather: lift tickets can be cancelled until 10 a.m. on the day, for a credit voucher."
       ],
       "backup_sources": [
@@ -730,7 +725,8 @@
         },
         "tubing": {
           "label": "Killington snow tubing",
-          "url": "https://killington.com/snow-tubing"
+          "url": "https://killington.com/snow-tubing",
+          "read": "2026-12-19"
         },
         "childcare": {
           "label": "Killington child care",
@@ -761,7 +757,8 @@
       "extra_sources": [
         "first-visit",
         "tubing"
-      ]
+      ],
+      "prices_read": "2026-12-19"
     },
     "jay-peak": {
       "name": "Jay Peak",
@@ -833,17 +830,12 @@
         },
         {
           "label": "Day ticket, age 5 and under",
-          "value": "$50 midweek (weekend and holiday prices weren't in our Dec 13 read)",
+          "value": "$50 midweek (weekend and holiday prices weren't in our Dec 19 read)",
           "source": "tickets"
         },
         {
           "label": "Day ticket at the resort that day: adult / junior",
           "value": "$145 / $122 weekends; $125 / $103 midweek",
-          "source": "tickets"
-        },
-        {
-          "label": "Early-season day ticket, until more terrain opens: adult / junior / 5 and under",
-          "value": "$99 / $79 / $50",
           "source": "tickets"
         },
         {
@@ -930,13 +922,12 @@
         "young_ages": "5 and under",
         "when": "Weekend day ticket bought online ahead (Fri–Sun), before 6% tax; the 5-and-under price is midweek",
         "other": "Midweek $105 adult, $83 kid, $50 age 5 and under; holidays $129 adult. The window costs more: $145 adult, $122 kid on a weekend.",
-        "note": "The holiday price for ages 6–18 and the weekend and holiday prices for age 5 and under weren't in our Dec 13 read; check Jay Peak's ticket page.",
+        "note": "The holiday price for ages 6–18 and the weekend and holiday prices for age 5 and under weren't in our Dec 19 read; check Jay Peak's ticket page.",
         "short": "Adult and kid: weekend, bought online ahead, before 6% tax",
         "young_label": "5 and under, midweek",
-        "now": "Early-season tickets, until more terrain opens: $99 adult, $79 ages 6–18, $50 age 5 and under.",
         "basis": "weekend"
       },
-      "prices_read": "2026-12-13"
+      "prices_read": "2026-12-19"
     },
     "stowe": {
       "name": "Stowe",
@@ -976,11 +967,6 @@
       ],
       "plan": [
         {
-          "label": "Opening",
-          "text": "Stowe's hours page says opening dates are still to be determined; check its snow report before you drive.",
-          "source": "hours"
-        },
-        {
           "label": "Lessons",
           "text": "Kids' group lessons for ages 3 to 14, booked as 3-4, 5-6 and 7-14; ages 3 to 6 go in smaller groups by ability. Kids must be potty trained and wear a helmet (the school doesn't rent or lend them). Full-day kids' groups include lunch.",
           "source": "first-timers"
@@ -997,8 +983,8 @@
         },
         {
           "label": "Parking",
-          "text": "Free Monday to Thursday (non-holiday), after 2 p.m., or with 4 or more in the car. Mansfield Base lots charge on peak weekends and holidays from Dec 12; overflow lots have free shuttles.",
-          "source": "getting-here"
+          "text": "Free Monday to Thursday (non-holiday), after 2 p.m., or with 4 or more in the car. Mansfield Base lots charge on peak weekends and holidays from Dec 26; overflow lots have free shuttles.",
+          "source": "getting-here-dec"
         }
       ],
       "price_heading": "Childcare and parking prices",
@@ -1011,11 +997,11 @@
         },
         {
           "label": "Mansfield Base parking, peak weekends and holidays",
-          "value": "$30 per space per day (free with 4 or more in the car or after 2 p.m.)",
+          "value": "$30 per space per day (free with 4 or more in the car)",
           "source": "getting-here"
         }
       ],
-      "price_basis": "From Stowe's Cubs Care and getting-here pages. The childcare page doesn't say per child. Paid parking dates: Dec 12-13, 19-20, Dec 25 to Jan 3, Fridays to Sundays Jan 8 to Apr 4, Jan 18 and Feb 15-18.",
+      "price_basis": "From Stowe's Cubs Care and getting-here pages. The childcare page doesn't say per child. Paid parking runs Fridays to Sundays and holiday periods from Dec 26 to Apr 4, Stowe says.",
       "unpriced": "Stowe's pages we read list no lift ticket or lesson prices, so check live.",
       "getting_there": [
         "Fly: Burlington airport is about 40 minutes away, with daily nonstops from LaGuardia, JFK and Newark; Morrisville-Stowe airport, 20 minutes away, has Tradewind flights from Westchester.",
@@ -1066,9 +1052,15 @@
         "tickets": {
           "label": "Stowe lift tickets",
           "url": "https://www.stowe.com/plan-your-trip/lift-access/tickets.aspx"
+        },
+        "getting-here-dec": {
+          "label": "Stowe getting here and parking",
+          "url": "https://www.stowe.com/explore-the-resort/about-the-resort/getting-here",
+          "read": "2026-12-19"
         }
       },
-      "cams_from_feed": true
+      "cams_from_feed": true,
+      "prices_read": "2026-12-19"
     },
     "sugarbush": {
       "name": "Sugarbush",
@@ -1118,12 +1110,12 @@
       "plan": [
         {
           "label": "Two mountains",
-          "text": "Lincoln Peak opens first; Mt. Ellen, Sugarbush's second mountain, plans to open Dec 18, weather permitting.",
+          "text": "Lincoln Peak and Mt. Ellen, about 4 miles apart. Mt. Ellen's opening was planned for Dec 18, weather permitting; Sugarbush's page hasn't confirmed it, so check today's conditions page.",
           "source": "mt-ellen"
         },
         {
           "label": "Weekend trips",
-          "text": "Day School childcare runs Monday to Friday only, and the lower Quad Pack rate is midweek only, so a weekend family plans around kids' lessons (from age 3; check lesson days when you book).",
+          "text": "Day School childcare runs Monday to Friday only, so a weekend family plans around kids' lessons (from age 3; check lesson days when you book).",
           "source": "childcare"
         },
         {
@@ -1151,22 +1143,12 @@
           "source": "tickets"
         },
         {
-          "label": "One-day ticket, good any day of the 2026/27 winter",
-          "value": "$99 each, limited quantity, no blackout dates (ages not stated)",
-          "source": "tbd"
-        },
-        {
-          "label": "Quad Pack: 4 transferable adult All Mountain tickets",
-          "value": "$479 midweek (Mon-Fri, not Dec 28-30) or $579 any day, plus 6% tax; no refunds",
-          "source": "quad"
-        },
-        {
           "label": "SugarXpress ticket card",
-          "value": "$6 (the Quad Pack requires one; replacement $6)",
+          "value": "$6 (replacement $6)",
           "source": "tickets"
         }
       ],
-      "price_basis": "From Sugarbush's 2026/27 lift ticket, any-day ticket and Quad Pack pages. Per adult ticket, the Quad Pack works out to about $120 (midweek) or $145 (any day) before tax (our division), against $99 for the any-day ticket (ages and mountains not stated) and from $133 for an All Mountain ticket. The Quad Pack adds 6% Vermont tax; the other pages don't say. The Quad Pack page doesn't say whether all 4 tickets can be used on the same day. No kids' ticket, lesson or childcare prices are posted on the pages we read, so we can't sum a family-of-4 day.",
+      "price_basis": "From Sugarbush's 2026/27 lift ticket page: the All Mountain price is a starting price with no age band, and the page doesn't say whether tax is added. No kids' ticket, lesson or childcare prices are posted on the pages we read, so we can't sum a family-of-4 day.",
       "unpriced": "Sugarbush posts no kids' ticket, lesson or childcare prices on the pages we read, so check live.",
       "getting_there": [
         "Car: from New York and points south, take I-89 north to Exit 9 (Middlesex), then Route 100B; if it isn't too snowy, Exit 3 (Bethel) is an alternative.",
@@ -1174,18 +1156,14 @@
         "Between mountains: the free Mad Bus runs between Lincoln Peak and Mt. Ellen."
       ],
       "backup": [
-        "Childcare: no refunds for weather while the resort is open; cancel more than 72 hours ahead for a refund, less a cancellation fee.",
-        "Quad Pack tickets: no refunds, all sales final, so buy only for dates you are sure of."
+        "Childcare: no refunds for weather while the resort is open; cancel more than 72 hours ahead for a refund, less a cancellation fee."
       ],
       "backup_sources": [
-        "childcare",
-        "quad"
+        "childcare"
       ],
       "extra_sources": [
         "mt-ellen",
-        "tickets",
-        "tbd",
-        "quad"
+        "tickets"
       ],
       "sources": {
         "hours": {
@@ -1194,19 +1172,12 @@
         },
         "mt-ellen": {
           "label": "Sugarbush Mt. Ellen opening day",
-          "url": "https://www.sugarbush.com/things-to-do/events-calendar/mt-ellen-opening-day"
+          "url": "https://www.sugarbush.com/things-to-do/events-calendar/mt-ellen-opening-day",
+          "read": "2026-12-19"
         },
         "tickets": {
           "label": "Sugarbush lift tickets",
           "url": "https://www.sugarbush.com/plan-your-trip/lift-tickets"
-        },
-        "tbd": {
-          "label": "Sugarbush any-day ticket offer",
-          "url": "https://www.sugarbush.com/plan-your-trip/deals-and-packages/third-best-deal-ticket"
-        },
-        "quad": {
-          "label": "Sugarbush Quad Pack",
-          "url": "https://www.sugarbush.com/plan-your-trip/deals-and-packages/quad-pack"
         },
         "first-timers": {
           "label": "Sugarbush kids' lessons",
@@ -1225,7 +1196,8 @@
           "url": "https://www.sugarbush.com/mountain/webcams"
         }
       },
-      "cams_from_feed": true
+      "cams_from_feed": true,
+      "prices_read": "2026-12-19"
     },
     "stratton": {
       "name": "Stratton",
@@ -1274,8 +1246,8 @@
         },
         {
           "label": "Lift hours",
-          "text": "Weekends 8:30am to 4pm, weekdays 9am to 4pm, weather permitting; summit lifts close at 3:30pm until Jan 15.",
-          "source": "lift-hours"
+          "text": "Weekends 8:30am, weekdays 9am, weather permitting. Holiday 8:30am openings: Dec 24-25, Dec 28 to Jan 1 and Jan 18.",
+          "source": "pre-arrival"
         },
         {
           "label": "Tickets",
@@ -1376,6 +1348,11 @@
         "lift-hours": {
           "label": "Stratton hours of operation",
           "url": "https://www.stratton.com/the-mountain/hours-of-operation"
+        },
+        "pre-arrival": {
+          "label": "Stratton pre-arrival guide",
+          "url": "https://www.stratton.com/plan-your-trip/pre-arrival-guide",
+          "read": "2026-12-19"
         }
       },
       "cams_from_feed": true,
@@ -1387,7 +1364,8 @@
         "text": "Stratton's opening day page (Dec 2 update) set opening day for Sat, Dec 5, after postponing it from Nov 25. It says the date can change with weather, and lifts, trails and opening time are not final.",
         "when": "Sat, Dec 5 (new date, can change with weather)",
         "target": true
-      }
+      },
+      "prices_read": "2026-12-19"
     },
     "seven-springs": {
       "name": "Seven Springs",
@@ -1527,7 +1505,8 @@
       "lifts_total": 14,
       "trails_total": 47,
       "status_page": "https://www.7springs.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
-      "getting_heading": "Getting there by car"
+      "getting_heading": "Getting there by car",
+      "prices_read": "2026-12-19"
     },
     "winter-park": {
       "name": "Winter Park",
@@ -1539,8 +1518,8 @@
       "hero_alt": "Snowy base village at Winter Park with lodges, snow-dusted spruce trees and a ski slope behind",
       "hero_place": "Winter Park's base village in an earlier winter: not today's conditions.",
       "cam_page": "https://www.winterparkresort.com/the-mountain/mountain-cams",
-      "status_note": "Winter Park's hours page lists Nov 13 as its first ski day. For lifts open today, check its mountain report",
-      "status_read": "2026-11-17",
+      "status_note": "Winter Park's hours page says it is open 7 days a week including all holidays. For lifts open today, check its mountain report",
+      "status_read": "2026-12-19",
       "cams_note": "The 3 Winter Park cam views our reader uses, in our own descriptive words",
       "cams": [
         {
@@ -1564,8 +1543,8 @@
       "plan": [
         {
           "label": "Season and hours",
-          "text": "Winter Park lists Nov 13, 2026 to Apr 18, 2027 (the end date marked with an asterisk). From Nov 13 to Dec 5 lifts run about 9am to 4pm daily, \"subject to weather and conditions\"; from Dec 5 to Apr 4 they open at 8am on Saturdays and Sundays.",
-          "source": "hours"
+          "text": "Open 7 days a week including all holidays, Winter Park says. Lifts open at 8am on Saturdays and Sundays through Apr 4, 2027. The Mary Jane side was set to open Dec 19.",
+          "source": "season"
         },
         {
           "label": "Lessons",
@@ -1604,18 +1583,18 @@
           "source": "tickets"
         },
         {
-          "label": "Adult Thursday ticket, Jan 7 to Feb 25, 2027",
+          "label": "Thursday lift ticket (select dates)",
           "value": "$89",
           "source": "tickets"
         },
         {
           "label": "Village Parking Garage, full day",
-          "value": "$50 Sat–Sun, $40 Mon–Fri ($25 from noon; read Dec 5)",
+          "value": "$50 Sat–Sun, $40 Mon–Fri ($25 from noon)",
           "source": "getting-here"
         },
         {
           "label": "Vintage Lot, full day",
-          "value": "$35 weekends and holidays, $10 Mon–Fri (read Dec 5)",
+          "value": "$35 weekends and holidays, $10 Mon–Fri",
           "source": "getting-here"
         },
         {
@@ -1689,9 +1668,15 @@
         "cams": {
           "label": "Winter Park mountain cams",
           "url": "https://www.winterparkresort.com/the-mountain/mountain-cams"
+        },
+        "season": {
+          "label": "Winter Park hours",
+          "url": "https://www.winterparkresort.com/the-mountain/hours-of-operation",
+          "read": "2026-12-19"
         }
       },
-      "status_page": "https://www.winterparkresort.com/the-mountain/mountain-report"
+      "status_page": "https://www.winterparkresort.com/the-mountain/mountain-report",
+      "prices_read": "2026-12-19"
     },
     "bogus-basin": {
       "name": "Bogus Basin",
@@ -1732,9 +1717,9 @@
       "nyc_link": false,
       "plan": [
         {
-          "label": "Opening",
-          "text": "Bogus Basin's conditions page lists opening Sat, Nov 21 and Sun, Nov 22; it doesn't say which lifts or runs. Its hours page still showed every lift closed, with no winter hours posted yet.",
-          "source": "cams"
+          "label": "Season",
+          "text": "Bogus Basin's conditions page says \"the whole mountain is now open\".",
+          "source": "season"
         },
         {
           "label": "Childcare",
@@ -1776,27 +1761,12 @@
           "source": "first-timers"
         },
         {
-          "label": "Rental add-on with a daily lesson",
-          "value": "$30 to $40, by lesson and age",
-          "source": "first-timers"
-        },
-        {
           "label": "Mogul Mouse 4-lesson series (ages 4 to 6)",
           "value": "$349 lessons only; $539 with unlimited rentals and a child winter season pass",
           "source": "mogul-mouse"
-        },
-        {
-          "label": "Child (ages 0 to 6) Winter season pass",
-          "value": "$39 retail",
-          "source": "passes"
-        },
-        {
-          "label": "Weekend and holiday bus from the valley",
-          "value": "$10 cash, one-way or round trip",
-          "source": "getting-here"
         }
       ],
-      "price_basis": "Lesson prices from Bogus Basin's group lesson pages; the pass price is the retail price in its 2026/27 season pass guide (the sale ran in February and March; the guide doesn't say if retail passes are still sold); the bus fare is from its getting-here page. Mogul Mouse fees are non-refundable. Day lift ticket prices are not shown on the pages we could read.",
+      "price_basis": "From Bogus Basin's group lesson pages. Mogul Mouse fees are non-refundable. Day lift ticket prices are not shown on the pages we could read.",
       "unpriced": "Bogus Basin's pages we could read show no day lift ticket prices, so we can't sum a family-of-4 day; check its ticket shop.",
       "getting_heading": "Getting there from Boise",
       "getting_there": [
@@ -1860,8 +1830,16 @@
         "faq": {
           "label": "Bogus Basin lesson FAQ",
           "url": "https://bogusbasin.org/your-mountain/faq/when-are-lift-tickets-included-in-the-price-of-a-lesson/"
+        },
+        "season": {
+          "label": "Bogus Basin conditions page",
+          "url": "https://bogusbasin.org/your-mountain/conditions-webcams/",
+          "read": "2026-12-19"
         }
-      }
+      },
+      "prices_read": "2026-12-19",
+      "status_note": "Bogus Basin's conditions page says \"the whole mountain is now open\"",
+      "status_read": "2026-12-19"
     },
     "breckenridge": {
       "name": "Breckenridge",
@@ -2007,7 +1985,8 @@
           "label": "Breckenridge mountain cams",
           "url": "https://www.breckenridge.com/the-mountain/mountain-conditions/mountain-cams.aspx"
         }
-      }
+      },
+      "prices_read": "2026-12-19"
     },
     "park-city": {
       "name": "Park City",
@@ -2124,7 +2103,7 @@
         },
         {
           "label": "Mountain Village surface lots, from Dec 14",
-          "value": "$29 a car with a reservation (free early-season reservation Nov 20 to Dec 13; free after noon; read Dec 5)",
+          "value": "$29 a car with a reservation before noon",
           "source": "getting-here"
         },
         {
@@ -2138,7 +2117,7 @@
           "source": "getting-here"
         }
       ],
-      "price_basis": "Childcare rates are the winter session table, paid daily, so read them per child per day; the page doesn't say whether the extended-day fee is per day. Parking rates are per car per day. On Dec 5 the parking page listed free early-season reservations Nov 20 to Dec 13 and paid ones from Dec 14, though its FAQ still said paid from Dec 5; it gives noon or 1pm for the reservation cut-off.",
+      "price_basis": "Childcare rates are the winter session table, paid daily, so read them per child per day; the page doesn't say whether the extended-day fee is per day. Parking rates are per car per day; Park City's page gives noon or 1pm for the reservation cut-off (read Dec 5).",
       "unpriced": "Park City's pages we could read show childcare and parking rates but no lift ticket or lesson prices, so we can't sum a family-of-4 day; check live.",
       "getting_heading": "Getting there from Salt Lake City",
       "getting_there": [
@@ -2193,7 +2172,8 @@
           "label": "Park City mountain cams",
           "url": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/mountain-cams.aspx"
         }
-      }
+      },
+      "prices_read": "2026-12-19"
     },
     "vail": {
       "name": "Vail",
@@ -2341,7 +2321,8 @@
           "label": "Vail mountain cams",
           "url": "https://www.vail.com/the-mountain/mountain-conditions/mountain-cams.aspx"
         }
-      }
+      },
+      "prices_read": "2026-12-19"
     },
     "keystone": {
       "name": "Keystone",
@@ -2500,8 +2481,8 @@
       "hero_place": "Copper's East Village in December 2006: an older photo, not today's conditions.",
       "cam_page": "https://www.coppercolorado.com/the-mountain/webcams/",
       "status_page": "https://www.coppercolorado.com/the-mountain/trail-lift-info/lift-hours/",
-      "status_note": "Copper's events page lists opening day as Sunday, Nov 8, 2026. Not all lifts open at once; check its trail report for today's lifts",
-      "status_read": "2026-11-17",
+      "status_note": "Copper's home page says it is open for the 26/27 season. Not all lifts open at once; check its trail report for today's lifts",
+      "status_read": "2026-12-19",
       "cams_note": "The 6 Copper cam views our reader uses, in our own descriptive words",
       "cams": [
         {
@@ -2540,8 +2521,8 @@
       "plan": [
         {
           "label": "Season and hours",
-          "text": "Copper's events page lists opening day as Sunday, November 8, 2026. Its winter lift hours (no year shown): base lifts 9am to 4pm; other named lifts close between 2:30 and 3:30pm. No closing date posted.",
-          "source": "opening"
+          "text": "Copper says it is \"open for skiing & riding for the 26/27 season\". Its winter lift hours page (no year shown; read Nov 17): base lifts 9am to 4pm; other named lifts close between 2:30 and 3:30pm.",
+          "source": "season"
         },
         {
           "label": "Lessons",
@@ -2589,7 +2570,7 @@
           "source": "first-timers"
         },
         {
-          "label": "Play Forever Thursdays day ticket (one person, select Thursdays Jan 7 to Apr 8, online ahead only; ages not stated; read Nov 28)",
+          "label": "Play Forever Thursdays day ticket (one person, select Thursdays Jan 7 to Apr 8, online ahead only; ages not stated)",
           "value": "$99",
           "source": "tickets"
         },
@@ -2664,8 +2645,14 @@
         "cams": {
           "label": "Copper webcams",
           "url": "https://www.coppercolorado.com/the-mountain/webcams/"
+        },
+        "season": {
+          "label": "Copper home page",
+          "url": "https://www.coppercolorado.com/",
+          "read": "2026-12-19"
         }
-      }
+      },
+      "prices_read": "2026-12-19"
     },
     "telluride": {
       "name": "Telluride",
@@ -2679,10 +2666,11 @@
       "cam_page": "https://tellurideskiresort.com/webcams/",
       "status_page": "https://tellurideskiresort.com/ski/",
       "opening": {
-        "date": "2026-11-26",
-        "source": "season dates page",
-        "when": "Thu, Nov 26 (target date)",
-        "text": "Telluride's season dates page lists a targeted opening day of Nov 26, 2026 and closing day of Apr 4, 2027, subject to weather and conditions.",
+        "date": "2026-12-11",
+        "source": "ski page",
+        "read": "2026-12-19",
+        "when": "Fri, Dec 11 (target)",
+        "text": "Telluride's ski page gives Dec 11 as its target opening day.",
         "target": true
       },
       "cams_note": "The 4 Telluride cam views our reader uses, in our own descriptive words",
@@ -2713,8 +2701,8 @@
       "plan": [
         {
           "label": "Season and hours",
-          "text": "Telluride targets opening day Thursday, Nov 26, 2026 and closing Apr 4, 2027, weather permitting. Base lifts 9am to 4pm.",
-          "source": "hours"
+          "text": "Telluride's ski page gives Dec 11, 2026 as its target opening day and Apr 4, 2027 as closing. It doesn't confirm the lifts opened, so check its snow report. Base lifts 9am to 4pm.",
+          "source": "season"
         },
         {
           "label": "Lessons",
@@ -2744,21 +2732,21 @@
       ],
       "price_heading": "Lesson, nursery and camp prices",
       "price_meta": "lesson, nursery and camp prices",
-      "price_basis": "From Telluride's 2026-27 ski school page. Early season is Nov 26 to Dec 17 (no year beside it). The tables don't state a unit (we assume per child, per day; check live); Happy Hour says per day. Nursery prices are regular season. Parking is from the travel page, rates for Nov 26, 2026 to Apr 4, 2027. Read Nov 17, 2026.",
+      "price_basis": "From Telluride's 2026-27 ski school page, regular season. The tables don't state a unit (we assume per child, per day; check live). Parking is from the travel page, rates for Nov 26, 2026 to Apr 4, 2027.",
       "prices": [
         {
           "label": "Otters lesson and lift ticket, ages 3 to 4",
-          "value": "$150 early season, $420 regular season",
+          "value": "$420 regular season",
           "source": "first-timers"
         },
         {
           "label": "Bears lesson and lift ticket, ages 5 to 6",
-          "value": "$155 early season, $420 regular season",
+          "value": "$420 regular season",
           "source": "first-timers"
         },
         {
           "label": "Eagles lesson and lift ticket, ages 7 to 14",
-          "value": "$155 early season, $345 regular season",
+          "value": "$345 regular season",
           "source": "first-timers"
         },
         {
@@ -2767,23 +2755,13 @@
           "source": "first-timers"
         },
         {
-          "label": "Kids Snow Camp full day, ages 5 to 10",
-          "value": "$175 early season, $195 regular season",
-          "source": "first-timers"
-        },
-        {
-          "label": "Kids Happy Hour",
-          "value": "$45 per day",
-          "source": "first-timers"
-        },
-        {
-          "label": "Gondola Parking Garage, overnight",
-          "value": "$40 (free 3pm to 2am)",
+          "label": "Gondola Parking Garage",
+          "value": "$15 a day Mon–Thu, $25 Fri–Sun (6:30am to 3pm), free 3pm to 2am, $40 overnight",
           "source": "getting-here"
         },
         {
           "label": "Silverjack Garage, in town",
-          "value": "$2 an hour, $50 overnight",
+          "value": "$2 an hour, plus $50 overnight",
           "source": "getting-here"
         }
       ],
@@ -2829,8 +2807,14 @@
         "cams": {
           "label": "Telluride webcams",
           "url": "https://tellurideskiresort.com/webcams/"
+        },
+        "season": {
+          "label": "Telluride ski page",
+          "url": "https://tellurideskiresort.com/ski/",
+          "read": "2026-12-19"
         }
-      }
+      },
+      "prices_read": "2026-12-19"
     },
     "crested-butte": {
       "name": "Crested Butte",
@@ -2983,7 +2967,8 @@
           "label": "Crested Butte lift tickets",
           "url": "https://www.skicb.com/plan-your-trip/lift-access/tickets.aspx"
         }
-      }
+      },
+      "prices_read": "2026-12-19"
     },
     "snowbird": {
       "name": "Snowbird",
@@ -3191,7 +3176,7 @@
         "short": "Starting-at online price, 2+ weeks ahead",
         "young_label": "6 and under"
       },
-      "prices_read": "2026-12-13"
+      "prices_read": "2026-12-19"
     },
     "alta": {
       "name": "Alta",
@@ -3482,7 +3467,7 @@
       ],
       "price_heading": "Ticket, lesson, nanny and parking prices",
       "price_meta": "ticket, lesson and parking prices",
-      "price_basis": "From Jackson Hole's lift ticket, kids' lesson, Kids on Snow, parking and bus pages. The adult ticket is a starting-at price on select dates; tiers are limited and prices change with dates and demand. No youth or teen ticket price is posted. Lesson and nanny prices don't say per day; the page's price table is headed 2026-27. Parking prices and peak dates are posted for last winter (through Mar 22, 2026); this winter's may differ. No tax line on the pages.",
+      "price_basis": "From Jackson Hole's lift ticket, kids' lesson and parking pages. The adult ticket is a starting-at price on select dates; tiers are limited and prices change with dates and demand. No youth or teen ticket price is posted. Lesson and nanny prices don't say per day; the page's price table is headed 2026-27. Parking prices and peak dates are posted for last winter (through Mar 22, 2026); this winter's may differ. No tax line on the pages.",
       "prices": [
         {
           "label": "Family of 4 with 2 kids 4 and under, one full day",
@@ -3505,19 +3490,9 @@
           "source": "first-timers"
         },
         {
-          "label": "Teen ticket during Kids on Snow, Dec 11-13",
-          "value": "$50 (kids 12 and under free)",
-          "source": "kids-on-snow"
-        },
-        {
           "label": "Base, Mid and Upper Village lots, 6:30am-1pm (last winter's posted rates)",
           "value": "$35, $45 on peak dates ($10 from 1pm to 3pm)",
           "source": "parking"
-        },
-        {
-          "label": "START bus, downtown Jackson to Teton Village",
-          "value": "$3 per person, one way",
-          "source": "getting-here"
         }
       ],
       "unpriced": "Jackson Hole posts no youth or teen ticket price, so we can't sum a family of 4 with kids 5 and up; check live.",
@@ -3586,7 +3561,8 @@
           "label": "Jackson Hole webcams",
           "url": "https://www.jacksonhole.com/live-mountain-cams"
         }
-      }
+      },
+      "prices_read": "2026-12-19"
     },
     "mt-bachelor": {
       "name": "Mt Bachelor",
@@ -3630,8 +3606,8 @@
       "plan": [
         {
           "label": "Season and hours",
-          "text": "On Nov 17 the hours page gave Fri, Dec 4, 2026 as opening day, conditions permitting; that date has passed, so check Mt Bachelor's conditions report (linked at the top of this page) for today. Winter lift hours were \"coming soon\"; a full-day ticket is listed as 9am to 4pm. No closing date posted.",
-          "source": "hours"
+          "text": "Open daily, weather and conditions permitting, Mt Bachelor says. A full-day ticket is listed as 9am to 4pm. The hours page posts no closing date.",
+          "source": "season"
         },
         {
           "label": "Where to base",
@@ -3754,6 +3730,11 @@
         "cams": {
           "label": "Mt Bachelor webcams",
           "url": "https://www.mtbachelor.com/the-mountain/webcams/"
+        },
+        "season": {
+          "label": "Mt Bachelor hours",
+          "url": "https://www.mtbachelor.com/the-mountain/hours-of-operation/",
+          "read": "2026-12-19"
         }
       },
       "tickets": {
@@ -3767,7 +3748,9 @@
         "short": "Posted table price; varies by date",
         "young_label": "5 and under"
       },
-      "prices_read": "2026-12-13"
+      "prices_read": "2026-12-19",
+      "status_note": "Mt Bachelor says it is open daily, weather and conditions permitting",
+      "status_read": "2026-12-19"
     },
     "timberline": {
       "name": "Timberline",
@@ -3781,9 +3764,6 @@
       "hero_place": "Timberline's Bruno's chairlift in an earlier winter (photo date not stated): not today's conditions.",
       "cam_page": "https://timberlinelodge.com/webcams/",
       "status_page": "https://timberlinelodge.com/conditions/",
-      "status_note": "Timberline's conditions page (updated Nov 24) showed all 11 lifts “Waiting for Snow” and closed; it plans to open once there is enough snow. No opening date posted",
-      "status_read": "2026-11-25",
-      "status_not_open": true,
       "cams_note": "The 6 Timberline cam views our reader uses, by the names in our cam feed",
       "cams": [
         {
@@ -3822,8 +3802,13 @@
       "plan": [
         {
           "label": "Season and hours",
-          "text": "No opening date posted: Timberline says it opens once there is enough snow. Lift hours depend on weather and snow, and not all lifts run all hours.",
-          "source": "tickets"
+          "text": "Lift hours depend on weather and snow, and not all lifts run all hours. We can't read a lift list from its conditions page, so check it before you drive.",
+          "source": "season"
+        },
+        {
+          "label": "Night skiing",
+          "text": "Friday and Saturday nights from Christmas, plus Dec 25 to Jan 2, Jan 17 and Feb 14, through Feb 27, 2027. Buy night tickets on arrival.",
+          "source": "season"
         },
         {
           "label": "Season",
@@ -3868,6 +3853,11 @@
         {
           "label": "Full-day ticket, adult / junior 7-12 / teen 13-18",
           "value": "$161 / $101 / $149 peak; $129 adult and $112 teen off-peak",
+          "source": "tickets"
+        },
+        {
+          "label": "Night ticket, all ages, 4pm to 8pm",
+          "value": "$60",
           "source": "tickets"
         },
         {
@@ -3937,6 +3927,11 @@
         "cams": {
           "label": "Timberline webcams",
           "url": "https://timberlinelodge.com/webcams/"
+        },
+        "season": {
+          "label": "Timberline lift tickets",
+          "url": "https://timberlinelodge.com/mountain/lift-tickets/",
+          "read": "2026-12-19"
         }
       },
       "tickets": {
@@ -3946,13 +3941,13 @@
         "young": "Free",
         "young_ages": "6 and under with an adult ticket",
         "when": "Peak day (weekends from opening day to Mar 29, and holiday periods), posted table price",
-        "other": "Off-peak $129 adult; teens 13–18 $149 peak, $112 off-peak. Kids 6 and under are free with the purchase of an adult ticket. The off-peak price for ages 7–12 wasn't in our Dec 13 read.",
+        "other": "Off-peak $129 adult; teens 13–18 $149 peak, $112 off-peak. Kids 6 and under are free with the purchase of an adult ticket. The off-peak price for ages 7–12 wasn't in our Dec 19 read.",
         "short": "Peak day: weekends and holidays",
         "young_label": "6 and under",
         "basis": "peak day",
         "free_note": "with an adult ticket"
       },
-      "prices_read": "2026-12-13"
+      "prices_read": "2026-12-19"
     },
     "heavenly": {
       "name": "Heavenly",
@@ -4048,11 +4043,6 @@
           "source": "childcare"
         },
         {
-          "label": "Ski & Play, ages 3 to 4, full day",
-          "value": "$300, or $353 with rentals",
-          "source": "childcare"
-        },
-        {
           "label": "California Lodge parking, weekends, holidays and peak days before 11:30am (3 or fewer people)",
           "value": "$20",
           "source": "getting-here"
@@ -4119,7 +4109,8 @@
           "label": "Heavenly mountain cams",
           "url": "https://www.skiheavenly.com/the-mountain/mountain-conditions/mountain-cams.aspx"
         }
-      }
+      },
+      "prices_read": "2026-12-19"
     },
     "kirkwood": {
       "name": "Kirkwood",
@@ -4317,8 +4308,8 @@
       "plan": [
         {
           "label": "Season and hours",
-          "text": "Opens Fri, Nov 20, 2026. Big Springs Gondola from 8:30am; most lifts 9am to 4pm (the Backside closes about 3:30pm). No closing date posted.",
-          "source": "hours"
+          "text": "Open for the 2026/27 season, Northstar says. Hours as read Nov 17: Big Springs Gondola from 8:30am; most lifts 9am to 4pm (the Backside closes about 3:30pm). No closing date posted.",
+          "source": "season"
         },
         {
           "label": "Childcare",
@@ -4439,9 +4430,15 @@
         "tickets": {
           "label": "Northstar lift tickets",
           "url": "https://www.northstarcalifornia.com/plan-your-trip/lift-access/tickets.aspx"
+        },
+        "season": {
+          "label": "Northstar hours",
+          "url": "https://www.northstarcalifornia.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "read": "2026-12-19"
         }
       },
-      "meta_description": "Is Northstar open today? A link to its own webcams, our dated cam reads, opening day, kids' lesson ages and parking prices, from Northstar's own pages."
+      "meta_description": "Is Northstar open today? A link to its own webcams, our dated cam reads, opening day, kids' lesson ages and parking prices, from Northstar's own pages.",
+      "prices_read": "2026-12-19"
     },
     "stevens-pass": {
       "name": "Stevens Pass",
@@ -4497,8 +4494,8 @@
       "plan": [
         {
           "label": "Season and hours",
-          "text": "Dec 13 to April 11; lifts and ski school 9am to 4pm, rentals 8am to 4pm. Night skiing (3pm to 10pm) has no start date yet. Dates can change with weather.",
-          "source": "hours"
+          "text": "Dec 13 to April 11; lifts and ski school 9am to 4pm, rentals 8am to 4pm. Night skiing was set to start Dec 17. Dates can change with weather.",
+          "source": "season"
         },
         {
           "label": "Childcare",
@@ -4595,9 +4592,15 @@
         "tickets": {
           "label": "Stevens Pass lift tickets",
           "url": "https://www.stevenspass.com/plan-your-trip/lift-access/tickets.aspx"
+        },
+        "season": {
+          "label": "Stevens Pass hours",
+          "url": "https://www.stevenspass.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "read": "2026-12-19"
         }
       },
-      "meta_description": "Is Stevens Pass open today? A link to its own webcams, its lift count, season dates and hours, kids' lesson ages and parking rules, from its own pages."
+      "meta_description": "Is Stevens Pass open today? A link to its own webcams, its lift count, season dates and hours, kids' lesson ages and parking rules, from its own pages.",
+      "prices_read": "2026-12-19"
     },
     "wolf-creek": {
       "name": "Wolf Creek",
@@ -4611,7 +4614,7 @@
       "cam_page": "https://wolfcreekski.com/webcams/",
       "status_page": "https://wolfcreekski.com/wcs-snow-report/",
       "opening": null,
-      "status_note": "Wolf Creek's Nov 15 snow report: the state was closing Wolf Creek Pass (US 160) from Mon, Nov 16 and expects it to reopen for Thanksgiving. No lift schedule posted yet",
+      "status_note": "Wolf Creek's snow report says it is 100% open, 7 days a week, with all lifts running 9am to 4pm",
       "cams_note": "The 3 Wolf Creek cam views our reader uses, in our own descriptive words",
       "cams": [
         {
@@ -4635,8 +4638,8 @@
       "plan": [
         {
           "label": "Season and hours",
-          "text": "No 2026/27 schedule posted. Lifts normally run 8:30am-4pm (9am early season or in big storms); the ticket office opens 8:15am.",
-          "source": "hours"
+          "text": "Wolf Creek says it is 100% open, 7 days a week, with all lifts 9am to 4pm. US 160 is open to Pagosa Springs and South Fork. The ticket office opens 8:15am.",
+          "source": "season"
         },
         {
           "label": "Childcare",
@@ -4745,6 +4748,11 @@
           "label": "Wolf Creek events and deals",
           "url": "https://wolfcreekski.com/events-and-deals/",
           "read": "2026-12-13"
+        },
+        "season": {
+          "label": "Wolf Creek snow report",
+          "url": "https://wolfcreekski.com/wcs-snow-report/",
+          "read": "2026-12-19"
         }
       },
       "meta_description": "Is Wolf Creek open today? Our dated cam reads, the Wolf Creek Pass road closure, kids' lesson ages and adult and kid lift ticket prices, from its pages.",
@@ -4760,7 +4768,8 @@
         "now": "Peak dates (Dec 20-23 and 26-31 among them, read Nov 17): $110 adult, $57 kid.",
         "basis": "regular day"
       },
-      "prices_read": "2026-12-13"
+      "prices_read": "2026-12-19",
+      "status_read": "2026-12-19"
     },
     "deer-valley": {
       "name": "Deer Valley",
@@ -4798,8 +4807,8 @@
       "plan": [
         {
           "label": "Season and hours",
-          "text": "The home page countdown points to Sat, Dec 5, 9am Mountain time. The hours page lists no season dates and shows everything closed for the season.",
-          "source": "home"
+          "text": "In the winter season Deer Valley runs 9am to 4pm, its FAQ page says. We can't read a lift count from its site, so check its conditions page.",
+          "source": "season"
         },
         {
           "label": "Ski only",
@@ -4862,7 +4871,7 @@
         },
         {
           "label": "Learning Area ticket, all ages, one day",
-          "value": "$68 (plus sales tax; read Nov 14)",
+          "value": "$68 (plus sales tax)",
           "source": "tickets"
         }
       ],
@@ -4921,9 +4930,15 @@
         "first-timers": {
           "label": "Deer Valley kids group lessons, ages 5-6 (26/27 pricing)",
           "url": "https://www.deervalley.com/plan-your-trip/ski-school/ski-lessons-child-group-ages-5-6"
+        },
+        "season": {
+          "label": "Deer Valley FAQs",
+          "url": "https://www.deervalley.com/about-us/faqs",
+          "read": "2026-12-19"
         }
       },
-      "meta_description": "Is Deer Valley open today? Our dated cam reads, the ski-only rule, childcare from 2 months and 2026-27 childcare and kids' lesson prices, from its pages."
+      "meta_description": "Is Deer Valley open today? Our dated cam reads, the ski-only rule, childcare from 2 months and 2026-27 childcare and kids' lesson prices, from its pages.",
+      "prices_read": "2026-12-19"
     },
     "holiday-valley": {
       "name": "Holiday Valley",
@@ -5121,7 +5136,7 @@
         "kid_label": "Junior",
         "basis": "weekend"
       },
-      "prices_read": "2026-12-13"
+      "prices_read": "2026-12-19"
     }
   }
 }

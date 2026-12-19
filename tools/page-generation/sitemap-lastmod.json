@@ -150,348 +150,348 @@
       "lastmod": "2026-12-12"
     },
     "ski/okemo-conditions.html": {
-      "sha256": "e70b7c639bb07d57822529824038c34145a5553c73e1d25eb23ecda038b6b304",
+      "sha256": "03f976c4b10444190285b1fb2c8682fd89e2ca049a6fca2b01319eb80e976efe",
       "lastmod": "2026-12-19"
     },
     "ski/mount-snow-conditions.html": {
-      "sha256": "6994b3ceb5a7c992b62dd9defc9d984353e962b67bb631d993b1ad8d8e9142bc",
+      "sha256": "075f3d89c4e85a89fe67e1223c31e1d9c922ce8c2e531669600dcda2625fdecd",
       "lastmod": "2026-12-19"
     },
     "ski/hunter-mountain-conditions.html": {
-      "sha256": "b814c0189ce513dad9ed15c6589c2ff2e6acd2ac558616e2c7434e333696dc77",
+      "sha256": "c5bd4bd62aec29c87e3c8ab25230e7334b78ce33ab598cdb427c76b46e9a56e0",
       "lastmod": "2026-12-19"
     },
     "ski/windham-conditions.html": {
-      "sha256": "1b4c37e57d40459335706bff268581d38f09a29fbc783f51dcc4385a3e35ae90",
+      "sha256": "bcb836033b9d1273f4c5e81d1eff712404529507f1fe5e084c2a89f201f4edd0",
       "lastmod": "2026-12-19"
     },
     "ski/killington-conditions.html": {
-      "sha256": "d32c7139b38b2604fb497133962aef54fa8852f4d0d534e71c0027ff693f3cc1",
+      "sha256": "00eba829781c354a66c54d838ecb2386e501b8cb8d1ccb44ed1ce3d33ebe9a94",
       "lastmod": "2026-12-19"
     },
     "ski/jay-peak-conditions.html": {
-      "sha256": "8b694f156e5e17aeb1fd0cb4c6603066671ea2fc5713462e345c51022b25eae1",
+      "sha256": "3b5094f28dab58809e27dbdec4e0938f12407ba5e5f922109c677832a39e8603",
       "lastmod": "2026-12-19"
     },
     "ski/stowe-conditions.html": {
-      "sha256": "0ec7a73babdffe7619127e5b1e72877bf35c2224bdc60a90c5c2520ae13dd7a4",
+      "sha256": "52c2d6ce0e3f1730e6d1f2341dc639a6feeb1752a4cae92607371f82508bf9b9",
       "lastmod": "2026-12-19"
     },
     "ski/sugarbush-conditions.html": {
-      "sha256": "82715c36d3667c60cab959ff8297acc9d9de34f3373a7bb06e633437f4983763",
+      "sha256": "6678eb33685ae8d8e70f9a309669c812ad23aff350f36f2e827921fe163081ba",
       "lastmod": "2026-12-19"
     },
     "ski/stratton-conditions.html": {
-      "sha256": "6ddf0279a93125f9cd1256d8e12f03dcc42d37d8147ca1be9022332a29d20348",
-      "lastmod": "2026-12-17"
+      "sha256": "3d6424f26126f5db0ceee9831e7fa2049878b5285352dd0470588db4d2f79b59",
+      "lastmod": "2026-12-19"
     },
     "ski/seven-springs-conditions.html": {
-      "sha256": "fec11be866d890458793ecc7e25ae9ac8cef30ba035e928d2f62d94bf1fcc14d",
+      "sha256": "e35fb2960e024656dc120e5c363be2cedac2fae4def3d3f4cb43da411bc8b1e3",
       "lastmod": "2026-12-19"
     },
     "ski/winter-park-conditions.html": {
-      "sha256": "4bb74b366c5973e14c90df2424ed54f73d22e9a27b3177319f7d21ea751bc9a1",
+      "sha256": "89b4c01c60c88cb3a10f22f399e5674283075f4354bf33f35974d49536e57cf7",
       "lastmod": "2026-12-19"
     },
     "ski/bogus-basin-conditions.html": {
-      "sha256": "b22894c0c981b26220914aceb4ba88fae3bd1e6263a56d1f164af5dd2a0c2dda",
+      "sha256": "9f56ae396e8df81d4abd1852d6a68028ecdfd27cafedc1059b8a82cd1a7cb95f",
       "lastmod": "2026-12-19"
     },
     "ski/breckenridge-conditions.html": {
-      "sha256": "344f68059654d44d800471c7e1d5217cbf7382ea19c90bee72a1c7a20ebe5f1d",
+      "sha256": "110c60def33caf171aeb9b1c47284225e8c068f9f7f2c6d1b49a447ab42f64cf",
       "lastmod": "2026-12-19"
     },
     "ski/park-city-conditions.html": {
-      "sha256": "a393819b9b279ed6aa4096c47135541172603e4b3cac83763a51a1d0b0c86bdc",
+      "sha256": "c4044169942d7c81dcf9cda3db470fb9ae9fe11284c62a00d8e8b2a9fc87ed51",
       "lastmod": "2026-12-19"
     },
     "ski/vail-conditions.html": {
-      "sha256": "8e44594ee217c8062071f983259f66626a9860716d765fa2856b919cbf753afa",
+      "sha256": "c4630f0581e843f1073698487ad73e270755ccf72086fb6e64c487bf576cab62",
       "lastmod": "2026-12-19"
     },
     "ski/keystone-conditions.html": {
-      "sha256": "8c24cc753915f9219a541e3ae9778475ccf4c02873eb2fd57b242ce739cafcea",
+      "sha256": "f27d29b10c064386bd845b733225c9a1f8da32a6cc5741908720d5c472989e89",
       "lastmod": "2026-12-19"
     },
     "ski/copper-mountain-conditions.html": {
-      "sha256": "effb15cb38eb1a31f9d2135f61c869928b3d7c148f57336a7ceb27077d727ec3",
+      "sha256": "0f2bc5046cf6a60f50afc713bdf06a0d10ad362dc4acb4b154d743fa8560368e",
       "lastmod": "2026-12-19"
     },
     "ski/telluride-conditions.html": {
-      "sha256": "237ab2c539f9160b576d8570f02267866cdbf2d620ac70a0ceb0ff9c5bf4a18c",
+      "sha256": "d89e9f46f61563dda8e5bf5e74b70984eb548b186241056983a90f44d982937a",
       "lastmod": "2026-12-19"
     },
     "ski/crested-butte-conditions.html": {
-      "sha256": "b720fc5e76122bf3592f2b4e4bef2476b7a2fdd66b0086d97e3a983f22f7fa36",
+      "sha256": "ea499eeb9be97c57ee3849209988a85015e8ee30e1db78600091da6377b3a886",
       "lastmod": "2026-12-19"
     },
     "ski/snowbird-conditions.html": {
-      "sha256": "d0c3159a39a9d5044b4f66a6520cc2fcb34f2036e14f0d9f91613aaf46b3511c",
+      "sha256": "0f54222aeb7a9475c8f3e0ac662ee85c71117d1634442ab066acb3e2e51cd299",
       "lastmod": "2026-12-19"
     },
     "ski/alta-conditions.html": {
-      "sha256": "d384b6692ac4c6e13dbac152d427990813d11edf6e2a3941d1ba5267fb419eee",
+      "sha256": "8847f04efc030c86ebedaa4fab6b0f4936926936bc5c45b6211a2ba95678e394",
       "lastmod": "2026-12-19"
     },
     "ski/jackson-hole-conditions.html": {
-      "sha256": "b30f3115fdb9e2c0840ebbae6faea298e7a777a2bdf798c0040cefb7d32e8f1a",
+      "sha256": "72b5a09b52071beba76aba457d398e3077a02260366269ef84d34861f579e638",
       "lastmod": "2026-12-19"
     },
     "ski/mt-bachelor-conditions.html": {
-      "sha256": "7462245412ca73f883047b7cb327772f43cd9580d5896f2c95faf43966e42d3b",
+      "sha256": "9f51c0d3298e08f18f8117cde192ff14e499847ba52b6593481418541d6c8424",
       "lastmod": "2026-12-19"
     },
     "ski/timberline-conditions.html": {
-      "sha256": "1210ddb6ed450e7854daa0f0ce452f9998d70148d754edbc80f0f310ce07acd2",
+      "sha256": "669d21565c4f3a97e34a0e2e3531068b09a2671f1f81368612eef07899727ae8",
       "lastmod": "2026-12-19"
     },
     "ski/heavenly-conditions.html": {
-      "sha256": "f57c2119f8a24b7ed8c8c26cd553af172444a7c8092069862bf1c0632bfac3ca",
+      "sha256": "587086809eebfdb79d9e16868e7f96d2aec3d1a95a431e3176a1f2c59c65bd24",
       "lastmod": "2026-12-19"
     },
     "ski/kirkwood-conditions.html": {
-      "sha256": "2aab70f89126d1f3f38b36f0fc8e742ee1b6d5e67e9cbaa5b7dbf4664efa8497",
+      "sha256": "ce7eb2c52fe8f1c0e9e6095b523f56dd73d1e05ca866780677578f00b503fd5c",
       "lastmod": "2026-12-19"
     },
     "ski/northstar-conditions.html": {
-      "sha256": "cfaaae0239adcbd8984eaa9f9d8145e0e9b956b3977746b8acd883bae3370e3d",
+      "sha256": "b73bc442934765bb888cdd83ab3ca19eca896d963f466d3f17eae16a4e0882d9",
       "lastmod": "2026-12-19"
     },
     "ski/stevens-pass-conditions.html": {
-      "sha256": "4e9b57dd4d52597bfe8736588d0125f3096ee023ba89e0f7c399f3c2a73c1290",
+      "sha256": "44d22b8f8ca96f82d66209e9902e026e05c8b67398e9656254aa874d38e5dd49",
       "lastmod": "2026-12-19"
     },
     "ski/wolf-creek-conditions.html": {
-      "sha256": "e7639e75de88f260daa5a30d2d7df37a3f72b488759dbcb78cf923a1484b2799",
+      "sha256": "47849c5087ff4a76e93b9e63763eadb0d827ff3d25f0f7a2775ba943400810cc",
       "lastmod": "2026-12-19"
     },
     "ski/deer-valley-conditions.html": {
-      "sha256": "55d96aeddc85e2712db42a76cdd18b5065948425c4e25b5217f4da7471f4f252",
+      "sha256": "31a928f82b347631f26bb5f5ebcfa054c03c0007bc72478efb89d24cdc53cee4",
       "lastmod": "2026-12-19"
     },
     "ski/holiday-valley-conditions.html": {
-      "sha256": "41a97e8f32121b0232be44752f7b7dca90e6c68dca22eaf04f62be6785f7673a",
+      "sha256": "d6d134549dd86caa616aecbb631e021541b93605c0e902048f0531f3a15c9fe9",
       "lastmod": "2026-12-19"
     },
     "ski/afton-alps-conditions.html": {
-      "sha256": "d9819a9bb22ca391a3b9a9fb9f98b54172268c95796f6edc98112081844aee85",
+      "sha256": "70c68a867b44b302db0bbbd51cfd5f1df1bc8b98b45779e30889709e9be8db52",
       "lastmod": "2026-12-19"
     },
     "ski/arapahoe-basin-conditions.html": {
-      "sha256": "59328daf36c76aa4e750e59d1f95746fd548e4d664dc993c8c6df4d48e674a5c",
+      "sha256": "5ea8dcac448ca0b564cd83a03e5d1f01fe50c72bb0fcc6c54993640e195f7216",
       "lastmod": "2026-12-19"
     },
     "ski/bear-creek-conditions.html": {
-      "sha256": "641711f163020c56540d16da0b6e4baab4453a0f71c743efdcfc99d920dfd457",
+      "sha256": "045052616b24d1013906e630533aa399decf5e579eb435d7b2a5534d88c3d358",
       "lastmod": "2026-12-19"
     },
     "ski/bear-valley-conditions.html": {
-      "sha256": "6ea65d91e99c54d59a467be75033c4f0344fa2a4334951b7b00a9e969e262d56",
+      "sha256": "74c6a4281987a6e5c6157635bf2924cfc08d98ecfe89efdace28e22b183b0df0",
       "lastmod": "2026-12-19"
     },
     "ski/beaver-creek-conditions.html": {
-      "sha256": "301d60606cf51825f2daf5703dd555f68eddab88e0b41538a74e2ebf8beba412",
+      "sha256": "f462130d28d2067b9b5e6ec52458103269f85953aea9ac9be5092d9d1d0f4b27",
       "lastmod": "2026-12-19"
     },
     "ski/beech-mountain-conditions.html": {
-      "sha256": "d7b5632f5629660764e3860b31e2bfb79921a42607c3d5a59dec68e87dcad51e",
-      "lastmod": "2026-12-13"
+      "sha256": "1546531eec770678afdf60e222cad992024cf91178fdbdbdf9621674e05602e6",
+      "lastmod": "2026-12-19"
     },
     "ski/boreal-conditions.html": {
-      "sha256": "2e5a06c42d07e143882cb9196846b66e82f5201c18601401a5afd0e603ad3ac9",
+      "sha256": "f188c8045b72d43099dfd39fa50586486007dfb5bb3263029e221dbeaf1bf60d",
       "lastmod": "2026-12-19"
     },
     "ski/boston-mills-brandywine-conditions.html": {
-      "sha256": "4af3f1561c2b1ea875e9f7b261553facf47562135900a5bc3319a677482b5e2a",
+      "sha256": "d81881bfa492d16ff5af38ec41ccc5d9d9ce61fba08c69cf1e4ab2a1df3716b6",
       "lastmod": "2026-12-19"
     },
     "ski/brian-head-conditions.html": {
-      "sha256": "61c7a02ebc2a1b070f515e5a8e287d82ddde31107129a8196da45e7508778800",
+      "sha256": "b16d66d5fff34c74d431cab61bed86a93d45452877f056d25e8a6d78a81d02bd",
       "lastmod": "2026-12-19"
     },
     "ski/bridger-bowl-conditions.html": {
-      "sha256": "2723bffc8c448ad669515a37ab5eda037eff31b5024b86dab982ada6a84abbad",
+      "sha256": "4934320cace732f8e63922ff6147544b337c15fc8ec662d9323d55a86db9cc9d",
       "lastmod": "2026-12-19"
     },
     "ski/bromley-conditions.html": {
-      "sha256": "2ce80a8df6b24e7a17a3c0c7de983e86d9e3b4910be80c964fd0577482437f66",
+      "sha256": "2dfc365f318781beb1e344314dd1aaa8eea14a1a4af7dc8d702e045abad12971",
       "lastmod": "2026-12-19"
     },
     "ski/buck-hill-conditions.html": {
-      "sha256": "6ebd33052a7ceca85ac412218a7449ed3ef996dae99e4e245d35be2c1852a527",
-      "lastmod": "2026-12-13"
+      "sha256": "3b79c93029b872b9db028bf137f69054b805507884f135b2f9fe781dc8c83a6e",
+      "lastmod": "2026-12-19"
     },
     "ski/caberfae-peaks-conditions.html": {
-      "sha256": "e404e3241b09b2b46778604efde3b8192a3983ae3ed6e3693234bfd8c5406829",
+      "sha256": "b1a497de84691570dadb680493d0e428af4e4b25da3aadbf582c255c4874a92f",
       "lastmod": "2026-12-19"
     },
     "ski/canaan-valley-conditions.html": {
-      "sha256": "146bee0c13e2cdc50865d56ea938810451c8a09b3e0926100f56ffd268c7623d",
-      "lastmod": "2026-12-13"
+      "sha256": "4211cb372c917b9b08e35e0768bc3113b9a8dfd1bde5e968564c71eebc97f4fe",
+      "lastmod": "2026-12-19"
     },
     "ski/crotched-mountain-conditions.html": {
-      "sha256": "9e5c0916805a0702c4944b2f64021f407e6696a2d9909cc5715b9c5f71dfb965",
+      "sha256": "905f67c7f6fb36237661e449a02125f960b5fb5f730167ba3bf3f1bc583b3577",
       "lastmod": "2026-12-19"
     },
     "ski/crystal-mountain-conditions.html": {
-      "sha256": "803176043434fd478f0bfb1ab3264312ed0715d68b2af6d580fa7093045a9164",
+      "sha256": "37553dba1f68fe5e7387612e4a54c4e69979a79dbab632d557588f220781db27",
       "lastmod": "2026-12-19"
     },
     "ski/diamond-peak-conditions.html": {
-      "sha256": "8f665faaa2720dcb36cad6aa78da9aa9b7f8cc9fed9de2cb22dc8111bb29a8ba",
+      "sha256": "dde491964250f347d1bb92e65a2fa90bd8f8ae6e990a2b113ccbca3fef8640e8",
       "lastmod": "2026-12-19"
     },
     "ski/dodge-ridge-conditions.html": {
-      "sha256": "f57a1d78d2b272ad9b3ff67d774a6958c7efb109cbf0dade26213b24b85266e3",
+      "sha256": "3840d2f66c1a23b817498dd21445ad6124f933456965f3cd0a3714af84d90de7",
       "lastmod": "2026-12-19"
     },
     "ski/donner-ski-ranch-conditions.html": {
-      "sha256": "6e7e3229df840e70e23a1e69afc75e2fc246c5f0b2c09aeed3d237aa60a9ee86",
+      "sha256": "03602992c0bca2628163881a5e361a698b1535bf77352c39648a8cdcf6d39250",
       "lastmod": "2026-12-19"
     },
     "ski/granby-ranch-conditions.html": {
-      "sha256": "7d7397f05309d1f7d3da7b8d7d84f1646a140e67d550941f82cdc047a96d45cf",
+      "sha256": "8db18d65769b095a6576da4a726875c55aa4aa0525c87cbd284b33a58408f2dc",
       "lastmod": "2026-12-19"
     },
     "ski/grand-targhee-conditions.html": {
-      "sha256": "6e2c3507107804ca3e4a2c0cd6b859f4d084dccf6822b00acfd8d95eff2fa1e1",
+      "sha256": "83dc7b8792b3acf9bb32336458366fa15a1b9f4b365d690d5d68268cbd7bb857",
       "lastmod": "2026-12-19"
     },
     "ski/great-divide-conditions.html": {
-      "sha256": "a28b8f550509ff6cbb573cf99629b1de9ce6a54437f68b1216b99090a0f77f9d",
+      "sha256": "ba32046a6d42460e2dd1fd78336c9785e01ee99238fb5c5db38006d0b9fa1212",
       "lastmod": "2026-12-19"
     },
     "ski/greek-peak-conditions.html": {
-      "sha256": "f28e504220f8c9722e56fa9cb4098451276efec5c3ed8d079ec7e8c057d26589",
+      "sha256": "37317043676d0f709bdd4a582db6857f7311ea4c822c4a9fc1b56e8e85ae0a90",
       "lastmod": "2026-12-19"
     },
     "ski/hidden-valley-pa-conditions.html": {
-      "sha256": "2f1d9722ea36d8a7ecf527131258d47d66f720d7825fe5d320dde92311d96972",
+      "sha256": "d6364a86a05c0d3d5d58712811cc222418c7f0dc04df4320323dbc2b798b2b25",
       "lastmod": "2026-12-19"
     },
     "ski/jack-frost-big-boulder-conditions.html": {
-      "sha256": "4226d282ed624920af20aee325df92d615ce5c6081df3b147fbebf51ed0a958b",
+      "sha256": "2283f35cd3d1f84c866657604da43094483447c2e7ad7c6dfb4c436a42499945",
       "lastmod": "2026-12-19"
     },
     "ski/liberty-conditions.html": {
-      "sha256": "dd97ab3ed98decc5cf6572901f0127fd933931d22c9e35969844f75019d60ad5",
+      "sha256": "8e5e399a494117063269aec72758fccfb865747f4d0fd796580d5b05f461031f",
       "lastmod": "2026-12-19"
     },
     "ski/lutsen-mountains-conditions.html": {
-      "sha256": "65ff6f0e4df4ea839d54b0b2430e479416fc6e78c8abe7abeabc2fde1be27101",
+      "sha256": "9271fb18cb39cbe14581b6834bf67d0e1fcd63cad4cd2c5b7baff607b8730075",
       "lastmod": "2026-12-19"
     },
     "ski/mad-river-mountain-conditions.html": {
-      "sha256": "0778ec6cfd71f43e94b655d8a879ac24fdfe1507bc7917350b034e8ffcd1efd4",
+      "sha256": "d696e7cabdef6d8755d28ccc7932b5711434dc58b607f821d41b84a9dcd88683",
       "lastmod": "2026-12-19"
     },
     "ski/massanutten-conditions.html": {
-      "sha256": "88309f67d13d47ae782a49ac2514a03d211983928c2846d10699b9c019064b41",
+      "sha256": "c9fab3953f7b55a2ecc5b1854a13bb50f7e91793857ebd30ffdfd3a06129d704",
       "lastmod": "2026-12-19"
     },
     "ski/monarch-conditions.html": {
-      "sha256": "e5a67a357768e7e40291daf1f212e8974da9aa5c1d3dce01a44474697b0570d4",
+      "sha256": "eba5e9887372bbef820e0dbbac583567e85ada7b5903beb7cd34decb69b58cb1",
       "lastmod": "2026-12-19"
     },
     "ski/mount-sunapee-conditions.html": {
-      "sha256": "43c571c6b52f25ad2de171d0dc9036f059f2c9cd615a0155b83a5a2c083c8937",
+      "sha256": "66ab34578e3397992df4dacd1481fee8bb9ff9fd347a9c8911c7b20a05c381ff",
       "lastmod": "2026-12-19"
     },
     "ski/mt-ashland-conditions.html": {
-      "sha256": "582106b951ec57eac5b38b798b50c077fd859276d4e3ca131b94d7fa5408bed5",
+      "sha256": "8d76d561fb5f9bfdea1a61363f9dfd156ccbdb8f03b2f1e52dfb56de0b20e702",
       "lastmod": "2026-12-19"
     },
     "ski/mt-brighton-conditions.html": {
-      "sha256": "7d1a6a49ef6fe59b0335ebe30ec3395e82f3f6d931b1005f5d6dbba074b938cc",
+      "sha256": "6abda5d5ec06c6d5c21b54c306944b5190b32f772d22227cf7ba66f6bec4c3b3",
       "lastmod": "2026-12-19"
     },
     "ski/powder-mountain-conditions.html": {
-      "sha256": "e837cb296b0078db59dad968f065c473bb2f242f0609ff79c81a517776c15e7f",
+      "sha256": "aef1ff22233e47eac834bb82f1d52c9fd0ccc4fc2cbf5443a4b813d2bdde87f4",
       "lastmod": "2026-12-19"
     },
     "ski/powderhorn-conditions.html": {
-      "sha256": "026f8a5df20320382e3e359a438257edfa227140c67a342e7165e4932ce143d9",
+      "sha256": "81d791e48c34b066444f482883772c473e964067216fac44d88f669902595ba9",
       "lastmod": "2026-12-19"
     },
     "ski/schweitzer-conditions.html": {
-      "sha256": "a72ae7378622bcb7bf0c7c231e58da9ee2552d6c7a61a53b4796a64f7b4516e0",
+      "sha256": "83148f2b8faef21ad0526e984fe12689febe941e445cccead0880c0805534647",
       "lastmod": "2026-12-19"
     },
     "ski/sierra-at-tahoe-conditions.html": {
-      "sha256": "d119a0177359e5c24be63c94792df2522fbdaf00cf83245ea352ea571d91ba5a",
+      "sha256": "8d8bf5ad81360bbe52306a3656ff8d6465cb11258d964dcbfc798d16cb45c671",
       "lastmod": "2026-12-19"
     },
     "ski/sipapu-conditions.html": {
-      "sha256": "33396a346ad5cbf5e61c2b83fac59c531c58adb55d6654621fba9b0e88061c7f",
+      "sha256": "7137baf7c71ef9597ae8db616769d190d63b24beb7758fc0008c95773e97a69a",
       "lastmod": "2026-12-19"
     },
     "ski/ski-santa-fe-conditions.html": {
-      "sha256": "d4013f7cdc864d3cea86cc596142fd4da76cf2be93cde05ba45d51680d7e64c9",
+      "sha256": "1a1897dc9197d3ab7597d18290f5b276f10a268f5586468f1f0999335fa3c562",
       "lastmod": "2026-12-19"
     },
     "ski/snow-trails-conditions.html": {
-      "sha256": "e7f6efee00299acc66545b3a637f6416d12daf11176a8212a29ca5d3ee3ad8ec",
+      "sha256": "159a5503151d431d7e57a39a4f18422a5c86a174845b3b8686cecd3921f31b50",
       "lastmod": "2026-12-19"
     },
     "ski/snowbasin-conditions.html": {
-      "sha256": "22427a7fefc9d57a04792aa12ed8ada43b55ad7fabee9f0b753ad7d074816090",
+      "sha256": "174b89fe9e0ca08620c7de3c2cc04b1b90cc4dfd111e4ed5a3a5315fca26be64",
       "lastmod": "2026-12-19"
     },
     "ski/solitude-conditions.html": {
-      "sha256": "015c276a4d3016e6a78c1009e5a4dbdc3ed6d1f742a0b45b420cd3cb2a47f119",
+      "sha256": "5967f90126f163733e51d5ea42aa0ce29838229d26eb5e556b53034ccdd31181",
       "lastmod": "2026-12-19"
     },
     "ski/spirit-mountain-conditions.html": {
-      "sha256": "d1392c496557792a7791e9ec2328637cf23c6f1e4cbf40cd8bfbef1543eb8923",
+      "sha256": "34a237a1f0fa5acdc70d5156ac71bbdc4c2f1cbb2807dfba0f1bcb10ee69b1f2",
       "lastmod": "2026-12-19"
     },
     "ski/summit-at-snoqualmie-conditions.html": {
-      "sha256": "d8e0d2c2f84ddaf383d20d7990a5ec4772fac1570ccdcf7bb8607c1ce8c222cf",
-      "lastmod": "2026-12-13"
+      "sha256": "d436c0ad2d49717288a0347aafb1e937ee3bb0fafc9da69607cf49a0626fd9e1",
+      "lastmod": "2026-12-19"
     },
     "ski/tamarack-conditions.html": {
-      "sha256": "699ba37f1f063a37c845390ed1dbc6d02300ee65a1cf28f5f9f117b2cd9a029a",
+      "sha256": "d697a5e40344d78fe0301bbe2c2acdb78c73bae1b12b11185fdca6670ad4f604",
       "lastmod": "2026-12-19"
     },
     "ski/taos-ski-valley-conditions.html": {
-      "sha256": "aa2b23d72ece9b64e5ac484f2a70fc2c1c594283376c0798147180d784ca2ee5",
+      "sha256": "96ce19f57c51b2fbd94245dc06619a994a2118de3290be3c05b93ef9a6a916ad",
       "lastmod": "2026-12-19"
     },
     "ski/terry-peak-conditions.html": {
-      "sha256": "94f27f9f580e1db219ddbe6bd5d86689a9e52cc45d47844a3bc44ba9448b3665",
+      "sha256": "1f4e8c3f50fd8e5ef36a4f68f50d3ff889aaeb5e915559a1f9856eb56897a34a",
       "lastmod": "2026-12-19"
     },
     "ski/white-pass-conditions.html": {
-      "sha256": "0ed9cba5775395aa2b3a669978ed7ebdc0f78c9a3b38af225722df22bbcdc7b7",
+      "sha256": "b6b2f0abdbd3fcb49f0b8b210a40d3cf1bff75fae155896c32d3146f16e4c029",
       "lastmod": "2026-12-19"
     },
     "ski/whitefish-mountain-conditions.html": {
-      "sha256": "230edf78c85b8c5dd47035d037af06dc3325902725dc30af56819186e06a458a",
+      "sha256": "f408d009f6e3a3ab09f90946747e2c2a5ff4b0ad171beb1b698813c29a5c8005",
       "lastmod": "2026-12-19"
     },
     "ski/wildcat-conditions.html": {
-      "sha256": "cb51ab780fe600d30c4b07af30cb00a6f4703292e1d0a3f73aed74179b97251f",
+      "sha256": "b742febda30f1ac4d6cb65cea9f9392cfceae85c1386e3719e42f04aefc4f8f7",
       "lastmod": "2026-12-19"
     },
     "ski/wilmot-conditions.html": {
-      "sha256": "3b10748b1b66d87280b89961a553c22eee9e3c12a74090770966bbd7b434d085",
+      "sha256": "dcaf997602f95bca9f3d6e64ccd60858d1fa9433c6f7790e910c503c41e02f39",
       "lastmod": "2026-12-19"
     },
     "ski/wintergreen-conditions.html": {
-      "sha256": "1231e1e22b22ac8a6135a8a51314127f2b6c534c6bd915c10e07e6748dc32403",
+      "sha256": "a0f22afa7d3fb4d453bca2f5b672fe28cdfe73920664a6d682a984a3e2a37228",
       "lastmod": "2026-12-19"
     },
     "ski/winterplace-conditions.html": {
-      "sha256": "80d40bd70c72feb2f110b25e161d8db7df3bcaf52b92e3f7fd1903b9a9210bac",
+      "sha256": "a4438e40030e70eb75102eb6376d47b9dfdf8e4b30a07530f8781dcb4b7e8d87",
       "lastmod": "2026-12-19"
     },
     "ski/wisp-conditions.html": {
-      "sha256": "9f1ae6b992887a3846124fbf60b78b6e40082e5c5a96c1d7e2e50125ec864789",
+      "sha256": "adcd11c775dbf23cc42a4a4cff4a9b2b0b032401af411c7928951cce26a43cde",
       "lastmod": "2026-12-19"
     },
     "ski/index.html": {
-      "sha256": "08759cfc0a2b019eea27f17d63a4cc0fda8f7bb435c35695b86adb4f4232c1fb",
-      "lastmod": "2026-12-17"
+      "sha256": "2ccb792fbacdbfbd23a53dfeab17ae399d3f941c412314e9fa9e236c11fe3fbd",
+      "lastmod": "2026-12-19"
     },
     "holidays/holiday-hotel-prices-family-of-4.html": {
       "sha256": "90c49c858e09959a28b2fb133654b560689bb86269cc0b8e62322c6564a0cc9a",

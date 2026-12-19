@@ -7,6 +7,8 @@ process.env.NO_RESORT_RESEARCH = "1";
 
 const visible = (html) => html.replace(/<head>[\s\S]*?<\/head>/, "").replace(/<[^>]+>/g, " ");
 const okemo = () => resortData().resorts.okemo;
+/** The first day a record's dollar figures must be gone: 31 days after its own price read (weekly re-reads move it). */
+const dayPricesHide = (slug) => { const r = resortData().resorts[slug]; return new Date(Date.parse(`${r.prices_read ?? r.observed_on}T00:00:00Z`) + 31 * 864e5).toISOString().slice(0, 10); };
 const now = new Date("2026-12-19T15:37:00Z");
 const feed = (over = {}) => ({ resorts: { okemo: { publish: true, name: "Okemo", status: "Looks good", line: "Fresh snow on the summit cam", read_at: "2026-12-19T15:10:00Z", cams_used: 4, cams_total: 4,
   fields: { fresh_snow: { value: "light", conf: 0.8 }, visibility: { value: "low", conf: 0.5 }, base_busyness: { value: "busy", conf: 0.9 } }, stake_inches: 4.5,
@@ -74,8 +76,9 @@ test("reads go stale after 90 minutes and hide after 6 hours", () => {
 test("childcare prices hide 30 days after the read", () => {
   const r = okemo();
   assert.match(visible(resortPage("okemo", resortData(), r.observed_on)), /\$210 a full day/);
-  const stale = new Date(Date.parse(`${r.observed_on}T00:00:00Z`) + 31 * 864e5).toISOString().slice(0, 10);
-  assert.doesNotMatch(visible(resortPage("okemo", resortData(), stale)), /\$\d/);
+  assert.match(visible(resortPage("okemo", resortData(), "2027-01-18")), /\$210 a full day/, "a Dec 19 re-read shows for 30 days");
+  assert.equal(dayPricesHide("okemo"), "2027-01-19");
+  assert.doesNotMatch(visible(resortPage("okemo", resortData(), dayPricesHide("okemo"))), /\$\d/);
 });
 
 test("validation rejects a price in a field that never hides", () => {
@@ -97,7 +100,7 @@ test("Mount Snow: no opening date claimed, childcare prices dated, five cams nam
   assert.doesNotMatch(html, /Not open yet|Opens /);
   assert.match(html, /\$199 a full day/);
   assert.match(html, /Snow Stake, Mount Snow Summit, Mount Snow Somerset, Carinthia Cam, Mount Snow Main Base Area/);
-  assert.doesNotMatch(visible(resortPage("mount-snow", resortData(), "2026-12-15")), /\$\d/);
+  assert.doesNotMatch(visible(resortPage("mount-snow", resortData(), dayPricesHide("mount-snow"))), /\$\d/);
 });
 
 // The hand-typed status_read path, without the daily code reads (resort-status.json), which supersede it
@@ -157,12 +160,12 @@ test("Windham: public tickets, under-7 and tubing prices dated, posted opening d
   assert.doesNotMatch(html, /too old to show/);
   // Snow report updated Dec 18, 11:02 p.m.: "We will be opening tomorrow, December 19, 2026" (was tentative until then).
   assert.match(html, /Not open yet\s+Opens Sat, Dec 19, 8 a\.m\. to 4 p\.m\.: Wooly Bear for beginners, F lift for advanced only/);
-  assert.match(html, /Kids&#39; ticket and tubing prices on Windham Mountain's pages, read Nov 15/);
+  assert.match(html, /Kids&#39; ticket and tubing prices on Windham Mountain's pages, read Dec 19/);
   assert.match(html, /\$45 a ticket/);
   assert.match(html, /\$55 a ticket \(one rider\) for a 2-hour session/);
   assert.match(html, /open to the public/);
   assert.match(html, /Base Area, West Peak Summit/);
-  assert.doesNotMatch(visible(resortPage("windham", resortData(), "2026-12-16")), /\$\d/);
+  assert.doesNotMatch(visible(resortPage("windham", resortData(), dayPricesHide("windham"))), /\$\d/);
 });
 
 test("feed wiring: feed keys and cam names map to our resorts (hunter-mountain reads the feed's hunter entry)", async () => {
@@ -182,7 +185,10 @@ test("feed wiring: feed keys and cam names map to our resorts (hunter-mountain r
   const w = visible(dw.table);
   assert.match(w, /West Peak Summit\s[^]*?No read\s/);
   assert.doesNotMatch(w, /lift closed/, "never-list words in no_read are dropped");
-  assert.match(visible(drawnRead("hunter-mountain", data, "2026-11-25", { resorts: { hunter: { ...f.resorts.hunter, read_at: "2026-11-25T15:10:00Z" } } }, new Date("2026-11-25T15:30:00Z")).card), /Not open when we checked Nov\s25\s*Hunter&#39;s hours page says lifts are closed/, "the resort's own dated status leads the card");
+  // Hunter's hand "not open" note is gone (lifts turning since December); a synthetic dated note still leads the card.
+  assert.equal(data.resorts["hunter-mountain"].status_not_open, undefined);
+  const closed = { ...data, resorts: { ...data.resorts, "hunter-mountain": { ...data.resorts["hunter-mountain"], status_not_open: true, status_read: "2026-11-25", status_note: "Hunter's hours page says lifts are closed" } } };
+  assert.match(visible(drawnRead("hunter-mountain", closed, "2026-11-25", { resorts: { hunter: { ...f.resorts.hunter, read_at: "2026-11-25T15:10:00Z" } } }, new Date("2026-11-25T15:30:00Z")).card), /Not open when we checked Nov\s25\s*Hunter&#39;s hours page says lifts are closed/, "the resort's own dated status leads the card");
   assert.doesNotMatch(visible(drawnRead("hunter-mountain", data, "2026-11-22", f, now).card), /lifts? open on/, "no lift-count chip without a status-page count");
   // With no opening date and no code read yet, the dated status note leads (synthetic Nov 25 record: no live read then).
   const noOpen = { ...data, resorts: { ...data.resorts, windham: { ...data.resorts.windham, opening: undefined, status_read: "2026-11-25" } } };
@@ -278,11 +284,14 @@ test("page script: fetches the feed once on open (no cookies, no referrer), draw
 test("Killington: opening day lead, kids 6 and under free, tubing prices dated, priced lines hide after 30 days", () => {
   const html = visible(resortPage("killington", resortData(), "2026-11-16"));
   assert.match(html, /Opens Wed, Nov 18 \(passholders Tue, Nov 17\)/);
-  assert.match(html, /\$25 \(peak dates \$29/);
-  assert.match(html, /about \$117 with 6% tax \(our sum\)/);
+  assert.match(html, /\$25 regular dates, \$29 peak dates/);
+  assert.match(html, /\$30 regular dates, \$34 peak dates/);
+  assert.doesNotMatch(html, /our sum|same day \$/, "figures the Dec 19 read no longer shows are gone");
+  assert.match(html, /tubing park is now set to open Mon, Dec 28, conditions permitting/);
+  assert.match(visible(resortPage("killington", resortData(), "2026-12-29")), /was set to open Mon, Dec 28, conditions permitting \(read Dec 19\)/);
   assert.match(html, /Ages 4 to 6|ages 4 to 6/);
   assert.doesNotMatch(visible(resortPage("killington", resortData(), "2026-11-19")), /Not open yet/);
-  assert.doesNotMatch(visible(resortPage("killington", resortData(), "2026-12-17")), /\$\d/);
+  assert.doesNotMatch(visible(resortPage("killington", resortData(), dayPricesHide("killington"))), /\$\d/);
 });
 
 test("Jay Peak: public opening Nov 28 with a passholder day, family-of-4 ticket sum, opening source named, prices hide after 30 days", () => {
@@ -304,19 +313,21 @@ test("Jay Peak: public opening Nov 28 with a passholder day, family-of-4 ticket 
   assert.match(closed, /Not open to the public today\s*Opens to everyone Sat, Nov 28/);
   assert.doesNotMatch(closed, /Open to passholders today|No lifts open/, "a 0-lift read on the passholder day adds no count line");
   assert.match(visible(resortPage("jay-peak", data, "2026-11-16")), /One-day lift ticket, per person[\s\S]*\$125[\s\S]*\$102[\s\S]*\$50/);
-  // Prices re-read Dec 13 carry that date and hide 30 days after it, not after the Nov 16 record date.
-  assert.match(visible(resortPage("jay-peak", data, "2027-01-12")), /\$125[\s\S]*\$102[\s\S]*Read\s*Dec\s13/);
-  assert.doesNotMatch(visible(resortPage("jay-peak", data, "2027-01-13")), /\$\d/);
+  // Prices re-read Dec 19 carry that date and hide 30 days after it, not after the Nov 16 record date.
+  assert.match(visible(resortPage("jay-peak", data, "2027-01-18")), /\$125[\s\S]*\$102[\s\S]*Read\s*Dec\s19/);
+  assert.doesNotMatch(visible(resortPage("jay-peak", data, "2027-01-19")), /\$\d/);
+  assert.doesNotMatch(visible(resortPage("jay-peak", data, "2026-12-19")), /Early-season tickets/, "the early-season price ended");
 });
 
 test("Stowe: no posted opening date, so no open/closed chip; childcare and parking priced, no invented ticket prices or NYC drive time", () => {
   const data = resortData();
   const page = visible(resortPage("stowe", data, "2026-11-16"));
   assert.doesNotMatch(page, /Not open yet|Opening day/);
-  assert.match(page, /opening dates are still to be determined/);
+  assert.doesNotMatch(page, /still to be determined/, "lifts are turning; the old no-date line is gone");
+  assert.match(page, /holidays from Dec 26/);
   assert.match(page, /\$270 to \$285 a day/);
   assert.match(page, /posts no drive time from New York City/);
-  assert.doesNotMatch(visible(resortPage("stowe", data, "2026-12-17")), /\$\d/);
+  assert.doesNotMatch(visible(resortPage("stowe", data, dayPricesHide("stowe"))), /\$\d/);
 });
 
 test("Sugarbush: Lincoln Peak opening Nov 21 conditions permitting; ticket deals priced, no kids' prices or family-of-4 sum invented", () => {
@@ -324,10 +335,11 @@ test("Sugarbush: Lincoln Peak opening Nov 21 conditions permitting; ticket deals
   const page = visible(resortPage("sugarbush", data, "2026-11-17"));
   assert.match(page, /Not open yet/);
   assert.match(page, /conditions permitting/);
-  assert.match(page, /\$479 midweek/);
+  assert.match(page, /from \$133/);
+  assert.doesNotMatch(page, /Quad Pack|\$479|\$99 each/, "offers whose pages are gone (404) are not shown");
   assert.match(page, /no kids.{0,6} ticket, lesson or childcare prices/i);
   assert.match(page, /posts no drive time from New York City/);
-  assert.doesNotMatch(visible(resortPage("sugarbush", data, "2026-12-17")), /\$\d/);
+  assert.doesNotMatch(visible(resortPage("sugarbush", data, dayPricesHide("sugarbush"))), /\$\d/);
 });
 
 test("Stratton: opening day set for Sat Dec 5 (Dec 2 update, read Dec 3) as a weather-dependent date; Kids Ski Free Week and childcare priced; no lift ticket prices or family-of-4 sum invented", () => {
@@ -347,7 +359,7 @@ test("Stratton: opening day set for Sat Dec 5 (Dec 2 update, read Dec 3) as a we
   assert.match(page, /\$209/);
   assert.match(page, /can.{0,6}t sum a family-of-4 day/);
   assert.match(page, /From New York City, Stratton&#39;s route runs via Albany and Manchester, Vermont \(it posts no drive time\)/);
-  assert.doesNotMatch(visible(resortPage("stratton", data, "2026-12-17")), /\$\d/);
+  assert.doesNotMatch(visible(resortPage("stratton", data, dayPricesHide("stratton"))), /\$\d/);
 });
 
 test("Seven Springs: dated 0-of-14 lift status, no opening date invented; lesson ages; parking the only price; no family-of-4 sum", () => {
@@ -360,35 +372,36 @@ test("Seven Springs: dated 0-of-14 lift status, no opening date invented; lesson
   assert.match(page, /Car: take the Pennsylvania Turnpike[^<]*\(It posts no drive time from New York City\.\)/);
   assert.doesNotMatch(page, /Car: Seven Springs lists no drive time/);
   assert.doesNotMatch(page, /Opens (Sat|Sun|Mon|Tue|Wed|Thu|Fri)/);
-  assert.doesNotMatch(visible(resortPage("seven-springs", data, "2026-12-18")), /\$\d/);
+  assert.doesNotMatch(visible(resortPage("seven-springs", data, dayPricesHide("seven-springs"))), /\$\d/);
 });
 
 test("Winter Park: season dates from the hours page, adult-only prices, Kids Ski Free 4-14, Denver getting-there, no NYC lines", () => {
   const data = resortData();
   const html = resortPage("winter-park", data, "2026-11-17");
   const page = visible(html);
-  assert.match(page, /Nov 13, 2026 to Apr 18, 2027/);
+  assert.match(page, /Open 7 days a week including all holidays/);
+  assert.match(page, /through Apr 4, 2027/);
   assert.match(page, /from \$113/);
   assert.match(page, /ages 4 to 14/);
   assert.match(page, /can.{0,6}t sum a family-of-4 day/);
   assert.match(page, /Getting there from Denver/);
   assert.doesNotMatch(html.split("<main")[1].split("</main>")[0], /skiing-near-new-york-city-with-kids/);
   assert.doesNotMatch(html, /holiday-nudge|related-this-week|More New York City family guides/);
-  assert.doesNotMatch(visible(resortPage("winter-park", data, "2026-12-18")), /\$\d/);
+  assert.doesNotMatch(visible(resortPage("winter-park", data, dayPricesHide("winter-park"))), /\$\d/);
 });
 
 test("Bogus Basin: opening weekend from its conditions page, lesson prices, no daycare, Boise getting-there, no NYC lines", () => {
   const data = resortData();
   const html = resortPage("bogus-basin", data, "2026-11-17");
   const page = visible(html);
-  assert.match(page, /Sat, Nov 21 and Sun, Nov 22/);
+  assert.match(page, /the whole mountain is now open/);
   assert.match(page, /\$59 per child/);
   assert.match(page, /do not have daycare/);
   assert.match(page, /can.{0,6}t sum a family-of-4 day/);
   assert.match(page, /Getting there from Boise/);
   assert.doesNotMatch(html.split("<main")[1].split("</main>")[0], /skiing-near-new-york-city-with-kids/);
   assert.doesNotMatch(html, /holiday-nudge|related-this-week|More New York City family guides/);
-  assert.doesNotMatch(visible(resortPage("bogus-basin", data, "2026-12-18")), /\$\d/);
+  assert.doesNotMatch(visible(resortPage("bogus-basin", data, dayPricesHide("bogus-basin"))), /\$\d/);
 });
 
 test("Breckenridge: childcare rates and dates, lesson ages, no ticket prices, Denver getting-there, no NYC lines", () => {
@@ -402,7 +415,7 @@ test("Breckenridge: childcare rates and dates, lesson ages, no ticket prices, De
   assert.match(page, /no opening date or lift count/);
   assert.doesNotMatch(html.split("<main")[1].split("</main>")[0], /skiing-near-new-york-city-with-kids/);
   assert.doesNotMatch(html, /holiday-nudge|related-this-week|More New York City family guides/);
-  assert.doesNotMatch(visible(resortPage("breckenridge", data, "2026-12-18")), /\$\d/);
+  assert.doesNotMatch(visible(resortPage("breckenridge", data, dayPricesHide("breckenridge"))), /\$\d/);
 });
 
 test("Park City: season from the hours page, childcare and parking rates, lesson ages, no ticket prices, Salt Lake City getting-there, no NYC lines", () => {
@@ -422,7 +435,7 @@ test("Park City: season from the hours page, childcare and parking rates, lesson
   assert.match(page, /Getting there from Salt Lake City/);
   assert.doesNotMatch(html.split("<main")[1].split("</main>")[0], /skiing-near-new-york-city-with-kids/);
   assert.doesNotMatch(html, /holiday-nudge|related-this-week|More New York City family guides/);
-  assert.doesNotMatch(visible(resortPage("park-city", data, "2026-12-18")), /\$\d/);
+  assert.doesNotMatch(visible(resortPage("park-city", data, dayPricesHide("park-city"))), /\$\d/);
 });
 
 test("Vail: open-for-season line from the hours page, no childcare, lesson ages, parking rates only, Denver getting-there, no NYC lines", () => {
@@ -438,7 +451,7 @@ test("Vail: open-for-season line from the hours page, no childcare, lesson ages,
   assert.doesNotMatch(page, /lifts? open on/);
   assert.doesNotMatch(html.split("<main")[1].split("</main>")[0], /skiing-near-new-york-city-with-kids/);
   assert.doesNotMatch(html, /holiday-nudge|related-this-week|More New York City family guides/);
-  assert.doesNotMatch(visible(resortPage("vail", data, "2026-12-18")), /\$\d/);
+  assert.doesNotMatch(visible(resortPage("vail", data, dayPricesHide("vail"))), /\$\d/);
 });
 
 test("Keystone: open-for-season line from the hours page, childcare ages, lesson times, no dollar amounts, Denver getting-there, no NYC lines", () => {
@@ -460,7 +473,7 @@ test("Copper Mountain: opening-day line, lesson ages and prices with basis, kids
   const data = resortData();
   const html = resortPage("copper-mountain", data, "2026-11-17");
   const page = visible(html);
-  assert.match(page, /Sunday, November 8, 2026/);
+  assert.match(page, /open for skiing &amp; riding for the 26\/27 season/);
   assert.match(page, /ages 3 to 5 and 6 to 17/);
   assert.match(page, /\$364\.65/);
   assert.match(page, /doesn.{0,6}t say .{0,6}per child/);
@@ -472,12 +485,12 @@ test("Copper Mountain: opening-day line, lesson ages and prices with basis, kids
   assert.doesNotMatch(html, /holiday-nudge|related-this-week|More New York City family guides/);
 });
 
-test("Telluride: targeted opening Nov 26, lesson ages and prices with basis, nursery from 2 months, no family sum, airport getting-there, no NYC lines", () => {
+test("Telluride: targeted opening Dec 11 (read Dec 19), lesson ages and prices with basis, nursery from 2 months, no family sum, airport getting-there, no NYC lines", () => {
   const data = resortData();
   const html = resortPage("telluride", data, "2026-11-17");
   const page = visible(html);
   assert.match(page, /Not open yet/);
-  assert.match(page, /Nov 26, 2026/);
+  assert.match(page, /Dec 11, 2026 as its target opening day/);
   assert.match(page, /Otters ages 3 to 4/);
   assert.match(page, /\$420 regular season/);
   assert.match(page, /don.{0,6}t state a unit \(we assume/);
@@ -573,11 +586,13 @@ test("Mt Bachelor: opens Dec 4, kids 5 and under free, childcare 6 weeks-10 year
   assert.doesNotMatch(html, /holiday-nudge|related-this-week|More New York City family guides/);
 });
 
-test("Timberline: no opening date, closed note dated, kids 6 and under free, Kids Club 4-12, peak family sum, no NYC lines", () => {
+test("Timberline: no stale closed note, night skiing dates, kids 6 and under free, Kids Club 4-12, peak family sum, no NYC lines", () => {
   const data = resortData();
   const html = resortPage("timberline", data, "2026-11-17");
   const page = visible(html);
-  assert.match(page, /Not open when we checked Nov\s25[^]*?Waiting for Snow[^]*?once there is enough snow/);
+  assert.doesNotMatch(page, /Waiting for Snow|isn't open yet|No opening date posted/);
+  assert.match(page, /Friday and Saturday nights from Christmas, plus Dec 25 to Jan 2/);
+  assert.match(page, /Night ticket, all ages, 4pm to 8pm:\s*\$60/);
   assert.doesNotMatch(page, /Not open yet/);
   assert.match(page, /6 and under ski free/);
   assert.match(page, /Kids Club, ages 4 to 12/);
@@ -587,7 +602,7 @@ test("Timberline: no opening date, closed note dated, kids 6 and under free, Kid
   assert.doesNotMatch(html, /holiday-nudge|related-this-week|More New York City family guides/);
 });
 
-test("Heavenly: open for 2026/27 (hours read Nov 28), childcare 6 weeks-6 years with prices, Ski & Play, free lodge parking, no ticket sum, no NYC lines", () => {
+test("Heavenly: open for 2026/27 (hours read Nov 28), childcare 6 weeks-6 years with prices, free lodge parking, no ticket sum, no NYC lines", () => {
   const data = resortData();
   const html = resortPage("heavenly", data, "2026-11-28");
   const page = visible(html);
@@ -595,7 +610,7 @@ test("Heavenly: open for 2026/27 (hours read Nov 28), childcare 6 weeks-6 years 
   assert.match(page, /now open for the 2026\/27 ski and ride season!(&quot;|") \(read Nov 28\)/);
   assert.match(page, /6 weeks to 6 years/);
   assert.match(page, /\$260/);
-  assert.match(page, /\$300, or \$353 with rentals/);
+  assert.doesNotMatch(page, /\$353/, "not on the Dec 19 page");
   assert.match(page, /Free every day at Boulder and Stagecoach/);
   assert.match(page, /no lift ticket or lesson prices/);
   assert.doesNotMatch(html.split("<main")[1].split("</main>")[0], /skiing-near-new-york-city-with-kids/);
@@ -695,11 +710,12 @@ test("Conditions-permitting openings (Alta, Holiday Valley) get the neutral chip
   assert.match(visible(resortPage("alta", data, "2026-11-24")), /read\u00a0?\s?Nov\s?24/);
 });
 
-test("Wolf Creek: pass road closure note, lessons from 5, no childcare named, family-of-4 ticket sums, no NYC lines", () => {
+test("Wolf Creek: 100% open note, pass road open, lessons from 5, no childcare named, family-of-4 ticket sums, no NYC lines", () => {
   const data = resortData();
   const html = resortPage("wolf-creek", data, "2026-11-18");
   const page = visible(html);
-  assert.match(page, /was closing Wolf Creek Pass \(US 160\) from Mon, Nov 16/);
+  assert.match(page, /says it is 100% open, 7 days a week/);
+  assert.doesNotMatch(page, /closing Wolf Creek Pass/);
   assert.match(page, /\$96[\s\S]*\$47[\s\S]*\$6/);
   assert.match(page, /ages 5-8/);
   assert.match(page, /None named on the Wolf Creek pages we read/);
@@ -708,10 +724,11 @@ test("Wolf Creek: pass road closure note, lessons from 5, no childcare named, fa
   assert.doesNotMatch(html, /holiday-nudge|related-this-week|More New York City family guides/);
 });
 
-test("Wolf Creek's dated road note drops a week after the read", () => {
+test("Wolf Creek's dated status note drops a week after the read", () => {
   const data = resortData();
-  const html = resortPage("wolf-creek", data, "2026-11-25");
-  assert.doesNotMatch(visible(html), /closing Wolf Creek Pass \(US 160\)/);
+  const tile = (day) => visible(resortPage("wolf-creek", data, day, null, new Date(`${day}T20:00:00Z`), { resorts: {} })).match(/Is it open[\s\S]*?New snow coming/)[0];
+  assert.match(tile("2026-12-26"), /100% open[\s\S]*Dec\s19/);
+  assert.doesNotMatch(tile("2026-12-27"), /100% open/);
 });
 
 test("Deer Valley: countdown opening (neutral target), ski only, childcare from 2 months, 26/27 childcare and lesson prices, no ticket sum, no NYC lines", () => {
@@ -773,8 +790,8 @@ test("Holiday Valley: new tentative opening Dec 4 (re-read Dec 3), first-screen 
   assert.match(page, /\$120[\s\S]*\$95[\s\S]*doesn(&#39;|')t post junior ages/);
   assert.match(page, /lists no time from New York City/);
   assert.doesNotMatch(page, /before any tax/);
-  assert.match(visible(resortPage("holiday-valley", data, "2026-12-17")), /\$120[\s\S]*Read\s*Dec\s13/);
-  assert.doesNotMatch(visible(resortPage("holiday-valley", data, "2027-01-13")), /\$\d/);
+  assert.match(visible(resortPage("holiday-valley", data, "2027-01-18")), /\$120[\s\S]*Read\s*Dec\s19/);
+  assert.doesNotMatch(visible(resortPage("holiday-valley", data, "2027-01-19")), /\$\d/);
 });
 
 test("cam read times use the resort's own clock (persona P2): Vail in MT, Heavenly in PT, Okemo stays ET", async () => {
@@ -1042,9 +1059,9 @@ test("a planned opening retires itself the day after: Windham tubing switches to
   const { findPastPlannedOpenings } = await import("./content-freshness.mjs");
   const data = resortData();
   const at = (day) => resortPage("windham", data, day, null, new Date(`${day}T15:00:00Z`));
-  assert.match(visible(at("2026-12-19")), /tubing park is set to open Dec 19, tentatively/);
-  for (const day of ["2026-12-20", "2026-12-26"]) {
-    assert.match(visible(at(day)), /tubing park was set to open Dec 19, tentatively \(date re-read Dec 13\)/);
+  assert.match(visible(at("2026-12-26")), /tubing park is now set to open Dec 26, tentatively/);
+  for (const day of ["2026-12-27", "2027-01-02"]) {
+    assert.match(visible(at(day)), /tubing park was set to open Dec 26, tentatively \(read Dec 19\)/);
     assert.deepEqual(findPastPlannedOpenings(at(day), { now: new Date(`${day}T12:00:00Z`) }), []);
   }
   assert.ok(validateResort({ ...data.resorts.windham, prices_read: "2026-01-01" }).some((x) => /prices_read/.test(x)));

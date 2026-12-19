@@ -9,7 +9,7 @@ import { placeSitePageHero } from "./hero-photos.mjs";
 import { easternDate } from "./sitemap.mjs";
 import { withLinkPreview } from "./link-previews.mjs";
 import { capMeta, META_MAX } from "./meta-description.mjs";
-import { researchFor, researchSlugs, researchOnlySlugs, validateResearch, shownFacts, namedDates, costCard, familyCost, ticketPrices, kidsFacts, dealFacts, travelFacts, gatewayLinks, quickLinks, kidItems, kidsTable, agesIn, statusPageFor } from "./resort-research.mjs";
+import { researchFor, researchSlugs, researchOnlySlugs, validateResearch, shownFacts, namedDates, costCard, familyCost, ticketPrices, kidsFacts, dealFacts, travelFacts, gatewayLinks, quickLinks, kidItems, kidsTable, agesIn, statusPageFor, ticketAlert } from "./resort-research.mjs";
 
 export const resortData = () => JSON.parse(readFileSync(new URL("./resort-conditions.json", import.meta.url), "utf8"));
 // Daily lift and trail counts read by code from each resort's own status page (tools/resort-status.mjs, D57).
@@ -390,7 +390,7 @@ function readCard(r, read, today, fc = "") {
     return tile("New snow coming?", "Forecast not loaded", tries.find((t) => tileWords(t) <= 30) ?? tries[2]);
   })();
   const kt = r.kid_tile;
-  const kidTile = kt ? tile("Kid ticket", e(kt.big), `${e(kt.sub)}${kt.href ? ` <a href="${e(kt.href)}">${e(kt.link ?? "Ticket page")}</a>.` : ""}`) : "";
+  const kidTile = kt ? tile(e(kt.label ?? "Kid ticket"), e(kt.big), `${e(kt.sub)}${kt.href ? ` <a href="${e(kt.href)}">${e(kt.link ?? "Ticket page")}</a>.` : ""}`) : "";
   const howTo = (camNote) => `<details class="review-more ski-how"><summary>How we read this</summary>
           <ul>${camNote ? `<li>${camNote}</li>` : ""}<li>The snow forecast is the National Weather Service's for the resort's map point: new snow, not snow already on the ground; the base and summit can differ.</li><li>"Is it open?" comes from ${poss(r.name)} own site, with the time we checked; our cam read never says whether terrain is open.</li></ul></details>`;
   const wrap = (camTile, camNote, extra = "") => `<section id="ski-answer" class="container answer-box cam-read" aria-label="${e(r.name)} today">
@@ -579,6 +579,8 @@ function researchRecord(rec) {
     // The resort's own posted opening date, quoted in the research file, drives "Not open yet" before it.
     // Only a date still ahead when read: a past date says nothing about today. "Target"/"tentative" stays a target.
     ...(/^\d{4}-\d{2}-\d{2}$/.test(rec.opening?.date ?? "") && rec.opening.date > rec.observed_on && rec.opening.quote && rec.opening.url ? { opening: { date: rec.opening.date, when: `${openWhen(rec.opening.date)}${/target|tentativ/i.test(rec.opening.quote) ? " (a target date)" : ""}`, text: `${/target|tentativ/i.test(rec.opening.quote) ? "Target opening day" : "Opening day"}: ${openWhen(rec.opening.date)}.`, source: "site", read: rec.observed_on, ...(/target|tentativ/i.test(rec.opening.quote) ? { target: true } : {}) } } : {}),
+    // The resort's own "not open yet, no date" words (Snow Trails 12-19): a dated chip for 7 days after the read.
+    ...(rec.not_open ? { status_note: rec.not_open.text, status_not_open: true, status_read: rec.not_open.observed_on } : {}),
     ...(rec.tz ? { tz: rec.tz, tz_label: rec.tz_label } : {}),
     // A derived lift status page is named as one, not as a snow report (integrity review 11-30).
     ...(/(terrain-and-lift|lift-and-terrain)-status\.aspx/.test(statusPageFor(rec) ?? "") ? { status_label: `${rec.name}'s lift and terrain status page` } : {}),
@@ -614,6 +616,8 @@ export function freeWeekFor(facts, hand, today) {
 /** The "Kid ticket" answer tile (owner 11-30): the kid day price with its ages, else the kid ticket ages; dated.
  * A free week on now or within 14 days leads the tile; the usual answer follows as "other days". */
 function kidTileFor(r, hand, rec, today) {
+  const alert = ticketAlert(rec, today);
+  if (alert) return { label: "Lift tickets", big: alert.big, sub: `${alert.text} Read ${short(alert.observed_on)}.`, href: alert.url };
   const base = kidTileBase(r, hand, rec, today);
   const fw = rec && freeWeekFor(shownFacts(rec, today), hand, today);
   if (!fw) return base;
@@ -688,6 +692,7 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
   const src = (k) => `<a href="${e(r.sources[k].url)}">${e(r.sources[k].label)}</a>`;
   const srcd = (k) => `${src(k)}${r.sources[k].read && r.sources[k].read !== r.observed_on ? ` (read ${short(r.sources[k].read)})` : ""}`;
   const allFacts = rec ? shownFacts(rec, today) : [];
+  const alert = ticketAlert(rec, today);
   const shortSrc = (k) => r.sources[k] ? ` <small><a href="${e(r.sources[k].url)}">${e(r.sources[k].label)}</a>, read&nbsp;${e(short(r.sources[k].read ?? r.observed_on))}</small>` : "";
   // Hand-kept plan lines (checked earlier, kept) first, then the sprint's quoted facts.
   const handRows = [...(r.plan ?? []).map((p) => `<div><dt>${e(p.label)}</dt><dd>${e(p.text)}${shortSrc(p.source)}</dd></div>`)];
@@ -737,7 +742,8 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
       ${readCard(r, shown, today)}
 ${history}      <section class="container page-section" aria-labelledby="cost-title">
         <h2 id="cost-title">Lift ticket prices</h2>
-        ${r.tickets && fresh ? `${handTicketCard(r, src("tickets"), priceObs)}${r.unpriced ? `
+        ${alert ? `<p><strong>${e(alert.big)}:</strong> ${e(alert.text)} <small><a href="${e(alert.url)}">${e(r.name)} lift tickets</a>, read&nbsp;${e(short(alert.observed_on))}</small></p>
+        ` : ""}${r.tickets && fresh ? `${handTicketCard(r, src("tickets"), priceObs)}${r.unpriced ? `
         <p class="holiday-note">${e(r.unpriced)}</p>` : ""}` : rec && !(hand && r.cost_cue) && ticketPrices(allFacts).any ? costCard(recLinks, allFacts) : `${r.cost_cue && fresh ? (r.cost_cue_basis
     ? `<p class="cost-cue"><strong>${e(r.cost_cue)}</strong></p>
         <p class="cost-cue-basis">${e(r.cost_cue_basis)} Read ${priceObs}.</p>`

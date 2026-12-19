@@ -48,49 +48,58 @@
       "text": "Children 6 and under ski or snowboard free.",
       "quote": "Children 6 and under can ski or snowboard for free.",
       "url": "https://www.solitudemountain.com/plan-your-trip/snowboarding-ski-lift-tickets-passes",
-      "observed_on": "2026-12-13"
+      "observed_on": "2026-12-19"
     },
     {
       "field": "beginner_area",
       "text": "The All Day Beginner ticket covers the Moonbeam, Link and Magic Carpet lifts.",
       "quote": "The All Day Beginner lift ticket includes access to the Moonbeam, Link, and Magic Carpet lifts.",
       "url": "https://www.solitudemountain.com/plan-your-trip/snowboarding-ski-lift-tickets-passes",
-      "observed_on": "2026-12-13"
+      "observed_on": "2026-12-19"
     },
     {
       "field": "season_pass",
       "text": "The 26/27 Ikon, Ikon Base and Ikon Session passes are on sale at Solitude.",
       "quote": "26/27 Ikon Passes, Ikon Base Passes, and Ikon Session Passes are now on sale.",
       "url": "https://www.solitudemountain.com/plan-your-trip/snowboarding-ski-lift-tickets-passes",
-      "observed_on": "2026-12-13"
+      "observed_on": "2026-12-19"
     },
     {
       "field": "parking",
       "text": "Moonbeam lot parking is free after 11:00 a.m. daily this season.",
       "quote": "New for the 26/27 season, parking at Moonbeam Parking Lot is FREE after 11:00 a.m. daily.",
       "url": "https://www.solitudemountain.com/discover-solitude/getting-here-parking",
-      "observed_on": "2026-12-13"
+      "observed_on": "2026-12-19"
     },
     {
       "field": "parking",
       "text": "From December 18, Moonbeam lot reservations are required before 11:00 a.m. Friday to Sunday and holidays.",
       "quote": "Beginning December 18, 2026, parking reservations are required in Moonbeam Parking Lot before 11:00 a.m. Friday through Sunday as well as designated holidays.",
       "url": "https://www.solitudemountain.com/discover-solitude/getting-here-parking",
-      "observed_on": "2026-12-13"
+      "observed_on": "2026-12-19"
     },
     {
       "field": "nearest_airport",
       "text": "SLC International Airport is 34 miles from Solitude.",
       "quote": "Fly into SLC International Airport, hop in a shuttle or rent a car, and arrive at Solitude 34 miles later.",
       "url": "https://www.solitudemountain.com/discover-solitude/getting-here-parking",
-      "observed_on": "2026-12-13"
+      "observed_on": "2026-12-19"
     },
     {
       "field": "shuttle",
       "text": "The UTA Ski Bus is free for Ikon Pass and Solitude season pass holders.",
       "quote": "UTA Ski Bus access is FREE for all Ikon Pass and Solitude season pass holders.",
       "url": "https://www.solitudemountain.com/discover-solitude/getting-here-parking",
-      "observed_on": "2026-12-13"
+      "observed_on": "2026-12-19"
+    },
+    {
+      "field": "deal",
+      "text": "Lift tickets and group lessons are $70 most Tuesdays.",
+      "quote": "Lift tickets and group lessons are $70 most Tuesdays!",
+      "url": "https://www.solitudemountain.com/",
+      "observed_on": "2026-12-19",
+      "value": "$70",
+      "price_basis": "Per lift ticket or group lesson, most Tuesdays; ages and excluded dates not stated"
     }
   ],
   "blocked": [],

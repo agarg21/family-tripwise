@@ -74,8 +74,8 @@ test("persona P2 12-03 (Stratton): a kids-ski-free week on now or within 14 days
   assert.equal(freeWeekFor([fact("kids_ski_free", "Kids ski free all of January 2 to 31.")], null, "2026-12-30"), null, "a month-long range is not a week");
   assert.equal(freeWeekFor([week], { plan: [{ replaces: "kids_ski_free" }] }, "2026-12-03"), null, "a hand line that speaks for the offer wins");
   const tile = (day) => visible(resortPage("stratton", undefined, day)).match(/Kid ticket\s+([\s\S]{0,240})/)?.[1] ?? "";
-  // The tile reads the live record (re-read Dec 13 by the weekly fact reader; the Dec 5-11 week has passed, the March week is posted).
-  assert.match(tile("2027-03-20"), /^Free Mar 22–28\s+Kids 17 and under ski free Mar 22–28, per Stratton&#39;s own page\. Other days: price not listed\. Read Dec 13\.\s+Offer\u00a0page/);
+  // The tile reads the live record (re-read Dec 19 by the weekly fact reader; the Dec 5-11 week has passed, the March week is posted).
+  assert.match(tile("2027-03-20"), /^Free Mar 22–28\s+Kids 17 and under ski free Mar 22–28, per Stratton&#39;s own page\. Other days: price not listed\. Read Dec 19\.\s+Offer\u00a0page/);
   assert.match(tile("2027-03-22"), /\(on now\)/);
   assert.match(tile("2027-03-29"), /^Price not listed/);
   // Integrity P1 12-13: the hand plan line for the passed Dec 5-11 week leaves the page after Dec 11.
@@ -101,7 +101,30 @@ test("kids facts show a repeated source once per run of same-source facts", () =
 // Persona P2 12-06 (Bear Creek): a weekday-only "from" price is labelled weekdays in the tile and the ticket card.
 test("weekday-only starting prices say weekdays", async () => {
   const { resortPage } = await import("./page-generation/resort-conditions-page.mjs");
-  const html = visible(resortPage("bear-creek", undefined, "2026-12-13"));
+  const html = visible(resortPage("bear-creek", undefined, "2026-12-19"));
   assert.match(html, /Kid ticket\s+weekdays from \$49/);
   assert.match(html, /adult weekdays from \$55/);
+});
+
+test("a resort's own sold-out notice leads the ticket tile and section until its last date (Deer Valley, Dec 28 to Jan 1)", async () => {
+  const { resortPage } = await import("./page-generation/resort-conditions-page.mjs");
+  const page = (day) => visible(resortPage("deer-valley", undefined, day, null, new Date(`${day}T18:00:00Z`), { resorts: {} }));
+  for (const day of ["2026-12-19", "2027-01-01"]) {
+    assert.match(page(day), /Lift tickets\s+Sold out Dec 28–Jan 1\s+Single-day lift tickets and Ikon Pass reservations are sold out; multi-day tickets were still on sale\. Read Dec 19\./);
+    assert.match(page(day), /Lift ticket prices\s+Sold out Dec 28–Jan 1:/);
+  }
+  assert.doesNotMatch(page("2027-01-02"), /Sold out/);
+  assert.doesNotMatch(page("2026-12-18"), /Sold out/, "never shown before it was read");
+  const rec = researchFor("deer-valley");
+  assert.deepEqual(validateResearch(rec), []);
+  for (const bad of [{ quote: "" }, { until: "Jan 1" }, { big: "" }]) assert.ok(validateResearch({ ...rec, ticket_alert: { ...rec.ticket_alert, ...bad } }).some((x) => /ticket_alert/.test(x)));
+});
+
+test("a research-only resort's own 'not open yet' words give a dated chip for 7 days (Snow Trails); a posted date leads (Caberfae)", async () => {
+  const { resortPage } = await import("./page-generation/resort-conditions-page.mjs");
+  const tile = (slug, day) => visible(resortPage(slug, undefined, day, null, new Date(`${day}T18:00:00Z`), { resorts: {} })).match(/Is it open[\s\S]*?New snow coming/)[0];
+  assert.match(tile("snow-trails", "2026-12-26"), /Not open when we checked Dec\s19[\s\S]*until after Christmas/);
+  assert.doesNotMatch(tile("snow-trails", "2026-12-27"), /Not open when/);
+  assert.match(tile("caberfae-peaks", "2026-12-20"), /Not open yet\s+Opens Sat, Dec 26/);
+  assert.doesNotMatch(tile("caberfae-peaks", "2026-12-27"), /Not open yet/);
 });

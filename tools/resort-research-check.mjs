@@ -12,7 +12,7 @@ export function checkRecord(rec, pages) {
   const errors = validateResearch(rec);
   const byUrl = new Map();
   for (const p of pages ?? []) if (p.lines) byUrl.set(strip(p.url), p.lines.map(norm));
-  for (const f of rec.facts ?? []) {
+  for (const f of [...(rec.facts ?? []), ...["ticket_alert", "not_open"].flatMap((k) => (rec[k] ? [{ field: k, ...rec[k] }] : []))]) {
     const lines = byUrl.get(strip(f.url));
     if (!lines) { errors.push(`${f.field}: ${f.url} was not read by the fact-page reader`); continue; }
     const q = norm(f.quote);

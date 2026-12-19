@@ -55,6 +55,12 @@ export function validateResearch(rec) {
   for (const k of ["slug", "name", "town", "observed_on"]) if (!rec?.[k]) errors.push(`missing ${k}`);
   if (rec?.observed_on && !ISO.test(rec.observed_on)) errors.push("observed_on");
   for (const [k, u] of Object.entries(rec?.links ?? {})) if (u && !/^https?:\/\//.test(u)) errors.push(`link ${k}`);
+  for (const k of ["ticket_alert", "not_open"]) {
+    const a = rec?.[k];
+    if (a && (!a.text || !a.quote || !official(a.url, rec) || !ISO.test(a.observed_on ?? ""))) errors.push(`${k}: needs text, quote, https url and observed_on`);
+    if (a && hasPrice(a.text)) errors.push(`${k} holds a price`);
+  }
+  if (rec?.ticket_alert && (!rec.ticket_alert.big || !ISO.test(rec.ticket_alert.until ?? ""))) errors.push("ticket_alert: needs big and an ISO until date");
   for (const f of rec?.facts ?? []) {
     const tag = `fact ${f.field}`;
     if (!FIELDS.includes(f.field)) errors.push(`${tag}: unknown field`);
@@ -109,6 +115,9 @@ export function shownFacts(rec, today) {
   return usableFacts(rec).filter((f) => ageDays(f.observed_on, today) >= 0 && !(hasPrice(f.text) && ageDays(f.observed_on, today) > MAX_PRICE_AGE_DAYS) && dealLive(f, today))
     .map((f) => (f.field === "deal" && !namedDates(`${f.text} ${f.quote}`, f.observed_on).length ? { ...f, text: `${f.text.replace(/\.$/, "")} (no end date posted).` } : f));
 }
+/** A resort's own sold-out notice for named dates (12-19, Deer Valley Dec 28 to Jan 1): leads the kid-ticket tile and the
+ * ticket section until its last date, then drops. */
+export const ticketAlert = (rec, today) => (rec?.ticket_alert && rec.ticket_alert.observed_on <= today && rec.ticket_alert.until >= today ? rec.ticket_alert : null);
 const pick = (facts, field) => facts.filter((f) => f.field === field);
 const dollars = (s) => { const m = String(s ?? "").match(/\$(\d[\d,]*(?:\.\d+)?)/); return m ? Number(m[1].replaceAll(",", "")) : null; };
 const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
