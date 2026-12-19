@@ -10141,16 +10141,16 @@
           "ids": [],
           "why": [
             {
-              "text": "one plan a day, {cost:bcm-kwanzaa+amnh-origami-tree@2026-12-26} in tickets, less with New York State ID. Tuesday and Wednesday need no paid tickets. Our estimate for 2 adults and kids 4 and 8. Food and subway fares are extra.",
+              "text": "all five days, {cost:bcm-kwanzaa+amnh-origami-tree@2026-12-26} in tickets, or {cost:bcm-kwanzaa+met-christmas-tree@2026-12-26} if you pick the Met on Monday. Our estimate for 2 adults and kids 4 and 8. Food and subway fares are extra.",
               "until": "2026-12-26"
             },
             {
-              "text": "one plan a day, {cost:amnh-origami-tree} in tickets, less with New York State ID. Only Monday needs paid tickets. Our estimate for 2 adults and kids 4 and 8. Food and subway fares are extra.",
+              "text": "the days left, {cost:amnh-origami-tree} in tickets, or {cost:met-christmas-tree} if you pick the Met on Monday. Our estimate for 2 adults and kids 4 and 8. Food and subway fares are extra.",
               "from": "2026-12-27",
               "until": "2026-12-27"
             },
             {
-              "text": "one plan a day, {cost:amnh-origami-tree} in tickets, less with New York State ID. Tomorrow and Wednesday need no paid tickets. Our estimate for 2 adults and kids 4 and 8. Food and subway fares are extra.",
+              "text": "the days left, {cost:amnh-origami-tree} in tickets, or {cost:met-christmas-tree} if you pick the Met today. Our estimate for 2 adults and kids 4 and 8. Food and subway fares are extra.",
               "from": "2026-12-28",
               "until": "2026-12-28"
             },
@@ -10171,7 +10171,7 @@
               "label": "Sat, Dec 26",
               "text": [
                 {
-                  "text": "{link:bcm-kwanzaa|Kwanzaa at Brooklyn Children's Museum}, 10 a.m. to 5 p.m., {cost:bcm-kwanzaa}: a story show at 10:45 a.m., then dance, drumming and jewelry making. The artisan market is on this weekend only.",
+                  "text": "{link:bcm-kwanzaa|Kwanzaa at Brooklyn Children's Museum}, 10 a.m. to 5 p.m., {cost:bcm-kwanzaa}: a story show at 10:45 a.m., then dance, drumming and jewelry making. The museum suggests buying online ahead.",
                   "until": "2026-12-26"
                 }
               ]
@@ -10180,7 +10180,7 @@
               "label": "Sun, Dec 27",
               "text": [
                 {
-                  "text": "the last {link:holiday-nostalgia-train|1930s subway rides}, for the fare. Catch the uptown F at 2 Av–Houston St at 10 a.m. or noon and get off at 47–50 Sts for {link:rockefeller-tree|the Rockefeller tree}, no ticket listed. The museum's free app has a scavenger hunt for the ride.",
+                  "text": "the last {link:holiday-nostalgia-train|1930s subway rides}, for the fare. Catch the uptown F at 2 Av–Houston St at 10 a.m. or noon and get off at 47–50 Sts for {link:rockefeller-tree|the Rockefeller tree}, no ticket listed. The Transit Museum's app has a scavenger hunt for the ride.",
                   "until": "2026-12-27"
                 }
               ]
@@ -10189,7 +10189,7 @@
               "label": "Mon, Dec 28",
               "text": [
                 {
-                  "text": "{link:amnh-origami-tree|the Natural History Museum} and its origami tree, open late, 9 a.m. to 8 p.m., {cost:amnh-origami-tree}. Then {link:columbus-circle-stars|the indoor light show at Columbus Circle}, from 5 p.m. Cheaper: {link:met-christmas-tree|the Met and its tree}, 10 a.m. to 5 p.m., {cost:met-christmas-tree}.",
+                  "text": "{link:amnh-origami-tree|the Natural History Museum} and its origami tree, open late, 9 a.m. to 8 p.m., {cost:amnh-origami-tree}. Then {link:columbus-circle-stars|the indoor light show at Columbus Circle}, from 5 p.m.",
                   "until": "2026-12-28"
                 }
               ]
@@ -10198,7 +10198,7 @@
               "label": "Tue, Dec 29",
               "text": [
                 {
-                  "text": "free {link:grand-central-train-show|model trains at Grand Central}, from 10 a.m. Leave the stroller behind: none in the gallery. Then ride the 7 train to {link:hudson-yards-carousel|Hudson Yards} for free carousel rides, noon to 7 p.m., and a light show from 4 p.m.",
+                  "text": "free {link:grand-central-train-show|model trains at Grand Central}, from 10 a.m. No strollers in the gallery, so bring a carrier or plan to walk. Then ride the 7 train to {link:hudson-yards-lights|Hudson Yards} for free carousel rides, noon to 7 p.m., and a light show from 4 p.m.",
                   "until": "2026-12-29"
                 }
               ]
@@ -10207,8 +10207,17 @@
               "label": "Wed, Dec 30",
               "text": [
                 {
-                  "text": "free for everyone at {link:mcny-gingerbread|the Museum of the City of New York}, 10 a.m. to 9 p.m.: gingerbread New York scenes, then the movie Elf at 6 p.m. Get free tickets at the counter.",
+                  "text": "free for everyone at {link:mcny-gingerbread|the Museum of the City of New York}, 10 a.m. to 9 p.m.: gingerbread New York scenes, then the movie Elf at 6 p.m. Free tickets are at the counter; seat limits for the movie aren't posted, so go early.",
                   "until": "2026-12-30"
+                }
+              ]
+            },
+            {
+              "label": "Cheaper Monday",
+              "text": [
+                {
+                  "text": "{link:met-christmas-tree|the Met and its Christmas tree}, 10 a.m. to 5 p.m., {cost:met-christmas-tree}. Kids 12 and under get in free.",
+                  "until": "2026-12-28"
                 }
               ]
             },
@@ -10222,6 +10231,11 @@
                 {
                   "text": "on Tuesday, keep the trains and swap the carousel for {link:met-christmas-tree|the Met}, 10 a.m. to 5 p.m., {cost:met-christmas-tree}. Kids 12 and under get in free.",
                   "from": "2026-12-28",
+                  "until": "2026-12-28"
+                },
+                {
+                  "text": "today, keep the trains and swap the carousel for {link:met-christmas-tree|the Met}, 10 a.m. to 5 p.m., {cost:met-christmas-tree}. Kids 12 and under get in free.",
+                  "from": "2026-12-29",
                   "until": "2026-12-29"
                 }
               ]
@@ -10357,7 +10371,7 @@
             "day_price": "From ≈ $180 for 4 on Nov 30, per a local guide; Christmas may cost more"
           },
           {
-            "id": "hudson-yards-carousel",
+            "id": "hudson-yards-lights",
             "short": "Hudson Yards",
             "dec24": "carousel 11 a.m. to 4 p.m.; light show every 30 minutes from 4 p.m.",
             "dec25": "open",
@@ -12711,7 +12725,7 @@
           "place": "Museum of the City of New York, 1220 Fifth Ave at 103rd St, East Harlem, Manhattan",
           "table_place": "Museum of the City of New York, Fifth Ave at 103rd St",
           "dates": [
-            "On view to Mon Jan 18, 2027. Open Mon to Fri 10 a.m. to 5 p.m. (Wed to 9 p.m.), Sat and Sun 10 a.m. to 6 p.m.",
+            "On view to Mon Jan 18, 2027. Open Mon to Fri 10 a.m. to 5 p.m. (Wed to 9 p.m.), Sat and Sun 10 a.m. to 6 p.m.",
             {
               "text": "Closed Christmas Day.",
               "until": "2026-12-25"
@@ -12721,7 +12735,7 @@
               "until": "2027-01-01"
             }
           ],
-          "table_when": "To Jan 18; free on Wednesdays",
+          "table_when": "To Jan 18, 2027",
           "answer_when": "free on Wednesdays, to Jan 18",
           "start_on": "2026-11-19",
           "end_on": "2027-01-18",
@@ -12773,10 +12787,11 @@
           ]
         },
         {
-          "id": "hudson-yards-carousel",
-          "name": "Free carousel and light show at Hudson Yards",
+          "id": "hudson-yards-lights",
+          "name": "Free light show at Hudson Yards",
           "place": "Public Square and Gardens, Hudson Yards, Manhattan's West Side",
           "dates": [
+            "Vessel light show: daily to Jan 7, 2027, every 30 minutes from 4 p.m.",
             {
               "text": "Carousel: daily to Dec 30, noon to 7 p.m.; Dec 24, 11 a.m. to 4 p.m.; closed Dec 25.",
               "until": "2026-12-25"
@@ -12785,16 +12800,15 @@
               "text": "Carousel: daily to Dec 30, noon to 7 p.m.",
               "from": "2026-12-26",
               "until": "2026-12-30"
-            },
-            "Vessel light show: daily to Jan 7, 2027, every 30 minutes from 4 p.m."
+            }
           ],
           "table_when": [
             {
-              "text": "Carousel to Dec 30; light show to Jan 7",
+              "text": "Light show to Jan 7; free carousel to Dec 30",
               "until": "2026-12-30"
             },
             {
-              "text": "Light show daily to Jan 7, from 4 p.m.",
+              "text": "Light show daily to Jan 7, from 4 p.m.",
               "from": "2026-12-31",
               "until": "2027-01-07"
             }
@@ -12803,7 +12817,7 @@
           "start_on": "2026-12-03",
           "end_on": "2027-01-07",
           "free": true,
-          "cost_note": "Free rides and a free light show, per Hudson Yards.",
+          "cost_note": "Free and open to the public, per Hudson Yards.",
           "kids": [
             {
               "text": "Free rides on the carousel; no age or height rule is posted, so ask before you line up",

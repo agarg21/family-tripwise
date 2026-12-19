@@ -1869,8 +1869,12 @@ test("New York, Dec 26 to 30 (read Dec 18): Kwanzaa, the New Victory circus and 
   const card = (id, day) => page(day).match(new RegExp(`<article id="${id}"[\\s\\S]*?</article>`))?.[0] ?? "";
   assert.doesNotMatch(card("mcny-gingerbread", "2026-12-31"), /Elf|Kids Art Studio/);
   assert.equal(card("mcny-gingerbread", "2027-01-19"), "");
-  assert.doesNotMatch(card("hudson-yards-carousel", "2026-12-31"), /Free rides on the carousel|noon to 7/);
-  assert.equal(card("hudson-yards-carousel", "2027-01-08"), "");
+  assert.doesNotMatch(card("hudson-yards-lights", "2026-12-31"), /Free rides on the carousel|noon to 7/);
+  assert.equal(card("hudson-yards-lights", "2027-01-08"), "");
+  // The rides end Dec 30: nothing about them in the card, table or Free line after that (integrity P2).
+  for (const day of ["2026-12-31", "2027-01-01", "2027-01-07"]) assert.doesNotMatch(page(day).replace(/Christmas Carousel/g, ""), /Hudson Yards[^<]*carousel|free carousel|carousel[^<]*Hudson Yards/i, day);
+  assert.doesNotMatch(card("hudson-yards-lights", "2026-12-31"), /carousel(?!")|\brides\b/i);
+  assert.match(plan("2026-12-19"), /≈ \$178 for 4 in tickets, or ≈ \$120 for 4 if you pick the Met/);
   assert.match(page("2026-12-23"), /free for everyone Dec 23 and 30/);
   assert.doesNotMatch(page("2026-12-24"), /Dec 23 and 30/);
   assert.match(card("amnh-origami-tree", "2026-12-28"), /Dec 26 to 30, 9 a\.m\. to 8 p\.m\./);
