@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-19 transactions=8
-run: {id: 2026-12-19T13:04Z, started_at: 2026-12-19T13:04Z}
-last_public_release: e489c4cb 12-19 Washington, DC Dec 24 and 25 plan; before: 408f1b13 /this-week/ free cards
+today: 2026-12-19 transactions=9
+run: none
+last_public_release: d8aa9d88 12-19 San Diego Dec 24 and 25 plan; before: e489c4cb Washington, DC Dec 24 and 25 plan
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 139 in 12-18 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-19 13Z run (Dec 19 ET) G16 (live d8aa9d88): the San Diego Christmas page has a timed plan for Dec 24 and 25 (≈ $272 to $292 in tickets for 4, ≈ $338 to $358 with burgers), a free Old Town card and a first opening time for the zoo on Christmas Day (per KPBS). Integrity PASS_WITH_P3 (c3), persona 3.75, design 3.71 (D34). NEXT: same plan for Boston by Dec 22; resort-facts artifact when it lands; G05 sweep Dec 20 after 06:00 ET.
 - 12-19 12Z run (Dec 19 ET) G16 (live e489c4cb): the DC Christmas page has a timed plan for Dec 24 and 25 (≈ $76 in tickets for 4, ≈ $174 with burgers), 3 new outings open Christmas Day and hours for 5 more. Integrity PASS_WITH_P3 (c2), persona 4.0, design 4.0. NEXT: same plan for San Diego, then Boston; resort-facts artifact.
 - 12-19 11Z run (Dec 19 ET) G05 (live 408f1b13): two free cards on /this-week/, Hudson Yards carousel + light show and the Alamo Bowl River Rally; Dec 20 posts are Six Flags Fiesta Texas, Aurora lights and the rally. Busch Gardens Tampa post held (persona 3.93). Springs Preserve deal NOT built: robots question (HOLDS). NEXT: resort-facts artifact (Windham opening and tubing with it); plan link to the top from Dec 21 (Chicago first).
-- 12-19 10Z run (Dec 19 ET) G16 (live 2c7f29fc): the New York Christmas page has a timed plan for Dec 24 and 25 (≈ $40 in tickets for 4, ≈ $126 with Christmas lunch), wet-day swaps and train directions; a Christmas Day version takes over Dec 25. Integrity PASS_WITH_P3 (c3), persona 4.0, design 3.86. Windham does NOT block deploys: its tubing line retires itself; Dec 20 and 21 rehearsed clean.
