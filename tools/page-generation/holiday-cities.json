@@ -5844,26 +5844,26 @@
           "two_days": true,
           "ids": [],
           "until": "2026-12-24",
-          "why": "you'll need a car or rides. Both days, {cost:river-boat+zoo-lights@2026-12-25} in tickets, or {meal:Dean+river-boat+zoo-lights@2026-12-25} with a Christmas Day brunch. Parking and other meals are extra. Our estimate for 2 adults and kids 4 and 8. Checked Dec 5 to 19.",
+          "why": "you'll need a car or rides. Both days, {cost:river-boat+zoo-lights@2026-12-25} in tickets, or {meal:Dean+river-boat+zoo-lights@2026-12-25} with a Christmas Day brunch. Without the zoo's locals-day price, tickets come to {cost:river-boat+zoo-lights@2026-12-26}. Parking and other meals are extra. Our estimate for 2 adults and kids 4 and 8; miles are our estimate too. Checked Dec 5 to 19.",
           "lines": [
             {
               "label": "Thu, Dec 24",
               "steps": [
                 {
                   "at": "10 a.m.",
-                  "text": "free {link:missions-break|ranger walk at Mission San José}, about 45 minutes and 5 miles south of downtown. Kids can earn a free Junior Ranger badge. Check that morning that it's on."
+                  "text": "free {link:missions-break|ranger walk at Mission San José}, about 45 minutes long. It's about 5 miles south of downtown. Kids can earn a free Junior Ranger badge. Check that morning that it's on."
                 },
                 {
-                  "at": "About noon",
-                  "text": "lunch and a rest."
+                  "at": "About 1:30 p.m.",
+                  "text": "after lunch, {url:https://www.thealamo.org/faqs|the Alamo}. Usual hours run to 5:30 p.m. and no early Christmas Eve closing is posted, so confirm when you reserve the free church."
                 },
                 {
-                  "at": "3 p.m.",
-                  "text": "{url:https://www.thealamo.org/faqs|the Alamo}, open to 5:30 p.m. The church is free; reserve online."
+                  "at": "4 p.m.",
+                  "text": "a rest, then an early dinner. We haven't checked which restaurants open that night, so book one first."
                 },
                 {
                   "at": "6 p.m.",
-                  "text": "{link:river-boat|a River Walk boat ride} under the lights, 35 minutes, {cost:river-boat} at a reseller's price. One local guide lists boats to 10 p.m. that night, so confirm. The city says its garages are free from 5 p.m. on Thursdays."
+                  "text": "{link:river-boat|a River Walk boat ride} under the lights, 35 minutes, {cost:river-boat} at a reseller's price. {url:https://nbtxnews.com/christmas-eve-in-san-antonio-2026-events-fun-more/|One local guide} lists boats to 10 p.m., so confirm. The city says its garages are free from 5 p.m. on Thursdays."
                 }
               ]
             },
@@ -5876,11 +5876,11 @@
                 },
                 {
                   "at": "About 2 p.m.",
-                  "text": "{link:zoo-lights|the zoo}, about 4 miles north, {cost:zoo-lights@2026-12-25}. Open 11 a.m. to 9 p.m. Buy online first: it's billed as a locals day, though no residency rule is listed. If you can't get that price, regular days are {cost:zoo-lights@2026-12-26}. The garage is free."
+                  "text": "{link:zoo-lights|the zoo}, about 4 miles north, {cost:zoo-lights@2026-12-25}. Open 11 a.m. to 9 p.m. Buy online first: it's billed as a locals day, though no residency rule is listed. With a 4-year-old, rest first and arrive about 4 p.m."
                 },
                 {
                   "at": "About 5:40 p.m.",
-                  "text": "sunset, when the zoo's holiday lights come on. They're on the same ticket."
+                  "text": "sunset, when the zoo's holiday lights come on, on the same ticket. Dinner after? Fogo de Chão downtown is open to 8:30 p.m., {meal:Fogo} with tax and tip."
                 }
               ]
             },
@@ -5889,11 +5889,11 @@
               "steps": [
                 {
                   "at": "Thursday",
-                  "text": "swap the walk for {url:https://www.visitsealife.com/san-antonio/tickets-passes/|SEA LIFE aquarium} downtown, from $19 each. One local guide lists 10 a.m. to 4 p.m. that day. Boats stop in bad weather."
+                  "text": "swap the walk for {url:https://www.visitsealife.com/san-antonio/tickets-passes/|SEA LIFE aquarium} downtown, from ≈ $76 for 4 ($19 each, its lowest price). {url:https://nbtxnews.com/christmas-eve-in-san-antonio-2026-events-fun-more/|One local guide} lists 10 a.m. to 4 p.m. that day. If boats stop, go up {link:tower-christmas|the Tower of the Americas}, open noon to 10 p.m."
                 },
                 {
                   "at": "Friday",
-                  "text": "swap the zoo for {link:tower-christmas|the Tower of the Americas}, views and a 4D ride, noon to 10 p.m., {cost:tower-christmas} plus tax."
+                  "text": "swap the zoo for the Tower: views and a 4D ride, noon to 10 p.m., {cost:tower-christmas} plus tax. Ask about height rules for the ride."
                 }
               ]
             },
@@ -5912,25 +5912,31 @@
             },
             {
               "label": "No car?",
-              "text": "stay downtown on Thursday: the {link:tower-christmas|Tower}, the Alamo and the boat. Book a ride to the zoo on Friday; we found no Christmas bus schedule for this year."
+              "text": "stay downtown on Thursday: the {link:tower-christmas|Tower}, the Alamo and the boat. Book a ride to the zoo on Friday; we found no Christmas bus schedule for this year.",
+              "fold": true
             },
             {
               "label": "Cheaper meal",
-              "text": "Rainforest Cafe downtown, {meal:Rainforest} with tax and tip. It's a set holiday dinner, booking required. No hours are posted, so call: 210‑277‑6300."
+              "text": "Rainforest Cafe downtown, {meal:Rainforest} with tax and tip. It's a set holiday dinner, booking required. No hours are posted, so call: 210‑277‑6300.",
+              "fold": true
             },
             {
               "label": "Rather skate?",
-              "text": "{link:pearl-ice-rink|Pearl's outdoor rink}, {cost:pearl-ice-rink} plus tax, skates included. Thursday 11 a.m. to 7 p.m., Friday 11 a.m. to 4 p.m. Ask first if skates fit a 4-year-old."
+              "text": "{link:pearl-ice-rink|Pearl's outdoor rink}, {cost:pearl-ice-rink} plus tax, skates included. Thursday 11 a.m. to 7 p.m., Friday 11 a.m. to 4 p.m. Ask first if skates fit a 4-year-old.",
+              "fold": true
             },
             {
               "label": "Thursday extras",
-              "text": "it's the last day of {link:magik-grinch|the Grinch musical}, {cost:magik-grinch} plus fees; look for a showtime. San Fernando Cathedral has an English Mass at 6 p.m., {url:https://nbtxnews.com/christmas-eve-in-san-antonio-2026-events-fun-more/|one local guide says}."
+              "text": "it's the last day of {link:magik-grinch|the Grinch musical}, {cost:magik-grinch} plus fees; look for a showtime. San Fernando Cathedral has an English Mass at 6 p.m., {url:https://nbtxnews.com/christmas-eve-in-san-antonio-2026-events-fun-more/|one local guide says}.",
+              "fold": true
             },
             {
               "label": "Staying to Dec 30?",
-              "text": "our Dec 26 to 30 plan repeats the zoo on Saturday, the walk on Tuesday and the boat on Wednesday. Go to {link:doseum-break|The DoSeum} on Saturday, the Witte on Tuesday and {link:illuminate|Illuminate} on Wednesday instead."
+              "text": "our Dec 26 to 30 plan repeats three stops. Swap in {link:doseum-break|The DoSeum} on Saturday, the Witte on Tuesday and {link:illuminate|Illuminate} on Wednesday.",
+              "fold": true
             }
-          ]
+          ],
+          "fold_label": "More options: no car, a cheaper meal, skating, staying longer"
         },
         {
           "label": "Christmas Day",
@@ -5938,7 +5944,7 @@
           "ids": [],
           "from": "2026-12-25",
           "until": "2026-12-25",
-          "why": "you'll need a car or rides. {cost:zoo-lights} in tickets, or {meal:Dean+zoo-lights} with brunch. Parking and other meals are extra. Our estimate for 2 adults and kids 4 and 8. Checked Dec 5 to 19.",
+          "why": "you'll need a car or rides. {cost:zoo-lights} in tickets, or {meal:Dean+zoo-lights} with brunch. Parking and other meals are extra. Our estimate for 2 adults and kids 4 and 8; miles are our estimate too. Checked Dec 5 to 19.",
           "lines": [
             {
               "label": "Today, in order",
@@ -5949,11 +5955,11 @@
                 },
                 {
                   "at": "About 2 p.m.",
-                  "text": "{link:zoo-lights|the zoo}, about 4 miles north, {cost:zoo-lights@2026-12-25}. Open 11 a.m. to 9 p.m. Buy online first: it's billed as a locals day, though no residency rule is listed. If you can't get that price, regular days are {cost:zoo-lights@2026-12-26}. The garage is free."
+                  "text": "{link:zoo-lights|the zoo}, about 4 miles north, {cost:zoo-lights@2026-12-25}. Open 11 a.m. to 9 p.m. Buy online first: it's billed as a locals day, though no residency rule is listed. Regular days are {cost:zoo-lights@2026-12-26}. With a 4-year-old, rest first and arrive about 4 p.m."
                 },
                 {
                   "at": "About 5:40 p.m.",
-                  "text": "sunset, when the zoo's holiday lights come on. They're on the same ticket."
+                  "text": "sunset, when the zoo's holiday lights come on, on the same ticket. Dinner after? Fogo de Chão downtown is open to 8:30 p.m., {meal:Fogo} with tax and tip."
                 }
               ]
             },
@@ -6192,7 +6198,18 @@
         "until": "2026-12-25",
         "by_day": true,
         "eve_unknown": true,
-        "by_day_note": "The Alamo and the Missions are closed Christmas Day. The Light Park's hours don't name either holiday, so confirm.",
+        "by_day_note": [
+          {
+            "text": "The Alamo is free too: usually 9 a.m. to 5:30 p.m. on Christmas Eve, closed Christmas Day. The Missions are closed Christmas Day.",
+            "until": "2026-12-24"
+          },
+          {
+            "text": "The Alamo and the Missions are closed today.",
+            "from": "2026-12-25",
+            "until": "2026-12-25"
+          },
+          "The Light Park's hours don't name either holiday, so confirm."
+        ],
         "unread_label": "We couldn't confirm holiday hours, so check each calendar",
         "unknown_short": {
           "jw-ice": "ice! (JW Marriott Hill Country)"
@@ -6388,7 +6405,7 @@
           "cost_high": 77,
           "table_cost_note": "a ticket reseller's price",
           "cost_basis": "a reseller's price with tax and fees: $22.19 from age 6, $10.28 ages 1 to 5",
-          "cost_priced": "Trusted Tours, a ticket reseller, lists $22.19 adult and $10.28 child, taxes and fees included. Three ticket guides say the child price covers ages 1 to 5 only, so an 8-year-old pays $22.19.",
+          "cost_priced": "Trusted Tours, a ticket reseller, lists $22.19 adult and $10.28 child, taxes and fees included. Two local guides and a discount ticket seller say the child price covers ages 1 to 5 only, so an 8-year-old pays $22.19.",
           "kids": [
             "A narrated 35-minute boat ride; go after dark to see the holiday lights",
             {
@@ -6451,7 +6468,7 @@
           ],
           "start_on": "2026-12-24",
           "end_on": "2026-12-25",
-          "table_when": "Dec 24 and 25, noon to 10 p.m.",
+          "table_when": "Open daily; noon to 10 p.m. on Dec 24 and 25",
           "cost_low": 69,
           "cost_high": 69,
           "cost_basis": "$19.50 adult, $15 ages 4 to 12, plus tax",
@@ -7054,7 +7071,7 @@
               "until": "2027-01-03"
             },
             {
-              "text": "It closes at 7 p.m. Christmas Eve. Its page doesn't name Christmas Day, and one local guide lists it as closed, so call first.",
+              "text": "Its page says it closes at 7 p.m. Christmas Eve and doesn't name Christmas Day. One local guide lists it as closed both days, so call first.",
               "until": "2026-12-25"
             },
             {
@@ -7070,7 +7087,7 @@
               "url": "https://therockatlacantera.com/holidays-at-the-rock/"
             },
             {
-              "label": "San Antonio Things To Do, closed Christmas Day (read Dec 19)",
+              "label": "San Antonio Things To Do, closed both days (read Dec 19)",
               "url": "https://www.sanantoniothingstodo.com/things-to-do-winter-break-san-antonio/",
               "until": "2026-12-25"
             }

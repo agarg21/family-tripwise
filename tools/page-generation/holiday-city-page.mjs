@@ -79,6 +79,7 @@ export function validateHolidayCity(city) {
     for (const id of (ids ?? "").split("+").filter(Boolean)) if (!city.events.some((ev) => ev.id === id && ev.cost_low)) errors.push(`meal token: ${id} has no price`);
   }
   for (const p of city.picks) for (const x of p.lines ?? []) if (Boolean(x.steps) === Boolean(x.text) || x.steps?.some((st) => !st.at || typeof st.text !== "string" || !st.text)) errors.push(`pick ${p.label}: a line has text or steps, and each step a time and a text`);
+  for (const p of city.picks) if ((p.lines ?? []).some((x) => x.fold) !== Boolean(p.fold_label)) errors.push(`pick ${p.label}: folded lines and fold_label go together`);
   // in_days: the plan sits on top of the Christmas Eve and Christmas Day lists, so it needs them and must leave with them.
   for (const p of city.picks) if (p.in_days && (!p.lines || !city.christmas_days?.by_day || !(p.until <= city.christmas_days.until))) errors.push(`pick ${p.label}: in_days needs lines, christmas_days by_day and an until no later than Christmas Day`);
   if (/\{(?:cost|link|url|meal)/.test(copyText.replace(COST_TOKEN, "").replace(LINK_TOKEN, "").replace(URL_TOKEN, "").replace(MEAL_TOKEN, "")) || /\{(?:cost|link|url|meal):/.test(JSON.stringify({ ...city, highlights: [], picks: [] }))) errors.push("a cost or link token is misspelled or outside highlights and picks");
@@ -385,12 +386,12 @@ function christmasDaysSection(city, events, today, link, plan = "") {
     const gapRest = noHours.filter((ev) => !gapFree.includes(ev));
     const gapList = !foldNoHours && (dayOnly.length > 0 || Boolean(block.unread_label && noHours.length));
     const notes = `${gapList ? `        <ul class="holiday-picks">
-          ${block.by_day_note ? `<li>${e(block.by_day_note)}</li>` : ""}${noHours.length ? `<li><strong>${e(block.unread_label ?? "No holiday hours posted")}:</strong> ${noHours.map(unknownLink).join(", ")}</li>` : ""}${dayOnly.length ? `<li><strong>No Christmas Day hours posted:</strong> ${dayOnly.map(unknownLink).join(", ")}</li>` : ""}
+          ${block.by_day_note ? `<li>${e(dated(block.by_day_note, today))}</li>` : ""}${noHours.length ? `<li><strong>${e(block.unread_label ?? "No holiday hours posted")}:</strong> ${noHours.map(unknownLink).join(", ")}</li>` : ""}${dayOnly.length ? `<li><strong>No Christmas Day hours posted:</strong> ${dayOnly.map(unknownLink).join(", ")}</li>` : ""}
         </ul>
 ` : ""}${foldNoHours ? `${gapFree.length ? `        <p class="holiday-days-gap"><strong>Free, but no holiday hours posted:</strong> ${gapFree.map(unknownLink).join(", ")}.</p>
 ` : ""}${dayOnly.length ? `        <p class="holiday-days-gap"><strong>No Christmas Day hours posted:</strong> ${dayOnly.map(unknownLink).join(", ")}.</p>
 ` : ""}        <details class="holiday-news-more"><summary>${block.unread_label ? `${gapRest.length} more outings: ${e(block.unread_label.replace(/^We /, "we "))}` : `${gapRest.length} more outings in season post no holiday hours`}</summary><ul class="holiday-picks">${gapRest.map((ev) => `<li>${unknownLink(ev)}</li>`).join("")}</ul></details>
-` : ""}        <p class="holiday-note">${!gapList && block.by_day_note ? `${e(block.by_day_note)} ` : ""}${!gapList && noHours.length && !foldNoHours ? `${e(block.no_hours_label ?? "No holiday hours posted")}: ${noHours.map(unknownLink).join(", ")}. ` : ""}${block.hours_source ? e(block.hours_source) : "From the organizers' pages"}, read ${readSpan}; costs are estimates from each card${[...eveItems, ...openDay].some((it) => outsidePrice(open.get(it.id), today)) ? ", some from news sites or guides, as named" : ""}.${block.regular_note && !block.cost_groups ? ` ${e(block.regular_note)}` : ""} Holiday hours change, so check the day before.</p>
+` : ""}        <p class="holiday-note">${!gapList && block.by_day_note ? `${e(dated(block.by_day_note, today))} ` : ""}${!gapList && noHours.length && !foldNoHours ? `${e(block.no_hours_label ?? "No holiday hours posted")}: ${noHours.map(unknownLink).join(", ")}. ` : ""}${block.hours_source ? e(block.hours_source) : "From the organizers' pages"}, read ${readSpan}; costs are estimates from each card${[...eveItems, ...openDay].some((it) => outsidePrice(open.get(it.id), today)) ? ", some from news sites or guides, as named" : ""}.${block.regular_note && !block.cost_groups ? ` ${e(block.regular_note)}` : ""} Holiday hours change, so check the day before.</p>
 `;
     // The two day cards fill the width on desktop (design P2, 12-17). The notes sit under the Christmas Day card when the
     // Christmas Eve list is clearly longer, and beside it once Christmas Eve has passed, so no column is left empty.
@@ -631,7 +632,10 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
     return `<li><strong class="holiday-plan-label">${e(x.label)}</strong> ${priced || /^free/i.test(x.label) ? boldPrices(text).replace(/^Free\b/, "<strong>Free</strong>") : text.replace(/\bfree\b(?![^<]*>)/i, "<strong>$&</strong>")}</li>`;
   };
   const planId = (p) => p.label.toLowerCase().replace(/[^a-z0-9]+/g, "-");
-  const planBlock = (p) => `        <div class="holiday-plan${p.two_days ? " holiday-plan-two" : ""}"><h3 id="${planId(p)}">Plans for ${e(p.label)}</h3><p>${boldPrices(upper(copy(p.why)))}</p><ul class="holiday-pick-lines">${p.lines.filter((x) => x.steps || copy(x.text)).map(planLine).join("")}</ul></div>\n`;
+  // fold: lesser options close under one line (fold_label), so the days and the rain plan stay short on a phone (design P2, San Antonio 12-19).
+  const planList = (lines) => `<ul class="holiday-pick-lines">${lines.filter((x) => x.steps || copy(x.text)).map(planLine).join("")}</ul>`;
+  const planFold = (p) => (p.fold_label ? `<details class="holiday-news-more"><summary>${e(p.fold_label)}</summary>${planList(p.lines.filter((x) => x.fold))}</details>` : "");
+  const planBlock = (p) => `        <div class="holiday-plan${p.two_days ? " holiday-plan-two" : ""}"><h3 id="${planId(p)}">Plans for ${e(p.label)}</h3><p>${boldPrices(upper(copy(p.why)))}</p>${planList(p.lines.filter((x) => !x.fold))}${planFold(p)}</div>\n`;
   const picksAll = city.picks.filter((p) => (!p.until || today <= p.until) && !(p.from && today < p.from)).map((p) => {
     const list = p.ids.map(byId).filter((ev) => ev && !closedToday.has(ev.id) && (!p.sensory || today <= ev.sensory_until));
     if (p.lines) return { plan: planBlock(p), inDays: p.in_days };
