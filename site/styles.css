@@ -3083,6 +3083,16 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
 .holiday-days { gap: var(--s-4) var(--s-5); }
 @media (min-width: 760px) { .holiday-days { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .holiday-days-side > :is(ul, p):first-child { margin-top: 0; }
+.holiday-days h4 { margin: var(--s-4) 0 0; font-size: var(--t-base); color: var(--c-teal-900); }
+.holiday-card .holiday-day-rows { list-style: none; margin: var(--s-1) 0 0; padding: 0; }
+.holiday-day-rows li { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--s-3); max-width: none; padding: var(--s-2) 0; border-top: 1px solid var(--c-line); }
+.holiday-day-when { grid-column: 1 / -1; }
+.holiday-days-gap { margin: var(--s-4) 0 var(--s-2); }
+@media (min-width: 760px) {
+  .holiday-days.holiday-days-wide { grid-template-columns: minmax(0, 1fr); }
+  .holiday-days-wide .holiday-card > p { max-width: none; }
+  .holiday-day-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--s-7); }
+}
 .holiday-card { background: var(--c-surface); border-radius: var(--r-md); box-shadow: var(--shadow-card); padding: var(--s-4); scroll-margin-top: var(--s-8); }
 .holiday-card h3 { font-size: var(--t-lg); margin: 0; }
 .holiday-card p { margin: var(--s-2) 0 0; }

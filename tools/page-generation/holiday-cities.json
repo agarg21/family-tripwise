@@ -10393,7 +10393,7 @@
             "dec25_note": "noon show on AXS; Broadway.com also lists 4 p.m.",
             "dec24": "noon show, per AXS",
             "read": "2026-12-16",
-            "day_price": "From ≈ $904 for 4 (Broadway.com)"
+            "day_price": "From ≈ $904 for 4, per Broadway.com"
           },
           {
             "id": "nycb-nutcracker",
@@ -10475,7 +10475,8 @@
         ],
         "by_day": true,
         "hours_source": "From organizers, ticket sites and one parents' guide",
-        "regular_note": "* Regular hours: no change was listed for that day."
+        "regular_note": "* Regular hours: no change was listed for that day.",
+        "cost_groups": true
       },
       "also": {
         "observed_on": "2026-11-03",
@@ -10538,7 +10539,7 @@
           "name": "Under the Palms with Pentatonix at Brookfield Place",
           "place": "Winter Garden, Brookfield Place, Lower Manhattan (check in at 230 Vesey St, between Theory and Warby Parker)",
           "dates": "Wed Dec 2, 2026 at 7 p.m.; line opens 5 p.m.",
-          "table_when": "Wed Dec 2, 7 p.m.",
+          "table_when": "Wed Dec 2, 7 p.m.",
           "answer_when": "Wed Dec 2, 7 p.m. (sold out ahead, walk-ins if space)",
           "start_on": "2026-12-02",
           "end_on": "2026-12-02",
@@ -10714,6 +10715,7 @@
           "id": "dyker-heights-lights",
           "name": "Dyker Heights Christmas lights",
           "place": "Dyker Heights, Brooklyn: around 83rd to 86th Streets, 11th to 13th Avenues",
+          "table_place": "Dyker Heights, Brooklyn",
           "dates": "From about Nov 27; no official dates. Secret NYC's Dec 3 guide says the displays stay up through New Year's Eve; other sources put the end between Christmas and early January.",
           "table_when": "From about Nov 27, no official dates",
           "answer_when": "from about Nov 27",
@@ -10770,7 +10772,9 @@
         {
           "id": "grand-central-train-show",
           "name": "Holiday Train Show at Grand Central",
+          "table_name": "Grand Central Holiday Train Show",
           "place": "New York Transit Museum Gallery, Grand Central Terminal, Midtown: Shuttle Passage off the Main Concourse",
+          "table_place": "Grand Central Terminal, Midtown",
           "dates": "Open now through Feb 21, 2027, per the museum's 2026 sponsor deck; its visitor pages give no closing date. Gallery hours: weekdays 10 a.m. to 7:30 p.m., weekends 10 a.m. to 6 p.m. Closed Christmas Day, New Year's Day, MLK Day and Presidents' Day, per the museum.",
           "table_when": "Through Feb 21, 2027, per the museum",
           "answer_when": "through Feb 21, 2027, per the museum",
@@ -10809,7 +10813,9 @@
         {
           "id": "holiday-nostalgia-train",
           "name": "Holiday Nostalgia Train (1930s subway cars)",
+          "table_name": "1930s subway train rides",
           "place": "F and Q lines, Manhattan: 2 Av–Houston St to 96 St–2 Av",
+          "table_place": "F and Q lines, Manhattan",
           "dates": "Sundays, Nov 29 to Dec 27, 10 a.m. to 5 p.m. The Transit Museum says every Sunday between Thanksgiving and New Year's; the five dates are our reading.",
           "table_when": "Sundays, Nov 29 to Dec 27",
           "answer_when": "Sundays from Nov 29",
@@ -10877,11 +10883,13 @@
           "id": "hudson-yards-santa",
           "answer_tag": "weekdays",
           "name": "Here Comes Santa at Hudson Yards",
+          "table_name": "Santa at Hudson Yards",
           "place": "The Shops at Hudson Yards, Level 3 (by lululemon), Manhattan's West Side",
+          "table_place": "Hudson Yards, Level 3, Manhattan",
           "dates": "Weekdays (Mon to Fri), Nov 27 to Dec 23, 2026, 5 to 8 p.m.",
           "start_on": "2026-11-27",
           "end_on": "2026-12-23",
-          "table_when": "Weekdays Nov 27 to Dec 23, 5-8 p.m.",
+          "table_when": "Weekdays Nov 27 to Dec 23, 5-8 p.m.",
           "answer_when": "weekday evenings to Dec 23",
           "free": true,
           "cost_note": "Free: visits and photos with Santa are free and open to all.",
@@ -10919,8 +10927,9 @@
           "id": "macys-santaland",
           "name": "Macy's Santaland",
           "place": "Macy's Herald Square, Midtown Manhattan",
+          "table_place": "Herald Square, Manhattan",
           "dates": "Nov 27 to Dec 24, 2026, 10 a.m. to 9 p.m., per the Herald Square store page. Free slots open 7 days ahead.",
-          "table_when": "Nov 27 to Dec 24, 10 a.m.-9 p.m.",
+          "table_when": "Nov 27 to Dec 24, 10 a.m.-9 p.m.",
           "answer_when": "to Dec 24",
           "start_on": "2026-11-27",
           "end_on": "2026-12-24",
@@ -10972,7 +10981,9 @@
         {
           "id": "bfpl-santa",
           "name": "Selfies with Santa at Brookfield Place",
+          "table_name": "Brookfield Place Santa selfies",
           "place": "Winter Garden, Brookfield Place, Lower Manhattan",
+          "table_place": "Brookfield Place, Lower Manhattan",
           "dates": "Dec 5 to Dec 24, 2026; Tue to Sat 10 a.m. to 2 p.m. and 4 to 7 p.m., Sun 10 a.m. to 2 p.m. and 4 to 6 p.m., closed Mondays",
           "table_when": "Dec 5 to Dec 24; closed Mondays",
           "answer_when": "Dec 5 to 24",
@@ -11004,7 +11015,7 @@
           "name": "Santa's Corner at Bryant Park",
           "place": "Winter Village, Bryant Park, Midtown Manhattan",
           "dates": "Mon Dec 14 to Fri Dec 18, 2026, 10 a.m. to noon each day, per the park's event calendar.",
-          "table_when": "Dec 14-18, 10 a.m.-noon",
+          "table_when": "Dec 14-18, 10 a.m.-noon",
           "answer_when": "Dec 14-18 mornings",
           "start_on": "2026-12-14",
           "end_on": "2026-12-18",
@@ -11045,7 +11056,9 @@
         {
           "id": "herald-christmas-carousel",
           "name": "Christmas Carousel, Herald Holiday Fair",
+          "table_name": "Greeley Square Christmas Carousel",
           "place": "Greeley Square, Broadway at W 33rd St, near Herald Square",
+          "table_place": "Greeley Square, Midtown",
           "dates": "Nov 12, 2026 to Jan 2, 2027, 10 a.m. to 10 p.m. daily. Thanksgiving is the only closure its page names; no Christmas Day exception is posted.",
           "table_when": "Nov 12 to Jan 2",
           "start_on": "2026-11-12",
@@ -11085,6 +11098,7 @@
           "id": "bryant-park-rink",
           "name": "Bryant Park ice rink",
           "place": "Winter Village, Midtown Manhattan",
+          "table_place": "Bryant Park, Midtown",
           "dates": "Now to Feb 28, 2027, weather permitting; 8 a.m. to midnight daily Nov 19 to Jan 3, with no Christmas Day exception posted",
           "start_on": "2026-10-28",
           "end_on": "2027-02-28",
@@ -11291,8 +11305,9 @@
           "id": "winter-lantern-festival",
           "name": "Winter Lantern Festival, Staten Island",
           "place": "Snug Harbor Cultural Center, Staten Island (enter at Cottage Row and Chapel Road)",
+          "table_place": "Snug Harbor, Staten Island",
           "dates": "Thursdays to Sundays from 5 p.m., to Jan 10, 2027. Arrive by 8:30 p.m., the last entry on the festival's site; its ticket page and Snug Harbor say 9.",
-          "table_when": "Thu–Sun to Jan 10, from 5 p.m.",
+          "table_when": "Thu–Sun to Jan 10, from 5 p.m.",
           "start_on": "2026-11-19",
           "end_on": "2027-01-10",
           "free": false,
@@ -11329,8 +11344,9 @@
           "id": "winter-lantern-festival-queens",
           "name": "Winter Lantern Festival, Queens",
           "place": "Queens County Farm Museum, 73-50 Little Neck Pkwy, Floral Park, Queens",
+          "table_place": "Queens County Farm Museum",
           "dates": "Thursdays to Sundays from 5 p.m.; the ticket page sells dates to Jan 3, 2027. Arrive by 8:30 p.m., the last entry on the festival's site.",
-          "table_when": "Thu–Sun to Jan 3, from 5 p.m.",
+          "table_when": "Thu–Sun to Jan 3, from 5 p.m.",
           "answer_when": "to Jan 3",
           "start_on": "2026-11-19",
           "end_on": "2027-01-03",
@@ -11368,6 +11384,7 @@
           "id": "polar-express-kingston",
           "name": "The Polar Express train ride",
           "place": "Westbrook Lane Station, 55 Kingston Plaza Rd, Kingston, NY (Hudson Valley, outside the city)",
+          "table_place": "Kingston, NY, outside the city",
           "dates": "Nov 13 to Dec 30, 2026; departure times are not listed on the railroad's event page",
           "table_when": "Nov 13 to Dec 30",
           "start_on": "2026-11-13",
@@ -11401,7 +11418,9 @@
         {
           "id": "hp-forbidden-forest",
           "name": "Harry Potter: A Forbidden Forest Experience",
+          "table_name": "Harry Potter Forbidden Forest",
           "place": "Franklin D. Roosevelt State Park, Yorktown Heights, Westchester (north of the city, off Taconic State Parkway exit 16)",
+          "table_place": "Yorktown Heights, Westchester",
           "dates": "Open now to Jan 3, 2027, per the ticket page; timed entries start between 5:15 and 8:30 p.m. Its calendar showed no price for Dec 24 or 25 on Dec 15, so check before planning on Christmas.",
           "table_when": "Now to Jan 3, evenings",
           "answer_when": "now to Jan 3, evenings",
@@ -11479,9 +11498,11 @@
         {
           "id": "westchester-winter-wonderland",
           "name": "Westchester's Winter Wonderland drive-thru lights",
+          "table_name": "Winter Wonderland drive-thru lights",
           "place": "Kensico Dam Plaza, Valhalla, Westchester (by car only)",
+          "table_place": "Valhalla, Westchester",
           "dates": "Open now to Thu Dec 31, per the organiser; timed entries every 15 minutes from 5:30 to 9:45 p.m. The ticket page lists dates Dec 4 to 31 (read Dec 5).",
-          "table_when": "Now to Dec 31, 5:30 to 9:45 p.m.",
+          "table_when": "Now to Dec 31, 5:30 to 9:45 p.m.",
           "answer_when": "now to Dec 31, evenings",
           "start_on": "2026-11-27",
           "end_on": "2026-12-31",
@@ -11527,7 +11548,9 @@
         {
           "id": "amnh-origami-tree",
           "name": "Origami Holiday Tree at the Natural History Museum",
+          "table_name": "Natural History Museum origami tree",
           "place": "American Museum of Natural History, Upper West Side (Central Park West at 79th St)",
+          "table_place": "Upper West Side",
           "dates": [
             "On view Mon Nov 23, 2026 to January 20, per the museum's exhibitions list. Museum open daily 10 a.m. to 5:30 p.m.",
             {
@@ -11599,7 +11622,9 @@
         {
           "id": "met-christmas-tree",
           "name": "Christmas Tree and Neapolitan Crèche at The Met",
+          "table_name": "The Met Christmas tree",
           "place": "The Met Fifth Avenue, 1000 Fifth Ave, Upper East Side: Medieval Sculpture Hall, Gallery 305, Floor 1",
+          "table_place": "Fifth Avenue, Upper East Side",
           "dates": "On view through Wed Jan 6, 2027, but the Met is closed Wednesdays, so the last day to see it is Tue Jan 5. Sun to Tue and Thu 10 a.m. to 5 p.m.; Fri and Sat 10 a.m. to 9 p.m.; also closed Dec 25 and Jan 1.",
           "table_when": "To Tue Jan 5 (last open day)",
           "answer_when": "to Jan 5",
@@ -11784,7 +11809,9 @@
         {
           "id": "merchants-house-christmas-carol",
           "name": "A Christmas Carol at the Merchant's House",
+          "table_name": "Merchant's House Christmas Carol",
           "place": "Merchant's House Museum, 29 East 4th St, NoHo, Manhattan",
+          "table_place": "NoHo, Manhattan",
           "dates": [
             "Tue Nov 24, 2026 to Sun Jan 3, 2027. Most nights 7 p.m.; Saturdays 6 and 8 or 8:30 p.m.; Sundays 6 p.m.; Christmas Eve 4 and 6:30 p.m.; New Year's Eve 6 and 8:30 p.m.",
             {
@@ -11837,6 +11864,7 @@
           "id": "radio-city",
           "name": "Christmas Spectacular",
           "place": "Radio City Music Hall, Midtown Manhattan",
+          "table_place": "Radio City Music Hall, Midtown",
           "dates": "Nov 4, 2026 to Jan 4, 2027, 230 shows",
           "start_on": "2026-11-04",
           "end_on": "2027-01-04",
@@ -11916,6 +11944,7 @@
           "id": "elf-experience",
           "name": "The Elf Experience at HERO",
           "place": "HERO, Rink Level, Rockefeller Center, West 49th Street, Midtown Manhattan",
+          "table_place": "Rockefeller Center, Midtown",
           "dates": [
             "Open daily to Mon Jan 18, 2027, 10 a.m. to 10 p.m., with timed entry every 15 minutes, per the official site.",
             {
@@ -11923,7 +11952,7 @@
               "until": "2027-01-01"
             }
           ],
-          "table_when": "To Jan 18, 10 a.m.-10 p.m.",
+          "table_when": "To Jan 18, 10 a.m.-10 p.m.",
           "answer_when": "to Jan 18, timed entry",
           "start_on": "2026-11-14",
           "end_on": "2027-01-18",
@@ -11982,6 +12011,7 @@
           "id": "nycb-nutcracker",
           "name": "George Balanchine's The Nutcracker",
           "place": "David H. Koch Theater, Lincoln Center, Upper West Side",
+          "table_place": "Lincoln Center, Upper West Side",
           "dates": "Nov 27, 2026 to Jan 2, 2027, plus one extra sensory-friendly show after the run: Sun Jan 3, 2027, 1 p.m.",
           "table_when": "Nov 27 to Jan 2; sensory-friendly show Jan 3",
           "answer_when": "Nov 27 to Jan 2",
@@ -12037,6 +12067,7 @@
           "id": "big-apple-circus",
           "name": "Big Apple Circus",
           "place": "Marx Brothers Playground, 2nd Ave at E 96th St, Upper East Side, Manhattan",
+          "table_place": "2nd Ave at E 96th St, Manhattan",
           "dates": "Fri Nov 27, 2026 to Mon Jan 18, 2027. Showtimes vary by date; see the circus's ticketing page.",
           "table_when": "Nov 27 to Jan 18, shows about 2 hr 10 min",
           "answer_when": "Nov 27 to Jan 18",
@@ -12118,12 +12149,14 @@
         {
           "id": "ny-aquarium-holiday-tides",
           "name": "Holiday Tides at the New York Aquarium",
+          "table_name": "New York Aquarium Holiday Tides",
           "place": "New York Aquarium, Coney Island, Brooklyn",
+          "table_place": "Coney Island, Brooklyn",
           "dates": [
             "Sat Dec 26 to Thu Dec 31, 2026, 11 a.m. to 3 p.m., per the aquarium.",
             "The aquarium's winter hours (Nov 1 to Mar 25) list 10 a.m. to 3:30 p.m., with the park closing at 4:30."
           ],
-          "table_when": "Dec 26-31, 11 a.m.-3 p.m.",
+          "table_when": "Dec 26-31, 11 a.m.-3 p.m.",
           "answer_when": "Dec 26 to 31",
           "start_on": "2026-12-26",
           "end_on": "2026-12-31",
@@ -12169,7 +12202,9 @@
         {
           "id": "gansevoort-forest",
           "name": "Gansevoort Forest light display, Meatpacking District",
+          "table_name": "Gansevoort Forest lights",
           "place": "Gansevoort Plaza and the plazas along Ninth Avenue, Meatpacking District, Manhattan",
+          "table_place": "Meatpacking District, Manhattan",
           "dates": "Open now; the District lists \"through Sunday, January 18\" with no year (see Good to know). Lit as evening falls; no hours posted.",
           "table_when": "Now to Jan 18, after dark",
           "answer_when": "now to Jan 18, after dark",
@@ -12206,7 +12241,7 @@
           "name": "Fifth Avenue Holiday Open Streets (car-free)",
           "place": "Fifth Avenue from 48th to 57th Street, Midtown Manhattan (by Rockefeller Center and Saks)",
           "dates": "Sunday, Dec 13, 2026, noon to 6 p.m. The one date the Fifth Avenue Association lists.",
-          "table_when": "Sun Dec 13, noon-6 p.m.",
+          "table_when": "Sun Dec 13, noon-6 p.m.",
           "answer_when": "Sun Dec 13, noon-6 p.m.",
           "start_on": "2026-12-13",
           "end_on": "2026-12-13",
@@ -12235,11 +12270,12 @@
           "id": "lidl-holiday-markets-ny-nj",
           "name": "Lidl Holiday Market (New Jersey)",
           "place": "Outside NYC, at the Lidl store in Livingston, NJ",
+          "table_place": "Livingston, NJ, outside the city",
           "dates": [
             "Livingston, NJ: Sat-Sun Dec 19-20.",
             "Noon to 6 p.m. each day, rain or shine, per Lidl."
           ],
-          "table_when": "Dec 19-20, noon-6 p.m.",
+          "table_when": "Dec 19-20, noon-6 p.m.",
           "answer_when": "Dec 19-20 (Livingston, NJ), noon-6 p.m.",
           "start_on": "2026-12-12",
           "end_on": "2026-12-20",
@@ -12300,9 +12336,11 @@
         {
           "id": "times-square-wishing-wall",
           "name": "Times Square New Year's Eve Wishing Wall",
+          "table_name": "Times Square Wishing Wall",
           "place": "Times Square plaza between 45th and 46th Streets, Manhattan",
+          "table_place": "Times Square, Manhattan",
           "dates": "Tue Dec 1 to Tue Dec 29, 2026, 11 a.m. to 8 p.m.; closed Dec 25.",
-          "table_when": "Dec 1-29, 11 a.m.-8 p.m.; closed Dec 25",
+          "table_when": "Dec 1-29, 11 a.m.-8 p.m.; closed Dec 25",
           "answer_when": "Dec 1-29, daytime",
           "start_on": "2026-12-01",
           "end_on": "2026-12-29",
@@ -12325,7 +12363,9 @@
         {
           "id": "one-times-square",
           "name": "Past New Year's Eve balls at One Times Square",
+          "table_name": "New Year's Eve balls, One Times Square",
           "place": "One Times Square, 1475 Broadway, Times Square, Manhattan",
+          "table_place": "Times Square, Manhattan",
           "dates": [
             "Open now with timed tickets. Closed Thu Dec 31, per the venue. It posts no daily hours, so pick a time on its ticket page.",
             {
@@ -12383,9 +12423,11 @@
         {
           "id": "prospect-park-nye-fireworks",
           "name": "Prospect Park New Year's Eve fireworks",
+          "table_name": "Prospect Park New Year's fireworks",
           "place": "Grand Army Plaza, Prospect Park, Brooklyn",
+          "table_place": "Grand Army Plaza, Brooklyn",
           "dates": "Thu Dec 31, 2026: live music from 10 p.m., fireworks at midnight.",
-          "table_when": "Dec 31, 10 p.m.; fireworks midnight",
+          "table_when": "Dec 31, 10 p.m.; fireworks midnight",
           "answer_when": "Dec 31, midnight",
           "start_on": "2026-12-31",
           "end_on": "2026-12-31",
@@ -12413,9 +12455,11 @@
         {
           "id": "si-childrens-noon-year",
           "name": "Noon Year's Eve countdown at Staten Island Children's Museum",
+          "table_name": "Noon Year's Eve at the Children's Museum",
           "place": "Staten Island Children's Museum, 1000 Richmond Terrace, Building M, Staten Island",
+          "table_place": "1000 Richmond Terrace, Staten Island",
           "dates": "New Year's Eve, Thu Dec 31, 2026, 11:30 a.m. to 2:30 p.m., with countdown parties for noon and 2 p.m.",
-          "table_when": "Dec 31, 11:30 a.m. to 2:30 p.m.",
+          "table_when": "Dec 31, 11:30 a.m. to 2:30 p.m.",
           "answer_when": "New Year's Eve, midday",
           "start_on": "2026-12-31",
           "end_on": "2026-12-31",
@@ -12441,7 +12485,9 @@
         {
           "id": "winter-waterway-market",
           "name": "Winter Waterway Holiday Market (free Santa)",
+          "table_name": "Ferry terminal market, free Santa",
           "place": "NY Waterway Midtown Ferry Terminal, W 39th St and 12th Ave (Pier 79), Manhattan's West Side",
+          "table_place": "W 39th St ferry terminal, Manhattan",
           "dates": [
             {
               "text": "Sat Dec 12, Sat Dec 19 and Sun Dec 20, 2026,",
@@ -12542,6 +12588,7 @@
           "id": "st-john-divine",
           "name": "Cathedral of St. John the Divine",
           "place": "1047 Amsterdam Ave at 112th St, Morningside Heights, Manhattan",
+          "table_place": "Morningside Heights, Manhattan",
           "dates": [
             "Open Mon to Sat 9:30 a.m. to 5 p.m. and Sun noon to 5 p.m., per the cathedral.",
             {
@@ -12555,7 +12602,7 @@
             },
             "No end date is given for free entry."
           ],
-          "table_when": "Daily, 9:30 a.m.-5 p.m. (Sun from noon)",
+          "table_when": "Daily, 9:30 a.m.-5 p.m. (Sun from noon)",
           "answer_when": "daily; no end date posted",
           "start_on": "2026-12-16",
           "end_on": "2027-01-15",
@@ -12611,9 +12658,11 @@
         {
           "id": "bcm-kwanzaa",
           "name": "Kwanzaa at Brooklyn Children's Museum",
+          "table_name": "Kwanzaa, Brooklyn Children's Museum",
           "place": "Brooklyn Children's Museum, 145 Brooklyn Ave, Crown Heights, Brooklyn",
+          "table_place": "Crown Heights, Brooklyn",
           "dates": "Sat Dec 26 to Wed Dec 30, 2026, 10 a.m. to 5 p.m. each day, Monday and Tuesday included, per the museum. An artisan market runs Sat Dec 26 and Sun Dec 27 only.",
-          "table_when": "Dec 26-30, 10 a.m.-5 p.m.",
+          "table_when": "Dec 26-30, 10 a.m.-5 p.m.",
           "answer_when": "Dec 26 to 30",
           "start_on": "2026-12-26",
           "end_on": "2026-12-30",
@@ -12658,7 +12707,9 @@
         {
           "id": "new-victory-tilt",
           "name": "Tilt! An '80s Circus Thrill Ride",
+          "table_name": "Tilt! '80s circus show",
           "place": "New Victory Theater, 209 W 42nd St, Times Square, Manhattan",
+          "table_place": "W 42nd St, Times Square",
           "dates": "Now to Sun Jan 3, 2027, per the theater. Its show page lists no day-by-day times, so pick your date on the ticket calendar.",
           "table_when": "Now to Jan 3; check show dates",
           "answer_when": "now to Jan 3",
@@ -12693,9 +12744,11 @@
         {
           "id": "columbus-circle-stars",
           "name": "Holiday Under the Stars light show, Columbus Circle",
+          "table_name": "Columbus Circle light show",
           "place": "The Shops at Columbus Circle, 10 Columbus Circle, Manhattan (Great Room, ground floor)",
+          "table_place": "Columbus Circle, Manhattan",
           "dates": "Nightly to Jan 3, 2027: light shows every 30 minutes from 5 p.m. to midnight, per the mall. No Christmas hours are posted.",
-          "table_when": "Nightly to Jan 3, every 30 min from 5 p.m.",
+          "table_when": "Nightly to Jan 3, every 30 min from 5 p.m.",
           "answer_when": "nightly to Jan 3",
           "start_on": "2026-11-09",
           "end_on": "2027-01-03",
@@ -12722,8 +12775,9 @@
         {
           "id": "mcny-gingerbread",
           "name": "Gingerbread NYC at the Museum of the City of New York",
+          "table_name": "Gingerbread NYC",
           "place": "Museum of the City of New York, 1220 Fifth Ave at 103rd St, East Harlem, Manhattan",
-          "table_place": "Museum of the City of New York, Fifth Ave at 103rd St",
+          "table_place": "Museum of the City of New York, East Harlem",
           "dates": [
             "On view to Mon Jan 18, 2027. Open Mon to Fri 10 a.m. to 5 p.m. (Wed to 9 p.m.), Sat and Sun 10 a.m. to 6 p.m.",
             {
@@ -12789,7 +12843,9 @@
         {
           "id": "hudson-yards-lights",
           "name": "Free light show at Hudson Yards",
+          "table_name": "Hudson Yards light show",
           "place": "Public Square and Gardens, Hudson Yards, Manhattan's West Side",
+          "table_place": "Hudson Yards, Manhattan",
           "dates": [
             "Vessel light show: daily to Jan 7, 2027, every 30 minutes from 4 p.m.",
             {
@@ -13093,7 +13149,8 @@
         "more_label": "Also open: dim sum in Chinatown",
         "sources_note": "from the restaurants' own pages and two local guides; three phone numbers come from OpenTable and NYC Tourism",
         "lead_all_in": true
-      }
+      },
+      "table_wide_names": true
     },
     "chicago": {
       "compact_cards": true,
