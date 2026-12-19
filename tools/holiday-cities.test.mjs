@@ -2025,6 +2025,7 @@ test("A day plan is its own full-width block: never inside a list item, linked f
       assert.equal(section.indexOf('class="holiday-plan"') < section.indexOf('class="holiday-picks"'), first, `${slug} ${d}: order`);
       const block = section.match(/<div class="holiday-plan">[^\n]*/)[0];
       assert.match(block, /<strong class="holiday-nowrap">(?:from\s)?≈/i);
+      assert.doesNotMatch(block, /href="[^"]*</, `${slug} ${d}: no markup inside a link address`);
       assert.doesNotMatch(block.replace(/<strong[^>]*>[^<]*<\/strong>/g, ""), /≈\s\$[\d,]+(?: to \$[\d,]+)? for 4/, `${slug} ${d}: every price for 4 is bold`);
     }
     assert.doesNotMatch(page("2026-12-31"), /holiday-plan"|#dec-26-to-30/, slug);
@@ -2116,6 +2117,9 @@ test("Las Vegas, Dec 26 to 30 (read Dec 19): one line per day, the total follows
     assert.equal(card(id, gone), "", id);
   }
   assert.doesNotMatch(card("springs-preserve-kids-free", "2026-12-28"), /Wildlife Warriors|Christmas Day/);
+  // The news line carries the opening days every day it shows (integrity P2: it read as open on closed days).
+  for (const day of ["2026-12-19", "2026-12-25", "2026-12-29"]) assert.match(page(day), /Kids free at Springs Preserve<\/a>: open Thu to Mon/, day);
+  assert.match(page("2026-12-25"), /open Thu to Mon, closed Dec 25/);
   const xmas = page("2026-12-19").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)[0].split("<h3>Christmas Day");
   assert.match(xmas[0], /#springs-preserve-kids-free">[^<]*<\/a>: 9 a\.m\. to 4 p\.m\./);
   assert.match(xmas[1], /Not on:[^\n]*#springs-preserve-kids-free/);

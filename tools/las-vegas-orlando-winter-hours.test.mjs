@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 import { buildDay } from "./page-generation/holiday-hours-box.mjs";
-import { lasVegasHolidayVenues, lasVegasHolidayWording, renderLasVegasHolidayHours } from "./page-generation/las-vegas-winter-hours.mjs";
+import { lasVegasHolidayVenues, lasVegasHolidayWording, renderLasVegasHolidayHours, springsPreserveOffer } from "./page-generation/las-vegas-winter-hours.mjs";
 import { orlandoHolidayVenues, renderOrlandoHolidayHours } from "./page-generation/orlando-winter-hours.mjs";
 
 const pages = {
@@ -70,4 +70,9 @@ test("claims the pages cannot confirm stay hedged, and links land", () => {
   for (const city of ["las-vegas", "orlando"]) for (const id of ["holiday-xmas-title", "new-years-eve"]) {
     if (buildDay() <= "2026-12-24") assert.ok(read(`holidays/${city}-christmas-with-kids.html`).includes(`id="${id}"`), `${city} ${id}`);
   }
+});
+
+test("Springs Preserve's free-child offer leaves the Las Vegas guides after Jan 31, 2027", () => {
+  assert.equal(springsPreserveOffer("x", "2027-01-31"), "x");
+  assert.equal(springsPreserveOffer("x", "2027-02-01"), "");
 });

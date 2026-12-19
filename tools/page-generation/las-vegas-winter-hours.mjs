@@ -48,6 +48,9 @@ export function lasVegasHolidayWording(today = buildDay()) {
   };
 }
 
+// Springs Preserve: free child ages 3-17 with each paid adult, ticket window only, Dec 1 to Jan 31, 2027 (official page read Dec 19).
+export const springsPreserveOffer = (text, today = buildDay()) => (today <= "2027-01-31" ? text : "");
+
 export function lasVegasHolidayVenues(today = buildDay()) {
   if (today > LAST_DAY) return [];
   return venues.map(({ venue, hours, closed, notes }) => ({ venue, hours: typeof hours === "function" ? hours(today) : hours, note: notes(today), closed: closedText(ahead(closed, today)) }));

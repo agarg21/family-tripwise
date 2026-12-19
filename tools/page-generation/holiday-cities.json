@@ -17328,7 +17328,7 @@
               "label": "Sun, Dec 27",
               "text": [
                 {
-                  "text": "{link:springs-preserve-kids-free|Springs Preserve}, gardens, museums and playgrounds, 9 a.m. to 4 p.m., {cost:springs-preserve-kids-free}: kids get in free with paying adults if you buy at the window. A wildlife activity for ages 5 to 12 starts at 1 p.m.",
+                  "text": "{link:springs-preserve-kids-free|Springs Preserve}, gardens, museums and playgrounds, 9 a.m. to 4 p.m., last entry 3 p.m., {cost:springs-preserve-kids-free}: one child free with each paying adult, only at the ticket window. Wildlife activity for ages 5 to 12 at 1 p.m.",
                   "until": "2026-12-27"
                 }
               ]
@@ -17337,7 +17337,7 @@
               "label": "Mon, Dec 28",
               "text": [
                 {
-                  "text": "a free day on the Strip: {url:https://travelnevada.com/animals-aquariums/flamingo-wildlife-habitat-2/|flamingos at the Flamingo hotel} in the morning, then {link:bellagio-conservatory|the Bellagio holiday display}. {url:https://travelnevada.com/shows/fountains-of-bellagio/|Its fountains} start at 3 p.m. Parking may cost.",
+                  "text": "a free day on the Strip: {url:https://travelnevada.com/animals-aquariums/flamingo-wildlife-habitat-2/|flamingos at the Flamingo hotel} in the morning (usual hours 7 a.m. to 8 p.m., so check first), then {link:bellagio-conservatory|the Bellagio holiday display}. {url:https://travelnevada.com/shows/fountains-of-bellagio/|Its fountains} start at 3 p.m. Parking may cost.",
                   "until": "2026-12-28"
                 }
               ]
@@ -17346,7 +17346,7 @@
               "label": "Tue, Dec 29",
               "text": [
                 {
-                  "text": "{link:discovery-holidays|DISCOVERY Children's Museum}, hands-on and indoors, 10 a.m. to 5 p.m., {cost:discovery-holidays}. Its garage is free for cars under 7 feet.",
+                  "text": "{link:discovery-holidays|DISCOVERY Children's Museum}, indoor play, 10 a.m. to 5 p.m., {cost:discovery-holidays}. Its garage is free for cars under 7 feet.",
                   "until": "2026-12-29"
                 }
               ]
@@ -17355,7 +17355,7 @@
               "label": "Wed, Dec 30",
               "text": [
                 {
-                  "text": "the free {link:mystic-falls|laser show at Sam's Town}, hourly from 4 p.m., indoors. Then {link:ethel-m-cactus-garden|the lit cactus garden} in Henderson, 5 to 10 p.m., {cost:ethel-m-cactus-garden}. Allow time for the drive.",
+                  "text": "a free morning, then the free {link:mystic-falls|laser show at Sam's Town}, east of the Strip, hourly from 4 p.m., indoors. End at {link:ethel-m-cactus-garden|the lit cactus garden} in Henderson, 5 to 10 p.m., {cost:ethel-m-cactus-garden}.",
                   "until": "2026-12-30"
                 }
               ]
@@ -17364,23 +17364,33 @@
               "label": "Cold, windy or wet?",
               "text": [
                 {
-                  "text": "on Sunday, swap in {link:discovery-holidays|DISCOVERY}, open noon to 5 p.m. On Monday, pick {link:natural-history-museum|the Natural History Museum}, 9 a.m. to 4 p.m.",
+                  "text": "Wet Sunday: do {link:discovery-holidays|DISCOVERY} that day, from noon. Move {link:springs-preserve-kids-free|Springs Preserve} to Monday and the free Strip day to Tuesday. The total stays the same.",
                   "until": "2026-12-27"
                 },
                 {
-                  "text": "pick {link:natural-history-museum|the Natural History Museum}, 9 a.m. to 4 p.m., {cost:natural-history-museum}.",
+                  "text": "today, skip the flamingos: {link:bellagio-conservatory|the Bellagio display} is indoors. On Wednesday, skip the cactus garden.",
                   "from": "2026-12-28",
+                  "until": "2026-12-28"
+                },
+                {
+                  "text": "{link:discovery-holidays|DISCOVERY} and the laser show are indoors. Skip the cactus garden on a wet Wednesday.",
+                  "from": "2026-12-29",
+                  "until": "2026-12-29"
+                },
+                {
+                  "text": "skip the cactus garden. {link:natural-history-museum|The Natural History Museum} is indoors, 9 a.m. to 4 p.m., {cost:natural-history-museum}.",
+                  "from": "2026-12-30",
                   "until": "2026-12-30"
                 }
               ]
             },
             {
               "label": "One big night",
-              "text": "{link:magical-forest|Magical Forest}: rides, a 50-foot slide and mini golf, from 5:30 p.m., ≈ $100 to $120 for 4, per local guides."
+              "text": "add {link:magical-forest|Magical Forest}: rides, a 50-foot slide and mini golf, from 5:30 p.m., ≈ $100 to $120 for 4 on top, per local guides."
             },
             {
               "label": "Kids who fade early",
-              "text": "{link:glittering-lights|Glittering Lights}: they stay in the car, from 4:30 p.m., ≈ $39 to $44 a car."
+              "text": "{link:glittering-lights|Glittering Lights}: they stay in the car, from 4:30 p.m., ≈ $39 to $44 for 4, one ticket per car."
             }
           ]
         },
@@ -17417,7 +17427,8 @@
             "mystic-falls",
             "silverton-santa",
             "bass-pro-santa",
-            "summerlin-parade"
+            "summerlin-parade",
+            "kwanzaa-theatre"
           ],
           "why": [
             {
@@ -18302,9 +18313,9 @@
             "Performances, plus a ceremony for kids finishing the city's Rites of Passage program",
             "Indoors, and over by 4 p.m."
           ],
-          "extra": "We saw no parking notes.",
+          "extra": "The city's notice doesn't cover parking; ask at 702-229-4800.",
           "extra_label": "Parking",
-          "watch": "Seating is first come, first served; the lobby opens an hour early. The city gives no age guide. Questions: 702-229-4800.",
+          "watch": "Seating is first come, first served; the lobby opens an hour early. The city gives no age guide.",
           "observed_on": "2026-12-19",
           "sources": [
             {
@@ -18353,7 +18364,7 @@
           {
             "id": "springs-preserve-kids-free",
             "short": "Springs Preserve",
-            "dec24": "9 a.m. to 4 p.m., last entry 3 p.m.",
+            "dec24": "9 a.m. to 4 p.m., last entry 3 p.m.; kids free only at the ticket window",
             "dec25": "closed"
           },
           {
@@ -18477,9 +18488,16 @@
         },
         {
           "from": "2026-12-19",
+          "until": "2026-12-25",
+          "name": "Kids free at Springs Preserve",
+          "text": "open Thu to Mon, closed Dec 25. To Jan 31, one child free with each paying adult, only at the ticket window: ≈ $38 for 4 instead of ≈ $60.",
+          "href": "#springs-preserve-kids-free"
+        },
+        {
+          "from": "2026-12-26",
           "until": "2027-01-03",
           "name": "Kids free at Springs Preserve",
-          "text": "one child free with each paying adult to Jan 31, only at the ticket window: ≈ $38 for 4 instead of ≈ $60.",
+          "text": "open Thu to Mon. To Jan 31, one child free with each paying adult, only at the ticket window: ≈ $38 for 4 instead of ≈ $60.",
           "href": "#springs-preserve-kids-free"
         },
         {

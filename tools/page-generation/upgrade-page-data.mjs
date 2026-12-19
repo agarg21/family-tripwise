@@ -3,7 +3,7 @@ import { garfieldView } from "../garfield-admission.mjs";
 import { chicagoHolidayWording } from "./chicago-winter-hours.mjs";
 import { sanDiegoHolidayWording } from "./san-diego-winter-hours.mjs";
 import { sanAntonioHolidayWording } from "./san-antonio-winter-hours.mjs";
-import { lasVegasHolidayWording } from "./las-vegas-winter-hours.mjs";
+import { lasVegasHolidayWording, springsPreserveOffer } from "./las-vegas-winter-hours.mjs";
 import { newYorkHolidayWording } from "./new-york-city-winter-hours.mjs";
 
 const garfieldAdmission = garfieldView();
@@ -1021,7 +1021,7 @@ export const activityPages = {
         setting: "Indoor museums plus outdoor gardens and trails",
         timeEstimate: "2-4 hrs",
         familyAdmissionEstimate: "≈ $60 for 4",
-        costBasis: "$18.95 adult, $10.95 ages 3-17, 2 and under free (visitor price)",
+        costBasis: "$18.95 adult, $10.95 ages 3-17, 2 and under free (visitor price)" + springsPreserveOffer(". ≈ $38 at the ticket window to Jan 31, 2027: one child free with each paying adult"),
         inclusions: "Four general-admission tickets.",
         exclusions: "Special events, classes, transport and food.",
         currentCheck: "Open Thu-Mon 9 a.m.-4 p.m., last entry 3 p.m.; closed Christmas Day",
@@ -1143,7 +1143,7 @@ export const activityPages = {
       ["Ages 6 to 10", "Shark Reef or Adventuredome", "Shark Reef costs about half as much. At Adventuredome, check heights first."],
       ["Free day", "Flamingos, then the Bellagio", "Both are on the center Strip. Fountains start at 3 p.m., noon on weekends."],
       ["Hot or rainy", "DISCOVERY, Shark Reef or Omega Mart", "All indoors. Pick by age: 1 to 9, any age, or 8 and up."],
-      ["Off the Strip", "Red Rock or Springs Preserve", "Red Rock is $20 a car with a reservation. Springs Preserve is about $60 and closed Tuesday and Wednesday."]
+      ["Off the Strip", "Red Rock or Springs Preserve", "Red Rock is $20 a car with a reservation. Springs Preserve is about $60" + springsPreserveOffer(" (about $38 at the ticket window to Jan 31, 2027)") + " and closed Tuesday and Wednesday."]
     ],
     detailsEyebrow: "Check before you buy",
     detailsTitle: "Check these before you buy",
@@ -2172,7 +2172,7 @@ export const itineraryPages = {
         { label: "DISCOVERY visit basics", text: "Built for ages 0 to 12. Strollers are allowed, with stroller parking next to Toddler Town. Your own snacks are fine in set areas. No lockers.", source: "https://discoverykidslv.org/about/faq/", sourceLabel: "DISCOVERY FAQ", checked: "November 7, 2026" },
         { label: "Fremont Street light show", text: "Free. Every hour from 6 p.m. to 2 a.m., about 6 to 8 minutes.", source: "https://vegasexperience.com/viva-vision-light-show-schedule/", sourceLabel: "Viva Vision schedule", checked: "December 9, 2026" },
         { label: "Shark Reef Aquarium", text: "$29.99 from age 13 (our reading: the seller lists adults and ages 5 to 12 only) and $24.99 for ages 5 to 12, taxes and fees included, with a virtual reality add-on. Free at 4 and under. Open 10 a.m. to 8 p.m. daily. Price shown for a Sunday in late December; other days may differ.", source: "https://www.vegas.com/attractions/on-the-strip/mandalay-bay-shark-reef/", sourceLabel: "Vegas.com, a ticket seller" },
-        { label: "Springs Preserve", text: "Thursday to Monday, 9 a.m. to 4 p.m. Its visit page, in an undated copy, gives last entry as 3 p.m. Visitors $18.95 an adult and $10.95 for ages 3 to 17; free at 2 and under. Closed Thanksgiving and Christmas Day.", source: "https://www.springspreserve.org/visitor-information/tickets.html", sourceLabel: "Springs Preserve tickets page" },
+        { label: "Springs Preserve", text: "Thursday to Monday, 9 a.m. to 4 p.m. Its visit page, in an undated copy, gives last entry as 3 p.m. Visitors $18.95 an adult and $10.95 for ages 3 to 17; free at 2 and under." + springsPreserveOffer(" To January 31, 2027, one child gets in free with each paying adult, only at the ticket window (read December 19).") + " Closed Thanksgiving and Christmas Day.", source: "https://www.springspreserve.org/visitor-information/tickets.html", sourceLabel: "Springs Preserve tickets page" },
         { label: "Red Rock Canyon scenic drive", text: "$20 a car for the day. From October 1 to May 31 you need a timed-entry reservation to enter between 8 a.m. and 5 p.m.", source: "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon-national-conservation-area/planning-your-visit", sourceLabel: "Bureau of Land Management" },
         { label: "Adventuredome", text: "Indoor ride park at Circus Circus. The unlimited ride pass was $60 for anyone over 48 inches, taxes and fees included, on an October 17 copy of Expedia's page; the smaller-kid price was not shown. Its own site posts no price.", source: "https://www.expedia.com/things-to-do/null.a51005848.activity-details", sourceLabel: "Expedia, a ticket seller" },
         { label: "Deuce bus", text: "Runs on the Strip and Downtown. 24 hours is $8 an adult. Ages 6 to 17 can qualify for the $4 reduced fare; 5 and under ride free with an adult.", source: "https://www.rtcsnv.com/ways-to-travel/fares-passes/", sourceLabel: "RTC bus fares", checked: "December 9, 2026" }
@@ -2222,7 +2222,7 @@ export const itineraryPages = {
       ["Day 2 is a Monday", "All three days", "Trade Day 2 with Day 3", "No change", "The museum does open on some school-break Mondays"],
       ["Rain, wind or high heat", "Days 2 and 3, mostly indoors", "Adventuredome, the indoor ride park, instead of the Strip walk", "Up to about $240 if all four ride and are over 48 inches (Expedia, October)", "Height rules and the smaller-kid price, which was not shown"],
       ["You have a car", "Days 1 and 2", "Red Rock Canyon instead of Shark Reef", "$20 a car", "A timed-entry slot, needed October to May"],
-      ["You want gardens and trails", "Days 1 and 2", "Springs Preserve instead of Shark Reef", "About $60", "Closed Tuesdays and Wednesdays; last entry 3 p.m."],
+      ["You want gardens and trails", "Days 1 and 2", "Springs Preserve instead of Shark Reef", "About $60" + springsPreserveOffer(", or $38 at the ticket window to Jan 31, 2027"), "Closed Tuesdays and Wednesdays; last entry 3 p.m."],
       ["Older kids", "Day 1 and the light show", "Big Apple Coaster or Omega Mart instead of the museum", "Coaster about $103; Omega Mart from about $170 to $180 plus any fees", "54 inches for the coaster; Omega Mart's kids' ticket age"]
     ],
     baseHandoff: {

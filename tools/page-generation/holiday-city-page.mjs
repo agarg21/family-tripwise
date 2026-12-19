@@ -571,7 +571,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const planLine = (x) => {
     const text = upper(copy(x.text)).replace(/(\d) ([ap]\.m\.)/g, "$1&nbsp;$2");
     const priced = /≈/.test(x.label + text);
-    return `<li><strong class="holiday-plan-label">${e(x.label)}</strong> ${priced || /^free/i.test(x.label) ? boldPrices(text).replace(/^Free\b/, "<strong>Free</strong>") : text.replace(/\bfree\b/i, "<strong>$&</strong>")}</li>`;
+    return `<li><strong class="holiday-plan-label">${e(x.label)}</strong> ${priced || /^free/i.test(x.label) ? boldPrices(text).replace(/^Free\b/, "<strong>Free</strong>") : text.replace(/\bfree\b(?![^<]*>)/i, "<strong>$&</strong>")}</li>`;
   };
   const planId = (p) => p.label.toLowerCase().replace(/[^a-z0-9]+/g, "-");
   const planBlock = (p) => `        <div class="holiday-plan"><h3 id="${planId(p)}">Plans for ${e(p.label)}</h3><p>${boldPrices(upper(copy(p.why)))}</p><ul class="holiday-pick-lines">${p.lines.filter((x) => copy(x.text)).map(planLine).join("")}</ul></div>\n`;
