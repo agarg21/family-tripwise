@@ -41,20 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "ldee92bf9dd7c": "2026-12-19T07:00Z",
-    "t82ae506f62be": "2026-12-19T07:00Z",
-    "l7887e75c3183": "2026-12-19T07:00Z",
-    "t3c8f7ad03272": "2026-12-19T07:00Z",
-    "l002ebad16fc5": "2026-12-19T07:00Z",
-    "t74700cd6ccae": "2026-12-19T07:00Z",
-    "lcddc2a16679e": "2026-12-19T07:00Z",
-    "t133fc2d0e71c": "2026-12-19T07:00Z",
-    "l6a244966b50b": "2026-12-19T07:00Z",
-    "t4c5dfcb67f23": "2026-12-19T07:00Z",
-    "lc78be482334d": "2026-12-19T12:00Z",
-    "t5cd40cc2fe49": "2026-12-19T12:00Z",
-    "l5a4624429d3d": "2026-12-19T12:00Z",
-    "t690ecf681add": "2026-12-19T12:00Z",
     "l63ac4e65ab6f": "2026-12-19T17:00Z",
     "t359fefe4c79a": "2026-12-19T17:00Z",
     "l5d1e77de54c3": "2026-12-19T17:00Z",
@@ -582,9 +568,20 @@
     "l6f41d95f5990": "2026-12-24T04:00Z",
     "t059532470c94": "2026-12-24T04:00Z",
     "l5167a2a16bf8": "2026-12-24T04:00Z",
-    "tae13ce2ac812": "2026-12-24T04:00Z"
+    "tae13ce2ac812": "2026-12-24T04:00Z",
+    "l3e0a85112f98": "2026-12-24T12:00Z",
+    "tc7b343b391d4": "2026-12-24T12:00Z",
+    "lee0afebd3ff7": "2026-12-24T12:00Z",
+    "t281d7d9850da": "2026-12-24T12:00Z",
+    "lf670ce579d50": "2026-12-24T12:00Z",
+    "tb7b11a649baf": "2026-12-24T12:00Z",
+    "ld9e43f8fa052": "2026-12-24T12:00Z",
+    "t4af3f56e7a21": "2026-12-24T12:00Z"
   },
   "recent": [
+    {"k":"3e0a85112f98","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/ice-castles-montreal-new-hampshire-nyc-train-2027/","h":"For just $77, this winter train takes you from NYC to Montreal, where the first Ice Castles in Québec opens in January…","p":"2026-12-19T12:00Z","fs":"2026-12-19T12:04Z","t":"2026-12-19T12:00Z","s":7,"g":{"fit":["city:New York City","topic:lights"],"novelty":["first","opens","published<24h"],"actionable":["price:$7"]},"f":"t-7ad4221d81","pr":"normal"},
+    {"k":"f670ce579d50","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/letters-to-the-editor/2026/12/19/christmas-traditions-pope-leo-xiv-vaccines-russia-ukraine-vrdolyak-trump-bears-stadiums-hospital","h":"The gift of Christmas traditions, past and present","p":"2026-12-19T12:00Z","fs":"2026-12-19T12:04Z","t":"2026-12-19T12:00Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"d9e43f8fa052","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/weather/2026/12/19/grab-the-jackets-a-big-cooldown-is-coming-for-christmas/","h":"Grab the Jackets! A BIG Cooldown Is Coming for Christmas","p":"2026-12-19T11:54Z","fs":"2026-12-19T12:04Z","t":"2026-12-19T11:54Z","s":6,"g":{"fit":["city:San Antonio (local outlet)","topic:christmas"],"novelty":["returns","published<24h"],"actionable":["date:saturday"]}},
     {"k":"5bd4cffddf4c","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/holiday-travel-rush-already-underway-in-tri-state-area/","h":"Holiday travel rush already underway in Tri-State Area","p":"2026-12-19T04:21Z","fs":"2026-12-19T04:59Z","t":"2026-12-19T04:21Z","s":7,"g":{"fit":["city:New York City","topic:holiday,christmas"],"novelty":["new","published<24h"],"actionable":["date:friday"]},"f":"t-92c209f9bc","pr":"normal"},
     {"k":"3de3a36cedec","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/churches-in-harlem-look-for-new-ways-to-connect/","h":"Churches in Harlem look for new ways to connect","p":"2026-12-19T02:40Z","fs":"2026-12-19T04:59Z","t":"2026-12-19T02:40Z","s":6,"g":{"fit":["city:New York City","family:families"],"novelty":["new","2026","published<24h"],"actionable":[]}},
     {"k":"6f41d95f5990","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/king-tides-rail-disruptions/","h":"King tides will disrupt Southern California rail service during Christmas","p":"2026-12-19T02:15Z","fs":"2026-12-19T04:59Z","t":"2026-12-19T02:15Z","s":4,"g":{"fit":["city:San Diego (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:december 22"]}},
@@ -601,9 +598,6 @@
     {"k":"b644b5329b56","c":"San Diego","o":"kpbs.org","n":"KPBS (Arts & Culture)","u":"https://www.kpbs.org/news/arts-culture/2026/12/18/italian-americans-celebrate-the-feast-of-the-seven-fishes","h":"Italian Americans celebrate the Feast of the Seven Fishes","p":"2026-12-18T22:22Z","fs":"2026-12-19T04:59Z","t":"2026-12-18T22:22Z","s":4,"g":{"fit":["city:San Diego (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
     {"k":"bd75b6932f5e","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego/peak-holiday-travel-days-expectations/","h":"Holiday travel period begins at San Diego airport","p":"2026-12-18T22:20Z","fs":"2026-12-18T23:04Z","t":"2026-12-18T22:20Z","s":5,"g":{"fit":["city:San Diego","topic:holiday"],"novelty":["published<24h"],"actionable":["date:january 4"]}},
     {"k":"4dca2481f7fc","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/literacy-workshops-help-san-diego-county-tribal-communities-preserve-culture-through-storytelling","h":"Literacy workshops help San Diego County tribal communities preserve culture through storytelling","p":"2026-12-18T22:08Z","fs":"2026-12-18T23:04Z","t":"2026-12-18T22:08Z","s":6,"g":{"fit":["city:San Diego","family:children"],"novelty":["new","published<24h"],"actionable":[]}},
-    {"k":"1880c71060fe","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/sanford-supportive-housing-holiday-party-warley-park/74670115","h":"Holiday party warms hearts at Sanford community made for those coming out of homelessness","p":"2026-12-18T21:05Z","fs":"2026-12-18T22:04Z","t":"2026-12-18T21:05Z","s":9,"g":{"fit":["city:Orlando","family:families","topic:holiday"],"novelty":["first","published<24h"],"actionable":["place:warley park"]},"e":["warley park"],"f":"t-befe674c14","pr":"normal"},
-    {"k":"d1a6c8523bca","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/music/live-music-picks-previews/trans-siberian-orchestra-are-back-in-orlando-with-revamped-ghosts-of-christmas-eve-show/","h":"Trans-Siberian Orchestra are back in Orlando with revamped 'Ghosts of Christmas Eve' show","p":"2026-12-18T21:01Z","fs":"2026-12-18T21:04Z","t":"2026-12-18T21:01Z","s":7,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["this year","new","first","published<24h"],"actionable":["date:christmas eve"]},"f":"t-4b22a4dea7","pr":"normal"},
-    {"k":"236e4b829987","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/leesburg-unveils-121m-susan-street-sports-complex-ahead-grand-opening/4S2JQQ2PJVDJHDG3YC3HK7LAWM/","h":"Leesburg unveils $12.1M Susan Street Sports Complex ahead of grand opening","p":"2026-12-18T20:53Z","fs":"2026-12-18T21:04Z","t":"2026-12-18T20:53Z","s":7,"g":{"fit":["city:Orlando (local outlet)","topic:grand opening"],"novelty":["unveils","grand opening","unveil","published<24h"],"actionable":["date:dec. 30","price:$1"]},"f":"t-4db0aee584","pr":"normal"},
-    {"k":"822937ca595e","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/18/osceola-county-teacher-accused-of-hurting-a-child-at-a-school/","h":"Osceola County teacher accused of hurting a child at a school","p":"2026-12-18T20:01Z","fs":"2026-12-18T20:04Z","t":"2026-12-18T20:01Z","s":3,"g":{"fit":["city:Orlando (local outlet)","family:child"],"novelty":["published<24h"],"actionable":[]}}
+    {"k":"1880c71060fe","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/sanford-supportive-housing-holiday-party-warley-park/74670115","h":"Holiday party warms hearts at Sanford community made for those coming out of homelessness","p":"2026-12-18T21:05Z","fs":"2026-12-18T22:04Z","t":"2026-12-18T21:05Z","s":9,"g":{"fit":["city:Orlando","family:families","topic:holiday"],"novelty":["first","published<24h"],"actionable":["place:warley park"]},"e":["warley park"],"f":"t-befe674c14","pr":"normal"}
   ]
 }
