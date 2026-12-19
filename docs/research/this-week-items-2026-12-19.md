@@ -1,0 +1,12 @@
+# Dec 19 sweep: two free holiday items and the deal checks behind the Dec 20 posts (QUEUE G05)
+
+| Source | Read | Observed | Used |
+|---|---|---|---|
+| hudsonyardsnewyork.com carousel, light show and getting-there pages | Dec 19 (earlier run today, docs/research/holiday-nyc-dec26-30-2026-12-19.md) | Free carousel Dec 3 to 30, noon to 7; Dec 24, 11 to 4; closed Dec 25. Free Vessel light show Dec 14 to Jan 7, every 30 minutes from 4 p.m. | New /this-week/ card; not read again |
+| alamobowl.com River Rally, Fan Zone and schedule pages | Dec 19 (earlier run today, docs/research/holiday-san-antonio-dec26-30-2026-12-19.md) | Free rally Dec 27, 5 p.m., Arneson River Theatre; free Fan Zone Dec 29, 4 to 7:30 p.m. | New /this-week/ card, Dec 20 post; not read again |
+| royalcaribbean.com/terms-and-conditions/promotions | stored copy Dec 19 00:41 UTC | 60% off the 2nd guest and $0 fares for the 3rd and 4th still book Dec 8 to Jan 4, same holiday and spring blackouts. New: "Dash For Deals", book Dec 17 to 21, sailings from Dec 18, $125/$200/$400 on 5 nights or fewer, $225/$300/$800 on 6 or more (Inside or Ocean View / Balcony / Suite); Europe & Alaska kicker, Dec 17 to 21, $25 to $150; early bird savings for June 2027 or later, $75/$125/$300, one to Dec 20 and one to Jan 31 | No page change: no fares, and the copy we read does not say if Dash For Deals is per cabin |
+| fox5vegas.com, Oct 29, 2026 (news) | Dec 19 | Springs Preserve: "one free child admission for each paid adult general admission purchased in person", Dec 1 to Jan 31; $9.95 Nevada resident, $18.95 others | Agrees with the Las Vegas pages; see below |
+| sixflags.com Fiesta Texas and Great America daily-tickets pages | not read | The fetch needed a permission nobody was there to give | Day prices stay dated Dec 11 and Dec 5 |
+
+## Springs Preserve deal page: not built
+Notes from Nov 10 (lv-enchant-2026-11-10.md) and Dec 16 (las-vegas-itinerary-2026-12-16.md) say robots.txt on springspreserve.org disallows its /events/ pages. A run early on Dec 19 read three of them all the same (holiday-las-vegas-dec26-30-2026-12-19.md). robots.txt itself could not be read today (permission not answered), so which note is right is open. Until that is settled: no more reads under /events/, and no deal page or post that rests on them. The offer on the Las Vegas pages stays, because FOX5's report gives the same terms. The regular prices come from the tickets page, which the notes do not list as disallowed.

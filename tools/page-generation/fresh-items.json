@@ -2305,6 +2305,72 @@
         "catch": "Parking is limited; the organizer suggests the trolley.",
         "chip": "Allow about an hour once the boats reach you. The Embarcadero's north and south ends are less crowded."
       }
+    },
+    {
+      "id": "nyc-hudson-yards-carousel-lights-2026",
+      "type": "event",
+      "city": "New York City",
+      "title": "Hudson Yards, Manhattan: free carousel and light show, carousel ends Wed Dec 30",
+      "when": "Carousel: daily to December 30, 2026, noon to 7 p.m.; December 24, 11 a.m. to 4 p.m.; closed December 25. Vessel light show: daily to January 7, 2027, every 30 minutes from 4 p.m.",
+      "cost": "Free: carousel rides and the light show, per Hudson Yards. Going inside the Vessel and the Edge deck need paid tickets.",
+      "booking": "No ticket is listed for the carousel or the light show. Take the 7 train to 34 St–Hudson Yards, about 8 minutes from Grand Central; the station has an elevator.",
+      "family": "The first light show is at 4 p.m., early enough for small kids. No age or height rule is posted for the carousel, so ask before you line up. Both are outdoors, and no bad-weather rule is posted.",
+      "official_url": "https://www.hudsonyardsnewyork.com/events/wells-fargo-carousel/",
+      "source_label": "Hudson Yards carousel page",
+      "more_sources": [
+        {
+          "label": "Hudson Yards light show page",
+          "url": "https://www.hudsonyardsnewyork.com/events/vessel-light-show/"
+        },
+        {
+          "label": "Hudson Yards: getting there",
+          "url": "https://www.hudsonyardsnewyork.com/stories/how-get-hudson-yards/"
+        }
+      ],
+      "observed_on": "2026-12-19",
+      "starts_on": "2026-12-03",
+      "sort_on": "2026-12-30",
+      "expires_on": "2026-12-30",
+      "third_party": false,
+      "post": {
+        "when": "Carousel noon-7 p.m. to Dec 30 (Dec 24: 11-4; closed Dec 25). Light show from 4 p.m., to Jan 7.",
+        "cost": "Free carousel rides and free light show.",
+        "catch": "Both are outdoors, and no bad-weather rule is posted. 7 train to 34 St–Hudson Yards.",
+        "chip": "The first light show is at 4 p.m., early enough for small kids."
+      }
+    },
+    {
+      "id": "san-antonio-alamo-bowl-river-rally-2026",
+      "type": "event",
+      "city": "San Antonio",
+      "title": "Alamo Bowl River Rally, San Antonio: free, with bands on River Walk boats, Sun Dec 27",
+      "when": "Sunday, December 27, 2026, 5 p.m., Arneson River Theatre, 418 Villita St., on the River Walk. The bowl gives no end time.",
+      "cost": "Free, per the Alamo Bowl. The football game on December 29 needs a ticket.",
+      "booking": "No ticket is listed for the rally. The bowl says to arrive early.",
+      "family": "Houston and Oregon's college football players and bands arrive by river boat, with cheerleaders. A second free event, the Fan Zone, is Tuesday, December 29, 4 to 7:30 p.m. near the Alamodome: a pregame party with beer, and no kids' area is named.",
+      "official_url": "https://www.alamobowl.com/event/ricos-river-rally/",
+      "source_label": "Alamo Bowl River Rally page",
+      "more_sources": [
+        {
+          "label": "Alamo Bowl Fan Zone page",
+          "url": "https://www.alamobowl.com/event/fan-zone/"
+        },
+        {
+          "label": "Alamo Bowl schedule",
+          "url": "https://www.alamobowl.com/media/media-schedule-information/"
+        }
+      ],
+      "observed_on": "2026-12-19",
+      "starts_on": "2026-12-27",
+      "sort_on": "2026-12-27",
+      "expires_on": "2026-12-27",
+      "third_party": false,
+      "post": {
+        "when": "Sun Dec 27, 5 p.m., Arneson River Theatre on the River Walk.",
+        "cost": "Free.",
+        "catch": "The organizer says to arrive early and posts no end time.",
+        "chip": "Houston and Oregon's college football players and bands arrive by river boat, with cheerleaders."
+      }
     }
   ]
 }

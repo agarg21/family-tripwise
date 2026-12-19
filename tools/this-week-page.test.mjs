@@ -228,7 +228,8 @@ test("the Black Friday page is promoted only during the sales", () => {
 });
 
 test("San Diego's free weekend: Las Posadas shows both start times, the boat parade its last night (read Dec 15-17)", () => {
-  const card = (id, day) => thisWeekPage(items, day).match(new RegExp(`id="${id}"[\\s\\S]*?</article>`))?.[0] ?? "";
+  // The page as it stood on that day: items read later are not in it yet.
+  const card = (id, day) => thisWeekPage(items.filter((i) => i.observed_on <= day), day).match(new RegExp(`id="${id}"[\\s\\S]*?</article>`))?.[0] ?? "";
   const walk = card("san-diego-las-posadas-2026", "2026-12-18");
   assert.match(walk, /5 to 7 p\.m\. in local news; the tourism board says 4\./);
   assert.match(walk, /Tourism board listing, checked December 17, 2026/);
@@ -240,4 +241,12 @@ test("San Diego's free weekend: Las Posadas shows both start times, the boat par
   assert.equal((boats.match(/6:10/g) ?? []).length, (boats.match(/Symphony[^<]*6:10/g) ?? []).length);
   for (const id of ["san-diego-las-posadas-2026", "san-diego-bay-parade-of-lights-2026"]) assert.doesNotMatch(JSON.stringify(items.find((i) => i.id === id).post), /official page|6:10/);
   assert.equal(card("san-diego-bay-parade-of-lights-2026", "2026-12-21"), "");
+});
+
+test("free New York carousel and San Antonio River Rally leave the page and the posts after their last day (read Dec 19)", () => {
+  const has = (id, day) => thisWeekPage(items.filter((i) => i.observed_on <= day), day).includes(`id="${id}"`);
+  assert.ok(has("nyc-hudson-yards-carousel-lights-2026", "2026-12-30"));
+  assert.ok(!has("nyc-hudson-yards-carousel-lights-2026", "2026-12-31"));
+  assert.ok(has("san-antonio-alamo-bowl-river-rally-2026", "2026-12-27"));
+  assert.ok(!has("san-antonio-alamo-bowl-river-rally-2026", "2026-12-28"));
 });
