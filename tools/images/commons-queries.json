@@ -1,18 +1,22 @@
 {
-  "note": "Commons searches for reel and page photos. Run by .github/workflows/commons-search.yml; results are an artifact, not committed. 12-19: Springs Preserve kids-free page (G05).",
+  "note": "Commons searches for reel and page photos. Run by .github/workflows/commons-search.yml; results are an artifact, not committed. 12-18: Disneyland California resident ticket page (G05).",
   "limit": 24,
   "queries": [
     {
       "id": "d0",
-      "q": "Springs Preserve Las Vegas"
+      "q": "Sleeping Beauty Castle Disneyland 2019"
     },
     {
       "id": "d1",
-      "q": "Springs Preserve museum"
+      "q": "Sleeping Beauty Castle Anaheim"
     },
     {
       "id": "d2",
-      "q": "Springs Preserve trail garden"
+      "q": "Pixar Pier Incredicoaster"
+    },
+    {
+      "id": "d3",
+      "q": "Disneyland California Main Street castle"
     }
   ]
 }

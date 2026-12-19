@@ -243,7 +243,7 @@ test("San Diego's free weekend: Las Posadas shows both start times, the boat par
   assert.equal(card("san-diego-bay-parade-of-lights-2026", "2026-12-21"), "");
 });
 
-test("free New York carousel and San Antonio River Rally leave the page and the posts after their last day (read Dec 19)", () => {
+test("free New York carousel and San Antonio River Rally leave the page after their last day (read Dec 19)", () => {
   const has = (id, day) => thisWeekPage(items.filter((i) => i.observed_on <= day), day).includes(`id="${id}"`);
   assert.ok(has("nyc-hudson-yards-carousel-lights-2026", "2026-12-30"));
   assert.ok(!has("nyc-hudson-yards-carousel-lights-2026", "2026-12-31"));
