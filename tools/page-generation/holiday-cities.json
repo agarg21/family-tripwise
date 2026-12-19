@@ -81,8 +81,19 @@
               "text": "{link:old-globe-grinch|the Grinch musical}, from ≈ $156 for 4, ages 3 and up; check showtimes first. Or {link:ice-gaylord-pacific|ice! with Charlie Brown}: 20 to 40 minutes inside, ≈ $181 to $221 for 4 with parking, before tax, unofficial price."
             },
             {
-              "label": "Village, parade and zoo",
-              "text": "≈ $332 to $352 for 4 in tickets, before parking, rides and food. Card Lane adds nothing."
+              "label": "Village and zoo",
+              "text": [
+                "≈ $332 to $352 for 4 in tickets, before parking, rides and food.",
+                {
+                  "text": "The parade and Card Lane add nothing.",
+                  "until": "2026-12-28"
+                },
+                {
+                  "text": "Card Lane adds nothing.",
+                  "from": "2026-12-29",
+                  "until": "2026-12-30"
+                }
+              ]
             }
           ]
         },
