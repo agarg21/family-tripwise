@@ -19122,11 +19122,11 @@
       ],
       "check_note": [
         {
-          "text": "Some facts come from news or local guides, because the official page was unreadable or left them out: Shark Reef's Santa visits and prices, Sam's Town's show times, the two museums' event dates, the Coronado Cafe's dinner price, and ticket prices for Enchant and the Magical Forest. Bass Pro Shops' free Santa photos were last checked Dec 16.",
+          "text": "Some facts come from news or local guides, because the official page was unreadable or left them out: Shark Reef's Santa visits and prices, Sam's Town's show times, Bellagio's parking rates, the two museums' event dates, the Coronado Cafe's dinner price, and ticket prices for Enchant and the Magical Forest. Bass Pro Shops' free Santa photos were last checked Dec 16.",
           "until": "2026-12-24"
         },
         {
-          "text": "Some facts come from news or local guides, because the official page was unreadable or left them out: Sam's Town's show times, the two museums' event dates, the Coronado Cafe's dinner price, and ticket prices for Enchant and the Magical Forest.",
+          "text": "Some facts come from news or local guides, because the official page was unreadable or left them out: Sam's Town's show times, Bellagio's parking rates, the two museums' event dates, the Coronado Cafe's dinner price, and ticket prices for Enchant and the Magical Forest.",
           "from": "2026-12-25",
           "until": "2026-12-25"
         },
@@ -19183,6 +19183,143 @@
           "why": "Last day: free {link:silverton-santa|underwater Santa at the Silverton}, noon to 1 and 2 to 3 p.m.; the aquarium is inside a casino.",
           "from": "2026-12-20",
           "until": "2026-12-20"
+        },
+        {
+          "label": "Dec 24 and 25",
+          "in_days": true,
+          "two_days": true,
+          "ids": [],
+          "why": "you'll need a car. Both days, {cost:springs-preserve-kids-free+ethel-m-cactus-garden+glittering-lights} in tickets, or {meal:Garden Court+springs-preserve-kids-free+ethel-m-cactus-garden+glittering-lights} with a Christmas Day buffet. Parking and other meals are extra. Our estimate for 2 adults and kids 4 and 8. Checked Dec 9 to 19.",
+          "until": "2026-12-24",
+          "lines": [
+            {
+              "label": "Thu, Dec 24",
+              "steps": [
+                {
+                  "at": "10 a.m.",
+                  "text": "{link:springs-preserve-kids-free|Springs Preserve}: gardens, two playgrounds and a flash-flood exhibit, {cost:springs-preserve-kids-free}. Buy at the ticket window, where one child gets in free with each paying adult. Parking is free."
+                },
+                {
+                  "at": "About 1 p.m.",
+                  "text": "lunch and a rest. Springs Preserve lets you bring food that needs no heating or chilling."
+                },
+                {
+                  "at": "4 p.m.",
+                  "text": "the free {link:mystic-falls|laser show at Sam's Town}, about 10 miles away: 9 minutes, indoors, with falling snow. News reports say it runs every day but don't name Christmas Eve, so check first."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "{link:ethel-m-cactus-garden|the lit cactus garden} in Henderson, about 3 miles on, {cost:ethel-m-cactus-garden}. It closes at 8 that night. Santa's last night is Dec 23."
+                }
+              ]
+            },
+            {
+              "label": "Fri, Dec 25",
+              "steps": [
+                {
+                  "at": "11:30 a.m.",
+                  "text": "{link:bellagio-conservatory|the Bellagio holiday display}, free and indoors. {url:https://travelnevada.com/shows/fountains-of-bellagio/|Its fountains} outside start at noon on holidays, Travel Nevada says. Self-parking is $25 on a Friday, per two parking guides."
+                },
+                {
+                  "at": "1:30 p.m.",
+                  "text": "our lunch pick, the Garden Court buffet downtown, about 6 miles north: {meal:Garden Court} with tax and tip. No reservations, so a line is possible. Ask the restaurant to validate your garage ticket; that takes a $30 spend."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "{link:glittering-lights|Glittering Lights}, {cost:glittering-lights}, one ticket per car. It's about 13 miles north of downtown, and kids never leave the car. Sunset is about 4:30 p.m."
+                }
+              ]
+            },
+            {
+              "label": "Cold, windy or wet?",
+              "steps": [
+                {
+                  "at": "Thursday",
+                  "text": "swap Springs Preserve for {link:natural-history-museum|the Natural History Museum}, 9 a.m. to 4 p.m., {cost:natural-history-museum}. See the laser show and skip the cactus garden."
+                },
+                {
+                  "at": "Friday",
+                  "text": "the display and lunch are indoors. Glittering Lights runs rain or shine, and you stay in the car."
+                }
+              ]
+            },
+            {
+              "label": "Want both days free?",
+              "steps": [
+                {
+                  "at": "Thursday",
+                  "text": "{link:bass-pro-santa|Santa at Bass Pro Shops}, his last day, with a free photo. Book a slot or walk in; check his hours first. Then the Sam's Town show."
+                },
+                {
+                  "at": "Friday",
+                  "text": "the Bellagio display and fountains, then {url:https://vegasexperience.com/viva-vision-light-show-schedule/|the Fremont Street light show} downtown at 6 p.m. Parking may cost."
+                }
+              ]
+            },
+            {
+              "label": "No car on Friday?",
+              "text": "skip the drive-through. {url:https://vegasexperience.com/viva-vision-light-show-schedule/|Fremont Street's overhead light show} is free, hourly from 6 p.m., a short walk from the buffet. It's a nightlife street, so see the first show and go."
+            },
+            {
+              "label": "Cheaper lunch",
+              "text": "Rainforest Cafe on the Strip, {meal:Rainforest} with tax and tip. It posts no Christmas hours, so call to book: 702‑891‑8580."
+            },
+            {
+              "label": "One big Thursday",
+              "text": "{link:shark-reef-santa|Santa's last dive at Shark Reef}, 4 p.m., {cost:shark-reef-santa}, instead of Sam's Town. Prices and times come from local guides, so confirm when you book."
+            },
+            {
+              "label": "Rather skate on Friday?",
+              "text": "{link:oasis-ice-rink|the Oasis rink} on the Strip opens at 2 p.m., {cost:oasis-ice-rink} plus taxes and fees, skates included. Ages 3 and up. Grinch photos run 6:30 to 8:30 p.m."
+            },
+            {
+              "label": "Staying to Dec 30?",
+              "text": "our Dec 26 to 30 plan repeats Springs Preserve on Sunday, the Bellagio on Monday, and Sam's Town and the cactus garden on Wednesday. Swap in {link:magical-forest|Magical Forest} or {link:summerlin-holidays|the train rides at Downtown Summerlin}."
+            }
+          ]
+        },
+        {
+          "label": "Christmas Day",
+          "in_days": true,
+          "ids": [],
+          "from": "2026-12-25",
+          "until": "2026-12-25",
+          "why": "you'll need a car. {cost:glittering-lights} in tickets, or {meal:Garden Court+glittering-lights} with a buffet lunch. Parking and other meals are extra. Our estimate for 2 adults and kids 4 and 8. Checked Dec 9 to 19.",
+          "lines": [
+            {
+              "label": "Today, in order",
+              "steps": [
+                {
+                  "at": "11:30 a.m.",
+                  "text": "{link:bellagio-conservatory|the Bellagio holiday display}, free and indoors. {url:https://travelnevada.com/shows/fountains-of-bellagio/|Its fountains} outside start at noon on holidays, Travel Nevada says. Self-parking is $25 on a Friday, per two parking guides."
+                },
+                {
+                  "at": "1:30 p.m.",
+                  "text": "our lunch pick, the Garden Court buffet downtown, about 6 miles north: {meal:Garden Court} with tax and tip. No reservations, so a line is possible. Ask the restaurant to validate your garage ticket; that takes a $30 spend."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "{link:glittering-lights|Glittering Lights}, {cost:glittering-lights}, one ticket per car. It's about 13 miles north of downtown, and kids never leave the car. Sunset is about 4:30 p.m."
+                }
+              ]
+            },
+            {
+              "label": "No car, or want it free?",
+              "text": "skip the drive-through. {url:https://vegasexperience.com/viva-vision-light-show-schedule/|Fremont Street's overhead light show} is free, hourly from 6 p.m., a short walk from the buffet. It's a nightlife street, so see the first show and go."
+            },
+            {
+              "label": "Cold, windy or wet?",
+              "text": "the display and lunch are indoors. Glittering Lights runs rain or shine, and you stay in the car."
+            },
+            {
+              "label": "Cheaper lunch",
+              "text": "Rainforest Cafe on the Strip, {meal:Rainforest} with tax and tip. It posts no Christmas hours, so call to book: 702‑891‑8580."
+            },
+            {
+              "label": "Rather skate?",
+              "text": "{link:oasis-ice-rink|the Oasis rink} on the Strip opens at 2 p.m., {cost:oasis-ice-rink} plus taxes and fees, skates included. Ages 3 and up. Grinch photos run 6:30 to 8:30 p.m."
+            }
+          ]
         },
         {
           "label": "Dec 26 to 30",
@@ -19448,20 +19585,33 @@
           "free": true,
           "cost_note": "Free, per the Las Vegas tourism board's holiday release.",
           "kids": [
-            "This year's theme is \"Postcards from Christmas\": four whimsical holiday scenes",
+            "This year's theme is \"Postcards from Christmas\": four scenes, including a holiday train, a drummer bear and a golden puppy by a fireplace",
             "Open around the clock, so you can fit it around naps and an early dinner",
             "Open on Christmas Eve and Christmas Day too: the release says 24/7 through Jan 2"
           ],
           "extra_label": "Parking",
-          "extra": "The release has no parking notes; check Bellagio's own page before you drive.",
+          "extra": "Two parking guides list self-parking at $20 Monday to Thursday and $25 Friday to Sunday, and say special events can cost more.",
           "watch": "It is inside the Bellagio resort. The release gives no stroller, crowd or photo rules, and we could not read Bellagio's own page.",
           "observed_on": "2026-12-11",
           "sources": [
             {
               "label": "Las Vegas Convention and Visitors Authority holiday release, Nov 20, 2026 (read Dec 11)",
               "url": "https://press.lvcva.com/news-releases/las-vegas-brings-holiday-magic-to-life-with-dazzling-displays-and-festive-experiences-all-season-lon/s/4e456f81-e3a5-4b9a-9f51-a2568b211633"
+            },
+            {
+              "label": "News 3 Las Vegas, Nov 17 (the scenes; read Dec 19)",
+              "url": "https://news3lv.com/news/local/bellagio-conservatory-debuts-postcards-from-christmas-holiday-installation-christmas"
+            },
+            {
+              "label": "Casino Compass, Bellagio parking, updated October (read Dec 19)",
+              "url": "https://www.casinocompassapp.com/las-vegas-casino-parking/bellagio"
+            },
+            {
+              "label": "Vegas Always, MGM parking fees, updated May (read Dec 19)",
+              "url": "https://www.vegasalways.com/mgm-resorts-las-vegas-parking-fee/"
             }
-          ]
+          ],
+          "extra_stale": "Self-parking costs extra; check the rate before you drive."
         },
         {
           "id": "glittering-lights",
@@ -19484,11 +19634,11 @@
           "kids": [
             "Kids stay in the car for six million lights on a three-mile drive; about 30 to 45 minutes",
             {
-              "text": "Open Christmas Eve and Christmas Day, 4:30 to 10 p.m. on its calendar",
+              "text": "Open Christmas Eve and Christmas Day, from 4:30 p.m. on its calendar or 5 p.m. in its December guide",
               "until": "2026-12-24"
             },
             {
-              "text": "Open Christmas Day, 4:30 to 10 p.m. on its calendar",
+              "text": "Open Christmas Day, from 4:30 p.m. on its calendar or 5 p.m. in its December guide",
               "from": "2026-12-25",
               "until": "2026-12-25"
             },
@@ -19541,6 +19691,10 @@
             {
               "label": "Glittering Lights FAQ, restrooms and drive time (read Nov 21)",
               "url": "https://glitteringlightslasvegas.com/faq/"
+            },
+            {
+              "label": "Glittering Lights December guide, open both holidays (read Dec 19)",
+              "url": "https://glitteringlightslasvegas.com/things-to-do-in-las-vegas-in-december-2026-christmas-events-family-fun-holiday-activities/"
             }
           ]
         },
@@ -19848,6 +20002,10 @@
           "watch": [
             "Free parking in the College of Southern Nevada lot. Diaper bags are allowed; backpacks aren't. No outside food except water.",
             {
+              "text": "Christmas Eve: one local listing says it closes at 8:30 p.m., not 9.",
+              "until": "2026-12-24"
+            },
+            {
               "text": "Dec 25 isn't on the date list.",
               "until": "2026-12-25"
             },
@@ -19875,6 +20033,11 @@
             {
               "label": "GetOut guide, price (read Dec 19)",
               "url": "https://www.getout.com/blog/17-best-holiday-events-for-kids-in-las-vegas"
+            },
+            {
+              "label": "Rally Takes the Train listing, Christmas Eve closing time (read Dec 19)",
+              "url": "https://www.rallytakesthetrain.com/christmas-events/las-vegas-nv",
+              "until": "2026-12-24"
             }
           ],
           "outside_price": "≈ $100 to $120 for 4, per local guides",
@@ -19914,7 +20077,7 @@
         {
           "id": "mystic-falls",
           "name": "Laser light show at Sam's Town",
-          "place": "Mystic Falls Park, inside Sam's Town, Boulder Highway (east Las Vegas)",
+          "place": "Mystic Falls Park, inside Sam's Town, 5111 Boulder Highway (east Las Vegas)",
           "dates": "Daily Nov 26, 2026 to Jan 1, 2027; shows every hour from 4 to 10 p.m.",
           "start_on": "2026-11-26",
           "end_on": "2027-01-01",
@@ -19923,15 +20086,15 @@
           "free": true,
           "cost_note": "Free, per FOX5's report.",
           "kids": [
-            "An indoor park with snow, lights and a laser show set to songs like \"Frosty the Snowman\"",
+            "An indoor park with falling snow, lights and a 9-minute laser show set to songs like \"Frosty the Snowman\"",
             "The 4 and 5 p.m. shows suit an early bedtime",
             {
-              "text": "Listed as daily, with nothing said about Christmas Eve or Christmas Day",
+              "text": "Two more local reports say it runs every day to Jan 1; none names Christmas Eve or Christmas Day",
               "until": "2026-12-25"
             }
           ],
           "extra_label": "Parking",
-          "extra": "The report doesn't cover parking.",
+          "extra": "The reports don't give a parking rate.",
           "watch": "It is inside a casino hotel away from the Strip. We saw no stroller or noise notes.",
           "observed_on": "2026-12-17",
           "sources": [
@@ -19942,6 +20105,14 @@
             {
               "label": "Las Vegas Parents Club holiday guide (read Dec 17)",
               "url": "https://www.lasvegasparentsclub.com/play/holidayexperienceslasvegas2026"
+            },
+            {
+              "label": "Vegas Daily Wire (show length, address; read Dec 19)",
+              "url": "https://www.vegasdailywire.com/sams-towns-free-mystic-falls-park-winter-wonderland-returns-nov-26-with-indoor-snow-laser-shows-and-santa/"
+            },
+            {
+              "label": "102.7 Coyote Country, Nov 19 (read Dec 19)",
+              "url": "https://coyotecountrylv.com/2026/11/19/sams-town-brings-nightly-snow-lights-and-a-holiday-laser-show-to-mystic-falls-park/"
             }
           ]
         },
@@ -20272,14 +20443,15 @@
             "short": "Sam's Town laser show",
             "dec24": "listed as daily, hourly 4 to 10 p.m.",
             "dec25": "open",
-            "dec25_note": "listed as daily, hourly 4 to 10 p.m."
+            "dec25_note": "listed as daily, hourly 4 to 10 p.m.",
+            "read": "2026-12-19"
           },
           {
             "id": "glittering-lights",
             "short": "Glittering Lights drive-through",
-            "dec24": "4:30 to 10 p.m. (one calendar entry says 5 p.m.)",
+            "dec24": "from 4:30 or 5 to 10 p.m.",
             "dec25": "open",
-            "dec25_note": "4:30 to 10 p.m."
+            "dec25_note": "from 4:30 or 5 to 10 p.m."
           },
           {
             "id": "shark-reef-santa",
@@ -20303,7 +20475,7 @@
           {
             "id": "magical-forest",
             "short": "Magical Forest",
-            "dec24": "on its date list; usual Thursday hours are 5:30 to 9 p.m.",
+            "dec24": "on its date list; usual Thursday hours are 5:30 to 9 p.m., but one local listing says it closes at 8:30",
             "dec24_check": true,
             "dec25": "closed"
           },
@@ -20334,8 +20506,11 @@
           }
         ],
         "by_day": true,
-        "by_day_note": "Sam's Town's show is only listed as daily, so confirm its holiday hours.",
-        "hours_source": "From the organizers' pages, the tourism board, FOX5 news and local guides"
+        "by_day_note": "Sam's Town's show is only listed as daily, so confirm its holiday hours. Glittering Lights' own pages give both 4:30 and 5 p.m. as its opening time.",
+        "hours_source": "From the organizers' pages unless noted",
+        "cost_groups": true,
+        "show_check": true,
+        "day_lead": "Hoover Dam's visitor center and tours are closed too, per two travel guides."
       },
       "highlights": [
         {
@@ -20362,7 +20537,7 @@
         {
           "id": "glittering-lights",
           "label": "Open Christmas Day",
-          "note": "4:30 to 10 p.m., ≈ $39 to $44 a car",
+          "note": "from 4:30 or 5 p.m., ≈ $39 to $44 a car",
           "until": "2026-12-25",
           "days_link": true
         }
@@ -20515,7 +20690,7 @@
             "place": "Main Street Station casino, downtown",
             "when": "8 a.m. to 8 p.m.",
             "cost": 132,
-            "note": "$44 adult, $22 ages 4 to 10 (half price); 3 and under free. No reservations",
+            "note": "$44 adult, $22 ages 4 to 10 (half price); 3 and under free. No reservations. Garage: $20 a day Friday to Sunday, waived with a $30 meal",
             "phone": "702‑387‑1896"
           },
           {
@@ -20559,11 +20734,6 @@
             "text": "we haven't checked for open tables. Drinks are extra."
           },
           {
-            "label": "Dec 24 to 26 for 4",
-            "text": "Ethel M's cactus garden Thursday, the free Bellagio display and the Garden Court buffet Friday, the Natural History Museum Saturday: ≈ $223 with tax and tip on that meal, before hotel, other meals and transport.",
-            "more": true
-          },
-          {
             "label": "Also open",
             "text": "South Point's Garden Buffet. Brunch to 2 p.m. is $37.95 each, ≈ $152 for 4 before tax and tip; dinner, 3 to 9 p.m., is $57.95 each. Its Christmas flyers show no child price.",
             "more": true
@@ -20597,6 +20767,10 @@
           {
             "label": "Garden Court child prices",
             "url": "https://mainstreet.boydgaming.com/dine/garden-court"
+          },
+          {
+            "label": "Main Street Station parking (read Dec 19)",
+            "url": "https://mainstreet.boydgaming.com/stay/amenities/guest-services"
           },
           {
             "label": "Roam Recs 2026 guide (same Garden Court hours and prices)",
@@ -20633,11 +20807,18 @@
         ],
         "tax_rate": 0.08375,
         "tip_rate": 0.2,
-        "more_label": "Dec 24 to 26, outings and one dinner: ≈ $223 for 4. Plus one more buffet",
+        "more_label": "One more buffet open that day",
         "sources_note": "from the restaurants' and casinos' own pages, two local guides and the state tax table",
         "lead_all_in": true,
         "own_bullet": true,
         "count_label": "4 places to eat on Christmas Day, plus 1 to call first"
+      },
+      "plan_bullet": {
+        "label": "Here Dec 24 and 25?",
+        "href": "#dec-24-and-25",
+        "link": "Our day-by-day plan",
+        "text": "≈ $89 to $94 for 4 in tickets, meals extra; a free version too",
+        "until": "2026-12-24"
       }
     }
   }
