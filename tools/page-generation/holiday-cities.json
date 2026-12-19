@@ -45,12 +45,21 @@
         {
           "label": "Dec 26 to 30",
           "ids": [],
-          "why": "pick a day below, or mix them.",
+          "why": [
+            {
+              "text": "our order is the village Sat or Sun, the free parade Mon, and the zoo Tue or Wed. Or pick one:",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "pick one, or mix them.",
+              "from": "2026-12-28"
+            }
+          ],
           "until": "2026-12-30",
           "lines": [
             {
-              "label": "Easy evening, under 6",
-              "text": "{link:swiss-winter-village|the Swiss Winter Village} at Liberty Station, {cost:swiss-winter-village}. Opens 3 p.m. on weekdays, 11 a.m. Sat and Sun; check if rides are extra."
+              "label": "Easy evening, all ages",
+              "text": "{link:swiss-winter-village|the Swiss Winter Village} at Liberty Station, {cost:swiss-winter-village}. Opens 11 a.m. Sat and Sun, 3 p.m. on weekdays; check if rides are extra."
             },
             {
               "label": "Big day, ages 4 and 8",
@@ -68,10 +77,10 @@
             },
             {
               "label": "Rainy day",
-              "text": "{link:old-globe-grinch|the Grinch musical}, from ≈ $156 for 4, ages 3 and up; check showtimes first."
+              "text": "{link:old-globe-grinch|the Grinch musical}, from ≈ $156 for 4, ages 3 and up; check showtimes first. Or 20 to 40 minutes inside {link:ice-gaylord-pacific|ice! with Charlie Brown}, which costs more once you add parking."
             },
             {
-              "label": "Village, zoo and a free night",
+              "label": "Village, zoo and Card Lane",
               "text": "≈ $332 to $352 for 4 in tickets, before parking and food."
             }
           ]
@@ -101,8 +110,7 @@
               "text": "Light shows from 5 p.m. and kids' stage shows come with a zoo ticket, {cost:jungle-bells}.",
               "from": "2026-12-25",
               "until": "2027-01-03"
-            },
-            "Free instead: {link:del-lightshow|the Hotel del's 10-minute light show}, nightly 5 to 9 p.m. (parking not included)."
+            }
           ],
           "until": "2027-01-03"
         },
@@ -111,7 +119,7 @@
           "ids": [
             "legoland-bricktacular"
           ],
-          "why": "LEGO reindeer, the giant tree and characters, if you can spend the day."
+          "why": "Best for LEGO fans: LEGO reindeer, the giant tree and characters, if you can spend the day."
         },
         {
           "label": "Keeping tickets at zero",
@@ -124,7 +132,7 @@
             "holiday-bowl-parade",
             "christmas-card-lane"
           ],
-          "why": "Free to attend. The Del's 10-minute light show is free nightly from Nov 20 (parking not included).",
+          "why": "Free to attend; parking may cost.",
           "partial": true
         },
         {
@@ -191,6 +199,14 @@
             "dec25_note": "5 to 9 p.m."
           },
           {
+            "id": "christmas-card-lane",
+            "short": "Christmas Card Lane",
+            "read": "2026-12-18",
+            "dec24": "dusk to 10 p.m.",
+            "dec25": "open",
+            "dec25_note": "dusk to 10 p.m."
+          },
+          {
             "id": "swiss-winter-village",
             "short": "Swiss Winter Village",
             "read": "2026-12-18",
@@ -221,7 +237,7 @@
           }
         ],
         "by_day": true,
-        "by_day_note": "LEGOLAND, SeaWorld and the Hotel del list these days in their daily schedules without naming the holiday, so confirm."
+        "by_day_note": "LEGOLAND, SeaWorld, the Hotel del and Christmas Card Lane list these days in their daily schedules without naming the holiday, so confirm."
       },
       "events": [
         {
@@ -1606,7 +1622,7 @@
           "id": "old-globe-grinch",
           "name": "How the Grinch Stole Christmas! at The Old Globe",
           "place": "The Old Globe, Balboa Park",
-          "dates": "To Dec 31, 2026. Showtimes are on the theater's booking page; we couldn't read them.",
+          "dates": "To Dec 31, 2026. Pick a showtime on the theater's booking page; our read didn't show the times.",
           "table_when": "To Dec 31; check showtimes",
           "answer_when": "to Dec 31",
           "start_on": "2026-11-04",
@@ -1620,9 +1636,9 @@
           "cost_note": "Good seats and busy dates can cost more. The page doesn't mention fees.",
           "kids": [
             "Dr. Seuss's story as a live musical: 1 hour 20 minutes, no intermission",
-            "Ages 3 and up. Under 3 only at 10:30 a.m. \"All-Ages\" shows, with a free lap ticket from the box office, (619) 234-5623"
+            "Ages 3 and up. Under 3 only at 10:30 a.m. \"All-Ages\" shows, with a free lap ticket from the box office, (619) 234‑5623"
           ],
-          "extra": "We didn't read a parking price.",
+          "extra": "Parking; no price on the pages we read.",
           "watch": "Every child needs a ticket, and ages 12 and under need an adult with them. We couldn't see which dates are sold out.",
           "observed_on": "2026-12-18",
           "sources": [
@@ -1647,11 +1663,11 @@
           "end_on": "2027-01-03",
           "outside_price": "≈ $136 to $176 for 4, per KPBS (Dec 18), plus tax and $45 parking",
           "outside_first": true,
-          "outside_glance": "plus tax and $45 parking",
-          "cost_priced": "KPBS, the local public radio station, lists tickets at $34 to $44. A trade news site saw $48 for adults on December Saturday afternoons and nights, fees included. A local writer saw a $9 online fee per order (Nov 5).",
-          "cost_note": "The resort shows its price only after you pick a date and time. Ages 3 and under are free. Day tickets can't be refunded.",
+          "outside_glance": "plus tax and $45 parking; Saturdays can cost more",
+          "cost_priced": "With self-parking, plan on ≈ $181 to $221 for 4 before tax. KPBS, the local public radio station, lists tickets at $34 to $44. A trade news site saw $48 for adults on December Saturday afternoons and nights, fees included; a local writer saw a $9 online fee per order (Nov 5).",
+          "cost_note": "We couldn't read the resort's own prices, so check your date. Ages 3 and under are free. Day tickets can't be refunded.",
           "kids": [
-            "Walk through carved Peanuts scenes, with ice slides, kept at 9°F",
+            "Walk through A Charlie Brown Christmas in carved ice, with ice slides, kept at 9°F",
             "Blue parkas are lent free; everyone needs long pants and closed-toe shoes",
             "Most people spend 20 to 40 minutes inside",
             "On the slides, kids must climb the stairs on their own"
@@ -1701,7 +1717,7 @@
           "free": true,
           "cost_note": "Free to view, per SanDiegoVille's 2026 list; the neighborhood's site lists no ticket.",
           "kids": [
-            "Giant painted Christmas cards on front lawns, plus house lights",
+            "Giant painted Christmas cards on front lawns",
             "Allow 60 to 90 minutes on foot, per a local guide"
           ],
           "extra": "Park in the Sunset Hills Elementary lot, on the east side of Oviedo Street, and walk across Black Mountain Road.",
@@ -1765,7 +1781,7 @@
         {
           "id": "jungle-bells",
           "label": "Open Christmas Day",
-          "note": "at the zoo: Santa noon to 8 p.m., light shows from 5 p.m.; plus the ice rink, LEGOLAND and 3 more",
+          "note": "at the zoo: Santa noon to 8 p.m., light shows from 5 p.m.; plus the ice rink, LEGOLAND and 4 more",
           "until": "2026-12-25",
           "days_link": true
         }

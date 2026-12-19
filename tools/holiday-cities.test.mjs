@@ -1088,7 +1088,7 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(sdDay, /#jungle-bells">San Diego Zoo<\/a>: Jungle Bells lights to 8 p\.m\./);
   assert.match(sdEve, /Not on:<\/strong> <a href="#wild-holidays">[^<]*<\/a> \(daytime Santa 10 a\.m\. to 3 p\.m\.\); <a href="#jingle-jets">/);
   assert.match(sdDay, /Not on:<\/strong>[^\n]*#wild-holidays[^\n]*#jingle-jets/);
-  assert.match(sdDay, /No holiday hours posted:(?:<\/strong>)? (?:<a href="#christmas-card-lane">[^<]*<\/a>, )?<a href="#coastal-christmas">[^\n]*#lightscape/);
+  assert.match(sdDay, /No holiday hours posted:(?:<\/strong>)? <a href="#coastal-christmas">[^\n]*#lightscape/);
   assert.match(sdDay, /read Dec 14 to Dec 18;/);
   const sdNow = holidayCityPage("san-diego", data, "2026-12-15");
   assert.match(sdNow, /Rady Children&#39;s Ice Rink<\/a>: noon to 5 p\.m\. and 5:30 to 7:30 p\.m\. <strong><span class="holiday-nowrap">≈ \$100 for&nbsp;4\.<\/span>/); // the Dec 25 price, not today's
