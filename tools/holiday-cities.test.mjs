@@ -139,7 +139,7 @@ test("San Antonio: family ranges follow their published prices and stale reads h
   assert.match(html, /≈ \$32 to \$200/);
   assert.match(html, /No strollers, ice chests or carriers/
   );
-  assert.match(html, /3 more below/);
+  assert.match(html, /5 more below/); // two free Dec 26 to 31 outings added Dec 19
   // Dec 14-15 reads: the zoo costs ≈ $32 only on Christmas Day; dollars hold to Jan 14 and hide after.
   const zoo = (d) => holidayCityPage("san-antonio", data, d).match(/id="zoo-lights"[\s\S]*?<\/article>/)[0];
   assert.match(zoo("2026-12-24"), /≈ \$108 to \$142/);
@@ -150,7 +150,7 @@ test("San Antonio: family ranges follow their published prices and stale reads h
   // Third-party prices sit beside "Check live" only while fresh; older reads hide on their own clocks; no holiday wording lingers.
   const on = (d) => holidayCityPage("san-antonio", data, d);
   assert.match(on("2026-12-26"), /Check live<small><b class="holiday-outside">from \$18<\/b> a ticket, per a news report/);
-  assert.doesNotMatch(on("2026-12-27"), /\$18\b/);
+  assert.doesNotMatch(on("2026-12-27"), /from \$18\b|\$18<\/b>/); // the ice! news price; The DoSeum's own $18 ticket stays
   assert.match(on("2026-12-19"), /\$42 lowest seat/);
   // The Christmas Day dinner section has its own $168 row (Fogo de Chão); everywhere else the old show price must be gone.
   const noDinner = (html) => html.replace(/<section class="container page-section" aria-labelledby="christmas-dinner">[^]*?<\/section>/, "");
@@ -2014,7 +2014,7 @@ test("DC, Dec 26 to 30 (read Dec 18): one line per day, seven new outings add up
 });
 
 test("A day plan is its own full-width block: never inside a list item, linked from the answer box, first once no dated pick precedes it, prices bold", () => {
-  for (const slug of ["washington-dc", "boston", "san-diego", "orlando"]) {
+  for (const slug of ["washington-dc", "boston", "san-diego", "orlando", "san-antonio"]) {
     const page = (d) => holidayCityPage(slug, data, d);
     for (const d of ["2026-12-19", "2026-12-22", "2026-12-26", "2026-12-30"]) {
       const html = page(d), section = html.match(/<h2 id="holiday-pick-title">[\s\S]*?<\/section>/)[0];
@@ -2022,7 +2022,7 @@ test("A day plan is its own full-width block: never inside a list item, linked f
       assert.doesNotMatch(section, /<li>(?:(?!<\/li>)[\s\S])*<ul/, `${slug} ${d}: no nested list`);
       assert.match(html, /id="holiday-answer"[\s\S]*?<a href="#dec-26-to-30">[\s\S]*?<\/section>/, `${slug} ${d}`);
       // DC and Orlando list Christmas Eve and Christmas Day picks before it until Dec 25.
-      const first = d >= "2026-12-26" || (d === "2026-12-22" && ["boston", "san-diego"].includes(slug));
+      const first = d >= "2026-12-26" || (d === "2026-12-22" && ["boston", "san-diego", "san-antonio"].includes(slug));
       assert.equal(section.indexOf('class="holiday-plan"') < section.indexOf('class="holiday-picks"'), first, `${slug} ${d}: order`);
       const block = section.match(/<div class="holiday-plan">[^\n]*/)[0];
       assert.match(block, /<strong class="holiday-nowrap">(?:from\s)?≈/i);
@@ -2059,4 +2059,29 @@ test("Chicago, Dec 26 to 30 (read Dec 19): one line per day, the total follows t
     assert.equal(card(id, gone), "", `${id} ${gone}`);
   }
   assert.doesNotMatch(page("2026-12-28"), /last night tonight|today, per the Sun-Times/);
+});
+
+test("San Antonio, Dec 26 to 30 (read Dec 19): one line per day, the total follows the cards, no children's museum on its closed Tuesday, each card leaves on time", () => {
+  const ev = Object.fromEntries(data.cities["san-antonio"].events.map((x) => [x.id, x]));
+  const page = (day) => holidayCityPage("san-antonio", data, day).replaceAll("\u00a0", " ").replaceAll("&nbsp;", " ");
+  const card = (id, day) => page(day).match(new RegExp(`<article id="${id}"[\\s\\S]*?</article>`))?.[0] ?? "";
+  assert.equal(ev["doseum-break"].cost_low, 4 * 18);
+  // Sat zoo, Sun rink, Mon museum, Wed boat; Tuesday is free. Each day's figure leaves the total with its day.
+  const total = (d, k) => (d <= 26 ? ev["zoo-lights"][k] : 0) + (d <= 27 ? ev["pearl-ice-rink"][k] : 0) + (d <= 28 ? ev["doseum-break"][k] : 0) + ev["river-boat"][k];
+  const plan = (day) => page(day).match(/<h3 id="dec-26-to-30">[^\n]*?<\/ul>/)[0].replace(/<strong class="holiday-nowrap">([^<]*)<\/strong>/g, "$1");
+  for (let d = 19; d <= 30; d += 1) {
+    const day = `2026-12-${d}`, html = page(day), p = plan(day), [lo, hi] = [total(d, "cost_low"), total(d, "cost_high")];
+    for (const [, id] of p.matchAll(/href="#([^"]+)"/g)) assert.ok(html.includes(`<article id="${id}"`), `${day}: ${id}`);
+    for (const [label, last] of Object.entries({ Sat: 26, Sun: 27, Mon: 28, Tue: 29, Wed: 30 })) assert.equal(p.includes(`>${label}, Dec ${last}</strong>`), d <= last, `${day} ${label}`);
+    assert.ok(p.includes(`≈ $${lo}${hi > lo ? ` to $${hi}` : ""} for 4 in tickets`), `${day}: ${lo} to ${hi}`);
+    assert.doesNotMatch(p, /<\/strong> <\/li>|undefined|\{|check live for prices/, day);
+    assert.equal(/Frozen/.test(p), d <= 26, `${day}: the Dec 26 film`);
+    assert.equal(/Witte/.test(p), d <= 29, `${day}: the Tuesday museum`);
+  }
+  assert.match(plan("2026-12-19"), /any day but Tuesday\. On Tuesday, the Witte Museum/);
+  assert.doesNotMatch(card("alamo-bowl-fans", "2026-12-28"), /River Rally: Sun|Rally: Houston|Dec 27/);
+  for (const [id, last, gone] of [["alamo-bowl-fans", "2026-12-29", "2026-12-30"], ["doseum-break", "2026-12-30", "2026-12-31"], ["missions-break", "2026-12-31", "2027-01-01"]]) {
+    assert.notEqual(card(id, last), "", `${id} ${last}`);
+    assert.equal(card(id, gone), "", `${id} ${gone}`);
+  }
 });

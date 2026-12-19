@@ -5366,6 +5366,13 @@
       ],
       "news": [
         {
+          "from": "2026-12-19",
+          "until": "2026-12-27",
+          "name": "Alamo Bowl River Rally",
+          "text": "free, Sun Dec 27, 5 p.m. on the River Walk: the Houston and Oregon bands arrive by boat (Alamo Bowl, read Dec 19).",
+          "href": "#alamo-bowl-fans"
+        },
+        {
           "from": "2026-12-15",
           "until": "2026-12-25",
           "name": "Pearl Ice Rink",
@@ -5453,9 +5460,120 @@
           "label": "Dec 26 to 30",
           "ids": [],
           "why": [
-            "{link:zoo-lights|The zoo} in the afternoon, staying for the lights at sundown on the same ticket, {cost:zoo-lights}. Free: {link:river-lights|the River Walk lights}, every night."
+            {
+              "text": "one plan a day, {cost:zoo-lights+pearl-ice-rink+doseum-break+river-boat@2026-12-26} in tickets. Tuesday is free. Food, parking and tax are extra.",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "one plan a day, {cost:pearl-ice-rink+doseum-break+river-boat} in tickets. Tuesday is free. Food, parking and tax are extra.",
+              "from": "2026-12-27",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "one plan a day, {cost:doseum-break+river-boat} in tickets. Tuesday is free. Food, parking and tax are extra.",
+              "from": "2026-12-28",
+              "until": "2026-12-28"
+            },
+            {
+              "text": "two easy days, {cost:river-boat} in tickets. Today is free. Food and parking are extra.",
+              "from": "2026-12-29",
+              "until": "2026-12-29"
+            },
+            {
+              "text": "an easy day, {cost:river-boat} in tickets. Food and parking are extra.",
+              "from": "2026-12-30",
+              "until": "2026-12-30"
+            }
           ],
-          "until": "2026-12-30"
+          "until": "2026-12-30",
+          "lines": [
+            {
+              "label": "Sat, Dec 26",
+              "text": [
+                {
+                  "text": "{link:zoo-lights|the zoo} in the afternoon, then its lights at sundown on the same ticket, {cost:zoo-lights@2026-12-26}. The zoo garage is free in zoo hours.",
+                  "until": "2026-12-26"
+                }
+              ]
+            },
+            {
+              "label": "Sun, Dec 27",
+              "text": [
+                {
+                  "text": "{link:pearl-ice-rink|outdoor skating at Pearl}, from 11 a.m., {cost:pearl-ice-rink} plus tax, skates included. Then the free {link:alamo-bowl-fans|River Rally} on the River Walk, 5 p.m.: college bands arrive by boat. Go early.",
+                  "until": "2026-12-27"
+                }
+              ]
+            },
+            {
+              "label": "Mon, Dec 28",
+              "text": [
+                {
+                  "text": "{link:doseum-break|The DoSeum children's museum}, hands-on and indoors, 9 a.m. to 5 p.m., {cost:doseum-break}. Parking is free.",
+                  "until": "2026-12-28"
+                }
+              ]
+            },
+            {
+              "label": "Tue, Dec 29",
+              "text": [
+                {
+                  "text": "free {link:missions-break|ranger walk at Mission San José}, 10 or 11 a.m., about 45 minutes, plus a free Junior Ranger book. Downtown will be busy: the Alamo Bowl kicks off at 8 p.m.",
+                  "until": "2026-12-29"
+                }
+              ]
+            },
+            {
+              "label": "Wed, Dec 30",
+              "text": [
+                {
+                  "text": "the Alamo by day (church free, reserve online; open 9 a.m. to 5:30 p.m.), then a {link:river-boat|River Walk boat ride} after dark to see the lights, {cost:river-boat} at a ticket reseller's price.",
+                  "until": "2026-12-30"
+                }
+              ]
+            },
+            {
+              "label": "If it rains",
+              "text": [
+                {
+                  "text": "{link:doseum-break|The DoSeum}, any day but Tuesday. On Tuesday, the Witte Museum is open 10 a.m. to 6 p.m., ≈ $56 for 4.",
+                  "until": "2026-12-29"
+                },
+                {
+                  "text": "{link:doseum-break|The DoSeum}, {cost:doseum-break}, open to 5 p.m.",
+                  "from": "2026-12-30",
+                  "until": "2026-12-30"
+                }
+              ]
+            },
+            {
+              "label": "Free after dark",
+              "text": [
+                {
+                  "text": "{link:river-lights|the River Walk lights}, any night. Tonight only: {link:rock-holidays|Frozen outdoors at The Rock}; check the start time.",
+                  "from": "2026-12-26",
+                  "until": "2026-12-26"
+                },
+                {
+                  "text": "{link:river-lights|the River Walk lights}, any night. On Sat Dec 26, {link:rock-holidays|Frozen outdoors at The Rock}; check the start time.",
+                  "until": "2026-12-25"
+                },
+                {
+                  "text": "{link:river-lights|the River Walk lights}, any night.",
+                  "from": "2026-12-27",
+                  "until": "2026-12-30"
+                }
+              ]
+            },
+            {
+              "label": "Swap in a garden light trail",
+              "text": "{link:illuminate|Illuminate} at the Botanical Garden, timed entry from 5:30 p.m., {cost:illuminate} bought ahead. Strollers are allowed."
+            },
+            {
+              "label": "Want a theme park?",
+              "text": "{link:six-flags|Six Flags Fiesta Texas} has fireworks every night Dec 26 to 31, {cost:six-flags} plus fee, tax and parking. Check its hours first."
+            }
+          ]
         },
         {
           "label": "Kids under 6",
@@ -6108,6 +6226,120 @@
           }
         },
         {
+          "id": "alamo-bowl-fans",
+          "name": "Alamo Bowl River Rally and Fan Zone",
+          "place": "Arneson River Theatre, 418 Villita St. (rally); one block north of the Alamodome (Fan Zone)",
+          "table_place": "River Walk and Alamodome, downtown",
+          "dates": [
+            {
+              "text": "River Rally: Sun Dec 27, 2026, 5 p.m.",
+              "until": "2026-12-27"
+            },
+            "Fan Zone: Tue Dec 29, 2026, 4 to 7:30 p.m."
+          ],
+          "table_when": [
+            {
+              "text": "Sun Dec 27 and Tue Dec 29",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "Tue Dec 29",
+              "from": "2026-12-28",
+              "until": "2026-12-29"
+            }
+          ],
+          "answer_when": [
+            {
+              "text": "Dec 27 and 29",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "Dec 29",
+              "from": "2026-12-28",
+              "until": "2026-12-29"
+            }
+          ],
+          "start_on": "2026-12-27",
+          "end_on": "2026-12-29",
+          "free": true,
+          "cost_note": [
+            {
+              "text": "The bowl lists the rally and the Fan Zone as free. The football game needs a ticket.",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "The bowl lists the Fan Zone as free. The football game needs a ticket.",
+              "from": "2026-12-28",
+              "until": "2026-12-29"
+            }
+          ],
+          "kids": [
+            {
+              "text": "Rally: Houston and Oregon's bands and players arrive by river boat, with cheerleaders",
+              "until": "2026-12-27"
+            },
+            "Fan Zone: games, team bands and a flight simulator (expect a line)"
+          ],
+          "extra": "Food, drinks and parking; we saw no parking price.",
+          "watch": [
+            {
+              "text": "The rally page says to arrive early and doesn't say how long it lasts.",
+              "until": "2026-12-27"
+            },
+            "The Fan Zone is a pregame party with beer, and more than 8,000 fans are expected. The page names no kids' area. Kickoff is at 8 p.m."
+          ],
+          "observed_on": "2026-12-19",
+          "sources": [
+            {
+              "label": "Alamo Bowl: River Rally",
+              "url": "https://www.alamobowl.com/event/ricos-river-rally/",
+              "until": "2026-12-27"
+            },
+            {
+              "label": "Alamo Bowl: Fan Zone",
+              "url": "https://www.alamobowl.com/event/fan-zone/"
+            },
+            {
+              "label": "Alamo Bowl schedule",
+              "url": "https://www.alamobowl.com/media/media-schedule-information/"
+            }
+          ]
+        },
+        {
+          "id": "missions-break",
+          "name": "Ranger walks at Mission San José",
+          "place": "San Antonio Missions, 6701 San Jose Dr., South Side (mostly outdoors)",
+          "table_place": "San Antonio Missions, South Side",
+          "dates": "Daily at 10 and 11 a.m., weather permitting; the park is open 9 a.m. to 5 p.m. and closed New Year's Day",
+          "table_when": "Daily, Dec 26 to 31",
+          "answer_when": "daily, Dec 26 to 31",
+          "start_on": "2026-12-26",
+          "end_on": "2026-12-31",
+          "free": true,
+          "cost_note": "The National Park Service says all park programs are free.",
+          "kids": [
+            "A walk with a ranger, about 45 minutes, from the visitor center",
+            "A free Junior Ranger activity book and badge, any age; ask at the same visitor center"
+          ],
+          "extra": "Food. The pages we read don't mention parking.",
+          "watch": "The walk page doesn't name holiday changes, so check that morning. It gives no stroller notes.",
+          "observed_on": "2026-12-19",
+          "sources": [
+            {
+              "label": "National Park Service: guided programs",
+              "url": "https://www.nps.gov/saan/planyourvisit/guided-programs.htm"
+            },
+            {
+              "label": "Junior Ranger program",
+              "url": "https://www.nps.gov/saan/learn/kidsyouth/junior-ranger.htm"
+            },
+            {
+              "label": "Park hours (read Dec 17)",
+              "url": "https://www.nps.gov/saan/planyourvisit/hours.htm"
+            }
+          ]
+        },
+        {
           "id": "rock-holidays",
           "name": "Holidays at The Rock",
           "place": "The Rock at La Cantera, Frost Plaza",
@@ -6289,6 +6521,48 @@
             }
           },
           "extra_label": "Parking"
+        },
+        {
+          "id": "doseum-break",
+          "name": "The DoSeum children's museum",
+          "place": "Broadway area (indoors)",
+          "dates": [
+            "Dec 26 to 30, 2026: Sat, Mon and Wed 9 a.m. to 5 p.m.",
+            {
+              "text": "Sun noon to 5 p.m.",
+              "until": "2026-12-27"
+            },
+            "Closed Tue Dec 29 and Thu Dec 31."
+          ],
+          "table_when": "Dec 26 to 30, not Tue",
+          "start_on": "2026-12-26",
+          "end_on": "2026-12-30",
+          "cost_low": 72,
+          "cost_high": 72,
+          "cost_basis": "$18 a person, age 1 and up",
+          "kids": [
+            "Hands-on exhibits, indoors, so it works in any weather",
+            "Under 1 free; the museum asks you to leave strollers in the car if you can"
+          ],
+          "cost_note": "Adults pay the same as kids.",
+          "cost_priced": "$18 a person, age 1 and up. Its higher peak-day price, $23, starts Jan 2, 2027.",
+          "extra": "Parking is free. No other fees are listed on the pages we read.",
+          "watch": "Its hours page has no 2027 dates yet, so check before a January visit.",
+          "observed_on": "2026-12-19",
+          "sources": [
+            {
+              "label": "The DoSeum: plan your visit",
+              "url": "https://www.thedoseum.org/plan-your-visit"
+            },
+            {
+              "label": "Admission FAQs (peak days)",
+              "url": "https://www.thedoseum.org/general-admission-faqs"
+            },
+            {
+              "label": "Hours and 2026 closures (read Dec 17)",
+              "url": "https://www.thedoseum.org/hours-directions"
+            }
+          ]
         },
         {
           "id": "zoo-lights",
