@@ -403,12 +403,13 @@
       "source_sig": "b0625acd65a49ac9",
       "status": "ok",
       "headline": "Holiday Savings | Atlantis Bahamas",
-      "signal_hash": "be1ba32c3f4a8546e91c1d27be74afae",
-      "set_hash": "6e8d42341005154b46ea1a18f413d361",
+      "signal_hash": "8c3190650aca95fb76f6f400c95e110b",
+      "set_hash": "18a379ec5853e5c7e20fd76908be5177",
       "signal": [
         "Book Now",
         "Exclusive Holiday Savings",
         "Save up to 30% + Enjoy up to $500 in Resort Credits",
+        "Offer Ended",
         "OFFER HIGHLIGHTS",
         "Save up to 30%",
         "Enjoy up to $500 in resort credit.",
@@ -426,9 +427,9 @@
         "No crossover dates: All stay dates must fall entirely within a single promotion’s eligible dates to qualify.",
         "Offer is commissionable to travel advisors."
       ],
-      "line_hashes": "1016c81a c954e6d6 35fde5e9 be34208a 52c33681 98c78177 eb2c20cf aac45192 ae932ea6 29b7d82e 1f5e28bc d78bb6b3 879bf1a3 81f1b1c0 420d105e e1e2e9f9 a9cb5781 8a85f0cf 12481936 d5c33f4f 04beb6ec 6537a457 ad354133 42904419 dab1cc32 322183ee c9df4116 b6d0ad84 d76c57e9 be85a392 f0e82cd9 1b07a513 d1f15954 032605a2 a8ca5468 a8eb3e22 86821c17 9aa77306 4d5eb302 08ea2b6d 31baef5c",
+      "line_hashes": "1016c81a c954e6d6 35fde5e9 54e66625 be34208a 52c33681 98c78177 eb2c20cf aac45192 ae932ea6 29b7d82e 1f5e28bc d78bb6b3 879bf1a3 81f1b1c0 420d105e e1e2e9f9 a9cb5781 8a85f0cf 12481936 d5c33f4f 04beb6ec 6537a457 ad354133 42904419 dab1cc32 322183ee c9df4116 b6d0ad84 d76c57e9 be85a392 f0e82cd9 1b07a513 d1f15954 032605a2 a8ca5468 a8eb3e22 86821c17 9aa77306 4d5eb302 08ea2b6d 31baef5c",
       "first_seen_at": "2026-11-24T12:38:52.599Z",
-      "changed_at": "2026-12-18T06:44:54.543Z"
+      "changed_at": "2026-12-19T02:18:43.849Z"
     },
     "walt-disney-world-special-offers": {
       "url": "https://disneyworld.disney.go.com/special-offers/",
