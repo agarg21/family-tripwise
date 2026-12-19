@@ -344,12 +344,15 @@ function christmasDaysSection(city, events, today, link, plan = "") {
       const cost = sold ? "" : boldCost(costOn(it, iso)).trim();
       const [, figure, rest] = cost.match(/^<strong>(?:<span class="holiday-nowrap">)?([^<]*\$[^<]*?)(?:<\/span>)?<\/strong>[,.]?\s*([^]*)$/) ?? [];
       const ev = stepped(city.events.find((x) => x.id === it.id), iso);
-      const isFree = ev.free || ev.free_with || ev.cost_label?.startsWith("Free");
+      // A day the card's paid outing is free (Morton Arboretum's grounds on Christmas Day, Chicago 12-19) says so in its own day cost.
+      const own = iso === xmas ? it.dec25_cost : it.dec24_cost;
+      const freeDay = own === "Free";
+      const isFree = freeDay || ev.free || ev.free_with || ev.cost_label?.startsWith("Free");
       const when = `${upperFirst(e(end(text(it) ?? "open")))}.`.replace(/(\.?)\*\.$/, ".*").replace(/(\d) ([ap]\.m\.)/g, "$1&nbsp;$2");
-      const note = sold ? "" : figure ? (/^\(.*\)\.?$/.test(rest) ? rest.replace(/^\((.*)\)\.?$/, "$1.") : rest ? `Price ${rest}` : "") : ev.free || (isFree && ev.cost_label && /\bfree\b/i.test(when)) ? "" : cost.replace(/<\/?strong>/g, "") || (block.show_check ? "" : `${e(ev.cost_label ?? "Check the price live")}.`);
-      const right = sold ? "Sold out" : figure ? figure.replace(/(?: |&nbsp;)for(?: |&nbsp;)4\.?$/, "") : ev.free ? "Free" : block.show_check ? (isFree ? "Free entry" : "Check live") : "";
+      const note = sold ? "" : figure ? (/^\(.*\)\.?$/.test(rest) ? rest.replace(/^\((.*)\)\.?$/, "$1.") : rest ? `Price ${rest}` : "") : ev.free || freeDay || (isFree && ev.cost_label && /\bfree\b/i.test(when)) ? "" : cost.replace(/<\/?strong>/g, "") || (block.show_check ? "" : `${e(ev.cost_label ?? "Check the price live")}.`);
+      const right = sold ? "Sold out" : figure ? figure.replace(/(?: |&nbsp;)for(?: |&nbsp;)4\.?$/, "") : ev.free || freeDay ? "Free" : block.show_check ? (isFree ? "Free entry" : "Check live") : "";
       return { low: figure ? Number(figure.match(/\$([\d,]+)/)[1].replace(",", "")) : Infinity, paid: Boolean(figure) || !(isFree || ev.cost_label === "No ticket listed"),
-        html: `<li><span>${pickLabel(it, iso)}${shortLink(it)}</span> ${right ? `<strong class="holiday-day-cost">${right}</strong> ` : ""}<span class="holiday-day-when">${when}${note ? ` ${note}` : ""}</span></li>` };
+        html: `<li><span>${pickLabel(it, iso)}${shortLink(it)}</span> ${right ? `<strong class="holiday-day-cost">${right}</strong> ` : ""}<span class="holiday-day-when">${when}${note ? ` ${upperFirst(note)}` : ""}</span></li>` };
     };
     const costGroups = (list, iso, text) => {
       const rows = list.map((it) => costRow(it, iso, text));

@@ -13838,23 +13838,144 @@
           "until": "2026-11-26"
         },
         {
-          "label": "Christmas Eve, Thu Dec 24",
-          "ids": [
-            "ccm-winter-weeks",
-            "christkindlmarket"
-          ],
-          "why": "Museum at Navy Pier to 2 p.m. (it lists 10 a.m., the pier 11 a.m.), then the downtown market before it closes at 4 p.m.",
-          "from": "2026-12-15",
-          "until": "2026-12-24"
+          "label": "Dec 24 and 25",
+          "in_days": true,
+          "two_days": true,
+          "ids": [],
+          "why": "no car needed. Both days, from ≈ $212 for 4 in tickets ($16 less with Illinois ID), or from ≈ $452 for 4 with a big Christmas lunch. Our estimate for 2 adults and kids 4 and 8. Fares and other food are extra. Checked Dec 11 to 19.",
+          "until": "2026-12-24",
+          "lines": [
+            {
+              "label": "Thu, Dec 24",
+              "steps": [
+                {
+                  "at": "11 a.m.",
+                  "text": "{link:ccm-winter-weeks|the Children's Museum} at Navy Pier, with a dance party at 11:15 a.m. It's ≈ $100 for 4, or ≈ $84 for 4 with Illinois ID. It closes at 2 p.m.; leave by about 1."
+                },
+                {
+                  "at": "About 1:30 p.m.",
+                  "text": "lunch at {link:christkindlmarket|the Christkindlmarket} in Daley Plaza, about 1.5 miles away. Free to enter; food is extra, and lines can be long. Leave by 2:45; it closes for the season at 4 p.m."
+                },
+                {
+                  "at": "By 3:15 p.m.",
+                  "text": "find seats for {url:https://fourthchurch.org/advent-christmas/index.html|the children's pageant} at Fourth Presbyterian, Michigan Avenue at Chestnut, about 1.5 miles north. Starts at 4; seating from 3. It's a church service with no nursery, and no ticket is mentioned."
+                },
+                {
+                  "at": "Not a church family?",
+                  "text": "stay at the market, then see {link:chicago-christmas-tree|the city's Christmas tree} after dark, a short walk away. Sunset is about 4:25 p.m."
+                }
+              ]
+            },
+            {
+              "label": "Fri, Dec 25",
+              "steps": [
+                {
+                  "at": "10 a.m.",
+                  "text": "{link:lincoln-park-zoo-day|Lincoln Park Zoo}, free. It says it opens 365 days a year. Its indoor animal buildings close at 3 p.m. We found no food hours, so bring snacks."
+                },
+                {
+                  "at": "1 p.m.",
+                  "text": "lunch at our pick, Fogo de Chão in River North: {meal:Fogo} with tax and tip; ages 6 and under eat free. Book first: 312‑932‑9330. It's about 2.5 miles from the zoo."
+                },
+                {
+                  "at": "About 3:45 p.m.",
+                  "text": "{link:skydeck-holidays|Skydeck}, {cost:skydeck-holidays} at its lowest posted prices. Sunset is about 4:25 p.m., so stay for the city lights. Book a time first. A local family guide, Mommy Poppins, lists it open to 8 p.m."
+                },
+                {
+                  "at": "About 5:15 p.m.",
+                  "text": "{link:chicago-christmas-tree|Chicago's Christmas tree} in Millennium Park, free, about a mile away. For dinner, see the places open on Christmas Day, below."
+                },
+                {
+                  "at": "Cheaper lunch",
+                  "text": "Fireside, {meal:Fireside} with tax and tip. It's a detour, about 6 miles north of the zoo, so book Skydeck later. Call first to check it runs its regular menu that day: 773‑561‑7433."
+                }
+              ]
+            },
+            {
+              "label": "Too cold or wet?",
+              "steps": [
+                {
+                  "at": "Thursday",
+                  "text": "the museum and the pageant are indoors. Skip the market and eat at Navy Pier, which lists 11 a.m. to 5 p.m."
+                },
+                {
+                  "at": "Friday",
+                  "text": "Skydeck and lunch are indoors. At the zoo, stay in the animal buildings. Low clouds can hide the Skydeck view, so look up before you buy."
+                }
+              ]
+            },
+            {
+              "label": "Rather skate on Friday?",
+              "text": "{link:maggie-daley-ribbon|the Maggie Daley ribbon} has Christmas Day sessions at 8 a.m., 11 a.m. and 2 p.m., ≈ $84 for 4 with rental skates, instead of Skydeck. Rentals start at child size 8, and you can't carry a child on the ice. Book ahead."
+            },
+            {
+              "label": "Still awake? Free",
+              "text": "{link:art-on-the-mart|the Nutcracker on a giant building} by the river, 7:30 to 8 p.m. It runs Thursday to Sunday; no Christmas notice is posted, so check first."
+            },
+            {
+              "label": "Getting around",
+              "text": "each hop but Fireside is about 1 to 2.5 miles by our estimate, so plan on trains, buses or cabs with small kids. For Christmas Day, we found no 2026 Christmas schedule from CTA, so check its trip planner."
+            },
+            {
+              "label": "Staying to Dec 30?",
+              "text": "our Dec 26 to 30 plan repeats the museum and the zoo. Instead, do {link:winter-wonderfest|Winter WonderFest} on Saturday and just ZooLights on Sunday."
+            }
+          ]
         },
         {
-          "label": "Christmas Day, Fri Dec 25",
-          "ids": [
-            "skydeck-holidays"
-          ],
-          "why": "Check its hours first. Backup: a walk on the Morton Arboretum grounds in Lisle, free by day.",
-          "from": "2026-12-15",
-          "until": "2026-12-25"
+          "label": "Christmas Day",
+          "in_days": true,
+          "ids": [],
+          "why": "no car needed. From ≈ $112 for 4 in tickets, all for Skydeck, or from ≈ $352 for 4 with a big lunch. Our estimate for 2 adults and kids 4 and 8. Fares and other food are extra. Checked Dec 11 to 19.",
+          "from": "2026-12-25",
+          "until": "2026-12-25",
+          "lines": [
+            {
+              "label": "Today, in order",
+              "steps": [
+                {
+                  "at": "10 a.m.",
+                  "text": "{link:lincoln-park-zoo-day|Lincoln Park Zoo}, free. It says it opens 365 days a year. Its indoor animal buildings close at 3 p.m. We found no food hours, so bring snacks."
+                },
+                {
+                  "at": "1 p.m.",
+                  "text": "lunch at our pick, Fogo de Chão in River North: {meal:Fogo} with tax and tip; ages 6 and under eat free. Book first: 312‑932‑9330. It's about 2.5 miles from the zoo."
+                },
+                {
+                  "at": "About 3:45 p.m.",
+                  "text": "{link:skydeck-holidays|Skydeck}, {cost:skydeck-holidays} at its lowest posted prices. Sunset is about 4:25 p.m., so stay for the city lights. Book a time first. A local family guide, Mommy Poppins, lists it open to 8 p.m."
+                },
+                {
+                  "at": "About 5:15 p.m.",
+                  "text": "{link:chicago-christmas-tree|Chicago's Christmas tree} in Millennium Park, free, about a mile away. For dinner, see the places open on Christmas Day, below."
+                },
+                {
+                  "at": "Cheaper lunch",
+                  "text": "Fireside, {meal:Fireside} with tax and tip. It's a detour, about 6 miles north of the zoo, so book Skydeck later. Call first to check it runs its regular menu that day: 773‑561‑7433."
+                }
+              ]
+            },
+            {
+              "label": "Too cold or wet?",
+              "text": "Skydeck and lunch are indoors. At the zoo, stay in the animal buildings. Low clouds can hide the Skydeck view, so look up before you buy."
+            },
+            {
+              "label": "Rather skate?",
+              "text": "{link:maggie-daley-ribbon|the Maggie Daley ribbon} has Christmas Day sessions at 8 a.m., 11 a.m. and 2 p.m., ≈ $84 for 4 with rental skates, instead of Skydeck. Rentals start at child size 8, and you can't carry a child on the ice. Book ahead."
+            },
+            {
+              "label": "Still awake? Free",
+              "text": "{link:art-on-the-mart|the Nutcracker on a giant building} by the river, 7:30 to 8 p.m. No Christmas notice is posted, so check first."
+            },
+            {
+              "label": "With a car",
+              "text": "{link:morton-illumination|the Morton Arboretum grounds} in Lisle are free today; last entry 3 p.m., per a local guide. No light show tonight."
+            },
+            {
+              "label": "Getting around",
+              "text": "we found no 2026 Christmas schedule from CTA, so check its trip planner."
+            }
+          ]
         },
         {
           "label": "Dec 26 to 30",
@@ -14047,6 +14168,15 @@
         "eve_unknown": true,
         "items": [
           {
+            "id": "lincoln-park-zoo-day",
+            "short": "Lincoln Park Zoo by day",
+            "read": "2026-12-19",
+            "dec24": "10 a.m. to 3:30 p.m.",
+            "dec25": "open",
+            "dec25_note": "10 a.m. to 3:30 p.m.; buildings close at 3",
+            "dec25_pick": true
+          },
+          {
             "id": "ccm-winter-weeks",
             "short": "Chicago Children's Museum",
             "dec24": "10 a.m. to 2 p.m. (Navy Pier itself lists 11 a.m., so check before coming for 10); indoors, dance party at 11:15 a.m.",
@@ -14066,23 +14196,22 @@
             "id": "christkindlmarket",
             "short": "Christkindlmarket downtown",
             "dec24": "11 a.m. to 4 p.m., its last day",
-            "read": "2026-12-14",
-            "dec24_cost": "Free to enter"
+            "read": "2026-12-14"
           },
           {
             "id": "skydeck-holidays",
             "short": "Skydeck (Willis Tower)",
             "dec24": "Santa photos 10 a.m. to 5 p.m., photo price not posted",
             "dec25": "open",
-            "dec25_note": "indoors, strollers fine, a 45 to 60 minute visit; says it opens 365 days a year, but posts no Christmas Day hours",
-            "dec25_pick": true
+            "dec25_note": "9 a.m. to 8 p.m., per Mommy Poppins; the tower says it opens 365 days a year. Indoors, 45 to 60 minutes",
+            "read": "2026-12-19"
           },
           {
             "id": "morton-illumination",
             "short": "Morton Arboretum grounds (Lisle)",
-            "read": "2026-12-14",
+            "read": "2026-12-19",
             "dec25": "open",
-            "dec25_note": "daytime walk; members only before 9 a.m., closing time not posted; buildings and Children's Garden closed; light show not confirmed",
+            "dec25_note": "daytime walk, 9 a.m. to last entry at 3 p.m., per MyKidList; buildings and Children's Garden closed; no light show",
             "dec24": "last entry 2 p.m., closes 3 p.m.; light show not confirmed",
             "dec24_cost": "Admission: check price",
             "dec25_cost": "Free"
@@ -14091,10 +14220,10 @@
             "id": "maggie-daley-ribbon",
             "short": "Maggie Daley Skating Ribbon",
             "dec25": "open",
-            "dec25_note": "fewer sessions, times not posted; rental skates start at child size 8, and you can't carry a child on the ice",
-            "dec24": "open, fewer sessions; rental skates start at child size 8, and you can't carry a child on the ice",
-            "day_price": "≈ $84 for 4 at holiday prices, skates included",
-            "dec24_check": true
+            "dec25_note": "sessions at 8 a.m., 11 a.m. and 2 p.m.; rental skates start at child size 8, and you can't carry a child on the ice",
+            "dec24": "sessions at 8 a.m., 11 a.m. and 2 p.m.; rental skates start at child size 8, and you can't carry a child on the ice",
+            "day_price": "≈ $84 for 4 (holiday price, skates included)",
+            "read": "2026-12-17"
           },
           {
             "id": "winter-wonderfest",
@@ -14144,10 +14273,29 @@
             "dec25": "closed",
             "dec24": "closed",
             "dec24_note": "not on its event dates"
+          },
+          {
+            "id": "chicago-christmas-tree",
+            "short": "Chicago's Christmas tree (Millennium Park)",
+            "read": "2026-12-19",
+            "dec24": "on display; light hours not posted",
+            "dec25": "open",
+            "dec25_note": "on display; light hours not posted"
+          },
+          {
+            "id": "art-on-the-mart",
+            "short": "Nutcracker lights on theMART",
+            "read": "2026-12-19",
+            "dec24": "7:30 to 8 p.m.; no Christmas notice, so check first",
+            "dec25": "open",
+            "dec25_note": "7:30 to 8 p.m.; listed as open by Mommy Poppins, but check first"
           }
         ],
-        "day_lead": "Few outings on this page are confirmed open, and none posts full Christmas Day hours. Check before you go.",
-        "by_day_note": "Some outings run on select dates only; see each card."
+        "day_lead": "The Field, Griffin, Art Institute, Adler and Children's Museum are closed; we couldn't confirm Shedd's hours. The zoo and Skydeck say they open 365 days a year.",
+        "by_day_note": "Some outings run on select dates only; see each card.",
+        "cost_groups": true,
+        "show_check": true,
+        "hours_source": "From the organizers' pages unless noted"
       },
       "also": {
         "observed_on": "2026-11-04",
@@ -14455,7 +14603,14 @@
             "A half hour each night"
           ],
           "extra": "Food and getting there.",
-          "watch": "An accessible ramp is on the west side of Franklin Street. The page has no weather or Christmas notes, so check before you go on Dec 24 or 25. One line of the calendar page runs to Dec 31; we list the visit page's last date, when the Nutcracker ends.",
+          "watch": [
+            "An accessible ramp is on the west side of Franklin Street.",
+            {
+              "text": "Mommy Poppins lists it as open on Christmas Day; the official pages have no weather or Christmas notes, so check before you go on Dec 24 or 25.",
+              "until": "2026-12-25"
+            },
+            "One line of the calendar page runs to Dec 31; we list the visit page's last date, when the Nutcracker ends."
+          ],
           "observed_on": "2026-12-19",
           "sources": [
             {
@@ -14469,6 +14624,10 @@
             {
               "label": "Mommy Poppins free list (free entry)",
               "url": "https://mommypoppins.com/chicago-kids/christmashanukkah/free-holiday-events-for-chicago-kids"
+            },
+            {
+              "label": "Mommy Poppins, open on Christmas Day (updated Dec 15; read Dec 19)",
+              "url": "https://mommypoppins.com/chicago-kids/things-to-do-on-christmas-day-near-chicago"
             }
           ]
         },
@@ -14552,9 +14711,9 @@
           "end_on": "2027-03-07",
           "cost_low": 68,
           "cost_high": 84,
-          "cost_basis": "$17 each online Mon to Thu outside holidays and the holiday season, $21 otherwise; skates included; holiday-season dates not listed",
+          "cost_basis": "$17 each online Mon to Thu outside holidays and the holiday season, $21 otherwise, including Dec 11 to Jan 3; skates included",
           "cost_note": "Everyone on the ice needs a ticket. The park's page lists no booking fee, but transfers cost extra.",
-          "cost_priced": "With rental skates: $17 online ($19 walk-up) Mon to Thu outside holidays; $21 online ($23 walk-up) Fri to Sun, holidays and the holiday season, dates not listed. Own skates: $5, or free at the 11 a.m. weekday or 8 a.m. weekend session.",
+          "cost_priced": "With rental skates: $17 online ($19 walk-up) Mon to Thu outside holidays; $21 online ($23 walk-up) Fri to Sun, holidays and the holiday season, Dec 11 to Jan 3. Own skates: $5, or free at the 11 a.m. weekday or 8 a.m. weekend session.",
           "kids": [
             "Strollers aren't allowed on the ribbon, and you can't carry a child on the ice",
             "Rental skates start at child size 8; skate aids cost extra, first come, first served",
@@ -14562,11 +14721,36 @@
           ],
           "extra": "Skate aid $11; lockers $3 to $5 for 3 hours.",
           "extra_stale": "Skate aids and lockers cost extra; check live.",
-          "watch": "Weekday sessions start 11 a.m., 2, 5 and 8 p.m.; weekends add 8 a.m. Christmas Eve and Christmas Day have fewer sessions. No refunds unless the ribbon closes.",
+          "watch": [
+            {
+              "text": "Dec 24 and 25 sessions: 8 a.m., 11 a.m. and 2 p.m.",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "Christmas Day sessions: 8 a.m., 11 a.m. and 2 p.m.",
+              "from": "2026-12-25",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Other days to Jan 3: also 5 and 8 p.m.; Dec 31 ends with the 5 p.m. session.",
+              "until": "2026-12-31"
+            },
+            {
+              "text": "Holiday-season sessions to Jan 3: 8 a.m., 11 a.m., 2, 5 and 8 p.m. The page doesn't name New Year's Day, so check that day.",
+              "from": "2027-01-01",
+              "until": "2027-01-03"
+            },
+            {
+              "text": "Weekday sessions start 11 a.m., 2, 5 and 8 p.m.; weekends add 8 a.m.",
+              "from": "2027-01-04",
+              "until": "2027-03-07"
+            },
+            "No refunds unless the ribbon closes."
+          ],
           "observed_on": "2026-12-11",
           "sources": [
             {
-              "label": "Maggie Daley Park, Ice Skating Ribbon",
+              "label": "Maggie Daley Park, Ice Skating Ribbon (prices read Dec 11; holiday sessions read Dec 17)",
               "url": "https://www.maggiedaleypark.com/things-to-do-see/ice-skating-ribbon"
             }
           ],
@@ -14815,7 +14999,13 @@
           "extra_stale": "Train ride and premium parking cost extra; check live.",
           "cost_note": "Prices vary by day and time, and buying ahead costs less.",
           "cost_priced": "Adults start at $22. Cheaper tickets on select nights for EBT, LINK and WIC cardholders: $10 adult, $5 child.",
-          "watch": "You can't reach the trail until your ticket's entry time. Christmas Day: the arboretum's hours page says its grounds are open and free to the public by day (members only 7-9 a.m.; buildings and Children's Garden closed); it doesn't say whether Illumination runs Dec 24 or 25.",
+          "watch": [
+            "You can't reach the trail until your ticket's entry time.",
+            {
+              "text": "Christmas Day: the arboretum's hours page says its grounds are open and free to the public by day (members only 7-9 a.m.; buildings and Children's Garden closed); MyKidList gives the last entry as 3 p.m. The arboretum doesn't say whether Illumination runs Dec 24; MyKidList says it is closed Dec 25.",
+              "until": "2026-12-25"
+            }
+          ],
           "observed_on": "2026-11-04",
           "sources": [
             {
@@ -14829,6 +15019,10 @@
             {
               "label": "Oct 1 release (read Dec 3)",
               "url": "https://mortonarb.org/news/public-tickets-for-illumination-at-the-morton-arboretum-on-sale-oct-15/"
+            },
+            {
+              "label": "MyKidList, open on Christmas (updated Dec 15; read Dec 19)",
+              "url": "https://mykidlist.com/open-on-christmas/"
             }
           ],
           "cost_read": "price from Oct 1 release, read Dec 3",
@@ -15729,7 +15923,7 @@
           "cost_priced": "Adults (12 and up) from $32, kids 3 to 11 from $24, under 3 free.",
           "watch": [
             {
-              "text": "Skydeck says it is open 365 days a year, holidays included, but lists no separate hours for Christmas Day: check before you go.",
+              "text": "Skydeck says it is open 365 days a year, holidays included, but lists no separate hours for Christmas Day. Mommy Poppins lists 9 a.m. to 8 p.m. that day and says to reserve.",
               "until": "2026-12-25"
             },
             "Last entry is 30 minutes before closing.",
@@ -15748,8 +15942,116 @@
             {
               "label": "Plan a visit (read Dec 15)",
               "url": "https://theskydeck.com/plan-a-visit/"
+            },
+            {
+              "label": "Mommy Poppins, open on Christmas Day (updated Dec 15; read Dec 19)",
+              "url": "https://mommypoppins.com/chicago-kids/things-to-do-on-christmas-day-near-chicago"
             }
           ]
+        },
+        {
+          "id": "lincoln-park-zoo-day",
+          "name": "Lincoln Park Zoo by day",
+          "place": "2001 N. Clark St., Lincoln Park",
+          "dates": [
+            "Every day, gates 10 a.m. to 3:30 p.m.; animal buildings close at 3 p.m.",
+            {
+              "text": "Open Christmas Day.",
+              "until": "2026-12-25"
+            }
+          ],
+          "table_when": [
+            {
+              "text": "Daily, 10 a.m. to 3:30 p.m., Christmas Day too",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Daily, 10 a.m. to 3:30 p.m.",
+              "from": "2026-12-26",
+              "until": "2027-01-03"
+            }
+          ],
+          "answer_when": "daily",
+          "start_on": "2026-12-19",
+          "end_on": "2027-01-03",
+          "free": true,
+          "cost_note": "The zoo says entry is always free, with no ticket needed by day.",
+          "kids": [
+            "Outdoor animals plus indoor animal buildings",
+            "The evening lights are a separate ticketed event, ZooLights"
+          ],
+          "extra": "Parking: first half hour free, then $35 to $45 a day. Food.",
+          "extra_stale": "Parking is paid after the first half hour; check live. Food.",
+          "watch": [
+            {
+              "text": "The zoo says it is open 365 days a year but has no Christmas Day notice; two local guides list it open that day, one until 3:30 p.m. We found nothing on which food stands open, so eat first or bring snacks.",
+              "until": "2026-12-25"
+            },
+            "Arrive by 1 p.m. to see the indoor animals without rushing."
+          ],
+          "observed_on": "2026-12-19",
+          "sources": [
+            {
+              "label": "Lincoln Park Zoo visitor FAQ",
+              "url": "https://www.lpzoo.org/visit/visitor-faq/"
+            },
+            {
+              "label": "Lincoln Park Zoo hours",
+              "url": "https://www.lpzoo.org/visit/hours-location/"
+            },
+            {
+              "label": "MyKidList, open on Christmas (updated Dec 15; read Dec 19)",
+              "url": "https://mykidlist.com/open-on-christmas/"
+            },
+            {
+              "label": "Mommy Poppins, open on Christmas Day (updated Dec 15; read Dec 19)",
+              "url": "https://mommypoppins.com/chicago-kids/things-to-do-on-christmas-day-near-chicago"
+            }
+          ]
+        },
+        {
+          "id": "chicago-christmas-tree",
+          "name": "Chicago's Christmas tree",
+          "place": "Millennium Park, the Loop (last season it stood near Michigan Ave. and Washington St.)",
+          "dates": "Nov 20, 2026 to Jan 10, 2027; daily light hours not posted",
+          "table_when": "Nov 20 to Jan 10",
+          "answer_when": "to Jan 10",
+          "start_on": "2026-11-20",
+          "end_on": "2027-01-10",
+          "free": true,
+          "cost_note": "Free to see, per Mommy Poppins; no ticket is mentioned.",
+          "kids": [
+            "A quick photo stop: the city's official tree, outdoors",
+            "In the same park as the Millennium Park ice rink"
+          ],
+          "extra": "Getting there.",
+          "watch": [
+            "We found no posted light hours, so go soon after dark.",
+            {
+              "text": "Mommy Poppins lists it as open on Christmas Day.",
+              "until": "2026-12-25"
+            }
+          ],
+          "observed_on": "2026-12-19",
+          "sources": [
+            {
+              "label": "Choose Chicago holiday lights (dates)",
+              "url": "https://www.choosechicago.com/events-and-shows/holidays-in-chicago/holiday-lights-and-christmas-displays/"
+            },
+            {
+              "label": "Choose Chicago tree page (location, from last season)",
+              "url": "https://www.choosechicago.com/event/city-of-chicago-christmas-tree"
+            },
+            {
+              "label": "Chicago Sun-Times, Nov 20",
+              "url": "https://chicago.suntimes.com/news/2026/11/20/city-lights-up-downtown-chicago-with-official-christmas-tree-at-millennium-park"
+            },
+            {
+              "label": "Mommy Poppins, open on Christmas Day (updated Dec 15; read Dec 19)",
+              "url": "https://mommypoppins.com/chicago-kids/things-to-do-on-christmas-day-near-chicago"
+            }
+          ],
+          "table_place": "Millennium Park, the Loop"
         }
       ],
       "news": [
@@ -15894,7 +16196,7 @@
         {
           "id": "zoolights",
           "label": "Our pick for under 6",
-          "note": "{cost:zoolights} bought ahead, Santa nightly to Dec 23. From Dec 26: {link:ccm-winter-weeks|the Children's Museum}, {cost:ccm-winter-weeks} (lower with Illinois ID)",
+          "note": "{cost:zoolights} bought ahead, Santa nightly to Dec 23; closed Dec 24 and 25. From Dec 26: {link:ccm-winter-weeks|the Children's Museum}, {cost:ccm-winter-weeks} (lower with Illinois ID)",
           "from": "2026-12-17",
           "until": "2026-12-23"
         },
@@ -15933,9 +16235,9 @@
           "until": "2027-01-03"
         },
         {
-          "id": "skydeck-holidays",
-          "label": "Open on Christmas Day",
-          "note": "from ≈ $112 for 4 (check hours); Maggie Daley skating",
+          "id": "lincoln-park-zoo-day",
+          "label": "Open Christmas Day",
+          "note": "free, 10 a.m. to 3:30 p.m.; plus {link:skydeck-holidays|Skydeck}, {cost:skydeck-holidays}",
           "from": "2026-12-15",
           "until": "2026-12-25",
           "days_link": true
@@ -16150,11 +16452,6 @@
             "text": "we haven't checked for open tables. Drinks are extra. If Miru also taxes its service charge, add about $10."
           },
           {
-            "label": "Dec 24 to 26 for 4",
-            "text": "from ≈ $480. Thu: the Children's Museum, $100 at the out-of-state price; it closes at 2 p.m. Fri: Skydeck, from ≈ $112 (check its hours), then Fogo, ≈ $240 with tax and tip. Sat: ZooLights, from ≈ $28. Hotel, other meals and transport are extra. This is a shorter swap for our Dec 26 to 30 plan; the two share outings.",
-            "more": true
-          },
-          {
             "label": "Also open, but no prices we could read",
             "text": "Eleven City Diner in the South Loop, 8:30 a.m. to 5 p.m., and Carmine's on Rush Street, 11 a.m. to 9 p.m. Giordano's deep dish by Millennium Park is closed that day.",
             "more": true
@@ -16210,10 +16507,6 @@
             "url": "https://www.mirurestaurant.com/events/christmas-day-brunch-at-miru/"
           },
           {
-            "label": "Skydeck prices (read Dec 14)",
-            "url": "https://theskydeck.com/tickets-shop/general-pricing/"
-          },
-          {
             "label": "Eleven City Diner",
             "url": "https://www.elevencitydiner.com/location/eleven-city-diner/"
           },
@@ -16249,8 +16542,15 @@
         "own_bullet": true,
         "high_note": "hotel brunch",
         "fee_note": "Fireside is outside downtown, where tax is 10.75%. Miru's own 23.5% service charge replaces the tip",
-        "more_label": "Dec 24 to 26, outings and one dinner: ≈ $480 for 4. Plus two more places",
+        "more_label": "Two more places, no prices we could read",
         "sources_note": "from the restaurants' own pages, OpenTable, local guides and a 2026 city tax report"
+      },
+      "plan_bullet": {
+        "label": "Here Dec 24 and 25?",
+        "href": "#dec-24-and-25",
+        "link": "Our no-car plan",
+        "text": "from ≈ $212 for 4 in tickets, meals extra",
+        "until": "2026-12-24"
       }
     },
     "boston": {
