@@ -170,7 +170,7 @@ function figure(ev, today) {
   if (ev.cost_label) return `<p class="holiday-figure holiday-figure-text">${e(ev.cost_label)}<small>checked ${short(priceReadOn(ev))}</small></p>`;
   if (paidCard(ev, today)) return `<p class="holiday-figure">${range(ev)}<small>tickets for 4, estimate${ev.cost_basis ? `; ${e(ev.cost_basis)}` : " from published prices"}, ${checked}</small></p>`;
   const of = outsideFirst(ev, today);
-  if (of) return `<p class="holiday-figure">${e(of.fig)}<small>tickets for 4, unofficial price, ${e(of.rest)}; the official pages we read showed no price, so check live</small></p>`;
+  if (of) return `<p class="holiday-figure">${e(of.fig)}<small>tickets for 4, unofficial price, ${e(of.rest)}; ${e(ev.outside_reason ?? "the official pages we read showed no price")}, so check live</small></p>`;
   if (outsidePrice(ev, today)) return `<p class="holiday-figure holiday-figure-text">Check live<small>${outsideHtml(ev, today)}; the official pages we read showed no price</small></p>`;
   if (ticketPrice(ev, today)) return `<p class="holiday-figure holiday-figure-text">${e(ev.ticket_price)}<small>${e(ev.ticket_price_note)}, ${checked}</small></p>`;
   // figure_note_priced: a short pointer to dated price text in the card details (cost_priced), shown only while that text shows.
@@ -346,8 +346,8 @@ function christmasDaysSection(city, events, today, link, plan = "") {
       const ev = stepped(city.events.find((x) => x.id === it.id), iso);
       const isFree = ev.free || ev.free_with || ev.cost_label?.startsWith("Free");
       const when = `${upperFirst(e(end(text(it) ?? "open")))}.`.replace(/(\.?)\*\.$/, ".*").replace(/(\d) ([ap]\.m\.)/g, "$1&nbsp;$2");
-      const note = sold ? "" : figure ? (/^\(.*\)\.?$/.test(rest) ? rest.replace(/^\((.*)\)\.?$/, "$1.") : rest ? `Price ${rest}` : "") : ev.free || (isFree && ev.cost_label && /\bfree\b/i.test(when)) ? "" : cost.replace(/<\/?strong>/g, "") || `${e(ev.cost_label ?? "Check the price live")}.`;
-      const right = sold ? "Sold out" : figure ? figure.replace(/(?: |&nbsp;)for(?: |&nbsp;)4\.?$/, "") : ev.free ? "Free" : "";
+      const note = sold ? "" : figure ? (/^\(.*\)\.?$/.test(rest) ? rest.replace(/^\((.*)\)\.?$/, "$1.") : rest ? `Price ${rest}` : "") : ev.free || (isFree && ev.cost_label && /\bfree\b/i.test(when)) ? "" : cost.replace(/<\/?strong>/g, "") || (block.show_check ? "" : `${e(ev.cost_label ?? "Check the price live")}.`);
+      const right = sold ? "Sold out" : figure ? figure.replace(/(?: |&nbsp;)for(?: |&nbsp;)4\.?$/, "") : ev.free ? "Free" : block.show_check ? (isFree ? "Free entry" : "Check live") : "";
       return { low: figure ? Number(figure.match(/\$([\d,]+)/)[1].replace(",", "")) : Infinity, paid: Boolean(figure) || !(isFree || ev.cost_label === "No ticket listed"),
         html: `<li><span>${pickLabel(it, iso)}${shortLink(it)}</span> ${right ? `<strong class="holiday-day-cost">${right}</strong> ` : ""}<span class="holiday-day-when">${when}${note ? ` ${note}` : ""}</span></li>` };
     };
@@ -387,7 +387,7 @@ function christmasDaysSection(city, events, today, link, plan = "") {
 ` : ""}${foldNoHours ? `${gapFree.length ? `        <p class="holiday-days-gap"><strong>Free, but no holiday hours posted:</strong> ${gapFree.map(unknownLink).join(", ")}.</p>
 ` : ""}${dayOnly.length ? `        <p class="holiday-days-gap"><strong>No Christmas Day hours posted:</strong> ${dayOnly.map(unknownLink).join(", ")}.</p>
 ` : ""}        <details class="holiday-news-more"><summary>${gapRest.length} more outings in season post no holiday hours</summary><ul class="holiday-picks">${gapRest.map((ev) => `<li>${unknownLink(ev)}</li>`).join("")}</ul></details>
-` : ""}        <p class="holiday-note">${!gapList && block.by_day_note ? `${e(block.by_day_note)} ` : ""}${!gapList && noHours.length && !foldNoHours ? `No holiday hours posted: ${noHours.map(unknownLink).join(", ")}. ` : ""}${block.hours_source ? e(block.hours_source) : "From the organizers' pages"}, read ${readSpan}; costs are estimates from each card${[...eveItems, ...openDay].some((it) => outsidePrice(open.get(it.id), today)) ? ", some from news sites or guides, as named" : ""}.${block.regular_note && !block.cost_groups ? ` ${e(block.regular_note)}` : ""} Holiday hours change, so check the day before.</p>
+` : ""}        <p class="holiday-note">${!gapList && block.by_day_note ? `${e(block.by_day_note)} ` : ""}${!gapList && noHours.length && !foldNoHours ? `${e(block.no_hours_label ?? "No holiday hours posted")}: ${noHours.map(unknownLink).join(", ")}. ` : ""}${block.hours_source ? e(block.hours_source) : "From the organizers' pages"}, read ${readSpan}; costs are estimates from each card${[...eveItems, ...openDay].some((it) => outsidePrice(open.get(it.id), today)) ? ", some from news sites or guides, as named" : ""}.${block.regular_note && !block.cost_groups ? ` ${e(block.regular_note)}` : ""} Holiday hours change, so check the day before.</p>
 `;
     // The two day cards fill the width on desktop (design P2, 12-17). The notes sit under the Christmas Day card when the
     // Christmas Eve list is clearly longer, and beside it once Christmas Eve has passed, so no column is left empty.
@@ -579,7 +579,9 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const link = (ev) => `<a href="#${e(ev.id)}">${e(ev.name)}</a>`;
   const free = events.filter((ev) => ev.free);
   const freeWith = events.filter((ev) => ev.free_with);
-  const freeEntry = events.filter((ev) => ev.cost_label?.startsWith("Free"));
+  // On Christmas Day itself, the answer box and the picks never name an outing closed that day (integrity P2, Boston 12-19).
+  const closedToday = new Set(today === city.christmas_days?.until ? city.christmas_days.items.filter((it) => it.dec25 === "closed").map((it) => it.id) : []);
+  const freeEntry = events.filter((ev) => ev.cost_label?.startsWith("Free") && !closedToday.has(ev.id));
   const paid = events.filter((ev) => !ev.free && !ev.free_with && paidCard(ev, today));
   const low = paid.length ? Math.min(...paid.map((ev) => ev.cost_low)) : null;
   const high = paid.length ? Math.max(...paid.map((ev) => ev.cost_high)) : null;
@@ -597,9 +599,9 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const lead = !events.length ? "This season's events have ended. We update this page when organizers publish their next dates."
     : (paidMode ? "Dates, what's free and ticket costs for 2 adults and 2 kids." : "Dates and what's free. Check each organizer's page for current ticket prices.");
   const shownHighlights = new Set(city.answer_free_skip_highlights ? (city.highlights ?? []).filter((h) => highlightOn(h, today)).map((h) => h.id) : []);
-  const freeList = free.filter((ev) => !shownHighlights.has(ev.id));
+  const freeList = free.filter((ev) => !shownHighlights.has(ev.id) && !closedToday.has(ev.id));
   // Past 4 bullets (design system) "free with your own skates" joins the Free line, which then names outings only (answer_tag: a must-know limit, e.g. weekdays): the table has their dates.
-  const answerBullets = (city.highlights ?? []).filter((h) => byId(h.id) && highlightOn(h, today)).length + (newYearsOn(city, today) ? 1 : 0) + (freeList.length + freeEntry.length ? 1 : 0) + freeWith.length;
+  const answerBullets = (city.highlights ?? []).filter((h) => byId(h.id) && !closedToday.has(h.id) && highlightOn(h, today)).length + (newYearsOn(city, today) ? 1 : 0) + (freeList.length + freeEntry.length ? 1 : 0) + freeWith.length;
   const foldFreeWith = freeWith.length > 0 && freeList.length + freeEntry.length > 0 && answerBullets > 4;
   const freeParts = [...freeList.map((ev) => foldFreeWith ? `${link(ev)}${ev.answer_tag ? ` (${e(ev.answer_tag)})` : ""}` : `${link(ev)}, ${e(dated(ev.answer_when ?? ev.table_when, today)) || nb(short(ev.start_on))}`), ...freeEntry.map((ev) => `${link(ev)} entry`)];
   const freeShown = city.answer_free_limit ? freeParts.slice(0, city.answer_free_limit) : freeParts;
@@ -620,15 +622,15 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const boldPrices = (html) => html.replace(/(?:from\s)?≈(?:\s|&nbsp;)\$[\d,]+(?:\sto\s\$[\d,]+)?\sfor(?:\s|&nbsp;)4/gi, '<strong class="holiday-nowrap">$&</strong>');
   const planLine = (x) => {
     // steps: a day in order, one short line per stop with its time first (design and persona P3, New York 12-19).
-    const steps = x.steps?.map((st) => `<span class="holiday-plan-step"><strong>${e(st.at)}:</strong> ${upper(copy(st.text))}</span>`).join(" ");
+    const steps = x.steps?.map((st) => `<span class="holiday-plan-step"><strong>${e(st.at)}${st.at.endsWith("?") ? "" : ":"}</strong> ${upper(copy(st.text))}</span>`).join(" ");
     const text = (steps ?? upper(copy(x.text))).replace(/(\d) ([ap]\.m\.)/g, "$1&nbsp;$2");
     const priced = /≈/.test(x.label + text);
     return `<li><strong class="holiday-plan-label">${e(x.label)}</strong> ${priced || /^free/i.test(x.label) ? boldPrices(text).replace(/^Free\b/, "<strong>Free</strong>") : text.replace(/\bfree\b(?![^<]*>)/i, "<strong>$&</strong>")}</li>`;
   };
   const planId = (p) => p.label.toLowerCase().replace(/[^a-z0-9]+/g, "-");
-  const planBlock = (p) => `        <div class="holiday-plan"><h3 id="${planId(p)}">Plans for ${e(p.label)}</h3><p>${boldPrices(upper(copy(p.why)))}</p><ul class="holiday-pick-lines">${p.lines.filter((x) => x.steps || copy(x.text)).map(planLine).join("")}</ul></div>\n`;
+  const planBlock = (p) => `        <div class="holiday-plan${p.two_days ? " holiday-plan-two" : ""}"><h3 id="${planId(p)}">Plans for ${e(p.label)}</h3><p>${boldPrices(upper(copy(p.why)))}</p><ul class="holiday-pick-lines">${p.lines.filter((x) => x.steps || copy(x.text)).map(planLine).join("")}</ul></div>\n`;
   const picksAll = city.picks.filter((p) => (!p.until || today <= p.until) && !(p.from && today < p.from)).map((p) => {
-    const list = p.ids.map(byId).filter((ev) => ev && (!p.sensory || today <= ev.sensory_until));
+    const list = p.ids.map(byId).filter((ev) => ev && !closedToday.has(ev.id) && (!p.sensory || today <= ev.sensory_until));
     if (p.lines) return { plan: planBlock(p), inDays: p.in_days };
     return { item: list.length === p.ids.length || ((p.sensory || p.partial) && list.length) ? `<li><strong>${e(p.label)}:</strong> ${list.length ? `${list.map(link).join(", ")}. ` : ""}${copy(p.why)}</li>` : "" };
   }).filter((x) => x.plan || x.item);
@@ -679,7 +681,8 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
 ${events.length ? `      <section id="holiday-answer" class="container answer-box" aria-label="The short answer">
         ${paidMode ? `<p class="holiday-answer-figure"><span>Paid outings: tickets for 4, per outing</span><strong>≈ $${low}${high > low ? ` to $${high}` : ""}</strong><small>${e(answerNote(dated(city.answer_note, today), paid.length))}</small></p>` : city.answer_free_figure && free.length ? `<p class="holiday-answer-figure"><span>${e(city.answer_free_figure.label)}</span><strong>${free.length} of ${events.length} free</strong><small>${e(city.answer_free_figure.note)}</small></p>` : ""}
         <ul>
-          ${(city.highlights ?? []).filter((h) => byId(h.id) && highlightOn(h, today)).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${dated(h.note, today) ? `, ${copy(h.note)}` : ""}${h.days_link && city.christmas_days && today <= city.christmas_days.until ? ` (<a href="#holiday-xmas-title">${today < city.christmas_days.until ? "see both days" : "see the list"}</a>)${dinnerOn(city, today) ? `${city.christmas_dinner.own_bullet ? "</li><li>" : ". "}<strong><a href="#christmas-dinner">${city.christmas_dinner.count_label ? e(city.christmas_dinner.count_label) : `${city.christmas_dinner.items.length} places to eat`}</a>${city.christmas_dinner.own_bullet && !city.christmas_dinner.count_label ? " on Christmas Day" : ""}:</strong> ≈&nbsp;$${dinnerShown(city.christmas_dinner, 0)}${city.christmas_dinner.low_note ? ` (${e(city.christmas_dinner.low_note)})` : ""} to $${dinnerShown(city.christmas_dinner, -1)}${city.christmas_dinner.high_note ? ` for 4 (${e(city.christmas_dinner.high_note)}); estimates${city.christmas_dinner.tax_rate == null ? "" : " with tax and tip"}` : ` for 4, estimate ${city.christmas_dinner.tax_rate == null ? "before tax and service" : "with tax and tip"}`}` : ""}` : ""}</li>`).join("")}
+          ${city.plan_bullet && today <= city.plan_bullet.until ? `<li><strong>${e(city.plan_bullet.label)}</strong> <a href="${e(city.plan_bullet.href)}">${e(city.plan_bullet.link)}</a>, ${e(city.plan_bullet.text)}</li>
+          ` : ""}${(city.highlights ?? []).filter((h) => byId(h.id) && !closedToday.has(h.id) && highlightOn(h, today)).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${dated(h.note, today) ? `, ${copy(h.note)}` : ""}${h.days_link && city.christmas_days && today <= city.christmas_days.until ? ` (<a href="#holiday-xmas-title">${today < city.christmas_days.until ? "see both days" : "see the list"}</a>)${dinnerOn(city, today) ? `${city.christmas_dinner.own_bullet ? "</li><li>" : ". "}<strong><a href="#christmas-dinner">${city.christmas_dinner.count_label ? e(city.christmas_dinner.count_label) : `${city.christmas_dinner.items.length} places to eat`}</a>${city.christmas_dinner.own_bullet && !city.christmas_dinner.count_label ? " on Christmas Day" : ""}:</strong> ≈&nbsp;$${dinnerShown(city.christmas_dinner, 0)}${city.christmas_dinner.low_note ? ` (${e(city.christmas_dinner.low_note)})` : ""} to $${dinnerShown(city.christmas_dinner, -1)}${city.christmas_dinner.high_note ? ` for 4 (${e(city.christmas_dinner.high_note)}); estimates${city.christmas_dinner.tax_rate == null ? "" : " with tax and tip"}` : ` for 4, estimate ${city.christmas_dinner.tax_rate == null ? "before tax and service" : "with tax and tip"}`}` : ""}` : ""}</li>`).join("")}
           ${newYearsOn(city, today) ? `<li><strong>New Year&#39;s Eve:</strong> ${e(city.new_years.answer)} (<a href="#new-years-eve">see the list</a>)</li>
           ` : ""}${freeParts.length ? `<li><strong>Free:</strong> ${freeSummary}</li>` : ""}
           ${(foldFreeWith ? [] : freeWith).map((ev) => `<li><strong>${e(ev.free_with)}:</strong> ${link(ev)}</li>`).join("")}

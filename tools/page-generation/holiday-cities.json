@@ -16259,10 +16259,10 @@
       "card": "holidays-boston",
       "party": "2 adults + 2 kids, ages 4 and 8",
       "paid_mode_min": 2,
-      "answer_note": "estimate; parking, food, some fees extra. Outings marked \"Check live\" showed us no official price.",
+      "answer_note": "estimate; parking, food, some fees extra. \"Unofficial\" or \"Check live\" means we found no official price.",
       "check_note": [
         {
-          "text": "Where an official page showed no price or didn't load (Snowport), the card names the news report, guide or resale site we used.",
+          "text": "Where an official page showed no price or didn't load (Snowport, the Frog Pond), the card names the news report, guide or resale site we used.",
           "until": "2026-12-27"
         },
         {
@@ -16338,8 +16338,9 @@
         {
           "label": "Dec 24 and 25",
           "in_days": true,
+          "two_days": true,
           "ids": [],
-          "why": "no car needed. Both days, ≈ $70 for 4 in tickets (skating, per Meet Boston), or ≈ $170 for 4 with a burger lunch on Christmas Day. Our estimate for 2 adults and kids 4 and 8; subway fares and other food are extra.",
+          "why": "no car needed. Both days, ≈ $70 to $84 for 4 in tickets (all for skating; guides differ), or ≈ $170 to $184 for 4 with a burger lunch on Christmas Day. Our estimate for 2 adults and kids 4 and 8; subway fares and other food are extra.",
           "until": "2026-12-24",
           "lines": [
             {
@@ -16347,19 +16348,23 @@
               "steps": [
                 {
                   "at": "10 a.m.",
-                  "text": "{url:https://bostonpublicmarket.org/events/|Kids Activity Hour} at Boston Public Market, 100 Hanover St.: crafts or stories, free and indoors, to 11 a.m. Buy lunch there to take along."
+                  "text": "{url:https://bostonpublicmarket.org/events/|Kids Activity Hour} at Boston Public Market, 100 Hanover St.: crafts or stories indoors to 11 a.m., free per The Boston Calendar. Buy lunch there to take along."
                 },
                 {
                   "at": "About 11:30 a.m.",
-                  "text": "skate at {link:frog-pond|the Frog Pond} on Boston Common: ≈ $70 for 4 with rental skates, per Meet Boston. Kids under 58 inches skate free."
+                  "text": "skate at {link:frog-pond|the Frog Pond} on Boston Common: ≈ $70 to $84 for 4 with rental skates, by guide. Kids under 58 inches skate free. Leave by 12:45 p.m."
                 },
                 {
-                  "at": "2 p.m.",
-                  "text": "{url:https://trinitychurchboston.org/christmas-at-trinity-church-in-the-city-of-boston-2026/|the Children's Pageant} at Trinity Church in Copley Square. It's a church service, all are welcome, and no ticket is mentioned. Kids who want a costume come at 1:15 p.m."
+                  "at": "1:15 p.m.",
+                  "text": "arrive for {url:https://trinitychurchboston.org/christmas-at-trinity-church-in-the-city-of-boston-2026/|the Children's Pageant}, 2 p.m. at Trinity Church in Copley Square. Kids can pick a costume. It's a church service, all are welcome, and no ticket is mentioned."
                 },
                 {
                   "at": "About 4:30 p.m.",
                   "text": "{link:comm-ave-lights|Commonwealth Avenue's lit trees}, a short walk away, free. Sunset is about 4:15 p.m."
+                },
+                {
+                  "at": "Not a church family?",
+                  "text": "{link:holiday-sing-along|A 45-minute puppet show} in Brookline at 1 p.m. instead: ≈ $77 to $86 for 4, per The Boston Calendar. Book first, and leave the rink by noon."
                 }
               ]
             },
@@ -16367,30 +16372,26 @@
               "label": "Fri, Dec 25",
               "steps": [
                 {
-                  "at": "About 11 a.m.",
-                  "text": "find the Make Way for Ducklings statues in the {url:https://friendsofthepublicgarden.org/our-parks/the-garden/|Public Garden}, at Beacon and Charles streets. Free, and outdoors, so bundle up."
+                  "at": "About noon",
+                  "text": "find the Make Way for Ducklings statues in the {url:https://friendsofthepublicgarden.org/our-parks/the-garden/|Public Garden}, at Beacon and Charles streets. Free, outdoors and quick, so bundle up."
                 },
                 {
                   "at": "1 p.m.",
-                  "text": "Christmas lunch at Alcove, about 1.2 miles away: {meal:Alcove} with tax, tip and fee, from its September menu. Book first: 617‑248‑0050."
+                  "text": "the cheapest Christmas lunch on our list, Alcove: {meal:Alcove} with tax, tip and fee, from its September menu. Book first: 617‑248‑0050. It's about 1.2 miles away, so take the subway or a cab with small kids."
                 },
                 {
                   "at": "About 3 p.m.",
-                  "text": "warm up at the hotel. Or pay for the {link:museum-of-illusions|Museum of Illusions}, by Quincy Market and open noon to 6 p.m.: ≈ $109 for 4, per a MassLive review. Check live; another guide lists less. It's a short visit, 30 minutes to an hour."
+                  "text": "warm up at the hotel. Or add the {link:museum-of-illusions|Museum of Illusions}, by Quincy Market: ≈ $67 to $109 for 4, not in our total. Guides differ, so check live. It posts noon to 6 p.m.; confirm first. Allow 30 minutes to an hour."
                 },
                 {
                   "at": "About 4:30 p.m.",
-                  "text": "{link:quincy-market-tree|Quincy Market's lit tree}, free. Sunset is about 4:15 p.m."
+                  "text": "{link:quincy-market-tree|Quincy Market's tree}, free. Sunset is about 4:15 p.m.; light hours aren't posted, and shops may be closed."
                 },
                 {
-                  "at": "Or a bigger meal",
-                  "text": "Fogo de Chão in Back Bay: {meal:Fogo} with tax and tip. Ages 6 and under eat free."
+                  "at": "Or a bigger lunch",
+                  "text": "our dinner pick, Fogo de Chão in Back Bay: {meal:Fogo} with tax and tip. Open 11 a.m. to 8:30 p.m.; 617‑585‑6300."
                 }
               ]
-            },
-            {
-              "label": "Not a church family?",
-              "text": "The {link:holiday-sing-along|Holiday Sing-Along} is a 45-minute puppet show in Brookline, Thursday at 10:30 a.m. or 1 p.m. ≈ $77 to $86 for 4, per The Boston Calendar. Book first."
             },
             {
               "label": "Rain?",
@@ -16420,7 +16421,7 @@
             },
             {
               "label": "Getting around",
-              "text": "Thursday's stops are each about a mile apart or less, by our estimate. On Christmas Day the subway and buses run a Sunday schedule."
+              "text": "Thursday's stops are each about a mile apart or less, by our estimate; Brookline is farther. On Christmas Day the subway and buses run a Sunday schedule."
             }
           ]
         },
@@ -16436,24 +16437,24 @@
               "label": "Today, in order",
               "steps": [
                 {
-                  "at": "About 11 a.m.",
-                  "text": "find the Make Way for Ducklings statues in the {url:https://friendsofthepublicgarden.org/our-parks/the-garden/|Public Garden}, at Beacon and Charles streets. Free, and outdoors, so bundle up."
+                  "at": "About noon",
+                  "text": "find the Make Way for Ducklings statues in the {url:https://friendsofthepublicgarden.org/our-parks/the-garden/|Public Garden}, at Beacon and Charles streets. Free, outdoors and quick, so bundle up."
                 },
                 {
                   "at": "1 p.m.",
-                  "text": "Christmas lunch at Alcove, about 1.2 miles away: {meal:Alcove} with tax, tip and fee, from its September menu. Book first: 617‑248‑0050."
+                  "text": "the cheapest Christmas lunch on our list, Alcove: {meal:Alcove} with tax, tip and fee, from its September menu. Book first: 617‑248‑0050. It's about 1.2 miles away, so take the subway or a cab with small kids."
                 },
                 {
                   "at": "About 3 p.m.",
-                  "text": "warm up at the hotel. Or pay for the {link:museum-of-illusions|Museum of Illusions}, by Quincy Market and open noon to 6 p.m.: ≈ $109 for 4, per a MassLive review. Check live; another guide lists less. It's a short visit, 30 minutes to an hour."
+                  "text": "warm up at the hotel. Or add the {link:museum-of-illusions|Museum of Illusions}, by Quincy Market: ≈ $67 to $109 for 4, not in our total. Guides differ, so check live. It posts noon to 6 p.m.; confirm first. Allow 30 minutes to an hour."
                 },
                 {
                   "at": "About 4:30 p.m.",
-                  "text": "{link:quincy-market-tree|Quincy Market's lit tree}, free. Sunset is about 4:15 p.m."
+                  "text": "{link:quincy-market-tree|Quincy Market's tree}, free. Sunset is about 4:15 p.m.; light hours aren't posted, and shops may be closed."
                 },
                 {
-                  "at": "Or a bigger meal",
-                  "text": "Fogo de Chão in Back Bay: {meal:Fogo} with tax and tip. Ages 6 and under eat free."
+                  "at": "Or a bigger lunch",
+                  "text": "our dinner pick, Fogo de Chão in Back Bay: {meal:Fogo} with tax and tip. Open 11 a.m. to 8:30 p.m.; 617‑585‑6300."
                 }
               ]
             },
@@ -16661,6 +16662,7 @@
         {
           "label": "A cold or wet day",
           "ids": [
+            "museum-of-illusions",
             "enchanted-village",
             "pru-santa",
             "disney-on-ice",
@@ -16673,6 +16675,8 @@
           "label": "Staying in the city",
           "ids": [
             "comm-ave-lights",
+            "frog-pond",
+            "quincy-market-tree",
             "greenway-ferris-wheel",
             "snowport",
             "disney-on-ice",
@@ -16763,7 +16767,7 @@
           {
             "id": "snowport",
             "short": "Snowport market",
-            "dec24": "closes 6 p.m. (usual opening 11 a.m.); free entry",
+            "dec24": "closes 6 p.m. (usual opening 11 a.m.)",
             "dec25": "closed"
           },
           {
@@ -16801,7 +16805,7 @@
           },
           {
             "id": "quincy-rink",
-            "short": "Quincy ice rink",
+            "short": "Outdoor ice rink in Quincy (city south of Boston)",
             "read": "2026-12-18",
             "dec24": "8 a.m. to noon; skate rental extra"
           },
@@ -16821,7 +16825,9 @@
           }
         ],
         "cost_groups": true,
-        "hours_source": "From the organizers' pages unless noted"
+        "hours_source": "From the organizers' pages unless noted",
+        "no_hours_label": "Holiday hours we couldn’t confirm",
+        "show_check": true
       },
       "also": {
         "items": []
@@ -17076,7 +17082,8 @@
           "year_note": "Zoo page gives no year; 2026-27 fits its © 2026 footer and its weekday pattern, and a third-party listing gives Nov 20, 2026 to Jan 3, 2027 (integrity review 11-10). Dec 14-15 2026 reads: page says 'Through January 3'; Santa dates match 2026 weekdays.",
           "outside_price": "≈ $80 for 4, per WBUR (Nov 20)",
           "cost_priced": "WBUR, Boston's public radio station, reported $19.95 general admission on Nov 20. EBT and WIC cardholders pay $10 each for up to 4 tickets.",
-          "table_place": "Stoneham, north of Boston"
+          "table_place": "Stoneham, north of Boston",
+          "outside_first": true
         },
         {
           "id": "nutcracker",
@@ -17893,7 +17900,8 @@
               "url": "https://nightout.com/events/v/disney-on-ice-find-your-hero-agganis-arena-boston-2026-12-29-v-7066239/tickets"
             }
           ],
-          "table_place": "Agganis Arena, Boston"
+          "table_place": "Agganis Arena, Boston",
+          "outside_first": true
         },
         {
           "id": "sturbridge-candlelight",
@@ -17991,7 +17999,8 @@
               "url": "https://www.idyllicpursuit.com/old-sturbridge-villages-christmas-by-candlelight-runs-just-14-days-in-2026-heres-how-to-plan-your-visit/"
             }
           ],
-          "table_place": "Sturbridge, about 60 miles away"
+          "table_place": "Sturbridge, about 60 miles away",
+          "outside_first": true
         },
         {
           "id": "aquarium-break",
@@ -18057,14 +18066,17 @@
           "start_on": "2026-12-01",
           "end_on": "2027-01-03",
           "end_unconfirmed": true,
-          "outside_price": "≈ $70 for 4 with rental skates, per Meet Boston and The Boston Calendar",
-          "cost_priced": "Skaters 58 inches and over pay $10; shorter kids skate free. Skates are $15 adult, $10 kids, so two adults and two shorter kids pay $20 plus $50. Mommy Poppins lists more: $12, and $18 and $12 for skates, which makes it ≈ $84.",
-          "cost_note": "We couldn't open the rink's own page, so these prices come from guides.",
+          "outside_price": "≈ $70 to $84 for 4, per three guides",
+          "outside_first": true,
+          "outside_glance": "with rental skates",
+          "outside_reason": "we couldn't open the rink's own page",
+          "cost_priced": "Kids under 58 inches skate free. Others pay $10, plus skates at $15 adult, $10 kids: ≈ $70. Mommy Poppins lists $12, $18 and $12: ≈ $84.",
+          "cost_note": "The total is for two adults and two kids under 58 inches, with rental skates.",
           "kids": [
             "Outdoors on Boston Common; kids under 58 inches skate free",
             "Rental skates start at toddler size 8"
           ],
-          "extra": "Skate rental is in our total. Lockers and food cost more.",
+          "extra": "Lockers and food.",
           "watch": "Rain or warm weather can close an outdoor rink, so check the day you go.",
           "observed_on": "2026-12-19",
           "sources": [
@@ -18141,16 +18153,18 @@
           ],
           "start_on": "2026-11-24",
           "end_on": "2027-01-03",
-          "outside_price": "≈ $109 for 4, per a MassLive review",
-          "cost_priced": "MassLive paid-ticket prices: $38 adult, $33 child, ages 4 and under free. The review looks like November 2025. BostonCentral lists less: $24 adult, $19 ages 5 to 12.",
-          "cost_note": "The museum's hours page shows no prices, so check its ticket page.",
+          "outside_price": "≈ $67 to $109 for 4, per two guides",
+          "outside_first": true,
+          "outside_reason": "the museum's hours page shows no price",
+          "cost_priced": "MassLive: $38 adult, $33 child, ≈ $109. BostonCentral: $24 adult, $19 ages 5 to 12, ≈ $67. Both say ages 4 and under are free. Neither guide is dated this season.",
+          "cost_note": "Check the museum's ticket page before you decide.",
           "kids": [
             "Rooms and pictures that trick your eyes, made for touching and photos",
             "Short: MassLive's writer took 30 minutes; BostonCentral says about an hour"
           ],
-          "extra": "Tickets are final sale, with no refunds.",
+          "extra": "Getting there and food.",
           "watch": [
-            "Not a holiday display: it's here as an indoor backup.",
+            "Not a holiday display: it's here as an indoor backup. Tickets are final sale, with no refunds.",
             {
               "text": "The hours page shows no year, so check before you go.",
               "until": "2026-12-25"
@@ -18231,11 +18245,12 @@
           "start_on": "2026-12-18",
           "end_on": "2026-12-24",
           "outside_price": "≈ $77 to $86 for 4, per The Boston Calendar",
+          "outside_first": true,
           "cost_priced": "$18.50 a ticket plus a $3 service fee. The listing doesn't say if the fee is per order or per ticket, so we give both.",
           "cost_note": "The theater's home page shows no prices.",
           "kids": [
             "A 45-minute puppet show with songs",
-            "The theater says all ages, best for 2 to 9"
+            "The theater says all ages, best for ages 2 to 9"
           ],
           "extra": "Getting there and food.",
           "watch": "We haven't checked how many seats are left. Book before you go.",
@@ -18542,7 +18557,15 @@
         "lead_all_in": true,
         "own_bullet": true
       },
-      "table_wide_names": true
+      "table_wide_names": true,
+      "plan_bullet": {
+        "label": "Here Dec 24 and 25?",
+        "href": "#dec-24-and-25",
+        "link": "Our no-car plan",
+        "text": "≈ $70 to $84 for 4 in tickets, lunch extra",
+        "until": "2026-12-24"
+      },
+      "sort_outside": true
     },
     "las-vegas": {
       "place": "Las Vegas",
