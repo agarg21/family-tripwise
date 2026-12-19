@@ -471,7 +471,7 @@
       "plan": [
         {
           "label": "Opening day",
-          "text": "Windham opens for the season on Sat, Dec 19, its snow report says (updated Dec 18, 11:02 p.m.). Wooly Bear will be open for new skiers and riders; F lift serves advanced terrain only. Posted hours: 8 a.m. to 4 p.m. Sat and Sun, 9 a.m. to 4 p.m. Mon to Fri. Check it for open lifts before you drive.",
+          "text": "Windham opens for the season on Sat, Dec 19, its snow report says (updated Dec 18, 11:02 p.m.). Wooly Bear will be open for new skiers and riders; F lift will serve advanced terrain only. Posted hours: 8 a.m. to 4 p.m. Sat and Sun, 9 a.m. to 4 p.m. Mon to Fri. Check it for open lifts before you drive.",
           "source": "hours",
           "until": "2026-12-19",
           "after": "On Dec 18 Windham's snow report said it would open the next day, with Wooly Bear for new skiers and riders and F lift for advanced terrain only. See the report for what is open now. Posted hours: 8 a.m. to 4 p.m. Sat and Sun, 9 a.m. to 4 p.m. Mon to Fri."
@@ -483,7 +483,7 @@
         },
         {
           "label": "Lessons",
-          "text": "Daily kids' lessons are for ages 3 to 12, in three groups: age 3, ages 4-6 and ages 7-12. Kids must be fully potty trained: no diapers or pull-ups.",
+          "text": "Daily kids' lessons are for ages 3 to 12, grouped by age (3, 4 to 6, 7 to 12). Kids must be fully potty trained: no diapers or pull-ups.",
           "source": "first-timers"
         },
         {
@@ -535,9 +535,9 @@
       ],
       "backup": [
         {
-          "text": "Snow tubing: Windham's tubing park is set to open Dec 19, tentatively (read Dec 13). Sessions are 2 hours, between 10 a.m. and 4 p.m. There's no age or height limit, but each rider must sit up alone in their own tube. Book ahead; it depends on the weather.",
+          "text": "Snow tubing: Windham's tubing park is set to open Dec 19, tentatively (date re-read Dec 13). Sessions are 2 hours, between 10 a.m. and 4 p.m. There's no age or height limit, but each rider must sit up alone in their own tube. Book ahead; it depends on the weather.",
           "until": "2026-12-19",
-          "after": "Snow tubing: Windham's tubing park was set to open Dec 19, tentatively (read Dec 13), so check that it's running. Sessions are 2 hours, between 10 a.m. and 4 p.m. There's no age or height limit, but each rider must sit up alone in their own tube. Book ahead; it depends on the weather."
+          "after": "Snow tubing: Windham's tubing park was set to open Dec 19, tentatively (date re-read Dec 13), so check that it's running. Sessions are 2 hours, between 10 a.m. and 4 p.m. There's no age or height limit, but each rider must sit up alone in their own tube. Book ahead; it depends on the weather."
         }
       ],
       "backup_sources": [
@@ -587,8 +587,9 @@
         "date": "2026-12-19",
         "source": "snow report",
         "read": "2026-12-18",
-        "text": "Windham's snow report says it opens for the season today, 8 a.m. to 4 p.m. Wooly Bear is for new skiers and riders; F lift serves advanced terrain only.",
-        "when": "Sat, Dec 19, 8 a.m. to 4 p.m., with Wooly Bear open for beginners"
+        "day": "Set to open for the season today, 8 a.m. to 4 p.m.",
+        "text": "Windham's snow report says Wooly Bear will be open for beginners and F lift will serve advanced terrain only.",
+        "when": "Sat, Dec 19, 8 a.m. to 4 p.m.: Wooly Bear for beginners, F lift for advanced only"
       }
     },
     "killington": {

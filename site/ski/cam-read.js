@@ -151,7 +151,7 @@
   if (r.opening && today < r.opening.date) return { chip: "Not open yet", variant: "skip", text: `<strong>Opens ${e(r.opening.when)}</strong> (${poss(r.name)} ${e(r.opening.source ?? "hours page")}, read\u00a0${nb(r.opening.read ?? r.observed_on)}).` };
   // A target date the resort says can move with weather never earns a positive chip on the day (integrity review 11-18).
   if (r.opening && r.opening.target && today === r.opening.date) return { chip: "Target opening day", variant: "neutral", text: `${e(r.opening.text)} Check ${poss(r.name)} own status before you drive (read\u00a0${nb(r.opening.read ?? r.observed_on)}).` };
-  if (r.opening && today === r.opening.date) return { chip: "Opening day", variant: "worth_it", text: `${e(r.opening.text)} (read\u00a0${nb(r.opening.read ?? r.observed_on)}).` };
+  if (r.opening && today === r.opening.date) return { chip: "Opening day", variant: "worth_it", text: `${r.opening.day ? `<strong>${e(r.opening.day)}</strong> ` : ""}${e(r.opening.text.replace(/\.$/, ""))} (read\u00a0${nb(r.opening.read ?? r.observed_on)}).` };
   if (live && !(r.opening && today < r.opening.date)) return live;
   const read = r.status_read ?? r.observed_on;
   // A hand count read before the posted opening says nothing once that day has come (Windham 12-18: "No lifts open
@@ -210,8 +210,13 @@
       const age = r.live?.read_et && r.live.read_at ? ageDays(r.live.read_et.date, today) : null;
       // A count that was read but fails the checks in liveStatus (partial list, after hours) is not "no count" (Stevens Pass, 12-15).
       const reader = recentNoCount ? `No count we could read (${at()}).` : age === 0 || age === 1 ? `No count we could confirm (${at()}).` : age > 1 && age <= 7 ? `${r.live.lifts || r.live.trails ? "Last count read" : "No count we could read"} (${short(r.live.read_et.date)}).` : r.live?.read_at ? `No count from its site in 7 days.` : `No count read from its site yet.`;
-      const full = `${lead} ${reader}${seasonLine(r, today)}`;
-      return tile("Is it open today?", "No lift count today", tileWords(full) <= 30 ? full : `${lead} ${reader}${seasonLine(r, today, true)}`);
+      // A count read before the posted opening is not news after it (persona P2 12-18): the opening line leads instead.
+      const line = (brief) => {
+        const season = seasonLine(r, today, brief);
+        const early = season && r.opening && age > 1 && r.live.read_et.date < r.opening.date;
+        return early ? `${season.trim()} We haven't read a lift count since. ${lead}` : `${lead} ${reader}${season}`;
+      };
+      return tile("Is it open today?", "No lift count today", tileWords(line()) <= 30 ? line() : line(true));
     })()
   // No-JS forecast fallback, ≤30 words (G13 12-13 audit: Jay Peak/Killington tiles ran 34 words above the fold).
   const noForecastTile = (() => {

@@ -156,7 +156,7 @@ test("Windham: public tickets, under-7 and tubing prices dated, posted opening d
   const html = visible(resortPage("windham", resortData(), "2026-11-15"));
   assert.doesNotMatch(html, /too old to show/);
   // Snow report updated Dec 18, 11:02 p.m.: "We will be opening tomorrow, December 19, 2026" (was tentative until then).
-  assert.match(html, /Not open yet\s+Opens Sat, Dec 19, 8 a\.m\. to 4 p\.m\., with Wooly Bear open for beginners/);
+  assert.match(html, /Not open yet\s+Opens Sat, Dec 19, 8 a\.m\. to 4 p\.m\.: Wooly Bear for beginners, F lift for advanced only/);
   assert.match(html, /Kids&#39; ticket and tubing prices on Windham Mountain's pages, read Nov 15/);
   assert.match(html, /\$45 a ticket/);
   assert.match(html, /\$55 a ticket \(one rider\) for a 2-hour session/);
@@ -663,6 +663,10 @@ test("Windham's announced opening: 'Opening day' on the day, a same-day count of
   const data = resortData();
   const at = (day, live = {}) => resortPage("windham", data, day, null, new Date(`${day}T20:00:00Z`), { resorts: { windham: live } });
   assert.match(at("2026-12-19"), />Opening day<\/span>/);
+  assert.match(at("2026-12-19"), /<strong>Set to open for the season today, 8 a\.m\. to 4 p\.m\.<\/strong>[^]*?advanced terrain only \(read/);
+  const early = at("2026-12-21", { read_at: "2026-12-18T18:31:34Z", read_et: { date: "2026-12-18", time: "13:31" }, lifts: [0, 9], trails: [0, 54] });
+  assert.match(visible(early), /Was set to open Sat, Dec 19[^]*?We haven't read a lift count since\./);
+  assert.doesNotMatch(early, /Last count read/);
   const none = at("2026-12-19", { read_at: "2026-12-19T18:31:34Z", read_et: { date: "2026-12-19", time: "13:31" }, lifts: [0, 9], trails: [0, 54] });
   assert.match(none, /No lifts open \(0 of 9\)/);
   assert.doesNotMatch(none, />Opening day<\/span>/);
@@ -1040,7 +1044,7 @@ test("a planned opening retires itself the day after: Windham tubing switches to
   const at = (day) => resortPage("windham", data, day, null, new Date(`${day}T15:00:00Z`));
   assert.match(visible(at("2026-12-19")), /tubing park is set to open Dec 19, tentatively/);
   for (const day of ["2026-12-20", "2026-12-26"]) {
-    assert.match(visible(at(day)), /tubing park was set to open Dec 19, tentatively \(read Dec 13\)/);
+    assert.match(visible(at(day)), /tubing park was set to open Dec 19, tentatively \(date re-read Dec 13\)/);
     assert.deepEqual(findPastPlannedOpenings(at(day), { now: new Date(`${day}T12:00:00Z`) }), []);
   }
   assert.ok(validateResort({ ...data.resorts.windham, prices_read: "2026-01-01" }).some((x) => /prices_read/.test(x)));
