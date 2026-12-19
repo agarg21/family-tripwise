@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-18 transactions=24
-run: none
+today: 2026-12-19 transactions=0
+run: {id: 2026-12-19T05:04:16Z, started_at: 2026-12-19T05:04:16Z}
 last_public_release: 39c1a1bc 12-18 Windham opens Dec 19 (its snow report); ski tile text 16 px on all resort pages; before: 7c78b40c Dec 26 to 30 plan blocks
 active: none
 
