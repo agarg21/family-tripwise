@@ -15,3 +15,5 @@ Sums are unchanged: Las Vegas $42 + $38 + $80 + $12 = $172; San Antonio zoo $108
 Changed on purpose: Las Vegas's "Kids who fade early" line became Tuesday's optional evening. Start times given as "about" are our suggestion.
 
 All 8 Christmas pages also name the Dec 26 to 30 plan and its price in the answer box (`bullet` on the pick). Each figure is the plan's own for that day; tools/holiday-cities.test.mjs compares the two for Dec 19 to 30.
+
+Also used: Springs Preserve's food rule (no heating or chilling needed) and playground ages, from the Las Vegas Dec 26 to 30 note; the San Antonio Zoo card, which says no closing time is posted for ordinary light nights.

@@ -2745,11 +2745,11 @@
           ],
           "bullet": [
             {
-              "text": "{cost:leu-by-day+kennedy-drone-show} in tickets, three days free",
+              "text": "{cost:leu-by-day+kennedy-drone-show} in tickets plus any tax, three days free",
               "until": "2026-12-26"
             },
             {
-              "text": "{cost:kennedy-drone-show} in tickets, all for Monday's Kennedy Space Center",
+              "text": "{cost:kennedy-drone-show} in tickets plus any tax, all for Monday's Kennedy Space Center",
               "from": "2026-12-27",
               "until": "2026-12-28"
             },
@@ -6118,26 +6118,26 @@
           "ids": [],
           "why": [
             {
-              "text": "one plan a day, {cost:zoo-lights+pearl-ice-rink+doseum-break+river-boat@2026-12-26} in tickets, our estimate for 2 adults and kids 4 and 8. Tuesday's main stop is free. Food, some parking and rink tax are extra.",
+              "text": "one plan a day. All five days come to {cost:zoo-lights+pearl-ice-rink+doseum-break+river-boat@2026-12-26} in tickets, our estimate for 2 adults and kids 4 and 8. Tuesday's main stop is free. Food, some parking and rink tax are extra. Checked Dec 14 to 19.",
               "until": "2026-12-26"
             },
             {
-              "text": "one plan a day, {cost:pearl-ice-rink+doseum-break+river-boat} in tickets, our estimate for 2 adults and kids 4 and 8. Tuesday's main stop is free. Food, some parking and rink tax are extra.",
+              "text": "one plan a day. The days left come to {cost:pearl-ice-rink+doseum-break+river-boat} in tickets, our estimate for 2 adults and kids 4 and 8. Tuesday's main stop is free. Food, some parking and rink tax are extra. Checked Dec 14 to 19.",
               "from": "2026-12-27",
               "until": "2026-12-27"
             },
             {
-              "text": "one plan a day, {cost:doseum-break+river-boat} in tickets, our estimate for 2 adults and kids 4 and 8. Tuesday's main stop is free. Food and some parking are extra.",
+              "text": "one plan a day. The days left come to {cost:doseum-break+river-boat} in tickets, our estimate for 2 adults and kids 4 and 8. Tuesday's main stop is free. Food and some parking are extra. Checked Dec 14 to 19.",
               "from": "2026-12-28",
               "until": "2026-12-28"
             },
             {
-              "text": "two easy days, {cost:river-boat} in tickets, our estimate. Today is free. Food and parking are extra.",
+              "text": "two easy days, {cost:river-boat} in tickets, our estimate. Today is free. Food and parking are extra. Checked Dec 14 to 19.",
               "from": "2026-12-29",
               "until": "2026-12-29"
             },
             {
-              "text": "an easy day, {cost:river-boat} in tickets, our estimate. Food and parking are extra.",
+              "text": "an easy day, {cost:river-boat} in tickets, our estimate. Food and parking are extra. Checked Dec 14 to 19.",
               "from": "2026-12-30",
               "until": "2026-12-30"
             }
@@ -6154,7 +6154,7 @@
                 },
                 {
                   "at": "About 5:45 p.m.",
-                  "text": "the zoo's holiday lights come on at sundown, on the same ticket."
+                  "text": "the zoo's holiday lights come on at sundown, on the same ticket. The zoo's pages post no closing time for ordinary light nights, so check that day's hours."
                 }
               ]
             },
@@ -6196,7 +6196,7 @@
                 },
                 {
                   "at": "Want more?",
-                  "text": "{url:https://www.wittemuseum.org/plan-your-visit/|The Witte Museum}, indoors, is open to 6 p.m.: ≈ $56 for 4 (read Dec 17), not in our total."
+                  "text": "{url:https://www.wittemuseum.org/plan-your-visit/|The Witte Museum}, indoors, is open to 6 p.m.: ≈ $56 for 4 (read Dec 17), not in our total."
                 }
               ]
             },
@@ -6268,14 +6268,6 @@
               ]
             },
             {
-              "label": "Swap in a garden light trail",
-              "text": "{link:illuminate|Illuminate} at the Botanical Garden, timed entry from 5:30 p.m., {cost:illuminate} bought ahead. Strollers are allowed."
-            },
-            {
-              "label": "Want a theme park?",
-              "text": "{link:six-flags|Six Flags Fiesta Texas} has fireworks every night Dec 26 to 31, {cost:six-flags} plus fee, tax and parking. Check its hours first."
-            },
-            {
               "label": "Getting there",
               "text": [
                 {
@@ -6298,15 +6290,25 @@
                   "until": "2026-12-30"
                 }
               ]
+            },
+            {
+              "label": "Swap in a garden light trail",
+              "text": "{link:illuminate|Illuminate} at the Botanical Garden, timed entry from 5:30 p.m., {cost:illuminate} bought ahead. Strollers are allowed.",
+              "fold": true
+            },
+            {
+              "label": "Want a theme park?",
+              "text": "{link:six-flags|Six Flags Fiesta Texas} has fireworks every night Dec 26 to 31, {cost:six-flags} plus fee, tax and parking. Check its hours first.",
+              "fold": true
             }
           ],
           "bullet": [
             {
-              "text": "{cost:zoo-lights+pearl-ice-rink+doseum-break+river-boat@2026-12-26} in tickets, Tuesday free",
+              "text": "{cost:zoo-lights+pearl-ice-rink+doseum-break+river-boat@2026-12-26} in tickets plus rink tax, Tuesday free",
               "until": "2026-12-26"
             },
             {
-              "text": "{cost:pearl-ice-rink+doseum-break+river-boat} in tickets, Tuesday free",
+              "text": "{cost:pearl-ice-rink+doseum-break+river-boat} in tickets plus rink tax, Tuesday free",
               "from": "2026-12-27",
               "until": "2026-12-27"
             },
@@ -6325,7 +6327,8 @@
               "from": "2026-12-30",
               "until": "2026-12-30"
             }
-          ]
+          ],
+          "fold_label": "More options: a garden light trail, a theme park"
         },
         {
           "label": "Kids under 6",
@@ -17847,6 +17850,11 @@
             {
               "text": "≈ $50 for 4 in tickets, all for Monday's lit garden walk",
               "from": "2026-12-27",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "≈ $50 for 4 in tickets, all for tonight's lit garden walk",
+              "from": "2026-12-28",
               "until": "2026-12-28"
             },
             {
@@ -20076,26 +20084,26 @@
           "ids": [],
           "why": [
             {
-              "text": "one plan a day, {cost:natural-history-museum+springs-preserve-kids-free+discovery-holidays+ethel-m-cactus-garden@2026-12-26} in tickets, our estimate for 2 adults and kids 4 and 8. Monday is free. Food and transport are extra.",
+              "text": "one plan a day. All five days come to {cost:natural-history-museum+springs-preserve-kids-free+discovery-holidays+ethel-m-cactus-garden@2026-12-26} in tickets, our estimate for 2 adults and kids 4 and 8. Monday is free. Food and transport are extra. Checked Dec 9 to 19.",
               "until": "2026-12-26"
             },
             {
-              "text": "one plan a day, {cost:springs-preserve-kids-free+discovery-holidays+ethel-m-cactus-garden} in tickets, our estimate for 2 adults and kids 4 and 8. Monday is free. Food and transport are extra.",
+              "text": "one plan a day. The days left come to {cost:springs-preserve-kids-free+discovery-holidays+ethel-m-cactus-garden} in tickets, our estimate for 2 adults and kids 4 and 8. Monday is free. Food and transport are extra. Checked Dec 9 to 19.",
               "from": "2026-12-27",
               "until": "2026-12-27"
             },
             {
-              "text": "one plan a day, {cost:discovery-holidays+ethel-m-cactus-garden} in tickets, our estimate for 2 adults and kids 4 and 8. Today is free. Food and transport are extra.",
+              "text": "one plan a day. The days left come to {cost:discovery-holidays+ethel-m-cactus-garden} in tickets, our estimate for 2 adults and kids 4 and 8. Today is free. Food and transport are extra. Checked Dec 9 to 19.",
               "from": "2026-12-28",
               "until": "2026-12-28"
             },
             {
-              "text": "two plans, {cost:discovery-holidays+ethel-m-cactus-garden} in tickets, our estimate for 2 adults and kids 4 and 8. Food and transport are extra.",
+              "text": "two plans, {cost:discovery-holidays+ethel-m-cactus-garden} in tickets, our estimate for 2 adults and kids 4 and 8. Food and transport are extra. Checked Dec 9 to 19.",
               "from": "2026-12-29",
               "until": "2026-12-29"
             },
             {
-              "text": "an easy evening, {cost:ethel-m-cactus-garden} in tickets, our estimate. Food and transport are extra.",
+              "text": "an easy evening, {cost:ethel-m-cactus-garden} in tickets, our estimate. Food and transport are extra. Checked Dec 9 to 19.",
               "from": "2026-12-30",
               "until": "2026-12-30"
             }
@@ -20112,7 +20120,7 @@
                 },
                 {
                   "at": "2 p.m.",
-                  "text": "the free {link:kwanzaa-theatre|Kwanzaa celebration} at the West Las Vegas Theatre, to 4 p.m. Seats are first come, and the lobby opens at 1 p.m."
+                  "text": "the free {link:kwanzaa-theatre|Kwanzaa celebration} at the West Las Vegas Theatre, to 4 p.m. Seats are first come; the lobby opens at 1 p.m. Have lunch on the way. With a napper, skip this stop."
                 }
               ]
             },
@@ -20122,11 +20130,11 @@
               "steps": [
                 {
                   "at": "About 11 a.m.",
-                  "text": "{link:springs-preserve-kids-free|Springs Preserve}, {cost:springs-preserve-kids-free}: gardens, animal habitats and playgrounds. One child gets in free with each paying adult, only at the ticket window."
+                  "text": "{link:springs-preserve-kids-free|Springs Preserve}, {cost:springs-preserve-kids-free}: gardens, animal habitats and playgrounds. One child gets in free with each paying adult, only at the ticket window. Pack a cold lunch; outside food is allowed if it needs no heating or chilling."
                 },
                 {
                   "at": "1 p.m.",
-                  "text": "a wildlife activity on the same ticket, best for ages 5 to 12. Space is limited. Last entry is 3 p.m., and it closes at 4."
+                  "text": "a wildlife activity on the same ticket, best for ages 5 to 12, with limited space. A 4-year-old may prefer the playgrounds. Last entry is 3 p.m., and it closes at 4."
                 }
               ]
             },
@@ -20140,7 +20148,7 @@
                 },
                 {
                   "at": "About 2 p.m.",
-                  "text": "{link:bellagio-conservatory|the Bellagio holiday display}, free and indoors."
+                  "text": "after lunch and a rest, {link:bellagio-conservatory|the Bellagio holiday display}, free and indoors."
                 },
                 {
                   "at": "3 p.m.",
@@ -20184,7 +20192,7 @@
               "label": "Cold, windy or wet?",
               "text": [
                 {
-                  "text": "Wet Sunday: do {link:discovery-holidays|DISCOVERY} that day, from noon. Move {link:springs-preserve-kids-free|Springs Preserve} to Monday and the free Strip day to Tuesday. The total stays the same.",
+                  "text": "Wet Sunday: do {link:discovery-holidays|DISCOVERY} that day, from noon. Move {link:springs-preserve-kids-free|Springs Preserve} to Monday and the free Strip day to Tuesday. The total stays the same. Wet Monday: skip the flamingos.",
                   "until": "2026-12-27"
                 },
                 {
@@ -20212,7 +20220,12 @@
               "label": "Getting there",
               "text": [
                 {
-                  "text": "plan on a car. These stops are spread across the city and Henderson. On Monday, parking at the Bellagio is about $20, per two parking guides.",
+                  "text": "plan on a car. These stops are spread across the city and Henderson. On Monday, parking at the Bellagio is about $20, per two parking guides; the Flamingo may charge too.",
+                  "until": "2026-12-27"
+                },
+                {
+                  "text": "plan on a car. These stops are spread across the city and Henderson. Today, parking at the Bellagio is about $20, per two parking guides; the Flamingo may charge too.",
+                  "from": "2026-12-28",
                   "until": "2026-12-28"
                 },
                 {

@@ -674,7 +674,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   // The dated plans sit far down a phone page, so the answer box links to them while one is showing (persona P2, 12-17).
   // One answer-box line links every day plan with its price; the note under the box names only the plans that line leaves out.
   const planBullets = city.picks.filter((p) => p.bullet && today <= p.until && !(p.from && today < p.from));
-  const planBullet = planBullets.length ? `<li><strong>Our day-by-day plan${planBullets.length > 1 ? "s" : ""}:</strong> ${planBullets.map((p) => `<a href="#${planId(p)}">${nb(p.label)}</a>, ${boldPrices(copy(p.bullet))}`).join("; ")}. Meals and getting around are extra.</li>` : "";
+  const planBullet = planBullets.length ? `<li><strong>Day-by-day plan${planBullets.length > 1 ? "s" : ""}:</strong> ${planBullets.map((p) => `<a href="#${planId(p)}">${nb(p.label)}</a>, ${boldPrices(copy(p.bullet))}`).join("; ")}. Meals and getting around are extra.</li>` : "";
   const datedPlans = [...new Set(city.picks.filter((p) => today <= p.until && !(p.from && today < p.from) && !planBullets.includes(p)).map((p) => (/^(?:This weekend, Dec 18|Sunday, Dec 20)/.test(p.label) ? "this weekend" : p.label === "Dec 26 to 30" || p.in_days ? p.label : "")).filter(Boolean))];
   const planIds = new Set(city.picks.filter((p) => p.lines).map((p) => p.label));
   const planLinks = datedPlans.some((x) => planIds.has(x))

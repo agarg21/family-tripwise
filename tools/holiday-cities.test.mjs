@@ -1558,7 +1558,7 @@ test("New York's answer box folds the skating line into Free once it would pass 
   const box = (day) => holidayCityPage("new-york-city", data, day).split('id="holiday-answer"')[1].split("</section>")[0];
   for (const day of ["2026-12-16", "2026-12-18", "2026-12-25", "2026-12-26", "2026-12-31", "2027-01-01", "2027-01-05"]) {
     // Four bullets besides the day-by-day line, which took over from the note under the box (Dec 19).
-    assert.ok(box(day).match(/<li>(?!<strong>Our day-by-day)/g).length <= 4, day);
+    assert.ok(box(day).match(/<li>(?!<strong>Day-by-day)/g).length <= 4, day);
     assert.equal(box(day).match(/with your own skates/g).length, 1, day);
     assert.match(box(day), /#bryant-park-rink/, day);
   }
@@ -2017,7 +2017,7 @@ test("Boston, Dec 26 to 30 (read Dec 18): six new outings add up, the kids-free 
 });
 
 // The answer box's day-by-day line as plain text.
-const planLine = (slug, day, from = data) => holidayCityPage(slug, from, day).match(/<section id="holiday-answer"[\s\S]*?<\/section>/)[0].match(/<li>(<strong>Our day-by-day plan[\s\S]*?)<\/li>/)?.[1].replace(/<[^>]+>/g, "").replaceAll("&nbsp;", " ").replaceAll("\u00a0", " ") ?? "";
+const planLine = (slug, day, from = data) => holidayCityPage(slug, from, day).match(/<section id="holiday-answer"[\s\S]*?<\/section>/)[0].match(/<li>(<strong>Day-by-day plan[\s\S]*?)<\/li>/)?.[1].replace(/<[^>]+>/g, "").replaceAll("&nbsp;", " ").replaceAll("\u00a0", " ") ?? "";
 
 test("All 8 cities: one answer-box line links each day plan with its price; every figure is the plan's own that day, and it leaves with the plan (Dec 19)", () => {
   const money = (text) => text.match(/≈ \$[\d,]+(?: to \$[\d,]+)? for 4/)?.[0];
@@ -2026,7 +2026,7 @@ test("All 8 cities: one answer-box line links each day plan with its price; ever
     const on = [["Dec 24 and 25", "dec-24-and-25", d <= 24], ["Christmas Day", "christmas-day", d === 25], ["Dec 26 to 30", "dec-26-to-30", d <= 30]].filter((x) => x[2]);
     assert.equal(line !== "", on.length > 0, `${slug} ${day}`);
     if (!on.length) continue;
-    const bits = line.replace(/^Our day-by-day plans?: /, "").split("; ");
+    const bits = line.replace(/^Day-by-day plans?: /, "").split("; ");
     assert.equal(bits.length, on.length, `${slug} ${day}: ${line}`);
     assert.doesNotMatch(line, /undefined|\{|check live|, $/, `${slug} ${day}`);
     on.forEach(([label, id], i) => {
@@ -2403,8 +2403,8 @@ test("Boston, Dec 24 and 25 (read Dec 19): one order per day, totals follow the 
     for (const [, id] of p.matchAll(/href="#([^"]+)"/g)) assert.ok(page(d).includes(`<article id="${id}"`), `${d}: ${id}`);
   }
   for (const x of [skate, skate.map((n) => n + lunch), puppets]) assert.ok(plan("2026-12-24").includes(r(x)), String(x));
-  assert.ok(planLine("boston", "2026-12-19").startsWith(`Our day-by-day plans: Dec 24 and 25, ${r(skate)}`));
-  assert.match(page("2026-12-24"), /id="holiday-answer"[\s\S]*?<ul>\s*<li><strong>Our day-by-day plans:<\/strong> <a href="#dec-24-and-25">/);
+  assert.ok(planLine("boston", "2026-12-19").startsWith(`Day-by-day plans: Dec 24 and 25, ${r(skate)}`));
+  assert.match(page("2026-12-24"), /id="holiday-answer"[\s\S]*?<ul>\s*<li><strong>Day-by-day plans:<\/strong> <a href="#dec-24-and-25">/);
   // Closed on Christmas Day, so not in that day's plan.
   assert.doesNotMatch(plan("2026-12-25"), /Thu|#frog-pond|#enchanted-village|#snowport|#holiday-sing-along|Pageant|Kids Activity Hour/);
   // Nothing closed on Christmas Day is named in the answer box that day, in any city.
@@ -2436,7 +2436,7 @@ test("Chicago, Dec 24 and 25 (read Dec 19): totals follow the cards and the dinn
   for (const x of [museum[0] + sky, museum[0] + sky + fogo]) assert.ok(plan("2026-12-24").includes(`from ≈ $${x} for 4`), String(x));
   assert.ok(plan("2026-12-24").includes(`($${museum[0] - museum[1]} less with Illinois ID)`));
   for (const x of [sky, sky + fogo]) assert.match(plan("2026-12-25"), new RegExp(`from ≈ \\$${x} for 4`, "i"), String(x));
-  assert.ok(planLine("chicago", "2026-12-19").startsWith(`Our day-by-day plans: Dec 24 and 25, ${`from ≈ $${museum[0] + sky} for 4`}`));
+  assert.ok(planLine("chicago", "2026-12-19").startsWith(`Day-by-day plans: Dec 24 and 25, ${`from ≈ $${museum[0] + sky} for 4`}`));
   // Closed on Christmas Day, so not in that day's plan.
   for (const it of city.christmas_days.items.filter((x) => x.dec25 === "closed" || !x.dec25)) assert.equal(plan("2026-12-25").includes(`"#${it.id}"`), false, it.id);
   assert.doesNotMatch(plan("2026-12-25"), /Thu|pageant/);
@@ -2462,7 +2462,7 @@ test("Orlando, Dec 24 and 25 (read Dec 19): totals follow the cards and the dinn
   }
   for (const x of [crayola + gator, crayola + gator + plaza]) assert.ok(plan("2026-12-24").includes(`≈ $${x} for 4`), String(x));
   assert.ok(plan("2026-12-25").includes(`≈ $${gator + plaza} for 4`));
-  assert.ok(planLine("orlando", "2026-12-19").startsWith(`Our day-by-day plans: Dec 24 and 25, ${`≈ $${crayola + gator} for 4`}`));
+  assert.ok(planLine("orlando", "2026-12-19").startsWith(`Day-by-day plans: Dec 24 and 25, ${`≈ $${crayola + gator} for 4`}`));
   // Closed on Christmas Day, so not in that day's plan.
   for (const it of city.christmas_days.items.filter((x) => x.dec25 === "closed" || !x.dec25)) assert.equal(plan("2026-12-25").includes(`"#${it.id}"`), false, it.id);
   assert.doesNotMatch(plan("2026-12-25"), /Thursday|Santa/);
@@ -2493,7 +2493,7 @@ test("Las Vegas, Dec 24 and 25 (read Dec 19): totals follow the cards and the di
   }
   for (const x of [springs + garden, springs + garden + buffet]) assert.ok(plan("2026-12-24").includes(both(x)), String(x));
   assert.ok(plan("2026-12-25").includes(both(buffet)));
-  assert.ok(planLine("las-vegas", "2026-12-19").startsWith(`Our day-by-day plans: Dec 24 and 25, ${both(springs + garden)}`));
+  assert.ok(planLine("las-vegas", "2026-12-19").startsWith(`Day-by-day plans: Dec 24 and 25, ${both(springs + garden)}`));
   // Closed on Christmas Day, so not in that day's plan.
   for (const it of city.christmas_days.items.filter((x) => x.dec25 === "closed" || !x.dec25)) assert.equal(plan("2026-12-25").includes(`"#${it.id}"`), false, it.id);
   assert.doesNotMatch(plan("2026-12-25"), /Thursday|Santa/);
@@ -2528,7 +2528,7 @@ test("San Antonio, Dec 24 and 25 (read Dec 19): totals follow the cards and the 
   assert.match(page("2026-12-24"), /The Alamo church is free too \(reserve\)/);
   assert.match(page("2026-12-25"), /The Alamo and the Missions are closed today\./);
   assert.ok(plan("2026-12-25").includes(`≈ $${zoo + dean} for 4`));
-  assert.ok(planLine("san-antonio", "2026-12-19").startsWith(`Our day-by-day plans: Dec 24 and 25, ${`≈ $${boat + zoo} for 4`}`));
+  assert.ok(planLine("san-antonio", "2026-12-19").startsWith(`Day-by-day plans: Dec 24 and 25, ${`≈ $${boat + zoo} for 4`}`));
   // Closed on Christmas Day, so not in that day's plan.
   for (const it of city.christmas_days.items.filter((x) => x.dec25 === "closed" || !x.dec25)) assert.equal(plan("2026-12-25").includes(`"#${it.id}"`), false, it.id);
   assert.doesNotMatch(plan("2026-12-25"), /Thursday|Alamo St\.[^<]*open to|ranger/);
