@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-19 transactions=5
-run: {id: 2026-12-19T10:04Z, started_at: 2026-12-19T10:04Z}
-last_public_release: 5b75053a 12-19 New York Christmas page: holiday-day lists and shorter phone table; before: ac8a5296 New York Dec 26 to 30 day plan
+today: 2026-12-19 transactions=6
+run: none
+last_public_release: 2c7f29fc 12-19 New York Christmas page: timed plan for Dec 24 and 25; before: 5b75053a holiday-day lists and shorter phone table
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 139 in 12-18 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-19 09Z run (Dec 19 ET) G16 (live 5b75053a): on the New York Christmas page, the Dec 24 and 25 lists now show free outings first, then paid ones from the lowest price, price at the right; the phone table is about 2,200 px shorter. Integrity PASS_WITH_P3 (c2), persona 3.92, design 3.86. NEXT: before Dec 20: Windham tubing line 'set to open Dec 19' turns deploys red from Dec 20 (re-read its page today); New York Dec 24 and 25 plan (persona P2); after 06:00 ET G05 sweep + Dec 20 posts with the Springs Preserve deal check; RC terms; resort-facts artifact; plan link to the top from Dec 21.
-- 12-19 08Z run (Dec 19 ET) G16 (live ac8a5296): New York Christmas page has one plan a day for Dec 26 to 30 (≈ $178 for 4, or ≈ $120 with the Met on Monday), with 2 new cards: Museum of the City of New York (kids free, ≈ $46; free for all on Wednesdays) and the free Hudson Yards light show and carousel. Integrity PASS (c2), persona 3.75, design 3.86. All 8 cities now have day plans. Great Wolf flag closed (sale ended, never listed). NEXT: G05 sweep + Dec 20 posts after 06:00 ET, with a Springs Preserve deal check and post; resort-facts artifact Dec 19; RC terms; plan link to the top from Dec 21 (Chicago first).
-- 12-19 07Z run (Dec 19 ET) G16 (live 78be4c28): Las Vegas Christmas page has one plan a day for Dec 26 to 30 (≈ $172 for 4, Monday free), with 2 new cards: Springs Preserve (kids free with a paying adult to Jan 31, ticket window only, ≈ $38 instead of ≈ $60; also on both Las Vegas guides) and the city's free Kwanzaa celebration. Integrity PASS_WITH_P3 (c2), persona 3.92, design 4.0. NEXT: G05 sweep + Dec 20 posts after 06:00 ET, with a Springs Preserve deal check and post; resort-facts artifact Dec 19; RC terms; plan link to the top from Dec 21 (Chicago first); New York day-plan check.
+- 12-19 10Z run (Dec 19 ET) G16 (live 2c7f29fc): the New York Christmas page has a timed plan for Dec 24 and 25 (≈ $40 in tickets for 4, ≈ $126 with Christmas lunch), wet-day swaps and train directions; a Christmas Day version takes over Dec 25. Integrity PASS_WITH_P3 (c3), persona 4.0, design 3.86. Windham does NOT block deploys: its tubing line retires itself; Dec 20 and 21 rehearsed clean. NEXT: after 06:00 ET G05 sweep + Dec 20 posts with the Springs Preserve deal check; resort-facts artifact (re-read Windham opening and tubing with it); RC terms; plan link to the top from Dec 21 (Chicago first).
+- 12-19 09Z run (Dec 19 ET) G16 (live 5b75053a): on the New York Christmas page, the Dec 24 and 25 lists now show free outings first, then paid ones from the lowest price, price at the right; the phone table is about 2,200 px shorter. Integrity PASS_WITH_P3 (c2), persona 3.92, design 3.86.
+- 12-19 08Z run (Dec 19 ET) G16 (live ac8a5296): New York Christmas page has one plan a day for Dec 26 to 30 (≈ $178 for 4, or ≈ $120 with the Met on Monday), with 2 new cards: Museum of the City of New York (kids free, ≈ $46; free for all on Wednesdays) and the free Hudson Yards light show and carousel. Integrity PASS (c2), persona 3.75, design 3.86. All 8 cities now have day plans. Great Wolf flag closed (sale ended, never listed).
