@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-19 transactions=7
-run: {id: 2026-12-19T12:04Z, started_at: 2026-12-19T12:04Z}
-last_public_release: 408f1b13 12-19 /this-week/: free Hudson Yards carousel and Alamo Bowl River Rally, Dec 20 posts; before: 2c7f29fc New York Dec 24 and 25 plan
+today: 2026-12-19 transactions=8
+run: none
+last_public_release: e489c4cb 12-19 Washington, DC Dec 24 and 25 plan; before: 408f1b13 /this-week/ free cards
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 139 in 12-18 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-19 12Z run (Dec 19 ET) G16 (live e489c4cb): the DC Christmas page has a timed plan for Dec 24 and 25 (≈ $76 in tickets for 4, ≈ $174 with burgers), 3 new outings open Christmas Day and hours for 5 more. Integrity PASS_WITH_P3 (c2), persona 4.0, design 4.0. NEXT: same plan for San Diego, then Boston; resort-facts artifact.
 - 12-19 11Z run (Dec 19 ET) G05 (live 408f1b13): two free cards on /this-week/, Hudson Yards carousel + light show and the Alamo Bowl River Rally; Dec 20 posts are Six Flags Fiesta Texas, Aurora lights and the rally. Busch Gardens Tampa post held (persona 3.93). Springs Preserve deal NOT built: robots question (HOLDS). NEXT: resort-facts artifact (Windham opening and tubing with it); plan link to the top from Dec 21 (Chicago first).
 - 12-19 10Z run (Dec 19 ET) G16 (live 2c7f29fc): the New York Christmas page has a timed plan for Dec 24 and 25 (≈ $40 in tickets for 4, ≈ $126 with Christmas lunch), wet-day swaps and train directions; a Christmas Day version takes over Dec 25. Integrity PASS_WITH_P3 (c3), persona 4.0, design 3.86. Windham does NOT block deploys: its tubing line retires itself; Dec 20 and 21 rehearsed clean.
-- 12-19 09Z run (Dec 19 ET) G16 (live 5b75053a): on the New York Christmas page, the Dec 24 and 25 lists now show free outings first, then paid ones from the lowest price, price at the right; the phone table is about 2,200 px shorter. Integrity PASS_WITH_P3 (c2), persona 3.92, design 3.86.
