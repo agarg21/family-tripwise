@@ -3075,6 +3075,8 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
 .holiday-pick-lines li { max-width: none; padding-block: var(--s-3); text-wrap: pretty; }
 .holiday-pick-lines li + li { border-top: 1px solid var(--c-line); }
 .holiday-plan-label { display: block; font-family: var(--font-head); color: var(--c-teal-900); }
+.holiday-plan-step { display: block; }
+.holiday-plan-step + .holiday-plan-step { margin-top: var(--s-2); }
 @media (min-width: 760px) {
   .holiday-pick-lines { display: flex; flex-wrap: wrap; gap: var(--s-4); padding: 0; background: none; box-shadow: none; }
   .holiday-pick-lines li, .holiday-pick-lines li + li { flex: 1 1 20rem; padding: var(--s-4); border: 0; background: var(--c-surface); border-radius: var(--r-md); box-shadow: var(--shadow-card); }

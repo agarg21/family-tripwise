@@ -619,7 +619,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const boldPrices = (html) => html.replace(/(?:from\s)?≈(?:\s|&nbsp;)\$[\d,]+(?:\sto\s\$[\d,]+)?\sfor(?:\s|&nbsp;)4/gi, '<strong class="holiday-nowrap">$&</strong>');
   const planLine = (x) => {
     // steps: a day in order, one short line per stop with its time first (design and persona P3, New York 12-19).
-    const steps = x.steps?.map((st) => `<strong>${e(st.at)}:</strong> ${upper(copy(st.text))}`).join("<br>");
+    const steps = x.steps?.map((st) => `<span class="holiday-plan-step"><strong>${e(st.at)}:</strong> ${upper(copy(st.text))}</span>`).join(" ");
     const text = (steps ?? upper(copy(x.text))).replace(/(\d) ([ap]\.m\.)/g, "$1&nbsp;$2");
     const priced = /≈/.test(x.label + text);
     return `<li><strong class="holiday-plan-label">${e(x.label)}</strong> ${priced || /^free/i.test(x.label) ? boldPrices(text).replace(/^Free\b/, "<strong>Free</strong>") : text.replace(/\bfree\b(?![^<]*>)/i, "<strong>$&</strong>")}</li>`;

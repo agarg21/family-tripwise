@@ -7526,15 +7526,20 @@
       "card": "holidays-washington-dc",
       "party": "2 adults + 2 kids, ages 4 and 8",
       "answer_note": [
-        "estimate; tax, fees, parking extra. Leaves out ice! (no price)",
+        "estimate; tax, fees, parking extra.",
         {
-          "text": "and unofficial prices (two shows from ≈ $196)",
+          "text": "Leaves out ice! (unofficial ≈ $172, Dec 25) and two shows from ≈ $196",
           "until": "2026-12-23"
         },
         {
-          "text": "and unofficial prices",
+          "text": "Leaves out unofficial prices",
           "from": "2026-12-24",
-          "until": "2026-12-31"
+          "until": "2026-12-25"
+        },
+        {
+          "text": "Leaves out ice! (no price) and unofficial prices",
+          "from": "2026-12-26",
+          "until": "2027-01-03"
         }
       ],
       "check_note": "Where a detail comes from the tourism board or an older read, the card says so.",
@@ -7656,12 +7661,19 @@
           "id": "seasons-greenings",
           "label": "Our pick for under 6",
           "note": "free outdoor model trains; may stop in bad weather",
-          "until": "2027-01-03"
+          "until": "2026-12-24"
+        },
+        {
+          "id": "seasons-greenings",
+          "label": "Our pick for under 6",
+          "note": "free outdoor model trains; may stop in bad weather",
+          "until": "2027-01-03",
+          "from": "2026-12-26"
         },
         {
           "id": "washington-harbour-rink",
           "label": "Open Christmas Day",
-          "note": "≈ $76 for 4 with skates; the National Christmas Tree, free",
+          "note": "≈ $76 for 4 with skates; indoors, crafts and films at the Capital Jewish Museum, ≈ $30; the National Christmas Tree, free",
           "from": "2026-12-15",
           "until": "2026-12-25",
           "days_link": true
@@ -7686,24 +7698,99 @@
           "until": "2026-12-20"
         },
         {
-          "label": "Christmas Eve, Thu Dec 24",
-          "ids": [
-            "frost-fair",
-            "seasons-greenings"
-          ],
-          "why": "Free storytime at 10:30 a.m., then the outdoor trains before 5 p.m.",
-          "from": "2026-12-15",
-          "until": "2026-12-24"
+          "label": "Dec 24 and 25",
+          "in_days": true,
+          "ids": [],
+          "why": "both days, {cost:washington-harbour-rink} in tickets, or {meal:Founding Farmers+washington-harbour-rink} with a burger dinner on Christmas Day. Thursday is free. Our estimate for 2 adults and kids 4 and 8. Other food and getting around are extra.",
+          "until": "2026-12-24",
+          "lines": [
+            {
+              "label": "Thu, Dec 24",
+              "steps": [
+                {
+                  "at": "10:30 a.m.",
+                  "text": "free storytime at {link:frost-fair|the Folger} on Capitol Hill. Its free fair opens at 11, with games, puzzles and printing press demonstrations."
+                },
+                {
+                  "at": "Midday",
+                  "text": "eat lunch, then go to the {link:seasons-greenings|outdoor garden trains}, free, just under a mile away. Strollers are welcome."
+                },
+                {
+                  "at": "About 3 p.m.",
+                  "text": "warm up at the {link:open-studio|National Gallery's free art tables}, about half a mile away. They close at 5 p.m."
+                }
+              ]
+            },
+            {
+              "label": "Fri, Dec 25",
+              "steps": [
+                {
+                  "at": "1 p.m.",
+                  "text": "{link:washington-harbour-rink|skate by the river in Georgetown}, {cost:washington-harbour-rink} with skates. Skate aids are $10 each; no minimum age is posted. Foggy Bottom Metro is 0.6 miles away, with trains about every 20 minutes."
+                },
+                {
+                  "at": "About 3:30 p.m.",
+                  "text": "burgers at Founding Farmers, about a mile away: {meal:Founding Farmers} with tax, tip and fee. Book first. Easier with a small child: the buffet beside the rink, {meal:Fishers}."
+                },
+                {
+                  "at": "After dark",
+                  "text": "{link:national-tree|the National Christmas Tree}, free, under a mile from the burgers. The light show runs every 30 minutes. Check hours first. By then you've walked about 2.5 miles, our estimate, so bring a stroller or take a cab."
+                }
+              ]
+            },
+            {
+              "label": "Wet or very cold?",
+              "steps": [
+                {
+                  "at": "Thursday",
+                  "text": "the trains may stop, so see the {link:ankylosaurus-skull|rare dinosaur skull} indoors instead, free, to 5:30 p.m. Its café closes at 3 p.m."
+                },
+                {
+                  "at": "Friday",
+                  "text": "the rink closes in bad weather, so check its Instagram that morning. Instead, book {link:cjm-dec-25|the Capital Jewish Museum}, 10 a.m. to 2 p.m., {cost:cjm-dec-25}: crafts, games and films, indoors. Under a mile away, {link:museum-of-illusions|the Museum of Illusions} is open per Mommy Poppins, so check first: {cost:museum-of-illusions} plus tax and fees."
+                }
+              ]
+            },
+            {
+              "label": "One big outing",
+              "text": "{link:mv-daytime|Mount Vernon}, George Washington's home, is open both days, 9 a.m. to 4 p.m., {cost:mv-daytime}. There's a camel most days. It's about 15 miles south of DC."
+            }
+          ]
         },
         {
-          "label": "Christmas Day, Fri Dec 25",
-          "ids": [
-            "washington-harbour-rink",
-            "national-tree"
-          ],
-          "why": "Skate from 1 p.m., then see the tree lit after dark, free.",
-          "from": "2026-12-15",
-          "until": "2026-12-25"
+          "label": "Christmas Day",
+          "in_days": true,
+          "ids": [],
+          "why": "{cost:washington-harbour-rink} in tickets, or {meal:Founding Farmers+washington-harbour-rink} with a burger dinner. Our estimate for 2 adults and kids 4 and 8. Other food and getting around are extra.",
+          "from": "2026-12-25",
+          "until": "2026-12-25",
+          "lines": [
+            {
+              "label": "Today, in order",
+              "steps": [
+                {
+                  "at": "1 p.m.",
+                  "text": "{link:washington-harbour-rink|skate by the river in Georgetown}, {cost:washington-harbour-rink} with skates. Skate aids are $10 each; no minimum age is posted. Foggy Bottom Metro is 0.6 miles away, with trains about every 20 minutes."
+                },
+                {
+                  "at": "About 3:30 p.m.",
+                  "text": "burgers at Founding Farmers, about a mile away: {meal:Founding Farmers} with tax, tip and fee. Book first. Easier with a small child: the buffet beside the rink, {meal:Fishers}."
+                },
+                {
+                  "at": "After dark",
+                  "text": "{link:national-tree|the National Christmas Tree}, free, under a mile from the burgers. The light show runs every 30 minutes. Check hours first. By then you've walked about 2.5 miles, our estimate, so bring a stroller or take a cab."
+                }
+              ]
+            },
+            {
+              "label": "Wet or very cold?",
+              "text": "the rink closes in bad weather, so check its Instagram that morning. Instead, book {link:cjm-dec-25|the Capital Jewish Museum}, 10 a.m. to 2 p.m., {cost:cjm-dec-25}: crafts, games and films, indoors. Under a mile away, {link:museum-of-illusions|the Museum of Illusions} is open per Mommy Poppins, so check first: {cost:museum-of-illusions} plus tax and fees."
+            },
+            {
+              "label": "One big outing",
+              "text": "{link:mv-daytime|Mount Vernon}, George Washington's home, is open 9 a.m. to 4 p.m., {cost:mv-daytime}. There's a camel most days. It's about 15 miles south of DC."
+            }
+          ]
         },
         {
           "label": "Dec 26 to 30",
@@ -7823,7 +7910,7 @@
           ],
           "why": [
             {
-              "text": "The first two are free and closed Dec 25. The rink is closed Tuesdays, Wednesdays and Dec 25.",
+              "text": "The first two are free and closed Dec 25. The rink is closed Tuesdays, Wednesdays and Dec 25. On Christmas Day, try {link:cjm-dec-25|the Capital Jewish Museum}.",
               "until": "2026-12-25"
             },
             {
@@ -7879,7 +7966,7 @@
       "christmas_days": {
         "until": "2026-12-25",
         "by_day": true,
-        "by_day_note": "Most Smithsonian museums are free and open every day except Dec 25 (si.edu, read Dec 14). Federal offices close Dec 24 this year by presidential order; the Smithsonian's hours page named no change for that day on Dec 17.",
+        "by_day_note": "Federal offices close Dec 24 this year by presidential order; the Smithsonian's hours page named no change that day (read Dec 17).",
         "items": [
           {
             "id": "seasons-greenings",
@@ -7899,6 +7986,27 @@
             "dec24": "sessions 11 a.m. to 6:30 p.m.",
             "dec25": "open",
             "dec25_note": "sessions 1 to 10:30 p.m."
+          },
+          {
+            "id": "cjm-dec-25",
+            "short": "Capital Jewish Museum: crafts, games, films (indoors)",
+            "dec25": "open",
+            "dec25_note": "10 a.m. to 2 p.m."
+          },
+          {
+            "id": "mv-daytime",
+            "short": "Mount Vernon by day (VA)",
+            "dec24": "9 a.m. to 4 p.m.",
+            "dec25": "open",
+            "dec25_note": "9 a.m. to 4 p.m."
+          },
+          {
+            "id": "museum-of-illusions",
+            "short": "Museum of Illusions (indoors)",
+            "dec24": "usual hours 10 a.m. to 8 p.m.",
+            "dec24_check": true,
+            "dec25": "open",
+            "dec25_note": "10 a.m. to 10 p.m.*"
           },
           {
             "id": "national-tree",
@@ -7946,7 +8054,10 @@
           {
             "id": "enchant",
             "dec24": "open, hours not posted",
-            "dec24_check": true
+            "dec24_check": true,
+            "dec25": "open",
+            "dec25_note": "4:30 to 10:30 p.m.*",
+            "read": "2026-12-19"
           },
           {
             "id": "bass-pro-santa",
@@ -7977,13 +8088,51 @@
             "read": "2026-12-18",
             "dec24": "closed",
             "dec25": "closed"
+          },
+          {
+            "id": "light-yards",
+            "read": "2026-12-19",
+            "dec24": "usual hours 5 to 10 p.m.",
+            "dec24_check": true,
+            "dec25": "open",
+            "dec25_note": "5 to 10 p.m.; register first*"
+          },
+          {
+            "id": "dc-temple-lights",
+            "short": "DC Temple lights (Kensington, MD)",
+            "read": "2026-12-19",
+            "dec24": "usual hours to 8:45 p.m.",
+            "dec24_check": true,
+            "dec25": "open",
+            "dec25_note": "4:45 to 8:45 p.m.; book parking*"
+          },
+          {
+            "id": "meadowlark",
+            "short": "Winter Walk of Lights (Vienna, VA)",
+            "read": "2026-12-19",
+            "dec24": "hours not posted",
+            "dec24_check": true,
+            "dec25": "open",
+            "dec25_note": "5 to 10 p.m.*"
+          },
+          {
+            "id": "gaylord-ice",
+            "short": "ice! (National Harbor, MD)",
+            "read": "2026-12-19",
+            "dec24": "hours not posted",
+            "dec24_check": true,
+            "dec24_cost": "Check price",
+            "dec25": "open",
+            "dec25_note": "9 a.m. to 9 p.m.*"
           }
         ],
         "unknown_short": {
           "puppet-nutcracker": "the Nutcracker puppet show",
-          "grinch-imagination": "the Grinch musical",
-          "dc-temple-lights": "the DC Temple lights"
-        }
+          "grinch-imagination": "the Grinch musical"
+        },
+        "cost_groups": true,
+        "regular_note": "* Hours per the guide Mommy Poppins, not the organizer, so confirm.",
+        "day_lead": "Most Smithsonian museums are free and open every day except Dec 25 (si.edu, read Dec 14)."
       },
       "also": {
         "observed_on": "2026-12-15",
@@ -8229,12 +8378,22 @@
             }
           ],
           "extra": "Nothing that we saw.",
-          "watch": "It's run by The Church of Jesus Christ of Latter-day Saints, so expect a religious Christmas display. The page has no stroller notes.",
+          "watch": [
+            {
+              "text": "Mommy Poppins lists it open on Christmas Day, 4:45 to 8:45 p.m.",
+              "until": "2026-12-25"
+            },
+            "It's run by The Church of Jesus Christ of Latter-day Saints, so expect a religious Christmas display. The page has no stroller notes."
+          ],
           "observed_on": "2026-12-18",
           "sources": [
             {
               "label": "Temple Visitors' Center: Festival of Lights",
               "url": "https://dctemplevisitorscenter.org/festival-of-lights"
+            },
+            {
+              "label": "Mommy Poppins: open on Christmas Day near DC, updated Nov 29 (read Dec 19)",
+              "url": "https://mommypoppins.com/washington-dc-kids/what-is-open-on-christmas-day-near-dc"
             }
           ]
         },
@@ -8256,12 +8415,22 @@
             "Kids can push a button to set off the light patterns"
           ],
           "extra": "Food and parking.",
-          "watch": "It's outdoors, and the page has no stroller notes.",
+          "watch": [
+            {
+              "text": "Mommy Poppins lists it open on Christmas Day, 5 to 10 p.m.",
+              "until": "2026-12-25"
+            },
+            "It's outdoors, and the page has no stroller notes."
+          ],
           "observed_on": "2026-12-18",
           "sources": [
             {
               "label": "The Yards: Light Yards",
               "url": "https://theyardsdc.com/events/2026/10/light-yards-3/"
+            },
+            {
+              "label": "Mommy Poppins: open on Christmas Day near DC, updated Nov 29 (read Dec 19)",
+              "url": "https://mommypoppins.com/washington-dc-kids/what-is-open-on-christmas-day-near-dc"
             }
           ]
         },
@@ -8855,7 +9024,13 @@
           "extra": "Tax and transaction fees; $24 at the door Jan 1 to 3.",
           "extra_stale": "Tax and transaction fees.",
           "cost_note": "Dec 4 to 31 is online only, no door tickets.",
-          "watch": "The page doesn't say if babies or toddlers need a ticket. This one is outside DC, so check how you'd get there. Tickets can't be refunded.",
+          "watch": [
+            {
+              "text": "Mommy Poppins lists it open on Christmas Day, 5 to 10 p.m.",
+              "until": "2026-12-25"
+            },
+            "The page doesn't say if babies or toddlers need a ticket. This one is outside DC, so check how you'd get there. Tickets can't be refunded."
+          ],
           "sources": [
             {
               "label": "NOVA Parks: ticket information",
@@ -8868,6 +9043,10 @@
             {
               "label": "NOVA Parks: Winter Walk of Lights (special nights)",
               "url": "https://www.novaparks.com/facility/winter-walk-of-lights"
+            },
+            {
+              "label": "Mommy Poppins: open on Christmas Day near DC, updated Nov 29 (read Dec 19)",
+              "url": "https://mommypoppins.com/washington-dc-kids/what-is-open-on-christmas-day-near-dc"
             }
           ],
           "observed_on": "2026-12-09",
@@ -8927,7 +9106,7 @@
           "cost_note": "Enchant's own page showed us no price, so check your date before you go.",
           "watch": [
             {
-              "text": "Its page invites families for Christmas Eve but posts no hours, and doesn't mention Christmas Day.",
+              "text": "Its page invites families for Christmas Eve but posts no hours, and doesn't mention Christmas Day. Mommy Poppins lists it open on Christmas Day, 4:30 to 10:30 p.m., last entry 9:30.",
               "until": "2026-12-25"
             },
             "No refunds; date changes (fee) up to 24 hours before (read Nov 11). No stroller rules posted."
@@ -8944,6 +9123,10 @@
             {
               "label": "Mommy Poppins DC price guide, Dec 6 (read Dec 17)",
               "url": "https://mommypoppins.com/washington-dc-kids/christmashanukkah/christmas-attractions-in-dc-rated-whats-actually-worth-it-with"
+            },
+            {
+              "label": "Mommy Poppins: open on Christmas Day near DC, updated Nov 29 (read Dec 19)",
+              "url": "https://mommypoppins.com/washington-dc-kids/what-is-open-on-christmas-day-near-dc"
             }
           ],
           "observed_on": "2026-12-15",
@@ -9010,10 +9193,26 @@
               "until": "2026-11-18"
             }
           ],
-          "extra": "Tickets: no price shown on the page; check your date on the ticket calendar. Parking: $50 a day self-park, $75 valet, plus tax.",
+          "extra": [
+            {
+              "text": "Parking: $50 a day self-park, $75 valet, plus tax.",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Tickets: no price shown on the page; check your date on the ticket calendar. Parking: $50 a day self-park, $75 valet, plus tax.",
+              "from": "2026-12-26",
+              "until": "2027-01-03"
+            }
+          ],
           "extra_stale": "Tickets and day parking; check both on the official ticket calendar and FAQ.",
           "cost_note": "Buy ahead for a date and entry time; no box office on site. Bundle passes save up to 30%.",
-          "watch": "It's kept at 9°F: parkas are complimentary, hats and gloves cost extra. Small strollers only, no double strollers or wagons. Day tickets can't be refunded.",
+          "watch": [
+            {
+              "text": "Mommy Poppins lists it open on Christmas Day, 9 a.m. to 9 p.m., last entry 8:45.",
+              "until": "2026-12-25"
+            },
+            "It's kept at 9°F: parkas are complimentary, hats and gloves cost extra. Small strollers only, no double strollers or wagons. Day tickets can't be refunded."
+          ],
           "sources": [
             {
               "label": "ice! page (read Nov 8)",
@@ -9030,9 +9229,29 @@
             {
               "label": "Season dates",
               "url": "https://www.christmasatgaylordnational.com/"
+            },
+            {
+              "label": "Mommy Poppins: open on Christmas Day near DC, updated Nov 29 (read Dec 19)",
+              "url": "https://mommypoppins.com/washington-dc-kids/what-is-open-on-christmas-day-near-dc"
             }
           ],
-          "observed_on": "2026-11-09"
+          "observed_on": "2026-11-09",
+          "outside_price": [
+            {
+              "text": "≈ $172 for 4 on Christmas Day, per Mommy Poppins (Nov 29)",
+              "until": "2026-12-25"
+            }
+          ],
+          "outside_first": true,
+          "price_observed_on": "2026-12-19",
+          "extra_observed_on": "2026-11-09",
+          "cost_priced": [
+            {
+              "text": "Mommy Poppins, a family guide, lists $43 each on Christmas Day, ages 3 and under free (Nov 29). Other days may differ.",
+              "until": "2026-12-25"
+            }
+          ],
+          "extra_label": "Parking and tickets"
         },
         {
           "id": "twb-nutcracker",
@@ -9281,9 +9500,10 @@
           "kids": [
             "90-minute sessions",
             "Skate aids to rent, for beginners",
-            "Skating classes from age 3, says the tourism board"
+            "Skating classes from age 3, says the tourism board",
+            "0.6 miles from Foggy Bottom Metro, say the harbor's directions"
           ],
-          "extra": "Skate aid $10. We saw no tax, fee or parking details.",
+          "extra": "Skate aid $10. The harbor garage posts $13 for the first hour, $23 a day, or $25 flat on weekends; no holiday rate given.",
           "extra_stale": "Skate aids; we saw no tax, fee or parking details.",
           "cost_note": "No minimum age or toddler price is posted.",
           "watch": "It's outdoors, and weather closures go on the rink's Instagram and Facebook pages. Check there before you leave.",
@@ -9296,6 +9516,10 @@
             {
               "label": "Tourism board skating guide (opening date, classes)",
               "url": "https://washington.org/DC-focus-on/places-ice-skate"
+            },
+            {
+              "label": "Washington Harbour directions and parking (read Dec 19)",
+              "url": "https://thewashingtonharbour.com/visiting-parking/"
             }
           ]
         },
@@ -9401,6 +9625,126 @@
             {
               "label": "Mommy Poppins listing (Dec 4 copy)",
               "url": "https://mommypoppins.com/washington-dc-kids/event/events/great-hall-roller-rink-at-the-national-building-museum"
+            }
+          ]
+        },
+        {
+          "id": "cjm-dec-25",
+          "name": "Christmas Day at the Capital Jewish Museum",
+          "place": "Capital Jewish Museum, 575 3rd St. NW, by Judiciary Square Metro (indoors)",
+          "table_place": "575 3rd St. NW, by Judiciary Square (indoors)",
+          "dates": "Fri Dec 25, 2026, 10 a.m. to 2 p.m.",
+          "table_when": "Fri Dec 25",
+          "answer_when": "on Dec 25",
+          "start_on": "2026-12-25",
+          "end_on": "2026-12-25",
+          "cost_low": 30,
+          "cost_high": 30,
+          "cost_basis": "$10 adults, $5 ages 12 and under",
+          "cost_read": "from the museum's Nov 3 page, read Dec 19",
+          "kids": [
+            "Art projects, family games and classic films",
+            "Called “Wrapped in Tradition”; the museum bills it as family-friendly"
+          ],
+          "extra": "We saw no fee or food details.",
+          "extra_stale": "We saw no fee or food details.",
+          "cost_note": "Tickets sell online. Mommy Poppins suggests reserving.",
+          "watch": "The page gives no age range or stroller rule, and doesn't say if the ticket covers the museum's exhibits.",
+          "observed_on": "2026-12-19",
+          "sources": [
+            {
+              "label": "Capital Jewish Museum event page (Nov 3 copy)",
+              "url": "https://capitaljewishmuseum.org/events/december-25-cjm-wrapped-in-tradition/"
+            },
+            {
+              "label": "Mommy Poppins: open on Christmas Day near DC, updated Nov 29 (read Dec 19)",
+              "url": "https://mommypoppins.com/washington-dc-kids/what-is-open-on-christmas-day-near-dc"
+            }
+          ]
+        },
+        {
+          "id": "mv-daytime",
+          "name": "Mount Vernon by Day",
+          "place": "George Washington's Mount Vernon, VA, about 15 miles south of DC",
+          "table_place": "Mount Vernon, VA, south of DC",
+          "dates": [
+            "Daily to Dec 31, 2026, 9 a.m. to 4 p.m.",
+            {
+              "text": "Christmas Eve and Christmas Day included.",
+              "until": "2026-12-25"
+            }
+          ],
+          "table_when": "Daily to Dec 31, 9 a.m. to 4 p.m.",
+          "answer_when": "to Dec 31",
+          "start_on": "2026-11-24",
+          "end_on": "2026-12-31",
+          "cost_low": 76,
+          "cost_high": 76,
+          "cost_basis": "$30 ages 12+, $16 ages 6 to 11, 5 and under free; your 4-year-old is free",
+          "cost_read": "price checked Dec 19",
+          "kids": [
+            "Aladdin the Camel, most days",
+            "Chocolate-making demonstrations, most days",
+            "Holiday fife music Wednesdays to Fridays"
+          ],
+          "extra": "We didn't check daytime parking, food or mansion tour times.",
+          "extra_stale": "We didn't check daytime parking, food or mansion tour times.",
+          "cost_note": "Camel and chocolate are included with admission. The evening lights are a separate ticket.",
+          "watch": "Much of it is outdoors, so dress for it. The camel, chocolate and music have “some exceptions,” and the page doesn't name which days.",
+          "observed_on": "2026-12-19",
+          "sources": [
+            {
+              "label": "Christmas at Mount Vernon",
+              "url": "https://www.mountvernon.org/plan-your-visit/things-to-do/christmas-at-mount-vernon"
+            },
+            {
+              "label": "Mommy Poppins: open on Christmas Day near DC, updated Nov 29 (read Dec 19)",
+              "url": "https://mommypoppins.com/washington-dc-kids/what-is-open-on-christmas-day-near-dc"
+            }
+          ]
+        },
+        {
+          "id": "museum-of-illusions",
+          "name": "Museum of Illusions",
+          "place": "CityCenterDC, 927 H St. NW, 2 minutes from Gallery Place Metro (indoors)",
+          "table_place": "CityCenterDC, downtown (indoors)",
+          "dates": [
+            "Sun to Thu 10 a.m. to 8 p.m., Fri and Sat to 9 p.m.",
+            {
+              "text": "Christmas Day 10 a.m. to 10 p.m., last entry 9 p.m., per Mommy Poppins.",
+              "until": "2026-12-25"
+            }
+          ],
+          "table_when": "Daily",
+          "answer_when": "daily",
+          "start_on": "2026-11-24",
+          "end_on": "2027-01-03",
+          "cost_low": 82,
+          "cost_high": 82,
+          "cost_basis": "$28.95 adults, $23.95 ages 5 to 12; 4 and under free, per Mommy Poppins",
+          "cost_read": "price checked Dec 19",
+          "kids": [
+            "Indoor optical illusions; the page we read gives no age advice"
+          ],
+          "extra": "Taxes and fees.",
+          "extra_stale": "Taxes and fees.",
+          "cost_note": "The museum lists no ticket for ages 4 and under.",
+          "watch": [
+            "Not a holiday display: it's here as an indoor backup.",
+            {
+              "text": "The museum's own page names no Christmas hours, so check before you go.",
+              "until": "2026-12-25"
+            }
+          ],
+          "observed_on": "2026-12-19",
+          "sources": [
+            {
+              "label": "Museum of Illusions DC",
+              "url": "https://moiwashington.com/contact-us/"
+            },
+            {
+              "label": "Mommy Poppins: open on Christmas Day near DC, updated Nov 29 (read Dec 19)",
+              "url": "https://mommypoppins.com/washington-dc-kids/what-is-open-on-christmas-day-near-dc"
             }
           ]
         }
@@ -9628,8 +9972,8 @@
             "text": "the Fishers & Bakers buffet, ≈ $194 with tax, tip and surcharge. It's in the same complex as the Georgetown ice rink, and the 4-year-old eats free."
           },
           {
-            "label": "A full Christmas Day",
-            "text": "skate at 1 p.m. (≈ $76 for 4 with skates), then the buffet: ≈ $270 for 4 with surcharge, tax and tip, our estimate. The free National Christmas Tree is a separate trip downtown; confirm its hours."
+            "label": "Skating plus the buffet",
+            "text": "skate at 1 p.m. (≈ $76 for 4 with skates), then the buffet: ≈ $270 for 4 with surcharge, tax and tip, our estimate. Our Christmas Day plan above uses the cheaper burgers."
           },
           {
             "label": "With two kids 6 and under",
