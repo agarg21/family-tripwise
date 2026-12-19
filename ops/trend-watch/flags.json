@@ -1,6 +1,41 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-92c209f9bc",
+      "city": "New York City",
+      "title": "Holiday travel rush already underway in Tri-State Area",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/holiday-travel-rush-already-underway-in-tri-state-area/",
+          "published": "2026-12-19T04:21Z"
+        }
+      ],
+      "first_seen": "2026-12-19T04:59Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:holiday,christmas"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:friday"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "christmas",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
