@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-19 transactions=3
-run: {id: 2026-12-19T08:04Z, started_at: 2026-12-19T08:04Z}
-last_public_release: 78be4c28 12-19 Las Vegas Christmas page: Dec 26 to 30 day plan; before: 3caf2fb3 San Antonio Dec 26 to 30 day plan
+today: 2026-12-19 transactions=4
+run: none
+last_public_release: ac8a5296 12-19 New York Christmas page: Dec 26 to 30 day plan; before: 78be4c28 Las Vegas Dec 26 to 30 day plan
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 139 in 12-18 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-19 08Z run (Dec 19 ET) G16 (live ac8a5296): New York Christmas page has one plan a day for Dec 26 to 30 (≈ $178 for 4, or ≈ $120 with the Met on Monday), with 2 new cards: Museum of the City of New York (kids free, ≈ $46; free for all on Wednesdays) and the free Hudson Yards light show and carousel. Integrity PASS (c2), persona 3.75, design 3.86. All 8 cities now have day plans. Great Wolf flag closed (sale ended, never listed). NEXT: G05 sweep + Dec 20 posts after 06:00 ET, with a Springs Preserve deal check and post; resort-facts artifact Dec 19; RC terms; plan link to the top from Dec 21 (Chicago first).
 - 12-19 07Z run (Dec 19 ET) G16 (live 78be4c28): Las Vegas Christmas page has one plan a day for Dec 26 to 30 (≈ $172 for 4, Monday free), with 2 new cards: Springs Preserve (kids free with a paying adult to Jan 31, ticket window only, ≈ $38 instead of ≈ $60; also on both Las Vegas guides) and the city's free Kwanzaa celebration. Integrity PASS_WITH_P3 (c2), persona 3.92, design 4.0. NEXT: G05 sweep + Dec 20 posts after 06:00 ET, with a Springs Preserve deal check and post; resort-facts artifact Dec 19; RC terms; plan link to the top from Dec 21 (Chicago first); New York day-plan check.
 - 12-19 06Z run (Dec 19 ET) G16 (live 3caf2fb3): San Antonio Christmas page has one plan a day for Dec 26 to 30 (≈ $325 to $359 for 4), with 3 new cards: free Alamo Bowl River Rally (Dec 27) and Fan Zone (Dec 29), free ranger walks at Mission San José, The DoSeum ($72). Integrity PASS_WITH_P3 (c2), persona 3.83, design 4.1. Dec 20, 27, 29 rehearsed clean. NEXT: Las Vegas day plan; G05 sweep + Dec 20 posts after 06:00 ET; resort-facts artifact Dec 19; RC terms; plan link to the top from Dec 21 (Chicago first).
-- 12-19 05Z run (Dec 19 ET) G16 (live 91aa7c1c): Chicago Christmas page has one plan a day for Dec 26 to 30 (from ≈ $226 to $262 for 4, Tuesday free), 3 new free outings (DuSable Kwanzaa, Obama Center, theMART) and corrected rink prices: own skates cost $5 Fri to Sun and holidays except 11 a.m. (the page had said always free); rentals ≈ $73 to $89 for 4. Integrity PASS_WITH_P3 (c3), persona 4.08, design 4.14. Dec 20, 24, 28 rehearsed clean. NEXT: normal NYC trend flag (travel-rush video; likely drop); G05 sweep after 06:00 ET; resort-facts artifact Dec 19; RC terms; San Antonio then Las Vegas day plans; plan link to the top from Dec 21 (Chicago first).
