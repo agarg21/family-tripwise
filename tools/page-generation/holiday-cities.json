@@ -6118,26 +6118,26 @@
           "ids": [],
           "why": [
             {
-              "text": "one plan a day. All five days come to {cost:zoo-lights+pearl-ice-rink+doseum-break+river-boat@2026-12-26} in tickets, our estimate for 2 adults and kids 4 and 8. Tuesday's main stop is free. Food, some parking and rink tax are extra. Checked Dec 14 to 19.",
+              "text": "one plan a day. All five days come to {cost:zoo-lights+pearl-ice-rink+doseum-break+river-boat@2026-12-26} in tickets, our estimate for 2 adults and kids 4 and 8. Tuesday's main stop is free. Food, some parking and rink tax are extra. Checked Dec 5 to 19.",
               "until": "2026-12-26"
             },
             {
-              "text": "one plan a day. The days left come to {cost:pearl-ice-rink+doseum-break+river-boat} in tickets, our estimate for 2 adults and kids 4 and 8. Tuesday's main stop is free. Food, some parking and rink tax are extra. Checked Dec 14 to 19.",
+              "text": "one plan a day. The days left come to {cost:pearl-ice-rink+doseum-break+river-boat} in tickets, our estimate for 2 adults and kids 4 and 8. Tuesday's main stop is free. Food, some parking and rink tax are extra. Checked Dec 5 to 19.",
               "from": "2026-12-27",
               "until": "2026-12-27"
             },
             {
-              "text": "one plan a day. The days left come to {cost:doseum-break+river-boat} in tickets, our estimate for 2 adults and kids 4 and 8. Tuesday's main stop is free. Food and some parking are extra. Checked Dec 14 to 19.",
+              "text": "one plan a day. The days left come to {cost:doseum-break+river-boat} in tickets, our estimate for 2 adults and kids 4 and 8. Tuesday's main stop is free. Food and some parking are extra. Checked Dec 5 to 19.",
               "from": "2026-12-28",
               "until": "2026-12-28"
             },
             {
-              "text": "two easy days, {cost:river-boat} in tickets, our estimate. Today is free. Food and parking are extra. Checked Dec 14 to 19.",
+              "text": "two easy days, {cost:river-boat} in tickets, our estimate. Today is free. Food and parking are extra. Checked Dec 5 to 19.",
               "from": "2026-12-29",
               "until": "2026-12-29"
             },
             {
-              "text": "an easy day, {cost:river-boat} in tickets, our estimate. Food and parking are extra. Checked Dec 14 to 19.",
+              "text": "an easy day, {cost:river-boat} in tickets, our estimate. Food and parking are extra. Checked Dec 5 to 19.",
               "from": "2026-12-30",
               "until": "2026-12-30"
             }
@@ -6154,7 +6154,7 @@
                 },
                 {
                   "at": "About 5:45 p.m.",
-                  "text": "the zoo's holiday lights come on at sundown, on the same ticket. The zoo's pages post no closing time for ordinary light nights, so check that day's hours."
+                  "text": "the zoo's holiday lights come on at sundown, on the same ticket. No closing time is posted, so check that day's hours."
                 }
               ]
             },
@@ -6304,16 +6304,16 @@
           ],
           "bullet": [
             {
-              "text": "{cost:zoo-lights+pearl-ice-rink+doseum-break+river-boat@2026-12-26} in tickets plus rink tax, Tuesday free",
+              "text": "{cost:zoo-lights+pearl-ice-rink+doseum-break+river-boat@2026-12-26} in tickets plus rink tax, Tuesday's main stop free",
               "until": "2026-12-26"
             },
             {
-              "text": "{cost:pearl-ice-rink+doseum-break+river-boat} in tickets plus rink tax, Tuesday free",
+              "text": "{cost:pearl-ice-rink+doseum-break+river-boat} in tickets plus rink tax, Tuesday's main stop free",
               "from": "2026-12-27",
               "until": "2026-12-27"
             },
             {
-              "text": "{cost:doseum-break+river-boat} in tickets, Tuesday free",
+              "text": "{cost:doseum-break+river-boat} in tickets, Tuesday's main stop free",
               "from": "2026-12-28",
               "until": "2026-12-28"
             },
