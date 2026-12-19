@@ -10137,6 +10137,130 @@
           "until": "2026-11-29"
         },
         {
+          "label": "Dec 24 and 25",
+          "in_days": true,
+          "ids": [],
+          "why": "both days, {cost:herald-christmas-carousel} in tickets, or {meal:Sinigual+herald-christmas-carousel} with lunch on Christmas Day. Thursday has no paid tickets. Our estimate for 2 adults and kids 4 and 8. Other food and subway fares are extra, and the times to leave are our suggestion.",
+          "until": "2026-12-24",
+          "lines": [
+            {
+              "label": "Thu, Dec 24",
+              "steps": [
+                {
+                  "at": "10 a.m.",
+                  "text": "free {link:grand-central-train-show|model trains at Grand Central}. Usually open to 7:30 p.m.; no Dec 24 hours are posted. No strollers in the gallery."
+                },
+                {
+                  "at": "Midday",
+                  "text": "eat lunch, then take the 7 train to {link:hudson-yards-lights|Hudson Yards} for free carousel rides, from 11 a.m."
+                },
+                {
+                  "at": "By 2:45 p.m.",
+                  "text": "leave for the cathedral: the 7 to Times Sq–42 St, then the 1 to 110th St."
+                },
+                {
+                  "at": "4 p.m.",
+                  "text": "giant puppets tell the Christmas story at {link:st-john-divine|St. John the Divine}, free, no passes. Music starts at 3:40 p.m."
+                }
+              ]
+            },
+            {
+              "label": "Fri, Dec 25",
+              "steps": [
+                {
+                  "at": "Late morning",
+                  "text": "{link:rockefeller-tree|the Rockefeller tree}, lit for 24 hours, no ticket listed."
+                },
+                {
+                  "at": "Lunch",
+                  "text": "Sinigual, near Grand Central, opens at 11 a.m. Allow {meal:Sinigual} with tax and tip. Its page shows no year, so call first."
+                },
+                {
+                  "at": "About 3 p.m.",
+                  "text": "after a rest, {link:herald-christmas-carousel|the Greeley Square carousel}, {cost:herald-christmas-carousel}."
+                },
+                {
+                  "at": "4 p.m. on",
+                  "text": "{link:hudson-yards-lights|the free light show at Hudson Yards}, every 30 minutes."
+                }
+              ]
+            },
+            {
+              "label": "Skip the 90-minute carol service?",
+              "text": "on Thursday, stay at {link:hudson-yards-lights|Hudson Yards} instead. The carousel runs to 4 p.m., then a free light show starts, every 30 minutes."
+            },
+            {
+              "label": "Wet or very cold?",
+              "steps": [
+                {
+                  "at": "Thursday",
+                  "text": "swap the Hudson Yards carousel for {link:mcny-gingerbread|the gingerbread show} in East Harlem, {cost:mcny-gingerbread}, kids free. Regular hours are 10 a.m. to 5 p.m.; no Dec 24 hours are posted, so check."
+                },
+                {
+                  "at": "Friday",
+                  "text": "the Greeley Square carousel closes in bad weather, so swap it for {link:elf-experience|the Elf Experience}, indoors at Rockefeller Center, 11 a.m. to 5 p.m.: from ≈ $160 for 4, per trade site Blooloop; Christmas not priced. You check strollers at the door."
+                }
+              ]
+            },
+            {
+              "label": "One big show",
+              "steps": [
+                {
+                  "at": "What",
+                  "text": "{link:radio-city|the Radio City Christmas Spectacular}, from ≈ $180 for 4 on Nov 30, per a local guide; Christmas may cost more."
+                },
+                {
+                  "at": "Thursday",
+                  "text": "11 a.m., 2, 5 and 8 p.m., per ticket site NYTIX."
+                },
+                {
+                  "at": "Friday",
+                  "text": "10 a.m. and 10 p.m.; NYTIX also lists 1, 4 and 7 p.m."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Christmas Day",
+          "in_days": true,
+          "ids": [],
+          "why": "{cost:herald-christmas-carousel} in tickets, or {meal:Sinigual+herald-christmas-carousel} with lunch. Our estimate for 2 adults and kids 4 and 8. Other food and subway fares are extra, and the order is our suggestion.",
+          "from": "2026-12-25",
+          "until": "2026-12-25",
+          "lines": [
+            {
+              "label": "Today, in order",
+              "steps": [
+                {
+                  "at": "Late morning",
+                  "text": "{link:rockefeller-tree|the Rockefeller tree}, lit for 24 hours, no ticket listed."
+                },
+                {
+                  "at": "Lunch",
+                  "text": "Sinigual, near Grand Central, opens at 11 a.m. Allow {meal:Sinigual} with tax and tip. Its page shows no year, so call first."
+                },
+                {
+                  "at": "About 3 p.m.",
+                  "text": "after a rest, {link:herald-christmas-carousel|the Greeley Square carousel}, {cost:herald-christmas-carousel}."
+                },
+                {
+                  "at": "4 p.m. on",
+                  "text": "{link:hudson-yards-lights|the free light show at Hudson Yards}, every 30 minutes."
+                }
+              ]
+            },
+            {
+              "label": "Wet or very cold?",
+              "text": "The Greeley Square carousel closes in bad weather, so swap it for {link:elf-experience|the Elf Experience}, indoors at Rockefeller Center, 11 a.m. to 5 p.m.: from ≈ $160 for 4, per trade site Blooloop; Christmas not priced. You check strollers at the door."
+            },
+            {
+              "label": "One big show",
+              "text": "{link:radio-city|the Radio City Christmas Spectacular}, from ≈ $180 for 4 on Nov 30, per a local guide; Christmas may cost more. Today at 10 a.m. and 10 p.m.; ticket site NYTIX also lists 1, 4 and 7 p.m."
+            }
+          ]
+        },
+        {
           "label": "Dec 26 to 30",
           "ids": [],
           "why": [
@@ -10358,7 +10482,7 @@
             "short": "Greeley Square Christmas Carousel",
             "dec25": "open",
             "dec25_note": "10 a.m. to 10 p.m., not in bad weather*",
-            "read": "2026-12-14",
+            "read": "2026-12-19",
             "dec24": "10 a.m. to 10 p.m., not in bad weather*"
           },
           {
@@ -10420,7 +10544,8 @@
             "id": "grand-central-train-show",
             "short": "Grand Central train show",
             "dec25": "closed",
-            "dec24": "10 a.m. to 7:30 p.m.* (closed early the day before Thanksgiving, so check)"
+            "dec24": "10 a.m. to 7:30 p.m.* (closed early the day before Thanksgiving, so check)",
+            "read": "2026-12-19"
           },
           {
             "id": "met-christmas-tree",
@@ -10797,7 +10922,7 @@
               "url": "https://www.nytransitmuseum.org/exhibits/"
             },
             {
-              "label": "Transit Museum: know before you visit",
+              "label": "Transit Museum: know before you visit (hours re-read Dec 19)",
               "url": "https://www.nytransitmuseum.org/know-before-you-visit/#gct"
             },
             {
@@ -11059,7 +11184,7 @@
           "table_name": "Greeley Square Christmas Carousel",
           "place": "Greeley Square, Broadway at W 33rd St, near Herald Square",
           "table_place": "Greeley Square, Midtown",
-          "dates": "Nov 12, 2026 to Jan 2, 2027, 10 a.m. to 10 p.m. daily. Thanksgiving is the only closure its page names; no Christmas Day exception is posted.",
+          "dates": "Nov 12, 2026 to Jan 2, 2027, 10 a.m. to 10 p.m. daily. Thanksgiving is the only closure its page names; the fair's calendar lists Dec 24 and 25 with a 10 a.m. start.",
           "table_when": "Nov 12 to Jan 2",
           "start_on": "2026-11-12",
           "end_on": "2027-01-02",
@@ -11089,6 +11214,10 @@
             {
               "label": "34th Street Partnership: Christmas Carousel (hours and prices re-read Dec 14)",
               "url": "https://34thstreet.org/activities/christmas-carousel"
+            },
+            {
+              "label": "34th Street Partnership: Herald Holiday Fair (calendar, read Dec 19)",
+              "url": "https://34thstreet.org/activities/herald-holiday-fair"
             }
           ],
           "extra_stale": "Snow slide, sleigh ride and rocking horse photo; check prices on site.",
