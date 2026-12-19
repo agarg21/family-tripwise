@@ -17191,11 +17191,11 @@
       "party": "2 adults + 2 kids, ages 4 and 8",
       "answer_note": [
         {
-          "text": "estimate, fees may apply: Ethel M's garden to the Oasis rink. Magical Forest ≈ $100, Enchant ≈ $158: unofficial.",
+          "text": "estimate, fees may apply: Ethel M's garden to the Oasis rink. Magical Forest ≈ $100 to $120, Enchant ≈ $158: unofficial.",
           "until": "2026-12-27"
         },
         {
-          "text": "estimate, fees may apply: Ethel M's garden to the Oasis rink. Magical Forest ≈ $100: unofficial.",
+          "text": "estimate, fees may apply: Ethel M's garden to the Oasis rink. Magical Forest ≈ $100 to $120: unofficial.",
           "from": "2026-12-28",
           "until": "2027-01-01"
         },
@@ -17337,7 +17337,7 @@
               "label": "Mon, Dec 28",
               "text": [
                 {
-                  "text": "a free day on the Strip: {url:https://travelnevada.com/animals-aquariums/flamingo-wildlife-habitat-2/|flamingos at the Flamingo hotel} in the morning, then {link:bellagio-conservatory|the Bellagio holiday display}. {url:https://travelnevada.com/shows/fountains-of-bellagio/|Its fountains} start at 3 p.m.",
+                  "text": "a free day on the Strip: {url:https://travelnevada.com/animals-aquariums/flamingo-wildlife-habitat-2/|flamingos at the Flamingo hotel} in the morning, then {link:bellagio-conservatory|the Bellagio holiday display}. {url:https://travelnevada.com/shows/fountains-of-bellagio/|Its fountains} start at 3 p.m. Parking may cost.",
                   "until": "2026-12-28"
                 }
               ]
@@ -18244,9 +18244,9 @@
           "end_on": "2027-01-03",
           "cost_low": 38,
           "cost_high": 38,
-          "table_cost_note": "buy at the window; ≈ $60 online",
+          "table_cost_note": "buy at the window; ≈ $60 online",
           "cost_basis": "2 adults at $18.95; 2 kids free",
-          "cost_priced": "One child ages 3 to 17 gets in free with each paying adult, only at the ticket window. Online, the same family pays ≈ $60 ($18.95 an adult, $10.95 a child, read Dec 16).",
+          "cost_priced": "One child ages 3 to 17 gets in free with each paying adult, only at the ticket window. Online, the same family pays ≈ $60 ($18.95 an adult, $10.95 a child, read Dec 16).",
           "cost_note": "Kids 2 and under are always free. Nevada residents with ID pay less.",
           "kids": [
             "Two playgrounds: one for ages 2 to 5, one for ages 5 to 12",
@@ -18479,7 +18479,7 @@
           "from": "2026-12-19",
           "until": "2027-01-03",
           "name": "Kids free at Springs Preserve",
-          "text": "one child free with each paying adult to Jan 31, only at the ticket window: ≈ $38 for 4 instead of ≈ $60.",
+          "text": "one child free with each paying adult to Jan 31, only at the ticket window: ≈ $38 for 4 instead of ≈ $60.",
           "href": "#springs-preserve-kids-free"
         },
         {

@@ -2098,7 +2098,7 @@ test("Las Vegas, Dec 26 to 30 (read Dec 19): one line per day, the total follows
   const card = (id, day) => page(day).match(new RegExp(`<article id="${id}"[\\s\\S]*?</article>`))?.[0] ?? "";
   const sp = ev["springs-preserve-kids-free"];
   assert.equal(sp.cost_low, Math.round(2 * 18.95)); // both kids free with two paying adults
-  assert.ok(sp.cost_priced.includes(`≈ $${Math.round(2 * 18.95 + 2 * 10.95)}`));
+  assert.ok(sp.cost_priced.replaceAll("\u00a0", " ").includes(`≈ $${Math.round(2 * 18.95 + 2 * 10.95)}`));
   assert.match(sp.cost_priced, /only at the ticket window/);
   const paid = { 26: "natural-history-museum", 27: "springs-preserve-kids-free", 29: "discovery-holidays", 30: "ethel-m-cactus-garden" };
   const plan = (day) => page(day).match(/<h3 id="dec-26-to-30">[^\n]*?<\/ul>/)[0].replace(/<strong class="holiday-nowrap">([^<]*)<\/strong>/g, "$1");
