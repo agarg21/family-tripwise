@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-19 transactions=9
-run: {id: 2026-12-19T14:04Z, started_at: 2026-12-19T14:04Z}
-last_public_release: d8aa9d88 12-19 San Diego Dec 24 and 25 plan; before: e489c4cb Washington, DC Dec 24 and 25 plan
+today: 2026-12-19 transactions=10
+run: none
+last_public_release: d271d9e1 12-19 Boston Dec 24 and 25 plan; before: d8aa9d88 San Diego Dec 24 and 25 plan
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 139 in 12-18 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-19 14Z run (Dec 19 ET) G16 (live d271d9e1): the Boston Christmas page has a no-car plan for Dec 24 and 25 (≈ $70 to $84 in tickets for 4, ≈ $170 to $184 with a burger lunch), linked first in the answer box, and 4 new outings; the Museum of Illusions posts Christmas Day hours. Closed outings now leave every city's answer box on Dec 25. Integrity PASS_WITH_P3 (c2), persona 3.83, design 4.0. NEXT: resort-facts artifact when it lands; G05 sweep Dec 20 after 06:00 ET; plan link to the top for the other 7 cities from Dec 21 (`plan_bullet`).
 - 12-19 13Z run (Dec 19 ET) G16 (live d8aa9d88): the San Diego Christmas page has a timed plan for Dec 24 and 25 (≈ $272 to $292 in tickets for 4, ≈ $338 to $358 with burgers), a free Old Town card and a first opening time for the zoo on Christmas Day (per KPBS). Integrity PASS_WITH_P3 (c3), persona 3.75, design 3.71 (D34). NEXT: same plan for Boston by Dec 22; resort-facts artifact when it lands; G05 sweep Dec 20 after 06:00 ET.
 - 12-19 12Z run (Dec 19 ET) G16 (live e489c4cb): the DC Christmas page has a timed plan for Dec 24 and 25 (≈ $76 in tickets for 4, ≈ $174 with burgers), 3 new outings open Christmas Day and hours for 5 more. Integrity PASS_WITH_P3 (c2), persona 4.0, design 4.0. NEXT: same plan for San Diego, then Boston; resort-facts artifact.
-- 12-19 11Z run (Dec 19 ET) G05 (live 408f1b13): two free cards on /this-week/, Hudson Yards carousel + light show and the Alamo Bowl River Rally; Dec 20 posts are Six Flags Fiesta Texas, Aurora lights and the rally. Busch Gardens Tampa post held (persona 3.93). Springs Preserve deal NOT built: robots question (HOLDS). NEXT: resort-facts artifact (Windham opening and tubing with it); plan link to the top from Dec 21 (Chicago first).
