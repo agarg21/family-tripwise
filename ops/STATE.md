@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-19 transactions=11
-run: none
+run: {id: 2026-12-19T16:07Z, started_at: 2026-12-19T16:07Z}
 last_public_release: e3d21e4c 12-19 Chicago Dec 24 and 25 plan; before: d271d9e1 Boston Dec 24 and 25 plan
 active: none
 
