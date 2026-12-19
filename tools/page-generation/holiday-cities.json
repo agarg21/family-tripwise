@@ -44,19 +44,37 @@
         },
         {
           "label": "Dec 26 to 30",
-          "ids": [
-            "jungle-bells",
-            "holiday-bowl-parade"
-          ],
-          "partial": true,
-          "why": [
-            "Zoo lights nightly, {cost:jungle-bells}; or {link:del-lightshow|the Del's free 10-minute show}, parking extra.",
+          "ids": [],
+          "why": "pick a day below, or mix them.",
+          "until": "2026-12-30",
+          "lines": [
             {
-              "text": "Mon Dec 28 at 8 a.m.: a free street parade with giant balloons.",
-              "until": "2026-12-28"
+              "label": "Easy evening, under 6",
+              "text": "{link:swiss-winter-village|the Swiss Winter Village} at Liberty Station, {cost:swiss-winter-village}. Opens 3 p.m. on weekdays, 11 a.m. Sat and Sun; check if rides are extra."
+            },
+            {
+              "label": "Big day, ages 4 and 8",
+              "text": "{link:jungle-bells|the zoo, staying for its lights} to 8 p.m. on the same ticket, {cost:jungle-bells}, plus $16 parking."
+            },
+            {
+              "label": "Free",
+              "text": [
+                {
+                  "text": "{link:holiday-bowl-parade|the balloon parade} downtown, Mon Dec 28 at 8 a.m.; or",
+                  "until": "2026-12-28"
+                },
+                "{link:christmas-card-lane|Christmas Card Lane} after dark, or {link:del-lightshow|the Del's 10-minute light show} from 5 p.m. (parking extra)."
+              ]
+            },
+            {
+              "label": "Rainy day",
+              "text": "{link:old-globe-grinch|the Grinch musical}, from ≈ $156 for 4, ages 3 and up; check showtimes first."
+            },
+            {
+              "label": "Village, zoo and a free night",
+              "text": "≈ $332 to $352 for 4 in tickets, before parking and food."
             }
-          ],
-          "until": "2026-12-30"
+          ]
         },
         {
           "label": "Kids under 6",
@@ -103,7 +121,8 @@
             "las-posadas",
             "parade-of-lights",
             "del-lightshow",
-            "holiday-bowl-parade"
+            "holiday-bowl-parade",
+            "christmas-card-lane"
           ],
           "why": "Free to attend. The Del's 10-minute light show is free nightly from Nov 20 (parking not included).",
           "partial": true
@@ -127,7 +146,9 @@
         "until": "2026-12-25",
         "eve_unknown": true,
         "unknown_short": {
-          "lightscape": "Lightscape (Botanic Garden, Encinitas)"
+          "lightscape": "Lightscape (Botanic Garden, Encinitas)",
+          "ice-gaylord-pacific": "ice! at Gaylord Pacific",
+          "old-globe-grinch": "the Grinch musical"
         },
         "items": [
           {
@@ -168,6 +189,12 @@
             "dec24": "5 to 9 p.m.; last day for Santa photos (book a slot)",
             "dec25": "open",
             "dec25_note": "5 to 9 p.m."
+          },
+          {
+            "id": "swiss-winter-village",
+            "short": "Swiss Winter Village",
+            "read": "2026-12-18",
+            "dec24": "11 a.m. to 6 p.m."
           },
           {
             "id": "seaworld-christmas",
@@ -1513,6 +1540,199 @@
               "url": "https://www.sandiego.org/plan-your-trip/plan-by-season/holidays/hanukkah-celebrations"
             }
           ]
+        },
+        {
+          "id": "swiss-winter-village",
+          "name": "Swiss Winter Village",
+          "place": "Liberty Station, Point Loma",
+          "dates": [
+            "To Jan 3, 2027. Monday to Friday 3 to 9 p.m., Saturday 11 a.m. to 10 p.m., Sunday 11 a.m. to 9 p.m.",
+            {
+              "text": "Christmas Eve 11 a.m. to 6 p.m.",
+              "until": "2026-12-24"
+            }
+          ],
+          "table_when": "To Jan 3; from 3 p.m. weekdays, 11 a.m. weekends",
+          "answer_when": "to Jan 3",
+          "start_on": "2026-11-27",
+          "end_on": "2027-01-03",
+          "cost_low": 60,
+          "cost_high": 60,
+          "cost_basis": "2 at $16.90 (ages 13 and up) and 2 at $12.90 (ages 4 to 12)",
+          "table_cost_note": "entry only; check if rides are extra",
+          "cost_priced": "Entry: ages 13 and up $16.90, ages 4 to 12 $12.90, 3 and under free.",
+          "cost_note": "The ticket page doesn't say if the carousel or Ferris wheel is included, or if fees are added.",
+          "kids": [
+            "An outdoor Christmas market with a carousel and, per a local guide, a Ferris wheel",
+            "All ages, and strollers are fine",
+            {
+              "text": "Sat Dec 26: \"A Very Bear Nutcracker\" (no time posted)",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "Thu Dec 31: face painting and stilt walkers",
+              "until": "2026-12-31"
+            }
+          ],
+          "extra": "Food, drinks, any ride tickets and crafts. Cards only, no cash.",
+          "watch": [
+            "Tickets can't be refunded; you can move the date up to 48 hours ahead. It's mostly outdoors.",
+            {
+              "text": "The organizer lists Christmas Eve hours but says nothing about Christmas Day, so check first.",
+              "until": "2026-12-25"
+            }
+          ],
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "Fever, the ticket seller (hours, prices, strollers)",
+              "url": "https://feverup.com/m/711096"
+            },
+            {
+              "label": "Organizer release, Nov 27 (hours, kids' dates)",
+              "url": "https://newsroom.feverup.com/en-US/276348-liberty-station-welcomes-an-authentic-swiss-winter-village-for-the-holiday-season/"
+            },
+            {
+              "label": "KPBS listing (carousel)",
+              "url": "https://www.kpbs.org/events/ongoing/swiss-winter-village-at-liberty-station"
+            },
+            {
+              "label": "Secret San Diego (Ferris wheel, third party)",
+              "url": "https://secretsandiego.com/zurich-inspired-swiss-winter-village/"
+            }
+          ]
+        },
+        {
+          "id": "old-globe-grinch",
+          "name": "How the Grinch Stole Christmas! at The Old Globe",
+          "place": "The Old Globe, Balboa Park",
+          "dates": "To Dec 31, 2026. Showtimes are on the theater's booking page; we couldn't read them.",
+          "table_when": "To Dec 31; check showtimes",
+          "answer_when": "to Dec 31",
+          "start_on": "2026-11-04",
+          "end_on": "2026-12-31",
+          "cost_low": 156,
+          "cost_high": 156,
+          "cost_from": true,
+          "cost_basis": "2 at $44 and 2 at $34 (ages 17 and under), both starting prices",
+          "table_cost_note": "ages 3 and up at most shows",
+          "cost_priced": "Regular tickets start at $44, ages 17 and under at $34.",
+          "cost_note": "Good seats and busy dates can cost more. The page doesn't mention fees.",
+          "kids": [
+            "Dr. Seuss's story as a live musical: 1 hour 20 minutes, no intermission",
+            "Ages 3 and up. Under 3 only at 10:30 a.m. \"All-Ages\" shows, with a free lap ticket from the box office, (619) 234-5623"
+          ],
+          "extra": "We didn't read a parking price.",
+          "watch": "Every child needs a ticket, and ages 12 and under need an adult with them. We couldn't see which dates are sold out.",
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "The Old Globe: show page (dates, ages, length)",
+              "url": "https://www.theoldglobe.org/pdp/26-season/dr.-seusss-how-the-grinch-stole-christmas-2026/"
+            },
+            {
+              "label": "The Old Globe: cast announcement (starting prices)",
+              "url": "https://www.theoldglobe.org/news--media/latest-news/press-release-page/2026/dr.-seusss-how-the-grinch-stole-christmas-cast-and-creatives-announcement/"
+            }
+          ]
+        },
+        {
+          "id": "ice-gaylord-pacific",
+          "name": "ice! with Charlie Brown at Gaylord Pacific",
+          "place": "Gaylord Pacific Resort, Chula Vista",
+          "dates": "Daily to Jan 3, 2027; timed entry. KPBS lists 9 a.m. to 8:45 p.m.",
+          "table_when": "Daily to Jan 3, timed entry",
+          "answer_when": "daily to Jan 3",
+          "start_on": "2026-11-20",
+          "end_on": "2027-01-03",
+          "outside_price": "≈ $136 to $176 for 4, per KPBS (Dec 18), plus tax and $45 parking",
+          "outside_first": true,
+          "outside_glance": "plus tax and $45 parking",
+          "cost_priced": "KPBS, the local public radio station, lists tickets at $34 to $44. A trade news site saw $48 for adults on December Saturday afternoons and nights, fees included. A local writer saw a $9 online fee per order (Nov 5).",
+          "cost_note": "The resort shows its price only after you pick a date and time. Ages 3 and under are free. Day tickets can't be refunded.",
+          "kids": [
+            "Walk through carved Peanuts scenes, with ice slides, kept at 9°F",
+            "Blue parkas are lent free; everyone needs long pants and closed-toe shoes",
+            "Most people spend 20 to 40 minutes inside",
+            "On the slides, kids must climb the stairs on their own"
+          ],
+          "extra": "Self-parking $45 a day, valet $65, plus tax; the resort says prepaying saves up to 20%. Ice tubing and other activities cost extra.",
+          "extra_stale": "Day parking, ice tubing and other activities; check live.",
+          "watch": [
+            "Under 18 needs a paying adult. Strollers are parked outside the exhibit.",
+            {
+              "text": "We found no Christmas Eve or Christmas Day hours; check the ticket calendar.",
+              "until": "2026-12-25"
+            }
+          ],
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "Gaylord Pacific tickets (dates, ages)",
+              "url": "https://tickets.gaylordpacific.com/eventperformances.asp?evt=21"
+            },
+            {
+              "label": "Gaylord Pacific FAQ (parking, parkas, slides)",
+              "url": "https://www.christmasatgaylordpacific.com/faqs"
+            },
+            {
+              "label": "KPBS listing (prices, hours)",
+              "url": "https://www.kpbs.org/events/ongoing/a-charlie-brown-christmas-holiday-attraction-at-gaylord-pacific"
+            },
+            {
+              "label": "Haunted Attraction Network (Saturday price, third party)",
+              "url": "https://hauntedattractionnetwork.com/gaylord-hotels-ice/"
+            },
+            {
+              "label": "Chula Vista Living (order fee, third party)",
+              "url": "https://chulavistaliving.com/gaylord-pacific-winter-wonderland-2026/"
+            }
+          ]
+        },
+        {
+          "id": "christmas-card-lane",
+          "name": "Christmas Card Lane",
+          "place": "Rancho Peñasquitos: Oviedo, Renato and Ellingham Streets and Twin Trails Drive",
+          "dates": "Nightly, dusk to 10 p.m., through the week between Christmas and New Year's, per the neighborhood's site.",
+          "table_when": "Nightly to about Dec 31, dusk to 10 p.m.",
+          "answer_when": "nightly to about Dec 31",
+          "start_on": "2026-12-01",
+          "end_on": "2026-12-31",
+          "free": true,
+          "cost_note": "Free to view, per SanDiegoVille's 2026 list; the neighborhood's site lists no ticket.",
+          "kids": [
+            "Giant painted Christmas cards on front lawns, plus house lights",
+            "Allow 60 to 90 minutes on foot, per a local guide"
+          ],
+          "extra": "Park in the Sunset Hills Elementary lot, on the east side of Oviedo Street, and walk across Black Mountain Road.",
+          "extra_label": "Parking",
+          "watch": [
+            "These are people's homes, so stay off the lawns. We found no restrooms listed.",
+            {
+              "text": "Very heavy traffic all week before Christmas: walk in, Dec 19 to 25. Cars are blocked 6:30 to 7:30 p.m. Dec 23 for a golf cart parade.",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Weekends are busiest, so walk in or pick a weeknight.",
+              "from": "2026-12-26",
+              "until": "2026-12-31"
+            }
+          ],
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "Christmas Card Lane visitor info",
+              "url": "https://christmascardlanepq.com/visitor-info"
+            },
+            {
+              "label": "SanDiegoVille 2026 list (free to view, third party)",
+              "url": "https://www.sandiegoville.com/2026/11/ultimate-list-of-more-than-350-things.html"
+            },
+            {
+              "label": "Houseberry guide (walking time, third party)",
+              "url": "https://www.houseberry.com/blog/san-diego-christmas-card-lane-rancho-penasquitos/"
+            }
+          ]
         }
       ],
       "hero_position": "50% 38%",
@@ -1625,6 +1845,13 @@
           "name": "Holiday Bowl Parade",
           "text": "Mon Dec 28 at 8 a.m. on the downtown bayfront: giant balloons, floats and bands. Watching from the street is free.",
           "href": "#holiday-bowl-parade"
+        },
+        {
+          "from": "2026-12-19",
+          "until": "2027-01-02",
+          "name": "Swiss Winter Village at Liberty Station",
+          "text": "An outdoor Christmas market with a carousel, to Jan 3. Entry ≈ $60 for 4; ages 3 and under free. Check if rides cost extra.",
+          "href": "#swiss-winter-village"
         }
       ],
       "news_limit": 3,

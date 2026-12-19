@@ -23,7 +23,7 @@ test("city records validate and family ranges follow their published prices", ()
 
 test("the page leads with what is free and the paid range", () => {
   const html = holidayCityPage("san-diego", data, "2026-11-04");
-  assert.match(html, /≈ \$70 to \$292/); // the Rady rink (Dec 15 read) is now the lowest
+  assert.match(html, /≈ \$60 to \$292/); // the Swiss Winter Village ($60, read Dec 18) is now the lowest
   assert.match(html, /<strong>Free:<\/strong>/);
   assert.match(html, /From ≈ \$92/);
   assert.doesNotMatch(html.match(/<main[\s\S]*<\/main>/)[0], /not observed|Skate rental and museum|Chicago/i);
@@ -794,11 +794,11 @@ test("San Diego: KPBS prices for the three shows with no official price are labe
   assert.match(late, /lowest on Nov 13 \(≈ \$236 for 4\)/);
   // Third-party figures sit in price order with the rest (table and cards).
   const order = [...holidayCityPage("san-diego", undefined, "2026-12-17").matchAll(/<article id="([^"]+)"[\s\S]*?holiday-card-glance"><strong>[^<]*?(Free|\$\d+)/g)].map((m) => (m[2] === "Free" ? 0 : Number(m[2].slice(1))));
-  assert.equal(order.length, 18);
+  assert.equal(order.length, 22); // four added Dec 18
   assert.deepEqual(order, [...order].sort((a, b) => a - b));
   assert.match(on(undefined, "coastal-christmas", "2026-12-17"), /on select nights, plus fees/);
   // The range at the top stays built from official prices only.
-  assert.match(holidayCityPage("san-diego", undefined, "2026-12-17"), /holiday-answer-figure">[^\n]*<strong>≈ \$70 to \$292/);
+  assert.match(holidayCityPage("san-diego", undefined, "2026-12-17"), /holiday-answer-figure">[^\n]*<strong>≈ \$60 to \$292/);
   // Buy one, get one free is a one-night offer.
   assert.match(holidayCityPage("san-diego", undefined, "2026-12-17"), /buy one ticket, get one free/i);
   assert.doesNotMatch(holidayCityPage("san-diego", undefined, "2026-12-18"), /buy one ticket, get one free|buy-one-get-one/i);
@@ -1088,8 +1088,8 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(sdDay, /#jungle-bells">San Diego Zoo<\/a>: Jungle Bells lights to 8 p\.m\./);
   assert.match(sdEve, /Not on:<\/strong> <a href="#wild-holidays">[^<]*<\/a> \(daytime Santa 10 a\.m\. to 3 p\.m\.\); <a href="#jingle-jets">/);
   assert.match(sdDay, /Not on:<\/strong>[^\n]*#wild-holidays[^\n]*#jingle-jets/);
-  assert.match(sdDay, /No holiday hours posted: <a href="#coastal-christmas">[^\n]*#lightscape/);
-  assert.match(sdDay, /read Dec 14 to Dec 15;/);
+  assert.match(sdDay, /No holiday hours posted:(?:<\/strong>)? (?:<a href="#christmas-card-lane">[^<]*<\/a>, )?<a href="#coastal-christmas">[^\n]*#lightscape/);
+  assert.match(sdDay, /read Dec 14 to Dec 18;/);
   const sdNow = holidayCityPage("san-diego", data, "2026-12-15");
   assert.match(sdNow, /Rady Children&#39;s Ice Rink<\/a>: noon to 5 p\.m\. and 5:30 to 7:30 p\.m\. <strong><span class="holiday-nowrap">≈ \$100 for&nbsp;4\.<\/span>/); // the Dec 25 price, not today's
   // A price too old to show on the day leaves the line.
@@ -1587,7 +1587,7 @@ test("Orlando, San Diego and Chicago keep an open under-6 pick to Jan 3, and pic
   // Both prices add up from the two cards.
   const page = (slug, d) => holidayCityPage(slug, data, d).replaceAll("\u00a0", " ").replaceAll("&nbsp;", " ");
   assert.match(page("chicago", "2026-12-17"), /Dec 26 to 30:<\/strong>[^\n]*Both: ≈ \$112 to \$148 for 4, bought ahead/);
-  assert.match(page("san-diego", "2026-12-17"), /Dec 26 to 30:<\/strong>[^\n]*Zoo lights nightly, ≈ \$272 to \$292 for 4; or <a href="#del-lightshow">/);
+  assert.match(page("san-diego", "2026-12-17"), /Dec 26 to 30:<\/strong>[^\n]*<a href="#jungle-bells">the zoo, staying for its lights<\/a> to 8 p\.m\. on the same ticket, ≈ \$272 to \$292 for 4, plus \$16 parking/);
   // The weekend lines never name a train day or night that has passed.
   const weekend = (slug, d) => page(slug, d).match(/<li><strong>(?:This weekend, Dec 18 to 20|Sunday, Dec 20):<\/strong>[^\n]*?<\/li>/)?.[0] ?? "";
   assert.match(weekend("chicago", "2026-12-18"), /Purple Line Dec 18 and 19, Red Line Dec 19/);
@@ -1894,4 +1894,26 @@ test("Orlando, Dec 26 to 30 (read Dec 18): Kennedy drone show, Snowcat Ridge and
   assert.match(page("2027-01-03"), /id="leu-by-day"/);
   assert.doesNotMatch(page("2027-01-04"), /id="leu-by-day"/);
   assert.doesNotMatch(page("2027-01-04"), /id="snowcat-ridge"/); // no price read for Jan 4
+});
+
+test("San Diego, Dec 26 to 30 (read Dec 18): four new outings add up, the plan's links and total hold, each leaves on time", () => {
+  const ev = Object.fromEntries(data.cities["san-diego"].events.map((x) => [x.id, x]));
+  const page = (day) => holidayCityPage("san-diego", data, day).replaceAll("\u00a0", " ").replaceAll("&nbsp;", " ");
+  const village = Math.round(2 * 16.9 + 2 * 12.9);
+  assert.equal(ev["swiss-winter-village"].cost_low, village);
+  assert.equal(ev["old-globe-grinch"].cost_low, 2 * 44 + 2 * 34);
+  assert.ok(ev["ice-gaylord-pacific"].outside_price.includes(`$${4 * 34} to $${4 * 44} for 4, per KPBS`));
+  const plan = (day) => page(day).match(/<ul class="holiday-pick-lines">[^\n]*?<\/ul>/)[0];
+  for (const day of ["2026-12-18", "2026-12-26", "2026-12-30"]) assert.match(plan(day), /#swiss-winter-village[\s\S]*≈ \$60 for 4[\s\S]*#jungle-bells[\s\S]*≈ \$272 to \$292 for 4[\s\S]*#christmas-card-lane[\s\S]*#old-globe-grinch[\s\S]*≈ \$156/, day);
+  assert.ok(plan("2026-12-26").includes(`≈ $${village + ev["jungle-bells"].cost_low} to $${village + ev["jungle-bells"].cost_high} for 4`));
+  assert.match(plan("2026-12-28"), /#holiday-bowl-parade/);
+  assert.doesNotMatch(plan("2026-12-29"), /#holiday-bowl-parade/);
+  for (const id of ["old-globe-grinch", "christmas-card-lane"]) {
+    assert.match(page("2026-12-31"), new RegExp(`<article id="${id}"`));
+    assert.doesNotMatch(page("2027-01-01"), new RegExp(`<article id="${id}"`));
+  }
+  for (const id of ["swiss-winter-village", "ice-gaylord-pacific"]) {
+    assert.match(page("2027-01-03"), new RegExp(`<article id="${id}"`));
+    assert.doesNotMatch(page("2027-01-04"), new RegExp(`id="${id}"`));
+  }
 });
