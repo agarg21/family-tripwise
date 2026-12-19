@@ -1,21 +1,4 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": [
-    {
-      "source_id": "atlantis-cyber-sale",
-      "operator": "Atlantis Paradise Island",
-      "url": "https://www.atlantisbahamas.com/offers/cyber-sale",
-      "check_id": "atlantis-bahamas-cyber-sale-2026",
-      "kind": "changed",
-      "detected_at": "2026-12-19T02:18:43.849Z",
-      "previous_headline": "Holiday Savings | Atlantis Bahamas",
-      "headline": "Holiday Savings | Atlantis Bahamas",
-      "added": [
-        "Offer Ended"
-      ],
-      "removed": [],
-      "added_count": 1,
-      "removed_count": 0
-    }
-  ]
+  "flags": []
 }
