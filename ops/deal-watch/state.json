@@ -31,19 +31,16 @@
       "source_sig": "760b3cb707bfd131",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack",
-      "signal_hash": "c9a086995586af545a4c1d5fcc6454b8",
-      "set_hash": "b64694cdfc11a8d792d0438499d2c524",
+      "signal_hash": "28a5f0f52a5ca5a6eef23eeb1a8489d2",
+      "set_hash": "de498e05812106fbfc441567a52f9a08",
       "signal": [
-        "48 Hour Sale",
-        "Save up to",
-        "Sale Extended! One Day Only – Save up to 48%!",
+        "Howlin' Holidays Sale",
+        "per night",
+        "Book your next getaway and save on your stay.",
         "View Deal",
         "Find The Best Deal For Your Pack",
         "We’ve got great vacation deals and resort packages for an unforgettable family getaway at Great Wolf Lodge. These deals provide exceptional value—book now to s…",
         "to get this deal.",
-        "Howlin' Holidays Sale",
-        "Book your next getaway and save on your stay.",
-        "per night",
         "Save on a 2+ night stay when booking within 60 days of arrival.",
         "Save on a 3+ night stay when booking within 60 days of arrival.",
         "Early Saver Deal",
@@ -53,9 +50,9 @@
         "Flexible installments as low as 0% APR",
         "Always Free. Always Fun."
       ],
-      "line_hashes": "f7301a02 3a0fc4ac 04a7113e e65c0479 6196e3c2 42420030 d2e4bd0b 9d19259d 3c7d8c60 85e5ec16 a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 4050982d bc5b2d76",
+      "line_hashes": "9d19259d 85e5ec16 3c7d8c60 e65c0479 6196e3c2 42420030 d2e4bd0b a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 4050982d bc5b2d76",
       "first_seen_at": "2026-10-29T18:59:48.008Z",
-      "changed_at": "2026-12-18T06:44:41.625Z"
+      "changed_at": "2026-12-19T08:04:59.062Z"
     },
     "great-wolf-fall-flash-sale": {
       "headline": "UP TO 40% OFF",
