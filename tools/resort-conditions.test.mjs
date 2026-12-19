@@ -152,11 +152,11 @@ test("source footers never stack two read dates; undated lists keep the plain re
   assert.match(visible(resortPage("okemo", data, "2026-11-22")), /\(read Nov \d+\)\. We haven't skied Okemo/);
 });
 
-test("Windham: public tickets, under-7 and tubing prices dated, tentative opening date, no adult price, two cams named", () => {
+test("Windham: public tickets, under-7 and tubing prices dated, posted opening date, no adult price, two cams named", () => {
   const html = visible(resortPage("windham", resortData(), "2026-11-15"));
   assert.doesNotMatch(html, /too old to show/);
-  // Home page read Dec 13: "Tentative Opening Day: December 19th" (moved from Dec 12) stays a target, never a firm date.
-  assert.match(html, /Not open yet\s+Opens Sat, Dec 19 \(tentative, can move with weather\)/);
+  // Snow report updated Dec 18, 11:02 p.m.: "We will be opening tomorrow, December 19, 2026" (was tentative until then).
+  assert.match(html, /Not open yet\s+Opens Sat, Dec 19, 8 a\.m\. to 4 p\.m\., with Wooly Bear open for beginners/);
   assert.match(html, /Kids&#39; ticket and tubing prices on Windham Mountain's pages, read Nov 15/);
   assert.match(html, /\$45 a ticket/);
   assert.match(html, /\$55 a ticket \(one rider\) for a 2-hour session/);
@@ -652,9 +652,25 @@ test("Stevens Pass: season Dec 13 to April 11 from its hours page (read Dec 15),
 
 test("A target opening date gets a neutral chip on the day, never 'Opening day'", () => {
   const data = resortData();
+  data.resorts.windham = { ...data.resorts.windham, opening: { ...data.resorts.windham.opening, target: true, when: "Sat, Dec 19 (tentative, can move with weather)" } };
   const html = resortPage("windham", data, "2026-12-19", null, new Date("2026-12-19T15:00:00Z"), { resorts: {} });
   assert.match(html, /Target opening day/);
   assert.doesNotMatch(html, /cam-read-chip[^>]*>Opening day</);
+});
+
+test("Windham's announced opening: 'Opening day' on the day, a same-day count of 0 lifts leads over it, and nothing reads as planned after it", async () => {
+  const { findPastPlannedOpenings } = await import("./content-freshness.mjs");
+  const data = resortData();
+  const at = (day, live = {}) => resortPage("windham", data, day, null, new Date(`${day}T20:00:00Z`), { resorts: { windham: live } });
+  assert.match(at("2026-12-19"), />Opening day<\/span>/);
+  const none = at("2026-12-19", { read_at: "2026-12-19T18:31:34Z", read_et: { date: "2026-12-19", time: "13:31" }, lifts: [0, 9], trails: [0, 54] });
+  assert.match(none, /No lifts open \(0 of 9\)/);
+  assert.doesNotMatch(none, />Opening day<\/span>/);
+  const after = at("2026-12-20");
+  assert.match(visible(after), /On Dec 18 Windham&#39;s snow report said it would open the next day/);
+  assert.match(visible(after), /Was set to open Sat, Dec 19/);
+  assert.doesNotMatch(visible(after), /No lifts open when we checked Dec 18/);
+  assert.deepEqual(findPastPlannedOpenings(after, { now: new Date("2026-12-20T20:00:00Z") }), []);
 });
 
 test("Conditions-permitting openings (Alta, Holiday Valley) get the neutral chip on the day; Alta's read is dated Nov 24", () => {

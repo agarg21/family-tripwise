@@ -471,9 +471,10 @@
       "plan": [
         {
           "label": "Opening day",
-          "text": "Windham's home page now says its tentative opening day is Sat, Dec 19 (read Dec 13; it had said Dec 12). Tentative means the date can move with weather; check before you drive.",
-          "source": "home",
-          "until": "2026-12-19"
+          "text": "Windham opens for the season on Sat, Dec 19, its snow report says (updated Dec 18, 11:02 p.m.). Wooly Bear will be open for new skiers and riders; F lift serves advanced terrain only. Posted hours: 8 a.m. to 4 p.m. Sat and Sun, 9 a.m. to 4 p.m. Mon to Fri. Check it for open lifts before you drive.",
+          "source": "hours",
+          "until": "2026-12-19",
+          "after": "On Dec 18 Windham's snow report said it would open the next day, with Wooly Bear for new skiers and riders and F lift for advanced terrain only. See the report for what is open now. Posted hours: 8 a.m. to 4 p.m. Sat and Sun, 9 a.m. to 4 p.m. Mon to Fri."
         },
         {
           "label": "Tickets",
@@ -515,7 +516,7 @@
           "source": "tickets"
         },
         {
-          "label": "Snow tubing (from the Dec 19 tentative opening)",
+          "label": "Snow tubing",
           "value": "$55 a ticket (one rider) for a 2-hour session",
           "source": "tubing"
         },
@@ -534,15 +535,13 @@
       ],
       "backup": [
         {
-          "text": "Snow tubing: Windham's tubing park is set to open Dec 19, tentatively, with 2-hour sessions between 10 a.m. and 4 p.m. There's no age or height limit, but each rider must sit up alone in their own tube. Book ahead; it depends on the weather.",
+          "text": "Snow tubing: Windham's tubing park is set to open Dec 19, tentatively (read Dec 13). Sessions are 2 hours, between 10 a.m. and 4 p.m. There's no age or height limit, but each rider must sit up alone in their own tube. Book ahead; it depends on the weather.",
           "until": "2026-12-19",
           "after": "Snow tubing: Windham's tubing park was set to open Dec 19, tentatively (read Dec 13), so check that it's running. Sessions are 2 hours, between 10 a.m. and 4 p.m. There's no age or height limit, but each rider must sit up alone in their own tube. Book ahead; it depends on the weather."
-        },
-        "Snowmaking: the Windham pages we read don't give a snowmaking figure."
+        }
       ],
       "backup_sources": [
-        "tubing",
-        "hours"
+        "tubing"
       ],
       "extra_sources": [
         "tickets",
@@ -553,12 +552,7 @@
         "hours": {
           "label": "Windham snow report",
           "url": "https://www.windhammountainclub.com/mountain-report/",
-          "read": "2026-11-22"
-        },
-        "home": {
-          "label": "Windham home page",
-          "url": "https://www.windhammountainclub.com/",
-          "read": "2026-12-13"
+          "read": "2026-12-18"
         },
         "first-timers": {
           "label": "Windham kids' lessons",
@@ -585,16 +579,16 @@
           "url": "https://www.windhammountainclub.com/tubing-park/"
         }
       },
-      "status_note": "Windham's home page showed 0 of 9 lifts and 0 of 54 trails open",
+      "status_note": "Windham's snow report showed 0 of 9 lifts and 0 of 54 trails open",
       "status_lifts_open": 0,
-      "status_read": "2026-12-13",
+      "status_read": "2026-12-18",
+      "lift_hours": "8am to 4pm Sat and Sun, 9am to 4pm Mon to Fri",
       "opening": {
         "date": "2026-12-19",
-        "source": "home page",
-        "read": "2026-12-13",
-        "text": "Windham's home page says \"Winter 26/27 Tentative Opening Day: December 19th.\" A tentative date can move with weather; lifts and trails for the day are not posted.",
-        "when": "Sat, Dec 19 (tentative, can move with weather)",
-        "target": true
+        "source": "snow report",
+        "read": "2026-12-18",
+        "text": "Windham's snow report says it opens for the season today, 8 a.m. to 4 p.m. Wooly Bear is for new skiers and riders; F lift serves advanced terrain only.",
+        "when": "Sat, Dec 19, 8 a.m. to 4 p.m., with Wooly Bear open for beginners"
       }
     },
     "killington": {
