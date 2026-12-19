@@ -5461,16 +5461,16 @@
           "ids": [],
           "why": [
             {
-              "text": "one plan a day, {cost:zoo-lights+pearl-ice-rink+doseum-break+river-boat@2026-12-26} in tickets, our estimate for 2 adults and kids 4 and 8. Tuesday is free. Food, some parking and rink tax are extra.",
+              "text": "one plan a day, {cost:zoo-lights+pearl-ice-rink+doseum-break+river-boat@2026-12-26} in tickets, our estimate for 2 adults and kids 4 and 8. Tuesday's main stop is free. Food, some parking and rink tax are extra.",
               "until": "2026-12-26"
             },
             {
-              "text": "one plan a day, {cost:pearl-ice-rink+doseum-break+river-boat} in tickets, our estimate for 2 adults and kids 4 and 8. Tuesday is free. Food, some parking and rink tax are extra.",
+              "text": "one plan a day, {cost:pearl-ice-rink+doseum-break+river-boat} in tickets, our estimate for 2 adults and kids 4 and 8. Tuesday's main stop is free. Food, some parking and rink tax are extra.",
               "from": "2026-12-27",
               "until": "2026-12-27"
             },
             {
-              "text": "one plan a day, {cost:doseum-break+river-boat} in tickets, our estimate for 2 adults and kids 4 and 8. Tuesday is free. Food and some parking are extra.",
+              "text": "one plan a day, {cost:doseum-break+river-boat} in tickets, our estimate for 2 adults and kids 4 and 8. Tuesday's main stop is free. Food and some parking are extra.",
               "from": "2026-12-28",
               "until": "2026-12-28"
             },
@@ -5500,7 +5500,7 @@
               "label": "Sun, Dec 27",
               "text": [
                 {
-                  "text": "{link:pearl-ice-rink|outdoor skating at Pearl}, from 11 a.m., {cost:pearl-ice-rink} plus tax, skates included; ask first if they fit a 4-year-old. Then the free {link:alamo-bowl-fans|River Rally} on the River Walk, 5 p.m.: college bands arrive by boat.",
+                  "text": "{link:pearl-ice-rink|outdoor skating at Pearl}, from 11 a.m., {cost:pearl-ice-rink} plus tax, skates included; ask first if they fit a 4-year-old. Then the free {link:alamo-bowl-fans|River Rally} on the River Walk, 5 p.m.: college bands arrive by boat. Go early.",
                   "until": "2026-12-27"
                 }
               ]
@@ -5536,11 +5536,11 @@
               "label": "If it rains",
               "text": [
                 {
-                  "text": "swap in {link:doseum-break|The DoSeum}, any day but Tuesday (Sunday from noon). On Tuesday, pick the Witte.",
+                  "text": "move {link:doseum-break|The DoSeum} to the wet day, any day but Tuesday (Sunday from noon). On Tuesday, pick the Witte.",
                   "until": "2026-12-27"
                 },
                 {
-                  "text": "swap in {link:doseum-break|The DoSeum}, any day but Tuesday. On Tuesday, pick the Witte.",
+                  "text": "move {link:doseum-break|The DoSeum} to the wet day, any day but Tuesday. On Tuesday, pick the Witte.",
                   "from": "2026-12-28",
                   "until": "2026-12-28"
                 },
