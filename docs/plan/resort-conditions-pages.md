@@ -104,6 +104,8 @@ Feed: `https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.js
   host, one commit per pass from 2026-12-16 13:21Z). It is written with the pipeline's built-in token, which never
   expires; the first address stopped at 2026-12-15 12:22Z when its token expired. Read both and use the file with the
   newer `generated_at`; for history, read the commits of both repos and drop duplicate `generated_at`.
+  Wired 2026-12-19: `FEED_URLS` asks the second address first; the page script asks the other only when that one fails
+  or is over 6 hours old.
 - Retractions (snowcam, 2026-12-04, DR4): the feed carries a top-level
   `"retracted": {"vail": {"2026-12-02T15:20:52+00:00": ["snow_cover"]}}`, resort key -> an earlier
   snapshot's `read_at` (same string) -> public field names whose published value was a known artifact

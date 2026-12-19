@@ -11,7 +11,7 @@
   const GRADES = [["snow_cover","Snow cover",{"good":"Good","thin":"Thin or patchy","patchy":"Thin or patchy","bare":"Bare"}],["fresh_snow","New snow",{"none":"None","dusting":"Dusting","light":"Light","moderate":"Some","heavy":"Heavy"}],["falling_snow","Snowing",{"yes":"Yes","no":"No","rain or mix":"Rain or mix"}],["snowmaking","Snow guns",{"on":"Running","off":"None seen"}],["visibility","Visibility",{"clear":"Clear","hazy":"Hazy","fog":"Fog","whiteout":"Whiteout"}],["base_busyness","Base area",{"quiet":"Quiet","normal":"Normal","busy":"Busy"}]];
   const LIFTS_GRADE = ["lifts_moving","Lifts",{"moving":"Moving","not moving":"Not moving"}];
   const TONES = {"snow_cover":{"Good":"good","Thin or patchy":"watch","Bare":"poor"},"fresh_snow":{"Dusting":"good","Light":"good","Some":"good","Heavy":"good"},"falling_snow":{"Rain or mix":"watch"},"visibility":{"Clear":"good","Hazy":"watch","Fog":"poor","Whiteout":"poor"},"base_busyness":{"Quiet":"good","Busy":"watch"},"lifts_moving":{"Not moving":"watch"}};
-  const FEED_URL = "https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.json";
+  const FEED_URLS = ["https://raw.githubusercontent.com/agarg21/snowcam/feed/conditions.json","https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.json"];
   const REFRESH_MIN = 60;
   const ALLOWED_BUSY = new Set(["quiet","normal","busy"]);
   const BANNED = /\b(safe|unsafe|safety|ic[ey]|iced|groom\w*|open\w*|closed?|trails?|runs?|people|person|crowd\w*)\b/i;
@@ -36,6 +36,10 @@
 };
   const ageDays = (from, to) => (Date.parse(`${to}T00:00:00Z`) - Date.parse(`${from}T00:00:00Z`)) / 86400000;
   const tileWords = (h) => h.replace(/<[^>]+>/g, " ").replace(/&[#\w]+;/g, "x").split(/\s+/).filter(Boolean).length;
+  const newerFeed = function newerFeed(a, b) {
+  const at = (f) => (f ? Date.parse(f.generated_at ?? "") || 0 : -1);
+  return at(b) > at(a) ? b : a;
+};
   function camRead(feedResort, now = new Date()) {
   if (!feedResort) return { state: "none", reason: "Cam reads show here only when a recent one has passed a separate automated accuracy check." };
   if (feedResort.publish !== true) return { state: "none", reason: "Cam reads show here only when a recent one has passed a separate automated accuracy check." };
@@ -309,13 +313,21 @@ ${rows}
   const refresh = async () => {
     last = Date.now();
     try {
-      const ctl = typeof AbortController === "function" ? new AbortController() : null;
-      const timer = ctl && typeof setTimeout === "function" ? setTimeout(() => ctl.abort(), 10000) : null;
-      const res = await fetch(FEED_URL, { cache: "no-store", credentials: "omit", referrerPolicy: "no-referrer", ...(ctl ? { signal: ctl.signal } : {}) });
-      if (timer) clearTimeout(timer);
-      if (!res.ok) throw new Error("feed " + res.status);
-      const body = JSON.parse(await res.text());
-      if (!body || typeof body.resorts !== "object" || Array.isArray(body.resorts)) throw new Error("feed shape");
+      let body = null;
+      for (const url of FEED_URLS) {
+        try {
+          const ctl = typeof AbortController === "function" ? new AbortController() : null;
+          const timer = ctl && typeof setTimeout === "function" ? setTimeout(() => ctl.abort(), 10000) : null;
+          const res = await fetch(url, { cache: "no-store", credentials: "omit", referrerPolicy: "no-referrer", ...(ctl ? { signal: ctl.signal } : {}) });
+          if (!res.ok) throw new Error("feed " + res.status);
+          const got = JSON.parse(await res.text());
+          if (timer) clearTimeout(timer);
+          if (!got || !got.resorts || typeof got.resorts !== "object" || Array.isArray(got.resorts)) throw new Error("feed shape");
+          body = newerFeed(body, got);
+        } catch (err) { /* try the other copy */ }
+        if (body && Date.now() - Date.parse(body.generated_at ?? "") <= HIDE_MIN * 60000) break;
+      }
+      if (!body) throw new Error("no feed");
       const next = body.resorts[r.feed_key];
       const fc = next && typeof next === "object" ? next.forecast : null;
       if (fc && typeof fc === "object" && !(forecast && Date.parse(fc.fetched_at ?? "") <= Date.parse(forecast.fetched_at ?? ""))) forecast = fc;

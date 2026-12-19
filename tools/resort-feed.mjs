@@ -7,40 +7,46 @@ import { execFileSync } from "node:child_process";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { FEED_URL, HISTORY_DAYS, buildHistory, writeResortPages } from "./page-generation/resort-conditions-page.mjs";
+import { FEED_URLS, newerFeed, HISTORY_DAYS, buildHistory, writeResortPages } from "./page-generation/resort-conditions-page.mjs";
 import { easternDate } from "./page-generation/sitemap.mjs";
 
 const siteDir = fileURLToPath(new URL("../site/", import.meta.url));
 let feed = null;
-try {
-  const res = await fetch(FEED_URL, { signal: AbortSignal.timeout(15000) });
+for (const url of FEED_URLS) try {
+  const res = await fetch(url, { signal: AbortSignal.timeout(15000) });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const body = await res.json();
-  if (!body || typeof body.resorts !== "object" || Array.isArray(body.resorts)) throw new Error("no resorts object");
-  feed = body;
+  if (!body?.resorts || typeof body.resorts !== "object" || Array.isArray(body.resorts)) throw new Error("no resorts object");
+  feed = newerFeed(feed, body);
+  console.log(`resort-feed: ${url} generated ${body.generated_at ?? "?"}.`);
 } catch (err) {
-  console.log(`resort-feed: feed not used (${err.message}); pages keep "No read".`);
+  console.log(`resort-feed: ${url} not used (${err.message}).`);
 }
+if (!feed) console.log('resort-feed: no feed; pages keep "No read".');
 // Recent days (owner 11-25): the feed repo keeps each hourly snapshot as a commit; read the last few days of
 // them so the page can show what the cams showed even when the latest read is dark. Any failure: no history.
-const FEED_REPO = "https://github.com/agarg21/snowcam-feed";
+// Both copies' commits are read (the first stopped Dec 15, the second starts Dec 16); same generated_at counts once.
+const FEED_REPOS = [["https://github.com/agarg21/snowcam-feed", "main"], ["https://github.com/agarg21/snowcam", "feed"]];
 if (feed) {
-  const dir = mkdtempSync(join(tmpdir(), "snowcam-feed-"));
-  try {
-    const git = (...args) => execFileSync("git", args, { cwd: dir, encoding: "utf8", timeout: 60000, maxBuffer: 64 * 1024 * 1024 });
-    git("clone", "--quiet", "--depth", "400", "--single-branch", FEED_REPO, ".");
-    const since = new Date(Date.now() - (HISTORY_DAYS + 1) * 864e5).toISOString();
-    const shas = git("log", `--since=${since}`, "--format=%H", "--", "conditions.json").split("\n").filter(Boolean);
-    const snapshots = [];
-    for (const sha of shas) {
-      try { snapshots.push(JSON.parse(git("show", `${sha}:conditions.json`))); } catch { /* skip a bad snapshot */ }
+  const snapshots = new Map();
+  for (const [repo, branch] of FEED_REPOS) {
+    const dir = mkdtempSync(join(tmpdir(), "snowcam-feed-"));
+    try {
+      const git = (...args) => execFileSync("git", args, { cwd: dir, encoding: "utf8", timeout: 60000, maxBuffer: 64 * 1024 * 1024 });
+      git("clone", "--quiet", "--depth", "400", "--single-branch", "--branch", branch, repo, ".");
+      const since = new Date(Date.now() - (HISTORY_DAYS + 1) * 864e5).toISOString();
+      for (const sha of git("log", `--since=${since}`, "--format=%H", "--", "conditions.json").split("\n").filter(Boolean)) {
+        try { const s = JSON.parse(git("show", `${sha}:conditions.json`)); snapshots.set(s.generated_at ?? sha, s); } catch { /* skip a bad snapshot */ }
+      }
+    } catch (err) {
+      console.log(`resort-feed: no history from ${repo} (${err.message.split("\n")[0]}).`);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
     }
-    feed.history = buildHistory([...snapshots, feed]);
-    console.log(`resort-feed: history from ${snapshots.length} snapshots for ${Object.keys(feed.history).length} resorts.`);
-  } catch (err) {
-    console.log(`resort-feed: no history (${err.message.split("\n")[0]}).`);
-  } finally {
-    rmSync(dir, { recursive: true, force: true });
+  }
+  if (snapshots.size) {
+    feed.history = buildHistory([...snapshots.values(), feed]);
+    console.log(`resort-feed: history from ${snapshots.size} snapshots for ${Object.keys(feed.history).length} resorts.`);
   }
 }
 if (feed) {

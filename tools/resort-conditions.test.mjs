@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
-import { resortData, resortPage, validateResort, camRead, drawnRead, FEED_URL, clientScript, conditionsTitle, TITLE_MAX } from "./page-generation/resort-conditions-page.mjs";
+import { resortData, resortPage, validateResort, camRead, drawnRead, FEED_URL, FEED_URL_2, FEED_URLS, newerFeed, clientScript, conditionsTitle, TITLE_MAX } from "./page-generation/resort-conditions-page.mjs";
 // These tests pin the hand-kept records; the D64 sprint facts have their own tests (tools/resort-research.test.mjs).
 process.env.NO_RESORT_RESEARCH = "1";
 
@@ -10,7 +10,7 @@ const okemo = () => resortData().resorts.okemo;
 /** The first day a record's dollar figures must be gone: 31 days after its own price read (weekly re-reads move it). */
 const dayPricesHide = (slug) => { const r = resortData().resorts[slug]; return new Date(Date.parse(`${r.prices_read ?? r.observed_on}T00:00:00Z`) + 31 * 864e5).toISOString().slice(0, 10); };
 const now = new Date("2026-12-19T15:37:00Z");
-const feed = (over = {}) => ({ resorts: { okemo: { publish: true, name: "Okemo", status: "Looks good", line: "Fresh snow on the summit cam", read_at: "2026-12-19T15:10:00Z", cams_used: 4, cams_total: 4,
+const feed = (over = {}, generated_at = "2026-12-19T15:12:00Z") => ({ generated_at, resorts: { okemo: { publish: true, name: "Okemo", status: "Looks good", line: "Fresh snow on the summit cam", read_at: "2026-12-19T15:10:00Z", cams_used: 4, cams_total: 4,
   fields: { fresh_snow: { value: "light", conf: 0.8 }, visibility: { value: "low", conf: 0.5 }, base_busyness: { value: "busy", conf: 0.9 } }, stake_inches: 4.5,
   cams: [{ name: "Summit Cam", read_at: "2026-12-19T15:10:00Z", no_read: null }], ...over } } });
 
@@ -204,7 +204,7 @@ test("page script: committed copy matches the generator, requests only the feed,
   const client = readFileSync(new URL("../site/ski/cam-read.js", import.meta.url), "utf8");
   assert.equal(client, clientScript());
   assert.doesNotMatch(client, /XMLHttpRequest|sendBeacon|localStorage|sessionStorage|document\.cookie/);
-  assert.deepEqual([...client.matchAll(/https?:\/\/[^"'\s`]+/g)].map((m) => m[0]), [FEED_URL], "the only request is the snowcam feed (O53)");
+  assert.deepEqual([...client.matchAll(/https?:\/\/[^"'\s`]+/g)].map((m) => m[0]), FEED_URLS, "the only requests are the snowcam feed's two copies (O53, SC1)");
   assert.equal([...client.matchAll(/\bfetch\(/g)].length, 1);
   for (const slug of Object.keys(resortData().resorts)) {
     const committed = readFileSync(new URL(`../site/ski/${slug}-conditions.html`, import.meta.url), "utf8");
@@ -238,7 +238,7 @@ test("page script: fetches the feed once on open (no cookies, no referrer), draw
     const config = unescape(page.match(/data-cam-read="([^"]+)"/)[1]);
     const card = { outerHTML: "unchanged" }; const table = { innerHTML: "unchanged" };
     const calls = [];
-    const fetch = async (url, opts) => { calls.push([url, opts]); return respond(); };
+    const fetch = async (url, opts) => { calls.push([url, opts]); return respond(url); };
     vm.runInNewContext(clientScript(), { document: { hidden: false, querySelector: () => ({ dataset: { camRead: config } }), getElementById: (id) => (id === "ski-answer" ? card : table) },
       fetch, Date: class extends Date { constructor(...a) { super(...(a.length ? a : [T])); } static now() { return T; } }, JSON, Set, Map, Number, String, Object, Error });
     await new Promise((res) => setImmediate(res));
@@ -249,10 +249,20 @@ test("page script: fetches the feed once on open (no cookies, no referrer), draw
   const plain = resortPage("okemo", resortData(), "2026-12-19", null, now);
   const fresh = await run(plain, ok(feed()));
   assert.equal(fresh.calls.length, 1);
-  assert.equal(fresh.calls[0][0], FEED_URL);
+  assert.equal(fresh.calls[0][0], FEED_URL_2, "the copy that still updates is asked first; a fresh one needs no second request");
   assert.equal(fresh.calls[0][1].credentials, "omit");
   assert.equal(fresh.calls[0][1].referrerPolicy, "no-referrer");
   assert.equal(fresh.card, drawnRead("okemo", resortData(), "2026-12-19", feed(), now).card, "a page built with no read draws the fetched one");
+  // SC1 (12-19): a stopped first copy never hides the other one; the newer generated_at wins in either order.
+  for (const [stale, good] of [[FEED_URL_2, FEED_URL], [FEED_URL, FEED_URL_2]]) {
+    const calls = [];
+    const got = await run(plain, (url) => { calls.push(url); return ok(url === stale ? feed({ read_at: "2026-12-15T12:21:54Z" }, "2026-12-15T12:22:24Z") : feed())(); });
+    assert.equal(got.card, fresh.card, `stale copy at ${stale}`);
+    assert.equal(calls.length, good === FEED_URL ? 2 : 1);
+  }
+  assert.equal((await run(plain, (url) => { if (url === FEED_URL_2) throw new Error("offline"); return ok(feed())(); })).card, fresh.card, "one copy down: the other is drawn");
+  assert.equal(newerFeed(null, { generated_at: "x" }).generated_at, "x");
+  assert.equal(newerFeed({ generated_at: "2026-12-19T10:00:00Z" }, {}).generated_at, "2026-12-19T10:00:00Z");
   assert.equal((await run(plain, () => { throw new Error("offline"); })).card, "unchanged", "fetch failure, no read: static card stays");
   assert.equal((await run(plain, () => ({ ok: true, text: async () => "not json" }))).card, "unchanged");
   const built = resortPage("okemo", resortData(), "2026-12-19", feed(), now);
