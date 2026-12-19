@@ -2311,7 +2311,7 @@ test("Boston, Dec 24 and 25 (read Dec 19): one order per day, totals follow the 
   const skate = [2 * 10 + 2 * 15 + 2 * 10, 2 * 12 + 2 * 18 + 2 * 12], puppets = [4 * 18.5 + 3, 4 * 21.5], illusions = [2 * 24 + 19, 2 * 38 + 33], r = ([a, b]) => `≈ $${a} to $${b} for 4`; // kids under 58 inches skate free; the 4-year-old is free at the museum
   const lunch = Math.round(76 * (1.04 * 1.07 + 0.2)), fogo = Math.round(187.5 * 1.27);
   for (const [id, x] of [["frog-pond", skate], ["holiday-sing-along", puppets], ["museum-of-illusions", illusions]]) assert.ok(ev[id].outside_price.startsWith(r(x)), id);
-  for (const [id, x] of [["frog-pond", skate], ["museum-of-illusions", illusions]]) for (const n of x) assert.ok(ev[id].cost_priced.includes(`≈ $${n}`), id);
+  for (const [id, x] of [["frog-pond", skate], ["museum-of-illusions", illusions]]) for (const n of x) assert.ok(ev[id].cost_priced.replaceAll("\u00a0", " ").includes(`≈ $${n}`), id);
   for (const d of ["2026-12-19", "2026-12-24", "2026-12-25"]) {
     const p = plan(d);
     assert.match(p, d < "2026-12-25" ? /id="dec-24-and-25">Plans for Dec 24 and 25</ : /id="christmas-day">Plans for Christmas Day</, d);
@@ -2324,7 +2324,7 @@ test("Boston, Dec 24 and 25 (read Dec 19): one order per day, totals follow the 
   assert.match(page("2026-12-24"), /id="holiday-answer"[\s\S]*?<ul>\s*<li><strong>Here Dec 24 and 25\?<\/strong> <a href="#dec-24-and-25">/);
   // Closed on Christmas Day, so not in that day's plan.
   assert.doesNotMatch(plan("2026-12-25"), /Thu|#frog-pond|#enchanted-village|#snowport|#holiday-sing-along|Pageant|Kids Activity Hour/);
-  // Nothing closed on Christmas Day is named in the answer box or the picks that day, in any city.
+  // Nothing closed on Christmas Day is named in the answer box that day, in any city.
   for (const c of Object.keys(data.cities)) {
     const html = holidayCityPage(c, data, "2026-12-25"), parts = html.match(/id="holiday-answer"[\s\S]*?<\/section>/)[0].replace(/<li><strong>New Year[^\n]*/, "");
     for (const it of data.cities[c].christmas_days.items.filter((x) => x.dec25 === "closed")) assert.equal(parts.includes(`"#${it.id}"`), false, `${c} ${it.id}`);

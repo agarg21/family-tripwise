@@ -578,9 +578,9 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const byId = (id) => events.find((ev) => ev.id === id);
   const link = (ev) => `<a href="#${e(ev.id)}">${e(ev.name)}</a>`;
   const free = events.filter((ev) => ev.free);
-  const freeWith = events.filter((ev) => ev.free_with);
   // On Christmas Day itself, the answer box and the picks never name an outing closed that day (integrity P2, Boston 12-19).
   const closedToday = new Set(today === city.christmas_days?.until ? city.christmas_days.items.filter((it) => it.dec25 === "closed").map((it) => it.id) : []);
+  const freeWith = events.filter((ev) => ev.free_with && !closedToday.has(ev.id));
   const freeEntry = events.filter((ev) => ev.cost_label?.startsWith("Free") && !closedToday.has(ev.id));
   const paid = events.filter((ev) => !ev.free && !ev.free_with && paidCard(ev, today));
   const low = paid.length ? Math.min(...paid.map((ev) => ev.cost_low)) : null;

@@ -16259,7 +16259,7 @@
       "card": "holidays-boston",
       "party": "2 adults + 2 kids, ages 4 and 8",
       "paid_mode_min": 2,
-      "answer_note": "estimate; parking, food, some fees extra. \"Unofficial\" or \"Check live\" means we found no official price.",
+      "answer_note": "estimate, official prices only; parking, food, some fees extra. \"Unofficial\" and \"Check live\" outings are not in this range.",
       "check_note": [
         {
           "text": "Where an official page showed no price or didn't load (Snowport, the Frog Pond), the card names the news report, guide or resale site we used.",
@@ -16348,7 +16348,7 @@
               "steps": [
                 {
                   "at": "10 a.m.",
-                  "text": "{url:https://bostonpublicmarket.org/events/|Kids Activity Hour} at Boston Public Market, 100 Hanover St.: crafts or stories indoors to 11 a.m., free per The Boston Calendar. Buy lunch there to take along."
+                  "text": "{url:https://bostonpublicmarket.org/events/|Kids Activity Hour} at Boston Public Market, 100 Hanover St.: crafts or stories indoors to 11 a.m., free per The Boston Calendar. Buy lunch there and eat before you skate."
                 },
                 {
                   "at": "About 11:30 a.m.",
@@ -16364,7 +16364,7 @@
                 },
                 {
                   "at": "Not a church family?",
-                  "text": "{link:holiday-sing-along|A 45-minute puppet show} in Brookline at 1 p.m. instead: ≈ $77 to $86 for 4, per The Boston Calendar. Book first, and leave the rink by noon."
+                  "text": "{link:holiday-sing-along|A 45-minute puppet show} in Brookline at 1 p.m. instead: ≈ $77 to $86 for 4, per The Boston Calendar. Book first. Skate after it instead; the rink closes at 5 p.m. The show is not in our total."
                 }
               ]
             },
@@ -16377,7 +16377,7 @@
                 },
                 {
                   "at": "1 p.m.",
-                  "text": "the cheapest Christmas lunch on our list, Alcove: {meal:Alcove} with tax, tip and fee, from its September menu. Book first: 617‑248‑0050. It's about 1.2 miles away, so take the subway or a cab with small kids."
+                  "text": "the cheapest Christmas lunch on our list, Alcove: {meal:Alcove} with tax, tip and fee, from its September menu. Book first: 617‑248‑0050. It's about 1.2 miles away, so take the subway or a cab with small kids. If it's full, try Fogo, below."
                 },
                 {
                   "at": "About 3 p.m.",
@@ -16388,8 +16388,8 @@
                   "text": "{link:quincy-market-tree|Quincy Market's tree}, free. Sunset is about 4:15 p.m.; light hours aren't posted, and shops may be closed."
                 },
                 {
-                  "at": "Or a bigger lunch",
-                  "text": "our dinner pick, Fogo de Chão in Back Bay: {meal:Fogo} with tax and tip. Open 11 a.m. to 8:30 p.m.; 617‑585‑6300."
+                  "at": "Or a bigger meal",
+                  "text": "our pick, Fogo de Chão in Back Bay: {meal:Fogo} with tax and tip. Open 11 a.m. to 8:30 p.m.; 617‑585‑6300."
                 }
               ]
             },
@@ -16442,7 +16442,7 @@
                 },
                 {
                   "at": "1 p.m.",
-                  "text": "the cheapest Christmas lunch on our list, Alcove: {meal:Alcove} with tax, tip and fee, from its September menu. Book first: 617‑248‑0050. It's about 1.2 miles away, so take the subway or a cab with small kids."
+                  "text": "the cheapest Christmas lunch on our list, Alcove: {meal:Alcove} with tax, tip and fee, from its September menu. Book first: 617‑248‑0050. It's about 1.2 miles away, so take the subway or a cab with small kids. If it's full, try Fogo, below."
                 },
                 {
                   "at": "About 3 p.m.",
@@ -16453,8 +16453,8 @@
                   "text": "{link:quincy-market-tree|Quincy Market's tree}, free. Sunset is about 4:15 p.m.; light hours aren't posted, and shops may be closed."
                 },
                 {
-                  "at": "Or a bigger lunch",
-                  "text": "our dinner pick, Fogo de Chão in Back Bay: {meal:Fogo} with tax and tip. Open 11 a.m. to 8:30 p.m.; 617‑585‑6300."
+                  "at": "Or a bigger meal",
+                  "text": "our pick, Fogo de Chão in Back Bay: {meal:Fogo} with tax and tip. Open 11 a.m. to 8:30 p.m.; 617‑585‑6300."
                 }
               ]
             },
@@ -18156,7 +18156,7 @@
           "outside_price": "≈ $67 to $109 for 4, per two guides",
           "outside_first": true,
           "outside_reason": "the museum's hours page shows no price",
-          "cost_priced": "MassLive: $38 adult, $33 child, ≈ $109. BostonCentral: $24 adult, $19 ages 5 to 12, ≈ $67. Both say ages 4 and under are free. Neither guide is dated this season.",
+          "cost_priced": "MassLive: $38 adult, $33 child, ≈ $109. BostonCentral: $24 adult, $19 ages 5 to 12, ≈ $67. Both say ages 4 and under are free. Neither guide is dated this season.",
           "cost_note": "Check the museum's ticket page before you decide.",
           "kids": [
             "Rooms and pictures that trick your eyes, made for touching and photos",
