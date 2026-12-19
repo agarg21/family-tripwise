@@ -47,23 +47,24 @@
   "facts": [
     {
       "field": "kids_ski_free",
-      "text": "Kids 6 and under (and guests 80+) ski free but still need a lift ticket, picked up at an open Guest Services window.",
+      "text": "Kids 6 and under ski free but still need a lift ticket; older kids' prices weren't posted as text.",
       "quote": "Kids 6 and under and guests 80 and older ski free, but still need a lift ticket.",
       "url": "https://killington.com/lift-tickets",
-      "observed_on": "2026-12-19"
+      "observed_on": "2026-12-19",
+      "short": "Free, 6 and under"
     },
     {
       "field": "kids_ski_free",
-      "text": "Kids 12 and under ski free with a 5+ day adult ticket.",
-      "quote": "Kids 12 & Under Ski Free With a 5+ Day Adult Ticket",
+      "text": "One kid 12 and under skis free per 5+ day adult ticket, same dates; not valid for tickets starting on peak days.",
+      "quote": "Each adult 5+ day ticket scores one kids (12 years and under) ticket FREE for the same dates and times. Offer not valid for tickets starting on peak days.",
       "url": "https://killington.com/lift-tickets",
       "observed_on": "2026-12-19"
     },
     {
       "field": "deal",
-      "text": "Kids 12 and under ski free with a 5+ day adult date-specific ticket; not valid on K-Ticket Vouchers.",
-      "quote": "One more thing to know: kids 12 and under ski free with the purchase of a 5+ day adult date-specific ticket. That offer does not apply to K-Ticket Vouchers.",
-      "url": "https://killington.com/k-tickets-and-k-days",
+      "text": "One kid 12 and under skis free per 5+ day adult ticket, same dates; not valid for tickets starting on peak days.",
+      "quote": "Each adult 5+ day ticket scores one kids (12 years and under) ticket FREE for the same dates and times. Offer not valid for tickets starting on peak days.",
+      "url": "https://killington.com/lift-tickets",
       "observed_on": "2026-12-19"
     },
     {

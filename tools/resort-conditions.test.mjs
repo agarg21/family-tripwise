@@ -1108,3 +1108,15 @@ test("a count the resort's page prints shows once its known total is on file; a 
   }
   assert.doesNotMatch(older, /lifts open|in 7 days/);
 });
+
+test("dated table rows, ticket lines and prices leave on their day (persona P2 12-19)", () => {
+  const data = resortData();
+  const page = (slug, day) => visible(resortPage(slug, data, day, null, new Date(`${day}T18:00:00Z`), { resorts: {} }));
+  assert.match(page("killington", "2026-12-28"), /set to open Dec 28, conditions permitting/);
+  assert.doesNotMatch(page("killington", "2026-12-29"), /set to open Dec 28, conditions permitting/);
+  assert.match(page("deer-valley", "2027-01-02"), /\$470 Dec 26 to Jan 2/);
+  assert.doesNotMatch(page("deer-valley", "2027-01-03"), /\$470 Dec 26 to Jan 2/);
+  assert.match(page("jay-peak", "2026-12-24"), /\$369 plus tax, if you buy by Dec 24/);
+  assert.doesNotMatch(page("jay-peak", "2026-12-25"), /\$369/);
+  assert.doesNotMatch(page("deer-valley", "2027-01-19"), /\$\d/, "a table row never outlives the 30-day price limit");
+});

@@ -173,7 +173,7 @@ export function costCard(rec, facts) {
   // Still useful without prices (persona P2 11-30): the free age and a current ticket deal, if the page lists them.
   const deal = pick(facts, "deal").find((f) => /ticket/i.test(f.text));
   const more = [tp.free && `<p><strong>${/\bpass\b/i.test(tp.free.text) ? "Kids' season pass" : "Younger kids"}:</strong> ${e(tp.free.text)} <small>${srcLink(tp.free)}</small></p>`, deal && `<p><strong>Ticket deal:</strong> ${e(deal.text)} <small>${srcLink(deal)}</small></p>`].filter(Boolean).join("");
-  return `<div class="spend-save spend-save-missing" role="group" aria-label="Lift ticket prices"><p class="ss-title">One-day lift ticket, per person</p><p class="ss-lead">No lift ticket prices yet</p>${list.length ? `<ul class="ski-cost-known">${list.join("")}</ul>` : ""}${more}<p>${why}. Check${check} for your dates.</p></div>`;
+  return `<div class="spend-save spend-save-missing" role="group" aria-label="Lift ticket prices"><p class="ss-title">One-day lift ticket, per person</p><p class="ss-lead">Day prices not listed</p>${list.length ? `<ul class="ski-cost-known">${list.join("")}</ul>` : ""}${more}<p>${why}. Check${check} for your dates.</p></div>`;
 }
 
 const KIDS_ROWS = [
@@ -236,7 +236,9 @@ export function pricesIn(text) {
 export const kidPriceText = (text) => (NOT_KID_PRICE.test(String(text)) ? "" : String(text));
 /** "What · Ages · Prices listed" table (owner 11-30), one row per topic with ages or prices; every fact, with its
  * source, stays in the "Details and sources" list below it. */
-export function kidsTable(items) {
+// `rows` (hand record `table_rows`): what a row should say when the picked-out ages or lowest price mislead, for example
+// tubing that isn't open yet or holiday lesson prices (persona P2 12-19); used until its date, then the row computes again.
+export function kidsTable(items, rows = {}) {
   const byTopic = new Map();
   for (const it of items) {
     const a = agesIn(it.text), p = it.price === false ? "" : pricesIn(kidPriceText(it.text));
@@ -252,7 +254,7 @@ export function kidsTable(items) {
   if (!byTopic.size) return "";
   const cell = (xs, none) => e([...new Set(xs)].slice(0, 2).join("; ") || none);
   return `<div class="holiday-table-wrap"><table class="holiday-table ski-kids-table"><thead><tr><th scope="col">What</th><th scope="col">Ages</th><th scope="col">Prices listed</th></tr></thead><tbody>
-${[...byTopic].map(([label, r]) => `            <tr><th scope="row">${e(label)}</th><td>${e([...new Set(r.ages.join(", ").split(", "))].slice(0, 3).join(", ") || "–")}</td><td>${e(pricesIn(r.prices.join(" ")) || r.short[0] || "Not listed")}</td></tr>`).join("\n")}
+${[...byTopic].map(([label, r]) => `            <tr><th scope="row">${e(label)}</th><td>${e(rows[label]?.ages ?? ([...new Set(r.ages.join(", ").split(", "))].slice(0, 3).join(", ") || "–"))}</td><td>${e(rows[label]?.price ?? (pricesIn(r.prices.join(" ")) || r.short[0] || "Not listed"))}</td></tr>`).join("\n")}
           </tbody></table></div>`;
 }
 export function dealFacts(facts) { return rows(facts, DEAL_ROWS); }

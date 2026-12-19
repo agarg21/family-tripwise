@@ -241,7 +241,16 @@ export function forecastHtml(f, r, now = new Date()) {
 // With `after`, the line stays and changes to that text the day after `until` (Mount Snow childcare holiday dates).
 // A backup line may be { text, until, after }: from the day after `until` the `after` text replaces it, so a planned
 // opening never stands once its date has passed (rollover rehearsal 12-15, Windham tubing).
-export const currentHand = (h, today) => (h?.plan ? { ...h, plan: h.plan.filter((p) => !p.until || p.until >= today || p.after).map((p) => (p.after && p.until < today ? { ...p, text: p.after } : p)), ...(h.backup ? { backup: h.backup.map((b) => (typeof b === "string" ? b : b.until >= today ? b.text : b.after)) } : {}) } : h);
+const currentPlan = (h, today) => (h?.plan ? { ...h, plan: h.plan.filter((p) => !p.until || p.until >= today || p.after).map((p) => (p.after && p.until < today ? { ...p, text: p.after } : p)), ...(h.backup ? { backup: h.backup.map((b) => (typeof b === "string" ? b : b.until >= today ? b.text : b.after)) } : {}) } : h);
+/** Also drops dated prices, the dated ticket line (`now_until`) and dated table rows once their day has passed. */
+export function currentHand(h, today) {
+  const r = currentPlan(h, today);
+  if (!r) return r;
+  const on = (x) => !x?.until || x.until >= today;
+  return { ...r, ...(r.prices ? { prices: r.prices.filter(on) } : {}),
+    ...(r.tickets?.now_until && r.tickets.now_until < today ? { tickets: { ...r.tickets, now: undefined } } : {}),
+    ...(r.table_rows ? { table_rows: Object.fromEntries(Object.entries(r.table_rows).filter(([, x]) => on(x))) } : {}) };
+}
 /** The day a record's prices were read: `prices_read` when they were re-read after the rest of its facts. */
 export const pricesRead = (r) => r.prices_read ?? r.observed_on;
 const nextTubing = (t, today) => t.blocks.find(([, end]) => end >= today);
@@ -723,7 +732,7 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
   const priceItems = fresh ? (r.prices ?? []).filter((p) => priceTopic(p.label) && !/^Family of 4|^Same family/.test(p.label)).map((p) => ({ label: priceTopic(p.label), text: p.table ?? `${p.label}: ${p.value}` })) : [];
   // The table repeats the ticket tiles' kid price, never "Not listed" beside a price the page shows (design P2 12-15).
   if (fresh && r.tickets) priceItems.push({ label: "Kids' tickets", text: `ages ${r.tickets.kid_ages ?? ""}`, price: false, short: `${r.tickets.kid}${r.tickets.basis ? ` ${r.tickets.basis}` : ""}${r.tickets.young === "Free" ? `; ${r.tickets.young_label} free${r.tickets.free_note ? ` ${r.tickets.free_note}` : ""}` : ""}` });
-  const kidTable = kidsTable([...(r.plan ?? []).filter((p) => /lesson|child ?care|kids'? tickets?|tubing|ski free/i.test(p.label)).map((p) => ({ label: /lesson/i.test(p.label) ? "Lessons" : /care/i.test(p.label) ? "Childcare" : /tubing/i.test(p.label) ? "Tubing" : "Kids' tickets", text: p.text, price: false, ...(p.short ? { short: p.short } : {}) })), ...priceItems, ...kidItems(facts)]);
+  const kidTable = kidsTable([...(r.plan ?? []).filter((p) => /lesson|child ?care|kids'? tickets?|tubing|ski free/i.test(p.label)).map((p) => ({ label: /lesson/i.test(p.label) ? "Lessons" : /care/i.test(p.label) ? "Childcare" : /tubing/i.test(p.label) ? "Tubing" : "Kids' tickets", text: p.text, price: false, ...(p.short ? { short: p.short } : {}) })), ...priceItems, ...kidItems(facts)], fresh ? r.table_rows : {});
   // When the cost card already lists the hand prices (no ticket total, no cost cue), they aren't repeated below.
   const pricesInCard = rec && !r.cost_cue && !r.tickets && !ticketPrices(allFacts).any && (r.prices ?? []).length <= 2;
   const prices = !(r.prices ?? []).length || pricesInCard ? "" : fresh
@@ -751,7 +760,7 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
       ${readCard(r, shown, today)}
 ${history}      <section class="container page-section" aria-labelledby="cost-title">
         <h2 id="cost-title">Lift ticket prices</h2>
-        ${alert ? `<p><strong>${e(alert.big)}:</strong> ${e(alert.text)} <small><a href="${e(alert.url)}">${e(r.name)} lift tickets</a>, read&nbsp;${e(short(alert.observed_on))}</small></p>
+        ${alert ? `<p><strong>${e(alert.big)}:</strong> ${e(alert.text)} <small><a href="${e(alert.url)}">${e(r.name)} lift tickets</a>, read&nbsp;${e(short(alert.observed_on))}</small>${alert.note ? ` ${e(alert.note)}` : ""}</p>
         ` : ""}${r.tickets && fresh ? `${handTicketCard(r, src("tickets"), priceObs)}${r.unpriced ? `
         <p class="holiday-note">${e(r.unpriced)}</p>` : ""}` : rec && !(hand && r.cost_cue) && ticketPrices(allFacts).any ? costCard(recLinks, allFacts) : `${r.cost_cue && fresh ? (r.cost_cue_basis
     ? `<p class="cost-cue"><strong>${e(r.cost_cue)}</strong></p>

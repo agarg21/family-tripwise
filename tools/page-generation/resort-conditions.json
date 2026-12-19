@@ -586,7 +586,14 @@
         "text": "Windham's snow report says Wooly Bear will be open for beginners and F lift will serve advanced terrain only.",
         "when": "Sat, Dec 19, 8 a.m. to 4 p.m.: Wooly Bear for beginners, F lift for advanced only"
       },
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-19",
+      "table_rows": {
+        "Tubing": {
+          "ages": "Any age; must sit up alone",
+          "price": "$55 for 2 hours; tentatively opens Dec 26",
+          "until": "2026-12-26"
+        }
+      }
     },
     "killington": {
       "name": "Killington",
@@ -660,7 +667,7 @@
         },
         {
           "label": "Lessons",
-          "text": "Ministars group lessons for ages 4 to 6, Youth Group Lessons for ages 7 to 15, and private lessons from age 3 (including 1-hour privates for ages 3 to 4). Kids' groups meet at the Ramshead Base Area; arrive 30 minutes early for tickets and rentals.",
+          "text": "Groups: Ministars for ages 4 to 6 and Youth Group Lessons for ages 7 to 15. Private lessons start at 3 (1-hour privates for 3- and 4-year-olds). Kids' groups meet at the Ramshead Base Area; arrive 30 minutes early for tickets and rentals.",
           "source": "first-timers"
         },
         {
@@ -703,9 +710,9 @@
       "backup": [
         "Snowmaking: Killington started making snow on Oct 17 with 165 snow guns on five trails, two weeks earlier than last year, it said.",
         {
-          "text": "Snow tubing: the tubing park is now set to open Mon, Dec 28, conditions permitting; a lack of natural snow pushed it back. After that it runs Fridays to Sundays plus some holiday dates. Book ahead: each 1-hour session has limited tickets.",
+          "text": "Snow tubing: the tubing park is now set to open Mon, Dec 28, conditions permitting; a lack of natural snow pushed it back. After that it runs Fridays to Sundays plus some holiday dates. Book ahead: each 1-hour session has limited tickets. Riders may have to walk back up until there's enough snow for the tubing lift.",
           "until": "2026-12-28",
-          "after": "Snow tubing: the tubing park was set to open Mon, Dec 28, conditions permitting (read Dec 19), so check that it's running. It runs Fridays to Sundays plus some holiday dates. Book ahead: each 1-hour session has limited tickets."
+          "after": "Snow tubing: the tubing park was set to open Mon, Dec 28, conditions permitting (read Dec 19), so check that it's running. It runs Fridays to Sundays plus some holiday dates. Book ahead: each 1-hour session has limited tickets. Riders may have to walk back up until there's enough snow for the tubing lift."
         },
         "Weather: lift tickets can be cancelled until 10 a.m. on the day, for a credit voucher."
       ],
@@ -758,7 +765,13 @@
         "first-visit",
         "tubing"
       ],
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-19",
+      "table_rows": {
+        "Tubing": {
+          "price": "$25 kid, $30 adult ($29 and $34 peak); set to open Dec 28, conditions permitting",
+          "until": "2026-12-28"
+        }
+      }
     },
     "jay-peak": {
       "name": "Jay Peak",
@@ -837,6 +850,12 @@
           "label": "Day ticket at the resort that day: adult / junior",
           "value": "$145 / $122 weekends; $125 / $103 midweek",
           "source": "tickets"
+        },
+        {
+          "label": "4-pack of transferable one-day tickets, bought by Dec 24",
+          "value": "$369 plus tax",
+          "source": "tickets",
+          "until": "2026-12-24"
         },
         {
           "label": "Kids' group lesson, full day, ages 4-13 (Sat-Sun)",
@@ -923,9 +942,11 @@
         "when": "Weekend day ticket bought online ahead (Fri–Sun), before 6% tax; the 5-and-under price is midweek",
         "other": "Midweek $105 adult, $83 kid, $50 age 5 and under; holidays $129 adult. The window costs more: $145 adult, $122 kid on a weekend.",
         "note": "The holiday price for ages 6–18 and the weekend and holiday prices for age 5 and under weren't in our Dec 19 read; check Jay Peak's ticket page.",
-        "short": "Adult and kid: weekend, bought online ahead, before 6% tax",
+        "short": "Weekend, online ahead, before 6% tax; holidays Dec 25–Jan 3: adult $129",
         "young_label": "5 and under, midweek",
-        "basis": "weekend"
+        "basis": "weekend",
+        "now": "4-pack of one-day tickets to share: $369 plus tax, if you buy by Dec 24. The lines we read list no excluded dates; check before you buy.",
+        "now_until": "2026-12-24"
       },
       "prices_read": "2026-12-19"
     },
@@ -983,7 +1004,7 @@
         },
         {
           "label": "Parking",
-          "text": "Free Monday to Thursday (non-holiday), after 2 p.m., or with 4 or more in the car. Mansfield Base lots charge on peak weekends and holidays from Dec 26; overflow lots have free shuttles.",
+          "text": "Free Monday to Thursday (non-holiday), or any day with 4 or more in the car. Mansfield Base lots charge on peak weekends and holidays from Dec 26; overflow lots have free shuttles.",
           "source": "getting-here-dec"
         }
       ],
@@ -1060,7 +1081,12 @@
         }
       },
       "cams_from_feed": true,
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-19",
+      "table_rows": {
+        "Childcare": {
+          "price": "$270 to $285 a day; Sunday half day $200"
+        }
+      }
     },
     "sugarbush": {
       "name": "Sugarbush",
@@ -1110,7 +1136,7 @@
       "plan": [
         {
           "label": "Two mountains",
-          "text": "Lincoln Peak and Mt. Ellen, about 4 miles apart. Mt. Ellen's opening was planned for Dec 18, weather permitting; Sugarbush's page hasn't confirmed it, so check today's conditions page.",
+          "text": "Lincoln Peak and Mt. Ellen, about 4 miles apart. Mt. Ellen's opening was planned for Dec 18, weather permitting (date read Nov 16); Sugarbush's page hasn't confirmed it, so check today's conditions page.",
           "source": "mt-ellen"
         },
         {
@@ -1153,7 +1179,7 @@
       "getting_there": [
         "Car: from New York and points south, take I-89 north to Exit 9 (Middlesex), then Route 100B; if it isn't too snowy, Exit 3 (Bethel) is an alternative.",
         "From Albany: I-87 north to Exit 20, per Sugarbush's directions page.",
-        "Between mountains: the free Mad Bus runs between Lincoln Peak and Mt. Ellen."
+        "Between mountains: the Valley Floor bus route runs to Lincoln Peak and Mt. Ellen; check the Transit app for times."
       ],
       "backup": [
         "Childcare: no refunds for weather while the resort is open; cancel more than 72 hours ahead for a refund, less a cancellation fee."
@@ -1683,7 +1709,7 @@
       "town": "Boise, Idaho",
       "observed_on": "2026-11-17",
       "drive": "It is 16 miles up Bogus Basin Road from Boise, about an hour from downtown, the resort says",
-      "subhead": "Webcams, opening weekend and kid facts: lessons from age 4, lesson prices, a weekend bus.",
+      "subhead": "Webcams and kid facts: lessons from age 4, lesson prices, a weekend bus.",
       "hero_slug": "bogus-basin",
       "hero_alt": "Bogus Basin's ski slopes lit up for night skiing, with snowy pine trees in the dark foreground",
       "hero_place": "Bogus Basin during night skiing in February 2019: an older photo, not today's conditions.",
@@ -1747,7 +1773,7 @@
           "source": "tubing"
         }
       ],
-      "price_heading": "Lesson, pass and bus prices",
+      "price_heading": "Lesson prices",
       "price_meta": "lesson prices",
       "prices": [
         {
@@ -2730,17 +2756,12 @@
           "source": "hours"
         }
       ],
-      "price_heading": "Lesson, nursery and camp prices",
-      "price_meta": "lesson, nursery and camp prices",
+      "price_heading": "Lesson, nursery and parking prices",
+      "price_meta": "lesson and nursery prices",
       "price_basis": "From Telluride's 2026-27 ski school page, regular season. The tables don't state a unit (we assume per child, per day; check live). Parking is from the travel page, rates for Nov 26, 2026 to Apr 4, 2027.",
       "prices": [
         {
           "label": "Otters lesson and lift ticket, ages 3 to 4",
-          "value": "$420 regular season",
-          "source": "first-timers"
-        },
-        {
-          "label": "Bears lesson and lift ticket, ages 5 to 6",
           "value": "$420 regular season",
           "source": "first-timers"
         },
@@ -2770,7 +2791,7 @@
       "getting_there": [
         "Car: Telluride's travel page gives Montrose airport (MTJ) as a 75-minute drive to Mountain Village, and also as about 65.5 miles and 1 hour 30 minutes. Telluride's own airport (TEX) is 15 minutes; Durango and Grand Junction about 2.5 hours.",
         "Shuttles: the travel page lists six airport shuttle companies; no fares posted.",
-        "Parking: Carhenge in town is free (no parking 2am to 7am), served by the free Galloping Goose bus. Mountain Village's Heritage Garage is free 4pm to 10pm (7 ft 6 in clearance). The Gondola Parking Garage's daytime rate isn't posted; Silverjack rates are in the price list."
+        "Parking: Carhenge in town is free (no parking 2am to 7am), served by the free Galloping Goose bus. Mountain Village's Heritage Garage is free 4pm to 10pm (7 ft 6 in clearance). Gondola Parking Garage and Silverjack rates are in the price list."
       ],
       "backup": [
         "Lift tickets: no refunds for unused tickets because of weather, Telluride's ski page says. No ski school weather policy posted.",
@@ -3455,11 +3476,6 @@
           "source": "tickets"
         },
         {
-          "label": "Kids on Snow, Dec 11-13",
-          "text": "Kids 12 and under ski free with an adult who has valid lift access; teens 13-18 pay a teen rate (see prices). Free kids' rentals at listed shops.",
-          "source": "kids-on-snow"
-        },
-        {
           "label": "Parking",
           "text": "First come, first served in Teton Village. The Stilson lot is free, with free shuttles to Teton Village; no overnight parking.",
           "source": "parking"
@@ -3499,7 +3515,7 @@
       "getting_heading": "Getting there from Jackson Hole Airport and town",
       "getting_there": [
         "Air: the resort says Teton Village is about 30 minutes from Jackson Hole Airport.",
-        "Bus: START links the Town of Jackson, the Stilson lot and Teton Village (fare in the prices above).",
+        "Bus: START links the Town of Jackson, the Stilson lot and Teton Village.",
         "Car: Teton Village parking is first come, first served. Stilson, 7 miles out, is free with free shuttles; the Ranch Lot is free for 4 or more in one car.",
         "Base: Pioneers and Rough Riders meet at the Kids Ranch; Explorers meet outside Solitude Station."
       ],
@@ -3942,7 +3958,7 @@
         "young_ages": "6 and under with an adult ticket",
         "when": "Peak day (weekends from opening day to Mar 29, and holiday periods), posted table price",
         "other": "Off-peak $129 adult; teens 13–18 $149 peak, $112 off-peak. Kids 6 and under are free with the purchase of an adult ticket. The off-peak price for ages 7–12 wasn't in our Dec 19 read.",
-        "short": "Peak day: weekends and holidays",
+        "short": "Peak day: weekends, and daily Dec 21 to Jan 1; 6 and under free with an adult ticket",
         "young_label": "6 and under",
         "basis": "peak day",
         "free_note": "with an adult ticket"
@@ -4266,7 +4282,7 @@
       "town": "North Lake Tahoe, California",
       "observed_on": "2026-11-17",
       "drive": "Reno is 37 miles, about 45 minutes, Northstar says",
-      "subhead": "Northstar's webcams and kid facts: opens Nov 20, lessons from age 3, no day childcare listed for visitors.",
+      "subhead": "Northstar's webcams and kid facts: lessons from age 3, no day childcare listed for visitors.",
       "hero_slug": "northstar-lift",
       "hero_alt": "View from a Northstar chairlift over a groomed snowy run lined with snow-covered pines",
       "hero_place": "Northstar from the Tahoe Zephyr Express in an earlier winter (photo date not stated): not today's conditions.",
@@ -4437,7 +4453,7 @@
           "read": "2026-12-19"
         }
       },
-      "meta_description": "Is Northstar open today? A link to its own webcams, our dated cam reads, opening day, kids' lesson ages and parking prices, from Northstar's own pages.",
+      "meta_description": "Is Northstar open today? A link to its own webcams, our dated cam reads, kids' lesson ages and parking prices, from Northstar's own pages.",
       "prices_read": "2026-12-19"
     },
     "stevens-pass": {
@@ -4755,7 +4771,7 @@
           "read": "2026-12-19"
         }
       },
-      "meta_description": "Is Wolf Creek open today? Our dated cam reads, the Wolf Creek Pass road closure, kids' lesson ages and adult and kid lift ticket prices, from its pages.",
+      "meta_description": "Is Wolf Creek open today? Our dated cam reads, kids' lesson ages and adult and kid lift ticket prices, from its pages.",
       "tickets": {
         "adult": "$96",
         "kid": "$47",
@@ -4763,9 +4779,9 @@
         "young": "$6",
         "young_ages": "5 and under",
         "when": "All-day ticket on a regular day, posted price",
-        "short": "Regular day, posted price",
+        "short": "Regular day; Dec 20–23 is peak: $110 adult, $57 kid",
         "young_label": "5 and under",
-        "now": "Peak dates (Dec 20-23 and 26-31 among them, read Nov 17): $110 adult, $57 kid.",
+        "now": "Peak price Dec 20 to 23, its snow report says: $110 adult, $57 kid. Dec 26 to 31 were also listed as peak when we read the calendar on Nov 17.",
         "basis": "regular day"
       },
       "prices_read": "2026-12-19",
@@ -4938,7 +4954,18 @@
         }
       },
       "meta_description": "Is Deer Valley open today? Our dated cam reads, the ski-only rule, childcare from 2 months and 2026-27 childcare and kids' lesson prices, from its pages.",
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-19",
+      "table_rows": {
+        "Lessons": {
+          "ages": "3, 4, 5–6, 7–12",
+          "price": "Ages 5–6: $450 to Dec 25, $470 Dec 26 to Jan 2 ($405 regular)",
+          "until": "2027-01-02"
+        },
+        "Childcare": {
+          "ages": "2 months–12 years",
+          "price": "$215 to $220 regular, $230 to $235 holiday"
+        }
+      }
     },
     "holiday-valley": {
       "name": "Holiday Valley",
