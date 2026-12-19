@@ -1,6 +1,41 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-acee1fe885",
+      "city": "Washington DC",
+      "title": "New Holocaust Museum exhibit details history of Auschwitz concentration camp",
+      "links": [
+        {
+          "outlet": "WTOP (DC)",
+          "url": "https://wtop.com/dc/2026/12/new-holocaust-museum-exhibit-details-history-of-auschwitz-concentration-camp/",
+          "published": "2026-12-18T23:33Z"
+        }
+      ],
+      "first_seen": "2026-12-19T01:04Z",
+      "signals": {
+        "fit": [
+          "city:Washington DC (local outlet)",
+          "topic:museum"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:jan. 7",
+          "place:holocaust museum"
+        ]
+      },
+      "matched_terms": [
+        "museum",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",

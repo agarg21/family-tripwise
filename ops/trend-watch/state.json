@@ -41,14 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "lb6ac91baf676": "2026-12-19T01:00Z",
-    "t71546562fc02": "2026-12-19T01:00Z",
-    "la6dcf0f7e434": "2026-12-19T01:00Z",
-    "t611ad4fe0d18": "2026-12-19T01:00Z",
-    "ldf17f2895cba": "2026-12-19T01:00Z",
-    "t835da0ef26bb": "2026-12-19T01:00Z",
-    "l8d837b7239f3": "2026-12-19T01:00Z",
-    "t6138c3208a05": "2026-12-19T01:00Z",
     "ldee92bf9dd7c": "2026-12-19T07:00Z",
     "t82ae506f62be": "2026-12-19T07:00Z",
     "l7887e75c3183": "2026-12-19T07:00Z",
@@ -570,9 +562,18 @@
     "lead8cb6f7d65": "2026-12-23T23:00Z",
     "t6b98cb668371": "2026-12-23T23:00Z",
     "l39aa7bcdc24f": "2026-12-23T23:00Z",
-    "t31bb1ad82906": "2026-12-23T23:00Z"
+    "t31bb1ad82906": "2026-12-23T23:00Z",
+    "lf6d90b76f687": "2026-12-24T01:00Z",
+    "t2c9caa4949a9": "2026-12-24T01:00Z",
+    "l7181b900fb51": "2026-12-24T01:00Z",
+    "t68086daa8448": "2026-12-24T01:00Z",
+    "lb371d37816dc": "2026-12-24T01:00Z",
+    "t356041d1cb20": "2026-12-24T01:00Z"
   },
   "recent": [
+    {"k":"b371d37816dc","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/dc/2026/12/new-holocaust-museum-exhibit-details-history-of-auschwitz-concentration-camp/","h":"New Holocaust Museum exhibit details history of Auschwitz concentration camp","p":"2026-12-18T23:33Z","fs":"2026-12-19T01:04Z","t":"2026-12-18T23:33Z","s":7,"g":{"fit":["city:Washington DC (local outlet)","topic:museum"],"novelty":["new","published<24h"],"actionable":["date:jan. 7","place:holocaust museum"]},"e":["holocaust museum"],"f":"t-acee1fe885","pr":"normal"},
+    {"k":"f6d90b76f687","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/san-diego-news/coast-guard-says-boat-disguised-with-christmas-lights-on-san-diego-bay-was-used-in-suspected-human-smuggling","h":"Coast Guard says boat disguised with Christmas lights on San Diego Bay was used in suspected human smuggling","p":"2026-12-18T23:08Z","fs":"2026-12-19T01:04Z","t":"2026-12-18T23:08Z","s":4,"g":{"fit":["city:San Diego","topic:christmas lights,lights,santa"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"7181b900fb51","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/volusia-county-announces-holiday-service-changes-office-closures/537M5CIFGRAZLANPMQAXSAENGA/","h":"Volusia County announces holiday service changes and office closures","p":"2026-12-18T23:04Z","fs":"2026-12-19T01:04Z","t":"2026-12-18T23:04Z","s":5,"g":{"fit":["city:Orlando (local outlet)","topic:holiday,christmas"],"novelty":["announces","new","published<24h"],"actionable":[]}},
     {"k":"ead8cb6f7d65","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/orlando-museum-art-expands-collection-with-three-new-artworks/TJZXIHZB3VD47KGDXQHTAWODXU/","h":"Orlando Museum of Art expands collection with three new artworks","p":"2026-12-18T22:44Z","fs":"2026-12-18T23:04Z","t":"2026-12-18T22:44Z","s":7,"g":{"fit":["city:Orlando","topic:museum"],"novelty":["new","published<24h"],"actionable":["place:orlando museum"]},"e":["orlando museum"],"f":"t-973e757201","pr":"normal"},
     {"k":"5b5f6cbcf47e","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/last-minute-chicago-holiday-shopping-at-local-boutiques/","h":"Last-minute Chicago holiday shopping at local boutiques","p":"2026-12-18T22:30Z","fs":"2026-12-18T23:04Z","t":"2026-12-18T22:30Z","s":6,"g":{"fit":["city:Chicago","topic:holiday"],"novelty":["first","published<24h"],"actionable":[]}},
     {"k":"b58763ace1a4","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/downtown-winter-garden-hallmark-town/74747193","h":"Downtown Winter Garden named an official Hallmark Christmas town","p":"2026-12-18T22:29Z","fs":"2026-12-18T23:04Z","t":"2026-12-18T22:29Z","s":6,"g":{"fit":["city:Orlando (local outlet)","topic:christmas"],"novelty":["this year","published<24h"],"actionable":["place:downtown winter garden"]},"e":["downtown winter garden","garden"]},
@@ -589,9 +590,6 @@
     {"k":"d3e98416929e","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/transportation/2026/12/18/ohare-midway-holiday-air-travel","h":"O'Hare expecting busiest Christmas period ever, despite FAA flight caps","p":"2026-12-18T18:39Z","fs":"2026-12-18T19:04Z","t":"2026-12-18T18:39Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"1cf807009930","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/18/central-florida-theatre-opens-26-27-broadway-season-with-a-christmas-carol/","h":"Central Florida theatre opens 26-27 Broadway season with 'A Christmas Carol'","p":"2026-12-18T18:31Z","fs":"2026-12-18T19:04Z","t":"2026-12-18T18:31Z","s":8,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["opens","2026","published<24h"],"actionable":["date:dec. 21","place:king center"]},"e":["king center"],"f":"t-a9e4bb051c","pr":"normal"},
     {"k":"761a9caadb39","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/arts-entertainment/a-new-years-eve-ball-spent-much-of-the-year-in-ohio-its-back-in-nyc-ready-to-shine","h":"A New Year's Eve ball spent much of the year in Ohio. It's back in NYC, ready to shine.","p":"2026-12-18T18:29Z","fs":"2026-12-18T19:04Z","t":"2026-12-18T18:29Z","s":8,"g":{"fit":["city:New York City","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve","place:times square"]},"e":["times square"],"f":"t-de5402b795","pr":"normal"},
-    {"k":"e73a82e8ae7e","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/she-is-a-child-not-a-criminal-waukegan-girl-faces-potential-deportation-despite-having-no-family-in-mexico/","h":"'She is a child, not a criminal': Waukegan girl faces potential deportation despite having no family in Mexico","p":"2026-12-18T18:28Z","fs":"2026-12-18T19:04Z","t":"2026-12-18T18:28Z","s":3,"g":{"fit":["city:Chicago (local outlet)","family:child"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"c40b917e8f9c","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/18/flooded-deland-neighborhood-braces-for-a-soggy-christmas/","h":"Flooded DeLand neighborhood braces for a soggy Christmas","p":"2026-12-18T18:16Z","fs":"2026-12-18T19:04Z","t":"2026-12-18T18:16Z","s":4,"g":{"fit":["city:Orlando (local outlet)","topic:christmas,holidays"],"novelty":["published<24h"],"actionable":["place:hontoon island"]},"e":["hontoon island"]},
-    {"k":"9b452a7133c1","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/winter-weather-on-deck-for-the-weekend-before-christmas-warmup/","h":"Winter weather on deck for the weekend before Christmas warmup","p":"2026-12-18T18:15Z","fs":"2026-12-18T19:04Z","t":"2026-12-18T18:15Z","s":6,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["new","published<24h"],"actionable":[]}},
-    {"k":"defcffeaef11","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/18/suspect-in-tiger-bay-state-forest-bonfire-beating-faces-child-sex-material-charges/","h":"Suspect in Tiger Bay State Forest bonfire beating faces child sex material charges","p":"2026-12-18T18:00Z","fs":"2026-12-18T19:04Z","t":"2026-12-18T18:00Z","s":5,"g":{"fit":["city:Orlando (local outlet)","family:child"],"novelty":["new","published<24h"],"actionable":[]}}
+    {"k":"e73a82e8ae7e","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/she-is-a-child-not-a-criminal-waukegan-girl-faces-potential-deportation-despite-having-no-family-in-mexico/","h":"'She is a child, not a criminal': Waukegan girl faces potential deportation despite having no family in Mexico","p":"2026-12-18T18:28Z","fs":"2026-12-18T19:04Z","t":"2026-12-18T18:28Z","s":3,"g":{"fit":["city:Chicago (local outlet)","family:child"],"novelty":["published<24h"],"actionable":[]}}
   ]
 }
