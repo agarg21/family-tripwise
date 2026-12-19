@@ -156,7 +156,7 @@
   const read = r.status_read ?? r.observed_on;
   // A hand count read before the posted opening says nothing once that day has come (Windham 12-18: "No lifts open
   // when we checked Dec 18" would have led after a Dec 19 opening); the season-opening line shows instead.
-  if (r.opening && read < r.opening.date && today >= r.opening.date) return null;
+  if (r.opening && read < r.opening.date && today >= r.opening.date && (typeof r.status_lifts_open === "number" || r.status_not_open)) return null;
   if (!r.status_note || (Date.parse(`${today}T00:00:00Z`) - Date.parse(`${read}T00:00:00Z`)) / 864e5 > 7) return null;
   // The chip carries its own date, so a week-old count never reads as today's (integrity review 11-16).
   const n = r.status_lifts_open;
