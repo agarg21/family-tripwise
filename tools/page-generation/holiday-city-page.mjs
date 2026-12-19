@@ -556,10 +556,10 @@ const withCosts = (text, city, today) => String(text ?? "").replace(COST_TOKEN, 
 });
 // {meal:Sinigual} or {meal:Sinigual+card-id}: a Christmas dinner place's total with tax and tip, plus any card's ticket price, so a
 // day plan's total cannot drift from the dinner table (New York 12-19).
-const MEAL_TOKEN = /\{meal:([A-Za-z0-9 ]+)((?:\+[a-z0-9-]+)*)\}/g;
+const MEAL_TOKEN = /\{meal:([A-Za-z0-9 ]+)((?:\+[a-z0-9-]+)*)(?:@(\d{4}-\d{2}-\d{2}))?\}/g;
 const dinnerNamed = (city, name) => city.christmas_dinner?.items.find((it) => it.name.startsWith(name));
-const withMeals = (text, city, today) => text.replace(MEAL_TOKEN, (_, name, ids) => {
-  const list = ids.split("+").filter(Boolean).map((id) => stepped(city.events.find((ev) => ev.id === id), today));
+const withMeals = (text, city, today) => text.replace(MEAL_TOKEN, (_, name, ids, on) => {
+  const list = ids.split("+").filter(Boolean).map((id) => stepped(city.events.find((ev) => ev.id === id), on ?? today)); // @date as in COST_TOKEN
   if (!dinnerOn(city, today) || !list.every((ev) => paidCard(ev, today))) return "check live for prices";
   const meal = dinnerAllIn(city.christmas_dinner, dinnerNamed(city, name));
   return `${range({ cost_low: meal + sumOf(list, "cost_low"), cost_high: meal + sumOf(list, "cost_high"), cost_from: list.some((ev) => ev.cost_from) }).replace("From", "from")} for 4`.replaceAll(" ", "\u00a0");

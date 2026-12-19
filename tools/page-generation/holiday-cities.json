@@ -5839,6 +5839,147 @@
           "until": "2026-12-20"
         },
         {
+          "label": "Dec 24 and 25",
+          "in_days": true,
+          "two_days": true,
+          "ids": [],
+          "until": "2026-12-24",
+          "why": "you'll need a car or rides. Both days, {cost:river-boat+zoo-lights@2026-12-25} in tickets, or {meal:Dean+river-boat+zoo-lights@2026-12-25} with a Christmas Day brunch. Parking and other meals are extra. Our estimate for 2 adults and kids 4 and 8. Checked Dec 5 to 19.",
+          "lines": [
+            {
+              "label": "Thu, Dec 24",
+              "steps": [
+                {
+                  "at": "10 a.m.",
+                  "text": "free {link:missions-break|ranger walk at Mission San José}, about 45 minutes and 5 miles south of downtown. Kids can earn a free Junior Ranger badge. Check that morning that it's on."
+                },
+                {
+                  "at": "About noon",
+                  "text": "lunch and a rest."
+                },
+                {
+                  "at": "3 p.m.",
+                  "text": "{url:https://www.thealamo.org/faqs|the Alamo}, open to 5:30 p.m. The church is free; reserve online."
+                },
+                {
+                  "at": "6 p.m.",
+                  "text": "{link:river-boat|a River Walk boat ride} under the lights, 35 minutes, {cost:river-boat} at a reseller's price. One local guide lists boats to 10 p.m. that night, so confirm. The city says its garages are free from 5 p.m. on Thursdays."
+                }
+              ]
+            },
+            {
+              "label": "Fri, Dec 25",
+              "steps": [
+                {
+                  "at": "11 a.m.",
+                  "text": "our brunch pick, Dean's buffet at 431 S. Alamo St., {meal:Dean} with tax and tip. Book ahead and ask the child age limit: 210‑759‑7441. Valet parking is $20 plus tax."
+                },
+                {
+                  "at": "About 2 p.m.",
+                  "text": "{link:zoo-lights|the zoo}, about 4 miles north, {cost:zoo-lights@2026-12-25}. Open 11 a.m. to 9 p.m. Buy online first: it's billed as a locals day, though no residency rule is listed. If you can't get that price, regular days are {cost:zoo-lights@2026-12-26}. The garage is free."
+                },
+                {
+                  "at": "About 5:40 p.m.",
+                  "text": "sunset, when the zoo's holiday lights come on. They're on the same ticket."
+                }
+              ]
+            },
+            {
+              "label": "Cold or wet?",
+              "steps": [
+                {
+                  "at": "Thursday",
+                  "text": "swap the walk for {url:https://www.visitsealife.com/san-antonio/tickets-passes/|SEA LIFE aquarium} downtown, from $19 each. One local guide lists 10 a.m. to 4 p.m. that day. Boats stop in bad weather."
+                },
+                {
+                  "at": "Friday",
+                  "text": "swap the zoo for {link:tower-christmas|the Tower of the Americas}, views and a 4D ride, noon to 10 p.m., {cost:tower-christmas} plus tax."
+                }
+              ]
+            },
+            {
+              "label": "Want both days free?",
+              "steps": [
+                {
+                  "at": "Thursday",
+                  "text": "keep the walk and the Alamo, then see {link:river-lights|the River Walk lights} on foot."
+                },
+                {
+                  "at": "Friday",
+                  "text": "{url:https://hemisfair.org/visit/|Hemisfair's playground} downtown, then the River Walk lights again. The park lists 5 a.m. to midnight daily (read Nov 15) but doesn't name Christmas."
+                }
+              ]
+            },
+            {
+              "label": "No car?",
+              "text": "stay downtown on Thursday: the {link:tower-christmas|Tower}, the Alamo and the boat. Book a ride to the zoo on Friday; we found no Christmas bus schedule for this year."
+            },
+            {
+              "label": "Cheaper meal",
+              "text": "Rainforest Cafe downtown, {meal:Rainforest} with tax and tip. It's a set holiday dinner, booking required. No hours are posted, so call: 210‑277‑6300."
+            },
+            {
+              "label": "Rather skate?",
+              "text": "{link:pearl-ice-rink|Pearl's outdoor rink}, {cost:pearl-ice-rink} plus tax, skates included. Thursday 11 a.m. to 7 p.m., Friday 11 a.m. to 4 p.m. Ask first if skates fit a 4-year-old."
+            },
+            {
+              "label": "Thursday extras",
+              "text": "it's the last day of {link:magik-grinch|the Grinch musical}, {cost:magik-grinch} plus fees; look for a showtime. San Fernando Cathedral has an English Mass at 6 p.m., {url:https://nbtxnews.com/christmas-eve-in-san-antonio-2026-events-fun-more/|one local guide says}."
+            },
+            {
+              "label": "Staying to Dec 30?",
+              "text": "our Dec 26 to 30 plan repeats the zoo on Saturday, the walk on Tuesday and the boat on Wednesday. Go to {link:doseum-break|The DoSeum} on Saturday, the Witte on Tuesday and {link:illuminate|Illuminate} on Wednesday instead."
+            }
+          ]
+        },
+        {
+          "label": "Christmas Day",
+          "in_days": true,
+          "ids": [],
+          "from": "2026-12-25",
+          "until": "2026-12-25",
+          "why": "you'll need a car or rides. {cost:zoo-lights} in tickets, or {meal:Dean+zoo-lights} with brunch. Parking and other meals are extra. Our estimate for 2 adults and kids 4 and 8. Checked Dec 5 to 19.",
+          "lines": [
+            {
+              "label": "Today, in order",
+              "steps": [
+                {
+                  "at": "11 a.m.",
+                  "text": "our brunch pick, Dean's buffet at 431 S. Alamo St., {meal:Dean} with tax and tip. Book ahead and ask the child age limit: 210‑759‑7441. Valet parking is $20 plus tax."
+                },
+                {
+                  "at": "About 2 p.m.",
+                  "text": "{link:zoo-lights|the zoo}, about 4 miles north, {cost:zoo-lights@2026-12-25}. Open 11 a.m. to 9 p.m. Buy online first: it's billed as a locals day, though no residency rule is listed. If you can't get that price, regular days are {cost:zoo-lights@2026-12-26}. The garage is free."
+                },
+                {
+                  "at": "About 5:40 p.m.",
+                  "text": "sunset, when the zoo's holiday lights come on. They're on the same ticket."
+                }
+              ]
+            },
+            {
+              "label": "Cold or wet?",
+              "text": "swap the zoo for {link:tower-christmas|the Tower of the Americas}, views and a 4D ride, noon to 10 p.m., {cost:tower-christmas} plus tax."
+            },
+            {
+              "label": "Want it free?",
+              "text": "{url:https://hemisfair.org/visit/|Hemisfair's playground} downtown, then {link:river-lights|the River Walk lights} after dark. The park lists 5 a.m. to midnight daily (read Nov 15) but doesn't name Christmas."
+            },
+            {
+              "label": "Rather be on the river?",
+              "text": "{link:river-boat|boats} run noon to 10 p.m., {cost:river-boat} at a reseller's price, weather permitting."
+            },
+            {
+              "label": "Cheaper meal",
+              "text": "Rainforest Cafe downtown, {meal:Rainforest} with tax and tip. It's a set holiday dinner, booking required. No hours are posted, so call: 210‑277‑6300."
+            },
+            {
+              "label": "Rather skate?",
+              "text": "{link:pearl-ice-rink|Pearl's outdoor rink}, 11 a.m. to 4 p.m., {cost:pearl-ice-rink} plus tax, skates included. Ask first if skates fit a 4-year-old."
+            }
+          ]
+        },
+        {
           "label": "Dec 26 to 30",
           "ids": [],
           "why": [
@@ -6051,10 +6192,9 @@
         "until": "2026-12-25",
         "by_day": true,
         "eve_unknown": true,
-        "by_day_note": "The Alamo is closed Christmas Day. The Light Park's hours don't name either holiday, and The Rock's don't name Christmas Day, so confirm.",
+        "by_day_note": "The Alamo and the Missions are closed Christmas Day. The Light Park's hours don't name either holiday, so confirm.",
         "unread_label": "We couldn't confirm holiday hours, so check each calendar",
         "unknown_short": {
-          "six-flags": "Holiday in the Park (Six Flags Fiesta Texas)",
           "jw-ice": "ice! (JW Marriott Hill Country)"
         },
         "skip": [
@@ -6067,7 +6207,8 @@
             "read": "2026-11-09",
             "dec24": "Santa photos until 5 p.m.; evening hours not posted",
             "dec25": "open",
-            "dec25_note": "11 a.m. to 9 p.m., lights from sundown; billed as a locals day, buy online"
+            "dec25_note": "11 a.m. to 9 p.m., lights from sundown; billed as a locals day, buy online",
+            "dec25_pick": true
           },
           {
             "id": "pearl-ice-rink",
@@ -6082,35 +6223,51 @@
             "dec24": "dusk to dawn",
             "dec25": "open",
             "dec25_note": "dusk to dawn",
-            "read": "2026-12-15"
+            "read": "2026-12-15",
+            "dec24_pick": true
           },
           {
             "id": "light-park",
             "short": "The Light Park (by car)",
-            "dec24": "5:30 to 11 p.m.; check price",
+            "dec24": "5:30 to 11 p.m.",
             "dec25": "open",
-            "dec25_note": "5:30 to 11 p.m.; check price"
+            "dec25_note": "5:30 to 11 p.m."
           },
           {
             "id": "rock-holidays",
             "short": "Rink at The Rock",
-            "dec24": "11 a.m. to 7 p.m.; free film at 5 p.m. (skating extra)",
+            "dec24": "11 a.m. to 7 p.m.; free film at 5 p.m. Skating extra",
             "dec25": "open",
-            "dec25_note": "11 a.m. to 10 p.m. (skating extra)"
+            "dec25_note": "daily hours are 11 a.m. to 10 p.m., but a local guide lists it closed; call first",
+            "read": "2026-12-19"
           },
           {
             "id": "river-boat",
             "short": "River Walk boat ride",
             "dec25": "open",
             "dec25_note": "noon to 10 p.m.",
-            "dec24": "hours not posted; usually 10 a.m. to 10 p.m."
+            "dec24": "10 a.m. to 10 p.m., per a local guide",
+            "read": "2026-12-19"
+          },
+          {
+            "id": "tower-christmas",
+            "short": "Tower of the Americas (views, 4D ride)",
+            "dec24": "noon to 10 p.m.",
+            "dec25": "open",
+            "dec25_note": "noon to 10 p.m."
+          },
+          {
+            "id": "missions-break",
+            "short": "Ranger walk at Mission San José",
+            "dec24": "10 and 11 a.m., weather permitting",
+            "dec25": "closed"
           },
           {
             "id": "seaworld",
             "short": "SeaWorld San Antonio",
-            "dec24": "open; hours not posted, check price",
+            "dec24": "open; hours not posted",
             "dec25": "open",
-            "dec25_note": "open; hours not posted, check price",
+            "dec25_note": "open; hours not posted",
             "read": "2026-12-15"
           },
           {
@@ -6131,8 +6288,20 @@
             "short": "Bass Pro Santa",
             "dec24": "last day, hours not listed",
             "read": "2026-12-15"
+          },
+          {
+            "id": "six-flags",
+            "short": "Six Flags Fiesta Texas",
+            "read": "2026-12-19",
+            "dec24": "closed",
+            "dec24_note": "per two local guides",
+            "dec25": "closed",
+            "dec25_note": "per a local guide"
           }
-        ]
+        ],
+        "hours_source": "From the organizers' pages unless noted",
+        "cost_groups": true,
+        "show_check": true
       },
       "also": {
         "observed_on": "2026-11-04",
@@ -6203,7 +6372,7 @@
           "place": "River Walk, downtown",
           "dates": [
             {
-              "text": "Daily, usually 10 a.m. to 10 p.m. Christmas Day: noon to 10 p.m.",
+              "text": "Daily, usually 10 a.m. to 10 p.m. Christmas Eve: the same hours, per a local guide. Christmas Day: noon to 10 p.m.",
               "until": "2026-12-25"
             },
             {
@@ -6215,21 +6384,21 @@
           "start_on": "2026-11-27",
           "end_on": "2027-01-03",
           "table_when": "Daily, usually 10 a.m. to 10 p.m.",
-          "cost_low": 65,
-          "cost_high": 65,
+          "cost_low": 77,
+          "cost_high": 77,
           "table_cost_note": "a ticket reseller's price",
-          "cost_basis": "a reseller's price with tax and fees: $22.19 adult, $10.28 child",
-          "cost_priced": "Trusted Tours, a ticket reseller, lists $22.19 adult and $10.28 child, taxes and fees included.",
+          "cost_basis": "a reseller's price with tax and fees: $22.19 from age 6, $10.28 ages 1 to 5",
+          "cost_priced": "Trusted Tours, a ticket reseller, lists $22.19 adult and $10.28 child, taxes and fees included. Three ticket guides say the child price covers ages 1 to 5 only, so an 8-year-old pays $22.19.",
           "kids": [
             "A narrated 35-minute boat ride; go after dark to see the holiday lights",
             {
-              "text": "Open Christmas Day; no Christmas Eve hours are posted",
+              "text": "Open Christmas Day; one local guide lists regular hours for Christmas Eve, so confirm",
               "until": "2026-12-25"
             }
           ],
           "extra": "Parking; we saw no price.",
           "extra_stale": "Parking; we saw no price.",
-          "cost_note": "Go Rio's own pages list no prices, and the reseller doesn't give the child ages. Compare at checkout.",
+          "cost_note": "Go Rio's own pages list no prices, so compare at checkout.",
           "watch": "It runs weather permitting. The pages we read don't mention strollers, so ask before you queue: 210-227-4746.",
           "observed_on": "2026-12-14",
           "price_observed_on": "2026-12-15",
@@ -6245,6 +6414,65 @@
             {
               "label": "Trusted Tours reseller price (read Dec 15)",
               "url": "https://store.trustedtours.com/go-rio-san-antonio-river-cruise"
+            },
+            {
+              "label": "Best of Texas Guides, ages and prices (read Dec 19)",
+              "url": "https://bestoftexasguides.com/guides/san-antonio-riverwalk-boat-tours"
+            },
+            {
+              "label": "Incredible Texas, ages and prices (read Dec 19)",
+              "url": "https://incredibletexas.com/go-rio-cruises-san-antonio-tx/"
+            },
+            {
+              "label": "FunEx discount tickets, age bands (read Dec 19)",
+              "url": "https://www.funex.com/tickets/grsa-tx/go-rio-san-antonio-river-cruise"
+            },
+            {
+              "label": "NBTX News, Christmas Eve hours (read Dec 19)",
+              "url": "https://nbtxnews.com/christmas-eve-in-san-antonio-2026-events-fun-more/",
+              "until": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "tower-christmas",
+          "name": "Tower of the Americas",
+          "place": "739 E. Durango Blvd., downtown (indoors)",
+          "dates": [
+            {
+              "text": "Christmas Eve and Christmas Day: noon to 10 p.m.",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "Christmas Day: noon to 10 p.m.",
+              "from": "2026-12-25",
+              "until": "2026-12-25"
+            }
+          ],
+          "start_on": "2026-12-24",
+          "end_on": "2026-12-25",
+          "table_when": "Dec 24 and 25, noon to 10 p.m.",
+          "cost_low": 69,
+          "cost_high": 69,
+          "cost_basis": "$19.50 adult, $15 ages 4 to 12, plus tax",
+          "table_cost_note": "plus tax",
+          "cost_priced": "$19.50 adult, $16 senior, $15 ages 4 to 12; 3 and under free. Tax is extra.",
+          "cost_note": "One ticket covers the observation deck and the 4D theater.",
+          "kids": [
+            "City views from the observation deck, and a 4D theater ride",
+            "Open both holidays, per its own page, so it works as a wet-day swap"
+          ],
+          "extra": "Parking on site; the rate isn't posted.",
+          "watch": "It isn't a holiday event. The pages we read give no stroller notes or height rules for the 4D ride, so ask at the desk.",
+          "observed_on": "2026-12-19",
+          "sources": [
+            {
+              "label": "Tower of the Americas, holiday hours and prices",
+              "url": "https://www.toweroftheamericas.com/location/tower-of-the-americas/"
+            },
+            {
+              "label": "Tower FAQ",
+              "url": "https://www.toweroftheamericas.com/faq/"
             }
           ]
         },
@@ -6711,10 +6939,40 @@
           "name": "Ranger walks at Mission San José",
           "place": "San Antonio Missions, 6701 San Jose Dr., South Side (mostly outdoors)",
           "table_place": "San Antonio Missions, South Side",
-          "dates": "Daily at 10 and 11 a.m., weather permitting; the park is open 9 a.m. to 5 p.m. and closed New Year's Day",
-          "table_when": "Daily, Dec 26 to 31",
-          "answer_when": "daily, Dec 26 to 31",
-          "start_on": "2026-12-26",
+          "dates": [
+            {
+              "text": "Daily at 10 and 11 a.m., weather permitting; the park is open 9 a.m. to 5 p.m. and closed Christmas Day and New Year's Day",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Daily at 10 and 11 a.m., weather permitting; the park is open 9 a.m. to 5 p.m. and closed New Year's Day",
+              "from": "2026-12-26",
+              "until": "2026-12-31"
+            }
+          ],
+          "table_when": [
+            {
+              "text": "Daily, Dec 24 to 31; closed Dec 25",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Daily, Dec 26 to 31",
+              "from": "2026-12-26",
+              "until": "2026-12-31"
+            }
+          ],
+          "answer_when": [
+            {
+              "text": "daily, Dec 24 to 31, not Dec 25",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "daily, Dec 26 to 31",
+              "from": "2026-12-26",
+              "until": "2026-12-31"
+            }
+          ],
+          "start_on": "2026-12-24",
           "end_on": "2026-12-31",
           "free": true,
           "cost_note": "The National Park Service says all park programs are free.",
@@ -6737,6 +6995,11 @@
             {
               "label": "Park hours (read Dec 17)",
               "url": "https://www.nps.gov/saan/planyourvisit/hours.htm"
+            },
+            {
+              "label": "NBTX News, Christmas Eve hours (read Dec 19)",
+              "url": "https://nbtxnews.com/christmas-eve-in-san-antonio-2026-events-fun-more/",
+              "until": "2026-12-24"
             }
           ]
         },
@@ -6791,7 +7054,7 @@
               "until": "2027-01-03"
             },
             {
-              "text": "It closes at 7 p.m. Christmas Eve; the page doesn't name Christmas Day, so confirm.",
+              "text": "It closes at 7 p.m. Christmas Eve. Its page doesn't name Christmas Day, and one local guide lists it as closed, so call first.",
               "until": "2026-12-25"
             },
             {
@@ -6805,6 +7068,11 @@
             {
               "label": "The Rock at La Cantera",
               "url": "https://therockatlacantera.com/holidays-at-the-rock/"
+            },
+            {
+              "label": "San Antonio Things To Do, closed Christmas Day (read Dec 19)",
+              "url": "https://www.sanantoniothingstodo.com/things-to-do-winter-break-san-antonio/",
+              "until": "2026-12-25"
             }
           ]
         },
@@ -7271,7 +7539,7 @@
           "cost_note": "Included with a park ticket on select dates; 2027 Silver, Gold and Prestige passes include it. Grandparents 65 and over get in free with ID if they first visit by Jan 4, 2027.",
           "watch": [
             {
-              "text": "We couldn't load the park's hours calendar, so check Christmas Eve and Day above all.",
+              "text": "Two local guides list it as closed on Christmas Eve, and one of them on Christmas Day too. We couldn't load the park's own calendar, so check there.",
               "until": "2026-12-25"
             },
             "Check the park calendar for your date. The ticket page shows no child or toddler price, so we count 4 tickets; check the age rule when you buy. Santa photo packages, food and some holiday experiences cost extra."
@@ -7290,6 +7558,16 @@
               "label": "New Year's Eve fireworks (read Dec 16)",
               "url": "https://www.sixflags.com/fiestatexas/events/new-years-fireworks-celebration",
               "until": "2026-12-31"
+            },
+            {
+              "label": "NBTX News, closed Christmas Eve (read Dec 19)",
+              "url": "https://nbtxnews.com/christmas-eve-in-san-antonio-2026-events-fun-more/",
+              "until": "2026-12-24"
+            },
+            {
+              "label": "San Antonio Things To Do, closed both days (read Dec 19)",
+              "url": "https://www.sanantoniothingstodo.com/things-to-do-winter-break-san-antonio/",
+              "until": "2026-12-25"
             }
           ]
         },
@@ -7824,11 +8102,6 @@
           {
             "label": "Book this week",
             "text": "we haven't checked for open tables. Valet parking at Dean's is $20 plus tax. Drinks are extra."
-          },
-          {
-            "label": "A full Christmas Day",
-            "text": "brunch at Dean's, the zoo (11 a.m. to 9 p.m., ≈ $32 for 4), then the free River Walk lights. ≈ $217 for 4, our estimate with tax and tip on the meal, before parking. The zoo bills its $8 price as a locals day but names no residency rule, so buy online first.",
-            "more": true
           }
         ],
         "sources": [
@@ -7895,9 +8168,15 @@
         ],
         "tax_rate": 0.0825,
         "tip_rate": 0.2,
-        "more_label": "A full Christmas Day plan with costs",
         "sources_note": "from the restaurants' own and booking pages and three news and parent guides",
         "lead_all_in": true
+      },
+      "plan_bullet": {
+        "label": "Here Dec 24 and 25?",
+        "href": "#dec-24-and-25",
+        "link": "Our day-by-day plan",
+        "text": "≈ $109 for 4 in tickets, meals extra; a free version too",
+        "until": "2026-12-24"
       }
     },
     "washington-dc": {
