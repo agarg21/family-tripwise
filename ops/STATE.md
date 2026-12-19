@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-18 transactions=23
-run: {id: 2026-12-19T04:04Z, started_at: 2026-12-19T04:04Z}
-last_public_release: 7c78b40c 12-18 DC, Boston, San Diego and Orlando Christmas pages: Dec 26 to 30 plan as its own block, one line per day; before: 3f1d0fe2 DC plan and 7 outings
+today: 2026-12-18 transactions=24
+run: none
+last_public_release: 39c1a1bc 12-18 Windham opens Dec 19 (its snow report); ski tile text 16 px on all resort pages; before: 7c78b40c Dec 26 to 30 plan blocks
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 139 in 12-18 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-19 03Z run (Dec 18 ET) G16 (live 7c78b40c): fixed the nested-plan layout P2: DC, Boston, San Diego and Orlando show Dec 26 to 30 as a full-width block, one line per day, bold prices, linked from the answer box. Orlando rewritten (≈ $338 for 4, three free days; the old ≈ $462 total mixed in a rainy-day backup). No facts re-read. Integrity PASS_WITH_P3 (c3), persona 3.67 to 3.83, design 4.0 to 4.14. NEXT, FIRST: Windham from Dec 19 00:00 ET, fix before midnight ET or deploys fail from Dec 20; then Grand Geneva, Mountain Creek, RC terms; resort-facts artifact Dec 19; from Dec 21 the plan link (QUEUE G16).
+- 12-19 04Z run (Dec 18 ET) G19 (live 39c1a1bc): Windham's snow report (updated Dec 18, 11:02 p.m.) says it opens Dec 19, 8 to 4, with beginner terrain; the page now says so. A lift count read before opening day no longer leads after it. Dec 19, 20 and 25 rehearsed clean (no Dec 20 deploy block). Integrity PASS_WITH_P3, persona 3.58, design 4.0. NEXT: resort-facts artifact Dec 19; Grand Geneva and Windham tubing from Dec 20 (weekly limit); RC terms Dec 19; /this-week/ + G05 for Dec 19; from Dec 21 the plan link (QUEUE G16).
+- 12-19 03Z run (Dec 18 ET) G16 (live 7c78b40c): fixed the nested-plan layout P2: DC, Boston, San Diego and Orlando show Dec 26 to 30 as a full-width block, one line per day, bold prices, linked from the answer box. Orlando rewritten (≈ $338 for 4, three free days; the old ≈ $462 total mixed in a rainy-day backup). No facts re-read. Integrity PASS_WITH_P3 (c3), persona 3.67 to 3.83, design 4.0 to 4.14.
 - 12-19 02Z run (Dec 18 ET) G16 (live 3f1d0fe2): the DC Christmas page has one plan per day for Dec 26 to 30 (≈ $82 for 4) and 7 new outings: Garden of Lights (≈ $42 to $51), National Gallery art tables, Library of Congress family day, Temple lights, Light Yards, puppet Nutcracker (≈ $72), Grinch musical (from ≈ $64). Integrity PASS_WITH_P3 (c2), persona 4.17, design 3.86.
-- 12-19 01Z run (Dec 18 ET) G16 (live 9113c582): Boston Christmas page has a day-by-day Dec 26 to 30 plan (≈ $66 for 4) and 6 new outings: Winterlights (kids free Dec 28 to Jan 2, ≈ $50 not ≈ $94), $4 Greenway Ferris wheel, free Quincy rink, Disney On Ice, Old Sturbridge, Aquarium penguin week. Integrity PASS_WITH_P3 (c2), persona 3.75, design 3.86.
