@@ -108,6 +108,12 @@
               "label": "One big outing",
               "text": "{link:legoland-bricktacular|LEGOLAND} lists 10 a.m. to 7 p.m. both days, {cost:legoland-bricktacular} online, with snow at the LEGO tree at 5 p.m. Its schedule doesn't name the holiday, so confirm."
             }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:jungle-bells} in tickets",
+              "until": "2026-12-24"
+            }
           ]
         },
         {
@@ -150,6 +156,12 @@
             {
               "label": "One big outing",
               "text": "{link:legoland-bricktacular|LEGOLAND} lists 10 a.m. to 7 p.m. today, {cost:legoland-bricktacular} online, with snow at the LEGO tree at 5 p.m. Its schedule doesn't name the holiday, so confirm."
+            }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:jungle-bells} in tickets",
+              "until": "2026-12-25"
             }
           ]
         },
@@ -252,6 +264,27 @@
             {
               "label": "Rainy day",
               "text": "{link:old-globe-grinch|the Grinch musical}, from ≈ $156 for 4, ages 3 and up; check showtimes first. Or {link:ice-gaylord-pacific|ice! with Charlie Brown}: 20 to 40 minutes inside, ≈ $181 to $221 for 4 with parking, before tax, unofficial price."
+            }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:swiss-winter-village+jungle-bells@2026-12-26} in tickets, three days free",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "{cost:jungle-bells} in tickets, all for Tuesday's zoo",
+              "from": "2026-12-27",
+              "until": "2026-12-28"
+            },
+            {
+              "text": "{cost:jungle-bells} in tickets, all for today's zoo",
+              "from": "2026-12-29",
+              "until": "2026-12-29"
+            },
+            {
+              "text": "free today",
+              "from": "2026-12-30",
+              "until": "2026-12-30"
             }
           ]
         },
@@ -2536,6 +2569,12 @@
               "label": "Staying to Dec 30?",
               "text": "our Dec 26 to 30 plan repeats the Celebration snow on Tuesday and the tree show on Wednesday. Swap one for {link:snowcat-ridge|snow tubing} or a theme park."
             }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:crayola-christmas+gatorland-ho-down} in tickets plus tax, or free",
+              "until": "2026-12-24"
+            }
           ]
         },
         {
@@ -2578,6 +2617,12 @@
             {
               "label": "One big outing",
               "text": "{link:legoland-bricktacular|LEGOLAND} in Winter Haven lists 10 a.m. to 7 p.m. today, {cost:legoland-bricktacular} online. It's well outside Orlando, so check the drive first."
+            }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:gatorland-ho-down} in tickets plus tax",
+              "until": "2026-12-25"
             }
           ]
         },
@@ -2696,6 +2741,27 @@
             {
               "label": "Getting there",
               "text": "Plan on a car or rides. These stops are spread across Orlando and nearby towns."
+            }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:leu-by-day+kennedy-drone-show} in tickets, three days free",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "{cost:kennedy-drone-show} in tickets, all for Monday's Kennedy Space Center",
+              "from": "2026-12-27",
+              "until": "2026-12-28"
+            },
+            {
+              "text": "both days free",
+              "from": "2026-12-29",
+              "until": "2026-12-29"
+            },
+            {
+              "text": "free today",
+              "from": "2026-12-30",
+              "until": "2026-12-30"
             }
           ]
         },
@@ -5735,13 +5801,6 @@
         "fee_note": "Rosen Plaza (27%) and Caribe Royale (18%) add service instead of a tip, counted here",
         "more_label": "Chain restaurants open that day",
         "sources_note": "from three hotels' own pages, the tourism board, local guides and News 6; phone numbers read Dec 18"
-      },
-      "plan_bullet": {
-        "label": "Here Dec 24 and 25?",
-        "href": "#dec-24-and-25",
-        "link": "Our day-by-day plan",
-        "text": "≈ $252 for 4 in tickets plus tax, meals extra; a free version too",
-        "until": "2026-12-24"
       }
     },
     "san-antonio": {
@@ -5993,7 +6052,13 @@
               "fold": true
             }
           ],
-          "fold_label": "More options: no car, a cheaper meal, skating, staying longer"
+          "fold_label": "More options: no car, a cheaper meal, skating, staying longer",
+          "bullet": [
+            {
+              "text": "{cost:river-boat+zoo-lights@2026-12-25} in tickets, or free",
+              "until": "2026-12-24"
+            }
+          ]
         },
         {
           "label": "Christmas Day",
@@ -6040,6 +6105,12 @@
               "label": "Rather skate?",
               "text": "{link:pearl-ice-rink|Pearl's outdoor rink}, 11 a.m. to 4 p.m., {cost:pearl-ice-rink} plus tax, skates included. Ask first if skates fit a 4-year-old."
             }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:zoo-lights} in tickets",
+              "until": "2026-12-25"
+            }
           ]
         },
         {
@@ -6075,46 +6146,71 @@
           "lines": [
             {
               "label": "Sat, Dec 26",
-              "text": [
+              "until": "2026-12-26",
+              "steps": [
                 {
-                  "text": "{link:zoo-lights|the zoo} in the afternoon, then its lights at sundown on the same ticket, {cost:zoo-lights@2026-12-26}. The zoo garage is free in zoo hours.",
-                  "until": "2026-12-26"
+                  "at": "About 3 p.m.",
+                  "text": "{link:zoo-lights|the zoo}, {cost:zoo-lights@2026-12-26}; the price varies by day. Its garage is free in zoo hours."
+                },
+                {
+                  "at": "About 5:45 p.m.",
+                  "text": "the zoo's holiday lights come on at sundown, on the same ticket."
                 }
               ]
             },
             {
               "label": "Sun, Dec 27",
-              "text": [
+              "until": "2026-12-27",
+              "steps": [
                 {
-                  "text": "{link:pearl-ice-rink|outdoor skating at Pearl}, from 11 a.m., {cost:pearl-ice-rink} plus tax, skates included; ask first if they fit a 4-year-old. Then the free {link:alamo-bowl-fans|River Rally} on the River Walk, 5 p.m.: college bands arrive by boat. Go early.",
-                  "until": "2026-12-27"
+                  "at": "11 a.m.",
+                  "text": "{link:pearl-ice-rink|outdoor skating at Pearl}, {cost:pearl-ice-rink} plus tax, skates included. Ask first if they fit a 4-year-old. Rest after it."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "{link:alamo-bowl-fans|the River Rally} on the River Walk, free: college bands arrive by boat. Go early for a spot."
                 }
               ]
             },
             {
               "label": "Mon, Dec 28",
-              "text": [
+              "until": "2026-12-28",
+              "steps": [
                 {
-                  "text": "{link:doseum-break|The DoSeum children's museum}, hands-on and indoors, 9 a.m. to 5 p.m., {cost:doseum-break}. Parking is free.",
-                  "until": "2026-12-28"
+                  "at": "9 a.m.",
+                  "text": "{link:doseum-break|The DoSeum children's museum}, {cost:doseum-break}: hands-on and indoors, to 5 p.m. Parking is free."
+                },
+                {
+                  "at": "After dark",
+                  "text": "if the kids still have energy, {link:river-lights|the River Walk lights}, free. Save the boat for Wednesday."
                 }
               ]
             },
             {
               "label": "Tue, Dec 29",
-              "text": [
+              "until": "2026-12-29",
+              "steps": [
                 {
-                  "text": "free {link:missions-break|ranger walk at Mission San José}, 10 or 11 a.m., about 45 minutes; check that morning. Want more? {url:https://www.wittemuseum.org/plan-your-visit/|The Witte Museum}, indoors, is open to 6 p.m., ≈ $56 for 4 (read Dec 17).",
-                  "until": "2026-12-29"
+                  "at": "10 or 11 a.m.",
+                  "text": "{link:missions-break|a ranger walk at Mission San José}, free, about 45 minutes. Kids can earn a free Junior Ranger badge. Check that morning that it's on."
+                },
+                {
+                  "at": "Want more?",
+                  "text": "{url:https://www.wittemuseum.org/plan-your-visit/|The Witte Museum}, indoors, is open to 6 p.m.: ≈ $56 for 4 (read Dec 17), not in our total."
                 }
               ]
             },
             {
               "label": "Wed, Dec 30",
-              "text": [
+              "until": "2026-12-30",
+              "steps": [
                 {
-                  "text": "{url:https://www.thealamo.org/faqs|the Alamo} by day: the church is free, reserve online. Then a {link:river-boat|River Walk boat ride} after dark to see the lights, {cost:river-boat} at a ticket reseller's price.",
-                  "until": "2026-12-30"
+                  "at": "By day",
+                  "text": "{url:https://www.thealamo.org/faqs|the Alamo} downtown. The church is free; reserve online."
+                },
+                {
+                  "at": "About 6 p.m.",
+                  "text": "{link:river-boat|a River Walk boat ride} under the lights, 35 minutes, {cost:river-boat} at a ticket reseller's price."
                 }
               ]
             },
@@ -6178,6 +6274,56 @@
             {
               "label": "Want a theme park?",
               "text": "{link:six-flags|Six Flags Fiesta Texas} has fireworks every night Dec 26 to 31, {cost:six-flags} plus fee, tax and parking. Check its hours first."
+            },
+            {
+              "label": "Getting there",
+              "text": [
+                {
+                  "text": "plan on a car or rides. The zoo and Pearl are north of downtown, and Mission San José is about 5 miles south.",
+                  "until": "2026-12-26"
+                },
+                {
+                  "text": "plan on a car or rides. Pearl is north of downtown, and Mission San José is about 5 miles south.",
+                  "from": "2026-12-27",
+                  "until": "2026-12-27"
+                },
+                {
+                  "text": "plan on a car or rides. Mission San José is about 5 miles south of downtown.",
+                  "from": "2026-12-28",
+                  "until": "2026-12-29"
+                },
+                {
+                  "text": "both stops are downtown.",
+                  "from": "2026-12-30",
+                  "until": "2026-12-30"
+                }
+              ]
+            }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:zoo-lights+pearl-ice-rink+doseum-break+river-boat@2026-12-26} in tickets, Tuesday free",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "{cost:pearl-ice-rink+doseum-break+river-boat} in tickets, Tuesday free",
+              "from": "2026-12-27",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "{cost:doseum-break+river-boat} in tickets, Tuesday free",
+              "from": "2026-12-28",
+              "until": "2026-12-28"
+            },
+            {
+              "text": "{cost:river-boat} in tickets, today free",
+              "from": "2026-12-29",
+              "until": "2026-12-29"
+            },
+            {
+              "text": "{cost:river-boat} in tickets",
+              "from": "2026-12-30",
+              "until": "2026-12-30"
             }
           ]
         },
@@ -8244,13 +8390,6 @@
         "tip_rate": 0.2,
         "sources_note": "from the restaurants' own and booking pages and three news and parent guides",
         "lead_all_in": true
-      },
-      "plan_bullet": {
-        "label": "Here Dec 24 and 25?",
-        "href": "#dec-24-and-25",
-        "link": "Our day-by-day plan",
-        "text": "≈ $109 for 4 in tickets, meals extra; a free version too",
-        "until": "2026-12-24"
       }
     },
     "washington-dc": {
@@ -8490,6 +8629,12 @@
               "label": "One big outing",
               "text": "{link:mv-daytime|Mount Vernon}, George Washington's home, is open both days, 9 a.m. to 4 p.m., {cost:mv-daytime}. There's a camel most days. It's about 15 miles south of DC."
             }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:washington-harbour-rink} in tickets",
+              "until": "2026-12-24"
+            }
           ]
         },
         {
@@ -8524,6 +8669,12 @@
             {
               "label": "One big outing",
               "text": "{link:mv-daytime|Mount Vernon}, George Washington's home, is open 9 a.m. to 4 p.m., {cost:mv-daytime}. There's a camel most days. It's about 15 miles south of DC."
+            }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:washington-harbour-rink} in tickets",
+              "until": "2026-12-25"
             }
           ]
         },
@@ -8644,6 +8795,17 @@
             {
               "label": "Free after dark",
               "text": "{link:dc-temple-lights|the Temple lights} in Kensington, MD (book free parking), or {link:light-yards|lit candy canes} at Navy Yard (register first)."
+            }
+          ],
+          "bullet": [
+            {
+              "text": "≈ $82 for 4 in tickets",
+              "until": "2026-12-28"
+            },
+            {
+              "text": "≈ $40 for 4 in tickets",
+              "from": "2026-12-29",
+              "until": "2026-12-30"
             }
           ]
         },
@@ -11323,6 +11485,12 @@
                 }
               ]
             }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:herald-christmas-carousel} in tickets",
+              "until": "2026-12-24"
+            }
           ]
         },
         {
@@ -11361,6 +11529,12 @@
             {
               "label": "One big show",
               "text": "{link:radio-city|the Radio City Christmas Spectacular}, from ≈ $180 for 4 on Nov 30, per a local guide; Christmas may cost more. Today at 10 a.m. and 10 p.m.; ticket site NYTIX also lists 1, 4 and 7 p.m."
+            }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:herald-christmas-carousel} in tickets",
+              "until": "2026-12-25"
             }
           ]
         },
@@ -11508,6 +11682,27 @@
             {
               "label": "Free after dark",
               "text": "{link:dyker-heights-lights|the lit streets of Dyker Heights} in Brooklyn, up to New Year's Eve, per Secret NYC. Go soon after dark; some homes switch off from 9 p.m."
+            }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:bcm-kwanzaa+amnh-origami-tree@2026-12-26} in tickets",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "{cost:amnh-origami-tree} in tickets",
+              "from": "2026-12-27",
+              "until": "2026-12-28"
+            },
+            {
+              "text": "no paid tickets",
+              "from": "2026-12-29",
+              "until": "2026-12-29"
+            },
+            {
+              "text": "a free museum day",
+              "from": "2026-12-30",
+              "until": "2026-12-30"
             }
           ]
         },
@@ -14548,6 +14743,12 @@
               "label": "Staying to Dec 30?",
               "text": "our Dec 26 to 30 plan repeats the museum and the zoo. Instead, do {link:winter-wonderfest|Winter WonderFest} on Saturday and just ZooLights on Sunday."
             }
+          ],
+          "bullet": [
+            {
+              "text": "from ≈ $212 for 4 in tickets",
+              "until": "2026-12-24"
+            }
           ]
         },
         {
@@ -14602,6 +14803,12 @@
             {
               "label": "Getting around",
               "text": "we found no 2026 Christmas schedule from CTA, so check its trip planner."
+            }
+          ],
+          "bullet": [
+            {
+              "text": "from ≈ $112 for 4 in tickets",
+              "until": "2026-12-25"
             }
           ]
         },
@@ -14755,6 +14962,27 @@
                   "until": "2026-12-30"
                 }
               ]
+            }
+          ],
+          "bullet": [
+            {
+              "text": "from ≈ $226 to $262 for 4 in tickets and skate rental, Tuesday free",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "from ≈ $126 to $162 for 4 in tickets and skate rental, Tuesday free",
+              "from": "2026-12-27",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "from ≈ $98 to $114 for 4 in tickets and skate rental, Tuesday free",
+              "from": "2026-12-28",
+              "until": "2026-12-28"
+            },
+            {
+              "text": "from ≈ $25 for 4 in tickets",
+              "from": "2026-12-29",
+              "until": "2026-12-30"
             }
           ]
         },
@@ -17215,13 +17443,6 @@
         "fee_note": "Fireside is outside downtown, where tax is 10.75%. Miru's own 23.5% service charge replaces the tip",
         "more_label": "Two more places, no prices we could read",
         "sources_note": "from the restaurants' own pages, OpenTable, local guides and a 2026 city tax report"
-      },
-      "plan_bullet": {
-        "label": "Here Dec 24 and 25?",
-        "href": "#dec-24-and-25",
-        "link": "Our no-car plan",
-        "text": "from ≈ $212 for 4 in tickets, meals extra",
-        "until": "2026-12-24"
       }
     },
     "boston": {
@@ -17394,6 +17615,12 @@
               "label": "Getting around",
               "text": "Thursday's stops are each about a mile apart or less, by our estimate; Brookline is farther. On Christmas Day the subway and buses run a Sunday schedule."
             }
+          ],
+          "bullet": [
+            {
+              "text": "≈ $70 to $84 for 4 in tickets",
+              "until": "2026-12-24"
+            }
           ]
         },
         {
@@ -17440,6 +17667,12 @@
             {
               "label": "Getting around",
               "text": "the subway and buses run a Sunday schedule today."
+            }
+          ],
+          "bullet": [
+            {
+              "text": "free apart from lunch",
+              "until": "2026-12-25"
             }
           ]
         },
@@ -17604,6 +17837,27 @@
                   "until": "2026-12-30"
                 }
               ]
+            }
+          ],
+          "bullet": [
+            {
+              "text": "≈ $66 for 4 in tickets, three days free to enter",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "≈ $50 for 4 in tickets, all for Monday's lit garden walk",
+              "from": "2026-12-27",
+              "until": "2026-12-28"
+            },
+            {
+              "text": "free, or ≈ $50 for 4 with Wednesday's lit garden walk",
+              "from": "2026-12-29",
+              "until": "2026-12-29"
+            },
+            {
+              "text": "free, or ≈ $50 for 4 with tonight's lit garden walk",
+              "from": "2026-12-30",
+              "until": "2026-12-30"
             }
           ]
         },
@@ -19566,13 +19820,6 @@
         "own_bullet": true
       },
       "table_wide_names": true,
-      "plan_bullet": {
-        "label": "Here Dec 24 and 25?",
-        "href": "#dec-24-and-25",
-        "link": "Our no-car plan",
-        "text": "≈ $70 to $84 for 4 in tickets, lunch extra",
-        "until": "2026-12-24"
-      },
       "sort_outside": true
     },
     "las-vegas": {
@@ -19767,6 +20014,12 @@
               "label": "Staying to Dec 30?",
               "text": "our Dec 26 to 30 plan repeats Springs Preserve on Sunday, the Bellagio on Monday, and Sam's Town and the cactus garden on Wednesday. Swap in {link:magical-forest|Magical Forest} or {link:summerlin-holidays|the train rides at Downtown Summerlin}."
             }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:springs-preserve-kids-free+ethel-m-cactus-garden+glittering-lights} in tickets, or free",
+              "until": "2026-12-24"
+            }
           ]
         },
         {
@@ -19810,6 +20063,12 @@
               "label": "Rather skate?",
               "text": "{link:oasis-ice-rink|the Oasis rink} on the Strip opens at 2 p.m., {cost:oasis-ice-rink} plus taxes and fees, skates included. Ages 3 and up. Grinch photos run 6:30 to 8:30 p.m."
             }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:glittering-lights} in tickets",
+              "until": "2026-12-25"
+            }
           ]
         },
         {
@@ -19845,46 +20104,79 @@
           "lines": [
             {
               "label": "Sat, Dec 26",
-              "text": [
+              "until": "2026-12-26",
+              "steps": [
                 {
-                  "text": "{link:natural-history-museum|the Natural History Museum}, open 9 a.m. to 4 p.m., {cost:natural-history-museum}, with free parking. Then the free {link:kwanzaa-theatre|Kwanzaa celebration} at the West Las Vegas Theatre, 2 to 4 p.m. Seats are first come; the lobby opens at 1 p.m.",
-                  "until": "2026-12-26"
+                  "at": "About 11 a.m.",
+                  "text": "{link:natural-history-museum|the Natural History Museum}, {cost:natural-history-museum}, with a holiday exhibit and free parking. It's open 9 a.m. to 4 p.m."
+                },
+                {
+                  "at": "2 p.m.",
+                  "text": "the free {link:kwanzaa-theatre|Kwanzaa celebration} at the West Las Vegas Theatre, to 4 p.m. Seats are first come, and the lobby opens at 1 p.m."
                 }
               ]
             },
             {
               "label": "Sun, Dec 27",
-              "text": [
+              "until": "2026-12-27",
+              "steps": [
                 {
-                  "text": "{link:springs-preserve-kids-free|Springs Preserve}, gardens, museums and playgrounds, 9 a.m. to 4 p.m., last entry 3 p.m., {cost:springs-preserve-kids-free}: one child free with each paying adult, only at the ticket window. Wildlife activity for ages 5 to 12 at 1 p.m.",
-                  "until": "2026-12-27"
+                  "at": "About 11 a.m.",
+                  "text": "{link:springs-preserve-kids-free|Springs Preserve}, {cost:springs-preserve-kids-free}: gardens, animal habitats and playgrounds. One child gets in free with each paying adult, only at the ticket window."
+                },
+                {
+                  "at": "1 p.m.",
+                  "text": "a wildlife activity on the same ticket, best for ages 5 to 12. Space is limited. Last entry is 3 p.m., and it closes at 4."
                 }
               ]
             },
             {
               "label": "Mon, Dec 28",
-              "text": [
+              "until": "2026-12-28",
+              "steps": [
                 {
-                  "text": "a free day on the Strip: {url:https://travelnevada.com/animals-aquariums/flamingo-wildlife-habitat-2/|flamingos at the Flamingo hotel} in the morning (usual hours 7 a.m. to 8 p.m., so check first), then {link:bellagio-conservatory|the Bellagio holiday display}. {url:https://travelnevada.com/shows/fountains-of-bellagio/|Its fountains} start at 3 p.m. Parking may cost.",
-                  "until": "2026-12-28"
+                  "at": "Morning",
+                  "text": "{url:https://travelnevada.com/animals-aquariums/flamingo-wildlife-habitat-2/|flamingos at the Flamingo hotel} on the Strip, free. Usual hours are 7 a.m. to 8 p.m., so check first."
+                },
+                {
+                  "at": "About 2 p.m.",
+                  "text": "{link:bellagio-conservatory|the Bellagio holiday display}, free and indoors."
+                },
+                {
+                  "at": "3 p.m.",
+                  "text": "{url:https://travelnevada.com/shows/fountains-of-bellagio/|the Bellagio fountains} start, free."
                 }
               ]
             },
             {
               "label": "Tue, Dec 29",
-              "text": [
+              "until": "2026-12-29",
+              "steps": [
                 {
-                  "text": "{link:discovery-holidays|DISCOVERY Children's Museum}, indoor play, 10 a.m. to 5 p.m., {cost:discovery-holidays}. Its garage is free for cars under 7 feet.",
-                  "until": "2026-12-29"
+                  "at": "10 a.m.",
+                  "text": "{link:discovery-holidays|DISCOVERY Children's Museum}, {cost:discovery-holidays}: hands-on indoor play, to 5 p.m. Its garage is free for cars under 7 feet."
+                },
+                {
+                  "at": "Want an evening out?",
+                  "text": "{link:glittering-lights|Glittering Lights} from about 5 p.m., one ticket per car: ≈ $39 to $44 for 4, not in our total. Kids stay in the car."
                 }
               ]
             },
             {
               "label": "Wed, Dec 30",
-              "text": [
+              "until": "2026-12-30",
+              "steps": [
                 {
-                  "text": "a free morning, then the free {link:mystic-falls|laser show at Sam's Town}, east of the Strip, hourly from 4 p.m., indoors. End at {link:ethel-m-cactus-garden|the lit cactus garden} in Henderson, 5 to 10 p.m., {cost:ethel-m-cactus-garden}.",
-                  "until": "2026-12-30"
+                  "at": "Morning",
+                  "text": "nothing booked, so sleep in."
+                },
+                {
+                  "at": "4 or 5 p.m.",
+                  "text": "{link:mystic-falls|the laser show at Sam's Town}, free and indoors, with falling snow. It lasts 9 minutes and repeats every hour."
+                },
+                {
+                  "at": "After it",
+                  "text": "{link:ethel-m-cactus-garden|the lit cactus garden} in Henderson, {cost:ethel-m-cactus-garden}, about 3 miles away. It's open 5 to 10 p.m.; pay at the gate."
                 }
               ]
             },
@@ -19917,8 +20209,49 @@
               "text": "add {link:magical-forest|Magical Forest}: rides, a 50-foot slide and mini golf, from 5:30 p.m., ≈ $100 to $120 for 4 on top, per local guides."
             },
             {
-              "label": "Kids who fade early",
-              "text": "{link:glittering-lights|Glittering Lights}: they stay in the car, from 4:30 or 5 p.m., ≈ $39 to $44 for 4, one ticket per car."
+              "label": "Getting there",
+              "text": [
+                {
+                  "text": "plan on a car. These stops are spread across the city and Henderson. On Monday, parking at the Bellagio is about $20, per two parking guides.",
+                  "until": "2026-12-28"
+                },
+                {
+                  "text": "plan on a car. These stops are spread across the city and Henderson.",
+                  "from": "2026-12-29",
+                  "until": "2026-12-29"
+                },
+                {
+                  "text": "plan on a car. Sam's Town is east of the Strip, and the cactus garden is in Henderson.",
+                  "from": "2026-12-30",
+                  "until": "2026-12-30"
+                }
+              ]
+            }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:natural-history-museum+springs-preserve-kids-free+discovery-holidays+ethel-m-cactus-garden@2026-12-26} in tickets, Monday free",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "{cost:springs-preserve-kids-free+discovery-holidays+ethel-m-cactus-garden} in tickets, Monday free",
+              "from": "2026-12-27",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "{cost:discovery-holidays+ethel-m-cactus-garden} in tickets, today free",
+              "from": "2026-12-28",
+              "until": "2026-12-28"
+            },
+            {
+              "text": "{cost:discovery-holidays+ethel-m-cactus-garden} in tickets",
+              "from": "2026-12-29",
+              "until": "2026-12-29"
+            },
+            {
+              "text": "{cost:ethel-m-cactus-garden} in tickets",
+              "from": "2026-12-30",
+              "until": "2026-12-30"
             }
           ]
         },
@@ -21302,13 +21635,6 @@
         "lead_all_in": true,
         "own_bullet": true,
         "count_label": "4 places to eat on Christmas Day, plus 1 to call first"
-      },
-      "plan_bullet": {
-        "label": "Here Dec 24 and 25?",
-        "href": "#dec-24-and-25",
-        "link": "Our day-by-day plan",
-        "text": "≈ $89 to $94 for 4 in tickets, meals extra; a free version too",
-        "until": "2026-12-24"
       }
     }
   }
