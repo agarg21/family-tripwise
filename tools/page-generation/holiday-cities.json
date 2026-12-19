@@ -17508,7 +17508,7 @@
               "steps": [
                 {
                   "at": "10 a.m. to noon",
-                  "text": "a penguin ice carving outside {link:aquarium-break|the Aquarium}, weather permitting. Its notice doesn't say if watching is free. Going inside costs extra."
+                  "text": "a penguin ice carving outside {link:aquarium-break|the Aquarium}, weather permitting. Its notice doesn't say if watching needs a ticket. Going inside costs extra."
                 },
                 {
                   "at": "Around lunch",
@@ -17525,8 +17525,8 @@
                   "text": "{link:quincy-rink|outdoor skating in Quincy}, free, to 8 p.m. Skate rental is extra. Rain or warm weather can close it, so check QuincyRec.com."
                 },
                 {
-                  "at": "After dark?",
-                  "text": "skipped Winterlights? {link:winterlights-bradley|Winterlights} is open tonight too, ≈ $50 for 4. It costs more from Thursday."
+                  "at": "Skipped Monday?",
+                  "text": "{link:winterlights-bradley|Winterlights} is open this evening too, ≈ $50 for 4. It costs more from Thursday."
                 }
               ]
             },
