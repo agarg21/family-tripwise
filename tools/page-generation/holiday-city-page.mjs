@@ -243,7 +243,7 @@ export function validateChristmasDays(city) {
   for (const id of block.skip ?? []) if (!city.events.some((ev) => ev.id === id)) errors.push(`christmas_days: unknown skip ${id}`);
   if (block.say_none_open !== undefined && typeof block.say_none_open !== "boolean") errors.push("christmas_days: say_none_open is true or false");
   if (block.say_none_open && (block.items ?? []).some((it) => it.dec25 === "open")) errors.push("christmas_days: say_none_open with an outing open Dec 25");
-  if (block.cost_groups !== undefined && (block.cost_groups !== true || !block.by_day || block.unread_label)) errors.push("christmas_days: cost_groups is true, needs by_day and has no unread_label");
+  if (block.cost_groups !== undefined && (block.cost_groups !== true || !block.by_day)) errors.push("christmas_days: cost_groups is true and needs by_day");
   if (block.unknown_inline !== undefined && typeof block.unknown_inline !== "boolean") errors.push("christmas_days: unknown_inline is true or false");
   for (const id of Object.keys(block.unknown_short ?? {})) if (!city.events.some((ev) => ev.id === id)) errors.push(`christmas_days: unknown unknown_short ${id}`);
   for (const it of block.items ?? []) {
@@ -389,7 +389,7 @@ function christmasDaysSection(city, events, today, link, plan = "") {
         </ul>
 ` : ""}${foldNoHours ? `${gapFree.length ? `        <p class="holiday-days-gap"><strong>Free, but no holiday hours posted:</strong> ${gapFree.map(unknownLink).join(", ")}.</p>
 ` : ""}${dayOnly.length ? `        <p class="holiday-days-gap"><strong>No Christmas Day hours posted:</strong> ${dayOnly.map(unknownLink).join(", ")}.</p>
-` : ""}        <details class="holiday-news-more"><summary>${gapRest.length} more outings in season post no holiday hours</summary><ul class="holiday-picks">${gapRest.map((ev) => `<li>${unknownLink(ev)}</li>`).join("")}</ul></details>
+` : ""}        <details class="holiday-news-more"><summary>${block.unread_label ? `${gapRest.length} more outings: ${e(block.unread_label.replace(/^We /, "we "))}` : `${gapRest.length} more outings in season post no holiday hours`}</summary><ul class="holiday-picks">${gapRest.map((ev) => `<li>${unknownLink(ev)}</li>`).join("")}</ul></details>
 ` : ""}        <p class="holiday-note">${!gapList && block.by_day_note ? `${e(block.by_day_note)} ` : ""}${!gapList && noHours.length && !foldNoHours ? `${e(block.no_hours_label ?? "No holiday hours posted")}: ${noHours.map(unknownLink).join(", ")}. ` : ""}${block.hours_source ? e(block.hours_source) : "From the organizers' pages"}, read ${readSpan}; costs are estimates from each card${[...eveItems, ...openDay].some((it) => outsidePrice(open.get(it.id), today)) ? ", some from news sites or guides, as named" : ""}.${block.regular_note && !block.cost_groups ? ` ${e(block.regular_note)}` : ""} Holiday hours change, so check the day before.</p>
 `;
     // The two day cards fill the width on desktop (design P2, 12-17). The notes sit under the Christmas Day card when the

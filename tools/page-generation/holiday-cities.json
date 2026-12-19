@@ -2438,24 +2438,129 @@
           "until": "2026-12-20"
         },
         {
-          "label": "Christmas Eve, Thu Dec 24",
-          "ids": [
-            "crayola-christmas",
-            "eola-tree-show"
-          ],
-          "why": "Indoor crafts 10 a.m. to 4 p.m., then the free tree show from 5:45 p.m.",
-          "from": "2026-12-15",
-          "until": "2026-12-24"
+          "label": "Dec 24 and 25",
+          "in_days": true,
+          "two_days": true,
+          "ids": [],
+          "why": "you'll need a car or rides. Both days, {cost:crayola-christmas+gatorland-ho-down} in tickets, or {meal:Rosen Plaza+crayola-christmas+gatorland-ho-down} with a hotel lunch buffet on Christmas Day. Ticket tax, other meals and Celebration rides are extra. Our estimate for 2 adults and kids 4 and 8. Checked Dec 14 to 19.",
+          "until": "2026-12-24",
+          "lines": [
+            {
+              "label": "Thu, Dec 24",
+              "steps": [
+                {
+                  "at": "10 a.m.",
+                  "text": "{link:crayola-christmas|Crayola Experience} at the Florida Mall, {cost:crayola-christmas} plus tax ($3 off each if you buy online ahead). Indoor crafts and a scavenger hunt; allow 3 to 4 hours, Crayola says."
+                },
+                {
+                  "at": "About 2 p.m.",
+                  "text": "free {link:disney-springs|Disney Springs}, about 11 miles away, for a late lunch and themed Christmas trees. Parking is free. It's Santa's last day: once there, join his free queue in Disney's app at 3 p.m. Spots can run out."
+                },
+                {
+                  "at": "6 p.m.",
+                  "text": "free {link:now-snowing|snow in Celebration}, the next town south. It falls again at 7, 8 and 9 p.m., so a late Santa slot still works. Need a nap? Skip Disney Springs and come straight here."
+                }
+              ]
+            },
+            {
+              "label": "Fri, Dec 25",
+              "steps": [
+                {
+                  "at": "10 a.m.",
+                  "text": "{link:gatorland-ho-down|Gatorland}, {cost:gatorland-ho-down} plus tax, with free parking. It says it opens on all holidays but doesn't name Christmas Day, so call 407‑855‑5496 first. If it's closed, see Rain? below."
+                },
+                {
+                  "at": "1 p.m.",
+                  "text": "lunch at our pick, the Rosen Plaza buffet on International Drive: {meal:Rosen Plaza} with tax and service. It has a kids' buffet and free parking. Book first: 407‑996‑9700."
+                },
+                {
+                  "at": "About 5:15 p.m.",
+                  "text": "after a hotel break, {link:eola-tree-show|Lake Eola}, about 12 miles away. The free tree show starts at 5:45, just after sunset, and repeats hourly. Come earlier for the playgrounds."
+                }
+              ]
+            },
+            {
+              "label": "Rain?",
+              "steps": [
+                {
+                  "at": "Thursday",
+                  "text": "stay at Crayola, open to 4 p.m. Or try {link:morse-christmas-eve|the Morse Museum} in Winter Park, free, with live music from 1 p.m. We think it's better for age 8 than age 4."
+                },
+                {
+                  "at": "Friday",
+                  "text": "swap Gatorland for {link:icon-park|SEA LIFE and The Orlando Eye}, {cost:icon-park}, near the lunch hotel. SEA LIFE opens at 11 a.m. and the wheel at noon. The city doesn't say if the tree show runs in rain."
+                }
+              ]
+            },
+            {
+              "label": "Want both days free?",
+              "steps": [
+                {
+                  "at": "Thursday",
+                  "text": "{link:disney-springs|Disney Springs trees} and Santa, then {link:now-snowing|snow in Celebration} from 6 p.m."
+                },
+                {
+                  "at": "Friday",
+                  "text": "the playgrounds at {link:eola-tree-show|Lake Eola}, then its tree show at 5:45."
+                }
+              ]
+            },
+            {
+              "label": "Cheaper Friday",
+              "text": "skip Gatorland, or eat at Harry's Poolside instead: {meal:Harry} with tax and tip if all 4 have the brunch. You must reserve: 407‑996‑3970."
+            },
+            {
+              "label": "One big outing",
+              "text": "{link:legoland-bricktacular|LEGOLAND} in Winter Haven lists 10 a.m. to 7 p.m. both days, {cost:legoland-bricktacular} online. It's well outside Orlando, so check the drive first."
+            },
+            {
+              "label": "Staying to Dec 30?",
+              "text": "our Dec 26 to 30 plan repeats the Celebration snow on Tuesday and the tree show on Wednesday. Swap one for {link:snowcat-ridge|snow tubing} or a theme park."
+            }
+          ]
         },
         {
-          "label": "Christmas Day, Fri Dec 25",
-          "ids": [
-            "gatorland-ho-down",
-            "eola-tree-show"
-          ],
-          "why": "Gator park 10 a.m. to 5 p.m. (it says it opens on all holidays; call to confirm), then the free tree show from 5:45 p.m.",
-          "from": "2026-12-15",
-          "until": "2026-12-25"
+          "label": "Christmas Day",
+          "in_days": true,
+          "ids": [],
+          "why": "you'll need a car or rides. {cost:gatorland-ho-down} in tickets, or {meal:Rosen Plaza+gatorland-ho-down} with a hotel lunch buffet. Ticket tax and other meals are extra. Our estimate for 2 adults and kids 4 and 8. Checked Dec 14 to 19.",
+          "from": "2026-12-25",
+          "until": "2026-12-25",
+          "lines": [
+            {
+              "label": "Today, in order",
+              "steps": [
+                {
+                  "at": "10 a.m.",
+                  "text": "{link:gatorland-ho-down|Gatorland}, {cost:gatorland-ho-down} plus tax, with free parking. It says it opens on all holidays but doesn't name Christmas Day, so call 407‑855‑5496 first. If it's closed, see Rain? below."
+                },
+                {
+                  "at": "1 p.m.",
+                  "text": "lunch at our pick, the Rosen Plaza buffet on International Drive: {meal:Rosen Plaza} with tax and service. It has a kids' buffet and free parking. Book first: 407‑996‑9700."
+                },
+                {
+                  "at": "About 5:15 p.m.",
+                  "text": "after a hotel break, {link:eola-tree-show|Lake Eola}, about 12 miles away. The free tree show starts at 5:45, just after sunset, and repeats hourly. Come earlier for the playgrounds."
+                }
+              ]
+            },
+            {
+              "label": "Want it free?",
+              "text": "skip Gatorland and the buffet. Or see {link:disney-springs|the Disney Springs trees}, then {link:now-snowing|snow in Celebration} from 6 p.m. Local guides list both as open today; check first."
+            },
+            {
+              "label": "Rain?",
+              "text": "swap Gatorland for {link:icon-park|SEA LIFE and The Orlando Eye}, {cost:icon-park}, near the lunch hotel. SEA LIFE opens at 11 a.m. and the wheel at noon. The city doesn't say if the tree show runs in rain."
+            },
+            {
+              "label": "Cheaper lunch",
+              "text": "Harry's Poolside, {meal:Harry} with tax and tip if all 4 have the brunch. You must reserve: 407‑996‑3970."
+            },
+            {
+              "label": "One big outing",
+              "text": "{link:legoland-bricktacular|LEGOLAND} in Winter Haven lists 10 a.m. to 7 p.m. today, {cost:legoland-bricktacular} online. It's well outside Orlando, so check the drive first."
+            }
+          ]
         },
         {
           "label": "Dec 26 to 30",
@@ -2509,7 +2614,7 @@
               "label": "Tue, Dec 29",
               "text": [
                 {
-                  "text": "free {link:now-snowing|snow in Celebration} from 6 p.m., with free public parking. Rides and skating cost extra.",
+                  "text": "free {link:disney-springs|Christmas trees at Disney Springs} by day, then {link:now-snowing|snow in Celebration} from 6 p.m. Parking is free at both. Rides and skating cost extra.",
                   "until": "2026-12-29"
                 }
               ]
@@ -2685,9 +2790,9 @@
           {
             "id": "eola-tree-show",
             "short": "Lake Eola tree show",
-            "dec24": "nightly show from 5:45 p.m.",
+            "dec24": "shows hourly, 5:45 to 9:45 p.m.",
             "dec25": "open",
-            "dec25_note": "nightly show from 5:45 p.m.",
+            "dec25_note": "shows hourly, 5:45 to 9:45 p.m.",
             "dec25_pick": true
           },
           {
@@ -2695,8 +2800,14 @@
             "short": "Gatorland",
             "dec24": "10 a.m. to 5 p.m.; says open all holidays",
             "dec25": "open",
-            "dec25_note": "10 a.m. to 5 p.m.; says open all holidays, call to confirm",
+            "dec25_note": "10 a.m. to 5 p.m.; says open all holidays, so call to confirm",
             "read": "2026-12-14"
+          },
+          {
+            "id": "morse-christmas-eve",
+            "short": "Morse Museum, Winter Park",
+            "read": "2026-12-19",
+            "dec24": "9:30 a.m. to 4 p.m.; live music from 1 p.m."
           },
           {
             "id": "snowcat-ridge",
@@ -2746,14 +2857,15 @@
           {
             "id": "now-snowing",
             "short": "Now Snowing, Celebration",
-            "dec24": "from 5:30 p.m. (last night for paid Santa photos; rides extra)",
+            "dec24": "snow at 6, 7, 8 and 9 p.m.; last night for paid Santa photos; rides extra",
             "dec25": "open",
-            "dec25_note": "listed nightly from 5:30 p.m. (no Santa; rides extra), confirm"
+            "dec25_note": "snow at 6, 7, 8 and 9 p.m.; open that day, per Orlando Date Night Guide; no Santa, rides extra",
+            "read": "2026-12-19"
           },
           {
             "id": "orlando-ballet-nutcracker",
             "short": "Orlando Ballet Nutcracker",
-            "dec24": "family show at 1 p.m. (confirm); price not read",
+            "dec24": "family show at 1 p.m. (confirm)",
             "dec25": "closed",
             "dec25_note": "no show listed"
           },
@@ -2767,12 +2879,15 @@
           {
             "id": "orlando-shakes-christmas-carol",
             "short": "A Christmas Carol (ages 5+)",
-            "dec24": "last date; show time and price not listed"
+            "dec24": "last day; show time not listed"
           },
           {
             "id": "disney-springs",
-            "short": "Disney Springs Santa",
-            "dec24": "last day, virtual queue only"
+            "short": "Disney Springs trees",
+            "dec24": "Santa's last day, by virtual queue: 9 and 11 a.m., 1, 3 and 5 p.m.",
+            "dec25": "open",
+            "dec25_note": "tree stroll, per a local trip guide; hours not posted, no Santa",
+            "read": "2026-12-19"
           },
           {
             "id": "bass-pro-santa",
@@ -2792,7 +2907,11 @@
             "dec25": "closed"
           }
         ],
-        "unread_label": "We couldn't confirm holiday hours, so check each calendar"
+        "unread_label": "We couldn't confirm holiday hours, so check each calendar",
+        "cost_groups": true,
+        "show_check": true,
+        "hours_source": "From the organizers' pages unless noted",
+        "day_lead": "Closed: Crayola, Kennedy Space Center, Leu Gardens and the Science Center."
       },
       "also": {
         "observed_on": "2026-11-04",
@@ -3090,7 +3209,7 @@
           "watch": [
             "The town's page doesn't list snow times; those are from the tourism board. One line on its page runs the event to Jan 1, 2027; we use Dec 31.",
             {
-              "text": "Santa photos run through Dec 24 at a package price, with none on Christmas Day. The page lists no other change for Dec 24 or 25.",
+              "text": "Santa photos run through Dec 24 at a package price, with none on Christmas Day. Orlando Date Night Guide says the event stays open on Christmas Day.",
               "until": "2026-12-25"
             },
             "We found no stroller rules."
@@ -3102,8 +3221,12 @@
               "url": "https://celebrationtowncenter.com/events/now-snowing-nightly-2026"
             },
             {
-              "label": "Experience Kissimmee (read Nov 4)",
+              "label": "Experience Kissimmee (snow times; read Dec 19)",
               "url": "https://www.experiencekissimmee.com/list/celebrate-holidays-kissimmee"
+            },
+            {
+              "label": "Orlando Date Night Guide (updated Dec 7; read Dec 19)",
+              "url": "https://www.orlandodatenightguide.com/whats-open-christmas-day-in-orlando-62874/"
             }
           ],
           "answer_when": "Nov 28 to Dec 31"
@@ -3205,24 +3328,61 @@
           "id": "disney-springs",
           "name": "Disney Springs Christmas Tree Stroll",
           "place": "Disney Springs, Walt Disney World",
-          "dates": "Santa Nov 11 to Dec 24, 2026, by virtual queue only (Disney, read Nov 15); no stroll dates posted",
+          "dates": [
+            {
+              "text": "Trees to Jan 3, 2027, per a local and a Disney news site. Santa to Dec 24, by virtual queue only (Disney, read Nov 15).",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "Trees to Jan 3, 2027, per a local and a Disney news site.",
+              "from": "2026-12-25",
+              "until": "2027-01-03"
+            }
+          ],
           "start_on": "2026-11-11",
-          "end_on": "2026-12-24",
-          "table_when": "Santa to Dec 24 (virtual queue)",
+          "end_on": "2027-01-03",
+          "table_when": [
+            {
+              "text": "Trees to Jan 3; Santa to Dec 24 (virtual queue)",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "Daily to Jan 3",
+              "from": "2026-12-25",
+              "until": "2027-01-03"
+            }
+          ],
           "free": true,
           "cost_note": "Free: Disney says its Disney Springs holiday events are free.",
           "kids": [
-            "Themed Christmas trees to walk past",
-            "Meet Santa near Disney's Pin Traders: no walk-up line; join the free virtual queue in the My Disney Experience app once you are at Disney Springs"
+            "Themed Christmas trees to walk past; pick up a free map at The LEGO Store or The Polite Pig",
+            {
+              "text": "Meet Santa near Disney's Pin Traders: no walk-up line; join the free virtual queue in the My Disney Experience app once you are at Disney Springs",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "Snowfall in the Town Center area each evening; times can vary",
+              "until": "2026-12-25"
+            }
           ],
           "extra": "Food and shopping. Orlando's tourism board lists free parking and admission.",
           "extra_stale": "Food and shopping. Orlando's tourism board lists free parking and admission.",
           "extra_label": "Costs extra",
-          "watch": "Queue requests open at 9 and 11 a.m., 1, 3 and 5 p.m.; Disney says times can change. Each guest may request once, in a party of up to 10. No dates or hours are posted for the tree stroll.",
-          "observed_on": "2026-11-04",
+          "watch": [
+            {
+              "text": "Queue requests open at 9 and 11 a.m., 1, 3 and 5 p.m.; Disney says times can change. Each guest may request once, in a party of up to 10.",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "A local trip guide (Dec 8) lists the tree stroll as open on Christmas Day.",
+              "until": "2026-12-25"
+            },
+            "No daily hours are posted for the tree stroll."
+          ],
+          "observed_on": "2026-12-19",
           "sources": [
             {
-              "label": "Walt Disney World",
+              "label": "Walt Disney World (read Nov 4)",
               "url": "https://disneyworld.disney.go.com/events-tours/holidays/"
             },
             {
@@ -3230,11 +3390,33 @@
               "url": "https://disneyworld.disney.go.com/guest-services/virtual-queue/"
             },
             {
-              "label": "Visit Orlando",
+              "label": "Visit Orlando (free entry, parking, snowfall)",
               "url": "https://www.visitorlando.com/blog/post/christmas-holiday-events-orlando/"
+            },
+            {
+              "label": "Horizon West Happenings (tree dates, map, snowfall)",
+              "url": "https://horizonwesthappenings.com/news/christmas-at-disney-springs-2026-holiday-food-christmas-tree-stroll-santa-and-whats-new/"
+            },
+            {
+              "label": "DisMornings (tree dates, map, Santa queue times; read Dec 19)",
+              "url": "https://dismornings.com/2026-disney-springs-christmas-tree-stroll-returns-and-how-to-meet-santa/"
+            },
+            {
+              "label": "Orlando Trip Planner holiday guide (Dec 8)",
+              "url": "https://orlandotripplanner.com/guides/things-to-do-in-orlando-on-christmas-day"
             }
           ],
-          "answer_when": "Santa to Dec 24 (virtual queue)"
+          "answer_when": [
+            {
+              "text": "trees to Jan 3, Santa to Dec 24 (virtual queue)",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "trees to Jan 3",
+              "from": "2026-12-25",
+              "until": "2027-01-03"
+            }
+          ]
         },
         {
           "id": "bass-pro-santa",
@@ -5015,6 +5197,39 @@
               "url": "https://www.leugardens.org/Visit/Admission-Hours"
             }
           ]
+        },
+        {
+          "id": "morse-christmas-eve",
+          "name": "Free Christmas Eve at the Morse Museum",
+          "place": "Charles Hosmer Morse Museum of American Art, 445 N. Park Ave., Winter Park",
+          "dates": "Thu, Dec 24, 2026, 9:30 a.m. to 4 p.m.; live music 1 to 4 p.m.",
+          "start_on": "2026-12-24",
+          "end_on": "2026-12-24",
+          "table_when": "Thu, Dec 24, 9:30 a.m. to 4 p.m.",
+          "answer_when": "Dec 24 only",
+          "free": true,
+          "cost_note": "Free for everyone that day, the museum says. Children under 12 are free any day.",
+          "kids": [
+            "An art museum known for its Louis Comfort Tiffany collection; better for ages 8 and up, in our view",
+            "The museum says a visit takes about 90 minutes to two hours, films included; plan less with small kids"
+          ],
+          "extra": "Food. Parking is free in the Park Place garage on Canton Avenue.",
+          "watch": "Parking behind the museum is limited. We found no stroller rules.",
+          "observed_on": "2026-12-19",
+          "sources": [
+            {
+              "label": "Morse Museum 2026-2027 season (Christmas Eve)",
+              "url": "https://morsemuseum.org/the-morse-museums-2026-2027-season-of-exhibitions-and-programs/"
+            },
+            {
+              "label": "Morse Museum, plan your visit",
+              "url": "https://morsemuseum.org/plan-your-visit"
+            },
+            {
+              "label": "Morse Museum FAQ (collection, visit length)",
+              "url": "https://morsemuseum.org/faqs/"
+            }
+          ]
         }
       ],
       "news": [
@@ -5399,11 +5614,6 @@
             "text": "we haven't checked for open tables. Drinks are extra. If a hotel also taxes its service charge, add a few dollars."
           },
           {
-            "label": "Dec 24 to 26 for 4",
-            "text": "≈ $393. Thu: Crayola Experience, 10 a.m. to 4 p.m., ≈ $124 plus tax. Fri: lunch at Rosen Plaza, ≈ $269 with tax and service, then the free Lake Eola tree show from 5:45 p.m. Sat: Now Snowing in Celebration from 5:30 p.m., free to enter, rides extra. Hotel, other meals and transport are extra. Staying to Dec 30? Our day-by-day plan has the Celebration snow on Tuesday instead, and the tree show again Wednesday.",
-            "more": true
-          },
-          {
             "label": "Other places open",
             "text": "News 6 lists P.F. Chang's, Red Lobster and Texas de Brazil among chains with places open that day. Call your location for hours.",
             "more": true
@@ -5466,8 +5676,15 @@
         "own_bullet": true,
         "low_note": "if all 4 have the brunch",
         "fee_note": "Rosen Plaza (27%) and Caribe Royale (18%) add service instead of a tip, counted here",
-        "more_label": "Dec 24 to 26, outings and one dinner: ≈ $393 for 4, plus tax at Crayola",
+        "more_label": "Chain restaurants open that day",
         "sources_note": "from three hotels' own pages, the tourism board, local guides and News 6; phone numbers read Dec 18"
+      },
+      "plan_bullet": {
+        "label": "Here Dec 24 and 25?",
+        "href": "#dec-24-and-25",
+        "link": "Our day-by-day plan",
+        "text": "≈ $252 for 4 in tickets plus tax, meals extra; a free version too",
+        "until": "2026-12-24"
       }
     },
     "san-antonio": {
