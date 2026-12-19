@@ -43,6 +43,109 @@
           "partial": true
         },
         {
+          "label": "Dec 24 and 25",
+          "in_days": true,
+          "ids": [],
+          "why": "both days, {cost:jungle-bells} in tickets, or {meal:Lapper+jungle-bells} with a burger dinner on Christmas Day. Thursday is free. Our estimate for 2 adults and kids 4 and 8. Parking, other food and getting around are extra.",
+          "until": "2026-12-24",
+          "lines": [
+            {
+              "label": "Thu, Dec 24",
+              "steps": [
+                {
+                  "at": "10 a.m.",
+                  "text": "free {link:old-town-lights|Old Town historic park}: a blacksmith shop, 1800s buildings and giant holiday displays. The museums' usual hours are 10 a.m. to 5 p.m.; no Dec 24 hours are posted."
+                },
+                {
+                  "at": "About 2 p.m.",
+                  "text": "after lunch, drive about 10 miles to {url:https://coronadovisitorcenter.com/listings/coronado-central-beach/|Coronado Central Beach}. It's free, with restrooms and free parking along Ocean Boulevard. Sunset is about 4:48 p.m."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "{link:del-lightshow|the Hotel del's light show}, beside the beach, free. It lasts 10 minutes and repeats every half hour to 9 p.m."
+                }
+              ]
+            },
+            {
+              "label": "Fri, Dec 25",
+              "steps": [
+                {
+                  "at": "About noon",
+                  "text": "{link:jungle-bells|the San Diego Zoo}, where Santa starts at noon: {cost:jungle-bells}, plus $16 parking. KPBS lists the zoo open from 9 a.m.; the zoo posts no opening time, so check first."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "the zoo's light shows begin, on the same ticket, and run to 8 p.m."
+                },
+                {
+                  "at": "About 6:30 p.m.",
+                  "text": "burgers at Lapper in Mission Valley, a short drive: {meal:Lapper} with tax and tip. Call first. Nearer, with more of an occasion: The Prado in Balboa Park, {meal:The Prado}. Book it; the last seating is 7 p.m."
+                }
+              ]
+            },
+            {
+              "label": "Cheaper Friday",
+              "text": "skate at {link:rady-ice-rink|Rady Children's Ice Rink} from noon instead, {cost:rady-ice-rink@2026-12-25} with skates, then walk {link:christmas-card-lane|Christmas Card Lane} after dark, free, about 20 miles north. That saves the zoo for Dec 29 or 30."
+            },
+            {
+              "label": "Rain?",
+              "steps": [
+                {
+                  "at": "Thursday",
+                  "text": "{url:https://www.fleetscience.org/hours-admission|the Fleet Science Center} in Balboa Park, ≈ $110 for 4 with one dome film. Usual hours are 10 a.m. to 5 p.m., and it lists only Thanksgiving and Christmas Day as closed."
+                },
+                {
+                  "at": "Friday",
+                  "text": "the zoo is mostly outdoors, and the museums in Balboa Park close. Try {url:https://sdmaritime.org/visit/general-admission/|the Maritime Museum's ships} downtown, ≈ $71 for 4 at the door. It opened on Christmas Day in 2024 but posts no holiday hours this year, so call first."
+                }
+              ]
+            },
+            {
+              "label": "One big outing",
+              "text": "{link:legoland-bricktacular|LEGOLAND} lists 10 a.m. to 7 p.m. both days, {cost:legoland-bricktacular} online, with snow at the LEGO tree at 5 p.m. Its schedule doesn't name the holiday, so confirm."
+            }
+          ]
+        },
+        {
+          "label": "Christmas Day",
+          "in_days": true,
+          "ids": [],
+          "why": "{cost:jungle-bells} in tickets, or {meal:Lapper+jungle-bells} with a burger dinner. Our estimate for 2 adults and kids 4 and 8. Parking, other food and getting around are extra.",
+          "from": "2026-12-25",
+          "until": "2026-12-25",
+          "lines": [
+            {
+              "label": "Today, in order",
+              "steps": [
+                {
+                  "at": "About noon",
+                  "text": "{link:jungle-bells|the San Diego Zoo}, where Santa starts at noon: {cost:jungle-bells}, plus $16 parking. KPBS lists the zoo open from 9 a.m.; the zoo posts no opening time, so check first."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "the zoo's light shows begin, on the same ticket, and run to 8 p.m."
+                },
+                {
+                  "at": "About 6:30 p.m.",
+                  "text": "burgers at Lapper in Mission Valley, a short drive: {meal:Lapper} with tax and tip. Call first. Nearer, with more of an occasion: The Prado in Balboa Park, {meal:The Prado}. Book it; the last seating is 7 p.m."
+                }
+              ]
+            },
+            {
+              "label": "Cheaper today",
+              "text": "skate at {link:rady-ice-rink|Rady Children's Ice Rink} from noon instead, {cost:rady-ice-rink@2026-12-25} with skates, then walk {link:christmas-card-lane|Christmas Card Lane} after dark, free, about 20 miles north. That saves the zoo for Dec 29 or 30."
+            },
+            {
+              "label": "Rain?",
+              "text": "the zoo is mostly outdoors, and the museums in Balboa Park close. Try {url:https://sdmaritime.org/visit/general-admission/|the Maritime Museum's ships} downtown, ≈ $71 for 4 at the door. It opened on Christmas Day in 2024 but posts no holiday hours this year, so call first."
+            },
+            {
+              "label": "One big outing",
+              "text": "{link:legoland-bricktacular|LEGOLAND} lists 10 a.m. to 7 p.m. today, {cost:legoland-bricktacular} online, with snow at the LEGO tree at 5 p.m. Its schedule doesn't name the holiday, so confirm."
+            }
+          ]
+        },
+        {
           "label": "Dec 26 to 30",
           "ids": [],
           "why": [
@@ -200,13 +303,21 @@
         },
         "items": [
           {
+            "id": "old-town-lights",
+            "short": "Old Town holiday displays",
+            "read": "2026-12-19",
+            "dec24": "displays 10 a.m. to 9 p.m.; museums usually 10 a.m. to 5 p.m.",
+            "dec25": "open",
+            "dec25_note": "displays 10 a.m. to 9 p.m.; park museums closed",
+            "dec24_pick": true
+          },
+          {
             "id": "jungle-bells",
             "short": "San Diego Zoo",
             "read": "2026-12-14",
             "dec24": "Santa's Factory noon to 4 p.m.; no Jungle Bells that night",
             "dec25": "open",
-            "dec25_note": "Jungle Bells lights to 8 p.m.; Santa's Factory noon to 8 p.m.; opening time not posted",
-            "dec24_pick": true,
+            "dec25_note": "9 a.m. to 8 p.m., per KPBS; Santa noon to 8 p.m., light shows from 5 p.m.",
             "dec25_pick": true
           },
           {
@@ -257,7 +368,8 @@
             "short": "SeaWorld Christmas Celebration",
             "dec24": "park hours not posted",
             "dec25": "open",
-            "dec25_note": "park hours not posted"
+            "dec25_note": "park hours not posted",
+            "dec24_check": true
           },
           {
             "id": "wild-holidays",
@@ -277,7 +389,8 @@
           }
         ],
         "by_day": true,
-        "by_day_note": "LEGOLAND, SeaWorld, the Hotel del and Christmas Card Lane list these days in their daily schedules without naming the holiday, so confirm."
+        "by_day_note": "LEGOLAND, SeaWorld, the Hotel del and Christmas Card Lane list these days in their daily schedules without naming the holiday, so confirm.",
+        "cost_groups": true
       },
       "events": [
         {
@@ -1059,7 +1172,8 @@
               "text": "Santa's Factory: Christmas Eve noon to 4 p.m. (no Jungle Bells that night); Christmas Day noon to 8 p.m.",
               "until": "2026-12-25"
             },
-            "We didn't confirm which Value Days fall in these dates."
+            "We didn't confirm which Value Days fall in these dates.",
+            "KPBS, the local public radio station, lists zoo hours as 9 a.m. to 8 p.m. on these days; the zoo's own pages gave no opening time."
           ],
           "observed_on": "2026-12-14",
           "sources": [
@@ -1074,6 +1188,10 @@
             {
               "label": "Zoo parking (read Dec 14)",
               "url": "https://zoo.sandiegozoo.org/plan-your-visit"
+            },
+            {
+              "label": "KPBS listing: zoo hours (read Dec 19)",
+              "url": "https://www.kpbs.org/events/ongoing/jungle-bells-at-san-diego-zoo-2026"
             }
           ]
         },
@@ -1598,6 +1716,54 @@
           ]
         },
         {
+          "id": "old-town-lights",
+          "name": "Old Town Historic Park and Fiesta of Lights",
+          "table_name": "Old Town and Fiesta of Lights",
+          "place": "Old Town San Diego State Historic Park; displays at 2829 Juan St",
+          "table_place": "Old Town",
+          "dates": [
+            "Displays daily to Jan 6, 2027, 10 a.m. to 9 p.m.; park museums usually 10 a.m. to 5 p.m.",
+            {
+              "text": "The museums close on Christmas Day.",
+              "until": "2026-12-25"
+            }
+          ],
+          "table_when": "Daily to Jan 6, 10 a.m. to 9 p.m.",
+          "answer_when": "daily to Jan 6",
+          "start_on": "2026-12-18",
+          "end_on": "2027-01-03",
+          "free": true,
+          "cost_note": "Free to explore, per the San Diego Museum Council. The Whaley House charges admission.",
+          "kids": [
+            "A blacksmith shop, Thursdays to Saturdays, and 1800s buildings to walk through",
+            "Oversized holiday displays, many painted by local artists; they're lit after sunset"
+          ],
+          "extra": "Food, shops and the Whaley House. The park lists free lots, up to 4 hours.",
+          "extra_stale": "Food, shops and the Whaley House.",
+          "watch": [
+            "The stagecoach museum (Seeley Stable) and La Casa de Estudillo open only on weekends. Hours depend on staffing, so call 619‑668‑5422. The displays' listing gives no price. We found no stroller notes."
+          ],
+          "observed_on": "2026-12-19",
+          "sources": [
+            {
+              "label": "California State Parks: Old Town (hours, holiday closings, parking)",
+              "url": "https://www.parks.ca.gov/oldtownsandiego"
+            },
+            {
+              "label": "California State Parks: museums and exhibits (Oct 3 copy)",
+              "url": "https://www.parks.ca.gov/?page_id=28008"
+            },
+            {
+              "label": "Visit San Diego: Fiesta of Lights",
+              "url": "https://www.sandiego.org/events-festivals/fiesta-of-lights-christmas-in-old-town/9d952c1cee7d11f1a7f2"
+            },
+            {
+              "label": "San Diego Museum Council guide (Sept 2025)",
+              "url": "https://sandiegomuseumcouncil.org/museum-fun-with-my-kids-old-town-san-diego-state-historic-park/"
+            }
+          ]
+        },
+        {
           "id": "swiss-winter-village",
           "name": "Swiss Winter Village",
           "place": "Liberty Station, Point Loma",
@@ -1800,14 +1966,9 @@
           "until": "2026-12-23"
         },
         {
-          "id": "jungle-bells",
+          "id": "old-town-lights",
           "label": "Our pick for under 6",
-          "note": [
-            {
-              "text": "at the zoo: Santa noon to 4 p.m. on Christmas Eve, no light show that night; {cost:jungle-bells}",
-              "until": "2026-12-24"
-            }
-          ],
+          "note": "free: giant holiday displays, 10 a.m. to 9 p.m.; then {link:del-lightshow|the Hotel del's light show} from 5 p.m., also free",
           "from": "2026-12-24",
           "until": "2026-12-24"
         },
@@ -1821,7 +1982,7 @@
         {
           "id": "jungle-bells",
           "label": "Open Christmas Day",
-          "note": "at the zoo: Santa noon to 8 p.m., light shows from 5 p.m.; plus the ice rink, LEGOLAND and 4 more",
+          "note": "at the zoo: Santa noon to 8 p.m., light shows from 5 p.m.; plus the ice rink, LEGOLAND and 5 more",
           "until": "2026-12-25",
           "days_link": true
         }

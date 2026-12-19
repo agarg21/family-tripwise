@@ -262,9 +262,10 @@ export function validateChristmasDays(city) {
     if (it.read !== undefined && !ISO.test(it.read)) errors.push(`christmas_days ${it.id}: read must be an ISO date`);
     if (/\$\d/.test(`${it.dec24 ?? ""} ${it.dec24_note ?? ""} ${it.dec25_note ?? ""} ${it.dec24_cost ?? ""} ${it.dec25_cost ?? ""}`)) errors.push(`christmas_days ${it.id}: holds a price`);
   }
+  // With cost_groups the lists sort by price, so the label alone marks the pick; else it is listed first.
   for (const [pick, on] of [["dec24_pick", (it) => it.dec24 && it.dec24 !== "closed"], ["dec25_pick", (it) => it.dec25 === "open"]]) {
     const picked = (block.items ?? []).filter((it) => it[pick]);
-    if (picked.length > 1 || (picked.length && block.items.find(on) !== picked[0])) errors.push(`christmas_days: ${pick} marks one outing, listed first that day`);
+    if (picked.length > 1 || (picked.length && (block.cost_groups ? !on(picked[0]) : block.items.find(on) !== picked[0]))) errors.push(`christmas_days: ${pick} marks one outing, listed first that day`);
   }
   return errors;
 }
@@ -345,7 +346,7 @@ function christmasDaysSection(city, events, today, link, plan = "") {
       const ev = stepped(city.events.find((x) => x.id === it.id), iso);
       const isFree = ev.free || ev.free_with || ev.cost_label?.startsWith("Free");
       const when = `${upperFirst(e(end(text(it) ?? "open")))}.`.replace(/(\.?)\*\.$/, ".*").replace(/(\d) ([ap]\.m\.)/g, "$1&nbsp;$2");
-      const note = sold ? "" : figure ? (rest ? `Price ${rest}` : "") : ev.free || (isFree && ev.cost_label && /\bfree\b/i.test(when)) ? "" : cost.replace(/<\/?strong>/g, "") || `${e(ev.cost_label ?? "Check the price live")}.`;
+      const note = sold ? "" : figure ? (/^\(.*\)\.?$/.test(rest) ? rest.replace(/^\((.*)\)\.?$/, "$1.") : rest ? `Price ${rest}` : "") : ev.free || (isFree && ev.cost_label && /\bfree\b/i.test(when)) ? "" : cost.replace(/<\/?strong>/g, "") || `${e(ev.cost_label ?? "Check the price live")}.`;
       const right = sold ? "Sold out" : figure ? figure.replace(/(?: |&nbsp;)for(?: |&nbsp;)4\.?$/, "") : ev.free ? "Free" : "";
       return { low: figure ? Number(figure.match(/\$([\d,]+)/)[1].replace(",", "")) : Infinity, paid: Boolean(figure) || !(isFree || ev.cost_label === "No ticket listed"),
         html: `<li><span>${pickLabel(it, iso)}${shortLink(it)}</span> ${right ? `<strong class="holiday-day-cost">${right}</strong> ` : ""}<span class="holiday-day-when">${when}${note ? ` ${note}` : ""}</span></li>` };
