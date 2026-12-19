@@ -2465,3 +2465,31 @@ test("San Antonio, Dec 24 and 25 (read Dec 19): totals follow the cards and the 
   assert.match(page("2026-12-26"), /id="missions-break"/);
   assert.doesNotMatch(page("2026-12-26"), /Plans for (?:Dec 24 and 25|Christmas Day)|#dec-24-and-25|id="tower-christmas"|Christmas Day|Christmas Eve/);
 });
+
+test("Day cards: columns follow the list lengths, every outing stays, and Not on closes the card (design P2, 12-19)", () => {
+  const rows = (html) => (html.match(/<li>/g) ?? []).length;
+  let split = 0;
+  for (const slug of Object.keys(data.cities)) for (const d of ["2026-12-19", "2026-12-24", "2026-12-25"]) {
+    const page = holidayCityPage(slug, data, d);
+    const groups = [...page.matchAll(/<div class="holiday-day-groups([^"]*)">(?:<div><h4>(Free[^<]*)<\/h4>(.*?)<\/ul><\/div>)?(?:<div><h4>Tickets[^<]*<\/h4>(.*?)<\/ul><\/div>)?(\s*<p class="holiday-day-off">[^\n]*?<\/p>)?<\/div>/g)];
+    assert.equal(groups.length, (page.match(/class="holiday-day-groups/g) ?? []).length, `${slug} ${d}: a group did not parse`);
+    if (data.cities[slug].christmas_days?.cost_groups) assert.ok(groups.length, `${slug} ${d}`);
+    for (const [, layout, , freeHtml = "", paidHtml = ""] of groups) {
+      // Lines in a half-width column: each name, then its hours and notes.
+      const lines = (html) => rows(html) + [...html.matchAll(/holiday-day-when">(.*?)<\/span><\/li>/g)].reduce((n, [, t]) => n + Math.ceil(t.replace(/<[^>]+>/g, "").replace(/&[a-z#0-9]+;/g, " ").length / 58), 0);
+      const [free, paid] = [lines(freeHtml), lines(paidHtml)];
+      const note = `${slug} ${d}: ${free}|${paid}`;
+      if (!free || !paid) assert.equal(layout, "", note);
+      else if (rows(paidHtml) >= 3 && paid >= free * 1.6) assert.equal(layout, " holiday-day-split", note);
+      else assert.equal(layout, paid - free >= 4 ? " holiday-day-short-free" : free - paid >= 4 ? " holiday-day-short-paid" : "", note);
+      split += layout.includes("holiday-day-split") ? 1 : 0;
+    }
+    // "Not on" comes after both lists, so it is last on a phone, and only once per card.
+    for (const card of page.split('<div class="holiday-card"><h3>').slice(1)) {
+      const [own] = card.split("</section>");
+      assert.ok((own.match(/class="holiday-day-off"/g) ?? []).length <= 1);
+      if (own.includes("holiday-day-off")) assert.ok(own.indexOf("holiday-day-off") > own.lastIndexOf("<h4>"), `${slug} ${d}`);
+    }
+  }
+  assert.ok(split >= 10);
+});

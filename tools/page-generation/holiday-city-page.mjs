@@ -352,28 +352,39 @@ function christmasDaysSection(city, events, today, link, plan = "") {
       const when = `${upperFirst(e(end(text(it) ?? "open")))}.`.replace(/(\.?)\*\.$/, ".*").replace(/(\d) ([ap]\.m\.)/g, "$1&nbsp;$2");
       const note = sold ? "" : figure ? (/^\(.*\)\.?$/.test(rest) ? rest.replace(/^\((.*)\)\.?$/, "$1.") : rest ? `Price ${rest}` : "") : ev.free || freeDay || (isFree && ev.cost_label && /\bfree\b/i.test(when)) ? "" : cost.replace(/<\/?strong>/g, "") || (block.show_check ? "" : `${e(ev.cost_label ?? "Check the price live")}.`);
       const right = sold ? "Sold out" : figure ? figure.replace(/(?: |&nbsp;)for(?: |&nbsp;)4\.?$/, "") : ev.free || freeDay ? "Free" : block.show_check ? (isFree ? "Free entry" : "Check live") : "";
-      return { low: figure ? Number(figure.match(/\$([\d,]+)/)[1].replace(",", "")) : Infinity, paid: Boolean(figure) || !(isFree || ev.cost_label === "No ticket listed"),
+      const plainLength = (html) => html.replace(/<[^>]+>/g, "").replace(/&[a-z#0-9]+;/g, " ").length;
+      return { chars: plainLength(`${when} ${note}`), low: figure ? Number(figure.match(/\$([\d,]+)/)[1].replace(",", "")) : Infinity, paid: Boolean(figure) || !(isFree || ev.cost_label === "No ticket listed"),
         html: `<li><span>${pickLabel(it, iso)}${shortLink(it)}</span> ${right ? `<strong class="holiday-day-cost">${right}</strong> ` : ""}<span class="holiday-day-when">${when}${note ? ` ${upperFirst(note)}` : ""}</span></li>` };
     };
-    const costGroups = (list, iso, text) => {
+    // Desktop columns (design P2, 12-19): a clearly longer paid list splits in two beside the free one (holiday-day-split), and the
+    // "Not on" line (off) sits under whichever column is at least four lines shorter. On phones everything stacks with "Not on" last.
+    const costGroups = (list, iso, text, off = "") => {
       const rows = list.map((it) => costRow(it, iso, text));
       const group = (name, part) => (part.length ? `<div><h4>${name}</h4><ul class="holiday-day-rows">${part.map((x) => x.html).join("")}</ul></div>` : "");
       const noTicket = list.some((it) => open.get(it.id).cost_label === "No ticket listed");
-      return `<div class="holiday-day-groups">${group(noTicket ? "Free or no ticket listed" : "Free", rows.filter((x) => !x.paid))}${group("Tickets for 4, lowest first", rows.filter((x) => x.paid).sort((a, b) => (a.low === b.low ? 0 : a.low - b.low)))}</div>`;
+      const free = rows.filter((x) => !x.paid);
+      const paid = rows.filter((x) => x.paid).sort((a, b) => (a.low === b.low ? 0 : a.low - b.low));
+      // About how many lines each list takes in a half-width column: the name, then its hours and notes.
+      const lines = (part) => part.reduce((n, x) => n + 1 + Math.ceil(x.chars / 58), 0);
+      const gap = free.length && paid.length ? lines(paid) - lines(free) : 0;
+      const layout = gap > 0 && paid.length >= 3 && lines(paid) >= lines(free) * 1.6 ? " holiday-day-split" : gap >= 4 ? " holiday-day-short-free" : gap <= -4 ? " holiday-day-short-paid" : "";
+      return `<div class="holiday-day-groups${layout}">${group(noTicket ? "Free or no ticket listed" : "Free", free)}${group("Tickets for 4, lowest first", paid)}${off}</div>`;
     };
-    const dayList = (list, iso, text) => (block.cost_groups ? costGroups(list, iso, text) : `<ul class="holiday-picks">${list.map((it) => dayLine(it, iso, text)).join("")}</ul>`);
+    const dayList = (list, iso, text, off) => (block.cost_groups ? costGroups(list, iso, text, off) : `<ul class="holiday-picks">${list.map((it) => dayLine(it, iso, text)).join("")}</ul>`);
     // dec24_check (opt-in, persona P2, Chicago 12-16): outings without posted Christmas Eve hours get their own list under the firm ones.
     // day_lead: one plain line on top of the Christmas Day card.
     const dayCard = (name, iso, on, off, text, offText) => {
       const check = iso === eve ? on.filter((it) => it.dec24_check) : [];
+      const offLine = off.length ? `
+            <p class="holiday-day-off"><strong>Not on:</strong> ${off.map(offText).join("; ")}.</p>` : "";
+      const offIn = block.cost_groups ? offLine : "";
       return `
           <div class="holiday-card"><h3>${name}, ${e(day(iso))}</h3>${iso === xmas && block.day_lead ? `
             <p>${e(block.day_lead)}</p>` : ""}${block.cost_groups && block.regular_note && on.some((it) => /\*/.test(text(it) ?? "")) ? `
             <p class="holiday-note">${e(block.regular_note)}</p>` : ""}
-            ${dayList(on.filter((it) => !check.includes(it)), iso, text)}${check.length ? `
+            ${dayList(on.filter((it) => !check.includes(it)), iso, text, check.length ? "" : offIn)}${check.length ? `
             <p><strong>No hours posted, so check first:</strong></p>
-            ${dayList(check, iso, text)}` : ""}${off.length ? `
-            <p><strong>Not on:</strong> ${off.map(offText).join("; ")}.</p>` : ""}</div>`;
+            ${dayList(check, iso, text, offIn)}` : ""}${block.cost_groups ? "" : offLine}</div>`;
     };
     // An outing with a Christmas Eve line above lacks only its Christmas Day hours (DC 12-15: the ballet, Enchant).
     // Then the two gaps are list lines, not one long grey note (design P2).
