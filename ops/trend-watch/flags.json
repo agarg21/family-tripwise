@@ -1,6 +1,41 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-808aebc0ca",
+      "city": "New York City",
+      "title": "America's #1 snow destination for 2026 is a 2 hour trip from NYC — with frozen Lake Superior caves, dog sledding, and 200+ inches of powder",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/americas-1-snow-destination-for-2026-is-a-2-hour-trip-from-nyc-with-frozen-lake-superior-caves-dog-sledding-and-200-inches-of-powder/",
+          "published": "2026-12-19T13:00Z"
+        }
+      ],
+      "first_seen": "2026-12-19T13:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:snow,winter wonderland"
+        ],
+        "novelty": [
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:december 4"
+        ]
+      },
+      "matched_terms": [
+        "snow",
+        "winter wonderland",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
