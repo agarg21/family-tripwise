@@ -13,4 +13,6 @@ For the day plan on site/holidays/chicago-christmas-with-kids.html (QUEUE G16). 
 | Dan Ryan Woods Kwanzaa, Dec 29 | Forest Preserves release (Lansing Journal, Dec 3) and Daily Northwestern: 4 to 8 p.m.; Mommy Poppins: 10 a.m. to 2 p.m.; official page robots-blocked | Conflict: not published |
 | NaperLights, Naperville | Only an independent real-estate guide readable | Not published |
 
-Obama Presidential Center facts: read Dec 17 (fresh-items.json, not re-read). Not opened: chicago.gov rink page and news release (client_error, no retry). Plan sums: Children's Museum $84 to $100, ZooLights $28 to $48, rink rentals 4 x $18 + $1 = $73, conservatory $25.
+Obama Presidential Center facts: read Dec 17 (fresh-items.json, not re-read). Not opened: chicago.gov rink page and news release (client_error, no retry). Also on those pages: theMART has Riverwalk speakers and a ramp on the west side of Franklin St, no weather notes; the rink has check-in 30 minutes before, no refunds unless it closes, season subject to weather (Sun-Times); DuSable lists performances, no ages, stroller or parking notes.
+
+Plan sums (visitor prices): Children's Museum $100 ($84 with Illinois ID), ZooLights $28 to $48, rink rentals 4 x $18 + $1 = $73 (4 x $22 + $1 = $89 if a holiday rate applies), conservatory $25: $226 to $262.

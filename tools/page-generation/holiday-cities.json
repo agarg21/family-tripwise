@@ -12600,26 +12600,26 @@
           "ids": [],
           "why": [
             {
-              "text": "one plan a day, ≈ $210 to $246 for 4 in tickets and skate rental. Tuesday is free. Food, parking and transit are extra.",
+              "text": "one plan a day, from ≈ $226 to $262 for 4 in tickets and skate rental, or $16 less with Illinois ID. Tuesday is free. Food, parking and transit are extra. Checked Dec 14 to 19.",
               "until": "2026-12-26"
             },
             {
-              "text": "one plan a day, ≈ $126 to $146 for 4 in tickets and skate rental. Tuesday is free. Food, parking and transit are extra.",
+              "text": "one plan a day, from ≈ $126 to $162 for 4 in tickets and skate rental. Tuesday is free. Food, parking and transit are extra. Checked Dec 14 to 19.",
               "from": "2026-12-27",
               "until": "2026-12-27"
             },
             {
-              "text": "one plan a day, from ≈ $98 for 4 in tickets and skate rental. Tuesday is free. Food, parking and transit are extra.",
+              "text": "one plan a day, from ≈ $98 to $114 for 4 in tickets and skate rental. Tuesday is free. Food, parking and transit are extra. Checked Dec 14 to 19.",
               "from": "2026-12-28",
               "until": "2026-12-28"
             },
             {
-              "text": "two easy days, from ≈ $25 for 4 in tickets. Today is free. Food, parking and transit are extra.",
+              "text": "two easy days, from ≈ $25 for 4 in tickets. Today is free. Food, parking and transit are extra. Checked Dec 14 to 19.",
               "from": "2026-12-29",
               "until": "2026-12-29"
             },
             {
-              "text": "an easy day, from ≈ $25 for 4 in tickets. Food, parking and transit are extra.",
+              "text": "an easy day, from ≈ $25 for 4 in tickets. Food, parking and transit are extra. Checked Dec 14 to 19.",
               "from": "2026-12-30",
               "until": "2026-12-30"
             }
@@ -12630,7 +12630,7 @@
               "label": "Sat, Dec 26",
               "text": [
                 {
-                  "text": "{link:ccm-winter-weeks|the Children's Museum} at Navy Pier, 10 a.m. to 5 p.m., with a crown craft table, {cost:ccm-winter-weeks}. Night owls: the Pier's free fireworks are at 8 p.m.",
+                  "text": "{link:ccm-winter-weeks|the Children's Museum} at Navy Pier, 10 a.m. to 5 p.m., with a crown craft table: ≈ $100 for 4, or ≈ $84 for 4 with Illinois ID. Night owls: the Pier's free fireworks are at 8 p.m.",
                   "until": "2026-12-26"
                 }
               ]
@@ -12639,7 +12639,7 @@
               "label": "Sun, Dec 27",
               "text": [
                 {
-                  "text": "Lincoln Park Zoo by day is free, 10 a.m. to 3 p.m. Come back for {link:zoolights|ZooLights} from 4:30 p.m., {cost:zoolights} bought ahead.",
+                  "text": "{link:zoolights|Lincoln Park Zoo} by day is free, 10 a.m. to 3 p.m. Take a rest break, then its ZooLights from 4:30 p.m., {cost:zoolights} bought ahead. Zoo parking is $35 to $45 a day.",
                   "until": "2026-12-27"
                 }
               ]
@@ -12648,7 +12648,7 @@
               "label": "Mon, Dec 28",
               "text": [
                 {
-                  "text": "{link:mccormick-rink|outdoor skating at Millennium Park}, from 11 a.m., ≈ $73 for 4 with rental skates, or free with your own. Reserve online.",
+                  "text": "{link:mccormick-rink|outdoor skating at Millennium Park}, ≈ $73 for 4 with rental skates, or ≈ $89 for 4 if holiday prices apply. Own skates: free at 11 a.m. Rentals start at youth size 8; a skate aid for kids under 42 inches is $11. Reserve online.",
                   "until": "2026-12-28"
                 }
               ]
@@ -12657,7 +12657,7 @@
               "label": "Tue, Dec 29",
               "text": [
                 {
-                  "text": "free {link:dusable-kwanzaa|Kwanzaa celebration at the DuSable museum}, from 10 a.m., with drumming and a children's storytime. Then {link:obama-holidays|a free holiday photo stop at the Obama Center}, 1 to 4 p.m. Both are on the South Side.",
+                  "text": "free {link:dusable-kwanzaa|Kwanzaa celebration at the DuSable museum}, from 10 a.m., with drumming and a children's storytime (time not posted). Reserve first. Then {link:obama-holidays|a free holiday photo stop at the Obama Center}, 1 to 4 p.m. (garage from $22). Both are on the South Side.",
                   "until": "2026-12-29"
                 }
               ]
@@ -12673,13 +12673,13 @@
             },
             {
               "label": "If it rains or it's too cold",
-              "text": "{link:winter-wonderfest|indoor skating at Navy Pier's Winter WonderFest}, {cost:winter-wonderfest}. The lower price needs 48 hours' notice."
+              "text": "{link:winter-wonderfest|indoor skating at Navy Pier's Winter WonderFest}, ≈ $128 for 4 on the day or ≈ $108 for 4 booked 48 hours ahead. Cheaper, any day but Tuesday: {link:garfield-winter-show|the flower show}."
             },
             {
               "label": "Learn to skate for free",
               "text": [
                 {
-                  "text": "{link:mccormick-rink|beginner lessons at Millennium Park}, skates included, 9 to 10 a.m. Sat and Sun, per the Sun-Times. Register first.",
+                  "text": "{link:mccormick-rink|beginner lessons at Millennium Park}, skates included, 9 to 10 a.m. Dec 26 and 27, per the Sun-Times. Register first.",
                   "until": "2026-12-26"
                 },
                 {
@@ -12693,7 +12693,7 @@
               "label": "Free after dark",
               "text": [
                 {
-                  "text": "{link:art-on-the-mart|the Nutcracker on a giant building} by the river, Sat and Sun, 7:30 to 8 p.m.",
+                  "text": "{link:art-on-the-mart|the Nutcracker on a giant building} by the river, Dec 26 and 27, 7:30 to 8 p.m.",
                   "until": "2026-12-26"
                 },
                 {
@@ -12733,7 +12733,7 @@
             "ccm-winter-weeks"
           ],
           "why": [
-            "Indoor play, {cost:ccm-winter-weeks}; strollers allowed.",
+            "Indoor play, {cost:ccm-winter-weeks} (lower with Illinois ID); strollers allowed.",
             {
               "text": "Closed Christmas Day.",
               "until": "2026-12-25"
@@ -12791,7 +12791,8 @@
             "dec24": "10 a.m. to 2 p.m. (Navy Pier itself lists 11 a.m., so check before coming for 10); indoors, dance party at 11:15 a.m.",
             "dec25": "closed",
             "dec24_pick": true,
-            "read": "2026-12-17"
+            "read": "2026-12-17",
+            "day_note": true
           },
           {
             "id": "griffin-msi",
@@ -13193,7 +13194,7 @@
             "A half hour each night"
           ],
           "extra": "Food and getting there.",
-          "watch": "An accessible ramp is on the west side of Franklin Street. The page has no weather or Christmas notes, so check before you go on Dec 24 or 25.",
+          "watch": "An accessible ramp is on the west side of Franklin Street. The page has no weather or Christmas notes, so check before you go on Dec 24 or 25. One line of the calendar page runs to Dec 31; we list the visit page's last date, when the Nutcracker ends.",
           "observed_on": "2026-12-19",
           "sources": [
             {
@@ -13248,8 +13249,8 @@
           "dates": "Nov 20, 2026 to Jan 31, 2027, weather permitting; 90-minute sessions daily from 11 a.m.",
           "start_on": "2026-11-20",
           "end_on": "2027-01-31",
-          "free_with": "Free with your own skates Mon to Thu",
-          "cost_note": "Everyone needs an online reservation. The page doesn't say which dates count as holidays, so check the price shown for your day.",
+          "free_with": "Free Mon to Thu, own skates",
+          "cost_note": "With your own skates it's free Mon to Thu except holidays, and at the 11 a.m. session on any day. Everyone needs an online reservation. The page doesn't say which dates count as holidays, so check the price shown for your day.",
           "kids": [
             "Skating at Millennium Park, outdoors; rental skates start at youth size 8",
             "Free beginner lessons with skates included, 9 to 10 a.m. Sat and Sun, per the Sun-Times; register first, 20 kids or adults per level"
@@ -13278,7 +13279,7 @@
           "table_when": "Nov 20 to Jan 31",
           "cost_low": 73,
           "cost_high": 89,
-          "cost_priced": "Own skates: free Mon to Thu; $5 each Fri to Sun and holidays, except the 11 a.m. session, which is always free. Rental skates: $18 each Mon to Thu, $22 Fri to Sun and holidays, plus a $1 fee per order.",
+          "cost_priced": "Own skates: $5 each Fri to Sun and holidays. Rental skates: $18 each Mon to Thu, $22 Fri to Sun and holidays, plus a $1 fee per order.",
           "extra_stale": "Skate aids and lockers cost extra; check live."
         },
         {
@@ -13378,7 +13379,7 @@
             }
           ],
           "sensory_until": "2026-11-24",
-          "extra": "Parking: limited paid lot on Cannon Drive, price not listed, not included in tickets.",
+          "extra": "Zoo parking: first half hour free, then $35 to $45 a day (zoo hours page, read Dec 19). It's a limited lot on Cannon Drive, not included in tickets; the ZooLights page lists no price of its own.",
           "cost_note": "Every person needs a ticket, including babies. The page doesn't say which dates cost what.",
           "cost_priced": "$7 to $12 bought ahead, by date; $20 on the day or for a flexible ticket. Any gate tickets left are cash only.",
           "watch": [
@@ -13416,7 +13417,9 @@
               "label": "Lincoln Park Zoo hours (read Dec 19)",
               "url": "https://www.lpzoo.org/visit/hours-location/"
             }
-          ]
+          ],
+          "extra_stale": "Parking: limited paid lot on Cannon Drive, not included in tickets; check live.",
+          "extra_observed_on": "2026-12-19"
         },
         {
           "id": "long-grove-vintage-holidays",
@@ -14630,14 +14633,14 @@
         {
           "id": "zoolights",
           "label": "Our pick for under 6",
-          "note": "{cost:zoolights} bought ahead, Santa nightly to Dec 23. From Dec 26: {link:ccm-winter-weeks|the Children's Museum}, {cost:ccm-winter-weeks}",
+          "note": "{cost:zoolights} bought ahead, Santa nightly to Dec 23. From Dec 26: {link:ccm-winter-weeks|the Children's Museum}, {cost:ccm-winter-weeks} (lower with Illinois ID)",
           "from": "2026-12-17",
           "until": "2026-12-23"
         },
         {
           "id": "ccm-winter-weeks",
           "label": "Our pick for under 6",
-          "note": "Christmas Eve 10 a.m. to 2 p.m. (Navy Pier lists 11 a.m., so check before coming for 10), {cost:ccm-winter-weeks}",
+          "note": "Christmas Eve 10 a.m. to 2 p.m. (Navy Pier lists 11 a.m., so check before coming for 10), {cost:ccm-winter-weeks} (lower with Illinois ID)",
           "from": "2026-12-24",
           "until": "2026-12-24"
         },
@@ -14646,21 +14649,21 @@
           "label": "Our pick for under 6",
           "note": [
             {
-              "text": "indoors, 10 a.m. to 5 p.m. to Dec 30, {cost:ccm-winter-weeks}",
+              "text": "indoors, 10 a.m. to 5 p.m. to Dec 30, {cost:ccm-winter-weeks} (lower with Illinois ID)",
               "until": "2026-12-30"
             },
             {
-              "text": "indoors, 10 a.m. to 2 p.m. on Dec 31, {cost:ccm-winter-weeks}",
+              "text": "indoors, 10 a.m. to 2 p.m. on Dec 31, {cost:ccm-winter-weeks} (lower with Illinois ID)",
               "from": "2026-12-31",
               "until": "2026-12-31"
             },
             {
-              "text": "indoors, noon to 5 p.m. on Jan 1, 10 to 5 on Jan 2 and 3, {cost:ccm-winter-weeks}",
+              "text": "indoors, noon to 5 p.m. on Jan 1, 10 to 5 on Jan 2 and 3, {cost:ccm-winter-weeks} (lower with Illinois ID)",
               "from": "2027-01-01",
               "until": "2027-01-01"
             },
             {
-              "text": "indoors, 10 a.m. to 5 p.m., last day Jan 3, {cost:ccm-winter-weeks}",
+              "text": "indoors, 10 a.m. to 5 p.m., last day Jan 3, {cost:ccm-winter-weeks} (lower with Illinois ID)",
               "from": "2027-01-02",
               "until": "2027-01-03"
             }
@@ -14887,7 +14890,7 @@
           },
           {
             "label": "Dec 24 to 26 for 4",
-            "text": "from ≈ $480. Thu: the Children's Museum, $100 at the out-of-state price; it closes at 2 p.m. Fri: Skydeck, from ≈ $112 (check its hours), then Fogo, ≈ $240 with tax and tip. Sat: ZooLights, from ≈ $28. Hotel, other meals and transport are extra.",
+            "text": "from ≈ $480. Thu: the Children's Museum, $100 at the out-of-state price; it closes at 2 p.m. Fri: Skydeck, from ≈ $112 (check its hours), then Fogo, ≈ $240 with tax and tip. Sat: ZooLights, from ≈ $28. Hotel, other meals and transport are extra. This is a shorter swap for our Dec 26 to 30 plan; the two share outings.",
             "more": true
           },
           {
