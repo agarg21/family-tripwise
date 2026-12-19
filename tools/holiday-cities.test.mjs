@@ -2001,6 +2001,7 @@ test("Boston, Dec 26 to 30 (read Dec 18): six new outings add up, the kids-free 
     assert.match(p, new RegExp(`${d <= 28 ? "One plan a day," : "(?:Two easy days|A free day), or"} ≈ \\$${d <= 26 ? ev["greenway-ferris-wheel"].cost_low + w.cost_steps[0].cost_low : w.cost_steps[0].cost_low} for 4 in tickets`, "i"), day);
     for (const [label, last] of [["Mon, Dec 28", 28], ["Tue, Dec 29", 29], ["Wed, Dec 30", 30]]) assert.equal(p.includes(`>${label}</strong>`), d <= last, `${day} ${label}`);
     assert.match(p, /#winterlights-bradley/, day);
+    assert.match(p, /timed tickets online[^|]*?none are sold at the gate\. No strollers/, day); // holds on every day the plan sends people there
   }
   assert.doesNotMatch(plan("2026-12-27"), /\bSat(urday)?\b/);
   assert.match(card("disney-on-ice", "2026-12-29"), /\$156 to \$236/);

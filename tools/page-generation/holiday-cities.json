@@ -2586,7 +2586,7 @@
           "ids": [],
           "why": [
             {
-              "text": "one plan a day, {cost:leu-by-day+kennedy-drone-show} in tickets. Saturday and Monday are paid; the other three days are free and start after lunch, so mornings are open for the pool or a nap. Food, parking, rides and any tax are extra.",
+              "text": "one plan a day, {cost:leu-by-day+kennedy-drone-show} in tickets. Saturday and Monday are paid; the other three days are free and start after lunch, so mornings are open. Food, parking, rides and any tax are extra.",
               "until": "2026-12-26"
             },
             {
@@ -2645,7 +2645,7 @@
                 },
                 {
                   "at": "6:50 p.m.",
-                  "text": "the drone show, on the same ticket. With a 4-year-old, skip it and head back, or come later in the day and stay; just know the center can fill up."
+                  "text": "the drone show, on the same ticket. With a 4-year-old, skip it and head back, or come later and stay. Buy a dated ticket first, and know that coming late could cost you the bus tour."
                 }
               ]
             },
@@ -14746,11 +14746,11 @@
               "label": "Getting there",
               "text": [
                 {
-                  "text": "Garfield Park has its own Green Line stop, Conservatory, and a free lot. Tuesday's two stops are on the South Side; we haven't checked transit there.",
+                  "text": "Garfield Park has its own Green Line stop, Conservatory, and parking at no charge. Tuesday's two stops are on the South Side; we haven't checked transit there.",
                   "until": "2026-12-29"
                 },
                 {
-                  "text": "Garfield Park has its own Green Line stop, Conservatory, and a free lot.",
+                  "text": "Garfield Park has its own Green Line stop, Conservatory, and parking at no charge.",
                   "from": "2026-12-30",
                   "until": "2026-12-30"
                 }
@@ -17512,14 +17512,14 @@
               "steps": [
                 {
                   "at": "Late morning",
-                  "text": "if you want an indoor stop, {link:museum-of-illusions|the Museum of Illusions} downtown, 10 a.m. to 8 p.m.: ≈ $67 to $109 for 4, by guide, not in our total. Then rest."
+                  "text": "if you want an indoor stop, {link:museum-of-illusions|the Museum of Illusions} downtown, 10 a.m. to 8 p.m.: ≈ $67 to $109 for 4, not in our total. Guides differ, so check live. Then rest."
                 },
                 {
                   "at": "4:30 p.m.",
-                  "text": "{link:winterlights-bradley|Winterlights} in Canton, a lit garden walk: ≈ $50 for 4 as we read its price list, because kids 15 and under go free from Dec 28. Before that it's ≈ $94 for 4."
+                  "text": "{link:winterlights-bradley|Winterlights} in Canton, a lit garden walk: ≈ $50 for 4 as we read its price list, because kids 15 and under go free from Dec 28."
                 },
                 {
-                  "at": "Before you go",
+                  "at": "Book ahead",
                   "text": "buy timed tickets online and check the start time; none are sold at the gate. No strollers: there are stairs. Wear boots."
                 }
               ]
@@ -17548,7 +17548,7 @@
                 },
                 {
                   "at": "Skipped Monday?",
-                  "text": "{link:winterlights-bradley|Winterlights} is open this evening too, ≈ $50 for 4. It costs more from Thursday."
+                  "text": "{link:winterlights-bradley|Winterlights} is open this evening too, ≈ $50 for 4. Buy timed tickets online first; none are sold at the gate. No strollers. It costs more from Thursday."
                 }
               ]
             },
