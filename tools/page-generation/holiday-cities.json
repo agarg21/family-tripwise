@@ -2586,7 +2586,7 @@
           "ids": [],
           "why": [
             {
-              "text": "one plan a day, {cost:leu-by-day+kennedy-drone-show} in tickets. Three of the five days are free. Food, parking, rides and any tax are extra.",
+              "text": "one plan a day, {cost:leu-by-day+kennedy-drone-show} in tickets. Saturday and Monday are paid; the other three days are free. Food, parking, rides and any tax are extra.",
               "until": "2026-12-26"
             },
             {
@@ -2595,8 +2595,13 @@
               "until": "2026-12-28"
             },
             {
-              "text": "free evening plans. Food and rides are extra.",
+              "text": "two free days. Food, rides and boats are extra.",
               "from": "2026-12-29",
+              "until": "2026-12-29"
+            },
+            {
+              "text": "a free day at Lake Eola. Food, parking and boats are extra.",
+              "from": "2026-12-30",
               "until": "2026-12-30"
             }
           ],
@@ -2604,46 +2609,75 @@
           "lines": [
             {
               "label": "Sat, Dec 26",
-              "text": [
+              "until": "2026-12-26",
+              "steps": [
                 {
-                  "text": "{link:leu-by-day|yeti hunt at Leu Gardens}, {cost:leu-by-day}: go in by 3 p.m., closes at 4. Then the free {link:winter-garden-holidays|light show in Winter Garden}, 6 to 9 p.m.",
-                  "until": "2026-12-26"
+                  "at": "About 1 p.m.",
+                  "text": "{link:leu-by-day|yeti hunt at Leu Gardens}, {cost:leu-by-day}: find 8 hidden yetis. Last entry is 3 p.m.; it closes at 4."
+                },
+                {
+                  "at": "6 p.m.",
+                  "text": "{link:winter-garden-holidays|the light show in Winter Garden}, free. It's about 25 minutes, on a loop to 9 p.m."
                 }
               ]
             },
             {
               "label": "Sun, Dec 27",
-              "text": [
+              "until": "2026-12-27",
+              "steps": [
                 {
-                  "text": "free {link:frontyard|Frontyard festival} downtown, 2 to 10 p.m., with Santa stories, crafts and snow at night.",
-                  "until": "2026-12-27"
+                  "at": "2 p.m.",
+                  "text": "{link:frontyard|Frontyard festival} downtown, free, to 10 p.m. Santa stories and crafts by day, snow at night."
+                },
+                {
+                  "at": "6:30 p.m.",
+                  "text": "stay for a free Greatest Showman sing-along, again at 7:45. No ticket needed."
                 }
               ]
             },
             {
               "label": "Mon, Dec 28",
-              "text": [
+              "until": "2026-12-28",
+              "steps": [
                 {
-                  "text": "{link:kennedy-drone-show|Kennedy Space Center and its 6:50 p.m. drone show}, {cost:kennedy-drone-show} plus $15 parking. About 50 miles each way. It can fill up, so buy ahead and arrive early.",
-                  "until": "2026-12-28"
+                  "at": "Morning",
+                  "text": "{link:kennedy-drone-show|Kennedy Space Center}, {cost:kennedy-drone-show} plus $15 parking, about 50 miles each way. It opens at 9 a.m. and can fill up, so buy ahead and arrive early. Join the bus tour's virtual queue once you're there."
+                },
+                {
+                  "at": "6:50 p.m.",
+                  "text": "the drone show, on the same ticket. That's a long day for a 4-year-old, so plan a rest."
                 }
               ]
             },
             {
               "label": "Tue, Dec 29",
-              "text": [
+              "until": "2026-12-29",
+              "steps": [
                 {
-                  "text": "free {link:disney-springs|Christmas trees at Disney Springs} by day, then {link:now-snowing|snow in Celebration} from 6 p.m. Parking is free at both. Rides and skating cost extra.",
-                  "until": "2026-12-29"
+                  "at": "Afternoon",
+                  "text": "{link:disney-springs|Christmas trees at Disney Springs}, free, with free parking. Pick up a map at The LEGO Store."
+                },
+                {
+                  "at": "6 p.m.",
+                  "text": "{link:now-snowing|snow in Celebration}, free, with free parking. It snows again at 7, 8 and 9. Rides and skating cost extra."
                 }
               ]
             },
             {
               "label": "Wed, Dec 30",
-              "text": [
+              "until": "2026-12-30",
+              "steps": [
                 {
-                  "text": "free {link:eola-tree-show|tree light show at Lake Eola}, first at 5:45 p.m. Downtown parking may cost extra.",
-                  "until": "2026-12-30"
+                  "at": "About 4 p.m.",
+                  "text": "{url:https://www.orlando.gov/Parks-the-Environment/Directory/Lake-Eola-Park|Lake Eola Park} downtown, free, with playgrounds for ages 2 to 5 and 5 to 12. {url:https://www.orlando.gov/Parks-the-Environment/Directory/Lake-Eola-Park/Rent-a-Swan-Boat-at-Lake-Eola|Swan boats} are $15 for 30 minutes, usually to 7 p.m."
+                },
+                {
+                  "at": "5:45 p.m.",
+                  "text": "{link:eola-tree-show|the tree light show}, free, just after sunset. It repeats hourly to 9:45."
+                },
+                {
+                  "at": "Missed Sunday?",
+                  "text": "{link:frontyard|Frontyard} is downtown too, 5 to 10 p.m."
                 }
               ]
             },
@@ -14600,46 +14634,75 @@
           "lines": [
             {
               "label": "Sat, Dec 26",
-              "text": [
+              "until": "2026-12-26",
+              "steps": [
                 {
-                  "text": "{link:ccm-winter-weeks|the Children's Museum} at Navy Pier, 10 a.m. to 5 p.m., with a crown craft table: ≈ $100 for 4, or ≈ $84 for 4 with Illinois ID. Night owls: the Pier's free fireworks are at 8 p.m.",
-                  "until": "2026-12-26"
+                  "at": "10 a.m.",
+                  "text": "{link:ccm-winter-weeks|the Children's Museum} at Navy Pier, to 5 p.m.: ≈ $100 for 4, or ≈ $84 for 4 with Illinois ID. The crown craft table runs 10 to noon and 1 to 3."
+                },
+                {
+                  "at": "8 p.m.",
+                  "text": "for night owls, free fireworks at the Pier."
                 }
               ]
             },
             {
               "label": "Sun, Dec 27",
-              "text": [
+              "until": "2026-12-27",
+              "steps": [
                 {
-                  "text": "{link:zoolights|Lincoln Park Zoo} by day is free, 10 a.m. to 3 p.m. Take a rest break, then its ZooLights from 4:30 p.m., {cost:zoolights} bought ahead. Zoo parking is $35 to $45 a day.",
-                  "until": "2026-12-27"
+                  "at": "About 1 p.m.",
+                  "text": "{link:lincoln-park-zoo-day|Lincoln Park Zoo}, free. Its indoor animal buildings close at 3 p.m. Parking is $35 to $45 a day."
+                },
+                {
+                  "at": "4:30 p.m.",
+                  "text": "after a warm-up break, {link:zoolights|ZooLights} at the same zoo, {cost:zoolights} bought ahead."
                 }
               ]
             },
             {
               "label": "Mon, Dec 28",
-              "text": [
+              "until": "2026-12-28",
+              "steps": [
                 {
-                  "text": "{link:mccormick-rink|outdoor skating at Millennium Park}, ≈ $73 for 4 with rental skates, or ≈ $89 for 4 if holiday prices apply. Own skates: free at 11 a.m. Rentals start at youth size 8; a skate aid for kids under 42 inches is $11. Reserve online.",
-                  "until": "2026-12-28"
+                  "at": "11 a.m.",
+                  "text": "{link:mccormick-rink|outdoor skating at Millennium Park}, ≈ $73 for 4 with rental skates, or ≈ $89 for 4 if holiday prices apply. With your own skates this session is free. Reserve online."
+                },
+                {
+                  "at": "Small kids?",
+                  "text": "rental skates start at youth size 8. A skate aid for kids under 42 inches is $11."
+                },
+                {
+                  "at": "After",
+                  "text": "{link:chicago-christmas-tree|the city's Christmas tree}, free, in the same park."
                 }
               ]
             },
             {
               "label": "Tue, Dec 29",
-              "text": [
+              "until": "2026-12-29",
+              "steps": [
                 {
-                  "text": "free {link:dusable-kwanzaa|Kwanzaa celebration at the DuSable museum}, from 10 a.m., with drumming and a children's storytime (time not posted). Reserve first. Then {link:obama-holidays|a free holiday photo stop at the Obama Center}, 1 to 4 p.m. (garage from $22). Both are on the South Side.",
-                  "until": "2026-12-29"
+                  "at": "10 a.m.",
+                  "text": "{link:dusable-kwanzaa|the Kwanzaa celebration at the DuSable museum}, free: drumming and a children's storytime (time not posted). Reserve first."
+                },
+                {
+                  "at": "1 to 4 p.m.",
+                  "text": "{link:obama-holidays|the Obama Center's holiday photo stop}, free, also on the South Side. The playground is free too; the garage is from $22."
                 }
               ]
             },
             {
               "label": "Wed, Dec 30",
-              "text": [
+              "until": "2026-12-30",
+              "steps": [
                 {
-                  "text": "{link:garfield-winter-show|the indoor flower show at Garfield Park}, with nature play 11 a.m. to 2 p.m., {cost:garfield-winter-show}; Chicago residents free. Book ahead.",
-                  "until": "2026-12-30"
+                  "at": "10:30 a.m.",
+                  "text": "{link:garfield-winter-show|the indoor flower show at Garfield Park}, {cost:garfield-winter-show}; Chicago residents free. Book ahead."
+                },
+                {
+                  "at": "11 a.m. to 2 p.m.",
+                  "text": "drop-in nature play there, on the same ticket."
                 }
               ]
             },
@@ -17367,85 +17430,108 @@
           "ids": [],
           "why": [
             {
-              "text": "our mix is ≈ $66 for 4 in tickets. Wait until Mon Dec 28 for Winterlights, a lit garden walk: kids 15 and under are free from then, so it is ≈ $50 for 4, not ≈ $94. Parking, food and skate rental extra.",
+              "text": "one plan a day, ≈ $66 for 4 in tickets. Saturday's wheel and Monday's lit garden walk are paid; the other days are free. We put the walk on Monday because kids 15 and under go free from Dec 28: ≈ $50 for 4, not ≈ $94 for 4. Our estimate for 2 adults and kids 4 and 8; parking, food, rides and skate rental are extra.",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "one plan a day, ≈ $50 for 4 in tickets, all for Monday's lit garden walk. Kids 15 and under go free from Dec 28, so don't go tonight: it's ≈ $94 for 4. Our estimate for 2 adults and kids 4 and 8; parking, food, rides and skate rental are extra.",
+              "from": "2026-12-27",
               "until": "2026-12-27"
             },
             {
-              "text": "our mix is ≈ $50 for 4 in tickets, all for Winterlights, a lit garden walk that is now free for kids 15 and under. Parking, food and skate rental extra.",
+              "text": "one plan a day, ≈ $50 for 4 in tickets, all for tonight's lit garden walk, where kids 15 and under are now free. The other days are free. Our estimate for 2 adults and kids 4 and 8; parking, food and skate rental are extra.",
               "from": "2026-12-28",
+              "until": "2026-12-28"
+            },
+            {
+              "text": "free days, or ≈ $50 for 4 in tickets if you add Wednesday's lit garden walk. Our estimate for 2 adults and kids 4 and 8; parking, food and skate rental are extra.",
+              "from": "2026-12-29",
+              "until": "2026-12-29"
+            },
+            {
+              "text": "a free day, or ≈ $50 for 4 in tickets with tonight's lit garden walk. Our estimate for 2 adults and kids 4 and 8; parking, food and skate rental are extra.",
+              "from": "2026-12-30",
               "until": "2026-12-30"
             }
           ],
           "until": "2026-12-30",
           "lines": [
             {
-              "label": "Sat or Sun, Dec 26 or 27",
-              "text": [
+              "label": "Sat, Dec 26",
+              "until": "2026-12-26",
+              "steps": [
                 {
-                  "text": "{link:greenway-ferris-wheel|the Greenway Ferris wheel} from noon, {cost:greenway-ferris-wheel}, then {link:snowport|the Snowport market}. Both are in Boston.",
-                  "until": "2026-12-26"
+                  "at": "10 a.m.",
+                  "text": "{link:snowport|the Snowport market} in the Seaport, with make-and-take crafts and food stalls. Free to enter, and open to 9 p.m."
+                },
+                {
+                  "at": "From noon",
+                  "text": "{link:greenway-ferris-wheel|the Greenway Ferris wheel}, {cost:greenway-ferris-wheel}, less than a mile away. Buy tickets at the carousel booth. It also runs Sunday, noon to 8."
                 }
               ]
             },
             {
               "label": "Sun, Dec 27",
-              "text": [
+              "until": "2026-12-27",
+              "steps": [
                 {
-                  "text": "{link:greenway-ferris-wheel|the Greenway Ferris wheel} from noon, {cost:greenway-ferris-wheel}, then {link:snowport|the Snowport market}'s last day. Both are in Boston.",
-                  "from": "2026-12-27",
-                  "until": "2026-12-27"
+                  "at": "About 2 p.m.",
+                  "text": "{link:enchanted-village|the Enchanted Village} in Avon, free and indoors, to 6 p.m. Skating and shows there cost extra."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "{link:la-salette|the La Salette lights} in Attleboro, free, to 9 p.m. Sunday has the carousel and hayride; their prices aren't posted. Cars can back up, so go early."
+                },
+                {
+                  "at": "No car?",
+                  "text": "it's Snowport's last day, 10 a.m. to 8 p.m."
                 }
               ]
             },
             {
               "label": "Mon, Dec 28",
-              "text": [
+              "until": "2026-12-28",
+              "steps": [
                 {
-                  "text": "{link:winterlights-bradley|Winterlights} in Canton after dark, ≈ $50 for 4 as we read its price list. Buy timed tickets online first. No strollers: there are stairs.",
-                  "until": "2026-12-28"
+                  "at": "By day",
+                  "text": "take it easy. Buy timed Winterlights tickets online first, and check the start time; none are sold at the gate."
+                },
+                {
+                  "at": "4:30 p.m.",
+                  "text": "{link:winterlights-bradley|Winterlights} in Canton, ≈ $50 for 4 as we read its price list. It's a lit garden walk of 45 minutes to an hour. No strollers: there are stairs. Wear boots."
                 }
               ]
             },
             {
               "label": "Tue, Dec 29",
-              "text": [
+              "until": "2026-12-29",
+              "steps": [
                 {
-                  "text": "free indoor {link:enchanted-village|Enchanted Village} in Avon, 11 a.m. to 7 p.m. Skating and shows there cost extra.",
-                  "until": "2026-12-29"
+                  "at": "10 a.m. to noon",
+                  "text": "a penguin ice carving outside {link:aquarium-break|the Aquarium}, weather permitting. Its notice doesn't say if watching is free. Going inside costs extra."
+                },
+                {
+                  "at": "Around lunch",
+                  "text": "{link:quincy-market-tree|Quincy Market's Christmas tree}, free and a short walk away, with food nearby."
                 }
               ]
             },
             {
               "label": "Wed, Dec 30",
-              "text": [
+              "until": "2026-12-30",
+              "steps": [
                 {
-                  "text": "free {link:quincy-rink|outdoor skating in Quincy}, noon to 8 p.m. Skate rental is extra, and rain or warm weather can close it.",
-                  "until": "2026-12-30"
+                  "at": "Noon",
+                  "text": "{link:quincy-rink|outdoor skating in Quincy}, free, to 8 p.m. Skate rental is extra. Rain or warm weather can close it, so check QuincyRec.com."
+                },
+                {
+                  "at": "After dark?",
+                  "text": "skipped Winterlights? {link:winterlights-bradley|Winterlights} is open tonight too, ≈ $50 for 4. It costs more from Thursday."
                 }
               ]
             },
             {
-              "label": "Tue or Wed after dark",
-              "text": [
-                {
-                  "text": "{link:winterlights-bradley|Winterlights} in Canton, ≈ $50 for 4 as we read its price list. Buy timed tickets online first. No strollers: there are stairs.",
-                  "from": "2026-12-29",
-                  "until": "2026-12-29"
-                }
-              ]
-            },
-            {
-              "label": "Wed after dark",
-              "text": [
-                {
-                  "text": "{link:winterlights-bradley|Winterlights} in Canton, ≈ $50 for 4 as we read its price list. Buy timed tickets online first. No strollers: there are stairs.",
-                  "from": "2026-12-30",
-                  "until": "2026-12-30"
-                }
-              ]
-            },
-            {
-              "label": "Rain, or no car",
+              "label": "If it rains",
               "text": [
                 "{link:aquarium-break|the Aquarium} in Boston, to 6 p.m.; book a timed ticket, as holidays often sell out. Or {link:disney-on-ice|Disney On Ice}, noon or 4 p.m.",
                 {
@@ -17477,12 +17563,17 @@
               "label": "Getting there",
               "text": [
                 {
-                  "text": "Canton, Avon, Quincy, Attleboro and Carver are south of the city. We haven't checked transit, so plan on a car or look it up first.",
+                  "text": "Saturday and Tuesday stay in Boston. Canton, Avon, Quincy, Attleboro and Carver are south of the city. We haven't checked transit there, so plan on a car or look it up first.",
                   "until": "2026-12-27"
                 },
                 {
-                  "text": "Canton, Avon, Quincy and Attleboro are south of the city. We haven't checked transit, so plan on a car or look it up first.",
+                  "text": "Tuesday stays in Boston. Canton, Quincy and Attleboro are south of the city. We haven't checked transit there, so plan on a car or look it up first.",
                   "from": "2026-12-28",
+                  "until": "2026-12-29"
+                },
+                {
+                  "text": "Canton, Quincy and Attleboro are south of the city. We haven't checked transit there, so plan on a car or look it up first.",
+                  "from": "2026-12-30",
                   "until": "2026-12-30"
                 }
               ]
