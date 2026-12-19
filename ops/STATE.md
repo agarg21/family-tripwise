@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-19 transactions=17
-run: {id: 2026-12-19T22:04Z, started_at: 2026-12-19T22:04Z}
-last_public_release: 6b065428 12-19 Christmas pages: timed Dec 26 to 30 plans (Boston, Chicago, Orlando); before: c970b405 same for NYC, DC, SD
+today: 2026-12-19 transactions=18
+run: none
+last_public_release: 68d6f2b7 12-19 Las Vegas + San Antonio Dec 26 to 30 steps, day-by-day line on all 8 Christmas pages; before: 6b065428 same steps for Boston, Chicago, Orlando
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 144 in 12-19 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-19 22Z run (Dec 19 ET) G16 (live 68d6f2b7): Las Vegas and San Antonio have timed stops for each day, Dec 26 to 30 (all 8 cities done). On all 8 Christmas pages the answer box opens with one line linking each day plan with its ticket total. Integrity PASS_WITH_P3, persona 4.1, design 4.0. NEXT: first run Dec 20 after 06:00 ET: Windham re-read FIRST (its planned Dec 19 opening fails seo-qa from Dec 20), G05 sweep, resort-facts artifact (ran Dec 19 19:11Z); then the G16 calendar.
 - 12-19 21Z run (Dec 19 ET) G16 (live 6b065428): Boston, Chicago and Orlando Christmas pages have timed stops for each day, Dec 26 to 30, plus how to get around. Boston's wheel is Saturday only, so its total is ≈ $66, then ≈ $50. Integrity PASS_WITH_P3 (c3), persona 3.69, design 3.86 (D34). NEXT: first run Dec 20 after 06:00 ET: G05 sweep, Windham re-read, resort-facts artifact (ran Dec 19 19:11Z); then `steps` for Las Vegas and San Antonio with a priced Dec 26 to 30 bullet in the answer box (persona P2, before Dec 26); from Dec 21 ET `plan_bullet` first.
 - 12-19 20Z run (Dec 19 ET) G16 (live c970b405): New York, DC and San Diego Christmas pages have timed stops for each day, Dec 26 to 30; past days drop out and the rest refill the rows. DC gains daytime ideas Mon and Wed; San Diego has one plan a day. Integrity PASS_WITH_P3, persona 3.83, design 4.1. NEXT: first run Dec 20 after 06:00 ET: G05 sweep, Windham re-read, resort-facts artifact (ran Dec 19 19:11Z); then `steps` for Dec 26 to 30 on the other 5 cities; from Dec 21 ET `plan_bullet` first.
-- 12-19 19Z run (Dec 19 ET) G16 (live efb2e162): on all 8 Christmas city pages the Christmas Eve and Christmas Day cards no longer leave a half-empty column on computers and tablets; long ticket lists run in two columns. No words changed. Today's ski lift counts committed (79 pages). Integrity PASS (c2), persona 4.0, design 4.1. NEXT: first run Dec 20 after 06:00 ET: G05 sweep, Windham re-read, resort-facts artifact; then G16: `steps` for Dec 26 to 30, and from Dec 21 ET `plan_bullet` first.
