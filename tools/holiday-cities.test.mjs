@@ -2287,7 +2287,7 @@ test("San Diego, Dec 24 and 25 (read Dec 19): one order per day, totals follow t
     for (const x of [`$${low} to $${high}`, `$${low + burgers} to $${high + burgers}`, `$${burgers}`, `$${prado}`, "$100", `$${2 * 28 + 15}`]) assert.ok(p.includes(`≈ ${x} for 4`), `${d} ${x}`);
     assert.doesNotMatch(p, /\{|check live for prices|undefined/, d);
     for (const [, id] of p.matchAll(/href="#([^"]+)"/g)) assert.ok(page(d).includes(`<article id="${id}"`), `${d}: ${id}`);
-    assert.match(p, /The zoo posts no hours for Christmas Day; KPBS, the public radio station, lists 9 a\.m\. to 8 p\.m\./, d);
+    assert.match(p, /The zoo posts no Christmas Day hours; KPBS radio lists 9 a\.m\. to 8 p\.m\./, d);
     assert.match(p, /opened on Christmas Day in 2024, but no holiday hours are posted this year/, d);
   }
   assert.ok(plan("2026-12-24").includes(`≈ $${Math.round(2 * 29.95 + 2 * 24.95)} for 4`)); // Fleet Science Center, read Dec 17

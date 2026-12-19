@@ -46,7 +46,7 @@
           "label": "Dec 24 and 25",
           "in_days": true,
           "ids": [],
-          "why": "both days, {cost:jungle-bells} in tickets, or {meal:Lapper+jungle-bells} with a burger dinner on Christmas Day. Thursday needs no tickets. For 2 adults and kids 4 and 8, our estimate; parking, a car and other food are extra.",
+          "why": "both days, {cost:jungle-bells} in tickets, or {meal:Lapper+jungle-bells} with a burger dinner on Christmas Day. Our estimate for 2 adults and kids 4 and 8; parking, a car and other food are extra.",
           "until": "2026-12-24",
           "lines": [
             {
@@ -54,7 +54,7 @@
               "steps": [
                 {
                   "at": "10 a.m.",
-                  "text": "free {link:old-town-lights|Old Town historic park}: 1800s buildings, a blacksmith shop and, at 2829 Juan St, giant holiday displays. Museum hours for Dec 24 aren't posted, so call 619‑668‑5422. Free lots allow up to 4 hours."
+                  "text": "free {link:old-town-lights|Old Town historic park}: 1800s buildings, a blacksmith shop and, at 2829 Juan St, giant holiday displays. No Dec 24 museum hours are posted, so call first."
                 },
                 {
                   "at": "About 2 p.m.",
@@ -71,7 +71,7 @@
               "steps": [
                 {
                   "at": "About noon",
-                  "text": "{link:jungle-bells|the San Diego Zoo}, as Santa starts: {cost:jungle-bells}, plus $16 parking. Plan on the higher price; the lower needs an online Value Day. The zoo posts no hours for Christmas Day; KPBS, the public radio station, lists 9 a.m. to 8 p.m."
+                  "text": "{link:jungle-bells|the San Diego Zoo}, as Santa starts: {cost:jungle-bells}, plus $16 parking. Budget the higher price. The zoo posts no Christmas Day hours; KPBS radio lists 9 a.m. to 8 p.m."
                 },
                 {
                   "at": "5 p.m.",
@@ -83,7 +83,7 @@
                 },
                 {
                   "at": "Or a special dinner",
-                  "text": "The Prado, in Balboa Park like the zoo: {meal:The Prado}. Book ahead; the last seating is 7 p.m."
+                  "text": "The Prado, in Balboa Park like the zoo: {meal:The Prado} with tax and tip. Book ahead; the last seating is 7 p.m."
                 }
               ]
             },
@@ -123,7 +123,7 @@
               "steps": [
                 {
                   "at": "About noon",
-                  "text": "{link:jungle-bells|the San Diego Zoo}, as Santa starts: {cost:jungle-bells}, plus $16 parking. Plan on the higher price; the lower needs an online Value Day. The zoo posts no hours for Christmas Day; KPBS, the public radio station, lists 9 a.m. to 8 p.m."
+                  "text": "{link:jungle-bells|the San Diego Zoo}, as Santa starts: {cost:jungle-bells}, plus $16 parking. Budget the higher price. The zoo posts no Christmas Day hours; KPBS radio lists 9 a.m. to 8 p.m."
                 },
                 {
                   "at": "5 p.m.",
@@ -135,7 +135,7 @@
                 },
                 {
                   "at": "Or a special dinner",
-                  "text": "The Prado, in Balboa Park like the zoo: {meal:The Prado}. Book ahead; the last seating is 7 p.m."
+                  "text": "The Prado, in Balboa Park like the zoo: {meal:The Prado} with tax and tip. Book ahead; the last seating is 7 p.m."
                 }
               ]
             },
