@@ -1619,7 +1619,7 @@ test("Orlando, San Diego and Chicago keep an open under-6 pick to Jan 3, and pic
   // "Kids under 6" lines: one open pick a day from Dec 24, the museum's hours conflict named, no lights promised on Dec 24.
   assert.doesNotMatch(page("chicago", "2026-12-24"), /Kids under 6:<\/strong>/);
   assert.match(page("chicago", "2026-12-24"), /Our pick for under 6:<\/strong>[^\n]*Navy Pier lists 11 a\.m\./);
-  assert.match(page("san-diego", "2026-12-24"), /after Dec 23:<\/strong>[^\n]*Christmas Eve has Santa from noon to 4 p\.m\. but no light show/);
+  assert.match(page("san-diego", "2026-12-24"), /from Dec 25:<\/strong>[^\n]*Light shows from 5 p\.m\./i);
   for (const bad of ["{cost:Zoo}", "{cost: zoolights}", "{cost:zoolights@bad}", "{link:zoolights}"]) assert.match(validateHolidayCity({ ...data.cities.chicago, picks: [{ label: "x", ids: [], why: bad }] }).join(), /misspelled/, bad);
   assert.match(page("chicago", "2026-12-17"), /From Dec 26: <a href="#ccm-winter-weeks">the Children(&#39;|')s Museum<\/a>/);
   const days = (slug) => holidayCityPage(slug, data, "2026-12-17").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)[0].split("<h3>").slice(1);
@@ -2287,8 +2287,8 @@ test("San Diego, Dec 24 and 25 (read Dec 19): one order per day, totals follow t
     for (const x of [`$${low} to $${high}`, `$${low + burgers} to $${high + burgers}`, `$${burgers}`, `$${prado}`, "$100", `$${2 * 28 + 15}`]) assert.ok(p.includes(`≈ ${x} for 4`), `${d} ${x}`);
     assert.doesNotMatch(p, /\{|check live for prices|undefined/, d);
     for (const [, id] of p.matchAll(/href="#([^"]+)"/g)) assert.ok(page(d).includes(`<article id="${id}"`), `${d}: ${id}`);
-    assert.match(p, /KPBS lists the zoo open from 9 a\.m\.; the zoo posts no opening time/, d);
-    assert.match(p, /opened on Christmas Day in 2024 but posts no holiday hours this year/, d);
+    assert.match(p, /The zoo posts no hours for Christmas Day; KPBS, the public radio station, lists 9 a\.m\. to 8 p\.m\./, d);
+    assert.match(p, /opened on Christmas Day in 2024, but no holiday hours are posted this year/, d);
   }
   assert.ok(plan("2026-12-24").includes(`≈ $${Math.round(2 * 29.95 + 2 * 24.95)} for 4`)); // Fleet Science Center, read Dec 17
   // Closed or unposted on Christmas Day, so not in that day's plan.
