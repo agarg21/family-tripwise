@@ -250,7 +250,7 @@
           ],
           "why": [
             {
-              "text": "light shows from 5 p.m. and kids' stage shows come with a zoo ticket, {cost:jungle-bells}.",
+              "text": "Light shows from 5 p.m. and kids' stage shows come with a zoo ticket, {cost:jungle-bells}.",
               "until": "2027-01-03"
             }
           ],
@@ -304,7 +304,7 @@
         "items": [
           {
             "id": "old-town-lights",
-            "short": "Old Town holiday displays",
+            "short": "Old Town park and holiday displays",
             "read": "2026-12-19",
             "dec24": "displays 10 a.m. to 9 p.m., no ticket price listed; museums usually 10 a.m. to 5 p.m.",
             "dec25": "open",
