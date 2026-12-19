@@ -760,7 +760,8 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
       ${readCard(r, shown, today)}
 ${history}      <section class="container page-section" aria-labelledby="cost-title">
         <h2 id="cost-title">Lift ticket prices</h2>
-        ${alert ? `<p><strong>${e(alert.big)}:</strong> ${e(alert.text)} <small><a href="${e(alert.url)}">${e(r.name)} lift tickets</a>, read&nbsp;${e(short(alert.observed_on))}</small>${alert.note ? ` ${e(alert.note)}` : ""}</p>
+        ${alert ? `<p><strong>${e(alert.big)}:</strong> ${e(alert.text)} <small><a href="${e(alert.url)}">${e(r.name)} lift tickets</a>, read&nbsp;${e(short(alert.observed_on))}</small></p>${alert.note ? `
+        <p class="holiday-note">${e(alert.note)}</p>` : ""}
         ` : ""}${r.tickets && fresh ? `${handTicketCard(r, src("tickets"), priceObs)}${r.unpriced ? `
         <p class="holiday-note">${e(r.unpriced)}</p>` : ""}` : rec && !(hand && r.cost_cue) && ticketPrices(allFacts).any ? costCard(recLinks, allFacts) : `${r.cost_cue && fresh ? (r.cost_cue_basis
     ? `<p class="cost-cue"><strong>${e(r.cost_cue)}</strong></p>

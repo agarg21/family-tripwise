@@ -467,7 +467,7 @@
           "label": "Opening day",
           "text": "Windham opens for the season on Sat, Dec 19, its snow report says (updated Dec 18, 11:02 p.m.). Wooly Bear will be open for new skiers and riders; F lift will serve advanced terrain only. Posted hours: 8 a.m. to 4 p.m. Sat and Sun, 9 a.m. to 4 p.m. Mon to Fri. Check it for open lifts before you drive.",
           "source": "hours",
-          "until": "2026-12-19",
+          "until": "2026-12-18",
           "after": "On Dec 18 Windham's snow report said it would open the next day, with Wooly Bear for new skiers and riders and F lift for advanced terrain only. See the report for what is open now. Posted hours: 8 a.m. to 4 p.m. Sat and Sun, 9 a.m. to 4 p.m. Mon to Fri."
         },
         {
@@ -854,7 +854,7 @@
         {
           "label": "4-pack of transferable one-day tickets, bought by Dec 24",
           "value": "$369 plus tax",
-          "source": "tickets",
+          "source": "deals",
           "until": "2026-12-24"
         },
         {
@@ -930,6 +930,11 @@
         "cams": {
           "label": "Jay Peak webcams",
           "url": "https://jaypeakresort.com/resort/photo-day"
+        },
+        "deals": {
+          "label": "Jay Peak deals",
+          "url": "https://jaypeakresort.com/trip-planning/deals-discounts",
+          "read": "2026-12-19"
         }
       },
       "cams_from_feed": true,
@@ -941,7 +946,7 @@
         "young_ages": "5 and under",
         "when": "Weekend day ticket bought online ahead (Fri–Sun), before 6% tax; the 5-and-under price is midweek",
         "other": "Midweek $105 adult, $83 kid, $50 age 5 and under; holidays $129 adult. The window costs more: $145 adult, $122 kid on a weekend.",
-        "note": "The holiday price for ages 6–18 and the weekend and holiday prices for age 5 and under weren't in our Dec 19 read; check Jay Peak's ticket page.",
+        "note": "The holiday price for ages 6–18 and the weekend and holiday prices for age 5 and under weren't in our Dec 19 read; check Jay Peak's ticket page. Holiday dates were read Nov 16.",
         "short": "Weekend, online ahead, before 6% tax; holidays Dec 25–Jan 3: adult $129",
         "young_label": "5 and under, midweek",
         "basis": "weekend",
@@ -1179,7 +1184,7 @@
       "getting_there": [
         "Car: from New York and points south, take I-89 north to Exit 9 (Middlesex), then Route 100B; if it isn't too snowy, Exit 3 (Bethel) is an alternative.",
         "From Albany: I-87 north to Exit 20, per Sugarbush's directions page.",
-        "Between mountains: the Valley Floor bus route runs to Lincoln Peak and Mt. Ellen; check the Transit app for times."
+        "Between mountains: the Valley Floor bus route runs to Lincoln Peak and Mt. Ellen (read Dec 19); check the bus schedule before you go."
       ],
       "backup": [
         "Childcare: no refunds for weather while the resort is open; cancel more than 72 hours ahead for a refund, less a cancellation fee."
@@ -3531,7 +3536,6 @@
       ],
       "extra_sources": [
         "pioneers",
-        "kids-on-snow",
         "family",
         "parking"
       ],
@@ -3556,10 +3560,6 @@
         "tickets": {
           "label": "Jackson Hole lift tickets",
           "url": "https://www.jacksonhole.com/lift-tickets"
-        },
-        "kids-on-snow": {
-          "label": "Jackson Hole Kids on Snow",
-          "url": "https://www.jacksonhole.com/kids-on-snow"
         },
         "parking": {
           "label": "Jackson Hole driving and parking",
@@ -4891,7 +4891,7 @@
           "source": "tickets"
         }
       ],
-      "price_basis": "From Deer Valley's 26/27 rate tables, read Nov 18 (Learning Area: ticket page, Nov 14). The childcare table names no unit. Lesson page high dates: Dec 18-25, Jan 15-18, Feb 5-10; holiday: Dec 26-Jan 2, Feb 11-20, Mar 6-Apr 3. The childcare page lists no dates for its rates. Cancel before 5pm two days ahead for a full refund; the day before, lessons keep $150 per child per day and childcare $50; on the day, no refund.",
+      "price_basis": "From Deer Valley's 26/27 rate tables; the date bands below were read Nov 18. The childcare table names no unit. Lesson page high dates: Dec 18-25, Jan 15-18, Feb 5-10; holiday: Dec 26-Jan 2, Feb 11-20, Mar 6-Apr 3. The childcare page lists no dates for its rates. Cancel before 5pm two days ahead for a full refund; the day before, lessons keep $150 per child per day and childcare $50; on the day, no refund.",
       "unpriced": "Deer Valley's pages we could read show childcare, lesson and Learning Area prices but no daily lift ticket price, so we can't sum a family-of-4 day; check live.",
       "getting_heading": "Getting there from Salt Lake City",
       "getting_there": [
@@ -4963,7 +4963,7 @@
         },
         "Childcare": {
           "ages": "2 months–12 years",
-          "price": "$215 to $220 regular, $230 to $235 holiday"
+          "price": "$215 to $235 by date"
         }
       }
     },
