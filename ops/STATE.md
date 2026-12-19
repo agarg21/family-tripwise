@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-19 transactions=1
-run: {id: 2026-12-19T06:04:14Z, started_at: 2026-12-19T06:04:14Z}
-last_public_release: 91aa7c1c 12-19 Chicago Christmas page: Dec 26 to 30 day plan, rink prices; daily refresh Dec 19; before: 39c1a1bc Windham opens Dec 19
+today: 2026-12-19 transactions=2
+run: none
+last_public_release: 3caf2fb3 12-19 San Antonio Christmas page: Dec 26 to 30 day plan; before: 91aa7c1c Chicago Dec 26 to 30 day plan
 active: none
 
 ## Holds (what, unblock)
@@ -32,6 +32,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 48 of 139 in 12-18 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-19 06Z run (Dec 19 ET) G16 (live 3caf2fb3): San Antonio Christmas page has one plan a day for Dec 26 to 30 (≈ $325 to $359 for 4), with 3 new cards: free Alamo Bowl River Rally (Dec 27) and Fan Zone (Dec 29), free ranger walks at Mission San José, The DoSeum ($72). Integrity PASS_WITH_P3 (c2), persona 3.83, design 4.1. Dec 20, 27, 29 rehearsed clean. NEXT: Las Vegas day plan; G05 sweep + Dec 20 posts after 06:00 ET; resort-facts artifact Dec 19; RC terms; plan link to the top from Dec 21 (Chicago first).
 - 12-19 05Z run (Dec 19 ET) G16 (live 91aa7c1c): Chicago Christmas page has one plan a day for Dec 26 to 30 (from ≈ $226 to $262 for 4, Tuesday free), 3 new free outings (DuSable Kwanzaa, Obama Center, theMART) and corrected rink prices: own skates cost $5 Fri to Sun and holidays except 11 a.m. (the page had said always free); rentals ≈ $73 to $89 for 4. Integrity PASS_WITH_P3 (c3), persona 4.08, design 4.14. Dec 20, 24, 28 rehearsed clean. NEXT: normal NYC trend flag (travel-rush video; likely drop); G05 sweep after 06:00 ET; resort-facts artifact Dec 19; RC terms; San Antonio then Las Vegas day plans; plan link to the top from Dec 21 (Chicago first).
 - 12-19 04Z run (Dec 18 ET) G19 (live 39c1a1bc): Windham's snow report (updated Dec 18, 11:02 p.m.) says it opens Dec 19, 8 to 4, with beginner terrain; the page now says so. A lift count read before opening day no longer leads after it. Dec 19, 20 and 25 rehearsed clean (no Dec 20 deploy block). Integrity PASS_WITH_P3, persona 3.58, design 4.0. NEXT: resort-facts artifact Dec 19; Grand Geneva and Windham tubing from Dec 20 (weekly limit); RC terms Dec 19; /this-week/ + G05 for Dec 19; from Dec 21 the plan link (QUEUE G16).
-- 12-19 03Z run (Dec 18 ET) G16 (live 7c78b40c): fixed the nested-plan layout P2: DC, Boston, San Diego and Orlando show Dec 26 to 30 as a full-width block, one line per day, bold prices, linked from the answer box. Orlando rewritten (≈ $338 for 4, three free days; the old ≈ $462 total mixed in a rainy-day backup). No facts re-read. Integrity PASS_WITH_P3 (c3), persona 3.67 to 3.83, design 4.0 to 4.14.

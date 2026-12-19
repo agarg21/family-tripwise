@@ -63,3 +63,4 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-12-22 | DC Metro New Year's Eve free rides (f64343d7): look for an official 2026 wmata.com release (hours of the free rides); then fix the 'Metro home' tip. Jan 1 hours unread.
 - 2027-01-10 | Disneyland resident ticket (b2415cbe, offer read Dec 18, prices Dec 17): no end date; re-read offer + ticket-price pages by Jan 14, then extend past Jan 15 or let it drop (the Black Friday page then needs A5). P3s: under-3 rule, link as a button, $654 line in the post.
 - 2026-12-26 | Boston Dec 26-30 (9113c582): Greenway wheel hours for Dec 28-30 not posted Dec 18; re-read, update the plan. Disney On Ice $ leaves the page after Dec 29.
+- 2026-12-31 | The DoSeum (San Antonio): $23 on peak days from Jan 2, 2027 ($18 otherwise; admission FAQ, read Dec 19). Kids guide, itinerary and stay pages say ≈ $72: show $72 to $92 from Jan 2.
