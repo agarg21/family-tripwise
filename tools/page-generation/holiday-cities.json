@@ -14280,7 +14280,7 @@
           "until": "2026-12-27"
         },
         {
-          "text": "Where an official page showed no price, the card names the news report or resale site we used.",
+          "text": "Where an official page showed no price, the card names the news report we used, if any.",
           "from": "2026-12-28",
           "until": "2027-01-03"
         }
@@ -14363,11 +14363,11 @@
               "label": "Our mix, ≈ $66 for 4 in tickets",
               "text": [
                 {
-                  "text": "Sat or Sun: {link:greenway-ferris-wheel|the Greenway Ferris wheel} from noon, then {link:snowport|the Snowport market}. Mon: {link:winterlights-bradley|Winterlights in Canton} after dark; uneven trails, no strollers. Tue: the free {link:enchanted-village|Enchanted Village} in Avon. Wed: free {link:quincy-rink|skating in Quincy}. Parking, food and skate rental extra.",
+                  "text": "Sat or Sun: {link:greenway-ferris-wheel|the Greenway Ferris wheel} from noon, then {link:snowport|the Snowport market}. Mon: {link:winterlights-bradley|Winterlights in Canton} after dark; buy tickets online first, no strollers. Tue: the free {link:enchanted-village|Enchanted Village} in Avon. Wed: free {link:quincy-rink|skating in Quincy}. Parking, food and skate rental extra.",
                   "until": "2026-12-26"
                 },
                 {
-                  "text": "Today: {link:greenway-ferris-wheel|the Greenway Ferris wheel} from noon, then {link:snowport|the Snowport market}'s last day. Mon: {link:winterlights-bradley|Winterlights in Canton} after dark; uneven trails, no strollers. Tue: the free {link:enchanted-village|Enchanted Village} in Avon. Wed: free {link:quincy-rink|skating in Quincy}. Parking, food and skate rental extra.",
+                  "text": "Today: {link:greenway-ferris-wheel|the Greenway Ferris wheel} from noon, then {link:snowport|the Snowport market}'s last day. Mon: {link:winterlights-bradley|Winterlights in Canton} after dark; buy tickets online first, no strollers. Tue: the free {link:enchanted-village|Enchanted Village} in Avon. Wed: free {link:quincy-rink|skating in Quincy}. Parking, food and skate rental extra.",
                   "from": "2026-12-27",
                   "until": "2026-12-27"
                 }
@@ -14377,7 +14377,7 @@
               "label": "Our mix, ≈ $50 for 4 in tickets",
               "text": [
                 {
-                  "text": "{link:winterlights-bradley|Winterlights in Canton} one evening (uneven trails, no strollers), then the free {link:enchanted-village|Enchanted Village} in Avon or free {link:quincy-rink|skating in Quincy} by day. Parking, food and skate rental extra.",
+                  "text": "{link:winterlights-bradley|Winterlights in Canton} one evening (buy tickets online first; no strollers), then the free {link:enchanted-village|Enchanted Village} in Avon or free {link:quincy-rink|skating in Quincy} by day. Parking, food and skate rental extra.",
                   "from": "2026-12-28",
                   "until": "2026-12-30"
                 }
@@ -14387,7 +14387,7 @@
               "label": "Big day, one ticket",
               "text": [
                 {
-                  "text": "{link:edaville|Edaville's trains, skating and rides} in Carver, Sat or Sun, {cost:edaville}. Both days still had tickets on Dec 15; earlier dates sold out, so book ahead.",
+                  "text": "{link:edaville|Edaville's trains, skating and rides} in Carver, Sat or Sun, {cost:edaville}. Neither day was marked sold out on Dec 15, but earlier dates were, so book ahead.",
                   "until": "2026-12-26"
                 },
                 {
@@ -15594,7 +15594,7 @@
               "until": "2026-12-27"
             },
             {
-              "text": "Dec 28 to 30: $25 adults, as we read its price list, and kids 15 and under free (≈ $50 for 4).",
+              "text": "Dec 28 to 30: $25 adults, as we read its price list, and kids 15 and under free (≈ $50 for 4).",
               "until": "2026-12-30"
             },
             "Dec 31 to Jan 2: $32 adults, kids 15 and under free (≈ $64 for 4)."
