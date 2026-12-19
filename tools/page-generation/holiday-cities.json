@@ -19189,7 +19189,7 @@
           "in_days": true,
           "two_days": true,
           "ids": [],
-          "why": "you'll need a car. Both days, {cost:springs-preserve-kids-free+ethel-m-cactus-garden+glittering-lights} in tickets, or {meal:Garden Court+springs-preserve-kids-free+ethel-m-cactus-garden+glittering-lights} with a Christmas Day buffet. Parking and other meals are extra. Our estimate for 2 adults and kids 4 and 8. Checked Dec 9 to 19.",
+          "why": "you'll need a car. Both days, {cost:springs-preserve-kids-free+ethel-m-cactus-garden+glittering-lights} in tickets, or {meal:Garden Court+springs-preserve-kids-free+ethel-m-cactus-garden+glittering-lights} with a Christmas Day buffet. Bellagio parking (about $25) and other meals are extra. Our estimate for 2 adults and kids 4 and 8. Checked Dec 9 to 19.",
           "until": "2026-12-24",
           "lines": [
             {
@@ -19218,7 +19218,7 @@
               "steps": [
                 {
                   "at": "11:30 a.m.",
-                  "text": "{link:bellagio-conservatory|the Bellagio holiday display}, free and indoors. {url:https://travelnevada.com/shows/fountains-of-bellagio/|Its fountains} outside start at noon on holidays, Travel Nevada says. Self-parking is $25 on a Friday, per two parking guides."
+                  "text": "{link:bellagio-conservatory|the Bellagio holiday display}, free and indoors. {url:https://travelnevada.com/shows/fountains-of-bellagio/|Its fountains} outside start at noon on holidays, Travel Nevada says. Self-parking is usually $25 on a Friday, per two parking guides; check for a holiday rate."
                 },
                 {
                   "at": "1:30 p.m.",
@@ -19226,7 +19226,7 @@
                 },
                 {
                   "at": "5 p.m.",
-                  "text": "{link:glittering-lights|Glittering Lights}, {cost:glittering-lights}, one ticket per car. It's about 13 miles north of downtown, and kids never leave the car. Sunset is about 4:30 p.m."
+                  "text": "{link:glittering-lights|Glittering Lights}, {cost:glittering-lights}, one ticket per car ($39 cash, $44 by card). It's about 13 miles north of downtown, and kids never leave the car. Sunset is about 4:30 p.m."
                 }
               ]
             },
@@ -19258,15 +19258,15 @@
             },
             {
               "label": "No car on Friday?",
-              "text": "skip the drive-through. {url:https://vegasexperience.com/viva-vision-light-show-schedule/|Fremont Street's overhead light show} is free, hourly from 6 p.m., a short walk from the buffet. It's a nightlife street, so see the first show and go."
+              "text": "skip the drive-through. {url:https://vegasexperience.com/viva-vision-light-show-schedule/|Fremont Street's overhead light show} is free, hourly from 6 p.m., a short walk from the buffet. It's a nightlife street, so see the first show and go. You'll need a ride from the Strip, about 6 miles; we found no Christmas bus hours for this year."
             },
             {
-              "label": "Cheaper lunch",
-              "text": "Rainforest Cafe on the Strip, {meal:Rainforest} with tax and tip. It posts no Christmas hours, so call to book: 702‑891‑8580."
+              "label": "Cheaper meal",
+              "text": "Rainforest Cafe on the Strip, {meal:Rainforest} with tax and tip. It's a set holiday dinner with no hours posted, so call to ask when it's served and to book: 702‑891‑8580."
             },
             {
               "label": "One big Thursday",
-              "text": "{link:shark-reef-santa|Santa's last dive at Shark Reef}, 4 p.m., {cost:shark-reef-santa}, instead of Sam's Town. Prices and times come from local guides, so confirm when you book."
+              "text": "{link:shark-reef-santa|Santa's last dive at Shark Reef}, 4 p.m., {cost:shark-reef-santa}, instead of Sam's Town. Prices and times come from local guides, so confirm when you book. Or end at {link:magical-forest|Magical Forest}, our usual pick for ages 4 and 8: ≈ $100 to $120, per local guides. Check its Christmas Eve hours first."
             },
             {
               "label": "Rather skate on Friday?",
@@ -19284,14 +19284,14 @@
           "ids": [],
           "from": "2026-12-25",
           "until": "2026-12-25",
-          "why": "you'll need a car. {cost:glittering-lights} in tickets, or {meal:Garden Court+glittering-lights} with a buffet lunch. Parking and other meals are extra. Our estimate for 2 adults and kids 4 and 8. Checked Dec 9 to 19.",
+          "why": "you'll need a car. {cost:glittering-lights} in tickets, or {meal:Garden Court+glittering-lights} with a buffet lunch. Bellagio parking (about $25) and other meals are extra. Our estimate for 2 adults and kids 4 and 8. Checked Dec 9 to 19.",
           "lines": [
             {
               "label": "Today, in order",
               "steps": [
                 {
                   "at": "11:30 a.m.",
-                  "text": "{link:bellagio-conservatory|the Bellagio holiday display}, free and indoors. {url:https://travelnevada.com/shows/fountains-of-bellagio/|Its fountains} outside start at noon on holidays, Travel Nevada says. Self-parking is $25 on a Friday, per two parking guides."
+                  "text": "{link:bellagio-conservatory|the Bellagio holiday display}, free and indoors. {url:https://travelnevada.com/shows/fountains-of-bellagio/|Its fountains} outside start at noon on holidays, Travel Nevada says. Self-parking is usually $25 on a Friday, per two parking guides; check for a holiday rate."
                 },
                 {
                   "at": "1:30 p.m.",
@@ -19299,21 +19299,21 @@
                 },
                 {
                   "at": "5 p.m.",
-                  "text": "{link:glittering-lights|Glittering Lights}, {cost:glittering-lights}, one ticket per car. It's about 13 miles north of downtown, and kids never leave the car. Sunset is about 4:30 p.m."
+                  "text": "{link:glittering-lights|Glittering Lights}, {cost:glittering-lights}, one ticket per car ($39 cash, $44 by card). It's about 13 miles north of downtown, and kids never leave the car. Sunset is about 4:30 p.m."
                 }
               ]
             },
             {
               "label": "No car, or want it free?",
-              "text": "skip the drive-through. {url:https://vegasexperience.com/viva-vision-light-show-schedule/|Fremont Street's overhead light show} is free, hourly from 6 p.m., a short walk from the buffet. It's a nightlife street, so see the first show and go."
+              "text": "skip the drive-through. {url:https://vegasexperience.com/viva-vision-light-show-schedule/|Fremont Street's overhead light show} is free, hourly from 6 p.m., a short walk from the buffet. It's a nightlife street, so see the first show and go. You'll need a ride from the Strip, about 6 miles; we found no Christmas bus hours for this year."
             },
             {
               "label": "Cold, windy or wet?",
               "text": "the display and lunch are indoors. Glittering Lights runs rain or shine, and you stay in the car."
             },
             {
-              "label": "Cheaper lunch",
-              "text": "Rainforest Cafe on the Strip, {meal:Rainforest} with tax and tip. It posts no Christmas hours, so call to book: 702‑891‑8580."
+              "label": "Cheaper meal",
+              "text": "Rainforest Cafe on the Strip, {meal:Rainforest} with tax and tip. It's a set holiday dinner with no hours posted, so call to ask when it's served and to book: 702‑891‑8580."
             },
             {
               "label": "Rather skate?",
@@ -19427,7 +19427,7 @@
             },
             {
               "label": "Kids who fade early",
-              "text": "{link:glittering-lights|Glittering Lights}: they stay in the car, from 4:30 p.m., ≈ $39 to $44 for 4, one ticket per car."
+              "text": "{link:glittering-lights|Glittering Lights}: they stay in the car, from 4:30 or 5 p.m., ≈ $39 to $44 for 4, one ticket per car."
             }
           ]
         },
@@ -19590,7 +19590,7 @@
             "Open on Christmas Eve and Christmas Day too: the release says 24/7 through Jan 2"
           ],
           "extra_label": "Parking",
-          "extra": "Two parking guides list self-parking at $20 Monday to Thursday and $25 Friday to Sunday, and say special events can cost more.",
+          "extra": "Two parking guides list self-parking at $20 Monday to Thursday and $25 Friday to Sunday; one says special events can cost more.",
           "watch": "It is inside the Bellagio resort. The release gives no stroller, crowd or photo rules, and we could not read Bellagio's own page.",
           "observed_on": "2026-12-11",
           "sources": [
@@ -20509,8 +20509,7 @@
         "by_day_note": "Sam's Town's show is only listed as daily, so confirm its holiday hours. Glittering Lights' own pages give both 4:30 and 5 p.m. as its opening time.",
         "hours_source": "From the organizers' pages unless noted",
         "cost_groups": true,
-        "show_check": true,
-        "day_lead": "Hoover Dam's visitor center and tours are closed too, per two travel guides."
+        "show_check": true
       },
       "highlights": [
         {

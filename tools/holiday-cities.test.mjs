@@ -2419,6 +2419,7 @@ test("Las Vegas, Dec 24 and 25 (read Dec 19): totals follow the cards and the di
   assert.doesNotMatch(plan("2026-12-25"), /Thursday|Santa/);
   // Its own pages give two opening times, so every Christmas Day line names both.
   assert.doesNotMatch(page("2026-12-25"), /4:30 to 10 p\.m\. on its calendar/);
+  assert.doesNotMatch(page("2026-12-25").match(/<h3 id="dec-26-to-30">[^\n]*/)[0], /from 4:30 p\.m\./);
   assert.match(page("2026-12-25"), /Glittering Lights drive-through<\/a>, from 4:30 or 5 p\.m\./);
   assert.doesNotMatch(page("2026-12-26"), /Plans for (?:Dec 24 and 25|Christmas Day)|#dec-24-and-25|closes at 8:30 p\.m\./);
 });
