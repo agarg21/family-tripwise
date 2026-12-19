@@ -290,7 +290,8 @@ test("Chicago: records, top range and dated lines", () => {
   assert.doesNotMatch(dec15, /free Mondays to|Free on reserved|Free Mondays with|Check Dec 1/);
   assert.match(dec15, /Dec 21 and 28 are not free/);
   const dec24 = holidayCityPage("chicago", data, "2026-12-24");
-  assert.doesNotMatch(dec24, /Santa through|Dec 19/);
+  // "read" and "checked" dates are when we looked (the rink was read Dec 19), not an outing's past date.
+  assert.doesNotMatch(dec24.replace(/(?:read|checked) Dec 19/g, ""), /Santa through|Dec 19/);
   // Dec 14-15 re-reads: WonderFest, Holiday Magic, ZooLights, Garfield Park and the children's museum keep their prices to their Jan 3 close.
   const chiCard = (id, day) => holidayCityPage("chicago", data, day).match(new RegExp(`<article id="${id}"[\\s\\S]*?</article>`))?.[0] ?? "";
   assert.match(chiCard("winter-wonderfest", "2027-01-03"), /≈ \$108 to \$128[\s\S]*price checked Dec 14/);
@@ -309,9 +310,12 @@ test("Chicago: records, top range and dated lines", () => {
   assert.match(loc, /Admission \$29\.99 to \$39\.99 a ticket, taxes and fees included; the page doesn&#39;t say per car or per person/);
   assert.match(loc, /\$29\.99 to \$39\.99 a ticket<small>per car or per person not stated, price checked Dec 14/);
   assert.equal(chiCard("light-of-christmas-drive-thru", "2027-01-04"), "");
-  // Maggie Daley ribbon read Dec 11: its rental prices show through Jan 10, then hide, and no price is left on the page.
+  // Maggie Daley ribbon read Dec 11: its rental prices show through Jan 10, then hide.
   assert.match(chiCard("maggie-daley-ribbon", "2027-01-10"), /≈ \$68 to \$84/);
-  const stale = holidayCityPage("chicago", data, "2027-01-11").match(/<main[\s\S]*<\/main>/)[0];
+  assert.doesNotMatch(chiCard("maggie-daley-ribbon", "2027-01-11"), /\$\d/);
+  // Millennium Park rink read Dec 19: its prices show through Jan 18, then no price is left on the page.
+  assert.match(chiCard("mccormick-rink", "2027-01-18"), /rentals ≈ \$73 to \$89/);
+  const stale = holidayCityPage("chicago", data, "2027-01-19").match(/<main[\s\S]*<\/main>/)[0];
   assert.doesNotMatch(stale, /\$\d/);
   assert.match(stale, /Free with your own skates/);
   assert.match(holidayCityPage("chicago", data, "2027-03-08"), /season's events have ended/);
@@ -1587,7 +1591,7 @@ test("Orlando, San Diego and Chicago keep an open under-6 pick to Jan 3, and pic
   assert.match(pick("chicago", "2026-12-26")[0][2], /≈ \$84 to \$100 for 4/);
   // Both prices add up from the two cards.
   const page = (slug, d) => holidayCityPage(slug, data, d).replaceAll("\u00a0", " ").replaceAll("&nbsp;", " ");
-  assert.match(page("chicago", "2026-12-17"), /Dec 26 to 30:<\/strong>[^\n]*Both: ≈ \$112 to \$148 for 4, bought ahead/);
+  assert.match(page("chicago", "2026-12-17"), /<h3 id="dec-26-to-30">[^\n]*<a href="#ccm-winter-weeks">The Children(?:&#39;|')s Museum<\/a> at Navy Pier[^\n]*<strong class="holiday-nowrap">≈ \$84 to \$100 for 4<\/strong>[^\n]*<a href="#zoolights">ZooLights<\/a>[^\n]*<strong class="holiday-nowrap">≈ \$28 to \$48 for 4<\/strong> bought ahead/);
   assert.match(page("san-diego", "2026-12-17"), /<h3 id="dec-26-to-30">[^\n]*<a href="#jungle-bells">The zoo, staying for its lights<\/a> to 8 p\.m\. on the same ticket, <strong class="holiday-nowrap">≈ \$272 to \$292 for 4<\/strong>, plus \$16 parking/);
   // The weekend lines never name a train day or night that has passed.
   const weekend = (slug, d) => page(slug, d).match(/<li><strong>(?:This weekend, Dec 18 to 20|Sunday, Dec 20):<\/strong>[^\n]*?<\/li>/)?.[0] ?? "";
@@ -2026,4 +2030,30 @@ test("A day plan is its own full-width block: never inside a list item, linked f
     }
     assert.doesNotMatch(page("2026-12-31"), /holiday-plan"|#dec-26-to-30/, slug);
   }
+});
+
+test("Chicago, Dec 26 to 30 (read Dec 19): one line per day, the total follows the cards, rink prices by day, each leaves on time", () => {
+  const ev = Object.fromEntries(data.cities.chicago.events.map((x) => [x.id, x]));
+  const page = (day) => holidayCityPage("chicago", data, day).replaceAll("\u00a0", " ").replaceAll("&nbsp;", " ");
+  const card = (id, day) => page(day).match(new RegExp(`<article id="${id}"[\\s\\S]*?</article>`))?.[0] ?? "";
+  // Rental skates for 4 plus the $1 order fee: $18 Mon to Thu, $22 Fri to Sun and holidays.
+  assert.deepEqual([ev["mccormick-rink"].cost_low, ev["mccormick-rink"].cost_high], [4 * 18 + 1, 4 * 22 + 1]);
+  assert.equal(ev["garfield-winter-show"].cost_low, ev["garfield-winter-show"].cost_high);
+  // Sat museum, Sun ZooLights, Mon rentals, Wed conservatory; Tuesday is free. Each day's figure leaves the total with its day.
+  const total = (d, k) => (d <= 26 ? ev["ccm-winter-weeks"][k] : 0) + (d <= 27 ? ev.zoolights[k] : 0) + (d <= 28 ? ev["mccormick-rink"].cost_low : 0) + ev["garfield-winter-show"][k];
+  const plan = (day) => page(day).match(/<h3 id="dec-26-to-30">[^\n]*?<\/ul>/)[0].replace(/<strong class="holiday-nowrap">([^<]*)<\/strong>/g, "$1");
+  for (let d = 19; d <= 30; d += 1) {
+    const day = `2026-12-${d}`, html = page(day), p = plan(day), [lo, hi] = [total(d, "cost_low"), total(d, "cost_high")];
+    for (const [, id] of p.matchAll(/href="#([^"]+)"/g)) assert.ok(html.includes(`<article id="${id}"`), `${day}: ${id}`);
+    for (const [label, last] of Object.entries({ Sat: 26, Sun: 27, Mon: 28, Tue: 29, Wed: 30 })) assert.equal(p.includes(`>${label}, Dec ${last}</strong>`), d <= last, `${day} ${label}`);
+    assert.ok(p.includes(`≈ $${lo}${hi > lo ? ` to $${hi}` : ""} for 4 in tickets`), `${day}: ${lo} to ${hi}`);
+    assert.doesNotMatch(p, /<\/strong> <\/li>|undefined|\{/, day);
+  }
+  assert.match(plan("2026-12-28"), /Millennium Park<\/a>, from 11 a\.m\., ≈ \$73 for 4 with rental skates/);
+  assert.match(card("mccormick-rink", "2026-12-19"), /Free with your own skates Mon to Thu[\s\S]*\$5 each Fri to Sun and holidays, except the 11 a\.m\. session/);
+  for (const [id, last, gone] of [["art-on-the-mart", "2026-12-27", "2026-12-28"], ["dusable-kwanzaa", "2026-12-29", "2026-12-30"], ["obama-holidays", "2026-12-31", "2027-01-01"], ["mccormick-rink", "2027-01-31", "2027-02-01"]]) {
+    assert.notEqual(card(id, last), "", `${id} ${last}`);
+    assert.equal(card(id, gone), "", `${id} ${gone}`);
+  }
+  assert.doesNotMatch(page("2026-12-28"), /last night tonight|today, per the Sun-Times/);
 });

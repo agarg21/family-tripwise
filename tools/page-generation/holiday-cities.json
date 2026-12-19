@@ -12536,7 +12536,7 @@
       "seo_title": "Chicago Christmas With Kids: Free Events, Family of 4 Cost",
       "card": "holidays-chicago",
       "party": "2 adults + 2 kids, ages 4 and 8",
-      "check_note": "The City of Chicago's pages didn't open for us, so the Millennium Park rink's dates come from Choose Chicago, the city's tourism board.",
+      "check_note": "The City of Chicago's pages didn't open for us, so the Millennium Park rink's details come from its booking page, the Sun-Times and WTTW.",
       "picks": [
         {
           "label": "This weekend, Dec 18 to 20",
@@ -12597,12 +12597,113 @@
         },
         {
           "label": "Dec 26 to 30",
-          "ids": [
-            "ccm-winter-weeks",
-            "zoolights"
+          "ids": [],
+          "why": [
+            {
+              "text": "one plan a day, ≈ $210 to $246 for 4 in tickets and skate rental. Tuesday is free. Food, parking and transit are extra.",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "one plan a day, ≈ $126 to $146 for 4 in tickets and skate rental. Tuesday is free. Food, parking and transit are extra.",
+              "from": "2026-12-27",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "one plan a day, from ≈ $98 for 4 in tickets and skate rental. Tuesday is free. Food, parking and transit are extra.",
+              "from": "2026-12-28",
+              "until": "2026-12-28"
+            },
+            {
+              "text": "two easy days, from ≈ $25 for 4 in tickets. Today is free. Food, parking and transit are extra.",
+              "from": "2026-12-29",
+              "until": "2026-12-29"
+            },
+            {
+              "text": "an easy day, from ≈ $25 for 4 in tickets. Food, parking and transit are extra.",
+              "from": "2026-12-30",
+              "until": "2026-12-30"
+            }
           ],
-          "why": "Museum by day, 10 a.m. to 5 p.m., then the zoo lights from 4:30 p.m. Both: {cost:ccm-winter-weeks+zoolights}, bought ahead.",
-          "until": "2026-12-30"
+          "until": "2026-12-30",
+          "lines": [
+            {
+              "label": "Sat, Dec 26",
+              "text": [
+                {
+                  "text": "{link:ccm-winter-weeks|the Children's Museum} at Navy Pier, 10 a.m. to 5 p.m., with a crown craft table, {cost:ccm-winter-weeks}. Night owls: the Pier's free fireworks are at 8 p.m.",
+                  "until": "2026-12-26"
+                }
+              ]
+            },
+            {
+              "label": "Sun, Dec 27",
+              "text": [
+                {
+                  "text": "Lincoln Park Zoo by day is free, 10 a.m. to 3 p.m. Come back for {link:zoolights|ZooLights} from 4:30 p.m., {cost:zoolights} bought ahead.",
+                  "until": "2026-12-27"
+                }
+              ]
+            },
+            {
+              "label": "Mon, Dec 28",
+              "text": [
+                {
+                  "text": "{link:mccormick-rink|outdoor skating at Millennium Park}, from 11 a.m., ≈ $73 for 4 with rental skates, or free with your own. Reserve online.",
+                  "until": "2026-12-28"
+                }
+              ]
+            },
+            {
+              "label": "Tue, Dec 29",
+              "text": [
+                {
+                  "text": "free {link:dusable-kwanzaa|Kwanzaa celebration at the DuSable museum}, from 10 a.m., with drumming and a children's storytime. Then {link:obama-holidays|a free holiday photo stop at the Obama Center}, 1 to 4 p.m. Both are on the South Side.",
+                  "until": "2026-12-29"
+                }
+              ]
+            },
+            {
+              "label": "Wed, Dec 30",
+              "text": [
+                {
+                  "text": "{link:garfield-winter-show|the indoor flower show at Garfield Park}, with nature play 11 a.m. to 2 p.m., {cost:garfield-winter-show}; Chicago residents free. Book ahead.",
+                  "until": "2026-12-30"
+                }
+              ]
+            },
+            {
+              "label": "If it rains or it's too cold",
+              "text": "{link:winter-wonderfest|indoor skating at Navy Pier's Winter WonderFest}, {cost:winter-wonderfest}. The lower price needs 48 hours' notice."
+            },
+            {
+              "label": "Learn to skate for free",
+              "text": [
+                {
+                  "text": "{link:mccormick-rink|beginner lessons at Millennium Park}, skates included, 9 to 10 a.m. Sat and Sun, per the Sun-Times. Register first.",
+                  "until": "2026-12-26"
+                },
+                {
+                  "text": "{link:mccormick-rink|beginner lessons at Millennium Park}, skates included, 9 to 10 a.m. today, per the Sun-Times. Register first.",
+                  "from": "2026-12-27",
+                  "until": "2026-12-27"
+                }
+              ]
+            },
+            {
+              "label": "Free after dark",
+              "text": [
+                {
+                  "text": "{link:art-on-the-mart|the Nutcracker on a giant building} by the river, Sat and Sun, 7:30 to 8 p.m.",
+                  "until": "2026-12-26"
+                },
+                {
+                  "text": "{link:art-on-the-mart|the Nutcracker on a giant building} by the river, 7:30 to 8 p.m., last night tonight.",
+                  "from": "2026-12-27",
+                  "until": "2026-12-27"
+                }
+              ]
+            }
+          ]
         },
         {
           "label": "Kids under 6",
@@ -12760,6 +12861,13 @@
             "id": "bass-pro-santa",
             "short": "Bass Pro Santa (Bolingbrook)",
             "dec24": "last day",
+            "dec24_check": true
+          },
+          {
+            "id": "obama-holidays",
+            "short": "Obama Center holiday photo stop",
+            "dec24": "its page lists 1 to 4 p.m. every day, with no separate Eve hours",
+            "dec25": "closed",
             "dec24_check": true
           },
           {
@@ -13032,32 +13140,146 @@
           "rank_after_free": true
         },
         {
+          "id": "obama-holidays",
+          "name": "Home for the Holidays at the Obama Center",
+          "place": "Obama Presidential Center, Jackson Park, South Side",
+          "dates": [
+            "Daily to Dec 31, 2026, 1 to 4 p.m.",
+            {
+              "text": "Closed Christmas Day.",
+              "until": "2026-12-25"
+            }
+          ],
+          "table_when": "Daily to Dec 31",
+          "answer_when": "to Dec 31",
+          "start_on": "2026-12-18",
+          "end_on": "2026-12-31",
+          "free": true,
+          "cost_note": "Free, and the center's holiday page shows no sign-up. Museum tickets are extra.",
+          "kids": [
+            "A photo with giant replicas of the Obamas' dogs, and a 4-foot gingerbread museum",
+            "The playground is free too",
+            "Strollers are welcome, but not wagons or double-wide strollers"
+          ],
+          "extra": "Garage parking $22 for up to 4 hours; special-event parking is $50 and up, so check before you drive.",
+          "extra_stale": "Parking costs extra; check live.",
+          "watch": "Drinks and treats cost extra; no prices are posted.",
+          "observed_on": "2026-12-17",
+          "sources": [
+            {
+              "label": "Obama Presidential Center holiday page",
+              "url": "https://www.obama.org/programs/presidential-center/holidays/"
+            },
+            {
+              "label": "Parking, strollers and closures",
+              "url": "https://www.obama.org/visit/faq/"
+            }
+          ]
+        },
+        {
+          "id": "art-on-the-mart",
+          "name": "Nutcracker lights on theMART",
+          "place": "Chicago Riverwalk between Wells and Franklin streets (outdoors)",
+          "table_place": "Chicago Riverwalk, downtown (outdoors)",
+          "dates": "Thu to Sun nights to Dec 27, 2026, 7:30 to 8 p.m.",
+          "table_when": "Thu to Sun to Dec 27",
+          "answer_when": "to Dec 27",
+          "start_on": "2026-11-19",
+          "end_on": "2026-12-27",
+          "free": true,
+          "cost_note": "The official pages list no ticket or price, and Mommy Poppins lists it as free.",
+          "kids": [
+            "Scenes from the Joffrey Ballet's Nutcracker shown across a huge building front, with sound",
+            "A half hour each night"
+          ],
+          "extra": "Food and getting there.",
+          "watch": "An accessible ramp is on the west side of Franklin Street. The page has no weather or Christmas notes, so check before you go on Dec 24 or 25.",
+          "observed_on": "2026-12-19",
+          "sources": [
+            {
+              "label": "Art on theMART: visit",
+              "url": "https://artonthemart.com/visit"
+            },
+            {
+              "label": "2026 projection calendar",
+              "url": "https://artonthemart.com/news/2026-projection-calendar"
+            },
+            {
+              "label": "Mommy Poppins free list (free entry)",
+              "url": "https://mommypoppins.com/chicago-kids/christmashanukkah/free-holiday-events-for-chicago-kids"
+            }
+          ]
+        },
+        {
+          "id": "dusable-kwanzaa",
+          "name": "Kwanzaa celebration at the DuSable museum",
+          "place": "DuSable Black History Museum, 740 E. 56th Pl., South Side (indoors)",
+          "table_place": "DuSable Black History Museum, South Side",
+          "dates": "Tue Dec 29, 2026, 10 a.m. to 5 p.m.",
+          "table_when": "Tue Dec 29",
+          "answer_when": "on Dec 29",
+          "start_on": "2026-12-29",
+          "end_on": "2026-12-29",
+          "free": true,
+          "free_note": "reserve online",
+          "cost_note": "The museum says admission to the event is free. You can reserve a spot on Eventbrite.",
+          "kids": [
+            "Children's storytime; the time isn't posted",
+            "A drum call, a Kwanzaa ritual, performances and a marketplace"
+          ],
+          "extra": "Food and marketplace shopping. No parking notes are posted.",
+          "watch": "The page gives no ages or stroller notes, and we didn't check how many spots are left.",
+          "observed_on": "2026-12-19",
+          "sources": [
+            {
+              "label": "DuSable museum on Eventbrite",
+              "url": "https://www.eventbrite.com/e/the-du-kwanzaa-celebration-tickets-2004682960700"
+            },
+            {
+              "label": "DuSable museum events",
+              "url": "https://dusablemuseum.org/events/"
+            }
+          ]
+        },
+        {
           "id": "mccormick-rink",
           "name": "McCormick Tribune Ice Rink",
           "place": "Millennium Park, the Loop",
-          "dates": "Nov 20, 2026 to February 2027 (end day not posted)",
+          "dates": "Nov 20, 2026 to Jan 31, 2027, weather permitting; 90-minute sessions daily from 11 a.m.",
           "start_on": "2026-11-20",
-          "end_on": "2027-02-28",
-          "free_with": "Free with your own skates",
-          "cost_note": "Admission is free and rentals cost extra, per the city's tourism board, which lists no rental price.",
+          "end_on": "2027-01-31",
+          "free_with": "Free with your own skates Mon to Thu",
+          "cost_note": "Everyone needs an online reservation. The page doesn't say which dates count as holidays, so check the price shown for your day.",
           "kids": [
-            "Skating at Millennium Park, timed sessions",
-            "Free, but reserve a session online first, per the tourism board"
+            "Skating at Millennium Park, outdoors; rental skates start at youth size 8",
+            "Free beginner lessons with skates included, 9 to 10 a.m. Sat and Sun, per the Sun-Times; register first, 20 kids or adults per level"
           ],
-          "extra": "Skate rental, price not listed.",
-          "watch": "Check hours and the rental price on the city's rink page.",
-          "observed_on": "2026-12-11",
+          "extra": "Skate aid $11, for kids under 42 inches; locker $3.",
+          "watch": "Check-in starts 30 minutes before the session. No refunds unless the rink closes. The city's tourism board says the season runs into February.",
+          "observed_on": "2026-12-19",
           "sources": [
             {
-              "label": "Choose Chicago, Millennium Park ice skating (read Dec 11)",
-              "url": "https://www.choosechicago.com/articles/parks-outdoors/millennium-park-ice-skating/"
+              "label": "Millennium Park rink booking page (prices and rules, from its Nov 29 session)",
+              "url": "https://millenniumpark.tscheckout.com/event/ice-skating---sunday-november-29th-2026"
             },
             {
-              "label": "Choose Chicago holiday guide (read Nov 4)",
-              "url": "https://www.choosechicago.com/articles/holidays/top-chicago-winter-holiday-traditions/"
+              "label": "Chicago Sun-Times rink guide, Nov 13 (end date, lessons)",
+              "url": "https://chicago.suntimes.com/things-to-do/2026/11/13/where-to-ice-skate-in-chicago-and-the-suburbs-2026"
+            },
+            {
+              "label": "WTTW, Nov 19 (free sessions, lessons)",
+              "url": "https://news.wttw.com/2026/11/19/holidays-don-t-have-cost-fortune-celebrate-chicago-these-free-events-and-activities"
+            },
+            {
+              "label": "Choose Chicago, Millennium Park ice skating",
+              "url": "https://www.choosechicago.com/articles/parks-outdoors/millennium-park-ice-skating/"
             }
           ],
-          "table_when": "Nov 20 to Feb 2027"
+          "table_when": "Nov 20 to Jan 31",
+          "cost_low": 73,
+          "cost_high": 89,
+          "cost_priced": "Own skates: free Mon to Thu; $5 each Fri to Sun and holidays, except the 11 a.m. session, which is always free. Rental skates: $18 each Mon to Thu, $22 Fri to Sun and holidays, plus a $1 fee per order.",
+          "extra_stale": "Skate aids and lockers cost extra; check live."
         },
         {
           "id": "maggie-daley-ribbon",
@@ -13149,6 +13371,7 @@
               "until": "2026-12-31"
             },
             "Plan to enter by 8 p.m. Strollers and wagons allowed; crowded nights can be hard",
+            "By day the zoo is free, 10 a.m. to 3 p.m. (gates close 3:30); ZooLights needs its own ticket (read Dec 19)",
             {
               "text": "Sensory-friendly night: Tue Nov 24, lights static or slowed, music softer",
               "until": "2026-11-24"
@@ -13188,6 +13411,10 @@
             {
               "label": "Lincoln Park Zoo theme nights (read Dec 16)",
               "url": "https://www.lpzoo.org/2026-zoolights-presented-by-invesco-and-comed-theme-nights/"
+            },
+            {
+              "label": "Lincoln Park Zoo hours (read Dec 19)",
+              "url": "https://www.lpzoo.org/visit/hours-location/"
             }
           ]
         },
@@ -14319,7 +14546,7 @@
         {
           "until": "2026-12-20",
           "name": "Skating downtown",
-          "text": "Maggie Daley Ribbon ≈ $68 to $84 for 4 with rental skates ($84 Fri to Sun, holidays and the holiday season), book online; no strollers on the ice (checked Dec 11). Millennium Park's McCormick rink: free with your own skates, reserve online.",
+          "text": "Maggie Daley Ribbon ≈ $68 to $84 for 4 with rental skates ($84 Fri to Sun, holidays and the holiday season), book online; no strollers on the ice (checked Dec 11). Millennium Park's McCormick rink (checked Dec 19): own skates free Mon to Thu, and at 11 a.m. any day; reserve online.",
           "href": "#maggie-daley-ribbon"
         },
         {
