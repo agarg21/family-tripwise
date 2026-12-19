@@ -7337,11 +7337,11 @@
           "ids": [],
           "why": [
             {
-              "text": "one outing a day, ≈ $82 for 4 in tickets. Food and getting there are extra.",
+              "text": "one easy plan a day, ≈ $82 for 4 in tickets. Food, parking and getting there are extra, and Metro is slower to Dec 30.",
               "until": "2026-12-28"
             },
             {
-              "text": "one outing a day, ≈ $40 for 4 in tickets. Food and getting there are extra.",
+              "text": "one easy plan a day, ≈ $40 for 4 in tickets. Food, parking and getting there are extra, and Metro is slower to Dec 30.",
               "from": "2026-12-29",
               "until": "2026-12-30"
             }
@@ -7349,16 +7349,16 @@
           "until": "2026-12-30",
           "lines": [
             {
-              "label": "Sat",
+              "label": "Sat, Dec 26",
               "text": [
                 {
-                  "text": "free card making at {link:loc-family-day|the Library of Congress}, 10:30 a.m. to 3:30 p.m. Book the free entry tickets first.",
+                  "text": "free card making at {link:loc-family-day|the Library of Congress}, 10:30 a.m. to 3:30 p.m., per two local guides. Everyone needs a free entry ticket, so book first. None left? Do Sunday's art tables today.",
                   "until": "2026-12-26"
                 }
               ]
             },
             {
-              "label": "Sun",
+              "label": "Sun, Dec 27",
               "text": [
                 {
                   "text": "free art tables at {link:open-studio|the National Gallery}, then the {link:ankylosaurus-skull|rare dinosaur skull}. Both are indoors on the National Mall.",
@@ -7367,16 +7367,16 @@
               ]
             },
             {
-              "label": "Mon",
+              "label": "Mon, Dec 28",
               "text": [
                 {
-                  "text": "{link:garden-of-lights|Garden of Lights} in Wheaton, MD, from 5 p.m., ≈ $42 for 4. Buy online first.",
+                  "text": "{link:garden-of-lights|Garden of Lights} in Wheaton, MD, from 5 p.m., ≈ $42 for 4 (ages 4 and under free). Buy online first.",
                   "until": "2026-12-28"
                 }
               ]
             },
             {
-              "label": "Tue",
+              "label": "Tue, Dec 29",
               "text": [
                 {
                   "text": "free {link:seasons-greenings|garden trains}, open late to 8 p.m. with live music from 5.",
@@ -7385,19 +7385,29 @@
               ]
             },
             {
-              "label": "Wed",
+              "label": "Wed, Dec 30",
               "text": [
                 {
-                  "text": "{link:zoolights|ZooLights} at the National Zoo from 5 p.m., {cost:zoolights}. Buy ahead.",
+                  "text": "{link:zoolights|ZooLights} at the National Zoo from 5 p.m., {cost:zoolights}. Buy ahead. Parking adds $30 if you book it, $40 that day.",
                   "until": "2026-12-30"
                 }
               ]
             },
             {
-              "label": "Rainy day",
+              "label": "If it rains",
               "text": [
                 {
                   "text": "{link:open-studio|the art tables} any day, or {link:building-museum-rink|indoor roller skating} Sat to Mon, {cost:building-museum-rink}.",
+                  "until": "2026-12-26"
+                },
+                {
+                  "text": "{link:open-studio|the art tables} any day, or {link:building-museum-rink|indoor roller skating} today or Mon, {cost:building-museum-rink}.",
+                  "from": "2026-12-27",
+                  "until": "2026-12-27"
+                },
+                {
+                  "text": "{link:open-studio|the art tables} any day, or {link:building-museum-rink|indoor roller skating} today, {cost:building-museum-rink}.",
+                  "from": "2026-12-28",
                   "until": "2026-12-28"
                 },
                 {
@@ -7408,8 +7418,8 @@
               ]
             },
             {
-              "label": "A show instead",
-              "text": "{link:puppet-nutcracker|the Nutcracker with puppets}, about an hour, {cost:puppet-nutcracker}, or {link:grinch-imagination|the Grinch musical}, {cost:grinch-imagination}. Both are in the Maryland suburbs."
+              "label": "Swap in a show",
+              "text": "{link:puppet-nutcracker|the Nutcracker with puppets}, ages 4 and up, {cost:puppet-nutcracker}, or {link:grinch-imagination|the Grinch musical}, {cost:grinch-imagination}. Most Grinch shows had limited seats on Dec 18. Both are in the Maryland suburbs."
             },
             {
               "label": "Free after dark",
@@ -7444,8 +7454,13 @@
               "until": "2026-12-25"
             },
             {
-              "text": "The first two are free. The rink is closed Tuesdays and Wednesdays.",
+              "text": "The first two are free; the art tables are closed Jan 1. The rink is closed Tuesdays and Wednesdays.",
               "from": "2026-12-26",
+              "until": "2027-01-01"
+            },
+            {
+              "text": "The first two are free. The rink is closed Tuesdays and Wednesdays.",
+              "from": "2027-01-02",
               "until": "2027-01-03"
             }
           ]
@@ -7731,7 +7746,7 @@
           "name": "Winter Wishes Family Day",
           "place": "Library of Congress, Jefferson Building, Capitol Hill (indoors)",
           "table_place": "Library of Congress, Capitol Hill (indoors)",
-          "dates": "Sat Dec 26, 2026, 10:30 a.m. to 3:30 p.m.",
+          "dates": "Sat Dec 26, 2026, 10:30 a.m. to 3:30 p.m., per two local guides",
           "table_when": "Sat Dec 26",
           "answer_when": "on Dec 26",
           "start_on": "2026-12-26",
@@ -7824,7 +7839,7 @@
           "free_note": "book parking",
           "cost_note": "Free. After 4:30 p.m. you need a timed parking pass, also free; book it online first.",
           "kids": [
-            "Outdoor lights, plus an indoor show of more than 100 nativity scenes from around the world",
+            "Outdoor lights, plus a display of more than 100 nativity scenes from around the world",
             {
               "text": "Free music at 6:30 p.m. on Sun Dec 27, Tue Dec 29 and Wed Dec 30",
               "until": "2026-12-27"
@@ -9253,7 +9268,7 @@
           },
           {
             "label": "Dec 24 to 26 for 4",
-            "text": "free storytime and garden trains Thursday, skating and the buffet Friday, ZooLights Saturday: ≈ $310 with tax and tip on that meal, before hotel, other meals and transport.",
+            "text": "free storytime and garden trains Thursday, skating and the buffet Friday, ZooLights Saturday: ≈ $310 with tax and tip on that meal, before hotel, other meals and transport. Staying to Dec 30? Our day-by-day plan has ZooLights on Wednesday instead.",
             "more": true
           },
           {

@@ -1669,7 +1669,7 @@ test("DC rare dinosaur skull (read Dec 17): free outing, plan lines and news dro
   const now = dc("2026-12-18");
   assert.match(now, /id="ankylosaurus-skull"/);
   assert.match(now, /or the <a href="#ankylosaurus-skull">rare dinosaur skull<\/a> indoors/);
-  assert.match(dc("2026-12-27"), /Sun:<\/strong> free art tables [^\n]*then the <a href="#ankylosaurus-skull">/);
+  assert.match(dc("2026-12-27"), /Sun, Dec 27:<\/strong> free art tables [^\n]*then the <a href="#ankylosaurus-skull">/);
   assert.doesNotMatch(dc("2026-12-27"), /Café closes at 3 p\.m\./);
   assert.doesNotMatch(dc("2027-01-04"), /ankylosaurus/i);
 });
@@ -1970,7 +1970,7 @@ test("DC, Dec 26 to 30 (read Dec 18): one line per day, seven new outings add up
   for (let d = 18; d <= 30; d += 1) {
     const day = `2026-12-${d}`, html = page(day), p = plan(day);
     for (const [, id] of p.matchAll(/href="#([^"]+)"/g)) assert.ok(html.includes(`<article id="${id}"`), `${day}: ${id}`);
-    for (const [label, last] of Object.entries(days)) assert.equal(p.includes(`<strong>${label}:</strong>`), d <= last, `${day} ${label}`);
+    for (const [label, last] of Object.entries(days)) assert.equal(p.includes(`<strong>${label}, Dec ${last}:</strong>`), d <= last, `${day} ${label}`);
     assert.ok(p.includes(`≈ $${d <= 28 ? mix : ev.zoolights.cost_low} for 4 in tickets`), day);
     assert.doesNotMatch(p, /<\/strong> <\/li>|undefined|\{/, day);
   }
@@ -1980,5 +1980,13 @@ test("DC, Dec 26 to 30 (read Dec 18): one line per day, seven new outings add up
   }
   assert.doesNotMatch(card("open-studio", "2026-12-27"), /Dec 2[56]/);
   assert.doesNotMatch(card("dc-temple-lights", "2026-12-28"), /Dec 27/);
+  assert.match(plan("2026-12-18"), /10:30 a\.m\. to 3:30 p\.m\., per two local guides/); // the official page did not open
+  assert.match(card("loc-family-day", "2026-12-18"), /3:30 p\.m\., per two local guides/);
+  assert.ok(ev.zoolights.extra.includes("Parking $30 ahead or $40 that day")); // the plan repeats it
+  assert.doesNotMatch(page("2026-12-31"), /<strong>Dec 26 to 30:/);
+  assert.match(page("2027-01-01"), /the art tables are closed Jan 1/);
+  const xmas = page("2026-12-19").match(/<section[^>]*holiday-xmas-title[\s\S]*?<\/section>/)[0].split("<h3>");
+  assert.match(xmas[1], /#open-studio">[^<]*<\/a>: 10 a\.m\. to 5 p\.m\.[\s\S]*Not on:[^\n]*#garden-of-lights/);
+  assert.match(xmas[2], /Not on:[^\n]*#open-studio[^\n]*#garden-of-lights[\s\S]*No holiday hours posted:[^\n]*#light-yards[^\n]*#dc-temple-lights/);
   assert.match(page("2026-12-18"), /Federal offices close Dec 24 this year by presidential order/);
 });
