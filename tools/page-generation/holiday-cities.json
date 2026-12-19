@@ -16289,18 +16289,10 @@
           "until": "2026-11-21"
         },
         {
-          "id": "la-salette",
+          "id": "museum-of-illusions",
           "label": "Open Christmas Day",
-          "note": "free, lights 5 to 9 p.m. in Attleboro, outside Boston",
+          "note": "noon to 6 p.m., downtown; plus {link:la-salette|the free La Salette lights}, 5 to 9 p.m. in Attleboro, outside Boston",
           "from": "2026-12-15",
-          "until": "2026-12-24",
-          "days_link": true
-        },
-        {
-          "id": "la-salette",
-          "label": "Open Christmas Day",
-          "note": "free, lights 5 to 9 p.m. in Attleboro, outside Boston",
-          "from": "2026-12-25",
           "until": "2026-12-25",
           "days_link": true
         },
@@ -16308,6 +16300,20 @@
           "id": "enchanted-village",
           "label": "Our pick for under 6",
           "note": "free, indoors; in Avon, south of Boston",
+          "until": "2026-12-23"
+        },
+        {
+          "id": "enchanted-village",
+          "label": "Our pick for under 6",
+          "note": "free, indoors, 11 a.m. to 3 p.m. today; in Avon, south of Boston",
+          "from": "2026-12-24",
+          "until": "2026-12-24"
+        },
+        {
+          "id": "enchanted-village",
+          "label": "Our pick for under 6",
+          "note": "free, indoors; in Avon, south of Boston",
+          "from": "2026-12-26",
           "until": "2027-01-01"
         }
       ],
@@ -16328,6 +16334,142 @@
           "why": "Free: {link:enchanted-village|the indoor Enchanted Village} in Avon, 11 a.m. to 6 p.m., then {link:la-salette|the La Salette lights} in Attleboro, 5 to 9 p.m. Both towns are south of the city, and cars can back up at the lights.",
           "from": "2026-12-20",
           "until": "2026-12-20"
+        },
+        {
+          "label": "Dec 24 and 25",
+          "in_days": true,
+          "ids": [],
+          "why": "no car needed. Both days, ≈ $70 for 4 in tickets (skating, per Meet Boston), or ≈ $170 for 4 with a burger lunch on Christmas Day. Our estimate for 2 adults and kids 4 and 8; subway fares and other food are extra.",
+          "until": "2026-12-24",
+          "lines": [
+            {
+              "label": "Thu, Dec 24",
+              "steps": [
+                {
+                  "at": "10 a.m.",
+                  "text": "{url:https://bostonpublicmarket.org/events/|Kids Activity Hour} at Boston Public Market, 100 Hanover St.: crafts or stories, free and indoors, to 11 a.m. Buy lunch there to take along."
+                },
+                {
+                  "at": "About 11:30 a.m.",
+                  "text": "skate at {link:frog-pond|the Frog Pond} on Boston Common: ≈ $70 for 4 with rental skates, per Meet Boston. Kids under 58 inches skate free."
+                },
+                {
+                  "at": "2 p.m.",
+                  "text": "{url:https://trinitychurchboston.org/christmas-at-trinity-church-in-the-city-of-boston-2026/|the Children's Pageant} at Trinity Church in Copley Square. It's a church service, all are welcome, and no ticket is mentioned. Kids who want a costume come at 1:15 p.m."
+                },
+                {
+                  "at": "About 4:30 p.m.",
+                  "text": "{link:comm-ave-lights|Commonwealth Avenue's lit trees}, a short walk away, free. Sunset is about 4:15 p.m."
+                }
+              ]
+            },
+            {
+              "label": "Fri, Dec 25",
+              "steps": [
+                {
+                  "at": "About 11 a.m.",
+                  "text": "find the Make Way for Ducklings statues in the {url:https://friendsofthepublicgarden.org/our-parks/the-garden/|Public Garden}, at Beacon and Charles streets. Free, and outdoors, so bundle up."
+                },
+                {
+                  "at": "1 p.m.",
+                  "text": "Christmas lunch at Alcove, about 1.2 miles away: {meal:Alcove} with tax, tip and fee, from its September menu. Book first: 617‑248‑0050."
+                },
+                {
+                  "at": "About 3 p.m.",
+                  "text": "warm up at the hotel. Or pay for the {link:museum-of-illusions|Museum of Illusions}, by Quincy Market and open noon to 6 p.m.: ≈ $109 for 4, per a MassLive review. Check live; another guide lists less. It's a short visit, 30 minutes to an hour."
+                },
+                {
+                  "at": "About 4:30 p.m.",
+                  "text": "{link:quincy-market-tree|Quincy Market's lit tree}, free. Sunset is about 4:15 p.m."
+                },
+                {
+                  "at": "Or a bigger meal",
+                  "text": "Fogo de Chão in Back Bay: {meal:Fogo} with tax and tip. Ages 6 and under eat free."
+                }
+              ]
+            },
+            {
+              "label": "Not a church family?",
+              "text": "The {link:holiday-sing-along|Holiday Sing-Along} is a 45-minute puppet show in Brookline, Thursday at 10:30 a.m. or 1 p.m. ≈ $77 to $86 for 4, per The Boston Calendar. Book first."
+            },
+            {
+              "label": "Rain?",
+              "steps": [
+                {
+                  "at": "Thursday",
+                  "text": "skip the rink. The market, the pageant and the puppet show are all indoors."
+                },
+                {
+                  "at": "Friday",
+                  "text": "lunch and the Museum of Illusions are indoors. Skip the Garden and the tree."
+                }
+              ]
+            },
+            {
+              "label": "With a car, all free",
+              "steps": [
+                {
+                  "at": "Thursday",
+                  "text": "{link:enchanted-village|the Enchanted Village}, indoors in Avon, 11 a.m. to 3 p.m. It's closed Christmas Day."
+                },
+                {
+                  "at": "Either night",
+                  "text": "{link:la-salette|the La Salette lights} in Attleboro, 5 to 9 p.m. Both towns are south of Boston."
+                }
+              ]
+            },
+            {
+              "label": "Getting around",
+              "text": "Thursday's stops are each about a mile apart or less, by our estimate. On Christmas Day the subway and buses run a Sunday schedule."
+            }
+          ]
+        },
+        {
+          "label": "Christmas Day",
+          "in_days": true,
+          "ids": [],
+          "why": "no car needed. {meal:Alcove} for a burger lunch, and the rest is free. Our estimate for 2 adults and kids 4 and 8; subway fares and other food are extra.",
+          "from": "2026-12-25",
+          "until": "2026-12-25",
+          "lines": [
+            {
+              "label": "Today, in order",
+              "steps": [
+                {
+                  "at": "About 11 a.m.",
+                  "text": "find the Make Way for Ducklings statues in the {url:https://friendsofthepublicgarden.org/our-parks/the-garden/|Public Garden}, at Beacon and Charles streets. Free, and outdoors, so bundle up."
+                },
+                {
+                  "at": "1 p.m.",
+                  "text": "Christmas lunch at Alcove, about 1.2 miles away: {meal:Alcove} with tax, tip and fee, from its September menu. Book first: 617‑248‑0050."
+                },
+                {
+                  "at": "About 3 p.m.",
+                  "text": "warm up at the hotel. Or pay for the {link:museum-of-illusions|Museum of Illusions}, by Quincy Market and open noon to 6 p.m.: ≈ $109 for 4, per a MassLive review. Check live; another guide lists less. It's a short visit, 30 minutes to an hour."
+                },
+                {
+                  "at": "About 4:30 p.m.",
+                  "text": "{link:quincy-market-tree|Quincy Market's lit tree}, free. Sunset is about 4:15 p.m."
+                },
+                {
+                  "at": "Or a bigger meal",
+                  "text": "Fogo de Chão in Back Bay: {meal:Fogo} with tax and tip. Ages 6 and under eat free."
+                }
+              ]
+            },
+            {
+              "label": "Rain?",
+              "text": "lunch and the Museum of Illusions are indoors. Skip the Garden and the tree."
+            },
+            {
+              "label": "With a car",
+              "text": "{link:la-salette|the La Salette lights} in Attleboro, south of Boston, 5 to 9 p.m., free. The shrine itself is closed."
+            },
+            {
+              "label": "Getting around",
+              "text": "the subway and buses run a Sunday schedule today."
+            }
+          ]
         },
         {
           "label": "Dec 26 to 30",
@@ -16564,10 +16706,9 @@
         "until": "2026-12-25",
         "by_day": true,
         "eve_unknown": true,
-        "by_day_note": "Snowport’s hours come from news reports.",
-        "unread_label": "We found no holiday hours, so check first",
+        "by_day_note": "Snowport’s hours come from news reports, and the Frog Pond’s and the tree’s from local guides.",
         "unknown_short": {
-          "nutcracker": "Boston Ballet’s Nutcracker",
+          "nutcracker": "Boston Ballet’s Nutcracker (its calendar is an image we can’t read)",
           "night-lights": "Night Lights (listed as daily)",
           "greenway-ferris-wheel": "the Greenway Ferris wheel"
         },
@@ -16575,13 +16716,43 @@
           {
             "id": "holiday-pops-kids",
             "short": "Pops Kids’ Matinee",
-            "dec24": "11 a.m., the season’s last; check price"
+            "dec24": "11 a.m., the season’s last"
+          },
+          {
+            "id": "quincy-market-tree",
+            "short": "Quincy Market’s Christmas tree",
+            "read": "2026-12-19",
+            "dec24": "on display daily; light hours not listed",
+            "dec25": "open",
+            "dec25_note": "on display daily; light hours not listed"
+          },
+          {
+            "id": "museum-of-illusions",
+            "short": "Museum of Illusions (downtown)",
+            "read": "2026-12-19",
+            "dec24": "10 a.m. to 6 p.m.",
+            "dec25": "open",
+            "dec25_note": "noon to 6 p.m."
+          },
+          {
+            "id": "frog-pond",
+            "short": "Frog Pond skating (Boston Common)",
+            "read": "2026-12-19",
+            "dec24": "10 a.m. to 5 p.m.",
+            "dec25": "closed"
+          },
+          {
+            "id": "holiday-sing-along",
+            "short": "Holiday Sing-Along puppets (Brookline)",
+            "read": "2026-12-19",
+            "dec24": "last shows, 10:30 a.m. and 1 p.m."
           },
           {
             "id": "enchanted-village",
             "short": "Enchanted Village (Avon)",
             "dec24": "11 a.m. to 3 p.m., Santa’s last day",
-            "dec25": "closed"
+            "dec25": "closed",
+            "dec24_pick": true
           },
           {
             "id": "sowa-market",
@@ -16618,7 +16789,7 @@
           {
             "id": "zoolights",
             "short": "Stone Zoo ZooLights",
-            "dec24": "usual hours 4 to 9:30 p.m.; check price",
+            "dec24": "usual hours 4 to 9:30 p.m.",
             "dec25": "closed"
           },
           {
@@ -16648,7 +16819,9 @@
             "dec24": "closed",
             "dec25": "closed"
           }
-        ]
+        ],
+        "cost_groups": true,
+        "hours_source": "From the organizers' pages unless noted"
       },
       "also": {
         "items": []
@@ -17853,6 +18026,230 @@
             }
           ],
           "table_place": "Downtown Boston waterfront"
+        },
+        {
+          "id": "frog-pond",
+          "name": "Frog Pond ice skating on Boston Common",
+          "place": "Boston Common, downtown Boston",
+          "table_place": "Boston Common",
+          "dates": [
+            "Mon 10 a.m. to 3:45 p.m., Tue to Thu and Sun to 9 p.m., Fri and Sat to 10 p.m. Ticket sales end 30 minutes before closing.",
+            {
+              "text": "Closes 5 p.m. Dec 24; closed Christmas Day.",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Closes 3 p.m. Dec 31; regular hours Jan 1.",
+              "until": "2026-12-31"
+            }
+          ],
+          "table_when": [
+            {
+              "text": "Daily, closed Dec 25",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Daily",
+              "from": "2026-12-26",
+              "until": "2027-01-03"
+            }
+          ],
+          "start_on": "2026-12-01",
+          "end_on": "2027-01-03",
+          "end_unconfirmed": true,
+          "outside_price": "≈ $70 for 4 with rental skates, per Meet Boston and The Boston Calendar",
+          "cost_priced": "Skaters 58 inches and over pay $10; shorter kids skate free. Skates are $15 adult, $10 kids, so two adults and two shorter kids pay $20 plus $50. Mommy Poppins lists more: $12, and $18 and $12 for skates, which makes it ≈ $84.",
+          "cost_note": "We couldn't open the rink's own page, so these prices come from guides.",
+          "kids": [
+            "Outdoors on Boston Common; kids under 58 inches skate free",
+            "Rental skates start at toddler size 8"
+          ],
+          "extra": "Skate rental is in our total. Lockers and food cost more.",
+          "watch": "Rain or warm weather can close an outdoor rink, so check the day you go.",
+          "observed_on": "2026-12-19",
+          "sources": [
+            {
+              "label": "The Boston Calendar: hours, holidays and prices (read Dec 19)",
+              "url": "https://www.thebostoncalendar.com/events/ice-skating-on-the-frog-pond-at-boston-common"
+            },
+            {
+              "label": "Meet Boston: prices and holiday hours (read Dec 18)",
+              "url": "https://www.meetboston.com/listing/frog-pond-ice-skating-rink/21404/"
+            },
+            {
+              "label": "Mommy Poppins: higher prices (read Dec 18)",
+              "url": "https://mommypoppins.com/boston-kids/christmas-attractions-in-boston-rated-whats-actually-worth-it-with-kids"
+            }
+          ]
+        },
+        {
+          "id": "quincy-market-tree",
+          "name": "Quincy Market's Christmas tree",
+          "place": "Faneuil Hall Marketplace, downtown Boston",
+          "table_place": "Faneuil Hall, downtown Boston",
+          "dates": [
+            "On display daily to Dec 31, per The Boston Calendar. No light hours are listed."
+          ],
+          "table_when": "Daily to Dec 31",
+          "answer_when": "to Dec 31",
+          "start_on": "2026-11-23",
+          "end_on": "2026-12-31",
+          "free": true,
+          "cost_note": "Free to see, per The Boston Calendar.",
+          "kids": [
+            "A big lit tree outdoors at the market",
+            "The Museum of Illusions is across from the market, if you need to warm up"
+          ],
+          "extra": "Food and shops.",
+          "watch": [
+            "Go after dark for the lights.",
+            {
+              "text": "The listing names no Christmas Day change, and shops there may be closed.",
+              "until": "2026-12-25"
+            }
+          ],
+          "observed_on": "2026-12-19",
+          "sources": [
+            {
+              "label": "The Boston Calendar: the tree, dates and price",
+              "url": "https://www.thebostoncalendar.com/events/quincy-market-christmas-tree"
+            }
+          ]
+        },
+        {
+          "id": "museum-of-illusions",
+          "name": "Museum of Illusions",
+          "place": "200 State St., 2nd floor, across from Quincy Market (indoors)",
+          "table_place": "Faneuil Hall, downtown Boston (indoors)",
+          "dates": [
+            "Sun to Thu 10 a.m. to 8 p.m., Fri and Sat to 9 p.m.",
+            {
+              "text": "Christmas Eve 10 a.m. to 6 p.m.; Christmas Day noon to 6 p.m.",
+              "until": "2026-12-25"
+            }
+          ],
+          "table_when": [
+            {
+              "text": "Daily, Christmas Day too",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Daily",
+              "from": "2026-12-26",
+              "until": "2027-01-03"
+            }
+          ],
+          "start_on": "2026-11-24",
+          "end_on": "2027-01-03",
+          "outside_price": "≈ $109 for 4, per a MassLive review",
+          "cost_priced": "MassLive paid-ticket prices: $38 adult, $33 child, ages 4 and under free. The review looks like November 2025. BostonCentral lists less: $24 adult, $19 ages 5 to 12.",
+          "cost_note": "The museum's hours page shows no prices, so check its ticket page.",
+          "kids": [
+            "Rooms and pictures that trick your eyes, made for touching and photos",
+            "Short: MassLive's writer took 30 minutes; BostonCentral says about an hour"
+          ],
+          "extra": "Tickets are final sale, with no refunds.",
+          "watch": [
+            "Not a holiday display: it's here as an indoor backup.",
+            {
+              "text": "The hours page shows no year, so check before you go.",
+              "until": "2026-12-25"
+            }
+          ],
+          "observed_on": "2026-12-19",
+          "sources": [
+            {
+              "label": "Museum of Illusions Boston: hours, holiday hours and address",
+              "url": "https://www.museumofillusions.com/boston/contact/"
+            },
+            {
+              "label": "MassLive review: prices and visit length",
+              "url": "https://www.masslive.com/destinations/2025/11/boston-bucket-list-a-museum-that-actually-lets-you-play-with-exhibits.html"
+            },
+            {
+              "label": "BostonCentral guide",
+              "url": "https://www.bostoncentral.com/activities/museum-of-illusions-boston/p2482.php"
+            }
+          ]
+        },
+        {
+          "id": "holiday-sing-along",
+          "name": "The Holiday Sing-Along at Puppet Showplace Theater",
+          "table_name": "Holiday Sing-Along puppet show",
+          "place": "32 Station St., Brookline, next to Boston",
+          "table_place": "Brookline, next to Boston",
+          "dates": [
+            {
+              "text": "Sat Dec 19 and Sun Dec 20: 10:30 a.m., 1 and 3 p.m.",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "Sun Dec 20: 10:30 a.m., 1 and 3 p.m.",
+              "from": "2026-12-20",
+              "until": "2026-12-20"
+            },
+            {
+              "text": "Tue Dec 22 and Wed Dec 23: 4 and 6 p.m.",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "Wed Dec 23: 4 and 6 p.m.",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Last shows: Thu Dec 24, 10:30 a.m. and 1 p.m.",
+              "until": "2026-12-24"
+            }
+          ],
+          "table_when": [
+            {
+              "text": "Dec 19, 20, 22, 23 and 24",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "Dec 20, 22, 23 and 24",
+              "from": "2026-12-20",
+              "until": "2026-12-20"
+            },
+            {
+              "text": "Dec 22, 23 and 24",
+              "from": "2026-12-21",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "Dec 23 and 24",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Dec 24, 10:30 a.m. and 1 p.m.",
+              "from": "2026-12-24",
+              "until": "2026-12-24"
+            }
+          ],
+          "start_on": "2026-12-18",
+          "end_on": "2026-12-24",
+          "outside_price": "≈ $77 to $86 for 4, per The Boston Calendar",
+          "cost_priced": "$18.50 a ticket plus a $3 service fee. The listing doesn't say if the fee is per order or per ticket, so we give both.",
+          "cost_note": "The theater's home page shows no prices.",
+          "kids": [
+            "A 45-minute puppet show with songs",
+            "The theater says all ages, best for 2 to 9"
+          ],
+          "extra": "Getting there and food.",
+          "watch": "We haven't checked how many seats are left. Book before you go.",
+          "observed_on": "2026-12-19",
+          "sources": [
+            {
+              "label": "Puppet Showplace Theater: dates, times and ages",
+              "url": "https://www.puppetshowplace.org/"
+            },
+            {
+              "label": "The Boston Calendar: price and length",
+              "url": "https://www.thebostoncalendar.com/events/puppet-showplace-theater-presents-the-holiday-sing-along-by-sarah-nolen-phil-berman"
+            }
+          ]
         }
       ],
       "answer_free_figure": {
@@ -18074,11 +18471,6 @@
             "text": "we haven't checked for open tables. Drinks are extra. The subway and buses run a Sunday schedule that day."
           },
           {
-            "label": "Dec 24 to 26 for 4",
-            "text": "≈ $391. Thu: the free Enchanted Village in Avon, to 3 p.m. Fri: Fogo, ≈ $238 with tax and tip, then the free Commonwealth Avenue lights. Sat: Edaville in Carver, ≈ $153; book first. Hotel, other meals and transport are extra; Avon and Carver are south of Boston. Staying to Dec 30? Our day-by-day plan has the Enchanted Village on Tuesday, so go once.",
-            "more": true
-          },
-          {
             "label": "Also open",
             "text": "Joe's on Newbury, 11 a.m. to 9 p.m., has a kids' menu, but we couldn't read its prices. Call 617‑536‑4200.",
             "more": true
@@ -18145,7 +18537,7 @@
         "tax_rate": 0.07,
         "tip_rate": 0.2,
         "fee_note": "Alcove adds a 4% kitchen fee, counted here; the hotel's price already includes tax and tip",
-        "more_label": "Dec 24 to 26, outings and one dinner: ≈ $391 for 4. Plus one more place",
+        "more_label": "One more place to eat",
         "sources_note": "from the restaurants' own pages, OpenTable, two local guides, the MBTA and the state tax page",
         "lead_all_in": true,
         "own_bullet": true
