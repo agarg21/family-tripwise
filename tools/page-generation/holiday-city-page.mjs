@@ -74,7 +74,7 @@ export function validateHolidayCity(city) {
   const copyText = JSON.stringify([city.highlights ?? [], city.picks]);
   for (const [, ids] of copyText.matchAll(COST_TOKEN)) for (const id of ids.split("+")) if (!city.events.some((ev) => ev.id === id && ev.cost_low)) errors.push(`cost token: ${id} has no price`);
   for (const [, id] of copyText.matchAll(LINK_TOKEN)) if (!city.events.some((ev) => ev.id === id)) errors.push(`link token: unknown ${id}`);
-  if (/\{(?:cost|link)/.test(copyText.replace(COST_TOKEN, "").replace(LINK_TOKEN, "")) || /\{(?:cost|link):/.test(JSON.stringify({ ...city, highlights: [], picks: [] }))) errors.push("a cost or link token is misspelled or outside highlights and picks");
+  if (/\{(?:cost|link|url)/.test(copyText.replace(COST_TOKEN, "").replace(LINK_TOKEN, "").replace(URL_TOKEN, "")) || /\{(?:cost|link|url):/.test(JSON.stringify({ ...city, highlights: [], picks: [] }))) errors.push("a cost or link token is misspelled or outside highlights and picks");
   for (const p of city.picks) for (const id of p.ids) if (!city.events.some((ev) => ev.id === id)) errors.push(`pick ${p.label}: unknown ${id}`);
   // The same silent blank in a pick's own text (San Diego, 12-18: the plan lead was empty Dec 28 to 30).
   for (const p of city.picks) if ([p.why, ...(p.lines ?? []).map((x) => x.text)].flat().some((x) => typeof x === "object" && !ISO.test(x?.until ?? ""))) errors.push(`pick ${p.label}: each dated part needs an until date`);
@@ -514,7 +514,9 @@ const withCosts = (text, city, today) => String(text ?? "").replace(COST_TOKEN, 
 const sumOf = (list, key) => list.reduce((n, ev) => n + ev[key], 0);
 // {link:id|words}: a second outing named in a highlight or pick links to its card while that card is on the page.
 const LINK_TOKEN = /\{link:([a-z0-9-]+)\|([^{}|]+)\}/g;
-const withLinks = (html, byId) => html.replace(LINK_TOKEN, (_, id, words) => (byId(id) ? `<a href="#${id}">${words}</a>` : words));
+// {url:https://...|words}: an official page for a place with no card of its own (San Antonio 12-19: the Alamo, the Witte).
+const URL_TOKEN = /\{url:(https:\/\/[a-z0-9./_-]+)\|([^{}|]+)\}/gi;
+const withLinks = (html, byId) => html.replace(LINK_TOKEN, (_, id, words) => (byId(id) ? `<a href="#${id}">${words}</a>` : words)).replace(URL_TOKEN, '<a href="$1">$2</a>');
 const highlightOn = (h, today) => today <= h.until && !(h.from && today < h.from);
 export function holidayCityPage(slug, data = holidayCitiesData(), today = easternDate()) {
   const city = data.cities[slug];

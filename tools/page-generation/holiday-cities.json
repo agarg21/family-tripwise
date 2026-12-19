@@ -5461,26 +5461,26 @@
           "ids": [],
           "why": [
             {
-              "text": "one plan a day, {cost:zoo-lights+pearl-ice-rink+doseum-break+river-boat@2026-12-26} in tickets. Tuesday is free. Food, parking and tax are extra.",
+              "text": "one plan a day, {cost:zoo-lights+pearl-ice-rink+doseum-break+river-boat@2026-12-26} in tickets, our estimate for 2 adults and kids 4 and 8. Tuesday is free. Food, some parking and rink tax are extra.",
               "until": "2026-12-26"
             },
             {
-              "text": "one plan a day, {cost:pearl-ice-rink+doseum-break+river-boat} in tickets. Tuesday is free. Food, parking and tax are extra.",
+              "text": "one plan a day, {cost:pearl-ice-rink+doseum-break+river-boat} in tickets, our estimate for 2 adults and kids 4 and 8. Tuesday is free. Food, some parking and rink tax are extra.",
               "from": "2026-12-27",
               "until": "2026-12-27"
             },
             {
-              "text": "one plan a day, {cost:doseum-break+river-boat} in tickets. Tuesday is free. Food, parking and tax are extra.",
+              "text": "one plan a day, {cost:doseum-break+river-boat} in tickets, our estimate for 2 adults and kids 4 and 8. Tuesday is free. Food and some parking are extra.",
               "from": "2026-12-28",
               "until": "2026-12-28"
             },
             {
-              "text": "two easy days, {cost:river-boat} in tickets. Today is free. Food and parking are extra.",
+              "text": "two easy days, {cost:river-boat} in tickets, our estimate. Today is free. Food and parking are extra.",
               "from": "2026-12-29",
               "until": "2026-12-29"
             },
             {
-              "text": "an easy day, {cost:river-boat} in tickets. Food and parking are extra.",
+              "text": "an easy day, {cost:river-boat} in tickets, our estimate. Food and parking are extra.",
               "from": "2026-12-30",
               "until": "2026-12-30"
             }
@@ -5500,7 +5500,7 @@
               "label": "Sun, Dec 27",
               "text": [
                 {
-                  "text": "{link:pearl-ice-rink|outdoor skating at Pearl}, from 11 a.m., {cost:pearl-ice-rink} plus tax, skates included. Then the free {link:alamo-bowl-fans|River Rally} on the River Walk, 5 p.m.: college bands arrive by boat. Go early.",
+                  "text": "{link:pearl-ice-rink|outdoor skating at Pearl}, from 11 a.m., {cost:pearl-ice-rink} plus tax, skates included; ask first if they fit a 4-year-old. Then the free {link:alamo-bowl-fans|River Rally} on the River Walk, 5 p.m.: college bands arrive by boat.",
                   "until": "2026-12-27"
                 }
               ]
@@ -5518,7 +5518,7 @@
               "label": "Tue, Dec 29",
               "text": [
                 {
-                  "text": "free {link:missions-break|ranger walk at Mission San José}, 10 or 11 a.m., about 45 minutes, plus a free Junior Ranger book. Downtown will be busy: the Alamo Bowl kicks off at 8 p.m.",
+                  "text": "free {link:missions-break|ranger walk at Mission San José}, 10 or 11 a.m., about 45 minutes; check that morning. Want more? {url:https://www.wittemuseum.org/plan-your-visit/|The Witte Museum}, indoors, is open to 6 p.m., ≈ $56 for 4 (read Dec 17).",
                   "until": "2026-12-29"
                 }
               ]
@@ -5527,7 +5527,7 @@
               "label": "Wed, Dec 30",
               "text": [
                 {
-                  "text": "the Alamo by day (church free, reserve online; open 9 a.m. to 5:30 p.m.), then a {link:river-boat|River Walk boat ride} after dark to see the lights, {cost:river-boat} at a ticket reseller's price.",
+                  "text": "{url:https://www.thealamo.org/faqs|the Alamo} by day: the church is free, reserve online. Then a {link:river-boat|River Walk boat ride} after dark to see the lights, {cost:river-boat} at a ticket reseller's price.",
                   "until": "2026-12-30"
                 }
               ]
@@ -5536,7 +5536,17 @@
               "label": "If it rains",
               "text": [
                 {
-                  "text": "{link:doseum-break|The DoSeum}, any day but Tuesday. On Tuesday, the Witte Museum is open 10 a.m. to 6 p.m., ≈ $56 for 4.",
+                  "text": "swap in {link:doseum-break|The DoSeum}, any day but Tuesday (Sunday from noon). On Tuesday, pick the Witte.",
+                  "until": "2026-12-27"
+                },
+                {
+                  "text": "swap in {link:doseum-break|The DoSeum}, any day but Tuesday. On Tuesday, pick the Witte.",
+                  "from": "2026-12-28",
+                  "until": "2026-12-28"
+                },
+                {
+                  "text": "pick the Witte today, or {link:doseum-break|The DoSeum} on Wednesday.",
+                  "from": "2026-12-29",
                   "until": "2026-12-29"
                 },
                 {
@@ -5550,17 +5560,27 @@
               "label": "Free after dark",
               "text": [
                 {
-                  "text": "{link:river-lights|the River Walk lights}, any night. Tonight only: {link:rock-holidays|Frozen outdoors at The Rock}; check the start time.",
+                  "text": "{link:river-lights|the River Walk lights}, any night. Tonight only: {link:rock-holidays|Frozen outdoors at The Rock}; check the start time. On Tuesday, expect a busier downtown before the 8 p.m. Alamo Bowl.",
                   "from": "2026-12-26",
                   "until": "2026-12-26"
                 },
                 {
-                  "text": "{link:river-lights|the River Walk lights}, any night. On Sat Dec 26, {link:rock-holidays|Frozen outdoors at The Rock}; check the start time.",
+                  "text": "{link:river-lights|the River Walk lights}, any night. On Sat Dec 26, {link:rock-holidays|Frozen outdoors at The Rock}; check the start time. On Tuesday, expect a busier downtown before the 8 p.m. Alamo Bowl.",
                   "until": "2026-12-25"
                 },
                 {
-                  "text": "{link:river-lights|the River Walk lights}, any night.",
+                  "text": "{link:river-lights|the River Walk lights}, any night. On Tuesday, expect a busier downtown before the 8 p.m. Alamo Bowl.",
                   "from": "2026-12-27",
+                  "until": "2026-12-28"
+                },
+                {
+                  "text": "{link:river-lights|the River Walk lights}, any night. Tonight, expect a busier downtown before the 8 p.m. Alamo Bowl.",
+                  "from": "2026-12-29",
+                  "until": "2026-12-29"
+                },
+                {
+                  "text": "{link:river-lights|the River Walk lights}, any night.",
+                  "from": "2026-12-30",
                   "until": "2026-12-30"
                 }
               ]
@@ -6227,15 +6247,14 @@
         },
         {
           "id": "alamo-bowl-fans",
-          "name": "Alamo Bowl River Rally and Fan Zone",
-          "place": "Arneson River Theatre, 418 Villita St. (rally); one block north of the Alamodome (Fan Zone)",
-          "table_place": "River Walk and Alamodome, downtown",
+          "name": "Alamo Bowl free fan events",
+          "place": "River Walk and Alamodome, downtown",
           "dates": [
             {
-              "text": "River Rally: Sun Dec 27, 2026, 5 p.m.",
+              "text": "River Rally: Sun Dec 27, 2026, 5 p.m., Arneson River Theatre, 418 Villita St.",
               "until": "2026-12-27"
             },
-            "Fan Zone: Tue Dec 29, 2026, 4 to 7:30 p.m."
+            "Fan Zone: Tue Dec 29, 2026, 4 to 7:30 p.m., one block north of the Alamodome."
           ],
           "table_when": [
             {

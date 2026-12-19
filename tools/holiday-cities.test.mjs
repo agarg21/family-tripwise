@@ -2078,8 +2078,9 @@ test("San Antonio, Dec 26 to 30 (read Dec 19): one line per day, the total follo
     assert.equal(/Frozen/.test(p), d <= 26, `${day}: the Dec 26 film`);
     assert.equal(/Witte/.test(p), d <= 29, `${day}: the Tuesday museum`);
   }
-  assert.match(plan("2026-12-19"), /any day but Tuesday\. On Tuesday, the Witte Museum/);
-  assert.doesNotMatch(card("alamo-bowl-fans", "2026-12-28"), /River Rally: Sun|Rally: Houston|Dec 27/);
+  assert.match(plan("2026-12-19"), /any day but Tuesday \(Sunday from noon\)\. On Tuesday, pick the Witte/);
+  assert.match(plan("2026-12-19"), /<a href="https:\/\/www\.wittemuseum\.org\/plan-your-visit\/">The Witte Museum<\/a>[^\n]*<a href="https:\/\/www\.thealamo\.org\/faqs">The Alamo<\/a>/);
+  assert.doesNotMatch(card("alamo-bowl-fans", "2026-12-28"), /Rally|Arneson|Dec 27/);
   for (const [id, last, gone] of [["alamo-bowl-fans", "2026-12-29", "2026-12-30"], ["doseum-break", "2026-12-30", "2026-12-31"], ["missions-break", "2026-12-31", "2027-01-01"]]) {
     assert.notEqual(card(id, last), "", `${id} ${last}`);
     assert.equal(card(id, gone), "", `${id} ${gone}`);
