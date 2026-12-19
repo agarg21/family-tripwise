@@ -9761,7 +9761,7 @@
         {
           "id": "rockefeller-tree",
           "label": "Open on Christmas Day",
-          "note": "lit for 24 hours; 6 more list hours, a show or a service that day",
+          "note": "lit for 24 hours; 7 more list hours, a show or a service that day",
           "from": "2026-12-15",
           "until": "2026-12-25",
           "days_link": true
@@ -9775,6 +9775,20 @@
         }
       ],
       "news": [
+        {
+          "from": "2026-12-19",
+          "until": "2026-12-23",
+          "name": "Free museum Wednesdays",
+          "text": "the Museum of the City of New York is free for everyone Dec 23 and 30, until 9 p.m., with gingerbread New York scenes; Elf plays Dec 30 at 6 p.m. Other days: about $46 for 4 (museum, Dec 19).",
+          "href": "#mcny-gingerbread"
+        },
+        {
+          "from": "2026-12-24",
+          "until": "2026-12-30",
+          "name": "Free museum Wednesdays",
+          "text": "the Museum of the City of New York is free for everyone on Wed Dec 30, until 9 p.m., with gingerbread New York scenes; Elf plays Dec 30 at 6 p.m. Other days: about $46 for 4 (museum, Dec 19).",
+          "href": "#mcny-gingerbread"
+        },
         {
           "from": "2026-12-18",
           "until": "2026-12-26",
@@ -10126,23 +10140,101 @@
           "label": "Dec 26 to 30",
           "ids": [],
           "why": [
-            "Free: {link:grand-central-train-show|model trains at Grand Central} (no strollers in the gallery). Then the {link:rockefeller-tree|Rockefeller tree} or the {link:columbus-circle-stars|indoor light show at Columbus Circle}, from 5 p.m.; no ticket listed for either.",
             {
-              "text": "Sun Dec 27: the last {link:holiday-nostalgia-train|1930s subway rides}.",
+              "text": "one plan a day, {cost:bcm-kwanzaa+amnh-origami-tree@2026-12-26} in tickets, less with New York State ID. Tuesday and Wednesday need no paid tickets. Our estimate for 2 adults and kids 4 and 8. Food and subway fares are extra.",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "one plan a day, {cost:amnh-origami-tree} in tickets, less with New York State ID. Only Monday needs paid tickets. Our estimate for 2 adults and kids 4 and 8. Food and subway fares are extra.",
+              "from": "2026-12-27",
               "until": "2026-12-27"
+            },
+            {
+              "text": "one plan a day, {cost:amnh-origami-tree} in tickets, less with New York State ID. Tomorrow and Wednesday need no paid tickets. Our estimate for 2 adults and kids 4 and 8. Food and subway fares are extra.",
+              "from": "2026-12-28",
+              "until": "2026-12-28"
+            },
+            {
+              "text": "two days with no paid tickets. Food and subway fares are extra.",
+              "from": "2026-12-29",
+              "until": "2026-12-29"
+            },
+            {
+              "text": "a free museum day. Food and subway fares are extra.",
+              "from": "2026-12-30",
+              "until": "2026-12-30"
             }
           ],
-          "until": "2026-12-30"
-        },
-        {
-          "label": "Paid, Dec 26 to 30",
-          "ids": [],
-          "why": [
-            "Our pick for 4 and 8: {link:bcm-kwanzaa|Kwanzaa drumming, dance and crafts} at Brooklyn Children's Museum, {cost:bcm-kwanzaa}.",
-            "Or {link:ny-aquarium-holiday-tides|the aquarium's holiday days}, {cost:ny-aquarium-holiday-tides}.",
-            "Ages 5 and up: {link:new-victory-tilt|the Tilt! circus}, {cost:new-victory-tilt}."
-          ],
-          "until": "2026-12-30"
+          "until": "2026-12-30",
+          "lines": [
+            {
+              "label": "Sat, Dec 26",
+              "text": [
+                {
+                  "text": "{link:bcm-kwanzaa|Kwanzaa at Brooklyn Children's Museum}, 10 a.m. to 5 p.m., {cost:bcm-kwanzaa}: a story show at 10:45 a.m., then dance, drumming and jewelry making. The artisan market is on this weekend only.",
+                  "until": "2026-12-26"
+                }
+              ]
+            },
+            {
+              "label": "Sun, Dec 27",
+              "text": [
+                {
+                  "text": "the last {link:holiday-nostalgia-train|1930s subway rides}, for the fare. Catch the uptown F at 2 Av–Houston St at 10 a.m. or noon and get off at 47–50 Sts for {link:rockefeller-tree|the Rockefeller tree}, no ticket listed. The museum's free app has a scavenger hunt for the ride.",
+                  "until": "2026-12-27"
+                }
+              ]
+            },
+            {
+              "label": "Mon, Dec 28",
+              "text": [
+                {
+                  "text": "{link:amnh-origami-tree|the Natural History Museum} and its origami tree, open late, 9 a.m. to 8 p.m., {cost:amnh-origami-tree}. Then {link:columbus-circle-stars|the indoor light show at Columbus Circle}, from 5 p.m. Cheaper: {link:met-christmas-tree|the Met and its tree}, 10 a.m. to 5 p.m., {cost:met-christmas-tree}.",
+                  "until": "2026-12-28"
+                }
+              ]
+            },
+            {
+              "label": "Tue, Dec 29",
+              "text": [
+                {
+                  "text": "free {link:grand-central-train-show|model trains at Grand Central}, from 10 a.m. Leave the stroller behind: none in the gallery. Then ride the 7 train to {link:hudson-yards-carousel|Hudson Yards} for free carousel rides, noon to 7 p.m., and a light show from 4 p.m.",
+                  "until": "2026-12-29"
+                }
+              ]
+            },
+            {
+              "label": "Wed, Dec 30",
+              "text": [
+                {
+                  "text": "free for everyone at {link:mcny-gingerbread|the Museum of the City of New York}, 10 a.m. to 9 p.m.: gingerbread New York scenes, then the movie Elf at 6 p.m. Get free tickets at the counter.",
+                  "until": "2026-12-30"
+                }
+              ]
+            },
+            {
+              "label": "Wet or very cold?",
+              "text": [
+                {
+                  "text": "on Sunday, swap the tree for {link:mcny-gingerbread|the gingerbread show}, 10 a.m. to 6 p.m., {cost:mcny-gingerbread}. On Tuesday, swap the carousel for {link:met-christmas-tree|the Met}, {cost:met-christmas-tree}. Kids get in free at both.",
+                  "until": "2026-12-27"
+                },
+                {
+                  "text": "on Tuesday, keep the trains and swap the carousel for {link:met-christmas-tree|the Met}, 10 a.m. to 5 p.m., {cost:met-christmas-tree}. Kids 12 and under get in free.",
+                  "from": "2026-12-28",
+                  "until": "2026-12-29"
+                }
+              ]
+            },
+            {
+              "label": "One big outing",
+              "text": "{link:nybg-train-show|the Botanical Garden's train show} in the Bronx, {cost:nybg-train-show}, or {link:ny-aquarium-holiday-tides|the aquarium's holiday days} at Coney Island, {cost:ny-aquarium-holiday-tides}. Ages 5 and up: {link:new-victory-tilt|the Tilt! circus}, {cost:new-victory-tilt}."
+            },
+            {
+              "label": "Free after dark",
+              "text": "{link:dyker-heights-lights|the lit streets of Dyker Heights} in Brooklyn, up to New Year's Eve, per Secret NYC. Go soon after dark; some homes switch off from 9 p.m."
+            }
+          ]
         },
         {
           "label": "Kids under 6",
@@ -10265,6 +10357,14 @@
             "day_price": "From ≈ $180 for 4 on Nov 30, per a local guide; Christmas may cost more"
           },
           {
+            "id": "hudson-yards-carousel",
+            "short": "Hudson Yards",
+            "dec24": "carousel 11 a.m. to 4 p.m.; light show every 30 minutes from 4 p.m.",
+            "dec25": "open",
+            "dec25_note": "light show every 30 minutes from 4 p.m.; carousel closed",
+            "read": "2026-12-19"
+          },
+          {
             "id": "st-john-divine",
             "short": "St. John the Divine cathedral",
             "dec25": "open",
@@ -10350,9 +10450,15 @@
             "dec25": "closed",
             "dec25_note": "not on its list of nights",
             "read": "2026-12-14"
+          },
+          {
+            "id": "mcny-gingerbread",
+            "short": "Gingerbread NYC",
+            "dec24": "10 a.m. to 5 p.m.*",
+            "dec25": "closed",
+            "read": "2026-12-19"
           }
         ],
-        "by_day_note": "Also free then: the Vessel light show at Hudson Yards, listed daily to Jan 7, every 30 minutes from 4 p.m.",
         "by_day": true,
         "hours_source": "From organizers, ticket sites and one parents' guide",
         "regular_note": "* Regular hours: no change was listed for that day."
@@ -10594,7 +10700,7 @@
           "id": "dyker-heights-lights",
           "name": "Dyker Heights Christmas lights",
           "place": "Dyker Heights, Brooklyn: around 83rd to 86th Streets, 11th to 13th Avenues",
-          "dates": "From about Nov 27; no official dates. Sources put the end between Christmas and early January.",
+          "dates": "From about Nov 27; no official dates. Secret NYC's Dec 3 guide says the displays stay up through New Year's Eve; other sources put the end between Christmas and early January.",
           "table_when": "From about Nov 27, no official dates",
           "answer_when": "from about Nov 27",
           "start_on": "2026-11-27",
@@ -10640,6 +10746,10 @@
             {
               "label": "Secret NYC, Nov 5 headline only, article not read (third party)",
               "url": "https://secretnyc.co/dyker-heights-christmas-lights-40-years-bryant-park-tour/"
+            },
+            {
+              "label": "Secret NYC 2026 guide, Dec 3 (third party, read Dec 19)",
+              "url": "https://secretnyc.co/dyker-heights-christmas-lights-brooklyn-2026-guide/"
             }
           ]
         },
@@ -11405,10 +11515,24 @@
           "name": "Origami Holiday Tree at the Natural History Museum",
           "place": "American Museum of Natural History, Upper West Side (Central Park West at 79th St)",
           "dates": [
-            "On view Mon Nov 23, 2026 to January 20, per the museum's exhibitions list. Museum open daily 10 a.m. to 5:30 p.m., with longer hours on some holiday days.",
+            "On view Mon Nov 23, 2026 to January 20, per the museum's exhibitions list. Museum open daily 10 a.m. to 5:30 p.m.",
             {
               "text": "Closed Christmas Day (Dec 25).",
               "until": "2026-12-25"
+            },
+            {
+              "text": "Longer days: Dec 19, 10 a.m. to 8 p.m.; Dec 26 to 30, 9 a.m. to 8 p.m.; Jan 2, 10 a.m. to 8 p.m. (read Dec 17).",
+              "until": "2026-12-19"
+            },
+            {
+              "text": "Longer days: Dec 26 to 30, 9 a.m. to 8 p.m.; Jan 2, 10 a.m. to 8 p.m. (read Dec 17).",
+              "from": "2026-12-20",
+              "until": "2026-12-30"
+            },
+            {
+              "text": "Longer day: Jan 2, 10 a.m. to 8 p.m. (read Dec 17).",
+              "from": "2026-12-31",
+              "until": "2027-01-02"
             }
           ],
           "table_when": "To Jan 20 (museum list)",
@@ -11451,6 +11575,10 @@
             {
               "label": "Museum exhibitions list, 2026 dates (read Dec 1)",
               "url": "https://www.amnh.org/exhibitions"
+            },
+            {
+              "label": "Museum hours, holiday extensions (read Dec 17)",
+              "url": "https://www.amnh.org/plan-your-visit/hours"
             }
           ]
         },
@@ -12574,6 +12702,137 @@
             {
               "label": "The Shops at Columbus Circle: Holiday Under the Stars 2026",
               "url": "https://www.theshopsatcolumbuscircle.com/stories/holiday-under-the-stars-2026/"
+            }
+          ]
+        },
+        {
+          "id": "mcny-gingerbread",
+          "name": "Gingerbread NYC at the Museum of the City of New York",
+          "place": "Museum of the City of New York, 1220 Fifth Ave at 103rd St, East Harlem, Manhattan",
+          "table_place": "Museum of the City of New York, Fifth Ave at 103rd St",
+          "dates": [
+            "On view to Mon Jan 18, 2027. Open Mon to Fri 10 a.m. to 5 p.m. (Wed to 9 p.m.), Sat and Sun 10 a.m. to 6 p.m.",
+            {
+              "text": "Closed Christmas Day.",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Closed New Year's Day.",
+              "until": "2027-01-01"
+            }
+          ],
+          "table_when": "To Jan 18; free on Wednesdays",
+          "answer_when": "free on Wednesdays, to Jan 18",
+          "start_on": "2026-11-19",
+          "end_on": "2027-01-18",
+          "free": false,
+          "cost_low": 46,
+          "cost_high": 46,
+          "cost_basis": "2 adults at $23; kids 18 and under free",
+          "table_cost_note": "free for everyone on Wednesdays",
+          "cost_priced": "Adults $23, seniors $18, ages 18 and under free. New York City residents with ID pay what they can.",
+          "cost_note": "Wednesdays are free for everyone, until 9 p.m.; those free tickets are only at the ticket counters.",
+          "kids": [
+            "Gingerbread scenes of New York by bakers from all five boroughs; visitors vote for a favorite",
+            {
+              "text": "Wed Dec 30, 6 p.m.: Elf (2003), a 97-minute family movie night, included with admission; seat limits aren't posted",
+              "until": "2026-12-30"
+            },
+            {
+              "text": "Sat Dec 26, 11 a.m. to 2 p.m.: Kids Art Studio, ages 3 and up, included with admission",
+              "until": "2026-12-26"
+            }
+          ],
+          "extra_label": "Getting there",
+          "extra": "6 train to 103rd St, then three blocks west; buses M1 to M4 and M106. Ramp at 104th St. The café has longer hours on Wednesdays.",
+          "watch": "The museum sells timed tickets online for the gingerbread show. It doesn't say whether free Wednesdays get busy or fill up, so go early. No stroller notes are on its visit page.",
+          "observed_on": "2026-12-19",
+          "sources": [
+            {
+              "label": "Museum of the City of New York: visit (hours, prices, free Wednesdays)",
+              "url": "https://www.mcny.org/visit"
+            },
+            {
+              "label": "Gingerbread NYC 2026",
+              "url": "https://www.mcny.org/exhibition/gingerbread-nyc-2026"
+            },
+            {
+              "label": "Free Late-Night Wednesdays",
+              "url": "https://www.mcny.org/free-late-night-wednesdays"
+            },
+            {
+              "label": "Family Movie Night: Elf",
+              "url": "https://www.mcny.org/event/family-movie-night-elf-2003",
+              "until": "2026-12-30"
+            },
+            {
+              "label": "Kids Art Studio",
+              "url": "https://www.mcny.org/kids-art-studio",
+              "until": "2026-12-26"
+            }
+          ]
+        },
+        {
+          "id": "hudson-yards-carousel",
+          "name": "Free carousel and light show at Hudson Yards",
+          "place": "Public Square and Gardens, Hudson Yards, Manhattan's West Side",
+          "dates": [
+            {
+              "text": "Carousel: daily to Dec 30, noon to 7 p.m.; Dec 24, 11 a.m. to 4 p.m.; closed Dec 25.",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Carousel: daily to Dec 30, noon to 7 p.m.",
+              "from": "2026-12-26",
+              "until": "2026-12-30"
+            },
+            "Vessel light show: daily to Jan 7, 2027, every 30 minutes from 4 p.m."
+          ],
+          "table_when": [
+            {
+              "text": "Carousel to Dec 30; light show to Jan 7",
+              "until": "2026-12-30"
+            },
+            {
+              "text": "Light show daily to Jan 7, from 4 p.m.",
+              "from": "2026-12-31",
+              "until": "2027-01-07"
+            }
+          ],
+          "answer_when": "to Jan 7",
+          "start_on": "2026-12-03",
+          "end_on": "2027-01-07",
+          "free": true,
+          "cost_note": "Free rides and a free light show, per Hudson Yards.",
+          "kids": [
+            {
+              "text": "Free rides on the carousel; no age or height rule is posted, so ask before you line up",
+              "until": "2026-12-30"
+            },
+            "The first light show is at 4 p.m., early enough for small kids",
+            "Outdoors, so dress for the cold"
+          ],
+          "extra_label": "Getting there",
+          "extra": "7 train to 34 St–Hudson Yards, about 8 minutes from Grand Central, per Hudson Yards; the station has an elevator.",
+          "watch": "No bad-weather rule is posted. Going inside the Vessel and the Edge deck need paid tickets.",
+          "observed_on": "2026-12-19",
+          "sources": [
+            {
+              "label": "Hudson Yards: carousel",
+              "url": "https://www.hudsonyardsnewyork.com/events/wells-fargo-carousel/",
+              "until": "2026-12-30"
+            },
+            {
+              "label": "Hudson Yards: daily Vessel light shows",
+              "url": "https://www.hudsonyardsnewyork.com/events/vessel-light-show/"
+            },
+            {
+              "label": "Hudson Yards: Shine Bright",
+              "url": "https://www.hudsonyardsnewyork.com/shine-bright-hudson-yards/"
+            },
+            {
+              "label": "Hudson Yards: getting there",
+              "url": "https://www.hudsonyardsnewyork.com/stories/how-get-hudson-yards/"
             }
           ]
         }
