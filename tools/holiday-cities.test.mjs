@@ -1907,6 +1907,9 @@ test("San Diego, Dec 26 to 30 (read Dec 18): four new outings add up, the plan's
   for (const day of ["2026-12-18", "2026-12-26", "2026-12-30"]) assert.match(plan(day), /#swiss-winter-village[\s\S]*≈ \$60 for 4[\s\S]*#jungle-bells[\s\S]*≈ \$272 to \$292 for 4[\s\S]*#christmas-card-lane[\s\S]*#old-globe-grinch[\s\S]*≈ \$156/, day);
   assert.ok(plan("2026-12-26").includes(`≈ $${village + ev["jungle-bells"].cost_low} to $${village + ev["jungle-bells"].cost_high} for 4`));
   assert.match(plan("2026-12-28"), /#holiday-bowl-parade/);
+  for (const day of ["2026-12-18", "2026-12-27"]) assert.match(page(day), /Dec 26 to 30:<\/strong> our order is the village Sat or Sun, the free parade Mon, and the zoo Tue or Wed\. Or pick one:/, day);
+  for (const day of ["2026-12-28", "2026-12-29", "2026-12-30"]) assert.match(page(day), /Dec 26 to 30:<\/strong> pick one, or mix them\./, day);
+  assert.match(validateHolidayCity({ ...data.cities["san-diego"], picks: [{ label: "x", ids: [], why: [{ text: "y", from: "2026-12-28" }] }] }).join(), /pick x: each dated part needs an until date/);
   assert.doesNotMatch(plan("2026-12-29"), /#holiday-bowl-parade/);
   for (const id of ["old-globe-grinch", "christmas-card-lane"]) {
     assert.match(page("2026-12-31"), new RegExp(`<article id="${id}"`));

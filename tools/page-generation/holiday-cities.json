@@ -52,7 +52,8 @@
             },
             {
               "text": "pick one, or mix them.",
-              "from": "2026-12-28"
+              "from": "2026-12-28",
+              "until": "2026-12-30"
             }
           ],
           "until": "2026-12-30",
@@ -77,11 +78,11 @@
             },
             {
               "label": "Rainy day",
-              "text": "{link:old-globe-grinch|the Grinch musical}, from ≈ $156 for 4, ages 3 and up; check showtimes first. Or 20 to 40 minutes inside {link:ice-gaylord-pacific|ice! with Charlie Brown}, which costs more once you add parking."
+              "text": "{link:old-globe-grinch|the Grinch musical}, from ≈ $156 for 4, ages 3 and up; check showtimes first. Or {link:ice-gaylord-pacific|ice! with Charlie Brown}: 20 to 40 minutes inside, ≈ $181 to $221 for 4 with parking, before tax, unofficial price."
             },
             {
-              "label": "Village, zoo and Card Lane",
-              "text": "≈ $332 to $352 for 4 in tickets, before parking and food."
+              "label": "Village, parade and zoo",
+              "text": "≈ $332 to $352 for 4 in tickets, before parking, rides and food. Card Lane adds nothing."
             }
           ]
         },
@@ -1622,7 +1623,7 @@
           "id": "old-globe-grinch",
           "name": "How the Grinch Stole Christmas! at The Old Globe",
           "place": "The Old Globe, Balboa Park",
-          "dates": "To Dec 31, 2026. Pick a showtime on the theater's booking page; our read didn't show the times.",
+          "dates": "To Dec 31, 2026. Pick a showtime on the theater's booking page.",
           "table_when": "To Dec 31; check showtimes",
           "answer_when": "to Dec 31",
           "start_on": "2026-11-04",

@@ -76,6 +76,8 @@ export function validateHolidayCity(city) {
   for (const [, id] of copyText.matchAll(LINK_TOKEN)) if (!city.events.some((ev) => ev.id === id)) errors.push(`link token: unknown ${id}`);
   if (/\{(?:cost|link)/.test(copyText.replace(COST_TOKEN, "").replace(LINK_TOKEN, "")) || /\{(?:cost|link):/.test(JSON.stringify({ ...city, highlights: [], picks: [] }))) errors.push("a cost or link token is misspelled or outside highlights and picks");
   for (const p of city.picks) for (const id of p.ids) if (!city.events.some((ev) => ev.id === id)) errors.push(`pick ${p.label}: unknown ${id}`);
+  // The same silent blank in a pick's own text (San Diego, 12-18: the plan lead was empty Dec 28 to 30).
+  for (const p of city.picks) if ([p.why, ...(p.lines ?? []).map((x) => x.text)].flat().some((x) => typeof x === "object" && !ISO.test(x?.until ?? ""))) errors.push(`pick ${p.label}: each dated part needs an until date`);
   return errors;
 }
 
