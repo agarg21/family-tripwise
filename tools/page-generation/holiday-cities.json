@@ -14348,11 +14348,11 @@
           "ids": [],
           "why": [
             {
-              "text": "book Winterlights first. Kids 15 and under get in free from Mon Dec 28.",
+              "text": "kids 15 and under get in free at Winterlights from Mon Dec 28, so go then: ≈ $50 for 4, not ≈ $94.",
               "until": "2026-12-27"
             },
             {
-              "text": "pick one, or mix them.",
+              "text": "kids 15 and under get in free at Winterlights, ≈ $50 for 4.",
               "from": "2026-12-28",
               "until": "2026-12-30"
             }
@@ -14360,59 +14360,60 @@
           "until": "2026-12-30",
           "lines": [
             {
-              "label": "Evening lights, ages 4 and 8",
+              "label": "Our mix, ≈ $66 for 4 in tickets",
               "text": [
                 {
-                  "text": "{link:winterlights-bradley|Winterlights in Canton}, 4:30 to 8:30 p.m. Go Mon Dec 28 to Wed Dec 30: ≈ $50 for 4 instead of ≈ $94. Uneven trails, so no strollers.",
-                  "until": "2026-12-27"
+                  "text": "Sat or Sun: {link:greenway-ferris-wheel|the Greenway Ferris wheel} from noon, then {link:snowport|the Snowport market}. Mon: {link:winterlights-bradley|Winterlights in Canton} after dark; uneven trails, no strollers. Tue: the free {link:enchanted-village|Enchanted Village} in Avon. Wed: free {link:quincy-rink|skating in Quincy}. Parking, food and skate rental extra.",
+                  "until": "2026-12-26"
                 },
                 {
-                  "text": "{link:winterlights-bradley|Winterlights in Canton}, 4:30 to 8:30 p.m., ≈ $50 for 4 with kids free. Uneven trails, so no strollers.",
+                  "text": "Today: {link:greenway-ferris-wheel|the Greenway Ferris wheel} from noon, then {link:snowport|the Snowport market}'s last day. Mon: {link:winterlights-bradley|Winterlights in Canton} after dark; uneven trails, no strollers. Tue: the free {link:enchanted-village|Enchanted Village} in Avon. Wed: free {link:quincy-rink|skating in Quincy}. Parking, food and skate rental extra.",
+                  "from": "2026-12-27",
+                  "until": "2026-12-27"
+                }
+              ]
+            },
+            {
+              "label": "Our mix, ≈ $50 for 4 in tickets",
+              "text": [
+                {
+                  "text": "{link:winterlights-bradley|Winterlights in Canton} one evening (uneven trails, no strollers), then the free {link:enchanted-village|Enchanted Village} in Avon or free {link:quincy-rink|skating in Quincy} by day. Parking, food and skate rental extra.",
                   "from": "2026-12-28",
                   "until": "2026-12-30"
                 }
               ]
             },
             {
-              "label": "Easy outing in the city",
+              "label": "Big day, one ticket",
               "text": [
                 {
-                  "text": "{link:greenway-ferris-wheel|the Greenway Ferris wheel}, {cost:greenway-ferris-wheel}, open from noon Sat and Sun; then free entry to {link:snowport|the Snowport market}, which ends Sun Dec 27.",
-                  "until": "2026-12-27"
+                  "text": "{link:edaville|Edaville's trains, skating and rides} in Carver, Sat or Sun, {cost:edaville}. Both days still had tickets on Dec 15; earlier dates sold out, so book ahead.",
+                  "until": "2026-12-26"
                 },
                 {
-                  "text": "{link:greenway-ferris-wheel|the Greenway Ferris wheel}, {cost:greenway-ferris-wheel}. It's usually closed Mon to Wed, so check for holiday hours.",
-                  "from": "2026-12-28",
-                  "until": "2026-12-30"
-                }
-              ]
-            },
-            {
-              "label": "Big day, Sat or Sun",
-              "text": [
-                {
-                  "text": "{link:edaville|Edaville's trains, skating and rides} in Carver, {cost:edaville}. Book first, as earlier dates sold out.",
+                  "text": "{link:edaville|Edaville's trains, skating and rides} in Carver, last day today, {cost:edaville}. Check for tickets before you drive.",
+                  "from": "2026-12-27",
                   "until": "2026-12-27"
                 }
               ]
             },
             {
-              "label": "Free",
-              "text": "{link:quincy-rink|skating in Quincy}, skate rental extra; or {link:comm-ave-lights|Commonwealth Avenue's lit trees}."
+              "label": "Free after dark, any age",
+              "text": "{link:la-salette|the La Salette lights} in Attleboro, 5 to 9 p.m., or {link:comm-ave-lights|Commonwealth Avenue's lit trees} in Boston."
             },
             {
-              "label": "Rainy day",
-              "text": "free, {link:enchanted-village|the Enchanted Village} in Avon. In Boston, {link:disney-on-ice|Disney On Ice} or {link:aquarium-break|the Aquarium}, open to 6 p.m.; check both prices live."
+              "label": "Rainy day in Boston",
+              "text": "{link:disney-on-ice|Disney On Ice} at noon or 4 p.m., or {link:aquarium-break|the Aquarium} to 6 p.m. Check both prices live."
             },
             {
-              "label": "Our mix",
+              "label": "Getting there",
               "text": [
                 {
-                  "text": "the Ferris wheel and Snowport on Sat or Sun, then Winterlights Mon to Wed: ≈ $66 for 4 in tickets, before parking and food.",
+                  "text": "Canton, Avon, Quincy, Attleboro and Carver are south of the city. We haven't checked transit, so plan on a car or look it up first.",
                   "until": "2026-12-27"
                 },
                 {
-                  "text": "Winterlights one evening and the Enchanted Village one day: ≈ $50 for 4 in tickets, before parking and food.",
+                  "text": "Canton, Avon, Quincy and Attleboro are south of the city. We haven't checked transit, so plan on a car or look it up first.",
                   "from": "2026-12-28",
                   "until": "2026-12-30"
                 }
@@ -14484,8 +14485,6 @@
           "label": "A cold or wet day",
           "ids": [
             "enchanted-village",
-            "sowa-market",
-            "holiday-pops-kids",
             "pru-santa",
             "disney-on-ice",
             "aquarium-break"
@@ -14497,28 +14496,14 @@
           "label": "Staying in the city",
           "ids": [
             "comm-ave-lights",
-            "snowport",
-            "sowa-market",
-            "pru-santa",
-            "holiday-pops-kids",
-            "first-night",
             "greenway-ferris-wheel",
+            "snowport",
             "disney-on-ice",
             "aquarium-break"
           ],
           "from": "2026-12-01",
           "partial": true,
-          "why": [
-            {
-              "text": "These are in Boston itself. Most of the others are in towns outside it.",
-              "until": "2026-12-27"
-            },
-            {
-              "text": "In Boston itself.",
-              "from": "2026-12-28",
-              "until": "2027-01-03"
-            }
-          ],
+          "why": "Our short list in Boston itself; the table shows the rest.",
           "until": "2026-12-31"
         },
         {
@@ -15561,7 +15546,7 @@
           "name": "Winterlights at the Bradley Estate",
           "place": "2468B Washington St. (Route 138), Canton, MA, south of Boston",
           "dates": [
-            "4:30 to 8:30 p.m., Wed to Sun to Jan 2.",
+            "4:30 to 8:30 p.m. on the night we checked, so confirm yours. Wed to Sun, to Jan 2.",
             {
               "text": "Also open Mon Dec 21, Tue Dec 22, Mon Dec 28 and Tue Dec 29.",
               "until": "2026-12-22"
@@ -15579,6 +15564,11 @@
           "table_when": [
             {
               "text": "To Jan 2, nightly from Dec 26",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "Nightly to Jan 2",
+              "from": "2026-12-26",
               "until": "2027-01-02"
             }
           ],
@@ -15589,7 +15579,7 @@
           "cost_basis": "2 at $32 and 2 kids at $15",
           "table_cost_note": [
             {
-              "text": "≈ $50 Dec 28 to 30: kids free",
+              "text": "≈ $50 Dec 28 to 30: kids free",
               "until": "2026-12-27"
             },
             {
@@ -15604,7 +15594,7 @@
               "until": "2026-12-27"
             },
             {
-              "text": "Dec 28 to 30: $25 adults, kids 15 and under free (≈ $50 for 4).",
+              "text": "Dec 28 to 30: $25 adults, as we read its price list, and kids 15 and under free (≈ $50 for 4).",
               "until": "2026-12-30"
             },
             "Dec 31 to Jan 2: $32 adults, kids 15 and under free (≈ $64 for 4)."
@@ -15657,15 +15647,25 @@
           "table_when": "Dec 26 to Jan 3, two shows a day",
           "start_on": "2026-12-26",
           "end_on": "2027-01-03",
-          "outside_price": "≈ $156 to $236 for 4, cheapest resale seats for Dec 29, per TickPick and Night Out (Dec 18)",
-          "cost_priced": "The lowest resale seats we saw for Tue Dec 29 were $39 and $59 each.",
-          "cost_note": "Resale can cost more or less than the arena's own tickets. Compare Ticketmaster, the official seller, first; we couldn't read its price.",
+          "outside_price": [
+            {
+              "text": "≈ $156 to $236 for 4, cheapest resale seats for Dec 29, per TickPick and Night Out (Dec 18)",
+              "until": "2026-12-29"
+            }
+          ],
+          "cost_priced": [
+            {
+              "text": "The lowest resale seats we saw for Tue Dec 29 were $39 (may not include fees) and $59 (fees included).",
+              "until": "2026-12-29"
+            }
+          ],
+          "cost_note": "Check Ticketmaster, the official seller, first; we couldn't read its price. Resale sites can charge more or less.",
           "kids": [
             "An indoor skating show with Disney characters",
             "Everyone 2 and older needs a ticket"
           ],
           "extra": "Parking, food and souvenirs.",
-          "watch": "Resale sites can add fees at checkout, so compare the final price.",
+          "watch": "On a resale site, compare the final price with fees.",
           "observed_on": "2026-12-18",
           "sources": [
             {
@@ -15763,7 +15763,7 @@
           "cost_priced": "The travel site lists $40 to $45 adults and up to $20 ages 4 to 17 at the door. The village says buying online saves $2 to $9 a person.",
           "cost_note": "Ages 3 and under are free, per the same site. Tickets can't be refunded; moving the date has a small fee.",
           "kids": [
-            "An 1830s-style village by candlelight, with Santa, horse-drawn rides, model trains and a bonfire",
+            "A historic village by candlelight, with Santa, horse-drawn rides, model trains and a bonfire",
             "A lot of walking, about half of it outdoors, per the travel site"
           ],
           "extra": "Food and drinks. Parking is free.",
@@ -15804,7 +15804,7 @@
             "Igloos, an ice sculpture and penguin activities for the holiday break",
             "Animal encounters at 10:45 a.m. and 3:15 p.m. daily"
           ],
-          "extra": "Films at the theater next door, food and parking.",
+          "extra": "Films at the Simons Theatre, food and parking.",
           "watch": "Book a timed ticket ahead: the Aquarium says it often sells out on weekends and holidays. Its release doesn't say whether the outdoor igloos and carving are free.",
           "observed_on": "2026-12-18",
           "sources": [
@@ -15829,7 +15829,7 @@
           "from": "2026-12-18",
           "until": "2026-12-30",
           "name": "Kids get in free at Winterlights",
-          "text": "ages 15 and under, Dec 28 to Jan 2. Mon Dec 28 to Wed Dec 30 is cheapest: ≈ $50 for 4, instead of ≈ $94 before (The Trustees, read Dec 18).",
+          "text": "ages 15 and under, Dec 28 to Jan 2. Mon Dec 28 to Wed Dec 30 is cheapest: ≈ $50 for 4, instead of ≈ $94 before (our estimate from The Trustees' prices, read Dec 18).",
           "href": "#winterlights-bradley"
         },
         {

@@ -1931,7 +1931,7 @@ test("Boston, Dec 26 to 30 (read Dec 18): six new outings add up, the kids-free 
   assert.equal(w.cost_low, 2 * 32 + 2 * 15);
   assert.deepEqual(w.cost_steps.map((s) => [s.from, s.cost_low]), [["2026-12-28", 2 * 25], ["2026-12-31", 2 * 32]]);
   assert.equal(ev["greenway-ferris-wheel"].cost_low, 4 * 4);
-  assert.ok(ev["disney-on-ice"].outside_price.includes(`$${4 * 39} to $${Math.round(4 * 59.06)} for 4, cheapest resale`));
+  assert.ok(ev["disney-on-ice"].outside_price[0].text.includes(`$${4 * 39} to $${Math.round(4 * 59.06)} for 4, cheapest resale`));
   assert.ok(ev["sturbridge-candlelight"].outside_price.includes(`$${2 * 40 + 2 * 20} to $${2 * 45 + 2 * 20} for 4 at the door`));
   for (const [day, fig] of [["2026-12-18", 94], ["2026-12-27", 94], ["2026-12-28", 50], ["2026-12-30", 50], ["2026-12-31", 64], ["2027-01-02", 64]]) assert.match(card("winterlights-bradley", day), new RegExp(`holiday-figure">≈ \\$${fig}<`), day);
   assert.match(card("winterlights-bradley", "2026-12-18"), /≈ \$50 Dec 28 to 30: kids free/);
@@ -1940,8 +1940,11 @@ test("Boston, Dec 26 to 30 (read Dec 18): six new outings add up, the kids-free 
     const day = `2026-12-${d}`, html = page(day), p = plan(day);
     for (const [, id] of p.matchAll(/href="#([^"]+)"/g)) assert.ok(html.includes(`<article id="${id}"`), `${day}: ${id}`);
     assert.doesNotMatch(p, /<\/strong> <\/li>|undefined|\{/, day);
-    assert.match(p, d < 28 ? new RegExp(`≈ \\$${16 + 50} for 4 in tickets`) : /≈ \$50 for 4 in tickets/, day);
+    assert.match(p, d < 28 ? new RegExp(`Our mix, ≈ \\$${16 + 50} for 4 in tickets`) : /≈ \$50 for 4 in tickets/, day);
   }
+  assert.doesNotMatch(plan("2026-12-27"), /\bSat\b/);
+  assert.match(card("disney-on-ice", "2026-12-29"), /\$156 to \$236/);
+  assert.doesNotMatch(card("disney-on-ice", "2026-12-30"), /\$|Dec 29/); // a price sample leaves with its show date
   assert.match(page("2026-12-18"), /Not on:<\/strong>[^\n]*#winterlights-bradley/);
   for (const [id, last, gone] of [["winterlights-bradley", "2027-01-02", "2027-01-03"], ["sturbridge-candlelight", "2026-12-27", "2026-12-28"], ["disney-on-ice", "2027-01-03", "2027-01-04"], ["aquarium-break", "2027-01-03", "2027-01-04"], ["greenway-ferris-wheel", "2027-01-03", "2027-01-04"], ["quincy-rink", "2027-01-03", "2027-01-04"]]) {
     assert.notEqual(card(id, last), "", `${id} ${last}`);
