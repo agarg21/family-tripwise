@@ -44,6 +44,105 @@
           "partial": true
         },
         {
+          "label": "Dec 21 to 23",
+          "ids": [],
+          "why": [
+            {
+              "text": "three days, {cost:holiday-wonderland+swiss-winter-village} in tickets. Monday is free. Each plan starts in the afternoon, so mornings are open. Our estimate for 2 adults and kids 4 and 8; parking, rides and food are extra.",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "two days, {cost:holiday-wonderland+swiss-winter-village} in tickets. Both plans start in the afternoon, so mornings are open. Our estimate for 2 adults and kids 4 and 8; parking, rides and food are extra.",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "today, {cost:swiss-winter-village} in tickets. Our estimate for 2 adults and kids 4 and 8; parking, rides and food are extra.",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            }
+          ],
+          "until": "2026-12-23",
+          "lines": [
+            {
+              "label": "Mon, Dec 21",
+              "until": "2026-12-21",
+              "steps": [
+                {
+                  "at": "About 5 p.m.",
+                  "text": "{link:christmas-card-lane|Christmas Card Lane}, free: giant painted cards on front lawns, about 20 miles north of downtown. Allow 60 to 90 minutes on foot."
+                },
+                {
+                  "at": "Where to park",
+                  "text": "the Sunset Hills Elementary lot on Oviedo Street, then walk across Black Mountain Road. Traffic is very heavy this week."
+                }
+              ]
+            },
+            {
+              "label": "Tue, Dec 22",
+              "until": "2026-12-22",
+              "steps": [
+                {
+                  "at": "From 4 p.m.",
+                  "text": "{link:holiday-wonderland|Holiday Wonderland} at Petco Park, {cost:holiday-wonderland}: sledding on real snow, a train, a carousel and Santa."
+                },
+                {
+                  "at": "Before you go",
+                  "text": "book ahead. You enter during the hour on your ticket and can stay, but there's no re-entry. Wednesday is its last night."
+                }
+              ]
+            },
+            {
+              "label": "Wed, Dec 23",
+              "until": "2026-12-23",
+              "steps": [
+                {
+                  "at": "3 p.m.",
+                  "text": "{link:swiss-winter-village|the Swiss Winter Village} at Liberty Station, {cost:swiss-winter-village}. It's an outdoor Christmas market with a carousel, to 9 p.m. Check if rides are extra."
+                },
+                {
+                  "at": "Want to skate?",
+                  "text": "{link:rady-ice-rink|Rady Children's Ice Rink} is at Liberty Station too, {cost:rady-ice-rink@2026-12-21} with skates. That's not in our total."
+                }
+              ]
+            },
+            {
+              "label": "Kids free on Monday",
+              "text": [
+                {
+                  "text": "{link:coastal-christmas|Coastal Christmas in Del Mar}, from 4 p.m.: kids under 12 get in free before 7 with a paying adult. KPBS lists adults from $23 on select nights, plus fees, so check that night's price. Parking is $20.",
+                  "until": "2026-12-21"
+                }
+              ]
+            },
+            {
+              "label": "Rain?",
+              "text": "{url:https://www.fleetscience.org/hours-admission|the Fleet Science Center} in Balboa Park, ≈ $110 for 4 with one dome film. Usual hours are 10 a.m. to 5 p.m."
+            },
+            {
+              "label": "One big outing",
+              "text": "{link:legoland-bricktacular|LEGOLAND}, 10 a.m. to 7 p.m., {cost:legoland-bricktacular} online, with snow at the LEGO tree at 5 p.m. and fireworks nightly. Or {link:jungle-bells|the San Diego Zoo} to 8 p.m., with Santa from noon, {cost:jungle-bells}."
+            },
+            {
+              "label": "Free mornings",
+              "text": "{link:old-town-lights|Old Town historic park}: museums usually open at 10 a.m. Or {url:https://coronadovisitorcenter.com/listings/coronado-central-beach/|Coronado Central Beach}. Our Thursday plan has both."
+            }
+          ],
+          "bullet": [
+            {
+              "row": "snow play and a market",
+              "text": "{cost:holiday-wonderland+swiss-winter-village} in tickets",
+              "until": "2026-12-22"
+            },
+            {
+              "row": "a market",
+              "text": "{cost:swiss-winter-village} in tickets",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            }
+          ]
+        },
+        {
           "label": "Dec 24 and 25",
           "in_days": true,
           "ids": [],
@@ -9085,6 +9184,116 @@
           "until": "2026-12-20"
         },
         {
+          "label": "Dec 21 to 23",
+          "ids": [],
+          "why": [
+            {
+              "text": "three days, {cost:building-museum-rink+zoolights} in tickets. Tuesday is free. Our estimate for 2 adults and kids 4 and 8. Food, parking and getting there are extra, and Metro is slower to Dec 30.",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "two days, {cost:zoolights} in tickets, all for Wednesday night. Our estimate for 2 adults and kids 4 and 8. Food, parking and getting there are extra, and Metro is slower to Dec 30.",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "today, {cost:zoolights} in tickets, for tonight's lights. Our estimate for 2 adults and kids 4 and 8. Food, parking and getting there are extra, and Metro is slower to Dec 30.",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            }
+          ],
+          "until": "2026-12-23",
+          "lines": [
+            {
+              "label": "Mon, Dec 21",
+              "until": "2026-12-21",
+              "steps": [
+                {
+                  "at": "10 a.m.",
+                  "text": "{link:building-museum-rink|indoor roller skating} at the National Building Museum, {cost:building-museum-rink} with skates. A session is 45 minutes, and the exhibitions are included."
+                },
+                {
+                  "at": "From noon",
+                  "text": "{link:holiday-market|the Downtown Holiday Market}, a few blocks west on F Street. Free to enter, with a kids' play area, to 8 p.m. Wednesday is its last day."
+                }
+              ]
+            },
+            {
+              "label": "Tue, Dec 22",
+              "until": "2026-12-22",
+              "steps": [
+                {
+                  "at": "About 3 p.m.",
+                  "text": "the {link:ankylosaurus-skull|rare dinosaur skull} at the Natural History Museum, free, no tickets, to 5:30 p.m."
+                },
+                {
+                  "at": "5 to 8 p.m.",
+                  "text": "{link:seasons-greenings|garden trains} with live music, free, about a mile away. It's the only late night before Christmas. They're outdoors, so they may stop in bad weather."
+                }
+              ]
+            },
+            {
+              "label": "Wed, Dec 23",
+              "until": "2026-12-23",
+              "steps": [
+                {
+                  "at": "1 p.m.",
+                  "text": "{url:https://nationalzoo.si.edu/visit|the National Zoo's animals}, free. Everyone needs an entry pass, babies too. Last entry is 3 p.m., and the zoo closes at 4. Parking is $30 ahead or $40 that day; ask if it covers the evening too."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "after a break, {link:zoolights|ZooLights} there, {cost:zoolights}. Buy ahead. It's closed Dec 24 and 25."
+                }
+              ]
+            },
+            {
+              "label": "If it rains",
+              "text": [
+                {
+                  "text": "Monday's skating is indoors. Any day, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m.",
+                  "until": "2026-12-21"
+                },
+                {
+                  "text": "make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m.",
+                  "from": "2026-12-22",
+                  "until": "2026-12-23"
+                }
+              ]
+            },
+            {
+              "label": "Swap in a show",
+              "text": [
+                {
+                  "text": "{link:step-afrika|Step Afrika!'s holiday step show}, noon on Tuesday or Wednesday, from ≈ $196 for 4, per ticket seller TodayTix. Or {link:puppet-nutcracker|the Nutcracker with puppets} in Maryland, ages 4 and up, {cost:puppet-nutcracker}; check times.",
+                  "until": "2026-12-22"
+                },
+                {
+                  "text": "{link:step-afrika|Step Afrika!'s holiday step show}, noon today, its last day, from ≈ $196 for 4, per ticket seller TodayTix. Or {link:puppet-nutcracker|the Nutcracker with puppets} in Maryland, ages 4 and up, {cost:puppet-nutcracker}; check times.",
+                  "from": "2026-12-23",
+                  "until": "2026-12-23"
+                }
+              ]
+            },
+            {
+              "label": "Free after dark",
+              "text": "{link:dc-temple-lights|the Temple lights} in Kensington, MD (book free parking), or {link:light-yards|lit candy canes} at Navy Yard (register first)."
+            }
+          ],
+          "bullet": [
+            {
+              "row": "skating and ZooLights",
+              "text": "{cost:building-museum-rink+zoolights} in tickets",
+              "until": "2026-12-21"
+            },
+            {
+              "row": "ZooLights",
+              "text": "{cost:zoolights} in tickets",
+              "from": "2026-12-22",
+              "until": "2026-12-23"
+            }
+          ]
+        },
+        {
           "label": "Dec 24 and 25",
           "in_days": true,
           "ids": [],
@@ -12037,6 +12246,129 @@
           ],
           "why": "Free: Santa photos Fri 5-8 p.m.; Grand Central trains Sat-Sun 10 a.m.-6 p.m.; skating in your own skates (reserve a free ticket). Ticketed: Nutcracker from Nov 27, recommended 5+, price not posted. Our note: Saturday morning, streets near the parade route may be closed or crowded.",
           "until": "2026-11-29"
+        },
+        {
+          "label": "Dec 21 to 23",
+          "ids": [],
+          "why": [
+            {
+              "text": "three days, {cost:amnh-origami-tree} in tickets, all for the museum on Monday. Our estimate for 2 adults and kids 4 and 8 from outside New York State. Food and subway fares are extra.",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "two days with no paid tickets. Food and subway fares are extra.",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "a day with no paid tickets. Food and subway fares are extra.",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            }
+          ],
+          "until": "2026-12-23",
+          "lines": [
+            {
+              "label": "Mon, Dec 21",
+              "until": "2026-12-21",
+              "steps": [
+                {
+                  "at": "10 a.m.",
+                  "text": "{link:amnh-origami-tree|the Natural History Museum} and its origami tree, {cost:amnh-origami-tree}. It closes at 5:30 p.m."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "{link:columbus-circle-stars|the indoor light show at Columbus Circle}, about a mile south. No ticket is listed, and it repeats every 30 minutes."
+                }
+              ]
+            },
+            {
+              "label": "Tue, Dec 22",
+              "until": "2026-12-22",
+              "steps": [
+                {
+                  "at": "9:45 a.m.",
+                  "text": "free {link:bfpl-santa|Santa at Brookfield Place}, downtown. Scan the code there to join the queue; visits run 10 a.m. to 2 p.m. and can fill."
+                },
+                {
+                  "at": "About 5 p.m.",
+                  "text": "after a rest, {link:dyker-heights-lights|the lit streets of Dyker Heights} in Brooklyn, free. Take the R to 86 St, then walk 10 to 20 minutes. Go early: some homes switch off from 9."
+                }
+              ]
+            },
+            {
+              "label": "Wed, Dec 23",
+              "until": "2026-12-23",
+              "steps": [
+                {
+                  "at": "10 a.m.",
+                  "text": "gingerbread New York scenes at {link:mcny-gingerbread|the Museum of the City of New York}, free for everyone on Wednesdays. It's open to 9 p.m. if you'd rather go late."
+                },
+                {
+                  "at": "About 3 p.m.",
+                  "text": "add a New Year's wish to {link:times-square-wishing-wall|the Times Square wishing wall}, free, to 8 p.m."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "missed Santa? The 7 train goes one stop to {link:hudson-yards-santa|Hudson Yards}: the last free photos, to 8 p.m."
+                }
+              ]
+            },
+            {
+              "label": "Cheaper Monday",
+              "text": [
+                {
+                  "text": "{link:met-christmas-tree|the Met and its Christmas tree}, 10 a.m. to 5 p.m., {cost:met-christmas-tree}. Kids 12 and under get in free. It's closed Wednesday.",
+                  "until": "2026-12-21"
+                }
+              ]
+            },
+            {
+              "label": "Wet or very cold?",
+              "text": [
+                {
+                  "text": "Monday's plan is indoors. On Tuesday, swap Dyker Heights for the Columbus Circle light show. On Wednesday, skip the wall and go straight to Hudson Yards.",
+                  "until": "2026-12-21"
+                },
+                {
+                  "text": "today, swap Dyker Heights for {link:columbus-circle-stars|the indoor light show at Columbus Circle}. On Wednesday, skip the wall and go straight to Hudson Yards.",
+                  "from": "2026-12-22",
+                  "until": "2026-12-22"
+                },
+                {
+                  "text": "skip the wall and go straight to Hudson Yards. Santa is inside, on Level 3 of the shops.",
+                  "from": "2026-12-23",
+                  "until": "2026-12-23"
+                }
+              ]
+            },
+            {
+              "label": "One big outing",
+              "text": [
+                {
+                  "text": "{link:bronx-zoo|the Bronx Zoo's holiday lights}, every night to Wednesday, {cost:bronx-zoo} for any night, or less with a dated ticket. Come from 1 p.m. to see animals too. Or, Tuesday and Wednesday, {link:nybg-train-show|the Botanical Garden's train show}, {cost:nybg-train-show}.",
+                  "until": "2026-12-22"
+                },
+                {
+                  "text": "{link:bronx-zoo|the Bronx Zoo's holiday lights}, {cost:bronx-zoo} for any night, or less with a dated ticket. Come from 1 p.m. to see animals too. Or {link:nybg-train-show|the Botanical Garden's train show}, {cost:nybg-train-show}.",
+                  "from": "2026-12-23",
+                  "until": "2026-12-23"
+                }
+              ]
+            }
+          ],
+          "bullet": [
+            {
+              "row": "a museum",
+              "text": "{cost:amnh-origami-tree} in tickets",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "no paid tickets",
+              "from": "2026-12-22",
+              "until": "2026-12-23"
+            }
+          ]
         },
         {
           "label": "Dec 24 and 25",

@@ -2042,7 +2042,9 @@ test("answer_dates (6 cities; Dec 20): rows in date order, each linked to a sect
   assert.deepEqual(cities.sort(), ["boston", "chicago", "new-york-city", "orlando", "san-diego", "washington-dc"]);
   for (const slug of cities) {
     const ids = (day) => dateRows(slug, day).map((x) => x.id).join(" ");
-    assert.equal(ids("2026-12-20"), "dec-24-and-25 christmas-dinner dec-26-to-30 new-years-eve jan-1-to-3", slug);
+    const early = PRE_PLANS.includes(slug) ? "dec-21-to-23 " : "";
+    for (const day of ["2026-12-20", "2026-12-23"]) assert.equal(ids(day), `${early}dec-24-and-25 christmas-dinner dec-26-to-30 new-years-eve jan-1-to-3`, `${slug} ${day}`);
+    assert.equal(ids("2026-12-24"), "dec-24-and-25 christmas-dinner dec-26-to-30 new-years-eve jan-1-to-3", slug);
     assert.equal(ids("2026-12-25"), "christmas-day christmas-dinner dec-26-to-30 new-years-eve jan-1-to-3", slug);
     assert.equal(ids("2026-12-26"), "dec-26-to-30 new-years-eve jan-1-to-3", slug);
     assert.equal(ids("2026-12-31"), "new-years-eve jan-1-to-3", slug);
@@ -2086,13 +2088,15 @@ test("answer_dates (6 cities; Dec 20): rows in date order, each linked to a sect
   assert.throws(() => holidayCityPage("san-diego", bad, "2026-12-20"), /answer_dates needs/);
 });
 
+// Cities with a Dec 21 to 23 plan (persona P2, 12-20); the other five follow.
+const PRE_PLANS = ["new-york-city", "washington-dc", "san-diego"];
 const JAN_PLANS = ["new-york-city", "washington-dc", "san-diego", "orlando", "boston", "chicago", "las-vegas", "san-antonio"];
 
 test("All 8 cities: one answer-box line links each day plan with its price; every figure is the plan's own that day, and it leaves with the plan (Dec 19)", () => {
   const money = (text) => text.match(/≈ \$[\d,]+(?: to \$[\d,]+)? for 4/)?.[0];
   for (const slug of Object.keys(data.cities)) for (let d = 19; d <= 31; d += 1) {
     const day = `2026-12-${d}`, html = holidayCityPage(slug, data, day).replaceAll("\u00a0", " ").replaceAll("&nbsp;", " "), line = planLine(slug, day);
-    const on = [["Dec 24 and 25", "dec-24-and-25", d <= 24], ["Christmas Day", "christmas-day", d === 25], ["Dec 26 to 30", "dec-26-to-30", d <= 30], ["Jan 1 to 3", "jan-1-to-3", JAN_PLANS.includes(slug)]].filter((x) => x[2]);
+    const on = [["Dec 21 to 23", "dec-21-to-23", d <= 23 && PRE_PLANS.includes(slug)], ["Dec 24 and 25", "dec-24-and-25", d <= 24], ["Christmas Day", "christmas-day", d === 25], ["Dec 26 to 30", "dec-26-to-30", d <= 30], ["Jan 1 to 3", "jan-1-to-3", JAN_PLANS.includes(slug)]].filter((x) => x[2]);
     assert.equal(line !== "", on.length > 0, `${slug} ${day}`);
     if (!on.length) continue;
     const bits = line.replace(/^Day-by-day plans?: /, "").split("; ");
@@ -2235,7 +2239,7 @@ test("A day plan is its own full-width block: never inside a list item, linked f
     const page = (d) => holidayCityPage(slug, data, d);
     for (const d of ["2026-12-19", "2026-12-22", "2026-12-26", "2026-12-30"]) {
       const html = page(d), section = html.match(/<h2 id="holiday-pick-title">[\s\S]*?<\/section>/)[0];
-      assert.equal(section.split('<div class="holiday-plan">').length, JAN_PLANS.includes(slug) ? 3 : 2, `${slug} ${d}`);
+      assert.equal(section.split('<div class="holiday-plan">').length, (JAN_PLANS.includes(slug) ? 3 : 2) + (PRE_PLANS.includes(slug) && d <= "2026-12-23" ? 1 : 0), `${slug} ${d}`);
       assert.doesNotMatch(section, /<li>(?:(?!<\/li>)[\s\S])*<ul/, `${slug} ${d}: no nested list`);
       assert.match(html, /id="holiday-answer"[\s\S]*?<a href="#dec-26-to-30">[\s\S]*?<\/section>/, `${slug} ${d}`);
       const first = d >= "2026-12-26" || (d === "2026-12-22" && ["washington-dc", "boston", "san-diego", "orlando", "san-antonio", "las-vegas", "new-york-city"].includes(slug));
@@ -2677,4 +2681,44 @@ test("Day cards: columns follow the list lengths, every outing stays, and Not on
     }
   }
   assert.ok(split >= 10);
+});
+
+test("New York, DC and San Diego, Dec 21 to 23 (Dec 20): timed stops per day, the total follows the cards, nothing closed that day, gone after Dec 23", () => {
+  const page = (slug, d, from = data) => holidayCityPage(slug, from, d).replaceAll("&nbsp;", " ").replaceAll("\u00a0", " ");
+  const plan = (slug, d, from = data) => page(slug, d, from).match(/<h3 id="dec-21-to-23">[^\n]*/)?.[0] ?? "";
+  const of = (slug, day) => JSON.stringify(data.cities[slug].picks.find((p) => p.label === "Dec 21 to 23").lines.find((x) => x.label.startsWith(day)));
+  const totals = { "new-york-city": ["≈ $118 for 4", null, null], "washington-dc": ["≈ $114 for 4", "≈ $40 for 4", "≈ $40 for 4"], "san-diego": ["≈ $156 to $196 for 4", "≈ $156 to $196 for 4", "≈ $60 for 4"] };
+  for (const slug of PRE_PLANS) {
+    const lines = data.cities[slug].picks.find((p) => p.label === "Dec 21 to 23").lines.filter((x) => x.until);
+    assert.deepEqual(lines.map((x) => [x.label, x.until]), [["Mon, Dec 21", "2026-12-21"], ["Tue, Dec 22", "2026-12-22"], ["Wed, Dec 23", "2026-12-23"]], slug);
+    for (const x of lines) assert.ok(x.steps.length >= 2, `${slug} ${x.label}`);
+    totals[slug].forEach((total, i) => {
+      const html = plan(slug, `2026-12-${21 + i}`), why = html.match(/<\/h3><p>(.*?)<\/p>/)[1].replace(/<[^>]+>/g, "");
+      if (total) assert.ok(why.includes(total), `${slug} ${21 + i}: ${why}`);
+      else assert.match(why, /no paid tickets/, `${slug} ${21 + i}`);
+      assert.doesNotMatch(html, /check live for prices|undefined|\{/, `${slug} ${21 + i}`);
+      // A day that is over leaves, in its card and in the swaps.
+      if (i > 0) assert.doesNotMatch(html, /Mon, Dec 21|\bMonday\b/, `${slug} ${21 + i}`);
+      if (i > 1) assert.doesNotMatch(html, /Tue, Dec 22|\bTuesday\b/, `${slug} ${21 + i}`);
+      // Every outing named still has its card that day.
+      for (const [, id] of html.matchAll(/href="#([a-z0-9-]+)"/g)) assert.match(page(slug, `2026-12-${21 + i}`), new RegExp(`id="${id}"`), `${slug} ${21 + i} ${id}`);
+    });
+    assert.equal(plan(slug, "2026-12-24"), "", slug);
+    assert.doesNotMatch(page(slug, "2026-12-24"), /#dec-21-to-23/, slug);
+  }
+  // Closed days: Brookfield's Santa and the Botanical Garden's train show on Mondays, the Met on Wednesdays, Washington's roller rink on Tuesdays and Wednesdays, the Folger on Mondays.
+  assert.doesNotMatch(of("new-york-city", "Mon"), /bfpl-santa|nybg/);
+  assert.doesNotMatch(of("new-york-city", "Wed"), /met-christmas-tree/);
+  assert.match(of("new-york-city", "Wed"), /mcny-gingerbread/);
+  for (const day of ["Tue", "Wed"]) assert.doesNotMatch(of("washington-dc", day), /building-museum-rink/, day);
+  assert.match(of("washington-dc", "Tue"), /5 to 8 p\.m\.[^}]*seasons-greenings/);
+  // San Diego: under-12s get in free in Del Mar on Monday only, and the Dec 23 golf cart parade closes Christmas Card Lane to cars, so the walk is Monday's.
+  assert.match(plan("san-diego", "2026-12-21"), /Kids free on Monday/);
+  assert.doesNotMatch(plan("san-diego", "2026-12-22"), /Kids free on Monday|under 12/);
+  assert.match(of("san-diego", "Mon"), /christmas-card-lane/);
+  // The skating price is the holiday rate, even before it starts.
+  assert.match(plan("san-diego", "2026-12-20"), /≈ \$100 for 4<\/strong> with skates/);
+  const dearer = structuredClone(data);
+  Object.assign(dearer.cities["washington-dc"].events.find((ev) => ev.id === "zoolights"), { cost_low: 48, cost_high: 48 });
+  assert.match(plan("washington-dc", "2026-12-21", dearer), /≈ \$122 for 4/);
 });
