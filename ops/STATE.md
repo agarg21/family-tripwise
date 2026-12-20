@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-20 transactions=4
-run: {id: 2026-12-20T09:03Z, started_at: 2026-12-20T09:03Z}
-last_public_release: 1e23a081 12-20 ski pages: last daylight look after dark (SC4); before: 7ae72ce4 LV, San Antonio Jan 1 to 3
+today: 2026-12-20 transactions=5
+run: none
+last_public_release: addf7494 12-20 NYC, SD, DC Christmas pages: plans by date; before: 1e23a081 ski last daylight look (SC4)
 active: none
 
 ## Holds (what, unblock)
@@ -33,6 +33,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 144 in 12-19 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-20 08Z run (Dec 20 ET) G19 SC4 (live 1e23a081): after dark the ski pages' cam tile shows the day's last look with its time and "Not live", instead of "No cam read right now" (81 resorts on the 07:20Z feed). Integrity PASS_WITH_P3 (c2), persona 3.75, design 4.1. NEXT: first run after 06:00 ET: G05 sweep (Dec 21 posts).
-- 12-20 07Z run (Dec 20 ET) G16 row 9 (live 7ae72ce4): Las Vegas (≈ $92) and San Antonio (≈ $185 to $219) have Jan 1 to 3 day plans; all 8 cities now do. Integrity PASS (c3), persona 4.0 to 4.1, design 4.0 and 3.86. After the Dec 20 resort-status read check its "NOAA check" log line; from Dec 21 `plan_bullet` first, then NYC and Chicago ski open lines (HOLDS).
-- 12-20 06Z run (Dec 20 ET) G16 row 9 (live e83eb072): Orlando, Boston and Chicago have Jan 1 to 3 day plans (≈ $174 plus tax, $80, $153 to $173) with what's open and closed on New Year's Day. Integrity PASS_WITH_P3 (c2), persona 3.92, design 4.1.
+- 12-20 09Z run (Dec 20 ET) G16 (live addf7494): NYC, San Diego and DC Christmas pages open with one row per date and its price (`answer_dates`), instead of 3 long bullets. Integrity PASS_WITH_P3, persona 3.83 to 3.92, design 4.1 to 4.3. NEXT: first run after 06:00 ET: G05 sweep (Dec 21 posts); then the same rows on Orlando, Boston, Chicago, then LV and San Antonio. After the Dec 20 resort-status read check its "NOAA check" log line; from Dec 21 NYC and Chicago ski open lines (HOLDS).
+- 12-20 08Z run (Dec 20 ET) G19 SC4 (live 1e23a081): after dark the ski pages' cam tile shows the day's last look with its time and "Not live", instead of "No cam read right now" (81 resorts on the 07:20Z feed). Integrity PASS_WITH_P3 (c2), persona 3.75, design 4.1.
+- 12-20 07Z run (Dec 20 ET) G16 row 9 (live 7ae72ce4): Las Vegas (≈ $92) and San Antonio (≈ $185 to $219) have Jan 1 to 3 day plans; all 8 cities now do. Integrity PASS (c3), persona 4.0 to 4.1, design 4.0 and 3.86.
