@@ -46,3 +46,8 @@ Two new "Jan 1 to 3" plans on the city Christmas pages. Families 2 adults + kids
 
 ## Not confirmed
 - The order and "about" times are our suggestion. The DoSeum on Jan 1 (its 2026 list names Jan 1; no 2027 dates). River Walk boats and the Flamingo habitat on holidays. The zoo's hours for Jan 1 to 3.
+
+## Cards changed in this release
+- San Antonio ranger walks card now runs to Jan 3 (the park page says daily; shut Dec 25 and Jan 1). Our old Dec 31 end was only our listing window.
+- Las Vegas DISCOVERY row also says the museum is open Jan 2 and 3 (Sat 10-5, Sun noon-5). San Antonio's "pick a weeknight" tip for The Light Park ends Dec 31.
+- The Light Park says 60 to 90 minutes on weekends (Dec 14). Magical Forest swap: 92 - 12 + 100 to 120 = $180 to $200.

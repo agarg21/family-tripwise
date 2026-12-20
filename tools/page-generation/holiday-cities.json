@@ -6661,8 +6661,8 @@
               "until": "2027-01-01",
               "steps": [
                 {
-                  "at": "By day",
-                  "text": "{url:https://www.thealamo.org/faqs|the Alamo} downtown. Its FAQ says it opens every day but Christmas, 9 a.m. to 5:30 p.m. The church is free; reserve online."
+                  "at": "About 2 p.m.",
+                  "text": "{url:https://www.thealamo.org/faqs|the Alamo} downtown. Its FAQ says it opens every day but Christmas, 9 a.m. to 5:30 p.m. The church is free; reserve online. Then rest and eat early."
                 },
                 {
                   "at": "About 6 p.m.",
@@ -6676,11 +6676,11 @@
               "steps": [
                 {
                   "at": "About 3 p.m.",
-                  "text": "{link:zoo-lights|the zoo}, {cost:zoo-lights}; the price varies by day. Its garage is free in zoo hours."
+                  "text": "{link:zoo-lights|the zoo}, {cost:zoo-lights}; the price varies by day. Usual hours end at 5 and no Jan 2 closing time was posted, so confirm it's open late before you buy."
                 },
                 {
                   "at": "About 5:50 p.m.",
-                  "text": "the zoo's holiday lights come on at sundown, on the same ticket. Sunday is their last night. Check that day's closing time."
+                  "text": "the zoo's holiday lights come on at sundown, on the same ticket. Sunday is their last night."
                 }
               ]
             },
@@ -6690,11 +6690,34 @@
               "steps": [
                 {
                   "at": "10 or 11 a.m.",
-                  "text": "{url:https://www.nps.gov/saan/planyourvisit/guided-programs.htm|a ranger walk at Mission San José}, free, about 45 minutes. Kids can earn a free Junior Ranger badge. Check that morning that it's on."
+                  "text": "{link:missions-break|a ranger walk at Mission San José}, free, about 45 minutes. Kids can earn a free Junior Ranger badge. Check that morning that it's on."
+                },
+                {
+                  "at": "Afternoon",
+                  "text": "nothing booked. For ≈ $56 for 4 extra, the Witte Museum opens at noon."
                 },
                 {
                   "at": "Want more?",
-                  "text": "it's the last night of {link:light-park|The Light Park}, 5:30 to 10 p.m.: ≈ $40 to $50 a car, per a local guide, not in our total. Kids stay in the car."
+                  "text": "it's the last night of {link:light-park|The Light Park}, 5:30 to 10 p.m.: ≈ $40 to $50 a car, per a local guide. The park says to allow 60 to 90 minutes on weekends."
+                }
+              ]
+            },
+            {
+              "label": "Getting there",
+              "text": [
+                {
+                  "text": "Friday's stops are both downtown. Plan on a car or rides for the weekend: the zoo is north of downtown, and Mission San José is about 5 miles south.",
+                  "until": "2027-01-01"
+                },
+                {
+                  "text": "plan on a car or rides. The zoo is north of downtown, and Mission San José is about 5 miles south.",
+                  "from": "2027-01-02",
+                  "until": "2027-01-02"
+                },
+                {
+                  "text": "plan on a car or rides. Mission San José is about 5 miles south of downtown.",
+                  "from": "2027-01-03",
+                  "until": "2027-01-03"
                 }
               ]
             },
@@ -6711,7 +6734,7 @@
               "label": "If it rains",
               "text": [
                 {
-                  "text": "Friday: {url:https://www.visitsealife.com/san-antonio/tickets-passes/|SEA LIFE aquarium} downtown, from ≈ $76 for 4; one local guide lists 10 a.m. to 5 p.m. Weekend: {url:https://www.wittemuseum.org/plan-your-visit/|the Witte Museum}, ≈ $56 for 4, Saturday from 10 a.m., Sunday from noon.",
+                  "text": "Friday: {url:https://www.visitsealife.com/san-antonio/tickets-passes/|SEA LIFE aquarium} downtown, from ≈ $76 for 4; one local guide lists 10 a.m. to 5 p.m., but we couldn't confirm New Year's Day hours, so check first. Weekend: {url:https://www.wittemuseum.org/plan-your-visit/|the Witte Museum}, ≈ $56 for 4, Saturday from 10 a.m., Sunday from noon.",
                   "until": "2027-01-01"
                 },
                 {
@@ -6752,7 +6775,8 @@
                   "from": "2027-01-03",
                   "until": "2027-01-03"
                 }
-              ]
+              ],
+              "fold": true
             },
             {
               "label": "Here since Dec 26?",
@@ -6766,26 +6790,8 @@
                   "from": "2027-01-02",
                   "until": "2027-01-02"
                 }
-              ]
-            },
-            {
-              "label": "Getting there",
-              "text": [
-                {
-                  "text": "Friday's stops are both downtown. Plan on a car or rides for the weekend: the zoo is north of downtown, and Mission San José is about 5 miles south.",
-                  "until": "2027-01-01"
-                },
-                {
-                  "text": "plan on a car or rides. The zoo is north of downtown, and Mission San José is about 5 miles south.",
-                  "from": "2027-01-02",
-                  "until": "2027-01-02"
-                },
-                {
-                  "text": "plan on a car or rides. Mission San José is about 5 miles south of downtown.",
-                  "from": "2027-01-03",
-                  "until": "2027-01-03"
-                }
-              ]
+              ],
+              "fold": true
             }
           ],
           "bullet": [
@@ -6803,7 +6809,8 @@
               "from": "2027-01-03",
               "until": "2027-01-03"
             }
-          ]
+          ],
+          "fold_label": "More options"
         },
         {
           "label": "Kids under 6",
@@ -6836,7 +6843,13 @@
           "ids": [
             "light-park"
           ],
-          "why": "You stay in the car, from 5:30 p.m. nightly. Pick a weeknight: the park says 30 to 40 minutes, against 60 to 90 in Christmas week."
+          "why": [
+            "You stay in the car, from 5:30 p.m. nightly.",
+            {
+              "text": "Pick a weeknight: the park says 30 to 40 minutes, against 60 to 90 in Christmas week.",
+              "until": "2026-12-31"
+            }
+          ]
         },
         {
           "label": "Keeping tickets at zero",
@@ -7645,33 +7658,48 @@
             {
               "text": "Daily at 10 and 11 a.m., weather permitting; the park is open 9 a.m. to 5 p.m. and closed New Year's Day",
               "from": "2026-12-26",
-              "until": "2026-12-31"
+              "until": "2027-01-01"
+            },
+            {
+              "text": "Daily at 10 and 11 a.m., weather permitting; the park is open 9 a.m. to 5 p.m.",
+              "from": "2027-01-02",
+              "until": "2027-01-03"
             }
           ],
           "table_when": [
             {
-              "text": "Daily, Dec 24 to 31; closed Dec 25",
+              "text": "Daily; closed Dec 25 and Jan 1",
               "until": "2026-12-25"
             },
             {
-              "text": "Daily, Dec 26 to 31",
+              "text": "Daily; closed Jan 1",
               "from": "2026-12-26",
-              "until": "2026-12-31"
+              "until": "2027-01-01"
+            },
+            {
+              "text": "Daily",
+              "from": "2027-01-02",
+              "until": "2027-01-03"
             }
           ],
           "answer_when": [
             {
-              "text": "daily, Dec 24 to 31, not Dec 25",
+              "text": "daily, not Dec 25 or Jan 1",
               "until": "2026-12-25"
             },
             {
-              "text": "daily, Dec 26 to 31",
+              "text": "daily, not Jan 1",
               "from": "2026-12-26",
-              "until": "2026-12-31"
+              "until": "2027-01-01"
+            },
+            {
+              "text": "daily",
+              "from": "2027-01-02",
+              "until": "2027-01-03"
             }
           ],
           "start_on": "2026-12-24",
-          "end_on": "2026-12-31",
+          "end_on": "2027-01-03",
           "free": true,
           "cost_note": "The National Park Service says all park programs are free.",
           "kids": [
@@ -21272,11 +21300,11 @@
           "ids": [],
           "why": [
             {
-              "text": "New Year's weekend, Friday to Sunday: {cost:natural-history-museum+ethel-m-cactus-garden+springs-preserve-kids-free} in tickets. Saturday is free. Our estimate for 2 adults and kids 4 and 8. Food, parking on the Strip and transport are extra. Plan on a car. Checked Dec 9 to 19.",
+              "text": "New Year's weekend, Friday to Sunday: {cost:natural-history-museum+ethel-m-cactus-garden+springs-preserve-kids-free} in tickets. Saturday's stops are free; parking isn't. Our estimate for 2 adults and kids 4 and 8. Food, parking on the Strip and transport are extra. Plan on a car. Checked Dec 9 to 19.",
               "until": "2027-01-01"
             },
             {
-              "text": "the weekend, {cost:springs-preserve-kids-free} in tickets, all for Sunday. Saturday is free. Our estimate for 2 adults and kids 4 and 8. Food, parking on the Strip and transport are extra. Plan on a car. Checked Dec 9 to 19.",
+              "text": "the weekend, {cost:springs-preserve-kids-free} in tickets, all for Sunday. Saturday's stops are free; parking isn't. Our estimate for 2 adults and kids 4 and 8. Food, parking on the Strip and transport are extra. Plan on a car. Checked Dec 9 to 19.",
               "from": "2027-01-02",
               "until": "2027-01-02"
             },
@@ -21297,8 +21325,8 @@
                   "text": "{link:natural-history-museum|the Natural History Museum}, {cost:natural-history-museum}, with free parking. It opens late that day, at 11 a.m., and closes at 4."
                 },
                 {
-                  "at": "4 or 5 p.m.",
-                  "text": "the last day of {link:mystic-falls|the laser show at Sam's Town}, free and indoors, with falling snow. It lasts 9 minutes and repeats every hour."
+                  "at": "5 p.m.",
+                  "text": "the last day of {link:mystic-falls|the laser show at Sam's Town}, free and indoors, with falling snow. It lasts 9 minutes; shows are hourly from 4 p.m."
                 },
                 {
                   "at": "After it",
@@ -21316,7 +21344,7 @@
                 },
                 {
                   "at": "Noon or later",
-                  "text": "{url:https://travelnevada.com/shows/fountains-of-bellagio/|the Bellagio fountains}, free, start at noon on weekends. Inside, it's the last day of {link:bellagio-conservatory|the holiday display}, also free."
+                  "text": "{url:https://travelnevada.com/shows/fountains-of-bellagio/|the Bellagio fountains}, free, start at noon on weekends. Inside, it's the last day of {link:bellagio-conservatory|the holiday display}, also free. Self-parking is about $25, per two parking guides."
                 }
               ]
             },
@@ -21326,7 +21354,7 @@
               "steps": [
                 {
                   "at": "About 11 a.m.",
-                  "text": "{link:springs-preserve-kids-free|Springs Preserve}, {cost:springs-preserve-kids-free}: gardens, animal habitats and playgrounds. Buy at the ticket window, where one child gets in free with each paying adult. It closes at 4."
+                  "text": "{link:springs-preserve-kids-free|Springs Preserve}, {cost:springs-preserve-kids-free}: gardens, animal habitats and playgrounds. Buy at the ticket window, where one child gets in free with each paying adult. Last entry is 3 p.m.; it closes at 4."
                 },
                 {
                   "at": "Want more?",
@@ -21366,7 +21394,7 @@
               "label": "One big night",
               "text": [
                 {
-                  "text": "Friday is the last night of {link:magical-forest|Magical Forest}: rides, a 50-foot slide and mini golf, 5:30 to 9:30 p.m., ≈ $100 to $120 for 4, per local guides. Go there instead of the cactus garden.",
+                  "text": "Friday is the last night of {link:magical-forest|Magical Forest}: rides, a 50-foot slide and mini golf, 5:30 to 9:30 p.m., ≈ $100 to $120 for 4, per local guides. Go there instead of the cactus garden. It brings the weekend to about $180 to $200 in tickets.",
                   "until": "2027-01-01"
                 }
               ]
@@ -21394,13 +21422,8 @@
               "label": "Getting there",
               "text": [
                 {
-                  "text": "the stops are spread across the city and Henderson. On Saturday, parking at the Bellagio is about $25, per two parking guides; the Flamingo may charge too.",
+                  "text": "the stops are spread across the city and Henderson. On Saturday, the Flamingo may charge for parking too.",
                   "until": "2027-01-01"
-                },
-                {
-                  "text": "parking at the Bellagio is about $25 today, per two parking guides; the Flamingo may charge too.",
-                  "from": "2027-01-02",
-                  "until": "2027-01-02"
                 }
               ]
             }
@@ -22159,11 +22182,11 @@
           "end_on": "2026-12-31",
           "table_when": [
             {
-              "text": "Dec 19 to 23 and Dec 26 to 31",
+              "text": "Dec 19 to 23 and Dec 26 to 31; museum open Jan 2 and 3 too",
               "until": "2026-12-23"
             },
             {
-              "text": "Dec 26 to 31",
+              "text": "Dec 26 to 31; museum open Jan 2 and 3 too",
               "from": "2026-12-24",
               "until": "2026-12-31"
             }

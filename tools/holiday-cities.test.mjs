@@ -2249,7 +2249,7 @@ test("San Antonio, Dec 26 to 30 (read Dec 19): one line per day, the total follo
     assert.ok(validateHolidayCity(copy).some((x) => /token is misspelled/.test(x)), bad);
   }
   assert.doesNotMatch(card("alamo-bowl-fans", "2026-12-28"), /Rally|Arneson|Dec 27/);
-  for (const [id, last, gone] of [["alamo-bowl-fans", "2026-12-29", "2026-12-30"], ["doseum-break", "2026-12-30", "2026-12-31"], ["missions-break", "2026-12-31", "2027-01-01"]]) {
+  for (const [id, last, gone] of [["alamo-bowl-fans", "2026-12-29", "2026-12-30"], ["doseum-break", "2026-12-30", "2026-12-31"], ["missions-break", "2027-01-03", "2027-01-04"]]) {
     assert.notEqual(card(id, last), "", `${id} ${last}`);
     assert.equal(card(id, gone), "", `${id} ${gone}`);
   }
