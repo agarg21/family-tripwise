@@ -1127,7 +1127,7 @@ test("SC3: NOAA's last-24-hours line shows only where the resort gave no number 
   const obs = (over = {}) => ({ snow_24h_in: 19.5, period_end: "2026-12-19T12:00:00+00:00", source_url: "https://www.nohrsc.noaa.gov/snowfall/", ...over });
   assert.match(visible(observedLine(obs(), r, at)).replace(/\s+/g, " "), /Already fallen:\s+about 20 in\.\s+in the 24 hours to 7:00am ET Dec\s19 \( ?NOAA\sestimate ?\)\./);
   assert.match(observedLine(obs({ snow_24h_in: 0.05 }), r, at), /no new snow/);
-  assert.match(observedLine(obs({ snow_24h_in: 0.4 }), r, at), /under 1 in\. in the 24/);
+  assert.match(visible(observedLine(obs({ snow_24h_in: 0.4 }), r, at)), /under 1 in\.\s+in the 24/);
   for (const bad of [{ snow_24h_in: "3" }, { snow_24h_in: -1 }, { source_url: "https://example.com/" }, { period_end: "soon" }, { period_end: "2026-12-19T03:00:00Z" }, { period_end: "2026-12-20T03:00:00Z" }]) assert.equal(observedLine(obs(bad), r, at), "", JSON.stringify(bad));
   assert.equal(observedLine(null, r, at), "");
   const forecast = { snow_next24_in: 0, snow_next72_in: 0, fetched_at: "2026-12-19T18:00:00Z", source_url: "https://forecast.weather.gov/MapClick.php?lat=1&lon=2" };

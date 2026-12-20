@@ -269,7 +269,7 @@ async function main() {
   const fresh = await readAll({ resorts: due, prev: prev.resorts || {}, log: console.log });
   const observed = await observedBySlug();
   for (const [slug, v] of Object.entries(fresh)) if (v.read_at) crossCheckSnow(v, observed(slug));
-  console.log(`NOAA check: dropped ${Object.entries(fresh).filter(([, v]) => v.snow_dropped).map(([k]) => k).join(", ") || "none"}`);
+  console.log(`NOAA check: ${Object.entries(fresh).filter(([slug, v]) => { const gap = (Date.parse(v.read_at) - Date.parse(observed(slug)?.period_end ?? "")) / 36e5; return gap >= 0 && gap <= 12; }).length} reads had a period to compare; dropped ${Object.entries(fresh).filter(([, v]) => v.snow_dropped).map(([k]) => k).join(", ") || "none"}`);
   const merged = { note: "Lift and trail counts printed on each resort's own status page, read once a day by tools/resort-status.mjs (D57). Missing count = the page did not print one as text.", resorts: { ...prev.resorts, ...fresh } };
   for (const slug of Object.keys(merged.resorts)) if (!resorts[slug]) delete merged.resorts[slug];
   fs.writeFileSync(OUT, JSON.stringify(merged, null, 2) + "\n");
