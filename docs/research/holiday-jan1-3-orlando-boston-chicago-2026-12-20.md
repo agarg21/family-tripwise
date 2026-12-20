@@ -17,7 +17,7 @@ Three new "Jan 1 to 3" plans on the city Christmas pages. Families 2 adults + ki
 |---|---|---|---|
 | Orlando Leu Gardens | daily 9-4 to Jan 3, last entry 3, closed Thanksgiving and Christmas Day only; 2 x $15 + 2 x $10 = $50; 8 hidden yetis | Dec 18 | orlando-dec-26-30-2026-12-18.md, orlando-activity-facts-2026-12-04.md |
 | Orlando Lake Eola tree show | nightly to Jan 6, 5:45 to 9:45 p.m. hourly, free | Dec 15 | card |
-| Orlando Crayola | Jan 1, 10-6; Sat 10-8; $30.99 each plus tax, $3 off online ahead: 4 x 30.99 = $124; season to Jan 3 | Dec 15 | orlando-christmas-reread-2026-12-15.md |
+| Orlando Crayola | Jan 1, 10-6; Sat 10-8; $30.99 each plus tax, $3 off online ahead: 4 x 30.99 = $124, or 4 x 27.99 = $112 online ahead; season to Jan 3 | Dec 15; Sat hours Dec 4; 3 to 4 hours Dec 16 | orlando-christmas-reread-2026-12-15.md, orlando-activity-facts-2026-12-04.md |
 | Orlando Disney Springs trees | to Jan 3 per two third-party sites; free, free parking | Dec 19 | holiday-orlando-dec24-25-2026-12-19.md |
 | Orlando Winter Garden stroll | Main Street stroll all day to Jan 3, free; light show ended Dec 27 | Dec 11 | card |
 | Orlando Science Center | open 10-5 Jan 1-3 (dated calendar); online 2 x $29 + 2 x $22 = $102 | Dec 17; Dec 4 (price) | las-vegas-orlando-winter-break-hours-2026-12-17.md, orlando-activity-facts-2026-12-04.md |
@@ -36,7 +36,7 @@ Three new "Jan 1 to 3" plans on the city Christmas pages. Families 2 adults + ki
 | Chicago Navy Pier building | Jan 1, 11-8 | Dec 15 | chicago-christmas-reread-2026-12-15.md |
 | Chicago Garfield Park flower show | from $25 (2 x $10 + $5); nature play 11-2 Dec 30 to Jan 2; Sat and Sun 10-5, last entry 4:15 | Dec 15 | card |
 | Chicago city tree | to Jan 10, no light hours posted | Dec 19 | card |
-| Chicago Lincoln Park Zoo, ZooLights | zoo free, buildings to 3, gates to 3:30; lights to Jan 3 from 4:30, open Jan 1; $7 to $12 each ahead | Dec 15, 19 | holiday-chicago-dec26-30-2026-12-19.md, card |
+| Chicago Lincoln Park Zoo, ZooLights | zoo free, buildings to 3, gates to 3:30; lights to Jan 3 from 4:30, open Jan 1; $7 to $12 each ahead, $20 on the day (4 x 20 = $80) | Dec 15, 19 | holiday-chicago-dec26-30-2026-12-19.md, card |
 | Chicago Millennium Park rink | Fri-Sun rental $22 x 4 + $1 = $89; 11 a.m. free with own skates any day; free lessons Sat-Sun 9-10 (Sun-Times) | Dec 19 | holiday-chicago-dec26-30-2026-12-19.md |
 | Chicago Skydeck | Dec 26 to Jan 2, 9 a.m.-10 p.m.; from $112 | Dec 14 | card |
 | Chicago Griffin MSI | Jan 1, 11-5:30; price unread | Dec 15 | chicago-christmas-reread-2026-12-15.md |
