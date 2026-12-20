@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-20 transactions=7
-run: {id: 2026-12-20T12:04:05Z, started_at: 2026-12-20T12:04:05Z}
-last_public_release: bb729386 12-20 /this-week/: DC Kwanzaa week, noon New Year's Eve (Boston, Orlando); before: ef371a0b Christmas pages' plans by date
+today: 2026-12-20 transactions=8
+run: none
+last_public_release: 84c7fc34 12-20 NYC, DC, San Diego Christmas pages: Dec 21 to 23 day plans; before: bb729386 /this-week/ Dec 20 sweep
 active: none
 
 ## Holds (what, unblock)
@@ -33,6 +33,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 144 in 12-19 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-20 12Z run (Dec 20 ET) G16 (live 84c7fc34): New York, DC and San Diego Christmas pages have timed plans for Dec 21 to 23 and a first row in the answer box (≈ $118, ≈ $114, ≈ $156 to $196 for 4), plus a five-day total to Dec 25. Integrity PASS_WITH_P3 (c2), persona 4.08 to 4.25, design 4.1. NEXT: the same plan for Orlando, San Antonio, Boston, Chicago, Las Vegas TODAY (add the city to PRE_PLANS in tools/holiday-cities.test.mjs); then Kwanzaa on the DC Christmas page.
 - 12-20 11Z run (Dec 20 ET) G05 (live bb729386): three free events on /this-week/ (Kwanzaa week at the Anacostia museum in DC, noon New Year's Eve at four Boston libraries and in Kissimmee) and the Dec 21 posts. Integrity PASS_WITH_P3 (c2), persona 3.67 to 4.0, design 4.0. NEXT: G16 Dec 21 to 23 plan, NYC first, TODAY; add Kwanzaa to the DC Christmas page.
 - 12-20 10Z run (Dec 20 ET) G16 (live ef371a0b): Orlando, Boston and Chicago Christmas pages open with one priced row per date; the meal row leads with our pick. Also fixed: outing cards had lost their spacing since addf7494 (shared CSS class). Integrity PASS_WITH_P3 (c2), persona 3.75 to 3.83, design 4.0 to 4.3. NEXT: a Dec 21 to 23 plan (persona P2, all cities), then rows on LV and SA. After the Dec 20 resort-status read check its "NOAA check" log line; from Dec 21 NYC and Chicago ski open lines (HOLDS).
-- 12-20 09Z run (Dec 20 ET) G16 (live addf7494): NYC, San Diego and DC Christmas pages open with one row per date and its price (`answer_dates`), instead of 3 long bullets. Integrity PASS_WITH_P3, persona 3.83 to 3.92, design 4.1 to 4.3.
