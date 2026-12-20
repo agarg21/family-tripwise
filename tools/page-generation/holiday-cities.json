@@ -12543,8 +12543,9 @@
         "title": "Indoor places open on Christmas Day",
         "box_label": "indoor places",
         "rain_pick": "Capital Jewish Museum",
+        "caption_note": "Three rows use prices from a family guide; the note below names them.",
         "party": "2 adults and kids 4 and 8",
-        "under_note": "* Hours from Mommy Poppins, a family guide; the place's own page names no Christmas hours, so check first.",
+        "under_note": "* Hours from Mommy Poppins, a family guide; the places' own pages name no Christmas hours (ARTECHOUSE's would not load), so check first.",
         "items": [
           {
             "name": "Capital Jewish Museum",
@@ -12567,7 +12568,7 @@
               23.95
             ],
             "child_ages": "$23.95 ages 5 to 12; 4 and under free",
-            "note": "Plus tax and fees"
+            "note": "Prices per Mommy Poppins"
           },
           {
             "name": "ARTECHOUSE Holiday Special",
@@ -12608,10 +12609,10 @@
           },
           {
             "label": "Bigger day out, in Maryland",
-            "text": "ice! at Gaylord National, 9 a.m. to 9 p.m., ≈ $172 for 4 per Mommy Poppins, plus $50 a day to park, plus tax."
+            "text": "ice! at Gaylord National, 9 a.m. to 9 p.m., ≈ $172 for 4 per Mommy Poppins, plus parking: up to $50 a day, less for ice! visitors (amount not posted)."
           }
         ],
-        "sources_note": "from the pages below. The ARTECHOUSE, Bubble Planet and Museum of Illusions prices and the starred hours come from Mommy Poppins (Dec 20), a family guide, not the venue. Bubble Planet's seller Fever shows $32 for Dec 25 and from $22.90 adults, $17.90 kids on other days. Capital Jewish Museum: its Nov 3 event page, read Dec 19",
+        "sources_note": "from the pages below. The ARTECHOUSE, Bubble Planet and Museum of Illusions prices and the starred hours come from Mommy Poppins (Dec 20), a family guide, not the venue. Bubble Planet's seller Fever (Dec 15 copy) showed a $32 price on its Dec 25 calendar, from $22.90 adults and $17.90 kids on other days, and entry times 11 a.m. to 6:30 p.m. Capital Jewish Museum: its Nov 3 event page, read Dec 19",
         "sources": [
           {
             "label": "Capital Jewish Museum: Christmas Day program",
