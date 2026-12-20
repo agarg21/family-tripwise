@@ -2837,7 +2837,7 @@
           "in_days": true,
           "two_days": true,
           "ids": [],
-          "why": "you'll need a car or rides. Both days, {cost:crayola-christmas+gatorland-ho-down} in tickets, or {meal:Rosen Plaza+crayola-christmas+gatorland-ho-down} with a hotel lunch buffet on Christmas Day. Ticket tax, other meals and Celebration rides are extra. Our estimate for 2 adults and kids 4 and 8. Checked Dec 14 to 19.",
+          "why": "you'll need a car or rides. Both days, {cost:crayola-christmas+gatorland-ho-down} in tickets, or {meal:Rosen Plaza+crayola-christmas+gatorland-ho-down} with a hotel lunch buffet on Christmas Day. Ticket tax, other meals and Celebration rides are extra. Our estimate for 2 adults and kids 4 and 8. Checked Dec 14 to 20.",
           "until": "2026-12-24",
           "lines": [
             {
@@ -2883,7 +2883,7 @@
                 },
                 {
                   "at": "Friday",
-                  "text": "swap Gatorland for {link:icon-park|SEA LIFE and The Orlando Eye}, {cost:icon-park}, near the lunch hotel. SEA LIFE opens at 11 a.m. and the wheel at noon. The city doesn't say if the tree show runs in rain."
+                  "text": "skip Gatorland for {link:icon-park|SEA LIFE and The Orlando Eye} from 11 a.m. (wheel from noon), {cost:icon-park}. Or after lunch, the {url:https://www.museumofillusions.com/orlando/faq/|Museum of Illusions}, noon to 6 p.m., ≈ $86 for 4 from a ticket seller. The city doesn't say if the tree show runs in rain."
                 }
               ]
             },
@@ -2925,7 +2925,7 @@
           "label": "Christmas Day",
           "in_days": true,
           "ids": [],
-          "why": "you'll need a car or rides. {cost:gatorland-ho-down} in tickets, or {meal:Rosen Plaza+gatorland-ho-down} with a hotel lunch buffet. Ticket tax and other meals are extra. Our estimate for 2 adults and kids 4 and 8. Checked Dec 14 to 19.",
+          "why": "you'll need a car or rides. {cost:gatorland-ho-down} in tickets, or {meal:Rosen Plaza+gatorland-ho-down} with a hotel lunch buffet. Ticket tax and other meals are extra. Our estimate for 2 adults and kids 4 and 8. Checked Dec 14 to 20.",
           "from": "2026-12-25",
           "until": "2026-12-25",
           "lines": [
@@ -2952,7 +2952,7 @@
             },
             {
               "label": "Rain?",
-              "text": "swap Gatorland for {link:icon-park|SEA LIFE and The Orlando Eye}, {cost:icon-park}, near the lunch hotel. SEA LIFE opens at 11 a.m. and the wheel at noon. The city doesn't say if the tree show runs in rain."
+              "text": "skip Gatorland for {link:icon-park|SEA LIFE and The Orlando Eye} from 11 a.m. (wheel from noon), {cost:icon-park}. Or after lunch, the {url:https://www.museumofillusions.com/orlando/faq/|Museum of Illusions}, noon to 6 p.m., ≈ $86 for 4 from a ticket seller. The city doesn't say if the tree show runs in rain."
             },
             {
               "label": "Cheaper lunch",
@@ -6341,6 +6341,134 @@
         "fee_note": "Rosen Plaza (27%) and Caribe Royale (18%) add service instead of a tip, counted here",
         "more_label": "Chain restaurants open that day",
         "sources_note": "from three hotels' own pages, the tourism board, local guides and News 6; phone numbers read Dec 18"
+      },
+      "christmas_open": {
+        "until": "2026-12-25",
+        "read": "2026-12-20",
+        "title": "Indoor places open on Christmas Day",
+        "box_label": "indoor places",
+        "rain_pick": "Museum of Illusions",
+        "caption_note": "Some prices include tax; each row says. * Says it opens 365 days a year but doesn't name Dec 25, so call 407‑351‑8800.",
+        "party": "2 adults and kids 4 and 8",
+        "items": [
+          {
+            "name": "Museum of Illusions",
+            "url": "https://www.museumofillusions.com/orlando/faq/",
+            "place": "ICON Park, International Drive",
+            "when": "Noon to 6 p.m.",
+            "adult": 28.57,
+            "kids": [
+              0,
+              28.57
+            ],
+            "child_ages": "4 and under free, with a slot",
+            "note": "Ticket seller's total"
+          },
+          {
+            "name": "Ripley's Believe It or Not!",
+            "url": "https://www.ripleys.com/attractions/ripleys-believe-it-or-not-orlando/hours",
+            "place": "8201 International Drive",
+            "when": "11 a.m. to 9 p.m.",
+            "adult": 29.99,
+            "child": 18.99,
+            "child_ages": "ages 3 to 11",
+            "note": "Plus tax"
+          },
+          {
+            "name": "WonderWorks",
+            "url": "https://www.wonderworksonline.com/orlando/contact-wonderworks-orlando/",
+            "place": "9067 International Drive",
+            "when": "9 a.m. to midnight*",
+            "adult": 38.46,
+            "child": 28.87,
+            "child_ages": "ages 4 to 12",
+            "note": "Ticket seller's price, with tax"
+          },
+          {
+            "name": "SEA LIFE and The Orlando Eye",
+            "url": "https://www.visitsealife.com/orlando/tickets-passes/",
+            "place": "ICON Park, International Drive",
+            "when": "Aquarium 11 a.m. to 9 p.m.; wheel noon to 9 p.m.",
+            "adult": 35,
+            "child_ages": "no child price listed",
+            "note": "Online, read Dec 15; tax not stated",
+            "kids": [
+              35,
+              35
+            ]
+          }
+        ],
+        "tips": [
+          {
+            "label": "Our pick for rain, lowest cost",
+            "url": "https://www.museumofillusions.com/orlando/faq/",
+            "link": "Museum of Illusions",
+            "text": "the Museum of Illusions, ≈ $86 for 4. It says visits take 45 to 90 minutes, so it fits after a 1 p.m. lunch."
+          },
+          {
+            "label": "Rain with a 4-year-old",
+            "text": "SEA LIFE, we think: fish and a hunt for Elf on the Shelf, from 11 a.m. With the wheel, ≈ $140 for 4."
+          },
+          {
+            "label": "Dry day, outdoors",
+            "url": "https://piratescove.net/locations/florida/orlando/",
+            "link": "Pirate's Cove mini golf",
+            "text": "Pirate's Cove mini golf, 18 holes ≈ $74 for 4 with tax. It says \"Open Daily\" but doesn't name Christmas Day, so call 407‑352‑7378."
+          },
+          {
+            "label": "Opens late",
+            "url": "https://dezerlandpark.com/holidays-dezerland-park-2026/",
+            "link": "Dezerland Park",
+            "text": "Dezerland Park, 2 to 10 p.m.: pinball, bumper cars and go-karts indoors (karts from age 7). You pay by activity, and parking is free."
+          }
+        ],
+        "sources_note": "from the pages below. Ripley's and ICON Park post their Dec 25 hours. Sellers: Tripster (Museum of Illusions) and Undercover Tourist (WonderWorks). Ripley's price is from the International Drive district; Tripster lists $29.96 for any age",
+        "sources": [
+          {
+            "label": "ICON Park holiday hours (updated Nov 25)",
+            "url": "https://iconparkorlando.com/holiday-hours/"
+          },
+          {
+            "label": "Museum of Illusions FAQ",
+            "url": "https://www.museumofillusions.com/orlando/faq/"
+          },
+          {
+            "label": "Tripster: Museum of Illusions price",
+            "url": "https://www.tripster.com/detail/museum-of-illusions-orlando-tickets"
+          },
+          {
+            "label": "Ripley's hours",
+            "url": "https://www.ripleys.com/attractions/ripleys-believe-it-or-not-orlando/hours"
+          },
+          {
+            "label": "International Drive district: Ripley's prices",
+            "url": "https://www.internationaldriveorlando.com/things-to-do/orlando-attractions/ripleys-believe-it-or-not.html"
+          },
+          {
+            "label": "WonderWorks hours",
+            "url": "https://www.wonderworksonline.com/orlando/contact-wonderworks-orlando/"
+          },
+          {
+            "label": "Undercover Tourist: WonderWorks price",
+            "url": "https://www.undercovertourist.com/orlando/wonderworks-orlando-all-access-ticket/"
+          },
+          {
+            "label": "SEA LIFE tickets (read Dec 15)",
+            "url": "https://www.visitsealife.com/orlando/tickets-passes/"
+          },
+          {
+            "label": "Pirate's Cove hours and prices",
+            "url": "https://piratescove.net/locations/florida/orlando/"
+          },
+          {
+            "label": "Dezerland Park holiday hours",
+            "url": "https://dezerlandpark.com/holidays-dezerland-park-2026/"
+          },
+          {
+            "label": "Dezerland Park activities",
+            "url": "https://dezerlandpark.com/attractions/"
+          }
+        ]
       }
     },
     "san-antonio": {
@@ -8038,7 +8166,9 @@
           ]
         },
         {
-          "answer_skip_on": ["2027-01-01"],
+          "answer_skip_on": [
+            "2027-01-01"
+          ],
           "id": "missions-break",
           "name": "Ranger walks at Mission San José",
           "place": "San Antonio Missions, 6701 San Jose Dr., South Side (mostly outdoors)",
@@ -10467,7 +10597,9 @@
           ]
         },
         {
-          "answer_skip_on": ["2027-01-01"],
+          "answer_skip_on": [
+            "2027-01-01"
+          ],
           "id": "open-studio",
           "name": "Open Studio at the National Gallery",
           "place": "National Gallery of Art, East Building atrium, on the National Mall (indoors)",
@@ -10972,7 +11104,9 @@
           "rank": 0.5
         },
         {
-          "answer_skip_on": ["2027-01-01"],
+          "answer_skip_on": [
+            "2027-01-01"
+          ],
           "id": "frost-fair",
           "name": "Folger Frost Fair",
           "place": "Folger Shakespeare Library, Capitol Hill",
@@ -12405,7 +12539,10 @@
       }
     },
     "new-york-city": {
-      "answer_free_first": ["grand-central-train-show", "hudson-yards-santa"],
+      "answer_free_first": [
+        "grand-central-train-show",
+        "hudson-yards-santa"
+      ],
       "answer_dates": true,
       "place": "New York City",
       "short": "NYC",
@@ -13924,7 +14061,11 @@
           ]
         },
         {
-          "answer_skip_on": ["2027-01-01", "2027-01-18", "2027-02-15"],
+          "answer_skip_on": [
+            "2027-01-01",
+            "2027-01-18",
+            "2027-02-15"
+          ],
           "id": "grand-central-train-show",
           "name": "Holiday Train Show at Grand Central",
           "table_name": "Grand Central Holiday Train Show",
@@ -15745,7 +15886,9 @@
           ]
         },
         {
-          "answer_skip_on": ["2027-01-01"],
+          "answer_skip_on": [
+            "2027-01-01"
+          ],
           "id": "st-john-divine",
           "name": "Cathedral of St. John the Divine",
           "place": "1047 Amsterdam Ave at 112th St, Morningside Heights, Manhattan",
@@ -16468,7 +16611,10 @@
       }
     },
     "chicago": {
-      "answer_free_first": ["chicago-christmas-tree", "art-on-the-mart"],
+      "answer_free_first": [
+        "chicago-christmas-tree",
+        "art-on-the-mart"
+      ],
       "answer_dates": true,
       "dates_note": [
         {
