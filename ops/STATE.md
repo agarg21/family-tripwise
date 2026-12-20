@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-20 transactions=15
-run: {id: 2026-12-20T20:04Z, started_at: 2026-12-20T20:04Z}
-last_public_release: 411fa3c8 12-20 Orlando indoor places open on Christmas Day; before: 61cc1344 Christmas city pages, shorter answer box
+today: 2026-12-20 transactions=16
+run: none
+last_public_release: c97c1401 12-20 Chicago indoor places open on Christmas Day; before: 411fa3c8 Orlando indoor places
 active: none
 
 ## Holds (what, unblock)
@@ -33,6 +33,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 145 in 12-20 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-20 20Z run (Dec 20 ET) G16 d (live c97c1401): the Chicago Christmas page has a table of 4 indoor places open on Christmas Day: Lincoln Park Conservatory (free, timed ticket, beside the zoo; the rain pick), Garfield Park (from ≈ $25), Museum of Illusions (≈ $103 to $129), Skydeck (from ≈ $112), plus a day total (≈ $352 or ≈ $60). Boston checked: nothing new. Picks 12-14 rows 1 to 3 were already done (an extra '|' hid Status). Integrity PASS_WITH_P3 (c2), persona 4.33, design 3.9 (c2). NEXT: G16 d for DC and San Antonio (by Dec 25); Dec 21 after 06:00 ET: G05 sweep.
 - 12-20 19Z run (Dec 20 ET) G16 d (live 411fa3c8): the Orlando Christmas page has a priced table of 4 indoor places open on Christmas Day (from ≈ $86 for 4), and its rain plan starts at 11 a.m. instead of leaving the morning empty. Ski lift counts for Dec 20 committed. Integrity PASS_WITH_P3 (c2), persona 4.1, design 3.7 (c2). NEXT: QUEUE G16, then open picks 12-14 rows 1 and 2 (Status empty); Dec 21 after 06:00 ET: G05 sweep, with the African Art and DAR Kwanzaa events and the Dec 25 ShirLaLa concert for /this-week/.
 - 12-20 18Z run (Dec 20 ET) G16 (live 61cc1344): shorter answer box on the 8 Christmas city pages; kids' ages 4 and 8 named; NYC rain pick; San Diego meal named; San Antonio locals-day price flagged. Integrity PASS_WITH_P3 (c3), persona 3.92, design 3.7 (c2). NEXT: QUEUE G16 (d); Dec 21 after 06:00 ET: G05 sweep, with the African Art and DAR Kwanzaa events and the Dec 25 ShirLaLa concert for /this-week/.
-- 12-20 17Z run (Dec 20 ET) trend flag t-b793276f0d (live 97ab8774): the NYC Christmas page has a priced table of 6 zoos and museums open on Christmas Day (from ≈ $38 for 4), the Jewish Museum family concert (≈ $48) as the rain plan, and the meal row names Sinigual. Integrity PASS_WITH_P3 (c2), persona 4.0, design 3.7.
