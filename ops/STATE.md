@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-19 transactions=19
-run: none
+run: {id: 2026-12-20T00:04:08Z, started_at: 2026-12-20T00:04:08Z}
 last_public_release: 8928763e 12-19 ski pages: Christmas-week re-read + snow forecast and cam reads back; before: 68d6f2b7 Las Vegas + San Antonio Dec 26 to 30 steps
 active: none
 
