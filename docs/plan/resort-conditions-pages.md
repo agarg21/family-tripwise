@@ -80,6 +80,13 @@ Feed: `https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.js
   `tools/resort-status.mjs` compares each resort's number with this block at read time (a period that ended in the 12
   hours before) and drops a 0 where NOAA has 1 in. or more, or 6 in. or more where NOAA has under 0.5 (kept in
   `snow_dropped`). Any number above the page's own season total is never parsed.
+- Last daylight read (snowcam b647cd0, 2026-12-20): when a published resort has no live field (night, fog all over), it may carry
+  `"last_read": {"read_at": "2026-12-19T21:22:32+00:00", "fields": {"snow_cover": {"value": "good", "conf": 0.99, "read_at": "..."},
+  "snowmaking": {...}, "fresh_snow": {...}}}`: the last values its cams gave that day, each with its own time (they can differ by
+  hours). Same checks, public words and 0.6 confidence bar as `fields`; only these three fields. The live part is unchanged
+  (`status` "No read", `fields` {}), and the block is absent beside a live read, for an unpublished resort and 20 hours after the read.
+  Retracted values are skipped, and "no new snow" is dropped once NOAA or the forecast puts snow after it. Show it as past with its
+  time, e.g. "Last daylight look, 4:22 pm ET: good cover, snow guns on", never as current; drop it by the visitor's clock after 20 hours.
 - Wired 2026-11-15 (QUEUE G19): the deploy (`tools/resort-feed.mjs`, after the tests) hands the latest
   feed read to the page in a `data-cam-read` attribute; the page script `site/ski/cam-read.js` (generated
   from the same functions as the build) draws it only while it is 6 hours old or less, and marks it older
