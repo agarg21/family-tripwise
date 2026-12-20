@@ -2076,7 +2076,7 @@ test("answer_dates (6 cities; Dec 20): rows in date order, each linked to a sect
   // Conditions a short row must keep: Gatorland hasn't confirmed Christmas Day; Boston's free days still charge for skates.
   for (const day of ["2026-12-20", "2026-12-25"]) assert.match(answerBox("orlando", day), /Gatorland \(call first\)/, day);
   assert.match(answerBox("boston", "2026-12-20"), /3&nbsp;days free to enter/);
-  assert.match(answerBox("boston", "2026-12-20"), /other rentals extra/);
+  assert.match(answerBox("boston", "2026-12-20"), /After Dec 25, skate rental is extra/);
   // "From" stays outside the no-break price, which would overflow a 320 px phone.
   assert.match(answerBox("chicago", "2026-12-20"), /<dd>From <strong class="holiday-nowrap">≈(?:\s|&nbsp;)\$226/);
   // Outing cards use the same class for their When line, so the box's rules stay scoped to it.

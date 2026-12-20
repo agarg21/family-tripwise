@@ -2594,7 +2594,7 @@
         {
           "id": "eola-tree-show",
           "label": "Open Christmas Day",
-          "note": "free, from 5:45 p.m.; Gatorland says it opens on all holidays, ≈ $128 for 4",
+          "note": "free, from 5:45 p.m.; Gatorland, ≈ $128 for 4, says it opens on all holidays, but call first",
           "from": "2026-12-15",
           "until": "2026-12-25",
           "days_link": true
@@ -18348,7 +18348,7 @@
       "answer_dates": true,
       "dates_note": [
         {
-          "text": "Estimated ticket totals for 4; food, transport, other rentals extra. Plan on a car after Dec 25.",
+          "text": "Estimated ticket totals for 4; food, transport extra. After Dec 25, skate rental is extra and you'll want a car.",
           "until": "2026-12-25"
         },
         {
