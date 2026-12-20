@@ -947,7 +947,7 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   const top = (day) => holidayCityPage("new-york-city", data, day).split('id="holiday-xmas-title"')[0];
   assert.doesNotMatch(top("2026-12-14"), /Open on Christmas Day:/);
   const openCount = (days("2026-12-15")[1].split("Not on:")[0].match(/<li>/g) ?? []).length;
-  assert.ok(top("2026-12-15").includes(`${openCount - 1} more list hours, a show or a service (<a href="#holiday-xmas-title">see both days</a>)`));
+  assert.ok(top("2026-12-15").includes(`${openCount - 1} more options (<a href="#holiday-xmas-title">see both days</a>)`));
   // Christmas Eve: outings on regular hours carry that label, and the unknown list covers both days.
   assert.match(days("2026-12-15")[0], /#met-christmas-tree">[^<]*<\/a><\/span> <strong class="holiday-day-cost">≈ \$60<\/strong> <span class="holiday-day-when">10 a\.m\. to 5 p\.m\.\*</);
   assert.match(days("2026-12-15")[0], /Greeley Square Christmas Carousel<\/a>[^\n]*?10 a\.m\. to 10 p\.m\., not in bad weather\.\*/);
@@ -1748,7 +1748,7 @@ test("New York Christmas Day dinner (read Dec 18): five places add up for 4, a f
   assert.deepEqual([67, 420, 2 * 83].map((x) => Math.round(x * 1.28875)), [86, 541, 214]); // 8.875% sales tax + 20% tip
   assert.match(ny, /Sinigual, ≈&nbsp;\$86 with tax and tip[^]*drops to ≈&nbsp;\$214/);
   assert.deepEqual(validateChristmasDinner(city), []);
-  assert.match(page("2026-12-18"), /<dt><a href="#christmas-dinner">Dec&nbsp;25&nbsp;meal&nbsp;out<\/a><\/dt><dd><strong class="holiday-nowrap">≈&nbsp;\$86 to \$541<\/strong><\/dd>/);
+  assert.match(page("2026-12-18"), /<dt><a href="#christmas-dinner">Dec&nbsp;25&nbsp;meal<\/a><\/dt><dd><strong class="holiday-nowrap">≈&nbsp;\$86 to \$541<\/strong><\/dd>/);
   assert.match(page("2026-12-25"), /id="christmas-dinner"[^]*2 adults \+ kids 4 and 8/);
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
   const fogo = b.items[2];
@@ -1788,8 +1788,8 @@ test("DC Christmas Day dinner (read Dec 18): five places add up for 4, tax, surc
   assert.equal([...dc.matchAll(/with tax, tip and fee/g)].length, 3);
   assert.match(dc, /20% tip\. The three Founding Farmers places add a 5% surcharge, counted here\./);
   for (const x of [Math.round(143 * full), Math.round(2 * 57.5 * full), Math.round(2 * 81 * 1.3), 2 * 51 + 2 * 25, card("washington-harbour-rink").cost_low, day, day + card("zoolights").cost_low]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
-  assert.match(page("2026-12-18"), /<dt><a href="#christmas-dinner">Dec&nbsp;25&nbsp;meal&nbsp;out<\/a><\/dt><dd><strong class="holiday-nowrap">≈&nbsp;\$98 to \$302<\/strong><\/dd>/);
-  assert.match(page("2026-12-25"), /meal&nbsp;out<[^]*id="christmas-dinner"/);
+  assert.match(page("2026-12-18"), /<dt><a href="#christmas-dinner">Dec&nbsp;25&nbsp;meal<\/a><\/dt><dd><strong class="holiday-nowrap">≈&nbsp;\$98 to \$302<\/strong><\/dd>/);
+  assert.match(page("2026-12-25"), /&nbsp;meal<[^]*id="christmas-dinner"/);
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });
 
@@ -1851,8 +1851,8 @@ test("San Diego Christmas Day dinner (read Dec 18): five places add up for 4, ta
   for (const x of [all(52), all(219.8), all(2 * 77), all(2 * 60 + 2 * 30), all(219.8) - all(192.5)]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
   assert.ok(tips.includes(`≈ $${day + card("jungle-bells").cost_low} to $${day + card("jungle-bells").cost_high}`));
   assert.equal(card("del-lightshow").free, true);
-  assert.match(page("2026-12-18"), /<dt><a href="#christmas-dinner">Dec&nbsp;25&nbsp;meal&nbsp;out<\/a><\/dt><dd><strong class="holiday-nowrap">≈&nbsp;\$66 to \$319<\/strong><\/dd>/);
-  assert.match(page("2026-12-25"), /meal&nbsp;out<[^]*id="christmas-dinner"/);
+  assert.match(page("2026-12-18"), /<dt><a href="#christmas-dinner">Dec&nbsp;25&nbsp;meal<\/a><\/dt><dd><strong class="holiday-nowrap">≈&nbsp;\$66 to \$319<\/strong><\/dd>/);
+  assert.match(page("2026-12-25"), /&nbsp;meal<[^]*id="christmas-dinner"/);
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });
 
@@ -2048,6 +2048,11 @@ test("answer_dates (NYC, San Diego, DC; Dec 20): rows in date order, each linked
     assert.equal(ids("2026-12-31"), "new-years-eve jan-1-to-3", slug);
     assert.equal(ids("2027-01-03"), "jan-1-to-3", slug);
     assert.doesNotMatch(holidayCityPage(slug, data, "2027-01-04"), /holiday-dates"><p/, slug);
+    // The New Year's Eve row's figures are its section's own, and it names no unpriced paid option.
+    const nye = data.cities[slug].new_years, costs = nye.items.map((x) => x.cost ?? "").concat(nye.items.filter((x) => x.card_cost).map((x) => `≈ $${data.cities[slug].events.find((ev) => ev.id === x.id).cost_low}`));
+    for (const [figure] of nye.answer_short.matchAll(/≈ \$\d+/g)) assert.ok(costs.includes(figure), `${slug} ${figure}`);
+    assert.doesNotMatch(nye.answer_short, /SeaWorld|LEGOLAND|fireworks/, slug);
+    assert.match(answerBox(slug, "2026-12-27"), /Estimated ticket totals for 4; food, transport extra\.<\/small>/, slug);
     for (const day of ["2026-12-20", "2026-12-25", "2026-12-26", "2026-12-31", "2027-01-02"]) {
       const html = holidayCityPage(slug, data, day), box = answerBox(slug, day);
       for (const x of dateRows(slug, day)) {
@@ -2055,7 +2060,7 @@ test("answer_dates (NYC, San Diego, DC; Dec 20): rows in date order, each linked
         assert.ok(x.text && !/undefined|in tickets|\{/.test(x.text), `${slug} ${day} ${x.id}: ${x.text}`);
       }
       assert.doesNotMatch(box, /Day-by-day plan|places to eat|New Year&#39;s Eve:|&amp;#/, `${slug} ${day}`);
-      assert.equal(/The meal out includes tax and tip/.test(box), day <= "2026-12-25", `${slug} ${day}`);
+      assert.equal(/The Dec 25 meal includes tax and tip/.test(box), day <= "2026-12-25", `${slug} ${day}`);
       assert.ok((box.match(/<li>/g) ?? []).length <= 4, `${slug} ${day}: at most 4 bullets`);
     }
   }

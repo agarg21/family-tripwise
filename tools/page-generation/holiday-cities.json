@@ -112,7 +112,7 @@
           ],
           "bullet": [
             {
-              "text": "{cost:jungle-bells} in tickets",
+              "row": "zoo", "text": "{cost:jungle-bells} in tickets",
               "until": "2026-12-24"
             }
           ]
@@ -161,7 +161,7 @@
           ],
           "bullet": [
             {
-              "text": "{cost:jungle-bells} in tickets",
+              "row": "zoo", "text": "{cost:jungle-bells} in tickets",
               "until": "2026-12-25"
             }
           ]
@@ -269,7 +269,7 @@
           ],
           "bullet": [
             {
-              "text": "{cost:swiss-winter-village+jungle-bells@2026-12-26} in tickets, three days free",
+              "row": "zoo and market, 3 days free", "text": "{cost:swiss-winter-village+jungle-bells@2026-12-26} in tickets, three days free",
               "until": "2026-12-26"
             },
             {
@@ -397,11 +397,11 @@
           ],
           "bullet": [
             {
-              "text": "{cost:swiss-winter-village+jungle-bells} in tickets",
+              "row": "zoo and market", "text": "{cost:swiss-winter-village+jungle-bells} in tickets",
               "until": "2027-01-02"
             },
             {
-              "text": "{cost:swiss-winter-village} in tickets",
+              "row": "a market", "text": "{cost:swiss-winter-village} in tickets",
               "from": "2027-01-03",
               "until": "2027-01-03"
             }
@@ -2137,7 +2137,7 @@
         {
           "id": "holiday-wonderland",
           "label": "Our pick for under 6",
-          "note": "{cost:holiday-wonderland}, to Dec 23: real snow, a train and Santa in one ticket",
+          "note": "{cost:holiday-wonderland}, to Dec 23: real snow, a train and Santa in one ticket. From Dec 25: {link:jungle-bells|Jungle Bells}",
           "until": "2026-12-23"
         },
         {
@@ -2252,7 +2252,7 @@
       "new_years": {
         "until": "2026-12-31",
         "answer": "a noon countdown in Escondido, an early fireworks countdown at LEGOLAND and 9 p.m. fireworks at SeaWorld",
-        "answer_short": "Noon party ≈ $68, or 9 p.m. fireworks",
+        "answer_short": "≈ $68 noon party in Escondido",
         "items": [
           {
             "name": "Noon Year's Eve",
@@ -9141,7 +9141,7 @@
           ],
           "bullet": [
             {
-              "text": "{cost:washington-harbour-rink} in tickets",
+              "row": "ice skating", "text": "{cost:washington-harbour-rink} in tickets",
               "until": "2026-12-24"
             }
           ]
@@ -9182,7 +9182,7 @@
           ],
           "bullet": [
             {
-              "text": "{cost:washington-harbour-rink} in tickets",
+              "row": "ice skating", "text": "{cost:washington-harbour-rink} in tickets",
               "until": "2026-12-25"
             }
           ]
@@ -9308,11 +9308,11 @@
           ],
           "bullet": [
             {
-              "text": "≈ $82 for 4 in tickets",
+              "row": "2 light shows", "text": "≈ $82 for 4 in tickets",
               "until": "2026-12-28"
             },
             {
-              "text": "≈ $40 for 4 in tickets",
+              "row": "ZooLights", "text": "≈ $40 for 4 in tickets",
               "from": "2026-12-29",
               "until": "2026-12-30"
             }
@@ -9434,7 +9434,7 @@
           ],
           "bullet": [
             {
-              "text": "{cost:zoolights} in tickets",
+              "row": "ZooLights", "text": "{cost:zoolights} in tickets",
               "until": "2027-01-03"
             }
           ]
@@ -11659,7 +11659,7 @@
         {
           "id": "rockefeller-tree",
           "label": "Open on Christmas Day",
-          "note": "lit all day; 7 more list hours, a show or a service",
+          "note": "lit all day; 7 more options",
           "from": "2026-12-15",
           "until": "2026-12-25",
           "days_link": true
@@ -12120,7 +12120,7 @@
           ],
           "bullet": [
             {
-              "text": "{cost:herald-christmas-carousel} in tickets",
+              "row": "a carousel", "text": "{cost:herald-christmas-carousel} in tickets",
               "until": "2026-12-24"
             }
           ]
@@ -12165,7 +12165,7 @@
           ],
           "bullet": [
             {
-              "text": "{cost:herald-christmas-carousel} in tickets",
+              "row": "a carousel", "text": "{cost:herald-christmas-carousel} in tickets",
               "until": "2026-12-25"
             }
           ]
@@ -12318,11 +12318,11 @@
           ],
           "bullet": [
             {
-              "text": "{cost:bcm-kwanzaa+amnh-origami-tree@2026-12-26} in tickets",
+              "row": "2 museums", "text": "{cost:bcm-kwanzaa+amnh-origami-tree@2026-12-26} in tickets",
               "until": "2026-12-26"
             },
             {
-              "text": "{cost:amnh-origami-tree} in tickets",
+              "row": "a museum", "text": "{cost:amnh-origami-tree} in tickets",
               "from": "2026-12-27",
               "until": "2026-12-28"
             },
@@ -12435,11 +12435,11 @@
           ],
           "bullet": [
             {
-              "text": "{cost:amnh-origami-tree+met-christmas-tree} in tickets",
+              "row": "2 museums", "text": "{cost:amnh-origami-tree+met-christmas-tree} in tickets",
               "until": "2027-01-01"
             },
             {
-              "text": "{cost:met-christmas-tree} in tickets",
+              "row": "the Met", "text": "{cost:met-christmas-tree} in tickets",
               "from": "2027-01-02",
               "until": "2027-01-03"
             }
@@ -15121,7 +15121,7 @@
       "new_years": {
         "until": "2026-12-31",
         "answer": "noon and 2 p.m. countdowns on Staten Island (≈ $40 for 4), or a free 4 p.m. balloon drop in Brooklyn",
-        "answer_short": "Noon party ≈ $40, or a free 4 p.m. balloon drop",
+        "answer_short": "≈ $40 noon party on Staten Island, or free in Brooklyn at 4 p.m.",
         "items": [
           {
             "id": "si-childrens-noon-year",

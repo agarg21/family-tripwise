@@ -3174,8 +3174,8 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
 .holiday-dates p { margin: 0 0 var(--s-2); }
 .holiday-dates small { display: block; font-size: var(--t-sm); color: var(--c-ink-muted); }
 .holiday-dates dl { margin: 0; border-bottom: 1px solid var(--c-line); }
-.holiday-dates dl > div { display: grid; grid-template-columns: 7.75rem minmax(0, 1fr); column-gap: var(--s-3); padding: var(--s-2) 0; border-top: 1px solid var(--c-line); }
-.holiday-dates dt { font-size: var(--t-base); font-weight: 700; color: var(--c-ink); }
+.holiday-dates dl > div { display: grid; grid-template-columns: 7.75rem minmax(0, 1fr); column-gap: var(--s-3); align-items: baseline; padding: var(--s-2) 0; border-top: 1px solid var(--c-line); }
+.holiday-dates dt { font-size: inherit; font-weight: 700; color: var(--c-ink); }
 .holiday-dates dd { margin: 0; font-weight: 400; text-wrap: pretty; }
 @media (max-width: 360px) { .holiday-dates dl > div { grid-template-columns: 7rem minmax(0, 1fr); column-gap: var(--s-2); } .holiday-dates dt, .holiday-dates dd { font-size: var(--t-sm); } }
 .holiday-table-days thead th:nth-child(2) { text-align: right; }
@@ -3214,6 +3214,7 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
   .holiday-city #holiday-answer:has(.holiday-dates) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--s-7); row-gap: 0; }
   .holiday-city #holiday-answer:has(.holiday-dates) > :is(.holiday-answer-figure, .holiday-note) { grid-column: 1 / -1; }
   .holiday-city .holiday-dates { margin: 0; }
+  .holiday-dates dl > div { grid-template-columns: 9rem minmax(0, 1fr); }
   .holiday-city #holiday-answer .holiday-dates + ul { columns: auto; }
 }
 

@@ -683,15 +683,19 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   // Christmas dinner and New Year's Eve bullets. "for 4" and "in tickets" move to the one basis line above the rows.
   const sp = "(?:\\s|&nbsp;)";
   const rowPrice = (html) => html.replace(new RegExp(`((?:from${sp})?≈${sp}\\$[\\d,]+(?:${sp}to${sp}\\$[\\d,]+)?)${sp}for${sp}4`, "gi"), '<strong class="holiday-nowrap">$1</strong>').replace(" in tickets", "");
-  const d = city.christmas_dinner, dinnerRow = dinnerOn(city, today) ? [["christmas-dinner", "Dec 25 meal out", `<strong class="holiday-nowrap">≈&nbsp;$${dinnerShown(d, 0)} to $${dinnerShown(d, -1)}</strong>`]] : [];
-  const planRow = (p) => [planId(p), p.label, upper(rowPrice(copy(p.bullet)))];
+  const d = city.christmas_dinner, dinnerRow = dinnerOn(city, today) ? [["christmas-dinner", "Dec 25 meal", `<strong class="holiday-nowrap">≈&nbsp;$${dinnerShown(d, 0)} to $${dinnerShown(d, -1)}</strong>`]] : [];
+  // row: what the tickets buy, in a word or two, after the price (persona P2 12-20); without it the row keeps the bullet's own words.
+  const planRow = (p) => {
+    const text = rowPrice(copy(p.bullet)), row = p.bullet.find((x) => today <= x.until && !(x.from && today < x.from))?.row;
+    return [planId(p), p.label, upper(row && text.includes("</strong>") ? `${text.match(/^.*?<\/strong>/)[0]}, ${e(row)}` : text)];
+  };
   const dateRows = !city.answer_dates ? [] : [
     ...planBullets.filter((p) => p.until <= city.christmas_days.until).map(planRow), ...dinnerRow,
     ...planBullets.filter((p) => p.until > city.christmas_days.until && p.until < city.new_years.until).map(planRow),
-    ...(newYearsOn(city, today) ? [["new-years-eve", "New Year’s Eve", e(city.new_years.answer_short).replace(/≈ /g, "≈&nbsp;").replace(/(\d) ([ap]\.m\.)/g, "$1&nbsp;$2")]] : []),
+    ...(newYearsOn(city, today) ? [["new-years-eve", "New Year’s Eve", e(city.new_years.answer_short).replace(/≈ /g, "≈&nbsp;").replace(/^(≈&nbsp;\$\d+|Free)/, "<strong>$1</strong>").replace(/(\d) ([ap]\.m\.)/g, "$1&nbsp;$2")]] : []),
     ...planBullets.filter((p) => p.until > city.new_years.until).map(planRow)];
-  const dateBox = dateRows.length ? `<div class="holiday-dates"><p><strong>Plans by date</strong> <small>Estimated tickets for 4; food, transport extra.${dinnerRow.length ? " The meal out includes tax and tip." : ""}</small></p>
-          <dl>${dateRows.map(([id, label, text]) => `<div><dt><a href="#${id}">${nb(e(label))}</a></dt><dd>${text}</dd></div>`).join("")}</dl></div>
+  const dateBox = dateRows.length ? `<div class="holiday-dates"><p><strong id="plans-by-date">Plans by date</strong> <small>Estimated ticket totals for 4; food, transport extra.${dinnerRow.length ? " The Dec 25 meal includes tax and tip." : ""}</small></p>
+          <dl aria-labelledby="plans-by-date">${dateRows.map(([id, label, text]) => `<div><dt><a href="#${id}">${nb(label)}</a></dt><dd>${text}</dd></div>`).join("")}</dl></div>
         ` : "";
   const datedPlans = [...new Set(city.picks.filter((p) => today <= p.until && !(p.from && today < p.from) && !planBullets.includes(p)).map((p) => (/^(?:This weekend, Dec 18|Sunday, Dec 20)/.test(p.label) ? "this weekend" : p.label === "Dec 26 to 30" || p.in_days ? p.label : "")).filter(Boolean))];
   const planIds = new Set(city.picks.filter((p) => p.lines).map((p) => p.label));
