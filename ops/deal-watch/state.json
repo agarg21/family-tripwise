@@ -2,9 +2,6 @@
   "note": "Written only by .github/workflows/deal-watch.yml (tools/deal-watch.mjs). Extracted offer-signal lines from official pages, not raw bodies. Do not edit by hand.",
   "sources": {
     "royal-caribbean-promotion-terms": {
-      "url": "https://www.royalcaribbean.com/terms-and-conditions/promotions?country=USA",
-      "source_sig": "d3df1a793506eadd",
-      "status": "ok",
       "headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
       "signal_hash": "45c6eafc8fcb560ce33542a9c1046ad9",
       "set_hash": "686c3fd5f7974cfc85aa550664b0c4f0",
@@ -24,7 +21,13 @@
       ],
       "line_hashes": "3e6590f8 93cf0bbb 2c8978ef 1a4e31ee 80488761 b8e6d519 3ca2678a b0e6e748 831c72e8 430f3288 35e9c012 8c81f8cd c906c2bf bd6f2774 07674471 3232e6c7 3394a2d9 74ac894b 9fb3fdf5 c258f2e8 1a30c8f7 50018a15 a29697e4 d9833c08 88c1465e b3216e06 c8acd7ce e5aa3f9a e184415f 66eba39e ad03c09d b558db64 29fc4b43 88a7ee38 5a5c4160 20111022 ff1a5c4d 945902bc 812f0bd2 d5b151d1",
       "first_seen_at": "2026-10-29T18:59:45.734Z",
-      "changed_at": "2026-12-17T10:04:43.121Z"
+      "changed_at": "2026-12-17T10:04:43.121Z",
+      "url": "https://www.royalcaribbean.com/terms-and-conditions/promotions?country=USA",
+      "source_sig": "d3df1a793506eadd",
+      "status": "error",
+      "reason": "robots.txt HTTP 503",
+      "since": "2026-12-20T06:34:34.002Z",
+      "errors": 1
     },
     "great-wolf-deals": {
       "url": "https://www.greatwolf.com/deals",
@@ -580,9 +583,6 @@
       "since": "2026-11-03T12:02:24.329Z"
     },
     "nps-fee-free-days": {
-      "url": "https://www.nps.gov/planyourvisit/fee-free-parks.htm",
-      "source_sig": "5d30391f4649f7f1",
-      "status": "ok",
       "headline": "Entrance Passes",
       "signal_hash": "f6ef0eb4987261598d0c25ae584bdd90",
       "set_hash": "d26bd4a66cafec7e16810cd8c2368f92",
@@ -605,7 +605,13 @@
       ],
       "line_hashes": "67c5a138 153b6bb9 73495751 f44e6caa 35e17eca ffdd08f5 e946cca4 41b78748 a230ab86 185b0e9a f3c9e166 2394d155 a34d4d44 a809c04f f18ea185",
       "first_seen_at": "2026-10-29T19:00:07.608Z",
-      "changed_at": "2026-12-16T01:22:27.217Z"
+      "changed_at": "2026-12-16T01:22:27.217Z",
+      "url": "https://www.nps.gov/planyourvisit/fee-free-parks.htm",
+      "source_sig": "5d30391f4649f7f1",
+      "status": "error",
+      "reason": "HTTP 500",
+      "since": "2026-12-20T06:34:55.392Z",
+      "errors": 1
     }
   }
 }
