@@ -289,6 +289,124 @@
           ]
         },
         {
+          "label": "Jan 1 to 3",
+          "ids": [],
+          "why": [
+            {
+              "text": "New Year's Day to Sunday, {cost:swiss-winter-village+jungle-bells} in tickets. Friday is free. Our estimate for 2 adults and kids 4 and 8; parking, rides and food are extra.",
+              "until": "2027-01-01"
+            },
+            {
+              "text": "the weekend, {cost:swiss-winter-village+jungle-bells} in tickets. Our estimate for 2 adults and kids 4 and 8; parking, rides and food are extra.",
+              "from": "2027-01-02",
+              "until": "2027-01-02"
+            },
+            {
+              "text": "today, {cost:swiss-winter-village} in tickets. Our estimate for 2 adults and kids 4 and 8; parking, rides and food are extra.",
+              "from": "2027-01-03",
+              "until": "2027-01-03"
+            }
+          ],
+          "until": "2027-01-03",
+          "lines": [
+            {
+              "label": "Fri, Jan 1",
+              "until": "2027-01-01",
+              "steps": [
+                {
+                  "at": "About 2 p.m.",
+                  "text": "{url:https://coronadovisitorcenter.com/listings/coronado-central-beach/|Coronado Central Beach}, free, with restrooms and free street parking."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "{link:del-lightshow|the Hotel del's light show}, beside the beach, free. It lasts 10 minutes and repeats every half hour to 9 p.m."
+                }
+              ]
+            },
+            {
+              "label": "Sat, Jan 2",
+              "until": "2027-01-02",
+              "steps": [
+                {
+                  "at": "Early afternoon",
+                  "text": "{link:jungle-bells|the San Diego Zoo}, {cost:jungle-bells}, plus $16 parking. An afternoon start helps kids last until the lights. It opens at 9 a.m., per KPBS radio."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "stay for its light shows, on the same ticket, to 8 p.m. Sunday is their last night."
+                }
+              ]
+            },
+            {
+              "label": "Sun, Jan 3",
+              "until": "2027-01-03",
+              "steps": [
+                {
+                  "at": "11 a.m. on",
+                  "text": "the last day of {link:swiss-winter-village|the Swiss Winter Village} at Liberty Station, {cost:swiss-winter-village}. It's an outdoor Christmas market with a carousel. Check if rides are extra."
+                }
+              ]
+            },
+            {
+              "label": "Cheaper Saturday",
+              "text": [
+                {
+                  "text": "skip the zoo for {link:old-town-lights|Old Town historic park}, free, usually 10 a.m. to 5 p.m. Its stagecoach museum opens only on weekends. Hours depend on staffing, so call first: 619‑668‑5422.",
+                  "until": "2027-01-02"
+                }
+              ]
+            },
+            {
+              "label": "Rainy day",
+              "text": [
+                {
+                  "text": "{url:https://www.fleetscience.org/hours-admission|the Fleet Science Center} in Balboa Park, 10 a.m. to 5 p.m., ≈ $110 for 4 with one dome film. It lists only Thanksgiving and Christmas Day as closed.",
+                  "until": "2027-01-03"
+                }
+              ]
+            },
+            {
+              "label": "Open New Year's Day?",
+              "text": [
+                {
+                  "text": "likely, from 10 a.m.: the Fleet and {url:https://www.sdnhm.org/visit/|the Natural History Museum}. Both list only Thanksgiving and Christmas Day as closed, so check before you go. {url:https://aquarium.ucsd.edu/plan-your-visit|Birch Aquarium} is closed.",
+                  "until": "2027-01-01"
+                }
+              ]
+            },
+            {
+              "label": "One big outing",
+              "text": [
+                {
+                  "text": "{link:legoland-bricktacular|LEGOLAND}, 10 a.m. to 7 p.m. Friday and Saturday, to 6 p.m. Sunday, {cost:legoland-bricktacular} online.",
+                  "until": "2027-01-01"
+                },
+                {
+                  "text": "{link:legoland-bricktacular|LEGOLAND}, 10 a.m. to 7 p.m. today, to 6 p.m. Sunday, {cost:legoland-bricktacular} online.",
+                  "from": "2027-01-02",
+                  "until": "2027-01-02"
+                },
+                {
+                  "text": "{link:legoland-bricktacular|LEGOLAND}, 10 a.m. to 6 p.m. today, {cost:legoland-bricktacular} online.",
+                  "from": "2027-01-03",
+                  "until": "2027-01-03"
+                }
+              ]
+            }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:swiss-winter-village+jungle-bells} in tickets",
+              "until": "2027-01-02"
+            },
+            {
+              "text": "{cost:swiss-winter-village} in tickets",
+              "from": "2027-01-03",
+              "until": "2027-01-03"
+            }
+          ]
+        },
+        {
           "label": "Kids under 6",
           "ids": [
             "holiday-wonderland"
@@ -8863,6 +8981,127 @@
           ]
         },
         {
+          "label": "Jan 1 to 3",
+          "ids": [],
+          "why": [
+            {
+              "text": "New Year's Day to Sunday, {cost:zoolights} in tickets, all for Sunday night. Friday and Saturday are free. Our estimate for 2 adults and kids 4 and 8. Food, parking and getting there are extra.",
+              "until": "2027-01-01"
+            },
+            {
+              "text": "the weekend, {cost:zoolights} in tickets, all for Sunday night. Our estimate for 2 adults and kids 4 and 8. Food, parking and getting there are extra.",
+              "from": "2027-01-02",
+              "until": "2027-01-02"
+            },
+            {
+              "text": "today, {cost:zoolights} in tickets, for tonight's lights. Our estimate for 2 adults and kids 4 and 8. Food, parking and getting there are extra.",
+              "from": "2027-01-03",
+              "until": "2027-01-03"
+            }
+          ],
+          "until": "2027-01-03",
+          "lines": [
+            {
+              "label": "Fri, Jan 1",
+              "until": "2027-01-01",
+              "steps": [
+                {
+                  "at": "10 a.m.",
+                  "text": "the {link:ankylosaurus-skull|rare dinosaur skull} at the Natural History Museum, free, no tickets, to 5:30 p.m. The museum lists only Dec 25 as closed."
+                },
+                {
+                  "at": "About 1 p.m.",
+                  "text": "{url:https://americanhistory.si.edu/visit|the American History Museum}, also free. Wonderplace, its play area for ages 6 and under, closes at 4 p.m."
+                },
+                {
+                  "at": "After dark",
+                  "text": "the last night of {link:national-tree|the National Christmas Tree}, free, to 11 p.m. The light show runs every 30 minutes."
+                }
+              ]
+            },
+            {
+              "label": "Sat, Jan 2",
+              "until": "2027-01-02",
+              "steps": [
+                {
+                  "at": "10 a.m.",
+                  "text": "free art tables at {link:open-studio|the National Gallery}, to 5 p.m. No sign-up."
+                },
+                {
+                  "at": "About 1 p.m.",
+                  "text": "{link:seasons-greenings|outdoor garden trains}, free, about half a mile away. They close at 5 p.m., and strollers are welcome."
+                }
+              ]
+            },
+            {
+              "label": "Sun, Jan 3",
+              "until": "2027-01-03",
+              "steps": [
+                {
+                  "at": "1 p.m.",
+                  "text": "{url:https://nationalzoo.si.edu/visit|the National Zoo's animals}, free. Everyone needs an entry pass, babies too. Last entry is 3 p.m., and the zoo closes at 4. Parking is $30 ahead or $40 that day; ask if it covers the evening too."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "after a food break, the last night of {link:zoolights|ZooLights} there, to 8 p.m., {cost:zoolights}. Buy ahead."
+                }
+              ]
+            },
+            {
+              "label": "Closed New Year's Day",
+              "text": [
+                {
+                  "text": "the National Gallery and {link:sculpture-garden-rink|its skating rink}, {link:frost-fair|the Folger}, and {link:garden-of-lights|Garden of Lights}. ZooLights is off that night too.",
+                  "until": "2027-01-01"
+                }
+              ]
+            },
+            {
+              "label": "Metro on New Year's Day",
+              "text": [
+                {
+                  "text": "{url:https://www.wmata.com/news/holiday-service-information-for-christmas-and-new-year-s-eve--fa.html|trains run 6 a.m. to midnight}; buses run a reduced Sunday schedule.",
+                  "until": "2027-01-01"
+                }
+              ]
+            },
+            {
+              "label": "If it rains",
+              "text": [
+                {
+                  "text": "Friday's museums are indoors. On Saturday the trains may stop, so try {link:building-museum-rink|indoor roller skating}, {cost:building-museum-rink}. It's open Sunday too.",
+                  "until": "2027-01-01"
+                },
+                {
+                  "text": "on Saturday the trains may stop, so try {link:building-museum-rink|indoor roller skating}, {cost:building-museum-rink}. It's open Sunday too.",
+                  "from": "2027-01-02",
+                  "until": "2027-01-02"
+                },
+                {
+                  "text": "try {link:building-museum-rink|indoor roller skating} today, 10 a.m. to 5 p.m., {cost:building-museum-rink}.",
+                  "from": "2027-01-03",
+                  "until": "2027-01-03"
+                }
+              ]
+            },
+            {
+              "label": "Also ending Friday",
+              "text": [
+                {
+                  "text": "both free: {link:dc-temple-lights|the Temple lights} in Kensington, MD (book parking), and {link:light-yards|lit candy canes} at Navy Yard (register first).",
+                  "until": "2027-01-01"
+                }
+              ]
+            }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:zoolights} in tickets",
+              "until": "2027-01-03"
+            }
+          ]
+        },
+        {
           "label": "Kids under 6",
           "ids": [
             "seasons-greenings"
@@ -10821,7 +11060,7 @@
           },
           {
             "label": "Metro home",
-            "text": "trains run 5 a.m. to 2 a.m., but the last one differs by station, so check yours (Metro, read Dec 17). A WUSA9 headline says rides are free that night. Metro's page doesn't say that; plan on paying."
+            "text": "rides are free from 8 p.m. (Metro, updated Dec 17). Trains run 5 a.m. to 2 a.m., but the last one differs by station, so check yours."
           }
         ],
         "read": "2026-12-17",
@@ -10867,8 +11106,8 @@
             "url": "https://www.wmata.com/events/new-year-s-eve-2026.html"
           },
           {
-            "label": "WUSA9 headline, Dec 17",
-            "url": "https://www.wusa9.com/article/traffic/mission-metro/metro-offering-free-rides-new-years-eve-across-dc-region-wmata-christmas-holidays-when-metro-open-adjusted-hours/65-10f952dc-ce00-4881-b76d-059310afe83f"
+            "label": "Metro holiday service, updated Dec 17 (read Dec 20)",
+            "url": "https://www.wmata.com/news/holiday-service-information-for-christmas-and-new-year-s-eve--fa.html"
           }
         ],
         "caption_note": "Prices that name a guide or news site are unofficial, so check live."
@@ -11756,6 +11995,113 @@
               "text": "a free museum day",
               "from": "2026-12-30",
               "until": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "label": "Jan 1 to 3",
+          "ids": [],
+          "why": [
+            {
+              "text": "New Year's Day to Sunday, {cost:amnh-origami-tree+met-christmas-tree} in tickets. Saturday has no paid tickets. Our estimate for 2 adults and kids 4 and 8 from outside New York State. Food and subway fares are extra.",
+              "until": "2027-01-01"
+            },
+            {
+              "text": "the weekend, {cost:met-christmas-tree} in tickets, all for the Met on Sunday. Our estimate for 2 adults and kids 4 and 8 from outside New York State. Food and subway fares are extra.",
+              "from": "2027-01-02",
+              "until": "2027-01-02"
+            },
+            {
+              "text": "today, {cost:met-christmas-tree} in tickets: two adults at the Met, with kids free. That's the price for visitors from outside New York State. Food and subway fares are extra.",
+              "from": "2027-01-03",
+              "until": "2027-01-03"
+            }
+          ],
+          "until": "2027-01-03",
+          "lines": [
+            {
+              "label": "Fri, Jan 1",
+              "until": "2027-01-01",
+              "steps": [
+                {
+                  "at": "10 a.m.",
+                  "text": "{link:amnh-origami-tree|the Natural History Museum}, open its regular hours on New Year's Day, to 5:30 p.m.: {cost:amnh-origami-tree}. The origami tree is included."
+                },
+                {
+                  "at": "About 6 p.m.",
+                  "text": "{link:columbus-circle-stars|the indoor light show at Columbus Circle}, about a mile south. No ticket is listed, and it repeats every 30 minutes."
+                }
+              ]
+            },
+            {
+              "label": "Sat, Jan 2",
+              "until": "2027-01-02",
+              "steps": [
+                {
+                  "at": "10 a.m.",
+                  "text": "free {link:grand-central-train-show|model trains at Grand Central}, to 6 p.m. No strollers in the gallery, so bring a carrier or plan to walk."
+                },
+                {
+                  "at": "Midday",
+                  "text": "{link:rockefeller-tree|the Rockefeller tree}, no ticket listed, then lunch."
+                },
+                {
+                  "at": "4 p.m.",
+                  "text": "{link:hudson-yards-lights|the free light show at Hudson Yards}, then every 30 minutes. It's outdoors, so dress for the cold."
+                }
+              ]
+            },
+            {
+              "label": "Sun, Jan 3",
+              "until": "2027-01-03",
+              "steps": [
+                {
+                  "at": "10 a.m.",
+                  "text": "{link:met-christmas-tree|the Met and its Christmas tree}, to 5 p.m., {cost:met-christmas-tree}. Kids 12 and under get in free."
+                },
+                {
+                  "at": "Afternoon",
+                  "text": "the last day of the Holiday Shops at {link:bryant-park-rink|Bryant Park}. Skating is free with your own skates and a reserved ticket; rentals are {cost:bryant-park-rink}, not in our total."
+                }
+              ]
+            },
+            {
+              "label": "Closed New Year's Day",
+              "text": [
+                {
+                  "text": "the Met, the Bronx Zoo, the Grand Central trains, {link:mcny-gingerbread|the gingerbread show}, and the children's museums in Manhattan and Brooklyn.",
+                  "until": "2027-01-01"
+                }
+              ]
+            },
+            {
+              "label": "Also open New Year's Day",
+              "text": [
+                {
+                  "text": "{url:https://www.moma.org/visit/|MoMA}, the modern art museum, 9:30 a.m. to 8:30 p.m., ≈ $60 for 4 (16 and under free). Or {link:elf-experience|the Elf Experience}, 11 a.m. to 5 p.m., from ≈ $160 for 4, per trade site Blooloop.",
+                  "until": "2027-01-01"
+                }
+              ]
+            },
+            {
+              "label": "Wet or very cold?",
+              "text": [
+                {
+                  "text": "on Saturday, keep the trains, then go to the Met that day instead of Sunday. It's open to 9 p.m. on Saturdays.",
+                  "until": "2027-01-02"
+                }
+              ]
+            }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:amnh-origami-tree+met-christmas-tree} in tickets",
+              "until": "2027-01-01"
+            },
+            {
+              "text": "{cost:met-christmas-tree} in tickets",
+              "from": "2027-01-02",
+              "until": "2027-01-03"
             }
           ]
         },
@@ -13116,7 +13462,7 @@
               "url": "https://www.amnh.org/plan-your-visit/holiday-visit-tips"
             },
             {
-              "label": "Plan your visit: prices, hours, strollers (read Dec 1)",
+              "label": "Plan your visit: prices, hours, strollers (read Dec 1, prices Dec 19)",
               "url": "https://www.amnh.org/plan-your-visit"
             },
             {
@@ -13131,7 +13477,8 @@
               "label": "Museum hours, holiday extensions (read Dec 17)",
               "url": "https://www.amnh.org/plan-your-visit/hours"
             }
-          ]
+          ],
+          "price_observed_on": "2026-12-19"
         },
         {
           "id": "met-christmas-tree",

@@ -55,6 +55,6 @@ test("DC Christmas page: Metro news lines step down and leave on time", () => {
   assert.doesNotMatch(on("2026-12-25"), /Metro at Christmas</);
   assert.doesNotMatch(on("2026-12-26"), /Metro on Christmas Day/);
   assert.doesNotMatch(on("2026-12-31"), /Slower Metro/);
-  assert.match(on("2026-12-31"), /Metro home:[\s\S]*5 a\.m\. to 2 a\.m\./);
+  assert.match(on("2026-12-31"), /Metro home:[\s\S]*free from 8 p\.m\.[\s\S]*5 a\.m\. to 2 a\.m\./);
   assert.doesNotMatch(on("2027-01-01"), /Metro home|WUSA9/);
 });
