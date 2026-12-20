@@ -2726,6 +2726,14 @@ test("Six cities, Dec 21 to 23 (Dec 20): timed stops per day, the total follows 
   assert.match(of("orlando", "Wed"), /light show is off until Saturday/);
   assert.match(plan("san-antonio", "2026-12-21"), /closed Tuesday/);
   // On Dec 23 a day-ahead ticket is no longer possible, so the WBUR price is not today's.
+  // The zoo's $8 day is Dec 25 only, so the New Year plan never uses it; The DoSeum's holiday closures are known, not "couldn't confirm".
+  for (const day of ["2026-12-24", "2026-12-25", "2026-12-26"]) {
+    const jan = page("san-antonio", day).match(/<h3 id="jan-1-to-3">[^\n]*/)[0];
+    assert.match(jan, /≈ \$185 to \$219 for 4/, day);
+    assert.doesNotMatch(jan, /≈ \$(109|32) for 4/, day);
+  }
+  assert.match(dateRows("san-antonio", "2026-12-25").find((x) => x.id === "jan-1-to-3").text, /\$185 to \$219/);
+  for (const day of ["2026-12-21", "2026-12-24", "2026-12-25"]) assert.doesNotMatch(page("san-antonio", day), /couldn(?:'|&#39;)t confirm holiday hours[^\n]*?DoSeum[^\n]*?<\/p>/i, day);
   assert.doesNotMatch(plan("boston", "2026-12-22"), /may cost more/);
   assert.match(plan("boston", "2026-12-23"), /<p>Today[^<]*<strong[^>]*>≈ \$80 for 4<\/strong>[^<]*Tickets bought today may cost more/);
   assert.match(plan("san-antonio", "2026-12-22"), /DoSeum[^.]*museum<\/a> is open 9 a\.m\. to 4 p\.m\./);

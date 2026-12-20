@@ -6575,7 +6575,7 @@
               "label": "Closer to town than the Caverns",
               "text": [
                 {
-                  "text": "{link:illuminate|Illuminate}, the Botanical Garden's light trail, from 5:30 p.m., {cost:illuminate} bought ahead. Same-day tickets cost $5 more each. Monday's Santa visit needs a $35 family pass; check if that's on top of tickets.",
+                  "text": "{link:illuminate|Illuminate}, the Botanical Garden's light trail, from 5:30 p.m., {cost:illuminate} bought ahead. Same-day tickets cost $5 more each. Monday's Santa visit needs a $35 family pass; check if that's on top of tickets. Parking is $20 ahead, or free on Old Austin Rd. until full.",
                   "until": "2026-12-21"
                 },
                 {
@@ -7006,11 +7006,11 @@
           "ids": [],
           "why": [
             {
-              "text": "New Year's weekend, Friday to Sunday: {cost:river-boat+zoo-lights} in tickets. Sunday is free. Our estimate for 2 adults and kids 4 and 8. Food and some parking are extra. Checked Dec 5 to 20.",
+              "text": "New Year's weekend, Friday to Sunday: {cost:river-boat+zoo-lights@2026-12-26} in tickets. Sunday is free. Our estimate for 2 adults and kids 4 and 8. Food and some parking are extra. Checked Dec 5 to 20.",
               "until": "2027-01-01"
             },
             {
-              "text": "the weekend, {cost:zoo-lights} in tickets, all for Saturday. Sunday is free. Our estimate for 2 adults and kids 4 and 8. Food and some parking are extra. Checked Dec 5 to 20.",
+              "text": "the weekend, {cost:zoo-lights@2026-12-26} in tickets, all for Saturday. Sunday is free. Our estimate for 2 adults and kids 4 and 8. Food and some parking are extra. Checked Dec 5 to 20.",
               "from": "2027-01-02",
               "until": "2027-01-02"
             },
@@ -7042,7 +7042,7 @@
               "steps": [
                 {
                   "at": "About 3 p.m.",
-                  "text": "{link:zoo-lights|the zoo}, {cost:zoo-lights}; the price varies by day. Usual hours end at 5 and no Jan 2 closing time was posted, so confirm it's open late before you buy."
+                  "text": "{link:zoo-lights|the zoo}, {cost:zoo-lights@2026-12-26}; the price varies by day. Usual hours end at 5 and no Jan 2 closing time was posted, so confirm it's open late before you buy."
                 },
                 {
                   "at": "About 5:50 p.m.",
@@ -7163,12 +7163,12 @@
           "bullet": [
             {
               "row": "boat and zoo, Sunday free",
-              "text": "{cost:river-boat+zoo-lights} in tickets, Sunday free",
+              "text": "{cost:river-boat+zoo-lights@2026-12-26} in tickets, Sunday free",
               "until": "2027-01-01"
             },
             {
               "row": "zoo, Sunday free",
-              "text": "{cost:zoo-lights} in tickets, Sunday free",
+              "text": "{cost:zoo-lights@2026-12-26} in tickets, Sunday free",
               "from": "2027-01-02",
               "until": "2027-01-02"
             },
@@ -7334,6 +7334,13 @@
             "dec24": "noon to 10 p.m.",
             "dec25": "open",
             "dec25_note": "noon to 10 p.m."
+          },
+          {
+            "id": "doseum-break",
+            "short": "The DoSeum children's museum",
+            "dec24": "closed",
+            "dec25": "closed",
+            "read": "2026-12-17"
           },
           {
             "id": "missions-break",
@@ -8308,6 +8315,10 @@
             {
               "text": "Sun noon to 5 p.m.",
               "until": "2026-12-27"
+            },
+            {
+              "text": "Closed Dec 24 and 25.",
+              "until": "2026-12-25"
             },
             "Closed Tue Dec 29 and Thu Dec 31."
           ],
