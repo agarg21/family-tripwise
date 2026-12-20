@@ -2912,6 +2912,23 @@ test("Chicago, indoor places on Christmas Day (read Dec 20): a free place first,
   assert.match(bad({ free: true }), /adult and child prices/);
 });
 
+test("Washington, DC, indoor places on Christmas Day (read Dec 20): the cheapest is the rain pick, guide prices are named, leaves after Dec 25", () => {
+  const city = data.cities["washington-dc"], b = city.christmas_open;
+  const page = (d) => holidayCityPage("washington-dc", data, d).replaceAll("&nbsp;", " ");
+  assert.deepEqual(validateChristmasOpen(city), []);
+  const section = page("2026-12-21").match(/<h2 id="christmas-open">[\s\S]*?<\/section>/)[0];
+  assert.deepEqual([...section.matchAll(/holiday-cost"><span class="holiday-nowrap">([^<]*)/g)].map((m) => m[1]), [`≈ $${2 * 10 + 2 * 5}`, `≈ $${Math.round(2 * 28.95 + 23.95)}`, `From ≈ $${2 * 28 + 2 * 21}`, `≈ $${Math.round(2 * 31.9 + 2 * 23.9)}`]);
+  assert.match(section, /Mommy Poppins \(Dec 20\), a family guide, not the venue/);
+  assert.match(section, /Spy Museum, whose hours for this week show Friday closed/);
+  for (const t of b.tips.filter((x) => x.url)) assert.ok(section.includes(`href="${t.url}"`), `${t.label}: its link renders`);
+  for (const d of ["2026-12-21", "2026-12-25"]) {
+    assert.match(page(d).split('id="holiday-answer"')[1].split("</section>")[0], /indoor places<\/a>; if it rains, the Capital Jewish Museum, ≈ \$30/, d);
+    assert.equal((page(d).split('id="holiday-answer"')[1].split("</section>")[0].match(/Capital Jewish Museum/g) ?? []).length, 1, d);
+  }
+  assert.match(page("2026-12-21"), /If it rains: <a href="#christmas-open">4 indoor places open<\/a>, from ≈ \$30 for 4\./);
+  assert.doesNotMatch(page("2026-12-26"), /christmas-open|Bubble Planet|ARTECHOUSE/);
+});
+
 test("the Christmas Day bullet's label links the two-day list; New York's rain pick is a place in its table and leaves after Dec 25 (Dec 20)", () => {
   const box = (slug, day, src = data) => holidayCityPage(slug, src, day).split('id="holiday-answer"')[1].split("</section>")[0];
   for (const slug of Object.keys(data.cities)) for (const day of ["2026-12-20", "2026-12-25", "2026-12-26"]) {

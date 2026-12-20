@@ -9633,7 +9633,7 @@
         {
           "id": "washington-harbour-rink",
           "label": "Open Christmas Day",
-          "note": "≈ $76 for 4 with skates; Capital Jewish Museum, indoors, ≈ $30; National Christmas Tree, free",
+          "note": "≈ $76 for 4 with skates; National Christmas Tree, free",
           "from": "2026-12-15",
           "until": "2026-12-25",
           "days_link": true
@@ -12536,6 +12536,112 @@
         "sources_note": "from the restaurants' own pages, two local guides and the DC tax office; one phone number comes from OpenTable",
         "lead_all_in": true,
         "own_bullet": true
+      },
+      "christmas_open": {
+        "until": "2026-12-25",
+        "read": "2026-12-20",
+        "title": "Indoor places open on Christmas Day",
+        "box_label": "indoor places",
+        "rain_pick": "Capital Jewish Museum",
+        "party": "2 adults and kids 4 and 8",
+        "under_note": "* Hours from Mommy Poppins, a family guide; the place's own page names no Christmas hours, so check first.",
+        "items": [
+          {
+            "name": "Capital Jewish Museum",
+            "url": "https://capitaljewishmuseum.org/events/december-25-cjm-wrapped-in-tradition/",
+            "place": "575 3rd St. NW, by Judiciary Square Metro",
+            "when": "10 a.m. to 2 p.m.",
+            "adult": 10,
+            "child": 5,
+            "child_ages": "ages 12 and under",
+            "note": "Crafts, games and films; book online"
+          },
+          {
+            "name": "Museum of Illusions",
+            "url": "https://moiwashington.com/contact-us/",
+            "place": "CityCenterDC, 927 H St. NW",
+            "when": "10 a.m. to 10 p.m.; last entry 9*",
+            "adult": 28.95,
+            "kids": [
+              0,
+              23.95
+            ],
+            "child_ages": "$23.95 ages 5 to 12; 4 and under free",
+            "note": "Plus tax and fees"
+          },
+          {
+            "name": "ARTECHOUSE Holiday Special",
+            "url": "https://washington.org/event/holiday-special",
+            "place": "1238 Maryland Ave. SW, near the Wharf",
+            "when": "Noon to 9 p.m.*",
+            "from": true,
+            "adult": 28,
+            "child": 21,
+            "child_ages": "ages 4 to 15; 3 and under free",
+            "note": "Adults up to $34"
+          },
+          {
+            "name": "Bubble Planet",
+            "url": "https://bubble-planet.com/washington-dc/",
+            "place": "524 Rhode Island Ave. NE",
+            "when": "9:30 a.m. to 8:30 p.m.; last entry 7:30*",
+            "adult": 31.9,
+            "child": 23.9,
+            "child_ages": "ages 3 to 12; 2 and under free",
+            "note": "Strollers park at the door"
+          }
+        ],
+        "tips": [
+          {
+            "label": "Our pick for rain, lowest cost",
+            "url": "https://capitaljewishmuseum.org/events/december-25-cjm-wrapped-in-tradition/",
+            "link": "Capital Jewish Museum",
+            "text": "the Capital Jewish Museum's Christmas Day program, ≈ $30 for 4: art projects, family games and films, 10 a.m. to 2 p.m. Book online."
+          },
+          {
+            "label": "Open latest",
+            "text": "the Museum of Illusions, to 10 p.m., ≈ $82 for 4, as a 4-year-old goes free. It's under a mile from the Capital Jewish Museum."
+          },
+          {
+            "label": "Closed on Christmas Day",
+            "text": "the Smithsonian museums and the Spy Museum, whose hours for this week show Friday closed. ZooLights is dark too."
+          },
+          {
+            "label": "Bigger day out, in Maryland",
+            "text": "ice! at Gaylord National, 9 a.m. to 9 p.m., ≈ $172 for 4 per Mommy Poppins, plus $50 a day to park, plus tax."
+          }
+        ],
+        "sources_note": "from the pages below. The ARTECHOUSE, Bubble Planet and Museum of Illusions prices and the starred hours come from Mommy Poppins (Dec 20), a family guide, not the venue. Bubble Planet's seller Fever shows $32 for Dec 25 and from $22.90 adults, $17.90 kids on other days. Capital Jewish Museum: its Nov 3 event page, read Dec 19",
+        "sources": [
+          {
+            "label": "Capital Jewish Museum: Christmas Day program",
+            "url": "https://capitaljewishmuseum.org/events/december-25-cjm-wrapped-in-tradition/"
+          },
+          {
+            "label": "Museum of Illusions DC (read Dec 19)",
+            "url": "https://moiwashington.com/contact-us/"
+          },
+          {
+            "label": "Tourism board: ARTECHOUSE Holiday Special",
+            "url": "https://washington.org/event/holiday-special"
+          },
+          {
+            "label": "Bubble Planet DC",
+            "url": "https://bubble-planet.com/washington-dc/"
+          },
+          {
+            "label": "Fever: Bubble Planet tickets",
+            "url": "https://feverup.com/m/365798"
+          },
+          {
+            "label": "Mommy Poppins: open on Christmas Day near DC (Dec 20)",
+            "url": "https://mommypoppins.com/washington-dc-kids/what-is-open-on-christmas-day-near-dc"
+          },
+          {
+            "label": "Spy Museum holiday tips (this week's hours)",
+            "url": "https://www.spymuseum.org/visit/holiday-season-tips/"
+          }
+        ]
       }
     },
     "new-york-city": {
