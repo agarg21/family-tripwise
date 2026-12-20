@@ -205,3 +205,24 @@ test("the lowest-ticket pick describes the park it names; parks without a price 
   assert.doesNotMatch(html, /separate event ticket, so/);
   assert.equal(openParks(data, "2026-12-16").at(-1).id, "seaworld-san-antonio");
 });
+
+test("every park has Dec 26 to 30 hours and a ticket button to its own site (12-19)", () => {
+  for (const day of ["2026-12-26", "2026-12-28", "2026-12-30"]) {
+    const html = holidayParksPage(data, day);
+    const rows = [...html.match(/<tbody>([\s\S]*?)<\/tbody>/)[1].matchAll(/<tr>.*?<\/tr>/g)].map((m) => m[0]);
+    assert.equal(rows.length, 14);
+    for (const row of rows) assert.match(row, /holiday-when"><small>[^<]*[ap]\.m\.|holiday-when"><small>[^<]*midnight/, row);
+    assert.doesNotMatch(html, /"Check" means/);
+  }
+  const card = (id, day) => holidayParksPage(data, day).match(new RegExp(`<article id="${id}"[\\s\\S]*?</article>`))[0];
+  assert.match(card("busch-gardens-williamsburg", "2026-12-27"), /Dec 26 to 30:<\/strong> noon to 10 p\.m\. Dec 26 and 27, then 2 to 10 p\.m\./);
+  assert.match(card("busch-gardens-williamsburg", "2026-12-28"), /Dec 26 to 30:<\/strong> 2 to 10 p\.m\./);
+  assert.match(card("busch-gardens-williamsburg", "2026-12-31"), /fireworks at 9:15 p\.m\./);
+  assert.doesNotMatch(card("busch-gardens-williamsburg", "2027-01-01"), /fireworks at 9:15/);
+  const html = holidayParksPage(data, "2026-12-19");
+  assert.equal([...html.matchAll(/class="holiday-ticket"><a class="button secondary" href="https:/g)].length, 14);
+  assert.match(card("walt-disney-world", "2026-12-19"), /class="button secondary" href="https:\/\/disneyworld\.disney\.go\.com\//);
+  const bad = structuredClone(data);
+  bad.parks.find((p) => p.id === "walt-disney-world").ticket_url = "https://ropedropplanner.com/wdw/ticket-prices";
+  assert.match(validateHolidayParks(bad).join(), /walt-disney-world: ticket_url must be the park's own/);
+});

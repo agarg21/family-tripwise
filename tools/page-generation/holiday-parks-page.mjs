@@ -36,11 +36,13 @@ const say = (value, today) => live(value, today).join(" ");
 export function validateHolidayParks(data, today = easternDate()) {
   const errors = [];
   for (const p of data.parks) {
-    for (const key of ["id", "name", "place", "event", "dates", "price_note", "extra", "source_label", "source_url"]) if (!p[key]) errors.push(`${p.id}: missing ${key}`);
+    for (const key of ["id", "name", "place", "event", "dates", "price_note", "extra", "source_label", "source_url", "ticket_url"]) if (!p[key]) errors.push(`${p.id}: missing ${key}`);
     for (const key of ["start_on", "end_on", "observed_on"]) if (!ISO.test(p[key] ?? "")) errors.push(`${p.id}: bad ${key}`);
     if (!["included", "separate"].includes(p.admission)) errors.push(`${p.id}: admission`);
     if (!(p.ticket_each > 0)) errors.push(`${p.id}: ticket_each`);
     if (!/^https:\/\//.test(p.source_url ?? "")) errors.push(`${p.id}: source_url`);
+    // The ticket button goes to the park's own site, never to a price tracker.
+    if (!/^https:\/\/([a-z-]+\.)*(buschgardens|seaworld|hersheypark|legoland|sixflags|silverdollarcity|universalorlando|disney\.go)\.com\//.test(p.ticket_url ?? "")) errors.push(`${p.id}: ticket_url must be the park's own https page`);
     if (p.price_observed_on && !p.price_source_url) errors.push(`${p.id}: a separate price date needs a price source`);
     if (p.sale_ends && (!ISO.test(p.sale_ends) || !p.price_until || p.price_until > p.sale_ends)) errors.push(`${p.id}: sale_ends needs an ISO date and a price_until no later than it`);
     for (const w of [p.watch, p.dates, p.kids, p.extra, p.table_note].flatMap((v) => v ?? [])) if (typeof w !== "string" && (!w.text || !ISO.test(w.until ?? "") || (w.from && !ISO.test(w.from)))) errors.push(`${p.id}: dated part needs text and an ISO until`);
@@ -85,6 +87,7 @@ function card(p, today, days) {
             <h3>${e(p.name)}</h3>
             <p class="holiday-place">${e(p.event)} · ${e(p.place)}</p>
             ${priceIsFresh(p, today) ? `<p class="holiday-figure">${p.any_day || (p.reported_price && !p.top) ? "" : "from "}≈ $${familyCost(p)}<small>tickets for 4, one day, ${p.reported_price ? "" : p.price_until ? (p.sale_ends ? `sale price to ${short(p.sale_ends)}, ` : "sale price, ") : ""}estimate, ${e(p.figure_label || "lowest price we saw")}, read ${short(priceObservedOn(p))}</small></p>` : `<p class="holiday-figure">Check live<small>${p.price_over && p.price_until && today > p.price_until ? e(p.price_over) : p.price_until && today > p.price_until ? `the sale price we read on ${short(priceObservedOn(p))} showed only to ${short(p.price_until)}; it may have ended` : `our last price read, ${short(priceObservedOn(p))}, is too old to show`}</small></p>`}
+            <p class="holiday-ticket"><a class="button secondary" href="${e(p.ticket_url)}" aria-label="${e(p.ticket_label ?? "Check price for your date")}: ${e(p.name)}">${e(p.ticket_label ?? "Check price for your date")}</a></p>
             <p class="holiday-dates"><strong>When:</strong> ${e(say(p.dates, today))}</p>
 ${days.length ? `            <p><strong>Christmas:</strong> ${xmasLine(p, days)}${p.xmas.note ? ` ${e(p.xmas.note)}` : ""}</p>
 ` : ""}${weekLive(p, today) ? `            <p><strong>Dec 26 to 30:</strong> ${e(say(p.week.text, today).replace(/\.$/, ""))}.</p>
@@ -187,7 +190,7 @@ ${rows}
             </tbody>
           </table>
         </div>
-        <p>${days.length ? `"Likely" means the opening or closure comes from an independent site or a park page that doesn't name the holiday. "Check" means we found no answer. Hours can change, so confirm before you go.` : week ? `Most hours come from independent sites, not the parks. "Check" means we found none. Confirm on the park's calendar before you go.` : "Most parks open on select dates inside these seasons. Check the park calendar for your day."}</p>
+        <p>${days.length ? `"Likely" means the opening or closure comes from an independent site or a park page that doesn't name the holiday. "Check" means we found no answer. Hours can change, so confirm before you go.` : week ? `Most hours come from independent sites, not the parks. ${parks.every((p) => weekLive(p, today)) ? "" : `"Check" means we found none. `}Confirm on the park's calendar before you go.` : "Most parks open on select dates inside these seasons. Check the park calendar for your day."}</p>
       </section>
       <section class="container page-section" aria-labelledby="holiday-pick-title">
         <h2 id="holiday-pick-title">Which one fits your kids</h2>

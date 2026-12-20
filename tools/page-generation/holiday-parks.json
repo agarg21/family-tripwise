@@ -1,5 +1,5 @@
 {
-  "note": "Season data for /holidays/theme-park-christmas-events-with-kids.html (QUEUE G16 step 3). Facts are read on the operator's own page on the date shown, except xmas.confirm hours, `week` hours and reported_price, which come from the independent sites in more_sources; research tables docs/research/holiday-parks-2026-11-03.md and holiday-parks-reread-2026-12-15.md and theme-parks-christmas-week-2026-12-19.md. Update each season; a park leaves the page after end_on. ticket_each is what one person pays, one day; the family figure is ticket_each x 4, or 2 adults + 2 children when ticket_child is set.",
+  "note": "Season data for /holidays/theme-park-christmas-events-with-kids.html (QUEUE G16 step 3). Facts are read on the operator's own page on the date shown, except xmas.confirm hours, `week` hours and reported_price, which come from the independent sites in more_sources; research tables docs/research/holiday-parks-2026-11-03.md and holiday-parks-reread-2026-12-15.md and theme-parks-christmas-week-2026-12-19.md. ticket_url is the official page behind each card's ticket button (docs/research/theme-parks-dec26-30-2026-12-19.md). Update each season; a park leaves the page after end_on. ticket_each is what one person pays, one day; the family figure is ticket_each x 4, or 2 adults + 2 children when ticket_child is set.",
   "party": "2 adults and 2 kids aged 4 and 8",
   "parks": [
     {
@@ -25,7 +25,13 @@
         "Christmas Town Express train ride"
       ],
       "extra": "Parking from $35. Santa's Fireside Feast, ≈ $134 for our family of 4 ($45 ages 10+, $22 ages 3 to 9, read Dec 13), plus fees and tax; reservation needed.",
-      "watch": "A separate event ticket, unlike the other parks here. Members get in with most memberships.",
+      "watch": [
+        "A separate event ticket, unlike the other parks here. Members get in with most memberships.",
+        {
+          "text": "New Year's Eve: open 2 to 10 p.m., with fireworks at 9:15 p.m.",
+          "until": "2026-12-31"
+        }
+      ],
       "source_label": "Busch Gardens Williamsburg Christmas Town page",
       "source_url": "https://buschgardens.com/williamsburg/events/christmas-town/",
       "observed_on": "2026-12-15",
@@ -45,7 +51,45 @@
         "text": "may be lower: one-date tickets were ≈ $136 on Dec 13",
         "until": "2026-12-25"
       },
-      "any_day": true
+      "any_day": true,
+      "ticket_url": "https://buschgardens.com/williamsburg/limited-time-offers/",
+      "week": {
+        "text": [
+          {
+            "text": "noon to 10 p.m. Dec 26 and 27, then 2 to 10 p.m., per an independent tracker",
+            "until": "2026-12-27"
+          },
+          {
+            "text": "2 to 10 p.m., per an independent tracker",
+            "from": "2026-12-28",
+            "until": "2026-12-30"
+          }
+        ],
+        "cell": [
+          {
+            "text": "noon to 10 p.m. Sat and Sun, then 2 to 10 p.m.",
+            "until": "2026-12-27"
+          },
+          {
+            "text": "2 to 10 p.m.",
+            "from": "2026-12-28",
+            "until": "2026-12-30"
+          }
+        ],
+        "until": "2026-12-30"
+      },
+      "more_sources": [
+        {
+          "label": "Busch Gardens Williamsburg December guide",
+          "url": "https://buschgardens.com/williamsburg/blog/december-2026-busch-gardens-christmas-town/",
+          "read": "2026-12-19"
+        },
+        {
+          "label": "Thrill Data hours",
+          "url": "https://www.thrill-data.com/park-hours/busch-gardens-williamsburg",
+          "read": "2026-12-19"
+        }
+      ]
     },
     {
       "id": "seaworld-san-diego",
@@ -100,7 +144,8 @@
           "url": "https://www.thrill-data.com/park-hours/seaworld-san-diego",
           "read": "2026-12-19"
         }
-      ]
+      ],
+      "ticket_url": "https://seaworld.com/san-diego/tickets/limited-time-offers/"
     },
     {
       "id": "seaworld-san-antonio",
@@ -156,7 +201,8 @@
           "url": "https://www.thrill-data.com/park-hours/seaworld-san-antonio",
           "read": "2026-12-19"
         }
-      ]
+      ],
+      "ticket_url": "https://seaworld.com/san-antonio/tickets/"
     },
     {
       "id": "hersheypark",
@@ -223,7 +269,8 @@
           "url": "https://www.thrill-data.com/park-hours/hershey-park",
           "read": "2026-12-19"
         }
-      ]
+      ],
+      "ticket_url": "https://www.hersheypark.com/tickets-and-passes/tickets"
     },
     {
       "id": "seaworld-orlando",
@@ -277,7 +324,8 @@
           "url": "https://www.thrill-data.com/park-hours/seaworld-orlando",
           "read": "2026-12-19"
         }
-      ]
+      ],
+      "ticket_url": "https://seaworld.com/orlando/limited-time-offers/"
     },
     {
       "id": "busch-gardens-tampa",
@@ -327,7 +375,20 @@
           "status": "open",
           "hours": "9 a.m. to 10 p.m."
         }
-      }
+      },
+      "ticket_url": "https://buschgardens.com/tampa/limited-time-offers/",
+      "week": {
+        "text": "8 a.m. to 10 p.m., per an independent tracker",
+        "cell": "8 a.m. to 10 p.m.",
+        "until": "2026-12-30"
+      },
+      "more_sources": [
+        {
+          "label": "Thrill Data hours",
+          "url": "https://www.thrill-data.com/park-hours/busch-gardens-tampa",
+          "read": "2026-12-19"
+        }
+      ]
     },
     {
       "id": "legoland-california",
@@ -392,7 +453,8 @@
         "text": "10 a.m. to 7 p.m., per the park's hours table; an hours tracker says 8 p.m.",
         "cell": "10 a.m. to 7 p.m.",
         "until": "2026-12-30"
-      }
+      },
+      "ticket_url": "https://www.legoland.com/california/deals/holiday-sale/"
     },
     {
       "id": "legoland-florida",
@@ -443,7 +505,20 @@
       "table_note": {
         "text": "daily from Dec 18",
         "until": "2026-12-17"
-      }
+      },
+      "ticket_url": "https://www.legoland.com/florida/tickets-passes/tickets/",
+      "week": {
+        "text": "10 a.m. to 7 p.m., per an independent tracker",
+        "cell": "10 a.m. to 7 p.m.",
+        "until": "2026-12-30"
+      },
+      "more_sources": [
+        {
+          "label": "Thrill Data hours",
+          "url": "https://www.thrill-data.com/park-hours/legoland-florida",
+          "read": "2026-12-19"
+        }
+      ]
     },
     {
       "id": "six-flags-great-adventure",
@@ -507,7 +582,8 @@
           "url": "https://www.thrill-data.com/park-hours/great-adventure",
           "read": "2026-12-19"
         }
-      ]
+      ],
+      "ticket_url": "https://www.sixflags.com/greatadventure/daily-tickets"
     },
     {
       "id": "silver-dollar-city",
@@ -609,7 +685,8 @@
           "url": "https://park.fan/en/news/silver-dollar-city-old-time-christmas-2026",
           "read": "2026-12-19"
         }
-      ]
+      ],
+      "ticket_url": "https://www.silverdollarcity.com/tickets/"
     },
     {
       "id": "knotts-berry-farm",
@@ -668,7 +745,8 @@
           "url": "https://park.fan/en/news/knotts-merry-farm-2026",
           "read": "2026-12-19"
         }
-      ]
+      ],
+      "ticket_url": "https://www.sixflags.com/knotts/daily-tickets"
     },
     {
       "id": "universal-orlando",
@@ -741,7 +819,8 @@
           "url": "https://ropedropnews.com/news/universal-orlando-december-2026-hours",
           "read": "2026-12-19"
         }
-      ]
+      ],
+      "ticket_url": "https://www.universalorlando.com/web/en/us/tickets-packages/park-tickets"
     },
     {
       "id": "walt-disney-world",
@@ -877,7 +956,9 @@
           "read": "2026-12-19"
         }
       ],
-      "xmas_short": "Magic Kingdom one-day tickets sold out, news sites say"
+      "xmas_short": "Magic Kingdom one-day tickets sold out, news sites say",
+      "ticket_url": "https://disneyworld.disney.go.com/",
+      "ticket_label": "Go to Disney World's site"
     },
     {
       "id": "disneyland",
@@ -962,7 +1043,8 @@
           "url": "https://ropedropnews.com/parks/disneyland/hours/2026-12",
           "read": "2026-12-19"
         }
-      ]
+      ],
+      "ticket_url": "https://disneyland.disney.go.com/tickets"
     }
   ],
   "xmas_until": "2026-12-25"
