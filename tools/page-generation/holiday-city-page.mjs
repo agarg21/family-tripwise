@@ -687,7 +687,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   // row: what the tickets buy, in a word or two, after the price (persona P2 12-20); without it the row keeps the bullet's own words.
   const planRow = (p) => {
     const text = rowPrice(copy(p.bullet)), row = p.bullet.find((x) => today <= x.until && !(x.from && today < x.from))?.row;
-    return [planId(p), p.label, upper(row && text.includes("</strong>") ? `${text.match(/^.*?<\/strong>/)[0]}, ${e(row)}` : text)];
+    return [planId(p), p.label, upper(row && text.includes("</strong>") ? `${text.match(/^.*?<\/strong>/)[0]}, ${e(row).replace(/(\d) /g, "$1&nbsp;")}` : text)];
   };
   const dateRows = !city.answer_dates ? [] : [
     ...planBullets.filter((p) => p.until <= city.christmas_days.until).map(planRow), ...dinnerRow,

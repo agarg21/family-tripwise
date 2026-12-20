@@ -3172,7 +3172,7 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
 /* Plans by date: one short row per date in the city answer box (12-20); beside the bullets from 900px. */
 .holiday-dates { margin: var(--s-4) 0; }
 .holiday-dates p { margin: 0 0 var(--s-2); }
-.holiday-dates small { display: block; font-size: var(--t-sm); color: var(--c-ink-muted); }
+.holiday-dates small { display: block; text-wrap: pretty; font-size: var(--t-sm); color: var(--c-ink-muted); }
 .holiday-dates dl { margin: 0; border-bottom: 1px solid var(--c-line); }
 .holiday-dates dl > div { display: grid; grid-template-columns: 7.75rem minmax(0, 1fr); column-gap: var(--s-3); align-items: baseline; padding: var(--s-2) 0; border-top: 1px solid var(--c-line); }
 .holiday-dates dt { font-size: inherit; font-weight: 700; color: var(--c-ink); }

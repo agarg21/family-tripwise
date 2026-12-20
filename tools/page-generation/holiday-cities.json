@@ -11313,7 +11313,7 @@
       "new_years": {
         "until": "2026-12-31",
         "answer": "a noon balloon drop at The Yards, or 8 p.m. fireworks in Old Town Alexandria, both free per local guides",
-        "answer_short": "Free noon balloon drop, per a local guide",
+        "answer_short": "Free noon balloon drop, per a local guide; register first",
         "items": [
           {
             "name": "Noon Yards Eve",
@@ -15121,7 +15121,7 @@
       "new_years": {
         "until": "2026-12-31",
         "answer": "noon and 2 p.m. countdowns on Staten Island (≈ $40 for 4), or a free 4 p.m. balloon drop in Brooklyn",
-        "answer_short": "≈ $40 noon party on Staten Island, or free in Brooklyn at 4 p.m.",
+        "answer_short": "≈ $40 noon party, or a free 4 p.m. balloon drop",
         "items": [
           {
             "id": "si-childrens-noon-year",
