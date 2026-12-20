@@ -5428,17 +5428,17 @@
         },
         {
           "from": "2026-12-05",
-          "until": "2026-12-31",
+          "until": "2026-12-30",
           "name": "New Year's Eve",
-          "text": "LEGOLAND Florida (Winter Haven) sets off kids' fireworks at 7 p.m.; SeaWorld's are at midnight. Both come with a park ticket. Seven ideas from free are in our list.",
+          "text": "Magic Kingdom is out of one-day tickets for Dec 31, but news sites list the same 6:30 p.m. fireworks on Wed Dec 30. LEGOLAND's are at 7 p.m. Dec 31. Nine ideas from free are in our list.",
           "href": "#new-years-eve"
         },
         {
-          "from": "2026-12-12",
+          "from": "2026-12-31",
           "until": "2026-12-31",
-          "name": "Disney and Universal New Year's Eve",
-          "text": "Magic Kingdom and EPCOT list special fireworks, no times posted (Disney, read Nov 25). Epic Universe stays open to midnight and Universal's other two parks to 1 a.m. (Visit Orlando, Dec 16).",
-          "href": "https://www.visitorlando.com/blog/post/new-years-orlando/"
+          "name": "New Year's Eve",
+          "text": "Magic Kingdom is out of one-day tickets for today. EPCOT has fireworks at 6:30 p.m., news sites say; LEGOLAND's are at 7 p.m. Nine ideas from free are in our list.",
+          "href": "#new-years-eve"
         },
         {
           "until": "2026-12-04",
@@ -5568,6 +5568,14 @@
             "note": "included with day tickets; some annual passes don't count"
           },
           {
+            "name": "EPCOT fireworks",
+            "place": "Walt Disney World",
+            "url": "https://attractionsmagazine.com/where-orlando-new-years-eve-2026-near-theme-parks/",
+            "when": "Nightly show moved up to 6:30 p.m.; New Year's fireworks 11:54 p.m., per news sites",
+            "cost": "≈ $846",
+            "note": "one-day tickets before tax, $214 adult, $209 ages 3 to 9, per news sites"
+          },
+          {
             "name": "Old Town fireworks",
             "place": "Old Town, Kissimmee",
             "url": "https://www.experiencekissimmee.com/article/best-new-years-eve-fireworks-shows-central-florida",
@@ -5582,6 +5590,14 @@
             "when": "Fireworks at midnight; DJs from 8:30 p.m.",
             "card_cost": true,
             "note": "included with park tickets; late for small kids"
+          },
+          {
+            "name": "Universal CityWalk countdown",
+            "place": "Universal Orlando",
+            "url": "https://hauntedattractionnetwork.com/theme-parks-new-years-eve/",
+            "when": "Countdown at midnight; party from 5 p.m., per news sites",
+            "cost": "Free",
+            "note": "no park ticket needed; parking and some venues extra; late for small kids"
           }
         ],
         "tips": [
@@ -5594,6 +5610,11 @@
             "text": "Boxi Park: a real countdown at 7 p.m. for ≈ $45, against ≈ $276 or more at LEGOLAND. Pick LEGOLAND if you want fireworks and a park day."
           },
           {
+            "until": "2026-12-30",
+            "label": "Disney fireworks before bedtime",
+            "text": "Magic Kingdom on Wed Dec 30, ≈ $846 for 4 before tax. News sites list the same New Year's fireworks both nights, at 6:30 and 11:50 p.m., and one-day tickets for Dec 31 are sold out. Check that Dec 30 is still on sale."
+          },
+          {
             "label": "Also free",
             "text": "a family DJ party at the Frontyard Holiday Festival downtown, 6 to 10 p.m. per Visit Orlando's guide or 5 to 9 p.m. per Gotta Go Orlando. Check the hours first."
           },
@@ -5602,11 +5623,12 @@
             "text": "the Central Florida Zoo countdowns that some guides still list. Flooding has shut the zoo since Nov 23, with no reopening date when we checked Dec 15."
           },
           {
-            "label": "Disney and Universal",
-            "text": "Visit Orlando says Epic Universe is open to midnight and Universal's other two parks to 1 a.m. We found no posted times for Disney's fireworks."
+            "label": "At midnight only",
+            "text": "Universal's three parks count down at midnight and need a park ticket. Disney's Hollywood Studios has fireworks at 11:57 p.m. Disney Springs closes at 11 p.m. with no countdown."
           }
         ],
         "read": "2026-12-16",
+        "sources_note": "Disney and Universal times and prices Dec 19",
         "sources": [
           {
             "label": "Sunset Walk",
@@ -5653,8 +5675,28 @@
             "url": "https://seaworld.com/orlando/events/new-years-eve/"
           },
           {
-            "label": "Visit Orlando New Year's guide (Universal hours)",
+            "label": "Visit Orlando New Year's guide",
             "url": "https://www.visitorlando.com/blog/post/new-years-orlando/"
+          },
+          {
+            "label": "Attractions Magazine (Disney and Universal times, read Dec 19)",
+            "url": "https://attractionsmagazine.com/where-orlando-new-years-eve-2026-near-theme-parks/"
+          },
+          {
+            "label": "WDW News Today (Disney show times, read Dec 19)",
+            "url": "https://wdwnt.com/2026/12/mickeys-very-merry-christmas-party-entertainment-moves-to-daytime-other-disney-parks-add-new-years-eve-entertainment/"
+          },
+          {
+            "label": "Blog Mickey (Dec 31 prices and sell-out, read Dec 19)",
+            "url": "https://blogmickey.com/2026/12/magic-kingdom-sells-out-new-years-eve-more-could-follow/"
+          },
+          {
+            "label": "Haunted Attraction Network (CityWalk party, read Dec 19)",
+            "url": "https://hauntedattractionnetwork.com/theme-parks-new-years-eve/"
+          },
+          {
+            "label": "Disney fireworks page (names both parks, no times; read Dec 19)",
+            "url": "https://disneyworld.disney.go.com/entertainment/fireworks/"
           }
         ]
       },

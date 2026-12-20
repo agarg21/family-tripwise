@@ -443,6 +443,7 @@ ${aside ? "" : notes}      </section>
 
 // new_years (G16 calendar row 10, 12-16): one dated New Year's Eve table per city, earliest countdown or fireworks first. A row either
 // links its card (id) or the organizer's page (url); card_cost takes the card's own figure for Dec 31 while that price is fresh.
+// A tip with until leaves after that day; sources_note (a read-date exception) folds a long source list.
 // Leaves after Dec 31. Until Christmas Day it follows the Christmas Eve/Day section; from Dec 26 it leads the page.
 export function validateNewYears(city) {
   const b = city.new_years;
@@ -480,8 +481,9 @@ ${items.map((it) => `              <tr><th scope="row"><a href="${e(it.id ? `#${
             </tbody>
           </table>
         </div>
-        <ul class="holiday-picks">${b.tips.map((t) => `<li><strong>${e(t.label)}:</strong> ${e(t.text).replaceAll("≈ $", "≈&nbsp;$")}</li>`).join("")}</ul>
-        <p class="holiday-note">Read ${short(b.read)}: ${b.sources.map((src) => `<a href="${e(src.url)}">${e(src.label)}</a>`).join(", ")}. Times can change, so check the day before.</p>
+        <ul class="holiday-picks">${b.tips.filter((t) => !t.until || today <= t.until).map((t) => `<li><strong>${e(t.label)}:</strong> ${e(t.text).replaceAll("≈ $", "≈&nbsp;$")}</li>`).join("")}</ul>
+${b.sources_note ? `        <p class="holiday-note">Read ${short(b.read)}; ${e(b.sources_note)}. Times can change, so check the day before.</p>
+        <details class="holiday-news-more"><summary>${b.sources.length} sources</summary><p class="holiday-note">${b.sources.map((src) => `<a href="${e(src.url)}">${e(src.label)}</a>`).join(", ")}</p></details>` : `        <p class="holiday-note">Read ${short(b.read)}: ${b.sources.map((src) => `<a href="${e(src.url)}">${e(src.label)}</a>`).join(", ")}. Times can change, so check the day before.</p>`}
       </section>
 `;
 }
