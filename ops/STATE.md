@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-19 transactions=23
-run: none
+run: {id: 2026-12-20T04:03Z, started_at: 2026-12-20T04:03Z}
 last_public_release: 8aaebf65 12-19 theme-park Christmas page: Dec 26 to 30 hours for all 14 parks, ticket buttons; before: feb4e685 Orlando New Year's Eve
 active: none
 
