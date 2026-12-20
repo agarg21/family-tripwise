@@ -9361,6 +9361,19 @@
       "answer_free_limit": 3,
       "news": [
         {
+          "until": "2026-12-31",
+          "name": "Kwanzaa week",
+          "text": "free crafts on the Mall Dec 26 to 31, and stories and workshops at the Anacostia museum to Jan 1 (Smithsonian, read Dec 17 and 18).",
+          "href": "#african-art-kwanzaa"
+        },
+        {
+          "from": "2027-01-01",
+          "until": "2027-01-01",
+          "name": "Last day of Kwanzaa",
+          "text": "paint a canvas at the Anacostia museum, noon to 2 p.m., free; register first (Smithsonian, read Dec 18).",
+          "href": "#anacostia-kwanzaa"
+        },
+        {
           "until": "2027-01-03",
           "name": "Rare dinosaur skull",
           "text": "an Ankylosaurus, free at the Natural History Museum, Dec 18 to Jan 3 (Smithsonian, read Dec 14).",
@@ -9484,6 +9497,13 @@
           "from": "2026-12-15",
           "until": "2026-12-25",
           "days_link": true
+        },
+        {
+          "id": "african-art-kwanzaa",
+          "label": "Kwanzaa week, free",
+          "note": "on the Mall, Dec 26 to 31, 11 a.m. to 3 p.m.; no sign-up",
+          "from": "2026-12-21",
+          "until": "2026-12-31"
         }
       ],
       "picks": [
@@ -9759,7 +9779,7 @@
                 },
                 {
                   "at": "No tickets left?",
-                  "text": "do Sunday's plan instead; both museums are free and open Saturday too. Then see the dinosaur skull on Sunday."
+                  "text": "drop in for {link:african-art-kwanzaa|Kwanzaa crafts} at the African Art Museum on the Mall, free, 11 a.m. to 3 p.m. Kids design a unity cup."
                 }
               ]
             },
@@ -9796,8 +9816,12 @@
               "until": "2026-12-29",
               "steps": [
                 {
-                  "at": "About 3 p.m.",
-                  "text": "the {link:ankylosaurus-skull|rare dinosaur skull} at the Natural History Museum, free. It's open 10 a.m. to 5:30 p.m. if you'd rather go early."
+                  "at": "11 a.m.",
+                  "text": "{link:african-art-kwanzaa|Kwanzaa crafts} at the African Art Museum, free, no sign-up, until 3 p.m. Kids make a fan. No food is sold there."
+                },
+                {
+                  "at": "About 2 p.m.",
+                  "text": "the {link:ankylosaurus-skull|rare dinosaur skull} at the Natural History Museum, free, just across the Mall. It's open to 5:30 p.m., and its café to 5."
                 },
                 {
                   "at": "5 to 8 p.m.",
@@ -9816,6 +9840,25 @@
                 {
                   "at": "5 p.m.",
                   "text": "after a break, {link:zoolights|ZooLights} there, {cost:zoolights}. Buy ahead."
+                }
+              ]
+            },
+            {
+              "label": "More Kwanzaa",
+              "text": [
+                {
+                  "text": "drumming and dance Saturday, then stories and workshops daily at {link:anacostia-kwanzaa|the Anacostia Community Museum}, about 5 miles from the Mall, noon to 2 p.m., free. Register first. Also Saturday: {link:dar-kwanzaa|crafts, music and dance} at the DAR Museum near the White House, free, register first.",
+                  "until": "2026-12-26"
+                },
+                {
+                  "text": "stories and workshops at {link:anacostia-kwanzaa|the Anacostia Community Museum}, about 5 miles from the Mall, noon to 2 p.m., free. Register first.",
+                  "from": "2026-12-27",
+                  "until": "2026-12-28"
+                },
+                {
+                  "text": "family workshops at {link:anacostia-kwanzaa|the Anacostia Community Museum}, about 5 miles from the Mall, noon to 2 p.m., free. Register first.",
+                  "from": "2026-12-29",
+                  "until": "2026-12-30"
                 }
               ]
             },
@@ -9934,6 +9977,15 @@
               ]
             },
             {
+              "label": "Last day of Kwanzaa",
+              "text": [
+                {
+                  "text": "on Friday, paint a canvas at {link:anacostia-kwanzaa|the Anacostia Community Museum}, noon to 2 p.m., free. Register first. It's about 5 miles from the Mall.",
+                  "until": "2027-01-01"
+                }
+              ]
+            },
+            {
               "label": "Closed New Year's Day",
               "text": [
                 {
@@ -10032,6 +10084,7 @@
             "seasons-greenings",
             "ankylosaurus-skull",
             "open-studio",
+            "african-art-kwanzaa",
             "national-tree",
             "dc-temple-lights",
             "light-yards"
@@ -10445,6 +10498,170 @@
             {
               "label": "National Gallery holiday advisory, Nov 16 (films, closures)",
               "url": "https://www.nga.gov/press/media-advisory-holiday-offerings"
+            }
+          ]
+        },
+        {
+          "id": "african-art-kwanzaa",
+          "name": "Kwanzaa Crafts at the African Art Museum",
+          "table_name": "Kwanzaa crafts, African Art Museum",
+          "place": "National Museum of African Art, 950 Independence Ave SW, on the National Mall (indoors)",
+          "table_place": "African Art Museum, on the National Mall (indoors)",
+          "dates": [
+            "Sat Dec 26 to Thu Dec 31, 2026, 11 a.m. to 3 p.m. each day."
+          ],
+          "table_when": "Dec 26 to 31, 11 a.m. to 3 p.m.",
+          "answer_when": "Dec 26 to 31",
+          "start_on": "2026-12-26",
+          "end_on": "2026-12-31",
+          "free": true,
+          "cost_note": "Museum admission is free, with no timed ticket. The crafts are drop-in, and the museum's listing shows no charge.",
+          "kids": [
+            {
+              "text": "What you make: Sat, a unity cup; Sun, cards and weaving; Mon, a vision board; Tue, a fan; Wed, a bowl; Thu, a doll or a West African mask",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "What you make: Sun, cards and weaving; Mon, a vision board; Tue, a fan; Wed, a bowl; Thu, a doll or a West African mask",
+              "until": "2026-12-27",
+              "from": "2026-12-27"
+            },
+            {
+              "text": "What you make: Mon, a vision board; Tue, a fan; Wed, a bowl; Thu, a doll or a West African mask",
+              "until": "2026-12-28",
+              "from": "2026-12-28"
+            },
+            {
+              "text": "What you make: Tue, a fan; Wed, a bowl; Thu, a doll or a West African mask",
+              "until": "2026-12-29",
+              "from": "2026-12-29"
+            },
+            {
+              "text": "What you make: Wed, a bowl; Thu, a doll or a West African mask",
+              "until": "2026-12-30",
+              "from": "2026-12-30"
+            },
+            {
+              "text": "What you make: Thu, a doll or a West African mask",
+              "until": "2026-12-31",
+              "from": "2026-12-31"
+            },
+            "A scavenger hunt through the galleries; ask for it at the Visitor Information Desk",
+            "Strollers are welcome"
+          ],
+          "extra": "Getting there and food. There is no café, and you can't eat inside.",
+          "watch": "The listing gives no ages. Crafts are in the Education Workshop, two levels down. Smithsonian is the closest Metro station; there is no museum parking lot.",
+          "observed_on": "2026-12-17",
+          "sources": [
+            {
+              "label": "African Art Museum on Eventbrite: Kwanzaa 2026",
+              "url": "https://www.eventbrite.com/e/kwanzaa-2026-at-african-art-tickets-2003739003298"
+            },
+            {
+              "label": "African Art Museum: dates and times",
+              "url": "https://africa.si.edu/"
+            },
+            {
+              "label": "African Art Museum: plan your visit (read Dec 20)",
+              "url": "https://africa.si.edu/plan-your-visit"
+            }
+          ]
+        },
+        {
+          "id": "anacostia-kwanzaa",
+          "name": "Kwanzaa Week at the Anacostia Community Museum",
+          "table_name": "Kwanzaa week, Anacostia Community Museum",
+          "place": "Smithsonian's Anacostia Community Museum, 1901 Fort Place SE, about 5 miles from the National Mall (indoors)",
+          "table_place": "Anacostia Community Museum, southeast DC (indoors)",
+          "dates": [
+            "Sat Dec 26, 2026 to Fri Jan 1, 2027, noon to 2 p.m. each day."
+          ],
+          "table_when": "Dec 26 to Jan 1, noon to 2 p.m.",
+          "answer_when": "Dec 26 to Jan 1",
+          "start_on": "2026-12-26",
+          "end_on": "2027-01-01",
+          "free": true,
+          "free_note": "register first",
+          "cost_note": "All events are free. The museum asks you to register online; spaces are first come.",
+          "kids": [
+            {
+              "text": "Sat: candle lighting and stories, then drumming and dance at 1 p.m.",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "Sun: actors turn visitors' stories into short plays",
+              "until": "2026-12-27"
+            },
+            {
+              "text": "Mon: family storytelling, then young performers at 1 p.m.",
+              "until": "2026-12-28"
+            },
+            {
+              "text": "Tue: make a drum",
+              "until": "2026-12-29"
+            },
+            {
+              "text": "Wed: decorate a fruit bowl",
+              "until": "2026-12-30"
+            },
+            {
+              "text": "Thu: make a harvest basket",
+              "until": "2026-12-31"
+            },
+            {
+              "text": "Fri, Jan 1: paint a canvas",
+              "until": "2027-01-01"
+            },
+            "Workshops are for all ages, with materials provided",
+            "Strollers are allowed in the galleries"
+          ],
+          "extra": "Getting there and food. Outside parking is free. There is no café; picnic tables are outside.",
+          "watch": "The museum says the schedule may change. By Metro, take the Green Line to Anacostia, then the C29 bus, which stops at the museum.",
+          "observed_on": "2026-12-18",
+          "sources": [
+            {
+              "label": "Anacostia Community Museum: Celebrate Kwanzaa",
+              "url": "https://anacostia.si.edu/kwanzaa"
+            },
+            {
+              "label": "Smithsonian magazine, Dec 16: each day's program",
+              "url": "https://www.smithsonianmag.com/blogs/anacostia-community-museum/2026/12/16/seven-days-seven-principles-celebrating-kwanzaa-at-the-anacostia-community-museum-and-at-home/"
+            },
+            {
+              "label": "Anacostia Community Museum: visiting tips (Oct 18 copy: bus, strollers, food)",
+              "url": "https://anacostia.si.edu/Visit/VisitingTips"
+            }
+          ]
+        },
+        {
+          "id": "dar-kwanzaa",
+          "name": "Kwanzaa Day at the DAR Museum",
+          "table_name": "Kwanzaa day, DAR Museum",
+          "place": "DAR Museum, 1776 D Street NW, near the White House (indoors)",
+          "table_place": "DAR Museum, near the White House",
+          "dates": "Sat Dec 26, 2026, 11 a.m. to 3 p.m.",
+          "table_when": "Sat Dec 26",
+          "answer_when": "on Dec 26",
+          "start_on": "2026-12-26",
+          "end_on": "2026-12-26",
+          "free": true,
+          "free_note": "register first",
+          "cost_note": "The museum calls it a free program for all generations. Register on its page.",
+          "kids": [
+            "Hands-on crafts for children and families",
+            "Music, dance, food and a Kwanzaa candle lighting"
+          ],
+          "extra": "Getting there. The page doesn't say whether the food is free.",
+          "watch": "No times are posted for each part, and one part is a panel talk with artists. We didn't check how many spots are left.",
+          "observed_on": "2026-12-20",
+          "sources": [
+            {
+              "label": "DAR Museum: Kwanzaa, Umoja Live",
+              "url": "https://www.dar.org/events/headquarters-calendar/kwanzaa-umoja-live"
+            },
+            {
+              "label": "Destination DC listing",
+              "url": "https://washington.org/event/kwanzaa-umoja-live-unity"
             }
           ]
         },
@@ -11935,6 +12152,10 @@
             "text": "the Alexandria Day Party until 5 p.m., dinner, then the 8 p.m. fireworks. About $46 for 4; the 3-hour gap is the hard part."
           },
           {
+            "label": "No sign-up",
+            "text": "Kwanzaa crafts at the African Art Museum on the Mall, 11 a.m. to 3 p.m., free. Kids make a doll or a West African mask."
+          },
+          {
             "label": "Free in the evening",
             "text": "the National Christmas Tree, with a light show every 30 minutes; its usual Thursday hours run to 10 p.m. ZooLights isn't on that night."
           },
@@ -11996,6 +12217,10 @@
           {
             "label": "Metro holiday service, updated Dec 17 (read Dec 20)",
             "url": "https://www.wmata.com/news/holiday-service-information-for-christmas-and-new-year-s-eve--fa.html"
+          },
+          {
+            "label": "African Art Museum: Kwanzaa 2026 (read Dec 17)",
+            "url": "https://www.eventbrite.com/e/kwanzaa-2026-at-african-art-tickets-2003739003298"
           }
         ],
         "caption_note": "Prices that name a guide or news site are unofficial, so check live."

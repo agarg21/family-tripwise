@@ -1699,7 +1699,7 @@ test("DC rare dinosaur skull (read Dec 17): free outing, plan lines and news dro
   const now = dc("2026-12-18");
   assert.match(now, /id="ankylosaurus-skull"/);
   assert.match(now, /or the <a href="#ankylosaurus-skull">rare dinosaur skull<\/a> indoors/);
-  assert.match(dc("2026-12-27"), /Tue, Dec 29<\/strong>[^\n]*?About 3&nbsp;p\.m\.:<\/strong> The <a href="#ankylosaurus-skull">/); // moved from Sunday to Tuesday Dec 19
+  assert.match(dc("2026-12-27"), /Tue, Dec 29<\/strong>[^\n]*?About 2&nbsp;p\.m\.:<\/strong> The <a href="#ankylosaurus-skull">/); // moved from Sunday to Tuesday Dec 19
   assert.doesNotMatch(dc("2026-12-27"), /Café closes at 3 p\.m\./);
   assert.doesNotMatch(dc("2027-01-04"), /ankylosaurus/i);
 });
@@ -2769,4 +2769,28 @@ test("All 8 cities, Dec 21 to 23 (Dec 20): timed stops per day, the total follow
   const dearer = structuredClone(data);
   Object.assign(dearer.cities["washington-dc"].events.find((ev) => ev.id === "zoolights"), { cost_low: 48, cost_high: 48 });
   assert.match(plan("washington-dc", "2026-12-21", dearer), /≈ \$122 for 4/);
+});
+
+test("DC, Kwanzaa week (read Dec 17 to 20): three free outings, each day's craft in step, sign-up stays with the two that ask, gone on time", () => {
+  const dc = data.cities["washington-dc"], ev = Object.fromEntries(dc.events.map((x) => [x.id, x]));
+  const page = (day) => holidayCityPage("washington-dc", data, day).replaceAll("\u00a0", " ").replaceAll("&nbsp;", " ");
+  const card = (id, day) => page(day).match(new RegExp(`<article id="${id}"[\\s\\S]*?</article>`))?.[0] ?? "";
+  for (const [id, last, gone] of [["african-art-kwanzaa", "2026-12-31", "2027-01-01"], ["anacostia-kwanzaa", "2027-01-01", "2027-01-02"], ["dar-kwanzaa", "2026-12-26", "2026-12-27"]]) {
+    assert.equal(ev[id].free, true, id);
+    assert.notEqual(card(id, last), "", id);
+    assert.equal(card(id, gone), "", id);
+    assert.doesNotMatch(page(gone), new RegExp(`href="#${id}"`), id); // no plan, tip, news or pick link outlives the card
+  }
+  for (const id of ["anacostia-kwanzaa", "dar-kwanzaa"]) assert.equal(ev[id].free_note, "register first", id);
+  assert.equal(ev["african-art-kwanzaa"].free_note, undefined);
+  // Crafts by day, and the plan's craft is that day's craft.
+  const crafts = { 26: "a unity cup", 27: "cards and weaving", 28: "a vision board", 29: "a fan", 30: "a bowl", 31: "a doll or a West African mask" };
+  for (const on of Object.keys(crafts)) for (const [d, craft] of Object.entries(crafts)) assert.equal(card("african-art-kwanzaa", `2026-12-${on}`).includes(craft), Number(d) >= Number(on), `${on} ${craft}`);
+  const lines = dc.picks.find((p) => p.label === "Dec 26 to 30").lines;
+  assert.match(JSON.stringify(lines.find((l) => /^Sat/.test(l.label))), /African Art Museum[^"]*unity cup/);
+  assert.match(JSON.stringify(lines.find((l) => /^Tue/.test(l.label))), /African Art Museum[^"]*make a fan/);
+  // Drumming and dance are Saturday only.
+  for (const day of ["2026-12-27", "2026-12-30", "2027-01-01"]) assert.doesNotMatch(page(day), /drumming/i, day);
+  for (let d = 20; d <= 31; d += 1) assert.equal(/Kwanzaa week, free/.test(page(`2026-12-${d}`)), d >= 21, String(d));
+  assert.doesNotMatch(page("2027-01-02"), /kwanzaa/i);
 });
