@@ -10461,6 +10461,7 @@
           ]
         },
         {
+          "answer_skip_on": ["2027-01-01"],
           "id": "open-studio",
           "name": "Open Studio at the National Gallery",
           "place": "National Gallery of Art, East Building atrium, on the National Mall (indoors)",
@@ -12397,6 +12398,7 @@
       }
     },
     "new-york-city": {
+      "answer_free_first": ["grand-central-train-show", "hudson-yards-santa"],
       "answer_dates": true,
       "place": "New York City",
       "short": "NYC",
@@ -13886,6 +13888,7 @@
           ]
         },
         {
+          "answer_skip_on": ["2027-01-01", "2027-01-18"],
           "id": "grand-central-train-show",
           "name": "Holiday Train Show at Grand Central",
           "table_name": "Grand Central Holiday Train Show",
@@ -16275,6 +16278,7 @@
       "table_wide_names": true
     },
     "chicago": {
+      "answer_free_first": ["chicago-christmas-tree", "art-on-the-mart"],
       "answer_dates": true,
       "dates_note": [
         {
@@ -17491,6 +17495,7 @@
           ]
         },
         {
+          "answer_short": "Thu to Sun to Dec 27",
           "id": "art-on-the-mart",
           "name": "Nutcracker lights on theMART",
           "place": "Chicago Riverwalk between Wells and Franklin streets (outdoors)",
