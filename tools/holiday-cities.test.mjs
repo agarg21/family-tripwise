@@ -96,7 +96,8 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   // Dec 17: the Christmas Day dinner table (6 places, its own test below) joined.
   // Dec 18: Leu Gardens by day, Snowcat Ridge and Kennedy Space Center (their own test below) joined.
   // Dec 20: the Jan 1 to 3 plan joined ($174 in tickets; Snowcat Ridge from $168 on Friday).
-  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$10,", "$102", "$107", "$11", "$11.25", "$11.99", "$112", "$114", "$124", "$126", "$128", "$129", "$136", "$138", "$140", "$15", "$15,", "$150", "$159", "$16", "$164", "$165", "$168", "$174", "$175", "$176", "$19", "$19,", "$19.99", "$190", "$192", "$20", "$200", "$202", "$204", "$208", "$214", "$22.22", "$22.50", "$230", "$24", "$240", "$252", "$26.99", "$266,", "$269", "$276", "$280", "$286", "$286,", "$288", "$297", "$3", "$30", "$30.99", "$302", "$304", "$31.22", "$31.50", "$31.95", "$33", "$33.", "$338", "$35", "$35,", "$36.22", "$36.99", "$360", "$38", "$396", "$40", "$40.95", "$40.95,", "$43.95", "$44", "$45", "$45,", "$46.22", "$46.50", "$47.95", "$49", "$49.99", "$5", "$50", "$51", "$51.95", "$516", "$521", "$55", "$6", "$67", "$67.", "$68.95", "$69", "$69.99", "$7", "$77", "$77,", "$80", "$816", "$846", "$85", "$89.99"]);
+  // Dec 20: the indoor Christmas Day table joined (its own test below); it leaves after Dec 25.
+  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$10,", "$102", "$107", "$11", "$11.25", "$11.99", "$112", "$114", "$124", "$126", "$128", "$129", "$135", "$136", "$138", "$140", "$15", "$15,", "$150", "$159", "$16", "$164", "$165", "$168", "$174", "$175", "$176", "$18.99", "$19", "$19,", "$19.99", "$190", "$192", "$20", "$200", "$202", "$204", "$208", "$214", "$22.22", "$22.50", "$230", "$24", "$240", "$252", "$26.99", "$266,", "$269", "$276", "$28.57", "$28.87", "$280", "$286", "$286,", "$288", "$29.96", "$29.99", "$297", "$3", "$30", "$30.99", "$302", "$304", "$31.22", "$31.50", "$31.95", "$33", "$33.", "$338", "$35", "$35,", "$36.22", "$36.99", "$360", "$38", "$38.46", "$396", "$40", "$40.95", "$40.95,", "$43.95", "$44", "$45", "$45,", "$46.22", "$46.50", "$47.95", "$49", "$49.99", "$5", "$50", "$51", "$51.95", "$516", "$521", "$55", "$6", "$67", "$67.", "$68.95", "$69", "$69.99", "$7", "$74", "$77", "$77,", "$80", "$816", "$846", "$85", "$86", "$89.99", "$98"]);
   // Wekiva Island: the admission fee has no stated unit, so it stays in Ticket details and the figure says Check live.
   const wek = holidayCityPage("orlando", data, "2026-11-26");
   assert.match(wek, /\$5 admission fee but doesn&#39;t say if it is per person or per car/);
@@ -2857,6 +2858,28 @@ test("New York, zoos and museums on Christmas Day (read Dec 20): costs add up fo
   assert.doesNotMatch(page("2026-12-26"), /christmas-open|ShirLaLa/);
   const bad = { ...b, until: "2026-12-26", items: [b.items[3], { ...b.items[0], url: "https://example.com/", high: [1, 1] }] };
   assert.match(validateChristmasOpen({ ...city, christmas_open: bad }).join("\n"), /until must be[\s\S]*lowest cost first[\s\S]*high is the peak[\s\S]*url must be one/);
+});
+
+test("Orlando, indoor places on Christmas Day (read Dec 20): costs for kids 4 and 8, the rain plan and answer box use the table's price, leaves after Dec 25", () => {
+  const city = data.cities.orlando, b = city.christmas_open;
+  const page = (d) => holidayCityPage("orlando", data, d).replaceAll("&nbsp;", " ");
+  assert.deepEqual(validateChristmasOpen(city), []);
+  const section = page("2026-12-21").match(/<h2 id="christmas-open">[\s\S]*?<\/section>/)[0];
+  const want = [3 * 28.57, 2 * (29.99 + 18.99), 2 * (38.46 + 28.87), 4 * 35].map(Math.round);
+  assert.deepEqual([...section.matchAll(/holiday-cost"><span class="holiday-nowrap">≈ \$(\d+)/g)].map((m) => Number(m[1])), want);
+  assert.match(section, /\$28\.57 each; 4 and under free/);
+  assert.match(page("2026-12-21"), new RegExp(`If it rains: <a href="#christmas-open">4 indoor places open</a>, from ≈ \\$${want[0]} for 4`));
+  for (const t of b.tips.filter((x) => x.url)) assert.ok(section.includes(`href="${t.url}"`), `${t.label}: its link renders`);
+  assert.match(b.tips[0].text, new RegExp(`≈ \\$${want[0]} for 4`));
+  assert.match(b.tips[1].text, new RegExp(`≈ \\$${want[3]} for 4`));
+  assert.match(b.tips[2].text, new RegExp(`≈ \\$${Math.round(2 * (20.5 + 16.5))} for 4`));
+  assert.equal(city.events.find((ev) => ev.id === "icon-park").cost_low, want[3]);
+  for (const d of ["2026-12-24", "2026-12-25"]) {
+    assert.match(page(d), new RegExp(`Museum of Illusions</a>, noon to 6 p\\.m\\., [^.]*≈ \\$${want[0]}`), d);
+    assert.match(page(d).split('id="holiday-answer"')[1].split("</section>")[0], new RegExp(`indoor places</a>; if it rains, the Museum of Illusions, ≈ \\$${want[0]}`), d);
+  }
+  assert.doesNotMatch(page("2026-12-26"), /christmas-open|Museum of Illusions/);
+  for (const kids of [[0], [0, 12]]) assert.match(validateChristmasOpen({ ...city, christmas_open: { ...b, items: [{ ...b.items[0], kids }] } }).join(), /adult and child prices/);
 });
 
 test("the Christmas Day bullet's label links the two-day list; New York's rain pick is a place in its table and leaves after Dec 25 (Dec 20)", () => {
