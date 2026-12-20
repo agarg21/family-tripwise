@@ -260,8 +260,11 @@ test("Dec 20 sweep: Kwanzaa week drops past days, and the noon countdowns leave 
   const kwanzaa = "dc-anacostia-kwanzaa-2026";
   assert.match(on(kwanzaa, "2026-12-21"), /drumming and dance at 1 p\.m\./);
   assert.doesNotMatch(on(kwanzaa, "2026-12-27"), /Sat: opening/);
-  assert.match(on(kwanzaa, "2026-12-29"), /Tue Dec 29: make a drum/);
-  assert.doesNotMatch(on(kwanzaa, "2026-12-29"), /storytelling, then/);
+  // Each day leads with that day's program; the title stops promising drumming and stories after Dec 28.
+  for (const [day, first, gone] of [["2026-12-28", "Mon Dec 28: storytelling", /short plays/], ["2026-12-29", "Tue Dec 29: make a drum", /storytelling|stories/], ["2026-12-30", "Wed Dec 30: decorate", /make a drum|stories/], ["2026-12-31", "Thu Dec 31: make a harvest", /fruit bowl|drum/], ["2027-01-01", "Fri Jan 1: paint", /basket|drum|bowl|stories/]]) {
+    assert.ok(on(kwanzaa, day).includes(first), day);
+    assert.doesNotMatch(on(kwanzaa, day), gone, day);
+  }
   assert.equal(on(kwanzaa, "2027-01-02"), "");
   for (const id of ["boston-library-noon-countdowns-2026", "orlando-sunset-walk-noon-year-2026"]) {
     assert.match(on(id, "2026-12-31"), /at noon/);
