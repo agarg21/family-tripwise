@@ -1,4 +1,14 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": []
+  "flags": [
+    {
+      "source_id": "nps-fee-free-days",
+      "operator": "National Park Service",
+      "url": "https://www.nps.gov/planyourvisit/fee-free-parks.htm",
+      "check_id": null,
+      "kind": "unreachable",
+      "detected_at": "2026-12-20T18:35:37.170Z",
+      "reason": "HTTP 500"
+    }
+  ]
 }

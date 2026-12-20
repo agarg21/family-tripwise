@@ -606,9 +606,9 @@
       "url": "https://www.nps.gov/planyourvisit/fee-free-parks.htm",
       "source_sig": "5d30391f4649f7f1",
       "status": "error",
-      "reason": "HTTP 504",
+      "reason": "HTTP 500",
       "since": "2026-12-20T06:34:55.392Z",
-      "errors": 2
+      "errors": 3
     }
   }
 }
