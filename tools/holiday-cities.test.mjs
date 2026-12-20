@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { holidayCitiesData, holidayCityPage, holidayCityPath, validateHolidayCity, validateChristmasDinner, validateNewYears, openEvents, priceIsFresh, answerNote } from "./page-generation/holiday-city-page.mjs";
+import { holidayCitiesData, holidayCityPage, holidayCityPath, validateHolidayCity, validateChristmasDinner, validateNewYears, openEvents, stepped, priceIsFresh, answerNote } from "./page-generation/holiday-city-page.mjs";
 import { easternDate } from "./page-generation/sitemap.mjs";
 
 const data = holidayCitiesData();
@@ -95,13 +95,14 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   // New Year's Eve table: Science Center $102 online / $114 at the door, Boxi Park $45 ($15 ahead, $20 at the door).
   // Dec 17: the Christmas Day dinner table (6 places, its own test below) joined.
   // Dec 18: Leu Gardens by day, Snowcat Ridge and Kennedy Space Center (their own test below) joined.
-  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$10,", "$102", "$107", "$11", "$11.25", "$11.99", "$114", "$124", "$126", "$128", "$129", "$136", "$138", "$140", "$15", "$15,", "$150", "$159", "$16", "$164", "$165", "$175", "$176", "$19", "$19,", "$19.99", "$190", "$192", "$20", "$200", "$202", "$204", "$208", "$214", "$22.22", "$22.50", "$230", "$24", "$240", "$252", "$26.99", "$266,", "$269", "$276", "$280", "$286", "$286,", "$288", "$297", "$3", "$30", "$30.99", "$304", "$31.22", "$31.50", "$31.95", "$33", "$33.", "$338", "$35", "$35,", "$36.22", "$36.99", "$360", "$38", "$396", "$40", "$40.95", "$40.95,", "$43.95", "$44", "$45", "$45,", "$46.22", "$46.50", "$47.95", "$49", "$49.99", "$5", "$50", "$51", "$51.95", "$516", "$521", "$55", "$6", "$67", "$67.", "$68.95", "$69", "$69.99", "$7", "$77", "$77,", "$80", "$816", "$846", "$85", "$89.99"]);
+  // Dec 20: the Jan 1 to 3 plan joined ($174 in tickets; Snowcat Ridge from $168 on Friday).
+  assert.deepEqual([...new Set(dec21.match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$10,", "$102", "$107", "$11", "$11.25", "$11.99", "$114", "$124", "$126", "$128", "$129", "$136", "$138", "$140", "$15", "$15,", "$150", "$159", "$16", "$164", "$165", "$168", "$174", "$175", "$176", "$19", "$19,", "$19.99", "$190", "$192", "$20", "$200", "$202", "$204", "$208", "$214", "$22.22", "$22.50", "$230", "$24", "$240", "$252", "$26.99", "$266,", "$269", "$276", "$280", "$286", "$286,", "$288", "$297", "$3", "$30", "$30.99", "$304", "$31.22", "$31.50", "$31.95", "$33", "$33.", "$338", "$35", "$35,", "$36.22", "$36.99", "$360", "$38", "$396", "$40", "$40.95", "$40.95,", "$43.95", "$44", "$45", "$45,", "$46.22", "$46.50", "$47.95", "$49", "$49.99", "$5", "$50", "$51", "$51.95", "$516", "$521", "$55", "$6", "$67", "$67.", "$68.95", "$69", "$69.99", "$7", "$77", "$77,", "$80", "$816", "$846", "$85", "$89.99"]);
   // Wekiva Island: the admission fee has no stated unit, so it stays in Ticket details and the figure says Check live.
   const wek = holidayCityPage("orlando", data, "2026-11-26");
   assert.match(wek, /\$5 admission fee but doesn&#39;t say if it is per person or per car/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-12-22"), /wekiva/);
-  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$10,", "$102", "$107", "$11.25", "$11.99", "$114", "$124", "$128", "$129", "$136", "$140", "$15", "$15,", "$164", "$165", "$19", "$19,", "$19.99", "$192", "$20", "$200", "$204", "$208", "$214", "$22.22", "$24", "$266,", "$276", "$280", "$288", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$35", "$35,", "$36.22", "$360", "$38", "$396", "$40.95", "$40.95,", "$43.95", "$44", "$45", "$45,", "$46.22", "$47.95", "$49", "$49.99", "$5", "$50", "$51", "$51.95", "$516", "$55", "$6", "$67", "$67.", "$69", "$69.99", "$7", "$77", "$77,", "$816", "$846", "$85", "$89.99"]);
-  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10,", "$107", "$11.25", "$124", "$128", "$129", "$136", "$140", "$15", "$15,", "$165", "$19", "$19,", "$19.99", "$22.22", "$24", "$266,", "$276", "$280", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$34.95", "$35", "$35,", "$36.22", "$38", "$396", "$44", "$46.22", "$49", "$50", "$51", "$516", "$55", "$6", "$69", "$69.99"]);
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10", "$10,", "$102", "$107", "$11.25", "$11.99", "$114", "$124", "$128", "$129", "$136", "$140", "$15", "$15,", "$164", "$165", "$168", "$174", "$19", "$19,", "$19.99", "$192", "$20", "$200", "$204", "$208", "$214", "$22.22", "$24", "$266,", "$276", "$280", "$288", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$35", "$35,", "$36.22", "$360", "$38", "$396", "$40.95", "$40.95,", "$43.95", "$44", "$45", "$45,", "$46.22", "$47.95", "$49", "$49.99", "$5", "$50", "$51", "$51.95", "$516", "$55", "$6", "$67", "$67.", "$69", "$69.99", "$7", "$77", "$77,", "$816", "$846", "$85", "$89.99"]);
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$1,188", "$10,", "$102", "$107", "$11.25", "$124", "$128", "$129", "$136", "$140", "$15", "$15,", "$165", "$19", "$19,", "$19.99", "$22.22", "$24", "$266,", "$276", "$280", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$34.95", "$35", "$35,", "$36.22", "$38", "$396", "$44", "$46.22", "$49", "$50", "$51", "$516", "$55", "$6", "$69", "$69.99"]);
   // Jan 4 (SeaWorld's last event day): SeaWorld (tickets Dec 15, Dinner with Santa Dec 13).
   assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-04").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$128", "$19.99", "$280", "$44", "$69.99"]);
   // Jan 5 on: no priced outing is open (the lantern festival is paused while the zoo is shut by flooding).
@@ -2028,7 +2029,7 @@ test("Boston, Dec 26 to 30 (read Dec 18): six new outings add up, the kids-free 
 // The answer box's day-by-day line as plain text.
 const planLine = (slug, day, from = data) => holidayCityPage(slug, from, day).match(/<section id="holiday-answer"[\s\S]*?<\/section>/)[0].match(/<li>(<strong>Day-by-day plan[\s\S]*?)<\/li>/)?.[1].replace(/<[^>]+>/g, "").replaceAll("&nbsp;", " ").replaceAll("\u00a0", " ") ?? "";
 
-const JAN_PLANS = ["new-york-city", "washington-dc", "san-diego"];
+const JAN_PLANS = ["new-york-city", "washington-dc", "san-diego", "orlando", "boston", "chicago"];
 
 test("All 8 cities: one answer-box line links each day plan with its price; every figure is the plan's own that day, and it leaves with the plan (Dec 19)", () => {
   const money = (text) => text.match(/≈ \$[\d,]+(?: to \$[\d,]+)? for 4/)?.[0];
@@ -2093,17 +2094,21 @@ test("All 8 cities, Dec 26 to 30: timed stops per day (Dec 19), wide rows follow
   assert.throws(() => holidayCityPage("san-diego", bad, "2026-12-20"), /until goes on a line with steps/);
 });
 
-test("New York, DC and San Diego, Jan 1 to 3 (Dec 20): the total follows the cards, closed places never sit on Jan 1, each day leaves on time", () => {
+test("Six cities, Jan 1 to 3 (Dec 20): the total follows the cards, closed places never sit on Jan 1, each day leaves on time", () => {
   const plan = (slug, day) => (holidayCityPage(slug, data, day).match(/<h3 id="jan-1-to-3">[^\n]*/)?.[0] ?? "").replaceAll("\u00a0", " ").replaceAll("&nbsp;", " ");
   const text = (slug, day) => plan(slug, day).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
-  const cost = (slug, id) => data.cities[slug].events.find((ev) => ev.id === id).cost_low;
-  const totals = { "new-york-city": [["amnh-origami-tree", "met-christmas-tree"], ["met-christmas-tree"], ["met-christmas-tree"]], "washington-dc": [["zoolights"], ["zoolights"], ["zoolights"]], "san-diego": [["swiss-winter-village", "jungle-bells"], ["swiss-winter-village", "jungle-bells"], ["swiss-winter-village"]] };
   const lead = (slug, day) => plan(slug, day).match(/<p>(.*?)<\/p>/)[1];
+  // A card's price on Jan 2: a later price step counts (Winterlights: kids free, adults $32).
+  const cost = (slug, id) => stepped(data.cities[slug].events.find((ev) => ev.id === id), "2027-01-02").cost_low;
+  const ccm = data.cities.chicago.events.find((ev) => ev.id === "ccm-winter-weeks"); // visitors pay the higher price; the plan names the Illinois saving
+  assert.match(lead("chicago", "2027-01-01"), new RegExp(`or \\$${ccm.cost_high - ccm.cost_low} less with Illinois ID`));
+  const extra = { chicago: [ccm.cost_high - ccm.cost_low, 0, 0] };
+  const totals = { orlando: [["leu-by-day", "crayola-christmas"], ["crayola-christmas"], []], boston: [["greenway-ferris-wheel", "winterlights-bradley"], ["greenway-ferris-wheel", "winterlights-bradley"], []], chicago: [["ccm-winter-weeks", "garfield-winter-show", "zoolights"], ["garfield-winter-show", "zoolights"], ["zoolights"]], "new-york-city": [["amnh-origami-tree", "met-christmas-tree"], ["met-christmas-tree"], ["met-christmas-tree"]], "washington-dc": [["zoolights"], ["zoolights"], ["zoolights"]], "san-diego": [["swiss-winter-village", "jungle-bells"], ["swiss-winter-village", "jungle-bells"], ["swiss-winter-village"]] };
   for (const slug of JAN_PLANS) {
     ["2027-01-01", "2027-01-02", "2027-01-03"].forEach((day, i) => {
-      const sum = totals[slug][i].reduce((n, id) => n + cost(slug, id), 0);
-      assert.match(lead(slug, day), new RegExp(`≈ \\$${sum}\\b`), `${slug} ${day}`);
-      assert.match(planLine(slug, day), new RegExp(`^Day-by-day plan: Jan 1 to 3, ≈ \\$${sum}\\b`), `${slug} ${day}`);
+      const sum = totals[slug][i].reduce((n, id) => n + cost(slug, id), extra[slug]?.[i] ?? 0);
+      assert.match(lead(slug, day), sum ? new RegExp(`≈ \\$${sum}\\b`) : /^A free last day\. (?!.*\$)/, `${slug} ${day}`);
+      assert.match(planLine(slug, day), sum ? new RegExp(`^Day-by-day plan: Jan 1 to 3, (?:from )?≈ \\$${sum}\\b`) : /^Day-by-day plan: Jan 1 to 3, free today\. /, `${slug} ${day}`);
       const left = [...plan(slug, day).matchAll(/holiday-plan-label">(Fri|Sat|Sun), Jan (\d)/g)].map((m) => Number(m[2]));
       assert.deepEqual(left, [1, 2, 3].slice(i), `${slug} ${day}`);
       assert.doesNotMatch(text(slug, day), /check live|undefined|\{/, `${slug} ${day}`);
@@ -2117,6 +2122,12 @@ test("New York, DC and San Diego, Jan 1 to 3 (Dec 20): the total follows the car
   }
   for (const id of ["met-christmas-tree", "mcny-gingerbread", "grand-central-train-show"]) assert.match(JSON.stringify(data.cities["new-york-city"].events.find((ev) => ev.id === id).dates).replaceAll("\u00a0", " "), /Jan 1\b|New Year's Day/, id);
   assert.match(text("new-york-city", "2026-12-20"), /Closed New Year(?:'|&#39;)s Day the Met|Closed New Year(?:'|&#39;)s Day The Met/);
+  // Read for this plan: Boston's closed museums, Chicago's 21+ night, and the upper end of Chicago's range.
+  assert.match(text("boston", "2026-12-20"), /Closed New Year(?:'|&#39;)s Day The Museum of Fine Arts , the Gardner Museum/);
+  assert.match(text("chicago", "2026-12-20"), /Art Institute is closed, and Lightscape is for ages 21 and up/);
+  const zoo = data.cities.chicago.events.find((ev) => ev.id === "zoolights");
+  assert.match(lead("chicago", "2027-01-01"), new RegExp(`to \\$${ccm.cost_high + cost("chicago", "garfield-winter-show") + zoo.cost_high} for 4`));
+  assert.match(lead("chicago", "2027-01-02"), new RegExp(`to \\$${cost("chicago", "garfield-winter-show") + zoo.cost_high} for 4`));
 });
 
 test("DC, Dec 26 to 30 (read Dec 18): one line per day, seven new outings add up, plan links hold, each leaves on time", () => {

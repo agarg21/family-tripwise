@@ -2884,6 +2884,148 @@
           ]
         },
         {
+          "label": "Jan 1 to 3",
+          "ids": [],
+          "why": [
+            {
+              "text": "New Year's Day to Sunday, {cost:leu-by-day+crayola-christmas} in tickets. Sunday is free. Our estimate for 2 adults and kids 4 and 8. Tax, food, parking and rides are extra.",
+              "until": "2027-01-01"
+            },
+            {
+              "text": "the weekend, {cost:crayola-christmas} in tickets, all for Saturday. Sunday is free. Our estimate for 2 adults and kids 4 and 8. Tax, food, parking and rides are extra.",
+              "from": "2027-01-02",
+              "until": "2027-01-02"
+            },
+            {
+              "text": "a free last day. Food, parking and rides are extra.",
+              "from": "2027-01-03",
+              "until": "2027-01-03"
+            }
+          ],
+          "until": "2027-01-03",
+          "lines": [
+            {
+              "label": "Fri, Jan 1",
+              "until": "2027-01-01",
+              "steps": [
+                {
+                  "at": "About 1 p.m.",
+                  "text": "{link:leu-by-day|a yeti hunt at Leu Gardens}, {cost:leu-by-day}: find 8 hidden yetis outdoors. Last entry is 3 p.m., and it closes at 4."
+                },
+                {
+                  "at": "5:45 p.m.",
+                  "text": "{link:eola-tree-show|the tree light show} at Lake Eola downtown, free. It repeats hourly to 9:45."
+                }
+              ]
+            },
+            {
+              "label": "Sat, Jan 2",
+              "until": "2027-01-02",
+              "steps": [
+                {
+                  "at": "10 a.m.",
+                  "text": "{link:crayola-christmas|Christmas crafts at Crayola}, indoors at the Florida Mall, {cost:crayola-christmas} plus tax. Book online ahead to save $3 each."
+                },
+                {
+                  "at": "After dark",
+                  "text": "{link:disney-springs|Christmas trees at Disney Springs}, free, with free parking. Pick up a map at The LEGO Store. They end Sunday, per a local and a Disney news site."
+                }
+              ]
+            },
+            {
+              "label": "Sun, Jan 3",
+              "until": "2027-01-03",
+              "steps": [
+                {
+                  "at": "Any time",
+                  "text": "the last day of {link:winter-garden-holidays|Winter Garden's Main Street stroll}, free: decorated trees, photo stops and overhead lights. The light show there ended Dec 27."
+                }
+              ]
+            },
+            {
+              "label": "Open New Year's Day",
+              "text": [
+                {
+                  "text": "Crayola, 10 a.m. to 6 p.m., and {url:https://www.osc.org/visit/|the Orlando Science Center}, 10 a.m. to 5 p.m., ≈ $102 for 4 online. Both are indoors.",
+                  "until": "2027-01-01"
+                }
+              ]
+            },
+            {
+              "label": "If it rains",
+              "text": [
+                {
+                  "text": "Friday, swap the gardens for Crayola or the Science Center. Saturday's crafts are indoors already.",
+                  "until": "2027-01-01"
+                },
+                {
+                  "text": "keep the crafts and skip the trees. {url:https://www.osc.org/visit/|The Orlando Science Center} is open Sunday too, 10 a.m. to 5 p.m., ≈ $102 for 4 online.",
+                  "from": "2027-01-02",
+                  "until": "2027-01-02"
+                },
+                {
+                  "text": "{url:https://www.osc.org/visit/|the Orlando Science Center}, 10 a.m. to 5 p.m., ≈ $102 for 4 online.",
+                  "from": "2027-01-03",
+                  "until": "2027-01-03"
+                }
+              ]
+            },
+            {
+              "label": "Swap in snow tubing",
+              "text": [
+                {
+                  "text": "{link:snowcat-ridge|Snowcat Ridge}, about 90 minutes away. The 9 a.m. start is from ≈ $168 for 4 Friday, from ≈ $164 for 4 Saturday or from ≈ $140 for 4 Sunday, plus $19 parking. Under 42 inches: group tube only.",
+                  "until": "2027-01-01"
+                },
+                {
+                  "text": "{link:snowcat-ridge|Snowcat Ridge}, about 90 minutes away. The 9 a.m. start is from ≈ $164 for 4 today or from ≈ $140 for 4 Sunday, plus $19 parking. Under 42 inches: group tube only.",
+                  "from": "2027-01-02",
+                  "until": "2027-01-02"
+                },
+                {
+                  "text": "{link:snowcat-ridge|Snowcat Ridge}, about 90 minutes away. The 9 a.m. start was from ≈ $140 for 4 today, plus $19 parking. Under 42 inches: group tube only.",
+                  "from": "2027-01-03",
+                  "until": "2027-01-03"
+                }
+              ]
+            },
+            {
+              "label": "Want a theme park?",
+              "text": [
+                {
+                  "text": "{link:legoland-bricktacular|LEGOLAND} in Winter Haven, {cost:legoland-bricktacular} online; we saw that sale price listed to Sunday. Check its hours and the drive. Parking and any tax are extra.",
+                  "until": "2027-01-03"
+                }
+              ]
+            },
+            {
+              "label": "Getting there",
+              "text": [
+                {
+                  "text": "Plan on a car or rides. These stops are spread across Orlando and nearby towns.",
+                  "until": "2027-01-03"
+                }
+              ]
+            }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:leu-by-day+crayola-christmas} in tickets plus any tax",
+              "until": "2027-01-01"
+            },
+            {
+              "text": "{cost:crayola-christmas} in tickets plus tax",
+              "from": "2027-01-02",
+              "until": "2027-01-02"
+            },
+            {
+              "text": "free today",
+              "from": "2027-01-03",
+              "until": "2027-01-03"
+            }
+          ]
+        },
+        {
           "label": "Before Thanksgiving, Nov 14 to 22",
           "ids": [
             "festival-of-trees"
@@ -15387,6 +15529,150 @@
           ]
         },
         {
+          "label": "Jan 1 to 3",
+          "ids": [],
+          "why": [
+            {
+              "text": "New Year's Day to Sunday, from ≈ $153 to $173 for 4 in tickets, or $16 less with Illinois ID. Our estimate for 2 adults and kids 4 and 8. Food, parking and transit are extra.",
+              "until": "2027-01-01"
+            },
+            {
+              "text": "the weekend, from ≈ $53 to $73 for 4 in tickets. Our estimate for 2 adults and kids 4 and 8. Food, parking and transit are extra.",
+              "from": "2027-01-02",
+              "until": "2027-01-02"
+            },
+            {
+              "text": "today, {cost:zoolights} in tickets, all for tonight's lights. Our estimate for 2 adults and kids 4 and 8. Food, parking and transit are extra.",
+              "from": "2027-01-03",
+              "until": "2027-01-03"
+            }
+          ],
+          "until": "2027-01-03",
+          "lines": [
+            {
+              "label": "Fri, Jan 1",
+              "until": "2027-01-01",
+              "steps": [
+                {
+                  "at": "Noon",
+                  "text": "{link:ccm-winter-weeks|the Children's Museum} at Navy Pier, noon to 5 p.m.: ≈ $100 for 4, or ≈ $84 for 4 with Illinois ID. Buy ahead."
+                },
+                {
+                  "at": "1:15 p.m.",
+                  "text": "its dance party, included. The Pier itself is open to 8 p.m."
+                }
+              ]
+            },
+            {
+              "label": "Sat, Jan 2",
+              "until": "2027-01-02",
+              "steps": [
+                {
+                  "at": "10:30 a.m.",
+                  "text": "{link:garfield-winter-show|the indoor flower show at Garfield Park}, {cost:garfield-winter-show}; Chicago residents free. Book ahead."
+                },
+                {
+                  "at": "11 a.m. to 2 p.m.",
+                  "text": "drop-in nature play there, on the same ticket. It's the last day for it."
+                },
+                {
+                  "at": "After dark",
+                  "text": "{link:chicago-christmas-tree|the city's Christmas tree} in Millennium Park, free. No light hours are posted."
+                }
+              ]
+            },
+            {
+              "label": "Sun, Jan 3",
+              "until": "2027-01-03",
+              "steps": [
+                {
+                  "at": "About 1 p.m.",
+                  "text": "{link:lincoln-park-zoo-day|Lincoln Park Zoo}, free. Its indoor animal buildings close at 3 p.m. and the gates at 3:30. Parking is $35 to $45 a day."
+                },
+                {
+                  "at": "4:30 p.m.",
+                  "text": "warm up nearby, then the last night of {link:zoolights|ZooLights} at the same zoo, {cost:zoolights} bought ahead."
+                }
+              ]
+            },
+            {
+              "label": "Also open New Year's Day",
+              "text": [
+                {
+                  "text": "{link:skydeck-holidays|Skydeck}, 9 a.m. to 10 p.m., {cost:skydeck-holidays}. {link:griffin-msi|The Griffin science museum}, 11 a.m. to 5:30 p.m.; check its price. Lincoln Park Zoo and ZooLights run that day too.",
+                  "until": "2027-01-01"
+                }
+              ]
+            },
+            {
+              "label": "Skip New Year's Day",
+              "text": [
+                {
+                  "text": "{url:https://www.artic.edu/visit|the Art Institute} is closed, and {link:chicago-lightscape|Lightscape} is for ages 21 and up that night.",
+                  "until": "2027-01-01"
+                }
+              ]
+            },
+            {
+              "label": "Rather skate Saturday?",
+              "text": [
+                {
+                  "text": "{link:mccormick-rink|Millennium Park's outdoor rink}, 11 a.m.: ≈ $89 for 4 with rental skates, or free with your own. Reserve online. Rental skates start at youth size 8.",
+                  "until": "2027-01-02"
+                }
+              ]
+            },
+            {
+              "label": "Learn to skate for free",
+              "text": [
+                {
+                  "text": "{link:mccormick-rink|beginner lessons at Millennium Park}, skates included, 9 to 10 a.m. Saturday and Sunday, per the Sun-Times. Register first.",
+                  "until": "2027-01-02"
+                },
+                {
+                  "text": "{link:mccormick-rink|beginner lessons at Millennium Park}, skates included, 9 to 10 a.m. today, per the Sun-Times. Register first.",
+                  "from": "2027-01-03",
+                  "until": "2027-01-03"
+                }
+              ]
+            },
+            {
+              "label": "Too cold on Sunday?",
+              "text": [
+                {
+                  "text": "{link:garfield-winter-show|the flower show} is open Sunday too, with last entry at 4:15 p.m. Or {link:winter-wonderfest|indoor skating at Navy Pier}, ≈ $128 for 4 on the day or ≈ $108 for 4 booked 48 hours ahead.",
+                  "until": "2027-01-03"
+                }
+              ]
+            },
+            {
+              "label": "Getting there",
+              "text": [
+                {
+                  "text": "Garfield Park has its own Green Line stop, Conservatory, and parking at no charge.",
+                  "until": "2027-01-02"
+                }
+              ]
+            }
+          ],
+          "bullet": [
+            {
+              "text": "from ≈ $153 to $173 for 4 in tickets",
+              "until": "2027-01-01"
+            },
+            {
+              "text": "from ≈ $53 to $73 for 4 in tickets",
+              "from": "2027-01-02",
+              "until": "2027-01-02"
+            },
+            {
+              "text": "{cost:zoolights} in tickets",
+              "from": "2027-01-03",
+              "until": "2027-01-03"
+            }
+          ]
+        },
+        {
           "label": "Kids under 6",
           "ids": [
             "zoolights"
@@ -18263,6 +18549,146 @@
               "text": "free, or ≈ $50 for 4 with tonight's lit garden walk",
               "from": "2026-12-30",
               "until": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "label": "Jan 1 to 3",
+          "ids": [],
+          "why": [
+            {
+              "text": "New Year's Day to Sunday, {cost:greenway-ferris-wheel+winterlights-bradley@2027-01-02} in tickets, all for Saturday. Friday and Sunday are free. Our estimate for 2 adults and kids 4 and 8. Food, parking, rides and skate rental are extra.",
+              "until": "2027-01-01"
+            },
+            {
+              "text": "the weekend, {cost:greenway-ferris-wheel+winterlights-bradley@2027-01-02} in tickets, all for Saturday. Sunday is free. Our estimate for 2 adults and kids 4 and 8. Food, parking, rides and skate rental are extra.",
+              "from": "2027-01-02",
+              "until": "2027-01-02"
+            },
+            {
+              "text": "a free last day. Food, parking and skate rental are extra.",
+              "from": "2027-01-03",
+              "until": "2027-01-03"
+            }
+          ],
+          "until": "2027-01-03",
+          "lines": [
+            {
+              "label": "Fri, Jan 1",
+              "until": "2027-01-01",
+              "steps": [
+                {
+                  "at": "About 2 p.m.",
+                  "text": "the last day of {link:enchanted-village|the Enchanted Village} in Avon, free and indoors, noon to 5 p.m. Skating and shows there cost extra."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "{link:la-salette|the La Salette lights} in Attleboro, free, to 9 p.m., with a carousel and hayride on Fridays; their prices aren't posted. Cars can back up, so go early."
+                },
+                {
+                  "at": "No car?",
+                  "text": "{link:frog-pond|skating on Boston Common}, open to 10 p.m.: ≈ $70 to $84 for 4 with rental skates, per three guides."
+                }
+              ]
+            },
+            {
+              "label": "Sat, Jan 2",
+              "until": "2027-01-02",
+              "steps": [
+                {
+                  "at": "Noon",
+                  "text": "{link:greenway-ferris-wheel|the Greenway Ferris wheel} downtown, {cost:greenway-ferris-wheel}. Buy tickets at the carousel booth."
+                },
+                {
+                  "at": "4:30 p.m.",
+                  "text": "the last night of {link:winterlights-bradley|Winterlights} in Canton, a lit garden walk: {cost:winterlights-bradley@2027-01-02}, because kids 15 and under go free."
+                },
+                {
+                  "at": "Book ahead",
+                  "text": "buy timed tickets online and check the start time; none are sold at the gate. No strollers: there are stairs. Wear boots."
+                }
+              ]
+            },
+            {
+              "label": "Sun, Jan 3",
+              "until": "2027-01-03",
+              "steps": [
+                {
+                  "at": "10 a.m.",
+                  "text": "{link:quincy-rink|outdoor skating in Quincy}, free, to 6 p.m. Skate rental is extra. Rain or warm weather can close it, so check QuincyRec.com."
+                },
+                {
+                  "at": "One more night out?",
+                  "text": "the last {link:zoolights|ZooLights} at Stone Zoo, from 4 p.m.: ≈ $80 for 4, per WBUR, not in our total."
+                }
+              ]
+            },
+            {
+              "label": "Closed New Year's Day",
+              "text": [
+                {
+                  "text": "{url:https://www.mfa.org/visit|the Museum of Fine Arts}, {url:https://www.gardnermuseum.org/visit/hours|the Gardner Museum}, and the {url:https://ussconstitutionmuseum.org/hours-admission/|USS Constitution and its museum}.",
+                  "until": "2027-01-01"
+                }
+              ]
+            },
+            {
+              "label": "Open New Year's Day",
+              "text": [
+                {
+                  "text": "{link:aquarium-break|the New England Aquarium}, 9 a.m. to 6 p.m. Book a timed ticket ahead; we couldn't read its price.",
+                  "until": "2027-01-01"
+                }
+              ]
+            },
+            {
+              "label": "If it rains",
+              "text": [
+                {
+                  "text": "Friday's village is indoors, and Winterlights runs in the rain. On Sunday try {link:disney-on-ice|Disney On Ice}, noon or 4 p.m. Check the price live.",
+                  "until": "2027-01-01"
+                },
+                {
+                  "text": "Winterlights runs in the rain. On Sunday try {link:aquarium-break|the Aquarium}, to 6 p.m., or {link:disney-on-ice|Disney On Ice}, noon or 4 p.m. Check both prices live.",
+                  "from": "2027-01-02",
+                  "until": "2027-01-02"
+                },
+                {
+                  "text": "{link:aquarium-break|the Aquarium}, to 6 p.m., or the last day of {link:disney-on-ice|Disney On Ice}, noon or 4 p.m. Check both prices live.",
+                  "from": "2027-01-03",
+                  "until": "2027-01-03"
+                }
+              ]
+            },
+            {
+              "label": "Getting there",
+              "text": [
+                {
+                  "text": "Avon, Attleboro, Canton and Quincy are south of the city. We haven't checked transit there, so plan on a car or look it up first.",
+                  "until": "2027-01-01"
+                },
+                {
+                  "text": "Canton and Quincy are south of the city. We haven't checked transit there, so plan on a car or look it up first.",
+                  "from": "2027-01-02",
+                  "until": "2027-01-02"
+                },
+                {
+                  "text": "Quincy is south of the city, and Stone Zoo is north. We haven't checked transit there, so plan on a car or look it up first.",
+                  "from": "2027-01-03",
+                  "until": "2027-01-03"
+                }
+              ]
+            }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:greenway-ferris-wheel+winterlights-bradley@2027-01-02} in tickets, all for Saturday",
+              "until": "2027-01-02"
+            },
+            {
+              "text": "free today",
+              "from": "2027-01-03",
+              "until": "2027-01-03"
             }
           ]
         },
