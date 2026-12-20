@@ -67,7 +67,7 @@ test("a price past the age limit is replaced by check live, never shown as curre
   assert.match(bgwCard("2026-12-16"), /sale end not posted/);
   assert.match(bgwCard("2026-12-16"), /≈ \$134 for our family of 4/); // Santa's Fireside Feast: 2 x $45 + 2 x $22, read Dec 13
   assert.doesNotMatch(bgwCard("2026-12-26"), /\$69\.99|≈ \$280|\$33\.99/);
-  assert.match(bgwCard("2026-12-26"), /read on Dec 15 had no posted end date, so check it again/); // Dec 25 is our own cutoff, not a park date
+  assert.match(bgwCard("2026-12-26"), /read a sale price on Dec 15 but saw no end date, so check it again/); // Dec 25 is our own cutoff, not a park date
   assert.doesNotMatch(bgwCard("2026-12-26"), /showed only to/);
   const legolandFl = data.parks.find((p) => p.id === "legoland-florida"); // $69 offer read Dec 7, ends Jan 3
   assert.equal(priceIsFresh(legolandFl, "2027-01-03"), true);
@@ -223,6 +223,7 @@ test("every park has Dec 26 to 30 hours and a ticket button to its own site (12-
   const html = holidayParksPage(data, "2026-12-19");
   assert.equal([...html.matchAll(/class="holiday-ticket"><a class="button secondary" href="https:/g)].length, 14);
   assert.match(card("walt-disney-world", "2026-12-19"), /class="button secondary" href="https:\/\/disneyworld\.disney\.go\.com\//);
+  assert.match(card("seaworld-san-antonio", "2026-12-24"), /Dec 24 and 25: open, 1 to 9 p\.m\., per a tracker\./);
   const bad = structuredClone(data);
   bad.parks.find((p) => p.id === "walt-disney-world").ticket_url = "https://ropedropplanner.com/wdw/ticket-prices";
   assert.match(validateHolidayParks(bad).join(), /walt-disney-world: ticket_url must be the park's own/);
