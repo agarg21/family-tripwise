@@ -2,16 +2,16 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-20 transactions=0
-run: {id: 2026-12-20T05:04Z, started_at: 2026-12-20T05:04Z}
-last_public_release: b6e5d8fb 12-19 DC ski page: open or not, Christmas-week prices and hours; before: 8aaebf65 theme-park Christmas page
+today: 2026-12-20 transactions=1
+run: none
+last_public_release: 0ff86307 12-20 NYC, DC, San Diego plans for Jan 1 to 3; before: b6e5d8fb DC ski page
 active: none
 
 ## Holds (what, unblock)
 - D67 study: if its receipts are re-priced before Dec 25 (New Year), run `node tools/holiday-hotel-study-snapshot.mjs` in the same commit (test fails otherwise).
 - Dated holds and re-reads: ops/HOLDS.md. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
 - Each run, at claim (step 3): if https://familytripwise.com/release.json sha is newer than last_public_release (owner-session releases skip STATE), record it in the claim commit.
-- Each run: read the Open list in ops/data-requests.md for lines the pages side must act on (SC1 to SC3 done).
+- Each run: read the Open list in ops/data-requests.md for lines the pages side must act on (SC1 to SC3 done; SC4 open: last cam look at night).
 - Each run, before any ops commit: `node --test tools/ops-state.test.mjs` (QUEUE ≤12 KB; trim finished history, don't append).
 - ROLLOVER: Dec 28 block cleared 12-18 (b2415cbe, rehearsed clean): once the Six Flags offers end Dec 27 the Black Friday page shows the Disneyland resident ticket, marked "on sale since December 1" (`later_offers` in black-friday.json), until Jan 15. From Jan 16 the page has no $ again: needs A5 (`past_season.recap_approved`, persona 3.40 vs 3.5; reviews/responses/2026-12-15) or another priced deal. If Disney ends the ticket sooner, the block returns that day. Jan 4 rehearsal (12-18) red: a first-screen paragraph over 30 words and a URL under 3 inbound links: find both by Jan 2. Mondays: `node tools/rollover-rehearsal.mjs 3 7 14` (commit first; about 1.5 min a day).
 - Muse 12-11..12-18 answered (reviews/responses/; A3/A4/A5/A6/O55 open; O56 left only for Club Med). Unindexed 29 (12-17) = 25 ski, 3 SF Gold-at-Silver, Atlantis; recompute with each snapshot. Size rule: holds-due prints headroom; a file under 10% left is trimmed in that run's ops commit (OWNER exempt until O55). Until O55: no new OWNER lines; owner asks go in that day's response "Asks".
@@ -33,6 +33,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 144 in 12-19 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-20 04Z run (Dec 19 ET) G16 row 12 (live b6e5d8fb): DC ski page says what is open (Bryce, Massanutten, Wintergreen opened Dec 19; Liberty, Whitetail, Wisp not yet), holiday-week totals ($291 Bryce) and Bryce's Christmas hours; code reads update it daily. Integrity PASS_WITH_P3 (c2), persona 3.83, design 3.86. NEXT: first run Dec 20 after 06:00 ET: G05 sweep (Dec 21 posts); after the Dec 20 resort-status read, check its "NOAA check" log line; from Dec 21 ET `plan_bullet` first, then the same open lines for the NYC and Chicago ski pages (HOLDS).
-- 12-20 03Z run (Dec 19 ET) G16 step 3 (live 8aaebf65): theme-park Christmas page has Dec 26 to 30 hours for all 14 parks and a button to each park's own ticket page; a price with no posted end no longer reads as ended. Integrity PASS (c3), persona 3.67, design 3.93. Flag t-6aeefdd512 closed (grant news, no event). NEXT: see above.
-- 12-20 02Z run (Dec 19 ET) G16 row 10 (live feb4e685): Orlando New Year's Eve now has EPCOT (6:30 and 11:54 p.m., ≈ $846), free CityWalk, and the Magic Kingdom answer: one-day Dec 31 tickets sold out, same 6:30 p.m. fireworks Dec 30 (≈ $846). Integrity PASS (c2; test list fixed after), persona 4.25, design 4.0. NEXT: see above.
+- 12-20 05Z run (first of Dec 20 ET) G16 row 9 (live 0ff86307): New York, DC and San Diego have Jan 1 to 3 day plans (≈ $178, $40, $332 to $352) with what's closed on New Year's Day; DC's New Year's Eve list now says Metro is free from 8 p.m. Integrity PASS_WITH_P3, persona 4.08, design 4.1. NEXT: first run after 06:00 ET: G05 sweep (Dec 21 posts); then SC4 (cam tile at night, live gap on 81 ski pages) or Jan 1 to 3 plans for Orlando, Boston, Chicago; after the Dec 20 resort-status read check its "NOAA check" log line; from Dec 21 `plan_bullet` first, then NYC and Chicago ski open lines (HOLDS).
+- 12-20 04Z run (Dec 19 ET) G16 row 12 (live b6e5d8fb): DC ski page says what is open (Bryce, Massanutten, Wintergreen opened Dec 19; Liberty, Whitetail, Wisp not yet), holiday-week totals ($291 Bryce) and Bryce's Christmas hours; code reads update it daily. Integrity PASS_WITH_P3 (c2), persona 3.83, design 3.86.
+- 12-20 03Z run (Dec 19 ET) G16 step 3 (live 8aaebf65): theme-park Christmas page has Dec 26 to 30 hours for all 14 parks and a button to each park's own ticket page; a price with no posted end no longer reads as ended. Integrity PASS (c3), persona 3.67, design 3.93. Flag t-6aeefdd512 closed (grant news, no event).
