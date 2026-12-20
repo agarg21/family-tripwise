@@ -217,7 +217,8 @@
           ],
           "bullet": [
             {
-              "row": "zoo", "text": "{cost:jungle-bells} in tickets",
+              "row": "zoo",
+              "text": "{cost:jungle-bells} in tickets",
               "until": "2026-12-24"
             }
           ]
@@ -266,7 +267,8 @@
           ],
           "bullet": [
             {
-              "row": "zoo", "text": "{cost:jungle-bells} in tickets",
+              "row": "zoo",
+              "text": "{cost:jungle-bells} in tickets",
               "until": "2026-12-25"
             }
           ]
@@ -374,7 +376,8 @@
           ],
           "bullet": [
             {
-              "row": "zoo and market, 3 days free", "text": "{cost:swiss-winter-village+jungle-bells@2026-12-26} in tickets, three days free",
+              "row": "zoo and market, 3 days free",
+              "text": "{cost:swiss-winter-village+jungle-bells@2026-12-26} in tickets, three days free",
               "until": "2026-12-26"
             },
             {
@@ -502,11 +505,13 @@
           ],
           "bullet": [
             {
-              "row": "zoo and market", "text": "{cost:swiss-winter-village+jungle-bells} in tickets",
+              "row": "zoo and market",
+              "text": "{cost:swiss-winter-village+jungle-bells} in tickets",
               "until": "2027-01-02"
             },
             {
-              "row": "a market", "text": "{cost:swiss-winter-village} in tickets",
+              "row": "a market",
+              "text": "{cost:swiss-winter-village} in tickets",
               "from": "2027-01-03",
               "until": "2027-01-03"
             }
@@ -2906,7 +2911,8 @@
           ],
           "bullet": [
             {
-              "row": "Crayola and Gatorland (call first), or go free", "text": "{cost:crayola-christmas+gatorland-ho-down} in tickets plus tax, or free",
+              "row": "Crayola and Gatorland (call first), or go free",
+              "text": "{cost:crayola-christmas+gatorland-ho-down} in tickets plus tax, or free",
               "until": "2026-12-24"
             }
           ]
@@ -2955,7 +2961,8 @@
           ],
           "bullet": [
             {
-              "row": "Gatorland (call first)", "text": "{cost:gatorland-ho-down} in tickets plus tax",
+              "row": "Gatorland (call first)",
+              "text": "{cost:gatorland-ho-down} in tickets plus tax",
               "until": "2026-12-25"
             }
           ]
@@ -3079,11 +3086,13 @@
           ],
           "bullet": [
             {
-              "row": "gardens and Kennedy Space Center, 3 days free", "text": "{cost:leu-by-day+kennedy-drone-show} in tickets plus any tax, three days free",
+              "row": "gardens and Kennedy Space Center, 3 days free",
+              "text": "{cost:leu-by-day+kennedy-drone-show} in tickets plus any tax, three days free",
               "until": "2026-12-26"
             },
             {
-              "row": "Kennedy Space Center on Monday", "text": "{cost:kennedy-drone-show} in tickets plus any tax, all for Monday's Kennedy Space Center",
+              "row": "Kennedy Space Center on Monday",
+              "text": "{cost:kennedy-drone-show} in tickets plus any tax, all for Monday's Kennedy Space Center",
               "from": "2026-12-27",
               "until": "2026-12-28"
             },
@@ -3221,11 +3230,13 @@
           ],
           "bullet": [
             {
-              "row": "gardens and Crayola, Sunday free", "text": "{cost:leu-by-day+crayola-christmas} in tickets plus any tax",
+              "row": "gardens and Crayola, Sunday free",
+              "text": "{cost:leu-by-day+crayola-christmas} in tickets plus any tax",
               "until": "2027-01-01"
             },
             {
-              "row": "Crayola", "text": "{cost:crayola-christmas} in tickets plus tax",
+              "row": "Crayola",
+              "text": "{cost:crayola-christmas} in tickets plus tax",
               "from": "2027-01-02",
               "until": "2027-01-02"
             },
@@ -6181,7 +6192,9 @@
         ]
       },
       "christmas_dinner": {
-        "row": { "pick": "Rosen Plaza" },
+        "row": {
+          "pick": "Rosen Plaza"
+        },
         "until": "2026-12-25",
         "read": "2026-12-17",
         "items": [
@@ -9672,7 +9685,8 @@
           ],
           "bullet": [
             {
-              "row": "ice skating", "text": "{cost:washington-harbour-rink} in tickets",
+              "row": "ice skating",
+              "text": "{cost:washington-harbour-rink} in tickets",
               "until": "2026-12-24"
             }
           ]
@@ -9713,7 +9727,8 @@
           ],
           "bullet": [
             {
-              "row": "ice skating", "text": "{cost:washington-harbour-rink} in tickets",
+              "row": "ice skating",
+              "text": "{cost:washington-harbour-rink} in tickets",
               "until": "2026-12-25"
             }
           ]
@@ -9839,11 +9854,13 @@
           ],
           "bullet": [
             {
-              "row": "2 light shows", "text": "≈ $82 for 4 in tickets",
+              "row": "2 light shows",
+              "text": "≈ $82 for 4 in tickets",
               "until": "2026-12-28"
             },
             {
-              "row": "ZooLights", "text": "≈ $40 for 4 in tickets",
+              "row": "ZooLights",
+              "text": "≈ $40 for 4 in tickets",
               "from": "2026-12-29",
               "until": "2026-12-30"
             }
@@ -9965,7 +9982,8 @@
           ],
           "bullet": [
             {
-              "row": "ZooLights", "text": "{cost:zoolights} in tickets",
+              "row": "ZooLights",
+              "text": "{cost:zoolights} in tickets",
               "until": "2027-01-03"
             }
           ]
@@ -12780,7 +12798,8 @@
           ],
           "bullet": [
             {
-              "row": "a carousel", "text": "{cost:herald-christmas-carousel} in tickets",
+              "row": "a carousel",
+              "text": "{cost:herald-christmas-carousel} in tickets",
               "until": "2026-12-24"
             }
           ]
@@ -12825,7 +12844,8 @@
           ],
           "bullet": [
             {
-              "row": "a carousel", "text": "{cost:herald-christmas-carousel} in tickets",
+              "row": "a carousel",
+              "text": "{cost:herald-christmas-carousel} in tickets",
               "until": "2026-12-25"
             }
           ]
@@ -12978,11 +12998,13 @@
           ],
           "bullet": [
             {
-              "row": "2 museums", "text": "{cost:bcm-kwanzaa+amnh-origami-tree@2026-12-26} in tickets",
+              "row": "2 museums",
+              "text": "{cost:bcm-kwanzaa+amnh-origami-tree@2026-12-26} in tickets",
               "until": "2026-12-26"
             },
             {
-              "row": "a museum", "text": "{cost:amnh-origami-tree} in tickets",
+              "row": "a museum",
+              "text": "{cost:amnh-origami-tree} in tickets",
               "from": "2026-12-27",
               "until": "2026-12-28"
             },
@@ -13095,11 +13117,13 @@
           ],
           "bullet": [
             {
-              "row": "2 museums", "text": "{cost:amnh-origami-tree+met-christmas-tree} in tickets",
+              "row": "2 museums",
+              "text": "{cost:amnh-origami-tree+met-christmas-tree} in tickets",
               "until": "2027-01-01"
             },
             {
-              "row": "the Met", "text": "{cost:met-christmas-tree} in tickets",
+              "row": "the Met",
+              "text": "{cost:met-christmas-tree} in tickets",
               "from": "2027-01-02",
               "until": "2027-01-03"
             }
@@ -16019,6 +16043,16 @@
       "dates_note": [
         {
           "text": "Estimated ticket totals for 4, booked ahead, skate rental included; food, transport extra.",
+          "until": "2026-12-22"
+        },
+        {
+          "text": "Estimated ticket totals for 4, booked ahead unless noted, skate rental included; food, transport extra.",
+          "from": "2026-12-23",
+          "until": "2026-12-23"
+        },
+        {
+          "text": "Estimated ticket totals for 4, booked ahead, skate rental included; food, transport extra.",
+          "from": "2026-12-24",
           "until": "2026-12-28"
         },
         {
@@ -16072,6 +16106,179 @@
           ],
           "why": "Free parade from 7:45 a.m. (the organizer's site says 8 to 11). Also free: Morton Arboretum grounds in Lisle (a drive west; last entry 3 p.m.) and Lincoln Park Zoo (no Thanksgiving hours posted). Closed: ZooLights, Holiday Magic, Lightscape.",
           "until": "2026-11-26"
+        },
+        {
+          "label": "Dec 21 to 23",
+          "ids": [],
+          "why": [
+            {
+              "text": "three days, from ≈ $126 to $162 for 4 in tickets and skate rental: skating on Tuesday, then flowers and zoo lights on Wednesday. Monday is free. Our estimate for 2 adults and kids 4 and 8. Food, parking and fares are extra. Checked Dec 14 to 19.",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "two days, from ≈ $126 to $162 for 4 in tickets and skate rental: skating today, then flowers and zoo lights on Wednesday. Our estimate for 2 adults and kids 4 and 8. Food, parking and fares are extra. Checked Dec 14 to 19.",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "today, from ≈ $105 for 4 in tickets: the flower show, then zoo lights at the on-the-day price. If you bought zoo lights ahead, from ≈ $53 to $73 for 4. Our estimate for 2 adults and kids 4 and 8. Food, parking and fares are extra. Checked Dec 14 to 19.",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            }
+          ],
+          "more": [
+            {
+              "text": "Staying to Dec 25? With our Dec 24 and 25 plan, all five days run from ≈ $338 to $374 for 4 in tickets and skate rental.",
+              "until": "2026-12-21"
+            }
+          ],
+          "until": "2026-12-23",
+          "lines": [
+            {
+              "label": "Mon, Dec 21",
+              "until": "2026-12-21",
+              "steps": [
+                {
+                  "at": "1 p.m.",
+                  "text": "{link:obama-holidays|the Obama Center's holiday stop} on the South Side, free, to 4 p.m.: a photo with giant replicas of the Obamas' dogs, and a 4-foot gingerbread museum. The playground is free too. The garage is $22 for up to 4 hours."
+                },
+                {
+                  "at": "Want a full day?",
+                  "text": "start at {link:griffin-msi|the Griffin science museum}, also on the South Side, for its four-story Christmas tree. It opens at 9:30 a.m. We couldn't read its prices, so check first."
+                },
+                {
+                  "at": "Rather see Santa?",
+                  "text": "it's the last day of {link:cta-holiday-train|CTA's Holiday Bus}. Its Santa photo stop is at the 95th Red Line station, about 2:05 to 3:05 p.m. Pick the bus or the Obama Center, not both."
+                }
+              ]
+            },
+            {
+              "label": "Tue, Dec 22",
+              "until": "2026-12-22",
+              "steps": [
+                {
+                  "at": "11 a.m.",
+                  "text": "{link:mccormick-rink|outdoor skating at Millennium Park}, ≈ $73 for 4 with rental skates, or ≈ $89 for 4 if holiday prices apply; the booking page shows which. Reserve online. Rental skates start at youth size 8; a skate aid for kids under 42 inches is $11."
+                },
+                {
+                  "at": "After 3 p.m.",
+                  "text": "the last day of {link:cta-holiday-train|CTA's Holiday Train}, on the Yellow Line to Skokie, with Santa waving from a sleigh. It's just the fare, about $6.25 for 4. Check the day's times first; boarding isn't guaranteed."
+                }
+              ]
+            },
+            {
+              "label": "Wed, Dec 23",
+              "until": "2026-12-23",
+              "steps": [
+                {
+                  "at": "11 a.m. to 2 p.m.",
+                  "text": "{link:garfield-winter-show|the indoor flower show at Garfield Park}, {cost:garfield-winter-show}, with drop-in nature play on the same ticket. Chicago residents get in free. Reserve online before you go. Holiday hours aren't posted, so call first: 773‑638‑1766."
+                },
+                {
+                  "at": "4:30 p.m.",
+                  "text": "after a rest, {link:zoolights|ZooLights} at Lincoln Park Zoo, on Santa's last night: {cost:zoolights} bought ahead, or ≈ $80 for 4 on the day; any left at the gate are cash only. It's closed Dec 24 and 25."
+                }
+              ]
+            },
+            {
+              "label": "Got your own skates?",
+              "text": [
+                {
+                  "text": "the 11 a.m. session at {link:mccormick-rink|Millennium Park's rink} is free with them, any day. You still reserve online.",
+                  "until": "2026-12-22"
+                },
+                {
+                  "text": "today's 11 a.m. session at {link:mccormick-rink|Millennium Park's rink} is free with them. You still reserve online.",
+                  "from": "2026-12-23",
+                  "until": "2026-12-23"
+                }
+              ]
+            },
+            {
+              "label": "Too cold or wet?",
+              "text": [
+                {
+                  "text": "on Tuesday, {link:winter-wonderfest|skate indoors at Navy Pier} instead: ≈ $108 for 4 booked 48 hours ahead, or ≈ $128 for 4 later. The flower show is indoors too, but closed Tuesday.",
+                  "until": "2026-12-20"
+                },
+                {
+                  "text": "on Tuesday, {link:winter-wonderfest|skate indoors at Navy Pier} instead, ≈ $128 for 4. The flower show is indoors too, but closed Tuesday.",
+                  "from": "2026-12-21",
+                  "until": "2026-12-21"
+                },
+                {
+                  "text": "today, {link:winter-wonderfest|skate indoors at Navy Pier} instead, ≈ $128 for 4. The flower show is indoors too, but closed today.",
+                  "from": "2026-12-22",
+                  "until": "2026-12-22"
+                },
+                {
+                  "text": "the flower show is indoors. Or {link:winter-wonderfest|skate indoors at Navy Pier}, ≈ $128 for 4.",
+                  "from": "2026-12-23",
+                  "until": "2026-12-23"
+                }
+              ]
+            },
+            {
+              "label": "One big night, with a car",
+              "text": "{link:holiday-magic|Holiday Magic} at Brookfield Zoo, 3 to 9 p.m., {cost:holiday-magic} plus parking from $17. Santa is there from 4 p.m. through Dec 23."
+            },
+            {
+              "label": "Free Santa photo, with a car",
+              "text": [
+                {
+                  "text": "{link:bass-pro-santa|Bass Pro Shops} in Bolingbrook, a southwest suburb. Check his hours first. On Tuesday at 5 p.m. the chain lists its last Christmas story too; check this store has it, and book it separately.",
+                  "until": "2026-12-21"
+                },
+                {
+                  "text": "{link:bass-pro-santa|Bass Pro Shops} in Bolingbrook, a southwest suburb. Check his hours first. Today at 5 p.m. the chain lists its last Christmas story too; check this store has it, and book it separately.",
+                  "from": "2026-12-22",
+                  "until": "2026-12-22"
+                },
+                {
+                  "text": "{link:bass-pro-santa|Bass Pro Shops} in Bolingbrook, a southwest suburb. Check his hours first.",
+                  "from": "2026-12-23",
+                  "until": "2026-12-23"
+                }
+              ]
+            },
+            {
+              "label": "Getting there",
+              "text": [
+                {
+                  "text": "Garfield Park has its own Green Line stop, Conservatory, and free parking. Zoo parking is $35 to $45 a day. We haven't checked transit to the Obama Center.",
+                  "until": "2026-12-21"
+                },
+                {
+                  "text": "Garfield Park has its own Green Line stop, Conservatory, and free parking. Zoo parking is $35 to $45 a day.",
+                  "from": "2026-12-22",
+                  "until": "2026-12-23"
+                }
+              ]
+            },
+            {
+              "label": "Staying to Dec 30?",
+              "text": "our Dec 26 to 30 plan has zoo lights, skating and the flower show too. Do each one once, and add {link:winter-wonderfest|Winter WonderFest} at Navy Pier."
+            }
+          ],
+          "bullet": [
+            {
+              "row": "skating, flowers, zoo lights, Monday free",
+              "text": "from ≈ $126 to $162 for 4 in tickets and skate rental, Monday free",
+              "until": "2026-12-21"
+            },
+            {
+              "row": "skating, flowers, zoo lights",
+              "text": "from ≈ $126 to $162 for 4 in tickets and skate rental",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            },
+            {
+              "row": "flowers and zoo lights, bought today",
+              "text": "from ≈ $105 for 4 in tickets bought today",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            }
+          ]
         },
         {
           "label": "Dec 24 and 25",
@@ -16159,7 +16366,8 @@
           ],
           "bullet": [
             {
-              "row": "museum and Skydeck", "text": "from ≈ $212 for 4 in tickets",
+              "row": "museum and Skydeck",
+              "text": "from ≈ $212 for 4 in tickets",
               "until": "2026-12-24"
             }
           ]
@@ -16220,7 +16428,8 @@
           ],
           "bullet": [
             {
-              "row": "Skydeck", "text": "from ≈ $112 for 4 in tickets",
+              "row": "Skydeck",
+              "text": "from ≈ $112 for 4 in tickets",
               "until": "2026-12-25"
             }
           ]
@@ -16379,21 +16588,25 @@
           ],
           "bullet": [
             {
-              "row": "museum, zoo lights, skating, flowers", "text": "from ≈ $226 to $262 for 4 in tickets and skate rental, Tuesday free",
+              "row": "museum, zoo lights, skating, flowers",
+              "text": "from ≈ $226 to $262 for 4 in tickets and skate rental, Tuesday free",
               "until": "2026-12-26"
             },
             {
-              "row": "zoo lights, skating, flowers", "text": "from ≈ $126 to $162 for 4 in tickets and skate rental, Tuesday free",
+              "row": "zoo lights, skating, flowers",
+              "text": "from ≈ $126 to $162 for 4 in tickets and skate rental, Tuesday free",
               "from": "2026-12-27",
               "until": "2026-12-27"
             },
             {
-              "row": "skating and flowers", "text": "from ≈ $98 to $114 for 4 in tickets and skate rental, Tuesday free",
+              "row": "skating and flowers",
+              "text": "from ≈ $98 to $114 for 4 in tickets and skate rental, Tuesday free",
               "from": "2026-12-28",
               "until": "2026-12-28"
             },
             {
-              "row": "flower show", "text": "from ≈ $25 for 4 in tickets",
+              "row": "flower show",
+              "text": "from ≈ $25 for 4 in tickets",
               "from": "2026-12-29",
               "until": "2026-12-30"
             }
@@ -16524,16 +16737,19 @@
           ],
           "bullet": [
             {
-              "row": "museum, flowers, zoo lights", "text": "from ≈ $153 to $173 for 4 in tickets bought ahead",
+              "row": "museum, flowers, zoo lights",
+              "text": "from ≈ $153 to $173 for 4 in tickets bought ahead",
               "until": "2027-01-01"
             },
             {
-              "row": "flowers and zoo lights", "text": "from ≈ $53 to $73 for 4 in tickets bought ahead",
+              "row": "flowers and zoo lights",
+              "text": "from ≈ $53 to $73 for 4 in tickets bought ahead",
               "from": "2027-01-02",
               "until": "2027-01-02"
             },
             {
-              "row": "zoo lights, bought today", "text": "≈ $80 for 4 in tickets bought today",
+              "row": "zoo lights, bought today",
+              "text": "≈ $80 for 4 in tickets bought today",
               "from": "2027-01-03",
               "until": "2027-01-03"
             }
@@ -18827,7 +19043,10 @@
         ]
       },
       "christmas_dinner": {
-        "row": { "pick": "Fogo de Chão", "low_note": "call first" },
+        "row": {
+          "pick": "Fogo de Chão",
+          "low_note": "call first"
+        },
         "until": "2026-12-25",
         "read": "2026-12-18",
         "party": "2 adults + kids 4 and 8",
@@ -19340,7 +19559,8 @@
           ],
           "bullet": [
             {
-              "row": "skating Dec 24 with rentals", "text": "≈ $70 to $84 for 4 in tickets",
+              "row": "skating Dec 24 with rentals",
+              "text": "≈ $70 to $84 for 4 in tickets",
               "until": "2026-12-24"
             }
           ]
@@ -19563,16 +19783,19 @@
           ],
           "bullet": [
             {
-              "row": "Ferris wheel and lit garden, 3 days free to enter", "text": "≈ $66 for 4 in tickets, three days free to enter",
+              "row": "Ferris wheel and lit garden, 3 days free to enter",
+              "text": "≈ $66 for 4 in tickets, three days free to enter",
               "until": "2026-12-26"
             },
             {
-              "row": "Monday's lit garden walk", "text": "≈ $50 for 4 in tickets, all for Monday's lit garden walk",
+              "row": "Monday's lit garden walk",
+              "text": "≈ $50 for 4 in tickets, all for Monday's lit garden walk",
               "from": "2026-12-27",
               "until": "2026-12-27"
             },
             {
-              "row": "tonight's lit garden walk", "text": "≈ $50 for 4 in tickets, all for tonight's lit garden walk",
+              "row": "tonight's lit garden walk",
+              "text": "≈ $50 for 4 in tickets, all for tonight's lit garden walk",
               "from": "2026-12-28",
               "until": "2026-12-28"
             },
@@ -19733,7 +19956,8 @@
           ],
           "bullet": [
             {
-              "row": "Ferris wheel and lit garden on Saturday", "text": "{cost:greenway-ferris-wheel+winterlights-bradley@2027-01-02} in tickets, all for Saturday",
+              "row": "Ferris wheel and lit garden on Saturday",
+              "text": "{cost:greenway-ferris-wheel+winterlights-bradley@2027-01-02} in tickets, all for Saturday",
               "until": "2027-01-02"
             },
             {
@@ -21543,7 +21767,10 @@
         ]
       },
       "christmas_dinner": {
-        "row": { "pick": "Fogo de Chão", "low_note": "September menu" },
+        "row": {
+          "pick": "Fogo de Chão",
+          "low_note": "September menu"
+        },
         "until": "2026-12-25",
         "read": "2026-12-18",
         "party": "2 adults + kids 4 and 8",
@@ -21807,6 +22034,131 @@
           "until": "2026-12-20"
         },
         {
+          "label": "Dec 21 to 23",
+          "ids": [],
+          "why": [
+            {
+              "text": "three days, ≈ $142 to $162 for 4 in tickets: a museum on Monday, then Magical Forest on Wednesday, at prices local guides list. Tuesday is free. Our estimate for 2 adults and kids 4 and 8. Food and parking are extra. Plan on a car. Checked Dec 9 to 20.",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "two days, ≈ $100 to $120 for 4 in tickets, all for Magical Forest on Wednesday, at prices local guides list. Today is free. Our estimate for 2 adults and kids 4 and 8. Food and parking are extra. Plan on a car. Checked Dec 9 to 20.",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "today, ≈ $100 to $120 for 4 in tickets, all for Magical Forest, at prices local guides list. Our estimate for 2 adults and kids 4 and 8. Food is extra. Plan on a car. Checked Dec 9 to 20.",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            }
+          ],
+          "more": [
+            {
+              "text": "Staying to Dec 25? With our Dec 24 and 25 plan, all five days come to ≈ $231 to $256 for 4 in tickets.",
+              "until": "2026-12-21"
+            }
+          ],
+          "until": "2026-12-23",
+          "lines": [
+            {
+              "label": "Mon, Dec 21",
+              "until": "2026-12-21",
+              "steps": [
+                {
+                  "at": "About 10 a.m.",
+                  "text": "{link:natural-history-museum|the Natural History Museum}, {cost:natural-history-museum}, with a holiday exhibit and free parking. It's open 9 a.m. to 4 p.m. Rest after it."
+                },
+                {
+                  "at": "5 p.m., optional",
+                  "text": "{url:https://www.fox5vegas.com/2026/12/15/las-vegas-monorail-roll-out-holiday-experience-this-december/|the Strip Monorail's holiday evening} at MGM Grand Station, to 9 p.m.: carolers, elves with candy canes, and hot chocolate. Tickets start at $6.25 each, per FOX5, so ≈ $25 for 4 if kids pay the same. It's not in our total."
+                }
+              ]
+            },
+            {
+              "label": "Tue, Dec 22",
+              "until": "2026-12-22",
+              "steps": [
+                {
+                  "at": "Morning",
+                  "text": "{url:https://travelnevada.com/animals-aquariums/flamingo-wildlife-habitat-2/|flamingos at the Flamingo hotel} on the Strip, free. Usual hours are 7 a.m. to 8 p.m., so check first. Parking may cost."
+                },
+                {
+                  "at": "About 3:30 p.m.",
+                  "text": "{link:bass-pro-santa|Bass Pro Shops}, south of the Strip: crafts and a free photo with Santa. Book a free slot or walk in; check his hours first."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "stay for a Christmas story with Santa and Mrs. Claus. It's the last one, and you book it separately. Bass Pro lists it for its stores, so check the Las Vegas one is doing it."
+                }
+              ]
+            },
+            {
+              "label": "Wed, Dec 23",
+              "until": "2026-12-23",
+              "steps": [
+                {
+                  "at": "By day",
+                  "text": "if you want an indoor stop, {link:discovery-holidays|DISCOVERY Children's Museum}, {cost:discovery-holidays}, 10 a.m. to 5 p.m. It's not in our total. It's closed Dec 24 and 25."
+                },
+                {
+                  "at": "5:30 p.m.",
+                  "text": "{link:magical-forest|Magical Forest}, to 9 p.m.: a train, a 50-foot slide, a carousel and mini golf, ≈ $100 to $120 for 4, per local guides. Kids under 42 inches ride with a grown-up. Book online first; tickets are for one date. Parking is free."
+                }
+              ]
+            },
+            {
+              "label": "Kids under 6, or a cheaper night",
+              "text": "{link:ethel-m-cactus-garden|the lit cactus garden} in Henderson, {cost:ethel-m-cactus-garden}, from 5 p.m. Santa is there nightly through Dec 23, and photos cost extra. It's in our Dec 24 plan too, so don't do it twice."
+            },
+            {
+              "label": "Too cold or wet for Magical Forest?",
+              "text": "see {link:shark-reef-santa|Santa scuba dive at Shark Reef Aquarium} on the Strip at 4 p.m., {cost:shark-reef-santa}. Times and prices come from local guides, so confirm when you book."
+            },
+            {
+              "label": "Rather skate?",
+              "text": "{link:summerlin-holidays|the Rock Rink at Downtown Summerlin}, west of the Strip, 4 to 9 p.m., ≈ $72 for 4; skate rental may cost extra. Holiday train rides there are {cost:summerlin-holidays}, but no train hours are posted."
+            },
+            {
+              "label": "No car?",
+              "text": [
+                {
+                  "text": "the Monorail's holiday evening and the flamingos are on the Strip. So is {link:oasis-ice-rink|the Oasis ice rink}, from 2 p.m., {cost:oasis-ice-rink} plus taxes and fees, skates included, ages 3 and up.",
+                  "until": "2026-12-21"
+                },
+                {
+                  "text": "{url:https://www.fox5vegas.com/2026/12/15/las-vegas-monorail-roll-out-holiday-experience-this-december/|the Strip Monorail's holiday evening} runs 5 to 9 p.m. at MGM Grand Station, and the flamingos are on the Strip. {link:oasis-ice-rink|The Oasis ice rink} is on the Strip too, from 2 p.m., {cost:oasis-ice-rink} plus taxes and fees, skates included, ages 3 and up.",
+                  "from": "2026-12-22",
+                  "until": "2026-12-22"
+                },
+                {
+                  "text": "{url:https://www.fox5vegas.com/2026/12/15/las-vegas-monorail-roll-out-holiday-experience-this-december/|the Strip Monorail's holiday evening} runs 5 to 9 p.m. at MGM Grand Station. {link:oasis-ice-rink|The Oasis ice rink} is on the Strip too, from 2 p.m., {cost:oasis-ice-rink} plus taxes and fees, skates included, ages 3 and up.",
+                  "from": "2026-12-23",
+                  "until": "2026-12-23"
+                }
+              ]
+            }
+          ],
+          "bullet": [
+            {
+              "row": "a museum and Magical Forest (price per local guides), Tuesday free",
+              "text": "≈ $142 to $162 for 4 in tickets",
+              "until": "2026-12-21"
+            },
+            {
+              "row": "Magical Forest (price per local guides), today free",
+              "text": "≈ $100 to $120 for 4 in tickets",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            },
+            {
+              "row": "Magical Forest (price per local guides)",
+              "text": "≈ $100 to $120 for 4 in tickets",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            }
+          ]
+        },
+        {
           "label": "Dec 24 and 25",
           "in_days": true,
           "two_days": true,
@@ -21902,7 +22254,8 @@
           "bullet": [
             {
               "text": "{cost:springs-preserve-kids-free+ethel-m-cactus-garden+glittering-lights} in tickets, or free",
-              "until": "2026-12-24"
+              "until": "2026-12-24",
+              "row": "gardens and two light displays, or go free"
             }
           ]
         },
@@ -21951,7 +22304,8 @@
           "bullet": [
             {
               "text": "{cost:glittering-lights} in tickets",
-              "until": "2026-12-25"
+              "until": "2026-12-25",
+              "row": "one carload at Glittering Lights"
             }
           ]
         },
@@ -22120,27 +22474,32 @@
           "bullet": [
             {
               "text": "{cost:natural-history-museum+springs-preserve-kids-free+discovery-holidays+ethel-m-cactus-garden@2026-12-26} in tickets, Monday free",
-              "until": "2026-12-26"
+              "until": "2026-12-26",
+              "row": "two museums, gardens and cactus lights, Monday free"
             },
             {
               "text": "{cost:springs-preserve-kids-free+discovery-holidays+ethel-m-cactus-garden} in tickets, Monday free",
               "from": "2026-12-27",
-              "until": "2026-12-27"
+              "until": "2026-12-27",
+              "row": "gardens, a museum and cactus lights, Monday free"
             },
             {
               "text": "{cost:discovery-holidays+ethel-m-cactus-garden} in tickets, today free",
               "from": "2026-12-28",
-              "until": "2026-12-28"
+              "until": "2026-12-28",
+              "row": "a museum and cactus lights, today free"
             },
             {
               "text": "{cost:discovery-holidays+ethel-m-cactus-garden} in tickets",
               "from": "2026-12-29",
-              "until": "2026-12-29"
+              "until": "2026-12-29",
+              "row": "a museum and cactus lights"
             },
             {
               "text": "{cost:ethel-m-cactus-garden} in tickets",
               "from": "2026-12-30",
-              "until": "2026-12-30"
+              "until": "2026-12-30",
+              "row": "cactus lights"
             }
           ]
         },
@@ -22280,17 +22639,20 @@
           "bullet": [
             {
               "text": "{cost:natural-history-museum+ethel-m-cactus-garden+springs-preserve-kids-free} in tickets, Saturday free",
-              "until": "2027-01-01"
+              "until": "2027-01-01",
+              "row": "museum, cactus lights, gardens, Saturday free"
             },
             {
               "text": "{cost:springs-preserve-kids-free} in tickets, today free",
               "from": "2027-01-02",
-              "until": "2027-01-02"
+              "until": "2027-01-02",
+              "row": "gardens, today free"
             },
             {
               "text": "{cost:springs-preserve-kids-free} in tickets",
               "from": "2027-01-03",
-              "until": "2027-01-03"
+              "until": "2027-01-03",
+              "row": "gardens"
             }
           ]
         },
@@ -23413,6 +23775,8 @@
       ],
       "answer_free_skip_highlights": true,
       "compact_cards": true,
+      "answer_dates": true,
+      "dates_note": "Estimated ticket totals for 4; food, parking extra. Plan on a car.",
       "sort_outside": true,
       "answer_free_limit": 3,
       "news_limit": 3,
@@ -23520,7 +23884,8 @@
             "label": "Glittering Lights calendar (read Dec 15)",
             "url": "https://glitteringlightslasvegas.com/events/"
           }
-        ]
+        ],
+        "answer_short": "≈ $100 noon party at DISCOVERY Children's Museum"
       },
       "christmas_dinner": {
         "until": "2026-12-25",
@@ -23673,7 +24038,11 @@
         "sources_note": "from the restaurants' and casinos' own pages, two local guides and the state tax table",
         "lead_all_in": true,
         "own_bullet": true,
-        "count_label": "4 places to eat on Christmas Day, plus 1 to call first"
+        "count_label": "4 places to eat on Christmas Day, plus 1 to call first",
+        "row": {
+          "pick": "Garden Court",
+          "low_note": "per a local guide"
+        }
       }
     }
   }
