@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-19 transactions=23
-run: {id: 2026-12-20T04:03Z, started_at: 2026-12-20T04:03Z}
-last_public_release: 8aaebf65 12-19 theme-park Christmas page: Dec 26 to 30 hours for all 14 parks, ticket buttons; before: feb4e685 Orlando New Year's Eve
+today: 2026-12-19 transactions=24
+run: none
+last_public_release: b6e5d8fb 12-19 DC ski page: open or not, Christmas-week prices and hours; before: 8aaebf65 theme-park Christmas page
 active: none
 
 ## Holds (what, unblock)
@@ -33,6 +33,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 144 in 12-19 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-20 03Z run (Dec 19 ET) G16 step 3 (live 8aaebf65): theme-park Christmas page has Dec 26 to 30 hours for all 14 parks and a button to each park's own ticket page; a price with no posted end no longer reads as ended. Integrity PASS (c3), persona 3.67, design 3.93. Flag t-6aeefdd512 closed (grant news, no event). NEXT: first run Dec 20 after 06:00 ET: G05 sweep (Dec 21 posts); after the Dec 20 resort-status read, check its "NOAA check" log line; then G16 calendar or the DC ski hills re-read (HOLDS); from Dec 21 ET `plan_bullet` first.
+- 12-20 04Z run (Dec 19 ET) G16 row 12 (live b6e5d8fb): DC ski page says what is open (Bryce, Massanutten, Wintergreen opened Dec 19; Liberty, Whitetail, Wisp not yet), holiday-week totals ($291 Bryce) and Bryce's Christmas hours; code reads update it daily. Integrity PASS_WITH_P3 (c2), persona 3.83, design 3.86. NEXT: first run Dec 20 after 06:00 ET: G05 sweep (Dec 21 posts); after the Dec 20 resort-status read, check its "NOAA check" log line; from Dec 21 ET `plan_bullet` first, then the same open lines for the NYC and Chicago ski pages (HOLDS).
+- 12-20 03Z run (Dec 19 ET) G16 step 3 (live 8aaebf65): theme-park Christmas page has Dec 26 to 30 hours for all 14 parks and a button to each park's own ticket page; a price with no posted end no longer reads as ended. Integrity PASS (c3), persona 3.67, design 3.93. Flag t-6aeefdd512 closed (grant news, no event). NEXT: see above.
 - 12-20 02Z run (Dec 19 ET) G16 row 10 (live feb4e685): Orlando New Year's Eve now has EPCOT (6:30 and 11:54 p.m., ≈ $846), free CityWalk, and the Magic Kingdom answer: one-day Dec 31 tickets sold out, same 6:30 p.m. fireworks Dec 30 (≈ $846). Integrity PASS (c2; test list fixed after), persona 4.25, design 4.0. NEXT: see above.
-- 12-20 01Z run (Dec 19 ET) G16 step 3 (live 790764d1): theme-park Christmas page now has Disney World (≈ $746 to $846), Disneyland (≈ $876) and Universal (from ≈ $500), a Christmas Day answer for 13 of 14 parks, the Magic Kingdom Dec 25 sell-out, and Dec 26 to 30 hours. Integrity PASS_WITH_P3, persona 3.67, design 4.0. Snowcam answered SC3: the 7 am period is in the feed by 14:23Z; compare on `period_end`. NEXT: see above.
