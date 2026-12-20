@@ -694,7 +694,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
     ...planBullets.filter((p) => p.until > city.christmas_days.until && p.until < city.new_years.until).map(planRow),
     ...(newYearsOn(city, today) ? [["new-years-eve", "New Year’s Eve", e(city.new_years.answer_short).replace(/≈ /g, "≈&nbsp;").replace(/^(≈&nbsp;\$\d+|Free)/, "<strong>$1</strong>").replace(/(\d) ([ap]\.m\.)/g, "$1&nbsp;$2")]] : []),
     ...planBullets.filter((p) => p.until > city.new_years.until).map(planRow)];
-  const dateBox = dateRows.length ? `<div class="holiday-dates"><p><strong id="plans-by-date">Plans by date</strong> <small>Estimated ticket totals for 4; food, transport extra.${dinnerRow.length ? " The Dec 25 meal includes tax and tip." : ""}</small></p>
+  const dateBox = dateRows.length ? `<div class="holiday-dates"><p><strong id="plans-by-date">Plans by date</strong> <small>${e(dated(city.dates_note, today) || "Estimated ticket totals for 4; food, transport extra.")}${dinnerRow.length ? " The Dec 25 meal includes tax and tip." : ""}</small></p>
           <dl aria-labelledby="plans-by-date">${dateRows.map(([id, label, text]) => `<div><dt><a href="#${id}">${nb(label)}</a></dt><dd>${text}</dd></div>`).join("")}</dl></div>
         ` : "";
   const datedPlans = [...new Set(city.picks.filter((p) => today <= p.until && !(p.from && today < p.from) && !planBullets.includes(p)).map((p) => (/^(?:This weekend, Dec 18|Sunday, Dec 20)/.test(p.label) ? "this weekend" : p.label === "Dec 26 to 30" || p.in_days ? p.label : "")).filter(Boolean))];

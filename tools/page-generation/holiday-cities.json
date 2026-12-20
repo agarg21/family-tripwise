@@ -2493,6 +2493,8 @@
       }
     },
     "orlando": {
+      "answer_dates": true,
+      "dates_note": "Estimated ticket totals for 4; any tax, food, transport extra.",
       "place": "Orlando",
       "short": "Orlando",
       "seo_title": "Orlando Christmas With Kids: Free & Paid, Family of 4 Cost",
@@ -2692,7 +2694,7 @@
           ],
           "bullet": [
             {
-              "text": "{cost:crayola-christmas+gatorland-ho-down} in tickets plus tax, or free",
+              "row": "Crayola and Gatorland, or go free", "text": "{cost:crayola-christmas+gatorland-ho-down} in tickets plus tax, or free",
               "until": "2026-12-24"
             }
           ]
@@ -2741,7 +2743,7 @@
           ],
           "bullet": [
             {
-              "text": "{cost:gatorland-ho-down} in tickets plus tax",
+              "row": "Gatorland", "text": "{cost:gatorland-ho-down} in tickets plus tax",
               "until": "2026-12-25"
             }
           ]
@@ -2865,11 +2867,11 @@
           ],
           "bullet": [
             {
-              "text": "{cost:leu-by-day+kennedy-drone-show} in tickets plus any tax, three days free",
+              "row": "gardens and Kennedy Space Center, 3 days free", "text": "{cost:leu-by-day+kennedy-drone-show} in tickets plus any tax, three days free",
               "until": "2026-12-26"
             },
             {
-              "text": "{cost:kennedy-drone-show} in tickets plus any tax, all for Monday's Kennedy Space Center",
+              "row": "Kennedy Space Center on Monday", "text": "{cost:kennedy-drone-show} in tickets plus any tax, all for Monday's Kennedy Space Center",
               "from": "2026-12-27",
               "until": "2026-12-28"
             },
@@ -3007,11 +3009,11 @@
           ],
           "bullet": [
             {
-              "text": "{cost:leu-by-day+crayola-christmas} in tickets plus any tax",
+              "row": "gardens and Crayola", "text": "{cost:leu-by-day+crayola-christmas} in tickets plus any tax",
               "until": "2027-01-01"
             },
             {
-              "text": "{cost:crayola-christmas} in tickets plus tax",
+              "row": "Crayola", "text": "{cost:crayola-christmas} in tickets plus tax",
               "from": "2027-01-02",
               "until": "2027-01-02"
             },
@@ -5783,6 +5785,7 @@
       "new_years": {
         "until": "2026-12-31",
         "answer": "a free noon confetti party in Kissimmee, a 7 p.m. ball drop in Lake Nona (≈ $45 for 4) and 7 p.m. fireworks at LEGOLAND (from ≈ $276)",
+        "answer_short": "Free noon party, or a 7 p.m. ball drop, ≈ $45",
         "items": [
           {
             "name": "Happy Noon Year Kids' Party",
@@ -15355,6 +15358,18 @@
       "table_wide_names": true
     },
     "chicago": {
+      "answer_dates": true,
+      "dates_note": [
+        {
+          "text": "Estimated ticket totals for 4, booked ahead, skate rental included; food, transport extra.",
+          "until": "2026-12-30"
+        },
+        {
+          "text": "Estimated ticket totals for 4, booked ahead; food, transport extra.",
+          "from": "2026-12-31",
+          "until": "2027-01-02"
+        }
+      ],
       "compact_cards": true,
       "place": "Chicago",
       "short": "Chicago",
@@ -15487,7 +15502,7 @@
           ],
           "bullet": [
             {
-              "text": "from ≈ $212 for 4 in tickets",
+              "row": "museum and Skydeck", "text": "from ≈ $212 for 4 in tickets",
               "until": "2026-12-24"
             }
           ]
@@ -15548,7 +15563,7 @@
           ],
           "bullet": [
             {
-              "text": "from ≈ $112 for 4 in tickets",
+              "row": "Skydeck", "text": "from ≈ $112 for 4 in tickets",
               "until": "2026-12-25"
             }
           ]
@@ -15707,21 +15722,21 @@
           ],
           "bullet": [
             {
-              "text": "from ≈ $226 to $262 for 4 in tickets and skate rental, Tuesday free",
+              "row": "museum, zoo lights, skating, flowers", "text": "from ≈ $226 to $262 for 4 in tickets and skate rental, Tuesday free",
               "until": "2026-12-26"
             },
             {
-              "text": "from ≈ $126 to $162 for 4 in tickets and skate rental, Tuesday free",
+              "row": "zoo lights, skating, flowers", "text": "from ≈ $126 to $162 for 4 in tickets and skate rental, Tuesday free",
               "from": "2026-12-27",
               "until": "2026-12-27"
             },
             {
-              "text": "from ≈ $98 to $114 for 4 in tickets and skate rental, Tuesday free",
+              "row": "skating and flowers", "text": "from ≈ $98 to $114 for 4 in tickets and skate rental, Tuesday free",
               "from": "2026-12-28",
               "until": "2026-12-28"
             },
             {
-              "text": "from ≈ $25 for 4 in tickets",
+              "row": "flower show", "text": "from ≈ $25 for 4 in tickets",
               "from": "2026-12-29",
               "until": "2026-12-30"
             }
@@ -15852,11 +15867,11 @@
           ],
           "bullet": [
             {
-              "text": "from ≈ $153 to $173 for 4 in tickets bought ahead",
+              "row": "museum, flowers, zoo lights", "text": "from ≈ $153 to $173 for 4 in tickets bought ahead",
               "until": "2027-01-01"
             },
             {
-              "text": "from ≈ $53 to $73 for 4 in tickets bought ahead",
+              "row": "flowers and zoo lights", "text": "from ≈ $53 to $73 for 4 in tickets bought ahead",
               "from": "2027-01-02",
               "until": "2027-01-02"
             },
@@ -18049,6 +18064,7 @@
       "new_years": {
         "until": "2026-12-31",
         "answer": "countdowns from 11 a.m., a noon party in Lincoln Park (≈ $20 for 4) and hourly countdowns at ZooLights. New Year's Eve options run from free to ≈ $144 for 4",
+        "answer_short": "≈ $20 noon party in Lincoln Park",
         "items": [
           {
             "name": "New Year's Eve Bash",
@@ -18327,6 +18343,7 @@
       }
     },
     "boston": {
+      "answer_dates": true,
       "place": "Boston",
       "short": "Boston",
       "card": "holidays-boston",
@@ -18499,7 +18516,7 @@
           ],
           "bullet": [
             {
-              "text": "≈ $70 to $84 for 4 in tickets",
+              "row": "skating with rentals", "text": "≈ $70 to $84 for 4 in tickets",
               "until": "2026-12-24"
             }
           ]
@@ -18722,16 +18739,16 @@
           ],
           "bullet": [
             {
-              "text": "≈ $66 for 4 in tickets, three days free to enter",
+              "row": "Ferris wheel and lit garden, 3 days free", "text": "≈ $66 for 4 in tickets, three days free to enter",
               "until": "2026-12-26"
             },
             {
-              "text": "≈ $50 for 4 in tickets, all for Monday's lit garden walk",
+              "row": "Monday's lit garden walk", "text": "≈ $50 for 4 in tickets, all for Monday's lit garden walk",
               "from": "2026-12-27",
               "until": "2026-12-27"
             },
             {
-              "text": "≈ $50 for 4 in tickets, all for tonight's lit garden walk",
+              "row": "tonight's lit garden walk", "text": "≈ $50 for 4 in tickets, all for tonight's lit garden walk",
               "from": "2026-12-28",
               "until": "2026-12-28"
             },
@@ -18892,7 +18909,7 @@
           ],
           "bullet": [
             {
-              "text": "{cost:greenway-ferris-wheel+winterlights-bradley@2027-01-02} in tickets, all for Saturday",
+              "row": "Ferris wheel and lit garden on Saturday", "text": "{cost:greenway-ferris-wheel+winterlights-bradley@2027-01-02} in tickets, all for Saturday",
               "until": "2027-01-02"
             },
             {
@@ -20604,6 +20621,7 @@
       "new_years": {
         "until": "2026-12-31",
         "answer": "noon countdowns for young kids around the city, then free fireworks over Boston Common at 7 p.m.",
+        "answer_short": "Free noon countdowns, then free 7 p.m. fireworks",
         "items": [
           {
             "id": "discovery-noon-year",
