@@ -96,3 +96,25 @@ test("D63 parseSnow: labelled new snow, base and the site's own closed word; con
   assert.deepEqual(parseSnow(["script status: closed", "script IsOpen: true"]), {}, "Vail Resorts per-lift status is not the site's status");
   assert.deepEqual(parseSnow(["script total24hr: null", 'Base | 0"']), {});
 });
+
+test("SC2: a 24-hour number above the page's own season total is dropped (Sipapu)", async () => {
+  const { parseSnow } = await import("./resort-status.mjs");
+  assert.deepEqual(parseSnow(['24 Hr | 24"', 'Season Total | 16"']), {});
+  assert.deepEqual(parseSnow(['24 Hr | 8"', 'Season Total | 16"']), { new_24: 8 });
+  assert.deepEqual(parseSnow(['24 Hr | 4"', 'Season Total | 0"']), { new_24: 4 }, "a season total of 0 is not kept up");
+  assert.deepEqual(parseSnow(['24 Hr | 8"', "Season Total | 2"]), { new_24: 8 }, "a season total with no inch unit is not compared");
+});
+
+test("SC2: a resort number NOAA plainly contradicts for the same morning is dropped and recorded", async () => {
+  const { crossCheckSnow } = await import("./resort-status.mjs");
+  const read_at = "2026-12-19T18:42:39Z";
+  const noaa = (snow_24h_in, period_end = "2026-12-19T12:00:00+00:00") => ({ snow_24h_in, period_end });
+  assert.deepEqual(crossCheckSnow({ read_at, new_24: 0, new_48: 0, base: [10] }, noaa(2.2)),
+    { read_at, base: [10], snow_dropped: { new_24: 0, new_48: 0, noaa_24h_in: 2.2, noaa_period_end: "2026-12-19T12:00:00+00:00" } });
+  assert.equal(crossCheckSnow({ read_at, new_24: 8 }, noaa(0)).new_24, undefined);
+  assert.equal(crossCheckSnow({ read_at, new_24: 2, new_48: 2 }, noaa(0.3)).new_24, 2, "small differences stay");
+  assert.equal(crossCheckSnow({ read_at, new_24: 0 }, noaa(0.9)).new_24, 0);
+  assert.equal(crossCheckSnow({ read_at, new_24: 0 }, noaa(5, "2026-12-18T12:00:00+00:00")).new_24, 0, "another day's snow is not compared");
+  assert.equal(crossCheckSnow({ read_at, new_24: 0 }, noaa(5, "2026-12-20T00:00:00+00:00")).new_24, 0, "snow after our read is not compared");
+  assert.equal(crossCheckSnow({ read_at, new_24: 0 }, null).new_24, 0);
+});

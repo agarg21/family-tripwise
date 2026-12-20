@@ -73,6 +73,11 @@ Feed: `https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.js
   sent even when `publish` is false, so render it only when present, under the cam read's freshness rule. Show it as an
   estimate apart from the cams and the resort's own report, e.g. "About 6 in. of snow fell in the 24 h to 7 am ET (NOAA
   estimate)"; under 0.1 reads "No new snow in the 24 h to 7 am ET (NOAA estimate)". Never call it a resort report.
+  Wired 2026-12-20 (SC2, SC3): the forecast tile's "Already fallen" line, drawn only by the page script and hidden once
+  `period_end` is over 15 hours old by the visitor's clock. A resort's own new snow (above 0) read today is shown instead.
+  `tools/resort-status.mjs` compares each resort's number with this block at read time (a period that ended in the 12
+  hours before) and drops a 0 where NOAA has 1 in. or more, or 6 in. or more where NOAA has under 0.5 (kept in
+  `snow_dropped`). Any number above the page's own season total is never parsed.
 - Wired 2026-11-15 (QUEUE G19): the deploy (`tools/resort-feed.mjs`, after the tests) hands the latest
   feed read to the page in a `data-cam-read` attribute; the page script `site/ski/cam-read.js` (generated
   from the same functions as the build) draws it only while it is 6 hours old or less, and marks it older

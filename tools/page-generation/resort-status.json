@@ -445,7 +445,11 @@
       "evidence": {
         "lifts": "0 of 13 OPEN LIFTS"
       },
-      "new_24": 0
+      "snow_dropped": {
+        "new_24": 0,
+        "noaa_24h_in": 2.2,
+        "noaa_period_end": "2026-12-19T12:00:00+00:00"
+      }
     },
     "afton-alps": {
       "url": "https://www.aftonalps.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -899,8 +903,7 @@
       "read_et": {
         "date": "2026-12-19",
         "time": "13:44"
-      },
-      "new_24": 24
+      }
     },
     "ski-santa-fe": {
       "url": "https://www.skisantafe.com/conditions/lift-trail-report",

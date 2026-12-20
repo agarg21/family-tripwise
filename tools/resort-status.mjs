@@ -11,6 +11,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { fetchSource, pageText } from "./deal-watch.mjs";
+import { FEED_URLS, newerFeed, resortData } from "./page-generation/resort-conditions-page.mjs";
 import { researchFor, researchOnlySlugs, statusPageFor } from "./page-generation/resort-research.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -72,6 +73,11 @@ export function parseSnow(lines) {
   const out = {};
   // More than 24" in a day is implausible unless the 48-hour figure backs it.
   if (got.new_24.some((x) => x > 24) && !got.new_48.some((x) => x >= Math.max(...got.new_24))) got.new_24 = [];
+  // More new snow in a day or two than the page's own season total is impossible (Sipapu, SC2 12-19: "24 Hr | 24"" beside
+  // "Season Total | 16""; the 24 never changed).
+  const season = (lines ?? []).map((l) => l.match(new RegExp(String.raw`^season total\s*\|\s*(\d+(?:\.\d+)?)${UNIT}`, "i"))).filter(Boolean).map((m) => Number(m[1]));
+  // A season total of 0 is a page nobody updates (Wintergreen), so it is not compared.
+  if (season.some((x) => x > 0)) for (const k of ["new_24", "new_48"]) if (got[k].some((x) => x > Math.max(...season))) got[k] = [];
   for (const [k, v] of Object.entries(got)) {
     const uniq = [...new Set(v.map(String))];
     if (uniq.length !== 1) continue;
@@ -80,6 +86,31 @@ export function parseSnow(lines) {
     else out[k] = k === "site_status" ? uniq[0] : Number(uniq[0]);
   }
   return out;
+}
+
+/** SC2 (12-19): drops a resort's own 24 h or 48 h number that NOAA's snowfall analysis for the same morning plainly
+ * contradicts: 0 in. where NOAA has 1 in. or more (a page nobody updates, Holiday Valley), or 6 in. or more where NOAA
+ * has under half an inch. Only a NOAA period that ended in the 12 hours before our read is compared, so both cover
+ * about the same 24 hours; with no such period the numbers stay. What was dropped is kept in `snow_dropped`. */
+export function crossCheckSnow(entry, observed) {
+  const inches = observed?.snow_24h_in, gap = (Date.parse(entry?.read_at ?? "") - Date.parse(observed?.period_end ?? "")) / 36e5;
+  if (typeof inches !== "number" || !Number.isFinite(inches) || !(gap >= 0 && gap <= 12)) return entry;
+  const bad = { new_24: (x) => (x === 0 && inches >= 1) || (x >= 6 && inches < 0.5), new_48: (x) => x === 0 && inches >= 1 };
+  const dropped = Object.fromEntries(Object.entries(bad).filter(([k, test]) => typeof entry[k] === "number" && test(entry[k])).map(([k]) => [k, entry[k]]));
+  if (!Object.keys(dropped).length) return entry;
+  for (const k of Object.keys(dropped)) delete entry[k];
+  entry.snow_dropped = { ...dropped, noaa_24h_in: inches, noaa_period_end: observed.period_end };
+  return entry;
+}
+/** The snowcam feed's NOAA block per resort slug (feed keys can differ, e.g. hunter-mountain -> hunter). No feed: none. */
+async function observedBySlug(fetchImpl = fetch) {
+  let feed = null;
+  for (const url of FEED_URLS) try {
+    const res = await fetchImpl(url, { signal: AbortSignal.timeout(15000) });
+    if (res.ok) feed = newerFeed(feed, await res.json());
+  } catch { /* try the other copy */ }
+  const hand = resortData().resorts;
+  return (slug) => feed?.resorts?.[hand[slug]?.feed_key ?? researchFor(slug)?.feed_key ?? slug]?.observed_snow ?? null;
 }
 
 /** Snow and lift numbers some resorts keep only in page scripts (Vail Resorts pages print none as text):
@@ -203,12 +234,16 @@ async function main() {
   if (process.argv.includes("--reparse")) {
     const status = JSON.parse(fs.readFileSync(OUT, "utf8"));
     const kept = JSON.parse(fs.readFileSync(LINES_OUT, "utf8")).resorts ?? {};
+    const observed = await observedBySlug();
     let n = 0;
     for (const [slug, k] of Object.entries(kept)) {
       const r = status.resorts?.[slug];
       if (!r || r.read_et?.date !== k.read_et?.date) continue;
-      for (const f of ["new_24", "new_48", "base", "site_status"]) delete r[f];
-      Object.assign(r, parseSnow(k.lines));
+      const before = r.snow_dropped;
+      for (const f of ["new_24", "new_48", "base", "site_status", "snow_dropped"]) delete r[f];
+      crossCheckSnow(Object.assign(r, parseSnow(k.lines)), observed(slug));
+      // A drop made at read time stands when the feed no longer has that morning's period.
+      if (before && !r.snow_dropped) { for (const f of ["new_24", "new_48"]) if (r[f] === before[f]) delete r[f]; r.snow_dropped = before; }
       n++;
     }
     fs.writeFileSync(OUT, `${JSON.stringify(status, null, 2)}\n`);
@@ -232,6 +267,9 @@ async function main() {
   const only = process.env.STATUS_DRY_RUN ? (process.env.STATUS_ONLY || "vail") : null;
   const due = Object.fromEntries(Object.entries(resorts).filter(([slug]) => (!only || slug === only) && prev.resorts?.[slug]?.read_et?.date !== today));
   const fresh = await readAll({ resorts: due, prev: prev.resorts || {}, log: console.log });
+  const observed = await observedBySlug();
+  for (const [slug, v] of Object.entries(fresh)) if (v.read_at) crossCheckSnow(v, observed(slug));
+  console.log(`NOAA check: dropped ${Object.entries(fresh).filter(([, v]) => v.snow_dropped).map(([k]) => k).join(", ") || "none"}`);
   const merged = { note: "Lift and trail counts printed on each resort's own status page, read once a day by tools/resort-status.mjs (D57). Missing count = the page did not print one as text.", resorts: { ...prev.resorts, ...fresh } };
   for (const slug of Object.keys(merged.resorts)) if (!resorts[slug]) delete merged.resorts[slug];
   fs.writeFileSync(OUT, JSON.stringify(merged, null, 2) + "\n");
