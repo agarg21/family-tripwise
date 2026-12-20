@@ -31,6 +31,7 @@ Three new "Jan 1 to 3" plans on the city Christmas pages. Families 2 adults + ki
 | Boston Quincy rink | Sun 10-6, free, rental price not posted | Dec 18 | same |
 | Boston ZooLights, Stone Zoo | to Jan 3 from 4 p.m.; ≈ $80 for 4 per WBUR (4 x $19.95) | Dec 14 | card |
 | Boston Aquarium, Disney On Ice | 9-6 daily Dec 26 to Jan 3; shows noon and 4 p.m. to Jan 3; no prices read | Dec 18 | boston-dec-26-30-2026-12-18.md |
+| Boston Commonwealth Avenue lights | free, early December to late March; nightly hours not posted | Dec 15 | card |
 | Boston USS Constitution and museum | closed New Year's Day | Dec 17 | san-antonio-boston-winter-break-hours-2026-12-17.md |
 | Chicago Children's Museum | Jan 1 noon-5, dance party 1:15 p.m.; $25 x 4 = $100, $21 x 4 = $84 with Illinois ID | Dec 15, 17 | chicago-winter-break-hours-2026-12-17.md, chicago-childrens-museum-nye-2026-12-02.md |
 | Chicago Navy Pier building | Jan 1, 11-8 | Dec 15 | chicago-christmas-reread-2026-12-15.md |
