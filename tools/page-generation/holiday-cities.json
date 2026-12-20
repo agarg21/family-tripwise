@@ -12463,6 +12463,12 @@
       ],
       "news": [
         {
+          "href": "https://thejewishmuseum.org/program/122526-family-concert-shirlala/",
+          "name": "Family concert on Christmas Day",
+          "text": "ShirLaLa plays the Jewish Museum at 11:30 a.m., ages 2 and up. $24 an adult with museum entry, kids free: about $48 for 4. Every person needs a reservation (museum, Dec 20).",
+          "until": "2026-12-25"
+        },
+        {
           "from": "2026-12-19",
           "until": "2026-12-23",
           "name": "Free museum Wednesdays",
@@ -13014,7 +13020,7 @@
                 },
                 {
                   "at": "Friday",
-                  "text": "the Greeley Square carousel closes in bad weather, so swap it for {link:elf-experience|the Elf Experience}, indoors at Rockefeller Center, 11 a.m. to 5 p.m.: from ≈ $160 for 4, per trade site Blooloop; Christmas not priced. You check strollers at the door."
+                  "text": "swap the tree and the carousel, which closes in bad weather, for the {url:https://thejewishmuseum.org/program/122526-family-concert-shirlala/|Jewish Museum's family concert}, 11:30 a.m., ages 2 and up: ≈ $48 for 4 with museum entry. Reserve all four tickets. Concert full? The museum itself is open 11 a.m. to 4 p.m., same price."
                 }
               ]
             },
@@ -13075,7 +13081,7 @@
             },
             {
               "label": "Wet or very cold?",
-              "text": "The Greeley Square carousel closes in bad weather, so swap it for {link:elf-experience|the Elf Experience}, indoors at Rockefeller Center, 11 a.m. to 5 p.m.: from ≈ $160 for 4, per trade site Blooloop; Christmas not priced. You check strollers at the door."
+              "text": "swap the tree and the carousel, which closes in bad weather, for the {url:https://thejewishmuseum.org/program/122526-family-concert-shirlala/|Jewish Museum's family concert}, 11:30 a.m., ages 2 and up: ≈ $48 for 4 with museum entry. Reserve all four tickets. Concert full? The museum itself is open 11 a.m. to 4 p.m., same price."
             },
             {
               "label": "One big show",
@@ -13596,7 +13602,8 @@
         "by_day": true,
         "hours_source": "From organizers, ticket sites and one parents' guide",
         "regular_note": "* Regular hours: no change was listed for that day.",
-        "cost_groups": true
+        "cost_groups": true,
+        "day_lead": "Six zoos and museums are open too: see the table below."
       },
       "also": {
         "observed_on": "2026-11-03",
@@ -16277,9 +16284,153 @@
         "tip_rate": 0.2,
         "more_label": "Also open: dim sum in Chinatown",
         "sources_note": "from the restaurants' own pages and two local guides; three phone numbers come from OpenTable and NYC Tourism",
-        "lead_all_in": true
+        "lead_all_in": true,
+        "row": {
+          "pick": "Sinigual"
+        }
       },
-      "table_wide_names": true
+      "table_wide_names": true,
+      "christmas_open": {
+        "until": "2026-12-25",
+        "read": "2026-12-20",
+        "title": "Zoos and museums open on Christmas Day",
+        "party": "2 adults + 2 kids, ages 3 to 11",
+        "items": [
+          {
+            "name": "Prospect Park Zoo",
+            "url": "https://prospectparkzoo.com/plan-your-visit/hours-and-rates",
+            "place": "Prospect Park, Brooklyn",
+            "when": "10 a.m. to 4:30 p.m.; animals to 4 p.m.",
+            "adult": 10.95,
+            "child": 7.95,
+            "child_ages": "ages 3 to 12",
+            "note": "Under 3 free"
+          },
+          {
+            "name": "Queens Zoo",
+            "url": "https://queenszoo.com/plan-your-visit/hours-and-rates",
+            "place": "Flushing Meadows Corona Park, Queens",
+            "when": "10 a.m. to 4:30 p.m.; animals to 4 p.m.",
+            "adult": 10.95,
+            "child": 7.95,
+            "child_ages": "ages 3 to 12",
+            "note": "Under 3 free"
+          },
+          {
+            "name": "Jewish Museum",
+            "url": "https://www.thejewishmuseum.org/visit",
+            "place": "Fifth Avenue at 92nd Street, Manhattan",
+            "when": "11 a.m. to 4 p.m.; family concert at 11:30 a.m.",
+            "adult": 24,
+            "child": 0,
+            "child_ages": "18 and under",
+            "note": "A concert ticket costs the same and includes the museum"
+          },
+          {
+            "name": "Central Park Zoo",
+            "url": "https://centralparkzoo.com/plan-your-visit/hours-and-rates",
+            "place": "Central Park, Manhattan",
+            "when": "10 a.m. to 4:30 p.m.; last entry 3:30 p.m.",
+            "adult": 22.95,
+            "child": 16.95,
+            "child_ages": "ages 3 to 12",
+            "note": "Under 3 free"
+          },
+          {
+            "name": "National Museum of Mathematics",
+            "url": "https://momath.org/visit/",
+            "place": "Sixth Avenue at 19th Street, Chelsea",
+            "when": "10 a.m. to 5 p.m.",
+            "adult": 33,
+            "child": 22,
+            "child_ages": "ages 2 to 17",
+            "note": "Under 2 free"
+          },
+          {
+            "name": "New York Aquarium",
+            "url": "https://nyaquarium.com/plan-your-visit/hours-and-rates",
+            "place": "Coney Island, Brooklyn",
+            "when": "10 a.m. to 4:30 p.m.; last entry 3:30 p.m.",
+            "adult": 29.95,
+            "child": 25.95,
+            "high": [
+              32.95,
+              27.95
+            ],
+            "child_ages": "ages 3 to 12",
+            "note": "Price depends on whether your day is peak"
+          }
+        ],
+        "tips": [
+          {
+            "label": "Our pick for ages 4 and 8",
+            "text": "the Jewish Museum, ≈ $48 for 4. Its one-hour ShirLaLa family concert is for ages 2 and up, and it's indoors. Reserve tickets for all four of you, kids too; we haven't checked what's left."
+          },
+          {
+            "label": "Lowest price",
+            "text": "Prospect Park Zoo or Queens Zoo, ≈ $38 for 4. Zoo and aquarium tickets aren't refunded for bad weather."
+          },
+          {
+            "label": "Skip that day",
+            "text": "the Jewish Children's Museum in Brooklyn. A parents' guide lists it as open, but the museum's own hours say it closes on Fridays."
+          }
+        ],
+        "sources_note": "from each place's own pages. The Jewish Museum posts its Dec 25 hours; the zoos and aquarium say they open 365 days a year, and the math museum says it closes only on Thanksgiving",
+        "sources": [
+          {
+            "label": "Prospect Park Zoo hours and prices",
+            "url": "https://prospectparkzoo.com/plan-your-visit/hours-and-rates"
+          },
+          {
+            "label": "Prospect Park Zoo: open 365 days",
+            "url": "https://prospectparkzoo.com/plan-your-visit/faqs"
+          },
+          {
+            "label": "Queens Zoo hours and prices",
+            "url": "https://queenszoo.com/plan-your-visit/hours-and-rates"
+          },
+          {
+            "label": "Queens Zoo: open 365 days",
+            "url": "https://queenszoo.com/plan-your-visit/faqs"
+          },
+          {
+            "label": "Jewish Museum hours and prices",
+            "url": "https://www.thejewishmuseum.org/visit"
+          },
+          {
+            "label": "Jewish Museum family concert",
+            "url": "https://thejewishmuseum.org/program/122526-family-concert-shirlala/"
+          },
+          {
+            "label": "Central Park Zoo hours and prices",
+            "url": "https://centralparkzoo.com/plan-your-visit/hours-and-rates"
+          },
+          {
+            "label": "Central Park Zoo: open 365 days",
+            "url": "https://centralparkzoo.com/plan-your-visit/faqs"
+          },
+          {
+            "label": "National Museum of Mathematics",
+            "url": "https://momath.org/visit/"
+          },
+          {
+            "label": "New York Aquarium hours and prices",
+            "url": "https://nyaquarium.com/plan-your-visit/hours-and-rates"
+          },
+          {
+            "label": "New York Aquarium: open 365 days",
+            "url": "https://nyaquarium.com/plan-your-visit/faqs"
+          },
+          {
+            "label": "Jewish Children's Museum hours",
+            "url": "https://www.jcm.museum/planning-your-visit/"
+          },
+          {
+            "label": "Mommy Poppins' Christmas Day list (Dec 20), where we found some of these",
+            "url": "https://mommypoppins.com/kids/whats-open-on-christmas-day-in-nyc-2013-10-things-to-do-with-kids-after-opening-gifts"
+          }
+        ]
+      }
     },
     "chicago": {
       "answer_free_first": ["chicago-christmas-tree", "art-on-the-mart"],

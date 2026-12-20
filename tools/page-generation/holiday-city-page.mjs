@@ -491,6 +491,51 @@ ${b.sources_note ? `        <p class="holiday-note">Read ${short(b.read)}; ${e(b
 `;
 }
 
+// christmas_open (trend flag t-b793276f0d, New York 12-20): year-round zoos and museums open on Christmas Day, with no card of their own,
+// lowest cost for 4 first. Each cost is computed from the adult and child prices shown in the row (high: a second, peak price pair).
+// Leaves after Dec 25.
+export function validateChristmasOpen(city) {
+  const b = city.christmas_open;
+  if (!b) return [];
+  const errors = [];
+  if (!ISO.test(b.until ?? "") || b.until.slice(5) !== "12-25") errors.push("christmas_open: until must be an ISO Dec 25");
+  if (!ISO.test(b.read ?? "") || b.read > (b.until ?? "") || ageDays(b.read, b.until) > MAX_PRICE_AGE_DAYS) errors.push("christmas_open: read must be a date within the price-age limit of Dec 25");
+  if (!b.title || !b.items?.length || !b.tips?.length || !b.sources?.length) errors.push("christmas_open: needs title, items, tips and sources");
+  for (const [i, it] of (b.items ?? []).entries()) {
+    if (!it.name || !it.place || !it.when || !it.child_ages || !(it.adult > 0) || !(it.child >= 0)) errors.push(`christmas_open ${it.name}: needs name, place, when, child_ages, adult and child prices`);
+    if (i && openSum(it) < openSum(b.items[i - 1])) errors.push(`christmas_open ${it.name}: rows run lowest cost first`);
+    if (it.high && !(it.high.length === 2 && it.high[0] >= it.adult && it.high[1] >= it.child)) errors.push(`christmas_open ${it.name}: high is the peak adult and child price`);
+    if (!(b.sources ?? []).some((src) => src.url === it.url)) errors.push(`christmas_open ${it.name}: url must be one of the sources`);
+  }
+  return errors;
+}
+const openSum = (it) => Math.round(2 * it.adult + 2 * it.child);
+const openOn = (city, today) => Boolean(city.christmas_open && today <= city.christmas_open.until);
+function christmasOpenSection(city, today) {
+  if (!openOn(city, today)) return "";
+  const b = city.christmas_open;
+  const usd = (n) => `$${Number.isInteger(n) ? n : n.toFixed(2)}`;
+  const cost = (it) => `≈ $${openSum(it)}${it.high ? ` to $${Math.round(2 * it.high[0] + 2 * it.high[1])}` : ""}`;
+  const price = (it) => `${usd(it.adult)}${it.high ? ` to ${usd(it.high[0])}` : ""} adult; ${it.child ? `${usd(it.child)}${it.high ? ` to ${usd(it.high[1])}` : ""} ${it.child_ages}` : `${it.child_ages} free`}${it.note ? `. ${it.note}` : ""}`;
+  const text = (v) => e(v).replaceAll("≈ $", "≈&nbsp;$").replace(/(\d) ([ap]\.m\.)/g, "$1&nbsp;$2");
+  return `      <section class="container page-section" aria-labelledby="christmas-open">
+        <h2 id="christmas-open">${e(b.title)}, ${weekday(b.until)} ${short(b.until)}</h2>
+        <div class="holiday-table-wrap">
+          <table class="holiday-table holiday-table-city">
+            <caption><span>Lowest cost first. Tickets for 4 (${e(b.party ?? city.party)}) are our estimates from posted prices; tax and fees may be added.</span></caption>
+            <thead><tr><th scope="col">Where</th><th scope="col">Time</th><th scope="col">Tickets for 4</th></tr></thead>
+            <tbody>
+${b.items.map((it) => `              <tr><th scope="row"><a href="${e(it.url)}">${e(it.name)}</a><small>${e(it.place)}</small><small class="holiday-when-inline"><strong>${text(it.when)}</strong></small></th><td class="holiday-when">${text(it.when)}</td><td class="holiday-cost"><span class="holiday-nowrap">${cost(it)}</span><small>${text(price(it))}</small></td></tr>`).join("\n")}
+            </tbody>
+          </table>
+        </div>
+        <ul class="holiday-picks">${b.tips.map((t) => `<li><strong>${e(t.label)}:</strong> ${text(t.text)}</li>`).join("")}</ul>
+        <p class="holiday-note">Read ${short(b.read)} ${e(b.sources_note)}. Check the day before.</p>
+        <details class="holiday-news-more"><summary>All ${b.sources.length} sources</summary><p class="holiday-note">${b.sources.map((src) => `<a href="${e(src.url)}">${e(src.label)}</a>`).join(", ")}.</p></details>
+      </section>
+`;
+}
+
 // christmas_dinner (G16 trend flag, 12-17): where a family can eat on Christmas Day, lowest posted cost for 4 first. Every row is an
 // observed posted price, never a guess (low_note, high_note: a caveat on the lowest or highest price, shown in the answer box; caption_except: a row whose price has another basis); the note or the tips say so when a price comes only from a third party. Leaves after Dec 25.
 // tax_rate + tip_rate (Las Vegas, 12-18): each row also shows the total with tax and tip; phone: a tap-to-call number in the row;
@@ -594,7 +639,7 @@ const withLinks = (html, byId) => html.replace(LINK_TOKEN, (_, id, words) => (by
 const highlightOn = (h, today) => today <= h.until && !(h.from && today < h.from);
 export function holidayCityPage(slug, data = holidayCitiesData(), today = easternDate()) {
   const city = data.cities[slug];
-  const errors = [...validateHolidayCity(city), ...validateChristmasDays(city), ...validateNewYears(city), ...validateChristmasDinner(city)];
+  const errors = [...validateHolidayCity(city), ...validateChristmasDays(city), ...validateNewYears(city), ...validateChristmasDinner(city), ...validateChristmasOpen(city)];
   if (errors.length) throw new Error(`holiday-cities.json ${slug}: ${errors.join("; ")}`);
   const path = holidayCityPath(slug);
   const url = `https://familytripwise.com/${path}`;
@@ -693,7 +738,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const sp = "(?:\\s|&nbsp;)";
   const rowPrice = (html) => html.replace(new RegExp(`(from${sp})?(≈${sp}\\$[\\d,]+(?:${sp}to${sp}\\$[\\d,]+)?)${sp}for${sp}4`, "gi"), '$1<strong class="holiday-nowrap">$2</strong>').replace(" in tickets", "");
   // christmas_dinner.row: leads with our pick, by name (persona P2 12-20), and keeps the cheapest place's condition (review 12-20); every figure comes from the list.
-  const d = city.christmas_dinner, dinnerRow = dinnerOn(city, today) ? [["christmas-dinner", "Dec 25 meal", d.row ? `<strong class="holiday-nowrap">≈&nbsp;$${dinnerAllIn(d, dinnerNamed(city, d.row.pick))}</strong>, ${e(dinnerNamed(city, d.row.pick).name.replace(/ \(.*\)$/, ""))}; others ≈&nbsp;$${dinnerShown(d, 0)}${d.row.low_note ? ` (${e(d.row.low_note)})` : ""} to $${dinnerShown(d, -1)}` : `<strong class="holiday-nowrap">≈&nbsp;$${dinnerShown(d, 0)} to $${dinnerShown(d, -1)}</strong>`]] : [];
+  const d = city.christmas_dinner, dinnerRow = dinnerOn(city, today) ? [["christmas-dinner", "Dec 25 meal", d.row ? `<strong class="holiday-nowrap">≈&nbsp;$${dinnerAllIn(d, dinnerNamed(city, d.row.pick))}</strong>, ${e(dinnerNamed(city, d.row.pick).name.replace(/ \(.*\)$/, ""))}; others ≈&nbsp;$${dinnerShown(d, dinnerNamed(city, d.row.pick) === d.items[0] ? 1 : 0)}${d.row.low_note ? ` (${e(d.row.low_note)})` : ""} to $${dinnerShown(d, -1)}` : `<strong class="holiday-nowrap">≈&nbsp;$${dinnerShown(d, 0)} to $${dinnerShown(d, -1)}</strong>`]] : [];
   // row: what the tickets buy, in a word or two, after the price (persona P2 12-20); without it the row keeps the bullet's own words.
   const planRow = (p) => {
     const text = rowPrice(copy(p.bullet)), row = p.bullet.find((x) => today <= x.until && !(x.from && today < x.from))?.row;
@@ -746,7 +791,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
 ${events.length ? `      <section id="holiday-answer" class="container answer-box" aria-label="The short answer">
         ${paidMode ? `<p class="holiday-answer-figure"><span>Paid outings: tickets for 4, per outing</span><strong>≈ $${low}${high > low ? ` to $${high}` : ""}</strong><small>${e(answerNote(dated(city.answer_note, today), paid.length))}</small></p>` : city.answer_free_figure && free.length ? `<p class="holiday-answer-figure"><span>${e(city.answer_free_figure.label)}</span><strong>${free.length} of ${events.length} free</strong><small>${e(city.answer_free_figure.note)}</small></p>` : ""}
         ${dateBox}<ul>
-          ${city.answer_dates ? "" : planBullet}${(city.highlights ?? []).filter((h) => byId(h.id) && !closedToday.has(h.id) && highlightOn(h, today)).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${dated(h.note, today) ? `, ${copy(h.note)}` : ""}${h.days_link && city.christmas_days && today <= city.christmas_days.until ? ` (<a href="#holiday-xmas-title">${today < city.christmas_days.until ? "see both days" : "see the list"}</a>)${!city.answer_dates && dinnerOn(city, today) ? `${city.christmas_dinner.own_bullet ? "</li><li>" : ". "}<strong><a href="#christmas-dinner">${city.christmas_dinner.count_label ? e(city.christmas_dinner.count_label) : `${city.christmas_dinner.items.length} places to eat`}</a>${city.christmas_dinner.own_bullet && !city.christmas_dinner.count_label ? " on Christmas Day" : ""}:</strong> ≈&nbsp;$${dinnerShown(city.christmas_dinner, 0)}${city.christmas_dinner.low_note ? ` (${e(city.christmas_dinner.low_note)})` : ""} to $${dinnerShown(city.christmas_dinner, -1)}${city.christmas_dinner.high_note ? ` for 4 (${e(city.christmas_dinner.high_note)}); estimates${city.christmas_dinner.tax_rate == null ? "" : " with tax and tip"}` : ` for 4, estimate ${city.christmas_dinner.tax_rate == null ? "before tax and service" : "with tax and tip"}`}` : ""}` : ""}</li>`).join("")}
+          ${city.answer_dates ? "" : planBullet}${(city.highlights ?? []).filter((h) => byId(h.id) && !closedToday.has(h.id) && highlightOn(h, today)).map((h) => `<li><strong>${e(h.label)}:</strong> ${link(byId(h.id))}${dated(h.note, today) ? `, ${copy(h.note)}` : ""}${h.days_link && city.christmas_days && today <= city.christmas_days.until ? ` (<a href="#holiday-xmas-title">${today < city.christmas_days.until ? "see both days" : "see the list"}</a>)${openOn(city, today) ? `, plus <a href="#christmas-open">zoos and museums</a> from <strong class="holiday-nowrap">≈&nbsp;$${openSum(city.christmas_open.items[0])} for 4</strong>` : ""}${!city.answer_dates && dinnerOn(city, today) ? `${city.christmas_dinner.own_bullet ? "</li><li>" : ". "}<strong><a href="#christmas-dinner">${city.christmas_dinner.count_label ? e(city.christmas_dinner.count_label) : `${city.christmas_dinner.items.length} places to eat`}</a>${city.christmas_dinner.own_bullet && !city.christmas_dinner.count_label ? " on Christmas Day" : ""}:</strong> ≈&nbsp;$${dinnerShown(city.christmas_dinner, 0)}${city.christmas_dinner.low_note ? ` (${e(city.christmas_dinner.low_note)})` : ""} to $${dinnerShown(city.christmas_dinner, -1)}${city.christmas_dinner.high_note ? ` for 4 (${e(city.christmas_dinner.high_note)}); estimates${city.christmas_dinner.tax_rate == null ? "" : " with tax and tip"}` : ` for 4, estimate ${city.christmas_dinner.tax_rate == null ? "before tax and service" : "with tax and tip"}`}` : ""}` : ""}</li>`).join("")}
           ${!city.answer_dates && newYearsOn(city, today) ? `<li><strong>New Year&#39;s Eve:</strong> ${e(city.new_years.answer)} (<a href="#new-years-eve">see the list</a>)</li>
           ` : ""}${freeParts.length ? `<li><strong>Free:</strong> ${freeSummary}</li>` : ""}
           ${(foldFreeWith ? [] : freeWith).map((ev) => `<li><strong>${e(ev.free_with)}:</strong> ${link(ev)}</li>`).join("")}
@@ -771,7 +816,7 @@ ${rows}
         </div>
         ${november.length ? `<p class="holiday-note"><strong>Coming in December?</strong> ${november.length > 1 ? `${november.slice(0, -1).map((ev) => e(ev.name)).join(", ")} and ${e(november.at(-1).name)}` : e(november[0].name)} ${november.length === 1 ? "is" : "are"} over by then.</p>` : ""}
       </section>
-${christmasDaysSection(city, events, today, link, daysPlan)}${christmasDinnerSection(city, today)}${nyeFirst ? "" : newYearsSection(city, events, today)}${picks ? `      <section class="container page-section" aria-labelledby="holiday-pick-title">
+${christmasDaysSection(city, events, today, link, daysPlan)}${christmasOpenSection(city, today)}${christmasDinnerSection(city, today)}${nyeFirst ? "" : newYearsSection(city, events, today)}${picks ? `      <section class="container page-section" aria-labelledby="holiday-pick-title">
         <h2 id="holiday-pick-title">Which one fits your kids</h2>
 ${picks}        <p class="holiday-note">Our picks from the published details, not from a visit. We have no crowd data of our own, so we don't name quiet nights.</p>
       </section>` : ""}
