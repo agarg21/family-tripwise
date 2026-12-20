@@ -3626,6 +3626,8 @@ details.detail-card.hotel-card:not([open]) { row-gap: 0; }
 .ski-tile .cam-read-label { margin: 0 0 var(--s-1); }
 .ski-tile-big { margin: 0; font-size: var(--t-lg); font-weight: 700; line-height: 1.25; }
 .ski-tile-big .cam-grades { margin: 0; }
+.answer-box.cam-read .ski-tile-last .cam-grades { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: var(--s-2); }
+.ski-tile-last .cam-read-label strong { color: var(--c-ink); }
 .ski-tile-meta { margin: var(--s-1) 0 0; font-size: var(--t-base); color: var(--c-ink-muted); }
 .ski-how ul { margin: var(--s-2) 0 0; padding-left: var(--s-5); font-size: var(--t-sm); }
 .ski-photo-credit { font-size: var(--t-xs, var(--t-sm)); line-height: 1.3; color: var(--c-ink-muted); }
