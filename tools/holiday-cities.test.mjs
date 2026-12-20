@@ -1756,7 +1756,7 @@ test("Orlando Christmas Day dinner (read Dec 17): six posted prices add up for 4
   assert.deepEqual([...rows.matchAll(/<strong>(with tax and tip|with tax and service)<\/strong>/g)].map((m) => m[1]), ["with tax and tip", "with tax and tip", "with tax and tip", "with tax and service", "with tax and service", "with tax and tip"]);
   const tips = city.christmas_dinner.tips.map((t) => t.text).join(" "); // the three-day tip moved into the Dec 24 and 25 plan (Dec 19)
   for (const x of [269, 286, 159]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
-  assert.match(holidayCityPage("orlando", data, "2026-12-18"), /<dt><a href="#christmas-dinner">Dec&nbsp;25&nbsp;meal<\/a><\/dt><dd><strong class="holiday-nowrap">≈&nbsp;\$269<\/strong>, Rosen Plaza buffet; others from ≈&nbsp;\$159<\/dd>/);
+  assert.match(holidayCityPage("orlando", data, "2026-12-18"), /<dt><a href="#christmas-dinner">Dec&nbsp;25&nbsp;meal<\/a><\/dt><dd><strong class="holiday-nowrap">≈&nbsp;\$269<\/strong>, Rosen Plaza buffet; others from ≈&nbsp;\$159 \(reserve\)<\/dd>/);
   const { fee_note, ...noNote } = city.christmas_dinner;
   assert.match(validateChristmasDinner({ ...city, christmas_dinner: noNote }).join("\n"), /needs lead_all_in and a fee_note/);
   for (const bad of [{ service_rate: 27 }, { tax_rate: 0 }, { service_rate: 0.18, fee_rate: 0.04 }, { service_rate: 0.18, tax_tip_included: true }]) assert.match(validateChristmasDinner({ ...city, christmas_dinner: { ...noNote, fee_note, items: [{ ...noNote.items[5], ...bad }] } }).join("\n"), /a service charge replaces the tip/);
@@ -1851,7 +1851,7 @@ test("Boston Christmas Day dinner (read Dec 18): five places add up for 4, tax, 
   assert.match(validateChristmasDinner({ ...city, christmas_dinner: { ...noNote, fee_note, items: [{ ...noNote.items[4], fee_rate: 0.04 }] } }).join("\n"), /never on a row that includes/);
   for (const x of [fogo, Math.round(2 * 75 * 1.27)]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
   assert.equal(card("enchanted-village").free, true);
-  assert.match(page("2026-12-18"), /<dt><a href="#christmas-dinner">Dec&nbsp;25&nbsp;meal<\/a><\/dt><dd><strong class="holiday-nowrap">≈&nbsp;\$238<\/strong>, Fogo de Chão; others from ≈&nbsp;\$100 \(September menu\)<\/dd><[^]*Alcove adds a 4% kitchen fee, counted here; the hotel&#39;s price already includes tax and tip\./);
+  assert.match(page("2026-12-18"), /<dt><a href="#christmas-dinner">Dec&nbsp;25&nbsp;meal<\/a><\/dt><dd><strong class="holiday-nowrap">≈&nbsp;\$238<\/strong>, Fogo de Chão; others from ≈&nbsp;\$100 \(September menu, as in our plan\)<\/dd><[^]*Alcove adds a 4% kitchen fee, counted here; the hotel&#39;s price already includes tax and tip\./);
   assert.match(page("2026-12-25"), /&nbsp;meal<[^]*id="christmas-dinner"/);
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });
@@ -1890,7 +1890,7 @@ test("San Diego Christmas Day dinner (read Dec 18): five places add up for 4, ta
   for (const x of [all(52), all(219.8), all(2 * 77), all(2 * 60 + 2 * 30), all(219.8) - all(192.5)]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
   assert.ok(tips.includes(`≈ $${day + card("jungle-bells").cost_low} to $${day + card("jungle-bells").cost_high}`));
   assert.equal(card("del-lightshow").free, true);
-  assert.match(page("2026-12-18"), /<dt><a href="#christmas-dinner">Dec&nbsp;25&nbsp;meal<\/a><\/dt><dd><strong class="holiday-nowrap">≈&nbsp;\$281<\/strong>, The Prado; others from ≈&nbsp;\$66 \(burgers, call first\)<\/dd>/);
+  assert.match(page("2026-12-18"), /<dt><a href="#christmas-dinner">Dec&nbsp;25&nbsp;meal<\/a><\/dt><dd><strong class="holiday-nowrap">≈&nbsp;\$281<\/strong>, The Prado; others from ≈&nbsp;\$66 \(burgers, as in our plan; call first\)<\/dd>/);
   assert.match(page("2026-12-25"), /&nbsp;meal<[^]*id="christmas-dinner"/);
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });
@@ -2653,7 +2653,7 @@ test("Las Vegas, Dec 24 and 25 (read Dec 19): totals follow the cards and the di
   // Closed on Christmas Day, so not in that day's plan.
   for (const it of city.christmas_days.items.filter((x) => x.dec25 === "closed" || !x.dec25)) assert.equal(plan("2026-12-25").includes(`"#${it.id}"`), false, it.id);
   assert.doesNotMatch(plan("2026-12-25"), /Thursday|Santa/);
-  // Its own pages give two opening times, so every Christmas Day line names both.
+  // Its own pages give two opening times, so the answer box says "open by 5 p.m.", true of both, and the list names both.
   assert.doesNotMatch(page("2026-12-25"), /4:30 to 10 p\.m\. on its calendar/);
   assert.doesNotMatch(page("2026-12-25").match(/<h3 id="dec-26-to-30">[^\n]*/)[0], /from 4:30 p\.m\./);
   assert.match(page("2026-12-25"), /Glittering Lights drive-through<\/a>, open by 5 p\.m\./);

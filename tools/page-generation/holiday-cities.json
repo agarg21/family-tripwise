@@ -2451,7 +2451,7 @@
         "low_note": "burgers, shared pizza",
         "row": {
           "pick": "The Prado",
-          "low_note": "burgers, call first"
+          "low_note": "burgers, as in our plan; call first"
         },
         "items": [
           {
@@ -2670,7 +2670,7 @@
               "until": "2026-12-13"
             },
             {
-              "text": "free train, snow and Santa, last night Dec 20. From Dec 21: {link:now-snowing|Now Snowing}, free to enter",
+              "text": "free train, snow and Santa, last night Dec 20. From Dec 21: {link:now-snowing|Now Snowing}, free to enter, rides extra",
               "from": "2026-12-14",
               "until": "2026-12-20"
             }
@@ -6196,7 +6196,8 @@
       },
       "christmas_dinner": {
         "row": {
-          "pick": "Rosen Plaza"
+          "pick": "Rosen Plaza",
+          "low_note": "reserve"
         },
         "until": "2026-12-25",
         "read": "2026-12-17",
@@ -6735,7 +6736,7 @@
           "fold_label": "More options: no car, a cheaper meal, skating, staying longer",
           "bullet": [
             {
-              "row": "zoo and a boat ride, or go free",
+              "row": "zoo (locals-day price) and a boat ride, or go free",
               "text": "{cost:river-boat+zoo-lights@2026-12-25} in tickets, or free",
               "until": "2026-12-24"
             }
@@ -9338,7 +9339,7 @@
       "answer_note": [
         "estimate; tax, fees, parking extra.",
         {
-          "text": "Leaves out ice! (unofficial ≈ $172, Dec 25) and two shows from ≈ $196",
+          "text": "Leaves out ice! (unofficial ≈ $172, Dec 25) and two shows from ≈ $196.",
           "until": "2026-12-23"
         },
         {
@@ -12451,7 +12452,7 @@
         },
         {
           "id": "rockefeller-tree",
-          "label": "Open on Christmas Day",
+          "label": "Open Christmas Day",
           "note": "lit all day; 7 more options",
           "from": "2026-12-15",
           "until": "2026-12-25",
@@ -19653,11 +19654,11 @@
       "answer_dates": true,
       "dates_note": [
         {
-          "text": "Estimated ticket totals for 4; food, transport extra. Plan on a car Dec 21 and 23. After Dec 25, skate rental is extra and you'll want a car.",
+          "text": "Estimated ticket totals for 4; food, transport extra. Plan on a car Dec 21 and 23. After Dec 25, skate rental is extra.",
           "until": "2026-12-21"
         },
         {
-          "text": "Estimated ticket totals for 4; food, transport extra. Plan on a car Dec 23. After Dec 25, skate rental is extra and you'll want a car.",
+          "text": "Estimated ticket totals for 4; food, transport extra. Plan on a car Dec 23. After Dec 25, skate rental is extra.",
           "from": "2026-12-22",
           "until": "2026-12-23"
         },
@@ -22198,7 +22199,7 @@
       "christmas_dinner": {
         "row": {
           "pick": "Fogo de Chão",
-          "low_note": "September menu"
+          "low_note": "September menu, as in our plan"
         },
         "until": "2026-12-25",
         "read": "2026-12-18",
@@ -22369,11 +22370,11 @@
       "party": "2 adults + 2 kids, ages 4 and 8",
       "answer_note": [
         {
-          "text": "estimate, fees may apply: Ethel M's garden to Oasis rink. Magical Forest from ≈ $100, Enchant ≈ $158: unofficial.",
+          "text": "estimate, cactus garden to ice rink; fees may apply. Not counted: Magical Forest, Enchant (no official price).",
           "until": "2026-12-27"
         },
         {
-          "text": "estimate, fees may apply: Ethel M's garden to Oasis rink. Magical Forest from ≈ $100: unofficial.",
+          "text": "estimate, cactus garden to ice rink; fees may apply. Not counted: Magical Forest (no official price).",
           "from": "2026-12-28",
           "until": "2027-01-01"
         },
