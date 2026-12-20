@@ -48,7 +48,7 @@
           "ids": [],
           "why": [
             {
-              "text": "three days, {cost:holiday-wonderland+swiss-winter-village} in tickets. Monday is free. Our estimate for 2 adults and kids 4 and 8; a car, parking, food and any Swiss village rides are extra. Staying to Dec 25? With our Dec 24 and 25 plan, all five days come to {cost:holiday-wonderland+swiss-winter-village+jungle-bells}.",
+              "text": "three days, {cost:holiday-wonderland+swiss-winter-village} in tickets. Monday is free. Our estimate for 2 adults and kids 4 and 8; a car, parking, food and any Swiss village rides are extra.",
               "until": "2026-12-21"
             },
             {
@@ -57,9 +57,15 @@
               "until": "2026-12-22"
             },
             {
-              "text": "today, {cost:swiss-winter-village} in tickets. Our estimate for 2 adults and kids 4 and 8; parking, rides and food are extra.",
+              "text": "today, {cost:swiss-winter-village} in tickets. Our estimate for 2 adults and kids 4 and 8; a car, parking, food and any rides are extra.",
               "from": "2026-12-23",
               "until": "2026-12-23"
+            }
+          ],
+          "more": [
+            {
+              "text": "Staying to Dec 25? With our Dec 24 and 25 plan, all five days come to {cost:holiday-wonderland+swiss-winter-village+jungle-bells} in tickets.",
+              "until": "2026-12-21"
             }
           ],
           "until": "2026-12-23",
@@ -9188,7 +9194,7 @@
           "ids": [],
           "why": [
             {
-              "text": "three days, {cost:building-museum-rink+zoolights} in tickets. Tuesday is free. Our estimate for 2 adults and kids 4 and 8. Food, parking and getting there are extra, and Metro is slower to Dec 30. Staying to Dec 25? With our Dec 24 and 25 plan, all five days come to {cost:building-museum-rink+zoolights+washington-harbour-rink}.",
+              "text": "three days, {cost:building-museum-rink+zoolights} in tickets. Tuesday is free. Our estimate for 2 adults and kids 4 and 8. Food, parking and getting there are extra, and Metro is slower to Dec 30.",
               "until": "2026-12-21"
             },
             {
@@ -9200,6 +9206,12 @@
               "text": "today, {cost:zoolights} in tickets, for tonight's lights. Our estimate for 2 adults and kids 4 and 8. Food, parking and getting there are extra, and Metro is slower to Dec 30.",
               "from": "2026-12-23",
               "until": "2026-12-23"
+            }
+          ],
+          "more": [
+            {
+              "text": "Staying to Dec 25? With our Dec 24 and 25 plan, all five days come to {cost:building-museum-rink+zoolights+washington-harbour-rink} in tickets.",
+              "until": "2026-12-21"
             }
           ],
           "until": "2026-12-23",
@@ -12256,7 +12268,7 @@
           "ids": [],
           "why": [
             {
-              "text": "three days, {cost:amnh-origami-tree} in tickets, all for the museum on Monday. Our estimate for 2 adults and kids 4 and 8 from outside New York State. Food and subway fares are extra. Staying to Dec 25? With our Dec 24 and 25 plan, all five days come to {cost:amnh-origami-tree+herald-christmas-carousel}.",
+              "text": "three days, {cost:amnh-origami-tree} in tickets, all for the museum on Monday. Our estimate for 2 adults and kids 4 and 8 from outside New York State. Food and subway fares are extra.",
               "until": "2026-12-21"
             },
             {
@@ -12268,6 +12280,12 @@
               "text": "a day with no paid tickets. Food and subway fares are extra.",
               "from": "2026-12-23",
               "until": "2026-12-23"
+            }
+          ],
+          "more": [
+            {
+              "text": "Staying to Dec 25? With our Dec 24 and 25 plan, all five days come to {cost:amnh-origami-tree+herald-christmas-carousel} in tickets.",
+              "until": "2026-12-21"
             }
           ],
           "until": "2026-12-23",
@@ -12350,11 +12368,11 @@
               "label": "One big outing",
               "text": [
                 {
-                  "text": "{link:bronx-zoo|the Bronx Zoo's holiday lights}, every night to Wednesday, {cost:bronx-zoo} with an any-night ticket; dated ones cost less. Come from 1 p.m. to see animals too. Or, Tuesday and Wednesday, {link:nybg-train-show|the Botanical Garden's train show}, {cost:nybg-train-show}.",
+                  "text": "{link:bronx-zoo|the Bronx Zoo's holiday lights}, every night to Wednesday, {cost:bronx-zoo} with a ticket for any night; dated ones cost less. Come from 1 p.m. to see animals too. Or, Tuesday and Wednesday, {link:nybg-train-show|the Botanical Garden's train show}, {cost:nybg-train-show}.",
                   "until": "2026-12-22"
                 },
                 {
-                  "text": "{link:bronx-zoo|the Bronx Zoo's holiday lights}, {cost:bronx-zoo} with an any-night ticket; dated ones cost less. Come from 1 p.m. to see animals too. Or {link:nybg-train-show|the Botanical Garden's train show}, {cost:nybg-train-show}.",
+                  "text": "{link:bronx-zoo|the Bronx Zoo's holiday lights}, {cost:bronx-zoo} with a ticket for any night; dated ones cost less. Come from 1 p.m. to see animals too. Or {link:nybg-train-show|the Botanical Garden's train show}, {cost:nybg-train-show}.",
                   "from": "2026-12-23",
                   "until": "2026-12-23"
                 }

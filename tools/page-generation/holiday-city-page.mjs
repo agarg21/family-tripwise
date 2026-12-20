@@ -91,7 +91,7 @@ export function validateHolidayCity(city) {
   if (/\{(?:cost|link|url|meal)/.test(copyText.replace(COST_TOKEN, "").replace(LINK_TOKEN, "").replace(URL_TOKEN, "").replace(MEAL_TOKEN, "")) || /\{(?:cost|link|url|meal):/.test(JSON.stringify({ ...city, highlights: [], picks: [] }))) errors.push("a cost or link token is misspelled or outside highlights and picks");
   for (const p of city.picks) for (const id of p.ids) if (!city.events.some((ev) => ev.id === id)) errors.push(`pick ${p.label}: unknown ${id}`);
   // The same silent blank in a pick's own text (San Diego, 12-18: the plan lead was empty Dec 28 to 30).
-  for (const p of city.picks) if ([p.why, ...(p.lines ?? []).map((x) => x.text)].flat().some((x) => typeof x === "object" && !ISO.test(x?.until ?? ""))) errors.push(`pick ${p.label}: each dated part needs an until date`);
+  for (const p of city.picks) if ([p.why, p.more, ...(p.lines ?? []).map((x) => x.text)].flat().some((x) => typeof x === "object" && !ISO.test(x?.until ?? ""))) errors.push(`pick ${p.label}: each dated part needs an until date`);
   return errors;
 }
 
@@ -663,7 +663,8 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   // fold: lesser options close under one line (fold_label), so the days and the rain plan stay short on a phone (design P2, San Antonio 12-19).
   const planList = (lines) => `<ul class="holiday-pick-lines">${lines.filter((x) => (x.steps ? !x.until || today <= x.until : copy(x.text))).map(planLine).join("")}</ul>`;
   const planFold = (p) => (p.fold_label ? `<details class="holiday-news-more"><summary>${e(p.fold_label)}</summary>${planList(p.lines.filter((x) => x.fold))}</details>` : "");
-  const planBlock = (p) => `        <div class="holiday-plan${p.two_days ? " holiday-plan-two" : ""}"><h3 id="${planId(p)}">Plans for ${e(p.label)}</h3><p>${boldPrices(upper(copy(p.why)))}</p>${planList(p.lines.filter((x) => !x.fold))}${planFold(p)}</div>\n`;
+  // more: a second dated line under the intro, such as the total for a longer stay.
+  const planBlock = (p) => `        <div class="holiday-plan${p.two_days ? " holiday-plan-two" : ""}"><h3 id="${planId(p)}">Plans for ${e(p.label)}</h3><p>${boldPrices(upper(copy(p.why)))}</p>${copy(p.more) ? `<p>${boldPrices(copy(p.more))}</p>` : ""}${planList(p.lines.filter((x) => !x.fold))}${planFold(p)}</div>\n`;
   const picksAll = city.picks.filter((p) => (!p.until || today <= p.until) && !(p.from && today < p.from)).map((p) => {
     const list = p.ids.map(byId).filter((ev) => ev && !closedToday.has(ev.id) && (!p.sensory || today <= ev.sensory_until));
     if (p.lines) return { plan: planBlock(p), inDays: p.in_days };
