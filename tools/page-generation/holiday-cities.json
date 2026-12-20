@@ -17727,6 +17727,14 @@
             "dec24": "7:30 to 8 p.m.; no Christmas notice, so check first",
             "dec25": "open",
             "dec25_note": "7:30 to 8 p.m.; listed as open by Mommy Poppins, but check first"
+          },
+          {
+            "id": "light-of-christmas-drive-thru",
+            "short": "Rate Field drive-thru lights",
+            "read": "2026-12-20",
+            "dec24": "open, per the organizer; usual hours 5 to 9 p.m. Stay in your car; buy the ticket online first",
+            "dec25": "open",
+            "dec25_note": "open, per the organizer; usual hours 5 to 9 p.m. Stay in your car; buy the ticket online first"
           }
         ],
         "day_lead": "The Field, Griffin, Art Institute, Adler and Children's Museum are closed; we couldn't confirm Shedd's hours. The zoo and Skydeck say they open 365 days a year.",
@@ -18540,22 +18548,31 @@
           "end_on": "2027-01-03",
           "free": false,
           "kids": [
-            "A drive-thru light show you watch from your own car",
-            "Every car needs a ticket bought online before the gate; none sold at the entrance"
+            "A drive-thru light show you watch from your own car, music on 87.9 FM",
+            "One ticket covers the whole car, per the organizer; buy it online before the gate, none sold at the entrance"
           ],
           "extra_label": "Prices",
-          "extra": "Admission $29.99 to $39.99 a ticket, taxes and fees included; the page doesn't say per car or per person. Extras: Holiday Trolley Tour $99.99 a person; Fast Plus 2X Pass $49.99 to $59.99 (basis not stated).",
+          "extra": "Admission $29.99 to $39.99 a ticket, taxes and fees included; one ticket per car, per the organizer's home page. Extras: Holiday Trolley Tour $99.99 a person; Fast Plus 2X Pass $49.99 to $59.99 (basis not stated).",
           "extra_stale": "Admission, trolley tour and Fast Plus prices vary by night; check live.",
+          "cost_low": 30,
+          "cost_high": 40,
+          "cost_basis": "one ticket per car, fees included",
+          "extra_observed_on": "2026-12-14",
+          "table_place": "Rate Field, the White Sox ballpark",
+          "table_cost_note": "per car, fees included; car needed",
+          "price_observed_on": "2026-12-14",
           "cost_priced": "Tickets cost less early in the week.",
-          "ticket_price": "$29.99 to $39.99 a ticket",
-          "ticket_price_note": "per car or per person not stated",
           "cost_note": "Online only; buy before you reach the gate. The organizer lists no discounts.",
-          "watch": "No closed dates are listed, including Christmas Eve and Day, so check before those nights. Park before you buy: tickets can't be bought at the entrance.",
-          "observed_on": "2026-12-14",
+          "watch": "The organizer says it is open on Dec 24, 25 and 31 and on Jan 1. Park before you buy: tickets can't be bought at the entrance.",
+          "observed_on": "2026-12-20",
           "sources": [
             {
               "label": "Light of Christmas: Chicago (read Dec 14)",
               "url": "https://lightofchristmas.com/locations/chicago/"
+            },
+            {
+              "label": "Light of Christmas home page (read Dec 20)",
+              "url": "https://lightofchristmas.com/"
             },
             {
               "label": "Choose Chicago listing (read Nov 30)",
@@ -19566,7 +19583,7 @@
         {
           "until": "2026-12-21",
           "name": "Drive-thru lights",
-          "text": "Light of Christmas at Rate Field, 5 to 9 p.m. through Jan 3: $29.99 to $39.99 a ticket (per car or per person not stated), fees included, online only (checked Dec 14).",
+          "text": "Light of Christmas at Rate Field, 5 to 9 p.m. through Jan 3: ≈ $30 to $40 for the whole car, fees included, online only (prices checked Dec 14); open Christmas Eve and Day (checked Dec 20).",
           "href": "#light-of-christmas-drive-thru"
         },
         {
