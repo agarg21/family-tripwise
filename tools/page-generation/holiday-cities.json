@@ -1305,6 +1305,7 @@
           "start_on": "2026-11-20",
           "end_on": "2027-01-03",
           "table_when": "Nightly Nov 20 to Jan 3, 5-9 p.m.",
+          "answer_short": "nightly to Jan 3",
           "answer_when": "nightly 5-9 p.m. to Jan 3",
           "free": true,
           "cost_note": "Free: the Del lists the light show as complimentary. Parking is not included.",
@@ -2358,7 +2359,6 @@
       ],
       "news_limit": 3,
       "news_title": "This season's updates",
-      "answer_free_limit": 2,
       "new_years": {
         "until": "2026-12-31",
         "answer": "a noon countdown in Escondido, an early fireworks countdown at LEGOLAND and 9 p.m. fireworks at SeaWorld",
@@ -6003,7 +6003,6 @@
           "going to LEGOLAND Florida more than once, compared with day tickets"
         ]
       ],
-      "answer_free_limit": 3,
       "news_limit": 3,
       "new_years": {
         "until": "2026-12-31",
@@ -9078,7 +9077,6 @@
           ]
         }
       ],
-      "answer_free_limit": 3,
       "new_years": {
         "answer_short": "Free Kids Countdown downtown at 8 p.m.",
         "until": "2026-12-31",
@@ -9358,7 +9356,6 @@
       "things_label": "A Washington, DC day plan with kids",
       "stay_href": "../where-to-stay/washington-dc-family-hotels.html",
       "stay_label": "Family hotels in Washington, DC",
-      "answer_free_limit": 3,
       "news": [
         {
           "until": "2026-12-28",
@@ -12389,6 +12386,10 @@
         "tax_rate": 0.1,
         "tip_rate": 0.2,
         "fee_note": "The three Founding Farmers places add a 5% surcharge, counted here",
+        "row": {
+          "pick": "Fishers & Bakers",
+          "low_note": "burgers, regular menu"
+        },
         "more_label": "Dec 24 to 26, outings and one dinner: ≈ $310 for 4. Plus three more places",
         "sources_note": "from the restaurants' own pages, two local guides and the DC tax office; one phone number comes from OpenTable",
         "lead_all_in": true,
@@ -12407,7 +12408,6 @@
       "table_note": "Estimates, not quotes; tax, fees or parking may be added, see each card.",
       "things_href": "../things-to-do/new-york-city-with-kids.html",
       "stay_href": "../where-to-stay/new-york-city-with-kids.html",
-      "answer_free_limit": 3,
       "compact_cards": true,
       "news_limit": 4,
       "highlights": [
@@ -13893,6 +13893,7 @@
           "table_place": "Grand Central Terminal, Midtown",
           "dates": "Open now through Feb 21, 2027, per the museum's 2026 sponsor deck; its visitor pages give no closing date. Gallery hours: weekdays 10 a.m. to 7:30 p.m., weekends 10 a.m. to 6 p.m. Closed Christmas Day, New Year's Day, MLK Day and Presidents' Day, per the museum.",
           "table_when": "Through Feb 21, 2027, per the museum",
+          "answer_short": "to Feb 21, per the museum",
           "answer_when": "through Feb 21, 2027, per the museum",
           "start_on": "2026-11-13",
           "end_on": "2027-02-21",
@@ -13997,7 +13998,6 @@
         },
         {
           "id": "hudson-yards-santa",
-          "answer_tag": "weekdays",
           "name": "Here Comes Santa at Hudson Yards",
           "table_name": "Santa at Hudson Yards",
           "place": "The Shops at Hudson Yards, Level 3 (by lululemon), Manhattan's West Side",
@@ -17849,6 +17849,7 @@
           "start_on": "2026-11-08",
           "end_on": "2026-12-24",
           "table_when": "Nov 8 to Dec 24",
+          "answer_short": "in Bolingbrook, to Dec 24",
           "answer_when": "to Dec 24, in Bolingbrook (suburbs)",
           "free": true,
           "cost_note": "Free: a free 4x6 photo with Santa and a free video; extra photo packages cost more (no price posted).",
@@ -19161,7 +19162,6 @@
         }
       ],
       "table_note": "Estimates, not quotes; we don't know whether tax or fees are added.",
-      "answer_free_limit": 4,
       "snow_links": [
         [
           "../ski/skiing-near-chicago-with-kids.html",
@@ -19504,7 +19504,6 @@
       "stay_href": "../where-to-stay/boston-family-hotels.html",
       "stay_label": "Family hotels in Boston",
       "answer_free_skip_highlights": true,
-      "answer_free_limit": 4,
       "highlights": [
         {
           "id": "faneuil-lighting",
@@ -24014,7 +24013,6 @@
       "answer_dates": true,
       "dates_note": "Estimated ticket totals for 4; food, parking extra. Plan on a car.",
       "sort_outside": true,
-      "answer_free_limit": 3,
       "news_limit": 3,
       "news": [
         {

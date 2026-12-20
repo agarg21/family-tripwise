@@ -142,7 +142,7 @@ test("San Antonio: family ranges follow their published prices and stale reads h
   assert.match(html, /≈ \$32 to \$200/);
   assert.match(html, /No strollers, ice chests or carriers/
   );
-  assert.match(html, /5 more below/); // two free Dec 26 to 31 outings added Dec 19
+  assert.match(html, /<a class="holiday-nowrap" href="#holiday-table-title">6 more free<\/a>/); // names 2 of 8 (design P2, 12-20)
   // Dec 14-15 reads: the zoo costs ≈ $32 only on Christmas Day; dollars hold to Jan 14 and hide after.
   const zoo = (d) => holidayCityPage("san-antonio", data, d).match(/id="zoo-lights"[\s\S]*?<\/article>/)[0];
   assert.match(zoo("2026-12-24"), /≈ \$108 to \$142/);
@@ -1572,10 +1572,38 @@ test("New York's answer box folds the skating line into Free once it would pass 
     assert.equal(box(day).match(/with your own skates/g).length, 1, day);
     assert.match(box(day), /#bryant-park-rink/, day);
   }
-  assert.match(box("2026-12-18"), /Bryant Park ice rink<\/a> with your own skates; \d+ more below<\/li>/);
-  assert.match(box("2026-12-18"), /Hudson Yards<\/a> \(weekdays\);/);
+  assert.match(box("2026-12-18"), /Bryant Park ice rink<\/a> with your own skates; <a class="holiday-nowrap" href="#holiday-table-title">\d+ more free<\/a><\/li>/);
   const words = box("2026-12-18").match(/<strong>Free:<\/strong>[\s\S]*?<\/li>/)[0].replace(/<[^>]+>/g, "").split(/\s+/).length;
   assert.ok(words <= 32, `${words} words`);
+});
+
+test("every answer box names at most three free outings and counts the rest from the table (design P2, 12-20)", () => {
+  const data = holidayCitiesData();
+  let capped = 0;
+  for (const slug of Object.keys(data.cities)) {
+    for (const day of ["2026-12-20", "2026-12-21", "2026-12-25", "2026-12-26", "2027-01-01", "2027-01-05", "2027-01-20"]) {
+      const html = holidayCityPage(slug, data, day);
+      const line = html.split('id="holiday-answer"')[1]?.split("</section>")[0].match(/<li><strong>Free:<\/strong>([\s\S]*?)<\/li>/)?.[1];
+      if (!line) continue;
+      const named = line.match(/<a href="#[^"]+">/g) ?? [];
+      const more = Number(line.match(/(\d+) more free/)?.[1] ?? 0);
+      assert.ok(named.length >= 1 && named.length <= 3, `${slug} ${day}: ${named.length} named`);
+      if (!more) continue;
+      capped += 1;
+      assert.equal(named.length, 2, `${slug} ${day}`);
+      assert.ok(more >= 2, `${slug} ${day}: "${more} more" saves nothing`);
+      assert.match(html, /<h2 id="holiday-table-title">/, `${slug} ${day}: the link has a target`);
+      // The count never promises more free outings than the table lists.
+      const free = (html.split('id="holiday-table-title"')[1].split("</table>")[0].match(/<td class="holiday-cost">(?:(?!<\/td>)[\s\S])*?\bfree\b/gi) ?? []).length;
+      assert.ok(named.length + more <= free, `${slug} ${day}: ${named.length + more} claimed, ${free} in the table`);
+    }
+  }
+  assert.ok(capped >= 8);
+});
+
+test("DC's Christmas meal row leads with our pick and says the low price is the regular menu", () => {
+  const box = holidayCityPage("washington-dc", holidayCitiesData(), "2026-12-20").split('id="holiday-answer"')[1].split("</section>")[0];
+  assert.match(box, /≈&nbsp;\$194<\/strong>, our pick; others ≈&nbsp;\$98 \(burgers, regular menu\) to \$302/);
 });
 
 test("every city page shows its photo beside the h1 on desktop and once as the phone banner (design P2, 12-17)", () => {
@@ -1788,7 +1816,7 @@ test("DC Christmas Day dinner (read Dec 18): five places add up for 4, tax, surc
   assert.equal([...dc.matchAll(/with tax, tip and fee/g)].length, 3);
   assert.match(dc, /20% tip\. The three Founding Farmers places add a 5% surcharge, counted here\./);
   for (const x of [Math.round(143 * full), Math.round(2 * 57.5 * full), Math.round(2 * 81 * 1.3), 2 * 51 + 2 * 25, card("washington-harbour-rink").cost_low, day, day + card("zoolights").cost_low]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
-  assert.match(page("2026-12-18"), /<dt><a href="#christmas-dinner">Dec&nbsp;25&nbsp;meal<\/a><\/dt><dd><strong class="holiday-nowrap">≈&nbsp;\$98 to \$302<\/strong><\/dd>/);
+  assert.match(page("2026-12-18"), /<dt><a href="#christmas-dinner">Dec&nbsp;25&nbsp;meal<\/a><\/dt><dd><strong class="holiday-nowrap">≈&nbsp;\$194<\/strong>, our pick; others ≈&nbsp;\$98 \(burgers, regular menu\) to \$302<\/dd>/);
   assert.match(page("2026-12-25"), /&nbsp;meal<[^]*id="christmas-dinner"/);
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });
