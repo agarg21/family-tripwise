@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-20 transactions=10
-run: {id: 2026-12-20T15:03:59Z, started_at: 2026-12-20T15:03:59Z}
-last_public_release: 2487c8b7 12-20 Chicago + Las Vegas Christmas pages: Dec 21 to 23 day plans; before: 9154b69c Orlando, Boston, San Antonio
+today: 2026-12-20 transactions=11
+run: none
+last_public_release: 53e94c03 12-20 DC Christmas page: Kwanzaa week; before: 2487c8b7 Chicago + Las Vegas Dec 21 to 23 plans
 active: none
 
 ## Holds (what, unblock)
@@ -33,6 +33,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 144 in 12-19 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-20 15Z run (Dec 20 ET) G16 (live 53e94c03): the DC Christmas page has Kwanzaa week: free drop-in crafts at the African Art Museum on the Mall (Dec 26 to 31), the Anacostia museum (to Jan 1) and the DAR Museum (Dec 26), worked into the day plans. Integrity PASS_WITH_P3, persona 4.0, design 4.0 (c1). NEXT: G16 P2 (cap the "Free" bullet at 2 or 3 names); first run Dec 21 after 06:00 ET: G05 sweep, and add the African Art and DAR Kwanzaa events to /this-week/.
 - 12-20 14Z run (Dec 20 ET) G16 (live 2487c8b7): Chicago and Las Vegas have timed plans for Dec 21 to 23 (from ≈ $126 to $162; ≈ $142 to $162 for 4), so all 8 cities are done; Las Vegas's answer box is one row per date. Integrity PASS_WITH_P3 (c2), persona 4.00 and 3.83, design 3.86 and 4.0. NEXT: Kwanzaa week on the DC Christmas page; then G16 P2s; first run Dec 21 after 06:00 ET: G05 sweep.
 - 12-20 13Z run (Dec 20 ET) G16 (live 9154b69c): Orlando, Boston and San Antonio have timed plans for Dec 21 to 23 (≈ $50, ≈ $157 to $166, ≈ $92 for 4); San Antonio's answer box is one row per date. Also fixed: on Dec 25 its New Year plan would have used the zoo's one-day $8 price. Integrity PASS_WITH_P3 (c3), persona 3.92 to 4.0, design 4.0. NEXT: the same plan for Chicago and Las Vegas TODAY (add to PRE_PLANS in tools/holiday-cities.test.mjs; LV also needs answer_dates); then Kwanzaa on the DC Christmas page.
-- 12-20 12Z run (Dec 20 ET) G16 (live 84c7fc34): New York, DC and San Diego Christmas pages have timed plans for Dec 21 to 23 and a first row in the answer box (≈ $118, ≈ $114, ≈ $156 to $196 for 4), plus a five-day total to Dec 25. Integrity PASS_WITH_P3 (c2), persona 4.08 to 4.25, design 4.1. NEXT: the same plan for Orlando, San Antonio, Boston, Chicago, Las Vegas TODAY (add the city to PRE_PLANS in tools/holiday-cities.test.mjs); then Kwanzaa on the DC Christmas page.
