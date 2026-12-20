@@ -250,3 +250,21 @@ test("free New York carousel and San Antonio River Rally leave the page after th
   assert.ok(has("san-antonio-alamo-bowl-river-rally-2026", "2026-12-27"));
   assert.ok(!has("san-antonio-alamo-bowl-river-rally-2026", "2026-12-28"));
 });
+
+test("Dec 20 sweep: Kwanzaa week drops past days, and the noon countdowns leave after Dec 31", () => {
+  const on = (id, day) => {
+    const html = thisWeekPage(items.filter((i) => i.observed_on <= day), day);
+    const at = html.indexOf(`id="${id}"`);
+    return at < 0 ? "" : html.slice(at, html.indexOf("</article>", at));
+  };
+  const kwanzaa = "dc-anacostia-kwanzaa-2026";
+  assert.match(on(kwanzaa, "2026-12-21"), /drumming and dance at 1 p\.m\./);
+  assert.doesNotMatch(on(kwanzaa, "2026-12-27"), /Sat: opening/);
+  assert.match(on(kwanzaa, "2026-12-29"), /Tue Dec 29: make a drum/);
+  assert.doesNotMatch(on(kwanzaa, "2026-12-29"), /storytelling, then/);
+  assert.equal(on(kwanzaa, "2027-01-02"), "");
+  for (const id of ["boston-library-noon-countdowns-2026", "orlando-sunset-walk-noon-year-2026"]) {
+    assert.match(on(id, "2026-12-31"), /at noon/);
+    assert.equal(on(id, "2027-01-01"), "");
+  }
+});

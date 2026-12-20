@@ -2371,6 +2371,127 @@
         "catch": "Come early; no end time is posted. The football teams are Houston and Oregon.",
         "chip": "College football players and bands arrive by river boat, with cheerleaders."
       }
+    },
+    {
+      "id": "dc-anacostia-kwanzaa-2026",
+      "type": "event",
+      "city": "Washington, DC",
+      "title": "Kwanzaa week at a Smithsonian museum in Washington, DC: free drumming, stories and crafts",
+      "when": "Saturday, December 26, 2026 to Friday, January 1, 2027. Each day's program starts at noon at the Smithsonian's Anacostia Community Museum, 1901 Fort Place SE. The museum is open 10 a.m. to 5 p.m.",
+      "cost": "Free: the museum, every program and on-site parking.",
+      "booking": "Sign up online first. The museum requests it for the Dec 26 to 28 programs and recommends it for the workshops. Spaces are first come.",
+      "family": "Sat: opening ceremony, then drumming and dance at 1 p.m. Sun: actors turn visitors' stories into short plays. Mon: storytelling, then youth performers at 1 p.m. Tue: make a drum. Wed: decorate a bowl. Thu: weave a basket. Fri: paint a canvas. Workshops are for all ages. The museum is about 5 miles from the National Mall.",
+      "official_url": "https://anacostia.si.edu/kwanzaa",
+      "source_label": "Anacostia Community Museum, Celebrate Kwanzaa",
+      "more_sources": [
+        {
+          "label": "Smithsonian magazine: December guide to the museum",
+          "url": "https://www.smithsonianmag.com/blogs/anacostia-community-museum/2026/12/01/kwanzaa-at-the-anacostia-community-museum-and-more-your-december-guide-to-acm/"
+        },
+        {
+          "label": "Anacostia Community Museum, visit (read Dec 20)",
+          "url": "https://anacostia.si.edu/Visit"
+        }
+      ],
+      "observed_on": "2026-12-18",
+      "starts_on": "2026-12-26",
+      "sort_on": "2026-12-26",
+      "expires_on": "2027-01-01",
+      "third_party": false,
+      "post": {
+        "when": "Sat Dec 26 to Fri Jan 1, from noon daily. Anacostia Community Museum, 1901 Fort Place SE.",
+        "cost": "Free, with free parking.",
+        "catch": "Sign up online first; spaces are first come. It's about 5 miles from the National Mall.",
+        "chip": "Drumming and dance Saturday, stories Monday, drum-making Tuesday. Workshops are for all ages."
+      },
+      "changes": [
+        {
+          "from_on": "2026-12-27",
+          "family": "Sun Dec 27: actors turn visitors' stories into short plays. Mon: storytelling, then youth performers at 1 p.m. Tue: make a drum. Wed: decorate a bowl. Thu: weave a basket. Fri: paint a canvas. Workshops are for all ages. The museum is about 5 miles from the National Mall.",
+          "post": {
+            "when": "To Fri Jan 1, from noon daily. Anacostia Community Museum, 1901 Fort Place SE.",
+            "chip": "Stories Monday, drum-making Tuesday, basket weaving Thursday. Workshops are for all ages."
+          }
+        },
+        {
+          "from_on": "2026-12-29",
+          "booking": "Sign up online first: the museum recommends it. Spaces are first come.",
+          "family": "Tue Dec 29: make a drum. Wed: decorate a bowl. Thu: weave a basket. Fri: paint a canvas. Workshops are for all ages. The museum is about 5 miles from the National Mall.",
+          "post": {
+            "chip": "Make a drum Tuesday, decorate a bowl Wednesday, weave a basket Thursday. For all ages."
+          }
+        }
+      ]
+    },
+    {
+      "id": "boston-library-noon-countdowns-2026",
+      "type": "event",
+      "city": "Boston",
+      "title": "New Year's Eve at noon, Boston: free countdown parties at four public libraries",
+      "when": "Thursday, December 31, 2026. Egleston Square 10:45 a.m. to noon; South Boston and the North End 11:30 a.m. to 12:15 p.m.; Hyde Park 11:30 a.m. to 12:30 p.m.",
+      "cost": "Free: the library lists no charge.",
+      "booking": "The listings we read don't mention sign-up. Call your branch before you go.",
+      "family": "Egleston Square, about ages 2 to 7: crafts, then live music with Little Groove at 11:20. South Boston, ages 3 to 7: party hats, balloon games and a mini dance party. North End, about ages 4 to 10: a grown-up stays. Hyde Park: stories and a craft, for families, not large groups.",
+      "official_url": "https://bpl.bibliocommons.com/v2/events?local_start=&q=new+year",
+      "source_label": "Boston Public Library events",
+      "more_sources": [
+        {
+          "label": "ExploreBoston: Egleston Square party (read Dec 20)",
+          "outside": true,
+          "url": "https://exploreboston.com/events/noon-years-eve-party-featuring-little-groove-at-the-egleston-square-branch/"
+        },
+        {
+          "label": "ExploreBoston: South Boston party (read Dec 20)",
+          "outside": true,
+          "url": "https://exploreboston.com/events/noon-years-eve-party-at-the-south-boston-branch/"
+        },
+        {
+          "label": "ExploreBoston: Hyde Park party (read Dec 20)",
+          "outside": true,
+          "url": "https://exploreboston.com/events/new-years-eve-noon-celebration-at-the-hyde-park-branch/"
+        }
+      ],
+      "observed_on": "2026-12-16",
+      "starts_on": "2026-12-31",
+      "sort_on": "2026-12-31",
+      "expires_on": "2026-12-31",
+      "third_party": false,
+      "post": {
+        "when": "Thu Dec 31. Egleston Square from 10:45 a.m.; South Boston, North End and Hyde Park from 11:30 a.m.",
+        "cost": "Free.",
+        "catch": "Each branch sets its own ages, about 2 to 10. Call first: the listings don't mention sign-up.",
+        "chip": "Crafts, stories, music or balloon games, depending on the library. Countdown at noon, then home for a nap."
+      }
+    },
+    {
+      "id": "orlando-sunset-walk-noon-year-2026",
+      "type": "event",
+      "city": "Orlando",
+      "title": "New Year's Eve at noon near Orlando: free kids' party in Kissimmee with a confetti blast",
+      "when": "Thursday, December 31, 2026, 11:30 a.m. to 1 p.m., with confetti at noon. Promenade at Sunset Walk, 3251 Margaritaville Blvd, Kissimmee.",
+      "cost": "Free, with free parking. Food is extra.",
+      "booking": "No ticket or sign-up is mentioned.",
+      "family": "A DJ, sing-alongs with Mr. Harley, street performers and party favors while they last, per Orlando on the Cheap, a local guide. It calls the party right for all ages.",
+      "official_url": "https://sunsetwalk.com/events/happy-noon-year-kids-party/",
+      "source_label": "Promenade at Sunset Walk, Happy Noon Year Kids' Party",
+      "more_sources": [
+        {
+          "label": "Orlando on the Cheap (read Dec 20)",
+          "outside": true,
+          "url": "https://orlandoonthecheap.com/kids-happy-noon-year-party-at-sunset-walk/"
+        }
+      ],
+      "observed_on": "2026-12-16",
+      "starts_on": "2026-12-31",
+      "sort_on": "2026-12-31",
+      "expires_on": "2026-12-31",
+      "third_party": false,
+      "post": {
+        "when": "Thu Dec 31, 11:30 a.m. to 1 p.m. Promenade at Sunset Walk, Kissimmee.",
+        "cost": "Free, with free parking.",
+        "catch": "Party favors only while they last, says a local guide. Food is extra.",
+        "chip": "Confetti at noon, a DJ and sing-alongs. Little kids get a countdown without the late night."
+      }
     }
   ]
 }
