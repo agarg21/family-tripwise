@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-20 transactions=2
-run: {id: 2026-12-20T07:03:55Z, started_at: 2026-12-20T07:03:55Z}
-last_public_release: e83eb072 12-20 Orlando, Boston, Chicago plans for Jan 1 to 3; before: 0ff86307 NYC, DC, San Diego
+today: 2026-12-20 transactions=3
+run: none
+last_public_release: 7ae72ce4 12-20 Las Vegas, San Antonio plans for Jan 1 to 3; before: e83eb072 Orlando, Boston, Chicago
 active: none
 
 ## Holds (what, unblock)
@@ -33,6 +33,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 144 in 12-19 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-20 06Z run (Dec 20 ET) G16 row 9 (live e83eb072): Orlando, Boston and Chicago have Jan 1 to 3 day plans (≈ $174 plus tax, $80, $153 to $173) with what's open and closed on New Year's Day. Integrity PASS_WITH_P3 (c2), persona 3.92, design 4.1. NEXT: first run after 06:00 ET: G05 sweep (Dec 21 posts); then SC4 (cam tile at night, live gap on 81 ski pages) or Jan 1 to 3 plans for LV, SA; after the Dec 20 resort-status read check its "NOAA check" log line; from Dec 21 `plan_bullet` first, then NYC and Chicago ski open lines (HOLDS).
+- 12-20 07Z run (Dec 20 ET) G16 row 9 (live 7ae72ce4): Las Vegas (≈ $92) and San Antonio (≈ $185 to $219) have Jan 1 to 3 day plans; all 8 cities now do. Integrity PASS (c3), persona 4.0 to 4.1, design 4.0 and 3.86. NEXT: first run after 06:00 ET: G05 sweep (Dec 21 posts); then SC4 (cam tile at night, live gap on 81 ski pages); after the Dec 20 resort-status read check its "NOAA check" log line; from Dec 21 `plan_bullet` first, then NYC and Chicago ski open lines (HOLDS).
+- 12-20 06Z run (Dec 20 ET) G16 row 9 (live e83eb072): Orlando, Boston and Chicago have Jan 1 to 3 day plans (≈ $174 plus tax, $80, $153 to $173) with what's open and closed on New Year's Day. Integrity PASS_WITH_P3 (c2), persona 3.92, design 4.1.
 - 12-20 05Z run (first of Dec 20 ET) G16 row 9 (live 0ff86307): New York, DC and San Diego have Jan 1 to 3 day plans (≈ $178, $40, $332 to $352) with what's closed on New Year's Day; DC's New Year's Eve list now says Metro is free from 8 p.m. Integrity PASS_WITH_P3, persona 4.08, design 4.1.
-- 12-20 04Z run (Dec 19 ET) G16 row 12 (live b6e5d8fb): DC ski page says what is open (Bryce, Massanutten, Wintergreen opened Dec 19; Liberty, Whitetail, Wisp not yet), holiday-week totals ($291 Bryce) and Bryce's Christmas hours; code reads update it daily. Integrity PASS_WITH_P3 (c2), persona 3.83, design 3.86.

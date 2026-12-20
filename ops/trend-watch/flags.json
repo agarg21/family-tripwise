@@ -1,42 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-5705eed6e5",
-      "city": "San Diego",
-      "title": "Super Saturday brings crowds as shoppers race for last-minute gifts",
-      "links": [
-        {
-          "outlet": "FOX 5 San Diego (local news)",
-          "url": "https://fox5sandiego.com/news/local-news/san-diego/super-saturday-holiday-shopping-rush/",
-          "published": "2026-12-20T06:46Z"
-        }
-      ],
-      "first_seen": "2026-12-20T07:04Z",
-      "signals": {
-        "fit": [
-          "city:San Diego",
-          "topic:holiday"
-        ],
-        "novelty": [
-          "published<24h"
-        ],
-        "momentum": [
-          "buzz:crowds"
-        ],
-        "actionable": [
-          "date:saturday",
-          "place:mission valley mall"
-        ]
-      },
-      "matched_terms": [
-        "holiday",
-        "crowds"
-      ],
-      "score": 8,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
