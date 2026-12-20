@@ -1022,7 +1022,7 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   // Closed on Dec 24 stays out of the open list (persona P2, 12-01).
   assert.match(chiEve, /Not on:<\/strong> <a href="#zoolights">[^<]*<\/a>; <a href="#holiday-magic">[^<]*<\/a> \(not on its event dates\)\./);
   assert.doesNotMatch(chiEve.split("Not on:")[0], /#zoolights|#holiday-magic/);
-  assert.deepEqual([...chiDay.split("Not on:")[0].matchAll(/<li><span>(?:<strong>[^<]*<\/strong> )?<a href="#([^"]+)"/g)].map((m) => m[1]), ["lincoln-park-zoo-day", "morton-illumination", "chicago-christmas-tree", "art-on-the-mart", "maggie-daley-ribbon", "skydeck-holidays"]);
+  assert.deepEqual([...chiDay.split("Not on:")[0].matchAll(/<li><span>(?:<strong>[^<]*<\/strong> )?<a href="#([^"]+)"/g)].map((m) => m[1]), ["lincoln-park-zoo-day", "morton-illumination", "chicago-christmas-tree", "art-on-the-mart", "garfield-winter-show", "maggie-daley-ribbon", "skydeck-holidays"]);
   // Firm hours first; outings without posted Eve hours sit under their own label; the children's museum posts hours since the Dec 17 read.
   const [firm, check] = chiEve.split("No hours posted, so check first:");
   assert.match(firm, /#morton-illumination/);
@@ -1033,13 +1033,16 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   const ribbon = data.cities.chicago.events.find((ev) => ev.id === "maggie-daley-ribbon");
   assert.equal(4 * 21, ribbon.cost_high);
   for (const card of [chiEve, chiDay]) assert.match(card, /#maggie-daley-ribbon">[^\n]*?≈ \$84<\/strong>[^\n]*? Holiday price, skates included/);
-  assert.match(chiDay, /read Dec 1\d to Dec 19/);
+  assert.match(chiDay, /read Dec 1\d to Dec 20/);
   assert.match(chiDay, /Our pick for under 6:<\/strong> <a href="#lincoln-park-zoo-day">[^\n]*#skydeck-holidays">[^\n]*From ≈ \$112<[^\n]*per Mommy Poppins/);
   // The arboretum card prices its night lights; its grounds are free on Christmas Day, so $88 never shows here.
   assert.match(chiDay, /#morton-illumination">[^<]*<\/a><\/span> <strong class="holiday-day-cost">Free<\/strong> <span class="holiday-day-when">Daytime walk,[^<]*Children(&#39;|')s Garden closed; no light show\.</);
   assert.doesNotMatch(chiEve + chiDay, /\$88|#cta-holiday-train|#metra-holiday-train|#navy-pier-nye-fireworks/);
   assert.match(chiDay, /Not on:[^\n]*#ccm-winter-weeks[^\n]*#griffin-msi[^\n]*#winter-wonderfest[^\n]*#chicago-lightscape[^\n]*#zoolights[^\n]*#holiday-magic/);
-  assert.match(chiDay, /more outings in season post no holiday hours<[^\n]*#garfield-winter-show[^\n]*#light-of-christmas-drive-thru/);
+  // Dec 20: the Park District lists Garfield Park open on Dec 25, so it left the no-hours list for the open list.
+  assert.match(chiDay, /No holiday hours posted: [^\n]*#light-of-christmas-drive-thru/);
+  assert.doesNotMatch(chiDay.split("No holiday hours posted:")[1], /#garfield-winter-show/);
+  assert.match(chiDay.split("Not on:")[0], /#garfield-winter-show/);
   assert.equal(chiDays("2026-12-25").length, 1);
   assert.doesNotMatch(holidayCityPage("chicago", data, "2026-12-25"), /Thu Dec 24|Christmas Eve and Day hours/);
   const chiBad = (it) => validateChristmasDays({ ...data.cities.chicago, christmas_days: { until: "2026-12-25", items: [it] } }).join();
@@ -2880,6 +2883,33 @@ test("Orlando, indoor places on Christmas Day (read Dec 20): costs for kids 4 an
   }
   assert.doesNotMatch(page("2026-12-26"), /christmas-open|Museum of Illusions/);
   for (const kids of [[0], [0, 12]]) assert.match(validateChristmasOpen({ ...city, christmas_open: { ...b, items: [{ ...b.items[0], kids }] } }).join(), /adult and child prices/);
+});
+
+test("Chicago, indoor places on Christmas Day (read Dec 20): a free place first, costs for kids 4 and 8, the rain plan uses the table, leaves after Dec 25", () => {
+  const city = data.cities.chicago, b = city.christmas_open;
+  const page = (d) => holidayCityPage("chicago", data, d).replaceAll("&nbsp;", " ");
+  assert.deepEqual(validateChristmasOpen(city), []);
+  const section = page("2026-12-21").match(/<h2 id="christmas-open">[\s\S]*?<\/section>/)[0];
+  const low = Math.round(3 * 34.43), high = 3 * 43;
+  assert.deepEqual([...section.matchAll(/holiday-cost"><span class="holiday-nowrap">([^<]*)/g)].map((m) => m[1]), ["Free", `From ≈ $${2 * 10 + 5}`, `≈ $${low} to $${high}`, `From ≈ $${2 * (32 + 24)}`]);
+  assert.match(section, /\$34\.43 to \$43 each; 4 and under free, but still need a ticket/);
+  assert.match(section, /≈ \$352 with the zoo, Skydeck and lunch at Fogo, or ≈ \$60 /);
+  assert.match(page("2026-12-25"), /from ≈ \$352 for 4/);
+  assert.match(section, /\$10 adult; \$5 ages 7 to 17; no price listed under 7/);
+  assert.match(section, new RegExp(`≈ \\$${2 * (27 + 19)} for 4 with tax`));
+  for (const t of b.tips.filter((x) => x.url)) assert.ok(section.includes(`href="${t.url}"`), `${t.label}: its link renders`);
+  assert.match(page("2026-12-21"), /If it rains: <a href="#christmas-open">4 indoor places open<\/a>, one of them free\./);
+  for (const d of ["2026-12-21", "2026-12-24", "2026-12-25"]) {
+    assert.match(page(d).split('id="holiday-answer"')[1].split("</section>")[0], /indoor places<\/a>; if it rains, the Lincoln Park Conservatory, free with a timed ticket/, d);
+    assert.doesNotMatch(page(d), /≈ \$0\b/, d);
+  }
+  for (const d of ["2026-12-24", "2026-12-25"]) assert.match(page(d), new RegExp(`Museum of Illusions</a> nearby, noon to 6 p\\.m\\., <?[^.]*≈ \\$${low} to \\$${high}`), d);
+  assert.doesNotMatch(page("2026-12-26"), /christmas-open|Museum of Illusions|Lincoln Park Conservatory/);
+  const bad = (x) => validateChristmasOpen({ ...city, christmas_open: { ...b, rain_pick: undefined, items: [{ ...b.items[2], ...x }] } }).join();
+  assert.equal(bad({}), "");
+  assert.match(bad({ kids: [0, 12] }), /adult and child prices/);
+  assert.match(bad({ high: [43, 40] }), /high is the peak/);
+  assert.match(bad({ free: true }), /adult and child prices/);
 });
 
 test("the Christmas Day bullet's label links the two-day list; New York's rain pick is a place in its table and leaves after Dec 25 (Dec 20)", () => {

@@ -16861,7 +16861,7 @@
           "in_days": true,
           "two_days": true,
           "ids": [],
-          "why": "no car needed. Both days, from ≈ $212 for 4 in tickets ($16 less with Illinois ID), or from ≈ $452 for 4 with a big Christmas lunch. Our estimate for 2 adults and kids 4 and 8. Fares and other food are extra. Checked Dec 11 to 19.",
+          "why": "no car needed. Both days, from ≈ $212 for 4 in tickets ($16 less with Illinois ID), or from ≈ $452 for 4 with a big Christmas lunch. Our estimate for 2 adults and kids 4 and 8. Fares and other food are extra. Checked Dec 11 to 20.",
           "until": "2026-12-24",
           "lines": [
             {
@@ -16919,7 +16919,7 @@
                 },
                 {
                   "at": "Friday",
-                  "text": "Skydeck and lunch are indoors. At the zoo, stay in the animal buildings. Low clouds can hide the Skydeck view, so look up before you buy."
+                  "text": "warm up at the {url:https://lincolnparkconservancy.org/conservatory-reservations/|Lincoln Park Conservatory}, a greenhouse beside the zoo; book its free timed ticket. Lunch is indoors. If clouds hide the Skydeck view, try the {url:https://www.museumofillusions.com/chicago/contact/|Museum of Illusions} nearby, noon to 6 p.m., ≈ $103 to $129 for 4 from ticket sellers."
                 }
               ]
             },
@@ -16952,7 +16952,7 @@
           "label": "Christmas Day",
           "in_days": true,
           "ids": [],
-          "why": "no car needed. From ≈ $112 for 4 in tickets, all for Skydeck, or from ≈ $352 for 4 with a big lunch. Our estimate for 2 adults and kids 4 and 8. Fares and other food are extra. Checked Dec 11 to 19.",
+          "why": "no car needed. From ≈ $112 for 4 in tickets, all for Skydeck, or from ≈ $352 for 4 with a big lunch. Our estimate for 2 adults and kids 4 and 8. Fares and other food are extra. Checked Dec 11 to 20.",
           "from": "2026-12-25",
           "until": "2026-12-25",
           "lines": [
@@ -16983,7 +16983,7 @@
             },
             {
               "label": "Too cold or wet?",
-              "text": "Skydeck and lunch are indoors. At the zoo, stay in the animal buildings. Low clouds can hide the Skydeck view, so look up before you buy."
+              "text": "warm up at the {url:https://lincolnparkconservancy.org/conservatory-reservations/|Lincoln Park Conservatory}, a greenhouse beside the zoo; book its free timed ticket. Lunch is indoors. If clouds hide the Skydeck view, try the {url:https://www.museumofillusions.com/chicago/contact/|Museum of Illusions} nearby, noon to 6 p.m., ≈ $103 to $129 for 4 from ticket sellers."
             },
             {
               "label": "Rather skate?",
@@ -17449,6 +17449,14 @@
             "dec25": "open",
             "dec25_note": "9 a.m. to 8 p.m., per Mommy Poppins; the tower says it opens 365 days a year. Indoors, 45 to 60 minutes",
             "read": "2026-12-19"
+          },
+          {
+            "id": "garfield-winter-show",
+            "short": "Garfield Park flower show",
+            "read": "2026-12-20",
+            "dec24": "open per the Park District; holiday hours not posted, usually 10 a.m. to 5 p.m.",
+            "dec25": "open",
+            "dec25_note": "per the Park District; holiday hours not posted, usually 10 a.m. to 5 p.m.; indoors"
           },
           {
             "id": "morton-illumination",
@@ -18892,7 +18900,23 @@
           "extra": "Free in the lot south of the entrance during open hours.",
           "cost_note": "The flower show is part of general admission. Book a ticket ahead; walk-ins get in only if there's room. No price is listed for kids under 7.",
           "cost_priced": "Outside Chicago: adults $10, kids 7 to 17 $5. Chicago residents free; donations welcome.",
-          "watch": "Holiday hours aren't posted and may change; call 773-638-1766 before Christmas or New Year's. One conservatory page ends the show Jan 3, another Jan 10; we list the earlier date. The FAQ gives two last-entry times, 4:15 and 4:30: arrive by 4:15. The Children's Garden needs its own 30-minute reservation.",
+          "watch": [
+            {
+              "text": "The Park District lists it open Dec 24 and 25 but gives no holiday hours; call 773-638-1766 before you go.",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "The Park District lists it open today, Christmas Day, but gives no holiday hours; call 773-638-1766.",
+              "from": "2026-12-25",
+              "until": "2026-12-25"
+            },
+            {
+              "text": "New Year's hours aren't posted and may change; call 773-638-1766.",
+              "from": "2026-12-26",
+              "until": "2027-01-03"
+            },
+            "One conservatory page ends the show Jan 3, another Jan 10; we list the earlier date. The FAQ gives two last-entry times, 4:15 and 4:30: arrive by 4:15. The Children's Garden needs its own 30-minute reservation."
+          ],
           "observed_on": "2026-12-15",
           "sources": [
             {
@@ -18914,6 +18938,10 @@
             {
               "label": "FAQ (read Dec 15)",
               "url": "https://garfieldconservatory.org/faq/"
+            },
+            {
+              "label": "Park District holiday schedule (read Dec 20)",
+              "url": "https://www.chicagoparkdistrict.com/holiday-schedule"
             }
           ],
           "table_when": "Nov 25 to Jan 3, closed Tuesdays"
@@ -19483,7 +19511,7 @@
         {
           "id": "lincoln-park-zoo-day",
           "label": "Open Christmas Day",
-          "note": "free, 10 a.m. to 3:30 p.m.; {link:skydeck-holidays|Skydeck}, {cost:skydeck-holidays}",
+          "note": "free, 10 a.m. to 3:30 p.m.",
           "from": "2026-12-15",
           "until": "2026-12-25",
           "days_link": true
@@ -19794,6 +19822,145 @@
         "fee_note": "Fireside is outside downtown, where tax is 10.75%. Miru's own 23.5% service charge replaces the tip",
         "more_label": "Two more places, no prices we could read",
         "sources_note": "from the restaurants' own pages, OpenTable, local guides and a 2026 city tax report"
+      },
+      "christmas_open": {
+        "until": "2026-12-25",
+        "read": "2026-12-20",
+        "title": "Indoor places open on Christmas Day",
+        "box_label": "indoor places",
+        "rain_pick": "Lincoln Park Conservatory",
+        "party": "2 adults and kids 4 and 8",
+        "items": [
+          {
+            "name": "Lincoln Park Conservatory",
+            "url": "https://lincolnparkconservancy.org/plan-a-visit/",
+            "place": "Beside Lincoln Park Zoo",
+            "when": "10 a.m. to 4:30 p.m.*",
+            "free": true,
+            "child_ages": "Everyone needs a free timed ticket; book ahead",
+            "box_note": "free with a timed ticket"
+          },
+          {
+            "name": "Garfield Park Conservatory",
+            "url": "https://garfieldconservatory.org/visit/",
+            "place": "West Side, Green Line",
+            "when": "10 a.m. to 5 p.m.; last entry 4:15*",
+            "from": true,
+            "adult": 10,
+            "kids": [
+              0,
+              5
+            ],
+            "child_ages": "$5 ages 7 to 17; no price listed under 7",
+            "note": "Chicago residents free"
+          },
+          {
+            "name": "Museum of Illusions",
+            "url": "https://www.museumofillusions.com/chicago/contact/",
+            "place": "25 E. Washington St., the Loop",
+            "when": "Noon to 6 p.m.",
+            "adult": 34.43,
+            "kids": [
+              0,
+              34.43
+            ],
+            "high": [
+              43,
+              43
+            ],
+            "child_ages": "4 and under free, but still need a ticket",
+            "note": "Two ticket sellers; $43 is the adult price"
+          },
+          {
+            "name": "Skydeck",
+            "url": "https://theskydeck.com/tickets-shop/general-pricing/",
+            "place": "Willis Tower, the Loop",
+            "when": "9 a.m. to 8 p.m., per Mommy Poppins",
+            "from": true,
+            "adult": 32,
+            "child": 24,
+            "child_ages": "ages 3 to 11",
+            "note": "Lowest posted, read Dec 14"
+          }
+        ],
+        "tips": [
+          {
+            "label": "Our pick for rain or cold, free",
+            "url": "https://lincolnparkconservancy.org/conservatory-reservations/",
+            "link": "free timed ticket",
+            "text": "the Lincoln Park Conservatory, a greenhouse with a winter flower show. Book the free timed ticket now, for about 11:30 a.m., after the zoo; we haven't checked what's left."
+          },
+          {
+            "label": "If it's full",
+            "text": "reserve Garfield Park's flower show instead, a train ride west, from ≈ $25 for 4. Call 773‑638‑1766 to confirm its hours."
+          },
+          {
+            "label": "If clouds hide the Skydeck view",
+            "text": "the Museum of Illusions, a short ride away. It posts Christmas Day hours, and says visits take 45 to 90 minutes."
+          },
+          {
+            "label": "Christmas Day total for 4",
+            "text": "from ≈ $352 with the zoo, Skydeck and lunch at Fogo, or ≈ $60 with the zoo, the Lincoln Park Conservatory and burgers at Fireside (call first). Lunch includes tax and tip; fares are extra."
+          },
+          {
+            "label": "Not sure it's open",
+            "url": "https://360chicago.com/hours-pricing",
+            "link": "360 CHICAGO",
+            "text": "360 CHICAGO, the other sky-high deck, from ≈ $92 for 4 with tax. It says daily, 9 a.m. to 11 p.m., but doesn't name Christmas Day."
+          }
+        ],
+        "sources_note": "except Skydeck's prices (Dec 14) and Garfield Park's prices and hours (Dec 15). Museum of Illusions: $34.43 is Groupon's lowest price, and $43 is Expedia's, with tax and fees",
+        "sources": [
+          {
+            "label": "Chicago Park District holiday schedule (Dec 9)",
+            "url": "https://www.chicagoparkdistrict.com/holiday-schedule"
+          },
+          {
+            "label": "Lincoln Park Conservancy: plan a visit",
+            "url": "https://lincolnparkconservancy.org/plan-a-visit/"
+          },
+          {
+            "label": "Lincoln Park Conservancy: reservations",
+            "url": "https://lincolnparkconservancy.org/conservatory-reservations/"
+          },
+          {
+            "label": "Park District: Lincoln Park Conservatory",
+            "url": "https://www.chicagoparkdistrict.com/parks-facilities/lincoln-park-conservatory"
+          },
+          {
+            "label": "Garfield Park Conservatory visit page (read Dec 15)",
+            "url": "https://garfieldconservatory.org/visit/"
+          },
+          {
+            "label": "Museum of Illusions Chicago hours",
+            "url": "https://www.museumofillusions.com/chicago/contact/"
+          },
+          {
+            "label": "Museum of Illusions FAQ",
+            "url": "https://www.museumofillusions.com/chicago/faq/"
+          },
+          {
+            "label": "Groupon: Museum of Illusions price",
+            "url": "https://www.groupon.com/local/chicago/museum-of-illusions-chicago"
+          },
+          {
+            "label": "Expedia: Museum of Illusions price",
+            "url": "https://www.expedia.com/things-to-do/chicago-museum-of-illusions-timed-entrance-ticket.a48009883.activity-details"
+          },
+          {
+            "label": "Skydeck prices (read Dec 14)",
+            "url": "https://theskydeck.com/tickets-shop/general-pricing/"
+          },
+          {
+            "label": "Mommy Poppins (Skydeck hours)",
+            "url": "https://mommypoppins.com/chicago-kids/things-to-do-on-christmas-day-near-chicago"
+          },
+          {
+            "label": "360 CHICAGO hours and prices",
+            "url": "https://360chicago.com/hours-pricing"
+          }
+        ],
+        "under_note": "* Usual Friday times. The Park District lists both conservatories open on Christmas Day but gives no hours for it. One page has Lincoln Park open to 5 p.m.; we use the earlier time."
       }
     },
     "boston": {
