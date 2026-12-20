@@ -1,6 +1,43 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-177db4eece",
+      "city": "Orlando",
+      "title": "Hundreds of Central Florida families get free groceries ahead of the holidays",
+      "links": [
+        {
+          "outlet": "WESH 2 (local news)",
+          "url": "https://www.wesh.com/article/central-florida-families-free-groceries-holidays/74749603",
+          "published": "2026-12-19T23:16Z"
+        }
+      ],
+      "first_seen": "2026-12-20T00:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "family:families",
+          "topic:holidays,christmas"
+        ],
+        "novelty": [
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "holidays",
+        "christmas",
+        "2026"
+      ],
+      "score": 9,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
