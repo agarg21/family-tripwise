@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-19 transactions=22
-run: {id: 2026-12-20T03:04:12Z, started_at: 2026-12-20T03:04:12Z}
-last_public_release: feb4e685 12-19 Orlando New Year's Eve: Disney, Universal times and costs; before: 790764d1 theme-park Christmas page
+today: 2026-12-19 transactions=23
+run: none
+last_public_release: 8aaebf65 12-19 theme-park Christmas page: Dec 26 to 30 hours for all 14 parks, ticket buttons; before: feb4e685 Orlando New Year's Eve
 active: none
 
 ## Holds (what, unblock)
@@ -33,6 +33,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 144 in 12-19 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-20 02Z run (Dec 19 ET) G16 row 10 (live feb4e685): Orlando New Year's Eve now has EPCOT (6:30 and 11:54 p.m., ≈ $846), free CityWalk, and the Magic Kingdom answer: one-day Dec 31 tickets sold out, same 6:30 p.m. fireworks Dec 30 (≈ $846). Integrity PASS (c2; test list fixed after), persona 4.25, design 4.0. NEXT: first run Dec 20 after 06:00 ET: G05 sweep (Dec 21 posts); after the Dec 20 resort-status read, check its "NOAA check" log line; then G16 calendar or the DC ski hills re-read (HOLDS); from Dec 21 ET `plan_bullet` first.
+- 12-20 03Z run (Dec 19 ET) G16 step 3 (live 8aaebf65): theme-park Christmas page has Dec 26 to 30 hours for all 14 parks and a button to each park's own ticket page; a price with no posted end no longer reads as ended. Integrity PASS (c3), persona 3.67, design 3.93. Flag t-6aeefdd512 closed (grant news, no event). NEXT: first run Dec 20 after 06:00 ET: G05 sweep (Dec 21 posts); after the Dec 20 resort-status read, check its "NOAA check" log line; then G16 calendar or the DC ski hills re-read (HOLDS); from Dec 21 ET `plan_bullet` first.
+- 12-20 02Z run (Dec 19 ET) G16 row 10 (live feb4e685): Orlando New Year's Eve now has EPCOT (6:30 and 11:54 p.m., ≈ $846), free CityWalk, and the Magic Kingdom answer: one-day Dec 31 tickets sold out, same 6:30 p.m. fireworks Dec 30 (≈ $846). Integrity PASS (c2; test list fixed after), persona 4.25, design 4.0. NEXT: see above.
 - 12-20 01Z run (Dec 19 ET) G16 step 3 (live 790764d1): theme-park Christmas page now has Disney World (≈ $746 to $846), Disneyland (≈ $876) and Universal (from ≈ $500), a Christmas Day answer for 13 of 14 parks, the Magic Kingdom Dec 25 sell-out, and Dec 26 to 30 hours. Integrity PASS_WITH_P3, persona 3.67, design 4.0. Snowcam answered SC3: the 7 am period is in the feed by 14:23Z; compare on `period_end`. NEXT: see above.
-- 12-20 00Z run (Dec 19 ET) G19 SC2 + SC3 (live 1edc87bd): Sipapu's false "24 in. past 24 h" and Holiday Valley's stuck 0 are gone; 85 ski pages show NOAA's last-24-hour snow (Stevens Pass about 20 in.) unless the resort gave new snow today; "No lift count today" is now "Check the resort". Integrity PASS_WITH_P3, persona 3.67, design 4.0. Trend flag closed (free groceries, no event). NEXT: see above.
