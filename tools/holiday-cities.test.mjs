@@ -2709,7 +2709,14 @@ test("New York, DC and San Diego, Dec 21 to 23 (Dec 20): timed stops per day, th
   // Closed days: Brookfield's Santa and the Botanical Garden's train show on Mondays, the Met on Wednesdays, Washington's roller rink on Tuesdays and Wednesdays, the Folger on Mondays.
   assert.doesNotMatch(of("new-york-city", "Mon"), /bfpl-santa|nybg/);
   assert.doesNotMatch(of("new-york-city", "Wed"), /met-christmas-tree/);
-  assert.match(of("new-york-city", "Wed"), /mcny-gingerbread/);
+  // The free Wednesday tickets are only at the counter; the last-night claim is Hudson Yards' Santa only.
+  assert.match(of("new-york-city", "Wed"), /mcny-gingerbread[^"]*at the counter, not online/);
+  assert.doesNotMatch(of("new-york-city", "Wed"), /last free photos/);
+  assert.doesNotMatch(of("washington-dc", "Mon"), /frost-fair/);
+  for (const [slug, total] of [["new-york-city", "≈ $158 for 4"], ["washington-dc", "≈ $190 for 4"], ["san-diego", "≈ $428 to $488 for 4"]]) {
+    assert.ok(plan(slug, "2026-12-21").includes(total), slug);
+    assert.ok(!plan(slug, "2026-12-22").includes(total), slug);
+  }
   for (const day of ["Tue", "Wed"]) assert.doesNotMatch(of("washington-dc", day), /building-museum-rink/, day);
   assert.match(of("washington-dc", "Tue"), /5 to 8 p\.m\.[^}]*seasons-greenings/);
   // San Diego: under-12s get in free in Del Mar on Monday only, and the Dec 23 golf cart parade closes Christmas Card Lane to cars, so the walk is Monday's.
