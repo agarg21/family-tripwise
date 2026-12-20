@@ -35,7 +35,7 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2026-12-23 | DC Step Afrika! card: no price/runtime/ages readable (arenastage.org redirects to a ticket session, no retry); card drops Dec 23 (drop this line then).
 - 2026-12-29 | Orlando kids (dfb0ec12): prices read Dec 11-16; calculator calls them older from Dec 25 (Leu, Mennello) / Dec 29. LEGOLAND $69 offer ends Jan 3 and GoParkDay Disney range (Nov 17) are in the glance box + park table: re-read by Jan 3.
 - 2026-12-18 | Club Med (held q/G09w-clubmed, persona 3.4 unpriced): release if O56 yes, rebuild from docs/research/deal-checks-2026-12-11-club-med-reread.md; book-by Jan 5 (live page says Jan 4: conflict); moot after Jan 5; next re-read from Dec 18.
-- 2026-12-19 | Six Flags Gold-at-Silver: all 3 (GAd, FT, GAm) book by Dec 27. Daily pages: FT $35 read Dec 11 (from Dec 18), GAm from Dec 19 ($69 kept dated Dec 5; not posted until a fresh day price). P3: name the ended offer in 'Earlier offers'.
+- 2026-12-19 | Six Flags Gold-at-Silver: all 3 (GAd, FT, GAm) book by Dec 27. Daily pages: FT $35 read Dec 11 (from Dec 18), GAm read Dec 20: still no day price, so no post ($69 kept dated Dec 5). P3: name the ended offer in 'Earlier offers'.
 - 2027-01-02 | NYC Grand Central Holiday Train Show (/this-week/ item, read Dec 6): expires Jan 3; re-read from Jan 2, extend toward Feb 21 if listed.
 - 2026-12-24 | Beaches sale page (read Dec 10, 17): still no book-by, travel window or family rate; card only with an observed family-of-4 rate.
 - 2026-12-30 | Orlando kids: Leu 'Free on Jan 4' (table) and 'Next listed free day: January 4' (details) are hand-typed: re-read leugardens.org Admission-Hours and set the next one before Jan 4.
