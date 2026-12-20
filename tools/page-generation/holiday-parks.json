@@ -1,7 +1,6 @@
 {
-  "note": "Season data for /holidays/theme-park-christmas-events-with-kids.html (QUEUE G16 step 3). Every fact read on the operator's own page on the date shown; research tables docs/research/holiday-parks-2026-11-03.md and holiday-parks-reread-2026-12-15.md. Update each season; a park leaves the page after end_on. ticket_each is what one person pays, one day; the family figure is ticket_each x 4.",
+  "note": "Season data for /holidays/theme-park-christmas-events-with-kids.html (QUEUE G16 step 3). Facts are read on the operator's own page on the date shown, except xmas.confirm hours, `week` hours and reported_price, which come from the independent sites in more_sources; research tables docs/research/holiday-parks-2026-11-03.md and holiday-parks-reread-2026-12-15.md and theme-parks-christmas-week-2026-12-19.md. Update each season; a park leaves the page after end_on. ticket_each is what one person pays, one day; the family figure is ticket_each x 4, or 2 adults + 2 children when ticket_child is set.",
   "party": "2 adults and 2 kids aged 4 and 8",
-  "not_listed": "Disney",
   "parks": [
     {
       "id": "busch-gardens-williamsburg",
@@ -79,19 +78,29 @@
       "price_observed_on": "2026-12-14",
       "observed_on": "2026-12-15",
       "xmas": {
+        "confirm": true,
+        "note": "The event runs daily, and Thrill Data, an independent tracker, lists these hours.",
         "dec24": {
           "status": "open",
-          "hours": "event listed daily; park hours not posted",
-          "cell": "daily event"
+          "hours": "9 a.m. to 9 p.m."
         },
         "dec25": {
           "status": "open",
-          "hours": "event listed daily; park hours not posted",
-          "cell": "daily event"
-        },
-        "note": "The page doesn't name the holiday, so confirm.",
-        "confirm": true
-      }
+          "hours": "9 a.m. to 9 p.m."
+        }
+      },
+      "week": {
+        "text": "9 a.m. to 10 p.m., per independent sites",
+        "cell": "9 a.m. to 10 p.m.",
+        "until": "2026-12-30"
+      },
+      "more_sources": [
+        {
+          "label": "Thrill Data hours",
+          "url": "https://www.thrill-data.com/park-hours/seaworld-san-diego",
+          "read": "2026-12-19"
+        }
+      ]
     },
     {
       "id": "seaworld-san-antonio",
@@ -126,13 +135,28 @@
       "xmas": {
         "dec24": {
           "status": "open",
-          "hours": "hours not posted"
+          "hours": "1 to 9 p.m.",
+          "cell": "1 to 9 p.m., per a tracker"
         },
         "dec25": {
           "status": "open",
-          "hours": "hours not posted"
+          "hours": "1 to 9 p.m.",
+          "cell": "1 to 9 p.m., per a tracker"
+        },
+        "note": "The park says it opens both days; the hours are from Thrill Data, an independent tracker."
+      },
+      "week": {
+        "text": "1 to 9 p.m., per independent sites",
+        "cell": "1 to 9 p.m.",
+        "until": "2026-12-30"
+      },
+      "more_sources": [
+        {
+          "label": "Thrill Data hours",
+          "url": "https://www.thrill-data.com/park-hours/seaworld-san-antonio",
+          "read": "2026-12-19"
         }
-      }
+      ]
     },
     {
       "id": "hersheypark",
@@ -181,13 +205,25 @@
       "xmas": {
         "dec24": {
           "status": "open",
-          "hours": "shows 12:30 to 3:30 p.m., park hours not posted",
-          "cell": "shows from 12:30 p.m."
+          "hours": "shows 12:30 to 3:30 p.m.; an hours tracker lists the park noon to 4 p.m.",
+          "cell": "noon to 4 p.m., per a tracker"
         },
         "dec25": {
           "status": "closed"
         }
-      }
+      },
+      "week": {
+        "text": "noon to 9 p.m., per independent sites",
+        "cell": "noon to 9 p.m.",
+        "until": "2026-12-30"
+      },
+      "more_sources": [
+        {
+          "label": "Thrill Data hours",
+          "url": "https://www.thrill-data.com/park-hours/hershey-park",
+          "read": "2026-12-19"
+        }
+      ]
     },
     {
       "id": "seaworld-orlando",
@@ -219,13 +255,29 @@
       "pass_check": "seaworld-orlando-2027-fun-card",
       "date_note": "The page's FAQ gives the ice show as Nov 7 to Jan 5.",
       "xmas": {
+        "confirm": true,
+        "note": "Hours are from Thrill Data, an independent tracker.",
         "dec24": {
-          "status": "unread"
+          "status": "open",
+          "hours": "9 a.m. to 10 p.m."
         },
         "dec25": {
-          "status": "unread"
+          "status": "open",
+          "hours": "9 a.m. to 10 p.m."
         }
-      }
+      },
+      "week": {
+        "text": "8 a.m. to 10 p.m., per independent sites",
+        "cell": "8 a.m. to 10 p.m.",
+        "until": "2026-12-30"
+      },
+      "more_sources": [
+        {
+          "label": "Thrill Data hours",
+          "url": "https://www.thrill-data.com/park-hours/seaworld-orlando",
+          "read": "2026-12-19"
+        }
+      ]
     },
     {
       "id": "busch-gardens-tampa",
@@ -321,13 +373,25 @@
           "hours": "10 a.m. to 7 p.m.",
           "cell": "10 a.m. to 7 p.m."
         },
-        "note": "The hours table doesn't name the holiday, so confirm.",
+        "note": "The hours table doesn't name the holiday. Thrill Data, an independent tracker, lists the same hours.",
         "confirm": true
       },
       "season_from": "2026-12-19",
       "table_note": {
         "text": "daily from Dec 19",
         "until": "2026-12-18"
+      },
+      "more_sources": [
+        {
+          "label": "Thrill Data hours",
+          "url": "https://www.thrill-data.com/park-hours/legoland-california",
+          "read": "2026-12-19"
+        }
+      ],
+      "week": {
+        "text": "10 a.m. to 7 p.m., per the park's hours table; an hours tracker says 8 p.m.",
+        "cell": "10 a.m. to 7 p.m.",
+        "until": "2026-12-30"
       }
     },
     {
@@ -431,7 +495,19 @@
           "status": "unread"
         }
       },
-      "calendar_url": "https://www.sixflags.com/greatadventure/park-hours"
+      "calendar_url": "https://www.sixflags.com/greatadventure/park-hours",
+      "week": {
+        "text": "1 to 8 p.m., per independent sites",
+        "cell": "1 to 8 p.m.",
+        "until": "2026-12-30"
+      },
+      "more_sources": [
+        {
+          "label": "Thrill Data hours",
+          "url": "https://www.thrill-data.com/park-hours/great-adventure",
+          "read": "2026-12-19"
+        }
+      ]
     },
     {
       "id": "silver-dollar-city",
@@ -481,15 +557,59 @@
       ],
       "figure_label": "any-day price",
       "xmas": {
+        "confirm": true,
+        "note": "Two local and fan guides list both days as closed. It opens again Sat Dec 26 at 11 a.m., they say.",
         "dec24": {
-          "status": "unread"
+          "status": "closed"
         },
         "dec25": {
-          "status": "unread"
+          "status": "closed"
         }
       },
       "calendar_url": "https://www.silverdollarcity.com/calendar/",
-      "any_day": true
+      "any_day": true,
+      "week": {
+        "text": [
+          {
+            "text": "Sat Dec 26, 11 a.m. to 10 p.m.; then 1 to 9 p.m., per independent sites",
+            "until": "2026-12-26"
+          },
+          {
+            "text": "1 to 9 p.m., per independent sites",
+            "from": "2026-12-27",
+            "until": "2026-12-30"
+          }
+        ],
+        "cell": [
+          {
+            "text": "11 a.m. to 10 p.m. Sat, then 1 to 9 p.m.",
+            "until": "2026-12-26"
+          },
+          {
+            "text": "1 to 9 p.m.",
+            "from": "2026-12-27",
+            "until": "2026-12-30"
+          }
+        ],
+        "until": "2026-12-30"
+      },
+      "more_sources": [
+        {
+          "label": "Thrill Data hours",
+          "url": "https://www.thrill-data.com/park-hours/silver-dollar-city",
+          "read": "2026-12-19"
+        },
+        {
+          "label": "Thousand Hills guide",
+          "url": "https://thousandhillsvacations.com/silver-dollar-city-christmas-2026/",
+          "read": "2026-12-19"
+        },
+        {
+          "label": "park.fan guide",
+          "url": "https://park.fan/en/news/silver-dollar-city-old-time-christmas-2026",
+          "read": "2026-12-19"
+        }
+      ]
     },
     {
       "id": "knotts-berry-farm",
@@ -516,19 +636,334 @@
       "price_source_url": "https://www.sixflags.com/knotts/daily-tickets",
       "price_observed_on": "2026-12-14",
       "xmas": {
+        "confirm": true,
+        "note": "Hours are from Thrill Data, an independent tracker; two guides say the park closes on Christmas Day.",
         "dec24": {
-          "status": "unread"
+          "status": "open",
+          "hours": "10 a.m. to 7 p.m."
         },
         "dec25": {
-          "status": "unread"
+          "status": "closed"
         }
       },
-      "calendar_url": "https://www.sixflags.com/knotts/park-hours"
+      "calendar_url": "https://www.sixflags.com/knotts/park-hours",
+      "week": {
+        "text": "9 a.m. to 10 p.m., per independent sites",
+        "cell": "9 a.m. to 10 p.m.",
+        "until": "2026-12-30"
+      },
+      "more_sources": [
+        {
+          "label": "Thrill Data hours",
+          "url": "https://www.thrill-data.com/park-hours/knotts-berry-farm",
+          "read": "2026-12-19"
+        },
+        {
+          "label": "Undercover Tourist guide",
+          "url": "https://www.undercovertourist.com/blog/knotts-merry-farm/",
+          "read": "2026-12-19"
+        },
+        {
+          "label": "park.fan guide",
+          "url": "https://park.fan/en/news/knotts-merry-farm-2026",
+          "read": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "universal-orlando",
+      "name": "Universal Orlando",
+      "place": "Orlando, FL",
+      "event": "Holidays at Universal",
+      "start_on": "2026-11-14",
+      "end_on": "2027-01-03",
+      "dates": "Daily, Nov 14 to Jan 3",
+      "admission": "included",
+      "ticket_each": 124.99,
+      "price_note": "From $124.99 each for one day at Universal Studios Florida or Islands of Adventure; Epic Universe from $139.99 (≈ $560 for 4). Plus tax. Prices change by day and these are the lowest, so busy dates cost more. The page shows no child price.",
+      "kids": [
+        "Grinchmas, with a Grinch stage show",
+        "Holiday parade featuring Macy's",
+        "Lights on Hogwarts castle every evening"
+      ],
+      "extra": "Parking, tax and Express passes (from $119.99 each). Breakfast with the Grinch: $64.99 adults, $38.99 kids, plus tax.",
+      "watch": "Universal says holiday events come with tickets at Universal Studios Florida and Islands of Adventure; it doesn't say so for Epic Universe.",
+      "source_label": "Universal's guide to the holidays",
+      "source_url": "https://blog.discoveruniversal.com/events/guide-to-the-holidays-at-universal-orlando-resort/",
+      "observed_on": "2026-11-14",
+      "price_source_label": "Universal Orlando tickets page",
+      "price_source_url": "https://www.universalorlando.com/web/en/us/tickets-packages/park-tickets",
+      "price_observed_on": "2026-12-19",
+      "table_note": "lowest date, 1 park",
+      "calendar_url": "https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/park-hours",
+      "xmas": {
+        "confirm": true,
+        "note": "From two independent trackers.",
+        "dec24": {
+          "status": "open",
+          "hours": "Universal Studios Florida and Islands of Adventure 9 a.m. to 9 p.m., Epic Universe 10 a.m. to 10 p.m.",
+          "cell": "9 a.m. to 9 p.m. or later"
+        },
+        "dec25": {
+          "status": "open",
+          "hours": "Universal Studios Florida and Islands of Adventure 9 a.m. to 9 p.m., Epic Universe 10 a.m. to 10 p.m.",
+          "cell": "9 a.m. to 9 p.m. or later"
+        }
+      },
+      "week": {
+        "text": [
+          {
+            "text": "9 a.m. to 9 p.m. or later at all 3 parks (Epic Universe from 10 a.m. Dec 26), per independent sites",
+            "until": "2026-12-26"
+          },
+          {
+            "text": "9 a.m. to 9 p.m. or later at all 3 parks, per independent sites",
+            "from": "2026-12-27",
+            "until": "2026-12-30"
+          }
+        ],
+        "cell": "9 a.m. to 9 p.m. or later",
+        "until": "2026-12-30"
+      },
+      "more_sources": [
+        {
+          "label": "Universal holiday tickets page (breakfast)",
+          "url": "https://www.universalorlando.com/web/en/us/holidays/tickets",
+          "read": "2026-12-19"
+        },
+        {
+          "label": "Thrill Data hours",
+          "url": "https://www.thrill-data.com/park-hours/universal-studios",
+          "read": "2026-12-19"
+        },
+        {
+          "label": "Rope Drop News hours",
+          "url": "https://ropedropnews.com/news/universal-orlando-december-2026-hours",
+          "read": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "walt-disney-world",
+      "name": "Walt Disney World",
+      "place": "near Orlando, FL",
+      "event": "Holidays at 4 parks",
+      "start_on": "2026-11-13",
+      "end_on": "2027-01-06",
+      "dates": [
+        "Daily, Nov 13 to Jan 6.",
+        {
+          "text": "Magic Kingdom one-day tickets are sold out for Dec 25 and 31, news sites say.",
+          "until": "2026-12-25"
+        },
+        {
+          "text": "Magic Kingdom one-day tickets are sold out for Dec 31, news sites say.",
+          "from": "2026-12-26",
+          "until": "2026-12-31"
+        }
+      ],
+      "admission": "included",
+      "ticket_each": 189,
+      "ticket_child": 184,
+      "reported_price": true,
+      "top": {
+        "name": "Magic Kingdom",
+        "adult": 214,
+        "child": 209
+      },
+      "price_until": "2026-12-30",
+      "price_over": "the price we had was for Dec 24 to 30",
+      "figure_label": "Dec 24 to 30, Animal Kingdom; Magic Kingdom ≈ $846",
+      "price_note": "One day, one park, Dec 24 to 30, before tax, adult / ages 3 to 9: Animal Kingdom $189 / $184 (≈ $746 for 4), EPCOT $204 / $199 (≈ $806), Hollywood Studios $209 / $204 (≈ $826), Magic Kingdom $214 / $209 (≈ $846). These come from independent Disney news sites (one says kids pay $5 less); we could not read Disney's own price calendar.",
+      "kids": [
+        {
+          "text": "Santa in all four parks to Dec 24",
+          "until": "2026-12-24"
+        },
+        {
+          "text": "Goofy dressed as Santa at Animal Kingdom to Jan 3",
+          "from": "2026-12-25",
+          "until": "2027-01-03"
+        },
+        "Jingle Cruise and a Frozen holiday show at Magic Kingdom",
+        {
+          "text": "Festival of the Holidays at EPCOT to Dec 30",
+          "until": "2026-12-30"
+        }
+      ],
+      "extra": [
+        "Parking, tax, food and line-skipping passes.",
+        {
+          "text": "Mickey's Very Merry Christmas Party is sold out.",
+          "until": "2026-12-22"
+        },
+        {
+          "text": "Magic Kingdom closes to day guests at 6 p.m. Dec 20 and 22, for party nights.",
+          "until": "2026-12-20"
+        },
+        {
+          "text": "Magic Kingdom closes to day guests at 6 p.m. Dec 22, for a party night.",
+          "from": "2026-12-21",
+          "until": "2026-12-22"
+        }
+      ],
+      "watch": [
+        {
+          "text": "The sell-outs were reported Dec 7 and 15, and cover one-day Park Hoppers too. The other three parks still had one-day tickets for Dec 25 on Dec 7.",
+          "until": "2026-12-25"
+        }
+      ],
+      "source_label": "Walt Disney World holidays page",
+      "source_url": "https://disneyworld.disney.go.com/events-tours/holidays/",
+      "observed_on": "2026-12-19",
+      "price_source_label": "Rope Drop Planner, updated Dec 18",
+      "price_source_url": "https://ropedropplanner.com/wdw/ticket-prices",
+      "price_observed_on": "2026-12-19",
+      "table_note": [
+        {
+          "text": "Animal Kingdom, Dec 24 to 30, per news sites; Magic Kingdom ≈ $846",
+          "until": "2026-12-30"
+        }
+      ],
+      "calendar_url": "https://disneyworld.disney.go.com/calendars/day/2026-12-25/",
+      "xmas": {
+        "confirm": true,
+        "note": "From Disney news sites, Dec 4 and 14.",
+        "dec24": {
+          "status": "open",
+          "hours": "Magic Kingdom 8 a.m. to 11 p.m., EPCOT and Hollywood Studios 9 a.m. to 9 p.m., Animal Kingdom 8 a.m. to 8 p.m.",
+          "cell": "8 a.m. to 8 p.m. or later"
+        },
+        "dec25": {
+          "status": "open",
+          "hours": "Magic Kingdom 8 a.m. to 11 p.m., EPCOT and Hollywood Studios 9 a.m. to 9 p.m., Animal Kingdom 8 a.m. to 8 p.m.",
+          "cell": "Magic Kingdom tickets sold out"
+        }
+      },
+      "week": {
+        "text": "Magic Kingdom 8 a.m. to 11 p.m. or later, EPCOT and Hollywood Studios to 9 p.m., Animal Kingdom to 8 p.m., per independent sites",
+        "cell": "8 a.m. to 8 p.m. or later",
+        "until": "2026-12-30"
+      },
+      "more_sources": [
+        {
+          "label": "Blog Mickey prices, Nov 20",
+          "url": "https://blogmickey.com/2026/11/disney-world-raises-ticket-prices-for-christmas-week-2026-leveraging-flexible-date-based-ticket-model/",
+          "read": "2026-12-19"
+        },
+        {
+          "label": "WDW News Today sell-out, Dec 7",
+          "url": "https://wdwnt.com/2026/12/1-day-magic-kingdom-park-hopper-tickets-sold-out-for-christmas-day-2026/",
+          "read": "2026-12-19"
+        },
+        {
+          "label": "KennythePirate, Dec 15",
+          "url": "https://www.kennythepirate.com/2026/12/15/disney-world-parks-filling-up-fast-heres-who-could-get-turned-away/",
+          "read": "2026-12-19"
+        },
+        {
+          "label": "Disney Food Blog hours",
+          "url": "https://www.disneyfoodblog.com/a-full-list-of-disney-world-park-hours-for-december/",
+          "read": "2026-12-19"
+        },
+        {
+          "label": "Blog Mickey hours",
+          "url": "https://blogmickey.com/2026/12/magic-kingdom-extends-park-hours-for-christmas-week-2026/",
+          "read": "2026-12-19"
+        },
+        {
+          "label": "Disney Parks Blog Santa guide",
+          "url": "https://disneyparksblog.com/wdw/where-to-meet-santa-at-disney-world-this-holiday-season/",
+          "read": "2026-12-19"
+        }
+      ],
+      "xmas_short": "Magic Kingdom one-day tickets sold out, news sites say"
+    },
+    {
+      "id": "disneyland",
+      "name": "Disneyland Resort",
+      "place": "Anaheim, CA",
+      "event": "Holidays at 2 parks",
+      "start_on": "2026-11-13",
+      "end_on": "2027-01-06",
+      "dates": "Daily, Nov 13 to Jan 6. You need a park reservation as well as a ticket.",
+      "admission": "included",
+      "ticket_each": 224,
+      "ticket_child": 214,
+      "reported_price": true,
+      "price_until": "2027-01-02",
+      "price_over": "the price we had was for Dec 22 to Jan 2",
+      "figure_label": "Dec 22 to Jan 2, one park",
+      "price_note": "One day, one park, Dec 22 to Jan 2: $224 ages 10 and up, $214 ages 3 to 9. The dates and child price come from an independent site (read Dec 3); Disneyland's page confirms $224 as its top one-day price. Two days, one park a day, cost $335 / $315 on any dates (≈ $1,300 for 4, or ≈ $650 a day), on Disneyland's own page.",
+      "kids": [
+        {
+          "text": "Santa at both parks to Dec 24",
+          "until": "2026-12-24"
+        },
+        "A Christmas Fantasy Parade, with Santa in the finale",
+        "Mickey's Happy Holidays cavalcade at California Adventure",
+        "Holiday fireworks"
+      ],
+      "extra": "Parking, food, park hopping and line-skipping passes.",
+      "watch": "Everyone 3 and up needs a ticket and a park reservation for the same park and day, and reservations are limited. Check your date before you pay for travel.",
+      "source_label": "Disneyland holidays page",
+      "source_url": "https://disneyland.disney.go.com/events-tours/holidays-at-the-disneyland-resort/",
+      "observed_on": "2026-12-19",
+      "price_source_label": "Saving Up for Disney",
+      "price_source_url": "https://savingupfordisney.com/disneyland/tickets/",
+      "price_observed_on": "2026-12-03",
+      "table_note": [
+        {
+          "text": "1 park, Dec 22 to Jan 2, per a Disney price site",
+          "until": "2027-01-02"
+        }
+      ],
+      "calendar_url": "https://disneyland.disney.go.com/calendars/",
+      "xmas": {
+        "confirm": true,
+        "note": "Hours are for Disneyland Park, from two independent sites. California Adventure is listed 8 a.m. to 11 p.m. on Dec 25.",
+        "dec24": {
+          "status": "open",
+          "hours": "8 a.m. to midnight"
+        },
+        "dec25": {
+          "status": "open",
+          "hours": "8 a.m. to midnight"
+        }
+      },
+      "week": {
+        "text": "8 a.m. to midnight at Disneyland Park, per independent sites",
+        "cell": "8 a.m. to midnight",
+        "until": "2026-12-30"
+      },
+      "more_sources": [
+        {
+          "label": "Disney Parks Blog holiday guide",
+          "url": "https://disneyparksblog.com/dlr/guide-to-holidays-at-the-disneyland-resort/",
+          "read": "2026-12-19"
+        },
+        {
+          "label": "Disneyland ticket prices",
+          "url": "https://disneyland.disney.go.com/faq/tickets/ticket-prices/",
+          "read": "2026-12-19"
+        },
+        {
+          "label": "Disneyland tickets page",
+          "url": "https://disneyland.disney.go.com/tickets",
+          "read": "2026-12-19"
+        },
+        {
+          "label": "Theme Park IQ, Dec 25",
+          "url": "https://www.themeparkiq.com/disneyland/daily-calendar/2026-12-25",
+          "read": "2026-12-19"
+        },
+        {
+          "label": "Rope Drop News hours",
+          "url": "https://ropedropnews.com/parks/disneyland/hours/2026-12",
+          "read": "2026-12-19"
+        }
+      ]
     }
   ],
-  "date_only_note": "Universal Orlando: Nov 14 to Jan 3. Included with tickets at Universal Studios Florida and Islands of Adventure, Universal's FAQ says; it doesn't say so for Epic Universe, which has new holiday decor this year. No year printed; we read it as this season. We could not read a day-ticket price.",
-  "date_only_source_label": "Universal's guide to the holidays",
-  "date_only_source_url": "https://blog.discoveruniversal.com/events/guide-to-the-holidays-at-universal-orlando-resort/",
-  "date_only_observed_on": "2026-11-14",
   "xmas_until": "2026-12-25"
 }

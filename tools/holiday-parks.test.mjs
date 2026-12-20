@@ -1,9 +1,11 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { holidayParksData, holidayParksPage, holidayParksPath, validateHolidayParks, openParks, familyCost, priceIsFresh } from "./page-generation/holiday-parks-page.mjs";
+import { holidayParksData, holidayParksPage as render, holidayParksPath, validateHolidayParks, openParks, familyCost, priceIsFresh } from "./page-generation/holiday-parks-page.mjs";
 import { easternDate } from "./page-generation/sitemap.mjs";
 
+// Times and "≈ $" carry no-break spaces on the page; the assertions read them as plain spaces.
+const holidayParksPage = (...args) => render(...args).replaceAll("\u00a0", " ");
 const data = holidayParksData();
 const today = "2026-11-03";
 
@@ -18,6 +20,9 @@ test("season records validate and family figures are the published price times 4
   assert.equal(byId["seaworld-orlando"], 280);
   assert.equal(byId["knotts-berry-farm"], 276);
   assert.equal(byId["silver-dollar-city"], 380);
+  assert.equal(byId["universal-orlando"], 500); // from $124.99, tickets page read Dec 19
+  assert.equal(byId["walt-disney-world"], 746); // 2 x $189 + 2 x $184, Animal Kingdom, Dec 24 to 30
+  assert.equal(byId["disneyland"], 876); // 2 x $224 + 2 x $214, Dec 22 to Jan 2
 });
 
 test("table runs lowest price first and the page states the party and estimate", () => {
@@ -26,14 +31,25 @@ test("table runs lowest price first and the page states the party and estimate",
   const html = holidayParksPage(data, today);
   assert.match(html, /2 adults and 2 kids aged 4 and 8/);
   assert.match(html, /lowest published price we could confirm/);
-  assert.match(html, /holiday-answer-figure">[^\n]*≈ \$156 to \$380/);
+  assert.match(html, /holiday-answer-figure">[^\n]*≈ \$156 to \$500/);
 });
 
-test("a date-only park is named without a family price", () => {
-  const html = holidayParksPage(data, today);
-  assert.match(html, /Universal Orlando: Nov 14 to Jan 3/);
-  assert.doesNotMatch(html, /Universal[^<]*≈ \$/);
-  assert.match(html, /Not listed yet: Disney, because/);
+test("Disney prices stay out of the park-published range, name their source and leave after their dates", () => {
+  const html = holidayParksPage(data, "2026-12-20");
+  assert.match(html, /holiday-answer-figure">[^\n]*≈ \$156 to \$500/);
+  assert.match(html, /<b>Disney: ≈ \$746 to \$876<\/b> for one park in Christmas week, per independent sites/);
+  assert.match(html, /Walt Disney World<\/a> \(Magic Kingdom one-day tickets sold out, news sites say\)/);
+  const wdw = (day) => holidayParksPage(data, day).split('id="walt-disney-world"')[1].split("</article>")[0];
+  assert.match(wdw("2026-12-30"), /≈ \$746/);
+  assert.doesNotMatch(wdw("2026-12-31"), /≈ \$746|\$189|sale price/);
+  assert.match(wdw("2026-12-31"), /the price we had was for Dec 24 to 30/);
+  assert.doesNotMatch(wdw("2026-12-25"), /Santa in all four/);
+  assert.doesNotMatch(holidayParksPage(data, "2027-01-03"), /not Disney|\$876/);
+  assert.match(holidayParksPage(data, "2026-12-31"), /<b>Disneyland Resort: ≈ \$876<\/b>/);
+  assert.doesNotMatch(holidayParksPage(data, "2027-01-05"), /holiday-answer/); // only Disney left, no price: no empty box
+  const bad = structuredClone(data);
+  delete bad.parks.find((p) => p.id === "walt-disney-world").more_sources;
+  assert.match(validateHolidayParks(bad).join(), /walt-disney-world: likely hours need a note and more_sources/);
 });
 
 test("a park leaves after its season ends", () => {
@@ -88,7 +104,7 @@ test("the preschool tip drops its price when stale and the whole tip after 2026"
 });
 
 test("after every season ends the page says so and shows no park count", () => {
-  const html = holidayParksPage(data, "2027-01-05");
+  const html = holidayParksPage(data, "2027-01-07"); // Disney's season ends last, Jan 6
   assert.match(html, /This season&#39;s events have ended|This season's events have ended/);
   assert.doesNotMatch(html, /at 0 US|0 parks|Hersheypark/);
 });
@@ -154,11 +170,14 @@ test("Christmas Eve and Day: each park's own answer, gone after the day", () => 
   const row = (id, day) => rows(day).find((x) => x.includes(`#${id}"`));
   assert.match(row("busch-gardens-tampa", "2026-12-16"), /9 a\.m\. to 8 p\.m\..*9 a\.m\. to 10 p\.m\./);
   assert.match(row("hersheypark", "2026-12-16"), /<strong>Closed<\/strong>/);
-  assert.match(row("knotts-berry-farm", "2026-12-16"), />Check<.*>Check</);
+  assert.match(row("knotts-berry-farm", "2026-12-16"), /Likely open<small>10 a\.m\. to 7 p\.m\..*Likely closed/);
+  assert.match(row("six-flags-great-adventure", "2026-12-16"), />Check</);
+  assert.match(row("walt-disney-world", "2026-12-16"), /Magic Kingdom tickets sold out/);
   const eve = holidayParksPage(data, "2026-12-24");
   assert.match(eve, /<th scope="col">Dec 24<\/th><th scope="col">Dec 25<\/th>/);
-  assert.match(eve, /Open Christmas Day:<\/strong> [^\n]*Busch Gardens Williamsburg/);
-  assert.match(eve, /Closed:<\/strong> <a href="#hersheypark">/);
+  assert.match(eve, /Open Christmas Day:<\/strong> Florida: [^\n]*Virginia: <a href="#busch-gardens-williamsburg">/);
+  assert.match(eve, /Closed Christmas Day:<\/strong> Pennsylvania: <a href="#hersheypark">/);
+  assert.match(eve, /No answer found:<\/strong> New Jersey: <a href="#six-flags-great-adventure">/);
   assert.match(row("legoland-california", "2026-12-16"), /Likely open<small>/);
   const day = holidayParksPage(data, "2026-12-25");
   for (const html of [holidayParksPage(data, "2026-12-16"), eve, day]) assert.doesNotMatch(html, /p\.m\.\./);
@@ -166,11 +185,14 @@ test("Christmas Eve and Day: each park's own answer, gone after the day", () => 
   assert.doesNotMatch(day, /All about Santa|Santa on select nights|Breakfast with Santa, select/);
   assert.match(day, /Santa&#39;s photos ended Dec 24/);
   assert.doesNotMatch(day, /<th scope="col">Dec 24<|<strong>Christmas:<\/strong> Dec 24/);
-  assert.doesNotMatch(eve.split("Open Christmas Day:")[1].split("Likely open")[0], /LEGOLAND California|SeaWorld San Diego/); // their pages do not name the day
+  assert.doesNotMatch(eve.split("Open Christmas Day:")[1].split("<strong>Closed Christmas Day")[0].split("<strong>Likely open")[0], /LEGOLAND California|SeaWorld San Diego/); // their pages do not name the day
   assert.match(day, /<th scope="col">Dec 25</);
   const after = holidayParksPage(data, "2026-12-26");
-  assert.doesNotMatch(after, /<th scope="col">Dec 2|Open Christmas Day|<strong>Christmas:/);
-  assert.match(after, /<th scope="col">Season</);
+  assert.doesNotMatch(after, /<th scope="col">Dec 2[45]|Open Christmas Day|<strong>Christmas:/);
+  assert.match(after, /<th scope="col">Dec 26 to 30</);
+  assert.match(row("disneyland", "2026-12-26"), /8 a\.m\. to midnight/);
+  assert.match(holidayParksPage(data, "2026-12-31"), /<th scope="col">Season</);
+  assert.match(eve, /Closed Christmas Day:<\/strong> Pennsylvania: <a href="#hersheypark">[^\n]*Likely closed:<\/strong> California: <a href="#knotts-berry-farm">/);
   const bad = structuredClone(data);
   delete bad.parks[0].xmas.dec25;
   bad.parks[1].xmas.dec24 = { status: "unread", hours: "x" };
