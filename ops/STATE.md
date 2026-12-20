@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-20 transactions=11
-run: {id: 2026-12-20T16:04Z, started_at: 2026-12-20T16:04Z}
-last_public_release: 53e94c03 12-20 DC Christmas page: Kwanzaa week; before: 2487c8b7 Chicago + Las Vegas Dec 21 to 23 plans
+today: 2026-12-20 transactions=12
+run: none
+last_public_release: ce99a690 12-20 Christmas pages: shorter Free line, meal row names a place; before: 53e94c03 DC Kwanzaa week
 active: none
 
 ## Holds (what, unblock)
@@ -20,19 +20,19 @@ active: none
 - Zernio: FB only. Skips: Epic Universe pass post (3.87; skip daily to Dec 22 or the public pass sale); LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 19 artifact processed 12-19 (8928763e); next cron Sat Dec 26. 21 resorts' hand prices were re-read Dec 19 and hide Jan 19.
 - G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 7 list (ranks 1-40) done (SHAs + P3s: ops/runs). Dec 14 audit written (ops/page-quality/2026-12-14-audit.md); rank 1 (Chicago hotels) done 38dbb4bc; rank 2 (NYC) e303c00a; rank 3 (San Diego) 9e2a8dea; rank 4 (Las Vegas) 4e9e0972; rank 5 (San Antonio) e294e268; LV teens (rank 6) 586d1446; NYC teens (7) ed262801; LV stay (9) 856cf9d7; LV itinerary (10) f7efc1ed; LV kids (12) 422db3e8; NYC rooms (8) d8d5db68; NYC Christmas (11) 4ab03ff5; Orlando kids (13) dfb0ec12; Chicago teens (19) 48892e92; Busch Gardens passes (14) done 8f4be64c. Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16. SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
-- GSC: newest snapshot 12-19, collected 15:29Z (data to Dec 17); scoreboard refreshed 12-19 16Z. Compare collected_at too: a file can be re-collected under the same name. Every run whose claim sees a newer ops/gsc-snapshots/*.md updates this pointer AND the scoreboard numbers in its ops commit.
+- GSC: newest snapshot 12-20, collected 15:42Z (data to Dec 18); scoreboard refreshed 12-20 16Z. Compare collected_at too: a file can be re-collected under the same name. Every run whose claim sees a newer ops/gsc-snapshots/*.md updates this pointer AND the scoreboard numbers in its ops commit.
 - Dated QA checks use the Eastern day (85451aba). Rehearsed clean: Dec 18, 20, 21, 26 (4f721197). Jan 14 rehearsal is red: PV January example stay (HOLDS Jan 8), a sitemap URL under 3 inbound links, and a page losing a quality check; find the last two by Jan 8.
 
 ## Scoreboard (Mondays: newest ops/gsc-snapshots/*.md + live checks)
 | Metric | Baseline 2026-10-27 | Target 2026-11-13 |
 |---|---|---|
-| 28-day clicks / impr. | 8 / 3,202 | ≥15; 52 / 11,774 to Dec 17 (12-19 snapshot) |
-| Sitemap URLs indexed | 31/36; 12-19: 164/190 priority | all or a reason |
+| 28-day clicks / impr. | 8 / 3,202 | ≥15; 54 / 11,867 to Dec 18 (12-20 snapshot) |
+| Sitemap URLs indexed | 31/36; 12-20: 164/190 priority | all or a reason |
 | Past-due dates/samples | 7; 0 since Oct 27 | 0 |
 | URLs <3 inbound links | 0 since Oct 27 | 0 |
-| Pages avg pos ≤20, ≥20 impr. | 5; 53 of 144 in 12-19 snapshot (26 with ≥20 impr.) | ≥7 |
+| Pages avg pos ≤20, ≥20 impr. | 5; 53 of 145 in 12-20 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-20 16Z run (Dec 20 ET) G16 (live ce99a690): the 8 city Christmas pages' "Free" line names two outings with dates, then links to the free-first table; Chicago and NYC lead with the tree, theMART and Hudson Yards Santa; six "Dec 25 meal" rows name the restaurant; outings closed on Jan 1 are no longer named that day. Integrity PASS_WITH_P3 (c3), persona 4.2 and 4.0, design 3.7. NEXT: normal trend flag t-b793276f0d (NYC open on Christmas Day), then QUEUE G16 P2s; first run Dec 21 after 06:00 ET: G05 sweep, with the African Art and DAR Kwanzaa events for /this-week/.
 - 12-20 15Z run (Dec 20 ET) G16 (live 53e94c03): the DC Christmas page has Kwanzaa week: free drop-in crafts at the African Art Museum on the Mall (Dec 26 to 31), the Anacostia museum (to Jan 1) and the DAR Museum (Dec 26), worked into the day plans. Integrity PASS_WITH_P3, persona 4.0, design 4.0 (c1). NEXT: G16 P2 (cap the "Free" bullet at 2 or 3 names); first run Dec 21 after 06:00 ET: G05 sweep, and add the African Art and DAR Kwanzaa events to /this-week/.
 - 12-20 14Z run (Dec 20 ET) G16 (live 2487c8b7): Chicago and Las Vegas have timed plans for Dec 21 to 23 (from ≈ $126 to $162; ≈ $142 to $162 for 4), so all 8 cities are done; Las Vegas's answer box is one row per date. Integrity PASS_WITH_P3 (c2), persona 4.00 and 3.83, design 3.86 and 4.0. NEXT: Kwanzaa week on the DC Christmas page; then G16 P2s; first run Dec 21 after 06:00 ET: G05 sweep.
-- 12-20 13Z run (Dec 20 ET) G16 (live 9154b69c): Orlando, Boston and San Antonio have timed plans for Dec 21 to 23 (≈ $50, ≈ $157 to $166, ≈ $92 for 4); San Antonio's answer box is one row per date. Also fixed: on Dec 25 its New Year plan would have used the zoo's one-day $8 price. Integrity PASS_WITH_P3 (c3), persona 3.92 to 4.0, design 4.0. NEXT: the same plan for Chicago and Las Vegas TODAY (add to PRE_PLANS in tools/holiday-cities.test.mjs; LV also needs answer_dates); then Kwanzaa on the DC Christmas page.
