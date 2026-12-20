@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-20 transactions=14
-run: {id: 2026-12-20T19:04:17Z, started_at: 2026-12-20T19:04:17Z}
-last_public_release: 61cc1344 12-20 Christmas city pages, shorter answer box; before: 97ab8774 NYC zoos and museums open on Christmas Day
+today: 2026-12-20 transactions=15
+run: none
+last_public_release: 411fa3c8 12-20 Orlando indoor places open on Christmas Day; before: 61cc1344 Christmas city pages, shorter answer box
 active: none
 
 ## Holds (what, unblock)
@@ -33,6 +33,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 145 in 12-20 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-20 19Z run (Dec 20 ET) G16 d (live 411fa3c8): the Orlando Christmas page has a priced table of 4 indoor places open on Christmas Day (from ≈ $86 for 4), and its rain plan starts at 11 a.m. instead of leaving the morning empty. Ski lift counts for Dec 20 committed. Integrity PASS_WITH_P3 (c2), persona 4.1, design 3.7 (c2). NEXT: QUEUE G16, then open picks 12-14 rows 1 and 2 (Status empty); Dec 21 after 06:00 ET: G05 sweep, with the African Art and DAR Kwanzaa events and the Dec 25 ShirLaLa concert for /this-week/.
 - 12-20 18Z run (Dec 20 ET) G16 (live 61cc1344): shorter answer box on the 8 Christmas city pages; kids' ages 4 and 8 named; NYC rain pick; San Diego meal named; San Antonio locals-day price flagged. Integrity PASS_WITH_P3 (c3), persona 3.92, design 3.7 (c2). NEXT: QUEUE G16 (d); Dec 21 after 06:00 ET: G05 sweep, with the African Art and DAR Kwanzaa events and the Dec 25 ShirLaLa concert for /this-week/.
 - 12-20 17Z run (Dec 20 ET) trend flag t-b793276f0d (live 97ab8774): the NYC Christmas page has a priced table of 6 zoos and museums open on Christmas Day (from ≈ $38 for 4), the Jewish Museum family concert (≈ $48) as the rain plan, and the meal row names Sinigual. Integrity PASS_WITH_P3 (c2), persona 4.0, design 3.7.
-- 12-20 16Z run (Dec 20 ET) G16 (live ce99a690): the 8 city Christmas pages' "Free" line names two outings with dates, then links to the free-first table; Chicago and NYC lead with the tree, theMART and Hudson Yards Santa; six "Dec 25 meal" rows name the restaurant; outings closed on Jan 1 are no longer named that day. Integrity PASS_WITH_P3 (c3), persona 4.2 and 4.0, design 3.7.
