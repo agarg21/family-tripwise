@@ -2721,16 +2721,16 @@
           "ids": [],
           "why": [
             {
-              "text": "three days, {cost:leu-by-day} in tickets, all for the gardens on Monday. Our estimate for 2 adults and kids 4 and 8. Food, parking, rides and any tax are extra. Plan on a car or rides.",
+              "text": "three days, {cost:leu-by-day} in tickets, all for the gardens on Monday. Our estimate for 2 adults and kids 4 and 8. Food, parking, rides and any tax are extra. Plan on a car or rides. Checked Nov 9 to Dec 20.",
               "until": "2026-12-21"
             },
             {
-              "text": "two days with no paid tickets. Food, parking and rides are extra. Plan on a car or rides.",
+              "text": "two days with no paid tickets. Food, parking and rides are extra. Plan on a car or rides. Checked Nov 9 to Dec 20.",
               "from": "2026-12-22",
               "until": "2026-12-22"
             },
             {
-              "text": "a day with no paid tickets. Food, parking and rides are extra. Plan on a car or rides.",
+              "text": "a day with no paid tickets. Food, parking and rides are extra. Plan on a car or rides. Checked Nov 9 to Dec 20.",
               "from": "2026-12-23",
               "until": "2026-12-23"
             }
@@ -2753,7 +2753,7 @@
                 },
                 {
                   "at": "5:30 p.m.",
-                  "text": "{url:https://www.orlando.gov/Events/Santa-at-the-Eola-House-2026|Santa at Lake Eola} downtown, free. Scan the code there to join the line; it may close before 9 p.m. if it's full."
+                  "text": "{url:https://www.orlando.gov/Events/Santa-at-the-Eola-House-2026|Santa at Lake Eola} downtown, free. Scan the code there to join the line; it may close before 9 p.m. if it's full. The train and snow there ended Dec 20."
                 },
                 {
                   "at": "5:45 p.m.",
@@ -2767,7 +2767,7 @@
               "steps": [
                 {
                   "at": "About 3:30 p.m.",
-                  "text": "{link:bass-pro-santa|Bass Pro Shops} on International Drive: crafts and a free photo with Santa. Book a free slot and check his hours first."
+                  "text": "{link:bass-pro-santa|Bass Pro Shops} on International Drive: crafts and a free photo with Santa. Book a free slot or walk in; check his hours first."
                 },
                 {
                   "at": "5 p.m.",
@@ -2794,16 +2794,20 @@
               ]
             },
             {
+              "label": "Kids under 6?",
+              "text": "{link:now-snowing|Now Snowing} in Celebration, free to enter, with snow from 6 p.m. Rides cost extra. It's in our Dec 24 plan too."
+            },
+            {
               "label": "If it rains",
-              "text": "{link:crayola-christmas|crafts at Crayola}, open to 8 p.m. all three days, {cost:crayola-christmas} plus tax. It's in our Dec 24 plan too, so don't do it twice."
+              "text": "{link:crayola-christmas|crafts at Crayola}, open to 8 p.m. through Dec 23, {cost:crayola-christmas} plus tax. It's in our Dec 24 plan too, so don't do it twice."
             },
             {
               "label": "Swap in a light trail",
-              "text": "{link:dazzling-nights|Dazzling Nights} at Leu Gardens after dark, {cost:dazzling-nights} at its lowest price; earlier entry costs more. Check the calendar for your night."
+              "text": "{link:dazzling-nights|Dazzling Nights} at Leu Gardens after dark, {cost:dazzling-nights} on its cheapest nights, entering from 8:15 p.m. Busier nights and earlier entry cost more."
             },
             {
               "label": "One big outing",
-              "text": "{link:kennedy-drone-show|Kennedy Space Center}, {cost:kennedy-drone-show} plus $15 parking, about 50 miles east, with a drone show at 6:50 p.m. Or {link:legoland-bricktacular|LEGOLAND} in Winter Haven, {cost:legoland-bricktacular} online; check the drive first."
+              "text": "{link:kennedy-drone-show|Kennedy Space Center}, {cost:kennedy-drone-show} plus $15 parking, about 50 miles east, with a drone show at 6:50 p.m. Or {link:legoland-bricktacular|LEGOLAND} in Winter Haven, {cost:legoland-bricktacular} online, or ≈ $516 for 4 at the gate; check the drive first."
             }
           ],
           "bullet": [
@@ -6324,6 +6328,8 @@
     },
     "san-antonio": {
       "compact_cards": true,
+      "answer_dates": true,
+      "dates_note": "Estimated ticket totals for 4; any tax, food, transport extra.",
       "place": "San Antonio",
       "short": "San Antonio",
       "seo_title": "San Antonio Christmas With Kids: Events, Family of 4 Cost",
@@ -6478,16 +6484,16 @@
           "ids": [],
           "why": [
             {
-              "text": "three days, {cost:caverns} in tickets, all for the Caverns on Monday. Our estimate for 2 adults and kids 4 and 8. Parking and food are extra. Plan on a car.",
+              "text": "three days, {cost:caverns} in tickets, all for the Caverns on Monday. Our estimate for 2 adults and kids 4 and 8. Parking and food are extra. Plan on a car. Checked Dec 5 to 20.",
               "until": "2026-12-21"
             },
             {
-              "text": "two days with no paid tickets. Parking and food are extra. Plan on a car today; Wednesday is all downtown.",
+              "text": "two days with no paid tickets. Parking and food are extra. Plan on a car today; Wednesday is all downtown. Checked Dec 5 to 20.",
               "from": "2026-12-22",
               "until": "2026-12-22"
             },
             {
-              "text": "a day with no paid tickets, all downtown. Parking and food are extra.",
+              "text": "a day with no paid tickets, all downtown. Parking and food are extra. Checked Dec 5 to 20.",
               "from": "2026-12-23",
               "until": "2026-12-23"
             }
@@ -6505,12 +6511,16 @@
               "until": "2026-12-21",
               "steps": [
                 {
+                  "at": "By day",
+                  "text": "if you want an indoor stop, {link:doseum-break|The DoSeum children's museum}, {cost:doseum-break}, 9 a.m. to 5 p.m. It's not in our total."
+                },
+                {
                   "at": "5:30 p.m.",
                   "text": "{link:caverns|Christmas at the Caverns}, outside the city, {cost:caverns} plus $10 parking. Skating on synthetic ice is included. Check the drive from your hotel."
                 },
                 {
                   "at": "6 p.m.",
-                  "text": "the trail of lights and Santa start there, with a reindeer maze, a campfire and stories. It's open to about 9 p.m."
+                  "text": "the trail of lights and Santa start there, with a reindeer maze, a campfire and stories. It's open to about 9 p.m., and runs Tuesday and Wednesday too."
                 }
               ]
             },
@@ -6520,7 +6530,7 @@
               "steps": [
                 {
                   "at": "About 3:30 p.m.",
-                  "text": "{link:bass-pro-santa|Bass Pro Shops} on I-10 West: crafts and a free photo with Santa. Book a free slot and check his hours first."
+                  "text": "{link:bass-pro-santa|Bass Pro Shops} on I-10 West: crafts and a free photo with Santa. Book a free slot or walk in; check his hours first."
                 },
                 {
                   "at": "5 p.m.",
@@ -6546,16 +6556,16 @@
               "label": "If it rains",
               "text": [
                 {
-                  "text": "{url:https://www.thedoseum.org/plan-your-visit|The DoSeum children's museum}, ≈ $72 for 4, with free parking. Monday 9 a.m. to 5 p.m., Wednesday to 4 p.m., closed Tuesday. Tuesday's stop is indoors.",
+                  "text": "{link:doseum-break|The DoSeum children's museum}, {cost:doseum-break}, with free parking. Monday 9 a.m. to 5 p.m., Wednesday to 4 p.m., closed Tuesday. Tuesday's stop is indoors.",
                   "until": "2026-12-21"
                 },
                 {
-                  "text": "today's stop is indoors. On Wednesday, {url:https://www.thedoseum.org/plan-your-visit|The DoSeum children's museum} is open 9 a.m. to 4 p.m., ≈ $72 for 4, with free parking. It's closed today.",
+                  "text": "today's stop is indoors. On Wednesday, {link:doseum-break|The DoSeum children's museum} is open 9 a.m. to 4 p.m., {cost:doseum-break}, with free parking. It's closed today.",
                   "from": "2026-12-22",
                   "until": "2026-12-22"
                 },
                 {
-                  "text": "{url:https://www.thedoseum.org/plan-your-visit|The DoSeum children's museum}, ≈ $72 for 4, with free parking. It closes early today, at 4 p.m.",
+                  "text": "{link:doseum-break|The DoSeum children's museum}, {cost:doseum-break}, with free parking. It closes early today, at 4 p.m.",
                   "from": "2026-12-23",
                   "until": "2026-12-23"
                 }
@@ -6565,7 +6575,7 @@
               "label": "Closer to town than the Caverns",
               "text": [
                 {
-                  "text": "{link:illuminate|Illuminate}, the Botanical Garden's light trail, from 5:30 p.m., {cost:illuminate} bought ahead. On Monday you can meet Santa there with a $35 family pass.",
+                  "text": "{link:illuminate|Illuminate}, the Botanical Garden's light trail, from 5:30 p.m., {cost:illuminate} bought ahead. Same-day tickets cost $5 more each. Monday's Santa visit needs a $35 family pass; check if that's on top of tickets.",
                   "until": "2026-12-21"
                 },
                 {
@@ -6583,10 +6593,6 @@
               "label": "The Caverns on another night",
               "text": [
                 {
-                  "text": "it also runs Tuesday and Wednesday, its last night.",
-                  "until": "2026-12-21"
-                },
-                {
                   "text": "it runs tonight and Wednesday, its last night: {link:caverns|Christmas at the Caverns}, {cost:caverns} plus $10 parking.",
                   "from": "2026-12-22",
                   "until": "2026-12-22"
@@ -6601,6 +6607,7 @@
           ],
           "bullet": [
             {
+              "row": "Christmas at the Caverns, 2 days free",
               "text": "{cost:caverns} in tickets",
               "until": "2026-12-21"
             },
@@ -6712,6 +6719,7 @@
           "fold_label": "More options: no car, a cheaper meal, skating, staying longer",
           "bullet": [
             {
+              "row": "zoo and a boat ride, or go free",
               "text": "{cost:river-boat+zoo-lights@2026-12-25} in tickets, or free",
               "until": "2026-12-24"
             }
@@ -6765,6 +6773,7 @@
           ],
           "bullet": [
             {
+              "row": "the zoo",
               "text": "{cost:zoo-lights} in tickets",
               "until": "2026-12-25"
             }
@@ -6961,25 +6970,30 @@
           ],
           "bullet": [
             {
+              "row": "zoo, skating, museum and a boat",
               "text": "{cost:zoo-lights+pearl-ice-rink+doseum-break+river-boat@2026-12-26} in tickets plus rink tax, Tuesday's main stop free",
               "until": "2026-12-26"
             },
             {
+              "row": "skating, museum and a boat",
               "text": "{cost:pearl-ice-rink+doseum-break+river-boat} in tickets plus rink tax, Tuesday's main stop free",
               "from": "2026-12-27",
               "until": "2026-12-27"
             },
             {
+              "row": "museum and a boat",
               "text": "{cost:doseum-break+river-boat} in tickets, Tuesday's main stop free",
               "from": "2026-12-28",
               "until": "2026-12-28"
             },
             {
+              "row": "a boat ride on Wednesday",
               "text": "{cost:river-boat} in tickets, today free",
               "from": "2026-12-29",
               "until": "2026-12-29"
             },
             {
+              "row": "a boat ride",
               "text": "{cost:river-boat} in tickets",
               "from": "2026-12-30",
               "until": "2026-12-30"
@@ -7148,10 +7162,12 @@
           ],
           "bullet": [
             {
+              "row": "boat and zoo, Sunday free",
               "text": "{cost:river-boat+zoo-lights} in tickets, Sunday free",
               "until": "2027-01-01"
             },
             {
+              "row": "zoo, Sunday free",
               "text": "{cost:zoo-lights} in tickets, Sunday free",
               "from": "2027-01-02",
               "until": "2027-01-02"
@@ -8274,6 +8290,20 @@
           "name": "The DoSeum children's museum",
           "place": "Broadway area (indoors)",
           "dates": [
+            {
+              "text": "Mon Dec 21, 9 a.m. to 5 p.m.; Wed Dec 23, 9 a.m. to 4 p.m.; closed Tue Dec 22.",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "Wed Dec 23, 9 a.m. to 4 p.m.; closed Tue Dec 22.",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "Wed Dec 23, 9 a.m. to 4 p.m.",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            },
             "Dec 26 to 30, 2026: Sat, Mon and Wed 9 a.m. to 5 p.m.",
             {
               "text": "Sun noon to 5 p.m.",
@@ -8281,8 +8311,23 @@
             },
             "Closed Tue Dec 29 and Thu Dec 31."
           ],
-          "table_when": "Dec 26 to 30, not Tue",
-          "start_on": "2026-12-26",
+          "table_when": [
+            {
+              "text": "Dec 21, 23 and 26 to 30, not Tue",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "Dec 23 and 26 to 30, not Tue",
+              "from": "2026-12-22",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Dec 26 to 30, not Tue",
+              "from": "2026-12-24",
+              "until": "2026-12-30"
+            }
+          ],
+          "start_on": "2026-12-21",
           "end_on": "2026-12-30",
           "cost_low": 72,
           "cost_high": 72,
@@ -9011,6 +9056,7 @@
       ],
       "answer_free_limit": 3,
       "new_years": {
+        "answer_short": "Free Kids Countdown downtown at 8 p.m.",
         "until": "2026-12-31",
         "answer": "a free Kids Countdown downtown at 8 p.m., and fireworks at 9:15 p.m., 10 p.m. and midnight",
         "items": [
@@ -9106,6 +9152,10 @@
         ]
       },
       "christmas_dinner": {
+        "row": {
+          "pick": "Dean",
+          "low_note": "hours not posted"
+        },
         "until": "2026-12-25",
         "read": "2026-12-18",
         "party": "2 adults + kids 4 and 8",
@@ -19048,16 +19098,16 @@
           "ids": [],
           "why": [
             {
-              "text": "three days, ≈ $157 to $166 for 4 in tickets: Tuesday's puppet show and Wednesday's zoo lights, at prices local news and guides list. Monday is free. Our estimate for 2 adults and kids 4 and 8. Food, parking and Santa at the zoo are extra.",
+              "text": "three days, ≈ $157 to $166 for 4 in tickets: Tuesday's puppet show and Wednesday's zoo lights, at prices local news and guides list. Monday is free. Our estimate for 2 adults and kids 4 and 8. Food, parking and Santa at the zoo are extra. Checked Dec 14 to 20.",
               "until": "2026-12-21"
             },
             {
-              "text": "two days, ≈ $157 to $166 for 4 in tickets: today's puppet show and Wednesday's zoo lights, at prices local news and guides list. Our estimate for 2 adults and kids 4 and 8. Food, parking and Santa at the zoo are extra.",
+              "text": "two days, ≈ $157 to $166 for 4 in tickets: today's puppet show and Wednesday's zoo lights, at prices local news and guides list. Our estimate for 2 adults and kids 4 and 8. Food, parking and Santa at the zoo are extra. Checked Dec 14 to 20.",
               "from": "2026-12-22",
               "until": "2026-12-22"
             },
             {
-              "text": "today, ≈ $80 for 4 in tickets, for tonight's zoo lights, as WBUR radio listed them on Nov 20. Our estimate for 2 adults and kids 4 and 8. Food and Santa are extra.",
+              "text": "today, ≈ $80 for 4 in tickets, for tonight's zoo lights, as WBUR radio listed them on Nov 20. Tickets bought today may cost more. Our estimate for 2 adults and kids 4 and 8. Food and Santa are extra. Checked Dec 14 to 20.",
               "from": "2026-12-23",
               "until": "2026-12-23"
             }
@@ -19076,7 +19126,7 @@
               "steps": [
                 {
                   "at": "About 2 p.m.",
-                  "text": "{link:enchanted-village|the Enchanted Village} in Avon, free and indoors, to 7 p.m. Skating and shows there cost extra."
+                  "text": "{link:enchanted-village|the Enchanted Village} in Avon, free and indoors, to 7 p.m. Skating and shows there cost extra. With little ones, stop here."
                 },
                 {
                   "at": "5 p.m.",
@@ -19104,7 +19154,7 @@
               "steps": [
                 {
                   "at": "4 p.m.",
-                  "text": "{link:zoolights|ZooLights at Stone Zoo}, north of Boston: ≈ $80 for 4, per WBUR radio on Nov 20. Check your date's price and buy at least a day ahead; the gate costs more. Parking is free."
+                  "text": "{link:zoolights|ZooLights at Stone Zoo}, north of Boston: ≈ $80 for 4, per WBUR radio on Nov 20; check your date. Online tickets are cheapest at least 24 hours ahead, and the gate costs more. Parking is free."
                 },
                 {
                   "at": "4:30 p.m.",
@@ -19158,11 +19208,11 @@
               "label": "One big outing",
               "text": [
                 {
-                  "text": "{link:winterlights-bradley|Winterlights} in Canton, Monday or Tuesday, {cost:winterlights-bradley}; from Dec 28 it drops to ≈ $50 for 4. Or, on Wednesday, {link:sturbridge-candlelight|Old Sturbridge Village by candlelight}, 2 to 8 p.m., ≈ $120 to $130 for 4, per a travel site.",
+                  "text": "{link:winterlights-bradley|Winterlights} in Canton, any of these nights, {cost:winterlights-bradley}, or ≈ $50 for 4 from Dec 28 to 30. Buy timed tickets online first; none are sold at the gate. No strollers: there are stairs.",
                   "until": "2026-12-21"
                 },
                 {
-                  "text": "{link:winterlights-bradley|Winterlights} in Canton tonight, {cost:winterlights-bradley}; from Dec 28 it drops to ≈ $50 for 4. Or, on Wednesday, {link:sturbridge-candlelight|Old Sturbridge Village by candlelight}, 2 to 8 p.m., ≈ $120 to $130 for 4, per a travel site.",
+                  "text": "{link:winterlights-bradley|Winterlights} in Canton, tonight or Wednesday, {cost:winterlights-bradley}, or ≈ $50 for 4 from Dec 28 to 30. Buy timed tickets online first; none are sold at the gate. No strollers: there are stairs.",
                   "from": "2026-12-22",
                   "until": "2026-12-22"
                 },

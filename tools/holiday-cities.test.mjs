@@ -1864,8 +1864,7 @@ test("San Antonio Christmas Day dinner (read Dec 18): five places add up for 4, 
   const sec = dinnerRows(page("2026-12-18"), [99.96, 144, 167.5, 205, 210], 0.0825);
   assert.deepEqual([Math.round(144 * 1.2825), Math.round(2 * 67 * 1.2825), Math.round(4 * 65 * 1.2625)], [185, 172, 328]); // 8.25% tax; 20% tip, or Hard Rock's 18% gratuity
   assert.match(sec, /Dean&#39;s, ≈&nbsp;\$185[^]*drops to ≈&nbsp;\$172[^]*this family pays 4 x \$65, ≈&nbsp;\$328/);
-  assert.match(page("2026-12-18"), /5 places to eat<\/a>:<\/strong> ≈&nbsp;\$128 to \$269 for 4, estimate with tax and tip/);
-  assert.match(page("2026-12-25"), /5 places to eat[^]*id="christmas-dinner"/);
+  for (const day of ["2026-12-18", "2026-12-25"]) assert.match(page(day), /<dt><a href="#christmas-dinner">Dec&nbsp;25&nbsp;meal<\/a><\/dt><dd><strong class="holiday-nowrap">≈&nbsp;\$185<\/strong>, our pick; others ≈&nbsp;\$128 \(hours not posted\) to \$269<\/dd>[^]*id="christmas-dinner"/, day);
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });
 
@@ -2037,9 +2036,9 @@ const planLine = (slug, day, from = data) => {
   return plans.length ? `Day-by-day plan${plans.length > 1 ? "s" : ""}: ${plans.map((x) => `${x.label}, ${x.text}`).join("; ")}` : "";
 };
 
-test("answer_dates (6 cities; Dec 20): rows in date order, each linked to a section on the page and gone when it is; the old bullets never repeat them", () => {
+test("answer_dates (7 cities; Dec 20): rows in date order, each linked to a section on the page and gone when it is; the old bullets never repeat them", () => {
   const cities = Object.keys(data.cities).filter((slug) => data.cities[slug].answer_dates);
-  assert.deepEqual(cities.sort(), ["boston", "chicago", "new-york-city", "orlando", "san-diego", "washington-dc"]);
+  assert.deepEqual(cities.sort(), ["boston", "chicago", "new-york-city", "orlando", "san-antonio", "san-diego", "washington-dc"]);
   for (const slug of cities) {
     const ids = (day) => dateRows(slug, day).map((x) => x.id).join(" ");
     const early = PRE_PLANS.includes(slug) ? "dec-21-to-23 " : "";
@@ -2057,7 +2056,7 @@ test("answer_dates (6 cities; Dec 20): rows in date order, each linked to a sect
     // Fireworks only when the section lists them free at that hour (Boston, 7 p.m.).
     if (/fireworks/.test(nye.answer_short)) assert.ok(nye.items.some((x) => x.cost === "Free" && /Fireworks 7 p\.m\./.test(x.when)) && /free 7 p\.m\. fireworks/.test(nye.answer_short), slug);
     // The basis line: Orlando's plans leave out ticket tax, Boston's skate rental after Dec 25; Chicago's count on booking ahead, with rental skates while a skating day is left (to Dec 28).
-    const basis = { orlando: "Estimated ticket totals for 4; any tax, food, transport extra.", boston: "Estimated ticket totals for 4; food, transport, skate rental extra. Plan on a car most days.", chicago: "Estimated ticket totals for 4, booked ahead, skate rental included; food, transport extra." };
+    const basis = { "san-antonio": "Estimated ticket totals for 4; any tax, food, transport extra.", orlando: "Estimated ticket totals for 4; any tax, food, transport extra.", boston: "Estimated ticket totals for 4; food, transport, skate rental extra. Plan on a car most days.", chicago: "Estimated ticket totals for 4, booked ahead, skate rental included; food, transport extra." };
     assert.ok(answerBox(slug, "2026-12-27").includes(`${basis[slug] ?? "Estimated ticket totals for 4; food, transport extra."}</small>`), slug);
     for (const day of ["2026-12-20", "2026-12-25", "2026-12-26", "2026-12-31", "2027-01-02"]) {
       const html = holidayCityPage(slug, data, day), box = answerBox(slug, day);
@@ -2726,6 +2725,9 @@ test("Six cities, Dec 21 to 23 (Dec 20): timed stops per day, the total follows 
   // Orlando: Frontyard is closed Dec 24 and 25, and Winter Garden's light show is off Dec 21 to 25. San Antonio: The DoSeum is closed Tuesdays, and the Witte closed Dec 22 to 25, so it is never named.
   assert.match(of("orlando", "Wed"), /light show is off until Saturday/);
   assert.match(plan("san-antonio", "2026-12-21"), /closed Tuesday/);
+  // On Dec 23 a day-ahead ticket is no longer possible, so the WBUR price is not today's.
+  assert.doesNotMatch(plan("boston", "2026-12-22"), /may cost more/);
+  assert.match(plan("boston", "2026-12-23"), /<p>Today[^<]*<strong[^>]*>≈ \$80 for 4<\/strong>[^<]*Tickets bought today may cost more/);
   assert.match(plan("san-antonio", "2026-12-22"), /DoSeum[^.]*museum<\/a> is open 9 a\.m\. to 4 p\.m\./);
   for (const day of ["2026-12-21", "2026-12-22", "2026-12-23"]) assert.doesNotMatch(plan("san-antonio", day), /Witte/);
   // Boston's prices come from guides and news, so the lead says so; its totals are the cards' own figures added up.
