@@ -176,6 +176,18 @@ function gradeValues(fields) {
     return { key, label, value, tone: value ? TONES[key]?.[value] ?? "plain" : "unknown" };
   });
 }
+// The day's last clear look, from the feed's `last_read` block (snowcam SC4, contract "Last daylight read"): sent only
+// while a published resort has no live field (night, fog). Past, never current: every value keeps its own time and
+// drops 20 hours after it by the visitor's clock. Drawn only by the page script.
+const LAST_LOOK_HIDE_MIN = 1200;
+export function lastLook(block, now = new Date()) {
+  const fields = block && typeof block === "object" && block.fields && typeof block.fields === "object" ? block.fields : null;
+  if (!fields) return null;
+  const grades = gradeValues(fields).filter((g) => g.value && HISTORY_GRADES.includes(g.key)).map((g) => ({ ...g, read_at: fields[g.key].read_at }))
+    .filter((g) => { const mins = (now.getTime() - Date.parse(g.read_at ?? "")) / 60000; return mins >= -5 && mins <= LAST_LOOK_HIDE_MIN; });
+  if (!grades.length) return null;
+  return { grades, read_at: grades.reduce((a, b) => (Date.parse(b.read_at) > Date.parse(a.read_at) ? b : a)).read_at };
+}
 export function camRead(feedResort, now = new Date()) {
   if (!feedResort) return { state: "none", reason: "Cam reads show here only when a recent one has passed a separate automated accuracy check." };
   if (feedResort.publish !== true) return { state: "none", reason: "Cam reads show here only when a recent one has passed a separate automated accuracy check." };
@@ -183,7 +195,8 @@ export function camRead(feedResort, now = new Date()) {
   if (!Number.isFinite(at)) return { state: "none", reason: "No recent read." };
   const mins = (now.getTime() - at) / 60000;
   if (mins < -5) return { state: "none", reason: "No recent read." };
-  if (mins > HIDE_MIN) return { state: "none", had: true, reason: "The last one is more than 6 hours old." };
+  const last = feedResort.status === "No read" ? lastLook(feedResort.last_read, now) : null;
+  if (mins > HIDE_MIN) return { state: "none", had: true, reason: "The last one is more than 6 hours old.", last };
   const status = Object.hasOwn(STATUSES, String(feedResort.status)) ? feedResort.status : "No read";
   const fields = [];
   const grades = gradeValues(feedResort.fields);
@@ -200,7 +213,7 @@ export function camRead(feedResort, now = new Date()) {
   return {
     state: mins > STALE_MIN ? "stale" : "fresh", status, line: BANNED.test(String(feedResort.line ?? "")) || hasPrice(feedResort.line) ? "" : String(feedResort.line ?? ""), fields, grades, stake,
     read_at: feedResort.read_at, cams_used: feedResort.cams_used, cams_total: feedResort.cams_total,
-    cams: feedResort.cams ?? [],
+    cams: feedResort.cams ?? [], last,
   };
 }
 
@@ -440,6 +453,18 @@ function readCard(r, read, today, fc = "", observed = "") {
         <p>${camLink}</p>
       </section>`;
   const hist = r.history_below ? ` Our last clear reads, <a href="#cam-history">day by day, are below</a>.` : "";
+  const dayTime = (iso) => `${new Date(`${localDay(iso, r)}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "short", timeZone: "UTC" })}, ${short(localDay(iso, r))} at ${localTime(iso, r)} ${zoneLabel(r)}`;
+  const camNote = `We look at ${poss(r.name)} public webcams about once an hour in daylight and describe what the pictures show: what's visible then, so it can differ from the snow totals ${e(r.name)} reports. It's our reading, not ${poss(r.name)} own report.`;
+  // After dark or in fog: the day's last clear look, headed with its own time, never as a live read (SC4).
+  if (read.last) {
+    const { grades: seen, read_at: at } = read.last;
+    const earlier = seen.filter((g) => localDay(g.read_at, r) !== localDay(at, r) || localTime(g.read_at, r) !== localTime(at, r));
+    const why = (read.cams ?? []).map((c) => c.no_read).filter((x) => x !== "not read yet");
+    const dark = why.length > 0 && why.every((x) => x === "dark");
+    return wrap(`<div class="ski-tile ski-tile-cams"><p class="cam-read-label">Last daylight look at the cams<br>${e(dayTime(at)).replace(/([A-Z][a-z]{2}) (\d)/, "$1\u00a0$2")}</p>
+          <div class="ski-tile-big"><ul class="cam-grades">${seen.map((g) => `<li class="cam-grade-${e(g.tone)}"><span>${e(g.label)}${earlier.includes(g) ? `, ${e(localTime(g.read_at, r))}` : ""}</span> <strong>${e(g.value)}</strong></li>`).join("")}</ul></div>
+          <p class="ski-tile-meta"><strong>Not live.</strong> ${dark ? "It's too dark for the cams now" : "The cams give no clear picture now"}; we look again in daylight.${r.history_below ? ` <a href="#cam-history">Past days</a>.` : ""}</p></div>`, `${camNote} After dark we show the day's last clear look with its time; snow can change after it.`);
+  }
   if (read.state === "none") {
     return wrap(tile("What our webcam check shows", "No cam read right now", `${read.js ? "" : r.history_below || read.had ? "No recent cam read from us. " : "No cam read from us yet. "}${e(read.reason)}${hist}`), "");
   }
@@ -449,8 +474,7 @@ function readCard(r, read, today, fc = "", observed = "") {
   const stale = read.state === "stale";
   const chip = stale ? "Older read" : CHIP_LABELS[read.status];
   const variant = stale ? "only_for" : STATUSES[read.status];
-  const readDay = localDay(read.read_at, r);
-  const when = `${new Date(`${readDay}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "short", timeZone: "UTC" })}, ${short(readDay)} at ${localTime(read.read_at, r)} ${zoneLabel(r)}${zoneLabel(r) === "ET" ? "" : ` (${r.name} time)`}`;
+  const when = `${dayTime(read.read_at)}${zoneLabel(r) === "ET" ? "" : ` (${r.name} time)`}`;
   const closed = read.status === "Closed" ? `<p><strong>${e(r.name)} says it is closed.</strong> The cam read is context only.</p>
         ` : "";
   const grades = read.grades ?? [];
@@ -460,7 +484,6 @@ function readCard(r, read, today, fc = "", observed = "") {
   const pills = known ? `<ul class="cam-grades">${read.stake ? `<li><span>Snow stake</span> <strong>${e(read.stake.replace(/^Snow stake: /, ""))}</strong></li>` : ""}${grades.filter((g) => g.value).map((g) => `<li class="cam-grade-${e(g.tone)}"><span>${e(g.label)}</span> <strong>${e(g.value)}</strong></li>`).join("")}</ul>` : "";
   const big = known && !stale ? pills : `<span class="cam-read-chip deal-verdict-${e(variant)}">${e(chip)}</span>${!known && read.line ? ` ${e(read.line)}` : ""}${known ? pills : ""}`;
   const meta = `${stale ? "Older read, more than 90 minutes ago: check the live cams before you leave. " : ""}${e(read.cams_used)} of ${e(read.cams_total)} cams readable this time.${unknown.length && known ? ` Couldn't tell from the cams: ${e(unknown.join(", "))}.` : ""}${!known && read.fields.length ? ` ${e(read.fields.join("; "))}.` : ""}`;
-  const camNote = `We look at ${poss(r.name)} public webcams about once an hour from 7am to 4pm Eastern${zoneLabel(r) === "MT" ? " (5am to 2pm MT)" : zoneLabel(r) === "PT" ? " (4am to 1pm PT)" : zoneLabel(r) === "CT" ? " (6am to 3pm CT)" : zoneLabel(r) === "AKT" ? " (3am to noon AKT)" : ""} and describe what the pictures show: what's visible now, so it can differ from the snow totals ${r.name} reports. It's our reading, not ${poss(r.name)} own report.`;
   return wrap(`<div class="ski-tile ski-tile-cams"><p class="cam-read-label">What our webcam check shows · ${e(when)}${stale ? " (older read)" : ""}</p>
           <div class="ski-tile-big">${big}</div>
           <p class="ski-tile-meta">${meta}</p></div>`, camNote, closed);
@@ -724,7 +747,7 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
   // The HTML itself never carries a read (it could be hours old by the time someone opens it); the page
   // script draws the deploy-time read only while it is 6 hours old or less, then the feed's latest (O53).
   // Without JavaScript the card never says "no read yet" when a read exists (Muse review 2026-11-26 #6).
-  const shown = read.state === "none" ? read : { state: "none", js: true, reason: "Our latest cam read shows here with JavaScript on." };
+  const shown = read.state === "none" && !read.last ? read : { state: "none", js: true, reason: "Our latest cam read shows here with JavaScript on." };
   const fresh = ageDays(pricesRead(r), today) <= MAX_PRICE_AGE_DAYS;
   const obs = short(r.observed_on);
   const priceObs = short(pricesRead(r));
@@ -854,7 +877,7 @@ ${body}
 
 // What the page script needs to redraw the card and cam table (no prices, no typed condition text).
 // `entry` is the deploy-time feed read, only when it was publishable then.
-const ENTRY_KEYS = ["publish", "status", "line", "read_at", "cams_used", "cams_total", "fields", "stake_inches", "stake_conf", "cams"];
+const ENTRY_KEYS = ["publish", "status", "line", "read_at", "cams_used", "cams_total", "fields", "stake_inches", "stake_conf", "cams", "last_read"];
 function clientConfig(slug, r, entry, read, now = new Date()) {
   const keep = ["kid_tile", "name", "observed_on", "cam_page", "status_page", "status_note", "status_read", "status_lifts_open", "status_not_open", "status_chip", "opening", "cams_note", "tz", "tz_label", "status_label", "history_below", "live", "lifts_total", "trails_total", "lift_hours", "season_open"];
   return { ...Object.fromEntries(keep.filter((k) => r[k] !== undefined).map((k) => [k, r[k]])), feed_key: r.feed_key ?? slug,
@@ -884,7 +907,7 @@ export function drawnRead(slug, data, today, feed, now = new Date(), status = st
  * keeps the deploy-time read; a fetched read older than it is ignored. */
 export const REFRESH_MIN = 60;
 export function clientScript() {
-  const consts = { FORECAST_HIDE_MIN, OBSERVED_HIDE_MIN, STALE_MIN, HIDE_MIN, MIN_CONF, MONTHS, STATUSES, CHIP_LABELS, FIELD_LABELS, GRADES, LIFTS_GRADE, TONES, FEED_URLS, REFRESH_MIN };
+  const consts = { FORECAST_HIDE_MIN, OBSERVED_HIDE_MIN, LAST_LOOK_HIDE_MIN, STALE_MIN, HIDE_MIN, MIN_CONF, MONTHS, STATUSES, CHIP_LABELS, FIELD_LABELS, GRADES, LIFTS_GRADE, HISTORY_GRADES, TONES, FEED_URLS, REFRESH_MIN };
   const fns = { e, poss, short, hasPrice, etTime, etDay, localTime, localDay, zoneLabel, gradeValues, ageDays, tileWords, newerFeed };
   // resortStatus is copied in below with readCard.
   return `// Generated by tools/page-generation/resort-conditions-page.mjs (QUEUE G19). Do not edit.
@@ -893,6 +916,7 @@ ${Object.entries(consts).map(([k, v]) => `  const ${k} = ${JSON.stringify(v)};`)
   const ALLOWED_BUSY = new Set(${JSON.stringify([...ALLOWED_BUSY])});
   const BANNED = ${BANNED};
 ${Object.entries(fns).map(([k, v]) => `  const ${k} = ${v};`).join("\n")}
+  ${lastLook}
   ${camRead}
   ${forecastHtml}
   ${observedLine}

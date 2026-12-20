@@ -87,6 +87,8 @@ Feed: `https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.js
   (`status` "No read", `fields` {}), and the block is absent beside a live read, for an unpublished resort and 20 hours after the read.
   Retracted values are skipped, and "no new snow" is dropped once NOAA or the forecast puts snow after it. Show it as past with its
   time, e.g. "Last daylight look, 4:22 pm ET: good cover, snow guns on", never as current; drop it by the visitor's clock after 20 hours.
+  Wired 2026-12-20 (SC4): `lastLook()` in resort-conditions-page.mjs. The cam tile is headed "Last daylight look at the cams" with
+  the newest value's day and time; a value from another time carries its own; each drops 20 hours after its own read. Script only.
 - Wired 2026-11-15 (QUEUE G19): the deploy (`tools/resort-feed.mjs`, after the tests) hands the latest
   feed read to the page in a `data-cam-read` attribute; the page script `site/ski/cam-read.js` (generated
   from the same functions as the build) draws it only while it is 6 hours old or less, and marks it older

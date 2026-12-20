@@ -2,6 +2,7 @@
 (() => {
   const FORECAST_HIDE_MIN = 720;
   const OBSERVED_HIDE_MIN = 900;
+  const LAST_LOOK_HIDE_MIN = 1200;
   const STALE_MIN = 90;
   const HIDE_MIN = 360;
   const MIN_CONF = 0.6;
@@ -11,6 +12,7 @@
   const FIELD_LABELS = {"fresh_snow":"Fresh snow","snow_cover":"Snow cover","snowmaking":"Snowmaking","lifts_moving":"Lifts","base_busyness":"Base area","visibility":"Visibility","falling_snow":"Falling snow"};
   const GRADES = [["snow_cover","Snow cover",{"good":"Good","thin":"Thin or patchy","patchy":"Thin or patchy","bare":"Bare"}],["fresh_snow","New snow",{"none":"None","dusting":"Dusting","light":"Light","moderate":"Some","heavy":"Heavy"}],["falling_snow","Snowing",{"yes":"Yes","no":"No","rain or mix":"Rain or mix"}],["snowmaking","Snow guns",{"on":"Running","off":"None seen"}],["visibility","Visibility",{"clear":"Clear","hazy":"Hazy","fog":"Fog","whiteout":"Whiteout"}],["base_busyness","Base area",{"quiet":"Quiet","normal":"Normal","busy":"Busy"}]];
   const LIFTS_GRADE = ["lifts_moving","Lifts",{"moving":"Moving","not moving":"Not moving"}];
+  const HISTORY_GRADES = ["snow_cover","fresh_snow","snowmaking"];
   const TONES = {"snow_cover":{"Good":"good","Thin or patchy":"watch","Bare":"poor"},"fresh_snow":{"Dusting":"good","Light":"good","Some":"good","Heavy":"good"},"falling_snow":{"Rain or mix":"watch"},"visibility":{"Clear":"good","Hazy":"watch","Fog":"poor","Whiteout":"poor"},"base_busyness":{"Quiet":"good","Busy":"watch"},"lifts_moving":{"Not moving":"watch"}};
   const FEED_URLS = ["https://raw.githubusercontent.com/agarg21/snowcam/feed/conditions.json","https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.json"];
   const REFRESH_MIN = 60;
@@ -41,6 +43,14 @@
   const at = (f) => (f ? Date.parse(f.generated_at ?? "") || 0 : -1);
   return at(b) > at(a) ? b : a;
 };
+  function lastLook(block, now = new Date()) {
+  const fields = block && typeof block === "object" && block.fields && typeof block.fields === "object" ? block.fields : null;
+  if (!fields) return null;
+  const grades = gradeValues(fields).filter((g) => g.value && HISTORY_GRADES.includes(g.key)).map((g) => ({ ...g, read_at: fields[g.key].read_at }))
+    .filter((g) => { const mins = (now.getTime() - Date.parse(g.read_at ?? "")) / 60000; return mins >= -5 && mins <= LAST_LOOK_HIDE_MIN; });
+  if (!grades.length) return null;
+  return { grades, read_at: grades.reduce((a, b) => (Date.parse(b.read_at) > Date.parse(a.read_at) ? b : a)).read_at };
+}
   function camRead(feedResort, now = new Date()) {
   if (!feedResort) return { state: "none", reason: "Cam reads show here only when a recent one has passed a separate automated accuracy check." };
   if (feedResort.publish !== true) return { state: "none", reason: "Cam reads show here only when a recent one has passed a separate automated accuracy check." };
@@ -48,7 +58,8 @@
   if (!Number.isFinite(at)) return { state: "none", reason: "No recent read." };
   const mins = (now.getTime() - at) / 60000;
   if (mins < -5) return { state: "none", reason: "No recent read." };
-  if (mins > HIDE_MIN) return { state: "none", had: true, reason: "The last one is more than 6 hours old." };
+  const last = feedResort.status === "No read" ? lastLook(feedResort.last_read, now) : null;
+  if (mins > HIDE_MIN) return { state: "none", had: true, reason: "The last one is more than 6 hours old.", last };
   const status = Object.hasOwn(STATUSES, String(feedResort.status)) ? feedResort.status : "No read";
   const fields = [];
   const grades = gradeValues(feedResort.fields);
@@ -65,7 +76,7 @@
   return {
     state: mins > STALE_MIN ? "stale" : "fresh", status, line: BANNED.test(String(feedResort.line ?? "")) || hasPrice(feedResort.line) ? "" : String(feedResort.line ?? ""), fields, grades, stake,
     read_at: feedResort.read_at, cams_used: feedResort.cams_used, cams_total: feedResort.cams_total,
-    cams: feedResort.cams ?? [],
+    cams: feedResort.cams ?? [], last,
   };
 }
   function forecastHtml(f, r, now = new Date()) {
@@ -257,6 +268,18 @@
         <p>${camLink}</p>
       </section>`;
   const hist = r.history_below ? ` Our last clear reads, <a href="#cam-history">day by day, are below</a>.` : "";
+  const dayTime = (iso) => `${new Date(`${localDay(iso, r)}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "short", timeZone: "UTC" })}, ${short(localDay(iso, r))} at ${localTime(iso, r)} ${zoneLabel(r)}`;
+  const camNote = `We look at ${poss(r.name)} public webcams about once an hour in daylight and describe what the pictures show: what's visible then, so it can differ from the snow totals ${e(r.name)} reports. It's our reading, not ${poss(r.name)} own report.`;
+  // After dark or in fog: the day's last clear look, headed with its own time, never as a live read (SC4).
+  if (read.last) {
+    const { grades: seen, read_at: at } = read.last;
+    const earlier = seen.filter((g) => localDay(g.read_at, r) !== localDay(at, r) || localTime(g.read_at, r) !== localTime(at, r));
+    const why = (read.cams ?? []).map((c) => c.no_read).filter((x) => x !== "not read yet");
+    const dark = why.length > 0 && why.every((x) => x === "dark");
+    return wrap(`<div class="ski-tile ski-tile-cams"><p class="cam-read-label">Last daylight look at the cams<br>${e(dayTime(at)).replace(/([A-Z][a-z]{2}) (\d)/, "$1\u00a0$2")}</p>
+          <div class="ski-tile-big"><ul class="cam-grades">${seen.map((g) => `<li class="cam-grade-${e(g.tone)}"><span>${e(g.label)}${earlier.includes(g) ? `, ${e(localTime(g.read_at, r))}` : ""}</span> <strong>${e(g.value)}</strong></li>`).join("")}</ul></div>
+          <p class="ski-tile-meta"><strong>Not live.</strong> ${dark ? "It's too dark for the cams now" : "The cams give no clear picture now"}; we look again in daylight.${r.history_below ? ` <a href="#cam-history">Past days</a>.` : ""}</p></div>`, `${camNote} After dark we show the day's last clear look with its time; snow can change after it.`);
+  }
   if (read.state === "none") {
     return wrap(tile("What our webcam check shows", "No cam read right now", `${read.js ? "" : r.history_below || read.had ? "No recent cam read from us. " : "No cam read from us yet. "}${e(read.reason)}${hist}`), "");
   }
@@ -266,8 +289,7 @@
   const stale = read.state === "stale";
   const chip = stale ? "Older read" : CHIP_LABELS[read.status];
   const variant = stale ? "only_for" : STATUSES[read.status];
-  const readDay = localDay(read.read_at, r);
-  const when = `${new Date(`${readDay}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "short", timeZone: "UTC" })}, ${short(readDay)} at ${localTime(read.read_at, r)} ${zoneLabel(r)}${zoneLabel(r) === "ET" ? "" : ` (${r.name} time)`}`;
+  const when = `${dayTime(read.read_at)}${zoneLabel(r) === "ET" ? "" : ` (${r.name} time)`}`;
   const closed = read.status === "Closed" ? `<p><strong>${e(r.name)} says it is closed.</strong> The cam read is context only.</p>
         ` : "";
   const grades = read.grades ?? [];
@@ -277,7 +299,6 @@
   const pills = known ? `<ul class="cam-grades">${read.stake ? `<li><span>Snow stake</span> <strong>${e(read.stake.replace(/^Snow stake: /, ""))}</strong></li>` : ""}${grades.filter((g) => g.value).map((g) => `<li class="cam-grade-${e(g.tone)}"><span>${e(g.label)}</span> <strong>${e(g.value)}</strong></li>`).join("")}</ul>` : "";
   const big = known && !stale ? pills : `<span class="cam-read-chip deal-verdict-${e(variant)}">${e(chip)}</span>${!known && read.line ? ` ${e(read.line)}` : ""}${known ? pills : ""}`;
   const meta = `${stale ? "Older read, more than 90 minutes ago: check the live cams before you leave. " : ""}${e(read.cams_used)} of ${e(read.cams_total)} cams readable this time.${unknown.length && known ? ` Couldn't tell from the cams: ${e(unknown.join(", "))}.` : ""}${!known && read.fields.length ? ` ${e(read.fields.join("; "))}.` : ""}`;
-  const camNote = `We look at ${poss(r.name)} public webcams about once an hour from 7am to 4pm Eastern${zoneLabel(r) === "MT" ? " (5am to 2pm MT)" : zoneLabel(r) === "PT" ? " (4am to 1pm PT)" : zoneLabel(r) === "CT" ? " (6am to 3pm CT)" : zoneLabel(r) === "AKT" ? " (3am to noon AKT)" : ""} and describe what the pictures show: what's visible now, so it can differ from the snow totals ${r.name} reports. It's our reading, not ${poss(r.name)} own report.`;
   return wrap(`<div class="ski-tile ski-tile-cams"><p class="cam-read-label">What our webcam check shows · ${e(when)}${stale ? " (older read)" : ""}</p>
           <div class="ski-tile-big">${big}</div>
           <p class="ski-tile-meta">${meta}</p></div>`, camNote, closed);

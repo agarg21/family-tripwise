@@ -1147,3 +1147,30 @@ test("SC3: NOAA's last-24-hours line shows only where the resort gave no number 
   assert.doesNotMatch(yesterday, /1 in\. past 24 h/);
   assert.doesNotMatch(visible(resortPage("okemo", resortData(), "2026-12-19", f, at)), /Already fallen:/, "never in the static HTML");
 });
+
+test("SC4: after dark the cam tile shows the day's last look with its own time, never as live, and drops it after 20 hours", () => {
+  const dark = [{ name: "Summit", read_at: null, no_read: "dark" }];
+  const field = (value, read_at = "2026-12-19T21:22:32+00:00", conf = 0.99) => ({ value, conf, read_at });
+  const last = (fields) => ({ read_at: "2026-12-19T21:22:32+00:00", fields });
+  const all = last({ snow_cover: field("good"), snowmaking: field("on"), fresh_snow: field("none", "2026-12-19T16:22:40+00:00"), visibility: field("clear") });
+  const night = (over = {}) => feed({ status: "No read", line: "Okemo: no clear view right now (dark).", read_at: "2026-12-20T07:20:05Z", cams_used: 0, fields: {}, stake_inches: null, cams: dark, last_read: all, ...over }, "2026-12-20T07:20:33Z");
+  const at = new Date("2026-12-20T08:00:00Z");
+  const card = (f, when = at, slug = "okemo") => visible(drawnRead(slug, resortData(), "2026-12-20", f, when).card).replace(/\s+/g, " ");
+  const shown = card(night());
+  assert.match(shown, /Last daylight look at the cams Sat, Dec\s19 at 4:22pm ET Snow cover Good New snow, 11:22am None Snow guns Running Not live\. It's too dark for the cams now; we look again in daylight\./);
+  assert.doesNotMatch(shown, /Visibility|No cam read right now|What our webcam check shows/, "only the three fields that hold over a day");
+  assert.match(card(night({ cams: [{ name: "Summit", no_read: "fog" }] })), /The cams give no clear picture now/);
+  assert.match(card(night({ cams: [...dark, { name: "Snow Stake", no_read: "not read yet" }] })), /too dark for the cams/, "a cam never read does not hide that it is dark");
+  // Each value expires on its own clock; with none left the tile says no read.
+  const late = card(night({ read_at: "2026-12-20T13:20:00Z" }), new Date("2026-12-20T13:30:00Z"));
+  assert.match(late, /Snow cover Good/);
+  assert.doesNotMatch(late, /New snow, 11:22am/);
+  assert.match(card(night({ read_at: "2026-12-20T17:30:00Z" }), new Date("2026-12-20T17:40:00Z")), /No cam read right now/);
+  for (const bad of [null, {}, last({}), last({ snow_cover: field("good", undefined, 0.5) }), last({ snow_cover: { value: "good", conf: 0.9 } }), last({ snow_cover: field("icy") }), last({ snow_cover: field("good", "2026-12-20T09:00:00Z") })])
+    assert.match(card(night({ last_read: bad })), /No cam read right now/, JSON.stringify(bad));
+  assert.doesNotMatch(card(night({ publish: false })), /Last daylight look/, "an unpublished resort shows none");
+  assert.doesNotMatch(card(feed({ last_read: all, read_at: "2026-12-20T07:20:05Z" })), /Last daylight look/, "a live read always wins");
+  const html = resortPage("okemo", resortData(), "2026-12-20", night(), at);
+  assert.doesNotMatch(visible(html), /Last daylight look|Snow cover Good/, "never in the static HTML");
+  assert.match(html, /&quot;last_read&quot;/, "the page script has it");
+});
