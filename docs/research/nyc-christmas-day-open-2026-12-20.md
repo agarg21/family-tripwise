@@ -4,8 +4,8 @@ Lead: trend flag t-b793276f0d, Mommy Poppins "What is Open on Christmas Day in N
 
 | Source (read Dec 20, once each) | Observed value | Change vs previous |
 |---|---|---|
-| prospectparkzoo.com hours-and-rates, faqs | Nov 1 to Mar 25 daily 10 a.m. to 4:30 p.m., exhibits close 4; adult 13+ $10.95, child 3-12 $7.95, 2 and under free; "open 365 days a year"; no weather refunds | first read |
-| queenszoo.com hours-and-rates, faqs (stored copies, Dec 19) | same hours; adult $10.95, child 3-12 $7.95, 2 and under free; "open 365 days a year", "We open every day at 10am"; no weather refunds | first read |
+| prospectparkzoo.com hours-and-rates, faqs | Nov 1 to Mar 25 daily 10 a.m. to 4:30 p.m., exhibits close 4; adult 13+ $10.95, child 3-12 $7.95, 2 and under free; "open 365 days a year"; "book your tickets as early as possible to secure your preferred date"; no weather refunds | first read |
+| queenszoo.com hours-and-rates, faqs (stored copies, Dec 19) | same hours; adult $10.95, child 3-12 $7.95, 2 and under free; "open 365 days a year", "We open every day at 10am"; same ticket-date advice; no weather refunds | first read |
 | thejewishmuseum.org/visit | Fri Dec 25 "closing at 4 pm", opens 11; adult $24, 18 and under free; 5th Ave at 92nd St | first read |
 | thejewishmuseum.org/program/122526-family-concert-shirlala/ | Dec 25, 11:30 a.m. to 12:30 p.m., ages 2 and up, $24 adult incl. museum, 18 and under free, reservations required for adults and children; availability not shown | first read |
 | centralparkzoo.com hours-and-rates, faqs | 10 a.m. to 4:30 p.m., last entry 1 hour before; adult $22.95, child 3-12 $16.95 (limited ticket $15.95/$9.95, online only); "open 365 days a year"; no weather refunds | unchanged since Nov 15 |
