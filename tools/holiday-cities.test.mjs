@@ -1699,7 +1699,7 @@ test("DC rare dinosaur skull (read Dec 17): free outing, plan lines and news dro
   const now = dc("2026-12-18");
   assert.match(now, /id="ankylosaurus-skull"/);
   assert.match(now, /or the <a href="#ankylosaurus-skull">rare dinosaur skull<\/a> indoors/);
-  assert.match(dc("2026-12-27"), /Tue, Dec 29<\/strong>[^\n]*?About 2&nbsp;p\.m\.:<\/strong> The <a href="#ankylosaurus-skull">/); // moved from Sunday to Tuesday Dec 19
+  assert.match(dc("2026-12-27"), /Tue, Dec 29<\/strong>[^\n]*?About 1&nbsp;p\.m\.:<\/strong> Lunch[^\n]*?<a href="#ankylosaurus-skull">/); // moved from Sunday to Tuesday Dec 19
   assert.doesNotMatch(dc("2026-12-27"), /Café closes at 3 p\.m\./);
   assert.doesNotMatch(dc("2027-01-04"), /ankylosaurus/i);
 });
@@ -2791,6 +2791,8 @@ test("DC, Kwanzaa week (read Dec 17 to 20): three free outings, each day's craft
   assert.match(JSON.stringify(lines.find((l) => /^Tue/.test(l.label))), /African Art Museum[^"]*make a fan/);
   // Drumming and dance are Saturday only.
   for (const day of ["2026-12-27", "2026-12-30", "2027-01-01"]) assert.doesNotMatch(page(day), /drumming/i, day);
+  assert.doesNotMatch(page("2026-12-29"), /stories and workshops/);
+  assert.match(page("2027-01-01"), /Last day of Kwanzaa<\/a>: paint a canvas/);
   for (let d = 20; d <= 31; d += 1) assert.equal(/Kwanzaa week, free/.test(page(`2026-12-${d}`)), d >= 21, String(d));
   assert.doesNotMatch(page("2027-01-02"), /kwanzaa/i);
 });
