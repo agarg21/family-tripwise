@@ -452,6 +452,7 @@ export function validateNewYears(city) {
   if (!ISO.test(b.until ?? "") || b.until.slice(5) !== "12-31") errors.push("new_years: until must be an ISO Dec 31");
   if (!ISO.test(b.read ?? "") || ageDays(b.read, b.until) > MAX_PRICE_AGE_DAYS) errors.push("new_years: read must be a date within the price-age limit of Dec 31");
   if (!b.answer || !b.items?.length || !b.sources?.length) errors.push("new_years: needs answer, items and sources");
+  if ((b.tips ?? []).some((t) => t.until && !ISO.test(t.until))) errors.push("new_years: a tip's until must be an ISO date");
   for (const it of b.items ?? []) {
     if (Boolean(it.id) === Boolean(it.url)) errors.push(`new_years ${it.name}: needs a card id or an organizer url`);
     if (it.id && !city.events.some((ev) => ev.id === it.id)) errors.push(`new_years: unknown ${it.id}`);
@@ -483,7 +484,7 @@ ${items.map((it) => `              <tr><th scope="row"><a href="${e(it.id ? `#${
         </div>
         <ul class="holiday-picks">${b.tips.filter((t) => !t.until || today <= t.until).map((t) => `<li><strong>${e(t.label)}:</strong> ${e(t.text).replaceAll("≈ $", "≈&nbsp;$")}</li>`).join("")}</ul>
 ${b.sources_note ? `        <p class="holiday-note">Read ${short(b.read)}; ${e(b.sources_note)}. Times can change, so check the day before.</p>
-        <details class="holiday-news-more"><summary>${b.sources.length} sources</summary><p class="holiday-note">${b.sources.map((src) => `<a href="${e(src.url)}">${e(src.label)}</a>`).join(", ")}</p></details>` : `        <p class="holiday-note">Read ${short(b.read)}: ${b.sources.map((src) => `<a href="${e(src.url)}">${e(src.label)}</a>`).join(", ")}. Times can change, so check the day before.</p>`}
+        <details class="holiday-news-more"><summary>All ${b.sources.length} sources</summary><p class="holiday-note">${b.sources.map((src) => `<a href="${e(src.url)}">${e(src.label)}</a>`).join(", ")}</p></details>` : `        <p class="holiday-note">Read ${short(b.read)}: ${b.sources.map((src) => `<a href="${e(src.url)}">${e(src.label)}</a>`).join(", ")}. Times can change, so check the day before.</p>`}
       </section>
 `;
 }

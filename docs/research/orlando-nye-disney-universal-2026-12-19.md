@@ -16,6 +16,8 @@ Holiday calendar row 10; follows docs/research/orlando-nye-disney-universal-2026
 | wdwnt.com (Dec 19) | EPCOT annual-pass reservations full for Dec 31; day tickets not mentioned | new |
 | internationaldriveorlando.com JoJo's kids' party | Page is for Dec 31, 2024 | not used |
 
+The page shows the $209 child price as "$5 less"; at $204 the total would be $836.
+
 Not found: whether Magic Kingdom one-day tickets for Dec 30 are still on sale (no sell-out reported; the page says to check). Adult $214 for Dec 30: blogmickey.com (Nov 20) and child $209: ropedropplanner.com, in docs/research/theme-parks-christmas-week-2026-12-19.md.
 
 Sums: 2 x $214 + 2 x $209 = $846, for EPCOT on Dec 31 and for Magic Kingdom on Dec 30, before tax.
