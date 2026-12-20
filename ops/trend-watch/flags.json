@@ -1,6 +1,41 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-b793276f0d",
+      "city": "New York City",
+      "title": "What is Open on Christmas Day in NYC: A List of Awesome Things To Do",
+      "links": [
+        {
+          "outlet": "Mommy Poppins",
+          "url": "https://mommypoppins.com/kids/whats-open-on-christmas-day-in-nyc-2013-10-things-to-do-with-kids-after-opening-gifts",
+          "published": "2026-12-20T00:00Z"
+        }
+      ],
+      "first_seen": "2026-12-20T16:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:families",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": []
+      },
+      "matched_terms": [
+        "families",
+        "kids",
+        "christmas",
+        "new"
+      ],
+      "score": 8,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
