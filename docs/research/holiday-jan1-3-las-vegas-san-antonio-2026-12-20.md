@@ -42,6 +42,7 @@ Two new "Jan 1 to 3" plans on the city Christmas pages. Families 2 adults + kids
 
 ## Estimates
 - Las Vegas 42 + 12 + 38 = $92, then $38. San Antonio 77 + 108 to 142 = $185 to $219, then $108 to $142, then free.
+- River Walk lights (fallback): nightly to Jan 11, free, read Dec 5 (card).
 - Sunset about 5:47 p.m. in San Antonio on Jan 2 (computed).
 
 ## Not confirmed

@@ -6640,16 +6640,16 @@
           "ids": [],
           "why": [
             {
-              "text": "New Year's weekend, Friday to Sunday: {cost:river-boat+zoo-lights} in tickets. Sunday is free. Our estimate for 2 adults and kids 4 and 8. Food and some parking are extra. Checked Dec 14 to 20.",
+              "text": "New Year's weekend, Friday to Sunday: {cost:river-boat+zoo-lights} in tickets. Sunday is free. Our estimate for 2 adults and kids 4 and 8. Food and some parking are extra. Checked Dec 5 to 20.",
               "until": "2027-01-01"
             },
             {
-              "text": "the weekend, {cost:zoo-lights} in tickets, all for Saturday. Sunday is free. Our estimate for 2 adults and kids 4 and 8. Food and some parking are extra. Checked Dec 14 to 20.",
+              "text": "the weekend, {cost:zoo-lights} in tickets, all for Saturday. Sunday is free. Our estimate for 2 adults and kids 4 and 8. Food and some parking are extra. Checked Dec 5 to 20.",
               "from": "2027-01-02",
               "until": "2027-01-02"
             },
             {
-              "text": "a free last day. Food and some parking are extra. Checked Dec 14 to 20.",
+              "text": "a free last day. Food and some parking are extra. Checked Dec 5 to 20.",
               "from": "2027-01-03",
               "until": "2027-01-03"
             }
@@ -6680,7 +6680,7 @@
                 },
                 {
                   "at": "About 5:50 p.m.",
-                  "text": "the zoo's holiday lights come on at sundown, on the same ticket. Sunday is their last night."
+                  "text": "the zoo's holiday lights come on at sundown, on the same ticket. Closing at 5? Go earlier for the animals, then see {link:river-lights|the River Walk lights} downtown, free."
                 }
               ]
             },
@@ -6694,11 +6694,11 @@
                 },
                 {
                   "at": "Afternoon",
-                  "text": "nothing booked. For ≈ $56 for 4 extra, the Witte Museum opens at noon."
+                  "text": "nothing booked. For ≈ $56 for 4 extra, {url:https://www.wittemuseum.org/plan-your-visit/|the Witte Museum} opens at noon."
                 },
                 {
                   "at": "Want more?",
-                  "text": "it's the last night of {link:light-park|The Light Park}, 5:30 to 10 p.m.: ≈ $40 to $50 a car, per a local guide. The park says to allow 60 to 90 minutes on weekends."
+                  "text": "it's the last night of {link:light-park|The Light Park}, 5:30 to 10 p.m.: ≈ $40 to $50 for 4, one ticket per car, per a local guide, not in our total. The park says to allow 60 to 90 minutes on weekends."
                 }
               ]
             },
@@ -6810,7 +6810,7 @@
               "until": "2027-01-03"
             }
           ],
-          "fold_label": "More options"
+          "fold_label": "More options, including skating"
         },
         {
           "label": "Kids under 6",
@@ -21300,11 +21300,11 @@
           "ids": [],
           "why": [
             {
-              "text": "New Year's weekend, Friday to Sunday: {cost:natural-history-museum+ethel-m-cactus-garden+springs-preserve-kids-free} in tickets. Saturday's stops are free; parking isn't. Our estimate for 2 adults and kids 4 and 8. Food, parking on the Strip and transport are extra. Plan on a car. Checked Dec 9 to 19.",
+              "text": "New Year's weekend, Friday to Sunday: {cost:natural-history-museum+ethel-m-cactus-garden+springs-preserve-kids-free} in tickets. Saturday's stops are free; parking isn't. Our estimate for 2 adults and kids 4 and 8. Food and transport are extra. Plan on a car. Checked Dec 9 to 19.",
               "until": "2027-01-01"
             },
             {
-              "text": "the weekend, {cost:springs-preserve-kids-free} in tickets, all for Sunday. Saturday's stops are free; parking isn't. Our estimate for 2 adults and kids 4 and 8. Food, parking on the Strip and transport are extra. Plan on a car. Checked Dec 9 to 19.",
+              "text": "the weekend, {cost:springs-preserve-kids-free} in tickets, all for Sunday. Saturday's stops are free; parking isn't. Our estimate for 2 adults and kids 4 and 8. Food and transport are extra. Plan on a car. Checked Dec 9 to 19.",
               "from": "2027-01-02",
               "until": "2027-01-02"
             },
@@ -21363,6 +21363,15 @@
               ]
             },
             {
+              "label": "Getting there",
+              "text": [
+                {
+                  "text": "the stops are spread across the city and Henderson. On Saturday, the Flamingo may charge for parking too.",
+                  "until": "2027-01-01"
+                }
+              ]
+            },
+            {
               "label": "Closed New Year's Day",
               "text": [
                 {
@@ -21415,15 +21424,6 @@
                   "text": "Springs Preserve repeats. Swap in {link:summerlin-holidays|Downtown Summerlin}: holiday train rides, {cost:summerlin-holidays}, and a skating rink open from 11 a.m.",
                   "from": "2027-01-03",
                   "until": "2027-01-03"
-                }
-              ]
-            },
-            {
-              "label": "Getting there",
-              "text": [
-                {
-                  "text": "the stops are spread across the city and Henderson. On Saturday, the Flamingo may charge for parking too.",
-                  "until": "2027-01-01"
                 }
               ]
             }
