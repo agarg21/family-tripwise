@@ -1716,7 +1716,7 @@ test("Orlando Christmas Day dinner (read Dec 17): six posted prices add up for 4
   assert.deepEqual([...rows.matchAll(/<strong>(with tax and tip|with tax and service)<\/strong>/g)].map((m) => m[1]), ["with tax and tip", "with tax and tip", "with tax and tip", "with tax and service", "with tax and service", "with tax and tip"]);
   const tips = city.christmas_dinner.tips.map((t) => t.text).join(" "); // the three-day tip moved into the Dec 24 and 25 plan (Dec 19)
   for (const x of [269, 286, 159]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
-  assert.match(holidayCityPage("orlando", data, "2026-12-18"), /<dt><a href="#christmas-dinner">Dec&nbsp;25&nbsp;meal<\/a><\/dt><dd><strong class="holiday-nowrap">≈&nbsp;\$159 to \$304<\/strong><\/dd>/);
+  assert.match(holidayCityPage("orlando", data, "2026-12-18"), /<dt><a href="#christmas-dinner">Dec&nbsp;25&nbsp;meal<\/a><\/dt><dd><strong class="holiday-nowrap">≈&nbsp;\$269<\/strong>, our pick; others ≈&nbsp;\$159 to \$304<\/dd>/);
   const { fee_note, ...noNote } = city.christmas_dinner;
   assert.match(validateChristmasDinner({ ...city, christmas_dinner: noNote }).join("\n"), /needs lead_all_in and a fee_note/);
   for (const bad of [{ service_rate: 27 }, { tax_rate: 0 }, { service_rate: 0.18, fee_rate: 0.04 }, { service_rate: 0.18, tax_tip_included: true }]) assert.match(validateChristmasDinner({ ...city, christmas_dinner: { ...noNote, fee_note, items: [{ ...noNote.items[5], ...bad }] } }).join("\n"), /a service charge replaces the tip/);
@@ -1768,7 +1768,7 @@ test("Chicago Christmas Day dinner (read Dec 18): five places add up for 4, tax 
   assert.match(rows, /Fireside is outside downtown, where tax is 10\.75%\./);
   const tips = city.christmas_dinner.tips.map((t) => t.text).join(" ");
   for (const x of [60, Math.round(146 * 1.3175), 240]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
-  assert.match(page("2026-12-18"), /<dt><a href="#christmas-dinner">Dec&nbsp;25&nbsp;meal<\/a><\/dt><dd><strong class="holiday-nowrap">≈&nbsp;\$60 to \$507<\/strong><\/dd>/);
+  assert.match(page("2026-12-18"), /<dt><a href="#christmas-dinner">Dec&nbsp;25&nbsp;meal<\/a><\/dt><dd><strong class="holiday-nowrap">≈&nbsp;\$240<\/strong>, our pick; others ≈&nbsp;\$60 \(call first\) to \$507<\/dd>/);
   assert.match(page("2026-12-25"), /id="christmas-dinner"[^]*Giordano&#39;s deep dish by Millennium Park is closed that day/);
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });
@@ -1811,7 +1811,7 @@ test("Boston Christmas Day dinner (read Dec 18): five places add up for 4, tax, 
   assert.match(validateChristmasDinner({ ...city, christmas_dinner: { ...noNote, fee_note, items: [{ ...noNote.items[4], fee_rate: 0.04 }] } }).join("\n"), /never on a row that includes/);
   for (const x of [fogo, Math.round(2 * 75 * 1.27)]) assert.ok(tips.includes(`≈ $${x}`), `tips name ≈ $${x}`);
   assert.equal(card("enchanted-village").free, true);
-  assert.match(page("2026-12-18"), /<dt><a href="#christmas-dinner">Dec&nbsp;25&nbsp;meal<\/a><\/dt><dd><strong class="holiday-nowrap">≈&nbsp;\$100 to \$550<\/strong><\/dd><[^]*Alcove adds a 4% kitchen fee, counted here; the hotel&#39;s price already includes tax and tip\./);
+  assert.match(page("2026-12-18"), /<dt><a href="#christmas-dinner">Dec&nbsp;25&nbsp;meal<\/a><\/dt><dd><strong class="holiday-nowrap">≈&nbsp;\$238<\/strong>, our pick; others ≈&nbsp;\$100 \(September menu\) to \$550<\/dd><[^]*Alcove adds a 4% kitchen fee, counted here; the hotel&#39;s price already includes tax and tip\./);
   assert.match(page("2026-12-25"), /&nbsp;meal<[^]*id="christmas-dinner"/);
   assert.doesNotMatch(page("2026-12-26"), /christmas-dinner|places to eat/);
 });
@@ -2054,8 +2054,8 @@ test("answer_dates (6 cities; Dec 20): rows in date order, each linked to a sect
     assert.doesNotMatch(nye.answer_short, /SeaWorld|LEGOLAND/, slug);
     // Fireworks only when the section lists them free at that hour (Boston, 7 p.m.).
     if (/fireworks/.test(nye.answer_short)) assert.ok(nye.items.some((x) => x.cost === "Free" && /Fireworks 7 p\.m\./.test(x.when)) && /free 7 p\.m\. fireworks/.test(nye.answer_short), slug);
-    // The basis line: Orlando's plans leave out ticket tax; Chicago's count on booking ahead, with rental skates to Dec 30.
-    const basis = { orlando: "Estimated ticket totals for 4; any tax, food, transport extra.", chicago: "Estimated ticket totals for 4, booked ahead, skate rental included; food, transport extra." };
+    // The basis line: Orlando's plans leave out ticket tax, Boston's skate rental after Dec 25; Chicago's count on booking ahead, with rental skates while a skating day is left (to Dec 28).
+    const basis = { orlando: "Estimated ticket totals for 4; any tax, food, transport extra.", boston: "Estimated ticket totals for 4; food, transport, skate rental extra. Plan on a car most days.", chicago: "Estimated ticket totals for 4, booked ahead, skate rental included; food, transport extra." };
     assert.ok(answerBox(slug, "2026-12-27").includes(`${basis[slug] ?? "Estimated ticket totals for 4; food, transport extra."}</small>`), slug);
     for (const day of ["2026-12-20", "2026-12-25", "2026-12-26", "2026-12-31", "2027-01-02"]) {
       const html = holidayCityPage(slug, data, day), box = answerBox(slug, day);
@@ -2070,7 +2070,17 @@ test("answer_dates (6 cities; Dec 20): rows in date order, each linked to a sect
   }
   // Jan 3 in Chicago is the one price bought on the day, so the booked-ahead basis is gone by then.
   assert.doesNotMatch(answerBox("chicago", "2027-01-03"), /booked ahead/);
-  assert.match(answerBox("chicago", "2027-01-03"), /\$80<\/strong> bought today/);
+  assert.match(answerBox("chicago", "2027-01-03"), /\$80<\/strong>, zoo lights, bought today/);
+  assert.match(answerBox("chicago", "2026-12-28"), /skate rental included/);
+  assert.doesNotMatch(answerBox("chicago", "2026-12-29"), /skate rental/);
+  // Conditions a short row must keep: Gatorland hasn't confirmed Christmas Day; Boston's free days still charge for skates.
+  for (const day of ["2026-12-20", "2026-12-25"]) assert.match(answerBox("orlando", day), /Gatorland \(call first\)/, day);
+  assert.match(answerBox("boston", "2026-12-20"), /3&nbsp;days free to enter/);
+  assert.match(answerBox("boston", "2026-12-20"), /other rentals extra/);
+  // "From" stays outside the no-break price, which would overflow a 320 px phone.
+  assert.match(answerBox("chicago", "2026-12-20"), /<dd>From <strong class="holiday-nowrap">≈(?:\s|&nbsp;)\$226/);
+  // Outing cards use the same class for their When line, so the box's rules stay scoped to it.
+  for (const line of readFileSync(new URL("../site/styles.css", import.meta.url), "utf8").split("\n")) if (/\.holiday-dates/.test(line) && /\{/.test(line)) assert.match(line, /#holiday-answer/, line);
   const bad = structuredClone(data);
   delete bad.cities["san-diego"].new_years.answer_short;
   assert.throws(() => holidayCityPage("san-diego", bad, "2026-12-20"), /answer_dates needs/);

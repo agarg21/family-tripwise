@@ -2694,7 +2694,7 @@
           ],
           "bullet": [
             {
-              "row": "Crayola and Gatorland, or go free", "text": "{cost:crayola-christmas+gatorland-ho-down} in tickets plus tax, or free",
+              "row": "Crayola and Gatorland (call first), or go free", "text": "{cost:crayola-christmas+gatorland-ho-down} in tickets plus tax, or free",
               "until": "2026-12-24"
             }
           ]
@@ -2743,7 +2743,7 @@
           ],
           "bullet": [
             {
-              "row": "Gatorland", "text": "{cost:gatorland-ho-down} in tickets plus tax",
+              "row": "Gatorland (call first)", "text": "{cost:gatorland-ho-down} in tickets plus tax",
               "until": "2026-12-25"
             }
           ]
@@ -3009,7 +3009,7 @@
           ],
           "bullet": [
             {
-              "row": "gardens and Crayola", "text": "{cost:leu-by-day+crayola-christmas} in tickets plus any tax",
+              "row": "gardens and Crayola, Sunday free", "text": "{cost:leu-by-day+crayola-christmas} in tickets plus any tax",
               "until": "2027-01-01"
             },
             {
@@ -5785,7 +5785,7 @@
       "new_years": {
         "until": "2026-12-31",
         "answer": "a free noon confetti party in Kissimmee, a 7 p.m. ball drop in Lake Nona (≈ $45 for 4) and 7 p.m. fireworks at LEGOLAND (from ≈ $276)",
-        "answer_short": "Free noon party, or a 7 p.m. ball drop, ≈ $45",
+        "answer_short": "Free noon party, or a 7 p.m. ball drop, ≈ $45 ahead",
         "items": [
           {
             "name": "Happy Noon Year Kids' Party",
@@ -5969,6 +5969,7 @@
         ]
       },
       "christmas_dinner": {
+        "row": { "pick": "Rosen Plaza" },
         "until": "2026-12-25",
         "read": "2026-12-17",
         "items": [
@@ -15362,11 +15363,11 @@
       "dates_note": [
         {
           "text": "Estimated ticket totals for 4, booked ahead, skate rental included; food, transport extra.",
-          "until": "2026-12-30"
+          "until": "2026-12-28"
         },
         {
           "text": "Estimated ticket totals for 4, booked ahead; food, transport extra.",
-          "from": "2026-12-31",
+          "from": "2026-12-29",
           "until": "2027-01-02"
         }
       ],
@@ -15876,7 +15877,7 @@
               "until": "2027-01-02"
             },
             {
-              "text": "≈ $80 for 4 in tickets bought today",
+              "row": "zoo lights, bought today", "text": "≈ $80 for 4 in tickets bought today",
               "from": "2027-01-03",
               "until": "2027-01-03"
             }
@@ -18064,7 +18065,7 @@
       "new_years": {
         "until": "2026-12-31",
         "answer": "countdowns from 11 a.m., a noon party in Lincoln Park (≈ $20 for 4) and hourly countdowns at ZooLights. New Year's Eve options run from free to ≈ $144 for 4",
-        "answer_short": "≈ $20 noon party in Lincoln Park",
+        "answer_short": "≈ $20 noon party in Lincoln Park; register first",
         "items": [
           {
             "name": "New Year's Eve Bash",
@@ -18170,6 +18171,7 @@
         ]
       },
       "christmas_dinner": {
+        "row": { "pick": "Fogo de Chão", "low_note": "call first" },
         "until": "2026-12-25",
         "read": "2026-12-18",
         "party": "2 adults + kids 4 and 8",
@@ -18344,6 +18346,17 @@
     },
     "boston": {
       "answer_dates": true,
+      "dates_note": [
+        {
+          "text": "Estimated ticket totals for 4; food, transport, other rentals extra. Plan on a car after Dec 25.",
+          "until": "2026-12-25"
+        },
+        {
+          "text": "Estimated ticket totals for 4; food, transport, skate rental extra. Plan on a car most days.",
+          "from": "2026-12-26",
+          "until": "2027-01-03"
+        }
+      ],
       "place": "Boston",
       "short": "Boston",
       "card": "holidays-boston",
@@ -18516,7 +18529,7 @@
           ],
           "bullet": [
             {
-              "row": "skating with rentals", "text": "≈ $70 to $84 for 4 in tickets",
+              "row": "skating Dec 24 with rentals", "text": "≈ $70 to $84 for 4 in tickets",
               "until": "2026-12-24"
             }
           ]
@@ -18739,7 +18752,7 @@
           ],
           "bullet": [
             {
-              "row": "Ferris wheel and lit garden, 3 days free", "text": "≈ $66 for 4 in tickets, three days free to enter",
+              "row": "Ferris wheel and lit garden, 3 days free to enter", "text": "≈ $66 for 4 in tickets, three days free to enter",
               "until": "2026-12-26"
             },
             {
@@ -20719,6 +20732,7 @@
         ]
       },
       "christmas_dinner": {
+        "row": { "pick": "Fogo de Chão", "low_note": "September menu" },
         "until": "2026-12-25",
         "read": "2026-12-18",
         "party": "2 adults + kids 4 and 8",

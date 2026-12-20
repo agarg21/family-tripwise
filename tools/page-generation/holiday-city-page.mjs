@@ -84,6 +84,7 @@ export function validateHolidayCity(city) {
   // bullet: the plan's price for the answer box's one day-by-day line (persona P2, 12-19). Every part is dated, so it cannot outlive a price.
   for (const p of city.picks) if (p.bullet && (!p.lines || !Array.isArray(p.bullet) || !p.bullet.length || p.bullet.some((x) => !x.text || !ISO.test(x.until ?? "") || (x.from && !ISO.test(x.from))) || p.bullet.at(-1).until !== p.until)) errors.push(`pick ${p.label}: bullet needs lines and dated text to the plan's last day`);
   if (city.answer_dates && (!city.new_years?.answer_short || !city.christmas_days || !city.christmas_dinner || city.christmas_dinner.tax_rate == null)) errors.push("answer_dates needs new_years.answer_short, christmas_days and a Christmas dinner list priced with tax and tip");
+  if (city.christmas_dinner?.row && !dinnerNamed(city, city.christmas_dinner.row.pick)) errors.push("christmas_dinner.row: pick is not a place on the list");
   for (const p of city.picks) if ((p.lines ?? []).some((x) => x.fold) !== Boolean(p.fold_label)) errors.push(`pick ${p.label}: folded lines and fold_label go together`);
   // in_days: the plan sits on top of the Christmas Eve and Christmas Day lists, so it needs them and must leave with them.
   for (const p of city.picks) if (p.in_days && (!p.lines || !city.christmas_days?.by_day || !(p.until <= city.christmas_days.until))) errors.push(`pick ${p.label}: in_days needs lines, christmas_days by_day and an until no later than Christmas Day`);
@@ -682,8 +683,9 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   // answer_dates (design P2 12-19, phone box ran 5 to 7 long bullets): one short row per date, label then price, replaces the day-plan,
   // Christmas dinner and New Year's Eve bullets. "for 4" and "in tickets" move to the one basis line above the rows.
   const sp = "(?:\\s|&nbsp;)";
-  const rowPrice = (html) => html.replace(new RegExp(`((?:from${sp})?≈${sp}\\$[\\d,]+(?:${sp}to${sp}\\$[\\d,]+)?)${sp}for${sp}4`, "gi"), '<strong class="holiday-nowrap">$1</strong>').replace(" in tickets", "");
-  const d = city.christmas_dinner, dinnerRow = dinnerOn(city, today) ? [["christmas-dinner", "Dec 25 meal", `<strong class="holiday-nowrap">≈&nbsp;$${dinnerShown(d, 0)} to $${dinnerShown(d, -1)}</strong>`]] : [];
+  const rowPrice = (html) => html.replace(new RegExp(`(from${sp})?(≈${sp}\\$[\\d,]+(?:${sp}to${sp}\\$[\\d,]+)?)${sp}for${sp}4`, "gi"), '$1<strong class="holiday-nowrap">$2</strong>').replace(" in tickets", "");
+  // christmas_dinner.row: leads with our pick and keeps the cheapest place's condition (review 12-20); every figure comes from the list.
+  const d = city.christmas_dinner, dinnerRow = dinnerOn(city, today) ? [["christmas-dinner", "Dec 25 meal", d.row ? `<strong class="holiday-nowrap">≈&nbsp;$${dinnerAllIn(d, dinnerNamed(city, d.row.pick))}</strong>, our pick; others ≈&nbsp;$${dinnerShown(d, 0)}${d.row.low_note ? ` (${e(d.row.low_note)})` : ""} to $${dinnerShown(d, -1)}` : `<strong class="holiday-nowrap">≈&nbsp;$${dinnerShown(d, 0)} to $${dinnerShown(d, -1)}</strong>`]] : [];
   // row: what the tickets buy, in a word or two, after the price (persona P2 12-20); without it the row keeps the bullet's own words.
   const planRow = (p) => {
     const text = rowPrice(copy(p.bullet)), row = p.bullet.find((x) => today <= x.until && !(x.from && today < x.from))?.row;
