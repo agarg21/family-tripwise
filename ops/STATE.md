@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-19 transactions=20
-run: none
+run: {id: 2026-12-20T01:04:05Z, started_at: 2026-12-20T01:04:05Z}
 last_public_release: 1edc87bd 12-19 ski pages: wrong resort snow numbers dropped, NOAA last-24-hour snow shown; before: 8928763e Christmas-week re-read
 active: none
 
