@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-19 transactions=20
-run: {id: 2026-12-20T01:04:05Z, started_at: 2026-12-20T01:04:05Z}
-last_public_release: 1edc87bd 12-19 ski pages: wrong resort snow numbers dropped, NOAA last-24-hour snow shown; before: 8928763e Christmas-week re-read
+today: 2026-12-19 transactions=21
+run: none
+last_public_release: 790764d1 12-19 theme-park Christmas page: Disney, Universal, Dec 24-25 answers; before: 1edc87bd ski snow numbers
 active: none
 
 ## Holds (what, unblock)
@@ -33,6 +33,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 144 in 12-19 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-20 00Z run (Dec 19 ET) G19 SC2 + SC3 (live 1edc87bd): Sipapu's false "24 in. past 24 h" and Holiday Valley's stuck 0 are gone; 85 ski pages show NOAA's last-24-hour snow (Stevens Pass about 20 in.) unless the resort gave new snow today; "No lift count today" is now "Check the resort". Integrity PASS_WITH_P3, persona 3.67, design 4.0. Trend flag closed (free groceries, no event). NEXT: first run Dec 20 after 06:00 ET: G05 sweep (Dec 21 posts); after the Dec 20 resort-status read, check its "NOAA check" log line (0 compared = NOAA's morning period arrives too late); then G16 calendar; from Dec 21 ET `plan_bullet` first.
+- 12-20 01Z run (Dec 19 ET) G16 step 3 (live 790764d1): theme-park Christmas page now has Disney World (≈ $746 to $846), Disneyland (≈ $876) and Universal (from ≈ $500), a Christmas Day answer for 13 of 14 parks, the Magic Kingdom Dec 25 sell-out, and Dec 26 to 30 hours. Integrity PASS_WITH_P3, persona 3.67, design 4.0. Snowcam answered SC3: the 7 am period is in the feed by 14:23Z; compare on `period_end`. NEXT: first run Dec 20 after 06:00 ET: G05 sweep (Dec 21 posts); after the Dec 20 resort-status read, check its "NOAA check" log line; then G16 calendar; from Dec 21 ET `plan_bullet` first.
+- 12-20 00Z run (Dec 19 ET) G19 SC2 + SC3 (live 1edc87bd): Sipapu's false "24 in. past 24 h" and Holiday Valley's stuck 0 are gone; 85 ski pages show NOAA's last-24-hour snow (Stevens Pass about 20 in.) unless the resort gave new snow today; "No lift count today" is now "Check the resort". Integrity PASS_WITH_P3, persona 3.67, design 4.0. Trend flag closed (free groceries, no event). NEXT: see above.
 - 12-19 23Z run (Dec 19 ET) G19 + SC1 (live 8928763e): 85 ski pages re-read for Christmas week. Deer Valley sold out Dec 28 to Jan 1, Windham tubing moved to Dec 26, Killington's to Dec 28, Caberfae opens Dec 26; stale 'not open' lines and ended offers gone; 21 resorts' expired prices back. Live defect fixed: no snow forecast or cam read had shown since Dec 15 (feed address died; SC1 waited 3 days). Integrity PASS_WITH_P3 (c2), persona 3.60, design 4.0 (c3). NEXT: see above.
-- 12-19 22Z run (Dec 19 ET) G16 (live 68d6f2b7): Las Vegas and San Antonio have timed stops for each day, Dec 26 to 30 (all 8 cities done). On all 8 Christmas pages the answer box opens with one line linking each day plan with its ticket total. Integrity PASS_WITH_P3, persona 4.1, design 4.0. NEXT: see above.
