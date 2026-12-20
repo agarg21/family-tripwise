@@ -2717,6 +2717,109 @@
           "until": "2026-12-20"
         },
         {
+          "label": "Dec 21 to 23",
+          "ids": [],
+          "why": [
+            {
+              "text": "three days, {cost:leu-by-day} in tickets, all for the gardens on Monday. Our estimate for 2 adults and kids 4 and 8. Food, parking, rides and any tax are extra. Plan on a car or rides.",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "two days with no paid tickets. Food, parking and rides are extra. Plan on a car or rides.",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "a day with no paid tickets. Food, parking and rides are extra. Plan on a car or rides.",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            }
+          ],
+          "more": [
+            {
+              "text": "Staying to Dec 25? With our Dec 24 and 25 plan, all five days come to {cost:leu-by-day+crayola-christmas+gatorland-ho-down} in tickets, plus tax.",
+              "until": "2026-12-21"
+            }
+          ],
+          "until": "2026-12-23",
+          "lines": [
+            {
+              "label": "Mon, Dec 21",
+              "until": "2026-12-21",
+              "steps": [
+                {
+                  "at": "10 a.m.",
+                  "text": "{link:leu-by-day|a yeti hunt at Leu Gardens}, {cost:leu-by-day}: find 8 hidden yetis outdoors. Last entry is 3 p.m. Rest after it."
+                },
+                {
+                  "at": "5:30 p.m.",
+                  "text": "{url:https://www.orlando.gov/Events/Santa-at-the-Eola-House-2026|Santa at Lake Eola} downtown, free. Scan the code there to join the line; it may close before 9 p.m. if it's full."
+                },
+                {
+                  "at": "5:45 p.m.",
+                  "text": "{link:eola-tree-show|the tree light show} in the same park, free. It repeats hourly to 9:45."
+                }
+              ]
+            },
+            {
+              "label": "Tue, Dec 22",
+              "until": "2026-12-22",
+              "steps": [
+                {
+                  "at": "About 3:30 p.m.",
+                  "text": "{link:bass-pro-santa|Bass Pro Shops} on International Drive: crafts and a free photo with Santa. Book a free slot and check his hours first."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "stay for a Christmas story with Santa and Mrs. Claus. It's the last one, and you book it separately."
+                },
+                {
+                  "at": "Rather see the lake?",
+                  "text": "Tuesday is also Santa's last night at Lake Eola, from 5:30 p.m."
+                }
+              ]
+            },
+            {
+              "label": "Wed, Dec 23",
+              "until": "2026-12-23",
+              "steps": [
+                {
+                  "at": "By day",
+                  "text": "{link:winter-garden-holidays|Winter Garden's Main Street}, west of Orlando, free: decorated trees and photo stations. The light show is off until Saturday."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "{link:frontyard|Frontyard festival} downtown, free, to 10 p.m.: Santa stories, crafts and nightly snow. It's closed Dec 24 and 25."
+                }
+              ]
+            },
+            {
+              "label": "If it rains",
+              "text": "{link:crayola-christmas|crafts at Crayola}, open to 8 p.m. all three days, {cost:crayola-christmas} plus tax. It's in our Dec 24 plan too, so don't do it twice."
+            },
+            {
+              "label": "Swap in a light trail",
+              "text": "{link:dazzling-nights|Dazzling Nights} at Leu Gardens after dark, {cost:dazzling-nights} at its lowest price; earlier entry costs more. Check the calendar for your night."
+            },
+            {
+              "label": "One big outing",
+              "text": "{link:kennedy-drone-show|Kennedy Space Center}, {cost:kennedy-drone-show} plus $15 parking, about 50 miles east, with a drone show at 6:50 p.m. Or {link:legoland-bricktacular|LEGOLAND} in Winter Haven, {cost:legoland-bricktacular} online; check the drive first."
+            }
+          ],
+          "bullet": [
+            {
+              "row": "gardens, 2 days free",
+              "text": "{cost:leu-by-day} in tickets",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "no paid tickets",
+              "from": "2026-12-22",
+              "until": "2026-12-23"
+            }
+          ]
+        },
+        {
           "label": "Dec 24 and 25",
           "in_days": true,
           "two_days": true,
@@ -6369,6 +6472,144 @@
           "why": "Both free, downtown: {link:downtown-free-holidays|Santa photos at Market Square}, noon to 2 p.m., and {link:river-lights|the River Walk lights} after dark.",
           "from": "2026-12-20",
           "until": "2026-12-20"
+        },
+        {
+          "label": "Dec 21 to 23",
+          "ids": [],
+          "why": [
+            {
+              "text": "three days, {cost:caverns} in tickets, all for the Caverns on Monday. Our estimate for 2 adults and kids 4 and 8. Parking and food are extra. Plan on a car.",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "two days with no paid tickets. Parking and food are extra. Plan on a car today; Wednesday is all downtown.",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "a day with no paid tickets, all downtown. Parking and food are extra.",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            }
+          ],
+          "more": [
+            {
+              "text": "Staying to Dec 25? With our Dec 24 and 25 plan, all five days come to {cost:caverns+river-boat+zoo-lights@2026-12-25} in tickets.",
+              "until": "2026-12-21"
+            }
+          ],
+          "until": "2026-12-23",
+          "lines": [
+            {
+              "label": "Mon, Dec 21",
+              "until": "2026-12-21",
+              "steps": [
+                {
+                  "at": "5:30 p.m.",
+                  "text": "{link:caverns|Christmas at the Caverns}, outside the city, {cost:caverns} plus $10 parking. Skating on synthetic ice is included. Check the drive from your hotel."
+                },
+                {
+                  "at": "6 p.m.",
+                  "text": "the trail of lights and Santa start there, with a reindeer maze, a campfire and stories. It's open to about 9 p.m."
+                }
+              ]
+            },
+            {
+              "label": "Tue, Dec 22",
+              "until": "2026-12-22",
+              "steps": [
+                {
+                  "at": "About 3:30 p.m.",
+                  "text": "{link:bass-pro-santa|Bass Pro Shops} on I-10 West: crafts and a free photo with Santa. Book a free slot and check his hours first."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "stay for a Christmas story with Santa and Mrs. Claus. It's the last one, and you book it separately."
+                }
+              ]
+            },
+            {
+              "label": "Wed, Dec 23",
+              "until": "2026-12-23",
+              "steps": [
+                {
+                  "at": "Noon",
+                  "text": "{link:downtown-free-holidays|free photos with Santa} at Market Square downtown, 514 W. Commerce St., to 3 p.m."
+                },
+                {
+                  "at": "After dark",
+                  "text": "{link:river-lights|the River Walk lights}, free, no ticket. Staying to Dec 24? Save the boat ride for that night."
+                }
+              ]
+            },
+            {
+              "label": "If it rains",
+              "text": [
+                {
+                  "text": "{url:https://www.thedoseum.org/plan-your-visit|The DoSeum children's museum}, ≈ $72 for 4, with free parking. Monday 9 a.m. to 5 p.m., Wednesday to 4 p.m., closed Tuesday. Tuesday's stop is indoors.",
+                  "until": "2026-12-21"
+                },
+                {
+                  "text": "today's stop is indoors. On Wednesday, {url:https://www.thedoseum.org/plan-your-visit|The DoSeum children's museum} is open 9 a.m. to 4 p.m., ≈ $72 for 4, with free parking. It's closed today.",
+                  "from": "2026-12-22",
+                  "until": "2026-12-22"
+                },
+                {
+                  "text": "{url:https://www.thedoseum.org/plan-your-visit|The DoSeum children's museum}, ≈ $72 for 4, with free parking. It closes early today, at 4 p.m.",
+                  "from": "2026-12-23",
+                  "until": "2026-12-23"
+                }
+              ]
+            },
+            {
+              "label": "Closer to town than the Caverns",
+              "text": [
+                {
+                  "text": "{link:illuminate|Illuminate}, the Botanical Garden's light trail, from 5:30 p.m., {cost:illuminate} bought ahead. On Monday you can meet Santa there with a $35 family pass.",
+                  "until": "2026-12-21"
+                },
+                {
+                  "text": "{link:illuminate|Illuminate}, the Botanical Garden's light trail, from 5:30 p.m., {cost:illuminate} bought ahead. Same-day tickets cost $5 more each.",
+                  "from": "2026-12-22",
+                  "until": "2026-12-23"
+                }
+              ]
+            },
+            {
+              "label": "Want to skate?",
+              "text": "{link:pearl-ice-rink|Pearl's outdoor rink}, 10 a.m. to 10 p.m., {cost:pearl-ice-rink} plus tax, skates included. Ask first if they fit a 4-year-old."
+            },
+            {
+              "label": "The Caverns on another night",
+              "text": [
+                {
+                  "text": "it also runs Tuesday and Wednesday, its last night.",
+                  "until": "2026-12-21"
+                },
+                {
+                  "text": "it runs tonight and Wednesday, its last night: {link:caverns|Christmas at the Caverns}, {cost:caverns} plus $10 parking.",
+                  "from": "2026-12-22",
+                  "until": "2026-12-22"
+                },
+                {
+                  "text": "tonight is the last night at {link:caverns|the Caverns}, {cost:caverns} plus $10 parking.",
+                  "from": "2026-12-23",
+                  "until": "2026-12-23"
+                }
+              ]
+            }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:caverns} in tickets",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "no paid tickets",
+              "from": "2026-12-22",
+              "until": "2026-12-23"
+            }
+          ]
         },
         {
           "label": "Dec 24 and 25",
@@ -18702,7 +18943,17 @@
       "answer_dates": true,
       "dates_note": [
         {
+          "text": "Estimated ticket totals for 4; food, transport extra. Plan on a car Dec 21 and 23. After Dec 25, skate rental is extra and you'll want a car.",
+          "until": "2026-12-21"
+        },
+        {
+          "text": "Estimated ticket totals for 4; food, transport extra. Plan on a car Dec 23. After Dec 25, skate rental is extra and you'll want a car.",
+          "from": "2026-12-22",
+          "until": "2026-12-23"
+        },
+        {
           "text": "Estimated ticket totals for 4; food, transport extra. After Dec 25, skate rental is extra and you'll want a car.",
+          "from": "2026-12-24",
           "until": "2026-12-25"
         },
         {
@@ -18791,6 +19042,151 @@
           "why": "Free: {link:enchanted-village|the indoor Enchanted Village} in Avon, 11 a.m. to 6 p.m., then {link:la-salette|the La Salette lights} in Attleboro, 5 to 9 p.m. Both towns are south of the city, and cars can back up at the lights.",
           "from": "2026-12-20",
           "until": "2026-12-20"
+        },
+        {
+          "label": "Dec 21 to 23",
+          "ids": [],
+          "why": [
+            {
+              "text": "three days, ≈ $157 to $166 for 4 in tickets: Tuesday's puppet show and Wednesday's zoo lights, at prices local news and guides list. Monday is free. Our estimate for 2 adults and kids 4 and 8. Food, parking and Santa at the zoo are extra.",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "two days, ≈ $157 to $166 for 4 in tickets: today's puppet show and Wednesday's zoo lights, at prices local news and guides list. Our estimate for 2 adults and kids 4 and 8. Food, parking and Santa at the zoo are extra.",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "today, ≈ $80 for 4 in tickets, for tonight's zoo lights, as WBUR radio listed them on Nov 20. Our estimate for 2 adults and kids 4 and 8. Food and Santa are extra.",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            }
+          ],
+          "more": [
+            {
+              "text": "Staying to Dec 25? With our Dec 24 and 25 plan, all five days come to ≈ $227 to $250 for 4 in tickets.",
+              "until": "2026-12-21"
+            }
+          ],
+          "until": "2026-12-23",
+          "lines": [
+            {
+              "label": "Mon, Dec 21",
+              "until": "2026-12-21",
+              "steps": [
+                {
+                  "at": "About 2 p.m.",
+                  "text": "{link:enchanted-village|the Enchanted Village} in Avon, free and indoors, to 7 p.m. Skating and shows there cost extra."
+                },
+                {
+                  "at": "5 p.m.",
+                  "text": "{link:la-salette|the La Salette lights} in Attleboro, free, to 9 p.m. Cars can back up, so go early. You'll need a car for both."
+                }
+              ]
+            },
+            {
+              "label": "Tue, Dec 22",
+              "until": "2026-12-22",
+              "steps": [
+                {
+                  "at": "11 a.m.",
+                  "text": "{link:snowport|the Snowport market} in the Seaport, free to enter. Tuesdays have free LEGO crafts to take home; no time is posted, so check."
+                },
+                {
+                  "at": "4 p.m.",
+                  "text": "{link:holiday-sing-along|a 45-minute puppet show} in Brookline, ≈ $77 to $86 for 4, per The Boston Calendar. Book first. It's on at 6 p.m. too."
+                }
+              ]
+            },
+            {
+              "label": "Wed, Dec 23",
+              "until": "2026-12-23",
+              "steps": [
+                {
+                  "at": "4 p.m.",
+                  "text": "{link:zoolights|ZooLights at Stone Zoo}, north of Boston: ≈ $80 for 4, per WBUR radio on Nov 20. Check your date's price and buy at least a day ahead; the gate costs more. Parking is free."
+                },
+                {
+                  "at": "4:30 p.m.",
+                  "text": "Santa's last visit there, to 8:30. He's $5 each for ages 2 and up, ≈ $20 for 4, by card at the door. That's not in our total."
+                }
+              ]
+            },
+            {
+              "label": "Free instead of ZooLights",
+              "text": "{link:quincy-rink|outdoor skating in Quincy}, noon to 8 p.m. Skate rental is extra. Rain or warm weather can close it."
+            },
+            {
+              "label": "Wet or very cold?",
+              "text": [
+                {
+                  "text": "Monday's village and Tuesday's puppet show are indoors. ZooLights runs rain or shine. Or try {link:museum-of-illusions|the Museum of Illusions} downtown, ≈ $67 to $109 for 4; guides differ, so check live.",
+                  "until": "2026-12-21"
+                },
+                {
+                  "text": "Tuesday's puppet show is indoors. ZooLights runs rain or shine. Or try {link:museum-of-illusions|the Museum of Illusions} downtown, ≈ $67 to $109 for 4; guides differ, so check live.",
+                  "from": "2026-12-22",
+                  "until": "2026-12-22"
+                },
+                {
+                  "text": "ZooLights runs rain or shine. Or try {link:museum-of-illusions|the Museum of Illusions} downtown, ≈ $67 to $109 for 4; guides differ, so check live.",
+                  "from": "2026-12-23",
+                  "until": "2026-12-23"
+                }
+              ]
+            },
+            {
+              "label": "No car?",
+              "text": [
+                {
+                  "text": "Tuesday stays in and next to Boston. On Monday, see {link:quincy-market-tree|Quincy Market's tree}, free. On Wednesday, the {link:holiday-pops-kids|Pops Kids' Matinee} is at 11 a.m.; its price isn't posted.",
+                  "until": "2026-12-21"
+                },
+                {
+                  "text": "Tuesday stays in and next to Boston. On Wednesday, the {link:holiday-pops-kids|Pops Kids' Matinee} is at 11 a.m.; its price isn't posted.",
+                  "from": "2026-12-22",
+                  "until": "2026-12-22"
+                },
+                {
+                  "text": "the {link:holiday-pops-kids|Pops Kids' Matinee} is at 11 a.m. at Symphony Hall; its price isn't posted. Then see {link:quincy-market-tree|Quincy Market's tree}, free.",
+                  "from": "2026-12-23",
+                  "until": "2026-12-23"
+                }
+              ]
+            },
+            {
+              "label": "One big outing",
+              "text": [
+                {
+                  "text": "{link:winterlights-bradley|Winterlights} in Canton, Monday or Tuesday, {cost:winterlights-bradley}; from Dec 28 it drops to ≈ $50 for 4. Or, on Wednesday, {link:sturbridge-candlelight|Old Sturbridge Village by candlelight}, 2 to 8 p.m., ≈ $120 to $130 for 4, per a travel site.",
+                  "until": "2026-12-21"
+                },
+                {
+                  "text": "{link:winterlights-bradley|Winterlights} in Canton tonight, {cost:winterlights-bradley}; from Dec 28 it drops to ≈ $50 for 4. Or, on Wednesday, {link:sturbridge-candlelight|Old Sturbridge Village by candlelight}, 2 to 8 p.m., ≈ $120 to $130 for 4, per a travel site.",
+                  "from": "2026-12-22",
+                  "until": "2026-12-22"
+                },
+                {
+                  "text": "{link:sturbridge-candlelight|Old Sturbridge Village by candlelight}, 2 to 8 p.m., ≈ $120 to $130 for 4 at the door, per a travel site. It's about 60 miles away.",
+                  "from": "2026-12-23",
+                  "until": "2026-12-23"
+                }
+              ]
+            }
+          ],
+          "bullet": [
+            {
+              "row": "a puppet show and zoo lights",
+              "text": "≈ $157 to $166 for 4 in tickets",
+              "until": "2026-12-22"
+            },
+            {
+              "row": "zoo lights",
+              "text": "≈ $80 for 4 in tickets",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            }
+          ]
         },
         {
           "label": "Dec 24 and 25",
