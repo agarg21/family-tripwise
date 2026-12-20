@@ -6636,6 +6636,176 @@
           "fold_label": "More options: a garden light trail, a theme park"
         },
         {
+          "label": "Jan 1 to 3",
+          "ids": [],
+          "why": [
+            {
+              "text": "New Year's weekend, Friday to Sunday: {cost:river-boat+zoo-lights} in tickets. Sunday is free. Our estimate for 2 adults and kids 4 and 8. Food and some parking are extra. Checked Dec 14 to 20.",
+              "until": "2027-01-01"
+            },
+            {
+              "text": "the weekend, {cost:zoo-lights} in tickets, all for Saturday. Sunday is free. Our estimate for 2 adults and kids 4 and 8. Food and some parking are extra. Checked Dec 14 to 20.",
+              "from": "2027-01-02",
+              "until": "2027-01-02"
+            },
+            {
+              "text": "a free last day. Food and some parking are extra. Checked Dec 14 to 20.",
+              "from": "2027-01-03",
+              "until": "2027-01-03"
+            }
+          ],
+          "until": "2027-01-03",
+          "lines": [
+            {
+              "label": "Fri, Jan 1",
+              "until": "2027-01-01",
+              "steps": [
+                {
+                  "at": "By day",
+                  "text": "{url:https://www.thealamo.org/faqs|the Alamo} downtown. Its FAQ says it opens every day but Christmas, 9 a.m. to 5:30 p.m. The church is free; reserve online."
+                },
+                {
+                  "at": "About 6 p.m.",
+                  "text": "{link:river-boat|a River Walk boat ride} under the holiday lights, 35 minutes, {cost:river-boat} at a ticket reseller's price. Boats usually run to 10 p.m.; check for New Year's Day changes."
+                }
+              ]
+            },
+            {
+              "label": "Sat, Jan 2",
+              "until": "2027-01-02",
+              "steps": [
+                {
+                  "at": "About 3 p.m.",
+                  "text": "{link:zoo-lights|the zoo}, {cost:zoo-lights}; the price varies by day. Its garage is free in zoo hours."
+                },
+                {
+                  "at": "About 5:50 p.m.",
+                  "text": "the zoo's holiday lights come on at sundown, on the same ticket. Sunday is their last night. Check that day's closing time."
+                }
+              ]
+            },
+            {
+              "label": "Sun, Jan 3",
+              "until": "2027-01-03",
+              "steps": [
+                {
+                  "at": "10 or 11 a.m.",
+                  "text": "{url:https://www.nps.gov/saan/planyourvisit/guided-programs.htm|a ranger walk at Mission San José}, free, about 45 minutes. Kids can earn a free Junior Ranger badge. Check that morning that it's on."
+                },
+                {
+                  "at": "Want more?",
+                  "text": "it's the last night of {link:light-park|The Light Park}, 5:30 to 10 p.m.: ≈ $40 to $50 a car, per a local guide, not in our total. Kids stay in the car."
+                }
+              ]
+            },
+            {
+              "label": "Closed New Year's Day",
+              "text": [
+                {
+                  "text": "{url:https://www.wittemuseum.org/plan-your-visit/|the Witte Museum}, the missions, the Botanical Garden and its {link:illuminate|Illuminate} light trail. We couldn't confirm {url:https://www.thedoseum.org/hours-directions|The DoSeum}, so check first.",
+                  "until": "2027-01-01"
+                }
+              ]
+            },
+            {
+              "label": "If it rains",
+              "text": [
+                {
+                  "text": "Friday: {url:https://www.visitsealife.com/san-antonio/tickets-passes/|SEA LIFE aquarium} downtown, from ≈ $76 for 4; one local guide lists 10 a.m. to 5 p.m. Weekend: {url:https://www.wittemuseum.org/plan-your-visit/|the Witte Museum}, ≈ $56 for 4, Saturday from 10 a.m., Sunday from noon.",
+                  "until": "2027-01-01"
+                },
+                {
+                  "text": "{url:https://www.wittemuseum.org/plan-your-visit/|the Witte Museum}, ≈ $56 for 4: today 10 a.m. to 5 p.m., Sunday from noon.",
+                  "from": "2027-01-02",
+                  "until": "2027-01-02"
+                },
+                {
+                  "text": "{url:https://www.wittemuseum.org/plan-your-visit/|the Witte Museum}, noon to 5 p.m., ≈ $56 for 4.",
+                  "from": "2027-01-03",
+                  "until": "2027-01-03"
+                }
+              ]
+            },
+            {
+              "label": "Start the year outside",
+              "text": [
+                {
+                  "text": "a {url:https://tpwd.texas.gov/calendar/government-canyon/first-day-hikes|family-friendly First Day Hike}, Friday at 10 a.m. at Government Canyon, north side. Park entry is $6 an adult, free for 12 and under. Reserve ahead; the park can fill up. No hike length or stroller note is posted.",
+                  "until": "2027-01-01"
+                }
+              ]
+            },
+            {
+              "label": "Rather skate?",
+              "text": [
+                {
+                  "text": "{link:pearl-ice-rink|Pearl's outdoor rink}, {cost:pearl-ice-rink} plus tax, skates included: Friday 11 a.m. to 7 p.m., Saturday from 10 a.m. Ask first if skates fit a 4-year-old.",
+                  "until": "2027-01-01"
+                },
+                {
+                  "text": "{link:pearl-ice-rink|Pearl's outdoor rink}, {cost:pearl-ice-rink} plus tax, skates included: today 10 a.m. to 10 p.m., Sunday 11 a.m. to 9 p.m. Ask first if skates fit a 4-year-old.",
+                  "from": "2027-01-02",
+                  "until": "2027-01-02"
+                },
+                {
+                  "text": "{link:pearl-ice-rink|Pearl's outdoor rink}, 11 a.m. to 9 p.m., {cost:pearl-ice-rink} plus tax, skates included. Ask first if skates fit a 4-year-old.",
+                  "from": "2027-01-03",
+                  "until": "2027-01-03"
+                }
+              ]
+            },
+            {
+              "label": "Here since Dec 26?",
+              "text": [
+                {
+                  "text": "these stops repeat. Swap in skating on Friday and {link:illuminate|Illuminate} on Saturday, {cost:illuminate} bought ahead.",
+                  "until": "2027-01-01"
+                },
+                {
+                  "text": "the zoo and the walk repeat. Swap in {link:illuminate|Illuminate}, a garden light trail, from 5:30 p.m.: {cost:illuminate} bought ahead.",
+                  "from": "2027-01-02",
+                  "until": "2027-01-02"
+                }
+              ]
+            },
+            {
+              "label": "Getting there",
+              "text": [
+                {
+                  "text": "Friday's stops are both downtown. Plan on a car or rides for the weekend: the zoo is north of downtown, and Mission San José is about 5 miles south.",
+                  "until": "2027-01-01"
+                },
+                {
+                  "text": "plan on a car or rides. The zoo is north of downtown, and Mission San José is about 5 miles south.",
+                  "from": "2027-01-02",
+                  "until": "2027-01-02"
+                },
+                {
+                  "text": "plan on a car or rides. Mission San José is about 5 miles south of downtown.",
+                  "from": "2027-01-03",
+                  "until": "2027-01-03"
+                }
+              ]
+            }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:river-boat+zoo-lights} in tickets, Sunday free",
+              "until": "2027-01-01"
+            },
+            {
+              "text": "{cost:zoo-lights} in tickets, Sunday free",
+              "from": "2027-01-02",
+              "until": "2027-01-02"
+            },
+            {
+              "text": "free today",
+              "from": "2027-01-03",
+              "until": "2027-01-03"
+            }
+          ]
+        },
+        {
           "label": "Kids under 6",
           "ids": [
             "river-lights"
@@ -21094,6 +21264,161 @@
               "text": "{cost:ethel-m-cactus-garden} in tickets",
               "from": "2026-12-30",
               "until": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "label": "Jan 1 to 3",
+          "ids": [],
+          "why": [
+            {
+              "text": "New Year's weekend, Friday to Sunday: {cost:natural-history-museum+ethel-m-cactus-garden+springs-preserve-kids-free} in tickets. Saturday is free. Our estimate for 2 adults and kids 4 and 8. Food, parking on the Strip and transport are extra. Plan on a car. Checked Dec 9 to 19.",
+              "until": "2027-01-01"
+            },
+            {
+              "text": "the weekend, {cost:springs-preserve-kids-free} in tickets, all for Sunday. Saturday is free. Our estimate for 2 adults and kids 4 and 8. Food, parking on the Strip and transport are extra. Plan on a car. Checked Dec 9 to 19.",
+              "from": "2027-01-02",
+              "until": "2027-01-02"
+            },
+            {
+              "text": "the last day, {cost:springs-preserve-kids-free} in tickets. Our estimate for 2 adults and kids 4 and 8. Food and transport are extra. Plan on a car. Checked Dec 9 to 19.",
+              "from": "2027-01-03",
+              "until": "2027-01-03"
+            }
+          ],
+          "until": "2027-01-03",
+          "lines": [
+            {
+              "label": "Fri, Jan 1",
+              "until": "2027-01-01",
+              "steps": [
+                {
+                  "at": "About 1 p.m.",
+                  "text": "{link:natural-history-museum|the Natural History Museum}, {cost:natural-history-museum}, with free parking. It opens late that day, at 11 a.m., and closes at 4."
+                },
+                {
+                  "at": "4 or 5 p.m.",
+                  "text": "the last day of {link:mystic-falls|the laser show at Sam's Town}, free and indoors, with falling snow. It lasts 9 minutes and repeats every hour."
+                },
+                {
+                  "at": "After it",
+                  "text": "{link:ethel-m-cactus-garden|the lit cactus garden} in Henderson, {cost:ethel-m-cactus-garden}, about 3 miles away. It opens at 5 and closes early, at 8."
+                }
+              ]
+            },
+            {
+              "label": "Sat, Jan 2",
+              "until": "2027-01-02",
+              "steps": [
+                {
+                  "at": "About 11 a.m.",
+                  "text": "{url:https://travelnevada.com/animals-aquariums/flamingo-wildlife-habitat-2/|flamingos at the Flamingo hotel} on the Strip, free. Usual hours are 7 a.m. to 8 p.m., so check first."
+                },
+                {
+                  "at": "Noon or later",
+                  "text": "{url:https://travelnevada.com/shows/fountains-of-bellagio/|the Bellagio fountains}, free, start at noon on weekends. Inside, it's the last day of {link:bellagio-conservatory|the holiday display}, also free."
+                }
+              ]
+            },
+            {
+              "label": "Sun, Jan 3",
+              "until": "2027-01-03",
+              "steps": [
+                {
+                  "at": "About 11 a.m.",
+                  "text": "{link:springs-preserve-kids-free|Springs Preserve}, {cost:springs-preserve-kids-free}: gardens, animal habitats and playgrounds. Buy at the ticket window, where one child gets in free with each paying adult. It closes at 4."
+                },
+                {
+                  "at": "Want more?",
+                  "text": "it's the last night of {link:glittering-lights|Glittering Lights}, 4:30 to 9 p.m. on its calendar: {cost:glittering-lights}, one ticket per car, not in our total. Kids stay in the car."
+                }
+              ]
+            },
+            {
+              "label": "Closed New Year's Day",
+              "text": [
+                {
+                  "text": "{url:https://discoverykidslv.org/hours-directions/|DISCOVERY Children's Museum}, and the Nevada State Museum at Springs Preserve.",
+                  "until": "2027-01-01"
+                }
+              ]
+            },
+            {
+              "label": "Cold, windy or wet?",
+              "text": [
+                {
+                  "text": "Friday's first two stops are indoors; skip the cactus garden. On the weekend, pick {url:https://discoverykidslv.org/visit/buy-tickets/|DISCOVERY}, ≈ $80 for 4: Saturday 10 a.m. to 5 p.m., Sunday from noon.",
+                  "until": "2027-01-01"
+                },
+                {
+                  "text": "pick {url:https://discoverykidslv.org/visit/buy-tickets/|DISCOVERY Children's Museum}, ≈ $80 for 4: today 10 a.m. to 5 p.m., Sunday from noon.",
+                  "from": "2027-01-02",
+                  "until": "2027-01-02"
+                },
+                {
+                  "text": "pick {url:https://discoverykidslv.org/visit/buy-tickets/|DISCOVERY Children's Museum}, noon to 5 p.m., ≈ $80 for 4.",
+                  "from": "2027-01-03",
+                  "until": "2027-01-03"
+                }
+              ]
+            },
+            {
+              "label": "One big night",
+              "text": [
+                {
+                  "text": "Friday is the last night of {link:magical-forest|Magical Forest}: rides, a 50-foot slide and mini golf, 5:30 to 9:30 p.m., ≈ $100 to $120 for 4, per local guides. Go there instead of the cactus garden.",
+                  "until": "2027-01-01"
+                }
+              ]
+            },
+            {
+              "label": "Here since Dec 26?",
+              "text": [
+                {
+                  "text": "these stops repeat. Swap in {link:summerlin-holidays|Downtown Summerlin}: holiday train rides, {cost:summerlin-holidays}, and a skating rink open from 10 a.m. Saturday and 11 a.m. Sunday.",
+                  "until": "2027-01-01"
+                },
+                {
+                  "text": "these stops repeat. Swap in {link:summerlin-holidays|Downtown Summerlin}: holiday train rides, {cost:summerlin-holidays}, and a skating rink open from 10 a.m. today and 11 a.m. Sunday.",
+                  "from": "2027-01-02",
+                  "until": "2027-01-02"
+                },
+                {
+                  "text": "Springs Preserve repeats. Swap in {link:summerlin-holidays|Downtown Summerlin}: holiday train rides, {cost:summerlin-holidays}, and a skating rink open from 11 a.m.",
+                  "from": "2027-01-03",
+                  "until": "2027-01-03"
+                }
+              ]
+            },
+            {
+              "label": "Getting there",
+              "text": [
+                {
+                  "text": "the stops are spread across the city and Henderson. On Saturday, parking at the Bellagio is about $25, per two parking guides; the Flamingo may charge too.",
+                  "until": "2027-01-01"
+                },
+                {
+                  "text": "parking at the Bellagio is about $25 today, per two parking guides; the Flamingo may charge too.",
+                  "from": "2027-01-02",
+                  "until": "2027-01-02"
+                }
+              ]
+            }
+          ],
+          "bullet": [
+            {
+              "text": "{cost:natural-history-museum+ethel-m-cactus-garden+springs-preserve-kids-free} in tickets, Saturday free",
+              "until": "2027-01-01"
+            },
+            {
+              "text": "{cost:springs-preserve-kids-free} in tickets, today free",
+              "from": "2027-01-02",
+              "until": "2027-01-02"
+            },
+            {
+              "text": "{cost:springs-preserve-kids-free} in tickets",
+              "from": "2027-01-03",
+              "until": "2027-01-03"
             }
           ]
         },

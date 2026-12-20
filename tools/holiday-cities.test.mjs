@@ -2029,7 +2029,7 @@ test("Boston, Dec 26 to 30 (read Dec 18): six new outings add up, the kids-free 
 // The answer box's day-by-day line as plain text.
 const planLine = (slug, day, from = data) => holidayCityPage(slug, from, day).match(/<section id="holiday-answer"[\s\S]*?<\/section>/)[0].match(/<li>(<strong>Day-by-day plan[\s\S]*?)<\/li>/)?.[1].replace(/<[^>]+>/g, "").replaceAll("&nbsp;", " ").replaceAll("\u00a0", " ") ?? "";
 
-const JAN_PLANS = ["new-york-city", "washington-dc", "san-diego", "orlando", "boston", "chicago"];
+const JAN_PLANS = ["new-york-city", "washington-dc", "san-diego", "orlando", "boston", "chicago", "las-vegas", "san-antonio"];
 
 test("All 8 cities: one answer-box line links each day plan with its price; every figure is the plan's own that day, and it leaves with the plan (Dec 19)", () => {
   const money = (text) => text.match(/≈ \$[\d,]+(?: to \$[\d,]+)? for 4/)?.[0];
@@ -2094,7 +2094,7 @@ test("All 8 cities, Dec 26 to 30: timed stops per day (Dec 19), wide rows follow
   assert.throws(() => holidayCityPage("san-diego", bad, "2026-12-20"), /until goes on a line with steps/);
 });
 
-test("Six cities, Jan 1 to 3 (Dec 20): the total follows the cards, closed places never sit on Jan 1, each day leaves on time", () => {
+test("All 8 cities, Jan 1 to 3 (Dec 20): the total follows the cards, closed places never sit on Jan 1, each day leaves on time", () => {
   const plan = (slug, day) => (holidayCityPage(slug, data, day).match(/<h3 id="jan-1-to-3">[^\n]*/)?.[0] ?? "").replaceAll("\u00a0", " ").replaceAll("&nbsp;", " ");
   const text = (slug, day) => plan(slug, day).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
   const lead = (slug, day) => plan(slug, day).match(/<p>(.*?)<\/p>/)[1];
@@ -2103,7 +2103,7 @@ test("Six cities, Jan 1 to 3 (Dec 20): the total follows the cards, closed place
   const ccm = data.cities.chicago.events.find((ev) => ev.id === "ccm-winter-weeks"); // visitors pay the higher price; the plan names the Illinois saving
   assert.match(lead("chicago", "2027-01-01"), new RegExp(`or \\$${ccm.cost_high - ccm.cost_low} less with Illinois ID`));
   const extra = { chicago: [ccm.cost_high - ccm.cost_low, 0, 0] };
-  const totals = { orlando: [["leu-by-day", "crayola-christmas"], ["crayola-christmas"], []], boston: [["greenway-ferris-wheel", "winterlights-bradley"], ["greenway-ferris-wheel", "winterlights-bradley"], []], chicago: [["ccm-winter-weeks", "garfield-winter-show", "zoolights"], ["garfield-winter-show", "zoolights"], ["zoolights"]], "new-york-city": [["amnh-origami-tree", "met-christmas-tree"], ["met-christmas-tree"], ["met-christmas-tree"]], "washington-dc": [["zoolights"], ["zoolights"], ["zoolights"]], "san-diego": [["swiss-winter-village", "jungle-bells"], ["swiss-winter-village", "jungle-bells"], ["swiss-winter-village"]] };
+  const totals = { "las-vegas": [["natural-history-museum", "ethel-m-cactus-garden", "springs-preserve-kids-free"], ["springs-preserve-kids-free"], ["springs-preserve-kids-free"]], "san-antonio": [["river-boat", "zoo-lights"], ["zoo-lights"], []], orlando: [["leu-by-day", "crayola-christmas"], ["crayola-christmas"], []], boston: [["greenway-ferris-wheel", "winterlights-bradley"], ["greenway-ferris-wheel", "winterlights-bradley"], []], chicago: [["ccm-winter-weeks", "garfield-winter-show", "zoolights"], ["garfield-winter-show", "zoolights"], ["zoolights"]], "new-york-city": [["amnh-origami-tree", "met-christmas-tree"], ["met-christmas-tree"], ["met-christmas-tree"]], "washington-dc": [["zoolights"], ["zoolights"], ["zoolights"]], "san-diego": [["swiss-winter-village", "jungle-bells"], ["swiss-winter-village", "jungle-bells"], ["swiss-winter-village"]] };
   for (const slug of JAN_PLANS) {
     ["2027-01-01", "2027-01-02", "2027-01-03"].forEach((day, i) => {
       // Chicago on Jan 3: a family reading that day pays ZooLights' same-day price, $20 each, not the bought-ahead one.
@@ -2126,6 +2126,12 @@ test("Six cities, Jan 1 to 3 (Dec 20): the total follows the cards, closed place
   // Read for this plan: Boston's closed museums, Chicago's 21+ night, and the upper end of Chicago's range.
   assert.match(text("boston", "2026-12-20"), /Closed New Year(?:'|&#39;)s Day The Museum of Fine Arts , the Gardner Museum/);
   assert.match(text("chicago", "2026-12-20"), /Art Institute is closed, and Lightscape is for ages 21 and up/);
+  // Las Vegas: the museum's late opening and the garden's early close on Friday. San Antonio: the Witte, missions and garden shut; the zoo's price is a range.
+  assert.match(text("las-vegas", "2027-01-01"), /opens late that day, at 11 a\.m\.[\s\S]*closes early, at 8/);
+  assert.match(text("las-vegas", "2026-12-20"), /Closed New Year(?:'|&#39;)s Day DISCOVERY/);
+  assert.match(text("san-antonio", "2026-12-20"), /Closed New Year(?:'|&#39;)s Day The Witte Museum , the missions, the Botanical Garden/i);
+  assert.match(lead("san-antonio", "2027-01-01"), /to \$219 for 4/);
+  assert.match(lead("san-antonio", "2027-01-02"), /to \$142 for 4/);
   const zoo = data.cities.chicago.events.find((ev) => ev.id === "zoolights");
   assert.match(lead("chicago", "2027-01-01"), new RegExp(`to \\$${ccm.cost_high + cost("chicago", "garfield-winter-show") + zoo.cost_high} for 4`));
   assert.match(lead("chicago", "2027-01-02"), new RegExp(`to \\$${cost("chicago", "garfield-winter-show") + zoo.cost_high} for 4`));
