@@ -6518,7 +6518,7 @@
         {
           "id": "zoo-lights",
           "label": "Open Christmas Day",
-          "note": "11 a.m. to 9 p.m., ≈ $32 for 4, billed as a locals day",
+          "note": "11 a.m. to 9 p.m., ≈ $32 for 4 (locals-day price)",
           "from": "2026-12-15",
           "until": "2026-12-24",
           "days_link": true
@@ -6526,7 +6526,7 @@
         {
           "id": "zoo-lights",
           "label": "Open Christmas Day",
-          "note": "11 a.m. to 9 p.m., ≈ $32 for 4, billed as a locals day",
+          "note": "11 a.m. to 9 p.m., ≈ $32 for 4 (locals-day price)",
           "from": "2026-12-25",
           "until": "2026-12-25",
           "days_link": true
@@ -6818,7 +6818,7 @@
                 },
                 {
                   "at": "Friday",
-                  "text": "swap the zoo for the Tower: views and a 4D ride, noon to 10 p.m., {cost:tower-christmas} plus tax. Ask about height rules for the ride."
+                  "text": "swap the zoo for the Tower: views and a 4D ride, noon to 10 p.m., {cost:tower-christmas} plus tax; ask about height rules for the ride. Or drive to {url:https://sanantonioaquarium.net/park-information|the San Antonio Aquarium}, all indoors, 10 a.m. to 6 p.m., ≈ $86 for 4 (see the table below)."
                 }
               ]
             },
@@ -7533,6 +7533,85 @@
         "hours_source": "From the organizers' pages unless noted",
         "cost_groups": true,
         "show_check": true
+      },
+      "christmas_open": {
+        "until": "2026-12-25",
+        "read": "2026-12-20",
+        "title": "Indoor places open on Christmas Day",
+        "box_label": "indoor places",
+        "rain_pick": "San Antonio Aquarium",
+        "party": "2 adults and kids 4 and 8",
+        "items": [
+          {
+            "name": "Tower of the Americas",
+            "url": "https://www.toweroftheamericas.com/visitor-info.asp",
+            "place": "739 E. Durango Blvd., downtown",
+            "when": "Noon to 10 p.m.",
+            "adult": 19.5,
+            "child": 15,
+            "child_ages": "ages 4 to 12; 3 and under free",
+            "note": "Deck views and a 4D film; plus tax"
+          },
+          {
+            "name": "San Antonio Aquarium",
+            "url": "https://pass.sanantonioaquarium.net/sanantonio/buy",
+            "place": "6320 Bandera Rd., northwest side (by car)",
+            "when": "10 a.m. to 6 p.m.",
+            "adult": 24.95,
+            "child": 17.95,
+            "child_ages": "ages 3 to 11; 2 and under free",
+            "note": "Indoor aquarium; tickets sold online"
+          }
+        ],
+        "tips": [
+          {
+            "label": "Our pick for rain",
+            "url": "https://sanantonioaquarium.net/park-information",
+            "link": "San Antonio Aquarium",
+            "text": "the San Antonio Aquarium, all indoors, ≈ $86 for 4, 10 a.m. to 6 p.m. Its holiday calendar lists Christmas Day as open."
+          },
+          {
+            "label": "Open latest, downtown",
+            "url": "https://www.ripleys.com/attractions/ripleys-believe-it-or-not-san-antonio/hours",
+            "link": "Ripley's Believe It or Not!",
+            "text": "Ripley's Believe It or Not! on Alamo Plaza, 10 a.m. to 11 p.m. (doors close 10:30). Its site shows no prices until you pick tickets, so check there."
+          },
+          {
+            "label": "Closed on Christmas Day",
+            "text": "the DoSeum children's museum (closed Dec 24 and 25), the Alamo church and the Missions."
+          },
+          {
+            "label": "Not posted yet",
+            "text": "SEA LIFE and LEGO Discovery Center at Rivercenter show no Christmas Day hours, so check their calendars."
+          }
+        ],
+        "sources_note": "from the places' own pages. A local guide, Incredible Texas (Dec 18), lists the same Tower hours",
+        "sources": [
+          {
+            "label": "Tower of the Americas: hours and prices",
+            "url": "https://www.toweroftheamericas.com/visitor-info.asp"
+          },
+          {
+            "label": "San Antonio Aquarium: tickets",
+            "url": "https://pass.sanantonioaquarium.net/sanantonio/buy"
+          },
+          {
+            "label": "San Antonio Aquarium: holiday hours",
+            "url": "https://sanantonioaquarium.net/park-information"
+          },
+          {
+            "label": "Ripley's San Antonio: hours",
+            "url": "https://www.ripleys.com/attractions/ripleys-believe-it-or-not-san-antonio/hours"
+          },
+          {
+            "label": "The DoSeum: hours and closures",
+            "url": "https://www.thedoseum.org/hours-directions"
+          },
+          {
+            "label": "Incredible Texas: open on Christmas Day in San Antonio (Dec 18)",
+            "url": "https://incredibletexas.com/whats-open-on-christmas-day-in-san-antonio/"
+          }
+        ]
       },
       "also": {
         "observed_on": "2026-11-04",
