@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-20 transactions=17
-run: {id: 2026-12-20T22:03:58Z, started_at: 2026-12-20T22:03:58Z}
-last_public_release: fd7c7df7 12-20 DC indoor places open on Christmas Day; before: c97c1401 Chicago indoor places
+today: 2026-12-20 transactions=18
+run: none
+last_public_release: c5a3d534 12-20 SA indoor places open on Christmas Day; before: fd7c7df7 DC indoor places
 active: none
 
 ## Holds (what, unblock)
@@ -33,6 +33,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 145 in 12-20 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-20 22Z run (Dec 20 ET) G16 d (live c5a3d534): the San Antonio Christmas page has a table of indoor places open on Christmas Day: Tower of the Americas (≈ $69 for 4 plus tax, noon to 10) and San Antonio Aquarium (≈ $86, 10 to 6, the rain pick, now also in the Friday rain plan); Ripley's open to 11 (no $ posted); DoSeum closed; SEA LIFE/LEGO no Dec 25 hours. Integrity PASS_WITH_P3, persona 3.9 (c2), design 3.86. NEXT: Windham tubing 'planned Dec 26' fails QA within 7 days (fix by Dec 26); Dec 21 after 06:00 ET: G05 sweep.
 - 12-20 21Z run (Dec 20 ET) G16 d (live fd7c7df7): the DC Christmas page has a table of 4 indoor places open on Christmas Day: Capital Jewish Museum (≈ $30 for 4, 10 to 2; the rain pick), Museum of Illusions (≈ $82), ARTECHOUSE (from ≈ $98), Bubble Planet (≈ $112); three prices from Mommy Poppins, labelled. Closed: Smithsonian, Spy Museum (its week's hours show Fri closed). Integrity PASS_WITH_P3, persona 4.08, design 4.14. NEXT: G16 d for San Antonio (by Dec 25); seo-qa: Windham tubing 'planned Dec 26' fails QA within 7 days; Dec 21 after 06:00 ET: G05 sweep.
 - 12-20 20Z run (Dec 20 ET) G16 d (live c97c1401): the Chicago Christmas page has a table of 4 indoor places open on Christmas Day: Lincoln Park Conservatory (free, timed ticket, beside the zoo; the rain pick), Garfield Park (from ≈ $25), Museum of Illusions (≈ $103 to $129), Skydeck (from ≈ $112), plus a day total (≈ $352 or ≈ $60). Boston checked: nothing new. Picks 12-14 rows 1 to 3 were already done (an extra '|' hid Status). Integrity PASS_WITH_P3 (c2), persona 4.33, design 3.9 (c2). NEXT: G16 d for DC and San Antonio (by Dec 25); Dec 21 after 06:00 ET: G05 sweep.
-- 12-20 19Z run (Dec 20 ET) G16 d (live 411fa3c8): the Orlando Christmas page has a priced table of 4 indoor places open on Christmas Day (from ≈ $86 for 4), and its rain plan starts at 11 a.m. instead of leaving the morning empty. Ski lift counts for Dec 20 committed. Integrity PASS_WITH_P3 (c2), persona 4.1, design 3.7 (c2). NEXT: QUEUE G16, then open picks 12-14 rows 1 and 2 (Status empty); Dec 21 after 06:00 ET: G05 sweep, with the African Art and DAR Kwanzaa events and the Dec 25 ShirLaLa concert for /this-week/.
