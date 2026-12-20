@@ -1485,26 +1485,30 @@
       "answer": {
         "label": "Saturday lift tickets for 4: Bryce, VA",
         "figure": "$291",
-        "basis": "The 5-year-old skis free. $571 with rentals; $879 with kids' lessons too. Estimate, read Dec 13–14.",
+        "basis": "Online; the 5-year-old skis free. $571 with rentals; $879 with kids' lessons too. Estimate, read Dec 13–14.",
         "hill": "bryce",
-        "read": "2026-12-13"
+        "read": "2026-12-13",
+        "holiday": {
+          "until": "2027-01-03",
+          "label": "Lift tickets for 4 at Bryce, any day to Jan 3"
+        }
       },
       "bullets": [
         {
+          "label": "Past the bunny slope",
+          "text": "Bryce had no beginner trail open from the top on Dec 19",
+          "until": "2026-12-26"
+        },
+        {
+          "label": "Christmas Day",
+          "text": "Bryce plans to ski 11 a.m. to 7 p.m.; we found no hours for Massanutten or Wintergreen",
+          "until": "2026-12-25"
+        },
+        {
           "label": "Closest of these 6",
           "hill": "liberty",
-          "text": "one hour from the Beltway, by its own estimate; we couldn't read its ticket price"
-        },
-        {
-          "label": "Buy by Dec 17",
-          "hill": "wisp",
-          "text": "four any-day tickets from $319; Wintergreen's four-pack is $319, same deadline. Free for 5 and under, so this family needs three: $332 at Wisp without it",
-          "until": "2026-12-17"
-        },
-        {
-          "label": "Not open yet",
-          "text": "Bryce, Liberty, Wisp and Wintergreen, as of Dec 13–14. Bryce is already taking bookings for Dec 19 onward",
-          "until": "2026-12-18"
+          "text": "one hour from the Beltway, by its own estimate; we couldn't read its ticket price",
+          "from": "2026-12-26"
         },
         {
           "label": "Age 5 and under",
@@ -1512,6 +1516,14 @@
         }
       ],
       "picks": [
+        {
+          "label": "Christmas week with a beginner",
+          "ids": [
+            "bryce"
+          ],
+          "why": "On Dec 19 both carpet-lift beginner areas were open, but no beginner trail from the top, so a child past the bunny slope had little to ski.",
+          "until": "2026-12-26"
+        },
         {
           "label": "First Saturday, both kids in lessons",
           "ids": [
@@ -1551,7 +1563,7 @@
             "liberty",
             "whitetail"
           ],
-          "why": "From the Beltway, by their own estimates: Liberty one hour, Whitetail 90 minutes."
+          "why": "From the Beltway, by their own estimates: Liberty one hour, Whitetail 90 minutes. Neither was open on Dec 19."
         },
         {
           "label": "Cheap night on the slopes",
@@ -1598,7 +1610,7 @@
               "$70"
             ]
           ],
-          "price_note": "2026–27 rates; tax isn't mentioned. Holidays: Dec 21–Jan 3, Jan 16–18, Feb 13–15. Night skiing starts Dec 25. Opening day not set when we read it.",
+          "price_note": "2026–27 rates; tax isn't mentioned. Holidays: Dec 21–Jan 3, Jan 16–18, Feb 13–15. Night skiing starts Dec 25.",
           "table_price": "$291 for 4, Saturday",
           "sources": [
             {
@@ -1614,19 +1626,52 @@
             {
               "label": "Conditions",
               "url": "https://bryceresort.com/mountain-info/conditions",
-              "read": "2026-12-13"
+              "read": "2026-12-19",
+              "status": true
             },
             {
               "label": "Directions",
               "url": "https://bryceresort.com/information/directions",
               "read": "2026-12-13"
+            },
+            {
+              "label": "Hours",
+              "url": "https://bryceresort.com/mountain-info/hours",
+              "read": "2026-12-19",
+              "status": true
             }
           ],
           "card_figure": {
             "figure": "$291",
             "small": "Saturday lift tickets for 4 online (the 5-year-old free), estimate; rentals extra"
           },
-          "table_detail": "$571 with rentals and helmets; 5 and under free"
+          "table_detail": "$571 with rentals and helmets; 5 and under free",
+          "status": {
+            "open": true,
+            "read": "2026-12-19",
+            "note": "Opened Dec 19: two intermediate trails and both beginner areas with carpet lifts; no beginner trail from the top"
+          },
+          "dated": [
+            {
+              "until": "2026-12-20",
+              "text": "Opening weekend: 40% off lift tickets with the code on its conditions page; not on rentals"
+            },
+            {
+              "until": "2026-12-25",
+              "text": "Planned ski hours: daily 10 a.m. to 4:30 p.m.; Dec 24, 9 to 4:30; Dec 25, 11 to 7"
+            },
+            {
+              "until": "2027-01-01",
+              "text": "Later: Dec 26–30, 9 a.m. to 8:30 p.m.; Dec 31, 9 to 4:30; Jan 1, 9 to 8:30"
+            }
+          ],
+          "holiday": {
+            "until": "2027-01-03",
+            "table_price": "$291 for 4, any day to Jan 3",
+            "table_detail": "$571 with rentals and helmets; 5 and under free",
+            "card_figure": "$291",
+            "card_small": "lift tickets for 4 online, any day to Jan 3 (the 5-year-old free), estimate; rentals extra"
+          }
         },
         {
           "id": "massanutten",
@@ -1661,7 +1706,7 @@
               "$57 / $55"
             ]
           ],
-          "price_note": "Starting rates; they rise as tickets sell. Holidays (Dec 19–Jan 4, Jan 15–18, Feb 12–15): from $326 for 4. If your 5-year-old needs a junior ticket: $378, or $428 on holidays. Junior ages, tax and helmets aren't mentioned.",
+          "price_note": "Starting rates; they rise as tickets sell. Holidays (Dec 19–Jan 4, Jan 15–18, Feb 12–15): from $326 for 4; other Saturdays from $288, or $512 with rentals. If your 5-year-old needs a junior ticket: $428 on holidays, $378 otherwise. Junior ages, tax and helmets aren't mentioned.",
           "table_price": "From $288 for 4, Saturday",
           "sources": [
             {
@@ -1683,13 +1728,47 @@
               "label": "Directions",
               "url": "https://www.massresort.com/plan-your-visit/directions/",
               "read": "2026-12-13"
+            },
+            {
+              "label": "Hours",
+              "url": "https://www.massresort.com/plan-your-visit/hours/",
+              "read": "2026-12-19",
+              "status": true
+            },
+            {
+              "label": "OnTheSnow open status",
+              "url": "https://www.onthesnow.com/mid-atlantic/projected-openings",
+              "read": "2026-12-19",
+              "status": true
             }
           ],
           "card_figure": {
             "figure": "From $288",
             "small": "Saturday tickets for 4 outside holiday dates, if your 5-year-old skis free, estimate; rentals extra"
           },
-          "table_detail": "If your 5-year-old skis free; from $512 with rentals. Dec 19–Jan 4: from $326"
+          "table_detail": "If your 5-year-old skis free; from $512 with rentals",
+          "status": {
+            "open": true,
+            "read": "2026-12-19",
+            "note": "Opened Dec 19 with limited terrain",
+            "alert": {
+              "until": "2026-12-24",
+              "text": "may close Wed–Thu"
+            }
+          },
+          "dated": [
+            {
+              "until": "2026-12-25",
+              "text": "Its hours page, read Dec 19, listed Saturday to Tuesday, 9 a.m. to 5 p.m., and closed Wednesday and Thursday (it looks like Dec 23–24), with no Christmas Day hours. Call 540-289-4954 first"
+            }
+          ],
+          "holiday": {
+            "until": "2027-01-04",
+            "table_price": "From $326 for 4, to Jan 4",
+            "table_detail": "If your 5-year-old skis free; from $550 with rentals",
+            "card_figure": "From $326",
+            "card_small": "tickets for 4 at the holiday rate, to Jan 4, if your 5-year-old skis free, estimate; rentals extra"
+          }
         },
         {
           "id": "wisp",
@@ -1752,9 +1831,22 @@
               "read": "2026-12-13"
             },
             {
-              "label": "Four-pack notice",
+              "label": "Mountain report",
               "url": "https://www.wispresort.com/mountain-report-cams/",
-              "read": "2026-12-13"
+              "read": "2026-12-19",
+              "status": true
+            },
+            {
+              "label": "New Year's Eve",
+              "url": "https://www.wispresort.com/event/new-years-eve/",
+              "read": "2026-12-19",
+              "status": true
+            },
+            {
+              "label": "OnTheSnow open status and expected dates",
+              "url": "https://www.onthesnow.com/mid-atlantic/projected-openings",
+              "read": "2026-12-19",
+              "status": true
             }
           ],
           "card_figure": {
@@ -1762,7 +1854,21 @@
             "small": "for 4 on a Saturday outside holiday dates, online, with one card fee, estimate; rentals extra"
           },
           "read": "2026-11-24",
-          "table_detail": "5 and under free; includes a $5 card. Rentals extra"
+          "table_detail": "Outside holiday dates; 5 and under free; includes a $5 card. Rentals extra",
+          "status": {
+            "open": false,
+            "read": "2026-12-19",
+            "feed": "wisp",
+            "note": "0 of 33 runs open; it was still making snow",
+            "projected": "2027-01-02"
+          },
+          "dated": [
+            {
+              "until": "2026-12-31",
+              "text": "New Year's Eve: free family party, 8 p.m. to midnight; food costs extra"
+            }
+          ],
+          "read_note": "Wisp's, from Nov 24, is for January Saturdays outside holidays."
         },
         {
           "id": "wintergreen",
@@ -1817,12 +1923,36 @@
               "label": "Shuttle",
               "url": "https://www.wintergreenresort.com/shuttle/",
               "read": "2026-12-13"
+            },
+            {
+              "label": "Mountain report",
+              "url": "https://www.wintergreenresort.com/mountain-report-cams/",
+              "read": "2026-12-19",
+              "status": true
+            },
+            {
+              "label": "Christmas and New Year's",
+              "url": "https://www.wintergreenresort.com/event/christmasnewyearseve/",
+              "read": "2026-12-19",
+              "status": true
             }
           ],
           "card_figure": {
             "figure": "$234",
             "small": "per child aged 5–12, full Saturday program with lunch; lift ticket and gear extra"
-          }
+          },
+          "status": {
+            "open": true,
+            "read": "2026-12-19",
+            "feed": "wintergreen",
+            "note": "Opened Dec 19 with 4 of 28 runs"
+          },
+          "dated": [
+            {
+              "until": "2026-12-31",
+              "text": "New Year's Eve: all-ages party from 9 p.m., fireworks at 10 p.m."
+            }
+          ]
         },
         {
           "id": "liberty",
@@ -1859,11 +1989,30 @@
               "label": "Liberty home page",
               "url": "https://www.libertymountainresort.com/",
               "read": "2026-12-13"
+            },
+            {
+              "label": "Lift status",
+              "url": "https://www.libertymountainresort.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+              "read": "2026-12-19",
+              "status": true
+            },
+            {
+              "label": "OnTheSnow open status and expected dates",
+              "url": "https://www.onthesnow.com/mid-atlantic/projected-openings",
+              "read": "2026-12-19",
+              "status": true
             }
           ],
           "card_figure": {
             "text": "Check its site",
             "small": "for ticket prices; we couldn't read its ticket page"
+          },
+          "status": {
+            "open": false,
+            "read": "2026-12-19",
+            "feed": "liberty",
+            "note": "0 of 7 lifts open",
+            "projected": "2026-12-26"
           }
         },
         {
@@ -1904,6 +2053,12 @@
               "label": "Getting to Whitetail",
               "url": "https://www.skiwhitetail.com/explore-the-resort/about-the-resort/getting-here.aspx",
               "read": "2026-12-13"
+            },
+            {
+              "label": "OnTheSnow open status and expected dates",
+              "url": "https://www.onthesnow.com/mid-atlantic/projected-openings",
+              "read": "2026-12-19",
+              "status": true
             }
           ],
           "card_figure": {
@@ -1911,10 +2066,18 @@
             "small": "per person, Sunday night lift ticket bought online; check Saturday prices"
           },
           "read": "2026-12-13",
-          "table_detail": "Sunday nights from 3 p.m.: $49 online, rental $12"
+          "table_detail": "Sunday nights from 3 p.m.: $49 online, rental $12",
+          "status": {
+            "open": false,
+            "read": "2026-12-19",
+            "by": "OnTheSnow",
+            "note": "We couldn't read its own lift count",
+            "projected": "2026-12-31"
+          },
+          "read_note": "Whitetail's is from Dec 13."
         }
       ],
-      "table_note": "Saturday prices are outside holiday dates: in January, the 9th, 23rd and 30th. Wisp's are from Nov 24 and Whitetail's from Dec 13.",
+      "table_note": "Saturday prices are outside holiday dates: in January, the 9th, 23rd and 30th.",
       "lessons": {
         "age_heading": "Ages and lesson",
         "note": "One child, from each hill's lesson page on the date shown. Ticket and gear are extra unless the row says so.",
@@ -2007,6 +2170,10 @@
             "Wisp"
           ]
         ]
+      },
+      "table_note_holiday": {
+        "until": "2027-01-04",
+        "text": "Bryce and Massanutten show their holiday prices while those last."
       }
     },
     "las-vegas": {

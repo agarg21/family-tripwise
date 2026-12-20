@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { skiData, skiPage, skiPath, validateSkiCity, pricesFresh } from "./page-generation/ski-page.mjs";
+import { hillStatus, skiData, skiPage, skiPath, validateSkiCity, pricesFresh } from "./page-generation/ski-page.mjs";
 
 const visible = (html) => html.replace(/<head>[\s\S]*?<\/head>/, "").replace(/<[^>]+>/g, " ");
 
@@ -71,7 +71,7 @@ test("G13 (12-13): the top answer figure stays at 30 words or fewer (DC 45, Chic
   const day = "2026-12-14";
   // Boston (40 before) and Las Vegas (54 before) joined on 12-13 (second release).
   for (const slug of ["chicago", "washington-dc", "boston", "las-vegas"]) {
-    const n = words(skiPage(slug, skiData(), slug === "las-vegas" ? "2026-12-18" : day));
+    const n = words(skiPage(slug, skiData(), slug === "las-vegas" ? "2026-12-18" : slug === "washington-dc" ? "2026-12-19" : day));
     assert.ok(n > 0 && n <= 30, `${slug}: ${n} words`);
   }
   const t = words(skiPage("new-york-city", tubingData(), day));
@@ -130,7 +130,7 @@ test("G16 row 12: Chicago family-of-4 totals match the posted prices, hide after
 
 test("G16 row 12: DC family-of-4 totals match the posted prices, hide after 30 days, and dated lines drop", () => {
   const data = skiData();
-  const on = visible(skiPage("washington-dc", data, "2026-12-14"));
+  const on = visible(skiPage("washington-dc", data, "2026-12-19"));
   const totals = {
     Bryce: 2 * 102 + 87, "Bryce with rentals": 2 * 102 + 87 + 4 * 70,
     Massanutten: 2 * 99 + 90, "Massanutten, 5-year-old pays": 2 * 99 + 2 * 90, "Massanutten holidays": 2 * 112 + 102, "Bryce, kids in lessons": 2 * 102 + 2 * 70 + 260 + 275, "Massanutten with rentals": 2 * 99 + 90 + 2 * 57 + 2 * 55,
@@ -140,10 +140,8 @@ test("G16 row 12: DC family-of-4 totals match the posted prices, hide after 30 d
   assert.equal(data.cities["washington-dc"].lessons.rows.length, data.cities["washington-dc"].hills.length);
   const late = visible(skiPage("washington-dc", data, "2027-01-14"));
   assert.doesNotMatch(late, /\$\d/);
-  // The four-pack sale ends Dec 17 and the not-open line drops after Dec 18.
-  assert.match(visible(skiPage("washington-dc", data, "2026-12-17")), /\$319/);
-  assert.doesNotMatch(visible(skiPage("washington-dc", data, "2026-12-18")), /\$319/);
-  assert.doesNotMatch(visible(skiPage("washington-dc", data, "2026-12-19")), /Not open yet/);
+  // The four-pack sale ends Dec 17 (its line left the data Dec 19).
+  assert.doesNotMatch(on, /\$319/);
   // Each figure hides 30 days after its own read: Wisp's day prices Nov 24, Whitetail's and the picks' Dec 13.
   assert.doesNotMatch(visible(skiPage("washington-dc", data, "2026-12-25")), /\$332/);
   assert.doesNotMatch(visible(skiPage("washington-dc", data, "2027-01-13")), /\$49|\$19\b|\$14\b|\$879/);
@@ -169,4 +167,38 @@ test("G16 row 12: Las Vegas starting totals match the posted prices, hide after 
   assert.throws(() => skiPage("las-vegas", data, "2026-12-18"), /source read/);
   brian.sources.find((x) => x.label === "Snow report").status = true;
   assert.doesNotMatch(visible(skiPage("las-vegas", data, "2027-01-14")), /\$\d/);
+});
+
+test("G16 row 12 (12-19): DC open-or-not lines and holiday prices show in Christmas week, then leave", () => {
+  const data = skiData();
+  const dc = data.cities["washington-dc"];
+  const flat = (day) => visible(skiPage("washington-dc", data, day)).replace(/\s+/g, " ");
+  const hill = (id) => dc.hills.find((h) => h.id === id);
+  const day = flat("2026-12-20");
+  assert.match(day, /any day to Jan 3/);
+  assert.ok(day.includes(`From $${2 * 112 + 102} for 4, to Jan 4`) && day.includes(`from $${2 * 112 + 102 + 2 * 57 + 2 * 55} with rentals`));
+  assert.match(day, /Christmas Day: Bryce plans to ski 11 a\.m\. to 7 p\.m\./);
+  assert.match(day, /40% off lift tickets/);
+  assert.doesNotMatch(flat("2026-12-21"), /40% off/);
+  assert.doesNotMatch(flat("2026-12-26"), /Christmas Day:|Dec 23–24|may close/);
+  const jan = flat("2027-01-05");
+  assert.match(jan, /Saturday lift tickets for 4: Bryce, VA/);
+  assert.doesNotMatch(jan, /any day to Jan 3|to Jan 4|OnTheSnow expects|New Year's Eve: |Christmas week/);
+  assert.ok(jan.includes("From $288 for 4, Saturday"));
+  // A hand-read status shows for a week; a passed expected date drops.
+  assert.equal(hillStatus(hill("bryce"), "2026-12-26", {}).open, true);
+  assert.equal(hillStatus(hill("bryce"), "2026-12-27", {}), null);
+  assert.equal(hillStatus(hill("liberty"), "2026-12-25", {}).projected, "2026-12-26");
+  assert.equal(hillStatus(hill("liberty"), "2026-12-26", {}).projected, null);
+  // A newer code read replaces it, both ways; an older or uncounted one does not.
+  const read = (date, lifts) => ({ liberty: { read_et: { date }, ...(lifts ? { lifts } : {}) } });
+  assert.deepEqual(hillStatus(hill("liberty"), "2026-12-24", read("2026-12-23", [3, 7])), { open: true, read: "2026-12-23", note: "3 of 7 lifts open", projected: null, alert: null });
+  assert.equal(hillStatus(hill("liberty"), "2026-12-24", read("2026-12-23", [0, 7])).projected, "2026-12-26");
+  assert.equal(hillStatus(hill("liberty"), "2026-12-24", read("2026-12-23")).read, "2026-12-19");
+  assert.equal(hillStatus(hill("liberty"), "2026-12-24", read("2026-12-18", [3, 7])).open, false);
+  // A hill that had opened and later reads 0 is "closed", never "not open yet".
+  const shut = hillStatus(hill("wintergreen"), "2026-12-22", { wintergreen: { read_et: { date: "2026-12-22" }, trails: [0, 28] } });
+  assert.ok(!shut.open && shut.closed);
+  assert.match(flat("2026-12-22"), /Massanutten \(may close Wed–Thu\)/);
+  assert.doesNotMatch(flat("2026-12-26"), /Wisp's, from Nov 24/);
 });

@@ -22,7 +22,7 @@ const KINDS = [
   ["trail_map", /trail ?maps?|mountain map/i],
   ["report", /snow report|conditions|mountain report|lift status|terrain status/i],
 ];
-const FACT_LINE = /\$\s?\d|\b(age[sd]?|years?|yrs?|kids?|child(ren)?|youth|junior|toddler|teen|lessons?|tickets?|free|airport|miles|hours?|drive|minutes|shuttle|parking|epic|ikon|indy|mountain collective|season pass|opening|open(s|ed)?|closed|magic carpet|beginner|tubing|childcare|daycare|nursery|potty)\b/i;
+const FACT_LINE = /\$\s?\d|\b(age[sd]?|years?|yrs?|kids?|child(ren)?|youth|junior|toddler|teen|lessons?|tickets?|free|airport|miles|hours?|drive|minutes|shuttle|parking|epic|ikon|indy|mountain collective|season pass|opening|open(s|ed)?|closed|magic carpet|beginner|tubing|(mon|tues|wednes|thurs|fri|satur|sun)day|mon|tue|wed|thu|fri|sat|sun|weekends?|weekdays?|holidays?|childcare|daycare|nursery|potty)\b/i;
 
 export function linksOf(html, base) {
   const out = [];
