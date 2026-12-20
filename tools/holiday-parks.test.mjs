@@ -67,7 +67,8 @@ test("a price past the age limit is replaced by check live, never shown as curre
   assert.match(bgwCard("2026-12-16"), /sale end not posted/);
   assert.match(bgwCard("2026-12-16"), /≈ \$134 for our family of 4/); // Santa's Fireside Feast: 2 x $45 + 2 x $22, read Dec 13
   assert.doesNotMatch(bgwCard("2026-12-26"), /\$69\.99|≈ \$280|\$33\.99/);
-  assert.match(bgwCard("2026-12-26"), /showed only to Dec 25/);
+  assert.match(bgwCard("2026-12-26"), /read on Dec 15 had no posted end date, so check it again/); // Dec 25 is our own cutoff, not a park date
+  assert.doesNotMatch(bgwCard("2026-12-26"), /showed only to/);
   const legolandFl = data.parks.find((p) => p.id === "legoland-florida"); // $69 offer read Dec 7, ends Jan 3
   assert.equal(priceIsFresh(legolandFl, "2027-01-03"), true);
   assert.equal(priceIsFresh(legolandFl, "2027-01-04"), false);
@@ -189,7 +190,7 @@ test("Christmas Eve and Day: each park's own answer, gone after the day", () => 
   assert.match(day, /<th scope="col">Dec 25</);
   const after = holidayParksPage(data, "2026-12-26");
   assert.doesNotMatch(after, /<th scope="col">Dec 2[45]|Open Christmas Day|<strong>Christmas:/);
-  assert.match(after, /<th scope="col">Dec 26 to 30</);
+  assert.match(after, /<th scope="col">Dec&nbsp;26 to&nbsp;30</);
   assert.match(row("disneyland", "2026-12-26"), /8 a\.m\. to midnight/);
   assert.match(holidayParksPage(data, "2026-12-31"), /<th scope="col">Season</);
   assert.match(eve, /Closed Christmas Day:<\/strong> Pennsylvania: <a href="#hersheypark">[^\n]*Likely closed:<\/strong> California: <a href="#knotts-berry-farm">/);

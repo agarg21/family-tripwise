@@ -35,7 +35,17 @@
       "source_label": "Busch Gardens Williamsburg Christmas Town page",
       "source_url": "https://buschgardens.com/williamsburg/events/christmas-town/",
       "observed_on": "2026-12-15",
-      "table_note": "event ticket, any-day price",
+      "table_note": [
+        {
+          "text": "event ticket, any-day price",
+          "until": "2026-12-25"
+        },
+        {
+          "text": "event ticket",
+          "from": "2026-12-26",
+          "until": "2027-01-03"
+        }
+      ],
       "date_note": "Feast prices are from the tickets and upgrades page.",
       "xmas": {
         "dec24": {

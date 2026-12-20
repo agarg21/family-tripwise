@@ -86,16 +86,17 @@ function card(p, today, days) {
   return `          <article id="${e(p.id)}" class="holiday-card">
             <h3>${e(p.name)}</h3>
             <p class="holiday-place">${e(p.event)} · ${e(p.place)}</p>
-            ${priceIsFresh(p, today) ? `<p class="holiday-figure">${p.any_day || (p.reported_price && !p.top) ? "" : "from "}≈ $${familyCost(p)}<small>tickets for 4, one day, ${p.reported_price ? "" : p.price_until ? (p.sale_ends ? `sale price to ${short(p.sale_ends)}, ` : "sale price, ") : ""}estimate, ${e(p.figure_label || "lowest price we saw")}, read ${short(priceObservedOn(p))}</small></p>` : `<p class="holiday-figure">Check live<small>${p.price_over && p.price_until && today > p.price_until ? e(p.price_over) : p.price_until && today > p.price_until ? `the sale price we read on ${short(priceObservedOn(p))} showed only to ${short(p.price_until)}; it may have ended` : `our last price read, ${short(priceObservedOn(p))}, is too old to show`}</small></p>`}
-            <p class="holiday-ticket"><a class="button secondary" href="${e(p.ticket_url)}" aria-label="${e(p.ticket_label ?? "Check price for your date")}: ${e(p.name)}">${e(p.ticket_label ?? "Check price for your date")}</a></p>
+            ${priceIsFresh(p, today) ? `<p class="holiday-figure">${p.any_day || (p.reported_price && !p.top) ? "" : "from "}≈ $${familyCost(p)}<small>tickets for 4, one day, ${p.reported_price ? "" : p.price_until ? (p.sale_ends ? `sale price to ${short(p.sale_ends)}, ` : "sale price, ") : ""}estimate, ${e(p.figure_label || "lowest price we saw")}, read ${short(priceObservedOn(p))}</small></p>` : `<p class="holiday-figure">Check live<small>${p.price_over && p.price_until && today > p.price_until ? e(p.price_over) : p.price_until && today > p.price_until ? (p.sale_ends ? `the sale price we read on ${short(priceObservedOn(p))} showed only to ${short(p.price_until)}; it may have ended` : `the sale price we read on ${short(priceObservedOn(p))} had no posted end date, so check it again`) : `our last price read, ${short(priceObservedOn(p))}, is too old to show`}</small></p>`}
+            <p class="holiday-ticket"><a class="button secondary" href="${e(p.ticket_url)}" aria-label="${e(p.ticket_label ?? "See tickets and prices")}: ${e(p.name)}">${e(p.ticket_label ?? "See tickets and prices")}</a></p>
             <p class="holiday-dates"><strong>When:</strong> ${e(say(p.dates, today))}</p>
-${days.length ? `            <p><strong>Christmas:</strong> ${xmasLine(p, days)}${p.xmas.note ? ` ${e(p.xmas.note)}` : ""}</p>
+${days.length ? `            <p><strong>Christmas:</strong> ${xmasLine(p, days)}</p>
 ` : ""}${weekLive(p, today) ? `            <p><strong>Dec 26 to 30:</strong> ${e(say(p.week.text, today).replace(/\.$/, ""))}.</p>
 ` : ""}            <ul>${live(p.kids, today).map((k) => `<li>${e(k)}</li>`).join("")}</ul>
             <p><strong>Costs extra:</strong> ${e(say(p.extra, today))}</p>
             <details class="ds-card-more"><summary>Ticket details, tips and sources</summary>
             <p><strong>Ticket:</strong> ${p.admission === "included" ? "the event comes with a regular park ticket." : "this event has its own ticket."}${priceIsFresh(p, today) ? ` ${e(p.price_note)}` : ""}</p>
-${goodToKnow(p, today) ? `            <p><strong>Good to know:</strong> ${goodToKnow(p, today)}</p>
+${days.length && p.xmas.note ? `            <p><strong>About the Christmas hours:</strong> ${e(p.xmas.note)}</p>
+` : ""}${goodToKnow(p, today) ? `            <p><strong>Good to know:</strong> ${goodToKnow(p, today)}</p>
 ` : ""}            <p class="holiday-source"><a href="${e(p.source_url)}">${e(p.source_label)}</a> (read ${short(p.observed_on)})${priceSource ? ` · ${priceSource}` : ""}${(p.more_sources ?? []).map((x) => ` · <a href="${e(x.url)}">${e(x.label)}</a> (read ${short(x.read)})`).join("")}${p.date_note ? `. ${e(p.date_note)}` : ""}</p>
             </details>
           </article>`;
@@ -174,7 +175,8 @@ ${parks.length ? `${range || earliest || dayOpen.length ? `      <section id="ho
           ${dayLikely.length ? `<li><strong>Likely open, confirm:</strong> ${names(dayLikely)}.</li>` : ""}
           ${dayClosed.length || dayLikelyClosed.length ? `<li>${[dayClosed.length ? `<strong>Closed Christmas Day:</strong> ${names(dayClosed)}.` : "", dayLikelyClosed.length ? `<strong>Likely closed:</strong> ${names(dayLikelyClosed)}.` : "", dayUnread.length ? `<strong>No answer found:</strong> ${names(dayUnread)}.` : ""].filter(Boolean).join(" ")}</li>` : ""}
           ${cheapest ? `<li><strong>Lowest price we confirmed:</strong> ${e(cheapest.name)} (${e(cheapest.place.split(", ").pop())}), ≈&nbsp;$${familyCost(cheapest)}${cheapest.price_until ? " (sale price)" : ""}.${parks.filter((p) => p.cheaper_note && today <= p.cheaper_note.until).map((p) => ` ${e(p.name)} ${e(p.cheaper_note.text)}.`).join("")}</li>` : ""}
-          ${parking && !days.length ? `<li><strong>Free parking included:</strong> ${e(parking.name)} 4-Pack, ≈ $${familyCost(parking)}</li>` : ""}
+          ${parking && !days.length ? `<li><strong>Free parking included:</strong> ${e(parking.name)} 4-Pack, ≈ $${familyCost(parking)}.</li>` : ""}
+          ${week && !days.length ? `<li><strong>Hours for Dec 26 to 30:</strong> <a href="#holiday-table-title">see all ${parks.length} parks</a>, mostly from independent sites.</li>` : ""}
           ${earliest ? `<li><strong>Next to open:</strong> ${e(earliest.name)}, ${short(earliest.start_on).replace(" ", "&nbsp;")}</li>` : ""}
         </ul>
       </section>
@@ -184,7 +186,7 @@ ${parks.length ? `${range || earliest || dayOpen.length ? `      <section id="ho
         <div class="holiday-table-wrap">
           <table class="holiday-table${days.length ? " holiday-table-days" : ""}">
             <caption>One day, ${e(data.party)}.</caption>
-            <thead><tr><th scope="col">Park</th>${days.length ? "" : `<th scope="col">${week ? "Dec 26 to 30" : "Season"}</th>`}<th scope="col">Tickets for 4</th>${days.map(([, , label]) => `<th scope="col">${label}</th>`).join("")}</tr></thead>
+            <thead><tr><th scope="col">Park</th>${days.length ? "" : `<th scope="col">${week ? "Dec&nbsp;26 to&nbsp;30" : "Season"}</th>`}<th scope="col">Tickets for 4</th>${days.map(([, , label]) => `<th scope="col">${label}</th>`).join("")}</tr></thead>
             <tbody>
 ${rows}
             </tbody>

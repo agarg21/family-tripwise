@@ -3120,6 +3120,8 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
 .holiday-card h3 { font-size: var(--t-lg); margin: 0; }
 .holiday-card p { margin: var(--s-2) 0 0; }
 .holiday-card ul { margin: var(--s-2) 0 0; padding-left: var(--s-5); }
+.holiday-card .holiday-ticket { margin-block: var(--s-3); }
+.holiday-ticket .button { border-radius: var(--r-pill); }
 .holiday-place { font-size: var(--t-sm); color: var(--c-ink-muted); }
 .holiday-card .holiday-figure { font-family: var(--font-head); font-size: var(--t-num); font-weight: 800; color: var(--c-teal-900); line-height: 1.2; }
 .holiday-figure small { display: block; font-family: var(--font-body, system-ui, sans-serif); line-height: 1.4; margin-top: var(--s-1); font-size: var(--t-sm); font-weight: 400; color: var(--c-ink-muted); }
