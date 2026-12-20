@@ -2449,6 +2449,10 @@
         "read": "2026-12-18",
         "party": "2 adults + kids 4 and 8",
         "low_note": "burgers, shared pizza",
+        "row": {
+          "pick": "The Prado",
+          "low_note": "burgers, call first"
+        },
         "items": [
           {
             "name": "Lapper Sports Bar + Kitchen",
@@ -2666,7 +2670,7 @@
               "until": "2026-12-13"
             },
             {
-              "text": "free train, snow and Santa, Fri to Sun through Dec 20. From Dec 21: {link:now-snowing|Now Snowing} in Celebration, free to enter, rides extra",
+              "text": "free train, snow and Santa, last night Dec 20. From Dec 21: {link:now-snowing|Now Snowing}, free to enter",
               "from": "2026-12-14",
               "until": "2026-12-20"
             }
@@ -2676,7 +2680,7 @@
         {
           "id": "now-snowing",
           "label": "Our pick for under 6",
-          "note": "in Celebration: free to enter, nightly to Dec 31, with snow from 6 p.m.; rides extra",
+          "note": "free to enter, rides extra; snow from 6 p.m., in Celebration",
           "from": "2026-12-21",
           "until": "2026-12-23"
         },
@@ -2690,7 +2694,7 @@
         {
           "id": "now-snowing",
           "label": "Our pick for under 6",
-          "note": "in Celebration: free to enter, nightly to Dec 31, with snow from 6 p.m.; rides extra",
+          "note": "free to enter, rides extra; snow from 6 p.m., in Celebration",
           "from": "2026-12-26",
           "until": "2026-12-31"
         },
@@ -2704,7 +2708,7 @@
         {
           "id": "eola-tree-show",
           "label": "Open Christmas Day",
-          "note": "free, from 5:45 p.m.; Gatorland, ≈ $128 for 4, says it opens on all holidays, but call first",
+          "note": "free, from 5:45 p.m.; Gatorland, ≈ $128 for 4 (call first)",
           "from": "2026-12-15",
           "until": "2026-12-25",
           "days_link": true
@@ -4013,7 +4017,7 @@
           ],
           "answer_when": [
             {
-              "text": "trees to Jan 3, Santa to Dec 24 (virtual queue)",
+              "text": "trees to Jan 3, Santa to Dec 24",
               "until": "2026-12-24"
             },
             {
@@ -16315,6 +16319,7 @@
         "until": "2026-12-25",
         "read": "2026-12-20",
         "title": "Zoos and museums open on Christmas Day",
+        "rain_pick": "Jewish Museum",
         "read_label": "Dec 19 and 20",
         "caption_note": "* Open daily, per its own page; Dec 25 isn't named.",
         "party": "2 adults + 2 kids, ages 3 to 11",
@@ -19290,7 +19295,7 @@
         {
           "id": "zoolights",
           "label": "Our pick for under 6",
-          "note": "{cost:zoolights} bought ahead, Santa nightly to Dec 23; closed Dec 24 and 25. From Dec 26: {link:ccm-winter-weeks|the Children's Museum}, {cost:ccm-winter-weeks} (lower with Illinois ID)",
+          "note": "{cost:zoolights} bought ahead; closed Dec 24 and 25",
           "from": "2026-12-17",
           "until": "2026-12-23"
         },
@@ -19331,7 +19336,7 @@
         {
           "id": "lincoln-park-zoo-day",
           "label": "Open Christmas Day",
-          "note": "free, 10 a.m. to 3:30 p.m.; plus {link:skydeck-holidays|Skydeck}, {cost:skydeck-holidays}",
+          "note": "free, 10 a.m. to 3:30 p.m.; {link:skydeck-holidays|Skydeck}, {cost:skydeck-holidays}",
           "from": "2026-12-15",
           "until": "2026-12-25",
           "days_link": true
@@ -19703,7 +19708,7 @@
         {
           "id": "museum-of-illusions",
           "label": "Open Christmas Day",
-          "note": "noon to 6 p.m., downtown; plus {link:la-salette|the free La Salette lights}, 5 to 9 p.m. in Attleboro, outside Boston",
+          "note": "noon to 6 p.m.; plus {link:la-salette|the free La Salette lights}, outside Boston, from 5 p.m.",
           "from": "2026-12-15",
           "until": "2026-12-25",
           "days_link": true
@@ -24166,16 +24171,16 @@
           "label": "Our pick for under 6",
           "note": [
             {
-              "text": "lit cacti from 5 p.m., ≈ $12 for 4; Santa to Dec 23, closed Dec 25",
+              "text": "from 5 p.m., ≈ $12 for 4; closed Dec 25",
               "until": "2026-12-23"
             },
             {
-              "text": "lit cacti from 5 p.m., ≈ $12 for 4; closed Dec 25",
+              "text": "from 5 p.m., ≈ $12 for 4; closed Dec 25",
               "from": "2026-12-24",
               "until": "2026-12-25"
             },
             {
-              "text": "lit cacti from 5 p.m., ≈ $12 for 4",
+              "text": "from 5 p.m., ≈ $12 for 4",
               "from": "2026-12-26",
               "until": "2027-01-03"
             }
@@ -24185,7 +24190,7 @@
         {
           "id": "glittering-lights",
           "label": "Open Christmas Day",
-          "note": "from 4:30 or 5 p.m., ≈ $39 to $44 a car",
+          "note": "open by 5 p.m., ≈ $39 to $44 a car",
           "until": "2026-12-25",
           "days_link": true
         }
