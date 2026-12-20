@@ -2333,7 +2333,7 @@
       "expires_on": "2026-12-30",
       "third_party": false,
       "post": {
-        "when": "Carousel noon to 7 p.m. to Dec 30; 11 to 4 on Dec 24, closed Dec 25. Lights from 4 p.m. to Jan 7.",
+        "when": "Carousel noon to 7 p.m. through Dec 30; 11 to 4 on Dec 24, closed Dec 25. Lights from 4 p.m. through Jan 7.",
         "cost": "Free carousel rides and free light show.",
         "catch": "Both are outdoors, so dress warm. 7 train to 34 St–Hudson Yards.",
         "chip": "The first light show is at 4 p.m., early enough for small kids."
@@ -2412,12 +2412,14 @@
           "post": {
             "when": "Daily to Jan 1, noon to 2 p.m. Anacostia Community Museum, southeast DC.",
             "chip": "Stories Monday, drum-making Tuesday, harvest baskets Thursday. Workshops are for all ages."
-          }
+          },
+          "title": "Kwanzaa week at a Smithsonian museum in Washington, DC: free stories, plays and crafts"
         },
         {
           "from_on": "2026-12-28",
           "booking": "The museum asks you to register for the Dec 28 program and recommends it for the workshops. Spaces are first come.",
-          "family": "Mon Dec 28: storytelling, then youth performers at 1 p.m. Tue: make a drum. Wed: decorate a fruit bowl. Thu: make a harvest basket. Fri: paint a canvas. Workshops are for all ages. The museum is about 5 miles from the National Mall."
+          "family": "Mon Dec 28: storytelling, then youth performers at 1 p.m. Tue: make a drum. Wed: decorate a fruit bowl. Thu: make a harvest basket. Fri: paint a canvas. Workshops are for all ages. The museum is about 5 miles from the National Mall.",
+          "title": "Kwanzaa week at a Smithsonian museum in Washington, DC: free stories and crafts"
         },
         {
           "from_on": "2026-12-29",
@@ -2482,7 +2484,7 @@
           "url": "https://exploreboston.com/events/noon-years-eve-party-at-the-south-boston-branch/"
         },
         {
-          "label": "Hyde Park",
+          "label": "Hyde Park (all read Dec 20)",
           "outside": true,
           "url": "https://exploreboston.com/events/new-years-eve-noon-celebration-at-the-hyde-park-branch/"
         }
