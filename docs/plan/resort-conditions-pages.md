@@ -80,6 +80,9 @@ Feed: `https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.js
   `tools/resort-status.mjs` compares each resort's number with this block at read time (a period that ended in the 12
   hours before) and drops a 0 where NOAA has 1 in. or more, or 6 in. or more where NOAA has under 0.5 (kept in
   `snow_dropped`). Any number above the page's own season total is never parsed.
+- New snow against NOAA (snowcam 1bd7968, 2026-12-20): `fresh_snow` is left out, or "none" from a surer cam, when both `observed_snow` (the
+  latest period that ended before the read) and the forecast have no snow for the last 24 h. A later period can still show 0 in. beside a
+  right "light": compare a read only with the period that ended last before it.
 - Last daylight read (snowcam b647cd0, 2026-12-20): when a published resort has no live field (night, fog all over), it may carry
   `"last_read": {"read_at": "2026-12-19T21:22:32+00:00", "fields": {"snow_cover": {"value": "good", "conf": 0.99, "read_at": "..."},
   "snowmaking": {...}, "fresh_snow": {...}}}`: the last values its cams gave that day, each with its own time (they can differ by
