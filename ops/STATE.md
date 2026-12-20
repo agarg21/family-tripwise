@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-20 transactions=12
-run: {id: 2026-12-20T17:04:10Z, started_at: 2026-12-20T17:04:10Z}
-last_public_release: ce99a690 12-20 Christmas pages: shorter Free line, meal row names a place; before: 53e94c03 DC Kwanzaa week
+today: 2026-12-20 transactions=13
+run: none
+last_public_release: 97ab8774 12-20 NYC zoos and museums open on Christmas Day; before: ce99a690 Christmas pages Free line
 active: none
 
 ## Holds (what, unblock)
@@ -33,6 +33,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 145 in 12-20 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-20 17Z run (Dec 20 ET) trend flag t-b793276f0d (live 97ab8774): the NYC Christmas page has a priced table of 6 zoos and museums open on Christmas Day (from ≈ $38 for 4), the Jewish Museum family concert (≈ $48) as the rain plan, and the meal row names Sinigual. Integrity PASS_WITH_P3 (c2), persona 4.0, design 3.7. NEXT: first run after 18:30 UTC starts resort-status.yml if no read today; then QUEUE G16 P2s; Dec 21 after 06:00 ET: G05 sweep, with the African Art and DAR Kwanzaa events and the Dec 25 ShirLaLa concert for /this-week/.
 - 12-20 16Z run (Dec 20 ET) G16 (live ce99a690): the 8 city Christmas pages' "Free" line names two outings with dates, then links to the free-first table; Chicago and NYC lead with the tree, theMART and Hudson Yards Santa; six "Dec 25 meal" rows name the restaurant; outings closed on Jan 1 are no longer named that day. Integrity PASS_WITH_P3 (c3), persona 4.2 and 4.0, design 3.7. NEXT: normal trend flag t-b793276f0d (NYC open on Christmas Day), then QUEUE G16 P2s; first run Dec 21 after 06:00 ET: G05 sweep, with the African Art and DAR Kwanzaa events for /this-week/.
 - 12-20 15Z run (Dec 20 ET) G16 (live 53e94c03): the DC Christmas page has Kwanzaa week: free drop-in crafts at the African Art Museum on the Mall (Dec 26 to 31), the Anacostia museum (to Jan 1) and the DAR Museum (Dec 26), worked into the day plans. Integrity PASS_WITH_P3, persona 4.0, design 4.0 (c1). NEXT: G16 P2 (cap the "Free" bullet at 2 or 3 names); first run Dec 21 after 06:00 ET: G05 sweep, and add the African Art and DAR Kwanzaa events to /this-week/.
-- 12-20 14Z run (Dec 20 ET) G16 (live 2487c8b7): Chicago and Las Vegas have timed plans for Dec 21 to 23 (from ≈ $126 to $162; ≈ $142 to $162 for 4), so all 8 cities are done; Las Vegas's answer box is one row per date. Integrity PASS_WITH_P3 (c2), persona 4.00 and 3.83, design 3.86 and 4.0. NEXT: Kwanzaa week on the DC Christmas page; then G16 P2s; first run Dec 21 after 06:00 ET: G05 sweep.
