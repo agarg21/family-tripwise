@@ -2,6 +2,7 @@
   "note": "City holiday pages (QUEUE G16 step 4, OWNER D32). One record per event, read on the page named. An event leaves after end_on. Dollar text lives only in cost_*, *_priced and extra fields, which hide once the read is older than 30 days. No year in the URL: refreshed each season. event_markup (opt-in, R1 step 3): Event structured data for an event with organizer-, city- or official-tourism-board-confirmed dates spanning a week or less; it shows only while the event is open and its read is 30 days old or less.",
   "cities": {
     "san-diego": {
+      "answer_dates": true,
       "compact_cards": true,
       "table_wide_names": true,
       "place": "San Diego",
@@ -2136,7 +2137,7 @@
         {
           "id": "holiday-wonderland",
           "label": "Our pick for under 6",
-          "note": "{cost:holiday-wonderland}, to Dec 23: real snow, a train and Santa in one ticket. From Dec 25: {link:jungle-bells|Jungle Bells}, {cost:jungle-bells}",
+          "note": "{cost:holiday-wonderland}, to Dec 23: real snow, a train and Santa in one ticket",
           "until": "2026-12-23"
         },
         {
@@ -2156,7 +2157,7 @@
         {
           "id": "jungle-bells",
           "label": "Open Christmas Day",
-          "note": "at the zoo: Santa noon to 8 p.m., light shows from 5 p.m.; plus the ice rink, LEGOLAND and 5 more",
+          "note": "at the zoo, with Santa and light shows; 7 more places",
           "until": "2026-12-25",
           "days_link": true
         }
@@ -2251,6 +2252,7 @@
       "new_years": {
         "until": "2026-12-31",
         "answer": "a noon countdown in Escondido, an early fireworks countdown at LEGOLAND and 9 p.m. fireworks at SeaWorld",
+        "answer_short": "Noon party ≈ $68, or 9 p.m. fireworks",
         "items": [
           {
             "name": "Noon Year's Eve",
@@ -8899,6 +8901,7 @@
       }
     },
     "washington-dc": {
+      "answer_dates": true,
       "compact_cards": true,
       "place": "Washington, DC",
       "short": "DC",
@@ -9053,7 +9056,7 @@
         {
           "id": "washington-harbour-rink",
           "label": "Open Christmas Day",
-          "note": "≈ $76 for 4 with skates; indoors, crafts and films at the Capital Jewish Museum, ≈ $30; the National Christmas Tree, free",
+          "note": "≈ $76 for 4 with skates; Capital Jewish Museum, indoors, ≈ $30; National Christmas Tree, free",
           "from": "2026-12-15",
           "until": "2026-12-25",
           "days_link": true
@@ -11310,6 +11313,7 @@
       "new_years": {
         "until": "2026-12-31",
         "answer": "a noon balloon drop at The Yards, or 8 p.m. fireworks in Old Town Alexandria, both free per local guides",
+        "answer_short": "Free noon balloon drop, per a local guide",
         "items": [
           {
             "name": "Noon Yards Eve",
@@ -11607,6 +11611,7 @@
       }
     },
     "new-york-city": {
+      "answer_dates": true,
       "place": "New York City",
       "short": "NYC",
       "seo_title": "NYC Christmas With Kids: Free & Paid Fun, Family of 4 Cost",
@@ -11654,7 +11659,7 @@
         {
           "id": "rockefeller-tree",
           "label": "Open on Christmas Day",
-          "note": "lit for 24 hours; 7 more list hours, a show or a service that day",
+          "note": "lit all day; 7 more list hours, a show or a service",
           "from": "2026-12-15",
           "until": "2026-12-25",
           "days_link": true
@@ -15116,6 +15121,7 @@
       "new_years": {
         "until": "2026-12-31",
         "answer": "noon and 2 p.m. countdowns on Staten Island (≈ $40 for 4), or a free 4 p.m. balloon drop in Brooklyn",
+        "answer_short": "Noon party ≈ $40, or a free 4 p.m. balloon drop",
         "items": [
           {
             "id": "si-childrens-noon-year",

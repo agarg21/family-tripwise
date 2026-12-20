@@ -3169,6 +3169,15 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
 .holiday-answer-figure strong { display: block; font-family: var(--font-head); font-size: var(--t-num); font-weight: 800; color: var(--c-teal-900); line-height: 1.2; }
 .holiday-answer-figure small { display: block; font-size: var(--t-sm); color: var(--c-ink-muted); max-width: var(--w-read); margin-top: var(--s-1); text-wrap: pretty; }
 .holiday-page #holiday-answer li { text-wrap: pretty; }
+/* Plans by date: one short row per date in the city answer box (12-20); beside the bullets from 900px. */
+.holiday-dates { margin: var(--s-4) 0; }
+.holiday-dates p { margin: 0 0 var(--s-2); }
+.holiday-dates small { display: block; font-size: var(--t-sm); color: var(--c-ink-muted); }
+.holiday-dates dl { margin: 0; border-bottom: 1px solid var(--c-line); }
+.holiday-dates dl > div { display: grid; grid-template-columns: 7.75rem minmax(0, 1fr); column-gap: var(--s-3); padding: var(--s-2) 0; border-top: 1px solid var(--c-line); }
+.holiday-dates dt { font-size: var(--t-base); font-weight: 700; color: var(--c-ink); }
+.holiday-dates dd { margin: 0; font-weight: 400; text-wrap: pretty; }
+@media (max-width: 360px) { .holiday-dates dl > div { grid-template-columns: 7rem minmax(0, 1fr); column-gap: var(--s-2); } .holiday-dates dt, .holiday-dates dd { font-size: var(--t-sm); } }
 .holiday-table-days thead th:nth-child(2) { text-align: right; }
 .holiday-table-days thead th:last-child { text-align: left; }
 .holiday-table-days thead th:nth-child(n + 3) { width: 24%; }
@@ -3202,6 +3211,10 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
   .holiday-city #holiday-answer ul { max-width: none; columns: 2; column-gap: var(--s-7); }
   .holiday-city #holiday-answer li { break-inside: avoid; }
   .holiday-city #holiday-answer .holiday-note { margin-top: var(--s-4); }
+  .holiday-city #holiday-answer:has(.holiday-dates) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--s-7); row-gap: 0; }
+  .holiday-city #holiday-answer:has(.holiday-dates) > :is(.holiday-answer-figure, .holiday-note) { grid-column: 1 / -1; }
+  .holiday-city .holiday-dates { margin: 0; }
+  .holiday-city #holiday-answer .holiday-dates + ul { columns: auto; }
 }
 
 /* Q21 (owner 2026-11-04): one readable line width for running text everywhere.
