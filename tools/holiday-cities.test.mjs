@@ -142,7 +142,7 @@ test("San Antonio: family ranges follow their published prices and stale reads h
   assert.match(html, /≈ \$32 to \$200/);
   assert.match(html, /No strollers, ice chests or carriers/
   );
-  assert.match(html, /all free outings<\/a>/); // names 2 of 8 (design P2, 12-20)
+  assert.match(html, /<a class="holiday-nowrap" href="#holiday-table-title">all free outings<\/a>/); // names 2 of 8 (design P2, 12-20)
   // Dec 14-15 reads: the zoo costs ≈ $32 only on Christmas Day; dollars hold to Jan 14 and hide after.
   const zoo = (d) => holidayCityPage("san-antonio", data, d).match(/id="zoo-lights"[\s\S]*?<\/article>/)[0];
   assert.match(zoo("2026-12-24"), /≈ \$108 to \$142/);
@@ -1591,6 +1591,7 @@ test("every answer box names at most three free outings, links to the table for 
       assert.ok(names.length >= 1 && names.length <= 3, `${slug} ${day}: ${names.length} named`);
       if (!line.includes("all free outings")) continue;
       capped += 1;
+      assert.equal(names.length, 2, `${slug} ${day}`);
       assert.match(html, /<h2 id="holiday-table-title">/, `${slug} ${day}: the link has a target`);
       // "More" is true: the table lists at least one free outing the line does not name.
       const rows = html.split('id="holiday-table-title"')[1].split("</table>")[0].split("<tr>").filter((x) => /<td class="holiday-cost">Free/.test(x));
@@ -1603,6 +1604,11 @@ test("every answer box names at most three free outings, links to the table for 
   for (const [slug, id] of [["new-york-city", "#grand-central-train-show"], ["washington-dc", "#open-studio"]]) {
     assert.ok(freeLine(slug, "2026-12-31").includes(id), slug);
     assert.ok(!freeLine(slug, "2027-01-01").includes(id), slug);
+  }
+  // Nor any other outing whose own dates say it closes on Jan 1 (integrity P2: DC's Frost Fair took Open Studio's place).
+  for (const [slug, city] of Object.entries(data.cities)) {
+    const line = holidayCityPage(slug, data, "2027-01-01").split('id="holiday-answer"')[1]?.split("</section>")[0].match(/<strong>Free:[\s\S]*?<\/li>/)?.[0] ?? "";
+    for (const ev of city.events.filter((x) => line.includes(`"#${x.id}"`))) assert.doesNotMatch(JSON.stringify(ev.dates), /closed[^.;"]*(?:Jan 1\b|New Year)/i, `${slug}: ${ev.id} is closed Jan 1`);
   }
   assert.match(freeLine("chicago", "2026-12-20"), /Christmas tree<\/a>, to Jan&nbsp;10; .*theMART<\/a>, Thu to Sun to Dec&nbsp;27/);
 });

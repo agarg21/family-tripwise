@@ -632,7 +632,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   // Design P2 (DC 12-20, all cities): the line was a block of links on phones, so it names two outings with their dates and links
   // to the table, which lists free outings first and keeps a folded "with your own skates" line. No count: rules for it differ by city.
   // answer_short: the shortest true date for this line only.
-  const freeWhen = (ev) => e(dated(ev.answer_short ?? ev.answer_when ?? ev.table_when, today)).replace(/\b(Jan|Feb|Mar|Dec) (?=\d)/g, "$1&nbsp;") || nb(short(ev.start_on));
+  const freeWhen = (ev) => e(dated(ev.answer_short ?? ev.answer_when ?? ev.table_when, today)).replace(/\b(Jan|Feb|Mar|Nov|Dec) (?=\d)/g, "$1&nbsp;") || nb(short(ev.start_on));
   const freeParts = [...freeList.map((ev) => `${link(ev)}, ${freeWhen(ev)}`), ...freeEntry.map((ev) => `${link(ev)} entry`)];
   const freeWithParts = foldFreeWith ? freeWith.map((ev) => `${link(ev)} ${e(ev.free_with.replace(/^Free /, ""))}`) : [];
   const freeAll = freeParts.length + freeWithParts.length;
