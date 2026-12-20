@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-20 transactions=4
-run: none
+run: {id: 2026-12-20T09:03Z, started_at: 2026-12-20T09:03Z}
 last_public_release: 1e23a081 12-20 ski pages: last daylight look after dark (SC4); before: 7ae72ce4 LV, San Antonio Jan 1 to 3
 active: none
 
