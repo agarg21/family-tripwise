@@ -1,6 +1,42 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-6aeefdd512",
+      "city": "San Diego",
+      "title": "Children's Health Foundation grants $1M to nonprofits for mental health, hunger",
+      "links": [
+        {
+          "outlet": "10News San Diego (local news)",
+          "url": "https://www.10news.com/news/local-news/childrens-health-foundation-grants-1m-to-nonprofits-for-mental-health-hunger",
+          "published": "2026-12-20T02:55Z"
+        }
+      ],
+      "first_seen": "2026-12-20T03:04Z",
+      "signals": {
+        "fit": [
+          "city:San Diego",
+          "family:children's"
+        ],
+        "novelty": [
+          "announced",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:wednesday",
+          "price:$1"
+        ]
+      },
+      "matched_terms": [
+        "children's",
+        "children",
+        "announced"
+      ],
+      "score": 8,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
