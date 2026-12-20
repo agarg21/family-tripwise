@@ -2,16 +2,16 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-20 transactions=3
-run: {id: 2026-12-20T08:04Z, started_at: 2026-12-20T08:04Z}
-last_public_release: 7ae72ce4 12-20 Las Vegas, San Antonio plans for Jan 1 to 3; before: e83eb072 Orlando, Boston, Chicago
+today: 2026-12-20 transactions=4
+run: none
+last_public_release: 1e23a081 12-20 ski pages: last daylight look after dark (SC4); before: 7ae72ce4 LV, San Antonio Jan 1 to 3
 active: none
 
 ## Holds (what, unblock)
 - D67 study: if its receipts are re-priced before Dec 25 (New Year), run `node tools/holiday-hotel-study-snapshot.mjs` in the same commit (test fails otherwise).
 - Dated holds and re-reads: ops/HOLDS.md. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
 - Each run, at claim (step 3): if https://familytripwise.com/release.json sha is newer than last_public_release (owner-session releases skip STATE), record it in the claim commit.
-- Each run: read the Open list in ops/data-requests.md for lines the pages side must act on (SC1 to SC3 done; SC4 open: last cam look at night).
+- Each run: read the Open list in ops/data-requests.md for lines the pages side must act on (SC1 to SC4 done).
 - Each run, before any ops commit: `node --test tools/ops-state.test.mjs` (QUEUE ≤12 KB; trim finished history, don't append).
 - ROLLOVER: Dec 28 block cleared 12-18 (b2415cbe, rehearsed clean): once the Six Flags offers end Dec 27 the Black Friday page shows the Disneyland resident ticket, marked "on sale since December 1" (`later_offers` in black-friday.json), until Jan 15. From Jan 16 the page has no $ again: needs A5 (`past_season.recap_approved`, persona 3.40 vs 3.5; reviews/responses/2026-12-15) or another priced deal. If Disney ends the ticket sooner, the block returns that day. Jan 4 rehearsal (12-18) red: a first-screen paragraph over 30 words and a URL under 3 inbound links: find both by Jan 2. Mondays: `node tools/rollover-rehearsal.mjs 3 7 14` (commit first; about 1.5 min a day).
 - Muse 12-11..12-18 answered (reviews/responses/; A3/A4/A5/A6/O55 open; O56 left only for Club Med). Unindexed 29 (12-17) = 25 ski, 3 SF Gold-at-Silver, Atlantis; recompute with each snapshot. Size rule: holds-due prints headroom; a file under 10% left is trimmed in that run's ops commit (OWNER exempt until O55). Until O55: no new OWNER lines; owner asks go in that day's response "Asks".
@@ -33,6 +33,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 144 in 12-19 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-20 07Z run (Dec 20 ET) G16 row 9 (live 7ae72ce4): Las Vegas (≈ $92) and San Antonio (≈ $185 to $219) have Jan 1 to 3 day plans; all 8 cities now do. Integrity PASS (c3), persona 4.0 to 4.1, design 4.0 and 3.86. NEXT: first run after 06:00 ET: G05 sweep (Dec 21 posts); then SC4 (cam tile at night, live gap on 81 ski pages); after the Dec 20 resort-status read check its "NOAA check" log line; from Dec 21 `plan_bullet` first, then NYC and Chicago ski open lines (HOLDS).
+- 12-20 08Z run (Dec 20 ET) G19 SC4 (live 1e23a081): after dark the ski pages' cam tile shows the day's last look with its time and "Not live", instead of "No cam read right now" (81 resorts on the 07:20Z feed). Integrity PASS_WITH_P3 (c2), persona 3.75, design 4.1. NEXT: first run after 06:00 ET: G05 sweep (Dec 21 posts).
+- 12-20 07Z run (Dec 20 ET) G16 row 9 (live 7ae72ce4): Las Vegas (≈ $92) and San Antonio (≈ $185 to $219) have Jan 1 to 3 day plans; all 8 cities now do. Integrity PASS (c3), persona 4.0 to 4.1, design 4.0 and 3.86. After the Dec 20 resort-status read check its "NOAA check" log line; from Dec 21 `plan_bullet` first, then NYC and Chicago ski open lines (HOLDS).
 - 12-20 06Z run (Dec 20 ET) G16 row 9 (live e83eb072): Orlando, Boston and Chicago have Jan 1 to 3 day plans (≈ $174 plus tax, $80, $153 to $173) with what's open and closed on New Year's Day. Integrity PASS_WITH_P3 (c2), persona 3.92, design 4.1.
-- 12-20 05Z run (first of Dec 20 ET) G16 row 9 (live 0ff86307): New York, DC and San Diego have Jan 1 to 3 day plans (≈ $178, $40, $332 to $352) with what's closed on New Year's Day; DC's New Year's Eve list now says Metro is free from 8 p.m. Integrity PASS_WITH_P3, persona 4.08, design 4.1.
