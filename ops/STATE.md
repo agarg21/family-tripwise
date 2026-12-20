@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-19 transactions=24
-run: none
+today: 2026-12-20 transactions=0
+run: {id: 2026-12-20T05:04Z, started_at: 2026-12-20T05:04Z}
 last_public_release: b6e5d8fb 12-19 DC ski page: open or not, Christmas-week prices and hours; before: 8aaebf65 theme-park Christmas page
 active: none
 
