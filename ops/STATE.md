@@ -2,16 +2,16 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-19 transactions=19
-run: {id: 2026-12-20T00:04:08Z, started_at: 2026-12-20T00:04:08Z}
-last_public_release: 8928763e 12-19 ski pages: Christmas-week re-read + snow forecast and cam reads back; before: 68d6f2b7 Las Vegas + San Antonio Dec 26 to 30 steps
+today: 2026-12-19 transactions=20
+run: none
+last_public_release: 1edc87bd 12-19 ski pages: wrong resort snow numbers dropped, NOAA last-24-hour snow shown; before: 8928763e Christmas-week re-read
 active: none
 
 ## Holds (what, unblock)
 - D67 study: if its receipts are re-priced before Dec 25 (New Year), run `node tools/holiday-hotel-study-snapshot.mjs` in the same commit (test fails otherwise).
 - Dated holds and re-reads: ops/HOLDS.md. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
 - Each run, at claim (step 3): if https://familytripwise.com/release.json sha is newer than last_public_release (owner-session releases skip STATE), record it in the claim commit.
-- Each run: read the Open list in ops/data-requests.md for lines the pages side must act on (SC1 sat 3 days).
+- Each run: read the Open list in ops/data-requests.md for lines the pages side must act on (SC1 to SC3 done).
 - Each run, before any ops commit: `node --test tools/ops-state.test.mjs` (QUEUE ≤12 KB; trim finished history, don't append).
 - ROLLOVER: Dec 28 block cleared 12-18 (b2415cbe, rehearsed clean): once the Six Flags offers end Dec 27 the Black Friday page shows the Disneyland resident ticket, marked "on sale since December 1" (`later_offers` in black-friday.json), until Jan 15. From Jan 16 the page has no $ again: needs A5 (`past_season.recap_approved`, persona 3.40 vs 3.5; reviews/responses/2026-12-15) or another priced deal. If Disney ends the ticket sooner, the block returns that day. Jan 4 rehearsal (12-18) red: a first-screen paragraph over 30 words and a URL under 3 inbound links: find both by Jan 2. Mondays: `node tools/rollover-rehearsal.mjs 3 7 14` (commit first; about 1.5 min a day).
 - Muse 12-11..12-18 answered (reviews/responses/; A3/A4/A5/A6/O55 open; O56 left only for Club Med). Unindexed 29 (12-17) = 25 ski, 3 SF Gold-at-Silver, Atlantis; recompute with each snapshot. Size rule: holds-due prints headroom; a file under 10% left is trimmed in that run's ops commit (OWNER exempt until O55). Until O55: no new OWNER lines; owner asks go in that day's response "Asks".
@@ -33,6 +33,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 144 in 12-19 snapshot (26 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-19 23Z run (Dec 19 ET) G19 + SC1 (live 8928763e): 85 ski pages re-read for Christmas week. Deer Valley sold out Dec 28 to Jan 1, Windham tubing moved to Dec 26, Killington's to Dec 28, Caberfae opens Dec 26; stale 'not open' lines and ended offers gone; 21 resorts' expired prices back. Live defect fixed: no snow forecast or cam read had shown since Dec 15 (feed address died; SC1 waited 3 days). Integrity PASS_WITH_P3 (c2), persona 3.60, design 4.0 (c3). NEXT: first run Dec 20 after 06:00 ET: G05 sweep (Dec 21 posts), then SC2 (wrong 24 h snow numbers), G16 calendar; from Dec 21 ET `plan_bullet` first.
+- 12-20 00Z run (Dec 19 ET) G19 SC2 + SC3 (live 1edc87bd): Sipapu's false "24 in. past 24 h" and Holiday Valley's stuck 0 are gone; 85 ski pages show NOAA's last-24-hour snow (Stevens Pass about 20 in.) unless the resort gave new snow today; "No lift count today" is now "Check the resort". Integrity PASS_WITH_P3, persona 3.67, design 4.0. Trend flag closed (free groceries, no event). NEXT: first run Dec 20 after 06:00 ET: G05 sweep (Dec 21 posts); after the Dec 20 resort-status read, check its "NOAA check" log line (0 compared = NOAA's morning period arrives too late); then G16 calendar; from Dec 21 ET `plan_bullet` first.
+- 12-19 23Z run (Dec 19 ET) G19 + SC1 (live 8928763e): 85 ski pages re-read for Christmas week. Deer Valley sold out Dec 28 to Jan 1, Windham tubing moved to Dec 26, Killington's to Dec 28, Caberfae opens Dec 26; stale 'not open' lines and ended offers gone; 21 resorts' expired prices back. Live defect fixed: no snow forecast or cam read had shown since Dec 15 (feed address died; SC1 waited 3 days). Integrity PASS_WITH_P3 (c2), persona 3.60, design 4.0 (c3). NEXT: see above.
 - 12-19 22Z run (Dec 19 ET) G16 (live 68d6f2b7): Las Vegas and San Antonio have timed stops for each day, Dec 26 to 30 (all 8 cities done). On all 8 Christmas pages the answer box opens with one line linking each day plan with its ticket total. Integrity PASS_WITH_P3, persona 4.1, design 4.0. NEXT: see above.
-- 12-19 21Z run (Dec 19 ET) G16 (live 6b065428): Boston, Chicago and Orlando Christmas pages have timed stops for each day, Dec 26 to 30, plus how to get around. Boston's wheel is Saturday only, so its total is ≈ $66, then ≈ $50. Integrity PASS_WITH_P3 (c3), persona 3.69, design 3.86 (D34). NEXT: first run Dec 20 after 06:00 ET: G05 sweep, Windham re-read, resort-facts artifact (ran Dec 19 19:11Z); then `steps` for Las Vegas and San Antonio with a priced Dec 26 to 30 bullet in the answer box (persona P2, before Dec 26); from Dec 21 ET `plan_bullet` first.
