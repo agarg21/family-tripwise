@@ -12465,7 +12465,7 @@
         {
           "href": "https://thejewishmuseum.org/program/122526-family-concert-shirlala/",
           "name": "Family concert on Christmas Day",
-          "text": "ShirLaLa plays the Jewish Museum at 11:30 a.m., ages 2 and up. $24 an adult with museum entry, kids free: about $48 for 4. Every person needs a reservation (museum, Dec 20).",
+          "text": "ShirLaLa plays the Jewish Museum at 11:30 a.m., ages 2 and up: about $48 for 4 with museum entry. Everyone needs a reservation (museum, Dec 20).",
           "until": "2026-12-25"
         },
         {
@@ -13020,7 +13020,15 @@
                 },
                 {
                   "at": "Friday",
-                  "text": "swap the tree and the carousel, which closes in bad weather, for the {url:https://thejewishmuseum.org/program/122526-family-concert-shirlala/|Jewish Museum's family concert}, 11:30 a.m., ages 2 and up: ≈ $48 for 4 with museum entry. Reserve all four tickets. Concert full? The museum itself is open 11 a.m. to 4 p.m., same price."
+                  "text": "swap the tree and the carousel, which closes in bad weather, for the {url:https://thejewishmuseum.org/program/122526-family-concert-shirlala/|Jewish Museum's family concert}, 11:30 a.m., ages 2 and up: ≈ $48 for 4 with museum entry. Reserve all four tickets."
+                },
+                {
+                  "at": "Concert full?",
+                  "text": "the museum itself is open 11 a.m. to 4 p.m., same price."
+                },
+                {
+                  "at": "Then",
+                  "text": "the same Sinigual lunch. Museum and lunch together: ≈ $134 for 4. Skip the light show if the weather is bad."
                 }
               ]
             },
@@ -13081,7 +13089,20 @@
             },
             {
               "label": "Wet or very cold?",
-              "text": "swap the tree and the carousel, which closes in bad weather, for the {url:https://thejewishmuseum.org/program/122526-family-concert-shirlala/|Jewish Museum's family concert}, 11:30 a.m., ages 2 and up: ≈ $48 for 4 with museum entry. Reserve all four tickets. Concert full? The museum itself is open 11 a.m. to 4 p.m., same price."
+              "steps": [
+                {
+                  "at": "11:30 a.m.",
+                  "text": "swap the tree and the carousel, which closes in bad weather, for the {url:https://thejewishmuseum.org/program/122526-family-concert-shirlala/|Jewish Museum's family concert}, ages 2 and up: ≈ $48 for 4 with museum entry. Reserve all four tickets."
+                },
+                {
+                  "at": "Concert full?",
+                  "text": "the museum itself is open 11 a.m. to 4 p.m., same price."
+                },
+                {
+                  "at": "Then",
+                  "text": "the same Sinigual lunch. Museum and lunch together: ≈ $134 for 4. Skip the light show if the weather is bad."
+                }
+              ]
             },
             {
               "label": "One big show",
@@ -16294,13 +16315,15 @@
         "until": "2026-12-25",
         "read": "2026-12-20",
         "title": "Zoos and museums open on Christmas Day",
+        "read_label": "Dec 19 and 20",
+        "caption_note": "* Open daily, per its own page; Dec 25 isn't named.",
         "party": "2 adults + 2 kids, ages 3 to 11",
         "items": [
           {
             "name": "Prospect Park Zoo",
             "url": "https://prospectparkzoo.com/plan-your-visit/hours-and-rates",
             "place": "Prospect Park, Brooklyn",
-            "when": "10 a.m. to 4:30 p.m.; animals to 4 p.m.",
+            "when": "10 a.m. to 4:30 p.m.; animals to 4 p.m.*",
             "adult": 10.95,
             "child": 7.95,
             "child_ages": "ages 3 to 12",
@@ -16310,7 +16333,7 @@
             "name": "Queens Zoo",
             "url": "https://queenszoo.com/plan-your-visit/hours-and-rates",
             "place": "Flushing Meadows Corona Park, Queens",
-            "when": "10 a.m. to 4:30 p.m.; animals to 4 p.m.",
+            "when": "10 a.m. to 4:30 p.m.; animals to 4 p.m.*",
             "adult": 10.95,
             "child": 7.95,
             "child_ages": "ages 3 to 12",
@@ -16330,7 +16353,7 @@
             "name": "Central Park Zoo",
             "url": "https://centralparkzoo.com/plan-your-visit/hours-and-rates",
             "place": "Central Park, Manhattan",
-            "when": "10 a.m. to 4:30 p.m.; last entry 3:30 p.m.",
+            "when": "10 a.m. to 4:30 p.m.; last entry 3:30 p.m.*",
             "adult": 22.95,
             "child": 16.95,
             "child_ages": "ages 3 to 12",
@@ -16340,17 +16363,17 @@
             "name": "National Museum of Mathematics",
             "url": "https://momath.org/visit/",
             "place": "Sixth Avenue at 19th Street, Chelsea",
-            "when": "10 a.m. to 5 p.m.",
+            "when": "10 a.m. to 5 p.m.*",
             "adult": 33,
             "child": 22,
             "child_ages": "ages 2 to 17",
-            "note": "Under 2 free"
+            "note": "Advance price. Under 2 free"
           },
           {
             "name": "New York Aquarium",
             "url": "https://nyaquarium.com/plan-your-visit/hours-and-rates",
             "place": "Coney Island, Brooklyn",
-            "when": "10 a.m. to 4:30 p.m.; last entry 3:30 p.m.",
+            "when": "10 a.m. to 4:30 p.m.; last entry 3:30 p.m.*",
             "adult": 29.95,
             "child": 25.95,
             "high": [
@@ -16358,17 +16381,23 @@
               27.95
             ],
             "child_ages": "ages 3 to 12",
-            "note": "Price depends on whether your day is peak"
+            "note": "Dec 25 price not checked"
           }
         ],
         "tips": [
           {
             "label": "Our pick for ages 4 and 8",
-            "text": "the Jewish Museum, ≈ $48 for 4. Its one-hour ShirLaLa family concert is for ages 2 and up, and it's indoors. Reserve tickets for all four of you, kids too; we haven't checked what's left."
+            "url": "https://thejewishmuseum.org/program/122526-family-concert-shirlala/",
+            "link": "family concert",
+            "text": "the Jewish Museum's one-hour family concert, ages 2 and up, ≈ $48 for 4. Reserve for all four; we haven't checked what's left. Full? The museum is open to 4 p.m., same price."
+          },
+          {
+            "label": "Wet day",
+            "text": "the concert first, or the math museum, ≈ $110 for 4. Both are indoors."
           },
           {
             "label": "Lowest price",
-            "text": "Prospect Park Zoo or Queens Zoo, ≈ $38 for 4. Zoo and aquarium tickets aren't refunded for bad weather."
+            "text": "Prospect Park Zoo or Queens Zoo, ≈ $38 for 4. Buy zoo and aquarium tickets online for your day; there are no refunds for bad weather."
           },
           {
             "label": "Skip that day",

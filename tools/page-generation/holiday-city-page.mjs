@@ -85,6 +85,7 @@ export function validateHolidayCity(city) {
   for (const p of city.picks) if (p.bullet && (!p.lines || !Array.isArray(p.bullet) || !p.bullet.length || p.bullet.some((x) => !x.text || !ISO.test(x.until ?? "") || (x.from && !ISO.test(x.from))) || p.bullet.at(-1).until !== p.until)) errors.push(`pick ${p.label}: bullet needs lines and dated text to the plan's last day`);
   if (city.answer_dates && (!city.new_years?.answer_short || !city.christmas_days || !city.christmas_dinner || city.christmas_dinner.tax_rate == null)) errors.push("answer_dates needs new_years.answer_short, christmas_days and a Christmas dinner list priced with tax and tip");
   if (city.christmas_dinner?.row && !dinnerNamed(city, city.christmas_dinner.row.pick)) errors.push("christmas_dinner.row: pick is not a place on the list");
+  if (city.christmas_dinner?.row?.low_note && dinnerNamed(city, city.christmas_dinner.row.pick) === city.christmas_dinner.items[0]) errors.push("christmas_dinner.row: low_note describes the lowest place, so leave it out when that is the pick");
   for (const p of city.picks) if ((p.lines ?? []).some((x) => x.fold) !== Boolean(p.fold_label)) errors.push(`pick ${p.label}: folded lines and fold_label go together`);
   // in_days: the plan sits on top of the Christmas Eve and Christmas Day lists, so it needs them and must leave with them.
   for (const p of city.picks) if (p.in_days && (!p.lines || !city.christmas_days?.by_day || !(p.until <= city.christmas_days.until))) errors.push(`pick ${p.label}: in_days needs lines, christmas_days by_day and an until no later than Christmas Day`);
@@ -501,6 +502,7 @@ export function validateChristmasOpen(city) {
   if (!ISO.test(b.until ?? "") || b.until.slice(5) !== "12-25") errors.push("christmas_open: until must be an ISO Dec 25");
   if (!ISO.test(b.read ?? "") || b.read > (b.until ?? "") || ageDays(b.read, b.until) > MAX_PRICE_AGE_DAYS) errors.push("christmas_open: read must be a date within the price-age limit of Dec 25");
   if (!b.title || !b.items?.length || !b.tips?.length || !b.sources?.length) errors.push("christmas_open: needs title, items, tips and sources");
+  for (const t of b.tips ?? []) if (t.url && !(t.link && t.text.includes(t.link))) errors.push(`christmas_open tip ${t.label}: link must be words in its text`);
   for (const [i, it] of (b.items ?? []).entries()) {
     if (!it.name || !it.place || !it.when || !it.child_ages || !(it.adult > 0) || !(it.child >= 0)) errors.push(`christmas_open ${it.name}: needs name, place, when, child_ages, adult and child prices`);
     if (i && openSum(it) < openSum(b.items[i - 1])) errors.push(`christmas_open ${it.name}: rows run lowest cost first`);
@@ -522,15 +524,15 @@ function christmasOpenSection(city, today) {
         <h2 id="christmas-open">${e(b.title)}, ${weekday(b.until)} ${short(b.until)}</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table holiday-table-city">
-            <caption><span>Lowest cost first. Tickets for 4 (${e(b.party ?? city.party)}) are our estimates from posted prices; tax and fees may be added.</span></caption>
+            <caption><span>Lowest cost first. Tickets for 4 (${e(b.party ?? city.party)}) are our estimates from posted prices; tax and fees may be added.${b.caption_note ? ` ${text(b.caption_note)}` : ""}</span></caption>
             <thead><tr><th scope="col">Where</th><th scope="col">Time</th><th scope="col">Tickets for 4</th></tr></thead>
             <tbody>
 ${b.items.map((it) => `              <tr><th scope="row"><a href="${e(it.url)}">${e(it.name)}</a><small>${e(it.place)}</small><small class="holiday-when-inline"><strong>${text(it.when)}</strong></small></th><td class="holiday-when">${text(it.when)}</td><td class="holiday-cost"><span class="holiday-nowrap">${cost(it)}</span><small>${text(price(it))}</small></td></tr>`).join("\n")}
             </tbody>
           </table>
         </div>
-        <ul class="holiday-picks">${b.tips.map((t) => `<li><strong>${e(t.label)}:</strong> ${text(t.text)}</li>`).join("")}</ul>
-        <p class="holiday-note">Read ${short(b.read)} ${e(b.sources_note)}. Check the day before.</p>
+        <ul class="holiday-picks">${b.tips.map((t) => `<li><strong>${e(t.label)}:</strong> ${t.url ? text(t.text).replace(t.link, `<a href="${e(t.url)}">${t.link}</a>`) : text(t.text)}</li>`).join("")}</ul>
+        <p class="holiday-note">Read ${e(b.read_label ?? short(b.read))} ${e(b.sources_note)}. Check the day before.</p>
         <details class="holiday-news-more"><summary>All ${b.sources.length} sources</summary><p class="holiday-note">${b.sources.map((src) => `<a href="${e(src.url)}">${e(src.label)}</a>`).join(", ")}.</p></details>
       </section>
 `;

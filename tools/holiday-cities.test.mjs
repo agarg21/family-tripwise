@@ -2849,7 +2849,11 @@ test("New York, zoos and museums on Christmas Day (read Dec 20): costs add up fo
   const museum = b.items.find((it) => it.name === "Jewish Museum");
   for (const d of ["2026-12-24", "2026-12-25"]) assert.match(page(d).match(/Wet or very cold\?[\s\S]*?<\/ul>/)[0], new RegExp(`family concert</a>[\\s\\S]*?≈ \\$${four(museum.adult, museum.child)} for 4`), d);
   assert.match(b.tips[0].text, new RegExp(`≈ \\$${four(museum.adult, museum.child)} for 4`));
-  assert.match(b.tips[1].text, new RegExp(`≈ \\$${want[0]} for 4`));
+  assert.match(b.tips[1].text, new RegExp(`≈ \\$${want[4]} for 4`));
+  assert.match(b.tips[2].text, new RegExp(`≈ \\$${want[0]} for 4`));
+  // Wet plan total: museum plus the Sinigual lunch with tax and tip.
+  assert.equal(Math.round(48 + 67 * 1.28875), 134);
+  for (const d of ["2026-12-24", "2026-12-25"]) assert.match(page(d), /Museum and lunch together: <strong[^>]*>≈ \$134 for 4/, d);
   assert.doesNotMatch(page("2026-12-26"), /christmas-open|ShirLaLa/);
   const bad = { ...b, until: "2026-12-26", items: [b.items[3], { ...b.items[0], url: "https://example.com/", high: [1, 1] }] };
   assert.match(validateChristmasOpen({ ...city, christmas_open: bad }).join("\n"), /until must be[\s\S]*lowest cost first[\s\S]*high is the peak[\s\S]*url must be one/);
