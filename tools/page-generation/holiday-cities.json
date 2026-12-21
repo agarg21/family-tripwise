@@ -17128,7 +17128,13 @@
                 },
                 {
                   "at": "4:30 p.m.",
-                  "text": "only if it's dry (rain chance was 100% on Dec 20): {link:zoolights|ZooLights} at Lincoln Park Zoo, on Santa's last night: {cost:zoolights} bought ahead, or ≈ $80 for 4 on the day; any left at the gate are cash only. It's closed Dec 24 and 25."
+                  "text": [
+                    "only if it's dry: {link:zoolights|ZooLights} at Lincoln Park Zoo, on Santa's last night: {cost:zoolights} bought ahead, or ≈ $80 for 4 on the day; any left at the gate are cash only. It's closed Dec 24 and 25.",
+                    {
+                      "text": "The chance of showers is 100% by day and 60% in the evening (forecast read Dec 21).",
+                      "until": "2026-12-23"
+                    }
+                  ]
                 }
               ]
             },
@@ -17136,11 +17142,11 @@
               "label": "Rain on Wednesday",
               "text": [
                 {
-                  "text": "see {link:zoolights|ZooLights} on Monday instead, ≈ $80 for 4 if you buy that day. Rain chance: Monday evening low, Tuesday 30% by day and 90% at night, Wednesday 100% (forecast read Dec 20).",
+                  "text": "see {link:zoolights|ZooLights} on Monday instead, ≈ $80 for 4 if you buy that day. Monday evening looked dry in the Dec 20 forecast; check tonight's before you buy. As of Dec 21, the rain chance is 20% Tuesday by day, then 100% Tuesday night and Wednesday.",
                   "until": "2026-12-21"
                 },
                 {
-                  "text": "the chance is 100%, and 90% tonight (forecast read Dec 20). Keep Wednesday for the indoor flower show. Staying past Christmas? {link:zoolights|ZooLights} reopens Dec 26.",
+                  "text": "the chance is 100% tonight and Wednesday (forecast read Dec 21). Keep Wednesday for the indoor flower show. Staying past Christmas? {link:zoolights|ZooLights} reopens Dec 26.",
                   "from": "2026-12-22",
                   "until": "2026-12-22"
                 }
@@ -17154,7 +17160,7 @@
                   "until": "2026-12-22"
                 },
                 {
-                  "text": "today's 11 a.m. session at {link:mccormick-rink|Millennium Park's rink} is free with them. You still reserve online.",
+                  "text": "if it's dry, today's 11 a.m. session at {link:mccormick-rink|Millennium Park's rink} is free with them. You still reserve online.",
                   "from": "2026-12-23",
                   "until": "2026-12-23"
                 }
@@ -19909,7 +19915,22 @@
         {
           "id": "zoolights",
           "label": "Our pick for under 6",
-          "note": "{cost:zoolights} bought ahead; closed Dec 24 and 25",
+          "note": [
+            {
+              "text": "{cost:zoolights} bought ahead; closed Dec 24 and 25",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "only if it's dry, {cost:zoolights} bought ahead; closed Dec 24 and 25",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "only if it's dry tonight, ≈ $80 for 4 on the day; closed Dec 24 and 25",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            }
+          ],
           "from": "2026-12-17",
           "until": "2026-12-23"
         },
@@ -20406,22 +20427,27 @@
         "under_note": "* Usual Friday times. The Park District lists both conservatories open on Christmas Day but gives no hours for it. One page has Lincoln Park open to 5 p.m.; we use the earlier time."
       },
       "forecast": {
-        "read": "2026-12-20",
-        "until": "2026-12-22",
+        "read": "2026-12-21",
+        "until": "2026-12-23",
         "label": "Rain Dec 23, freezing Dec 24",
         "box": [
           {
-            "text": "see ZooLights Monday, not Wednesday (100% chance of rain): ≈ $80 for 4 if bought that day. Christmas Eve's high is near 29",
+            "text": "see ZooLights tonight, not Wednesday (100% chance of showers): ≈ $80 for 4 bought today. Check tonight's forecast first. Christmas Eve's high is near 28",
             "until": "2026-12-21"
           },
           {
-            "text": "rain tonight (90%) and Wed (100%), so do outdoor plans by day today and stay indoors Wed. Christmas Eve's high is near 29",
+            "text": "rain tonight (100%) and Wed (100%), so do outdoor plans by day today (20%) and stay indoors Wed. Christmas Eve's high is near 28",
             "from": "2026-12-22",
             "until": "2026-12-22"
+          },
+          {
+            "text": "showers today (100% chance), maybe with thunder after 3 p.m., so stay indoors. Christmas Eve's high is near 28",
+            "from": "2026-12-23",
+            "until": "2026-12-23"
           }
         ],
         "link": "See the Dec 24 and 25 cold-weather plan",
-        "plan": "Thursday, mostly cloudy and windy, high near 29: eat lunch at Navy Pier, not the outdoor market. Friday, mostly sunny, high near 35.",
+        "plan": "Thursday, mostly cloudy and breezy, high near 28: eat lunch at Navy Pier, not the outdoor market. Friday, mostly sunny, high near 34.",
         "source_url": "https://forecast.weather.gov/MapClick.php?lat=41.88&lon=-87.63"
       }
     },
@@ -20549,7 +20575,7 @@
           ],
           "more": [
             {
-              "text": "Staying to Dec 25? With our Dec 24 and 25 plan, all five days come to ≈ $227 to $250 for 4 in tickets.",
+              "text": "Staying to Dec 25? With our Dec 24 and 25 plan, all five days come to ≈ $224 to $275 for 4 in tickets with the museum on Thursday, or ≈ $227 to $250 for 4 with skating if it's dry.",
               "until": "2026-12-21"
             }
           ],
@@ -20599,22 +20625,22 @@
             },
             {
               "label": "Free instead of ZooLights",
-              "text": "{link:quincy-rink|outdoor skating in Quincy}, noon to 8 p.m. Skate rental is extra. Rain or warm weather can close it."
+              "text": "{link:quincy-rink|outdoor skating in Quincy}, noon to 8 p.m. Skate rental is extra. Rain or warm weather can close it. Wednesday's high is near 56 (forecast read Dec 21), so check first."
             },
             {
               "label": "Wet or very cold?",
               "text": [
                 {
-                  "text": "Monday's village and Tuesday's puppet show are indoors. ZooLights runs rain or shine. Or try {link:museum-of-illusions|the Museum of Illusions} downtown, ≈ $67 to $109 for 4; guides differ, so check live.",
+                  "text": "Monday's village and Tuesday's puppet show are indoors. ZooLights runs rain or shine, and Wednesday looks mostly cloudy, with rain likely from about 5 a.m. Thursday (forecast read Dec 21). Or try {link:museum-of-illusions|the Museum of Illusions} downtown, ≈ $67 to $109 for 4; guides differ, so check live.",
                   "until": "2026-12-21"
                 },
                 {
-                  "text": "Tuesday's puppet show is indoors. ZooLights runs rain or shine. Or try {link:museum-of-illusions|the Museum of Illusions} downtown, ≈ $67 to $109 for 4; guides differ, so check live.",
+                  "text": "Tuesday's puppet show is indoors. ZooLights runs rain or shine, and Wednesday looks mostly cloudy, with rain likely from about 5 a.m. Thursday (forecast read Dec 21). Or try {link:museum-of-illusions|the Museum of Illusions} downtown, ≈ $67 to $109 for 4; guides differ, so check live.",
                   "from": "2026-12-22",
                   "until": "2026-12-22"
                 },
                 {
-                  "text": "ZooLights runs rain or shine. Or try {link:museum-of-illusions|the Museum of Illusions} downtown, ≈ $67 to $109 for 4; guides differ, so check live.",
+                  "text": "ZooLights runs rain or shine, and today looks mostly cloudy, with rain likely from about 5 a.m. Thursday (forecast read Dec 21). Or try {link:museum-of-illusions|the Museum of Illusions} downtown, ≈ $67 to $109 for 4; guides differ, so check live.",
                   "from": "2026-12-23",
                   "until": "2026-12-23"
                 }
@@ -20678,12 +20704,32 @@
           "in_days": true,
           "two_days": true,
           "ids": [],
-          "why": "no car needed. Both days, ≈ $70 to $84 for 4 in tickets (all for skating; guides differ), or ≈ $170 to $184 for 4 with a burger lunch on Christmas Day. Our estimate for 2 adults and kids 4 and 8; subway fares and other food are extra.",
+          "why": [
+            {
+              "text": "no car needed. Thursday looks wet, so tickets come to ≈ $67 to $109 for 4 with a museum in place of skating (guides differ). If it stays dry, skating makes it ≈ $70 to $84 for 4. A burger lunch on Christmas Day adds ≈ $100 for 4. Our estimate for 2 adults and kids 4 and 8; subway fares and other food are extra.",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "no car needed. Both days, ≈ $70 to $84 for 4 in tickets (all for skating; guides differ), or ≈ $170 to $184 for 4 with a burger lunch on Christmas Day. If it rains Thursday, a museum in place of skating makes tickets ≈ $67 to $109 for 4. Our estimate for 2 adults and kids 4 and 8; subway fares and other food are extra.",
+              "from": "2026-12-24",
+              "until": "2026-12-24"
+            }
+          ],
           "until": "2026-12-24",
           "lines": [
             {
               "label": "Thu, Dec 24",
               "steps": [
+                {
+                  "at": "Rain?",
+                  "text": [
+                    {
+                      "text": "100% chance, with strong gusts, as of Dec 21, so expect to use the rain version.",
+                      "until": "2026-12-23"
+                    },
+                    "If it's wet, follow the \"Rain plan\" below. The outdoor stops here are for a dry day."
+                  ]
+                },
                 {
                   "at": "10 a.m.",
                   "text": "{url:https://bostonpublicmarket.org/events/|Kids Activity Hour} at Boston Public Market, 100 Hanover St.: crafts or stories indoors to 11 a.m., free per The Boston Calendar. Buy lunch there and eat before you skate."
@@ -20740,7 +20786,7 @@
                 },
                 {
                   "at": "Friday",
-                  "text": "skip the Garden. Lunch and the Museum of Illusions are indoors. If the rain has stopped by 4:30 p.m., still see the tree."
+                  "text": "if it's still wet at noon, skip the Garden. Lunch is indoors, and so is the Museum of Illusions if you didn't go on Thursday. If the rain has stopped by 4:30 p.m., still see the tree."
                 }
               ]
             },
@@ -20753,7 +20799,13 @@
                 },
                 {
                   "at": "Either night",
-                  "text": "{link:la-salette|the La Salette lights} in Attleboro, 5 to 9 p.m. Both towns are south of Boston."
+                  "text": [
+                    "{link:la-salette|the La Salette lights} in Attleboro, 5 to 9 p.m. Both towns are south of Boston.",
+                    {
+                      "text": "Thursday night has a 90% chance of rain (forecast read Dec 21) and the lights may close in bad weather, so Friday looks better.",
+                      "until": "2026-12-23"
+                    }
+                  ]
                 }
               ]
             },
@@ -20764,9 +20816,15 @@
           ],
           "bullet": [
             {
-              "row": "skating Dec 24 with rentals",
+              "row": "a museum if it rains (≈ $70 to $84 for skating if dry)",
+              "text": "≈ $67 to $109 for 4 in tickets",
+              "until": "2026-12-23"
+            },
+            {
+              "row": "skating Dec 24 with rentals (≈ $67 to $109 for a museum if it rains)",
               "text": "≈ $70 to $84 for 4 in tickets",
-              "until": "2026-12-24"
+              "until": "2026-12-24",
+              "from": "2026-12-24"
             }
           ]
         },
@@ -20805,7 +20863,7 @@
             },
             {
               "label": "Rain plan",
-              "text": "skip the Garden. Lunch and the Museum of Illusions are indoors. If the rain has stopped by 4:30 p.m., still see the tree."
+              "text": "if it's still wet at noon, skip the Garden. Lunch and the Museum of Illusions are indoors. If the rain has stopped by 4:30 p.m., still see the tree."
             },
             {
               "label": "With a car",
@@ -23138,11 +23196,11 @@
       "table_wide_names": true,
       "sort_outside": true,
       "forecast": {
-        "read": "2026-12-20",
-        "until": "2026-12-22",
-        "label": "Rain on Christmas Eve and Day",
-        "box": "100% chance on Thu, Dec 24, with strong gusts; 70% on Christmas Day",
-        "plan": "Thursday, rain (100% chance), gusts as high as 41 mph: use the rain plan. Friday, rain likely before 4 p.m. (70%), high near 46.",
+        "read": "2026-12-21",
+        "until": "2026-12-23",
+        "label": "Rain on Christmas Eve",
+        "box": "100% chance on Thu, Dec 24, with strong gusts, so swap skating for the Museum of Illusions. Christmas Day: 60%, mainly before 9 a.m., then partly sunny",
+        "plan": "Thursday, rain (100% chance), gusts as high as 41 mph: follow the rain plan. Friday, rain likely (60%), mainly before 9 a.m., then partly sunny, high near 46.",
         "source_url": "https://forecast.weather.gov/MapClick.php?lat=42.355&lon=-71.065"
       }
     },
