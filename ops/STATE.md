@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-21 transactions=1
-run: {id: 2026-12-21T07:04Z, started_at: 2026-12-21T07:04Z}
-last_public_release: 62b35f47 12-21 NYC ski page: which hills are open in Christmas week; before: d25a5bb7 shorter Dec 24 and 25 plans
+today: 2026-12-21 transactions=2
+run: none
+last_public_release: 6cdffa5e 12-21 Christmas forecast re-read (NYC, DC, Orlando); before: 62b35f47 NYC ski hills open in Christmas week
 active: none
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 145 in 12-20 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-21 07Z run (Dec 21 ET) G16 (live 6cdffa5e): NYC, DC, Orlando Christmas forecast re-read from the public weather pages: Orlando Dec 24 90%, DC rain Wed afternoon to Thu, NYC Christmas Day no rain listed; DC's Wednesday card now warns before ZooLights; no old chance shows on Dec 24. Integrity PASS_WITH_P3 (c2), persona 3.81, design 3.86, 3.86, 3.57 (D34). NEXT: Boston + Chicago forecast by Dec 22; after 06:00 ET G05 sweep.
 - 12-21 06Z run (Dec 21 ET) G16 calendar row 12 (live 62b35f47): NYC ski page says which of 7 hills are open this week (Camelback opened Dec 20) and leads with an open, priced one (Big SNOW, $324.96 + tax for 4). Renderer: an expected date that has passed reads 'was expected'; aged reads are named; DC's line gains its date range. Integrity PASS_WITH_P3 (c2), persona 3.67, design 3.7 (D34). NEXT: after 06:00 ET: G05 sweep; Dec 22: `forecast` on 6 cities and Harry Potter forest prices (HOLDS); Chicago ski open lines; two normal trend flags (Orlando Cosmic Concerts, Chicago market).
 - 12-21 05Z run (Dec 21 ET) picks row 1: LEGOLAND New York ended pass page rebuilt (title, headline, current price ≈ $396 for 4 first), not released: see the PICKS hold. No site change. NEXT: Dec 21 after 06:00 ET: G05 sweep (commit the daily refresh); then `forecast` refresh and NYC Harry Potter forest prices by Dec 22 (HOLDS).
-- 12-21 04Z run (Dec 20 ET) G16 (live d25a5bb7): Dec 24 and 25 plans fold lesser options (Chicago, Orlando); Chicago gets an indoor, non-church Christmas Eve stop (WonderFest, ≈ $108 to $128); San Antonio gets the cold front and a Tuesday storm note (KSAT TV) and one confirm list; Orlando gives one storm answer. Integrity PASS_WITH_P3 (c3), persona 3.89, design 3.86, 3.86, 3.71 (D34). NEXT: Dec 21 after 06:00 ET: G05 sweep; Dec 22: refresh `forecast` on 6 cities (HOLDS).

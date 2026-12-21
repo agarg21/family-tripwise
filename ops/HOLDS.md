@@ -2,7 +2,7 @@
 Format: `- <act-from date ET or "owner"> | <what; unblock>`. One line per subject; overwrite.
 Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: change its date. Owner lines belong to an owner session.
 
-- 2026-12-21 | FORECAST: refresh `forecast` (NYC, Boston, DC, Orlando, Chicago; SA from KSAT, NWS copies were stale; leaves after Dec 22), every "read Dec 20"/"on Dec 20" chance in those 5 cities' plans (DC, Orlando and SA 'Storms?', Chicago Wed) by Dec 22, again Dec 23 and 24; how: docs/research/christmas-eve-storm-transit-2026-12-20.md. Drop `forecast` after Dec 25.
+- 2026-12-21 | FORECAST next: Boston + Chicago by Dec 22 (values read Dec 21: docs/research/christmas-eve-forecast-2026-12-21.md; no new fetch needed today). NYC, DC, Orlando live 6cdffa5e, lines leave after Dec 23: re-read Dec 23 (all 5; SA from KSAT, leaves after Dec 22). Read forecast.weather.gov pages, never api.weather.gov (robots.txt disallows). Every step with a chance needs `until`. Drop `forecast` after Dec 25.
 - 2026-11-28 | Colorado/Utah manual re-reads (Vail childcare, Keystone + Heavenly hours, Copper tubing/tickets, Crested Butte basecamp, Snowbird tickets) ride the weekly resort-facts artifact (G19). Alta tickets unread.
 - 2026-12-31 | LV teens (586d1446): after Dec 31 drop "Until Dec 31, 2026" Neon $75 and "Before January 1" $198; Bellagio holiday display ends Jan 2; X-Scream closure re-read.
 - 2026-12-26 | G19 West: Stevens Pass Nordic Center dates TBD; Alyeska unread. Telluride: its page still says "target Dec 11" (no opening confirmed); re-read with the Dec 26 artifact.
@@ -17,7 +17,6 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-20 | Boston: rink $ come from guides ($10 or $12; bostonfrogpond.com client error Dec 18, no retry). Museum of Illusions $ = two undated guides ($67 to $109 for 4): replace with its ticket page if readable.
 - 2026-12-15 | SA: where-to-stay sources note still quotes "as low as" $8 (Dec 8): fix with that page's G13 upgrade. Hemisfair card no $ (ends Dec 31). SeaWorld SA: /tickets/ not readable (no retry); no public daily $. SA kids/teens/itin. keep dated Nov 1 'from $53.99'; next SA price try only via a new official page.
 - 2026-12-30 | Brookfield Holiday Magic ($ hides Dec 30): re-read only if the event page changes.
-- 2026-12-20 | Epic passes: none posted (11-28), check again.
 - 2026-12-21 | Grand Geneva planned Dec 18: re-read grandgeneva.com/ski-snow-sports. Mountain Creek: 'Coming Soon' Dec 18; re-read from Dec 25, mountaincreek.com only.
 - 2027-01-14 | NYC teens (ed262801, read Dec 15-16): Broadway average ($142.66, week ending Dec 13) and the 2026 MoMA/Moving Image holiday hours age out; re-read both plus Yankees tour dates.
 - 2026-12-05 | Holiday Valley: opening page still tentative Dec 4 (Dec 11); re-read from Dec 17 if code shows 0 lifts. Deer Valley ticket $ JS-only.
