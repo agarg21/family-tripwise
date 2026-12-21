@@ -1215,3 +1215,56 @@ test("SC4 page script: an open page goes from a live read to the night's last lo
   assert.doesNotMatch(offline.card.outerHTML, /Last daylight look/);
   assert.match(offline.card.outerHTML, /No cam read right now/);
 });
+
+test("SC6 ski-day outlook: rain and coldest day lead, past days and old forecasts drop, malformed days never show", async () => {
+  const vm = await import("node:vm");
+  const { skiDays, skiDaysHtml, forecastHtml } = await import("./page-generation/resort-conditions-page.mjs");
+  const day = (date, over = {}) => ({ date, temp_high_f: 35, temp_low_f: 31, wind_chill_low_f: 18, wind_max_mph: 9, precip_chance_pct: 5, ...over });
+  const fc = (over = {}) => ({ snow_next24_in: 0, snow_next72_in: 0, precip_chance_next24_pct: 6, fetched_at: "2026-12-21T13:26:00Z", source_url: "https://forecast.weather.gov/MapClick.php?lat=42.2&lon=-74.2", elev_ft: 2159, days_basis: "long note",
+    days: [day("2026-12-21"), day("2026-12-22", { temp_high_f: -11, temp_low_f: -13, wind_chill_low_f: -39, precip_chance_pct: 71, precip: ["snow"], gust_max_mph: 43 }),
+      day("2026-12-23", { precip_chance_pct: 49, precip: ["rain"], gust_max_mph: 21 }), day("2026-12-24", { temp_high_f: 56, temp_low_f: 54, wind_chill_low_f: 54, precip_chance_pct: 100, precip: ["rain"] })], ...over });
+  const r = { name: "Okemo" }, at = new Date("2026-12-21T14:00:00Z");
+  const txt = (h) => visible(h.replace(/<\/(td|th|li)>/g, " $&")).replace(/[\s\u00a0]+/g, " ");
+  const t = txt(skiDaysHtml(fc(), r, at));
+  assert.match(t, /Rain likely: Thu, Dec 24 \(100%\)\./, "a 49% chance is not called likely");
+  assert.match(t, /Coldest: Tue, Dec 22, when wind can make it feel like \u221239\u00b0F\./);
+  assert.match(t, /Forecast for 9am to 4pm at about 2,159 ft/);
+  assert.match(t, /Today Dec 21 31\u00b0 to 35\u00b0 18\u00b0 Unlikely \(5%\)/);
+  assert.match(t, /Tue Dec 22 \u221213\u00b0 to \u221211\u00b0 \u221239\u00b0 Snow 71% ?gusts 43 mph/);
+  assert.doesNotMatch(t, /gusts 21/);
+  assert.match(t, /read 8:26am ET Dec 21/);
+  assert.doesNotMatch(t, /frostbite|safe|dangerous/i);
+  assert.match(txt(skiDaysHtml(fc({ days: fc().days.slice(0, 3) }), r, at)), /A chance of rain: Wed, Dec 23 \(49%\)\./);
+  assert.match(txt(skiDaysHtml(fc({ days: fc().days.slice(0, 2) }), r, at)), /No rain in the forecast for ski hours through Tue, Dec 22\./);
+  // The visitor's clock: today goes at 4 pm at the resort, a past day always, everything 12 hours after the fetch.
+  const evening = fc({ fetched_at: "2026-12-21T18:00:00Z" });
+  assert.equal(skiDays(evening, r, new Date("2026-12-21T20:59:00Z"))[0].date, "2026-12-21");
+  assert.equal(skiDays(evening, r, new Date("2026-12-21T21:00:00Z"))[0].date, "2026-12-22");
+  assert.equal(skiDays(evening, { ...r, tz: "America/Los_Angeles" }, new Date("2026-12-21T21:00:00Z"))[0].date, "2026-12-21");
+  assert.equal(skiDaysHtml(fc(), r, new Date("2026-12-22T01:30:00Z")), "");
+  assert.equal(skiDaysHtml(fc({ source_url: "https://example.com/" }), r, at), "");
+  assert.equal(skiDaysHtml(fc({ days: undefined }), r, at), "");
+  assert.deepEqual(skiDays(fc({ days: [day("2026-12-22", { wind_chill_low_f: 40 }), day("2026-12-23", { temp_high_f: "35" }), day("bad"), null] }), r, at), []);
+  // The answer tile points to it, and only when there is something to point to.
+  assert.match(txt(forecastHtml(fc(), r, at)), /Rain likely Thu, Dec 24\. Cold and rain by day ?\./);
+  assert.match(forecastHtml(fc(), r, at), /href="#ski-days"/);
+  assert.doesNotMatch(forecastHtml(fc({ days: [] }), r, at), /#ski-days/);
+  // The built page holds the fields only; the script draws the section and does not rewrite it while nothing changed.
+  const f = feed({ publish: false, forecast: fc() });
+  const html = resortPage("okemo", resortData(), "2026-12-21", f, at);
+  assert.match(html, /<div id="ski-days"><\/div>/);
+  assert.doesNotMatch(html, /days_basis|wind_max_mph/);
+  const config = html.match(/data-cam-read="([^"]+)"/)[1].replaceAll("&quot;", '"').replaceAll("&#39;", "'").replaceAll("&lt;", "<").replaceAll("&gt;", ">").replaceAll("&amp;", "&");
+  let writes = 0, body = "", tick = null;
+  const box = { set innerHTML(v) { writes += 1; body = v; } };
+  let clock = at.getTime();
+  vm.runInNewContext(clientScript(), { document: { querySelector: () => ({ dataset: { camRead: config } }), getElementById: (id) => (id === "ski-days" ? box : { outerHTML: "", innerHTML: "" }) },
+    fetch: () => Promise.reject(new Error("offline")), setInterval: (fn, ms) => { if (ms === 60000) tick = fn; }, setTimeout: () => 0, clearTimeout: () => {}, AbortController,
+    Date: class extends Date { constructor(...a) { super(...(a.length ? a : [clock])); } static now() { return clock; } }, JSON, Set, Map, Number, String, Object, Math, Array });
+  assert.equal(body, drawnRead("okemo", resortData(), "2026-12-21", f, at).days);
+  tick();
+  assert.equal(writes, 1);
+  clock += 13 * 3600e3;
+  tick();
+  assert.equal(body, "", "12 hours after the fetch the open page drops it");
+});

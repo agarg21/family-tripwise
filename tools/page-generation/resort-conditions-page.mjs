@@ -243,11 +243,69 @@ export function forecastHtml(f, r, now = new Date()) {
   const day = ` ${short(localDay(f.fetched_at, r))}`;
   // Answer tile (owner 11-30): a short answer, then the forecast sentence and its source; the "forecast, not snow
   // on the ground" caveat sits in the card's "How we read this" list.
+  const days = skiDays(f, r, now), rain = rainDays(days);
   const big = n72 < 0.05 ? "None in the next 3 days" : n24 < 0.05 ? `${amt(n72).replace(/^./, (c) => c.toUpperCase())} in 3 days` : `${amt(n24).replace(/^./, (c) => c.toUpperCase())} in 24 hours`;
   return `<div class="ski-tile"><p class="cam-read-label">New snow coming?</p>
           <p class="ski-tile-big">${e(big)}</p>
-          <p class="ski-tile-meta">${e(what)}. <a href="${e(f.source_url)}">NWS</a> ${e(localTime(f.fetched_at, r))} ${zoneLabel(r)}${e(day)}.</p></div>
+          <p class="ski-tile-meta">${e(what)}. <a href="${e(f.source_url)}">NWS</a> ${e(localTime(f.fetched_at, r))} ${zoneLabel(r)}${e(day)}.${days.length > 1 ? ` ${rain.likely ? `<strong>Rain likely ${e(rain.days[0].name)}.</strong> ` : ""}<a href="#ski-days">Cold and rain by\u00a0day</a>.` : ""}</p></div>
         `;
+}
+
+// Ski-day outlook (snowcam SC6, contract "Ski-day outlook"): the `days` of the same NWS forecast block, 9 am to 4 pm at the
+// resort. Same 12-hour rule and drawn only by the page script. A day drops once its ski hours are over at the resort by
+// the visitor's clock. A malformed day is left out; no safety advice is drawn from a temperature or wind chill.
+export function skiDays(f, r, now = new Date()) {
+  if (!f || !Array.isArray(f.days) || !/^https:\/\/forecast\.weather\.gov\//.test(String(f.source_url ?? ""))) return [];
+  const mins = (now.getTime() - Date.parse(f.fetched_at ?? "")) / 60000;
+  if (!(mins >= -5 && mins <= FORECAST_HIDE_MIN)) return [];
+  const today = localDay(now.toISOString(), r);
+  const hour = Number(now.toLocaleTimeString("en-GB", { timeZone: r.tz ?? "America/New_York", hour: "2-digit", hour12: false }).slice(0, 2)) % 24;
+  const temp = (x) => typeof x === "number" && x >= -100 && x <= 130;
+  const kinds = ["rain", "snow", "sleet", "freezing rain"];
+  return f.days.filter((d) => d && /^\d{4}-\d{2}-\d{2}$/.test(d.date ?? "") && (d.date > today || (d.date === today && hour < 16))
+    && temp(d.temp_high_f) && temp(d.temp_low_f) && temp(d.wind_chill_low_f) && d.temp_low_f <= d.temp_high_f && d.wind_chill_low_f <= d.temp_low_f)
+    .slice(0, 7).map((d) => {
+      const precip = Array.isArray(d.precip) ? kinds.filter((k) => d.precip.includes(k)) : [];
+      const pc = typeof d.precip_chance_pct === "number" && d.precip_chance_pct >= 0 && d.precip_chance_pct <= 100 ? Math.round(d.precip_chance_pct) : null;
+      const name = `${new Date(`${d.date}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "short", timeZone: "UTC" })}, ${short(d.date).replace(" ", "\u00a0")}`;
+      return { date: d.date, name, today: d.date === today, high: Math.round(d.temp_high_f), low: Math.round(d.temp_low_f), feels: Math.round(d.wind_chill_low_f), precip, pc,
+        wet: precip.includes("rain") || precip.includes("freezing rain"), gust: typeof d.gust_max_mph === "number" && d.gust_max_mph >= 30 && d.gust_max_mph < 200 ? Math.round(d.gust_max_mph) : null };
+    });
+}
+/** Rain in ski hours in one phrase: "Rain likely" only from a 60% chance (the NWS's own word for 60 to 70%). */
+function rainDays(days) {
+  const wet = days.filter((d) => d.wet && d.pc !== null);
+  const likely = wet.filter((d) => d.pc >= 60);
+  return { likely: likely.length > 0, days: likely.length ? likely : wet };
+}
+export function skiDaysHtml(f, r, now = new Date()) {
+  const days = skiDays(f, r, now);
+  if (days.length < 2) return "";
+  const deg = (n) => `${n < 0 ? "\u2212" : ""}${Math.abs(n)}\u00b0`;
+  const list = (a) => (a.length < 2 ? a.join("") : `${a.slice(0, -1).join("; ")} and ${a[a.length - 1]}`);
+  const rain = rainDays(days);
+  const cold = days.reduce((a, b) => (b.feels < a.feels ? b : a));
+  const feet = typeof f.elev_ft === "number" && f.elev_ft > 0 && f.elev_ft < 15000 ? ` at about ${Math.round(f.elev_ft).toLocaleString("en-US")} ft` : "";
+  const rows = days.map((d) => {
+    const what = d.precip.length ? `${d.precip.join(" or ").replace(/^./, (c) => c.toUpperCase())}${d.pc === null ? "" : ` ${d.pc}%`}` : d.pc === null ? "Not given" : `Unlikely (${d.pc}%)`;
+    const temps = d.low === d.high ? deg(d.high) : `${deg(d.low)} to ${deg(d.high)}`;
+    return `<tr><th scope="row">${d.today ? "Today" : e(d.name.split(",")[0])} <small>${e(d.name.split(", ")[1])}</small></th><td>${temps}</td><td${d.feels < 0 ? ` class="ski-day-cold"` : ""}>${deg(d.feels)}</td><td${d.wet && d.pc >= 60 ? ` class="ski-day-rain"` : ""}>${e(what)}${d.gust ? `<br><small>gusts\u00a0${d.gust}\u00a0mph</small>` : ""}</td></tr>`;
+  }).join("");
+  return `<section class="container page-section ski-days" aria-labelledby="ski-days-title">
+        <h2 id="ski-days-title">How cold, and will it rain?</h2>
+        <ul>
+          <li><strong>${rain.days.length ? `${rain.likely ? "Rain likely" : "A chance of rain"}:</strong> ${e(list(rain.days.map((d) => `${d.name} (${d.pc}%)`)))}.` : `No rain</strong> in the forecast for ski hours through ${e(days[days.length - 1].name)}.`}</li>
+          <li><strong>Coldest:</strong> ${e(cold.name)}, when wind can make it feel like ${deg(cold.feels)}F.</li>
+        </ul>
+        <div class="holiday-table-wrap">
+          <table class="holiday-table ski-days-table">
+            <caption>Forecast for 9am to 4pm${feet}, in \u00b0F. Higher up is usually colder and windier.</caption>
+            <thead><tr><th scope="col">Day</th><th scope="col">Temp</th><th scope="col">Feels like, lowest</th><th scope="col">Rain or snow</th></tr></thead>
+            <tbody>${rows}</tbody>
+          </table>
+        </div>
+        <p class="holiday-source"><a href="${e(f.source_url)}">National Weather Service</a> forecast, read ${e(localTime(f.fetched_at, r))} ${zoneLabel(r)} ${e(short(localDay(f.fetched_at, r)).replace(" ", "\u00a0"))}. Percent is the chance of any rain or snow; gusts show from 30 mph.</p>
+      </section>`;
 }
 
 // Snow that fell in the last 24 hours, from the feed's `observed_snow` block (NOAA's National Gridded Snowfall Analysis;
@@ -806,6 +864,7 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
         </div>
       </section>
       ${readCard(r, shown, today)}
+      <div id="ski-days"></div>
 ${history}      <section class="container page-section" aria-labelledby="cost-title">
         <h2 id="cost-title">Lift ticket prices</h2>
         ${alert ? `<p><strong>${e(alert.big)}:</strong> ${e(alert.text)} <small><a href="${e(alert.url)}">${e(r.name)} lift tickets</a>, read&nbsp;${e(short(alert.observed_on))}</small></p>${alert.note ? `
@@ -849,7 +908,7 @@ ${(r.backup ?? []).length ? `      <section class="container page-section" aria-
         <div id="cam-table">${camTable(r, shown)}</div>
       </section>
       <section class="container trust-panel" aria-label="How we read the cams">
-        <p><strong>How we check:</strong> a program looks at ${poss(r.name)} public webcam pictures and notes only what a picture can show: fresh snow, snow cover, snowmaking, moving lifts, how busy the base looks, visibility and the snow stake. Each read shows its time; after 90 minutes it is marked older, after 6 hours it is hidden. When the cams are dark or unclear, we show the day's last clear look, marked not live, for up to 20 hours. We never say whether terrain is safe, icy, groomed or open; ${poss(r.name)} own report decides that. A snow forecast, when shown, is the National Weather Service's for the resort's map point, hidden once it is 12 hours old. Snow already fallen, when shown as a NOAA estimate, comes from its National Gridded Snowfall Analysis. Kids, ticket and travel facts are copied from ${poss(r.name)} own pages, each linked with the day we read it.</p>
+        <p><strong>How we check:</strong> a program looks at ${poss(r.name)} public webcam pictures and notes only what a picture can show: fresh snow, snow cover, snowmaking, moving lifts, how busy the base looks, visibility and the snow stake. Each read shows its time; after 90 minutes it is marked older, after 6 hours it is hidden. When the cams are dark or unclear, we show the day's last clear look, marked not live, for up to 20 hours. We never say whether terrain is safe, icy, groomed or open; ${poss(r.name)} own report decides that. A forecast, when shown, is the National Weather Service's for the resort's map point, hidden once it is 12 hours old. Snow already fallen, when shown as a NOAA estimate, comes from its National Gridded Snowfall Analysis. Kids, ticket and travel facts are copied from ${poss(r.name)} own pages, each linked with the day we read it.</p>
         <p class="holiday-source">${usedKeys.length ? `Sources: ${usedSources}${readObs(usedKeys) === `read ${obs}` ? ` (read ${obs})` : `. Read ${obs} unless dated`}. ` : "Each fact above links the resort page it came from. "}We haven't skied ${e(r.name)}.</p>
       </section>
     </main>`;
@@ -882,10 +941,14 @@ ${body}
 // What the page script needs to redraw the card and cam table (no prices, no typed condition text).
 // `entry` is the deploy-time feed read, only when it was publishable then.
 const ENTRY_KEYS = ["publish", "status", "line", "read_at", "cams_used", "cams_total", "fields", "stake_inches", "stake_conf", "cams", "last_read"];
+// The forecast fields the script draws; the feed's repeated notes stay out of the page (99 pages).
+const DAY_KEYS = ["date", "temp_high_f", "temp_low_f", "wind_chill_low_f", "gust_max_mph", "precip_chance_pct", "precip"];
+const pick = (o, keys) => Object.fromEntries(keys.filter((k) => o[k] !== undefined).map((k) => [k, o[k]]));
+const slimForecast = (f) => ({ ...pick(f, ["snow_next24_in", "snow_next72_in", "precip_chance_next24_pct", "fetched_at", "source_url", "elev_ft"]), ...(Array.isArray(f.days) ? { days: f.days.map((d) => pick(d ?? {}, DAY_KEYS)) } : {}) });
 function clientConfig(slug, r, entry, read, now = new Date()) {
   const keep = ["kid_tile", "name", "observed_on", "cam_page", "status_page", "status_note", "status_read", "status_lifts_open", "status_not_open", "status_chip", "opening", "cams_note", "tz", "tz_label", "status_label", "history_below", "live", "lifts_total", "trails_total", "lift_hours", "season_open"];
   return { ...Object.fromEntries(keep.filter((k) => r[k] !== undefined).map((k) => [k, r[k]])), feed_key: r.feed_key ?? slug,
-    ...(entry?.forecast && forecastHtml(entry.forecast, r, now) ? { forecast: entry.forecast } : {}),
+    ...(entry?.forecast && forecastHtml(entry.forecast, r, now) ? { forecast: slimForecast(entry.forecast) } : {}),
     ...(entry?.observed_snow && observedLine(entry.observed_snow, r, now) ? { observed: entry.observed_snow } : {}),
     ...(read.state === "none" && read.had ? { had: true } : {}),
     ...(read.state !== "none" || read.last ? { entry: Object.fromEntries(ENTRY_KEYS.filter((k) => entry[k] !== undefined).map((k) => [k, entry[k]])) } : {}),
@@ -900,7 +963,7 @@ export function drawnRead(slug, data, today, feed, now = new Date(), status = st
   if (so) r.season_open = so;
   const entry = feedEntry(slug, r, feed);
   const read = camRead(entry, now);
-  return { card: readCard(r, read, today, forecastHtml(entry?.forecast, r, now), observedLine(entry?.observed_snow, r, now)), table: camTable(r, read) };
+  return { card: readCard(r, read, today, forecastHtml(entry?.forecast, r, now), observedLine(entry?.observed_snow, r, now)), table: camTable(r, read), days: skiDaysHtml(entry?.forecast, r, now) };
 }
 
 /** Page script: re-checks the read written in at deploy time against the visitor's clock with the same D47
@@ -922,6 +985,9 @@ ${Object.entries(consts).map(([k, v]) => `  const ${k} = ${JSON.stringify(v)};`)
 ${Object.entries(fns).map(([k, v]) => `  const ${k} = ${v};`).join("\n")}
   ${lastLook}
   ${camRead}
+  ${skiDays}
+  ${rainDays}
+  ${skiDaysHtml}
   ${forecastHtml}
   ${observedLine}
   ${liveStatus}
@@ -936,6 +1002,7 @@ ${Object.entries(fns).map(([k, v]) => `  const ${k} = ${v};`).join("\n")}
   let entry = r.entry ?? null;
   let forecast = r.forecast ?? null;
   let observed = r.observed ?? null;
+  let drawnDays = "";
   const draw = () => {
     if (!entry && !forecast) return;
     const now = new Date();
@@ -945,6 +1012,10 @@ ${Object.entries(fns).map(([k, v]) => `  const ${k} = ${v};`).join("\n")}
     const table = document.getElementById("cam-table");
     if (card) card.outerHTML = readCard(r, read, etDay(now.toISOString()), forecastHtml(forecast, r, now), observedLine(observed, r, now));
     if (table) table.innerHTML = camTable(r, read);
+    // Written only when it changes, so a reader's place in the table holds through the minute-by-minute redraw.
+    const days = skiDaysHtml(forecast, r, now);
+    const box = days === drawnDays ? null : document.getElementById("ski-days");
+    if (box) { box.innerHTML = days; drawnDays = days; }
   };
   draw();
   if (typeof fetch !== "function" || !r.feed_key) return;
