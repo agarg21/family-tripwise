@@ -1447,16 +1447,17 @@
               "until": "2026-12-13"
             },
             {
-              "text": "Santa's Factory: Dec 18 to 23, noon to 8 p.m.",
+              "text": "Santa's Factory: noon to 8 p.m. through Dec 23 and on Christmas Day; Christmas Eve, noon to 4 p.m.",
               "until": "2026-12-23"
             },
             {
               "text": "Santa's Factory: Christmas Eve noon to 4 p.m. (no Jungle Bells that night); Christmas Day noon to 8 p.m.",
+              "from": "2026-12-24",
               "until": "2026-12-25"
             },
             "We didn't confirm which Value Days fall in these dates.",
             {
-              "text": "The zoo's own page posts 9 a.m. to 8 p.m. through Dec 23 and no hours after that. For Dec 25 to Jan 3, KPBS, the local public radio station, lists 9 a.m. to 8 p.m.",
+              "text": "Zoo hours: 9 a.m. to 8 p.m. through Dec 23, per the zoo, which posts none after that. KPBS, the local public radio station, lists the same hours for Dec 25 to Jan 3.",
               "until": "2026-12-23"
             },
             {
@@ -1466,6 +1467,7 @@
             },
             {
               "text": "The zoo's own site showed no hours for Christmas Eve or Christmas Day.",
+              "from": "2026-12-24",
               "until": "2026-12-25"
             }
           ],
