@@ -77,6 +77,8 @@ Feed: `https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.js
   measurement. `elev_ft` is the height the numbers are for: say it, since the summit is usually colder and windier. A `date` before
   today at the resort must drop by the visitor's clock. Example: "Thu, Dec 24: 54 to 56°F, rain (100%), gusts to 38 mph, at
   2,159 ft". Do not turn a wind chill into safety advice without an official source.
+  Wired 2026-12-21 (SC6): `skiDaysHtml()` in resort-conditions-page.mjs, script only, under the answer tiles. "Rain likely" is for rain-only
+  days from a 60% chance (the percent covers any precipitation); other wet days are "possible"; "No rain" needs every day's chance.
 - Observed snow (snowcam 0b87ad5, 2026-12-19): each resort in the lower 48 may carry
   `"observed_snow": {"snow_24h_in": 6.3, "period_end": "2026-12-19T12:00:00+00:00", "fetched_at": "...",
   "source": "NOAA National Gridded Snowfall Analysis", "source_url": "https://www.nohrsc.noaa.gov/snowfall/", "basis": "..."}`:

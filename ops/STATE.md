@@ -2,16 +2,16 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-21 transactions=8
-run: {id: 2026-12-21T14:04:09Z, started_at: 2026-12-21T14:04:09Z}
-last_public_release: ac589198 12-21 Epic Universe pass public sale on /this-week/ and the Orlando kids guide; before: de4d7c39
+today: 2026-12-21 transactions=9
+run: none
+last_public_release: 54968871 12-21 ski pages: 7-day ski-hours outlook (cold, rain, wind); before: ac589198
 active: none
 
 ## Holds (what, unblock)
 - D67 study: if its receipts are re-priced before Dec 25 (New Year), run `node tools/holiday-hotel-study-snapshot.mjs` in the same commit (test fails otherwise).
 - Dated holds and re-reads: ops/HOLDS.md. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
 - Each run, at claim (step 3): if https://familytripwise.com/release.json sha is newer than last_public_release (owner-session releases skip STATE), record it in the claim commit.
-- Each run: read the Open list in ops/data-requests.md for lines the pages side must act on (SC1 to SC4 done).
+- Each run: read the Open list in ops/data-requests.md for lines the pages side must act on (SC1 to SC6 done).
 - Each run, before any ops commit: `node --test tools/ops-state.test.mjs` (QUEUE ≤12 KB; trim finished history, don't append).
 - ROLLOVER: Dec 28 block cleared 12-18 (b2415cbe, rehearsed clean): once the Six Flags offers end Dec 27 the Black Friday page shows the Disneyland resident ticket, marked "on sale since December 1" (`later_offers` in black-friday.json), until Jan 15. From Jan 16 the page has no $ again: needs A5 (`past_season.recap_approved`, persona 3.40 vs 3.5; reviews/responses/2026-12-15) or another priced deal. If Disney ends the ticket sooner, the block returns that day. Dec 24, 28 and Jan 4 rehearsed clean 12-21. Jan 15 red: HOLDS Jan 4 G18 line. Mondays: `node tools/rollover-rehearsal.mjs 3 7 14` (commit first; about 1.5 min a day).
 - Muse 12-11..12-18 answered (reviews/responses/; A3/A4/A5/A6/O55 open; O56 left only for Club Med). Unindexed 29 (12-17) = 25 ski, 3 SF Gold-at-Silver, Atlantis; recompute with each snapshot. Size rule: holds-due prints headroom; a file under 10% left is trimmed in that run's ops commit (OWNER exempt until O55). Until O55: no new OWNER lines; owner asks go in that day's response "Asks".
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 145 in 12-20 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-21 13Z run (Dec 21 ET) G16 + news (live ac589198): Epic Universe passes went on sale to everyone today; /this-week/ and the Orlando kids guide say so, with when a pass beats tickets (Florida residents apart). Universal's cheapest day is ≈ $500 for 4, and Christmas 3-day costs show beside $1,188. Integrity PASS_WITH_P3 (c2), persona 3.67 and 3.92, design 4.1 and 4.0. NEXT: SC6 (ops/data-requests.md: wind chill and rain per ski day; rain at 36 resorts Dec 24, so before Dec 23), then G16; Dec 22 after 06:00 ET G05 sweep: Epic pass post is ready but its persona review is not done (Facebook full Dec 22).
+- 12-21 14Z run (Dec 21 ET) G19 SC6 (live 54968871): 85 ski pages show the next 7 ski days (9am to 4pm): temperature, feels-like, rain or snow, gusts; the snow tile names a likely rain day and a day that can feel below 0°F. Integrity PASS_WITH_P3 (c2), persona 3.92, design 4.1. NEXT: G16; before Dec 23, a Christmas-week line on the /ski/ hub (QUEUE G19); Dec 22 after 06:00 ET G05 sweep: Epic pass post is ready but its persona review is not done (Facebook full Dec 22).
+- 12-21 13Z run (Dec 21 ET) G16 + news (live ac589198): Epic Universe passes went on sale to everyone today; /this-week/ and the Orlando kids guide say so, with when a pass beats tickets (Florida residents apart). Universal's cheapest day is ≈ $500 for 4, and Christmas 3-day costs show beside $1,188. Integrity PASS_WITH_P3 (c2), persona 3.67 and 3.92, design 4.1 and 4.0.
 - 12-21 12Z run (Dec 21 ET) G16 step 3 (live de4d7c39): Universal in Christmas week is ≈ $680 to $720 for 4 at the older parks, up to ≈ $920 at Epic, ≈ $1,808 to $1,912 for 3 days (we showed from ≈ $500 and $1,188); priciest-date ceilings for SeaWorld Orlando, Tampa, Knott's; Great Adventure 4-pack includes parking. Integrity PASS_WITH_P3, persona 3.92 both, design 4.1 and 4.0. Monday audit and rehearsal done. NEXT: G16; Dec 22 after 06:00 ET G05 sweep and the Dec 22 HOLDS re-reads.
-- 12-21 11Z run (Dec 21 ET) G05 (live 95fd26a1): /this-week/ adds the DC indoor roller rink (≈ $74 for 4, also open Dec 22 and 23), a free New Year's Day walk in Queens and a San Antonio family hike (≈ $12); the DC Christmas page offers the rink for rainy Wednesday. Integrity: P2 fixed as asked after c2; persona 3.75 and 4.08, rink post 4.0; design 4.0 and 3.71. NEXT: Monday page audit and rollover rehearsal (tools/page-audit.mjs, tools/rollover-rehearsal.mjs), Monday scoreboard if a newer GSC snapshot lands; then G16.
