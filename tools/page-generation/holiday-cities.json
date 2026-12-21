@@ -2859,7 +2859,7 @@
               "steps": [
                 {
                   "at": "Storms?",
-                  "text": "The chance was 80% on Dec 20. See Rain? below first."
+                  "text": "80% chance, as of Dec 20. Start with the \"Rain?\" plan below."
                 },
                 {
                   "at": "10 a.m.",
@@ -2897,7 +2897,7 @@
               "steps": [
                 {
                   "at": "Thursday",
-                  "text": "stay at Crayola, open to 4 p.m. Did Crayola on Wednesday? Go to {link:morse-christmas-eve|the Morse Museum} in Winter Park, free, with live music from 1 p.m. We think it's better for age 8 than age 4. If there's thunder at 6 p.m., skip Celebration; its snow runs nightly to Dec 31."
+                  "text": "stay at Crayola, open to 4 p.m., and skip Disney Springs, though it's Santa's last day there. Did Crayola on Wednesday? Go to {link:morse-christmas-eve|the Morse Museum} in Winter Park, free, with live music from 1 p.m. We think it's better for age 8 than age 4. If there's thunder at 6 p.m., skip Celebration; its snow runs nightly to Dec 31."
                 },
                 {
                   "at": "Friday",
@@ -6503,7 +6503,7 @@
         "read": "2026-12-20",
         "until": "2026-12-22",
         "label": "Storms on Christmas Eve",
-        "box": "80% chance on Thu, 60% on Wed. If it storms, do Crayola on Wednesday (≈ $124 for 4 plus tax) and the free Morse Museum on Thursday",
+        "box": "80% chance on Thu, 60% on Wed. If it storms Thursday, stay indoors at Crayola (≈ $124 for 4 plus tax) to 4 p.m. and skip Disney Springs",
         "plan": "Thursday, storms (80% chance), high near 77: use the rain plan. Friday, a 40% chance of showers before 7 a.m., then mostly cloudy, high near 56, so bring coats.",
         "source_url": "https://forecast.weather.gov/MapClick.php?lat=28.54&lon=-81.38"
       }
@@ -6702,7 +6702,7 @@
                 },
                 {
                   "at": "6 p.m.",
-                  "text": "the trail of lights and Santa start there, with a reindeer maze, a campfire and stories. It's open to about 9 p.m. It runs Tuesday and Wednesday too, but KSAT TV says strong storms are possible Tuesday (read Dec 20)."
+                  "text": "the trail of lights and Santa start there, with a reindeer maze, a campfire and stories. It's open to about 9 p.m. It runs Wednesday too, and Tuesday if storms allow."
                 }
               ]
             },
@@ -6710,6 +6710,10 @@
               "label": "Tue, Dec 22",
               "until": "2026-12-22",
               "steps": [
+                {
+                  "at": "Storms?",
+                  "text": "KSAT TV says strong to severe storms are possible Tuesday (read Dec 20). Check the forecast before you drive, and skip outdoor plans if they come."
+                },
                 {
                   "at": "About 3:30 p.m.",
                   "text": "{link:bass-pro-santa|Bass Pro Shops} on I-10 West: crafts and a free photo with Santa. Book a free slot or walk in; check his hours first."
@@ -6775,7 +6779,7 @@
               "label": "The Caverns on another night",
               "text": [
                 {
-                  "text": "it runs tonight and Wednesday, its last night: {link:caverns|Christmas at the Caverns}, {cost:caverns} plus $10 parking.",
+                  "text": "it runs tonight and Wednesday, its last night: {link:caverns|Christmas at the Caverns}, {cost:caverns} plus $10 parking. KSAT TV says strong to severe storms are possible today (read Dec 20), so check before you drive, or go Wednesday.",
                   "from": "2026-12-22",
                   "until": "2026-12-22"
                 },
@@ -6850,12 +6854,24 @@
               "label": "Confirm first",
               "steps": [
                 {
-                  "at": "Thursday",
-                  "text": "is the ranger walk on (ask that morning)? Does the Alamo close early (no early closing is posted)? When is the last boat? Which restaurants are open for dinner? We haven't checked those."
+                  "at": "Ranger walk",
+                  "text": "check that morning that it's on."
                 },
                 {
-                  "at": "Friday",
-                  "text": "call Dean's to book, and ask the age limit for the child price: 210‑759‑7441."
+                  "at": "The Alamo",
+                  "text": "ask about Christmas Eve hours; no early closing is posted."
+                },
+                {
+                  "at": "Boat",
+                  "text": "ask when the last one leaves on Christmas Eve."
+                },
+                {
+                  "at": "Thursday dinner",
+                  "text": "call ahead; we haven't checked which places are open."
+                },
+                {
+                  "at": "Dean's",
+                  "text": "book, and ask the age limit for the child price: 210‑759‑7441."
                 }
               ]
             },
@@ -9593,9 +9609,9 @@
         "read": "2026-12-20",
         "until": "2026-12-22",
         "label": "Cold Christmas",
-        "box": "mornings near freezing on Dec 24 and 25, so pack coats. Strong storms are possible Tuesday, Dec 22",
+        "box": "mornings near freezing on Dec 24 and 25, so pack coats. Tuesday, Dec 22, has a chance of strong to severe storms, KSAT TV says",
         "link": "See the cold-weather plan",
-        "plan": "Both days, mornings near freezing in the city, milder afternoons. Christmas Day's high is in the 50s, so see the zoo by day and bring coats for the lights.",
+        "plan": "Both days, mornings near freezing in the city, milder afternoons. Christmas Day's high is in the 50s, so bring coats for the zoo lights after sunset.",
         "source_name": "KSAT TV",
         "source_url": "https://www.ksat.com/weather/2026/12/20/from-the-80s-to-feezing-a-big-christmas-cooldown-is-coming/"
       }
@@ -17207,9 +17223,9 @@
                 {
                   "at": "Not a church family?",
                   "text": [
-                    "stay indoors at Navy Pier for {link:winter-wonderfest|Winter WonderFest}, heated, with rides and an ice rink:",
+                    "stay at Navy Pier for {link:winter-wonderfest|Winter WonderFest}, indoors and heated, with rides and a rink:",
                     {
-                      "text": "≈ $108 for 4 if you buy online 48 hours ahead (by Tuesday), ≈ $128 for 4 after that.",
+                      "text": "≈ $108 for 4 online 48 hours ahead (by Tuesday noon), ≈ $128 for 4 after that.",
                       "until": "2026-12-22"
                     },
                     {
@@ -17217,7 +17233,7 @@
                       "from": "2026-12-23",
                       "until": "2026-12-24"
                     },
-                    "It's not in our total. No Christmas Eve closing time is posted; the Pier lists 5 p.m., and entry stops an hour before closing, so go straight from lunch. Under 42 inches tall, kids get the junior inflatables but not the bigger rides."
+                    "It's not in our total. Go straight from lunch: the Pier lists a 5 p.m. close, and entry stops an hour before the event closes."
                   ]
                 }
               ]
@@ -19030,7 +19046,7 @@
               "from": "2027-01-01",
               "until": "2027-01-03"
             },
-            "The page doesn't mention strollers.",
+            "There's no stroller parking; you can leave one in open space at your own risk. Many rides need 42 to 46 inches; under 42 inches, there are junior inflatables.",
             {
               "text": "Santa photos are a separate Navy Pier event (to Dec 24).",
               "until": "2026-12-24"
@@ -19041,6 +19057,10 @@
             {
               "label": "Navy Pier: Winter WonderFest (read Dec 14)",
               "url": "https://navypier.org/pier-events/wintrust-winter-wonderfest/"
+            },
+            {
+              "label": "Navy Pier: Winter WonderFest FAQ (read Dec 20)",
+              "url": "https://navypier.org/winterwonderfest/faqs/"
             },
             {
               "label": "Navy Pier holiday hours (read Dec 15)",

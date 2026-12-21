@@ -29,6 +29,7 @@ const dated = (v, today) => (Array.isArray(v) ? v.filter((p) => typeof p === "st
 // forecast: a dated National Weather Service line for Dec 24 and 25 (12-20: rain all day on Christmas Eve in three cities). It opens the answer
 // box (box may be dated parts; link renames the link), links the plan's rain swap and repeats at the top of that plan. Forecasts change, so it leaves two days after the read at the latest.
 export const MAX_FORECAST_AGE_DAYS = 2;
+const LOCAL_FORECASTS = { "KSAT TV": "https://www.ksat.com/" };
 export function validateForecast(city) {
   const f = city.forecast, errors = [];
   if (!f) return errors;
@@ -36,7 +37,7 @@ export function validateForecast(city) {
   if (!f.label || !f.box || !f.plan) errors.push("forecast: needs label, box and plan");
   if (Array.isArray(f.box) && [f.read, f.until].some((day) => !dated(f.box, day))) errors.push("forecast: box needs a line on every day it shows");
   // source_name: a named local weather desk, when the National Weather Service page could not be read (San Antonio 12-20).
-  if (f.source_name ? !/^https:\/\//.test(f.source_url ?? "") : !/^https:\/\/forecast\.weather\.gov\//.test(f.source_url ?? "")) errors.push("forecast: source_url must be the National Weather Service page, or a page of the named source");
+  if (f.source_name ? !f.source_url?.startsWith(LOCAL_FORECASTS[f.source_name] ?? "-") : !/^https:\/\/forecast\.weather\.gov\//.test(f.source_url ?? "")) errors.push("forecast: source_url must be the National Weather Service page, or a page of the named source");
   if (city.picks.some((p) => p.in_days) && !city.picks.some((p) => p.in_days && RAIN_LINE.test((p.lines ?? []).map((x) => x.label).join("|")))) errors.push("forecast: needs a day plan with a rain line to link to");
   return errors;
 }
@@ -44,7 +45,7 @@ const RAIN_LINE = /(?:^|\|)(?:Wet|Rain|(?:Too c|C)old or wet)/;
 const forecastOn = (city, today) => Boolean(city.forecast && city.christmas_days && today >= city.forecast.read && today <= city.forecast.until);
 const forecastSource = (f) => `<a href="${e(f.source_url)}">${e(f.source_name ?? "National Weather Service")}</a>, read ${short(f.read).replace(" ", "&nbsp;")}`;
 
-// A step's text is a string, or dated parts with at least one part that always shows, so a step never goes blank.
+// A step's text is a string, or dated parts with at least one part that always shows, so a step never goes fully blank.
 const stepText = (v) => (Array.isArray(v) ? v.some((p) => typeof p === "string" && p) && v.every((p) => typeof p === "string" || (p.text && ISO.test(p.until ?? ""))) : typeof v === "string" && v !== "");
 
 export function validateHolidayCity(city) {

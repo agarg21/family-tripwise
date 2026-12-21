@@ -2971,7 +2971,7 @@ test("forecast (Dec 20): six cities open the answer box with a dated weather lin
   assert.match(page("chicago", "2026-12-23"), /only if it&#39;s dry \(rain chance was 100% on Dec 20\)/i);
   assert.match(page("orlando", "2026-12-22"), /storms are likely Wednesday/i);
   const crayola = page("orlando", "2026-12-21");
-  assert.match(crayola, /Wednesday \(≈\u00a0\$124 for 4 plus tax\)/);
+  assert.match(crayola, /If it storms Thursday, stay indoors at Crayola \(≈\u00a0\$124 for 4 plus tax\)/);
   assert.match(crayola, /≈\s\$174\sfor\s4<\/strong> plus tax if rain/);
   assert.doesNotMatch(page("orlando", "2026-12-23"), /storms are likely|forecast read/i);
   const bad = (patch) => validateForecast({ ...data.cities.boston, forecast: { ...data.cities.boston.forecast, ...patch } });
@@ -2979,6 +2979,8 @@ test("forecast (Dec 20): six cities open the answer box with a dated weather lin
   assert.match(bad({ until: "2026-12-24", read: "2026-12-20" }).join(), /at most 2 days apart/);
   assert.match(bad({ box: [{ text: "x", until: "2026-12-21" }] }).join(), /every day it shows/);
   assert.match(bad({ source_url: "https://example.com/" }).join(), /National Weather Service page/);
+  assert.match(bad({ source_name: "National Weather Service", source_url: "https://www.ksat.com/x" }).join(), /page of the named source/);
+  assert.match(page("san-antonio", "2026-12-22"), /strong to severe storms are possible today/);
 });
 
 test("New York, transit on Dec 24, 25, 31 and Jan 1 (Dec 20): labelled as a news report of the MTA notice, right day only", () => {
@@ -3013,7 +3015,7 @@ test("Chicago and Orlando, Dec 24 and 25 (Dec 21): lesser options fold, the days
     for (const x of folded) assert.ok(fold.includes(`>${x}</strong>`) && !shown.includes(`>${x}</strong>`), `${slug} ${day} ${x} folds`);
   }
   const ev = data.cities.chicago.events.find((x) => x.id === "winter-wonderfest");
-  assert.ok(plan("chicago", "2026-12-22").replace(/<[^>]+>/g, "").includes(`≈ $${ev.cost_low} for 4 if you buy online 48 hours ahead (by Tuesday), ≈ $${ev.cost_high} for 4 after that.`));
+  assert.ok(plan("chicago", "2026-12-22").replace(/<[^>]+>/g, "").includes(`≈ $${ev.cost_low} for 4 online 48 hours ahead (by Tuesday noon), ≈ $${ev.cost_high} for 4 after that.`));
   assert.doesNotMatch(plan("chicago", "2026-12-23"), /48 hours|≈ \$108/);
-  assert.ok(plan("chicago", "2026-12-23").includes(`≈ $${ev.cost_high} for 4`));
+  for (const day of ["2026-12-23", "2026-12-24"]) assert.ok(plan("chicago", day).includes(`≈ $${ev.cost_high} for 4`), day);
 });
