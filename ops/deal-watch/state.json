@@ -31,11 +31,11 @@
       "source_sig": "760b3cb707bfd131",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack",
-      "signal_hash": "28a5f0f52a5ca5a6eef23eeb1a8489d2",
-      "set_hash": "de498e05812106fbfc441567a52f9a08",
+      "signal_hash": "5ce9a3593d56a102fad88aa77bf67159",
+      "set_hash": "af6673c338b885bd94ba3505a4a98ee5",
       "signal": [
-        "Howlin' Holidays Sale",
-        "per night",
+        "Snowland Savings",
+        "Save up to",
         "Book your next getaway and save on your stay.",
         "View Deal",
         "Find The Best Deal For Your Pack",
@@ -50,9 +50,9 @@
         "Flexible installments as low as 0% APR",
         "Always Free. Always Fun."
       ],
-      "line_hashes": "9d19259d 85e5ec16 3c7d8c60 e65c0479 6196e3c2 42420030 d2e4bd0b a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 4050982d bc5b2d76",
+      "line_hashes": "8c5b8ecb 3a0fc4ac 3c7d8c60 e65c0479 6196e3c2 42420030 d2e4bd0b a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 4050982d bc5b2d76",
       "first_seen_at": "2026-10-29T18:59:48.008Z",
-      "changed_at": "2026-12-19T08:04:59.062Z"
+      "changed_at": "2026-12-21T09:09:04.610Z"
     },
     "great-wolf-fall-flash-sale": {
       "headline": "UP TO 40% OFF",
