@@ -17241,8 +17241,16 @@
                       "from": "2026-12-23",
                       "until": "2026-12-24"
                     },
-                    "Not in our total. Under 42 inches, kids get the junior inflatables, not the bigger rides. Go straight from lunch: entry stops an hour before closing, which isn't posted; the Pier lists 5 p.m."
+                    "Not in our total."
                   ]
+                },
+                {
+                  "at": "Under 42 inches?",
+                  "text": "kids get the junior inflatables there, not the bigger rides."
+                },
+                {
+                  "at": "WonderFest timing",
+                  "text": "go straight from lunch: entry stops an hour before closing, which isn't posted; the Pier lists 5 p.m."
                 }
               ]
             },
