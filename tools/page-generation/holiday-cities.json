@@ -2730,7 +2730,7 @@
           "ids": [],
           "why": [
             {
-              "text": "three days, {cost:leu-by-day} in tickets, all for the gardens on Monday. Our estimate for 2 adults and kids 4 and 8. Food, parking, rides and any tax are extra. Plan on a car or rides. Checked Nov 9 to Dec 20.",
+              "text": "three days, {cost:leu-by-day} in tickets, all for the gardens on Monday, or {cost:leu-by-day+crayola-christmas} plus tax if rain sends you to Crayola on Wednesday. Our estimate for 2 adults and kids 4 and 8. Food, parking, rides and any tax are extra. Plan on a car or rides. Checked Nov 9 to Dec 20.",
               "until": "2026-12-21"
             },
             {
@@ -6496,7 +6496,7 @@
         "read": "2026-12-20",
         "until": "2026-12-22",
         "label": "Storms on Christmas Eve",
-        "box": "80% chance on Thu, 60% on Wed. Do Crayola on Wednesday and the free Morse Museum on Thursday",
+        "box": "80% chance on Thu, 60% on Wed. If it storms, do Crayola on Wednesday (≈ $124 for 4 plus tax) and the free Morse Museum on Thursday",
         "plan": "Thursday, storms (80% chance), high near 77: use the rain plan. Friday, a 40% chance of showers before 7 a.m., then mostly cloudy, high near 56, so bring coats.",
         "source_url": "https://forecast.weather.gov/MapClick.php?lat=28.54&lon=-81.38"
       }
@@ -17169,7 +17169,7 @@
                 },
                 {
                   "at": "About 1:30 p.m.",
-                  "text": "lunch at {link:christkindlmarket|the Christkindlmarket} in Daley Plaza, about 1.5 miles away. Free to enter; food is extra, and lines can be long. Leave by 2:45; it closes for the season at 4 p.m. Too cold? Eat at Navy Pier."
+                  "text": "too cold? Eat at Navy Pier. Otherwise, lunch at {link:christkindlmarket|the Christkindlmarket} in Daley Plaza, about 1.5 miles away. Free to enter; food is extra, and lines can be long. Leave by 2:45; it closes for the season at 4 p.m."
                 },
                 {
                   "at": "By 3:15 p.m.",

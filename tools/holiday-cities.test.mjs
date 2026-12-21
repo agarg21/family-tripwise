@@ -2795,7 +2795,7 @@ test("All 8 cities, Dec 21 to 23 (Dec 20): timed stops per day, the total follow
   assert.deepEqual([rink.cost_low + flowers.cost_low + lights.cost_low, rink.cost_high + flowers.cost_high + lights.cost_high], [126, 162]);
   // Rain on Wednesday (Dec 20): zoo lights move to Monday at the $80 same-day price; without them the plan is the rink and the flowers.
   assert.deepEqual([rink.cost_low + flowers.cost_low, rink.cost_high + flowers.cost_high], [98, 114]);
-  assert.deepEqual([98 + 80, 114 + 80, 178 + 212, 194 + 212], [178, 194, 390, 406]);
+  assert.deepEqual([rink.cost_low, rink.cost_high].flatMap((x) => [x + flowers.cost_low + 80, x + flowers.cost_low + 80 + 212]), [178, 390, 194, 406]);
   assert.match(JSON.stringify(lights.table_cost_note), /\$80 on the day/);
   assert.deepEqual([flowers.cost_low + 80, flowers.cost_low + lights.cost_low, flowers.cost_high + lights.cost_high], [105, 53, 73]);
   const eve = (slug) => JSON.stringify(data.cities[slug].picks.find((p) => p.label === "Dec 24 and 25").why);
@@ -2970,6 +2970,9 @@ test("forecast (Dec 20): five cities open the answer box with a dated weather li
   assert.doesNotMatch(page("chicago", "2026-12-23"), /Rain on Wednesday|forecast read|moved from Wednesday/);
   assert.match(page("chicago", "2026-12-23"), /only if it&#39;s dry \(rain chance was 100% on Dec 20\)/i);
   assert.match(page("orlando", "2026-12-22"), /storms are likely Wednesday/i);
+  const crayola = page("orlando", "2026-12-21");
+  assert.match(crayola, /Wednesday \(≈\u00a0\$124 for 4 plus tax\)/);
+  assert.match(crayola, /≈\s\$174\sfor\s4<\/strong> plus tax if rain/);
   assert.doesNotMatch(page("orlando", "2026-12-23"), /storms are likely|forecast read/i);
   const bad = (patch) => validateForecast({ ...data.cities.boston, forecast: { ...data.cities.boston.forecast, ...patch } });
   assert.deepEqual(bad({}), []);
