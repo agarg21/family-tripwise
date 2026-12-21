@@ -2735,15 +2735,15 @@
       "post": {
         "when": "Sat Feb 6, 11 a.m. to 3:30 p.m., Sara D. Roosevelt Park at Grand Street, Manhattan.",
         "cost": "Free and open to all, per the organizer.",
-        "catch": "Our tip: bring ear protection for small kids. No time for the firecrackers is posted.",
-        "chip": "It stays in one park. The parade is another day, Sunday, February 21."
+        "catch": "It stays in one park. Our tip: firecrackers are loud, so bring ear protection for small kids.",
+        "chip": "No time for the firecrackers is posted. The parade is another day, Sunday, February 21."
       }
     },
     {
       "id": "nyc-chinatown-lunar-new-year-parade-2027",
       "type": "event",
       "city": "New York City",
-      "title": "Lunar New Year Parade in NYC's Chinatown: free, Sunday, Feb 21",
+      "title": "Lunar New Year Parade in NYC's Chinatown: free, Feb 21",
       "when": "Sunday, February 21, 2027, 1 p.m., Chinatown, Manhattan.",
       "cost": "Free. The organizer says all its events are free and open to all.",
       "booking": "No ticket is mentioned. Recheck the date the week before: the organizer's English line and NYC Tourism say 2027, but its Chinese line gives the year as 2026.",
@@ -2767,7 +2767,7 @@
       "expires_on": "2027-02-21",
       "third_party": false,
       "post": {
-        "when": "Sun Feb 21, 1 p.m., from Mott and Hester Streets, per NYC Tourism.",
+        "when": "Sun Feb 21, 1 p.m. Starts at Mott and Hester Streets, per NYC Tourism.",
         "cost": "Free and open to all, per the organizer.",
         "catch": "Recheck the date and route the week before. No end time or stroller details are posted yet.",
         "chip": "The route goes down Mott, along East Broadway and up Forsyth, NYC Tourism says."

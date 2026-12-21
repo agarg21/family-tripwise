@@ -12,6 +12,8 @@ Lead: Secret NYC, Dec 21 (trend flag t-b52ee991cf; article itself not opened).
 
 February 6, 2027 is a Saturday and February 21 a Sunday, which matches the English lines. No stroller, restroom, street-closure or viewing details are posted.
 
+The organizer's two 2027 pages give only the lines quoted above: no separate time for the firecrackers and no end time for the parade.
+
 Route conflict: the Secret NYC headline says the parade runs from Mott and Canal to Sara D. Roosevelt Park; NYC Tourism says it begins on Mott at Hester. The card uses NYC Tourism's, by name, and says to recheck; the organizer posts none.
 
 Two cards, one per date, so each drops the day after its own event.
