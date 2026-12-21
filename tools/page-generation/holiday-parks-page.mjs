@@ -56,8 +56,8 @@ export function validateHolidayParks(data, today = easternDate()) {
       else if ((x.status === "open") !== Boolean(x.hours)) errors.push(`${p.id}: xmas.${day} needs hours only when open`);
     }
     if (p.reported_price && !(p.price_until && p.price_over)) errors.push(`${p.id}: a reported price needs price_until and price_over`);
-    if (p.peak && !(p.peak.price_until === p.peak.until && p.peak.price_over && /^https:/.test(p.peak.price_source_url ?? "") && ISO.test(p.peak.price_observed_on ?? ""))) errors.push(`${p.id}: peak needs until = price_until, price_over and a dated price source`);
-    if (p.busy && !(p.busy.text && ISO.test(p.busy.until ?? "") && p.more_sources?.length)) errors.push(`${p.id}: busy needs text, until and more_sources`);
+    if (p.peak && !(ISO.test(p.peak.from ?? "") && ISO.test(p.peak.until ?? "") && p.peak.ticket_each > 0 && p.peak.price_until === p.peak.until && p.peak.price_over && /^https:/.test(p.peak.price_source_url ?? "") && ISO.test(p.peak.price_observed_on ?? ""))) errors.push(`${p.id}: peak needs from, ticket_each, until = price_until, price_over and a dated price source`);
+    if (p.busy && !(p.busy.top_each > p.ticket_each && ISO.test(p.busy.until ?? "") && p.more_sources?.length)) errors.push(`${p.id}: busy needs top_each above ticket_each, until and more_sources`);
     if (p.week && !(p.week.text && p.week.cell && ISO.test(p.week.until ?? ""))) errors.push(`${p.id}: week needs text, cell and until`);
     for (const x of p.more_sources ?? []) if (!x.label || !/^https:\/\//.test(x.url ?? "") || !ISO.test(x.read ?? "")) errors.push(`${p.id}: more_sources needs label, url and read`);
     // Hours or a closure the park itself does not state (confirm) always name where they come from.
@@ -93,7 +93,7 @@ function card(p, today, days) {
             <h3>${e(p.name)}</h3>
             <p class="holiday-place">${e(p.event)} · ${e(p.place)}</p>
             ${priceIsFresh(p, today) ? `<p class="holiday-figure">${p.any_day || (p.reported_price && !p.top) ? "" : "from "}≈ $${familyCost(p)}<small>tickets for 4, one day, ${p.reported_price ? "" : p.price_until ? (p.sale_ends ? `sale price to ${short(p.sale_ends)}, ` : "sale price, ") : ""}estimate, ${e(p.figure_label || "lowest price we saw")}, read ${short(priceObservedOn(p))}</small></p>` : `<p class="holiday-figure">Check live<small>${p.price_over && p.price_until && today > p.price_until ? e(p.price_over) : p.price_until && today > p.price_until ? (p.sale_ends ? `the sale price we read on ${short(priceObservedOn(p))} showed only to ${short(p.price_until)}; it may have ended` : `we read a sale price on ${short(priceObservedOn(p))} but saw no end date, so check it again`) : `our last price read, ${short(priceObservedOn(p))}, is too old to show`}</small></p>`}
-${p.busy && today <= p.busy.until && priceIsFresh(p, today) ? `            <p><strong>Busy dates cost more:</strong> ${e(p.busy.text)}.</p>
+${p.busy && today <= p.busy.until && priceIsFresh(p, today) ? `            <p><strong>Priciest dates:</strong> up to ≈ $${p.busy.top_each * 4} for 4 ($${p.busy.top_each} an adult, before tax), per Thrill Data, a tracker that doesn't say which dates.</p>
 ` : ""}            <p class="holiday-ticket"><a class="button secondary" href="${e(p.ticket_url)}" aria-label="${e(p.ticket_label ?? "See tickets and prices")}: ${e(p.name)}">${e(p.ticket_label ?? "See tickets and prices")}</a></p>
             <p class="holiday-dates"><strong>When:</strong> ${e(say(p.dates, today))}</p>
 ${days.length ? `            <p><strong>Christmas:</strong> ${xmasLine(p, days)}</p>
@@ -121,9 +121,11 @@ export function holidayParksPage(data = holidayParksData(), today = easternDate(
   const week = parks.some((p) => weekLive(p, today)); // after Dec 25 the table shows Dec 26 to 30 hours, then the season
   const days = xmasDays(data, today);
   const byId = (id) => parks.find((p) => p.id === id);
+  const busy = priced.filter((p) => p.busy && today <= p.busy.until);
+  const busiest = busy.filter((p) => p.busy.top_each === Math.max(...busy.map((x) => x.busy.top_each)));
   const cheapest = priced[0];
   const top = priced[priced.length - 1];
-  const parking = priced.find((p) => p.id === "hersheypark");
+  const parking = priced.filter((p) => p.parking_included);
   const earliest = parks.filter((p) => p.start_on >= today).sort((a, b) => a.start_on.localeCompare(b.start_on))[0];
   const range = priced.length ? (familyCost(cheapest) === familyCost(top) ? `about $${familyCost(top)}` : `about $${familyCost(cheapest)}&nbsp;to&nbsp;$${familyCost(top)}`) : "";
   const rangeLine = range ? (days.length ? ` What one day costs, and which parks open on Christmas ${days.length === 2 ? "Eve and Day" : "Day"}.` : " What one day costs at each park.") : " Check each park's own page for this week's ticket prices.";
@@ -134,7 +136,7 @@ export function holidayParksPage(data = holidayParksData(), today = easternDate(
     ["A parade and a train", ["silver-dollar-city"], `Its page lists a lights parade and a sing-along steam train.${today <= "2026-12-25" ? " Likely closed Dec 24 and 25." : ""}`],
     ["Rain in the forecast", ["seaworld-orlando"], "Its page says many shows are indoors, rain or shine."],
     ["Set on Disney for Christmas Day", today <= "2026-12-25" ? ["walt-disney-world"] : [], "Look at EPCOT, Hollywood Studios or Animal Kingdom, and buy before you travel."],
-    ["Lowest price we confirmed", cheapest ? [cheapest.id] : [], `${cheapest?.admission === "separate" ? "It's a separate event ticket" : "The event comes with the park ticket"}, so add tax, fees and parking.`]
+    ["Lowest price we confirmed", cheapest ? [cheapest.id] : [], `${cheapest?.admission === "separate" ? "It's a separate event ticket" : "The event comes with the park ticket"}${cheapest?.parking_included ? `, and its ${cheapest.parking_included} includes parking. Add tax and fees.` : ", so add tax, fees and parking."}`]
   ].map(([label, ids, why]) => {
     const names = ids.map(byId).filter(Boolean);
     return names.length ? `<li><strong>${e(label)}:</strong> ${names.map((p) => `<a href="#${e(p.id)}">${e(p.name)}</a>`).join(" or ")}. ${e(why)}</li>` : "";
@@ -177,20 +179,20 @@ export function holidayParksPage(data = holidayParksData(), today = easternDate(
         </div>
       </section>
 ${parks.length ? `${range || earliest || dayOpen.length ? `      <section id="holiday-answer" class="container answer-box" aria-label="The short answer">
-        ${range ? `<p class="holiday-answer-figure"><span>${reported.length ? `One day for 2 adults + 2 kids, not ${reportedName.replace(" and ", " or ")}` : "One day, tickets for 2 adults + 2 kids"}</span><strong>≈ $${familyCost(cheapest)}${familyCost(top) > familyCost(cheapest) ? ` to $${familyCost(top)}` : ""}</strong><small>${reported.length ? `<b>${e(reportedName)}: ≈ $${[...new Set([Math.min(...reportedCosts), Math.max(...reportedCosts)])].join(" to $")}</b> for one park in Christmas week, per independent sites. Others: lowest-price estimate` : "estimate, by park"}, before tax, fees and most parking${today <= "2026-12-31" ? "; Christmas week can cost more" : ""}</small></p>` : ""}
+        ${range ? `<div class="holiday-answer-figures"><p class="holiday-answer-figure"><span>${reported.length ? "One day for 4 at most parks" : "One day, tickets for 2 adults + 2 kids"}</span><strong>≈ $${familyCost(cheapest)}${familyCost(top) > familyCost(cheapest) ? ` to $${familyCost(top)}` : ""}</strong><small>Estimate, by park: the lowest price we confirmed, before tax, fees and most parking.${busiest.length ? ` Priciest dates reach ≈ $${busiest[0].busy.top_each * 4} at ${busiest.map((p) => e(p.name)).join(" and ")}.` : ""}</small></p>${reported.length ? `<p class="holiday-answer-figure"><span>One day for 4 at ${e(reportedName.replace(" and ", " or "))}</span><strong>≈ $${[...new Set([Math.min(...reportedCosts), Math.max(...reportedCosts)])].join(" to $")}</strong><small>One park in Christmas week, before tax, per independent sites.</small></p>` : ""}</div>` : ""}
         <ul>
           ${dayOpen.length ? `<li><strong>Open Christmas Day:</strong> ${names(dayOpen)}.</li>` : ""}
-          ${dayLikely.length ? `<li><strong>Likely open, confirm:</strong> ${names(dayLikely)}.</li>` : ""}
-          ${dayClosed.length || dayLikelyClosed.length ? `<li>${[dayClosed.length ? `<strong>Closed Christmas Day:</strong> ${names(dayClosed)}.` : "", dayLikelyClosed.length ? `<strong>Likely closed:</strong> ${names(dayLikelyClosed)}.` : "", dayUnread.length ? `<strong>No answer found:</strong> ${names(dayUnread)}.` : ""].filter(Boolean).join(" ")}</li>` : ""}
+          ${dayLikely.length ? `<li><strong>Likely open, confirm:</strong> ${dayLikely.length} more, including Disney and Universal${dayLikely.filter((p) => p.xmas_short).map((p) => ` (${e(p.xmas_short)})`).join("")}. <a href="#holiday-table-title">See the table</a>.</li>` : ""}
+          ${[["Closed Christmas Day", dayClosed], ["Likely closed", dayLikelyClosed], ["No answer found", dayUnread]].map(([label, list]) => (list.length ? `<li><strong>${label}:</strong> ${names(list)}.</li>` : "")).join("")}
           ${cheapest ? `<li><strong>Lowest price we confirmed:</strong> ${e(cheapest.name)} (${e(cheapest.place.split(", ").pop())}), ≈&nbsp;$${familyCost(cheapest)}${cheapest.price_until ? " (sale price)" : ""}.${parks.filter((p) => p.cheaper_note && today <= p.cheaper_note.until).map((p) => ` ${e(p.name)} ${e(p.cheaper_note.text)}.`).join("")}</li>` : ""}
-          ${parking && !days.length ? `<li><strong>Free parking included:</strong> ${e(parking.name)} 4-Pack, ≈ $${familyCost(parking)}.</li>` : ""}
+          ${parking.length && !days.length ? `<li><strong>Parking included:</strong> ${parking.map((p) => `${e(p.name)} ${e(p.parking_included)}, ≈&nbsp;$${familyCost(p)}`).join("; ")}.</li>` : ""}
           ${week && !days.length ? `<li><strong>Hours for Dec 26 to 30:</strong> <a href="#holiday-table-title">see all ${parks.length} parks</a>, mostly from independent sites.</li>` : ""}
           ${earliest ? `<li><strong>Next to open:</strong> ${e(earliest.name)}, ${short(earliest.start_on).replace(" ", "&nbsp;")}</li>` : ""}
         </ul>
       </section>
 ` : ""}      <section class="container page-section" aria-labelledby="holiday-table-title">
         <h2 id="holiday-table-title">Compare the ${parks.length} parks${pricedCount === parks.length ? ", lowest price first" : ""}</h2>
-        <p class="holiday-note">${priced.length ? `Estimate: the lowest published price we could confirm times 4 (any-day price where marked), not a quote. ${today <= "2026-12-31" ? `Christmas week can cost more${reported.length ? `, except for any-day tickets and the ${reportedName} rows` : ""}.` : "Other dates can cost more."}` : "We are re-checking prices. Check each park's live price for your date."}</p>
+        <p class="holiday-note">${priced.length ? `Estimate: the lowest published price we could confirm times 4 (any-day price where marked), not a quote. ${today <= "2026-12-31" ? `Christmas week can cost more${reported.length ? `, except for any-day tickets and the ${reportedName} rows. Those are Christmas-week prices from independent sites` : ""}.` : "Other dates can cost more."}` : "We are re-checking prices. Check each park's live price for your date."}</p>
         <div class="holiday-table-wrap">
           <table class="holiday-table${days.length ? " holiday-table-days" : ""}">
             <caption>One day, ${e(data.party)}.</caption>

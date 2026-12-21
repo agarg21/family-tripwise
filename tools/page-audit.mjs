@@ -53,7 +53,7 @@ export function factDates(text, today = null) {
       else if (today) {
         const year = Number(today.slice(0, 4));
         // "whether it opens Dec 24", four days before: words between the verb and a date just ahead make it an event date.
-        const ahead = daysBetween(today, `${year}-${md}`);
+        const ahead = daysBetween(today, `${`${year}-${md}` < today ? year + 1 : year}-${md}`);
         if (ahead > 0 && ahead <= 60 && !/^(?:checked|read|observed|verified|updated|as of|re-read|seen)\W*[A-Z][a-z]+\.? \d/i.test(m[0])) continue;
         iso = `${year}-${md}` > today ? `${year - 1}-${md}` : `${year}-${md}`;
       } else continue;

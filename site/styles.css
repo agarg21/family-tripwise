@@ -3170,6 +3170,8 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
 .holiday-answer-figure strong { display: block; font-family: var(--font-head); font-size: var(--t-num); font-weight: 800; color: var(--c-teal-900); line-height: 1.2; }
 .holiday-answer-figure small { display: block; font-size: var(--t-sm); color: var(--c-ink-muted); max-width: var(--w-read); margin-top: var(--s-1); text-wrap: pretty; }
 .holiday-page #holiday-answer li { text-wrap: pretty; }
+.holiday-answer-figures { margin-bottom: var(--s-4); }
+.holiday-answer-figures .holiday-answer-figure + .holiday-answer-figure { margin-top: var(--s-3); padding-top: var(--s-3); border-top: 1px solid var(--c-line); }
 /* Plans by date: one short row per date in the city answer box (12-20; scoped, because outing cards use .holiday-dates for their When line); beside the bullets from 900px. */
 #holiday-answer .holiday-dates { margin: var(--s-4) 0; }
 #holiday-answer .holiday-dates p { margin: 0 0 var(--s-2); }

@@ -4647,7 +4647,7 @@
           "watch": [
             "Fireworks at park close, nightly until Jan 1. The FAQ gives the ice show as Nov 7 to Jan 5.",
             {
-              "text": "SeaWorld's pages don't say if it opens Dec 24 or 25; check its hours calendar.",
+              "text": "SeaWorld's pages don't say if it opens Dec 24 or 25. An independent tracker lists 9 a.m. to 10 p.m. both days (read Dec 19), so it's likely open; confirm on its calendar.",
               "until": "2026-12-25"
             },
             {
@@ -4986,7 +4986,7 @@
           "end_on": "2027-01-03",
           "table_when": "Nov 14 to Jan 3",
           "cost_label": "3-day ticket ≈ $1,808 to $1,912 for 4, per a price tracker",
-          "cost_note": "The holiday shows come with a park ticket. The parade and the Grinch show are in different parks, so seeing both takes tickets to both.",
+          "cost_note": "The holiday shows come with a park ticket.",
           "kids": [
             "Holiday Parade featuring Macy's at Universal Studios Florida; no reservation, come 25 to 30 minutes early",
             "Grinchmas show in Seuss Landing at Islands of Adventure",
@@ -4994,8 +4994,15 @@
             "New this year: holiday decor at Epic Universe (Super Nintendo World, Isle of Berk, Celestial Park)"
           ],
           "extra_label": "Costs extra",
-          "extra": "Grinch character breakfast, ≈ $208 for 4 plus tax ($64.99 adults, $38.99 kids, read Dec 19; reserve, select days). Holiday Tour with Santa (about 2.5 hours): check its price live.",
-          "watch": "Parade start times are only in the Universal Orlando app. Universal's FAQ does not say if Epic Universe's holiday extras are included. It says nothing about ages or strollers.",
+          "extra": "Grinch character breakfast, ≈ $208 for 4 plus tax ($64.99 adults, $38.99 kids, read Dec 19; reserve, select days). Holiday Tour with Santa (about 2.5 hours): check its price live.",
+          "watch": [
+            {
+              "text": "Likely open Dec 24 and 25, 9 a.m. to 9 p.m. at the two older parks, per independent trackers (read Dec 19); confirm.",
+              "until": "2026-12-25"
+            },
+            "The parade and the Grinch show are in different parks, so seeing both takes tickets to both.",
+            "Parade start times are only in the Universal Orlando app. Universal's FAQ does not say if Epic Universe's holiday extras are included. It says nothing about ages or strollers."
+          ],
           "observed_on": "2026-12-15",
           "sources": [
             {
@@ -5024,11 +5031,11 @@
             }
           ],
           "cost_priced": [
-            "A 3-day ticket, one day at each park, was $452 to $478 each before tax for trips starting Dec 21 to Jan 3, per the tracker Thrill Data. That is ≈ $1,808 to $1,912 for 4, or up to ≈ $637 a day (estimate). Universal's page says from $297, its price on quiet dates.",
             {
-              "text": "One day only, Dec 21 to 31, per independent trackers: ≈ $680 to $720 at Universal Studios Florida or Islands of Adventure, up to ≈ $920 at Epic Universe.",
+              "text": "One day for 4, Dec 21 to 31: ≈ $680 to $720 at Universal Studios Florida or Islands of Adventure, up to ≈ $920 at Epic Universe.",
               "until": "2026-12-31"
-            }
+            },
+            "Three days, one at each park: ≈ $1,808 to $1,912, by start date to Jan 3. These are adult prices for all four, before tax, per independent sites. Universal's page says from $297 each, its lowest-date price."
           ],
           "price_observed_on": "2026-12-20",
           "rank": 4,

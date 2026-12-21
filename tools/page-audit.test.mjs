@@ -14,6 +14,7 @@ test("factDates reads dates next to checked/read/observed words only", () => {
   assert.deepEqual(factDates(short), []);
   // An upcoming event date after "read" is not last year's check (12-21: ranked the NYC Christmas page first).
   assert.deepEqual(factDates("No page we read says whether it opens Dec 24. Prices read Dec 19.", "2026-12-21"), ["2026-12-19"]);
+  assert.deepEqual(factDates("We read nothing on whether it opens Jan 2.", "2026-12-21"), []);
 });
 
 test("scorePage subtracts for stale facts, long top paragraphs, missing photo and few inbound links", () => {

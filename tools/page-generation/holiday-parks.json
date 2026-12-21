@@ -282,7 +282,8 @@
       ],
       "ticket_url": "https://www.hersheypark.com/tickets-and-passes/tickets",
       "any_day": true,
-      "figure_label": "any open day to Jan 3"
+      "figure_label": "any open day to Jan 3",
+      "parking_included": "4-Pack"
     },
     {
       "id": "seaworld-orlando",
@@ -344,7 +345,7 @@
       ],
       "ticket_url": "https://seaworld.com/orlando/limited-time-offers/",
       "busy": {
-        "text": "$92 each on Sunday, Dec 20 (≈ $368 for 4) and up to $120 (≈ $480) on its priciest dates, per an independent price tracker",
+        "top_each": 120,
         "until": "2026-12-31"
       }
     },
@@ -416,7 +417,7 @@
         }
       ],
       "busy": {
-        "text": "$94 each on Sunday, Dec 20 (≈ $376 for 4) and up to $120 (≈ $480) on its priciest dates, per an independent price tracker",
+        "top_each": 120,
         "until": "2026-12-31"
       }
     },
@@ -559,7 +560,7 @@
       "end_on": "2027-01-03",
       "dates": [
         {
-          "text": "Select dates to Jan 3; Dec 18, 21, 22 and 24 were added",
+          "text": "Select dates to Jan 3; Dec 21, 22 and 24 were added",
           "until": "2026-12-24"
         },
         {
@@ -583,7 +584,7 @@
       "price_source_label": "Six Flags Great Adventure Daily Tickets page",
       "price_source_url": "https://www.sixflags.com/greatadventure/daily-tickets",
       "price_observed_on": "2026-12-19",
-      "table_note": "4-pack, parking included; plus processing fee",
+      "table_note": "4-pack with parking",
       "watch": [
         {
           "text": "Christmas Eve was added this season. Attractions Magazine reported 1 to 7 p.m. (Nov 30); the park's own post gives no hours, so confirm.",
@@ -613,7 +614,9 @@
           "read": "2026-12-19"
         }
       ],
-      "ticket_url": "https://www.sixflags.com/greatadventure/daily-tickets"
+      "ticket_url": "https://www.sixflags.com/greatadventure/daily-tickets",
+      "parking_included": "4-pack",
+      "figure_label": "4-pack with parking, lowest price we saw"
     },
     {
       "id": "silver-dollar-city",
@@ -783,7 +786,7 @@
       ],
       "ticket_url": "https://www.sixflags.com/knotts/daily-tickets",
       "busy": {
-        "text": "$86 each on Sunday, Dec 20 (≈ $344 for 4) and up to $101 (≈ $404) on its priciest dates, per an independent price tracker",
+        "top_each": 101,
         "until": "2026-12-31"
       }
     },
@@ -797,7 +800,7 @@
       "dates": "Daily, Nov 14 to Jan 3",
       "admission": "included",
       "ticket_each": 124.99,
-      "price_note": "From $124.99 each for one day at Universal Studios Florida or Islands of Adventure; Epic Universe from $139.99 (≈ $560 for 4). Plus tax. Prices change by day and these are the lowest, so busy dates cost more. Kids 3 to 9 paid about $5 less on the lowest-price dates, per an independent guide.",
+      "price_note": "From $124.99 each for one day at Universal Studios Florida or Islands of Adventure; Epic Universe from $139.99 (≈ $560 for 4). Plus tax. Prices change by day and these are the lowest, so busy dates cost more. The page shows no child price.",
       "kids": [
         "Grinchmas, with a Grinch stage show",
         "Holiday parade featuring Macy's",
@@ -806,8 +809,23 @@
       "extra": "Parking, tax and Express passes (from $119.99 each). Breakfast with the Grinch: $64.99 adults, $38.99 kids, plus tax.",
       "watch": [
         {
-          "text": "The tracker showed no one-day Epic Universe ticket for Dec 25, so check that your date is on sale before you plan around it.",
+          "text": "Thrill Data, an independent tracker, showed no one-day Epic Universe price for Dec 21, 22 or 25, so check that your date is on sale.",
+          "until": "2026-12-22"
+        },
+        {
+          "text": "Thrill Data, an independent tracker, showed no one-day Epic Universe price for Dec 25, so check that your date is on sale.",
+          "from": "2026-12-23",
           "until": "2026-12-25"
+        },
+        {
+          "text": "New Year's dates cost more: Epic Universe was $230 an adult for Jan 1 and 2 and $200 for Jan 3, per Thrill Data (read Dec 20).",
+          "from": "2027-01-01",
+          "until": "2027-01-02"
+        },
+        {
+          "text": "Epic Universe was $200 an adult for Jan 3, per Thrill Data (read Dec 20).",
+          "from": "2027-01-03",
+          "until": "2027-01-03"
         },
         "Universal says holiday events come with tickets at Universal Studios Florida and Islands of Adventure; it doesn't say so for Epic Universe."
       ],
@@ -850,18 +868,8 @@
       },
       "more_sources": [
         {
-          "label": "Universal Orlando tickets page",
-          "url": "https://www.universalorlando.com/web/en/us/tickets-packages/park-tickets",
-          "read": "2026-12-19"
-        },
-        {
           "label": "Thrill Data, Epic Universe prices",
           "url": "https://www.thrill-data.com/epic-universe-tickets/",
-          "read": "2026-12-20"
-        },
-        {
-          "label": "Whistle While You Work, child prices",
-          "url": "https://whistlewhileyouwork.com/guides/universal-orlando-tickets/",
           "read": "2026-12-20"
         },
         {
@@ -893,12 +901,44 @@
         "reported_price": true,
         "price_until": "2026-12-31",
         "price_over": "the price we had was for Dec 21 to 31",
-        "figure_label": "Dec 21 to 31, adult price; Universal Studios Florida or Islands of Adventure. Epic Universe up to ≈ $920",
-        "table_note": "Studios or Islands, Dec 21 to 31, per independent sites; Epic Universe up to ≈ $920",
-        "price_note": "One day, one park, Dec 21 to 31, before tax: $169.99 to $179.99 an adult at Universal Studios Florida or Islands of Adventure (≈ $680 to $720 for 4), and up to $230 at Epic Universe (≈ $920). These come from two independent price trackers. We counted 4 adult prices; kids 3 to 9 paid about $5 less on the lowest-price dates. Universal's own page only says \"from\" $124.99, or $139.99 at Epic Universe.",
-        "price_source_label": "Favorite Grampy Travels price tracker",
+        "figure_label": "Dec 21 to 31, adult price, Studios or Islands (Epic Universe up to ≈ $920)",
+        "table_note": "one park; Epic Universe up to ≈ $920",
+        "price_note": "One day, one park, Dec 21 to 31, before tax: $169.99 to $179.99 an adult at Universal Studios Florida or Islands of Adventure (≈ $680 to $720 for 4), and up to $230 at Epic Universe (≈ $920). These come from two independent sites. We counted 4 adult prices; kids 3 to 9 pay about $5 less on the lowest-price dates. Universal's own page only says \"from\" $124.99, or $139.99 at Epic Universe.",
+        "price_source_label": "Favorite Grampy Travels prices",
         "price_source_url": "https://favoritegrampytravels.com/universal-orlando-ticket-prices/",
-        "price_observed_on": "2026-12-20"
+        "price_observed_on": "2026-12-20",
+        "more_sources": [
+          {
+            "label": "Universal Orlando tickets page",
+            "url": "https://www.universalorlando.com/web/en/us/tickets-packages/park-tickets",
+            "read": "2026-12-19"
+          },
+          {
+            "label": "Whistle While You Work, child prices",
+            "url": "https://whistlewhileyouwork.com/guides/universal-orlando-tickets/",
+            "read": "2026-12-20"
+          },
+          {
+            "label": "Thrill Data, Epic Universe prices",
+            "url": "https://www.thrill-data.com/epic-universe-tickets/",
+            "read": "2026-12-20"
+          },
+          {
+            "label": "Universal holiday tickets page (breakfast)",
+            "url": "https://www.universalorlando.com/web/en/us/holidays/tickets",
+            "read": "2026-12-19"
+          },
+          {
+            "label": "Thrill Data hours",
+            "url": "https://www.thrill-data.com/park-hours/universal-studios",
+            "read": "2026-12-19"
+          },
+          {
+            "label": "Rope Drop News hours",
+            "url": "https://ropedropnews.com/news/universal-orlando-december-2026-hours",
+            "read": "2026-12-19"
+          }
+        ]
       }
     },
     {
@@ -979,7 +1019,7 @@
       "price_observed_on": "2026-12-19",
       "table_note": [
         {
-          "text": "Animal Kingdom, Dec 24 to 30, per news sites; Magic Kingdom ≈ $846",
+          "text": "Animal Kingdom; Magic Kingdom ≈ $846",
           "until": "2026-12-30"
         }
       ],
@@ -1074,7 +1114,7 @@
       "price_observed_on": "2026-12-03",
       "table_note": [
         {
-          "text": "1 park, Dec 22 to Jan 2, per a Disney price site",
+          "text": "one park",
           "until": "2027-01-02"
         }
       ],

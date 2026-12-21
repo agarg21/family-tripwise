@@ -36,28 +36,30 @@ test("table runs lowest price first and the page states the party and estimate",
 
 test("Disney and Universal Christmas-week prices stay out of the park-published range, name their source and leave after their dates", () => {
   const html = holidayParksPage(data, "2026-12-21");
-  assert.match(html, /not Disney or Universal/);
+  assert.match(html, /<span>One day for 4 at most parks<\/span><strong>≈ \$156 to \$380/);
   assert.match(html, /holiday-answer-figure">[^\n]*≈ \$156 to \$380/);
-  assert.match(html, /<b>Disney and Universal: ≈ \$680 to \$920<\/b> for one park in Christmas week, per independent sites/);
+  assert.match(html, /<span>One day for 4 at Disney or Universal<\/span><strong>≈ \$680 to \$920<\/strong><small>One park in Christmas week, before tax, per independent sites/);
   // Universal, Dec 21 to 31: 4 x $169.99 to 4 x $179.99, Epic Universe up to 4 x $230 (trackers, Dec 20). Then its own "from" price returns.
   const uni = (day) => holidayParksPage(data, day).split('id="universal-orlando"')[1].split("</article>")[0];
   assert.match(uni("2026-12-31"), /from ≈ \$680<small>[\s\S]*Epic Universe up to ≈ \$920[\s\S]*read Dec 20/);
   assert.doesNotMatch(uni("2026-12-31"), /holiday-figure">from ≈ \$500/);
   assert.match(uni("2027-01-01"), /holiday-figure">from ≈ \$500/);
-  assert.doesNotMatch(uni("2027-01-01"), /\$680|\$920|\$230|Favorite Grampy/);
-  assert.match(uni("2026-12-25"), /no one-day Epic Universe ticket for Dec 25/);
-  assert.doesNotMatch(uni("2026-12-26"), /no one-day Epic Universe ticket/);
+  assert.doesNotMatch(uni("2027-01-01"), /\$680|\$920|Favorite Grampy/);
+  assert.match(uni("2026-12-25"), /no one-day Epic Universe price for Dec 25/);
+  assert.doesNotMatch(uni("2026-12-26"), /no one-day Epic Universe price/);
   const swo = (day) => holidayParksPage(data, day).split('id="seaworld-orlando"')[1].split("</article>")[0];
-  assert.match(swo("2026-12-31"), /Busy dates cost more:<\/strong> \$92 each on Sunday, Dec 20 \(≈ \$368 for 4\) and up to \$120 \(≈ \$480\)/);
-  assert.doesNotMatch(swo("2027-01-01"), /Busy dates/);
-  assert.match(html, /Walt Disney World<\/a> \(Magic Kingdom one-day tickets sold out, news sites say\)/);
+  assert.match(swo("2026-12-31"), /Priciest dates:<\/strong> up to ≈ \$480 for 4 \(\$120 an adult, before tax\), per Thrill Data/);
+  assert.doesNotMatch(swo("2027-01-01"), /Priciest dates/);
+  assert.match(uni("2027-01-01"), /\$230 an adult for Jan 1 and 2/);
+  assert.match(html, /4-pack includes parking\. Add tax and fees/);
+  assert.match(html, /6 more, including Disney and Universal \(Magic Kingdom one-day tickets sold out, news sites say\)/);
   const wdw = (day) => holidayParksPage(data, day).split('id="walt-disney-world"')[1].split("</article>")[0];
   assert.match(wdw("2026-12-30"), /≈ \$746/);
   assert.doesNotMatch(wdw("2026-12-31"), /≈ \$746|\$189|sale price/);
   assert.match(wdw("2026-12-31"), /the price we had was for Dec 24 to 30/);
   assert.doesNotMatch(wdw("2026-12-25"), /Santa in all four/);
-  assert.doesNotMatch(holidayParksPage(data, "2027-01-03"), /not Disney|\$876/);
-  assert.match(holidayParksPage(data, "2027-01-02"), /<b>Disneyland Resort: ≈ \$876<\/b>/);
+  assert.doesNotMatch(holidayParksPage(data, "2027-01-03"), /One day for 4 at Disney|\$876/);
+  assert.match(holidayParksPage(data, "2027-01-02"), /<span>One day for 4 at Disneyland Resort<\/span><strong>≈ \$876</);
   assert.doesNotMatch(holidayParksPage(data, "2027-01-05"), /holiday-answer/); // only Disney left, no price: no empty box
   const bad = structuredClone(data);
   delete bad.parks.find((p) => p.id === "walt-disney-world").more_sources;
