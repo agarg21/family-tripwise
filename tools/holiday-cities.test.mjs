@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { holidayCitiesData, holidayCityPage, holidayCityPath, validateHolidayCity, validateChristmasDinner, validateChristmasOpen, validateNewYears, openEvents, stepped, priceIsFresh, answerNote } from "./page-generation/holiday-city-page.mjs";
+import { holidayCitiesData, validateForecast, holidayCityPage, holidayCityPath, validateHolidayCity, validateChristmasDinner, validateChristmasOpen, validateNewYears, openEvents, stepped, priceIsFresh, answerNote } from "./page-generation/holiday-city-page.mjs";
 import { easternDate } from "./page-generation/sitemap.mjs";
 
 const data = holidayCitiesData();
@@ -1518,10 +1518,10 @@ test("New Year's Eve table (read Dec 17): Washington, DC costs, leads the page f
   assert.match(s, /Noon Yards Eve[^]*Free[^]*National Building Museum[^]*≈ \$20 to \$60[^]*Fairfax Museum[^]*Free[^]*Science Center Lab[^]*≈ \$60[^]*#first-night-alexandria[^]*≈ \$46[^]*metrobar[^]*\$20[^]*Alexandria fireworks[^]*8 p\.m\. and midnight[^]*Free/);
   assert.deepEqual([4 * 5, 4 * 15, 4 * 11.5], [20, 60, 46]);
   assert.match(s, /name a guide or news site are unofficial/);
-  // The rinks leave with the season on Jan 4 though they run longer; the weekend-only line leaves after Dec 20.
+  // The rinks leave with the season on Jan 4 though they run longer; the weekend-only line leaves after Dec 19 (its last night, Dec 20, ended 8:30 p.m. before this release; the rain line took its slot).
   assert.doesNotMatch(dc("2027-01-04"), /1 Outing|id="building-museum-rink"/);
-  assert.match(dc("2026-12-20"), /This weekend only/);
-  assert.doesNotMatch(dc("2026-12-21"), /This weekend only/);
+  assert.match(dc("2026-12-19"), /This weekend only/);
+  assert.doesNotMatch(dc("2026-12-20"), /This weekend only/);
   const order = (html) => html.indexOf('id="new-years-eve"') < html.indexOf('id="holiday-table-title"');
   assert.equal(order(dc("2026-12-25")), false);
   assert.equal(order(dc("2026-12-26")), true);
@@ -2944,4 +2944,30 @@ test("the Christmas Day bullet's label links the two-day list; New York's rain p
   const bad = structuredClone(data);
   bad.cities["new-york-city"].christmas_open.rain_pick = "Nowhere Museum";
   assert.throws(() => holidayCityPage("new-york-city", bad, "2026-12-20"), /rain_pick/);
+});
+
+test("forecast (Dec 20): NYC, Boston and DC open the answer box with a dated weather line that links the rain plan, and it leaves by itself", () => {
+  const data = holidayCitiesData();
+  const page = (slug, day) => holidayCityPage(slug, data, day);
+  for (const slug of ["new-york-city", "boston", "washington-dc"]) {
+    const f = data.cities[slug].forecast, html = page(slug, f.until);
+    assert.equal((html.match(/id="rain-plan"/g) ?? []).length, 1, `${slug}: one rain plan to link to`);
+    assert.match(html.slice(html.indexOf('id="holiday-answer"')), new RegExp(`<ul>\\s*<li><strong>${f.label}:</strong>[^]*?href="#rain-plan"[^]*?National Weather Service</a>, read `));
+    assert.match(html, /<strong>Forecast:<\/strong>/);
+    const after = new Date(Date.parse(f.until) + 864e5).toISOString().slice(0, 10);
+    assert.doesNotMatch(page(slug, after), /National Weather Service|id="rain-plan"|forecast read/, `${slug}: a forecast older than its limit never shows`);
+  }
+  assert.doesNotMatch(page("orlando", "2026-12-21"), /id="rain-plan"|National Weather Service/);
+  const bad = (patch) => validateForecast({ ...data.cities.boston, forecast: { ...data.cities.boston.forecast, ...patch } });
+  assert.deepEqual(bad({}), []);
+  assert.match(bad({ until: "2026-12-24", read: "2026-12-20" }).join(), /at most 2 days apart/);
+  assert.match(bad({ source_url: "https://example.com/" }).join(), /National Weather Service page/);
+});
+
+test("New York, transit on Dec 24, 25, 31 and Jan 1 (Dec 20): labelled as a news report of the MTA notice, right day only", () => {
+  const data = holidayCitiesData();
+  const eve = holidayCityPage("new-york-city", data, "2026-12-21"), day = holidayCityPage("new-york-city", data, "2026-12-25"), nye = holidayCityPage("new-york-city", data, "2026-12-30");
+  assert.match(eve, /subways run a regular weekday schedule/i);
+  assert.match(day, /Subways and buses run a Sunday schedule today, per <a [^>]*>a local news report<\/a> of the MTA&#39;s 2026 notice/);
+  assert.match(nye, /On Jan 1, both run a Sunday schedule/);
 });

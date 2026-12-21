@@ -9698,7 +9698,7 @@
           "label": "This weekend only",
           "note": "at Mount Vernon, VA, Dec 19 and 20, evenings; ≈ $152 for 4",
           "from": "2026-12-17",
-          "until": "2026-12-20"
+          "until": "2026-12-19"
         },
         {
           "id": "seasons-greenings",
@@ -9725,7 +9725,7 @@
           "id": "african-art-kwanzaa",
           "label": "Kwanzaa week, free",
           "note": "on the Mall, Dec 26 to 31, 11 a.m. to 3 p.m.; no sign-up",
-          "from": "2026-12-21",
+          "from": "2026-12-23",
           "until": "2026-12-31"
         }
       ],
@@ -9824,12 +9824,17 @@
               "label": "If it rains",
               "text": [
                 {
-                  "text": "Monday's skating is indoors. Any day, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m.",
+                  "text": "Wednesday's rain chance is 90% (forecast read Dec 20), so see ZooLights on Monday or Tuesday night instead, also $10 each. For Wednesday, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m.",
                   "until": "2026-12-21"
                 },
                 {
-                  "text": "make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m.",
+                  "text": "Wednesday's rain chance is 90% (forecast read Dec 20), so see ZooLights tonight instead, also $10 each. For Wednesday, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m.",
                   "from": "2026-12-22",
+                  "until": "2026-12-22"
+                },
+                {
+                  "text": "make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m.",
+                  "from": "2026-12-23",
                   "until": "2026-12-23"
                 }
               ]
@@ -12726,6 +12731,14 @@
             "url": "https://www.spymuseum.org/visit/holiday-season-tips/"
           }
         ]
+      },
+      "forecast": {
+        "read": "2026-12-20",
+        "until": "2026-12-22",
+        "label": "Rain Dec 23 and 24",
+        "box": "90% chance each day, so see ZooLights by Tuesday; Christmas Day looks mostly sunny",
+        "plan": "rain on Thursday (90% chance), high near 68, so use the rain swap below. On Friday, a 40% chance of snow before 7 a.m., then mostly sunny, high near 46.",
+        "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.89&lon=-77.03"
       }
     },
     "new-york-city": {
@@ -13380,6 +13393,23 @@
                   "text": "10 a.m. and 10 p.m.; NYTIX also lists 1, 4 and 7 p.m."
                 }
               ]
+            },
+            {
+              "label": "Getting around",
+              "steps": [
+                {
+                  "at": "Thursday",
+                  "text": "subways run a regular weekday schedule, with daytime work on parts of the D, F, J, Q, 2, 5 and 6 lines. Buses run less often."
+                },
+                {
+                  "at": "Friday",
+                  "text": "subways and buses run a Sunday schedule, so allow longer waits."
+                },
+                {
+                  "at": "Check first",
+                  "text": "this is from {url:https://www.newyorknews.app/news/mta-christmas-new-years-holiday-service-schedule-2026-subway-bus-lirr-metro-north-2026-12-20|a local news report} of the MTA's 2026 notice (Dec 20). See the MTA app that morning."
+                }
+              ]
             }
           ],
           "bullet": [
@@ -13439,6 +13469,10 @@
             {
               "label": "One big show",
               "text": "{link:radio-city|the Radio City Christmas Spectacular}, from ≈ $180 for 4 on Nov 30, per a local guide; Christmas may cost more. Today at 10 a.m. and 10 p.m.; ticket site NYTIX also lists 1, 4 and 7 p.m."
+            },
+            {
+              "label": "Getting around",
+              "text": "subways and buses run a Sunday schedule today, per {url:https://www.newyorknews.app/news/mta-christmas-new-years-holiday-service-schedule-2026-subway-bus-lirr-metro-north-2026-12-20|a local news report} of the MTA's 2026 notice (Dec 20). Allow longer waits and check the MTA app."
             }
           ],
           "bullet": [
@@ -16459,6 +16493,10 @@
             "text": "the 4 p.m. balloon drop in Gowanus. It's free and over well before bedtime; ask if you need to reserve."
           },
           {
+            "label": "Subway and buses",
+            "text": "on Dec 31, subways run a weekday schedule with extra late trains, and buses run a reduced one. On Jan 1, both run a Sunday schedule. That's from a local news report of the MTA's 2026 notice (Dec 20), so check the MTA app."
+          },
+          {
             "label": "Times Square with kids",
             "text": "free, but viewing areas open at 3 p.m., there are no portable restrooms, and you can't get your spot back if you leave. That's from the Times Square Alliance's FAQ, parts of which are from earlier years. We'd watch its free livestream instead. To see past New Year's Eve balls up close, go by Dec 30: One Times Square is closed Dec 31."
           },
@@ -16496,6 +16534,10 @@
           {
             "label": "New York Public Library listing (not opened)",
             "url": "https://www.nypl.org/events/programs/2026/12/31/noon-years-eve"
+          },
+          {
+            "label": "New York News on the MTA's 2026 holiday notice (read Dec 20)",
+            "url": "https://www.newyorknews.app/news/mta-christmas-new-years-holiday-service-schedule-2026-subway-bus-lirr-metro-north-2026-12-20"
           }
         ]
       },
@@ -16798,6 +16840,14 @@
             "url": "https://mommypoppins.com/kids/whats-open-on-christmas-day-in-nyc-2013-10-things-to-do-with-kids-after-opening-gifts"
           }
         ]
+      },
+      "forecast": {
+        "read": "2026-12-20",
+        "until": "2026-12-22",
+        "label": "Rain on Christmas Eve",
+        "box": "100% chance on Thu, Dec 24; Christmas Day looks drier",
+        "plan": "rain all day Thursday (100% chance), high near 68, so use the rain swap below. On Friday rain is likely before 7 a.m., then partly sunny, high near 43.",
+        "source_url": "https://forecast.weather.gov/MapClick.php?lat=40.758&lon=-73.978"
       }
     },
     "chicago": {
@@ -20481,7 +20531,7 @@
               "steps": [
                 {
                   "at": "Thursday",
-                  "text": "skip the rink. The market, the pageant and the puppet show are all indoors."
+                  "text": "skip the rink and the lit trees. The market, the pageant and the puppet show are all indoors. To fill the gap before the pageant, {link:museum-of-illusions|the Museum of Illusions} is open 10 a.m. to 6 p.m.: ≈ $67 to $109 for 4, per two guides, in place of the skating."
                 },
                 {
                   "at": "Friday",
@@ -22881,7 +22931,15 @@
         "own_bullet": true
       },
       "table_wide_names": true,
-      "sort_outside": true
+      "sort_outside": true,
+      "forecast": {
+        "read": "2026-12-20",
+        "until": "2026-12-22",
+        "label": "Rain on Christmas Eve and Day",
+        "box": "100% chance on Thu, Dec 24, with strong gusts; 70% on Christmas Day",
+        "plan": "rain all day Thursday (100% chance), with gusts as high as 41 mph. On Friday rain is likely before 4 p.m. (70%), high near 46. Use the rain swaps below.",
+        "source_url": "https://forecast.weather.gov/MapClick.php?lat=42.355&lon=-71.065"
+      }
     },
     "las-vegas": {
       "place": "Las Vegas",

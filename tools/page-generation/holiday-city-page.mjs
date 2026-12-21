@@ -26,8 +26,24 @@ const priced = (ev) => ev.cost_low > 0;
 // A part may also carry `from`, so stepped parts (a shrinking "nights left" list) show one at a time.
 const dated = (v, today) => (Array.isArray(v) ? v.filter((p) => typeof p === "string" || (today <= p.until && !(p.from && today < p.from))).map((p) => (typeof p === "string" ? p : p.text)).join(" ") : v ?? "");
 
+// forecast: a dated National Weather Service line for Dec 24 and 25 (12-20: rain all day on Christmas Eve in three cities). It opens the answer
+// box, links the plan's rain swap and repeats at the top of that plan. Forecasts change, so it leaves two days after the read at the latest.
+export const MAX_FORECAST_AGE_DAYS = 2;
+export function validateForecast(city) {
+  const f = city.forecast, errors = [];
+  if (!f) return errors;
+  if (!ISO.test(f.read ?? "") || !ISO.test(f.until ?? "") || f.until < f.read || ageDays(f.read, f.until) > MAX_FORECAST_AGE_DAYS) errors.push(`forecast: read and until must be dates at most ${MAX_FORECAST_AGE_DAYS} days apart`);
+  if (!f.label || !f.box || !f.plan) errors.push("forecast: needs label, box and plan");
+  if (!/^https:\/\/forecast\.weather\.gov\//.test(f.source_url ?? "")) errors.push("forecast: source_url must be the National Weather Service page");
+  if (city.picks.some((p) => p.in_days) && !city.picks.some((p) => p.in_days && RAIN_LINE.test((p.lines ?? []).map((x) => x.label).join("|")))) errors.push("forecast: needs a day plan with a rain line to link to");
+  return errors;
+}
+const RAIN_LINE = /(?:^|\|)(?:Wet|Rain)/;
+const forecastOn = (city, today) => Boolean(city.forecast && city.christmas_days && today >= city.forecast.read && today <= city.forecast.until);
+const forecastSource = (f) => `<a href="${e(f.source_url)}">National Weather Service</a>, read ${short(f.read).replace(" ", "&nbsp;")}`;
+
 export function validateHolidayCity(city) {
-  const errors = [];
+  const errors = validateForecast(city);
   // A dated line without an until date never shows, so it would blank the answer figure's note in silence.
   if (Array.isArray(city.answer_note) && city.answer_note.some((p) => typeof p !== "string" && !ISO.test(p.until ?? ""))) errors.push("answer_note: each dated part needs an until date");
   for (const ev of city.events) {
@@ -714,19 +730,19 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
     const perRow = n === 1 ? 1 : n === 2 || n === 4 || (n === 5 && at > 2) ? 2 : 3;
     return perRow === 3 ? "" : ` class="holiday-plan-${perRow === 1 ? "full" : "half"}"`;
   };
-  const planLine = (x, i, shown) => {
+  const planLine = (x, i, shown, rainId) => {
     // steps: a day in order, one short line per stop with its time first (design and persona P3, New York 12-19).
     const steps = x.steps?.map((st) => `<span class="holiday-plan-step"><strong>${e(st.at)}${st.at.endsWith("?") ? "" : ":"}</strong> ${upper(copy(st.text))}</span>`).join(" ");
     const text = (steps ?? upper(copy(x.text))).replace(/(\d) ([ap]\.m\.)/g, "$1&nbsp;$2");
     const priced = /≈/.test(x.label + text);
-    return `<li${planWidth(x, i, shown)}><strong class="holiday-plan-label">${e(x.label)}</strong> ${priced || /^free/i.test(x.label) ? boldPrices(text).replace(/^Free\b/, "<strong>Free</strong>") : text.replace(/\bfree\b(?![^<]*>)/i, "<strong>$&</strong>")}</li>`;
+    return `<li${rainId && RAIN_LINE.test(x.label) ? ' id="rain-plan"' : ""}${planWidth(x, i, shown)}><strong class="holiday-plan-label">${e(x.label)}</strong> ${priced || /^free/i.test(x.label) ? boldPrices(text).replace(/^Free\b/, "<strong>Free</strong>") : text.replace(/\bfree\b(?![^<]*>)/i, "<strong>$&</strong>")}</li>`;
   };
   const planId = (p) => p.label.toLowerCase().replace(/[^a-z0-9]+/g, "-");
   // fold: lesser options close under one line (fold_label), so the days and the rain plan stay short on a phone (design P2, San Antonio 12-19).
-  const planList = (lines) => `<ul class="holiday-pick-lines">${lines.filter((x) => (x.steps ? !x.until || today <= x.until : copy(x.text))).map(planLine).join("")}</ul>`;
+  const planList = (lines, rainId) => `<ul class="holiday-pick-lines">${lines.filter((x) => (x.steps ? !x.until || today <= x.until : copy(x.text))).map((x, i, shown) => planLine(x, i, shown, rainId)).join("")}</ul>`;
   const planFold = (p) => (p.fold_label ? `<details class="holiday-news-more"><summary>${e(p.fold_label)}</summary>${planList(p.lines.filter((x) => x.fold))}</details>` : "");
   // more: a second dated line under the intro, such as the total for a longer stay.
-  const planBlock = (p) => `        <div class="holiday-plan${p.two_days ? " holiday-plan-two" : ""}"><h3 id="${planId(p)}">Plans for ${e(p.label)}</h3><p>${boldPrices(upper(copy(p.why)))}</p>${copy(p.more) ? `<p>${boldPrices(copy(p.more))}</p>` : ""}${planList(p.lines.filter((x) => !x.fold))}${planFold(p)}</div>\n`;
+  const planBlock = (p) => `        <div class="holiday-plan${p.two_days ? " holiday-plan-two" : ""}"><h3 id="${planId(p)}">Plans for ${e(p.label)}</h3><p>${boldPrices(upper(copy(p.why)))}</p>${copy(p.more) ? `<p>${boldPrices(copy(p.more))}</p>` : ""}${p.in_days && forecastOn(city, today) ? `<p><strong>Forecast:</strong> ${e(city.forecast.plan)} (${forecastSource(city.forecast)}.) Forecasts change, so check again the day before.</p>` : ""}${planList(p.lines.filter((x) => !x.fold), p.in_days && forecastOn(city, today))}${planFold(p)}</div>\n`;
   const picksAll = city.picks.filter((p) => (!p.until || today <= p.until) && !(p.from && today < p.from)).map((p) => {
     const list = p.ids.map(byId).filter((ev) => ev && !closedToday.has(ev.id) && (!p.sensory || today <= ev.sensory_until));
     if (p.lines) return { plan: planBlock(p), inDays: p.in_days };
@@ -803,7 +819,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
 ${events.length ? `      <section id="holiday-answer" class="container answer-box" aria-label="The short answer">
         ${paidMode ? `<p class="holiday-answer-figure"><span>Paid outings: tickets for 4, per outing</span><strong>≈ $${low}${high > low ? ` to $${high}` : ""}</strong><small>${e(answerNote(dated(city.answer_note, today), paid.length))}</small></p>` : city.answer_free_figure && free.length ? `<p class="holiday-answer-figure"><span>${e(city.answer_free_figure.label)}</span><strong>${free.length} of ${events.length} free</strong><small>${e(city.answer_free_figure.note)}</small></p>` : ""}
         ${dateBox}<ul>
-          ${city.answer_dates ? "" : planBullet}${(city.highlights ?? []).filter((h) => byId(h.id) && !closedToday.has(h.id) && highlightOn(h, today)).map((h) => `<li><strong>${daysLinked(h) ? `<a href="#holiday-xmas-title">${e(h.label)}</a>` : e(h.label)}:</strong> ${link(byId(h.id))}${dated(h.note, today) ? `, ${copy(h.note)}` : ""}${daysLinked(h) ? `${openOn(city, today) ? `, plus <a href="#christmas-open">${e(city.christmas_open.box_label ?? "zoos and museums")}</a>${rainPick(city) === city.christmas_open.items[0] ? "" : ` from <strong class="holiday-nowrap">≈&nbsp;$${openSum(city.christmas_open.items[0])} for 4</strong>`}${rainPick(city) ? `; if it rains, the ${e(rainPick(city).name)}, ${rainPick(city).free ? e(rainPick(city).box_note ?? "free") : `≈&nbsp;$${openSum(rainPick(city))}`}` : ""}` : ""}${!city.answer_dates && dinnerOn(city, today) ? `${city.christmas_dinner.own_bullet ? "</li><li>" : ". "}<strong><a href="#christmas-dinner">${city.christmas_dinner.count_label ? e(city.christmas_dinner.count_label) : `${city.christmas_dinner.items.length} places to eat`}</a>${city.christmas_dinner.own_bullet && !city.christmas_dinner.count_label ? " on Christmas Day" : ""}:</strong> ≈&nbsp;$${dinnerShown(city.christmas_dinner, 0)}${city.christmas_dinner.low_note ? ` (${e(city.christmas_dinner.low_note)})` : ""} to $${dinnerShown(city.christmas_dinner, -1)}${city.christmas_dinner.high_note ? ` for 4 (${e(city.christmas_dinner.high_note)}); estimates${city.christmas_dinner.tax_rate == null ? "" : " with tax and tip"}` : ` for 4, estimate ${city.christmas_dinner.tax_rate == null ? "before tax and service" : "with tax and tip"}`}` : ""}` : ""}</li>`).join("")}
+          ${forecastOn(city, today) ? `<li><strong>${e(city.forecast.label)}:</strong> ${e(city.forecast.box)}. <a href="#rain-plan">See the rain plan</a> (${forecastSource(city.forecast)})</li>` : ""}${city.answer_dates ? "" : planBullet}${(city.highlights ?? []).filter((h) => byId(h.id) && !closedToday.has(h.id) && highlightOn(h, today)).map((h) => `<li><strong>${daysLinked(h) ? `<a href="#holiday-xmas-title">${e(h.label)}</a>` : e(h.label)}:</strong> ${link(byId(h.id))}${dated(h.note, today) ? `, ${copy(h.note)}` : ""}${daysLinked(h) ? `${openOn(city, today) ? `, plus <a href="#christmas-open">${e(city.christmas_open.box_label ?? "zoos and museums")}</a>${rainPick(city) === city.christmas_open.items[0] ? "" : ` from <strong class="holiday-nowrap">≈&nbsp;$${openSum(city.christmas_open.items[0])} for 4</strong>`}${rainPick(city) ? `; if it rains, the ${e(rainPick(city).name)}, ${rainPick(city).free ? e(rainPick(city).box_note ?? "free") : `≈&nbsp;$${openSum(rainPick(city))}`}` : ""}` : ""}${!city.answer_dates && dinnerOn(city, today) ? `${city.christmas_dinner.own_bullet ? "</li><li>" : ". "}<strong><a href="#christmas-dinner">${city.christmas_dinner.count_label ? e(city.christmas_dinner.count_label) : `${city.christmas_dinner.items.length} places to eat`}</a>${city.christmas_dinner.own_bullet && !city.christmas_dinner.count_label ? " on Christmas Day" : ""}:</strong> ≈&nbsp;$${dinnerShown(city.christmas_dinner, 0)}${city.christmas_dinner.low_note ? ` (${e(city.christmas_dinner.low_note)})` : ""} to $${dinnerShown(city.christmas_dinner, -1)}${city.christmas_dinner.high_note ? ` for 4 (${e(city.christmas_dinner.high_note)}); estimates${city.christmas_dinner.tax_rate == null ? "" : " with tax and tip"}` : ` for 4, estimate ${city.christmas_dinner.tax_rate == null ? "before tax and service" : "with tax and tip"}`}` : ""}` : ""}</li>`).join("")}
           ${!city.answer_dates && newYearsOn(city, today) ? `<li><strong>New Year&#39;s Eve:</strong> ${e(city.new_years.answer)} (<a href="#new-years-eve">see the list</a>)</li>
           ` : ""}${freeParts.length ? `<li><strong>Free:</strong> ${freeSummary}</li>` : ""}
           ${(foldFreeWith ? [] : freeWith).map((ev) => `<li><strong>${e(ev.free_with)}:</strong> ${link(ev)}</li>`).join("")}

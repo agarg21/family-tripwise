@@ -3069,7 +3069,8 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
 .holiday-picks li { margin-bottom: var(--s-2); }
 /* A day-by-day plan: one divided card on phones, a row of small cards that fills the page width on wider screens. */
 .holiday-plan { margin-block: var(--s-5); }
-.holiday-plan h3 { font-size: var(--t-lg); margin: 0; scroll-margin-top: var(--s-8); }
+.holiday-plan h3 { font-size: var(--t-lg); margin: 0; }
+.holiday-plan :is(h3, #rain-plan) { scroll-margin-top: var(--s-8); }
 .holiday-plan > p { max-width: var(--w-read); margin: var(--s-1) 0 var(--s-3); }
 .holiday-pick-lines { list-style: none; margin: 0; padding: 0 var(--s-4); background: var(--c-surface); border-radius: var(--r-md); box-shadow: var(--shadow-card); }
 .holiday-pick-lines li { max-width: none; padding-block: var(--s-3); text-wrap: pretty; }
