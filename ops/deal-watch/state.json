@@ -6,8 +6,8 @@
       "source_sig": "d3df1a793506eadd",
       "status": "ok",
       "headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
-      "signal_hash": "45c6eafc8fcb560ce33542a9c1046ad9",
-      "set_hash": "686c3fd5f7974cfc85aa550664b0c4f0",
+      "signal_hash": "f2427e00d92cfa32d1023e03db57f5f0",
+      "set_hash": "2d81a7b1093bd471c6133db8f0d4bf0e",
       "signal": [
         "Enjoy special perks and savings made just for Crown & Anchor Society members. Offers ends Jan 4, 2027.",
         "Redeem cruise credit",
@@ -22,9 +22,9 @@
         "are combinable with each other, as well as promotional OBCs, Next Cruise offers instant savings, restricted discounts (for example, Seniors, Residents, Militar…",
         "BOGO60, Free 3rd & 4th, and Europe & Alaska Kicker"
       ],
-      "line_hashes": "3e6590f8 93cf0bbb 2c8978ef 1a4e31ee 80488761 b8e6d519 3ca2678a b0e6e748 831c72e8 430f3288 35e9c012 8c81f8cd c906c2bf bd6f2774 07674471 3232e6c7 3394a2d9 74ac894b 9fb3fdf5 c258f2e8 1a30c8f7 50018a15 a29697e4 d9833c08 88c1465e b3216e06 c8acd7ce e5aa3f9a e184415f 66eba39e ad03c09d b558db64 29fc4b43 88a7ee38 5a5c4160 20111022 ff1a5c4d 945902bc 812f0bd2 d5b151d1",
+      "line_hashes": "3e6590f8 93cf0bbb 2c8978ef 1a4e31ee 80488761 b8e6d519 3ca2678a b0e6e748 831c72e8 430f3288 35e9c012 8c81f8cd c906c2bf bd6f2774 07674471 3232e6c7 3394a2d9 74ac894b 9fb3fdf5 c258f2e8 1a30c8f7 88c1465e b3216e06 c8acd7ce e5aa3f9a e184415f 66eba39e ad03c09d b558db64 29fc4b43 88a7ee38 5a5c4160 20111022 ff1a5c4d 945902bc 812f0bd2 d5b151d1",
       "first_seen_at": "2026-10-29T18:59:45.734Z",
-      "changed_at": "2026-12-17T10:04:43.121Z"
+      "changed_at": "2026-12-21T19:11:14.101Z"
     },
     "great-wolf-deals": {
       "url": "https://www.greatwolf.com/deals",
@@ -356,12 +356,12 @@
       "source_sig": "bd1c7accdecb6e49",
       "status": "ok",
       "headline": "Special Offers",
-      "signal_hash": "ed7f7c6fc796fddb786c7b773b657803",
-      "set_hash": "9f97c8197b3d95e868290179d79d6c37",
+      "signal_hash": "30002ba0e72653b6a4ad1bdb4bef094b",
+      "set_hash": "d7cc9206d51d82f0be80ea8009c8f849",
       "signal": [
         "Free Parking & Access to Cedar Point",
         "Free General Parking",
-        "RENEWAL SPECIAL! Renew 12/1-12/27 and get a free Daily Fast Lane Ultimate to use any day through Labor Day 2027.^",
+        "RENEWAL SPECIAL! Renew 12/1-1/4 and get a free Daily Fast Lane Ultimate to use any day through Labor Day 2027.^",
         "$20 initiation fee due today",
         "Save $10",
         "*Plus processing fee of up to $9.99 & applicable taxes.",
@@ -370,30 +370,30 @@
         "Promo Code",
         "Enter Promo Code"
       ],
-      "line_hashes": "7a48a711 bf54df14 ec5ac9d5 8c428328 9520249b edc9f1ad b4b1a22b c5c9d62b 1a77f051 b1aa8bc3",
+      "line_hashes": "7a48a711 bf54df14 34608b2d 8c428328 9520249b edc9f1ad b4b1a22b c5c9d62b 1a77f051 b1aa8bc3",
       "first_seen_at": "2026-11-06T17:33:41.665Z",
-      "changed_at": "2026-12-07T23:00:16.889Z"
+      "changed_at": "2026-12-21T19:11:26.671Z"
     },
     "atlantis-fall-into-paradise": {
       "url": "https://www.atlantisbahamas.com/fall-into-paradise-offer",
       "source_sig": "2aa6730b6f942847",
       "status": "ok",
       "headline": "Atlantis Bahamas Special Offers",
-      "signal_hash": "9bdb52d69319d08580e57cef0761f3b8",
-      "set_hash": "e9a9671706459f321a7a578f13cc03a8",
+      "signal_hash": "fc960e8ae1263ed61c3ba1e7c15759ee",
+      "set_hash": "cd680088e7b22997cbcf33b029a6562e",
       "signal": [
         "Curated stays with exclusive savings",
-        "Flight + Hotel: Save Up to 40% + Complimentary Daily Breakfast for Two",
-        "Book your flight and hotel together through Atlantis and enjoy up to 40% savings, plus complimentary daily breakfast for two, so every morning in paradise star…",
+        "Flight + Hotel: Save Up to 40%",
+        "Book your flight and hotel together through Atlantis and enjoy up to 40% savings.",
         "Book Now",
         "Save Up to 30% on 2027 Getaways",
         "Start your vacation countdown now and enjoy exclusive savings of up to 30% off.",
         "Those on the front lines including military, teachers, and nurses receive special savings when verified with",
         "Worry Free Hurricane Guarantee"
       ],
-      "line_hashes": "cd95b1bb e0705f92 4ed9c925 1016c81a 09fe2f8f 9ccb4563 0db6cf42 31baef5c",
+      "line_hashes": "cd95b1bb 6c76fcee 3385aae6 1016c81a 09fe2f8f 9ccb4563 0db6cf42 31baef5c",
       "first_seen_at": "2026-10-29T18:59:59.192Z",
-      "changed_at": "2026-12-18T22:53:21.317Z"
+      "changed_at": "2026-12-21T19:11:27.671Z"
     },
     "atlantis-cyber-sale": {
       "url": "https://www.atlantisbahamas.com/offers/cyber-sale",

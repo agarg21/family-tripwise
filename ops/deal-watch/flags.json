@@ -1,4 +1,57 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": []
+  "flags": [
+    {
+      "source_id": "royal-caribbean-promotion-terms",
+      "operator": "Royal Caribbean",
+      "url": "https://www.royalcaribbean.com/terms-and-conditions/promotions?country=USA",
+      "check_id": "royal-caribbean-kids-sail-free",
+      "kind": "changed",
+      "detected_at": "2026-12-21T19:11:14.101Z",
+      "previous_headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
+      "headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
+      "added": [],
+      "removed": [],
+      "added_count": 0,
+      "removed_count": 3
+    },
+    {
+      "source_id": "six-flags-great-america-silver-pass",
+      "operator": "Six Flags Great America",
+      "url": "https://www.sixflags.com/greatamerica/special-offers",
+      "check_id": "six-flags-great-america-2027-silver-pass",
+      "kind": "changed",
+      "detected_at": "2026-12-21T19:11:26.671Z",
+      "previous_headline": "Special Offers",
+      "headline": "Special Offers",
+      "added": [
+        "RENEWAL SPECIAL! Renew 12/1-1/4 and get a free Daily Fast Lane Ultimate to use any day through Labor Day 2027.^"
+      ],
+      "removed": [
+        "RENEWAL SPECIAL! Renew 12/1-12/27 and get a free Daily Fast Lane Ultimate to use any day through Labor Day 2027.^"
+      ],
+      "added_count": 1,
+      "removed_count": 1
+    },
+    {
+      "source_id": "atlantis-fall-into-paradise",
+      "operator": "Atlantis Paradise Island",
+      "url": "https://www.atlantisbahamas.com/fall-into-paradise-offer",
+      "check_id": "atlantis-bahamas-fall-into-paradise",
+      "kind": "changed",
+      "detected_at": "2026-12-21T19:11:27.671Z",
+      "previous_headline": "Atlantis Bahamas Special Offers",
+      "headline": "Atlantis Bahamas Special Offers",
+      "added": [
+        "Flight + Hotel: Save Up to 40%",
+        "Book your flight and hotel together through Atlantis and enjoy up to 40% savings."
+      ],
+      "removed": [
+        "Flight + Hotel: Save Up to 40% + Complimentary Daily Breakfast for Two",
+        "Book your flight and hotel together through Atlantis and enjoy up to 40% savings, plus complimentary daily breakfast for two, so every morning in paradise star…"
+      ],
+      "added_count": 2,
+      "removed_count": 2
+    }
+  ]
 }
