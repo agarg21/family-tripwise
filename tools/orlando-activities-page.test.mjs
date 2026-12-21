@@ -52,7 +52,7 @@ test("theme park floors are dated, sourced and name the third party for Disney",
   const html=orlandoActivityPage();
   assert.deepEqual([4*69,Math.round(4*69.99),3*129+114,3*229+224,4*297,Math.round(4*139.99),Math.round(4*124.99),4*478,Math.round(4*599.99)],[276,280,501,911,1188,560,500,1912,2400]);
   for(const p of parkDays){assert.ok(html.includes(p.url));assert.match(p.read,/^2026-12-/);}
-  assert.match(html,/Reported by GoParkDay on Nov 17, not read from Disney/);assert.match(html,/one day: 4 × \$124\.99/);assert.match(html,/Epic Universe starts at ≈ \$560 for 4 \(4 × \$139\.99\)/);assert.match(html,/≈ \$1,912 over Christmas 2026, per Thrill Data/);assert.doesNotMatch(html,/not yet on public sale/);assert.match(html,/\$501 at Disney \(GoParkDay, Nov 17\)/);assert.match(html,/Your date may cost more/);
+  assert.match(html,/Reported by GoParkDay on Nov 17, not read from Disney/);assert.match(html,/one day: 4 × \$124\.99/);assert.match(html,/Epic Universe starts at ≈ \$560 for 4 \(4 × \$139\.99\)/);assert.match(html,/≈ \$1,912 for 4 over Christmas 2026, per Thrill Data/);assert.doesNotMatch(html,/not yet on public sale/);assert.match(html,/\$501 at Disney \(GoParkDay, Nov 17\)/);assert.match(html,/Your date may cost more/);
 });
 test("leave-and-return answers never become guarantees",()=>{
   const [osc,c,sea]=activities;assert.equal(osc.returnRule,null);assert.equal(sea.returnRule,null);assert.match(c.returnRule,/hand stamp before you leave/);
