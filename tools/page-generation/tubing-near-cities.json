@@ -10,7 +10,7 @@
    "hero_slug": "camelback-winter-aerial-2014",
    "hero_alt": "Aerial view of snow-covered ski trails on Camelback Mountain in the Poconos, with the base area at the foot of the slopes",
    "hero_place": "Camelback Mountain, Tannersville, Pennsylvania, one of the eight parks here, from the air in February 2014: an older photo, not today's conditions.",
-   "subhead": "Eight parks, one of them indoors: how tall kids must be, riding with a parent, and what it costs for four.",
+   "subhead": "Eight parks, one of them indoors: height rules, riding with a parent, and the cost for four.",
    "answer": {
     "label": "Weekend tubing for 4 at Mount Peter",
     "figure": "$196",
@@ -20,7 +20,7 @@
    "bullets": [
     {
      "label": "Christmas Eve",
-     "text": "Big SNOW, indoors, lists 10 a.m. to 6 p.m. Shawnee lists sessions, but its own forecast was rain and 66°F",
+     "text": "Big SNOW, indoors, lists 10 a.m. to 6 p.m., holiday price not listed. Shawnee lists sessions, but its own forecast was rain and 66°F",
      "until": "2026-12-24"
     },
     {
@@ -55,7 +55,11 @@
      "ids": [
       "mount-peter"
      ],
-     "why": "Its Little Tikes hill has a carpet lift. From 33 inches, Camelback allows a double tube with an adult."
+     "why": "Its Little Tikes hill has a carpet lift. From 33 inches, Camelback allows a double tube with an adult.",
+     "dated": {
+      "until": "2026-12-28",
+      "text": "Camelback's tubing was not open on Dec 21."
+     }
     },
     {
      "label": "Preschooler riding with you",
@@ -85,7 +89,11 @@
      "ids": [
       "campgaw"
      ],
-     "why": "24 straight-line miles from Midtown; $39 a weekend session."
+     "why": "24 straight-line miles from Midtown; $39 a weekend session.",
+     "dated": {
+      "until": "2026-12-28",
+      "text": "Campgaw was not open yet on Dec 21."
+     }
     },
     {
      "label": "Lowest weekend price we could read",
@@ -93,7 +101,11 @@
       "holiday-mountain"
      ],
      "why": "$120 for four single tubes, Friday to Sunday. Mount Peter is $196 and Shawnee $216.",
-     "price_pick": true
+     "price_pick": true,
+     "dated": {
+      "until": "2026-12-28",
+      "text": "Holiday Mountain was not open yet on Dec 21."
+     }
     }
    ],
    "conditions_links": {
@@ -167,7 +179,7 @@
      "status": {
       "open": true,
       "read": "2026-12-21",
-      "note": "Its Dec 14 report said tubing was open on weekends. Its shop lists no sessions Dec 22 to 25, then five a day from Dec 26 to Jan 3",
+      "note": "Its Dec 14 report said open on weekends; its shop has no sessions Dec 22 to 25, then five a day to Jan 3",
       "alert": {
        "until": "2026-12-25",
        "text": "next sessions Dec 26"
@@ -222,7 +234,7 @@
        "$12"
       ]
      ],
-     "price_note": "The prices above are for non-holiday weekdays, $119.96 + tax for four. Weekends and holidays, Dec 24 to Jan 1 included, cost a different price its page doesn't show. No season is named, and its list of holiday dates looks like an earlier season's.",
+     "price_note": "$119.96 + tax for four on non-holiday weekdays. Weekends and holidays, Dec 24 to Jan 1 included, cost a different price its page doesn't show. No season is named.",
      "table_price": "$29.99 + tax a person, weekday",
      "table_detail": "$119.96 + tax for 4. Weekend and holiday price not on its page.",
      "sources": [
@@ -263,7 +275,7 @@
       },
       {
        "until": "2026-12-31",
-       "text": "Dec 26–30: 9 a.m. to 9 p.m.; Dec 31: 10 a.m. to 6 p.m. No Jan 1 or 2 hours listed"
+       "text": "Dec 26–30: 9 a.m. to 9 p.m.; Dec 31: 10 a.m. to 6 p.m. No Jan 1 hours listed"
       }
      ],
      "book": {
@@ -348,7 +360,7 @@
       },
       {
        "until": "2027-01-01",
-       "text": "Dec 26 to Jan 1: starts at 9:30 and 11 a.m., 12:30 and 2 p.m.; 3:30 and 5:30 p.m. only if night skiing is open"
+       "text": "Dec 26 to Jan 1: starts at 9:30 and 11 a.m., 12:30 and 2 p.m.; 3:30 and 5:30 p.m. only if night skiing is open; skiing hadn't started as of Dec 21"
       }
      ],
      "book": {

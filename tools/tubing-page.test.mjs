@@ -43,13 +43,13 @@ test("G16 (12-21): Christmas week says which parks run, and dated lines leave", 
   const now = flat("2026-12-21");
   assert.match(now, /Mount Peter, family of 4, Dec 26 to Jan 3 \$196/);
   assert.match(now, /Already running this winter, checked Dec 21: Mount Peter \(next sessions Dec 26\), Big SNOW American Dream and Shawnee Mountain \(next listed day Dec 24\)/);
-  assert.match(now, /Not open yet, checked Dec 21: Blue Mountain \(about Dec 23\) and 4 others, no date yet\. Date from the Pocono tourism board; it can move/);
+  assert.match(now, /Not open yet, checked Dec 21: Blue Mountain \(about Dec 23, says the Pocono tourism board\) and 4 others with no date/);
   assert.doesNotMatch(now, /OnTheSnow/);
   assert.match(now, /Christmas Eve: .*Christmas Day: /);
   assert.match(flat("2026-12-23"), /The Pocono tourism board expected it around Dec 23/);
   assert.doesNotMatch(flat("2026-12-26"), /Christmas (Eve|Day): |next sessions Dec 26|next listed day|66°F/);
   assert.match(flat("2027-01-04"), /Weekend tubing for 4 at Mount Peter \$196/);
-  assert.doesNotMatch(flat("2027-01-04"), /family of 4, Dec 26|Dec 26 to Jan 1:|checked Dec 21|Not listed for Dec 24/);
+  assert.doesNotMatch(flat("2027-01-04"), /family of 4, Dec 26|Dec 26 to Jan 1:|checked Dec 21|Not listed for Dec 24|not open (yet )?on Dec 21/);
   // Nothing says "now" once the statuses age out (Dec 29 on).
   for (const day of ["2026-12-29", "2027-01-04", "2027-01-19"]) assert.doesNotMatch(flat(day), /open now|once it opens|already running|Tubing has started|come first/i, day);
   assert.match(now, /Not listed for Dec 24 to Jan 1/);
