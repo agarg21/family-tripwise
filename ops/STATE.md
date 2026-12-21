@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-20 transactions=22
-run: {id: 2026-12-21T03:04Z, started_at: 2026-12-21T03:04Z}
-last_public_release: 9fe121b7 12-20 rain forecast + rain plans on NYC, Boston, DC Christmas pages, NYC transit; before: 71995bac Jan 4 deploy fix
+today: 2026-12-20 transactions=23
+run: none
+last_public_release: 571d9a39 12-20 storm, rain and cold lines on the Orlando and Chicago Christmas pages, SA holiday buses; before: 9fe121b7 rain on NYC, Boston, DC
 active: none
 
 ## Holds (what, unblock)
@@ -33,6 +33,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 145 in 12-20 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-21 03Z run (Dec 20 ET) G16 (live 571d9a39): Orlando (Dec 24 storms 80%) and Chicago (Dec 23 rain 100%, Dec 24 high 29) Christmas pages open with a dated forecast line. Chicago's ZooLights moves to Monday, totals follow (≈ $178 to $194); New Year's Eve bridge closures; SA holiday bus schedule. Integrity PASS_WITH_P3 (c3), persona 3.83, 3.83, 3.75, design 3.57 (D34). NEXT: Dec 21 after 06:00 ET: G05 sweep; Dec 22: refresh `forecast` on all 5 cities (HOLDS), or the warnings vanish Dec 23.
 - 12-21 02Z run (Dec 20 ET) G16 (live 9fe121b7): Christmas Eve rain (NWS 90 to 100%) on the NYC, Boston and DC Christmas pages: dated answer-box line linked to the rain plan (`forecast` field, leaves after Dec 22 unless refreshed); NYC rain route, transit for Dec 24, 25, 31, Jan 1 (news report of MTA notice). Integrity PASS_WITH_P3, persona 3.83, design 4.05. NEXT: Dec 21 after 06:00 ET: G05 sweep; refresh `forecast` (HOLDS Dec 22), add Orlando + Chicago; then SA and Chicago holiday transit.
 - 12-21 01Z run (Dec 20 ET) G16 rollover (live 71995bac): the Jan 4 deploy would have failed; now rehearsed clean. From Jan 4 the home page links the holiday hotel study; Chicago teens price note is under 30 words. Trend flag 'Caroling on 5th' dropped (no organizer page found). Integrity PASS_WITH_P3, persona teens 4.08, home 4.0, design 4.14, 4.0. NEXT: Dec 21 after 06:00 ET: G05 sweep; HOLDS due Dec 21-22 (NYC Harry Potter prices hide Dec 23).
-- 12-21 00Z run (Dec 20 ET) G16 P2 (live 1981519f): Orlando Christmas Dec 26-30 plan: Wed Dec 30 adds an optional 10 a.m. Orlando Science Center (≈ $102 for 4 online, osc.org read Dec 20; open that Wednesday for the school break), lede says so. Integrity PASS_WITH_P3, persona 3.92 (c2), design 4.1. 
