@@ -125,7 +125,7 @@ test("post text is copied from the record: every paragraph is a title, record fi
         assert.ok(ok, `${r.id} ${platform}: "${para}" is not from the record`);
       }
       assert.ok(v.text.length <= LIMITS[platform].text, `${r.id} ${platform} over limit`);
-      if (platform !== "pinterest") assert.match(v.text, /Checked on (the official page|[a-z0-9.-]+(?: and local news sites)? on) [A-Z][a-z]+ \d{1,2}(, \d{4})?[:.]/, `${r.id} ${platform} keeps the dated check line`);
+      if (platform !== "pinterest") assert.match(v.text, /Checked on (the official page|[a-z0-9.-]+(?: and (?:local|theme-park) news sites)? on) [A-Z][a-z]+ \d{1,2}(, \d{4})?[:.]/, `${r.id} ${platform} keeps the dated check line`);
       if (r.kind === "deal") assert.ok(platform === "pinterest" || v.text.includes(r.title), `${r.id} ${platform} keeps the title`);
       if (r.kind === "deal") assert.ok(v.text.includes(r.short[0]), `${r.id} ${platform} keeps the deal headline and its caveats`);
     }
@@ -286,7 +286,7 @@ test("event posts stay about 350 characters and follow title → when → cost �
     assert.match(parts[1], /^When: /);
     assert.match(parts[2], /^Cost: /);
     assert.equal(parts[3], r.catch);
-    assert.match(parts[4], /^Checked on [a-z0-9.-]+(?: and local news sites)? on [A-Z][a-z]+ \d{1,2}\.$/);
+    assert.match(parts[4], /^Checked on [a-z0-9.-]+(?: and (?:local|theme-park) news sites)? on [A-Z][a-z]+ \d{1,2}\.$/);
     assert.doesNotMatch(body, /\bUSD\b/);
     const v = variants(r, `x-${r.id}`);
     assert.equal(v.facebook.text, body);
