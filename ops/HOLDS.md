@@ -2,7 +2,7 @@
 Format: `- <act-from date ET or "owner"> | <what; unblock>`. One line per subject; overwrite, never append a second line for the same subject.
 Each run: `node tools/holds-due.mjs` prints only the lines due today (read those, not the whole file). When a hold is done, delete its line; when it moves, change its date. Owner lines belong to an owner session.
 
-- 2026-12-21 | FORECAST: refresh `forecast` (NYC, Boston, DC, Orlando, Chicago; leaves after Dec 22), every "read Dec 20"/"on Dec 20" chance in those 5 cities' plans (DC, Orlando 'Storms?', Chicago Wed) by Dec 22, again Dec 23 and 24; how: docs/research/christmas-eve-storm-transit-2026-12-20.md. Drop `forecast` after Dec 25.
+- 2026-12-21 | FORECAST: refresh `forecast` (NYC, Boston, DC, Orlando, Chicago; SA from KSAT, NWS copies were stale; leaves after Dec 22), every "read Dec 20"/"on Dec 20" chance in those 5 cities' plans (DC, Orlando and SA 'Storms?', Chicago Wed) by Dec 22, again Dec 23 and 24; how: docs/research/christmas-eve-storm-transit-2026-12-20.md. Drop `forecast` after Dec 25.
 - 2026-11-28 | Colorado/Utah manual re-reads (Vail childcare, Keystone + Heavenly hours, Copper tubing/tickets, Crested Butte basecamp, Snowbird tickets) ride the weekly resort-facts artifact (G19). Alta tickets unread; Alta opening chip neutral.
 - 2026-12-31 | LV teens (586d1446): after Dec 31 drop "Until Dec 31, 2026" Neon $75 and "Before January 1" $198; Bellagio holiday display ends Jan 2; X-Scream closure re-read.
 - 2026-12-26 | G19 West: Stevens Pass Nordic Center dates TBD; Alyeska unread. Telluride: its page still says "target Dec 11" (no opening confirmed); re-read with the Dec 26 artifact.
