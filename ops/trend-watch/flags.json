@@ -35,6 +35,86 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-69cad1de86",
+      "city": "San Antonio",
+      "title": "Instagram, Facebook rolling out new safety measures for teens after $18 billion settlement",
+      "links": [
+        {
+          "outlet": "KSAT 12 (local news)",
+          "url": "https://www.ksat.com/news/local/2026/12/21/instagram-facebook-rolling-out-new-safety-measures-for-teens-after-18-billion-settlement/",
+          "published": "2026-12-21T17:43Z"
+        }
+      ],
+      "first_seen": "2026-12-21T17:51Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio (local outlet)",
+          "family:for teens"
+        ],
+        "novelty": [
+          "new",
+          "first",
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:instagram"
+        ],
+        "actionable": [
+          "price:$1"
+        ]
+      },
+      "matched_terms": [
+        "for teens",
+        "new",
+        "first",
+        "instagram"
+      ],
+      "score": 8,
+      "priority": "normal"
+    },
+    {
+      "id": "t-50da1ed371",
+      "city": "San Antonio",
+      "title": "Wondering how to celebrate the holidays in San Antonio? Here's a list of 2026 events.",
+      "links": [
+        {
+          "outlet": "San Antonio Report",
+          "url": "https://sanantonioreport.org/2026-holiday-season-events-san-antonio/",
+          "published": "2026-12-21T17:21Z"
+        }
+      ],
+      "first_seen": "2026-12-21T17:51Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:holidays,holiday,zoo"
+        ],
+        "novelty": [
+          "new",
+          "first",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve",
+          "place:zoo lights"
+        ]
+      },
+      "matched_terms": [
+        "holidays",
+        "holiday",
+        "zoo",
+        "lights",
+        "new year's eve",
+        "new",
+        "first",
+        "2026"
+      ],
+      "score": 8,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
