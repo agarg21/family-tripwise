@@ -41,10 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l6dc51e8aab21": "2026-12-21T16:00Z",
-    "tb987761310d4": "2026-12-21T16:00Z",
-    "l1b6f36ba6dfe": "2026-12-21T16:00Z",
-    "td904d467e200": "2026-12-21T16:00Z",
     "l22b2aa821631": "2026-12-21T17:00Z",
     "tf24ac8550fa8": "2026-12-21T17:00Z",
     "l99d67987dde1": "2026-12-21T17:00Z",
@@ -526,9 +522,20 @@
     "l6c286433c6b7": "2026-12-26T15:00Z",
     "t35e2107398d6": "2026-12-26T15:00Z",
     "l0a06c1a2fe7e": "2026-12-26T15:00Z",
-    "t7570e5cc049a": "2026-12-26T15:00Z"
+    "t7570e5cc049a": "2026-12-26T15:00Z",
+    "lebd5bcc9dc4f": "2026-12-26T16:00Z",
+    "t4379501f7593": "2026-12-26T16:00Z",
+    "l0522233b4ff5": "2026-12-26T16:00Z",
+    "tb78fa0686dce": "2026-12-26T16:00Z",
+    "le501a3e71cd4": "2026-12-26T16:00Z",
+    "tf52a6499d8c6": "2026-12-26T16:00Z",
+    "l7fe7fcb654ca": "2026-12-26T16:00Z",
+    "tc8881050bb82": "2026-12-26T16:00Z"
   },
   "recent": [
+    {"k":"7fe7fcb654ca","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/santa-drops-literally-surprise-patients-methodist-childrens-hospital-christmas-elves-rappelling-window-washers-san-antonio-holiday-cheer/273-bdf7a868-de58-4021-b525-1a3d37be3c3c","h":"Santa drops in — literally — to surprise patients at Methodist Children's Hospital","p":"2026-12-21T15:59Z","fs":"2026-12-21T16:04Z","t":"2026-12-21T15:59Z","s":5,"g":{"fit":["city:San Antonio (local outlet)","family:children's","topic:santa"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"e501a3e71cd4","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/arts/every-festive-cosplayer-we-saw-at-holiday-matsuri-in-orlando/","h":"Every festive cosplayer we saw at Holiday Matsuri in Orlando","p":"2026-12-21T15:58Z","fs":"2026-12-21T16:04Z","t":"2026-12-21T15:58Z","s":6,"g":{"fit":["city:Orlando","topic:holiday"],"novelty":["first","published<24h"],"actionable":[]}},
+    {"k":"ebd5bcc9dc4f","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/getting-home-for-the-holidays-without-a-headache/","h":"Getting home for the holidays without a headache","p":"2026-12-21T15:17Z","fs":"2026-12-21T16:04Z","t":"2026-12-21T15:17Z","s":3,"g":{"fit":["city:New York City (local outlet)","topic:holidays,holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"c8bdbe9a2d59","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/early-addition-guess-whats-in-parents-travel-mugs-at-their-kids-soccer-games","h":"Early Addition: Guess what's in parents' travel mugs at their kids' soccer games?","p":"2026-12-21T14:34Z","fs":"2026-12-21T15:04Z","t":"2026-12-21T14:34Z","s":3,"g":{"fit":["city:New York City (local outlet)","family:parents"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"0a06c1a2fe7e","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/texas/beaumont-csection-texas-childrens-hospital-houston-doctor/285-f229319f-1e0b-49a2-9bf0-3ff063283421","h":"Houston doctor flies to Beaumont after scheduled C-section takes dangerous turn","p":"2026-12-21T14:34Z","fs":"2026-12-21T15:04Z","t":"2026-12-21T14:34Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","family:children's"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"b0fb9ff8e690","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/21/revolutions-snow-crusher-joins-chicagos-delicious-winter-beer-lineup/","h":"Revolution's Snow Crusher Joins Chicago's Delicious Winter Beer Lineup","p":"2026-12-21T14:30Z","fs":"2026-12-21T15:04Z","t":"2026-12-21T14:30Z","s":4,"g":{"fit":["city:Chicago","topic:snow"],"novelty":["published<24h"],"actionable":[]}},
@@ -548,9 +555,6 @@
     {"k":"d87a2eb295a7","c":"New York City","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/community/jourdanton-band-students-miss-macys-thanksgiving-day-parade-postponement-invited-back-next-year-holiday/273-6704e796-01f9-4dac-b210-b0b5dc77168a","h":"Jourdanton band students miss Macy's Thanksgiving Day Parade after postponement, invited back next year","p":"2026-12-21T05:16Z","fs":"2026-12-21T06:04Z","t":"2026-12-21T05:16Z","s":6,"g":{"fit":["city:New York City","topic:thanksgiving,parade"],"novelty":["published<24h"],"actionable":["date:thanksgiving day","place:macy's thanksgiving day parade"]},"e":["macy's thanksgiving day parade"]},
     {"k":"82f32d56f253","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/holiday-travel-rush-could-collide-widespread-storms-threatening-delays/","h":"Holiday travel rush could collide with widespread storms, threatening delays","p":"2026-12-21T04:44Z","fs":"2026-12-21T06:04Z","t":"2026-12-21T04:44Z","s":3,"g":{"fit":["city:New York City (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"0b5e0a881dfd","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/holiday-travelers-could-be-impacted-by-storms-across-the-country/","h":"Holiday travelers could be impacted by storms across the country","p":"2026-12-21T04:40Z","fs":"2026-12-21T06:04Z","t":"2026-12-21T04:40Z","s":3,"g":{"fit":["city:New York City (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"7849f5013737","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/surfing-santas-2026-christmas-eve-cocoa-beach/74753587","h":"Surfing Santas hit Cocoa Beach for 17th annual Christmas Eve tradition","p":"2026-12-21T03:42Z","fs":"2026-12-21T06:04Z","t":"2026-12-21T03:42Z","s":6,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve","place:cocoa beach"]},"e":["cocoa beach"]},
-    {"k":"48f8b39413c3","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/orlando-science-center-announces-return-cosmic-concerts-january-2027/XC46T4F6OZFU5G2X52P6JG3I2A/","h":"Orlando Science Center announces return of Cosmic Concerts for January 2027","p":"2026-12-21T02:54Z","fs":"2026-12-21T03:04Z","t":"2026-12-21T02:54Z","s":8,"g":{"fit":["city:Orlando","topic:lights"],"novelty":["announces","published<24h"],"actionable":["date:january 16","place:orlando science center"]},"e":["orlando science center"],"f":"t-946fc5d250","pr":"normal"},
-    {"k":"5ac0a04c90a3","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/life/people/reward-increased-290000-lina-khils-family-continues-seeking-answers-5-years-later-san-antonio-texas/273-ff95b140-5c9d-4165-8f86-01e982c94ebe","h":"'We're trying our best to find you.' | Reward increased to $290,000 as Lina Khil's family continues seeking answers 5 y…","p":"2026-12-21T01:36Z","fs":"2026-12-21T03:04Z","t":"2026-12-21T01:36Z","s":5,"g":{"fit":["city:San Antonio (local outlet)","family:family"],"novelty":["published<24h"],"actionable":["date:sunday","price:$2"]}},
-    {"k":"32562ca521d1","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego/chicano-park-holiday-toy-giveaway/","h":"Hundreds of toys distributed at Chicano Park event","p":"2026-12-21T01:18Z","fs":"2026-12-21T03:04Z","t":"2026-12-21T01:18Z","s":5,"g":{"fit":["city:San Diego","family:children"],"novelty":["published<24h"],"actionable":["place:chicano park"]},"e":["chicano park"]}
+    {"k":"7849f5013737","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/surfing-santas-2026-christmas-eve-cocoa-beach/74753587","h":"Surfing Santas hit Cocoa Beach for 17th annual Christmas Eve tradition","p":"2026-12-21T03:42Z","fs":"2026-12-21T06:04Z","t":"2026-12-21T03:42Z","s":6,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve","place:cocoa beach"]},"e":["cocoa beach"]}
   ]
 }
