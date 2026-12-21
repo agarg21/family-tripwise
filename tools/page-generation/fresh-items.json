@@ -2563,7 +2563,7 @@
       "city": "San Antonio",
       "title": "New Year's Eve at noon in San Antonio: kids' balloon drop with lunch, about $20 for 2 kids",
       "when": "Thursday, December 31, 2026, 11:30 a.m. to 1 p.m., with balloons at noon. Chicken N Pickle, 5215 UTSA Blvd, on the northwest side.",
-      "cost": "$10 a child, meal included, so about $20 for 2 kids. No adult price is listed; adults' food is extra.",
+      "cost": "$10 a child, meal included, so about $20 for 2 kids. No adult price is listed, so ask what adults pay.",
       "booking": "The venue's calendar lists the party but not a ticket link, so call first to ask about booking.",
       "family": "A kids' DJ and games before the noon drop. San Antonio Things To Do, a local guide, says it is for ages 12 and under. Free instead: Hemisfair's Kids Countdown downtown, 6 to 8 p.m. the same day.",
       "official_url": "https://chickennpickle.com/san-antonio-events/",
@@ -2587,7 +2587,7 @@
       "post": {
         "when": "Thu Dec 31, 11:30 a.m. to 1 p.m. Chicken N Pickle, 5215 UTSA Blvd.",
         "cost": "$10 a child with a meal, about $20 for 2 kids.",
-        "catch": "No adult price is listed; adults' food is extra. Call first to ask about booking.",
+        "catch": "No adult price is listed. Call first to ask what adults pay and how to book.",
         "chip": "Balloons drop at noon, after a kids' DJ and games."
       }
     },

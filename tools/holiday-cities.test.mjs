@@ -1463,7 +1463,7 @@ test("Boston Dec 14-15 reads: free and priced outings, Christmas days by day, pa
   for (const id of ["edaville", "sowa-market", "snowport"]) assert.equal(card(id, "2026-12-28"), "", id);
 });
 
-test("New Year's Eve tables (read Dec 16): San Antonio and San Diego times and costs, lead the page from Dec 26, leave after Dec 31", () => {
+test("New Year's Eve tables (read Dec 16 to 21): San Antonio and San Diego times and costs, lead the page from Dec 26, leave after Dec 31", () => {
   const section = (html) => html.match(/<section class="container page-section" aria-labelledby="new-years-eve">[^]*?<\/section>/)?.[0] ?? "";
   const sa = (day) => holidayCityPage("san-antonio", data, day);
   const sdPage = (day) => holidayCityPage("san-diego", data, day);
@@ -1471,10 +1471,10 @@ test("New Year's Eve tables (read Dec 16): San Antonio and San Diego times and c
   assert.match(t, /Kids Countdown at Hemisfair[^]*countdown at 8 p\.m\.[^]*Free[^]*Fireworks 9:15 p\.m\.[^]*Fireworks 10 p\.m\.; park open to 11 p\.m\.[^]*From ≈ \$140[^]*Rock the Clock[^]*≈ \$120/);
   assert.equal(Math.round(4 * 29.99), 120);
   // Dec 21: two noon parties lead the table; the unconfirmed ones stay in the tips, named as such.
-  assert.match(t, /LEGOLAND Noon Year[^]*ball drop at noon[^]*From ≈ \$88[^]*Noon balloon drop[^]*≈ \$20[^]*Kids Countdown at Hemisfair/);
+  assert.match(t, /LEGOLAND Noon Year[^]*ball drop at noon[^]*From ≈ \$88[^]*Noon balloon drop[^]*≈ \$20 for 2 kids[^]*Kids Countdown at Hemisfair/);
   assert.equal(Math.round(4 * 21.99), 88);
   assert.equal(Math.round(4 * 16.99), 68);
-  assert.match(t, /couldn(?:&#39;|')t confirm either[^]*Not confirmed:<\/strong> The DoSeum/);
+  assert.match(t, /Not confirmed:<\/strong> three more noon parties/);
   assert.equal(Math.round(2 * 109.99 + 2 * 49.99), 320);
   const d = section(sdPage("2026-12-16"));
   assert.match(d, /≈ \$68[^]*From ≈ \$276[^]*≈ \$60 to \$120[^]*From ≈ \$240/);
@@ -2104,7 +2104,9 @@ test("answer_dates (all 8 cities; Dec 20): rows in date order, each linked to a 
     assert.equal(ids("2027-01-03"), "jan-1-to-3", slug);
     assert.doesNotMatch(holidayCityPage(slug, data, "2027-01-04"), /holiday-dates"><p/, slug);
     // The New Year's Eve row's figures are its section's own, and it names no unpriced paid option.
-    const nye = data.cities[slug].new_years, costs = nye.items.map((x) => x.cost ?? "").concat(nye.items.filter((x) => x.card_cost).map((x) => `≈ $${data.cities[slug].events.find((ev) => ev.id === x.id).cost_low}`));
+    const nye = data.cities[slug].new_years, costs = nye.items.map((x) => (x.cost ?? "").replace(/ for 2 kids$/, "")).concat(nye.items.filter((x) => x.card_cost).map((x) => `≈ $${data.cities[slug].events.find((ev) => ev.id === x.id).cost_low}`));
+    // A kids-only price says so in the answer box too.
+    assert.equal(/for 2 kids/.test(nye.answer_short), nye.items.some((x) => / for 2 kids$/.test(x.cost ?? "") && nye.answer_short.includes(x.cost)), slug);
     for (const [figure] of nye.answer_short.matchAll(/≈ \$\d+/g)) assert.ok(costs.includes(figure), `${slug} ${figure}`);
     assert.doesNotMatch(nye.answer_short, /SeaWorld|LEGOLAND/, slug);
     // Fireworks only when the section lists them free at that hour (Boston, 7 p.m.).

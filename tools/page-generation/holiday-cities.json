@@ -9440,19 +9440,19 @@
         "items": [
           {
             "name": "LEGOLAND Noon Year's Eve",
-            "place": "LEGOLAND Discovery Center, Rivercenter mall, downtown",
+            "place": "LEGOLAND Discovery Center, downtown",
             "url": "https://www.legolanddiscoverycenter.com/san-antonio/whats-inside/events/noon-year-s-eve-celebration/",
             "when": "11 a.m. to 3 p.m.; ball drop at noon",
             "cost": "From ≈ $88",
-            "note": "from $21.99 each online; Texas residents from ≈ $68. Garage $3 for 2 hours, validated at the desk"
+            "note": "from $21.99 each online, more on the day; fees and tax not stated"
           },
           {
             "name": "Noon balloon drop",
             "place": "Chicken N Pickle, 5215 UTSA Blvd, northwest side",
             "url": "https://chickennpickle.com/san-antonio-events/",
             "when": "11:30 a.m. to 1 p.m.; balloons at noon",
-            "cost": "≈ $20",
-            "note": "2 kids at $10, their meal included; no adult price listed"
+            "cost": "≈ $20 for 2 kids",
+            "note": "$10 a child, meal included; no adult price listed, so ask"
           },
           {
             "id": "holidays-at-hemisfair",
@@ -9498,7 +9498,7 @@
         "tips": [
           {
             "label": "Our pick for under 6",
-            "text": "the Chicken N Pickle balloon drop. It's the cheaper noon party, lunch is included for the kids, and you're done by 1 p.m., in time for a nap."
+            "text": "the Chicken N Pickle balloon drop. It's $10 a child with a meal, and you're done by 1 p.m., in time for a nap. Call first to ask if you need to book and what adults pay."
           },
           {
             "label": "Our free pick",
@@ -9506,11 +9506,7 @@
           },
           {
             "label": "At LEGOLAND",
-            "text": "book entry between 10 and 11:30 a.m. and be inside by 11:45, the center says. It's aimed at ages 3 to 12. Its page gives Dec 31 but no year, so check your ticket's date."
-          },
-          {
-            "label": "Free at noon, per local guides",
-            "text": "Leon Valley Public Library, 11 a.m. to 12:30 p.m. (sign up, 45 places counting adults), and Chick-fil-A at 2203 SE Loop 410, 11:30 a.m. We couldn't confirm either with the host, so call first."
+            "text": "book entry between 10 and 11:30 a.m. and be inside by 11:45, the center says. Best for ages 3 to 12. Texas residents pay from ≈ $68, and the Rivercenter garages cost $3 for 2 hours if you show your parking ticket at the desk. Its page gives Dec 31 but no year, so check your ticket's date."
           },
           {
             "label": "Getting downtown",
@@ -9522,7 +9518,7 @@
           },
           {
             "label": "Not confirmed",
-            "text": "The DoSeum's Kids Countdown. Two local guides list it for 10 a.m. to 1 p.m., $25 each, but the museum's own event page we found is last year's, which sold out."
+            "text": "three more noon parties. The DoSeum's hours page lists a Kids Countdown, but we found no 2026 time or tickets; two local guides say 10 a.m., $25 each. The guides also list free ones at Leon Valley Public Library (11 a.m., sign up) and Chick-fil-A, 2203 SE Loop 410 (11:30 a.m.). Call first."
           }
         ],
         "read": "2026-12-16",
@@ -9542,6 +9538,10 @@
           {
             "label": "Chicken N Pickle",
             "url": "https://chickennpickle.com/san-antonio-events/"
+          },
+          {
+            "label": "Hemisfair holiday guide",
+            "url": "https://hemisfair.org/2026/11/25/the-ultimate-guide-to-holiday-events-at-hemisfair/"
           },
           {
             "label": "San Antonio Parks Foundation",
@@ -9584,7 +9584,7 @@
             "url": "https://fun4alamokids.com/Whats-Happening/New-Year-Events/"
           }
         ],
-        "sources_note": "the noon parties and local guides Dec 21, VIA Dec 20"
+        "sources_note": "the noon parties, Hemisfair's guide and the local guides Dec 21, VIA Dec 20"
       },
       "christmas_dinner": {
         "row": {
