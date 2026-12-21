@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-21 transactions=4
-run: {id: 2026-12-21T10:03Z, started_at: 2026-12-21T10:03Z}
-last_public_release: f03b9d12 12-21 Chicago ski page, open hills in Christmas week; before: 31dc0ff9 Boston + Chicago Christmas forecast
+today: 2026-12-21 transactions=5
+run: none
+last_public_release: e8764dad 12-21 San Diego zoo and Safari Park Christmas-week hours, Chicago Rate Field lights hours; before: f03b9d12 Chicago ski page
 active: none
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 145 in 12-20 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-21 10Z run (Dec 21 ET) G16 (live e8764dad): San Diego Zoo and Safari Park now show the 9 a.m. to 8 p.m. posted to Dec 23 (the guides said no hours were posted), Chicago Rate Field lights run to 10 p.m. Fri to Sun at $29.99 to $39.99 per car. San Diego kids guide headings restyled. Integrity PASS_WITH_P3 (c2), persona 3.75 to 3.92, design 3.86 to 4.14. Great Wolf flag and 2 trend flags closed. NEXT: after 06:00 ET G05 sweep; then Monday page audit and rollover rehearsal.
 - 12-21 09Z run (Dec 21 ET) G16 calendar row 12 (live f03b9d12): Chicago ski page says 4 of 5 hills are open (Villa Olivia delayed), with Dec 24-25 hours and the Alpine Valley beginner day first ($196 tickets, ≈ $627 all in, for 4). Integrity PASS_WITH_P3 (c2), persona 3.75, design 3.57 (D34). NEXT: new deal-watch flag first (G09w); after 06:00 ET G05 sweep; Monday page audit and rollover rehearsal; 2 normal trend flags.
 - 12-21 08Z run (Dec 21 ET) G16 (live 31dc0ff9): Boston and Chicago Christmas forecast. Boston leads with the rain-day museum (≈ $67 to $109 for 4) to Dec 23, skating if dry; Chicago says ZooLights tonight, not Wednesday (rain 100%). Integrity PASS_WITH_P3 (c2), persona 3.67 and 3.83, design 3.57 and 3.71 (D34). Heart-attack trend flag closed (not an outing). NEXT: after 06:00 ET G05 sweep (commit the daily refresh); then Monday page audit and rollover rehearsal.
-- 12-21 07Z run (Dec 21 ET) G16 (live 6cdffa5e): NYC, DC, Orlando Christmas forecast re-read from the public weather pages: Orlando Dec 24 90%, DC rain Wed afternoon to Thu, NYC Christmas Day no rain listed; DC's Wednesday card now warns before ZooLights; no old chance shows on Dec 24. Integrity PASS_WITH_P3 (c2), persona 3.81, design 3.86, 3.86, 3.57 (D34). NEXT: Boston + Chicago forecast by Dec 22; after 06:00 ET G05 sweep.
