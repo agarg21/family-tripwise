@@ -145,11 +145,9 @@
   {
    "page": "where-to-stay/chicago-family-hotels.html",
    "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
+   "failing_checks": [],
    "signals": {
-    "words": 4945,
+    "words": 4957,
     "photos": 1,
     "long_paragraphs_above_fold": 2,
     "not_stated": 0,
@@ -168,60 +166,21 @@
     "clicks": 0,
     "position": 52.08
    },
-   "score": 69,
+   "score": 77,
    "reasons": [
-    "-8 site check og",
     "-12 oldest dated fact 2026-07-23 (151 days; 1 over 90)",
     "-8 2 paragraph(s) over 30 words above the first section",
     "-3 one photo"
    ],
-   "priority": 275.9,
+   "priority": 204.7,
    "rank": 1
-  },
-  {
-   "page": "things-to-do/las-vegas-with-teens.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 403,
-    "photos": 1,
-    "long_paragraphs_above_fold": 1,
-    "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-07-05",
-    "newest_fact_date": "2026-07-05",
-    "facts_over_90_days": 1,
-    "oldest_fact_age_days": 169,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 397,
-    "clicks": 0,
-    "position": 39.78
-   },
-   "score": 73,
-   "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-05 (169 days; 1 over 90)",
-    "-4 1 paragraph(s) over 30 words above the first section",
-    "-3 one photo"
-   ],
-   "priority": 260.2,
-   "rank": 2
   },
   {
    "page": "where-to-stay/las-vegas-family-hotels.html",
    "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
+   "failing_checks": [],
    "signals": {
-    "words": 5055,
+    "words": 5068,
     "photos": 1,
     "long_paragraphs_above_fold": 1,
     "not_stated": 0,
@@ -240,695 +199,14 @@
     "clicks": 0,
     "position": 62.92
    },
-   "score": 73,
+   "score": 81,
    "reasons": [
-    "-8 site check og",
     "-12 oldest dated fact 2026-07-22 (152 days; 1 over 90)",
     "-4 1 paragraph(s) over 30 words above the first section",
     "-3 one photo"
    ],
-   "priority": 250.8,
-   "rank": 3
-  },
-  {
-   "page": "things-to-do/new-york-city-with-kids.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 500,
-    "photos": 1,
-    "long_paragraphs_above_fold": 1,
-    "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-07-05",
-    "newest_fact_date": "2026-07-05",
-    "facts_over_90_days": 1,
-    "oldest_fact_age_days": 169,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 269,
-    "clicks": 1,
-    "position": 39.19
-   },
-   "score": 73,
-   "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-05 (169 days; 1 over 90)",
-    "-4 1 paragraph(s) over 30 words above the first section",
-    "-3 one photo"
-   ],
-   "priority": 245.1,
-   "rank": 4
-  },
-  {
-   "page": "family-itinerary/new-york-city-with-kids.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 365,
-    "photos": 1,
-    "long_paragraphs_above_fold": 1,
-    "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-07-05",
-    "newest_fact_date": "2026-07-05",
-    "facts_over_90_days": 1,
-    "oldest_fact_age_days": 169,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 185,
-    "clicks": 1,
-    "position": 13.59
-   },
-   "score": 73,
-   "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-05 (169 days; 1 over 90)",
-    "-4 1 paragraph(s) over 30 words above the first section",
-    "-3 one photo"
-   ],
-   "priority": 230.6,
-   "rank": 5
-  },
-  {
-   "page": "things-to-do/new-york-city-with-teens.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 411,
-    "photos": 1,
-    "long_paragraphs_above_fold": 1,
-    "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-07-05",
-    "newest_fact_date": "2026-07-05",
-    "facts_over_90_days": 1,
-    "oldest_fact_age_days": 169,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 177,
-    "clicks": 0,
-    "position": 57.76
-   },
-   "score": 73,
-   "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-05 (169 days; 1 over 90)",
-    "-4 1 paragraph(s) over 30 words above the first section",
-    "-3 one photo"
-   ],
-   "priority": 228.8,
-   "rank": 6
-  },
-  {
-   "page": "where-to-stay/san-antonio-with-kids.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 350,
-    "photos": 1,
-    "long_paragraphs_above_fold": 1,
-    "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-07-05",
-    "newest_fact_date": "2026-07-05",
-    "facts_over_90_days": 1,
-    "oldest_fact_age_days": 169,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 171,
-    "clicks": 1,
-    "position": 30.43
-   },
-   "score": 73,
-   "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-05 (169 days; 1 over 90)",
-    "-4 1 paragraph(s) over 30 words above the first section",
-    "-3 one photo"
-   ],
-   "priority": 227.5,
-   "rank": 7
-  },
-  {
-   "page": "where-to-stay/san-diego-with-kids.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 222,
-    "photos": 1,
-    "long_paragraphs_above_fold": 0,
-    "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-07-20",
-    "newest_fact_date": "2026-07-20",
-    "facts_over_90_days": 1,
-    "oldest_fact_age_days": 154,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 464,
-    "clicks": 4,
-    "position": 43.17
-   },
-   "score": 77,
-   "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-20 (154 days; 1 over 90)",
-    "-3 one photo"
-   ],
-   "priority": 226.8,
-   "rank": 8
-  },
-  {
-   "page": "where-to-stay/new-york-city-family-hotels.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 5826,
-    "photos": 1,
-    "long_paragraphs_above_fold": 0,
-    "not_stated": 0,
-    "dollar_figures": 198,
-    "fact_dates": 30,
-    "oldest_fact_date": "2026-07-25",
-    "newest_fact_date": "2026-12-15",
-    "facts_over_90_days": 1,
-    "oldest_fact_age_days": 149,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 411,
-    "clicks": 0,
-    "position": 61.66
-   },
-   "score": 77,
-   "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-25 (149 days; 1 over 90)",
-    "-3 one photo"
-   ],
-   "priority": 222.8,
-   "rank": 9
-  },
-  {
-   "page": "where-to-stay/san-antonio-family-hotels.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 5860,
-    "photos": 1,
-    "long_paragraphs_above_fold": 2,
-    "not_stated": 0,
-    "dollar_figures": 243,
-    "fact_dates": 25,
-    "oldest_fact_date": "2026-07-26",
-    "newest_fact_date": "2026-12-17",
-    "facts_over_90_days": 1,
-    "oldest_fact_age_days": 148,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 69,
-    "clicks": 0,
-    "position": 42.99
-   },
-   "score": 69,
-   "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-26 (148 days; 1 over 90)",
-    "-8 2 paragraph(s) over 30 words above the first section",
-    "-3 one photo"
-   ],
-   "priority": 221,
-   "rank": 10
-  },
-  {
-   "page": "family-itinerary/las-vegas-with-kids.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 355,
-    "photos": 1,
-    "long_paragraphs_above_fold": 1,
-    "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-07-05",
-    "newest_fact_date": "2026-07-05",
-    "facts_over_90_days": 1,
-    "oldest_fact_age_days": 169,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 128,
-    "clicks": 3,
-    "position": 10.86
-   },
-   "score": 73,
-   "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-05 (169 days; 1 over 90)",
-    "-4 1 paragraph(s) over 30 words above the first section",
-    "-3 one photo"
-   ],
-   "priority": 216.3,
-   "rank": 11
-  },
-  {
-   "page": "family-itinerary/san-antonio-with-kids.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 354,
-    "photos": 1,
-    "long_paragraphs_above_fold": 1,
-    "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-07-05",
-    "newest_fact_date": "2026-07-05",
-    "facts_over_90_days": 1,
-    "oldest_fact_age_days": 169,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 123,
-    "clicks": 1,
-    "position": 10.37
-   },
-   "score": 73,
-   "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-05 (169 days; 1 over 90)",
-    "-4 1 paragraph(s) over 30 words above the first section",
-    "-3 one photo"
-   ],
-   "priority": 214.8,
-   "rank": 12
-  },
-  {
-   "page": "things-to-do/san-diego-with-kids.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 807,
-    "photos": 1,
-    "long_paragraphs_above_fold": 0,
-    "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-07-28",
-    "newest_fact_date": "2026-07-28",
-    "facts_over_90_days": 1,
-    "oldest_fact_age_days": 146,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 310,
-    "clicks": 0,
-    "position": 61.32
-   },
-   "score": 77,
-   "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-28 (146 days; 1 over 90)",
-    "-3 one photo"
-   ],
-   "priority": 213.5,
-   "rank": 13
-  },
-  {
-   "page": "things-to-do/chicago-with-teens.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 318,
-    "photos": 1,
-    "long_paragraphs_above_fold": 1,
-    "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-07-05",
-    "newest_fact_date": "2026-07-05",
-    "facts_over_90_days": 1,
-    "oldest_fact_age_days": 169,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 116,
-    "clicks": 0,
-    "position": 43.31
-   },
-   "score": 73,
-   "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-05 (169 days; 1 over 90)",
-    "-4 1 paragraph(s) over 30 words above the first section",
-    "-3 one photo"
-   ],
-   "priority": 212.5,
-   "rank": 14
-  },
-  {
-   "page": "things-to-do/san-antonio-with-kids.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 476,
-    "photos": 1,
-    "long_paragraphs_above_fold": 1,
-    "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-07-05",
-    "newest_fact_date": "2026-07-05",
-    "facts_over_90_days": 1,
-    "oldest_fact_age_days": 169,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 108,
-    "clicks": 0,
-    "position": 41.59
-   },
-   "score": 73,
-   "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-05 (169 days; 1 over 90)",
-    "-4 1 paragraph(s) over 30 words above the first section",
-    "-3 one photo"
-   ],
-   "priority": 209.7,
-   "rank": 15
-  },
-  {
-   "page": "where-to-stay/new-york-city-with-kids.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 353,
-    "photos": 1,
-    "long_paragraphs_above_fold": 1,
-    "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-07-05",
-    "newest_fact_date": "2026-07-05",
-    "facts_over_90_days": 1,
-    "oldest_fact_age_days": 169,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 101,
-    "clicks": 1,
-    "position": 19.35
-   },
-   "score": 73,
-   "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-05 (169 days; 1 over 90)",
-    "-4 1 paragraph(s) over 30 words above the first section",
-    "-3 one photo"
-   ],
-   "priority": 207.2,
-   "rank": 16
-  },
-  {
-   "page": "where-to-stay/chicago-with-kids.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 340,
-    "photos": 1,
-    "long_paragraphs_above_fold": 1,
-    "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-07-05",
-    "newest_fact_date": "2026-07-05",
-    "facts_over_90_days": 1,
-    "oldest_fact_age_days": 169,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 86,
-    "clicks": 0,
-    "position": 29.16
-   },
-   "score": 73,
-   "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-05 (169 days; 1 over 90)",
-    "-4 1 paragraph(s) over 30 words above the first section",
-    "-3 one photo"
-   ],
-   "priority": 201,
-   "rank": 17
-  },
-  {
-   "page": "where-to-stay/las-vegas-with-kids.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 352,
-    "photos": 1,
-    "long_paragraphs_above_fold": 1,
-    "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-07-05",
-    "newest_fact_date": "2026-07-05",
-    "facts_over_90_days": 1,
-    "oldest_fact_age_days": 169,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 69,
-    "clicks": 0,
-    "position": 10.23
-   },
-   "score": 73,
-   "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-05 (169 days; 1 over 90)",
-    "-4 1 paragraph(s) over 30 words above the first section",
-    "-3 one photo"
-   ],
-   "priority": 192.5,
-   "rank": 18
-  },
-  {
-   "page": "things-to-do/chicago-with-kids.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 487,
-    "photos": 1,
-    "long_paragraphs_above_fold": 1,
-    "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-07-05",
-    "newest_fact_date": "2026-07-05",
-    "facts_over_90_days": 1,
-    "oldest_fact_age_days": 169,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 64,
-    "clicks": 0,
-    "position": 36.05
-   },
-   "score": 73,
-   "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-05 (169 days; 1 over 90)",
-    "-4 1 paragraph(s) over 30 words above the first section",
-    "-3 one photo"
-   ],
-   "priority": 189.6,
-   "rank": 19
-  },
-  {
-   "page": "family-itinerary/chicago-with-kids.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 354,
-    "photos": 1,
-    "long_paragraphs_above_fold": 1,
-    "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-07-05",
-    "newest_fact_date": "2026-07-05",
-    "facts_over_90_days": 1,
-    "oldest_fact_age_days": 169,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 61,
-    "clicks": 2,
-    "position": 14.41
-   },
-   "score": 73,
-   "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-05 (169 days; 1 over 90)",
-    "-4 1 paragraph(s) over 30 words above the first section",
-    "-3 one photo"
-   ],
-   "priority": 187.8,
-   "rank": 20
-  },
-  {
-   "page": "things-to-do/san-diego-with-teens.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 140,
-    "photos": 1,
-    "long_paragraphs_above_fold": 0,
-    "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-07-20",
-    "newest_fact_date": "2026-07-20",
-    "facts_over_90_days": 1,
-    "oldest_fact_age_days": 154,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 118,
-    "clicks": 1,
-    "position": 22.7
-   },
-   "score": 77,
-   "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-20 (154 days; 1 over 90)",
-    "-3 one photo"
-   ],
-   "priority": 181.6,
-   "rank": 21
-  },
-  {
-   "page": "where-to-stay/san-diego-family-hotels.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 6401,
-    "photos": 1,
-    "long_paragraphs_above_fold": 2,
-    "not_stated": 1,
-    "dollar_figures": 270,
-    "fact_dates": 34,
-    "oldest_fact_date": "2026-10-06",
-    "newest_fact_date": "2026-12-17",
-    "facts_over_90_days": 0,
-    "oldest_fact_age_days": 76,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 270,
-    "clicks": 0,
-    "position": 61.1
-   },
-   "score": 80,
-   "reasons": [
-    "-8 site check og",
-    "-8 2 paragraph(s) over 30 words above the first section",
-    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
-    "-3 one photo"
-   ],
-   "priority": 181.6,
-   "rank": 22
+   "priority": 176.5,
+   "rank": 2
   },
   {
    "page": "where-to-stay/washington-dc-family-hotel-rooms.html",
@@ -962,149 +240,73 @@
     "-3 one photo"
    ],
    "priority": 167.9,
-   "rank": 23
+   "rank": 3
   },
   {
-   "page": "things-to-do/las-vegas-with-kids.html",
+   "page": "where-to-stay/san-antonio-family-hotels.html",
    "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
+   "failing_checks": [],
    "signals": {
-    "words": 655,
+    "words": 5873,
     "photos": 1,
-    "long_paragraphs_above_fold": 1,
+    "long_paragraphs_above_fold": 2,
     "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-07-22",
-    "newest_fact_date": "2026-07-22",
+    "dollar_figures": 243,
+    "fact_dates": 25,
+    "oldest_fact_date": "2026-07-26",
+    "newest_fact_date": "2026-12-17",
     "facts_over_90_days": 1,
-    "oldest_fact_age_days": 152,
+    "oldest_fact_age_days": 148,
     "raw_design_values": 0,
     "links_out": 96
    },
    "links_in": 165,
    "gsc": {
-    "impressions": 35,
+    "impressions": 69,
     "clicks": 0,
-    "position": 46.66
-   },
-   "score": 73,
-   "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-22 (152 days; 1 over 90)",
-    "-4 1 paragraph(s) over 30 words above the first section",
-    "-3 one photo"
-   ],
-   "priority": 166.6,
-   "rank": 24
-  },
-  {
-   "page": "things-to-do/san-diego-with-toddlers.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 142,
-    "photos": 1,
-    "long_paragraphs_above_fold": 0,
-    "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-07-20",
-    "newest_fact_date": "2026-07-20",
-    "facts_over_90_days": 1,
-    "oldest_fact_age_days": 154,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 74,
-    "clicks": 0,
-    "position": 26.96
+    "position": 42.99
    },
    "score": 77,
    "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-20 (154 days; 1 over 90)",
+    "-12 oldest dated fact 2026-07-26 (148 days; 1 over 90)",
+    "-8 2 paragraph(s) over 30 words above the first section",
     "-3 one photo"
    ],
-   "priority": 166.3,
-   "rank": 25
+   "priority": 164,
+   "rank": 4
   },
   {
-   "page": "things-to-do/san-antonio-with-teens.html",
+   "page": "things-to-do/chicago-with-teens.html",
    "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
+   "failing_checks": [],
    "signals": {
-    "words": 351,
-    "photos": 1,
-    "long_paragraphs_above_fold": 1,
-    "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-07-05",
-    "newest_fact_date": "2026-07-05",
-    "facts_over_90_days": 1,
-    "oldest_fact_age_days": 169,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 33,
-    "clicks": 0,
-    "position": 29.85
-   },
-   "score": 73,
-   "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-05 (169 days; 1 over 90)",
-    "-4 1 paragraph(s) over 30 words above the first section",
-    "-3 one photo"
-   ],
-   "priority": 164.4,
-   "rank": 26
-  },
-  {
-   "page": "family-itinerary/san-diego-with-kids.html",
-   "kind": "content",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 143,
+    "words": 2719,
     "photos": 1,
     "long_paragraphs_above_fold": 0,
-    "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-07-20",
-    "newest_fact_date": "2026-07-20",
+    "not_stated": 4,
+    "dollar_figures": 62,
+    "fact_dates": 20,
+    "oldest_fact_date": "2026-08-20",
+    "newest_fact_date": "2026-12-17",
     "facts_over_90_days": 1,
-    "oldest_fact_age_days": 154,
+    "oldest_fact_age_days": 123,
     "raw_design_values": 0,
     "links_out": 96
    },
    "links_in": 165,
    "gsc": {
-    "impressions": 50,
+    "impressions": 116,
     "clicks": 0,
-    "position": 25.38
+    "position": 43.31
    },
-   "score": 77,
+   "score": 81,
    "reasons": [
-    "-8 site check og",
-    "-12 oldest dated fact 2026-07-20 (154 days; 1 over 90)",
+    "-12 oldest dated fact 2026-08-20 (123 days; 1 over 90)",
+    "-4 4 \"Not stated\" unknown(s) to research (never delete the label)",
     "-3 one photo"
    ],
-   "priority": 153.5,
-   "rank": 27
+   "priority": 149.5,
+   "rank": 5
   },
   {
    "page": "where-to-stay/new-york-city-family-hotel-rooms.html",
@@ -1137,7 +339,39 @@
     "-3 one photo"
    ],
    "priority": 147.7,
-   "rank": 28
+   "rank": 6
+  },
+  {
+   "page": "where-to-stay/new-york-city-family-hotels.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 5840,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 198,
+    "fact_dates": 30,
+    "oldest_fact_date": "2026-07-25",
+    "newest_fact_date": "2026-12-15",
+    "facts_over_90_days": 1,
+    "oldest_fact_age_days": 149,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 411,
+    "clicks": 0,
+    "position": 61.66
+   },
+   "score": 85,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-25 (149 days; 1 over 90)",
+    "-3 one photo"
+   ],
+   "priority": 145.3,
+   "rank": 7
   },
   {
    "page": "holidays/san-antonio-christmas-with-kids.html",
@@ -1169,7 +403,40 @@
     "-6 a dated fact is over 180 days old"
    ],
    "priority": 139.3,
-   "rank": 29
+   "rank": 8
+  },
+  {
+   "page": "things-to-do/las-vegas-with-teens.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2653,
+    "photos": 1,
+    "long_paragraphs_above_fold": 2,
+    "not_stated": 3,
+    "dollar_figures": 37,
+    "fact_dates": 13,
+    "oldest_fact_date": "2026-10-09",
+    "newest_fact_date": "2026-12-16",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 73,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 397,
+    "clicks": 0,
+    "position": 39.78
+   },
+   "score": 86,
+   "reasons": [
+    "-8 2 paragraph(s) over 30 words above the first section",
+    "-3 3 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 134.9,
+   "rank": 9
   },
   {
    "page": "where-to-stay/las-vegas-family-hotel-rooms.html",
@@ -1202,7 +469,39 @@
     "-3 one photo"
    ],
    "priority": 120.5,
-   "rank": 30
+   "rank": 10
+  },
+  {
+   "page": "family-itinerary/las-vegas-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2785,
+    "photos": 1,
+    "long_paragraphs_above_fold": 4,
+    "not_stated": 0,
+    "dollar_figures": 42,
+    "fact_dates": 34,
+    "oldest_fact_date": "2026-11-07",
+    "newest_fact_date": "2026-12-19",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 44,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 128,
+    "clicks": 3,
+    "position": 10.86
+   },
+   "score": 85,
+   "reasons": [
+    "-12 4 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 120.2,
+   "rank": 11
   },
   {
    "page": "where-to-stay/orlando-family-hotel-rooms.html",
@@ -1235,7 +534,7 @@
     "-3 one photo"
    ],
    "priority": 117.8,
-   "rank": 31
+   "rank": 12
   },
   {
    "page": "things-to-do/orlando-with-kids.html",
@@ -1267,7 +566,72 @@
     "-7 7 \"Not stated\" unknown(s) to research (never delete the label)"
    ],
    "priority": 110.6,
-   "rank": 32
+   "rank": 13
+  },
+  {
+   "page": "where-to-stay/san-diego-family-hotels.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 6414,
+    "photos": 1,
+    "long_paragraphs_above_fold": 2,
+    "not_stated": 1,
+    "dollar_figures": 270,
+    "fact_dates": 34,
+    "oldest_fact_date": "2026-10-06",
+    "newest_fact_date": "2026-12-17",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 76,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 270,
+    "clicks": 0,
+    "position": 61.1
+   },
+   "score": 88,
+   "reasons": [
+    "-8 2 paragraph(s) over 30 words above the first section",
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 109,
+   "rank": 14
+  },
+  {
+   "page": "where-to-stay/las-vegas-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1909,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 49,
+    "fact_dates": 8,
+    "oldest_fact_date": "2026-07-22",
+    "newest_fact_date": "2026-12-16",
+    "facts_over_90_days": 1,
+    "oldest_fact_age_days": 152,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 69,
+    "clicks": 0,
+    "position": 10.23
+   },
+   "score": 85,
+   "reasons": [
+    "-12 oldest dated fact 2026-07-22 (152 days; 1 over 90)",
+    "-3 one photo"
+   ],
+   "priority": 106.9,
+   "rank": 15
   },
   {
    "page": "where-to-stay/boston-family-hotel-rooms.html",
@@ -1300,7 +664,7 @@
     "-3 one photo"
    ],
    "priority": 96.3,
-   "rank": 33
+   "rank": 16
   },
   {
    "page": "where-to-stay/san-diego-family-hotel-rooms.html",
@@ -1333,7 +697,7 @@
     "-3 one photo"
    ],
    "priority": 90.8,
-   "rank": 34
+   "rank": 17
   },
   {
    "page": "where-to-stay/chicago-family-hotel-rooms.html",
@@ -1366,7 +730,7 @@
     "-3 one photo"
    ],
    "priority": 87.9,
-   "rank": 35
+   "rank": 18
   },
   {
    "page": "ski/arapahoe-basin-conditions.html",
@@ -1400,7 +764,7 @@
     "-10 no photo"
    ],
    "priority": 80.3,
-   "rank": 36
+   "rank": 19
   },
   {
    "page": "ski/hidden-valley-pa-conditions.html",
@@ -1434,7 +798,7 @@
     "-10 no photo"
    ],
    "priority": 77.8,
-   "rank": 37
+   "rank": 20
   },
   {
    "page": "ski/jack-frost-big-boulder-conditions.html",
@@ -1468,7 +832,7 @@
     "-10 no photo"
    ],
    "priority": 75.1,
-   "rank": 38
+   "rank": 21
   },
   {
    "page": "ski/liberty-conditions.html",
@@ -1502,7 +866,7 @@
     "-10 no photo"
    ],
    "priority": 75.1,
-   "rank": 39
+   "rank": 22
   },
   {
    "page": "ski/monarch-conditions.html",
@@ -1536,7 +900,7 @@
     "-10 no photo"
    ],
    "priority": 75.1,
-   "rank": 40
+   "rank": 23
   },
   {
    "page": "ski/bear-creek-conditions.html",
@@ -1570,7 +934,7 @@
     "-10 no photo"
    ],
    "priority": 72,
-   "rank": 41
+   "rank": 24
   },
   {
    "page": "ski/dodge-ridge-conditions.html",
@@ -1604,7 +968,7 @@
     "-10 no photo"
    ],
    "priority": 72,
-   "rank": 42
+   "rank": 25
   },
   {
    "page": "ski/copper-mountain-conditions.html",
@@ -1637,7 +1001,7 @@
     "-3 one photo"
    ],
    "priority": 68.9,
-   "rank": 43
+   "rank": 26
   },
   {
    "page": "ski/white-pass-conditions.html",
@@ -1671,38 +1035,7 @@
     "-10 no photo"
    ],
    "priority": 68.5,
-   "rank": 44
-  },
-  {
-   "page": "deals/legoland-passes.html",
-   "kind": "content",
-   "failing_checks": [],
-   "signals": {
-    "words": 1100,
-    "photos": 2,
-    "long_paragraphs_above_fold": 0,
-    "not_stated": 0,
-    "dollar_figures": 63,
-    "fact_dates": 13,
-    "oldest_fact_date": "2026-10-23",
-    "newest_fact_date": "2026-12-16",
-    "facts_over_90_days": 0,
-    "oldest_fact_age_days": 59,
-    "raw_design_values": 0,
-    "links_out": 97
-   },
-   "links_in": 2,
-   "gsc": {
-    "impressions": 143,
-    "clicks": 2,
-    "position": 13.85
-   },
-   "score": 92,
-   "reasons": [
-    "-8 2 sitemap page(s) link here"
-   ],
-   "priority": 65.4,
-   "rank": 45
+   "rank": 27
   },
   {
    "page": "ski/massanutten-conditions.html",
@@ -1736,7 +1069,7 @@
     "-10 no photo"
    ],
    "priority": 64.5,
-   "rank": 46
+   "rank": 28
   },
   {
    "page": "ski/powder-mountain-conditions.html",
@@ -1770,7 +1103,7 @@
     "-10 no photo"
    ],
    "priority": 64.5,
-   "rank": 47
+   "rank": 29
   },
   {
    "page": "ski/snowbasin-conditions.html",
@@ -1804,7 +1137,39 @@
     "-10 no photo"
    ],
    "priority": 64.5,
-   "rank": 48
+   "rank": 30
+  },
+  {
+   "page": "family-itinerary/new-york-city-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2899,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 25,
+    "fact_dates": 42,
+    "oldest_fact_date": "2026-10-10",
+    "newest_fact_date": "2026-12-17",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 72,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 185,
+    "clicks": 1,
+    "position": 13.59
+   },
+   "score": 93,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 59.8,
+   "rank": 31
   },
   {
    "page": "ski/bridger-bowl-conditions.html",
@@ -1838,7 +1203,7 @@
     "-10 no photo"
    ],
    "priority": 59.8,
-   "rank": 49
+   "rank": 32
   },
   {
    "page": "ski/granby-ranch-conditions.html",
@@ -1872,7 +1237,7 @@
     "-10 no photo"
    ],
    "priority": 59.8,
-   "rank": 50
+   "rank": 33
   },
   {
    "page": "ski/wintergreen-conditions.html",
@@ -1906,7 +1271,39 @@
     "-10 no photo"
    ],
    "priority": 59.8,
-   "rank": 51
+   "rank": 34
+  },
+  {
+   "page": "family-itinerary/san-antonio-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2669,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 0,
+    "dollar_figures": 35,
+    "fact_dates": 32,
+    "oldest_fact_date": "2026-10-27",
+    "newest_fact_date": "2026-12-17",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 55,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 123,
+    "clicks": 1,
+    "position": 10.37
+   },
+   "score": 93,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-3 one photo"
+   ],
+   "priority": 55.7,
+   "rank": 35
   },
   {
    "page": "ski/crotched-mountain-conditions.html",
@@ -1940,7 +1337,7 @@
     "-10 no photo"
    ],
    "priority": 54,
-   "rank": 52
+   "rank": 36
   },
   {
    "page": "ski/greek-peak-conditions.html",
@@ -1974,7 +1371,7 @@
     "-10 no photo"
    ],
    "priority": 54,
-   "rank": 53
+   "rank": 37
   },
   {
    "page": "ski/winterplace-conditions.html",
@@ -2008,7 +1405,7 @@
     "-10 no photo"
    ],
    "priority": 54,
-   "rank": 54
+   "rank": 38
   },
   {
    "page": "ski/skiing-near-new-york-city-with-kids.html",
@@ -2040,7 +1437,7 @@
     "-3 one photo"
    ],
    "priority": 53.6,
-   "rank": 55
+   "rank": 39
   },
   {
    "page": "family-itinerary/boston-with-kids.html",
@@ -2072,7 +1469,7 @@
     "-3 one photo"
    ],
    "priority": 50.6,
-   "rank": 56
+   "rank": 40
   },
   {
    "page": "family-itinerary/washington-dc-with-kids.html",
@@ -2104,7 +1501,40 @@
     "-3 one photo"
    ],
    "priority": 49.9,
-   "rank": 57
+   "rank": 41
+  },
+  {
+   "page": "things-to-do/las-vegas-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2887,
+    "photos": 1,
+    "long_paragraphs_above_fold": 1,
+    "not_stated": 1,
+    "dollar_figures": 60,
+    "fact_dates": 26,
+    "oldest_fact_date": "2026-11-06",
+    "newest_fact_date": "2026-12-19",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 45,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 35,
+    "clicks": 0,
+    "position": 46.66
+   },
+   "score": 92,
+   "reasons": [
+    "-4 1 paragraph(s) over 30 words above the first section",
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 49.4,
+   "rank": 42
   },
   {
    "page": "deals/busch-gardens-tampa-2027-fun-card.html",
@@ -2136,41 +1566,7 @@
     "-3 one photo"
    ],
    "priority": 49.2,
-   "rank": 58
-  },
-  {
-   "page": "about.html",
-   "kind": "site",
-   "failing_checks": [
-    "og"
-   ],
-   "signals": {
-    "words": 1265,
-    "photos": 1,
-    "long_paragraphs_above_fold": 0,
-    "not_stated": 0,
-    "dollar_figures": 0,
-    "fact_dates": 1,
-    "oldest_fact_date": "2026-11-13",
-    "newest_fact_date": "2026-11-13",
-    "facts_over_90_days": 0,
-    "oldest_fact_age_days": 38,
-    "raw_design_values": 0,
-    "links_out": 96
-   },
-   "links_in": 165,
-   "gsc": {
-    "impressions": 10,
-    "clicks": 0,
-    "position": 12.2
-   },
-   "score": 89,
-   "reasons": [
-    "-8 site check og",
-    "-3 one photo"
-   ],
-   "priority": 49.1,
-   "rank": 59
+   "rank": 43
   },
   {
    "page": "ski/sipapu-conditions.html",
@@ -2204,7 +1600,7 @@
     "-10 no photo"
    ],
    "priority": 46.5,
-   "rank": 60
+   "rank": 44
   },
   {
    "page": "holidays/theme-park-christmas-events-with-kids.html",
@@ -2236,7 +1632,7 @@
     "-3 one photo"
    ],
    "priority": 46.3,
-   "rank": 61
+   "rank": 45
   },
   {
    "page": "holidays/new-york-city-christmas-with-kids.html",
@@ -2267,7 +1663,7 @@
     "-5 5 \"Not stated\" unknown(s) to research (never delete the label)"
    ],
    "priority": 44.6,
-   "rank": 62
+   "rank": 46
   },
   {
    "page": "contributors/apoorva-garg.html",
@@ -2302,7 +1698,7 @@
     "-10 no photo"
    ],
    "priority": 44,
-   "rank": 63
+   "rank": 47
   },
   {
    "page": "ski/snowbird-conditions.html",
@@ -2334,7 +1730,39 @@
     "-3 one photo"
    ],
    "priority": 43.5,
-   "rank": 64
+   "rank": 48
+  },
+  {
+   "page": "where-to-stay/san-diego-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1787,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 1,
+    "dollar_figures": 20,
+    "fact_dates": 9,
+    "oldest_fact_date": "2026-11-01",
+    "newest_fact_date": "2026-12-17",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 50,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 464,
+    "clicks": 4,
+    "position": 43.17
+   },
+   "score": 96,
+   "reasons": [
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 39.4,
+   "rank": 49
   },
   {
    "page": "ski/windham-conditions.html",
@@ -2366,7 +1794,39 @@
     "-3 one photo"
    ],
    "priority": 36.9,
-   "rank": 65
+   "rank": 50
+  },
+  {
+   "page": "things-to-do/new-york-city-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 3653,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 1,
+    "dollar_figures": 36,
+    "fact_dates": 23,
+    "oldest_fact_date": "2026-11-02",
+    "newest_fact_date": "2026-12-17",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 49,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 269,
+    "clicks": 1,
+    "position": 39.19
+   },
+   "score": 96,
+   "reasons": [
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 36.3,
+   "rank": 51
   },
   {
    "page": "ski/bromley-conditions.html",
@@ -2400,7 +1860,7 @@
     "-10 no photo"
    ],
    "priority": 36,
-   "rank": 66
+   "rank": 52
   },
   {
    "page": "ski/grand-targhee-conditions.html",
@@ -2434,7 +1894,7 @@
     "-10 no photo"
    ],
    "priority": 36,
-   "rank": 67
+   "rank": 53
   },
   {
    "page": "ski/solitude-conditions.html",
@@ -2468,7 +1928,7 @@
     "-10 no photo"
    ],
    "priority": 36,
-   "rank": 68
+   "rank": 54
   },
   {
    "page": "ski/whitefish-mountain-conditions.html",
@@ -2502,7 +1962,7 @@
     "-10 no photo"
    ],
    "priority": 36,
-   "rank": 69
+   "rank": 55
   },
   {
    "page": "ski/wildcat-conditions.html",
@@ -2536,7 +1996,39 @@
     "-10 no photo"
    ],
    "priority": 36,
-   "rank": 70
+   "rank": 56
+  },
+  {
+   "page": "things-to-do/chicago-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 3333,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 2,
+    "dollar_figures": 36,
+    "fact_dates": 26,
+    "oldest_fact_date": "2026-11-02",
+    "newest_fact_date": "2026-12-17",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 49,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 64,
+    "clicks": 0,
+    "position": 36.05
+   },
+   "score": 95,
+   "reasons": [
+    "-2 2 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 35.1,
+   "rank": 57
   },
   {
    "page": "ski/heavenly-conditions.html",
@@ -2568,7 +2060,7 @@
     "-3 one photo"
    ],
    "priority": 34.4,
-   "rank": 71
+   "rank": 58
   },
   {
    "page": "deals/seaworld-san-diego-2027-fun-card.html",
@@ -2600,7 +2092,39 @@
     "-3 one photo"
    ],
    "priority": 33.9,
-   "rank": 72
+   "rank": 59
+  },
+  {
+   "page": "things-to-do/new-york-city-with-teens.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2785,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 1,
+    "dollar_figures": 77,
+    "fact_dates": 9,
+    "oldest_fact_date": "2026-10-10",
+    "newest_fact_date": "2026-12-15",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 72,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 177,
+    "clicks": 0,
+    "position": 57.76
+   },
+   "score": 96,
+   "reasons": [
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 33.9,
+   "rank": 60
   },
   {
    "page": "ski/seven-springs-conditions.html",
@@ -2632,7 +2156,39 @@
     "-3 one photo"
    ],
    "priority": 33.3,
-   "rank": 73
+   "rank": 61
+  },
+  {
+   "page": "things-to-do/san-diego-with-teens.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1437,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 1,
+    "dollar_figures": 23,
+    "fact_dates": 2,
+    "oldest_fact_date": "2026-12-04",
+    "newest_fact_date": "2026-12-04",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 17,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 118,
+    "clicks": 1,
+    "position": 22.7
+   },
+   "score": 96,
+   "reasons": [
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 31.6,
+   "rank": 62
   },
   {
    "page": "ski/jackson-hole-conditions.html",
@@ -2664,7 +2220,39 @@
     "-3 one photo"
    ],
    "priority": 30.8,
-   "rank": 74
+   "rank": 63
+  },
+  {
+   "page": "things-to-do/san-antonio-with-teens.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2641,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 2,
+    "dollar_figures": 26,
+    "fact_dates": 7,
+    "oldest_fact_date": "2026-11-01",
+    "newest_fact_date": "2026-12-08",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 50,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 33,
+    "clicks": 0,
+    "position": 29.85
+   },
+   "score": 95,
+   "reasons": [
+    "-2 2 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 30.4,
+   "rank": 64
   },
   {
    "page": "ski/holiday-valley-conditions.html",
@@ -2696,7 +2284,7 @@
     "-3 one photo"
    ],
    "priority": 29.7,
-   "rank": 75
+   "rank": 65
   },
   {
    "page": "ski/northstar-conditions.html",
@@ -2728,7 +2316,7 @@
     "-3 one photo"
    ],
    "priority": 29.5,
-   "rank": 76
+   "rank": 66
   },
   {
    "page": "ski/crested-butte-conditions.html",
@@ -2760,7 +2348,7 @@
     "-3 one photo"
    ],
    "priority": 29.3,
-   "rank": 77
+   "rank": 67
   },
   {
    "page": "holidays/boston-christmas-with-kids.html",
@@ -2791,7 +2379,7 @@
     "-4 1 paragraph(s) over 30 words above the first section"
    ],
    "priority": 29.2,
-   "rank": 78
+   "rank": 68
   },
   {
    "page": "ski/timberline-conditions.html",
@@ -2823,7 +2411,70 @@
     "-3 one photo"
    ],
    "priority": 28.5,
-   "rank": 79
+   "rank": 69
+  },
+  {
+   "page": "family-itinerary/chicago-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2655,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 1,
+    "dollar_figures": 24,
+    "fact_dates": 29,
+    "oldest_fact_date": "2026-11-02",
+    "newest_fact_date": "2026-12-18",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 49,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 61,
+    "clicks": 2,
+    "position": 14.41
+   },
+   "score": 96,
+   "reasons": [
+    "-1 1 \"Not stated\" unknown(s) to research (never delete the label)",
+    "-3 one photo"
+   ],
+   "priority": 27.8,
+   "rank": 70
+  },
+  {
+   "page": "things-to-do/san-diego-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 3549,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 35,
+    "fact_dates": 38,
+    "oldest_fact_date": "2026-11-15",
+    "newest_fact_date": "2026-12-21",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 36,
+    "raw_design_values": 0,
+    "links_out": 97
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 310,
+    "clicks": 0,
+    "position": 61.32
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 27.8,
+   "rank": 71
   },
   {
    "page": "ski/stratton-conditions.html",
@@ -2854,7 +2505,7 @@
     "-3 one photo"
    ],
    "priority": 27.7,
-   "rank": 80
+   "rank": 72
   },
   {
    "page": "where-to-stay/boston-family-hotels.html",
@@ -2885,7 +2536,7 @@
     "-3 one photo"
    ],
    "priority": 27.1,
-   "rank": 81
+   "rank": 73
   },
   {
    "page": "where-to-stay/orlando-family-hotels.html",
@@ -2916,7 +2567,7 @@
     "-3 one photo"
    ],
    "priority": 27.1,
-   "rank": 82
+   "rank": 74
   },
   {
    "page": "where-to-stay/washington-dc-family-hotels.html",
@@ -2947,7 +2598,7 @@
     "-3 one photo"
    ],
    "priority": 27.1,
-   "rank": 83
+   "rank": 75
   },
   {
    "page": "deals/busch-gardens-williamsburg-2027-fun-card.html",
@@ -2983,7 +2634,7 @@
     "-10 no photo"
    ],
    "priority": 27,
-   "rank": 84
+   "rank": 76
   },
   {
    "page": "this-week/index.html",
@@ -3015,7 +2666,7 @@
     "-3 one photo"
    ],
    "priority": 26.8,
-   "rank": 85
+   "rank": 77
   },
   {
    "page": "ski/alta-conditions.html",
@@ -3047,7 +2698,7 @@
     "-3 one photo"
    ],
    "priority": 26,
-   "rank": 86
+   "rank": 78
   },
   {
    "page": "where-to-stay/cancun-family-resorts.html",
@@ -3078,7 +2729,7 @@
     "-3 one photo"
    ],
    "priority": 25.4,
-   "rank": 87
+   "rank": 79
   },
   {
    "page": "where-to-stay/puerto-vallarta-family-resorts.html",
@@ -3109,7 +2760,38 @@
     "-3 one photo"
    ],
    "priority": 25.3,
-   "rank": 88
+   "rank": 80
+  },
+  {
+   "page": "where-to-stay/san-antonio-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1762,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 26,
+    "fact_dates": 14,
+    "oldest_fact_date": "2026-11-07",
+    "newest_fact_date": "2026-12-17",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 44,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 171,
+    "clicks": 1,
+    "position": 30.43
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 25.3,
+   "rank": 81
   },
   {
    "page": "ski/deer-valley-conditions.html",
@@ -3141,7 +2823,7 @@
     "-3 one photo"
    ],
    "priority": 25.1,
-   "rank": 89
+   "rank": 82
   },
   {
    "page": "ski/mount-snow-conditions.html",
@@ -3172,7 +2854,7 @@
     "-3 one photo"
    ],
    "priority": 25,
-   "rank": 90
+   "rank": 83
   },
   {
    "page": "ski/jay-peak-conditions.html",
@@ -3203,7 +2885,7 @@
     "-3 one photo"
    ],
    "priority": 24.9,
-   "rank": 91
+   "rank": 84
   },
   {
    "page": "ski/keystone-conditions.html",
@@ -3234,7 +2916,7 @@
     "-3 one photo"
    ],
    "priority": 24.9,
-   "rank": 92
+   "rank": 85
   },
   {
    "page": "ski/winter-park-conditions.html",
@@ -3265,7 +2947,7 @@
     "-3 one photo"
    ],
    "priority": 24.5,
-   "rank": 93
+   "rank": 86
   },
   {
    "page": "ski/vail-conditions.html",
@@ -3296,7 +2978,7 @@
     "-3 one photo"
    ],
    "priority": 24.4,
-   "rank": 94
+   "rank": 87
   },
   {
    "page": "ski/killington-conditions.html",
@@ -3327,7 +3009,7 @@
     "-3 one photo"
    ],
    "priority": 24.1,
-   "rank": 95
+   "rank": 88
   },
   {
    "page": "deals/club-med-all-inclusive-kids-under-4.html",
@@ -3360,7 +3042,7 @@
     "-3 one photo"
    ],
    "priority": 24,
-   "rank": 96
+   "rank": 89
   },
   {
    "page": "deals/sesame-place-passes.html",
@@ -3391,7 +3073,7 @@
     "-8 1 sitemap page(s) link here"
    ],
    "priority": 24,
-   "rank": 97
+   "rank": 90
   },
   {
    "page": "deals/black-friday-family-travel-deals.html",
@@ -3422,7 +3104,69 @@
     "-4 1 paragraph(s) over 30 words above the first section"
    ],
    "priority": 23.4,
-   "rank": 98
+   "rank": 91
+  },
+  {
+   "page": "things-to-do/san-antonio-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 3341,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 40,
+    "fact_dates": 23,
+    "oldest_fact_date": "2026-11-01",
+    "newest_fact_date": "2026-12-17",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 50,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 108,
+    "clicks": 0,
+    "position": 41.59
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 23.3,
+   "rank": 92
+  },
+  {
+   "page": "where-to-stay/new-york-city-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1540,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 15,
+    "fact_dates": 4,
+    "oldest_fact_date": "2026-11-11",
+    "newest_fact_date": "2026-12-02",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 40,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 101,
+    "clicks": 1,
+    "position": 19.35
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 23,
+   "rank": 93
   },
   {
    "page": "deals/index.html",
@@ -3453,7 +3197,38 @@
     "-3 one photo"
    ],
    "priority": 22.6,
-   "rank": 99
+   "rank": 94
+  },
+  {
+   "page": "where-to-stay/chicago-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1434,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 15,
+    "fact_dates": 8,
+    "oldest_fact_date": "2026-11-07",
+    "newest_fact_date": "2026-12-17",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 44,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 86,
+    "clicks": 0,
+    "position": 29.16
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 22.3,
+   "rank": 95
   },
   {
    "page": "ski/park-city-conditions.html",
@@ -3484,7 +3259,38 @@
     "-3 one photo"
    ],
    "priority": 22.2,
-   "rank": 100
+   "rank": 96
+  },
+  {
+   "page": "things-to-do/san-diego-with-toddlers.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1523,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 24,
+    "fact_dates": 13,
+    "oldest_fact_date": "2026-12-04",
+    "newest_fact_date": "2026-12-21",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 17,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 74,
+    "clicks": 0,
+    "position": 26.96
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 21.7,
+   "rank": 97
   },
   {
    "page": "ski/sugarbush-conditions.html",
@@ -3515,7 +3321,7 @@
     "-3 one photo"
    ],
    "priority": 21.4,
-   "rank": 101
+   "rank": 98
   },
   {
    "page": "ski/stowe-conditions.html",
@@ -3546,7 +3352,7 @@
     "-3 one photo"
    ],
    "priority": 21.1,
-   "rank": 102
+   "rank": 99
   },
   {
    "page": "ski/kirkwood-conditions.html",
@@ -3577,7 +3383,7 @@
     "-3 one photo"
    ],
    "priority": 20.9,
-   "rank": 103
+   "rank": 100
   },
   {
    "page": "ski/bogus-basin-conditions.html",
@@ -3608,7 +3414,7 @@
     "-3 one photo"
    ],
    "priority": 20.6,
-   "rank": 104
+   "rank": 101
   },
   {
    "page": "ski/stevens-pass-conditions.html",
@@ -3639,7 +3445,7 @@
     "-3 one photo"
    ],
    "priority": 20.2,
-   "rank": 105
+   "rank": 102
   },
   {
    "page": "ski/wolf-creek-conditions.html",
@@ -3670,7 +3476,38 @@
     "-3 one photo"
    ],
    "priority": 20.2,
-   "rank": 106
+   "rank": 103
+  },
+  {
+   "page": "family-itinerary/san-diego-with-kids.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 2502,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 46,
+    "fact_dates": 31,
+    "oldest_fact_date": "2026-11-03",
+    "newest_fact_date": "2026-12-21",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 48,
+    "raw_design_values": 0,
+    "links_out": 97
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 50,
+    "clicks": 0,
+    "position": 25.38
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 20,
+   "rank": 104
   },
   {
    "page": "ski/terry-peak-conditions.html",
@@ -3705,7 +3542,7 @@
     "-10 no photo"
    ],
    "priority": 20,
-   "rank": 107
+   "rank": 105
   },
   {
    "page": "ski/breckenridge-conditions.html",
@@ -3736,7 +3573,7 @@
     "-3 one photo"
    ],
    "priority": 19.2,
-   "rank": 108
+   "rank": 106
   },
   {
    "page": "ski/mt-bachelor-conditions.html",
@@ -3768,7 +3605,7 @@
     "-3 one photo"
    ],
    "priority": 19.2,
-   "rank": 109
+   "rank": 107
   },
   {
    "page": "where-to-stay/london-family-hotels.html",
@@ -3799,7 +3636,7 @@
     "-3 one photo"
    ],
    "priority": 19,
-   "rank": 110
+   "rank": 108
   },
   {
    "page": "ski/telluride-conditions.html",
@@ -3830,7 +3667,7 @@
     "-3 one photo"
    ],
    "priority": 18.6,
-   "rank": 111
+   "rank": 109
   },
   {
    "page": "ski/afton-alps-conditions.html",
@@ -3864,7 +3701,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 112
+   "rank": 110
   },
   {
    "page": "ski/bear-valley-conditions.html",
@@ -3898,7 +3735,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 113
+   "rank": 111
   },
   {
    "page": "ski/beaver-creek-conditions.html",
@@ -3932,7 +3769,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 114
+   "rank": 112
   },
   {
    "page": "ski/beech-mountain-conditions.html",
@@ -3966,7 +3803,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 115
+   "rank": 113
   },
   {
    "page": "ski/boreal-conditions.html",
@@ -4000,7 +3837,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 116
+   "rank": 114
   },
   {
    "page": "ski/boston-mills-brandywine-conditions.html",
@@ -4034,7 +3871,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 117
+   "rank": 115
   },
   {
    "page": "ski/brian-head-conditions.html",
@@ -4068,7 +3905,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 118
+   "rank": 116
   },
   {
    "page": "ski/buck-hill-conditions.html",
@@ -4102,7 +3939,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 119
+   "rank": 117
   },
   {
    "page": "ski/caberfae-peaks-conditions.html",
@@ -4136,7 +3973,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 120
+   "rank": 118
   },
   {
    "page": "ski/canaan-valley-conditions.html",
@@ -4170,7 +4007,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 121
+   "rank": 119
   },
   {
    "page": "ski/crystal-mountain-conditions.html",
@@ -4204,7 +4041,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 122
+   "rank": 120
   },
   {
    "page": "ski/diamond-peak-conditions.html",
@@ -4238,7 +4075,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 123
+   "rank": 121
   },
   {
    "page": "ski/donner-ski-ranch-conditions.html",
@@ -4272,7 +4109,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 124
+   "rank": 122
   },
   {
    "page": "ski/great-divide-conditions.html",
@@ -4306,7 +4143,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 125
+   "rank": 123
   },
   {
    "page": "ski/index.html",
@@ -4340,7 +4177,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 126
+   "rank": 124
   },
   {
    "page": "ski/lutsen-mountains-conditions.html",
@@ -4374,7 +4211,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 127
+   "rank": 125
   },
   {
    "page": "ski/mad-river-mountain-conditions.html",
@@ -4408,7 +4245,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 128
+   "rank": 126
   },
   {
    "page": "ski/mount-sunapee-conditions.html",
@@ -4442,7 +4279,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 129
+   "rank": 127
   },
   {
    "page": "ski/mt-ashland-conditions.html",
@@ -4476,7 +4313,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 130
+   "rank": 128
   },
   {
    "page": "ski/mt-brighton-conditions.html",
@@ -4510,7 +4347,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 131
+   "rank": 129
   },
   {
    "page": "ski/powderhorn-conditions.html",
@@ -4544,7 +4381,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 132
+   "rank": 130
   },
   {
    "page": "ski/schweitzer-conditions.html",
@@ -4578,7 +4415,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 133
+   "rank": 131
   },
   {
    "page": "ski/sierra-at-tahoe-conditions.html",
@@ -4612,7 +4449,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 134
+   "rank": 132
   },
   {
    "page": "ski/ski-santa-fe-conditions.html",
@@ -4646,7 +4483,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 135
+   "rank": 133
   },
   {
    "page": "ski/snow-trails-conditions.html",
@@ -4680,7 +4517,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 136
+   "rank": 134
   },
   {
    "page": "ski/spirit-mountain-conditions.html",
@@ -4714,7 +4551,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 137
+   "rank": 135
   },
   {
    "page": "ski/summit-at-snoqualmie-conditions.html",
@@ -4748,7 +4585,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 138
+   "rank": 136
   },
   {
    "page": "ski/tamarack-conditions.html",
@@ -4782,7 +4619,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 139
+   "rank": 137
   },
   {
    "page": "ski/taos-ski-valley-conditions.html",
@@ -4816,7 +4653,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 140
+   "rank": 138
   },
   {
    "page": "ski/wilmot-conditions.html",
@@ -4850,7 +4687,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 141
+   "rank": 139
   },
   {
    "page": "ski/wisp-conditions.html",
@@ -4884,7 +4721,7 @@
     "-10 no photo"
    ],
    "priority": 18,
-   "rank": 142
+   "rank": 140
   },
   {
    "page": "ski/snow-tubing-near-new-york-city-with-kids.html",
@@ -4915,7 +4752,7 @@
     "-3 one photo"
    ],
    "priority": 17.1,
-   "rank": 143
+   "rank": 141
   },
   {
    "page": "index.html",
@@ -4946,7 +4783,7 @@
     "-3 one photo"
    ],
    "priority": 16.4,
-   "rank": 144
+   "rank": 142
   },
   {
    "page": "ski/skiing-near-chicago-with-kids.html",
@@ -4978,7 +4815,7 @@
     "-3 one photo"
    ],
    "priority": 16,
-   "rank": 145
+   "rank": 143
   },
   {
    "page": "ski/skiing-near-las-vegas-with-kids.html",
@@ -5010,7 +4847,7 @@
     "-3 one photo"
    ],
    "priority": 15.2,
-   "rank": 146
+   "rank": 144
   },
   {
    "page": "contributors/miles-rowan.html",
@@ -5041,7 +4878,7 @@
     "-3 one photo"
    ],
    "priority": 15,
-   "rank": 147
+   "rank": 145
   },
   {
    "page": "ski/skiing-near-washington-dc-with-kids.html",
@@ -5072,7 +4909,38 @@
     "-3 one photo"
    ],
    "priority": 15,
-   "rank": 148
+   "rank": 146
+  },
+  {
+   "page": "about.html",
+   "kind": "site",
+   "failing_checks": [],
+   "signals": {
+    "words": 1265,
+    "photos": 1,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 0,
+    "fact_dates": 1,
+    "oldest_fact_date": "2026-11-13",
+    "newest_fact_date": "2026-11-13",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 38,
+    "raw_design_values": 0,
+    "links_out": 96
+   },
+   "links_in": 165,
+   "gsc": {
+    "impressions": 10,
+    "clicks": 0,
+    "position": 12.2
+   },
+   "score": 97,
+   "reasons": [
+    "-3 one photo"
+   ],
+   "priority": 13.4,
+   "rank": 147
   },
   {
    "page": "deals/six-flags-passes.html",
@@ -5103,7 +4971,7 @@
     "-4 4 \"Not stated\" unknown(s) to research (never delete the label)"
    ],
    "priority": 12,
-   "rank": 149
+   "rank": 148
   },
   {
    "page": "terms.html",
@@ -5134,7 +5002,7 @@
     "-3 one photo"
    ],
    "priority": 11.4,
-   "rank": 150
+   "rank": 149
   },
   {
    "page": "ski/skiing-near-boston-with-kids.html",
@@ -5165,7 +5033,7 @@
     "-3 one photo"
    ],
    "priority": 10.8,
-   "rank": 151
+   "rank": 150
   },
   {
    "page": "deals/six-flags-great-america-gold-pass-silver-price.html",
@@ -5198,7 +5066,7 @@
     "-3 one photo"
    ],
    "priority": 10,
-   "rank": 152
+   "rank": 151
   },
   {
    "page": "privacy.html",
@@ -5229,19 +5097,19 @@
     "-3 one photo"
    ],
    "priority": 10,
-   "rank": 153
+   "rank": 152
   },
   {
    "page": "holidays/orlando-christmas-with-kids.html",
    "kind": "content",
    "failing_checks": [],
    "signals": {
-    "words": 11197,
+    "words": 11216,
     "photos": 3,
     "long_paragraphs_above_fold": 0,
     "not_stated": 1,
-    "dollar_figures": 257,
-    "fact_dates": 141,
+    "dollar_figures": 260,
+    "fact_dates": 143,
     "oldest_fact_date": "2026-11-03",
     "newest_fact_date": "2026-12-21",
     "facts_over_90_days": 0,
@@ -5260,7 +5128,7 @@
     "-1 1 \"Not stated\" unknown(s) to research (never delete the label)"
    ],
    "priority": 7.8,
-   "rank": 154
+   "rank": 153
   },
   {
    "page": "holidays/chicago-christmas-with-kids.html",
@@ -5291,7 +5159,7 @@
     "-1 1 \"Not stated\" unknown(s) to research (never delete the label)"
    ],
    "priority": 7,
-   "rank": 155
+   "rank": 154
   },
   {
    "page": "holidays/holiday-hotel-prices-family-of-4.html",
@@ -5323,7 +5191,7 @@
     "-3 one photo"
    ],
    "priority": 7,
-   "rank": 156
+   "rank": 155
   },
   {
    "page": "deals/six-flags-great-adventure-gold-pass-silver-price.html",
@@ -5355,7 +5223,7 @@
     "-3 one photo"
    ],
    "priority": 6,
-   "rank": 157
+   "rank": 156
   },
   {
    "page": "deals/six-flags-fiesta-texas-gold-pass-silver-price.html",
@@ -5387,7 +5255,7 @@
     "-3 one photo"
    ],
    "priority": 4,
-   "rank": 158
+   "rank": 157
   },
   {
    "page": "deals/disneyland-southern-california-resident-tickets.html",
@@ -5418,7 +5286,7 @@
     "-3 one photo"
    ],
    "priority": 3,
-   "rank": 159
+   "rank": 158
   },
   {
    "page": "ski/hunter-mountain-conditions.html",
@@ -5449,7 +5317,7 @@
     "-3 one photo"
    ],
    "priority": 3,
-   "rank": 160
+   "rank": 159
   },
   {
    "page": "ski/okemo-conditions.html",
@@ -5480,7 +5348,7 @@
     "-3 one photo"
    ],
    "priority": 3,
-   "rank": 161
+   "rank": 160
   },
   {
    "page": "deals/busch-gardens-passes.html",
@@ -5505,6 +5373,35 @@
     "impressions": 58,
     "clicks": 0,
     "position": 23
+   },
+   "score": 100,
+   "reasons": [],
+   "priority": 0,
+   "rank": 161
+  },
+  {
+   "page": "deals/legoland-passes.html",
+   "kind": "content",
+   "failing_checks": [],
+   "signals": {
+    "words": 1100,
+    "photos": 2,
+    "long_paragraphs_above_fold": 0,
+    "not_stated": 0,
+    "dollar_figures": 63,
+    "fact_dates": 13,
+    "oldest_fact_date": "2026-10-23",
+    "newest_fact_date": "2026-12-16",
+    "facts_over_90_days": 0,
+    "oldest_fact_age_days": 59,
+    "raw_design_values": 0,
+    "links_out": 97
+   },
+   "links_in": 4,
+   "gsc": {
+    "impressions": 143,
+    "clicks": 2,
+    "position": 13.85
    },
    "score": 100,
    "reasons": [],

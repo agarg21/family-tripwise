@@ -5031,7 +5031,9 @@
             }
           ],
           "price_observed_on": "2026-12-20",
-          "rank": 4
+          "rank": 4,
+          "extra_stale": "Grinch character breakfast (reserve; select days) and the Holiday Tour with Santa (about 2.5 hours); check prices live.",
+          "extra_observed_on": "2026-12-19"
         },
         {
           "id": "ice-gaylord",
