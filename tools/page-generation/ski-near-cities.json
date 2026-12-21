@@ -1236,12 +1236,12 @@
       "bullets": [
         {
           "label": "Christmas Eve",
-          "text": "Wilmot 9 to 4. Alpine Valley 9 to 5:30, its usual holiday hours, marked not announced. Grand Geneva's report shows Thursday and Friday closed",
+          "text": "Wilmot 9 to 4. Alpine Valley usually 9 to 5:30, but it hasn't announced this day's hours, so call. Grand Geneva's report shows Thursday and Friday closed",
           "until": "2026-12-24"
         },
         {
           "label": "Christmas Day",
-          "text": "Wilmot noon to 6 p.m. Alpine Valley noon to 10 p.m., not announced yet. We couldn't find Chestnut's hours",
+          "text": "Wilmot noon to 6 p.m. Alpine Valley usually noon to 10 p.m., not announced, so call. We couldn't find Chestnut's holiday hours",
           "until": "2026-12-25"
         },
         {
@@ -1358,8 +1358,8 @@
             ]
           ],
           "price_note": "Sold only at the resort, no reservations. Card fee extra; tax isn't mentioned. Holidays: Dec 23–Jan 4, Jan 15–18, Feb 12–15.",
-          "table_price": "$196 for 4, Saturday, beginner area",
-          "table_detail": "Whole hill: $287, or $473 with rentals (helmets extra)",
+          "table_price": "$287 for 4, Saturday, whole hill",
+          "table_detail": "Beginner area only: $196. Whole hill with rentals: $473 (helmets extra)",
           "sources": [
             {
               "label": "Alpine Valley lift tickets",
@@ -1415,7 +1415,7 @@
             },
             {
               "until": "2026-12-25",
-              "text": "Christmas Day: noon to 10 p.m., also not announced"
+              "text": "Christmas Day: noon to 10 p.m., usual hours, not announced; call first"
             },
             {
               "until": "2027-01-01",
@@ -1510,7 +1510,7 @@
             },
             {
               "until": "2026-12-27",
-              "text": "The same report lists Saturday 9 a.m. to 9 p.m. and Sunday 9 a.m. to 8 p.m."
+              "text": "Its Dec 21 report lists Saturday 9 a.m. to 9 p.m. and Sunday 9 a.m. to 8 p.m."
             }
           ]
         },
@@ -1680,7 +1680,7 @@
           "dated": [
             {
               "until": "2026-12-25",
-              "text": "Christmas Eve, once open: 9 a.m. to 4 p.m. Closed Christmas Day"
+              "text": "Not expected open by Christmas Eve; closed Christmas Day"
             },
             {
               "until": "2027-01-01",
@@ -1848,7 +1848,7 @@
         "until": "2026-12-27",
         "label": "Open Dec 20: beginner lift tickets for 4, Alpine Valley",
         "figure": "$196",
-        "basis": "About $627 with rentals, helmets, lessons (confirm lesson price). Dec 23–27. Whole hill: $287. Estimate, read Dec 14.",
+        "basis": "About $627 with rentals, helmets, lessons (confirm lesson price). Whole hill: $287. Estimate for Dec 23–27, read Dec 14.",
         "hill": "alpine-valley"
       },
       "table_note_holiday": {
