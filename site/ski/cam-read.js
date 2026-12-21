@@ -90,7 +90,7 @@
   const hour = Number(now.toLocaleTimeString("en-GB", { timeZone: r.tz ?? "America/New_York", hour: "2-digit", hour12: false }).slice(0, 2)) % 24;
   const temp = (x) => typeof x === "number" && x >= -100 && x <= 130;
   const kinds = ["rain", "snow", "sleet", "freezing rain"];
-  return f.days.filter((d) => d && /^\d{4}-\d{2}-\d{2}$/.test(d.date ?? "") && (d.date > today || (d.date === today && hour < 16))
+  return f.days.filter((d) => d && /^\d{4}-\d{2}-\d{2}$/.test(d.date ?? "") && Date.parse(d.date) && (d.date > today || (d.date === today && hour < 16))
     && temp(d.temp_high_f) && temp(d.temp_low_f) && temp(d.wind_chill_low_f) && d.temp_low_f <= d.temp_high_f && d.wind_chill_low_f <= d.temp_low_f)
     .slice(0, 7).map((d) => {
       const precip = Array.isArray(d.precip) ? kinds.filter((k) => d.precip.includes(k)) : [];

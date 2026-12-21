@@ -263,7 +263,7 @@ export function skiDays(f, r, now = new Date()) {
   const hour = Number(now.toLocaleTimeString("en-GB", { timeZone: r.tz ?? "America/New_York", hour: "2-digit", hour12: false }).slice(0, 2)) % 24;
   const temp = (x) => typeof x === "number" && x >= -100 && x <= 130;
   const kinds = ["rain", "snow", "sleet", "freezing rain"];
-  return f.days.filter((d) => d && /^\d{4}-\d{2}-\d{2}$/.test(d.date ?? "") && (d.date > today || (d.date === today && hour < 16))
+  return f.days.filter((d) => d && /^\d{4}-\d{2}-\d{2}$/.test(d.date ?? "") && Date.parse(d.date) && (d.date > today || (d.date === today && hour < 16))
     && temp(d.temp_high_f) && temp(d.temp_low_f) && temp(d.wind_chill_low_f) && d.temp_low_f <= d.temp_high_f && d.wind_chill_low_f <= d.temp_low_f)
     .slice(0, 7).map((d) => {
       const precip = Array.isArray(d.precip) ? kinds.filter((k) => d.precip.includes(k)) : [];
@@ -1096,52 +1096,64 @@ export function hubRows(data = resortData(), today = easternDate()) {
 // rain only from a 60% chance). Hidden while under half the resorts have a current forecast.
 const HOLIDAYS = { "12-24": "Christmas Eve", "12-25": "Christmas Day", "12-31": "New Year's Eve", "01-01": "New Year's Day" };
 export function hubOutlook(list, now = new Date()) {
-  const got = list.map((r) => ({ ...r, days: skiDays(r.f, r, now) })).filter((r) => r.days.length > 1).map((r) => ({ ...r, rain: rainDays(r.days) }));
+  const got = list.map((r) => ({ ...r, days: skiDays(r.f, r, now) })).filter((r) => r.days.length > 1).map((r) => ({ ...r, rain: rainDays(r.days),
+    // Every day in a row with a known chance (or a wet kind named): only then may the page say a place is dry.
+    whole: r.days.every((d, i) => (d.wet || d.pc !== null) && (i === 0 || Date.parse(d.date) - Date.parse(r.days[i - 1].date) === 864e5)) }));
   if (!got.length || got.length < list.length / 2) return null;
   const join = (a) => (a.length < 2 ? a.join("") : `${a.slice(0, -1).join("; ")} and ${a[a.length - 1]}`);
   const nb = (v) => v.replaceAll(" ", "\u00a0");
-  const count = (group) => {
-    const dates = [...new Set(group.flatMap((r) => r.days.map((d) => d.date)))].sort();
-    return dates.map((date) => {
-      const has = (k) => group.filter((r) => r.rain[k].some((d) => d.date === date)).length;
-      const day = group.flatMap((r) => r.days).find((d) => d.date === date);
-      return { date, name: nb(day.name), n: group.filter((r) => r.days.some((d) => d.date === date)).length, likely: has("likely"), possible: has("possible"),
-        known: group.every((r) => r.days.every((d) => d.date !== date || d.wet || d.pc !== null)) };
-    });
-  };
+  const day = (d) => nb(d.name.replace(/,\s[A-Za-z]+\s/, " "));
+  const count = (group) => [...new Set(group.flatMap((r) => r.days.map((d) => d.date)))].sort().map((date) => {
+    const has = (k) => group.filter((r) => r.rain[k].some((d) => d.date === date));
+    const at = group.flatMap((r) => r.days).find((d) => d.date === date);
+    return { date, name: nb(at.name), n: group.filter((r) => r.days.some((d) => d.date === date)).length, likely: has("likely"), possible: has("possible") };
+  });
   const coldest = (group) => group.map((r) => ({ r, d: coldestDay(r.days) })).reduce((a, b) => (b.d.feels < a.d.feels ? b : a));
   const named = (d) => `${d.name}${HOLIDAYS[d.date.slice(5)] ? ` (${nb(HOLIDAYS[d.date.slice(5)])})` : ""}`;
   const link = (r) => `<a href="./${e(r.slug)}-conditions.html">${e(r.name)}</a>`;
-  // A day some time zones have already finished is left to the region rows.
-  const all = count(got).filter((d) => d.n === got.length);
-  const wet = [...all].filter((d) => d.likely).sort((a, b) => b.likely - a.likely || a.date.localeCompare(b.date)).slice(0, 2).sort((a, b) => a.date.localeCompare(b.date));
-  const dry = all.filter((d) => !d.likely && d.known);
-  const cold = coldest(got);
-  const mostly = (d) => {
-    const at = got.filter((r) => r.rain.likely.some((x) => x.date === d.date)).map((r) => r.region);
-    const top = [...new Set(at)].find((g) => at.filter((x) => x === g).length > at.length / 2);
-    return top ? `, mostly ${e(nb(top))}` : "";
+  const mostly = (at) => {
+    const top = [...new Set(at.map((r) => r.region))].find((g) => at.filter((r) => r.region === g).length > at.length / 2);
+    return top ? `, ${at.length === 1 ? "" : at.every((r) => r.region === top) ? "all " : "mostly "}${e(nb(top))}` : "";
   };
-  const lead = wet.length ? `<strong>Rain likely:</strong> ${wet.map((d, i) => `${e(named(d))} at ${d.likely}${i ? "" : ` of ${d.n}\u00a0resorts`}${mostly(d)}`).join("; ")}.`
-    : all.length && dry.length === all.length ? `<strong>No rain likely</strong> at any of ${got.length} resorts through ${e(named(all[all.length - 1]))}.` : "";
+  const whole = got.every((r) => r.whole);
+  const all = count(got);
+  const rainy = all.filter((d) => d.likely.length);
+  const wet = [...rainy].sort((a, b) => b.likely.length - a.likely.length || a.date.localeCompare(b.date)).slice(0, 2).sort((a, b) => a.date.localeCompare(b.date));
+  // A day some time zones have already finished, or some forecasts leave out, never counts as dry everywhere.
+  const shared = all.filter((d) => d.n === got.length);
+  const maybe = shared.filter((d) => !d.likely.length && d.possible.length), dry = shared.filter((d) => !d.likely.length && !d.possible.length);
+  const cold = coldest(got);
+  const lead = wet.length ? `<strong>Rain likely:</strong> ${wet.map((d, i) => `${e(named(d))} at ${d.likely.length}${i ? "" : ` of ${d.n}\u00a0resorts`}${mostly(d.likely)}`).join("; ")}${rainy.length > 2 ? `; and ${rainy.length - 2} more ${rainy.length === 3 ? "day" : "days"} below` : ""}.`
+    : whole && shared.length ? `<strong>No rain likely</strong> at any of ${got.length} resorts through ${e(named(shared[shared.length - 1]))}.` : "";
   const points = [
-    dry.length && wet.length ? `<strong>No rain likely at any resort:</strong> ${e(join(dry.map(named)))}.` : "",
-    `<strong>Coldest:</strong> ${link(cold.r)}, ${e(named({ ...cold.d, name: nb(cold.d.name) }))}: wind can make it feel like ${degF(cold.d.feels)}F.`,
+    dry.length && whole ? `<strong>No rain in the forecast at any resort:</strong> ${e(join(dry.map(named)))}.` : "",
+    maybe.length ? `<strong>Rain possible:</strong> ${maybe.map((d) => `${e(named(d))} at ${d.possible.length}${mostly(d.possible)}`).join("; ")}.` : "",
+    `<strong>Coldest:</strong> it can feel like ${degF(cold.d.feels)}F at ${link(cold.r)} ${e(named(cold.d))}.`,
   ].filter(Boolean).map((x) => `<li>${x}</li>`).join("");
+  const regions = {};
   const rows = [...new Set(got.map((r) => r.region))].map((region) => {
     const group = got.filter((r) => r.region === region), days = count(group), c = coldest(group);
-    const likely = days.filter((d) => d.likely), maybe = days.filter((d) => !d.likely && d.possible);
-    const wetText = likely.map((d) => `<strong>${e(d.name)}:</strong> ${d.likely}\u00a0of\u00a0${d.n}${d.possible ? ` (+${d.possible}\u00a0possible)` : ""}`);
-    if (maybe.length) wetText.push(`<small>${likely.length ? "Possible:" : "None likely. Possible:"} ${join(maybe.map((d) => `${e(d.name)} (${d.possible}\u00a0of\u00a0${d.n})`))}</small>`);
-    return `<tr><th scope="row"><a href="#${region.toLowerCase().replace(/[^a-z]+/g, "-")}-title">${e(region)}</a></th><td>${wetText.join("<br>") || (days.every((d) => d.known) ? "None likely" : "Not all days given")}</td><td>${degF(c.d.feels)}F <small>${e(nb(c.d.name))}, ${link(c.r)}</small></td></tr>`;
+    const likely = days.filter((d) => d.likely.length), some = days.filter((d) => d.possible.length);
+    const full = group.every((r) => r.whole);
+    const lines = likely.map((d) => `<span class="ski-rain-day"><strong>${e(day(d))}:</strong> ${d.likely.length} of ${d.n}</span>`);
+    if (!lines.length) lines.push(`<span class="ski-rain-day">${full ? "None likely" : "Forecast incomplete"}</span>`);
+    if (some.length) lines.push(`<small>Possible: ${some.map((d) => `${e(day(d))}\u00a0(${d.possible.length})`).join(", ")}</small>`);
+    // Mostly dry region: one line under its heading instead of the same words on every row.
+    const none = group.filter((r) => r.rain.none);
+    if (none.length > group.length / 2 && none.length > 1) regions[region] = `No rain in the forecast through ${e(none.map((r) => r.days[r.days.length - 1]).reduce((a, b) => (b.date < a.date ? b : a)).name)}, unless a resort's line says so.`;
+    return `<tr><th scope="row"><a href="#${region.toLowerCase().replace(/[^a-z]+/g, "-")}-title">${e(region)}</a></th><td>${lines.join("")}</td><td><span class="ski-rain-day">${degF(c.d.feels)}F</span><small>${e(day(c.d))}, ${link(c.r)}</small></td></tr>`;
   }).join("");
   const oldest = got.map((r) => r.f.fetched_at).reduce((a, b) => (Date.parse(b) < Date.parse(a) ? b : a));
-  const resorts = Object.fromEntries(got.map((r) => {
-    const { likely, possible, none } = r.rain, c = coldestDay(r.days), names = (a) => join(a.map((d) => nb(d.name)));
-    const wetLine = likely.length ? `<strong>Rain likely ${e(names(likely))}</strong>${possible.length ? `; possible ${e(names(possible))}` : ""}` : possible.length ? `Rain possible ${e(names(possible))}` : none ? `No rain forecast through ${e(nb(r.days[r.days.length - 1].name))}` : "";
-    return [r.slug, [wetLine, c.feels < 0 ? `Can feel like ${degF(c.feels)}F ${e(nb(c.name))}` : ""].filter(Boolean).join(" · ")];
+  const resorts = Object.fromEntries(list.map((x) => {
+    const r = got.find((g) => g.slug === x.slug);
+    if (!r) return [x.slug, "No current forecast"];
+    const { likely, possible, none } = r.rain, c = coldestDay(r.days), names = (a) => a.map(day).join(", ");
+    const wetLine = likely.length ? `<strong>Rain likely ${e(names(likely))}</strong>${possible.length ? `; possible ${e(names(possible))}` : ""}` : possible.length ? `Rain possible ${e(names(possible))}`
+      : !none ? "Forecast incomplete" : regions[r.region] ? "" : `No rain through ${e(day(r.days[r.days.length - 1]))}`;
+    const coldLine = c.feels < 0 ? `feels like ${degF(c.feels)}F ${e(day(c))}` : "";
+    return [r.slug, wetLine && coldLine ? `${wetLine} · ${coldLine}` : wetLine || coldLine.replace(/^./, (x1) => x1.toUpperCase())];
   }));
-  return { lead, points, rows, resorts, read: `${etTime(oldest)} ET ${short(etDay(oldest))}`, missing: list.length - got.length };
+  return { lead, points, rows, resorts, regions, read: `${short(etDay(oldest))} from ${etTime(oldest)} ET`, missing: list.length - got.length };
 }
 /** The hub's outlook section, written by the page script only (the built page has an empty box). */
 export function hubSection(o, nws) {
@@ -1150,12 +1162,12 @@ export function hubSection(o, nws) {
         <ul>${o.points}</ul>
         <div class="holiday-table-wrap">
           <table class="holiday-table ski-days-table ski-rain-table">
-            <caption>Resorts with rain likely from 9am to 4pm: a 60% chance or more, and no snow in it. "Possible" is a lower chance or a rain and snow mix.</caption>
-            <thead><tr><th scope="col">Region</th><th scope="col">Rain likely</th><th scope="col">Coldest it can feel</th></tr></thead>
+            <caption>Number of resorts, 9am to 4pm. "Likely": a 60% or higher chance of rain with no snow. "Possible": a lower chance, or rain mixed with snow. Cold includes wind.</caption>
+            <thead><tr><th scope="col">Region</th><th scope="col">Rain likely</th><th scope="col">Coldest resort</th></tr></thead>
             <tbody>${o.rows}</tbody>
           </table>
         </div>
-        <p class="holiday-source"><a href="${e(nws)}">National Weather Service</a> forecasts, read ${e(o.read)} or later${o.missing ? `; ${o.missing} ${o.missing === 1 ? "resort has" : "resorts have"} no current forecast` : ""}. They can change: check the resort's page before you go.</p>
+        <p class="holiday-source"><a href="${e(nws)}">National Weather Service</a> forecasts, read ${e(o.read)}${o.missing ? `; ${o.missing} ${o.missing === 1 ? "resort has" : "resorts have"} no current forecast` : ""}. Each is for one spot on the mountain; higher up is usually colder and windier. In the lists below, cold shows when it can feel below 0°F.</p>
       </section>`;
 }
 /** What the hub script needs per resort; the forecast only when the deploy step has a feed. */
@@ -1198,6 +1210,7 @@ ${Object.entries(fns).map(([k, v]) => `  const ${k} = ${v};`).join("\n")}
     el("ski-rain").innerHTML = o ? hubSection(o, main.dataset.nws) : "";
     el("ski-rain-lead").hidden = !(o && o.lead);
     el("ski-rain-lead").innerHTML = o && o.lead ? o.lead + ' <a href="#ski-rain-title">By\u00a0region</a>' : "";
+    for (const line of document.querySelectorAll("[data-ski-region]")) { line.innerHTML = (o && o.regions[line.dataset.skiRegion]) || ""; line.hidden = !line.innerHTML; }
     for (const cell of document.querySelectorAll("[data-ski-row]")) cell.innerHTML = (o && o.resorts[cell.dataset.skiRow]) || "";
   };
   // Runs right after the empty box, before the lists below it exist, so they never jump; their lines follow.
@@ -1241,9 +1254,10 @@ export function resortHub(data = resortData(), today = easternDate(), feed = nul
     const id = reg.toLowerCase().replace(/[^a-z]+/g, "-");
     return `      <section class="container page-section" aria-labelledby="${id}-title">
         <h2 id="${id}-title">${e(reg)} (${list.length})</h2>
+        <p class="ski-region-outlook" data-ski-region="${e(reg)}" hidden></p>
         <div class="holiday-table-wrap">
           <table class="holiday-table">
-            <thead><tr><th scope="col">Resort</th><th scope="col" class="ski-hub-facts">On the page</th></tr></thead>
+            <thead><tr><th scope="col">Resort</th><th scope="col" class="ski-hub-facts">Kids info</th></tr></thead>
             <tbody>
 ${list.map((r) => `              <tr><th scope="row"><a href="./${e(r.slug)}-conditions.html">${e(r.name)}</a><br><small>${e(r.state)}</small></th><td class="ski-hub-facts">${e(r.tags.join(" · ") || "Cams and forecast")}<span class="ski-row-outlook" data-ski-row="${e(r.slug)}"></span></td></tr>`).join("\n")}
             </tbody>
@@ -1251,16 +1265,26 @@ ${list.map((r) => `              <tr><th scope="row"><a href="./${e(r.slug)}-con
         </div>
       </section>`;
   }).filter(Boolean).join("\n");
-  const body = `    <main id="main" class="holiday-page ski-page" data-nws="https://www.weather.gov/" data-ski-outlook="${e(JSON.stringify(hubConfig(data, today, feed)))}">
+  const body = `    <main id="main" class="holiday-page ski-page brand-hero-beside" data-nws="https://www.weather.gov/" data-ski-outlook="${e(JSON.stringify(hubConfig(data, today, feed)))}">
       <section class="page-hero ski-hero">
         <div class="container">
+          <div class="brand-hero-grid">
+          <div>
           <p class="eyebrow">Ski conditions · ${rows.length} US resorts</p>
           <h1>Ski Resort Conditions Today, With Kids Facts</h1>
           ${contributorCredit()}
-          <p>Pick a resort: its page shows whether it's open, our webcam read, the snow forecast, and kids' lesson and ticket facts from its own pages.</p>
+          <p>Pick a resort to see if it's open, our webcam read, the forecast, and kids' lesson and ticket facts.</p>
           <p id="ski-rain-lead" class="ski-rain-lead" hidden></p>
+          </div>
+          <!--hub-hero-photo-->
+          </div>
           <nav class="ski-links ski-regions" aria-label="Regions">${REGIONS.filter((reg) => rows.some((r) => r.region === reg)).map((reg) => `<a class="button secondary" href="#${reg.toLowerCase().replace(/[^a-z]+/g, "-")}-title">${e(reg)}</a>`).join("")}</nav>
         </div>
+      </section>
+      <section class="container media-section hero-photo-section">
+        <figure class="licensed-photo hero-photo">
+          <!--hub-photo-->
+        </figure>
       </section>
       <div id="ski-rain"></div>
       <script src="../ski/hub-forecast.js"></script>
@@ -1269,7 +1293,10 @@ ${sections}
         <p><strong>How we check:</strong> each resort page reads the resort's public webcams about once an hour, shows the National Weather Service snow forecast, and copies kids, ticket and travel facts from the resort's own pages, each linked with the day we read it. "Kids ski free" means the resort's page names an offer; check its terms. We haven't skied these resorts.</p>
       </section>
     </main>`;
-  return withLinkPreview(`<!doctype html>
+  const photo = data.resorts.keystone, img = imageLock[photo.hero_slug];
+  const picture = (extra) => `<img src="../${e(img.path)}" alt="${e(photo.hero_alt)}" width="${img.width}" height="${img.height}" ${extra} decoding="async">
+          <figcaption class="ski-photo-credit">${e(photo.hero_place)} Photo: ${e(img.artist.split(" from ")[0])} · <a href="${e(img.source_page)}">Wikimedia Commons</a> · ${img.license_url ? `<a href="${e(img.license_url)}">${e(img.license)}</a>` : e(img.license)} · resized, cropped</figcaption>`;
+  const html = withLinkPreview(`<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8">
@@ -1287,4 +1314,7 @@ ${body}
   </body>
 </html>
 `, HUB_PATH);
+  return html.replace("<!--hub-hero-photo-->", () => `<figure class="licensed-photo brand-hero-photo">
+          ${picture('loading="eager" fetchpriority="high"')}
+          </figure>`).replace("<!--hub-photo-->", () => picture('loading="lazy"'));
 }
