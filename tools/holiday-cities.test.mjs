@@ -1988,7 +1988,7 @@ test("Orlando, Dec 26 to 30 (read Dec 18): Kennedy drone show, Snowcat Ridge and
     const day = `2026-12-${d}`, text = block(day);
     days.forEach((label, i) => assert.equal(text.includes(label), d <= 26 + i, `${day} ${label}`));
     for (const [, id] of text.matchAll(/href="#([^"]+)"/g)) assert.ok(page(day).includes(`<article id="${id}"`), `${day}: ${id}`);
-    const lead = d <= 26 ? "≈ $338 for 4 in tickets" : d <= 28 ? "≈ $288 for 4 in tickets" : d === 29 ? "Two free days that start after lunch" : "A free day at Lake Eola";
+    const lead = d <= 26 ? "≈ $338 for 4 in tickets" : d <= 28 ? "≈ $288 for 4 in tickets" : d === 29 ? "Two free days that start after lunch" : "A free afternoon at Lake Eola, after an optional science center morning (≈ $102 for 4)";
     assert.ok(text.includes(lead), `${day}: ${lead}`);
   }
   assert.equal(o["leu-by-day"].cost_low + o["kennedy-drone-show"].cost_low, 338);

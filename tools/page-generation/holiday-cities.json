@@ -2976,7 +2976,7 @@
           "ids": [],
           "why": [
             {
-              "text": "one plan a day, {cost:leu-by-day+kennedy-drone-show} in tickets. Saturday and Monday are paid; the other three days are free and start after lunch, so mornings are open. Food, parking, rides and any tax are extra.",
+              "text": "one plan a day, {cost:leu-by-day+kennedy-drone-show} in tickets. Saturday and Monday are paid; the other three days are free afternoons; Wednesday adds an optional paid morning. Food, parking, rides and any tax are extra.",
               "until": "2026-12-26"
             },
             {
@@ -2985,12 +2985,12 @@
               "until": "2026-12-28"
             },
             {
-              "text": "two free days that start after lunch. Food, parking, rides and boats are extra.",
+              "text": "two free days that start after lunch; Wednesday morning has an optional paid science center. Food, parking, rides and boats are extra.",
               "from": "2026-12-29",
               "until": "2026-12-29"
             },
             {
-              "text": "a free day at Lake Eola. Food, parking and boats are extra.",
+              "text": "a free afternoon at Lake Eola, after an optional science center morning (≈ $102 for 4). Food, parking, boats and any tax are extra.",
               "from": "2026-12-30",
               "until": "2026-12-30"
             }
@@ -3058,6 +3058,10 @@
               "until": "2026-12-30",
               "steps": [
                 {
+                  "at": "10 a.m., if you like",
+                  "text": "{url:https://www.osc.org/visit/|the Orlando Science Center}, north of downtown, ≈ $102 for 4 online plus parking. It's usually closed Wednesdays but opens Dec 30 for the school break. Dinosaur light shows run 11 to 3:30, included."
+                },
+                {
                   "at": "About 4 p.m.",
                   "text": "{url:https://www.orlando.gov/Parks-the-Environment/Directory/Lake-Eola-Park|Lake Eola Park} downtown, free, with playgrounds for ages 2 to 5 and 5 to 12. {url:https://www.orlando.gov/Parks-the-Environment/Directory/Lake-Eola-Park/Rent-a-Swan-Boat-at-Lake-Eola|Swan boats} hold up to five people: $15 a boat for 30 minutes, cards only, usually to 7 p.m."
                 },
@@ -3106,7 +3110,7 @@
               "until": "2026-12-29"
             },
             {
-              "text": "free today",
+              "text": "free today, or ≈ $102 for 4 with the science center",
               "from": "2026-12-30",
               "until": "2026-12-30"
             }
