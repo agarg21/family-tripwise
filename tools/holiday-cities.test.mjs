@@ -2840,7 +2840,8 @@ test("DC, Kwanzaa week (read Dec 17 to 20): three free outings, each day's craft
   for (const day of ["2026-12-27", "2026-12-30", "2027-01-01"]) assert.doesNotMatch(page(day), /drumming/i, day);
   assert.doesNotMatch(page("2026-12-29"), /stories and workshops/);
   assert.match(page("2027-01-01"), /Last day of Kwanzaa<\/a>: paint a canvas/);
-  for (let d = 20; d <= 31; d += 1) assert.equal(/Kwanzaa week, free/.test(page(`2026-12-${d}`)), d >= 21, String(d));
+  for (let d = 20; d <= 31; d += 1) assert.equal(/Kwanzaa week, free/.test(page(`2026-12-${d}`)), d >= 23, String(d)); // from Dec 23: the rain line has its answer-box slot first (Dec 20); the news line runs throughout
+  assert.match(page("2026-12-21"), /Kwanzaa week<\/a>/);
   assert.doesNotMatch(page("2027-01-02"), /kwanzaa/i);
 });
 
@@ -2952,8 +2953,8 @@ test("forecast (Dec 20): NYC, Boston and DC open the answer box with a dated wea
   for (const slug of ["new-york-city", "boston", "washington-dc"]) {
     const f = data.cities[slug].forecast, html = page(slug, f.until);
     assert.equal((html.match(/id="rain-plan"/g) ?? []).length, 1, `${slug}: one rain plan to link to`);
-    assert.match(html.slice(html.indexOf('id="holiday-answer"')), new RegExp(`<ul>\\s*<li><strong>${f.label}:</strong>[^]*?href="#rain-plan"[^]*?National Weather Service</a>, read `));
-    assert.match(html, /<strong>Forecast:<\/strong>/);
+    assert.match(html.slice(html.indexOf('id="holiday-answer"')), new RegExp(`<ul>\\s*<li><strong>${f.label}:</strong>[^<]*<a href="#rain-plan">See the rain plan</a> \\(forecast read Dec&nbsp;\\d+\\)</li>`));
+    assert.match(html, /<strong>Forecast:<\/strong>[^]*?National Weather Service<\/a>, read /);
     const after = new Date(Date.parse(f.until) + 864e5).toISOString().slice(0, 10);
     assert.doesNotMatch(page(slug, after), /National Weather Service|id="rain-plan"|forecast read/, `${slug}: a forecast older than its limit never shows`);
   }
