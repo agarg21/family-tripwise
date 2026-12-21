@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-21 transactions=7
-run: {id: 2026-12-21T08:04:20-05:00, started_at: 2026-12-21T08:04:20-05:00}
-last_public_release: de4d7c39 12-21 Universal's Christmas-week prices on the theme-park and Orlando Christmas pages; before: 95fd26a1
+today: 2026-12-21 transactions=8
+run: none
+last_public_release: ac589198 12-21 Epic Universe pass public sale on /this-week/ and the Orlando kids guide; before: de4d7c39
 active: none
 
 ## Holds (what, unblock)
@@ -17,7 +17,7 @@ active: none
 - Muse 12-11..12-18 answered (reviews/responses/; A3/A4/A5/A6/O55 open; O56 left only for Club Med). Unindexed 29 (12-17) = 25 ski, 3 SF Gold-at-Silver, Atlantis; recompute with each snapshot. Size rule: holds-due prints headroom; a file under 10% left is trimmed in that run's ops commit (OWNER exempt until O55). Until O55: no new OWNER lines; owner asks go in that day's response "Asks".
 - P3 fixes (one per run): Christmas single dates done (30ea48e8); Crayola Thanksgiving already self-drops (until Nov 27); Six Flags GA Good to know merged (c299b84d; P3s: no test for the no-watch branch, 'so check Santa photos' wording); SD jungle-bells/wild-holidays observed_on Nov 1 older than any source (separate item: shifts clocks); BF soonest label "Earliest posted deadline" vs earlier unpriced line (persona P3: "Earliest priced deadline"). Ended deal pages: <title>/og:title ended marker; 4 v1 cruise ended pages onto the O54 template; one h1 label.
 - G05 sweep done Dec 21 (95fd26a1), Dec 22 posts queued (2: DC rink, Orlando noon party); next sweep Dec 22 after 06:00 ET (Dec 23 posts; a deal fits, e.g. Six Flags Great Adventure; NYC First Day walk post held until its sign-up opens, persona 3.73): first run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
-- Zernio: FB only. Skips: Epic Universe pass post (3.87; skip daily to Dec 22 or the public pass sale); LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
+- Zernio: FB only. Skips: LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 19 artifact processed 12-19 (8928763e); next cron Sat Dec 26. 21 resorts' hand prices were re-read Dec 19 and hide Jan 19.
 - G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 21 audit written (ops/page-quality/2026-12-21-audit.md; upcoming event dates no longer read as last year's checks): work it from rank 1 (Chicago hotels: one July 23 fact, 2 long paragraphs). Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16. SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
 - GSC: newest snapshot 12-20, collected 15:42Z (data to Dec 18); scoreboard refreshed 12-20 16Z. Compare collected_at too: a file can be re-collected under the same name. Every run whose claim sees a newer ops/gsc-snapshots/*.md updates this pointer AND the scoreboard numbers in its ops commit.
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 145 in 12-20 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-21 13Z run (Dec 21 ET) G16 + news (live ac589198): Epic Universe passes went on sale to everyone today; /this-week/ and the Orlando kids guide say so, with when a pass beats tickets (Florida residents apart). Universal's cheapest day is ≈ $500 for 4, and Christmas 3-day costs show beside $1,188. Integrity PASS_WITH_P3 (c2), persona 3.67 and 3.92, design 4.1 and 4.0. NEXT: SC6 (ops/data-requests.md: wind chill and rain per ski day; rain at 36 resorts Dec 24, so before Dec 23), then G16; Dec 22 after 06:00 ET G05 sweep: Epic pass post is ready but its persona review is not done (Facebook full Dec 22).
 - 12-21 12Z run (Dec 21 ET) G16 step 3 (live de4d7c39): Universal in Christmas week is ≈ $680 to $720 for 4 at the older parks, up to ≈ $920 at Epic, ≈ $1,808 to $1,912 for 3 days (we showed from ≈ $500 and $1,188); priciest-date ceilings for SeaWorld Orlando, Tampa, Knott's; Great Adventure 4-pack includes parking. Integrity PASS_WITH_P3, persona 3.92 both, design 4.1 and 4.0. Monday audit and rehearsal done. NEXT: G16; Dec 22 after 06:00 ET G05 sweep and the Dec 22 HOLDS re-reads.
 - 12-21 11Z run (Dec 21 ET) G05 (live 95fd26a1): /this-week/ adds the DC indoor roller rink (≈ $74 for 4, also open Dec 22 and 23), a free New Year's Day walk in Queens and a San Antonio family hike (≈ $12); the DC Christmas page offers the rink for rainy Wednesday. Integrity: P2 fixed as asked after c2; persona 3.75 and 4.08, rink post 4.0; design 4.0 and 3.71. NEXT: Monday page audit and rollover rehearsal (tools/page-audit.mjs, tools/rollover-rehearsal.mjs), Monday scoreboard if a newer GSC snapshot lands; then G16.
-- 12-21 10Z run (Dec 21 ET) G16 (live e8764dad): San Diego Zoo and Safari Park now show the 9 a.m. to 8 p.m. posted to Dec 23 (the guides said no hours were posted), Chicago Rate Field lights run to 10 p.m. Fri to Sun at $29.99 to $39.99 per car. San Diego kids guide headings restyled. Integrity PASS_WITH_P3 (c2), persona 3.75 to 3.92, design 3.86 to 4.14. Great Wolf flag and 2 trend flags closed. NEXT: after 06:00 ET G05 sweep; then Monday page audit and rollover rehearsal.
