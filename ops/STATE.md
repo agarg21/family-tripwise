@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-20 transactions=19
-run: none
+run: {id: 2026-12-21T00:03:59Z, started_at: 2026-12-21T00:03:59Z}
 last_public_release: 511d6870 12-20 Chicago drive-thru lights per car + open Dec 24/25; before: c5a3d534 SA indoor places
 active: none
 
