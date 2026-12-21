@@ -2068,11 +2068,11 @@
       "id": "orlando-epic-universe-annual-pass-2026",
       "type": "news",
       "city": "Orlando",
-      "title": "Epic Universe once? 3‑day Universal tickets start at $1,188 for 4; Gold passes cost about $3,680",
-      "when": "Universal says passes that include Epic Universe go on sale to the general public later in December 2026; it gives no date. Current annual pass members can upgrade first, in stages by pass type. Epic Universe visits on these passes start January 4, 2027.",
-      "cost": "One trip: Universal's 3‑day ticket (one day each at Epic Universe, Universal Studios Florida and Islands of Adventure) starts at $297 each, so from $1,188 for 4 people age 3 and up. Prices vary by day; no separate child price is posted on the pages we read. Annual passes for the same three parks: Gold $919.99 each, about $3,680 for 4, or Platinum $1,319.99, about $5,280. Florida residents: Gold $799.99, about $3,200 for 4, or Platinum $1,199.99, about $4,800. All before tax; totals are our estimates. When a $919.99 Gold pass costs less, before parking: from a fourth 3‑day trip in 12 months if every ticket costs the lowest $297, or from the third if your tickets cost more than about $306 each.",
-      "booking": "Every Epic Universe visit on a pass needs a reservation. A pass member can hold two at a time, first come, first served, and blockout dates apply. Check the pass calendar for your dates before you buy. Current members: check your own upgrade date with Universal.",
-      "family": "Pass prices are for ages 3 and up. Universal also sells Silver and Bronze passes with more blockout dates; we could not read their Epic Universe prices on its site, so ask before choosing Gold. Gold includes free self-parking; we saw no parking listed with the 3-day ticket. Volcano Bay, the water park, is closed until on or before April 1, 2027.",
+      "title": "Epic Universe passes now on sale to all: from about $2,400 for 4. One trip? Buy tickets",
+      "when": "On sale to the general public since Monday, December 21, 2026, per two theme-park news sites. The copies of Universal's own pages we could read were saved before the sale; its FAQ still said \"later in December\". Epic Universe visits on these passes start January 4, 2027.",
+      "cost": "Annual passes for Epic Universe, Universal Studios Florida and Islands of Adventure, each / for 4: Bronze $599.99 / about $2,400, Silver $699.99 / about $2,800, Gold $919.99 / about $3,680, Platinum $1,319.99 / about $5,280. Florida residents: Bronze $449.99 / about $1,800, Silver $579.99 / about $2,320, Gold $799.99 / about $3,200, Platinum $1,199.99 / about $4,800. One trip: Universal's 3‑day ticket, one day at each park, starts at $297 each, about $1,188 for 4; for a December 21 to January 3 start it was $452 to $478 each, about $1,808 to $1,912, per Thrill Data. All before tax; totals are our estimates. At the lowest ticket price, Bronze costs less only from a third 3‑day trip in 12 months and Gold from a fourth. If your tickets cost over $300 each, Bronze costs less from the second.",
+      "booking": "Every Epic Universe visit on a pass needs a reservation. You can hold two at a time, first come, first served. Silver and Bronze also have blockout dates, when the pass does not get you in. For 2027, TouringPlans lists Bronze as blocked March 15 to April 3, all of July, November 22 to 27 and December 18 to 31, plus several long weekends. Check Universal's calendar for your dates before you buy.",
+      "family": "Everyone age 3 and up needs a pass, at the same price. Gold and Platinum include free self-parking; Silver gets half off; Bronze gets no parking discount. Volcano Bay, the water park, is closed until on or before April 1, 2027.",
       "official_url": "https://www.universalorlando.com/web/en/us/tickets-packages/annual-passes/epic",
       "source_label": "Universal Orlando Epic Universe pass page",
       "more_sources": [
@@ -2087,18 +2087,39 @@
         {
           "label": "park tickets",
           "url": "https://www.universalorlando.com/web/en/us/tickets-packages/park-tickets"
+        },
+        {
+          "label": "BlogMickey, public sale and prices (Dec 21)",
+          "outside": true,
+          "url": "https://blogmickey.com/2026/12/breaking-epic-universe-annual-passes-now-on-sale-to-everyone/"
+        },
+        {
+          "label": "Fantasy Land News, public sale and prices (Dec 21)",
+          "outside": true,
+          "url": "https://www.fantasylandnews.com/2026/12/21/universal-orlando-annual-pass-epic-universe-on-sale-general-public/"
+        },
+        {
+          "label": "TouringPlans, Bronze blockout dates (Dec 4)",
+          "outside": true,
+          "url": "https://touringplans.com/blog/universal-orlando-annual-passes-with-epic-universe-now-available/"
+        },
+        {
+          "label": "Thrill Data, ticket prices by date (read Dec 20)",
+          "outside": true,
+          "url": "https://www.thrill-data.com/epic-universe-tickets/"
         }
       ],
-      "observed_on": "2026-12-14",
-      "starts_on": "2026-12-14",
-      "sort_on": "2026-12-14",
-      "expires_on": "2026-12-22",
+      "observed_on": "2026-12-21",
+      "starts_on": "2026-12-21",
+      "sort_on": "2026-12-21",
+      "expires_on": "2027-01-03",
       "third_party": false,
       "post": {
-        "when": "Passes: public sale later in December. Epic visits on a pass start Jan 4.",
-        "cost": "3‑day ticket (1 day per park) from $297; Gold pass $919.99 (outside Florida). Each, before tax.",
-        "catch": "One trip? Buy tickets. A pass is for repeat visits.",
-        "chip": "At the lowest $297 ticket, a Gold pass costs less only from a 4th 3-day trip in 12 months."
+        "when": "On sale since Dec 21, per two news sites. Epic visits start Jan 4.",
+        "cost": "Passes from $599.99 each. One 3‑day ticket: from $297 each, ≈ $1,188 for 4. Before tax.",
+        "catch": "The cheapest pass is blocked on many school breaks. Epic visits need a reservation.",
+        "chip": "At the lowest ticket price, even the cheapest pass pays off only from a 3rd 3-day trip in 12 months.",
+        "checked": "Checked on universalorlando.com and two theme-park news sites on December 21."
       }
     },
     {
