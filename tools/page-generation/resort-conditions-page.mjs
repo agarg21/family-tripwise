@@ -33,6 +33,7 @@ export const CLIENT_PATH = "ski/cam-read.js";
 /** This resort's entry in the feed (keys may differ from our slugs, e.g. hunter-mountain -> hunter). */
 export const feedEntry = (slug, r, feed) => feed?.resorts?.[r.feed_key ?? slug] ?? null;
 export const HUB_PATH = "ski/index.html";
+export const HUB_CLIENT_PATH = "ski/hub-forecast.js";
 export const resortUrls = () => [...allResortSlugs().map((s) => `https://familytripwise.com/${resortPath(s)}`), "https://familytripwise.com/ski/"];
 
 const imageLock = JSON.parse(readFileSync(new URL("../images/commons-images.lock.json", import.meta.url), "utf8"));
@@ -1066,7 +1067,8 @@ ${Object.entries(fns).map(([k, v]) => `  const ${k} = ${v};`).join("\n")}
 export function writeResortPages(writeSite, today = easternDate(), feed = null) {
   const data = resortData(), status = statusData();
   writeSite(CLIENT_PATH, clientScript());
-  writeSite(HUB_PATH, resortHub(data, today));
+  writeSite(HUB_CLIENT_PATH, hubClientScript());
+  writeSite(HUB_PATH, resortHub(data, today, feed));
   for (const slug of allResortSlugs(data)) writeSite(resortPath(slug), resortPage(slug, data, today, feed, new Date(), status));
 }
 
@@ -1089,7 +1091,133 @@ export function hubRows(data = resortData(), today = easternDate()) {
     return { slug, name: hand?.name ?? rec.name, state, region: REGION_OF[state] ?? rec?.region ?? "Northeast", kids, free, total, tags };
   }).sort((a, b) => REGIONS.indexOf(a.region) - REGIONS.indexOf(b.region) || a.state.localeCompare(b.state) || a.name.localeCompare(b.name));
 }
-export function resortHub(data = resortData(), today = easternDate()) {
+// Hub outlook (snowcam SC6, 2026-12-21): the same NWS ski-day forecasts, counted by region. Drawn only by the page
+// script under the resort pages' rules (skiDays: 12 hours, the visitor's clock, resort time; rainDays: "likely" is
+// rain only from a 60% chance). Hidden while under half the resorts have a current forecast.
+const HOLIDAYS = { "12-24": "Christmas Eve", "12-25": "Christmas Day", "12-31": "New Year's Eve", "01-01": "New Year's Day" };
+export function hubOutlook(list, now = new Date()) {
+  const got = list.map((r) => ({ ...r, days: skiDays(r.f, r, now) })).filter((r) => r.days.length > 1).map((r) => ({ ...r, rain: rainDays(r.days) }));
+  if (!got.length || got.length < list.length / 2) return null;
+  const join = (a) => (a.length < 2 ? a.join("") : `${a.slice(0, -1).join("; ")} and ${a[a.length - 1]}`);
+  const nb = (v) => v.replaceAll(" ", "\u00a0");
+  const count = (group) => {
+    const dates = [...new Set(group.flatMap((r) => r.days.map((d) => d.date)))].sort();
+    return dates.map((date) => {
+      const has = (k) => group.filter((r) => r.rain[k].some((d) => d.date === date)).length;
+      const day = group.flatMap((r) => r.days).find((d) => d.date === date);
+      return { date, name: nb(day.name), n: group.filter((r) => r.days.some((d) => d.date === date)).length, likely: has("likely"), possible: has("possible"),
+        known: group.every((r) => r.days.every((d) => d.date !== date || d.wet || d.pc !== null)) };
+    });
+  };
+  const coldest = (group) => group.map((r) => ({ r, d: coldestDay(r.days) })).reduce((a, b) => (b.d.feels < a.d.feels ? b : a));
+  const named = (d) => `${d.name}${HOLIDAYS[d.date.slice(5)] ? ` (${nb(HOLIDAYS[d.date.slice(5)])})` : ""}`;
+  const link = (r) => `<a href="./${e(r.slug)}-conditions.html">${e(r.name)}</a>`;
+  // A day some time zones have already finished is left to the region rows.
+  const all = count(got).filter((d) => d.n === got.length);
+  const wet = [...all].filter((d) => d.likely).sort((a, b) => b.likely - a.likely || a.date.localeCompare(b.date)).slice(0, 2).sort((a, b) => a.date.localeCompare(b.date));
+  const dry = all.filter((d) => !d.likely && d.known);
+  const cold = coldest(got);
+  const mostly = (d) => {
+    const at = got.filter((r) => r.rain.likely.some((x) => x.date === d.date)).map((r) => r.region);
+    const top = [...new Set(at)].find((g) => at.filter((x) => x === g).length > at.length / 2);
+    return top ? `, mostly ${e(nb(top))}` : "";
+  };
+  const lead = wet.length ? `<strong>Rain likely:</strong> ${wet.map((d, i) => `${e(named(d))} at ${d.likely}${i ? "" : ` of ${d.n}\u00a0resorts`}${mostly(d)}`).join("; ")}.`
+    : all.length && dry.length === all.length ? `<strong>No rain likely</strong> at any of ${got.length} resorts through ${e(named(all[all.length - 1]))}.` : "";
+  const points = [
+    dry.length && wet.length ? `<strong>No rain likely at any resort:</strong> ${e(join(dry.map(named)))}.` : "",
+    `<strong>Coldest:</strong> ${link(cold.r)}, ${e(named({ ...cold.d, name: nb(cold.d.name) }))}: wind can make it feel like ${degF(cold.d.feels)}F.`,
+  ].filter(Boolean).map((x) => `<li>${x}</li>`).join("");
+  const rows = [...new Set(got.map((r) => r.region))].map((region) => {
+    const group = got.filter((r) => r.region === region), days = count(group), c = coldest(group);
+    const likely = days.filter((d) => d.likely), maybe = days.filter((d) => !d.likely && d.possible);
+    const wetText = likely.map((d) => `<strong>${e(d.name)}:</strong> ${d.likely}\u00a0of\u00a0${d.n}${d.possible ? ` (+${d.possible}\u00a0possible)` : ""}`);
+    if (maybe.length) wetText.push(`<small>${likely.length ? "Possible:" : "None likely. Possible:"} ${join(maybe.map((d) => `${e(d.name)} (${d.possible}\u00a0of\u00a0${d.n})`))}</small>`);
+    return `<tr><th scope="row"><a href="#${region.toLowerCase().replace(/[^a-z]+/g, "-")}-title">${e(region)}</a></th><td>${wetText.join("<br>") || (days.every((d) => d.known) ? "None likely" : "Not all days given")}</td><td>${degF(c.d.feels)}F <small>${e(nb(c.d.name))}, ${link(c.r)}</small></td></tr>`;
+  }).join("");
+  const oldest = got.map((r) => r.f.fetched_at).reduce((a, b) => (Date.parse(b) < Date.parse(a) ? b : a));
+  const resorts = Object.fromEntries(got.map((r) => {
+    const { likely, possible, none } = r.rain, c = coldestDay(r.days), names = (a) => join(a.map((d) => nb(d.name)));
+    const wetLine = likely.length ? `<strong>Rain likely ${e(names(likely))}</strong>${possible.length ? `; possible ${e(names(possible))}` : ""}` : possible.length ? `Rain possible ${e(names(possible))}` : none ? `No rain forecast through ${e(nb(r.days[r.days.length - 1].name))}` : "";
+    return [r.slug, [wetLine, c.feels < 0 ? `Can feel like ${degF(c.feels)}F ${e(nb(c.name))}` : ""].filter(Boolean).join(" · ")];
+  }));
+  return { lead, points, rows, resorts, read: `${etTime(oldest)} ET ${short(etDay(oldest))}`, missing: list.length - got.length };
+}
+/** What the hub script needs per resort; the forecast only when the deploy step has a feed. */
+export function hubConfig(data = resortData(), today = easternDate(), feed = null) {
+  return hubRows(data, today).map(({ slug, name, region }) => {
+    const r = withZone(currentHand(data.resorts[slug], today) ?? researchRecord(researchFor(slug)));
+    const f = feedEntry(slug, r, feed)?.forecast;
+    return { slug, name, region, feed_key: r.feed_key ?? slug, ...(r.tz ? { tz: r.tz } : {}), ...(f ? { f: hubForecast(f) } : {}) };
+  });
+}
+const HUB_DAY_KEYS = ["date", "temp_high_f", "temp_low_f", "wind_chill_low_f", "precip_chance_pct", "precip"];
+function hubForecast(f) {
+  const only = (o, keys) => Object.fromEntries(keys.filter((k) => o?.[k] !== undefined).map((k) => [k, o[k]]));
+  return { ...only(f, ["fetched_at", "source_url"]), ...(Array.isArray(f.days) ? { days: f.days.map((d) => only(d, HUB_DAY_KEYS)) } : {}) };
+}
+// The deploy-time forecasts draw at once; the feed is asked only when the newest of them is over 3 hours old.
+const HUB_STALE_MIN = 180;
+export function hubClientScript() {
+  const consts = { FORECAST_HIDE_MIN, HIDE_MIN, MONTHS, HOLIDAYS, HUB_DAY_KEYS, HUB_STALE_MIN, FEED_URLS, REFRESH_MIN };
+  const fns = { e, short, etTime, etDay, localDay, newerFeed, degF, coldestDay };
+  return `// Generated by tools/page-generation/resort-conditions-page.mjs (QUEUE G19). Do not edit.
+(() => {
+${Object.entries(consts).map(([k, v]) => `  const ${k} = ${JSON.stringify(v)};`).join("\n")}
+${Object.entries(fns).map(([k, v]) => `  const ${k} = ${v};`).join("\n")}
+  ${skiDays}
+  ${rainDays}
+  ${hubOutlook}
+  ${hubForecast}
+  const main = document.querySelector("[data-ski-outlook]");
+  if (!main) return;
+  const list = JSON.parse(main.dataset.skiOutlook);
+  const el = (id) => document.getElementById(id);
+  let drawn = "";
+  const draw = () => {
+    const o = hubOutlook(list, new Date());
+    const key = JSON.stringify(o);
+    if (key === drawn) return;
+    drawn = key;
+    el("ski-rain").hidden = !o;
+    el("ski-rain-lead").hidden = !(o && o.lead);
+    el("ski-rain-lead").innerHTML = o && o.lead ? o.lead + ' <a href="#ski-rain-title">By\u00a0region</a>' : "";
+    el("ski-rain-points").innerHTML = o ? o.points : "";
+    el("ski-rain-rows").innerHTML = o ? o.rows : "";
+    el("ski-rain-read").textContent = o ? "read " + o.read + " or later" + (o.missing ? "; " + o.missing + (o.missing === 1 ? " resort has" : " resorts have") + " no current forecast" : "") : "";
+    for (const cell of document.querySelectorAll("[data-ski-row]")) cell.innerHTML = (o && o.resorts[cell.dataset.skiRow]) || "";
+  };
+  draw();
+  if (typeof fetch !== "function") return;
+  const refresh = async () => {
+    const newest = Math.max(0, ...list.map((r) => Date.parse(r.f?.fetched_at ?? "") || 0));
+    if (Date.now() - newest < HUB_STALE_MIN * 60000) return;
+    let body = null;
+    for (const url of FEED_URLS) {
+      try {
+        const res = await fetch(url, { cache: "no-store", credentials: "omit", referrerPolicy: "no-referrer" });
+        if (!res.ok) throw new Error("feed " + res.status);
+        const got = JSON.parse(await res.text());
+        if (!got || !got.resorts || typeof got.resorts !== "object" || Array.isArray(got.resorts)) throw new Error("feed shape");
+        body = newerFeed(body, got);
+      } catch (err) { /* try the other copy */ }
+      if (body && Date.now() - Date.parse(body.generated_at ?? "") <= HIDE_MIN * 60000) break;
+    }
+    if (!body) return;
+    for (const r of list) {
+      const f = body.resorts[r.feed_key]?.forecast;
+      if (f && typeof f === "object" && !(r.f && Date.parse(f.fetched_at ?? "") <= Date.parse(r.f.fetched_at ?? ""))) r.f = hubForecast(f);
+    }
+    draw();
+  };
+  refresh();
+  if (typeof setInterval !== "function") return;
+  setInterval(draw, 60000);
+  setInterval(() => { if (!document.hidden) refresh(); }, REFRESH_MIN * 60000);
+})();
+`;
+}
+export function resortHub(data = resortData(), today = easternDate(), feed = null) {
   const rows = hubRows(data, today);
   const url = "https://familytripwise.com/ski/";
   const sections = REGIONS.map((reg) => {
@@ -1102,21 +1230,34 @@ export function resortHub(data = resortData(), today = easternDate()) {
           <table class="holiday-table">
             <thead><tr><th scope="col">Resort</th><th scope="col" class="ski-hub-facts">On the page</th></tr></thead>
             <tbody>
-${list.map((r) => `              <tr><th scope="row"><a href="./${e(r.slug)}-conditions.html">${e(r.name)}</a><br><small>${e(r.state)}</small></th><td class="ski-hub-facts">${e(r.tags.join(" · ") || "Cams and forecast")}</td></tr>`).join("\n")}
+${list.map((r) => `              <tr><th scope="row"><a href="./${e(r.slug)}-conditions.html">${e(r.name)}</a><br><small>${e(r.state)}</small></th><td class="ski-hub-facts">${e(r.tags.join(" · ") || "Cams and forecast")}<span class="ski-row-outlook" data-ski-row="${e(r.slug)}"></span></td></tr>`).join("\n")}
             </tbody>
           </table>
         </div>
       </section>`;
   }).filter(Boolean).join("\n");
-  const body = `    <main id="main" class="holiday-page ski-page">
+  const body = `    <main id="main" class="holiday-page ski-page" data-ski-outlook="${e(JSON.stringify(hubConfig(data, today, feed)))}">
       <section class="page-hero ski-hero">
         <div class="container">
           <p class="eyebrow">Ski conditions · ${rows.length} US resorts</p>
           <h1>Ski Resort Conditions Today, With Kids Facts</h1>
           ${contributorCredit()}
           <p>Pick a resort: its page shows whether it's open, our webcam read, the snow forecast, and kids' lesson and ticket facts from its own pages.</p>
+          <p id="ski-rain-lead" class="ski-rain-lead" hidden></p>
           <nav class="ski-links ski-regions" aria-label="Regions">${REGIONS.filter((reg) => rows.some((r) => r.region === reg)).map((reg) => `<a class="button secondary" href="#${reg.toLowerCase().replace(/[^a-z]+/g, "-")}-title">${e(reg)}</a>`).join("")}</nav>
         </div>
+      </section>
+      <section id="ski-rain" class="container page-section ski-days" aria-labelledby="ski-rain-title" hidden>
+        <h2 id="ski-rain-title">Rain and cold this week, by region</h2>
+        <ul id="ski-rain-points"></ul>
+        <div class="holiday-table-wrap">
+          <table class="holiday-table ski-days-table ski-rain-table">
+            <caption>Resorts with rain likely from 9am to 4pm: a 60% chance or more, and no snow in it. "Possible" is a lower chance or a rain and snow mix.</caption>
+            <thead><tr><th scope="col">Region</th><th scope="col">Rain likely</th><th scope="col">Coldest it can feel</th></tr></thead>
+            <tbody id="ski-rain-rows"></tbody>
+          </table>
+        </div>
+        <p class="holiday-source"><a href="https://www.weather.gov/">National Weather Service</a> forecasts, <span id="ski-rain-read"></span>. They can change: check the resort's page before you go.</p>
       </section>
 ${sections}
       <section class="container trust-panel" aria-label="How we check">
@@ -1132,11 +1273,13 @@ ${sections}
     <meta name="description" content="Conditions for ${rows.length} US ski resorts by region: open status, our dated webcam reads, the snow forecast, and kids' lesson and ticket facts from resort pages.">
     <link rel="canonical" href="${url}">
     <link rel="stylesheet" href="../styles.css">
+    <link rel="preload" href="../ski/hub-forecast.js" as="script">
   </head>
   <body>
     ${siteHeader("../", HUB_PATH)}
 ${body}
     ${siteEnd("../", HUB_PATH)}
+    <script src="../ski/hub-forecast.js" defer></script>
   </body>
 </html>
 `, HUB_PATH);

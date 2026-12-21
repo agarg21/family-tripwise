@@ -79,6 +79,8 @@ Feed: `https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.js
   2,159 ft". Do not turn a wind chill into safety advice without an official source.
   Wired 2026-12-21 (SC6): `skiDaysHtml()` in resort-conditions-page.mjs, script only, under the answer tiles. "Rain likely" is for rain-only
   days from a 60% chance (the percent covers any precipitation); other wet days are "possible"; "No rain" needs every day's chance.
+  Hub (2026-12-21): `hubOutlook()` counts the same days by region on /ski/ (`site/ski/hub-forecast.js`) and gives each resort one line. Same
+  rules; hidden while under half the resorts have a current forecast; asks the feed only when the page's newest forecast is over 3 hours old.
 - Observed snow (snowcam 0b87ad5, 2026-12-19): each resort in the lower 48 may carry
   `"observed_snow": {"snow_24h_in": 6.3, "period_end": "2026-12-19T12:00:00+00:00", "fetched_at": "...",
   "source": "NOAA National Gridded Snowfall Analysis", "source_url": "https://www.nohrsc.noaa.gov/snowfall/", "basis": "..."}`:

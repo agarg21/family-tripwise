@@ -18,7 +18,7 @@ export const contactEmail = "hello@familytripwise.com";
 export const embeddedHosts = {};
 // Hosts that page scripts request data from (fetch). Each script and host needs a paragraph below.
 // OWNER O53 (2026-11-15): the ski conditions pages fetch the snowcam feed in the browser.
-export const fetchedHosts = { "raw.githubusercontent.com": { anchor: "snowcam-feed", scripts: ["ski/cam-read.js"] } };
+export const fetchedHosts = { "raw.githubusercontent.com": { anchor: "snowcam-feed", scripts: ["ski/cam-read.js", "ski/hub-forecast.js"] } };
 
 const githubPagesDoc = "https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages";
 const githubPrivacy = "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement";
@@ -79,7 +79,7 @@ export function privacyPage() {
     section("third-party-content", "Content loaded from other services", [
       { id: "photos", html: `Photos on this site are served from familytripwise.com itself, not loaded from other services. Their credits link to each photo's source page on Wikimedia Commons; if you follow one, the <a href="${wikimediaPrivacy}">Wikimedia Foundation privacy policy</a> applies.` },
       { id: "google-maps", html: `No page embeds a map. Hotel and venue map links open Google Maps in your browser; once you follow one, the <a href="${googlePrivacy}">Google Privacy Policy</a> applies.` },
-      { id: "snowcam-feed", html: `Our ski conditions pages (for example <a href="./ski/okemo-conditions.html">Okemo conditions</a>) load our latest webcam read, a small text file (or its backup copy), from GitHub (raw.githubusercontent.com) when you open the page and about once an hour while it stays open, so you see our latest read.` },
+      { id: "snowcam-feed", html: `Our ski conditions pages (for example <a href="./ski/okemo-conditions.html">Okemo conditions</a>) load our latest webcam reads and weather forecasts, a small text file (or its backup copy), from GitHub (raw.githubusercontent.com) when you open the page and about once an hour while it stays open, so you see the latest ones.` },
       { id: "snowcam-feed-github", html: `Like any web request, it shows GitHub your IP address, your browser type and that the request came from familytripwise.com; it sends no cookies, the browser is told not to keep a copy, and nothing is saved in your browser's storage. GitHub handles it under the <a href="${githubPrivacy}">GitHub General Privacy Statement</a>.` },
       "Guides link to official hotel, venue, transit and operator websites. Those sites have their own privacy policies, which apply once you follow a link."
     ]),
