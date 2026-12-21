@@ -2,40 +2,6 @@
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
   "flags": [
     {
-      "id": "t-0cfec909dc",
-      "city": "San Antonio",
-      "title": "Mariachi Sol de México to put a festive spin on Christmas for San Antonio show",
-      "links": [
-        {
-          "outlet": "San Antonio Current",
-          "url": "https://www.sacurrent.com/music/mariachi-sol-de-mexico-to-put-a-festive-spin-on-christmas-for-san-antonio-show/",
-          "published": "2026-12-21T20:18Z"
-        }
-      ],
-      "first_seen": "2026-12-21T21:04Z",
-      "signals": {
-        "fit": [
-          "city:San Antonio",
-          "topic:christmas"
-        ],
-        "novelty": [
-          "first",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:wednesday",
-          "place:tobin center"
-        ]
-      },
-      "matched_terms": [
-        "christmas",
-        "first"
-      ],
-      "score": 8,
-      "priority": "normal"
-    },
-    {
       "id": "t-7b80f5f92d",
       "city": "Orlando",
       "title": "🎉New Year's Eve 2026 in Central Florida: Where to celebrate and welcome 2027",

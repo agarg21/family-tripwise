@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-21 transactions=16
-run: {id: 2026-12-21T22:08:03Z, started_at: 2026-12-21T22:08:03Z}
-last_public_release: d355376a 12-21 Orlando Christmas Eve/Day lists fold dearer tickets; before: 18ac061c
+today: 2026-12-21 transactions=17
+run: none
+last_public_release: 7bc596cc 12-21 Boston ski page: Wachusett Ski Train weekends from Dec 26; before: d355376a
 active: none
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 54 of 151 in 12-21 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-21 22Z run (Dec 21 ET) G16 (live 7bc596cc): Boston ski page gives Wachusett's Ski Train (Sat/Sun from Dec 26: 9:21 a.m. arrival, 4:25/6:25 p.m. trains back; no shuttle price listed); Polar Kids booking still closed Dec 21, prices same. Mariachi flag closed (Tobin page unchanged, already on SA page). Windham tubing 'Dec 26' warning is lookahead only: until/after swap, rehearsal Dec 26-27 clean. Integrity PASS_WITH_P3, persona 4.25, design 4.29. NEXT: 2 Orlando trend flags (normal); Dec 22 after 06:00 ET G05 sweep.
 - 12-21 21Z run (Dec 21 ET) G16 design P2 (live d355376a): Orlando's Dec 24 and 25 ticket lists show the 7 cheapest and the pick, the rest fold under one line naming them ('8 more, from ≈ $200 for 4: ...'); Dec 24 card 2.4 -> 1.7 phone screens. Integrity PASS_WITH_P3, persona 4.0, design 4.0. Chicago NYE, airport, e-bike flags closed, no page change. NEXT: San Antonio Mariachi Sol de México flag (normal); Windham tubing 'Dec 26' seo-qa warning; Dec 22 after 06:00 ET G05 sweep.
 - 12-21 20Z run (Dec 21 ET) G16 trend flag + 3 deal flags (live 18ac061c): San Antonio's New Year's Eve table gains The DoSeum's noon Kids Countdown, ≈ $100 for 4, credited to the San Antonio Current (museum ticket page not readable; no post). Royal Caribbean card re-read and still right; Atlantis and Great America flags closed. Integrity PASS_WITH_P3, persona 3.83, design 3.71 (D34, c1). NEXT: trend flags (Chicago's free New Year's Eve schedule first; airports and e-bikes likely no outing); Dec 22 after 06:00 ET G05 sweep.
-- 12-21 19Z run (Dec 21 ET) G16 (live 8d19ed5a): Orlando, San Diego and San Antonio Christmas pages now give Dec 24 and 25 hours for SeaWorld, Universal, Dazzling Nights, both Gaylord ice! shows and the Grinch musical (they said 'not posted' while our theme-park page had the park hours; a test now keeps them equal). Coastal Christmas: only Dec 22, 23, 26 left. Integrity PASS_WITH_P3 (c2), persona 4.0, design 3.71 to 4.0 (D34). NEXT: 3 deal flags (Royal Caribbean, Six Flags Great America renewal to Jan 4, Atlantis lost its breakfast), then trend flag DoSeum New Year's Eve (San Antonio); Dec 22 after 06:00 ET G05 sweep.
