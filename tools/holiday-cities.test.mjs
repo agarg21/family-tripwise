@@ -1476,7 +1476,12 @@ test("New Year's Eve tables (read Dec 16 to 21): San Antonio and San Diego times
   // Dec 21: two noon parties lead the table; the unconfirmed ones stay in the tips, named as such.
   assert.match(t, /LEGOLAND Noon Year[^]*ball drop at noon[^]*From ≈ \$88[^]*Noon balloon drop[^]*≈ \$20 for 2 kids[^]*Kids Countdown at Hemisfair/);
   assert.equal(Math.round(4 * 21.99), 88);
-  assert.match(t, /Not confirmed:<\/strong> three more noon parties/);
+  // The DoSeum (Dec 21): the row stays credited to the San Antonio Current, and the page says its ticket page was not read.
+  assert.match(t, /Noon balloon drop[^]*The DoSeum Kids Countdown[^]*countdown at noon[^]*≈ \$100[^]*\$25 each, per the San Antonio Current[^]*Kids Countdown at Hemisfair/);
+  assert.equal(4 * 25, 100);
+  assert.match(t, /last year&#39;s party sold out[^]*couldn(?:&#39;|')t open the museum(?:&#39;|')s ticket page/);
+  assert.match(t, /Not confirmed:<\/strong> two more noon parties, both free/);
+  assert.match(sa("2026-12-26"), /Closed Tue Dec 29\. On Thu Dec 31 it opens only for its noon Kids Countdown party/);
   assert.equal(Math.round(2 * 109.99 + 2 * 49.99), 320);
   const d = section(sdPage("2026-12-16"));
   assert.match(d, /≈ \$68[^]*From ≈ \$276[^]*≈ \$60 to \$120[^]*From ≈ \$240/);

@@ -8910,7 +8910,7 @@
               "text": "Closed Dec 24 and 25.",
               "until": "2026-12-25"
             },
-            "Closed Tue Dec 29 and Thu Dec 31."
+            "Closed Tue Dec 29. On Thu Dec 31 it opens only for its noon Kids Countdown party (see New Year's Eve)."
           ],
           "table_when": [
             {
@@ -9687,6 +9687,14 @@
             "note": "$10 a child, meal included; no adult price listed, so ask"
           },
           {
+            "name": "The DoSeum Kids Countdown",
+            "place": "The DoSeum children's museum, 2800 Broadway",
+            "url": "https://www.sacurrent.com/arts/things-to-do/san-antonios-doseum-to-ring-in-new-years-eve-without-the-late-bedtime/",
+            "when": "10 a.m. to 1 p.m.; countdown at noon",
+            "cost": "≈ $100",
+            "note": "$25 each, per the San Antonio Current; it links the tickets"
+          },
+          {
             "id": "holidays-at-hemisfair",
             "name": "Kids Countdown at Hemisfair",
             "place": "Yanaguana Garden, downtown",
@@ -9741,6 +9749,10 @@
             "text": "book entry between 10 and 11:30 a.m. and be inside by 11:45. The center says it's for kids 3 to 12. Its page gives no year, so check your ticket's date."
           },
           {
+            "label": "At The DoSeum",
+            "text": "last year's party sold out, so book soon. Leave the stroller in the car: strollers and coat check aren't offered, the San Antonio Current says. We couldn't open the museum's ticket page, so check the price and what's left."
+          },
+          {
             "label": "Getting downtown",
             "text": "the organizer suggests VIA buses, rideshare or a public garage, and says to check street closures first. VIA runs a Saturday schedule on Dec 31 and a Sunday schedule on Jan 1, so check your last bus home."
           },
@@ -9750,7 +9762,7 @@
           },
           {
             "label": "Not confirmed",
-            "text": "three more noon parties, per local guides: The DoSeum ($25 each; its own site shows no 2026 time or tickets), Leon Valley Public Library (free, sign up) and Chick-fil-A, 2203 SE Loop 410 (free). Call first."
+            "text": "two more noon parties, both free, per local guides: Leon Valley Public Library (sign up) and Chick-fil-A, 2203 SE Loop 410. Call first."
           }
         ],
         "read": "2026-12-16",
@@ -9796,8 +9808,16 @@
             "url": "https://www.ksat.com/news/local/2026/12/16/where-to-see-firework-shows-on-new-years-eve-in-san-antonio/"
           },
           {
-            "label": "The DoSeum",
+            "label": "The DoSeum hours (Dec 31: Kids Countdown)",
             "url": "https://www.thedoseum.org/hours-directions"
+          },
+          {
+            "label": "The DoSeum, last year's party page (sold out)",
+            "url": "https://www.thedoseum.org/events/event/kids-count-down-to-2026"
+          },
+          {
+            "label": "San Antonio Current, Dec 21 (DoSeum time, price, stroller rule)",
+            "url": "https://www.sacurrent.com/arts/things-to-do/san-antonios-doseum-to-ring-in-new-years-eve-without-the-late-bedtime/"
           },
           {
             "label": "VIA Metropolitan Transit holiday service (Dec 17; read Dec 20)",
