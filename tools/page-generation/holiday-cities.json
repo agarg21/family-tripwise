@@ -9434,10 +9434,26 @@
         }
       ],
       "new_years": {
-        "answer_short": "Free Kids Countdown downtown at 8 p.m.",
+        "answer_short": "Free downtown Kids Countdown at 8 p.m., or a noon balloon drop, ≈ $20 for 2 kids",
         "until": "2026-12-31",
-        "answer": "a free Kids Countdown downtown at 8 p.m., and fireworks at 9:15 p.m., 10 p.m. and midnight",
+        "answer": "a noon balloon drop (≈ $20 for 2 kids), a free Kids Countdown downtown at 8 p.m., and fireworks at 9:15 p.m., 10 p.m. and midnight",
         "items": [
+          {
+            "name": "LEGOLAND Noon Year's Eve",
+            "place": "LEGOLAND Discovery Center, Rivercenter mall, downtown",
+            "url": "https://www.legolanddiscoverycenter.com/san-antonio/whats-inside/events/noon-year-s-eve-celebration/",
+            "when": "11 a.m. to 3 p.m.; ball drop at noon",
+            "cost": "From ≈ $88",
+            "note": "from $21.99 each online; Texas residents from ≈ $68. Garage $3 for 2 hours, validated at the desk"
+          },
+          {
+            "name": "Noon balloon drop",
+            "place": "Chicken N Pickle, 5215 UTSA Blvd, northwest side",
+            "url": "https://chickennpickle.com/san-antonio-events/",
+            "when": "11:30 a.m. to 1 p.m.; balloons at noon",
+            "cost": "≈ $20",
+            "note": "2 kids at $10, their meal included; no adult price listed"
+          },
           {
             "id": "holidays-at-hemisfair",
             "name": "Kids Countdown at Hemisfair",
@@ -9482,7 +9498,19 @@
         "tips": [
           {
             "label": "Our pick for under 6",
-            "text": "the Hemisfair countdown. It's free and done by 8 p.m., hours before the loud midnight fireworks."
+            "text": "the Chicken N Pickle balloon drop. It's the cheaper noon party, lunch is included for the kids, and you're done by 1 p.m., in time for a nap."
+          },
+          {
+            "label": "Our free pick",
+            "text": "the Hemisfair countdown, with crafts and a story time. It ends at 8 p.m., hours before the loud midnight fireworks."
+          },
+          {
+            "label": "At LEGOLAND",
+            "text": "book entry between 10 and 11:30 a.m. and be inside by 11:45, the center says. It's aimed at ages 3 to 12. Its page gives Dec 31 but no year, so check your ticket's date."
+          },
+          {
+            "label": "Free at noon, per local guides",
+            "text": "Leon Valley Public Library, 11 a.m. to 12:30 p.m. (sign up, 45 places counting adults), and Chick-fil-A at 2203 SE Loop 410, 11:30 a.m. We couldn't confirm either with the host, so call first."
           },
           {
             "label": "Getting downtown",
@@ -9494,11 +9522,27 @@
           },
           {
             "label": "Not confirmed",
-            "text": "The DoSeum lists a Kids Countdown on Dec 31 but shows no 2026 time or tickets. Last year's cost $25 each and sold out."
+            "text": "The DoSeum's Kids Countdown. Two local guides list it for 10 a.m. to 1 p.m., $25 each, but the museum's own event page we found is last year's, which sold out."
           }
         ],
         "read": "2026-12-16",
         "sources": [
+          {
+            "label": "LEGOLAND Discovery Center",
+            "url": "https://www.legolanddiscoverycenter.com/san-antonio/whats-inside/events/noon-year-s-eve-celebration/"
+          },
+          {
+            "label": "LEGOLAND tickets",
+            "url": "https://www.legolanddiscoverycenter.com/san-antonio/tickets-passes/"
+          },
+          {
+            "label": "LEGOLAND parking",
+            "url": "https://www.legolanddiscoverycenter.com/san-antonio/plan-your-day/before-you-visit/directions-parking/"
+          },
+          {
+            "label": "Chicken N Pickle",
+            "url": "https://chickennpickle.com/san-antonio-events/"
+          },
           {
             "label": "San Antonio Parks Foundation",
             "url": "https://saparks.org/events/celebrate-sa-nye-party-and-countdown-4/"
@@ -9530,8 +9574,17 @@
           {
             "label": "VIA Metropolitan Transit holiday service (Dec 17; read Dec 20)",
             "url": "https://www.viainfo.net/updates/holiday-travel-reminders-christmas-and-new-years-service-updates/"
+          },
+          {
+            "label": "San Antonio Things To Do, a local guide",
+            "url": "https://www.sanantoniothingstodo.com/noon-years-eve-san-antonio/"
+          },
+          {
+            "label": "Fun 4 Alamo Kids, a local guide",
+            "url": "https://fun4alamokids.com/Whats-Happening/New-Year-Events/"
           }
-        ]
+        ],
+        "sources_note": "the noon parties and local guides Dec 21, VIA Dec 20"
       },
       "christmas_dinner": {
         "row": {

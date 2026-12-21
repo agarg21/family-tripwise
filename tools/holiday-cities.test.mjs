@@ -1470,6 +1470,11 @@ test("New Year's Eve tables (read Dec 16): San Antonio and San Diego times and c
   const t = section(sa("2026-12-16"));
   assert.match(t, /Kids Countdown at Hemisfair[^]*countdown at 8 p\.m\.[^]*Free[^]*Fireworks 9:15 p\.m\.[^]*Fireworks 10 p\.m\.; park open to 11 p\.m\.[^]*From ≈ \$140[^]*Rock the Clock[^]*≈ \$120/);
   assert.equal(Math.round(4 * 29.99), 120);
+  // Dec 21: two noon parties lead the table; the unconfirmed ones stay in the tips, named as such.
+  assert.match(t, /LEGOLAND Noon Year[^]*ball drop at noon[^]*From ≈ \$88[^]*Noon balloon drop[^]*≈ \$20[^]*Kids Countdown at Hemisfair/);
+  assert.equal(Math.round(4 * 21.99), 88);
+  assert.equal(Math.round(4 * 16.99), 68);
+  assert.match(t, /couldn(?:&#39;|')t confirm either[^]*Not confirmed:<\/strong> The DoSeum/);
   assert.equal(Math.round(2 * 109.99 + 2 * 49.99), 320);
   const d = section(sdPage("2026-12-16"));
   assert.match(d, /≈ \$68[^]*From ≈ \$276[^]*≈ \$60 to \$120[^]*From ≈ \$240/);
