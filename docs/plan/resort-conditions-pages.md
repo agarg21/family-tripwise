@@ -59,6 +59,8 @@ Feed: `https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.js
   `"forecast": {"snow_next24_in": 2.2, "snow_next72_in": 5.0, "precip_chance_next24_pct": 96,
   "fetched_at": "...", "source": "US National Weather Service forecast", "source_url": "https://forecast.weather.gov/MapClick.php?lat=..&lon=..",
   "basis": "forecast for the resort's map point; snow at the base and summit can differ"}`.
+  Since 12-21 (snowcam aaf84e7) it is read from forecast.weather.gov and the National Digital Forecast Database, not
+  api.weather.gov, and `basis` adds that the last hours of the 72 can be worked out from precipitation and temperature.
   The NWS forecast is public domain; snowcam refreshes it about every 3 hours and leaves the block out
   when it is over 12 hours old, so render it only when present, like the cam read (same freshness rule:
   never in static HTML as current). Show it as a forecast, apart from what the cams see: e.g.
