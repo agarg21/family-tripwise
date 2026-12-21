@@ -1,6 +1,41 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-946fc5d250",
+      "city": "Orlando",
+      "title": "Orlando Science Center announces return of Cosmic Concerts for January 2027",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/orlando-science-center-announces-return-cosmic-concerts-january-2027/XC46T4F6OZFU5G2X52P6JG3I2A/",
+          "published": "2026-12-21T02:54Z"
+        }
+      ],
+      "first_seen": "2026-12-21T03:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:lights"
+        ],
+        "novelty": [
+          "announces",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:january 16",
+          "place:orlando science center"
+        ]
+      },
+      "matched_terms": [
+        "lights",
+        "announces"
+      ],
+      "score": 8,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
