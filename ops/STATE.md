@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-21 transactions=8
-run: none
+run: {id: 2026-12-21T14:04:09Z, started_at: 2026-12-21T14:04:09Z}
 last_public_release: ac589198 12-21 Epic Universe pass public sale on /this-week/ and the Orlando kids guide; before: de4d7c39
 active: none
 
