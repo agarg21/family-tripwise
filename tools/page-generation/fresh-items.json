@@ -2530,6 +2530,133 @@
         "catch": "No sign-up is mentioned. Party favors only while they last, says a local guide.",
         "chip": "Confetti at noon. A DJ and sing-alongs too, says a local guide."
       }
+    },
+    {
+      "id": "dc-building-museum-roller-rink-2026",
+      "type": "event",
+      "city": "Washington, DC",
+      "title": "Indoor roller rink at DC's National Building Museum: about $74 for 4, open Dec 22 and 23",
+      "when": "To Sunday, January 10, 2027, at the National Building Museum, 401 F Street NW. The museum normally opens Thursday to Monday, 10 a.m. to 5 p.m., and is adding Tuesday, December 22 and Wednesday, December 23. Closed December 25. No hours are posted for December 24 or January 1. Its notice also adds \"28\" as a Tuesday and \"29\" as a Wednesday, which don't match the calendar, so call before going December 29 or 30.",
+      "cost": "About $74 for 2 adults and 2 kids with skates (estimate): $15 adults, $12 youth and seniors, $5 skate rental each. Bring your own skates and it's about $54. The museum doesn't say which ages count as youth, and we saw no tax or fee details. The ticket also covers the museum's exhibitions.",
+      "booking": "One 45-minute skate session per ticket. Everyone skating signs a waiver, and skate sizes and availability may vary.",
+      "family": "It's indoors, so it works in rain or cold. Kids 6 and under need a chaperone on the rink; Mommy Poppins, a local guide, lists it for ages 3 and up. A parent or guardian must come with anyone 18 or under.",
+      "official_url": "https://nbm.org/holiday-fun-is-on-a-roll-at-the-national-building-museum/",
+      "source_label": "National Building Museum, holiday announcement",
+      "more_sources": [
+        {
+          "label": "National Building Museum: roller rink (read Dec 17)",
+          "url": "https://nbm.org/great-hall-roller-rink/"
+        },
+        {
+          "label": "DowntownDC listing (read Dec 17)",
+          "outside": true,
+          "url": "https://www.downtowndc.org/events/great-hall-roller-rink/"
+        },
+        {
+          "label": "Mommy Poppins listing (read Dec 17)",
+          "outside": true,
+          "url": "https://mommypoppins.com/washington-dc-kids/event/events/great-hall-roller-rink-at-the-national-building-museum"
+        }
+      ],
+      "observed_on": "2026-12-21",
+      "starts_on": "2026-12-17",
+      "sort_on": "2026-12-22",
+      "expires_on": "2027-01-10",
+      "third_party": false,
+      "post": {
+        "when": "Open Tue Dec 22 and Wed Dec 23, then usually Thu to Mon to Jan 10; closed Dec 25.",
+        "cost": "$15 adults, $12 youth, $5 skates (family of 4: about $74, est.).",
+        "catch": "One 45-minute session each. Everyone signs a waiver, and a parent or guardian must come along.",
+        "chip": "It's indoors, so it works in rain or cold. The ticket covers the museum's exhibitions too."
+      },
+      "changes": [
+        {
+          "from_on": "2026-12-24",
+          "title": "Indoor roller rink at DC's National Building Museum: about $74 for 4 with skates",
+          "when": "To Sunday, January 10, 2027, at the National Building Museum, 401 F Street NW. The museum normally opens Thursday to Monday, 10 a.m. to 5 p.m. Closed December 25. No hours are posted for December 24 or January 1. Its notice adds \"28\" as a Tuesday and \"29\" as a Wednesday, which don't match the calendar, so call before going December 29 or 30.",
+          "post": {
+            "when": "Usually Thu to Mon to Jan 10, 10 a.m. to 5 p.m.; closed Dec 25. Call about Dec 24, 29, 30 and Jan 1."
+          }
+        },
+        {
+          "from_on": "2027-01-02",
+          "when": "To Sunday, January 10, 2027, at the National Building Museum, 401 F Street NW. The museum normally opens Thursday to Monday, 10 a.m. to 5 p.m.",
+          "post": {
+            "when": "To Jan 10, Thu to Mon, 10 a.m. to 5 p.m."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nyc-gantry-first-day-hike-2027",
+      "type": "event",
+      "city": "New York City",
+      "title": "New Year's Day in Queens, NYC: free 1-mile guided walk along the East River",
+      "when": "Friday, January 1, 2027, noon to 2 p.m. Meet at the plaza at the north end of Gantry Plaza State Park in Long Island City, near Center Blvd and N. Basin Road.",
+      "cost": "Free. New York State Parks calls its New Year's Day events free.",
+      "booking": "Sign-up will be on Eventbrite. It wasn't open yet when we read the page, a copy from December 20, so check the Hunters Point Parks Conservancy events page.",
+      "family": "A park guide leads the walk through Gantry Plaza and Hunter's Point South parks, ending with light refreshments at the Queens Landing Boathouse. No age or stroller rule is posted. Rather have trails? Two free Staten Island hikes that day: Mount Loretto, 10 a.m., 1.1 miles, no sign-up; and Clay Pit Ponds, 1 p.m., up to 2 miles, all ages, not stroller friendly.",
+      "official_url": "https://www.hunterspointparks.org/events",
+      "source_label": "Hunters Point Parks Conservancy events",
+      "more_sources": [
+        {
+          "label": "State Parks: Gantry Plaza",
+          "url": "https://parks.ny.gov/visit/state-parks/gantry-plaza-state-park"
+        },
+        {
+          "label": "State Parks announcement, December 14",
+          "url": "https://content.govdelivery.com/accounts/NYSPARKSPO/bulletins/43647b3"
+        },
+        {
+          "label": "Mount Loretto and other state hikes",
+          "url": "https://dec.ny.gov/things-to-do/hiking/first-day-hikes"
+        },
+        {
+          "label": "Clay Pit Ponds",
+          "url": "https://www.eventbrite.com/e/16th-annual-first-day-hike-tickets-2004322907772"
+        }
+      ],
+      "observed_on": "2026-12-21",
+      "starts_on": "2027-01-01",
+      "sort_on": "2027-01-01",
+      "expires_on": "2027-01-01",
+      "third_party": false,
+      "post": {
+        "when": "Fri Jan 1, noon to 2 p.m. Meet at the north end of Gantry Plaza State Park, Long Island City.",
+        "cost": "Free.",
+        "catch": "Sign-up wasn't open at last check; look for the Eventbrite link on the park group's events page.",
+        "chip": "A park guide leads it. It ends with light refreshments at a boathouse.",
+        "checked": "Checked on hunterspointparks.org and the state parks site on December 21."
+      }
+    },
+    {
+      "id": "san-antonio-government-canyon-first-day-hike-2027",
+      "type": "event",
+      "city": "San Antonio",
+      "title": "New Year's Day family hike in San Antonio: about $12 for 4 at Government Canyon",
+      "when": "Friday, January 1, 2027, 10 a.m., Government Canyon State Natural Area, 12861 Galm Rd, on the city's north side.",
+      "cost": "About $12 for 2 adults and 2 kids (estimate): park entry is $6 an adult, free for ages 12 and under. The calendar lists no extra charge for the hike.",
+      "booking": "Reserve your park entry: the park says it often reaches capacity.",
+      "family": "Texas Parks lists it as the \"Family-Friendly Morning Hike\". No length or stroller note is posted. Dinosaur-loving older kids: a separate 1 p.m. hike to the dinosaur tracks is 5 miles.",
+      "official_url": "https://tpwd.texas.gov/calendar/first-day-hikes",
+      "source_label": "Texas Parks and Wildlife, First Day Hikes",
+      "more_sources": [
+        {
+          "label": "Government Canyon park page (read Dec 20)",
+          "url": "https://tpwd.texas.gov/state-parks/government-canyon"
+        }
+      ],
+      "observed_on": "2026-12-21",
+      "starts_on": "2027-01-01",
+      "sort_on": "2027-01-01",
+      "expires_on": "2027-01-01",
+      "third_party": false,
+      "post": {
+        "when": "Fri Jan 1, 10 a.m., Government Canyon State Natural Area, north San Antonio.",
+        "cost": "$6 an adult, free for 12 and under (family of 4: about $12, est.).",
+        "catch": "Reserve your park entry: it often fills up. No hike length or stroller note is posted.",
+        "chip": "Older kids who love dinosaurs: a 5-mile hike to the tracks leaves at 1 p.m."
+      }
     }
   ]
 }

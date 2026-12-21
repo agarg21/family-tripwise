@@ -9952,16 +9952,16 @@
               "label": "If it rains",
               "text": [
                 {
-                  "text": "Wednesday has an 80% chance of rain, mainly after 1 p.m., and 100% at night (forecast read Dec 21), so see ZooLights on Monday or Tuesday night instead, also $10 each. For Wednesday, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m.",
+                  "text": "Wednesday has an 80% chance of rain, mainly after 1 p.m., and 100% at night (forecast read Dec 21), so see ZooLights on Monday or Tuesday night instead, also $10 each. For Wednesday, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m. Or {link:building-museum-rink|skate indoors}, {cost:building-museum-rink}: the museum is opening that day too.",
                   "until": "2026-12-21"
                 },
                 {
-                  "text": "Wednesday has an 80% chance of rain, mainly after 1 p.m., and 100% at night (forecast read Dec 21), so see ZooLights tonight instead, also $10 each. For Wednesday, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m.",
+                  "text": "Wednesday has an 80% chance of rain, mainly after 1 p.m., and 100% at night (forecast read Dec 21), so see ZooLights tonight instead, also $10 each. For Wednesday, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m. Or {link:building-museum-rink|skate indoors}, {cost:building-museum-rink}: the museum is opening that day too.",
                   "from": "2026-12-22",
                   "until": "2026-12-22"
                 },
                 {
-                  "text": "rain is likely after 1 p.m. (80%) and tonight (100%; forecast read Dec 21). Instead, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m.",
+                  "text": "rain is likely after 1 p.m. (80%) and tonight (100%; forecast read Dec 21). Instead, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m. Or {link:building-museum-rink|skate indoors}, {cost:building-museum-rink}: the museum is open today too.",
                   "from": "2026-12-23",
                   "until": "2026-12-23"
                 }
@@ -12262,7 +12262,15 @@
           "name": "Great Hall Roller Rink",
           "place": "National Building Museum, 401 F Street NW (indoors)",
           "dates": [
-            "Dec 17, 2026 to Jan 10, 2027; the museum opens Thursdays to Mondays, 10 a.m. to 5 p.m.",
+            "Dec 17, 2026 to Jan 10, 2027; the museum usually opens Thursdays to Mondays, 10 a.m. to 5 p.m.",
+            {
+              "text": "Also open Tue Dec 22 and Wed Dec 23.",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Its notice for Dec 29 and 30 has the weekdays wrong: call first.",
+              "until": "2026-12-30"
+            },
             {
               "text": "Closed Dec 25.",
               "until": "2026-12-25"
@@ -12270,7 +12278,7 @@
           ],
           "start_on": "2026-12-17",
           "end_on": "2027-01-03",
-          "table_when": "Dec 17 to Jan 10, Thu to Mon",
+          "table_when": "Dec 17 to Jan 10, usually Thu to Mon",
           "answer_when": "Dec 17 to Jan 10",
           "cost_low": 74,
           "cost_high": 74,
@@ -12301,6 +12309,10 @@
             {
               "label": "National Building Museum: roller rink",
               "url": "https://nbm.org/great-hall-roller-rink/"
+            },
+            {
+              "label": "the museum's announcement (read Dec 21)",
+              "url": "https://nbm.org/holiday-fun-is-on-a-roll-at-the-national-building-museum/"
             },
             {
               "label": "DowntownDC listing",
