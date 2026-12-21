@@ -9506,7 +9506,7 @@
           },
           {
             "label": "At LEGOLAND",
-            "text": "book entry between 10 and 11:30 a.m. and be inside by 11:45, the center says. Best for ages 3 to 12. Texas residents pay from ≈ $68, and the Rivercenter garages cost $3 for 2 hours if you show your parking ticket at the desk. Its page gives Dec 31 but no year, so check your ticket's date."
+            "text": "book entry between 10 and 11:30 a.m. and be inside by 11:45. The center says it's for kids 3 to 12. Its page gives no year, so check your ticket's date."
           },
           {
             "label": "Getting downtown",
@@ -9518,7 +9518,7 @@
           },
           {
             "label": "Not confirmed",
-            "text": "three more noon parties. The DoSeum's hours page lists a Kids Countdown, but we found no 2026 time or tickets; two local guides say 10 a.m., $25 each. The guides also list free ones at Leon Valley Public Library (11 a.m., sign up) and Chick-fil-A, 2203 SE Loop 410 (11:30 a.m.). Call first."
+            "text": "three more noon parties, per local guides: The DoSeum ($25 each; its own site shows no 2026 time or tickets), Leon Valley Public Library (free, sign up) and Chick-fil-A, 2203 SE Loop 410 (free). Call first."
           }
         ],
         "read": "2026-12-16",
@@ -9530,10 +9530,6 @@
           {
             "label": "LEGOLAND tickets",
             "url": "https://www.legolanddiscoverycenter.com/san-antonio/tickets-passes/"
-          },
-          {
-            "label": "LEGOLAND parking",
-            "url": "https://www.legolanddiscoverycenter.com/san-antonio/plan-your-day/before-you-visit/directions-parking/"
           },
           {
             "label": "Chicken N Pickle",
