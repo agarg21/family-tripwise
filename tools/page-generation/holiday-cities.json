@@ -2793,6 +2793,10 @@
               "until": "2026-12-23",
               "steps": [
                 {
+                  "at": "Storms?",
+                  "text": "The chance was 60% on Dec 20. If so, do {link:crayola-christmas|Crayola} instead; see If it rains below."
+                },
+                {
                   "at": "By day",
                   "text": "{link:winter-garden-holidays|Winter Garden's Main Street}, west of Orlando, free: decorated trees and photo stations. The light show is off until Saturday."
                 },
@@ -2853,6 +2857,10 @@
             {
               "label": "Thu, Dec 24",
               "steps": [
+                {
+                  "at": "Storms?",
+                  "text": "The chance was 80% on Dec 20. See Rain? below first."
+                },
                 {
                   "at": "10 a.m.",
                   "text": "{link:crayola-christmas|Crayola Experience} at the Florida Mall, {cost:crayola-christmas} plus tax ($3 off each if you buy online ahead). Indoor crafts and a scavenger hunt; allow 3 to 4 hours, Crayola says."
@@ -16958,23 +16966,23 @@
           "ids": [],
           "why": [
             {
-              "text": "three days, from ≈ $126 to $162 for 4 in tickets and skate rental: skating on Tuesday, then flowers and zoo lights on Wednesday. Monday is free, unless you move zoo lights there for the rain. Our estimate for 2 adults and kids 4 and 8. Food, parking and fares are extra. Checked Dec 14 to 19.",
+              "text": "three days, from ≈ $178 to $194 for 4 in tickets and skate rental: zoo lights on Monday to miss the rain, skating on Tuesday, flowers on Wednesday. It's from ≈ $126 to $162 for 4 if Wednesday turns dry and you buy zoo lights ahead. Our estimate for 2 adults and kids 4 and 8. Food, parking and fares are extra. Checked Dec 14 to 20.",
               "until": "2026-12-21"
             },
             {
-              "text": "two days, from ≈ $126 to $162 for 4 in tickets and skate rental: skating today, then flowers and zoo lights on Wednesday. Our estimate for 2 adults and kids 4 and 8. Food, parking and fares are extra. Checked Dec 14 to 19.",
+              "text": "two days, from ≈ $98 to $114 for 4 in tickets and skate rental: skating today, then flowers on Wednesday. Zoo lights on Wednesday, only if it's dry, add ≈ $28 to $48 for 4 bought ahead. Our estimate for 2 adults and kids 4 and 8. Food, parking and fares are extra. Checked Dec 14 to 20.",
               "from": "2026-12-22",
               "until": "2026-12-22"
             },
             {
-              "text": "today, from ≈ $105 for 4 in tickets: the flower show, then zoo lights at the on-the-day price. If you bought zoo lights ahead, from ≈ $53 to $73 for 4. Our estimate for 2 adults and kids 4 and 8. Food, parking and fares are extra. Checked Dec 14 to 19.",
+              "text": "today, from ≈ $25 for 4 for the flower show. If it's dry, zoo lights at the on-the-day price make it from ≈ $105 for 4. Our estimate for 2 adults and kids 4 and 8. Food, parking and fares are extra. Checked Dec 14 to 20.",
               "from": "2026-12-23",
               "until": "2026-12-23"
             }
           ],
           "more": [
             {
-              "text": "Staying to Dec 25? With our Dec 24 and 25 plan, all five days run from ≈ $338 to $374 for 4 in tickets and skate rental.",
+              "text": "Staying to Dec 25? With our Dec 24 and 25 plan, all five days run from ≈ $390 to $406 for 4 in tickets and skate rental.",
               "until": "2026-12-21"
             }
           ],
@@ -17034,7 +17042,7 @@
               "label": "Rain on Wednesday",
               "text": [
                 {
-                  "text": "see {link:zoolights|ZooLights} Monday instead, ≈ $80 for 4 if you buy that day. That makes the three days from ≈ $178 to $194 for 4, or from ≈ $390 to $406 to Dec 25. Rain chance: Monday evening low, Tuesday 30% by day and 90% at night, Wednesday 100% (forecast read Dec 20).",
+                  "text": "see {link:zoolights|ZooLights} on Monday instead, ≈ $80 for 4 if you buy that day. Rain chance: Monday evening low, Tuesday 30% by day and 90% at night, Wednesday 100% (forecast read Dec 20).",
                   "until": "2026-12-21"
                 },
                 {
@@ -17126,19 +17134,19 @@
           ],
           "bullet": [
             {
-              "row": "skating, flowers, zoo lights, Monday free",
-              "text": "from ≈ $126 to $162 for 4 in tickets and skate rental, Monday free",
+              "row": "zoo lights Monday, skating, flowers",
+              "text": "from ≈ $178 to $194 for 4 in tickets and skate rental",
               "until": "2026-12-21"
             },
             {
-              "row": "skating, flowers, zoo lights",
-              "text": "from ≈ $126 to $162 for 4 in tickets and skate rental",
+              "row": "skating, flowers",
+              "text": "from ≈ $98 to $114 for 4 in tickets and skate rental",
               "from": "2026-12-22",
               "until": "2026-12-22"
             },
             {
-              "row": "flowers and zoo lights, bought today",
-              "text": "from ≈ $105 for 4 in tickets bought today",
+              "row": "flowers (zoo lights extra, if it's dry)",
+              "text": "from ≈ $25 for 4 in tickets",
               "from": "2026-12-23",
               "until": "2026-12-23"
             }
@@ -17161,7 +17169,7 @@
                 },
                 {
                   "at": "About 1:30 p.m.",
-                  "text": "lunch at {link:christkindlmarket|the Christkindlmarket} in Daley Plaza, about 1.5 miles away. Free to enter; food is extra, and lines can be long. Leave by 2:45; it closes for the season at 4 p.m."
+                  "text": "lunch at {link:christkindlmarket|the Christkindlmarket} in Daley Plaza, about 1.5 miles away. Free to enter; food is extra, and lines can be long. Leave by 2:45; it closes for the season at 4 p.m. Too cold? Eat at Navy Pier."
                 },
                 {
                   "at": "By 3:15 p.m.",

@@ -2732,7 +2732,7 @@ test("All 8 cities, Dec 21 to 23 (Dec 20): timed stops per day, the total follow
   const page = (slug, d, from = data) => holidayCityPage(slug, from, d).replaceAll("&nbsp;", " ").replaceAll("\u00a0", " ");
   const plan = (slug, d, from = data) => page(slug, d, from).match(/<h3 id="dec-21-to-23">[^\n]*/)?.[0] ?? "";
   const of = (slug, day) => JSON.stringify(data.cities[slug].picks.find((p) => p.label === "Dec 21 to 23").lines.find((x) => x.label.startsWith(day)));
-  const totals = { "new-york-city": ["≈ $118 for 4", null, null], "washington-dc": ["≈ $114 for 4", "≈ $40 for 4", "≈ $40 for 4"], "san-diego": ["≈ $156 to $196 for 4", "≈ $156 to $196 for 4", "≈ $60 for 4"], orlando: ["≈ $50 for 4", null, null], boston: ["≈ $157 to $166 for 4", "≈ $157 to $166 for 4", "≈ $80 for 4"], "san-antonio": ["≈ $92 for 4", null, null], chicago: ["from ≈ $126 to $162 for 4", "from ≈ $126 to $162 for 4", "from ≈ $105 for 4"], "las-vegas": ["≈ $142 to $162 for 4", "≈ $100 to $120 for 4", "≈ $100 to $120 for 4"] };
+  const totals = { "new-york-city": ["≈ $118 for 4", null, null], "washington-dc": ["≈ $114 for 4", "≈ $40 for 4", "≈ $40 for 4"], "san-diego": ["≈ $156 to $196 for 4", "≈ $156 to $196 for 4", "≈ $60 for 4"], orlando: ["≈ $50 for 4", null, null], boston: ["≈ $157 to $166 for 4", "≈ $157 to $166 for 4", "≈ $80 for 4"], "san-antonio": ["≈ $92 for 4", null, null], chicago: ["from ≈ $178 to $194 for 4", "from ≈ $98 to $114 for 4", "from ≈ $25 for 4"], "las-vegas": ["≈ $142 to $162 for 4", "≈ $100 to $120 for 4", "≈ $100 to $120 for 4"] };
   for (const slug of PRE_PLANS) {
     const lines = data.cities[slug].picks.find((p) => p.label === "Dec 21 to 23").lines.filter((x) => x.until);
     assert.deepEqual(lines.map((x) => [x.label, x.until]), [["Mon, Dec 21", "2026-12-21"], ["Tue, Dec 22", "2026-12-22"], ["Wed, Dec 23", "2026-12-23"]], slug);
@@ -2758,7 +2758,7 @@ test("All 8 cities, Dec 21 to 23 (Dec 20): timed stops per day, the total follow
   assert.match(of("new-york-city", "Wed"), /mcny-gingerbread[^"]*at the counter, not online/);
   assert.doesNotMatch(of("new-york-city", "Wed"), /last free photos/);
   assert.doesNotMatch(of("washington-dc", "Mon"), /frost-fair/);
-  for (const [slug, total] of [["new-york-city", "≈ $158 for 4"], ["washington-dc", "≈ $190 for 4"], ["san-diego", "≈ $428 to $488 for 4"], ["orlando", "≈ $302 for 4"], ["boston", "≈ $227 to $250 for 4"], ["san-antonio", "≈ $201 for 4"], ["chicago", "≈ $338 to $374 for 4"], ["las-vegas", "≈ $231 to $256 for 4"]]) {
+  for (const [slug, total] of [["new-york-city", "≈ $158 for 4"], ["washington-dc", "≈ $190 for 4"], ["san-diego", "≈ $428 to $488 for 4"], ["orlando", "≈ $302 for 4"], ["boston", "≈ $227 to $250 for 4"], ["san-antonio", "≈ $201 for 4"], ["chicago", "≈ $390 to $406 for 4"], ["las-vegas", "≈ $231 to $256 for 4"]]) {
     assert.ok(plan(slug, "2026-12-21").includes(total), slug);
     assert.ok(!plan(slug, "2026-12-22").includes(total), slug);
   }
@@ -2793,10 +2793,13 @@ test("All 8 cities, Dec 21 to 23 (Dec 20): timed stops per day, the total follow
   const card = (slug, id) => data.cities[slug].events.find((ev) => ev.id === id), chi = (id) => card("chicago", id), lv = (id) => card("las-vegas", id);
   const [rink, flowers, lights] = [chi("mccormick-rink"), chi("garfield-winter-show"), chi("zoolights")];
   assert.deepEqual([rink.cost_low + flowers.cost_low + lights.cost_low, rink.cost_high + flowers.cost_high + lights.cost_high], [126, 162]);
+  // Rain on Wednesday (Dec 20): zoo lights move to Monday at the $80 same-day price; without them the plan is the rink and the flowers.
+  assert.deepEqual([rink.cost_low + flowers.cost_low, rink.cost_high + flowers.cost_high], [98, 114]);
+  assert.deepEqual([98 + 80, 114 + 80, 178 + 212, 194 + 212], [178, 194, 390, 406]);
   assert.match(JSON.stringify(lights.table_cost_note), /\$80 on the day/);
   assert.deepEqual([flowers.cost_low + 80, flowers.cost_low + lights.cost_low, flowers.cost_high + lights.cost_high], [105, 53, 73]);
   const eve = (slug) => JSON.stringify(data.cities[slug].picks.find((p) => p.label === "Dec 24 and 25").why);
-  assert.match(eve("chicago"), /from ≈ \$212 for 4 in tickets/); // 126 to 162 + 212 = 338 to 374
+  assert.match(eve("chicago"), /from ≈ \$212 for 4 in tickets/); // 178 to 194 + 212 = 390 to 406
   assert.match(lv("magical-forest").outside_price, /≈ \$100 to \$120 for 4, per local guides/);
   const museum = lv("natural-history-museum").cost_low, eves = lv("springs-preserve-kids-free").cost_low + lv("ethel-m-cactus-garden").cost_low;
   assert.deepEqual([museum + 100, museum + 120], [142, 162]);
