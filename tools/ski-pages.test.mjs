@@ -12,11 +12,12 @@ test("ski data validates for every city", () => {
 test("NYC ski page shows dated prices while fresh and none once the read is over 30 days old", () => {
   const data = skiData();
   const city = data.cities["new-york-city"];
-  const freshDay = city.observed_on;
+  // The build day is never before the newest open-or-closed read (Dec 21); prices keep their Dec 14 read date.
+  const freshDay = "2026-12-21";
   const html = skiPage("new-york-city", data, freshDay);
   assert.ok(pricesFresh(city, freshDay));
   for (const x of ["$283", "$348", "$359.97", "$89", "$99.99", "$45 processing fee", "Family of 4: 2 adults + 2 kids, ages 5 and 8"]) assert.ok(html.includes(x), x);
-  const stale = new Date(Date.parse(`${freshDay}T00:00:00Z`) + 31 * 864e5).toISOString().slice(0, 10);
+  const stale = new Date(Date.parse(`${city.observed_on}T00:00:00Z`) + 31 * 864e5).toISOString().slice(0, 10);
   const old = visible(skiPage("new-york-city", data, stale));
   assert.equal(pricesFresh(city, stale), false);
   assert.doesNotMatch(old, /\$\d/, "no dollar figure once stale");
@@ -45,7 +46,7 @@ test("NYC family-of-4 Saturday totals are the sums of the posted tickets (2 adul
 });
 
 test("a hill without readable prices shows none, and last season's stay off", () => {
-  const html = visible(skiPage("new-york-city", skiData(), skiData().cities["new-york-city"].observed_on));
+  const html = visible(skiPage("new-york-city", skiData(), "2026-12-21"));
   assert.match(html, /Belleayre[\s\S]*Not on its page/);
   for (const id of ["belleayre", "camelback", "hunter"]) assert.deepEqual(skiData().cities["new-york-city"].hills.find((h) => h.id === id).price_rows, [], id);
   assert.doesNotMatch(html, /\$82|\$72\b/, "Thunder Ridge's 2025-26 rates stay off the page");
@@ -84,7 +85,7 @@ test("Rhea picks 12-14 row 2: NYC kids' lessons table shows dated lesson prices 
   const data = skiData();
   const city = data.cities["new-york-city"];
   assert.equal(city.lessons.rows.length, city.hills.length, "one lesson row per hill");
-  const on = visible(skiPage("new-york-city", data, "2026-12-14"));
+  const on = visible(skiPage("new-york-city", data, "2026-12-21"));
   assert.match(on, /Kids' ski lessons by hill/);
   assert.match(on, /Belleayre[\s\S]*Lesson page\s*, read Dec 14[\s\S]*Ages 4–6[\s\S]*\$139 online/);
   assert.match(on, /Thunder Ridge[\s\S]*\$75 weekends, \$55 midweek/);
@@ -201,4 +202,36 @@ test("G16 row 12 (12-19): DC open-or-not lines and holiday prices show in Christ
   assert.ok(!shut.open && shut.closed);
   assert.match(flat("2026-12-22"), /Massanutten \(may close Wed–Thu\)/);
   assert.doesNotMatch(flat("2026-12-26"), /Wisp's, from Nov 24/);
+});
+
+test("G16 row 12 (12-21): NYC says which hills are open in Christmas week, and dated lines leave", () => {
+  const data = skiData();
+  const ny = data.cities["new-york-city"];
+  const flat = (day) => visible(skiPage("new-york-city", data, day)).replace(/\s+/g, " ");
+  const hill = (id) => ny.hills.find((h) => h.id === id);
+  assert.ok(ny.hills.every((h) => h.status), "every hill says open or not");
+  const day = flat("2026-12-21");
+  assert.match(day, /Open now and priced for 4: Big SNOW, indoors \$324\.96 \+ tax/, "the lead is a hill that is open");
+  assert.match(day, /Open, checked Dec 20–21: Big SNOW American Dream , Belleayre , Camelback and Hunter Mountain/);
+  assert.match(day, /Not open yet, checked Dec 20–21: Mountain Creek \(about Dec 24\), Thunder Ridge \(about Dec 26\) and Mount Peter \(about Dec 26\)\. Dates, and some statuses, from OnTheSnow/);
+  assert.match(day, /Christmas Day: Big SNOW lists 10 a\.m\. to 8 p\.m\./);
+  assert.doesNotMatch(day, /not open Dec 14|opening date as of Dec|stay tuned/, "the Dec 14 lines are gone");
+  // Open hills lead the table, and the figure matches the open hill's own card.
+  assert.ok(day.indexOf("East Rutherford, NJ") < day.indexOf("Patterson, NY"));
+  assert.ok(ny.answer_now.figure.startsWith(hill("big-snow").card_figure.figure));
+  // Its price is for a non-holiday weekday, so the lead ends Dec 24.
+  assert.doesNotMatch(flat("2026-12-25"), /Open now and priced/);
+  // On its expected day a hill says "was expected", never a bare "not open yet".
+  assert.match(flat("2026-12-24"), /Mountain Creek \(was expected about Dec 24\)/);
+  // Hand reads age out after a week; those hills are named instead of vanishing.
+  const reads = flat("2026-12-28");
+  assert.match(reads, /Check first, no read this week:[^.]*Belleayre[^.]*Camelback/);
+  assert.match(reads, /Cheapest Saturday we could price for 4: Thunder Ridge \$283/);
+  assert.doesNotMatch(reads, /None of the three|Not open yet on Dec 20|This week, outdoors|tubing was closed|Open now and priced/);
+  assert.doesNotMatch(flat("2026-12-26"), /Christmas Day: |Christmas Eve: /);
+  assert.doesNotMatch(flat("2027-01-05"), /checked Dec|Check first|was expected|Christmas Eve/);
+  assert.equal(hillStatus(hill("camelback"), "2026-12-28", {}), null, "a hand read shows for a week");
+  // Hunter follows the daily lift count.
+  const later = hillStatus(hill("hunter"), "2026-12-24", { "hunter-mountain": { read_et: { date: "2026-12-23" }, lifts: [7, 12] } });
+  assert.deepEqual([later.open, later.read, later.note], [true, "2026-12-23", "7 of 12 lifts open"]);
 });
