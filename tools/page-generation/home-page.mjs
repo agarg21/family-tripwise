@@ -137,7 +137,8 @@ export function homePage(today = studyToday()) {
       </section>
       <section class="container page-section" id="destinations" aria-labelledby="home-cities-title">
         <h2 id="home-cities-title">Pick your city</h2>${seen.length ? `
-        <p class="home-basis">Lowest 2-night total of the hotels we priced for 2 adults and kids 5 and 8, ${e(STUDY_SETS.weekend.label)}. Google Hotels estimates, not quotes, seen ${monthDay(seen[0])}${seen.at(-1) !== seen[0] ? ` to ${monthDay(seen.at(-1))}` : ""}, ${seen.at(-1).slice(0, 4)}; taxes, resort fees and parking may be extra.</p>` : ""}
+        <p class="home-basis">Lowest 2-night total of the hotels we priced for 2 adults and kids 5 and 8, ${e(STUDY_SETS.weekend.label)}. Google Hotels estimates, not quotes, seen ${monthDay(seen[0])}${seen.at(-1) !== seen[0] ? ` to ${monthDay(seen.at(-1))}` : ""}, ${seen.at(-1).slice(0, 4)}; taxes, resort fees and parking may be extra.</p>` : ""}${christmas ? "" : `
+        <p class="home-basis">For your next holiday trip: <a href="./holidays/holiday-hotel-prices-family-of-4.html">did hotels cost more over the holidays?</a></p>`}
         <div class="home-grid">
 ${cities().map((d) => cityCard(d, hotelFor(d), seen.length > 0)).join("\n")}${cheapest.length === 3 ? `
           <aside class="home-city home-unsure" aria-labelledby="home-unsure-title">
