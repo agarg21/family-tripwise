@@ -771,8 +771,7 @@ ${savers ? `      <section id="deals-answer" class="container answer-box deals-s
         <div class="home-chips">${PASS_BRANDS.map((b) => `<a class="home-chip" href="./${e(b.slug)}.html">${e(b.name)}</a>`).join("")}</div>
 ${today <= CHRISTMAS_UNTIL ? `        <h3 class="hub-links-title">Christmas with kids</h3>
         <div class="home-chips">${holidayGuides.map(([path, label]) => `<a class="home-chip" href="../${path}">${e(label)}</a>`).join("")}<a class="home-chip" href="../holidays/holiday-hotel-prices-family-of-4.html">Holiday hotel prices</a></div>
-` : `        <p class="fresh-guide-link">For your next holiday trip: <a href="../holidays/holiday-hotel-prices-family-of-4.html">did hotels cost more over the holidays?</a></p>
-`}        <p class="fresh-guide-link">Looking for dated events? See <a href="../this-week/">this week's family events</a>.</p>
+` : ""}        <p class="fresh-guide-link">Looking for dated events? See <a href="../this-week/">this week's family events</a>.</p>
       </section>${others}
 ${trustPanel}
     </main>`;

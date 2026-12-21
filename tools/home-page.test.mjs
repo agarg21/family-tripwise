@@ -5,7 +5,7 @@ import { readFileSync } from "node:fs";
 import { homePage, lowestWeekends, topDeal, citySlug } from "./page-generation/home-page.mjs";
 import { studyToday } from "./page-generation/holiday-hotel-study.mjs";
 import { CHRISTMAS_UNTIL, destinations, holidayGuides, stripSiteChrome } from "./page-generation/site-chrome.mjs";
-import { dealsHubPage, isRealDeal, readDealChecks, spendSave } from "./page-generation/deals-pages.mjs";
+import { isRealDeal, readDealChecks, spendSave } from "./page-generation/deals-pages.mjs";
 
 const text = (html) => html.replace(/<[^>]+>/g, " ").replaceAll("&nbsp;", " ").replace(/\s+/g, " ");
 const card = (html, name) => html.split(`id="${citySlug(name)}"`)[1].split("</article>")[0];
@@ -55,10 +55,10 @@ test("Christmas guides show through the holiday weekend, Black Friday is gone", 
   for (const [path] of holidayGuides) assert.ok(during.includes(`./${path}`), path);
   const after = stripSiteChrome(homePage("2027-01-04"));
   assert.doesNotMatch(after, /hristmas/);
-  // The hotel-price study stays linked once the Christmas card goes, on this page and the deals hub, or it falls
-  // under 3 inbound links and blocks the Jan 4 deploy (rehearsal 12-20).
-  const study = /href="\.{1,2}\/holidays\/holiday-hotel-prices-family-of-4\.html"/g;
-  for (const html of [during, after, stripSiteChrome(dealsHubPage(readDealChecks(), CHRISTMAS_UNTIL)), stripSiteChrome(dealsHubPage(readDealChecks(), "2027-01-04"))]) assert.equal(html.match(study)?.length, 1);
+  // The hotel-price study stays linked once the Christmas card goes: with /this-week/ and the theme-park page that
+  // is exactly the 3 inbound links the sitemap test needs, or it blocks the Jan 4 deploy (rehearsal 12-20).
+  const study = /href="\.\/holidays\/holiday-hotel-prices-family-of-4\.html"/g;
+  for (const html of [during, after]) assert.equal(html.match(study)?.length, 1);
   for (const html of [during, after]) assert.doesNotMatch(html, /Black Friday/);
 });
 
