@@ -1090,7 +1090,7 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(saDay, /Our pick for under 6:<\/strong> <a href="#zoo-lights">San Antonio Zoo<\/a><\/span> <strong class="holiday-day-cost">≈ \$32<\/strong> <span class="holiday-day-when">11 a\.m\. to 9 p\.m\./);
   assert.match(saDay, /#pearl-ice-rink">[^<]*<\/a><\/span> <strong class="holiday-day-cost">≈ \$80<\/strong> <span class="holiday-day-when">11 a\.m\. to 4 p\.m\./);
   assert.match(saDay, /Not on:<\/strong> [^\n]*#missions-break[^\n]*#illuminate[^\n]*#six-flags">[^<]*<\/a> \(per a local guide\)/);
-  assert.match(saDay, /#seaworld">SeaWorld San Antonio<\/a><\/span> <strong class="holiday-day-cost">Check live<\/strong> <span class="holiday-day-when">Open; 1 to 9 p\.m\., per hours trackers\./); // open per its own FAQ, read Dec 15
+  assert.match(saDay, /#seaworld">SeaWorld San Antonio<\/a><\/span> <strong class="holiday-day-cost">Check live<\/strong> <span class="holiday-day-when">Open, says SeaWorld; likely 1 to 9 p\.m\., per two independent sites; confirm\./); // open per its own FAQ, read Dec 15
   assert.doesNotMatch(saDay, /couldn&#39;t confirm holiday hours[^\n]*#seaworld"/);
   assert.match(saEve, /#rock-holidays">Rink at The Rock<\/a><\/span> <strong class="holiday-day-cost">Free entry<\/strong> <span class="holiday-day-when">11 a\.m\. to 7 p\.m\./);
   assert.doesNotMatch(saSection, /#caverns|#holidays-at-hemisfair/);

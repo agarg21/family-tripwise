@@ -645,9 +645,9 @@
           {
             "id": "seaworld-christmas",
             "short": "SeaWorld Christmas Celebration",
-            "dec24": "likely 9 a.m. to 9 p.m., per an hours tracker; confirm with the park",
+            "dec24": "likely 9 a.m. to 9 p.m., per Thrill Data, an independent site; confirm. Lowest-day price",
             "dec25": "open",
-            "dec25_note": "likely 9 a.m. to 9 p.m., per an hours tracker; confirm with the park",
+            "dec25_note": "likely 9 a.m. to 9 p.m., per Thrill Data, an independent site; confirm. Lowest-day price",
             "read": "2026-12-21"
           },
           {
@@ -1195,7 +1195,7 @@
           "watch": [
             "Rain or shine; no refunds within 48 hours unless you buy purchase protection. No outside food (sealed water only). No stroller rules posted.",
             {
-              "text": "Not on Dec 24 or 25: its site says three nights are left after today's, Dec 22, 23 and 26.",
+              "text": "Not on Dec 24 or 25: after tonight, its site lists only Dec 22, 23 and 26.",
               "until": "2026-12-21"
             },
             {
@@ -1445,7 +1445,13 @@
           "id": "seaworld-christmas",
           "name": "SeaWorld Christmas Celebration",
           "place": "SeaWorld San Diego, Mission Bay",
-          "dates": "Daily Nov 13, 2026 to Jan 3, 2027",
+          "dates": [
+            "Daily Nov 13, 2026 to Jan 3, 2027.",
+            {
+              "text": "Dec 24 and 25: likely 9 a.m. to 9 p.m., per Thrill Data, an independent site. A local guide also says it opens. Confirm with the park.",
+              "until": "2026-12-25"
+            }
+          ],
           "start_on": "2026-11-13",
           "end_on": "2027-01-03",
           "table_when": "Nov 13 to Jan 3",
@@ -1476,20 +1482,16 @@
           "cost_note": "Included with park admission. Your date can cost more.",
           "watch": [
             {
-              "text": "SeaWorld lists the event daily to Jan 3 but posts no Christmas hours we could read. An independent tracker lists 9 a.m. to 9 p.m. on Dec 24 and 25 (read Dec 21), and a local guide says it opens both days. Confirm with the park.",
-              "until": "2026-12-25"
+              "text": "Dec 26 to 31: likely 9 a.m. to 10 p.m., per Thrill Data. We couldn't read SeaWorld's own calendar, so check it for your date.",
+              "until": "2026-12-31"
             },
             {
               "text": "Dec 31: fireworks at 9 p.m. The DJ party (5 p.m. to park close) is included with admission; the page doesn't say whether the fireworks are, so check. The Family Bash is at Nautilus Pavilion with food and 9 p.m. fireworks viewing.",
               "until": "2026-12-31"
             },
             {
-              "text": "From Dec 26 to 30 the tracker lists 9 a.m. to 10 p.m. We couldn't read SeaWorld's own calendar, so check it for your date.",
-              "until": "2026-12-30"
-            },
-            {
               "text": "We couldn't read daily park hours: check the park calendar.",
-              "from": "2026-12-31",
+              "from": "2027-01-01",
               "until": "2027-01-03"
             }
           ],
@@ -3722,26 +3724,26 @@
           {
             "id": "seaworld-christmas",
             "short": "SeaWorld Orlando",
-            "dec24": "likely 9 a.m. to 10 p.m., per an hours tracker; confirm with the park",
+            "dec24": "likely 9 a.m. to 10 p.m., per Thrill Data, an independent site; confirm. Lowest-day price",
             "dec25": "open",
-            "dec25_note": "likely 9 a.m. to 10 p.m., per an hours tracker; confirm with the park",
+            "dec25_note": "likely 9 a.m. to 10 p.m., per Thrill Data, an independent site; confirm. Lowest-day price",
             "read": "2026-12-21"
           },
           {
             "id": "universal-holidays",
             "short": "Universal Orlando",
-            "dec24": "likely 9 a.m. to 9 p.m., Epic Universe 10 a.m. to 10 p.m., per independent sites; confirm",
+            "dec24": "likely 9 a.m. to 9 p.m., Epic Universe 10 a.m. to 10 p.m.; confirm",
             "dec25": "open",
-            "dec25_note": "likely 9 a.m. to 9 p.m., Epic Universe 10 a.m. to 10 p.m., per independent sites; confirm",
-            "day_price": "From ≈ $680 for 4, one park, before tax, per an independent site",
+            "dec25_note": "likely 9 a.m. to 9 p.m., Epic Universe 10 a.m. to 10 p.m.; confirm",
+            "day_price": "From ≈ $680 for 4, one park (Epic costs more), before tax; hours and price per independent sites",
             "read": "2026-12-21"
           },
           {
             "id": "dazzling-nights",
             "short": "Dazzling Nights (Leu Gardens)",
-            "dec24": "entry usually from 5:30 p.m.; listed as on, per Visit Orlando",
+            "dec24": "on, per Visit Orlando; entry usually from 5:30 p.m. The price is for 8:15 p.m. or later on the cheapest nights; earlier costs more",
             "dec25": "open",
-            "dec25_note": "evening only, says Leu Gardens; entry usually from 5:30 p.m.",
+            "dec25_note": "evening only, says Leu Gardens; entry usually from 5:30 p.m. The price is for 8:15 p.m. or later on the cheapest nights; earlier costs more",
             "read": "2026-12-21"
           },
           {
@@ -3749,7 +3751,7 @@
             "short": "ice! at Gaylord Palms",
             "dec24": "in its run that day; we found no entry times, so check the ticket calendar",
             "dec25": "open",
-            "dec25_note": "entry 10 a.m. to 8:45 p.m., as a hotel guide saw on Oct 26; confirm",
+            "dec25_note": "entry 10 a.m. to 8:45 p.m., per a hotel guide (Oct 26); confirm",
             "read": "2026-12-21"
           },
           {
@@ -3766,7 +3768,7 @@
         "cost_groups": true,
         "show_check": true,
         "hours_source": "From the organizers' pages unless noted",
-        "day_lead": "Closed: Crayola, Kennedy Space Center, Leu Gardens and the Science Center."
+        "day_lead": "Closed: Crayola, Kennedy Space Center, Leu Gardens (by day) and the Science Center."
       },
       "also": {
         "observed_on": "2026-11-04",
@@ -4815,7 +4817,13 @@
           "id": "seaworld-christmas",
           "name": "SeaWorld Christmas Celebration",
           "place": "SeaWorld Orlando",
-          "dates": "Select dates, Nov 6, 2026 to Jan 4, 2027",
+          "dates": [
+            "Select dates, Nov 6, 2026 to Jan 4, 2027.",
+            {
+              "text": "Dec 24 and 25: likely 9 a.m. to 10 p.m., per Thrill Data, an independent site. SeaWorld's pages don't say, so confirm.",
+              "until": "2026-12-25"
+            }
+          ],
           "start_on": "2026-11-06",
           "end_on": "2027-01-04",
           "table_when": "Select dates, Nov 6 to Jan 4",
@@ -4840,10 +4848,6 @@
           "cost_note": "Included with park admission. Your date can cost more. Ages 2 and under are free.",
           "watch": [
             "Fireworks at park close, nightly until Jan 1. The FAQ gives the ice show as Nov 7 to Jan 5.",
-            {
-              "text": "SeaWorld's pages don't say if it opens Dec 24 or 25. An independent tracker lists 9 a.m. to 10 p.m. both days (read Dec 21), so it's likely open; confirm on its calendar.",
-              "until": "2026-12-25"
-            },
             {
               "text": "Dec 31: the midnight fireworks are included with admission; DJs play 8:30 p.m. to 12:30 a.m. (Sesame Street Land to 11 p.m.). Reserved seats for the 11:30 p.m. ice show and the fireworks cost extra per guest age 3 and up (non-refundable).",
               "until": "2026-12-31"
@@ -5195,7 +5199,7 @@
           "extra": "Grinch character breakfast, ≈ $208 for 4 plus tax ($64.99 adults, $38.99 kids, read Dec 19; reserve, select days). Holiday Tour with Santa (about 2.5 hours): check its price live.",
           "watch": [
             {
-              "text": "Likely open Dec 24 and 25, per independent sites (read Dec 21): 9 a.m. to 9 p.m. at Universal Studios Florida and Islands of Adventure, 10 a.m. to 10 p.m. at Epic Universe. Confirm with Universal.",
+              "text": "Likely open Dec 24 and 25, per independent sites (read Dec 21): 9 a.m. to 9 p.m. at Universal Studios Florida and Islands of Adventure, 10 a.m. to 10 p.m. at Epic Universe. Confirm with Universal. A tracker showed no one-day Epic Universe price for Dec 25, so check that it's on sale.",
               "until": "2026-12-25"
             },
             "The parade and the Grinch show are in different parks, so seeing both takes tickets to both.",
@@ -7855,9 +7859,9 @@
           {
             "id": "seaworld",
             "short": "SeaWorld San Antonio",
-            "dec24": "open; 1 to 9 p.m., per hours trackers",
+            "dec24": "open, says SeaWorld; likely 1 to 9 p.m., per two independent sites; confirm",
             "dec25": "open",
-            "dec25_note": "open; 1 to 9 p.m., per hours trackers",
+            "dec25_note": "open, says SeaWorld; likely 1 to 9 p.m., per two independent sites; confirm",
             "read": "2026-12-21"
           },
           {
@@ -9295,7 +9299,13 @@
           "id": "seaworld",
           "name": "Christmas Celebration",
           "place": "SeaWorld San Antonio",
-          "dates": "Select dates, Nov 12, 2026 to Jan 4, 2027; from 1 p.m. on select days",
+          "dates": [
+            "Select dates, Nov 12, 2026 to Jan 4, 2027; from 1 p.m. on select days.",
+            {
+              "text": "Dec 24 and 25: open, says SeaWorld; likely 1 to 9 p.m., per two independent sites, so confirm.",
+              "until": "2026-12-25"
+            }
+          ],
           "start_on": "2026-11-12",
           "end_on": "2027-01-04",
           "table_when": "Select dates, Nov 12 to Jan 4",
@@ -9318,10 +9328,6 @@
           "extra_stale": "Tax, fees, parking; dinner with Santa.",
           "cost_note": "Included with park admission.",
           "watch": [
-            {
-              "text": "SeaWorld says it is open Christmas Eve and Christmas Day. Two independent trackers list 1 to 9 p.m. both days; confirm on its calendar.",
-              "until": "2026-12-25"
-            },
             {
               "text": "Kids 5 and under: SeaWorld's home page (read Dec 6) still offers a free Preschool Card, with free visits through Dec 31, 2026; use the \"Get your Preschool Card\" link there.",
               "until": "2026-12-31"
@@ -9357,7 +9363,7 @@
               "url": "https://www.thrill-data.com/park-hours/seaworld-san-antonio"
             },
             {
-              "label": "Deep Arrival hours (independent, read Dec 21)",
+              "label": "Deep Arrival hours (independent, October data, read Dec 21)",
               "url": "https://deeparrival.com/theme-parks/seaworld-san-antonio/park-hours/"
             }
           ],
