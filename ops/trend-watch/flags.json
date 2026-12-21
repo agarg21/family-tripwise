@@ -1,6 +1,111 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-70ddc66fc9",
+      "city": "New York City",
+      "title": "Sunny, mild lead up to heavy rain on Christmas Eve",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/sunny-mild-lead-up-to-heavy-rain-on-christmas-eve/",
+          "published": "2026-12-21T18:44Z"
+        }
+      ],
+      "first_seen": "2026-12-21T19:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:christmas eve"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-07a03b2290",
+      "city": "Orlando",
+      "title": "Meet Micco, the newest addition to Central Florida Zoo's panther family",
+      "links": [
+        {
+          "outlet": "WESH 2 (local news)",
+          "url": "https://www.wesh.com/article/micco-new-addition-central-florida-zoo-panther/74761969",
+          "published": "2026-12-21T17:58Z"
+        }
+      ],
+      "first_seen": "2026-12-21T19:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "family:family",
+          "topic:zoo"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:central florida zoo"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "zoo"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-5937834cf3",
+      "city": "San Antonio",
+      "title": "San Antonio's DoSeum to ring in New Year's Eve without the late bedtime",
+      "links": [
+        {
+          "outlet": "San Antonio Current",
+          "url": "https://www.sacurrent.com/arts/things-to-do/san-antonios-doseum-to-ring-in-new-years-eve-without-the-late-bedtime/",
+          "published": "2026-12-21T18:56Z"
+        }
+      ],
+      "first_seen": "2026-12-21T19:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "family:children's",
+          "topic:new year's eve,museum"
+        ],
+        "novelty": [
+          "new",
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve"
+        ]
+      },
+      "matched_terms": [
+        "children's",
+        "new year's eve",
+        "museum",
+        "new",
+        "first"
+      ],
+      "score": 9,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
