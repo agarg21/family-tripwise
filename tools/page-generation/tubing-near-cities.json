@@ -10,7 +10,7 @@
    "hero_slug": "camelback-winter-aerial-2014",
    "hero_alt": "Aerial view of snow-covered ski trails on Camelback Mountain in the Poconos, with the base area at the foot of the slopes",
    "hero_place": "Camelback Mountain, Tannersville, Pennsylvania, one of the eight parks here, from the air in February 2014: an older photo, not today's conditions.",
-   "subhead": "Eight parks, one of them indoors: which list sessions in Christmas week, how tall kids must be, and what it costs for four.",
+   "subhead": "Eight parks, one of them indoors: how tall kids must be, riding with a parent, and what it costs for four.",
    "answer": {
     "label": "Weekend tubing for 4 at Mount Peter",
     "figure": "$196",
@@ -19,19 +19,20 @@
    },
    "bullets": [
     {
-     "label": "Christmas Eve and Day",
-     "text": "Big SNOW, indoors, lists 10 a.m. to 6 p.m. and 10 a.m. to 8 p.m. Shawnee lists sessions both days, but its own forecast for Dec 24 was rain and 66°F",
+     "label": "Christmas Eve",
+     "text": "Big SNOW, indoors, lists 10 a.m. to 6 p.m. Shawnee lists sessions, but its own forecast was rain and 66°F",
+     "until": "2026-12-24"
+    },
+    {
+     "label": "Christmas Day",
+     "text": "Big SNOW lists 10 a.m. to 8 p.m. (its page shows no year); Shawnee starts at 11 a.m., weather permitting. Mount Peter is closed",
      "until": "2026-12-25"
     },
     {
      "label": "Under 36 inches",
      "hill": "mount-peter",
-     "text": "has a Little Tikes hill with a carpet lift; a parent who goes in needs a ticket too"
-    },
-    {
-     "label": "No car",
-     "hill": "big-snow",
-     "text": "NJ Transit bus 355, under 30 minutes: hourly on weekends and holidays, twice on weekdays"
+     "text": "has a Little Tikes hill with a carpet lift; a parent who goes in needs a ticket too",
+     "from": "2026-12-26"
     },
     {
      "label": "Closest outdoor hill",
@@ -42,11 +43,19 @@
    ],
    "picks": [
     {
+     "label": "Kids about 5 and 8, Dec 26 to Jan 3",
+     "ids": [
+      "mount-peter"
+     ],
+     "why": "$196 for four. From 36 to 48 inches a child can share your tube; from 42 inches they can ride alone.",
+     "until": "2027-01-03"
+    },
+    {
      "label": "Toddler under 36 inches",
      "ids": [
       "mount-peter"
      ],
-     "why": "Its Little Tikes hill has a carpet lift. Every other park here starts taller, or at age 3 or 4."
+     "why": "Its Little Tikes hill has a carpet lift. From 33 inches, Camelback allows a double tube with an adult."
     },
     {
      "label": "Preschooler riding with you",
@@ -65,26 +74,26 @@
      "why": "It is indoors. Bring gloves and warm clothes, or rent a jacket and pants there."
     },
     {
+     "label": "No car",
+     "ids": [
+      "big-snow"
+     ],
+     "why": "NJ Transit bus 355 from Port Authority, under 30 minutes: hourly on weekends and holidays, only 10 a.m. and 12:30 p.m. on weekdays (read Nov 10; check times)."
+    },
+    {
      "label": "Kids 48 inches and up, short drive",
      "ids": [
       "campgaw"
      ],
-     "why": "About 24 miles from Midtown in a straight line; $39 a weekend session once it opens."
+     "why": "24 straight-line miles from Midtown; $39 a weekend session."
     },
     {
-     "label": "Lowest weekend price",
+     "label": "Lowest weekend price we could read",
      "ids": [
       "holiday-mountain"
      ],
-     "why": "$120 for four single tubes, once it opens. Of the parks open now, Mount Peter is $196 and Shawnee $216.",
+     "why": "$120 for four single tubes, Friday to Sunday. Mount Peter is $196 and Shawnee $216.",
      "price_pick": true
-    },
-    {
-     "label": "Most lanes",
-     "ids": [
-      "blue-mountain"
-     ],
-     "why": "Up to 56, it says."
     }
    ],
    "conditions_links": {
@@ -104,10 +113,9 @@
      "getting_there": "Drive; its FAQ says about an hour from the George Washington Bridge. Arrive 30 minutes before your session.",
      "kids": [
       "42 inches to ride alone; 36 to 48 inches can share a double tube with an adult",
-      "Under 36 inches: the Little Tikes hill, reached by carpet lift; a supervising adult needs a Little Tikes ticket",
-      "Under 8 needs an adult with them",
-      "90 minutes, about 5 to 10 runs when full, its FAQ says; online tickets only",
-      "No refunds; you can move to another open session with 7 days' notice"
+      "Under 36 inches: the Little Tikes hill, by carpet lift; a supervising adult needs a ticket too",
+      "90 minutes, tickets online only; under 8 needs an adult with them",
+      "No refunds. Moving a session takes 7 days' notice"
      ],
      "price_rows": [
       [
@@ -128,7 +136,7 @@
       ]
      ],
      "price_note": "2026–27 rates; every ticket includes the snow play area and the Little Tikes hill.",
-     "table_price": "$49 weekend, $40 weekday, per person",
+     "table_price": "$49 a person, weekend",
      "sources": [
       {
        "label": "Mount Peter tubing",
@@ -144,6 +152,12 @@
        "label": "Session calendar",
        "url": "https://shop.mtpeter.com/tubing",
        "read": "2026-12-21"
+      },
+      {
+       "label": "Snow report, dated Dec 14",
+       "url": "https://mtpeter.com/snow-report/",
+       "read": "2026-12-21",
+       "status": true
       }
      ],
      "card_figure": {
@@ -153,39 +167,46 @@
      "status": {
       "open": true,
       "read": "2026-12-21",
-      "note": "Its shop lists no sessions Dec 22 to 25, then five a day from Dec 26 to Jan 3",
+      "note": "Its Dec 14 report said tubing was open on weekends. Its shop lists no sessions Dec 22 to 25, then five a day from Dec 26 to Jan 3",
       "alert": {
        "until": "2026-12-25",
        "text": "next sessions Dec 26"
-      }
+      },
+      "word": "Tubing has started"
      },
      "dated": [
       {
        "until": "2027-01-03",
-       "text": "Dec 26 to Jan 3 sessions start at 9:30 and 11 a.m., 12:45, 2:30 and 4 p.m."
+       "text": "Dec 26 to Jan 3 sessions start at 9:30 and 11 a.m., 12:45, 2:30 and 4 p.m., all at the weekend price"
       },
       {
        "until": "2026-12-28",
-       "text": "One session had already sold out on Dec 21: Dec 28 at 12:45 p.m."
+       "text": "One session had already sold out on Dec 21: Dec 28 at 12:45 p.m."
       }
      ],
      "book": {
       "label": "Pick a session",
       "url": "https://shop.mtpeter.com/tubing"
      },
-     "table_detail": "$196 for 4 on a weekend or holiday."
+     "table_detail": "$196 for 4. Weekdays $40 a person.",
+     "holiday": {
+      "until": "2027-01-03",
+      "table_price": "$49 a person, Dec 26 to Jan 3",
+      "table_detail": "$196 for 4. Other weekdays $40 a person.",
+      "card_figure": "$196",
+      "card_small": "for 4, any session Dec 26 to Jan 3, estimate"
+     }
     },
     {
      "id": "big-snow",
      "name": "Big SNOW American Dream",
      "where": "East Rutherford, NJ · indoor · under 30 min by bus",
-     "getting_there": "NJ Transit bus 355 from Port Authority Gate 305, under 30 minutes in normal traffic. Weekends and holidays hourly 8 a.m.–9 p.m.; weekdays 10 a.m. and 12:30 p.m. only.",
+     "getting_there": "NJ Transit bus 355 from Port Authority Gate 305, under 30 minutes in normal traffic. Weekends and holidays hourly 8 a.m.–9 p.m.; weekdays 10 a.m. and 12:30 p.m. only. Bring photo ID and closed shoes or boots.",
      "kids": [
       "42 inches to ride alone; from 36 inches with an adult; age 3 and up",
       "90 minutes of tubing and a snow play area it recommends for ages 3 to 10",
-      "Everyone who goes in needs a ticket; photo ID at check-in",
-      "Jacket and pants rent for extra; bring closed shoes or boots",
-      "Last check-in is 2 hours 15 minutes before closing; no refunds"
+      "Everyone who goes in needs a ticket; no refunds",
+      "Last check-in is 2 hours 15 minutes before closing"
      ],
      "price_rows": [
       [
@@ -201,8 +222,8 @@
        "$12"
       ]
      ],
-     "price_note": "These are its non-holiday weekday prices. It says weekends and holidays, Dec 24 to Jan 1 included, cost a different price, which the page doesn't show. No season is named.",
-     "table_price": "$29.99 + tax, weekday, per person",
+     "price_note": "The prices above are for non-holiday weekdays, $119.96 + tax for four. Weekends and holidays, Dec 24 to Jan 1 included, cost a different price its page doesn't show. No season is named, and its list of holiday dates looks like an earlier season's.",
+     "table_price": "$29.99 + tax a person, weekday",
      "table_detail": "$119.96 + tax for 4. Weekend and holiday price not on its page.",
      "sources": [
       {
@@ -233,30 +254,40 @@
      },
      "dated": [
       {
+       "until": "2026-12-24",
+       "text": "Dec 24: 10 a.m. to 6 p.m."
+      },
+      {
        "until": "2026-12-25",
-       "text": "Dec 24: 10 a.m. to 6 p.m. Dec 25: 10 a.m. to 8 p.m. Its hours page shows no year"
+       "text": "Dec 25: 10 a.m. to 8 p.m. Its hours page shows no year"
       },
       {
        "until": "2026-12-31",
-       "text": "Dec 26–30: 9 a.m. to 9 p.m.; Dec 31: 10 a.m. to 6 p.m."
+       "text": "Dec 26–30: 9 a.m. to 9 p.m.; Dec 31: 10 a.m. to 6 p.m. No Jan 1 or 2 hours listed"
       }
      ],
      "book": {
       "label": "Tickets for your date",
       "url": "https://www.bigsnowamericandream.com/snowplay/"
+     },
+     "holiday": {
+      "until": "2027-01-01",
+      "table_price": "Not listed for Dec 24 to Jan 1",
+      "table_detail": "Other weekdays $29.99 + tax a person.",
+      "card_text": "Holiday price not listed",
+      "card_small": "for Dec 24 to Jan 1; it differs from the weekday prices below"
      }
     },
     {
      "id": "shawnee",
      "name": "Shawnee Mountain",
-     "where": "East Stroudsburg, PA · about 61 miles from Midtown in a straight line",
+     "where": "East Stroudsburg, PA · 61 straight-line miles from Midtown",
      "getting_there": "Drive: I-80 to Exit 309. Arrive 30 minutes early and show your confirmation email at the ticket window.",
      "kids": [
       "Age 4 and up; 46 inches and under ride in a tube tied to an adult's, taller kids ride alone",
-      "One child per adult, no laps; the tied tubes are limited, first come, first served",
+      "One child per adult, no laps; tied tubes are limited",
       "Under 4: Mini Monster Mountain snow play, weekends and holidays, with a grown-up",
-      "90 minutes; tickets online only, and sessions can sell out",
-      "No refunds, even for weather or illness; move your date 24 hours ahead for a fee"
+      "90 minutes, tickets online only. No refunds, even for weather"
      ],
      "price_rows": [
       [
@@ -272,8 +303,8 @@
        "$10"
       ]
      ],
-     "price_note": "The page doesn't say which weekdays in Christmas week count as holidays; at the lower price four people pay $160. Moving a date costs $5 a ticket.",
-     "table_price": "$54 weekend, $40 weekday, per person",
+     "price_note": "The page doesn't say which weekdays in Christmas week count as holidays; at the lower price four people pay $160. Moving a date costs $5 a ticket, at least 24 hours ahead.",
+     "table_price": "$54 a person, weekend",
      "sources": [
       {
        "label": "Shawnee snow tubing",
@@ -303,27 +334,28 @@
       "alert": {
        "until": "2026-12-23",
        "text": "next listed day Dec 24"
-      }
+      },
+      "word": "Tubing has started"
      },
      "dated": [
       {
        "until": "2026-12-24",
-       "text": "Dec 24: 9:30 and 11 a.m., 12:30 and 2 p.m. Its report forecast rain and 66°F"
+       "text": "Dec 24: 9:30 and 11 a.m., 12:30 and 2 p.m. Its report forecast rain and 66°F"
       },
       {
        "until": "2026-12-25",
-       "text": "Dec 25: 11 a.m., 12:30 and 2 p.m."
+       "text": "Dec 25: 11 a.m., 12:30 and 2 p.m."
       },
       {
        "until": "2027-01-01",
-       "text": "Dec 26 to Jan 1: six sessions a day, 9:30 a.m. to 5:30 p.m."
+       "text": "Dec 26 to Jan 1: starts at 9:30 and 11 a.m., 12:30 and 2 p.m.; 3:30 and 5:30 p.m. only if night skiing is open"
       }
      ],
      "book": {
       "label": "Tubing tickets",
       "url": "https://shawneemt.com/snow-tubing/"
      },
-     "table_detail": "$216 for 4 on a weekend or holiday."
+     "table_detail": "$216 for 4 on a weekend or holiday. Weekdays $40 a person."
     },
     {
      "id": "holiday-mountain",
@@ -345,8 +377,8 @@
        "$40"
       ]
      ],
-     "price_note": "Prices listed for Friday to Sunday; no season is named beside them. If one child is 36 to 42 inches and shares your tube, four people pay $100.",
-     "table_price": "$30 a person, $40 for a double tube",
+     "price_note": "No season is named beside these prices. If one child is 36 to 42 inches and shares your tube, four people pay $100.",
+     "table_price": "$30 a person",
      "sources": [
       {
        "label": "Holiday Mountain snowtubing",
@@ -385,7 +417,7 @@
     {
      "id": "campgaw",
      "name": "Campgaw Mountain",
-     "where": "Mahwah, NJ · about 24 miles from Midtown in a straight line",
+     "where": "Mahwah, NJ · 24 straight-line miles from Midtown",
      "getting_there": "Drive; its tubing page gives no transit option.",
      "kids": [
       "48 inches or taller (hat off) to ride; no refund if a child is too short",
@@ -411,7 +443,7 @@
       ]
      ],
      "price_note": "The page names no season. A change less than 48 hours ahead may cost $10 a ticket, and a session can be moved only once; no-shows aren't refunded.",
-     "table_price": "$39 weekend, $33 Mon–Thu, per person",
+     "table_price": "$39 a person, weekend",
      "sources": [
       {
        "label": "Campgaw tubing",
@@ -434,12 +466,12 @@
       "read": "2026-12-21",
       "note": "Its page gives no opening date"
      },
-     "table_detail": "$156 for 4 on a weekend, if all are 48 inches."
+     "table_detail": "$156 for 4, if all are 48 inches. Mon–Thu $33 a person."
     },
     {
      "id": "mountain-creek",
      "name": "Mountain Creek",
-     "where": "Vernon, NJ · about 40 miles from Midtown in a straight line",
+     "where": "Vernon, NJ · 40 straight-line miles from Midtown",
      "getting_there": "Drive; park in North General Parking or the Sandhill Lot; the tubing entrance is in the General Parking Lot near Cobblestone Village.",
      "kids": [
       "42 inches to ride alone; 36 to 42 inches in a double tube or linked to a responsible adult",
@@ -474,7 +506,7 @@
     {
      "id": "camelback",
      "name": "Camelback Resort",
-     "where": "Tannersville, PA · about 75 miles from Midtown in a straight line",
+     "where": "Tannersville, PA · 75 straight-line miles from Midtown",
      "getting_there": "Drive to the Poconos; arrive at least 30 minutes early. General parking is free. Walk through the tunnel to the kiosks to pick up tickets.",
      "kids": [
       "44 inches to ride alone; 33 to 43 inches in a double tube or chain with an adult 18 or older; under 33 inches can't ride",
@@ -510,12 +542,12 @@
     {
      "id": "blue-mountain",
      "name": "Blue Mountain Resort",
-     "where": "Palmerton, PA · about 80 miles from Midtown in a straight line",
+     "where": "Palmerton, PA · 80 straight-line miles from Midtown",
      "getting_there": "Drive; tubing is based at the Adventure Center in the resort's Valley area.",
      "kids": [
       "36 inches or taller to ride; no age or weight limits; single or double tubes",
       "Everyone, kids included, needs their own named ticket; a parent signs the waiver for under-18s",
-      "2-hour sessions; after 5 p.m. it adds lights and music"
+      "2-hour sessions; after 5 p.m. it adds lights and music"
      ],
      "price_rows": [],
      "price_note": "2026–27 tickets are on sale, priced by date and time on its booking page; the page lists no dollar amounts.",
@@ -555,21 +587,26 @@
       "projected": "2026-12-23",
       "projected_by": "The Pocono tourism board"
      },
-     "short_name": "Blue Mountain"
+     "short_name": "Blue Mountain",
+     "book": {
+      "label": "Tickets by date",
+      "url": "https://skibluemt.com/snow-tubing-tickets"
+     }
     }
    ],
    "open_first": true,
-   "table_note": "Open parks first.",
    "trust": "prices, rules and sessions come from each park's own page, read on the date shown; one expected opening date comes from the Pocono tourism board. We haven't tubed at these parks; snow, crowds and safety aren't covered.",
    "picks_note": "Our picks from the parks' published rules, not from a visit. Outdoor days depend on snow and most tickets can't be refunded, so check the park's page the day before.",
    "answer_now": {
     "until": "2027-01-03",
-    "label": "Any day Dec 26 to Jan 3 for 4: Mount Peter",
+    "label": "Mount Peter, family of 4, Dec 26 to Jan 3",
     "figure": "$196",
-    "basis": "$49 each for 90 minutes, five daily sessions. Every rider needs a ticket. Estimate, read Dec 21.",
+    "basis": "Warwick, NY, about an hour away. $49 each, 90 minutes. Needs snow; no refunds. Estimate, read Dec 21.",
     "hill": "mount-peter"
    },
-   "open_label": "Already running this winter"
+   "open_label": "Already running this winter",
+   "order_note": "Parks already running come first.",
+   "status_brief": true
   }
  }
 }

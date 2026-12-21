@@ -19,3 +19,13 @@ QUEUE G16, trend flag t-c7c512da25 (Mommy Poppins, "Best Snow Tubing Hills near 
 | Pocono tourism board | poconomountains.com tubing post, Dec 10, modified Dec 18 | Blue Mountain "set to start" Dec 23; Shawnee Dec 24; Camelback Dec 20 (did not happen: closed that day) | Dates can move |
 
 Not read: snow.skibluemt.com (robots.txt unreachable), 2822news.com (client error). No retries. Lines kept from Nov 24 carry that date on their source: Mountain Creek parking, Blue Mountain ticket rules. NJ Transit 355 is the Nov 10 read. Dropped because not seen this time: Campgaw's tube-carrying rule, Camelback's RFID cards. Straight-line miles: Shawnee 61, from Midtown.
+
+More facts read on the same pages the same day, after review:
+- Mount Peter: carpet lift to the Little Tikes hill; tubing tickets cover both hills and the snow play area; online booking required; arrive 30 minutes early. Its snow report (read earlier today, dated Dec 14; nyc-ski-open-status-2026-12-21.md): "Tubing is now open on weekends".
+- Big SNOW: snow play recommended for ages 3-10; photo ID on arrival; closed footwear; last check-in 2 h 15 min before closing.
+- Shawnee: one child per adult, no laps, tied tubes limited; Mini Monster Mountain ages 8 and under, weekends and holidays; online only; arrive 30 minutes early. Session starts 9:30, 11, 12:30, 2, 3:30, 5:30; the last two only when night skiing is open.
+- Holiday Mountain: book in advance; adults expect to provide a driver's license copy; "just off Route 17 in the Southern Catskills".
+- Campgaw: 300 lbs maximum; no refund under 48 in; parent signs for minors; tickets 14 days ahead; $10 fee inside 48 hours; one reschedule; no-shows not refunded.
+- Mountain Creek: 42 in alone, 36-42 in tandem or linked with a responsible adult; tickets online only, one each; the 2026/27 table shows no prices.
+- Camelback: under 14 with a participating adult; two hours from the top of each hour; ticket and waiver; general parking free; tunnel to the kiosks; arrive 30 minutes early.
+- Blue Mountain (Nov 24 read of skibluemt.com/snow-tubing-tickets, not repeated): 2-hour sessions, named tickets, waivers, Adventure Center in the Valley area, lights and music after 5 p.m.
