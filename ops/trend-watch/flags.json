@@ -2,40 +2,6 @@
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
   "flags": [
     {
-      "id": "t-c7c512da25",
-      "city": "New York City",
-      "title": "Best Snow Tubing Hills near NYC for Families",
-      "links": [
-        {
-          "outlet": "Mommy Poppins",
-          "url": "https://mommypoppins.com/kids/snow-tubing-for-kids-near-nyc-best-tubing-spots-less-than-two-hours-from-new-york-city",
-          "published": "2026-12-21T00:00Z"
-        }
-      ],
-      "first_seen": "2026-12-21T16:04Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "family:families",
-          "topic:snow"
-        ],
-        "novelty": [
-          "new",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": []
-      },
-      "matched_terms": [
-        "families",
-        "kids",
-        "snow",
-        "new"
-      ],
-      "score": 8,
-      "priority": "normal"
-    },
-    {
       "id": "t-ce48c441de",
       "city": "San Antonio",
       "title": "Goodbye 2026: Plan, celebrate New Year's Eve in San Antonio with these parties, dinners",
