@@ -4,7 +4,7 @@ G16 first (owner 11-24: holidays first), then R1, then G items; Q items only for
 
 ## G16 Holiday + Black Friday durable pages + trend fast lane (owner D32, 11-03: go all in)
 open · L · owner: D32 Approved · gate: none; before G15/D23
-No year in slugs; refreshed in place. 2) trend fast lane (docs/plan/trend-fast-lane.md): high flags pre-empt all but live defects; 3) theme-park holiday events (dates, family-of-4 cost, best nights for small kids); 4) city holiday pages NYC, Chicago, SD, Orlando, SA, DC; 5) one page per recurring offer (Fun Cards, Great Wolf, LEGOLAND passes). 6) Holiday calendar: docs/plan/holiday-calendar-2026.md; if nothing higher is due, take the earliest open row past its watch-from and mark it there. All 3 reviews per release. Normal flags: one per run. Re-reads: ops/HOLDS.md. Step 3 left: Dec 26-30 day prices outside Disney, a second photo, Disney World's ticket page link. Home page: small city photos, hotel price links. (d) `christmas_open` live in NYC, Orlando, Chicago, DC, SA (c5a3d534); others checked; all leave after Dec 25. P3: phone box still 1,086 to 1,164 px on Chicago, Boston, Orlando, Las Vegas; no photo on the first phone screen; a "checked" date in the box; NYC table says kids 3 to 11, box 4 and 8.
+No year in slugs; refreshed in place. 2) trend fast lane (docs/plan/trend-fast-lane.md): high flags pre-empt all but live defects; 3) theme-park holiday events (dates, family-of-4 cost, best nights for small kids); 5) one page per recurring offer (Fun Cards, Great Wolf, LEGOLAND passes). 6) Holiday calendar: docs/plan/holiday-calendar-2026.md; if nothing higher is due, take the earliest open row past its watch-from and mark it there. All 3 reviews per release. Normal flags: one per run. Re-reads: ops/HOLDS.md. Step 3 left: Dec 26-30 day prices outside Disney, a second photo. Home page: small city photos, hotel price links. (d) `christmas_open` live in NYC, Orlando, Chicago, DC, SA (c5a3d534); others checked; all leave after Dec 25. NEXT (before Dec 24): `forecast` line for Orlando (Thu storms) and Chicago (Wed rain, Thu 29°F); then holiday transit for SA (VIA official Dec 17) and Chicago (free CTA Dec 31; facts in docs/research/christmas-eve-storm-transit-2026-12-20.md). P3: phone box 1,086 to 1,243 px; no photo on the first phone screen; NYC table says kids 3 to 11, box 4 and 8; two-day rain totals; La Salette (Boston) and dinosaur skull (DC) rain notes; NYC rain card split by day, cab fare extra.
 
 ## R2 School breaks (D56; owner session; operator skips)
 Spring-break deals page + CPS breaks: parked until January.
@@ -69,7 +69,7 @@ No reels (D46). Beaches page only. Blocked (no unchanged retry): margaritavillea
 ## NOT NOW (do not select; the site itself is not frozen)
 - G12 flight costs: waits for the SERPAPI_API_KEY (T3).
 - Newsletter (owner 11-03: too early), analytics (revisit when G16 pages launch), press pitches (after G16 pages), Pinterest (later), YouTube, TikTok.
-- Q09c lodging readability P3s (paused 11-03 for G16; P3 list in git history before 2026-10-31 13:00Z).
+- Q09c lodging readability P3s (paused 11-03; list in git history).
 - Offline CLIs, source-governance pilot, evidence-batch tooling.
 - New micro-calculators that only multiply numbers the parent types in.
 - Community drafts, outreach, analytics, monetization (external actions; need owner approval anyway).

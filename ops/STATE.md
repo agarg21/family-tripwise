@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-20 transactions=21
-run: {id: 2026-12-21T02:04Z, started_at: 2026-12-21T02:04Z}
-last_public_release: 71995bac 12-20 Jan 4 deploy fix (home study link from Jan 4, Chicago teens price note); before: 1981519f Orlando Dec 30
+today: 2026-12-20 transactions=22
+run: none
+last_public_release: 9fe121b7 12-20 rain forecast + rain plans on NYC, Boston, DC Christmas pages, NYC transit; before: 71995bac Jan 4 deploy fix
 active: none
 
 ## Holds (what, unblock)
@@ -33,6 +33,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 145 in 12-20 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-21 02Z run (Dec 20 ET) G16 (live 9fe121b7): Christmas Eve rain (NWS 90 to 100%) on the NYC, Boston and DC Christmas pages: dated answer-box line linked to the rain plan (`forecast` field, leaves after Dec 22 unless refreshed); NYC rain route, transit for Dec 24, 25, 31, Jan 1 (news report of MTA notice). Integrity PASS_WITH_P3, persona 3.83, design 4.05. NEXT: Dec 21 after 06:00 ET: G05 sweep; refresh `forecast` (HOLDS Dec 22), add Orlando + Chicago; then SA and Chicago holiday transit.
 - 12-21 01Z run (Dec 20 ET) G16 rollover (live 71995bac): the Jan 4 deploy would have failed; now rehearsed clean. From Jan 4 the home page links the holiday hotel study; Chicago teens price note is under 30 words. Trend flag 'Caroling on 5th' dropped (no organizer page found). Integrity PASS_WITH_P3, persona teens 4.08, home 4.0, design 4.14, 4.0. NEXT: Dec 21 after 06:00 ET: G05 sweep; HOLDS due Dec 21-22 (NYC Harry Potter prices hide Dec 23).
 - 12-21 00Z run (Dec 20 ET) G16 P2 (live 1981519f): Orlando Christmas Dec 26-30 plan: Wed Dec 30 adds an optional 10 a.m. Orlando Science Center (≈ $102 for 4 online, osc.org read Dec 20; open that Wednesday for the school break), lede says so. Integrity PASS_WITH_P3, persona 3.92 (c2), design 4.1. 
-- 12-20 23Z run (Dec 20 ET) G13 rank 17 (live 511d6870): Chicago Christmas page: Light of Christmas drive-thru now ≈ $30 to $40 for 4 (organizer home page Dec 20: 1 ticket per car; prices Dec 14) and listed open Dec 24 and 25 (usual 5 to 9 p.m.). Integrity PASS_WITH_P3, persona 4.33, design 4.0. Windham's Dec 26 line rolls over by itself (rehearsed clean).
