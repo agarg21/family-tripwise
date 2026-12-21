@@ -4985,8 +4985,8 @@
           "start_on": "2026-11-14",
           "end_on": "2027-01-03",
           "table_when": "Nov 14 to Jan 3",
-          "cost_label": "3-day ticket from ≈ $1,188 for 4",
-          "cost_note": "The holiday shows come with a park ticket. The parade and the Grinch show are in different parks, so seeing both takes tickets to both. We could not read a one-day price for those two parks.",
+          "cost_label": "3-day ticket ≈ $1,808 to $1,912 for 4, per a price tracker",
+          "cost_note": "The holiday shows come with a park ticket. The parade and the Grinch show are in different parks, so seeing both takes tickets to both.",
           "kids": [
             "Holiday Parade featuring Macy's at Universal Studios Florida; no reservation, come 25 to 30 minutes early",
             "Grinchmas show in Seuss Landing at Islands of Adventure",
@@ -4994,7 +4994,7 @@
             "New this year: holiday decor at Epic Universe (Super Nintendo World, Isle of Berk, Celestial Park)"
           ],
           "extra_label": "Costs extra",
-          "extra": "Grinch character breakfast (reserve; select days) and the Holiday Tour with Santa (about 2.5 hours), both with no price posted.",
+          "extra": "Grinch character breakfast, ≈ $208 for 4 plus tax ($64.99 adults, $38.99 kids, read Dec 19; reserve, select days). Holiday Tour with Santa (about 2.5 hours): check its price live.",
           "watch": "Parade start times are only in the Universal Orlando app. Universal's FAQ does not say if Epic Universe's holiday extras are included. It says nothing about ages or strollers.",
           "observed_on": "2026-12-15",
           "sources": [
@@ -5009,10 +5009,28 @@
             {
               "label": "Park tickets (read Dec 14)",
               "url": "https://www.universalorlando.com/web/en/us/tickets-packages/park-tickets"
+            },
+            {
+              "label": "Thrill Data, Universal prices by date (independent, read Dec 20)",
+              "url": "https://www.thrill-data.com/epic-universe-tickets/"
+            },
+            {
+              "label": "Favorite Grampy Travels, one-day prices (independent, read Dec 20)",
+              "url": "https://favoritegrampytravels.com/universal-orlando-ticket-prices/"
+            },
+            {
+              "label": "Universal holiday tickets, breakfast price (read Dec 19)",
+              "url": "https://www.universalorlando.com/web/en/us/holidays/tickets"
             }
           ],
-          "cost_priced": "Universal's 3-day ticket starts at $297 each before tax, so from about $1,188 for 4, or about $396 a day (estimate). It covers one day each at Epic Universe, Universal Studios Florida and Islands of Adventure; prices vary by day.",
-          "price_observed_on": "2026-12-14",
+          "cost_priced": [
+            "A 3-day ticket, one day at each park, was $452 to $478 each before tax for trips starting Dec 21 to Jan 3, per the tracker Thrill Data. That is ≈ $1,808 to $1,912 for 4, or up to ≈ $637 a day (estimate). Universal's page says from $297, its price on quiet dates.",
+            {
+              "text": "One day only, Dec 21 to 31, per independent trackers: ≈ $680 to $720 at Universal Studios Florida or Islands of Adventure, up to ≈ $920 at Epic Universe.",
+              "until": "2026-12-31"
+            }
+          ],
+          "price_observed_on": "2026-12-20",
           "rank": 4
         },
         {

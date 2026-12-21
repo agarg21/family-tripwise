@@ -33,6 +33,10 @@ export const priceIsFresh = (park, today = easternDate()) => ageDays(priceObserv
 const live = (value, today) => [value ?? []].flat().filter((w) => typeof w === "string" || (today <= w.until && !(w.from && today < w.from))).map((w) => (typeof w === "string" ? w : w.text));
 const say = (value, today) => live(value, today).join(" ");
 
+// peak: a dated overlay for busy weeks (Universal's Christmas prices, from independent sites): it replaces the park's
+// lowest-date price until its last day, then the park's own "from" price returns.
+export const withPeak = (data, today = easternDate()) => ({ ...data, parks: data.parks.map((p) => (p.peak && today >= (p.peak.from ?? "") && today <= p.peak.until ? { ...p, ...p.peak, peak: undefined } : p)) });
+
 export function validateHolidayParks(data, today = easternDate()) {
   const errors = [];
   for (const p of data.parks) {
@@ -52,6 +56,8 @@ export function validateHolidayParks(data, today = easternDate()) {
       else if ((x.status === "open") !== Boolean(x.hours)) errors.push(`${p.id}: xmas.${day} needs hours only when open`);
     }
     if (p.reported_price && !(p.price_until && p.price_over)) errors.push(`${p.id}: a reported price needs price_until and price_over`);
+    if (p.peak && !(p.peak.price_until === p.peak.until && p.peak.price_over && /^https:/.test(p.peak.price_source_url ?? "") && ISO.test(p.peak.price_observed_on ?? ""))) errors.push(`${p.id}: peak needs until = price_until, price_over and a dated price source`);
+    if (p.busy && !(p.busy.text && ISO.test(p.busy.until ?? "") && p.more_sources?.length)) errors.push(`${p.id}: busy needs text, until and more_sources`);
     if (p.week && !(p.week.text && p.week.cell && ISO.test(p.week.until ?? ""))) errors.push(`${p.id}: week needs text, cell and until`);
     for (const x of p.more_sources ?? []) if (!x.label || !/^https:\/\//.test(x.url ?? "") || !ISO.test(x.read ?? "")) errors.push(`${p.id}: more_sources needs label, url and read`);
     // Hours or a closure the park itself does not state (confirm) always name where they come from.
@@ -87,7 +93,8 @@ function card(p, today, days) {
             <h3>${e(p.name)}</h3>
             <p class="holiday-place">${e(p.event)} · ${e(p.place)}</p>
             ${priceIsFresh(p, today) ? `<p class="holiday-figure">${p.any_day || (p.reported_price && !p.top) ? "" : "from "}≈ $${familyCost(p)}<small>tickets for 4, one day, ${p.reported_price ? "" : p.price_until ? (p.sale_ends ? `sale price to ${short(p.sale_ends)}, ` : "sale price, ") : ""}estimate, ${e(p.figure_label || "lowest price we saw")}, read ${short(priceObservedOn(p))}</small></p>` : `<p class="holiday-figure">Check live<small>${p.price_over && p.price_until && today > p.price_until ? e(p.price_over) : p.price_until && today > p.price_until ? (p.sale_ends ? `the sale price we read on ${short(priceObservedOn(p))} showed only to ${short(p.price_until)}; it may have ended` : `we read a sale price on ${short(priceObservedOn(p))} but saw no end date, so check it again`) : `our last price read, ${short(priceObservedOn(p))}, is too old to show`}</small></p>`}
-            <p class="holiday-ticket"><a class="button secondary" href="${e(p.ticket_url)}" aria-label="${e(p.ticket_label ?? "See tickets and prices")}: ${e(p.name)}">${e(p.ticket_label ?? "See tickets and prices")}</a></p>
+${p.busy && today <= p.busy.until && priceIsFresh(p, today) ? `            <p><strong>Busy dates cost more:</strong> ${e(p.busy.text)}.</p>
+` : ""}            <p class="holiday-ticket"><a class="button secondary" href="${e(p.ticket_url)}" aria-label="${e(p.ticket_label ?? "See tickets and prices")}: ${e(p.name)}">${e(p.ticket_label ?? "See tickets and prices")}</a></p>
             <p class="holiday-dates"><strong>When:</strong> ${e(say(p.dates, today))}</p>
 ${days.length ? `            <p><strong>Christmas:</strong> ${xmasLine(p, days)}</p>
 ` : ""}${weekLive(p, today) ? `            <p><strong>Dec 26 to 30:</strong> ${e(say(p.week.text, today).replace(/\.$/, ""))}.</p>
@@ -105,9 +112,10 @@ ${days.length && p.xmas.note ? `            <p><strong>About the Christmas hours
 export function holidayParksPage(data = holidayParksData(), today = easternDate(), checks = readDealChecks()) {
   const errors = validateHolidayParks(data, today);
   if (errors.length) throw new Error(`holiday-parks.json: ${errors.join("; ")}`);
-  const parks = openParks(data, today);
+  const parks = openParks(withPeak(data, today), today);
   const priced = parks.filter((p) => priceIsFresh(p, today) && !p.reported_price); // prices read on the park's own page
   const reported = parks.filter((p) => priceIsFresh(p, today) && p.reported_price); // Disney: independent sites, kept out of the range
+  const reportedName = reported.length === 1 ? reported[0].name : [...new Set(reported.map((p) => (p.id === "universal-orlando" ? "Universal" : "Disney")))].sort().join(" and ");
   const pricedCount = priced.length + reported.length;
   const reportedCosts = reported.flatMap((p) => [familyCost(p), p.top ? costOf(p.top.adult, p.top.child) : familyCost(p)]);
   const week = parks.some((p) => weekLive(p, today)); // after Dec 25 the table shows Dec 26 to 30 hours, then the season
@@ -169,7 +177,7 @@ export function holidayParksPage(data = holidayParksData(), today = easternDate(
         </div>
       </section>
 ${parks.length ? `${range || earliest || dayOpen.length ? `      <section id="holiday-answer" class="container answer-box" aria-label="The short answer">
-        ${range ? `<p class="holiday-answer-figure"><span>${reported.length ? "One day for 2 adults + 2 kids, not Disney" : "One day, tickets for 2 adults + 2 kids"}</span><strong>≈ $${familyCost(cheapest)}${familyCost(top) > familyCost(cheapest) ? ` to $${familyCost(top)}` : ""}</strong><small>${reported.length ? `<b>${e(reported.length === 1 ? reported[0].name : "Disney")}: ≈ $${[...new Set([Math.min(...reportedCosts), Math.max(...reportedCosts)])].join(" to $")}</b> for one park in Christmas week, per independent sites. Others: lowest-price estimate` : "estimate, by park"}, before tax, fees and most parking${today <= "2026-12-31" ? "; Christmas week can cost more" : ""}</small></p>` : ""}
+        ${range ? `<p class="holiday-answer-figure"><span>${reported.length ? `One day for 2 adults + 2 kids, not ${reportedName.replace(" and ", " or ")}` : "One day, tickets for 2 adults + 2 kids"}</span><strong>≈ $${familyCost(cheapest)}${familyCost(top) > familyCost(cheapest) ? ` to $${familyCost(top)}` : ""}</strong><small>${reported.length ? `<b>${e(reportedName)}: ≈ $${[...new Set([Math.min(...reportedCosts), Math.max(...reportedCosts)])].join(" to $")}</b> for one park in Christmas week, per independent sites. Others: lowest-price estimate` : "estimate, by park"}, before tax, fees and most parking${today <= "2026-12-31" ? "; Christmas week can cost more" : ""}</small></p>` : ""}
         <ul>
           ${dayOpen.length ? `<li><strong>Open Christmas Day:</strong> ${names(dayOpen)}.</li>` : ""}
           ${dayLikely.length ? `<li><strong>Likely open, confirm:</strong> ${names(dayLikely)}.</li>` : ""}
@@ -182,7 +190,7 @@ ${parks.length ? `${range || earliest || dayOpen.length ? `      <section id="ho
       </section>
 ` : ""}      <section class="container page-section" aria-labelledby="holiday-table-title">
         <h2 id="holiday-table-title">Compare the ${parks.length} parks${pricedCount === parks.length ? ", lowest price first" : ""}</h2>
-        <p class="holiday-note">${priced.length ? `Estimate: the lowest published price we could confirm times 4 (any-day price where marked), not a quote. ${today <= "2026-12-31" ? `Christmas week can cost more${reported.length ? ", except for any-day tickets and the Disney rows" : ""}.` : "Other dates can cost more."}` : "We are re-checking prices. Check each park's live price for your date."}</p>
+        <p class="holiday-note">${priced.length ? `Estimate: the lowest published price we could confirm times 4 (any-day price where marked), not a quote. ${today <= "2026-12-31" ? `Christmas week can cost more${reported.length ? `, except for any-day tickets and the ${reportedName} rows` : ""}.` : "Other dates can cost more."}` : "We are re-checking prices. Check each park's live price for your date."}</p>
         <div class="holiday-table-wrap">
           <table class="holiday-table${days.length ? " holiday-table-days" : ""}">
             <caption>One day, ${e(data.party)}.</caption>
@@ -213,7 +221,7 @@ ${passes ? `      <section class="container page-section" aria-labelledby="holid
         <p>What's free and what it costs a family of 4: <a href="./san-diego-christmas-with-kids.html">Christmas in San Diego with kids</a> · <a href="./orlando-christmas-with-kids.html">Christmas in Orlando with kids</a> · <a href="./san-antonio-christmas-with-kids.html">Christmas in San Antonio with kids</a> · <a href="./washington-dc-christmas-with-kids.html">Christmas in Washington, DC with kids</a> · <a href="./new-york-city-christmas-with-kids.html">Christmas in New York City with kids</a> · <a href="./chicago-christmas-with-kids.html">Christmas in Chicago with kids</a> · <a href="./las-vegas-christmas-with-kids.html">Christmas in Las Vegas with kids</a>. Staying over? <a href="./holiday-hotel-prices-family-of-4.html">Holiday weekend hotel prices, 10 places</a>.</p>
       </section>
       <section class="container trust-panel" aria-label="How we check">
-        <p><strong>How we check:</strong> we read each park's own page on the date shown. ${reported.length || week ? "Disney prices and most Christmas-week hours come from independent sites, named on each card. " : ""}We have not visited these events. Family figures are the published per-person price times 4, or 2 adult and 2 child tickets where a child price is listed. Outside Disney, we found no lower child day-ticket price on the ticket pages we read, though one park shows its child price only at checkout (its card says so); free preschool cards are noted on the park's card where we read one.</p>
+        <p><strong>How we check:</strong> we read each park's own page on the date shown. ${reported.length || week ? `${reported.length ? `${reportedName} prices and most` : "Most"} Christmas-week hours come from independent sites, named on each card. ` : ""}We have not visited these events. Family figures are the published per-person price times 4, or 2 adult and 2 child tickets where a child price is listed. Outside Disney, we found no lower child day-ticket price on the parks' own ticket pages, though one park shows its child price only at checkout (its card says so); free preschool cards are noted on the park's card where we read one.</p>
       </section>
     </main>`;
   const tidy = (t) => t.replace(/(\d) (?=[ap]\.m\.)/g, "$1\u00a0").replace(/≈ \$/g, "≈\u00a0$");
