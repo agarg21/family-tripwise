@@ -3156,6 +3156,8 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
 .holiday-plan > .holiday-news-more { max-width: none; margin-top: var(--s-3); }
 .holiday-news-more summary { cursor: pointer; font-weight: 700; color: var(--c-teal-700); font-size: var(--t-sm); padding: var(--s-2) 0; }
 .holiday-news-more ul { margin-top: var(--s-2); }
+.holiday-day-fold { max-width: none; border-top: 1px solid var(--c-line); }
+.holiday-day-fold summary { min-height: 44px; }
 .holiday-table-city caption span { display: block; max-width: var(--w-read); }
 @media (max-width: 480px) {
   .holiday-table-city th:nth-child(2), .holiday-table-city td.holiday-when { display: none; }

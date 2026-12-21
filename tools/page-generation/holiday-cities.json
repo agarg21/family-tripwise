@@ -3766,6 +3766,7 @@
         ],
         "unread_label": "We couldn't confirm holiday hours, so check each calendar",
         "cost_groups": true,
+        "paid_fold": 7,
         "show_check": true,
         "hours_source": "From the organizers' pages unless noted",
         "day_lead": "Closed: Crayola, Kennedy Space Center, Leu Gardens (by day) and the Science Center."

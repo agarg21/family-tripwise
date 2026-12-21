@@ -2469,6 +2469,7 @@ test("New York's long holiday lists split free from paid, keep every outing and 
   for (const slug of Object.keys(data.cities)) {
     const copy = structuredClone(data);
     delete copy.cities[slug].christmas_days.cost_groups;
+    delete copy.cities[slug].christmas_days.paid_fold;
     for (const it of copy.cities[slug].christmas_days.items) { delete it.dec24_pick; delete it.dec25_pick; }
     assert.match(holidayCityPage(slug, data, "2026-12-19"), /holiday-day-rows/, slug);
     assert.doesNotMatch(holidayCityPage(slug, copy, "2026-12-19"), /holiday-day-rows|holiday-days-wide/, slug);
@@ -2726,7 +2727,7 @@ test("Day cards: columns follow the list lengths, every outing stays, and Not on
   let split = 0;
   for (const slug of Object.keys(data.cities)) for (const d of ["2026-12-19", "2026-12-24", "2026-12-25"]) {
     const page = holidayCityPage(slug, data, d);
-    const groups = [...page.matchAll(/<div class="holiday-day-groups([^"]*)">(?:<div><h4>(Free[^<]*)<\/h4>(.*?)<\/ul><\/div>)?(?:<div><h4>Tickets[^<]*<\/h4>(.*?)<\/ul><\/div>)?(\s*<p class="holiday-day-off">[^\n]*?<\/p>)?<\/div>/g)];
+    const groups = [...page.matchAll(/<div class="holiday-day-groups([^"]*)">(?:<div><h4>(Free[^<]*)<\/h4>(.*?)<\/ul><\/div>)?(?:<div><h4>Tickets[^<]*<\/h4>(.*?)<\/ul>(?:<details class="holiday-news-more holiday-day-fold">.*?<\/details>)?<\/div>)?(\s*<p class="holiday-day-off">[^\n]*?<\/p>)?<\/div>/g)];
     assert.equal(groups.length, (page.match(/class="holiday-day-groups/g) ?? []).length, `${slug} ${d}: a group did not parse`);
     if (data.cities[slug].christmas_days?.cost_groups) assert.ok(groups.length, `${slug} ${d}`);
     for (const [, layout, , freeHtml = "", paidHtml = ""] of groups) {
@@ -3068,4 +3069,25 @@ test("park hours for Dec 24 and 25 agree between the city Christmas pages and th
       if (xmas.confirm) assert.match(`${mine} ${all[slug].christmas_days.by_day_note ?? ""}`, /confirm/, `${park}: says to confirm`);
     }
   }
+});
+
+test("paid_fold: Orlando's long Christmas lists fold the dearer rows under one named line (design P2, 12-21)", async () => {
+  const { validateChristmasDays } = await import("./page-generation/holiday-city-page.mjs");
+  const data = holidayCitiesData();
+  const html = holidayCityPage("orlando", data, "2026-12-21");
+  const eve = html.split("Christmas Eve, Thu Dec 24")[1].split("Christmas Day, Fri Dec 25")[0];
+  const fold = eve.match(/<details class="holiday-news-more holiday-day-fold"><summary>(\d+) more, from ≈&nbsp;\$([\d,]+) for&nbsp;4: ([^<]*)<\/summary>([\s\S]*?)<\/details>/);
+  assert.ok(fold, "Christmas Eve fold");
+  const paidVisible = eve.split("Tickets for 4, lowest first")[1].split("<details")[0].match(/<li>/g).length;
+  assert.equal(paidVisible, 7);
+  assert.equal(Number(fold[1]), fold[4].match(/<li>/g).length);
+  // Nothing is lost: every folded row is named in the summary, and the pick never folds.
+  assert.equal(fold[3].split(", ").length, Number(fold[1]));
+  assert.doesNotMatch(fold[4], /Our pick/);
+  // Without paid_fold the list is whole; a bad value is caught.
+  const copy = structuredClone(data);
+  delete copy.cities.orlando.christmas_days.paid_fold;
+  assert.doesNotMatch(holidayCityPage("orlando", copy, "2026-12-21"), /holiday-day-fold/);
+  const city = data.cities.orlando;
+  for (const bad of [3, 7.5, "7"]) assert.match(validateChristmasDays({ ...city, christmas_days: { ...city.christmas_days, paid_fold: bad } }).join(), /paid_fold/);
 });

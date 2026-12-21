@@ -275,6 +275,7 @@ export function validateChristmasDays(city) {
   if (block.say_none_open !== undefined && typeof block.say_none_open !== "boolean") errors.push("christmas_days: say_none_open is true or false");
   if (block.say_none_open && (block.items ?? []).some((it) => it.dec25 === "open")) errors.push("christmas_days: say_none_open with an outing open Dec 25");
   if (block.cost_groups !== undefined && (block.cost_groups !== true || !block.by_day)) errors.push("christmas_days: cost_groups is true and needs by_day");
+  if (block.paid_fold !== undefined && (!Number.isInteger(block.paid_fold) || block.paid_fold < 4 || !block.cost_groups)) errors.push("christmas_days: paid_fold is a whole number of 4 or more and needs cost_groups");
   if (block.unknown_inline !== undefined && typeof block.unknown_inline !== "boolean") errors.push("christmas_days: unknown_inline is true or false");
   for (const id of Object.keys(block.unknown_short ?? {})) if (!city.events.some((ev) => ev.id === id)) errors.push(`christmas_days: unknown unknown_short ${id}`);
   for (const it of block.items ?? []) {
@@ -383,22 +384,29 @@ function christmasDaysSection(city, events, today, link, plan = "") {
       const note = sold ? "" : figure ? (/^\(.*\)\.?$/.test(rest) ? rest.replace(/^\((.*)\)\.?$/, "$1.") : rest ? `Price ${rest}` : "") : ev.free || freeDay || (isFree && ev.cost_label && /\bfree\b/i.test(when)) ? "" : cost.replace(/<\/?strong>/g, "") || (block.show_check ? "" : `${e(ev.cost_label ?? "Check the price live")}.`);
       const right = sold ? "Sold out" : figure ? figure.replace(/(?: |&nbsp;)for(?: |&nbsp;)4\.?$/, "") : ev.free || freeDay ? "Free" : block.show_check ? (isFree ? "Free entry" : "Check live") : "";
       const plainLength = (html) => html.replace(/<[^>]+>/g, "").replace(/&[a-z#0-9]+;/g, " ").length;
-      return { chars: plainLength(`${when} ${note}`), low: figure ? Number(figure.match(/\$([\d,]+)/)[1].replace(",", "")) : Infinity, paid: Boolean(figure) || !(isFree || ev.cost_label === "No ticket listed"),
+      return { name: it.short, pick: Boolean(pickLabel(it, iso)), chars: plainLength(`${when} ${note}`), low: figure ? Number(figure.match(/\$([\d,]+)/)[1].replace(",", "")) : Infinity, paid: Boolean(figure) || !(isFree || ev.cost_label === "No ticket listed"),
         html: `<li><span>${pickLabel(it, iso)}${shortLink(it)}</span> ${right ? `<strong class="holiday-day-cost">${right}</strong> ` : ""}<span class="holiday-day-when">${when}${note ? ` ${upperFirst(note)}` : ""}</span></li>` };
     };
     // Desktop columns (design P2, 12-19): a clearly longer paid list splits in two beside the free one (holiday-day-split), and the
     // "Not on" line (off) sits under whichever column is at least four lines shorter. On phones everything stacks with "Not on" last.
     const costGroups = (list, iso, text, off = "") => {
       const rows = list.map((it) => costRow(it, iso, text));
-      const group = (name, part) => (part.length ? `<div><h4>${name}</h4><ul class="holiday-day-rows">${part.map((x) => x.html).join("")}</ul></div>` : "");
+      const group = (name, part, tail = "") => (part.length ? `<div><h4>${name}</h4><ul class="holiday-day-rows">${part.map((x) => x.html).join("")}</ul>${tail}</div>` : "");
       const noTicket = list.some((it) => open.get(it.id).cost_label === "No ticket listed");
       const free = rows.filter((x) => !x.paid);
-      const paid = rows.filter((x) => x.paid).sort((a, b) => (a.low === b.low ? 0 : a.low - b.low));
+      const allPaid = rows.filter((x) => x.paid).sort((a, b) => (a.low === b.low ? 0 : a.low - b.low));
+      // paid_fold (design P2, Orlando 12-21): past that many paid rows the dearer ones fold under one line that names them, so a long
+      // day stays near two phone screens. The pick never folds, and a fold of one row is not worth a click.
+      const cut = block.paid_fold && allPaid.length > block.paid_fold + 1 ? block.paid_fold : Infinity;
+      const paid = allPaid.filter((x, i) => i < cut || x.pick);
+      const folded = allPaid.filter((x) => !paid.includes(x));
+      const priced = folded.filter((x) => x.low !== Infinity);
+      const foldLine = folded.length ? `<details class="holiday-news-more holiday-day-fold"><summary>${folded.length} more${priced.length ? `, from ≈&nbsp;$${priced[0].low.toLocaleString("en-US")} for&nbsp;4` : ""}: ${folded.map((x) => e(x.name)).join(", ")}</summary><ul class="holiday-day-rows">${folded.map((x) => x.html).join("")}</ul></details>` : "";
       // About how many lines each list takes in a half-width column: the name, then its hours and notes.
       const lines = (part) => part.reduce((n, x) => n + 1 + Math.ceil(x.chars / 58), 0);
       const gap = free.length && paid.length ? lines(paid) - lines(free) : 0;
       const layout = gap > 0 && paid.length >= 3 && lines(paid) >= lines(free) * 1.6 ? " holiday-day-split" : gap >= 4 ? " holiday-day-short-free" : gap <= -4 ? " holiday-day-short-paid" : "";
-      return `<div class="holiday-day-groups${layout}">${group(noTicket ? "Free or no ticket listed" : "Free", free)}${group("Tickets for 4, lowest first", paid)}${off}</div>`;
+      return `<div class="holiday-day-groups${layout}">${group(noTicket ? "Free or no ticket listed" : "Free", free)}${group("Tickets for 4, lowest first", paid, foldLine)}${off}</div>`;
     };
     const dayList = (list, iso, text, off) => (block.cost_groups ? costGroups(list, iso, text, off) : `<ul class="holiday-picks">${list.map((it) => dayLine(it, iso, text)).join("")}</ul>`);
     // dec24_check (opt-in, persona P2, Chicago 12-16): outings without posted Christmas Eve hours get their own list under the firm ones.
