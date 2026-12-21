@@ -12,7 +12,7 @@ For the Dec 24 and 25 plans on the three Christmas pages (QUEUE G16).
 
 Also read, no page change this run: Orlando Thu showers and thunderstorms 80%, high 77, Fri high 56; Chicago Wed rain 100%, then Thu high 29, Fri mostly sunny, 35; San Antonio, San Diego and Las Vegas dry on both days.
 
-The page line leaves two days after the read (`forecast.until`). To refresh: read `https://api.weather.gov/gridpoints/<gridpoint>/forecast`, then update `forecast` in tools/page-generation/holiday-cities.json and, for DC, the "If it rains" line in the Dec 21 to 23 plan.
+The linked public pages (forecast.weather.gov, same three points) opened on Dec 20. The page line leaves two days after the read (`forecast.until`). To refresh: read `https://api.weather.gov/gridpoints/<gridpoint>/forecast`, then update `forecast` in tools/page-generation/holiday-cities.json and, for DC, the "If it rains" line in the Dec 21 to 23 plan.
 
 ## Transit
 

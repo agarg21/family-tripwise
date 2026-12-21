@@ -2855,7 +2855,7 @@ test("New York, zoos and museums on Christmas Day (read Dec 20): costs add up fo
   assert.deepEqual([...section.matchAll(/holiday-cost"><span class="holiday-nowrap">≈ \$(\d+)/g)].map((m) => Number(m[1])), want);
   assert.match(section, /≈ \$112 to \$122/);
   const museum = b.items.find((it) => it.name === "Jewish Museum");
-  for (const d of ["2026-12-24", "2026-12-25"]) assert.match(page(d).match(/Wet or very cold\?[\s\S]*?<\/ul>/)[0], new RegExp(`family concert</a>[\\s\\S]*?≈ \\$${four(museum.adult, museum.child)} for 4`), d);
+  for (const d of ["2026-12-24", "2026-12-25"]) assert.match(page(d).match(/>Rain plan<[\s\S]*?<\/ul>/)[0], new RegExp(`family concert</a>[\\s\\S]*?≈ \\$${four(museum.adult, museum.child)} for 4`), d);
   assert.match(b.tips[0].text, new RegExp(`≈ \\$${four(museum.adult, museum.child)} for 4`));
   assert.match(b.tips[1].text, new RegExp(`≈ \\$${want[4]} for 4`));
   assert.match(b.tips[2].text, new RegExp(`≈ \\$${want[0]} for 4`));
@@ -2953,7 +2953,7 @@ test("forecast (Dec 20): NYC, Boston and DC open the answer box with a dated wea
   for (const slug of ["new-york-city", "boston", "washington-dc"]) {
     const f = data.cities[slug].forecast, html = page(slug, f.until);
     assert.equal((html.match(/id="rain-plan"/g) ?? []).length, 1, `${slug}: one rain plan to link to`);
-    assert.match(html.slice(html.indexOf('id="holiday-answer"')), new RegExp(`<ul>\\s*<li><strong>${f.label}:</strong>[^<]*<a href="#rain-plan">See the rain plan</a> \\(forecast read Dec&nbsp;\\d+\\)</li>`));
+    assert.match(html.slice(html.indexOf('id="holiday-answer"')), new RegExp(`<ul>\\s*<li><strong>${f.label}:</strong>[^<]*<a href="#rain-plan">See the Dec 24 and 25 rain plan</a> \\(forecast read Dec&nbsp;\\d+\\)</li>`));
     assert.match(html, /<strong>Forecast:<\/strong>[^]*?National Weather Service<\/a>, read /);
     const after = new Date(Date.parse(f.until) + 864e5).toISOString().slice(0, 10);
     assert.doesNotMatch(page(slug, after), /National Weather Service|id="rain-plan"|forecast read/, `${slug}: a forecast older than its limit never shows`);

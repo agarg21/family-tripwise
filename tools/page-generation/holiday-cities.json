@@ -9914,7 +9914,7 @@
               ]
             },
             {
-              "label": "Wet or very cold?",
+              "label": "Rain plan",
               "steps": [
                 {
                   "at": "Thursday",
@@ -9965,7 +9965,7 @@
               ]
             },
             {
-              "label": "Wet or very cold?",
+              "label": "Rain plan",
               "text": "the rink closes in bad weather, so check its Instagram that morning. Instead, book {link:cjm-dec-25|the Capital Jewish Museum}, 10 a.m. to 2 p.m., {cost:cjm-dec-25}: crafts, games and films, indoors. Under a mile away, {link:museum-of-illusions|the Museum of Illusions} is open per Mommy Poppins, so check first: {cost:museum-of-illusions} plus tax and fees."
             },
             {
@@ -12737,7 +12737,7 @@
         "until": "2026-12-22",
         "label": "Rain Dec 23 and 24",
         "box": "90% chance each day, so see ZooLights by Tuesday; Christmas Day looks mostly sunny",
-        "plan": "rain on Thursday (90% chance), high near 68, so use the rain swap below. On Friday, a 40% chance of snow before 7 a.m., then mostly sunny, high near 46.",
+        "plan": "Thursday, rain (90% chance), high near 68: use the rain plan. Friday, a 40% chance of snow before 7 a.m., then mostly sunny, high near 46.",
         "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.89&lon=-77.03"
       }
     },
@@ -13357,11 +13357,19 @@
               "text": "on Thursday, stay at {link:hudson-yards-lights|Hudson Yards} instead. The carousel runs to 4 p.m., then a free light show starts, every 30 minutes."
             },
             {
-              "label": "Wet or very cold?",
+              "label": "Rain plan",
               "steps": [
                 {
                   "at": "Thursday",
-                  "text": "swap the Hudson Yards carousel for {link:mcny-gingerbread|the gingerbread show} in East Harlem, {cost:mcny-gingerbread}, kids free. Regular hours are 10 a.m. to 5 p.m.; no Dec 24 hours are posted, so check."
+                  "text": "swap the Hudson Yards carousel for {link:mcny-gingerbread|the gingerbread show} in East Harlem, {cost:mcny-gingerbread}, kids free. Regular hours are 10 a.m. to 5 p.m.; no Dec 24 hours are posted, so check. It's free for everyone Wednesday, Dec 23."
+                },
+                {
+                  "at": "Already been?",
+                  "text": "try {link:met-christmas-tree|the Met and its tree}, {cost:met-christmas-tree}, usually 10 a.m. to 5 p.m."
+                },
+                {
+                  "at": "By 3 p.m.",
+                  "text": "take a cab from either museum to the cathedral, across Central Park."
                 },
                 {
                   "at": "Friday",
@@ -13399,7 +13407,7 @@
               "steps": [
                 {
                   "at": "Thursday",
-                  "text": "subways run a regular weekday schedule, with daytime work on parts of the D, F, J, Q, 2, 5 and 6 lines. Buses run less often."
+                  "text": "subways run a regular weekday schedule, with daytime changes on parts of the D, F, J, Q, 2, 5 and 6 lines. Our route uses the 7 and 1, but the gingerbread show is on the 6. Buses run less often."
                 },
                 {
                   "at": "Friday",
@@ -13450,7 +13458,7 @@
               ]
             },
             {
-              "label": "Wet or very cold?",
+              "label": "Rain plan",
               "steps": [
                 {
                   "at": "11:30 a.m.",
@@ -16846,7 +16854,7 @@
         "until": "2026-12-22",
         "label": "Rain on Christmas Eve",
         "box": "100% chance on Thu, Dec 24; Christmas Day looks drier",
-        "plan": "rain all day Thursday (100% chance), high near 68, so use the rain swap below. On Friday rain is likely before 7 a.m., then partly sunny, high near 43.",
+        "plan": "Thursday, rain (100% chance), high near 68: use the rain plan. Friday, rain likely before 7 a.m., then partly sunny, high near 43.",
         "source_url": "https://forecast.weather.gov/MapClick.php?lat=40.758&lon=-73.978"
       }
     },
@@ -20527,15 +20535,15 @@
               ]
             },
             {
-              "label": "Rain?",
+              "label": "Rain plan",
               "steps": [
                 {
                   "at": "Thursday",
-                  "text": "skip the rink and the lit trees. The market, the pageant and the puppet show are all indoors. To fill the gap before the pageant, {link:museum-of-illusions|the Museum of Illusions} is open 10 a.m. to 6 p.m.: ≈ $67 to $109 for 4, per two guides, in place of the skating."
+                  "text": "skip the rink and the lit trees. The market is indoors, and so is the pageant or the puppet show, whichever you pick. To fill the gap before the pageant, {link:museum-of-illusions|the Museum of Illusions} is open 10 a.m. to 6 p.m.: ≈ $67 to $109 for 4, per two guides, in place of the skating."
                 },
                 {
                   "at": "Friday",
-                  "text": "lunch and the Museum of Illusions are indoors. Skip the Garden and the tree."
+                  "text": "skip the Garden. Lunch and the Museum of Illusions are indoors. If the rain has stopped by 4:30 p.m., still see the tree."
                 }
               ]
             },
@@ -20599,8 +20607,8 @@
               ]
             },
             {
-              "label": "Rain?",
-              "text": "lunch and the Museum of Illusions are indoors. Skip the Garden and the tree."
+              "label": "Rain plan",
+              "text": "skip the Garden. Lunch and the Museum of Illusions are indoors. If the rain has stopped by 4:30 p.m., still see the tree."
             },
             {
               "label": "With a car",
@@ -22937,7 +22945,7 @@
         "until": "2026-12-22",
         "label": "Rain on Christmas Eve and Day",
         "box": "100% chance on Thu, Dec 24, with strong gusts; 70% on Christmas Day",
-        "plan": "rain all day Thursday (100% chance), with gusts as high as 41 mph. On Friday rain is likely before 4 p.m. (70%), high near 46. Use the rain swaps below.",
+        "plan": "Thursday, rain (100% chance), gusts as high as 41 mph: use the rain plan. Friday, rain likely before 4 p.m. (70%), high near 46.",
         "source_url": "https://forecast.weather.gov/MapClick.php?lat=42.355&lon=-71.065"
       }
     },
