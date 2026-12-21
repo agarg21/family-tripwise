@@ -235,7 +235,7 @@ export function thisWeekPage(items, today = easternDate()) {
         <div class="container">
           <p class="eyebrow">This week</p>
           <h1>Family Holiday Events and Deadlines, by City</h1>
-          <p>November to January, with dates and costs where they are published.</p>
+          <p>November to February, with dates and costs where they are published.</p>
           ${contributorCredit()}
         </div>
       </section>

@@ -2706,14 +2706,14 @@
       }
     },
     {
-      "id": "nyc-chinatown-lunar-new-year-2027",
+      "id": "nyc-chinatown-firecracker-ceremony-2027",
       "type": "event",
       "city": "New York City",
-      "title": "Lunar New Year in NYC's Chinatown: free firecracker ceremony Feb 6, parade Feb 21",
-      "when": "Firecrackers and cultural festival: Saturday, February 6, 2027, 11 a.m. to 3:30 p.m., Sara D. Roosevelt Park at Grand Street. Parade: Sunday, February 21, 1 p.m.",
+      "title": "Lunar New Year in NYC's Chinatown: free firecracker ceremony and festival, Feb 6",
+      "when": "Saturday, February 6, 2027, 11 a.m. to 3:30 p.m., Sara D. Roosevelt Park at Grand Street, Manhattan.",
       "cost": "Free. The organizer says all its events are free and open to all.",
-      "booking": "No ticket is mentioned. Recheck the date the week before: the Chinese line on the organizer's page gives the year of the parade as 2026, but its English line and NYC Tourism say 2027.",
-      "family": "Pick one: the festival stays in one park; the parade moves through the streets. NYC Tourism has it starting on Mott Street at Hester, going down Mott, east on East Broadway, then up Forsyth to Grand Street. Our tip: firecrackers are loud, so bring ear protection for small kids. No stroller or restroom details are posted.",
+      "booking": "No ticket is mentioned.",
+      "family": "It stays in one park. The organizer calls it a firecracker ceremony and cultural festival, and posts no time for the firecrackers. No stroller or restroom details are posted. The parade is a separate day, Sunday, February 21.",
       "official_url": "https://betterchinatown.com/upcoming-events/",
       "source_label": "Better Chinatown USA, the organizer",
       "more_sources": [
@@ -2722,20 +2722,55 @@
           "url": "https://betterchinatown.com/new-york-city-2027-lunar-new-year-parade-dates-announced/"
         },
         {
-          "label": "NYC Tourism: parade route",
-          "url": "https://www.nyctourism.com/events/lunar-new-year-parade-festival/"
+          "label": "NYC Tourism",
+          "url": "https://www.nyctourism.com/events/lunar-new-year-parade-festival/",
+          "outside": true
         }
       ],
       "observed_on": "2026-12-21",
       "starts_on": "2027-02-06",
       "sort_on": "2027-02-06",
+      "expires_on": "2027-02-06",
+      "third_party": false,
+      "post": {
+        "when": "Sat Feb 6, 11 a.m. to 3:30 p.m., Sara D. Roosevelt Park at Grand Street, Manhattan.",
+        "cost": "Free and open to all, per the organizer.",
+        "catch": "Our tip: bring ear protection for small kids. No time for the firecrackers is posted.",
+        "chip": "It stays in one park. The parade is another day, Sunday, February 21."
+      }
+    },
+    {
+      "id": "nyc-chinatown-lunar-new-year-parade-2027",
+      "type": "event",
+      "city": "New York City",
+      "title": "Lunar New Year Parade in NYC's Chinatown: free, Sunday, Feb 21",
+      "when": "Sunday, February 21, 2027, 1 p.m., Chinatown, Manhattan.",
+      "cost": "Free. The organizer says all its events are free and open to all.",
+      "booking": "No ticket is mentioned. Recheck the date the week before: the organizer's English line and NYC Tourism say 2027, but its Chinese line gives the year as 2026.",
+      "family": "Route, per NYC Tourism: from Mott Street at Hester down Mott, east on East Broadway, then up Forsyth to Grand Street. The organizer hasn't posted a route, an end time, or stroller or restroom details.",
+      "official_url": "https://betterchinatown.com/upcoming-events/",
+      "source_label": "Better Chinatown USA, the organizer",
+      "more_sources": [
+        {
+          "label": "organizer's 2027 dates",
+          "url": "https://betterchinatown.com/new-york-city-2027-lunar-new-year-parade-dates-announced/"
+        },
+        {
+          "label": "NYC Tourism",
+          "url": "https://www.nyctourism.com/events/lunar-new-year-parade-festival/",
+          "outside": true
+        }
+      ],
+      "observed_on": "2026-12-21",
+      "starts_on": "2027-02-21",
+      "sort_on": "2027-02-21",
       "expires_on": "2027-02-21",
       "third_party": false,
       "post": {
-        "when": "Firecrackers Sat Feb 6, 11 a.m. to 3:30 p.m., Sara D. Roosevelt Park. Parade Sun Feb 21, 1 p.m.",
-        "cost": "Free, no ticket mentioned.",
-        "catch": "Firecrackers are loud: bring ear protection for small kids. No stroller or restroom details posted.",
-        "chip": "The festival stays in one park; the parade starts on Mott Street at Hester."
+        "when": "Sun Feb 21, 1 p.m., from Mott and Hester Streets, per NYC Tourism.",
+        "cost": "Free and open to all, per the organizer.",
+        "catch": "Recheck the date and route the week before. No end time or stroller details are posted yet.",
+        "chip": "The route goes down Mott, along East Broadway and up Forsyth, NYC Tourism says."
       }
     }
   ]

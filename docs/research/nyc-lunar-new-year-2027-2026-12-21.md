@@ -12,4 +12,8 @@ Lead: Secret NYC, Dec 21 (trend flag t-b52ee991cf; article itself not opened).
 
 February 6, 2027 is a Saturday and February 21 a Sunday, which matches the English lines. No stroller, restroom, street-closure or viewing details are posted.
 
+Route conflict: the Secret NYC headline says the parade runs from Mott and Canal to Sara D. Roosevelt Park; NYC Tourism says it begins on Mott at Hester. The card uses NYC Tourism's, by name, and says to recheck; the organizer posts none.
+
+Two cards, one per date, so each drops the day after its own event.
+
 Other flags closed: Orlando and New York Christmas Eve weather (both pages carry a National Weather Service line read Dec 21, docs/research/christmas-eve-forecast-2026-12-21.md); CTA Holiday Bus (last day Dec 21; the train's last day, Dec 22, is on the Chicago page).
