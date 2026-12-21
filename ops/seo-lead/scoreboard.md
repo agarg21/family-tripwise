@@ -4,12 +4,14 @@
 |---|---|---|---|---|---|---|
 | Nov 8 - Dec 5 2026 (28d) | 44 | 8,900 | 12 | 61 | not yet read | 0 |
 | Nov 14 - Dec 11 2026 (28d) | 46 | 10,412 | 27 (most under 20 impressions) | 60 | not yet read | 0 |
+| Nov 21 - Dec 18 2026 (28d) | 54 | 11,867 | 28 (13 with 20+ impressions) | 69 | not yet read | 0 |
 
 Weekly (clicks / impressions / avg position):
 - Nov 14-20: 1 / 1,297 / 48.4
 - Nov 21-27: 27 / 2,792 / 29.0 (Thanksgiving week; Black Friday deal pages)
 - Nov 28 - Dec 4: 9 / 3,075 / 37.4
 - Dec 5-11: 9 / 3,248 / 37.0
+- Dec 12-18: 9 / 2,752 / 39.1
 
 Earlier: about 400 impressions a week in early September.
-Outreach: 2 wave-1 pitches sent Dec 7, 0 replies by Dec 14; follow-ups drafted Dec 14 (ops/outreach-2026-12.md). Wave-1 bar is scored Jan 1.
+Outreach: 2 wave-1 pitches sent Dec 7, follow-ups sent Dec 16, 0 replies by Dec 21 (ops/outreach-2026-12.md). Orlando Parenting pitch drafted Dec 18, not sent yet. Wave-1 bar is scored Jan 1.
