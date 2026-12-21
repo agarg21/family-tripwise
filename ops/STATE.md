@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-21 transactions=3
-run: {id: 2026-12-21T04:04-05:00, started_at: 2026-12-21T04:04-05:00}
-last_public_release: 31dc0ff9 12-21 Boston + Chicago Christmas forecast; before: 6cdffa5e forecast re-read (NYC, DC, Orlando)
+today: 2026-12-21 transactions=4
+run: none
+last_public_release: f03b9d12 12-21 Chicago ski page, open hills in Christmas week; before: 31dc0ff9 Boston + Chicago Christmas forecast
 active: none
 
 ## Holds (what, unblock)
@@ -19,7 +19,7 @@ active: none
 - G05 sweep done Dec 20 (bb729386), Dec 21 posts queued; next sweep Dec 21 after 06:00 ET (Dec 22 posts; a deal fits, e.g. Great Adventure from Dec 23; Orlando noon party is ready): first run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: Epic Universe pass post (3.87; skip daily to Dec 22 or the public pass sale); LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 19 artifact processed 12-19 (8928763e); next cron Sat Dec 26. 21 resorts' hand prices were re-read Dec 19 and hide Jan 19.
-- G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 7 list (ranks 1-40) done (SHAs + P3s: ops/runs). Dec 14 audit written (ops/page-quality/2026-12-14-audit.md); rank 1 (Chicago hotels) done 38dbb4bc; rank 2 (NYC) e303c00a; rank 3 (San Diego) 9e2a8dea; rank 4 (Las Vegas) 4e9e0972; rank 5 (San Antonio) e294e268; LV teens (rank 6) 586d1446; NYC teens (7) ed262801; LV stay (9) 856cf9d7; LV itinerary (10) f7efc1ed; LV kids (12) 422db3e8; NYC rooms (8) d8d5db68; NYC Christmas (11) 4ab03ff5; Orlando kids (13) dfb0ec12; Chicago teens (19) 48892e92; Busch Gardens passes (14) done 8f4be64c; Chicago Christmas (17) drive-thru unit 511d6870. Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16. SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
+- G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 14 audit written (ops/page-quality/2026-12-14-audit.md); ranks 1-14, 17 and 19 done (SHAs: ops/runs, git log). Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16. SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
 - GSC: newest snapshot 12-20, collected 15:42Z (data to Dec 18); scoreboard refreshed 12-20 16Z. Compare collected_at too: a file can be re-collected under the same name. Every run whose claim sees a newer ops/gsc-snapshots/*.md updates this pointer AND the scoreboard numbers in its ops commit.
 - Dated QA checks use the Eastern day (85451aba). Rehearsed clean: Dec 18, 20, 21, 26 (4f721197). Jan 14-15 red: January hotel samples and the PV example stay expire (HOLDS Jan 4/Jan 8), and one page loses a quality check.
 
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 145 in 12-20 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-21 09Z run (Dec 21 ET) G16 calendar row 12 (live f03b9d12): Chicago ski page says 4 of 5 hills are open (Villa Olivia delayed), with Dec 24-25 hours and the Alpine Valley beginner day first ($196 tickets, ≈ $627 all in, for 4). Integrity PASS_WITH_P3 (c2), persona 3.75, design 3.57 (D34). NEXT: new deal-watch flag first (G09w); after 06:00 ET G05 sweep; Monday page audit and rollover rehearsal; 2 normal trend flags.
 - 12-21 08Z run (Dec 21 ET) G16 (live 31dc0ff9): Boston and Chicago Christmas forecast. Boston leads with the rain-day museum (≈ $67 to $109 for 4) to Dec 23, skating if dry; Chicago says ZooLights tonight, not Wednesday (rain 100%). Integrity PASS_WITH_P3 (c2), persona 3.67 and 3.83, design 3.57 and 3.71 (D34). Heart-attack trend flag closed (not an outing). NEXT: after 06:00 ET G05 sweep (commit the daily refresh); then Monday page audit and rollover rehearsal.
 - 12-21 07Z run (Dec 21 ET) G16 (live 6cdffa5e): NYC, DC, Orlando Christmas forecast re-read from the public weather pages: Orlando Dec 24 90%, DC rain Wed afternoon to Thu, NYC Christmas Day no rain listed; DC's Wednesday card now warns before ZooLights; no old chance shows on Dec 24. Integrity PASS_WITH_P3 (c2), persona 3.81, design 3.86, 3.86, 3.57 (D34). NEXT: Boston + Chicago forecast by Dec 22; after 06:00 ET G05 sweep.
-- 12-21 06Z run (Dec 21 ET) G16 calendar row 12 (live 62b35f47): NYC ski page says which of 7 hills are open this week (Camelback opened Dec 20) and leads with an open, priced one (Big SNOW, $324.96 + tax for 4). Renderer: an expected date that has passed reads 'was expected'; aged reads are named; DC's line gains its date range. Integrity PASS_WITH_P3 (c2), persona 3.67, design 3.7 (D34). NEXT: after 06:00 ET: G05 sweep; Dec 22: `forecast` on 6 cities and Harry Potter forest prices (HOLDS); Chicago ski open lines; two normal trend flags (Orlando Cosmic Concerts, Chicago market).
