@@ -1287,7 +1287,7 @@ test("Single past dates step down (Dec 4 sweep): Macy's dates (store page Dec 16
   assert.match(wf("2026-12-24"), /Dec 24 and 31 have holiday hours/);
   assert.match(wf("2026-12-25"), /Dec 31 has holiday hours/);
   assert.doesNotMatch(wf("2026-12-25"), /Dec 24 and 31/);
-  assert.match(wf("2027-01-01"), /Last entry is an hour before closing, and some dates close at 5 p\.m\. The page doesn&#39;t mention strollers\./);
+  assert.match(wf("2027-01-01"), /Last entry is an hour before closing, and some dates close at 5 p\.m\. ThereThe page doesn&#39;t mention strollers\.#39;s no stroller parking;/);
   assert.doesNotMatch(wf("2027-01-01"), /(has|have) holiday hours/);
 });
 
