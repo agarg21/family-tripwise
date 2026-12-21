@@ -312,8 +312,8 @@ test("Chicago: records, top range and dated lines", () => {
   // Light of Christmas drive-thru (location page read Dec 14; home page Dec 20: "1 ticket per car"): a whole-car price, so it is the
   // family-of-4 figure, dated by the Dec 14 price read; it stays to the Jan 3 last night.
   const loc = chiCard("light-of-christmas-drive-thru", "2027-01-03");
-  assert.match(loc, /Admission \$29\.99 to \$39\.99 a ticket, taxes and fees included; one ticket per car, per the organizer(&#39;|')s home page/);
-  assert.match(loc, /≈ \$30 to \$40<small>tickets for 4, estimate; one ticket per car, fees included, price checked Dec 14/);
+  assert.match(loc, /Admission \$29\.99 to \$39\.99 per car, by night, taxes and fees included \(read Dec 21\)/);
+  assert.match(loc, /≈ \$30 to \$40<small>tickets for 4, estimate; one ticket per car, fees included, price checked Dec 21/);
   assert.doesNotMatch(loc, /per car or per person/);
   assert.equal(chiCard("light-of-christmas-drive-thru", "2027-01-04"), "");
   // Maggie Daley ribbon read Dec 11: its rental prices show through Jan 10, then hide.
@@ -905,7 +905,7 @@ test("a sale price hides after price_until with its own reason", () => {
 test("source line drops the card-wide 'unless noted' date when every source carries its own read date (P3 12-01)", () => {
   const html = holidayCityPage("san-diego", data, "2026-12-01");
   const jb = html.match(/<article id="jungle-bells"[\s\S]*?<\/article>/)[0];
-  assert.match(jb, /Zoo parking \(read Dec 14\)<\/a> · <a [^>]*>KPBS listing: zoo hours \(read Dec 19\)<\/a><\/p>/);
+  assert.match(jb, /Zoo hours and parking \(read Dec 21\)<\/a> · <a [^>]*>KPBS listing: zoo hours \(read Dec 19\)<\/a><\/p>/);
   assert.doesNotMatch(jb, /unless noted/);
   // A card with an undated source keeps the suffix.
   const mixed = sd.events.find((ev) => !ev.sources.every((s) => /\(read /.test(s.label)));
