@@ -34,6 +34,41 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-ce48c441de",
+      "city": "San Antonio",
+      "title": "Goodbye 2026: Plan, celebrate New Year's Eve in San Antonio with these parties, dinners",
+      "links": [
+        {
+          "outlet": "KSAT 12 (local news)",
+          "url": "https://www.ksat.com/news/local/2026/12/21/goodbye-2026-plan-celebrate-new-years-eve-in-san-antonio-with-these-parties-dinners/",
+          "published": "2026-12-21T16:56Z"
+        }
+      ],
+      "first_seen": "2026-12-21T17:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:new year's eve"
+        ],
+        "novelty": [
+          "new",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "new",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [

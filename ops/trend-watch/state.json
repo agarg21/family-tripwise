@@ -41,14 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l22b2aa821631": "2026-12-21T17:00Z",
-    "tf24ac8550fa8": "2026-12-21T17:00Z",
-    "l99d67987dde1": "2026-12-21T17:00Z",
-    "t36b0f094ff63": "2026-12-21T17:00Z",
-    "led186047558d": "2026-12-21T17:00Z",
-    "t9590f2cd1a54": "2026-12-21T17:00Z",
-    "l9c107c2af84b": "2026-12-21T17:00Z",
-    "t1e8a45b87a5f": "2026-12-21T17:00Z",
     "ld1308c46cb5d": "2026-12-21T18:00Z",
     "tf89d56089500": "2026-12-21T18:00Z",
     "l4f33bc6a6ac6": "2026-12-21T18:00Z",
@@ -530,9 +522,15 @@
     "le501a3e71cd4": "2026-12-26T16:00Z",
     "tf52a6499d8c6": "2026-12-26T16:00Z",
     "l7fe7fcb654ca": "2026-12-26T16:00Z",
-    "tc8881050bb82": "2026-12-26T16:00Z"
+    "tc8881050bb82": "2026-12-26T16:00Z",
+    "le6c6b8b752aa": "2026-12-26T17:00Z",
+    "t9cd2e15491e9": "2026-12-26T17:00Z",
+    "l3810d0c63bba": "2026-12-26T17:00Z",
+    "t58e5ddf3f1cb": "2026-12-26T17:00Z"
   },
   "recent": [
+    {"k":"3810d0c63bba","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/21/goodbye-2026-plan-celebrate-new-years-eve-in-san-antonio-with-these-parties-dinners/","h":"Goodbye 2026: Plan, celebrate New Year's Eve in San Antonio with these parties, dinners","p":"2026-12-21T16:56Z","fs":"2026-12-21T17:04Z","t":"2026-12-21T16:56Z","s":7,"g":{"fit":["city:San Antonio","topic:new year's eve"],"novelty":["new","2026","published<24h"],"actionable":["date:new year's eve"]},"f":"t-ce48c441de","pr":"normal"},
+    {"k":"e6c6b8b752aa","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/nyc-winter-train-north-america-only-ice-hotel-de-glace/","h":"For as low as $77, this winter train route takes you from NYC to North America's only ice hotel — rebuilt every year ou…","p":"2026-12-21T16:11Z","fs":"2026-12-21T17:04Z","t":"2026-12-21T16:11Z","s":6,"g":{"fit":["city:New York City","topic:snow"],"novelty":["published<24h"],"actionable":["place:grand hall","price:$7"]},"e":["grand hall"]},
     {"k":"7fe7fcb654ca","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/santa-drops-literally-surprise-patients-methodist-childrens-hospital-christmas-elves-rappelling-window-washers-san-antonio-holiday-cheer/273-bdf7a868-de58-4021-b525-1a3d37be3c3c","h":"Santa drops in — literally — to surprise patients at Methodist Children's Hospital","p":"2026-12-21T15:59Z","fs":"2026-12-21T16:04Z","t":"2026-12-21T15:59Z","s":5,"g":{"fit":["city:San Antonio (local outlet)","family:children's","topic:santa"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"e501a3e71cd4","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/arts/every-festive-cosplayer-we-saw-at-holiday-matsuri-in-orlando/","h":"Every festive cosplayer we saw at Holiday Matsuri in Orlando","p":"2026-12-21T15:58Z","fs":"2026-12-21T16:04Z","t":"2026-12-21T15:58Z","s":6,"g":{"fit":["city:Orlando","topic:holiday"],"novelty":["first","published<24h"],"actionable":[]}},
     {"k":"ebd5bcc9dc4f","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/getting-home-for-the-holidays-without-a-headache/","h":"Getting home for the holidays without a headache","p":"2026-12-21T15:17Z","fs":"2026-12-21T16:04Z","t":"2026-12-21T15:17Z","s":3,"g":{"fit":["city:New York City (local outlet)","topic:holidays,holiday"],"novelty":["published<24h"],"actionable":[]}},
@@ -553,8 +551,6 @@
     {"k":"1edb6b8f5a11","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/heart-attack-risk-spikes-37-on-christmas-eve-san-diego-heart-surgeon-explains-why/","h":"Heart attack risk spikes 37% on Christmas Eve: San Diego heart surgeon explains why","p":"2026-12-21T07:46Z","fs":"2026-12-21T07:51Z","t":"2026-12-21T07:46Z","s":7,"g":{"fit":["city:San Diego","family:family","topic:christmas,holiday"],"novelty":["published<24h"],"actionable":["date:christmas eve"]},"f":"t-de45bf3c65","pr":"normal"},
     {"k":"8ea937e667bd","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/the-travel-rush-is-underway-and-this-could-be-the-busiest-holiday-in-20-years/","h":"The travel rush is underway and this could be the busiest holiday in 20 years","p":"2026-12-21T05:24Z","fs":"2026-12-21T06:04Z","t":"2026-12-21T05:24Z","s":3,"g":{"fit":["city:New York City (local outlet)","topic:holiday,christmas"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"d87a2eb295a7","c":"New York City","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/community/jourdanton-band-students-miss-macys-thanksgiving-day-parade-postponement-invited-back-next-year-holiday/273-6704e796-01f9-4dac-b210-b0b5dc77168a","h":"Jourdanton band students miss Macy's Thanksgiving Day Parade after postponement, invited back next year","p":"2026-12-21T05:16Z","fs":"2026-12-21T06:04Z","t":"2026-12-21T05:16Z","s":6,"g":{"fit":["city:New York City","topic:thanksgiving,parade"],"novelty":["published<24h"],"actionable":["date:thanksgiving day","place:macy's thanksgiving day parade"]},"e":["macy's thanksgiving day parade"]},
-    {"k":"82f32d56f253","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/holiday-travel-rush-could-collide-widespread-storms-threatening-delays/","h":"Holiday travel rush could collide with widespread storms, threatening delays","p":"2026-12-21T04:44Z","fs":"2026-12-21T06:04Z","t":"2026-12-21T04:44Z","s":3,"g":{"fit":["city:New York City (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"0b5e0a881dfd","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/holiday-travelers-could-be-impacted-by-storms-across-the-country/","h":"Holiday travelers could be impacted by storms across the country","p":"2026-12-21T04:40Z","fs":"2026-12-21T06:04Z","t":"2026-12-21T04:40Z","s":3,"g":{"fit":["city:New York City (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"7849f5013737","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/surfing-santas-2026-christmas-eve-cocoa-beach/74753587","h":"Surfing Santas hit Cocoa Beach for 17th annual Christmas Eve tradition","p":"2026-12-21T03:42Z","fs":"2026-12-21T06:04Z","t":"2026-12-21T03:42Z","s":6,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve","place:cocoa beach"]},"e":["cocoa beach"]}
+    {"k":"82f32d56f253","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/holiday-travel-rush-could-collide-widespread-storms-threatening-delays/","h":"Holiday travel rush could collide with widespread storms, threatening delays","p":"2026-12-21T04:44Z","fs":"2026-12-21T06:04Z","t":"2026-12-21T04:44Z","s":3,"g":{"fit":["city:New York City (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}}
   ]
 }
