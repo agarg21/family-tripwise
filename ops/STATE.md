@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-20 transactions=23
-run: none
+run: {id: 2026-12-21T04:04:10Z, started_at: 2026-12-21T04:04:10Z}
 last_public_release: 571d9a39 12-20 storm, rain and cold lines on the Orlando and Chicago Christmas pages, SA holiday buses; before: 9fe121b7 rain on NYC, Boston, DC
 active: none
 
