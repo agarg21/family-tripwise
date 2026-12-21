@@ -787,7 +787,7 @@
         {
           "label": "First lesson, ages 4 to 8",
           "hill": "wachusett",
-          "text": "90 minutes with a 4-hour lift ticket, $139 on weekends; booking wasn't open when we read it Dec 14"
+          "text": "90 minutes with a 4-hour lift ticket, $139 on weekends; booking still wasn't open when we read it Dec 21"
         }
       ],
       "picks": [
@@ -796,7 +796,7 @@
           "ids": [
             "wachusett"
           ],
-          "why": "Polar Kids takes ages 4 to 8: $139 each on weekends with a 4-hour lift ticket, rentals extra. Online only; booking wasn't open when we read it Dec 14."
+          "why": "Polar Kids takes ages 4 to 8: $139 each on weekends with a 4-hour lift ticket, rentals extra. Online only; booking still wasn't open when we read it Dec 21."
         },
         {
           "label": "5 and under, on a weekday",
@@ -981,7 +981,7 @@
           "id": "wachusett",
           "name": "Wachusett Mountain",
           "where": "Princeton, MA · about 43 miles in a straight line from Boston",
-          "getting_there": "Drive; general parking is free. On select ski-season days it also offers a Ski Train to Wachusett Station (Fitchburg Line) with a pickup there; its page showed no winter 2026–27 dates yet.",
+          "getting_there": "Drive; general parking is free. Train (Saturdays and Sundays from Dec 26, 2026): Fitchburg Line from North Station, arriving at Wachusett Station 9:21 a.m., where the mountain's Ski Train shuttle meets it. Back on the 4:25 or 6:25 p.m. train. MBTA train fares; the page lists no shuttle price.",
           "kids": [
             "Polar Kids lessons, ages 4–8: 90 minutes, and kids must use the bathroom on their own",
             "Tickets for 5 and under and for the lower mountain are sold at the mountain only",
@@ -1007,6 +1007,12 @@
               "read": "2026-12-14"
             },
             {
+              "label": "Polar Kids booking status",
+              "url": "https://www.wachusett.com/lessons-rentals/lessons/polar-kids/",
+              "read": "2026-12-21",
+              "status": true
+            },
+            {
               "label": "Parking and directions",
               "url": "https://www.wachusett.com/the-mountain/your-visit/parking-directions/",
               "read": "2026-12-14"
@@ -1014,7 +1020,8 @@
             {
               "label": "Ski Train schedule",
               "url": "https://www.wachusett.com/the-mountain/your-visit/skitrain/",
-              "read": "2026-12-09"
+              "read": "2026-12-21",
+              "status": true
             }
           ],
           "card_figure": {
@@ -1186,8 +1193,8 @@
             "hill": "wachusett",
             "youngest": "Ages 4–8, Polar Kids, 90 minutes",
             "price": "$139 weekends, $129 weekdays",
-            "detail": "4-hour lift ticket included; rental extra. Online only, no walk-ins; its page said reservations were coming soon.",
-            "read": "2026-12-14",
+            "detail": "4-hour lift ticket included; rental extra. Online only, no walk-ins; its page still said reservations were coming soon.",
+            "read": "2026-12-21",
             "source": {
               "label": "Polar Kids lessons",
               "url": "https://www.wachusett.com/lessons-rentals/lessons/polar-kids/"
