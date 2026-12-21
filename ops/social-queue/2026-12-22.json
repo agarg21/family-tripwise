@@ -87,37 +87,6 @@
           "link": "https://familytripwise.com/this-week/?utm_source=pinterest&utm_medium=social&utm_campaign=2026-12-22-orlando-sunset-walk-noon-year-2026#orlando"
         }
       }
-    },
-    {
-      "id": "2026-12-22-nyc-gantry-first-day-hike-2027",
-      "item_id": "nyc-gantry-first-day-hike-2027",
-      "kind": "this-week",
-      "scheduled_at": "2026-12-22T19:30:00-05:00",
-      "expires_at": "2027-01-01T00:00:00-05:00",
-      "source": {
-        "official_url": "https://www.hunterspointparks.org/events",
-        "label": "Hunters Point Parks Conservancy events",
-        "observed_on": "2026-12-21"
-      },
-      "page": "https://familytripwise.com/this-week/",
-      "image": {
-        "path": "site/social/cards/nyc-gantry-first-day-hike-2027-c284a6c0f5.jpg",
-        "url": "https://familytripwise.com/social/cards/nyc-gantry-first-day-hike-2027-c284a6c0f5.jpg",
-        "width": 1080,
-        "height": 1350,
-        "alt": "Family event · New York City. New Year's Day in Queens, NYC: free 1-mile guided walk along the East River. Checked on the official page December 21, 2026."
-      },
-      "platforms": {
-        "threads": {
-          "text": "New Year's Day in Queens, NYC: free 1-mile guided walk along the East River\n\nWhen: Fri Jan 1, noon to 2 p.m. Meet at the north end of Gantry Plaza State Park, Long Island City.\n\nCost: Free, per New York State Parks.\n\nSign-up wasn't open at last check: watch hunterspointparks.org/events. Ends with refreshments.\n\nChecked on hunterspointparks.org on December 21.\n\n#NewYorkCityWithKids",
-          "link": "https://familytripwise.com/this-week/?utm_source=threads&utm_medium=social&utm_campaign=2026-12-22-nyc-gantry-first-day-hike-2027#nyc-gantry-first-day-hike-2027"
-        },
-        "pinterest": {
-          "title": "New Year's Day in Queens, NYC: free 1-mile guided walk along the East River",
-          "text": "When: Fri Jan 1, noon to 2 p.m. Meet at the north end of Gantry Plaza State Park, Long Island City.\n\nCost: Free, per New York State Parks.\n\nSign-up wasn't open at last check: watch hunterspointparks.org/events. Ends with refreshments.\n\nChecked on hunterspointparks.org on December 21.",
-          "link": "https://familytripwise.com/this-week/?utm_source=pinterest&utm_medium=social&utm_campaign=2026-12-22-nyc-gantry-first-day-hike-2027#new-york-city"
-        }
-      }
     }
   ],
   "skipped": [
@@ -156,6 +125,54 @@
     {
       "item_id": "lv-magical-forest-2026",
       "reason": "No single-ticket price is posted; a priced or free event leads instead"
+    },
+    {
+      "item_id": "nyc-gantry-first-day-hike-2027",
+      "reason": "Held until its sign-up opens (persona 3.73, bar 4.0)"
+    },
+    {
+      "item_id": "san-antonio-government-canyon-first-day-hike-2027",
+      "reason": "Post not reviewed yet; kept for a later day"
+    },
+    {
+      "item_id": "dc-meadowlark-winter-walk-2026",
+      "reason": "Two reviewed events lead; not reviewed for this day"
+    },
+    {
+      "item_id": "dc-ankylosaurus-skull-2026",
+      "reason": "Two reviewed events lead; not reviewed for this day"
+    },
+    {
+      "item_id": "dc-smithsonian-zoolights-2026",
+      "reason": "Two reviewed events lead; not reviewed for this day"
+    },
+    {
+      "item_id": "london-hyde-park-winter-wonderland-2026",
+      "reason": "Two reviewed events lead; not reviewed for this day"
+    },
+    {
+      "item_id": "orlando-gaylord-palms-ice-2026",
+      "reason": "Two reviewed events lead; not reviewed for this day"
+    },
+    {
+      "item_id": "orlando-universal-holidays-2026",
+      "reason": "Two reviewed events lead; not reviewed for this day"
+    },
+    {
+      "item_id": "orlando-sea-life-animal-crossing-2027",
+      "reason": "Already posted Dec 14"
+    },
+    {
+      "item_id": "nyc-nybg-holiday-train-show-2026",
+      "reason": "Two reviewed events lead; not reviewed for this day"
+    },
+    {
+      "item_id": "london-hogwarts-in-the-snow-2026",
+      "reason": "Two reviewed events lead; not reviewed for this day"
+    },
+    {
+      "item_id": "san-diego-cabrillo-national-parks-free-days-2027",
+      "reason": "Two reviewed events lead; not reviewed for this day"
     }
   ]
 }

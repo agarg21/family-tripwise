@@ -10423,8 +10423,13 @@
               "until": "2026-12-25"
             },
             {
-              "text": "The first two are free; the art tables are closed Jan 1. The rink is closed Tuesdays and Wednesdays.",
+              "text": "The first two are free; the art tables are closed Jan 1. The rink is usually closed Tuesdays and Wednesdays; call about Dec 29 and 30.",
               "from": "2026-12-26",
+              "until": "2026-12-30"
+            },
+            {
+              "text": "The first two are free; the art tables are closed Jan 1. The rink is closed Tuesdays and Wednesdays.",
+              "from": "2026-12-31",
               "until": "2027-01-01"
             },
             {
