@@ -38,6 +38,6 @@ ZooLights (Washington) runs Dec 18 to 23, $10 each (zoo, read Dec 9): the page s
 
 | Source | Observed | Use |
 |---|---|---|
-| fox32chicago.com, Dec 15, 2026 (third party; names "Thursday, Dec. 31") | CTA free 10 p.m. to 4 a.m.; Franklin, LaSalle, Clark, Dearborn, State and Columbus bridges expected fully closed 11:30 p.m. to 12:30 a.m. | Chicago page, labelled |
+| fox32chicago.com, Dec 15, 2026 (third party; names "Thursday, Dec. 31") | CTA free 10 p.m. to 4 a.m.; Franklin, LaSalle, Clark, Dearborn, State and Columbus bridges expected fully closed 11:30 p.m. to 12:30 a.m., "affecting both vehicles and pedestrians" | Chicago page, labelled |
 | secretchicago.com/chicago-nye-know-before-you-go | About Dec 31, 2025, not this year | None; the page's old Secret Chicago source for free rides is replaced by Fox 32 |
 | viainfo.net/updates/holiday-travel-reminders-christmas-and-new-years-service-updates/ | URL of the VIA notice read earlier on Dec 20 (not opened again) | San Antonio page |

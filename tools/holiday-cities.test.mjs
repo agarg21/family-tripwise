@@ -2960,11 +2960,12 @@ test("forecast (Dec 20): five cities open the answer box with a dated weather li
   }
   assert.doesNotMatch(page("san-diego", "2026-12-21"), /id="rain-plan"|National Weather Service/);
   const answer = (day) => page("chicago", day).match(/Rain Dec 23, freezing Dec 24:<\/strong>[^<]*/)[0];
-  assert.match(answer("2026-12-21"), /ZooLights on Monday, the dry night/);
+  assert.match(answer("2026-12-21"), /see ZooLights Monday, not Wednesday/);
   assert.match(answer("2026-12-22"), /rain tonight/);
   assert.doesNotMatch(answer("2026-12-22"), /Monday/);
   assert.match(page("chicago", "2026-12-21"), /Rain on Wednesday<\/strong>/);
-  assert.doesNotMatch(page("chicago", "2026-12-23"), /Rain on Wednesday|forecast read/);
+  assert.doesNotMatch(page("chicago", "2026-12-23"), /Rain on Wednesday|forecast read|moved from Wednesday/);
+  assert.match(page("chicago", "2026-12-23"), /only if it&#39;s dry \(rain chance was 100% on Dec 20\)/i);
   assert.match(page("orlando", "2026-12-22"), /storms are likely Wednesday/i);
   assert.doesNotMatch(page("orlando", "2026-12-23"), /storms are likely|forecast read/i);
   const bad = (patch) => validateForecast({ ...data.cities.boston, forecast: { ...data.cities.boston.forecast, ...patch } });

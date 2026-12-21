@@ -2810,7 +2810,7 @@
               "label": "If it rains",
               "text": [
                 {
-                  "text": "storms are likely Wednesday (60%) and Thursday (80%; forecast read Dec 20). On Wednesday, do {link:crayola-christmas|crafts at Crayola}, open to 8 p.m., {cost:crayola-christmas} plus tax. Then on Thursday, swap our plan's Crayola stop for {link:morse-christmas-eve|the free Morse Museum}, better for age 8 than age 4, we think.",
+                  "text": "storms are likely Wednesday (60%) and Thursday (80%; forecast read Dec 20). Do {link:crayola-christmas|crafts at Crayola} on Wednesday, open to 8 p.m., {cost:crayola-christmas} plus tax. If you do, see {link:morse-christmas-eve|the free Morse Museum} on Thursday instead; we think it's better for age 8 than age 4.",
                   "until": "2026-12-22"
                 },
                 {
@@ -2889,7 +2889,7 @@
               "steps": [
                 {
                   "at": "Thursday",
-                  "text": "stay at Crayola, open to 4 p.m. Or try {link:morse-christmas-eve|the Morse Museum} in Winter Park, free, with live music from 1 p.m. We think it's better for age 8 than age 4."
+                  "text": "stay at Crayola, open to 4 p.m. Did Crayola on Wednesday? Go to {link:morse-christmas-eve|the Morse Museum} in Winter Park, free, with live music from 1 p.m. We think it's better for age 8 than age 4. If there's thunder at 6 p.m., skip Celebration; its snow runs nightly to Dec 31."
                 },
                 {
                   "at": "Friday",
@@ -6488,8 +6488,8 @@
         "read": "2026-12-20",
         "until": "2026-12-22",
         "label": "Storms on Christmas Eve",
-        "box": "80% chance on Thu, Dec 24, and 60% on Wed; Christmas Day is cooler, high near 56",
-        "plan": "Thursday, showers and thunderstorms (80% chance), high near 77: use the rain plan, and check that the outdoor snow in Celebration is still on before you drive. Friday, a 40% chance of showers before 7 a.m., then mostly cloudy, high near 56.",
+        "box": "80% chance on Thu, 60% on Wed. Do Crayola on Wednesday and the free Morse Museum on Thursday",
+        "plan": "Thursday, storms (80% chance), high near 77: use the rain plan. Friday, a 40% chance of showers before 7 a.m., then mostly cloudy, high near 56, so bring coats.",
         "source_url": "https://forecast.weather.gov/MapClick.php?lat=28.54&lon=-81.38"
       }
     },
@@ -6791,7 +6791,7 @@
           "two_days": true,
           "ids": [],
           "until": "2026-12-24",
-          "why": "you'll need a car or rides. Both days, {cost:river-boat+zoo-lights@2026-12-25} in tickets, or {meal:Dean+river-boat+zoo-lights@2026-12-25} with a Christmas Day brunch. Without the zoo's locals-day price, tickets come to {cost:river-boat+zoo-lights@2026-12-26}. Parking and other meals are extra. Our estimate for 2 adults and kids 4 and 8; miles are our estimate too. Checked Dec 5 to 19.",
+          "why": "you'll need a car or rides. Both days, {cost:river-boat+zoo-lights@2026-12-25} in tickets, or {meal:Dean+river-boat+zoo-lights@2026-12-25} with a Christmas Day brunch. Without the zoo's locals-day price, tickets come to {cost:river-boat+zoo-lights@2026-12-26}. Parking and other meals are extra. Our estimate for 2 adults and kids 4 and 8; miles are our estimate too. Checked Dec 5 to 20.",
           "lines": [
             {
               "label": "Thu, Dec 24",
@@ -16958,7 +16958,7 @@
           "ids": [],
           "why": [
             {
-              "text": "three days, from ≈ $126 to $162 for 4 in tickets and skate rental: skating on Tuesday, then flowers and zoo lights on Wednesday. Monday is free. Our estimate for 2 adults and kids 4 and 8. Food, parking and fares are extra. Checked Dec 14 to 19.",
+              "text": "three days, from ≈ $126 to $162 for 4 in tickets and skate rental: skating on Tuesday, then flowers and zoo lights on Wednesday. Monday is free, unless you move zoo lights there for the rain. Our estimate for 2 adults and kids 4 and 8. Food, parking and fares are extra. Checked Dec 14 to 19.",
               "until": "2026-12-21"
             },
             {
@@ -16987,6 +16987,10 @@
                 {
                   "at": "1 p.m.",
                   "text": "{link:obama-holidays|the Obama Center's holiday stop} on the South Side, free, to 4 p.m.: a photo with giant replicas of the Obamas' dogs, and a 4-foot gingerbread museum. The playground is free too. The garage is $22 for up to 4 hours."
+                },
+                {
+                  "at": "4:30 p.m. or later",
+                  "text": "{link:zoolights|ZooLights}, moved from Wednesday because of rain: ≈ $80 for 4 if you buy that day. It's across the city in Lincoln Park, so allow time after the Obama Center."
                 },
                 {
                   "at": "Want a full day?",
@@ -17022,7 +17026,7 @@
                 },
                 {
                   "at": "4:30 p.m.",
-                  "text": "after a rest, {link:zoolights|ZooLights} at Lincoln Park Zoo, on Santa's last night: {cost:zoolights} bought ahead, or ≈ $80 for 4 on the day; any left at the gate are cash only. It's closed Dec 24 and 25."
+                  "text": "only if it's dry (rain chance was 100% on Dec 20): {link:zoolights|ZooLights} at Lincoln Park Zoo, on Santa's last night: {cost:zoolights} bought ahead, or ≈ $80 for 4 on the day; any left at the gate are cash only. It's closed Dec 24 and 25."
                 }
               ]
             },
@@ -17030,7 +17034,7 @@
               "label": "Rain on Wednesday",
               "text": [
                 {
-                  "text": "the chance is 100% (forecast read Dec 20). Monday is the only dry night of the three, so see {link:zoolights|ZooLights} then: ≈ $80 for 4 if you buy that day. Keep Wednesday for the indoor flower show.",
+                  "text": "see {link:zoolights|ZooLights} Monday instead, ≈ $80 for 4 if you buy that day. That makes the three days from ≈ $178 to $194 for 4, or from ≈ $390 to $406 to Dec 25. Rain chance: Monday evening low, Tuesday 30% by day and 90% at night, Wednesday 100% (forecast read Dec 20).",
                   "until": "2026-12-21"
                 },
                 {
@@ -20273,17 +20277,17 @@
         "label": "Rain Dec 23, freezing Dec 24",
         "box": [
           {
-            "text": "100% chance of rain on Wed, so see ZooLights on Monday, the dry night (≈ $80 for 4 if bought that day); high near 29 on Christmas Eve",
+            "text": "see ZooLights Monday, not Wednesday (100% chance of rain): ≈ $80 for 4 if bought that day. Christmas Eve's high is near 29",
             "until": "2026-12-21"
           },
           {
-            "text": "rain tonight (90%) and Wed (100%), so keep to indoor plans; high near 29 on Christmas Eve",
+            "text": "rain tonight (90%) and Wed (100%), so do outdoor plans by day today and stay indoors Wed. Christmas Eve's high is near 29",
             "from": "2026-12-22",
             "until": "2026-12-22"
           }
         ],
         "link": "See the Dec 24 and 25 cold-weather plan",
-        "plan": "Thursday, mostly cloudy and windy, high near 29: eat lunch indoors, not at the outdoor market. Friday, mostly sunny, high near 35.",
+        "plan": "Thursday, mostly cloudy and windy, high near 29: eat lunch at Navy Pier, not the outdoor market. Friday, mostly sunny, high near 35.",
         "source_url": "https://forecast.weather.gov/MapClick.php?lat=41.88&lon=-87.63"
       }
     },
