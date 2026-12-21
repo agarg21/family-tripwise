@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-21 transactions=0
-run: {id: 2026-12-21T05:04Z, started_at: 2026-12-21T05:04Z}
+run: none
 last_public_release: d25a5bb7 12-20 shorter Dec 24 and 25 plans (Chicago, Orlando, San Antonio), San Antonio cold front; before: 571d9a39 storm and rain lines
 active: none
 
@@ -23,6 +23,8 @@ active: none
 - GSC: newest snapshot 12-20, collected 15:42Z (data to Dec 18); scoreboard refreshed 12-20 16Z. Compare collected_at too: a file can be re-collected under the same name. Every run whose claim sees a newer ops/gsc-snapshots/*.md updates this pointer AND the scoreboard numbers in its ops commit.
 - Dated QA checks use the Eastern day (85451aba). Rehearsed clean: Dec 18, 20, 21, 26 (4f721197). Jan 14-15 red: January hotel samples and the PV example stay expire (HOLDS Jan 4/Jan 8), and one page loses a quality check.
 
+- PICKS 12-21 row 1 HELD: q/PICKS-1221-1 (827d7126, LEGOLAND NY ended page) waits for owner A7 (reviews/responses/2026-12-18): persona 4.00 without shareability, 3.60 with; integrity and design pass. If yes: merge main, regenerate, test, release, set the row's Status. Do not re-review or rebuild; picks are done until then.
+
 ## Scoreboard (Mondays: newest ops/gsc-snapshots/*.md + live checks)
 | Metric | Baseline 2026-10-27 | Target 2026-11-13 |
 |---|---|---|
@@ -33,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 145 in 12-20 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-21 05Z run (Dec 21 ET) picks row 1: LEGOLAND New York ended pass page rebuilt (title, headline, current price ≈ $396 for 4 first), not released: see the PICKS hold. No site change. NEXT: Dec 21 after 06:00 ET: G05 sweep (commit the daily refresh); then `forecast` refresh and NYC Harry Potter forest prices by Dec 22 (HOLDS).
 - 12-21 04Z run (Dec 20 ET) G16 (live d25a5bb7): Dec 24 and 25 plans fold lesser options (Chicago, Orlando); Chicago gets an indoor, non-church Christmas Eve stop (WonderFest, ≈ $108 to $128); San Antonio gets the cold front and a Tuesday storm note (KSAT TV) and one confirm list; Orlando gives one storm answer. Integrity PASS_WITH_P3 (c3), persona 3.89, design 3.86, 3.86, 3.71 (D34). NEXT: Dec 21 after 06:00 ET: G05 sweep; Dec 22: refresh `forecast` on 6 cities (HOLDS).
 - 12-21 03Z run (Dec 20 ET) G16 (live 571d9a39): Orlando (Dec 24 storms 80%) and Chicago (Dec 23 rain 100%, Dec 24 high 29) Christmas pages open with a dated forecast line. Chicago's ZooLights moves to Monday, totals follow (≈ $178 to $194); New Year's Eve bridge closures; SA holiday bus schedule. Integrity PASS_WITH_P3 (c3), persona 3.83, 3.83, 3.75, design 3.57 (D34). NEXT: Dec 21 after 06:00 ET: G05 sweep; Dec 22: refresh `forecast` on all 5 cities (HOLDS), or the warnings vanish Dec 23.
-- 12-21 02Z run (Dec 20 ET) G16 (live 9fe121b7): Christmas Eve rain (NWS 90 to 100%) on the NYC, Boston and DC Christmas pages: dated answer-box line linked to the rain plan (`forecast` field, leaves after Dec 22 unless refreshed); NYC rain route, transit for Dec 24, 25, 31, Jan 1 (news report of MTA notice). Integrity PASS_WITH_P3, persona 3.83, design 4.05. NEXT: Dec 21 after 06:00 ET: G05 sweep; refresh `forecast` (HOLDS Dec 22), add Orlando + Chicago; then SA and Chicago holiday transit.

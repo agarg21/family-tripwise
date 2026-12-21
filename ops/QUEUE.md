@@ -69,9 +69,9 @@ No reels (D46). Beaches page only. Blocked (no unchanged retry): margaritavillea
 ## NOT NOW (do not select; the site itself is not frozen)
 - G12 flight costs: waits for the SERPAPI_API_KEY (T3).
 - Newsletter (owner 11-03: too early), analytics (revisit when G16 pages launch), press pitches (after G16 pages), Pinterest (later), YouTube, TikTok.
-- Q09c lodging readability P3s (paused 11-03; list in git history).
+- Q09c lodging readability P3s (paused).
 - Offline CLIs, source-governance pilot, evidence-batch tooling.
-- New micro-calculators that only multiply numbers the parent types in.
-- Community drafts, outreach, analytics, monetization (external actions; need owner approval anyway).
-- Removing the SD meta-refresh stubs; CTR/title tests (≤60-char titles: R1); FAQPage schema additions.
+- New micro-calculators that only multiply typed numbers.
+- Community drafts, outreach, monetization (need owner approval).
+- Removing the SD meta-refresh stubs; CTR/title tests; FAQPage schema additions.
 - Due-review research that changes nothing public.

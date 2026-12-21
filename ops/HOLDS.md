@@ -1,9 +1,9 @@
-# HOLDS (dated re-reads and waits; moved out of STATE 2026-11-28, Muse 11-28 #1; keep ≤16 KB)
-Format: `- <act-from date ET or "owner"> | <what; unblock>`. One line per subject; overwrite, never append a second line for the same subject.
-Each run: `node tools/holds-due.mjs` prints only the lines due today (read those, not the whole file). When a hold is done, delete its line; when it moves, change its date. Owner lines belong to an owner session.
+# HOLDS (dated re-reads and waits; keep ≤16 KB)
+Format: `- <act-from date ET or "owner"> | <what; unblock>`. One line per subject; overwrite.
+Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: change its date. Owner lines belong to an owner session.
 
 - 2026-12-21 | FORECAST: refresh `forecast` (NYC, Boston, DC, Orlando, Chicago; SA from KSAT, NWS copies were stale; leaves after Dec 22), every "read Dec 20"/"on Dec 20" chance in those 5 cities' plans (DC, Orlando and SA 'Storms?', Chicago Wed) by Dec 22, again Dec 23 and 24; how: docs/research/christmas-eve-storm-transit-2026-12-20.md. Drop `forecast` after Dec 25.
-- 2026-11-28 | Colorado/Utah manual re-reads (Vail childcare, Keystone + Heavenly hours, Copper tubing/tickets, Crested Butte basecamp, Snowbird tickets) ride the weekly resort-facts artifact (G19). Alta tickets unread; Alta opening chip neutral.
+- 2026-11-28 | Colorado/Utah manual re-reads (Vail childcare, Keystone + Heavenly hours, Copper tubing/tickets, Crested Butte basecamp, Snowbird tickets) ride the weekly resort-facts artifact (G19). Alta tickets unread.
 - 2026-12-31 | LV teens (586d1446): after Dec 31 drop "Until Dec 31, 2026" Neon $75 and "Before January 1" $198; Bellagio holiday display ends Jan 2; X-Scream closure re-read.
 - 2026-12-26 | G19 West: Stevens Pass Nordic Center dates TBD; Alyeska unread. Telluride: its page still says "target Dec 11" (no opening confirmed); re-read with the Dec 26 artifact.
 - 2026-12-26 | RC terms: re-read from Dec 26 (last Dec 19: 60% off 2nd guest + free 3rd/4th still to Jan 4; Dash For Deals Dec 17-21 not listed: no fares, per-cabin basis unread).
@@ -33,11 +33,11 @@ Each run: `node tools/holds-due.mjs` prints only the lines due today (read those
 - 2027-01-02 | NYC NYBG Train Show: price $35/$15 (≈ $100 for 4, admission page Dec 16) hides Jan 3; its visit page still shows the 2025-26 season (Dec 20); show page client_error, no retry.
 - 2026-12-21 | Chicago Light of Christmas card live a28c2e4a (organiser /locations/chicago/ read Dec 14: Nov 22-Jan 3, admission $29.99-$39.99 fees incl., unit car/person not stated; /faqs/ client_error, no retry). Re-read /locations/chicago/ from Dec 21 only for the admission unit.
 - 2026-12-22 | Universal Epic passes (live b5153cca, prices in docs/research/trend-universal-epic-annual-pass-2026-12-15.md): re-read from Dec 22 for the public sale date and Silver/Bronze prices; update the /this-week/ card (drops after Dec 22) AND the Orlando guide #park-day 'not yet on public sale' bullet, which has no expiry.
-- 2026-12-21 | SeaWorld SD Fun Card re-listed 65a5f33f (Dec 14 Fun Card + Limited-Time Offers reads: Holiday Sale $104.99, endsdic25, Two-Day $105.00; drops after Dec 25). Re-read from Dec 21 only if a sale is likely. SA season pass (Nov 29) and BGW Fun Card (Nov 20) readable now: same re-list pattern. P3: '$105' not '$105.00'.
+- 2026-12-21 | SeaWorld SD Fun Card re-listed 65a5f33f (Dec 14 Fun Card + Limited-Time Offers reads: Holiday Sale $104.99, endsdic25, Two-Day $105.00; drops after Dec 25). Re-read from Dec 21 only if a sale is likely. SA season pass (Nov 29) and BGW Fun Card (Nov 20) readable now: same re-list pattern.
 - 2026-12-23 | DC Step Afrika! card: no price/runtime/ages readable (arenastage.org redirects to a ticket session, no retry); card drops Dec 23 (drop this line then).
 - 2026-12-29 | Orlando kids (dfb0ec12): prices read Dec 11-16; calculator calls them older from Dec 25 (Leu, Mennello) / Dec 29. LEGOLAND $69 offer ends Jan 3 and GoParkDay Disney range (Nov 17) are in the glance box + park table: re-read by Jan 3.
 - 2026-12-18 | Club Med (held q/G09w-clubmed, persona 3.4 unpriced): release if O56 yes, rebuild from docs/research/deal-checks-2026-12-11-club-med-reread.md; book-by Jan 5 (live page says Jan 4: conflict); moot after Jan 5; next re-read from Dec 18.
-- 2026-12-19 | Six Flags Gold-at-Silver: all 3 (GAd, FT, GAm) book by Dec 27. Daily pages: FT $35 read Dec 11 (from Dec 18), GAm read Dec 20: still no day price, so no post ($69 kept dated Dec 5). P3: name the ended offer in 'Earlier offers'.
+- 2026-12-19 | Six Flags Gold-at-Silver: all 3 (GAd, FT, GAm) book by Dec 27. Daily pages: FT $35 read Dec 11 (from Dec 18), GAm read Dec 20: still no day price, so no post ($69 kept dated Dec 5).
 - 2027-01-02 | NYC Grand Central Holiday Train Show (/this-week/ item, read Dec 6): expires Jan 3; re-read from Jan 2, extend toward Feb 21 if listed.
 - 2026-12-24 | Beaches sale page (read Dec 10, 17): still no book-by, travel window or family rate; card only with an observed family-of-4 rate.
 - 2026-12-30 | Orlando kids: Leu 'Free on Jan 4' (table) and 'Next listed free day: January 4' (details) are hand-typed: re-read leugardens.org Admission-Hours and set the next one before Jan 4.
