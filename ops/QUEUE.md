@@ -22,7 +22,7 @@ Counts: code only, daily (resort-status.json); first run each ET day updates sta
 
 ## G20 Room-setup pages by city (owner D60, 11-28)
 open · L (M per city) · owner: D60 Approved · gate: D8 budget
-Model: tools/page-generation/room-setups-page.mjs (a city = a new <city>-room-setups.json with a `page` block in ROOM_SETUP_FILES). Live (SHAs, P3s, unread lists: ops/runs): NYC, Chicago, Orlando, LV, SD, Boston (next price pull: fix `match` for "... by Marriott" titles; Tudor Wharf rooms from Dec 19), DC 42cc2fb6. Next city: from room-setups-cities-demand-2026-11-28.md. Lead with suites, kitchens, 2-bedroom units. Store the source's exact words per room fact (NYC lesson). NYC: add Broadway Plaza, Kixby. Orlando rooms page only: the LV price wording as a test (1 page; the other 5 wait for A6).
+Model: tools/page-generation/room-setups-page.mjs (a city = a new <city>-room-setups.json with a `page` block in ROOM_SETUP_FILES). Live (SHAs, P3s, unread lists: ops/runs): NYC, Chicago, Orlando, LV, SD, Boston (next price pull: fix `match` for "... by Marriott" titles; Tudor Wharf rooms from Dec 19), DC 42cc2fb6. Next city: from room-setups-cities-demand-2026-11-28.md. Lead with suites, kitchens, 2-bedroom units. Store source words per room fact. NYC: add Broadway Plaza, Kixby. Orlando rooms page only: the LV price wording as a test (1 page; the other 5 wait for A6).
 
 ## G18 Hotel prices: weekend + holiday samples (owner D39, 11-05)
 open · M · owner: D39 Approved (all hotel pages) · gate: D8 budget
