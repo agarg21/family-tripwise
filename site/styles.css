@@ -3684,6 +3684,7 @@ details.detail-card.hotel-card:not([open]) { row-gap: 0; }
 .ski-rain-day { display: block; white-space: nowrap; }
 .ski-page .page-hero p.ski-rain-lead { margin: var(--s-3) 0 var(--s-4); color: var(--c-ink); }
 @media (min-width: 361px) { .ski-rain-table small a { white-space: nowrap; } }
+@media (max-width: 600px) { main.ski-page.brand-hero-beside figure.hero-photo img { aspect-ratio: 5 / 3; } }
 .ski-region-outlook { margin: 0 0 var(--s-3); }
 .ski-row-outlook { display: block; margin-top: var(--s-1); font-size: var(--t-sm); color: var(--c-ink-muted); }
 .ski-row-outlook strong { color: var(--c-coral-700); }

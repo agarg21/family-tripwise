@@ -69,9 +69,9 @@
   const wet = [...rainy].sort((a, b) => b.likely.length - a.likely.length || a.date.localeCompare(b.date)).slice(0, 2).sort((a, b) => a.date.localeCompare(b.date));
   // A day some time zones have already finished, or some forecasts leave out, never counts as dry everywhere.
   const shared = all.filter((d) => d.n === got.length);
-  const maybe = shared.filter((d) => !d.likely.length && d.possible.length), dry = shared.filter((d) => !d.likely.length && !d.possible.length);
+  const maybe = all.filter((d) => !d.likely.length && d.possible.length), dry = shared.filter((d) => !d.likely.length && !d.possible.length);
   const cold = coldest(got);
-  const lead = wet.length ? `<strong>Rain likely:</strong> ${wet.map((d, i) => `${e(named(d))} at ${d.likely.length}${i ? "" : ` of ${d.n}\u00a0resorts`}${mostly(d.likely)}`).join("; ")}${rainy.length > 2 ? `; and ${rainy.length - 2} more ${rainy.length === 3 ? "day" : "days"} below` : ""}.`
+  const lead = wet.length ? `<strong>Rain likely:</strong> ${wet.map((d, i) => `${e(named(d))} at ${d.likely.length}${i ? "" : ` of ${got.length}\u00a0resorts`}${mostly(d.likely)}`).join("; ")}${rainy.length > 2 ? `; and ${rainy.length - 2} more ${rainy.length === 3 ? "day" : "days"} below` : ""}.`
     : whole && shared.length ? `<strong>No rain likely</strong> at any of ${got.length} resorts through ${e(named(shared[shared.length - 1]))}.` : "";
   const points = [
     dry.length && whole ? `<strong>No rain in the forecast at any resort:</strong> ${e(join(dry.map(named)))}.` : "",
@@ -88,7 +88,7 @@
     if (some.length) lines.push(`<small>Possible: ${some.map((d) => `${e(day(d))}\u00a0(${d.possible.length})`).join(", ")}</small>`);
     // Mostly dry region: one line under its heading instead of the same words on every row.
     const none = group.filter((r) => r.rain.none);
-    if (none.length > group.length / 2 && none.length > 1) regions[region] = `No rain in the forecast through ${e(none.map((r) => r.days[r.days.length - 1]).reduce((a, b) => (b.date < a.date ? b : a)).name)}, unless a resort's line says so.`;
+    if (none.length > group.length / 2 && none.length > 1) regions[region] = `No rain in the forecast through ${e(none.map((r) => r.days[r.days.length - 1]).reduce((a, b) => (b.date < a.date ? b : a)).name)}, unless noted.`;
     return `<tr><th scope="row"><a href="#${region.toLowerCase().replace(/[^a-z]+/g, "-")}-title">${e(region)}</a></th><td>${lines.join("")}</td><td><span class="ski-rain-day">${degF(c.d.feels)}F</span><small>${e(day(c.d))}, ${link(c.r)}</small></td></tr>`;
   }).join("");
   const oldest = got.map((r) => r.f.fetched_at).reduce((a, b) => (Date.parse(b) < Date.parse(a) ? b : a));
@@ -98,7 +98,7 @@
     const { likely, possible, none } = r.rain, c = coldestDay(r.days), names = (a) => a.map(day).join(", ");
     const wetLine = likely.length ? `<strong>Rain likely ${e(names(likely))}</strong>${possible.length ? `; possible ${e(names(possible))}` : ""}` : possible.length ? `Rain possible ${e(names(possible))}`
       : !none ? "Forecast incomplete" : regions[r.region] ? "" : `No rain through ${e(day(r.days[r.days.length - 1]))}`;
-    const coldLine = c.feels < 0 ? `feels like ${degF(c.feels)}F ${e(day(c))}` : "";
+    const coldLine = c.feels < 0 ? `can feel like ${degF(c.feels)}F ${e(day(c))}` : "";
     return [r.slug, wetLine && coldLine ? `${wetLine} · ${coldLine}` : wetLine || coldLine.replace(/^./, (x1) => x1.toUpperCase())];
   }));
   return { lead, points, rows, resorts, regions, read: `${short(etDay(oldest))} from ${etTime(oldest)} ET`, missing: list.length - got.length };

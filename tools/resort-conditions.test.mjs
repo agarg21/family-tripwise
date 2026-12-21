@@ -1298,7 +1298,7 @@ test("SC6 ski hub outlook: rain and cold by region, script only, never from an o
   assert.match(txt(o.rows), /Rockies None likely \u221239\u00b0F/);
   assert.equal(txt(o.resorts.a), "Rain likely Thu 24");
   assert.equal(txt(o.resorts.b), "Rain possible Wed 23, Thu 24");
-  assert.equal(txt(o.resorts.c), "No rain through Thu 24 \u00b7 feels like \u221239\u00b0F Wed 23");
+  assert.equal(txt(o.resorts.c), "No rain through Thu 24 \u00b7 can feel like \u221239\u00b0F Wed 23");
   assert.equal(txt(hubOutlook([{ ...list[0], f: fc(day("2026-12-23", rain(49)), day("2026-12-24", rain(100))) }], at).resorts.a), "Rain likely Thu 24; possible Wed 23");
   assert.equal(hubOutlook(list, new Date("2026-12-22T01:30:00Z")), null, "12 hours after the fetch");
   assert.equal(hubOutlook([list[0], { ...list[1], f: undefined }, { ...list[2], f: undefined }], at), null, "under half the resorts");
@@ -1308,7 +1308,7 @@ test("SC6 ski hub outlook: rain and cold by region, script only, never from an o
   const dry = hubOutlook([list[2], c("d", fc(day("2026-12-23"), day("2026-12-24"))), c("g", fc(day("2026-12-23"), day("2026-12-24"))), c("u", blank), c("m", undefined)], at);
   assert.match(txt(dry.regions.Rockies), /^No rain in the forecast through Thu, Dec 24, unless/);
   assert.equal(dry.resorts.d, "");
-  assert.equal(txt(dry.resorts.c), "Feels like \u221239\u00b0F Wed 23");
+  assert.equal(txt(dry.resorts.c), "Can feel like \u221239\u00b0F Wed 23");
   assert.equal(dry.resorts.u, "Forecast incomplete");
   assert.equal(dry.resorts.m, "No current forecast");
   assert.equal(dry.missing, 1);
@@ -1321,7 +1321,7 @@ test("SC6 ski hub outlook: rain and cold by region, script only, never from an o
   const five = new Date("2026-12-21T22:00:00Z"), later = (f) => ({ ...f, fetched_at: "2026-12-21T20:00:00Z" });
   const west = r("w", "Pacific Northwest", later(fc(day("2026-12-21", rain(90)), day("2026-12-22"), day("2026-12-23"))), { tz: "America/Los_Angeles" });
   const pm = hubOutlook([west, r("a", "Northeast", later(fc(day("2026-12-21"), day("2026-12-22"), day("2026-12-23"))))], five);
-  assert.match(txt(pm.lead), /^Rain likely: Mon, Dec 21 at 1 of 1 resorts, Pacific Northwest\.$/);
+  assert.match(txt(pm.lead), /^Rain likely: Mon, Dec 21 at 1 of 2 resorts, Pacific Northwest\.$/);
   assert.equal(hubOutlook([r("z", "Rockies", fc(day("2027-99-99"), day("2027-99-98")))], at), null, "an impossible date");
   // The built page never states a forecast; the script draws it and hides it once it is old.
   const f = { generated_at: "2026-12-21T13:30:00Z", resorts: Object.fromEntries(hubConfig().map((x) => [x.feed_key, { forecast: { ...fc(day("2026-12-23"), day("2026-12-24", rain(100))), basis: "long" } }])) };
