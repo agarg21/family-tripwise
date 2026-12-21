@@ -91,6 +91,20 @@
   }));
   return { lead, points, rows, resorts, read: `${etTime(oldest)} ET ${short(etDay(oldest))}`, missing: list.length - got.length };
 }
+  function hubSection(o, nws) {
+  return `<section class="container page-section ski-days" aria-labelledby="ski-rain-title">
+        <h2 id="ski-rain-title">Rain and cold this week, by region</h2>
+        <ul>${o.points}</ul>
+        <div class="holiday-table-wrap">
+          <table class="holiday-table ski-days-table ski-rain-table">
+            <caption>Resorts with rain likely from 9am to 4pm: a 60% chance or more, and no snow in it. "Possible" is a lower chance or a rain and snow mix.</caption>
+            <thead><tr><th scope="col">Region</th><th scope="col">Rain likely</th><th scope="col">Coldest it can feel</th></tr></thead>
+            <tbody>${o.rows}</tbody>
+          </table>
+        </div>
+        <p class="holiday-source"><a href="${e(nws)}">National Weather Service</a> forecasts, read ${e(o.read)} or later${o.missing ? `; ${o.missing} ${o.missing === 1 ? "resort has" : "resorts have"} no current forecast` : ""}. They can change: check the resort's page before you go.</p>
+      </section>`;
+}
   function hubForecast(f) {
   const only = (o, keys) => Object.fromEntries(keys.filter((k) => o?.[k] !== undefined).map((k) => [k, o[k]]));
   return { ...only(f, ["fetched_at", "source_url"]), ...(Array.isArray(f.days) ? { days: f.days.map((d) => only(d, HUB_DAY_KEYS)) } : {}) };
@@ -105,12 +119,9 @@
     const key = JSON.stringify(o);
     if (key === drawn) return;
     drawn = key;
-    el("ski-rain").hidden = !o;
+    el("ski-rain").innerHTML = o ? hubSection(o, main.dataset.nws) : "";
     el("ski-rain-lead").hidden = !(o && o.lead);
     el("ski-rain-lead").innerHTML = o && o.lead ? o.lead + ' <a href="#ski-rain-title">By region</a>' : "";
-    el("ski-rain-points").innerHTML = o ? o.points : "";
-    el("ski-rain-rows").innerHTML = o ? o.rows : "";
-    el("ski-rain-read").textContent = o ? "read " + o.read + " or later" + (o.missing ? "; " + o.missing + (o.missing === 1 ? " resort has" : " resorts have") + " no current forecast" : "") : "";
     for (const cell of document.querySelectorAll("[data-ski-row]")) cell.innerHTML = (o && o.resorts[cell.dataset.skiRow]) || "";
   };
   draw();

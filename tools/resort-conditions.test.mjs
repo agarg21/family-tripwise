@@ -1297,6 +1297,7 @@ test("SC6 ski hub outlook: rain and cold by region, script only, never from an o
   assert.match(txt(o.rows), /Northeast Thu, Dec 24: 1 of 2 \(\+1 possible\) Possible: Wed, Dec 23 \(1 of 2\) 18\u00b0F/, "a mix or a 49% chance is only possible");
   assert.match(txt(o.rows), /Rockies None likely \u221239\u00b0F/);
   assert.match(txt(o.resorts.a), /^Rain likely Thu, Dec 24$/);
+  assert.match(txt(hubOutlook([{ ...list[0], f: fc(day("2026-12-23", rain(49)), day("2026-12-24", rain(100))) }], at).resorts.a), /^Rain likely Thu, Dec 24 ?; possible Wed, Dec 23$/);
   assert.match(txt(o.resorts.b), /^Rain possible Wed, Dec 23 and Thu, Dec 24$/);
   assert.match(txt(o.resorts.c), /^No rain forecast through Thu, Dec 24 \u00b7 Can feel like \u221239\u00b0F Wed, Dec 23$/);
   assert.equal(hubOutlook(list, new Date("2026-12-22T01:30:00Z")), null, "12 hours after the fetch");
@@ -1310,22 +1311,22 @@ test("SC6 ski hub outlook: rain and cold by region, script only, never from an o
   const f = { generated_at: "2026-12-21T13:30:00Z", resorts: Object.fromEntries(hubConfig().map((x) => [x.feed_key, { forecast: { ...fc(day("2026-12-23"), day("2026-12-24", rain(100))), basis: "long" } }])) };
   const html = resortHub(resortData(), "2026-12-21", f);
   assert.doesNotMatch(visible(html), /Rain likely:|Dec 24/);
-  assert.match(html, /<section id="ski-rain"[^>]* hidden>/);
+  assert.match(html, /<div id="ski-rain"><\/div>/);
   assert.doesNotMatch(html, /&quot;basis&quot;/);
   assert.doesNotMatch(resortHub(resortData(), "2026-12-21"), /&quot;f&quot;:/, "the committed page holds no forecast");
   const config = html.match(/data-ski-outlook="([^"]+)"/)[1].replaceAll("&quot;", '"').replaceAll("&#39;", "'").replaceAll("&lt;", "<").replaceAll("&gt;", ">").replaceAll("&amp;", "&");
   const els = {}, el = (id) => (els[id] ??= { hidden: true, innerHTML: "", textContent: "" });
   const cell = { dataset: { skiRow: "okemo" }, innerHTML: "" };
   let clock = at.getTime(), tick = null, asked = 0;
-  vm.runInNewContext(hubClientScript(), { document: { hidden: false, querySelector: () => ({ dataset: { skiOutlook: config } }), querySelectorAll: () => [cell], getElementById: el },
+  vm.runInNewContext(hubClientScript(), { document: { hidden: false, querySelector: () => ({ dataset: { skiOutlook: config, nws: "https://www.weather.gov/" } }), querySelectorAll: () => [cell], getElementById: el },
     fetch: async () => { asked += 1; throw new Error("offline"); }, setInterval: (fn, ms) => { if (ms === 60000) tick = fn; },
     Date: class extends Date { constructor(...a) { super(...(a.length ? a : [clock])); } static now() { return clock; } }, JSON, Set, Map, Number, String, Object, Math, Array });
-  assert.equal(els["ski-rain"].hidden, false);
+  assert.match(txt(els["ski-rain"].innerHTML), /National Weather Service forecasts, read 8:26am ET Dec 21 or later\. They can change/);
   assert.match(txt(cell.innerHTML), /^Rain likely Thu, Dec 24$/);
   assert.equal(asked, 0, "a forecast under 3 hours old needs no request");
   clock += 13 * 3600e3;
   tick();
-  assert.equal(els["ski-rain"].hidden, true);
+  assert.equal(els["ski-rain"].innerHTML, "");
   assert.equal(els["ski-rain-lead"].hidden, true);
   assert.equal(cell.innerHTML, "");
 });

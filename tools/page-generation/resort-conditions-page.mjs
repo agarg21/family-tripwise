@@ -1143,6 +1143,21 @@ export function hubOutlook(list, now = new Date()) {
   }));
   return { lead, points, rows, resorts, read: `${etTime(oldest)} ET ${short(etDay(oldest))}`, missing: list.length - got.length };
 }
+/** The hub's outlook section, written by the page script only (the built page has an empty box). */
+export function hubSection(o, nws) {
+  return `<section class="container page-section ski-days" aria-labelledby="ski-rain-title">
+        <h2 id="ski-rain-title">Rain and cold this week, by region</h2>
+        <ul>${o.points}</ul>
+        <div class="holiday-table-wrap">
+          <table class="holiday-table ski-days-table ski-rain-table">
+            <caption>Resorts with rain likely from 9am to 4pm: a 60% chance or more, and no snow in it. "Possible" is a lower chance or a rain and snow mix.</caption>
+            <thead><tr><th scope="col">Region</th><th scope="col">Rain likely</th><th scope="col">Coldest it can feel</th></tr></thead>
+            <tbody>${o.rows}</tbody>
+          </table>
+        </div>
+        <p class="holiday-source"><a href="${e(nws)}">National Weather Service</a> forecasts, read ${e(o.read)} or later${o.missing ? `; ${o.missing} ${o.missing === 1 ? "resort has" : "resorts have"} no current forecast` : ""}. They can change: check the resort's page before you go.</p>
+      </section>`;
+}
 /** What the hub script needs per resort; the forecast only when the deploy step has a feed. */
 export function hubConfig(data = resortData(), today = easternDate(), feed = null) {
   return hubRows(data, today).map(({ slug, name, region }) => {
@@ -1168,6 +1183,7 @@ ${Object.entries(fns).map(([k, v]) => `  const ${k} = ${v};`).join("\n")}
   ${skiDays}
   ${rainDays}
   ${hubOutlook}
+  ${hubSection}
   ${hubForecast}
   const main = document.querySelector("[data-ski-outlook]");
   if (!main) return;
@@ -1179,12 +1195,9 @@ ${Object.entries(fns).map(([k, v]) => `  const ${k} = ${v};`).join("\n")}
     const key = JSON.stringify(o);
     if (key === drawn) return;
     drawn = key;
-    el("ski-rain").hidden = !o;
+    el("ski-rain").innerHTML = o ? hubSection(o, main.dataset.nws) : "";
     el("ski-rain-lead").hidden = !(o && o.lead);
     el("ski-rain-lead").innerHTML = o && o.lead ? o.lead + ' <a href="#ski-rain-title">By\u00a0region</a>' : "";
-    el("ski-rain-points").innerHTML = o ? o.points : "";
-    el("ski-rain-rows").innerHTML = o ? o.rows : "";
-    el("ski-rain-read").textContent = o ? "read " + o.read + " or later" + (o.missing ? "; " + o.missing + (o.missing === 1 ? " resort has" : " resorts have") + " no current forecast" : "") : "";
     for (const cell of document.querySelectorAll("[data-ski-row]")) cell.innerHTML = (o && o.resorts[cell.dataset.skiRow]) || "";
   };
   draw();
@@ -1236,7 +1249,7 @@ ${list.map((r) => `              <tr><th scope="row"><a href="./${e(r.slug)}-con
         </div>
       </section>`;
   }).filter(Boolean).join("\n");
-  const body = `    <main id="main" class="holiday-page ski-page" data-ski-outlook="${e(JSON.stringify(hubConfig(data, today, feed)))}">
+  const body = `    <main id="main" class="holiday-page ski-page" data-nws="https://www.weather.gov/" data-ski-outlook="${e(JSON.stringify(hubConfig(data, today, feed)))}">
       <section class="page-hero ski-hero">
         <div class="container">
           <p class="eyebrow">Ski conditions · ${rows.length} US resorts</p>
@@ -1247,18 +1260,7 @@ ${list.map((r) => `              <tr><th scope="row"><a href="./${e(r.slug)}-con
           <nav class="ski-links ski-regions" aria-label="Regions">${REGIONS.filter((reg) => rows.some((r) => r.region === reg)).map((reg) => `<a class="button secondary" href="#${reg.toLowerCase().replace(/[^a-z]+/g, "-")}-title">${e(reg)}</a>`).join("")}</nav>
         </div>
       </section>
-      <section id="ski-rain" class="container page-section ski-days" aria-labelledby="ski-rain-title" hidden>
-        <h2 id="ski-rain-title">Rain and cold this week, by region</h2>
-        <ul id="ski-rain-points"></ul>
-        <div class="holiday-table-wrap">
-          <table class="holiday-table ski-days-table ski-rain-table">
-            <caption>Resorts with rain likely from 9am to 4pm: a 60% chance or more, and no snow in it. "Possible" is a lower chance or a rain and snow mix.</caption>
-            <thead><tr><th scope="col">Region</th><th scope="col">Rain likely</th><th scope="col">Coldest it can feel</th></tr></thead>
-            <tbody id="ski-rain-rows"></tbody>
-          </table>
-        </div>
-        <p class="holiday-source"><a href="https://www.weather.gov/">National Weather Service</a> forecasts, <span id="ski-rain-read"></span>. They can change: check the resort's page before you go.</p>
-      </section>
+      <div id="ski-rain"></div>
 ${sections}
       <section class="container trust-panel" aria-label="How we check">
         <p><strong>How we check:</strong> each resort page reads the resort's public webcams about once an hour, shows the National Weather Service snow forecast, and copies kids, ticket and travel facts from the resort's own pages, each linked with the day we read it. "Kids ski free" means the resort's page names an offer; check its terms. We haven't skied these resorts.</p>
