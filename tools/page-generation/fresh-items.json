@@ -2704,6 +2704,39 @@
         "catch": "Reserve your park entry: it often fills up. No hike length or stroller note is posted.",
         "chip": "Older kids who love dinosaurs: a 5-mile hike to the tracks leaves at 1 p.m."
       }
+    },
+    {
+      "id": "nyc-chinatown-lunar-new-year-2027",
+      "type": "event",
+      "city": "New York City",
+      "title": "Lunar New Year in NYC's Chinatown: free firecracker ceremony Feb 6, parade Feb 21",
+      "when": "Firecrackers and cultural festival: Saturday, February 6, 2027, 11 a.m. to 3:30 p.m., Sara D. Roosevelt Park at Grand Street. Parade: Sunday, February 21, 1 p.m.",
+      "cost": "Free. The organizer says all its events are free and open to all.",
+      "booking": "No ticket is mentioned. Recheck the date the week before: the Chinese line on the organizer's page gives the year of the parade as 2026, but its English line and NYC Tourism say 2027.",
+      "family": "Pick one: the festival stays in one park; the parade moves through the streets. NYC Tourism has it starting on Mott Street at Hester, going down Mott, east on East Broadway, then up Forsyth to Grand Street. Our tip: firecrackers are loud, so bring ear protection for small kids. No stroller or restroom details are posted.",
+      "official_url": "https://betterchinatown.com/upcoming-events/",
+      "source_label": "Better Chinatown USA, the organizer",
+      "more_sources": [
+        {
+          "label": "organizer's 2027 dates",
+          "url": "https://betterchinatown.com/new-york-city-2027-lunar-new-year-parade-dates-announced/"
+        },
+        {
+          "label": "NYC Tourism: parade route",
+          "url": "https://www.nyctourism.com/events/lunar-new-year-parade-festival/"
+        }
+      ],
+      "observed_on": "2026-12-21",
+      "starts_on": "2027-02-06",
+      "sort_on": "2027-02-06",
+      "expires_on": "2027-02-21",
+      "third_party": false,
+      "post": {
+        "when": "Firecrackers Sat Feb 6, 11 a.m. to 3:30 p.m., Sara D. Roosevelt Park. Parade Sun Feb 21, 1 p.m.",
+        "cost": "Free, no ticket mentioned.",
+        "catch": "Firecrackers are loud: bring ear protection for small kids. No stroller or restroom details posted.",
+        "chip": "The festival stays in one park; the parade starts on Mott Street at Hester."
+      }
     }
   ]
 }
