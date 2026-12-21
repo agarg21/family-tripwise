@@ -1,6 +1,6 @@
 # Christmas Eve and Day forecast re-read (2026-12-21, about 2:10 a.m. ET)
 
-Source: the public National Weather Service pages the city pages link to (forecast.weather.gov MapClick, same five points as christmas-eve-storm-transit-2026-12-20.md), each opened once. All pages were updated between 1:51 and 1:54 a.m. ET. The site has no robots.txt (the address returns a normal web page) and its pages say `index,follow`.
+Source: the public National Weather Service pages the city pages link to (forecast.weather.gov MapClick, same five points as christmas-eve-storm-transit-2026-12-20.md), each opened once. The forecasts' own "Last Update" times run from 1:04 to 1:39 a.m. ET. The site has no robots.txt (the address returns a normal web page) and its pages say `index,follow`.
 
 **Do not use api.weather.gov for this:** its robots.txt says `Disallow: /` (read Dec 21). Five API requests were sent this run before that file was read; nothing from them is used here. The Dec 20 table came from the API.
 

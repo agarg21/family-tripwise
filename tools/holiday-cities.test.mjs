@@ -2971,9 +2971,11 @@ test("forecast (Dec 20): six cities open the answer box with a dated weather lin
   assert.match(page("chicago", "2026-12-23"), /only if it&#39;s dry \(rain chance was 100% on Dec 20\)/i);
   assert.match(page("orlando", "2026-12-22"), /Wednesday has a 40% chance and Thursday 90% \(forecast read Dec 21\)/);
   const crayola = page("orlando", "2026-12-21");
-  assert.match(crayola, /If it storms Thursday, stay indoors at Crayola \(≈\u00a0\$124 for 4 plus tax\)/);
+  assert.match(crayola, /Plan on Crayola, indoors \(≈\u00a0\$124 for 4 plus tax\)/);
   assert.match(crayola, /≈\s\$174\sfor\s4<\/strong> plus tax if rain/);
   assert.doesNotMatch(page("orlando", "2026-12-23"), /Wednesday has a 40% chance/i);
+  assert.match(page("orlando", "2026-12-23"), /90% chance of showers, maybe thunder, as of Dec 21/);
+  for (const slug of ["new-york-city", "washington-dc", "orlando"]) assert.doesNotMatch(page(slug, "2026-12-24"), /as of Dec 21|\d% chance|rain chance is|forecast read/, `${slug}: no old chance on Dec 24`);
   // Dec 21 read: Washington's line follows the day, and never sends a family to a ZooLights night that has passed.
   const dc = (day) => page("washington-dc", day).match(/Rain Dec 23 and 24:<\/strong>[^<]*/)[0];
   assert.match(dc("2026-12-21"), /see ZooLights by Tuesday/);

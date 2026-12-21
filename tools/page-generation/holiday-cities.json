@@ -2758,7 +2758,7 @@
               "steps": [
                 {
                   "at": "10 a.m.",
-                  "text": "{link:leu-by-day|a yeti hunt at Leu Gardens}, {cost:leu-by-day}: find 8 hidden yetis outdoors. Last entry is 3 p.m. Rest after it."
+                  "text": "{link:leu-by-day|a yeti hunt at Leu Gardens}, {cost:leu-by-day}: find 8 hidden yetis outdoors. Last entry is 3 p.m. Rest after it. There's a 30% chance of showers until 2 p.m. (forecast read Dec 21)."
                 },
                 {
                   "at": "5:30 p.m.",
@@ -2794,7 +2794,7 @@
               "steps": [
                 {
                   "at": "Storms?",
-                  "text": "40% chance from about 1 p.m., and 60% at night, as of Dec 21. If it storms, do {link:crayola-christmas|Crayola} instead; see If it rains below."
+                  "text": "40% chance from about 1 p.m., and 60% at night, as of Dec 21. If it turns wet, do {link:crayola-christmas|Crayola} instead; see If it rains below."
                 },
                 {
                   "at": "By day",
@@ -2859,7 +2859,13 @@
               "steps": [
                 {
                   "at": "Storms?",
-                  "text": "90% chance of showers, maybe thunder, as of Dec 21. Start with the \"Rain?\" plan below."
+                  "text": [
+                    {
+                      "text": "90% chance of showers, maybe thunder, as of Dec 21.",
+                      "until": "2026-12-23"
+                    },
+                    "If it's wet, start with the \"Rain?\" plan below."
+                  ]
                 },
                 {
                   "at": "10 a.m.",
@@ -2918,7 +2924,7 @@
               "steps": [
                 {
                   "at": "Thursday",
-                  "text": "{link:disney-springs|Disney Springs trees} and Santa, then {link:now-snowing|snow in Celebration} from 6 p.m."
+                  "text": "{link:disney-springs|Disney Springs trees} and Santa, then {link:now-snowing|snow in Celebration} from 6 p.m. Both are outdoors; if it's wet, {link:morse-christmas-eve|the Morse Museum} is free and indoors."
                 },
                 {
                   "at": "Friday",
@@ -6511,8 +6517,8 @@
         "read": "2026-12-21",
         "until": "2026-12-23",
         "label": "Rain, maybe storms, on Dec 24",
-        "box": "90% chance on Thu, 40% on Wed. If it storms Thursday, stay indoors at Crayola (≈ $124 for 4 plus tax) to 4 p.m. and skip Disney Springs. Christmas Day looks dry",
-        "plan": "Thursday, showers and possibly a thunderstorm (90% chance), high near 77: use the rain plan. Friday, partly sunny and breezy, high near 55, with no rain in the forecast, so bring coats.",
+        "box": "90% chance. Plan on Crayola, indoors (≈ $124 for 4 plus tax). Christmas Day looks dry",
+        "plan": "Thursday, showers and possibly a thunderstorm (90% chance), high near 77: use the rain plan. More showers that night (80%), so save the Celebration snow for another night. Friday, partly sunny but cooler, high near 55: bring coats.",
         "source_url": "https://forecast.weather.gov/MapClick.php?lat=28.54&lon=-81.38"
       }
     },
@@ -9894,12 +9900,32 @@
               "until": "2026-12-23",
               "steps": [
                 {
+                  "at": "Rain?",
+                  "text": [
+                    {
+                      "text": "80% chance after 1 p.m. and 100% at night (forecast read Dec 21). See ZooLights by Tuesday instead.",
+                      "until": "2026-12-21"
+                    },
+                    {
+                      "text": "80% chance after 1 p.m. and 100% at night (forecast read Dec 21). See ZooLights tonight instead.",
+                      "from": "2026-12-22",
+                      "until": "2026-12-22"
+                    },
+                    {
+                      "text": "80% chance after 1 p.m. and 100% tonight (forecast read Dec 21).",
+                      "from": "2026-12-23",
+                      "until": "2026-12-23"
+                    },
+                    "The indoor plan is under If it rains."
+                  ]
+                },
+                {
                   "at": "1 p.m.",
                   "text": "{url:https://nationalzoo.si.edu/visit|the National Zoo's animals}, free. Everyone needs an entry pass, babies too. Last entry is 3 p.m., and the zoo closes at 4. Parking is $30 ahead or $40 that day; ask if it covers the evening too."
                 },
                 {
                   "at": "5 p.m.",
-                  "text": "after a snack break, {link:zoolights|ZooLights} there, {cost:zoolights}. Buy ahead. There are no ZooLights on Dec 24 or 25."
+                  "text": "if it's dry, {link:zoolights|ZooLights} there, {cost:zoolights}. Buy ahead. There are no ZooLights on Dec 24 or 25."
                 }
               ]
             },
@@ -12821,21 +12847,21 @@
         "label": "Rain Dec 23 and 24",
         "box": [
           {
-            "text": "likely from Wed afternoon (80%) to about 1 p.m. Thu (90%), so see ZooLights by Tuesday; Christmas Day looks mostly sunny",
+            "text": "likely Wed afternoon (80%) through Thu (90%, mainly before 1 p.m.), so see ZooLights by Tuesday; Christmas Day looks mostly sunny",
             "until": "2026-12-21"
           },
           {
-            "text": "likely from Wed afternoon (80%) to about 1 p.m. Thu (90%), so see ZooLights tonight; Christmas Day looks mostly sunny",
+            "text": "likely Wed afternoon (80%) through Thu (90%, mainly before 1 p.m.), so see ZooLights tonight; Christmas Day looks mostly sunny",
             "from": "2026-12-22",
             "until": "2026-12-22"
           },
           {
-            "text": "likely from this afternoon (80%) to about 1 p.m. Thu (90%); Christmas Day looks mostly sunny",
+            "text": "likely this afternoon (80%) through Thu (90%, mainly before 1 p.m.); Christmas Day looks mostly sunny",
             "from": "2026-12-23",
             "until": "2026-12-23"
           }
         ],
-        "plan": "Thursday, rain (90% chance), mainly before 1 p.m., high near 69: use the rain plan. If it's dry after lunch, try the garden trains. Friday, mostly sunny, high near 47.",
+        "plan": "Thursday, rain (90% chance), mainly before 1 p.m., high near 69: use the rain plan. If it's dry after lunch, try the garden trains. Rain is likely again that night (60%), maybe with snow by morning. Friday, mostly sunny, high near 47.",
         "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.89&lon=-77.03"
       }
     },
@@ -13358,16 +13384,16 @@
               "label": "Wet or very cold?",
               "text": [
                 {
-                  "text": "Monday's plan is indoors. On Tuesday, swap Dyker Heights for the Columbus Circle light show. On Wednesday, skip the wall and go to Hudson Yards for Santa, indoors, at 5 p.m.",
+                  "text": "Monday's plan is indoors. On Tuesday, swap Dyker Heights for the Columbus Circle light show. On Wednesday, skip the wall and go to Hudson Yards for Santa, indoors, at 5 p.m. Wednesday's rain chance is 30% after 1 p.m. and 100% that night (forecast read Dec 21).",
                   "until": "2026-12-21"
                 },
                 {
-                  "text": "today, swap Dyker Heights for {link:columbus-circle-stars|the indoor light show at Columbus Circle}. On Wednesday, skip the wall and go to Hudson Yards for Santa, indoors, at 5 p.m.",
+                  "text": "today, swap Dyker Heights for {link:columbus-circle-stars|the indoor light show at Columbus Circle}. On Wednesday, skip the wall and go to Hudson Yards for Santa, indoors, at 5 p.m. Wednesday's rain chance is 30% after 1 p.m. and 100% that night (forecast read Dec 21).",
                   "from": "2026-12-22",
                   "until": "2026-12-22"
                 },
                 {
-                  "text": "skip the wall and go to Hudson Yards for Santa at 5 p.m. He's inside, on Level 3 of the shops.",
+                  "text": "the rain chance is 30% after 1 p.m. and 100% tonight (forecast read Dec 21). If it's wet, skip the wall and go to Hudson Yards for Santa at 5 p.m. He's inside, on Level 3 of the shops.",
                   "from": "2026-12-23",
                   "until": "2026-12-23"
                 }
@@ -13405,7 +13431,7 @@
           "label": "Dec 24 and 25",
           "in_days": true,
           "ids": [],
-          "why": "both days, {cost:herald-christmas-carousel} in tickets, or {meal:Sinigual+herald-christmas-carousel} with lunch on Christmas Day. Thursday has no paid tickets. Our estimate for 2 adults and kids 4 and 8. Other food and subway fares are extra, and the times to leave are our suggestion.",
+          "why": "both days, {cost:herald-christmas-carousel} in tickets, or {meal:Sinigual+herald-christmas-carousel} with lunch on Christmas Day. Thursday has no paid tickets if it's dry. Our estimate for 2 adults and kids 4 and 8. Other food and subway fares are extra, and the times to leave are our suggestion.",
           "until": "2026-12-24",
           "lines": [
             {
@@ -16951,8 +16977,8 @@
         "read": "2026-12-21",
         "until": "2026-12-23",
         "label": "Rain on Christmas Eve",
-        "box": "100% chance on Thu, Dec 24, and windy; no rain in the forecast for Christmas Day, high near 45",
-        "plan": "Thursday, rain (100% chance) and windy, high near 66: use the rain plan. More rain Thursday night (80%). Friday, partly sunny, high near 45, with no rain in the forecast.",
+        "box": "100% chance on Thu, Dec 24, and windy, with more rain that night; Christmas Day looks partly sunny, high near 45",
+        "plan": "Thursday, rain (100% chance) and windy, high near 66: use the rain plan. More rain Thursday night (80%). Friday, partly sunny, high near 45, no rain listed for the day.",
         "source_url": "https://forecast.weather.gov/MapClick.php?lat=40.758&lon=-73.978"
       }
     },
