@@ -16,5 +16,5 @@ Pages: /this-week/ (Orlando card), /things-to-do/orlando-with-kids.html (#park-d
 Not published: Volcano Bay pass prices (the two news sites disagree for Florida).
 
 Sums (before tax, 4 people age 3+): Bronze 4 x 599.99 = 2,399.96 (FL 1,799.96); Silver 4 x 699.99 = 2,799.96 (FL 2,319.96); Gold 3,679.96 (FL 3,199.96); Platinum 5,279.96 (FL 4,799.96); 3-day from 4 x 297 = 1,188; one day 4 x 124.99 = 499.96, Epic 4 x 139.99 = 559.96. Christmas-week 3-day $452 to $478 each = 1,808 to 1,912 (Thrill Data, read Dec 20: theme-parks-christmas-prices-2026-12-21.md).
-Break-even in 12 months at the lowest $297: Bronze 2 x 297 = 594 < 599.99 < 891, so a third trip; a second trip once tickets average over $300. Gold: a fourth trip (891 < 919.99 < 1,188). One trip never needs a pass: 478 < 599.99.
+Break-even in 12 months at the lowest $297: Bronze 2 x 297 = 594 < 599.99 < 891, so a third trip; a second trip once tickets average over $300. Gold: a fourth trip (891 < 919.99 < 1,188). Outside Florida one trip never needs a pass: 478 < 599.99. Florida Bronze (449.99) is below a Christmas-week ticket, but Epic pass visits start Jan 4 and Bronze is blocked Dec 18-31.
 Florida residents at $297: Bronze 449.99 < 594, a second trip; Gold 594 < 799.99 < 891, a third.
