@@ -28,3 +28,16 @@ The linked public pages (forecast.weather.gov, same three points) opened on Dec 
 Unread: chicago.gov New Year's Eve page (client_error), blockclubchicago.org (robots), pix11.com (client_error); no retry. NYBG's visit page still shows the 2025-26 season.
 
 ZooLights (Washington) runs Dec 18 to 23, $10 each (zoo, read Dec 9): the page suggests a dry night, Monday or Tuesday.
+
+## Second read, same evening (about 10 p.m. ET): Orlando and Chicago, for the pages
+
+| City (gridpoint) | Forecast updated | Observed |
+|---|---|---|
+| Orlando, MLB/26,68 | Dec 20 23:29Z | Tue Dec 22: 30%, high 76. Wed: "showers and thunderstorms likely", 60%, high 81; night 70%. Thu: "Showers and thunderstorms", 80%, high 77, gusts to 25 mph. Fri: "A chance of rain showers before 7am. Mostly cloudy, with a high near 56", 40% |
+| Chicago, LOT/76,73 | Dec 21 00:46Z | Mon Dec 21: 0%, high 44; night 20%, drizzle only after 3 a.m. Tue: 30%, night 90%. Wed: rain, 100%, high 60. Thu: mostly cloudy, high 29, wind 20 to 25 mph. Fri: mostly sunny, high 35 |
+
+| Source | Observed | Use |
+|---|---|---|
+| fox32chicago.com, Dec 15, 2026 (third party; names "Thursday, Dec. 31") | CTA free 10 p.m. to 4 a.m.; Franklin, LaSalle, Clark, Dearborn, State and Columbus bridges expected fully closed 11:30 p.m. to 12:30 a.m. | Chicago page, labelled |
+| secretchicago.com/chicago-nye-know-before-you-go | About Dec 31, 2025, not this year | None; the page's old Secret Chicago source for free rides is replaced by Fox 32 |
+| viainfo.net/updates/holiday-travel-reminders-christmas-and-new-years-service-updates/ | URL of the VIA notice read earlier on Dec 20 (not opened again) | San Antonio page |

@@ -1499,7 +1499,7 @@ test("New Year's Eve tables (read Dec 16): Boston and Chicago noon countdowns an
   assert.equal(4 * 36, 144);
   assert.equal(4 * 30, 120);
   assert.equal(4 * 5, 20);
-  assert.match(c, /reported free from 10 p\.m\. Dec 31 to 4 a\.m\. Jan 1 \(Secret Chicago[^<]*no 2026 notice from CTA/);
+  assert.match(c, /reported free from 10 p\.m\. Dec 31 to 4 a\.m\. Jan 1 \(Fox 32[^<]*no 2026 notice from CTA/);
   assert.match(c, /≈&nbsp;\$48 to \$68/); // noon party $20 + ZooLights $28 to $48
   for (const page of [bos, chi]) {
     const order = (html) => html.indexOf('id="new-years-eve"') < html.indexOf('id="holiday-table-title"');
@@ -2947,21 +2947,30 @@ test("the Christmas Day bullet's label links the two-day list; New York's rain p
   assert.throws(() => holidayCityPage("new-york-city", bad, "2026-12-20"), /rain_pick/);
 });
 
-test("forecast (Dec 20): NYC, Boston and DC open the answer box with a dated weather line that links the rain plan, and it leaves by itself", () => {
+test("forecast (Dec 20): five cities open the answer box with a dated weather line that links the rain plan, and it leaves by itself", () => {
   const data = holidayCitiesData();
   const page = (slug, day) => holidayCityPage(slug, data, day);
-  for (const slug of ["new-york-city", "boston", "washington-dc"]) {
+  for (const slug of ["new-york-city", "boston", "washington-dc", "orlando", "chicago"]) {
     const f = data.cities[slug].forecast, html = page(slug, f.until);
     assert.equal((html.match(/id="rain-plan"/g) ?? []).length, 1, `${slug}: one rain plan to link to`);
-    assert.match(html.slice(html.indexOf('id="holiday-answer"')), new RegExp(`<ul>\\s*<li><strong>${f.label}:</strong>[^<]*<a href="#rain-plan">See the Dec 24 and 25 rain plan</a> \\(forecast read Dec&nbsp;\\d+\\)</li>`));
+    assert.match(html.slice(html.indexOf('id="holiday-answer"')), new RegExp(`<ul>\\s*<li><strong>${f.label}:</strong>[^<]*<a href="#rain-plan">${f.link ?? "See the Dec 24 and 25 rain plan"}</a> \\(forecast read Dec&nbsp;\\d+\\)</li>`));
     assert.match(html, /<strong>Forecast:<\/strong>[^]*?National Weather Service<\/a>, read /);
     const after = new Date(Date.parse(f.until) + 864e5).toISOString().slice(0, 10);
     assert.doesNotMatch(page(slug, after), /National Weather Service|id="rain-plan"|forecast read/, `${slug}: a forecast older than its limit never shows`);
   }
-  assert.doesNotMatch(page("orlando", "2026-12-21"), /id="rain-plan"|National Weather Service/);
+  assert.doesNotMatch(page("san-diego", "2026-12-21"), /id="rain-plan"|National Weather Service/);
+  const answer = (day) => page("chicago", day).match(/Rain Dec 23, freezing Dec 24:<\/strong>[^<]*/)[0];
+  assert.match(answer("2026-12-21"), /ZooLights on Monday, the dry night/);
+  assert.match(answer("2026-12-22"), /rain tonight/);
+  assert.doesNotMatch(answer("2026-12-22"), /Monday/);
+  assert.match(page("chicago", "2026-12-21"), /Rain on Wednesday<\/strong>/);
+  assert.doesNotMatch(page("chicago", "2026-12-23"), /Rain on Wednesday|forecast read/);
+  assert.match(page("orlando", "2026-12-22"), /storms are likely Wednesday/i);
+  assert.doesNotMatch(page("orlando", "2026-12-23"), /storms are likely|forecast read/i);
   const bad = (patch) => validateForecast({ ...data.cities.boston, forecast: { ...data.cities.boston.forecast, ...patch } });
   assert.deepEqual(bad({}), []);
   assert.match(bad({ until: "2026-12-24", read: "2026-12-20" }).join(), /at most 2 days apart/);
+  assert.match(bad({ box: [{ text: "x", until: "2026-12-21" }] }).join(), /every day it shows/);
   assert.match(bad({ source_url: "https://example.com/" }).join(), /National Weather Service page/);
 });
 
@@ -2971,4 +2980,15 @@ test("New York, transit on Dec 24, 25, 31 and Jan 1 (Dec 20): labelled as a news
   assert.match(eve, /subways run a regular weekday schedule/i);
   assert.match(day, /Subways and buses run a Sunday schedule today, per <a [^>]*>a local news report<\/a> of the MTA&#39;s 2026 notice/);
   assert.match(nye, /On Jan 1, both run a Sunday schedule/);
+});
+
+test("holiday transit (Dec 20): Chicago and San Antonio show the 2026 notices, sourced", () => {
+  const data = holidayCitiesData();
+  const chi = holidayCityPage("chicago", data, "2026-12-30"), sa = holidayCityPage("san-antonio", data, "2026-12-21");
+  assert.match(chi, /six river bridges/i);
+  assert.match(chi, /fox32chicago\.com/);
+  assert.doesNotMatch(chi, /secretchicago/i);
+  assert.match(sa, /Saturday schedule Thursday and a Sunday schedule Friday/);
+  assert.match(sa, /viainfo\.net\/updates\/holiday-travel/);
+  assert.doesNotMatch(sa, /found no Christmas bus schedule/);
 });

@@ -2808,7 +2808,17 @@
             },
             {
               "label": "If it rains",
-              "text": "{link:crayola-christmas|crafts at Crayola}, open to 8 p.m. through Dec 23, {cost:crayola-christmas} plus tax. It's in our Dec 24 plan too, so don't do it twice."
+              "text": [
+                {
+                  "text": "storms are likely Wednesday (60%) and Thursday (80%; forecast read Dec 20). On Wednesday, do {link:crayola-christmas|crafts at Crayola}, open to 8 p.m., {cost:crayola-christmas} plus tax. Then on Thursday, swap our plan's Crayola stop for {link:morse-christmas-eve|the free Morse Museum}, better for age 8 than age 4, we think.",
+                  "until": "2026-12-22"
+                },
+                {
+                  "text": "{link:crayola-christmas|crafts at Crayola}, open to 8 p.m. through Dec 23, {cost:crayola-christmas} plus tax. It's in our Dec 24 plan too, so don't do it twice.",
+                  "from": "2026-12-23",
+                  "until": "2026-12-23"
+                }
+              ]
             },
             {
               "label": "Swap in a light trail",
@@ -6473,6 +6483,14 @@
             "url": "https://dezerlandpark.com/attractions/"
           }
         ]
+      },
+      "forecast": {
+        "read": "2026-12-20",
+        "until": "2026-12-22",
+        "label": "Storms on Christmas Eve",
+        "box": "80% chance on Thu, Dec 24, and 60% on Wed; Christmas Day is cooler, high near 56",
+        "plan": "Thursday, showers and thunderstorms (80% chance), high near 77: use the rain plan, and check that the outdoor snow in Celebration is still on before you drive. Friday, a 40% chance of showers before 7 a.m., then mostly cloudy, high near 56.",
+        "source_url": "https://forecast.weather.gov/MapClick.php?lat=28.54&lon=-81.38"
       }
     },
     "san-antonio": {
@@ -6841,7 +6859,7 @@
             },
             {
               "label": "No car?",
-              "text": "stay downtown on Thursday: the {link:tower-christmas|Tower}, the Alamo and the boat. Book a ride to the zoo on Friday; we found no Christmas bus schedule for this year.",
+              "text": "stay downtown on Thursday: the {link:tower-christmas|Tower}, the Alamo and the boat. {url:https://www.viainfo.net/updates/holiday-travel-reminders-christmas-and-new-years-service-updates/|VIA buses} run a Saturday schedule Thursday and a Sunday schedule Friday, the agency says, so check your route, or book a ride to the zoo.",
               "fold": true
             },
             {
@@ -9349,7 +9367,7 @@
           },
           {
             "label": "Getting downtown",
-            "text": "the organizer suggests VIA buses, rideshare or a public garage, and says to check street closures first."
+            "text": "the organizer suggests VIA buses, rideshare or a public garage, and says to check street closures first. VIA runs a Saturday schedule on Dec 31 and a Sunday schedule on Jan 1, so check your last bus home."
           },
           {
             "label": "Skating instead",
@@ -9389,6 +9407,10 @@
           {
             "label": "The DoSeum",
             "url": "https://www.thedoseum.org/hours-directions"
+          },
+          {
+            "label": "VIA Metropolitan Transit holiday service (Dec 17; read Dec 20)",
+            "url": "https://www.viainfo.net/updates/holiday-travel-reminders-christmas-and-new-years-service-updates/"
           }
         ]
       },
@@ -17005,6 +17027,20 @@
               ]
             },
             {
+              "label": "Rain on Wednesday",
+              "text": [
+                {
+                  "text": "the chance is 100% (forecast read Dec 20). Monday is the only dry night of the three, so see {link:zoolights|ZooLights} then: ≈ $80 for 4 if you buy that day. Keep Wednesday for the indoor flower show.",
+                  "until": "2026-12-21"
+                },
+                {
+                  "text": "the chance is 100%, and 90% tonight (forecast read Dec 20). Keep Wednesday for the indoor flower show. Staying past Christmas? {link:zoolights|ZooLights} reopens Dec 26.",
+                  "from": "2026-12-22",
+                  "until": "2026-12-22"
+                }
+              ]
+            },
+            {
               "label": "Got your own skates?",
               "text": [
                 {
@@ -19877,7 +19913,11 @@
           },
           {
             "label": "Getting home late",
-            "text": "CTA buses and trains are reported free from 10 p.m. Dec 31 to 4 a.m. Jan 1 (Secret Chicago; Metra and Pace not mentioned). We found no 2026 notice from CTA itself, so check before you go."
+            "text": "CTA buses and trains are reported free from 10 p.m. Dec 31 to 4 a.m. Jan 1 (Fox 32, Dec 15; we saw nothing on Metra or Pace). We found no 2026 notice from CTA itself, so check before you go."
+          },
+          {
+            "label": "Staying for midnight",
+            "text": "six river bridges (Franklin, LaSalle, Clark, Dearborn, State and Columbus) are expected to close to cars and walkers from 11:30 p.m. to 12:30 a.m., per Fox 32. Pick your side of the river before then."
           }
         ],
         "read": "2026-12-16",
@@ -19907,8 +19947,8 @@
             "url": "https://navypier.org/pier-events/new-years-eve-fireworks/"
           },
           {
-            "label": "Secret Chicago (free CTA rides)",
-            "url": "https://secretchicago.com/chicago-transit-authority-molson-coors-free-nye-rides-2026/"
+            "label": "Fox 32 Chicago, Dec 15 (free rides, bridges; read Dec 20)",
+            "url": "https://www.fox32chicago.com/news/chicago-new-years-eve-2026-fireworks-closures"
           }
         ]
       },
@@ -20226,6 +20266,25 @@
           }
         ],
         "under_note": "* Usual Friday times. The Park District lists both conservatories open on Christmas Day but gives no hours for it. One page has Lincoln Park open to 5 p.m.; we use the earlier time."
+      },
+      "forecast": {
+        "read": "2026-12-20",
+        "until": "2026-12-22",
+        "label": "Rain Dec 23, freezing Dec 24",
+        "box": [
+          {
+            "text": "100% chance of rain on Wed, so see ZooLights on Monday, the dry night; high near 29 on Christmas Eve",
+            "until": "2026-12-21"
+          },
+          {
+            "text": "rain tonight (90%) and Wed (100%), so keep to indoor plans; high near 29 on Christmas Eve",
+            "from": "2026-12-22",
+            "until": "2026-12-22"
+          }
+        ],
+        "link": "See the Dec 24 and 25 cold-weather plan",
+        "plan": "Thursday, mostly cloudy and windy, high near 29: eat lunch indoors, not at the outdoor market. Friday, mostly sunny, high near 35.",
+        "source_url": "https://forecast.weather.gov/MapClick.php?lat=41.88&lon=-87.63"
       }
     },
     "boston": {
