@@ -67,6 +67,16 @@ Feed: `https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.js
   "Snow forecast: about 2 in next 24 h, 5 in next 3 days (National Weather Service, updated 4:18 pm ET)",
   linked to `source_url`; 0 in reads "No snow in the forecast for the next 3 days". Never call it
   measured snow or a resort report.
+- Ski-day outlook (snowcam 9539e17, 2026-12-21): the `forecast` block may also carry `"elev_ft": 2159`, `"days_basis": "..."` and
+  `"days": [{"date": "2026-12-24", "temp_high_f": 56, "temp_low_f": 54, "wind_chill_low_f": 54, "wind_max_mph": 21,
+  "gust_max_mph": 38, "precip_chance_pct": 100, "precip": ["rain"]}, ...]` (first 3 days also `"snow_in": 0.4`): up to 7 days, today first (tomorrow
+  first from 3 pm at the resort). Temperature, wind chill, wind, chance and kind of precipitation are for 9 am to 4 pm local time;
+  `snow_in` is midnight to midnight and comes for the first 3 days only. `gust_max_mph`, `precip_chance_pct`, `precip` (any of rain,
+  snow, sleet, freezing rain) and `snow_in` are left out when the forecast has none or does not say: a missing `snow_in` is unknown,
+  not zero. Same source, `source_url`, `fetched_at` and 12-hour rule as the rest of the block, so show it as a forecast, never as a
+  measurement. `elev_ft` is the height the numbers are for: say it, since the summit is usually colder and windier. A `date` before
+  today at the resort must drop by the visitor's clock. Example: "Thu, Dec 24: 54 to 56°F, rain (100%), gusts to 38 mph, at
+  2,159 ft". Do not turn a wind chill into safety advice without an official source.
 - Observed snow (snowcam 0b87ad5, 2026-12-19): each resort in the lower 48 may carry
   `"observed_snow": {"snow_24h_in": 6.3, "period_end": "2026-12-19T12:00:00+00:00", "fetched_at": "...",
   "source": "NOAA National Gridded Snowfall Analysis", "source_url": "https://www.nohrsc.noaa.gov/snowfall/", "basis": "..."}`:
