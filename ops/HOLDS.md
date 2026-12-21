@@ -15,12 +15,12 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-11-28 | Killington: day $ unread. Stratton: code reader denied since 11-26 (opened Dec 5; season line stays).
 - 2027-01-04 | Orlando Science Center Cosmic Concerts (WFTV: Sat Jan 16, 6:30, 8, 9:30 p.m.; not under 12): osc.org page still showed fall dates Dec 20; card for teens only once its page says 2027.
 - 2027-02-01 | SA kids: Morgan's closed Nov 2-Feb 26, reopens Feb 27 (park-hours list read Dec 6, live 9d8f1be4; /calendar/ fetch not granted); re-read before reopening. SA teens: Holiday in the Park line drops by Jan 5.
-- 2026-12-20 | Boston: rink $ come from guides ($10 or $12; bostonfrogpond.com client error Dec 18, no retry). Museum of Illusions $ = two undated guides ($67 to $109 for 4): replace with its ticket page if readable.
-- 2026-12-15 | SA: where-to-stay sources note still quotes "as low as" $8 (Dec 8): fix with that page's G13 upgrade. Hemisfair card no $ (ends Dec 31). SeaWorld SA: /tickets/ not readable (no retry); no public daily $. SA kids/teens/itin. keep dated Nov 1 'from $53.99'; next SA price try only via a new official page.
+- 2026-12-20 | Boston: rink $ from guides ($10 or $12; bostonfrogpond.com unreadable, no retry). Museum of Illusions $ from two undated guides ($67 to $109): use its ticket page if readable.
+- 2026-12-15 | SA: where-to-stay sources note still quotes "as low as" $8 (Dec 8): fix with that page's G13 upgrade. Hemisfair card no $ (ends Dec 31). SeaWorld SA: no readable daily $. SA kids/teens/itin. keep dated Nov 1 'from $53.99'; next SA price try only via a new official page.
 - 2026-12-30 | Brookfield Holiday Magic ($ hides Dec 30): re-read only if the event page changes.
 - 2026-12-25 | Mountain Creek: 'Coming Soon' Dec 18; re-read from Dec 25, mountaincreek.com only.
 - 2027-01-14 | NYC teens (ed262801, read Dec 15-16): Broadway average ($142.66, week ending Dec 13) and the 2026 MoMA/Moving Image holiday hours age out; re-read both plus Yankees tour dates.
-- 2026-12-05 | Holiday Valley: opening page still tentative Dec 4 (Dec 11); re-read from Dec 17 if code shows 0 lifts. Deer Valley ticket $ JS-only.
+- 2026-12-05 | Holiday Valley: re-read opening page if code shows 0 lifts. Deer Valley ticket $ JS-only.
 - 2026-12-23 | SD: zoo and Safari Park hours posted only to Dec 23 (read Dec 21, e8764dad): re-read both plan-your-visit pages from Dec 23 for Dec 24 on (one early re-read); Dec 25 plan line "posts no Christmas Day hours" is undated. Birch: Dec 17 copy shows $31.95/$26.95 (pages: $34.95/$29.95, Dec 4): re-read from Dec 24, then fix all 5 SD pages. Balboa parking to end 2026.
 - 2026-12-31 | DC itin. facts re-read Dec 17: from Dec 31 look for 2027 Monument closure days (nps.gov/wamo); NASM guidelines, NPS hours and NMNH visitor tips still Dec 4, NASM release Nov 20; NASM pass-release times unstated.
 - 2026-12-19 | Boston itin. facts Dec 5 (due Dec 19); Aquarium $/holiday hours, MBTA fares unknown.
@@ -68,5 +68,5 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-31 | Jan 1 to 3 plans (NYC, DC, SD; 0ff86307): AMNH, Met, zoo prices hold to Jan 3; plans leave Jan 4. Typed prices: MoMA $60, Fleet $110, SD zoo parking $16, DC zoo parking.
 - 2026-12-22 | Epic ski passes: none posted (11-28), check again.
 - 2026-12-28 | NYC First Day walk (Jan 1, hunterspointparks.org/events, read Dec 21): when sign-up opens, update the /this-week/ card and post it by Dec 31. DC rink: Dec 29-30 opening unclear (notice says Tue 28, Wed 29).
-- 2026-12-28 | SA New Year's Eve (18ac061c): The DoSeum's official 2026 party page (WebFetch asks for permission unattended; only if search shows it): $25 each? sold out? Then credit the museum. Chicken N Pickle's adult price. SA kids guide + itinerary: Dec 31 'closed' could add the party.
+- 2026-12-28 | SA New Year's Eve (18ac061c): The DoSeum's own 2026 page (only if search shows it): price, sold out? Chicken N Pickle adult $. SA kids guide + itinerary: Dec 31 'closed' could add the party.
 - 2026-12-23 | Six Flags Great America Gold page: terms quote 'renew 12/1-12/27'; watcher Dec 21 saw 1/4. Re-read season-passes (also the Dec 27 deadline).
