@@ -1,6 +1,155 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-b52ee991cf",
+      "city": "New York City",
+      "title": "Free to watch: Chinatown's 29th Lunar New Year parade on Sunday, Feb. 21, 2027, brings floats, marching bands and dragon dancers from Mott and Canal to Sara D.…",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/chinatown-lunar-new-year-firecracker-ceremony-sara-d-roosevelt-park/",
+          "published": "2026-12-21T13:40Z"
+        }
+      ],
+      "first_seen": "2026-12-21T14:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:parade,holiday"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:instagram"
+        ],
+        "actionable": [
+          "date:sunday",
+          "place:sara d roosevelt park",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "parade",
+        "holiday",
+        "new",
+        "instagram"
+      ],
+      "score": 11,
+      "priority": "normal"
+    },
+    {
+      "id": "t-1ee3596877",
+      "city": "Orlando",
+      "title": "Christmas Eve cold front to bring rain, cooler temperatures to Central Florida",
+      "links": [
+        {
+          "outlet": "News 6 ClickOrlando (local news)",
+          "url": "https://www.clickorlando.com/weather/2026/12/21/christmas-eve-cold-front-to-bring-rain-cooler-temperatures-to-central-florida/",
+          "published": "2026-12-21T11:08Z"
+        },
+        {
+          "outlet": "WESH 2 (local news)",
+          "url": "https://www.wesh.com/article/central-florida-christmas-weather-cold-front-temperature-drop/74759011",
+          "published": "2026-12-21T13:46Z"
+        }
+      ],
+      "first_seen": "2026-12-21T14:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [
+          "outlets:2"
+        ],
+        "actionable": [
+          "date:christmas eve"
+        ]
+      },
+      "matched_terms": [
+        "christmas"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-dbb7006634",
+      "city": "New York City",
+      "title": "Warm, stormy Christmas Eve weather could impact holiday travel",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/warm-stormy-christmas-eve-weather-could-impact-holiday-travel/",
+          "published": "2026-12-21T14:04Z"
+        }
+      ],
+      "first_seen": "2026-12-21T15:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:christmas,holiday"
+        ],
+        "novelty": [
+          "new",
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:christmas eve"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "holiday",
+        "new",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-6c42933a07",
+      "city": "Chicago",
+      "title": "Aboard The CTA Holiday Bus, Santa Brings Food And Holiday Cheer To Chicagoans",
+      "links": [
+        {
+          "outlet": "Block Club Chicago",
+          "url": "https://blockclubchicago.org/2026/12/21/aboard-the-cta-holiday-bus-santa-brings-food-and-holiday-cheer-to-chicagoans/",
+          "published": "2026-12-21T14:15Z"
+        }
+      ],
+      "first_seen": "2026-12-21T15:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "family:families",
+          "topic:holiday,santa"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:friday"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "kids",
+        "holiday",
+        "santa"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
