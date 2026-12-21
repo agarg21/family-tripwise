@@ -1229,7 +1229,7 @@ test("SC6 ski-day outlook: rain and coldest day lead, past days and old forecast
   assert.match(t, /Rain likely: Thu, Dec 24 \(100%\)\./, "a 49% chance is not called likely");
   assert.match(t, /Coldest: Tue, Dec 22, when wind can make it feel like \u221239\u00b0F\./);
   assert.match(t, /Forecast for 9am to 4pm at about 2,159 ft/);
-  assert.match(t, /Today Dec 21 31\u00b0 to 35\u00b0 18\u00b0 Unlikely \(5%\)/);
+  assert.match(t, /Today Dec 21 31\u00b0 to 35\u00b0 18\u00b0 5%/);
   assert.match(t, /Tue Dec 22 \u221213\u00b0 to \u221211\u00b0 \u221239\u00b0 Snow 71% ?gusts 43 mph/);
   assert.doesNotMatch(t, /gusts 21/);
   assert.match(t, /read 8:26am ET Dec 21/);

@@ -3676,6 +3676,7 @@ details.detail-card.hotel-card:not([open]) { row-gap: 0; }
 .ski-days-table td.ski-day-rain, .ski-days-table td.ski-day-cold { color: var(--c-coral-700); font-weight: 700; }
 .ski-days-table td small { font-size: var(--t-sm); font-weight: 400; color: var(--c-ink-muted); }
 @media (max-width: 400px) { .holiday-table.ski-days-table th, .holiday-table.ski-days-table td { padding: var(--s-2) var(--s-1); } }
+@media (max-width: 360px) { .holiday-table.ski-days-table th, .holiday-table.ski-days-table td { padding: var(--s-2) 2px; font-size: var(--t-sm); } }
 
 /* G13 (2026-12-15) Chicago and New York City hotels: price with nightly fee, room for 4 and parking. Phones show three columns without sideways scrolling; parking stays in each hotel card. */
 #hotel-comparison[data-glance-first] .hotel-comparison.chi-compare { min-width: 0; width: 100%; table-layout: fixed; }

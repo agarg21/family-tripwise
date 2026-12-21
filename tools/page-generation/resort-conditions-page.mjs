@@ -287,7 +287,7 @@ export function skiDaysHtml(f, r, now = new Date()) {
   const cold = days.reduce((a, b) => (b.feels < a.feels ? b : a));
   const feet = typeof f.elev_ft === "number" && f.elev_ft > 0 && f.elev_ft < 15000 ? ` at about ${Math.round(f.elev_ft).toLocaleString("en-US")} ft` : "";
   const rows = days.map((d) => {
-    const what = d.precip.length ? `${d.precip.join(" or ").replace(/^./, (c) => c.toUpperCase())}${d.pc === null ? "" : ` ${d.pc}%`}` : d.pc === null ? "Not given" : `Unlikely (${d.pc}%)`;
+    const what = d.precip.length ? `${d.precip.join(" or ").replace(/^./, (c) => c.toUpperCase())}${d.pc === null ? "" : ` ${d.pc}%`}` : d.pc === null ? "Not given" : `${d.pc}%`;
     const temps = d.low === d.high ? deg(d.high) : `${deg(d.low)} to ${deg(d.high)}`;
     return `<tr><th scope="row">${d.today ? "Today" : e(d.name.split(",")[0])} <small>${e(d.name.split(", ")[1])}</small></th><td>${temps}</td><td${d.feels < 0 ? ` class="ski-day-cold"` : ""}>${deg(d.feels)}</td><td${d.wet && d.pc >= 60 ? ` class="ski-day-rain"` : ""}>${e(what)}${d.gust ? `<br><small>gusts\u00a0${d.gust}\u00a0mph</small>` : ""}</td></tr>`;
   }).join("");
