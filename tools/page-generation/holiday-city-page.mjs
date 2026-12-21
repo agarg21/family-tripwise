@@ -55,6 +55,7 @@ export function validateHolidayCity(city) {
   for (const ev of city.events) {
     for (const key of ["id", "name", "place", "dates", "cost_note", "extra", "watch"]) if (!ev[key]) errors.push(`${ev.id}: missing ${key}`);
     for (const key of ["start_on", "end_on", "observed_on"]) if (!ISO.test(ev[key] ?? "")) errors.push(`${ev.id}: bad ${key}`);
+    if (ev.cost_label_until && !(ev.cost_label && ev.cost_label_until.text && ISO.test(ev.cost_label_until.until ?? ""))) errors.push(`${ev.id}: cost_label_until needs cost_label, text and an ISO until`);
     if (/\$\d/.test(ev.cost_label ?? "") && ageDays(priceReadOn(ev), ev.end_on) > MAX_PRICE_AGE_DAYS) errors.push(`${ev.id}: cost_label holds a price that goes stale before end_on`);
     if (!ev.kids?.length) errors.push(`${ev.id}: kid lines`);
     if (priced(ev) && !(ev.cost_high >= ev.cost_low)) errors.push(`${ev.id}: cost range`);
@@ -675,7 +676,8 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   if (errors.length) throw new Error(`holiday-cities.json ${slug}: ${errors.join("; ")}`);
   const path = holidayCityPath(slug);
   const url = `https://familytripwise.com/${path}`;
-  const events = openEvents(city, today);
+  // cost_label_until: { text, until }: a dated headline price (Universal's Christmas week) that gives way to cost_label after its last day.
+  const events = openEvents(city, today).map((ev) => (ev.cost_label_until && today <= ev.cost_label_until.until ? { ...ev, cost_label: ev.cost_label_until.text } : ev));
   const byId = (id) => events.find((ev) => ev.id === id);
   const link = (ev) => `<a href="#${e(ev.id)}">${e(ev.name)}</a>`;
   const free = events.filter((ev) => ev.free);

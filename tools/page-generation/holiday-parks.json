@@ -835,7 +835,18 @@
       "price_source_label": "Universal Orlando tickets page",
       "price_source_url": "https://www.universalorlando.com/web/en/us/tickets-packages/park-tickets",
       "price_observed_on": "2026-12-19",
-      "table_note": "lowest date, 1 park",
+      "table_note": [
+        {
+          "text": "lowest date, 1 park; Epic Universe ≈ $920 on Jan 1 and 2",
+          "until": "2027-01-02",
+          "from": "2027-01-01"
+        },
+        {
+          "text": "lowest date, 1 park",
+          "from": "2027-01-03",
+          "until": "2027-01-03"
+        }
+      ],
       "calendar_url": "https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/park-hours",
       "xmas": {
         "confirm": true,
@@ -1019,7 +1030,7 @@
       "price_observed_on": "2026-12-19",
       "table_note": [
         {
-          "text": "Animal Kingdom; Magic Kingdom ≈ $846",
+          "text": "Animal Kingdom, Dec 24 to 30; Magic Kingdom ≈ $846",
           "until": "2026-12-30"
         }
       ],
@@ -1114,7 +1125,7 @@
       "price_observed_on": "2026-12-03",
       "table_note": [
         {
-          "text": "one park",
+          "text": "one park, Dec 22 to Jan 2",
           "until": "2027-01-02"
         }
       ],
