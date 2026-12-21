@@ -227,6 +227,13 @@ export function validateDealV2(check, { today = easternDate() } = {}) {
   // R1 step 2: optional search title (≤60 characters, no brand suffix) used while the deal is live; it must
   // keep the start of page_title (the operator and offer name) so the query family stays first.
   if (v.seo_title !== undefined && (typeof v.seo_title !== "string" || v.seo_title.length > 60 || v.seo_title.length < 20 || v.seo_title.split(":")[0].trim().length < 3 || !v.page_title?.startsWith(v.seo_title.split(":")[0]) || V2_PLACEHOLDER.test(v.seo_title) || /\bUSD\b/.test(v.seo_title))) problems.push(`${where}: seo_title must be 20-60 characters and start with page_title's name`);
+  // Picks 2026-12-21 row 1: optional search title once the offer has ended (evergreen pass searches still land on the page).
+  if (v.ended_title !== undefined && (typeof v.ended_title !== "string" || v.ended_title.length > 60 || v.ended_title.length < 20 || !/\bended\b/i.test(v.ended_title) || !passPriceNow(check, today))) problems.push(`${where}: ended_title must be 20-60 characters, say the offer ended, and have a current price in pass-prices.json (earlier)`);
+  if (v.ended_title) {
+    const short = new Date(`${check.expires_on}T00:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
+    if ((v.ended_title.match(/\$\d[\d.,]*/g) ?? []).some((x) => x !== v.big_number) || (v.ended_title.match(/\b[A-Z][a-z]{2} \d{1,2}\b/g) ?? []).some((x) => x !== short)) problems.push(`${where}: ended_title's price and date must be big_number and expires_on`);
+    if (!sentence(v.ended_headline) || !/\bended\b/i.test(v.ended_headline) || !sentence(v.ended_catch)) problems.push(`${where}: ended_title needs ended_headline (says it ended) and ended_catch`);
+  }
   if (!validSource(v.context_source) || v.context_source?.observed_on > today) problems.push(`${where}: context_source needs a dated https source`);
   // Other official pages the v2 copy relies on (for example a price used for comparison) are listed in the sources.
   if (v.extra_sources !== undefined && (!Array.isArray(v.extra_sources) || !v.extra_sources.every((src) => validSource(src) && src.observed_on <= today && sentence(src.covers)))) problems.push(`${where}: extra_sources must be dated https sources with what they cover`);
@@ -514,12 +521,16 @@ function dealCheckPageV2(checks, check, today, ended) {
   }
   // An ended page keeps no promo badge (design review 2026-11-30: it read as a live sale).
   const bigBox = photoInHero(v, ended) ? heroFigure(v, true) : v.hide_big || ended ? "" : `<div class="deal-big${v3 ? " deal-big-quiet" : ""}" aria-hidden="true"><span class="deal-big-number${v.big_number.length > 5 ? " deal-big-number-long" : ""}">${e(v.big_number)}</span><span class="deal-big-label">${e(v.big_label)}</span></div>`;
+  const prosCons = `<div class="deal-proscons">
+          <div><h4>Pros</h4>${list(v.pros)}</div>
+          <div><h4>Cons</h4>${list(v.cons)}</div>
+        </div>`;
   const body = `    <main id="main" class="deal-v2">
       <section class="page-hero deal-hero">
         <div class="container deal-hero-grid">
           <div>
             <p class="eyebrow deal-context">${e(v.context)}</p>
-            <h1>${ended ? (check.deadline_stated === false ? "No longer listed: " : "Ended: ") : ""}${e(v.headline)}</h1>${!ended && (v.spend_save || v.spend_missing) ? `
+            <h1>${ended && v.ended_headline ? e(v.ended_headline) : `${ended ? (check.deadline_stated === false ? "No longer listed: " : "Ended: ") : ""}${e(v.headline)}`}</h1>${!ended && (v.spend_save || v.spend_missing) ? `
             ${v3 && bigBox ? `<div class="ss-with-big">${spendSaveCard(check, today)}${bigBox}</div>` : spendSaveCard(check, today)}` : ""}
             ${ended ? "" : `<ul class="deal-chips" aria-label="Key terms"><li class="deal-chip-verdict deal-verdict-${e(s.verdict)}">${e(v.verdict_pill ?? VERDICT_TEXT[s.verdict])}</li><li>${check.deadline_stated === false && v.saver_flag ? `${e(v.saver_flag)} (not confirmed)` : e(plainDeadline(check))}${check.deadline_stated === false ? "" : (v.date_note_short ? ` (${e(v.date_note_short)})` : dateNote(check))}</li>${v.chips.slice(0, HERO_CHIPS).map((x) => `<li>${e(x)}</li>`).join("")}</ul>`}
             ${ended ? status : ""}
@@ -529,7 +540,7 @@ function dealCheckPageV2(checks, check, today, ended) {
         </div>
       </section>
       <section id="deal-answer" class="container answer-box deal-glance" aria-label="Verdict, cost and savings">
-${ended ? `        <p><strong>While it ran:</strong> ${e(v.saves.replace(/^Saves:\s*/, ""))}</p>\n        <p class="deal-also">${endedDateLine(check)}</p>${brandLink(check, true)}` : `        <p class="deal-verdict deal-verdict-${e(s.verdict)}"><strong>Our verdict:</strong> ${e(s.why)}</p>
+${ended && v.ended_title ? endedNowLine(check, today).trimEnd() : ended ? `        <p><strong>While it ran:</strong> ${e(v.saves.replace(/^Saves:\s*/, ""))}</p>\n        <p class="deal-also">${endedDateLine(check)}</p>${brandLink(check, true)}` : `        <p class="deal-verdict deal-verdict-${e(s.verdict)}"><strong>Our verdict:</strong> ${e(s.why)}</p>
         <p><strong>Best for:</strong> ${e(v.best_for)}</p>
         <p><strong>Not for:</strong> ${e(v.not_for)}</p>
 ${v.chips.length > HERO_CHIPS ? `        <p class="deal-also"><strong>Also note:</strong> ${v.chips.slice(HERO_CHIPS).map((x) => e(x)).join(" · ")}</p>
@@ -551,7 +562,9 @@ ${ended ? `      <section class="container page-section" aria-labelledby="deal-w
           <h3>Was it a good deal?</h3>
           ${list(v.compare)}
           <h3>The catch</h3>
-          ${list(v.catch, "deal-catch")}
+          ${list(v.catch, "deal-catch")}${v.ended_title ? `
+          <h3>Pros and cons while it ran</h3>
+          ${prosCons}` : ""}
         </details>
       </section>
 ` : `      <section class="container page-section" aria-labelledby="deal-get-title">
@@ -577,14 +590,11 @@ ${ended ? `      <section class="container page-section" aria-labelledby="deal-w
         ${list(v.things_to_do.items)}
         <p class="review-label">From ${sourceLine(v.things_to_do.source)}. This is what ${e(check.operator)} says; we have not visited.</p>
       </section>
-      <section class="container page-section" aria-labelledby="deal-proscons-title">
+${ended && v.ended_title ? "" : `      <section class="container page-section" aria-labelledby="deal-proscons-title">
         <h2 id="deal-proscons-title">Pros and cons</h2>
-        <div class="deal-proscons">
-          <div><h3>Pros</h3>${list(v.pros)}</div>
-          <div><h3>Cons</h3>${list(v.cons)}</div>
-        </div>
+        ${prosCons.replace(/h4>/g, "h3>")}
       </section>
-      <section class="container page-section" aria-labelledby="deal-terms-title">
+`}      <section class="container page-section" aria-labelledby="deal-terms-title">
         <h2 id="deal-terms-title">Full terms</h2>
         <details class="deal-terms-details">
           <summary>Show all ${check.terms.length} terms ${check.terms_caption ? "and prices" : "from the offer page"}</summary>
@@ -608,13 +618,14 @@ ${otherChecks(checks, check, today)}
         <p>Every term was read on the company's own pages on the dates shown. We have not booked this offer or been there ourselves. "Family of 4" notes are our reading of the terms, not a quote. ${v3 ? "The spend-vs-save figures are estimates we added up from the dated prices listed in \"How we got these numbers\", not a quote or a price we saw for your trip. " : "We show a trip price only when we saw one on the official site for a named family and named dates. "}${!ended && priceSampleLine(v, today) ? "The hotel price we saw is a dated Google Hotels reading, not a price checked on the official site. " : ""}Prices and availability change: check live before you book.</p>
       </section>
     </main>`;
+  const endedTitle = ended ? v.ended_title : undefined;
   return page({
-    title: !ended && v.seo_title ? v.seo_title : `${v.page_title} | Family Tripwise`,
-    description: dealMeta(v.context, check.meta_headline ?? v.headline, ended ? `${endedLabel(check)} ${longDate(check.expires_on)}.` : `${plainDeadline(check)}.`),
+    title: endedTitle ?? (!ended && v.seo_title ? v.seo_title : `${v.page_title} | Family Tripwise`),
+    description: endedTitle ? endedNowMeta(check, today) : dealMeta(v.context, check.meta_headline ?? v.headline, ended ? `${endedLabel(check)} ${longDate(check.expires_on)}.` : `${plainDeadline(check)}.`),
     canonical: dealPageUrl(check),
     path: dealPagePath(check),
     body,
-    og: { title: v.page_title, description: `${v.headline.replace(/[.?!]$/, "")}. ${ended ? `${endedLabel(check)} ${longDate(check.expires_on)}` : plainDeadline(check)}.`, image: `https://familytripwise.com/${v.og_image}`, alt: `${v.big_number} ${v.big_label}` }
+    og: { title: endedTitle ?? v.page_title, description: endedTitle ? endedNowMeta(check, today) : `${v.headline.replace(/[.?!]$/, "")}. ${ended ? `${endedLabel(check)} ${longDate(check.expires_on)}` : plainDeadline(check)}.`, image: `https://familytripwise.com/${v.og_image}`, alt: `${v.big_number} ${v.big_label}` }
   });
 }
 
@@ -991,6 +1002,33 @@ export function passPriceRows(slug, today, all = PASS_PRICES) {
     const without = oneVisit * visits;
     return { ...base, oneVisit, wins, visits, without, save: without - passes, pct: Math.round(((without - passes) / without) * 100) };
   });
+}
+// The current price of the pass an ended check was about (the park row whose `earlier` names it).
+function passPriceNow(check, today) {
+  for (const slug of Object.keys(PASS_PRICES).filter((k) => PASS_PRICES[k].parks)) {
+    const r = (passPriceRows(slug, today) ?? []).find((x) => x.p.earlier === check.id);
+    if (r) return { ...r, slug };
+  }
+  return null;
+}
+const passKind = (r) => r.p.pass.label.split(" ")[0].replace(/^./, (x) => x.toUpperCase());
+function endedNowLine(check, today) {
+  const r = passPriceNow(check, today);
+  const was = brandFigures(check, today);
+  const more = was ? r.passes - was.withPass : 0;
+  const read = longDate(r.set.observed_on);
+  const basis = `for four ${passKind(r)} passes ${r.over ? `at full price (${usd(r.each)} each)` : `(${usd(r.each)} each, ${r.lastSeen ? `last seen ${read}; it may have ended` : `read ${read}`})`}`;
+  // Same record and cut-offs as the brand page: no comparison once the sale or the day ticket has lapsed.
+  const worth = r.compare ? `        <p><strong>Worth it from ${r.visits} ${e(r.p.day.visit_word ?? "visits")}</strong> on unblocked dates: passes save ≈&nbsp;${usd(r.save)} against ≈&nbsp;${usd(r.without)} in day tickets (${usd(r.p.day.price)} each, ${e(r.p.day.label.replace(/^.*? for /, ""))}). Going once? Buy day&nbsp;tickets.</p>\n` : "";
+  return `        <p class="deal-verdict deal-verdict-worth_it deal-now"><strong><a href="./${e(r.slug)}.html#${e(r.p.id)}">${e(r.p.title)} ${r.lastSeen ? "price, last seen" : "price now"}</a></strong> <strong class="deal-now-price">≈&nbsp;${usd(r.passes)}</strong> ${e(basis)}.</p>
+${worth}        <p><strong>The catch:</strong> ${e(check.v2.ended_catch)}</p>
+        <p><strong>The ended sale:</strong> ${was ? `≈&nbsp;${usd(was.withPass)} for four (${e(check.v2.big_number)} each, read ${e(longDate(check.observed_on))})${more > 0 ? `, ≈&nbsp;${usd(more)} less than the price above` : ""}` : `${e(check.v2.big_number)} each, read ${e(longDate(check.observed_on))}`}.</p>
+        <p class="deal-also">Estimates for ${e(r.set.party)}, before tax and parking.</p>\n`;
+}
+function endedNowMeta(check, today) {
+  const r = passPriceNow(check, today);
+  const price = r.over ? `At full price the ${passKind(r)} pass is ${usd(r.each)} each` : `The ${passKind(r)} pass was ${usd(r.each)} each on ${longDate(r.set.observed_on)}`;
+  return `${r.p.title}: the ${check.v2.big_number} sale ended ${longDate(check.expires_on)}. ${price}, ≈ ${usd(r.passes)} for a family of 4.`;
 }
 const joinAnd = (xs) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`);
 const shortDay = (iso) => longDate(iso).replace(/, \d{4}$/, "").replace(/^(\w{3})\w*/, "$1");

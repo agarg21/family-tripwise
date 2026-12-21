@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
-import { blackFridayPage, blackFridayPath, isRealDeal, REAL_DEAL_MIN_PCT, currentChecks, dealUrgency, dealCheckPage, dealPagePath, dealsHubPage, priceSampleLine, readDealChecks, spendSave, validateDealChecks, validateDealV2 } from "./page-generation/deals-pages.mjs";
+import { blackFridayPage, blackFridayPath, isRealDeal, passPriceRows, REAL_DEAL_MIN_PCT, currentChecks, dealUrgency, dealCheckPage, dealPagePath, dealsHubPage, priceSampleLine, readDealChecks, spendSave, validateDealChecks, validateDealV2 } from "./page-generation/deals-pages.mjs";
 import { easternDate } from "./page-generation/sitemap.mjs";
 
 const site = new URL("../site/", import.meta.url);
@@ -787,6 +787,41 @@ test("deal seo_title stays at 60 characters, keeps the operator name first and i
   const bad = (seo_title) => validateDealV2({ ...titled[0], v2: { ...titled[0].v2, seo_title } }, { today }).some((p) => /seo_title/.test(p));
   for (const t of ["x".repeat(61), "Too short", ": $79 a Person and more words here", "Another Park 2027 Pass: $79 a Person", `${titled[0].v2.seo_title.split(":")[0]}: USD 79 a person`]) assert.ok(bad(t), t);
   assert.ok(!bad(titled[0].v2.seo_title));
+});
+
+// Picks 2026-12-21 row 1: evergreen "legoland ny season pass" searches land on the ended Black Friday page.
+test("ended_title: an ended pass page says so in its title and leads with the current price from pass-prices.json", () => {
+  const c = checks.find((x) => x.id === "legoland-new-york-2027-season-pass");
+  const row = (day) => passPriceRows("legoland-passes", day).find((x) => x.p.earlier === c.id);
+  const answer = (html) => html.split('id="deal-answer"')[1].split("</section>")[0];
+  const html = dealCheckPage(checks, c, "2026-12-21");
+  assert.match(html, /<title>LEGOLAND New York Season Pass: \$79 Deal Ended Dec 2<\/title>/);
+  assert.match(html, /og:title" content="LEGOLAND New York Season Pass: \$79 Deal Ended Dec 2"/);
+  assert.ok(/<meta name="description" content="([^"]*)"/.exec(html)[1].length <= 155);
+  assert.match(answer(html), /<a href="\.\/legoland-passes\.html#legoland-new-york">LEGOLAND New\sYork season pass price now<\/a>/);
+  assert.equal(/<a href="([^"]+)"/.exec(answer(html))[1], "./legoland-passes.html#legoland-new-york", "first link of the answer");
+  const r = row("2026-12-21");
+  for (const n of [r.passes, r.without, r.save]) assert.ok(answer(html).includes(`≈&nbsp;$${n}`), `$${n}`);
+  assert.doesNotMatch(answer(html), /park by park|until December 2/);
+  assert.match(answer(html), /The ended sale:<\/strong> ≈&nbsp;\$316 for four \(\$79 each, read November 20, 2026\), ≈&nbsp;\$80 less than the price above\./);
+  // 30 days after the read the price is "last seen" and nothing is compared.
+  const later = answer(dealCheckPage(checks, c, "2027-01-16"));
+  assert.match(later, /last seen December 16, 2026; it may have ended/);
+  assert.doesNotMatch(later, /price now/);
+  // The sale's own pros and cons move into the "kept for reference" fold; the h1 says the sale ended.
+  assert.match(html, /<h1>LEGOLAND New.York season pass: the \$79 Black Friday sale has ended<\/h1>/);
+  assert.doesNotMatch(html, /deal-proscons-title/);
+  assert.match(html.split('id="deal-was-title"')[1].split("</details>")[0], /Pros and cons while it ran/);
+  assert.doesNotMatch(later, /Worth it from/);
+  // While the sale ran, nothing changed.
+  assert.doesNotMatch(dealCheckPage(asOf("2026-12-01"), asOf("2026-12-01").find((x) => x.id === c.id), "2026-12-01"), /price now|Deal Ended/);
+  // Ended pages without the field keep the brand-page link.
+  const other = checks.find((x) => x.id === "legoland-california-annual-pass");
+  assert.match(answer(dealCheckPage(checks, other, "2026-12-21")), /park by park/);
+  const bad = (ended_title, base = c) => validateDealV2({ ...base, v2: { ...base.v2, ended_title } }, { today: "2026-12-21" }).some((p) => /ended_title/.test(p));
+  for (const t of ["x".repeat(61), "Ended", "LEGOLAND New York Season Pass From $79", "LEGOLAND New York Season Pass: $99 Deal Ended Dec 2", "LEGOLAND New York Season Pass: $79 Deal Ended Dec 3"]) assert.ok(bad(t), t);
+  assert.ok(bad("Some Park Pass: $79 Deal Ended Dec 2", checks.find((x) => x.id === "sesame-place-philadelphia-2027-season-pass")), "needs a current price record");
+  assert.ok(!bad(c.v2.ended_title));
 });
 
 // Dec 1 P3: the "Earliest posted deadline" line named a Dec 2 priced offer while three unpriced sales had Dec 1 deadlines.
