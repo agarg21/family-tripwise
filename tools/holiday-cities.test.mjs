@@ -1477,7 +1477,9 @@ test("New Year's Eve tables (read Dec 16 to 21): San Antonio and San Diego times
   assert.match(t, /LEGOLAND Noon Year[^]*ball drop at noon[^]*From ≈ \$88[^]*Noon balloon drop[^]*≈ \$20 for 2 kids[^]*Kids Countdown at Hemisfair/);
   assert.equal(Math.round(4 * 21.99), 88);
   // The DoSeum (Dec 21): the row stays credited to the San Antonio Current, and the page says its ticket page was not read.
-  assert.match(t, /Noon balloon drop[^]*The DoSeum Kids Countdown[^]*countdown at noon[^]*≈ \$100[^]*\$25 each, per the San Antonio Current[^]*Kids Countdown at Hemisfair/);
+  assert.match(t, /Noon balloon drop[^]*The DoSeum Kids Countdown[^]*countdown at noon[^]*≈ \$100[^]*time and \$25 price per the San Antonio Current[^]*Kids Countdown at Hemisfair/);
+  assert.match(t, /<a href="https:\/\/www\.sacurrent\.com\/[^"]+">The DoSeum Kids Countdown<\/a>/);
+  assert.match(t, /San Antonio Current says strollers/);
   assert.equal(4 * 25, 100);
   assert.match(t, /last year&#39;s party sold out[^]*couldn(?:&#39;|')t open the museum(?:&#39;|')s ticket page/);
   assert.match(t, /Not confirmed:<\/strong> two more noon parties, both free/);
