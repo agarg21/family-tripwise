@@ -1226,7 +1226,7 @@ test("SC6 ski-day outlook: rain and coldest day lead, past days and old forecast
   const r = { name: "Okemo" }, at = new Date("2026-12-21T14:00:00Z");
   const txt = (h) => visible(h.replace(/<\/(td|th|li)>/g, " $&")).replace(/[\s\u00a0]+/g, " ");
   const t = txt(skiDaysHtml(fc(), r, at));
-  assert.match(t, /Rain likely: Thu, Dec 24 \(100%\)\./, "a 49% chance is not called likely");
+  assert.match(t, /Rain likely: Thu, Dec 24 \(100%\)\. Rain possible: Wed, Dec 23 \(49%\)\./, "a 49% chance is not called likely");
   assert.match(t, /Coldest: Tue, Dec 22, when wind can make it feel like \u221239\u00b0F\./);
   assert.match(t, /Forecast for 9am to 4pm at about 2,159 ft/);
   assert.match(t, /Today Dec 21 31\u00b0 to 35\u00b0 18\u00b0 5%/);
@@ -1234,8 +1234,16 @@ test("SC6 ski-day outlook: rain and coldest day lead, past days and old forecast
   assert.doesNotMatch(t, /gusts 21/);
   assert.match(t, /read 8:26am ET Dec 21/);
   assert.doesNotMatch(t, /frostbite|safe|dangerous/i);
-  assert.match(txt(skiDaysHtml(fc({ days: fc().days.slice(0, 3) }), r, at)), /A chance of rain: Wed, Dec 23 \(49%\)\./);
+  assert.match(txt(skiDaysHtml(fc({ days: fc().days.slice(0, 3) }), r, at)), /Rain possible: Wed, Dec 23 \(49%\)\./);
   assert.match(txt(skiDaysHtml(fc({ days: fc().days.slice(0, 2) }), r, at)), /No rain in the forecast for ski hours through Tue, Dec 22\./);
+  // The percent covers any precipitation, so a rain-or-snow day is never "Rain likely"; unknowns never read as "No rain" (integrity P2 12-21).
+  const mixed = fc({ days: [day("2026-12-22"), day("2026-12-23", { precip_chance_pct: 69, precip: ["rain", "snow"] })] });
+  assert.match(txt(skiDaysHtml(mixed, r, at)), /Rain possible: Wed, Dec 23 \(rain or snow, 69%\)\./);
+  assert.doesNotMatch(skiDaysHtml(mixed, r, at) + forecastHtml(mixed, r, at), /Rain likely|ski-day-rain/);
+  const bare = (over) => txt(skiDaysHtml(fc({ days: [day("2026-12-22"), day("2026-12-23", { precip_chance_pct: undefined, ...over })] }), r, at));
+  assert.match(bare({ precip: ["rain"] }), /Rain possible: Wed, Dec 23\./);
+  assert.doesNotMatch(bare({}), /No rain/);
+  assert.doesNotMatch(txt(skiDaysHtml(fc({ days: [day("2026-12-22"), day("2026-12-24")] }), r, at)), /No rain/, "a missing day in between");
   // The visitor's clock: today goes at 4 pm at the resort, a past day always, everything 12 hours after the fetch.
   const evening = fc({ fetched_at: "2026-12-21T18:00:00Z" });
   assert.equal(skiDays(evening, r, new Date("2026-12-21T20:59:00Z"))[0].date, "2026-12-21");
@@ -1246,7 +1254,7 @@ test("SC6 ski-day outlook: rain and coldest day lead, past days and old forecast
   assert.equal(skiDaysHtml(fc({ days: undefined }), r, at), "");
   assert.deepEqual(skiDays(fc({ days: [day("2026-12-22", { wind_chill_low_f: 40 }), day("2026-12-23", { temp_high_f: "35" }), day("bad"), null] }), r, at), []);
   // The answer tile points to it, and only when there is something to point to.
-  assert.match(txt(forecastHtml(fc(), r, at)), /Rain likely Thu, Dec 24\. Cold and rain by day ?\./);
+  assert.match(txt(forecastHtml(fc(), r, at)), /Rain likely Thu, Dec 24\. Can feel like \u221239\u00b0F Tue, Dec 22\. Cold and rain by day ?\./);
   assert.match(forecastHtml(fc(), r, at), /href="#ski-days"/);
   assert.doesNotMatch(forecastHtml(fc({ days: [] }), r, at), /#ski-days/);
   // The built page holds the fields only; the script draws the section and does not rewrite it while nothing changed.

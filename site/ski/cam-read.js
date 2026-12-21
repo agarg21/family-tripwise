@@ -43,6 +43,8 @@
   const at = (f) => (f ? Date.parse(f.generated_at ?? "") || 0 : -1);
   return at(b) > at(a) ? b : a;
 };
+  const degF = (n) => `${n < 0 ? "\u2212" : ""}${Math.abs(n)}\u00b0`;
+  const coldestDay = (days) => days.reduce((a, b) => (b.feels < a.feels ? b : a));
   function lastLook(block, now = new Date()) {
   const fields = block && typeof block === "object" && block.fields && typeof block.fields === "object" ? block.fields : null;
   if (!fields) return null;
@@ -99,37 +101,38 @@
     });
 }
   function rainDays(days) {
-  const wet = days.filter((d) => d.wet && d.pc !== null);
-  const likely = wet.filter((d) => d.pc >= 60);
-  return { likely: likely.length > 0, days: likely.length ? likely : wet };
+  const wet = days.filter((d) => d.wet);
+  const likely = wet.filter((d) => d.pc >= 60 && !d.precip.includes("snow") && !d.precip.includes("sleet"));
+  const row = days.every((d, i) => i === 0 || Date.parse(d.date) - Date.parse(days[i - 1].date) === 864e5);
+  return { likely, possible: wet.filter((d) => !likely.includes(d)), none: !wet.length && row && days.every((d) => d.pc !== null) };
 }
   function skiDaysHtml(f, r, now = new Date()) {
   const days = skiDays(f, r, now);
   if (days.length < 2) return "";
-  const deg = (n) => `${n < 0 ? "\u2212" : ""}${Math.abs(n)}\u00b0`;
   const list = (a) => (a.length < 2 ? a.join("") : `${a.slice(0, -1).join("; ")} and ${a[a.length - 1]}`);
   const rain = rainDays(days);
-  const cold = days.reduce((a, b) => (b.feels < a.feels ? b : a));
+  const cold = coldestDay(days);
+  const wetDay = (d) => { const bits = [d.precip.length > 1 ? d.precip.join(" or ") : "", d.pc === null ? "" : `${d.pc}%`].filter(Boolean).join(", "); return `${d.name}${bits ? ` (${bits})` : ""}`; };
   const feet = typeof f.elev_ft === "number" && f.elev_ft > 0 && f.elev_ft < 15000 ? ` at about ${Math.round(f.elev_ft).toLocaleString("en-US")} ft` : "";
   const rows = days.map((d) => {
     const what = d.precip.length ? `${d.precip.join(" or ").replace(/^./, (c) => c.toUpperCase())}${d.pc === null ? "" : ` ${d.pc}%`}` : d.pc === null ? "Not given" : `${d.pc}%`;
-    const temps = d.low === d.high ? deg(d.high) : `${deg(d.low)} to ${deg(d.high)}`;
-    return `<tr><th scope="row">${d.today ? "Today" : e(d.name.split(",")[0])} <small>${e(d.name.split(", ")[1])}</small></th><td>${temps}</td><td${d.feels < 0 ? ` class="ski-day-cold"` : ""}>${deg(d.feels)}</td><td${d.wet && d.pc >= 60 ? ` class="ski-day-rain"` : ""}>${e(what)}${d.gust ? `<br><small>gusts\u00a0${d.gust}\u00a0mph</small>` : ""}</td></tr>`;
+    const temps = d.low === d.high ? degF(d.high) : `${degF(d.low)} to ${degF(d.high)}`;
+    return `<tr><th scope="row">${d.today ? "Today" : e(d.name.split(",")[0])} <small>${e(d.name.split(", ")[1])}</small></th><td>${temps}</td><td${d === cold && d.feels < 0 ? ` class="ski-day-cold"` : ""}>${degF(d.feels)}</td><td${rain.likely.includes(d) ? ` class="ski-day-rain"` : ""}>${e(what)}${d.gust ? `<br><small>gusts\u00a0${d.gust}\u00a0mph</small>` : ""}</td></tr>`;
   }).join("");
   return `<section class="container page-section ski-days" aria-labelledby="ski-days-title">
         <h2 id="ski-days-title">How cold, and will it rain?</h2>
         <ul>
-          <li><strong>${rain.days.length ? `${rain.likely ? "Rain likely" : "A chance of rain"}:</strong> ${e(list(rain.days.map((d) => `${d.name} (${d.pc}%)`)))}.` : `No rain</strong> in the forecast for ski hours through ${e(days[days.length - 1].name)}.`}</li>
-          <li><strong>Coldest:</strong> ${e(cold.name)}, when wind can make it feel like ${deg(cold.feels)}F.</li>
+${[rain.likely.length ? `<strong>Rain likely:</strong> ${e(list(rain.likely.map(wetDay)))}.` : "", rain.possible.length ? `<strong>Rain possible:</strong> ${e(list(rain.possible.map(wetDay)))}.` : "", rain.none ? `<strong>No rain</strong> in the forecast for ski hours through ${e(days[days.length - 1].name)}.` : ""].filter(Boolean).map((x) => `          <li>${x}</li>`).join("\n")}
+          <li><strong>Coldest:</strong> ${e(cold.name)}, when wind can make it feel like ${degF(cold.feels)}F.</li>
         </ul>
         <div class="holiday-table-wrap">
           <table class="holiday-table ski-days-table">
-            <caption>Forecast for 9am to 4pm${feet}, in \u00b0F. Higher up is usually colder and windier.</caption>
-            <thead><tr><th scope="col">Day</th><th scope="col">Temp</th><th scope="col">Feels like, lowest</th><th scope="col">Rain or snow</th></tr></thead>
+            <caption>Forecast for 9am to 4pm${feet}; higher up is usually colder and windier. "Feels like" is the day's lowest with wind. % is the chance of any rain or snow.</caption>
+            <thead><tr><th scope="col">Day</th><th scope="col">Temp</th><th scope="col">Feels like</th><th scope="col">Rain, snow, gusts</th></tr></thead>
             <tbody>${rows}</tbody>
           </table>
         </div>
-        <p class="holiday-source"><a href="${e(f.source_url)}">National Weather Service</a> forecast, read ${e(localTime(f.fetched_at, r))} ${zoneLabel(r)} ${e(short(localDay(f.fetched_at, r)).replace(" ", "\u00a0"))}. Percent is the chance of any rain or snow; gusts show from 30 mph.</p>
+        <p class="holiday-source"><a href="${e(f.source_url)}">National Weather Service</a> forecast, read ${e(localTime(f.fetched_at, r))} ${zoneLabel(r)} ${e(short(localDay(f.fetched_at, r)).replace(" ", "\u00a0"))}. Gusts show from 30 mph.</p>
       </section>`;
 }
   function forecastHtml(f, r, now = new Date()) {
@@ -157,7 +160,7 @@
   const big = n72 < 0.05 ? "None in the next 3 days" : n24 < 0.05 ? `${amt(n72).replace(/^./, (c) => c.toUpperCase())} in 3 days` : `${amt(n24).replace(/^./, (c) => c.toUpperCase())} in 24 hours`;
   return `<div class="ski-tile"><p class="cam-read-label">New snow coming?</p>
           <p class="ski-tile-big">${e(big)}</p>
-          <p class="ski-tile-meta">${e(what)}. <a href="${e(f.source_url)}">NWS</a> ${e(localTime(f.fetched_at, r))} ${zoneLabel(r)}${e(day)}.${days.length > 1 ? ` ${rain.likely ? `<strong>Rain likely ${e(rain.days[0].name)}.</strong> ` : ""}<a href="#ski-days">Cold and rain by\u00a0day</a>.` : ""}</p></div>
+          <p class="ski-tile-meta">${e(what)}. <a href="${e(f.source_url)}">NWS</a> ${e(localTime(f.fetched_at, r))} ${zoneLabel(r)}${e(day)}.</p>${days.length > 1 ? `<p class="ski-tile-meta">${rain.likely.length ? `<strong>Rain likely ${e(rain.likely[0].name)}.</strong> ` : ""}${coldestDay(days).feels < 0 ? `<strong>Can feel like ${degF(coldestDay(days).feels)}F ${e(coldestDay(days).name)}.</strong> ` : ""}<a href="#ski-days">Cold and rain by\u00a0day</a>.</p>` : ""}</div>
         `;
 }
   function observedLine(o, r, now = new Date()) {
