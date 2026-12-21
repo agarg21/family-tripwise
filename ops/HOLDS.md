@@ -66,3 +66,4 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-26 | DC ski page (b6e5d8fb): hand open lines vanish Dec 27: by Dec 26 re-read Bryce, Massanutten (Christmas-week hours) and Whitetail; if Liberty or Wisp opens, set its `status.open` true and drop "Neither was open". Wisp ($332 hides Dec 25) and Wintergreen day tickets: labels due in the Dec 26 artifact.
 - 2026-12-22 | Open lines (`hill.status`, `feed` slug, `answer_now`; model: NYC 62b35f47) for the Chicago ski page (Wilmot 2 of 12 lifts, code) with its due re-reads; NYC tubing page: Camelback tubing closed Dec 20, Mount Peter tubing open weekends (report Dec 14).
 - 2026-12-31 | Jan 1 to 3 plans (NYC, DC, SD; 0ff86307): AMNH, Met, zoo prices hold to Jan 3; plans leave Jan 4. Typed prices: MoMA $60, Fleet $110, SD zoo parking $16, DC zoo parking.
+- 2026-12-22 | Epic ski passes: none posted (11-28), check again.
