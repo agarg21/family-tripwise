@@ -41,14 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "lac08d0bff4e4": "2026-12-21T22:00Z",
-    "t26f8d310aeb9": "2026-12-21T22:00Z",
-    "lb2e636313202": "2026-12-21T22:00Z",
-    "ta518da698df7": "2026-12-21T22:00Z",
-    "l231dbf36f5bb": "2026-12-21T22:00Z",
-    "t0874ac0fe947": "2026-12-21T22:00Z",
-    "l25f345f11f4d": "2026-12-21T22:00Z",
-    "t68a82d42f5e6": "2026-12-21T22:00Z",
     "l92afc953b24c": "2026-12-21T23:00Z",
     "t73059c842540": "2026-12-21T23:00Z",
     "l30d5f18ccbce": "2026-12-21T23:00Z",
@@ -528,9 +520,21 @@
     "lfbabbeadd6c7": "2026-12-26T21:00Z",
     "t43326d09a9fe": "2026-12-26T21:00Z",
     "la83a6136fd50": "2026-12-26T21:00Z",
-    "t63417f4128dd": "2026-12-26T21:00Z"
+    "t63417f4128dd": "2026-12-26T21:00Z",
+    "la78707fdf3fe": "2026-12-26T22:00Z",
+    "ta79580c9e980": "2026-12-26T22:00Z",
+    "lfc8c7a8f5df1": "2026-12-26T22:00Z",
+    "tc83b1b9019d2": "2026-12-26T22:00Z",
+    "lb8e0a04af992": "2026-12-26T22:00Z",
+    "ta5892518b23f": "2026-12-26T22:00Z",
+    "le9b673e141cf": "2026-12-26T22:00Z",
+    "td82f345eec30": "2026-12-26T22:00Z"
   },
   "recent": [
+    {"k":"a78707fdf3fe","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/sports/san-diego-holiday-poinsettia-bowls/","h":"San Diego prepares for return of Poinsettia Bowl and 47th Holiday Bowl","p":"2026-12-21T22:08Z","fs":"2026-12-21T22:08Z","t":"2026-12-21T22:08Z","s":6,"g":{"fit":["city:San Diego","topic:holiday"],"novelty":["published<24h"],"actionable":["date:december 23","place:snapdragon stadium"]},"e":["snapdragon stadium"]},
+    {"k":"b8e0a04af992","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/how-to-sleigh-the-holiday-travel-rush-consumer-reports/74763202","h":"How to sleigh the holiday travel rush | Consumer Reports","p":"2026-12-21T21:58Z","fs":"2026-12-21T22:08Z","t":"2026-12-21T21:58Z","s":7,"g":{"fit":["city:Orlando (local outlet)","family:family","topic:holiday"],"novelty":["this season","published<24h"],"actionable":[]},"f":"t-1ec27ef601","pr":"normal"},
+    {"k":"fc8c7a8f5df1","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (theme parks)","u":"https://www.clickorlando.com/insider/2026/12/21/new-years-eve-2026-in-central-florida-where-to-celebrate-and-welcome-2027/","h":"🎉New Year's Eve 2026 in Central Florida: Where to celebrate and welcome 2027","p":"2026-12-21T21:38Z","fs":"2026-12-21T22:08Z","t":"2026-12-21T21:38Z","s":10,"g":{"fit":["city:Orlando","family:family friendly","topic:new year's eve,fireworks"],"novelty":["new","2026","published<24h"],"actionable":["date:new year's eve","place:cocoa beach"]},"e":["cocoa beach"],"f":"t-7b80f5f92d","pr":"normal"},
+    {"k":"e9b673e141cf","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/nemours-childrens-hospital-brings-holiday-cheer-patients-families-with-elf-workshop/TVJ6CXWLXNEL7OJ6LZZXORVG54/","h":"Nemours Children's Hospital brings holiday cheer to patients' families with Elf Workshop","p":"2026-12-21T21:27Z","fs":"2026-12-21T22:08Z","t":"2026-12-21T21:27Z","s":6,"g":{"fit":["city:Orlando (local outlet)","family:children's","topic:holiday"],"novelty":["published<24h"],"actionable":["price:$2"]}},
     {"k":"fbabbeadd6c7","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/music/live-music-in-san-antonio-this-week-toadies-two-tons-of-steel-favorite-son/","h":"Live Music in San Antonio This Week: Toadies, Two Tons of Steel, Favorite Son","p":"2026-12-21T20:43Z","fs":"2026-12-21T21:04Z","t":"2026-12-21T20:43Z","s":6,"g":{"fit":["city:San Antonio","topic:christmas"],"novelty":["first","published<24h"],"actionable":[]}},
     {"k":"5f1e9ea12e26","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/hbo-harry-potter-first-clip-john-lithgow-dumbledore/","h":"In 2001, Irish actor Richard Harris played Dumbledore; 25 years later, New York-born John Lithgow takes over the role i…","p":"2026-12-21T20:21Z","fs":"2026-12-21T21:04Z","t":"2026-12-21T20:21Z","s":6,"g":{"fit":["city:New York City","topic:holiday,lights"],"novelty":["new","first","published<24h"],"actionable":[]}},
     {"k":"a83a6136fd50","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/music/mariachi-sol-de-mexico-to-put-a-festive-spin-on-christmas-for-san-antonio-show/","h":"Mariachi Sol de México to put a festive spin on Christmas for San Antonio show","p":"2026-12-21T20:18Z","fs":"2026-12-21T21:04Z","t":"2026-12-21T20:18Z","s":8,"g":{"fit":["city:San Antonio","topic:christmas"],"novelty":["first","published<24h"],"actionable":["date:wednesday","place:tobin center"]},"e":["tobin center"],"f":"t-0cfec909dc","pr":"normal"},
@@ -550,10 +554,6 @@
     {"k":"68e68275499c","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/2026-holiday-season-events-san-antonio/","h":"Wondering how to celebrate the holidays in San Antonio? Here's a list of 2026 events.","p":"2026-12-21T17:21Z","fs":"2026-12-21T17:51Z","t":"2026-12-21T17:21Z","s":8,"g":{"fit":["city:San Antonio","topic:holidays,holiday,zoo"],"novelty":["new","first","2026","published<24h"],"actionable":["date:new year's eve","place:zoo lights"]},"e":["zoo lights"],"f":"t-50da1ed371","pr":"normal"},
     {"k":"63b2f6d939a6","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/news/texas-news/texas-holiday-travelers-face-crowded-highways-and-pricier-flights/","h":"Texas holiday travelers face crowded highways and pricier flights","p":"2026-12-21T17:06Z","fs":"2026-12-21T17:51Z","t":"2026-12-21T17:06Z","s":6,"g":{"fit":["city:San Antonio","topic:holiday,christmas,holidays"],"novelty":["new","first","published<24h"],"actionable":[]}},
     {"k":"3810d0c63bba","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/21/goodbye-2026-plan-celebrate-new-years-eve-in-san-antonio-with-these-parties-dinners/","h":"Goodbye 2026: Plan, celebrate New Year's Eve in San Antonio with these parties, dinners","p":"2026-12-21T16:56Z","fs":"2026-12-21T17:04Z","t":"2026-12-21T16:56Z","s":7,"g":{"fit":["city:San Antonio","topic:new year's eve"],"novelty":["new","2026","published<24h"],"actionable":["date:new year's eve"]},"f":"t-ce48c441de","pr":"normal"},
-    {"k":"e6c6b8b752aa","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/nyc-winter-train-north-america-only-ice-hotel-de-glace/","h":"For as low as $77, this winter train route takes you from NYC to North America's only ice hotel — rebuilt every year ou…","p":"2026-12-21T16:11Z","fs":"2026-12-21T17:04Z","t":"2026-12-21T16:11Z","s":6,"g":{"fit":["city:New York City","topic:snow"],"novelty":["published<24h"],"actionable":["place:grand hall","price:$7"]},"e":["grand hall"]},
-    {"k":"7fe7fcb654ca","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/santa-drops-literally-surprise-patients-methodist-childrens-hospital-christmas-elves-rappelling-window-washers-san-antonio-holiday-cheer/273-bdf7a868-de58-4021-b525-1a3d37be3c3c","h":"Santa drops in — literally — to surprise patients at Methodist Children's Hospital","p":"2026-12-21T15:59Z","fs":"2026-12-21T16:04Z","t":"2026-12-21T15:59Z","s":5,"g":{"fit":["city:San Antonio (local outlet)","family:children's","topic:santa"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"e501a3e71cd4","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/arts/every-festive-cosplayer-we-saw-at-holiday-matsuri-in-orlando/","h":"Every festive cosplayer we saw at Holiday Matsuri in Orlando","p":"2026-12-21T15:58Z","fs":"2026-12-21T16:04Z","t":"2026-12-21T15:58Z","s":6,"g":{"fit":["city:Orlando","topic:holiday"],"novelty":["first","published<24h"],"actionable":[]}},
-    {"k":"ebd5bcc9dc4f","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/getting-home-for-the-holidays-without-a-headache/","h":"Getting home for the holidays without a headache","p":"2026-12-21T15:17Z","fs":"2026-12-21T16:04Z","t":"2026-12-21T15:17Z","s":3,"g":{"fit":["city:New York City (local outlet)","topic:holidays,holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"c8bdbe9a2d59","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/early-addition-guess-whats-in-parents-travel-mugs-at-their-kids-soccer-games","h":"Early Addition: Guess what's in parents' travel mugs at their kids' soccer games?","p":"2026-12-21T14:34Z","fs":"2026-12-21T15:04Z","t":"2026-12-21T14:34Z","s":3,"g":{"fit":["city:New York City (local outlet)","family:parents"],"novelty":["published<24h"],"actionable":[]}}
+    {"k":"e6c6b8b752aa","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/nyc-winter-train-north-america-only-ice-hotel-de-glace/","h":"For as low as $77, this winter train route takes you from NYC to North America's only ice hotel — rebuilt every year ou…","p":"2026-12-21T16:11Z","fs":"2026-12-21T17:04Z","t":"2026-12-21T16:11Z","s":6,"g":{"fit":["city:New York City","topic:snow"],"novelty":["published<24h"],"actionable":["place:grand hall","price:$7"]},"e":["grand hall"]}
   ]
 }

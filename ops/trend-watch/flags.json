@@ -34,6 +34,78 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-7b80f5f92d",
+      "city": "Orlando",
+      "title": "🎉New Year's Eve 2026 in Central Florida: Where to celebrate and welcome 2027",
+      "links": [
+        {
+          "outlet": "News 6 ClickOrlando (theme parks)",
+          "url": "https://www.clickorlando.com/insider/2026/12/21/new-years-eve-2026-in-central-florida-where-to-celebrate-and-welcome-2027/",
+          "published": "2026-12-21T21:38Z"
+        }
+      ],
+      "first_seen": "2026-12-21T22:08Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "family:family friendly",
+          "topic:new year's eve,fireworks"
+        ],
+        "novelty": [
+          "new",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve",
+          "place:cocoa beach"
+        ]
+      },
+      "matched_terms": [
+        "family friendly",
+        "new year's eve",
+        "fireworks",
+        "new",
+        "2026"
+      ],
+      "score": 10,
+      "priority": "normal"
+    },
+    {
+      "id": "t-1ec27ef601",
+      "city": "Orlando",
+      "title": "How to sleigh the holiday travel rush | Consumer Reports",
+      "links": [
+        {
+          "outlet": "WESH 2 (local news)",
+          "url": "https://www.wesh.com/article/how-to-sleigh-the-holiday-travel-rush-consumer-reports/74763202",
+          "published": "2026-12-21T21:58Z"
+        }
+      ],
+      "first_seen": "2026-12-21T22:08Z",
+      "signals": {
+        "fit": [
+          "city:Orlando (local outlet)",
+          "family:family",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "this season",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": []
+      },
+      "matched_terms": [
+        "family",
+        "holiday",
+        "this season"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
