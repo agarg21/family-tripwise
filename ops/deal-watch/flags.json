@@ -1,4 +1,25 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": []
+  "flags": [
+    {
+      "source_id": "great-wolf-deals",
+      "operator": "Great Wolf Lodge",
+      "url": "https://www.greatwolf.com/deals",
+      "check_id": null,
+      "kind": "changed",
+      "detected_at": "2026-12-21T09:09:04.610Z",
+      "previous_headline": "Find The Best Deals For Your Pack",
+      "headline": "Find The Best Deals For Your Pack",
+      "added": [
+        "Snowland Savings",
+        "Save up to"
+      ],
+      "removed": [
+        "Howlin' Holidays Sale",
+        "per night"
+      ],
+      "added_count": 2,
+      "removed_count": 2
+    }
+  ]
 }
