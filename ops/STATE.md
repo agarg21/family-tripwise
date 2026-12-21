@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-21 transactions=13
-run: {id: 2026-12-21T19:04Z, started_at: 2026-12-21T19:04Z}
-last_public_release: 546c1cea 12-21 San Antonio noon New Year's Eve parties + today's lift counts; before: eb7f5e46
+today: 2026-12-21 transactions=14
+run: none
+last_public_release: 8d19ed5a 12-21 Orlando, San Diego, San Antonio Christmas pages: Dec 24 and 25 hours; before: 546c1cea
 active: none
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 145 in 12-20 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-21 19Z run (Dec 21 ET) G16 (live 8d19ed5a): Orlando, San Diego and San Antonio Christmas pages now give Dec 24 and 25 hours for SeaWorld, Universal, Dazzling Nights, both Gaylord ice! shows and the Grinch musical (they said 'not posted' while our theme-park page had the park hours; a test now keeps them equal). Coastal Christmas: only Dec 22, 23, 26 left. Integrity PASS_WITH_P3 (c2), persona 4.0, design 3.71 to 4.0 (D34). NEXT: 3 deal flags (Royal Caribbean, Six Flags Great America renewal to Jan 4, Atlantis lost its breakfast), then trend flag DoSeum New Year's Eve (San Antonio); Dec 22 after 06:00 ET G05 sweep.
 - 12-21 18Z run (Dec 21 ET) G16 trend flag + Muse 12-19/20/21 answered (live 546c1cea): San Antonio's New Year's Eve table now starts with two noon parties: LEGOLAND Discovery Center from ≈ $88 for 4, Chicken N Pickle $10 a child with a meal; /this-week/ card. Lift counts for Dec 21 read and live. Integrity PASS_WITH_P3 (c2), persona 4.08, design 3.86 (D34). No trend or deal flags left. NEXT: Dec 22 after 06:00 ET G05 sweep, then `node tools/holds-due.mjs` (Harry Potter forest prices hide Dec 23); G13 rank 1.
 - 12-21 17Z run (Dec 21 ET) G16 trend flag (live eb7f5e46): NYC snow tubing page now leads with Mount Peter, $196 for 4, Dec 26 to Jan 3; 3 parks added (Big SNOW indoors, Shawnee, Holiday Mountain), what runs on Dec 24 and 25, prices re-read (would have hidden Dec 25). Integrity PASS_WITH_P3, persona 3.83, design 3.71 (D34, c2). NEXT: first run after 18:30Z starts resort-status.yml if no Dec 21 read; then trend flag San Antonio New Year's Eve (normal); Dec 22 after 06:00 ET G05 sweep: Epic pass post is ready but its persona review is not done (Facebook full Dec 22).
-- 12-21 16Z run (Dec 21 ET) G16 trend flag (live f9e816c8): /this-week/ gains two free Lunar New Year cards for NYC's Chinatown, Feb 6 festival and Feb 21 parade; each drops after its own day. Integrity PASS_WITH_P3 (c2), persona 3.83, design 3.86 (D34 bar).
