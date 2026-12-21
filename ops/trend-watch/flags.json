@@ -68,6 +68,40 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-de45bf3c65",
+      "city": "San Diego",
+      "title": "Heart attack risk spikes 37% on Christmas Eve: San Diego heart surgeon explains why",
+      "links": [
+        {
+          "outlet": "FOX 5 San Diego (local news)",
+          "url": "https://fox5sandiego.com/news/heart-attack-risk-spikes-37-on-christmas-eve-san-diego-heart-surgeon-explains-why/",
+          "published": "2026-12-21T07:46Z"
+        }
+      ],
+      "first_seen": "2026-12-21T07:51Z",
+      "signals": {
+        "fit": [
+          "city:San Diego",
+          "family:family",
+          "topic:christmas,holiday"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:christmas eve"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "christmas",
+        "holiday"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
