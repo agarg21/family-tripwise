@@ -2794,7 +2794,7 @@
               "steps": [
                 {
                   "at": "Storms?",
-                  "text": "The chance was 60% on Dec 20. If so, do {link:crayola-christmas|Crayola} instead; see If it rains below."
+                  "text": "40% chance from about 1 p.m., and 60% at night, as of Dec 21. If it storms, do {link:crayola-christmas|Crayola} instead; see If it rains below."
                 },
                 {
                   "at": "By day",
@@ -2814,7 +2814,7 @@
               "label": "If it rains",
               "text": [
                 {
-                  "text": "storms are likely Wednesday (60%) and Thursday (80%; forecast read Dec 20). Do {link:crayola-christmas|crafts at Crayola} on Wednesday, open to 8 p.m., {cost:crayola-christmas} plus tax. If you do, see {link:morse-christmas-eve|the free Morse Museum} on Thursday instead; we think it's better for age 8 than age 4.",
+                  "text": "Wednesday has a 40% chance and Thursday 90% (forecast read Dec 21). If Wednesday is wet, do {link:crayola-christmas|crafts at Crayola}, open to 8 p.m., {cost:crayola-christmas} plus tax. Then see {link:morse-christmas-eve|the free Morse Museum} on Thursday instead; we think it's better for age 8 than age 4.",
                   "until": "2026-12-22"
                 },
                 {
@@ -2859,7 +2859,7 @@
               "steps": [
                 {
                   "at": "Storms?",
-                  "text": "80% chance, as of Dec 20. Start with the \"Rain?\" plan below."
+                  "text": "90% chance of showers, maybe thunder, as of Dec 21. Start with the \"Rain?\" plan below."
                 },
                 {
                   "at": "10 a.m.",
@@ -6508,11 +6508,11 @@
         ]
       },
       "forecast": {
-        "read": "2026-12-20",
-        "until": "2026-12-22",
-        "label": "Storms on Christmas Eve",
-        "box": "80% chance on Thu, 60% on Wed. If it storms Thursday, stay indoors at Crayola (≈ $124 for 4 plus tax) to 4 p.m. and skip Disney Springs",
-        "plan": "Thursday, storms (80% chance), high near 77: use the rain plan. Friday, a 40% chance of showers before 7 a.m., then mostly cloudy, high near 56, so bring coats.",
+        "read": "2026-12-21",
+        "until": "2026-12-23",
+        "label": "Rain, maybe storms, on Dec 24",
+        "box": "90% chance on Thu, 40% on Wed. If it storms Thursday, stay indoors at Crayola (≈ $124 for 4 plus tax) to 4 p.m. and skip Disney Springs. Christmas Day looks dry",
+        "plan": "Thursday, showers and possibly a thunderstorm (90% chance), high near 77: use the rain plan. Friday, partly sunny and breezy, high near 55, with no rain in the forecast, so bring coats.",
         "source_url": "https://forecast.weather.gov/MapClick.php?lat=28.54&lon=-81.38"
       }
     },
@@ -9907,16 +9907,16 @@
               "label": "If it rains",
               "text": [
                 {
-                  "text": "Wednesday's rain chance is 90% (forecast read Dec 20), so see ZooLights on Monday or Tuesday night instead, also $10 each. For Wednesday, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m.",
+                  "text": "Wednesday has an 80% chance of rain, mainly after 1 p.m., and 100% at night (forecast read Dec 21), so see ZooLights on Monday or Tuesday night instead, also $10 each. For Wednesday, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m.",
                   "until": "2026-12-21"
                 },
                 {
-                  "text": "Wednesday's rain chance is 90% (forecast read Dec 20), so see ZooLights tonight instead, also $10 each. For Wednesday, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m.",
+                  "text": "Wednesday has an 80% chance of rain, mainly after 1 p.m., and 100% at night (forecast read Dec 21), so see ZooLights tonight instead, also $10 each. For Wednesday, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m.",
                   "from": "2026-12-22",
                   "until": "2026-12-22"
                 },
                 {
-                  "text": "make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m.",
+                  "text": "rain is likely after 1 p.m. (80%) and tonight (100%; forecast read Dec 21). Instead, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m.",
                   "from": "2026-12-23",
                   "until": "2026-12-23"
                 }
@@ -12816,11 +12816,26 @@
         ]
       },
       "forecast": {
-        "read": "2026-12-20",
-        "until": "2026-12-22",
+        "read": "2026-12-21",
+        "until": "2026-12-23",
         "label": "Rain Dec 23 and 24",
-        "box": "90% chance each day, so see ZooLights by Tuesday; Christmas Day looks mostly sunny",
-        "plan": "Thursday, rain (90% chance), high near 68: use the rain plan. Friday, a 40% chance of snow before 7 a.m., then mostly sunny, high near 46.",
+        "box": [
+          {
+            "text": "likely from Wed afternoon (80%) to about 1 p.m. Thu (90%), so see ZooLights by Tuesday; Christmas Day looks mostly sunny",
+            "until": "2026-12-21"
+          },
+          {
+            "text": "likely from Wed afternoon (80%) to about 1 p.m. Thu (90%), so see ZooLights tonight; Christmas Day looks mostly sunny",
+            "from": "2026-12-22",
+            "until": "2026-12-22"
+          },
+          {
+            "text": "likely from this afternoon (80%) to about 1 p.m. Thu (90%); Christmas Day looks mostly sunny",
+            "from": "2026-12-23",
+            "until": "2026-12-23"
+          }
+        ],
+        "plan": "Thursday, rain (90% chance), mainly before 1 p.m., high near 69: use the rain plan. If it's dry after lunch, try the garden trains. Friday, mostly sunny, high near 47.",
         "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.89&lon=-77.03"
       }
     },
@@ -16933,11 +16948,11 @@
         ]
       },
       "forecast": {
-        "read": "2026-12-20",
-        "until": "2026-12-22",
+        "read": "2026-12-21",
+        "until": "2026-12-23",
         "label": "Rain on Christmas Eve",
-        "box": "100% chance on Thu, Dec 24; Christmas Day looks drier",
-        "plan": "Thursday, rain (100% chance), high near 68: use the rain plan. Friday, rain likely before 7 a.m., then partly sunny, high near 43.",
+        "box": "100% chance on Thu, Dec 24, and windy; no rain in the forecast for Christmas Day, high near 45",
+        "plan": "Thursday, rain (100% chance) and windy, high near 66: use the rain plan. More rain Thursday night (80%). Friday, partly sunny, high near 45, with no rain in the forecast.",
         "source_url": "https://forecast.weather.gov/MapClick.php?lat=40.758&lon=-73.978"
       }
     },
