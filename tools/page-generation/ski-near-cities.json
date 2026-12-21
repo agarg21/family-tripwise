@@ -1226,7 +1226,7 @@
       "hero_slug": "wilmot-mid-hill",
       "hero_alt": "Ski racers in bibs coming down a groomed slope at Wilmot Mountain beside a chairlift on a sunny winter day",
       "hero_place": "Wilmot Mountain, Wilmot, Wisconsin, on a ski race day: an older photo, not today's conditions.",
-      "subhead": "Alpine Valley, Grand Geneva, Chestnut Mountain, Villa Olivia and Wilmot: kids' lesson ages, tickets for little kids, and Saturday prices.",
+      "subhead": "Kids' lesson ages, little-kid tickets and Saturday prices at five hills in Wisconsin and Illinois.",
       "answer": {
         "label": "First ski Saturday for 4: Alpine Valley beginner area",
         "figure": "$196",
@@ -1235,9 +1235,14 @@
       },
       "bullets": [
         {
-          "label": "Not open yet",
-          "text": "none of the five was running Dec 14. Grand Geneva plans Friday, Dec 18, weather permitting; Villa Olivia is delayed; we found no date for the others",
-          "until": "2026-12-18"
+          "label": "Christmas Eve",
+          "text": "Wilmot 9 to 4. Alpine Valley usually 9 to 5:30, but it hasn't announced this day's hours, so call. Grand Geneva's report shows Thursday and Friday closed",
+          "until": "2026-12-24"
+        },
+        {
+          "label": "Christmas Day",
+          "text": "Wilmot noon to 6 p.m. Alpine Valley usually noon to 10 p.m., not announced, so call. We couldn't find Chestnut's holiday hours",
+          "until": "2026-12-25"
         },
         {
           "label": "Closest to the city",
@@ -1247,28 +1252,42 @@
         {
           "label": "Lowest whole-hill Saturday we could price",
           "hill": "chestnut",
-          "text": "$267 for 4 (tax not stated), because ages 6 and under ski free; the farthest drive"
+          "text": "$267 for 4 (tax not stated), because ages 6 and under ski free; the farthest drive",
+          "from": "2026-12-26"
         },
         {
           "label": "An hour from Chicago",
           "hill": "wilmot",
-          "text": "by its own estimate; we couldn't get its Saturday price"
+          "text": "by its own estimate; we couldn't get its Saturday price",
+          "from": "2026-12-26"
         }
       ],
       "picks": [
         {
-          "label": "One beginner Saturday with gear and lessons",
+          "label": "This week with a beginner",
           "ids": [
             "alpine-valley"
           ],
-          "why": "About $627 for 4: beginner-area tickets $196, half-day rentals $186, three helmets $45, two kids' lessons $200. Estimate; card fee extra, tax not mentioned. Confirm the lesson price: its page shows no season."
+          "why": "Its report, in a copy from Dec 20, had five of six carpet lifts running, on soft, wet snow. Check it again that morning. Chestnut's had the bunny slope lift closed.",
+          "until": "2026-12-26"
+        },
+        {
+          "label": "One beginner day with gear and lessons",
+          "ids": [
+            "alpine-valley"
+          ],
+          "why": "About $627 for 4, weekends and holidays: beginner-area tickets $196, half-day rentals $186, three helmets $45, two kids' lessons $200. Estimate; card fee extra, tax not mentioned. Confirm the lesson price: its page shows no season. Ask for lesson times too."
         },
         {
           "label": "Ready for three classes, ages 5 and 8",
           "ids": [
             "villa-olivia"
           ],
-          "why": "$400 for both kids, gear included, over three days. Its opening was delayed when we read it Dec 14, so confirm first."
+          "why": "$400 for both kids, gear included, over three days.",
+          "dated": {
+            "until": "2026-12-28",
+            "text": "Not open yet on Dec 21, so confirm the class dates first."
+          }
         },
         {
           "label": "First lesson at age 3",
@@ -1340,7 +1359,7 @@
           ],
           "price_note": "Sold only at the resort, no reservations. Card fee extra; tax isn't mentioned. Holidays: Dec 23–Jan 4, Jan 15–18, Feb 12–15.",
           "table_price": "$287 for 4, Saturday, whole hill",
-          "table_detail": "$473 with rentals (helmets extra); beginner area tickets only: $196",
+          "table_detail": "Beginner area only: $196. Whole hill with rentals: $473 (helmets extra)",
           "sources": [
             {
               "label": "Alpine Valley lift tickets",
@@ -1366,11 +1385,46 @@
               "label": "Directions",
               "url": "https://www.alpinevalleyresort.com/directions/",
               "read": "2026-10-14"
+            },
+            {
+              "label": "Snow report",
+              "url": "https://www.alpinevalleyresort.com/snow-report/",
+              "read": "2026-12-20",
+              "status": true
+            },
+            {
+              "label": "Hours",
+              "url": "https://www.alpinevalleyresort.com/hours-2/",
+              "read": "2026-12-20",
+              "status": true
             }
           ],
           "card_figure": {
-            "figure": "$287",
-            "small": "Whole-hill Saturday lift tickets for 4 (age 5 half price), estimate; card fee and rentals extra"
+            "figure": "$196",
+            "small": "Beginner-area Saturday lift tickets for 4 (age 5 half price), estimate; card fee and rentals extra"
+          },
+          "status": {
+            "open": true,
+            "read": "2026-12-20",
+            "note": "Its undated report, in a Dec 20 copy, listed 10 of 15 lifts and 15 of 22 trails, on soft, wet machine-made snow"
+          },
+          "dated": [
+            {
+              "until": "2026-12-24",
+              "text": "Christmas Eve: 9 a.m. to 5:30 p.m. These are its usual holiday hours; its page marks them not announced, so call"
+            },
+            {
+              "until": "2026-12-25",
+              "text": "Christmas Day: noon to 10 p.m., usual hours, not announced; call first"
+            },
+            {
+              "until": "2027-01-01",
+              "text": "New Year's Eve and Day: 9 a.m. to 10 p.m., usual hours, not announced; about 30 minutes shut at 5:30 p.m. to groom"
+            }
+          ],
+          "book": {
+            "url": "https://www.alpinevalleyresort.com/snow-report/",
+            "label": "Check its snow report first"
           }
         },
         {
@@ -1415,22 +1469,50 @@
           "sources": [
             {
               "label": "Grand Geneva lift tickets",
-              "url": "https://www.grandgeneva.com/ski-snow-sports/lift-tickets"
+              "url": "https://www.grandgeneva.com/ski-snow-sports/lift-tickets",
+              "read": "2026-12-14"
             },
             {
               "label": "Grand Geneva lessons",
-              "url": "https://www.grandgeneva.com/ski-snow-sports/lessons"
+              "url": "https://www.grandgeneva.com/ski-snow-sports/lessons",
+              "read": "2026-12-14"
             },
             {
               "label": "Grand Geneva directions",
-              "url": "https://www.grandgeneva.com/about/resort-map"
+              "url": "https://www.grandgeneva.com/about/resort-map",
+              "read": "2026-12-14"
+            },
+            {
+              "label": "Ski report",
+              "url": "https://www.grandgeneva.com/ski-snow-sports",
+              "read": "2026-12-21",
+              "status": true
             }
           ],
           "card_figure": {
             "figure": "$306",
             "small": "Saturday lift tickets for 4 with 5.5% tax, estimate; rentals extra"
           },
-          "table_detail": "$575 with rentals (helmets not listed)"
+          "table_detail": "$575 with rentals (helmets not listed)",
+          "status": {
+            "open": true,
+            "read": "2026-12-21",
+            "note": "Its Dec 21 report listed 3 of 6 lifts and 4 of 20 runs; sledding was closed",
+            "alert": {
+              "until": "2026-12-25",
+              "text": "its report shows Thursday and Friday closed"
+            }
+          },
+          "dated": [
+            {
+              "until": "2026-12-25",
+              "text": "Its Dec 21 report lists Monday to Wednesday noon to 8 p.m., then Thursday and Friday (Dec 24 and 25) closed; call to confirm"
+            },
+            {
+              "until": "2026-12-27",
+              "text": "Its Dec 21 report lists Saturday 9 a.m. to 9 p.m. and Sunday 9 a.m. to 8 p.m."
+            }
+          ]
         },
         {
           "id": "chestnut",
@@ -1473,22 +1555,46 @@
           "sources": [
             {
               "label": "Chestnut Mountain rates",
-              "url": "https://www.chestnutmtn.com/activity/rates/"
+              "url": "https://www.chestnutmtn.com/activity/rates/",
+              "read": "2026-12-14"
             },
             {
               "label": "Powder Pups",
-              "url": "https://www.chestnutmtn.com/activity/powder-pups/"
+              "url": "https://www.chestnutmtn.com/activity/powder-pups/",
+              "read": "2026-12-14"
             },
             {
               "label": "Chestnut Mountain lessons",
-              "url": "https://www.chestnutmtn.com/activity/ski-snowboard-lessons/"
+              "url": "https://www.chestnutmtn.com/activity/ski-snowboard-lessons/",
+              "read": "2026-12-14"
+            },
+            {
+              "label": "Slope report",
+              "url": "https://www.chestnutmtn.com/slope-report/",
+              "read": "2026-12-20",
+              "status": true
             }
           ],
           "card_figure": {
             "figure": "$267",
             "small": "Saturday window tickets for 4 (the 5-year-old free), estimate; tax not stated; rentals extra"
           },
-          "table_detail": "The 5-year-old is free; that child's rental price isn't listed"
+          "table_detail": "The 5-year-old is free; that child's rental price isn't listed",
+          "status": {
+            "open": true,
+            "read": "2026-12-20",
+            "note": "Its report listed 3 lifts and 7 runs, with the bunny slope lift closed",
+            "alert": {
+              "until": "2026-12-27",
+              "text": "bunny slope lift closed"
+            }
+          },
+          "dated": [
+            {
+              "until": "2027-01-01",
+              "text": "We found no holiday hours on its site; call before the long drive"
+            }
+          ]
         },
         {
           "id": "villa-olivia",
@@ -1499,7 +1605,7 @@
             "Intro to Skiing classes for ages 4–6; group ski classes for ages 6–11",
             "Snowboard classes from age 6",
             "Snow tubing for anyone at least 42 inches tall",
-            "Planned hours: Thursday to Sunday, Dec 18, 2026 to Feb 28, 2027, plus winter break weekdays. On Dec 14 its site said the opening was delayed by weather, so check first"
+            "Planned hours: Thursday to Sunday, to Feb 28, 2027, plus winter break weekdays, weather permitting"
           ],
           "price_rows": [
             [
@@ -1529,29 +1635,58 @@
           "sources": [
             {
               "label": "Villa Olivia Snow Kids",
-              "url": "https://bartlettparks.org/villa-olivia/snow-kids/"
+              "url": "https://bartlettparks.org/villa-olivia/snow-kids/",
+              "read": "2026-12-14"
             },
             {
               "label": "Rentals",
-              "url": "https://bartlettparks.org/villa-olivia/ski-snowboard/"
+              "url": "https://bartlettparks.org/villa-olivia/ski-snowboard/",
+              "read": "2026-12-14"
             },
             {
               "label": "Tubing",
-              "url": "https://bartlettparks.org/villa-olivia/snow-tubing/"
+              "url": "https://bartlettparks.org/villa-olivia/snow-tubing/",
+              "read": "2026-12-14"
             },
             {
               "label": "Hours and dates",
-              "url": "https://bartlettparks.org/villa-olivia/winter-sports/winter-sports-hours-and-dates-of-operation/"
+              "url": "https://bartlettparks.org/villa-olivia/winter-sports/winter-sports-hours-and-dates-of-operation/",
+              "read": "2026-12-21",
+              "status": true
             },
             {
               "label": "Winter sports",
-              "url": "https://bartlettparks.org/villa-olivia/winter-sports/"
+              "url": "https://bartlettparks.org/villa-olivia/winter-sports/",
+              "read": "2026-12-21",
+              "status": true
+            },
+            {
+              "label": "OnTheSnow, Chicago",
+              "url": "https://www.onthesnow.com/chicago/projected-openings",
+              "read": "2026-12-21",
+              "status": true
             }
           ],
           "card_figure": {
             "figure": "$200",
             "small": "per child for three ski classes with slope ticket, skis and helmet; one-day ticket price not found"
-          }
+          },
+          "status": {
+            "open": false,
+            "read": "2026-12-21",
+            "note": "Its site says the opening is delayed by weather",
+            "projected": "2026-12-26"
+          },
+          "dated": [
+            {
+              "until": "2026-12-25",
+              "text": "Not expected open by Christmas Eve; closed Christmas Day"
+            },
+            {
+              "until": "2027-01-01",
+              "text": "Once open: Dec 28–30, 9 a.m. to 10 p.m.; Dec 31, 9 a.m. to 4 p.m.; Jan 1, 1 to 9 p.m."
+            }
+          ]
         },
         {
           "id": "wilmot",
@@ -1595,6 +1730,18 @@
               "label": "Wilmot home page",
               "url": "https://www.wilmotmountain.com/",
               "read": "2026-12-13"
+            },
+            {
+              "label": "Lift status",
+              "url": "https://www.wilmotmountain.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+              "read": "2026-12-20",
+              "status": true
+            },
+            {
+              "label": "Hours",
+              "url": "https://www.wilmotmountain.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+              "read": "2026-12-21",
+              "status": true
             }
           ],
           "card_figure": {
@@ -1602,7 +1749,27 @@
             "small": "per person, Friday night lift ticket bought online, not holidays; check Saturday prices"
           },
           "read": "2026-12-13",
-          "table_detail": "Friday nights: $45 online, rental $12 (read Dec 13)"
+          "table_detail": "Friday nights: $45 online, rental $12 (read Dec 13)",
+          "status": {
+            "open": true,
+            "read": "2026-12-20",
+            "feed": "wilmot",
+            "note": "2 of 12 lifts open"
+          },
+          "dated": [
+            {
+              "until": "2026-12-24",
+              "text": "Christmas Eve: 9 a.m. to 4 p.m."
+            },
+            {
+              "until": "2026-12-25",
+              "text": "Christmas Day: noon to 6 p.m."
+            },
+            {
+              "until": "2027-01-01",
+              "text": "Dec 26 to Jan 1: 9 a.m. to 9 p.m. Its page says hours apply only if the resort is open"
+            }
+          ]
         }
       ],
       "lessons": {
@@ -1665,6 +1832,7 @@
           }
         ]
       },
+      "picks_note": "Our picks from the hills' published details, not from a visit. We don't check snow ourselves: any snow note is the hill's own, on its date.",
       "table_note": "Saturday prices are outside holiday weekends.",
       "conditions_links": {
         "intro": "Check the hill is open before you buy. Lift counts and webcams:",
@@ -1674,7 +1842,20 @@
             "Wilmot"
           ]
         ]
-      }
+      },
+      "open_first": true,
+      "answer_now": {
+        "until": "2026-12-27",
+        "label": "Open Dec 20: beginner lift tickets for 4, Alpine Valley",
+        "figure": "$196",
+        "basis": "About $627 with rentals, helmets, lessons (confirm lesson price). Whole hill: $287. Estimate for Dec 23–27, read Dec 14.",
+        "hill": "alpine-valley"
+      },
+      "table_note_holiday": {
+        "until": "2027-01-03",
+        "text": "Lift tickets for a Saturday; the three priced hills charge the same every day Dec 26 to Jan 3."
+      },
+      "trust": "prices and rules come from each hill's own pages, read on the date shown; Villa Olivia's expected opening date comes from OnTheSnow, a ski site. We haven't skied these hills, and we don't check snow, crowds or safety ourselves."
     },
     "washington-dc": {
       "place": "Washington, DC",

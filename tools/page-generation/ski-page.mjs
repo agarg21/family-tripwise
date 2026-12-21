@@ -192,9 +192,10 @@ export function skiPage(slug, data = skiData(), today = easternDate()) {
   const openNow = statuses.filter(([, s]) => s.open);
   const notYet = statuses.filter(([, s]) => !s.open && !s.closed).sort(([, a], [, b]) => (a.projected ?? "9").localeCompare(b.projected ?? "9"));
   const closed = statuses.filter(([, s]) => s.closed);
-  const guess = notYet.some(([, s]) => s.projected || s.overdue);
+  const guessed = notYet.filter(([, s]) => s.projected || s.overdue).length;
+  const guess = guessed > 0;
   const thirdParty = notYet.some(([, s]) => s.by);
-  const statusBullets = `${openNow.length ? `<li><strong>Open, checked ${lastRead(openNow)}:</strong> ${names(openNow, (s) => s.alert ? ` (${e(s.alert)})` : "")}</li>` : ""}${closed.length ? `<li><strong>Closed, checked ${lastRead(closed)}:</strong> ${names(closed)}</li>` : ""}${notYet.length ? `<li><strong>Not open yet, checked ${lastRead(notYet)}:</strong> ${names(notYet, (s) => s.projected ? ` (about ${short(s.projected)})` : s.overdue ? ` (was expected about ${short(s.overdue)})` : "")}${guess ? `. ${thirdParty ? "Dates, and some statuses," : "Dates"} from OnTheSnow, a ski site; they can move` : ""}</li>` : ""}${unread.length ? `<li><strong>Check first, no read this week:</strong> ${names(unread)}</li>` : ""}`;
+  const statusBullets = `${openNow.length ? `<li><strong>Open, checked ${lastRead(openNow)}:</strong> ${names(openNow, (s) => s.alert ? ` (${e(s.alert)})` : "")}</li>` : ""}${closed.length ? `<li><strong>Closed, checked ${lastRead(closed)}:</strong> ${names(closed)}</li>` : ""}${notYet.length ? `<li><strong>Not open yet, checked ${lastRead(notYet)}:</strong> ${names(notYet, (s) => s.projected ? ` (about ${short(s.projected)})` : s.overdue ? ` (was expected about ${short(s.overdue)})` : "")}${!guess ? "" : guessed === 1 && !thirdParty ? ". Date from OnTheSnow, a ski site; it can move" : `. ${thirdParty ? "Dates, and some statuses," : "Dates"} from OnTheSnow, a ski site; they can move`}</li>` : ""}${unread.length ? `<li><strong>Check first, no read this week:</strong> ${names(unread)}</li>` : ""}`;
   // A hill that is open and priced can lead for a dated stretch (answer_now), then the everyday answer returns.
   const lead = inSeason(city.answer_now, today) ? city.answer_now : city.answer;
   const answerLabel = lead && (inSeason(lead.holiday, today) ? lead.holiday.label : lead.label);
