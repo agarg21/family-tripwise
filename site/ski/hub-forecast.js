@@ -124,7 +124,9 @@
     el("ski-rain-lead").innerHTML = o && o.lead ? o.lead + ' <a href="#ski-rain-title">By region</a>' : "";
     for (const cell of document.querySelectorAll("[data-ski-row]")) cell.innerHTML = (o && o.resorts[cell.dataset.skiRow]) || "";
   };
+  // Runs right after the empty box, before the lists below it exist, so they never jump; their lines follow.
   draw();
+  if (typeof document.addEventListener === "function") document.addEventListener("DOMContentLoaded", () => { drawn = ""; draw(); });
   if (typeof fetch !== "function") return;
   const refresh = async () => {
     const newest = Math.max(0, ...list.map((r) => Date.parse(r.f?.fetched_at ?? "") || 0));

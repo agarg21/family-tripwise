@@ -1200,7 +1200,9 @@ ${Object.entries(fns).map(([k, v]) => `  const ${k} = ${v};`).join("\n")}
     el("ski-rain-lead").innerHTML = o && o.lead ? o.lead + ' <a href="#ski-rain-title">By\u00a0region</a>' : "";
     for (const cell of document.querySelectorAll("[data-ski-row]")) cell.innerHTML = (o && o.resorts[cell.dataset.skiRow]) || "";
   };
+  // Runs right after the empty box, before the lists below it exist, so they never jump; their lines follow.
   draw();
+  if (typeof document.addEventListener === "function") document.addEventListener("DOMContentLoaded", () => { drawn = ""; draw(); });
   if (typeof fetch !== "function") return;
   const refresh = async () => {
     const newest = Math.max(0, ...list.map((r) => Date.parse(r.f?.fetched_at ?? "") || 0));
@@ -1261,6 +1263,7 @@ ${list.map((r) => `              <tr><th scope="row"><a href="./${e(r.slug)}-con
         </div>
       </section>
       <div id="ski-rain"></div>
+      <script src="../ski/hub-forecast.js"></script>
 ${sections}
       <section class="container trust-panel" aria-label="How we check">
         <p><strong>How we check:</strong> each resort page reads the resort's public webcams about once an hour, shows the National Weather Service snow forecast, and copies kids, ticket and travel facts from the resort's own pages, each linked with the day we read it. "Kids ski free" means the resort's page names an offer; check its terms. We haven't skied these resorts.</p>
@@ -1281,7 +1284,6 @@ ${sections}
     ${siteHeader("../", HUB_PATH)}
 ${body}
     ${siteEnd("../", HUB_PATH)}
-    <script src="../ski/hub-forecast.js" defer></script>
   </body>
 </html>
 `, HUB_PATH);
