@@ -61,7 +61,7 @@ test("the winter page never sends families to the cruise that stops for the seas
   assert.match(html, /last 2026 sailing Dec 20/);
   assert.match(html, /tourism board says Wendella sails year-round/);
   assert.match(html, /Both shows we checked are rated R for language and innuendo/);
-  assert.match(html, /its own page showed us no price/);
+  assert.match(html, /The Griffin museum's own page showed us no price, so that one is from two travel guides/);
   assert.doesNotMatch(html, /River cruise from ≈|Best overall|personally visited|personally verified|undefined/i);
 });
 
