@@ -41,18 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l74f9b27398a6": "2026-12-21T21:00Z",
-    "t16cc09158f1d": "2026-12-21T21:00Z",
-    "l838baa55c894": "2026-12-21T21:00Z",
-    "t878545d8dfa4": "2026-12-21T21:00Z",
-    "l1a47c0659e8a": "2026-12-21T21:00Z",
-    "t3c0cac579c93": "2026-12-21T21:00Z",
-    "l51da2926cd75": "2026-12-21T21:00Z",
-    "t0c37ea857a14": "2026-12-21T21:00Z",
-    "l969cf8bd6d2d": "2026-12-21T21:00Z",
-    "tf554647e7469": "2026-12-21T21:00Z",
-    "l3c07d10e6ccd": "2026-12-21T21:00Z",
-    "te035f23d8bc9": "2026-12-21T21:00Z",
     "lac08d0bff4e4": "2026-12-21T22:00Z",
     "t26f8d310aeb9": "2026-12-21T22:00Z",
     "lb2e636313202": "2026-12-21T22:00Z",
@@ -528,11 +516,29 @@
     "l3b173de2f03a": "2026-12-26T20:00Z",
     "te20f70ee0611": "2026-12-26T20:00Z",
     "l977400083f43": "2026-12-26T20:00Z",
-    "tbcda5e080780": "2026-12-26T20:00Z"
+    "tbcda5e080780": "2026-12-26T20:00Z",
+    "l5f1e9ea12e26": "2026-12-26T21:00Z",
+    "t34f80d78d203": "2026-12-26T21:00Z",
+    "le8ca301ad755": "2026-12-26T21:00Z",
+    "tc6a65aeb721b": "2026-12-26T21:00Z",
+    "l659a56e1c113": "2026-12-26T21:00Z",
+    "t1b74662daacd": "2026-12-26T21:00Z",
+    "ld852bd618117": "2026-12-26T21:00Z",
+    "tc1b99368a685": "2026-12-26T21:00Z",
+    "lfbabbeadd6c7": "2026-12-26T21:00Z",
+    "t43326d09a9fe": "2026-12-26T21:00Z",
+    "la83a6136fd50": "2026-12-26T21:00Z",
+    "t63417f4128dd": "2026-12-26T21:00Z"
   },
   "recent": [
+    {"k":"fbabbeadd6c7","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/music/live-music-in-san-antonio-this-week-toadies-two-tons-of-steel-favorite-son/","h":"Live Music in San Antonio This Week: Toadies, Two Tons of Steel, Favorite Son","p":"2026-12-21T20:43Z","fs":"2026-12-21T21:04Z","t":"2026-12-21T20:43Z","s":6,"g":{"fit":["city:San Antonio","topic:christmas"],"novelty":["first","published<24h"],"actionable":[]}},
+    {"k":"5f1e9ea12e26","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/hbo-harry-potter-first-clip-john-lithgow-dumbledore/","h":"In 2001, Irish actor Richard Harris played Dumbledore; 25 years later, New York-born John Lithgow takes over the role i…","p":"2026-12-21T20:21Z","fs":"2026-12-21T21:04Z","t":"2026-12-21T20:21Z","s":6,"g":{"fit":["city:New York City","topic:holiday,lights"],"novelty":["new","first","published<24h"],"actionable":[]}},
+    {"k":"a83a6136fd50","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/music/mariachi-sol-de-mexico-to-put-a-festive-spin-on-christmas-for-san-antonio-show/","h":"Mariachi Sol de México to put a festive spin on Christmas for San Antonio show","p":"2026-12-21T20:18Z","fs":"2026-12-21T21:04Z","t":"2026-12-21T20:18Z","s":8,"g":{"fit":["city:San Antonio","topic:christmas"],"novelty":["first","published<24h"],"actionable":["date:wednesday","place:tobin center"]},"e":["tobin center"],"f":"t-0cfec909dc","pr":"normal"},
+    {"k":"e8ca301ad755","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/holiday-christmas-travel-storm-weather/","h":"Stormy weather could disrupt Christmas travel plans across N.Y., N.J.","p":"2026-12-21T20:15Z","fs":"2026-12-21T21:04Z","t":"2026-12-21T20:15Z","s":3,"g":{"fit":["city:New York City (local outlet)","topic:christmas,holiday"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"659a56e1c113","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/music/2026/12/21/vocalos-holiday-playlist-just-got-merrier-with-20-plus-new-songs","h":"Vocalo's holiday playlist just got merrier, with 20-plus new songs","p":"2026-12-21T20:14Z","fs":"2026-12-21T21:04Z","t":"2026-12-21T20:14Z","s":5,"g":{"fit":["city:Chicago (local outlet)","topic:holiday"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"63f14418718b","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/chicago-new-years-eve-schedule-2027/","h":"Chicago's free New Year's Eve festivities run from 6 p.m. through midnight—here's what to expect","p":"2026-12-21T20:03Z","fs":"2026-12-21T20:04Z","t":"2026-12-21T20:03Z","s":8,"g":{"fit":["city:Chicago","topic:new year's eve"],"novelty":["new","first","published<24h"],"actionable":["date:new year's eve","price:free"]},"f":"t-beb5cd8856","pr":"normal"},
     {"k":"3b173de2f03a","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/news/orlando-area-news/orlando-international-airport-expects-3-3-million-travelers-over-the-holidays/","h":"Orlando International Airport expects 3.3 million travelers over the holidays","p":"2026-12-21T20:03Z","fs":"2026-12-21T20:04Z","t":"2026-12-21T20:03Z","s":6,"g":{"fit":["city:Orlando","topic:holidays"],"novelty":["announced","published<24h"],"actionable":[]}},
+    {"k":"d852bd618117","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/weather/2026/12/21/increasing-rain-chances-for-christmas-eve-in-central-florida/","h":"Increasing rain chances for Christmas Eve in Central Florida","p":"2026-12-21T20:02Z","fs":"2026-12-21T21:04Z","t":"2026-12-21T20:02Z","s":5,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
     {"k":"977400083f43","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/news/san-antonio-news/report-ice-to-ramp-up-operations-in-san-antonio-over-christmas-break/","h":"Report: ICE to ramp up operations in San Antonio over Christmas break","p":"2026-12-21T20:01Z","fs":"2026-12-21T20:04Z","t":"2026-12-21T20:01Z","s":6,"g":{"fit":["city:San Antonio","topic:christmas"],"novelty":["first","published<24h"],"actionable":[]}},
     {"k":"3bd89acf2906","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/chicago-holiday-travel-projections-ohare-midway-2026/","h":"Chicago airports to see record-breaking 5.31 million passengers over holiday travel period","p":"2026-12-21T19:39Z","fs":"2026-12-21T20:04Z","t":"2026-12-21T19:39Z","s":6,"g":{"fit":["city:Chicago","topic:holiday"],"novelty":["2026","published<24h"],"actionable":[]},"b":["crowds"],"f":"t-87e4b16212","pr":"normal"},
     {"k":"d73fdb1598fb","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/21/orlando-airport-braces-for-holiday-travel-surge/","h":"Orlando airport braces for holiday travel surge","p":"2026-12-21T19:32Z","fs":"2026-12-21T20:04Z","t":"2026-12-21T19:32Z","s":5,"g":{"fit":["city:Orlando","topic:holiday,christmas"],"novelty":["published<24h"],"actionable":["date:monday"]}},
@@ -548,12 +554,6 @@
     {"k":"7fe7fcb654ca","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/santa-drops-literally-surprise-patients-methodist-childrens-hospital-christmas-elves-rappelling-window-washers-san-antonio-holiday-cheer/273-bdf7a868-de58-4021-b525-1a3d37be3c3c","h":"Santa drops in — literally — to surprise patients at Methodist Children's Hospital","p":"2026-12-21T15:59Z","fs":"2026-12-21T16:04Z","t":"2026-12-21T15:59Z","s":5,"g":{"fit":["city:San Antonio (local outlet)","family:children's","topic:santa"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"e501a3e71cd4","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/arts/every-festive-cosplayer-we-saw-at-holiday-matsuri-in-orlando/","h":"Every festive cosplayer we saw at Holiday Matsuri in Orlando","p":"2026-12-21T15:58Z","fs":"2026-12-21T16:04Z","t":"2026-12-21T15:58Z","s":6,"g":{"fit":["city:Orlando","topic:holiday"],"novelty":["first","published<24h"],"actionable":[]}},
     {"k":"ebd5bcc9dc4f","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/getting-home-for-the-holidays-without-a-headache/","h":"Getting home for the holidays without a headache","p":"2026-12-21T15:17Z","fs":"2026-12-21T16:04Z","t":"2026-12-21T15:17Z","s":3,"g":{"fit":["city:New York City (local outlet)","topic:holidays,holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"c8bdbe9a2d59","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/early-addition-guess-whats-in-parents-travel-mugs-at-their-kids-soccer-games","h":"Early Addition: Guess what's in parents' travel mugs at their kids' soccer games?","p":"2026-12-21T14:34Z","fs":"2026-12-21T15:04Z","t":"2026-12-21T14:34Z","s":3,"g":{"fit":["city:New York City (local outlet)","family:parents"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"0a06c1a2fe7e","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/texas/beaumont-csection-texas-childrens-hospital-houston-doctor/285-f229319f-1e0b-49a2-9bf0-3ff063283421","h":"Houston doctor flies to Beaumont after scheduled C-section takes dangerous turn","p":"2026-12-21T14:34Z","fs":"2026-12-21T15:04Z","t":"2026-12-21T14:34Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","family:children's"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"b0fb9ff8e690","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/21/revolutions-snow-crusher-joins-chicagos-delicious-winter-beer-lineup/","h":"Revolution's Snow Crusher Joins Chicago's Delicious Winter Beer Lineup","p":"2026-12-21T14:30Z","fs":"2026-12-21T15:04Z","t":"2026-12-21T14:30Z","s":4,"g":{"fit":["city:Chicago","topic:snow"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"6c286433c6b7","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/21/94-million-texans-expected-to-travel-during-holiday-break-aaa-projects/","h":"9.4 million Texans expected to travel during holiday break, AAA projects","p":"2026-12-21T14:18Z","fs":"2026-12-21T15:04Z","t":"2026-12-21T14:18Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"5c991c6564ed","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/travel-expert-preps-drivers-for-this-holiday-week-on-new-york-roads/","h":"Travel expert preps drivers for this holiday week on New York roads","p":"2026-12-21T14:17Z","fs":"2026-12-21T15:04Z","t":"2026-12-21T14:17Z","s":6,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["new","published<24h"],"actionable":[]}},
-    {"k":"a062a91c3966","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/21/aboard-the-cta-holiday-bus-santa-brings-food-and-holiday-cheer-to-chicagoans/","h":"Aboard The CTA Holiday Bus, Santa Brings Food And Holiday Cheer To Chicagoans","p":"2026-12-21T14:15Z","fs":"2026-12-21T15:04Z","t":"2026-12-21T14:15Z","s":7,"g":{"fit":["city:Chicago","family:families","topic:holiday,santa"],"novelty":["published<24h"],"actionable":["date:friday"]},"f":"t-6c42933a07","pr":"normal"},
-    {"k":"9578bd7b46d1","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/warm-stormy-christmas-eve-weather-could-impact-holiday-travel/","h":"Warm, stormy Christmas Eve weather could impact holiday travel","p":"2026-12-21T14:04Z","fs":"2026-12-21T15:04Z","t":"2026-12-21T14:04Z","s":7,"g":{"fit":["city:New York City","topic:christmas,holiday"],"novelty":["new","first","published<24h"],"actionable":["date:christmas eve"]},"f":"t-dbb7006634","pr":"normal"}
+    {"k":"c8bdbe9a2d59","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/early-addition-guess-whats-in-parents-travel-mugs-at-their-kids-soccer-games","h":"Early Addition: Guess what's in parents' travel mugs at their kids' soccer games?","p":"2026-12-21T14:34Z","fs":"2026-12-21T15:04Z","t":"2026-12-21T14:34Z","s":3,"g":{"fit":["city:New York City (local outlet)","family:parents"],"novelty":["published<24h"],"actionable":[]}}
   ]
 }

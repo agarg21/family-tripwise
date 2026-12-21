@@ -103,6 +103,40 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-0cfec909dc",
+      "city": "San Antonio",
+      "title": "Mariachi Sol de México to put a festive spin on Christmas for San Antonio show",
+      "links": [
+        {
+          "outlet": "San Antonio Current",
+          "url": "https://www.sacurrent.com/music/mariachi-sol-de-mexico-to-put-a-festive-spin-on-christmas-for-san-antonio-show/",
+          "published": "2026-12-21T20:18Z"
+        }
+      ],
+      "first_seen": "2026-12-21T21:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:wednesday",
+          "place:tobin center"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "first"
+      ],
+      "score": 8,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
