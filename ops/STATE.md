@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-20 transactions=19
-run: {id: 2026-12-21T00:03:59Z, started_at: 2026-12-21T00:03:59Z}
-last_public_release: 511d6870 12-20 Chicago drive-thru lights per car + open Dec 24/25; before: c5a3d534 SA indoor places
+today: 2026-12-20 transactions=20
+run: none
+last_public_release: 1981519f 12-20 Orlando Wed Dec 30 optional Science Center morning; before: 511d6870 Chicago drive-thru
 active: none
 
 ## Holds (what, unblock)
@@ -33,6 +33,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 145 in 12-20 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-21 00Z run (Dec 20 ET) G16 P2 (live 1981519f): Orlando Christmas Dec 26-30 plan: Wed Dec 30 adds an optional 10 a.m. Orlando Science Center (≈ $102 for 4 online, osc.org read Dec 20; open that Wednesday for the school break), lede says so. Integrity PASS_WITH_P3, persona 3.92 (c2), design 4.1. NEXT: pending trend flag (c4c27d0f); Windham tubing 'planned Dec 26' QA by Dec 26; Dec 21 after 06:00 ET: G05 sweep.
 - 12-20 23Z run (Dec 20 ET) G13 rank 17 (live 511d6870): Chicago Christmas page: Light of Christmas drive-thru now ≈ $30 to $40 for 4 (organizer home page Dec 20: 1 ticket per car; prices Dec 14) and listed open Dec 24 and 25 (usual 5 to 9 p.m.). Integrity PASS_WITH_P3, persona 4.33, design 4.0. NEXT: Windham tubing 'planned Dec 26' fails QA within 7 days (fix with the Dec 26 artifact or a re-read by Dec 26); Dec 21 after 06:00 ET: G05 sweep.
 - 12-20 22Z run (Dec 20 ET) G16 d (live c5a3d534): the San Antonio Christmas page has a table of indoor places open on Christmas Day: Tower of the Americas (≈ $69 for 4 plus tax, noon to 10) and San Antonio Aquarium (≈ $86, 10 to 6, the rain pick, now also in the Friday rain plan); Ripley's open to 11 (no $ posted); DoSeum closed; SEA LIFE/LEGO no Dec 25 hours. Integrity PASS_WITH_P3, persona 3.9 (c2), design 3.86. NEXT: Windham tubing 'planned Dec 26' fails QA within 7 days (fix by Dec 26); Dec 21 after 06:00 ET: G05 sweep.
-- 12-20 21Z run (Dec 20 ET) G16 d (live fd7c7df7): the DC Christmas page has a table of 4 indoor places open on Christmas Day: Capital Jewish Museum (≈ $30 for 4, 10 to 2; the rain pick), Museum of Illusions (≈ $82), ARTECHOUSE (from ≈ $98), Bubble Planet (≈ $112); three prices from Mommy Poppins, labelled. Closed: Smithsonian, Spy Museum (its week's hours show Fri closed). Integrity PASS_WITH_P3, persona 4.08, design 4.14. NEXT: G16 d for San Antonio (by Dec 25); seo-qa: Windham tubing 'planned Dec 26' fails QA within 7 days; Dec 21 after 06:00 ET: G05 sweep.
