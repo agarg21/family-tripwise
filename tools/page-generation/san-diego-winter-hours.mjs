@@ -28,7 +28,7 @@ const venues = [
   { venue: "New Children's Museum", hours: "9 to 4", closed: [["2026-12-24", "Dec 24"], XMAS, ["2026-12-29", "Tue Dec 29"]], note: ["2026-12-22", "Usually closed Tuesdays, but open Dec 22."] },
   { venue: "Fleet Science Center and Natural History Museum", hours: "10 to 5", closed: [XMAS] },
   { venue: "Birch Aquarium", hours: "from 9", closed: [XMAS, ["2027-01-01", "Jan 1"]], note: [LAST_DAY, "Closing time varies."] },
-  { venue: "San Diego Zoo", hours: (today) => today <= ZOO_POSTED_TO ? "9 to 8" : "to 8", closed: [], early: "Posted to Dec 23; no later hours yet. Holiday lights 5 to 8 p.m. to Jan 3, not Dec 24 (Santa noon to 4).", note: ["2026-12-24", "Holiday lights 5 to 8 p.m. On Dec 24: no lights, Santa noon to 4, hours not posted."], after: "Holiday lights 5 to 8 p.m." },
+  { venue: "San Diego Zoo", hours: (today) => today <= ZOO_POSTED_TO ? "9 to 8, to Dec\u00a023" : today === "2026-12-24" ? "check hours" : "to 8", closed: [], early: "No later hours posted when we read it Dec 21. Holiday lights 5 to 8 p.m. to Jan 3, not Dec 24 (Santa noon to 4).", note: ["2026-12-24", "Holiday lights 5 to 8 p.m. On Dec 24: no lights, Santa noon to 4, hours not posted."], after: "Holiday lights 5 to 8 p.m." },
   { venue: "LEGOLAND", hours: "10 to 7", closed: [], note: [LAST_DAY, "To 6 on Jan 3."] }
 ];
 const sources = [
@@ -56,7 +56,7 @@ export function renderSanDiegoHolidayHours(today = buildDay()) {
     title: `San Diego holiday hours, ${today < "2026-12-19" ? "Dec\u00a019 " : ""}to Jan\u00a03`,
     lead: today <= "2026-12-25" ? ["Open Christmas Day:", "the zoo and LEGOLAND (its schedule covers the day without naming it, so confirm). These museums and the aquarium close.", "More that's open Dec 24 and 25", "../holidays/san-diego-christmas-with-kids.html#holiday-xmas-title"] : undefined,
     rows: sanDiegoHolidayVenues(today),
-    notConfirmed: `the zoo's ${today <= ZOO_POSTED_TO ? "hours after Dec 23" : "opening time"}, ${early.length ? `SeaWorld's daily hours and any early closing on ${list(early)}` : "and SeaWorld's daily hours"}. Check their pages first.`,
+    notConfirmed: `the zoo's ${today <= ZOO_POSTED_TO ? "hours after Dec 23" : today === "2026-12-24" ? "hours" : "opening time"}, ${early.length ? `SeaWorld's daily hours and any early closing on ${list(early)}` : "and SeaWorld's daily hours"}. Check their pages first.`,
     read: "Official pages read Dec 14 to 21, 2026.",
     sources,
     detail: "Fleet, the Natural History Museum and Birch post their usual daily hours and their closed holidays, with no year. LEGOLAND's table covers Dec 19 to Jan 3 without naming Christmas."

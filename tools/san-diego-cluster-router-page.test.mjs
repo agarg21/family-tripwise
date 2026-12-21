@@ -43,7 +43,7 @@ test("routes research-derived personas to the relevant San Diego cluster pages",
 
   assert.match(html, /This is the all-ages activity hub/);
   assert.match(html, /Start with your family constraint/);
-  assert.match(html, /San Diego cluster router/);
+  assert.match(html, /class="eyebrow">Where to start/);
 });
 
 test("adds official rainy-day, free, budget, and beach-status checks without stale guarantees", () => {

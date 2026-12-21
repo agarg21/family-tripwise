@@ -1434,6 +1434,10 @@
           "cost_note": "Activities are included with every zoo ticket, except on Dec 24.",
           "watch": [
             {
+              "text": "Zoo hours: 9 a.m. to 8 p.m. through Dec 23, per the zoo, which had posted none after that on Dec 21. KPBS, the local public radio station, lists the same hours for Dec 25 to Jan 3.",
+              "until": "2026-12-23"
+            },
+            {
               "text": "Santa is also there on Nov 27 to 29 and some December weekends, noon to 4 or 6 p.m.",
               "until": "2026-11-29"
             },
@@ -1453,13 +1457,14 @@
             {
               "text": "Santa's Factory: Christmas Eve noon to 4 p.m. (no Jungle Bells that night); Christmas Day noon to 8 p.m.",
               "from": "2026-12-24",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "Santa's Factory: Christmas Day noon to 8 p.m.",
+              "from": "2026-12-25",
               "until": "2026-12-25"
             },
             "We didn't confirm which Value Days fall in these dates.",
-            {
-              "text": "Zoo hours: 9 a.m. to 8 p.m. through Dec 23, per the zoo, which posts none after that. KPBS, the local public radio station, lists the same hours for Dec 25 to Jan 3.",
-              "until": "2026-12-23"
-            },
             {
               "text": "KPBS, the local public radio station, lists the zoo open 9 a.m. to 8 p.m. on Jungle Bells days, which leave out Dec 24.",
               "from": "2026-12-24",
@@ -1712,7 +1717,7 @@
           "cost_note": "Activities are included with admission or membership.",
           "watch": [
             {
-              "text": "The park posts 9 a.m. to 8 p.m. through Dec 23, and no hours after that yet.",
+              "text": "Park hours: 9 a.m. to 8 p.m. through Dec 23; none posted after that when read Dec 21.",
               "until": "2026-12-23"
             },
             "Many habitats and the Africa Tram close before dark; the park suggests arriving early.",
@@ -18795,7 +18800,7 @@
           "id": "light-of-christmas-drive-thru",
           "name": "Light of Christmas Drive Thru at Rate Field",
           "place": "Rate Field, the White Sox ballpark: Parking Lot A, 3326 S Wentworth Ave",
-          "dates": "Nov 22, 2026 to Jan 3, 2027, 5 to 9 p.m.; Fri to Sun to 10",
+          "dates": "Nov 22, 2026 to Jan 3, 2027, 5 to 9 p.m. (to 10 Fri to Sun)",
           "start_on": "2026-11-22",
           "end_on": "2027-01-03",
           "free": false,
@@ -18815,7 +18820,7 @@
           "price_observed_on": "2026-12-21",
           "cost_priced": "Tickets cost less early in the week.",
           "cost_note": "Online only; buy before you reach the gate. The organizer lists no discounts.",
-          "watch": "The organizer says it is open on Dec 24, 25 and 31 and on Jan 1. Park before you buy: tickets can't be bought at the entrance.",
+          "watch": "The organizer says it is open on Dec 24, 25 and 31 and on Jan 1. Tickets can't be bought at the entrance, so buy before you drive there.",
           "observed_on": "2026-12-21",
           "sources": [
             {
@@ -19839,7 +19844,7 @@
         {
           "until": "2026-12-21",
           "name": "Drive-thru lights",
-          "text": "Light of Christmas at Rate Field, 5 to 9 p.m., Fri to Sun to 10, through Jan 3: ≈ $30 to $40 for the whole car, fees included, online only (checked Dec 21); open Christmas Eve and Day.",
+          "text": "Light of Christmas at Rate Field, 5 to 9 p.m. (to 10 Fri to Sun) through Jan 3: ≈ $30 to $40 for the whole car, fees included, online only (checked Dec 21); open Christmas Eve and Day.",
           "href": "#light-of-christmas-drive-thru"
         },
         {

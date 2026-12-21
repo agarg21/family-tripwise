@@ -26,7 +26,7 @@ export const activityPages = {
     baseReplacements: [
       ["<p><strong>Last updated:</strong> July 28, 2026</p>", "<p><strong>Ticket prices checked:</strong> December 4, 2026 (zoo and Safari Park December 1; SeaWorld November 15)<br><strong>Venue facts checked:</strong> November 15, 2026 (Children's Museum December 17)</p>"],
       ["<img src=\"../images/san-diego-zoo.webp\" alt=\"A red panda at the San Diego Zoo.\"", "<img src=\"../images/san-diego-zoo.webp\" style=\"object-position:50% 35%\" alt=\"A red panda at the San Diego Zoo.\""],
-      ["<p>Build around beach mornings, the zoo, Balboa Park, La Jolla, and realistic driving windows between naps, meals, and pool time.</p>", "<p>Family of 4 (2 adults, kids 4 and 8), tickets only, parking usually extra: beaches free · Birch Aquarium ≈ $130 online · Zoo ≈ $272-292. <a href=\"#san-diego-logistics-index-title\">All 12 costs</a></p>"]
+      ["<p>Build around beach mornings, the zoo, Balboa Park, La Jolla, and realistic driving windows between naps, meals, and pool time.</p>", "<p>Family of 4 (2 adults, kids 4 and 8), tickets only, parking usually extra: beaches free · Birch Aquarium ≈ $130 online · Zoo ≈ $272&#8209;292. <a href=\"#san-diego-logistics-index-title\">All 12 costs</a></p>"]
     ],
     quick: [
       ["Best overall", "San Diego Zoo", "Best single anchor for most ages if you start early and avoid trying to see every zone."],

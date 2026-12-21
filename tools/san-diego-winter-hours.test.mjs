@@ -39,11 +39,12 @@ test("each venue shows only its closed days still ahead", () => {
 });
 
 test("the zoo's posted 9 to 8 shows only through Dec 23, the last day its page lists", () => {
-  assert.equal(row("2026-12-21", "San Diego Zoo").hours, "9 to 8");
-  assert.match(row("2026-12-23", "San Diego Zoo").note, /^Posted to Dec 23; no later hours yet/);
-  assert.equal(row("2026-12-24", "San Diego Zoo").hours, "to 8");
+  assert.equal(row("2026-12-21", "San Diego Zoo").hours, "9 to 8, to Dec\u00a023");
+  assert.match(row("2026-12-23", "San Diego Zoo").note, /^No later hours posted when we read it Dec 21/);
+  assert.equal(row("2026-12-24", "San Diego Zoo").hours, "check hours");
+  assert.equal(row("2026-12-25", "San Diego Zoo").hours, "to 8");
   assert.match(renderSanDiegoHolidayHours("2026-12-21"), /the zoo's hours after Dec 23|the zoo&#39;s hours after Dec 23/);
-  assert.match(renderSanDiegoHolidayHours("2026-12-24"), /opening time/);
+  assert.match(renderSanDiegoHolidayHours("2026-12-25"), /opening time/);
   assert.match(sanDiegoHolidayWording("2026-12-23").zoo, /^Open 9 a\.m\. to 8 p\.m\. through December 23/);
   assert.doesNotMatch(sanDiegoHolidayWording("2026-12-24").zoo, /Open 9 a\.m\./);
 });

@@ -494,7 +494,7 @@ ${renderVisitorScan(page.scanRows || [])}
 
 ` : ""}${page.personaRoutes?.length ? `      <section class="container page-section rank-ready-section" aria-labelledby="san-diego-family-constraint-router">
         <div class="section-heading">
-          <p class="eyebrow">San Diego cluster router</p>
+          <p class="eyebrow">Where to start</p>
           <h2 id="san-diego-family-constraint-router">Start with your family constraint</h2>
         </div>
         <p class="review-label">This is the all-ages activity hub. Use it to choose the first planning route, then move to the toddler, teen, stay, hotel, or itinerary page that matches the constraint you actually need to solve.</p>

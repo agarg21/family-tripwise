@@ -309,8 +309,8 @@ test("Chicago: records, top range and dated lines", () => {
   for (const day of ["2026-12-05", "2027-01-02"]) assert.match(chiCard("morton-illumination", day), /≈ \$88[\s\S]*?read Dec 3/);
   // Lightscape costs re-read Dec 6: shown to the Jan 3 close (30-day clock runs to Jan 5).
   assert.match(chiCard("chicago-lightscape", "2027-01-03"), /Under \$30 a ticket/);
-  // Light of Christmas drive-thru (location page read Dec 14; home page Dec 20: "1 ticket per car"): a whole-car price, so it is the
-  // family-of-4 figure, dated by the Dec 14 price read; it stays to the Jan 3 last night.
+  // Light of Christmas drive-thru (location page read Dec 14, again Dec 21: "per car"): a whole-car price, so it is the
+  // family-of-4 figure, dated by the Dec 21 price read; it stays to the Jan 3 last night.
   const loc = chiCard("light-of-christmas-drive-thru", "2027-01-03");
   assert.match(loc, /Admission \$29\.99 to \$39\.99 per car, by night, taxes and fees included \(read Dec 21\)/);
   assert.match(loc, /≈ \$30 to \$40<small>tickets for 4, estimate; one ticket per car, fees included, price checked Dec 21/);
