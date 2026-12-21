@@ -68,4 +68,5 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-31 | Jan 1 to 3 plans (NYC, DC, SD; 0ff86307): AMNH, Met, zoo prices hold to Jan 3; plans leave Jan 4. Typed prices: MoMA $60, Fleet $110, SD zoo parking $16, DC zoo parking.
 - 2026-12-22 | Epic ski passes: none posted (11-28), check again.
 - 2026-12-28 | NYC First Day walk (Jan 1, hunterspointparks.org/events, read Dec 21): when sign-up opens, update the /this-week/ card and post it by Dec 31. DC rink: Dec 29-30 opening unclear (notice says Tue 28, Wed 29).
-- 2026-12-28 | SA New Year's Eve (546c1cea): look for The DoSeum's 2026 Kids Countdown time and tickets, and Chicken N Pickle's adult price.
+- 2026-12-28 | SA New Year's Eve (18ac061c): The DoSeum's official 2026 party page (WebFetch asks for permission unattended; only if search shows it): $25 each? sold out? Then credit the museum. Chicken N Pickle's adult price. SA kids guide + itinerary: Dec 31 'closed' could add the party.
+- 2026-12-23 | Six Flags Great America Gold page: terms quote 'renew 12/1-12/27'; watcher Dec 21 saw 1/4. Re-read season-passes (also the Dec 27 deadline).
