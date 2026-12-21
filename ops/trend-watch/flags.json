@@ -77,6 +77,77 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-dbb7006634",
+      "city": "New York City",
+      "title": "Warm, stormy Christmas Eve weather could impact holiday travel",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/warm-stormy-christmas-eve-weather-could-impact-holiday-travel/",
+          "published": "2026-12-21T14:04Z"
+        }
+      ],
+      "first_seen": "2026-12-21T15:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:christmas,holiday"
+        ],
+        "novelty": [
+          "new",
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:christmas eve"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "holiday",
+        "new",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-6c42933a07",
+      "city": "Chicago",
+      "title": "Aboard The CTA Holiday Bus, Santa Brings Food And Holiday Cheer To Chicagoans",
+      "links": [
+        {
+          "outlet": "Block Club Chicago",
+          "url": "https://blockclubchicago.org/2026/12/21/aboard-the-cta-holiday-bus-santa-brings-food-and-holiday-cheer-to-chicagoans/",
+          "published": "2026-12-21T14:15Z"
+        }
+      ],
+      "first_seen": "2026-12-21T15:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "family:families",
+          "topic:holiday,santa"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:friday"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "kids",
+        "holiday",
+        "santa"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
