@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-20 transactions=21
-run: none
+run: {id: 2026-12-21T02:04Z, started_at: 2026-12-21T02:04Z}
 last_public_release: 71995bac 12-20 Jan 4 deploy fix (home study link from Jan 4, Chicago teens price note); before: 1981519f Orlando Dec 30
 active: none
 
