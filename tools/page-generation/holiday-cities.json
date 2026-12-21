@@ -2877,7 +2877,7 @@
                 },
                 {
                   "at": "6 p.m.",
-                  "text": "free {link:now-snowing|snow in Celebration}, the next town south. It falls again at 7, 8 and 9 p.m., so a late Santa slot still works. Need a nap? Skip Disney Springs and come straight here."
+                  "text": "if it's dry, free {link:now-snowing|snow in Celebration}, the next town south. It falls again at 7, 8 and 9 p.m., so a late Santa slot still works. Need a nap? Skip Disney Springs and come straight here."
                 }
               ]
             },
@@ -2924,7 +2924,7 @@
               "steps": [
                 {
                   "at": "Thursday",
-                  "text": "{link:disney-springs|Disney Springs trees} and Santa, then {link:now-snowing|snow in Celebration} from 6 p.m. Both are outdoors; if it's wet, {link:morse-christmas-eve|the Morse Museum} is free and indoors."
+                  "text": "{link:disney-springs|Disney Springs trees} and Santa, then {link:now-snowing|snow in Celebration} from 6 p.m. The trees and snow are outdoors; if it's wet, {link:morse-christmas-eve|the Morse Museum} is free and indoors."
                 },
                 {
                   "at": "Friday",
@@ -9925,7 +9925,7 @@
                 },
                 {
                   "at": "5 p.m.",
-                  "text": "if it's dry, {link:zoolights|ZooLights} there, {cost:zoolights}. Buy ahead. There are no ZooLights on Dec 24 or 25."
+                  "text": "if it's dry, {link:zoolights|ZooLights} there, {cost:zoolights}. Check the forecast before you buy. There are no ZooLights on Dec 24 or 25."
                 }
               ]
             },
