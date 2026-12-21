@@ -35,13 +35,17 @@ export function validateForecast(city) {
   if (!ISO.test(f.read ?? "") || !ISO.test(f.until ?? "") || f.until < f.read || ageDays(f.read, f.until) > MAX_FORECAST_AGE_DAYS) errors.push(`forecast: read and until must be dates at most ${MAX_FORECAST_AGE_DAYS} days apart`);
   if (!f.label || !f.box || !f.plan) errors.push("forecast: needs label, box and plan");
   if (Array.isArray(f.box) && [f.read, f.until].some((day) => !dated(f.box, day))) errors.push("forecast: box needs a line on every day it shows");
-  if (!/^https:\/\/forecast\.weather\.gov\//.test(f.source_url ?? "")) errors.push("forecast: source_url must be the National Weather Service page");
+  // source_name: a named local weather desk, when the National Weather Service page could not be read (San Antonio 12-20).
+  if (f.source_name ? !/^https:\/\//.test(f.source_url ?? "") : !/^https:\/\/forecast\.weather\.gov\//.test(f.source_url ?? "")) errors.push("forecast: source_url must be the National Weather Service page, or a page of the named source");
   if (city.picks.some((p) => p.in_days) && !city.picks.some((p) => p.in_days && RAIN_LINE.test((p.lines ?? []).map((x) => x.label).join("|")))) errors.push("forecast: needs a day plan with a rain line to link to");
   return errors;
 }
-const RAIN_LINE = /(?:^|\|)(?:Wet|Rain|Too cold or wet)/;
+const RAIN_LINE = /(?:^|\|)(?:Wet|Rain|(?:Too c|C)old or wet)/;
 const forecastOn = (city, today) => Boolean(city.forecast && city.christmas_days && today >= city.forecast.read && today <= city.forecast.until);
-const forecastSource = (f) => `<a href="${e(f.source_url)}">National Weather Service</a>, read ${short(f.read).replace(" ", "&nbsp;")}`;
+const forecastSource = (f) => `<a href="${e(f.source_url)}">${e(f.source_name ?? "National Weather Service")}</a>, read ${short(f.read).replace(" ", "&nbsp;")}`;
+
+// A step's text is a string, or dated parts with at least one part that always shows, so a step never goes blank.
+const stepText = (v) => (Array.isArray(v) ? v.some((p) => typeof p === "string" && p) && v.every((p) => typeof p === "string" || (p.text && ISO.test(p.until ?? ""))) : typeof v === "string" && v !== "");
 
 export function validateHolidayCity(city) {
   const errors = validateForecast(city);
@@ -95,7 +99,7 @@ export function validateHolidayCity(city) {
     if (!dinnerNamed(city, name)) errors.push(`meal token: no Christmas dinner place starts with ${name}`);
     for (const id of (ids ?? "").split("+").filter(Boolean)) if (!city.events.some((ev) => ev.id === id && ev.cost_low)) errors.push(`meal token: ${id} has no price`);
   }
-  for (const p of city.picks) for (const x of p.lines ?? []) if (Boolean(x.steps) === Boolean(x.text) || x.steps?.some((st) => !st.at || typeof st.text !== "string" || !st.text)) errors.push(`pick ${p.label}: a line has text or steps, and each step a time and a text`);
+  for (const p of city.picks) for (const x of p.lines ?? []) if (Boolean(x.steps) === Boolean(x.text) || x.steps?.some((st) => !st.at || !stepText(st.text))) errors.push(`pick ${p.label}: a line has text or steps, and each step a time and a text`);
   // A line of steps can leave after its day; dated text carries its own dates.
   for (const p of city.picks) for (const x of p.lines ?? []) if ("until" in x && (!x.steps || !ISO.test(x.until))) errors.push(`pick ${p.label}: until goes on a line with steps, as an ISO date`);
   // bullet: the plan's price for the answer box's one day-by-day line (persona P2, 12-19). Every part is dated, so it cannot outlive a price.

@@ -2920,15 +2920,18 @@
             },
             {
               "label": "Cheaper Friday",
-              "text": "skip Gatorland, or eat at Harry's Poolside instead: {meal:Harry} with tax and tip if all 4 have the brunch. You must reserve: 407‑996‑3970."
+              "text": "skip Gatorland, or eat at Harry's Poolside instead: {meal:Harry} with tax and tip if all 4 have the brunch. You must reserve: 407‑996‑3970.",
+              "fold": true
             },
             {
               "label": "One big outing",
-              "text": "{link:legoland-bricktacular|LEGOLAND} in Winter Haven lists 10 a.m. to 7 p.m. both days, {cost:legoland-bricktacular} online. It's well outside Orlando, so check the drive first."
+              "text": "{link:legoland-bricktacular|LEGOLAND} in Winter Haven lists 10 a.m. to 7 p.m. both days, {cost:legoland-bricktacular} online. It's well outside Orlando, so check the drive first.",
+              "fold": true
             },
             {
               "label": "Staying to Dec 30?",
-              "text": "our Dec 26 to 30 plan repeats the Celebration snow on Tuesday and the tree show on Wednesday. Swap one for {link:snowcat-ridge|snow tubing} or a theme park."
+              "text": "our Dec 26 to 30 plan repeats the Celebration snow on Tuesday and the tree show on Wednesday. Swap one for {link:snowcat-ridge|snow tubing} or a theme park.",
+              "fold": true
             }
           ],
           "bullet": [
@@ -2937,7 +2940,8 @@
               "text": "{cost:crayola-christmas+gatorland-ho-down} in tickets plus tax, or free",
               "until": "2026-12-24"
             }
-          ]
+          ],
+          "fold_label": "More options: a cheaper Friday, LEGOLAND, staying longer"
         },
         {
           "label": "Christmas Day",
@@ -2974,11 +2978,13 @@
             },
             {
               "label": "Cheaper lunch",
-              "text": "Harry's Poolside, {meal:Harry} with tax and tip if all 4 have the brunch. You must reserve: 407‑996‑3970."
+              "text": "Harry's Poolside, {meal:Harry} with tax and tip if all 4 have the brunch. You must reserve: 407‑996‑3970.",
+              "fold": true
             },
             {
               "label": "One big outing",
-              "text": "{link:legoland-bricktacular|LEGOLAND} in Winter Haven lists 10 a.m. to 7 p.m. today, {cost:legoland-bricktacular} online. It's well outside Orlando, so check the drive first."
+              "text": "{link:legoland-bricktacular|LEGOLAND} in Winter Haven lists 10 a.m. to 7 p.m. today, {cost:legoland-bricktacular} online. It's well outside Orlando, so check the drive first.",
+              "fold": true
             }
           ],
           "bullet": [
@@ -2987,7 +2993,8 @@
               "text": "{cost:gatorland-ho-down} in tickets plus tax",
               "until": "2026-12-25"
             }
-          ]
+          ],
+          "fold_label": "More options: a cheaper lunch, LEGOLAND"
         },
         {
           "label": "Dec 26 to 30",
@@ -6695,7 +6702,7 @@
                 },
                 {
                   "at": "6 p.m.",
-                  "text": "the trail of lights and Santa start there, with a reindeer maze, a campfire and stories. It's open to about 9 p.m., and runs Tuesday and Wednesday too."
+                  "text": "the trail of lights and Santa start there, with a reindeer maze, a campfire and stories. It's open to about 9 p.m. It runs Tuesday and Wednesday too, but KSAT TV says strong storms are possible Tuesday (read Dec 20)."
                 }
               ]
             },
@@ -6806,19 +6813,19 @@
               "steps": [
                 {
                   "at": "10 a.m.",
-                  "text": "free {link:missions-break|ranger walk at Mission San José}, about 45 minutes long. It's about 5 miles south of downtown. Kids can earn a free Junior Ranger badge. Check that morning that it's on."
+                  "text": "free {link:missions-break|ranger walk at Mission San José}, about 45 minutes long. It's about 5 miles south of downtown. Kids can earn a free Junior Ranger badge."
                 },
                 {
                   "at": "About 1:30 p.m.",
-                  "text": "after lunch, {url:https://www.thealamo.org/faqs|the Alamo}. Usual hours run to 5:30 p.m. and no early Christmas Eve closing is posted, so confirm when you reserve the free church."
+                  "text": "after lunch, {url:https://www.thealamo.org/faqs|the Alamo}. Usual hours run to 5:30 p.m. The church is free; reserve it."
                 },
                 {
                   "at": "4 p.m.",
-                  "text": "a rest, then an early dinner. We haven't checked which restaurants open that night, so book one first."
+                  "text": "a rest, then an early dinner, booked ahead."
                 },
                 {
                   "at": "6 p.m.",
-                  "text": "{link:river-boat|a River Walk boat ride} under the lights, 35 minutes, {cost:river-boat} at a reseller's price. {url:https://nbtxnews.com/christmas-eve-in-san-antonio-2026-events-fun-more/|One local guide} lists boats to 10 p.m., so confirm. The city says its garages are free from 5 p.m. on Thursdays."
+                  "text": "{link:river-boat|a River Walk boat ride} under the lights, 35 minutes, {cost:river-boat} at a reseller's price. {url:https://nbtxnews.com/christmas-eve-in-san-antonio-2026-events-fun-more/|One local guide} lists boats to 10 p.m. The city says its garages are free from 5 p.m. on Thursdays."
                 }
               ]
             },
@@ -6827,7 +6834,7 @@
               "steps": [
                 {
                   "at": "11 a.m.",
-                  "text": "our brunch pick, Dean's buffet at 431 S. Alamo St., {meal:Dean} with tax and tip. Book ahead and ask the child age limit: 210‑759‑7441. Valet parking is $20 plus tax."
+                  "text": "our brunch pick, Dean's buffet at 431 S. Alamo St., {meal:Dean} with tax and tip. Book ahead. Valet parking is $20 plus tax."
                 },
                 {
                   "at": "About 2 p.m.",
@@ -6836,6 +6843,19 @@
                 {
                   "at": "About 5:40 p.m.",
                   "text": "sunset, when the zoo's holiday lights come on, on the same ticket. Dinner after? Fogo de Chão downtown is open to 8:30 p.m., {meal:Fogo} with tax and tip."
+                }
+              ]
+            },
+            {
+              "label": "Confirm first",
+              "steps": [
+                {
+                  "at": "Thursday",
+                  "text": "is the ranger walk on (ask that morning)? Does the Alamo close early (no early closing is posted)? When is the last boat? Which restaurants are open for dinner? We haven't checked those."
+                },
+                {
+                  "at": "Friday",
+                  "text": "call Dean's to book, and ask the age limit for the child price: 210‑759‑7441."
                 }
               ]
             },
@@ -6867,8 +6887,7 @@
             },
             {
               "label": "No car?",
-              "text": "stay downtown on Thursday: the {link:tower-christmas|Tower}, the Alamo and the boat. {url:https://www.viainfo.net/updates/holiday-travel-reminders-christmas-and-new-years-service-updates/|VIA buses} run a Saturday schedule Thursday and a Sunday schedule Friday, the agency says, so check your route, or book a ride to the zoo.",
-              "fold": true
+              "text": "stay downtown on Thursday: the {link:tower-christmas|Tower}, the Alamo and the boat. {url:https://www.viainfo.net/updates/holiday-travel-reminders-christmas-and-new-years-service-updates/|VIA buses} run a Saturday schedule Thursday and a Sunday schedule Friday, the agency says, so check your route, or book a ride to the zoo."
             },
             {
               "label": "Cheaper meal",
@@ -6891,7 +6910,7 @@
               "fold": true
             }
           ],
-          "fold_label": "More options: no car, a cheaper meal, skating, staying longer",
+          "fold_label": "More options: a cheaper meal, skating, Thursday extras, staying longer",
           "bullet": [
             {
               "row": "zoo (locals-day price) and a boat ride, or go free",
@@ -9569,6 +9588,16 @@
         "tip_rate": 0.2,
         "sources_note": "from the restaurants' own and booking pages and three news and parent guides",
         "lead_all_in": true
+      },
+      "forecast": {
+        "read": "2026-12-20",
+        "until": "2026-12-22",
+        "label": "Cold Christmas",
+        "box": "mornings near freezing on Dec 24 and 25, so pack coats. Strong storms are possible Tuesday, Dec 22",
+        "link": "See the cold-weather plan",
+        "plan": "Both days, mornings near freezing in the city, milder afternoons. Christmas Day's high is in the 50s, so see the zoo by day and bring coats for the lights.",
+        "source_name": "KSAT TV",
+        "source_url": "https://www.ksat.com/weather/2026/12/20/from-the-80s-to-feezing-a-big-christmas-cooldown-is-coming/"
       }
     },
     "washington-dc": {
@@ -17177,7 +17206,19 @@
                 },
                 {
                   "at": "Not a church family?",
-                  "text": "stay at the market, then see {link:chicago-christmas-tree|the city's Christmas tree} after dark, a short walk away. Sunset is about 4:25 p.m."
+                  "text": [
+                    "stay indoors at Navy Pier for {link:winter-wonderfest|Winter WonderFest}, heated, with rides and an ice rink:",
+                    {
+                      "text": "≈ $108 for 4 if you buy online 48 hours ahead (by Tuesday), ≈ $128 for 4 after that.",
+                      "until": "2026-12-22"
+                    },
+                    {
+                      "text": "≈ $128 for 4.",
+                      "from": "2026-12-23",
+                      "until": "2026-12-24"
+                    },
+                    "It's not in our total. No Christmas Eve closing time is posted; the Pier lists 5 p.m., and entry stops an hour before closing, so go straight from lunch. Under 42 inches tall, kids get the junior inflatables but not the bigger rides."
+                  ]
                 }
               ]
             },
@@ -17211,7 +17252,7 @@
               "steps": [
                 {
                   "at": "Thursday",
-                  "text": "the museum and the pageant are indoors. Skip the market and eat at Navy Pier, which lists 11 a.m. to 5 p.m."
+                  "text": "the museum, the pageant and Winter WonderFest are indoors. Skip the market and eat at Navy Pier, which lists 11 a.m. to 5 p.m."
                 },
                 {
                   "at": "Friday",
@@ -17221,11 +17262,13 @@
             },
             {
               "label": "Rather skate on Friday?",
-              "text": "{link:maggie-daley-ribbon|the Maggie Daley ribbon} has Christmas Day sessions at 8 a.m., 11 a.m. and 2 p.m., ≈ $84 for 4 with rental skates, instead of Skydeck. Rentals start at child size 8, and you can't carry a child on the ice. Book ahead."
+              "text": "{link:maggie-daley-ribbon|the Maggie Daley ribbon} has Christmas Day sessions at 8 a.m., 11 a.m. and 2 p.m., ≈ $84 for 4 with rental skates, instead of Skydeck. Rentals start at child size 8, and you can't carry a child on the ice. Book ahead.",
+              "fold": true
             },
             {
               "label": "Still awake? Free",
-              "text": "{link:art-on-the-mart|the Nutcracker on a giant building} by the river, 7:30 to 8 p.m. It runs Thursday to Sunday; no Christmas notice is posted, so check first."
+              "text": "{link:art-on-the-mart|the Nutcracker on a giant building} by the river, 7:30 to 8 p.m. It runs Thursday to Sunday; no Christmas notice is posted, so check first.",
+              "fold": true
             },
             {
               "label": "Getting around",
@@ -17233,7 +17276,8 @@
             },
             {
               "label": "Staying to Dec 30?",
-              "text": "our Dec 26 to 30 plan repeats the museum and the zoo. Instead, do {link:winter-wonderfest|Winter WonderFest} on Saturday and just ZooLights on Sunday."
+              "text": "our Dec 26 to 30 plan repeats the museum and the zoo. Instead, do {link:winter-wonderfest|Winter WonderFest} on Saturday (unless you went Thursday) and just ZooLights on Sunday.",
+              "fold": true
             }
           ],
           "bullet": [
@@ -17242,7 +17286,8 @@
               "text": "from ≈ $212 for 4 in tickets",
               "until": "2026-12-24"
             }
-          ]
+          ],
+          "fold_label": "More options: skating, free lights at night, staying longer"
         },
         {
           "label": "Christmas Day",
@@ -17283,15 +17328,18 @@
             },
             {
               "label": "Rather skate?",
-              "text": "{link:maggie-daley-ribbon|the Maggie Daley ribbon} has Christmas Day sessions at 8 a.m., 11 a.m. and 2 p.m., ≈ $84 for 4 with rental skates, instead of Skydeck. Rentals start at child size 8, and you can't carry a child on the ice. Book ahead."
+              "text": "{link:maggie-daley-ribbon|the Maggie Daley ribbon} has Christmas Day sessions at 8 a.m., 11 a.m. and 2 p.m., ≈ $84 for 4 with rental skates, instead of Skydeck. Rentals start at child size 8, and you can't carry a child on the ice. Book ahead.",
+              "fold": true
             },
             {
               "label": "Still awake? Free",
-              "text": "{link:art-on-the-mart|the Nutcracker on a giant building} by the river, 7:30 to 8 p.m. No Christmas notice is posted, so check first."
+              "text": "{link:art-on-the-mart|the Nutcracker on a giant building} by the river, 7:30 to 8 p.m. No Christmas notice is posted, so check first.",
+              "fold": true
             },
             {
               "label": "With a car",
-              "text": "{link:morton-illumination|the Morton Arboretum grounds} in Lisle are free today; last entry 3 p.m., per a local guide. No light show tonight."
+              "text": "{link:morton-illumination|the Morton Arboretum grounds} in Lisle are free today; last entry 3 p.m., per a local guide. No light show tonight.",
+              "fold": true
             },
             {
               "label": "Getting around",
@@ -17304,7 +17352,8 @@
               "text": "from ≈ $112 for 4 in tickets",
               "until": "2026-12-25"
             }
-          ]
+          ],
+          "fold_label": "More options: skating, free lights at night, a walk by car"
         },
         {
           "label": "Dec 26 to 30",
