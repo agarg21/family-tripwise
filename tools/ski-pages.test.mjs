@@ -137,18 +137,21 @@ test("G16 row 12 (12-21): Chicago says which hills are open in Christmas week, a
   const flat = (day) => visible(skiPage("chicago", data, day)).replace(/\s+/g, " ");
   assert.ok(chi.hills.every((h) => h.status), "every hill says open or not");
   const day = flat("2026-12-21");
-  assert.match(day, /Open, checked Dec 20–21: Alpine Valley ?, The Mountain Top at Grand Geneva \(its report shows Dec 24 and 25 closed\)/);
-  assert.match(day, /Not open yet, checked Dec 21: Villa Olivia \(about Dec 26\)/);
-  assert.match(day, /Open now, first day for 4: Alpine Valley beginner area[^$]*\$196/);
+  assert.match(day, /Open, checked Dec 20–21: Alpine Valley ?, The Mountain Top at Grand Geneva \(its report shows Thursday and Friday closed\)/);
+  assert.match(day, /Not open yet, checked Dec 21: Villa Olivia \(about Dec 26\)\. Date from OnTheSnow, a ski site; it can move/);
+  assert.match(day, /Open Dec 20: beginner lift tickets for 4, Alpine Valley ?\$196/);
   assert.ok(day.indexOf("Wilmot, WI") < day.indexOf("Bartlett, IL"), "open hills lead");
   // The lead is the beginner-area total: 3 x $56 and one half price.
   assert.equal(chi.answer_now.figure, `$${3 * 56 + 28}`);
   // Christmas lines leave after Christmas Day; the expected day turns into "was expected".
-  assert.match(flat("2026-12-25"), /Christmas Eve and Day: /);
+  assert.match(flat("2026-12-25"), /Christmas Day: Wilmot noon to 6/);
   const after = flat("2026-12-26");
-  assert.doesNotMatch(after, /Christmas Eve|Dec 24 and 25 closed/);
+  assert.doesNotMatch(after, /Christmas Eve|Christmas Day|Thursday and Friday closed/);
   assert.match(after, /Villa Olivia \(was expected about Dec 26\)/);
-  assert.doesNotMatch(flat("2026-12-28"), /Open now, first|This week with a beginner|bunny slope|Not open yet on Dec 21/);
+  assert.doesNotMatch(flat("2026-12-28"), /Open Dec 20|This week with a beginner|bunny slope/);
+  // Hand reads age out, so the table never promises an open-first order; Alpine's hours keep their caveat.
+  for (const d of ["2026-12-21", "2026-12-28", "2026-12-29"]) assert.doesNotMatch(flat(d), /Open hills first/);
+  assert.match(after, /New Year(?:'|&#39;)s Eve and Day: 9 a\.m\. to 10 p\.m\., usual hours, not announced/);
   assert.match(flat("2026-12-28"), /First ski Saturday for 4: Alpine Valley beginner area \$196/);
   assert.doesNotMatch(flat("2027-01-05"), /checked Dec|Check first|was expected|every day Dec 26/);
 });
