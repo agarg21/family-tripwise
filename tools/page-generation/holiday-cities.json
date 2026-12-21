@@ -578,9 +578,7 @@
         "until": "2026-12-25",
         "eve_unknown": true,
         "unknown_short": {
-          "lightscape": "Lightscape (Botanic Garden, Encinitas)",
-          "ice-gaylord-pacific": "ice! at Gaylord Pacific",
-          "old-globe-grinch": "the Grinch musical"
+          "lightscape": "Lightscape (Botanic Garden, Encinitas)"
         },
         "items": [
           {
@@ -647,9 +645,10 @@
           {
             "id": "seaworld-christmas",
             "short": "SeaWorld Christmas Celebration",
-            "dec24": "park hours not posted",
+            "dec24": "likely 9 a.m. to 9 p.m., per an hours tracker; confirm with the park",
             "dec25": "open",
-            "dec25_note": "park hours not posted"
+            "dec25_note": "likely 9 a.m. to 9 p.m., per an hours tracker; confirm with the park",
+            "read": "2026-12-21"
           },
           {
             "id": "wild-holidays",
@@ -666,10 +665,35 @@
             "dec24": "closed",
             "dec25": "closed",
             "dec25_note": "museum closed"
+          },
+          {
+            "id": "ice-gaylord-pacific",
+            "short": "ice! at Gaylord Pacific",
+            "dec24": "9 a.m. to 8:45 p.m., per San Diego Family",
+            "dec25": "open",
+            "dec25_note": "9 a.m. to 8:45 p.m., per San Diego Family",
+            "read": "2026-12-21"
+          },
+          {
+            "id": "old-globe-grinch",
+            "short": "The Grinch musical (Old Globe)",
+            "dec24": "shows at 10:30 a.m. and 2 p.m., per San Diego Tourism",
+            "dec25": "closed",
+            "dec25_note": "no show listed",
+            "read": "2026-12-21"
+          },
+          {
+            "id": "coastal-christmas",
+            "short": "Coastal Christmas (Del Mar)",
+            "dec24": "closed",
+            "dec24_note": "back Dec 26, its last night",
+            "dec25": "closed",
+            "dec25_note": "back Dec 26, its last night",
+            "read": "2026-12-21"
           }
         ],
         "by_day": true,
-        "by_day_note": "LEGOLAND, SeaWorld, the Hotel del and Christmas Card Lane list these days in their daily schedules without naming the holiday, so confirm.",
+        "by_day_note": "LEGOLAND, the Hotel del and Christmas Card Lane list these days in their daily schedules without naming the holiday, so confirm.",
         "cost_groups": true,
         "hours_source": "From the organizers' pages unless noted"
       },
@@ -1088,9 +1112,69 @@
           "id": "coastal-christmas",
           "name": "Coastal Christmas at the Del Mar Fairgrounds",
           "place": "Del Mar Fairgrounds, Del Mar (North County coast)",
-          "dates": "Dec 11 to 26, 2026 (end date per the ticket seller), 4 to 9 p.m.; the light trail turns on at dusk, about 5:30 p.m.",
-          "table_when": "Dec 11 to 26, 4-9 p.m.",
-          "answer_when": "to Dec 26, 4-9 p.m.; lights from about 5:30",
+          "dates": [
+            {
+              "text": "Last nights: Dec 21, 22, 23 and 26, 2026, 4 to 9 p.m.; the light trail turns on at dusk, about 5:30 p.m.",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "Last nights: Dec 22, 23 and 26, 2026, 4 to 9 p.m.; the light trail turns on at dusk, about 5:30 p.m.",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "Last nights: Dec 23 and 26, 2026, 4 to 9 p.m.; the light trail turns on at dusk, about 5:30 p.m.",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Last night: Sat Dec 26, 2026, 4 to 9 p.m.; the light trail turns on at dusk, about 5:30 p.m.",
+              "from": "2026-12-24",
+              "until": "2026-12-26"
+            }
+          ],
+          "table_when": [
+            {
+              "text": "Dec 21 to 23 and 26, 4-9 p.m.",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "Dec 22, 23 and 26, 4-9 p.m.",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "Dec 23 and 26, 4-9 p.m.",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Sat Dec 26, 4-9 p.m.",
+              "from": "2026-12-24",
+              "until": "2026-12-26"
+            }
+          ],
+          "answer_when": [
+            {
+              "text": "Dec 21 to 23 and 26, 4-9 p.m.; lights from about 5:30",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "Dec 22, 23 and 26, 4-9 p.m.; lights from about 5:30",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "Dec 23 and 26, 4-9 p.m.; lights from about 5:30",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Sat Dec 26, 4-9 p.m.; lights from about 5:30",
+              "from": "2026-12-24",
+              "until": "2026-12-26"
+            }
+          ],
           "start_on": "2026-12-11",
           "end_on": "2026-12-26",
           "free": false,
@@ -1108,7 +1192,18 @@
           ],
           "extra": "Parking $20 a car ($36 VIP), skating $15 and Frosty's Fun Zone rides $20, each plus a booking fee.",
           "extra_stale": "Parking, skating and ride tickets cost extra; check live.",
-          "watch": "Rain or shine; no refunds within 48 hours unless you buy purchase protection. No outside food (sealed water only). No stroller rules or closed nights posted; the official site gives no closing date, so Dec 26 is the ticket seller's.",
+          "watch": [
+            "Rain or shine; no refunds within 48 hours unless you buy purchase protection. No outside food (sealed water only). No stroller rules posted.",
+            {
+              "text": "Not on Dec 24 or 25: its site says three nights are left after today's, Dec 22, 23 and 26.",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "Not on Dec 24 or 25: its site listed only Dec 22, 23 and 26 as the nights left (read Dec 21).",
+              "from": "2026-12-22",
+              "until": "2026-12-25"
+            }
+          ],
           "observed_on": "2026-12-14",
           "sources": [
             {
@@ -1116,7 +1211,7 @@
               "url": "https://www.coastalchristmasdelmar.com/"
             },
             {
-              "label": "Coastal Christmas FAQ (read Dec 14)",
+              "label": "Coastal Christmas FAQ (nights left, read Dec 21)",
               "url": "https://www.coastalchristmasdelmar.com/faq"
             },
             {
@@ -1381,14 +1476,22 @@
           "cost_note": "Included with park admission. Your date can cost more.",
           "watch": [
             {
-              "text": "The page lists the event daily to Jan 3 but gives no Christmas Eve or Christmas Day hours.",
+              "text": "SeaWorld lists the event daily to Jan 3 but posts no Christmas hours we could read. An independent tracker lists 9 a.m. to 9 p.m. on Dec 24 and 25 (read Dec 21), and a local guide says it opens both days. Confirm with the park.",
               "until": "2026-12-25"
             },
             {
               "text": "Dec 31: fireworks at 9 p.m. The DJ party (5 p.m. to park close) is included with admission; the page doesn't say whether the fireworks are, so check. The Family Bash is at Nautilus Pavilion with food and 9 p.m. fireworks viewing.",
               "until": "2026-12-31"
             },
-            "We couldn't read daily park hours: check the park calendar."
+            {
+              "text": "From Dec 26 to 30 the tracker lists 9 a.m. to 10 p.m. We couldn't read SeaWorld's own calendar, so check it for your date.",
+              "until": "2026-12-30"
+            },
+            {
+              "text": "We couldn't read daily park hours: check the park calendar.",
+              "from": "2026-12-31",
+              "until": "2027-01-03"
+            }
           ],
           "observed_on": "2026-12-15",
           "sources": [
@@ -1408,6 +1511,15 @@
               "label": "SeaWorld New Year's Eve (read Dec 5)",
               "url": "https://seaworld.com/san-diego/events/new-years-eve/",
               "until": "2026-12-31"
+            },
+            {
+              "label": "Thrill Data hours (independent, read Dec 21)",
+              "url": "https://www.thrill-data.com/park-hours/seaworld-san-diego"
+            },
+            {
+              "label": "La Jolla Mom, open Dec 24 and 25 (local guide, read Dec 21)",
+              "url": "https://lajollamom.com/san-diego-holiday-events-christmas/",
+              "until": "2026-12-25"
             }
           ],
           "price_observed_on": "2026-12-14"
@@ -2150,7 +2262,13 @@
             "Ages 3 and up. Under 3 only at 10:30 a.m. \"All-Ages\" shows, with a free lap ticket from the box office, (619) 234‑5623"
           ],
           "extra": "Parking; no price on the pages we read.",
-          "watch": "Every child needs a ticket, and ages 12 and under need an adult with them. We couldn't see which dates are sold out.",
+          "watch": [
+            {
+              "text": "Christmas Eve shows are 10:30 a.m. and 2 p.m., per San Diego Tourism; none is listed on Christmas Day.",
+              "until": "2026-12-25"
+            },
+            "Every child needs a ticket, and ages 12 and under need an adult with them. We couldn't see which dates are sold out."
+          ],
           "observed_on": "2026-12-18",
           "sources": [
             {
@@ -2160,6 +2278,11 @@
             {
               "label": "The Old Globe: cast announcement (starting prices)",
               "url": "https://www.theoldglobe.org/news--media/latest-news/press-release-page/2026/dr.-seusss-how-the-grinch-stole-christmas-cast-and-creatives-announcement/"
+            },
+            {
+              "label": "San Diego Tourism listing, showtimes (read Dec 21)",
+              "url": "https://www.sandiego.org/events-festivals/how-the-grinch-stole-christmas/75491d73da8e11f1a7f2",
+              "until": "2026-12-25"
             }
           ]
         },
@@ -2188,7 +2311,7 @@
           "watch": [
             "Under 18 needs a paying adult. Strollers are parked outside the exhibit.",
             {
-              "text": "We found no Christmas Eve or Christmas Day hours; check the ticket calendar.",
+              "text": "San Diego Family lists it on Dec 24 and Dec 25, with its usual 9 a.m. to 8:45 p.m. hours. The resort's own holiday hours don't load for us, so check the ticket calendar.",
               "until": "2026-12-25"
             }
           ],
@@ -2213,6 +2336,11 @@
             {
               "label": "Chula Vista Living (order fee, third party)",
               "url": "https://chulavistaliving.com/gaylord-pacific-winter-wonderland-2026/"
+            },
+            {
+              "label": "San Diego Family listing, Dec 24 and 25 (read Dec 21)",
+              "url": "https://www.sandiegofamily.com/things-to-do/events-calendar/event/54388-ice-featuring-a-charlie-brown-christmas-at-gaylord-pacific",
+              "until": "2026-12-25"
             }
           ]
         },
@@ -2287,7 +2415,7 @@
         {
           "id": "jungle-bells",
           "label": "Open Christmas Day",
-          "note": "at the zoo, with Santa and light shows; 7 more places",
+          "note": "at the zoo, with Santa and light shows; 8 more places",
           "until": "2026-12-25",
           "days_link": true
         }
@@ -2350,9 +2478,23 @@
         },
         {
           "from": "2026-12-22",
+          "until": "2026-12-22",
+          "name": "Coastal Christmas in Del Mar",
+          "text": "Light trail and Santa photos at the Del Mar Fairgrounds, 4 to 9 p.m. Three nights left: Dec 22, 23 and 26. Tickets for 4 from ≈ $80 on select nights, plus fees, per KPBS; other nights may cost more.",
+          "href": "#coastal-christmas"
+        },
+        {
+          "from": "2026-12-23",
+          "until": "2026-12-23",
+          "name": "Coastal Christmas in Del Mar",
+          "text": "Light trail and Santa photos at the Del Mar Fairgrounds, 4 to 9 p.m. Two nights left: Dec 23 and 26. Tickets for 4 from ≈ $80 on select nights, plus fees, per KPBS; other nights may cost more.",
+          "href": "#coastal-christmas"
+        },
+        {
+          "from": "2026-12-24",
           "until": "2026-12-26",
           "name": "Coastal Christmas in Del Mar",
-          "text": "Light trail and Santa photos at the Del Mar Fairgrounds, 4 to 9 p.m., to Dec 26 per the ticket seller. Tickets for 4 from ≈ $80 on select nights, plus fees, per KPBS; other nights may cost more.",
+          "text": "Light trail and Santa photos at the Del Mar Fairgrounds, 4 to 9 p.m. One night left: Sat Dec 26. Tickets for 4 from ≈ $80 on select nights, plus fees, per KPBS; other nights may cost more.",
           "href": "#coastal-christmas"
         },
         {
@@ -3576,6 +3718,48 @@
             "short": "Winter Garden light show",
             "dec24": "closed",
             "dec25": "closed"
+          },
+          {
+            "id": "seaworld-christmas",
+            "short": "SeaWorld Orlando",
+            "dec24": "likely 9 a.m. to 10 p.m., per an hours tracker; confirm with the park",
+            "dec25": "open",
+            "dec25_note": "likely 9 a.m. to 10 p.m., per an hours tracker; confirm with the park",
+            "read": "2026-12-21"
+          },
+          {
+            "id": "universal-holidays",
+            "short": "Universal Orlando",
+            "dec24": "likely 9 a.m. to 9 p.m., Epic Universe 10 a.m. to 10 p.m., per independent sites; confirm",
+            "dec25": "open",
+            "dec25_note": "likely 9 a.m. to 9 p.m., Epic Universe 10 a.m. to 10 p.m., per independent sites; confirm",
+            "day_price": "From ≈ $680 for 4, one park, before tax, per an independent site",
+            "read": "2026-12-21"
+          },
+          {
+            "id": "dazzling-nights",
+            "short": "Dazzling Nights (Leu Gardens)",
+            "dec24": "entry usually from 5:30 p.m.; listed as on, per Visit Orlando",
+            "dec25": "open",
+            "dec25_note": "evening only, says Leu Gardens; entry usually from 5:30 p.m.",
+            "read": "2026-12-21"
+          },
+          {
+            "id": "ice-gaylord",
+            "short": "ice! at Gaylord Palms",
+            "dec24": "in its run that day; we found no entry times, so check the ticket calendar",
+            "dec25": "open",
+            "dec25_note": "entry 10 a.m. to 8:45 p.m., as a hotel guide saw on Oct 26; confirm",
+            "read": "2026-12-21"
+          },
+          {
+            "id": "charlie-brown",
+            "short": "A Charlie Brown Christmas",
+            "dec24": "closed",
+            "dec24_note": "no show listed",
+            "dec25": "closed",
+            "dec25_note": "no show listed",
+            "read": "2026-12-21"
           }
         ],
         "unread_label": "We couldn't confirm holiday hours, so check each calendar",
@@ -4595,7 +4779,7 @@
           "watch": [
             "Everyone must leave by 11 p.m. It runs in rain unless the weather is extreme.",
             {
-              "text": "The pages don't say if it runs Dec 24 or 25, so check the ticket calendar.",
+              "text": "Christmas Day: the gardens close by day, but Dazzling Nights is open to ticketholders in the evening, says Leu Gardens. Visit Orlando lists Dec 24 too. Pick your entry time on the ticket calendar.",
               "until": "2026-12-25"
             }
           ],
@@ -4612,6 +4796,16 @@
             {
               "label": "Dazzling Nights: trail length (read Dec 3)",
               "url": "https://www.dazzlingorlando.com/"
+            },
+            {
+              "label": "Leu Gardens calendar, Christmas Day (read Dec 21)",
+              "url": "https://www.leugardens.org/Events/Calendar-of-Events",
+              "until": "2026-12-25"
+            },
+            {
+              "label": "Visit Orlando listing, dates (read Dec 21)",
+              "url": "https://www.visitorlando.com/event/dazzling-nights/19637/",
+              "until": "2026-12-25"
             }
           ],
           "price_observed_on": "2026-12-15",
@@ -4647,7 +4841,7 @@
           "watch": [
             "Fireworks at park close, nightly until Jan 1. The FAQ gives the ice show as Nov 7 to Jan 5.",
             {
-              "text": "SeaWorld's pages don't say if it opens Dec 24 or 25. An independent tracker lists 9 a.m. to 10 p.m. both days (read Dec 19), so it's likely open; confirm on its calendar.",
+              "text": "SeaWorld's pages don't say if it opens Dec 24 or 25. An independent tracker lists 9 a.m. to 10 p.m. both days (read Dec 21), so it's likely open; confirm on its calendar.",
               "until": "2026-12-25"
             },
             {
@@ -4682,7 +4876,7 @@
               "url": "https://seaworld.com/orlando/faq/"
             },
             {
-              "label": "Thrill Data hours (independent, read Dec 19)",
+              "label": "Thrill Data hours (independent, read Dec 21)",
               "url": "https://www.thrill-data.com/park-hours/seaworld-orlando"
             }
           ],
@@ -5001,7 +5195,7 @@
           "extra": "Grinch character breakfast, ≈ $208 for 4 plus tax ($64.99 adults, $38.99 kids, read Dec 19; reserve, select days). Holiday Tour with Santa (about 2.5 hours): check its price live.",
           "watch": [
             {
-              "text": "Likely open Dec 24 and 25, 9 a.m. to 9 p.m. at Universal Studios Florida and Islands of Adventure, per independent trackers (read Dec 19); confirm.",
+              "text": "Likely open Dec 24 and 25, per independent sites (read Dec 21): 9 a.m. to 9 p.m. at Universal Studios Florida and Islands of Adventure, 10 a.m. to 10 p.m. at Epic Universe. Confirm with Universal.",
               "until": "2026-12-25"
             },
             "The parade and the Grinch show are in different parks, so seeing both takes tickets to both.",
@@ -5034,12 +5228,16 @@
               "url": "https://www.universalorlando.com/web/en/us/holidays/tickets"
             },
             {
-              "label": "Thrill Data hours (independent, read Dec 19)",
+              "label": "Thrill Data hours (independent, read Dec 21)",
               "url": "https://www.thrill-data.com/park-hours/universal-studios"
             },
             {
-              "label": "Rope Drop News hours (independent, read Dec 19)",
+              "label": "Rope Drop News hours (independent, read Dec 21)",
               "url": "https://ropedropnews.com/news/universal-orlando-december-2026-hours"
+            },
+            {
+              "label": "Thrill Data, Epic Universe hours (independent, read Dec 21)",
+              "url": "https://www.thrill-data.com/park-hours/epic-universe"
             }
           ],
           "cost_priced": [
@@ -5074,7 +5272,13 @@
           "extra": "Day-guest parking $38 self, $55 valet, plus tax, per entry.",
           "extra_stale": "Day-guest parking; check live.",
           "cost_note": "The resort shows its price only after you pick a date and time. Tickets can't be refunded, so pick carefully and buy ahead.",
-          "watch": "Entry is not guaranteed if you are more than 5 minutes late. Under 18 needs a paying adult. Ice tubing has a 42-inch height minimum. We found no stroller rules.",
+          "watch": [
+            "Entry is not guaranteed if you are more than 5 minutes late. Under 18 needs a paying adult. Ice tubing has a 42-inch height minimum. We found no stroller rules.",
+            {
+              "text": "Dec 24 and 25 are inside the run on the ticket site. A hotel guide that looked on Oct 26 saw Christmas Day entry from 10 a.m. to 8:45 p.m.; we found no Dec 24 times. Check the ticket calendar.",
+              "until": "2026-12-25"
+            }
+          ],
           "observed_on": "2026-11-04",
           "sources": [
             {
@@ -5082,7 +5286,7 @@
               "url": "https://www.christmasatgaylordpalms.com/ice"
             },
             {
-              "label": "Tickets (read Nov 4)",
+              "label": "Tickets (dates read Dec 21)",
               "url": "https://tickets.gaylordpalms.com/eventperformances.asp?evt=162"
             },
             {
@@ -5092,6 +5296,11 @@
             {
               "label": "Haunted Attraction Network, prices seen Nov 11 (read Dec 15)",
               "url": "https://hauntedattractionnetwork.com/gaylord-palms-ice-polar-express/"
+            },
+            {
+              "label": "Hotel Tip Orlando, sample entry times (third party, read Dec 21)",
+              "url": "https://hoteltiporlando.com/gaylord-palms-christmas/",
+              "until": "2026-12-25"
             }
           ],
           "extra_observed_on": "2026-12-15",
@@ -5206,6 +5415,10 @@
               "text": "Audio-described show Dec 19, 2 p.m.",
               "from": "2026-12-06",
               "until": "2026-12-19"
+            },
+            {
+              "text": "Mommy Poppins lists shows on Dec 21, 22, 26 and 27, and none on Dec 24 or 25 (read Dec 21). Check times with the theater.",
+              "until": "2026-12-25"
             }
           ],
           "observed_on": "2026-11-04",
@@ -5213,6 +5426,11 @@
             {
               "label": "Orlando Family Stage",
               "url": "https://orlandofamilystage.com/show/a-charlie-brown-christmas/"
+            },
+            {
+              "label": "Mommy Poppins listing, last show dates (read Dec 21)",
+              "url": "https://mommypoppins.com/orlando-kids/event/events/a-charlie-brown-christmas-live-on-stage-0",
+              "until": "2026-12-25"
             }
           ]
         },
@@ -7637,10 +7855,10 @@
           {
             "id": "seaworld",
             "short": "SeaWorld San Antonio",
-            "dec24": "open; hours not posted",
+            "dec24": "open; 1 to 9 p.m., per hours trackers",
             "dec25": "open",
-            "dec25_note": "open; hours not posted",
-            "read": "2026-12-15"
+            "dec25_note": "open; 1 to 9 p.m., per hours trackers",
+            "read": "2026-12-21"
           },
           {
             "id": "illuminate",
@@ -9101,7 +9319,7 @@
           "cost_note": "Included with park admission.",
           "watch": [
             {
-              "text": "SeaWorld says it is open Christmas Eve and Christmas Day; we couldn't read the hours.",
+              "text": "SeaWorld says it is open Christmas Eve and Christmas Day. Two independent trackers list 1 to 9 p.m. both days; confirm on its calendar.",
               "until": "2026-12-25"
             },
             {
@@ -9133,6 +9351,14 @@
               "label": "SeaWorld New Year's Eve (read Dec 16)",
               "url": "https://seaworld.com/san-antonio/events/new-years-eve/",
               "until": "2026-12-31"
+            },
+            {
+              "label": "Thrill Data hours (independent, read Dec 19)",
+              "url": "https://www.thrill-data.com/park-hours/seaworld-san-antonio"
+            },
+            {
+              "label": "Deep Arrival hours (independent, read Dec 21)",
+              "url": "https://deeparrival.com/theme-parks/seaworld-san-antonio/park-hours/"
             }
           ],
           "extra_observed_on": "2026-12-15"

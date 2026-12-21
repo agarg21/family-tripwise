@@ -979,9 +979,11 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(orlPlain(orlDay), /#eola-tree-show[\s\S]*#gatorland-ho-down">Gatorland<\/a><\/span> <strong class="holiday-day-cost">≈ \$128<\/strong> <span class="holiday-day-when">10 a\.m\. to 5 p\.m\.; says open all holidays, so call to confirm\.[\s\S]*#icon-park[\s\S]*#legoland-bricktacular[^\n]*10 a\.m\. to 7 p\.m\./);
   assert.match(orlDay, /#disney-springs">[^\n]*per a local trip guide; hours not posted, no Santa/);
   assert.match(orlDay, /Not on:<\/strong> <a href="#crayola-christmas">[^\n]*#holiday-magic-show[^\n]*\(no show listed\)[^\n]*#frontyard/);
-  // Outings over by Dec 23 are not listed; SeaWorld and Universal post no Dec 24-25 hours, the ballet no Christmas Day answer.
+  // Outings over by Dec 23 are not listed; the ballet has no Christmas Day answer. Every outing in season has a Dec 24-25 line since Dec 21.
   assert.doesNotMatch(orlDays("2026-12-15"), /#mickeys-party|#lake-eola"/);
-  assert.match(orlDay, /5 more outings: we couldn&#39;t confirm holiday hours, so check each calendar<\/summary>[^\n]*#seaworld-christmas[^\n]*#universal-holidays/);
+  assert.doesNotMatch(orlDay, /couldn&#39;t confirm holiday hours/);
+  assert.match(orlPlain(orlDay), /#dazzling-nights">[^\n]*Evening only, says Leu Gardens/);
+  assert.match(orlDay, /Not on:<\/strong> [^\n]*#charlie-brown">[^\n]*\(no show listed\)/);
   assert.doesNotMatch(orlDay, /No Christmas Day hours posted/);
   assert.equal(orlDays("2026-12-26"), "");
   const orlAfter = holidayCityPage("orlando", data, "2026-12-26");
@@ -1088,7 +1090,7 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(saDay, /Our pick for under 6:<\/strong> <a href="#zoo-lights">San Antonio Zoo<\/a><\/span> <strong class="holiday-day-cost">≈ \$32<\/strong> <span class="holiday-day-when">11 a\.m\. to 9 p\.m\./);
   assert.match(saDay, /#pearl-ice-rink">[^<]*<\/a><\/span> <strong class="holiday-day-cost">≈ \$80<\/strong> <span class="holiday-day-when">11 a\.m\. to 4 p\.m\./);
   assert.match(saDay, /Not on:<\/strong> [^\n]*#missions-break[^\n]*#illuminate[^\n]*#six-flags">[^<]*<\/a> \(per a local guide\)/);
-  assert.match(saDay, /#seaworld">SeaWorld San Antonio<\/a><\/span> <strong class="holiday-day-cost">Check live<\/strong> <span class="holiday-day-when">Open; hours not posted\./); // its own FAQ, read Dec 15
+  assert.match(saDay, /#seaworld">SeaWorld San Antonio<\/a><\/span> <strong class="holiday-day-cost">Check live<\/strong> <span class="holiday-day-when">Open; 1 to 9 p\.m\., per hours trackers\./); // open per its own FAQ, read Dec 15
   assert.doesNotMatch(saDay, /couldn&#39;t confirm holiday hours[^\n]*#seaworld"/);
   assert.match(saEve, /#rock-holidays">Rink at The Rock<\/a><\/span> <strong class="holiday-day-cost">Free entry<\/strong> <span class="holiday-day-when">11 a\.m\. to 7 p\.m\./);
   assert.doesNotMatch(saSection, /#caverns|#holidays-at-hemisfair/);
@@ -1114,8 +1116,9 @@ test("Christmas Eve/Day section uses only recorded Dec 24-25 facts, lists the re
   assert.match(sdDay, /#jungle-bells">San Diego Zoo<\/a><\/span> [^\n]*?9&nbsp;a\.m\. to 8&nbsp;p\.m\., per KPBS/);
   assert.match(sdEve, /Not on:<\/strong> <a href="#wild-holidays">[^<]*<\/a> \(daytime Santa 10 a\.m\. to 3 p\.m\.\); <a href="#jingle-jets">/);
   assert.match(sdDay, /Not on:<\/strong>[^\n]*#wild-holidays[^\n]*#jingle-jets/);
-  assert.match(sdDay, /more outings in season post no holiday hours[\s\S]*#coastal-christmas[\s\S]*#lightscape/);
-  assert.match(sdDay, /read Dec 14 to Dec 19;/);
+  assert.match(sdDay, /No holiday hours posted:<\/strong> <a href="#lightscape">/);
+  assert.match(sdDay, /Not on:<\/strong>[^\n]*#old-globe-grinch[^\n]*#coastal-christmas/); // only Dec 22, 23 and 26 were left on its site Dec 21
+  assert.match(sdDay, /read Dec 14 to Dec 21;/);
   const sdNow = holidayCityPage("san-diego", data, "2026-12-15");
   assert.match(sdNow, /Rady Children&#39;s Ice Rink<\/a><\/span> <strong class="holiday-day-cost">≈ \$100<\/strong> <span class="holiday-day-when">Noon to 5&nbsp;p\.m\. and 5:30 to 7:30&nbsp;p\.m\./); // the Dec 25 price, not today's
   // A price too old to show on the day leaves the line.
@@ -3040,4 +3043,22 @@ test("Chicago and Orlando, Dec 24 and 25 (Dec 21): lesser options fold, the days
   assert.ok(plan("chicago", "2026-12-22").replace(/<[^>]+>/g, "").includes(`≈ $${ev.cost_low} for 4 online 48 hours ahead (by Tuesday noon), ≈ $${ev.cost_high} for 4 after that.`));
   assert.doesNotMatch(plan("chicago", "2026-12-23"), /48 hours|≈ \$108/);
   for (const day of ["2026-12-23", "2026-12-24"]) assert.ok(plan("chicago", day).includes(`≈ $${ev.cost_high} for 4`), day);
+});
+
+// Until Dec 21 the city pages said SeaWorld's and Universal's Christmas hours weren't posted while the theme-park page listed them.
+test("park hours for Dec 24 and 25 agree between the city Christmas pages and the theme-park page", () => {
+  const { parks } = JSON.parse(readFileSync(new URL("./page-generation/holiday-parks.json", import.meta.url), "utf8"));
+  const all = JSON.parse(readFileSync(new URL("./page-generation/holiday-cities.json", import.meta.url), "utf8")).cities;
+  const spans = (v) => [...v.replaceAll("\u00a0", " ").matchAll(/\d+(?: [ap]\.m\.)? to \d+ [ap]\.m\./g)].map((m) => m[0]);
+  for (const [park, slug, id] of [["seaworld-orlando", "orlando", "seaworld-christmas"], ["universal-orlando", "orlando", "universal-holidays"], ["legoland-florida", "orlando", "legoland-bricktacular"],
+    ["seaworld-san-diego", "san-diego", "seaworld-christmas"], ["legoland-california", "san-diego", "legoland-bricktacular"], ["seaworld-san-antonio", "san-antonio", "seaworld"]]) {
+    const { xmas } = parks.find((p) => (p.id ?? p.slug) === park);
+    const line = all[slug].christmas_days.items.find((it) => it.id === id);
+    for (const [mine, theirs] of [[line.dec24, xmas.dec24], [line.dec25_note, xmas.dec25]]) {
+      assert.ok(spans(theirs.hours).length, `${park}: the theme-park record has hours`);
+      assert.deepEqual(spans(mine), spans(theirs.hours), `${park} vs ${slug}`);
+      // The theme-park page calls these "likely open"; a city page may not sound surer than that.
+      if (xmas.confirm) assert.match(`${mine} ${all[slug].christmas_days.by_day_note ?? ""}`, /confirm/, `${park}: says to confirm`);
+    }
+  }
 });
