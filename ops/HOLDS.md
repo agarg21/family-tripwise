@@ -32,7 +32,7 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-27 | Orlando NYE (feb4e685): re-check Magic Kingdom Dec 30 and EPCOT Dec 31 one-day sell-outs (news sites; EPCOT 'on sale Dec 7').
 - 2027-01-02 | NYC NYBG Train Show: price $35/$15 (≈ $100 for 4, admission page Dec 16) hides Jan 3; its visit page still shows the 2025-26 season (Dec 20); show page client_error, no retry.
 - 2026-12-28 | Universal Epic passes (live ac589198, docs/research/universal-epic-pass-public-sale-2026-12-21.md): re-read Universal's pass page and FAQ for its own sale notice and Bronze price; the /this-week/ card drops after Jan 3; the Orlando guide #park-day pass block has no expiry ('begin January 4' reads stale after it).
-- 2026-12-21 | SeaWorld SD Fun Card re-listed 65a5f33f (Dec 14 Fun Card + Limited-Time Offers reads: Holiday Sale $104.99, endsdic25, Two-Day $105.00; drops after Dec 25). Re-read from Dec 21 only if a sale is likely. SA season pass (Nov 29) and BGW Fun Card (Nov 20) readable now: same re-list pattern.
+- 2026-12-21 | SeaWorld SD Fun Card (65a5f33f) drops after Dec 25. Re-read from Dec 21 only if a sale is likely. SA season pass (Nov 29) and BGW Fun Card (Nov 20) readable now: same re-list pattern.
 - 2026-12-23 | DC Step Afrika! card: no price/runtime/ages readable (arenastage.org redirects to a ticket session, no retry); card drops Dec 23 (drop this line then).
 - 2026-12-29 | Orlando kids (dfb0ec12): prices read Dec 11-16; calculator calls them older from Dec 25 (Leu, Mennello) / Dec 29. LEGOLAND $69 offer ends Jan 3 and GoParkDay Disney range (Nov 17) are in the glance box + park table: re-read by Jan 3.
 - 2026-12-18 | Club Med (held q/G09w-clubmed, persona 3.4 unpriced): release if O56 yes, rebuild from docs/research/deal-checks-2026-12-11-club-med-reread.md; book-by Jan 5 (live page says Jan 4: conflict); moot after Jan 5; next re-read from Dec 18.
@@ -63,8 +63,8 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-26 | Boston Dec 26-30 (9113c582): Greenway wheel hours for Dec 28-30 not posted Dec 18; re-read, update the plan. Disney On Ice $ leaves the page after Dec 29.
 - 2026-12-31 | The DoSeum (San Antonio): $23 on peak days from Jan 2, 2027 ($18 otherwise; admission FAQ, read Dec 19). Kids guide, itinerary and stay pages say ≈ $72: show $72 to $92 from Jan 2.
 - 2026-12-26 | DC ski page (b6e5d8fb): hand open lines vanish Dec 27: by Dec 26 re-read Bryce, Massanutten (Christmas-week hours) and Whitetail; if Liberty or Wisp opens, set its `status.open` true and drop "Neither was open". Wisp ($332 hides Dec 25) and Wintergreen day tickets: labels due in the Dec 26 artifact.
-- 2026-12-28 | Chicago ski page (live f03b9d12, docs/research/chicago-ski-open-status-2026-12-21.md): hand reads leave after Dec 27-28; re-read the 5 hills' reports Dec 28 (Villa Olivia: opened?).
-- 2026-12-22 | NYC tubing page, open lines (model 62b35f47): Camelback tubing closed Dec 20, Mount Peter tubing open weekends (report Dec 14).
+- 2026-12-28 | Chicago ski page (f03b9d12): hand reads leave Dec 27-28; re-read the 5 hills' reports (Villa Olivia opened?).
+- 2026-12-28 | NYC tubing page (eb7f5e46, docs/research/nyc-tubing-christmas-week-2026-12-21.md): hand statuses leave Dec 29; re-read 8 parks Dec 28 (Blue, Camelback, Campgaw open?), Mount Peter shop past Jan 3.
 - 2026-12-31 | Jan 1 to 3 plans (NYC, DC, SD; 0ff86307): AMNH, Met, zoo prices hold to Jan 3; plans leave Jan 4. Typed prices: MoMA $60, Fleet $110, SD zoo parking $16, DC zoo parking.
 - 2026-12-22 | Epic ski passes: none posted (11-28), check again.
 - 2026-12-28 | NYC First Day walk (Jan 1, hunterspointparks.org/events, read Dec 21): when sign-up opens, update the /this-week/ card and post it by Dec 31. DC rink: Dec 29-30 opening unclear (notice says Tue 28, Wed 29).

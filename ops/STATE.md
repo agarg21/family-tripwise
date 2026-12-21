@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-21 transactions=11
-run: {id: 2026-12-21T17:04Z, started_at: 2026-12-21T17:04Z}
-last_public_release: f9e816c8 12-21 /this-week/: Lunar New Year in NYC, Feb 6 and 21; before: ddab0266
+today: 2026-12-21 transactions=12
+run: none
+last_public_release: eb7f5e46 12-21 NYC snow tubing page: Christmas-week sessions, 8 parks; before: f9e816c8
 active: none
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 53 of 145 in 12-20 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-21 16Z run (Dec 21 ET) G16 trend flag (live f9e816c8): /this-week/ gains two free Lunar New Year cards for NYC's Chinatown, Feb 6 festival and Feb 21 parade; each drops after its own day. Integrity PASS_WITH_P3 (c2), persona 3.83, design 3.86 (D34 bar). NEXT: trend flag t-c7c512da25 (snow tubing near NYC, with HOLDS NYC tubing re-read from Dec 22), then G16; Dec 22 after 06:00 ET G05 sweep: Epic pass post is ready but its persona review is not done (Facebook full Dec 22).
+- 12-21 17Z run (Dec 21 ET) G16 trend flag (live eb7f5e46): NYC snow tubing page now leads with Mount Peter, $196 for 4, Dec 26 to Jan 3; 3 parks added (Big SNOW indoors, Shawnee, Holiday Mountain), what runs on Dec 24 and 25, prices re-read (would have hidden Dec 25). Integrity PASS_WITH_P3, persona 3.83, design 3.71 (D34, c2). NEXT: first run after 18:30Z starts resort-status.yml if no Dec 21 read; then trend flag San Antonio New Year's Eve (normal); Dec 22 after 06:00 ET G05 sweep: Epic pass post is ready but its persona review is not done (Facebook full Dec 22).
+- 12-21 16Z run (Dec 21 ET) G16 trend flag (live f9e816c8): /this-week/ gains two free Lunar New Year cards for NYC's Chinatown, Feb 6 festival and Feb 21 parade; each drops after its own day. Integrity PASS_WITH_P3 (c2), persona 3.83, design 3.86 (D34 bar).
 - 12-21 15Z run (Dec 21 ET) G19 (live ddab0266): the /ski/ hub shows rain and cold for the next 7 ski days by region and on each of 85 resort lines: rain likely Dec 23 at 18 resorts (mostly Mid-Atlantic) and Dec 24 at 19 (mostly Northeast); no rain likely in the Rockies. Integrity PASS_WITH_P3, persona 4.0, design 4.0 (c2).
-- 12-21 14Z run (Dec 21 ET) G19 SC6 (live 54968871): 85 ski pages show the next 7 ski days (9am to 4pm): temperature, feels-like, rain or snow, gusts; the snow tile names a likely rain day and a day that can feel below 0°F. Integrity PASS_WITH_P3 (c2), persona 3.92, design 4.1.
