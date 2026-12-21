@@ -36,13 +36,13 @@ export const pricesFresh = (city, today = easternDate()) => ageDays(city.observe
 export function hillStatus(h, today, reads = codeReads()) {
   const s = h.status;
   if (!s) return null;
-  let out = { open: s.open, read: s.read, by: s.by, note: s.note, projected: s.projected && s.projected > today ? s.projected : null, alert: inSeason(s.alert, today) ? s.alert.text : null };
+  let out = { open: s.open, read: s.read, by: s.by, note: s.note, projected: s.projected && s.projected > today ? s.projected : null, alert: inSeason(s.alert, today) ? s.alert.text : null, ...(s.projected_by ? { forecaster: s.projected_by } : {}) };
   const r = s.feed ? reads[s.feed] : null;
   const count = r && [["lifts", "lifts"], ["trails", "runs"]].find(([k]) => Array.isArray(r[k]) && r[k][1] > 0);
   if (count && r.read_et.date > s.read && r.read_et.date <= today) {
     const [k, word] = count;
     const open = ["lifts", "trails"].some((x) => Array.isArray(r[x]) && r[x][0] > 0);
-    out = { open, read: r.read_et.date, note: `${r[k][0]} of ${r[k][1]} ${word} open`, projected: open ? null : out.projected, alert: out.alert, ...(s.open && !open ? { closed: true } : {}) };
+    out = { open, read: r.read_et.date, note: `${r[k][0]} of ${r[k][1]} ${word} open`, projected: open ? null : out.projected, alert: out.alert, ...(out.forecaster ? { forecaster: out.forecaster } : {}), ...(s.open && !open ? { closed: true } : {}) };
   }
   // Once the expected day arrives and nothing newer says it opened, say it was expected, never a bare "not open".
   if (!out.open && !out.closed && s.projected && s.projected <= today) out.overdue = s.projected;
@@ -89,7 +89,7 @@ export function validateSkiCity(city) {
       const s = h.status;
       if (typeof s.open !== "boolean" || !ISO.test(s.read ?? "") || (s.projected && (s.open || !ISO.test(s.projected)))) errors.push(`${h.id}: status`);
       if (s.alert && (!ISO.test(s.alert.until ?? "") || !s.alert.text || hasPrice(s.alert.text))) errors.push(`${h.id}: status alert`);
-      if (hasPrice(s.note)) errors.push(`${h.id}: status note holds a price`);
+      if (hasPrice(s.note) || hasPrice(s.projected_by)) errors.push(`${h.id}: status note holds a price`);
     }
     for (const d of h.dated ?? []) if (!ISO.test(d.until ?? "") || !d.text || hasPrice(d.text)) errors.push(`${h.id}: dated line`);
     if (h.holiday && (!ISO.test(h.holiday.until ?? "") || !hasPrice(h.holiday.table_price) || !h.holiday.table_detail || !h.holiday.card_small || hasPrice(h.holiday.card_small))) errors.push(`${h.id}: holiday prices`);
@@ -152,7 +152,7 @@ function hillCard(h, fresh, observed, today) {
   return `          <article id="${e(h.id)}" class="holiday-card">
             <h3>${e(h.name)}</h3>
             <p class="holiday-place">${e(h.where)}</p>
-${status ? `            <p><strong>${statusWord(status)}, checked ${short(status.read)}${status.by ? ` by ${e(status.by)}` : ""}.</strong>${status.note ? ` ${e(status.note)}.` : ""}${status.projected ? ` OnTheSnow expects it around ${short(status.projected)}.` : ""}${status.overdue ? ` OnTheSnow expected it around ${short(status.overdue)}; check its site.` : ""}</p>
+${status ? `            <p><strong>${statusWord(status)}, checked ${short(status.read)}${status.by ? ` by ${e(status.by)}` : ""}.</strong>${status.note ? ` ${e(status.note)}.` : ""}${status.projected ? ` ${e(status.forecaster ?? "OnTheSnow")} expects it around ${short(status.projected)}.` : ""}${status.overdue ? ` ${e(status.forecaster ?? "OnTheSnow")} expected it around ${short(status.overdue)}; check its site.` : ""}</p>
 ` : ""}            ${cardFigure(h, fresh, observed, today)}
             <ul>${dated.map((d) => `<li>${e(d.text)}</li>`).join("")}${h.kids.map((k) => `<li>${e(k)}</li>`).join("")}</ul>
             ${rows}
@@ -188,14 +188,16 @@ export function skiPage(slug, data = skiData(), today = easternDate()) {
   const lastRead = (list) => { const days = list.map(([, s]) => s.read).sort(); return days[0] === days.at(-1) ? short(days[0]) : `${short(days[0])}–${days[0].slice(0, 7) === days.at(-1).slice(0, 7) ? Number(days.at(-1).slice(8)) : short(days.at(-1))}`; };
   // Hills whose hand read has aged out are named, so a missing hill is not taken for a closed one.
   const unread = statuses.length ? city.hills.filter((h) => h.status && !hillStatus(h, today)).map((h) => [h, null]) : [];
-  const names = (list, each = () => "") => list.map(([h, s], i) => `${i ? (i === list.length - 1 ? " and " : ", ") : ""}<a href="#${e(h.id)}">${e(h.name.replace(/ (Mountain )?Resort$/, ""))}</a>${each(s)}`).join("");
+  const names = (list, each = () => "") => list.map(([h, s], i) => `${i ? (i === list.length - 1 ? " and " : ", ") : ""}<a href="#${e(h.id)}">${e(h.short_name ?? h.name.replace(/ (Mountain )?Resort$/, ""))}</a>${each(s)}`).join("");
   const openNow = statuses.filter(([, s]) => s.open);
   const notYet = statuses.filter(([, s]) => !s.open && !s.closed).sort(([, a], [, b]) => (a.projected ?? "9").localeCompare(b.projected ?? "9"));
   const closed = statuses.filter(([, s]) => s.closed);
   const guessed = notYet.filter(([, s]) => s.projected || s.overdue).length;
   const guess = guessed > 0;
   const thirdParty = notYet.some(([, s]) => s.by);
-  const statusBullets = `${openNow.length ? `<li><strong>Open, checked ${lastRead(openNow)}:</strong> ${names(openNow, (s) => s.alert ? ` (${e(s.alert)})` : "")}</li>` : ""}${closed.length ? `<li><strong>Closed, checked ${lastRead(closed)}:</strong> ${names(closed)}</li>` : ""}${notYet.length ? `<li><strong>Not open yet, checked ${lastRead(notYet)}:</strong> ${names(notYet, (s) => s.projected ? ` (about ${short(s.projected)})` : s.overdue ? ` (was expected about ${short(s.overdue)})` : "")}${!guess ? "" : guessed === 1 && !thirdParty ? ". Date from OnTheSnow, a ski site; it can move" : `. ${thirdParty ? "Dates, and some statuses," : "Dates"} from OnTheSnow, a ski site; they can move`}</li>` : ""}${unread.length ? `<li><strong>Check first, no read this week:</strong> ${names(unread)}</li>` : ""}`;
+  // Who the expected dates come from: OnTheSnow unless a hill names another source (status.projected_by).
+  const forecasters = [...new Set(notYet.filter(([, s]) => s.projected || s.overdue).map(([, s]) => s.forecaster ? s.forecaster.replace(/^The /, "the ") : "OnTheSnow, a ski site"))].join(" and ");
+  const statusBullets = `${openNow.length ? `<li><strong>${e(city.open_label ?? "Open")}, checked ${lastRead(openNow)}:</strong> ${names(openNow, (s) => s.alert ? ` (${e(s.alert)})` : "")}</li>` : ""}${closed.length ? `<li><strong>Closed, checked ${lastRead(closed)}:</strong> ${names(closed)}</li>` : ""}${notYet.length ? `<li><strong>Not open yet, checked ${lastRead(notYet)}:</strong> ${names(notYet, (s) => s.projected ? ` (about ${short(s.projected)})` : s.overdue ? ` (was expected about ${short(s.overdue)})` : "")}${!guess ? "" : guessed === 1 && !thirdParty ? `. Date from ${e(forecasters)}; it can move` : `. ${thirdParty ? "Dates, and some statuses," : "Dates"} from ${e(forecasters)}; they can move`}</li>` : ""}${unread.length ? `<li><strong>Check first, no read this week:</strong> ${names(unread)}</li>` : ""}`;
   // A hill that is open and priced can lead for a dated stretch (answer_now), then the everyday answer returns.
   const lead = inSeason(city.answer_now, today) ? city.answer_now : city.answer;
   const answerLabel = lead && (inSeason(lead.holiday, today) ? lead.holiday.label : lead.label);

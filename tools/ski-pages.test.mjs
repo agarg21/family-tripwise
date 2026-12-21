@@ -77,7 +77,8 @@ test("G13 (12-13): the top answer figure stays at 30 words or fewer (DC 45, Chic
   }
   // Chicago's everyday answer returns after Dec 27.
   assert.ok(words(skiPage("chicago", skiData(), "2026-12-28")) <= 30);
-  const t = words(skiPage("new-york-city", tubingData(), day));
+  const tubing = tubingData();
+  const t = words(skiPage("new-york-city", tubing, tubing.cities["new-york-city"].observed_on));
   assert.ok(t > 0 && t <= 30, `NYC tubing: ${t} words`);
   // Grand Geneva's $306 includes the 5.5% tax: (2 × $100 + $75 + $15) × 1.055 = $305.95.
   assert.match(visible(skiPage("chicago", skiData(), "2026-12-21")), /\$306[\s\S]*with 5\.5% tax/);
