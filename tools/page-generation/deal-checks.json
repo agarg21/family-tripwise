@@ -4365,19 +4365,19 @@
       "headline": "Six Flags Great Adventure sells its Gold Pass at the Silver price of $95 a person until 12/27 (\"Free Upgrade to Gold Ends 12/27\"), with visits in the 2027 season; no child price or age rule is shown and the processing fee and tax are extra.",
       "family_of_four": "Passes are priced per person at $95, so a family of 2 adults and 2 kids pays about $380 before a processing fee of up to $9.99 and tax. The pages show no child price or age rule, so we count four people. No family total for named dates was observed.",
       "terms": [
-        ["Headline", "\"Hurry! Free Upgrade to Gold Ends 12/27\" and \"Now at Silver Price\" (Season Passes page, read December 21, 2026). The Silver card ($95) says \"FREE UPGRADE TO GOLD\"."],
-        ["Price shown", "Gold Pass \"$95/ea*\", crossed-out \"$109\", \"Save $14\" (Season Passes page, December 21, 2026; same price on the Special Offers page, December 7). Silver $95 with \"Visits Thru Labor Day 2027\". Prestige $249 each, renewals $239. Gold membership: $20 initiation and $8 a month, renewing automatically after 12 months. \"*Plus processing fee of up to $9.99 & applicable taxes.\" On November 6 Gold was $105 each."],
-        ["Travel window", "The 2027 season. On December 21 the Season Passes page says both \"Valid all 2026 & 2027\" and \"Visits All 2027 Season\", so check before counting on the rest of this year's Holiday in the Park dates. No blackout dates are stated."],
-        ["Book by", "\"Free Upgrade to Gold Ends 12/27\" (Season Passes page, December 21, 2026). The page prints no year; we read it as December 27, 2026, the same day the renewal special ends (\"Renew 12/1-12/27\")."],
+        ["Headline", "\"Hurry! Free Upgrade to Gold Ends 12/27\" and \"Now at Silver Price\" (Season Passes page, read December 20, 2026). The Silver card ($95) says \"FREE UPGRADE TO GOLD\"."],
+        ["Price shown", "Gold Pass \"$95/ea*\", crossed-out \"$109\", \"Save $14\" (Season Passes page, December 20, 2026; same price on the Special Offers page, December 7). Silver $95 with \"Visits Thru Labor Day 2027\". Prestige $249 each, renewals $239. Gold membership: $20 initiation and $8 a month, renewing automatically after 12 months. \"*Plus processing fee of up to $9.99 & applicable taxes.\" On November 6 Gold was $105 each."],
+        ["Travel window", "The 2027 season. On December 20 the Season Passes page says both \"Valid all 2026 & 2027\" and \"Visits All 2027 Season\", so check before counting on the rest of this year's Holiday in the Park dates. No blackout dates are stated."],
+        ["Book by", "\"Free Upgrade to Gold Ends 12/27\" (Season Passes page, December 20, 2026). The page prints no year; we read it as December 27, 2026, the same day the renewal special ends (\"Renew 12/1-12/27\")."],
         ["Parks covered", "Gold covers all East Coast Six Flags parks (pass chart read November 6, 2026); that chart listed Great Adventure, Wild Safari and Hurricane Harbor New Jersey for Silver."],
         ["Child ages", "Not stated on the pass or ticket pages."],
-        ["Parking", "\"Free General Parking\" is listed with the Gold Pass, under the heading \"Free Parking & Access to Dorney Park\" (Special Offers page, read December 7, 2026); the Season Passes page lists \"Free General Parking\" for Silver and Gold (December 21). The daily parking price is not shown."],
-        ["Renewal special", "Current passholders who renew 12/1 to 12/27 get a free Daily Fast Lane Ultimate to use any day through Labor Day 2027 (Season Passes page, December 21; footnote not shown)."],
+        ["Parking", "\"Free General Parking\" is listed with the Gold Pass, under the heading \"Free Parking & Access to Dorney Park\" (Special Offers page, read December 7, 2026); the Season Passes page lists \"Free General Parking\" for Silver and Gold (December 20). The daily parking price is not shown."],
+        ["Renewal special", "Current passholders who renew 12/1 to 12/27 get a free Daily Fast Lane Ultimate to use any day through Labor Day 2027 (Season Passes page, December 20; footnote not shown)."],
         ["Prices on the daily tickets page, for comparison", "Read December 22, 2026 (tickets page): Park Ticket \"as low as $39\", park admission plus Holiday in the Park on select dates; which dates are $39 is not listed. A Holiday in the Park Family 4 Pack is also as low as $39 each and includes parking for 4. Plus a processing fee of up to $9.99 and taxes. No 2027 ticket price is shown. Unchanged from December 14 and 5; on November 28 the lowest Park Ticket was $49."]
       ],
       "unclear": [
         "The pages show no child price and no age rule, so we count every family member as paying.",
-        "On December 21 the Season Passes page says both \"Valid all 2026 & 2027\" and \"Visits All 2027 Season\".",
+        "On December 20 the Season Passes page says both \"Valid all 2026 & 2027\" and \"Visits All 2027 Season\".",
         "Which dates the $39 Park Ticket applies to is not listed, and no 2027 ticket price is shown.",
         "The 12/27 end date prints no year; we read it as December 27, 2026."
       ],
@@ -4389,7 +4389,7 @@
       "family_total": null,
       "official_url": "https://www.sixflags.com/greatadventure/season-passes",
       "source_label": "Six Flags Great Adventure Season Passes page",
-      "observed_on": "2026-12-21",
+      "observed_on": "2026-12-20",
       "expires_on": "2026-12-27",
       "deadline_stated": true,
       "score": {
@@ -4418,7 +4418,7 @@
         "context_source": {
           "label": "Six Flags Great Adventure Season Passes page",
           "url": "https://www.sixflags.com/greatadventure/season-passes",
-          "observed_on": "2026-12-21",
+          "observed_on": "2026-12-20",
           "covers": "the Gold Pass at the Silver price until 12/27, with free general parking; the parks covered are from the pass chart read November 6, and Jackson, NJ from the Holiday in the Park page read November 3"
         },
         "big_number": "$95",
@@ -4463,7 +4463,7 @@
                 "source": {
                   "label": "Six Flags Great Adventure Season Passes page",
                   "url": "https://www.sixflags.com/greatadventure/season-passes",
-                  "observed_on": "2026-12-21"
+                  "observed_on": "2026-12-20"
                 }
               }
             ]

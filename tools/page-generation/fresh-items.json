@@ -2120,8 +2120,8 @@
       "expires_on": "2027-01-03",
       "third_party": false,
       "post": {
-        "when": "On sale since Dec 21, per two news sites. Pass holders can visit Epic from Jan 4.",
-        "cost": "Passes from $599.99 each outside Florida. 3‑day ticket: from $1,188 for 4. Before tax.",
+        "when": "On sale since Dec 21, per news sites. Pass visits to Epic start Jan 4.",
+        "cost": "Passes from $599.99 each outside Florida, per news sites. 3‑day ticket from $1,188 for 4. Before tax.",
         "catch": "The cheapest pass is blocked on many school breaks.",
         "chip": "Outside Florida, the cheapest pass beats the lowest 3-day ticket only from a 3rd trip in 12 months.",
         "checked": "Checked on universalorlando.com and theme-park news sites on December 21."
@@ -2225,7 +2225,7 @@
       "id": "dc-ankylosaurus-skull-2026",
       "type": "event",
       "city": "Washington, DC",
-      "title": "Rare dinosaur skull in Washington, DC: free to Jan 3",
+      "title": "Rare dinosaur skull in Washington, DC: free, on view to Jan 3",
       "when": "Friday, December 18, 2026 to Sunday, January 3, 2027, 10 a.m. to 5:30 p.m. daily; closed Christmas Day. It's at the Smithsonian's National Museum of Natural History, on the National Mall.",
       "cost": "Free: no admission charge and no tickets. Food is extra, and there is no Smithsonian parking on the National Mall.",
       "booking": "Nothing to book. The skull is in the FossiLab, a working fossil lab in the first-floor fossil hall.",
