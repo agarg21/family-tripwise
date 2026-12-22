@@ -121,13 +121,12 @@
       "source_sig": "af9196f0572b2541",
       "status": "ok",
       "headline": "SeaWorld Orlando Tickets & Admission",
-      "signal_hash": "97884415ff719b651a78a27bed82b37f",
-      "set_hash": "12a57126e4ae55d1e8e578d41a98ac54",
+      "signal_hash": "db5fd75296f4dcf7900f8f4535d59981",
+      "set_hash": "a1a6fab33ba99262b1fb88cb1bcd6fc7",
       "signal": [
         "Holiday Sale",
         "Free Florida Teacher Card",
         "Free Preschool Card",
-        "Reindeer Run Offer",
         "Total savings of",
         "The following may not be eligible and should be verified at Guest Relations: Promotional/discount tickets (group sales tickets) and promotional multi-day ticke…",
         "Holiday Sale! Tickets as low as $69.99",
@@ -159,22 +158,21 @@
         "Holiday Sale! Save Over 30%",
         "$52.25/day"
       ],
-      "line_hashes": "22283310 a5b02ddc 314eb380 af0c8d0f b300b7c5 065d09ad c65d66bd 958b1680 7ed8bd3a 168a2045 11dbf8ea f4ba6ec6 21df3c3f ad0b236c 3b5a4b3a ab21adb8 fba5d8e5 886fda0c 49464cbd 33000bfc 3e7f56bf f38939dd ed5d702c b2aa5369 22c205b5 5bf46ba0 b82e0435 a704b450 fd40c84b b16643a8 abbaaab5 6a6606a8 c64ddf39 b3503dcb 21878ed0 d16936ac 30a1f266 3fc9e308 7ec787ac 771e60ba 275c14e8 3f0c2ca3 2fcdbfb3 7664d055",
+      "line_hashes": "22283310 a5b02ddc 314eb380 b300b7c5 065d09ad c65d66bd 958b1680 7ed8bd3a 168a2045 11dbf8ea f4ba6ec6 21df3c3f ad0b236c 3b5a4b3a ab21adb8 fba5d8e5 886fda0c 49464cbd 33000bfc 3e7f56bf f38939dd ed5d702c b2aa5369 22c205b5 5bf46ba0 b82e0435 a704b450 fd40c84b b16643a8 abbaaab5 6a6606a8 c64ddf39 b3503dcb 21878ed0 d16936ac 30a1f266 3fc9e308 7ec787ac 771e60ba 275c14e8 3f0c2ca3 2fcdbfb3 7664d055",
       "first_seen_at": "2026-10-29T18:59:51.741Z",
-      "changed_at": "2026-12-18T19:00:10.635Z"
+      "changed_at": "2026-12-22T16:56:59.310Z"
     },
     "seaworld-orlando-fun-card": {
       "url": "https://seaworld.com/orlando/tickets/fun-card/",
       "source_sig": "2065334f178d3359",
       "status": "ok",
       "headline": "SeaWorld Orlando Fun Card: Unlimited Visits All Year",
-      "signal_hash": "0e666c44c60db4537d984a3df1f9c1f4",
-      "set_hash": "13812309a9ed92ba0b2254cecb229a77",
+      "signal_hash": "f4a27df02351d17708c0f92c200a4033",
+      "set_hash": "4532057ee60ec83e23a5b87bb3868488",
       "signal": [
         "Holiday Sale",
         "Free Florida Teacher Card",
         "Free Preschool Card",
-        "Reindeer Run Offer",
         "Total savings of",
         "Save Up to 40%",
         "Holiday Sale! Save Up to 40%",
@@ -201,9 +199,9 @@
         "Annual payments $204.00",
         "for 11 mos. at 0% APR, $20.75 due today"
       ],
-      "line_hashes": "22283310 a5b02ddc 314eb380 af0c8d0f b300b7c5 f4ba6ec6 168a2045 11dbf8ea 93c2cf43 bf54df14 0913a706 0291c759 22d82d77 5c99e1c7 596de351 379b68e4 6f7630c3 867f6eda f503bcb9 19a5300a f54d1b0b f3efb331 75684412 1316956d 18317ae4 8ff36105 6d588d8c 7952afb8 4a8a4573 3c0d4fff 407300e8 1f0c9d1f 6078cf01 d01ca257 0adfde44 67f5ca01 8fdb3909 24abf88f b7f639ce 1b2e2f30 a959a7ab d8d779ca be8d2a05 554ff618 20d96703 72edc7cb 9afd7753 1174d225 d51d339e b0a849be 2bdfd198 ee23df3b 8c7d9812 299e79a8 1d40fb34 d4d4950c dfddf783 f80bca19 89c74d48 ca0631f2",
+      "line_hashes": "22283310 a5b02ddc 314eb380 b300b7c5 f4ba6ec6 168a2045 11dbf8ea 93c2cf43 bf54df14 0913a706 0291c759 22d82d77 5c99e1c7 596de351 379b68e4 6f7630c3 867f6eda f503bcb9 19a5300a f54d1b0b f3efb331 75684412 1316956d 18317ae4 8ff36105 6d588d8c 7952afb8 4a8a4573 3c0d4fff 407300e8 1f0c9d1f 6078cf01 d01ca257 0adfde44 67f5ca01 8fdb3909 24abf88f b7f639ce 1b2e2f30 a959a7ab d8d779ca be8d2a05 554ff618 20d96703 72edc7cb 9afd7753 1174d225 d51d339e b0a849be 2bdfd198 ee23df3b 8c7d9812 299e79a8 1d40fb34 d4d4950c dfddf783 f80bca19 89c74d48 ca0631f2 a14a7a08",
       "first_seen_at": "2026-10-29T18:59:53.588Z",
-      "changed_at": "2026-12-01T21:31:29.091Z"
+      "changed_at": "2026-12-22T16:57:01.055Z"
     },
     "margaritaville-at-sea-black-friday": {
       "headline": "Cruise Deals",
