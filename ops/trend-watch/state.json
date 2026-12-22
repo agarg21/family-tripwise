@@ -41,16 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l29ee773f8cc6": "2026-12-22T14:00Z",
-    "t20594a5fd105": "2026-12-22T14:00Z",
-    "l2e86d9844c51": "2026-12-22T14:00Z",
-    "t1b7ee4c83df5": "2026-12-22T14:00Z",
-    "ld77b6614744c": "2026-12-22T14:00Z",
-    "tacee95751343": "2026-12-22T14:00Z",
-    "la6b1a0e27f2f": "2026-12-22T14:00Z",
-    "t8e5618650446": "2026-12-22T14:00Z",
-    "lccce032fd4fa": "2026-12-22T14:00Z",
-    "t97cb9749d482": "2026-12-22T14:00Z",
     "l958216f69c2a": "2026-12-22T15:00Z",
     "tb66db79f2e07": "2026-12-22T15:00Z",
     "l9ba0940bb155": "2026-12-22T15:00Z",
@@ -548,9 +538,25 @@
     "l48df67b7a10b": "2026-12-27T13:00Z",
     "t071c57b52142": "2026-12-27T13:00Z",
     "l04d19fb7cd5a": "2026-12-27T13:00Z",
-    "t18ee91ab22f9": "2026-12-27T13:00Z"
+    "t18ee91ab22f9": "2026-12-27T13:00Z",
+    "lec6a38c1207c": "2026-12-27T14:00Z",
+    "t082f593744a6": "2026-12-27T14:00Z",
+    "ldb90415f6a87": "2026-12-27T14:00Z",
+    "t6200c555570b": "2026-12-27T14:00Z",
+    "l37d347d27fbe": "2026-12-27T14:00Z",
+    "t18a6b0138305": "2026-12-27T14:00Z",
+    "l87d3e5ee242b": "2026-12-27T14:00Z",
+    "t3d250de352f5": "2026-12-27T14:00Z",
+    "lee1061aa1131": "2026-12-27T14:00Z",
+    "t3b9816912fbd": "2026-12-27T14:00Z",
+    "l30b61e005887": "2026-12-27T14:00Z",
+    "tcc20ad2019e4": "2026-12-27T14:00Z"
   },
   "recent": [
+    {"k":"87d3e5ee242b","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/22/central-florida-zoo-welcomes-2nd-orphaned-florida-panther-after-rescue/","h":"Central Florida Zoo welcomes 2nd orphaned Florida panther after rescue","p":"2026-12-22T13:55Z","fs":"2026-12-22T14:04Z","t":"2026-12-22T13:55Z","s":5,"g":{"fit":["city:Orlando","topic:zoo"],"novelty":["published<24h"],"actionable":["place:central florida zoo"]},"e":["central florida zoo"]},
+    {"k":"30b61e005887","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/flying-christmas-san-antonio-airport-braces-400000-holiday-travelers-flights-december-faa-lithium-batteries-winter-weather-packing/273-e57ddef0-8b72-4f20-a3a2-81f605c8f51d","h":"Flying for Christmas? San Antonio airport braces for more than 400,000 holiday travelers","p":"2026-12-22T13:51Z","fs":"2026-12-22T14:04Z","t":"2026-12-22T13:51Z","s":5,"g":{"fit":["city:San Antonio","topic:christmas,holiday"],"novelty":["published<24h"],"actionable":["date:wednesday"]}},
+    {"k":"ec6a38c1207c","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/nyc-christmas-storm-heavy-rain-winds-holiday-travel/","h":"Heavy rain and 60 mph winds threaten NYC on Christmas Eve as 13.2 million holiday travelers hit airports and roads","p":"2026-12-22T13:40Z","fs":"2026-12-22T14:04Z","t":"2026-12-22T13:40Z","s":5,"g":{"fit":["city:New York City","topic:christmas,holiday"],"novelty":["published<24h"],"actionable":["date:christmas eve"]},"b":["instagram"],"f":"t-ccc26451eb","pr":"normal"},
+    {"k":"ee1061aa1131","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/massive-winter-storm-threatens-holiday-travel-millions/IQQF64BXRJHI5LWEWDWFJOSIJI/","h":"Massive winter storm threatens holiday travel for millions","p":"2026-12-22T13:31Z","fs":"2026-12-22T14:04Z","t":"2026-12-22T13:31Z","s":3,"g":{"fit":["city:Orlando (local outlet)","topic:holiday,christmas"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"04d19fb7cd5a","c":"Orlando","o":"bungalower.com","n":"Bungalower","u":"https://bungalower.com/2026/12/22/lake-eola-heights-private-garden-tour-returns-this-spring-after-four-year-hiatus/","h":"Lake Eola Heights' Private Garden Tour Returns This Spring After Four-Year Hiatus","p":"2026-12-22T12:45Z","fs":"2026-12-22T13:04Z","t":"2026-12-22T12:45Z","s":8,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["returns","published<24h"],"actionable":["date:sunday","place:lake eola heights' private garden"]},"e":["lake eola heights' private garden","private gardens"],"f":"t-b1c9ee46ac","pr":"normal"},
     {"k":"48df67b7a10b","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/nyc-million-touristsmidtown-rockefeller-center-holidays-traffic/","h":"NYC expects 8.1 million holiday visitors this season as Midtown crowds surge around Rockefeller Center and Bryant Park","p":"2026-12-22T12:40Z","fs":"2026-12-22T13:04Z","t":"2026-12-22T12:40Z","s":7,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["this season","first","published<24h"],"actionable":["place:rockefeller center"]},"b":["crowds","instagram"],"e":["rockefeller center","bryant park"],"f":"t-c4bcfc1ae9","pr":"normal"},
     {"k":"3461a05a1987","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/cocoa-beach-surfing-santas-could-be-cancelled-over-safety-concerns/OVVNP6FA3RHZHPF3WYZ6F5PJOY/","h":"Cocoa Beach Surfing Santas could be cancelled over safety concerns","p":"2026-12-22T12:00Z","fs":"2026-12-22T12:04Z","t":"2026-12-22T12:00Z","s":7,"g":{"fit":["city:Orlando (local outlet)","topic:christmas"],"novelty":["this year","published<24h"],"actionable":["date:christmas eve","place:cocoa beach"]},"e":["cocoa beach"],"f":"t-2dc1a0d8e4","pr":"normal"},
@@ -566,12 +572,7 @@
     {"k":"560356287e11","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/the-holiday-travel-rush-is-underway-to-get-ahead-of-the-approaching-storm/","h":"The holiday travel rush is underway to get ahead of the approaching storm","p":"2026-12-22T05:24Z","fs":"2026-12-22T06:04Z","t":"2026-12-22T05:24Z","s":4,"g":{"fit":["city:New York City (local outlet)","topic:holiday,christmas"],"novelty":["published<24h"],"actionable":["date:tonight"]}},
     {"k":"044957102e86","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/universal-orlando-annual-passes-epic-universe-on-sale/74765023","h":"Universal Orlando annual passes with Epic Universe access now on sale","p":"2026-12-22T04:27Z","fs":"2026-12-22T05:04Z","t":"2026-12-22T04:27Z","s":7,"g":{"fit":["city:Orlando","topic:universal"],"novelty":["new","first","published<24h"],"actionable":["place:epic universe"]},"e":["epic universe"],"f":"t-03cbff178b","pr":"normal"},
     {"k":"8e00e06900be","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/22/viral-video-blasts-san-antonio-zoos-ultra-exclusive-pricing-of-the-ralston-venue/","h":"Viral video blasts San Antonio Zoo's 'ultra-exclusive' pricing of The Ralston venue","p":"2026-12-22T03:50Z","fs":"2026-12-22T04:04Z","t":"2026-12-22T03:50Z","s":5,"g":{"fit":["city:San Antonio","topic:zoo"],"novelty":["published<24h"],"actionable":["place:san antonio zoo"]},"b":["viral"],"e":["san antonio zoo"],"f":"t-aafc70b386","pr":"normal"},
-    {"k":"6890f3f3d4aa","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/dyker-heights-christmas-lights-19-nyc-walking-tour/","h":"Dyker Heights Christmas lights $19 NYC walking tour","p":"2026-12-22T01:00Z","fs":"2026-12-22T01:04Z","t":"2026-12-22T01:00Z","s":7,"g":{"fit":["city:New York City","topic:christmas lights"],"novelty":["first","published<24h"],"actionable":["price:$1"]},"f":"t-31ac6faab9","pr":"normal"},
-    {"k":"c3940f85d906","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/weather/2026/12/21/severe-weather-possible-tornadoes-holiday-week-forecast-chicago-area","h":"Severe weather, possible tornadoes in forecast for Chicago area just before Christmas","p":"2026-12-22T00:51Z","fs":"2026-12-22T01:04Z","t":"2026-12-22T00:51Z","s":4,"g":{"fit":["city:Chicago","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"28080c231736","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/usaa-employees-season-of-sharing-sponsored/","h":"USAA employees spread hope and holiday cheer through Season of Sharing","p":"2026-12-22T00:00Z","fs":"2026-12-22T00:04Z","t":"2026-12-22T00:00Z","s":7,"g":{"fit":["city:San Antonio","topic:holiday"],"novelty":["first","2026","published<24h"],"actionable":["date:december 21"]},"f":"t-a00b79790c","pr":"normal"},
-    {"k":"71ca6ef515d0","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/harlem-toy-store-offers-freee-gift-cards-after-social-media-influencer-makes-donation/","h":"Harlem toy store offers freee gift cards after social media influencer makes donation","p":"2026-12-22T00:00Z","fs":"2026-12-22T01:04Z","t":"2026-12-22T00:00Z","s":7,"g":{"fit":["city:New York City","family:families"],"novelty":["new","published<24h"],"actionable":["price:free"]},"f":"t-c23f83b700","pr":"normal"},
-    {"k":"c404f7f3d29b","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/judge-recommends-luigi-mangione-serve-prison-sentence-near-family-in-maryland/","h":"Judge recommends Luigi Mangione serve prison sentence near family in Maryland","p":"2026-12-21T23:53Z","fs":"2026-12-22T00:04Z","t":"2026-12-21T23:53Z","s":3,"g":{"fit":["city:New York City (local outlet)","family:family"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"f7b568e606a0","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/weather-expected-to-deteriorate-for-christmas-eve/","h":"Weather expected to deteriorate for Christmas Eve","p":"2026-12-21T23:43Z","fs":"2026-12-22T00:04Z","t":"2026-12-21T23:43Z","s":7,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["new","published<24h"],"actionable":["date:christmas eve"]},"f":"t-b6177ae0d1","pr":"normal"},
-    {"k":"68c38f5ceca7","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/news/legal/commonwealths-attorneys-move-drop-case-against-parents-who-threw-mclean-rager/65-8a0a846b-ae44-4a9e-9f84-c314f2d318d6","h":"Commonwealth's attorneys move to drop case against parents who threw McLean rager","p":"2026-12-21T23:27Z","fs":"2026-12-22T00:04Z","t":"2026-12-21T23:27Z","s":3,"g":{"fit":["city:Washington DC (local outlet)","family:parents"],"novelty":["published<24h"],"actionable":[]}}
+    {"k":"37d347d27fbe","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/weather/chicago-weather-tuesday-12222026/","h":"Tuesday forecast: Record highs possible for Chicagoland as unseasonably warm air moves in before Christmas","p":"2026-12-22T02:15Z","fs":"2026-12-22T14:04Z","t":"2026-12-22T02:15Z","s":5,"g":{"fit":["city:Chicago","topic:christmas,snow"],"novelty":["published<24h"],"actionable":["date:tuesday"]}},
+    {"k":"6890f3f3d4aa","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/dyker-heights-christmas-lights-19-nyc-walking-tour/","h":"Dyker Heights Christmas lights $19 NYC walking tour","p":"2026-12-22T01:00Z","fs":"2026-12-22T01:04Z","t":"2026-12-22T01:00Z","s":7,"g":{"fit":["city:New York City","topic:christmas lights"],"novelty":["first","published<24h"],"actionable":["price:$1"]},"f":"t-31ac6faab9","pr":"normal"}
   ]
 }
