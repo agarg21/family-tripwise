@@ -41,18 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l40d22b702bf4": "2026-12-22T23:00Z",
-    "t2aedb32ddfbc": "2026-12-22T23:00Z",
-    "l648c17674aaf": "2026-12-22T23:00Z",
-    "tbbc686e8ddaf": "2026-12-22T23:00Z",
-    "l42721e3a9eb8": "2026-12-22T23:00Z",
-    "ta56fcf528430": "2026-12-22T23:00Z",
-    "l9da6ebe3fb30": "2026-12-22T23:00Z",
-    "t78472a698653": "2026-12-22T23:00Z",
-    "l896d0545aba8": "2026-12-22T23:00Z",
-    "t74e071dc3b3a": "2026-12-22T23:00Z",
-    "l63e208ff9f4a": "2026-12-22T23:00Z",
-    "t9cd35a436574": "2026-12-22T23:00Z",
     "l0c2166afc2ce": "2026-12-23T00:00Z",
     "te3c0345faee4": "2026-12-23T00:00Z",
     "l1f253e3e1504": "2026-12-23T00:00Z",
@@ -548,9 +536,24 @@
     "la719f4cce0bc": "2026-12-27T22:00Z",
     "t790485441256": "2026-12-27T22:00Z",
     "le35b7fc064c5": "2026-12-27T22:00Z",
-    "tb9d876bcb633": "2026-12-27T22:00Z"
+    "tb9d876bcb633": "2026-12-27T22:00Z",
+    "lae7f019483b8": "2026-12-27T23:00Z",
+    "td325007c33fa": "2026-12-27T23:00Z",
+    "lbeacea52660b": "2026-12-27T23:00Z",
+    "t98074687c15e": "2026-12-27T23:00Z",
+    "l39445ee914b1": "2026-12-27T23:00Z",
+    "tf6baed751c9f": "2026-12-27T23:00Z",
+    "l23fc604c47c6": "2026-12-27T23:00Z",
+    "tb01b68485e04": "2026-12-27T23:00Z",
+    "l809fd9064f3e": "2026-12-27T23:00Z",
+    "t8a0a2fbc0bdd": "2026-12-27T23:00Z"
   },
   "recent": [
+    {"k":"23fc604c47c6","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/cold-front-to-bring-christmas-freeze-to-san-antonio-and-the-hill-country/","h":"Cold front to bring Christmas freeze to San Antonio and the Hill Country","p":"2026-12-22T22:57Z","fs":"2026-12-22T23:04Z","t":"2026-12-22T22:57Z","s":7,"g":{"fit":["city:San Antonio","topic:christmas"],"novelty":["first","2026","published<24h"],"actionable":["date:tonight"]},"f":"t-10671ed962","pr":"normal"},
+    {"k":"beacea52660b","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/christmas-eve-storm-weather-new-york-new-jersey-preparations/","h":"Christmas Eve storm preparations underway in N.Y., N.J. communities","p":"2026-12-22T22:49Z","fs":"2026-12-22T23:04Z","t":"2026-12-22T22:49Z","s":4,"g":{"fit":["city:New York City (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]},"f":"t-efb00e6283","pr":"normal"},
+    {"k":"809fd9064f3e","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/twelve-san-antonio-restaurants-open-christmas-day-2026/","h":"Here's 12 San Antonio restaurants open on Christmas Day","p":"2026-12-22T22:43Z","fs":"2026-12-22T23:04Z","t":"2026-12-22T22:43Z","s":7,"g":{"fit":["city:San Antonio","topic:christmas"],"novelty":["first","2026","published<24h"],"actionable":["date:december 22"]},"f":"t-d2c6391d1a","pr":"normal"},
+    {"k":"ae7f019483b8","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/amtrak-adirondack-nyc-montreal-igloofest-winter-train/","h":"This 381-mile winter Amtrak train takes you from Manhattan to Montreal's 'coldest music festival in the world' from $77…","p":"2026-12-22T22:40Z","fs":"2026-12-22T23:04Z","t":"2026-12-22T22:40Z","s":6,"g":{"fit":["city:New York City","topic:festival,christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve","price:$7"]},"b":["instagram"],"f":"t-bbaa5bee8e","pr":"normal"},
+    {"k":"39445ee914b1","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/jersey-shore-communities-preparing-for-christmas-eve-storm/","h":"Jersey Shore communities preparing for Christmas Eve storm","p":"2026-12-22T22:06Z","fs":"2026-12-22T23:04Z","t":"2026-12-22T22:06Z","s":7,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["new","published<24h"],"actionable":["date:christmas eve"]},"f":"t-efb00e6283","pr":"normal"},
     {"k":"c829984b2262","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/weather/2026/12/22/timeline-rain-storms-arrive-for-christmas-eve-in-central-florida/","h":"TIMELINE: Rain, storms arrive for Christmas Eve in Central Florida","p":"2026-12-22T21:48Z","fs":"2026-12-22T22:04Z","t":"2026-12-22T21:48Z","s":5,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
     {"k":"e35b7fc064c5","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/arts/things-to-do/san-antonio-parks-rec-offering-holiday-day-camps-for-kids-to-give-parents-a-break/","h":"San Antonio Parks & Rec offering holiday day camps for kids to give parents a break","p":"2026-12-22T21:34Z","fs":"2026-12-22T22:04Z","t":"2026-12-22T21:34Z","s":9,"g":{"fit":["city:San Antonio","family:kids","topic:holiday"],"novelty":["first","published<24h"],"actionable":["price:$3"]},"f":"t-1e51d42ad5","pr":"normal"},
     {"k":"a719f4cce0bc","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/22/hallmark-christmas-town-recognition-brings-holiday-boost-to-winter-garden-small-businesses/","h":"Hallmark Christmas Town recognition brings holiday boost to Winter Garden small businesses","p":"2026-12-22T20:58Z","fs":"2026-12-22T22:04Z","t":"2026-12-22T20:58Z","s":4,"g":{"fit":["city:Orlando (local outlet)","topic:christmas,holiday,lights"],"novelty":["published<24h"],"actionable":["place:garden"]},"b":["crowds"],"e":["garden"]},
@@ -567,11 +570,6 @@
     {"k":"a803d686b6bd","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/life/food/christmas-tamales-demand-preorders-delias-san-antonio/273-d47b1db8-0f8d-47fe-aa0d-380758363875","h":"'Christmas wouldn't be the same' | Tamales demand means long lines and preorders for one local shop","p":"2026-12-22T17:49Z","fs":"2026-12-22T18:04Z","t":"2026-12-22T17:49Z","s":6,"g":{"fit":["city:San Antonio","family:families","topic:christmas"],"novelty":["published<24h"],"actionable":[]},"b":["long lines","crowds"],"f":"t-6960ebcfae","pr":"normal"},
     {"k":"96c2e88bd66a","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/queens-first-planetarium-astoria-largest-boys-and-girls-club/","h":"Queens' first-ever planetarium is coming to Astoria — inside a massive new community center with a 64-seat glowing sphe…","p":"2026-12-22T17:45Z","fs":"2026-12-22T18:04Z","t":"2026-12-22T17:45Z","s":6,"g":{"fit":["city:New York City","topic:lights"],"novelty":["first ever","new","first","published<24h"],"actionable":[]}},
     {"k":"f9e0931a641c","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/music/live-music-picks-previews/itll-be-a-night-for-the-naughty-when-bad-santa-and-the-angry-elves-play-conduit/","h":"It'll be a night for the naughty when Bad Santa and the Angry Elves play Conduit","p":"2026-12-22T17:35Z","fs":"2026-12-22T18:04Z","t":"2026-12-22T17:35Z","s":3,"g":{"fit":["city:Orlando (local outlet)","topic:santa"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"a7147f41fb41","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/arts/things-to-do/a-very-broadway-christmas-vamps-into-the-dr-phillips-center/","h":"A Very Broadway Christmas vamps into the Dr. Phillips Center","p":"2026-12-22T17:31Z","fs":"2026-12-22T18:04Z","t":"2026-12-22T17:31Z","s":6,"g":{"fit":["city:Orlando (local outlet)","topic:christmas,santa,holiday"],"novelty":["this year","published<24h"],"actionable":["place:dr phillips center"]},"e":["dr phillips center"]},
-    {"k":"1af4623b84c2","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/starlight-festival-great-pyramids-of-giza-egypt-2027/","h":"A direct flight from NYC: This 2-day electronic music festival with over 50 artists across 4 stages returns to Egypt's…","p":"2026-12-22T17:30Z","fs":"2026-12-22T18:04Z","t":"2026-12-22T17:30Z","s":6,"g":{"fit":["city:New York City","topic:festival"],"novelty":["returns","first","published<24h"],"actionable":[]}},
-    {"k":"00e4e0f9af48","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/harlem-toy-store-free-giftcards-nyc/","h":"Harlem toy store gives away free gift cards after donation from NYC influencer","p":"2026-12-22T17:04Z","fs":"2026-12-22T18:04Z","t":"2026-12-22T17:04Z","s":7,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["new","published<24h"],"actionable":["price:free"]},"f":"t-8a6e3899b3","pr":"normal"},
-    {"k":"d47345043d7a","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/22/millions-hit-roads-and-skies-for-holiday-travel-as-florida-sees-surge-in-visitors/","h":"Millions hit roads and skies for holiday travel as Florida sees surge in visitors","p":"2026-12-22T17:00Z","fs":"2026-12-22T17:04Z","t":"2026-12-22T17:00Z","s":4,"g":{"fit":["city:Orlando (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":["date:today"]}},
-    {"k":"abf1d2f8bb1b","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/dyker-heights-christmas-lights-walking-tour-north-pole-brooklyn/","h":"It looks like the North Pole, but it's a Brooklyn neighborhood, and a $21 walking tour takes you past homes where owner…","p":"2026-12-22T16:50Z","fs":"2026-12-22T17:04Z","t":"2026-12-22T16:50Z","s":5,"g":{"fit":["city:New York City","topic:christmas lights,lights,christmas"],"novelty":["published<24h"],"actionable":["price:$2"]}},
-    {"k":"738d41a68bbd","c":"Washington DC","o":"washingtoncitypaper.com","n":"Washington City Paper","u":"https://washingtoncitypaper.com/article/800005/he-got-the-beat/","h":"He Got the 'Beat","p":"2026-12-22T16:47Z","fs":"2026-12-22T17:04Z","t":"2026-12-22T16:47Z","s":4,"g":{"fit":["city:Washington DC (local outlet)","topic:lights"],"novelty":["published<24h"],"actionable":["place:exotic entertainment in glover park"]},"e":["exotic entertainment in glover park"]}
+    {"k":"a7147f41fb41","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/arts/things-to-do/a-very-broadway-christmas-vamps-into-the-dr-phillips-center/","h":"A Very Broadway Christmas vamps into the Dr. Phillips Center","p":"2026-12-22T17:31Z","fs":"2026-12-22T18:04Z","t":"2026-12-22T17:31Z","s":6,"g":{"fit":["city:Orlando (local outlet)","topic:christmas,santa,holiday"],"novelty":["this year","published<24h"],"actionable":["place:dr phillips center"]},"e":["dr phillips center"]}
   ]
 }
