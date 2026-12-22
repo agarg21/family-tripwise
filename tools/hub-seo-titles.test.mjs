@@ -50,7 +50,8 @@ test("ski title names lift ticket prices only while the page shows them, and cou
 test("deal hub titles stay short on any day", () => {
   const checks = readDealChecks();
   // From the newest check read on; Dec 28 is the first day only the later-offer fallback is open on the Black Friday page.
-  const newest = checks.map((c) => c.observed_on).sort().at(-1);
+  // A check's sources can be read a day after its main page (scored_on is the latest), so take the later of both.
+  const newest = checks.flatMap((c) => [c.observed_on, c.score?.scored_on].filter(Boolean)).sort().at(-1);
   for (const day of [newest, ...["2026-12-28", "2027-01-10"].filter((d) => d > newest)]) {
     for (const html of [dealsHubPage(checks, day), blackFridayPage(checks, day)]) {
       const title = titleOf(html);
