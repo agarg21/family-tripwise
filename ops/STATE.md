@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-22 transactions=15
-run: none
+run: {id: 2026-12-22T21:04:13Z, started_at: 2026-12-22T21:04:13Z}
 last_public_release: b24eec8a 12-22 G16 trend: NYC Christmas page storm line (NWS Dec 22: flood watch, wind advisory, gusts ~47 mph Dec 24; Christmas Day 30% rain a.m.), Dec 24-25 row "a carousel, if dry"; before: 56cfdf21
 active: none
 
