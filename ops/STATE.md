@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-22 transactions=9
-run: {id: 2026-12-22T14:04Z, started_at: 2026-12-22T14:04Z}
+today: 2026-12-22 transactions=10
+run: none
 last_public_release: 56cfdf21 12-22 G16: theme-park Christmas page, Six Flags Great Adventure Dec 24 likely 1-7 p.m., Dec 25 likely closed; before: 51969686
 active: none
 
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 54 of 151 in 12-21 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-22 14Z run (Dec 22 ET) G16 trend flags t-c4bcfc1ae9 and t-b1c9ee46ac dropped, no page change: NYC '8.1 million holiday visitors' is NYC Tourism's season forecast (press release), no new crowd rule or date, and the NYC Christmas page already says we have no crowd data of our own; Lake Eola Heights garden tour is private gardens in spring (blocker). NEXT: G05 Dec 23 (SFGA deal post Dec 24); HOLDS due list (15).
 - 12-22 13Z run (Dec 22 ET) G16 trend flag t-2dc1a0d8e4 dropped, no page change: Cocoa Beach Surfing Santas (Dec 24) at risk over wind and rain; city meets 5 p.m. Dec 22 to decide (WFTV, Space Coast Daily, Dec 22); not on our pages, about an hour from Orlando, so no add. NEXT: G05 Dec 23 (SFGA deal post Dec 24); HOLDS due list (15).
 - 12-22 12Z run (Dec 22 ET) G16 HOLDS re-read live 56cfdf21: SFGA official page (Dec 22) still no Christmas hours; park.fan + Haunted Attraction Network (Dec 16) give Dec 24 1-7 p.m., Dec 25 closed -> 'Likely'; Disney sell-outs no newer report. Reviews: integrity PASS_WITH_P3, persona 4.0 (clarity 4/5/4), design 4.0. P3s: 'Likely closed' bullet to say 'Christmas Day'; Dec 24 could read 'Open' (park says so). Windham/Killington tubing QA warnings are lookahead only: pages self-retire (checked Dec 27-Jan 3). NEXT: trend flag t-2dc1a0d8e4 (Cocoa Beach Surfing Santas may be cancelled; not on our pages); G05 Dec 23.
-- 12-22 11Z run (Dec 22 ET) G05 sweep live 51969686: Dec 23 queue = SA noon NYE ($10 a child), DC Ankylosaurus skull (free, on view to Jan 3), Epic passes (price per news sites); 13 repeats/holds skipped with reasons. SF Great Adventure Gold-at-Silver re-read: $95, ends 12/27, $39 tickets unchanged; dates only (4 deal pages, D4 staleness). Reviews: integrity FAIL (P2 Epic price unlabelled) -> PASS_WITH_P3; persona 4.0-4.27, design 4.0-4.14. NEXT: G05 Dec 23 (SFGA deal post Dec 24); seo-qa: Windham/Killington tubing dates fail Dec 26/28.
