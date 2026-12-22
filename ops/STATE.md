@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-21 transactions=20
-run: {id: 2026-12-22T02:03Z, started_at: 2026-12-22T02:03Z}
+today: 2026-12-21 transactions=21
+run: none
 last_public_release: 7bc596cc 12-21 Boston ski page: Wachusett Ski Train weekends from Dec 26; before: d355376a
 active: none
 
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 54 of 151 in 12-21 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-22 02Z run (Dec 21 ET) G16 trend flags, no page change: Secret NYC's "$19 Dyker Heights tour" is a DIY visit (subway + pastries), no operator or booking; the NYC page already has the free card and the dated $35/$75 tour line. Harlem toy store gift-card giveaway: one-off, not an outing. docs/research/nyc-dyker-diy-harlem-toys-trend-check-2026-12-22.md. NEXT: Dec 22 after 06:00 ET G05 sweep; then G16 calendar / P3s.
 - 12-22 01Z run (Dec 21 ET) G16 trend flags, no page change: CBS NY Christmas Eve weather video matches the NYC page's NWS rain line (read Dec 21; re-read Dec 23); CBS travel video and a sponsored SA Report story are not outings. docs/research/nyc-weather-sa-sponsored-trend-check-2026-12-22.md. HOLDS trimmed. NEXT: Dec 22 after 06:00 ET G05 sweep; then G16 calendar / P3s.
 - 12-22 00Z run (Dec 21 ET) G16 trend flag, no page change: SA Current's New Year's Eve restaurants/bars list is adult dinners and parties; its one family event (Rock the Clock, The Rock at La Cantera) is already on the SA table. docs/research/san-antonio-nye-restaurants-trend-check-2026-12-22.md. NEXT: Dec 22 after 06:00 ET G05 sweep; then G16 calendar / P3s.
-- 12-21 23Z run (Dec 21 ET) G16 trend flags, no page change: News 6's Orlando New Year's list adds Pinstripes (11-1) and Kings (2-5) Noon Year's parties at $35 a head, neither confirmed on an official page (Pinstripes page still says 'Ring in 2026'); rest already on the page. WESH travel-tips flag: no outing. docs/research/orlando-nye-trend-check-2026-12-21.md. NEXT: Dec 22 after 06:00 ET G05 sweep; then G16 calendar / P3s.
