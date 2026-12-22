@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-22 transactions=17
-run: {id: 2026-12-22T23:05Z, started_at: 2026-12-22T23:05Z}
+today: 2026-12-22 transactions=18
+run: none
 last_public_release: 5da1a8f7 12-22 G16 trend: Winter Park college band parade Mon Dec 28, 3:30 p.m. on /this-week/ (city release Nov 10, read Dec 22; road closure and teams labelled Bungalower); before: b24eec8a
 active: none
 
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 58 of 154 in 12-22 snapshot (28 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-22 23Z run (Dec 22 ET) G09w Great Wolf flag ("GOVX Offer", "Savings for Those Who Serve.") closed, no page change: heroes page (official) has no GOVX text; Howling Heroes up to 40% off for ID.me-verified groups, no price or dates (docs/research/great-wolf-govx-flag-2026-12-22.md). NEXT: G05 Dec 23; HOLDS FORECAST Dec 23.
 - 12-22 22Z run (Dec 22 ET) G16 normal trend flags dropped (5): DC Signature Theatre Secret Garden (official page Dec 22: runs Dec 8-Feb 21 in Arlington, no price posted, ages 8+, under-6 not admitted, 2.5 h: no family-of-4 cost, not new); Chicago airport rush (forecast lines ride HOLDS FORECAST); Harlem toy-store giveaway (local, no visitor action); SA tamale preorders (one shop); Orlando 2026 theme-park recap (no date or action). No page change. GSC pointer + scoreboard moved to 12-22 snapshot. NEXT: G05 Dec 23; HOLDS FORECAST Dec 23.
 - 12-22 21Z run (Dec 22 ET) G16 normal trend flag live 5da1a8f7: Winter Park Pop-Tarts Bowl Parade of Bands Mon Dec 28, 3:30 p.m. (City of Winter Park release, docs/research/orlando-winter-park-parade-of-bands-2026-12-22.md) on /this-week/. Persona 3.67 (clarity 4/4/4), design 4.0, integrity PASS_WITH_P3 after a P2 fix (cheerleaders/mascots now credited to Bungalower). NEXT: normal trend flags (5 left); G05 Dec 23.
-- 12-22 20Z run (Dec 22 ET) G16 high trend flag (NYC storm; 3 NYC flags dropped) live b24eec8a: NWS Lower Manhattan point forecast (2:11 p.m. Dec 22; docs/research/nyc-christmas-storm-forecast-2026-12-22.md) now lists a flood watch and wind advisory; page line updated, Christmas Day now 30% rain before 1 p.m. Persona 4.1 (clarity 4/4/4), design 4.14, integrity PASS_WITH_P3. NEXT: normal trend flags (6 left); G05 Dec 23; HOLDS FORECAST Dec 23.
