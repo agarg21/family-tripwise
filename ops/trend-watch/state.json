@@ -41,14 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l46c5526c42c7": "2026-12-22T03:00Z",
-    "t3dc24a86d295": "2026-12-22T03:00Z",
-    "l9b18edca8fc8": "2026-12-22T03:00Z",
-    "t7e62c49ea349": "2026-12-22T03:00Z",
-    "l397dc9c7a3ee": "2026-12-22T03:00Z",
-    "tb27c87f75a52": "2026-12-22T03:00Z",
-    "l9e1ff82e52b9": "2026-12-22T03:00Z",
-    "t302e096c7088": "2026-12-22T03:00Z",
     "l836c1f0881d8": "2026-12-22T12:00Z",
     "t367912cfe4f9": "2026-12-22T12:00Z",
     "la026f0d24a01": "2026-12-22T12:00Z",
@@ -546,9 +538,12 @@
     "l71ca6ef515d0": "2026-12-27T01:00Z",
     "tcb0c446babb9": "2026-12-27T01:00Z",
     "lc3940f85d906": "2026-12-27T01:00Z",
-    "t09a4a9b2b759": "2026-12-27T01:00Z"
+    "t09a4a9b2b759": "2026-12-27T01:00Z",
+    "l8e00e06900be": "2026-12-27T04:00Z",
+    "t965543a5ee04": "2026-12-27T04:00Z"
   },
   "recent": [
+    {"k":"8e00e06900be","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/22/viral-video-blasts-san-antonio-zoos-ultra-exclusive-pricing-of-the-ralston-venue/","h":"Viral video blasts San Antonio Zoo's 'ultra-exclusive' pricing of The Ralston venue","p":"2026-12-22T03:50Z","fs":"2026-12-22T04:04Z","t":"2026-12-22T03:50Z","s":5,"g":{"fit":["city:San Antonio","topic:zoo"],"novelty":["published<24h"],"actionable":["place:san antonio zoo"]},"b":["viral"],"e":["san antonio zoo"],"f":"t-aafc70b386","pr":"normal"},
     {"k":"6890f3f3d4aa","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/dyker-heights-christmas-lights-19-nyc-walking-tour/","h":"Dyker Heights Christmas lights $19 NYC walking tour","p":"2026-12-22T01:00Z","fs":"2026-12-22T01:04Z","t":"2026-12-22T01:00Z","s":7,"g":{"fit":["city:New York City","topic:christmas lights"],"novelty":["first","published<24h"],"actionable":["price:$1"]},"f":"t-31ac6faab9","pr":"normal"},
     {"k":"c3940f85d906","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/weather/2026/12/21/severe-weather-possible-tornadoes-holiday-week-forecast-chicago-area","h":"Severe weather, possible tornadoes in forecast for Chicago area just before Christmas","p":"2026-12-22T00:51Z","fs":"2026-12-22T01:04Z","t":"2026-12-22T00:51Z","s":4,"g":{"fit":["city:Chicago","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"28080c231736","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/usaa-employees-season-of-sharing-sponsored/","h":"USAA employees spread hope and holiday cheer through Season of Sharing","p":"2026-12-22T00:00Z","fs":"2026-12-22T00:04Z","t":"2026-12-22T00:00Z","s":7,"g":{"fit":["city:San Antonio","topic:holiday"],"novelty":["first","2026","published<24h"],"actionable":["date:december 21"]},"f":"t-a00b79790c","pr":"normal"},
