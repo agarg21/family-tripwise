@@ -6,8 +6,8 @@
       "source_sig": "d3df1a793506eadd",
       "status": "ok",
       "headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
-      "signal_hash": "f2427e00d92cfa32d1023e03db57f5f0",
-      "set_hash": "2d81a7b1093bd471c6133db8f0d4bf0e",
+      "signal_hash": "9611399bb57e5fa319728dcca07a47bd",
+      "set_hash": "a3ce299771322d0e59899ef4b3ec4b6e",
       "signal": [
         "Enjoy special perks and savings made just for Crown & Anchor Society members. Offers ends Jan 4, 2027.",
         "Redeem cruise credit",
@@ -16,15 +16,14 @@
         ", and provides 60% off the cruise fare of the second guest booked in the same stateroom as the first, full fare paying guest.",
         "Free 3rd & 4th",
         "and provides $0 cruise fare on third and fourth guests. Taxes, fees, and port expenses are additional and apply to all guests.",
-        "and provides instant savings, varying by stateroom category booked, sailing length as follows: 5 nights or less, savings of as follows: $25 USD for Interior & …",
+        "and provides instant savings, varying by stateroom category booked, sailing length as follows: 5 nights or less, savings of as follows: $25 USD for Interior, O…",
+        "$50 USD for Suites; 6 nights or longer, savings of $50 USD for Interior, Ocean View, and Balconies, and $150 USD for Suites.",
         ", and provides an instant savings per stateroom, varying by stateroom category booked, sailing length as follows: 5 nights or less, savings of $125 USD for Ins…",
-        "BOGO60, Free 3rd & 4th, Europe & Alaska Kicker",
-        "are combinable with each other, as well as promotional OBCs, Next Cruise offers instant savings, restricted discounts (for example, Seniors, Residents, Militar…",
-        "BOGO60, Free 3rd & 4th, and Europe & Alaska Kicker"
+        "BOGO60, Free 3rd & 4th, Caribbean Kicker"
       ],
-      "line_hashes": "3e6590f8 93cf0bbb 2c8978ef 1a4e31ee 80488761 b8e6d519 3ca2678a b0e6e748 831c72e8 430f3288 35e9c012 8c81f8cd c906c2bf bd6f2774 07674471 3232e6c7 3394a2d9 74ac894b 9fb3fdf5 c258f2e8 1a30c8f7 88c1465e b3216e06 c8acd7ce e5aa3f9a e184415f 66eba39e ad03c09d b558db64 29fc4b43 88a7ee38 5a5c4160 20111022 ff1a5c4d 945902bc 812f0bd2 d5b151d1",
+      "line_hashes": "3e6590f8 93cf0bbb 2c8978ef 1a4e31ee 80488761 b8e6d519 3ca2678a 043f49b6 c196dcc1 831c72e8 7a56e073 35e9c012 77e6e792 c906c2bf bd6f2774 88c1465e 3232e6c7 3394a2d9 74ac894b 9fb3fdf5 c258f2e8 1a30c8f7 76254cad b3216e06 c8acd7ce e5aa3f9a e184415f 66eba39e ad03c09d b558db64 29fc4b43 88a7ee38 5a5c4160 20111022 945902bc 812f0bd2 d5b151d1",
       "first_seen_at": "2026-10-29T18:59:45.734Z",
-      "changed_at": "2026-12-21T19:11:14.101Z"
+      "changed_at": "2026-12-22T09:08:21.316Z"
     },
     "great-wolf-deals": {
       "url": "https://www.greatwolf.com/deals",
@@ -242,13 +241,13 @@
       "source_sig": "77e2e1036f4cfd00",
       "status": "ok",
       "headline": "Terms & Conditions",
-      "signal_hash": "308a39559246f95d20acb2980897d92d",
-      "set_hash": "9b7a4ffa95655c3f3e1f0742903f5713",
+      "signal_hash": "9a6b841c958bbf88e8120ffc1cc8fd4c",
+      "set_hash": "5aec477f183c556f48777a03edb56ad7",
       "signal": [
         "Free at Sea",
         "Free at Sea Plus",
         "50% Off All Cruises",
-        "Up to $500 USD Onboard Credit Per Stateroom",
+        "Up to $1,000 USD Off Per Stateroom",
         "Buy Airfare for First Guest, Second Guest Flies Free",
         "One Extra Latitudes Point Per Night",
         "CruiseNext Credit",
@@ -262,9 +261,9 @@
         "Guest cannot substitute or customize this offer. All guests in stateroom must choose same offer.",
         "Offer is for new individual FIT reservations."
       ],
-      "line_hashes": "120ff0bc ea73afdb 09dffffc be31efde 669dea5a 5b2c065a 8d2cb7bf b5a7a9d3 eff116c5 33b287db c84575a1 097552fe 2798c09e 75d7dd8f bd883fa2 9975f25b 1ac5b16d cf68b688 243033e8 d8112d11 5cc43fbf d7d0d258 5016e184 42544891 2595715f bd289221 b4f9b9ff 6c35acff 6a82aba4 9f83859d 760fb21b 332ed0d2 855aa89c 5aee165d d8c97310 a4f43618 384c758a 75cf5582 7d5f875d 0e99f873 0f6b1e56 8d16b67a fc230b58 93cd9605 540e0a79 86cbd52b c6814d66 84dd7816 5d41270c 2276d9cc 9fc46036 cf3dc06f db67d718 03f909d2 b84273d9 3dd0b88b 7fad488d 59f787f6 e07542ce 6f908a39",
+      "line_hashes": "120ff0bc ea73afdb 09dffffc 9696fb1d 669dea5a 5b2c065a 8d2cb7bf b5a7a9d3 eff116c5 33b287db c84575a1 097552fe 2798c09e 75d7dd8f bd883fa2 9975f25b 1ac5b16d cf68b688 243033e8 d8112d11 5cc43fbf d7d0d258 5016e184 42544891 2595715f bd289221 b4f9b9ff 6c35acff 6a82aba4 9f83859d 760fb21b 332ed0d2 855aa89c 5aee165d d8c97310 a4f43618 384c758a 75cf5582 7d5f875d 0e99f873 0f6b1e56 8d16b67a fc230b58 93cd9605 540e0a79 86cbd52b c6814d66 84dd7816 5d41270c 2276d9cc 9fc46036 cf3dc06f db67d718 03f909d2 b84273d9 3dd0b88b 7fad488d 59f787f6 e07542ce 6f908a39",
       "first_seen_at": "2026-10-29T18:59:56.060Z",
-      "changed_at": "2026-12-16T01:22:07.518Z"
+      "changed_at": "2026-12-22T09:08:28.868Z"
     },
     "msc-deals": {
       "url": "https://www.msccruisesusa.com/deals",

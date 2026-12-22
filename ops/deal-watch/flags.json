@@ -1,4 +1,47 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": []
+  "flags": [
+    {
+      "source_id": "royal-caribbean-promotion-terms",
+      "operator": "Royal Caribbean",
+      "url": "https://www.royalcaribbean.com/terms-and-conditions/promotions?country=USA",
+      "check_id": "royal-caribbean-kids-sail-free",
+      "kind": "changed",
+      "detected_at": "2026-12-22T09:08:21.316Z",
+      "previous_headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
+      "headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
+      "added": [
+        "and provides instant savings, varying by stateroom category booked, sailing length as follows: 5 nights or less, savings of as follows: $25 USD for Interior, O…",
+        "$50 USD for Suites; 6 nights or longer, savings of $50 USD for Interior, Ocean View, and Balconies, and $150 USD for Suites.",
+        "BOGO60, Free 3rd & 4th, Caribbean Kicker",
+        "BOGO60, Free 3rd & 4th, and Caribbean Kicker",
+        "Escape Soon & Save More Loyalty"
+      ],
+      "removed": [
+        "and provides instant savings, varying by stateroom category booked, sailing length as follows: 5 nights or less, savings of as follows: $25 USD for Interior & …",
+        "BOGO60, Free 3rd & 4th, Europe & Alaska Kicker",
+        "BOGO60, Free 3rd & 4th, and Europe & Alaska Kicker"
+      ],
+      "added_count": 5,
+      "removed_count": 5
+    },
+    {
+      "source_id": "ncl-promotion-terms",
+      "operator": "Norwegian Cruise Line",
+      "url": "https://www.ncl.com/cruise-deals/promotion-terms",
+      "check_id": "norwegian-free-2nd-guest-3rd-4th-free",
+      "kind": "changed",
+      "detected_at": "2026-12-22T09:08:28.868Z",
+      "previous_headline": "Terms & Conditions",
+      "headline": "Terms & Conditions",
+      "added": [
+        "Up to $1,000 USD Off Per Stateroom"
+      ],
+      "removed": [
+        "Up to $500 USD Onboard Credit Per Stateroom"
+      ],
+      "added_count": 1,
+      "removed_count": 1
+    }
+  ]
 }
