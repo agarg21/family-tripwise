@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-22 transactions=0
-run: {id: 2026-12-22T05:04Z, started_at: 2026-12-22T05:04Z}
+today: 2026-12-22 transactions=1
+run: none
 last_public_release: 7dc5073e 12-22 Las Vegas ski page: both hills open in Christmas week, holiday hours; before: 30cf2692
 active: none
 
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 54 of 151 in 12-21 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-22 05Z run (Dec 22 ET) G16 trend flag t-aafc70b386, no page change: SA Zoo "The Ralston" is a booked-events venue (weddings, galas; no zoo access, no prices posted), not a family outing; zoo admission unaffected. docs/research/sa-zoo-ralston-trend-check-2026-12-22.md. NEXT: Dec 22 after 06:00 ET G05 sweep (Dec 23 posts); HOLDS due 17 (Harry Potter forest re-read ON Dec 22).
 - 12-22 04Z run (Dec 21 ET) G16 LV ski Christmas week live 7dc5073e: Lee Canyon open (Dec 21: 5/7 lifts, 22/34 trails; open daily incl. holidays 9-4), Brian Head open via daily code read (73/73; lifts 9:30-4, night skiing as of Dec 18, no holiday hours); 'Christmas week' bullet replaces stale 'last read Dec 14' line. Reviews: integrity PASS_WITH_P3, persona 4.17 (clarity 5/4/4), design 4.29 (first screen 5). Calendar row 12 now covers all 5 ski cities. NEXT: trend flag t-aafc70b386 (SA Zoo Ralston pricing), then Dec 22 after 06:00 ET G05 sweep.
 - 12-22 03Z run (Dec 21 ET) G16 Boston ski Christmas week live 30cf2692: Wachusett (opened Dec 20; Eve 8-4, Day 4-9:30 p.m., NYE to midnight) and Pats Peak (9-4 to Dec 24, closed Dec 25) lead as open; Blue Hills and Nashoba not open (OnTheSnow: about Dec 26); answer box Pats Peak Mon-Thu $218 to Dec 24; Saturday prices Dec 26-Jan 1. Reviews: integrity PASS_WITH_P3, persona 3.75 (clarity 4/4/4), design 3.71 (first screen 4). docs/research/boston-ski-open-status-2026-12-22.md. NEXT: Dec 22 after 06:00 ET G05 sweep.
-- 12-22 02Z run (Dec 21 ET) G16 trend flags, no page change: Secret NYC's "$19 Dyker Heights tour" is a DIY visit (subway + pastries), no operator or booking; the NYC page already has the free card and the dated $35/$75 tour line. Harlem toy store gift-card giveaway: one-off, not an outing. docs/research/nyc-dyker-diy-harlem-toys-trend-check-2026-12-22.md. NEXT: Dec 22 after 06:00 ET G05 sweep; then G16 calendar / P3s.
