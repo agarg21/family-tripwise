@@ -3,8 +3,8 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-22 transactions=13
-run: none
-last_public_release: 56cfdf21 (live sha 4c508d38, ops-only) 12-22 G16: theme-park Christmas page, Six Flags Great Adventure Dec 24 likely 1-7 p.m., Dec 25 likely closed; before: 51969686
+run: {id: 2026-12-22T19:04:26Z, started_at: 2026-12-22T19:04:26Z}
+last_public_release: 56cfdf21 (live sha b0050585, resort-status) 12-22 G16: theme-park Christmas page, Six Flags Great Adventure Dec 24 likely 1-7 p.m., Dec 25 likely closed; before: 51969686
 active: none
 
 ## Holds (what, unblock)
