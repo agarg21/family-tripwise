@@ -13400,8 +13400,15 @@
           "href": "#lidl-holiday-markets-ny-nj"
         },
         {
+          "from": "2026-12-22",
+          "until": "2026-12-27",
+          "name": "Harry Potter forest trail",
+          "text": "in Westchester, outside the city (car needed). Still marked 20% off on Dec 21, though the page says the offer ended Dec 20: ≈ $128 for 4 with the Family Bundle; the calendar shows $32 a ticket on most nights to Dec 31 ($38 Sat Dec 26), no price shown for Dec 24-25. Parking $15 (ticket page, Dec 21).",
+          "href": "#hp-forbidden-forest"
+        },
+        {
           "from": "2026-12-15",
-          "until": "2026-12-22",
+          "until": "2026-12-21",
           "name": "Harry Potter forest trail",
           "text": "tickets for the Westchester trail are on sale, marked about 20% off: from ≈ $128 for 4, but most nights cost more. Parking $15 (ticket page, Dec 15).",
           "href": "#hp-forbidden-forest"
@@ -15458,7 +15465,7 @@
           "table_name": "Harry Potter Forbidden Forest",
           "place": "Franklin D. Roosevelt State Park, Yorktown Heights, Westchester (north of the city, off Taconic State Parkway exit 16)",
           "table_place": "Yorktown Heights, NY, outside the city",
-          "dates": "Open now to Jan 3, 2027, per the ticket page; timed entries start between 5:15 and 8:30 p.m. Its calendar showed no price for Dec 24 or 25 on Dec 15, so check before planning on Christmas.",
+          "dates": "Open now to Jan 3, 2027, per the ticket page; timed entries start between 5:15 and 8:30 p.m. Its calendar showed no price for Dec 24 or 25 on Dec 21, so check before planning on Christmas.",
           "table_when": "Now to Jan 3, evenings",
           "answer_when": "now to Jan 3, evenings",
           "start_on": "2026-12-04",
@@ -15466,33 +15473,24 @@
           "free": false,
           "cost_low": 128,
           "cost_high": 128,
-          "cost_basis": "4 Family Bundle tickets at the $31.90 sale price (at most 2 adults); most nights cost more",
-          "table_cost_note": "sale price; most nights cost more; parking $15 online",
+          "cost_basis": "4 Family Bundle tickets at the $31.92 sale price (at most 2 adults); the sale may end any time",
+          "table_cost_note": "sale price, may end any time; parking $15 online",
           "cost_priced": [
-            "On Dec 15 the ticket page showed the Family Bundle at $31.90 a person (at least 4 tickets, at most 2 adults), adults $37.90 and children under 16 $29.90, marked about 20% off with no end date; under 3 free. It says no booking fees. A second listing (Dec 13 copy) showed higher prices: adult $45.90, child $36.90, bundle $37.90 a person.",
+            "On Dec 21 the ticket page showed the Family Bundle at $31.92 a person (at least 4 tickets, at most 2 adults), adults $37.52 and children under 16 $30.32, all marked 20% off. The same page says that offer was valid until Sun Dec 20, so the sale may end any time. It says no booking fees.",
             {
-              "text": "Prices change by date and the page doesn't say which ticket its calendar prices are for: $46 on most nights (Dec 18, 21-23, 27-30), $52 on Sat Dec 19 and 26, and only $28 on Dec 17 and $32 on Dec 20 and 31.",
-              "until": "2026-12-17"
-            },
-            {
-              "text": "Prices change by date and the page doesn't say which ticket its calendar prices are for: $46 on most nights (Dec 18, 21-23, 27-30), $52 on Sat Dec 19 and 26, and $32 only on Dec 20 and 31.",
-              "from": "2026-12-18",
-              "until": "2026-12-18"
-            },
-            {
-              "text": "Prices change by date and the page doesn't say which ticket its calendar prices are for: $46 on most nights (Dec 21-23, 27-30), $52 on Sat Dec 19 and 26, and $32 only on Dec 20 and 31.",
-              "from": "2026-12-19",
-              "until": "2026-12-19"
-            },
-            {
-              "text": "Prices change by date and the page doesn't say which ticket its calendar prices are for: $46 on most nights (Dec 21-23, 27-30), $52 on Sat Dec 26, and $32 only on Dec 20 and 31.",
-              "from": "2026-12-20",
-              "until": "2026-12-20"
-            },
-            {
-              "text": "Prices change by date and the page doesn't say which ticket its calendar prices are for: $46 on most nights (Dec 21-23, 27-30), $52 on Sat Dec 26, and $32 only on Dec 31.",
+              "text": "Prices change by date and the page doesn't say which ticket its calendar prices are for: $32 on most nights (Dec 22-23, 27-31) and $38 on Sat Dec 26; none shown for Dec 24-25 or January.",
               "from": "2026-12-21",
-              "until": "2026-12-22"
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Prices change by date and the page doesn't say which ticket its calendar prices are for: $38 on Sat Dec 26 and $32 on Dec 27-31; none shown for Christmas Day or January.",
+              "from": "2026-12-24",
+              "until": "2026-12-26"
+            },
+            {
+              "text": "Prices change by date and the page doesn't say which ticket its calendar prices are for: $32 on Dec 27-31; none shown for January.",
+              "from": "2026-12-27",
+              "until": "2026-12-27"
             }
           ],
           "cost_note": "Entry is by timed ticket booked online; the organiser's page urges booking before times sell out.",
@@ -15507,7 +15505,7 @@
           "observed_on": "2026-12-04",
           "sources": [
             {
-              "label": "Fever ticket page: Harry Potter: A Forbidden Forest Experience, New York (read Dec 15)",
+              "label": "Fever ticket page: Harry Potter: A Forbidden Forest Experience, New York (read Dec 21)",
               "url": "https://feverup.com/m/746151"
             },
             {
@@ -15529,8 +15527,8 @@
           ],
           "extra_stale": "Parking (cheaper booked online ahead), food and drinks.",
           "cost_from": true,
-          "price_observed_on": "2026-12-15",
-          "price_until": "2026-12-22"
+          "price_observed_on": "2026-12-21",
+          "price_until": "2026-12-27"
         },
         {
           "id": "westchester-winter-wonderland",

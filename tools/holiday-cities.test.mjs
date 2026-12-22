@@ -253,17 +253,21 @@ test("NYC: published prices, what's free, and passed sessions leave", () => {
   assert.doesNotMatch(bz("2026-12-18"), /\$29\.95|≈ \$90/);
   assert.match(bz("2027-01-03"), /≈ \$142/);
   assert.match(bz("2027-01-03"), /parking \$22/);
-  // Harry Potter forest (Fever ticket page re-read Dec 15): from 4 x $31.90 Family Bundle; calendar dates step down as they pass.
-  assert.equal(n["hp-forbidden-forest"].cost_low, Math.round(4 * 31.9));
+  // Harry Potter forest (Fever ticket page re-read Dec 21): from 4 x $31.92 Family Bundle; calendar dates step down as they pass.
+  assert.equal(n["hp-forbidden-forest"].cost_low, Math.round(4 * 31.92));
   assert.equal(n["hp-forbidden-forest"].cost_from, true);
   const hp = (day) => holidayCityPage("new-york-city", data, day).match(/<article id="hp-forbidden-forest"[\s\S]*?<\/article>/)[0];
-  assert.match(hp("2026-12-15"), /\$28 on Dec 17/);
-  for (const day of ["2026-12-15", "2026-12-18", "2026-12-20", "2026-12-21"]) assert.match(hp(day), /\$46 on most nights/, day);
-  assert.doesNotMatch(hp("2026-12-18"), /Dec 17/);
-  for (const day of ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]) assert.equal(hp(day).match(/on most nights/g).length, 1, day);
-  // A sale with no posted end: its prices leave a week after the read.
-  assert.match(hp("2026-12-22"), /From ≈ \$128/);
-  assert.doesNotMatch(hp("2026-12-23"), /\$(31|46|52|128)/);
+  for (const day of ["2026-12-22", "2026-12-23"]) {
+    assert.match(hp(day), /\$32 on most nights \(Dec 22-23, 27-31\)/, day);
+    assert.equal(hp(day).match(/on most nights/g).length, 1, day);
+  }
+  assert.match(hp("2026-12-22"), /valid until Sun Dec 20, so the sale may end any time/);
+  for (const day of ["2026-12-24", "2026-12-26"]) assert.match(hp(day), /\$38 on Sat Dec 26 and \$32 on Dec 27-31/, day);
+  assert.match(hp("2026-12-27"), /\$32 on Dec 27-31/);
+  assert.doesNotMatch(hp("2026-12-27"), /\$38/);
+  // The posted sale end has passed: its prices leave a week after the Dec 21 read.
+  assert.match(hp("2026-12-27"), /From ≈ \$128/);
+  assert.doesNotMatch(hp("2026-12-28"), /\$(31|32|37|38|128)/);
   const stale = holidayCityPage("new-york-city", data, "2027-01-19").match(/<main[\s\S]*<\/main>/)[0]; // 31 days after the newest NYC price reads (Dec 19: the Museum of the City of New York)
   assert.doesNotMatch(stale, /\$\d/);
   assert.match(stale, /Free with your own skates/);
