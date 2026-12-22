@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-22 transactions=17
-run: none
+run: {id: 2026-12-22T23:05Z, started_at: 2026-12-22T23:05Z}
 last_public_release: 5da1a8f7 12-22 G16 trend: Winter Park college band parade Mon Dec 28, 3:30 p.m. on /this-week/ (city release Nov 10, read Dec 22; road closure and teams labelled Bungalower); before: b24eec8a
 active: none
 
