@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-22 transactions=14
-run: {id: 2026-12-22T20:05:16Z, started_at: 2026-12-22T20:05:16Z}
-last_public_release: 56cfdf21 (live sha b0050585, resort-status) 12-22 G16: theme-park Christmas page, Six Flags Great Adventure Dec 24 likely 1-7 p.m., Dec 25 likely closed; before: 51969686
+today: 2026-12-22 transactions=15
+run: none
+last_public_release: b24eec8a 12-22 G16 trend: NYC Christmas page storm line (NWS Dec 22: flood watch, wind advisory, gusts ~47 mph Dec 24; Christmas Day 30% rain a.m.), Dec 24-25 row "a carousel, if dry"; before: 56cfdf21
 active: none
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 54 of 151 in 12-21 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-22 20Z run (Dec 22 ET) G16 high trend flag (NYC storm; 3 NYC flags dropped) live b24eec8a: NWS Lower Manhattan point forecast (2:11 p.m. Dec 22; docs/research/nyc-christmas-storm-forecast-2026-12-22.md) now lists a flood watch and wind advisory; page line updated, Christmas Day now 30% rain before 1 p.m. Persona 4.1 (clarity 4/4/4), design 4.14, integrity PASS_WITH_P3. NEXT: normal trend flags (6 left); G05 Dec 23; HOLDS FORECAST Dec 23.
 - 12-22 19Z run (Dec 22 ET) HOLDS LV Summerlin re-read (summerlin.com/holidays/, docs/research/lv-summerlin-christmas-hours-2026-12-22.md): rink, train and Santa hours for Dec 24-25 still unposted (shops 9-6 Dec 24, closed Dec 25); page already says so. No page change; LV hold now Jan 4 (prices hide Jan 11-15). NEXT: G05 Dec 23; HOLDS due list (13).
 - 12-22 18Z run (Dec 22 ET) G09w 2 SeaWorld Orlando flags dropped, no page change: Reindeer Run link gone (participant offer, ended Dec 20 as stated); new "free Serengeti Safari or Dolphin Encounter" is a Platinum Pass perk, not Fun Card. Fun Card still $104.99 (banner file "endsdic25", Dec 22/24-26 blocked out): not re-listed for 3 days. NEXT: G05 Dec 23; HOLDS due list.
-- 12-22 17Z run (Dec 22 ET) Muse 12-22 answered (reviews/responses/2026-12-22-response.md): White Pass is the page that left the index (GSC, crawled Dec 13; no change ours); A7 branch abandoned if no answer by Jan 4; BF label 'Earliest firm deadline' stays the open P3. No page change. NEXT: G09w 2 SeaWorld Orlando flags; G05 Dec 23; HOLDS due list.
