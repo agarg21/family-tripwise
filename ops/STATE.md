@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-21 transactions=19
-run: {id: 2026-12-22T01:04:05Z, started_at: 2026-12-22T01:04:05Z}
+today: 2026-12-21 transactions=20
+run: none
 last_public_release: 7bc596cc 12-21 Boston ski page: Wachusett Ski Train weekends from Dec 26; before: d355376a
 active: none
 
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 54 of 151 in 12-21 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-22 01Z run (Dec 21 ET) G16 trend flags, no page change: CBS NY Christmas Eve weather video matches the NYC page's NWS rain line (read Dec 21; re-read Dec 23); CBS travel video and a sponsored SA Report story are not outings. docs/research/nyc-weather-sa-sponsored-trend-check-2026-12-22.md. HOLDS trimmed. NEXT: Dec 22 after 06:00 ET G05 sweep; then G16 calendar / P3s.
 - 12-22 00Z run (Dec 21 ET) G16 trend flag, no page change: SA Current's New Year's Eve restaurants/bars list is adult dinners and parties; its one family event (Rock the Clock, The Rock at La Cantera) is already on the SA table. docs/research/san-antonio-nye-restaurants-trend-check-2026-12-22.md. NEXT: Dec 22 after 06:00 ET G05 sweep; then G16 calendar / P3s.
 - 12-21 23Z run (Dec 21 ET) G16 trend flags, no page change: News 6's Orlando New Year's list adds Pinstripes (11-1) and Kings (2-5) Noon Year's parties at $35 a head, neither confirmed on an official page (Pinstripes page still says 'Ring in 2026'); rest already on the page. WESH travel-tips flag: no outing. docs/research/orlando-nye-trend-check-2026-12-21.md. NEXT: Dec 22 after 06:00 ET G05 sweep; then G16 calendar / P3s.
-- 12-21 22Z run (Dec 21 ET) G16 (live 7bc596cc): Boston ski page gives Wachusett's Ski Train (Sat/Sun from Dec 26: 9:21 a.m. arrival, 4:25/6:25 p.m. trains back; no shuttle price listed); Polar Kids booking still closed Dec 21, prices same. Mariachi flag closed (Tobin page unchanged, already on SA page). Windham tubing 'Dec 26' warning is lookahead only: until/after swap, rehearsal Dec 26-27 clean. Integrity PASS_WITH_P3, persona 4.25, design 4.29. NEXT: 2 Orlando trend flags (normal); Dec 22 after 06:00 ET G05 sweep.
