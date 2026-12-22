@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-22 transactions=6
-run: none
+run: {id: 2026-12-22T11:04:13Z, started_at: 2026-12-22T11:04:13Z}
 last_public_release: 2552821c 12-22 theme-park Christmas page: SeaWorld Orlando offers re-read Dec 22; before: 4fb7ce43
 active: none
 
