@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-22 transactions=12
-run: {id: 2026-12-22T17:03:52Z, started_at: 2026-12-22T17:03:52Z}
+run: none
 last_public_release: 56cfdf21 (live sha 4c508d38, ops-only) 12-22 G16: theme-park Christmas page, Six Flags Great Adventure Dec 24 likely 1-7 p.m., Dec 25 likely closed; before: 51969686
 active: none
 
@@ -14,7 +14,7 @@ active: none
 - Each run: read the Open list in ops/data-requests.md for lines the pages side must act on (SC1 to SC6 done).
 - Each run, before any ops commit: `node --test tools/ops-state.test.mjs` (QUEUE ≤12 KB; trim finished history, don't append).
 - ROLLOVER: Dec 28 block cleared 12-18 (b2415cbe, rehearsed clean): once the Six Flags offers end Dec 27 the Black Friday page shows the Disneyland resident ticket, marked "on sale since December 1" (`later_offers` in black-friday.json), until Jan 15. From Jan 16 the page has no $ again: needs A5 (`past_season.recap_approved`, persona 3.40 vs 3.5; reviews/responses/2026-12-15) or another priced deal. If Disney ends the ticket sooner, the block returns that day. Dec 24, 28 and Jan 4 rehearsed clean 12-21. Jan 15 red: HOLDS Jan 4 G18 line. Mondays: `node tools/rollover-rehearsal.mjs 3 7 14` (commit first; about 1.5 min a day).
-- Muse 12-11..12-21 answered (reviews/responses/; A3-A7/O55 open; O56 only Club Med, to about Jan 3). Unindexed 27 (12-21) = 21 resorts, /ski/, 3 SF Gold-at-Silver, Atlantis, Disneyland ticket; recompute with each snapshot from its .json (`gsc.priority_inspection.urls`, `indexed`). Size rule: holds-due prints headroom; a file under 10% left is trimmed in that run's ops commit (OWNER exempt until O55). Until O55: no new OWNER lines; owner asks go in that day's response "Asks".
+- Muse 12-11..12-22 answered (reviews/responses/; A3-A7/O55 open; O56 only Club Med, to about Jan 3). Unindexed 27 (12-21) = 21 resorts, /ski/, 3 SF Gold-at-Silver, Atlantis, Disneyland ticket; recompute with each snapshot from its .json (`gsc.priority_inspection.urls`, `indexed`). Size rule: holds-due prints headroom; a file under 10% left is trimmed in that run's ops commit (OWNER exempt until O55). Until O55: no new OWNER lines; owner asks go in that day's response "Asks".
 - P3 fixes (one per run): Six Flags GA Good to know merged (c299b84d; P3s: no test for the no-watch branch, 'so check Santa photos' wording); SD jungle-bells/wild-holidays observed_on Nov 1 older than any source (separate item: shifts clocks); BF soonest label "Earliest posted deadline" vs earlier unpriced line (persona P3: "Earliest priced deadline"). Ended deal pages: <title>/og:title ended marker; 4 v1 cruise ended pages onto the O54 template; one h1 label.
 - G05 sweep done Dec 22 (51969686), Dec 23 posts queued (3: SA Chicken N Pickle noon NYE, DC dinosaur skull, Epic passes). Next sweep Dec 23 after 06:00 ET (Dec 24 posts): Six Flags Great Adventure deal (re-read Dec 22, book by Dec 27) is eligible from Dec 24; SA Government Canyon hike and NYC Gantry (held) wait; SA noon balloon drop for Dec 28-30. First run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
@@ -23,7 +23,7 @@ active: none
 - GSC: newest snapshot 12-21, collected 19:50Z (data to Dec 19); scoreboard refreshed 12-21 20Z. Compare collected_at too: a file can be re-collected under the same name. Every run whose claim sees a newer ops/gsc-snapshots/*.md updates this pointer AND the scoreboard numbers in its ops commit.
 - Dated QA checks use the Eastern day (85451aba). Rehearsed clean: Dec 18, 20, 21, 26 (4f721197). Jan 14-15 red: January hotel samples and the PV example stay expire (HOLDS Jan 4/Jan 8), and one page loses a quality check.
 
-- PICKS 12-21 row 1 HELD: q/PICKS-1221-1 (827d7126, LEGOLAND NY ended page) waits for owner A7 (reviews/responses/2026-12-18): persona 4.00 without shareability, 3.60 with; integrity and design pass. If yes: merge main, regenerate, test, release, set the row's Status. Do not re-review or rebuild; picks are done until then.
+- PICKS 12-21 row 1 HELD: q/PICKS-1221-1 (827d7126, LEGOLAND NY ended page) waits for owner A7 (reviews/responses/2026-12-18): persona 4.00 without shareability, 3.60 with; integrity and design pass. If yes: merge main, regenerate, test, release, set the row's Status. Do not re-review or rebuild; picks are done until then. No answer by Jan 4: don't merge; row Status 'skip: no answer to A7' (Muse 12-22 Q6).
 
 ## Scoreboard (Mondays: newest ops/gsc-snapshots/*.md + live checks)
 | Metric | Baseline 2026-10-27 | Target 2026-11-13 |
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 54 of 151 in 12-21 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-22 17Z run (Dec 22 ET) Muse 12-22 answered (reviews/responses/2026-12-22-response.md): White Pass is the page that left the index (GSC, crawled Dec 13; no change ours); A7 branch abandoned if no answer by Jan 4; BF label 'Earliest firm deadline' stays the open P3. No page change. NEXT: G09w 2 SeaWorld Orlando flags; G05 Dec 23; HOLDS due list.
 - 12-22 16Z run (Dec 22 ET) HOLDS NYC St. John the Divine re-read (home page + Christmas Eve Eucharist page): Dec 24-25, Dec 31, Jan 1 visiting hours still unposted; home page also says timed tickets (paid/free conflict already on our card). No page change; hold moved to Dec 29 (/visit, NYE hours). NEXT: G05 Dec 23; HOLDS due list (14).
 - 12-22 15Z run (Dec 22 ET) G16 trend flags t-ccc26451eb, t-c7b1da0b89 (NYC Christmas Eve rain and wind; Secret NYC, CBS NY) dropped, no page change: NYC Christmas page already says rain (100%) and windy on Dec 24 with a rain plan, matching NWS (stored copy Dec 21: rain from Wed night, gusts to 43 mph, 1-2 in.). Dec 23 forecast re-read: check gust speeds and any wind advisory (news says up to 60 mph). NEXT: G05 Dec 23; HOLDS due list (15).
-- 12-22 14Z run (Dec 22 ET) G16 trend flags t-c4bcfc1ae9 and t-b1c9ee46ac dropped, no page change: NYC '8.1 million holiday visitors' is NYC Tourism's season forecast (press release), no new crowd rule or date, and the NYC Christmas page already says we have no crowd data of our own; Lake Eola Heights garden tour is private gardens in spring (blocker). NEXT: G05 Dec 23 (SFGA deal post Dec 24); HOLDS due list (15).
