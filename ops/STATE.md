@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-22 transactions=7
-run: {id: 2026-12-22T12:04:02Z, started_at: 2026-12-22T12:04:02Z}
-last_public_release: 51969686 12-22 G05: Dec 23 posts queued + SF Great Adventure deal re-read (pass page Dec 20, tickets Dec 22); before: 2552821c
+today: 2026-12-22 transactions=8
+run: none
+last_public_release: 56cfdf21 12-22 G16: theme-park Christmas page, Six Flags Great Adventure Dec 24 likely 1-7 p.m., Dec 25 likely closed; before: 51969686
 active: none
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 54 of 151 in 12-21 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-22 12Z run (Dec 22 ET) G16 HOLDS re-read live 56cfdf21: SFGA official page (Dec 22) still no Christmas hours; park.fan + Haunted Attraction Network (Dec 16) give Dec 24 1-7 p.m., Dec 25 closed -> 'Likely'; Disney sell-outs no newer report. Reviews: integrity PASS_WITH_P3, persona 4.0 (clarity 4/5/4), design 4.0. P3s: 'Likely closed' bullet to say 'Christmas Day'; Dec 24 could read 'Open' (park says so). Windham/Killington tubing QA warnings are lookahead only: pages self-retire (checked Dec 27-Jan 3). NEXT: trend flag t-2dc1a0d8e4 (Cocoa Beach Surfing Santas may be cancelled; not on our pages); G05 Dec 23.
 - 12-22 11Z run (Dec 22 ET) G05 sweep live 51969686: Dec 23 queue = SA noon NYE ($10 a child), DC Ankylosaurus skull (free, on view to Jan 3), Epic passes (price per news sites); 13 repeats/holds skipped with reasons. SF Great Adventure Gold-at-Silver re-read: $95, ends 12/27, $39 tickets unchanged; dates only (4 deal pages, D4 staleness). Reviews: integrity FAIL (P2 Epic price unlabelled) -> PASS_WITH_P3; persona 4.0-4.27, design 4.0-4.14. NEXT: G05 Dec 23 (SFGA deal post Dec 24); seo-qa: Windham/Killington tubing dates fail Dec 26/28.
 - 12-22 10Z run (Dec 22 ET) G09w 2 flags closed, no page change: Royal Caribbean kicker renamed Europe & Alaska -> Caribbean (our card names only BOGO60 + Free 3rd & 4th, still listed); NCL new "Up to $1,000 off per stateroom" (terms read Dec 17: read from Dec 24, HOLDS); NCL 50% card already dropped Dec 21. docs/research/deal-watch-flags-2026-12-22-rc-ncl.md. NEXT: G05 sweep after 06:00 ET (Dec 23 posts); seo-qa: Windham/Killington tubing dates fail Dec 26/28.
-- 12-22 09Z run (Dec 22 ET) G16 HOLDS re-read live 2552821c: SWO offers page Dec 22: one-day $69.99 (ages 3+, beside $151.99) unchanged, ≈ $280 for 4; Fun Card $104.99/$144.99 same; banner file "endsdic25"; any-day ticket no longer listed. Reviews: integrity PASS_WITH_P3, persona 4.1 (clarity 4/5/4), design 4.3 (first screen 4). NEXT: G09w 2 flags (Royal Caribbean, NCL promo terms); G05 sweep after 06:00 ET; seo-qa: Windham/Killington tubing dates fail Dec 26/28.
