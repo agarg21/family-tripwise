@@ -1,6 +1,80 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-c4bcfc1ae9",
+      "city": "New York City",
+      "title": "NYC expects 8.1 million holiday visitors this season as Midtown crowds surge around Rockefeller Center and Bryant Park",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/nyc-million-touristsmidtown-rockefeller-center-holidays-traffic/",
+          "published": "2026-12-22T12:40Z"
+        }
+      ],
+      "first_seen": "2026-12-22T13:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "this season",
+          "first",
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:crowds,instagram"
+        ],
+        "actionable": [
+          "place:rockefeller center"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "this season",
+        "first",
+        "crowds",
+        "instagram"
+      ],
+      "score": 9,
+      "priority": "normal"
+    },
+    {
+      "id": "t-b1c9ee46ac",
+      "city": "Orlando",
+      "title": "Lake Eola Heights' Private Garden Tour Returns This Spring After Four-Year Hiatus",
+      "links": [
+        {
+          "outlet": "Bungalower",
+          "url": "https://bungalower.com/2026/12/22/lake-eola-heights-private-garden-tour-returns-this-spring-after-four-year-hiatus/",
+          "published": "2026-12-22T12:45Z"
+        }
+      ],
+      "first_seen": "2026-12-22T13:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "returns",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:sunday",
+          "place:lake eola heights' private garden"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "returns"
+      ],
+      "score": 8,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
