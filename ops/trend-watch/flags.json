@@ -34,6 +34,41 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-03cbff178b",
+      "city": "Orlando",
+      "title": "Universal Orlando annual passes with Epic Universe access now on sale",
+      "links": [
+        {
+          "outlet": "WESH 2 (local news)",
+          "url": "https://www.wesh.com/article/universal-orlando-annual-passes-epic-universe-on-sale/74765023",
+          "published": "2026-12-22T04:27Z"
+        }
+      ],
+      "first_seen": "2026-12-22T05:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:universal"
+        ],
+        "novelty": [
+          "new",
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:epic universe"
+        ]
+      },
+      "matched_terms": [
+        "universal",
+        "new",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
