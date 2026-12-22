@@ -13934,7 +13934,7 @@
           ],
           "bullet": [
             {
-              "row": "a carousel",
+              "row": "a carousel, if dry",
               "text": "{cost:herald-christmas-carousel} in tickets",
               "until": "2026-12-24"
             }
@@ -17353,12 +17353,12 @@
         ]
       },
       "forecast": {
-        "read": "2026-12-21",
+        "read": "2026-12-22",
         "until": "2026-12-23",
-        "label": "Rain on Christmas Eve",
-        "box": "100% chance on Thu, Dec 24, and windy, with more rain that night; Christmas Day looks partly sunny, high near 45",
-        "plan": "Thursday, rain (100% chance) and windy, high near 66: use the rain plan. More rain Thursday night (80%). Friday, partly sunny, high near 45, no rain listed for the day.",
-        "source_url": "https://forecast.weather.gov/MapClick.php?lat=40.758&lon=-73.978"
+        "label": "Storm on Christmas Eve",
+        "box": "about an inch of rain and gusts to about 47 mph on Thu, Dec 24 (flood watch, wind advisory); Christmas Day, 30% chance of rain before 1 p.m., then clearing, high near 43",
+        "plan": "Thursday, rain (100% chance), maybe a thunderstorm, about an inch, gusts to about 47 mph, high near 63: use the rain plan. A flood watch runs from Wednesday 10 p.m. to Friday 7 a.m., so allow extra travel time. More rain Thursday night. Christmas Day, 30% chance of rain before 1 p.m., then clearing and breezy, high near 43.",
+        "source_url": "https://forecast.weather.gov/MapClick.php?lat=40.7211&lon=-74.0131&FcstType=text&unit=1&lg=en"
       }
     },
     "chicago": {
