@@ -41,10 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l6af0405b2292": "2026-12-22T20:00Z",
-    "t68720743609e": "2026-12-22T20:00Z",
-    "l0596bbbc100e": "2026-12-22T20:00Z",
-    "t8353431852c9": "2026-12-22T20:00Z",
     "l6a00658d32ab": "2026-12-22T21:00Z",
     "t293f8483e616": "2026-12-22T21:00Z",
     "lc51ff9b7ddb2": "2026-12-22T21:00Z",
@@ -566,9 +562,18 @@
     "leeba27acd24f": "2026-12-27T19:00Z",
     "ta3a3463f75dc": "2026-12-27T19:00Z",
     "l47e55318ea7f": "2026-12-27T19:00Z",
-    "t76c2fc4107ae": "2026-12-27T19:00Z"
+    "t76c2fc4107ae": "2026-12-27T19:00Z",
+    "lca5d98870542": "2026-12-27T20:00Z",
+    "tfb1b1d4653cb": "2026-12-27T20:00Z",
+    "l01f5e03fa64d": "2026-12-27T20:00Z",
+    "tbb303f3a7d6e": "2026-12-27T20:00Z",
+    "le34730fe0720": "2026-12-27T20:00Z",
+    "td478f8de016f": "2026-12-27T20:00Z"
   },
   "recent": [
+    {"k":"01f5e03fa64d","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/arts/orlando-theme-parks/the-17-biggest-things-that-happened-at-orlando-theme-parks-in-2026/","h":"The 17 biggest things that happened at Orlando theme parks in 2026","p":"2026-12-22T19:49Z","fs":"2026-12-22T20:05Z","t":"2026-12-22T19:49Z","s":7,"g":{"fit":["city:Orlando","topic:theme park,disney,seaworld"],"novelty":["new","2026","published<24h"],"actionable":["place:disney world"]},"d":1,"e":["disney world","epic universe"],"f":"t-d9d9fadaa3","pr":"normal"},
+    {"k":"e34730fe0720","c":"Orlando","o":"bungalower.com","n":"Bungalower","u":"https://bungalower.com/2026/12/22/pop-tarts-bowl-parade-of-bands-returns-to-park-avenue-december-28/","h":"Pop-Tarts Bowl Parade of Bands Returns to Park Avenue December 28","p":"2026-12-22T19:43Z","fs":"2026-12-22T20:05Z","t":"2026-12-22T19:43Z","s":8,"g":{"fit":["city:Orlando","topic:parade"],"novelty":["returns","published<24h"],"actionable":["date:december 28","place:pop tarts bowl parade"]},"e":["pop tarts bowl parade","camping world stadium"],"f":"t-07192a78c8","pr":"normal"},
+    {"k":"ca5d98870542","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/22/third-coast-international-audio-festival-to-dissolve-at-end-of-year/","h":"Third Coast International Audio Festival To Dissolve At End Of Year","p":"2026-12-22T19:40Z","fs":"2026-12-22T20:05Z","t":"2026-12-22T19:40Z","s":4,"g":{"fit":["city:Chicago (local outlet)","topic:festival"],"novelty":["published<24h"],"actionable":["place:third coast international audio festival"]},"e":["third coast international audio festival"]},
     {"k":"01a1a8bab25a","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/christmas-eve-weather-looking-stormy-for-nyc/","h":"Christmas Eve weather looking stormy for NYC","p":"2026-12-22T18:50Z","fs":"2026-12-22T19:04Z","t":"2026-12-22T18:50Z","s":7,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["new","published<24h"],"actionable":["date:christmas eve"]},"f":"t-e4169f4afe","pr":"normal"},
     {"k":"eeba27acd24f","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/san-diego-county-facilities-some-parks-to-be-closed-on-christmas-day-2026","h":"San Diego County facilities, some parks, to be closed on Christmas Day","p":"2026-12-22T18:45Z","fs":"2026-12-22T19:04Z","t":"2026-12-22T18:45Z","s":4,"g":{"fit":["city:San Diego","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"47e55318ea7f","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/food-drink/the-30-best-orlando-restaurants-to-take-out-of-town-visitors-to/","h":"The 30 best Orlando restaurants to take out-of-town visitors to","p":"2026-12-22T18:27Z","fs":"2026-12-22T19:04Z","t":"2026-12-22T18:27Z","s":6,"g":{"fit":["city:Orlando","family:parents"],"novelty":["first","published<24h"],"actionable":[]}},
@@ -586,9 +591,6 @@
     {"k":"738d41a68bbd","c":"Washington DC","o":"washingtoncitypaper.com","n":"Washington City Paper","u":"https://washingtoncitypaper.com/article/800005/he-got-the-beat/","h":"He Got the 'Beat","p":"2026-12-22T16:47Z","fs":"2026-12-22T17:04Z","t":"2026-12-22T16:47Z","s":4,"g":{"fit":["city:Washington DC (local outlet)","topic:lights"],"novelty":["published<24h"],"actionable":["place:exotic entertainment in glover park"]},"e":["exotic entertainment in glover park"]},
     {"k":"7acc043b0616","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/high-school-basketball/2026/12/22/previewing-yorks-jack-tosh-holiday-classic","h":"Previewing York's Jack Tosh Holiday Classic","p":"2026-12-22T16:22Z","fs":"2026-12-22T17:04Z","t":"2026-12-22T16:22Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"d255dbfa6921","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/traffic/holiday-travel-rush-hits-chicago-airports-ahead-of-stormy-christmas-week/","h":"Holiday travel rush hits Chicago airports ahead of stormy Christmas week","p":"2026-12-22T16:16Z","fs":"2026-12-22T17:04Z","t":"2026-12-22T16:16Z","s":7,"g":{"fit":["city:Chicago","topic:holiday,christmas"],"novelty":["this season","published<24h"],"actionable":["date:jan. 4"]},"f":"t-fce69cb505","pr":"normal"},
-    {"k":"45bc45c951a9","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/nyc-and-nj-travelers-brace-for-another-holiday-of-heavy-rain-and-heavy-traffic","h":"NYC and NJ travelers brace for another holiday of heavy rain and heavy traffic","p":"2026-12-22T16:02Z","fs":"2026-12-22T16:05Z","t":"2026-12-22T16:02Z","s":6,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["new","published<24h"],"actionable":[]},"f":"t-3dc879be28","pr":"high"},
-    {"k":"6e831cb2c3ec","c":"Washington DC","o":"washingtoncitypaper.com","n":"Washington City Paper","u":"https://washingtoncitypaper.com/article/799975/signature-theatres-the-secret-garden-is-a-musical-and-visual-bouquet/","h":"Signature Theatre's The Secret Garden Is a Musical and Visual Bouquet","p":"2026-12-22T16:02Z","fs":"2026-12-22T16:05Z","t":"2026-12-22T16:02Z","s":7,"g":{"fit":["city:Washington DC (local outlet)","family:children's","topic:lights"],"novelty":["published<24h"],"actionable":["date:feb. 21","place:signature theatre's the secret garden"]},"e":["signature theatre's the secret garden","secret garden"],"f":"t-1270e55363","pr":"normal"},
-    {"k":"0bcb0514651e","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/best-ways-to-avoid-the-holiday-traffic-rush/","h":"Best ways to avoid the holiday traffic rush","p":"2026-12-22T16:02Z","fs":"2026-12-22T17:04Z","t":"2026-12-22T16:02Z","s":3,"g":{"fit":["city:New York City (local outlet)","topic:holiday,christmas"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"8dfef119f425","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/columnists/2026/12/22/fox-news-war-on-christmas-jesus-christ","h":"Jesus Christ and I wish you a Merry Christmas","p":"2026-12-22T16:00Z","fs":"2026-12-22T16:05Z","t":"2026-12-22T16:00Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}}
+    {"k":"45bc45c951a9","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/nyc-and-nj-travelers-brace-for-another-holiday-of-heavy-rain-and-heavy-traffic","h":"NYC and NJ travelers brace for another holiday of heavy rain and heavy traffic","p":"2026-12-22T16:02Z","fs":"2026-12-22T16:05Z","t":"2026-12-22T16:02Z","s":6,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["new","published<24h"],"actionable":[]},"f":"t-3dc879be28","pr":"high"}
   ]
 }
