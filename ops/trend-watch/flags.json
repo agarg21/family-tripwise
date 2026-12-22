@@ -107,6 +107,74 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-8a6e3899b3",
+      "city": "New York City",
+      "title": "Harlem toy store gives away free gift cards after donation from NYC influencer",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/harlem-toy-store-free-giftcards-nyc/",
+          "published": "2026-12-22T17:04Z"
+        }
+      ],
+      "first_seen": "2026-12-22T18:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-6960ebcfae",
+      "city": "San Antonio",
+      "title": "'Christmas wouldn't be the same' | Tamales demand means long lines and preorders for one local shop",
+      "links": [
+        {
+          "outlet": "KENS 5 (local news)",
+          "url": "https://www.kens5.com/article/life/food/christmas-tamales-demand-preorders-delias-san-antonio/273-d47b1db8-0f8d-47fe-aa0d-380758363875",
+          "published": "2026-12-22T17:49Z"
+        }
+      ],
+      "first_seen": "2026-12-22T18:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "family:families",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:long lines,crowds"
+        ],
+        "actionable": []
+      },
+      "matched_terms": [
+        "families",
+        "christmas",
+        "long lines",
+        "crowds"
+      ],
+      "score": 8,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
