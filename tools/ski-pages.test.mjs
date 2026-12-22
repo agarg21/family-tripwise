@@ -263,3 +263,22 @@ test("G16 row 12 (12-21): NYC says which hills are open in Christmas week, and d
   const later = hillStatus(hill("hunter"), "2026-12-24", { "hunter-mountain": { read_et: { date: "2026-12-23" }, lifts: [7, 12] } });
   assert.deepEqual([later.open, later.read, later.note], [true, "2026-12-23", "7 of 12 lifts open"]);
 });
+
+test("G16 (12-22): Boston Christmas week leads with open hills, then the everyday answer", () => {
+  const dec22 = skiPage("boston", skiData(), "2026-12-22");
+  assert.match(dec22, /Mon–Thu to Dec 24: Pats Peak/);
+  assert.match(dec22, /Open, checked Dec 20–21/);
+  assert.match(dec22, /Not open yet, checked Dec 21/);
+  assert.match(dec22, /Christmas Day: 4 p\.m\. to 9:30 p\.m\./);
+  // Open hills lead the table.
+  const table = dec22.slice(dec22.indexOf("ski-table-title"), dec22.indexOf("</table>"));
+  assert.ok(table.indexOf("#wachusett") < table.indexOf("#blue-hills") && table.indexOf("#pats-peak") < table.indexOf("#nashoba"));
+  const dec26 = skiPage("boston", skiData(), "2026-12-26");
+  assert.doesNotMatch(dec26, /to Dec 24: Pats Peak/);
+  assert.doesNotMatch(dec22, /school-break days: 8 a.m. to 9:30/);
+  assert.match(dec26, /school-break days: 8 a.m. to 9:30/);
+  assert.doesNotMatch(dec26, /Christmas Day: 4 p\.m\./);
+  assert.match(dec26, /charge Saturday prices every day Dec 26 to Jan 1/);
+  // Hand reads age out after a week, so nothing claims a hill is open on stale reads.
+  assert.doesNotMatch(skiPage("boston", skiData(), "2026-12-29"), /Open, checked Dec 2[01]/);
+});

@@ -900,11 +900,46 @@
               "label": "Know before you go",
               "url": "https://bluehillsboston.com/know-before-you-go/",
               "read": "2026-12-14"
+            },
+            {
+              "label": "Conditions",
+              "url": "https://bluehillsboston.com/conditions/",
+              "read": "2026-12-21",
+              "status": true
+            },
+            {
+              "label": "Mountain info and hours",
+              "url": "https://bluehillsboston.com/mountain-info/",
+              "read": "2026-12-21",
+              "status": true
+            },
+            {
+              "label": "OnTheSnow, Boston",
+              "url": "https://www.onthesnow.com/boston/projected-openings",
+              "read": "2026-12-21",
+              "status": true
             }
           ],
           "card_figure": {
             "figure": "$216",
             "small": "Saturday half-day lift tickets, family of 4, estimate; rentals extra"
+          },
+          "status": {
+            "open": false,
+            "read": "2026-12-21",
+            "by": "OnTheSnow",
+            "note": "Its own conditions page still showed last March's report",
+            "projected": "2026-12-26"
+          },
+          "dated": [
+            {
+              "until": "2027-01-01",
+              "text": "Its site lists holiday hours of 8:30 a.m. to 8 p.m., with no Christmas Eve or Day hours; check before you go"
+            }
+          ],
+          "book": {
+            "url": "https://bluehillsboston.com/conditions/",
+            "label": "Check its conditions page"
           }
         },
         {
@@ -970,11 +1005,40 @@
               "label": "One-day snowboard lesson",
               "url": "https://skinashoba.com/product/one-day-snowboard-lesson/",
               "read": "2026-11-24"
+            },
+            {
+              "label": "Hours",
+              "url": "https://skinashoba.com/hours/",
+              "read": "2026-12-21",
+              "status": true
+            },
+            {
+              "label": "OnTheSnow, Boston",
+              "url": "https://www.onthesnow.com/boston/projected-openings",
+              "read": "2026-12-21",
+              "status": true
             }
           ],
           "card_figure": {
             "figure": "$279",
             "small": "4-hour lift tickets for 4 bought online, estimate; no season or days named; rentals extra"
+          },
+          "status": {
+            "open": false,
+            "read": "2026-12-21",
+            "by": "OnTheSnow",
+            "note": "Its hours page listed every day closed, and says early-season hours vary before Dec 25",
+            "projected": "2026-12-26"
+          },
+          "dated": [
+            {
+              "until": "2027-01-01",
+              "text": "No Christmas Eve, Christmas Day or holiday-week hours posted; check its hours page"
+            }
+          ],
+          "book": {
+            "url": "https://skinashoba.com/hours/",
+            "label": "Check its hours page"
           }
         },
         {
@@ -1022,6 +1086,18 @@
               "url": "https://www.wachusett.com/the-mountain/your-visit/skitrain/",
               "read": "2026-12-21",
               "status": true
+            },
+            {
+              "label": "Snow report",
+              "url": "https://www.wachusett.com/the-mountain/your-visit/snow-report/",
+              "read": "2026-12-20",
+              "status": true
+            },
+            {
+              "label": "Hours",
+              "url": "https://www.wachusett.com/the-mountain/your-visit/hours/",
+              "read": "2026-12-21",
+              "status": true
             }
           ],
           "card_figure": {
@@ -1061,7 +1137,35 @@
               "Surface lifts only, per session, any age (at the mountain)",
               "$18"
             ]
-          ]
+          ],
+          "status": {
+            "open": true,
+            "read": "2026-12-20",
+            "note": "Its Sunday, Dec 20 report listed 3 of 3 lifts and 4 trails open on early-season snow, 1 to 3 in. deep; snow guns may run on open trails"
+          },
+          "dated": [
+            {
+              "until": "2026-12-24",
+              "text": "Christmas Eve: 8 a.m. to 4 p.m."
+            },
+            {
+              "until": "2026-12-25",
+              "text": "Christmas Day: 4 p.m. to 9:30 p.m."
+            },
+            {
+              "until": "2026-12-31",
+              "text": "New Year's Eve: 8 a.m. to midnight"
+            },
+            {
+              "from": "2026-12-26",
+              "until": "2027-01-03",
+              "text": "Weekends and school-break days: 8 a.m. to 9:30 p.m."
+            }
+          ],
+          "book": {
+            "url": "https://www.wachusett.com/the-mountain/your-visit/snow-report/",
+            "label": "Check its snow report first"
+          }
         },
         {
           "id": "pats-peak",
@@ -1130,11 +1234,50 @@
               "label": "Ski NH Passport rules",
               "url": "https://www.skinh.com/passport-rules-regulations",
               "read": "2026-12-14"
+            },
+            {
+              "label": "Snow report",
+              "url": "https://www.patspeak.com/the-mountain/mountain-info/snow-report/",
+              "read": "2026-12-21",
+              "status": true
+            },
+            {
+              "label": "Lift hours",
+              "url": "https://www.patspeak.com/the-mountain/mountain-info/lift-operating-hours/",
+              "read": "2026-12-21",
+              "status": true
             }
           ],
           "card_figure": {
             "figure": "$329",
             "small": "Saturday all-day lift tickets, family of 4, estimate; rentals extra"
+          },
+          "status": {
+            "open": true,
+            "read": "2026-12-21",
+            "note": "Its snow report page says it is open 9 a.m. to 4 p.m. through Dec 24; its lift and trail counts didn't load for us",
+            "alert": {
+              "until": "2026-12-25",
+              "text": "closed Christmas Day"
+            }
+          },
+          "dated": [
+            {
+              "until": "2026-12-24",
+              "text": "Dec 22 to Christmas Eve: 9 a.m. to 4 p.m."
+            },
+            {
+              "until": "2026-12-25",
+              "text": "Christmas Day: closed"
+            },
+            {
+              "until": "2027-01-02",
+              "text": "Dec 26 to Jan 2: from 8:30 a.m., night skiing to 9 or 10 p.m."
+            }
+          ],
+          "book": {
+            "url": "https://www.patspeak.com/the-mountain/mountain-info/lift-operating-hours/",
+            "label": "Its hours by date"
           }
         }
       ],
@@ -1223,6 +1366,18 @@
             }
           }
         ]
+      },
+      "open_first": true,
+      "answer_now": {
+        "until": "2026-12-24",
+        "label": "Mon–Thu to Dec 24: Pats Peak, NH, tickets for 4 online",
+        "figure": "$218",
+        "basis": "$76 per adult, $66 age 8, age 5 free. Estimate, rentals extra, read Dec 14.",
+        "hill": "pats-peak"
+      },
+      "table_note_holiday": {
+        "until": "2027-01-01",
+        "text": "Rentals extra; sessions differ in length. Blue Hills, Wachusett and Pats Peak charge Saturday prices every day Dec 26 to Jan 1."
       }
     },
     "chicago": {
