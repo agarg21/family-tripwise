@@ -1,6 +1,80 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-3dc879be28",
+      "city": "New York City",
+      "title": "NYC and NJ travelers brace for another holiday of heavy rain and heavy traffic",
+      "links": [
+        {
+          "outlet": "Gothamist",
+          "url": "https://gothamist.com/news/nyc-and-nj-travelers-brace-for-another-holiday-of-heavy-rain-and-heavy-traffic",
+          "published": "2026-12-22T16:02Z"
+        },
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/nyc-christmas-storm-heavy-rain-winds-holiday-travel/",
+          "published": "2026-12-22T13:40Z"
+        }
+      ],
+      "first_seen": "2026-12-22T14:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [
+          "outlets:2",
+          "buzz:instagram"
+        ],
+        "actionable": []
+      },
+      "matched_terms": [
+        "holiday",
+        "new"
+      ],
+      "score": 10,
+      "priority": "high"
+    },
+    {
+      "id": "t-1270e55363",
+      "city": "Washington DC",
+      "title": "Signature Theatre's The Secret Garden Is a Musical and Visual Bouquet",
+      "links": [
+        {
+          "outlet": "Washington City Paper",
+          "url": "https://washingtoncitypaper.com/article/799975/signature-theatres-the-secret-garden-is-a-musical-and-visual-bouquet/",
+          "published": "2026-12-22T16:02Z"
+        }
+      ],
+      "first_seen": "2026-12-22T16:05Z",
+      "signals": {
+        "fit": [
+          "city:Washington DC (local outlet)",
+          "family:children's",
+          "topic:lights"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:feb. 21",
+          "place:signature theatre's the secret garden"
+        ]
+      },
+      "matched_terms": [
+        "children's",
+        "lights"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
