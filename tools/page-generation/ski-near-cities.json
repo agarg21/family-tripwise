@@ -2744,14 +2744,8 @@
           "text": "both can take the same 2-hour lesson (ages 4–12). At Brian Head, a beginner age 5 needs a one-on-one lesson"
         },
         {
-          "label": "Both open",
-          "text": "Brian Head had 73 of 73 trails open on Dec 18. Lee Canyon, last read Dec 14, had 22 of 34. Check again before you go",
-          "until": "2026-12-25"
-        },
-        {
-          "label": "Christmas Day",
-          "hill": "lee-canyon",
-          "text": "normal hours planned, 9 a.m. to 4 p.m.",
+          "label": "Christmas week",
+          "text": "Lee Canyon opens daily, holidays included, 9 a.m. to 4 p.m. Brian Head lifts run 9:30 to 4 by day (read Dec 18). Busy days cost more: price your date on each hill's ticket page",
           "until": "2026-12-25"
         },
         {
@@ -2897,13 +2891,40 @@
               "label": "Free first lesson, ages 13+",
               "url": "https://www.leecanyonlv.com/snow-experience/",
               "read": "2026-12-12"
+            },
+            {
+              "label": "Weather and conditions",
+              "url": "https://www.leecanyonlv.com/weather/",
+              "read": "2026-12-21",
+              "status": true
+            },
+            {
+              "label": "Hours",
+              "url": "https://www.leecanyonlv.com/hours/",
+              "read": "2026-12-21",
+              "status": true
             }
           ],
           "card_figure": {
             "figure": "From $9",
             "small": "adult day ticket online; kids 12 and under free with the Power Kids pass"
           },
-          "table_detail": "Gear from $10 each on the cheapest days, helmet $12"
+          "table_detail": "Gear from $10 each on the cheapest days, helmet $12",
+          "status": {
+            "open": true,
+            "read": "2026-12-21",
+            "note": "Its conditions page listed 5 of 7 lifts and 22 of 34 trails open"
+          },
+          "dated": [
+            {
+              "until": "2027-01-01",
+              "text": "Open every day, holidays included, 9 a.m. to 4 p.m. (read Dec 21); no separate Christmas Eve or New Year's Eve hours posted"
+            }
+          ],
+          "book": {
+            "url": "https://www.leecanyonlv.com/weather/",
+            "label": "Check its conditions page"
+          }
         },
         {
           "id": "brian-head",
@@ -2999,7 +3020,23 @@
             "small": "adult day ticket on many days; kids 12 and under free with the Power Kids pass"
           },
           "read": "2026-12-13",
-          "table_detail": "Gear for 4 at the walk-up price, with two kids' helmets: $184 (our sum); less online"
+          "table_detail": "Gear for 4 at the walk-up price, with two kids' helmets: $184 (our sum); less online",
+          "status": {
+            "open": true,
+            "read": "2026-12-18",
+            "feed": "brian-head",
+            "note": "Its snow report listed 7 of 8 lifts and 73 of 73 trails open"
+          },
+          "dated": [
+            {
+              "until": "2027-01-01",
+              "text": "Lifts 9:30 a.m. to 4 p.m. daily, tubing 10 to 4; night skiing open as of Dec 18, hours not listed. No separate holiday hours posted (read Dec 18)"
+            }
+          ],
+          "book": {
+            "url": "https://www.brianhead.com/hours-of-operation/",
+            "label": "Its hours page"
+          }
         }
       ],
       "description": "Skiing near Las Vegas with kids: Lee Canyon and Brian Head, where kids 12 and under ski free, with lesson ages, gear and tubing, read and dated.",
@@ -3040,7 +3077,8 @@
             "Brian Head"
           ]
         ]
-      }
+      },
+      "open_first": true
     }
   }
 }
