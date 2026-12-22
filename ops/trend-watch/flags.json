@@ -176,40 +176,6 @@
       "score": 7,
       "priority": "normal",
       "disney_specific": true
-    },
-    {
-      "id": "t-07192a78c8",
-      "city": "Orlando",
-      "title": "Pop-Tarts Bowl Parade of Bands Returns to Park Avenue December 28",
-      "links": [
-        {
-          "outlet": "Bungalower",
-          "url": "https://bungalower.com/2026/12/22/pop-tarts-bowl-parade-of-bands-returns-to-park-avenue-december-28/",
-          "published": "2026-12-22T19:43Z"
-        }
-      ],
-      "first_seen": "2026-12-22T20:05Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "topic:parade"
-        ],
-        "novelty": [
-          "returns",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:december 28",
-          "place:pop tarts bowl parade"
-        ]
-      },
-      "matched_terms": [
-        "parade",
-        "returns"
-      ],
-      "score": 8,
-      "priority": "normal"
     }
   ],
   "source_alerts": [

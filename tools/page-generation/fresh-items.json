@@ -1830,6 +1830,32 @@
       }
     },
     {
+      "id": "orlando-pop-tarts-bowl-parade-of-bands-2026",
+      "type": "event",
+      "city": "Orlando",
+      "title": "College marching bands parade in Winter Park, Mon Dec 28",
+      "when": "Monday, December 28, 2026, at 3:30 p.m. in downtown Winter Park, ending with a band show in Central Park.",
+      "cost": "The city’s release lists no price and no tickets. It is a street parade.",
+      "booking": "Nothing to book in the city’s release. Bungalower reports Park Avenue closes to cars from 2:30 to 6:30 p.m.; parking isn’t listed.",
+      "family": "College marching bands on Park Avenue ahead of the Pop-Tarts Bowl, then a band show in Central Park. Winter Park borders Orlando to the north. Bungalower says Oklahoma State and Clemson bring bands, cheerleaders and mascots.",
+      "official_url": "https://cityofwinterpark.org/docs/media/press-releases/city-generated/2026/city-announces-annual-holiday-events-lineup-2026-11-10.pdf",
+      "source_label": "City of Winter Park holiday events release (Nov 10)",
+      "credit": {
+        "label": "Bungalower (Dec 22)",
+        "url": "https://bungalower.com/2026/12/22/pop-tarts-bowl-parade-of-bands-returns-to-park-avenue-december-28"
+      },
+      "observed_on": "2026-12-22",
+      "starts_on": "2026-12-28",
+      "sort_on": "2026-12-28",
+      "expires_on": "2026-12-28",
+      "third_party": false,
+      "post": {
+        "when": "Mon Dec 28, 3:30 p.m., Park Avenue, Winter Park (north of Orlando).",
+        "cost": "No price or tickets listed by the city.",
+        "catch": "Park Avenue closes to cars 2:30-6:30 p.m. (Bungalower); no parking info."
+      }
+    },
+    {
       "id": "san-diego-mingei-skate-craft-2026",
       "type": "event",
       "city": "San Diego",
