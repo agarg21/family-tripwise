@@ -101,6 +101,72 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-31ac6faab9",
+      "city": "New York City",
+      "title": "Dyker Heights Christmas lights $19 NYC walking tour",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/dyker-heights-christmas-lights-19-nyc-walking-tour/",
+          "published": "2026-12-22T01:00Z"
+        }
+      ],
+      "first_seen": "2026-12-22T01:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:christmas lights"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:$1"
+        ]
+      },
+      "matched_terms": [
+        "christmas lights",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-c23f83b700",
+      "city": "New York City",
+      "title": "Harlem toy store offers freee gift cards after social media influencer makes donation",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/harlem-toy-store-offers-freee-gift-cards-after-social-media-influencer-makes-donation/",
+          "published": "2026-12-22T00:00Z"
+        }
+      ],
+      "first_seen": "2026-12-22T01:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:families"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
