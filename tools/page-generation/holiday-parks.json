@@ -13,10 +13,10 @@
       "dates": "Select nights to Jan 3",
       "admission": "separate",
       "ticket_each": 69.99,
-      "price_note": "$69.99 each for the Christmas Town Any Day Ticket, ages 3 and up: one visit on any open day through Jan 3. The gate price is $91.99. Tax and fees extra. On Dec 13 the park also sold tickets for one chosen date from $33.99 each (≈ $136 for 4). We have not re-read that price, so look for it before you buy.",
-      "price_observed_on": "2026-12-15",
-      "price_until": "2026-12-25",
-      "figure_label": "any-day ticket, sale end not posted (one-date tickets were ≈ $136 when we looked Dec 13)",
+      "price_note": "$69.99 each for the Christmas Town Any Day Ticket, ages 3 and up: one visit on any open day through Jan 3. The gate price is $91.99. Tax and fees extra. Tickets for one chosen date started at $44.99 each when we read the page (≈ $180 for 4); your date can cost more. The sale has no posted end date.",
+      "price_observed_on": "2026-12-22",
+      "price_until": "2026-12-29",
+      "figure_label": "any-day ticket, sale end not posted; one chosen date from ≈ $180",
       "price_source_label": "Busch Gardens Williamsburg limited-time offers page",
       "price_source_url": "https://buschgardens.com/williamsburg/limited-time-offers/",
       "kids": [
@@ -38,11 +38,11 @@
       "table_note": [
         {
           "text": "event ticket, any-day price",
-          "until": "2026-12-25"
+          "until": "2026-12-29"
         },
         {
           "text": "event ticket",
-          "from": "2026-12-26",
+          "from": "2026-12-30",
           "until": "2027-01-03"
         }
       ],
@@ -56,10 +56,6 @@
           "status": "open",
           "hours": "3 to 10 p.m."
         }
-      },
-      "cheaper_note": {
-        "text": "may be lower: one-date tickets were ≈ $136 on Dec 13",
-        "until": "2026-12-25"
       },
       "any_day": true,
       "ticket_url": "https://buschgardens.com/williamsburg/limited-time-offers/",
@@ -384,7 +380,7 @@
       "source_url": "https://buschgardens.com/tampa/events/christmas-town/",
       "observed_on": "2026-12-15",
       "pass_check": "busch-gardens-tampa-2027-fun-card",
-      "price_observed_on": "2026-12-15",
+      "price_observed_on": "2026-12-22",
       "price_source_url": "https://buschgardens.com/tampa/limited-time-offers/",
       "price_source_label": "Busch Gardens Tampa Bay limited-time offers page",
       "date_note": "One FAQ answer says the event runs through Jan 5.",

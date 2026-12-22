@@ -74,15 +74,15 @@ test("a park leaves after its season ends", () => {
 
 test("a price past the age limit is replaced by check live, never shown as current", () => {
   const williamsburg = data.parks.find((p) => p.id === "busch-gardens-williamsburg");
-  assert.equal(priceIsFresh(williamsburg, "2026-12-25"), true); // Any Day Ticket read Dec 15, sale with no end shown: shown to Dec 25 only
-  assert.equal(priceIsFresh(williamsburg, "2026-12-26"), false);
+  assert.equal(priceIsFresh(williamsburg, "2026-12-29"), true); // Any Day Ticket read Dec 22, sale with no end shown: shown to Dec 29 only
+  assert.equal(priceIsFresh(williamsburg, "2026-12-30"), false);
   const bgwCard = (day) => holidayParksPage(data, day).split('id="busch-gardens-williamsburg"')[1].split("</article>")[0];
   assert.match(bgwCard("2026-12-16"), /holiday-figure">≈ \$280<small>tickets for 4, one day, sale price, estimate/);
   assert.match(bgwCard("2026-12-16"), /sale end not posted/);
   assert.match(bgwCard("2026-12-16"), /≈ \$134 for our family of 4/); // Santa's Fireside Feast: 2 x $45 + 2 x $22, read Dec 13
-  assert.doesNotMatch(bgwCard("2026-12-26"), /\$69\.99|≈ \$280|\$33\.99/);
-  assert.match(bgwCard("2026-12-26"), /read a sale price on Dec 15 but saw no end date, so check it again/); // Dec 25 is our own cutoff, not a park date
-  assert.doesNotMatch(bgwCard("2026-12-26"), /showed only to/);
+  assert.doesNotMatch(bgwCard("2026-12-30"), /\$69\.99|≈ \$280|\$44\.99/);
+  assert.match(bgwCard("2026-12-30"), /read a sale price on Dec 22 but saw no end date, so check it again/); // Dec 29 is our own cutoff, not a park date
+  assert.doesNotMatch(bgwCard("2026-12-30"), /showed only to/);
   const legolandFl = data.parks.find((p) => p.id === "legoland-florida"); // $69 offer read Dec 21, ends Jan 3
   assert.equal(priceIsFresh(legolandFl, "2027-01-03"), true);
   assert.equal(priceIsFresh(legolandFl, "2027-01-04"), false);
