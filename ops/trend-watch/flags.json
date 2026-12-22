@@ -175,6 +175,72 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-e4169f4afe",
+      "city": "New York City",
+      "title": "Christmas Eve weather looking stormy for NYC",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/christmas-eve-weather-looking-stormy-for-nyc/",
+          "published": "2026-12-22T18:50Z"
+        }
+      ],
+      "first_seen": "2026-12-22T19:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:christmas eve"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-56e41b9759",
+      "city": "New York City",
+      "title": "NYC Emergency Management monitoring Christmas Eve storm conditions",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/nyc-emergency-management-monitoring-christmas-eve-storm-conditions/",
+          "published": "2026-12-22T18:06Z"
+        }
+      ],
+      "first_seen": "2026-12-22T19:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:christmas eve"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
