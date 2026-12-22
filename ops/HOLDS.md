@@ -2,8 +2,8 @@
 Format: `- <act-from date ET or "owner"> | <what; unblock>`. One line per subject; overwrite.
 Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: change its date. Owner lines belong to an owner session.
 
-- 2026-12-23 | FORECAST: all 5 city lines (NYC, DC, Orlando, Boston, Chicago; live 31dc0ff9) leave after Dec 23: re-read forecast.weather.gov Dec 23, never api.weather.gov (robots.txt disallows); optional Dec 22: Chicago Wed evening. SA (KSAT) leaves after Dec 22. Every step with a chance needs `until`. Drop `forecast` after Dec 25. Boston's Dec 24 row leads with the museum to Dec 23: put skating first if the rain goes.
-- 2026-11-28 | CO/UT re-reads (Vail, Keystone, Heavenly, Copper, Crested Butte, Snowbird) ride resort-facts (G19). Alta tickets unread.
+- 2026-12-23 | FORECAST: all 5 city lines (NYC, DC, Orlando, Boston, Chicago; live 31dc0ff9) leave after Dec 23: re-read forecast.weather.gov Dec 23 (never api.weather.gov: robots.txt); optional Dec 22: Chicago Wed eve. SA (KSAT) leaves after Dec 22. Every step with a chance needs `until`. Drop `forecast` after Dec 25. Boston Dec 24 row: skating first if the rain goes.
+- 2026-11-28 | CO/UT re-reads (Vail, Keystone, Heavenly, Copper, Crested Butte, Snowbird) ride resort-facts (G19). Alta tickets: unread
 - 2026-12-31 | LV teens (586d1446): after Dec 31 drop "Until Dec 31, 2026" Neon $75 and "Before January 1" $198; Bellagio holiday display ends Jan 2; X-Scream closure re-read.
 - 2026-12-26 | G19 West: Stevens Pass Nordic Center dates TBD; Alyeska unread. Telluride: its page still says "target Dec 11" (no opening confirmed); re-read with the Dec 26 artifact.
 - 2026-12-26 | RC terms: re-read from Dec 26 (last Dec 19: 60% off 2nd guest + free 3rd/4th still to Jan 4; Dash For Deals Dec 17-21 not listed: no fares, per-cabin basis unread).
@@ -11,8 +11,8 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-26 | Six Flags daily-tickets pages: find by search or leave the dated prices (WebFetch asks permission).
 - 2026-12-23 | Holiday city pages, unread items (prices self-hide; docs/research/christmas-days-parks-2026-12-21.md): SD: Lightscape Dec 24-25, Swiss Winter Village Dec 25; Orlando: Gaylord ice! Dec 24 entry times; SA: ice! hours. Boston: Edaville Dec 26/27 sell-outs, First Night (by Dec 30), Snowport + ZooLights $ only from news. DC: ice! no $; rink Fri-Sat times. LV: Enchant Dec 25 unconfirmed, Nutcracker $ unread. Drop after Dec 25 except Boston, DC.
 - 2026-12-22 | Orlando lanterns PAUSED (9cfe093a; zoo flooded; Dec 15: no reopening date, runs to Feb 14). By Dec 28 re-read the zoo home + flood FAQ. Reopened: re-read dates/$, follow `paused.reason`, drop `paused` + news line; else extend the line.
-- 2026-12-22 | Theme-park Christmas page (docs/research/theme-parks-christmas-prices-2026-12-21.md): by Dec 24 re-read BGW offers ($69.99 any-day hides after Dec 25; tracker $39 on Dec 20), Tampa/SWO offers, Six Flags GA (Dec 25 unanswered), Disney World sell-outs (Dec 15). SWO event page not before Dec 26. Universal prices leave after Dec 31.
-- 2026-11-28 | Killington day $ unread. Stratton reader denied since 11-26 (season line stays).
+- 2026-12-22 | Theme-park Christmas page (theme-parks-christmas-prices-2026-12-21.md): by Dec 24 re-read BGW offers ($69.99 hides after Dec 25; tracker $39 Dec 20), Tampa/SWO offers, Six Flags GA (Dec 25?), Disney World sell-outs. SWO event page from Dec 26. Universal $ leave after Dec 31.
+- 2026-11-28 | Killington day $ unread. Stratton reader denied since 11-26; season line kept.
 - 2027-01-04 | Orlando Science Center Cosmic Concerts (WFTV: Sat Jan 16, 6:30, 8, 9:30 p.m.; not under 12): osc.org page still showed fall dates Dec 20; card for teens only once its page says 2027.
 - 2027-02-01 | SA kids: Morgan's closed Nov 2-Feb 26, reopens Feb 27 (park-hours list read Dec 6, live 9d8f1be4; /calendar/ fetch not granted); re-read before reopening. SA teens: Holiday in the Park line drops by Jan 5.
 - 2026-12-20 | Boston: rink $ from guides ($10 or $12; bostonfrogpond.com unreadable, no retry). Museum of Illusions $ from two undated guides ($67 to $109): use its ticket page if readable.
@@ -31,7 +31,7 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-22 | SD Christmas page: Gaylord Pacific ice! prices unread (script page); Kwanzaa at WorldBeat (no year or $); Sesame Place open days Dec 28-30. LEGOLAND Kids' NYE time still only from a local guide (Dec 18).
 - 2026-12-27 | Orlando NYE (feb4e685): re-check Magic Kingdom Dec 30 and EPCOT Dec 31 one-day sell-outs (news sites; EPCOT 'on sale Dec 7').
 - 2027-01-02 | NYC NYBG Train Show: price $35/$15 (≈ $100 for 4, admission page Dec 16) hides Jan 3; its visit page still shows the 2025-26 season (Dec 20); show page client_error, no retry.
-- 2026-12-28 | Universal Epic passes (live ac589198, docs/research/universal-epic-pass-public-sale-2026-12-21.md): re-read Universal's pass page and FAQ for its own sale notice and Bronze price; the /this-week/ card drops after Jan 3; the Orlando guide #park-day pass block has no expiry ('begin January 4' reads stale after it).
+- 2026-12-28 | Universal Epic passes (live ac589198; research universal-epic-pass-*-2026-12-2[12].md; WESH Dec 22 agrees): re-read Universal's pass page + FAQ for its own sale notice, Bronze and VB prices; /this-week/ card drops after Jan 3; Orlando #park-day block has no expiry ('begin January 4' stale after it).
 - 2026-12-21 | SeaWorld SD Fun Card (65a5f33f) drops after Dec 25. Re-read from Dec 21 only if a sale is likely. SA season pass (Nov 29) and BGW Fun Card (Nov 20) readable now: same re-list pattern.
 - 2026-12-23 | DC Step Afrika! card: no price/runtime/ages readable (arenastage.org redirects to a ticket session, no retry); card drops Dec 23 (drop this line then).
 - 2026-12-29 | Orlando kids (dfb0ec12): prices read Dec 11-16; calculator calls them older from Dec 25 (Leu, Mennello) / Dec 29. LEGOLAND $69 offer ends Jan 3 and GoParkDay Disney range (Nov 17) are in the glance box + park table: re-read by Jan 3.
@@ -66,7 +66,7 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-28 | Chicago ski page (f03b9d12): hand reads leave Dec 27-28; re-read the 5 hills' reports (Villa Olivia opened?).
 - 2026-12-28 | NYC tubing page (eb7f5e46, docs/research/nyc-tubing-christmas-week-2026-12-21.md): hand statuses leave Dec 29; re-read 8 parks Dec 28 (Blue, Camelback, Campgaw open?), Mount Peter shop past Jan 3.
 - 2026-12-31 | Jan 1 to 3 plans (NYC, DC, SD; 0ff86307): AMNH, Met, zoo prices hold to Jan 3; plans leave Jan 4. Typed prices: MoMA $60, Fleet $110, SD zoo parking $16, DC zoo parking.
-- 2026-12-22 | Epic ski passes: none posted (11-28), check again.
+- 2026-12-22 | Epic ski passes: none posted (11-28); check again.
 - 2026-12-28 | NYC First Day walk (Jan 1, hunterspointparks.org/events, read Dec 21): when sign-up opens, update the /this-week/ card and post it by Dec 31. DC rink: Dec 29-30 opening unclear (notice says Tue 28, Wed 29).
 - 2026-12-28 | SA New Year's Eve (18ac061c): The DoSeum's own 2026 page (only if search shows it): price, sold out? Chicken N Pickle adult $. SA kids guide + itinerary: Dec 31 'closed' could add the party.
 - 2026-12-23 | Six Flags Great America Gold page: terms quote 'renew 12/1-12/27'; watcher Dec 21 saw 1/4. Re-read season-passes (also the Dec 27 deadline).
