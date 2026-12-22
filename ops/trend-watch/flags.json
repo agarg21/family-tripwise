@@ -73,6 +73,40 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-fce69cb505",
+      "city": "Chicago",
+      "title": "Holiday travel rush hits Chicago airports ahead of stormy Christmas week",
+      "links": [
+        {
+          "outlet": "WGN-TV (Chicago news)",
+          "url": "https://wgntv.com/news/traffic/holiday-travel-rush-hits-chicago-airports-ahead-of-stormy-christmas-week/",
+          "published": "2026-12-22T16:16Z"
+        }
+      ],
+      "first_seen": "2026-12-22T17:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "topic:holiday,christmas"
+        ],
+        "novelty": [
+          "this season",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:jan. 4"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "christmas",
+        "this season"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
