@@ -27,7 +27,7 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-23 | JetBlue bag card: legal/fees re-read Dec 9 (cdef60cd: within-24h peak $70/$85 now stated), expires Dec 30; re-read from Dec 23 to extend through Jan 18. Stroller/lap-infant pages still Nov 5.
 - 2027-01-02 | 'Coming for the holidays?' (site-chrome.mjs, 44 pages) and this-week 'Christmas guides' never end: end or reword; keep 3 inbound links per holidays/ page (hotel study has exactly 3).
 - 2027-01-04 | G18/Q19 hotels: Jan 15 rehearsal red (21 tests); drops auto on deploy. By Jan 15: move all to a new normal weekend + Presidents' Day, incl. SD room hotels seen Nov 29 (Grand Pacific shows $341 on Dec 17, page $291) and the LEGOLAND rooms note. Jan 8: PV example-stay, SD/NYC/Orlando/London listings; guard tests. P3: LV source note 'and New Year weekends' -> 'weekend'.
-- 2026-12-22 | LV Christmas page: no ticket $ on readable Magical Forest or Enchant pages; Summerlin posts no Dec 24-25 rink hours (one more look Dec 22). Prices hide Jan 11-15.
+- 2027-01-04 | LV Christmas page $ hide Jan 11-15: re-read Magical Forest/Enchant tickets (no $ Dec 15).
 - 2026-12-22 | SD Christmas page: Gaylord Pacific ice! prices unread (script page); Kwanzaa at WorldBeat (no year or $); Sesame Place open days Dec 28-30. LEGOLAND Kids' NYE time still only from a local guide (Dec 18).
 - 2026-12-27 | Orlando NYE (feb4e685): re-check Magic Kingdom Dec 30 and EPCOT Dec 31 one-day sell-outs (news sites; EPCOT 'on sale Dec 7').
 - 2027-01-02 | NYC NYBG Train Show: price $35/$15 (≈ $100 for 4, admission page Dec 16) hides Jan 3; its visit page still shows the 2025-26 season (Dec 20); show page client_error, no retry.
