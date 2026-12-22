@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-22 transactions=5
-run: {id: 2026-12-22T10:04Z, started_at: 2026-12-22T10:04Z}
+today: 2026-12-22 transactions=6
+run: none
 last_public_release: 2552821c 12-22 theme-park Christmas page: SeaWorld Orlando offers re-read Dec 22; before: 4fb7ce43
 active: none
 
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 54 of 151 in 12-21 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-22 10Z run (Dec 22 ET) G09w 2 flags closed, no page change: Royal Caribbean kicker renamed Europe & Alaska -> Caribbean (our card names only BOGO60 + Free 3rd & 4th, still listed); NCL new "Up to $1,000 off per stateroom" (terms read Dec 17: read from Dec 24, HOLDS); NCL 50% card already dropped Dec 21. docs/research/deal-watch-flags-2026-12-22-rc-ncl.md. NEXT: G05 sweep after 06:00 ET (Dec 23 posts); seo-qa: Windham/Killington tubing dates fail Dec 26/28.
 - 12-22 09Z run (Dec 22 ET) G16 HOLDS re-read live 2552821c: SWO offers page Dec 22: one-day $69.99 (ages 3+, beside $151.99) unchanged, ≈ $280 for 4; Fun Card $104.99/$144.99 same; banner file "endsdic25"; any-day ticket no longer listed. Reviews: integrity PASS_WITH_P3, persona 4.1 (clarity 4/5/4), design 4.3 (first screen 4). NEXT: G09w 2 flags (Royal Caribbean, NCL promo terms); G05 sweep after 06:00 ET; seo-qa: Windham/Killington tubing dates fail Dec 26/28.
 - 12-22 08Z run (Dec 22 ET) G16 HOLDS re-read live 4fb7ce43: BGW offers page Dec 22: any-day $69.99 (gate $91.99) unchanged, one chosen date now $44.99 (≈ $180 for 4; was $33.99 Dec 13), no sale end ("Last Chance" banner); our cutoff Dec 25 -> Dec 29. Tampa $79.99 unchanged, re-dated. "Lowest price" bullet no longer names BGW. Reviews: integrity PASS_WITH_P3 (2 cycles), persona 3.92 (clarity 4/4/4), design 4.0 (first screen 4). NEXT: G05 sweep after 06:00 ET (Dec 23 posts); HOLDS SWO/SF GA/Disney by Dec 24.
-- 12-22 07Z run (Dec 22 ET) G16 trend flag t-03cbff178b, no page change: WESH (Dec 22) 'Epic passes now on sale' matches the live /this-week/ Orlando card and guide pass block (Bronze $599.99, Gold $919.99; FL $449.99/$799.99; Epic from Jan 4); third outlet agreeing. docs/research/universal-epic-pass-wesh-trend-check-2026-12-22.md. NEXT: G05 sweep after 06:00 ET (Dec 23 posts); HOLDS due 16.
