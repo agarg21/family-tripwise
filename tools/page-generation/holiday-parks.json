@@ -576,25 +576,27 @@
       "extra": "Food, drinks, s'mores and cookie decorating. Parking, unless you buy the Family 4 Pack, which includes it.",
       "source_label": "Six Flags Great Adventure Holiday in the Park page",
       "source_url": "https://www.sixflags.com/greatadventure/events/holiday-in-the-park",
-      "observed_on": "2026-12-15",
+      "observed_on": "2026-12-22",
       "price_source_label": "Six Flags Great Adventure Daily Tickets page",
       "price_source_url": "https://www.sixflags.com/greatadventure/daily-tickets",
       "price_observed_on": "2026-12-19",
       "table_note": "4-pack with parking",
       "watch": [
         {
-          "text": "Christmas Eve was added this season. Attractions Magazine reported 1 to 7 p.m. (Nov 30); the park's own post gives no hours, so confirm.",
+          "text": "Christmas Eve was added this season. The park's own pages give no hours for it, so confirm before you drive.",
           "until": "2026-12-24"
         }
       ],
       "date_note": "Any added dates named are from Six Flags' blog post (copy of Dec 13).",
       "xmas": {
+        "confirm": true,
+        "note": "The park says it opens on Christmas Eve but posts no hours. Two independent guides (Dec 16) list 1 to 7 p.m. that day and say it closes on Christmas Day.",
         "dec24": {
           "status": "open",
-          "hours": "hours not posted"
+          "hours": "1 to 7 p.m."
         },
         "dec25": {
-          "status": "unread"
+          "status": "closed"
         }
       },
       "calendar_url": "https://www.sixflags.com/greatadventure/park-hours",
@@ -608,6 +610,16 @@
           "label": "Thrill Data hours",
           "url": "https://www.thrill-data.com/park-hours/great-adventure",
           "read": "2026-12-19"
+        },
+        {
+          "label": "park.fan guide, Dec 16",
+          "url": "https://park.fan/en/news/six-flags-great-adventure-christmas-eve-2026",
+          "read": "2026-12-22"
+        },
+        {
+          "label": "Haunted Attraction Network guide, Dec 16",
+          "url": "https://hauntedattractionnetwork.com/six-flags-great-adventure-holiday-in-the-park/",
+          "read": "2026-12-22"
         }
       ],
       "ticket_url": "https://www.sixflags.com/greatadventure/daily-tickets",

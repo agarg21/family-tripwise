@@ -186,13 +186,18 @@ test("Christmas Eve and Day: each park's own answer, gone after the day", () => 
   assert.match(row("busch-gardens-tampa", "2026-12-16"), /9 a\.m\. to 8 p\.m\..*9 a\.m\. to 10 p\.m\./);
   assert.match(row("hersheypark", "2026-12-16"), /<strong>Closed<\/strong>/);
   assert.match(row("knotts-berry-farm", "2026-12-16"), /Likely open<small>10 a\.m\. to 7 p\.m\..*Likely closed/);
-  assert.match(row("six-flags-great-adventure", "2026-12-16"), />Check</);
+  assert.match(row("six-flags-great-adventure", "2026-12-16"), /Likely open<small>1 to 7 p\.m\..*Likely closed/); // independent guides, re-read Dec 22
+  const unread = structuredClone(data);
+  unread.parks.find((p) => p.id === "six-flags-great-adventure").xmas.dec25 = { status: "unread" };
+  const unreadRows = [...(holidayParksPage(unread, "2026-12-16").match(/<tbody>([\s\S]*?)<\/tbody>/)[1]).matchAll(/<tr>.*?<\/tr>/g)].map((m) => m[0]);
+  assert.match(unreadRows.find((x) => x.includes("#six-flags-great-adventure\"")), />Check</);
+  assert.match(holidayParksPage(unread, "2026-12-24"), /No answer found:<\/strong> New Jersey: <a href="#six-flags-great-adventure">/);
   assert.match(row("walt-disney-world", "2026-12-16"), /Magic Kingdom tickets sold out/);
   const eve = holidayParksPage(data, "2026-12-24");
   assert.match(eve, /<th scope="col">Dec 24<\/th><th scope="col">Dec 25<\/th>/);
   assert.match(eve, /Open Christmas Day:<\/strong> Florida: [^\n]*Virginia: <a href="#busch-gardens-williamsburg">/);
   assert.match(eve, /Closed Christmas Day:<\/strong> Pennsylvania: <a href="#hersheypark">/);
-  assert.match(eve, /No answer found:<\/strong> New Jersey: <a href="#six-flags-great-adventure">/);
+  assert.doesNotMatch(eve, /No answer found:/);
   assert.match(row("legoland-california", "2026-12-16"), /Likely open<small>/);
   const day = holidayParksPage(data, "2026-12-25");
   for (const html of [holidayParksPage(data, "2026-12-16"), eve, day]) assert.doesNotMatch(html, /p\.m\.\./);
@@ -207,7 +212,7 @@ test("Christmas Eve and Day: each park's own answer, gone after the day", () => 
   assert.match(after, /<th scope="col">Dec&nbsp;26 to&nbsp;30</);
   assert.match(row("disneyland", "2026-12-26"), /8 a\.m\. to midnight/);
   assert.match(holidayParksPage(data, "2026-12-31"), /<th scope="col">Season</);
-  assert.match(eve, /Closed Christmas Day:<\/strong> Pennsylvania: <a href="#hersheypark">[^\n]*Likely closed:<\/strong> California: <a href="#knotts-berry-farm">/);
+  assert.match(eve, /Closed Christmas Day:<\/strong> Pennsylvania: <a href="#hersheypark">[^\n]*Likely closed:<\/strong> New Jersey: <a href="#six-flags-great-adventure">[^\n]*California: <a href="#knotts-berry-farm">/);
   const bad = structuredClone(data);
   delete bad.parks[0].xmas.dec25;
   bad.parks[1].xmas.dec24 = { status: "unread", hours: "x" };
