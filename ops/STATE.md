@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-22 transactions=11
-run: {id: 2026-12-22T16:04Z, started_at: 2026-12-22T16:04Z}
+today: 2026-12-22 transactions=12
+run: none
 last_public_release: 56cfdf21 (live sha 4c508d38, ops-only) 12-22 G16: theme-park Christmas page, Six Flags Great Adventure Dec 24 likely 1-7 p.m., Dec 25 likely closed; before: 51969686
 active: none
 
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 54 of 151 in 12-21 snapshot (27 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-22 16Z run (Dec 22 ET) HOLDS NYC St. John the Divine re-read (home page + Christmas Eve Eucharist page): Dec 24-25, Dec 31, Jan 1 visiting hours still unposted; home page also says timed tickets (paid/free conflict already on our card). No page change; hold moved to Dec 29 (/visit, NYE hours). NEXT: G05 Dec 23; HOLDS due list (14).
 - 12-22 15Z run (Dec 22 ET) G16 trend flags t-ccc26451eb, t-c7b1da0b89 (NYC Christmas Eve rain and wind; Secret NYC, CBS NY) dropped, no page change: NYC Christmas page already says rain (100%) and windy on Dec 24 with a rain plan, matching NWS (stored copy Dec 21: rain from Wed night, gusts to 43 mph, 1-2 in.). Dec 23 forecast re-read: check gust speeds and any wind advisory (news says up to 60 mph). NEXT: G05 Dec 23; HOLDS due list (15).
 - 12-22 14Z run (Dec 22 ET) G16 trend flags t-c4bcfc1ae9 and t-b1c9ee46ac dropped, no page change: NYC '8.1 million holiday visitors' is NYC Tourism's season forecast (press release), no new crowd rule or date, and the NYC Christmas page already says we have no crowd data of our own; Lake Eola Heights garden tour is private gardens in spring (blocker). NEXT: G05 Dec 23 (SFGA deal post Dec 24); HOLDS due list (15).
-- 12-22 13Z run (Dec 22 ET) G16 trend flag t-2dc1a0d8e4 dropped, no page change: Cocoa Beach Surfing Santas (Dec 24) at risk over wind and rain; city meets 5 p.m. Dec 22 to decide (WFTV, Space Coast Daily, Dec 22); not on our pages, about an hour from Orlando, so no add. NEXT: G05 Dec 23 (SFGA deal post Dec 24); HOLDS due list (15).
