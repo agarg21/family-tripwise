@@ -30,8 +30,8 @@
       "source_sig": "760b3cb707bfd131",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack",
-      "signal_hash": "5ce9a3593d56a102fad88aa77bf67159",
-      "set_hash": "af6673c338b885bd94ba3505a4a98ee5",
+      "signal_hash": "50fcac825ada1b973372a30ea7f974ee",
+      "set_hash": "74c918a782e3c45e1b374b765156e645",
       "signal": [
         "Snowland Savings",
         "Save up to",
@@ -46,12 +46,14 @@
         "Howling Heroes Offer",
         "Special offer for members of any auto or vehicle club!",
         "Special offer for guests 65 years and older!",
+        "GOVX Offer",
+        "Savings for Those Who Serve.",
         "Flexible installments as low as 0% APR",
         "Always Free. Always Fun."
       ],
-      "line_hashes": "8c5b8ecb 3a0fc4ac 3c7d8c60 e65c0479 6196e3c2 42420030 d2e4bd0b a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 4050982d bc5b2d76",
+      "line_hashes": "8c5b8ecb 3a0fc4ac 3c7d8c60 e65c0479 6196e3c2 42420030 d2e4bd0b a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 99b90ca8 f565e80d 4050982d bc5b2d76",
       "first_seen_at": "2026-10-29T18:59:48.008Z",
-      "changed_at": "2026-12-21T09:09:04.610Z"
+      "changed_at": "2026-12-22T22:08:57.496Z"
     },
     "great-wolf-fall-flash-sale": {
       "headline": "UP TO 40% OFF",
