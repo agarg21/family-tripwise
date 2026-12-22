@@ -20,6 +20,11 @@ Deadline column feeds APO-43 (does a Tue/Fri scan miss requests?).
 | 2026-12-18 | SOS (Dec 16 am) | Yahoo News | Best restaurants in Miami | not read | yes | skip: no Miami coverage | |
 | 2026-12-18 | SOS (Dec 17 am) | Shawna and LaLa | Baby must-haves segment | not read | yes | skip: product placements, not our data | |
 | 2026-12-18 | SOS (Dec 17 pm) | The Art of Wellness | Springtime cherry blossom festivals | not read | yes | skip: spring festival listings; we hold no dated festival data | |
+| 2026-12-22 | SOS (Dec 21 pm) | Famadillo | Family holiday experiences in Gatlinburg and the Smokies | 2026-12-22 13:00 ET | yes, same day | skip: asks local venues and tourism reps; no Gatlinburg coverage | |
+| 2026-12-22 | SOS (Dec 21 pm) | Golden Weekday | 2027 vacation destinations | 2026-12-29 14:00 ET | yes | skip: solo travelers and couples, 'no kid destinations' | |
+| 2026-12-22 | SOS (Dec 21 am) | Casino Free Press | Budgeting for a casino resort trip without surprise fees | 2026-12-23 17:00 ET | yes | skip: wants travel advisors or finance professionals, 'no AI responses'; not a family piece | |
+| 2026-12-22 | SOS (Dec 18 am) | Newsday | Beaufort, SC in winter | 2026-12-21 19:00 ET | no, closed before the scan | skip: no Beaufort coverage; not a relevant miss | |
+| 2026-12-22 | Featured (Dec 21) | Cruise America | Spring break RV trips with children, by age | 2027-01-02 07:00 UTC | yes | skip: wants parents' own RV trips; we hold no RV data | |
 
 Scan notes
 - 2026-12-08: only 1 digest so far (Qwoted). Source of Sources joined Dec 8 (first digest due within 24h); Featured alerts not set up yet (APO-42).
@@ -30,3 +35,5 @@ Scan notes
 - 2026-12-15, R3 prospect check (link-building plan prospect 3, Orlando Parenting): its Christmas Day article is the 2025 edition (published Dec 25, 2025, not updated since). Our Orlando Christmas page lists Dec 25 hours as not posted for 10 of 12 outings, so there is nothing yet to offer. Re-check Fri Dec 18.
 - 2026-12-18: 6 new SOS digests (Dec 15-17, about 55 queries), 0 new Featured matches since Dec 14, no Qwoted digest since Dec 7. 0 fits, 0 relevant misses. Running total: 4 scans, 0 fits, 0 relevant misses. APO-43 closed: the Tue/Fri cadence is adequate; the fit rate is the constraint.
 - 2026-12-18, R3 prospect check (Orlando Parenting): their Christmas Day article is still the 2025 edition. Our Orlando Christmas page now lists dated Dec 25 hours for 6 outings, 5 confirmed closures and 6 places to eat (read Dec 15-17). Pitch drafted in Apoorva's Gmail Drafts; he sends (APO-47).
+- 2026-12-22: 3 new SOS digests (Dec 18-21, 26 queries) and 1 new Featured match; no Qwoted digest since Dec 7. 0 fits, 0 relevant misses. Running total: 5 scans, 0 fits, 0 relevant misses.
+- 2026-12-22, R3 (Orlando Parenting): pitch not sent yet. Draft refreshed to match our page as updated Dec 21 (indoor places with Dec 25 hours, meal costs with tax and tip, Gatorland 'call first'). Owner reminded once (APO-49); useful only before Dec 25.
