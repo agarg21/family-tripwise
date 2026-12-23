@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-23 transactions=9
-run: {id: 2026-12-23T14:04:00Z, started_at: 2026-12-23T14:04:00Z}
+run: none
 last_public_release: f5d3e6cb 12-23 G16 Orlando Christmas Eve storms (NWS Dec 23); before: 7fd70c71
 active: none
 
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 58 of 154 in 12-22 snapshot (28 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-23 14Z run (Dec 23 ET) no release: trend flags t-a84809c5e8 (NYC MTA holiday schedules: mta.info 2026 release fetch failed, other mta.info pages are past years; NYC page already cites the Dec 20 news report, unchanged) and t-d8e1d54ccc (Orlando IMMERSE, Feb 2027, no fitting page) dropped (docs/research/trend-flags-mta-immerse-2026-12-23.md). NEXT: G16 or Muse 12-23 review if posted; G05 sweep Dec 24 after 06:00 ET.
 - 12-23 13Z run (Dec 23 ET) G16 trend flag (Orlando storms) live f5d3e6cb: NWS point page (7:55 a.m. Dec 23) + Melbourne discussion: Dec 24 storms likely 80%, small (Marginal) severe risk, gusts 30; Christmas Day high 52, morning feels like 30s. Box, plan and steps read Dec 23. Persona 4.17, design 4.14, integrity PASS_WITH_P3. NEXT: flags t-a84809c5e8 (NYC MTA holiday schedules), t-d8e1d54ccc (Orlando IMMERSE 2027) or G16.
 - 12-23 12Z run (Dec 23 ET) G16 trend flag (MTS) live 7fd70c71: SD Holiday Bowl Parade card names MTS trolley stops (parade page, mod. Nov 30) and the 2 p.m. Dec 28 game's extra Green Line trips (MTS game page Dec 22). No 2026 MTS Christmas release found (2024 one not used). Persona 3.83 (clarity 4/4/4), design 4.0, integrity PASS_WITH_P3. NEXT: Orlando trend flag t-1154ac4b2c (stormy Christmas Eve; Orlando forecast already live 25cff76c) or G16.
-- 12-23 11Z run (Dec 23 ET) G05 live 394627e4: Dec 24 posts (SFGA deal, Aurora lights re-read Dec 22 unchanged, Alamo Bowl rally); deal posts can open with the place (`post.save_lead`, persona P2). Persona 4.07 (c2, clarity 5/4/4), design 4.0, integrity PASS (c2). NEXT: G16 or Muse 12-23 review if posted.
