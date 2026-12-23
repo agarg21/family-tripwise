@@ -13780,7 +13780,7 @@
                   "until": "2026-12-22"
                 },
                 {
-                  "text": "the rain chance is 20% after 4 p.m., then rain is likely from about 1 a.m. tonight (forecast read Dec 23). If it's wet, skip the wall and go to Hudson Yards for Santa at 5 p.m. He's inside, on Level 3 of the shops.",
+                  "text": "the rain chance is 20% after 4 p.m., then rain is likely from about 1 a.m. Thursday (forecast read Dec 23). If it's wet, skip the wall and go to Hudson Yards for Santa at 5 p.m. He's inside, on Level 3 of the shops.",
                   "from": "2026-12-23",
                   "until": "2026-12-23"
                 }
@@ -17357,11 +17357,11 @@
         "label": "Storm on Christmas Eve",
         "box": [
           {
-            "text": "rain from about 1 a.m. tonight, 1 to 2 inches Thu, Dec 24, gusts to 46 mph (flood watch, wind advisory); Christmas Day: 30% chance of rain before 1 p.m.",
+            "text": "rain from about 1 a.m. Thu, Dec 24, 1 to 2 inches that day, gusts to 46 mph (flood watch, wind advisory); Christmas Day: 30% chance of rain before 1 p.m., then clearing",
             "until": "2026-12-23"
           },
           {
-            "text": "rain all day today (100%), 1 to 2 inches, gusts to 46 mph (flood watch, wind advisory); Christmas Day: 30% chance of rain before 1 p.m.",
+            "text": "rain all day today (100%), 1 to 2 inches, gusts to 46 mph (flood watch, wind advisory); Christmas Day: 30% chance of rain before 1 p.m., then clearing",
             "from": "2026-12-24",
             "until": "2026-12-24"
           }
