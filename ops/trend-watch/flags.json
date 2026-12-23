@@ -38,6 +38,78 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-a84809c5e8",
+      "city": "New York City",
+      "title": "MTA shifts NYC subways, buses, LIRR and Metro-North to holiday schedules from Dec. 24 through Jan. 1",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/mta-nyc-christmas-new-years-holiday-schedule/",
+          "published": "2026-12-23T12:30Z"
+        }
+      ],
+      "first_seen": "2026-12-23T13:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:holiday,christmas,new year's eve"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:instagram"
+        ],
+        "actionable": [
+          "date:dec. 24"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "christmas",
+        "new year's eve",
+        "new",
+        "instagram"
+      ],
+      "score": 9,
+      "priority": "normal"
+    },
+    {
+      "id": "t-d8e1d54ccc",
+      "city": "Orlando",
+      "title": "Tickets Now Available for IMMERSE 2027 in Downtown Orlando",
+      "links": [
+        {
+          "outlet": "Bungalower",
+          "url": "https://bungalower.com/2026/12/23/tickets-now-available-for-immerse-2027-in-downtown-orlando/",
+          "published": "2026-12-23T12:55Z"
+        }
+      ],
+      "first_seen": "2026-12-23T13:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:festival"
+        ],
+        "novelty": [
+          "returning",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:february 19",
+          "price:tickets"
+        ]
+      },
+      "matched_terms": [
+        "festival",
+        "returning"
+      ],
+      "score": 8,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
