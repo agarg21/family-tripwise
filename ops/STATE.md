@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-23 transactions=10
-run: {id: 2026-12-23T16:04:14Z, started_at: 2026-12-23T16:04:14Z}
-last_public_release: e8afa7ec 12-23 G16 SA forecast re-read (NWS Dec 23); before: f5d3e6cb
+today: 2026-12-23 transactions=11
+run: none
+last_public_release: 5ab42f99 12-23 G16 trend: SA free city parking Dec 24-25/Jan 1 (city release Dec 22); before: e8afa7ec
 active: none
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 58 of 154 in 12-22 snapshot (28 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-23 16Z run (Dec 23 ET) G16 trend flag t-dd5f16ac38 (KENS: SA free parking) live 5ab42f99: city release Dec 22 (read Dec 23, docs/research/san-antonio-holiday-parking-2026-12-23.md): city garages, lots, meters free Dec 24, 25, Jan 1; Dec 31 event rates; Market Square/La Villita shops closed Dec 25. Persona 4.1 (clarity 4/4/4), design 4.3, integrity PASS after P2 fix (Dec 24 plan's 5 p.m. line). NEXT: Muse 12-23 review (posted 15Z, unanswered); flags t-029d89c3a7, t-f777f863b6, t-3808f7a060, t-1bf2d1a769, t-9635ee1acb (politics: drop).
 - 12-23 15Z run (Dec 23 ET) G16 high trend flag t-8484202057 (KSAT: SAT airport rush amid an eastern-US winter storm) live e8afa7ec: SA Christmas forecast re-read via api.weather.gov (13:42Z, no alerts): "No storm here", mornings 32/31, highs 58/63, kept to Dec 24. Persona 3.92 (clarity 4/4/4), design 4.14, integrity PASS_WITH_P3. Dropped t-a9e04229b8 (children as subject). NEXT: flags t-dd5f16ac38 (SA free parking), t-029d89c3a7/t-f777f863b6 (NYC), t-9635ee1acb (politics: drop); G05 sweep Dec 24 after 06:00 ET.
 - 12-23 14Z run (Dec 23 ET) no release: trend flags t-a84809c5e8 (NYC MTA holiday schedules: mta.info 2026 release fetch failed, other mta.info pages are past years; NYC page already cites the Dec 20 news report, unchanged) and t-d8e1d54ccc (Orlando IMMERSE, Feb 2027, no fitting page) dropped (docs/research/trend-flags-mta-immerse-2026-12-23.md). NEXT: G16 or Muse 12-23 review if posted; G05 sweep Dec 24 after 06:00 ET.
-- 12-23 13Z run (Dec 23 ET) G16 trend flag (Orlando storms) live f5d3e6cb: NWS point page (7:55 a.m. Dec 23) + Melbourne discussion: Dec 24 storms likely 80%, small (Marginal) severe risk, gusts 30; Christmas Day high 52, morning feels like 30s. Box, plan and steps read Dec 23. Persona 4.17, design 4.14, integrity PASS_WITH_P3. NEXT: flags t-a84809c5e8 (NYC MTA holiday schedules), t-d8e1d54ccc (Orlando IMMERSE 2027) or G16.
