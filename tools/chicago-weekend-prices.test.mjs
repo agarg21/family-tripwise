@@ -88,11 +88,11 @@ test("room for 4, nightly fee and parking agree between table, cards, answer box
     for (const part of [row, line]) assert.ok(part.includes(room) && part.includes(parking), hotel.shortName);
   }
   const answer = page.match(/<section id="chicago-hotel-answer"[\s\S]*?<\/section>/)[0];
-  assert.match(answer, /Travelocity lists a nightly hotel fee of about \$29–\$35/);
+  assert.match(answer, /Travelocity lists nightly hotel fees of about \$29–\$35 at [^;]+; Google may not include them\. Parking: from \$58–\$88 a day\./);
   for (const name of Object.keys(fees)) assert.ok(answer.match(/Main catch[\s\S]*/)[0].includes(name), name);
   assert.match(page, /Nightly fees are from Travelocity, whose list may be incomplete and leave out tax\. "No fee listed" means we saw none there, so ask/);
   assert.match(page, /Google does not name the room it priced, so the room shown may cost more/);
-  assert.match(answer, /Embassy Suites, 2 nights ≈ \$531 \+ 2 days of self-parking \$130 ≈ \$661 \(estimate\), plus tax and about \$29 a night in hotel fees if Google left them out/);
+  assert.match(answer, /Embassy Suites, 2 nights ≈ \$531 \+ 2 days' self-parking \$130 ≈ \$661 \(estimate\), plus tax and about \$29 a night in fees if Google left them out/);
   const expired = pages.chicagoFamilyHotelPage("2027-01-20").body;
   assert.doesNotMatch(expired, /\$531|\$661|may cost more than this|Google does not name the room it priced/);
 });

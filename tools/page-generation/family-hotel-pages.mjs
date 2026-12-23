@@ -1784,10 +1784,10 @@ ${chicagoCity.glance(hotels, [
           <li><span class="pick-chip">Indoor pool</span> <span>Embassy Suites, Homewood, Hilton Chicago, Four Seasons, Langham, InterContinental (ask about locker rooms)</span></li>
           <li><span class="pick-chip">Navy Pier or Cubs</span> <span>${esc(pick(["Sable"]))} at Navy Pier; ${esc(pick(["Hotel Zachary"]))} by Wrigley Field</span></li>
         </ul>
-        <p class="price-basis"><strong>Main catch:</strong> Travelocity lists a nightly hotel fee of about ${chicagoFeeRange} at ${esc(chicagoFeeNames)}. Google does not say if its price includes it. Parking: from ${chicagoParkRange} a day, by hotel.</p>${(() => {
+        <p class="price-basis"><strong>Main catch:</strong> Travelocity lists nightly hotel fees of about ${chicagoFeeRange} at ${esc(chicagoFeeNames)}; Google may not include them. Parking: from ${chicagoParkRange} a day.</p>${(() => {
           const hotel = hotels.find((item) => item.shortName === "Embassy Suites"), w = chicagoCity.setPrice(hotel, "weekend", today), { park, fee } = chicagoBasics[hotel.shortName];
           return w?.both ? `
-        <p class="price-basis"><strong>Example:</strong> ${esc(hotel.shortName)}, 2 nights ≈ ${dollars(w.total)} + 2 days of self-parking ${dollars(park * 2)} ≈ ${dollars(w.total + park * 2)} (estimate), plus tax and about ${dollars(Math.round(fee))} a night in hotel fees if Google left them out.</p>` : "";
+        <p class="price-basis"><strong>Example:</strong> ${esc(hotel.shortName)}, 2 nights ≈ ${dollars(w.total)} + 2 days' self-parking ${dollars(park * 2)} ≈ ${dollars(w.total + park * 2)} (estimate), plus tax and about ${dollars(Math.round(fee))} a night in fees if Google left them out.</p>` : "";
         })()}
       </section>
       <section class="band" id="hotel-comparison" data-glance-first>
