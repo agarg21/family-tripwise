@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-23 transactions=5
-run: {id: 2026-12-23T10:04Z, started_at: 2026-12-23T10:04Z}
-last_public_release: b6aaf446 12-23 SD Lightscape Dec 24-25 garden hours; before: 820cbcd8
+today: 2026-12-23 transactions=6
+run: none
+last_public_release: 1e2d7f88 12-23 SA ice! BUY2GET2 to Dec 24; before: b6aaf446
 active: none
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 58 of 154 in 12-22 snapshot (28 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-23 10Z run (Dec 23 ET) G16 live 1e2d7f88: SA ice! (JW Hill Country) card: buy 2 get 2 free, code BUY2GET2, online, buy by Dec 24 (ticket page Dec 23, offers copy Dec 21); blackout and visit dates unlisted; line drops Dec 25. Still no Dec 24-25 entry times or resort price. Persona 4.0 (cycle 2, clarity 4/4/4), design 4.0, integrity PASS_WITH_P3. NEXT: G05 sweep after 06:00 ET.
 - 12-23 09Z run (Dec 23 ET) G16 live b6aaf446: SD Lightscape card leads with the Botanic Garden hours page (as of Dec 22, no year): closed Dec 25, last entry 2 p.m. Dec 24, Lightscape not named; "(Dec 24-25: check)" on its dates; Christmas list names it. Zoo still no Dec 24/25 hours. Persona 3.67 (clarity 4/4/4), design 4.0 (cycle 2), integrity PASS_WITH_P3. NEXT: G05 sweep after 06:00 ET.
 - 12-23 08Z run (Dec 23 ET) HOLD JetBlue live 820cbcd8: legal/fees re-read Dec 23, all bag prices and peak dates unchanged; card re-dated, shows to Jan 18. Persona 4.17, design 4.14, integrity PASS_WITH_P3 (P3s: 'fees checked Dec 23' wording, title is November framing). NEXT: G05 sweep after 06:00 ET.
-- 12-23 07Z run (Dec 23 ET) HOLD re-read live 40bfbc59: Six Flags Great America Season Passes (Dec 23): Gold now "Valid all 2027" (was 2026 & 2027), renewal special to 1/4 (Gold) and 1/3 (Prestige) (the watcher's 1/4), upgrade still ends 12/27 at $89; day ticket still "On Sale Soon". Persona 4.0 (clarity 4/5/4), design 4.14, integrity PASS_WITH_P3 (P3: parking row could say Dec 23; ended Silver page says 2026 and 2027 on its Nov 28 read). NEXT: G05 sweep after 06:00 ET.
