@@ -3012,6 +3012,10 @@ test("forecast (Dec 20): six cities open the answer box with a dated weather lin
     assert.match(page(slug, "2026-12-24"), /forecast read Dec&nbsp;2[23]/, `${slug}: Christmas Eve keeps a current read`);
     assert.doesNotMatch(page(slug, "2026-12-25"), /as of Dec 2[12]|\d% chance|rain chance is|forecast read/, `${slug}: no old chance on Dec 25`);
   }
+  // Dec 23 15Z: San Antonio re-read (NWS point forecast updated 13:42Z Dec 23, no alerts): dry, mornings 32 and 31, through Christmas Eve.
+  assert.match(page("san-antonio", "2026-12-24"), /forecast read Dec&nbsp;23/);
+  assert.match(page("san-antonio", "2026-12-24"), /No storm here, sunny through Christmas Day/);
+  assert.doesNotMatch(page("san-antonio", "2026-12-25"), /forecast read|No storm here/);
   // Dec 23 re-read: New York, Washington and Boston carry the forecast through Christmas Eve, then it leaves.
   for (const slug of ["new-york-city", "washington-dc", "boston"]) {
     assert.match(page(slug, "2026-12-24"), /forecast read Dec&nbsp;2[23]/, `${slug}: Christmas Eve keeps the Dec 22-23 read`);

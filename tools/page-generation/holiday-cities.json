@@ -10019,12 +10019,12 @@
         "lead_all_in": true
       },
       "forecast": {
-        "read": "2026-12-22",
-        "until": "2026-12-23",
-        "label": "Near-freezing Christmas mornings",
-        "box": "Thu, Dec 24, and Christmas Day start near freezing (34 and 32 degrees), then sunny, highs 55 and 63, so pack coats",
+        "read": "2026-12-23",
+        "until": "2026-12-24",
+        "label": "Dry but freezing Christmas mornings",
+        "box": "No storm here, sunny through Christmas Day. Thu, Dec 24, and Christmas Day start at 32 and 31 degrees, highs 58 and 63, so pack coats",
         "link": "See the cold-weather plan",
-        "plan": "Thursday, sunny, high near 55, then a freeze that night (about 32), so wear coats for the 6 p.m. boat ride. Christmas Day, sunny, high near 63, low near 44 that night.",
+        "plan": "Thursday, sunny, high near 58, then a freeze that night (about 31), so wear coats for the 6 p.m. boat ride. Christmas Day, sunny, high near 63, low near 43 that night. No NWS alerts for downtown.",
         "source_url": "https://forecast.weather.gov/MapClick.php?lat=29.4252&lon=-98.4946"
       }
     },
