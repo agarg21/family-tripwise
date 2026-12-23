@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-23 transactions=3
-run: none
+run: {id: 2026-12-23T08:03Z, started_at: 2026-12-23T08:03Z}
 last_public_release: 40bfbc59 12-23 Six Flags Great America Gold re-read (valid all 2027; renewal special 1/4); before: 25cff76c
 active: none
 
