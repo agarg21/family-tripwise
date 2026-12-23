@@ -3009,7 +3009,7 @@ test("forecast (Dec 20): six cities open the answer box with a dated weather lin
     assert.doesNotMatch(page(slug, "2026-12-25"), /as of Dec 2[123]|\d% chance|rain chance is|forecast read/, `${slug}: no old chance on Dec 25`);
   }
   assert.match(page("new-york-city", "2026-12-24"), /rain all day today \(100%\)/);
-  assert.match(page("washington-dc", "2026-12-23"), /likely this afternoon, mainly after 3 p\.m\./);
+  assert.match(page("washington-dc", "2026-12-23"), /likely Wed, Dec 23, mainly after 3 p\.m\./);
   // Boston: the rain-day cost sits beside the skating cost, and follows the two pages' own figures (museum $67 to $109, five days $157 to $166 more).
   assert.match(page("boston", "2026-12-23"), /Thursday looks wet, so tickets come to <strong[^>]*>≈\s\$67\sto\s\$109\sfor\s4<\/strong> with a museum/);
   assert.match(page("boston", "2026-12-21"), /\$224 to \$275/);

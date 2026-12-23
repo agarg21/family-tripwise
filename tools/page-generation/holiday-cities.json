@@ -13231,7 +13231,7 @@
             "until": "2026-12-22"
           },
           {
-            "text": "likely this afternoon, mainly after 3 p.m. (80%), through Thu (100%, maybe thunder); Christmas Day looks mostly sunny and cold, high near 42",
+            "text": "likely Wed, Dec 23, mainly after 3 p.m. (80%), through Thu (100%, maybe thunder); Christmas Day looks mostly sunny and cold, high near 42",
             "from": "2026-12-23",
             "until": "2026-12-23"
           },
@@ -13241,7 +13241,7 @@
             "until": "2026-12-24"
           }
         ],
-        "plan": "Thursday, rain (100% chance), maybe a thunderstorm, high near 69: use the rain plan. If it's dry after lunch, try the garden trains. Rain again that night, maybe mixed with snow, low near 32. Friday, mostly sunny and cold, high near 42.",
+        "plan": "Thursday, rain (100% chance), maybe a thunderstorm, high near 69: use the rain plan. If the rain stops after lunch, try the garden trains. Rain again that night, maybe mixed with snow. Christmas Day (Friday), mostly sunny and cold, high near 42.",
         "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.890370000000075&lon=-77.03195999999997"
       }
     },
@@ -13780,7 +13780,7 @@
                   "until": "2026-12-22"
                 },
                 {
-                  "text": "the rain chance is 20% after 4 p.m., then rain is likely from about 1 a.m. (forecast read Dec 23). If it's wet, skip the wall and go to Hudson Yards for Santa at 5 p.m. He's inside, on Level 3 of the shops.",
+                  "text": "the rain chance is 20% after 4 p.m., then rain is likely from about 1 a.m. tonight (forecast read Dec 23). If it's wet, skip the wall and go to Hudson Yards for Santa at 5 p.m. He's inside, on Level 3 of the shops.",
                   "from": "2026-12-23",
                   "until": "2026-12-23"
                 }
@@ -17357,16 +17357,16 @@
         "label": "Storm on Christmas Eve",
         "box": [
           {
-            "text": "rain from about 1 a.m., then 1 to 2 inches Thu, Dec 24, gusts to 46 mph (flood watch, wind advisory); Christmas Day: 30% chance before 1 p.m., high near 43",
+            "text": "rain from about 1 a.m. tonight, 1 to 2 inches Thu, Dec 24, gusts to 46 mph (flood watch, wind advisory); Christmas Day: 30% chance of rain before 1 p.m.",
             "until": "2026-12-23"
           },
           {
-            "text": "rain all day today (100%), 1 to 2 inches, gusts to 46 mph (flood watch, wind advisory); Christmas Day: 30% chance before 1 p.m., high near 43",
+            "text": "rain all day today (100%), 1 to 2 inches, gusts to 46 mph (flood watch, wind advisory); Christmas Day: 30% chance of rain before 1 p.m.",
             "from": "2026-12-24",
             "until": "2026-12-24"
           }
         ],
-        "plan": "Thursday, rain (100% chance), maybe a thunderstorm, 1 to 2 inches, gusts to about 46 mph, high near 62: use the rain plan. A flood watch runs from Wednesday 10 p.m. to Friday 7 a.m., so allow extra travel time. More rain Thursday night. Christmas Day, 30% chance of rain before 1 p.m., then clearing and breezy, high near 43.",
+        "plan": "Thursday, rain (100% chance), 1 to 2 inches, gusts to about 46 mph: use the rain plan. A flood watch runs Wednesday 10 p.m. to Friday 7 a.m., so allow extra travel time. Christmas Day: 30% chance of rain before 1 p.m., then clearing, high near 43.",
         "source_url": "https://forecast.weather.gov/MapClick.php?lat=40.7146&lon=-74.0071"
       }
     },
@@ -21028,7 +21028,7 @@
                   "until": "2026-12-22"
                 },
                 {
-                  "text": "ZooLights runs rain or shine, and today looks dry, with rain likely from early Thursday (forecast read Dec 23). Or try {link:museum-of-illusions|the Museum of Illusions} downtown, ≈ $67 to $109 for 4; guides differ, so check live.",
+                  "text": "ZooLights runs rain or shine, and today looks dry, with rain likely Thursday (forecast read Dec 23). Or try {link:museum-of-illusions|the Museum of Illusions} downtown, ≈ $67 to $109 for 4; guides differ, so check live.",
                   "from": "2026-12-23",
                   "until": "2026-12-23"
                 }
@@ -23587,8 +23587,8 @@
         "read": "2026-12-23",
         "until": "2026-12-24",
         "label": "Rain on Christmas Eve",
-        "box": "100% on Thu, Dec 24, maybe heavy, gusts to 47 mph (flood watch, wind advisory), so swap skating for the Museum of Illusions. Christmas Day: 80%, mainly before noon",
-        "plan": "Thursday, rain (100% chance), possibly heavy, gusts to about 47 mph: follow the rain plan. A flood watch runs from 1 a.m. Thursday to 10 a.m. Friday. Friday, rain likely (80%), mainly before noon, high near 49.",
+        "box": "100% on Thu, Dec 24, maybe heavy, gusts to 47 mph (flood watch, wind advisory), so swap skating for the Museum of Illusions. Christmas Day: 80% chance of rain, mainly before noon",
+        "plan": "Thursday, rain (100% chance), possibly heavy, gusts to about 47 mph: follow the rain plan. A flood watch runs from 1 a.m. Thursday to 10 a.m. Friday. Christmas Day (Friday), rain likely (80%), mainly before noon, high near 49.",
         "source_url": "https://forecast.weather.gov/MapClick.php?lat=42.35866000000004&lon=-71.05673999999993"
       }
     },
