@@ -578,7 +578,7 @@
         "until": "2026-12-25",
         "eve_unknown": true,
         "unknown_short": {
-          "lightscape": "Lightscape (Botanic Garden, Encinitas)"
+          "lightscape": "Lightscape (Encinitas; its garden closes Dec 25, last entry 2 p.m. Dec 24)"
         },
         "items": [
           {
@@ -1074,7 +1074,13 @@
           "dates": "Nov 20, 2026 to Jan 3, 2027",
           "start_on": "2026-11-20",
           "end_on": "2027-01-03",
-          "table_when": "Nov 20 to Jan 3",
+          "table_when": [
+            "Nov 20 to Jan 3",
+            {
+              "text": "(Dec 24-25: check)",
+              "until": "2026-12-25"
+            }
+          ],
           "cost_low": 92,
           "cost_high": 92,
           "cost_from": true,
@@ -1087,7 +1093,13 @@
           "extra_stale": "Parking costs extra; check live.",
           "cost_note": "Prices vary by visit date. Children 2 and under are free. The page doesn't say what age counts as a child. Sales are final; exchanges up to 48 hours ahead, with fees.",
           "cost_priced": "Adults from $28, children from $18.",
-          "watch": "2026 hours aren't posted; KPBS lists a 5 p.m. daily start. The garden's FAQ, still headed 2024, says strollers are allowed, the trail has slopes (one steep), dirt stretches and short stairs, with routes around the stairs, and it runs rain or shine. That 2024 FAQ also says it closed on Christmas Eve and Christmas Day; nothing is posted for 2026.",
+          "watch": [
+            {
+              "text": "Dec 24 and 25: the garden's hours page (as of Dec 22, no year shown) says it is closed all day Dec 25, with last entry at 2 p.m. Dec 24. It doesn't name Lightscape; the 2024 FAQ said Lightscape closed both days. Check first.",
+              "until": "2026-12-25"
+            },
+            "2026 hours aren't posted; KPBS lists a 5 p.m. start. The 2024 FAQ says strollers are allowed: slopes (one steep), dirt stretches and short stairs, with routes around them. It runs rain or shine."
+          ],
           "observed_on": "2026-12-15",
           "sources": [
             {
@@ -1097,6 +1109,10 @@
             {
               "label": "Lightscape FAQs (headed 2024)",
               "url": "https://sdbg.org/lightscape/lightscape-faqs/"
+            },
+            {
+              "label": "Garden hours (as of Dec 22)",
+              "url": "https://sdbg.org/hours-admissions/"
             },
             {
               "label": "KPBS listing (read Nov 4)",
