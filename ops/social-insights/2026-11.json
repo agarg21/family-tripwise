@@ -2,7 +2,7 @@
   "note": "Our own posts' numbers from Zernio analytics (QUEUE G17). Public-safe summary: counts and watch metrics only. avg_watch_s is Reels only; skip_rate_pct is Instagram Reels only, Meta's estimate of views that left in the first 3 seconds; still_watching_3s is Facebook's share of plays still watching at 3 s. See README.md.",
   "month": "2026-11",
   "analytics_access": true,
-  "checked_on": "2026-12-22",
+  "checked_on": "2026-12-23",
   "posts": [
     {
       "entry_id": "2026-11-01-busch-gardens-tampa-2027-fun-card",
@@ -1953,7 +1953,7 @@
       },
       "metrics_as_of": "2026-12-21T16:28:06Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-18-nyc-bronx-zoo-holiday-lights-2026",
@@ -1977,7 +1977,7 @@
       },
       "metrics_as_of": "2026-12-21T08:34:03Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-18-orlando-festival-of-trees-2026",
@@ -2001,7 +2001,7 @@
       },
       "metrics_as_of": "2026-12-21T20:25:56Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-18-six-flags-fiesta-texas-2027-silver-pass",
@@ -2024,7 +2024,7 @@
       },
       "metrics_as_of": "2026-12-21T16:28:06Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-18-six-flags-fiesta-texas-2027-silver-pass",
@@ -2049,7 +2049,7 @@
       },
       "metrics_as_of": "2026-12-21T12:47:19Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-18-six-flags-fiesta-texas-2027-silver-pass",
@@ -2073,7 +2073,7 @@
       },
       "metrics_as_of": "2026-12-21T08:34:03Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-19-dc-gaylord-national-ice-2026",
@@ -2097,7 +2097,7 @@
       },
       "metrics_as_of": "2026-12-22T14:03:24Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-19-dc-smithsonian-zoolights-2026",
@@ -2120,7 +2120,7 @@
       },
       "metrics_as_of": "2026-12-22T02:05:35Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-19-dc-smithsonian-zoolights-2026",
@@ -2145,7 +2145,7 @@
       },
       "metrics_as_of": "2026-12-22T10:52:21Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-19-dc-smithsonian-zoolights-2026",
@@ -2169,7 +2169,7 @@
       },
       "metrics_as_of": "2026-12-22T06:03:34Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-20-lv-ethel-m-holiday-cactus-garden-2026",
@@ -2190,9 +2190,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-20T02:29:15Z",
+      "metrics_as_of": "2026-12-23T05:11:05Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-20-lv-ethel-m-holiday-cactus-garden-2026",
@@ -2215,9 +2215,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-20T02:21:23Z",
+      "metrics_as_of": "2026-12-23T04:43:56Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-20-lv-ethel-m-holiday-cactus-garden-2026",
@@ -2239,9 +2239,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-20T02:21:22Z",
+      "metrics_as_of": "2026-12-23T04:49:28Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-21-nyc-jetblue-holiday-bag-fees-2026",
@@ -2265,7 +2265,7 @@
       },
       "metrics_as_of": "2026-12-21T16:30:03Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-21-nyc-urban-civil-rights-museum-opening-2026",
@@ -2288,7 +2288,7 @@
       },
       "metrics_as_of": "2026-12-21T12:29:06Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-21-nyc-urban-civil-rights-museum-opening-2026",
@@ -2312,7 +2312,7 @@
       },
       "metrics_as_of": "2026-12-21T04:40:04Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-21-seaworld-orlando-2027-fun-card",
@@ -2335,7 +2335,7 @@
       },
       "metrics_as_of": "2026-12-21T04:38:04Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-21-seaworld-orlando-2027-fun-card",
@@ -2360,7 +2360,7 @@
       },
       "metrics_as_of": "2026-12-21T04:55:59Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-21-seaworld-orlando-2027-fun-card",
@@ -2384,7 +2384,7 @@
       },
       "metrics_as_of": "2026-12-21T04:40:04Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-22-chicago-zoolights-2026",
@@ -2407,7 +2407,7 @@
       },
       "metrics_as_of": "2026-12-22T18:04:57Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-22-chicago-zoolights-2026",
@@ -2431,7 +2431,7 @@
       },
       "metrics_as_of": "2026-12-22T06:03:34Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-22-legoland-california-annual-pass",
@@ -2454,7 +2454,7 @@
       },
       "metrics_as_of": "2026-12-22T06:03:31Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-22-legoland-california-annual-pass",
@@ -2479,7 +2479,7 @@
       },
       "metrics_as_of": "2026-12-22T06:51:48Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-22-legoland-california-annual-pass",
@@ -2503,7 +2503,7 @@
       },
       "metrics_as_of": "2026-12-22T02:05:37Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-22-nyc-bronx-zoo-holiday-lights-2026",
@@ -2527,7 +2527,7 @@
       },
       "metrics_as_of": "2026-12-22T18:05:51Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-23-busch-gardens-tampa-2027-fun-card",
@@ -2538,8 +2538,8 @@
       "url": "https://www.facebook.com/1340141542524854_122112375387528950",
       "metrics": {
         "views": 0,
-        "reach": 6,
-        "impressions": 9,
+        "reach": 8,
+        "impressions": 11,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -2548,9 +2548,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-22T02:05:35Z",
+      "metrics_as_of": "2026-12-23T05:11:05Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-23-busch-gardens-tampa-2027-fun-card",
@@ -2575,7 +2575,7 @@
       },
       "metrics_as_of": "2026-12-22T18:55:58Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-23-busch-gardens-tampa-2027-fun-card",
@@ -2597,9 +2597,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 100
       },
-      "metrics_as_of": "2026-12-22T06:03:34Z",
+      "metrics_as_of": "2026-12-23T08:48:54Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-23-dc-smithsonian-zoolights-2026",
@@ -2622,7 +2622,7 @@
       },
       "metrics_as_of": "2026-12-22T18:04:57Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-23-dc-smithsonian-zoolights-2026",
@@ -2646,7 +2646,7 @@
       },
       "metrics_as_of": "2026-12-22T18:05:51Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-24-lv-ethel-m-holiday-cactus-garden-2026",
@@ -2669,7 +2669,7 @@
       },
       "metrics_as_of": "2026-12-22T18:04:57Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-24-lv-ethel-m-holiday-cactus-garden-2026",
@@ -2693,7 +2693,7 @@
       },
       "metrics_as_of": "2026-12-22T18:05:51Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-24-six-flags-great-adventure-2027-silver-pass",
@@ -2716,7 +2716,7 @@
       },
       "metrics_as_of": "2026-12-22T18:04:57Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-24-six-flags-great-adventure-2027-silver-pass",
@@ -2741,7 +2741,7 @@
       },
       "metrics_as_of": "2026-12-22T18:55:58Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-24-six-flags-great-adventure-2027-silver-pass",
@@ -2763,9 +2763,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 33.33
       },
-      "metrics_as_of": "2026-12-22T02:05:37Z",
+      "metrics_as_of": "2026-12-23T04:49:28Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-25-orlando-gaylord-palms-coca-cola-caravan-2026",
@@ -2788,7 +2788,7 @@
       },
       "metrics_as_of": "2026-12-22T18:04:57Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-25-orlando-gaylord-palms-coca-cola-caravan-2026",
@@ -2812,7 +2812,7 @@
       },
       "metrics_as_of": "2026-12-22T18:05:51Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-25-san-diego-mingei-skate-craft-2026",
@@ -2836,7 +2836,7 @@
       },
       "metrics_as_of": "2026-12-22T18:05:51Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-25-six-flags-fiesta-texas-2027-silver-pass",
@@ -2857,9 +2857,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-22T02:05:35Z",
+      "metrics_as_of": "2026-12-23T05:11:05Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-25-six-flags-fiesta-texas-2027-silver-pass",
@@ -2884,7 +2884,7 @@
       },
       "metrics_as_of": "2026-12-22T18:55:58Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     },
     {
       "entry_id": "2026-11-25-six-flags-fiesta-texas-2027-silver-pass",
@@ -2908,7 +2908,7 @@
       },
       "metrics_as_of": "2026-12-22T18:05:51Z",
       "sync": "synced",
-      "checked_on": "2026-12-22"
+      "checked_on": "2026-12-23"
     }
   ]
 }
