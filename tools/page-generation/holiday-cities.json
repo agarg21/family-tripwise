@@ -5359,7 +5359,7 @@
               "url": "https://www.centralfloridazoo.org/asian-lantern-festival-2026-now-open-at-central-florida-zoo/"
             },
             {
-              "label": "Zoo flood closure FAQ (read Dec 15)",
+              "label": "Zoo flood closure FAQ (updated Dec 21, read Dec 22)",
               "url": "https://www.centralfloridazoo.org/zoo-closure-flooding-faq/"
             },
             {
@@ -5378,7 +5378,7 @@
           "extra_label": "Getting there",
           "paused": {
             "from": "2026-12-15",
-            "reason": "Zoo closed by flooding since Nov 23, no reopening date (zoo home page modified Dec 14, flood FAQ and Dec 9 release, read Dec 15). Re-read the zoo's notice, dates and ticket page before removing. If it reopens before Christmas, restore: closed Dec 24 and 25 (dates and christmas_days), Santa photo nights Dec 20-23, Dec 31 family countdowns (git history, b027b228)."
+            "reason": "Zoo closed by flooding since Nov 23; flood FAQ (updated Dec 21, read Dec 22): reopening hoped for around the beginning of the new year, not certain; festival nights canceled through Dec 27, 4-5 days notice of further cancellations; home page (modified Dec 17) still lists select nights to Feb 14 and a Dec 31 event. Re-read the zoo's notice, dates and ticket page before removing. If it reopens before Christmas, restore: closed Dec 24 and 25 (dates and christmas_days), Santa photo nights Dec 20-23, Dec 31 family countdowns (git history, b027b228)."
           }
         },
         {
@@ -6186,9 +6186,9 @@
         },
         {
           "from": "2026-12-15",
-          "until": "2026-12-28",
+          "until": "2027-01-03",
           "name": "Asian Lantern Festival: closed for now",
-          "text": "flooding has shut the Central Florida Zoo in Sanford, with no reopening date (zoo notices read Dec 15). Nights run to Feb 14 once it reopens, so check the zoo before you buy or drive.",
+          "text": "flooding has shut the Central Florida Zoo in Sanford since Nov 23. It hopes to reopen around the new year and has canceled nights through Dec 27 (zoo FAQ, Dec 21). Check before you buy or drive.",
           "href": "https://www.centralfloridazoo.org/zoo-closure-flooding-faq/"
         },
         {
@@ -6434,7 +6434,7 @@
           },
           {
             "label": "Off this year so far",
-            "text": "the Central Florida Zoo countdowns that some guides still list. Flooding has shut the zoo since Nov 23, with no reopening date when we checked Dec 15."
+            "text": "the Central Florida Zoo countdowns that some guides still list. Flooding has shut the zoo since Nov 23; it hopes to reopen around the new year, with no date set (zoo FAQ, Dec 21)."
           },
           {
             "label": "At midnight only",
