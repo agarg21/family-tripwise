@@ -34,6 +34,120 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-f777f863b6",
+      "city": "New York City",
+      "title": "After an 18-month hiatus, Harlem's Apollo Theater reveals its $80 million renovation before live shows return in spring 2027",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/apollo-theater-harlem-80-million-renovation-reopening/",
+          "published": "2026-12-23T14:40Z"
+        }
+      ],
+      "first_seen": "2026-12-23T15:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:festival"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:instagram"
+        ],
+        "actionable": [
+          "place:harlem's apollo theater",
+          "price:$8"
+        ]
+      },
+      "matched_terms": [
+        "festival",
+        "instagram"
+      ],
+      "score": 8,
+      "priority": "normal"
+    },
+    {
+      "id": "t-029d89c3a7",
+      "city": "New York City",
+      "title": "Christmas Weekend 2026 in New York City: Top Things To Do with Kids",
+      "links": [
+        {
+          "outlet": "Mommy Poppins",
+          "url": "https://mommypoppins.com/new-york-city-kids/things-to-do/christmas-weekend-things-to-do-in-nyc-christmas-eve-hanukkah",
+          "published": "2026-12-23T00:00Z"
+        }
+      ],
+      "first_seen": "2026-12-23T15:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:kids",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "new",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:this weekend"
+        ]
+      },
+      "matched_terms": [
+        "kids",
+        "family friendly",
+        "christmas",
+        "new",
+        "2026"
+      ],
+      "score": 9,
+      "priority": "normal"
+    },
+    {
+      "id": "t-9635ee1acb",
+      "city": "San Antonio",
+      "title": "Dozens of migrant children will spend Christmas in Dilley trailer prison, U.S. Rep. Castro says",
+      "links": [
+        {
+          "outlet": "San Antonio Current",
+          "url": "https://www.sacurrent.com/news/san-antonio-news/dozens-of-migrant-children-will-spend-christmas-in-dilley-trailer-prison-u-s-rep-castro-says/",
+          "published": "2026-12-23T14:30Z"
+        },
+        {
+          "outlet": "KSAT 12 (local news)",
+          "url": "https://www.ksat.com/news/local/2026/12/23/34-children-remain-at-dilley-detention-center-rep-castro-says/",
+          "published": "2026-12-23T14:37Z"
+        }
+      ],
+      "first_seen": "2026-12-23T15:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "family:children",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [
+          "outlets:2"
+        ],
+        "actionable": [
+          "date:tuesday",
+          "place:dilley immigration processing center"
+        ]
+      },
+      "matched_terms": [
+        "children",
+        "christmas"
+      ],
+      "score": 10,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
