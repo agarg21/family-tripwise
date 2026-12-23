@@ -1,4 +1,57 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": []
+  "flags": [
+    {
+      "source_id": "atlantis-fall-into-paradise",
+      "operator": "Atlantis Paradise Island",
+      "url": "https://www.atlantisbahamas.com/fall-into-paradise-offer",
+      "check_id": "atlantis-bahamas-fall-into-paradise",
+      "kind": "changed",
+      "detected_at": "2026-12-23T17:57:16.958Z",
+      "previous_headline": "Atlantis Bahamas Special Offers",
+      "headline": "Atlantis Bahamas Special Offers",
+      "added": [
+        "Featured Offer",
+        "Save up to 30% + Complimentary Breakfast for Two & More"
+      ],
+      "removed": [
+        "Save Up to 30% on 2027 Getaways",
+        "Start your vacation countdown now and enjoy exclusive savings of up to 30% off."
+      ],
+      "added_count": 2,
+      "removed_count": 2
+    },
+    {
+      "source_id": "atlantis-cyber-sale",
+      "operator": "Atlantis Paradise Island",
+      "url": "https://www.atlantisbahamas.com/offers/cyber-sale",
+      "check_id": "atlantis-bahamas-cyber-sale-2026",
+      "kind": "changed",
+      "detected_at": "2026-12-23T17:57:19.124Z",
+      "previous_headline": "Holiday Savings | Atlantis Bahamas",
+      "headline": "Exclusive Atlantis Winter Offer | Atlantis Bahamas",
+      "added": [
+        "Save up to 30% + Complimentary Breakfast for Two & $150 Resort Credit",
+        "Book Winter Offer",
+        "Offer Hightlights",
+        "Receive a $150 resort credit",
+        "Book by January 22, 2027, for stays",
+        "Buy Now. Pay Over Time - 0% Interest for up to 6 Months with Flex Pay",
+        "This offer is valid for new reservations for travel January 3, 2027, to November 21, 2027. The up to 30% discount is off the Best Available Rates and requires …",
+        "Daily Utility Service Fee at Harborside Resort ($20.52 per person, per day, inclusive of VAT) and daily Mandatory Gratuities at Harborside Resort ($6.25 per pe…"
+      ],
+      "removed": [
+        "Exclusive Holiday Savings",
+        "Save up to 30% + Enjoy up to $500 in Resort Credits",
+        "Offer Ended",
+        "OFFER HIGHLIGHTS",
+        "Enjoy up to $500 in resort credit.",
+        "Receive $250 for a 4-night stay, plus $50 for each additional night, reaching $500 for stays of 9 nights or more.",
+        "Book now through December 17, 2026, for stays now through November 15, 2027.",
+        "Save Up to 30% at The Cove + $300 in Resort Credit"
+      ],
+      "added_count": 16,
+      "removed_count": 36
+    }
+  ]
 }
