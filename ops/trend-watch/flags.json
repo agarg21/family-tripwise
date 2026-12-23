@@ -295,6 +295,40 @@
       ],
       "score": 9,
       "priority": "normal"
+    },
+    {
+      "id": "t-a25a7aaefc",
+      "city": "Chicago",
+      "title": "Last-minute holiday shopping? Here's what's open in Chicago on Christmas Eve",
+      "links": [
+        {
+          "outlet": "Secret Chicago",
+          "url": "https://secretchicago.com/whats-open-and-closed-on-christmas-eve-chicago-2026/",
+          "published": "2026-12-23T18:45Z"
+        }
+      ],
+      "first_seen": "2026-12-23T19:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "topic:holiday,christmas"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:christmas eve"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "christmas",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
