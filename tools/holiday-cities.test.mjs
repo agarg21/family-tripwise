@@ -2989,20 +2989,25 @@ test("forecast (Dec 20): six cities open the answer box with a dated weather lin
   }
   assert.doesNotMatch(page("san-diego", "2026-12-21"), /id="rain-plan"|National Weather Service/);
   const answer = (day) => page("chicago", day).match(/Rain Dec 23, freezing Dec 24:<\/strong>[^<]*/)[0];
-  assert.match(answer("2026-12-21"), /see ZooLights tonight, not Wednesday/);
   assert.match(answer("2026-12-22"), /rain tonight/);
   assert.doesNotMatch(answer("2026-12-22"), /Monday/);
   assert.match(page("chicago", "2026-12-21"), /Rain on Wednesday<\/strong>/);
   assert.doesNotMatch(page("chicago", "2026-12-23"), /Rain on Wednesday|moved from Wednesday|rain tonight/);
-  assert.match(answer("2026-12-23"), /showers today \(100% chance\)/);
-  assert.match(page("chicago", "2026-12-23"), /chance of showers is 100% by day and 60% in the evening \(forecast read Dec 21\)/);
+  assert.match(answer("2026-12-23"), /showers and storms likely today \(90%\)/);
+  assert.match(answer("2026-12-24"), /30% chance of snow showers today/);
+  assert.match(page("chicago", "2026-12-23"), /rain turns to snow showers tonight \(60%\) \(forecast read Dec 22\)/);
   assert.match(page("orlando", "2026-12-22"), /Wednesday has a 40% chance and Thursday 90% \(forecast read Dec 21\)/);
-  const crayola = page("orlando", "2026-12-21");
+  const crayola = page("orlando", "2026-12-23");
   assert.match(crayola, /Plan on Crayola, indoors \(≈\u00a0\$124 for 4 plus tax\)/);
-  assert.match(crayola, /≈\s\$174\sfor\s4<\/strong> plus tax if rain/);
+  assert.match(page("orlando", "2026-12-21"), /≈\s\$174\sfor\s4<\/strong> plus tax if rain/);
   assert.doesNotMatch(page("orlando", "2026-12-23"), /Wednesday has a 40% chance/i);
-  assert.match(page("orlando", "2026-12-23"), /90% chance of showers, maybe thunder, as of Dec 21/);
-  for (const slug of ["orlando", "chicago"]) assert.doesNotMatch(page(slug, "2026-12-24"), /as of Dec 21|\d% chance|rain chance is|forecast read/, `${slug}: no old chance on Dec 24`);
+  assert.match(page("orlando", "2026-12-23"), /30% chance, mainly after 4&nbsp;p\.m\., and 60% at night, as of Dec 22/);
+  assert.match(page("orlando", "2026-12-24"), /70% chance of showers, maybe thunder after 1&nbsp;p\.m\., as of Dec 22/);
+  // Dec 23 re-read (NWS copies issued Dec 22): Orlando and Chicago carry the forecast through Christmas Eve, then it leaves.
+  for (const slug of ["orlando", "chicago"]) {
+    assert.match(page(slug, "2026-12-24"), /forecast read Dec&nbsp;22/, `${slug}: Christmas Eve keeps the Dec 22 read`);
+    assert.doesNotMatch(page(slug, "2026-12-25"), /as of Dec 2[12]|\d% chance|rain chance is|forecast read/, `${slug}: no old chance on Dec 25`);
+  }
   // Dec 23 re-read: New York, Washington and Boston carry the forecast through Christmas Eve, then it leaves.
   for (const slug of ["new-york-city", "washington-dc", "boston"]) {
     assert.match(page(slug, "2026-12-24"), /forecast read Dec&nbsp;2[23]/, `${slug}: Christmas Eve keeps the Dec 22-23 read`);

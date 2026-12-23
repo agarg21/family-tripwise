@@ -2957,7 +2957,7 @@
               "steps": [
                 {
                   "at": "Storms?",
-                  "text": "40% chance from about 1 p.m., and 60% at night, as of Dec 21. If it turns wet, do {link:crayola-christmas|Crayola} instead; see If it rains below."
+                  "text": "30% chance, mainly after 4 p.m., and 60% at night, as of Dec 22. If it turns wet, do {link:crayola-christmas|Crayola} instead; see If it rains below."
                 },
                 {
                   "at": "By day",
@@ -3024,8 +3024,8 @@
                   "at": "Storms?",
                   "text": [
                     {
-                      "text": "90% chance of showers, maybe thunder, as of Dec 21.",
-                      "until": "2026-12-23"
+                      "text": "70% chance of showers, maybe thunder after 1 p.m., as of Dec 22.",
+                      "until": "2026-12-24"
                     },
                     "If it's wet, start with the \"Rain?\" plan below."
                   ]
@@ -6799,12 +6799,12 @@
         ]
       },
       "forecast": {
-        "read": "2026-12-21",
-        "until": "2026-12-23",
+        "read": "2026-12-22",
+        "until": "2026-12-24",
         "label": "Rain, maybe storms, on Dec 24",
-        "box": "90% chance. Plan on Crayola, indoors (≈ $124 for 4 plus tax). Christmas Day looks dry",
-        "plan": "Thursday, showers and possibly a thunderstorm (90% chance), high near 77: use the rain plan. More showers that night (80%), so save the Celebration snow for another night. Friday, partly sunny but cooler, high near 55: bring coats.",
-        "source_url": "https://forecast.weather.gov/MapClick.php?lat=28.54&lon=-81.38"
+        "box": "70% chance. Plan on Crayola, indoors (≈ $124 for 4 plus tax). Christmas Day looks dry but cold, high near 53",
+        "plan": "Thursday, mostly cloudy, high near 79, showers likely (70%), maybe a thunderstorm after 1 p.m.: use the rain plan. Showers that night (80%), so save the Celebration snow for another night. Friday, partly sunny and much cooler, high near 53: bring coats.",
+        "source_url": "https://forecast.weather.gov/MapClick.php?CityName=Orlando&state=FL&site=MLB&lat=28.5047&lon=-81.3742"
       }
     },
     "san-antonio": {
@@ -17519,7 +17519,7 @@
                   "text": [
                     "only if it's dry: {link:zoolights|ZooLights} at Lincoln Park Zoo, on Santa's last night: {cost:zoolights} bought ahead, or ≈ $80 for 4 on the day; any left at the gate are cash only. It's closed Dec 24 and 25.",
                     {
-                      "text": "The chance of showers is 100% by day and 60% in the evening (forecast read Dec 21).",
+                      "text": "Showers and storms are likely by day (90%), then rain turns to snow showers tonight (60%) (forecast read Dec 22).",
                       "until": "2026-12-23"
                     }
                   ]
@@ -20815,28 +20815,29 @@
         "under_note": "* Usual Friday times. The Park District lists both conservatories open on Christmas Day but gives no hours for it. One page has Lincoln Park open to 5 p.m.; we use the earlier time."
       },
       "forecast": {
-        "read": "2026-12-21",
-        "until": "2026-12-23",
+        "read": "2026-12-22",
+        "until": "2026-12-24",
         "label": "Rain Dec 23, freezing Dec 24",
         "box": [
-          {
-            "text": "see ZooLights tonight, not Wednesday (100% chance of showers): ≈ $80 for 4 bought today. Check tonight's forecast first. Christmas Eve's high is near 28",
-            "until": "2026-12-21"
-          },
           {
             "text": "rain tonight (100%) and Wed (100%), so do outdoor plans by day today (20%) and stay indoors Wed. Christmas Eve's high is near 28",
             "from": "2026-12-22",
             "until": "2026-12-22"
           },
           {
-            "text": "showers today (100% chance), maybe with thunder after 3 p.m., so stay indoors. Christmas Eve's high is near 28",
+            "text": "showers and storms likely today (90%), gusts to 35 mph, so stay indoors; tonight rain turns to snow showers. Christmas Eve's high is near 27",
             "from": "2026-12-23",
             "until": "2026-12-23"
+          },
+          {
+            "text": "a 30% chance of snow showers today, breezy, high near 27; Christmas Day looks mostly sunny, high near 38",
+            "from": "2026-12-24",
+            "until": "2026-12-24"
           }
         ],
         "link": "See the Dec 24 and 25 cold-weather plan",
-        "plan": "Thursday, mostly cloudy and breezy, high near 28: eat lunch at Navy Pier, not the outdoor market. Friday, mostly sunny, high near 34.",
-        "source_url": "https://forecast.weather.gov/MapClick.php?lat=41.88&lon=-87.63"
+        "plan": "Thursday, mostly cloudy and breezy, a 30% chance of snow showers, high near 27: eat lunch at Navy Pier, not the outdoor market. Friday, mostly sunny, high near 38.",
+        "source_url": "https://forecast.weather.gov/MapClick.php?lat=41.86766&lon=-87.62574"
       }
     },
     "boston": {
