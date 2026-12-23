@@ -10275,7 +10275,7 @@
                       "until": "2026-12-22"
                     },
                     {
-                      "text": "80% chance after 1 p.m. and 100% tonight (forecast read Dec 21).",
+                      "text": "80% chance, mainly after 3 p.m., and 100% tonight (forecast read Dec 22).",
                       "from": "2026-12-23",
                       "until": "2026-12-23"
                     },
@@ -10305,7 +10305,7 @@
                   "until": "2026-12-22"
                 },
                 {
-                  "text": "rain is likely after 1 p.m. (80%) and tonight (100%; forecast read Dec 21). Instead, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m. Or {link:building-museum-rink|skate indoors}, {cost:building-museum-rink}: it's open today.",
+                  "text": "rain is likely after 3 p.m. (80%) and tonight (100%; forecast read Dec 22). Instead, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m. Or {link:building-museum-rink|skate indoors}, {cost:building-museum-rink}: it's open today.",
                   "from": "2026-12-23",
                   "until": "2026-12-23"
                 }
@@ -13222,27 +13222,27 @@
         ]
       },
       "forecast": {
-        "read": "2026-12-21",
-        "until": "2026-12-23",
+        "read": "2026-12-22",
+        "until": "2026-12-24",
         "label": "Rain Dec 23 and 24",
         "box": [
           {
-            "text": "likely Wed afternoon (80%) through Thu (90%, mainly before 1 p.m.), so see ZooLights by Tuesday; Christmas Day looks mostly sunny",
-            "until": "2026-12-21"
-          },
-          {
-            "text": "likely Wed afternoon (80%) through Thu (90%, mainly before 1 p.m.), so see ZooLights tonight; Christmas Day looks mostly sunny",
-            "from": "2026-12-22",
+            "text": "likely Wed, mainly after 3 p.m. (80%), through Thu (100%, maybe thunder); Christmas Day looks mostly sunny and cold, high near 42",
             "until": "2026-12-22"
           },
           {
-            "text": "likely this afternoon (80%) through Thu (90%, mainly before 1 p.m.); Christmas Day looks mostly sunny",
+            "text": "likely this afternoon, mainly after 3 p.m. (80%), through Thu (100%, maybe thunder); Christmas Day looks mostly sunny and cold, high near 42",
             "from": "2026-12-23",
             "until": "2026-12-23"
+          },
+          {
+            "text": "all day today (100%, maybe thunder), maybe mixed with snow tonight; Christmas Day looks mostly sunny and cold, high near 42",
+            "from": "2026-12-24",
+            "until": "2026-12-24"
           }
         ],
-        "plan": "Thursday, rain (90% chance), mainly before 1 p.m., high near 69: use the rain plan. If it's dry after lunch, try the garden trains. Rain is likely again that night (60%), maybe with snow by morning. Friday, mostly sunny, high near 47.",
-        "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.89&lon=-77.03"
+        "plan": "Thursday, rain (100% chance), maybe a thunderstorm, high near 69: use the rain plan. If it's dry after lunch, try the garden trains. Rain again that night, maybe mixed with snow, low near 32. Friday, mostly sunny and cold, high near 42.",
+        "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.890370000000075&lon=-77.03195999999997"
       }
     },
     "new-york-city": {
@@ -13780,7 +13780,7 @@
                   "until": "2026-12-22"
                 },
                 {
-                  "text": "the rain chance is 30% after 1 p.m. and 100% tonight (forecast read Dec 21). If it's wet, skip the wall and go to Hudson Yards for Santa at 5 p.m. He's inside, on Level 3 of the shops.",
+                  "text": "the rain chance is 20% after 4 p.m., then rain is likely from about 1 a.m. (forecast read Dec 23). If it's wet, skip the wall and go to Hudson Yards for Santa at 5 p.m. He's inside, on Level 3 of the shops.",
                   "from": "2026-12-23",
                   "until": "2026-12-23"
                 }
@@ -17352,12 +17352,22 @@
         ]
       },
       "forecast": {
-        "read": "2026-12-22",
-        "until": "2026-12-23",
+        "read": "2026-12-23",
+        "until": "2026-12-24",
         "label": "Storm on Christmas Eve",
-        "box": "about an inch of rain and gusts to about 47 mph on Thu, Dec 24 (flood watch, wind advisory); Christmas Day, 30% chance of rain before 1 p.m., then clearing, high near 43",
-        "plan": "Thursday, rain (100% chance), maybe a thunderstorm, about an inch, gusts to about 47 mph, high near 63: use the rain plan. A flood watch runs from Wednesday 10 p.m. to Friday 7 a.m., so allow extra travel time. More rain Thursday night. Christmas Day, 30% chance of rain before 1 p.m., then clearing and breezy, high near 43.",
-        "source_url": "https://forecast.weather.gov/MapClick.php?lat=40.7211&lon=-74.0131&FcstType=text&unit=1&lg=en"
+        "box": [
+          {
+            "text": "rain from about 1 a.m., then 1 to 2 inches Thu, Dec 24, gusts to 46 mph (flood watch, wind advisory); Christmas Day: 30% chance before 1 p.m., high near 43",
+            "until": "2026-12-23"
+          },
+          {
+            "text": "rain all day today (100%), 1 to 2 inches, gusts to 46 mph (flood watch, wind advisory); Christmas Day: 30% chance before 1 p.m., high near 43",
+            "from": "2026-12-24",
+            "until": "2026-12-24"
+          }
+        ],
+        "plan": "Thursday, rain (100% chance), maybe a thunderstorm, 1 to 2 inches, gusts to about 46 mph, high near 62: use the rain plan. A flood watch runs from Wednesday 10 p.m. to Friday 7 a.m., so allow extra travel time. More rain Thursday night. Christmas Day, 30% chance of rain before 1 p.m., then clearing and breezy, high near 43.",
+        "source_url": "https://forecast.weather.gov/MapClick.php?lat=40.7146&lon=-74.0071"
       }
     },
     "chicago": {
@@ -21003,7 +21013,7 @@
             },
             {
               "label": "Free instead of ZooLights",
-              "text": "{link:quincy-rink|outdoor skating in Quincy}, noon to 8 p.m. Skate rental is extra. Rain or warm weather can close it. Wednesday's high is near 56 (forecast read Dec 21), so check first."
+              "text": "{link:quincy-rink|outdoor skating in Quincy}, noon to 8 p.m. Skate rental is extra. Rain or warm weather can close it. Wednesday's high is near 50 (forecast read Dec 23), so check first."
             },
             {
               "label": "Wet or very cold?",
@@ -21018,7 +21028,7 @@
                   "until": "2026-12-22"
                 },
                 {
-                  "text": "ZooLights runs rain or shine, and today looks mostly cloudy, with rain likely from about 5 a.m. Thursday (forecast read Dec 21). Or try {link:museum-of-illusions|the Museum of Illusions} downtown, ≈ $67 to $109 for 4; guides differ, so check live.",
+                  "text": "ZooLights runs rain or shine, and today looks dry, with rain likely from early Thursday (forecast read Dec 23). Or try {link:museum-of-illusions|the Museum of Illusions} downtown, ≈ $67 to $109 for 4; guides differ, so check live.",
                   "from": "2026-12-23",
                   "until": "2026-12-23"
                 }
@@ -21102,8 +21112,8 @@
                   "at": "Rain?",
                   "text": [
                     {
-                      "text": "100% chance, with strong gusts, as of Dec 21, so expect to use the rain version.",
-                      "until": "2026-12-23"
+                      "text": "100% chance, possibly heavy, with gusts to about 47 mph, as of Dec 23, so expect to use the rain version.",
+                      "until": "2026-12-24"
                     },
                     "If it's wet, follow the \"Rain plan\" below. The outdoor stops here are for a dry day."
                   ]
@@ -21180,8 +21190,8 @@
                   "text": [
                     "{link:la-salette|the La Salette lights} in Attleboro, 5 to 9 p.m. Both towns are south of Boston.",
                     {
-                      "text": "Thursday night has a 90% chance of rain (forecast read Dec 21) and the lights may close in bad weather, so Friday looks better.",
-                      "until": "2026-12-23"
+                      "text": "Thursday night has a 100% chance of rain, possibly heavy (forecast read Dec 23), and the lights may close in bad weather, so Friday looks better.",
+                      "until": "2026-12-24"
                     }
                   ]
                 }
@@ -23574,12 +23584,12 @@
       "table_wide_names": true,
       "sort_outside": true,
       "forecast": {
-        "read": "2026-12-21",
-        "until": "2026-12-23",
+        "read": "2026-12-23",
+        "until": "2026-12-24",
         "label": "Rain on Christmas Eve",
-        "box": "100% chance on Thu, Dec 24, with strong gusts, so swap skating for the Museum of Illusions. Christmas Day: 60%, mainly before 9 a.m., then partly sunny",
-        "plan": "Thursday, rain (100% chance), gusts as high as 41 mph: follow the rain plan. Friday, rain likely (60%), mainly before 9 a.m., then partly sunny, high near 46.",
-        "source_url": "https://forecast.weather.gov/MapClick.php?lat=42.355&lon=-71.065"
+        "box": "100% on Thu, Dec 24, maybe heavy, gusts to 47 mph (flood watch, wind advisory), so swap skating for the Museum of Illusions. Christmas Day: 80%, mainly before noon",
+        "plan": "Thursday, rain (100% chance), possibly heavy, gusts to about 47 mph: follow the rain plan. A flood watch runs from 1 a.m. Thursday to 10 a.m. Friday. Friday, rain likely (80%), mainly before noon, high near 49.",
+        "source_url": "https://forecast.weather.gov/MapClick.php?lat=42.35866000000004&lon=-71.05673999999993"
       }
     },
     "las-vegas": {
