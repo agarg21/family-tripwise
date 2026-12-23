@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-22 transactions=19
-run: {id: 2026-12-23T01:04Z, started_at: 2026-12-23T01:04Z}
+today: 2026-12-22 transactions=20
+run: none
 last_public_release: 07402ab4 12-22 G16 SA Christmas page forecast: NWS re-read Dec 22 (near-freezing Dec 24-25 mornings 34/32, sunny, highs 55/63), replacing KSAT; before: 5da1a8f7
 active: none
 
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 58 of 154 in 12-22 snapshot (28 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-23 01Z run (Dec 22 ET) G16 trend flags dropped (2), no page change: San Antonio Report's 12 restaurants open Christmas Day (Dec 22) confirms our Dean's brunch line (7 a.m. to 3 p.m., $55 adult); the rest have no kids' price or are not downtown picks, and the page's dinner table (read Dec 18) already answers the question. Mount Sinai celebrity toy visit: children as the subject, no visitor action. NEXT: G05 Dec 23 after 06:00 ET; HOLDS FORECAST Dec 23.
 - 12-23 00Z run (Dec 22 ET) G16 trend flag (SA Christmas freeze) live 07402ab4: SA Christmas page forecast now NWS (read Dec 22, until Dec 23; docs/research/san-antonio-christmas-forecast-2026-12-22.md). Persona 4.0 (clarity 4/4/4), design 4.1, integrity PASS after a P2 fix (Fri-night 44 added to the record). 3 more flags dropped (NYC storm covered; SA camps; Amtrak Igloofest). NEXT: SA restaurants flag, Mount Sinai flag; G05 Dec 23; HOLDS FORECAST Dec 23 (now 6 cities incl. SA).
 - 12-22 23Z run (Dec 22 ET) G09w Great Wolf flag ("GOVX Offer", "Savings for Those Who Serve.") closed, no page change: heroes page (official) has no GOVX text; Howling Heroes up to 40% off for ID.me-verified groups, no price or dates (docs/research/great-wolf-govx-flag-2026-12-22.md). NEXT: G05 Dec 23; HOLDS FORECAST Dec 23.
-- 12-22 22Z run (Dec 22 ET) G16 normal trend flags dropped (5): DC Signature Theatre Secret Garden (official page Dec 22: runs Dec 8-Feb 21 in Arlington, no price posted, ages 8+, under-6 not admitted, 2.5 h: no family-of-4 cost, not new); Chicago airport rush (forecast lines ride HOLDS FORECAST); Harlem toy-store giveaway (local, no visitor action); SA tamale preorders (one shop); Orlando 2026 theme-park recap (no date or action). No page change. GSC pointer + scoreboard moved to 12-22 snapshot. NEXT: G05 Dec 23; HOLDS FORECAST Dec 23.
