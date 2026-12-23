@@ -72,6 +72,113 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-8484202057",
+      "city": "San Antonio",
+      "title": "Holiday travel rush begins at San Antonio International Airport amid winter storm threat",
+      "links": [
+        {
+          "outlet": "KSAT 12 (local news)",
+          "url": "https://www.ksat.com/news/local/2026/12/23/holiday-travel-rush-begins-at-san-antonio-international-airport-amid-winter-storm-threat/",
+          "published": "2026-12-23T13:24Z"
+        },
+        {
+          "outlet": "KENS 5 (local news)",
+          "url": "https://www.kens5.com/article/news/local/san-antonio-airport-tsa-wait-times-travel-christmas-holiday-flights-texas/273-08708438-703b-4636-8093-ef4a60919a87",
+          "published": "2026-12-23T03:08Z"
+        }
+      ],
+      "first_seen": "2026-12-23T06:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [
+          "outlets:2",
+          "buzz:long lines"
+        ],
+        "actionable": [
+          "date:wednesday"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "long lines"
+      ],
+      "score": 9,
+      "priority": "high"
+    },
+    {
+      "id": "t-dd5f16ac38",
+      "city": "San Antonio",
+      "title": "Holiday trash pickup shifts, free parking returns as San Antonio closes city offices",
+      "links": [
+        {
+          "outlet": "KENS 5 (local news)",
+          "url": "https://www.kens5.com/article/entertainment/events/holiday-trash-pickup-shifts-free-parking-returns-san-antonio-closes-city-offices-christmas-new-year-garbage-recycling-libraries-311-animal-care/273-db08c1c1-2164-4b27-b3be-5bb6f2d08a65",
+          "published": "2026-12-23T13:59Z"
+        }
+      ],
+      "first_seen": "2026-12-23T14:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "returns",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:dec. 24",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "returns"
+      ],
+      "score": 8,
+      "priority": "normal"
+    },
+    {
+      "id": "t-a9e04229b8",
+      "city": "San Antonio",
+      "title": "The sweetest stocking stuffers: Methodist Hospital wraps newborns in 62 years of Christmas tradition",
+      "links": [
+        {
+          "outlet": "KENS 5 (local news)",
+          "url": "https://www.kens5.com/article/news/local/sweetest-stocking-stuffers-methodist-hospital-wraps-newborns-62-years-christmas-tradition-blue-bird-auxiliary-volunteers-december-babies-handmade-caps/273-048bd45d-4d8e-4e53-b508-9444f8330977",
+          "published": "2026-12-23T13:16Z"
+        }
+      ],
+      "first_seen": "2026-12-23T14:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio (local outlet)",
+          "family:families",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": []
+      },
+      "matched_terms": [
+        "families",
+        "christmas",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
