@@ -113,6 +113,74 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-415f2ae44b",
+      "city": "New York City",
+      "title": "New Jersey to be under state of emergency ahead of Christmas Eve storm",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/new-jersey-to-be-under-state-of-emergency-ahead-of-christmas-eve-storm/",
+          "published": "2026-12-23T19:18Z"
+        }
+      ],
+      "first_seen": "2026-12-23T20:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:christmas eve"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-468c918473",
+      "city": "Orlando",
+      "title": "Fun Spot America plans New Year's Eve fireworks in Orlando, drone show in Kissimmee",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/fun-spot-america-plans-new-years-eve-fireworks-orlando-drone-show-kissimmee/H7D5SDO6QZCSNGXRRZ5SKLFX6Q/",
+          "published": "2026-12-23T19:00Z"
+        }
+      ],
+      "first_seen": "2026-12-23T20:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:new year's eve,fireworks,drone show"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "fireworks",
+        "drone show",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
