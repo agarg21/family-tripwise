@@ -2,7 +2,7 @@
 Format: `- <act-from date ET or "owner"> | <what; unblock>`. One line per subject; overwrite.
 Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: change its date. Owner lines belong to an owner session.
 
-- 2026-12-23 | FORECAST: Orlando, Chicago, SA lines leave after Dec 23: re-read forecast.weather.gov today (≤3 pages a release; never api.weather.gov). NYC, DC, Boston re-read Dec 23 (DC copy Dec 22; live 9c5684f3), run to Dec 24: re-read Dec 24 to extend to Dec 25. Every step with a chance needs `until`. Drop `forecast` after Dec 25.
+- 2026-12-24 | FORECAST: all lines run to Dec 24 (NYC, Boston read Dec 23; DC, Orlando, Chicago copies issued Dec 22; Orlando/Chicago live 25cff76c). SA line (read Dec 22) left after Dec 23: no current NWS copy (3 SA URLs served Nov/Dec 14 copies). Re-read Dec 24 (≤3 pages a release; never api.weather.gov) to extend to Dec 25. Every step with a chance needs `until`. Drop `forecast` after Dec 25.
 - 2026-11-28 | CO/UT re-reads (Vail, Keystone, Heavenly, Copper, Crested Butte, Snowbird) ride resort-facts (G19). Alta tickets: unread
 - 2026-12-31 | LV teens (586d1446): after Dec 31 drop "Until Dec 31, 2026" Neon $75 and "Before January 1" $198; Bellagio holiday display ends Jan 2; X-Scream closure re-read.
 - 2026-12-26 | G19 West: Stevens Pass Nordic Center dates TBD; Alyeska unread. Telluride: its page still says "target Dec 11" (no opening confirmed); re-read with the Dec 26 artifact.
