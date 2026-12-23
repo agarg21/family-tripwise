@@ -1484,6 +1484,9 @@ test("New Year's Eve tables (read Dec 16 to 21): San Antonio and San Diego times
   assert.match(t, /Noon balloon drop[^]*The DoSeum Kids Countdown[^]*countdown at noon[^]*≈ \$100[^]*time and \$25 price per the San Antonio Current[^]*Kids Countdown at Hemisfair/);
   assert.match(t, /<a href="https:\/\/www\.sacurrent\.com\/[^"]+">The DoSeum Kids Countdown<\/a>/);
   assert.match(t, /San Antonio Current says strollers/);
+  // Dec 23: the San Antonio Report says adults and kids from 1 each pay, so the ≈ $100 (4 × $25) basis is named, still as a news claim.
+  assert.match(t, /San Antonio Report \(Dec 23\) says adults and kids from age 1 each pay \$25/);
+  assert.doesNotMatch(t, /ask if adults need a ticket/);
   assert.equal(4 * 25, 100);
   assert.match(t, /last year&#39;s party sold out[^]*couldn(?:&#39;|')t open the museum(?:&#39;|')s ticket page/);
   assert.match(t, /Not confirmed:<\/strong> two more noon parties, both free/);
