@@ -187,6 +187,114 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-0d2668e03a",
+      "city": "Orlando",
+      "title": "Christmas Weekend 2026 in Orlando Top Things To Do With Kids",
+      "links": [
+        {
+          "outlet": "Mommy Poppins",
+          "url": "https://mommypoppins.com/Christmas-weekend-things-to-do-in-orlando",
+          "published": "2026-12-23T00:00Z"
+        }
+      ],
+      "first_seen": "2026-12-23T17:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "family:kids",
+          "topic:christmas,holiday"
+        ],
+        "novelty": [
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": []
+      },
+      "matched_terms": [
+        "kids",
+        "family friendly",
+        "christmas",
+        "holiday",
+        "2026"
+      ],
+      "score": 8,
+      "priority": "normal"
+    },
+    {
+      "id": "t-db0b1cee5f",
+      "city": "Orlando",
+      "title": "SeaWorld Orlando launches Ocean Discovery Days with behind-the-scenes animal experiences",
+      "links": [
+        {
+          "outlet": "News 6 ClickOrlando (theme parks)",
+          "url": "https://www.clickorlando.com/theme-parks/2026/12/23/seaworld-orlando-launches-ocean-discovery-days-with-behind-the-scenes-animal-experiences/",
+          "published": "2026-12-23T16:01Z"
+        }
+      ],
+      "first_seen": "2026-12-23T17:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "family:families",
+          "topic:seaworld"
+        ],
+        "novelty": [
+          "launches",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": []
+      },
+      "matched_terms": [
+        "families",
+        "seaworld",
+        "launches"
+      ],
+      "score": 8,
+      "priority": "normal"
+    },
+    {
+      "id": "t-eaec15e2d2",
+      "city": "San Antonio",
+      "title": "From parties to fireworks, here's where to celebrate New Year's Eve in San Antonio",
+      "links": [
+        {
+          "outlet": "San Antonio Report",
+          "url": "https://sanantonioreport.org/parties-fireworks-where-to-celebrate-new-years-eve-san-antonio-2027/",
+          "published": "2026-12-23T17:00Z"
+        }
+      ],
+      "first_seen": "2026-12-23T17:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "family:family",
+          "topic:fireworks,new year's eve"
+        ],
+        "novelty": [
+          "new",
+          "first",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "fireworks",
+        "new year's eve",
+        "new",
+        "first",
+        "2026"
+      ],
+      "score": 9,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
