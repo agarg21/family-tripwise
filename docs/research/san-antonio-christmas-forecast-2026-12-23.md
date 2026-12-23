@@ -17,3 +17,7 @@ Verified on the National Weather Service for the page's point (29.4252, -98.4946
 
 Page change (SA Christmas page `forecast`, read Dec 23, until Dec 24): "Dry but freezing Christmas mornings": no storm in San Antonio, sunny through Christmas Day, mornings 32 and 31, highs 58 and 63. Drops after Dec 24.
 Flag closed: t-8484202057 (built). t-a9e04229b8 (hospital newborn caps) dropped: children as the subject (blocker). t-dd5f16ac38 (SA free parking Dec 24-25) left for the next run.
+
+## Correction (2026-12-23, 17Z run)
+
+api.weather.gov's robots.txt is `User-agent: * / Disallow: /`, so the read above broke the project's source rule (Muse 12-23 Q2). Re-verified once on the public NWS page the site links, forecast.weather.gov MapClick text view for 29.4252,-98.4946 ("2 Miles SSE San Antonio TX", Last Update 10:32 am CST Dec 23, 2026): Thursday sunny, high near 58; Thursday night clear, low around 31; tonight low around 32; Christmas Day sunny, high near 63; Friday night low around 43. Same values as the live page line; no page change. This page is the source of record for the line.

@@ -2,7 +2,7 @@
 Format: `- <act-from date ET or "owner"> | <what; unblock>`. One line per subject; overwrite.
 Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: change its date. Owner lines belong to an owner session.
 
-- 2026-12-24 | FORECAST: all lines run to Dec 24 (NYC, Boston read Dec 23; DC, Orlando, Chicago copies issued Dec 22; Orlando/Chicago live 25cff76c). SA line (read Dec 22) left after Dec 23: no current NWS copy (3 SA URLs served Nov/Dec 14 copies). Re-read Dec 24 (≤3 pages a release; never api.weather.gov) to extend to Dec 25. Every step with a chance needs `until`. Drop `forecast` after Dec 25.
+- 2026-12-24 | FORECAST: all six lines run to Dec 24 (NYC, Boston, Orlando, SA read Dec 23; DC, Chicago copies issued Dec 22). Re-read Dec 24 from forecast.weather.gov MapClick only (text view `&FcstType=text&TextType=1` works; ≤3 pages a release; never api.weather.gov: robots Disallow, 15Z Dec 23 slip) to extend to Dec 25. Every step with a chance needs `until`. Drop `forecast` after Dec 25.
 - 2026-11-28 | CO/UT re-reads (Vail, Keystone, Heavenly, Copper, Crested Butte, Snowbird) ride resort-facts (G19). Alta tickets: unread
 - 2026-12-31 | LV teens (586d1446): after Dec 31 drop "Until Dec 31, 2026" Neon $75 and "Before January 1" $198; Bellagio holiday display ends Jan 2; X-Scream closure re-read.
 - 2026-12-26 | G19 West: Stevens Pass Nordic Center dates TBD; Alyeska unread. Telluride: its page still says "target Dec 11" (no opening confirmed); re-read with the Dec 26 artifact.
@@ -69,3 +69,5 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-28 | NYC First Day walk (Jan 1, hunterspointparks.org/events, read Dec 21): when sign-up opens, update the /this-week/ card and post it by Dec 31. DC rink: Dec 29-30 opening unclear (notice says Tue 28, Wed 29).
 - 2026-12-28 | SA New Year's Eve (18ac061c): The DoSeum's own 2026 page (only if search shows it): price, sold out? Chicken N Pickle adult $. SA kids guide + itinerary: Dec 31 'closed' could add the party.
 - 2026-12-26 | Boston ski (30cf2692): Blue Hills and Nashoba expected Dec 26 (OnTheSnow): re-read their own pages; hand statuses hide Dec 27-28. Blue Hills hours page may be last season's.
+
+- 2027-01-04 | G16 wrap-up (Muse 12-23 Q6): Christmas pages at pos ≤11 with 0 clicks (Orlando 0/104 pos 8.66, theme-park 0/49, SA 0/102): note in next season's holiday page plan as position-without-click evidence; no CTR claim (§6a).
