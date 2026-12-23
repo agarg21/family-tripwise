@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-23 transactions=0
-run: {id: 2026-12-23T05:04Z, started_at: 2026-12-23T05:04Z}
-last_public_release: 3e7e0be6 12-22 G13 rank 1 Chicago family hotels: answer-box Main catch + Example lines under 30 words; before: 9eadc0a1
+today: 2026-12-23 transactions=1
+run: none
+last_public_release: 9c5684f3 12-23 G16 Christmas forecast re-read NYC, DC, Boston (flood watch, wind advisory; run to Dec 24); before: 3e7e0be6
 active: none
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 58 of 154 in 12-22 snapshot (28 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-23 05Z run (Dec 23 ET) G16 FORECAST live 9c5684f3: NWS re-read for NYC, DC, Boston (NYC 1-2 in. Thu, gusts 46 mph, flood watch; Boston 100% possibly heavy, gusts 47, Christmas Day 80% before noon; DC copy issued Dec 22: Fri sunny, high 42); lines run to Dec 24; NYC and Boston plans lead with the wet-day swap through Dec 24. Persona 4.03 (clarity ≥4), design 3.86 (D34), integrity PASS_WITH_P3 after 3 cycles. SD zoo re-read moved to Dec 28 (weekly limit). NEXT: Orlando, Chicago, SA forecast today; G05 after 06:00 ET.
 - 12-23 04Z run (Dec 22 ET) G16 trend flag dropped, no page change: FOX 5 SD Rady Children's toy and book drive is a hospital donation drive (children as the subject, no visitor trip action), same call as the Mount Sinai flag. Article fetch needed an unanswered permission; title alone settles it. NEXT: G05 + HOLDS FORECAST after 06:00 ET Dec 23.
 - 12-23 03Z run (Dec 22 ET) G13 rank 1 live 3e7e0be6: Chicago family hotels answer box "Main catch" (36 to 29 words) and "Example" (31 to 27) now under 30 words, same facts. Persona 3.83 (clarity 4/5/4), design 4.0, integrity PASS_WITH_P3 ("from" kept on parking range after review). New trend flag (Rady Children's toy drive) left for next run. NEXT: that flag; G05 + FORECAST after 06:00 ET Dec 23.
-- 12-23 02Z run (Dec 22 ET) HOLDS Orlando lanterns re-read live 9eadc0a1: zoo FAQ (updated Dec 21) hopes to reopen around the new year, festival nights canceled through Dec 27; news line now says so (kept to Jan 3), NYE 'Off' line too. Persona 4.0 (clarity 4/5/4), design 4.0, integrity PASS_WITH_P3 after HOLDS fix. P3s: 'Off this year' label vs Dec 31 unconfirmed; paused.reason 'before Christmas' branch stale. NEXT: G05 Dec 23 after 06:00 ET; HOLDS FORECAST Dec 23.

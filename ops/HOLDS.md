@@ -2,7 +2,7 @@
 Format: `- <act-from date ET or "owner"> | <what; unblock>`. One line per subject; overwrite.
 Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: change its date. Owner lines belong to an owner session.
 
-- 2026-12-23 | FORECAST: all 5 city lines (NYC, DC, Orlando, Boston, Chicago; live 31dc0ff9) leave after Dec 23: re-read forecast.weather.gov Dec 23 (never api.weather.gov: robots.txt); optional Dec 22: Chicago Wed eve. SA now NWS (read Dec 22, until Dec 23): re-read with the rest. Every step with a chance needs `until`. Drop `forecast` after Dec 25. Boston Dec 24 row: skating first if the rain goes.
+- 2026-12-23 | FORECAST: Orlando, Chicago, SA lines leave after Dec 23: re-read forecast.weather.gov today (≤3 pages a release; never api.weather.gov). NYC, DC, Boston re-read Dec 23 (DC copy Dec 22; live 9c5684f3), run to Dec 24: re-read Dec 24 to extend to Dec 25. Every step with a chance needs `until`. Drop `forecast` after Dec 25.
 - 2026-11-28 | CO/UT re-reads (Vail, Keystone, Heavenly, Copper, Crested Butte, Snowbird) ride resort-facts (G19). Alta tickets: unread
 - 2026-12-31 | LV teens (586d1446): after Dec 31 drop "Until Dec 31, 2026" Neon $75 and "Before January 1" $198; Bellagio holiday display ends Jan 2; X-Scream closure re-read.
 - 2026-12-26 | G19 West: Stevens Pass Nordic Center dates TBD; Alyeska unread. Telluride: its page still says "target Dec 11" (no opening confirmed); re-read with the Dec 26 artifact.
@@ -21,7 +21,7 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-25 | Mountain Creek: 'Coming Soon' Dec 18; re-read from Dec 25, mountaincreek.com only.
 - 2027-01-14 | NYC teens (ed262801, read Dec 15-16): Broadway average ($142.66, week ending Dec 13) and the 2026 MoMA/Moving Image holiday hours age out; re-read both plus Yankees tour dates.
 - 2026-12-05 | Holiday Valley: re-read opening page if code shows 0 lifts. Deer Valley ticket $ JS-only.
-- 2026-12-23 | SD: zoo and Safari Park hours posted only to Dec 23 (read Dec 21): re-read both visit pages from Dec 23 for Dec 24 on (one early re-read); Dec 25 plan line "posts no Christmas Day hours" is undated. Birch: Dec 17 copy shows $31.95/$26.95 (pages: $34.95/$29.95, Dec 4): re-read from Dec 24, then fix all 5 SD pages. Balboa parking to end 2026.
+- 2026-12-28 | SD: zoo and Safari Park hours posted only to Dec 23 (read Dec 21): re-read both visit pages from Dec 28 (weekly limit; read Dec 21); Dec 25 plan line "posts no Christmas Day hours" is undated. Birch: Dec 17 copy shows $31.95/$26.95 (pages: $34.95/$29.95, Dec 4): re-read from Dec 24, then fix all 5 SD pages. Balboa parking to end 2026.
 - 2026-12-31 | DC itin. facts re-read Dec 17: from Dec 31 look for 2027 Monument closure days (nps.gov/wamo); NASM guidelines, NPS hours and NMNH visitor tips still Dec 4, NASM release Nov 20; NASM pass-release times unstated.
 - 2026-12-19 | Boston itin. facts Dec 5 (due Dec 19); Aquarium $/holiday hours, MBTA fares unknown.
 - 2026-12-23 | JetBlue bag card: legal/fees re-read Dec 9 (cdef60cd: within-24h peak $70/$85 now stated), expires Dec 30; re-read from Dec 23 to extend through Jan 18. Stroller/lap-infant pages still Nov 5.
@@ -33,7 +33,6 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2027-01-02 | NYC NYBG Train Show: price $35/$15 (≈ $100 for 4, admission page Dec 16) hides Jan 3; its visit page still shows the 2025-26 season (Dec 20); show page client_error, no retry.
 - 2026-12-28 | Universal Epic passes (live ac589198; research universal-epic-pass-*-2026-12-2[12].md; WESH Dec 22 agrees): re-read Universal's pass page + FAQ for its own sale notice, Bronze and VB prices; /this-week/ card drops after Jan 3; Orlando #park-day block has no expiry ('begin January 4' stale after it).
 - 2026-12-21 | SeaWorld SD Fun Card (65a5f33f) drops after Dec 25. Re-read from Dec 21 only if a sale is likely. SA season pass (Nov 29) and BGW Fun Card (Nov 20) readable now: same re-list pattern.
-- 2026-12-23 | DC Step Afrika! card: no price/runtime/ages readable (arenastage.org redirects to a ticket session, no retry); card drops Dec 23 (drop this line then).
 - 2026-12-29 | Orlando kids (dfb0ec12): prices read Dec 11-16; calculator calls them older from Dec 25 (Leu, Mennello) / Dec 29. LEGOLAND $69 offer ends Jan 3 and GoParkDay Disney range (Nov 17) are in the glance box + park table: re-read by Jan 3.
 - 2026-12-18 | Club Med (held q/G09w-clubmed, persona 3.4 unpriced): release if O56 yes, rebuild from docs/research/deal-checks-2026-12-11-club-med-reread.md; book-by Jan 5 (live page says Jan 4: conflict); moot after Jan 5; next re-read from Dec 18.
 - 2026-12-19 | Six Flags Gold-at-Silver: all 3 (GAd, FT, GAm) book by Dec 27. Daily pages: FT $35 read Dec 11 (from Dec 18), GAm read Dec 20: still no day price, so no post ($69 kept dated Dec 5).
