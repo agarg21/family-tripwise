@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-23 transactions=1
-run: none
+run: {id: 2026-12-23T06:04:01Z, started_at: 2026-12-23T06:04:01Z}
 last_public_release: 9c5684f3 12-23 G16 Christmas forecast re-read NYC, DC, Boston (flood watch, wind advisory; run to Dec 24); before: 3e7e0be6
 active: none
 
