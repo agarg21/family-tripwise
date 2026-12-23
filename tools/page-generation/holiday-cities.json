@@ -2981,7 +2981,7 @@
               "steps": [
                 {
                   "at": "Storms?",
-                  "text": "30% chance, mainly after 4 p.m., and 60% at night, as of Dec 22. If it turns wet, do {link:crayola-christmas|Crayola} instead; see If it rains below."
+                  "text": "30% chance, mainly after 4 p.m., and 50% at night, as of Dec 23. If it turns wet, do {link:crayola-christmas|Crayola} instead; see If it rains below."
                 },
                 {
                   "at": "By day",
@@ -3048,7 +3048,8 @@
                   "at": "Storms?",
                   "text": [
                     {
-                      "text": "70% chance of showers, maybe thunder after 1 p.m., as of Dec 22.",
+                      "text": "80% chance of showers and storms, as of Dec 23, with a small risk of severe storms.",
+                      "from": "2026-12-23",
                       "until": "2026-12-24"
                     },
                     "If it's wet, start with the \"Rain?\" plan below."
@@ -6823,11 +6824,11 @@
         ]
       },
       "forecast": {
-        "read": "2026-12-22",
+        "read": "2026-12-23",
         "until": "2026-12-24",
-        "label": "Rain, maybe storms, on Dec 24",
-        "box": "70% chance. Plan on Crayola, indoors (≈ $124 for 4 plus tax). Christmas Day looks dry but cold, high near 53",
-        "plan": "Thursday, mostly cloudy, high near 79, showers likely (70%), maybe a thunderstorm after 1 p.m.: use the rain plan. Showers that night (80%), so save the Celebration snow for another night. Friday, partly sunny and much cooler, high near 53: bring coats.",
+        "label": "Storms likely on Dec 24",
+        "box": "80% chance, with a small risk of severe storms. Plan on Crayola, indoors (≈ $124 for 4 plus tax). Christmas Day looks dry but cold, high near 52",
+        "plan": "Thursday, storms likely (80%), high near 80, gusts to 30 mph, and a small risk of severe storms as a cold front passes: use the rain plan. Showers that night (80%): skip the Celebration snow. Friday, high near 52, feels like the 30s in the morning: bring coats.",
         "source_url": "https://forecast.weather.gov/MapClick.php?CityName=Orlando&state=FL&site=MLB&lat=28.5047&lon=-81.3742"
       }
     },
