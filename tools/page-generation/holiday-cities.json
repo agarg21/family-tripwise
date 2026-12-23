@@ -999,9 +999,9 @@
             "Giant character balloons, floats, marching bands and drill teams",
             "Morning parade (8 a.m.), so plan an early start: roads close at 6:30 a.m. and a 5K run/walk goes first at 7:45"
           ],
-          "extra": "Parking is limited; the organizer suggests transit or the San Diego Trolley.",
+          "extra": "Parking is limited. MTS names these trolley stops: Seaport Village (Green Line), Santa Fe Depot or County Center/Little Italy (Green or Blue), Courthouse (Orange). MTS has free parking at lots along the lines.",
           "extra_label": "Getting there",
-          "watch": "Roads close 6:30 to 11:45 a.m.: North Harbor Drive (Grape St to Pacific Hwy) and Pacific Hwy (W Broadway to W Harbor Dr). The organizer gives no start point, end point or run time.",
+          "watch": "Roads close 6:30 to 11:45 a.m.: North Harbor Drive (Grape St to Pacific Hwy) and Pacific Hwy (W Broadway to W Harbor Dr). The organizer gives no start point, end point or run time. The Holiday Bowl game is at 2 p.m. at Snapdragon Stadium; MTS adds Green Line trips there from 11:45 a.m.",
           "observed_on": "2026-12-07",
           "sources": [
             {
@@ -1011,6 +1011,14 @@
             {
               "label": "Visit San Diego event listing",
               "url": "https://www.sandiego.org/events-festivals/san-diego-holiday-bowl-parade/be738643cb4b11f1a7f2"
+            },
+            {
+              "label": "MTS parade rider page (read Dec 23)",
+              "url": "https://www.sdmts.com/rider-info/events/holiday-bowl-parade"
+            },
+            {
+              "label": "MTS Holiday Bowl game page (read Dec 23)",
+              "url": "https://www.sdmts.com/rider-info/events/holiday-bowl-game-0"
             }
           ],
           "event_markup": {

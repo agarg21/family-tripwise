@@ -1,44 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-29698574f7",
-      "city": "San Diego",
-      "title": "MTS adjusts holiday schedules, adds Trolley service for bowl games",
-      "links": [
-        {
-          "outlet": "FOX 5 San Diego (local news)",
-          "url": "https://fox5sandiego.com/news/local-news/san-diego/san-diego-mts-holiday-schedules/",
-          "published": "2026-12-23T05:46Z"
-        }
-      ],
-      "first_seen": "2026-12-23T06:04Z",
-      "signals": {
-        "fit": [
-          "city:San Diego",
-          "topic:holiday,christmas,holidays"
-        ],
-        "novelty": [
-          "announced",
-          "new",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "place:snapdragon stadium"
-        ]
-      },
-      "matched_terms": [
-        "holiday",
-        "christmas",
-        "holidays",
-        "announced",
-        "new"
-      ],
-      "score": 7,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
